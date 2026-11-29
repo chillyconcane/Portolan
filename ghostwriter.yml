@@ -1,0 +1,106 @@
+data_version: 1   # Datenstruktur-Version des Buchs (scripts/migrate_project.py), nicht von Hand ändern
+project:
+  title: ""
+  title_short: "Nordägäis"          # Kurztitel für Badge, Listen und Auflagen-Namen
+  working_title: "Nordägäis – Euböa, Sporaden, Chalkidiki und die Inseln der Ostägäis"
+  subtitle: ""
+  author: "CyberLefl325"
+  language: "de"
+  translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
+  description_short: ""   # ein Satz
+  description: ""          # ausführliche Beschreibung
+  target_audience: ""
+  book_type: ""
+  status: "concept"
+  current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
+
+ai_settings:
+  hallucination_policy: "strict"
+  source_policy: "required"
+  uncertainty_policy: "explicit"
+  creativity: "balanced"
+  web_research: "research"
+
+# Welcher KI-Anbieter übernimmt welche Aufgabe?
+# provider: ID aus providers.yml, "chat" = aktueller Chat-Assistent, "" = noch nicht gewählt
+# model:    frei wählbarer Modellname des Anbieters ("" = Standardmodell des Anbieters)
+# Leere Rollen erben von `default`. Globale KI-Regeln (ai_settings) gelten für alle Anbieter.
+# available: Dienste, die du schon hast (IDs aus providers.yml). Nur diese werden Aufgaben
+#            zugeteilt; weitere später im Formular „KI-Dienste“ hinzufügen.
+ai_providers:
+  available: [google]
+  services:
+    google:
+      access: api
+      github_connected: false
+      api_key_secret: GEMINI_API_KEY
+      # Preise in EUR (Projektwährung) für gemini-3.8-flash, Einführungspreis bis 31.12.2026
+      # ($0,75 / $3,75 pro 1 Mio. Tokens, Kurs 1 USD = 0,87 EUR, Stand 22.11.2026).
+      # Ab 1.1.2027 verdoppeln: 1.30 / 6.52. Suchen: 5.000/Monat gratis, danach 12.18 EUR pro 1.000.
+      price_input_per_mtok: 0.65
+      price_output_per_mtok: 3.26
+      price_per_1k_searches: 0
+  default:
+    provider: "chat"
+    model: ""
+  research:
+    provider: ""
+    model: ""
+    search_tools: []        # optional, IDs aus providers.yml > search_tools
+  brainstorming:
+    provider: ""
+    model: ""
+  writing:
+    provider: ""
+    model: ""
+  revision:
+    provider: ""
+    model: ""
+  fact_check:
+    provider: ""
+    model: ""
+  queue_processing:
+    agent: "manual"         # ID aus providers.yml > queue_agents
+    model: ""
+  rules:
+    fact_check_independent_of_writing: recommended   # recommended | required | off
+    require_web_research_for_research_role: true
+
+workflow:
+  current_phase: "wizard"
+  current_chapter_id: null
+  current_section_id: null
+  require_section_writing_approval: true
+  require_section_approval: true
+  require_chapter_approval: true
+  fact_checking_default: "optional"
+
+updates:
+  auto: true          # neue GhostWriter-Versionen automatisch einspielen (docs/UPDATES.md)
+changes:
+  auto_merge: false   # gespeicherte Änderungen sofort übernehmen statt über „Änderungen übernehmen“ (START.md, Abschnitt 0)
+limits:
+  # GitHub-Actions-Kontingent pro Monat: 2000 Freiminuten + 40 $ Budget ÷ 0,006 $ je Linux-Minute (Stand 28.11.2026)
+  actions_minutes_monthly: 8667
+typesetting:
+  # Buchsatz für PDF, DOCX und EPUB der Auflagen (Projekteinstellungen)
+  page_size: a5        # a5 | 12x19 | 13.5x21.5 | a4
+  font: serif          # serif | sans
+  font_size: 11        # 10 | 10.5 | 11 | 11.5 | 12 (pt)
+  title_page: true     # Titelei: Titelseite
+  imprint: true        # Titelei: Impressum
+  toc: true            # Inhaltsverzeichnis
+  toc_depth: 1         # 1 = nur Kapitel, 2 = Kapitel und Abschnitte
+
+# Kapitel in Reihenfolge; Abschnitte je Kapitel in Reihenfolge.
+# Sichtbare Nummern ergeben sich aus der Reihenfolge, IDs bleiben stabil.
+#   - id: ch-01-einleitung
+#     title: "Einleitung"
+#     path: chapters/01-einleitung
+#     status: planned
+#     sections:
+#       - id: sec-01-01-zielsetzung
+#         title: "Zielsetzung"
+#         path: chapters/01-einleitung/sections/01-zielsetzung.md
+structure:
+  chapters: []

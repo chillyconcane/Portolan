@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ploeffler/GhostWriter/schemas/costs.schema.json",
+  "title": "Kostendatei (chapters/<kapitel>/costs/<abschnitt>.yml, chapter.yml oder costs/project.yml)",
+  "type": "object",
+  "required": ["entries"],
+  "properties": {
+    "section_id": {"type": "string", "pattern": "^sec-[a-z0-9][a-z0-9-]*$"},
+    "chapter_id": {"type": "string", "pattern": "^ch-[a-z0-9][a-z0-9-]*$", "description": "Kapitelkosten (chapters/<kapitel>/costs/chapter.yml, #755): Aufträge für mehrere Abschnitte desselben Kapitels oder nur das Kapitel"},
+    "scope": {"const": "project"},
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["activity_id", "occurred_at", "source", "provider", "model", "activity_type", "currency", "cost_amount", "cost_status"],
+        "properties": {
+          "activity_id": {"type": "string", "minLength": 1},
+          "source": {"enum": ["backend_api", "action_api", "legacy_chat_estimate"], "description": "backend_api: kostenpflichtiger KI-API-Aufruf über das GhostWriter-Backend (#13); action_api: KI-API-Aufruf aus einer GitHub-Action, z. B. Analyse im Hintergrund (#123); beide zählen; legacy_chat_estimate: Schätzung aus der Zeit vor v0.4, zählt nicht mit"},
+          "synthetic": {"type": "boolean", "description": "true = erfundene Testdaten (Testbuch)"},
+          "run_id": {"type": "string", "description": "Lauf, zu dem der Aufruf gehört (Laufhistorie, getrennt von den Kosten)"},
+          "request_id": {"type": "string", "description": "Kennung des Backend-Aufrufs beim Anbieter, falls vorhanden"},
+          "occurred_at": {"type": "string", "format": "date-time"},
+          "provider": {"type": "string", "minLength": 1},
+          "model": {"type": "string"},
+          "activity_type": {"enum": ["research", "brainstorming", "writing", "revision", "fact_check", "other"]},
+          "section_id": {"type": ["string", "null"], "pattern": "^sec-[a-z0-9][a-z0-9-]*$"},
+          "currency": {"type": "string", "pattern": "^[A-Z]{3}$"},
+          "cost_amount": {"type": ["number", "null"], "minimum": 0},
+          "cost_status": {"enum": ["actual", "estimated", "manually_entered", "unavailable"]},
+          "input_tokens": {"type": "integer", "minimum": 0},
+          "output_tokens": {"type": "integer", "minimum": 0},
+          "cached_input_tokens": {"type": "integer", "minimum": 0},
+          "reasoning_tokens": {"type": "integer", "minimum": 0},
+          "image_units": {"type": "number", "minimum": 0},
+          "audio_units": {"type": "number", "minimum": 0},
+          "other_usage_quantity": {"type": "number", "minimum": 0},
+          "pricing_basis": {"type": "string"},
+          "input_unit_price": {"type": "number", "minimum": 0},
+          "output_unit_price": {"type": "number", "minimum": 0},
+          "cached_input_unit_price": {"type": "number", "minimum": 0},
+          "pricing_source": {"type": "string"},
+          "pricing_checked_at": {"type": "string"},
+          "original_currency": {"type": "string", "pattern": "^[A-Z]{3}$", "description": "Währung des Originalbetrags (z. B. USD laut Preistabelle), wenn in die Projektwährung umgerechnet wurde (#66)"},
+          "original_amount": {"type": "number", "minimum": 0, "description": "Betrag vor der Umrechnung"},
+          "exchange_rate": {"type": "number", "exclusiveMinimum": 0, "description": "Kurs: 1 Einheit der Originalwährung in der Währung des Eintrags"},
+          "exchange_rate_date": {"type": "string", "description": "Datum des Referenzkurses (JJJJ-MM-TT)"},
+          "exchange_rate_source": {"type": "string", "description": "Quelle des Kurses, z. B. ECB (Referenzkurs der Europäischen Zentralbank)"},
+          "exchange_rate_status": {"enum": ["applied", "unavailable"], "description": "applied: umgerechnet; unavailable: kein Kurs, der Betrag bleibt in der Originalwährung (nicht umgerechnet)"},
+          "note": {"type": "string"}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "oneOf": [
+    {"required": ["section_id"]},
+    {"required": ["chapter_id"]},
+    {"required": ["scope"]}
+  ],
+  "additionalProperties": false
+}

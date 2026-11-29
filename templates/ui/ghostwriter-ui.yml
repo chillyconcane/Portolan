@@ -1,0 +1,12 @@
+# Darstellungscode der Chat-Vorlagen
+#
+# Die Vorlagen (HTML, Skripte) liegen nur im öffentlichen Repository
+# ghostwriter-ui. Es enthält keine Buchinhalte; die Daten setzt der Assistent
+# zur Laufzeit ein (siehe BEFUELLUNG.md, „Ausgabe im Chat“).
+#
+# commit ist fest: So ändert sich keine Ansicht unbemerkt. Neue Fassungen von
+# ghostwriter-ui werden hier bewusst eingetragen.
+repo: ploeffler/ghostwriter-ui
+version: 0.82.0
+commit: 24221312fd61db1c320755de29552a7ae8758bda
+script: https://cdn.jsdelivr.net/gh/ploeffler/ghostwriter-ui@24221312fd61db1c320755de29552a7ae8758bda/dist/gw.min.js
