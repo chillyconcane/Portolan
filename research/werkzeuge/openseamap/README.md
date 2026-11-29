@@ -13,8 +13,8 @@ Die Vorlagen liegen unter [`abfragen/`](abfragen/). Platzhalter vor dem Aufruf e
 | Datei | Liefert |
 |---|---|
 | [`haefen.overpassql`](abfragen/haefen.overpassql) | Häfen und Marinas |
-| [`leuchtfeuer.overpassql`](abfragen/leuchtfeuer.overpassql) | alles mit Feuerkennung, auch befeuerte Tonnen und Baken |
-| [`ankerplaetze.overpassql`](abfragen/ankerplaetze.overpassql) | Ankerplätze und Bojenfelder |
+| [`leuchtfeuer.overpassql`](abfragen/leuchtfeuer.overpassql) | alles mit Feuerkennung, auch befeuerte Tonnen, Baken und Sektorfeuer (`seamark:light:1:character`) |
+| [`ankerplaetze.overpassql`](abfragen/ankerplaetze.overpassql) | Ankerplätze, Bojenfelder und Liegeplätze (`anchorage`, `mooring`, `berth`) |
 | [`gefahren.overpassql`](abfragen/gefahren.overpassql) | Felsen, Wracks, Hindernisse |
 | [`umkreis.overpassql`](abfragen/umkreis.overpassql) | alle Seezeichen im Umkreis von 2 km |
 | [`hafen-nach-name.overpassql`](abfragen/hafen-nach-name.overpassql) | Hafen nach Namen |
@@ -22,11 +22,12 @@ Die Vorlagen liegen unter [`abfragen/`](abfragen/). Platzhalter vor dem Aufruf e
 
 Ausprobieren: Vorlage in [overpass-turbo.eu](https://overpass-turbo.eu) einfügen; dort kann `{{bbox}}` stehen bleiben, es wird durch den Kartenausschnitt ersetzt.
 
-Aufruf per Kommandozeile:
+Aufruf per Kommandozeile: Platzhalter ersetzen und Fehler sichtbar machen (`-f` bricht bei HTTP 429/504 ab, statt eine Fehlerseite als JSON zu speichern):
 
 ```
-curl -s -A "Portolan-Hafenhandbuch/0.1" \
-  --data-urlencode "data@haefen.overpassql" \
+sed 's/{{bbox}}/42.60,18.00,42.70,18.15/' haefen.overpassql > anfrage.overpassql
+curl -sf --max-time 120 -A "Portolan-Hafenhandbuch/0.1" \
+  --data-urlencode "data@anfrage.overpassql" \
   https://overpass-api.de/api/interpreter > haefen.json
 ```
 
