@@ -1,0 +1,185 @@
+#!/usr/bin/env python3
+"""Tests für einen Pull Request nach den geänderten Dateien auswählen (#439).
+
+Spart Actions-Minuten: Ein Pull Request, der nur Doku oder einzelne Skripte ändert,
+lässt nur die Tests laufen, die diese Dateien betreffen, und installiert die
+Satzpakete (TeX, pandoc) nur, wenn ein ausgewählter Test sie braucht.
+
+START.md, CLAUDE.md, AGENTS.md, Vorlagen unter templates/ und einzelne Workflows
+unter .github/workflows/ bekommen die Tests, die die Datei (oder ihren Ordner als
+Ganzes) nennen, und die Tests der Skripte, die das tun (#485). Nennt sie niemand,
+läuft alles.
+
+Dateien unter apps/ bekommen die Tests, die apps/ lesen oder bauen (test_app_build, test_app_web, test_team ...).
+
+Im Zweifel die volle Suite: bei Programmdateien ohne zugeordneten Test, bei
+Schemas, Manifest, Testdaten, Starter, Website-Aufbau und gelöschten Dateien.
+Auf dem Standard-Branch läuft die volle Suite, außer derselbe Baum wurde schon im
+Pull Request vollständig geprüft (validate.yml, #485).
+
+  python scripts/select_tests.py --files <datei-mit-pfaden> [--removed <datei>] [--github-output <datei>]
+
+Ausgabe: mode=full|subset, tests=<module, durch Leerzeichen>, satz=0|1.
+"""
+import argparse
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+TESTS = ROOT / 'tests'
+
+# Diese Dateien betreffen Ablauf, Daten oder Verteilung so breit, dass die volle Suite läuft.
+FULL_FILES = {'workflow.yml', 'ghostwriter-manifest.yml', 'requirements.txt'}
+FULL_PREFIXES = ('.github/', 'schemas/', 'tests/data/', 'tests/fixtures/', 'testdata/',
+                 'scripts/docsite/', '.claude/', 'starter/')
+# Allgemeine Skills und ihre Quellenangabe (#567): nur Text mit Prüfsumme, keine Programmlogik. Sie bekommen die Tests,
+# die Skills selbst lesen oder prüfen, und die Doku-Prüfung (Prüfsummen offline); sonst lief bei jedem Abgleich alles.
+SKILL_FILES = {'ghostwriter-skills.yml'}
+SKILL_PREFIX = '.claude/skills/'
+# Web-App und gemeinsamer App-Code (apps/**): die Tests, die den Ordner lesen oder bauen (test_app_build, test_app_web, test_team, ...);
+# die Node-Tests unter apps/web/tests/*.cjs laufen über test_app_web. Auf dem Standard-Branch läuft weiter alles.
+APPS_PREFIX = 'apps/'
+APPS_REF = re.compile(r"""apps/|['"]apps['"]""")
+SKILL_REF = re.compile(r"""\.claude/skills|['"]\.claude['"]|SKILL\.md|ghostwriter-skills\.yml""")
+# Diese Dateien bekommen die Tests, die sie nennen (#485); nennt sie niemand, läuft alles.
+MAPPED_FILES = {'START.md', 'CLAUDE.md', 'AGENTS.md'}
+MAPPED_PREFIXES = ('templates/', '.github/workflows/')
+SEP = r"""(?:/|['"]\s*[/,]\s*['"])"""   # templates/ui oder 'templates' / 'ui' oder 'templates', 'ui'
+SATZ = re.compile(r'pandoc|xelatex|pdftotext|qpdf')
+DOC_REF = re.compile(r"""docs/|['"]docs['"]""")
+FULL_SHARE = 0.6   # mehr als 60 % der Tests ausgewählt: gleich alles
+
+
+def test_files():
+    return sorted(TESTS.glob('test_*.py'))
+
+
+def doc_tests(files):
+    """Tests, die Dateien unter docs/ lesen oder prüfen."""
+    return {f.stem for f in files if DOC_REF.search(f.read_text(encoding='utf-8'))}
+
+
+def users_of(module, files):
+    """Tests, die ein Skript importieren, aufrufen oder nennen."""
+    pattern = re.compile(rf'\b{re.escape(module)}\b')
+    return {f.stem for f in files if pattern.search(f.read_text(encoding='utf-8'))}
+
+
+def importers(module, scripts=None):
+    """Das Skript selbst und alle Skripte, die es direkt oder über andere importieren."""
+    scripts = sorted((ROOT / 'scripts').glob('*.py')) if scripts is None else scripts
+    text = {f.stem: f.read_text(encoding='utf-8') for f in scripts}
+    found, todo = {module}, [module]
+    while todo:
+        name = todo.pop()
+        pattern = re.compile(rf'^\s*(?:from\s+{re.escape(name)}\s+import|import\s+(?:[\w, ]*,\s*)?{re.escape(name)}\b)', re.M)
+        for stem, body in text.items():
+            if stem not in found and pattern.search(body):
+                found.add(stem)
+                todo.append(stem)
+    return found
+
+
+def mention_patterns(path):
+    """Muster für Code, der die Datei nennt oder ihren Ordner als Ganzes durchläuft."""
+    parts = path.split('/')
+    joined = lambda seg: SEP.join(re.escape(x) for x in seg)
+    # nur als Zeichenkette im Code ('START.md', ROOT / 'templates' / 'ui'), nicht in Hilfetexten
+    pats = [re.compile(rf"""['"]{joined(parts)}['"]""")]
+    for k in range(len(parts) - 1, 0, -1):   # Ordner: nur wenn er als Ganzes durchlaufen wird
+        pats.append(re.compile(rf"""['"]{joined(parts[:k])}['"]\s*\)?\s*(?:\.\s*r?glob|\.iterdir)"""))
+    return pats
+
+
+def mentioned_by(path, files, scripts=None):
+    """Tests, die die Datei nennen, und Tests der Skripte (samt Importeuren), die sie nennen."""
+    scripts = sorted((ROOT / 'scripts').glob('*.py')) if scripts is None else scripts
+    pats = mention_patterns(path)
+    hit = lambda f: any(p.search(f.read_text(encoding='utf-8')) for p in pats)
+    found = {f.stem for f in files if hit(f)}
+    for script in scripts:
+        if hit(script):
+            for module in importers(script.stem, scripts):
+                found |= users_of(module, files)
+    return found
+
+
+def skill_tests(files):
+    """Tests, die Skills oder die Quellenangabe lesen, dazu die Doku-Prüfung (#567)."""
+    return {f.stem for f in files if SKILL_REF.search(f.read_text(encoding='utf-8'))} | {'test_check_docs'}
+
+
+def apps_tests(files):
+    """Tests, die Dateien unter apps/ lesen, bauen oder ausführen."""
+    return {f.stem for f in files if APPS_REF.search(f.read_text(encoding='utf-8'))}
+
+
+def is_doc(path):
+    return path.endswith(('.md', '.svg', '.png', '.jpg')) and '/' not in path.strip('/') \
+        or path.startswith(('docs/', 'assets/'))
+
+
+def select(changed, removed=(), files=None):
+    """Liefert (mode, tests, satz) für die geänderten Pfade."""
+    files = test_files() if files is None else files
+    known = {f.stem for f in files}
+    if not changed or removed:
+        return 'full', [], True
+    chosen = set()
+    for path in changed:
+        name = Path(path).name
+        if path in SKILL_FILES or (path.startswith(SKILL_PREFIX) and path.endswith('/SKILL.md')):
+            chosen |= skill_tests(files)
+        elif path.startswith(APPS_PREFIX):
+            chosen |= apps_tests(files)
+        elif path in MAPPED_FILES or (path.startswith(MAPPED_PREFIXES) and path.count('/') >= 1
+                                    and not (path.startswith('.github/') and path.count('/') != 2)):
+            users = mentioned_by(path, files)
+            if not users:
+                return 'full', [], True
+            chosen |= users
+        elif path in FULL_FILES or path.startswith(FULL_PREFIXES):
+            return 'full', [], True
+        elif path.startswith('tests/') and name.startswith('test_') and name.endswith('.py'):
+            chosen.add(Path(path).stem)
+        elif path.startswith('scripts/') and path.endswith('.py') and path.count('/') == 1:
+            stem = Path(path).stem
+            users = set()
+            for module in importers(stem):
+                users |= users_of(module, files)
+            if not users_of(stem, files):
+                return 'full', [], True
+            chosen |= users
+        elif is_doc(path):
+            chosen |= doc_tests(files)
+        else:
+            return 'full', [], True
+    chosen &= known
+    if not chosen or len(chosen) > FULL_SHARE * len(known):
+        return 'full', [], True
+    by_stem = {f.stem: f for f in files}
+    satz = any(SATZ.search(by_stem[t].read_text(encoding='utf-8')) for t in chosen)
+    return 'subset', sorted(chosen), satz
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('--files', required=True, help='Datei mit den geänderten Pfaden, einer je Zeile')
+    ap.add_argument('--removed', help='Datei mit gelöschten Pfaden, einer je Zeile')
+    ap.add_argument('--github-output', help='Ergebnis zusätzlich an diese Datei anhängen ($GITHUB_OUTPUT)')
+    a = ap.parse_args(argv)
+    read = lambda p: [l.strip() for l in Path(p).read_text(encoding='utf-8').splitlines() if l.strip()] if p else []
+    mode, tests, satz = select(read(a.files), read(a.removed))
+    lines = [f'mode={mode}', f'tests={" ".join(tests)}', f'satz={int(satz)}']
+    print('\n'.join(lines))
+    if mode == 'subset':
+        print(f'{len(tests)} von {len(test_files())} Testdateien', file=sys.stderr)
+    if a.github_output:
+        with open(a.github_output, 'a', encoding='utf-8') as fh:
+            fh.write('\n'.join(lines) + '\n')
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

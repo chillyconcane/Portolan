@@ -1,0 +1,3332 @@
+places:
+- id: pl-golf-von-triest
+  name: Golf von Triest
+  aliases:
+  - Tržaški zaliv
+  - Golfo di Trieste
+  kind: Gewässer
+  short: Öffnet sich zwischen Grado und Rt Gornja Savudrija, im Norden flach und von Lagunen gesäumt.
+  sections:
+  - sec-02-01-grado-monfalcone
+  - sec-02-02-triest
+  - sec-02-03-koper-izola
+- id: pl-istrien
+  name: Istrien
+  aliases:
+  - Westküste Istriens
+  kind: Halbinsel
+  short: Gebirgige Halbinsel zwischen Golf von Venedig und Kvarner mit unregelmäßiger, überwiegend kahler Westküste.
+  sections:
+  - sec-02-05-umag-novigrad
+  - sec-02-10-medulin-kamenjak
+- id: pl-porto-buso
+  name: Porto Buso
+  kind: Hafeneinfahrt
+  short: Einfahrt am Zusammenfluss zweier Flüsse, enges bezeichnetes Fahrwasser zwischen Untiefen.
+  sections:
+  - sec-02-01-grado-monfalcone
+- id: pl-porto-nogaro
+  name: Porto Nogaro
+  kind: Hafen
+  short: Ziel ortskundiger Küstenschiffe, 4 sm landeinwärts von Porto Buso.
+  sections:
+  - sec-02-01-grado-monfalcone
+- id: pl-grado
+  name: Grado
+  kind: Stadt, Hafen
+  short: Kleine Stadt und Badeort auf einer flachen Insel vor der Lagune, mit ausgebaggertem Fahrwasser zum Hafen.
+  sections:
+  - sec-02-01-grado-monfalcone
+- id: pl-aquileia
+  name: Aquileia
+  kind: Ort, Landmarke
+  short: Kirchturm 5,5 sm nördlich von Grado, von See aus gut zu sehen.
+  sections:
+  - sec-02-01-grado-monfalcone
+- id: pl-banco-mula-di-muggia
+  name: Banco Mula di Muggia
+  kind: Sandbank
+  short: Größtenteils trockenfallende Bank zwischen Grado und Punta Sdobba, befeuerte Bake etwa 2,3 sm SO von Grado.
+  sections:
+  - sec-02-01-grado-monfalcone
+- id: pl-punta-sdobba
+  name: Punta Sdobba
+  kind: Kap
+  short: Flache, sandige Landspitze an der Isonzomündung mit weit vorgelagerten Sandbänken.
+  sections:
+  - sec-02-01-grado-monfalcone
+- id: pl-isonzo
+  name: Isonzo
+  aliases:
+  - Soča
+  kind: Fluss
+  short: Mündet bei Punta Sdobba.
+  sections:
+  - sec-02-01-grado-monfalcone
+- id: pl-golfo-di-panzano
+  name: Golfo di Panzano
+  kind: Bucht
+  short: Bucht mit flachen Ufern von Punta Sdobba bis Duino.
+  sections:
+  - sec-02-01-grado-monfalcone
+- id: pl-duino
+  name: Duino
+  kind: Ort, Hafen
+  short: Gelbliche Häuser und sehr auffällige Burg, kleiner Hafen für Fischer und Sportboote, 3,4 sm NO von Punta Sdobba.
+  sections:
+  - sec-02-01-grado-monfalcone
+  - sec-02-02-triest
+- id: pl-monfalcone
+  name: Monfalcone
+  kind: Hafen, Stadt
+  short: Hafen für Massengut mit großer Werft in der Nordwestecke des Golfo di Panzano.
+  sections:
+  - sec-02-01-grado-monfalcone
+- id: pl-sistiana
+  name: Sistiana
+  kind: Ort, Hafen
+  short: Ort am Ende einer Bucht mit kleinem Hafen, an den Kalksteinbrüchen zu erkennen.
+  sections:
+  - sec-02-02-triest
+- id: pl-aurisina
+  name: Aurisina
+  kind: Landmarke
+  short: Auffälliges Aquädukt etwa 2 sm SO von Sistiana.
+  sections:
+  - sec-02-02-triest
+- id: pl-santa-croce-di-trieste
+  name: Santa Croce di Trieste
+  kind: Ort, Bootshafen
+  short: Ort über einem kleinen Bootshafen südöstlich von Aurisina.
+  sections:
+  - sec-02-02-triest
+- id: pl-miramare
+  name: Miramare
+  kind: Kap, Landmarke
+  short: Kap mit auffälligem Schloss, 5,5 sm SO von Sistiana.
+  sections:
+  - sec-02-02-triest
+- id: pl-valle-grignano
+  name: Valle Grignano
+  aliases:
+  - Grignano
+  kind: Hafen
+  short: Kleiner Sportboothafen in einer Bucht an der Nordwestseite von Miramare.
+  sections:
+  - sec-02-02-triest
+- id: pl-barcola
+  name: Barcola
+  kind: Hafen
+  short: Kleiner Sportboothafen mit zwei Becken, 2,2 sm SO von Miramare.
+  sections:
+  - sec-02-02-triest
+- id: pl-triest
+  name: Triest
+  aliases:
+  - Trieste
+  - Porto di Trieste
+  kind: Stadt, Hafen
+  short: Einer der größten Häfen der Adria mit Freihandelszone.
+  sections:
+  - sec-02-01-grado-monfalcone
+  - sec-02-02-triest
+- id: pl-porto-franco-vecchio
+  name: Porto Franco Vecchio
+  kind: Hafenteil
+  short: Nördlicher Teil des Hafens von Triest.
+  sections:
+  - sec-02-02-triest
+- id: pl-porto-doganale
+  name: Porto Doganale
+  kind: Hafenteil
+  short: Alter Stadthafen zwischen Molo IV und Molo Fratelli Bandiera für Passagierschiffe, Fischer und Sportboote.
+  sections:
+  - sec-02-02-triest
+- id: pl-porto-franco-nuovo
+  name: Porto Franco Nuovo
+  kind: Hafenteil
+  short: Große Umschlaganlagen im Süden des Hafens bis zur Baia di Muggia.
+  sections:
+  - sec-02-02-triest
+- id: pl-faro-della-vittoria
+  name: Faro della Vittoria
+  kind: Leuchtfeuer, Landmarke
+  short: 68 m hoher Steinturm mit Bronzestatue 0,5 sm nördlich des Hafens, auffälligstes Zeichen.
+  sections:
+  - sec-02-02-triest
+- id: pl-monte-nanos
+  name: Monte Nanos
+  aliases:
+  - Nanos
+  kind: Berg, Landmarke
+  short: Höchster Berg hinter der Küste, 1.300 m, 14 sm NO von Triest.
+  sections:
+  - sec-02-02-triest
+- id: pl-monte-concanello
+  name: Monte Concanello
+  kind: Berg, Landmarke
+  short: Trägt einen 110 m hohen Fernsehmast.
+  sections:
+  - sec-02-02-triest
+- id: pl-monte-grisa
+  name: Monte Grisa
+  aliases:
+  - Tempio Mariano
+  kind: Berg, Landmarke
+  short: Mit dem pyramidenförmigen Tempio Mariano, im Sommer nachts beleuchtet.
+  sections:
+  - sec-02-02-triest
+- id: pl-baia-di-muggia
+  name: Baia di Muggia
+  kind: Bucht
+  short: Bucht südlich des Hafens von Triest mit Ölterminal und Ankergebiet für Tanker.
+  sections:
+  - sec-02-02-triest
+- id: pl-muggia
+  name: Muggia
+  kind: Ort
+  short: Städtchen mit Burg am Südufer der Baia di Muggia.
+  sections:
+  - sec-02-02-triest
+- id: pl-punta-sottile
+  name: Punta Sottile
+  kind: Kap
+  short: Kap an der Baia di Muggia, 1 sm westlich ein Wasserungsgebiet für Löschflugzeuge.
+  sections:
+  - sec-02-02-triest
+- id: pl-koperski-zaliv
+  name: Koperski zaliv
+  aliases:
+  - Baia di Capodistria
+  kind: Bucht
+  short: Bucht zwischen Rt Ronco und Rt Debeli mit flachem Ufer an der Rižanamündung.
+  sections:
+  - sec-02-03-koper-izola
+- id: pl-rt-debeli
+  name: Rt Debeli
+  aliases:
+  - Debeli rtič
+  kind: Kap
+  short: Nordöstliches Einfahrtskap des Koperski zaliv mit vorgelagerter Untiefe.
+  sections:
+  - sec-02-03-koper-izola
+- id: pl-rt-ronco
+  name: Rt Ronco
+  kind: Kap
+  short: Südwestliches Einfahrtskap des Koperski zaliv, 5 sm SW von Rt Debeli.
+  sections:
+  - sec-02-03-koper-izola
+- id: pl-rizana
+  name: Rižana
+  aliases:
+  - Risano
+  kind: Fluss
+  short: Mündet am flachen Ende des Koperski zaliv.
+  sections:
+  - sec-02-03-koper-izola
+- id: pl-monte-sermino
+  name: Monte Sermino
+  aliases:
+  - Srmin
+  kind: Berg, Landmarke
+  short: Ragt einzeln zwischen Salzfeldern aus dem Tal der Rižana.
+  sections:
+  - sec-02-03-koper-izola
+- id: pl-koper
+  name: Koper
+  aliases:
+  - Capodistria
+  kind: Stadt, Hafen
+  short: Stadt auf inselartigem Felsgelände mit großem Handelshafen.
+  sections:
+  - sec-02-03-koper-izola
+- id: pl-izola
+  name: Izola
+  aliases:
+  - Isola
+  kind: Stadt, Hafen
+  short: Füllt eine kleine Halbinsel aus, Hafen für Yachten, Fischer und Passagierschiffe.
+  sections:
+  - sec-02-03-koper-izola
+- id: pl-piranski-zaliv
+  name: Piranski zaliv
+  aliases:
+  - Baia di Pirano
+  - Bucht von Piran
+  kind: Bucht
+  short: Bucht zwischen Rt Savudrija und Rt Madona, durch die die Seegrenze Slowenien–Kroatien verläuft.
+  sections:
+  - sec-02-04-piran-portoroz
+- id: pl-rt-madona
+  name: Rt Madona
+  kind: Kap
+  short: Kap mit Leuchtfeuer, auf dem Piran liegt; davor ein Naturschutzgebiet.
+  sections:
+  - sec-02-04-piran-portoroz
+- id: pl-piran
+  name: Piran
+  aliases:
+  - Pirano
+  kind: Stadt, Hafen
+  short: Liegt auf Rt Madona, kleiner Hafen, auffällige Burgruine und hoher Kirchturm.
+  sections:
+  - sec-02-04-piran-portoroz
+- id: pl-portoroz
+  name: Portorož
+  aliases:
+  - Portorose
+  kind: Ort, Hafen
+  short: Ort an der Nordostseite der Bucht von Piran mit Kai und Steg.
+  sections:
+  - sec-02-04-piran-portoroz
+- id: pl-rt-gornja-savudrija
+  name: Rt Gornja Savudrija
+  aliases:
+  - Rt Savudrija
+  - Capo Salvore
+  kind: Kap
+  short: Flache, dunkle Nordwestspitze Istriens.
+  sections:
+  - sec-02-01-grado-monfalcone
+  - sec-02-04-piran-portoroz
+  - sec-02-05-umag-novigrad
+- id: pl-rt-far
+  name: Rt Far
+  aliases:
+  - Leuchtfeuer Rt Savudrija
+  kind: Kap, Leuchtfeuer
+  short: Südwestvorsprung von Rt Gornja Savudrija mit 29 m hohem Leuchtturm.
+  sections:
+  - sec-02-05-umag-novigrad
+- id: pl-umag
+  name: Umag
+  aliases:
+  - Luka Umag
+  kind: Stadt, Hafen
+  short: Badeort auf dem südlichen Einfahrtskap einer kleinen Bucht, Hafen hinter gebogenem Wellenbrecher.
+  sections:
+  - sec-02-05-umag-novigrad
+- id: pl-plicina-paklena
+  name: Paklena-Untiefe
+  kind: Untiefe
+  short: Untiefe, die von Norden kommend vor Umag zu meiden ist.
+  sections:
+  - sec-02-05-umag-novigrad
+- id: pl-rt-dajla
+  name: Rt Dajla
+  kind: Kap
+  short: Kap 2 sm NNW von Novigrad mit Riff nach NW.
+  sections:
+  - sec-02-05-umag-novigrad
+- id: pl-luka-dajla
+  name: Luka Dajla
+  kind: Bucht
+  short: Kleine Bucht zwischen Rt Dajla und Rt Komun mit auffälligem Kloster.
+  sections:
+  - sec-02-05-umag-novigrad
+- id: pl-rt-komun
+  name: Rt Komun
+  kind: Kap
+  short: Südliches Kap der Luka Dajla.
+  sections:
+  - sec-02-05-umag-novigrad
+- id: pl-novigrad
+  name: Novigrad
+  aliases:
+  - Cittanova
+  kind: Stadt, Hafen
+  short: Teilweise ummauerte Stadt auf Rt Lameja an der Mirnamündung, kleiner Hafen.
+  sections:
+  - sec-02-05-umag-novigrad
+- id: pl-rt-lameja
+  name: Rt Lameja
+  kind: Kap
+  short: Nördliches Einfahrtskap der Luka Mirna, 1,2 sm NNW von Rt Zub.
+  sections:
+  - sec-02-05-umag-novigrad
+- id: pl-luka-mirna
+  name: Luka Mirna
+  aliases:
+  - Porto Quieto
+  kind: Bucht
+  short: Guter Ankergrund, geschützt außer bei W und SW.
+  sections:
+  - sec-02-05-umag-novigrad
+- id: pl-mirna
+  name: Mirna
+  kind: Fluss
+  short: Mündet durch ein deutliches Tal in den Nordostteil der Luka Mirna.
+  sections:
+  - sec-02-05-umag-novigrad
+- id: pl-plicina-val
+  name: Plićina Val
+  kind: Untiefe
+  short: Äußere Gefahr an der Nordseite der Einfahrt in die Luka Mirna, 0,5 sm WSW von Rt Lameja.
+  sections:
+  - sec-02-05-umag-novigrad
+- id: pl-rt-zub
+  name: Rt Zub
+  aliases:
+  - Dente
+  kind: Kap, Leuchtfeuer
+  short: Kap mit Leuchtfeuer südlich der Luka Mirna.
+  sections:
+  - sec-02-05-umag-novigrad
+  - sec-02-06-porec
+- id: pl-porec
+  name: Poreč
+  aliases:
+  - Luka Poreč
+  - Parenzo
+  kind: Stadt, Hafen
+  short: Bedeutender Touristenort auf einer kleinen Halbinsel, Hafen zwischen Stadt und Sveti Nikola.
+  sections:
+  - sec-02-06-porec
+- id: pl-sveti-nikola-porec
+  name: Sveti Nikola (Poreč)
+  kind: Insel
+  short: Insel auf einem Riff vor Poreč mit auffälliger Burg.
+  sections:
+  - sec-02-06-porec
+- id: pl-hrid-barbaran
+  name: Hrid Barbaran
+  kind: Fels
+  short: Flacher Fels auf einem Riff direkt nördlich der Hafeneinfahrt von Poreč.
+  sections:
+  - sec-02-06-porec
+- id: pl-limski-kanal
+  name: Limski kanal
+  aliases:
+  - Lim-Fjord
+  kind: Bucht, Schutzgebiet
+  short: 5 sm langer Kanal mit steilen Ufern, Naturschutzgebiet für Fisch- und Muschelzucht.
+  sections:
+  - sec-02-06-porec
+  - sec-02-07-rovinj
+- id: pl-rt-kriz
+  name: Rt Križ
+  kind: Kap
+  short: Südliches Einfahrtskap des Limski kanal, 2,4 sm NW von Rovinj.
+  sections:
+  - sec-02-07-rovinj
+- id: pl-rt-sjole
+  name: Rt Sjole
+  kind: Kap
+  short: Nördliches Einfahrtskap des Limski kanal mit vorgelagerten Felsuntiefen.
+  sections:
+  - sec-02-07-rovinj
+- id: pl-plicina-mramori
+  name: Plićina Mramori
+  kind: Untiefe
+  short: Äußerste Untiefe vor dem Limski kanal mit befeuerter Bake, 1,8 sm NW von Rt Sjole.
+  sections:
+  - sec-02-07-rovinj
+- id: pl-rovinj
+  name: Rovinj
+  aliases:
+  - Rovigno
+  - Luka Rovinj
+  kind: Stadt, Hafen
+  short: Stadt auf einer kleinen Halbinsel und den Hängen dahinter, Hafen hinter Wellenbrechern.
+  sections:
+  - sec-02-07-rovinj
+- id: pl-rt-korente
+  name: Rt Korente
+  kind: Kap
+  short: Kap südlich von Rovinj, von dem eine Kette aus Inselchen nach SSW reicht.
+  sections:
+  - sec-02-07-rovinj
+- id: pl-rt-montauro
+  name: Rt Montauro
+  kind: Kap
+  short: 34 m hohes Nordende eines Vorgebirges mit alten Steinbrüchen, 0,4 sm NNO von Rt Korente.
+  sections:
+  - sec-02-07-rovinj
+- id: pl-rt-mucja
+  name: Rt Mučja
+  kind: Kap
+  short: Nördliches Kap der Bucht von Rovinj, 0,8 sm N von Rt Montauro.
+  sections:
+  - sec-02-07-rovinj
+- id: pl-rt-sveta-eufemija
+  name: Rt Sveta Eufemija
+  aliases:
+  - Campanile Sveta Eufemija
+  kind: Kap, Landmarke
+  short: Ende der Halbinsel von Rovinj mit spitzem Kirchturm.
+  sections:
+  - sec-02-07-rovinj
+- id: pl-sveta-katarina-rovinj
+  name: Sveta Katarina (Rovinj)
+  kind: Insel
+  short: Insel 0,4 sm südlich von Rt Sveta Eufemija mit auffälligem rotem Gebäude.
+  sections:
+  - sec-02-07-rovinj
+- id: pl-banjole
+  name: Banjole
+  aliases:
+  - Otočić Banjole
+  kind: Insel
+  short: 15 m hohe, steile äußere Insel der Einfahrt, 1 sm SW von Rt Sveta Eufemija.
+  sections:
+  - sec-02-07-rovinj
+- id: pl-turnina-vrh
+  name: Turnina Vrh
+  kind: Berg, Landmarke
+  short: 107 m hoch mit Ruinen, 2 sm ONO der Stadt.
+  sections:
+  - sec-02-07-rovinj
+- id: pl-sveti-martin-vrh
+  name: Sveti Martin Vrh
+  kind: Berg, Landmarke
+  short: 230 m hoch, 5 sm NO von Rovinj.
+  sections:
+  - sec-02-07-rovinj
+- id: pl-plicina-porer-rovinj
+  name: Plićina Porer (bei Rovinj)
+  kind: Untiefe
+  short: 'Äußere Gefahr zwischen Rt Korente und Rt Barbariga, etwa 2 sm vor der Küste, 8,1 m. Name zweifelhaft: Porer heißt das Leuchtfeuer vor Rt Kamenjak.'
+  sections:
+  - sec-02-07-rovinj
+- id: pl-hrid-sveti-ivan-na-pucini
+  name: Hrid Sveti Ivan na Pučini
+  kind: Fels, Leuchtfeuer
+  short: 9 m hoher Felsen am Ende der Inselkette 1,5 sm SSW von Rt Korente, Leuchtturm 15 m.
+  sections:
+  - sec-02-07-rovinj
+- id: pl-rt-barbariga
+  name: Rt Barbariga
+  kind: Kap
+  short: Kap 6,5 sm SO von Rt Korente, Nordende des Fažanski kanal.
+  sections:
+  - sec-02-07-rovinj
+  - sec-02-08-brijuni-fazanski-kanal
+- id: pl-brijuni
+  name: Brijuni
+  aliases:
+  - Brioni
+  - Brionski otoci
+  kind: Inselgruppe, Nationalpark
+  short: Inselgruppe aus Marmorgestein mit Sperrgebiet an der Westseite.
+  sections:
+  - sec-02-08-brijuni-fazanski-kanal
+  - sec-02-09-pula
+- id: pl-veli-brijun
+  name: Veli Brijun
+  kind: Insel
+  short: Südliche Hauptinsel, 58 m, mit Fort auf dem Gipfel.
+  sections:
+  - sec-02-08-brijuni-fazanski-kanal
+  - sec-02-09-pula
+- id: pl-rt-peneda
+  name: Rt Peneda
+  kind: Kap, Leuchtfeuer
+  short: Südspitze von Veli Brijun mit 15 m hohem Leuchtturm.
+  sections:
+  - sec-02-08-brijuni-fazanski-kanal
+- id: pl-mali-brijun
+  name: Mali Brijun
+  kind: Insel
+  short: Nördliche Hauptinsel mit auffälligem Steinbruch.
+  sections:
+  - sec-02-08-brijuni-fazanski-kanal
+- id: pl-fazanski-kanal
+  name: Fažanski kanal
+  kind: Kanal
+  short: Kanal zwischen Festland und Brijuni von Rt Kristo bis Rt Barbariga.
+  sections:
+  - sec-02-08-brijuni-fazanski-kanal
+- id: pl-sveti-jerolim
+  name: Sveti Jerolim
+  kind: Insel
+  short: Insel mit zwei Hügeln und Steinbruch im Süden des Fažanski kanal.
+  sections:
+  - sec-02-08-brijuni-fazanski-kanal
+- id: pl-kozada
+  name: Kozada
+  aliases:
+  - Otočić Kozada
+  - Plićina Kozada
+  kind: Insel, Untiefe
+  short: 9 m hohe Insel mit Riff und benachbarter Untiefe mitten im Kanal.
+  sections:
+  - sec-02-08-brijuni-fazanski-kanal
+- id: pl-rt-kristo
+  name: Rt Kristo
+  kind: Kap
+  short: Nördliches Einfahrtskap der Luka Pula, Südende des Fažanski kanal.
+  sections:
+  - sec-02-08-brijuni-fazanski-kanal
+  - sec-02-09-pula
+- id: pl-fazana
+  name: Fažana
+  aliases:
+  - Luka Fažana
+  kind: Ort, Hafen
+  short: Dorf mit kleiner, flacher Bucht 2,3 sm nördlich von Rt Kristo.
+  sections:
+  - sec-02-08-brijuni-fazanski-kanal
+- id: pl-vodnjan
+  name: Vodnjan
+  kind: Stadt, Landmarke
+  short: Stadt auf 135 m hohem Hügel 3 sm NO von Fažana.
+  sections:
+  - sec-02-08-brijuni-fazanski-kanal
+- id: pl-rt-mrtulin
+  name: Rt Mrtulin
+  kind: Kap
+  short: Kap 1,7 sm NNW von Fažana mit Riff nach Westen.
+  sections:
+  - sec-02-08-brijuni-fazanski-kanal
+- id: pl-luka-pula
+  name: Luka Pula
+  aliases:
+  - Pula
+  - Pola
+  kind: Hafen, Stadt
+  short: Fast ganz von Hügeln umschlossenes Becken, 2011 vor allem Marinestützpunkt.
+  sections:
+  - sec-02-08-brijuni-fazanski-kanal
+  - sec-02-09-pula
+- id: pl-rt-kumpar
+  name: Rt Kumpar
+  kind: Kap
+  short: Südliches Einfahrtskap der Luka Pula mit Wellenbrecher.
+  sections:
+  - sec-02-09-pula
+- id: pl-amphitheater-pula
+  name: Amphitheater Pula
+  aliases:
+  - Arena
+  kind: Landmarke
+  short: Römisches Amphitheater mit hohen Mauern, beim Näherkommen deutlich zu sehen.
+  sections:
+  - sec-02-09-pula
+- id: pl-uljanik
+  name: Uljanik
+  kind: Insel, Werft
+  short: Insel im inneren Hafen von Pula mit Marina und Umschlaganlagen.
+  sections:
+  - sec-02-09-pula
+- id: pl-sveta-katarina-pula
+  name: Sveta Katarina (Pula)
+  kind: Insel
+  short: Inselchen, das den Hafen von Pula teilt.
+  sections:
+  - sec-02-09-pula
+- id: pl-sveti-andrija-pula
+  name: Sveti Andrija (Pula)
+  kind: Insel
+  short: Inselchen im Hafen; große Schiffe fahren südlich und östlich vorbei.
+  sections:
+  - sec-02-09-pula
+- id: pl-sveti-petar-pula
+  name: Sveti Petar
+  kind: Landzunge
+  short: Flache Landzunge mit Zementwerk im Hafen von Pula.
+  sections:
+  - sec-02-09-pula
+- id: pl-rt-verudica
+  name: Rt Verudica
+  kind: Kap, Leuchtfeuer
+  short: Kap mit Hotel, verfallenem Kloster und Leuchtfeuer, 5,5 sm NW von Rt Kamenjak.
+  sections:
+  - sec-02-09-pula
+- id: pl-rt-kamenjak
+  name: Rt Kamenjak
+  kind: Kap, Schutzgebiet
+  short: Südspitze Istriens, schmale, 46 m hohe Landzunge.
+  sections:
+  - sec-02-09-pula
+  - sec-02-10-medulin-kamenjak
+- id: pl-premantura
+  name: Premantura
+  kind: Ort
+  short: Dorf 2,5 sm nördlich der Südspitze.
+  sections:
+  - sec-02-10-medulin-kamenjak
+- id: pl-hrid-porer
+  name: Leuchtfeuer Porer
+  kind: Leuchtfeuer
+  short: Leuchtturm, 31 m, mit Racon auf dem 7 m hohen Felsen Hrid Porer am Ende eines Riffs SW von Rt Kamenjak.
+  sections:
+  - sec-02-10-medulin-kamenjak
+  aliases:
+  - Porer
+  - Hrid Porer
+  - Svjetionik Porer
+- id: pl-plicina-albanez
+  name: Plićina Albanež
+  kind: Untiefe, Leuchtfeuer
+  short: Felsuntiefe mit 2,7 m, 1,5 sm SSO von Hrid Porer.
+  sections:
+  - sec-02-10-medulin-kamenjak
+- id: pl-medulinski-zaljev
+  name: Medulinski zaljev
+  aliases:
+  - Bucht von Medulin
+  kind: Bucht
+  short: Bucht zwischen Rt Marlera und Rt Kamenjak, durch Rt Kašteja geteilt.
+  sections:
+  - sec-02-10-medulin-kamenjak
+- id: pl-rt-kasteja
+  name: Rt Kašteja
+  kind: Kap
+  short: Ende einer flachen Halbinsel, die den Medulinski zaljev teilt.
+  sections:
+  - sec-02-10-medulin-kamenjak
+- id: pl-fenera
+  name: Fenera
+  aliases:
+  - Finera
+  kind: Insel
+  short: Äußerstes Inselchen in der äußeren Bucht von Medulin mit Bake.
+  sections:
+  - sec-02-10-medulin-kamenjak
+- id: pl-rt-marlera
+  name: Rt Marlera
+  kind: Kap, Leuchtfeuer
+  short: Östlicher Eckpunkt der Südspitze Istriens, 21 m, kahl und steil.
+  sections:
+  - sec-02-10-medulin-kamenjak
+  - sec-03-01-rabac-plomin
+- id: pl-ucka
+  name: Učka
+  aliases:
+  - Vrh Učka
+  kind: Berg, Landmarke
+  short: Doppelgipfliger Berg, 1.401 m, mit Fernsehmast, im ganzen Kvarner sichtbar.
+  sections:
+  - sec-03-01-rabac-plomin
+- id: pl-luka-budava
+  name: Luka Budava
+  kind: Bucht
+  short: Bucht 5,2 sm nördlich von Rt Marlera mit hohen, buschbewachsenen Ufern.
+  sections:
+  - sec-03-01-rabac-plomin
+- id: pl-rt-seka
+  name: Rt Seka
+  kind: Kap
+  short: Nördliches Einfahrtskap der Luka Budava.
+  sections:
+  - sec-03-01-rabac-plomin
+- id: pl-rt-arne
+  name: Rt Arne
+  kind: Kap
+  short: Südliches Einfahrtskap der Luka Budava, 0,8 sm SSW von Rt Seka.
+  sections:
+  - sec-03-01-rabac-plomin
+- id: pl-hrid-seka
+  name: Hrid Seka
+  kind: Fels, Leuchtfeuer
+  short: Felsen mit Leuchtfeuer etwa 0,2 sm südlich von Rt Seka.
+  sections:
+  - sec-03-01-rabac-plomin
+- id: pl-valtura
+  name: Valtura
+  kind: Dorf, Landmarke
+  short: Dorf mit auffälligem Glockenturm 1 sm westlich des Endes der Luka Budava.
+  sections:
+  - sec-03-01-rabac-plomin
+- id: pl-luka-vinjole
+  name: Luka Vinjole
+  kind: Bucht
+  short: Bewaldete Bucht 1,3 sm NNO von Rt Seka mit Felsen in der Einfahrt.
+  sections:
+  - sec-03-01-rabac-plomin
+- id: pl-luka-krnica
+  name: Luka Krnica
+  kind: Bucht
+  short: Schmale Bucht mit Fischerdorf, schützt außer bei SO.
+  sections:
+  - sec-03-01-rabac-plomin
+- id: pl-raski-zaljev
+  name: Raški zaljev
+  kind: Bucht
+  short: Schmale, tiefe Bucht, die etwa 6 sm nach Norden reicht.
+  sections:
+  - sec-03-01-rabac-plomin
+- id: pl-rt-crna-punta
+  name: Rt Crna Punta
+  kind: Kap, Leuchtfeuer
+  short: Dunkles, steiles, bewaldetes Kap mit Leuchtfeuer.
+  sections:
+  - sec-03-01-rabac-plomin
+- id: pl-rt-ubac
+  name: Rt Ubac
+  kind: Kap, Leuchtfeuer
+  short: Östliches Einfahrtskap des Raški zaljev, 3,5 sm WSW von Rt Crna Punta.
+  sections:
+  - sec-03-01-rabac-plomin
+- id: pl-rt-mulac
+  name: Rt Mulac
+  kind: Kap
+  short: Westliches Einfahrtskap des Raški zaljev, 0,5 sm WSW von Rt Ubac.
+  sections:
+  - sec-03-01-rabac-plomin
+- id: pl-trget
+  name: Trget
+  kind: Dorf, Ankerplatz
+  short: Dorf 4,7 sm nördlich von Rt Ubac, Ankerplatz 0,2 sm südlich.
+  sections:
+  - sec-03-01-rabac-plomin
+- id: pl-brsica
+  name: Bršica
+  aliases:
+  - Raša
+  kind: Hafen
+  short: Kleiner Hafen mit Kohlenverladung am Ende des Raški zaljev.
+  sections:
+  - sec-03-01-rabac-plomin
+- id: pl-uvala-koromacno
+  name: Uvala Koromačno
+  aliases:
+  - Uvala Vošćice
+  kind: Bucht
+  short: Doppelbucht östlich von Rt Crna Punta mit Zementfabrik.
+  sections:
+  - sec-03-01-rabac-plomin
+- id: pl-rt-sveti-andrija-rabac
+  name: Rt Sveti Andrija (Rabac)
+  kind: Kap, Leuchtfeuer
+  short: Kap mit Leuchtfeuer 7 sm nördlich von Rt Crna Punta.
+  sections:
+  - sec-03-01-rabac-plomin
+- id: pl-rabac
+  name: Rabac
+  aliases:
+  - Luka Rabac
+  kind: Ort, Hafen
+  short: Badeort an geschützter Bucht SW von Rt Sveti Andrija.
+  sections:
+  - sec-03-01-rabac-plomin
+- id: pl-rijecki-zaljev
+  name: Riječki zaljev
+  aliases:
+  - Golf von Rijeka
+  kind: Gewässer
+  short: Weites Becken mit mehreren Häfen, drei Zufahrten.
+  sections:
+  - sec-03-02-opatija-rijeka
+  - sec-03-03-krk-nord
+  - sec-03-05-vinodolski-kanal
+- id: pl-kvarner
+  name: Kvarner
+  kind: Gewässer
+  short: Westlicher und breitester Kanal zum Riječki zaljev.
+  sections:
+  - sec-03-01-rabac-plomin
+  - sec-03-02-opatija-rijeka
+  - sec-03-06-cres
+  - sec-03-07-losinj-unije-susak
+- id: pl-kvarneric
+  name: Kvarnerić
+  kind: Gewässer
+  short: Mittlerer Kanal, führt durch die Srednja vrata.
+  sections:
+  - sec-03-02-opatija-rijeka
+  - sec-03-03-krk-nord
+  - sec-03-06-cres
+  - sec-03-09-senj-velebitkanal-nord
+- id: pl-velebitski-kanal
+  name: Velebitski kanal
+  kind: Kanal
+  short: Östlicher Zugang, schmal und dicht unter dem Festland.
+  sections:
+  - sec-03-02-opatija-rijeka
+  - sec-03-05-vinodolski-kanal
+  - sec-03-08-rab
+  - sec-03-09-senj-velebitkanal-nord
+- id: pl-vela-vrata
+  name: Vela Vrata
+  kind: Durchfahrt
+  short: Tiefe Durchfahrt zwischen Nordspitze von Cres und Festland, mit Verkehrstrennung.
+  sections:
+  - sec-03-02-opatija-rijeka
+- id: pl-rt-prestenice
+  name: Rt Prestenice
+  kind: Kap, Leuchtfeuer
+  short: Steiles Kap an der Ostseite der Vela Vrata, Leuchtturm 13 m.
+  sections:
+  - sec-03-02-opatija-rijeka
+- id: pl-rt-brestova
+  name: Rt Brestova
+  kind: Kap, Leuchtfeuer
+  short: Kap an der Westseite der Vela Vrata, 2,3 sm WNW von Rt Prestenice.
+  sections:
+  - sec-03-02-opatija-rijeka
+- id: pl-rijeka
+  name: Rijeka
+  aliases:
+  - Rijeka Luka
+  kind: Stadt, Hafen
+  short: Haupthafen am Nordufer des Riječki zaljev mit langem Wellenbrecher.
+  sections:
+  - sec-03-02-opatija-rijeka
+- id: pl-susacka-luka
+  name: Sušačka Luka
+  kind: Hafenteil
+  short: Hafenteil östlich des Haupthafens von Rijeka.
+  sections:
+  - sec-03-02-opatija-rijeka
+- id: pl-martinscica
+  name: Martinšćica
+  kind: Bucht, Werft
+  short: Werft in natürlicher Bucht 1,5 sm SO von Rijeka.
+  sections:
+  - sec-03-02-opatija-rijeka
+- id: pl-bakar
+  name: Bakar
+  aliases:
+  - Bakarski zaljev
+  kind: Bucht, Hafen
+  short: Fast geschlossene Bucht 6 sm OSO von Rijeka, Massengut- und Ölhafen.
+  sections:
+  - sec-03-02-opatija-rijeka
+- id: pl-rt-skrkovac
+  name: Rt Škrkovac
+  aliases:
+  - Urinj
+  kind: Kap, Ölterminal
+  short: Kap mit Ölterminal Urinj, 4,2 sm SO von Rijeka.
+  sections:
+  - sec-03-02-opatija-rijeka
+- id: pl-krk
+  name: Krk
+  aliases:
+  - Otok Krk
+  kind: Insel
+  short: Große Insel am Nordostende des Kvarnerić, höchster Punkt 569 m.
+  sections:
+  - sec-03-03-krk-nord
+  - sec-03-04-krk-sued
+  - sec-03-05-vinodolski-kanal
+  - sec-03-09-senj-velebitkanal-nord
+- id: pl-krk-bruecke
+  name: Krk-Brücke
+  kind: Brücke
+  short: Straßenbrücke von der Nordspitze von Krk zum Festland, 50 bzw. 60 m lichte Höhe.
+  sections:
+  - sec-03-03-krk-nord
+  - sec-03-05-vinodolski-kanal
+- id: pl-omisaljski-zaljev
+  name: Omišaljski zaljev
+  kind: Bucht, Ölterminal
+  short: Bucht an der Nordwestküste von Krk mit Ölterminal, 7 sm SO von Rijeka.
+  sections:
+  - sec-03-03-krk-nord
+- id: pl-omisalj
+  name: Omišalj
+  kind: Dorf, Landmarke
+  short: Dorf mit Glockenturm auf einem Hügel am Ende des Omišaljski zaljev.
+  sections:
+  - sec-03-03-krk-nord
+- id: pl-tenka-punta
+  name: Tenka Punta
+  kind: Halbinsel
+  short: Westseite des Omišaljski zaljev mit Tanklager.
+  sections:
+  - sec-03-03-krk-nord
+- id: pl-rt-zaglav-krk
+  name: Rt Zaglav (Krk)
+  aliases:
+  - Port Dina
+  - Uvala Sapan
+  - Uvala Sepen
+  kind: Kap, Terminal
+  short: Südliches Einfahrtskap der Uvala Sapan mit Terminal Port Dina, 2 sm südlich des Omišaljski zaljev.
+  sections:
+  - sec-03-03-krk-nord
+- id: pl-krk-stadt
+  name: Krk (Stadt)
+  aliases:
+  - Krčki zaljev
+  kind: Stadt, Hafen
+  short: Kleine Stadt am Ende des Krčki zaljev mit Kathedrale und kleinem Hafen.
+  sections:
+  - sec-03-04-krk-sued
+- id: pl-puntarska-draga
+  name: Puntarska draga
+  aliases:
+  - Punat
+  kind: Bucht
+  short: Fast geschlossenes Becken mit engem, flachem Zugang.
+  sections:
+  - sec-03-04-krk-sued
+- id: pl-bascanska-draga
+  name: Baščanska draga
+  kind: Bucht
+  short: Bucht an der Südostspitze von Krk zwischen Rt Škuljica und Rt Rebica.
+  sections:
+  - sec-03-04-krk-sued
+- id: pl-baska
+  name: Baška
+  kind: Ort, Hafen
+  short: Badeort am Ende der Baščanska draga.
+  sections:
+  - sec-03-04-krk-sued
+- id: pl-rt-skuljica
+  name: Rt Škuljica
+  kind: Kap, Leuchtfeuer
+  short: Westliches Einfahrtskap der Baščanska draga mit Leuchtfeuer.
+  sections:
+  - sec-03-04-krk-sued
+- id: pl-srednja-vrata
+  name: Srednja vrata
+  kind: Durchfahrt
+  short: Durchfahrt zwischen Cres und Krk, verbindet Kvarnerić und Riječki zaljev.
+  sections:
+  - sec-03-02-opatija-rijeka
+  - sec-03-04-krk-sued
+- id: pl-plavnik
+  name: Plavnik
+  kind: Insel
+  short: 194 m hohe Insel, die die Srednja vrata im Süden teilt.
+  sections:
+  - sec-03-04-krk-sued
+- id: pl-kanal-krusija
+  name: Kanal Krušija
+  kind: Durchfahrt
+  short: Empfohlener Weg westlich von Plavnik.
+  sections:
+  - sec-03-04-krk-sued
+- id: pl-sika-od-kormata
+  name: Sika od Kormata
+  kind: Untiefe
+  short: Untiefe mit 4,6 m östlich von Plavnik.
+  sections:
+  - sec-03-04-krk-sued
+- id: pl-sika-od-negrita
+  name: Sika od Negrita
+  kind: Untiefe
+  short: Untiefe mit 6,7 m östlich von Plavnik.
+  sections:
+  - sec-03-04-krk-sued
+- id: pl-plicina-but
+  name: Plićina But
+  kind: Untiefe
+  short: Untiefe mit 8,8 m nordöstlich von Plavnik.
+  sections:
+  - sec-03-04-krk-sued
+- id: pl-senjska-vrata
+  name: Senjska vrata
+  kind: Durchfahrt
+  short: Durchfahrt zwischen Südspitze von Krk und Prvić, an der engsten Stelle 0,4 sm.
+  sections:
+  - sec-03-04-krk-sued
+  - sec-03-09-senj-velebitkanal-nord
+- id: pl-vinodolski-kanal
+  name: Vinodolski kanal
+  kind: Kanal
+  short: 9 sm langer Kanal zwischen Krk und Festland.
+  sections:
+  - sec-03-03-krk-nord
+  - sec-03-05-vinodolski-kanal
+- id: pl-rt-silo
+  name: Rt Šilo
+  kind: Kap, Leuchtfeuer
+  short: Ende einer flachen Landzunge an der Ostseite von Krk, mit Leuchtfeuer.
+  sections:
+  - sec-03-05-vinodolski-kanal
+- id: pl-plic-konjska
+  name: Plić Konjska
+  kind: Untiefe
+  short: Untiefe mit 4,4 m etwa 0,5 sm SO von Rt Šilo.
+  sections:
+  - sec-03-05-vinodolski-kanal
+- id: pl-zaliv-soline
+  name: Zaliv Soline
+  kind: Bucht
+  short: Fast geschlossene Bucht 1,5 sm WNW von Rt Šilo.
+  sections:
+  - sec-03-05-vinodolski-kanal
+- id: pl-novi-vinodolski
+  name: Novi Vinodolski
+  kind: Ort, Hafen
+  short: Badeort mit hohem Glockenturm und kleinem Hafen.
+  sections:
+  - sec-03-05-vinodolski-kanal
+- id: pl-tihi-kanal
+  name: Tihi kanal
+  kind: Kanal
+  short: 3 sm langer, gewundener Kanal zwischen Festland und Nordostspitze von Krk.
+  sections:
+  - sec-03-03-krk-nord
+  - sec-03-05-vinodolski-kanal
+- id: pl-sveti-marko
+  name: Sveti Marko
+  kind: Insel
+  short: Kahles, helles Inselchen vor der Nordspitze von Krk unter der Krk-Brücke.
+  sections:
+  - sec-03-05-vinodolski-kanal
+- id: pl-cres
+  name: Cres
+  aliases:
+  - Otok Cres
+  kind: Insel
+  short: 35 sm lange Insel mit Bergkette, Westseite des Kvarnerić.
+  sections:
+  - sec-03-02-opatija-rijeka
+  - sec-03-04-krk-sued
+  - sec-03-06-cres
+  - sec-03-07-losinj-unije-susak
+- id: pl-cres-stadt
+  name: Cres (Stadt)
+  aliases:
+  - Luka Cres
+  kind: Stadt, Hafen
+  short: Badeort und Fischereizentrum am Ende der Luka Cres.
+  sections:
+  - sec-03-06-cres
+- id: pl-rt-jablanac-cres
+  name: Rt Jablanac (Cres)
+  kind: Kap
+  short: Nordspitze von Cres.
+  sections:
+  - sec-03-06-cres
+- id: pl-rt-pernat
+  name: Rt Pernat
+  kind: Kap
+  short: Auffälliges, steiles Kap an der Westküste von Cres.
+  sections:
+  - sec-03-06-cres
+- id: pl-brdo-helm
+  name: Brdo Helm
+  kind: Berg, Landmarke
+  short: 482 m, 5,5 sm SSO von Rt Pernat.
+  sections:
+  - sec-03-06-cres
+- id: pl-hrid-zaglav-cres
+  name: Hrid Zaglav (Cres)
+  kind: Fels, Leuchtfeuer
+  short: Felsen mit Leuchtfeuer auf einer Untiefe 2 sm SSW von Rt Pernat.
+  sections:
+  - sec-03-06-cres
+- id: pl-otocic-zeca
+  name: Otočić Zeča
+  kind: Insel, Leuchtfeuer
+  short: Helles, 65 m hohes Inselchen 1,5 sm vor der Westküste von Cres.
+  sections:
+  - sec-03-06-cres
+- id: pl-otocic-trstenik
+  name: Otočić Trstenik
+  kind: Insel, Leuchtfeuer
+  short: Inselchen mit 12 m hohem Leuchtturm 2,5 sm NO der Südostspitze von Cres.
+  sections:
+  - sec-03-06-cres
+- id: pl-otocic-oruda
+  name: Otočić Oruda
+  aliases:
+  - Oruda-Gruppe
+  kind: Inselgruppe
+  short: Größtes der weißlichen Inselchen auf einer Bank SO von Cres.
+  sections:
+  - sec-03-06-cres
+- id: pl-hrid-bik
+  name: Hrid Bik
+  kind: Fels
+  short: Fast überspülter Felsen 1,5 sm OSO von Oruda.
+  sections:
+  - sec-03-06-cres
+- id: pl-losinj
+  name: Lošinj
+  kind: Insel
+  short: Schmale, stark gegliederte Insel, von weitem wie drei Inseln.
+  sections:
+  - sec-03-07-losinj-unije-susak
+- id: pl-mali-losinj
+  name: Mali Lošinj
+  aliases:
+  - Luka Mali Lošinj
+  kind: Ort, Hafen
+  short: Badeort am Südostende einer der besten natürlichen Buchten der Nordadria.
+  sections:
+  - sec-03-07-losinj-unije-susak
+- id: pl-otocici-orjule
+  name: Otočići Orjule
+  kind: Inseln
+  short: Zwei helle Inselchen 0,8 sm östlich der Südostspitze von Lošinj.
+  sections:
+  - sec-03-07-losinj-unije-susak
+- id: pl-losinjski-kanal
+  name: Lošinjski kanal
+  kind: Kanal
+  short: 13 sm langer Kanal an der Ostseite von Lošinj.
+  sections:
+  - sec-03-07-losinj-unije-susak
+- id: pl-osorski-tjesnac
+  name: Osorski tjesnac
+  aliases:
+  - Osor
+  kind: Durchfahrt, Brücke
+  short: 12 m breite Enge mit Drehbrücke zwischen Lošinj und Cres.
+  sections:
+  - sec-03-07-losinj-unije-susak
+- id: pl-unije
+  name: Unije
+  kind: Insel, Dorf
+  short: Lange Insel mit Dorf und Fährhafen an der Westseite.
+  sections:
+  - sec-03-07-losinj-unije-susak
+- id: pl-rt-vnetak
+  name: Rt Vnetak
+  kind: Kap
+  short: Südwestkap von Unije, 7 sm NNW von Susak.
+  sections:
+  - sec-03-07-losinj-unije-susak
+- id: pl-rt-lokunji
+  name: Rt Lokunji
+  kind: Kap, Leuchtfeuer
+  short: Nordspitze von Unije mit Leuchtfeuer.
+  sections:
+  - sec-03-07-losinj-unije-susak
+- id: pl-rt-arbit
+  name: Rt Arbit
+  kind: Kap
+  short: Südspitze von Unije mit Riff und Bake.
+  sections:
+  - sec-03-07-losinj-unije-susak
+- id: pl-otocici-srakane
+  name: Otočići Srakane
+  aliases:
+  - Hrid Silo
+  kind: Inseln, Leuchtfeuer
+  short: Zwei schmale Inselchen SO von Unije, Leuchtfeuer auf Hrid Silo.
+  sections:
+  - sec-03-07-losinj-unije-susak
+- id: pl-unijski-kanal
+  name: Unijski kanal
+  kind: Kanal
+  short: Geschützter Kanal zwischen Unije/Srakane und Lošinj.
+  sections:
+  - sec-03-07-losinj-unije-susak
+- id: pl-susak
+  name: Susak
+  kind: Insel, Dorf, Leuchtfeuer
+  short: Äußere Insel vor dem Kvarner mit Leuchtfeuer auf dem Gipfel.
+  sections:
+  - sec-03-07-losinj-unije-susak
+- id: pl-hrid-galiola
+  name: Hrid Galiola
+  kind: Fels, Leuchtfeuer
+  short: Flacher Felsen mit 19 m hohem Leuchtturm an der Einfahrt in den Kvarner.
+  sections:
+  - sec-03-07-losinj-unije-susak
+- id: pl-rab
+  name: Rab
+  aliases:
+  - Otok Rab
+  kind: Insel
+  short: Stark gegliederte Insel mit Hügelkette, 410 m mit Fernsehmast.
+  sections:
+  - sec-03-08-rab
+  - sec-03-09-senj-velebitkanal-nord
+- id: pl-rab-stadt
+  name: Rab (Stadt)
+  kind: Stadt, Hafen
+  short: Badeort auf kleiner Halbinsel an der Westseite mit Kaihafen.
+  sections:
+  - sec-03-08-rab
+- id: pl-dolin
+  name: Dolin
+  aliases:
+  - Barbatski kanal
+  kind: Insel
+  short: Steile, schmale Insel parallel zur Südwestküste von Rab.
+  sections:
+  - sec-03-08-rab
+- id: pl-rt-kalifront
+  name: Rt Kalifront
+  kind: Kap, Leuchtfeuer
+  short: Breite, flache, bewaldete Westspitze von Rab.
+  sections:
+  - sec-03-08-rab
+- id: pl-supetarska-draga
+  name: Supetarska draga
+  kind: Bucht
+  short: Gut geschützte Bucht im Nordwesten von Rab.
+  sections:
+  - sec-03-08-rab
+- id: pl-lopar
+  name: Lopar
+  kind: Ort, Hafen
+  short: Badeort mit Bootshafen im Nordosten von Rab.
+  sections:
+  - sec-03-08-rab
+- id: pl-rt-glavina
+  name: Rt Glavina
+  kind: Kap
+  short: Südostspitze von Rab, 1 sm vom Festland.
+  sections:
+  - sec-03-08-rab
+- id: pl-jablanac
+  name: Jablanac
+  kind: Ort, Hafen
+  short: Kleine Stadt mit Fährhafen an der Einfahrt in den nördlichen Velebitski kanal.
+  sections:
+  - sec-03-09-senj-velebitkanal-nord
+- id: pl-rt-stokic
+  name: Rt Stokić
+  kind: Kap, Leuchtfeuer
+  short: Kap mit Leuchtfeuer dicht nördlich des Hafens Jablanac.
+  sections:
+  - sec-03-09-senj-velebitkanal-nord
+- id: pl-goli
+  name: Goli
+  aliases:
+  - Goli otok
+  kind: Insel
+  short: Kahle, steile Insel 9 sm NNW von Jablanac.
+  sections:
+  - sec-03-09-senj-velebitkanal-nord
+- id: pl-sveti-grgur
+  name: Sveti Grgur
+  kind: Insel
+  short: 225 m hohe, kahle Insel nordwestlich von Goli.
+  sections:
+  - sec-03-09-senj-velebitkanal-nord
+- id: pl-rapski-kanal
+  name: Rapski kanal
+  kind: Kanal
+  short: Tiefer, stellenweise enger Kanal zwischen Sveti Grgur und Rab.
+  sections:
+  - sec-03-08-rab
+  - sec-03-09-senj-velebitkanal-nord
+- id: pl-prvic
+  name: Prvić
+  kind: Insel
+  short: 357 m hohe, kahle Insel, Leuchtfeuer auf Rt Stražica.
+  sections:
+  - sec-03-09-senj-velebitkanal-nord
+- id: pl-senj
+  name: Senj
+  aliases:
+  - Luka Senj
+  kind: Stadt, Hafen
+  short: Stadt am Ausgang einer Schlucht mit Burgruine und kleinem Hafen.
+  sections:
+  - sec-03-09-senj-velebitkanal-nord
+- id: pl-otocic-zecevo
+  name: Otočić Zečevo
+  kind: Insel
+  short: 12 m hohes Inselchen im Fahrwasser 2,7 sm westlich von Senj.
+  sections:
+  - sec-03-09-senj-velebitkanal-nord
+- id: pl-pag
+  name: Pag
+  aliases:
+  - Otok Pag
+  kind: Insel
+  short: Lange, schmale, zerrissene Insel an der Südwestseite des südlichen Velebitski kanal.
+  sections:
+  - sec-04-01-pag
+  - sec-04-02-velebitkanal-sued-novigradsko-more
+- id: pl-sveti-vid-pag
+  name: Sveti Vid (Pag)
+  kind: Berg, Landmarke
+  short: Höchster Punkt von Pag, 349 m, mit auffälliger Kapelle nahe der Inselmitte.
+  sections:
+  - sec-04-01-pag
+- id: pl-paski-zaljev
+  name: Paški zaljev
+  kind: Bucht
+  short: Große, gut geschützte Bucht an der Ostseite von Pag.
+  sections:
+  - sec-04-01-pag
+- id: pl-rt-kristofor
+  name: Rt Kristofor
+  kind: Kap, Leuchtfeuer
+  short: Steiles Kap mit Leuchtfeuer an der Einfahrt in den Paški zaljev.
+  sections:
+  - sec-04-01-pag
+- id: pl-pag-stadt
+  name: Pag (Stadt)
+  kind: Stadt, Hafen
+  short: Kleine Stadt im Südteil des Paški zaljev mit kleinem Hafen, 4 m.
+  sections:
+  - sec-04-01-pag
+- id: pl-rt-deda
+  name: Rt Deda
+  kind: Kap, Leuchtfeuer
+  short: Nordostkap der Uvala Stara Novalja mit Leuchtfeuer.
+  sections:
+  - sec-04-01-pag
+- id: pl-stara-novalja
+  name: Stara Novalja
+  aliases:
+  - Uvala Stara Novalja
+  kind: Bucht, Dorf, Fährhafen
+  short: Tiefe, leicht zugängliche Bucht mit kleinem Fährhafen.
+  sections:
+  - sec-04-01-pag
+- id: pl-rt-lun
+  name: Rt Lun
+  kind: Kap
+  short: Schmale Nordwestspitze von Pag mit Kapellenruine.
+  sections:
+  - sec-04-01-pag
+- id: pl-plic-plitvac
+  name: Plić Plitvac
+  kind: Untiefe
+  short: Äußere Gefahr vor Rt Lun, 7,1 m, 0,6 sm westlich.
+  sections:
+  - sec-04-01-pag
+- id: pl-dolfin
+  name: Dolfin
+  kind: Insel, Leuchtfeuer
+  short: Inselchen mit Leuchtfeuer 2 sm WSW von Rt Lun, größtes einer Kette nach NW.
+  sections:
+  - sec-04-01-pag
+- id: pl-paski-kanal
+  name: Paški kanal
+  kind: Kanal
+  short: Tiefer Kanal zwischen dem Nordwestende von Pag und Rab.
+  sections:
+  - sec-04-01-pag
+- id: pl-velebitski-kanal-sued
+  name: Velebitski kanal (Süd)
+  aliases:
+  - Planinski kanal
+  kind: Kanal
+  short: Südteil des Velebitski kanal von der Ljubačka vrata bis zum Novsko ždrilo.
+  sections:
+  - sec-04-01-pag
+  - sec-04-02-velebitkanal-sued-novigradsko-more
+- id: pl-otocici-razanci
+  name: Otočići Ražanci
+  aliases:
+  - Ražanac Veli
+  kind: Inseln, Leuchtfeuer
+  short: Drei flache Inselchen auf einer Bank mitten im Kanal, Leuchtfeuer auf Ražanac Veli.
+  sections:
+  - sec-04-02-velebitkanal-sued-novigradsko-more
+- id: pl-ljubacka-vrata
+  name: Ljubačka vrata
+  kind: Durchfahrt, Brücke
+  short: Enge, tiefe Durchfahrt zwischen Südende von Pag und Festland, Brücke 35 m.
+  sections:
+  - sec-04-01-pag
+  - sec-04-02-velebitkanal-sued-novigradsko-more
+- id: pl-ninsko-ljubacki-kanal
+  name: Ninsko-Ljubački kanal
+  kind: Kanal
+  short: Gewundener Kanal durch die Buchten der Südostküste von Pag und des Festlands.
+  sections:
+  - sec-04-02-velebitkanal-sued-novigradsko-more
+- id: pl-rt-prutna
+  name: Rt Prutna
+  kind: Kap, Leuchtfeuer
+  short: Südspitze von Pag mit Leuchtfeuer.
+  sections:
+  - sec-04-02-velebitkanal-sued-novigradsko-more
+- id: pl-kanal-nove-povljane
+  name: Kanal Nove Povljane
+  kind: Kanal
+  short: Kanal zwischen Vir und dem Südostende von Pag in den Ninski zaljev.
+  sections:
+  - sec-04-02-velebitkanal-sued-novigradsko-more
+- id: pl-novsko-zdrilo
+  name: Novsko ždrilo
+  aliases:
+  - Maslenički kanal
+  kind: Durchfahrt, Brücke
+  short: 2 sm langer Kanal ins Novigradsko more, Brücke 77 m am Südende.
+  sections:
+  - sec-04-02-velebitkanal-sued-novigradsko-more
+- id: pl-maslenica
+  name: Maslenica
+  kind: Hafen
+  short: Kleiner Bauxithafen am Nordostufer der Südausfahrt des Novsko ždrilo.
+  sections:
+  - sec-04-02-velebitkanal-sued-novigradsko-more
+- id: pl-novigradsko-more
+  name: Novigradsko more
+  kind: Bucht
+  short: Von Land umschlossene Bucht am Südende des Novsko ždrilo.
+  sections:
+  - sec-04-02-velebitkanal-sued-novigradsko-more
+- id: pl-obrovac
+  name: Obrovac
+  aliases:
+  - Zrmanja
+  kind: Ort, Fluss
+  short: Ort an der Zrmanja, 6 sm oberhalb der Mündung.
+  sections:
+  - sec-04-02-velebitkanal-sued-novigradsko-more
+- id: pl-novigrad-dalmatien
+  name: Novigrad (Dalmatien)
+  aliases:
+  - Luka Novigrad
+  kind: Ort, Hafen
+  short: Kleiner Ort mit Hafen am Südende des Novigradsko more.
+  sections:
+  - sec-04-02-velebitkanal-sued-novigradsko-more
+- id: pl-karinsko-more
+  name: Karinsko more
+  aliases:
+  - Karinsko ždrilo
+  kind: Bucht
+  short: Geschlossenes Becken, erreichbar durch das enge Karinsko ždrilo.
+  sections:
+  - sec-04-02-velebitkanal-sued-novigradsko-more
+- id: pl-kvarnericka-vrata
+  name: Kvarnerićka vrata
+  kind: Durchfahrt
+  short: 5 sm breiter Zugang von See in den Mali Kvarnerić.
+  sections:
+  - sec-04-03-olib-silba-premuda-molat
+- id: pl-hrid-grujica
+  name: Hrid Grujica
+  kind: Fels, Leuchtfeuer
+  short: Felsen mit Leuchtfeuer auf 15 m hohem Turm mitten in den Kvarnerićka vrata.
+  sections:
+  - sec-04-03-olib-silba-premuda-molat
+- id: pl-veli-brak-silba
+  name: Veli Brak (Silba)
+  kind: Untiefe, Bake
+  short: Felsgrund mit 2 m und befeuerter Bake 3,2 sm NO von Grujica.
+  sections:
+  - sec-04-03-olib-silba-premuda-molat
+- id: pl-silba
+  name: Silba
+  kind: Insel, Dorf, Hafen
+  short: Flache Insel mit Dorf über die ganze Breite und Häfen an beiden Küsten.
+  sections:
+  - sec-04-03-olib-silba-premuda-molat
+- id: pl-olib
+  name: Olib
+  kind: Insel, Dorf, Hafen
+  short: Flache Insel mit Oliven, Dorf und kleinem Hafen an der Westseite.
+  sections:
+  - sec-04-03-olib-silba-premuda-molat
+- id: pl-plic-morovnik
+  name: Plić Morovnik
+  kind: Untiefe
+  short: Äußere Gefahr NW von Olib, 4,6 m.
+  sections:
+  - sec-04-03-olib-silba-premuda-molat
+- id: pl-planik
+  name: Planik
+  kind: Insel
+  short: Kleine buschbewachsene Insel NO des Südendes von Olib.
+  sections:
+  - sec-04-03-olib-silba-premuda-molat
+- id: pl-olipski-kanal
+  name: Olipski kanal
+  kind: Kanal
+  short: Tiefer Kanal zwischen Silba und Olib.
+  sections:
+  - sec-04-03-olib-silba-premuda-molat
+- id: pl-silbanski-kanal
+  name: Silbanski kanal
+  kind: Kanal
+  short: Kanal zwischen Premuda und Silba.
+  sections:
+  - sec-04-03-olib-silba-premuda-molat
+- id: pl-premuda
+  name: Premuda
+  kind: Insel
+  short: Schmale, abgerundete Insel, 88 m, von weitem schwer zu erkennen.
+  sections:
+  - sec-04-03-olib-silba-premuda-molat
+- id: pl-skarda
+  name: Škarda
+  aliases:
+  - Škardska vrata
+  kind: Insel
+  short: Hügelige Insel, 102 m, von Ist durch die enge Škardska vrata getrennt.
+  sections:
+  - sec-04-03-olib-silba-premuda-molat
+- id: pl-premudska-vrata
+  name: Premudska vrata
+  kind: Durchfahrt
+  short: Durchfahrt zwischen Škarda und Premuda mit Schwelle.
+  sections:
+  - sec-04-03-olib-silba-premuda-molat
+- id: pl-ist
+  name: Ist
+  kind: Insel, Dorf, Hafen
+  short: Stark gegliederte Insel mit Hafen am Ende der Široka-Bucht.
+  sections:
+  - sec-04-03-olib-silba-premuda-molat
+- id: pl-molat
+  name: Molat
+  aliases:
+  - Brguljski zaljev
+  kind: Insel, Dorf
+  short: Insel an der Nordseite des Prolaz Maknare, Dorf mit kleinem Hafen.
+  sections:
+  - sec-04-03-olib-silba-premuda-molat
+  - sec-04-06-dugi-otok-telascica
+- id: pl-tramerka
+  name: Tramerka
+  kind: Insel
+  short: 51 m hohes Inselchen mit Doppelbuckel vor der Westseite von Molat.
+  sections:
+  - sec-04-03-olib-silba-premuda-molat
+- id: pl-rt-bonaster
+  name: Rt Bonaster
+  kind: Kap, Leuchtfeuer
+  short: Südwestspitze von Molat mit Leuchtfeuer.
+  sections:
+  - sec-04-03-olib-silba-premuda-molat
+  - sec-04-06-dugi-otok-telascica
+- id: pl-zadarski-kanal
+  name: Zadarski kanal
+  kind: Kanal
+  short: Zufahrt nach Zadar, Fortsetzung des Pašmanski kanal nach Norden.
+  sections:
+  - sec-04-04-zadar
+  - sec-04-05-ugljan-pasman
+- id: pl-rt-skala
+  name: Rt Skala
+  kind: Kap
+  short: Flaches, felsiges Nordosteinfahrtskap des Zadarski kanal.
+  sections:
+  - sec-04-04-zadar
+- id: pl-rt-radman
+  name: Rt Radman
+  kind: Kap, Leuchtfeuer
+  short: Auffälliges, bewaldetes Kap mit Leuchtfeuer 1 sm SO von Rt Skala.
+  sections:
+  - sec-04-04-zadar
+- id: pl-otocic-osljak
+  name: Otočić Ošljak
+  kind: Insel, Leuchtfeuer
+  short: Kegelförmiges, bewaldetes Inselchen 1,8 sm SW von Zadar.
+  sections:
+  - sec-04-04-zadar
+- id: pl-bokanjac
+  name: Bokanjac
+  kind: Hügel, Landmarke
+  short: Bewachsener Hügel 1,5 sm NO von Zadar.
+  sections:
+  - sec-04-04-zadar
+- id: pl-zadar
+  name: Zadar
+  aliases:
+  - Luka Zadar
+  kind: Stadt, Hafen
+  short: Stadt auf einer Halbinsel mit altem Hafen hinter einem Wellenbrecher.
+  sections:
+  - sec-04-04-zadar
+  - sec-04-05-ugljan-pasman
+- id: pl-luka-gazenica
+  name: Luka Gaženica
+  kind: Hafen
+  short: Neuer Tiefwasserhafen 2,5 sm SO von Zadar.
+  sections:
+  - sec-04-04-zadar
+- id: pl-sidriste-zaton
+  name: Sidrište Zaton
+  kind: Ankerplatz
+  short: Kleine Bucht zwischen Rt Skala und Rt Artić.
+  sections:
+  - sec-04-04-zadar
+- id: pl-rt-artic
+  name: Rt Artić
+  kind: Kap
+  short: Kap 4,5 sm NNW von Rt Skala mit befeuerter Tonne.
+  sections:
+  - sec-04-04-zadar
+- id: pl-vir
+  name: Vir
+  kind: Insel, Leuchtfeuer
+  short: Insel mit kahlem Doppelgipfel, 112 m, Leuchtfeuer an der Südwestseite.
+  sections:
+  - sec-04-02-velebitkanal-sued-novigradsko-more
+  - sec-04-04-zadar
+- id: pl-privlacki-zaton
+  name: Privlački zaton
+  aliases:
+  - Rt Kozjak
+  kind: Bucht
+  short: Bucht zwischen Rt Artić und Rt Kozjak unter dem Südufer von Vir.
+  sections:
+  - sec-04-04-zadar
+- id: pl-privlacki-gaz
+  name: Privlački gaz
+  kind: Kanal, Brücke
+  short: 27 m breiter Bootskanal zwischen Vir und Festland, Brücke 9 m.
+  sections:
+  - sec-04-04-zadar
+- id: pl-ugljan
+  name: Ugljan
+  kind: Insel
+  short: Lange, schmale Insel vor Zadar.
+  sections:
+  - sec-04-05-ugljan-pasman
+- id: pl-pasman
+  name: Pašman
+  kind: Insel
+  short: Lange, schmale Insel südöstlich von Ugljan.
+  sections:
+  - sec-04-05-ugljan-pasman
+- id: pl-pasmanski-kanal
+  name: Pašmanski kanal
+  kind: Kanal
+  short: Üblicher Weg mittelgroßer Schiffe nach Zadar, voller Inseln und Untiefen.
+  sections:
+  - sec-04-05-ugljan-pasman
+  - sec-04-08-murter-vodice
+- id: pl-otocic-ostarije
+  name: Otočić Ostarije
+  kind: Insel, Bake
+  short: Inselchen dicht vor dem Festland mit befeuerter Bake SW davon.
+  sections:
+  - sec-04-05-ugljan-pasman
+- id: pl-babac
+  name: Babac
+  kind: Insel
+  short: Größte Insel im Pašmanski kanal, teilt ihn in zwei Durchfahrten.
+  sections:
+  - sec-04-05-ugljan-pasman
+- id: pl-biograd
+  name: Biograd na Moru
+  aliases:
+  - Biograd
+  kind: Stadt, Hafen
+  short: Stadt an der Nordostseite des Pašmanski kanal, 2 sm NW von Ostarije.
+  sections:
+  - sec-04-05-ugljan-pasman
+- id: pl-otocic-komornik
+  name: Otočić Komornik
+  kind: Insel
+  short: Inselchen 3 sm NW von Biograd.
+  sections:
+  - sec-04-05-ugljan-pasman
+- id: pl-rt-podvara
+  name: Rt Podvara
+  kind: Kap
+  short: Kap im Pašmanski kanal, südlich davon Fahrverbot über 500 BRZ.
+  sections:
+  - sec-04-05-ugljan-pasman
+- id: pl-prolaz-zdrelac
+  name: Prolaz Ždrelac
+  kind: Durchfahrt, Brücke
+  short: Enge Durchfahrt zwischen Ugljan und Pašman, 4 m, Brücke 18 m.
+  sections:
+  - sec-04-05-ugljan-pasman
+- id: pl-sveti-mihovil-ugljan
+  name: Sveti Mihovil (Ugljan)
+  kind: Kastell, Landmarke
+  short: Kastell mit Signalstation am Südhang von Ugljan.
+  sections:
+  - sec-04-05-ugljan-pasman
+- id: pl-rivanjski-kanal
+  name: Rivanjski kanal
+  kind: Kanal
+  short: Kanal zwischen Rivanj und Sestrunj.
+  sections:
+  - sec-04-05-ugljan-pasman
+- id: pl-rivanj
+  name: Rivanj
+  aliases:
+  - Rt Zanavin
+  kind: Insel
+  short: Kleine Insel zwischen Ugljan und Sestrunj.
+  sections:
+  - sec-04-05-ugljan-pasman
+- id: pl-otocici-tri-sestrice
+  name: Otočići Tri Sestrice
+  kind: Inseln
+  short: Inselchen bis 2 sm NW von Rt Zanavin.
+  sections:
+  - sec-04-05-ugljan-pasman
+- id: pl-plicina-sajda
+  name: Plićina Sajda
+  kind: Untiefe, Bake
+  short: Steiler Felsgrund mit 4,5 m und befeuerter Bake NNE von Rivanj.
+  sections:
+  - sec-04-05-ugljan-pasman
+- id: pl-dugi-otok
+  name: Dugi otok
+  aliases:
+  - Vela Straža
+  kind: Insel
+  short: Kette aschgrauer, felsiger Hügel, höchster Punkt Vela Straža, 338 m.
+  sections:
+  - sec-04-06-dugi-otok-telascica
+  - sec-04-07-kornaten
+- id: pl-rt-veli-rat
+  name: Rt Veli Rat
+  kind: Kap, Leuchtfeuer
+  short: Nordwestspitze von Dugi otok mit 41 m hohem Leuchtturm.
+  sections:
+  - sec-04-06-dugi-otok-telascica
+- id: pl-srednji-kanal
+  name: Srednji kanal
+  kind: Kanal
+  short: Tiefer, wenig benutzter Kanal zwischen Dugi otok und Ugljan/Pašman.
+  sections:
+  - sec-04-05-ugljan-pasman
+  - sec-04-06-dugi-otok-telascica
+- id: pl-otocic-kosara
+  name: Otočić Košara
+  kind: Insel, Leuchtfeuer
+  short: Steiles gelbliches Inselchen mit Leuchtfeuer am Südende des Srednji kanal.
+  sections:
+  - sec-04-06-dugi-otok-telascica
+- id: pl-hrid-galijolica
+  name: Hrid Galijolica
+  kind: Fels, Leuchtfeuer
+  short: 1 m hoher Felsen mit Leuchtfeuer 1,5 sm SW von Košara.
+  sections:
+  - sec-04-06-dugi-otok-telascica
+- id: pl-iz
+  name: Iž
+  aliases:
+  - Sit
+  kind: Insel
+  short: Größte Insel an der Südwestseite des Srednji kanal.
+  sections:
+  - sec-04-06-dugi-otok-telascica
+- id: pl-prolaz-maknare
+  name: Prolaz Maknare
+  kind: Durchfahrt
+  short: Durchfahrt vor dem Nordende von Dugi otok ins Virsko more.
+  sections:
+  - sec-04-03-olib-silba-premuda-molat
+  - sec-04-06-dugi-otok-telascica
+- id: pl-otocic-golac
+  name: Otočić Golac
+  kind: Insel, Leuchtfeuer
+  short: Inselchen mit Leuchtfeuer 0,7 sm SSO von Rt Bonaster.
+  sections:
+  - sec-04-06-dugi-otok-telascica
+- id: pl-velo-zaplo
+  name: Velo Zaplo
+  aliases:
+  - Tun Veli
+  - Tun Mali
+  kind: Enge
+  short: Enge zwischen Tun Veli und Tun Mali, 2,5 sm östlich von Golac.
+  sections:
+  - sec-04-06-dugi-otok-telascica
+- id: pl-otocic-vrtlac
+  name: Otočić Vrtlac
+  aliases:
+  - Rt Križ
+  - Sestrunj
+  kind: Insel, Leuchtfeuer
+  short: Inselchen am Ostende des Prolaz Maknare gegenüber Rt Križ auf Sestrunj.
+  sections:
+  - sec-04-06-dugi-otok-telascica
+- id: pl-telascica
+  name: Telašćica
+  aliases:
+  - Luka Telašćica
+  kind: Bucht, Naturpark
+  short: 4 sm lange Bucht am Südende von Dugi otok, einer der besten Ankerplätze der Adria.
+  sections:
+  - sec-04-06-dugi-otok-telascica
+- id: pl-rt-vidilica
+  name: Rt Vidilica
+  aliases:
+  - Aba Vela
+  kind: Kap
+  short: Südostspitze von Dugi otok an der Einfahrt in die Telašćica.
+  sections:
+  - sec-04-06-dugi-otok-telascica
+- id: pl-otocici-sestrice-telascica
+  name: Otočići Sestrice (Telašćica)
+  kind: Inseln, Leuchtfeuer
+  short: Zwei Inselchen 0,8 sm SO von Rt Vidilica, Leuchtturm 26 m.
+  sections:
+  - sec-04-06-dugi-otok-telascica
+- id: pl-otocic-korotan
+  name: Otočić Korotan
+  kind: Insel, Ankerplatz
+  short: Inselchen 1,2 sm in der Telašćica mit Ankerplatz für große Schiffe.
+  sections:
+  - sec-04-06-dugi-otok-telascica
+- id: pl-kornat
+  name: Kornat
+  aliases:
+  - Kornaten
+  kind: Insel, Nationalpark
+  short: Insel mit auffälligen Gipfeln SO von Dugi otok, umgeben vom Kornaten-Archipel.
+  sections:
+  - sec-04-07-kornaten
+- id: pl-prolaz-proversa
+  name: Prolaz Proversa
+  kind: Durchfahrt
+  short: Enge Durchfahrt zwischen Dugi otok und Kornat, nur für kleine Fahrzeuge.
+  sections:
+  - sec-04-07-kornaten
+- id: pl-zirje
+  name: Žirje
+  kind: Insel
+  short: Insel an der Südseite des Žirjanski kanal.
+  sections:
+  - sec-04-07-kornaten
+  - sec-04-08-murter-vodice
+- id: pl-zirjanski-kanal
+  name: Žirjanski kanal
+  aliases:
+  - Kakan
+  kind: Kanal
+  short: Tiefer, freier Kanal zwischen Žirje und Kakan.
+  sections:
+  - sec-04-08-murter-vodice
+- id: pl-otocic-hrbosnjak
+  name: Otočić Hrbošnjak
+  kind: Insel, Leuchtfeuer
+  short: Inselchen mit Leuchtfeuer mitten in der Südosteinfahrt des Žirjanski kanal.
+  sections:
+  - sec-04-08-murter-vodice
+- id: pl-plicina-cavlin
+  name: Plićina Čavlin
+  kind: Untiefe
+  short: Untiefe mit 1,8 m im Nordwestende des Žirjanski kanal.
+  sections:
+  - sec-04-08-murter-vodice
+- id: pl-vrgadski-kanal
+  name: Vrgadski kanal
+  aliases:
+  - Vrgada
+  - Otočić Obun
+  kind: Kanal
+  short: 7 sm langer Kanal zwischen Murter und Vrgada, Hauptweg von Süden nach Zadar.
+  sections:
+  - sec-04-08-murter-vodice
+- id: pl-otocic-prisnjak
+  name: Otočić Prišnjak
+  kind: Insel, Leuchtfeuer
+  short: Inselchen mit 15 m hohem Leuchtturm an der Südeinfahrt des Vrgadski kanal.
+  sections:
+  - sec-04-08-murter-vodice
+- id: pl-murter
+  name: Murter
+  kind: Insel, Ort
+  short: Insel zwischen Vrgadski kanal und Pirovački zaljev.
+  sections:
+  - sec-04-08-murter-vodice
+- id: pl-pirovacki-zaljev
+  name: Pirovački zaljev
+  kind: Bucht
+  short: Fast geschlossene Bucht zwischen Murter und Festland.
+  sections:
+  - sec-04-08-murter-vodice
+- id: pl-otocic-artica
+  name: Otočić Artica
+  kind: Insel, Leuchtfeuer
+  short: Inselchen mit Leuchtfeuer am Zufahrtsweg, 2,8 sm NW von Prišnjak.
+  sections:
+  - sec-04-08-murter-vodice
+- id: pl-pirovac
+  name: Pirovac
+  kind: Dorf, Hafen
+  short: Dorf mit kleinem Hafen am Nordostufer des Pirovački zaljev.
+  sections:
+  - sec-04-08-murter-vodice
+- id: pl-sibenski-kanal
+  name: Šibenski kanal
+  aliases:
+  - Otočić Dvainka
+  - Rt Rat
+  kind: Kanal
+  short: Direkter Weg von Süden nach Šibenik zwischen Zlarin und Dvainka.
+  sections:
+  - sec-04-09-sibenik-krka
+- id: pl-zlarinski-kanal
+  name: Zlarinski kanal
+  aliases:
+  - Komorica
+  kind: Kanal
+  short: Tiefer, freier Kanal entlang der Südwestseite von Zlarin.
+  sections:
+  - sec-04-09-sibenik-krka
+- id: pl-zlarin
+  name: Zlarin
+  kind: Insel
+  short: Insel vor Šibenik mit Eisenkreuz auf dem Gipfel.
+  sections:
+  - sec-04-09-sibenik-krka
+- id: pl-sibenska-vrata
+  name: Šibenska vrata
+  kind: Durchfahrt
+  short: Mittlere, engere Durchfahrt am Nordende von Zlarin.
+  sections:
+  - sec-04-09-sibenik-krka
+- id: pl-kanal-sveti-ante
+  name: Kanal Sveti Ante
+  aliases:
+  - Rt Jadrija
+  - Sveti Nikola
+  - Hrid Ročni
+  kind: Kanal
+  short: Gewundener, enger, tiefer Kanal zwischen Felswänden ins Becken von Šibenik.
+  sections:
+  - sec-04-09-sibenik-krka
+- id: pl-sibenik
+  name: Šibenik
+  aliases:
+  - Luka Šibenik
+  kind: Stadt, Hafen
+  short: Stadt wie ein Amphitheater an der Ostseite eines langen, schmalen Beckens.
+  sections:
+  - sec-04-09-sibenik-krka
+- id: pl-krka
+  name: Krka
+  aliases:
+  - Skradin
+  kind: Fluss, Nationalpark
+  short: Fluss, der ins Becken von Šibenik mündet und den ständigen Strom erzeugt.
+  sections:
+  - sec-04-09-sibenik-krka
+- id: pl-rt-movar
+  name: Rt Movar
+  kind: Kap
+  short: Runder, hügeliger Vorsprung 4,5 sm NW der Westeinfahrt in den Drvenički kanal.
+  sections:
+  - sec-04-10-primosten-rogoznica
+- id: pl-hrid-mulo
+  name: Hrid Mulo
+  kind: Fels, Leuchtfeuer
+  short: Felsinselchen mit 18 m hohem Leuchtturm 1,5 sm WNW von Rt Movar.
+  sections:
+  - sec-04-10-primosten-rogoznica
+- id: pl-plic-veli-brak-mulo
+  name: Plić Veli Brak (Mulo)
+  kind: Untiefe, Tonne
+  short: Untiefe mit 4,5 m etwa 1 sm NNW von Hrid Mulo.
+  sections:
+  - sec-04-10-primosten-rogoznica
+- id: pl-svilan
+  name: Svilan
+  kind: Insel
+  short: 36 m hohe Insel 2 sm NW von Hrid Mulo.
+  sections:
+  - sec-04-10-primosten-rogoznica
+- id: pl-smokvica-vela
+  name: Smokvica Vela
+  kind: Insel
+  short: Insel 0,5 sm NW von Rt Movar.
+  sections:
+  - sec-04-10-primosten-rogoznica
+- id: pl-rt-konj
+  name: Rt Konj
+  kind: Kap
+  short: Nordwestspitze eines Vorsprungs 0,6 sm N von Rt Movar.
+  sections:
+  - sec-04-10-primosten-rogoznica
+- id: pl-luka-rogoznica
+  name: Luka Rogoznica
+  aliases:
+  - Rogoznica
+  - Rt Gradina
+  kind: Bucht, Ort, Hafen
+  short: Von Land umschlossene Bucht, geteilt von der Insel Rogoznica.
+  sections:
+  - sec-04-10-primosten-rogoznica
+- id: pl-rt-kremik
+  name: Rt Kremik
+  kind: Kap, Leuchtfeuer
+  short: Steiles Kap mit 8 m hohem Leuchtturm 4,3 sm NNW von Rt Movar.
+  sections:
+  - sec-04-10-primosten-rogoznica
+- id: pl-luka-peles
+  name: Luka Peleš
+  aliases:
+  - Marina Kremik
+  kind: Bucht, Marina
+  short: Bucht 1 sm S von Rt Kremik mit großer Marina im Nordarm.
+  sections:
+  - sec-04-10-primosten-rogoznica
+- id: pl-primosten
+  name: Primošten
+  aliases:
+  - Luka Primošten
+  - Rt Sela
+  kind: Ort, Hafen
+  short: Badeort mit auffälligem Kirchturm und kleinem Hafen.
+  sections:
+  - sec-04-10-primosten-rogoznica
+- id: pl-otocic-lukomjak
+  name: Otočić Lukomjak
+  kind: Insel
+  short: 23 m hohes Inselchen 2 sm W von Rt Kremik, äußerste Gefahr.
+  sections:
+  - sec-04-10-primosten-rogoznica
+- id: pl-otocic-blitvenica
+  name: Otočić Blitvenica
+  kind: Insel, Leuchtfeuer
+  short: Äußerstes Inselchen vor Šibenik mit 21 m hohem Leuchtturm.
+  sections:
+  - sec-04-10-primosten-rogoznica
+- id: pl-rt-ploca
+  name: Rt Ploča
+  kind: Kap, Leuchtfeuer
+  short: Steiles Kap aus weißlichem Fels mit Leuchtfeuer und Kapellenruine, 1 sm SO von Rt Movar.
+  sections:
+  - sec-05-01-trogir-ciovo
+- id: pl-otocic-melevrin
+  name: Otočić Melevrin
+  kind: Insel
+  short: Inselchen 0,5 sm OSO von Rt Ploča, an dem die See oft bricht.
+  sections:
+  - sec-05-01-trogir-ciovo
+- id: pl-otocic-arkandel
+  name: Otočić Arkanđel
+  kind: Insel
+  short: 72 m hohes Inselchen mit Ruine an der Westeinfahrt des Drvenički kanal.
+  sections:
+  - sec-05-01-trogir-ciovo
+- id: pl-otocic-muljica
+  name: Otočić Muljica
+  aliases:
+  - Hridi Muljica
+  kind: Insel, Leuchtfeuer
+  short: Inselchen mit Leuchtfeuer 0,4 sm westlich von Arkanđel.
+  sections:
+  - sec-05-01-trogir-ciovo
+- id: pl-uvala-stari-trogir
+  name: Uvala Stari Trogir
+  kind: Bucht, Ankerplatz
+  short: Bucht 0,8 sm NO von Muljica mit Ankerplatz für größere Schiffe.
+  sections:
+  - sec-05-01-trogir-ciovo
+- id: pl-veli-drvenik
+  name: Veli Drvenik
+  aliases:
+  - Luka Drvenik
+  - Brdo Buhaj
+  kind: Insel, Dorf, Hafen
+  short: Insel mit Dorf und kleinem Hafen an der Nordwestküste, höchster Punkt 181 m.
+  sections:
+  - sec-05-01-trogir-ciovo
+- id: pl-mali-drvenik
+  name: Mali Drvenik
+  aliases:
+  - Uvala Vela Rina
+  kind: Insel
+  short: Hügelige, bebaute Insel 1,5 sm westlich von Veli Drvenik.
+  sections:
+  - sec-05-01-trogir-ciovo
+- id: pl-otocic-murvica
+  name: Otočić Murvica
+  kind: Insel, Leuchtfeuer
+  short: Kahles, helles Inselchen mit Leuchtfeuer nördlich von Mali Drvenik.
+  sections:
+  - sec-05-01-trogir-ciovo
+- id: pl-drvenicka-vrata
+  name: Drvenička vrata
+  kind: Durchfahrt
+  short: 0,8 sm breite Durchfahrt zwischen den beiden Drvenik mit starken Wirbeln.
+  sections:
+  - sec-05-01-trogir-ciovo
+- id: pl-drvenicki-kanal
+  name: Drvenički kanal
+  kind: Kanal
+  short: Hauptweg zwischen Split und der Nordadria nördlich der Drvenik-Inseln.
+  sections:
+  - sec-05-01-trogir-ciovo
+  - sec-05-02-kastela-split
+- id: pl-trogirski-zaljev
+  name: Trogirski zaljev
+  aliases:
+  - Zaliv Marina
+  - Zaliv Saldun
+  kind: Bucht
+  short: Bucht westlich von Čiovo mit den Armen Marina und Saldun.
+  sections:
+  - sec-05-01-trogir-ciovo
+- id: pl-trogirski-kanal
+  name: Trogirski kanal
+  kind: Kanal, Brücke
+  short: Enger, betonnter Kanal zwischen Festland und Čiovo mit Drehbrücke.
+  sections:
+  - sec-05-01-trogir-ciovo
+- id: pl-trogir
+  name: Trogir
+  kind: Stadt, Hafen
+  short: Stadt auf einem Inselchen an der engsten Stelle des Trogirski kanal.
+  sections:
+  - sec-05-01-trogir-ciovo
+- id: pl-divulje
+  name: Divulje
+  kind: Hafen, Sperrgebiet
+  short: Früherer Wasserflugplatz 2 sm ONO von Trogir mit Sperrgebiet.
+  sections:
+  - sec-05-01-trogir-ciovo
+- id: pl-ciovo
+  name: Čiovo
+  kind: Insel
+  short: 218 m hohe Insel an der Südwestseite des Kaštelanski zaljev.
+  sections:
+  - sec-05-01-trogir-ciovo
+- id: pl-splitski-kanal
+  name: Splitski kanal
+  aliases:
+  - Plićina Supetarski Bad
+  kind: Kanal
+  short: Tiefer Kanal vom Brački kanal in den Kaštelanski zaljev.
+  sections:
+  - sec-05-02-kastela-split
+- id: pl-plic-macina
+  name: Plić Mačina
+  kind: Untiefe, Bake
+  short: Gefährliche Untiefe mit 0,2 m und befeuerter Bake.
+  sections:
+  - sec-05-02-kastela-split
+- id: pl-split
+  name: Split
+  aliases:
+  - Gradska luka
+  - Luka Lora
+  - Sjeverna luka
+  kind: Stadt, Hafen
+  short: Großer Hafen mit Südhafen, Marinehafen und nördlichem Handelshafen.
+  sections:
+  - sec-05-02-kastela-split
+- id: pl-kastelanski-zaljev
+  name: Kaštelanski zaljev
+  aliases:
+  - Kaštel Kambelovac
+  kind: Bucht
+  short: Große Bucht nördlich von Split mit dichter Besiedlung am Nordufer.
+  sections:
+  - sec-05-01-trogir-ciovo
+  - sec-05-02-kastela-split
+- id: pl-solta
+  name: Šolta
+  aliases:
+  - Vela Straža
+  kind: Insel
+  short: Insel westlich von Brač mit flacher, bebauter Mitte, höchster Punkt 235 m.
+  sections:
+  - sec-05-03-solta
+- id: pl-rt-livka
+  name: Rt Livka
+  kind: Kap, Leuchtfeuer
+  short: Südostspitze von Šolta mit 10 m hohem Leuchtturm.
+  sections:
+  - sec-05-03-solta
+- id: pl-otocic-stipanska
+  name: Otočić Stipanska
+  kind: Insel
+  short: 67 m hohes, dunkelgrün bewachsenes Inselchen vor der Westseite von Šolta.
+  sections:
+  - sec-05-03-solta
+- id: pl-splitska-vrata
+  name: Splitska vrata
+  kind: Durchfahrt
+  short: Kürzeste, meistbefahrene Durchfahrt zwischen Brač und Šolta nach Split.
+  sections:
+  - sec-05-03-solta
+  - sec-05-04-brac
+- id: pl-soltanski-kanal
+  name: Šoltanski kanal
+  kind: Kanal
+  short: Kanal zwischen Šolta und Veli Drvenik, nachts nicht zu empfehlen.
+  sections:
+  - sec-05-02-kastela-split
+  - sec-05-03-solta
+- id: pl-brac
+  name: Brač
+  aliases:
+  - Vidova Gora
+  kind: Insel
+  short: Große, hohe Insel mit Vidova Gora, 778 m.
+  sections:
+  - sec-05-03-solta
+  - sec-05-04-brac
+- id: pl-rt-lascatna
+  name: Rt Lašćatna
+  aliases:
+  - Rt Raščatna
+  kind: Kap, Leuchtfeuer
+  short: Zerklüftete Ostspitze von Brač mit Leuchtfeuer, 5,3 sm WNW von Makarska.
+  sections:
+  - sec-05-04-brac
+  - sec-05-05-omis-makarska
+- id: pl-rt-razanj
+  name: Rt Ražanj
+  kind: Kap, Leuchtfeuer
+  short: Südwestspitze von Brač mit 14 m hohem Leuchtturm.
+  sections:
+  - sec-05-03-solta
+  - sec-05-04-brac
+- id: pl-bol
+  name: Bol
+  kind: Ort, Hafen
+  short: Hauptort an der Südküste von Brač mit kleinem, geschütztem Hafen.
+  sections:
+  - sec-05-04-brac
+- id: pl-sumartin
+  name: Sumartin
+  aliases:
+  - Luka Sumartin
+  kind: Ort, Hafen
+  short: Ort am Ende der Luka Sumartin, 2,3 sm SW von Rt Lašćatna.
+  sections:
+  - sec-05-04-brac
+- id: pl-povlja
+  name: Povlja
+  aliases:
+  - Luka Povlja
+  kind: Ort, Bucht
+  short: Ort mit Glockenturm in verzweigter Bucht 3,2 sm NW von Rt Lašćatna.
+  sections:
+  - sec-05-04-brac
+- id: pl-pucisca
+  name: Pučišća
+  aliases:
+  - Luka Pučišća
+  kind: Ort, Bucht
+  short: Ort in schmaler Bucht 8 sm WNW von Rt Lašćatna.
+  sections:
+  - sec-05-04-brac
+- id: pl-supetar
+  name: Supetar
+  aliases:
+  - Luka Supetar
+  kind: Ort, Hafen
+  short: Ort mit Fährhafen, 7,3 sm NO von Rt Ražanj.
+  sections:
+  - sec-05-04-brac
+- id: pl-sutivan
+  name: Sutivan
+  kind: Ort, Hafen
+  short: Ort mit kleinem Hafen 3,5 sm westlich von Supetar.
+  sections:
+  - sec-05-04-brac
+- id: pl-milna
+  name: Milna
+  aliases:
+  - Luka Milna
+  kind: Ort, Hafen
+  short: Badeort am Ende der großen Luka Milna, 1,4 sm ONO von Rt Ražanj.
+  sections:
+  - sec-05-04-brac
+- id: pl-otocic-mrduja
+  name: Otočić Mrduja
+  kind: Insel, Leuchtfeuer
+  short: Inselchen mit Ruine und Leuchtfeuer 1,2 sm N von Rt Ražanj.
+  sections:
+  - sec-05-04-brac
+- id: pl-bracki-kanal
+  name: Brački kanal
+  kind: Kanal
+  short: Kanal zwischen Festland und Brač, Bora am stärksten vor der Uvala Vrulja.
+  sections:
+  - sec-05-02-kastela-split
+  - sec-05-04-brac
+  - sec-05-05-omis-makarska
+- id: pl-dugi-rat
+  name: Dugi Rat
+  kind: Ort, Kai
+  short: Kleiner Ort mit Fabrik und Kai 2,3 sm westlich von Omiš.
+  sections:
+  - sec-05-05-omis-makarska
+- id: pl-omis
+  name: Omiš
+  aliases:
+  - Sidrište Omiš
+  - Cetina
+  - Ravnice
+  kind: Stadt, Reede
+  short: Stadt an der Mündung der Cetina unter einer Festungsruine.
+  sections:
+  - sec-05-05-omis-makarska
+- id: pl-uvala-vrulja
+  name: Uvala Vrulja
+  kind: Bucht, Schlucht
+  short: Bucht unter einer Schlucht, durch die die Bora mit besonderer Gewalt fällt.
+  sections:
+  - sec-05-04-brac
+  - sec-05-05-omis-makarska
+- id: pl-makarska
+  name: Makarska
+  aliases:
+  - Luka Makarska
+  - Rt Sveti Petar
+  kind: Stadt, Hafen
+  short: Badeort am Fuß des Biokovo mit kleinem Hafen.
+  sections:
+  - sec-05-05-omis-makarska
+- id: pl-sveti-jure
+  name: Sveti Jure
+  aliases:
+  - Biokovo
+  kind: Berg, Landmarke
+  short: 1.762 m, höchster Gipfel des Biokovo, 3,5 sm NNE von Makarska.
+  sections:
+  - sec-05-05-omis-makarska
+- id: pl-rt-podkapec
+  name: Rt Podkapec
+  kind: Kap
+  short: Kap 3 sm NW von Gradac.
+  sections:
+  - sec-05-05-omis-makarska
+- id: pl-gradac
+  name: Gradac
+  kind: Ort, Hafen
+  short: Badeort mit kleinem Hafen 5 sm NW von Rt Višnjica.
+  sections:
+  - sec-05-05-omis-makarska
+- id: pl-hvar
+  name: Hvar
+  aliases:
+  - Otok Hvar
+  - Vrh Sveti Nikola
+  kind: Insel
+  short: Große, langgestreckte Insel mit Bergkette, höchster Punkt 626 m.
+  sections:
+  - sec-05-06-hvar-stadt-pakleni
+  - sec-05-07-stari-grad-jelsa
+- id: pl-rt-pelegrin
+  name: Rt Pelegrin
+  kind: Kap, Leuchtfeuer
+  short: Westspitze von Hvar mit Leuchtfeuer.
+  sections:
+  - sec-05-06-hvar-stadt-pakleni
+- id: pl-pakleni-otoci
+  name: Pakleni otoci
+  aliases:
+  - Palmižana
+  - Sveti Klement
+  kind: Inselgruppe
+  short: Inseln und Inselchen südlich von Rt Pelegrin.
+  sections:
+  - sec-05-06-hvar-stadt-pakleni
+- id: pl-vodnjak-veli
+  name: Vodnjak Veli
+  kind: Insel, Leuchtfeuer
+  short: Äußerste Insel der Pakleni otoci im Westen mit Leuchtfeuer.
+  sections:
+  - sec-05-06-hvar-stadt-pakleni
+- id: pl-pakleni-kanal
+  name: Pakleni kanal
+  kind: Kanal
+  short: Tiefer Kanal zwischen den Pakleni otoci und Hvar.
+  sections:
+  - sec-05-06-hvar-stadt-pakleni
+- id: pl-otocic-pokonji-dol
+  name: Otočić Pokonji Dol
+  kind: Insel, Leuchtfeuer
+  short: Inselchen mit 15 m hohem Leuchtturm am Ostende des Pakleni kanal.
+  sections:
+  - sec-05-06-hvar-stadt-pakleni
+- id: pl-luka-hvar
+  name: Hvar (Stadt)
+  aliases:
+  - Luka Hvar
+  - Španjol
+  kind: Stadt, Hafen
+  short: Einziger nennenswerter Hafen der Südküste, geschützt durch Inselchen.
+  sections:
+  - sec-05-06-hvar-stadt-pakleni
+- id: pl-starigradski-zaljev
+  name: Starigradski zaljev
+  aliases:
+  - Stari Grad
+  - Rt Kabal
+  kind: Bucht, Ort, Hafen
+  short: Nach NW offene, gut geschützte Bucht mit Stari Grad am Ende.
+  sections:
+  - sec-05-07-stari-grad-jelsa
+- id: pl-hvarski-kanal
+  name: Hvarski kanal
+  kind: Kanal
+  short: Kanal zwischen Hvar und Brač, an der engsten Stelle 1,8 sm.
+  sections:
+  - sec-05-05-omis-makarska
+  - sec-05-07-stari-grad-jelsa
+- id: pl-rt-sucuraj
+  name: Rt Sućuraj
+  aliases:
+  - Sućuraj
+  kind: Kap, Leuchtfeuer
+  short: Flache Ostspitze von Hvar mit Kapelle und 14 m hohem Leuchtturm.
+  sections:
+  - sec-05-07-stari-grad-jelsa
+- id: pl-jelsa
+  name: Jelsa
+  aliases:
+  - Vrboska
+  kind: Ort, Hafen
+  short: Ort an der Nordküste von Hvar.
+  sections:
+  - sec-05-07-stari-grad-jelsa
+- id: pl-vis
+  name: Vis
+  aliases:
+  - Otok Vis
+  - Brdo Hum
+  kind: Insel
+  short: Hoher Gebirgsstock mit steilen Küsten, höchster Punkt Hum, 587 m.
+  sections:
+  - sec-05-08-vis-komiza
+  - sec-05-09-bisevo-ausseninseln
+- id: pl-rt-stoncica
+  name: Rt Stončica
+  kind: Kap, Leuchtfeuer
+  short: Nordostspitze von Vis mit 28 m hohem Leuchtturm.
+  sections:
+  - sec-05-08-vis-komiza
+- id: pl-rt-stupisce
+  name: Rt Stupišće
+  kind: Kap, Leuchtfeuer
+  short: Südwestspitze von Vis mit Leuchtfeuer.
+  sections:
+  - sec-05-08-vis-komiza
+- id: pl-komiza
+  name: Komiža
+  aliases:
+  - Zaliv Komiža
+  kind: Stadt, Hafen
+  short: Stadt mit kleinem Molenhafen im großen Zaliv Komiža.
+  sections:
+  - sec-05-08-vis-komiza
+- id: pl-viska-luka
+  name: Viška luka
+  aliases:
+  - Vis (Stadt)
+  kind: Bucht, Stadt, Hafen
+  short: Bucht an der Nordseite, 2 sm westlich von Rt Stončica, mit der Stadt Vis.
+  sections:
+  - sec-05-08-vis-komiza
+- id: pl-bisevo
+  name: Biševo
+  aliases:
+  - Modra špilja
+  kind: Insel, Leuchtfeuer
+  short: Hügelige, bewaldete Insel SW von Vis, Gipfel 239 m.
+  sections:
+  - sec-05-09-bisevo-ausseninseln
+- id: pl-bisevski-kanal
+  name: Biševski kanal
+  kind: Kanal
+  short: 2,2 sm breiter Kanal zwischen Biševo und Vis.
+  sections:
+  - sec-05-09-bisevo-ausseninseln
+- id: pl-sveti-andrija-svetac
+  name: Sveti Andrija (Svetac)
+  aliases:
+  - Hrid Kamik
+  kind: Insel
+  short: 305 m hohe, steile Insel 13 sm OSO von Jabuka.
+  sections:
+  - sec-05-09-bisevo-ausseninseln
+- id: pl-otocic-brusnik
+  name: Otočić Brusnik
+  kind: Insel
+  short: Dunkles Inselchen 1,7 sm SO von Sveti Andrija.
+  sections:
+  - sec-05-09-bisevo-ausseninseln
+- id: pl-otocic-jabuka
+  name: Otočić Jabuka
+  aliases:
+  - Plićina Jabuka
+  kind: Insel, Landmarke
+  short: 96 m hoher, rötlicher Fels fast mitten in der Adria.
+  sections:
+  - sec-05-09-bisevo-ausseninseln
+- id: pl-korcula
+  name: Korčula
+  aliases:
+  - Otok Korčula
+  - Brdo Klupa
+  - Brdo Kom
+  kind: Insel
+  short: Bewaldete Insel an der Nordseite des Lastovski kanal, höchster Punkt 568 m.
+  sections:
+  - sec-06-01-korcula
+  - sec-06-02-peljesac
+  - sec-06-05-lastovo
+- id: pl-rt-raznjic
+  name: Rt Ražnjić
+  kind: Kap, Leuchtfeuer
+  short: Kahle Südostspitze von Korčula mit Leuchtfeuer, 500-m-Sperrzone.
+  sections:
+  - sec-06-01-korcula
+  - sec-06-02-peljesac
+- id: pl-rt-velo-dance
+  name: Rt Velo Dance
+  kind: Kap, Leuchtfeuer
+  short: Südwestspitze von Korčula mit Leuchtfeuer.
+  sections:
+  - sec-06-01-korcula
+- id: pl-otocic-proizd
+  name: Otočić Proizd
+  kind: Insel, Leuchtfeuer
+  short: Nordwestspitze von Korčula, Inselchen mit Leuchtfeuer.
+  sections:
+  - sec-06-01-korcula
+- id: pl-vela-luka
+  name: Vela Luka
+  aliases:
+  - Zaliv Vela Luka
+  - Otočić Ošjak
+  kind: Bucht, Stadt, Hafen
+  short: Große Bucht mit der Stadt Vela Luka am Ende.
+  sections:
+  - sec-06-01-korcula
+- id: pl-korculanski-kanal
+  name: Korčulanski kanal
+  kind: Kanal
+  short: Kanal nördlich von Korčula, Teil der Zufahrt nach Ploče.
+  sections:
+  - sec-06-01-korcula
+- id: pl-hridi-lukavci
+  name: Hridi Lukavci
+  kind: Felsen, Leuchtfeuer
+  short: Zwei helle Felsen auf einem Riff mit Leuchtfeuer.
+  sections:
+  - sec-06-01-korcula
+- id: pl-scedro
+  name: Šćedro
+  aliases:
+  - Rt Šćedra
+  kind: Insel, Leuchtfeuer
+  short: Insel 3 sm östlich von Lukavci, hoch an beiden Enden.
+  sections:
+  - sec-06-01-korcula
+- id: pl-otocic-plocica
+  name: Otočić Pločica
+  kind: Insel, Leuchtfeuer
+  short: 12 m hohes Inselchen mit 25 m hohem Leuchtturm.
+  sections:
+  - sec-06-01-korcula
+- id: pl-korcula-stadt
+  name: Korčula (Stadt)
+  aliases:
+  - Lumbarda
+  kind: Stadt, Hafen
+  short: Stadt an der Nordostspitze von Korčula am Pelješki kanal.
+  sections:
+  - sec-06-01-korcula
+  - sec-06-02-peljesac
+- id: pl-peljesac
+  name: Pelješac
+  aliases:
+  - Sveti Ilija
+  - Rt Osičac
+  kind: Halbinsel
+  short: 38 sm lange Halbinsel mit zwei Bergketten, höchster Punkt 961 m.
+  sections:
+  - sec-06-02-peljesac
+  - sec-06-04-neum-malo-more-ston
+  - sec-06-06-mljet
+- id: pl-rt-loviste
+  name: Rt Lovište
+  aliases:
+  - Lovište
+  kind: Kap, Leuchtfeuer
+  short: Nordwestspitze von Pelješac mit 9 m hohem Leuchtturm.
+  sections:
+  - sec-06-02-peljesac
+  - sec-06-03-neretva-ploce
+- id: pl-peljeski-kanal
+  name: Pelješki kanal
+  kind: Kanal
+  short: Kanal zwischen Korčula und Pelješac, 12 kn Höchstgeschwindigkeit.
+  sections:
+  - sec-06-01-korcula
+  - sec-06-02-peljesac
+- id: pl-otocici-sestrice-korcula
+  name: Otočići Sestrice (Korčula)
+  kind: Inseln, Leuchtfeuer
+  short: Zwei Inselchen 2,7 sm NNE von Rt Ražnjić mit 12 m hohem Leuchtturm.
+  sections:
+  - sec-06-02-peljesac
+- id: pl-orebic
+  name: Orebić
+  aliases:
+  - Trpanj
+  kind: Ort, Hafen
+  short: Ort an der Südküste von Pelješac gegenüber Korčula.
+  sections:
+  - sec-06-02-peljesac
+- id: pl-otocic-lirica
+  name: Otočić Lirica
+  aliases:
+  - Rt Prezdra
+  kind: Insel, Leuchtfeuer
+  short: 27 m hohes Inselchen vor Rt Prezdra mit 14 m hohem Leuchtturm.
+  sections:
+  - sec-06-02-peljesac
+- id: pl-zaton-zuljana
+  name: Zaton Žuljana
+  kind: Bucht
+  short: Bucht nördlich von Lirica mit zwei kleinen Endbuchten.
+  sections:
+  - sec-06-02-peljesac
+- id: pl-luka-trstenik
+  name: Luka Trstenik
+  kind: Bucht, Hafen
+  short: Kleine Bucht mit kurzem Wellenbrecher und Kai.
+  sections:
+  - sec-06-02-peljesac
+- id: pl-neretvanski-kanal
+  name: Neretvanski kanal
+  kind: Kanal
+  short: Fortsetzung des Korčulanski kanal nördlich von Pelješac.
+  sections:
+  - sec-06-03-neretva-ploce
+- id: pl-ploce
+  name: Ploče
+  aliases:
+  - Luka Kardeljevo
+  - Uvala Bačina
+  kind: Stadt, Hafen
+  short: Stadt und Handelshafen im Nordteil des Neretva-Deltas.
+  sections:
+  - sec-06-03-neretva-ploce
+- id: pl-rt-visnjica
+  name: Rt Višnjica
+  kind: Kap, Leuchtfeuer
+  short: Steilhang mit Leuchtfeuer, Nordeinfahrtskap von Ploče.
+  sections:
+  - sec-06-03-neretva-ploce
+- id: pl-otocic-osinj
+  name: Otočić Osinj
+  kind: Insel
+  short: Buschbewachsenes Inselchen mit zwei Kegelgipfeln 3 sm SO von Rt Višnjica.
+  sections:
+  - sec-06-03-neretva-ploce
+- id: pl-neretva
+  name: Neretva
+  aliases:
+  - Metković
+  kind: Fluss
+  short: Fluss mit betonntem Mündungsfahrwasser, Metković 10 sm flussaufwärts.
+  sections:
+  - sec-06-03-neretva-ploce
+- id: pl-malo-more
+  name: Malo more
+  kind: Kanal
+  short: Schmale Fortsetzung des Neretvanski kanal nach SO.
+  sections:
+  - sec-06-04-neum-malo-more-ston
+- id: pl-kanal-malog-stona
+  name: Kanal Malog Stona
+  aliases:
+  - Zaliv Malog Stona
+  kind: Kanal
+  short: 10,5 sm langer, von Land umschlossener Kanal mit Seiches.
+  sections:
+  - sec-06-04-neum-malo-more-ston
+- id: pl-rt-nedjelja
+  name: Rt Nedjelja
+  kind: Kap
+  short: Nordwestende einer Landzunge an der Nordseite von Pelješac.
+  sections:
+  - sec-06-04-neum-malo-more-ston
+- id: pl-neum
+  name: Neum
+  aliases:
+  - Zaliv Klek-Neum
+  - Polače (Neum)
+  kind: Bucht, Ort
+  short: Badegebiet in Bosnien-Herzegowina an der Nordostseite des Kanals Malog Stona.
+  sections:
+  - sec-06-04-neum-malo-more-ston
+- id: pl-rt-rep-kleka
+  name: Rt Rep Kleka
+  aliases:
+  - Klek
+  - Hrid Lopata
+  kind: Kap, Leuchtfeuer
+  short: Kap mit Leuchtfeuer 5,3 sm NW von Rt Nedjelja.
+  sections:
+  - sec-06-04-neum-malo-more-ston
+- id: pl-peljesac-bruecke
+  name: Pelješac-Brücke
+  aliases:
+  - Pelješki most
+  kind: Brücke
+  short: Brücke vom Festland bei Komarna nach Brijesta auf Pelješac, seit 2022.
+  sections:
+  - sec-06-02-peljesac
+  - sec-06-04-neum-malo-more-ston
+- id: pl-stonski-kanal
+  name: Stonski kanal
+  aliases:
+  - Broce
+  - Rt Grbljava
+  kind: Bucht
+  short: Tiefe Bucht am Südostende von Pelješac.
+  sections:
+  - sec-06-04-neum-malo-more-ston
+- id: pl-ston
+  name: Ston
+  kind: Ort, Hafen
+  short: Ort am Ende des Stonski kanal mit Kai für kleine Küstenschiffe.
+  sections:
+  - sec-06-04-neum-malo-more-ston
+- id: pl-lastovo
+  name: Lastovo
+  aliases:
+  - Brdo Hum (Lastovo)
+  kind: Insel, Naturpark
+  short: Bergstock mit vielen Inselchen und Buchten, höchster Punkt 417 m.
+  sections:
+  - sec-06-05-lastovo
+- id: pl-rt-struga
+  name: Rt Struga
+  kind: Kap, Leuchtfeuer
+  short: Kap mit 23 m hohem Leuchtturm an der Südseite von Lastovo.
+  sections:
+  - sec-06-05-lastovo
+- id: pl-skrivena-luka
+  name: Skrivena Luka
+  kind: Bucht
+  short: Bucht dicht westlich von Rt Struga.
+  sections:
+  - sec-06-05-lastovo
+- id: pl-luka-velji-lago
+  name: Luka Velji Lago
+  aliases:
+  - Ubli
+  kind: Bucht, Hafen
+  short: Bucht im Nordteil der Westseite von Lastovo.
+  sections:
+  - sec-06-05-lastovo
+- id: pl-otocic-glavat
+  name: Otočić Glavat
+  kind: Insel, Leuchtfeuer
+  short: Kahles, 20 m hohes Inselchen 9 sm östlich von Lastovo.
+  sections:
+  - sec-06-05-lastovo
+- id: pl-otocic-tajan-velji
+  name: Otočić Tajan Velji
+  kind: Insel, Leuchtfeuer
+  short: Inselchen mit Leuchtfeuer NO von Lastovo.
+  sections:
+  - sec-06-05-lastovo
+- id: pl-otocic-bijelac
+  name: Otočić Bijelac
+  kind: Insel
+  short: 15 m hohes Inselchen mit hellen Wänden 6 sm westlich von Lastovo.
+  sections:
+  - sec-06-05-lastovo
+- id: pl-hrid-pod-mrcaru
+  name: Hrid Pod Mrčaru
+  kind: Fels, Leuchtfeuer
+  short: Überwasserfelsen mit Leuchtfeuer WNW von Lastovo.
+  sections:
+  - sec-06-05-lastovo
+- id: pl-lastovski-kanal
+  name: Lastovski kanal
+  kind: Kanal
+  short: Freier, breiter Kanal zwischen Lastovo und Korčula.
+  sections:
+  - sec-06-01-korcula
+  - sec-06-05-lastovo
+- id: pl-susac
+  name: Sušac
+  aliases:
+  - Rt Triščavac
+  kind: Insel, Leuchtfeuer
+  short: Insel mit zwei Erhebungen und Leuchtturm auf Rt Triščavac.
+  sections:
+  - sec-06-05-lastovo
+- id: pl-mljet
+  name: Mljet
+  aliases:
+  - Veliki Grad
+  - Rt Gruj
+  kind: Insel, Nationalpark
+  short: 20 sm lange, bewaldete Insel, höchster Punkt 514 m.
+  sections:
+  - sec-06-06-mljet
+- id: pl-mljetski-kanal
+  name: Mljetski kanal
+  kind: Kanal
+  short: Freier Kanal zwischen Mljet und Pelješac.
+  sections:
+  - sec-06-02-peljesac
+  - sec-06-06-mljet
+- id: pl-polace-mljet
+  name: Polače (Mljet)
+  aliases:
+  - Pomena
+  - Sobra
+  kind: Bucht, Hafen
+  short: Bucht im Nationalpark an der Nordwestseite von Mljet.
+  sections:
+  - sec-06-06-mljet
+- id: pl-kolocep
+  name: Koločep
+  kind: Insel, Leuchtfeuer
+  short: Südöstliche Insel der Elaphiten, 125 m hoch.
+  sections:
+  - sec-06-07-elaphiten
+- id: pl-kolocepska-vrata
+  name: Koločepska vrata
+  aliases:
+  - Skupio
+  kind: Durchfahrt
+  short: Durchfahrt zwischen Koločep und Lopud mit Untiefe 3,5 m.
+  sections:
+  - sec-06-07-elaphiten
+- id: pl-lopud
+  name: Lopud
+  aliases:
+  - Uvala Lopud
+  kind: Insel, Dorf, Hafen
+  short: Dunkel bewachsene Insel mit zwei Gipfeln und kleinem Hafen.
+  sections:
+  - sec-06-07-elaphiten
+- id: pl-lopudska-vrata
+  name: Lopudska vrata
+  kind: Durchfahrt
+  short: Tiefe Durchfahrt zwischen Lopud und Šipan.
+  sections:
+  - sec-06-07-elaphiten
+- id: pl-sipan
+  name: Šipan
+  aliases:
+  - Rt Tiha
+  - Šipanska Luka
+  - Suđurađ
+  kind: Insel
+  short: Größte Insel der Elaphiten, im Norden 234 m hoch.
+  sections:
+  - sec-06-07-elaphiten
+- id: pl-sveti-andrija-elaphiten
+  name: Sveti Andrija (Elaphiten)
+  kind: Insel, Leuchtfeuer
+  short: Äußeres Inselchen mit Kloster und 17 m hohem Leuchtturm.
+  sections:
+  - sec-06-07-elaphiten
+- id: pl-jakljan
+  name: Jakljan
+  kind: Insel
+  short: Insel dicht NW von Šipan mit weißem Gipfel 225 m.
+  sections:
+  - sec-06-07-elaphiten
+- id: pl-olipa
+  name: Olipa
+  aliases:
+  - Veliki Vratnik
+  kind: Insel, Leuchtfeuer
+  short: 206 m hohe Insel mit 11 m hohem Leuchtturm an der Südspitze.
+  sections:
+  - sec-06-02-peljesac
+  - sec-06-07-elaphiten
+- id: pl-kolocepski-kanal
+  name: Koločepski kanal
+  kind: Kanal
+  short: Geschützter Kanal zwischen Festland und Elaphiten.
+  sections:
+  - sec-06-04-neum-malo-more-ston
+  - sec-06-07-elaphiten
+- id: pl-luka-slano
+  name: Luka Slano
+  aliases:
+  - Slano
+  kind: Bucht, Ort
+  short: Fast geschlossene Bucht am Nordwestende des Koločepski kanal.
+  sections:
+  - sec-06-07-elaphiten
+- id: pl-lokrum
+  name: Lokrum
+  kind: Insel
+  short: 89 m hohe Insel vor Dubrovnik mit Festungsruine und Kloster.
+  sections:
+  - sec-07-01-dubrovnik-gruz
+- id: pl-rt-petka
+  name: Rt Petka
+  aliases:
+  - Petka
+  - Lapad
+  kind: Kap
+  short: Westspitze der Halbinsel Lapad, darüber der Petka, 192 m.
+  sections:
+  - sec-07-01-dubrovnik-gruz
+- id: pl-hridi-grebeni
+  name: Hridi Grebeni
+  kind: Felsen, Leuchtfeuer
+  short: Kette rötlicher Felsen westlich von Rt Petka mit 13 m hohem Leuchtturm.
+  sections:
+  - sec-07-01-dubrovnik-gruz
+  - sec-07-02-cavtat-zupski-zaliv
+- id: pl-uvala-sumartin
+  name: Uvala Šumartin
+  aliases:
+  - Rt Gnjilište
+  kind: Bucht
+  short: Kleine, nach Westen offene Bucht zwischen Rt Petka und Rt Gnjilište.
+  sections:
+  - sec-07-01-dubrovnik-gruz
+- id: pl-daksa
+  name: Daksa
+  kind: Insel, Leuchtfeuer
+  short: Bewaldetes Inselchen mit Festungsruine und Leuchtfeuer an der Nordspitze.
+  sections:
+  - sec-07-01-dubrovnik-gruz
+- id: pl-velika-vrata-dubrovnik
+  name: Velika vrata (Dubrovnik)
+  aliases:
+  - Mala vrata
+  kind: Durchfahrt
+  short: Hauptzufahrt westlich von Hridi Grebeni nach Gruž.
+  sections:
+  - sec-07-01-dubrovnik-gruz
+- id: pl-rt-kantafig
+  name: Rt Kantafig
+  kind: Kap, Leuchtfeuer
+  short: Kap zwischen Rijeka dubrovačka und Luka Gruž.
+  sections:
+  - sec-07-01-dubrovnik-gruz
+- id: pl-luka-gruz
+  name: Luka Gruž
+  aliases:
+  - Gruž
+  kind: Hafen
+  short: Haupthafen von Dubrovnik, geschützt außer gegen Bora.
+  sections:
+  - sec-07-01-dubrovnik-gruz
+- id: pl-rijeka-dubrovacka
+  name: Rijeka dubrovačka
+  aliases:
+  - Komolac
+  kind: Bucht
+  short: Schmale Bucht 2 sm nach Osten von Rt Kantafig.
+  sections:
+  - sec-07-01-dubrovnik-gruz
+- id: pl-dubrovnik
+  name: Dubrovnik
+  aliases:
+  - Stara luka
+  kind: Stadt, Hafen
+  short: Ummauerte Altstadt mit altem Hafen nördlich von Lokrum.
+  sections:
+  - sec-07-01-dubrovnik-gruz
+  - sec-07-02-cavtat-zupski-zaliv
+- id: pl-luka-zaton
+  name: Luka Zaton
+  aliases:
+  - Veliki Zaton
+  kind: Bucht
+  short: Schmale Bucht 0,9 sm NNW von Daksa.
+  sections:
+  - sec-07-01-dubrovnik-gruz
+- id: pl-rt-bat
+  name: Rt Bat
+  kind: Kap, Leuchtfeuer
+  short: Steiles Westeinfahrtskap der Luka Zaton mit Leuchtfeuer.
+  sections:
+  - sec-07-01-dubrovnik-gruz
+- id: pl-rt-jubuka
+  name: Rt Jubuka
+  aliases:
+  - Molunat
+  - Ostrvo Molunat
+  kind: Kap, Bucht
+  short: Hammerkopfförmiger Vorsprung mit den Buchten von Molunat.
+  sections:
+  - sec-07-02-cavtat-zupski-zaliv
+- id: pl-snjeznica
+  name: Snježnica
+  kind: Berg, Landmarke
+  short: 1.234 m, kahler Gipfel landeinwärts von Molunat.
+  sections:
+  - sec-07-02-cavtat-zupski-zaliv
+- id: pl-rt-sustjepan
+  name: Rt Sustjepan
+  aliases:
+  - Rt Rat (Cavtat)
+  kind: Kap
+  short: Nordwestende eines schmalen Vorsprungs bei Cavtat.
+  sections:
+  - sec-07-02-cavtat-zupski-zaliv
+- id: pl-cavtat
+  name: Cavtat
+  aliases:
+  - Cavtatska luka
+  kind: Stadt, Hafen
+  short: Stadt am Ende der Cavtatska luka mit Kai.
+  sections:
+  - sec-07-02-cavtat-zupski-zaliv
+- id: pl-cavtatski-grebeni
+  name: Cavtatski grebeni
+  aliases:
+  - Mrkan
+  kind: Inseln
+  short: Inselchen und Felsen bis 2 sm westlich von Rt Sustjepan.
+  sections:
+  - sec-07-02-cavtat-zupski-zaliv
+- id: pl-zupski-zaliv
+  name: Župski zaliv
+  aliases:
+  - Otok Supetar
+  - Malaštica
+  kind: Bucht
+  short: Bucht zwischen Rt Sustjepan und Rt Pelegrin.
+  sections:
+  - sec-07-02-cavtat-zupski-zaliv
+- id: pl-boka-kotorska
+  name: Boka Kotorska
+  kind: Golf
+  short: Großer Golf mit Einfahrtskanal und drei Becken.
+  sections:
+  - sec-07-03-herceg-novi
+  - sec-07-04-tivat
+  - sec-07-05-kotor-risan
+- id: pl-rt-ostro
+  name: Rt Oštro
+  kind: Kap, Leuchtfeuer
+  short: Westeinfahrtskap der Boka Kotorska mit Festung und Leuchtfeuer.
+  sections:
+  - sec-07-02-cavtat-zupski-zaliv
+  - sec-07-03-herceg-novi
+- id: pl-rt-miriste
+  name: Rt Mirište
+  kind: Kap
+  short: Osteinfahrtskap der Boka Kotorska mit altem Fort.
+  sections:
+  - sec-07-03-herceg-novi
+- id: pl-mamula
+  name: Mamula
+  kind: Insel, Leuchtfeuer
+  short: Kleines Inselchen mit Festung und Leuchtfeuer in der Einfahrt.
+  sections:
+  - sec-07-03-herceg-novi
+- id: pl-topaljski-zaliv
+  name: Topaljski zaliv
+  kind: Bucht
+  short: Westliches Becken der Boka Kotorska.
+  sections:
+  - sec-07-03-herceg-novi
+- id: pl-herceg-novi
+  name: Herceg Novi
+  kind: Stadt, Hafen
+  short: Stadt mit kleinem Hafen am Nordufer des Topaljski zaliv.
+  sections:
+  - sec-07-03-herceg-novi
+- id: pl-meljine
+  name: Meljine
+  aliases:
+  - Savina
+  kind: Ort, Hafen
+  short: Kleiner Hafen am Ende einer Bucht mit Marinekrankenhaus und Kloster.
+  sections:
+  - sec-07-03-herceg-novi
+- id: pl-zelenika
+  name: Zelenika
+  kind: Ort, Hafen
+  short: Ort am Ostufer der Uvala Meljine mit Lotsenstation.
+  sections:
+  - sec-07-03-herceg-novi
+- id: pl-kumborski-tjesnac
+  name: Kumborski tjesnac
+  aliases:
+  - Kumbor
+  kind: Enge
+  short: Tiefe Enge zwischen Topaljski und Tivatski zaliv.
+  sections:
+  - sec-07-04-tivat
+- id: pl-tivatski-zaliv
+  name: Tivatski zaliv
+  kind: Bucht
+  short: Mittleres Becken der Boka Kotorska.
+  sections:
+  - sec-07-04-tivat
+- id: pl-stradioti
+  name: Stradioti
+  aliases:
+  - Otočić Otok
+  - Plićina Ježičac
+  - Uvala Kukuljina
+  - Uvala Krtole
+  kind: Inseln
+  short: Inselgruppe im Südosten des Tivatski zaliv.
+  sections:
+  - sec-07-04-tivat
+- id: pl-tivat
+  name: Tivat
+  aliases:
+  - Rt Seljanova
+  - Porto Montenegro
+  kind: Stadt, Hafen
+  short: Früheres Marinearsenal am Nordostufer des Tivatski zaliv.
+  sections:
+  - sec-07-04-tivat
+- id: pl-verige
+  name: Verige
+  kind: Enge
+  short: Enge, tiefe Durchfahrt zwischen Tivatski und Kotorski zaliv.
+  sections:
+  - sec-07-04-tivat
+  - sec-07-05-kotor-risan
+- id: pl-sveti-dorde
+  name: Sveti Đorđe
+  aliases:
+  - Gospa od Škrpjela
+  kind: Inseln
+  short: Zwei Inselchen mit Kapellen vor Perast.
+  sections:
+  - sec-07-05-kotor-risan
+- id: pl-perast
+  name: Perast
+  kind: Ort
+  short: Ort am Morinjski zaliv gegenüber den beiden Inselchen.
+  sections:
+  - sec-07-05-kotor-risan
+- id: pl-morinjski-zaliv
+  name: Morinjski zaliv
+  kind: Bucht
+  short: Bucht im NW der Boka Kotorska, zwei kleine Buchten.
+  sections:
+  - sec-07-05-kotor-risan
+- id: pl-risan
+  name: Risan
+  kind: Ort, Hafen
+  short: Ort mit kleinem Hafen am Nordwestende des Morinjski zaliv.
+  sections:
+  - sec-07-05-kotor-risan
+- id: pl-kotorski-zaliv
+  name: Kotorski zaliv
+  aliases:
+  - Dražin Rt
+  - Sveti Stasije
+  kind: Bucht
+  short: Südöstliches Becken der Boka Kotorska.
+  sections:
+  - sec-07-05-kotor-risan
+- id: pl-kotor
+  name: Kotor
+  kind: Stadt, Hafen
+  short: Kleiner Hafen am Ende der Boka mit Altstadtmauern.
+  sections:
+  - sec-07-05-kotor-risan
+- id: pl-zaliv-traste
+  name: Zaliv Trašte
+  aliases:
+  - Rt Trašte
+  - Rt Kočište
+  - Uvala Bigova
+  - Prčja Glava
+  kind: Bucht
+  short: Recht große Bucht südöstlich der Boka.
+  sections:
+  - sec-07-06-budva
+- id: pl-rt-platamuni
+  name: Rt Platamuni
+  aliases:
+  - Rt Žukovac
+  - Greben Kamenik
+  kind: Kap, Leuchtfeuer
+  short: Abgerundetes Kap mit 10 m hohem Leuchtturm.
+  sections:
+  - sec-07-06-budva
+- id: pl-uvala-jaz
+  name: Uvala Jaz
+  aliases:
+  - Uvala Trsteno
+  kind: Bucht
+  short: Kleine Bucht 1 sm westlich von Budva.
+  sections:
+  - sec-07-06-budva
+- id: pl-budva
+  name: Budva
+  aliases:
+  - Luka Budva
+  - Spas
+  kind: Stadt, Hafen
+  short: Badeort mit kleinem Hafen hinter zwei Molen.
+  sections:
+  - sec-07-06-budva
+- id: pl-lovcen
+  name: Lovćen
+  kind: Berg, Landmarke
+  short: 1.749 m, Doppelgipfel mit Funkturm und Mausoleum.
+  sections:
+  - sec-07-05-kotor-risan
+  - sec-07-06-budva
+- id: pl-sveti-nikola-budva
+  name: Sveti Nikola (Budva)
+  kind: Insel, Leuchtfeuer
+  short: 121 m hohe Insel vor Budva.
+  sections:
+  - sec-07-06-budva
+- id: pl-sveti-stefan
+  name: Sveti Stefan
+  aliases:
+  - Uvala Mala Luka
+  - Uvala Zavala
+  kind: Halbinsel, Dorf
+  short: Felsige Halbinsel mit Dorf, durch schmalen Hals mit dem Festland verbunden.
+  sections:
+  - sec-07-06-budva
+- id: pl-rt-crvena-stijena
+  name: Rt Crvena Stijena
+  aliases:
+  - Hrid Sveta Nedelja
+  - Plić Katić
+  kind: Kap
+  short: 323 m hohes, steiles Kap bei Petrovac.
+  sections:
+  - sec-07-06-budva
+- id: pl-petrovac
+  name: Petrovac
+  aliases:
+  - Uvala Buljarica
+  kind: Dorf, Hafen
+  short: Dorf mit 50 m langem Steinkai.
+  sections:
+  - sec-07-06-budva
+- id: pl-rt-dubovica
+  name: Rt Dubovica
+  aliases:
+  - Hrid Mravinjak
+  kind: Kap
+  short: Steiles Kap 3 sm NW von Crni Rt.
+  sections:
+  - sec-07-06-budva
+  - sec-07-07-bar-ulcinj
+- id: pl-crni-rt
+  name: Crni Rt
+  kind: Kap
+  short: Steiles Nordeinfahrtskap des Barski zaliv.
+  sections:
+  - sec-07-07-bar-ulcinj
+- id: pl-spicanski-zaliv
+  name: Spičanski zaliv
+  aliases:
+  - Rt Rotac
+  - Sutomore
+  kind: Bucht
+  short: Kleine Badebucht zwischen Rt Rotac und Crni Rt.
+  sections:
+  - sec-07-07-bar-ulcinj
+- id: pl-rt-volujica
+  name: Rt Volujica
+  kind: Kap, Leuchtfeuer
+  short: Südeinfahrtskap des Barski zaliv mit Tanks und Leuchtfeuer.
+  sections:
+  - sec-07-07-bar-ulcinj
+- id: pl-bar
+  name: Bar
+  aliases:
+  - Barski zaliv
+  - Stari Bar
+  kind: Stadt, Hafen
+  short: Hafen dicht NO von Rt Volujica hinter Wellenbrechern.
+  sections:
+  - sec-07-07-bar-ulcinj
+- id: pl-rt-mendre
+  name: Rt Mendre
+  aliases:
+  - Uvala Valdanos
+  kind: Kap, Leuchtfeuer
+  short: Steiles Kap mit 8 m hohem Leuchtturm 3 sm NW von Ulcinj.
+  sections:
+  - sec-07-07-bar-ulcinj
+- id: pl-otocic-stari-ulcinj
+  name: Otočić Stari Ulcinj
+  kind: Insel
+  short: 44 m hohes Inselchen 2,5 sm N von Rt Mendre.
+  sections:
+  - sec-07-07-bar-ulcinj
+- id: pl-ulcinj
+  name: Ulcinj
+  kind: Stadt, Hafen
+  short: Ummauerte Stadt mit kleinem Hafen 3 sm SO von Rt Mendre.
+  sections:
+  - sec-07-07-bar-ulcinj

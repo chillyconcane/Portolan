@@ -1,0 +1,449 @@
+data_version: 1   # Datenstruktur-Version des Buchs (scripts/migrate_project.py), nicht von Hand ändern
+project:
+  title: ""
+  title_short: "Adria"          # Kurztitel für Badge, Listen und Auflagen-Namen
+  working_title: "Adria – Italien, Slowenien, Kroatien, Montenegro, Albanien"
+  subtitle: ""
+  author: "CyberLefl325"
+  language: "de"
+  translations_planned: [en, it]   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
+  description_short: "Ein Revierführer für Skipper, die einen Törn in der Adria selbst planen: Küsten, Inseln, Kanäle, Häfen und Ankerplätze rund um die Adria, von Apulien über Venedig und Triest, Slowenien und Kroatien bis Montenegro und Albanien, dazu Wind, Wetter und Strömung, mit nachgeprüften und belegten Angaben."   # ein Satz
+  description: "Fachbuch zur Törnplanung rund um die Adria, gegen den Uhrzeigersinn ab Triest: Slowenien, Kroatien, Bosnien-Herzegowina bei Neum, Montenegro und Albanien bis Sarandë, dann die italienische Küste von Apulien bis zum Golf von Venedig. Grundlage sind die amtlichen US-Seehandbücher Pub. 131 und Pub. 132 (Sailing Directions, Stand 2011, gemeinfrei). Alles, was sich seither geändert haben kann, wird nachrecherchiert und mit Quellen belegt. Das Buch ersetzt keine amtlichen Seekarten und Nachrichten für Seefahrer."          # ausführliche Beschreibung
+  target_audience: "Skipper, die einen Adria-Törn selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
+  book_type: "Fachbuch"
+  status: "concept"
+  current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
+
+ai_settings:
+  hallucination_policy: "strict"
+  source_policy: "required"
+  uncertainty_policy: "explicit"
+  creativity: "balanced"
+  web_research: "research"
+
+# Welcher KI-Anbieter übernimmt welche Aufgabe?
+# provider: ID aus providers.yml, "chat" = aktueller Chat-Assistent, "" = noch nicht gewählt
+# model:    frei wählbarer Modellname des Anbieters ("" = Standardmodell des Anbieters)
+# Leere Rollen erben von `default`. Globale KI-Regeln (ai_settings) gelten für alle Anbieter.
+# available: Dienste, die du schon hast (IDs aus providers.yml). Nur diese werden Aufgaben
+#            zugeteilt; weitere später im Formular „KI-Dienste“ hinzufügen.
+ai_providers:
+  available: [google]
+  services:
+    google:
+      access: api
+      github_connected: false
+      api_key_secret: GEMINI_API_KEY
+      # Preise in EUR (Projektwährung) für gemini-3.8-flash, Einführungspreis bis 31.12.2026
+      # ($0,75 / $3,75 pro 1 Mio. Tokens, Kurs 1 USD = 0,87 EUR, Stand 22.11.2026).
+      # Ab 1.1.2027 verdoppeln: 1.30 / 6.52. Suchen: 5.000/Monat gratis, danach 12.18 EUR pro 1.000.
+      price_input_per_mtok: 0.65
+      price_output_per_mtok: 3.26
+      price_per_1k_searches: 0
+  default:
+    provider: "chat"
+    model: ""
+  research:
+    provider: ""
+    model: ""
+    search_tools: []        # optional, IDs aus providers.yml > search_tools
+  brainstorming:
+    provider: ""
+    model: ""
+  writing:
+    provider: ""
+    model: ""
+  revision:
+    provider: ""
+    model: ""
+  fact_check:
+    provider: ""
+    model: ""
+  queue_processing:
+    agent: "manual"         # ID aus providers.yml > queue_agents
+    model: ""
+  rules:
+    fact_check_independent_of_writing: recommended   # recommended | required | off
+    require_web_research_for_research_role: true
+
+workflow:
+  current_phase: "writing"
+  current_chapter_id: null
+  current_section_id: null
+  require_section_writing_approval: true
+  require_section_approval: true
+  require_chapter_approval: true
+  fact_checking_default: "optional"
+
+updates:
+  auto: true          # neue GhostWriter-Versionen automatisch einspielen (docs/UPDATES.md)
+changes:
+  auto_merge: false   # gespeicherte Änderungen sofort übernehmen statt über „Änderungen übernehmen“ (START.md, Abschnitt 0)
+typesetting:
+  # Buchsatz für PDF, DOCX und EPUB der Auflagen (Projekteinstellungen)
+  page_size: a5        # a5 | 12x19 | 13.5x21.5 | a4
+  font: serif          # serif | sans
+  font_size: 11        # 10 | 10.5 | 11 | 11.5 | 12 (pt)
+  title_page: true     # Titelei: Titelseite
+  imprint: true        # Titelei: Impressum
+  toc: true            # Inhaltsverzeichnis
+  toc_depth: 1         # 1 = nur Kapitel, 2 = Kapitel und Abschnitte
+
+# Kapitel in Reihenfolge; Abschnitte je Kapitel in Reihenfolge.
+# Sichtbare Nummern ergeben sich aus der Reihenfolge, IDs bleiben stabil.
+#   - id: ch-01-einleitung
+#     title: "Einleitung"
+#     path: chapters/01-einleitung
+#     status: planned
+#     sections:
+#       - id: sec-01-01-zielsetzung
+#         title: "Zielsetzung"
+#         path: chapters/01-einleitung/sections/01-zielsetzung.md
+structure:
+  chapters:
+  - id: ch-01-revier-im-ueberblick
+    title: "Das Revier im Überblick"
+    path: chapters/01-revier-im-ueberblick
+    status: planned
+    sections:
+    - id: sec-01-01-gebrauch-des-buchs
+      title: "Zum Gebrauch des Buchs"
+      path: chapters/01-revier-im-ueberblick/sections/01-gebrauch-des-buchs.md
+    - id: sec-01-02-bora
+      title: "Bora"
+      path: chapters/01-revier-im-ueberblick/sections/02-bora.md
+    - id: sec-01-03-scirocco-maestral-gewitter
+      title: "Scirocco, Maestral und Gewitter"
+      path: chapters/01-revier-im-ueberblick/sections/03-scirocco-maestral-gewitter.md
+    - id: sec-01-04-stroemung-gezeiten-seegang
+      title: "Strömung, Gezeiten und Seegang"
+      path: chapters/01-revier-im-ueberblick/sections/04-stroemung-gezeiten-seegang.md
+    - id: sec-01-05-betonnung-karten-funk
+      title: "Betonnung, Karten, Wetterberichte und Funk"
+      path: chapters/01-revier-im-ueberblick/sections/05-betonnung-karten-funk.md
+    - id: sec-01-06-formalitaeten-italien-slowenien
+      title: "Formalitäten in Italien und Slowenien"
+      path: chapters/01-revier-im-ueberblick/sections/06-formalitaeten-italien-slowenien.md
+    - id: sec-01-07-formalitaeten-kroatien
+      title: "Formalitäten in Kroatien"
+      path: chapters/01-revier-im-ueberblick/sections/07-formalitaeten-kroatien.md
+    - id: sec-01-08-formalitaeten-bih-mne-alb
+      title: "Formalitäten in Bosnien-Herzegowina, Montenegro und Albanien"
+      path: chapters/01-revier-im-ueberblick/sections/08-formalitaeten-bih-mne-alb.md
+  - id: ch-02-triest-slowenien-westistrien
+    title: "Golf von Triest, Slowenien und Westistrien"
+    path: chapters/02-triest-slowenien-westistrien
+    status: in_progress
+    sections:
+    - id: sec-02-01-grado-monfalcone
+      title: "Grado und Monfalcone"
+      path: chapters/02-triest-slowenien-westistrien/sections/01-grado-monfalcone.md
+    - id: sec-02-02-triest
+      title: "Triest"
+      path: chapters/02-triest-slowenien-westistrien/sections/02-triest.md
+    - id: sec-02-03-koper-izola
+      title: "Koper und Izola"
+      path: chapters/02-triest-slowenien-westistrien/sections/03-koper-izola.md
+    - id: sec-02-04-piran-portoroz
+      title: "Piran und Portorož"
+      path: chapters/02-triest-slowenien-westistrien/sections/04-piran-portoroz.md
+    - id: sec-02-05-umag-novigrad
+      title: "Umag und Novigrad"
+      path: chapters/02-triest-slowenien-westistrien/sections/05-umag-novigrad.md
+    - id: sec-02-06-porec
+      title: "Poreč"
+      path: chapters/02-triest-slowenien-westistrien/sections/06-porec.md
+    - id: sec-02-07-rovinj
+      title: "Rovinj"
+      path: chapters/02-triest-slowenien-westistrien/sections/07-rovinj.md
+    - id: sec-02-08-brijuni-fazanski-kanal
+      title: "Brijuni und Fažanski kanal"
+      path: chapters/02-triest-slowenien-westistrien/sections/08-brijuni-fazanski-kanal.md
+    - id: sec-02-09-pula
+      title: "Pula"
+      path: chapters/02-triest-slowenien-westistrien/sections/09-pula.md
+    - id: sec-02-10-medulin-kamenjak
+      title: "Medulin und Kap Kamenjak"
+      path: chapters/02-triest-slowenien-westistrien/sections/10-medulin-kamenjak.md
+  - id: ch-03-kvarner
+    title: "Kvarner"
+    path: chapters/03-kvarner
+    status: in_progress
+    sections:
+    - id: sec-03-01-rabac-plomin
+      title: "Ostküste Istriens: Rabac und Plomin"
+      path: chapters/03-kvarner/sections/01-rabac-plomin.md
+    - id: sec-03-02-opatija-rijeka
+      title: "Opatija und Rijeka"
+      path: chapters/03-kvarner/sections/02-opatija-rijeka.md
+    - id: sec-03-03-krk-nord
+      title: "Krk: der Norden"
+      path: chapters/03-kvarner/sections/03-krk-nord.md
+    - id: sec-03-04-krk-sued
+      title: "Krk: der Süden"
+      path: chapters/03-kvarner/sections/04-krk-sued.md
+    - id: sec-03-05-vinodolski-kanal
+      title: "Vinodolski kanal"
+      path: chapters/03-kvarner/sections/05-vinodolski-kanal.md
+    - id: sec-03-06-cres
+      title: "Cres"
+      path: chapters/03-kvarner/sections/06-cres.md
+    - id: sec-03-07-losinj-unije-susak
+      title: "Lošinj, Unije und Susak"
+      path: chapters/03-kvarner/sections/07-losinj-unije-susak.md
+    - id: sec-03-08-rab
+      title: "Rab"
+      path: chapters/03-kvarner/sections/08-rab.md
+    - id: sec-03-09-senj-velebitkanal-nord
+      title: "Senj und der nördliche Velebitkanal"
+      path: chapters/03-kvarner/sections/09-senj-velebitkanal-nord.md
+  - id: ch-04-norddalmatien
+    title: "Norddalmatien"
+    path: chapters/04-norddalmatien
+    status: in_progress
+    sections:
+    - id: sec-04-01-pag
+      title: "Pag"
+      path: chapters/04-norddalmatien/sections/01-pag.md
+    - id: sec-04-02-velebitkanal-sued-novigradsko-more
+      title: "Südlicher Velebitkanal und Novigradsko more"
+      path: chapters/04-norddalmatien/sections/02-velebitkanal-sued-novigradsko-more.md
+    - id: sec-04-03-olib-silba-premuda-molat
+      title: "Olib, Silba, Premuda und Molat"
+      path: chapters/04-norddalmatien/sections/03-olib-silba-premuda-molat.md
+    - id: sec-04-04-zadar
+      title: "Zadar"
+      path: chapters/04-norddalmatien/sections/04-zadar.md
+    - id: sec-04-05-ugljan-pasman
+      title: "Ugljan und Pašman"
+      path: chapters/04-norddalmatien/sections/05-ugljan-pasman.md
+    - id: sec-04-06-dugi-otok-telascica
+      title: "Dugi otok und Telašćica"
+      path: chapters/04-norddalmatien/sections/06-dugi-otok-telascica.md
+    - id: sec-04-07-kornaten
+      title: "Kornaten"
+      path: chapters/04-norddalmatien/sections/07-kornaten.md
+    - id: sec-04-08-murter-vodice
+      title: "Murter und Vodice"
+      path: chapters/04-norddalmatien/sections/08-murter-vodice.md
+    - id: sec-04-09-sibenik-krka
+      title: "Šibenik und Krka"
+      path: chapters/04-norddalmatien/sections/09-sibenik-krka.md
+    - id: sec-04-10-primosten-rogoznica
+      title: "Primošten und Rogoznica"
+      path: chapters/04-norddalmatien/sections/10-primosten-rogoznica.md
+  - id: ch-05-mitteldalmatien
+    title: "Mitteldalmatien"
+    path: chapters/05-mitteldalmatien
+    status: in_progress
+    sections:
+    - id: sec-05-01-trogir-ciovo
+      title: "Trogir und Čiovo"
+      path: chapters/05-mitteldalmatien/sections/01-trogir-ciovo.md
+    - id: sec-05-02-kastela-split
+      title: "Kaštela und Split"
+      path: chapters/05-mitteldalmatien/sections/02-kastela-split.md
+    - id: sec-05-03-solta
+      title: "Šolta"
+      path: chapters/05-mitteldalmatien/sections/03-solta.md
+    - id: sec-05-04-brac
+      title: "Brač"
+      path: chapters/05-mitteldalmatien/sections/04-brac.md
+    - id: sec-05-05-omis-makarska
+      title: "Omiš und die Makarska-Riviera"
+      path: chapters/05-mitteldalmatien/sections/05-omis-makarska.md
+    - id: sec-05-06-hvar-stadt-pakleni
+      title: "Hvar-Stadt und Pakleni otoci"
+      path: chapters/05-mitteldalmatien/sections/06-hvar-stadt-pakleni.md
+    - id: sec-05-07-stari-grad-jelsa
+      title: "Stari Grad und Jelsa"
+      path: chapters/05-mitteldalmatien/sections/07-stari-grad-jelsa.md
+    - id: sec-05-08-vis-komiza
+      title: "Vis und Komiža"
+      path: chapters/05-mitteldalmatien/sections/08-vis-komiza.md
+    - id: sec-05-09-bisevo-ausseninseln
+      title: "Biševo und die Außeninseln"
+      path: chapters/05-mitteldalmatien/sections/09-bisevo-ausseninseln.md
+  - id: ch-06-sueddalmatien
+    title: "Süddalmatien"
+    path: chapters/06-sueddalmatien
+    status: in_progress
+    sections:
+    - id: sec-06-01-korcula
+      title: "Korčula"
+      path: chapters/06-sueddalmatien/sections/01-korcula.md
+    - id: sec-06-02-peljesac
+      title: "Pelješac"
+      path: chapters/06-sueddalmatien/sections/02-peljesac.md
+    - id: sec-06-03-neretva-ploce
+      title: "Neretva und Ploče"
+      path: chapters/06-sueddalmatien/sections/03-neretva-ploce.md
+    - id: sec-06-04-neum-malo-more-ston
+      title: "Neum, Malo more und Ston"
+      path: chapters/06-sueddalmatien/sections/04-neum-malo-more-ston.md
+    - id: sec-06-05-lastovo
+      title: "Lastovo"
+      path: chapters/06-sueddalmatien/sections/05-lastovo.md
+    - id: sec-06-06-mljet
+      title: "Mljet"
+      path: chapters/06-sueddalmatien/sections/06-mljet.md
+    - id: sec-06-07-elaphiten
+      title: "Die Elaphiten"
+      path: chapters/06-sueddalmatien/sections/07-elaphiten.md
+  - id: ch-07-dubrovnik-montenegro
+    title: "Dubrovnik und Montenegro"
+    path: chapters/07-dubrovnik-montenegro
+    status: in_progress
+    sections:
+    - id: sec-07-01-dubrovnik-gruz
+      title: "Dubrovnik und Gruž"
+      path: chapters/07-dubrovnik-montenegro/sections/01-dubrovnik-gruz.md
+    - id: sec-07-02-cavtat-zupski-zaliv
+      title: "Cavtat und Župski zaliv"
+      path: chapters/07-dubrovnik-montenegro/sections/02-cavtat-zupski-zaliv.md
+    - id: sec-07-03-herceg-novi
+      title: "Herceg Novi"
+      path: chapters/07-dubrovnik-montenegro/sections/03-herceg-novi.md
+    - id: sec-07-04-tivat
+      title: "Tivat"
+      path: chapters/07-dubrovnik-montenegro/sections/04-tivat.md
+    - id: sec-07-05-kotor-risan
+      title: "Kotor und Risan"
+      path: chapters/07-dubrovnik-montenegro/sections/05-kotor-risan.md
+    - id: sec-07-06-budva
+      title: "Budva"
+      path: chapters/07-dubrovnik-montenegro/sections/06-budva.md
+    - id: sec-07-07-bar-ulcinj
+      title: "Bar und Ulcinj"
+      path: chapters/07-dubrovnik-montenegro/sections/07-bar-ulcinj.md
+  - id: ch-08-albanien
+    title: "Albanien"
+    path: chapters/08-albanien
+    status: planned
+    sections:
+    - id: sec-08-01-bojana-grenze
+      title: "Bojana und die Grenze zu Montenegro"
+      path: chapters/08-albanien/sections/01-bojana-grenze.md
+    - id: sec-08-02-shengjin-drin
+      title: "Shëngjin und die Drin-Bucht"
+      path: chapters/08-albanien/sections/02-shengjin-drin.md
+    - id: sec-08-03-rodon-lalzi
+      title: "Kap Rodon und die Bucht von Lalzi"
+      path: chapters/08-albanien/sections/03-rodon-lalzi.md
+    - id: sec-08-04-durres
+      title: "Durrës"
+      path: chapters/08-albanien/sections/04-durres.md
+    - id: sec-08-05-durres-vjosa
+      title: "Von Durrës bis zur Vjosa"
+      path: chapters/08-albanien/sections/05-durres-vjosa.md
+    - id: sec-08-06-vlore
+      title: "Vlorë"
+      path: chapters/08-albanien/sections/06-vlore.md
+    - id: sec-08-07-sazan-karaburun
+      title: "Sazan und Karaburun"
+      path: chapters/08-albanien/sections/07-sazan-karaburun.md
+    - id: sec-08-08-albanische-riviera
+      title: "Die albanische Riviera"
+      path: chapters/08-albanien/sections/08-albanische-riviera.md
+    - id: sec-08-09-sarande
+      title: "Sarandë"
+      path: chapters/08-albanien/sections/09-sarande.md
+  - id: ch-09-apulien
+    title: "Apulien"
+    path: chapters/09-apulien
+    status: planned
+    sections:
+    - id: sec-09-01-leuca-castro
+      title: "Santa Maria di Leuca und Castro"
+      path: chapters/09-apulien/sections/01-leuca-castro.md
+    - id: sec-09-02-otranto
+      title: "Otranto"
+      path: chapters/09-apulien/sections/02-otranto.md
+    - id: sec-09-03-brindisi
+      title: "Brindisi"
+      path: chapters/09-apulien/sections/03-brindisi.md
+    - id: sec-09-04-monopoli-polignano
+      title: "Monopoli und Polignano a Mare"
+      path: chapters/09-apulien/sections/04-monopoli-polignano.md
+    - id: sec-09-05-bari
+      title: "Bari"
+      path: chapters/09-apulien/sections/05-bari.md
+    - id: sec-09-06-molfetta-trani-barletta
+      title: "Molfetta, Trani und Barletta"
+      path: chapters/09-apulien/sections/06-molfetta-trani-barletta.md
+    - id: sec-09-07-manfredonia
+      title: "Manfredonia"
+      path: chapters/09-apulien/sections/07-manfredonia.md
+  - id: ch-10-gargano-po-delta
+    title: "Vom Gargano bis zum Po-Delta"
+    path: chapters/10-gargano-po-delta
+    status: planned
+    sections:
+    - id: sec-10-01-vieste-peschici
+      title: "Vieste und Peschici"
+      path: chapters/10-gargano-po-delta/sections/01-vieste-peschici.md
+    - id: sec-10-02-tremiti
+      title: "Die Tremiti-Inseln"
+      path: chapters/10-gargano-po-delta/sections/02-tremiti.md
+    - id: sec-10-03-termoli-vasto-ortona
+      title: "Termoli, Vasto und Ortona"
+      path: chapters/10-gargano-po-delta/sections/03-termoli-vasto-ortona.md
+    - id: sec-10-04-pescara
+      title: "Pescara"
+      path: chapters/10-gargano-po-delta/sections/04-pescara.md
+    - id: sec-10-05-san-benedetto-civitanova
+      title: "Von San Benedetto bis Civitanova"
+      path: chapters/10-gargano-po-delta/sections/05-san-benedetto-civitanova.md
+    - id: sec-10-06-ancona
+      title: "Ancona"
+      path: chapters/10-gargano-po-delta/sections/06-ancona.md
+    - id: sec-10-07-fano-pesaro
+      title: "Fano und Pesaro"
+      path: chapters/10-gargano-po-delta/sections/07-fano-pesaro.md
+    - id: sec-10-08-rimini-cervia
+      title: "Rimini und Cervia"
+      path: chapters/10-gargano-po-delta/sections/08-rimini-cervia.md
+    - id: sec-10-09-ravenna-porto-garibaldi
+      title: "Ravenna und Porto Garibaldi"
+      path: chapters/10-gargano-po-delta/sections/09-ravenna-porto-garibaldi.md
+  - id: ch-11-golf-von-venedig
+    title: "Golf von Venedig"
+    path: chapters/11-golf-von-venedig
+    status: planned
+    sections:
+    - id: sec-11-01-po-delta
+      title: "Das Po-Delta"
+      path: chapters/11-golf-von-venedig/sections/01-po-delta.md
+    - id: sec-11-02-chioggia
+      title: "Chioggia"
+      path: chapters/11-golf-von-venedig/sections/02-chioggia.md
+    - id: sec-11-03-venedig
+      title: "Venedig"
+      path: chapters/11-golf-von-venedig/sections/03-venedig.md
+    - id: sec-11-04-lagune
+      title: "Die Lagune von Venedig"
+      path: chapters/11-golf-von-venedig/sections/04-lagune.md
+    - id: sec-11-05-caorle-lignano
+      title: "Caorle und Lignano"
+      path: chapters/11-golf-von-venedig/sections/05-caorle-lignano.md
+
+style:
+  # Eigener Stil für dieses Fachbuch; ersetzt die Standard-Erzählstimme aus assistant.yml.
+  perspective: "keine Ich-Perspektive; sachliche Beschreibung des Reviers"
+  tense: "Präsens"
+  address: "keine direkte Leseransprache als Grundform; Handlungsempfehlungen knapp im Imperativ oder unpersönlich"
+  register: "neutrales Standarddeutsch für Leser in Deutschland, Österreich und der Schweiz; seemännische Fachsprache auf dem Niveau eines Segelscheins"
+  tone:
+    - "sachlich"
+    - "knapp und nüchtern, wie ein Hafenhandbuch"
+  features:
+    - "Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten"
+    - "Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend"
+    - "Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen"
+    - "Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben"
+    - "keine touristischen Werbeformeln, keine Anekdoten"
+  source: "festgelegt im Einstiegsdialog am 26.11.2026"
+
+ai_disclosure:
+  mode: functions
+  placement: imprint

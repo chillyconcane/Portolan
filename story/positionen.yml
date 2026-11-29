@@ -1,0 +1,3587 @@
+# Lage der Orte aus story/places.yml (Kapitel 2 bis 4). Eigene Datei, weil places.schema.json kein Positionsfeld kennt.
+# herkunft: Manuskript = Koordinate der Vorlage; berechnet = aus Peilung und Abstand im Manuskript; eigene Schätzung = nicht geprüft.
+# bilder = Karten und Pläne im Buch, auf denen der Ort eingezeichnet ist.
+# pdf = Fundstelle in der Vorlage (NGA Pub. 132, 2011, Druckseite und Absatz); pdf_skizze = Ort erscheint in einer Skizze oder Abbildung der Vorlage.
+# Nicht zur Navigation verwenden.
+stand: '2026-11-27'
+bezug: WGS84 (Annahme; die Vorlage nennt kein Bezugssystem)
+positionen:
+- place: pl-golf-von-triest
+  lat: 45.63333
+  lon: 13.58333
+  anzeige: 45°38,0'N, 13°35,0'E
+  genauigkeit_sm: 3
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-istrien
+  lat: 45.25
+  lon: 13.91667
+  anzeige: 45°15,0'N, 13°55,0'E
+  genauigkeit_sm: 10
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-porto-buso
+  lat: 45.71667
+  lon: 13.25
+  anzeige: 45°43,0'N, 13°15,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-porto-nogaro
+  lat: 45.80833
+  lon: 13.225
+  anzeige: 45°48,5'N, 13°13,5'E
+  genauigkeit_sm: 1
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-grado
+  lat: 45.66667
+  lon: 13.38333
+  anzeige: 45°40,0'N, 13°23,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-aquileia
+  lat: 45.75833
+  lon: 13.38333
+  anzeige: 45°45,5'N, 13°23,0'E
+  genauigkeit_sm: 1.4
+  herkunft: 'berechnet aus dem Manuskript: 5.5 sm N von Grado'
+- place: pl-banco-mula-di-muggia
+  lat: 45.63956
+  lon: 13.42212
+  anzeige: 45°38,4'N, 13°25,3'E
+  genauigkeit_sm: 1.1
+  herkunft: 'berechnet aus dem Manuskript: 2.3 sm SO von Grado'
+- place: pl-punta-sdobba
+  lat: 45.71667
+  lon: 13.55
+  anzeige: 45°43,0'N, 13°33,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  osm_abgleich:
+    objekt: Leuchtfeuer Punta Sdobba
+    lat: 45.72165
+    lon: 13.57162
+    abstand_sm: 0.95
+- place: pl-isonzo
+  lat: 45.71667
+  lon: 13.55
+  anzeige: 45°43,0'N, 13°33,0'E
+  genauigkeit_sm: 0.9
+  herkunft: 'berechnet aus dem Manuskript: an Punta Sdobba'
+- place: pl-golfo-di-panzano
+  lat: 45.75833
+  lon: 13.575
+  anzeige: 45°45,5'N, 13°34,5'E
+  genauigkeit_sm: 1
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-duino
+  lat: 45.77325
+  lon: 13.59813
+  anzeige: 45°46,4'N, 13°35,9'E
+  genauigkeit_sm: 0.05
+  herkunft: OpenStreetMap/OpenSeaMap (Hafenfeuer Duino), abgerufen 26.11.2026
+  abweichung_frueher_sm: 1.06
+- place: pl-monfalcone
+  lat: 45.78333
+  lon: 13.55
+  anzeige: 45°47,0'N, 13°33,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-sistiana
+  lat: 45.76667
+  lon: 13.63333
+  anzeige: 45°46,0'N, 13°38,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-aurisina
+  lat: 45.7431
+  lon: 13.66712
+  anzeige: 45°44,6'N, 13°40,0'E
+  genauigkeit_sm: 1.1
+  herkunft: 'berechnet aus dem Manuskript: 2 sm SO von Sistiana'
+- place: pl-santa-croce-di-trieste
+  lat: 45.72650
+  lon: 13.69050
+  anzeige: 45°43,6'N, 13°41,4'E
+  genauigkeit_sm: 0.1
+  herkunft: "OSM-Abgleich 27.11.2026: Hafen Santa Croce mit Leuchtfeuer (OpenSeaMap)"
+  hinweis: "vorher 45°44,0'N, 13°40,8'E (eigene Schätzung, nicht geprüft), Abweichung 0.60 sm"
+- place: pl-miramare
+  lat: 45.70250
+  lon: 13.71250
+  anzeige: 45°42,2'N, 13°42,8'E
+  genauigkeit_sm: 0.2
+  herkunft: "OSM-Abgleich 27.11.2026: Landzunge von Miramare bei Grignano (OSM-Küstenlinie)"
+  hinweis: "vorher 45°42,1'N, 13°43,6'E (berechnet aus dem Manuskript: 5.5 sm SO von Sistiana), Abweichung 0.58 sm"
+- place: pl-valle-grignano
+  lat: 45.70750
+  lon: 13.71350
+  anzeige: 45°42,5'N, 13°42,8'E
+  genauigkeit_sm: 0.1
+  herkunft: "OSM-Abgleich 27.11.2026: Hafen Grignano mit Leuchtfeuer (OpenSeaMap)"
+  hinweis: "vorher 45°42,4'N, 13°42,6'E (eigene Schätzung, nicht geprüft), Abweichung 0.15 sm"
+- place: pl-barcola
+  lat: 45.68200
+  lon: 13.75100
+  anzeige: 45°40,9'N, 13°45,1'E
+  genauigkeit_sm: 0.1
+  herkunft: "OSM-Abgleich 27.11.2026: Hafen Barcola mit Leuchtfeuer (OpenSeaMap)"
+  hinweis: "vorher 45°40,6'N, 13°45,8'E (berechnet aus dem Manuskript: 2.2 sm SO von Miramare), Abweichung 0.63 sm"
+- place: pl-triest
+  lat: 45.65
+  lon: 13.76667
+  anzeige: 45°39,0'N, 13°46,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-porto-franco-vecchio
+  lat: 45.66667
+  lon: 13.75833
+  anzeige: 45°40,0'N, 13°45,5'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-porto-doganale
+  lat: 45.64667
+  lon: 13.76
+  anzeige: 45°38,8'N, 13°45,6'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-porto-franco-nuovo
+  lat: 45.63167
+  lon: 13.75667
+  anzeige: 45°37,9'N, 13°45,4'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-faro-della-vittoria
+  lat: 45.675
+  lon: 13.75833
+  anzeige: 45°40,5'N, 13°45,5'E
+  genauigkeit_sm: 0.3
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-monte-nanos
+  lat: 45.775
+  lon: 14.05
+  anzeige: 45°46,5'N, 14°03,0'E
+  genauigkeit_sm: 1
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-monte-concanello
+  lat: 45.66667
+  lon: 13.8
+  anzeige: 45°40,0'N, 13°48,0'E
+  genauigkeit_sm: 1
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-monte-grisa
+  lat: 45.69833
+  lon: 13.76667
+  anzeige: 45°41,9'N, 13°46,0'E
+  genauigkeit_sm: 0.3
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-baia-di-muggia
+  lat: 45.61667
+  lon: 13.75
+  anzeige: 45°37,0'N, 13°45,0'E
+  genauigkeit_sm: 1
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-muggia
+  lat: 45.60333
+  lon: 13.76667
+  anzeige: 45°36,2'N, 13°46,0'E
+  genauigkeit_sm: 0.3
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-punta-sottile
+  lat: 45.60667
+  lon: 13.72
+  anzeige: 45°36,4'N, 13°43,2'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-koperski-zaliv
+  lat: 45.55
+  lon: 13.66667
+  anzeige: 45°33,0'N, 13°40,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-debeli
+  lat: 45.59029
+  lon: 13.70335
+  anzeige: 45°35,4'N, 13°42,2'E
+  genauigkeit_sm: 0.3
+  herkunft: "OSM-Abgleich 27.11.2026: Kap an die nächste OSM-Küstenlinie gesetzt"
+  hinweis: "vorher 45°35,4'N, 13°42,0'E (eigene Schätzung, nicht geprüft), Abweichung 0.14 sm"
+- place: pl-rt-ronco
+  lat: 45.53773
+  lon: 13.61955
+  anzeige: 45°32,3'N, 13°37,2'E
+  genauigkeit_sm: 0.3
+  herkunft: "OSM-Abgleich 27.11.2026: Kap an die nächste OSM-Küstenlinie gesetzt"
+  hinweis: "vorher 45°31,9'N, 13°36,9'E (berechnet aus dem Manuskript: 5 sm SW von Rt Debeli), Abweichung 0.43 sm"
+- place: pl-rizana
+  lat: 45.56
+  lon: 13.75667
+  anzeige: 45°33,6'N, 13°45,4'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-monte-sermino
+  lat: 45.55
+  lon: 13.76667
+  anzeige: 45°33,0'N, 13°46,0'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-koper
+  lat: 45.55
+  lon: 13.73333
+  anzeige: 45°33,0'N, 13°44,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-izola
+  lat: 45.53950
+  lon: 13.66050
+  anzeige: 45°32,4'N, 13°39,6'E
+  genauigkeit_sm: 0.2
+  herkunft: "OSM-Abgleich 27.11.2026: Altstadt Izola an der OSM-Küstenlinie"
+  hinweis: "vorher 45°32,0'N, 13°39,0'E (Manuskript (Koordinate der Vorlage, Minutengenauigkeit)), Abweichung 0.58 sm"
+- place: pl-piranski-zaliv
+  lat: 45.5
+  lon: 13.56667
+  anzeige: 45°30,0'N, 13°34,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-madona
+  lat: 45.53022
+  lon: 13.56321
+  anzeige: 45°31,8'N, 13°33,8'E
+  genauigkeit_sm: 0.05
+  herkunft: OpenStreetMap/OpenSeaMap (Leuchtfeuer Rt Madona), abgerufen 26.11.2026
+  abweichung_frueher_sm: 0.11
+- place: pl-piran
+  lat: 45.53333
+  lon: 13.56667
+  anzeige: 45°32,0'N, 13°34,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-portoroz
+  lat: 45.515
+  lon: 13.59167
+  anzeige: 45°30,9'N, 13°35,5'E
+  genauigkeit_sm: 0.3
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-rt-gornja-savudrija
+  lat: 45.5
+  lon: 13.5
+  anzeige: 45°30,0'N, 13°30,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-far
+  lat: 45.48997
+  lon: 13.49105
+  anzeige: 45°29,4'N, 13°29,5'E
+  genauigkeit_sm: 0.05
+  herkunft: OpenStreetMap/OpenSeaMap (Leuchtfeuer Savudrija), abgerufen 26.11.2026
+  abweichung_frueher_sm: 0.03
+- place: pl-umag
+  lat: 45.43333
+  lon: 13.51667
+  anzeige: 45°26,0'N, 13°31,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-plicina-paklena
+  lat: 45.44153
+  lon: 13.50352
+  herkunft: OpenStreetMap/OpenSeaMap (Leuchtfeuer Pličina Paklena), abgerufen 26.11.2026
+  anzeige: 45°26,5'N, 13°30,2'E
+  genauigkeit_sm: 0.05
+- place: pl-rt-dajla
+  lat: 45.35190
+  lon: 13.53809
+  anzeige: 45°21,1'N, 13°32,3'E
+  genauigkeit_sm: 0.3
+  herkunft: "OSM-Abgleich 27.11.2026: Kap an die nächste OSM-Küstenlinie gesetzt"
+  hinweis: "vorher 45°21,0'N, 13°32,0'E (Manuskript (Koordinate der Vorlage, Minutengenauigkeit)), Abweichung 0.23 sm"
+- place: pl-luka-dajla
+  lat: 45.35
+  lon: 13.54045
+  anzeige: 45°21,0'N, 13°32,4'E
+  genauigkeit_sm: 0.9
+  herkunft: 'berechnet aus dem Manuskript: 0.3 sm O von Rt Dajla'
+- place: pl-rt-komun
+  lat: null
+  lon: null
+  herkunft: offen
+  hinweis: Lage im Manuskript nicht genau genug angegeben
+- place: pl-novigrad
+  lat: 45.31667
+  lon: 13.56667
+  anzeige: 45°19,0'N, 13°34,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-lameja
+  lat: 45.31848
+  lon: 13.55579
+  anzeige: 45°19,1'N, 13°33,3'E
+  genauigkeit_sm: 1.0
+  herkunft: 'berechnet aus dem Manuskript: 1.2 sm NNW von Rt Zub'
+- place: pl-luka-mirna
+  lat: 45.3
+  lon: 13.56667
+  anzeige: 45°18,0'N, 13°34,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-mirna
+  lat: 45.31833
+  lon: 13.60333
+  anzeige: 45°19,1'N, 13°36,2'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-plicina-val
+  lat: 45.31529
+  lon: 13.54484
+  anzeige: 45°18,9'N, 13°32,7'E
+  genauigkeit_sm: 1.2
+  herkunft: 'berechnet aus dem Manuskript: 0.5 sm WSW von Rt Lameja'
+- place: pl-rt-zub
+  lat: 45.3
+  lon: 13.56667
+  anzeige: 45°18,0'N, 13°34,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  osm_abgleich:
+    objekt: Leuchtfeuer Zub
+    lat: 45.29836
+    lon: 13.56905
+    abstand_sm: 0.14
+- place: pl-porec
+  lat: 45.23333
+  lon: 13.58333
+  anzeige: 45°14,0'N, 13°35,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-sveti-nikola-porec
+  lat: 45.22803
+  lon: 13.58461
+  anzeige: 45°13,7'N, 13°35,1'E
+  genauigkeit_sm: 0.05
+  herkunft: OpenStreetMap/OpenSeaMap (Leuchtfeuer Otočić Sv. Nikola), abgerufen 26.11.2026
+  abweichung_frueher_sm: 0.2
+- place: pl-hrid-barbaran
+  lat: 45.23002
+  lon: 13.58588
+  anzeige: 45°13,8'N, 13°35,2'E
+  genauigkeit_sm: 0.05
+  herkunft: OpenStreetMap/OpenSeaMap (Leuchtfeuer Hrid Barbaran), abgerufen 26.11.2026
+  abweichung_frueher_sm: 0.32
+- place: pl-limski-kanal
+  lat: 45.11667
+  lon: 13.6
+  anzeige: 45°07,0'N, 13°36,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-kriz
+  lat: 45.11653
+  lon: 13.60669
+  anzeige: 45°07,0'N, 13°36,4'E
+  genauigkeit_sm: 0.3
+  herkunft: "OSM-Abgleich 27.11.2026: Kap an die nächste OSM-Küstenlinie gesetzt"
+  hinweis: "vorher 45°06,7'N, 13°35,6'E (berechnet aus dem Manuskript: 2.4 sm NW von Rovinj), Abweichung 0.64 sm"
+- place: pl-rt-sjole
+  lat: 45.13341
+  lon: 13.59635
+  anzeige: 45°08,0'N, 13°35,8'E
+  genauigkeit_sm: 0.3
+  herkunft: "OSM-Abgleich 27.11.2026: Kap an die nächste OSM-Küstenlinie gesetzt"
+  hinweis: "vorher 45°07,6'N, 13°35,1'E (berechnet aus dem Manuskript: 1 sm NNW von Rt Križ), Abweichung 0.64 sm"
+- place: pl-plicina-mramori
+  lat: 45.14691
+  lon: 13.56933
+  anzeige: 45°08,8'N, 13°34,2'E
+  genauigkeit_sm: 0.05
+  herkunft: OpenStreetMap/OpenSeaMap (Leuchtfeuer Plićina Mramori), abgerufen 26.11.2026
+  abweichung_frueher_sm: 0.65
+- place: pl-rovinj
+  lat: 45.08333
+  lon: 13.63333
+  anzeige: 45°05,0'N, 13°38,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-korente
+  lat: 45.06667
+  lon: 13.63333
+  anzeige: 45°04,0'N, 13°38,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-montauro
+  lat: 45.07283
+  lon: 13.63695
+  anzeige: 45°04,4'N, 13°38,2'E
+  genauigkeit_sm: 0.9
+  herkunft: 'berechnet aus dem Manuskript: 0.4 sm NNO von Rt Korente'
+- place: pl-rt-mucja
+  lat: 45.08616
+  lon: 13.63695
+  anzeige: 45°05,2'N, 13°38,2'E
+  genauigkeit_sm: 1.2
+  herkunft: 'berechnet aus dem Manuskript: 0.8 sm N von Rt Montauro'
+- place: pl-rt-sveta-eufemija
+  lat: 45.08395
+  lon: 13.62945
+  anzeige: 45°05,0'N, 13°37,8'E
+  genauigkeit_sm: 0.05
+  herkunft: OpenStreetMap/OpenSeaMap (Leuchtfeuer Rt Sveta Eufemija), abgerufen 26.11.2026
+  abweichung_frueher_sm: 0.14
+- place: pl-sveta-katarina-rovinj
+  lat: 45.07615
+  lon: 13.62725
+  anzeige: 45°04,6'N, 13°37,6'E
+  genauigkeit_sm: 0.05
+  herkunft: OpenStreetMap/OpenSeaMap (Insel Sveta Katarina), abgerufen 26.11.2026
+  abweichung_frueher_sm: 0.14
+- place: pl-banjole
+  lat: 45.07409
+  lon: 13.61174
+  anzeige: 45°04,4'N, 13°36,7'E
+  genauigkeit_sm: 0.05
+  herkunft: OpenStreetMap/OpenSeaMap (Insel Banjol), abgerufen 26.11.2026
+  abweichung_frueher_sm: 0.26
+- place: pl-turnina-vrh
+  lat: 45.09609
+  lon: 13.67695
+  anzeige: 45°05,8'N, 13°40,6'E
+  genauigkeit_sm: 1.1
+  herkunft: 'berechnet aus dem Manuskript: 2 sm ONO von Rovinj'
+- place: pl-sveti-martin-vrh
+  lat: 45.14226
+  lon: 13.71679
+  anzeige: 45°08,5'N, 13°43,0'E
+  genauigkeit_sm: 1.4
+  herkunft: 'berechnet aus dem Manuskript: 5 sm NO von Rovinj'
+- place: pl-plicina-porer-rovinj
+  lat: null
+  lon: null
+  herkunft: offen
+  hinweis: Lage im Manuskript nicht genau genug angegeben
+- place: pl-hrid-sveti-ivan-na-pucini
+  lat: 45.04299
+  lon: 13.61414
+  anzeige: 45°02,6'N, 13°36,8'E
+  genauigkeit_sm: 0.05
+  herkunft: OpenStreetMap/OpenSeaMap (Leuchtfeuer Hrid Sveti Ivan na Pučini), abgerufen 26.11.2026
+  abweichung_frueher_sm: 0.24
+- place: pl-rt-barbariga
+  lat: 44.98760
+  lon: 13.74147
+  anzeige: 44°59,3'N, 13°44,5'E
+  genauigkeit_sm: 0.3
+  herkunft: "OSM-Abgleich 27.11.2026: Kap an die nächste OSM-Küstenlinie gesetzt"
+  hinweis: "vorher 44°59,4'N, 13°44,5'E (berechnet aus dem Manuskript: 6.5 sm SO von Rt Korente), Abweichung 0.15 sm"
+- place: pl-brijuni
+  lat: 44.91667
+  lon: 13.75
+  anzeige: 44°55,0'N, 13°45,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-veli-brijun
+  lat: 44.90833
+  lon: 13.76667
+  anzeige: 44°54,5'N, 13°46,0'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-rt-peneda
+  lat: 44.89279
+  lon: 13.75946
+  anzeige: 44°53,6'N, 13°45,6'E
+  genauigkeit_sm: 0.3
+  herkunft: "OSM-Abgleich 27.11.2026: Kap an die nächste OSM-Küstenlinie gesetzt"
+  hinweis: "vorher 44°53,4'N, 13°45,9'E (eigene Schätzung, nicht geprüft), Abweichung 0.29 sm"
+- place: pl-mali-brijun
+  lat: 44.93600
+  lon: 13.73500
+  anzeige: 44°56,2'N, 13°44,1'E
+  genauigkeit_sm: 0.2
+  herkunft: "OSM-Abgleich 27.11.2026: Insel Mali Brijun in OSM-Küstenlinie"
+  hinweis: "vorher 44°56,5'N, 13°44,5'E (eigene Schätzung, nicht geprüft), Abweichung 0.44 sm"
+- place: pl-fazanski-kanal
+  lat: 44.88333
+  lon: 13.8
+  anzeige: 44°53,0'N, 13°48,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-sveti-jerolim
+  lat: 44.89850
+  lon: 13.78750
+  anzeige: 44°53,9'N, 13°47,2'E
+  genauigkeit_sm: 0.1
+  herkunft: "OSM-Abgleich 27.11.2026: Insel in OSM-Küstenlinie, nahe Leuchtfeuer Sv. Jerolim"
+  hinweis: "vorher 44°54,2'N, 13°47,6'E (eigene Schätzung, nicht geprüft), Abweichung 0.38 sm"
+- place: pl-kozada
+  lat: 44.89667
+  lon: 13.8
+  anzeige: 44°53,8'N, 13°48,0'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-rt-kristo
+  lat: 44.89040
+  lon: 13.79450
+  anzeige: 44°53,4'N, 13°47,7'E
+  genauigkeit_sm: 0.05
+  herkunft: "OSM-Abgleich 27.11.2026: Leuchtfeuer Rt Kristo (OpenSeaMap)"
+  hinweis: "vorher 44°53,4'N, 13°48,6'E (eigene Schätzung, nicht geprüft), Abweichung 0.66 sm"
+- place: pl-fazana
+  lat: 44.92833
+  lon: 13.81
+  anzeige: 44°55,7'N, 13°48,6'E
+  genauigkeit_sm: 0.9
+  herkunft: 'berechnet aus dem Manuskript: 2.3 sm N von Rt Kristo'
+- place: pl-vodnjan
+  lat: 44.96369
+  lon: 13.85994
+  anzeige: 44°57,8'N, 13°51,6'E
+  genauigkeit_sm: 1.4
+  herkunft: 'berechnet aus dem Manuskript: 3 sm NO von Fažana'
+- place: pl-rt-mrtulin
+  lat: 44.95535
+  lon: 13.78561
+  anzeige: 44°57,3'N, 13°47,1'E
+  genauigkeit_sm: 0.3
+  herkunft: "OSM-Abgleich 27.11.2026: Kap an die nächste OSM-Küstenlinie gesetzt"
+  hinweis: "vorher 44°57,3'N, 13°47,7'E (berechnet aus dem Manuskript: 1.7 sm NNW von Fažana), Abweichung 0.39 sm"
+- place: pl-luka-pula
+  lat: 44.88333
+  lon: 13.8
+  anzeige: 44°53,0'N, 13°48,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-kumpar
+  lat: 44.88680
+  lon: 13.79020
+  anzeige: 44°53,2'N, 13°47,4'E
+  genauigkeit_sm: 0.1
+  herkunft: "OSM-Abgleich 27.11.2026: Leuchtfeuer „Rt Kumpare“ (OpenSeaMap), gleichgesetzt mit Rt Kumpar"
+  hinweis: "vorher 44°52,5'N, 13°48,6'E (berechnet aus dem Manuskript: 0.9 sm S von Rt Kristo), Abweichung 1.10 sm; Widerspruch zur Manuskriptangabe (0,9 sm S von Rt Kristo) offen"
+- place: pl-amphitheater-pula
+  lat: 44.87333
+  lon: 13.85
+  anzeige: 44°52,4'N, 13°51,0'E
+  genauigkeit_sm: 0.2
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-uljanik
+  lat: 44.87333
+  lon: 13.83667
+  anzeige: 44°52,4'N, 13°50,2'E
+  genauigkeit_sm: 0.3
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-sveta-katarina-pula
+  lat: 44.87667
+  lon: 13.82333
+  anzeige: 44°52,6'N, 13°49,4'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-sveti-andrija-pula
+  lat: 44.87
+  lon: 13.82333
+  anzeige: 44°52,2'N, 13°49,4'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-sveti-petar-pula
+  lat: 44.87870
+  lon: 13.82548
+  anzeige: 44°52,7'N, 13°49,5'E
+  genauigkeit_sm: 0.3
+  herkunft: "OSM-Abgleich 27.11.2026: Kap an die nächste OSM-Küstenlinie gesetzt"
+  hinweis: "vorher 44°52,9'N, 13°49,6'E (eigene Schätzung, nicht geprüft), Abweichung 0.19 sm"
+- place: pl-rt-verudica
+  lat: 44.83320
+  lon: 13.83370
+  anzeige: 44°50,0'N, 13°50,0'E
+  genauigkeit_sm: 0.05
+  herkunft: "OSM-Abgleich 27.11.2026: Leuchtfeuer Rt Verudica (OpenSeaMap)"
+  hinweis: "vorher 44°49,9'N, 13°49,5'E (berechnet aus dem Manuskript: 5.5 sm NW von Rt Kamenjak), Abweichung 0.37 sm"
+- place: pl-rt-kamenjak
+  lat: 44.76667
+  lon: 13.91667
+  anzeige: 44°46,0'N, 13°55,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-premantura
+  lat: 44.80833
+  lon: 13.91667
+  anzeige: 44°48,5'N, 13°55,0'E
+  genauigkeit_sm: 1.1
+  herkunft: 'berechnet aus dem Manuskript: 2.5 sm N von Rt Kamenjak'
+- place: pl-hrid-porer
+  lat: 44.75833
+  lon: 13.89
+  anzeige: 44°45,5'N, 13°53,4'E
+  genauigkeit_sm: 0.2
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-plicina-albanez
+  lat: 44.73524
+  lon: 13.90347
+  anzeige: 44°44,1'N, 13°54,2'E
+  genauigkeit_sm: 0.6
+  herkunft: 'berechnet aus dem Manuskript: 1.5 sm SSO von Hrid Porer'
+- place: pl-medulinski-zaljev
+  lat: 44.8
+  lon: 13.94167
+  anzeige: 44°48,0'N, 13°56,5'E
+  genauigkeit_sm: 1
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-rt-kasteja
+  lat: 44.80366
+  lon: 13.96247
+  anzeige: 44°48,2'N, 13°57,7'E
+  genauigkeit_sm: 0.3
+  herkunft: "OSM-Abgleich 27.11.2026: Kap an die nächste OSM-Küstenlinie gesetzt"
+  hinweis: "vorher 44°47,8'N, 13°57,6'E (eigene Schätzung, nicht geprüft), Abweichung 0.43 sm"
+- place: pl-fenera
+  lat: 44.78167
+  lon: 13.94333
+  anzeige: 44°46,9'N, 13°56,6'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-rt-marlera
+  lat: 44.80221
+  lon: 14.00000
+  anzeige: 44°48,1'N, 14°00,0'E
+  genauigkeit_sm: 0.3
+  herkunft: "OSM-Abgleich 27.11.2026: Kap an die nächste OSM-Küstenlinie gesetzt"
+  hinweis: "vorher 44°48,0'N, 14°00,0'E (Manuskript (Koordinate der Vorlage, Minutengenauigkeit)), Abweichung 0.13 sm"
+  pdf: "Pub. 132 (2011), S. 129; S. 131 Abs. 11.0; S. 142 Abs. 11.44; S. 143 Abs. 11.46"
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-03-01-kvarner-uebersicht
+- place: pl-ucka
+  lat: 45.28333
+  lon: 14.2
+  anzeige: 45°17,0'N, 14°12,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 141 Abs. 11.38"
+  bilder:
+  - img-03-01-kvarner-uebersicht
+- place: pl-luka-budava
+  lat: 44.88333
+  lon: 14.0
+  anzeige: 44°53,0'N, 14°00,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 143 Abs. 11.46"
+- place: pl-rt-seka
+  lat: 44.89
+  lon: 14.0
+  anzeige: 44°53,4'N, 14°00,0'E
+  genauigkeit_sm: 0.9
+  herkunft: 'berechnet aus dem Manuskript: 0.4 sm N von Luka Budava'
+  pdf: "Pub. 132 (2011), S. 143 Abs. 11.46"
+- place: pl-rt-arne
+  lat: 44.87768
+  lon: 13.9928
+  anzeige: 44°52,7'N, 13°59,6'E
+  genauigkeit_sm: 1.2
+  herkunft: 'berechnet aus dem Manuskript: 0.8 sm SSW von Rt Seka'
+  pdf: "Pub. 132 (2011), S. 143 Abs. 11.46"
+- place: pl-hrid-seka
+  lat: 44.88667
+  lon: 14.0
+  anzeige: 44°53,2'N, 14°00,0'E
+  genauigkeit_sm: 1.1
+  herkunft: 'berechnet aus dem Manuskript: 0.2 sm S von Rt Seka'
+  pdf: "Pub. 132 (2011), S. 143 Abs. 11.46"
+- place: pl-valtura
+  lat: 44.90667
+  lon: 13.935
+  anzeige: 44°54,4'N, 13°56,1'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 143 Abs. 11.46"
+- place: pl-luka-vinjole
+  lat: 44.91002
+  lon: 14.0117
+  anzeige: 44°54,6'N, 14°00,7'E
+  genauigkeit_sm: 1.2
+  herkunft: 'berechnet aus dem Manuskript: 1.3 sm NNO von Rt Seka'
+  pdf: "Pub. 132 (2011), S. 143 Abs. 11.46"
+- place: pl-luka-krnica
+  lat: 44.95
+  lon: 14.05
+  anzeige: 44°57,0'N, 14°03,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 143 Abs. 11.46"
+- place: pl-raski-zaljev
+  lat: 44.98333
+  lon: 14.08333
+  anzeige: 44°59,0'N, 14°05,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 142 Abs. 11.45; S. 143 Abs. 11.45; S. 143 Abs. 11.46"
+  bilder:
+  - img-03-01-rabac-abschnittsuebersicht
+- place: pl-rt-crna-punta
+  lat: 44.95
+  lon: 14.15
+  anzeige: 44°57,0'N, 14°09,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 141 Abs. 11.38; S. 142 Abs. 11.44; S. 142 Abs. 11.45"
+  bilder:
+  - img-03-01-rabac-abschnittsuebersicht
+- place: pl-rt-ubac
+  lat: 44.92768
+  lon: 14.07385
+  anzeige: 44°55,7'N, 14°04,4'E
+  genauigkeit_sm: 1.2
+  herkunft: 'berechnet aus dem Manuskript: 3.5 sm WSW von Rt Crna Punta'
+  pdf: "Pub. 132 (2011), S. 142 Abs. 11.45"
+- place: pl-rt-mulac
+  lat: 44.92449
+  lon: 14.06298
+  anzeige: 44°55,5'N, 14°03,8'E
+  genauigkeit_sm: 1.4
+  herkunft: 'berechnet aus dem Manuskript: 0.5 sm WSW von Rt Ubac'
+  pdf: "Pub. 132 (2011), S. 142 Abs. 11.45"
+- place: pl-trget
+  lat: 45.00601
+  lon: 14.07385
+  anzeige: 45°00,4'N, 14°04,4'E
+  genauigkeit_sm: 1.9
+  herkunft: 'berechnet aus dem Manuskript: 4.7 sm N von Rt Ubac'
+  pdf: "Pub. 132 (2011), S. 143 Abs. 11.45"
+- place: pl-brsica
+  lat: 45.04
+  lon: 14.07
+  anzeige: 45°02,4'N, 14°04,2'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 142 Abs. 11.45; S. 143 Abs. 11.45; S. 143 Abs. 11.46"
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-03-01-kvarner-uebersicht
+- place: pl-uvala-koromacno
+  lat: 44.97
+  lon: 14.12
+  anzeige: 44°58,2'N, 14°07,2'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 142 Abs. 11.45"
+  bilder:
+  - img-03-01-rabac-abschnittsuebersicht
+- place: pl-rt-sveti-andrija-rabac
+  lat: 45.06667
+  lon: 14.16667
+  anzeige: 45°04,0'N, 14°10,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 141 Abs. 11.38"
+  bilder:
+  - img-03-01-rabac-abschnittsuebersicht
+- place: pl-rabac
+  lat: 45.07833
+  lon: 14.15833
+  anzeige: 45°04,7'N, 14°09,5'E
+  genauigkeit_sm: 0.3
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 141 Abs. 11.38"
+  bilder:
+  - img-03-01-rabac-abschnittsuebersicht
+  - img-03-01-kvarner-uebersicht
+- place: pl-rijecki-zaljev
+  lat: 45.25
+  lon: 14.41667
+  anzeige: 45°15,0'N, 14°25,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 131 Abs. 11.0; S. 135 Abs. 11.15; S. 139 Abs. 11.30; S. 140 Abs. 11.34 u. a."
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-03-01-kvarner-uebersicht
+  - img-03-02-rijeka-hafenplan
+- place: pl-kvarner
+  lat: 44.83333
+  lon: 14.16667
+  anzeige: 44°50,0'N, 14°10,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 135 Abs. 11.15; S. 138 Abs. 11.29; S. 139 Abs. 11.29; S. 140 Abs. 11.34 u. a."
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-03-01-kvarner-uebersicht
+- place: pl-kvarneric
+  lat: 44.81667
+  lon: 14.55
+  anzeige: 44°49,0'N, 14°33,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 131 Abs. 11.1; S. 135 Abs. 11.15; S. 137 Abs. 11.23; S. 138 Abs. 11.24 u. a."
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-03-01-kvarner-uebersicht
+- place: pl-velebitski-kanal
+  lat: 45.0
+  lon: 14.83333
+  anzeige: 45°00,0'N, 14°50,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 131 Abs. 11.1; S. 135 Abs. 11.15; S. 136 Abs. 11.16; S. 136 Abs. 11.17 u. a."
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-03-01-kvarner-uebersicht
+- place: pl-vela-vrata
+  lat: 45.13333
+  lon: 14.25
+  anzeige: 45°08,0'N, 14°15,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 131 Abs. 11.0; S. 135 Abs. 11.15; S. 141 Abs. 11.39"
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-03-01-kvarner-uebersicht
+- place: pl-rt-prestenice
+  lat: 45.13333
+  lon: 14.27599
+  anzeige: 45°08,0'N, 14°16,6'E
+  genauigkeit_sm: 1.0
+  herkunft: 'berechnet aus dem Manuskript: 1.1 sm O von Vela Vrata'
+  pdf: "Pub. 132 (2011), S. 141 Abs. 11.39"
+- place: pl-rt-brestova
+  lat: 45.148
+  lon: 14.22579
+  anzeige: 45°08,9'N, 14°13,5'E
+  genauigkeit_sm: 1.4
+  herkunft: 'berechnet aus dem Manuskript: 2.3 sm WNW von Rt Prestenice'
+  pdf: "Pub. 132 (2011), S. 141 Abs. 11.39"
+- place: pl-rijeka
+  lat: 45.33333
+  lon: 14.43333
+  anzeige: 45°20,0'N, 14°26,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 131 Abs. 11.1; S. 136 Abs. 11.19; S. 138 Abs. 11.24; S. 139 Abs. 11.33 u. a."
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-03-02-rijeka-abschnittsuebersicht
+  - img-03-01-kvarner-uebersicht
+  - img-03-02-rijeka-hafenplan
+- place: pl-susacka-luka
+  lat: 45.33333
+  lon: 14.4523
+  anzeige: 45°20,0'N, 14°27,1'E
+  genauigkeit_sm: 1.0
+  herkunft: 'berechnet aus dem Manuskript: 0.8 sm O von Rijeka'
+  pdf: "Pub. 132 (2011), S. 141 Abs. 11.37; S. 141 Abs. 11.40"
+  bilder:
+  - img-03-02-rijeka-abschnittsuebersicht
+  - img-03-02-rijeka-hafenplan
+- place: pl-martinscica
+  lat: 45.31667
+  lon: 14.48333
+  anzeige: 45°19,0'N, 14°29,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 142 Abs. 11.41"
+  bilder:
+  - img-03-02-rijeka-abschnittsuebersicht
+- place: pl-bakar
+  lat: 45.3
+  lon: 14.53333
+  anzeige: 45°18,0'N, 14°32,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 142 Abs. 11.41; S. 142 Abs. 11.42"
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-03-02-rijeka-abschnittsuebersicht
+  - img-03-01-kvarner-uebersicht
+- place: pl-rt-skrkovac
+  lat: 45.28384
+  lon: 14.50374
+  anzeige: 45°17,0'N, 14°30,2'E
+  genauigkeit_sm: 1.3
+  herkunft: 'berechnet aus dem Manuskript: 4.2 sm SO von Rijeka'
+  pdf: "Pub. 132 (2011), S. 142 Abs. 11.41"
+  bilder:
+  - img-03-02-rijeka-abschnittsuebersicht
+- place: pl-krk
+  lat: 45.08333
+  lon: 14.58333
+  anzeige: 45°05,0'N, 14°35,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 139 Abs. 11.30; S. 139 Abs. 11.31; S. 139 Abs. 11.32; S. 140 Abs. 11.34 u. a."
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-03-01-kvarner-uebersicht
+- place: pl-krk-bruecke
+  lat: 45.25667
+  lon: 14.575
+  anzeige: 45°15,4'N, 14°34,5'E
+  genauigkeit_sm: 0.3
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "in Pub. 132 nicht genannt"
+  bilder:
+  - img-03-03-omisalj-abschnittsuebersicht
+- place: pl-omisaljski-zaljev
+  lat: 45.25084
+  lon: 14.55068
+  anzeige: 45°15,1'N, 14°33,0'E
+  genauigkeit_sm: 1.6
+  herkunft: 'berechnet aus dem Manuskript: 7 sm SO von Rijeka'
+  pdf: "Pub. 132 (2011), S. 142 Abs. 11.43; S. 142 Abs. 11.44"
+  bilder:
+  - img-03-03-omisalj-abschnittsuebersicht
+- place: pl-omisalj
+  lat: 45.21
+  lon: 14.55333
+  anzeige: 45°12,6'N, 14°33,2'E
+  genauigkeit_sm: 0.3
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 142 Abs. 11.43"
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-03-03-omisalj-abschnittsuebersicht
+  - img-03-01-kvarner-uebersicht
+- place: pl-tenka-punta
+  lat: 45.21667
+  lon: 14.53833
+  anzeige: 45°13,0'N, 14°32,3'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 142 Abs. 11.43"
+  bilder:
+  - img-03-03-omisalj-abschnittsuebersicht
+- place: pl-rt-zaglav-krk
+  lat: 45.2175
+  lon: 14.55068
+  anzeige: 45°13,1'N, 14°33,0'E
+  genauigkeit_sm: 2.0
+  herkunft: 'berechnet aus dem Manuskript: 2 sm S von Omišaljski zaljev'
+  pdf: "Pub. 132 (2011), S. 142 Abs. 11.44"
+  bilder:
+  - img-03-03-omisalj-abschnittsuebersicht
+- place: pl-krk-stadt
+  lat: 45.01667
+  lon: 14.56667
+  anzeige: 45°01,0'N, 14°34,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 139 Abs. 11.30; S. 139 Abs. 11.31; S. 139 Abs. 11.32; S. 140 Abs. 11.34 u. a."
+  bilder:
+  - img-03-04-krk-stadt-abschnittsuebersicht
+  - img-03-01-kvarner-uebersicht
+- place: pl-puntarska-draga
+  lat: 45.02
+  lon: 14.625
+  anzeige: 45°01,2'N, 14°37,5'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 139 Abs. 11.31"
+  bilder:
+  - img-03-04-krk-stadt-abschnittsuebersicht
+- place: pl-bascanska-draga
+  lat: 44.96667
+  lon: 14.75
+  anzeige: 44°58,0'N, 14°45,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 139 Abs. 11.31"
+- place: pl-baska
+  lat: 44.96929
+  lon: 14.75896
+  anzeige: 44°58,2'N, 14°45,5'E
+  genauigkeit_sm: 0.05
+  herkunft: OpenStreetMap/OpenSeaMap (Hafenfeuer Baška), abgerufen 27.11.2026
+  abweichung_frueher_sm: 0.17
+  pdf: "Pub. 132 (2011), S. 139 Abs. 11.31"
+  bilder:
+  - img-03-04-krk-stadt-abschnittsuebersicht
+  - img-03-01-kvarner-uebersicht
+- place: pl-rt-skuljica
+  lat: 44.94093
+  lon: 14.76236
+  anzeige: 44°56,5'N, 14°45,7'E
+  genauigkeit_sm: 0.05
+  herkunft: OpenStreetMap/OpenSeaMap (Leuchtfeuer Rt Škuljica), abgerufen 27.11.2026
+  pdf: "Pub. 132 (2011), S. 139 Abs. 11.31"
+  bilder:
+  - img-03-04-krk-stadt-abschnittsuebersicht
+- place: pl-srednja-vrata
+  lat: 45.0
+  lon: 14.48333
+  anzeige: 45°00,0'N, 14°29,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 135 Abs. 11.15; S. 139 Abs. 11.30"
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-03-01-kvarner-uebersicht
+- place: pl-plavnik
+  lat: 44.96667
+  lon: 14.53333
+  anzeige: 44°58,0'N, 14°32,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 139 Abs. 11.30"
+  bilder:
+  - img-03-04-krk-stadt-abschnittsuebersicht
+  - img-03-01-kvarner-uebersicht
+- place: pl-kanal-krusija
+  lat: 44.96667
+  lon: 14.50978
+  anzeige: 44°58,0'N, 14°30,6'E
+  genauigkeit_sm: 1.0
+  herkunft: 'berechnet aus dem Manuskript: 1 sm W von Plavnik'
+  pdf: "Pub. 132 (2011), S. 139 Abs. 11.30"
+- place: pl-sika-od-kormata
+  lat: null
+  lon: null
+  herkunft: offen
+  hinweis: Lage im Manuskript nicht genau genug angegeben
+  pdf: "Pub. 132 (2011), S. 139 Abs. 11.30"
+- place: pl-sika-od-negrita
+  lat: null
+  lon: null
+  herkunft: offen
+  hinweis: Lage im Manuskript nicht genau genug angegeben
+  pdf: "Pub. 132 (2011), S. 139 Abs. 11.30"
+- place: pl-plicina-but
+  lat: null
+  lon: null
+  herkunft: offen
+  hinweis: Lage im Manuskript nicht genau genug angegeben
+  pdf: "Pub. 132 (2011), S. 139 Abs. 11.30"
+- place: pl-senjska-vrata
+  lat: 44.93333
+  lon: 14.75833
+  anzeige: 44°56,0'N, 14°45,5'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 139 Abs. 11.32"
+- place: pl-vinodolski-kanal
+  lat: 45.18333
+  lon: 14.66667
+  anzeige: 45°11,0'N, 14°40,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 135 Abs. 11.15; S. 140 Abs. 11.34"
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-03-01-kvarner-uebersicht
+- place: pl-rt-silo
+  lat: 45.15
+  lon: 14.66667
+  anzeige: 45°09,0'N, 14°40,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 140 Abs. 11.34"
+  bilder:
+  - img-03-05-novi-vinodolski-abschnittsuebersicht
+- place: pl-plic-konjska
+  lat: 45.14411
+  lon: 14.67502
+  anzeige: 45°08,6'N, 14°40,5'E
+  genauigkeit_sm: 0.9
+  herkunft: 'berechnet aus dem Manuskript: 0.5 sm SO von Rt Šilo'
+  pdf: "Pub. 132 (2011), S. 140 Abs. 11.34"
+  bilder:
+  - img-03-05-novi-vinodolski-abschnittsuebersicht
+- place: pl-zaliv-soline
+  lat: 45.15957
+  lon: 14.63392
+  anzeige: 45°09,6'N, 14°38,0'E
+  genauigkeit_sm: 1.1
+  herkunft: 'berechnet aus dem Manuskript: 1.5 sm WNW von Rt Šilo'
+  pdf: "Pub. 132 (2011), S. 140 Abs. 11.34"
+  bilder:
+  - img-03-05-novi-vinodolski-abschnittsuebersicht
+- place: pl-novi-vinodolski
+  lat: 45.13333
+  lon: 14.78333
+  anzeige: 45°08,0'N, 14°47,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 140 Abs. 11.33; S. 140 Abs. 11.34"
+  bilder:
+  - img-03-05-novi-vinodolski-abschnittsuebersicht
+  - img-03-01-kvarner-uebersicht
+- place: pl-tihi-kanal
+  lat: 45.21667
+  lon: 14.61667
+  anzeige: 45°13,0'N, 14°37,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 131 Abs. 11.0; S. 135 Abs. 11.15; S. 140 Abs. 11.34"
+- place: pl-sveti-marko
+  lat: 45.255
+  lon: 14.57
+  anzeige: 45°15,3'N, 14°34,2'E
+  genauigkeit_sm: 0.3
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 140 Abs. 11.34"
+  bilder:
+  - img-03-05-novi-vinodolski-abschnittsuebersicht
+- place: pl-cres
+  lat: 44.86667
+  lon: 14.35
+  anzeige: 44°52,0'N, 14°21,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 138 Abs. 11.27; S. 138 Abs. 11.29; S. 139 Abs. 11.29; S. 139 Abs. 11.30 u. a."
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-03-06-cres-stadt-hafenplan
+  - img-03-01-kvarner-uebersicht
+- place: pl-cres-stadt
+  lat: 44.96667
+  lon: 14.4
+  anzeige: 44°58,0'N, 14°24,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 138 Abs. 11.27; S. 138 Abs. 11.29; S. 139 Abs. 11.29; S. 139 Abs. 11.30 u. a."
+  bilder:
+  - img-03-06-cres-stadt-abschnittsuebersicht
+  - img-03-06-cres-stadt-hafenplan
+  - img-03-01-kvarner-uebersicht
+- place: pl-rt-jablanac-cres
+  lat: null
+  lon: null
+  herkunft: offen
+  hinweis: Lage im Manuskript nicht genau genug angegeben
+  pdf: "Pub. 132 (2011), S. 139 Abs. 11.29"
+- place: pl-rt-pernat
+  lat: 44.95
+  lon: 14.31667
+  anzeige: 44°57,0'N, 14°19,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 141 Abs. 11.37; S. 141 Abs. 11.38"
+  bilder:
+  - img-03-06-cres-stadt-abschnittsuebersicht
+- place: pl-brdo-helm
+  lat: 44.86531
+  lon: 14.36623
+  anzeige: 44°51,9'N, 14°22,0'E
+  genauigkeit_sm: 1.4
+  herkunft: 'berechnet aus dem Manuskript: 5.5 sm SSO von Rt Pernat'
+  pdf: "Pub. 132 (2011), S. 141 Abs. 11.37"
+  bilder:
+  - img-03-06-cres-stadt-abschnittsuebersicht
+- place: pl-hrid-zaglav-cres
+  lat: 44.9192
+  lon: 14.29864
+  anzeige: 44°55,2'N, 14°17,9'E
+  genauigkeit_sm: 1.1
+  herkunft: 'berechnet aus dem Manuskript: 2 sm SSW von Rt Pernat'
+  pdf: "Pub. 132 (2011), S. 141 Abs. 11.37"
+  bilder:
+  - img-03-06-cres-stadt-abschnittsuebersicht
+- place: pl-otocic-zeca
+  lat: 44.76667
+  lon: 14.31667
+  anzeige: 44°46,0'N, 14°19,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 140 Abs. 11.37; S. 141 Abs. 11.37"
+  bilder:
+  - img-03-06-cres-stadt-abschnittsuebersicht
+- place: pl-otocic-trstenik
+  lat: 44.66667
+  lon: 14.58333
+  anzeige: 44°40,0'N, 14°35,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 139 Abs. 11.30"
+- place: pl-otocic-oruda
+  lat: 44.55
+  lon: 14.58333
+  anzeige: 44°33,0'N, 14°35,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 138 Abs. 11.27"
+- place: pl-hrid-bik
+  lat: 44.54043
+  lon: 14.61574
+  anzeige: 44°32,4'N, 14°36,9'E
+  genauigkeit_sm: 1.1
+  herkunft: 'berechnet aus dem Manuskript: 1.5 sm OSO von Otočić Oruda'
+  pdf: "Pub. 132 (2011), S. 138 Abs. 11.27"
+- place: pl-losinj
+  lat: 44.66667
+  lon: 14.36667
+  anzeige: 44°40,0'N, 14°22,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 131 Abs. 11.1; S. 138 Abs. 11.26; S. 138 Abs. 11.27; S. 138 Abs. 11.28 u. a."
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-03-01-kvarner-uebersicht
+- place: pl-mali-losinj
+  lat: 44.53333
+  lon: 14.47
+  anzeige: 44°32,0'N, 14°28,2'E
+  genauigkeit_sm: 0.3
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 138 Abs. 11.28"
+  bilder:
+  - img-03-07-mali-losinj-abschnittsuebersicht
+  - img-03-01-kvarner-uebersicht
+  - img-03-07-mali-losinj-hafenplan
+- place: pl-otocici-orjule
+  lat: 44.49328
+  lon: 14.55867
+  anzeige: 44°29,6'N, 14°33,5'E
+  genauigkeit_sm: 0.05
+  herkunft: OpenStreetMap/OpenSeaMap (Insel Vele Orjule), abgerufen 27.11.2026
+  pdf: "Pub. 132 (2011), S. 138 Abs. 11.26; S. 138 Abs. 11.29"
+- place: pl-losinjski-kanal
+  lat: 44.5
+  lon: 14.56667
+  anzeige: 44°30,0'N, 14°34,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 138 Abs. 11.29; S. 139 Abs. 11.29"
+  bilder:
+  - img-03-01-kvarner-uebersicht
+- place: pl-osorski-tjesnac
+  lat: 44.69333
+  lon: 14.39333
+  anzeige: 44°41,6'N, 14°23,6'E
+  genauigkeit_sm: 0.3
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 138 Abs. 11.29"
+  bilder:
+  - img-03-07-mali-losinj-abschnittsuebersicht
+- place: pl-unije
+  lat: 44.63333
+  lon: 14.25
+  anzeige: 44°38,0'N, 14°15,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 140 Abs. 11.34; S. 140 Abs. 11.36"
+  bilder:
+  - img-03-07-mali-losinj-abschnittsuebersicht
+  - img-03-07-hrid-galiola-lageplan
+  - img-03-01-kvarner-uebersicht
+- place: pl-rt-vnetak
+  lat: 44.61932
+  lon: 14.23555
+  anzeige: 44°37,2'N, 14°14,1'E
+  genauigkeit_sm: 0.05
+  herkunft: OpenStreetMap/OpenSeaMap (Leuchtfeuer Vnetak), abgerufen 27.11.2026
+  abweichung_frueher_sm: 0.32
+  pdf: "Pub. 132 (2011), S. 140 Abs. 11.34"
+  bilder:
+  - img-03-07-hrid-galiola-lageplan
+- place: pl-rt-lokunji
+  lat: 44.68944
+  lon: 14.27961
+  anzeige: 44°41,4'N, 14°16,8'E
+  genauigkeit_sm: 0.1
+  herkunft: OpenStreetMap, nördlichster Punkt der Küstenlinie von Unije, abgerufen 27.11.2026
+  pdf: "Pub. 132 (2011), S. 140 Abs. 11.34"
+  bilder:
+  - img-03-07-hrid-galiola-lageplan
+- place: pl-rt-arbit
+  lat: null
+  lon: null
+  herkunft: offen
+  hinweis: Lage im Manuskript nicht genau genug angegeben
+  pdf: "Pub. 132 (2011), S. 140 Abs. 11.34"
+- place: pl-otocici-srakane
+  lat: 44.57542
+  lon: 14.32034
+  anzeige: 44°34,5'N, 14°19,2'E
+  genauigkeit_sm: 0.05
+  herkunft: OpenStreetMap/OpenSeaMap (Leuchtfeuer Otočić Vele Srakane), abgerufen 27.11.2026
+  pdf: "Pub. 132 (2011), S. 140 Abs. 11.34"
+- place: pl-unijski-kanal
+  lat: 44.61667
+  lon: 14.33333
+  anzeige: 44°37,0'N, 14°20,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 140 Abs. 11.36"
+- place: pl-susak
+  lat: 44.51667
+  lon: 14.3
+  anzeige: 44°31,0'N, 14°18,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 140 Abs. 11.34; S. 140 Abs. 11.35"
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-03-07-mali-losinj-abschnittsuebersicht
+  - img-03-01-kvarner-uebersicht
+- place: pl-hrid-galiola
+  lat: 44.73333
+  lon: 14.18333
+  anzeige: 44°44,0'N, 14°11,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  osm_abgleich:
+    objekt: Leuchtfeuer Hrid Galiola
+    lat: 44.72834
+    lon: 14.17471
+    abstand_sm: 0.47
+  pdf: "Pub. 132 (2011), S. 140 Abs. 11.35; S. 140 Abs. 11.36"
+  pdf_skizze: "Abbildung Hrid Galiola Light (Pub. 132, S. 140)"
+  bilder:
+  - img-03-07-mali-losinj-abschnittsuebersicht
+  - img-03-07-hrid-galiola-lageplan
+  - img-03-01-kvarner-uebersicht
+- place: pl-rab
+  lat: 44.76667
+  lon: 14.75
+  anzeige: 44°46,0'N, 14°45,0'E
+  genauigkeit_sm: 2
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 131 Abs. 11.1; S. 138 Abs. 11.24; S. 138 Abs. 11.25; S. 138 Abs. 11.26 u. a."
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-03-01-kvarner-uebersicht
+  - img-03-08-rab-stadt-hafenplan
+- place: pl-rab-stadt
+  lat: 44.75
+  lon: 14.76667
+  anzeige: 44°45,0'N, 14°46,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 131 Abs. 11.1; S. 138 Abs. 11.24; S. 138 Abs. 11.25; S. 138 Abs. 11.26 u. a."
+  bilder:
+  - img-03-08-rab-stadt-abschnittsuebersicht
+  - img-03-01-kvarner-uebersicht
+  - img-03-08-rab-stadt-hafenplan
+- place: pl-dolin
+  lat: 44.70833
+  lon: 14.83333
+  anzeige: 44°42,5'N, 14°50,0'E
+  genauigkeit_sm: 1
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 138 Abs. 11.24; S. 138 Abs. 11.26"
+  bilder:
+  - img-03-08-rab-stadt-abschnittsuebersicht
+- place: pl-rt-kalifront
+  lat: 44.78981
+  lon: 14.65518
+  anzeige: 44°47,4'N, 14°39,3'E
+  genauigkeit_sm: 0.05
+  herkunft: OpenStreetMap/OpenSeaMap (Leuchtfeuer Rt Kalifront), abgerufen 27.11.2026
+  pdf: "Pub. 132 (2011), S. 138 Abs. 11.26"
+  bilder:
+  - img-03-08-rab-stadt-abschnittsuebersicht
+  - img-03-01-kvarner-uebersicht
+- place: pl-supetarska-draga
+  lat: 44.80833
+  lon: 14.70833
+  anzeige: 44°48,5'N, 14°42,5'E
+  genauigkeit_sm: 1
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "in Pub. 132 nicht genannt"
+  bilder:
+  - img-03-08-rab-stadt-abschnittsuebersicht
+- place: pl-lopar
+  lat: 44.83333
+  lon: 14.73333
+  anzeige: 44°50,0'N, 14°44,0'E
+  genauigkeit_sm: 1
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 138 Abs. 11.26"
+  bilder:
+  - img-03-08-rab-stadt-abschnittsuebersicht
+- place: pl-rt-glavina
+  lat: 44.7041
+  lon: 14.86771
+  anzeige: 44°42,2'N, 14°52,1'E
+  genauigkeit_sm: 0.05
+  herkunft: OpenStreetMap/OpenSeaMap (Leuchtfeuer Rt Glavina), abgerufen 27.11.2026
+  pdf: "Pub. 132 (2011), S. 138 Abs. 11.26"
+- place: pl-jablanac
+  lat: 44.7
+  lon: 14.9
+  anzeige: 44°42,0'N, 14°54,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  osm_abgleich:
+    objekt: Hafenfeuer Jablanac
+    lat: 44.70534
+    lon: 14.89647
+    abstand_sm: 0.35
+  pdf: "Pub. 132 (2011), S. 139 Abs. 11.29; S. 139 Abs. 11.32"
+  bilder:
+  - img-03-09-senj-abschnittsuebersicht
+  - img-03-01-kvarner-uebersicht
+- place: pl-rt-stokic
+  lat: 44.70856
+  lon: 14.89217
+  anzeige: 44°42,5'N, 14°53,5'E
+  genauigkeit_sm: 0.05
+  herkunft: OpenStreetMap/OpenSeaMap (Leuchtfeuer Rt Stokić), abgerufen 27.11.2026
+  abweichung_frueher_sm: 0.46
+  pdf: "Pub. 132 (2011), S. 139 Abs. 11.32"
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-03-01-kvarner-uebersicht
+- place: pl-goli
+  lat: 44.83333
+  lon: 14.81667
+  anzeige: 44°50,0'N, 14°49,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 139 Abs. 11.32"
+  bilder:
+  - img-03-09-senj-abschnittsuebersicht
+  - img-03-01-kvarner-uebersicht
+- place: pl-sveti-grgur
+  lat: 44.86667
+  lon: 14.76667
+  anzeige: 44°52,0'N, 14°46,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 139 Abs. 11.32"
+  bilder:
+  - img-03-09-senj-abschnittsuebersicht
+- place: pl-rapski-kanal
+  lat: null
+  lon: null
+  herkunft: offen
+  hinweis: Lage im Manuskript nicht genau genug angegeben
+  pdf: "Pub. 132 (2011), S. 139 Abs. 11.32"
+- place: pl-prvic
+  lat: 44.91667
+  lon: 14.78333
+  anzeige: 44°55,0'N, 14°47,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "in Pub. 132 nicht genannt"
+  bilder:
+  - img-03-09-senj-abschnittsuebersicht
+  - img-03-01-kvarner-uebersicht
+- place: pl-senj
+  lat: 44.98333
+  lon: 14.9
+  anzeige: 44°59,0'N, 14°54,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 139 Abs. 11.33; S. 140 Abs. 11.33"
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-03-09-senj-abschnittsuebersicht
+  - img-03-01-kvarner-uebersicht
+  - img-03-09-senj-hafenplan
+- place: pl-otocic-zecevo
+  lat: 45.0
+  lon: 14.83333
+  anzeige: 45°00,0'N, 14°50,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 140 Abs. 11.33"
+- place: pl-pag
+  lat: 44.41667
+  lon: 15.06667
+  anzeige: 44°25,0'N, 15°04,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 135 Abs. 11.16; S. 136 Abs. 11.17; S. 136 Abs. 11.20; S. 138 Abs. 11.24 u. a."
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-01-pag-stadt-abschnittsuebersicht
+  - img-04-02-novigrad-dalmatien-abschnittsuebersicht
+- place: pl-sveti-vid-pag
+  lat: 44.50833
+  lon: 14.97500
+  anzeige: 44°30,5'N, 14°58,5'E
+  genauigkeit_sm: 1
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "in Pub. 132 nicht genannt"
+  bilder:
+  - img-04-01-pag-stadt-abschnittsuebersicht
+- place: pl-paski-zaljev
+  lat: 44.46667
+  lon: 15.01667
+  anzeige: 44°28,0'N, 15°01,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 136 Abs. 11.20; S. 137 Abs. 11.20"
+  bilder:
+  - img-04-01-pag-stadt-abschnittsuebersicht
+- place: pl-rt-kristofor
+  lat: 44.45730
+  lon: 15.07987
+  anzeige: 44°27,4'N, 15°04,8'E
+  genauigkeit_sm: 0.3
+  herkunft: "OSM-Abgleich 27.11.2026: Kap an die nächste OSM-Küstenlinie gesetzt"
+  hinweis: "vorher 44°27,1'N, 15°04,6'E (berechnet aus dem Manuskript: 11.5 sm NW von Ljubačka vrata), Abweichung 0.33 sm"
+  pdf: "Pub. 132 (2011), S. 136 Abs. 11.20; S. 137 Abs. 11.20"
+  bilder:
+  - img-04-01-pag-stadt-abschnittsuebersicht
+- place: pl-pag-stadt
+  lat: 44.41678
+  lon: 15.05670
+  anzeige: 44°25,0'N, 15°03,4'E
+  genauigkeit_sm: 2.5
+  herkunft: "berechnet aus dem Manuskript: 2.3 sm SSW von Rt Kristofor"
+  pdf: "Pub. 132 (2011), S. 135 Abs. 11.16; S. 136 Abs. 11.17; S. 136 Abs. 11.20; S. 138 Abs. 11.24 u. a."
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-01-pag-stadt-abschnittsuebersicht
+- place: pl-rt-deda
+  lat: 44.60763
+  lon: 14.87122
+  anzeige: 44°36,5'N, 14°52,3'E
+  genauigkeit_sm: 0.3
+  herkunft: "OSM-Abgleich 27.11.2026: Kap an die nächste OSM-Küstenlinie gesetzt"
+  hinweis: "vorher 44°37,0'N, 14°52,0'E (Manuskript (Koordinate der Vorlage, Minutengenauigkeit)), Abweichung 0.58 sm"
+  pdf: "Pub. 132 (2011), S. 137 Abs. 11.21"
+  bilder:
+  - img-04-01-pag-stadt-abschnittsuebersicht
+- place: pl-stara-novalja
+  lat: 44.60000
+  lon: 14.87667
+  anzeige: 44°36,0'N, 14°52,6'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 137 Abs. 11.21"
+  bilder:
+  - img-04-01-pag-stadt-abschnittsuebersicht
+- place: pl-rt-lun
+  lat: 44.70000
+  lon: 14.73333
+  anzeige: 44°42,0'N, 14°44,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 138 Abs. 11.25"
+  bilder:
+  - img-04-01-pag-stadt-abschnittsuebersicht
+- place: pl-plic-plitvac
+  lat: 44.70000
+  lon: 14.71926
+  anzeige: 44°42,0'N, 14°43,2'E
+  genauigkeit_sm: 1
+  herkunft: "berechnet aus dem Manuskript: 0.6 sm W von Rt Lun"
+  pdf: "Pub. 132 (2011), S. 138 Abs. 11.25"
+  bilder:
+  - img-04-01-pag-stadt-abschnittsuebersicht
+- place: pl-dolfin
+  lat: 44.68333
+  lon: 14.68333
+  anzeige: 44°41,0'N, 14°41,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 138 Abs. 11.25"
+  bilder:
+  - img-04-01-pag-stadt-abschnittsuebersicht
+- place: pl-paski-kanal
+  lat: 44.71667
+  lon: 14.75000
+  anzeige: 44°43,0'N, 14°45,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 131 Abs. 11.1; S. 138 Abs. 11.25"
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-01-pag-stadt-abschnittsuebersicht
+- place: pl-velebitski-kanal-sued
+  lat: 44.33333
+  lon: 15.36667
+  anzeige: 44°20,0'N, 15°22,0'E
+  genauigkeit_sm: 3
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 131 Abs. 11.1; S. 135 Abs. 11.15; S. 136 Abs. 11.16; S. 136 Abs. 11.17 u. a."
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-01-pag-stadt-abschnittsuebersicht
+  - img-04-02-novigrad-dalmatien-abschnittsuebersicht
+- place: pl-otocici-razanci
+  lat: 44.29753
+  lon: 15.33123
+  anzeige: 44°17,9'N, 15°19,9'E
+  genauigkeit_sm: 1.2
+  herkunft: "berechnet aus dem Manuskript: 3 sm OSO von Ljubačka vrata"
+  pdf: "Pub. 132 (2011), S. 136 Abs. 11.18"
+  bilder:
+  - img-04-02-novigrad-dalmatien-abschnittsuebersicht
+- place: pl-ljubacka-vrata
+  lat: 44.31667
+  lon: 15.26667
+  anzeige: 44°19,0'N, 15°16,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 136 Abs. 11.17; S. 136 Abs. 11.18; S. 136 Abs. 11.20"
+  bilder:
+  - img-04-01-pag-stadt-abschnittsuebersicht
+  - img-04-02-novigrad-dalmatien-abschnittsuebersicht
+- place: pl-ninsko-ljubacki-kanal
+  lat: 44.30000
+  lon: 15.25000
+  anzeige: 44°18,0'N, 15°15,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 136 Abs. 11.17"
+  bilder:
+  - img-04-02-novigrad-dalmatien-abschnittsuebersicht
+- place: pl-kanal-nove-povljane
+  lat: 44.31667
+  lon: 15.08333
+  anzeige: 44°19,0'N, 15°05,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 136 Abs. 11.17"
+  bilder:
+  - img-04-02-novigrad-dalmatien-abschnittsuebersicht
+- place: pl-novsko-zdrilo
+  lat: 44.25000
+  lon: 15.51667
+  anzeige: 44°15,0'N, 15°31,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 136 Abs. 11.16; S. 136 Abs. 11.18; S. 136 Abs. 11.19"
+  bilder:
+  - img-04-02-novigrad-dalmatien-abschnittsuebersicht
+- place: pl-maslenica
+  lat: 44.23333
+  lon: 15.53333
+  anzeige: 44°14,0'N, 15°32,0'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 136 Abs. 11.19"
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-02-novigrad-dalmatien-abschnittsuebersicht
+- place: pl-novigradsko-more
+  lat: 44.20000
+  lon: 15.53333
+  anzeige: 44°12,0'N, 15°32,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 136 Abs. 11.19"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-02-novigrad-dalmatien-abschnittsuebersicht
+- place: pl-obrovac
+  lat: 44.20000
+  lon: 15.68333
+  anzeige: 44°12,0'N, 15°41,0'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 136 Abs. 11.19"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-02-novigrad-dalmatien-abschnittsuebersicht
+- place: pl-novigrad-dalmatien
+  lat: 44.18667
+  lon: 15.55000
+  anzeige: 44°11,2'N, 15°33,0'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 136 Abs. 11.19"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-02-novigrad-dalmatien-abschnittsuebersicht
+- place: pl-karinsko-more
+  lat: 44.14167
+  lon: 15.60833
+  anzeige: 44°08,5'N, 15°36,5'E
+  genauigkeit_sm: 1
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 136 Abs. 11.19"
+  bilder:
+  - img-04-02-novigrad-dalmatien-abschnittsuebersicht
+- place: pl-kvarnericka-vrata
+  lat: 44.43333
+  lon: 14.56667
+  anzeige: 44°26,0'N, 14°34,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 133 Abs. 11.8; S. 135 Abs. 11.15; S. 137 Abs. 11.23"
+  bilder:
+  - img-04-03-silba-abschnittsuebersicht
+- place: pl-hrid-grujica
+  lat: 44.41667
+  lon: 14.56667
+  anzeige: 44°25,0'N, 14°34,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 137 Abs. 11.23"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-03-silba-abschnittsuebersicht
+- place: pl-veli-brak-silba
+  lat: 44.45438
+  lon: 14.61947
+  anzeige: 44°27,3'N, 14°37,2'E
+  genauigkeit_sm: 1.2
+  herkunft: "berechnet aus dem Manuskript: 3.2 sm NO von Hrid Grujica"
+  pdf: "Pub. 132 (2011), S. 131 Abs. 11.2; S. 137 Abs. 11.23"
+  bilder:
+  - img-04-03-silba-abschnittsuebersicht
+- place: pl-silba
+  lat: 44.38333
+  lon: 14.70000
+  anzeige: 44°23,0'N, 14°42,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 137 Abs. 11.23"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-03-silba-abschnittsuebersicht
+- place: pl-olib
+  lat: 44.38333
+  lon: 14.78333
+  anzeige: 44°23,0'N, 14°47,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 137 Abs. 11.23; S. 137 Abs. 11.24; S. 138 Abs. 11.24"
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-03-silba-abschnittsuebersicht
+- place: pl-plic-morovnik
+  lat: 44.41869
+  lon: 14.73386
+  anzeige: 44°25,1'N, 14°44,0'E
+  genauigkeit_sm: 1.2
+  herkunft: "berechnet aus dem Manuskript: 3 sm NW von Olib"
+  pdf: "Pub. 132 (2011), S. 137 Abs. 11.23"
+  bilder:
+  - img-04-03-silba-abschnittsuebersicht
+- place: pl-planik
+  lat: 44.36667
+  lon: 14.85833
+  anzeige: 44°22,0'N, 14°51,5'E
+  genauigkeit_sm: 1
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 137 Abs. 11.23; S. 138 Abs. 11.24"
+  bilder:
+  - img-04-03-silba-abschnittsuebersicht
+- place: pl-olipski-kanal
+  lat: 44.36667
+  lon: 14.73333
+  anzeige: 44°22,0'N, 14°44,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 137 Abs. 11.24"
+  bilder:
+  - img-04-03-silba-abschnittsuebersicht
+- place: pl-silbanski-kanal
+  lat: 44.36667
+  lon: 14.63333
+  anzeige: 44°22,0'N, 14°38,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 134 Abs. 11.10; S. 137 Abs. 11.22; S. 137 Abs. 11.23"
+  bilder:
+  - img-04-03-silba-abschnittsuebersicht
+- place: pl-premuda
+  lat: 44.33033
+  lon: 14.62250
+  anzeige: 44°19,8'N, 14°37,4'E
+  genauigkeit_sm: 0.5
+  herkunft: CruisersWiki (Recherche 27.11.2026)
+  pdf: "Pub. 132 (2011), S. 131 Abs. 11.1; S. 137 Abs. 11.21; S. 137 Abs. 11.22; S. 137 Abs. 11.23"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-03-silba-abschnittsuebersicht
+- place: pl-skarda
+  lat: 44.29167
+  lon: 14.71667
+  anzeige: 44°17,5'N, 14°43,0'E
+  genauigkeit_sm: 1
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 137 Abs. 11.21; S. 137 Abs. 11.22"
+  bilder:
+  - img-04-03-silba-abschnittsuebersicht
+- place: pl-ist
+  lat: 44.26667
+  lon: 14.75000
+  anzeige: 44°16,0'N, 14°45,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 137 Abs. 11.22; S. 137 Abs. 11.23"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-03-silba-abschnittsuebersicht
+- place: pl-molat
+  lat: 44.23333
+  lon: 14.85000
+  anzeige: 44°14,0'N, 14°51,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 134 Abs. 11.10; S. 135 Abs. 11.14; S. 137 Abs. 11.22"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-03-silba-abschnittsuebersicht
+  - img-04-06-telascica-abschnittsuebersicht
+- place: pl-rt-bonaster
+  lat: 44.20914
+  lon: 14.83238
+  anzeige: 44°12,5'N, 14°49,9'E
+  genauigkeit_sm: 0.3
+  herkunft: "OSM-Abgleich 27.11.2026: Kap an die nächste OSM-Küstenlinie gesetzt"
+  hinweis: "vorher 44°12,4'N, 14°49,8'E (eigene Schätzung, nicht geprüft), Abweichung 0.18 sm"
+  pdf: "Pub. 132 (2011), S. 135 Abs. 11.14"
+  bilder:
+  - img-04-03-silba-abschnittsuebersicht
+  - img-04-06-telascica-abschnittsuebersicht
+- place: pl-zadarski-kanal
+  lat: 44.13333
+  lon: 15.16667
+  anzeige: 44°08,0'N, 15°10,0'E
+  genauigkeit_sm: 2
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 133 Abs. 11.9; S. 134 Abs. 11.10; S. 135 Abs. 11.14; S. 135 Abs. 11.15 u. a."
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-04-zadar-abschnittsuebersicht
+  - img-04-04-zadar-hafenplan
+  - img-04-05-biograd-abschnittsuebersicht
+- place: pl-rt-skala
+  lat: 44.19771
+  lon: 15.15048
+  anzeige: 44°11,9'N, 15°09,0'E
+  genauigkeit_sm: 0.3
+  herkunft: "OSM-Abgleich 27.11.2026: Kap an die nächste OSM-Küstenlinie gesetzt"
+  hinweis: "vorher 44°12,0'N, 15°09,0'E (Manuskript (Koordinate der Vorlage, Minutengenauigkeit)), Abweichung 0.14 sm"
+  pdf: "Pub. 132 (2011), S. 135 Abs. 11.16"
+  bilder:
+  - img-04-04-zadar-abschnittsuebersicht
+- place: pl-rt-radman
+  lat: 44.18631
+  lon: 15.16114
+  anzeige: 44°11,2'N, 15°09,7'E
+  genauigkeit_sm: 0.3
+  herkunft: "OSM-Abgleich 27.11.2026: Kap an die nächste OSM-Küstenlinie gesetzt"
+  hinweis: "vorher 44°11,3'N, 15°10,0'E (berechnet aus dem Manuskript: 1 sm SO von Rt Skala), Abweichung 0.25 sm"
+  pdf: "Pub. 132 (2011), S. 135 Abs. 11.16"
+  bilder:
+  - img-04-04-zadar-abschnittsuebersicht
+- place: pl-otocic-osljak
+  lat: 44.09545
+  lon: 15.18712
+  anzeige: 44°05,7'N, 15°11,2'E
+  genauigkeit_sm: 1.1
+  herkunft: "berechnet aus dem Manuskript: 1.8 sm SW von Zadar"
+  pdf: "Pub. 132 (2011), S. 134 Abs. 11.10"
+  bilder:
+  - img-04-04-zadar-abschnittsuebersicht
+- place: pl-bokanjac
+  lat: 44.13434
+  lon: 15.24129
+  anzeige: 44°08,1'N, 15°14,5'E
+  genauigkeit_sm: 1.1
+  herkunft: "berechnet aus dem Manuskript: 1.5 sm NO von Zadar"
+  pdf: "Pub. 132 (2011), S. 134 Abs. 11.10"
+  bilder:
+  - img-04-04-zadar-abschnittsuebersicht
+- place: pl-zadar
+  lat: 44.11667
+  lon: 15.21667
+  anzeige: 44°07,0'N, 15°13,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 122 Abs. 10.12; S. 133 Abs. 11.10; S. 133 Abs. 11.8; S. 133 Abs. 11.9 u. a."
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-04-zadar-abschnittsuebersicht
+  - img-04-04-zadar-hafenplan
+  - img-04-05-biograd-abschnittsuebersicht
+- place: pl-luka-gazenica
+  lat: 44.08720
+  lon: 15.25771
+  anzeige: 44°05,2'N, 15°15,5'E
+  genauigkeit_sm: 1.1
+  herkunft: "berechnet aus dem Manuskript: 2.5 sm SO von Zadar"
+  pdf: "Pub. 132 (2011), S. 133 Abs. 11.10; S. 134 Abs. 11.10"
+  bilder:
+  - img-04-04-zadar-abschnittsuebersicht
+- place: pl-sidriste-zaton
+  lat: 44.22500
+  lon: 15.13333
+  anzeige: 44°13,5'N, 15°08,0'E
+  genauigkeit_sm: 1
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 135 Abs. 11.16"
+  bilder:
+  - img-04-04-zadar-abschnittsuebersicht
+- place: pl-rt-artic
+  lat: 44.26459
+  lon: 15.11349
+  anzeige: 44°15,9'N, 15°06,8'E
+  genauigkeit_sm: 0.3
+  herkunft: "OSM-Abgleich 27.11.2026: Kap an die nächste OSM-Küstenlinie gesetzt"
+  hinweis: "vorher 44°16,2'N, 15°06,6'E (berechnet aus dem Manuskript: 4.5 sm NNW von Rt Skala), Abweichung 0.32 sm"
+  pdf: "Pub. 132 (2011), S. 135 Abs. 11.16"
+  bilder:
+  - img-04-04-zadar-abschnittsuebersicht
+- place: pl-vir
+  lat: 44.30000
+  lon: 15.06667
+  anzeige: 44°18,0'N, 15°04,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 135 Abs. 11.16; S. 136 Abs. 11.17"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-02-novigrad-dalmatien-abschnittsuebersicht
+  - img-04-04-zadar-abschnittsuebersicht
+- place: pl-privlacki-zaton
+  lat: 44.27500
+  lon: 15.10833
+  anzeige: 44°16,5'N, 15°06,5'E
+  genauigkeit_sm: 1
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 135 Abs. 11.16"
+  bilder:
+  - img-04-04-zadar-abschnittsuebersicht
+- place: pl-privlacki-gaz
+  lat: 44.28167
+  lon: 15.12833
+  anzeige: 44°16,9'N, 15°07,7'E
+  genauigkeit_sm: 0.3
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 135 Abs. 11.16"
+  bilder:
+  - img-04-04-zadar-abschnittsuebersicht
+- place: pl-ugljan
+  lat: 44.08333
+  lon: 15.16667
+  anzeige: 44°05,0'N, 15°10,0'E
+  genauigkeit_sm: 2
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 134 Abs. 11.10"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-05-biograd-abschnittsuebersicht
+- place: pl-pasman
+  lat: 43.95000
+  lon: 15.33333
+  anzeige: 43°57,0'N, 15°20,0'E
+  genauigkeit_sm: 2
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 133 Abs. 11.9; S. 134 Abs. 11.10"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-05-biograd-abschnittsuebersicht
+- place: pl-pasmanski-kanal
+  lat: 43.93333
+  lon: 15.41667
+  anzeige: 43°56,0'N, 15°25,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 133 Abs. 11.8; S. 133 Abs. 11.9; S. 134 Abs. 11.10"
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-05-biograd-abschnittsuebersicht
+  - img-04-08-murter-abschnittsuebersicht
+- place: pl-otocic-ostarije
+  lat: 43.91667
+  lon: 15.46667
+  anzeige: 43°55,0'N, 15°28,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 133 Abs. 11.8; S. 133 Abs. 11.9"
+  bilder:
+  - img-04-05-biograd-abschnittsuebersicht
+- place: pl-babac
+  lat: 43.95500
+  lon: 15.40000
+  anzeige: 43°57,3'N, 15°24,0'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 133 Abs. 11.9"
+  bilder:
+  - img-04-05-biograd-abschnittsuebersicht
+- place: pl-biograd
+  lat: 43.94024
+  lon: 15.43395
+  anzeige: 43°56,4'N, 15°26,0'E
+  genauigkeit_sm: 1.1
+  herkunft: "berechnet aus dem Manuskript: 2 sm NW von Otočić Ostarije"
+  pdf: "Pub. 132 (2011), S. 133 Abs. 11.9"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-05-biograd-abschnittsuebersicht
+- place: pl-otocic-komornik
+  lat: 43.97559
+  lon: 15.38485
+  anzeige: 43°58,5'N, 15°23,1'E
+  genauigkeit_sm: 1.6
+  herkunft: "berechnet aus dem Manuskript: 3 sm NW von Biograd na Moru"
+  pdf: "Pub. 132 (2011), S. 133 Abs. 11.9"
+  bilder:
+  - img-04-05-biograd-abschnittsuebersicht
+- place: pl-rt-podvara
+  lat: 44.05000
+  lon: 15.30000
+  anzeige: 44°03,0'N, 15°18,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 133 Abs. 11.9"
+  bilder:
+  - img-04-05-biograd-abschnittsuebersicht
+- place: pl-prolaz-zdrelac
+  lat: 44.01333
+  lon: 15.25000
+  anzeige: 44°00,8'N, 15°15,0'E
+  genauigkeit_sm: 0.3
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 134 Abs. 11.10"
+  bilder:
+  - img-04-05-biograd-abschnittsuebersicht
+- place: pl-sveti-mihovil-ugljan
+  lat: 44.06667
+  lon: 15.20000
+  anzeige: 44°04,0'N, 15°12,0'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 134 Abs. 11.10"
+  bilder:
+  - img-04-05-biograd-abschnittsuebersicht
+- place: pl-rivanjski-kanal
+  lat: 44.16667
+  lon: 15.00000
+  anzeige: 44°10,0'N, 15°00,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 134 Abs. 11.10"
+  bilder:
+  - img-04-05-biograd-abschnittsuebersicht
+- place: pl-rivanj
+  lat: 44.15000
+  lon: 15.03333
+  anzeige: 44°09,0'N, 15°02,0'E
+  genauigkeit_sm: 1
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 134 Abs. 11.10"
+  bilder:
+  - img-04-05-biograd-abschnittsuebersicht
+- place: pl-dugi-otok
+  lat: 43.98333
+  lon: 15.06667
+  anzeige: 43°59,0'N, 15°04,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 126 Abs. 10.27; S. 133 Abs. 11.8; S. 134 Abs. 11.10; S. 134 Abs. 11.12 u. a."
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-06-telascica-abschnittsuebersicht
+  - img-04-06-telascica-hafenplan
+  - img-04-07-kornat-abschnittsuebersicht
+- place: pl-rt-veli-rat
+  lat: 44.15188
+  lon: 14.81867
+  anzeige: 44°09,1'N, 14°49,1'E
+  genauigkeit_sm: 0.3
+  herkunft: "OSM-Abgleich 27.11.2026: Kap an die nächste OSM-Küstenlinie gesetzt"
+  hinweis: "vorher 44°09,0'N, 14°49,0'E (Manuskript (Koordinate der Vorlage, Minutengenauigkeit)), Abweichung 0.14 sm"
+  pdf: "Pub. 132 (2011), S. 134 Abs. 11.12"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-06-telascica-abschnittsuebersicht
+- place: pl-srednji-kanal
+  lat: 44.00000
+  lon: 15.21667
+  anzeige: 44°00,0'N, 15°13,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 133 Abs. 11.8; S. 134 Abs. 11.10; S. 134 Abs. 11.11; S. 135 Abs. 11.14"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-05-biograd-abschnittsuebersicht
+  - img-04-06-telascica-abschnittsuebersicht
+- place: pl-otocic-kosara
+  lat: 43.88333
+  lon: 15.40000
+  anzeige: 43°53,0'N, 15°24,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 134 Abs. 11.10"
+  bilder:
+  - img-04-06-telascica-abschnittsuebersicht
+- place: pl-hrid-galijolica
+  lat: 43.86566
+  lon: 15.37547
+  anzeige: 43°51,9'N, 15°22,5'E
+  genauigkeit_sm: 1.1
+  herkunft: "berechnet aus dem Manuskript: 1.5 sm SW von Otočić Košara"
+  pdf: "Pub. 132 (2011), S. 134 Abs. 11.10"
+  bilder:
+  - img-04-06-telascica-abschnittsuebersicht
+- place: pl-iz
+  lat: 44.05000
+  lon: 15.11667
+  anzeige: 44°03,0'N, 15°07,0'E
+  genauigkeit_sm: 1.5
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 134 Abs. 11.10"
+  bilder:
+  - img-04-06-telascica-abschnittsuebersicht
+- place: pl-prolaz-maknare
+  lat: 44.20000
+  lon: 14.93333
+  anzeige: 44°12,0'N, 14°56,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 133 Abs. 11.8; S. 135 Abs. 11.14; S. 137 Abs. 11.22"
+  bilder:
+  - img-04-03-silba-abschnittsuebersicht
+  - img-04-06-telascica-abschnittsuebersicht
+- place: pl-otocic-golac
+  lat: 44.19589
+  lon: 14.83623
+  anzeige: 44°11,8'N, 14°50,2'E
+  genauigkeit_sm: 0.8
+  herkunft: "berechnet aus dem Manuskript: 0.7 sm SSO von Rt Bonaster"
+  pdf: "Pub. 132 (2011), S. 135 Abs. 11.14"
+  bilder:
+  - img-04-06-telascica-abschnittsuebersicht
+- place: pl-velo-zaplo
+  lat: 44.19589
+  lon: 14.89434
+  anzeige: 44°11,8'N, 14°53,7'E
+  genauigkeit_sm: 1.2
+  herkunft: "berechnet aus dem Manuskript: 2.5 sm O von Otočić Golac"
+  pdf: "Pub. 132 (2011), S. 135 Abs. 11.14"
+  bilder:
+  - img-04-06-telascica-abschnittsuebersicht
+- place: pl-telascica
+  lat: 43.88333
+  lon: 15.16667
+  anzeige: 43°53,0'N, 15°10,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 135 Abs. 11.13"
+  bilder:
+  - img-04-06-telascica-abschnittsuebersicht
+  - img-04-06-telascica-hafenplan
+- place: pl-kornat
+  lat: 43.80000
+  lon: 15.33333
+  anzeige: 43°48,0'N, 15°20,0'E
+  genauigkeit_sm: 2
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 131 Abs. 11.1; S. 134 Abs. 11.10; S. 135 Abs. 11.12"
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129)"
+  bilder:
+  - img-04-06-telascica-hafenplan
+  - img-04-07-kornat-abschnittsuebersicht
+- place: pl-prolaz-proversa
+  lat: 43.85500
+  lon: 15.24167
+  anzeige: 43°51,3'N, 15°14,5'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 135 Abs. 11.12"
+  bilder:
+  - img-04-06-telascica-hafenplan
+  - img-04-07-kornat-abschnittsuebersicht
+- place: pl-zirje
+  lat: 43.65000
+  lon: 15.66667
+  anzeige: 43°39,0'N, 15°40,0'E
+  genauigkeit_sm: 1.5
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 133 Abs. 11.7; S. 134 Abs. 11.10"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-07-kornat-abschnittsuebersicht
+  - img-04-08-murter-abschnittsuebersicht
+- place: pl-zirjanski-kanal
+  lat: 43.66667
+  lon: 15.68333
+  anzeige: 43°40,0'N, 15°41,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 133 Abs. 11.7"
+  bilder:
+  - img-04-08-murter-abschnittsuebersicht
+- place: pl-otocic-hrbosnjak
+  lat: 43.65000
+  lon: 15.73333
+  anzeige: 43°39,0'N, 15°44,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 133 Abs. 11.7"
+  bilder:
+  - img-04-08-murter-abschnittsuebersicht
+- place: pl-plicina-cavlin
+  lat: 43.73333
+  lon: 15.55000
+  anzeige: 43°44,0'N, 15°33,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 133 Abs. 11.7"
+  bilder:
+  - img-04-08-murter-abschnittsuebersicht
+- place: pl-vrgadski-kanal
+  lat: 43.83333
+  lon: 15.55000
+  anzeige: 43°50,0'N, 15°33,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 133 Abs. 11.8"
+  bilder:
+  - img-04-08-murter-abschnittsuebersicht
+- place: pl-otocic-prisnjak
+  lat: 43.83333
+  lon: 15.56667
+  anzeige: 43°50,0'N, 15°34,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 133 Abs. 11.8"
+  bilder:
+  - img-04-08-murter-abschnittsuebersicht
+- place: pl-murter
+  lat: 43.81667
+  lon: 15.58333
+  anzeige: 43°49,0'N, 15°35,0'E
+  genauigkeit_sm: 1.5
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 133 Abs. 11.8"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-08-murter-abschnittsuebersicht
+- place: pl-pirovacki-zaljev
+  lat: 43.83333
+  lon: 15.61667
+  anzeige: 43°50,0'N, 15°37,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 133 Abs. 11.8"
+  bilder:
+  - img-04-08-murter-abschnittsuebersicht
+- place: pl-otocic-artica
+  lat: 43.86633
+  lon: 15.52092
+  anzeige: 43°52,0'N, 15°31,3'E
+  genauigkeit_sm: 1.2
+  herkunft: "berechnet aus dem Manuskript: 2.8 sm NW von Otočić Prišnjak"
+  pdf: "Pub. 132 (2011), S. 133 Abs. 11.8"
+  bilder:
+  - img-04-08-murter-abschnittsuebersicht
+- place: pl-pirovac
+  lat: 43.81667
+  lon: 15.66333
+  anzeige: 43°49,0'N, 15°39,8'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 133 Abs. 11.8"
+  bilder:
+  - img-04-08-murter-abschnittsuebersicht
+- place: pl-sibenski-kanal
+  lat: 43.66667
+  lon: 15.86667
+  anzeige: 43°40,0'N, 15°52,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 119 Abs. 10.1; S. 126 Abs. 10.28; S. 132 Abs. 11.5; S. 132 Abs. 11.6 u. a."
+  bilder:
+  - img-04-09-sibenik-abschnittsuebersicht
+- place: pl-zlarinski-kanal
+  lat: 43.68333
+  lon: 15.81667
+  anzeige: 43°41,0'N, 15°49,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 132 Abs. 11.5"
+  bilder:
+  - img-04-09-sibenik-abschnittsuebersicht
+- place: pl-zlarin
+  lat: 43.69167
+  lon: 15.84167
+  anzeige: 43°41,5'N, 15°50,5'E
+  genauigkeit_sm: 1
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 132 Abs. 11.5"
+  bilder:
+  - img-04-09-sibenik-abschnittsuebersicht
+- place: pl-kanal-sveti-ante
+  lat: 43.72500
+  lon: 15.85833
+  anzeige: 43°43,5'N, 15°51,5'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 124 Abs. 10.21; S. 132 Abs. 11.4; S. 132 Abs. 11.5; S. 132 Abs. 11.6 u. a."
+  bilder:
+  - img-04-09-kanal-sveti-ante-hafenplan
+  - img-04-09-sibenik-abschnittsuebersicht
+- place: pl-sibenik
+  lat: 43.73333
+  lon: 15.88333
+  anzeige: 43°44,0'N, 15°53,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 132 Abs. 11.4; S. 132 Abs. 11.5; S. 132 Abs. 11.6; S. 133 Abs. 11.7 u. a."
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129); Sektorkarte 10 (Pub. 132, S. 117)"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-09-kanal-sveti-ante-hafenplan
+  - img-04-09-sibenik-abschnittsuebersicht
+- place: pl-krka
+  lat: 43.80833
+  lon: 15.93333
+  anzeige: 43°48,5'N, 15°56,0'E
+  genauigkeit_sm: 2
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 131 Abs. 11.1; S. 132 Abs. 11.6"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-09-sibenik-abschnittsuebersicht
+- place: pl-rt-movar
+  lat: 43.50536
+  lon: 15.95163
+  anzeige: 43°30,3'N, 15°57,1'E
+  genauigkeit_sm: 0.3
+  herkunft: "OSM-Abgleich 27.11.2026: Kap an die nächste OSM-Küstenlinie gesetzt"
+  hinweis: "vorher 43°30,0'N, 15°57,0'E (Manuskript (Koordinate der Vorlage, Minutengenauigkeit)), Abweichung 0.33 sm"
+  pdf: "Pub. 132 (2011), S. 117; S. 119 Abs. 10.0; S. 119 Abs. 10.1; S. 128 Abs. 10.34 u. a."
+  pdf_skizze: "Sektorkarte 11 (Pub. 132, S. 129); Sektorkarte 10 (Pub. 132, S. 117)"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-10-primosten-abschnittsuebersicht
+- place: pl-hrid-mulo
+  lat: 43.51667
+  lon: 15.91667
+  anzeige: 43°31,0'N, 15°55,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 131 Abs. 11.2"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-10-primosten-abschnittsuebersicht
+- place: pl-plic-veli-brak-mulo
+  lat: 43.53206
+  lon: 15.90787
+  anzeige: 43°31,9'N, 15°54,5'E
+  genauigkeit_sm: 1
+  herkunft: "berechnet aus dem Manuskript: 1 sm NNW von Hrid Mulo"
+  pdf: "Pub. 132 (2011), S. 131 Abs. 11.2"
+  bilder:
+  - img-04-10-primosten-abschnittsuebersicht
+- place: pl-svilan
+  lat: 43.54024
+  lon: 15.88416
+  anzeige: 43°32,4'N, 15°53,0'E
+  genauigkeit_sm: 1.1
+  herkunft: "berechnet aus dem Manuskript: 2 sm NW von Hrid Mulo"
+  pdf: "Pub. 132 (2011), S. 131 Abs. 11.2"
+  bilder:
+  - img-04-10-primosten-abschnittsuebersicht
+- place: pl-smokvica-vela
+  lat: 43.50589
+  lon: 15.94188
+  anzeige: 43°30,4'N, 15°56,5'E
+  genauigkeit_sm: 0.9
+  herkunft: "berechnet aus dem Manuskript: 0.5 sm NW von Rt Movar"
+  pdf: "Pub. 132 (2011), S. 131 Abs. 11.2"
+  bilder:
+  - img-04-10-primosten-abschnittsuebersicht
+- place: pl-rt-konj
+  lat: 43.50813
+  lon: 15.95166
+  anzeige: 43°30,5'N, 15°57,1'E
+  genauigkeit_sm: 0.3
+  herkunft: "OSM-Abgleich 27.11.2026: Kap an die nächste OSM-Küstenlinie gesetzt"
+  hinweis: "vorher 43°30,6'N, 15°57,0'E (berechnet aus dem Manuskript: 0.6 sm N von Rt Movar), Abweichung 0.13 sm"
+  pdf: "Pub. 132 (2011), S. 131 Abs. 11.2"
+  bilder:
+  - img-04-10-primosten-abschnittsuebersicht
+- place: pl-luka-rogoznica
+  lat: 43.51667
+  lon: 15.96667
+  anzeige: 43°31,0'N, 15°58,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 131 Abs. 11.3; S. 132 Abs. 11.3"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-10-luka-rogoznica-hafenplan
+  - img-04-10-primosten-abschnittsuebersicht
+- place: pl-rt-kremik
+  lat: 43.58453
+  lon: 15.93160
+  anzeige: 43°35,1'N, 15°55,9'E
+  genauigkeit_sm: 0.3
+  herkunft: "OSM-Abgleich 27.11.2026: Kap an die nächste OSM-Küstenlinie gesetzt"
+  hinweis: "vorher 43°35,0'N, 15°56,0'E (Manuskript (Koordinate der Vorlage, Minutengenauigkeit)), Abweichung 0.10 sm"
+  pdf: "Pub. 132 (2011), S. 132 Abs. 11.4"
+  bilder:
+  - img-04-10-primosten-abschnittsuebersicht
+- place: pl-luka-peles
+  lat: 43.56667
+  lon: 15.93333
+  anzeige: 43°34,0'N, 15°56,0'E
+  genauigkeit_sm: 1
+  herkunft: "berechnet aus dem Manuskript: 1 sm S von Rt Kremik"
+  pdf: "Pub. 132 (2011), S. 132 Abs. 11.4"
+  bilder:
+  - img-04-10-primosten-abschnittsuebersicht
+- place: pl-primosten
+  lat: 43.58667
+  lon: 15.92500
+  anzeige: 43°35,2'N, 15°55,5'E
+  genauigkeit_sm: 0.3
+  herkunft: eigene Schätzung, nicht geprüft
+  pdf: "Pub. 132 (2011), S. 132 Abs. 11.4"
+  bilder:
+  - img-04-01-norddalmatien-uebersicht
+  - img-04-10-primosten-abschnittsuebersicht
+- place: pl-otocic-lukomjak
+  lat: 43.58333
+  lon: 15.86667
+  anzeige: 43°35,0'N, 15°52,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 132 Abs. 11.4"
+  bilder:
+  - img-04-10-primosten-abschnittsuebersicht
+- place: pl-otocic-blitvenica
+  lat: 43.61667
+  lon: 15.58333
+  anzeige: 43°37,0'N, 15°35,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+  pdf: "Pub. 132 (2011), S. 133 Abs. 11.7"
+  bilder:
+  - img-04-10-primosten-abschnittsuebersicht
+- place: pl-rt-ploca
+  lat: 43.50000
+  lon: 15.96667
+  anzeige: 43°30,0'N, 15°58,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-otocic-melevrin
+  lat: 43.49681
+  lon: 15.97728
+  anzeige: 43°29,8'N, 15°58,6'E
+  genauigkeit_sm: 0.9
+  herkunft: "berechnet aus dem Manuskript: 0.5 sm OSO von Rt Ploča"
+- place: pl-otocic-arkandel
+  lat: 43.46667
+  lon: 16.03333
+  anzeige: 43°28,0'N, 16°02,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-otocic-muljica
+  lat: 43.46667
+  lon: 16.02415
+  anzeige: 43°28,0'N, 16°01,4'E
+  genauigkeit_sm: 0.9
+  herkunft: "berechnet aus dem Manuskript: 0.4 sm W von Otočić Arkanđel"
+- place: pl-uvala-stari-trogir
+  lat: 43.47609
+  lon: 16.03714
+  anzeige: 43°28,6'N, 16°02,2'E
+  genauigkeit_sm: 1.2
+  herkunft: "berechnet aus dem Manuskript: 0.8 sm NO von Otočić Muljica"
+- place: pl-veli-drvenik
+  lat: 43.45000
+  lon: 16.16667
+  anzeige: 43°27,0'N, 16°10,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-mali-drvenik
+  lat: 43.45000
+  lon: 16.08333
+  anzeige: 43°27,0'N, 16°05,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-otocic-murvica
+  lat: 43.46667
+  lon: 16.06667
+  anzeige: 43°28,0'N, 16°04,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-drvenicka-vrata
+  lat: 43.44667
+  lon: 16.12500
+  anzeige: 43°26,8'N, 16°07,5'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-drvenicki-kanal
+  lat: 43.46667
+  lon: 16.08333
+  anzeige: 43°28,0'N, 16°05,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-trogirski-zaljev
+  lat: 43.50000
+  lon: 16.20000
+  anzeige: 43°30,0'N, 16°12,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-trogirski-kanal
+  lat: 43.51667
+  lon: 16.25000
+  anzeige: 43°31,0'N, 16°15,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-trogir
+  lat: 43.51500
+  lon: 16.25167
+  anzeige: 43°30,9'N, 16°15,1'E
+  genauigkeit_sm: 0.3
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-divulje
+  lat: 43.52776
+  lon: 16.29413
+  anzeige: 43°31,7'N, 16°17,6'E
+  genauigkeit_sm: 0.7
+  herkunft: "berechnet aus dem Manuskript: 2 sm ONO von Trogir"
+- place: pl-ciovo
+  lat: 43.50000
+  lon: 16.30000
+  anzeige: 43°30,0'N, 16°18,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-splitski-kanal
+  lat: 43.43333
+  lon: 16.36667
+  anzeige: 43°26,0'N, 16°22,0'E
+  genauigkeit_sm: 2
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-plic-macina
+  lat: 43.45000
+  lon: 16.23333
+  anzeige: 43°27,0'N, 16°14,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-split
+  lat: 43.50000
+  lon: 16.43333
+  anzeige: 43°30,0'N, 16°26,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-kastelanski-zaljev
+  lat: 43.53333
+  lon: 16.36667
+  anzeige: 43°32,0'N, 16°22,0'E
+  genauigkeit_sm: 1.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-solta
+  lat: 43.36667
+  lon: 16.33333
+  anzeige: 43°22,0'N, 16°20,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-livka
+  lat: 43.32609
+  lon: 16.38704
+  anzeige: 43°19,6'N, 16°23,2'E
+  genauigkeit_sm: 1
+  herkunft: "berechnet aus dem Manuskript: 0.8 sm NW von Rt Ražanj"
+- place: pl-otocic-stipanska
+  lat: 43.39667
+  lon: 16.22500
+  anzeige: 43°23,8'N, 16°13,5'E
+  genauigkeit_sm: 1
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-splitska-vrata
+  lat: 43.33333
+  lon: 16.41667
+  anzeige: 43°20,0'N, 16°25,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-soltanski-kanal
+  lat: 43.41667
+  lon: 16.16667
+  anzeige: 43°25,0'N, 16°10,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-brac
+  lat: 43.33333
+  lon: 16.66667
+  anzeige: 43°20,0'N, 16°40,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-lascatna
+  lat: 43.33380
+  lon: 16.90453
+  anzeige: 43°20,0'N, 16°54,3'E
+  genauigkeit_sm: 1.4
+  herkunft: "berechnet aus dem Manuskript: 5.3 sm WNW von Makarska"
+- place: pl-rt-razanj
+  lat: 43.31667
+  lon: 16.40000
+  anzeige: 43°19,0'N, 16°24,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-bol
+  lat: 43.26167
+  lon: 16.65500
+  anzeige: 43°15,7'N, 16°39,3'E
+  genauigkeit_sm: 0.3
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-sumartin
+  lat: 43.30670
+  lon: 16.86727
+  anzeige: 43°18,4'N, 16°52,0'E
+  genauigkeit_sm: 1.8
+  herkunft: "berechnet aus dem Manuskript: 2.3 sm SW von Rt Lašćatna"
+- place: pl-povlja
+  lat: 43.37152
+  lon: 16.85268
+  anzeige: 43°22,3'N, 16°51,2'E
+  genauigkeit_sm: 1.9
+  herkunft: "berechnet aus dem Manuskript: 3.2 sm NW von Rt Lašćatna"
+- place: pl-pucisca
+  lat: 43.38483
+  lon: 16.73518
+  anzeige: 43°23,1'N, 16°44,1'E
+  genauigkeit_sm: 2.4
+  herkunft: "berechnet aus dem Manuskript: 8 sm WNW von Rt Lašćatna"
+- place: pl-supetar
+  lat: 43.40270
+  lon: 16.51824
+  anzeige: 43°24,2'N, 16°31,1'E
+  genauigkeit_sm: 1.6
+  herkunft: "berechnet aus dem Manuskript: 7.3 sm NO von Rt Ražanj"
+- place: pl-sutivan
+  lat: 43.40270
+  lon: 16.43796
+  anzeige: 43°24,2'N, 16°26,3'E
+  genauigkeit_sm: 2.2
+  herkunft: "berechnet aus dem Manuskript: 3.5 sm W von Supetar"
+- place: pl-milna
+  lat: 43.32560
+  lon: 16.42963
+  anzeige: 43°19,5'N, 16°25,8'E
+  genauigkeit_sm: 1
+  herkunft: "berechnet aus dem Manuskript: 1.4 sm ONO von Rt Ražanj"
+- place: pl-otocic-mrduja
+  lat: 43.33667
+  lon: 16.40000
+  anzeige: 43°20,2'N, 16°24,0'E
+  genauigkeit_sm: 1
+  herkunft: "berechnet aus dem Manuskript: 1.2 sm N von Rt Ražanj"
+- place: pl-bracki-kanal
+  lat: 43.36667
+  lon: 16.86667
+  anzeige: 43°22,0'N, 16°52,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-dugi-rat
+  lat: 43.45000
+  lon: 16.64720
+  anzeige: 43°27,0'N, 16°38,8'E
+  genauigkeit_sm: 1.1
+  herkunft: "berechnet aus dem Manuskript: 2.3 sm W von Omiš"
+- place: pl-omis
+  lat: 43.45000
+  lon: 16.70000
+  anzeige: 43°27,0'N, 16°42,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-uvala-vrulja
+  lat: 43.39451
+  lon: 16.88453
+  anzeige: 43°23,7'N, 16°53,1'E
+  genauigkeit_sm: 1.8
+  herkunft: "berechnet aus dem Manuskript: 8.7 sm OSO von Omiš"
+- place: pl-makarska
+  lat: 43.30000
+  lon: 17.01667
+  anzeige: 43°18,0'N, 17°01,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-sveti-jure
+  lat: 43.35389
+  lon: 17.04734
+  anzeige: 43°21,2'N, 17°02,8'E
+  genauigkeit_sm: 1.2
+  herkunft: "berechnet aus dem Manuskript: 3.5 sm NNO von Makarska"
+- place: pl-rt-podkapec
+  lat: 43.13333
+  lon: 17.28333
+  anzeige: 43°08,0'N, 17°17,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-gradac
+  lat: 43.10000
+  lon: 17.35000
+  anzeige: 43°06,0'N, 17°21,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-hvar
+  lat: 43.13333
+  lon: 17.00000
+  anzeige: 43°08,0'N, 17°00,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-pelegrin
+  lat: 43.20000
+  lon: 16.36667
+  anzeige: 43°12,0'N, 16°22,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-pakleni-otoci
+  lat: 43.16667
+  lon: 16.33333
+  anzeige: 43°10,0'N, 16°20,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-pakleni-kanal
+  lat: 43.18333
+  lon: 16.36667
+  anzeige: 43°11,0'N, 16°22,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-otocic-pokonji-dol
+  lat: 43.15000
+  lon: 16.45000
+  anzeige: 43°09,0'N, 16°27,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-luka-hvar
+  lat: 43.16667
+  lon: 16.45000
+  anzeige: 43°10,0'N, 16°27,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-starigradski-zaljev
+  lat: 43.20000
+  lon: 16.55000
+  anzeige: 43°12,0'N, 16°33,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-hvarski-kanal
+  lat: 43.25000
+  lon: 16.53333
+  anzeige: 43°15,0'N, 16°32,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-sucuraj
+  lat: 43.13333
+  lon: 17.20000
+  anzeige: 43°08,0'N, 17°12,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-jelsa
+  lat: 43.16167
+  lon: 16.69333
+  anzeige: 43°09,7'N, 16°41,6'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-vis
+  lat: 43.05000
+  lon: 16.16667
+  anzeige: 43°03,0'N, 16°10,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-stoncica
+  lat: 43.07333
+  lon: 16.26000
+  anzeige: 43°04,4'N, 16°15,6'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-rt-stupisce
+  lat: 43.00667
+  lon: 16.05000
+  anzeige: 43°00,4'N, 16°03,0'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-komiza
+  lat: 43.04333
+  lon: 16.09000
+  anzeige: 43°02,6'N, 16°05,4'E
+  genauigkeit_sm: 0.3
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-viska-luka
+  lat: 43.07333
+  lon: 16.21437
+  anzeige: 43°04,4'N, 16°12,9'E
+  genauigkeit_sm: 0.9
+  herkunft: "berechnet aus dem Manuskript: 2 sm W von Rt Stončica"
+- place: pl-bisevo
+  lat: 42.96667
+  lon: 16.01667
+  anzeige: 42°58,0'N, 16°01,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-bisevski-kanal
+  lat: 43.00000
+  lon: 16.03333
+  anzeige: 43°00,0'N, 16°02,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-sveti-andrija-svetac
+  lat: 43.03333
+  lon: 15.75000
+  anzeige: 43°02,0'N, 15°45,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-otocic-brusnik
+  lat: 43.01330
+  lon: 15.77741
+  anzeige: 43°00,8'N, 15°46,6'E
+  genauigkeit_sm: 1.1
+  herkunft: "berechnet aus dem Manuskript: 1.7 sm SO von Sveti Andrija (Svetac)"
+- place: pl-otocic-jabuka
+  lat: 43.10000
+  lon: 15.46667
+  anzeige: 43°06,0'N, 15°28,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-korcula
+  lat: 42.95000
+  lon: 17.00000
+  anzeige: 42°57,0'N, 17°00,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-raznjic
+  lat: 42.91000
+  lon: 17.20667
+  anzeige: 42°54,6'N, 17°12,4'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-rt-velo-dance
+  lat: 42.92944
+  lon: 16.64718
+  anzeige: 42°55,8'N, 16°38,8'E
+  genauigkeit_sm: 1.2
+  herkunft: "berechnet aus dem Manuskript: 3.5 sm SSO von Otočić Proizd"
+- place: pl-otocic-proizd
+  lat: 42.98333
+  lon: 16.61667
+  anzeige: 42°59,0'N, 16°37,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-vela-luka
+  lat: 42.96167
+  lon: 16.71333
+  anzeige: 42°57,7'N, 16°42,8'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-korculanski-kanal
+  lat: 43.05000
+  lon: 16.58333
+  anzeige: 43°03,0'N, 16°35,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-hridi-lukavci
+  lat: 43.08333
+  lon: 16.58333
+  anzeige: 43°05,0'N, 16°35,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-scedro
+  lat: 43.08333
+  lon: 16.70000
+  anzeige: 43°05,0'N, 16°42,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-otocic-plocica
+  lat: 43.03333
+  lon: 16.81667
+  anzeige: 43°02,0'N, 16°49,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-korcula-stadt
+  lat: 42.96167
+  lon: 17.13667
+  anzeige: 42°57,7'N, 17°08,2'E
+  genauigkeit_sm: 0.3
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-peljesac
+  lat: 42.88333
+  lon: 17.55000
+  anzeige: 42°53,0'N, 17°33,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-loviste
+  lat: 43.05000
+  lon: 17.00000
+  anzeige: 43°03,0'N, 17°00,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-peljeski-kanal
+  lat: 42.96667
+  lon: 17.16667
+  anzeige: 42°58,0'N, 17°10,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-otocici-sestrice-korcula
+  lat: 42.95157
+  lon: 17.23018
+  anzeige: 42°57,1'N, 17°13,8'E
+  genauigkeit_sm: 1
+  herkunft: "berechnet aus dem Manuskript: 2.7 sm NNO von Rt Ražnjić"
+- place: pl-orebic
+  lat: 42.97500
+  lon: 17.17667
+  anzeige: 42°58,5'N, 17°10,6'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-otocic-lirica
+  lat: 42.88333
+  lon: 17.43333
+  anzeige: 42°53,0'N, 17°26,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-zaton-zuljana
+  lat: 42.89167
+  lon: 17.45000
+  anzeige: 42°53,5'N, 17°27,0'E
+  genauigkeit_sm: 1
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-luka-trstenik
+  lat: 42.91333
+  lon: 17.40000
+  anzeige: 42°54,8'N, 17°24,0'E
+  genauigkeit_sm: 1
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-neretvanski-kanal
+  lat: 43.08333
+  lon: 17.08333
+  anzeige: 43°05,0'N, 17°05,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-ploce
+  lat: 43.05000
+  lon: 17.43333
+  anzeige: 43°03,0'N, 17°26,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-visnjica
+  lat: 43.06333
+  lon: 17.40000
+  anzeige: 43°03,8'N, 17°24,0'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-otocic-osinj
+  lat: 43.02798
+  lon: 17.44839
+  anzeige: 43°01,7'N, 17°26,9'E
+  genauigkeit_sm: 1
+  herkunft: "berechnet aus dem Manuskript: 3 sm SO von Rt Višnjica"
+- place: pl-neretva
+  lat: 43.02500
+  lon: 17.45000
+  anzeige: 43°01,5'N, 17°27,0'E
+  genauigkeit_sm: 1
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-malo-more
+  lat: 42.96667
+  lon: 17.46667
+  anzeige: 42°58,0'N, 17°28,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-kanal-malog-stona
+  lat: 42.91667
+  lon: 17.58333
+  anzeige: 42°55,0'N, 17°35,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-nedjelja
+  lat: 42.88333
+  lon: 17.65000
+  anzeige: 42°53,0'N, 17°39,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-neum
+  lat: 42.93333
+  lon: 17.58333
+  anzeige: 42°56,0'N, 17°35,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-rep-kleka
+  lat: 42.94579
+  lon: 17.56476
+  anzeige: 42°56,7'N, 17°33,9'E
+  genauigkeit_sm: 1.4
+  herkunft: "berechnet aus dem Manuskript: 5.3 sm NW von Rt Nedjelja"
+- place: pl-peljesac-bruecke
+  lat: 42.91000
+  lon: 17.54333
+  anzeige: 42°54,6'N, 17°32,6'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-stonski-kanal
+  lat: 42.78333
+  lon: 17.78333
+  anzeige: 42°47,0'N, 17°47,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-ston
+  lat: 42.83833
+  lon: 17.69500
+  anzeige: 42°50,3'N, 17°41,7'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-lastovo
+  lat: 42.75000
+  lon: 16.86667
+  anzeige: 42°45,0'N, 16°52,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-struga
+  lat: 42.71667
+  lon: 16.90000
+  anzeige: 42°43,0'N, 16°54,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-skrivena-luka
+  lat: 42.71667
+  lon: 16.88866
+  anzeige: 42°43,0'N, 16°53,3'E
+  genauigkeit_sm: 0.9
+  herkunft: "berechnet aus dem Manuskript: 0.5 sm W von Rt Struga"
+- place: pl-luka-velji-lago
+  lat: 42.75000
+  lon: 16.82500
+  anzeige: 42°45,0'N, 16°49,5'E
+  genauigkeit_sm: 1
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-otocic-glavat
+  lat: 42.76667
+  lon: 17.15000
+  anzeige: 42°46,0'N, 17°09,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-otocic-tajan-velji
+  lat: 42.81667
+  lon: 16.98333
+  anzeige: 42°49,0'N, 16°59,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-otocic-bijelac
+  lat: 42.76667
+  lon: 16.75000
+  anzeige: 42°46,0'N, 16°45,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-hrid-pod-mrcaru
+  lat: 42.78333
+  lon: 16.78333
+  anzeige: 42°47,0'N, 16°47,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-lastovski-kanal
+  lat: 42.83333
+  lon: 16.85000
+  anzeige: 42°50,0'N, 16°51,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-susac
+  lat: 42.76667
+  lon: 16.51667
+  anzeige: 42°46,0'N, 16°31,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-mljet
+  lat: 42.71667
+  lon: 17.66667
+  anzeige: 42°43,0'N, 17°40,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-mljetski-kanal
+  lat: 42.78333
+  lon: 17.58333
+  anzeige: 42°47,0'N, 17°35,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-polace-mljet
+  lat: 42.79167
+  lon: 17.39167
+  anzeige: 42°47,5'N, 17°23,5'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-kolocep
+  lat: 42.66667
+  lon: 18.01667
+  anzeige: 42°40,0'N, 18°01,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-kolocepska-vrata
+  lat: 42.67167
+  lon: 17.98333
+  anzeige: 42°40,3'N, 17°59,0'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-lopud
+  lat: 42.68333
+  lon: 17.95000
+  anzeige: 42°41,0'N, 17°57,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-sipan
+  lat: 42.73333
+  lon: 17.88333
+  anzeige: 42°44,0'N, 17°53,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-sveti-andrija-elaphiten
+  lat: 42.65000
+  lon: 17.95000
+  anzeige: 42°39,0'N, 17°57,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-jakljan
+  lat: 42.75000
+  lon: 17.80000
+  anzeige: 42°45,0'N, 17°48,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-olipa
+  lat: 42.76667
+  lon: 17.78333
+  anzeige: 42°46,0'N, 17°47,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-kolocepski-kanal
+  lat: 42.70000
+  lon: 17.96667
+  anzeige: 42°42,0'N, 17°58,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-luka-slano
+  lat: 42.78333
+  lon: 17.88333
+  anzeige: 42°47,0'N, 17°53,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-lokrum
+  lat: 42.63333
+  lon: 18.11667
+  anzeige: 42°38,0'N, 18°07,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-petka
+  lat: 42.65000
+  lon: 18.05000
+  anzeige: 42°39,0'N, 18°03,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-hridi-grebeni
+  lat: 42.65000
+  lon: 18.03867
+  anzeige: 42°39,0'N, 18°02,3'E
+  genauigkeit_sm: 0.9
+  herkunft: "berechnet aus dem Manuskript: 0.5 sm W von Rt Petka"
+- place: pl-uvala-sumartin
+  lat: 42.65000
+  lon: 18.05000
+  anzeige: 42°39,0'N, 18°03,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-daksa
+  lat: 42.66667
+  lon: 18.06667
+  anzeige: 42°40,0'N, 18°04,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-velika-vrata-dubrovnik
+  lat: 42.66000
+  lon: 18.04667
+  anzeige: 42°39,6'N, 18°02,8'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-rt-kantafig
+  lat: 42.66667
+  lon: 18.08707
+  anzeige: 42°40,0'N, 18°05,2'E
+  genauigkeit_sm: 1
+  herkunft: "berechnet aus dem Manuskript: 0.9 sm O von Daksa"
+- place: pl-luka-gruz
+  lat: 42.66667
+  lon: 18.08333
+  anzeige: 42°40,0'N, 18°05,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rijeka-dubrovacka
+  lat: 42.67167
+  lon: 18.10833
+  anzeige: 42°40,3'N, 18°06,5'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-dubrovnik
+  lat: 42.64000
+  lon: 18.11000
+  anzeige: 42°38,4'N, 18°06,6'E
+  genauigkeit_sm: 0.3
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-luka-zaton
+  lat: 42.68333
+  lon: 18.05000
+  anzeige: 42°41,0'N, 18°03,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-bat
+  lat: 42.68333
+  lon: 18.05000
+  anzeige: 42°41,0'N, 18°03,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-jubuka
+  lat: 42.45000
+  lon: 18.41667
+  anzeige: 42°27,0'N, 18°25,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-snjeznica
+  lat: 42.55009
+  lon: 18.36048
+  anzeige: 42°33,0'N, 18°21,6'E
+  genauigkeit_sm: 1.6
+  herkunft: "berechnet aus dem Manuskript: 6.5 sm NNW von Rt Jubuka"
+- place: pl-rt-sustjepan
+  lat: 42.58333
+  lon: 18.21667
+  anzeige: 42°35,0'N, 18°13,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-cavtat
+  lat: 42.58167
+  lon: 18.21667
+  anzeige: 42°34,9'N, 18°13,0'E
+  genauigkeit_sm: 0.3
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-cavtatski-grebeni
+  lat: 42.56667
+  lon: 18.20000
+  anzeige: 42°34,0'N, 18°12,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-zupski-zaliv
+  lat: 42.60000
+  lon: 18.20000
+  anzeige: 42°36,0'N, 18°12,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-boka-kotorska
+  lat: 42.38333
+  lon: 18.53333
+  anzeige: 42°23,0'N, 18°32,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-ostro
+  lat: 42.40000
+  lon: 18.53333
+  anzeige: 42°24,0'N, 18°32,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-miriste
+  lat: 42.40000
+  lon: 18.56719
+  anzeige: 42°24,0'N, 18°34,0'E
+  genauigkeit_sm: 1.1
+  herkunft: "berechnet aus dem Manuskript: 1.5 sm O von Rt Oštro"
+- place: pl-mamula
+  lat: 42.41179
+  lon: 18.58315
+  anzeige: 42°24,7'N, 18°35,0'E
+  genauigkeit_sm: 1.4
+  herkunft: "berechnet aus dem Manuskript: 1 sm NO von Rt Mirište"
+- place: pl-topaljski-zaliv
+  lat: 42.44167
+  lon: 18.55833
+  anzeige: 42°26,5'N, 18°33,5'E
+  genauigkeit_sm: 1
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-herceg-novi
+  lat: 42.45000
+  lon: 18.53333
+  anzeige: 42°27,0'N, 18°32,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-meljine
+  lat: 42.45000
+  lon: 18.56667
+  anzeige: 42°27,0'N, 18°34,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-zelenika
+  lat: 42.45000
+  lon: 18.58333
+  anzeige: 42°27,0'N, 18°35,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-kumborski-tjesnac
+  lat: 42.43333
+  lon: 18.61333
+  anzeige: 42°26,0'N, 18°36,8'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-tivatski-zaliv
+  lat: 42.43333
+  lon: 18.66667
+  anzeige: 42°26,0'N, 18°40,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-stradioti
+  lat: 42.39667
+  lon: 18.67167
+  anzeige: 42°23,8'N, 18°40,3'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-tivat
+  lat: 42.43333
+  lon: 18.70000
+  anzeige: 42°26,0'N, 18°42,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-verige
+  lat: 42.47500
+  lon: 18.68667
+  anzeige: 42°28,5'N, 18°41,2'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-sveti-dorde
+  lat: 42.48667
+  lon: 18.69333
+  anzeige: 42°29,2'N, 18°41,6'E
+  genauigkeit_sm: 0.3
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-perast
+  lat: 42.48667
+  lon: 18.69667
+  anzeige: 42°29,2'N, 18°41,8'E
+  genauigkeit_sm: 0.3
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-morinjski-zaliv
+  lat: 42.50000
+  lon: 18.66667
+  anzeige: 42°30,0'N, 18°40,0'E
+  genauigkeit_sm: 1
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-risan
+  lat: 42.51667
+  lon: 18.70000
+  anzeige: 42°31,0'N, 18°42,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-kotorski-zaliv
+  lat: 42.45833
+  lon: 18.75000
+  anzeige: 42°27,5'N, 18°45,0'E
+  genauigkeit_sm: 1
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-kotor
+  lat: 42.41667
+  lon: 18.76667
+  anzeige: 42°25,0'N, 18°46,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-zaliv-traste
+  lat: 42.36667
+  lon: 18.68333
+  anzeige: 42°22,0'N, 18°41,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-platamuni
+  lat: 42.26667
+  lon: 18.78333
+  anzeige: 42°16,0'N, 18°47,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-uvala-jaz
+  lat: 42.28333
+  lon: 18.81667
+  anzeige: 42°17,0'N, 18°49,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-budva
+  lat: 42.28333
+  lon: 18.83333
+  anzeige: 42°17,0'N, 18°50,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-lovcen
+  lat: 42.40000
+  lon: 18.83333
+  anzeige: 42°24,0'N, 18°50,0'E
+  genauigkeit_sm: 1.6
+  herkunft: "berechnet aus dem Manuskript: 7 sm N von Budva"
+- place: pl-sveti-nikola-budva
+  lat: 42.26667
+  lon: 18.85000
+  anzeige: 42°16,0'N, 18°51,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-sveti-stefan
+  lat: 42.25667
+  lon: 18.89167
+  anzeige: 42°15,4'N, 18°53,5'E
+  genauigkeit_sm: 0.3
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-rt-crvena-stijena
+  lat: 42.20739
+  lon: 18.91924
+  anzeige: 42°12,4'N, 18°55,2'E
+  genauigkeit_sm: 0.8
+  herkunft: "berechnet aus dem Manuskript: 3.2 sm SSO von Sveti Stefan"
+- place: pl-petrovac
+  lat: 42.20739
+  lon: 18.93049
+  anzeige: 42°12,4'N, 18°55,8'E
+  genauigkeit_sm: 1.1
+  herkunft: "berechnet aus dem Manuskript: 0.5 sm O von Rt Crvena Stijena"
+- place: pl-rt-dubovica
+  lat: 42.16869
+  lon: 18.96899
+  anzeige: 42°10,1'N, 18°58,1'E
+  genauigkeit_sm: 1.2
+  herkunft: "berechnet aus dem Manuskript: 3 sm NW von Crni Rt"
+- place: pl-crni-rt
+  lat: 42.13333
+  lon: 19.01667
+  anzeige: 42°08,0'N, 19°01,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-spicanski-zaliv
+  lat: 42.13333
+  lon: 19.05000
+  anzeige: 42°08,0'N, 19°03,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-volujica
+  lat: 42.08333
+  lon: 19.06667
+  anzeige: 42°05,0'N, 19°04,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-bar
+  lat: 42.09167
+  lon: 19.08833
+  anzeige: 42°05,5'N, 19°05,3'E
+  genauigkeit_sm: 0.5
+  herkunft: eigene Schätzung, nicht geprüft
+- place: pl-rt-mendre
+  lat: 41.95000
+  lon: 19.15000
+  anzeige: 41°57,0'N, 19°09,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-otocic-stari-ulcinj
+  lat: 41.99167
+  lon: 19.15000
+  anzeige: 41°59,5'N, 19°09,0'E
+  genauigkeit_sm: 1.1
+  herkunft: "berechnet aus dem Manuskript: 2.5 sm N von Rt Mendre"
+- place: pl-ulcinj
+  lat: 41.91667
+  lon: 19.20000
+  anzeige: 41°55,0'N, 19°12,0'E
+  genauigkeit_sm: 0.7
+  herkunft: Manuskript (Koordinate der Vorlage, Minutengenauigkeit)
+- place: pl-rt-prutna
+  lat: null
+  lon: null
+  herkunft: offen
+  hinweis: Lage im Manuskript nicht genau genug angegeben
+  pdf: "Pub. 132 (2011), S. 136 Abs. 11.17"
+- place: pl-premudska-vrata
+  lat: null
+  lon: null
+  herkunft: offen
+  hinweis: Lage im Manuskript nicht genau genug angegeben
+  pdf: "Pub. 132 (2011), S. 137 Abs. 11.21"
+- place: pl-tramerka
+  lat: null
+  lon: null
+  herkunft: offen
+  hinweis: Lage im Manuskript nicht genau genug angegeben
+  pdf: "Pub. 132 (2011), S. 137 Abs. 11.22"
+- place: pl-otocici-tri-sestrice
+  lat: null
+  lon: null
+  herkunft: offen
+  hinweis: Lage im Manuskript nicht genau genug angegeben
+  pdf: "in Pub. 132 nicht genannt"
+- place: pl-plicina-sajda
+  lat: null
+  lon: null
+  herkunft: offen
+  hinweis: Lage im Manuskript nicht genau genug angegeben
+  pdf: "Pub. 132 (2011), S. 134 Abs. 11.10"
+- place: pl-otocic-vrtlac
+  lat: null
+  lon: null
+  herkunft: offen
+  hinweis: Lage im Manuskript nicht genau genug angegeben
+  pdf: "Pub. 132 (2011), S. 134 Abs. 11.10; S. 135 Abs. 11.14"
+- place: pl-rt-vidilica
+  lat: null
+  lon: null
+  herkunft: offen
+  hinweis: Lage im Manuskript nicht genau genug angegeben
+  pdf: "Pub. 132 (2011), S. 135 Abs. 11.13"
+  bilder:
+  - img-04-06-telascica-hafenplan
+- place: pl-otocici-sestrice-telascica
+  lat: null
+  lon: null
+  herkunft: offen
+  hinweis: Lage im Manuskript nicht genau genug angegeben
+  pdf: "Pub. 132 (2011), S. 121 Abs. 10.11; S. 135 Abs. 11.13"
+- place: pl-otocic-korotan
+  lat: null
+  lon: null
+  herkunft: offen
+  hinweis: Lage im Manuskript nicht genau genug angegeben
+  pdf: "Pub. 132 (2011), S. 135 Abs. 11.13"
+- place: pl-sibenska-vrata
+  lat: null
+  lon: null
+  herkunft: offen
+  hinweis: Lage im Manuskript nicht genau genug angegeben
+  pdf: "Pub. 132 (2011), S. 132 Abs. 11.5"
+befunde:
+- art: zweifel
+  abschnitt: sec-02-07-rovinj
+  text: Die Vorlage (Pub. 131, 20.13) nennt zwischen Rt Korente und Rt Barbariga eine Untiefe Plicina Porer, 2 sm vor der Küste, 8,1 m. Porer ist aber das Leuchtfeuer vor Rt Kamenjak (Abschnitt 2.10); Name und Lage der Untiefe prüfen.
+- art: widerspruch
+  abschnitt: sec-02-08-brijuni-fazanski-kanal
+  text: Manuskript und Vorlage (Pub. 131, 20.12) nennen Rt Barbariga 6,4 sm NO von Rt Kristo. Nach den übrigen Angaben liegt Rt Barbariga etwa 6,7 sm NNW (334°) von Rt Kristo; NO ist vermutlich ein Fehler der Vorlage.
+  entscheidung: Text nicht ändern (Autor, 27.11.2026); bleibt auf der Rechercheliste
+- art: auffaellig
+  abschnitt: sec-02-08-brijuni-fazanski-kanal
+  text: Fažanski kanal und Luka Pula haben in der Vorlage dieselbe Koordinate (44°53'N, 13°48'E). Für den Kanal passt sie zum Südende bei Rt Kristo, nicht zur Mitte.
+- art: geprueft
+  text: 'Folgende Angaben passen im Rahmen der Minutengenauigkeit zusammen: Grado–Punta Sdobba 7 sm ONO (berechnet 7,6 sm, 067°), Grado–Rt Gornja Savudrija 11,5 sm SSO (11,1 sm, 154°), Rt Gornja Savudrija–Umag 3,8 sm S (4,1 sm, 170°), Novigrad–Rt Dajla 2 sm NNW (2,4 sm, 325°), Poreč–Rt Zub 4,3 sm NNO (4,1 sm, 350°), Rt Kamenjak–Rt Kumpar 8 sm NW (7,9 sm, 325°).'
+- art: geprueft
+  text: 'Abgleich mit OpenStreetMap/OpenSeaMap am 26.11.2026: 11 Lagen übernommen (darunter Paklena-Untiefe, bisher offen), 2 Koordinaten der Vorlage verglichen. Die Peilungen der Küstenansicht Rovinj (Figarola 073°, Campanile 083°, Banjol 092°, Sv. Andrija 106°, Sv. Ivan na Pučini 122°) passen zur Zeichnung der Vorlage.'
+- art: widerspruch
+  abschnitt: sec-03-09-senj-velebitkanal-nord
+  text: Sveti Grgur liegt laut Manuskript „1 sm NW von Goli“; nach den Koordinaten der Vorlage (44°52′N 14°46′E bzw. 44°50′N 14°49′E) sind es etwa 2,9 sm NW. Vermutlich ist die Breite des Kanals zwischen beiden Inseln gemeint.
+  entscheidung: Text nicht ändern (Autor, 27.11.2026); bleibt auf der Rechercheliste
+- art: auffaellig
+  abschnitt: sec-03-02-opatija-rijeka
+  text: 'Bakar „6 sm OSO von Rijeka“: nach den Koordinaten der Vorlage 4,7 sm, 115°; im Rahmen der Minutengenauigkeit knapp.'
+- art: auffaellig
+  abschnitt: sec-03-09-senj-velebitkanal-nord
+  text: Velebitski kanal und Otočić Zečevo haben in der Vorlage dieselbe Koordinate (45°00′N, 14°50′E); für den Kanal ist das nur sein Nordende.
+- art: auffaellig
+  abschnitt: sec-03-08-rab
+  text: 'Insel Rab: Koordinate der Vorlage (44°24′N 14°53′E) liegt im Velebitski kanal südlich von Rab; als Lage der Insel ist hier 44°46′N 14°45′E geschätzt (siehe Marker im Abschnitt).'
+  entscheidung: Koordinate im Text auf die Inselmitte berichtigt (Recherche 27.11.2026)
+- art: geprueft
+  text: 'Kapitel 3, gegengeprüft: Rt Crna Punta–Rt Sveti Andrija 7 sm N (7,0 sm, 006°), Jablanac–Goli 9 sm NNW (8,8 sm, 336°), Senj–Zečevo 2,7 sm W (3,0 sm, 289°), Rt Pernat–Zeča 10 sm S (11,0 sm, 180°), Senj–Novi Vinodolski 9 sm NNW (10,3 sm, 331°). OSM-Abgleich 27.11.2026: Hrid Galiola 0,4 sm, Jablanac 0,3 sm vom Feuer laut OpenSeaMap.'
+- art: geprueft
+  abschnitt: sec-03-07-losinj-unije-susak
+  text: Hrid Galiola liegt nach OSM 5,0 sm, 298° (WNW) von der Nordspitze von Unije; passt zum Manuskript („5 sm WNW“).
+- art: auffaellig
+  abschnitt: sec-04-03-olib-silba-premuda-molat
+  text: "Premuda: Die Koordinate der Vorlage (44°17′N, 14°43′E) fällt auf Škarda bzw. die Nordspitze von Ist; Premuda liegt etwa 5 sm weiter WNW (44°19,8′N, 14°37,4′E). Dazu passt „Rt Lopata 1 sm NW von Škarda“. Siehe Marker im Abschnitt."
+  entscheidung: Koordinate im Text berichtigt nach CruisersWiki (44°19,8′N, 14°37,4′E), Recherche 27.11.2026
+- art: auffaellig
+  abschnitt: sec-04-01-pag
+  text: "Rt Kristofor–Rt Deda „11,8 sm NW“: nach den Koordinaten der Vorlage 13,4 sm, 318°; liegt über der Minutengenauigkeit, Rt Kristofor ist nur aus „11,5 sm NW der Ljubačka vrata“ berechnet."
+- art: auffaellig
+  abschnitt: sec-04-10-primosten-rogoznica
+  text: "Rt Movar–Rt Kremik „4,3 sm NNW“: nach den Koordinaten der Vorlage 5,1 sm, 352°; Rt Kremik–Lukomjak „2 sm W“: 2,9 sm, 270°. Im Rahmen der Minutengenauigkeit knapp."
+- art: geprueft
+  text: "Kapitel 4, gegengeprüft (Koordinaten der Vorlage): Zadar–Rt Skala 6 sm NW (5,8 sm, 330°), Rt Lun–Dolfin 2 sm WSW (2,4 sm, 245°), Rt Movar–Hrid Mulo 1,5 sm WNW (1,8 sm, 305°). OSM-Abgleich für Kapitel 4 noch offen: Overpass war am 27.11.2026 nicht erreichbar."
+- art: auffaellig
+  abschnitt: sec-05-03-solta
+  text: "Otočić Stipanska: Die Vorlage gibt 43°19′N, 16°24′E an, dieselbe Koordinate wie Rt Ražanj; nach der Beschreibung (1,4 sm W des Westendes von Šolta) liegt das Inselchen etwa 9 sm WNW davon, geschätzt 43°23,8′N, 16°13,5′E. Siehe Marker im Abschnitt."
+- art: auffaellig
+  abschnitt: sec-05-05-omis-makarska
+  text: "Dugi Rat: Die Vorlage gibt 43°19′N, 16°24′E an, dieselbe Koordinate wie Rt Ražanj; nach der Beschreibung (2,3 sm W von Omiš) liegt der Ort bei 43°27′N, 16°39′E. Siehe Marker im Abschnitt."
+  entscheidung: Koordinate im Text berichtigt (aus der Beschreibung berechnet), Recherche 27.11.2026
+- art: auffaellig
+  abschnitt: sec-05-07-stari-grad-jelsa
+  text: "Rt Kabal „7 sm ONO von Rt Pelegrin“: nach den Koordinaten der Vorlage (Pelegrin, Starigradski zaljev) 8,0 sm, 090°; Rt Kabal selbst hat keine Koordinate."
+- art: geprueft
+  text: "Kapitel 5, gegengeprüft (Koordinaten der Vorlage): Jabuka–Sveti Andrija 13 sm OSO (13,0 sm, 108°), Omiš–Uvala Vrulja 8,7 sm OSO und Vrulja–Makarska 8,5 sm NW (8,1 sm, 135°), Makarska–Rt Podkapec 15,2 sm (15,4 sm), Rt Podkapec–Gradac 3 sm (3,5 sm). OSM-Abgleich für Kapitel 5 offen."
+- art: geprueft
+  text: "Kapitel 6, gegengeprüft (Koordinaten der Vorlage): Proizd–Rt Velo Dance 3,5 sm (berechnet), Jakljan–Olipa „0,5 sm NW“: 1,2 sm, 324° (im Rahmen der Minutengenauigkeit), Rt Nedjelja–Rt Rep Kleka 5,3 sm NW (berechnet), Neum 4,2 sm NW von Rt Nedjelja. OSM-Abgleich für Kapitel 6 offen."
+- art: geprueft
+  text: "Kapitel 7, gegengeprüft (Koordinaten der Vorlage): Rt Oštro–Rt Jubuka 7 sm NW (6,0 sm, 300°), Rt Mendre–Ulcinj 3 sm SO (3,0 sm, 132°), Rt Mendre–Rt Volujica 9 sm NNW (8,8 sm, 335°), Rt Volujica–Crni Rt 4 sm NW (3,7 sm, 323°). OSM-Abgleich für Kapitel 7 offen."

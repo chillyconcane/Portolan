@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ploeffler/GhostWriter/schemas/chronology.schema.json",
+  "title": "Chronologie eines Buchs aus Unterlagen und Recherche (story/chronology.yml, #354)",
+  "description": "Arbeitsmittel für die Planung neben der Text-Zeitleiste (story/timeline.yml): was wann geschah, mit Belegstand und Quelle. Nie Teil des Buchs.",
+  "type": "object",
+  "required": ["entries"],
+  "$defs": {
+    "date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12][0-9]|3[01]))?)?$",
+      "description": "ISO-Datum, auch nur Jahr (1944) oder Monat (1944-05)"
+    },
+    "layer": {"type": "string", "pattern": "^[a-z][a-z0-9_-]*$", "description": "Spalte (#450): history, family, research oder eine eigene aus columns"}
+  },
+  "properties": {
+    "columns": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Spalten der Zeitleiste in Spalten (#450); fehlt = history (Zeitgeschichte), family (Familie, erzählt), research (Recherche mit Quellen)",
+      "items": {"type": "object", "required": ["id"], "properties": {"id": {"$ref": "#/$defs/layer"}, "title": {"type": "string", "minLength": 1}}, "additionalProperties": false}
+    },
+    "sections": {
+      "type": "array",
+      "description": "Abschnitte der Zeitleiste in Spalten (#450), z. B. „Vorgeschichte“; ein Eintrag gehört zum ersten Abschnitt, dessen rows seine row nennt, sonst zum ersten, in dessen Zeitraum (from/to) sein Datum liegt",
+      "items": {
+        "type": "object",
+        "required": ["title"],
+        "properties": {
+          "title": {"type": "string", "minLength": 1},
+          "from": {"$ref": "#/$defs/date"},
+          "to": {"$ref": "#/$defs/date"},
+          "rows": {"type": "array", "items": {"type": "string", "minLength": 1}, "description": "Zeilen in dieser Reihenfolge (Text wie in row)"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "epoch": {
+      "type": "object",
+      "description": "Bezugstag der Erzählzeit (#379), z. B. für eine Romanhandlung ohne Kalenderjahr; Einträge mit day zählen ab hier",
+      "required": ["label"],
+      "properties": {
+        "label": {"type": "string", "minLength": 1, "description": "z. B. „Fundtag“"},
+        "weekday": {"enum": ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"], "description": "Wochentag von Tag 0, für die Beschriftung"}
+      },
+      "additionalProperties": false
+    },
+    "entries": {
+      "type": "array",
+      "description": "Einträge in beliebiger Reihenfolge; die Ansicht sortiert nach Datum",
+      "items": {
+        "type": "object",
+        "required": ["id", "kind", "what", "status"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^chr-[0-9]{3,}$"},
+          "kind": {
+            "enum": ["event", "span", "birth", "death"],
+            "description": "Ereignis, Lebensabschnitt bzw. Zeitspanne (from/to), Geburt, Tod (Geburt und Tod mit genau einer Figur)"
+          },
+          "date": {"$ref": "#/$defs/date", "description": "bei event, birth, death"},
+          "from": {"$ref": "#/$defs/date", "description": "bei span: Beginn"},
+          "to": {"$ref": "#/$defs/date", "description": "bei span: Ende; fehlt = noch offen bzw. unbekannt"},
+          "day": {"type": "integer", "minimum": -100000, "maximum": 100000, "description": "Erzählzeit (#379): Tag relativ zu epoch (0 = Bezugstag); statt date bzw. bei span statt from"},
+          "day_to": {"type": "integer", "minimum": -100000, "maximum": 100000, "description": "Erzählzeit: Ende einer Zeitspanne (nur bei span)"},
+          "time": {"type": "string", "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$", "description": "Uhrzeit HH:MM (#379)"},
+          "time_to": {"type": "string", "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$", "description": "Ende der Uhrzeit, z. B. 21:31–21:44"},
+          "date_text": {"type": "string", "description": "Anzeige wie überliefert, z. B. „um 1944“"},
+          "estimated": {"type": "boolean", "description": "Datum geschätzt bzw. erschlossen"},
+          "what": {"type": "string", "minLength": 1},
+          "status": {
+            "enum": ["documented", "reported", "uncertain", "invented"],
+            "description": "belegt, Angabe bzw. Erinnerung, unsicher bzw. widersprüchlich, Romanfreiheit"
+          },
+          "source": {"type": "string", "description": "Quelle: Datei im Buch (z. B. research/sources.md, chapters/…/research/run-001.md, conversations/<sitzung>/), Dokument oder Gespräch"},
+          "characters": {"type": "array", "items": {"type": "string", "pattern": "^char-[a-z0-9][a-z0-9-]*$"}},
+          "place": {"type": "string", "description": "ID aus story/places.yml (pl-…) oder Ortsname"},
+          "chapter": {"type": "string", "description": "ID des Kapitels, in dem es erzählt wird bzw. werden soll"},
+          "age": {"type": "integer", "minimum": 0, "maximum": 150, "description": "genanntes Alter der ersten Figur in characters zu diesem Zeitpunkt"},
+          "same_as": {"type": "string", "pattern": "^chr-[0-9]{3,}$", "description": "anderer Eintrag zum selben Ereignis (andere Quelle, anderes Datum)"},
+          "note": {"type": "string"},
+          "layer": {"$ref": "#/$defs/layer", "description": "Spalte in der Zeitleiste in Spalten (#450): history Zeitgeschichte, family Erzählung, research Recherche; fehlt = geschätzt"},
+          "row": {"type": "string", "minLength": 1, "description": "Zeile der Zeitleiste in Spalten (#450), z. B. „4. November, Sonntag“; Einträge mit gleicher row stehen in einer Zeile"},
+          "sources": {
+            "type": "array",
+            "description": "Quellen mit Titel und Link (#450), neben bzw. statt source",
+            "items": {"type": "object", "required": ["title"], "properties": {"title": {"type": "string", "minLength": 1}, "url": {"type": "string", "pattern": "^https?://\\S+$"}}, "additionalProperties": false}
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
