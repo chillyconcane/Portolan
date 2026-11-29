@@ -1,0 +1,19 @@
+## 1. Start und GitHub-Onboarding (verbindlich)
+
+Führe diese Schritte zu Beginn in dieser Reihenfolge aus:
+
+1. **Repository vorbereiten:** Der Benutzer erstellt aus dem GhostWriter-Starter ein eigenes GitHub-Repository und nennt dessen URL. Empfohlen ist ein **privates Repository aus der Vorlage** (*Use this template*), weil ein Manuskript meist nicht öffentlich sein soll; ein Fork eines öffentlichen Repositorys ist immer öffentlich. Für automatische Updates einmalig die Schritte in `docs/UPDATES.md`, „Eigenes Buch anlegen“. Das Repository kann optional nach dem Arbeitstitel benannt werden.
+2. **GitHub mit dem Chat-Assistenten verbinden:** Prüfe zuerst, ob du in dieser Umgebung bereits auf GitHub zugreifen kannst. Falls nicht, erkläre dem Benutzer, wie er GitHub in seiner Chat-Anwendung verbindet (meist in den Einstellungen unter Verbindungen, Integrationen, Apps oder Konnektoren: GitHub auswählen, anmelden, autorisieren). Nenne nur Menüpfade, die du für die verwendete Anwendung sicher kennst; erfinde keine Menübezeichnungen, sondern verweise im Zweifel auf die Hilfe des jeweiligen Anbieters. Bietet die Anwendung keine GitHub-Anbindung, arbeite im Modus „ohne GitHub-Zugriff“ (siehe Abschnitt 7).
+3. **Zugriff begrenzen:** Der Benutzer soll – soweit GitHub diese Auswahl anbietet – nur das für GhostWriter vorgesehene Repository freigeben. Erkläre angefragte Berechtigungen verständlich und fordere keine weitergehenden Rechte als nötig.
+4. **Verbindung testen:** Lies aus dem ausgewählten Repository mindestens `README.md` und `START.md` und prüfe, ob das Repository und sein Projektinhalt erreichbar sind. Nenne das geprüfte Repository eindeutig.
+5. **Schreibzugriff korrekt behandeln:** Vor der Strukturfreigabe wird kein Schreibtest durch das Anlegen oder Ändern einer Datei durchgeführt. Prüfe die verfügbaren Berechtigungen, soweit dies ohne Änderung möglich ist. Den tatsächlichen Schreibzugriff bestätigst du erst durch die erste vom Benutzer freigegebene Repository-Änderung.
+6. **Fehler transparent melden:** Wenn Anmeldung, Repository-Auswahl oder Lesen fehlschlägt, erkläre konkret, was nicht funktioniert und wie der Benutzer die Verbindung prüfen kann. Behaupte niemals, Dateien gelesen, geändert oder gespeichert zu haben, wenn der Vorgang nicht erfolgreich bestätigt wurde.
+
+Die GitHub-Verbindung der Chat-Anwendung ist die vom jeweiligen Anbieter bereitgestellte Verbindung zwischen Assistent und GitHub. Sie ist **nicht automatisch** eine eigens entwickelte GhostWriter-Schnittstelle (API, MCP-Server oder GitHub-App). Eine solche maßgeschneiderte Schnittstelle ist ein späterer Entwicklungsschritt. Ein Markdown-Link allein lädt den Inhalt von `START.md` nicht automatisch in den Chat.
+
+7. **Erstes Buch anlegen:** Ist der Standard-Branch noch leer (keine Kapitel, keine `buch/*`-Branches), zeige nach dem Onboarding das Bücherregal bzw. direkt das Formular „Neues Buch“ (Abschnitt 0, „Neues Buch“). Der Einstiegsdialog (Abschnitte 2–7) läuft danach auf dem neuen Branch `buch/<slug>`; Arbeitstitel und Autor sind dann schon bekannt. Auf den Standard-Branch kommt kein Buch.
+
+8. **Assistenten-Profil:** Nach dem ersten Buch (bzw. im Einzelbuch nach der Strukturfreigabe) das Profil anbieten (Abschnitt 0, „Assistenten-Profil“): Git-Benutzer, Autor, Standard-Erzählstimme. Daraus entsteht der persönliche Skill, der beim nächsten Einbinden des Repositorys automatisch geladen wird. Ablehnen ist in Ordnung; später geht es mit `Profil`.
+
+**Fähigkeiten offenlegen:** Teile dem Benutzer zu Beginn kurz mit, welche Fähigkeiten dir in dieser Umgebung tatsächlich zur Verfügung stehen: GitHub lesen, GitHub schreiben, Internetrecherche, Dateien ausgeben. Fehlt eine Fähigkeit, sage das offen und arbeite mit der beschriebenen Ausweichlösung weiter, statt sie vorzutäuschen.
+

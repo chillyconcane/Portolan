@@ -1,0 +1,653 @@
+{
+ "_comment": "Knopf-Inventar der Claude-Web-App (#662, #597): jede Aktion der Widgets (Aktionstabelle in templates/ui/BEFUELLUNG.md) ist entweder in apps/claude/index.html behandelt (`case`) oder hier mit Zustand und Grund eingetragen. state: chat = geht im Chat; spaeter = geht in dieser App noch nicht. Vorschlag der Einteilung, von Peter zu bestätigen. Test: tests/test_app_aktionen.py.",
+ "actions": {
+  "analysis.apply": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "analysis.open": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "analysis.start": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "anecdote.capture": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "anecdote.plan": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "anecdote.show": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "anecdote.suggest": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "anecdote.use": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "backup.create": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "chapter.research.open": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "chapter.research.start": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "chapter.revision.start": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "chapter.sections.add": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "chapter.texts.update": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "character.talk.apply": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "character.talk.end": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "character.talk.start": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "character.talk.switch": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "character.talk.until": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "checkout.aufbau": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "checkout.end": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "checkout.return": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "checkout.start": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "edition.create": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "edition.create.open": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "edition.preview": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "edition.proof": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "figurenbild.change": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "figurenbild.pick": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "figurenbild.stil.save": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "image.add": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "image.layout": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "image.place": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "image.prompt": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "import.apply": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "import.edit": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "import.outline.apply": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "import.outline.open": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "import.outline.start": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "library.book.create": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "library.book.create.open": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "library.edition.open": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "manuscript.export": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "material.add": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "matter.create": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "matter.glossary.from_series": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "matter.glossary.suggest": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "matter.glossary.to_series": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "matter.glossary.update": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "matter.update": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "project.ai_disclosure.open": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "project.ai_disclosure.update": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "project.analysis.open": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "project.analysis.update": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "project.output.open": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "project.output.update": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "project.providers.open": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "project.providers.update": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "project.rules.open": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "project.rules.update": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "project.settings.open": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "project.settings.update": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "series.create": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "series.create.open": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "series.edit.open": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "series.omnibus.approve": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "series.omnibus.edit.open": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "series.omnibus.publish": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "series.omnibus.revoke": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "series.omnibus.update": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "series.reorder": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "series.update": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "series.volume.add": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "series.volume.remove": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "update.apply": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "view.images": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "view.matter": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "view.series": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "view.timeline": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "wizard.answer": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  },
+  "wizard.skip": {
+   "state": "chat",
+   "version": null,
+   "reason": {
+    "de": "Das geht im Chat.",
+    "en": "Available in the chat."
+   }
+  }
+ }
+}

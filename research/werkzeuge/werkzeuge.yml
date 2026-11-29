@@ -1,0 +1,26 @@
+# Recherche-Werkzeuge der Bibliothek (Portolan)
+# Ergänzen die Hauptquellen PUB 131, PUB 132 und List of Lights, ersetzen sie nicht.
+tools:
+  - id: openseamap
+    name: OpenSeaMap (Overpass API)
+    kind: geodata_api
+    description: Seezeichen, Häfen, Marinas, Ankerplätze und Leuchtfeuer aus OpenStreetMap (seamark:*-Tags) als JSON; über denselben Endpunkt auch übrige OSM-Daten wie die Versorgung an Land.
+    covers: [openseamap, openstreetmap]   # Einträge in research/quellen/quellen.yml
+    endpoint: https://overpass-api.de/api/interpreter
+    fallback_endpoints:
+      - https://overpass.kumi.systems/api/interpreter
+      - https://overpass.private.coffee/api/interpreter
+    method: POST            # Formularfeld `data` mit der Overpass-QL-Abfrage
+    format: json            # [out:json] in der Abfrage
+    api_key_secret: ""      # kein Schlüssel nötig
+    user_agent: Portolan-Hafenhandbuch/0.1
+    playground: https://overpass-turbo.eu
+    queries: research/werkzeuge/openseamap/abfragen/
+    instructions: research/werkzeuge/openseamap/README.md
+    license:
+      data: ODbL-1.0
+      attribution: "© OpenStreetMap-Mitwirkende (openstreetmap.org/copyright)"
+      tiles: CC-BY-SA-2.0     # nur für Kartenbilder von map.openseamap.org
+    limits: "Richtwert des Betreibers: unter 10.000 Abfragen und unter 1 GB pro Tag; bei Überlast HTTP 429 oder 504"
+    authority: supplementary  # nicht amtlich, nicht zur Navigation
+    checked_at: "2026-11-29"

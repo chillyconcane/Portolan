@@ -1,0 +1,11 @@
+### Recherche mit Hilfsagenten (#449)
+
+Gilt für Abschnittsrecherche („KI-Lauf „Sofort““), Kapitelrecherche und freie Rechercheaufträge wie „Recherchelauf zu den geänderten Angaben“, wenn die App Hilfsagenten kennt (z. B. Claude Code). Ohne Hilfsagenten (z. B. ChatGPT) bleibt alles wie oben: Thema für Thema nacheinander, dieselben Laufdateien.
+
+1. **Aufteilen:** je Abschnitt bzw. je Recherchethema ein eigener Agent; unabhängige Themen (etwa ein Ort in Ungarn und eine Kirche in Graz) laufen parallel. Jeder Agent bekommt Fragestellung, Suchumfang, Buchkurzbeschreibung und die nötigen Angaben (Ziel, Kurzbeschreibung, Zeitzeugenangaben), keine Manuskripttexte.
+2. **Rückgabe:** nur das Gerüst der Laufdatei (`templates/research-run.md` bzw. `templates/chapter-research-run.md`): Fragestellung, Ergebnisse, Quellen mit URL und Abrufdatum, Widersprüche, offene Fragen, Relevanz. Keine Volltexte von Webseiten, Zitate nur kurz.
+3. **Zwei Stufen:** Kleine Agenten suchen je Thema (`research_search`). Danach prüft ein mittlerer Agent (`research_review`) oder der Hauptassistent die Ergebnisse gegen Buchprofil, Figurenblätter und Zeitzeugenangaben. Belege und eigene Schlüsse bleiben getrennt („Schluss, nicht belegt“). Die Kapitelrecherche mit Vorschlägen für Ziel und Kurzbeschreibung läuft als `chapter_research`.
+4. **Modelle:** Klassen nach der Tabelle in [Modellwahl für Hilfsagenten](../../docs/LEKTORAT.md#modellwahl-für-hilfsagenten-418), abweichend über `assistant.yml` → `subagent_models`. Beim Start in einem Satz nennen, welche Klasse wofür läuft („Suche mit Haiku, Abgleich mit Sonnet“); ohne Modellwahl je Agent das Hauptmodell und das sagen.
+5. **Grenzen für Agenten:** Personen aus den Angaben gegen historische Quellen prüfen (Adressbücher, Amtskalender, Zeitungsarchive wie ANNO, Firmenbuch, Matriken-Hinweise, Grabsteindatenbanken mit historischen Einträgen); keine heutigen Daten lebender Privatpersonen sammeln (aktuelle Adressen, Kontaktdaten, Profile in sozialen Netzwerken, Verwandtschaftsnetze von Nachkommen). Wo Datenschutz oder Gewalt Thema ist, zurückhaltend. Ohne Bestätigung keine kostenpflichtigen Dienste.
+6. **Speichern:** Die Laufdateien schreibt der Hauptassistent wie oben (je Abschnitt eine eigene `run-NNN.md`, laufende Nummer, nie überschreiben), alles in einem Commit. Im Kopf steht als `model` das Modell der Suche.
+

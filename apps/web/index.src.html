@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GhostWriter</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#e8731c">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2296%22 height=%2296%22 viewBox=%220 0 96 96%22 role=%22img%22%3E%3Ctitle%3EGhostWriter App-Symbol%3C/title%3E%3Crect width=%2296%22 height=%2296%22 rx=%2222%22 fill=%22#374151%22/%3E%3Cg transform=%22translate%280 -1%29%22%3E%3Cpath d=%22M70 12 C 48 18, 32 36, 28 62 L 34 64 C 40 44, 52 30, 70 12 Z%22 fill=%22#D1D5DB%22/%3E%3Cpath d=%22M70 12 C 74 30, 64 48, 40 62 L 34 64 C 52 48, 62 32, 70 12 Z%22 fill=%22#F07F2E%22/%3E%3Cpath d=%22M28 62 L 22 80 L 34 64 Z%22 fill=%22#F3F4F6%22/%3E%3Cpath d=%22M22 80 q 6 -6 12 0 t 12 0 t 12 0%22 fill=%22none%22 stroke=%22#6FBF8A%22 stroke-width=%225%22 stroke-linecap=%22round%22/%3E%3Ccircle cx=%2252%22 cy=%2238%22 r=%223%22 fill=%22#374151%22/%3E%3Ccircle cx=%2260%22 cy=%2230%22 r=%223%22 fill=%22#374151%22/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="vendor/icons.css">
+<script src="vendor/js-yaml.min.js"></script>
+<style>
+@@include ../shared/app.css@@
+@@include web.css@@
+</style>
+</head>
+<body>
+<header>
+  <button class="brand" id="home"><svg viewBox="0 0 96 96" aria-hidden="true"><g transform="translate(4 2)"><path class="logo-a" d="M70 12 C 48 18, 32 36, 28 62 L 34 64 C 40 44, 52 30, 70 12 Z"/><path class="logo-b" d="M70 12 C 74 30, 64 48, 40 62 L 34 64 C 52 48, 62 32, 70 12 Z"/><path class="logo-c" d="M28 62 L 22 80 L 34 64 Z"/><path class="logo-w" d="M22 80 q 6 -6 12 0 t 12 0 t 12 0"/><circle class="logo-d" cx="52" cy="38" r="3"/><circle class="logo-d" cx="60" cy="30" r="3"/></g></svg>GhostWriter</button>
+  <span class="vers" id="vers"></span>
+  <nav class="crumbs" id="crumbs" aria-label="Pfad"></nav>
+  <button class="gear" id="micbtn" aria-label="Sprachnotizen" title="Sprachnotizen"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5a3 3 0 0 1 3-3h0a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3h0a3 3 0 0 1-3-3z"/><path d="M5 10a7 7 0 0 0 14 0"/><path d="M12 17v4"/><path d="M8 21h8"/></svg></button>
+  <button class="gear" id="modelbtn" aria-label="Modell im Browser" title="Modell im Browser"><i class="ti ti-robot"></i></button>
+  <button class="gear" id="runsbtn" aria-label="Ausgabe und Läufe" title="Ausgabe und Läufe"><i class="ti ti-printer"></i></button>
+  <button class="gear" id="gear" aria-label="Einstellungen" title="Einstellungen"><i class="ti ti-settings"></i></button>
+</header>
+<div id="errtoast" role="alert" hidden></div>
+<div id="unsaved" class="unsavedbar" role="status" hidden></div>
+<div id="net" class="netbar" role="status" hidden></div>
+<main id="app"><p class="dim"><span class="spin"></span>Wird geladen …</p></main>
+<script>
+{
+@@include ../shared/s01-kern.js@@
+@@include ports-web.js@@
+@@include net-web.js@@
+@@include merge3.js@@
+@@include outbox-web.js@@
+@@include snap-web.js@@
+@@include konflikt-web.js@@
+@@include fehler-web.js@@
+@@include einstellungen-web.js@@
+@@include antworten-web.js@@
+@@include wizard-web.js@@
+@@include runs-web.js@@
+@@include voice-web.js@@
+@@include modelle-web.js@@
+@@include version-web.js@@
+@@include regal-web.js@@
+@@include serie-web.js@@
+@@include editor-web.js@@
+@@include ../shared/s02-dateien.js@@
+@@include ../shared/s03-abschnittsdateien.js@@
+@@include ../shared/s04-pruefprotokoll.js@@
+@@include ../shared/s05-daten-vorlagen.js@@
+@@include ../shared/s06-darstellung.js@@
+@@include ../shared/s07-laden.js@@
+@@include ../shared/s08-aktionen.js@@
+@@include ../shared/s09-schreiben.js@@
+@@include ../shared/s10-freigaben.js@@
+@@include ../shared/s11-projekt-kapitel.js@@
+@@include ../shared/s12-figuren.js@@
+@@include ../shared/s13-warteschlange-durchsicht.js@@
+@@include ../shared/s14-rueckgabe.js@@
+@@include ../shared/s15-ki-laeufe.js@@
+@@include ../shared/s16-daten-seite.js@@
+@@include ../shared/s17-claude-chat.js@@
+@@include ../shared/s18-ereignisse.js@@
+@@include ../shared/s19-rollen.js@@
+@@include boot-web.js@@
+}
+</script>
+<script src="vendor/gw-lite.js"></script>
+</body>
+</html>

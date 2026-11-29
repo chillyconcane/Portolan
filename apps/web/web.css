@@ -1,0 +1,58 @@
+.netbar{padding:8px 16px;font-size:13px;text-align:center;background:var(--surface-2,#f1efe7);border-bottom:.5px solid var(--border,#d6d3c8);color:var(--text-primary,#222)}
+.netbar.off{background:#fdecc8;color:#5c3d00}
+.netbar[hidden]{display:none}
+.unsavedbar{padding:10px 16px;font-size:13px;background:#fde4d3;color:#5a2200;border-bottom:1px solid #e8731c;position:sticky;top:0;z-index:5}
+.unsavedbar .sub{margin-top:4px}
+.unsavedbar details{margin-top:4px}
+.unsavedbar ul{margin:4px 0 0;padding-left:18px}
+#micbtn{margin-left:auto}
+.gear{background:none;border:0;cursor:pointer;font-size:20px;padding:6px 10px;color:inherit}
+#errtoast{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);max-width:92vw;background:#3d1f0a;color:#fff;padding:10px 14px;border-radius:8px;font-size:13px;z-index:20}
+#errtoast .link{color:#ffd9b8}
+.gw-acc{margin:10px 0;border:.5px solid var(--border,#d6d3c8);border-radius:8px;background:var(--surface-1,#fff)}
+.gw-acc>summary{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;padding:10px 14px;cursor:pointer;list-style:none;font-size:15px}
+.gw-acc>summary::-webkit-details-marker{display:none}
+.gw-acc>summary::before{content:"▸";font-size:12px;color:var(--text-secondary,#666);transition:transform .15s}
+.gw-acc[open]>summary::before{transform:rotate(90deg)}
+.gw-acct{font-weight:600}
+.gw-accm{font-size:12px;color:var(--text-secondary,#666)}
+.gw-accbar{display:inline-block;width:90px;height:5px;background:var(--border,#d6d3c8);border-radius:3px;overflow:hidden}
+.gw-accbar i{display:block;height:100%;background:var(--text-accent,#b45309)}
+.gw-accopen{margin-left:auto}
+.gw-acc>.gw-shelf{padding:0 14px 14px}
+.vers{font-size:11px;color:var(--text-3,#777);white-space:nowrap}.vers.warn{color:#9a6b00;font-weight:600}
+.gw-eds{display:none}   /* Auflagen der Karte stehen im Akkordeon darunter (regal-web.js) */
+/* Auflagen-Akkordeon als Teil der Karte: gleicher Grund und Akzentbalken, kein eigener Rahmen, kein Abstand (regal-web.js) */
+.gw-card:has(>.gw-eds2:not([hidden])){gap:0}
+.gw-card:has(>.gw-eds2:not([hidden]))>.gw-book{border-bottom-left-radius:0;border-bottom-right-radius:0;border-bottom-color:transparent}
+.gw-card>.gw-eds2{margin:0;font-size:13px;border:0;border-left:4px solid var(--text-accent,#b45309);border-right:.5px solid var(--border,#d6d3c8);border-bottom:.5px solid var(--border,#d6d3c8);border-radius:0 0 var(--radius,8px) var(--radius,8px);background:var(--surface-2,#f5f3ec)}
+.gw-card>.gw-eds2>summary{padding:6px var(--pad-md,14px) 8px;font-size:13px;border-top:.5px dashed var(--border,#d6d3c8)}
+.gw-edlist{margin:0;padding:2px 14px 10px 32px}
+.gw-edlist li{margin:3px 0}
+/* Handy (#743): erste Zeile Bildmarke und Knöpfe, zweite Zeile der Pfad (eine Zeile, waagrecht scrollbar, letztes Glied sichtbar); Version steht in Einstellungen */
+.gear.warn{position:relative}.gear.warn::after{content:"";position:absolute;top:4px;right:6px;width:8px;height:8px;border-radius:50%;background:#e0a100}
+@media (max-width:600px){
+  header{gap:4px 6px;padding:6px max(3vw,10px)}
+  .brand{font-size:0;gap:0}
+  .vers{display:none}
+  header .gear{order:1;padding:6px 8px}header .gear:first-of-type{margin-left:auto}
+  .crumbs{order:3;flex:1 0 100%;flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+  .crumbs::-webkit-scrollbar{display:none}
+  .crumbs>*{flex:none;white-space:nowrap}
+}
+
+/* EasyMDE für die Abschnittsseite; einfaches Textfeld mit ?editor=text. */
+.EasyMDEContainer{min-width:0;color:var(--ink,#263238)}
+.EasyMDEContainer .CodeMirror{font:inherit;line-height:1.7;overflow-wrap:anywhere}
+.EasyMDEContainer .editor-toolbar{display:flex;flex-wrap:wrap;gap:4px}
+.EasyMDEContainer .editor-toolbar button{min-width:40px;min-height:40px;width:auto;padding:0 10px}
+.EasyMDEContainer .editor-toolbar button:disabled{opacity:.4;pointer-events:none}
+.EasyMDEContainer .editor-preview{overflow-wrap:anywhere}
+.EasyMDEContainer .CodeMirror-fullscreen{z-index:101}
+.EasyMDEContainer .editor-toolbar.fullscreen{z-index:102}
+@media(max-width:600px){.EasyMDEContainer .CodeMirror{font-size:16px}}
+.EasyMDEContainer .CodeMirror,.EasyMDEContainer .editor-toolbar,.EasyMDEContainer .editor-preview{background:var(--surface-1,#fff);color:var(--text-primary,#263238);border-color:var(--border-strong,#b9bfc2)}
+.EasyMDEContainer .editor-toolbar button{color:var(--text-primary,#263238)}
+.EasyMDEContainer .editor-toolbar button.active,.EasyMDEContainer .editor-toolbar button:hover{background:var(--surface-2,#f7f6f3);border-color:var(--border-strong,#b9bfc2)}
+.EasyMDEContainer .CodeMirror-cursor{border-left-color:var(--text-primary,#263238)}
+.EasyMDEContainer .CodeMirror-selected{background:var(--bg-accent,#fdf0e4)}

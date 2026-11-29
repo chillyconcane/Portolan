@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ploeffler/GhostWriter/schemas/assistant.schema.json",
+  "title": "Assistenten-Profil (assistant.yml auf dem Standard-Branch, #136)",
+  "description": "Was für dieses Repository gilt, damit der Assistent es nicht in jeder Sitzung neu herausfinden muss. Daraus entsteht der persönliche Skill unter .claude/skills/<skill>/SKILL.md (scripts/assistant.py). Keine Secrets, keine Manuskripttexte.",
+  "type": "object",
+  "required": ["format", "repo", "skill"],
+  "properties": {
+    "format": {"const": 1},
+    "interface_language": {
+      "type": "string",
+      "enum": ["de", "en"],
+      "description": "Bevorzugte Sprache der Bedienung; fehlt = Deutsch. Unabhängig von der Buchsprache."
+    },
+    "work_modes": {
+      "type": "string",
+      "enum": ["ask", "auto"],
+      "description": "Wechsel zwischen Gespräch und Manuskriptarbeit (#315): ask = vor dem Wechsel in die Manuskriptarbeit einmal fragen, auto = Modus aus dem Auftrag wählen, ohne nachzufragen; fehlt = ask. Speichern, Übernehmen und Freigaben bleiben eigene Schritte."
+    },
+    "display": {
+      "type": "string",
+      "enum": ["einfach", "uebersichtlich", "erweitert", "text"],
+      "description": "Darstellungsmodus als Standard in jedem neuen Chat (#330); fehlt = uebersichtlich. Eine Wahl im Chat geht für diesen Chat vor."
+    },
+    "answers": {
+      "type": "string",
+      "enum": ["einfach", "erweitert"],
+      "description": "Antwortmodus als Standard (#330): einfach = Alltagssprache, erweitert = mit technischen Details; fehlt = einfach. „Erweiterte Antworten an/aus“ im Chat geht vor."
+    },
+    "answer_style": {
+      "type": "string",
+      "enum": ["standard", "kurz-und-klar"],
+      "description": "Antwortstil (#698): kurz-und-klar = Ergebnis zuerst, wenige Punkte, eine Frage als Auswahl, Alltagssprache (Skill ghostwriter-kurz-und-klar); fehlt = standard. Regelt die Form, der Antwortmodus (answers) die Detailtiefe; beide sind kombinierbar. „Kurz und klar an/aus“ im Chat geht vor."
+    },
+    "answer_backup": {
+      "type": "string",
+      "enum": ["vor_antwort", "hintergrund"],
+      "description": "Sicherung jeder Abschnittsantwort (#487): vor_antwort = erst sichern, dann nächste Frage (Vorgabe); hintergrund = im Hintergrund sichern, nächste Frage sofort, Quittung bei der nächsten Antwort prüfen. Nur in Clients mit Shell."
+    },
+    "repo": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$",
+      "description": "owner/name dieses Repositorys (Wert für render_view.py --repo)"
+    },
+    "skill": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{0,63}$",
+      "description": "Name des persönlichen Skills: <autor>-auf-<repo> (ohne claude/anthropic im Namen)"
+    },
+    "subagent_models": {
+      "type": "object",
+      "description": "Modellklasse der Hilfsagenten je Prüfart bzw. Rechercheaufgabe (#418, #449): small, medium, large; die App ordnet zu (Claude: haiku, sonnet, opus; Codex: eigene Agenten unter .codex/agents/). Fehlt eine Prüfart, gilt die Empfehlung aus docs/LEKTORAT.md.",
+      "properties": {
+        "proofreading": {"enum": ["small", "medium", "large"], "description": "Schlusskorrektur, mechanische Sprachkorrektur, Nachprüfung"},
+        "extraction": {"enum": ["small", "medium", "large"], "description": "Orte, Figuren, Zeitleiste aus dem Text herauslesen"},
+        "language": {"enum": ["small", "medium", "large"], "description": "Sprachlektorat (Stimme, Rhythmus)"},
+        "continuity": {"enum": ["small", "medium", "large"], "description": "Buchgedächtnis, Fakten- und Kontinuitätsabgleich"},
+        "structure": {"enum": ["small", "medium", "large"], "description": "Strukturlektorat"},
+        "writing": {"enum": ["small", "medium", "large"], "description": "neue Szenen und Textvorschläge in der Erzählstimme"},
+        "research_search": {"enum": ["small", "medium", "large"], "description": "Recherche: suchen, Quellen sammeln, Fakten herauslesen (#449)"},
+        "research_review": {"enum": ["small", "medium", "large"], "description": "Recherche: Quellen bewerten, Widersprüche zu Buch und Zeitzeugen (#449)"},
+        "chapter_research": {"enum": ["small", "medium", "large"], "description": "Kapitelrecherche mit Vorschlägen für Ziel und Kurzbeschreibung (#449)"}
+      },
+      "additionalProperties": false
+    },
+    "git": {
+      "type": "object",
+      "description": "Git-Benutzer für Commits des Assistenten in diesem Repository (git config user.name/user.email); fehlt = beim Wiedereinstieg fragen",
+      "properties": {
+        "name": {"type": "string", "minLength": 1, "maxLength": 100, "pattern": "^[^\\n\\r<>]+$"},
+        "email": {"type": "string", "pattern": "^[^@\\s<>]+@[^@\\s<>]+\\.[^@\\s<>]+$", "description": "am besten die GitHub-Adresse <id>+<login>@users.noreply.github.com"}
+      },
+      "required": ["name", "email"],
+      "additionalProperties": false
+    },
+    "author": {
+      "type": "string",
+      "maxLength": 200,
+      "description": "Autorenname für neue Bücher (Vorbelegung bei „Neues Buch“); das Buch selbst hat project.author"
+    },
+    "voice": {
+      "type": "object",
+      "description": "Standard-Erzählstimme für alle Bücher; das Stilprofil eines Buchs (style in ghostwriter.yml) und Vorgaben im Abschnitt gehen vor",
+      "properties": {
+        "text": {"type": "string", "maxLength": 6000, "description": "Beschreibung der Stimme, auch mit mehreren Absätzen (kein Manuskripttext; #330: bis 6000 Zeichen)"},
+        "perspective": {"type": "string", "description": "Erzählperspektive, z. B. ich, er/sie, auktorial"},
+        "tense": {"type": "string", "description": "Zeitform, z. B. Präteritum, Präsens"},
+        "address": {"type": "string", "description": "Anrede des Lesers: du, Sie, ihr, keine"},
+        "register": {"type": "string", "description": "Sprachebene: umgangssprachlich, neutral, gehoben, fachlich"},
+        "tone": {"type": "array", "items": {"type": "string"}, "description": "Ton in wenigen Wörtern"},
+        "features": {"type": "array", "items": {"type": "string"}, "description": "Stilmittel und Eigenheiten"}
+      },
+      "additionalProperties": false
+    },
+    "startup": {
+      "type": "object",
+      "description": "Explizite Instanzangaben für die beim Update erzeugte START.md; fehlt = Client und Werkzeugnamen unbekannt.",
+      "properties": {
+        "client": {
+          "type": "string",
+          "enum": [
+            "openwebui",
+            "chatgpt",
+            "claude",
+            "text"
+          ]
+        },
+        "tools": {
+          "type": "object",
+          "properties": {
+            "read_start": {
+              "type": "string",
+              "pattern": "^[A-Za-z_][A-Za-z0-9_]*$"
+            },
+            "read_file": {
+              "type": "string",
+              "pattern": "^[A-Za-z_][A-Za-z0-9_]*$"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "upstream": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$",
+      "description": "Hauptrepository für Fehler und Wünsche; fehlt = upstream.repo aus ghostwriter-manifest.yml"
+    }
+  },
+  "additionalProperties": false
+}

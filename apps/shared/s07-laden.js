@@ -1,0 +1,85 @@
+/* ---------- Laden ---------- */
+async function loadRepo(spec){
+  const m = /(?:github\.com\/)?([\w.-]+)\/([\w.-]+?)(?:\.git)?\/?$/.exec(spec.trim());
+  if (!m){ S.msg = {kind:"err", html:"Bitte als owner/repo eingeben."}; return show("connect"); }
+  [S.owner, S.repo] = [m[1], m[2]]; store.set("gw.repo", S.owner + "/" + S.repo); S.files.clear(); S.lib = null; S.libCfg = undefined; S.webJobs = {}; S.stale = 0;
+  busy("Bücherregal wird geladen …");
+  try { S.lib = JSON.parse((await getFile("library.json", "", false, true)).text); }
+  catch (e) {
+    try { await getFile("ghostwriter-index.json", "", false, true); S.lib = {books:[{branch:"main", title:S.repo, status:"ready", work_branch:"ghostwriter/main"}]}; }
+    catch (e2) { S.msg = {kind:"err", html:esc(gwNetErr(e) || gwNetErr(e2) ? "Dieses Repository wurde auf diesem Gerät noch nie geöffnet und es gibt gerade kein Netz. Öffne es einmal mit Netz, danach geht es auch offline." : await repoMissingText(e))}; S.owner = ""; return show("connect"); }
+  }
+  S.msg = null;
+  if ((S.lib.books || []).length === 1) return openBook(S.lib.books[0].branch);
+  show("library");
+}
+async function repoMissingText(e){   // #729: ein 404 auf library.json heißt nicht „Fehler der App“; erst klären, ob das Repository erreichbar ist
+  if (!e || e.code !== "http_404") return errText(e);
+  const name = S.owner + "/" + S.repo;
+  try { await GW_PORTS.git.listDir("", ""); }
+  catch (e3) {
+    if (e3 && e3.code === "http_404") return "„" + name + "“ wurde nicht gefunden – oder der Token hat dafür keinen Zugriff (bei privaten Repositories antwortet GitHub ebenfalls mit „nicht gefunden“). Prüfe owner/repo und ob der Token genau dieses Repository enthält" + (S.login && S.login !== "chat" ? " (angemeldet als „" + S.login + "“; ist das das richtige Konto?)" : "") + "." + (S.login && S.login !== "chat" && S.owner && S.owner.toLowerCase() !== S.login.toLowerCase() ? " Gehört das Repository einem anderen Konto und du bist dort Collaborator, braucht es einen klassischen Token (Recht „repo“); ein Fine-grained Token gilt nur für Repositories des eigenen Kontos." : "");
+    return errText(e3);
+  }
+  return "„" + name + "“ ist erreichbar, enthält aber weder ein Bücherregal (library.json) noch ein Buch (ghostwriter-index.json). Ein Programm-Repository ist kein Buch: Wähle das Repository, in dem dein Buch oder deine Bibliothek liegt.";
+}
+async function loadBookData(ref, overlay){
+  S.readRef = ref; S.files.clear(); S.stale = 0;
+  S.idx = {project:{}, chapters:[]};
+  S.idxMissing = false;
+  try { const ix = await getFile("ghostwriter-index.json", ref, true, true); S.idx = JSON.parse(ix.text); S.head = ix.commit || S.head; } catch (e) { S.idxMissing = true; }   // nicht still übergehen: Summen dann aus den Kostendateien (#754)
+  const gy = await getFile("ghostwriter.yml", ref, true, true); if (gy.commit) S.head = gy.commit;
+  S.cfg = {}; try { S.cfg = window.jsyaml.load(gy.text) || {}; } catch (e) {}
+  buildStruct();
+  if (S.idxMissing) await costsFromFiles(ref);
+  S.checks = []; try { const d = window.jsyaml.load((await getFile("editorial/checks.yml", ref)).text); S.checks = ((d && d.checks) || []).filter(e => e && e.kind && e.result); } catch (e) {}
+  S.rules = await getFile("SCHREIBREGELN.md", ref).then(f => f.text.slice(0, 8000)).catch(() => "");
+  // nur lokal gespeicherte Änderungen (Anschluss mit Outbox, #662) liegen über dem Stand von GitHub, bis sie hochgeladen sind
+  const pend = GW_PORTS.outbox && S.book ? await GW_PORTS.outbox.overlay(S.book.branch).catch(() => []) : [];
+  if (pend.length || overlay) applyOverlay(ref, pend.concat(overlay || []));
+}
+function applyOverlay(ref, overlay){ // eben Geschriebenes sofort zeigen, auch wenn GitHub noch den alten Stand liefert
+  overlay.forEach(f => { const k = ref + "|" + f.path, o = S.files.get(k); if (!o || o.text !== f.content) S.files.set(k, {text:f.content, commit:(o && o.commit) || S.head, sha:""}); });
+  const g = overlay.slice().reverse().find(f => f.path === "ghostwriter.yml"); if (g){ try { S.cfg = window.jsyaml.load(g.content) || S.cfg; } catch (e) {} buildStruct(); }
+}
+/* Kosten ohne Index (#754): wie scripts/render_view.py aus costs/project.yml und chapters/<Kapitel>/costs/<Abschnitt>.yml summieren (nur Backend- und Action-Kosten). */
+function costSum(text){
+  let d = null; try { d = window.jsyaml.load(text); } catch (e) {}
+  const es = ((d && d.entries) || []).filter(e => e && ["backend_api", "action_api"].includes(e.source || "backend_api"));
+  const am = es.filter(e => e.cost_amount != null && e.cost_amount !== "").map(e => Number(e.cost_amount));
+  return {amount:am.length ? am.reduce((a, b) => a + b, 0) : null, estimated:es.some(e => e.cost_status === "estimated")};
+}
+const costText = c => c.amount == null ? "–" : (c.estimated ? "≈ " : "") + c.amount.toFixed(2).replace(".", ",") + " €";
+async function costsFromFiles(ref){
+  const read = async path => { try { return costSum((await getFile(path, ref, true)).text); } catch (e) { return {amount:null, estimated:false}; } };
+  const proj = await read("costs/project.yml"), secs = (S.struct || []).flatMap(c => (c.sections || []).map(s => ({c, s})));
+  const got = await pool(secs, 6, async x => read(x.c.path + "/costs/" + x.s.id + ".yml"));
+  secs.forEach((x, i) => { const c = got[i] || {amount:null, estimated:false}; x.s.cost = {amount:c.amount, estimated:c.estimated, text:costText(c)}; });
+  const all = [proj].concat(got.filter(Boolean)), am = all.filter(c => c.amount != null);
+  S.struct.forEach(c => { const l = c.sections.map(s => s.cost).filter(k => k && k.amount != null), a = l.length ? l.reduce((x, k) => x + k.amount, 0) : null, est = l.some(k => k.estimated); c.cost = {amount:a, estimated:est, text:costText({amount:a, estimated:est})}; });
+  const sum = am.length ? am.reduce((a, c) => a + c.amount, 0) : null, est = all.some(c => c.estimated);
+  S.idx.project = Object.assign(S.idx.project || {}, {cost:{amount:sum, estimated:est, text:costText({amount:sum, estimated:est})}});
+}
+function buildStruct(){
+  const ixC = new Map((S.idx.chapters || []).map(c => [c.id, c])), ixS = new Map((S.idx.chapters || []).flatMap(c => (c.sections || []).map(s => [s.id, s])));
+  const src = (S.cfg.structure && S.cfg.structure.chapters) || S.idx.chapters || [];
+  S.struct = src.map(c => ({id:c.id, title:c.title, path:c.path, status:c.status || (ixC.get(c.id) || {}).status || "planned", cost:(ixC.get(c.id) || {}).cost,
+    sections:(c.sections || []).map(s => ({id:s.id, title:s.title, path:s.path, status:(ixS.get(s.id) || {}).status || "planned", cost:(ixS.get(s.id) || {}).cost}))}));
+}
+async function openBook(branch){
+  S.book = (S.lib.books || []).find(b => b.branch === branch); if (!S.book) return;
+  S.chap = null; S.sec = null; S.chat = []; S.msg = null; S.showAll = false; crumbs(); busy("Buch wird geöffnet …");
+  try {
+    let prErr = null; S.pr = await openPR(S.book).catch(e => { prErr = e; return null; });
+    if (S.pr) await prCommits(S.pr);
+    // ohne Netz den Branch lesen, von dem zuletzt gelesen wurde (meist der Arbeits-Branch), nicht den Buch-Branch (#744)
+    let ref = S.pr ? workOf(S.book) : S.book.branch;
+    if (!S.pr && GW_PORTS.snap && (gwNetErr(prErr) || (GW_PORTS.outbox && GW_PORTS.outbox.offline()))){ const meta = await GW_PORTS.snap.meta(S.owner + "/" + S.repo); if (meta && meta.branch === S.book.branch && meta.readRef) ref = meta.readRef; }
+    await loadBookData(ref);
+    if (!S.stale && GW_PORTS.snap) GW_PORTS.snap.setMeta(S.owner + "/" + S.repo, {branch:S.book.branch, readRef:ref});
+    await loadRole();
+    S.skills = null; S.skillsFor = ""; loadSkills().then(() => { if (S.view === "project" || S.view === "chapter" || S.view === "section") { const h = document.querySelector(".claude .ch-head p"); if (h) h.innerHTML = skillLine(h.dataset.base || h.textContent); } }).catch(() => {});
+    show("project");
+  } catch (e) { S.msg = {kind:"err", html:esc(gwNetErr(e) ? "Dieses Buch ist noch nicht auf diesem Gerät. Öffne es einmal mit Netz, danach geht es auch offline." : errText(e))}; S.book = null; show("library"); }
+}
+
