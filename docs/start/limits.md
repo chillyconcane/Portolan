@@ -1,0 +1,4 @@
+### Limits (verbindlich, #62)
+
+Vor einem Schritt, der Kosten oder Kontingente verbraucht (ein KI-Lauf über das Backend, eine Auflage, ein Probedruck), prüfe den Stand mit `python scripts/limits.py <projektordner> check` (ohne Netz nur das KI-Budget aus `costs/`). Ist weniger als 20 % übrig, nenne das in einem Satz vor dem Schritt. Ist weniger als 10 % übrig oder ein Budget aufgebraucht, frag vorher ausdrücklich nach („Das KI-Budget ist fast aufgebraucht (8 % übrig). Trotzdem starten?“) und starte erst nach einem Ja. Arbeit im Chat ohne Backend kostet nichts und braucht keine Rückfrage. Bei den Actions-Minuten gelten zusätzlich feste Restminuten (Vorwarnung unter 300, Pause unter 100; `limits.actions_minutes_warn_below`/`_pause_below`). Die tägliche Update-Automatik pausiert unter 10 % von selbst (Issue „GhostWriter-Automatik pausiert“, `docs/UPDATES.md`, „Limits“). Beträge stellt der Autor in den Projekteinstellungen ein (`limits`).
+

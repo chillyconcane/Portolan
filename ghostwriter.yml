@@ -1,0 +1,361 @@
+data_version: 1   # Datenstruktur-Version des Buchs (scripts/migrate_project.py), nicht von Hand ändern
+project:
+  title: ""
+  title_short: "Ionisches Meer"          # Kurztitel für Badge, Listen und Auflagen-Namen
+  working_title: "Ionisches Meer – Korfu, Lefkas, Kefalonia, Zakynthos, Peloponnes und Saronischer Golf"
+  subtitle: ""
+  author: "CyberLefl325"
+  language: "de"
+  translations_planned: [en, it]   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
+  description_short: "Ein Revierführer für Skipper, die einen Törn im Ionischen Meer und rund um die Peloponnes selbst planen: von Korfu über Lefkas, Kefalonia und Zakynthos um die Peloponnes bis in den Saronischen Golf, durch den Kanal von Korinth und den Golf von Patras, dazu Wind, Wetter und Strömung, mit nachgeprüften und belegten Angaben."   # ein Satz
+  description: "Fachbuch zur Törnplanung im Ionischen Meer und rund um die Peloponnes, im Uhrzeigersinn ab Korfu, wo der Band Adria bei Sarandë endet: Korfu und Epirus, Paxos und Preveza, Lefkas mit dem Binnenmeer, Kefalonia, Ithaka und Zakynthos, die Westküste der Peloponnes, Messenien, Mani und Lakonien, Kythira, der Argolische und der Saronische Golf, dann durch den Kanal von Korinth und den Golf von Patras zurück. Grundlage ist das amtliche US-Seehandbuch Pub. 132 (Sailing Directions, Stand 2011, gemeinfrei). Alles, was sich seither geändert haben kann, wird nachrecherchiert und mit Quellen belegt. Das Buch ersetzt keine amtlichen Seekarten und Nachrichten für Seefahrer."          # ausführliche Beschreibung
+  target_audience: "Skipper, die einen Törn im Ionischen Meer oder rund um die Peloponnes selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
+  book_type: "Fachbuch"
+  status: "concept"
+  current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
+
+ai_settings:
+  hallucination_policy: "strict"
+  source_policy: "required"
+  uncertainty_policy: "explicit"
+  creativity: "balanced"
+  web_research: "research"
+
+# Welcher KI-Anbieter übernimmt welche Aufgabe?
+# provider: ID aus providers.yml, "chat" = aktueller Chat-Assistent, "" = noch nicht gewählt
+# model:    frei wählbarer Modellname des Anbieters ("" = Standardmodell des Anbieters)
+# Leere Rollen erben von `default`. Globale KI-Regeln (ai_settings) gelten für alle Anbieter.
+# available: Dienste, die du schon hast (IDs aus providers.yml). Nur diese werden Aufgaben
+#            zugeteilt; weitere später im Formular „KI-Dienste“ hinzufügen.
+ai_providers:
+  available: [google]
+  services:
+    google:
+      access: api
+      github_connected: false
+      api_key_secret: GEMINI_API_KEY
+      # Preise in EUR (Projektwährung) für gemini-3.8-flash, Einführungspreis bis 31.12.2026
+      # ($0,75 / $3,75 pro 1 Mio. Tokens, Kurs 1 USD = 0,87 EUR, Stand 22.11.2026).
+      # Ab 1.1.2027 verdoppeln: 1.30 / 6.52. Suchen: 5.000/Monat gratis, danach 12.18 EUR pro 1.000.
+      price_input_per_mtok: 0.65
+      price_output_per_mtok: 3.26
+      price_per_1k_searches: 0
+  default:
+    provider: "chat"
+    model: ""
+  research:
+    provider: ""
+    model: ""
+    search_tools: []        # optional, IDs aus providers.yml > search_tools
+  brainstorming:
+    provider: ""
+    model: ""
+  writing:
+    provider: ""
+    model: ""
+  revision:
+    provider: ""
+    model: ""
+  fact_check:
+    provider: ""
+    model: ""
+  queue_processing:
+    agent: "manual"         # ID aus providers.yml > queue_agents
+    model: ""
+  rules:
+    fact_check_independent_of_writing: recommended   # recommended | required | off
+    require_web_research_for_research_role: true
+
+workflow:
+  current_phase: "writing"
+  current_chapter_id: null
+  current_section_id: null
+  require_section_writing_approval: true
+  require_section_approval: true
+  require_chapter_approval: true
+  fact_checking_default: "optional"
+
+updates:
+  auto: true          # neue GhostWriter-Versionen automatisch einspielen (docs/UPDATES.md)
+changes:
+  auto_merge: false   # gespeicherte Änderungen sofort übernehmen statt über „Änderungen übernehmen“ (START.md, Abschnitt 0)
+limits:
+  # GitHub-Actions-Kontingent pro Monat: 2000 Freiminuten + 40 $ Budget ÷ 0,006 $ je Linux-Minute (Stand 28.11.2026)
+  actions_minutes_monthly: 8667
+typesetting:
+  # Buchsatz für PDF, DOCX und EPUB der Auflagen (Projekteinstellungen)
+  page_size: a5        # a5 | 12x19 | 13.5x21.5 | a4
+  font: serif          # serif | sans
+  font_size: 11        # 10 | 10.5 | 11 | 11.5 | 12 (pt)
+  title_page: true     # Titelei: Titelseite
+  imprint: true        # Titelei: Impressum
+  toc: true            # Inhaltsverzeichnis
+  toc_depth: 1         # 1 = nur Kapitel, 2 = Kapitel und Abschnitte
+
+# Kapitel in Reihenfolge; Abschnitte je Kapitel in Reihenfolge.
+# Sichtbare Nummern ergeben sich aus der Reihenfolge, IDs bleiben stabil.
+#   - id: ch-01-einleitung
+#     title: "Einleitung"
+#     path: chapters/01-einleitung
+#     status: planned
+#     sections:
+#       - id: sec-01-01-zielsetzung
+#         title: "Zielsetzung"
+#         path: chapters/01-einleitung/sections/01-zielsetzung.md
+structure:
+  chapters:
+  - id: ch-01-das-revier-im-ueberblick
+    title: "Das Revier im Überblick"
+    path: chapters/01-das-revier-im-ueberblick
+    status: planned
+    sections:
+    - id: sec-01-01-zum-gebrauch-des-buchs
+      title: "Zum Gebrauch des Buchs"
+      path: chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md
+    - id: sec-01-02-wind-im-ionischen-meer
+      title: "Wind im Ionischen Meer"
+      path: chapters/01-das-revier-im-ueberblick/sections/02-wind-im-ionischen-meer.md
+    - id: sec-01-03-wind-im-saronischen-und-argolischen-golf
+      title: "Wind im Saronischen und Argolischen Golf"
+      path: chapters/01-das-revier-im-ueberblick/sections/03-wind-im-saronischen-und-argolischen-golf.md
+    - id: sec-01-04-stroemung-gezeiten-und-seegang
+      title: "Strömung, Gezeiten und Seegang"
+      path: chapters/01-das-revier-im-ueberblick/sections/04-stroemung-gezeiten-und-seegang.md
+    - id: sec-01-05-betonnung-karten-wetterberichte-und-funk
+      title: "Betonnung, Karten, Wetterberichte und Funk"
+      path: chapters/01-das-revier-im-ueberblick/sections/05-betonnung-karten-wetterberichte-und-funk.md
+    - id: sec-01-06-formalitaeten-in-griechenland
+      title: "Formalitäten in Griechenland"
+      path: chapters/01-das-revier-im-ueberblick/sections/06-formalitaeten-in-griechenland.md
+    - id: sec-01-07-sperr-und-schutzgebiete
+      title: "Sperr- und Schutzgebiete"
+      path: chapters/01-das-revier-im-ueberblick/sections/07-sperr-und-schutzgebiete.md
+  - id: ch-02-korfu-und-die-kueste-von-epirus
+    title: "Korfu und die Küste von Epirus"
+    path: chapters/02-korfu-und-die-kueste-von-epirus
+    status: planned
+    sections:
+    - id: sec-02-01-die-strasse-von-korfu
+      title: "Die Straße von Korfu"
+      path: chapters/02-korfu-und-die-kueste-von-epirus/sections/01-die-strasse-von-korfu.md
+    - id: sec-02-02-kerkyra-stadt-und-gouvia
+      title: "Kerkyra-Stadt und Gouvia"
+      path: chapters/02-korfu-und-die-kueste-von-epirus/sections/02-kerkyra-stadt-und-gouvia.md
+    - id: sec-02-03-nord-und-westkueste-korfus
+      title: "Nord- und Westküste Korfus"
+      path: chapters/02-korfu-und-die-kueste-von-epirus/sections/03-nord-und-westkueste-korfus.md
+    - id: sec-02-04-suedkorfu-und-lefkimmi
+      title: "Südkorfu und Lefkimmi"
+      path: chapters/02-korfu-und-die-kueste-von-epirus/sections/04-suedkorfu-und-lefkimmi.md
+    - id: sec-02-05-igoumenitsa-und-syvota
+      title: "Igoumenitsa und Syvota"
+      path: chapters/02-korfu-und-die-kueste-von-epirus/sections/05-igoumenitsa-und-syvota.md
+    - id: sec-02-06-parga
+      title: "Parga"
+      path: chapters/02-korfu-und-die-kueste-von-epirus/sections/06-parga.md
+  - id: ch-03-paxos-preveza-und-der-amvrakische-golf
+    title: "Paxos, Preveza und der Amvrakische Golf"
+    path: chapters/03-paxos-preveza-und-der-amvrakische-golf
+    status: planned
+    sections:
+    - id: sec-03-01-paxos-und-antipaxos
+      title: "Paxos und Antipaxos"
+      path: chapters/03-paxos-preveza-und-der-amvrakische-golf/sections/01-paxos-und-antipaxos.md
+    - id: sec-03-02-preveza
+      title: "Preveza"
+      path: chapters/03-paxos-preveza-und-der-amvrakische-golf/sections/02-preveza.md
+    - id: sec-03-03-der-amvrakische-golf
+      title: "Der Amvrakische Golf"
+      path: chapters/03-paxos-preveza-und-der-amvrakische-golf/sections/03-der-amvrakische-golf.md
+  - id: ch-04-lefkas-und-das-binnenmeer
+    title: "Lefkas und das Binnenmeer"
+    path: chapters/04-lefkas-und-das-binnenmeer
+    status: planned
+    sections:
+    - id: sec-04-01-der-lefkas-kanal-und-lefkas-stadt
+      title: "Der Lefkas-Kanal und Lefkas-Stadt"
+      path: chapters/04-lefkas-und-das-binnenmeer/sections/01-der-lefkas-kanal-und-lefkas-stadt.md
+    - id: sec-04-02-nidri-vlycho-und-syvota
+      title: "Nidri, Vlycho und Syvota"
+      path: chapters/04-lefkas-und-das-binnenmeer/sections/02-nidri-vlycho-und-syvota.md
+    - id: sec-04-03-meganisi
+      title: "Meganisi"
+      path: chapters/04-lefkas-und-das-binnenmeer/sections/03-meganisi.md
+    - id: sec-04-04-kalamos-und-kastos
+      title: "Kalamos und Kastos"
+      path: chapters/04-lefkas-und-das-binnenmeer/sections/04-kalamos-und-kastos.md
+    - id: sec-04-05-festlandkueste-und-echinaden
+      title: "Festlandküste und Echinaden"
+      path: chapters/04-lefkas-und-das-binnenmeer/sections/05-festlandkueste-und-echinaden.md
+  - id: ch-05-kefalonia-und-ithaka
+    title: "Kefalonia und Ithaka"
+    path: chapters/05-kefalonia-und-ithaka
+    status: planned
+    sections:
+    - id: sec-05-01-ithaka
+      title: "Ithaka"
+      path: chapters/05-kefalonia-und-ithaka/sections/01-ithaka.md
+    - id: sec-05-02-fiskardo-und-nordkefalonia
+      title: "Fiskardo und Nordkefalonia"
+      path: chapters/05-kefalonia-und-ithaka/sections/02-fiskardo-und-nordkefalonia.md
+    - id: sec-05-03-sami-und-poros
+      title: "Sami und Poros"
+      path: chapters/05-kefalonia-und-ithaka/sections/03-sami-und-poros.md
+    - id: sec-05-04-argostoli-und-lixouri
+      title: "Argostoli und Lixouri"
+      path: chapters/05-kefalonia-und-ithaka/sections/04-argostoli-und-lixouri.md
+  - id: ch-06-zakynthos-und-die-westkueste-der-peloponnes
+    title: "Zakynthos und die Westküste der Peloponnes"
+    path: chapters/06-zakynthos-und-die-westkueste-der-peloponnes
+    status: planned
+    sections:
+    - id: sec-06-01-zakynthos-stadt
+      title: "Zakynthos-Stadt"
+      path: chapters/06-zakynthos-und-die-westkueste-der-peloponnes/sections/01-zakynthos-stadt.md
+    - id: sec-06-02-kuesten-von-zakynthos-und-der-meeresnationalpark
+      title: "Küsten von Zakynthos und der Meeresnationalpark"
+      path: chapters/06-zakynthos-und-die-westkueste-der-peloponnes/sections/02-kuesten-von-zakynthos-und-der-meeresnationalpark.md
+    - id: sec-06-03-kyllini
+      title: "Kyllini"
+      path: chapters/06-zakynthos-und-die-westkueste-der-peloponnes/sections/03-kyllini.md
+    - id: sec-06-04-katakolo
+      title: "Katakolo"
+      path: chapters/06-zakynthos-und-die-westkueste-der-peloponnes/sections/04-katakolo.md
+    - id: sec-06-05-kyparissia-und-die-strofaden
+      title: "Kyparissia und die Strofaden"
+      path: chapters/06-zakynthos-und-die-westkueste-der-peloponnes/sections/05-kyparissia-und-die-strofaden.md
+  - id: ch-07-messenien-und-die-mani
+    title: "Messenien und die Mani"
+    path: chapters/07-messenien-und-die-mani
+    status: planned
+    sections:
+    - id: sec-07-01-pylos-und-die-bucht-von-navarino
+      title: "Pylos und die Bucht von Navarino"
+      path: chapters/07-messenien-und-die-mani/sections/01-pylos-und-die-bucht-von-navarino.md
+    - id: sec-07-02-methoni-und-sapientza
+      title: "Methoni und Sapientza"
+      path: chapters/07-messenien-und-die-mani/sections/02-methoni-und-sapientza.md
+    - id: sec-07-03-koroni
+      title: "Koroni"
+      path: chapters/07-messenien-und-die-mani/sections/03-koroni.md
+    - id: sec-07-04-kalamata
+      title: "Kalamata"
+      path: chapters/07-messenien-und-die-mani/sections/04-kalamata.md
+    - id: sec-07-05-die-mani-bis-kap-tenaro
+      title: "Die Mani bis Kap Tenaro"
+      path: chapters/07-messenien-und-die-mani/sections/05-die-mani-bis-kap-tenaro.md
+  - id: ch-08-lakonien-kythira-und-monemvasia
+    title: "Lakonien, Kythira und Monemvasia"
+    path: chapters/08-lakonien-kythira-und-monemvasia
+    status: planned
+    sections:
+    - id: sec-08-01-gythio-und-der-lakonische-golf
+      title: "Gythio und der Lakonische Golf"
+      path: chapters/08-lakonien-kythira-und-monemvasia/sections/01-gythio-und-der-lakonische-golf.md
+    - id: sec-08-02-elafonisos-und-kap-maleas
+      title: "Elafonisos und Kap Maleas"
+      path: chapters/08-lakonien-kythira-und-monemvasia/sections/02-elafonisos-und-kap-maleas.md
+    - id: sec-08-03-kythira-und-antikythira
+      title: "Kythira und Antikythira"
+      path: chapters/08-lakonien-kythira-und-monemvasia/sections/03-kythira-und-antikythira.md
+    - id: sec-08-04-monemvasia
+      title: "Monemvasia"
+      path: chapters/08-lakonien-kythira-und-monemvasia/sections/04-monemvasia.md
+  - id: ch-09-argolischer-golf
+    title: "Argolischer Golf"
+    path: chapters/09-argolischer-golf
+    status: planned
+    sections:
+    - id: sec-09-01-leonidio-und-kyparissi
+      title: "Leonidio und Kyparissi"
+      path: chapters/09-argolischer-golf/sections/01-leonidio-und-kyparissi.md
+    - id: sec-09-02-nafplio
+      title: "Nafplio"
+      path: chapters/09-argolischer-golf/sections/02-nafplio.md
+    - id: sec-09-03-tolo-und-porto-cheli
+      title: "Tolo und Porto Cheli"
+      path: chapters/09-argolischer-golf/sections/03-tolo-und-porto-cheli.md
+    - id: sec-09-04-spetses
+      title: "Spetses"
+      path: chapters/09-argolischer-golf/sections/04-spetses.md
+    - id: sec-09-05-ermioni
+      title: "Ermioni"
+      path: chapters/09-argolischer-golf/sections/05-ermioni.md
+  - id: ch-10-saronischer-golf
+    title: "Saronischer Golf"
+    path: chapters/10-saronischer-golf
+    status: planned
+    sections:
+    - id: sec-10-01-hydra
+      title: "Hydra"
+      path: chapters/10-saronischer-golf/sections/01-hydra.md
+    - id: sec-10-02-poros
+      title: "Poros"
+      path: chapters/10-saronischer-golf/sections/02-poros.md
+    - id: sec-10-03-methana-und-epidavros
+      title: "Methana und Epidavros"
+      path: chapters/10-saronischer-golf/sections/03-methana-und-epidavros.md
+    - id: sec-10-04-aegina-und-angistri
+      title: "Ägina und Angistri"
+      path: chapters/10-saronischer-golf/sections/04-aegina-und-angistri.md
+    - id: sec-10-05-piraeus
+      title: "Piräus"
+      path: chapters/10-saronischer-golf/sections/05-piraeus.md
+    - id: sec-10-06-die-kueste-von-athen-bis-kap-sounion
+      title: "Die Küste von Athen bis Kap Sounion"
+      path: chapters/10-saronischer-golf/sections/06-die-kueste-von-athen-bis-kap-sounion.md
+    - id: sec-10-07-salamis-und-der-golf-von-elefsina
+      title: "Salamis und der Golf von Elefsina"
+      path: chapters/10-saronischer-golf/sections/07-salamis-und-der-golf-von-elefsina.md
+  - id: ch-11-kanal-von-korinth-und-golf-von-korinth
+    title: "Kanal von Korinth und Golf von Korinth"
+    path: chapters/11-kanal-von-korinth-und-golf-von-korinth
+    status: planned
+    sections:
+    - id: sec-11-01-der-kanal-von-korinth
+      title: "Der Kanal von Korinth"
+      path: chapters/11-kanal-von-korinth-und-golf-von-korinth/sections/01-der-kanal-von-korinth.md
+    - id: sec-11-02-korinth-und-loutraki
+      title: "Korinth und Loutraki"
+      path: chapters/11-kanal-von-korinth-und-golf-von-korinth/sections/02-korinth-und-loutraki.md
+    - id: sec-11-03-itea-und-galaxidi
+      title: "Itea und Galaxidi"
+      path: chapters/11-kanal-von-korinth-und-golf-von-korinth/sections/03-itea-und-galaxidi.md
+    - id: sec-11-04-nafpaktos
+      title: "Nafpaktos"
+      path: chapters/11-kanal-von-korinth-und-golf-von-korinth/sections/04-nafpaktos.md
+  - id: ch-12-golf-von-patras
+    title: "Golf von Patras"
+    path: chapters/12-golf-von-patras
+    status: planned
+    sections:
+    - id: sec-12-01-die-meerenge-von-rio-antirrio
+      title: "Die Meerenge von Rio-Antirrio"
+      path: chapters/12-golf-von-patras/sections/01-die-meerenge-von-rio-antirrio.md
+    - id: sec-12-02-patras
+      title: "Patras"
+      path: chapters/12-golf-von-patras/sections/02-patras.md
+    - id: sec-12-03-mesolongi
+      title: "Mesolongi"
+      path: chapters/12-golf-von-patras/sections/03-mesolongi.md
+
+style:
+  # Eigener Stil für dieses Fachbuch; ersetzt die Standard-Erzählstimme aus assistant.yml.
+  perspective: "keine Ich-Perspektive; sachliche Beschreibung des Reviers"
+  tense: "Präsens"
+  address: "keine direkte Leseransprache als Grundform; Handlungsempfehlungen knapp im Imperativ oder unpersönlich"
+  register: "neutrales Standarddeutsch für Leser in Deutschland, Österreich und der Schweiz; seemännische Fachsprache auf dem Niveau eines Segelscheins"
+  tone:
+    - "sachlich"
+    - "knapp und nüchtern, wie ein Hafenhandbuch"
+  features:
+    - "Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten"
+    - "Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend"
+    - "Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen"
+    - "Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben"
+    - "keine touristischen Werbeformeln, keine Anekdoten"
+  source: "übernommen aus Band 1 (Revier Adria) am 29.11.2026"
+
+ai_disclosure:
+  mode: functions
+  placement: imprint
