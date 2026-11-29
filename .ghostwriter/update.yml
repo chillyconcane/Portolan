@@ -1,7 +1,7 @@
 upstream: ploeffler/GhostWriter@v1.7
 version: 1.7.0
 commit: 162180ef82a033eb7288d6d17c5381583f18a8cb
-updated_at: '2026-11-29T00:25:16Z'
+updated_at: '2026-11-29T07:00:46Z'
 skipped_workflows:
 - .github/workflows/analyse.yml
 - .github/workflows/cleanup.yml
