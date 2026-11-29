@@ -1,0 +1,8 @@
+language: en
+sections:
+  sec-01-01-gebrauch-des-buchs:
+    source_fingerprint: ea7f3bf7ad328ea1
+    source_edition: 0
+    model: chat
+    state: translated
+    updated_at: '2026-11-29T10:40:27+00:00'

@@ -1,0 +1,78 @@
+language: en
+terms:
+- source: Pub. 131
+  target: Pub. 131
+  kind: keep
+- source: Pub. 132
+  target: Pub. 132
+  kind: keep
+- source: Sailing Directions (Enroute) Eastern Mediterranean
+  target: Sailing Directions (Enroute) Eastern Mediterranean
+  kind: keep
+  note: Originaltitel
+- source: Sailing Directions (Enroute) Western Mediterranean
+  target: Sailing Directions (Enroute) Western Mediterranean
+  kind: keep
+  note: Originaltitel
+- source: National Geospatial-Intelligence Agency (NGA)
+  target: National Geospatial-Intelligence Agency (NGA)
+  kind: keep
+- source: Nachrichten für Seefahrer
+  target: Notices to Mariners
+  kind: term
+- source: Leuchtfeuerverzeichnis
+  target: List of Lights
+  kind: term
+- source: Seehandbuch
+  target: sailing directions
+  kind: term
+- source: Hafenhandbuch
+  target: harbour guide
+  kind: term
+- source: Kartennull
+  target: chart datum
+  kind: term
+- source: rechtweisend
+  target: 'true'
+  kind: term
+  note: 'Peilungen und Kurse: true bearings'
+- source: Seemeile
+  target: nautical mile
+  kind: term
+- source: Stand 2011
+  target: as of 2011
+  kind: term
+  note: fester Vermerk für unbestätigte Angaben aus der Vorlage
+- source: Skipper
+  target: skipper
+  kind: term
+- source: Golf von Triest
+  target: Gulf of Trieste
+  kind: place
+- source: Golf von Venedig
+  target: Gulf of Venice
+  kind: place
+- source: Kvarner
+  target: Kvarner
+  kind: place
+- source: Dalmatien
+  target: Dalmatia
+  kind: place
+- source: Istrien
+  target: Istria
+  kind: place
+- source: Apulien
+  target: Apulia
+  kind: place
+- source: Neum
+  target: Neum
+  kind: place
+- source: Sarandë
+  target: Sarandë
+  kind: place
+- source: Dubrovnik
+  target: Dubrovnik
+  kind: place
+- source: Anrede
+  target: keine direkte Anrede; der Leser heißt 'the skipper'
+  kind: address

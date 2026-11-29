@@ -1,7 +1,7 @@
 ---
 id: sec-01-01-gebrauch-des-buchs
 number: "1.1"
-title: "Zum Gebrauch des Buchs"
+title: "How to Use This Book"
 status: writing
 fact_check: requested   # disabled | optional | requested
 approvals:
@@ -9,7 +9,7 @@ approvals:
   section: false
 ---
 
-# 1.1 Zum Gebrauch des Buchs
+# 1.1 How to Use This Book
 
 ## Ziel des Abschnitts
 
@@ -25,35 +25,35 @@ Werden in separaten Laufdateien dokumentiert.
 
 ## Manuskript
 
-Das Buch beschreibt die Adria einmal rundum, gegen den Uhrzeigersinn. Es beginnt im Golf von Triest, folgt der slowenischen Küste und Westistrien, dann dem Kvarner und Dalmatien bis Dubrovnik. Es schließt das kurze bosnische Küstenstück bei Neum ein und führt über Montenegro und Albanien bis Sarandë. Von dort quert es nach Apulien und folgt der italienischen Küste nach Norden bis zum Golf von Venedig. Kapitel 1 fasst zusammen, was für das ganze Revier gilt; die Kapitel 2 bis 11 beschreiben die Küstenabschnitte.
+This book describes the Adriatic once round, anticlockwise. It begins in the Gulf of Trieste, follows the Slovenian coast and western Istria, then the Kvarner and Dalmatia as far as Dubrovnik. It includes the short Bosnian stretch of coast at Neum and continues via Montenegro and Albania to Sarandë. From there it crosses to Apulia and follows the Italian coast northward to the Gulf of Venice. Chapter 1 summarises what applies to the whole cruising area; Chapters 2 to 11 describe the individual stretches of coast.
 
-### Grundlage und Stand
+### Basis and Currency
 
-Grundlage sind zwei amtliche Seehandbücher der US-amerikanischen National Geospatial-Intelligence Agency (NGA): Pub. 132, *Sailing Directions (Enroute) Eastern Mediterranean*, 13. Auflage 2011, berichtigt bis 22. Januar 2011 (Notice to Mariners Nr. 4/2011), für die Ostküste von Albanien bis zum Kvarner, und Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 15. Auflage 2011, berichtigt bis 4. Juni 2011, für die italienische Küste, den Golf von Triest, Slowenien und Westistrien. Beide Werke sind für die Berufsschifffahrt geschrieben. Kleine Häfen, Marinas und Ankerbuchten fehlen dort oft oder kommen nur knapp vor; diese Teile stützen sich auf eigene Recherche.
+The book is based on two official sailing directions published by the US National Geospatial-Intelligence Agency (NGA): Pub. 132, *Sailing Directions (Enroute) Eastern Mediterranean*, 13th edition 2011, corrected through 22 January 2011 (Notice to Mariners No. 4/2011), for the eastern coast from Albania to the Kvarner, and Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 15th edition 2011, corrected through 4 June 2011, for the Italian coast, the Gulf of Trieste, Slovenia and western Istria. Both works are written for commercial shipping. Small harbours, marinas and anchorages are often missing there or receive only brief mention; these parts rely on independent research.
 
-Angaben, die sich seit 2011 geändert haben können, werden nachgeprüft und mit Quelle und Stand belegt. Was nur aus der Vorlage stammt und noch nicht bestätigt ist, trägt den Vermerk „Stand 2011“.
+Information that may have changed since 2011 is verified and documented with its source and date. Anything taken only from the source text and not yet confirmed carries the note "as of 2011".
 
-### Einheiten und Richtungen
+### Units and Directions
 
-- Peilungen und Kurse sind rechtweisend und in Grad von 000° (Nord) bis 360° im Uhrzeigersinn angegeben. Allgemeine Richtungen stehen als Himmelsrichtung (N, NNO, NO …).
-- Windrichtungen geben an, woher der Wind weht; Stromrichtungen, wohin der Strom setzt.
-- Entfernungen stehen in Seemeilen zu einer Bogenminute Breite, kurze Entfernungen in Metern oder Zehntel-Seemeilen.
-- Tiefen beziehen sich auf das Kartennull der Seekarte, Höhen auf deren Bezugshöhe; beide stehen in Metern.
-- Positionen stehen als Breite und Länge in Grad und Minuten.
+- Bearings and courses are true and given in degrees from 000° (north) to 360°, clockwise. General directions are given as compass points (N, NNE, NE …).
+- Wind directions indicate where the wind blows from; current directions, where the current sets to.
+- Distances are given in nautical miles of one minute of latitude, short distances in metres or tenths of a nautical mile.
+- Depths refer to the chart datum of the nautical chart, heights to its height datum; both are given in metres.
+- Positions are given as latitude and longitude in degrees and minutes.
 
-### Ortsnamen
+### Place Names
 
-Ortsnamen erscheinen in der Schreibweise des jeweiligen Landes, mit den diakritischen Zeichen, die die Vorlage weglässt. Gebräuchliche deutsche oder italienische Namen stehen beim ersten Auftreten in Klammern. Ein Ortsname sagt nichts über die politische Zugehörigkeit eines Gebiets aus.
+Place names appear in the spelling of the country concerned, with the diacritical marks that the source text omits. Common German or Italian names are given in brackets at first mention. A place name says nothing about the political status of a territory.
 
-### Was das Buch nicht beschreibt
+### What the Book Does Not Describe
 
-Leuchtfeuer und Nebelsignale werden nicht im Einzelnen beschrieben, Sektoren von Leuchtfeuern in der Regel nicht angegeben; maßgeblich ist das Leuchtfeuerverzeichnis. Funknavigationshilfen sind ebenfalls nicht im Einzelnen aufgeführt. Wie in der Vorlage sind äußere Gefahren vollständig beschrieben, gut kartierte innere Gefahren dagegen meist nicht.
+Lights and fog signals are not described in detail, and light sectors are generally not given; the List of Lights is authoritative. Radio navigation aids are likewise not listed individually. As in the source text, outer dangers are described in full, whereas well-charted inner dangers are mostly not.
 
-### Nicht zur Navigation
+### Not for Navigation
 
-Das Buch ersetzt keine amtlichen Seekarten, Leuchtfeuerverzeichnisse, Hafenhandbücher und Nachrichten für Seefahrer. Vor jedem Törn sind die aktuellen amtlichen Unterlagen und die Bekanntmachungen der Hafenbehörden einzuholen. Die Verantwortung für die Schiffsführung bleibt beim Skipper.
+This book does not replace official nautical charts, lists of lights, harbour guides and Notices to Mariners. Before every passage, the current official publications and the notices issued by the harbour authorities must be obtained. Responsibility for the conduct of the vessel remains with the skipper.
 
-### Quellen
+### Sources
 
-- NGA, Pub. 132, Sailing Directions (Enroute) Eastern Mediterranean, 13. Aufl. 2011, Preface und Explanatory Remarks.
-- NGA, Pub. 131, Sailing Directions (Enroute) Western Mediterranean, 15. Aufl. 2011, Preface.
+- NGA, Pub. 132, Sailing Directions (Enroute) Eastern Mediterranean, 13th ed. 2011, Preface and Explanatory Remarks.
+- NGA, Pub. 131, Sailing Directions (Enroute) Western Mediterranean, 15th ed. 2011, Preface.

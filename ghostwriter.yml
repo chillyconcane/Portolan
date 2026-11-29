@@ -447,3 +447,10 @@ style:
 ai_disclosure:
   mode: functions
   placement: imprint
+
+translation:
+  language: en
+  source_branch: buch/adria
+  source_edition: 0
+  style: close
+  created_at: '2026-11-29T10:39:54+00:00'
