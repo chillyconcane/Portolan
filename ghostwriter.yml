@@ -103,4 +103,275 @@ typesetting:
 #         title: "Zielsetzung"
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
-  chapters: []
+  chapters:
+  - id: ch-01-das-revier-im-ueberblick
+    title: "Das Revier im Überblick"
+    path: chapters/01-das-revier-im-ueberblick
+    status: planned
+    sections:
+    - id: sec-01-01-zum-gebrauch-des-buchs
+      title: "Zum Gebrauch des Buchs"
+      path: chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md
+    - id: sec-01-02-meltemi
+      title: "Meltemi"
+      path: chapters/01-das-revier-im-ueberblick/sections/02-meltemi.md
+    - id: sec-01-03-weitere-winde-gewitter-und-winterstuerme
+      title: "Weitere Winde, Gewitter und Winterstürme"
+      path: chapters/01-das-revier-im-ueberblick/sections/03-weitere-winde-gewitter-und-winterstuerme.md
+    - id: sec-01-04-stroemung-gezeiten-und-seegang
+      title: "Strömung, Gezeiten und Seegang"
+      path: chapters/01-das-revier-im-ueberblick/sections/04-stroemung-gezeiten-und-seegang.md
+    - id: sec-01-05-betonnung-karten-wetterberichte-und-funk
+      title: "Betonnung, Karten, Wetterberichte und Funk"
+      path: chapters/01-das-revier-im-ueberblick/sections/05-betonnung-karten-wetterberichte-und-funk.md
+    - id: sec-01-06-formalitaeten-in-griechenland-und-naehe-zur-tuerkei
+      title: "Formalitäten in Griechenland und Nähe zur Türkei"
+      path: chapters/01-das-revier-im-ueberblick/sections/06-formalitaeten-in-griechenland-und-naehe-zur-tuerkei.md
+    - id: sec-01-07-sperr-und-schutzgebiete
+      title: "Sperr- und Schutzgebiete"
+      path: chapters/01-das-revier-im-ueberblick/sections/07-sperr-und-schutzgebiete.md
+  - id: ch-02-attika-und-der-petalische-golf
+    title: "Attika und der Petalische Golf"
+    path: chapters/02-attika-und-der-petalische-golf
+    status: planned
+    sections:
+    - id: sec-02-01-lavrio
+      title: "Lavrio"
+      path: chapters/02-attika-und-der-petalische-golf/sections/01-lavrio.md
+    - id: sec-02-02-porto-rafti-und-rafina
+      title: "Porto Rafti und Rafina"
+      path: chapters/02-attika-und-der-petalische-golf/sections/02-porto-rafti-und-rafina.md
+    - id: sec-02-03-karystos-und-marmari
+      title: "Karystos und Marmari"
+      path: chapters/02-attika-und-der-petalische-golf/sections/03-karystos-und-marmari.md
+    - id: sec-02-04-petalii-inseln
+      title: "Petalii-Inseln"
+      path: chapters/02-attika-und-der-petalische-golf/sections/04-petalii-inseln.md
+  - id: ch-03-suedlicher-euboeischer-golf-und-euripos
+    title: "Südlicher Euböischer Golf und Euripos"
+    path: chapters/03-suedlicher-euboeischer-golf-und-euripos
+    status: planned
+    sections:
+    - id: sec-03-01-eretria-und-oropos
+      title: "Eretria und Oropos"
+      path: chapters/03-suedlicher-euboeischer-golf-und-euripos/sections/01-eretria-und-oropos.md
+    - id: sec-03-02-aliveri-und-karavos
+      title: "Aliveri und Karavos"
+      path: chapters/03-suedlicher-euboeischer-golf-und-euripos/sections/02-aliveri-und-karavos.md
+    - id: sec-03-03-der-euripos-und-chalkis
+      title: "Der Euripos und Chalkis"
+      path: chapters/03-suedlicher-euboeischer-golf-und-euripos/sections/03-der-euripos-und-chalkis.md
+  - id: ch-04-noerdlicher-euboeischer-golf-und-malischer-golf
+    title: "Nördlicher Euböischer Golf und Malischer Golf"
+    path: chapters/04-noerdlicher-euboeischer-golf-und-malischer-golf
+    status: planned
+    sections:
+    - id: sec-04-01-larymna
+      title: "Larymna"
+      path: chapters/04-noerdlicher-euboeischer-golf-und-malischer-golf/sections/01-larymna.md
+    - id: sec-04-02-limni
+      title: "Limni"
+      path: chapters/04-noerdlicher-euboeischer-golf-und-malischer-golf/sections/02-limni.md
+    - id: sec-04-03-loutra-edipsou
+      title: "Loutra Edipsou"
+      path: chapters/04-noerdlicher-euboeischer-golf-und-malischer-golf/sections/03-loutra-edipsou.md
+    - id: sec-04-04-stylida-und-der-malische-golf
+      title: "Stylida und der Malische Golf"
+      path: chapters/04-noerdlicher-euboeischer-golf-und-malischer-golf/sections/04-stylida-und-der-malische-golf.md
+    - id: sec-04-05-oreoi-kanal-und-oreoi
+      title: "Oreoi-Kanal und Oreoi"
+      path: chapters/04-noerdlicher-euboeischer-golf-und-malischer-golf/sections/05-oreoi-kanal-und-oreoi.md
+  - id: ch-05-ostkueste-euboeas-und-skyros
+    title: "Ostküste Euböas und Skyros"
+    path: chapters/05-ostkueste-euboeas-und-skyros
+    status: planned
+    sections:
+    - id: sec-05-01-kap-kafireas-und-die-ostkueste
+      title: "Kap Kafireas und die Ostküste"
+      path: chapters/05-ostkueste-euboeas-und-skyros/sections/01-kap-kafireas-und-die-ostkueste.md
+    - id: sec-05-02-kymi
+      title: "Kymi"
+      path: chapters/05-ostkueste-euboeas-und-skyros/sections/02-kymi.md
+    - id: sec-05-03-skyros-linaria-und-kalamitsa
+      title: "Skyros: Linaria und Kalamitsa"
+      path: chapters/05-ostkueste-euboeas-und-skyros/sections/03-skyros-linaria-und-kalamitsa.md
+  - id: ch-06-noerdliche-sporaden
+    title: "Nördliche Sporaden"
+    path: chapters/06-noerdliche-sporaden
+    status: planned
+    sections:
+    - id: sec-06-01-skiathos
+      title: "Skiathos"
+      path: chapters/06-noerdliche-sporaden/sections/01-skiathos.md
+    - id: sec-06-02-skopelos
+      title: "Skopelos"
+      path: chapters/06-noerdliche-sporaden/sections/02-skopelos.md
+    - id: sec-06-03-glossa-und-loutraki
+      title: "Glossa und Loutraki"
+      path: chapters/06-noerdliche-sporaden/sections/03-glossa-und-loutraki.md
+    - id: sec-06-04-alonnisos
+      title: "Alonnisos"
+      path: chapters/06-noerdliche-sporaden/sections/04-alonnisos.md
+    - id: sec-06-05-peristera-kyra-panagia-gioura-und-psathoura
+      title: "Peristera, Kyra Panagia, Gioura und Psathoura"
+      path: chapters/06-noerdliche-sporaden/sections/05-peristera-kyra-panagia-gioura-und-psathoura.md
+    - id: sec-06-06-skantzoura
+      title: "Skantzoura"
+      path: chapters/06-noerdliche-sporaden/sections/06-skantzoura.md
+  - id: ch-07-pagasitischer-golf
+    title: "Pagasitischer Golf"
+    path: chapters/07-pagasitischer-golf
+    status: planned
+    sections:
+    - id: sec-07-01-trikeri-kanal-und-trikeri-halbinsel
+      title: "Trikeri-Kanal und Trikeri-Halbinsel"
+      path: chapters/07-pagasitischer-golf/sections/01-trikeri-kanal-und-trikeri-halbinsel.md
+    - id: sec-07-02-amaliapoli-und-die-westseite
+      title: "Amaliapoli und die Westseite"
+      path: chapters/07-pagasitischer-golf/sections/02-amaliapoli-und-die-westseite.md
+    - id: sec-07-03-milina-und-die-ostseite
+      title: "Milina und die Ostseite"
+      path: chapters/07-pagasitischer-golf/sections/03-milina-und-die-ostseite.md
+    - id: sec-07-04-volos-und-agria
+      title: "Volos und Agria"
+      path: chapters/07-pagasitischer-golf/sections/04-volos-und-agria.md
+  - id: ch-08-thermaischer-golf-und-thessaloniki
+    title: "Thermaischer Golf und Thessaloniki"
+    path: chapters/08-thermaischer-golf-und-thessaloniki
+    status: planned
+    sections:
+    - id: sec-08-01-westkueste-von-platamonas-bis-zum-axios
+      title: "Westküste von Platamonas bis zum Axios"
+      path: chapters/08-thermaischer-golf-und-thessaloniki/sections/01-westkueste-von-platamonas-bis-zum-axios.md
+    - id: sec-08-02-thessaloniki
+      title: "Thessaloniki"
+      path: chapters/08-thermaischer-golf-und-thessaloniki/sections/02-thessaloniki.md
+    - id: sec-08-03-epanomi-bis-nea-moudania
+      title: "Epanomi bis Nea Moudania"
+      path: chapters/08-thermaischer-golf-und-thessaloniki/sections/03-epanomi-bis-nea-moudania.md
+  - id: ch-09-chalkidiki
+    title: "Chalkidiki"
+    path: chapters/09-chalkidiki
+    status: planned
+    sections:
+    - id: sec-09-01-kanal-von-potidea-und-kap-paliouri
+      title: "Kanal von Potidea und Kap Paliouri"
+      path: chapters/09-chalkidiki/sections/01-kanal-von-potidea-und-kap-paliouri.md
+    - id: sec-09-02-neos-marmaras-und-toroni
+      title: "Neos Marmaras und Toroni"
+      path: chapters/09-chalkidiki/sections/02-neos-marmaras-und-toroni.md
+    - id: sec-09-03-porto-koufo
+      title: "Porto Koufo"
+      path: chapters/09-chalkidiki/sections/03-porto-koufo.md
+    - id: sec-09-04-diaporos-und-die-ostkueste-sithonias
+      title: "Diaporos und die Ostküste Sithonias"
+      path: chapters/09-chalkidiki/sections/04-diaporos-und-die-ostkueste-sithonias.md
+    - id: sec-09-05-athos-dafni-und-ammouliani
+      title: "Athos: Dafni und Ammouliani"
+      path: chapters/09-chalkidiki/sections/05-athos-dafni-und-ammouliani.md
+    - id: sec-09-06-ierissos-und-stratoni
+      title: "Ierissos und Stratoni"
+      path: chapters/09-chalkidiki/sections/06-ierissos-und-stratoni.md
+  - id: ch-10-thrakische-kueste-und-thasos
+    title: "Thrakische Küste und Thasos"
+    path: chapters/10-thrakische-kueste-und-thasos
+    status: planned
+    sections:
+    - id: sec-10-01-strymonischer-golf
+      title: "Strymonischer Golf"
+      path: chapters/10-thrakische-kueste-und-thasos/sections/01-strymonischer-golf.md
+    - id: sec-10-02-kavala
+      title: "Kavala"
+      path: chapters/10-thrakische-kueste-und-thasos/sections/02-kavala.md
+    - id: sec-10-03-keramoti
+      title: "Keramoti"
+      path: chapters/10-thrakische-kueste-und-thasos/sections/03-keramoti.md
+    - id: sec-10-04-thasos
+      title: "Thasos"
+      path: chapters/10-thrakische-kueste-und-thasos/sections/04-thasos.md
+    - id: sec-10-05-porto-lagos-und-fanari
+      title: "Porto Lagos und Fanari"
+      path: chapters/10-thrakische-kueste-und-thasos/sections/05-porto-lagos-und-fanari.md
+    - id: sec-10-06-alexandroupolis
+      title: "Alexandroupolis"
+      path: chapters/10-thrakische-kueste-und-thasos/sections/06-alexandroupolis.md
+  - id: ch-11-samothraki-limnos-und-agios-efstratios
+    title: "Samothraki, Limnos und Agios Efstratios"
+    path: chapters/11-samothraki-limnos-und-agios-efstratios
+    status: planned
+    sections:
+    - id: sec-11-01-samothraki
+      title: "Samothraki"
+      path: chapters/11-samothraki-limnos-und-agios-efstratios/sections/01-samothraki.md
+    - id: sec-11-02-limnos-myrina
+      title: "Limnos: Myrina"
+      path: chapters/11-samothraki-limnos-und-agios-efstratios/sections/02-limnos-myrina.md
+    - id: sec-11-03-limnos-moudros
+      title: "Limnos: Moudros"
+      path: chapters/11-samothraki-limnos-und-agios-efstratios/sections/03-limnos-moudros.md
+    - id: sec-11-04-agios-efstratios
+      title: "Agios Efstratios"
+      path: chapters/11-samothraki-limnos-und-agios-efstratios/sections/04-agios-efstratios.md
+  - id: ch-12-lesbos
+    title: "Lesbos"
+    path: chapters/12-lesbos
+    status: planned
+    sections:
+    - id: sec-12-01-mytilini
+      title: "Mytilini"
+      path: chapters/12-lesbos/sections/01-mytilini.md
+    - id: sec-12-02-golf-von-gera
+      title: "Golf von Gera"
+      path: chapters/12-lesbos/sections/02-golf-von-gera.md
+    - id: sec-12-03-golf-von-kalloni
+      title: "Golf von Kalloni"
+      path: chapters/12-lesbos/sections/03-golf-von-kalloni.md
+    - id: sec-12-04-sigri-und-skala-eresou
+      title: "Sigri und Skala Eresou"
+      path: chapters/12-lesbos/sections/04-sigri-und-skala-eresou.md
+    - id: sec-12-05-molyvos-und-die-nordkueste
+      title: "Molyvos und die Nordküste"
+      path: chapters/12-lesbos/sections/05-molyvos-und-die-nordkueste.md
+    - id: sec-12-06-plomari
+      title: "Plomari"
+      path: chapters/12-lesbos/sections/06-plomari.md
+  - id: ch-13-chios-oinousses-und-psara
+    title: "Chios, Oinousses und Psara"
+    path: chapters/13-chios-oinousses-und-psara
+    status: planned
+    sections:
+    - id: sec-13-01-chios-stadt
+      title: "Chios-Stadt"
+      path: chapters/13-chios-oinousses-und-psara/sections/01-chios-stadt.md
+    - id: sec-13-02-oinousses
+      title: "Oinousses"
+      path: chapters/13-chios-oinousses-und-psara/sections/02-oinousses.md
+    - id: sec-13-03-volissos-und-die-westkueste
+      title: "Volissos und die Westküste"
+      path: chapters/13-chios-oinousses-und-psara/sections/03-volissos-und-die-westkueste.md
+    - id: sec-13-04-mesta-und-suedchios
+      title: "Mesta und Südchios"
+      path: chapters/13-chios-oinousses-und-psara/sections/04-mesta-und-suedchios.md
+    - id: sec-13-05-psara-und-antipsara
+      title: "Psara und Antipsara"
+      path: chapters/13-chios-oinousses-und-psara/sections/05-psara-und-antipsara.md
+  - id: ch-14-samos-ikaria-und-fourni
+    title: "Samos, Ikaria und Fourni"
+    path: chapters/14-samos-ikaria-und-fourni
+    status: planned
+    sections:
+    - id: sec-14-01-vathy
+      title: "Vathy"
+      path: chapters/14-samos-ikaria-und-fourni/sections/01-vathy.md
+    - id: sec-14-02-pythagorio
+      title: "Pythagorio"
+      path: chapters/14-samos-ikaria-und-fourni/sections/02-pythagorio.md
+    - id: sec-14-03-karlovasi-und-marathokampos
+      title: "Karlovasi und Marathokampos"
+      path: chapters/14-samos-ikaria-und-fourni/sections/03-karlovasi-und-marathokampos.md
+    - id: sec-14-04-ikaria
+      title: "Ikaria"
+      path: chapters/14-samos-ikaria-und-fourni/sections/04-ikaria.md
+    - id: sec-14-05-fourni
+      title: "Fourni"
+      path: chapters/14-samos-ikaria-und-fourni/sections/05-fourni.md
