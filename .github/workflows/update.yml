@@ -1,0 +1,201 @@
+name: GhostWriter aktualisieren
+
+# Holt neue GhostWriter-Versionen aus dem Hauptrepository
+# (ghostwriter-manifest.yml: upstream) und spielt sie automatisch in die
+# Buch-Branches ein: nur Programmdateien, nie Buchinhalte; vorher Migrationen
+# und Prüfung, bei Fehlern kein Update, sondern ein Issue. Siehe docs/UPDATES.md.
+#
+# Secret GHOSTWRITER_UPDATE_TOKEN (optional, Fine-grained Token):
+#   - Leserecht (Contents: read) auf das Hauptrepository, wenn es privat ist
+#   - Contents und Workflows: read/write auf dieses Repository, damit auch
+#     Dateien unter .github/workflows/ aktualisiert werden können
+# Ohne Secret werden Workflow-Dateien ausgelassen und das wird gemeldet.
+
+on:
+  schedule:
+    - cron: '0 6 * * *'    # täglich 06:00 UTC (07:00 Wien MEZ, 08:00 MESZ)
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: 'Nur diesen Buch-Branch aktualisieren (leer = alle)'
+        required: false
+      channel:
+        description: 'Update-Kanal nur für diesen Lauf: release | rc | main (leer = Repo-Variable GHOSTWRITER_UPDATE_CHANNEL, sonst release)'
+        required: false
+      dry_run:
+        description: 'Probelauf: nur anzeigen, nichts einspielen'
+        type: boolean
+        default: false
+
+      send_report:
+        description: 'Vollständigen Tagesbericht als Issue-Kommentar zustellen (höchstens einmal pro UTC-Tag; nicht im Probelauf)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: read
+  actions: write   # Kontrolllauf: Abarbeitung der Hintergrund-Warteschlange starten (#481)
+
+concurrency:
+  group: ghostwriter-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    outputs:   # für das Aufräumen am Ende (#664)
+      program: ${{ steps.where.outputs.program }}
+      paused: ${{ steps.limits.outputs.paused }}
+      applied: ${{ steps.apply.outcome }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GHOSTWRITER_UPDATE_TOKEN || github.token }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Abhängigkeiten installieren
+        run: pip install pyyaml jsonschema
+
+      - name: Programm-Repository erkennen
+        # #664: im Hauptrepository (upstream.repo) räumt der Update-Lauf nicht auf, dort bleibt es beim Start von Hand.
+        id: where
+        run: |
+          python3 - <<'PY'
+          import os
+          import yaml
+          try:
+              upstream = ((yaml.safe_load(open('ghostwriter-manifest.yml', encoding='utf-8')) or {}).get('upstream') or {}).get('repo')
+          except OSError:
+              upstream = None
+          here = os.environ['GITHUB_REPOSITORY']
+          program = bool(upstream) and upstream.lower() == here.lower()
+          open(os.environ['GITHUB_OUTPUT'], 'a').write(f'program={"true" if program else "false"}\n')
+          PY
+
+      - name: Limits prüfen
+        # #62: unter limits.pause_below_percent (Vorgabe 10 %) läuft die Automatik nicht; kein Fehlerlauf.
+        # Ein von Hand gestarteter Lauf (workflow_dispatch) ist eine manuelle Aktion und läuft trotzdem.
+        id: limits
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GHOSTWRITER_REPO_PRIVATE: ${{ github.event.repository.private }}   # 2000 Minuten ohne eigene Angabe (#277)
+        run: |
+          [ -f scripts/limits.py ] || { echo "paused=false" >> "$GITHUB_OUTPUT"; exit 0; }
+          python scripts/limits.py . check --automation --live
+
+      - name: Automatik anhalten bzw. fortsetzen
+        # #62/#277: GHOSTWRITER_ACTIONS_PAUSED nach den Actions-Minuten setzen bzw. löschen; dieser
+        # tägliche Lauf ist nie gesperrt und hebt die Pause im neuen Monat auf.
+        if: steps.limits.outputs.minutes_state != '' && steps.limits.outputs.minutes_state != 'unknown'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GHOSTWRITER_UPDATE_TOKEN || github.token }}
+        run: python scripts/limits.py . pause-flag --paused ${{ steps.limits.outputs.minutes_state == 'pause' }}
+
+      - name: Hinweis-Issue „GhostWriter-Automatik pausiert“
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PAUSED: ${{ steps.limits.outputs.paused }}
+          TEXT: ${{ steps.limits.outputs.text }}
+        run: |
+          title="GhostWriter-Automatik pausiert"
+          num=$(gh issue list --state open --search "\"$title\" in:title" --json number,title --jq ".[] | select(.title==\"$title\") | .number" | head -1)
+          if [ "$PAUSED" = "true" ]; then
+            body="$TEXT"$'\n\n'"Stand: $(date -u +%Y-%m-%dT%H:%MZ). Die tägliche Update-Prüfung ist ausgesetzt, bis wieder genug übrig ist (neuer Monat, höheres Budget oder Grenze in den Projekteinstellungen). Manuelle Läufe gehen weiter. Siehe docs/UPDATES.md."
+            if [ -n "$num" ]; then gh issue edit "$num" --body "$body"; else gh issue create --title "$title" --body "$body"; fi
+          elif [ -n "$num" ]; then
+            gh issue close "$num" --comment "Wieder genug übrig; die Automatik läuft wieder."
+          fi
+
+      - name: Updates einspielen
+        id: apply
+        if: steps.limits.outputs.paused != 'true' || github.event_name == 'workflow_dispatch'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GHOSTWRITER_UPDATE_TOKEN: ${{ secrets.GHOSTWRITER_UPDATE_TOKEN }}
+          DAILY_UPDATE_REPORT_PATH: ${{ runner.temp }}/ghostwriter-update-report.md
+          INPUT_BRANCH: ${{ inputs.branch }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+          GHOSTWRITER_UPDATE_CHANNEL: ${{ inputs.channel || vars.GHOSTWRITER_UPDATE_CHANNEL }}   # #604: Vorgabe release
+        run: |
+          args=()
+          if [ -n "$INPUT_BRANCH" ]; then args+=(--branch "$INPUT_BRANCH"); fi
+          if [ "$INPUT_DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+          python scripts/update_from_upstream.py "${args[@]}"
+
+      - name: KI-Modelle prüfen
+        # #596: nur lesend (Modelllisten der Anbieter, kostenlos), nur mit vorhandenem Schlüssel; nahe Abschaltungen
+        # kommen aus providers.yml. Ergebnis als Hinweis im Bericht, nie eine automatische Umschaltung.
+        if: always() && hashFiles('scripts/model_defaults.py') != ''
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          DAILY_UPDATE_REPORT_PATH: ${{ runner.temp }}/ghostwriter-update-report.md
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/model_defaults.py check . --report
+
+      - name: Hintergrund-Warteschlange prüfen
+        # #481: liegengebliebene Aufträge auf den Arbeits-Branches finden und je Buch die Abarbeitung
+        # starten (workflow_dispatch, ohne KI-Aufruf); bei pausierter Automatik nur melden.
+        if: always() && hashFiles('scripts/jobs.py') != ''
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PAUSED: ${{ steps.limits.outputs.paused }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          git fetch -q --prune origin '+refs/heads/*:refs/remotes/origin/*' || true
+          args=(--start)
+          if [ "$PAUSED" = "true" ]; then args+=(--paused); fi
+          if [ "$INPUT_DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+          python scripts/jobs.py . remote "${args[@]}"
+
+      - name: Tägliche GitHub-Übersicht ergänzen
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          DAILY_UPDATE_REPORT_PATH: ${{ runner.temp }}/ghostwriter-update-report.md
+          GHOSTWRITER_INTERFACE_LANGUAGE: ${{ vars.GHOSTWRITER_INTERFACE_LANGUAGE }}
+          DAILY_REPORT_SEND: ${{ github.event_name == 'schedule' || (inputs.send_report && !inputs.dry_run) }}
+          DAILY_REPORT_RECIPIENT: ${{ vars.GHOSTWRITER_REPORT_RECIPIENT || github.actor }}
+          UPDATE_OUTCOME: ${{ steps.apply.outcome }}
+          UPDATE_PAUSED: ${{ steps.limits.outputs.paused }}
+          UPDATE_LIMIT_TEXT: ${{ steps.limits.outputs.text }}
+          GHOSTWRITER_DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          if git fetch --prune origin '+refs/heads/*:refs/remotes/origin/*'; then
+            export SUMMARY_BRANCHES_AVAILABLE=true
+          else
+            export SUMMARY_BRANCHES_AVAILABLE=false
+          fi
+          python scripts/daily_summary.py
+
+  cleanup:
+    # #664: am Ende des Update-Laufs erledigte Arbeits-Branches aufräumen, aber nur in Forks und Bibliotheken und nur,
+    # wenn das Update fehlerfrei durchgelaufen ist: kein Fehler in einem Buch, kein Probelauf, kein Lauf für nur einen
+    # Branch, Automatik nicht pausiert. Abschalten: Repository-Variable GHOSTWRITER_AUTO_CLEANUP=false.
+    # Es gelten die Sicherheitsregeln aus cleanup.yml (nur gemergte bzw. vollständig enthaltene Branches, nie mit
+    # offenem Pull Request, Löschung an den geprüften Head gebunden; Versions-Branches werden zu Tags).
+    needs: update
+    if: >-
+      needs.update.result == 'success' && needs.update.outputs.applied == 'success'
+      && needs.update.outputs.program != 'true' && needs.update.outputs.paused != 'true'
+      && inputs.dry_run != true && inputs.branch == '' && vars.GHOSTWRITER_AUTO_CLEANUP != 'false'
+    permissions:
+      contents: write
+      pull-requests: read
+    uses: ./.github/workflows/cleanup.yml
+    with:
+      dry_run: false

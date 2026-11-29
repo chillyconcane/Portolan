@@ -1,0 +1,332 @@
+data_version: 1   # Datenstruktur-Version des Buchs (scripts/migrate_project.py), nicht von Hand ändern
+project:
+  title: ""
+  title_short: "Südägäis"          # Kurztitel für Badge, Listen und Auflagen-Namen
+  working_title: "Südägäis – Kykladen, Dodekanes und Kreta"
+  subtitle: ""
+  author: "CyberLefl325"
+  language: "de"
+  translations_planned: [en, it]   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
+  description_short: "Ein Revierführer für Skipper, die einen Törn in der Südägäis selbst planen: Kykladen, Dodekanes, Rhodos, Karpathos und Kreta mit ihren Häfen und Ankerplätzen, dazu Meltemi, Wetter und Strömung, mit nachgeprüften und belegten Angaben."   # ein Satz
+  description: "Fachbuch zur Törnplanung in der Südägäis: West-, Nord-, Mittel- und Südkykladen, nördlicher und südlicher Dodekanes, Rhodos, Karpathos, Kasos und Kastellorizo, dann Kreta mit Nord-, West- und Südküste. Grundlage ist das amtliche US-Seehandbuch Pub. 132 (Sailing Directions, Stand 2011, gemeinfrei). Alles, was sich seither geändert haben kann, wird nachrecherchiert und mit Quellen belegt. Das Buch ersetzt keine amtlichen Seekarten und Nachrichten für Seefahrer."          # ausführliche Beschreibung
+  target_audience: "Skipper, die einen Törn in der Südägäis selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
+  book_type: "Fachbuch"
+  status: "concept"
+  current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
+
+ai_settings:
+  hallucination_policy: "strict"
+  source_policy: "required"
+  uncertainty_policy: "explicit"
+  creativity: "balanced"
+  web_research: "research"
+
+# Welcher KI-Anbieter übernimmt welche Aufgabe?
+# provider: ID aus providers.yml, "chat" = aktueller Chat-Assistent, "" = noch nicht gewählt
+# model:    frei wählbarer Modellname des Anbieters ("" = Standardmodell des Anbieters)
+# Leere Rollen erben von `default`. Globale KI-Regeln (ai_settings) gelten für alle Anbieter.
+# available: Dienste, die du schon hast (IDs aus providers.yml). Nur diese werden Aufgaben
+#            zugeteilt; weitere später im Formular „KI-Dienste“ hinzufügen.
+ai_providers:
+  available: [google]
+  services:
+    google:
+      access: api
+      github_connected: false
+      api_key_secret: GEMINI_API_KEY
+      # Preise in EUR (Projektwährung) für gemini-3.8-flash, Einführungspreis bis 31.12.2026
+      # ($0,75 / $3,75 pro 1 Mio. Tokens, Kurs 1 USD = 0,87 EUR, Stand 22.11.2026).
+      # Ab 1.1.2027 verdoppeln: 1.30 / 6.52. Suchen: 5.000/Monat gratis, danach 12.18 EUR pro 1.000.
+      price_input_per_mtok: 0.65
+      price_output_per_mtok: 3.26
+      price_per_1k_searches: 0
+  default:
+    provider: "chat"
+    model: ""
+  research:
+    provider: ""
+    model: ""
+    search_tools: []        # optional, IDs aus providers.yml > search_tools
+  brainstorming:
+    provider: ""
+    model: ""
+  writing:
+    provider: ""
+    model: ""
+  revision:
+    provider: ""
+    model: ""
+  fact_check:
+    provider: ""
+    model: ""
+  queue_processing:
+    agent: "manual"         # ID aus providers.yml > queue_agents
+    model: ""
+  rules:
+    fact_check_independent_of_writing: recommended   # recommended | required | off
+    require_web_research_for_research_role: true
+
+workflow:
+  current_phase: "writing"
+  current_chapter_id: null
+  current_section_id: null
+  require_section_writing_approval: true
+  require_section_approval: true
+  require_chapter_approval: true
+  fact_checking_default: "optional"
+
+updates:
+  auto: true          # neue GhostWriter-Versionen automatisch einspielen (docs/UPDATES.md)
+changes:
+  auto_merge: false   # gespeicherte Änderungen sofort übernehmen statt über „Änderungen übernehmen“ (START.md, Abschnitt 0)
+limits:
+  # GitHub-Actions-Kontingent pro Monat: 2000 Freiminuten + 40 $ Budget ÷ 0,006 $ je Linux-Minute (Stand 28.11.2026)
+  actions_minutes_monthly: 8667
+typesetting:
+  # Buchsatz für PDF, DOCX und EPUB der Auflagen (Projekteinstellungen)
+  page_size: a5        # a5 | 12x19 | 13.5x21.5 | a4
+  font: serif          # serif | sans
+  font_size: 11        # 10 | 10.5 | 11 | 11.5 | 12 (pt)
+  title_page: true     # Titelei: Titelseite
+  imprint: true        # Titelei: Impressum
+  toc: true            # Inhaltsverzeichnis
+  toc_depth: 1         # 1 = nur Kapitel, 2 = Kapitel und Abschnitte
+
+# Kapitel in Reihenfolge; Abschnitte je Kapitel in Reihenfolge.
+# Sichtbare Nummern ergeben sich aus der Reihenfolge, IDs bleiben stabil.
+#   - id: ch-01-einleitung
+#     title: "Einleitung"
+#     path: chapters/01-einleitung
+#     status: planned
+#     sections:
+#       - id: sec-01-01-zielsetzung
+#         title: "Zielsetzung"
+#         path: chapters/01-einleitung/sections/01-zielsetzung.md
+structure:
+  chapters:
+  - id: ch-01-das-revier-im-ueberblick
+    title: "Das Revier im Überblick"
+    path: chapters/01-das-revier-im-ueberblick
+    status: planned
+    sections:
+    - id: sec-01-01-zum-gebrauch-des-buchs
+      title: "Zum Gebrauch des Buchs"
+      path: chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md
+    - id: sec-01-02-meltemi
+      title: "Meltemi"
+      path: chapters/01-das-revier-im-ueberblick/sections/02-meltemi.md
+    - id: sec-01-03-weitere-winde-gewitter-und-winterstuerme
+      title: "Weitere Winde, Gewitter und Winterstürme"
+      path: chapters/01-das-revier-im-ueberblick/sections/03-weitere-winde-gewitter-und-winterstuerme.md
+    - id: sec-01-04-stroemung-und-seegang
+      title: "Strömung und Seegang"
+      path: chapters/01-das-revier-im-ueberblick/sections/04-stroemung-und-seegang.md
+    - id: sec-01-05-betonnung-karten-wetterberichte-und-funk
+      title: "Betonnung, Karten, Wetterberichte und Funk"
+      path: chapters/01-das-revier-im-ueberblick/sections/05-betonnung-karten-wetterberichte-und-funk.md
+    - id: sec-01-06-formalitaeten-in-griechenland-und-naehe-zur-tuerkei
+      title: "Formalitäten in Griechenland und Nähe zur Türkei"
+      path: chapters/01-das-revier-im-ueberblick/sections/06-formalitaeten-in-griechenland-und-naehe-zur-tuerkei.md
+    - id: sec-01-07-sperr-und-schutzgebiete
+      title: "Sperr- und Schutzgebiete"
+      path: chapters/01-das-revier-im-ueberblick/sections/07-sperr-und-schutzgebiete.md
+  - id: ch-02-westkykladen
+    title: "Westkykladen"
+    path: chapters/02-westkykladen
+    status: planned
+    sections:
+    - id: sec-02-01-kea
+      title: "Kea"
+      path: chapters/02-westkykladen/sections/01-kea.md
+    - id: sec-02-02-kythnos
+      title: "Kythnos"
+      path: chapters/02-westkykladen/sections/02-kythnos.md
+    - id: sec-02-03-serifos
+      title: "Serifos"
+      path: chapters/02-westkykladen/sections/03-serifos.md
+    - id: sec-02-04-sifnos
+      title: "Sifnos"
+      path: chapters/02-westkykladen/sections/04-sifnos.md
+    - id: sec-02-05-milos-und-kimolos
+      title: "Milos und Kimolos"
+      path: chapters/02-westkykladen/sections/05-milos-und-kimolos.md
+  - id: ch-03-noerdliche-kykladen
+    title: "Nördliche Kykladen"
+    path: chapters/03-noerdliche-kykladen
+    status: planned
+    sections:
+    - id: sec-03-01-andros
+      title: "Andros"
+      path: chapters/03-noerdliche-kykladen/sections/01-andros.md
+    - id: sec-03-02-tinos
+      title: "Tinos"
+      path: chapters/03-noerdliche-kykladen/sections/02-tinos.md
+    - id: sec-03-03-syros
+      title: "Syros"
+      path: chapters/03-noerdliche-kykladen/sections/03-syros.md
+    - id: sec-03-04-mykonos-und-delos
+      title: "Mykonos und Delos"
+      path: chapters/03-noerdliche-kykladen/sections/04-mykonos-und-delos.md
+  - id: ch-04-mittlere-kykladen
+    title: "Mittlere Kykladen"
+    path: chapters/04-mittlere-kykladen
+    status: planned
+    sections:
+    - id: sec-04-01-paros-und-antiparos
+      title: "Paros und Antiparos"
+      path: chapters/04-mittlere-kykladen/sections/01-paros-und-antiparos.md
+    - id: sec-04-02-naxos
+      title: "Naxos"
+      path: chapters/04-mittlere-kykladen/sections/02-naxos.md
+    - id: sec-04-03-die-kleinen-kykladen
+      title: "Die Kleinen Kykladen"
+      path: chapters/04-mittlere-kykladen/sections/03-die-kleinen-kykladen.md
+    - id: sec-04-04-amorgos
+      title: "Amorgos"
+      path: chapters/04-mittlere-kykladen/sections/04-amorgos.md
+  - id: ch-05-suedkykladen
+    title: "Südkykladen"
+    path: chapters/05-suedkykladen
+    status: planned
+    sections:
+    - id: sec-05-01-folegandros-und-sikinos
+      title: "Folegandros und Sikinos"
+      path: chapters/05-suedkykladen/sections/01-folegandros-und-sikinos.md
+    - id: sec-05-02-ios
+      title: "Ios"
+      path: chapters/05-suedkykladen/sections/02-ios.md
+    - id: sec-05-03-santorini
+      title: "Santorini"
+      path: chapters/05-suedkykladen/sections/03-santorini.md
+    - id: sec-05-04-anafi
+      title: "Anafi"
+      path: chapters/05-suedkykladen/sections/04-anafi.md
+  - id: ch-06-noerdlicher-dodekanes
+    title: "Nördlicher Dodekanes"
+    path: chapters/06-noerdlicher-dodekanes
+    status: planned
+    sections:
+    - id: sec-06-01-patmos
+      title: "Patmos"
+      path: chapters/06-noerdlicher-dodekanes/sections/01-patmos.md
+    - id: sec-06-02-lipsi-arki-und-agathonisi
+      title: "Lipsi, Arki und Agathonisi"
+      path: chapters/06-noerdlicher-dodekanes/sections/02-lipsi-arki-und-agathonisi.md
+    - id: sec-06-03-leros
+      title: "Leros"
+      path: chapters/06-noerdlicher-dodekanes/sections/03-leros.md
+    - id: sec-06-04-kalymnos-und-pserimos
+      title: "Kalymnos und Pserimos"
+      path: chapters/06-noerdlicher-dodekanes/sections/04-kalymnos-und-pserimos.md
+    - id: sec-06-05-astypalea
+      title: "Astypalea"
+      path: chapters/06-noerdlicher-dodekanes/sections/05-astypalea.md
+  - id: ch-07-suedlicher-dodekanes
+    title: "Südlicher Dodekanes"
+    path: chapters/07-suedlicher-dodekanes
+    status: planned
+    sections:
+    - id: sec-07-01-kos
+      title: "Kos"
+      path: chapters/07-suedlicher-dodekanes/sections/01-kos.md
+    - id: sec-07-02-nisyros
+      title: "Nisyros"
+      path: chapters/07-suedlicher-dodekanes/sections/02-nisyros.md
+    - id: sec-07-03-tilos
+      title: "Tilos"
+      path: chapters/07-suedlicher-dodekanes/sections/03-tilos.md
+    - id: sec-07-04-symi
+      title: "Symi"
+      path: chapters/07-suedlicher-dodekanes/sections/04-symi.md
+    - id: sec-07-05-chalki
+      title: "Chalki"
+      path: chapters/07-suedlicher-dodekanes/sections/05-chalki.md
+  - id: ch-08-rhodos
+    title: "Rhodos"
+    path: chapters/08-rhodos
+    status: planned
+    sections:
+    - id: sec-08-01-rhodos-stadt
+      title: "Rhodos-Stadt"
+      path: chapters/08-rhodos/sections/01-rhodos-stadt.md
+    - id: sec-08-02-ostkueste-und-lindos
+      title: "Ostküste und Lindos"
+      path: chapters/08-rhodos/sections/02-ostkueste-und-lindos.md
+    - id: sec-08-03-westkueste-und-suedkap
+      title: "Westküste und Südkap"
+      path: chapters/08-rhodos/sections/03-westkueste-und-suedkap.md
+  - id: ch-09-karpathos-kasos-und-kastellorizo
+    title: "Karpathos, Kasos und Kastellorizo"
+    path: chapters/09-karpathos-kasos-und-kastellorizo
+    status: planned
+    sections:
+    - id: sec-09-01-karpathos
+      title: "Karpathos"
+      path: chapters/09-karpathos-kasos-und-kastellorizo/sections/01-karpathos.md
+    - id: sec-09-02-kasos
+      title: "Kasos"
+      path: chapters/09-karpathos-kasos-und-kastellorizo/sections/02-kasos.md
+    - id: sec-09-03-kastellorizo
+      title: "Kastellorizo"
+      path: chapters/09-karpathos-kasos-und-kastellorizo/sections/03-kastellorizo.md
+  - id: ch-10-kreta-nordkueste
+    title: "Kreta: Nordküste"
+    path: chapters/10-kreta-nordkueste
+    status: planned
+    sections:
+    - id: sec-10-01-chania-und-die-souda-bucht
+      title: "Chania und die Souda-Bucht"
+      path: chapters/10-kreta-nordkueste/sections/01-chania-und-die-souda-bucht.md
+    - id: sec-10-02-rethymno
+      title: "Rethymno"
+      path: chapters/10-kreta-nordkueste/sections/02-rethymno.md
+    - id: sec-10-03-heraklion
+      title: "Heraklion"
+      path: chapters/10-kreta-nordkueste/sections/03-heraklion.md
+    - id: sec-10-04-agios-nikolaos-und-spinalonga
+      title: "Agios Nikolaos und Spinalonga"
+      path: chapters/10-kreta-nordkueste/sections/04-agios-nikolaos-und-spinalonga.md
+    - id: sec-10-05-sitia
+      title: "Sitia"
+      path: chapters/10-kreta-nordkueste/sections/05-sitia.md
+  - id: ch-11-kreta-west-und-suedkueste
+    title: "Kreta: West- und Südküste"
+    path: chapters/11-kreta-west-und-suedkueste
+    status: planned
+    sections:
+    - id: sec-11-01-kissamos-und-gramvousa
+      title: "Kissamos und Gramvousa"
+      path: chapters/11-kreta-west-und-suedkueste/sections/01-kissamos-und-gramvousa.md
+    - id: sec-11-02-paleochora-und-sfakia
+      title: "Paleochora und Sfakia"
+      path: chapters/11-kreta-west-und-suedkueste/sections/02-paleochora-und-sfakia.md
+    - id: sec-11-03-agia-galini-und-kaloi-limenes
+      title: "Agia Galini und Kaloi Limenes"
+      path: chapters/11-kreta-west-und-suedkueste/sections/03-agia-galini-und-kaloi-limenes.md
+    - id: sec-11-04-ierapetra
+      title: "Ierapetra"
+      path: chapters/11-kreta-west-und-suedkueste/sections/04-ierapetra.md
+    - id: sec-11-05-gavdos
+      title: "Gavdos"
+      path: chapters/11-kreta-west-und-suedkueste/sections/05-gavdos.md
+
+style:
+  # Eigener Stil für dieses Fachbuch; ersetzt die Standard-Erzählstimme aus assistant.yml.
+  perspective: "keine Ich-Perspektive; sachliche Beschreibung des Reviers"
+  tense: "Präsens"
+  address: "keine direkte Leseransprache als Grundform; Handlungsempfehlungen knapp im Imperativ oder unpersönlich"
+  register: "neutrales Standarddeutsch für Leser in Deutschland, Österreich und der Schweiz; seemännische Fachsprache auf dem Niveau eines Segelscheins"
+  tone:
+    - "sachlich"
+    - "knapp und nüchtern, wie ein Hafenhandbuch"
+  features:
+    - "Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten"
+    - "Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend"
+    - "Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen"
+    - "Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben"
+    - "keine touristischen Werbeformeln, keine Anekdoten"
+  source: "übernommen aus Band 1 (Revier Adria) am 29.11.2026"
+
+ai_disclosure:
+  mode: functions
+  placement: imprint

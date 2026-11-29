@@ -1,0 +1,111 @@
+# Dokumentation pflegen und veröffentlichen
+
+## Gemeinsame Quelle und Verantwortung
+
+`docs/` ist die gemeinsame Inhaltsquelle der Programmdokumentation. Die zentrale Website wird daraus erzeugt. Es gibt keine zweite, unabhängig gepflegte Wiki-Fassung und keinen automatischen Upload in ein Wiki. Falls ein Wiki als Einstieg verwendet wird, verweist es auf dieselbe Dokumentation; eine Einrichtung oder Änderung des GitHub-Wikis ist nicht Teil dieses Auftrags.
+
+Bei jeder Änderung an Funktionen, Bedienung, Einrichtung oder Arbeitsabläufen gehören die betroffenen Anleitungen **im selben Änderungspaket** dazu. Deutsche und englische Fassungen, Beispiele, Grafiken, Navigation und Verweise gemeinsam nachziehen. Neue oder geänderte Seitenpaare in `docs/site.json` eintragen. Geplante Funktionen ausdrücklich kennzeichnen; keine Freigabe oder Unterstützung aus einem grünen Test ableiten.
+
+Der Änderungsautor prüft die fachliche Übereinstimmung mit dem tatsächlichen Programm: Voraussetzungen, Befehle, Zustände, Freigaben, Schreibwirkungen, Grenzen und Fehlermeldungen anhand von Implementierung und passenden Tests abgleichen. Im PR betroffene Quellen, geprüfte Abläufe, Ergebnis und verbleibende Lücken nennen. Der Review prüft diese Angaben; ungeprüfte Inhalte oder fehlende Übersetzungen verhindern die Dokumentationsabnahme. Automatische Links ersetzen diese fachliche Prüfung nicht.
+
+## Lokal aufbauen und ansehen
+
+Abhängigkeiten einmal in einer lokalen Python-Umgebung installieren:
+
+```sh
+python3 -m venv .venv-docs
+.venv-docs/bin/pip install -r scripts/docsite/requirements.txt
+.venv-docs/bin/python scripts/build_docs_site.py
+.venv-docs/bin/python scripts/package_docs_site.py
+.venv-docs/bin/python -m http.server 8000 --bind 127.0.0.1 --directory build/pages
+```
+
+Die lokale Vorschau liegt unter `http://127.0.0.1:8000/documentation/de/index.html` bzw. `/documentation/en/index.html`. Mit Strg+C beenden. Die Suche lädt ihren Index lokal über HTTP, nicht über `file://`. Die Website benötigt keinen Suchdienst, keine Analysewerkzeuge und keine externen Schriftarten. Ohne JavaScript bleiben alle Anleitungen und die Navigation nutzbar.
+
+`build/documentation/` enthält nur die erzeugte Programmdokumentation. `build/pages/` enthält zusätzlich die bereits freigegebenen öffentlichen Beispielseiten aus `website/`; es kopiert keine privaten Beispielquellen. Die neue Dokumentation verlinkt diese vorhandenen Seiten. Nur im erzeugten Paket erhalten die zwei Übersichtsseiten zusätzlich einen Dokumentationslink. `website/` wird nicht verändert. Die Ausgabe ist kein eigenständig zu pflegender Inhalt und bleibt von Git ausgeschlossen.
+
+## Öffentliche Inhaltsgrenze
+
+`docs/site.json` wählt jede Handbuchquelle und ihr Sprachpaar ausdrücklich aus. Es gibt kein rekursives Kopieren aller `docs/`-Inhalte. Nur tatsächlich referenzierte Abbildungen unter `docs/bilder/` werden übernommen. Technische Repository-Verweise sind gesondert aufgelistet und sichtbar als solche mit Sprache markiert. Interne Planungs-/Prüfverweise werden nicht öffentlich verlinkt; unbekannte relative Ziele brechen den Aufbau ab, bis sie fachlich klassifiziert wurden.
+
+Planungsnotizen, Arbeitsaufträge, Testberichte, Buchtexte und Gesprächssicherungen gehören nicht in den öffentlichen Website-Aufbau oder Suchindex. Die vorhandenen bewusst veröffentlichten „So einfach“-Beispiele werden unverändert wiederverwendet; ihre privaten Quellen werden nicht erneut eingelesen. Beim Ändern der Auswahl öffentliche Eignung jeder Quelle und Abbildung prüfen. Ein erneuter Aufbau entfernt veraltete erzeugte Seiten und Assets.
+
+## Erforderliche Prüfungen vor Upload und Release
+
+```sh
+python3 scripts/check_docs.py
+python3 scripts/build_docs_site.py
+python3 scripts/build_docs_site.py --check
+python3 scripts/package_docs_site.py
+python3 -m unittest discover -s tests -p 'test_*.py'
+git diff --check
+```
+
+Mit verfügbarer passender UI-Kopie zusätzlich `python3 scripts/check_docs.py --ui <ordner>` ausführen. Die normale Projektprüfung baut die Website ohne Veröffentlichungsrechte. Die Tests prüfen Inhaltsgrenzen, Sprachpaare, lokale Links und Anker, Fußzeile, Versionsanzeige, Suchindex, echte Suchlogik (mit Node) und die manuelle Veröffentlichungsschranke.
+
+**Testauswahl im Pull Request (#439):** Die Prüfung `validate` führt bei einem Pull Request nur die Tests aus, die zu den geänderten Dateien passen (`scripts/select_tests.py`). Reine Doku-Änderungen lösen die Tests aus, die `docs/` lesen. Ein geändertes Skript löst die Tests aus, die es oder ein Skript, das es importiert, verwenden. Ein geänderter Test läuft selbst. `START.md`, `CLAUDE.md`, `AGENTS.md`, Vorlagen unter `templates/` und einzelne Workflows unter `.github/workflows/` lösen die Tests aus, die den Pfad als Zeichenkette im Code nennen oder den Ordner als Ganzes durchlaufen, dazu die Tests der Skripte, die das tun (#485); eine Erwähnung in Hilfetexten oder Kommentaren zählt nicht. Nennt niemand die Datei, läuft alles. Dateien unter `apps/` (Web-App, gemeinsamer App-Code) lösen die Tests aus, die `apps/` lesen oder bauen (`test_app_build`, `test_app_web` mit den Node-Tests unter `apps/web/tests/`, `test_team` u. a.); auf dem Standard-Branch läuft weiter die volle Suite. Ein Abgleich der allgemeinen Skills (`.claude/skills/<name>/SKILL.md`, `ghostwriter-skills.yml`) löst die Tests aus, die Skills oder die Quellenangabe lesen, dazu die Doku-Prüfung (#567); übrige Dateien unter `.claude/` lösen die volle Suite aus. Die Satzpakete (TeX, pandoc) werden nur installiert, wenn ein ausgewählter Test sie braucht. Die volle Suite läuft im Zweifel: bei `workflow.yml`, Manifest, übrigen Dateien unter `.github/`, Schemas, Starter, Testdaten, gelöschten oder umbenannten Dateien, Skripten ohne zugeordneten Test und wenn mehr als 60 % der Tests betroffen wären. Auf dem Standard-Branch läuft sie nach jedem Merge, außer der Stand wurde schon im Pull Request vollständig und grün geprüft (#485): Der PR-Lauf hinterlegt dann den geprüften Baum als Artefakt `validate-full-<tree>`, und hat der Merge-Commit genau diesen Baum, prüft der Lauf auf dem Standard-Branch nur Schema, Doku und Website. Hat sich der Standard-Branch zwischen PR-Lauf und Merge bewegt, läuft die volle Suite. Auch auf dem Standard-Branch bricht ein neuer Push den älteren Lauf ab. Änderungspakete deshalb klein und thematisch schneiden: Doku getrennt von Programmänderungen, breite Dateien wie `START.md` nur dort ändern, wo es nötig ist. `validate` startet die Tests über `scripts/run_tests.py`: jedes Testmodul in einem eigenen Prozess, so viele gleichzeitig wie der Runner Kerne hat, Module mit Satz zuerst; am Ende stehen die langsamsten Module (#485). Lokal laufen nur die gezielten Tests der geänderten Bereiche, die volle Suite nur im Notfall (`python3 scripts/run_tests.py` ist dieselbe Suite, parallel; `verify.py --tests`); `python3 scripts/select_tests.py --files <liste>` zeigt die Auswahl.
+
+Vor der **öffentlichen Freigabe** beide Sprachen gerendert ansehen: Desktop und schmale Ansicht, Tastatur und Fokus, lange Tabellen, Ablaufgrafiken, Suchtreffer/Leersuche/kein Treffer, Sprachwechsel und Beispiele. Browserprüfung nur mit der im Arbeitskontext erforderlichen ausdrücklichen Freigabe. Fehlt sie, diese Abnahme offen lassen; Strukturprüfungen sind kein Ersatz für die Sichtprüfung.
+
+## Prüfbericht vor dem Pull Request
+
+`scripts/verify.py` (#390) führt die festen Schritte nacheinander aus und bricht beim ersten harten Fehler ab: `check_docs.py` (mit `--ui <ordner>`, wenn angegeben), Website aufbauen und prüfen, `library.py check-program`, Secret-Suche in den hinzugefügten Zeilen gegenüber `origin/main` und `git diff --check`. Die Tests gehören nicht mehr zum Standard: Sie laufen auf GitHub in `validate`, lokal genügen die gezielten Tests der geänderten Bereiche; die volle Suite lokal nur mit `--tests` (ca. 15 Minuten). Der Bericht führt „Tests“ dann als ausdrücklich ausgelassen. Die Secret-Suche nennt nur Muster und Fundstelle, nie den Wert. Geprüft wird der committete Stand; vor dem Aufruf also committen.
+
+```sh
+python3 scripts/verify.py --ui ../ghostwriter-ui --out /tmp/pruefbericht.md
+python3 scripts/verify.py --tests   # nur im Notfall: zusätzlich die volle Suite lokal
+python3 scripts/verify.py --abnahme geprüft --abnahme-beleg "chillyconcane/YAWA, 0.7.0, Umschlag gebaut"
+```
+
+Der Bericht zeigt je Schritt „bestanden“, „nicht bestanden“, „übersprungen“ oder „nicht ausgeführt“, das Gesamturteil „bereit für PR“ oder „nicht bereit“ und kommt so in die PR-Beschreibung. Eigene Zeile **Abnahme im Buch** (`geprüft`, `fehlgeschlagen`, `nicht durchgeführt`, `entfällt`) mit Bibliothek, Programmversion und Beleg: Grüne Tests, Merge oder Release beweisen nicht, dass eine Änderung in einer Bibliothek funktioniert. Fremde Bibliotheken nur mit Freigabe prüfen. Darunter steht der nächste erlaubte Schritt; Prüfen, Mergen und Veröffentlichen bleiben getrennt.
+
+Von Hand bleibt die Durchsicht des Diffs (ungewollte Änderungen, Fehlerbehandlung, Randfälle) und diese Doku-Checkliste:
+
+- Betroffene Anleitungen in `docs/` auf Deutsch und Englisch nachgezogen
+- Alle genannten Pfade existieren, Beispielbefehle laufen
+- Links funktionieren, keine veralteten Verweise
+- Planungen sind gekennzeichnet
+
+Doku, die nicht zur Wirklichkeit passt, ist schlimmer als keine.
+
+## Fester Bestandteil jeder Programmveröffentlichung
+
+1. Funktionsumfang und Programmversion in `ghostwriter-manifest.yml` bestätigen. Die Website liest diese Version beim Aufbau direkt daraus; keine zweite Versionsnummer pflegen. Eine vorgezogene Dokumentationsänderung erhöht nicht allein die Produktversion.
+2. Betroffene deutsche und englische Anleitungen im selben Änderungspaket aktualisieren und fachlich abnehmen. Im PR bzw. in den Release Notes festhalten, welche Anleitungen zu welchem Funktionsstand gehören. Bei unveränderten Inhalten begründen, warum kein Nachziehen nötig ist.
+3. Obige lokale Prüfungen, gerenderte Abnahme und abschließende Dateiauswahl durchführen. Dokumentationsstand, Quellencommit und Prüfnachweise in der Release-Checkliste festhalten.
+3a. **Release vorbereiten** (`.github/workflows/release-prepare.yml`, #488, ohne Freigabe, beliebig oft): von Hand mit `version` starten. Der Ablauf legt den Branch `release/<version>` an, setzt die Version im Manifest und fügt in `docs/UPDATES.md` und `docs/UPDATES.en.md` einen Entwurf der Release Notes aus den seit dem letzten Tag gemergten PRs ein (`scripts/release.py prepare`; ein vorhandener Entwurf wird nicht überschrieben). Danach prüft er Doku (`check_docs.py`), den Prüfbericht ohne Tests (`verify.py --skip tests`), alle Programmsprachen gegenüber Deutsch (`release.py languages`: fehlende und überzählige Schlüssel, abweichende Platzhalter, Doku-Seiten ohne Fassung; Sprachen werden aus `templates/ui/i18n/`, `templates/i18n/views/` und `docs/site.json` ermittelt) und die offenen Issues im Meilenstein (`v1.0` für 1.0.0); gibt es `docs/TESTPLAN-v<X.Y>.md`, nennt der Bericht die Zahl der offenen Handprüfungen (⏳), ohne dass sie das Urteil ändern. Ergebnis ist ein Bericht (Artefakt `release-report-<version>`, bei offenem Release-PR auch als Kommentar) mit dem Gesamturteil **bereit zum Scharfschalten** oder **nicht bereit**: nicht bereit bei Lücken in de oder en (#74), roter Prüfung oder offenem `bug` im Meilenstein; weitere Sprachen mit Lücken gelten als „teilweise“. Der Entwurf trägt eine Markierung; solange sie in den Notes steht, verweigert „Release veröffentlichen“ den Start. Die Sitzung überarbeitet die Notes im Release-PR, entfernt die Markierung und lässt den PR übernehmen. Den Release-PR legt die Sitzung an (mit dem Bericht in der Beschreibung), weil ein vom Ablauf angelegter PR `validate` nicht auslöst; dort läuft die volle Testsuite, und sie muss vor dem Veröffentlichen grün sein. Der Bericht steht außerdem in der Zusammenfassung des Laufs.
+4. Übernahme des PR und öffentliche Bereitstellung **getrennt** ausdrücklich freigeben lassen. Ein Upload oder Merge veröffentlicht keine Dokumentation.
+5. Erst nach Freigabe auf dem freigegebenen `main`-Commit den ausschließlich manuellen Ablauf **Release veröffentlichen** (`.github/workflows/release.yml`, #488) starten: Eingaben `version` (wie im Manifest) und `confirm` (dieselbe Version noch einmal). Auslöser im Chat ist der ausdrückliche Satz „Release <version> freigeben und veröffentlichen“; ein bloßes „ok“ reicht nicht. Der Ablauf prüft mit `scripts/release.py check` Version, Bestätigung und die Release Notes (ohne Entwurfsmarkierung) in `docs/UPDATES.md` und `docs/UPDATES.en.md`, legt Tag (`v1.0` für 1.0.0, `v1.0.1` für Patch-Stände) und GitHub-Release an, veröffentlicht die Dokumentationswebsite und prüft danach die öffentliche Versionsanzeige je Sprache. Mit `dry_run: true` wird alles geprüft und gebaut, aber nichts angelegt oder veröffentlicht. Ein erneuter Start setzt fort: ein vorhandener Tag am selben Commit und ein vorhandenes Release bleiben unverändert; zeigt der Tag auf einen anderen Commit, bricht der Ablauf ab (im Trockenlauf nur Warnung). Keine Push-, PR- oder Release-Auslösung; nur Hauptrepository und `main`, für Forks und Bücher keine Website. **Vorabversion (Pre-release):** Denselben Ablauf vom Branch `release/<version>` aus starten, mit `prerelease: N`, nach dem ausdrücklichen Satz „Pre-release <version>-rc.N freigeben“. Er prüft wie oben, legt den Tag `v<X.Y>-rc.N` (z. B. `v1.0-rc.1`) und ein GitHub-Release mit Vermerk „Pre-release“ an und veröffentlicht **keine** Website. `main` bleibt unverändert, der tägliche Update-Lauf bringt den Büchern also nichts Neues. Zum Ausprobieren in einem Testbuch bzw. einer Testbibliothek dort einmal in `ghostwriter-manifest.yml` (Standard-Branch) `upstream.ref: release/<version>` setzen und „GhostWriter aktualisieren“ von Hand starten; das Update bringt den Stand des Release-Branchs und setzt `ref` dabei mit der neuen Programmdatei wieder auf `main` zurück. Fremde Bibliotheken nur mit Freigabe ihres Eigentümers. Das endgültige Release vom Release-PR aus wie in diesem Schritt; Pre-release von `main` und endgültiges Release von einem Release-Branch lehnt `release.py check` ab.
+
+Der bisherige Ablauf **Beispielseiten veröffentlichen** (`pages.yml`, `documentation: true`; optional `docs_ref` für einen älteren Dokumentationsstand und `web_app: true` für die eigene Web-App unter `/app/`, siehe `apps/web/README.md`) bleibt für eine Website-Veröffentlichung ohne Release; Standardwert `false` lässt den Beispielseitenweg bestehen.
+6. Nach bestätigtem Lauf die öffentliche Versionsanzeige, beide Sprachen, Suche, Grafiken, Sprachwechsel und bisherigen Beispieladressen prüfen. Tatsächlichen Quellencommit, Lauf und öffentlichen Dokumentationsstand in den Release Notes bestätigen. Ist die Veröffentlichung zurückgestellt oder fehlgeschlagen, das ausdrücklich nennen; Release-Abschluss nicht als vollständig dokumentiert melden.
+
+Der vorbereitete Zielpfad ist `/GhostWriter/documentation/de/` bzw. `/en/` im bereits verwendeten Pages-Auftritt. Die Freigabe dieses PR allein aktiviert ihn nicht. Bis zur gesonderten Freigabe keine Pages-Action starten und keine Hosting-Einstellung ändern. Eine Rückkehr zum bisherigen Beispielauftritt wäre ein erneut ausdrücklich freizugebender manueller Lauf mit `documentation: false`.
+
+## Planung, Umsetzungsvorlagen und allgemeine Skills
+
+**Meilensteine und Planung:** Jeder Meilenstein `vX.Y` im Hauptrepository steht auch in `workflow.yml` unter `product_roadmap.v0_5_steps`; `python3 scripts/check_docs.py --milestones <datei>` prüft das (die Meilensteine z. B. aus `gh api repos/ploeffler/GhostWriter/milestones?state=all`), `validate` ebenso. Die Tabelle der Schritte in [WORKFLOW-MODEL.md](WORKFLOW-MODEL.md) wird im selben Änderungspaket nachgezogen und als Planung gekennzeichnet. Verschiebt eine neue Aufteilung einen bestätigten Beschluss (z. B. D17 in [ENTSCHEIDUNGEN-v1.0.md](ENTSCHEIDUNGEN-v1.0.md)), bekommt der Beschluss eine datierte Änderung; der alte Wortlaut bleibt stehen.
+
+**Umsetzungsvorlage im Issue:** Wird eine Funktion im Chat geplant und anderswo umgesetzt (z. B. in einer Claude-Code- oder Codex-Sitzung), enthält das Issue alles, was die Umsetzung braucht, ohne den Chatverlauf: Ziel aus Sicht des Benutzers, Entscheidungen mit Datum (offene ausdrücklich als offen), Datenmodell mit Beispiel, Befehle bzw. Skriptaufrufe, betroffene Stellen (Skripte, `START.md`, `templates/ui/BEFUELLUNG.md`, Widgets, Web-App), Grenzen, Tests, Doku- und Glossarstellen, Abnahme als Checkliste, Abgrenzung („Nicht in diesem Issue“) und Bezüge. Große Vorhaben werden in Teile geschnitten, die je ein eigenes Issue bekommen.
+
+**Rollen (#788, Entscheidung Peter, 28.11.2026):** Planungs- und Code-Sitzungen sind strikt getrennt. Jede Sitzung nennt in ihrer ersten Antwort in einem Satz ihre Rolle („Planungssitzung“ bzw. „Code-Sitzung“). Die Rolle wechselt innerhalb einer Sitzung nie; ein Wechsel geht nur über eine Übergabe und eine neue Sitzung. Ein „hier umsetzen“ im Gespräch macht aus einer Planungssitzung keine Code-Sitzung.
+
+- **Planungssitzung** (Gespräch, z. B. in der Claude-App): plant, entscheidet und beschreibt Aufträge als Umsetzungsvorlage im Issue. Erlaubt sind Lesen, Issues anlegen und kommentieren, Labels, Meilensteine, Account-Skills und Projekt-Dokumente. Nicht erlaubt sind Branch, Commit, Push, Pull Request, Merge, das Schließen von Pull Requests und Änderungen in Buch-Repositorys, auch nicht auf ausdrücklichen Zuruf. Das gilt auch für Planungsdateien im Repository (`workflow.yml` mit `product_roadmap`, [WORKFLOW-MODEL.md](WORKFLOW-MODEL.md), Beschlüsse, diese Seite): Änderungen daran schreibt die Planungssitzung als fertigen Auftrag ins Issue, die Code-Sitzung setzt sie um. Auf Prüfläufe von Code-PRs wartet die Planungssitzung nicht.
+- **Code-Sitzung** (Claude Code, Codex): setzt um, testet, legt Pull Requests an und mergt nach Freigabe. Code und Doku der Funktion kommen im selben Änderungspaket (Anleitungen, `START.md`, `templates/ui/BEFUELLUNG.md`, Glossar, de/en). Sie trifft keine Planungsentscheidungen: Meilensteine, Roadmap und Umsetzungsvorlagen schreibt sie nicht um. Offene Entscheidungen kommen als Kommentar ins Issue; die naheliegende Lösung steht im Pull Request als „Entscheidung“.
+- **Auftrag aus der anderen Rolle:** Verlangt der Benutzer etwas, das zur anderen Rolle gehört, sagt die Sitzung das in einem Satz und hält den Auftrag als Kommentar bzw. Übergabe im Issue fest, statt ihn selbst auszuführen.
+
+**Ein Thread je Auftrag (#799):** Wo die Sitzungen als Threads eines Claude-Projekts laufen, bekommt jeder Auftrag der Coding-Queue ([#806](https://github.com/ploeffler/GhostWriter/issues/806)) einen eigenen Thread; Aufträge, die laut Spalte „Parallel“ nebeneinander laufen dürfen, laufen in mehreren Threads gleichzeitig. Der Projekt-Chat (Koordinator) verteilt, die Thread-Sitzung nimmt genau einen Auftrag und wird danach abgeschlossen. Das ist dasselbe Muster wie bei der Bucharbeit (`START.md`, „Claude-Projekte mit Threads“), mit der Coding-Queue als Sperre statt der Sperre je Abschnitt.
+
+Ablauf je Issue: erst alle Entscheidungen im Issue klären, dann übergeben, danach nur noch kommentieren. Lange Planungsgespräche je Thema neu beginnen und den Stand vorher in einer Übergabe festhalten.
+
+**Parallele Sitzungen:** Eine Code-Sitzung setzt beim Start an ihrem Issue das Label `in-arbeit:code` und entfernt es mit dem Merge, der das Issue abschließt (bei Teilumsetzungen bleibt es, solange sie weiterarbeitet). Hat eine andere Sitzung mit der Umsetzung eines Issues begonnen (Label `in-arbeit:code`, Branch oder PR mit der Nummer), wird der Issue-Text nicht mehr umgeschrieben; Ergänzungen kommen als Kommentar. Dateien, die diese Sitzung erkennbar braucht, nicht gleichzeitig ändern; vor einem eigenen Änderungspaket mit `gh api repos/ploeffler/GhostWriter/compare/main...<branch>` nachsehen, welche Dateien ihr Branch berührt.
+
+**Allgemeine Skills ändern:** Die allgemeinen Skills (`ghostwriter`, `ghostwriter-lektorat`, `ghostwriter-buchgedaechtnis` und künftige) werden in [ploeffler/ghostwriter-skills](https://github.com/ploeffler/ghostwriter-skills) geändert, nie in der Kopie unter `.claude/skills/`. Reihenfolge: PR im Skill-Repository (mit Merge-Commit mergen, damit der Quellcommit erhalten bleibt), dann im Hauptrepository `python3 scripts/sync_skills.py --source <klon> --commit <sha>`; das aktualisiert Kopie und Prüfsummen in `ghostwriter-skills.yml`. Ein neuer allgemeiner Skill kommt zusätzlich in `NAMES` (`scripts/sync_skills.py`), in `ghostwriter-manifest.yml` unter `managed` und in die README-Tabelle des Skill-Repositorys; weitere Orte gibt es nicht: `library.py check-program` liest die allgemeinen Skills aus den Schlüsseln von `ghostwriter-skills.yml` (#584), die der Abgleich fortschreibt. Ein solcher Abgleich löst nur die Tests aus, die Skills lesen (#567).
+
+## Wiki-Aufbau
+
+Das veröffentlichte Wiki wird aus denselben Quellen erzeugt. Titel, globale Fußzeile, Sprachwechsel und Prüfungen sind in [Wiki-Gestaltung](WIKI-GESTALTUNG.md) und [Wiki appearance](WIKI-APPEARANCE.en.md) beschrieben. Der Aufbau veröffentlicht nichts automatisch.
+
+---
+
+<p align="right"><sub>Entwickelt mit Unterstützung von Claude (Anthropic) · <a href="https://claude.ai">claude.ai</a><br>Entwickelt mit Unterstützung von Codex (OpenAI)</sub>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/logo-dark.svg"><img src="../assets/logo.svg" alt="GhostWriter" height="22" align="absmiddle"></picture></p>

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ploeffler/GhostWriter/schemas/job.schema.json",
+  "title": "Auftrag der Hintergrund-Warteschlange (request-NNN.yml, #476/#480)",
+  "description": "Recherche: <kapitel>/research/<abschnitt>/request-NNN.yml bzw. matter/research/<teil>/request-NNN.yml; Arten ohne Abschnitt: jobs/request-NNN.yml. Abgearbeitet von scripts/jobs.py (Action „Recherche“).",
+  "type": "object",
+  "properties": {
+    "type": {"enum": ["research", "analysis", "colorize", "import", "chapter_review", "agent", "media"], "description": "Art; fehlt = research. analysis, colorize, import folgen mit #479, chapter_review (Rundumprüfung als Übergabe) mit #531"},
+    "section_id": {"type": "string", "minLength": 1, "description": "Recherche: Abschnitt bzw. Teil von Vor-/Nachspann"},
+    "question": {"type": "string", "description": "Recherche: Fragestellung; fehlt = aus Ziel und Kurzbeschreibung"},
+    "requested_at": {"type": "string", "description": "Zeitpunkt des Einreihens (ISO 8601); Reihenfolge nach der Buchreihenfolge"},
+    "requested_by": {"type": "string", "description": "Herkunft, z. B. chat, web-app, workflow_dispatch oder ein Name"},
+    "provider": {"type": "string", "description": "Anbieter für diesen Auftrag; fehlt = Einstellung für die Art"},
+    "model": {"type": "string"},
+    "priority": {"type": "boolean", "description": "vorgezogen (#478): läuft vor allen anderen; die Buchreihenfolge gilt nur unter gleichem Rang"},
+    "after": {"type": "string", "description": "erst nach diesem Auftrag (Pfad im Buch oder Dateiname); wartet, bis er erledigt oder fehlgeschlagen ist. Ringe und fehlende Ziele werden ignoriert"},
+    "not_before": {"type": "string", "description": "Startbedingung (#65): erst ab diesem Zeitpunkt (ISO 8601); der Auftrag bleibt bis dahin liegen"},
+    "when": {"enum": ["budget_free"], "description": "Startbedingung (#65): nur starten, wenn das KI-Budget des Monats nicht unter der Pausenschwelle liegt"},
+    "after_event": {"type": "string", "pattern": "^(chapter_approved(:ch-[a-z0-9-]+)?|edition_created|material_added)$", "description": "Startbedingung (#65): erst nach einem Ereignis (Kapitel abgeschlossen, Auflage erzeugt, Material eingebracht), gemessen am Stand beim Einreihen"},
+    "event_baseline": {"type": "object", "description": "Stand der Ereignis-Quellen beim Einreihen (edition, material); setzt jobs.py enqueue"},
+    "confirm_low_budget": {"type": "boolean", "description": "auch bei KI-Budget unter der Schwelle ausführen"},
+    "waiting": {"enum": ["budget"], "description": "wartet auf Bestätigung; mit confirm_low_budget: true läuft er wieder"},
+    "error": {"type": "string", "description": "fehlgeschlagen; läuft nicht erneut"},
+    "failed_at": {"type": "string"},
+    "analysis": {"type": "object", "description": "Felder der Art analysis (#479)"},
+    "colorize": {"type": "object", "description": "Felder der Art colorize (#479)"},
+    "import": {"type": "object", "description": "Felder der Art import (#479)"},
+    "chapter_review": {"type": "object", "description": "Felder der Art chapter_review (#531): chapters = Liste oder Text mit Kapitel-IDs/Nummern, leer oder all = alle"},
+    "media": {"type": "object", "description": "Felder der Art media (#701): model (fal.ai-Modell), prompt, input (Bilddatei im Buch), seed, params (Objekt), output (Ordner), confirm (ausdrückliche Bestätigung der Kosten, Pflicht), price_usd (geschätzter Preis je Aufruf), chapter, section, sections (Kostenzuordnung #755: kleinste Ebene, die den Auftrag umfasst)"},
+    "submitted": {"type": "object", "description": "Medien-Auftrag (#701): request_id und Zeitpunkt, sobald bei fal.ai gesendet; ein späterer Lauf holt nur ab und sendet nie erneut"},
+    "agent": {"type": "object", "description": "Felder der Art agent (#65): task (Aufgabe), kind (review | analysis | draft), criteria (Liste der Akzeptanzkriterien), scope (Bereich, z. B. Kapitel-IDs)"},
+    "handover": {"type": "object", "description": "Übergabe an die Sitzung (#531 Rundumprüfung, #65 Agent-Auftrag): der Auftrag wartet dann auf die Bearbeitung im Chat (jobs.py complete)"}
+  },
+  "allOf": [
+    {"if": {"properties": {"type": {"const": "research"}}}, "then": {"required": ["section_id"]}},
+    {"if": {"not": {"required": ["type"]}}, "then": {"required": ["section_id"]}}
+  ],
+  "additionalProperties": true
+}

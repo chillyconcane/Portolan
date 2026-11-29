@@ -1,0 +1,61 @@
+name: Probedruck
+
+# Baut einen Probedruck des aktuellen Stands: alle Kapitel und Abschnitte, auch
+# nicht freigegebene (mit Vermerk), offene Marker farbig hervorgehoben, Hinweis
+# „Probedruck – nicht zur Veröffentlichung“. Kein Tag, kein Release: Die Dateien
+# stehen 14 Tage als Download („Artifacts“) am Lauf bereit.
+# Gestartet aus dem Chat („Probedruck“ im Formular „Neue Auflage“, Aktion
+# edition.proof) oder unter Actions → Probedruck → Run workflow.
+
+on:
+  workflow_dispatch:
+    inputs:
+      formats:
+        description: 'Formate, kommagetrennt (pdf, pdf_print, booklet, cover, docx, epub); cover = Umschlag mit Hilfslinien'
+        required: false
+        default: 'pdf'
+      chapters:
+        description: 'Nur diese Kapitel, z. B. 1-4 oder 1,3 (leer = alle)'
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # Serie (#116): Standard-Branch, andere Bände und ihre Auflagen-Tags
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Abhängigkeiten
+        run: |
+          pip install pyyaml jsonschema python-docx
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends pandoc texlive-xetex texlive-latex-recommended \
+            texlive-latex-extra texlive-lang-german texlive-fonts-recommended fonts-texgyre lmodern poppler-utils qpdf >/dev/null
+
+      - name: Probedruck bauen
+        env:
+          FORMATS: ${{ inputs.formats }}
+          CHAPTERS: ${{ inputs.chapters }}
+          GHOSTWRITER_DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          python scripts/build_edition.py . --proof --out probedruck --commit "$GITHUB_SHA" --formats "${FORMATS:-pdf}" ${CHAPTERS:+--chapters "$CHAPTERS"}
+          {
+            echo "## Probedruck"
+            echo
+            echo "Stand \`${GITHUB_SHA:0:7}\` auf \`$GITHUB_REF_NAME\`. Download unten unter **Artifacts** (14 Tage)."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: probedruck
+          path: probedruck/*
+          retention-days: 14

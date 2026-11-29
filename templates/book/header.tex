@@ -1,0 +1,37 @@
+% GhostWriter: Zusätze für den PDF-Satz (pandoc --include-in-header)
+\usepackage{graphicx}% Kennzeichen zur KI-Angabe (#400)
+\usepackage[most]{tcolorbox}
+\newtcolorbox{gwmerkkasten}{
+  breakable, enhanced, colback=black!4, colframe=black!35, boxrule=0.4pt,
+  arc=1.5pt, left=8pt, right=8pt, top=6pt, bottom=6pt,
+  before skip=10pt, after skip=10pt,
+  title={\sffamily\bfseries\small Merkkasten}, coltitle=black, colbacktitle=black!10,
+  fonttitle=\sffamily\small, attach title to upper={\par\smallskip}, detach title,
+}
+\usepackage{microtype}
+\KOMAoptions{headings=normal}
+\setkomafont{disposition}{\normalfont\bfseries}
+\setkomafont{chapter}{\Large\bfseries}
+\RedeclareSectionCommand[beforeskip=0pt,afterskip=2\baselineskip]{chapter}
+\renewcommand*{\chapterformat}{}
+% Bilder (Medienplatzierung): nicht gleiten lassen, sondern genau an ihrer Stelle setzen.
+% So bleiben Überschrift, Bild, Bildunterschrift und Entwurfsvermerk beieinander, und Text
+% nach dem Bild rutscht nicht davor.
+\usepackage{float}
+\floatplacement{figure}{H}
+% Medienplatzierung (#54): links oder rechts mit Textumfluss (merkkasten.lua, Figure)
+\usepackage{wrapfig}
+\usepackage{needspace}
+\usepackage{booktabs}
+\renewcommand{\arraystretch}{1.15}
+% Probedruck: Marker und Statusvermerke (Span-Klassen gwmarker, gwstatus)
+\newcommand{\gwmarker}[1]{{\sffamily\small\bfseries\color{red!65!black}#1}}
+\newcommand{\gwstatus}[1]{{\sffamily\small\itshape\color{black!55}#1}}
+% Widmung (#57): eigene rechte Seite ohne Kopf und Seitenzahl, zentriert, kursiv
+\newenvironment{gwwidmung}{\cleardoubleemptypage\thispagestyle{empty}\null\vspace{0.22\textheight}\begin{center}\itshape}{\end{center}\cleardoubleemptypage}
+% „Manuskript ausgeben“ (#260): Kasten für Abschnitte ohne Text (Div geplant)
+\newtcolorbox{gwgeplant}{
+  breakable, enhanced, colback=black!2, colframe=black!30, boxrule=0.4pt, arc=1.5pt,
+  left=8pt, right=8pt, top=5pt, bottom=5pt, before skip=8pt, after skip=10pt,
+  fontupper=\small\sffamily, borderline west={2pt}{0pt}{black!45},
+}
