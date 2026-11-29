@@ -5,7 +5,7 @@
     "upstream": "ploeffler/GhostWriter:main",
     "ui_version": "0.82.0",
     "ui_commit": "24221312fd61db1c320755de29552a7ae8758bda",
-    "last_update": "2026-11-29T00:25:10Z",
+    "last_update": "2026-11-29T07:00:40Z",
     "skipped_workflows": []
   },
   "secret_names": [
@@ -35,8 +35,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-11-29T02:23:52Z",
-      "last_commit": "Buch übernommen aus der früheren Portolan-Bibliothek (Stand 29.11.2026, ohne Verlauf)",
+      "updated_at": "2026-11-29T07:00:47Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.7.0 (162180e)",
       "editions": [],
       "last_edition": null
     },
@@ -62,8 +62,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-11-29T02:23:52Z",
-      "last_commit": "Buch übernommen aus der früheren Portolan-Bibliothek (Stand 29.11.2026, ohne Verlauf)",
+      "updated_at": "2026-11-29T07:00:52Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.7.0 (162180e)",
       "editions": [],
       "last_edition": null
     },
@@ -89,8 +89,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-11-29T02:23:52Z",
-      "last_commit": "Buch übernommen aus der früheren Portolan-Bibliothek (Stand 29.11.2026, ohne Verlauf)",
+      "updated_at": "2026-11-29T07:00:56Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.7.0 (162180e)",
       "editions": [],
       "last_edition": null
     },
@@ -116,8 +116,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-11-29T02:23:52Z",
-      "last_commit": "Buch übernommen aus der früheren Portolan-Bibliothek (Stand 29.11.2026, ohne Verlauf)",
+      "updated_at": "2026-11-29T07:01:01Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.7.0 (162180e)",
       "editions": [],
       "last_edition": null
     }
