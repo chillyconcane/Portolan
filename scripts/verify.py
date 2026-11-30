@@ -49,11 +49,21 @@ def tail(text, n=3):
     return ' / '.join(lines[-n:])[:300]
 
 
+def tests_note(out):
+    """Hinweis zur Zeile „Tests“: Zahl der Tests, dazu übersprungene mit den häufigsten Gründen (#856)."""
+    import run_tests
+    m = re.search(r'Ran (\d+) tests', out)
+    reasons = run_tests.skipped(out)
+    note = f'{m.group(1)} Tests' if m else ''
+    if sum(reasons.values()):
+        note += f', {sum(reasons.values())} übersprungen (' + '; '.join(f'{n} × {r}' for r, n in reasons.most_common(3)) + ')'
+    return note
+
+
 def step_tests(args):
     env = dict(os.environ, GITHUB_REPOSITORY=os.environ.get('GITHUB_REPOSITORY', 'ploeffler/GhostWriter'))
-    code, out = run([PY, '-m', 'unittest', 'discover', '-s', 'tests', '-p', 'test_*.py'], env)
-    m = re.search(r'Ran (\d+) tests', out)
-    return ('ok' if code == 0 else 'fail'), (f'{m.group(1)} Tests' if m else '') + ('' if code == 0 else f': {tail(out)}')
+    code, out = run([PY, '-m', 'unittest', 'discover', '-v', '-s', 'tests', '-p', 'test_*.py'], env)
+    return ('ok' if code == 0 else 'fail'), tests_note(out) + ('' if code == 0 else f': {tail(out)}')
 
 
 def step_docs(args):
@@ -160,7 +170,7 @@ def report(args, results):
         out.append(f'- Ausgelassen: {", ".join(skipped)}')
     if args.abnahme in ('nicht durchgeführt', 'fehlgeschlagen'):
         out.append('- Abnahme in einer echten Bibliothek steht aus; grüne Tests ersetzen sie nicht')
-    out.append('- Doku-Checkliste (docs/DOKUMENTATION-PFLEGE.md, „Prüfbericht vor dem Pull Request“) von Hand abhaken')
+    out.append('- Nötige Dokuänderungen für das nächste Release im PR vormerken; Doku-Checkliste erst beim Release abarbeiten (docs/DOKUMENTATION-PFLEGE.md)')
     return '\n'.join(out) + '\n', ready
 
 
