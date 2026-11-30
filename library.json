@@ -1,12 +1,15 @@
 {
   "format": 1,
   "program": {
-    "version": "1.7.0",
+    "version": "1.7.2",
     "upstream": "ploeffler/GhostWriter:main",
     "ui_version": "0.82.0",
     "ui_commit": "24221312fd61db1c320755de29552a7ae8758bda",
-    "last_update": "2026-11-29T07:00:40Z",
-    "skipped_workflows": []
+    "last_update": "2026-11-30T07:27:46Z",
+    "skipped_workflows": [
+      ".github/workflows/research.yml",
+      ".github/workflows/validate.yml"
+    ]
   },
   "secret_names": [
     "GEMINI_API_KEY",
@@ -35,8 +38,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-11-29T07:00:47Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.7.0 (162180e)",
+      "updated_at": "2026-11-30T07:27:52Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.7.2 (3606378)",
       "editions": [],
       "last_edition": null
     },
@@ -89,8 +92,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-11-29T07:00:52Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.7.0 (162180e)",
+      "updated_at": "2026-11-30T07:28:01Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.7.2 (3606378)",
       "editions": [],
       "last_edition": null
     },
@@ -116,8 +119,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-11-29T07:00:56Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.7.0 (162180e)",
+      "updated_at": "2026-11-30T07:28:05Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.7.2 (3606378)",
       "editions": [],
       "last_edition": null
     },
@@ -143,8 +146,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-11-29T07:01:01Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.7.0 (162180e)",
+      "updated_at": "2026-11-30T07:28:11Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.7.2 (3606378)",
       "editions": [],
       "last_edition": null
     }
