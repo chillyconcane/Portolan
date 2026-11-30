@@ -154,14 +154,20 @@ When you open the web app (`https://ploeffler.github.io/GhostWriter/app/`) in a 
 2. **GitHub account:** a token always belongs to the account currently signed in on github.com. Check it with the link. If you enter the account you want to work with, the app detects a wrong account in the next step by itself.
 3. **Create a token:** link to the form for a fine-grained token, the required permissions as a list (Contents and Pull requests read and write, Actions optional for runs). After pasting, the app checks the token and shows “Signed in as …” with the avatar. Only then is it saved, in this browser only. Wrong account: the token is not saved or is deleted again, and you return to step 2.
 4. **Choose a library:** the app searches the repositories the token reaches (at most 60) and offers only those with GhostWriter content (`library.json` or `ghostwriter-index.json`). Without a match it explains how to create a library or extend the token's access; you can also enter `owner/repo` by hand.
-5. **Check what works:** the token's permissions on the chosen repository and what this device can do (write offline, install the app, voice note, in-browser model …), plus “Install the app” when the browser offers it. Write access for change packages only shows on the first save.
+5. **Check what works:** the token's permissions on the chosen repository and what this device can do (write offline, install the app, voice note, in-browser model …), plus “Install the app” when the browser offers it. For “Modell im Browser” (in-browser model) the app checks the memory before the download and says so when the model does not work on this device; then use the chat with GhostWriter or a computer. Write access for change packages only shows on the first save.
 6. **Done:** opens the bookshelf.
 
 Every step can be skipped; “End setup” goes to the previous start page. Only what you click is saved (language, checked token, chosen library). Restart: **Settings › Connections › Einrichtung erneut starten** or **Geführte Einrichtung starten** on the start page. Not yet validated on a real device.
 
+## Updating the web app
+
+Under **Settings › Version**, “Version dieser App” also shows the build identifier. **Auf Updates prüfen** checks immediately. The app also checks at startup and when you return to it, at most every 30 minutes. When an update is ready, a bar offers **Jetzt aktualisieren** and **Später**. The app reloads only after you click; save a changed section first. It tries to upload pending changes first. If entries remain offline in the outbox, the app asks before reloading; they stay on this device.
+
+Under **Settings › Storage**, **App-Hülle neu laden** asks before refreshing only the app files and service worker. Your token, outbox, offline store and downloaded models remain. The first move from an older app version may still need one extra reload.
+
 ## Manuscript editor in the web app
 
-The section page provides a Markdown editor with formatting buttons and a preview. GhostWriter still handles saving and editing locks. The preview shows no images and does not represent book typesetting. Add `?editor=text` to the app URL to use the plain text area. Save before switching sections. A real mobile keyboard and saving in a real book have not yet been practically validated.
+The section page provides a Markdown editor with formatting buttons and a preview. Editing remains in Markdown source: headings use normal text size, syntax markers are visually subdued but remain visible, and GhostWriter markers stay readable. “Preview” shows the formatted text. GhostWriter still handles saving and editing locks. The preview shows no images and does not represent book typesetting. Add `?editor=text` to the app URL to use the plain text area. Save before switching sections. A real mobile keyboard and saving in a real book have not yet been practically validated.
 
 
 ---
