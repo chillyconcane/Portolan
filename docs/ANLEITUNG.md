@@ -162,14 +162,20 @@ cover:
 2. **GitHub-Konto:** Ein Token gehört immer dem Konto, das auf github.com gerade angemeldet ist. Prüfe das über den Link. Trägst du das Konto ein, mit dem du arbeiten willst, erkennt die App ein falsches Konto im nächsten Schritt von selbst.
 3. **Token anlegen:** Link zum Formular für einen Fine-grained Token, die nötigen Rechte als Liste (Contents und Pull requests mit Lesen und Schreiben, Actions optional für Läufe). Nach dem Einfügen prüft die App den Token und zeigt „Angemeldet als …“ mit Bild. Erst dann wird er gespeichert, nur in diesem Browser. Falsches Konto: Der Token wird nicht gespeichert bzw. wieder gelöscht, und du kommst zurück zu Schritt 2.
 4. **Bibliothek wählen:** Die App durchsucht die Repositories, die der Token erreicht (höchstens 60), und bietet nur die mit GhostWriter-Inhalt an (`library.json` oder `ghostwriter-index.json`). Gibt es keinen Treffer, erklärt sie, wie du eine Bibliothek anlegst oder den Zugriff des Tokens erweiterst; du kannst `owner/repo` auch von Hand eintragen.
-5. **Prüfen, was geht:** Rechte des Tokens am gewählten Repository und was dieses Gerät kann (ohne Netz schreiben, App installieren, Sprachnotiz, Modell im Browser …), dazu „App installieren“, wenn der Browser das anbietet. Das Schreibrecht für Änderungspakete zeigt sich erst beim ersten Speichern.
+5. **Prüfen, was geht:** Rechte des Tokens am gewählten Repository und was dieses Gerät kann (ohne Netz schreiben, App installieren, Sprachnotiz, Modell im Browser …), dazu „App installieren“, wenn der Browser das anbietet. Bei „Modell im Browser“ prüft die App den Arbeitsspeicher schon vor dem Download und sagt bei zu wenig Speicher, dass das Modell auf diesem Gerät nicht geht; dann hilft der Chat mit GhostWriter oder ein Rechner. Das Schreibrecht für Änderungspakete zeigt sich erst beim ersten Speichern.
 6. **Fertig:** öffnet das Bücherregal.
 
 Jeder Schritt lässt sich überspringen, „Einrichtung beenden“ führt zur bisherigen Startseite. Gespeichert wird nur, was du anklickst (Sprache, geprüfter Token, gewählte Bibliothek). Erneut starten: **Einstellungen › Verbindungen › Einrichtung erneut starten** oder auf der Startseite **Geführte Einrichtung starten**. Noch nicht am echten Gerät abgenommen.
 
+## Web-App aktualisieren
+
+Unter **Einstellungen › Version** zeigt „Version dieser App“ auch die Baukennung. **Auf Updates prüfen** fragt sofort nach einer neuen Fassung. Beim Start und wenn du zur App zurückkehrst, geschieht das automatisch, höchstens alle 30 Minuten. Ist ein Update bereit, erscheint eine Leiste mit **Jetzt aktualisieren** und **Später**. Die App startet nur nach deinem Klick neu; ein geänderter Abschnitt muss vorher gespeichert werden. Nicht hochgeladene Einträge versucht sie zuerst hochzuladen. Bleiben Einträge offline in der Outbox, fragt die App vor dem Neuladen; sie bleiben auf dem Gerät erhalten.
+
+In **Einstellungen › Speicher** zeigt **App-Hülle neu laden** eine Rückfrage und lädt nur App-Dateien und Service Worker neu. Token, Outbox, Offline-Bestand und heruntergeladene Modelle bleiben erhalten. Beim ersten Wechsel von einer älteren Fassung kann einmalig noch ein zweites Neuladen nötig sein.
+
 ## Manuskript-Editor in der Web-App
 
-Auf der Abschnittsseite steht ein Markdown-Editor mit Formatierknöpfen und Vorschau. Speichern und Schreibsperren bleiben bei GhostWriter. Die Vorschau zeigt keine Bilder und entspricht nicht dem Buchsatz. Mit `?editor=text` in der App-Adresse bleibt das einfache Textfeld verfügbar. Vor einem Abschnittswechsel speichern. Echte Handy-Tastatur und Speichern in einem echten Buch sind noch nicht praktisch abgenommen.
+Auf der Abschnittsseite steht ein Markdown-Editor mit Formatierknöpfen und Vorschau. Bearbeitet wird der Markdown-Quelltext: Überschriften bleiben in normaler Textgröße, Syntaxzeichen sind dezent abgeschwächt und GhostWriter-Marker bleiben lesbar. „Vorschau“ zeigt den formatierten Text. Speichern und Schreibsperren bleiben bei GhostWriter. Die Vorschau zeigt keine Bilder und entspricht nicht dem Buchsatz. Mit `?editor=text` in der App-Adresse bleibt das einfache Textfeld verfügbar. Vor einem Abschnittswechsel speichern. Echte Handy-Tastatur und Speichern in einem echten Buch sind noch nicht praktisch abgenommen.
 
 
 ---
