@@ -212,10 +212,10 @@
       "data_version": 0,
       "migration_pending": true,
       "auto_merge": false,
-      "sections_translated": 0,
+      "sections_translated": 1,
       "pending": 0,
-      "updated_at": "2026-12-01T14:19:10Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-01T14:19:23Z",
+      "last_commit": "Testbuch-en: Abschnitt 2.4 übersetzt",
       "editions": [],
       "last_edition": null
     }
