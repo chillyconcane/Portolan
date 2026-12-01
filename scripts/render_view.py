@@ -366,6 +366,18 @@ def view_message(key, **values):
     return translate(key, UI.get('language', 'de'), **values)
 
 
+def ui_text(prog):
+    """Zeile „ghostwriter-ui <Version> · Commit <…> · ghostwriter-skills <Version>“; weicht eine davon von der Programmversion ab
+    (Stand zwischen zwei Releases, -dev.N), steht dahinter „Entwicklungsstand“ (#837)."""
+    parts = [view_message('view.data.ui_version_commit', p_a=prog.get('ui_version') or '?', p_b=(prog.get('ui_commit') or '')[:7])]
+    if prog.get('skills_version'):
+        parts.append(view_message('view.data.skills_version', p_a=prog['skills_version']))
+    version = prog.get('version') or ''
+    if version and any(v and v != version for v in (prog.get('ui_version'), prog.get('skills_version'))):
+        parts.append(view_message('view.data.development_state'))
+    return ' · '.join(parts)
+
+
 def view_status(code):
     if UI.get('language') == 'en':
         try:
@@ -2034,6 +2046,16 @@ def research_queue_values(base):
     return {'RESEARCH_QUEUE_AVAILABLE': 'true', 'RESEARCH_QUEUE_TEXT': text}
 
 
+def plugin_section_view(base, config, section_id):
+    """Ansicht eines eingeschalteten Plugins für einen Abschnitt (Art views, Q29, #815) oder None (dann gilt die normale Ansicht).
+    Das Plugin ändert nichts an Freigaben und Aktionen; die Widget-Vorlage dafür liegt in ghostwriter-ui, bis dahin nur die Textfassung."""
+    try:
+        import plugins
+        return plugins.section_view(base, section_id, (config.get('project') or {}).get('language') or 'de')
+    except (ImportError, OSError, ValueError):
+        return None
+
+
 def section_view(base, config, args, cnum, snum):
     p = config['project']
     ch = config['structure']['chapters'][cnum - 1]
@@ -2097,6 +2119,13 @@ def section_view(base, config, args, cnum, snum):
         if hints:
             lines += [f'**Sprachliche Hinweise ({len(hints)})** – nur zur Durchsicht, der Text bleibt unverändert'] + \
                      [f'- {h["H_KIND_TEXT"]}: {h["H_TEXT"]}' + (f' („{h["H_QUOTE"]}“)' if h['H_QUOTE'] else '') for h in hints] + ['']
+        plugin_view = plugin_section_view(base, config, s['id'])   # Ansicht eines Plugins (Art views, Q29): nur wenn der Abschnitt dessen Daten trägt
+        if plugin_view:
+            lines += [f'**🧩 {plugin_view["title"]}** · Plugin {plugin_view["plugin"]}', '']
+            for item in plugin_view['items']:
+                lines += [f'- **{item["title"]}**: ' + item['text'].strip().replace('\n', '\n  ')] if plugin_view['layout'] == 'tiles' \
+                    else [f'#### {item["title"]}', '', item['text'].strip(), '']
+            lines += ['']
         if getattr(args, 'no_manuscript', False):   # Lesefassung kommt als Datei mit (#289)
             lines += ['Manuskript: in der Lesefassung ' + f'`Abschnitt-{cnum}.{snum}-…md`' + ' neben dieser Ansicht.', '']
         else:
@@ -2653,6 +2682,8 @@ def providers_edit_view(base, config, args):
                 parts.append(view_message('view.providers_edit.model', p_a=s["SERVICE_MODEL"] or view_message('view.providers_edit.default')))
                 if s['SERVICE_ACCESS'] == 'app':
                     parts.append(view_message('view.providers_edit.connected_to_github') if s['SERVICE_GITHUB'] else view_message('view.providers_edit.not_connected_to_github'))
+            if (settings.get(s['SERVICE_ID']) or {}).get('tier') == 'free':   # #836
+                parts.append(view_message('view.providers_edit.free_tier'))
             if s['SERVICE_PLAN']:
                 parts.append(view_message('view.providers_edit.plan', p_a=s["SERVICE_PLAN"]))
             if s['SERVICE_COST']:
@@ -2661,6 +2692,10 @@ def providers_edit_view(base, config, args):
                 parts.append(s['SERVICE_MEMO'])
             return ' · '.join(parts)
         lines += [f'- `{s["SERVICE_ID"]}` {s["SERVICE_NAME"]}: {summary(s)}' for s in mine] or [view_message('view.providers_edit.none_added_yet_until_then_the_current')]
+        research = ap.get('research') or {}
+        keyless = any(((research.get('search_options') or {}).get(t) or {}).get('keyless') is True for t in research.get('search_tools') or [])
+        if keyless or any((settings.get(s['SERVICE_ID']) or {}).get('tier') == 'free' for s in mine):   # #836: Hinweis zur Datennutzung
+            lines += ['', view_message('view.providers_edit.free_data_notice')]
         lines += ['', view_message('view.providers_edit.task_service'), '|---|---|']
         lines += [f'| {r["ROLE_LABEL"]} | {names.get(r["ROLE_VALUE"], r["ROLE_VALUE"])} |' for r in roles]
         lines += ['', view_message('view.providers_edit.details_summary_add_more_services_summary'), '']
@@ -3266,10 +3301,12 @@ def book_row(b):
             'BOOK_PENDING_TEXT': f'{plural(b["pending"], "Änderung", "Änderungen")} offen' if b.get('pending') else '',
             'BOOK_UPDATED_TEXT': f'{"zuletzt geändert" if ready else "angelegt"} am {de_date(b.get("updated_at"))}' if b.get('updated_at') else '',
             'BOOK_JOBS_TEXT': jobs_text(b.get('jobs')),
+            'BOOK_TRANSLATED_TEXT': (f'{b["sections_translated"]} von {st} übersetzt' if st else '') if b.get('translation_of') and 'sections_translated' in b else '',
             'BOOK_CHECKOUT_TEXT': ' · '.join(c['text'] for c in b.get('checkouts') or [])}
 
     if UI.get('language') == 'en':
         result.update({
+            'BOOK_TRANSLATED_TEXT': (view_message('book.translated', done=b['sections_translated'], total=st) if st else '') if b.get('translation_of') and 'sections_translated' in b else '',
             'BOOK_TITLE': b['title'] or b['title_short'] or view_message('book.untitled'),
             'BOOK_STATE_TEXT': view_message('book.ready') if ready else view_message('book.setup'),
             'BOOK_PROGRESS_TEXT': view_message('book.progress', approved=sa, total=st,
@@ -3390,6 +3427,7 @@ def library_view(base, config, args):
                     out.append(f'| | {label} | | | | |')
                 vol = f'{r["BOOK_VOLUME_TEXT"]}: ' if r['BOOK_VOLUME_TEXT'] else ''
                 out.append(f'| {i} | {vol}**{r["BOOK_TITLE"]}** ({r["BOOK_TITLE_SHORT"]}){" · ⏳ " + r["BOOK_PENDING_TEXT"] if r["BOOK_PENDING_TEXT"] else ""}'
+                           f'{" · 🌐 " + r["BOOK_TRANSLATED_TEXT"] if r.get("BOOK_TRANSLATED_TEXT") else ""}'
                            f'{" · 📋 " + r["BOOK_JOBS_TEXT"] if r["BOOK_JOBS_TEXT"] else ""}'
                            f'{" · 🔒 " + r["BOOK_CHECKOUT_TEXT"] if r.get("BOOK_CHECKOUT_TEXT") else ""} | '
                            f'{"✅ eingerichtet" if r["BOOK_STATE"] == "ready" else "🚧 im Aufbau"} | {progress_bar(r["BOOK_APPROVED_SECTION_COUNT"], r["BOOK_SECTION_COUNT"])} {r["BOOK_PROGRESS_TEXT"]} | {r["BOOK_EDITION_TEXT"]} | {r["BOOK_COST"]} |')
@@ -4394,7 +4432,7 @@ def data_view(base, config, args):
         'PROGRAM_LAST_UPDATE_TEXT': view_message('view.data.last_update_run_on', p_a=de_datetime_plus(prog["last_update"])) if prog.get('last_update') else view_message('view.data.no_update_run_yet'),
         'PROGRAM_SKIPPED_TEXT': (view_message('view.data.workflow_files_skipped_ghostwriter_update_token_secret') + ', '.join(prog['skipped_workflows']))
                                 if prog.get('skipped_workflows') else '',
-        'UI_TEXT': f'ghostwriter-ui {prog.get("ui_version") or "?"} · Commit {(prog.get("ui_commit") or "")[:7]}',
+        'UI_TEXT': ui_text(prog),
         'GITHUB_KNOWN': known,
         'CLEANUP_URL': f'https://github.com/{args.repo}/actions/workflows/cleanup.yml',
         'TASKS_URL': f'https://github.com/{args.repo}/issues?q=is%3Aissue+is%3Aopen+L%C3%B6schaufgaben',

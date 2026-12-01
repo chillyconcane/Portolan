@@ -248,6 +248,21 @@ def check_project(project_dir):
     if config.get('plugins') or (base / 'plugins').is_dir():   # Plugins (ghostwriter-plugins#2)
         import plugins
         errors += [f'{base}/{e}' for e in plugins.book_problems(base, config)[0]]
+        errors += [f'{base}/{e}' for e in plugins.run_checks(base, config, 'project')[0]]   # zusätzliche Prüfungen (Q28): nur anhängen
+
+    import sources   # Quellenverzeichnis, Belege und Zitate auf Buch, Serie, Bibliothek (#789)
+    try:
+        errors += [f'{base}/{e}' for e in sources.problems(base, config)[0]]
+        errors += [f'{base}/{e}' for e in sources.manuscript_problems(base, config)[0]]
+        if (config.get('sources') or {}).get('enabled') is True:   # Zitate im Buchsatz (#789, Q25): Stil, Sprache, Ebenen
+            import citations
+            errors += [f'{base}/{e}' for e in citations.problems(base, config)[0]]
+    except sources.LevelError as error:
+        errors.append(f'{base}/{error}')
+    import place_refs   # Ortsverweise [](ort:…) (Q33): unbekannter Ort, mehrere Orte je Unterabschnitt
+    errors += [f'{base}/{e}' for e in place_refs.problems(base, config)]
+    import blocks   # Bausteine im Text (Q27, #791): Name, Form und Attribute prüfen (ohne Bausteine im Text nichts zu tun)
+    errors += [f'{base}/{e}' for e in blocks.problems(base, config)[0]]
 
     if (base / 'checkouts.yml').is_file():   # Bereiche zum Gegenlesen (#572)
         import checkout
@@ -445,6 +460,10 @@ def check_project(project_dir):
                 errors.append(f'{meta_path}: section_id {meta["section_id"]} statt {target["id"]} (Ordner)')
             if not (d / meta['file']).is_file():
                 errors.append(f'{d / meta["file"]}: fehlt')
+            if meta.get('places'):   # Orte auf dem Bild (#748): müssen in story/places.yml stehen
+                import place_refs
+                known = place_refs.load_places(base)
+                errors += [f'{meta_path}: Ort „{pid}“ gibt es nicht in story/places.yml' for pid in meta['places'] if pid not in known]
             if meta.get('original_file'):
                 from media_policy import safe_destination
                 try:
@@ -688,10 +707,31 @@ def plugin_warnings(project_dir):
         config = yaml.safe_load((base / 'ghostwriter.yml').read_text(encoding='utf-8')) or {}
     except (OSError, yaml.YAMLError):
         return []
-    if not (isinstance(config, dict) and (config.get('plugins') or (base / 'plugins').is_dir())):
+    hints = []
+    if isinstance(config, dict) and (config.get('plugins') or (base / 'plugins').is_dir()):
+        import plugins
+        hints = plugins.book_problems(base, config)[1] + plugins.run_checks(base, config, 'project')[1]
+    try:
+        import blocks   # Bausteine im Text (Q27): unbekannte Bausteine, ausgeschaltete Plugins
+        hints += blocks.problems(base, config)[1]
+    except Exception:   # noqa: BLE001 - Hinweise dürfen die Prüfung nie stören
+        pass
+    return hints
+
+
+def sources_warnings(project_dir):
+    """Hinweise ohne Fehler (#789): dieselbe Quelle auf mehreren Ebenen, `@wort` ohne `src-` im Manuskript."""
+    base = Path(project_dir)
+    try:
+        import sources
+        config = yaml.safe_load((base / 'ghostwriter.yml').read_text(encoding='utf-8')) or {}
+        hints = sources.problems(base, config)[1] + sources.manuscript_problems(base, config)[1]
+        if (config.get('sources') or {}).get('enabled') is True:
+            import citations
+            hints += citations.problems(base, config)[1]
+        return hints
+    except Exception:   # noqa: BLE001 - Hinweise dürfen die Prüfung nie stören
         return []
-    import plugins
-    return plugins.book_problems(base, config)[1]
 
 
 def image_warnings(project_dir):
@@ -750,6 +790,8 @@ def main(argv):
         for w in position_warnings(project_dir):
             print(f'  ⚠ {w}')
         for w in plugin_warnings(project_dir):
+            print(f'  ⚠ {w}')
+        for w in sources_warnings(project_dir):
             print(f'  ⚠ {w}')
     return 1 if failed else 0
 

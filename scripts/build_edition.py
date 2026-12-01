@@ -90,8 +90,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from assemble import (book_body, book_parts, chapter_selection, find_chapter, manuscript_overview,  # noqa: E402
                       matter_notes, matter_parts, metadata, problems, resolve_images, selection_text)
 from render_view import load, tag_slug  # noqa: E402
+from library import tag_suffix  # noqa: E402
 import ai_disclosure  # noqa: E402
+import blocks  # noqa: E402
 import build_cover  # noqa: E402
+import citations  # noqa: E402
 
 PAGE = {  # Breite, Höhe in mm
     'a5': (148, 210), '12x19': (120, 190), '13.5x21.5': (135, 215), 'a4': (210, 297)}
@@ -636,13 +639,16 @@ def make_reference_docx(path, ts):
 
 def render(base, config, ts, meta, common_meta, imprint, body, body_pdf, dedication, out, tag, formats, proof=False,
            proof_note='', date='', series_line='', ser=None, extra_tex='', top_level='chapter',
-           footer_label='Probedruck', commit='', front_cover=None, badge=None):
+           footer_label='Probedruck', commit='', front_cover=None, badge=None, cite_refs=None, cite_bib=None, blocks_ctx=None):
     """Setzt die Formate (pdf, pdf_print, booklet, cover, epub, docx) aus fertigem Markdown; gibt die Dateien zurück.
     Gemeinsam für Auflagen und den Sammelband (scripts/build_omnibus.py, #116).
     front_cover (#324): None, 'proof' oder 'always' – die Vorderseite samt Leerseite kommt vor das Bildschirm-PDF;
     bei 'always' ohne hinterlegte Vorderseite ein Hinweis. Im Probedruck verhindert ein Fehler der Vorderseite
     den Bau nicht (Warnung), in einer Auflage bricht er ab.
-    badge (#400): (Pfad, Alternativtext) des Kennzeichens zur KI-Angabe unter dem Impressum oder None."""
+    badge (#400): (Pfad, Alternativtext) des Kennzeichens zur KI-Angabe unter dem Impressum oder None.
+    cite_refs (#789): Quellen für Zitate und Fußnoten (scripts/citations.py) oder None = Quellenfunktion aus; dann bleibt die
+    pandoc-Befehlszeile unverändert. blocks_ctx (Q27, #791): blocks.context(...) – Plugin-Bausteine und Satz-Hooks vor pandoc (und damit vor
+    --citeproc); ohne Bausteine und Hooks bleibt der Text unverändert. cite_bib: Einstellungen des Literaturverzeichnisses (citations.bibliography_settings)."""
     fonts = FONTS.get(ts['font'], FONTS['serif'])
     w, h = PAGE.get(ts['page_size'], PAGE['a5'])
     results = []
@@ -697,6 +703,8 @@ def render(base, config, ts, meta, common_meta, imprint, body, body_pdf, dedicat
                 target = tmp / 'innenteil-bildschirm.pdf'
             cmd = ['pandoc', '--from', 'markdown+smart', '--lua-filter', str(BOOK / 'merkkasten.lua'),
                    f'--top-level-division={top_level}', '-o', str(target)]
+            if cite_refs is not None:   # Zitate (#789): nach den Bausteinen, Zitat-Schutz vor citeproc
+                cmd += citations.pandoc_args(cite_refs, common_meta.get('lang'), tmp, cite_bib)
             if ts.get('toc'):
                 cmd += ['--toc', f'--toc-depth={int(ts.get("toc_depth", 1))}']
             # Glossar-Verweise (#107): Kennzeichnung; im Druck-PDF ohne Link
@@ -791,6 +799,10 @@ def render(base, config, ts, meta, common_meta, imprint, body, body_pdf, dedicat
                     ref = tmp / 'reference.docx'
                     make_reference_docx(ref, ts)
                     cmd += ['--reference-doc', str(ref)]
+            if blocks_ctx:   # Plugin-Bausteine und Hooks (Q27): vor pandoc, damit ein Baustein auch Zitate erzeugen kann
+                src, block_notes = blocks.expand(src, fmt, blocks_ctx)
+                for note in block_notes:
+                    print(f'ⓘ {note}')
             src_path = write(f'book-{fmt}.md', '---\n' + yaml.safe_dump(m, allow_unicode=True, sort_keys=False) + '---\n\n' + src)
             run(cmd + [str(src_path)], cwd=tmp)
             if fmt == 'docx':   # Medienplatzierung (#54): Lage und Textumfluss im DOCX nachsetzen
@@ -819,9 +831,10 @@ def render(base, config, ts, meta, common_meta, imprint, body, body_pdf, dedicat
     return results
 
 
-def preview_tag(short, n):
-    """Tag einer Vorabfassung (#348): <kurztitel-slug>-vorab-N; zählt nie als Auflage (-auflage-N)."""
-    return f'{tag_slug(short)}-vorab-{n}'
+def preview_tag(short, n, suffix=''):
+    """Tag einer Vorabfassung (#348): <kurztitel-slug>-vorab-N; zählt nie als Auflage (-auflage-N).
+    suffix: Sprachkürzel einer Übersetzung (render_view.tag_suffix, #845)."""
+    return f'{tag_slug(short)}{suffix}-vorab-{n}'
 
 
 def draft_note(body):
@@ -919,20 +932,21 @@ def main(argv):
     wf = yaml.safe_load((ROOT / 'workflow.yml').read_text(encoding='utf-8'))['book_releases']
     short = config['project'].get('title_short') or meta['title']
     release_name = wf['name_pattern'].format(title_short=short, edition=args.edition)
-    tag = wf['tag_pattern'].format(title_short_slug=tag_slug(short), edition=args.edition)
+    suffix = tag_suffix(config['project'])
+    tag = wf['tag_pattern'].format(title_short_slug=tag_slug(short) + suffix, edition=args.edition)
     proof_note = ''
     shown = f'{args.date[8:10]}.{args.date[5:7]}.{args.date[:4]}'
     if args.manuscript:
-        tag = f'{tag_slug(short)}-manuskript-{args.date}' + (f'-kapitel-{only}' if only else '')
+        tag = f'{tag_slug(short)}{suffix}-manuskript-{args.date}' + (f'-kapitel-{only}' if only else '')
         release_name = f'{short} – Manuskript vom {shown}' + (f' (Kapitel {only})' if only else '')
         proof_note = (f'Manuskript (Arbeitsstand) vom {shown} – nicht zur Veröffentlichung. '
                       'Abschnitte ohne Text erscheinen als „Geplant“ mit dem geplanten Inhalt in Stichworten.')
     elif args.preview:
-        tag = preview_tag(short, args.preview)
+        tag = preview_tag(short, args.preview, suffix)
         release_name = f'{short} – Vorabfassung {args.preview}'
         proof_note = f'Vorabfassung {args.preview} vom {shown} – nicht zur Veröffentlichung.'
     elif args.proof:
-        tag = f'{tag_slug(short)}-probedruck-{args.date}'
+        tag = f'{tag_slug(short)}{suffix}-probedruck-{args.date}'
         release_name = f'{short} – Probedruck vom {args.date[8:10]}.{args.date[5:7]}.{args.date[:4]}'
         proof_note = f'Probedruck vom {args.date[8:10]}.{args.date[5:7]}.{args.date[:4]} – nicht zur Veröffentlichung.'
     if chosen:   # Kapitelauswahl (#413): im Vermerk und im Release-Namen nennen
@@ -945,13 +959,15 @@ def main(argv):
     disc = ai_disclosure.for_book(config)   # KI-Angabe (#78): (Ort, Wortlaut) oder None
     in_body = disc if disc and disc[0] != 'imprint' else None
     overview = manuscript_overview(base, config, only, args.date, args.commit)[0] + '\n' if args.manuscript else ''
-    body, used_images = resolve_images(base, config, overview + book_body(parts, matter, in_body), args.proof)
+    cited_text = '\n'.join([p[2] for p in parts] + [m[2] for m in matter if m[2]])   # Literaturverzeichnis (Q26): nur mit Zitaten
+    bib = citations.bibliography_markdown(config, cited_text, meta.get('lang'))
+    body, used_images = resolve_images(base, config, overview + book_body(parts, matter, in_body, bib), args.proof)
     if args.proof and not args.manuscript:   # #348: nur nennen, was es im Stand wirklich gibt
         proof_note = (proof_note + ' ' + draft_note(body)).strip()
     # PDF: Widmung vor dem Inhaltsverzeichnis (include-before), daher dort ohne Widmung im Text
     dedication = ''.join(m[2] for m in matter if m[1]['kind'] == 'dedication' and m[2])
     body_pdf = resolve_images(base, config, overview + book_body(parts, [m for m in matter if m[1]['kind'] != 'dedication'],
-                                                                 in_body), args.proof)[0]
+                                                                 in_body, bib), args.proof)[0]
     for note in image_notes(used_images, ts, [f.strip() for f in str(args.formats or "").split(",")]):
         print(f'ⓘ {note}')
     imprint = imprint_markdown(meta, release_name, args.commit, config.get('publication'))
@@ -985,7 +1001,9 @@ def main(argv):
     results = render(base, config, ts, meta, common_meta, imprint, body, body_pdf, dedication, out, tag, args.formats,
                      args.proof, proof_note, args.date, series_line, ser,
                      footer_label=label if args.proof else 'Probedruck', commit=args.commit,
-                     front_cover=front_cover, badge=ai_disclosure.badge(config) if disc_lines else None)
+                     front_cover=front_cover, badge=ai_disclosure.badge(config) if disc_lines else None,
+                     cite_refs=citations.refs_for_book(base, config), cite_bib=citations.bibliography_settings(config),
+                     blocks_ctx=blocks.context(base, config, meta.get('lang')))
 
     if not args.proof:
         try:
