@@ -777,6 +777,9 @@
   "view.data.unknown_without_a_github_query": "unknown (without a GitHub query)",
   "view.data.not_queried": "not queried",
   "view.data.ghostwriter_upstream_repository": "GhostWriter {p_a} · Upstream repository {p_b}",
+  "view.data.ui_version_commit": "ghostwriter-ui {p_a} · commit {p_b}",
+  "view.data.skills_version": "ghostwriter-skills {p_a}",
+  "view.data.development_state": "development state",
   "view.data.workflow_files_skipped_ghostwriter_update_token_secret": "Workflow files skipped (GHOSTWRITER_UPDATE_TOKEN secret missing): ",
   "view.data.visibility_unknown": "visibility unknown",
   "view.data.branch_count_unknown": "branch count unknown",
@@ -1072,6 +1075,7 @@
   "import.keep_forever": "indefinitely",
   "import.original_notice": "Original notice",
   "update.behind_one": "{number} commit behind {upstream}",
+  "book.translated": "{done} of {total} translated",
   "book.pending_one": "{number} pending change",
   "book.section_one": "section",
   "book.sections": "sections",
@@ -1130,5 +1134,7 @@
   "view.images.book_none": "*There are no images in this book yet.*",
   "view.images.book_orphan": "⚠ Image folder without a section: `{p_a}`{p_b}",
   "view.images.book_hint": "Images of one section: `Images N.M`.",
-  "anecdote_planned_mark": "anecdote planned"
+  "anecdote_planned_mark": "anecdote planned",
+  "view.providers_edit.free_tier": "free account (cost 0, no manuscript excerpt sent to the provider)",
+  "view.providers_edit.free_data_notice": "> ⚠️ Free account or search without a key: on free plans, providers may use your input for their own purposes. Read the provider’s terms before use, especially for unpublished manuscripts. Only a short search query goes to a search service, and no manuscript excerpt goes to a free account. Example Tavily: its privacy policy (as of 24 November 2025) allows using search queries to improve future answers and sharing them in some cases with search index providers (e.g. Google)."
 }
