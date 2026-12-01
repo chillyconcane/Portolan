@@ -1,7 +1,7 @@
-upstream: ploeffler/GhostWriter@v1.7.2
+upstream: ploeffler/GhostWriter:main
 version: 1.7.2
-commit: 360637862707bde155a6c4dc608d8b4ea00c97b3
-updated_at: '2026-11-30T07:28:11Z'
+commit: 519ee95f2217284549666366000b2b3eb8ab11e3
+updated_at: '2026-12-01T14:14:34Z'
 skipped_workflows:
 - .github/workflows/analyse.yml
 - .github/workflows/cleanup.yml
@@ -10,5 +10,9 @@ skipped_workflows:
 - .github/workflows/import.yml
 - .github/workflows/library.yml
 - .github/workflows/media.yml
+- .github/workflows/model-watch.yml
+- .github/workflows/release-prepare.yml
+- .github/workflows/release.yml
 - .github/workflows/research.yml
+- .github/workflows/site.yml
 - .github/workflows/validate.yml

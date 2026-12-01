@@ -488,14 +488,18 @@ def with_disclosure(md, text):
     return md.rstrip('\n') + '\n\n' + block
 
 
-def book_body(parts, matter, disclosure=None):
+def book_body(parts, matter, disclosure=None, bibliography=''):
     """Markdown des Buchs: Vorspann, Kapitel, Nachspann; disclosure = (Ort, Wortlaut) der KI-Angabe
-    (#78) für Vorwort, Nachwort oder eigene Seite; das Impressum setzt scripts/build_edition.py."""
+    (#78) für Vorwort, Nachwort oder eigene Seite; das Impressum setzt scripts/build_edition.py.
+    bibliography (Q26): erzeugter Nachspann „Literaturverzeichnis“ (scripts/citations.py), leer = keiner."""
     place, text = disclosure or (None, None)
     def md(m):
         return with_disclosure(m[2], text) if place == m[1]['kind'] else m[2]
     front = [md(m) for m in matter if m[0] == 'front' and m[2]]
     back = [md(m) for m in matter if m[0] == 'back' and m[2]]
+    if bibliography:   # Literaturverzeichnis (Q26): nach dem Glossar, vor der Danksagung
+        at = next((i for i, m in enumerate([m for m in matter if m[0] == 'back' and m[2]]) if m[1]['kind'] == 'acknowledgments'), len(back))
+        back.insert(at, bibliography)
     if place == 'page':
         back.append(f'# {ai_disclosure.PAGE_TITLE} {{.unnumbered .ki-angabe-seite}}\n\n{text}\n')
     terms = glossary_terms(matter)
@@ -638,6 +642,16 @@ def problems(parts, config, matter=(), base=None):
     out += ai_disclosure.problems(config, lambda kind: any(m[1]['kind'] == kind and m[3] for m in matter))
     if base is not None:
         out += image_problems(base, config, parts, matter)
+    if base is not None:   # Zitate (#789): mit sources.enabled braucht jedes @src-… eine Quelle; sonst gesperrt, mit Fundstelle
+        import citations
+        texts = [(f'Kapitel {num}', md) for num, _, md, _, _ in parts] + [(item['title'], md) for _, item, md, approved, _ in matter if approved]
+        out += citations.problems(base, config, texts)[0]
+        import place_refs   # Ortsverweise (Q33): unbekannte Orte sperren die Auflage
+        out += place_refs.problems(base, config, texts)
+        import blocks   # Plugin-Bausteine (Q27): ungültige Attribute und Pflicht-Bausteine ohne Plugin sperren die Auflage
+        out += blocks.problems(base, config, texts, edition=True)[0]
+        import plugins   # zusätzliche Prüfungen der Plugins (Q28, #813): vor einer Auflage, nur Befunde anhängen
+        out += plugins.run_checks(base, config, 'edition')[0]
     terms = glossary_terms(matter)
     if terms is not None:   # Verweise aufs Glossar (#107): jeder Begriff muss im freigegebenen Glossar stehen
         texts = [(f'Kapitel {num}', md) for num, _, md, _, _ in parts] + \

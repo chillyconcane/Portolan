@@ -27,6 +27,7 @@ Nur die zur aktuellen Aufgabe passende Datei laden.
 - [Begriffe für Bucharbeit und Datenstand (verbindlich)](begriffe-fur-bucharbeit-und-datenstand.md)
 - [Versionsplanung bis v1.0](versionsplanung-bis-v1-0.md)
 - [Programmdateien und Updates (verbindlich)](programmdateien-und-updates.md)
+- [Plugins im Buch (#812)](plugins-im-buch.md)
 - [Kein ganzes Buch im Chat (verbindlich)](kein-ganzes-buch-im-chat.md)
 - [Nachrichten aus den Vorlagen](nachrichten-aus-den-vorlagen.md)
 - [Statusanzeige (verbindlich)](statusanzeige.md)

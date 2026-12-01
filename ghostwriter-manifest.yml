@@ -78,6 +78,7 @@ book:
   - checkouts.yml           # Bereiche zum Gegenlesen: ausgecheckt und gesperrt (#572)
   - checkouts/              # Rückgaben zu Checkouts: Originale, Seiten, Bericht (#573)
   - quellen/                # eingebrachtes Material: Originale, Aufbereitung, Markierungen (#574)
+  - sources/                # Quellenverzeichnis und Belege des Buchs (#789); Programm und Update fassen sie nie an
   - assistant.yml           # Assistenten-Profil (#136): Repo, Git-Benutzer, Autor, Stimme
   # Der persönliche Skill .claude/skills/<skill>/ (aus assistant.yml) steht absichtlich nicht
   # hier: Er gibt es nur im Buch, ein Update fasst ihn deshalb nie an; .claude/skills/ als
@@ -102,6 +103,24 @@ generated:
 library:
   book_prefix: buch/          # Buch-Branch: buch/<slug aus dem Kurztitel>
   work_prefix: ghostwriter/   # Arbeits-Branch: ghostwriter/<buch-branch>
+
+# Vorgaben für Plugins (Q30, #816): Vorschläge, nie automatisches Einschalten. `base` gilt für jedes neue Buch, `book_types` zusätzlich je
+# Buchtyp (Stichwort im Wert von project.book_type, Groß-/Kleinschreibung egal). `film` ist nie Vorgabe. „Buch anlegen“ zeigt die
+# Vorschläge vor dem Anlegen, die Einstellungen-Ansicht zeigt Wert und Herkunft; bestehende Bücher bekommen nichts nachträglich.
+plugins:
+  defaults:
+    base: [leserunde, veroeffentlichen]
+    book_types:
+      figuren: [roman, erzählung, erzaehlung, kinderbuch, novelle, krimi, fantasy]
+      erinnerung: [erfahrungsbericht, memoiren, erinnerung, biografie, biographie, autobiografie, familiengeschichte]
+      guide: [revierführer, reiseführer, wanderführer, radführer, stadtführer, revierfuehrer, reisefuehrer, wanderfuehrer]
+  # Kernfunktionen, die in Plugins umziehen (Q31, #812/#645): „uses“ = Dateien im Buch, an denen die Nutzung erkennbar ist (nie der Text).
+  # Ein Update schaltet das Plugin nur in Büchern ein, die die Funktion nutzen; die Daten bleiben an ihrem Platz.
+  migrate:
+    figuren: {plugin: figuren, uses: ['images/stil.yml', 'characters/*/bilder.yml']}
+    anekdoten: {plugin: erinnerung, uses: ['anekdoten/*.yml']}
+    material: {plugin: erinnerung, uses: ['quellen/*/material.yml']}
+    colorieren: {plugin: erinnerung, uses: ['quellen/*/coloriert.jpg']}
 
 update:
   # Liegt ein Buch als Branch im Hauptrepository selbst (z. B. das Testbuch),
