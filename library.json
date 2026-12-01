@@ -1,19 +1,14 @@
 {
   "format": 1,
   "program": {
-    "version": "1.7.2",
+    "version": "1.8.0",
     "upstream": "ploeffler/GhostWriter:main",
-    "ui_version": "1.8.0-dev.2",
-    "ui_commit": "f1ffc89924693e98c69cccfeaa9d5339d0e5074d",
-    "skills_version": "1.8.0-dev.1",
-    "last_update": "2026-12-01T14:14:08Z",
+    "ui_version": "1.8.0",
+    "ui_commit": "28c98b91fd967c58611f5f50402ee2d744f4a427",
+    "skills_version": "1.8.0",
+    "last_update": "2026-12-01T17:10:37Z",
     "skipped_workflows": [
-      ".github/workflows/model-watch.yml",
-      ".github/workflows/release-prepare.yml",
-      ".github/workflows/release.yml",
-      ".github/workflows/research.yml",
-      ".github/workflows/site.yml",
-      ".github/workflows/validate.yml"
+      ".github/workflows/site.yml"
     ]
   },
   "secret_names": [
@@ -44,8 +39,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-01T14:14:15Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.7.2 (519ee95)",
+      "updated_at": "2026-12-01T17:10:43Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.0 (62fa226)",
       "editions": [],
       "last_edition": null
     },
@@ -53,8 +48,9 @@
       "branch": "buch/adria-en",
       "title": "Adria – Italien, Slowenien, Kroatien, Montenegro, Albanien",
       "title_short": "Adria",
-      "slug": "adria",
-      "language": "de",
+      "slug": "adria-en",
+      "language": "en",
+      "translation_of": "buch/adria",
       "status": "ready",
       "current_edition": 0,
       "work_branch": "ghostwriter/buch/adria-en",
@@ -71,11 +67,16 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": false,
+      "sections_translated": 1,
+      "based_on_edition": 0,
       "pending": 0,
       "updated_at": "2026-11-29T12:38:14+01:00",
       "last_commit": "Merge pull request #4 from chillyconcane/claude/project-thread-0plhpz",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "hints": [
+        "Titel der Fassung noch nicht übersetzt"
+      ]
     },
     {
       "branch": "buch/ionisches-meer",
@@ -100,8 +101,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-01T14:14:24Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.7.2 (519ee95)",
+      "updated_at": "2026-12-01T17:10:52Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.0 (62fa226)",
       "editions": [],
       "last_edition": null
     },
@@ -128,8 +129,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-01T14:14:28Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.7.2 (519ee95)",
+      "updated_at": "2026-12-01T17:10:58Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.0 (62fa226)",
       "editions": [],
       "last_edition": null
     },
@@ -156,8 +157,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-01T14:14:34Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.7.2 (519ee95)",
+      "updated_at": "2026-12-01T17:11:04Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.0 (62fa226)",
       "editions": [],
       "last_edition": null
     },
@@ -180,12 +181,12 @@
         "estimated": true,
         "text": "≈ 4,77 €"
       },
-      "data_version": 0,
-      "migration_pending": true,
+      "data_version": 1,
+      "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-01T14:16:45Z",
-      "last_commit": "Testbuch: erfundene Abschnittsfreigaben für die Website-Abnahme",
+      "updated_at": "2026-12-01T17:11:10Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.0 (62fa226)",
       "editions": [],
       "last_edition": null
     },
@@ -201,21 +202,21 @@
       "work_branch": "ghostwriter/buch/testbuch-en",
       "author": "Erika Muster",
       "chapters_total": 11,
-      "chapters_approved": 1,
+      "chapters_approved": 0,
       "sections_total": 113,
-      "sections_approved": 12,
+      "sections_approved": 0,
       "cost": {
         "amount": 4.77,
         "estimated": true,
         "text": "≈ 4,77 €"
       },
-      "data_version": 0,
-      "migration_pending": true,
+      "data_version": 1,
+      "migration_pending": false,
       "auto_merge": false,
       "sections_translated": 1,
       "pending": 0,
-      "updated_at": "2026-12-01T14:19:23Z",
-      "last_commit": "Testbuch-en: Abschnitt 2.4 übersetzt",
+      "updated_at": "2026-12-01T17:11:15Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.0 (62fa226)",
       "editions": [],
       "last_edition": null
     }
