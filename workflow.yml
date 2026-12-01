@@ -20,7 +20,7 @@ product_roadmap:
       - {version: "v0.5", goal: edition_and_export}
       - {version: "v0.6", goal: library_one_installation_many_books_as_branches}   # #36–#41, Migration #59, README #46, öffentliches Programm-Repo #48
       - {version: "v0.7", goal: characters_and_image_generation}                  # Figuren #53, Bilderzeugung #54
-      - {version: "v0.8", goal: manuscript_import_and_continuity_review}         # Vorschlag nach docs/AUSBLICK-v1.0.md, keine Zusage
+      - {version: "v0.8", goal: manuscript_import_and_continuity_review}         # Vorschlag nach docs/ROADMAP.md (früher AUSBLICK-v1.0.md), keine Zusage
       - {version: "v0.9", goal: i18n_glossary_costs_and_documentation_website}  # Vorschlag; Website v0.9.0 bestätigt
       - {version: "v1.0", goal: complete_book_workflow_without_ai_provider_apis}                           # siehe v1_0
       - {version: "v1.1", goal: fixes_models_and_staged_findings_review}         # Planung 24.11.: #529, #554, #563, #570, #473, #538, #510
@@ -30,10 +30,10 @@ product_roadmap:
       - {version: "v1.5", goal: language_versions_and_characters}              # Planung 25.11.: #75, #430, #540, #532; #643 und #431 am 26.11. nach v1.6 (Abnahme offen)
       - {version: "v1.6", goal: own_app_with_browser_model}                     # #662, #35, #61; #525 (Modell im Browser), #75 (lokal übersetzen); Abnahme #643, #431
       - {version: "v1.7", goal: extension_foundation}                          # Planung 26.11.: plugins#2 (Format, Andockstellen Arten 1–5, 6a, 7), #707 Feingliederung mit Koordinaten, #648 Karte; parallel Plugin Film (plugins#3)
-      - {version: "v1.8", goal: knowledge}                                     # Quellenverzeichnis, Belege, Zitate, Wissensquellen Teil 1 (#709); Umzug Figuren (plugins#6) und Erinnerung (plugins#5, #645); danach Plugin Guide (plugins#1)
+      - {version: "v1.8", goal: knowledge}                                     # Quellenverzeichnis, Belege, Zitate, Wissensquellen Teil 1 (#709); Umzug Figuren (plugins#6) und Erinnerung (plugins#5, #645); Plugin Guide (plugins#1) am 01.12. nach v2.1 verschoben
       - {version: "v1.9", goal: telling_and_readers}                           # #644, #646, #656, #650, #652; Plugin Leserunde (plugins#7: Gegenlesen, #649, #657)
       - {version: "v2.0", goal: assistants_and_providers}                      # #659, #660, #661, #647, #339, #204; #525 (Anbieter mit Konto/Schlüssel), #555, #19, #616; Austausch mit KI-Wissensbasen (#709)
-      - {version: "v2.1", goal: publishing}                                    # Plugin Veröffentlichen (plugins#8: #651, #655, #653); Trailer-Export #523 im Film-Plugin
+      - {version: "v2.1", goal: publishing}                                    # Plugin Guide (plugins#1, ab v1.8 hierher); Plugin Veröffentlichen (plugins#8: #651, #655, #653); Trailer-Export #523 im Film-Plugin
       - {version: "v2.5", goal: plugin_typesetting_blocks}                     # Satz-Bausteine aus Plugins (Art 6b, plugins#2), z. B. Hafen-Steckbrief im Druck
   v1_0:
     purpose: complete_book_workflow_without_ai_provider_apis
@@ -121,7 +121,7 @@ cost_tracking:
     optional_usage_fields: [input_tokens, output_tokens, cached_input_tokens, reasoning_tokens, image_units, audio_units, other_usage_quantity]
     pricing_fields: [pricing_basis, input_unit_price, output_unit_price, cached_input_unit_price, pricing_source, pricing_checked_at]
     conversion_fields: [original_currency, original_amount, exchange_rate, exchange_rate_date, exchange_rate_source, exchange_rate_status]   # #66: ECB-Referenzkurs des Tages
-    cost_status_values: [actual, estimated, manually_entered, unavailable]
+    cost_status_values: [actual, estimated, manually_entered, unavailable, free]
     preserve_original_currency_and_amount: true
     conversion:
       allowed: true
