@@ -1,0 +1,28 @@
+references:
+- id: src-book-pub131-2011
+  type: book
+  title: Sailing Directions (Enroute) Western Mediterranean, Pub. 131, 15. Auflage
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2011
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, VA
+  gw:
+    kind: book
+    version_date: '2011-06-04'
+    license: gemeinfrei (US-Regierungswerk, 17 U.S.C. § 105)
+- id: src-book-pub113-2011
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea, Black Sea and Azovskoye More'
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2011
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, VA
+  gw:
+    kind: book
+    license: gemeinfrei (US-Regierungswerk, 17 U.S.C. § 105)

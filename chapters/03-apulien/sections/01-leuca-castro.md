@@ -25,7 +25,7 @@ Werden in separaten Laufdateien dokumentiert.
 
 ## Manuskript
 
-Die Kapitel 3 bis 5 folgen der italienischen Küste von Süden nach Norden. Für ganz Italien gelten die Hinweise auf Thunfischnetze von März bis November, Öl- und Gasplattformen und Erdrutsche an der Küste Apuliens (siehe 1.6). [KONTINUITÄT PRÜFEN: Verweis stammt aus Ostadria; Kapitel 1 dieses Bands ist noch nicht angelegt]
+Die Kapitel 3 bis 5 folgen der italienischen Küste von Süden nach Norden. Für ganz Italien gelten die Hinweise auf Thunfischnetze von März bis November, Öl- und Gasplattformen und Erdrutsche an der Küste Apuliens (siehe 1.5).
 
 ### Capo Santa Maria di Leuca
 

@@ -98,6 +98,18 @@ structure:
     - id: sec-01-01-gebrauch-des-buchs
       title: "Zum Gebrauch des Buchs"
       path: chapters/01-revier-im-ueberblick/sections/01-gebrauch-des-buchs.md
+    - id: sec-01-02-wind-und-wetter
+      title: "Wind und Wetter"
+      path: chapters/01-revier-im-ueberblick/sections/02-wind-und-wetter.md
+    - id: sec-01-03-stroemung-gezeiten-wasserstand
+      title: "Strömung, Gezeiten und Wasserstand"
+      path: chapters/01-revier-im-ueberblick/sections/03-stroemung-gezeiten-wasserstand.md
+    - id: sec-01-04-leuchtfeuer-karten-funk
+      title: "Leuchtfeuer, Betonnung, Karten und Funk"
+      path: chapters/01-revier-im-ueberblick/sections/04-leuchtfeuer-karten-funk.md
+    - id: sec-01-05-vorschriften-gefahren-formalitaeten
+      title: "Gefahren, Sperrgebiete und Formalitäten"
+      path: chapters/01-revier-im-ueberblick/sections/05-vorschriften-gefahren-formalitaeten.md
   - id: ch-02-golf-von-tarent
     title: "Golf von Tarent"
     path: chapters/02-golf-von-tarent
@@ -184,6 +196,23 @@ structure:
     - id: sec-11-05-caorle-lignano
       title: "Caorle und Lignano"
       path: chapters/05-golf-von-venedig/sections/05-caorle-lignano.md
+
+style:
+  # Eigener Stil für diesen Revierführer, übernommen von Band 1 „Ostadria“ der Reihe; ersetzt die Standard-Erzählstimme aus assistant.yml.
+  perspective: "keine Ich-Perspektive; sachliche Beschreibung des Reviers"
+  tense: "Präsens"
+  address: "keine direkte Leseransprache als Grundform; Handlungsempfehlungen knapp im Imperativ oder unpersönlich"
+  register: "neutrales Standarddeutsch für Leser in Deutschland, Österreich und der Schweiz; seemännische Fachsprache auf dem Niveau eines Segelscheins"
+  tone:
+    - "sachlich"
+    - "knapp und nüchtern, wie ein Hafenhandbuch"
+  features:
+    - "Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten"
+    - "Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend"
+    - "Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen"
+    - "Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben"
+    - "keine touristischen Werbeformeln, keine Anekdoten"
+  source: "übernommen aus Band 1 „Ostadria“ am 3.12.2026"
 
 public:
   site: true
