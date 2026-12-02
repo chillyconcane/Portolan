@@ -1,0 +1,57 @@
+belege:
+- id: bel-0001
+  src: src-book-nga-pub-131-2011
+  claim: 'Abschnitt 1.1 „Zum Gebrauch des Buchs“: Angaben zu Wind, Strom, Vorschriften und Gefahren nach der Vorlage, Stand 2011, frei formuliert'
+  locator: Sektor 9, Plan
+  certainty: likely
+  sections:
+  - sec-01-01-zum-gebrauch-des-buchs
+- id: bel-0002
+  src: src-book-nga-pub-113-2011
+  claim: 'Abschnitt 1.1 „Zum Gebrauch des Buchs“: Leuchtfeuer und Hinweise zu Seezeichen nach der Vorlage, Stand 2011, frei formuliert'
+  locator: Titel und Einführung
+  certainty: likely
+  sections:
+  - sec-01-01-zum-gebrauch-des-buchs
+- id: bel-0003
+  src: src-book-nga-pub-131-2011
+  claim: 'Abschnitt 1.2 „Wind an der Côte d’Azur: Mistral, Ostwind und Gewitter“: Angaben zu Wind, Strom, Vorschriften und Gefahren nach der Vorlage, Stand 2011, frei formuliert'
+  locator: 'Sektor 9: 9.1 (Winds—Weather), 9.37 (Toulon, Winds—Weather), 9.52 (Saint-Raphaël, Caution), 9.57 (Rade de Cannes, Winds—Weather), 9.66 (Nizza, Winds—Weather, Tides—Currents), 9.71 (Monaco, Winds—Weather)'
+  certainty: likely
+  sections:
+  - sec-01-02-wind-an-der-cote-dazur-mistral-ostwind-und-gewitter
+- id: bel-0004
+  src: src-book-nga-pub-131-2011
+  claim: 'Abschnitt 1.3 „Strömung und Seegang“: Angaben zu Wind, Strom, Vorschriften und Gefahren nach der Vorlage, Stand 2011, frei formuliert'
+  locator: 'Sektor 9: 9.1 (Tides—Currents), 9.37 (Toulon, Tides—Currents), 9.52 (Saint-Raphaël), 9.57 (Rade de Cannes, Winds—Weather und Tides—Currents), 9.58 (Îles de Lérins), 9.63 (Antibes), 9.66 (Nizza), 9.71 (Monaco)'
+  certainty: likely
+  sections:
+  - sec-01-03-stroemung-und-seegang
+- id: bel-0005
+  src: src-book-nga-pub-113-2011
+  claim: 'Abschnitt 1.4 „Betonnung, Karten, Wetterberichte und Funk“: Leuchtfeuer und Hinweise zu Seezeichen nach der Vorlage, Stand 2011, frei formuliert'
+  locator: Warning on Use of Floating Aids; Feuer Nr. 6788, 6896, 6908, 6956, 6976, 6988, 7136, 7216
+  certainty: likely
+  sections:
+  - sec-01-04-betonnung-karten-wetterberichte-und-funk
+- id: bel-0006
+  src: src-book-nga-pub-131-2011
+  claim: 'Abschnitt 1.4 „Betonnung, Karten, Wetterberichte und Funk“: Angaben zu Wind, Strom, Vorschriften und Gefahren nach der Vorlage, Stand 2011, frei formuliert'
+  locator: 'Sektor 9: 9.37 (Toulon, Regulations), 9.57 (Rade de Cannes, Regulations), 9.58 (Îles de Lérins), 9.66 (Nizza, Caution), 9.67 (Rade de Villefranche, Caution), 9.71 (Monaco, Regulations)'
+  certainty: likely
+  sections:
+  - sec-01-04-betonnung-karten-wetterberichte-und-funk
+- id: bel-0007
+  src: src-book-nga-pub-131-2011
+  claim: 'Abschnitt 1.5 „Formalitäten in Frankreich und Monaco“: Angaben zu Wind, Strom, Vorschriften und Gefahren nach der Vorlage, Stand 2011, frei formuliert'
+  locator: 'Sektor 9: 9.1 (Regulations, Caution), 9.37 (Toulon, Regulations), 9.71 (Monaco, Regulations und Caution)'
+  certainty: likely
+  sections:
+  - sec-01-05-formalitaeten-in-frankreich-und-monaco
+- id: bel-0008
+  src: src-book-nga-pub-131-2011
+  claim: 'Abschnitt 1.6 „Sperr- und Schutzgebiete“: Angaben zu Wind, Strom, Vorschriften und Gefahren nach der Vorlage, Stand 2011, frei formuliert'
+  locator: 'Sektor 9: 9.35 (Saint-Mandrier), 9.34 (Cap Sicié), 9.37 (Toulon, Caution), 9.38 (Giens), 9.40 (Port-Cros, Île du Levant), 9.41 (Rade d’Hyères), 9.43 (Cap Bénat), 9.46 und 9.50 (Cap Camarat, Golf von Saint-Tropez), 9.55 (Cap Roux), 9.56 (Golfe de la Napoule), 9.57 (Rade de Cannes), 9.59 und 9.60 (Golfe Juan, Cap de la Croisette), 9.62 (Pointe Bacon), 9.63 (Antibes, Flughafen Nizza), 9.67 bis 9.69 (Villefranche, Beaulieu), 9.71 (Monaco), Cap Martin'
+  certainty: likely
+  sections:
+  - sec-01-06-sperr-und-schutzgebiete
