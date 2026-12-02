@@ -6,11 +6,11 @@ project:
   subtitle: ""
   author: "CyberLefl325"
   language: "de"
-  translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: ""   # ein Satz
-  description: ""          # ausführliche Beschreibung
-  target_audience: ""
-  book_type: ""
+  translations_planned: [en, fr]   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
+  description_short: "Ein Revierführer für Skipper, die einen Törn an der Côte d’Azur selbst planen: von Toulon und den Îles d’Hyères über Saint-Tropez, Cannes und Antibes bis Nizza, Monaco und Menton, außerdem Wind, Wetter und Strömung, mit nachgeprüften und belegten Angaben."   # ein Satz
+  description: "Fachbuch zur Törnplanung an der Côte d’Azur, in Fahrtrichtung von West nach Ost: Toulon und seine Reede, die Halbinsel Giens und die Îles d’Hyères mit Porquerolles und Port-Cros, Le Lavandou und die Küste der Maures, der Golf von Saint-Tropez, Saint-Raphaël und das Estérel, Cannes mit den Îles de Lérins, Antibes und die Baie des Anges, Nizza, Villefranche, Monaco und Menton bis zur italienischen Grenze. Westlich von Toulon schließt der Band Provence und Golfe du Lion an, östlich von Menton der Band Ligurien und Toskana der Serie Portolan Italien und Malta. Grundlage ist das amtliche US-Seehandbuch Pub. 131 (Sailing Directions Western Mediterranean, Stand 2011, gemeinfrei), Sektor 9, Ostteil. Alles, was sich seither geändert haben kann, wird nachrecherchiert und mit Quellen belegt. Das Buch ersetzt keine amtlichen Seekarten und Nachrichten für Seefahrer."          # ausführliche Beschreibung
+  target_audience: "Skipper, die einen Törn an der Côte d’Azur, zu den Îles d’Hyères oder nach Monaco selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
+  book_type: "Fachbuch"
   status: "concept"
   current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
 
@@ -28,7 +28,18 @@ ai_settings:
 # available: Dienste, die du schon hast (IDs aus providers.yml). Nur diese werden Aufgaben
 #            zugeteilt; weitere später im Formular „KI-Dienste“ hinzufügen.
 ai_providers:
-  available: []
+  available: [google]
+  services:
+    google:
+      access: api
+      github_connected: false
+      api_key_secret: GEMINI_API_KEY
+      # Preise in EUR (Projektwährung) für gemini-3.8-flash, Einführungspreis bis 31.12.2026
+      # ($0,75 / $3,75 pro 1 Mio. Tokens, Kurs 1 USD = 0,87 EUR, Stand 22.11.2026).
+      # Ab 1.1.2027 verdoppeln: 1.30 / 6.52. Suchen: 5.000/Monat gratis, danach 12.18 EUR pro 1.000.
+      price_input_per_mtok: 0.65
+      price_output_per_mtok: 3.26
+      price_per_1k_searches: 0
   default:
     provider: "chat"
     model: ""
@@ -56,7 +67,7 @@ ai_providers:
     require_web_research_for_research_role: true
 
 workflow:
-  current_phase: "wizard"
+  current_phase: "writing"
   current_chapter_id: null
   current_section_id: null
   require_section_writing_approval: true
@@ -68,6 +79,9 @@ updates:
   auto: true          # neue GhostWriter-Versionen automatisch einspielen (docs/UPDATES.md)
 changes:
   auto_merge: false   # gespeicherte Änderungen sofort übernehmen statt über „Änderungen übernehmen“ (START.md, Abschnitt 0)
+limits:
+  # GitHub-Actions-Kontingent pro Monat: 2000 Freiminuten + 40 $ Budget ÷ 0,006 $ je Linux-Minute (Stand 28.11.2026)
+  actions_minutes_monthly: 8667
 typesetting:
   # Buchsatz für PDF, DOCX und EPUB der Auflagen (Projekteinstellungen)
   page_size: a5        # a5 | 12x19 | 13.5x21.5 | a4
@@ -89,9 +103,127 @@ typesetting:
 #         title: "Zielsetzung"
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
-  chapters: []
+  chapters:
+  - id: ch-01-das-revier-im-ueberblick
+    title: "Das Revier im Überblick"
+    path: chapters/01-das-revier-im-ueberblick
+    status: planned
+    sections:
+    - id: sec-01-01-zum-gebrauch-des-buchs
+      title: "Zum Gebrauch des Buchs"
+      path: chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md
+    - id: sec-01-02-wind-an-der-cote-dazur-mistral-ostwind-und-gewitter
+      title: "Wind an der Côte d’Azur: Mistral, Ostwind und Gewitter"
+      path: chapters/01-das-revier-im-ueberblick/sections/02-wind-an-der-cote-dazur-mistral-ostwind-und-gewitter.md
+    - id: sec-01-03-stroemung-und-seegang
+      title: "Strömung und Seegang"
+      path: chapters/01-das-revier-im-ueberblick/sections/03-stroemung-und-seegang.md
+    - id: sec-01-04-betonnung-karten-wetterberichte-und-funk
+      title: "Betonnung, Karten, Wetterberichte und Funk"
+      path: chapters/01-das-revier-im-ueberblick/sections/04-betonnung-karten-wetterberichte-und-funk.md
+    - id: sec-01-05-formalitaeten-in-frankreich-und-monaco
+      title: "Formalitäten in Frankreich und Monaco"
+      path: chapters/01-das-revier-im-ueberblick/sections/05-formalitaeten-in-frankreich-und-monaco.md
+    - id: sec-01-06-sperr-und-schutzgebiete
+      title: "Sperr- und Schutzgebiete"
+      path: chapters/01-das-revier-im-ueberblick/sections/06-sperr-und-schutzgebiete.md
+  - id: ch-02-toulon-und-die-iles-dhyeres
+    title: "Toulon und die Îles d’Hyères"
+    path: chapters/02-toulon-und-die-iles-dhyeres
+    status: planned
+    sections:
+    - id: sec-02-01-toulon-und-saint-mandrier
+      title: "Toulon und Saint-Mandrier"
+      path: chapters/02-toulon-und-die-iles-dhyeres/sections/01-toulon-und-saint-mandrier.md
+    - id: sec-02-02-die-halbinsel-giens-und-hyeres
+      title: "Die Halbinsel Giens und Hyères"
+      path: chapters/02-toulon-und-die-iles-dhyeres/sections/02-die-halbinsel-giens-und-hyeres.md
+    - id: sec-02-03-porquerolles
+      title: "Porquerolles"
+      path: chapters/02-toulon-und-die-iles-dhyeres/sections/03-porquerolles.md
+    - id: sec-02-04-port-cros-und-die-ile-du-levant
+      title: "Port-Cros und die Île du Levant"
+      path: chapters/02-toulon-und-die-iles-dhyeres/sections/04-port-cros-und-die-ile-du-levant.md
+    - id: sec-02-05-bormes-les-mimosas-und-le-lavandou
+      title: "Bormes-les-Mimosas und Le Lavandou"
+      path: chapters/02-toulon-und-die-iles-dhyeres/sections/05-bormes-les-mimosas-und-le-lavandou.md
+  - id: ch-03-die-kueste-der-maures-und-der-golf-von-saint-tropez
+    title: "Die Küste der Maures und der Golf von Saint-Tropez"
+    path: chapters/03-die-kueste-der-maures-und-der-golf-von-saint-tropez
+    status: planned
+    sections:
+    - id: sec-03-01-cavalaire-und-die-baie-de-cavalaire
+      title: "Cavalaire und die Baie de Cavalaire"
+      path: chapters/03-die-kueste-der-maures-und-der-golf-von-saint-tropez/sections/01-cavalaire-und-die-baie-de-cavalaire.md
+    - id: sec-03-02-cap-camarat-und-saint-tropez
+      title: "Cap Camarat und Saint-Tropez"
+      path: chapters/03-die-kueste-der-maures-und-der-golf-von-saint-tropez/sections/02-cap-camarat-und-saint-tropez.md
+    - id: sec-03-03-port-grimaud-und-sainte-maxime
+      title: "Port Grimaud und Sainte-Maxime"
+      path: chapters/03-die-kueste-der-maures-und-der-golf-von-saint-tropez/sections/03-port-grimaud-und-sainte-maxime.md
+  - id: ch-04-das-esterel-und-cannes
+    title: "Das Estérel und Cannes"
+    path: chapters/04-das-esterel-und-cannes
+    status: planned
+    sections:
+    - id: sec-04-01-saint-raphael-und-frejus
+      title: "Saint-Raphaël und Fréjus"
+      path: chapters/04-das-esterel-und-cannes/sections/01-saint-raphael-und-frejus.md
+    - id: sec-04-02-agay-und-die-kueste-des-esterel
+      title: "Agay und die Küste des Estérel"
+      path: chapters/04-das-esterel-und-cannes/sections/02-agay-und-die-kueste-des-esterel.md
+    - id: sec-04-03-mandelieu-und-cannes
+      title: "Mandelieu und Cannes"
+      path: chapters/04-das-esterel-und-cannes/sections/03-mandelieu-und-cannes.md
+    - id: sec-04-04-die-iles-de-lerins
+      title: "Die Îles de Lérins"
+      path: chapters/04-das-esterel-und-cannes/sections/04-die-iles-de-lerins.md
+  - id: ch-05-antibes-nizza-monaco-und-menton
+    title: "Antibes, Nizza, Monaco und Menton"
+    path: chapters/05-antibes-nizza-monaco-und-menton
+    status: planned
+    sections:
+    - id: sec-05-01-golfe-juan-und-cap-dantibes
+      title: "Golfe-Juan und Cap d’Antibes"
+      path: chapters/05-antibes-nizza-monaco-und-menton/sections/01-golfe-juan-und-cap-dantibes.md
+    - id: sec-05-02-antibes-und-die-baie-des-anges
+      title: "Antibes und die Baie des Anges"
+      path: chapters/05-antibes-nizza-monaco-und-menton/sections/02-antibes-und-die-baie-des-anges.md
+    - id: sec-05-03-nizza
+      title: "Nizza"
+      path: chapters/05-antibes-nizza-monaco-und-menton/sections/03-nizza.md
+    - id: sec-05-04-villefranche-und-saint-jean-cap-ferrat
+      title: "Villefranche und Saint-Jean-Cap-Ferrat"
+      path: chapters/05-antibes-nizza-monaco-und-menton/sections/04-villefranche-und-saint-jean-cap-ferrat.md
+    - id: sec-05-05-monaco
+      title: "Monaco"
+      path: chapters/05-antibes-nizza-monaco-und-menton/sections/05-monaco.md
+    - id: sec-05-06-menton
+      title: "Menton"
+      path: chapters/05-antibes-nizza-monaco-und-menton/sections/06-menton.md
 
 public:
   site: true
   search: true
   feedback: "off"
+
+style:
+  # Eigener Stil für dieses Fachbuch; ersetzt die Standard-Erzählstimme aus assistant.yml.
+  perspective: "keine Ich-Perspektive; sachliche Beschreibung des Reviers"
+  tense: "Präsens"
+  address: "keine direkte Leseransprache als Grundform; Handlungsempfehlungen knapp im Imperativ oder unpersönlich"
+  register: "neutrales Standarddeutsch für Leser in Deutschland, Österreich und der Schweiz; seemännische Fachsprache auf dem Niveau eines Segelscheins"
+  tone:
+    - "sachlich"
+    - "knapp und nüchtern, wie ein Hafenhandbuch"
+  features:
+    - "Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten"
+    - "Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend"
+    - "Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen"
+    - "Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben"
+    - "keine touristischen Werbeformeln, keine Anekdoten"
+  source: "übernommen aus Band 1 (Revier Adria) am 29.11.2026"
+
+ai_disclosure:
+  mode: functions
+  placement: imprint
