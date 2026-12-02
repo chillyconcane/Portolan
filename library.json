@@ -1,12 +1,12 @@
 {
   "format": 1,
   "program": {
-    "version": "1.8.1",
+    "version": "1.8.3",
     "upstream": "ploeffler/GhostWriter:main",
-    "ui_version": "1.8.1",
-    "ui_commit": "59340e5eb08910f45defdecb078cd858fba712ac",
-    "skills_version": "1.8.1",
-    "last_update": "2026-12-02T08:17:20Z",
+    "ui_version": "1.8.3",
+    "ui_commit": "a5be0ab57fcccc76e17129e5b4bbf8faca876e7c",
+    "skills_version": "1.8.3",
+    "last_update": "2026-12-02T21:43:03Z",
     "skipped_workflows": [
       ".github/workflows/site.yml"
     ]
@@ -39,8 +39,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-02T16:10:59+01:00",
-      "last_commit": "Merge pull request #8 from chillyconcane/claude/project-thread-8i4dmc",
+      "updated_at": "2026-12-02T21:43:10Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.3 (2488a9a)",
       "editions": [],
       "last_edition": null
     },
@@ -67,8 +67,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-02T08:17:32Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.8.1 (0d88152)",
+      "updated_at": "2026-12-02T21:43:15Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.3 (2488a9a)",
       "editions": [],
       "last_edition": null
     },
@@ -95,8 +95,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-02T08:17:37Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.8.1 (0d88152)",
+      "updated_at": "2026-12-02T21:43:20Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.3 (2488a9a)",
       "editions": [],
       "last_edition": null
     },
@@ -123,8 +123,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-02T08:17:42Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.8.1 (0d88152)",
+      "updated_at": "2026-12-02T21:43:25Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.3 (2488a9a)",
       "editions": [],
       "last_edition": null
     }
