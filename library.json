@@ -18,17 +18,17 @@
   "books": [
     {
       "branch": "buch/adria",
-      "title": "Adria – Italien, Slowenien, Kroatien, Montenegro, Albanien",
-      "title_short": "Adria",
-      "slug": "adria",
+      "title": "Ostadria – Slowenien, Kroatien, Montenegro und Albanien",
+      "title_short": "Ostadria",
+      "slug": "ostadria",
       "language": "de",
       "status": "ready",
       "current_edition": 0,
       "work_branch": "ghostwriter/buch/adria",
       "author": "CyberLefl325",
-      "chapters_total": 11,
+      "chapters_total": 8,
       "chapters_approved": 0,
-      "sections_total": 90,
+      "sections_total": 69,
       "sections_approved": 0,
       "cost": {
         "amount": null,
@@ -39,14 +39,16 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-02T21:43:10Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.8.3 (2488a9a)",
+      "updated_at": "2026-12-02T23:29:22+01:00",
+      "last_commit": "Merge pull request #12 from chillyconcane/claude/project-thread-bb3x7x",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-portolan-mittelmeer",
+      "volume": 1
     },
     {
       "branch": "buch/ionisches-meer",
-      "title": "Ionisches Meer – Korfu, Lefkas, Kefalonia, Zakynthos, Peloponnes und Saronischer Golf",
+      "title": "Ionisches Meer – Korfu bis Westpeloponnes, Golf von Korinth",
       "title_short": "Ionisches Meer",
       "slug": "ionisches-meer",
       "language": "de",
@@ -54,9 +56,9 @@
       "current_edition": 0,
       "work_branch": "ghostwriter/buch/ionisches-meer",
       "author": "CyberLefl325",
-      "chapters_total": 12,
+      "chapters_total": 9,
       "chapters_approved": 0,
-      "sections_total": 58,
+      "sections_total": 41,
       "sections_approved": 0,
       "cost": {
         "amount": null,
@@ -67,10 +69,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-02T21:43:15Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.8.3 (2488a9a)",
+      "updated_at": "2026-12-02T23:29:16+01:00",
+      "last_commit": "Merge pull request #11 from chillyconcane/claude/project-thread-11hvh7",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-portolan-mittelmeer",
+      "volume": 2
     },
     {
       "branch": "buch/nordaegaeis",
@@ -98,7 +102,9 @@
       "updated_at": "2026-12-02T22:24:23Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-portolan-mittelmeer",
+      "volume": 4
     },
     {
       "branch": "buch/suedaegaeis",
@@ -126,7 +132,9 @@
       "updated_at": "2026-12-02T21:43:25Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.3 (2488a9a)",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-portolan-mittelmeer",
+      "volume": 3
     },
     {
       "branch": "buch/tuerkei-und-zypern",
@@ -154,10 +162,28 @@
       "updated_at": "2026-12-02T22:23:56Z",
       "last_commit": "Neues Buch angelegt: Türkische Küste und Zypern – Dardanellen, Marmarameer, türkische Ägäis, Lykien und Zypern",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-portolan-mittelmeer",
+      "volume": 5
     }
   ],
   "sessions": [],
+  "series": [
+    {
+      "id": "ser-portolan-mittelmeer",
+      "title": "Portolan – Revierführer Mittelmeer",
+      "subtitle": "",
+      "kind": "standalone",
+      "description": "Revierführer für das gesamte Mittelmeer in zwölf eigenständigen Bänden, nummeriert nach Schreibreihenfolge. Quellen: Sailing Directions PUB 131 (Westliches Mittelmeer) und PUB 132 (Östliches Mittelmeer). Geplante Bände: 1 Ostadria, 2 Ionisches Meer, 3 Rund um Athen (neu), 4 Südägäis, 5 Nordägäis, 6 Türkische Küste und Zypern (neu), 7 Italiens Ostküste (neu), 8 Sizilien und Malta, 9 Tyrrhenisches Meer, 10 Korsika, Sardinien, Toskanischer Archipel, 11 Südfrankreich und Ligurien, 12 Spanien und Balearen. Bänden ohne eigenen Branch werden beim Anlegen an der richtigen Position ergänzt.",
+      "volumes": [
+        "buch/adria",
+        "buch/ionisches-meer",
+        "buch/suedaegaeis",
+        "buch/nordaegaeis",
+        "buch/tuerkei-und-zypern"
+      ]
+    }
+  ],
   "secrets": {
     "GEMINI_API_KEY": false,
     "GHOSTWRITER_UPDATE_TOKEN": false
