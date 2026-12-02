@@ -1,8 +1,9 @@
 id: ser-portolan-griechenland
 title: Portolan Griechenland
 kind: standalone
-description: 'Revierführer für Griechenland nach den Sailing Directions PUB 132: Ionisches Meer, Südägäis, Nordägäis.'
+description: 'Revierführer für Griechenland nach den Sailing Directions PUB 132: Ionisches Meer, Südägäis, Nordägäis, Rund um Athen.'
 volumes:
 - buch/ionisches-meer
 - buch/suedaegaeis
 - buch/nordaegaeis
+- buch/rund-um-athen
