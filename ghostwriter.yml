@@ -6,11 +6,11 @@ project:
   subtitle: ""
   author: "CyberLefl325"
   language: "de"
-  translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: ""   # ein Satz
-  description: ""          # ausführliche Beschreibung
-  target_audience: ""
-  book_type: ""
+  translations_planned: [en, it]   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
+  description_short: "Ein Revierführer für Skipper, die einen Törn rund um Athen selbst planen: von Lakonien und Kythira durch den Argolischen und den Saronischen Golf, an der Küste Attikas entlang und durch die Golfe zwischen Euböa und dem Festland bis zum Malischen Golf, außerdem Wind, Wetter und Strömung, mit nachgeprüften und belegten Angaben."   # ein Satz
+  description: "Fachbuch zur Törnplanung rund um Athen, in Fahrtrichtung ab Kap Maleas, wo der Band Ionisches Meer endet: Lakonien, Kythira und Monemvasia, der Argolische Golf mit Nafplio, Spetses und Ermioni, der Saronische Golf mit Hydra, Poros, Ägina, Piräus und den Marinas an der Küste von Athen, dann von Kap Sounion an der Ostküste Attikas entlang, durch den Südlichen Euböischen Golf und den Euripos bei Chalkis in den Nördlichen Euböischen Golf bis zum Malischen Golf und zum Oreoi-Kanal. Die Außenküste Euböas und die Sporaden folgen im Band Nordägäis. Grundlage ist das amtliche US-Seehandbuch Pub. 132 (Sailing Directions, Stand 2011, gemeinfrei), Sektoren 12, 13 und 15. Alles, was sich seither geändert haben kann, wird nachrecherchiert und mit Quellen belegt. Das Buch ersetzt keine amtlichen Seekarten und Nachrichten für Seefahrer."          # ausführliche Beschreibung
+  target_audience: "Skipper, die einen Törn im Saronischen oder Argolischen Golf, rund um Kythira oder in den Golfen zwischen Euböa und dem Festland selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
+  book_type: "Fachbuch"
   status: "concept"
   current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
 
@@ -28,7 +28,18 @@ ai_settings:
 # available: Dienste, die du schon hast (IDs aus providers.yml). Nur diese werden Aufgaben
 #            zugeteilt; weitere später im Formular „KI-Dienste“ hinzufügen.
 ai_providers:
-  available: []
+  available: [google]
+  services:
+    google:
+      access: api
+      github_connected: false
+      api_key_secret: GEMINI_API_KEY
+      # Preise in EUR (Projektwährung) für gemini-3.8-flash, Einführungspreis bis 31.12.2026
+      # ($0,75 / $3,75 pro 1 Mio. Tokens, Kurs 1 USD = 0,87 EUR, Stand 22.11.2026).
+      # Ab 1.1.2027 verdoppeln: 1.30 / 6.52. Suchen: 5.000/Monat gratis, danach 12.18 EUR pro 1.000.
+      price_input_per_mtok: 0.65
+      price_output_per_mtok: 3.26
+      price_per_1k_searches: 0
   default:
     provider: "chat"
     model: ""
@@ -56,7 +67,7 @@ ai_providers:
     require_web_research_for_research_role: true
 
 workflow:
-  current_phase: "wizard"
+  current_phase: "writing"
   current_chapter_id: null
   current_section_id: null
   require_section_writing_approval: true
@@ -68,6 +79,9 @@ updates:
   auto: true          # neue GhostWriter-Versionen automatisch einspielen (docs/UPDATES.md)
 changes:
   auto_merge: false   # gespeicherte Änderungen sofort übernehmen statt über „Änderungen übernehmen“ (START.md, Abschnitt 0)
+limits:
+  # GitHub-Actions-Kontingent pro Monat: 2000 Freiminuten + 40 $ Budget ÷ 0,006 $ je Linux-Minute (Stand 28.11.2026)
+  actions_minutes_monthly: 8667
 typesetting:
   # Buchsatz für PDF, DOCX und EPUB der Auflagen (Projekteinstellungen)
   page_size: a5        # a5 | 12x19 | 13.5x21.5 | a4
@@ -89,9 +103,167 @@ typesetting:
 #         title: "Zielsetzung"
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
-  chapters: []
+  chapters:
+  - id: ch-01-das-revier-im-ueberblick
+    title: "Das Revier im Überblick"
+    path: chapters/01-das-revier-im-ueberblick
+    status: planned
+    sections:
+    - id: sec-01-01-zum-gebrauch-des-buchs
+      title: "Zum Gebrauch des Buchs"
+      path: chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md
+    - id: sec-01-02-wind-im-saronischen-und-argolischen-golf
+      title: "Wind im Saronischen und Argolischen Golf"
+      path: chapters/01-das-revier-im-ueberblick/sections/02-wind-im-saronischen-und-argolischen-golf.md
+    - id: sec-01-03-stroemung-und-seegang
+      title: "Strömung und Seegang"
+      path: chapters/01-das-revier-im-ueberblick/sections/03-stroemung-und-seegang.md
+    - id: sec-01-04-betonnung-karten-wetterberichte-und-funk
+      title: "Betonnung, Karten, Wetterberichte und Funk"
+      path: chapters/01-das-revier-im-ueberblick/sections/04-betonnung-karten-wetterberichte-und-funk.md
+    - id: sec-01-05-formalitaeten-in-griechenland
+      title: "Formalitäten in Griechenland"
+      path: chapters/01-das-revier-im-ueberblick/sections/05-formalitaeten-in-griechenland.md
+    - id: sec-01-06-sperr-und-schutzgebiete
+      title: "Sperr- und Schutzgebiete"
+      path: chapters/01-das-revier-im-ueberblick/sections/06-sperr-und-schutzgebiete.md
+  - id: ch-02-lakonien-kythira-und-monemvasia
+    title: "Lakonien, Kythira und Monemvasia"
+    path: chapters/02-lakonien-kythira-und-monemvasia
+    status: planned
+    sections:
+    - id: sec-02-01-gythio-und-der-lakonische-golf
+      title: "Gythio und der Lakonische Golf"
+      path: chapters/02-lakonien-kythira-und-monemvasia/sections/01-gythio-und-der-lakonische-golf.md
+    - id: sec-02-02-elafonisos-und-kap-maleas
+      title: "Elafonisos und Kap Maleas"
+      path: chapters/02-lakonien-kythira-und-monemvasia/sections/02-elafonisos-und-kap-maleas.md
+    - id: sec-02-03-kythira-und-antikythira
+      title: "Kythira und Antikythira"
+      path: chapters/02-lakonien-kythira-und-monemvasia/sections/03-kythira-und-antikythira.md
+    - id: sec-02-04-monemvasia
+      title: "Monemvasia"
+      path: chapters/02-lakonien-kythira-und-monemvasia/sections/04-monemvasia.md
+  - id: ch-03-argolischer-golf
+    title: "Argolischer Golf"
+    path: chapters/03-argolischer-golf
+    status: planned
+    sections:
+    - id: sec-03-01-leonidio-und-kyparissi
+      title: "Leonidio und Kyparissi"
+      path: chapters/03-argolischer-golf/sections/01-leonidio-und-kyparissi.md
+    - id: sec-03-02-nafplio
+      title: "Nafplio"
+      path: chapters/03-argolischer-golf/sections/02-nafplio.md
+    - id: sec-03-03-tolo-und-porto-cheli
+      title: "Tolo und Porto Cheli"
+      path: chapters/03-argolischer-golf/sections/03-tolo-und-porto-cheli.md
+    - id: sec-03-04-spetses
+      title: "Spetses"
+      path: chapters/03-argolischer-golf/sections/04-spetses.md
+    - id: sec-03-05-ermioni
+      title: "Ermioni"
+      path: chapters/03-argolischer-golf/sections/05-ermioni.md
+  - id: ch-04-saronischer-golf
+    title: "Saronischer Golf"
+    path: chapters/04-saronischer-golf
+    status: planned
+    sections:
+    - id: sec-04-01-hydra
+      title: "Hydra"
+      path: chapters/04-saronischer-golf/sections/01-hydra.md
+    - id: sec-04-02-poros
+      title: "Poros"
+      path: chapters/04-saronischer-golf/sections/02-poros.md
+    - id: sec-04-03-methana-und-epidavros
+      title: "Methana und Epidavros"
+      path: chapters/04-saronischer-golf/sections/03-methana-und-epidavros.md
+    - id: sec-04-04-aegina-und-angistri
+      title: "Ägina und Angistri"
+      path: chapters/04-saronischer-golf/sections/04-aegina-und-angistri.md
+    - id: sec-04-05-piraeus
+      title: "Piräus"
+      path: chapters/04-saronischer-golf/sections/05-piraeus.md
+    - id: sec-04-06-die-kueste-von-athen-bis-kap-sounion
+      title: "Die Küste von Athen bis Kap Sounion"
+      path: chapters/04-saronischer-golf/sections/06-die-kueste-von-athen-bis-kap-sounion.md
+    - id: sec-04-07-salamis-und-der-golf-von-elefsina
+      title: "Salamis und der Golf von Elefsina"
+      path: chapters/04-saronischer-golf/sections/07-salamis-und-der-golf-von-elefsina.md
+  - id: ch-05-attika-und-der-petalische-golf
+    title: "Attika und der Petalische Golf"
+    path: chapters/05-attika-und-der-petalische-golf
+    status: planned
+    sections:
+    - id: sec-05-01-lavrio
+      title: "Lavrio"
+      path: chapters/05-attika-und-der-petalische-golf/sections/01-lavrio.md
+    - id: sec-05-02-porto-rafti-und-rafina
+      title: "Porto Rafti und Rafina"
+      path: chapters/05-attika-und-der-petalische-golf/sections/02-porto-rafti-und-rafina.md
+    - id: sec-05-03-karystos-und-marmari
+      title: "Karystos und Marmari"
+      path: chapters/05-attika-und-der-petalische-golf/sections/03-karystos-und-marmari.md
+    - id: sec-05-04-petalii-inseln
+      title: "Petalii-Inseln"
+      path: chapters/05-attika-und-der-petalische-golf/sections/04-petalii-inseln.md
+  - id: ch-06-suedlicher-euboeischer-golf-und-euripos
+    title: "Südlicher Euböischer Golf und Euripos"
+    path: chapters/06-suedlicher-euboeischer-golf-und-euripos
+    status: planned
+    sections:
+    - id: sec-06-01-eretria-und-oropos
+      title: "Eretria und Oropos"
+      path: chapters/06-suedlicher-euboeischer-golf-und-euripos/sections/01-eretria-und-oropos.md
+    - id: sec-06-02-aliveri-und-karavos
+      title: "Aliveri und Karavos"
+      path: chapters/06-suedlicher-euboeischer-golf-und-euripos/sections/02-aliveri-und-karavos.md
+    - id: sec-06-03-der-euripos-und-chalkis
+      title: "Der Euripos und Chalkis"
+      path: chapters/06-suedlicher-euboeischer-golf-und-euripos/sections/03-der-euripos-und-chalkis.md
+  - id: ch-07-noerdlicher-euboeischer-golf-und-malischer-golf
+    title: "Nördlicher Euböischer Golf und Malischer Golf"
+    path: chapters/07-noerdlicher-euboeischer-golf-und-malischer-golf
+    status: planned
+    sections:
+    - id: sec-07-01-larymna
+      title: "Larymna"
+      path: chapters/07-noerdlicher-euboeischer-golf-und-malischer-golf/sections/01-larymna.md
+    - id: sec-07-02-limni
+      title: "Limni"
+      path: chapters/07-noerdlicher-euboeischer-golf-und-malischer-golf/sections/02-limni.md
+    - id: sec-07-03-loutra-edipsou
+      title: "Loutra Edipsou"
+      path: chapters/07-noerdlicher-euboeischer-golf-und-malischer-golf/sections/03-loutra-edipsou.md
+    - id: sec-07-04-stylida-und-der-malische-golf
+      title: "Stylida und der Malische Golf"
+      path: chapters/07-noerdlicher-euboeischer-golf-und-malischer-golf/sections/04-stylida-und-der-malische-golf.md
+    - id: sec-07-05-oreoi-kanal-und-oreoi
+      title: "Oreoi-Kanal und Oreoi"
+      path: chapters/07-noerdlicher-euboeischer-golf-und-malischer-golf/sections/05-oreoi-kanal-und-oreoi.md
 
 public:
   site: true
   search: true
   feedback: "off"
+
+style:
+  # Eigener Stil für dieses Fachbuch; ersetzt die Standard-Erzählstimme aus assistant.yml.
+  perspective: "keine Ich-Perspektive; sachliche Beschreibung des Reviers"
+  tense: "Präsens"
+  address: "keine direkte Leseransprache als Grundform; Handlungsempfehlungen knapp im Imperativ oder unpersönlich"
+  register: "neutrales Standarddeutsch für Leser in Deutschland, Österreich und der Schweiz; seemännische Fachsprache auf dem Niveau eines Segelscheins"
+  tone:
+    - "sachlich"
+    - "knapp und nüchtern, wie ein Hafenhandbuch"
+  features:
+    - "Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten"
+    - "Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend"
+    - "Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen"
+    - "Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben"
+    - "keine touristischen Werbeformeln, keine Anekdoten"
+  source: "übernommen aus Band 1 (Revier Adria) am 29.11.2026"
+
+ai_disclosure:
+  mode: functions
+  placement: imprint
