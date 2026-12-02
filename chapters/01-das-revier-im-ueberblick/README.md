@@ -16,16 +16,16 @@ Pub. 132, allgemeine Hinweise der Sektoren 12, 13 und 15; Vorschriften und Funk 
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Zum Gebrauch des Buchs | `planned` |
-| 1.2 | Wind im Saronischen und Argolischen Golf | `planned` |
-| 1.3 | Strömung und Seegang | `planned` |
-| 1.4 | Betonnung, Karten, Wetterberichte und Funk | `planned` |
-| 1.5 | Formalitäten in Griechenland | `planned` |
-| 1.6 | Sperr- und Schutzgebiete | `planned` |
+| 1.1 | Zum Gebrauch des Buchs | `writing` |
+| 1.2 | Wind im Saronischen und Argolischen Golf | `writing` |
+| 1.3 | Strömung und Seegang | `writing` |
+| 1.4 | Betonnung, Karten, Wetterberichte und Funk | `writing` |
+| 1.5 | Formalitäten in Griechenland | `writing` |
+| 1.6 | Sperr- und Schutzgebiete | `writing` |
 
 ## Kapitelstatus
 
-`planned`
+`in_progress`
 
 ## Kapitelzusammenführung
 
