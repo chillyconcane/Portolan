@@ -6,11 +6,11 @@ project:
   subtitle: ""
   author: "CyberLefl325"
   language: "de"
-  translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: ""   # ein Satz
-  description: ""          # ausführliche Beschreibung
-  target_audience: ""
-  book_type: ""
+  translations_planned: [en, it]   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
+  description_short: "Ein Revierführer für Skipper, die einen Törn auf den Balearen selbst planen: Formentera, Ibiza, Mallorca mit Cabrera und Menorca, außerdem Wind, Wetter und Seegang, mit nachgeprüften und belegten Angaben."   # ein Satz
+  description: "Fachbuch zur Törnplanung auf den Balearen, in der Reihenfolge der Vorlage von Südwest nach Nordost: Formentera mit La Savina und Espalmador, Ibiza mit Eivissa, Sant Antoni und Santa Eulària, Mallorca mit der Bucht von Palma, der Nordwestküste, den Buchten von Pollença und Alcúdia, der Ost- und Südküste und dem Nationalpark Cabrera, zuletzt Menorca mit Ciutadella, Fornells und Maó. Die Festlandküste Spaniens folgt im Band Spaniens Ostküste. Grundlage ist das amtliche US-Seehandbuch Pub. 131 (Sailing Directions, Stand 2011, gemeinfrei), Sektor 4. Alles, was sich seither geändert haben kann, wird nachrecherchiert und mit Quellen belegt. Das Buch ersetzt keine amtlichen Seekarten und Nachrichten für Seefahrer."          # ausführliche Beschreibung
+  target_audience: "Skipper, die einen Törn auf den Balearen selbst planen und verantworten, auch mit Überfahrt vom spanischen Festland. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
+  book_type: "Fachbuch"
   status: "concept"
   current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
 
@@ -28,7 +28,18 @@ ai_settings:
 # available: Dienste, die du schon hast (IDs aus providers.yml). Nur diese werden Aufgaben
 #            zugeteilt; weitere später im Formular „KI-Dienste“ hinzufügen.
 ai_providers:
-  available: []
+  available: [google]
+  services:
+    google:
+      access: api
+      github_connected: false
+      api_key_secret: GEMINI_API_KEY
+      # Preise in EUR (Projektwährung) für gemini-3.8-flash, Einführungspreis bis 31.12.2026
+      # ($0,75 / $3,75 pro 1 Mio. Tokens, Kurs 1 USD = 0,87 EUR, Stand 22.11.2026).
+      # Ab 1.1.2027 verdoppeln: 1.30 / 6.52. Suchen: 5.000/Monat gratis, danach 12.18 EUR pro 1.000.
+      price_input_per_mtok: 0.65
+      price_output_per_mtok: 3.26
+      price_per_1k_searches: 0
   default:
     provider: "chat"
     model: ""
@@ -56,7 +67,7 @@ ai_providers:
     require_web_research_for_research_role: true
 
 workflow:
-  current_phase: "wizard"
+  current_phase: "writing"
   current_chapter_id: null
   current_section_id: null
   require_section_writing_approval: true
@@ -68,6 +79,9 @@ updates:
   auto: true          # neue GhostWriter-Versionen automatisch einspielen (docs/UPDATES.md)
 changes:
   auto_merge: false   # gespeicherte Änderungen sofort übernehmen statt über „Änderungen übernehmen“ (START.md, Abschnitt 0)
+limits:
+  # GitHub-Actions-Kontingent pro Monat: 2000 Freiminuten + 40 $ Budget ÷ 0,006 $ je Linux-Minute (Stand 28.11.2026)
+  actions_minutes_monthly: 8667
 typesetting:
   # Buchsatz für PDF, DOCX und EPUB der Auflagen (Projekteinstellungen)
   page_size: a5        # a5 | 12x19 | 13.5x21.5 | a4
@@ -89,9 +103,155 @@ typesetting:
 #         title: "Zielsetzung"
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
-  chapters: []
+  chapters:
+  - id: ch-01-das-revier-im-ueberblick
+    title: "Das Revier im Überblick"
+    path: chapters/01-das-revier-im-ueberblick
+    status: planned
+    sections:
+    - id: sec-01-01-zum-gebrauch-des-buchs
+      title: "Zum Gebrauch des Buchs"
+      path: chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md
+    - id: sec-01-02-wind-und-wetter-auf-den-balearen
+      title: "Wind und Wetter auf den Balearen"
+      path: chapters/01-das-revier-im-ueberblick/sections/02-wind-und-wetter-auf-den-balearen.md
+    - id: sec-01-03-stroemung-und-seegang
+      title: "Strömung und Seegang"
+      path: chapters/01-das-revier-im-ueberblick/sections/03-stroemung-und-seegang.md
+    - id: sec-01-04-betonnung-karten-wetterberichte-und-funk
+      title: "Betonnung, Karten, Wetterberichte und Funk"
+      path: chapters/01-das-revier-im-ueberblick/sections/04-betonnung-karten-wetterberichte-und-funk.md
+    - id: sec-01-05-formalitaeten-in-spanien
+      title: "Formalitäten in Spanien"
+      path: chapters/01-das-revier-im-ueberblick/sections/05-formalitaeten-in-spanien.md
+    - id: sec-01-06-sperr-und-schutzgebiete
+      title: "Sperr- und Schutzgebiete"
+      path: chapters/01-das-revier-im-ueberblick/sections/06-sperr-und-schutzgebiete.md
+  - id: ch-02-formentera
+    title: "Formentera"
+    path: chapters/02-formentera
+    status: planned
+    sections:
+    - id: sec-02-01-la-savina
+      title: "La Savina"
+      path: chapters/02-formentera/sections/01-la-savina.md
+    - id: sec-02-02-espalmador-und-die-freus
+      title: "Espalmador und die Freus"
+      path: chapters/02-formentera/sections/02-espalmador-und-die-freus.md
+    - id: sec-02-03-rund-um-formentera
+      title: "Rund um Formentera"
+      path: chapters/02-formentera/sections/03-rund-um-formentera.md
+  - id: ch-03-ibiza
+    title: "Ibiza"
+    path: chapters/03-ibiza
+    status: planned
+    sections:
+    - id: sec-03-01-eivissa-ibiza-stadt
+      title: "Eivissa (Ibiza-Stadt)"
+      path: chapters/03-ibiza/sections/01-eivissa-ibiza-stadt.md
+    - id: sec-03-02-die-suedwestkueste-und-es-vedra
+      title: "Die Südwestküste und Es Vedrà"
+      path: chapters/03-ibiza/sections/02-die-suedwestkueste-und-es-vedra.md
+    - id: sec-03-03-sant-antoni-de-portmany
+      title: "Sant Antoni de Portmany"
+      path: chapters/03-ibiza/sections/03-sant-antoni-de-portmany.md
+    - id: sec-03-04-die-nordkueste
+      title: "Die Nordküste"
+      path: chapters/03-ibiza/sections/04-die-nordkueste.md
+    - id: sec-03-05-santa-eularia-und-die-ostkueste
+      title: "Santa Eulària und die Ostküste"
+      path: chapters/03-ibiza/sections/05-santa-eularia-und-die-ostkueste.md
+  - id: ch-04-mallorca-bucht-von-palma-und-westkueste
+    title: "Mallorca – Bucht von Palma und Westküste"
+    path: chapters/04-mallorca-bucht-von-palma-und-westkueste
+    status: planned
+    sections:
+    - id: sec-04-01-palma
+      title: "Palma"
+      path: chapters/04-mallorca-bucht-von-palma-und-westkueste/sections/01-palma.md
+    - id: sec-04-02-die-bucht-von-palma
+      title: "Die Bucht von Palma"
+      path: chapters/04-mallorca-bucht-von-palma-und-westkueste/sections/02-die-bucht-von-palma.md
+    - id: sec-04-03-andratx-und-dragonera
+      title: "Andratx und Dragonera"
+      path: chapters/04-mallorca-bucht-von-palma-und-westkueste/sections/03-andratx-und-dragonera.md
+    - id: sec-04-04-soller-und-die-nordwestkueste
+      title: "Sóller und die Nordwestküste"
+      path: chapters/04-mallorca-bucht-von-palma-und-westkueste/sections/04-soller-und-die-nordwestkueste.md
+  - id: ch-05-mallorca-nordkueste
+    title: "Mallorca – Nordküste"
+    path: chapters/05-mallorca-nordkueste
+    status: planned
+    sections:
+    - id: sec-05-01-cap-de-formentor-und-pollenca
+      title: "Cap de Formentor und Pollença"
+      path: chapters/05-mallorca-nordkueste/sections/01-cap-de-formentor-und-pollenca.md
+    - id: sec-05-02-alcudia
+      title: "Alcúdia"
+      path: chapters/05-mallorca-nordkueste/sections/02-alcudia.md
+  - id: ch-06-mallorca-ost-und-suedkueste-und-cabrera
+    title: "Mallorca – Ost- und Südküste und Cabrera"
+    path: chapters/06-mallorca-ost-und-suedkueste-und-cabrera
+    status: planned
+    sections:
+    - id: sec-06-01-cala-rajada-und-cap-de-capdepera
+      title: "Cala Rajada und Cap de Capdepera"
+      path: chapters/06-mallorca-ost-und-suedkueste-und-cabrera/sections/01-cala-rajada-und-cap-de-capdepera.md
+    - id: sec-06-02-portocolom
+      title: "Portocolom"
+      path: chapters/06-mallorca-ost-und-suedkueste-und-cabrera/sections/02-portocolom.md
+    - id: sec-06-03-portopetro-und-cala-d-or
+      title: "Portopetro und Cala d'Or"
+      path: chapters/06-mallorca-ost-und-suedkueste-und-cabrera/sections/03-portopetro-und-cala-d-or.md
+    - id: sec-06-04-die-suedkueste-bis-cap-de-ses-salines
+      title: "Die Südküste bis Cap de ses Salines"
+      path: chapters/06-mallorca-ost-und-suedkueste-und-cabrera/sections/04-die-suedkueste-bis-cap-de-ses-salines.md
+    - id: sec-06-05-cabrera
+      title: "Cabrera"
+      path: chapters/06-mallorca-ost-und-suedkueste-und-cabrera/sections/05-cabrera.md
+  - id: ch-07-menorca
+    title: "Menorca"
+    path: chapters/07-menorca
+    status: planned
+    sections:
+    - id: sec-07-01-ciutadella
+      title: "Ciutadella"
+      path: chapters/07-menorca/sections/01-ciutadella.md
+    - id: sec-07-02-die-nordkueste-und-fornells
+      title: "Die Nordküste und Fornells"
+      path: chapters/07-menorca/sections/02-die-nordkueste-und-fornells.md
+    - id: sec-07-03-addaia-und-cap-de-favaritx
+      title: "Addaia und Cap de Favàritx"
+      path: chapters/07-menorca/sections/03-addaia-und-cap-de-favaritx.md
+    - id: sec-07-04-mao-mahon
+      title: "Maó (Mahón)"
+      path: chapters/07-menorca/sections/04-mao-mahon.md
+    - id: sec-07-05-die-suedkueste
+      title: "Die Südküste"
+      path: chapters/07-menorca/sections/05-die-suedkueste.md
 
 public:
   site: true
   search: true
   feedback: "off"
+
+style:
+  # Eigener Stil für dieses Fachbuch; ersetzt die Standard-Erzählstimme aus assistant.yml.
+  perspective: "keine Ich-Perspektive; sachliche Beschreibung des Reviers"
+  tense: "Präsens"
+  address: "keine direkte Leseransprache als Grundform; Handlungsempfehlungen knapp im Imperativ oder unpersönlich"
+  register: "neutrales Standarddeutsch für Leser in Deutschland, Österreich und der Schweiz; seemännische Fachsprache auf dem Niveau eines Segelscheins"
+  tone:
+    - "sachlich"
+    - "knapp und nüchtern, wie ein Hafenhandbuch"
+  features:
+    - "Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten"
+    - "Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend"
+    - "Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen"
+    - "Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben"
+    - "keine touristischen Werbeformeln, keine Anekdoten"
+  source: "übernommen aus Band 1 (Revier Adria) am 29.11.2026"
+
+ai_disclosure:
+  mode: functions
+  placement: imprint
