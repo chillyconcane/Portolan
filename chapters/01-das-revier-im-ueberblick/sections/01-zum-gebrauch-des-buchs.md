@@ -2,7 +2,7 @@
 id: sec-01-01-zum-gebrauch-des-buchs
 number: "1.1"
 title: "Zum Gebrauch des Buchs"
-status: planned
+status: writing
 fact_check: requested   # disabled | optional | requested
 approvals:
   writing: false
@@ -25,4 +25,38 @@ Werden in separaten Laufdateien dokumentiert.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Dieser Band führt an der Südostecke des Mittelmeers entlang. Er beginnt an der libyschen Grenze bei As Sallūm (Sollum), läuft an der ägyptischen Wüstenküste nach Osten bis Alexandria und quert die flache Front des Nildeltas bis Būr Saʿīd (Port Said). Dort wendet er sich nach Norden und folgt der Levanteküste an Gaza vorbei durch Israel und den Libanon bis Raʾs al-Basīṭ an der syrisch-türkischen Grenze. Kapitel 1 sammelt, was für das ganze Revier gilt. Die Kapitel 2 bis 6 folgen der Küste in derselben Richtung wie die Vorlage, also erst von West nach Ost, dann von Süd nach Nord.
+
+### Grundlage und Stand
+
+Hauptquelle ist das Seehandbuch Pub. 132 der US-amerikanischen National Geospatial-Intelligence Agency (NGA), *Sailing Directions (Enroute) Eastern Mediterranean*, 13. Auflage 2011, berichtigt bis zum 22. Januar 2011 (Notice to Mariners Nr. 4/2011). Ägypten steht dort in Sektor 2, Israel, der Libanon und Syrien in Sektor 3. Für die Leuchtfeuer dient Pub. 113, *List of Lights, Radio Aids and Fog Signals*, Ausgabe 2011 (Stand 27. August 2011), als Vorlage.
+
+Beide Werke richten sich an die Berufsschifffahrt. Ölterminals, Lotsenpflicht und Meldefristen für Tanker nehmen dort viel Raum ein, Marinas und Ankerbuchten für Yachten kaum. Wo die Vorlage zu Sportbooten schweigt, stützt sich das Buch auf eigene Recherche und sagt das.
+
+Das Revier hat sich seit 2011 stärker verändert als die meisten anderen Gewässer der Reihe. Häfen wurden gebaut oder erweitert, Grenzen und Sperrgebiete verschoben, die Lage in Gaza, im Libanon und in Syrien hat sich mehrfach grundlegend gewandelt. Jede Angabe zu Einreise, Sperrgebieten und Sicherheitslage gilt deshalb erst, wenn sie mit aktueller Quelle und Datum belegt ist. Bis dahin steht im Text der Vermerk „QUELLE PRÜFEN“; Angaben, die nur aus der Vorlage stammen, tragen den Zusatz „Stand 2011“.
+
+### Abgrenzung
+
+Westlich von As Sallūm schließt der Band Tunesien und Libyen an, nördlich von Raʾs al-Basīṭ der Band Lykien und Zypern mit der türkischen Südküste. Der Suezkanal selbst und das Rote Meer gehören nicht zum Revier; beschrieben ist nur die Zufahrt von Norden. Die niedrige Küste des Sinai zwischen Būr Saʿīd und Rafaḥ erscheint in Kapitel 3 nur als Übergang, weil sie für Yachten kaum Häfen bietet.
+
+### Einheiten und Richtungen
+
+- Peilungen und Kurse sind rechtweisend, in Grad von 000° bis 360° im Uhrzeigersinn. Allgemeine Richtungen stehen als Himmelsrichtung (N, NO, ONO …).
+- Windrichtungen bezeichnen, woher der Wind kommt; Stromrichtungen, wohin das Wasser setzt.
+- Entfernungen stehen in Seemeilen, kurze Strecken in Metern oder Kabellängen.
+- Tiefen beziehen sich auf das Kartennull, Höhen auf die Bezugshöhe der Seekarte, beide in Metern.
+- Positionen stehen als Breite und Länge in Grad und Minuten.
+- Zeiten sind Ortszeit, wenn nichts anderes vermerkt ist.
+
+### Ortsnamen
+
+Ortsnamen stehen in der Umschrift der jeweiligen Landessprache, also arabisch für Ägypten, den Libanon und Syrien und hebräisch für Israel. Die Vorlage nutzt teils andere, ältere Umschriften (etwa „Bur Sa’id“, „Hefa“, „Tarabulus“); sie werden beim ersten Auftreten zusammen mit dem gebräuchlichen deutschen Namen genannt. Ein Ortsname sagt nichts über die politische Zugehörigkeit eines Gebiets aus.
+
+### Was das Buch nicht leistet
+
+Leuchtfeuer sind nur als Landfallfeuer genannt; Sektoren und Nebenfeuer stehen im Leuchtfeuerverzeichnis. Das Buch ersetzt keine amtlichen Seekarten, Nachrichten für Seefahrer, Hafenhandbücher und Reisewarnungen. In diesem Revier gehört vor jedem Törn auch die aktuelle Reise- und Sicherheitsinformation des eigenen Außenministeriums zur Planung. Die Verantwortung für die Schiffsführung bleibt beim Skipper.
+
+### Quellen
+
+- NGA, Pub. 132, Sailing Directions (Enroute) Eastern Mediterranean, 13. Aufl. 2011, Preface; Sektor 2 (2.0 Plan) und Sektor 3 (3.0 Plan).
+- NGA, Pub. 113, List of Lights, Radio Aids and Fog Signals, Ausgabe 2011, Preface.

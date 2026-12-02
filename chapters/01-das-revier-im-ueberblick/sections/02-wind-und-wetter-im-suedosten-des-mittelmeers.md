@@ -2,7 +2,7 @@
 id: sec-01-02-wind-und-wetter-im-suedosten-des-mittelmeers
 number: "1.2"
 title: "Wind und Wetter im Südosten des Mittelmeers"
-status: planned
+status: writing
 fact_check: requested   # disabled | optional | requested
 approvals:
   writing: false
@@ -25,4 +25,37 @@ Werden in separaten Laufdateien dokumentiert.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Das Wetter des Reviers folgt zwei Jahreszeiten mit kurzen Übergängen. Der Sommer ist trocken, klar und beständig, der Winter wolkig und mild, mit dem meisten Regen des Jahres und gelegentlichen Stürmen, die Häfen tagelang lahmlegen. An der ägyptischen Küste weht der Wind überwiegend aus westlichen bis nördlichen Richtungen, an der Levanteküste aus West bis Südwest. Im Sommer bestimmt an der ganzen Küste der Tagesgang von See- und Landbrise das Segeln.
+
+### Ägyptens Nordküste
+
+Westlich von Alexandria kommt der Wind meist aus W, NW oder N. Am Terminal von El Ḥamrāʾ bei El ʿAlamein sind Februar und Juli die windreichsten Monate; außer bei örtlichen Unwettern erreicht der Wind dann etwa 24 kn. Im Mai und Oktober bleibt er meist unter 19 kn. Die Wellen laufen mit dem Wind und überschreiten dort selten 2,4 m (Stand 2011).
+
+In Alexandria ist der Winter die Zeit der Wolken und des Regens; Schlechtwetter kann den Hafenbetrieb dann zeitweise stilllegen. Der Sommer bringt kaum Niederschlag, hohe Luftfeuchte und Temperaturen zwischen 20 und 30 °C.
+
+Zwischen Būr Saʿīd und El ʿArīsh tritt im Februar und März häufig dichter Nebel auf. An dieser sehr niedrigen Küste ist das besonders gefährlich, weil das Land erst spät zu erkennen ist.
+
+[QUELLE PRÜFEN: Chamsin, heißer staubbeladener Südwind aus der Wüste im Frühjahr; Häufigkeit, Dauer und Sichtweiten an der ägyptischen Küste. Pub. 132 beschreibt einen solchen Wind nur für Libyen (Sektor 1).]
+
+### Israel
+
+Vor Ḥefa (Haifa) ist das Wetter den größten Teil des Jahres ruhig. Im Winter können Südweststürme die Einfahrt erschweren. Im Frühjahr und Herbst bilden sich am frühen Morgen zeitweise Hochnebel und Nebel, die sich nach Sonnenaufgang rasch auflösen. Die Seebrise setzt das ganze Jahr über gegen 10 Uhr ein, ist zwischen 13 und 14 Uhr am kräftigsten und schläft nach 16 Uhr schnell ein (Stand 2011).
+
+### Libanon
+
+Vor der libanesischen Küste herrschen im Winter Winde aus S oder W, im Sommer aus W oder SW. Im Sommer setzt die Seebrise meist gegen 10 Uhr ein, manchmal schon um 6 Uhr; sie nimmt bis zum Nachmittag zu und flaut nach Sonnenuntergang fast ganz ab. Die schwächere Landbrise folgt gegen 20 Uhr und hält bis Sonnenaufgang. Stürme sind im Winter häufiger.
+
+Die Sicht ist meist gut. Im Sommer liegt oft Dunst über dem Wasser, morgens gelegentlich Nebel; im Winter schränkt vor allem Regen die Sicht ein.
+
+In Bayrūt (Beirut) bauen kräftige auflandige Winterwinde mit Regen einen schweren Schwell im Vorhafen auf, der sich bis in die inneren Becken fortsetzt; der Hafenbetrieb ruht dann oft zwei bis drei Tage. Auf der Reede von Ṭarābulus (Tripoli) stehen die Arbeiten von Dezember bis März wegen Nordstürmen insgesamt bis zu 20 Tage still. In der Regenzeit im Januar und Februar kann es dort bis zu elf Tage mit Unterbrechungen regnen (Stand 2011).
+
+### Syrien
+
+Vor Syrien kommt der Wind überwiegend aus W bis SW, im Winter aus wechselnderen Richtungen als im Sommer. Im Juli und August sind See- und Landbrise besonders deutlich: Nach einer windstillen Morgenstunde kommt die Seebrise am Vormittag auf, erreicht um Mittag ihre größte Stärke und geht bis Sonnenuntergang in Flaute über. Die Sicht ist im Allgemeinen gut, stellenweise mit Nebel oder Dunst.
+
+Vor Al-Lādhiqīya (Latakia) überwiegt Südwestwind, doch sind Stürme aus NO mit bis zu 55 kn beobachtet worden. Von November bis März bringen Winterstürme schwere See und Regen für zwei bis drei Tage; der Hafen kann dann unzugänglich sein (Stand 2011).
+
+### Quellen
+
+- NGA, Pub. 132 (2011), 2.8 El Hamra Oil Terminal, 2.10 Al Iskandariyah, 2.23 Bur Sa’id bis Al’Arish, Winds—Weather und Caution.
+- NGA, Pub. 132 (2011), 3.1 General Remarks, 3.10 Haifa (Hefa), 3.15 Bayrut, 3.19 Tarabulus, 3.24 Al Ladhiqiyah, Winds—Weather.

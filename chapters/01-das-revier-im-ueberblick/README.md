@@ -16,16 +16,16 @@ Pub. 132, allgemeine Hinweise der Sektoren 2 und 3; Vorschriften, Funk und Siche
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Zum Gebrauch des Buchs | `planned` |
-| 1.2 | Wind und Wetter im Südosten des Mittelmeers | `planned` |
-| 1.3 | Strömung und Seegang | `planned` |
-| 1.4 | Betonnung, Karten, Wetterberichte und Funk | `planned` |
-| 1.5 | Formalitäten in Ägypten, Israel, Libanon und Syrien | `planned` |
-| 1.6 | Sicherheitslage, Sperr- und Schutzgebiete | `planned` |
+| 1.1 | Zum Gebrauch des Buchs | `writing` |
+| 1.2 | Wind und Wetter im Südosten des Mittelmeers | `writing` |
+| 1.3 | Strömung und Seegang | `writing` |
+| 1.4 | Betonnung, Karten, Wetterberichte und Funk | `writing` |
+| 1.5 | Formalitäten in Ägypten, Israel, Libanon und Syrien | `writing` |
+| 1.6 | Sicherheitslage, Sperr- und Schutzgebiete | `writing` |
 
 ## Kapitelstatus
 
-`planned`
+`in_progress`
 
 ## Kapitelzusammenführung
 
