@@ -17,7 +17,7 @@ Strömung, Gezeiten und Seegang so beschreiben, dass der Skipper den Abschnitt d
 
 ## Kurzbeschreibung
 
-Strömung in der Ägäis und in den Kanälen, der Gezeitenstrom im Euripos, Seegang bei Nordwind.
+Strömung in der Ägäis und in den Kanälen zwischen den Inseln, Seegang bei Nordwind.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
