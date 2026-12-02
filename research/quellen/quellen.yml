@@ -1,6 +1,7 @@
 # Recherchequellen der Bibliothek (Portolan)
 # Gemeinsam für alle Revierbücher. Nur Quellenangaben, keine Buchtexte.
-# Erstfassung aus der Quellenauswertung des Buchs „Adria“ (Stand 29.11.2026).
+# Erstfassung aus der Quellenauswertung des Buchs „Adria“ (Stand 29.11.2026);
+# ergänzt um die Nachrecherche zu Adria, Kapitel 1 (Stand 2.12.2026).
 #
 # authority:
 #   primary        Hauptquelle für Recherche und Einarbeitung ins Buch
@@ -57,26 +58,49 @@ sources:
     url: https://issuu.com
     used_in: {revier-adria: 1}
 
+  - id: imray-adriatic-pilot
+    name: "Imray, Adriatic Pilot, 8. Aufl. 2020, Supplement No. 1 (Mai 2024)"
+    kind: print
+    category: seehandbuch
+    authority: supplementary
+    url: https://www.imray.com
+    used_in: {revier-adria: 1}
+
   # 2. Behörden und amtliche Stellen
-  - {id: narodne-novine, name: "Narodne novine (Amtsblatt Kroatien), u. a. Pravilnik o sigurnosti pomorske plovidbe", kind: web, category: behoerde, authority: official, url: https://narodne-novine.nn.hr, used_in: {revier-adria: 1}}
-  - {id: gov-si, name: "Republik Slowenien (gov.si), u. a. Seekarten und Obvestila za pomorščake", kind: web, category: behoerde, authority: official, url: https://www.gov.si, used_in: {revier-adria: 2}}
+  - {id: narodne-novine, name: "Narodne novine (Amtsblatt Kroatien), u. a. Pravilnik o sigurnosti pomorske plovidbe (NN 52/2025, Änderung NN 40/2026), Pravilnik o naknadi za sigurnost plovidbe (NN 116/2016)", kind: web, category: behoerde, authority: official, url: https://narodne-novine.nn.hr, used_in: {revier-adria: 2}}
+  - {id: gov-si, name: "Republik Slowenien (gov.si), u. a. Seekarten und Obvestila za pomorščake", kind: web, category: behoerde, authority: official, url: https://www.gov.si, used_in: {revier-adria: 4}}
   - {id: luckauprava-losinj, name: "Hafenverwaltung Lošinj", kind: web, category: behoerde, authority: official, url: https://www.luckauprava-losinj.hr, used_in: {revier-adria: 1}}
   - {id: meteoalarm, name: "MeteoAlarm (Unwetterwarnungen)", kind: web, category: wetter, authority: official, url: https://www.meteoalarm.org, note: "im Adria-Buch über weather.tomorrow.io gelesen", used_in: {revier-adria: 1}}
   - {id: mite-gov-it, name: "Ministero dell'Ambiente (Italien)", kind: web, category: behoerde, authority: official, url: https://va.mite.gov.it, used_in: {revier-adria: 1}}
   - {id: regione-fvg, name: "Region Friaul-Julisch Venetien", kind: web, category: behoerde, authority: official, url: https://www.regione.fvg.it, used_in: {revier-adria: 1}}
 
+  - {id: plovput, name: "Plovput (Seezeichen, Küstenfunkstellen, Navtex Kroatien)", kind: web, category: behoerde, authority: official, url: https://www.plovput.hr, used_in: {revier-adria: 1}}
+  - {id: dhmz, name: "DHMZ (Wetterdienst Kroatien), Warnungen und Seewetter", kind: web, category: wetter, authority: official, url: https://meteo.hr, used_in: {revier-adria: 2}}
+  - {id: mmpi, name: "MMPI (Ministerium für Meer, Verkehr und Infrastruktur Kroatien), Nautik und Ankerplatzkonzessionen", kind: web, category: behoerde, authority: official, url: https://mmpi.gov.hr, used_in: {revier-adria: 1}}
+  - {id: gov-hr, name: "gov.hr (Regierungsportal Kroatien), u. a. Seenotruf 195, Nautik", kind: web, category: behoerde, authority: official, url: https://gov.hr, used_in: {revier-adria: 2}}
+  - {id: gov-me, name: "Regierung von Montenegro, Maritime Operations Operational Center (MRCC Bar)", kind: web, category: behoerde, authority: official, url: https://www.gov.me, used_in: {revier-adria: 1}}
+  - {id: dpdetare, name: "Drejtoria e Përgjithshme Detare (Seeverwaltung Albanien)", kind: web, category: behoerde, authority: official, url: https://dpdetare.gov.al, used_in: {revier-adria: 1}}
+  - {id: mit-gov-it, name: "MIT (Verkehrsministerium Italien), Notruf 1530 der Guardia Costiera", kind: web, category: behoerde, authority: official, url: https://www.mit.gov.it, used_in: {revier-adria: 1}}
+  - {id: marina-idrografico, name: "Istituto Idrografico della Marina (Italien), Avvisi ai naviganti", kind: web, category: behoerde, authority: official, url: https://www.marina.difesa.it, used_in: {revier-adria: 1}}
+  - {id: comune-venezia-maree, name: "Comune di Venezia, Centro Previsioni e Segnalazioni Maree", kind: web, category: behoerde, authority: official, url: https://www.comune.venezia.it, used_in: {revier-adria: 1}}
+  - {id: rempec, name: "REMPEC (Regionalzentrum Mittelmeer), Länderprofile", kind: web, category: behoerde, authority: official, url: https://www.rempec.org, used_in: {revier-adria: 1}}
+  - {id: zakon-hr, name: "zakon.hr (kroatische Gesetzesdatenbank, nicht amtlich)", kind: web, category: datenbank, authority: supplementary, url: https://www.zakon.hr, note: "amtlichen Wortlaut in Narodne novine gegenprüfen", used_in: {revier-adria: 1}}
+  - {id: tax-fin-lex, name: "Tax-Fin-Lex (slowenische Rechtsdatenbank, nicht amtlich), u. a. Verordnung Landschaftspark Strunjan", kind: web, category: datenbank, authority: supplementary, url: https://tax-fin-lex.si, used_in: {revier-adria: 1}}
+
   # 2. Nationalparks und Naturparks
   - {id: pp-telascica, name: "Naturpark Telašćica", kind: web, category: schutzgebiet, authority: official, url: https://www.pp-telascica.hr, used_in: {revier-adria: 1}}
-  - {id: np-brijuni, name: "Nationalpark Brijuni", kind: web, category: schutzgebiet, authority: official, url: https://www.np-brijuni.hr, used_in: {revier-adria: 1}}
-  - {id: np-mljet, name: "Nationalpark Mljet", kind: web, category: schutzgebiet, authority: official, url: https://www.np-mljet.hr, used_in: {revier-adria: 1}}
+  - {id: np-brijuni, name: "Nationalpark Brijuni", kind: web, category: schutzgebiet, authority: official, url: https://www.np-brijuni.hr, used_in: {revier-adria: 2}}
+  - {id: np-mljet, name: "Nationalpark Mljet", kind: web, category: schutzgebiet, authority: official, url: https://www.np-mljet.hr, used_in: {revier-adria: 2}}
   - {id: np-sjeverni-velebit, name: "Nationalpark Sjeverni Velebit", kind: web, category: schutzgebiet, authority: official, url: https://www.np-sjeverni-velebit.hr, used_in: {revier-adria: 1}}
-  - {id: pp-lastovo, name: "Naturpark Lastovo", kind: web, category: schutzgebiet, authority: official, url: https://www.pp-lastovo.hr, used_in: {revier-adria: 1}}
+  - {id: pp-lastovo, name: "Naturpark Lastovo", kind: web, category: schutzgebiet, authority: official, url: https://www.pp-lastovo.hr, used_in: {revier-adria: 2}}
   - {id: parkovi-hrvatske, name: "Parkovi Hrvatske (Schutzgebiete Kroatiens)", kind: web, category: schutzgebiet, authority: official, url: https://www.parkovihrvatske.hr, used_in: {revier-adria: 1}}
   - {id: np-krka, name: "Nationalpark Krka", kind: web, category: schutzgebiet, authority: official, url: https://www.npkrka.hr, used_in: {revier-adria: "+1"}}
   - {id: np-kornati, name: "Nationalpark Kornati", kind: web, category: schutzgebiet, authority: official, url: https://www.np-kornati.hr, used_in: {revier-adria: "+1"}}
 
+  - {id: parco-gargano, name: "Nationalpark Gargano, Meeresschutzgebiet Isole Tremiti (Disciplinare 2026)", kind: web, category: schutzgebiet, authority: official, url: https://www.parcogargano.it, used_in: {revier-adria: 1}}
+
   # 2. Tourismusverbände
-  - {id: istra-hr, name: "Tourismusverband Istrien", kind: web, category: tourismus, authority: official, url: https://www.istra.hr, used_in: {revier-adria: 3}}
+  - {id: istra-hr, name: "Tourismusverband Istrien", kind: web, category: tourismus, authority: official, url: https://www.istra.hr, used_in: {revier-adria: 4}}
   - {id: htz, name: "HTZ (Kroatische Zentrale für Tourismus)", kind: web, category: tourismus, authority: official, url: https://www.htz.hr, used_in: {revier-adria: 3}}
   - {id: turismo-fvg, name: "Turismo FVG", kind: web, category: tourismus, authority: official, url: https://www.turismofvg.it, used_in: {revier-adria: 2}}
   - {id: tz-dubrovnik, name: "Tourismusverband Dubrovnik", kind: web, category: tourismus, authority: official, url: https://www.tzdubrovnik.hr, used_in: {revier-adria: 2}}
@@ -87,11 +111,11 @@ sources:
   - {id: tz-zadar, name: "Tourismusverband Region Zadar", kind: web, category: tourismus, authority: official, url: https://www.zadar.hr, used_in: {revier-adria: 1}}
 
   # 3. Revierportale, Wikis und Seglerdienste
-  - {id: cruiserswiki, name: "CruisersWiki", kind: web, category: revierportal, authority: supplementary, url: https://www.cruiserswiki.org, used_in: {revier-adria: 47}}
-  - {id: noonsite, name: "noonsite", kind: web, category: revierportal, authority: supplementary, url: https://www.noonsite.com, used_in: {revier-adria: 21}}
+  - {id: cruiserswiki, name: "CruisersWiki", kind: web, category: revierportal, authority: supplementary, url: https://www.cruiserswiki.org, used_in: {revier-adria: 48}}
+  - {id: noonsite, name: "noonsite", kind: web, category: revierportal, authority: supplementary, url: https://www.noonsite.com, used_in: {revier-adria: 24}}
   - {id: adac-skipper, name: "ADAC Skipper-Portal", kind: web, category: revierportal, authority: supplementary, url: https://skipper.adac.de, used_in: {revier-adria: "14+1"}}
   - {id: predictwind, name: "PredictWind", kind: web, category: wetter, authority: supplementary, url: https://www.predictwind.com, used_in: {revier-adria: 14}}
-  - {id: seahelp, name: "SeaHelp", kind: web, category: seglerdienst, authority: supplementary, url: https://www.sea-help.eu, used_in: {revier-adria: 8}}
+  - {id: seahelp, name: "SeaHelp", kind: web, category: seglerdienst, authority: supplementary, url: https://www.sea-help.eu, used_in: {revier-adria: 11}}
   - {id: total-croatia-sailing, name: "Total Croatia Sailing", kind: web, category: revierportal, authority: supplementary, url: https://www.total-croatia-sailing.com, used_in: {revier-adria: 8}}
   - {id: enavtika, name: "eNavtika", kind: web, category: revierportal, authority: supplementary, url: https://www.enavtika.si, used_in: {revier-adria: "6+1"}}
   - {id: sea-seek, name: "sea-seek", kind: web, category: revierportal, authority: supplementary, url: https://www.sea-seek.com, used_in: {revier-adria: "5+1"}}
@@ -100,7 +124,12 @@ sources:
   - {id: in-your-pocket, name: "In Your Pocket", kind: web, category: reise, authority: supplementary, url: https://www.inyourpocket.com, used_in: {revier-adria: 1}}
   - {id: sail-the-net, name: "sail-the-net", kind: web, category: revierportal, authority: supplementary, url: https://www.sail-the-net.com, used_in: {revier-adria: 1}}
   - {id: marinatips, name: "marinatips", kind: web, category: revierportal, authority: supplementary, url: https://www.marinatips.com, used_in: {revier-adria: "+2"}}
-  - {id: wikipedia, name: "Wikipedia", kind: web, category: wiki, authority: supplementary, url: https://www.wikipedia.org, terms: "CC BY-SA", used_in: {revier-adria: "+2"}}
+  - {id: wikipedia, name: "Wikipedia", kind: web, category: wiki, authority: supplementary, url: https://www.wikipedia.org, terms: "CC BY-SA", used_in: {revier-adria: "1+2"}}
+
+  - {id: rya, name: "RYA, Country specific advice", kind: web, category: seglerdienst, authority: supplementary, url: https://www.rya.org.uk, used_in: {revier-adria: 2}}
+  - {id: mailasail, name: "mailasail, Navtex-Sendepläne Europa und Mittelmeer", kind: web, category: wetter, authority: supplementary, url: https://weather.mailasail.com, note: "Stand April 2022", used_in: {revier-adria: 1}}
+  - {id: roundrobinvela, name: "Round Robin, Guida rapida VHF nautico", kind: web, category: seglerdienst, authority: supplementary, url: https://www.roundrobinvela.com, used_in: {revier-adria: 1}}
+  - {id: units-miramare, name: "Universität Triest, Lehrmaterial AMP Miramare", kind: web, category: schutzgebiet, authority: supplementary, url: https://moodle2.units.it, used_in: {revier-adria: 1}}
 
   # 3. Marinas, Charter und Yachtagenturen
   - {id: croatia-yachting-charter, name: "Croatia Yachting Charter", kind: web, category: charter, authority: supplementary, url: https://www.croatia-yachting-charter.com, used_in: {revier-adria: 5}}
@@ -124,7 +153,7 @@ sources:
   - {id: skippercity, name: "skippercity", kind: web, category: charter, authority: supplementary, url: https://www.skippercity.com, used_in: {revier-adria: "+1"}}
 
   # 3. Fachzeitschriften und Presse
-  - {id: yacht-de, name: "Yacht (yacht.de)", kind: web, category: presse, authority: supplementary, url: https://www.yacht.de, used_in: {revier-adria: "5+1"}}
+  - {id: yacht-de, name: "Yacht (yacht.de)", kind: web, category: presse, authority: supplementary, url: https://www.yacht.de, used_in: {revier-adria: "8+1"}}
   - {id: total-croatia-news, name: "Total Croatia News", kind: web, category: presse, authority: supplementary, url: https://www.total-croatia-news.com, used_in: {revier-adria: 4}}
   - {id: dockwalk, name: "Dockwalk", kind: web, category: presse, authority: supplementary, url: https://www.dockwalk.com, used_in: {revier-adria: 3}}
   - {id: adriaports, name: "adriaports", kind: web, category: presse, authority: supplementary, url: https://www.adriaports.com, used_in: {revier-adria: 1}}
@@ -136,6 +165,11 @@ sources:
   - {id: yachtrevue, name: "Yachtrevue", kind: web, category: presse, authority: supplementary, url: https://www.yachtrevue.at, used_in: {revier-adria: 1}}
   - {id: boote, name: "Boote (boote-magazin.de)", kind: web, category: presse, authority: supplementary, url: https://www.boote-magazin.de, used_in: {revier-adria: "+1"}}
   - {id: cruiseandferry, name: "cruiseandferry.net", kind: web, category: presse, authority: supplementary, url: https://www.cruiseandferry.net, used_in: {revier-adria: "+1"}}
+
+  - {id: reporter-al, name: "Reporter.al (Albanien)", kind: web, category: presse, authority: supplementary, url: https://www.reporter.al, used_in: {revier-adria: 1}}
+  - {id: il-fatto-quotidiano, name: "Il Fatto Quotidiano", kind: web, category: presse, authority: supplementary, url: https://www.ilfattoquotidiano.it, used_in: {revier-adria: 1}}
+  - {id: nap-ba, name: "nap.ba (Bosnien-Herzegowina)", kind: web, category: presse, authority: supplementary, url: https://nap.ba, used_in: {revier-adria: 1}}
+  - {id: itf, name: "ITF Enhancing Human Security (Kampfmittelräumung)", kind: web, category: organisation, authority: supplementary, url: https://www.itf.si, used_in: {revier-adria: 1}}
 
   # 3. Reiseportale und Reiseblogs
   - {id: secret-adriatic, name: "secret-adriatic", kind: web, category: reise, authority: supplementary, url: https://www.secret-adriatic.com, used_in: {revier-adria: 2}}
@@ -151,8 +185,8 @@ sources:
   # 4. Kartenwerke und Datenbanken
   - {id: openseamap, name: "OpenSeaMap", kind: geodata, category: karte, authority: supplementary, url: https://www.openseamap.org, tool: openseamap, terms: "Daten ODbL 1.0, Kartenbilder CC BY-SA 2.0", used_in: {revier-adria: "1+1"}}
   - {id: openstreetmap, name: "OpenStreetMap", kind: geodata, category: karte, authority: supplementary, url: https://www.openstreetmap.org, tool: openseamap, terms: "ODbL 1.0; Nennung „© OpenStreetMap-Mitwirkende“", note: "Küstenlinien der Hafenpläne (Bildnachweis in 40 Abschnitten); Abfrage über das Werkzeug openseamap", used_in: {revier-adria: 40}}
-  - {id: mysea, name: "mySea", kind: web, category: datenbank, authority: supplementary, url: https://www.my-sea.com, used_in: {revier-adria: "7+2"}}
+  - {id: mysea, name: "mySea", kind: web, category: datenbank, authority: supplementary, url: https://www.my-sea.com, used_in: {revier-adria: "8+2"}}
   - {id: noforeignland, name: "noforeignland", kind: web, category: datenbank, authority: supplementary, url: https://www.noforeignland.com, used_in: {revier-adria: 3}}
-  - {id: navily, name: "Navily", kind: web, category: datenbank, authority: supplementary, url: https://www.navily.com, used_in: {revier-adria: 1}}
+  - {id: navily, name: "Navily", kind: web, category: datenbank, authority: supplementary, url: https://www.navily.com, used_in: {revier-adria: 2}}
   - {id: nga-dnc, name: "NGA Digital Nautical Charts 8, 9 und 10", kind: chart, category: seekarte, authority: official, url: https://msi.nga.mil, note: "nur nach Angabe von Pub. 131/132 genannt", used_in: {revier-adria: 1}}
   - {id: us-charts-54xxx, name: "US-Seekarten 54095 bis 54223 (Kartenrahmen in den NGA-Übersichten)", kind: chart, category: seekarte, authority: official, url: https://msi.nga.mil, used_in: {revier-adria: 0}}
