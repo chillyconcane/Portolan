@@ -1,0 +1,9 @@
+id: ser-portolan-italien-malta
+title: Portolan Italien und Malta
+kind: standalone
+description: 'Revierführer für die Westküste Italiens, die großen Inseln und Malta nach den Sailing Directions PUB 131: Sizilien mit Liparischen Inseln und Malta, Tyrrhenisches Meer, Sardinien, Ligurien und Toskana.'
+volumes:
+- buch/sizilien-und-malta
+- buch/tyrrhenisches-meer
+- buch/sardinien
+- buch/ligurien-und-toskana
