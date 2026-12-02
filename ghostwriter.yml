@@ -7,10 +7,10 @@ project:
   author: "CyberLefl325"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: ""   # ein Satz
-  description: ""          # ausführliche Beschreibung
-  target_audience: ""
-  book_type: ""
+  description_short: "Ein Revierführer für Skipper, die einen Törn an der italienischen Adriaküste selbst planen: Küsten, Häfen und Ankerplätze vom Golf von Tarent über Apulien und den Gargano bis zum Po-Delta und in den Golf von Venedig, dazu Wind, Wetter und Strömung, mit nachgeprüften und belegten Angaben."   # ein Satz
+  description: "Fachbuch zur Törnplanung an der italienischen Küste der Adria und im Golf von Tarent, von Süden nach Norden: Golf von Tarent, Apulien mit Santa Maria di Leuca, Otranto, Brindisi und Bari, der Gargano mit den Tremiti-Inseln, die Küste der Abruzzen, Marken und Emilia-Romagna bis zum Po-Delta und der Golf von Venedig mit Chioggia, Venedig, der Lagune, Caorle und Lignano. Die Ostküste der Adria behandelt Band 1 der Reihe, „Ostadria“. Grundlage sind die amtlichen US-Seehandbücher Pub. 131 (Sailing Directions, Stand 2011, gemeinfrei). Alles, was sich seither geändert haben kann, wird nachrecherchiert und mit Quellen belegt. Das Buch ersetzt keine amtlichen Seekarten und Nachrichten für Seefahrer."          # ausführliche Beschreibung
+  target_audience: "Skipper, die einen Törn an der italienischen Adriaküste und im Golf von Tarent selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
+  book_type: "Fachbuch"
   status: "concept"
   current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
 
@@ -89,7 +89,101 @@ typesetting:
 #         title: "Zielsetzung"
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
-  chapters: []
+  chapters:
+  - id: ch-01-revier-im-ueberblick
+    title: "Das Revier im Überblick"
+    path: chapters/01-revier-im-ueberblick
+    status: planned
+    sections:
+    - id: sec-01-01-gebrauch-des-buchs
+      title: "Zum Gebrauch des Buchs"
+      path: chapters/01-revier-im-ueberblick/sections/01-gebrauch-des-buchs.md
+  - id: ch-02-golf-von-tarent
+    title: "Golf von Tarent"
+    path: chapters/02-golf-von-tarent
+    status: planned
+    sections:
+    - id: sec-02-01-golf-von-tarent-ueberblick
+      title: "Der Golf von Tarent im Überblick"
+      path: chapters/02-golf-von-tarent/sections/01-ueberblick.md
+  - id: ch-03-apulien
+    title: "Apulien"
+    path: chapters/03-apulien
+    status: planned
+    sections:
+    - id: sec-09-01-leuca-castro
+      title: "Santa Maria di Leuca und Castro"
+      path: chapters/03-apulien/sections/01-leuca-castro.md
+    - id: sec-09-02-otranto
+      title: "Otranto"
+      path: chapters/03-apulien/sections/02-otranto.md
+    - id: sec-09-03-brindisi
+      title: "Brindisi"
+      path: chapters/03-apulien/sections/03-brindisi.md
+    - id: sec-09-04-monopoli-polignano
+      title: "Monopoli und Polignano a Mare"
+      path: chapters/03-apulien/sections/04-monopoli-polignano.md
+    - id: sec-09-05-bari
+      title: "Bari"
+      path: chapters/03-apulien/sections/05-bari.md
+    - id: sec-09-06-molfetta-trani-barletta
+      title: "Molfetta, Trani und Barletta"
+      path: chapters/03-apulien/sections/06-molfetta-trani-barletta.md
+    - id: sec-09-07-manfredonia
+      title: "Manfredonia"
+      path: chapters/03-apulien/sections/07-manfredonia.md
+  - id: ch-04-gargano-po-delta
+    title: "Vom Gargano bis zum Po-Delta"
+    path: chapters/04-gargano-po-delta
+    status: planned
+    sections:
+    - id: sec-10-01-vieste-peschici
+      title: "Vieste und Peschici"
+      path: chapters/04-gargano-po-delta/sections/01-vieste-peschici.md
+    - id: sec-10-02-tremiti
+      title: "Die Tremiti-Inseln"
+      path: chapters/04-gargano-po-delta/sections/02-tremiti.md
+    - id: sec-10-03-termoli-vasto-ortona
+      title: "Termoli, Vasto und Ortona"
+      path: chapters/04-gargano-po-delta/sections/03-termoli-vasto-ortona.md
+    - id: sec-10-04-pescara
+      title: "Pescara"
+      path: chapters/04-gargano-po-delta/sections/04-pescara.md
+    - id: sec-10-05-san-benedetto-civitanova
+      title: "Von San Benedetto bis Civitanova"
+      path: chapters/04-gargano-po-delta/sections/05-san-benedetto-civitanova.md
+    - id: sec-10-06-ancona
+      title: "Ancona"
+      path: chapters/04-gargano-po-delta/sections/06-ancona.md
+    - id: sec-10-07-fano-pesaro
+      title: "Fano und Pesaro"
+      path: chapters/04-gargano-po-delta/sections/07-fano-pesaro.md
+    - id: sec-10-08-rimini-cervia
+      title: "Rimini und Cervia"
+      path: chapters/04-gargano-po-delta/sections/08-rimini-cervia.md
+    - id: sec-10-09-ravenna-porto-garibaldi
+      title: "Ravenna und Porto Garibaldi"
+      path: chapters/04-gargano-po-delta/sections/09-ravenna-porto-garibaldi.md
+  - id: ch-05-golf-von-venedig
+    title: "Golf von Venedig"
+    path: chapters/05-golf-von-venedig
+    status: planned
+    sections:
+    - id: sec-11-01-po-delta
+      title: "Das Po-Delta"
+      path: chapters/05-golf-von-venedig/sections/01-po-delta.md
+    - id: sec-11-02-chioggia
+      title: "Chioggia"
+      path: chapters/05-golf-von-venedig/sections/02-chioggia.md
+    - id: sec-11-03-venedig
+      title: "Venedig"
+      path: chapters/05-golf-von-venedig/sections/03-venedig.md
+    - id: sec-11-04-lagune
+      title: "Die Lagune von Venedig"
+      path: chapters/05-golf-von-venedig/sections/04-lagune.md
+    - id: sec-11-05-caorle-lignano
+      title: "Caorle und Lignano"
+      path: chapters/05-golf-von-venedig/sections/05-caorle-lignano.md
 
 public:
   site: true
