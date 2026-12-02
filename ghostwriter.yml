@@ -6,11 +6,11 @@ project:
   subtitle: ""
   author: "CyberLefl325"
   language: "de"
-  translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: ""   # ein Satz
-  description: ""          # ausführliche Beschreibung
-  target_audience: ""
-  book_type: ""
+  translations_planned: [en, it]   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
+  description_short: "Ein Revierführer für Skipper, die einen Törn an der italienischen Tyrrhenisküste selbst planen: von Civitavecchia über die Pontinischen Inseln, den Golf von Neapel und die Amalfiküste bis nach Kalabrien und an die Straße von Messina, außerdem Wind, Wetter und Strömung, mit nachgeprüften und belegten Angaben."   # ein Satz
+  description: "Fachbuch zur Törnplanung an der Westküste Italiens südlich der Toskana, von Norden nach Süden: Latium mit Civitavecchia, Fiumicino und Anzio, Circeo, Gaeta und die Pontinischen Inseln Ponza, Palmarola und Ventotene, der Golf von Neapel mit Ischia, Procida und Capri, die Amalfiküste, Salerno und der Cilento, der Golf von Policastro und die Küste Kalabriens mit Tropea bis zur kalabrischen Seite der Straße von Messina und Capo Spartivento. Die Küste der Toskana mit dem Monte Argentario behandelt der Band Ligurien und Toskana, die sizilianische Seite der Straße von Messina der Band Sizilien und Malta. Grundlage ist das amtliche US-Seehandbuch Pub. 131 (Sailing Directions, Stand 2011, gemeinfrei), Sektor 13. Alles, was sich seither geändert haben kann, wird nachrecherchiert und mit Quellen belegt. Das Buch ersetzt keine amtlichen Seekarten und Nachrichten für Seefahrer."          # ausführliche Beschreibung
+  target_audience: "Skipper, die einen Törn an der Küste von Latium, Kampanien oder Kalabrien selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
+  book_type: "Fachbuch"
   status: "concept"
   current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
 
@@ -28,7 +28,18 @@ ai_settings:
 # available: Dienste, die du schon hast (IDs aus providers.yml). Nur diese werden Aufgaben
 #            zugeteilt; weitere später im Formular „KI-Dienste“ hinzufügen.
 ai_providers:
-  available: []
+  available: [google]
+  services:
+    google:
+      access: api
+      github_connected: false
+      api_key_secret: GEMINI_API_KEY
+      # Preise in EUR (Projektwährung) für gemini-3.8-flash, Einführungspreis bis 31.12.2026
+      # ($0,75 / $3,75 pro 1 Mio. Tokens, Kurs 1 USD = 0,87 EUR, Stand 22.11.2026).
+      # Ab 1.1.2027 verdoppeln: 1.30 / 6.52. Suchen: 5.000/Monat gratis, danach 12.18 EUR pro 1.000.
+      price_input_per_mtok: 0.65
+      price_output_per_mtok: 3.26
+      price_per_1k_searches: 0
   default:
     provider: "chat"
     model: ""
@@ -56,7 +67,7 @@ ai_providers:
     require_web_research_for_research_role: true
 
 workflow:
-  current_phase: "wizard"
+  current_phase: "writing"
   current_chapter_id: null
   current_section_id: null
   require_section_writing_approval: true
@@ -68,6 +79,9 @@ updates:
   auto: true          # neue GhostWriter-Versionen automatisch einspielen (docs/UPDATES.md)
 changes:
   auto_merge: false   # gespeicherte Änderungen sofort übernehmen statt über „Änderungen übernehmen“ (START.md, Abschnitt 0)
+limits:
+  # GitHub-Actions-Kontingent pro Monat: 2000 Freiminuten + 40 $ Budget ÷ 0,006 $ je Linux-Minute (Stand 28.11.2026)
+  actions_minutes_monthly: 8667
 typesetting:
   # Buchsatz für PDF, DOCX und EPUB der Auflagen (Projekteinstellungen)
   page_size: a5        # a5 | 12x19 | 13.5x21.5 | a4
@@ -89,9 +103,164 @@ typesetting:
 #         title: "Zielsetzung"
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
-  chapters: []
+  chapters:
+  - id: ch-01-das-revier-im-ueberblick
+    title: "Das Revier im Überblick"
+    path: chapters/01-das-revier-im-ueberblick
+    status: planned
+    sections:
+    - id: sec-01-01-zum-gebrauch-des-buchs
+      title: "Zum Gebrauch des Buchs"
+      path: chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md
+    - id: sec-01-02-wind-im-tyrrhenischen-meer
+      title: "Wind im Tyrrhenischen Meer"
+      path: chapters/01-das-revier-im-ueberblick/sections/02-wind-im-tyrrhenischen-meer.md
+    - id: sec-01-03-stroemung-und-seegang
+      title: "Strömung und Seegang"
+      path: chapters/01-das-revier-im-ueberblick/sections/03-stroemung-und-seegang.md
+    - id: sec-01-04-betonnung-karten-wetterberichte-und-funk
+      title: "Betonnung, Karten, Wetterberichte und Funk"
+      path: chapters/01-das-revier-im-ueberblick/sections/04-betonnung-karten-wetterberichte-und-funk.md
+    - id: sec-01-05-formalitaeten-in-italien
+      title: "Formalitäten in Italien"
+      path: chapters/01-das-revier-im-ueberblick/sections/05-formalitaeten-in-italien.md
+    - id: sec-01-06-sperr-und-schutzgebiete
+      title: "Sperr- und Schutzgebiete"
+      path: chapters/01-das-revier-im-ueberblick/sections/06-sperr-und-schutzgebiete.md
+  - id: ch-02-latium-civitavecchia-bis-anzio
+    title: "Latium – Civitavecchia bis Anzio"
+    path: chapters/02-latium-civitavecchia-bis-anzio
+    status: planned
+    sections:
+    - id: sec-02-01-civitavecchia-und-riva-di-traiano
+      title: "Civitavecchia und Riva di Traiano"
+      path: chapters/02-latium-civitavecchia-bis-anzio/sections/01-civitavecchia-und-riva-di-traiano.md
+    - id: sec-02-02-santa-marinella-und-santa-severa
+      title: "Santa Marinella und Santa Severa"
+      path: chapters/02-latium-civitavecchia-bis-anzio/sections/02-santa-marinella-und-santa-severa.md
+    - id: sec-02-03-fiumicino-und-ostia
+      title: "Fiumicino und Ostia"
+      path: chapters/02-latium-civitavecchia-bis-anzio/sections/03-fiumicino-und-ostia.md
+    - id: sec-02-04-anzio-und-nettuno
+      title: "Anzio und Nettuno"
+      path: chapters/02-latium-civitavecchia-bis-anzio/sections/04-anzio-und-nettuno.md
+  - id: ch-03-circeo-gaeta-und-die-pontinischen-inseln
+    title: "Circeo, Gaeta und die Pontinischen Inseln"
+    path: chapters/03-circeo-gaeta-und-die-pontinischen-inseln
+    status: planned
+    sections:
+    - id: sec-03-01-san-felice-circeo-und-terracina
+      title: "San Felice Circeo und Terracina"
+      path: chapters/03-circeo-gaeta-und-die-pontinischen-inseln/sections/01-san-felice-circeo-und-terracina.md
+    - id: sec-03-02-ponza-und-palmarola
+      title: "Ponza und Palmarola"
+      path: chapters/03-circeo-gaeta-und-die-pontinischen-inseln/sections/02-ponza-und-palmarola.md
+    - id: sec-03-03-ventotene-und-santo-stefano
+      title: "Ventotene und Santo Stefano"
+      path: chapters/03-circeo-gaeta-und-die-pontinischen-inseln/sections/03-ventotene-und-santo-stefano.md
+    - id: sec-03-04-gaeta-und-formia
+      title: "Gaeta und Formia"
+      path: chapters/03-circeo-gaeta-und-die-pontinischen-inseln/sections/04-gaeta-und-formia.md
+  - id: ch-04-golf-von-neapel
+    title: "Golf von Neapel"
+    path: chapters/04-golf-von-neapel
+    status: planned
+    sections:
+    - id: sec-04-01-ischia
+      title: "Ischia"
+      path: chapters/04-golf-von-neapel/sections/01-ischia.md
+    - id: sec-04-02-procida
+      title: "Procida"
+      path: chapters/04-golf-von-neapel/sections/02-procida.md
+    - id: sec-04-03-pozzuoli-und-baia
+      title: "Pozzuoli und Baia"
+      path: chapters/04-golf-von-neapel/sections/03-pozzuoli-und-baia.md
+    - id: sec-04-04-neapel
+      title: "Neapel"
+      path: chapters/04-golf-von-neapel/sections/04-neapel.md
+    - id: sec-04-05-castellammare-di-stabia-und-sorrent
+      title: "Castellammare di Stabia und Sorrent"
+      path: chapters/04-golf-von-neapel/sections/05-castellammare-di-stabia-und-sorrent.md
+    - id: sec-04-06-capri
+      title: "Capri"
+      path: chapters/04-golf-von-neapel/sections/06-capri.md
+  - id: ch-05-amalfikueste-und-cilento
+    title: "Amalfiküste und Cilento"
+    path: chapters/05-amalfikueste-und-cilento
+    status: planned
+    sections:
+    - id: sec-05-01-positano-und-amalfi
+      title: "Positano und Amalfi"
+      path: chapters/05-amalfikueste-und-cilento/sections/01-positano-und-amalfi.md
+    - id: sec-05-02-salerno
+      title: "Salerno"
+      path: chapters/05-amalfikueste-und-cilento/sections/02-salerno.md
+    - id: sec-05-03-agropoli
+      title: "Agropoli"
+      path: chapters/05-amalfikueste-und-cilento/sections/03-agropoli.md
+    - id: sec-05-04-acciaroli-und-casal-velino
+      title: "Acciaroli und Casal Velino"
+      path: chapters/05-amalfikueste-und-cilento/sections/04-acciaroli-und-casal-velino.md
+    - id: sec-05-05-palinuro-und-marina-di-camerota
+      title: "Palinuro und Marina di Camerota"
+      path: chapters/05-amalfikueste-und-cilento/sections/05-palinuro-und-marina-di-camerota.md
+  - id: ch-06-golf-von-policastro-und-kalabrien
+    title: "Golf von Policastro und Kalabrien"
+    path: chapters/06-golf-von-policastro-und-kalabrien
+    status: planned
+    sections:
+    - id: sec-06-01-golf-von-policastro
+      title: "Golf von Policastro"
+      path: chapters/06-golf-von-policastro-und-kalabrien/sections/01-golf-von-policastro.md
+    - id: sec-06-02-von-scalea-bis-amantea
+      title: "Von Scalea bis Amantea"
+      path: chapters/06-golf-von-policastro-und-kalabrien/sections/02-von-scalea-bis-amantea.md
+    - id: sec-06-03-golf-von-santeufemia
+      title: "Golf von Sant'Eufemia"
+      path: chapters/06-golf-von-policastro-und-kalabrien/sections/03-golf-von-santeufemia.md
+    - id: sec-06-04-tropea-und-capo-vaticano
+      title: "Tropea und Capo Vaticano"
+      path: chapters/06-golf-von-policastro-und-kalabrien/sections/04-tropea-und-capo-vaticano.md
+    - id: sec-06-05-golf-von-gioia
+      title: "Golf von Gioia"
+      path: chapters/06-golf-von-policastro-und-kalabrien/sections/05-golf-von-gioia.md
+  - id: ch-07-kalabrische-seite-der-strasse-von-messina
+    title: "Kalabrische Seite der Straße von Messina"
+    path: chapters/07-kalabrische-seite-der-strasse-von-messina
+    status: planned
+    sections:
+    - id: sec-07-01-scilla
+      title: "Scilla"
+      path: chapters/07-kalabrische-seite-der-strasse-von-messina/sections/01-scilla.md
+    - id: sec-07-02-villa-san-giovanni-und-reggio-calabria
+      title: "Villa San Giovanni und Reggio Calabria"
+      path: chapters/07-kalabrische-seite-der-strasse-von-messina/sections/02-villa-san-giovanni-und-reggio-calabria.md
+    - id: sec-07-03-von-capo-dellarmi-bis-capo-spartivento
+      title: "Von Capo dell'Armi bis Capo Spartivento"
+      path: chapters/07-kalabrische-seite-der-strasse-von-messina/sections/03-von-capo-dellarmi-bis-capo-spartivento.md
 
 public:
   site: true
   search: true
   feedback: "off"
+
+style:
+  # Eigener Stil für dieses Fachbuch; ersetzt die Standard-Erzählstimme aus assistant.yml.
+  perspective: "keine Ich-Perspektive; sachliche Beschreibung des Reviers"
+  tense: "Präsens"
+  address: "keine direkte Leseransprache als Grundform; Handlungsempfehlungen knapp im Imperativ oder unpersönlich"
+  register: "neutrales Standarddeutsch für Leser in Deutschland, Österreich und der Schweiz; seemännische Fachsprache auf dem Niveau eines Segelscheins"
+  tone:
+    - "sachlich"
+    - "knapp und nüchtern, wie ein Hafenhandbuch"
+  features:
+    - "Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten"
+    - "Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend"
+    - "Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen"
+    - "Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben"
+    - "keine touristischen Werbeformeln, keine Anekdoten"
+  source: "übernommen aus Band 1 (Revier Adria) am 29.11.2026"
+
+ai_disclosure:
+  mode: functions
+  placement: imprint
