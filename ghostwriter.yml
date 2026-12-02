@@ -1,10 +1,10 @@
 data_version: 1   # Datenstruktur-Version des Buchs (scripts/migrate_project.py), nicht von Hand ändern
 project:
   title: ""
-  title_short: ""          # Kurztitel für Badge, Listen und Auflagen-Namen
-  working_title: ""
+  title_short: "Ligurien und Toskana"          # Kurztitel für Badge, Listen und Auflagen-Namen
+  working_title: "Ligurien und Toskana mit Elba"
   subtitle: ""
-  author: ""
+  author: "CyberLefl325"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
   description_short: ""   # ein Satz
