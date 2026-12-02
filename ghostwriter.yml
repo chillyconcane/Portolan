@@ -7,10 +7,10 @@ project:
   author: "CyberLefl325"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: ""   # ein Satz
-  description: ""          # ausführliche Beschreibung
-  target_audience: ""
-  book_type: ""
+  description_short: "Ein Revierführer für Skipper, die einen Törn an der Mittelmeerküste Marokkos und Algeriens selbst planen: von der Südseite der Straße von Gibraltar mit Tanger und Ceuta an der Rifküste entlang über Melilla bis zur algerischen Grenze und weiter über Oran und Algier bis Annaba und El Kala, außerdem Wind, Wetter, Strömung und Formalitäten, mit nachgeprüften und belegten Angaben."   # ein Satz
+  description: "Fachbuch zur Törnplanung an der Mittelmeerküste Marokkos und Algeriens, in Fahrtrichtung von West nach Ost: die Südseite der Straße von Gibraltar mit Tanger, Tanger Med und Ceuta, die marokkanische Rifküste mit Marina Smir, Al Hoceïma, Melilla und Saïdia, dann Westalgerien mit Ghazaouet, Oran und Arzew, die Küste von Ténès über Cherchell bis Algier und Ostalgerien mit Béjaïa, Jijel, Skikda, Annaba und El Kala bis zur tunesischen Grenze. Die Nordseite der Straße von Gibraltar folgt im Band Costa del Sol, Tunesien und Libyen im Band Tunesien und Libyen. Grundlage ist das amtliche US-Seehandbuch Pub. 131 (Sailing Directions, Stand 2011, gemeinfrei), Sektor 1 (Südseite), Sektoren 5 und 6 und Sektor 7 (Westteil). Alles, was sich seither geändert haben kann, wird nachrecherchiert und mit Quellen belegt. Das Buch ersetzt keine amtlichen Seekarten und Nachrichten für Seefahrer."          # ausführliche Beschreibung
+  target_audience: "Skipper, die einen Törn an der nordafrikanischen Küste oder eine Überführung durch die Straße von Gibraltar selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
+  book_type: "Fachbuch"
   status: "concept"
   current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
 
@@ -28,7 +28,18 @@ ai_settings:
 # available: Dienste, die du schon hast (IDs aus providers.yml). Nur diese werden Aufgaben
 #            zugeteilt; weitere später im Formular „KI-Dienste“ hinzufügen.
 ai_providers:
-  available: []
+  available: [google]
+  services:
+    google:
+      access: api
+      github_connected: false
+      api_key_secret: GEMINI_API_KEY
+      # Preise in EUR (Projektwährung) für gemini-3.8-flash, Einführungspreis bis 31.12.2026
+      # ($0,75 / $3,75 pro 1 Mio. Tokens, Kurs 1 USD = 0,87 EUR, Stand 22.11.2026).
+      # Ab 1.1.2027 verdoppeln: 1.30 / 6.52. Suchen: 5.000/Monat gratis, danach 12.18 EUR pro 1.000.
+      price_input_per_mtok: 0.65
+      price_output_per_mtok: 3.26
+      price_per_1k_searches: 0
   default:
     provider: "chat"
     model: ""
@@ -56,7 +67,7 @@ ai_providers:
     require_web_research_for_research_role: true
 
 workflow:
-  current_phase: "wizard"
+  current_phase: "writing"
   current_chapter_id: null
   current_section_id: null
   require_section_writing_approval: true
@@ -68,6 +79,9 @@ updates:
   auto: true          # neue GhostWriter-Versionen automatisch einspielen (docs/UPDATES.md)
 changes:
   auto_merge: false   # gespeicherte Änderungen sofort übernehmen statt über „Änderungen übernehmen“ (START.md, Abschnitt 0)
+limits:
+  # GitHub-Actions-Kontingent pro Monat: 2000 Freiminuten + 40 $ Budget ÷ 0,006 $ je Linux-Minute (Stand 28.11.2026)
+  actions_minutes_monthly: 8667
 typesetting:
   # Buchsatz für PDF, DOCX und EPUB der Auflagen (Projekteinstellungen)
   page_size: a5        # a5 | 12x19 | 13.5x21.5 | a4
@@ -89,9 +103,144 @@ typesetting:
 #         title: "Zielsetzung"
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
-  chapters: []
+  chapters:
+  - id: ch-01-das-revier-im-ueberblick
+    title: "Das Revier im Überblick"
+    path: chapters/01-das-revier-im-ueberblick
+    status: planned
+    sections:
+    - id: sec-01-01-zum-gebrauch-des-buchs
+      title: "Zum Gebrauch des Buchs"
+      path: chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md
+    - id: sec-01-02-wind-in-der-strasse-von-gibraltar-und-vor-dem-maghreb
+      title: "Wind in der Straße von Gibraltar und vor dem Maghreb"
+      path: chapters/01-das-revier-im-ueberblick/sections/02-wind-in-der-strasse-von-gibraltar-und-vor-dem-maghreb.md
+    - id: sec-01-03-stroemung-und-seegang
+      title: "Strömung und Seegang"
+      path: chapters/01-das-revier-im-ueberblick/sections/03-stroemung-und-seegang.md
+    - id: sec-01-04-betonnung-karten-wetterberichte-und-funk
+      title: "Betonnung, Karten, Wetterberichte und Funk"
+      path: chapters/01-das-revier-im-ueberblick/sections/04-betonnung-karten-wetterberichte-und-funk.md
+    - id: sec-01-05-formalitaeten-in-marokko-algerien-und-den-spanischen-exklaven
+      title: "Formalitäten in Marokko, Algerien und den spanischen Exklaven"
+      path: chapters/01-das-revier-im-ueberblick/sections/05-formalitaeten-in-marokko-algerien-und-den-spanischen-exklaven.md
+    - id: sec-01-06-verkehrstrennung-sperr-und-schutzgebiete
+      title: "Verkehrstrennung, Sperr- und Schutzgebiete"
+      path: chapters/01-das-revier-im-ueberblick/sections/06-verkehrstrennung-sperr-und-schutzgebiete.md
+  - id: ch-02-strasse-von-gibraltar-suedseite
+    title: "Straße von Gibraltar, Südseite"
+    path: chapters/02-strasse-von-gibraltar-suedseite
+    status: planned
+    sections:
+    - id: sec-02-01-kap-spartel-und-tanger
+      title: "Kap Spartel und Tanger"
+      path: chapters/02-strasse-von-gibraltar-suedseite/sections/01-kap-spartel-und-tanger.md
+    - id: sec-02-02-tanger-med-und-ksar-es-seghir
+      title: "Tanger Med und Ksar es-Seghir"
+      path: chapters/02-strasse-von-gibraltar-suedseite/sections/02-tanger-med-und-ksar-es-seghir.md
+    - id: sec-02-03-ceuta
+      title: "Ceuta"
+      path: chapters/02-strasse-von-gibraltar-suedseite/sections/03-ceuta.md
+  - id: ch-03-marokkanische-mittelmeerkueste
+    title: "Marokkanische Mittelmeerküste"
+    path: chapters/03-marokkanische-mittelmeerkueste
+    status: planned
+    sections:
+    - id: sec-03-01-marina-smir-kabila-und-mdiq
+      title: "Marina Smir, Kabila und M’diq"
+      path: chapters/03-marokkanische-mittelmeerkueste/sections/01-marina-smir-kabila-und-mdiq.md
+    - id: sec-03-02-von-cap-mazari-bis-al-hoceima
+      title: "Von Cap Mazari bis Al Hoceïma"
+      path: chapters/03-marokkanische-mittelmeerkueste/sections/02-von-cap-mazari-bis-al-hoceima.md
+    - id: sec-03-03-al-hoceima
+      title: "Al Hoceïma"
+      path: chapters/03-marokkanische-mittelmeerkueste/sections/03-al-hoceima.md
+    - id: sec-03-04-melilla-und-nador
+      title: "Melilla und Nador"
+      path: chapters/03-marokkanische-mittelmeerkueste/sections/04-melilla-und-nador.md
+    - id: sec-03-05-islas-chafarinas-und-saidia
+      title: "Islas Chafarinas und Saïdia"
+      path: chapters/03-marokkanische-mittelmeerkueste/sections/05-islas-chafarinas-und-saidia.md
+  - id: ch-04-westalgerien
+    title: "Westalgerien"
+    path: chapters/04-westalgerien
+    status: planned
+    sections:
+    - id: sec-04-01-ghazaouet-und-die-iles-habibas
+      title: "Ghazaouet und die Îles Habibas"
+      path: chapters/04-westalgerien/sections/01-ghazaouet-und-die-iles-habibas.md
+    - id: sec-04-02-beni-saf
+      title: "Beni Saf"
+      path: chapters/04-westalgerien/sections/02-beni-saf.md
+    - id: sec-04-03-oran-und-mers-el-kebir
+      title: "Oran und Mers el-Kébir"
+      path: chapters/04-westalgerien/sections/03-oran-und-mers-el-kebir.md
+    - id: sec-04-04-arzew-und-mostaganem
+      title: "Arzew und Mostaganem"
+      path: chapters/04-westalgerien/sections/04-arzew-und-mostaganem.md
+  - id: ch-05-von-tenes-bis-algier
+    title: "Von Ténès bis Algier"
+    path: chapters/05-von-tenes-bis-algier
+    status: planned
+    sections:
+    - id: sec-05-01-tenes
+      title: "Ténès"
+      path: chapters/05-von-tenes-bis-algier/sections/01-tenes.md
+    - id: sec-05-02-cherchell-und-tipasa
+      title: "Cherchell und Tipasa"
+      path: chapters/05-von-tenes-bis-algier/sections/02-cherchell-und-tipasa.md
+    - id: sec-05-03-sidi-fredj
+      title: "Sidi Fredj"
+      path: chapters/05-von-tenes-bis-algier/sections/03-sidi-fredj.md
+    - id: sec-05-04-algier
+      title: "Algier"
+      path: chapters/05-von-tenes-bis-algier/sections/04-algier.md
+  - id: ch-06-ostalgerien
+    title: "Ostalgerien"
+    path: chapters/06-ostalgerien
+    status: planned
+    sections:
+    - id: sec-06-01-dellys-und-azeffoun
+      title: "Dellys und Azeffoun"
+      path: chapters/06-ostalgerien/sections/01-dellys-und-azeffoun.md
+    - id: sec-06-02-bejaia
+      title: "Béjaïa"
+      path: chapters/06-ostalgerien/sections/02-bejaia.md
+    - id: sec-06-03-jijel-und-djen-djen
+      title: "Jijel und Djen Djen"
+      path: chapters/06-ostalgerien/sections/03-jijel-und-djen-djen.md
+    - id: sec-06-04-collo-und-skikda
+      title: "Collo und Skikda"
+      path: chapters/06-ostalgerien/sections/04-collo-und-skikda.md
+    - id: sec-06-05-annaba
+      title: "Annaba"
+      path: chapters/06-ostalgerien/sections/05-annaba.md
+    - id: sec-06-06-el-kala
+      title: "El Kala"
+      path: chapters/06-ostalgerien/sections/06-el-kala.md
 
 public:
   site: true
   search: true
   feedback: "off"
+
+style:
+  # Eigener Stil für dieses Fachbuch; ersetzt die Standard-Erzählstimme aus assistant.yml.
+  perspective: "keine Ich-Perspektive; sachliche Beschreibung des Reviers"
+  tense: "Präsens"
+  address: "keine direkte Leseransprache als Grundform; Handlungsempfehlungen knapp im Imperativ oder unpersönlich"
+  register: "neutrales Standarddeutsch für Leser in Deutschland, Österreich und der Schweiz; seemännische Fachsprache auf dem Niveau eines Segelscheins"
+  tone:
+    - "sachlich"
+    - "knapp und nüchtern, wie ein Hafenhandbuch"
+  features:
+    - "Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten"
+    - "Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend"
+    - "Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen"
+    - "Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben"
+    - "keine touristischen Werbeformeln, keine Anekdoten"
+  source: "übernommen aus Rund um Athen (Serie Portolan Griechenland) am 2.12.2026"
+
+ai_disclosure:
+  mode: functions
+  placement: imprint
