@@ -16,12 +16,12 @@ Pub. 131, allgemeine Hinweise zu Sektor 3; Vorschriften und Funk werden nachrech
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Zum Gebrauch des Buchs | `planned` |
-| 1.2 | Wind und Wetter an der Ostküste | `planned` |
-| 1.3 | Strömung und Seegang | `planned` |
-| 1.4 | Betonnung, Karten, Wetterberichte und Funk | `planned` |
-| 1.5 | Formalitäten in Spanien | `planned` |
-| 1.6 | Sperr- und Schutzgebiete | `planned` |
+| 1.1 | Zum Gebrauch des Buchs | `writing` |
+| 1.2 | Wind und Wetter an der Ostküste | `writing` |
+| 1.3 | Strömung und Seegang | `writing` |
+| 1.4 | Betonnung, Karten, Wetterberichte und Funk | `writing` |
+| 1.5 | Formalitäten in Spanien | `writing` |
+| 1.6 | Sperr- und Schutzgebiete | `writing` |
 
 ## Kapitelstatus
 
