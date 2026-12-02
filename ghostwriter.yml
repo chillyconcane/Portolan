@@ -6,11 +6,11 @@ project:
   subtitle: ""
   author: "CyberLefl325"
   language: "de"
-  translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: ""   # ein Satz
-  description: ""          # ausführliche Beschreibung
-  target_audience: ""
-  book_type: ""
+  translations_planned: [en, it]   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
+  description_short: "Ein Revierführer für Skipper, die einen Törn rund um Sizilien selbst planen: die Straße von Messina, die Liparischen Inseln, die Nord-, Süd- und Ostküste Siziliens mit den Ägadischen Inseln, Pantelleria und den Pelagischen Inseln sowie Malta, außerdem Wind, Wetter und Strömung, mit nachgeprüften und belegten Angaben."   # ein Satz
+  description: "Fachbuch zur Törnplanung rund um Sizilien, im Uhrzeigersinn ab der Straße von Messina: Messina und Milazzo, die Liparischen (Äolischen) Inseln mit Lipari, Vulcano, Salina, Panarea, Stromboli, Filicudi und Alicudi, die Nordküste mit Cefalù, Palermo und Ustica, Trapani und die Ägadischen Inseln, die Südküste von Mazara del Vallo bis Capo Passero und die Ostküste mit Siracusa, Augusta, Catania und Taormina. Dazu die Inseln in der Straße von Sizilien, Pantelleria, Lampedusa und Linosa, sowie Malta mit Gozo und Comino. Die kalabrische Seite der Straße von Messina behandelt der Band Tyrrhenisches Meer. Grundlage ist das amtliche US-Seehandbuch Pub. 131 (Sailing Directions, Stand 2011, gemeinfrei), Sektoren 14 und 15. Alles, was sich seither geändert haben kann, wird nachrecherchiert und mit Quellen belegt. Das Buch ersetzt keine amtlichen Seekarten und Nachrichten für Seefahrer."          # ausführliche Beschreibung
+  target_audience: "Skipper, die einen Törn rund um Sizilien, zu den Liparischen Inseln oder nach Malta selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
+  book_type: "Fachbuch"
   status: "concept"
   current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
 
@@ -28,7 +28,18 @@ ai_settings:
 # available: Dienste, die du schon hast (IDs aus providers.yml). Nur diese werden Aufgaben
 #            zugeteilt; weitere später im Formular „KI-Dienste“ hinzufügen.
 ai_providers:
-  available: []
+  available: [google]
+  services:
+    google:
+      access: api
+      github_connected: false
+      api_key_secret: GEMINI_API_KEY
+      # Preise in EUR (Projektwährung) für gemini-3.8-flash, Einführungspreis bis 31.12.2026
+      # ($0,75 / $3,75 pro 1 Mio. Tokens, Kurs 1 USD = 0,87 EUR, Stand 22.11.2026).
+      # Ab 1.1.2027 verdoppeln: 1.30 / 6.52. Suchen: 5.000/Monat gratis, danach 12.18 EUR pro 1.000.
+      price_input_per_mtok: 0.65
+      price_output_per_mtok: 3.26
+      price_per_1k_searches: 0
   default:
     provider: "chat"
     model: ""
@@ -56,7 +67,7 @@ ai_providers:
     require_web_research_for_research_role: true
 
 workflow:
-  current_phase: "wizard"
+  current_phase: "writing"
   current_chapter_id: null
   current_section_id: null
   require_section_writing_approval: true
@@ -68,6 +79,9 @@ updates:
   auto: true          # neue GhostWriter-Versionen automatisch einspielen (docs/UPDATES.md)
 changes:
   auto_merge: false   # gespeicherte Änderungen sofort übernehmen statt über „Änderungen übernehmen“ (START.md, Abschnitt 0)
+limits:
+  # GitHub-Actions-Kontingent pro Monat: 2000 Freiminuten + 40 $ Budget ÷ 0,006 $ je Linux-Minute (Stand 28.11.2026)
+  actions_minutes_monthly: 8667
 typesetting:
   # Buchsatz für PDF, DOCX und EPUB der Auflagen (Projekteinstellungen)
   page_size: a5        # a5 | 12x19 | 13.5x21.5 | a4
@@ -89,9 +103,210 @@ typesetting:
 #         title: "Zielsetzung"
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
-  chapters: []
+  chapters:
+  - id: ch-01-das-revier-im-ueberblick
+    title: "Das Revier im Überblick"
+    path: chapters/01-das-revier-im-ueberblick
+    status: planned
+    sections:
+    - id: sec-01-01-zum-gebrauch-des-buchs
+      title: "Zum Gebrauch des Buchs"
+      path: chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md
+    - id: sec-01-02-wind-und-wetter-um-sizilien-und-malta
+      title: "Wind und Wetter um Sizilien und Malta"
+      path: chapters/01-das-revier-im-ueberblick/sections/02-wind-und-wetter-um-sizilien-und-malta.md
+    - id: sec-01-03-stroemung-und-seegang
+      title: "Strömung und Seegang"
+      path: chapters/01-das-revier-im-ueberblick/sections/03-stroemung-und-seegang.md
+    - id: sec-01-04-betonnung-karten-wetterberichte-und-funk
+      title: "Betonnung, Karten, Wetterberichte und Funk"
+      path: chapters/01-das-revier-im-ueberblick/sections/04-betonnung-karten-wetterberichte-und-funk.md
+    - id: sec-01-05-formalitaeten-in-italien-und-malta
+      title: "Formalitäten in Italien und Malta"
+      path: chapters/01-das-revier-im-ueberblick/sections/05-formalitaeten-in-italien-und-malta.md
+    - id: sec-01-06-sperr-und-schutzgebiete
+      title: "Sperr- und Schutzgebiete"
+      path: chapters/01-das-revier-im-ueberblick/sections/06-sperr-und-schutzgebiete.md
+  - id: ch-02-strasse-von-messina-und-nordostkueste
+    title: "Straße von Messina und Nordostküste"
+    path: chapters/02-strasse-von-messina-und-nordostkueste
+    status: planned
+    sections:
+    - id: sec-02-01-die-strasse-von-messina
+      title: "Die Straße von Messina"
+      path: chapters/02-strasse-von-messina-und-nordostkueste/sections/01-die-strasse-von-messina.md
+    - id: sec-02-02-messina
+      title: "Messina"
+      path: chapters/02-strasse-von-messina-und-nordostkueste/sections/02-messina.md
+    - id: sec-02-03-milazzo
+      title: "Milazzo"
+      path: chapters/02-strasse-von-messina-und-nordostkueste/sections/03-milazzo.md
+    - id: sec-02-04-golf-von-patti-und-capo-dorlando
+      title: "Golf von Patti und Capo d'Orlando"
+      path: chapters/02-strasse-von-messina-und-nordostkueste/sections/04-golf-von-patti-und-capo-dorlando.md
+  - id: ch-03-liparische-inseln
+    title: "Liparische Inseln"
+    path: chapters/03-liparische-inseln
+    status: planned
+    sections:
+    - id: sec-03-01-lipari
+      title: "Lipari"
+      path: chapters/03-liparische-inseln/sections/01-lipari.md
+    - id: sec-03-02-vulcano
+      title: "Vulcano"
+      path: chapters/03-liparische-inseln/sections/02-vulcano.md
+    - id: sec-03-03-salina
+      title: "Salina"
+      path: chapters/03-liparische-inseln/sections/03-salina.md
+    - id: sec-03-04-panarea
+      title: "Panarea"
+      path: chapters/03-liparische-inseln/sections/04-panarea.md
+    - id: sec-03-05-stromboli
+      title: "Stromboli"
+      path: chapters/03-liparische-inseln/sections/05-stromboli.md
+    - id: sec-03-06-filicudi-und-alicudi
+      title: "Filicudi und Alicudi"
+      path: chapters/03-liparische-inseln/sections/06-filicudi-und-alicudi.md
+  - id: ch-04-nordkueste-cefalu-bis-palermo
+    title: "Nordküste – Cefalù bis Palermo"
+    path: chapters/04-nordkueste-cefalu-bis-palermo
+    status: planned
+    sections:
+    - id: sec-04-01-cefalu
+      title: "Cefalù"
+      path: chapters/04-nordkueste-cefalu-bis-palermo/sections/01-cefalu.md
+    - id: sec-04-02-termini-imerese
+      title: "Termini Imerese"
+      path: chapters/04-nordkueste-cefalu-bis-palermo/sections/02-termini-imerese.md
+    - id: sec-04-03-palermo
+      title: "Palermo"
+      path: chapters/04-nordkueste-cefalu-bis-palermo/sections/03-palermo.md
+    - id: sec-04-04-ustica
+      title: "Ustica"
+      path: chapters/04-nordkueste-cefalu-bis-palermo/sections/04-ustica.md
+  - id: ch-05-trapani-und-die-aegadischen-inseln
+    title: "Trapani und die Ägadischen Inseln"
+    path: chapters/05-trapani-und-die-aegadischen-inseln
+    status: planned
+    sections:
+    - id: sec-05-01-golf-von-castellammare-und-san-vito-lo-capo
+      title: "Golf von Castellammare und San Vito lo Capo"
+      path: chapters/05-trapani-und-die-aegadischen-inseln/sections/01-golf-von-castellammare-und-san-vito-lo-capo.md
+    - id: sec-05-02-trapani
+      title: "Trapani"
+      path: chapters/05-trapani-und-die-aegadischen-inseln/sections/02-trapani.md
+    - id: sec-05-03-favignana-und-levanzo
+      title: "Favignana und Levanzo"
+      path: chapters/05-trapani-und-die-aegadischen-inseln/sections/03-favignana-und-levanzo.md
+    - id: sec-05-04-marettimo
+      title: "Marettimo"
+      path: chapters/05-trapani-und-die-aegadischen-inseln/sections/04-marettimo.md
+    - id: sec-05-05-marsala
+      title: "Marsala"
+      path: chapters/05-trapani-und-die-aegadischen-inseln/sections/05-marsala.md
+  - id: ch-06-suedkueste-mazara-del-vallo-bis-capo-passero
+    title: "Südküste – Mazara del Vallo bis Capo Passero"
+    path: chapters/06-suedkueste-mazara-del-vallo-bis-capo-passero
+    status: planned
+    sections:
+    - id: sec-06-01-mazara-del-vallo
+      title: "Mazara del Vallo"
+      path: chapters/06-suedkueste-mazara-del-vallo-bis-capo-passero/sections/01-mazara-del-vallo.md
+    - id: sec-06-02-sciacca
+      title: "Sciacca"
+      path: chapters/06-suedkueste-mazara-del-vallo-bis-capo-passero/sections/02-sciacca.md
+    - id: sec-06-03-porto-empedocle
+      title: "Porto Empedocle"
+      path: chapters/06-suedkueste-mazara-del-vallo-bis-capo-passero/sections/03-porto-empedocle.md
+    - id: sec-06-04-licata
+      title: "Licata"
+      path: chapters/06-suedkueste-mazara-del-vallo-bis-capo-passero/sections/04-licata.md
+    - id: sec-06-05-gela-und-scoglitti
+      title: "Gela und Scoglitti"
+      path: chapters/06-suedkueste-mazara-del-vallo-bis-capo-passero/sections/05-gela-und-scoglitti.md
+    - id: sec-06-06-marina-di-ragusa-und-pozzallo
+      title: "Marina di Ragusa und Pozzallo"
+      path: chapters/06-suedkueste-mazara-del-vallo-bis-capo-passero/sections/06-marina-di-ragusa-und-pozzallo.md
+    - id: sec-06-07-capo-passero-und-portopalo
+      title: "Capo Passero und Portopalo"
+      path: chapters/06-suedkueste-mazara-del-vallo-bis-capo-passero/sections/07-capo-passero-und-portopalo.md
+  - id: ch-07-ostkueste-siracusa-bis-taormina
+    title: "Ostküste – Siracusa bis Taormina"
+    path: chapters/07-ostkueste-siracusa-bis-taormina
+    status: planned
+    sections:
+    - id: sec-07-01-marzamemi-und-vendicari
+      title: "Marzamemi und Vendicari"
+      path: chapters/07-ostkueste-siracusa-bis-taormina/sections/01-marzamemi-und-vendicari.md
+    - id: sec-07-02-siracusa
+      title: "Siracusa"
+      path: chapters/07-ostkueste-siracusa-bis-taormina/sections/02-siracusa.md
+    - id: sec-07-03-augusta
+      title: "Augusta"
+      path: chapters/07-ostkueste-siracusa-bis-taormina/sections/03-augusta.md
+    - id: sec-07-04-catania
+      title: "Catania"
+      path: chapters/07-ostkueste-siracusa-bis-taormina/sections/04-catania.md
+    - id: sec-07-05-riposto-und-giardini-naxos
+      title: "Riposto und Giardini Naxos"
+      path: chapters/07-ostkueste-siracusa-bis-taormina/sections/05-riposto-und-giardini-naxos.md
+  - id: ch-08-pantelleria-und-die-pelagischen-inseln
+    title: "Pantelleria und die Pelagischen Inseln"
+    path: chapters/08-pantelleria-und-die-pelagischen-inseln
+    status: planned
+    sections:
+    - id: sec-08-01-die-strasse-von-sizilien
+      title: "Die Straße von Sizilien"
+      path: chapters/08-pantelleria-und-die-pelagischen-inseln/sections/01-die-strasse-von-sizilien.md
+    - id: sec-08-02-pantelleria
+      title: "Pantelleria"
+      path: chapters/08-pantelleria-und-die-pelagischen-inseln/sections/02-pantelleria.md
+    - id: sec-08-03-lampedusa-und-linosa
+      title: "Lampedusa und Linosa"
+      path: chapters/08-pantelleria-und-die-pelagischen-inseln/sections/03-lampedusa-und-linosa.md
+  - id: ch-09-malta
+    title: "Malta"
+    path: chapters/09-malta
+    status: planned
+    sections:
+    - id: sec-09-01-gozo-und-comino
+      title: "Gozo und Comino"
+      path: chapters/09-malta/sections/01-gozo-und-comino.md
+    - id: sec-09-02-valletta-und-grand-harbour
+      title: "Valletta und Grand Harbour"
+      path: chapters/09-malta/sections/02-valletta-und-grand-harbour.md
+    - id: sec-09-03-marsamxett-und-msida
+      title: "Marsamxett und Msida"
+      path: chapters/09-malta/sections/03-marsamxett-und-msida.md
+    - id: sec-09-04-nordkueste-maltas
+      title: "Nordküste Maltas"
+      path: chapters/09-malta/sections/04-nordkueste-maltas.md
+    - id: sec-09-05-marsaxlokk-und-die-suedkueste
+      title: "Marsaxlokk und die Südküste"
+      path: chapters/09-malta/sections/05-marsaxlokk-und-die-suedkueste.md
 
 public:
   site: true
   search: true
   feedback: "off"
+
+style:
+  # Eigener Stil für dieses Fachbuch; ersetzt die Standard-Erzählstimme aus assistant.yml.
+  perspective: "keine Ich-Perspektive; sachliche Beschreibung des Reviers"
+  tense: "Präsens"
+  address: "keine direkte Leseransprache als Grundform; Handlungsempfehlungen knapp im Imperativ oder unpersönlich"
+  register: "neutrales Standarddeutsch für Leser in Deutschland, Österreich und der Schweiz; seemännische Fachsprache auf dem Niveau eines Segelscheins"
+  tone:
+    - "sachlich"
+    - "knapp und nüchtern, wie ein Hafenhandbuch"
+  features:
+    - "Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten"
+    - "Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend"
+    - "Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen"
+    - "Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben"
+    - "keine touristischen Werbeformeln, keine Anekdoten"
+  source: "übernommen aus Band 1 (Revier Adria) am 29.11.2026"
+
+ai_disclosure:
+  mode: functions
+  placement: imprint
