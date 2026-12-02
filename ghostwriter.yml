@@ -6,11 +6,11 @@ project:
   subtitle: ""
   author: "CyberLefl325"
   language: "de"
-  translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: ""   # ein Satz
-  description: ""          # ausführliche Beschreibung
-  target_audience: ""
-  book_type: ""
+  translations_planned: [en, it]   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
+  description_short: "Ein Revierführer für Skipper, die einen Törn an der spanischen Südküste selbst planen: durch die Straße von Gibraltar von Cabo Trafalgar bis Gibraltar und weiter an der Costa del Sol, der Costa Tropical und Almería entlang bis Cartagena und Cabo de Palos, außerdem Wind, Strömung und Verkehr in der Meerenge, mit nachgeprüften und belegten Angaben."   # ein Satz
+  description: "Fachbuch zur Törnplanung an der spanischen Südküste, in der Reihenfolge der Vorlage von West nach Ost: die Nordseite der Straße von Gibraltar von Cabo Trafalgar über Barbate und Tarifa bis Algeciras und Gibraltar, dann die Costa del Sol mit Estepona, Marbella und Málaga, die Costa Tropical mit Motril, Almería mit Cabo de Gata und die Küste von Murcia mit Águilas, Mazarrón und Cartagena bis Cabo de Palos, wo der Band Spaniens Ostküste beginnt. Die marokkanische Seite der Meerenge mit Tanger und Ceuta folgt im Band Marokko und Algerien. Grundlage ist das amtliche US-Seehandbuch Pub. 131 (Sailing Directions, Stand 2011, gemeinfrei), Sektor 1 (Nordseite) und Sektor 2. Alles, was sich seither geändert haben kann, wird nachrecherchiert und mit Quellen belegt. Das Buch ersetzt keine amtlichen Seekarten und Nachrichten für Seefahrer."          # ausführliche Beschreibung
+  target_audience: "Skipper, die einen Törn an der spanischen Südküste oder die Passage durch die Straße von Gibraltar selbst planen und verantworten, auch als Überführung zwischen Atlantik und Mittelmeer. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
+  book_type: "Fachbuch"
   status: "concept"
   current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
 
@@ -28,7 +28,18 @@ ai_settings:
 # available: Dienste, die du schon hast (IDs aus providers.yml). Nur diese werden Aufgaben
 #            zugeteilt; weitere später im Formular „KI-Dienste“ hinzufügen.
 ai_providers:
-  available: []
+  available: [google]
+  services:
+    google:
+      access: api
+      github_connected: false
+      api_key_secret: GEMINI_API_KEY
+      # Preise in EUR (Projektwährung) für gemini-3.8-flash, Einführungspreis bis 31.12.2026
+      # ($0,75 / $3,75 pro 1 Mio. Tokens, Kurs 1 USD = 0,87 EUR, Stand 22.11.2026).
+      # Ab 1.1.2027 verdoppeln: 1.30 / 6.52. Suchen: 5.000/Monat gratis, danach 12.18 EUR pro 1.000.
+      price_input_per_mtok: 0.65
+      price_output_per_mtok: 3.26
+      price_per_1k_searches: 0
   default:
     provider: "chat"
     model: ""
@@ -56,7 +67,7 @@ ai_providers:
     require_web_research_for_research_role: true
 
 workflow:
-  current_phase: "wizard"
+  current_phase: "writing"
   current_chapter_id: null
   current_section_id: null
   require_section_writing_approval: true
@@ -68,6 +79,9 @@ updates:
   auto: true          # neue GhostWriter-Versionen automatisch einspielen (docs/UPDATES.md)
 changes:
   auto_merge: false   # gespeicherte Änderungen sofort übernehmen statt über „Änderungen übernehmen“ (START.md, Abschnitt 0)
+limits:
+  # GitHub-Actions-Kontingent pro Monat: 2000 Freiminuten + 40 $ Budget ÷ 0,006 $ je Linux-Minute (Stand 28.11.2026)
+  actions_minutes_monthly: 8667
 typesetting:
   # Buchsatz für PDF, DOCX und EPUB der Auflagen (Projekteinstellungen)
   page_size: a5        # a5 | 12x19 | 13.5x21.5 | a4
@@ -89,9 +103,130 @@ typesetting:
 #         title: "Zielsetzung"
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
-  chapters: []
+  chapters:
+  - id: ch-01-das-revier-im-ueberblick
+    title: "Das Revier im Überblick"
+    path: chapters/01-das-revier-im-ueberblick
+    status: planned
+    sections:
+    - id: sec-01-01-zum-gebrauch-des-buchs
+      title: "Zum Gebrauch des Buchs"
+      path: chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md
+    - id: sec-01-02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer
+      title: "Wind in der Straße von Gibraltar und im Alboránmeer"
+      path: chapters/01-das-revier-im-ueberblick/sections/02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer.md
+    - id: sec-01-03-stroemung-gezeiten-und-seegang
+      title: "Strömung, Gezeiten und Seegang"
+      path: chapters/01-das-revier-im-ueberblick/sections/03-stroemung-gezeiten-und-seegang.md
+    - id: sec-01-04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk
+      title: "Verkehrstrennungsgebiet, Betonnung, Karten, Wetterberichte und Funk"
+      path: chapters/01-das-revier-im-ueberblick/sections/04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk.md
+    - id: sec-01-05-formalitaeten-in-spanien-und-gibraltar
+      title: "Formalitäten in Spanien und Gibraltar"
+      path: chapters/01-das-revier-im-ueberblick/sections/05-formalitaeten-in-spanien-und-gibraltar.md
+    - id: sec-01-06-sperr-und-schutzgebiete
+      title: "Sperr- und Schutzgebiete"
+      path: chapters/01-das-revier-im-ueberblick/sections/06-sperr-und-schutzgebiete.md
+  - id: ch-02-strasse-von-gibraltar-nordseite
+    title: "Straße von Gibraltar – Nordseite"
+    path: chapters/02-strasse-von-gibraltar-nordseite
+    status: planned
+    sections:
+    - id: sec-02-01-cabo-trafalgar-und-barbate
+      title: "Cabo Trafalgar und Barbate"
+      path: chapters/02-strasse-von-gibraltar-nordseite/sections/01-cabo-trafalgar-und-barbate.md
+    - id: sec-02-02-tarifa
+      title: "Tarifa"
+      path: chapters/02-strasse-von-gibraltar-nordseite/sections/02-tarifa.md
+    - id: sec-02-03-algeciras-und-die-bucht-von-gibraltar
+      title: "Algeciras und die Bucht von Gibraltar"
+      path: chapters/02-strasse-von-gibraltar-nordseite/sections/03-algeciras-und-die-bucht-von-gibraltar.md
+    - id: sec-02-04-gibraltar
+      title: "Gibraltar"
+      path: chapters/02-strasse-von-gibraltar-nordseite/sections/04-gibraltar.md
+  - id: ch-03-costa-del-sol
+    title: "Costa del Sol"
+    path: chapters/03-costa-del-sol
+    status: planned
+    sections:
+    - id: sec-03-01-sotogrande-und-estepona
+      title: "Sotogrande und Estepona"
+      path: chapters/03-costa-del-sol/sections/01-sotogrande-und-estepona.md
+    - id: sec-03-02-puerto-banus-und-marbella
+      title: "Puerto Banús und Marbella"
+      path: chapters/03-costa-del-sol/sections/02-puerto-banus-und-marbella.md
+    - id: sec-03-03-fuengirola-und-benalmadena
+      title: "Fuengirola und Benalmádena"
+      path: chapters/03-costa-del-sol/sections/03-fuengirola-und-benalmadena.md
+    - id: sec-03-04-malaga
+      title: "Málaga"
+      path: chapters/03-costa-del-sol/sections/04-malaga.md
+    - id: sec-03-05-caleta-de-velez-und-nerja
+      title: "Caleta de Vélez und Nerja"
+      path: chapters/03-costa-del-sol/sections/05-caleta-de-velez-und-nerja.md
+  - id: ch-04-costa-tropical-und-almeria
+    title: "Costa Tropical und Almería"
+    path: chapters/04-costa-tropical-und-almeria
+    status: planned
+    sections:
+    - id: sec-04-01-marina-del-este-und-motril
+      title: "Marina del Este und Motril"
+      path: chapters/04-costa-tropical-und-almeria/sections/01-marina-del-este-und-motril.md
+    - id: sec-04-02-adra-und-almerimar
+      title: "Adra und Almerimar"
+      path: chapters/04-costa-tropical-und-almeria/sections/02-adra-und-almerimar.md
+    - id: sec-04-03-almeria
+      title: "Almería"
+      path: chapters/04-costa-tropical-und-almeria/sections/03-almeria.md
+    - id: sec-04-04-isla-de-alboran
+      title: "Isla de Alborán"
+      path: chapters/04-costa-tropical-und-almeria/sections/04-isla-de-alboran.md
+  - id: ch-05-cabo-de-gata-bis-cabo-de-palos
+    title: "Cabo de Gata bis Cabo de Palos"
+    path: chapters/05-cabo-de-gata-bis-cabo-de-palos
+    status: planned
+    sections:
+    - id: sec-05-01-cabo-de-gata-und-san-jose
+      title: "Cabo de Gata und San José"
+      path: chapters/05-cabo-de-gata-bis-cabo-de-palos/sections/01-cabo-de-gata-und-san-jose.md
+    - id: sec-05-02-carboneras-und-garrucha
+      title: "Carboneras und Garrucha"
+      path: chapters/05-cabo-de-gata-bis-cabo-de-palos/sections/02-carboneras-und-garrucha.md
+    - id: sec-05-03-aguilas
+      title: "Águilas"
+      path: chapters/05-cabo-de-gata-bis-cabo-de-palos/sections/03-aguilas.md
+    - id: sec-05-04-mazarron
+      title: "Mazarrón"
+      path: chapters/05-cabo-de-gata-bis-cabo-de-palos/sections/04-mazarron.md
+    - id: sec-05-05-cartagena
+      title: "Cartagena"
+      path: chapters/05-cabo-de-gata-bis-cabo-de-palos/sections/05-cartagena.md
+    - id: sec-05-06-von-cartagena-bis-cabo-de-palos
+      title: "Von Cartagena bis Cabo de Palos"
+      path: chapters/05-cabo-de-gata-bis-cabo-de-palos/sections/06-von-cartagena-bis-cabo-de-palos.md
 
 public:
   site: true
   search: true
   feedback: "off"
+
+style:
+  # Eigener Stil für dieses Fachbuch; ersetzt die Standard-Erzählstimme aus assistant.yml.
+  perspective: "keine Ich-Perspektive; sachliche Beschreibung des Reviers"
+  tense: "Präsens"
+  address: "keine direkte Leseransprache als Grundform; Handlungsempfehlungen knapp im Imperativ oder unpersönlich"
+  register: "neutrales Standarddeutsch für Leser in Deutschland, Österreich und der Schweiz; seemännische Fachsprache auf dem Niveau eines Segelscheins"
+  tone:
+    - "sachlich"
+    - "knapp und nüchtern, wie ein Hafenhandbuch"
+  features:
+    - "Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten"
+    - "Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend"
+    - "Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen"
+    - "Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben"
+    - "keine touristischen Werbeformeln, keine Anekdoten"
+  source: "übernommen aus Band 1 (Revier Adria) am 29.11.2026"
+
+ai_disclosure:
+  mode: functions
+  placement: imprint
