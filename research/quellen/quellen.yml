@@ -20,10 +20,10 @@ sources:
     authority: primary
     location: "Google Drive, Privat/Segeln: Sailing Directions - Western Mediterranean PUB131.pdf"
     url: https://msi.nga.mil/Publications/SDEnroute
-    coverage: Italien, Slowenien, Westistrien
+    coverage: Italien, Slowenien, Westistrien; Straße von Gibraltar, Marokko, Algerien, Tunesien
     terms: "US-Regierungswerk, gemeinfrei; Stand 2011, vor Übernahme auf Aktualität prüfen"
     note: "In Materialnotizen auch als „Adriatic Sea“ geführt; Titel am Deckblatt prüfen."
-    used_in: {revier-adria: 38}
+    used_in: {revier-adria: 38, tunesien-und-libyen: 6, marokko-und-algerien: 6}
   - id: nga-pub-132
     name: "NGA Pub. 132, Sailing Directions (Enroute) Eastern Mediterranean, 13. Aufl. 2011"
     kind: print
@@ -31,18 +31,18 @@ sources:
     authority: primary
     location: "Google Drive, Privat/Segeln: Sailing Directions - Eastern Mediterranean PUB132.pdf"
     url: https://msi.nga.mil/Publications/SDEnroute
-    coverage: Kroatien ab Kvarner, Montenegro, Albanien, östliches Mittelmeer
+    coverage: Kroatien ab Kvarner, Montenegro, Albanien, östliches Mittelmeer mit Libyen
     terms: "US-Regierungswerk, gemeinfrei; Stand 2011, vor Übernahme auf Aktualität prüfen"
-    used_in: {revier-adria: 58}
+    used_in: {revier-adria: 58, tunesien-und-libyen: 6}
   - id: list-of-lights
-    name: "List of Lights (Leuchtfeuerverzeichnis)"
+    name: "NGA Pub. 113, List of Lights, Radio Aids and Fog Signals, Ausgabe 2011 (Leuchtfeuerverzeichnis)"
     kind: print
     category: leuchtfeuerverzeichnis
     authority: primary
     location: "Google Drive, Privat/Segeln: list_of_lights.pdf"
     url: https://msi.nga.mil/Publications/NGALOL
-    terms: "Ausgabe und Herausgeber am PDF prüfen"
-    used_in: {revier-adria: 0}
+    terms: "US-Regierungswerk, gemeinfrei; Ausgabe 2011, geprüft am PDF (2.12.2026); vor Übernahme auf Aktualität prüfen"
+    used_in: {revier-adria: 0, tunesien-und-libyen: 2, marokko-und-algerien: 2}
   - id: hhi-adriatic-sea-pilot
     name: "HHI (Hydrographisches Institut Kroatien), Adriatic Sea Pilot, Nachträge"
     kind: print
