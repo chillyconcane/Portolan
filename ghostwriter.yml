@@ -6,11 +6,11 @@ project:
   subtitle: ""
   author: "CyberLefl325"
   language: "de"
-  translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: ""   # ein Satz
-  description: ""          # ausführliche Beschreibung
-  target_audience: ""
-  book_type: ""
+  translations_planned: [en, fr]   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
+  description_short: "Ein Revierführer für Skipper, die einen Törn rund um Korsika selbst planen: von Cap Corse über die Ostküste und Porto-Vecchio durch die Straße von Bonifacio und an der Westküste entlang bis Calvi und Saint-Florent, außerdem Wind, Wetter und Strömung, mit nachgeprüften und belegten Angaben."   # ein Satz
+  description: "Fachbuch zur Törnplanung rund um Korsika, im Uhrzeigersinn ab Cap Corse: die Nordspitze mit Macinaggio und Centuri, Bastia und die flache Ostküste bis Solenzara, Porto-Vecchio und die Inseln vor der Südostküste, Bonifacio und die Straße von Bonifacio mit den Lavezzi-Inseln, dann die Westküste mit Propriano, Ajaccio, dem Golfe de Porto und Girolata bis Calvi, L’Île-Rousse und Saint-Florent. Die sardische Seite der Straße von Bonifacio mit La Maddalena folgt im Band Sardinien der Serie Portolan Italien und Malta. Grundlage ist das amtliche US-Seehandbuch Pub. 131 (Sailing Directions Western Mediterranean, Stand 2011, gemeinfrei), Sektor 11. Alles, was sich seither geändert haben kann, wird nachrecherchiert und mit Quellen belegt. Das Buch ersetzt keine amtlichen Seekarten und Nachrichten für Seefahrer."          # ausführliche Beschreibung
+  target_audience: "Skipper, die einen Törn rund um Korsika oder durch die Straße von Bonifacio selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
+  book_type: "Fachbuch"
   status: "concept"
   current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
 
@@ -28,7 +28,18 @@ ai_settings:
 # available: Dienste, die du schon hast (IDs aus providers.yml). Nur diese werden Aufgaben
 #            zugeteilt; weitere später im Formular „KI-Dienste“ hinzufügen.
 ai_providers:
-  available: []
+  available: [google]
+  services:
+    google:
+      access: api
+      github_connected: false
+      api_key_secret: GEMINI_API_KEY
+      # Preise in EUR (Projektwährung) für gemini-3.8-flash, Einführungspreis bis 31.12.2026
+      # ($0,75 / $3,75 pro 1 Mio. Tokens, Kurs 1 USD = 0,87 EUR, Stand 22.11.2026).
+      # Ab 1.1.2027 verdoppeln: 1.30 / 6.52. Suchen: 5.000/Monat gratis, danach 12.18 EUR pro 1.000.
+      price_input_per_mtok: 0.65
+      price_output_per_mtok: 3.26
+      price_per_1k_searches: 0
   default:
     provider: "chat"
     model: ""
@@ -56,7 +67,7 @@ ai_providers:
     require_web_research_for_research_role: true
 
 workflow:
-  current_phase: "wizard"
+  current_phase: "writing"
   current_chapter_id: null
   current_section_id: null
   require_section_writing_approval: true
@@ -68,6 +79,9 @@ updates:
   auto: true          # neue GhostWriter-Versionen automatisch einspielen (docs/UPDATES.md)
 changes:
   auto_merge: false   # gespeicherte Änderungen sofort übernehmen statt über „Änderungen übernehmen“ (START.md, Abschnitt 0)
+limits:
+  # GitHub-Actions-Kontingent pro Monat: 2000 Freiminuten + 40 $ Budget ÷ 0,006 $ je Linux-Minute (Stand 28.11.2026)
+  actions_minutes_monthly: 8667
 typesetting:
   # Buchsatz für PDF, DOCX und EPUB der Auflagen (Projekteinstellungen)
   page_size: a5        # a5 | 12x19 | 13.5x21.5 | a4
@@ -89,9 +103,132 @@ typesetting:
 #         title: "Zielsetzung"
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
-  chapters: []
+  chapters:
+  - id: ch-01-das-revier-im-ueberblick
+    title: "Das Revier im Überblick"
+    path: chapters/01-das-revier-im-ueberblick
+    status: planned
+    sections:
+    - id: sec-01-01-zum-gebrauch-des-buchs
+      title: "Zum Gebrauch des Buchs"
+      path: chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md
+    - id: sec-01-02-wind-um-korsika-mistral-libeccio-und-tramontane
+      title: "Wind um Korsika: Mistral, Libeccio und Tramontane"
+      path: chapters/01-das-revier-im-ueberblick/sections/02-wind-um-korsika-mistral-libeccio-und-tramontane.md
+    - id: sec-01-03-stroemung-und-seegang
+      title: "Strömung und Seegang"
+      path: chapters/01-das-revier-im-ueberblick/sections/03-stroemung-und-seegang.md
+    - id: sec-01-04-betonnung-karten-wetterberichte-und-funk
+      title: "Betonnung, Karten, Wetterberichte und Funk"
+      path: chapters/01-das-revier-im-ueberblick/sections/04-betonnung-karten-wetterberichte-und-funk.md
+    - id: sec-01-05-formalitaeten-in-frankreich
+      title: "Formalitäten in Frankreich"
+      path: chapters/01-das-revier-im-ueberblick/sections/05-formalitaeten-in-frankreich.md
+    - id: sec-01-06-sperr-und-schutzgebiete
+      title: "Sperr- und Schutzgebiete"
+      path: chapters/01-das-revier-im-ueberblick/sections/06-sperr-und-schutzgebiete.md
+  - id: ch-02-cap-corse-und-bastia
+    title: "Cap Corse und Bastia"
+    path: chapters/02-cap-corse-und-bastia
+    status: planned
+    sections:
+    - id: sec-02-01-centuri-und-die-westseite-des-cap-corse
+      title: "Centuri und die Westseite des Cap Corse"
+      path: chapters/02-cap-corse-und-bastia/sections/01-centuri-und-die-westseite-des-cap-corse.md
+    - id: sec-02-02-die-giraglia-und-macinaggio
+      title: "Die Giraglia und Macinaggio"
+      path: chapters/02-cap-corse-und-bastia/sections/02-die-giraglia-und-macinaggio.md
+    - id: sec-02-03-bastia
+      title: "Bastia"
+      path: chapters/02-cap-corse-und-bastia/sections/03-bastia.md
+  - id: ch-03-die-ostkueste
+    title: "Die Ostküste"
+    path: chapters/03-die-ostkueste
+    status: planned
+    sections:
+    - id: sec-03-01-von-bastia-bis-campoloro
+      title: "Von Bastia bis Campoloro"
+      path: chapters/03-die-ostkueste/sections/01-von-bastia-bis-campoloro.md
+    - id: sec-03-02-solenzara
+      title: "Solenzara"
+      path: chapters/03-die-ostkueste/sections/02-solenzara.md
+    - id: sec-03-03-porto-vecchio-und-sein-golf
+      title: "Porto-Vecchio und sein Golf"
+      path: chapters/03-die-ostkueste/sections/03-porto-vecchio-und-sein-golf.md
+    - id: sec-03-04-die-cerbicale-inseln-rondinara-und-santa-manza
+      title: "Die Cerbicale-Inseln, Rondinara und Santa Manza"
+      path: chapters/03-die-ostkueste/sections/04-die-cerbicale-inseln-rondinara-und-santa-manza.md
+  - id: ch-04-bonifacio-und-die-strasse-von-bonifacio
+    title: "Bonifacio und die Straße von Bonifacio"
+    path: chapters/04-bonifacio-und-die-strasse-von-bonifacio
+    status: planned
+    sections:
+    - id: sec-04-01-die-strasse-von-bonifacio
+      title: "Die Straße von Bonifacio"
+      path: chapters/04-bonifacio-und-die-strasse-von-bonifacio/sections/01-die-strasse-von-bonifacio.md
+    - id: sec-04-02-bonifacio
+      title: "Bonifacio"
+      path: chapters/04-bonifacio-und-die-strasse-von-bonifacio/sections/02-bonifacio.md
+    - id: sec-04-03-die-lavezzi-inseln-und-cavallo
+      title: "Die Lavezzi-Inseln und Cavallo"
+      path: chapters/04-bonifacio-und-die-strasse-von-bonifacio/sections/03-die-lavezzi-inseln-und-cavallo.md
+    - id: sec-04-04-von-bonifacio-bis-roccapina
+      title: "Von Bonifacio bis Roccapina"
+      path: chapters/04-bonifacio-und-die-strasse-von-bonifacio/sections/04-von-bonifacio-bis-roccapina.md
+  - id: ch-05-die-suedwestkueste
+    title: "Die Südwestküste"
+    path: chapters/05-die-suedwestkueste
+    status: planned
+    sections:
+    - id: sec-05-01-propriano-und-der-golfe-de-valinco
+      title: "Propriano und der Golfe de Valinco"
+      path: chapters/05-die-suedwestkueste/sections/01-propriano-und-der-golfe-de-valinco.md
+    - id: sec-05-02-ajaccio-und-sein-golf
+      title: "Ajaccio und sein Golf"
+      path: chapters/05-die-suedwestkueste/sections/02-ajaccio-und-sein-golf.md
+    - id: sec-05-03-die-iles-sanguinaires-und-der-golfe-de-sagone
+      title: "Die Îles Sanguinaires und der Golfe de Sagone"
+      path: chapters/05-die-suedwestkueste/sections/03-die-iles-sanguinaires-und-der-golfe-de-sagone.md
+  - id: ch-06-die-nordwestkueste-und-die-balagne
+    title: "Die Nordwestküste und die Balagne"
+    path: chapters/06-die-nordwestkueste-und-die-balagne
+    status: planned
+    sections:
+    - id: sec-06-01-der-golfe-de-porto-girolata-und-scandola
+      title: "Der Golfe de Porto, Girolata und Scandola"
+      path: chapters/06-die-nordwestkueste-und-die-balagne/sections/01-der-golfe-de-porto-girolata-und-scandola.md
+    - id: sec-06-02-calvi
+      title: "Calvi"
+      path: chapters/06-die-nordwestkueste-und-die-balagne/sections/02-calvi.md
+    - id: sec-06-03-lile-rousse
+      title: "L’Île-Rousse"
+      path: chapters/06-die-nordwestkueste-und-die-balagne/sections/03-lile-rousse.md
+    - id: sec-06-04-saint-florent-und-die-agriates
+      title: "Saint-Florent und die Agriates"
+      path: chapters/06-die-nordwestkueste-und-die-balagne/sections/04-saint-florent-und-die-agriates.md
 
 public:
   site: true
   search: true
   feedback: "off"
+
+style:
+  # Eigener Stil für dieses Fachbuch; ersetzt die Standard-Erzählstimme aus assistant.yml.
+  perspective: "keine Ich-Perspektive; sachliche Beschreibung des Reviers"
+  tense: "Präsens"
+  address: "keine direkte Leseransprache als Grundform; Handlungsempfehlungen knapp im Imperativ oder unpersönlich"
+  register: "neutrales Standarddeutsch für Leser in Deutschland, Österreich und der Schweiz; seemännische Fachsprache auf dem Niveau eines Segelscheins"
+  tone:
+    - "sachlich"
+    - "knapp und nüchtern, wie ein Hafenhandbuch"
+  features:
+    - "Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten"
+    - "Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend"
+    - "Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen"
+    - "Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben"
+    - "keine touristischen Werbeformeln, keine Anekdoten"
+  source: "übernommen aus Band 1 (Revier Adria) am 29.11.2026"
+
+ai_disclosure:
+  mode: functions
+  placement: imprint
