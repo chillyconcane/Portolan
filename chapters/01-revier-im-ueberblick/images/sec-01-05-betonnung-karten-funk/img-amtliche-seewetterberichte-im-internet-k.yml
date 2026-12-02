@@ -7,7 +7,8 @@ status: draft
 ai_generated: false
 source: own
 original_file: img-amtliche-seewetterberichte-im-internet-k.png
-original_sha256: b0e255a21e13b3a163dea87f44d5d9948ea8ef2cb8142c89e83adb7bcb05cd72
+original_sha256: fe42538bc05ddf171b78a419fbb0215f5880467e2d9668dc24d147ab3e3bfc2f
 prompt: QR-Codes, erzeugt mit segno (Fehlerkorrektur M), Tafel mit Pillow gesetzt
-width_px: 2940
-height_px: 1130
+width_px: 2640
+height_px: 1030
+width_pct: 70
