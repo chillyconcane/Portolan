@@ -41,7 +41,7 @@ Trinitapoli mit auffälliger Kuppel liegt 3 sm westlich, San Ferdinando 6 sm SW,
 
 Manfredonia (41°37'N, 15°55'E) hat zwei Häfen: den alten Hafen zwischen zwei zusammenlaufenden Wellenbrechern mit 700 m Kai und 2 bis 7,5 m Tiefe, und den Industriehafen am Kopf eines Damms, der 1,2 sm nach SO vom Ufer reicht.
 
-- **Wind:** SW-Wind fällt zeitweise kurz in schweren Böen ein und macht Ein- und Auslaufen gefährlich. Der Scirocco weht in Landnähe selten stark, und die See auf der Reede wird nie sehr hoch. Die Bora, hier *monterese*, fällt manchmal in heftigen Böen durch die Schluchten des Gargano (siehe 1.2). [KONTINUITÄT PRÜFEN: Verweis stammt aus Ostadria; Kapitel 1 dieses Bands ist noch nicht angelegt]
+- **Wind:** SW-Wind fällt zeitweise kurz in schweren Böen ein und macht Ein- und Auslaufen gefährlich. Der Scirocco weht in Landnähe selten stark, und die See auf der Reede wird nie sehr hoch. Die Bora, hier *monterese*, fällt manchmal in heftigen Böen durch die Schluchten des Gargano (siehe 1.2).
 - **Landmarken:** der Monte Calvo, 1.055 m, 9 sm NW, höchster Gipfel der Gegend; der Monte degli Angeli, 886 m, 5 sm N, mit Dorf und Turm nahe dem Gipfel; in der Stadt eine nachts angestrahlte Burg, eine Kirchenkuppel und ein kegelstumpfförmiger Turm an der Wurzel des Südwellenbrechers. Leuchtfeuer auf einem weißen achteckigen Turm an der Wurzel des Ostwellenbrechers.
 - **Ankern:** in ausgewiesenen Ankergebieten vor dem Hafen; nach der Vorlage mit Erlaubnis über UKW-Kanal 16 (Stand 2011).
 
@@ -52,7 +52,7 @@ Manfredonia (41°37'N, 15°55'E) hat zwei Häfen: den alten Hafen zwischen zwei 
 - Zwischen Torre Proposti und der Testa del Gargano, 2,5 sm nördlich, ist die Küste von vielen Buchten mit Unterwasserfelsen und dicht vorgelagerten Inselchen zerschnitten.
 - **Testa del Gargano** (41°50'N, 16°12'E), das Nordostende des Golfs, ist steil, felsig und von Felsen gesäumt, mit Resten eines alten Turms.
 
-Die Küste des Gargano ist in mindestens 1 sm Abstand zu runden (siehe 1.6 und 4.1). [KONTINUITÄT PRÜFEN: Verweis stammt aus Ostadria; Kapitel 1 dieses Bands ist noch nicht angelegt]
+Die Küste des Gargano ist in mindestens 1 sm Abstand zu runden (siehe 1.5 und 4.1).
 
 [QUELLE PRÜFEN: Marina und Liegeplätze in Manfredonia und Mattinata, Meeresschutzgebiet und Grotten an der Gargano-Küste]
 

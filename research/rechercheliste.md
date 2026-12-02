@@ -1,6 +1,6 @@
 # Rechercheliste „Italiens Ostküste“
 
-Stand: 2.12.2026. Übernommen aus Band 1 „Ostadria“ (dort Kapitel 9 bis 11, herausgenommen am 2.12.2026). Die Nummern sind die der Ostadria-Liste und bleiben zur Nachverfolgung erhalten; die Abschnittsnummern sind auf diesen Band umgestellt (9.x → 3.x, 10.x → 4.x, 11.x → 5.x). Kapitel 1 und 2 haben noch keine Punkte.
+Stand: 2.12.2026. Übernommen aus Band 1 „Ostadria“ (dort Kapitel 9 bis 11, herausgenommen am 2.12.2026). Die Nummern sind die der Ostadria-Liste und bleiben zur Nachverfolgung erhalten; die Abschnittsnummern sind auf diesen Band umgestellt (9.x → 3.x, 10.x → 4.x, 11.x → 5.x). Punkt 3 stammt aus Ostadria (dort Abschnitt 1.4); die Punkte ab Nr. 135 kommen aus dem neuen Kapitel 1 (3.12.2026). Kapitel 2 hat noch keine Punkte.
 
 Erledigte Punkte mit Quelle (Titel, Link, Abrufdatum) im Abschnitt belegen und den Marker im Text entfernen; diese Liste danach neu erzeugen.
 
@@ -44,8 +44,24 @@ Erledigte Punkte mit Quelle (Titel, Link, Abrufdatum) im Abschnitt belegen und d
 | 133 | 5.5 Caorle und Lignano | Position des historischen Wracks vor Caorle (die Vorlage nennt 45°3,6'N, 12°52,9'E, wohl 45°33,6'N); Marinas in Caorle | Marinas, Liegeplätze, Fahrwasser, Gefahren | Manuskript (Marker) | ☐ |
 | 134 | 5.5 Caorle und Lignano | Marinas in Lignano Sabbiadoro, Aprilia Marittima und in der Laguna di Marano, heutige Tiefe über der Barre | Marinas, Liegeplätze, Fahrwasser, Gefahren | Manuskript (Marker) | ☐ |
 
-## Für Kapitel 1 (aus Ostadria, Abschnitt 1.4, Venedig)
+## Kapitel 1: Das Revier im Überblick
 
 | Nr. | Abschnitt | Frage | Art | Herkunft | erledigt |
 |--:|---|---|---|---|---|
-| 3 | Kapitel 1 (noch nicht angelegt) | Aktuelle Hochwasservorhersage für Venedig und die Nordadria; die Vorlage nennt eine 36-Stunden-Vorhersage der Stadt Venedig | Fahrwasser, Gefahren, Wetter, Strom | Manuskript (Marker) | ☐ |
+| 3 | 1.3 Strömung, Gezeiten und Wasserstand | Aktuelle Hochwasservorhersage für Venedig und die Nordadria; die Vorlage nennt eine 36-Stunden-Vorhersage der Stadt Venedig | Fahrwasser, Gefahren, Wetter, Strom | Manuskript (Marker) | ☐ |
+| 135 | 1.2 Wind und Wetter | Gewitterhäufigkeit und Gewitterböen an der italienischen Adriaküste im Sommer; die Vorlage enthält dazu keine Angaben | Vorlage 2011 | Manuskript (Marker) | ☐ |
+| 136 | 1.3 Strömung, Gezeiten und Wasserstand | Den Umlauf beschreibt Pub. 132, die Vorlage für Band 1; die Pub. 131 nennt nur den örtlichen Küstenstrom. Typische Stromstärken an der italienischen Küste mit aktueller Quelle bestätigen | Vorlage 2011 | Manuskript (Marker) | ☐ |
+| 137 | 1.4 Leuchtfeuer, Betonnung, Karten und Funk | Kennungen und Tragweiten nach dem aktuellen Leuchtfeuerverzeichnis (Elenco dei fari e segnali da nebbia des Istituto Idrografico della Marina); Tragweiten werden bei Umrüstung auf LED häufig verringert | Vorlage 2011 | Manuskript (Marker) | ☐ |
+| 138 | 1.4 Leuchtfeuer, Betonnung, Karten und Funk | heutiger Bestand der befeuerten Plattformen vor der Emilia-Romagna; ein Teil der Anlagen ist inzwischen stillgelegt oder zurückgebaut | Vorlage 2011 | Manuskript (Marker) | ☐ |
+| 139 | 1.4 Leuchtfeuer, Betonnung, Karten und Funk | aktuelles Kartenangebot des Istituto Idrografico della Marina für die Adria und den Golf von Tarent, Bezugswege und Berichtigungsdienst (Avvisi ai naviganti) | Vorlage 2011 | Manuskript (Marker) | ☐ |
+| 140 | 1.4 Leuchtfeuer, Betonnung, Karten und Funk | heutige Kanäle und Teilnahmepflicht der VTS Taranto und Bari sowie weiterer Verkehrszentralen an der Küste | Vorlage 2011 | Manuskript (Marker) | ☐ |
+| 141 | 1.4 Leuchtfeuer, Betonnung, Karten und Funk | Notrufnummer 1530 der Guardia Costiera und Küstenfunkdienst für Seewetter- und Sicherheitsmeldungen; die Pub. 131 beschreibt Funkdienste nicht | Vorlage 2011 | Manuskript (Marker) | ☐ |
+| 142 | 1.4 Leuchtfeuer, Betonnung, Karten und Funk | aktuelle Adressen von Meteomar und der Sturmwarnungen, Seegebietseinteilung, Ausstrahlung über UKW und Navtex | Vorlage 2011 | Manuskript (Marker) | ☐ |
+| 143 | 1.5 Gefahren, Sperrgebiete und Formalitäten | ob und wo an der Adriaküste und im Golf von Tarent heute noch feste Thunfischnetze ausgelegt werden; die traditionelle Tonnara ist an vielen Orten aufgegeben | Vorlage 2011 | Manuskript (Marker) | ☐ |
+| 144 | 1.5 Gefahren, Sperrgebiete und Formalitäten | heutiger Bestand der Förderanlagen und Sicherheitszonen um Plattformen vor der Adriaküste | Vorlage 2011 | Manuskript (Marker) | ☐ |
+| 145 | 1.5 Gefahren, Sperrgebiete und Formalitäten | heutige Verbotsgebiete wegen Kampfmitteln an der italienischen Adriaküste | Vorlage 2011 | Manuskript (Marker) | ☐ |
+| 146 | 1.5 Gefahren, Sperrgebiete und Formalitäten | aktuelle Verordnungen der Capitaneria di porto Manfredonia zu den Sperrzonen an Gargano und Tremiti | Vorlage 2011 | Manuskript (Marker) | ☐ |
+| 147 | 1.5 Gefahren, Sperrgebiete und Formalitäten | Lage und Zeiten der Schieß- und Übungsgebiete; sie werden über Nachrichten für Seefahrer und Ordinanzen der Hafenbehörden bekanntgegeben | Vorlage 2011 | Manuskript (Marker) | ☐ |
+| 148 | 1.5 Gefahren, Sperrgebiete und Formalitäten | heutige Verkehrstrennungsgebiete und Geschwindigkeitsregeln an der italienischen Adriaküste | Vorlage 2011 | Manuskript (Marker) | ☐ |
+| 149 | 1.5 Gefahren, Sperrgebiete und Formalitäten | aktuelle Einreise- und Zollvorschriften für Sportboote in Italien, Pflichtpapiere, Versicherungspflicht, Hafengebühren und die Tassa di stazionamento; Abstände zu Badestränden und Geschwindigkeitsgrenzen in Küstennähe | Vorlage 2011 | Manuskript (Marker) | ☐ |
+| 150 | 1.5 Gefahren, Sperrgebiete und Formalitäten | vollständige Liste der Meeresschutzgebiete an der Küste dieses Bandes und ihre Zonen | Vorlage 2011 | Manuskript (Marker) | ☐ |
