@@ -31,9 +31,9 @@ sources:
     authority: primary
     location: "Google Drive, Privat/Segeln: Sailing Directions - Eastern Mediterranean PUB132.pdf"
     url: https://msi.nga.mil/Publications/SDEnroute
-    coverage: Kroatien ab Kvarner, Montenegro, Albanien, östliches Mittelmeer
+    coverage: Kroatien ab Kvarner, Montenegro, Albanien, östliches Mittelmeer; Ägypten (Sektor 2), Israel, Libanon, Syrien (Sektor 3)
     terms: "US-Regierungswerk, gemeinfrei; Stand 2011, vor Übernahme auf Aktualität prüfen"
-    used_in: {revier-adria: 58}
+    used_in: {revier-adria: 58, aegypten-und-levante: 6}
   - id: list-of-lights
     name: "List of Lights (Leuchtfeuerverzeichnis)"
     kind: print
@@ -42,7 +42,8 @@ sources:
     location: "Google Drive, Privat/Segeln: list_of_lights.pdf"
     url: https://msi.nga.mil/Publications/NGALOL
     terms: "Ausgabe und Herausgeber am PDF prüfen"
-    used_in: {revier-adria: 0}
+    note: "Das PDF ist NGA Pub. 113, List of Lights, Radio Aids and Fog Signals (West Coasts of Europe and Africa, Mediterranean, Black Sea), Ausgabe 2011, Stand 27.8.2011; US-Regierungswerk, gemeinfrei."
+    used_in: {revier-adria: 0, aegypten-und-levante: 2}
   - id: hhi-adriatic-sea-pilot
     name: "HHI (Hydrographisches Institut Kroatien), Adriatic Sea Pilot, Nachträge"
     kind: print
