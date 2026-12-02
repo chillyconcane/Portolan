@@ -7,10 +7,10 @@ project:
   author: "CyberLefl325"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: ""   # ein Satz
-  description: ""          # ausführliche Beschreibung
-  target_audience: ""
-  book_type: ""
+  description_short: "Ein Revierführer für Skipper, die einen Törn an der Küste Tunesiens und Libyens selbst planen: von Tabarka um Cap Bon und durch den Golf von Gabès bis Djerba und Zarzis, weiter an der libyschen Küste von Tripolitanien über die Große Syrte bis zur Kyrenaika und zur ägyptischen Grenze, außerdem Wind, Wetter, Strömung, Formalitäten und Sicherheitslage, mit nachgeprüften und belegten Angaben."   # ein Satz
+  description: "Fachbuch zur Törnplanung an der Küste Tunesiens und Libyens, in Fahrtrichtung von West nach Ost: die tunesische Nordküste mit Tabarka, Bizerte und Tunis, Cap Bon und der Golf von Hammamet mit Kélibia, Sousse, Monastir und Mahdia, der Golf von Gabès mit Sfax, den Kerkennah-Inseln, Djerba und Zarzis, dann die libysche Küste von Zuwara und Tripolis über die Ölhäfen der Großen Syrte bis Bengasi, Derna und Tobruk an der Grenze zu Ägypten. Marokko und Algerien folgen im Band Marokko und Algerien. Grundlage sind die amtlichen US-Seehandbücher Pub. 131 (Sektor 7, Ostteil, und Sektor 8) und Pub. 132 (Sektor 1), Sailing Directions, Stand 2011, gemeinfrei. Alles, was sich seither geändert haben kann, wird nachrecherchiert und mit Quellen belegt; das gilt besonders für Einreise und Sicherheitslage in Libyen. Das Buch ersetzt keine amtlichen Seekarten, Nachrichten für Seefahrer und Reisewarnungen."          # ausführliche Beschreibung
+  target_audience: "Skipper, die einen Törn an der tunesischen Küste oder eine Überführung entlang der nordafrikanischen Küste selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
+  book_type: "Fachbuch"
   status: "concept"
   current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
 
@@ -28,7 +28,18 @@ ai_settings:
 # available: Dienste, die du schon hast (IDs aus providers.yml). Nur diese werden Aufgaben
 #            zugeteilt; weitere später im Formular „KI-Dienste“ hinzufügen.
 ai_providers:
-  available: []
+  available: [google]
+  services:
+    google:
+      access: api
+      github_connected: false
+      api_key_secret: GEMINI_API_KEY
+      # Preise in EUR (Projektwährung) für gemini-3.8-flash, Einführungspreis bis 31.12.2026
+      # ($0,75 / $3,75 pro 1 Mio. Tokens, Kurs 1 USD = 0,87 EUR, Stand 22.11.2026).
+      # Ab 1.1.2027 verdoppeln: 1.30 / 6.52. Suchen: 5.000/Monat gratis, danach 12.18 EUR pro 1.000.
+      price_input_per_mtok: 0.65
+      price_output_per_mtok: 3.26
+      price_per_1k_searches: 0
   default:
     provider: "chat"
     model: ""
@@ -56,7 +67,7 @@ ai_providers:
     require_web_research_for_research_role: true
 
 workflow:
-  current_phase: "wizard"
+  current_phase: "writing"
   current_chapter_id: null
   current_section_id: null
   require_section_writing_approval: true
@@ -68,6 +79,9 @@ updates:
   auto: true          # neue GhostWriter-Versionen automatisch einspielen (docs/UPDATES.md)
 changes:
   auto_merge: false   # gespeicherte Änderungen sofort übernehmen statt über „Änderungen übernehmen“ (START.md, Abschnitt 0)
+limits:
+  # GitHub-Actions-Kontingent pro Monat: 2000 Freiminuten + 40 $ Budget ÷ 0,006 $ je Linux-Minute (Stand 28.11.2026)
+  actions_minutes_monthly: 8667
 typesetting:
   # Buchsatz für PDF, DOCX und EPUB der Auflagen (Projekteinstellungen)
   page_size: a5        # a5 | 12x19 | 13.5x21.5 | a4
@@ -89,9 +103,158 @@ typesetting:
 #         title: "Zielsetzung"
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
-  chapters: []
+  chapters:
+  - id: ch-01-das-revier-im-ueberblick
+    title: "Das Revier im Überblick"
+    path: chapters/01-das-revier-im-ueberblick
+    status: planned
+    sections:
+    - id: sec-01-01-zum-gebrauch-des-buchs
+      title: "Zum Gebrauch des Buchs"
+      path: chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md
+    - id: sec-01-02-wind-vor-tunesien-und-libyen
+      title: "Wind vor Tunesien und Libyen"
+      path: chapters/01-das-revier-im-ueberblick/sections/02-wind-vor-tunesien-und-libyen.md
+    - id: sec-01-03-stroemung-gezeiten-und-seegang
+      title: "Strömung, Gezeiten und Seegang"
+      path: chapters/01-das-revier-im-ueberblick/sections/03-stroemung-gezeiten-und-seegang.md
+    - id: sec-01-04-betonnung-karten-wetterberichte-und-funk
+      title: "Betonnung, Karten, Wetterberichte und Funk"
+      path: chapters/01-das-revier-im-ueberblick/sections/04-betonnung-karten-wetterberichte-und-funk.md
+    - id: sec-01-05-formalitaeten-in-tunesien-und-libyen
+      title: "Formalitäten in Tunesien und Libyen"
+      path: chapters/01-das-revier-im-ueberblick/sections/05-formalitaeten-in-tunesien-und-libyen.md
+    - id: sec-01-06-sicherheitslage-sperr-und-schutzgebiete
+      title: "Sicherheitslage, Sperr- und Schutzgebiete"
+      path: chapters/01-das-revier-im-ueberblick/sections/06-sicherheitslage-sperr-und-schutzgebiete.md
+  - id: ch-02-tunesische-nordkueste
+    title: "Tunesische Nordküste"
+    path: chapters/02-tunesische-nordkueste
+    status: planned
+    sections:
+    - id: sec-02-01-tabarka
+      title: "Tabarka"
+      path: chapters/02-tunesische-nordkueste/sections/01-tabarka.md
+    - id: sec-02-02-cap-serrat-bis-bizerte
+      title: "Cap Serrat bis Bizerte"
+      path: chapters/02-tunesische-nordkueste/sections/02-cap-serrat-bis-bizerte.md
+    - id: sec-02-03-bizerte
+      title: "Bizerte"
+      path: chapters/02-tunesische-nordkueste/sections/03-bizerte.md
+    - id: sec-02-04-ghar-el-melh-und-der-golf-von-tunis
+      title: "Ghar el Melh und der Golf von Tunis"
+      path: chapters/02-tunesische-nordkueste/sections/04-ghar-el-melh-und-der-golf-von-tunis.md
+    - id: sec-02-05-tunis-la-goulette-und-sidi-bou-said
+      title: "Tunis, La Goulette und Sidi Bou Saïd"
+      path: chapters/02-tunesische-nordkueste/sections/05-tunis-la-goulette-und-sidi-bou-said.md
+  - id: ch-03-cap-bon-und-golf-von-hammamet
+    title: "Cap Bon und Golf von Hammamet"
+    path: chapters/03-cap-bon-und-golf-von-hammamet
+    status: planned
+    sections:
+    - id: sec-03-01-cap-bon-el-haouaria-und-kelibia
+      title: "Cap Bon, El Haouaria und Kélibia"
+      path: chapters/03-cap-bon-und-golf-von-hammamet/sections/01-cap-bon-el-haouaria-und-kelibia.md
+    - id: sec-03-02-hammamet-und-yasmine-hammamet
+      title: "Hammamet und Yasmine Hammamet"
+      path: chapters/03-cap-bon-und-golf-von-hammamet/sections/02-hammamet-und-yasmine-hammamet.md
+    - id: sec-03-03-sousse-und-port-el-kantaoui
+      title: "Sousse und Port El-Kantaoui"
+      path: chapters/03-cap-bon-und-golf-von-hammamet/sections/03-sousse-und-port-el-kantaoui.md
+    - id: sec-03-04-monastir
+      title: "Monastir"
+      path: chapters/03-cap-bon-und-golf-von-hammamet/sections/04-monastir.md
+    - id: sec-03-05-mahdia
+      title: "Mahdia"
+      path: chapters/03-cap-bon-und-golf-von-hammamet/sections/05-mahdia.md
+  - id: ch-04-golf-von-gabes
+    title: "Golf von Gabès"
+    path: chapters/04-golf-von-gabes
+    status: planned
+    sections:
+    - id: sec-04-01-sfax
+      title: "Sfax"
+      path: chapters/04-golf-von-gabes/sections/01-sfax.md
+    - id: sec-04-02-kerkennah-inseln
+      title: "Kerkennah-Inseln"
+      path: chapters/04-golf-von-gabes/sections/02-kerkennah-inseln.md
+    - id: sec-04-03-gabes-und-la-skhira
+      title: "Gabès und La Skhira"
+      path: chapters/04-golf-von-gabes/sections/03-gabes-und-la-skhira.md
+    - id: sec-04-04-djerba
+      title: "Djerba"
+      path: chapters/04-golf-von-gabes/sections/04-djerba.md
+    - id: sec-04-05-zarzis-und-ras-ajdir
+      title: "Zarzis und Ras Ajdir"
+      path: chapters/04-golf-von-gabes/sections/05-zarzis-und-ras-ajdir.md
+  - id: ch-05-tripolitanien
+    title: "Tripolitanien"
+    path: chapters/05-tripolitanien
+    status: planned
+    sections:
+    - id: sec-05-01-zuwara-und-mellitah
+      title: "Zuwara und Mellitah"
+      path: chapters/05-tripolitanien/sections/01-zuwara-und-mellitah.md
+    - id: sec-05-02-tripolis
+      title: "Tripolis"
+      path: chapters/05-tripolitanien/sections/02-tripolis.md
+    - id: sec-05-03-al-chums-und-misrata
+      title: "Al-Chums und Misrata"
+      path: chapters/05-tripolitanien/sections/03-al-chums-und-misrata.md
+  - id: ch-06-grosse-syrte
+    title: "Große Syrte"
+    path: chapters/06-grosse-syrte
+    status: planned
+    sections:
+    - id: sec-06-01-al-buwairat-und-sirte
+      title: "Al-Buwairat und Sirte"
+      path: chapters/06-grosse-syrte/sections/01-al-buwairat-und-sirte.md
+    - id: sec-06-02-die-oelhaefen-der-syrte
+      title: "Die Ölhäfen der Syrte"
+      path: chapters/06-grosse-syrte/sections/02-die-oelhaefen-der-syrte.md
+  - id: ch-07-kyrenaika
+    title: "Kyrenaika"
+    path: chapters/07-kyrenaika
+    status: planned
+    sections:
+    - id: sec-07-01-bengasi
+      title: "Bengasi"
+      path: chapters/07-kyrenaika/sections/01-bengasi.md
+    - id: sec-07-02-tocra-tolmeita-und-marsa-susa
+      title: "Tocra, Tolmeita und Marsa Susa"
+      path: chapters/07-kyrenaika/sections/02-tocra-tolmeita-und-marsa-susa.md
+    - id: sec-07-03-derna
+      title: "Derna"
+      path: chapters/07-kyrenaika/sections/03-derna.md
+    - id: sec-07-04-golf-von-bomba-und-tobruk
+      title: "Golf von Bomba und Tobruk"
+      path: chapters/07-kyrenaika/sections/04-golf-von-bomba-und-tobruk.md
+    - id: sec-07-05-bardia-und-die-grenze-zu-aegypten
+      title: "Bardia und die Grenze zu Ägypten"
+      path: chapters/07-kyrenaika/sections/05-bardia-und-die-grenze-zu-aegypten.md
 
 public:
   site: true
   search: true
   feedback: "off"
+
+style:
+  # Eigener Stil für dieses Fachbuch; ersetzt die Standard-Erzählstimme aus assistant.yml.
+  perspective: "keine Ich-Perspektive; sachliche Beschreibung des Reviers"
+  tense: "Präsens"
+  address: "keine direkte Leseransprache als Grundform; Handlungsempfehlungen knapp im Imperativ oder unpersönlich"
+  register: "neutrales Standarddeutsch für Leser in Deutschland, Österreich und der Schweiz; seemännische Fachsprache auf dem Niveau eines Segelscheins"
+  tone:
+    - "sachlich"
+    - "knapp und nüchtern, wie ein Hafenhandbuch"
+  features:
+    - "Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten"
+    - "Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend"
+    - "Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen"
+    - "Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben"
+    - "keine touristischen Werbeformeln, keine Anekdoten"
+  source: "übernommen aus Rund um Athen (Serie Portolan Griechenland) am 2.12.2026"
+
+ai_disclosure:
+  mode: functions
+  placement: imprint
