@@ -4,3 +4,4 @@ kind: standalone
 description: Revierführer für die Adria nach den Sailing Directions PUB 131 und PUB 132.
 volumes:
 - buch/adria
+- buch/italiens-ostkueste
