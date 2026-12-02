@@ -33,6 +33,8 @@ Die Bora kündigt sich durch weiße Wolkenmassen über oder hinter den Bergen an
 
 ### Wo sie am stärksten weht
 
+Wo das Küstengebirge Einschnitte und Pässe hat, bricht die Bora gebündelt zur Küste durch (Borapforten). Als die drei großen Austrittsstellen gelten Triest, Rijeka und Senj (Wikipedia, 2026). Die bekannteste Pforte liegt über Senj: Durch den rund 700 m hohen Vratnik-Pass zwischen Velebit und Velika Kapela strömt die Kaltluft zur Küste. Weht am Pass starke Bora, weht sie in rund neun von zehn Fällen auch in Senj stark (Večenaj u. a., 2011). Auf See ist die Senjska vrata zwischen Krk und Prvić ein bekannter Boraweg (yacht.de, 2026).
+
 - **Velebitkanal und Tihi kanal:** Die hohe Nordostküste des Velebitkanals erzeugt heftige Boraböen, die die Navigation gefährlich machen, zumal es dort wenige brauchbare Ankerplätze gibt. Im Tihi kanal und seiner Umgebung erreicht die Bora Orkanstärke. Kleine Fahrzeuge halten sich nach der Vorlage dicht unter der Nordostküste, um schnell in eine Bucht ausweichen zu können, und sind im Winter nachts nicht unterwegs.
 - **Mali Kvarnerić:** Die Bora weht heftig; zeitweise findet sich Schutz in Lee einzelner Inseln.
 - **Norddalmatien:** Im Süden des Gebiets ist die Bora gemäßigter als im Norden.
@@ -57,3 +59,6 @@ Buchten am Fuß der Gebirge bieten keinen sicheren Schutz, weil die Böen von ob
 - DHMZ, Warnungen: https://meteo.hr/naslovnica-upozorenja.php?lang=en, abgerufen 1.12.2026.
 - yacht.de: Bora, Jugo, Nevera – wann Adria-Winde in Kroatien gefährlich werden (21.7.2026). https://www.yacht.de/segelwissen/wetterkunde/bora-jugo-nevera-winde-kroatien-adria/, abgerufen 1.12.2026.
 - SeaHelp: Wind und Wetter in der Adria, Bora (27.4.2021, aktualisiert 30.4.2021). https://www.sea-help.eu/en/adriatic-sea-news/wind-weather-adriatic-croatia-bora/, abgerufen 1.12.2026.
+- Večenaj, Ž.; Belušić, D.; Grisogono, B.: Kurzfassung zur Bora am Vratnik-Pass und in Senj, ICAM 2011 (Titel sinngemäß). https://www.bib.irb.hr/514616, abgerufen 2.12.2026.
+- Wikipedia: Bora (wind). https://en.wikipedia.org/wiki/Bora_(wind), abgerufen 2.12.2026.
+- quäldich.de: Vratnik (Passhöhe). https://www.quaeldich.de/paesse/vratnik/, abgerufen 2.12.2026.
