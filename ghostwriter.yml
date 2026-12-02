@@ -6,11 +6,11 @@ project:
   subtitle: ""
   author: "CyberLefl325"
   language: "de"
-  translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: ""   # ein Satz
-  description: ""          # ausführliche Beschreibung
-  target_audience: ""
-  book_type: ""
+  translations_planned: [en, it]   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
+  description_short: "Ein Revierführer für Skipper, die einen Törn an der Südostküste des Mittelmeers selbst planen: Ägyptens Nordküste von Sollum bis Port Said, die Küste Israels, der Libanon und Syrien, außerdem Wind, Wetter, Strömung, Formalitäten und Sicherheitslage, mit nachgeprüften und belegten Angaben."   # ein Satz
+  description: "Fachbuch zur Törnplanung an der Südostküste des Mittelmeers, in Fahrtrichtung von West nach Ost und Nord: von der libyschen Grenze bei Sollum über Marsa Matruh und El Alamein nach Alexandria, an der flachen Küste des Nildeltas entlang nach Port Said und zur Zufahrt des Suezkanals, dann an der Küste vor Gaza vorbei nach Israel mit Aschkelon, Aschdod, Tel Aviv, Herzlia und Haifa, durch den Libanon von Tyros bis Tripoli und an der syrischen Küste von Tartus bis Ras al-Bassit an der türkischen Grenze. Die türkische Südküste und Zypern folgen im Band Lykien und Zypern, die Küste Libyens im Band Tunesien und Libyen. Grundlage ist das amtliche US-Seehandbuch Pub. 132 (Sailing Directions, Stand 2011, gemeinfrei), Sektoren 2 und 3. Alles, was sich seither geändert haben kann, vor allem Formalitäten, Sperrgebiete und Sicherheitslage, wird nachrecherchiert und mit Quellen belegt. Das Buch ersetzt keine amtlichen Seekarten, Nachrichten für Seefahrer und Reisewarnungen."          # ausführliche Beschreibung
+  target_audience: "Skipper, die einen Törn an der Küste Ägyptens oder der Levante selbst planen und verantworten, etwa auf dem Weg zum Suezkanal oder von Zypern aus. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
+  book_type: "Fachbuch"
   status: "concept"
   current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
 
@@ -28,7 +28,18 @@ ai_settings:
 # available: Dienste, die du schon hast (IDs aus providers.yml). Nur diese werden Aufgaben
 #            zugeteilt; weitere später im Formular „KI-Dienste“ hinzufügen.
 ai_providers:
-  available: []
+  available: [google]
+  services:
+    google:
+      access: api
+      github_connected: false
+      api_key_secret: GEMINI_API_KEY
+      # Preise in EUR (Projektwährung) für gemini-3.8-flash, Einführungspreis bis 31.12.2026
+      # ($0,75 / $3,75 pro 1 Mio. Tokens, Kurs 1 USD = 0,87 EUR, Stand 22.11.2026).
+      # Ab 1.1.2027 verdoppeln: 1.30 / 6.52. Suchen: 5.000/Monat gratis, danach 12.18 EUR pro 1.000.
+      price_input_per_mtok: 0.65
+      price_output_per_mtok: 3.26
+      price_per_1k_searches: 0
   default:
     provider: "chat"
     model: ""
@@ -56,7 +67,7 @@ ai_providers:
     require_web_research_for_research_role: true
 
 workflow:
-  current_phase: "wizard"
+  current_phase: "writing"
   current_chapter_id: null
   current_section_id: null
   require_section_writing_approval: true
@@ -68,6 +79,9 @@ updates:
   auto: true          # neue GhostWriter-Versionen automatisch einspielen (docs/UPDATES.md)
 changes:
   auto_merge: false   # gespeicherte Änderungen sofort übernehmen statt über „Änderungen übernehmen“ (START.md, Abschnitt 0)
+limits:
+  # GitHub-Actions-Kontingent pro Monat: 2000 Freiminuten + 40 $ Budget ÷ 0,006 $ je Linux-Minute (Stand 28.11.2026)
+  actions_minutes_monthly: 8667
 typesetting:
   # Buchsatz für PDF, DOCX und EPUB der Auflagen (Projekteinstellungen)
   page_size: a5        # a5 | 12x19 | 13.5x21.5 | a4
@@ -89,9 +103,132 @@ typesetting:
 #         title: "Zielsetzung"
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
-  chapters: []
+  chapters:
+  - id: ch-01-das-revier-im-ueberblick
+    title: "Das Revier im Überblick"
+    path: chapters/01-das-revier-im-ueberblick
+    status: planned
+    sections:
+    - id: sec-01-01-zum-gebrauch-des-buchs
+      title: "Zum Gebrauch des Buchs"
+      path: chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md
+    - id: sec-01-02-wind-und-wetter-im-suedosten-des-mittelmeers
+      title: "Wind und Wetter im Südosten des Mittelmeers"
+      path: chapters/01-das-revier-im-ueberblick/sections/02-wind-und-wetter-im-suedosten-des-mittelmeers.md
+    - id: sec-01-03-stroemung-und-seegang
+      title: "Strömung und Seegang"
+      path: chapters/01-das-revier-im-ueberblick/sections/03-stroemung-und-seegang.md
+    - id: sec-01-04-betonnung-karten-wetterberichte-und-funk
+      title: "Betonnung, Karten, Wetterberichte und Funk"
+      path: chapters/01-das-revier-im-ueberblick/sections/04-betonnung-karten-wetterberichte-und-funk.md
+    - id: sec-01-05-formalitaeten-in-aegypten-israel-libanon-und-syrien
+      title: "Formalitäten in Ägypten, Israel, Libanon und Syrien"
+      path: chapters/01-das-revier-im-ueberblick/sections/05-formalitaeten-in-aegypten-israel-libanon-und-syrien.md
+    - id: sec-01-06-sicherheitslage-sperr-und-schutzgebiete
+      title: "Sicherheitslage, Sperr- und Schutzgebiete"
+      path: chapters/01-das-revier-im-ueberblick/sections/06-sicherheitslage-sperr-und-schutzgebiete.md
+  - id: ch-02-aegyptens-nordkueste-sollum-bis-alexandria
+    title: "Ägyptens Nordküste – Sollum bis Alexandria"
+    path: chapters/02-aegyptens-nordkueste-sollum-bis-alexandria
+    status: planned
+    sections:
+    - id: sec-02-01-sollum-und-die-kueste-bis-marsa-matruh
+      title: "Sollum und die Küste bis Marsa Matruh"
+      path: chapters/02-aegyptens-nordkueste-sollum-bis-alexandria/sections/01-sollum-und-die-kueste-bis-marsa-matruh.md
+    - id: sec-02-02-marsa-matruh
+      title: "Marsa Matruh"
+      path: chapters/02-aegyptens-nordkueste-sollum-bis-alexandria/sections/02-marsa-matruh.md
+    - id: sec-02-03-el-alamein-und-die-kueste-bis-alexandria
+      title: "El Alamein und die Küste bis Alexandria"
+      path: chapters/02-aegyptens-nordkueste-sollum-bis-alexandria/sections/03-el-alamein-und-die-kueste-bis-alexandria.md
+    - id: sec-02-04-alexandria
+      title: "Alexandria"
+      path: chapters/02-aegyptens-nordkueste-sollum-bis-alexandria/sections/04-alexandria.md
+  - id: ch-03-nildelta-und-port-said
+    title: "Nildelta und Port Said"
+    path: chapters/03-nildelta-und-port-said
+    status: planned
+    sections:
+    - id: sec-03-01-abu-qir-und-rosetta
+      title: "Abu Qir und Rosetta"
+      path: chapters/03-nildelta-und-port-said/sections/01-abu-qir-und-rosetta.md
+    - id: sec-03-02-damietta
+      title: "Damietta"
+      path: chapters/03-nildelta-und-port-said/sections/02-damietta.md
+    - id: sec-03-03-port-said-und-die-zufahrt-zum-suezkanal
+      title: "Port Said und die Zufahrt zum Suezkanal"
+      path: chapters/03-nildelta-und-port-said/sections/03-port-said-und-die-zufahrt-zum-suezkanal.md
+  - id: ch-04-israel-und-die-kueste-vor-gaza
+    title: "Israel und die Küste vor Gaza"
+    path: chapters/04-israel-und-die-kueste-vor-gaza
+    status: planned
+    sections:
+    - id: sec-04-01-die-kueste-vor-gaza-und-aschkelon
+      title: "Die Küste vor Gaza und Aschkelon"
+      path: chapters/04-israel-und-die-kueste-vor-gaza/sections/01-die-kueste-vor-gaza-und-aschkelon.md
+    - id: sec-04-02-aschdod
+      title: "Aschdod"
+      path: chapters/04-israel-und-die-kueste-vor-gaza/sections/02-aschdod.md
+    - id: sec-04-03-tel-aviv-jaffa-und-herzlia
+      title: "Tel Aviv, Jaffa und Herzlia"
+      path: chapters/04-israel-und-die-kueste-vor-gaza/sections/03-tel-aviv-jaffa-und-herzlia.md
+    - id: sec-04-04-haifa-akko-und-die-kueste-bis-rosch-hanikra
+      title: "Haifa, Akko und die Küste bis Rosch haNikra"
+      path: chapters/04-israel-und-die-kueste-vor-gaza/sections/04-haifa-akko-und-die-kueste-bis-rosch-hanikra.md
+  - id: ch-05-libanon
+    title: "Libanon"
+    path: chapters/05-libanon
+    status: planned
+    sections:
+    - id: sec-05-01-tyros-und-sidon
+      title: "Tyros und Sidon"
+      path: chapters/05-libanon/sections/01-tyros-und-sidon.md
+    - id: sec-05-02-beirut
+      title: "Beirut"
+      path: chapters/05-libanon/sections/02-beirut.md
+    - id: sec-05-03-jounieh-und-byblos
+      title: "Jounieh und Byblos"
+      path: chapters/05-libanon/sections/03-jounieh-und-byblos.md
+    - id: sec-05-04-tripoli
+      title: "Tripoli"
+      path: chapters/05-libanon/sections/04-tripoli.md
+  - id: ch-06-syrien
+    title: "Syrien"
+    path: chapters/06-syrien
+    status: planned
+    sections:
+    - id: sec-06-01-tartus-und-arwad
+      title: "Tartus und Arwad"
+      path: chapters/06-syrien/sections/01-tartus-und-arwad.md
+    - id: sec-06-02-baniyas-und-jableh
+      title: "Baniyas und Jableh"
+      path: chapters/06-syrien/sections/02-baniyas-und-jableh.md
+    - id: sec-06-03-latakia-und-die-kueste-bis-ras-al-bassit
+      title: "Latakia und die Küste bis Ras al-Bassit"
+      path: chapters/06-syrien/sections/03-latakia-und-die-kueste-bis-ras-al-bassit.md
 
 public:
   site: true
   search: true
   feedback: "off"
+
+style:
+  # Eigener Stil für dieses Fachbuch; ersetzt die Standard-Erzählstimme aus assistant.yml.
+  perspective: "keine Ich-Perspektive; sachliche Beschreibung des Reviers"
+  tense: "Präsens"
+  address: "keine direkte Leseransprache als Grundform; Handlungsempfehlungen knapp im Imperativ oder unpersönlich"
+  register: "neutrales Standarddeutsch für Leser in Deutschland, Österreich und der Schweiz; seemännische Fachsprache auf dem Niveau eines Segelscheins"
+  tone:
+    - "sachlich"
+    - "knapp und nüchtern, wie ein Hafenhandbuch"
+  features:
+    - "Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten"
+    - "Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend"
+    - "Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen"
+    - "Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben"
+    - "keine touristischen Werbeformeln, keine Anekdoten"
+  source: "übernommen aus Band 1 (Revier Adria) am 29.11.2026"
+
+ai_disclosure:
+  mode: functions
+  placement: imprint
