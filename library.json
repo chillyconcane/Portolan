@@ -163,6 +163,34 @@
       "volume": 3
     },
     {
+      "branch": "buch/rund-um-athen",
+      "title": "Rund um Athen – Saronischer und Argolischer Golf, Kythira und Euböa",
+      "title_short": "Rund um Athen",
+      "slug": "rund-um-athen",
+      "language": "de",
+      "status": "setup",
+      "current_edition": 0,
+      "work_branch": "ghostwriter/buch/rund-um-athen",
+      "author": "CyberLefl325",
+      "chapters_total": 0,
+      "chapters_approved": 0,
+      "sections_total": 0,
+      "sections_approved": 0,
+      "cost": {
+        "amount": 0.0,
+        "estimated": false,
+        "text": "0,00 €"
+      },
+      "data_version": 1,
+      "migration_pending": false,
+      "auto_merge": false,
+      "pending": 0,
+      "updated_at": "2026-12-02T23:03:39Z",
+      "last_commit": "Neues Buch angelegt: Rund um Athen – Saronischer und Argolischer Golf, Kythira und Euböa",
+      "editions": [],
+      "last_edition": null
+    },
+    {
       "branch": "buch/suedaegaeis",
       "title": "Südägäis – Kykladen, Dodekanes und Kreta",
       "title_short": "Südägäis",
