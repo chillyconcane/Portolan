@@ -6,11 +6,11 @@ project:
   subtitle: ""
   author: "CyberLefl325"
   language: "de"
-  translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: ""   # ein Satz
-  description: ""          # ausführliche Beschreibung
-  target_audience: ""
-  book_type: ""
+  translations_planned: [en, it]   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
+  description_short: "Ein Revierführer für Skipper, die einen Törn an Spaniens Ostküste selbst planen: von Cabo de Palos über Costa Blanca, Valencia, Ebrodelta und Barcelona bis zur Costa Brava an der französischen Grenze, außerdem Wind, Wetter und Seegang, mit nachgeprüften und belegten Angaben."   # ein Satz
+  description: "Fachbuch zur Törnplanung an Spaniens Ostküste, in der Reihenfolge der Vorlage von Südwest nach Nordost: von Cabo de Palos, wo der Band Costa del Sol endet, mit Mar Menor, Torrevieja und Alicante an der Costa Blanca entlang, durch den Golf von Valencia mit den Columbretes, an der Costa del Azahar und am Ebrodelta vorbei, über Tarragona und Barcelona bis an die Costa Brava mit dem Golf von Roses und Cap de Creus an der französischen Grenze. Die Balearen folgen im eigenen Band. Grundlage ist das amtliche US-Seehandbuch Pub. 131 (Sailing Directions, Stand 2011, gemeinfrei), Sektor 3. Alles, was sich seither geändert haben kann, wird nachrecherchiert und mit Quellen belegt. Das Buch ersetzt keine amtlichen Seekarten und Nachrichten für Seefahrer."          # ausführliche Beschreibung
+  target_audience: "Skipper, die einen Törn an der spanischen Mittelmeerküste zwischen Cabo de Palos und der französischen Grenze selbst planen und verantworten, auch als Überführung entlang der Küste. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
+  book_type: "Fachbuch"
   status: "concept"
   current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
 
@@ -28,7 +28,18 @@ ai_settings:
 # available: Dienste, die du schon hast (IDs aus providers.yml). Nur diese werden Aufgaben
 #            zugeteilt; weitere später im Formular „KI-Dienste“ hinzufügen.
 ai_providers:
-  available: []
+  available: [google]
+  services:
+    google:
+      access: api
+      github_connected: false
+      api_key_secret: GEMINI_API_KEY
+      # Preise in EUR (Projektwährung) für gemini-3.8-flash, Einführungspreis bis 31.12.2026
+      # ($0,75 / $3,75 pro 1 Mio. Tokens, Kurs 1 USD = 0,87 EUR, Stand 22.11.2026).
+      # Ab 1.1.2027 verdoppeln: 1.30 / 6.52. Suchen: 5.000/Monat gratis, danach 12.18 EUR pro 1.000.
+      price_input_per_mtok: 0.65
+      price_output_per_mtok: 3.26
+      price_per_1k_searches: 0
   default:
     provider: "chat"
     model: ""
@@ -56,7 +67,7 @@ ai_providers:
     require_web_research_for_research_role: true
 
 workflow:
-  current_phase: "wizard"
+  current_phase: "writing"
   current_chapter_id: null
   current_section_id: null
   require_section_writing_approval: true
@@ -68,6 +79,9 @@ updates:
   auto: true          # neue GhostWriter-Versionen automatisch einspielen (docs/UPDATES.md)
 changes:
   auto_merge: false   # gespeicherte Änderungen sofort übernehmen statt über „Änderungen übernehmen“ (START.md, Abschnitt 0)
+limits:
+  # GitHub-Actions-Kontingent pro Monat: 2000 Freiminuten + 40 $ Budget ÷ 0,006 $ je Linux-Minute (Stand 28.11.2026)
+  actions_minutes_monthly: 8667
 typesetting:
   # Buchsatz für PDF, DOCX und EPUB der Auflagen (Projekteinstellungen)
   page_size: a5        # a5 | 12x19 | 13.5x21.5 | a4
@@ -89,9 +103,167 @@ typesetting:
 #         title: "Zielsetzung"
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
-  chapters: []
+  chapters:
+  - id: ch-01-das-revier-im-ueberblick
+    title: "Das Revier im Überblick"
+    path: chapters/01-das-revier-im-ueberblick
+    status: planned
+    sections:
+    - id: sec-01-01-zum-gebrauch-des-buchs
+      title: "Zum Gebrauch des Buchs"
+      path: chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md
+    - id: sec-01-02-wind-und-wetter-an-der-ostkueste
+      title: "Wind und Wetter an der Ostküste"
+      path: chapters/01-das-revier-im-ueberblick/sections/02-wind-und-wetter-an-der-ostkueste.md
+    - id: sec-01-03-stroemung-und-seegang
+      title: "Strömung und Seegang"
+      path: chapters/01-das-revier-im-ueberblick/sections/03-stroemung-und-seegang.md
+    - id: sec-01-04-betonnung-karten-wetterberichte-und-funk
+      title: "Betonnung, Karten, Wetterberichte und Funk"
+      path: chapters/01-das-revier-im-ueberblick/sections/04-betonnung-karten-wetterberichte-und-funk.md
+    - id: sec-01-05-formalitaeten-in-spanien
+      title: "Formalitäten in Spanien"
+      path: chapters/01-das-revier-im-ueberblick/sections/05-formalitaeten-in-spanien.md
+    - id: sec-01-06-sperr-und-schutzgebiete
+      title: "Sperr- und Schutzgebiete"
+      path: chapters/01-das-revier-im-ueberblick/sections/06-sperr-und-schutzgebiete.md
+  - id: ch-02-cabo-de-palos-bis-alicante
+    title: "Cabo de Palos bis Alicante"
+    path: chapters/02-cabo-de-palos-bis-alicante
+    status: planned
+    sections:
+    - id: sec-02-01-cabo-de-palos-und-islas-hormigas
+      title: "Cabo de Palos und Islas Hormigas"
+      path: chapters/02-cabo-de-palos-bis-alicante/sections/01-cabo-de-palos-und-islas-hormigas.md
+    - id: sec-02-02-mar-menor-und-san-pedro-del-pinatar
+      title: "Mar Menor und San Pedro del Pinatar"
+      path: chapters/02-cabo-de-palos-bis-alicante/sections/02-mar-menor-und-san-pedro-del-pinatar.md
+    - id: sec-02-03-torrevieja
+      title: "Torrevieja"
+      path: chapters/02-cabo-de-palos-bis-alicante/sections/03-torrevieja.md
+    - id: sec-02-04-santa-pola-und-tabarca
+      title: "Santa Pola und Tabarca"
+      path: chapters/02-cabo-de-palos-bis-alicante/sections/04-santa-pola-und-tabarca.md
+    - id: sec-02-05-alicante
+      title: "Alicante"
+      path: chapters/02-cabo-de-palos-bis-alicante/sections/05-alicante.md
+  - id: ch-03-costa-blanca
+    title: "Costa Blanca"
+    path: chapters/03-costa-blanca
+    status: planned
+    sections:
+    - id: sec-03-01-villajoyosa-und-benidorm
+      title: "Villajoyosa und Benidorm"
+      path: chapters/03-costa-blanca/sections/01-villajoyosa-und-benidorm.md
+    - id: sec-03-02-altea-und-calp
+      title: "Altea und Calp"
+      path: chapters/03-costa-blanca/sections/02-altea-und-calp.md
+    - id: sec-03-03-cabo-de-la-nao-und-javea
+      title: "Cabo de la Nao und Jávea"
+      path: chapters/03-costa-blanca/sections/03-cabo-de-la-nao-und-javea.md
+    - id: sec-03-04-denia
+      title: "Dénia"
+      path: chapters/03-costa-blanca/sections/04-denia.md
+  - id: ch-04-golf-von-valencia
+    title: "Golf von Valencia"
+    path: chapters/04-golf-von-valencia
+    status: planned
+    sections:
+    - id: sec-04-01-oliva-und-gandia
+      title: "Oliva und Gandia"
+      path: chapters/04-golf-von-valencia/sections/01-oliva-und-gandia.md
+    - id: sec-04-02-cullera
+      title: "Cullera"
+      path: chapters/04-golf-von-valencia/sections/02-cullera.md
+    - id: sec-04-03-valencia
+      title: "Valencia"
+      path: chapters/04-golf-von-valencia/sections/03-valencia.md
+    - id: sec-04-04-sagunto
+      title: "Sagunto"
+      path: chapters/04-golf-von-valencia/sections/04-sagunto.md
+    - id: sec-04-05-burriana-und-castellon
+      title: "Burriana und Castellón"
+      path: chapters/04-golf-von-valencia/sections/05-burriana-und-castellon.md
+    - id: sec-04-06-islas-columbretes
+      title: "Islas Columbretes"
+      path: chapters/04-golf-von-valencia/sections/06-islas-columbretes.md
+  - id: ch-05-costa-del-azahar-und-ebrodelta
+    title: "Costa del Azahar und Ebrodelta"
+    path: chapters/05-costa-del-azahar-und-ebrodelta
+    status: planned
+    sections:
+    - id: sec-05-01-oropesa-und-benicassim
+      title: "Oropesa und Benicàssim"
+      path: chapters/05-costa-del-azahar-und-ebrodelta/sections/01-oropesa-und-benicassim.md
+    - id: sec-05-02-peniscola-und-vinaros
+      title: "Peníscola und Vinaròs"
+      path: chapters/05-costa-del-azahar-und-ebrodelta/sections/02-peniscola-und-vinaros.md
+    - id: sec-05-03-ebrodelta-und-sant-carles-de-la-rapita
+      title: "Ebrodelta und Sant Carles de la Ràpita"
+      path: chapters/05-costa-del-azahar-und-ebrodelta/sections/03-ebrodelta-und-sant-carles-de-la-rapita.md
+    - id: sec-05-04-von-l-ampolla-bis-cap-de-salou
+      title: "Von L'Ampolla bis Cap de Salou"
+      path: chapters/05-costa-del-azahar-und-ebrodelta/sections/04-von-l-ampolla-bis-cap-de-salou.md
+  - id: ch-06-costa-daurada-und-barcelona
+    title: "Costa Daurada und Barcelona"
+    path: chapters/06-costa-daurada-und-barcelona
+    status: planned
+    sections:
+    - id: sec-06-01-tarragona
+      title: "Tarragona"
+      path: chapters/06-costa-daurada-und-barcelona/sections/01-tarragona.md
+    - id: sec-06-02-vilanova-i-la-geltru-und-sitges
+      title: "Vilanova i la Geltrú und Sitges"
+      path: chapters/06-costa-daurada-und-barcelona/sections/02-vilanova-i-la-geltru-und-sitges.md
+    - id: sec-06-03-barcelona
+      title: "Barcelona"
+      path: chapters/06-costa-daurada-und-barcelona/sections/03-barcelona.md
+    - id: sec-06-04-der-maresme-von-el-masnou-bis-arenys-de-mar
+      title: "Der Maresme von El Masnou bis Arenys de Mar"
+      path: chapters/06-costa-daurada-und-barcelona/sections/04-der-maresme-von-el-masnou-bis-arenys-de-mar.md
+  - id: ch-07-costa-brava
+    title: "Costa Brava"
+    path: chapters/07-costa-brava
+    status: planned
+    sections:
+    - id: sec-07-01-blanes-und-tossa-de-mar
+      title: "Blanes und Tossa de Mar"
+      path: chapters/07-costa-brava/sections/01-blanes-und-tossa-de-mar.md
+    - id: sec-07-02-sant-feliu-de-guixols-und-palamos
+      title: "Sant Feliu de Guíxols und Palamós"
+      path: chapters/07-costa-brava/sections/02-sant-feliu-de-guixols-und-palamos.md
+    - id: sec-07-03-cap-de-begur-und-l-estartit
+      title: "Cap de Begur und L'Estartit"
+      path: chapters/07-costa-brava/sections/03-cap-de-begur-und-l-estartit.md
+    - id: sec-07-04-der-golf-von-roses
+      title: "Der Golf von Roses"
+      path: chapters/07-costa-brava/sections/04-der-golf-von-roses.md
+    - id: sec-07-05-cadaques-cap-de-creus-und-portbou
+      title: "Cadaqués, Cap de Creus und Portbou"
+      path: chapters/07-costa-brava/sections/05-cadaques-cap-de-creus-und-portbou.md
 
 public:
   site: true
   search: true
   feedback: "off"
+
+style:
+  # Eigener Stil für dieses Fachbuch; ersetzt die Standard-Erzählstimme aus assistant.yml.
+  perspective: "keine Ich-Perspektive; sachliche Beschreibung des Reviers"
+  tense: "Präsens"
+  address: "keine direkte Leseransprache als Grundform; Handlungsempfehlungen knapp im Imperativ oder unpersönlich"
+  register: "neutrales Standarddeutsch für Leser in Deutschland, Österreich und der Schweiz; seemännische Fachsprache auf dem Niveau eines Segelscheins"
+  tone:
+    - "sachlich"
+    - "knapp und nüchtern, wie ein Hafenhandbuch"
+  features:
+    - "Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten"
+    - "Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend"
+    - "Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen"
+    - "Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben"
+    - "keine touristischen Werbeformeln, keine Anekdoten"
+  source: "übernommen aus Band 1 (Revier Adria) am 29.11.2026"
+
+ai_disclosure:
+  mode: functions
+  placement: imprint
