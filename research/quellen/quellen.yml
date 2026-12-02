@@ -20,10 +20,10 @@ sources:
     authority: primary
     location: "Google Drive, Privat/Segeln: Sailing Directions - Western Mediterranean PUB131.pdf"
     url: https://msi.nga.mil/Publications/SDEnroute
-    coverage: Italien, Slowenien, Westistrien
+    coverage: Italien, Slowenien, Westistrien, Spanien, Gibraltar, Balearen
     terms: "US-Regierungswerk, gemeinfrei; Stand 2011, vor Übernahme auf Aktualität prüfen"
     note: "In Materialnotizen auch als „Adriatic Sea“ geführt; Titel am Deckblatt prüfen."
-    used_in: {revier-adria: 38}
+    used_in: {revier-adria: 38, balearen: 6}
   - id: nga-pub-132
     name: "NGA Pub. 132, Sailing Directions (Enroute) Eastern Mediterranean, 13. Aufl. 2011"
     kind: print
@@ -35,14 +35,14 @@ sources:
     terms: "US-Regierungswerk, gemeinfrei; Stand 2011, vor Übernahme auf Aktualität prüfen"
     used_in: {revier-adria: 58}
   - id: list-of-lights
-    name: "List of Lights (Leuchtfeuerverzeichnis)"
+    name: "NGA Pub. 113, List of Lights, Radio Aids and Fog Signals (West Coasts of Europe and Africa, Mediterranean Sea), 2011"
     kind: print
     category: leuchtfeuerverzeichnis
     authority: primary
     location: "Google Drive, Privat/Segeln: list_of_lights.pdf"
     url: https://msi.nga.mil/Publications/NGALOL
-    terms: "Ausgabe und Herausgeber am PDF prüfen"
-    used_in: {revier-adria: 0}
+    terms: "US-Regierungswerk, gemeinfrei; Stand 2011, vor Übernahme mit aktuellem Leuchtfeuerverzeichnis abgleichen"
+    used_in: {revier-adria: 0, balearen: 2}
   - id: hhi-adriatic-sea-pilot
     name: "HHI (Hydrographisches Institut Kroatien), Adriatic Sea Pilot, Nachträge"
     kind: print
@@ -87,6 +87,10 @@ sources:
   - {id: zakon-hr, name: "zakon.hr (kroatische Gesetzesdatenbank, nicht amtlich)", kind: web, category: datenbank, authority: supplementary, url: https://www.zakon.hr, note: "amtlichen Wortlaut in Narodne novine gegenprüfen", used_in: {revier-adria: 1}}
   - {id: tax-fin-lex, name: "Tax-Fin-Lex (slowenische Rechtsdatenbank, nicht amtlich), u. a. Verordnung Landschaftspark Strunjan", kind: web, category: datenbank, authority: supplementary, url: https://tax-fin-lex.si, used_in: {revier-adria: 1}}
 
+  # Spanien und Gibraltar
+  - {id: aemet, name: "AEMET (Wetterdienst Spanien), Guía de meteorología marítima und Información para zonas costeras", kind: web, category: wetter, authority: official, url: https://www.aemet.es, used_in: {balearen: 2}}
+  - {id: caib-posidonia, name: "Govern de les Illes Balears, Cuidam Posidonia (Decreto 25/2018, Bojenfelder)", kind: web, category: schutzgebiet, authority: official, url: https://www.caib.es/sites/cuidamposidonia, used_in: {balearen: 2}}
+
   # 2. Nationalparks und Naturparks
   - {id: pp-telascica, name: "Naturpark Telašćica", kind: web, category: schutzgebiet, authority: official, url: https://www.pp-telascica.hr, used_in: {revier-adria: 1}}
   - {id: np-brijuni, name: "Nationalpark Brijuni", kind: web, category: schutzgebiet, authority: official, url: https://www.np-brijuni.hr, used_in: {revier-adria: 2}}
@@ -112,7 +116,7 @@ sources:
 
   # 3. Revierportale, Wikis und Seglerdienste
   - {id: cruiserswiki, name: "CruisersWiki", kind: web, category: revierportal, authority: supplementary, url: https://www.cruiserswiki.org, used_in: {revier-adria: 48}}
-  - {id: noonsite, name: "noonsite", kind: web, category: revierportal, authority: supplementary, url: https://www.noonsite.com, used_in: {revier-adria: 24}}
+  - {id: noonsite, name: "noonsite", kind: web, category: revierportal, authority: supplementary, url: https://www.noonsite.com, used_in: {revier-adria: 24, balearen: 1}}
   - {id: adac-skipper, name: "ADAC Skipper-Portal", kind: web, category: revierportal, authority: supplementary, url: https://skipper.adac.de, used_in: {revier-adria: "14+1"}}
   - {id: predictwind, name: "PredictWind", kind: web, category: wetter, authority: supplementary, url: https://www.predictwind.com, used_in: {revier-adria: 14}}
   - {id: seahelp, name: "SeaHelp", kind: web, category: seglerdienst, authority: supplementary, url: https://www.sea-help.eu, used_in: {revier-adria: 11}}
@@ -126,7 +130,7 @@ sources:
   - {id: marinatips, name: "marinatips", kind: web, category: revierportal, authority: supplementary, url: https://www.marinatips.com, used_in: {revier-adria: "+2"}}
   - {id: wikipedia, name: "Wikipedia", kind: web, category: wiki, authority: supplementary, url: https://www.wikipedia.org, terms: "CC BY-SA", used_in: {revier-adria: "1+2"}}
 
-  - {id: rya, name: "RYA, Country specific advice", kind: web, category: seglerdienst, authority: supplementary, url: https://www.rya.org.uk, used_in: {revier-adria: 2}}
+  - {id: rya, name: "RYA, Country specific advice", kind: web, category: seglerdienst, authority: supplementary, url: https://www.rya.org.uk, used_in: {revier-adria: 2, balearen: 1}}
   - {id: mailasail, name: "mailasail, Navtex-Sendepläne Europa und Mittelmeer", kind: web, category: wetter, authority: supplementary, url: https://weather.mailasail.com, note: "Stand April 2022", used_in: {revier-adria: 1}}
   - {id: roundrobinvela, name: "Round Robin, Guida rapida VHF nautico", kind: web, category: seglerdienst, authority: supplementary, url: https://www.roundrobinvela.com, used_in: {revier-adria: 1}}
   - {id: units-miramare, name: "Universität Triest, Lehrmaterial AMP Miramare", kind: web, category: schutzgebiet, authority: supplementary, url: https://moodle2.units.it, used_in: {revier-adria: 1}}
