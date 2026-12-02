@@ -51,11 +51,23 @@ Amtliche Seekarten und Hafenhandbücher für die kroatische Küste gibt das Hydr
 
 Navtex sendet Split Radio vom Sender auf Hvar: Kennung Q auf 518 kHz auf Englisch um 02:40, 06:40, 10:40, 14:40, 18:40 und 22:40 UTC, Kennung F auf 490 kHz auf Kroatisch um 00:50, 04:50, 08:50, 12:50, 16:50 und 20:50 UTC (Plovput, 2026). Im Internet veröffentlicht der Wetterdienst DHMZ Seewetterbericht, Bericht für Kleinfahrzeuge und Küstenwindwarnungen (meteo.hr; siehe 1.2).
 
-**Italien.** Auf UKW-Kanal 68 läuft ständig der Seewetterbericht des militärischen Wetterdienstes (Aeronautica Militare) als Bandansage, aktualisiert um 00, 06, 12 und 18 UTC (Round Robin, 2026). Für die Adria sendet die Navtex-Station Mondolfo bei Fano, Kennung U auf 518 kHz auf Englisch und Kennung E auf 490 kHz auf Italienisch. Die südliche Adria deckt zusätzlich die griechische Station Kerkyra (Korfu) ab, Kennung K auf 518 kHz. Die Sendezeiten weichen in den Quellen voneinander ab und sind vor der Reise zu prüfen (mailasail, Stand April 2022; Wikipedia, abgerufen 1.12.2026).
+**Italien.** Den Seewetterbericht Meteomar erstellt der militärische Wetterdienst (Aeronautica Militare). Auf UKW-Kanal 68 läuft er ständig als Bandansage, aktualisiert um 00, 06, 12 und 18 UTC; angekündigt wird er auf Kanal 16 (Round Robin, 2026; iz0kba, 2026). Diese Angaben stammen aus Seglerquellen, nicht von amtlicher Seite. Verbindlich sind Kanäle und Sendezeiten im Verzeichnis „Radioservizi per la navigazione“ des Istituto Idrografico della Marina. Ob die Küstenfunkstellen Meteomar zusätzlich zu festen Zeiten auf Arbeitskanälen senden, war nicht verlässlich zu klären; die Angaben dazu widersprechen sich. Im Internet stehen Meteomar und die Sturmwarnungen (Avviso di burrasca) auf meteoam.it. Für die Adria sendet die Navtex-Station Mondolfo bei Fano, Kennung U auf 518 kHz auf Englisch und Kennung E auf 490 kHz auf Italienisch. Die südliche Adria deckt zusätzlich die griechische Station Kerkyra (Korfu) ab, Kennung K auf 518 kHz. Die Sendezeiten weichen in den Quellen voneinander ab und sind vor der Reise zu prüfen (mailasail, Stand April 2022; Wikipedia, abgerufen 1.12.2026).
 
 **Slowenien.** Koper VTS sendet Nachrichten für die Sicherheit der Seefahrt auf UKW-Kanal 07 (Slowenische Seeverwaltung, 2026).
 
 **Montenegro und Albanien.** Bar Radio übermittelt Wetter- und Navigationswarnungen (Regierung von Montenegro, ohne Datum); Kanäle und Sendezeiten waren nicht zu ermitteln. Für die Küste Montenegros und Albaniens bleiben Navtex Kerkyra und die Wetterberichte der Nachbarländer.
+
+### Wetter im Internet
+
+Die amtlichen Seewetterberichte der Anliegerstaaten, mit Adresse zum Abtippen (Stand 2.12.2026); die QR-Codes darunter führen zu den Seiten aus Kroatien, Slowenien und Italien.
+
+- **Kroatien**, DHMZ, Seewetterbericht für Kleinfahrzeuge: meteo.hr/prognoze_e.php?section=prognoze_specp&param=jadran
+- **Slowenien**, ARSO, Vorhersage für die Küste mit Wind und Seegang: meteo.arso.gov.si/met/en/weather/bulletin/coast
+- **Italien**, Aeronautica Militare, Meteomar: meteoam.it/it/meteomar; Sturmwarnungen: meteoam.it/it/avviso-burrasca
+- **Montenegro:** Der Hydrometeorologische Dienst (HMZCG) betreibt meteo.co.me; die Seite war bei der Prüfung nicht erreichbar, ein Seewetterbericht ließ sich nicht bestätigen.
+- **Albanien:** Das Institut für Geowissenschaften (IGEO) verschickt täglich ein Bulletin zu Naturgefahren per E-Mail an seine Empfänger; ein öffentlicher Seewetterbericht ist dort nicht zu finden. Für die albanische Küste bleiben Navtex Kerkyra und Meteomar für die südliche Adria.
+
+![](bild:img-amtliche-seewetterberichte-im-internet-k)
 
 ### Funk
 
@@ -83,6 +95,12 @@ Notrufe gehen überall auf UKW-Kanal 16 oder als digitaler Notruf (DSC) auf Kana
 - Wikipedia: Hydrographic Institute of the Republic of Croatia. https://en.wikipedia.org/wiki/Hydrographic_Institute_of_the_Republic_of_Croatia, abgerufen 1.12.2026.
 - Marina Militare, Istituto Idrografico: Avvisi ai naviganti 2026. https://www.marina.difesa.it/noi-siamo-la-marina/pilastro-logistico/scientifici/idrografico/Documents/idrografico/2026/fascicolo/15_26.pdf, abgerufen 1.12.2026.
 - DHMZ: Warnungen. https://meteo.hr/naslovnica-upozorenja.php?lang=en, abgerufen 1.12.2026.
+- DHMZ: Marine Forecast for Small Crafts. https://meteo.hr/prognoze_e.php?section=prognoze_specp&param=jadran, abgerufen 2.12.2026.
+- ARSO: Slovenian coastal region. https://meteo.arso.gov.si/met/en/weather/bulletin/coast, abgerufen 2.12.2026.
+- Aeronautica Militare: Meteomar; Avviso di Burrasca; Le nuove previsioni di punto sul mare. https://www.meteoam.it/it/meteomar, https://www.meteoam.it/it/avviso-burrasca, https://www.meteoam.it/it/in-primo-piano/scopriamo-che-mara-far--, abgerufen 2.12.2026.
+- iz0kba: Frequenze nautiche VHF (geändert 25.4.2026). https://www.iz0kba.it/frequenze-nautiche-vhf/, abgerufen 2.12.2026.
+- Wikipedia: Hydrometeorological Institute of Montenegro. https://en.wikipedia.org/wiki/Hydrometeorological_Institute_of_Montenegro, abgerufen 2.12.2026.
+- IGEO: Hydrologic & Meteorological Forecast. https://geo.edu.al/MonitoringForecast/Hydrologic_Meteorological_Forecast/, abgerufen 2.12.2026.
 - Round Robin: Guida rapida VHF nautico (2026). https://www.roundrobinvela.com/wp-content/uploads/2026/07/Guida-VHF-canali-BlogRR.pdf, abgerufen 1.12.2026.
 - mailasail: European and Mediterranean Navtex Schedules (Stand April 2022). https://weather.mailasail.com/Franks-Weather/European-And-Mediterranean-Navtex-Schedules, abgerufen 1.12.2026.
 - Wikipedia: List of Navtex stations. https://en.wikipedia.org/wiki/List_of_Navtex_stations, abgerufen 1.12.2026.

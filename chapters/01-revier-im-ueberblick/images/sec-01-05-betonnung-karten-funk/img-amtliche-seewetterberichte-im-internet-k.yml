@@ -1,0 +1,13 @@
+id: img-amtliche-seewetterberichte-im-internet-k
+section_id: sec-01-05-betonnung-karten-funk
+file: img-amtliche-seewetterberichte-im-internet-k.png
+caption: 'Amtliche Seewetterberichte im Internet: Kroatien (DHMZ), Slowenien (ARSO), Italien (Meteomar), Stand 2.12.2026'
+alt: Drei QR-Codes nebeneinander mit den Beschriftungen Kroatien – DHMZ, Slowenien – ARSO, Italien – Meteomar
+status: draft
+ai_generated: false
+source: own
+original_file: img-amtliche-seewetterberichte-im-internet-k.png
+original_sha256: b0e255a21e13b3a163dea87f44d5d9948ea8ef2cb8142c89e83adb7bcb05cd72
+prompt: QR-Codes, erzeugt mit segno (Fehlerkorrektur M), Tafel mit Pillow gesetzt
+width_px: 2940
+height_px: 1130
