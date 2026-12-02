@@ -1,8 +1,8 @@
 data_version: 1   # Datenstruktur-Version des Buchs (scripts/migrate_project.py), nicht von Hand ändern
 project:
   title: ""
-  title_short: "Türkei und Zypern"          # Kurztitel für Badge, Listen und Auflagen-Namen
-  working_title: "Türkische Küste und Zypern – Dardanellen, Marmarameer, türkische Ägäis, Lykien und Zypern"
+  title_short: "Türkische Ägäis"          # Kurztitel für Badge, Listen und Auflagen-Namen
+  working_title: "Türkische Ägäis – Dardanellen bis Bodrum"
   subtitle: ""
   author: "CyberLefl325"
   language: "de"
