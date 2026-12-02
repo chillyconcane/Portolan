@@ -42,9 +42,18 @@ Die Bora kündigt sich durch weiße Wolkenmassen über oder hinter den Bergen an
 
 An der italienischen Küste kann die Bora auch den Wasserstand anheben, bei Ancona um bis zu 0,9 m (siehe 1.4).
 
-[QUELLE PRÜFEN: aktuelle Borawarnungen der Wetterdienste und Verhalten vor Anker und im Hafen bei Bora; Belege für Schutzhäfen in den einzelnen Revieren]
+### Warnungen und Verhalten
+
+Der kroatische Wetterdienst DHMZ gibt Küstenwindwarnungen für die Gebiete Westistrien, Kvarner und Kvarnerić, Velebitkanal sowie Nord-, Mittel- und Süddalmatien heraus, in vier Stufen von Grün bis Rot; dazu einen Seewetterbericht für die Adria und einen eigenen Bericht für Kleinfahrzeuge (meteo.hr, Stand 2026). Dieselben Warnungen senden die kroatischen Küstenfunkstellen über UKW (siehe 1.5).
+
+Eine Bora kündigt sich auch im Barometer an: Häufig geht ihr Scirocco voraus, der Luftdruck fällt, dann steigt er, die Luft klart von Norden auf und kühlt deutlich ab; Linsenwolken über dem Hinterland sind ein weiteres Zeichen (SeaHelp, 2021). Zu unterscheiden sind die zyklonale „schwarze“ Bora mit Wolken über den Bergen und die antizyklonale „weiße“ Bora bei Sonne und hohem Luftdruck, die Unerfahrene gern überrascht. Im Winter hält die Bora mehrere Tage an, im Sommer meist ein bis zwei Tage (yacht.de, 2026).
+
+Buchten am Fuß der Gebirge bieten keinen sicheren Schutz, weil die Böen von oben einfallen (yacht.de, 2026). Wer im Kvarner, im Velebitkanal oder unter der Küste zwischen Omiš und Makarska unterwegs ist, läuft bei angekündigter Bora rechtzeitig einen sicheren Hafen an (SeaHelp, 2021). Welche Häfen und Buchten bei Bora Schutz bieten, steht bei den einzelnen Revieren.
 
 ### Quellen
 
 - NGA, Pub. 132 (2011), 9.1, 10.1 und 11.1, Winds—Weather.
 - NGA, Pub. 131 (2011), Sektor 17 (Otranto, Manfredonia) und Sektor 18 (Ancona), Winds—Weather und Tides—Currents.
+- DHMZ, Warnungen: https://meteo.hr/naslovnica-upozorenja.php?lang=en, abgerufen 1.12.2026.
+- yacht.de: Bora, Jugo, Nevera – wann Adria-Winde in Kroatien gefährlich werden (21.7.2026). https://www.yacht.de/segelwissen/wetterkunde/bora-jugo-nevera-winde-kroatien-adria/, abgerufen 1.12.2026.
+- SeaHelp: Wind und Wetter in der Adria, Bora (27.4.2021, aktualisiert 30.4.2021). https://www.sea-help.eu/en/adriatic-sea-news/wind-weather-adriatic-croatia-bora/, abgerufen 1.12.2026.

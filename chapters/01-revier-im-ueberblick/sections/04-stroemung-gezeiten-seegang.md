@@ -55,7 +55,7 @@ Der Tidenhub ist in der Adria gering und nimmt nach Norden zu (Stand 2011):
 
 Der Wind verändert den Wasserstand deutlich. In Chioggia steigt das Wasser bei starkem Südostwind um bis zu 1,2 m. Die höchsten Hochwasser treten dort im Oktober, November und Dezember auf, die niedrigsten Niedrigwasser im Januar und Februar. In Venedig verursacht starker Südostwind zur Springzeit gelegentlich ein außergewöhnliches Hochwasser (*acqua alta*), das die Kais überflutet. Bei Ancona kann die Bora den Wasserstand um bis zu 0,9 m anheben.
 
-[QUELLE PRÜFEN: aktuelle Hochwasservorhersage für Venedig und die Nordadria; die Vorlage nennt eine 36-Stunden-Vorhersage der Stadt Venedig]
+Die Hochwasservorhersage für Venedig gibt heute das Centro Previsioni e Segnalazioni Maree der Stadt Venedig heraus. Sie entsteht gemeinsam mit dem staatlichen Umweltinstitut ISPRA und dem Meeresforschungsinstitut CNR-ISMAR und reicht etwa zwei bis drei Tage voraus; Bezugspegel ist Punta della Salute (Comune di Venezia, 2024). Bei angekündigtem Hochwasser hebt das Sperrwerk MOSE seine Klappen und sperrt die Hafeneinfahrten der Lagune; die Schifffahrt steht dann still, im Oktober 2020 jeweils rund neun Stunden (Il Fatto Quotidiano, 2020). Wer in die Lagune ein- oder auslaufen will, prüft deshalb vorher die Vorhersage.
 
 Im Kanal Malog Stona bei Ston ändert sich der Wasserstand periodisch und rasch um bis zu 2 m (Seiches); dabei entstehen starke Ströme wechselnder Richtung.
 
@@ -67,3 +67,5 @@ Winde aus SO, S und SW können an der Ostküste schweren Seegang aufbauen. Sciro
 
 - NGA, Pub. 132 (2011), 9.1, 9.2 ff. (albanische Küste), 10.1, 11.1, Tides—Currents; Kanal Malog Stona (Sektor 10).
 - NGA, Pub. 131 (2011), Sektor 17 (Otranto, Bari), Sektor 18 (Ancona), Sektor 19 (Chioggia, Venedig), Sektor 20 (Grado), Tides—Currents.
+- Comune di Venezia, Centro Previsioni e Segnalazioni Maree: Tavolo tecnico (3.10.2024). https://comune.venezia.it/sites/comune.venezia.it/files/documenti/Centro_Maree/Tavolo_tecnico_20241003.pdf, abgerufen 1.12.2026.
+- Il Fatto Quotidiano: Il dilemma di Venezia, quando il Mose è attivo il commercio navale resta bloccato per ore (28.10.2020). https://www.ilfattoquotidiano.it/2020/10/28/il-dilemma-di-venezia-quando-il-mose-e-attivo-il-commercio-navale-resta-bloccato-per-ore-la-soluzione-ce-gia-ma-e-ferma-da-errori-e-ritardi/5980183/, abgerufen 1.12.2026.
