@@ -20,10 +20,10 @@ sources:
     authority: primary
     location: "Google Drive, Privat/Segeln: Sailing Directions - Western Mediterranean PUB131.pdf"
     url: https://msi.nga.mil/Publications/SDEnroute
-    coverage: Italien, Slowenien, Westistrien; Straße von Gibraltar, Marokko, Algerien, Tunesien
+    coverage: Italien mit Sizilien, Sardinien und Ligurien, Malta, Slowenien, Westistrien; Straße von Gibraltar, Marokko, Algerien, Tunesien
     terms: "US-Regierungswerk, gemeinfrei; Stand 2011, vor Übernahme auf Aktualität prüfen"
     note: "In Materialnotizen auch als „Adriatic Sea“ geführt; Titel am Deckblatt prüfen."
-    used_in: {revier-adria: 38, tunesien-und-libyen: 6, marokko-und-algerien: 6}
+    used_in: {revier-adria: 38, tunesien-und-libyen: 6, marokko-und-algerien: 6, sizilien-und-malta: 6, tyrrhenisches-meer: 6, sardinien: 6, ligurien-und-toskana: 6}
   - id: nga-pub-132
     name: "NGA Pub. 132, Sailing Directions (Enroute) Eastern Mediterranean, 13. Aufl. 2011"
     kind: print
@@ -42,7 +42,7 @@ sources:
     location: "Google Drive, Privat/Segeln: list_of_lights.pdf"
     url: https://msi.nga.mil/Publications/NGALOL
     terms: "US-Regierungswerk, gemeinfrei; Ausgabe 2011, geprüft am PDF (2.12.2026); vor Übernahme auf Aktualität prüfen"
-    used_in: {revier-adria: 0, tunesien-und-libyen: 2, marokko-und-algerien: 2}
+    used_in: {revier-adria: 0, tunesien-und-libyen: 2, marokko-und-algerien: 2, sizilien-und-malta: 2, tyrrhenisches-meer: 2, sardinien: 2, ligurien-und-toskana: 2}
   - id: hhi-adriatic-sea-pilot
     name: "HHI (Hydrographisches Institut Kroatien), Adriatic Sea Pilot, Nachträge"
     kind: print
