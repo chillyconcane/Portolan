@@ -221,36 +221,6 @@
       "volume": 2
     },
     {
-      "branch": "buch/tuerkei-und-zypern",
-      "title": "Türkische Küste und Zypern – Dardanellen, Marmarameer, türkische Ägäis, Lykien und Zypern",
-      "title_short": "Türkei und Zypern",
-      "slug": "tuerkei-und-zypern",
-      "language": "de",
-      "status": "setup",
-      "current_edition": 0,
-      "work_branch": "ghostwriter/buch/tuerkei-und-zypern",
-      "author": "CyberLefl325",
-      "chapters_total": 0,
-      "chapters_approved": 0,
-      "sections_total": 0,
-      "sections_approved": 0,
-      "cost": {
-        "amount": 0.0,
-        "estimated": false,
-        "text": "0,00 €"
-      },
-      "data_version": 1,
-      "migration_pending": false,
-      "auto_merge": false,
-      "pending": 0,
-      "updated_at": "2026-12-02T22:23:56Z",
-      "last_commit": "Neues Buch angelegt: Türkische Küste und Zypern – Dardanellen, Marmarameer, türkische Ägäis, Lykien und Zypern",
-      "editions": [],
-      "last_edition": null,
-      "series": "ser-portolan-tuerkei-zypern",
-      "volume": 1
-    },
-    {
       "branch": "buch/tuerkische-aegaeis",
       "title": "Türkische Küste und Zypern – Dardanellen, Marmarameer, türkische Ägäis, Lykien und Zypern",
       "title_short": "Türkei und Zypern",
