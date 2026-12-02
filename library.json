@@ -47,6 +47,34 @@
       "volume": 1
     },
     {
+      "branch": "buch/aegypten-und-levante",
+      "title": "Ägypten, Israel, Libanon und Syrien",
+      "title_short": "Ägypten und Levante",
+      "slug": "aegypten-und-levante",
+      "language": "de",
+      "status": "setup",
+      "current_edition": 0,
+      "work_branch": "ghostwriter/buch/aegypten-und-levante",
+      "author": "CyberLefl325",
+      "chapters_total": 0,
+      "chapters_approved": 0,
+      "sections_total": 0,
+      "sections_approved": 0,
+      "cost": {
+        "amount": 0.0,
+        "estimated": false,
+        "text": "0,00 €"
+      },
+      "data_version": 1,
+      "migration_pending": false,
+      "auto_merge": false,
+      "pending": 0,
+      "updated_at": "2026-12-02T23:19:54Z",
+      "last_commit": "Neues Buch angelegt: Ägypten, Israel, Libanon und Syrien",
+      "editions": [],
+      "last_edition": null
+    },
+    {
       "branch": "buch/ionisches-meer",
       "title": "Ionisches Meer – Korfu bis Westpeloponnes, Golf von Korinth",
       "title_short": "Ionisches Meer",
