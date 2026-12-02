@@ -25,11 +25,13 @@ Werden in separaten Laufdateien dokumentiert.
 
 ## Manuskript
 
-Das Buch beschreibt die Adria einmal rundum, gegen den Uhrzeigersinn. Es beginnt im Golf von Triest, folgt der slowenischen Küste und Westistrien, dann dem Kvarner und Dalmatien bis Dubrovnik. Es schließt das kurze bosnische Küstenstück bei Neum ein und führt über Montenegro und Albanien bis Sarandë. Von dort quert es nach Apulien und folgt der italienischen Küste nach Norden bis zum Golf von Venedig. Kapitel 1 fasst zusammen, was für das ganze Revier gilt; die Kapitel 2 bis 11 beschreiben die Küstenabschnitte.
+Das Buch beschreibt die Ostküste der Adria von Norden nach Süden. Es beginnt im Golf von Triest, folgt der slowenischen Küste und Westistrien, dann dem Kvarner und Dalmatien bis Dubrovnik. Es schließt das kurze bosnische Küstenstück bei Neum ein und führt über Montenegro und Albanien bis Sarandë an der Straße von Korfu. Kapitel 1 fasst zusammen, was für das ganze Revier gilt; die Kapitel 2 bis 8 beschreiben die Küstenabschnitte.
+
+Die italienische Küste von Apulien bis zum Golf von Venedig gehört nicht zu diesem Band; sie wird in einem eigenen Band beschrieben.
 
 ### Grundlage und Stand
 
-Grundlage sind zwei amtliche Seehandbücher der US-amerikanischen National Geospatial-Intelligence Agency (NGA): Pub. 132, *Sailing Directions (Enroute) Eastern Mediterranean*, 13. Auflage 2011, berichtigt bis 22. Januar 2011 (Notice to Mariners Nr. 4/2011), für die Ostküste von Albanien bis zum Kvarner, und Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 15. Auflage 2011, berichtigt bis 4. Juni 2011, für die italienische Küste, den Golf von Triest, Slowenien und Westistrien. Beide Werke sind für die Berufsschifffahrt geschrieben. Kleine Häfen, Marinas und Ankerbuchten fehlen dort oft oder kommen nur knapp vor; diese Teile stützen sich auf eigene Recherche.
+Grundlage sind zwei amtliche Seehandbücher der US-amerikanischen National Geospatial-Intelligence Agency (NGA): Pub. 132, *Sailing Directions (Enroute) Eastern Mediterranean*, 13. Auflage 2011, berichtigt bis 22. Januar 2011 (Notice to Mariners Nr. 4/2011), für die Küste von Albanien bis zum Kvarner, und Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 15. Auflage 2011, berichtigt bis 4. Juni 2011, für den Golf von Triest, Slowenien und Westistrien. Beide Werke sind für die Berufsschifffahrt geschrieben. Kleine Häfen, Marinas und Ankerbuchten fehlen dort oft oder kommen nur knapp vor; diese Teile stützen sich auf eigene Recherche.
 
 Angaben, die sich seit 2011 geändert haben können, werden nachgeprüft und mit Quelle und Stand belegt. Was nur aus der Vorlage stammt und noch nicht bestätigt ist, trägt den Vermerk „Stand 2011“.
 

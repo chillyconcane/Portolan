@@ -42,7 +42,7 @@ Wo das Küstengebirge Einschnitte und Pässe hat, bricht die Bora gebündelt zur
 - **Albanien:** An der Nordwestküste der Drin-Bucht (Pellg i Drinit) ist die Bora im Winter heftig und häufig; sie wechselt dort mit dem Scirocco ab.
 - **Apulien und Gargano:** In der Zufahrt nach Otranto kann die Bora besonders im Winter heftig wehen und hält meist einige Tage an. Am Gargano heißt sie örtlich *monterese*; sie fällt in heftigen Böen durch die Schluchten des Gebirges auf die Reede von Manfredonia.
 
-An der italienischen Küste kann die Bora auch den Wasserstand anheben, bei Ancona um bis zu 0,9 m (siehe 1.4).
+An der italienischen Küste kann die Bora auch den Wasserstand anheben, bei Ancona um bis zu 0,9 m.
 
 ### Warnungen und Verhalten
 

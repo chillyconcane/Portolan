@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Was für die ganze Adria gilt: Gebrauch des Buchs, Wind und Wetter, Strömung und Seegang, Betonnung, Karten, Wetterberichte und Funk sowie die Formalitäten in allen Anrainerstaaten.
+Was für die ganze Ostadria gilt: Gebrauch des Buchs, Wind und Wetter, Strömung und Seegang, Betonnung, Karten, Wetterberichte und Funk sowie die Formalitäten in allen Anrainerstaaten.
 
 ## Ziel des Kapitels
 
@@ -10,7 +10,7 @@ Der Skipper kennt die Grundbedingungen des Reviers und die Vorschriften jedes La
 
 ## Vorlage
 
-Pub. 131 und 132: Vorwort, Erläuterungen und die allgemeinen Hinweise der Sektoren 9–11 und 17–20. Änderungsanfällige Angaben werden nachrecherchiert und belegt.
+Pub. 132: Vorwort, Erläuterungen und die allgemeinen Hinweise der Sektoren 9–11; Pub. 131: Vorwort und Sektor 20. Änderungsanfällige Angaben werden nachrecherchiert und belegt.
 
 ## Abschnitte
 

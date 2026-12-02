@@ -1,15 +1,15 @@
 data_version: 1   # Datenstruktur-Version des Buchs (scripts/migrate_project.py), nicht von Hand ändern
 project:
   title: ""
-  title_short: "Adria"          # Kurztitel für Badge, Listen und Auflagen-Namen
-  working_title: "Adria – Italien, Slowenien, Kroatien, Montenegro, Albanien"
+  title_short: "Ostadria"          # Kurztitel für Badge, Listen und Auflagen-Namen
+  working_title: "Ostadria – Slowenien, Kroatien, Montenegro und Albanien"
   subtitle: ""
   author: "CyberLefl325"
   language: "de"
   translations_planned: [en, it]   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: "Ein Revierführer für Skipper, die einen Törn in der Adria selbst planen: Küsten, Inseln, Kanäle, Häfen und Ankerplätze rund um die Adria, von Apulien über Venedig und Triest, Slowenien und Kroatien bis Montenegro und Albanien, dazu Wind, Wetter und Strömung, mit nachgeprüften und belegten Angaben."   # ein Satz
-  description: "Fachbuch zur Törnplanung rund um die Adria, gegen den Uhrzeigersinn ab Triest: Slowenien, Kroatien, Bosnien-Herzegowina bei Neum, Montenegro und Albanien bis Sarandë, dann die italienische Küste von Apulien bis zum Golf von Venedig. Grundlage sind die amtlichen US-Seehandbücher Pub. 131 und Pub. 132 (Sailing Directions, Stand 2011, gemeinfrei). Alles, was sich seither geändert haben kann, wird nachrecherchiert und mit Quellen belegt. Das Buch ersetzt keine amtlichen Seekarten und Nachrichten für Seefahrer."          # ausführliche Beschreibung
-  target_audience: "Skipper, die einen Adria-Törn selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
+  description_short: "Ein Revierführer für Skipper, die einen Törn an der Ostküste der Adria selbst planen: Küsten, Inseln, Kanäle, Häfen und Ankerplätze vom Golf von Triest über Slowenien und Kroatien bis Montenegro und Albanien, dazu Wind, Wetter und Strömung, mit nachgeprüften und belegten Angaben."   # ein Satz
+  description: "Fachbuch zur Törnplanung an der Ostküste der Adria, von Norden nach Süden ab dem Golf von Triest: Slowenien, Kroatien, Bosnien-Herzegowina bei Neum, Montenegro und Albanien bis Sarandë. Die italienische Küste von Apulien bis zum Golf von Venedig behandelt ein eigener Band der Reihe. Grundlage sind die amtlichen US-Seehandbücher Pub. 131 und Pub. 132 (Sailing Directions, Stand 2011, gemeinfrei). Alles, was sich seither geändert haben kann, wird nachrecherchiert und mit Quellen belegt. Das Buch ersetzt keine amtlichen Seekarten und Nachrichten für Seefahrer."          # ausführliche Beschreibung
+  target_audience: "Skipper, die einen Törn an der Ostküste der Adria selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
   current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
@@ -100,6 +100,112 @@ typesetting:
 #         title: "Zielsetzung"
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
+  retired:
+  - id: sec-09-01-leuca-castro
+    title: Santa Maria di Leuca und Castro
+    action: removed
+    archive: archiv/09-apulien/sections/01-leuca-castro.md
+    at: '2026-12-02'
+  - id: sec-09-02-otranto
+    title: Otranto
+    action: removed
+    archive: archiv/09-apulien/sections/02-otranto.md
+    at: '2026-12-02'
+  - id: sec-09-03-brindisi
+    title: Brindisi
+    action: removed
+    archive: archiv/09-apulien/sections/03-brindisi.md
+    at: '2026-12-02'
+  - id: sec-09-04-monopoli-polignano
+    title: Monopoli und Polignano a Mare
+    action: removed
+    archive: archiv/09-apulien/sections/04-monopoli-polignano.md
+    at: '2026-12-02'
+  - id: sec-09-05-bari
+    title: Bari
+    action: removed
+    archive: archiv/09-apulien/sections/05-bari.md
+    at: '2026-12-02'
+  - id: sec-09-06-molfetta-trani-barletta
+    title: Molfetta, Trani und Barletta
+    action: removed
+    archive: archiv/09-apulien/sections/06-molfetta-trani-barletta.md
+    at: '2026-12-02'
+  - id: sec-09-07-manfredonia
+    title: Manfredonia
+    action: removed
+    archive: archiv/09-apulien/sections/07-manfredonia.md
+    at: '2026-12-02'
+  - id: sec-10-01-vieste-peschici
+    title: Vieste und Peschici
+    action: removed
+    archive: archiv/10-gargano-po-delta/sections/01-vieste-peschici.md
+    at: '2026-12-02'
+  - id: sec-10-02-tremiti
+    title: Die Tremiti-Inseln
+    action: removed
+    archive: archiv/10-gargano-po-delta/sections/02-tremiti.md
+    at: '2026-12-02'
+  - id: sec-10-03-termoli-vasto-ortona
+    title: Termoli, Vasto und Ortona
+    action: removed
+    archive: archiv/10-gargano-po-delta/sections/03-termoli-vasto-ortona.md
+    at: '2026-12-02'
+  - id: sec-10-04-pescara
+    title: Pescara
+    action: removed
+    archive: archiv/10-gargano-po-delta/sections/04-pescara.md
+    at: '2026-12-02'
+  - id: sec-10-05-san-benedetto-civitanova
+    title: Von San Benedetto bis Civitanova
+    action: removed
+    archive: archiv/10-gargano-po-delta/sections/05-san-benedetto-civitanova.md
+    at: '2026-12-02'
+  - id: sec-10-06-ancona
+    title: Ancona
+    action: removed
+    archive: archiv/10-gargano-po-delta/sections/06-ancona.md
+    at: '2026-12-02'
+  - id: sec-10-07-fano-pesaro
+    title: Fano und Pesaro
+    action: removed
+    archive: archiv/10-gargano-po-delta/sections/07-fano-pesaro.md
+    at: '2026-12-02'
+  - id: sec-10-08-rimini-cervia
+    title: Rimini und Cervia
+    action: removed
+    archive: archiv/10-gargano-po-delta/sections/08-rimini-cervia.md
+    at: '2026-12-02'
+  - id: sec-10-09-ravenna-porto-garibaldi
+    title: Ravenna und Porto Garibaldi
+    action: removed
+    archive: archiv/10-gargano-po-delta/sections/09-ravenna-porto-garibaldi.md
+    at: '2026-12-02'
+  - id: sec-11-01-po-delta
+    title: Das Po-Delta
+    action: removed
+    archive: archiv/11-golf-von-venedig/sections/01-po-delta.md
+    at: '2026-12-02'
+  - id: sec-11-02-chioggia
+    title: Chioggia
+    action: removed
+    archive: archiv/11-golf-von-venedig/sections/02-chioggia.md
+    at: '2026-12-02'
+  - id: sec-11-03-venedig
+    title: Venedig
+    action: removed
+    archive: archiv/11-golf-von-venedig/sections/03-venedig.md
+    at: '2026-12-02'
+  - id: sec-11-04-lagune
+    title: Die Lagune von Venedig
+    action: removed
+    archive: archiv/11-golf-von-venedig/sections/04-lagune.md
+    at: '2026-12-02'
+  - id: sec-11-05-caorle-lignano
+    title: Caorle und Lignano
+    action: removed
+    archive: archiv/11-golf-von-venedig/sections/05-caorle-lignano.md
+    at: '2026-12-02'
   chapters:
   - id: ch-01-revier-im-ueberblick
     title: "Das Revier im Überblick"
@@ -348,85 +454,6 @@ structure:
     - id: sec-08-09-sarande
       title: "Sarandë"
       path: chapters/08-albanien/sections/09-sarande.md
-  - id: ch-09-apulien
-    title: "Apulien"
-    path: chapters/09-apulien
-    status: planned
-    sections:
-    - id: sec-09-01-leuca-castro
-      title: "Santa Maria di Leuca und Castro"
-      path: chapters/09-apulien/sections/01-leuca-castro.md
-    - id: sec-09-02-otranto
-      title: "Otranto"
-      path: chapters/09-apulien/sections/02-otranto.md
-    - id: sec-09-03-brindisi
-      title: "Brindisi"
-      path: chapters/09-apulien/sections/03-brindisi.md
-    - id: sec-09-04-monopoli-polignano
-      title: "Monopoli und Polignano a Mare"
-      path: chapters/09-apulien/sections/04-monopoli-polignano.md
-    - id: sec-09-05-bari
-      title: "Bari"
-      path: chapters/09-apulien/sections/05-bari.md
-    - id: sec-09-06-molfetta-trani-barletta
-      title: "Molfetta, Trani und Barletta"
-      path: chapters/09-apulien/sections/06-molfetta-trani-barletta.md
-    - id: sec-09-07-manfredonia
-      title: "Manfredonia"
-      path: chapters/09-apulien/sections/07-manfredonia.md
-  - id: ch-10-gargano-po-delta
-    title: "Vom Gargano bis zum Po-Delta"
-    path: chapters/10-gargano-po-delta
-    status: planned
-    sections:
-    - id: sec-10-01-vieste-peschici
-      title: "Vieste und Peschici"
-      path: chapters/10-gargano-po-delta/sections/01-vieste-peschici.md
-    - id: sec-10-02-tremiti
-      title: "Die Tremiti-Inseln"
-      path: chapters/10-gargano-po-delta/sections/02-tremiti.md
-    - id: sec-10-03-termoli-vasto-ortona
-      title: "Termoli, Vasto und Ortona"
-      path: chapters/10-gargano-po-delta/sections/03-termoli-vasto-ortona.md
-    - id: sec-10-04-pescara
-      title: "Pescara"
-      path: chapters/10-gargano-po-delta/sections/04-pescara.md
-    - id: sec-10-05-san-benedetto-civitanova
-      title: "Von San Benedetto bis Civitanova"
-      path: chapters/10-gargano-po-delta/sections/05-san-benedetto-civitanova.md
-    - id: sec-10-06-ancona
-      title: "Ancona"
-      path: chapters/10-gargano-po-delta/sections/06-ancona.md
-    - id: sec-10-07-fano-pesaro
-      title: "Fano und Pesaro"
-      path: chapters/10-gargano-po-delta/sections/07-fano-pesaro.md
-    - id: sec-10-08-rimini-cervia
-      title: "Rimini und Cervia"
-      path: chapters/10-gargano-po-delta/sections/08-rimini-cervia.md
-    - id: sec-10-09-ravenna-porto-garibaldi
-      title: "Ravenna und Porto Garibaldi"
-      path: chapters/10-gargano-po-delta/sections/09-ravenna-porto-garibaldi.md
-  - id: ch-11-golf-von-venedig
-    title: "Golf von Venedig"
-    path: chapters/11-golf-von-venedig
-    status: planned
-    sections:
-    - id: sec-11-01-po-delta
-      title: "Das Po-Delta"
-      path: chapters/11-golf-von-venedig/sections/01-po-delta.md
-    - id: sec-11-02-chioggia
-      title: "Chioggia"
-      path: chapters/11-golf-von-venedig/sections/02-chioggia.md
-    - id: sec-11-03-venedig
-      title: "Venedig"
-      path: chapters/11-golf-von-venedig/sections/03-venedig.md
-    - id: sec-11-04-lagune
-      title: "Die Lagune von Venedig"
-      path: chapters/11-golf-von-venedig/sections/04-lagune.md
-    - id: sec-11-05-caorle-lignano
-      title: "Caorle und Lignano"
-      path: chapters/11-golf-von-venedig/sections/05-caorle-lignano.md
-
 style:
   # Eigener Stil für dieses Fachbuch; ersetzt die Standard-Erzählstimme aus assistant.yml.
   perspective: "keine Ich-Perspektive; sachliche Beschreibung des Reviers"
