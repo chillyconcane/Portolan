@@ -2,4 +2,46 @@
 # Eintrag (START.md, „Freigaben“). Nur anhängen, nie ändern oder löschen.
 #   kind: writing (Schreibfreigabe) | section (Abschnitt) | chapter (Kapitel)
 #   commit: Stand, den der Benutzer bestätigt hat (expected_head_sha)
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-zum-gebrauch-des-buchs
+  action: granted
+  at: "2026-12-03T00:33:02+01:00"
+  by: chillyconcane
+  commit: 946628650edf14942568b47e558268f06e73f156
+  note: "Auftrag im Projekt-Thread: Kapitel 1 aus den PDF-Vorlagen einpflegen, mit Manuskript"
+- kind: writing
+  id: sec-01-02-wind-um-korsika-mistral-libeccio-und-tramontane
+  action: granted
+  at: "2026-12-03T00:33:02+01:00"
+  by: chillyconcane
+  commit: 946628650edf14942568b47e558268f06e73f156
+  note: "Auftrag im Projekt-Thread: Kapitel 1 aus den PDF-Vorlagen einpflegen, mit Manuskript"
+- kind: writing
+  id: sec-01-03-stroemung-und-seegang
+  action: granted
+  at: "2026-12-03T00:33:02+01:00"
+  by: chillyconcane
+  commit: 946628650edf14942568b47e558268f06e73f156
+  note: "Auftrag im Projekt-Thread: Kapitel 1 aus den PDF-Vorlagen einpflegen, mit Manuskript"
+- kind: writing
+  id: sec-01-04-betonnung-karten-wetterberichte-und-funk
+  action: granted
+  at: "2026-12-03T00:33:02+01:00"
+  by: chillyconcane
+  commit: 946628650edf14942568b47e558268f06e73f156
+  note: "Auftrag im Projekt-Thread: Kapitel 1 aus den PDF-Vorlagen einpflegen, mit Manuskript"
+- kind: writing
+  id: sec-01-05-formalitaeten-in-frankreich
+  action: granted
+  at: "2026-12-03T00:33:02+01:00"
+  by: chillyconcane
+  commit: 946628650edf14942568b47e558268f06e73f156
+  note: "Auftrag im Projekt-Thread: Kapitel 1 aus den PDF-Vorlagen einpflegen, mit Manuskript"
+- kind: writing
+  id: sec-01-06-sperr-und-schutzgebiete
+  action: granted
+  at: "2026-12-03T00:33:02+01:00"
+  by: chillyconcane
+  commit: 946628650edf14942568b47e558268f06e73f156
+  note: "Auftrag im Projekt-Thread: Kapitel 1 aus den PDF-Vorlagen einpflegen, mit Manuskript"

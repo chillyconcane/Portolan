@@ -1,0 +1,57 @@
+belege:
+- id: bel-0001
+  src: src-book-nga-pub-131-2011
+  claim: 'Abschnitt 1.1 „Zum Gebrauch des Buchs“: Angaben zu Wind, Strom, Vorschriften und Gefahren nach der Vorlage, Stand 2011, frei formuliert'
+  locator: Sektor 11, Plan und 11.1
+  certainty: likely
+  sections:
+  - sec-01-01-zum-gebrauch-des-buchs
+- id: bel-0002
+  src: src-book-nga-pub-113-2011
+  claim: 'Abschnitt 1.1 „Zum Gebrauch des Buchs“: Leuchtfeuer und Hinweise zu Seezeichen nach der Vorlage, Stand 2011, frei formuliert'
+  locator: Titel und Einführung
+  certainty: likely
+  sections:
+  - sec-01-01-zum-gebrauch-des-buchs
+- id: bel-0003
+  src: src-book-nga-pub-131-2011
+  claim: 'Abschnitt 1.2 „Wind um Korsika: Mistral, Libeccio und Tramontane“: Angaben zu Wind, Strom, Vorschriften und Gefahren nach der Vorlage, Stand 2011, frei formuliert'
+  locator: 'Sektor 11: 11.3 (Monte Cinto), 11.5 (Bastia, Winds—Weather), 11.16 (Straße von Bonifacio, Winds—Weather), 11.21 (Haut-Fond de Latoniccia), 11.22 und 11.23 (Golfe de Valinco, Campo Moro, Propriano), 11.26 (Golfe d’Ajaccio, Winds—Weather), Golfe de Galéria'
+  certainty: likely
+  sections:
+  - sec-01-02-wind-um-korsika-mistral-libeccio-und-tramontane
+- id: bel-0004
+  src: src-book-nga-pub-131-2011
+  claim: 'Abschnitt 1.3 „Strömung und Seegang“: Angaben zu Wind, Strom, Vorschriften und Gefahren nach der Vorlage, Stand 2011, frei formuliert'
+  locator: 'Sektor 11: 11.1 (Tides—Currents), 11.3 (Sainte-Marie), 11.5 (Bastia), 11.16 (Straße von Bonifacio, Tides—Currents), 11.23 (Propriano), 11.26 (Golfe d’Ajaccio), 11.36 bis 11.41 (Calvi, L’Île-Rousse, Golfe de Saint-Florent)'
+  certainty: likely
+  sections:
+  - sec-01-03-stroemung-und-seegang
+- id: bel-0005
+  src: src-book-nga-pub-113-2011
+  claim: 'Abschnitt 1.4 „Betonnung, Karten, Wetterberichte und Funk“: Leuchtfeuer und Hinweise zu Seezeichen nach der Vorlage, Stand 2011, frei formuliert'
+  locator: Warning on Use of Floating Aids; Feuer Nr. 7944, 7948, 7988, 8004, 8036, 8044, 8100, 8136, 8148, 8196
+  certainty: likely
+  sections:
+  - sec-01-04-betonnung-karten-wetterberichte-und-funk
+- id: bel-0006
+  src: src-book-nga-pub-131-2011
+  claim: 'Abschnitt 1.4 „Betonnung, Karten, Wetterberichte und Funk“: Angaben zu Wind, Strom, Vorschriften und Gefahren nach der Vorlage, Stand 2011, frei formuliert'
+  locator: 'Sektor 11: 11.1 und 11.5 (Caution, magnetische Störungen), 11.5 (Pilotage), 11.16 (Regulations, Caution)'
+  certainty: likely
+  sections:
+  - sec-01-04-betonnung-karten-wetterberichte-und-funk
+- id: bel-0007
+  src: src-book-nga-pub-131-2011
+  claim: 'Abschnitt 1.5 „Formalitäten in Frankreich“: Angaben zu Wind, Strom, Vorschriften und Gefahren nach der Vorlage, Stand 2011, frei formuliert'
+  locator: 'Sektor 11: 11.1 (Regulations), 11.5 (Bastia, Regulations), 11.12 (Porto-Vecchio, Regulations), 11.19 (Bonifacio, Caution), 11.26 (Golfe d’Ajaccio, Regulations)'
+  certainty: likely
+  sections:
+  - sec-01-05-formalitaeten-in-frankreich
+- id: bel-0008
+  src: src-book-nga-pub-131-2011
+  claim: 'Abschnitt 1.6 „Sperr- und Schutzgebiete“: Angaben zu Wind, Strom, Vorschriften und Gefahren nach der Vorlage, Stand 2011, frei formuliert'
+  locator: 'Sektor 11: 11.5 (Bastia, Caution), 11.9 (Solenzara, Caution), 11.12 (Porto-Vecchio, Caution), 11.13 (Îles Cerbicale), 11.14 (Rondinara, Îles Lavezzi), 11.16 (Straße von Bonifacio, Caution), 11.19 (Bonifacio), 11.21 (Les Moines), 11.26 (Golfe d’Ajaccio), 11.34 (Revellata), 11.36 (Calvi), 11.41 (Golfe de Saint-Florent)'
+  certainty: likely
+  sections:
+  - sec-01-06-sperr-und-schutzgebiete
