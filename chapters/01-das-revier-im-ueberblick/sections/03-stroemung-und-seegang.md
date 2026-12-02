@@ -2,10 +2,10 @@
 id: sec-01-03-stroemung-und-seegang
 number: "1.3"
 title: "Strömung und Seegang"
-status: planned
+status: writing
 fact_check: requested   # disabled | optional | requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -25,4 +25,38 @@ Werden in separaten Laufdateien dokumentiert.
 
 ## Manuskript
 
-Noch nicht begonnen.
+### Gezeiten und Wasserstand
+
+Der Tidenhub an der tyrrhenischen Küste ist klein, in Neapel und Reggio Calabria um 0,3 m bei Springzeit. Wind und Luftdruck bestimmen den Wasserstand stärker: In Neapel steigt das Wasser bei Südwind um bis zu 0,3 m und fällt bei kräftigem Nordwind um etwa denselben Betrag. In Salerno hebt sich der Pegel vor starkem Süd- oder Südwestwind oft so weit, dass die Kais überflutet werden; schlägt das Wetter um, sinkt er rasch und erzeugt Ströme, die das Einlaufen erschweren (Stand 2011).
+
+### Carrobio
+
+An der Küste bei Reggio Calabria kennt man den Carrobio: Der Wasserstand steigt und fällt in kurzen Abständen um etwa 1 m. Die Vorlage führt ihn auf Luftdruckschwankungen zurück. Vorzeichen sind Windstille, ein auffallend dunkelblauer Himmel und tiefer Luftdruck (Stand 2011).
+
+### Küstenstrom
+
+Der Strom läuft an der Küste Latiums meist nach NW, parallel zum Ufer. Er ist schwach, nimmt aber bei Südost zu. Bei Civitavecchia folgt er dem Wind und setzt meist schwach nach NW.
+
+Vor der Tibermündung (Fiumara Grande) und vor dem Canale di Fiumicino drückt der vorherrschende Südwind den Flussstrom deutlich nach NNW. Er kann nach der Vorlage 6 bis 7 kn erreichen. Bei frischem Südwind ist die Grenze zwischen gelblichem Flusswasser und blauem Meer gut zu sehen. Nachts und bei frischem NE ist die Küstenfahrt hier wegen Untiefen und unregelmäßiger Ströme mit Vorsicht zu planen.
+
+Zwischen der Sarno-Mündung und Torre Annunziata setzt der Strom nachts nach NW mit 1 bis 1,5 kn; bei frischem Ost wird er stärker. Tagsüber kehrt der Seewind ihn nach E um. Vor Vibo Valentia Marina laufen die Ströme mit der Küste und stehen unter dem Einfluss der Straße von Messina; vor der Einfahrt erreichen sie zeitweise 1 kn.
+
+(Alle Angaben Stand 2011.)
+
+### Pontinische Inseln
+
+Um die Pontinischen Inseln sind die Ströme gewöhnlich schwach und folgen dem Wind. Nach schweren Stürmen laufen sie in den Durchfahrten zwischen den Inseln oft kräftig.
+
+### Straße von Messina, kalabrische Seite
+
+Starke Ströme, Neeren und Strudel kennzeichnen die ganze Meerenge. Vor Reggio Calabria laufen sie, besonders um die Tagundnachtgleichen, mit bis zu 5 kn. Bei Punta Pezzo bilden sich häufig Strudel; wo gegenläufige Ströme aufeinandertreffen, kabbelt das Wasser sichtbar und hörbar, örtlich Taglio genannt. Der Ankerplatz vor Scilla liegt im vollen Strom der Meerenge und ist bei auflandigem Wind gefährlich.
+
+[QUELLE PRÜFEN: Kenterzeiten und Stromstärken in der Straße von Messina nach aktuellen Stromtafeln des Istituto Idrografico della Marina]
+
+### Seegang
+
+Libeccio und Scirocco treffen die nach SW und S offenen Häfen am stärksten, so Neapel, Pozzuoli, Castellammare di Stabia und Salerno. Vor Isola di Dino im Golf von Policastro bilden sich bei Wind zwischen ENE und N Strudel, die den Ankerplatz unhaltbar machen. In der Straße von Messina erzeugen Südweststürme gegen den Strom eine kurze, gefährliche See.
+
+### Quellen
+
+- NGA, Pub. 131 (2011), Sektor 13: Civitavecchia, Fiumicino, Anzio, Isole Pontine (13.19), Napoli, Torre Annunziata, Salerno, Isola di Dino (13.60), Vibo Valentia Marina, Scilla (13.76), Punta Pezzo (13.78), Reggio Calabria.
