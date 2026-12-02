@@ -2,10 +2,10 @@
 id: sec-01-03-stroemung-und-seegang
 number: "1.3"
 title: "Strömung und Seegang"
-status: planned
+status: writing
 fact_check: requested   # disabled | optional | requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -25,4 +25,28 @@ Werden in separaten Laufdateien dokumentiert.
 
 ## Manuskript
 
-Noch nicht begonnen.
+### Wasserstand
+
+Gezeiten, Gezeitenströme und Oberflächenströme sind im Revier im Allgemeinen unbedeutend. Den Wasserstand verändern vor allem Wind und Luftdruck. In Genua steigt das Wasser bei Springzeit nur um etwa 0,3 m; Südwind hebt den Pegel, Nordwind senkt ihn, und diese Schwankungen können den Tidenhub übertreffen. In La Spezia bleibt der Hub unter 0,5 m. Bei Marina di Pisa beträgt er etwa 0,5 m bei Springzeit und 0,3 m bei Nippzeit; Wind aus SE oder SW hebt das Wasser dort um bis zu 0,5 m (Stand 2011).
+
+### Strom
+
+- **Vado Ligure:** Der Strom ist meist schwach und setzt nach SW, unter Land läuft ein Gegenstrom. Kehrt sich dieser um, kann er das Anlegen erschweren; das gilt dort zugleich als Zeichen für aufkommenden Südost.
+- **Golf von La Spezia:** Im Golf läuft das Wasser gewöhnlich am Ostufer nach N und am Westufer nach S. Der Wind kann dieses Muster deutlich verändern.
+- **Zwischen der Meloria und der Küste:** Im Sommer kann ein Strom von etwa 0,3 kn nach S setzen. Hält Westwind an, wird er bis 1,5 kn stark.
+
+(Alle Angaben Stand 2011.)
+
+### Secche della Meloria
+
+Die Untiefen der Meloria liegen 2,7 bis 5 sm westlich von Livorno, fast parallel zur Küste. Sie bestehen aus Sand und Schlick mit einzelnen Fels- und Seegrasflecken. Bei starkem Südwest bricht die See auf ihnen. Auf dem Südteil steht der Torre della Meloria, ein quadratischer Bau von 20 m Höhe, daneben ein Leuchtfeuer.
+
+### Seegang
+
+Libeccio und Westwind bauen an der offenen Küste der Toskana und in den Hafeneinfahrten die schwerste See auf; nach einer Südwest- oder Westlage steht in der Einfahrt nach Marina di Pisa meist noch lange Dünung. In Genua bringt der seltene volle Libeccio hohe Dünung bis in den Hafen. Vor Piombino können schwere Südstürme Schiffe zwingen, ihre Liegeplätze zu verlassen. Um die Formiche di Grosseto, bei der Mündung des Ombrone, wurden bei Sturm Stromkabbelungen mehr als 0,5 sm südlich der Felsen beobachtet.
+
+[QUELLE PRÜFEN: Seegangsstatistik für das Ligurische Meer, Strömung im Kanal von Piombino]
+
+### Quellen
+
+- NGA, Pub. 131 (2011), 10.1 (Tides—Currents); Sektor 10: Vado Ligure, Genova (10.17), Golfo della Spezia, Marina di Pisa, Secche della Meloria (10.36); Sektor 13: Piombino (13.3), Formiche di Grosseto.
