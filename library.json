@@ -130,7 +130,9 @@
       "updated_at": "2026-12-02T23:03:21Z",
       "last_commit": "Neues Buch angelegt: Lykien, Türkische Südküste und Zypern",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-portolan-tuerkei-zypern",
+      "volume": 2
     },
     {
       "branch": "buch/nordaegaeis",
@@ -246,7 +248,9 @@
       "updated_at": "2026-12-02T22:23:56Z",
       "last_commit": "Neues Buch angelegt: Türkische Küste und Zypern – Dardanellen, Marmarameer, türkische Ägäis, Lykien und Zypern",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-portolan-tuerkei-zypern",
+      "volume": 1
     }
   ],
   "sessions": [],
@@ -278,9 +282,10 @@
       "title": "Portolan Türkei und Zypern",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für die türkische Küste und Zypern nach den Sailing Directions PUB 132.",
+      "description": "Revierführer für die türkische Küste und Zypern nach den Sailing Directions PUB 132: Türkische Ägäis, Lykien mit türkischer Südküste und Zypern.",
       "volumes": [
-        "buch/tuerkei-und-zypern"
+        "buch/tuerkische-aegaeis",
+        "buch/lykien-und-zypern"
       ]
     }
   ],
