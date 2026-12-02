@@ -6,11 +6,11 @@ project:
   subtitle: ""
   author: "CyberLefl325"
   language: "de"
-  translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: ""   # ein Satz
-  description: ""          # ausführliche Beschreibung
-  target_audience: ""
-  book_type: ""
+  translations_planned: [en, it]   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
+  description_short: "Ein Revierführer für Skipper, die einen Törn rund um Sardinien selbst planen: die Straße von Bonifacio und der La-Maddalena-Archipel, die Costa Smeralda, die Ost-, Süd- und Westküste mit den vorgelagerten Inseln bis zur Asinara, außerdem Wind, Wetter und Strömung, mit nachgeprüften und belegten Angaben."   # ein Satz
+  description: "Fachbuch zur Törnplanung rund um Sardinien, im Uhrzeigersinn ab der Straße von Bonifacio: Santa Teresa Gallura, Palau und der Nationalpark La Maddalena, die Costa Smeralda mit Porto Cervo, Olbia und Tavolara, die Ostküste mit dem Golf von Orosei und Arbatax, Villasimius und der Golf von Cagliari, die Südküste mit dem Sperrgebiet von Teulada, Sant'Antioco und San Pietro, die Westküste mit Oristano, Bosa und Alghero und die Nordküste mit der Asinara, Porto Torres und Castelsardo. Korsika und die französische Seite der Straße von Bonifacio behandelt der Band Korsika der Reihe Südfrankreich und Korsika. Grundlage ist das amtliche US-Seehandbuch Pub. 131 (Sailing Directions, Stand 2011, gemeinfrei), Sektor 12. Alles, was sich seither geändert haben kann, wird nachrecherchiert und mit Quellen belegt. Das Buch ersetzt keine amtlichen Seekarten und Nachrichten für Seefahrer."          # ausführliche Beschreibung
+  target_audience: "Skipper, die einen Törn rund um Sardinien oder im La-Maddalena-Archipel selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
+  book_type: "Fachbuch"
   status: "concept"
   current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
 
@@ -28,7 +28,18 @@ ai_settings:
 # available: Dienste, die du schon hast (IDs aus providers.yml). Nur diese werden Aufgaben
 #            zugeteilt; weitere später im Formular „KI-Dienste“ hinzufügen.
 ai_providers:
-  available: []
+  available: [google]
+  services:
+    google:
+      access: api
+      github_connected: false
+      api_key_secret: GEMINI_API_KEY
+      # Preise in EUR (Projektwährung) für gemini-3.8-flash, Einführungspreis bis 31.12.2026
+      # ($0,75 / $3,75 pro 1 Mio. Tokens, Kurs 1 USD = 0,87 EUR, Stand 22.11.2026).
+      # Ab 1.1.2027 verdoppeln: 1.30 / 6.52. Suchen: 5.000/Monat gratis, danach 12.18 EUR pro 1.000.
+      price_input_per_mtok: 0.65
+      price_output_per_mtok: 3.26
+      price_per_1k_searches: 0
   default:
     provider: "chat"
     model: ""
@@ -56,7 +67,7 @@ ai_providers:
     require_web_research_for_research_role: true
 
 workflow:
-  current_phase: "wizard"
+  current_phase: "writing"
   current_chapter_id: null
   current_section_id: null
   require_section_writing_approval: true
@@ -68,6 +79,9 @@ updates:
   auto: true          # neue GhostWriter-Versionen automatisch einspielen (docs/UPDATES.md)
 changes:
   auto_merge: false   # gespeicherte Änderungen sofort übernehmen statt über „Änderungen übernehmen“ (START.md, Abschnitt 0)
+limits:
+  # GitHub-Actions-Kontingent pro Monat: 2000 Freiminuten + 40 $ Budget ÷ 0,006 $ je Linux-Minute (Stand 28.11.2026)
+  actions_minutes_monthly: 8667
 typesetting:
   # Buchsatz für PDF, DOCX und EPUB der Auflagen (Projekteinstellungen)
   page_size: a5        # a5 | 12x19 | 13.5x21.5 | a4
@@ -89,9 +103,184 @@ typesetting:
 #         title: "Zielsetzung"
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
-  chapters: []
+  chapters:
+  - id: ch-01-das-revier-im-ueberblick
+    title: "Das Revier im Überblick"
+    path: chapters/01-das-revier-im-ueberblick
+    status: planned
+    sections:
+    - id: sec-01-01-zum-gebrauch-des-buchs
+      title: "Zum Gebrauch des Buchs"
+      path: chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md
+    - id: sec-01-02-wind-um-sardinien
+      title: "Wind um Sardinien"
+      path: chapters/01-das-revier-im-ueberblick/sections/02-wind-um-sardinien.md
+    - id: sec-01-03-stroemung-und-seegang
+      title: "Strömung und Seegang"
+      path: chapters/01-das-revier-im-ueberblick/sections/03-stroemung-und-seegang.md
+    - id: sec-01-04-betonnung-karten-wetterberichte-und-funk
+      title: "Betonnung, Karten, Wetterberichte und Funk"
+      path: chapters/01-das-revier-im-ueberblick/sections/04-betonnung-karten-wetterberichte-und-funk.md
+    - id: sec-01-05-formalitaeten-in-italien
+      title: "Formalitäten in Italien"
+      path: chapters/01-das-revier-im-ueberblick/sections/05-formalitaeten-in-italien.md
+    - id: sec-01-06-sperr-und-schutzgebiete
+      title: "Sperr- und Schutzgebiete"
+      path: chapters/01-das-revier-im-ueberblick/sections/06-sperr-und-schutzgebiete.md
+  - id: ch-02-strasse-von-bonifacio-und-la-maddalena
+    title: "Straße von Bonifacio und La Maddalena"
+    path: chapters/02-strasse-von-bonifacio-und-la-maddalena
+    status: planned
+    sections:
+    - id: sec-02-01-die-strasse-von-bonifacio
+      title: "Die Straße von Bonifacio"
+      path: chapters/02-strasse-von-bonifacio-und-la-maddalena/sections/01-die-strasse-von-bonifacio.md
+    - id: sec-02-02-santa-teresa-gallura-und-capo-testa
+      title: "Santa Teresa Gallura und Capo Testa"
+      path: chapters/02-strasse-von-bonifacio-und-la-maddalena/sections/02-santa-teresa-gallura-und-capo-testa.md
+    - id: sec-02-03-palau-porto-pozzo-und-porto-liscia
+      title: "Palau, Porto Pozzo und Porto Liscia"
+      path: chapters/02-strasse-von-bonifacio-und-la-maddalena/sections/03-palau-porto-pozzo-und-porto-liscia.md
+    - id: sec-02-04-la-maddalena
+      title: "La Maddalena"
+      path: chapters/02-strasse-von-bonifacio-und-la-maddalena/sections/04-la-maddalena.md
+    - id: sec-02-05-caprera-spargi-und-budelli
+      title: "Caprera, Spargi und Budelli"
+      path: chapters/02-strasse-von-bonifacio-und-la-maddalena/sections/05-caprera-spargi-und-budelli.md
+    - id: sec-02-06-golf-von-arzachena
+      title: "Golf von Arzachena"
+      path: chapters/02-strasse-von-bonifacio-und-la-maddalena/sections/06-golf-von-arzachena.md
+  - id: ch-03-costa-smeralda-und-gallura
+    title: "Costa Smeralda und Gallura"
+    path: chapters/03-costa-smeralda-und-gallura
+    status: planned
+    sections:
+    - id: sec-03-01-porto-cervo
+      title: "Porto Cervo"
+      path: chapters/03-costa-smeralda-und-gallura/sections/01-porto-cervo.md
+    - id: sec-03-02-cala-di-volpe-und-porto-rotondo
+      title: "Cala di Volpe und Porto Rotondo"
+      path: chapters/03-costa-smeralda-und-gallura/sections/02-cala-di-volpe-und-porto-rotondo.md
+    - id: sec-03-03-golfo-aranci
+      title: "Golfo Aranci"
+      path: chapters/03-costa-smeralda-und-gallura/sections/03-golfo-aranci.md
+    - id: sec-03-04-olbia
+      title: "Olbia"
+      path: chapters/03-costa-smeralda-und-gallura/sections/04-olbia.md
+    - id: sec-03-05-tavolara-und-capo-coda-cavallo
+      title: "Tavolara und Capo Coda Cavallo"
+      path: chapters/03-costa-smeralda-und-gallura/sections/05-tavolara-und-capo-coda-cavallo.md
+    - id: sec-03-06-san-teodoro-und-la-caletta
+      title: "San Teodoro und La Caletta"
+      path: chapters/03-costa-smeralda-und-gallura/sections/06-san-teodoro-und-la-caletta.md
+  - id: ch-04-ostkueste-golf-von-orosei-bis-capo-carbonara
+    title: "Ostküste – Golf von Orosei bis Capo Carbonara"
+    path: chapters/04-ostkueste-golf-von-orosei-bis-capo-carbonara
+    status: planned
+    sections:
+    - id: sec-04-01-golf-von-orosei
+      title: "Golf von Orosei"
+      path: chapters/04-ostkueste-golf-von-orosei-bis-capo-carbonara/sections/01-golf-von-orosei.md
+    - id: sec-04-02-arbatax
+      title: "Arbatax"
+      path: chapters/04-ostkueste-golf-von-orosei-bis-capo-carbonara/sections/02-arbatax.md
+    - id: sec-04-03-von-capo-bellavista-bis-capo-ferrato
+      title: "Von Capo Bellavista bis Capo Ferrato"
+      path: chapters/04-ostkueste-golf-von-orosei-bis-capo-carbonara/sections/03-von-capo-bellavista-bis-capo-ferrato.md
+    - id: sec-04-04-villasimius-und-capo-carbonara
+      title: "Villasimius und Capo Carbonara"
+      path: chapters/04-ostkueste-golf-von-orosei-bis-capo-carbonara/sections/04-villasimius-und-capo-carbonara.md
+  - id: ch-05-golf-von-cagliari-und-suedkueste
+    title: "Golf von Cagliari und Südküste"
+    path: chapters/05-golf-von-cagliari-und-suedkueste
+    status: planned
+    sections:
+    - id: sec-05-01-cagliari
+      title: "Cagliari"
+      path: chapters/05-golf-von-cagliari-und-suedkueste/sections/01-cagliari.md
+    - id: sec-05-02-von-sarroch-bis-capo-spartivento
+      title: "Von Sarroch bis Capo Spartivento"
+      path: chapters/05-golf-von-cagliari-und-suedkueste/sections/02-von-sarroch-bis-capo-spartivento.md
+    - id: sec-05-03-golf-von-teulada
+      title: "Golf von Teulada"
+      path: chapters/05-golf-von-cagliari-und-suedkueste/sections/03-golf-von-teulada.md
+  - id: ch-06-santantioco-und-san-pietro
+    title: "Sant'Antioco und San Pietro"
+    path: chapters/06-santantioco-und-san-pietro
+    status: planned
+    sections:
+    - id: sec-06-01-golf-von-palmas
+      title: "Golf von Palmas"
+      path: chapters/06-santantioco-und-san-pietro/sections/01-golf-von-palmas.md
+    - id: sec-06-02-santantioco-und-calasetta
+      title: "Sant'Antioco und Calasetta"
+      path: chapters/06-santantioco-und-san-pietro/sections/02-santantioco-und-calasetta.md
+    - id: sec-06-03-carloforte-und-san-pietro
+      title: "Carloforte und San Pietro"
+      path: chapters/06-santantioco-und-san-pietro/sections/03-carloforte-und-san-pietro.md
+    - id: sec-06-04-von-portoscuso-bis-capo-pecora
+      title: "Von Portoscuso bis Capo Pecora"
+      path: chapters/06-santantioco-und-san-pietro/sections/04-von-portoscuso-bis-capo-pecora.md
+  - id: ch-07-westkueste-oristano-bis-capo-caccia
+    title: "Westküste – Oristano bis Capo Caccia"
+    path: chapters/07-westkueste-oristano-bis-capo-caccia
+    status: planned
+    sections:
+    - id: sec-07-01-golf-von-oristano
+      title: "Golf von Oristano"
+      path: chapters/07-westkueste-oristano-bis-capo-caccia/sections/01-golf-von-oristano.md
+    - id: sec-07-02-von-capo-mannu-bis-bosa
+      title: "Von Capo Mannu bis Bosa"
+      path: chapters/07-westkueste-oristano-bis-capo-caccia/sections/02-von-capo-mannu-bis-bosa.md
+    - id: sec-07-03-bosa
+      title: "Bosa"
+      path: chapters/07-westkueste-oristano-bis-capo-caccia/sections/03-bosa.md
+    - id: sec-07-04-alghero
+      title: "Alghero"
+      path: chapters/07-westkueste-oristano-bis-capo-caccia/sections/04-alghero.md
+    - id: sec-07-05-capo-caccia-und-porto-conte
+      title: "Capo Caccia und Porto Conte"
+      path: chapters/07-westkueste-oristano-bis-capo-caccia/sections/05-capo-caccia-und-porto-conte.md
+  - id: ch-08-asinara-und-nordkueste
+    title: "Asinara und Nordküste"
+    path: chapters/08-asinara-und-nordkueste
+    status: planned
+    sections:
+    - id: sec-08-01-stintino-und-die-asinara
+      title: "Stintino und die Asinara"
+      path: chapters/08-asinara-und-nordkueste/sections/01-stintino-und-die-asinara.md
+    - id: sec-08-02-porto-torres
+      title: "Porto Torres"
+      path: chapters/08-asinara-und-nordkueste/sections/02-porto-torres.md
+    - id: sec-08-03-castelsardo
+      title: "Castelsardo"
+      path: chapters/08-asinara-und-nordkueste/sections/03-castelsardo.md
+    - id: sec-08-04-von-isola-rossa-bis-capo-testa
+      title: "Von Isola Rossa bis Capo Testa"
+      path: chapters/08-asinara-und-nordkueste/sections/04-von-isola-rossa-bis-capo-testa.md
 
 public:
   site: true
   search: true
   feedback: "off"
+
+style:
+  # Eigener Stil für dieses Fachbuch; ersetzt die Standard-Erzählstimme aus assistant.yml.
+  perspective: "keine Ich-Perspektive; sachliche Beschreibung des Reviers"
+  tense: "Präsens"
+  address: "keine direkte Leseransprache als Grundform; Handlungsempfehlungen knapp im Imperativ oder unpersönlich"
+  register: "neutrales Standarddeutsch für Leser in Deutschland, Österreich und der Schweiz; seemännische Fachsprache auf dem Niveau eines Segelscheins"
+  tone:
+    - "sachlich"
+    - "knapp und nüchtern, wie ein Hafenhandbuch"
+  features:
+    - "Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten"
+    - "Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend"
+    - "Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen"
+    - "Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben"
+    - "keine touristischen Werbeformeln, keine Anekdoten"
+  source: "übernommen aus Band 1 (Revier Adria) am 29.11.2026"
+
+ai_disclosure:
+  mode: functions
+  placement: imprint
