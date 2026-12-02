@@ -43,7 +43,7 @@
       "last_commit": "Merge pull request #12 from chillyconcane/claude/project-thread-bb3x7x",
       "editions": [],
       "last_edition": null,
-      "series": "ser-portolan-mittelmeer",
+      "series": "ser-portolan-adria",
       "volume": 1
     },
     {
@@ -73,8 +73,8 @@
       "last_commit": "Merge pull request #11 from chillyconcane/claude/project-thread-11hvh7",
       "editions": [],
       "last_edition": null,
-      "series": "ser-portolan-mittelmeer",
-      "volume": 2
+      "series": "ser-portolan-griechenland",
+      "volume": 1
     },
     {
       "branch": "buch/nordaegaeis",
@@ -103,8 +103,8 @@
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
-      "series": "ser-portolan-mittelmeer",
-      "volume": 4
+      "series": "ser-portolan-griechenland",
+      "volume": 3
     },
     {
       "branch": "buch/suedaegaeis",
@@ -133,8 +133,8 @@
       "last_commit": "GhostWriter aktualisiert auf 1.8.3 (2488a9a)",
       "editions": [],
       "last_edition": null,
-      "series": "ser-portolan-mittelmeer",
-      "volume": 3
+      "series": "ser-portolan-griechenland",
+      "volume": 2
     },
     {
       "branch": "buch/tuerkei-und-zypern",
@@ -163,23 +163,41 @@
       "last_commit": "Neues Buch angelegt: Türkische Küste und Zypern – Dardanellen, Marmarameer, türkische Ägäis, Lykien und Zypern",
       "editions": [],
       "last_edition": null,
-      "series": "ser-portolan-mittelmeer",
-      "volume": 5
+      "series": "ser-portolan-tuerkei-zypern",
+      "volume": 1
     }
   ],
   "sessions": [],
   "series": [
     {
-      "id": "ser-portolan-mittelmeer",
-      "title": "Portolan – Revierführer Mittelmeer",
+      "id": "ser-portolan-adria",
+      "title": "Portolan Adria",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für das gesamte Mittelmeer in zwölf eigenständigen Bänden, nummeriert nach Schreibreihenfolge. Quellen: Sailing Directions PUB 131 (Westliches Mittelmeer) und PUB 132 (Östliches Mittelmeer). Geplante Bände: 1 Ostadria, 2 Ionisches Meer, 3 Rund um Athen (neu), 4 Südägäis, 5 Nordägäis, 6 Türkische Küste und Zypern (neu), 7 Italiens Ostküste (neu), 8 Sizilien und Malta, 9 Tyrrhenisches Meer, 10 Korsika, Sardinien, Toskanischer Archipel, 11 Südfrankreich und Ligurien, 12 Spanien und Balearen. Bänden ohne eigenen Branch werden beim Anlegen an der richtigen Position ergänzt.",
+      "description": "Revierführer für die Adria nach den Sailing Directions PUB 131 und PUB 132.",
       "volumes": [
-        "buch/adria",
+        "buch/adria"
+      ]
+    },
+    {
+      "id": "ser-portolan-griechenland",
+      "title": "Portolan Griechenland",
+      "subtitle": "",
+      "kind": "standalone",
+      "description": "Revierführer für Griechenland nach den Sailing Directions PUB 132: Ionisches Meer, Südägäis, Nordägäis.",
+      "volumes": [
         "buch/ionisches-meer",
         "buch/suedaegaeis",
-        "buch/nordaegaeis",
+        "buch/nordaegaeis"
+      ]
+    },
+    {
+      "id": "ser-portolan-tuerkei-zypern",
+      "title": "Portolan Türkei und Zypern",
+      "subtitle": "",
+      "kind": "standalone",
+      "description": "Revierführer für die türkische Küste und Zypern nach den Sailing Directions PUB 132.",
+      "volumes": [
         "buch/tuerkei-und-zypern"
       ]
     }
