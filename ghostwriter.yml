@@ -6,11 +6,11 @@ project:
   subtitle: ""
   author: "CyberLefl325"
   language: "de"
-  translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: ""   # ein Satz
-  description: ""          # ausführliche Beschreibung
-  target_audience: ""
-  book_type: ""
+  translations_planned: [en, it]   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
+  description_short: "Ein Revierführer für Skipper, die einen Törn an der italienischen Riviera und in der Toskana selbst planen: von Ventimiglia über Genua, Portofino und die Cinque Terre bis Livorno, Elba, die Inseln des Toskanischen Archipels und den Monte Argentario, außerdem Wind, Wetter und Strömung, mit nachgeprüften und belegten Angaben."   # ein Satz
+  description: "Fachbuch zur Törnplanung an der Küste Liguriens und der Toskana, von der französischen Grenze nach Südosten: die Riviera di Ponente mit Sanremo, Imperia und Savona, Genua, die Riviera di Levante mit Portofino, Rapallo, Sestri Levante und den Cinque Terre, der Golf von La Spezia, die Versilia mit Viareggio, Livorno und die toskanische Küste bis Piombino, Elba, die Maremma mit Punta Ala und dem Monte Argentario und die Inseln des Toskanischen Archipels von Gorgona und Capraia bis Giglio und Giannutri. Die Côte d'Azur behandelt der Band Côte d'Azur der Reihe Südfrankreich und Korsika, die Küste südlich der Toskana der Band Tyrrhenisches Meer. Grundlage ist das amtliche US-Seehandbuch Pub. 131 (Sailing Directions, Stand 2011, gemeinfrei), Sektor 10 und für die Maremma und den Monte Argentario der Anfang von Sektor 13. Alles, was sich seither geändert haben kann, wird nachrecherchiert und mit Quellen belegt. Das Buch ersetzt keine amtlichen Seekarten und Nachrichten für Seefahrer."          # ausführliche Beschreibung
+  target_audience: "Skipper, die einen Törn an der Riviera, in der Toskana oder um Elba selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
+  book_type: "Fachbuch"
   status: "concept"
   current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
 
@@ -28,7 +28,18 @@ ai_settings:
 # available: Dienste, die du schon hast (IDs aus providers.yml). Nur diese werden Aufgaben
 #            zugeteilt; weitere später im Formular „KI-Dienste“ hinzufügen.
 ai_providers:
-  available: []
+  available: [google]
+  services:
+    google:
+      access: api
+      github_connected: false
+      api_key_secret: GEMINI_API_KEY
+      # Preise in EUR (Projektwährung) für gemini-3.8-flash, Einführungspreis bis 31.12.2026
+      # ($0,75 / $3,75 pro 1 Mio. Tokens, Kurs 1 USD = 0,87 EUR, Stand 22.11.2026).
+      # Ab 1.1.2027 verdoppeln: 1.30 / 6.52. Suchen: 5.000/Monat gratis, danach 12.18 EUR pro 1.000.
+      price_input_per_mtok: 0.65
+      price_output_per_mtok: 3.26
+      price_per_1k_searches: 0
   default:
     provider: "chat"
     model: ""
@@ -56,7 +67,7 @@ ai_providers:
     require_web_research_for_research_role: true
 
 workflow:
-  current_phase: "wizard"
+  current_phase: "writing"
   current_chapter_id: null
   current_section_id: null
   require_section_writing_approval: true
@@ -68,6 +79,9 @@ updates:
   auto: true          # neue GhostWriter-Versionen automatisch einspielen (docs/UPDATES.md)
 changes:
   auto_merge: false   # gespeicherte Änderungen sofort übernehmen statt über „Änderungen übernehmen“ (START.md, Abschnitt 0)
+limits:
+  # GitHub-Actions-Kontingent pro Monat: 2000 Freiminuten + 40 $ Budget ÷ 0,006 $ je Linux-Minute (Stand 28.11.2026)
+  actions_minutes_monthly: 8667
 typesetting:
   # Buchsatz für PDF, DOCX und EPUB der Auflagen (Projekteinstellungen)
   page_size: a5        # a5 | 12x19 | 13.5x21.5 | a4
@@ -89,9 +103,184 @@ typesetting:
 #         title: "Zielsetzung"
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
-  chapters: []
+  chapters:
+  - id: ch-01-das-revier-im-ueberblick
+    title: "Das Revier im Überblick"
+    path: chapters/01-das-revier-im-ueberblick
+    status: planned
+    sections:
+    - id: sec-01-01-zum-gebrauch-des-buchs
+      title: "Zum Gebrauch des Buchs"
+      path: chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md
+    - id: sec-01-02-wind-im-ligurischen-meer-und-um-elba
+      title: "Wind im Ligurischen Meer und um Elba"
+      path: chapters/01-das-revier-im-ueberblick/sections/02-wind-im-ligurischen-meer-und-um-elba.md
+    - id: sec-01-03-stroemung-und-seegang
+      title: "Strömung und Seegang"
+      path: chapters/01-das-revier-im-ueberblick/sections/03-stroemung-und-seegang.md
+    - id: sec-01-04-betonnung-karten-wetterberichte-und-funk
+      title: "Betonnung, Karten, Wetterberichte und Funk"
+      path: chapters/01-das-revier-im-ueberblick/sections/04-betonnung-karten-wetterberichte-und-funk.md
+    - id: sec-01-05-formalitaeten-in-italien
+      title: "Formalitäten in Italien"
+      path: chapters/01-das-revier-im-ueberblick/sections/05-formalitaeten-in-italien.md
+    - id: sec-01-06-sperr-und-schutzgebiete
+      title: "Sperr- und Schutzgebiete"
+      path: chapters/01-das-revier-im-ueberblick/sections/06-sperr-und-schutzgebiete.md
+  - id: ch-02-riviera-di-ponente-ventimiglia-bis-savona
+    title: "Riviera di Ponente – Ventimiglia bis Savona"
+    path: chapters/02-riviera-di-ponente-ventimiglia-bis-savona
+    status: planned
+    sections:
+    - id: sec-02-01-ventimiglia-und-bordighera
+      title: "Ventimiglia und Bordighera"
+      path: chapters/02-riviera-di-ponente-ventimiglia-bis-savona/sections/01-ventimiglia-und-bordighera.md
+    - id: sec-02-02-sanremo
+      title: "Sanremo"
+      path: chapters/02-riviera-di-ponente-ventimiglia-bis-savona/sections/02-sanremo.md
+    - id: sec-02-03-imperia
+      title: "Imperia"
+      path: chapters/02-riviera-di-ponente-ventimiglia-bis-savona/sections/03-imperia.md
+    - id: sec-02-04-alassio-loano-und-finale-ligure
+      title: "Alassio, Loano und Finale Ligure"
+      path: chapters/02-riviera-di-ponente-ventimiglia-bis-savona/sections/04-alassio-loano-und-finale-ligure.md
+    - id: sec-02-05-savona-und-varazze
+      title: "Savona und Varazze"
+      path: chapters/02-riviera-di-ponente-ventimiglia-bis-savona/sections/05-savona-und-varazze.md
+  - id: ch-03-genua-und-riviera-di-levante
+    title: "Genua und Riviera di Levante"
+    path: chapters/03-genua-und-riviera-di-levante
+    status: planned
+    sections:
+    - id: sec-03-01-genua
+      title: "Genua"
+      path: chapters/03-genua-und-riviera-di-levante/sections/01-genua.md
+    - id: sec-03-02-camogli-und-portofino
+      title: "Camogli und Portofino"
+      path: chapters/03-genua-und-riviera-di-levante/sections/02-camogli-und-portofino.md
+    - id: sec-03-03-santa-margherita-ligure-und-rapallo
+      title: "Santa Margherita Ligure und Rapallo"
+      path: chapters/03-genua-und-riviera-di-levante/sections/03-santa-margherita-ligure-und-rapallo.md
+    - id: sec-03-04-chiavari-lavagna-und-sestri-levante
+      title: "Chiavari, Lavagna und Sestri Levante"
+      path: chapters/03-genua-und-riviera-di-levante/sections/04-chiavari-lavagna-und-sestri-levante.md
+    - id: sec-03-05-cinque-terre-und-levanto
+      title: "Cinque Terre und Levanto"
+      path: chapters/03-genua-und-riviera-di-levante/sections/05-cinque-terre-und-levanto.md
+  - id: ch-04-golf-von-la-spezia-und-versilia
+    title: "Golf von La Spezia und Versilia"
+    path: chapters/04-golf-von-la-spezia-und-versilia
+    status: planned
+    sections:
+    - id: sec-04-01-portovenere-und-palmaria
+      title: "Portovenere und Palmaria"
+      path: chapters/04-golf-von-la-spezia-und-versilia/sections/01-portovenere-und-palmaria.md
+    - id: sec-04-02-la-spezia-und-lerici
+      title: "La Spezia und Lerici"
+      path: chapters/04-golf-von-la-spezia-und-versilia/sections/02-la-spezia-und-lerici.md
+    - id: sec-04-03-marina-di-carrara
+      title: "Marina di Carrara"
+      path: chapters/04-golf-von-la-spezia-und-versilia/sections/03-marina-di-carrara.md
+    - id: sec-04-04-viareggio
+      title: "Viareggio"
+      path: chapters/04-golf-von-la-spezia-und-versilia/sections/04-viareggio.md
+  - id: ch-05-toskanische-kueste-pisa-bis-piombino
+    title: "Toskanische Küste – Pisa bis Piombino"
+    path: chapters/05-toskanische-kueste-pisa-bis-piombino
+    status: planned
+    sections:
+    - id: sec-05-01-marina-di-pisa
+      title: "Marina di Pisa"
+      path: chapters/05-toskanische-kueste-pisa-bis-piombino/sections/01-marina-di-pisa.md
+    - id: sec-05-02-livorno-und-die-secche-della-meloria
+      title: "Livorno und die Secche della Meloria"
+      path: chapters/05-toskanische-kueste-pisa-bis-piombino/sections/02-livorno-und-die-secche-della-meloria.md
+    - id: sec-05-03-von-castiglioncello-bis-cecina
+      title: "Von Castiglioncello bis Cecina"
+      path: chapters/05-toskanische-kueste-pisa-bis-piombino/sections/03-von-castiglioncello-bis-cecina.md
+    - id: sec-05-04-san-vincenzo-und-baratti
+      title: "San Vincenzo und Baratti"
+      path: chapters/05-toskanische-kueste-pisa-bis-piombino/sections/04-san-vincenzo-und-baratti.md
+    - id: sec-05-05-piombino-und-der-kanal-von-piombino
+      title: "Piombino und der Kanal von Piombino"
+      path: chapters/05-toskanische-kueste-pisa-bis-piombino/sections/05-piombino-und-der-kanal-von-piombino.md
+  - id: ch-06-elba
+    title: "Elba"
+    path: chapters/06-elba
+    status: planned
+    sections:
+    - id: sec-06-01-portoferraio
+      title: "Portoferraio"
+      path: chapters/06-elba/sections/01-portoferraio.md
+    - id: sec-06-02-ostkueste-cavo-und-rio-marina
+      title: "Ostküste: Cavo und Rio Marina"
+      path: chapters/06-elba/sections/02-ostkueste-cavo-und-rio-marina.md
+    - id: sec-06-03-porto-azzurro
+      title: "Porto Azzurro"
+      path: chapters/06-elba/sections/03-porto-azzurro.md
+    - id: sec-06-04-suedkueste-und-marina-di-campo
+      title: "Südküste und Marina di Campo"
+      path: chapters/06-elba/sections/04-suedkueste-und-marina-di-campo.md
+    - id: sec-06-05-westkueste-und-marciana-marina
+      title: "Westküste und Marciana Marina"
+      path: chapters/06-elba/sections/05-westkueste-und-marciana-marina.md
+  - id: ch-07-maremma-und-monte-argentario
+    title: "Maremma und Monte Argentario"
+    path: chapters/07-maremma-und-monte-argentario
+    status: planned
+    sections:
+    - id: sec-07-01-follonica-und-punta-ala
+      title: "Follonica und Punta Ala"
+      path: chapters/07-maremma-und-monte-argentario/sections/01-follonica-und-punta-ala.md
+    - id: sec-07-02-castiglione-della-pescaia
+      title: "Castiglione della Pescaia"
+      path: chapters/07-maremma-und-monte-argentario/sections/02-castiglione-della-pescaia.md
+    - id: sec-07-03-talamone
+      title: "Talamone"
+      path: chapters/07-maremma-und-monte-argentario/sections/03-talamone.md
+    - id: sec-07-04-porto-santo-stefano
+      title: "Porto Santo Stefano"
+      path: chapters/07-maremma-und-monte-argentario/sections/04-porto-santo-stefano.md
+    - id: sec-07-05-porto-ercole-und-ansedonia
+      title: "Porto Ercole und Ansedonia"
+      path: chapters/07-maremma-und-monte-argentario/sections/05-porto-ercole-und-ansedonia.md
+  - id: ch-08-toskanischer-archipel
+    title: "Toskanischer Archipel"
+    path: chapters/08-toskanischer-archipel
+    status: planned
+    sections:
+    - id: sec-08-01-gorgona-und-capraia
+      title: "Gorgona und Capraia"
+      path: chapters/08-toskanischer-archipel/sections/01-gorgona-und-capraia.md
+    - id: sec-08-02-pianosa-und-montecristo
+      title: "Pianosa und Montecristo"
+      path: chapters/08-toskanischer-archipel/sections/02-pianosa-und-montecristo.md
+    - id: sec-08-03-giglio-und-giannutri
+      title: "Giglio und Giannutri"
+      path: chapters/08-toskanischer-archipel/sections/03-giglio-und-giannutri.md
 
 public:
   site: true
   search: true
   feedback: "off"
+
+style:
+  # Eigener Stil für dieses Fachbuch; ersetzt die Standard-Erzählstimme aus assistant.yml.
+  perspective: "keine Ich-Perspektive; sachliche Beschreibung des Reviers"
+  tense: "Präsens"
+  address: "keine direkte Leseransprache als Grundform; Handlungsempfehlungen knapp im Imperativ oder unpersönlich"
+  register: "neutrales Standarddeutsch für Leser in Deutschland, Österreich und der Schweiz; seemännische Fachsprache auf dem Niveau eines Segelscheins"
+  tone:
+    - "sachlich"
+    - "knapp und nüchtern, wie ein Hafenhandbuch"
+  features:
+    - "Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten"
+    - "Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend"
+    - "Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen"
+    - "Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben"
+    - "keine touristischen Werbeformeln, keine Anekdoten"
+  source: "übernommen aus Band 1 (Revier Adria) am 29.11.2026"
+
+ai_disclosure:
+  mode: functions
+  placement: imprint
