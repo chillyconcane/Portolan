@@ -6,11 +6,11 @@ project:
   subtitle: ""
   author: "CyberLefl325"
   language: "de"
-  translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: ""   # ein Satz
-  description: ""          # ausführliche Beschreibung
-  target_audience: ""
-  book_type: ""
+  translations_planned: [en, fr]   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
+  description_short: "Ein Revierführer für Skipper, die einen Törn an der französischen Mittelmeerküste westlich von Toulon selbst planen: von Cerbère an der spanischen Grenze durch den Golfe du Lion, an der Camargue vorbei nach Marseille und an den Calanques entlang bis Sanary, außerdem Wind, Wetter und Strömung, mit nachgeprüften und belegten Angaben."   # ein Satz
+  description: "Fachbuch zur Törnplanung an der französischen Mittelmeerküste von der spanischen Grenze bis vor Toulon, in Fahrtrichtung von West nach Ost: die Côte Vermeille mit Banyuls, Port-Vendres und Collioure, die Häfen des Roussillon, die Lagunenküste des Languedoc mit Port-La-Nouvelle, Cap d’Agde, Sète und La Grande-Motte, die Camargue und die Rhône-Mündungen, der Golfe de Fos, die Côte Bleue, Marseille mit den Frioul-Inseln, die Calanques, Cassis, La Ciotat, Bandol und Sanary bis Cap Sicié. Toulon und alles östlich davon beschreibt der Band Côte d’Azur und Monaco, die spanische Küste der Band Spaniens Ostküste der Serie Portolan Spanien und Gibraltar. Grundlage ist das amtliche US-Seehandbuch Pub. 131 (Sailing Directions Western Mediterranean, Stand 2011, gemeinfrei), Sektor 9, Westteil. Alles, was sich seither geändert haben kann, wird nachrecherchiert und mit Quellen belegt. Das Buch ersetzt keine amtlichen Seekarten und Nachrichten für Seefahrer."          # ausführliche Beschreibung
+  target_audience: "Skipper, die einen Törn im Golfe du Lion, an der Küste der Provence oder auf der Überführung zwischen Spanien und der Côte d’Azur selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
+  book_type: "Fachbuch"
   status: "concept"
   current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
 
@@ -28,7 +28,18 @@ ai_settings:
 # available: Dienste, die du schon hast (IDs aus providers.yml). Nur diese werden Aufgaben
 #            zugeteilt; weitere später im Formular „KI-Dienste“ hinzufügen.
 ai_providers:
-  available: []
+  available: [google]
+  services:
+    google:
+      access: api
+      github_connected: false
+      api_key_secret: GEMINI_API_KEY
+      # Preise in EUR (Projektwährung) für gemini-3.8-flash, Einführungspreis bis 31.12.2026
+      # ($0,75 / $3,75 pro 1 Mio. Tokens, Kurs 1 USD = 0,87 EUR, Stand 22.11.2026).
+      # Ab 1.1.2027 verdoppeln: 1.30 / 6.52. Suchen: 5.000/Monat gratis, danach 12.18 EUR pro 1.000.
+      price_input_per_mtok: 0.65
+      price_output_per_mtok: 3.26
+      price_per_1k_searches: 0
   default:
     provider: "chat"
     model: ""
@@ -56,7 +67,7 @@ ai_providers:
     require_web_research_for_research_role: true
 
 workflow:
-  current_phase: "wizard"
+  current_phase: "writing"
   current_chapter_id: null
   current_section_id: null
   require_section_writing_approval: true
@@ -68,6 +79,9 @@ updates:
   auto: true          # neue GhostWriter-Versionen automatisch einspielen (docs/UPDATES.md)
 changes:
   auto_merge: false   # gespeicherte Änderungen sofort übernehmen statt über „Änderungen übernehmen“ (START.md, Abschnitt 0)
+limits:
+  # GitHub-Actions-Kontingent pro Monat: 2000 Freiminuten + 40 $ Budget ÷ 0,006 $ je Linux-Minute (Stand 28.11.2026)
+  actions_minutes_monthly: 8667
 typesetting:
   # Buchsatz für PDF, DOCX und EPUB der Auflagen (Projekteinstellungen)
   page_size: a5        # a5 | 12x19 | 13.5x21.5 | a4
@@ -89,9 +103,138 @@ typesetting:
 #         title: "Zielsetzung"
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
-  chapters: []
+  chapters:
+  - id: ch-01-das-revier-im-ueberblick
+    title: "Das Revier im Überblick"
+    path: chapters/01-das-revier-im-ueberblick
+    status: planned
+    sections:
+    - id: sec-01-01-zum-gebrauch-des-buchs
+      title: "Zum Gebrauch des Buchs"
+      path: chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md
+    - id: sec-01-02-wind-im-golfe-du-lion-mistral-und-tramontane
+      title: "Wind im Golfe du Lion: Mistral und Tramontane"
+      path: chapters/01-das-revier-im-ueberblick/sections/02-wind-im-golfe-du-lion-mistral-und-tramontane.md
+    - id: sec-01-03-stroemung-seegang-und-wasserstand
+      title: "Strömung, Seegang und Wasserstand"
+      path: chapters/01-das-revier-im-ueberblick/sections/03-stroemung-seegang-und-wasserstand.md
+    - id: sec-01-04-betonnung-karten-wetterberichte-und-funk
+      title: "Betonnung, Karten, Wetterberichte und Funk"
+      path: chapters/01-das-revier-im-ueberblick/sections/04-betonnung-karten-wetterberichte-und-funk.md
+    - id: sec-01-05-formalitaeten-in-frankreich
+      title: "Formalitäten in Frankreich"
+      path: chapters/01-das-revier-im-ueberblick/sections/05-formalitaeten-in-frankreich.md
+    - id: sec-01-06-sperr-und-schutzgebiete
+      title: "Sperr- und Schutzgebiete"
+      path: chapters/01-das-revier-im-ueberblick/sections/06-sperr-und-schutzgebiete.md
+  - id: ch-02-cote-vermeille-und-roussillon
+    title: "Côte Vermeille und Roussillon"
+    path: chapters/02-cote-vermeille-und-roussillon
+    status: planned
+    sections:
+    - id: sec-02-01-cerbere-und-banyuls-sur-mer
+      title: "Cerbère und Banyuls-sur-Mer"
+      path: chapters/02-cote-vermeille-und-roussillon/sections/01-cerbere-und-banyuls-sur-mer.md
+    - id: sec-02-02-port-vendres-und-collioure
+      title: "Port-Vendres und Collioure"
+      path: chapters/02-cote-vermeille-und-roussillon/sections/02-port-vendres-und-collioure.md
+    - id: sec-02-03-argeles-saint-cyprien-und-canet-en-roussillon
+      title: "Argelès, Saint-Cyprien und Canet-en-Roussillon"
+      path: chapters/02-cote-vermeille-und-roussillon/sections/03-argeles-saint-cyprien-und-canet-en-roussillon.md
+    - id: sec-02-04-port-barcares-und-port-leucate
+      title: "Port-Barcarès und Port Leucate"
+      path: chapters/02-cote-vermeille-und-roussillon/sections/04-port-barcares-und-port-leucate.md
+  - id: ch-03-die-kueste-des-languedoc
+    title: "Die Küste des Languedoc"
+    path: chapters/03-die-kueste-des-languedoc
+    status: planned
+    sections:
+    - id: sec-03-01-port-la-nouvelle-und-gruissan
+      title: "Port-La-Nouvelle und Gruissan"
+      path: chapters/03-die-kueste-des-languedoc/sections/01-port-la-nouvelle-und-gruissan.md
+    - id: sec-03-02-von-narbonne-plage-bis-cap-dagde
+      title: "Von Narbonne-Plage bis Cap d’Agde"
+      path: chapters/03-die-kueste-des-languedoc/sections/02-von-narbonne-plage-bis-cap-dagde.md
+    - id: sec-03-03-sete-und-der-etang-de-thau
+      title: "Sète und der Étang de Thau"
+      path: chapters/03-die-kueste-des-languedoc/sections/03-sete-und-der-etang-de-thau.md
+    - id: sec-03-04-von-frontignan-bis-la-grande-motte
+      title: "Von Frontignan bis La Grande-Motte"
+      path: chapters/03-die-kueste-des-languedoc/sections/04-von-frontignan-bis-la-grande-motte.md
+    - id: sec-03-05-port-camargue-und-le-grau-du-roi
+      title: "Port-Camargue und Le Grau-du-Roi"
+      path: chapters/03-die-kueste-des-languedoc/sections/05-port-camargue-und-le-grau-du-roi.md
+  - id: ch-04-camargue-golfe-de-fos-und-cote-bleue
+    title: "Camargue, Golfe de Fos und Côte Bleue"
+    path: chapters/04-camargue-golfe-de-fos-und-cote-bleue
+    status: planned
+    sections:
+    - id: sec-04-01-saintes-maries-de-la-mer-und-die-rhone-muendungen
+      title: "Saintes-Maries-de-la-Mer und die Rhône-Mündungen"
+      path: chapters/04-camargue-golfe-de-fos-und-cote-bleue/sections/01-saintes-maries-de-la-mer-und-die-rhone-muendungen.md
+    - id: sec-04-02-port-saint-louis-du-rhone
+      title: "Port-Saint-Louis-du-Rhône"
+      path: chapters/04-camargue-golfe-de-fos-und-cote-bleue/sections/02-port-saint-louis-du-rhone.md
+    - id: sec-04-03-golfe-de-fos-und-port-de-bouc
+      title: "Golfe de Fos und Port-de-Bouc"
+      path: chapters/04-camargue-golfe-de-fos-und-cote-bleue/sections/03-golfe-de-fos-und-port-de-bouc.md
+    - id: sec-04-04-die-cote-bleue
+      title: "Die Côte Bleue"
+      path: chapters/04-camargue-golfe-de-fos-und-cote-bleue/sections/04-die-cote-bleue.md
+  - id: ch-05-marseille-und-die-calanques
+    title: "Marseille und die Calanques"
+    path: chapters/05-marseille-und-die-calanques
+    status: planned
+    sections:
+    - id: sec-05-01-marseille
+      title: "Marseille"
+      path: chapters/05-marseille-und-die-calanques/sections/01-marseille.md
+    - id: sec-05-02-die-frioul-inseln
+      title: "Die Frioul-Inseln"
+      path: chapters/05-marseille-und-die-calanques/sections/02-die-frioul-inseln.md
+    - id: sec-05-03-die-calanques-und-die-ile-de-riou
+      title: "Die Calanques und die Île de Riou"
+      path: chapters/05-marseille-und-die-calanques/sections/03-die-calanques-und-die-ile-de-riou.md
+    - id: sec-05-04-cassis
+      title: "Cassis"
+      path: chapters/05-marseille-und-die-calanques/sections/04-cassis.md
+  - id: ch-06-von-la-ciotat-bis-cap-sicie
+    title: "Von La Ciotat bis Cap Sicié"
+    path: chapters/06-von-la-ciotat-bis-cap-sicie
+    status: planned
+    sections:
+    - id: sec-06-01-la-ciotat
+      title: "La Ciotat"
+      path: chapters/06-von-la-ciotat-bis-cap-sicie/sections/01-la-ciotat.md
+    - id: sec-06-02-les-lecques-und-bandol
+      title: "Les Lecques und Bandol"
+      path: chapters/06-von-la-ciotat-bis-cap-sicie/sections/02-les-lecques-und-bandol.md
+    - id: sec-06-03-sanary-sur-mer-und-le-brusc
+      title: "Sanary-sur-Mer und Le Brusc"
+      path: chapters/06-von-la-ciotat-bis-cap-sicie/sections/03-sanary-sur-mer-und-le-brusc.md
 
 public:
   site: true
   search: true
   feedback: "off"
+
+style:
+  # Eigener Stil für dieses Fachbuch; ersetzt die Standard-Erzählstimme aus assistant.yml.
+  perspective: "keine Ich-Perspektive; sachliche Beschreibung des Reviers"
+  tense: "Präsens"
+  address: "keine direkte Leseransprache als Grundform; Handlungsempfehlungen knapp im Imperativ oder unpersönlich"
+  register: "neutrales Standarddeutsch für Leser in Deutschland, Österreich und der Schweiz; seemännische Fachsprache auf dem Niveau eines Segelscheins"
+  tone:
+    - "sachlich"
+    - "knapp und nüchtern, wie ein Hafenhandbuch"
+  features:
+    - "Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten"
+    - "Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend"
+    - "Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen"
+    - "Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben"
+    - "keine touristischen Werbeformeln, keine Anekdoten"
+  source: "übernommen aus Band 1 (Revier Adria) am 29.11.2026"
+
+ai_disclosure:
+  mode: functions
+  placement: imprint
