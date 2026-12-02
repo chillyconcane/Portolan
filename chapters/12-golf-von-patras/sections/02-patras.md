@@ -1,6 +1,6 @@
 ---
 id: sec-12-02-patras
-number: "9.2"
+number: "8.2"
 title: "Patras"
 status: planned
 fact_check: requested   # disabled | optional | requested
@@ -9,7 +9,7 @@ approvals:
   section: false
 ---
 
-# 9.2 Patras
+# 8.2 Patras
 
 ## Ziel des Abschnitts
 

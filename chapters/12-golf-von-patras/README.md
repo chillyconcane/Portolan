@@ -1,12 +1,12 @@
-# Kapitel 9 – Golf von Patras
+# Kapitel 8 – Golf von Patras
 
 ## Kurzbeschreibung
 
-Die Meerenge von Rio-Antirrio, Patras und die Lagune von Mesolongi.
+Die Lagune von Mesolongi, Patras und die Meerenge von Rio-Antirrio.
 
 ## Ziel des Kapitels
 
-Der Skipper kann den Golf von Patras durchfahren und kehrt ins Ionische Meer zurück.
+Der Skipper kann den Golf von Patras durchfahren und die Meerenge von Rio-Antirrio in den Golf von Korinth passieren.
 
 ## Vorlage
 
@@ -16,9 +16,9 @@ Pub. 132, Sektor 7. Änderungsanfällige Angaben werden nachrecherchiert und bel
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 9.1 | Die Meerenge von Rio-Antirrio | `planned` |
-| 9.2 | Patras | `planned` |
-| 9.3 | Mesolongi | `planned` |
+| 8.1 | Mesolongi | `planned` |
+| 8.2 | Patras | `planned` |
+| 8.3 | Die Meerenge von Rio-Antirrio | `planned` |
 
 ## Kapitelstatus
 

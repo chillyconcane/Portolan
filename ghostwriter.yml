@@ -7,8 +7,8 @@ project:
   author: "CyberLefl325"
   language: "de"
   translations_planned: [en, it]   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: "Ein Revierführer für Skipper, die einen Törn im Ionischen Meer und rund um die Peloponnes selbst planen: von Korfu über Lefkas, Kefalonia und Zakynthos an der Westküste der Peloponnes entlang bis zur Mani, dazu der Golf von Patras, der Golf von Korinth und der Kanal von Korinth, außerdem Wind, Wetter und Strömung, mit nachgeprüften und belegten Angaben."   # ein Satz
-  description: "Fachbuch zur Törnplanung im Ionischen Meer, von Norden nach Süden ab Korfu, wo der Band Adria bei Sarandë endet: Korfu und Epirus, Paxos und Preveza, Lefkas mit dem Binnenmeer, Kefalonia, Ithaka und Zakynthos, die Westküste der Peloponnes, Messenien und die Mani bis Kap Tenaro, dazu der Kanal von Korinth mit dem Golf von Korinth und der Golf von Patras. Lakonien, Kythira, der Argolische und der Saronische Golf folgen im eigenen Band „Rund um Athen“. Grundlage ist das amtliche US-Seehandbuch Pub. 132 (Sailing Directions, Stand 2011, gemeinfrei). Alles, was sich seither geändert haben kann, wird nachrecherchiert und mit Quellen belegt. Das Buch ersetzt keine amtlichen Seekarten und Nachrichten für Seefahrer."          # ausführliche Beschreibung
+  description_short: "Ein Revierführer für Skipper, die einen Törn im Ionischen Meer und rund um die Peloponnes selbst planen: von Korfu über Lefkas, Kefalonia und Zakynthos an der Westküste der Peloponnes entlang bis zur Mani, dann durch den Golf von Patras und den Golf von Korinth bis zum Kanal von Korinth, außerdem Wind, Wetter und Strömung, mit nachgeprüften und belegten Angaben."   # ein Satz
+  description: "Fachbuch zur Törnplanung im Ionischen Meer, von Norden nach Süden ab Korfu, wo der Band Adria bei Sarandë endet: Korfu und Epirus, Paxos und Preveza, Lefkas mit dem Binnenmeer, Kefalonia, Ithaka und Zakynthos, die Westküste der Peloponnes, Messenien und die Mani bis Kap Tenaro, dann durch den Golf von Patras und den Golf von Korinth bis zum Kanal von Korinth. Lakonien, Kythira, der Argolische und der Saronische Golf folgen im eigenen Band „Rund um Athen“. Grundlage ist das amtliche US-Seehandbuch Pub. 132 (Sailing Directions, Stand 2011, gemeinfrei). Alles, was sich seither geändert haben kann, wird nachrecherchiert und mit Quellen belegt. Das Buch ersetzt keine amtlichen Seekarten und Nachrichten für Seefahrer."          # ausführliche Beschreibung
   target_audience: "Skipper, die einen Törn im Ionischen Meer, an der Westküste der Peloponnes oder im Golf von Korinth selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
@@ -327,37 +327,37 @@ structure:
     - id: sec-07-05-die-mani-bis-kap-tenaro
       title: "Die Mani bis Kap Tenaro"
       path: chapters/07-messenien-und-die-mani/sections/05-die-mani-bis-kap-tenaro.md
-  - id: ch-11-kanal-von-korinth-und-golf-von-korinth
-    title: "Kanal von Korinth und Golf von Korinth"
-    path: chapters/11-kanal-von-korinth-und-golf-von-korinth
-    status: planned
-    sections:
-    - id: sec-11-01-der-kanal-von-korinth
-      title: "Der Kanal von Korinth"
-      path: chapters/11-kanal-von-korinth-und-golf-von-korinth/sections/01-der-kanal-von-korinth.md
-    - id: sec-11-02-korinth-und-loutraki
-      title: "Korinth und Loutraki"
-      path: chapters/11-kanal-von-korinth-und-golf-von-korinth/sections/02-korinth-und-loutraki.md
-    - id: sec-11-03-itea-und-galaxidi
-      title: "Itea und Galaxidi"
-      path: chapters/11-kanal-von-korinth-und-golf-von-korinth/sections/03-itea-und-galaxidi.md
-    - id: sec-11-04-nafpaktos
-      title: "Nafpaktos"
-      path: chapters/11-kanal-von-korinth-und-golf-von-korinth/sections/04-nafpaktos.md
   - id: ch-12-golf-von-patras
     title: "Golf von Patras"
     path: chapters/12-golf-von-patras
     status: planned
     sections:
-    - id: sec-12-01-die-meerenge-von-rio-antirrio
-      title: "Die Meerenge von Rio-Antirrio"
-      path: chapters/12-golf-von-patras/sections/01-die-meerenge-von-rio-antirrio.md
-    - id: sec-12-02-patras
-      title: "Patras"
-      path: chapters/12-golf-von-patras/sections/02-patras.md
     - id: sec-12-03-mesolongi
       title: "Mesolongi"
       path: chapters/12-golf-von-patras/sections/03-mesolongi.md
+    - id: sec-12-02-patras
+      title: "Patras"
+      path: chapters/12-golf-von-patras/sections/02-patras.md
+    - id: sec-12-01-die-meerenge-von-rio-antirrio
+      title: "Die Meerenge von Rio-Antirrio"
+      path: chapters/12-golf-von-patras/sections/01-die-meerenge-von-rio-antirrio.md
+  - id: ch-11-kanal-von-korinth-und-golf-von-korinth
+    title: "Kanal von Korinth und Golf von Korinth"
+    path: chapters/11-kanal-von-korinth-und-golf-von-korinth
+    status: planned
+    sections:
+    - id: sec-11-04-nafpaktos
+      title: "Nafpaktos"
+      path: chapters/11-kanal-von-korinth-und-golf-von-korinth/sections/04-nafpaktos.md
+    - id: sec-11-03-itea-und-galaxidi
+      title: "Itea und Galaxidi"
+      path: chapters/11-kanal-von-korinth-und-golf-von-korinth/sections/03-itea-und-galaxidi.md
+    - id: sec-11-02-korinth-und-loutraki
+      title: "Korinth und Loutraki"
+      path: chapters/11-kanal-von-korinth-und-golf-von-korinth/sections/02-korinth-und-loutraki.md
+    - id: sec-11-01-der-kanal-von-korinth
+      title: "Der Kanal von Korinth"
+      path: chapters/11-kanal-von-korinth-und-golf-von-korinth/sections/01-der-kanal-von-korinth.md
 
 style:
   # Eigener Stil für dieses Fachbuch; ersetzt die Standard-Erzählstimme aus assistant.yml.
