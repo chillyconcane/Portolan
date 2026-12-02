@@ -1,6 +1,6 @@
 ---
 id: sec-11-02-korinth-und-loutraki
-number: "11.2"
+number: "8.2"
 title: "Korinth und Loutraki"
 status: planned
 fact_check: requested   # disabled | optional | requested
@@ -9,7 +9,7 @@ approvals:
   section: false
 ---
 
-# 11.2 Korinth und Loutraki
+# 8.2 Korinth und Loutraki
 
 ## Ziel des Abschnitts
 

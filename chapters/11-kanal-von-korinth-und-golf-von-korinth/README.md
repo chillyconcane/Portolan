@@ -1,4 +1,4 @@
-# Kapitel 11 – Kanal von Korinth und Golf von Korinth
+# Kapitel 8 – Kanal von Korinth und Golf von Korinth
 
 ## Kurzbeschreibung
 
@@ -16,10 +16,10 @@ Pub. 132, Sektor 7 (östlicher Teil). Änderungsanfällige Angaben werden nachre
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 11.1 | Der Kanal von Korinth | `planned` |
-| 11.2 | Korinth und Loutraki | `planned` |
-| 11.3 | Itea und Galaxidi | `planned` |
-| 11.4 | Nafpaktos | `planned` |
+| 8.1 | Der Kanal von Korinth | `planned` |
+| 8.2 | Korinth und Loutraki | `planned` |
+| 8.3 | Itea und Galaxidi | `planned` |
+| 8.4 | Nafpaktos | `planned` |
 
 ## Kapitelstatus
 

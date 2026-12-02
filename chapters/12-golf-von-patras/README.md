@@ -1,4 +1,4 @@
-# Kapitel 12 – Golf von Patras
+# Kapitel 9 – Golf von Patras
 
 ## Kurzbeschreibung
 
@@ -16,9 +16,9 @@ Pub. 132, Sektor 7. Änderungsanfällige Angaben werden nachrecherchiert und bel
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 12.1 | Die Meerenge von Rio-Antirrio | `planned` |
-| 12.2 | Patras | `planned` |
-| 12.3 | Mesolongi | `planned` |
+| 9.1 | Die Meerenge von Rio-Antirrio | `planned` |
+| 9.2 | Patras | `planned` |
+| 9.3 | Mesolongi | `planned` |
 
 ## Kapitelstatus
 

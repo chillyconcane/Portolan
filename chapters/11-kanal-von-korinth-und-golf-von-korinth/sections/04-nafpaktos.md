@@ -1,6 +1,6 @@
 ---
 id: sec-11-04-nafpaktos
-number: "11.4"
+number: "8.4"
 title: "Nafpaktos"
 status: planned
 fact_check: requested   # disabled | optional | requested
@@ -9,7 +9,7 @@ approvals:
   section: false
 ---
 
-# 11.4 Nafpaktos
+# 8.4 Nafpaktos
 
 ## Ziel des Abschnitts
 

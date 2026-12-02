@@ -1,6 +1,6 @@
 ---
 id: sec-01-04-stroemung-gezeiten-und-seegang
-number: "1.4"
+number: "1.3"
 title: "Strömung, Gezeiten und Seegang"
 status: planned
 fact_check: requested   # disabled | optional | requested
@@ -9,7 +9,7 @@ approvals:
   section: false
 ---
 
-# 1.4 Strömung, Gezeiten und Seegang
+# 1.3 Strömung, Gezeiten und Seegang
 
 ## Ziel des Abschnitts
 

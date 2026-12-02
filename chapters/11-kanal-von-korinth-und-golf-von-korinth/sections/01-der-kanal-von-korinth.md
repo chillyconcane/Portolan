@@ -1,6 +1,6 @@
 ---
 id: sec-11-01-der-kanal-von-korinth
-number: "11.1"
+number: "8.1"
 title: "Der Kanal von Korinth"
 status: planned
 fact_check: requested   # disabled | optional | requested
@@ -9,7 +9,7 @@ approvals:
   section: false
 ---
 
-# 11.1 Der Kanal von Korinth
+# 8.1 Der Kanal von Korinth
 
 ## Ziel des Abschnitts
 

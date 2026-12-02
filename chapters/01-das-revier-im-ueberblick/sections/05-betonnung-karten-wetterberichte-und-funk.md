@@ -1,6 +1,6 @@
 ---
 id: sec-01-05-betonnung-karten-wetterberichte-und-funk
-number: "1.5"
+number: "1.4"
 title: "Betonnung, Karten, Wetterberichte und Funk"
 status: planned
 fact_check: requested   # disabled | optional | requested
@@ -9,7 +9,7 @@ approvals:
   section: false
 ---
 
-# 1.5 Betonnung, Karten, Wetterberichte und Funk
+# 1.4 Betonnung, Karten, Wetterberichte und Funk
 
 ## Ziel des Abschnitts
 

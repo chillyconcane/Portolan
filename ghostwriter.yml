@@ -2,14 +2,14 @@ data_version: 1   # Datenstruktur-Version des Buchs (scripts/migrate_project.py)
 project:
   title: ""
   title_short: "Ionisches Meer"          # Kurztitel für Badge, Listen und Auflagen-Namen
-  working_title: "Ionisches Meer – Korfu, Lefkas, Kefalonia, Zakynthos, Peloponnes und Saronischer Golf"
+  working_title: "Ionisches Meer – Korfu bis Westpeloponnes, Golf von Korinth"
   subtitle: ""
   author: "CyberLefl325"
   language: "de"
   translations_planned: [en, it]   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: "Ein Revierführer für Skipper, die einen Törn im Ionischen Meer und rund um die Peloponnes selbst planen: von Korfu über Lefkas, Kefalonia und Zakynthos um die Peloponnes bis in den Saronischen Golf, durch den Kanal von Korinth und den Golf von Patras, dazu Wind, Wetter und Strömung, mit nachgeprüften und belegten Angaben."   # ein Satz
-  description: "Fachbuch zur Törnplanung im Ionischen Meer und rund um die Peloponnes, im Uhrzeigersinn ab Korfu, wo der Band Adria bei Sarandë endet: Korfu und Epirus, Paxos und Preveza, Lefkas mit dem Binnenmeer, Kefalonia, Ithaka und Zakynthos, die Westküste der Peloponnes, Messenien, Mani und Lakonien, Kythira, der Argolische und der Saronische Golf, dann durch den Kanal von Korinth und den Golf von Patras zurück. Grundlage ist das amtliche US-Seehandbuch Pub. 132 (Sailing Directions, Stand 2011, gemeinfrei). Alles, was sich seither geändert haben kann, wird nachrecherchiert und mit Quellen belegt. Das Buch ersetzt keine amtlichen Seekarten und Nachrichten für Seefahrer."          # ausführliche Beschreibung
-  target_audience: "Skipper, die einen Törn im Ionischen Meer oder rund um die Peloponnes selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
+  description_short: "Ein Revierführer für Skipper, die einen Törn im Ionischen Meer und rund um die Peloponnes selbst planen: von Korfu über Lefkas, Kefalonia und Zakynthos an der Westküste der Peloponnes entlang bis zur Mani, dazu der Golf von Patras, der Golf von Korinth und der Kanal von Korinth, außerdem Wind, Wetter und Strömung, mit nachgeprüften und belegten Angaben."   # ein Satz
+  description: "Fachbuch zur Törnplanung im Ionischen Meer, von Norden nach Süden ab Korfu, wo der Band Adria bei Sarandë endet: Korfu und Epirus, Paxos und Preveza, Lefkas mit dem Binnenmeer, Kefalonia, Ithaka und Zakynthos, die Westküste der Peloponnes, Messenien und die Mani bis Kap Tenaro, dazu der Kanal von Korinth mit dem Golf von Korinth und der Golf von Patras. Lakonien, Kythira, der Argolische und der Saronische Golf folgen im eigenen Band „Rund um Athen“. Grundlage ist das amtliche US-Seehandbuch Pub. 132 (Sailing Directions, Stand 2011, gemeinfrei). Alles, was sich seither geändert haben kann, wird nachrecherchiert und mit Quellen belegt. Das Buch ersetzt keine amtlichen Seekarten und Nachrichten für Seefahrer."          # ausführliche Beschreibung
+  target_audience: "Skipper, die einen Törn im Ionischen Meer, an der Westküste der Peloponnes oder im Golf von Korinth selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
   current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
@@ -103,6 +103,92 @@ typesetting:
 #         title: "Zielsetzung"
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
+  retired:
+  - id: sec-01-03-wind-im-saronischen-und-argolischen-golf
+    title: Wind im Saronischen und Argolischen Golf
+    action: removed
+    archive: archiv/01-das-revier-im-ueberblick/03-wind-im-saronischen-und-argolischen-golf.md
+    at: '2026-12-02'
+  - id: sec-08-01-gythio-und-der-lakonische-golf
+    title: Gythio und der Lakonische Golf
+    action: removed
+    archive: archiv/08-lakonien-kythira-und-monemvasia/sections/01-gythio-und-der-lakonische-golf.md
+    at: '2026-12-02'
+  - id: sec-08-02-elafonisos-und-kap-maleas
+    title: Elafonisos und Kap Maleas
+    action: removed
+    archive: archiv/08-lakonien-kythira-und-monemvasia/sections/02-elafonisos-und-kap-maleas.md
+    at: '2026-12-02'
+  - id: sec-08-03-kythira-und-antikythira
+    title: Kythira und Antikythira
+    action: removed
+    archive: archiv/08-lakonien-kythira-und-monemvasia/sections/03-kythira-und-antikythira.md
+    at: '2026-12-02'
+  - id: sec-08-04-monemvasia
+    title: Monemvasia
+    action: removed
+    archive: archiv/08-lakonien-kythira-und-monemvasia/sections/04-monemvasia.md
+    at: '2026-12-02'
+  - id: sec-09-01-leonidio-und-kyparissi
+    title: Leonidio und Kyparissi
+    action: removed
+    archive: archiv/09-argolischer-golf/sections/01-leonidio-und-kyparissi.md
+    at: '2026-12-02'
+  - id: sec-09-02-nafplio
+    title: Nafplio
+    action: removed
+    archive: archiv/09-argolischer-golf/sections/02-nafplio.md
+    at: '2026-12-02'
+  - id: sec-09-03-tolo-und-porto-cheli
+    title: Tolo und Porto Cheli
+    action: removed
+    archive: archiv/09-argolischer-golf/sections/03-tolo-und-porto-cheli.md
+    at: '2026-12-02'
+  - id: sec-09-04-spetses
+    title: Spetses
+    action: removed
+    archive: archiv/09-argolischer-golf/sections/04-spetses.md
+    at: '2026-12-02'
+  - id: sec-09-05-ermioni
+    title: Ermioni
+    action: removed
+    archive: archiv/09-argolischer-golf/sections/05-ermioni.md
+    at: '2026-12-02'
+  - id: sec-10-01-hydra
+    title: Hydra
+    action: removed
+    archive: archiv/10-saronischer-golf/sections/01-hydra.md
+    at: '2026-12-02'
+  - id: sec-10-02-poros
+    title: Poros
+    action: removed
+    archive: archiv/10-saronischer-golf/sections/02-poros.md
+    at: '2026-12-02'
+  - id: sec-10-03-methana-und-epidavros
+    title: Methana und Epidavros
+    action: removed
+    archive: archiv/10-saronischer-golf/sections/03-methana-und-epidavros.md
+    at: '2026-12-02'
+  - id: sec-10-04-aegina-und-angistri
+    title: Ägina und Angistri
+    action: removed
+    archive: archiv/10-saronischer-golf/sections/04-aegina-und-angistri.md
+    at: '2026-12-02'
+  - id: sec-10-05-piraeus
+    title: Piräus
+    action: removed
+    archive: archiv/10-saronischer-golf/sections/05-piraeus.md
+    at: '2026-12-02'
+  - id: sec-10-06-die-kueste-von-athen-bis-kap-sounion
+    title: Die Küste von Athen bis Kap Sounion
+    action: removed
+    archive: archiv/10-saronischer-golf/sections/06-die-kueste-von-athen-bis-kap-sounion.md
+    at: '2026-12-02'
+  - id: sec-10-07-salamis-und-der-golf-von-elefsina
+    title: Salamis und der Golf von Elefsina
+    action: removed
+    archive: archiv/10-saronischer-golf/sections/07-salamis-und-der-golf-von-elefsina.md
+    at: '2026-12-02'
   chapters:
   - id: ch-01-das-revier-im-ueberblick
     title: "Das Revier im Überblick"
@@ -115,9 +201,6 @@ structure:
     - id: sec-01-02-wind-im-ionischen-meer
       title: "Wind im Ionischen Meer"
       path: chapters/01-das-revier-im-ueberblick/sections/02-wind-im-ionischen-meer.md
-    - id: sec-01-03-wind-im-saronischen-und-argolischen-golf
-      title: "Wind im Saronischen und Argolischen Golf"
-      path: chapters/01-das-revier-im-ueberblick/sections/03-wind-im-saronischen-und-argolischen-golf.md
     - id: sec-01-04-stroemung-gezeiten-und-seegang
       title: "Strömung, Gezeiten und Seegang"
       path: chapters/01-das-revier-im-ueberblick/sections/04-stroemung-gezeiten-und-seegang.md
@@ -244,69 +327,6 @@ structure:
     - id: sec-07-05-die-mani-bis-kap-tenaro
       title: "Die Mani bis Kap Tenaro"
       path: chapters/07-messenien-und-die-mani/sections/05-die-mani-bis-kap-tenaro.md
-  - id: ch-08-lakonien-kythira-und-monemvasia
-    title: "Lakonien, Kythira und Monemvasia"
-    path: chapters/08-lakonien-kythira-und-monemvasia
-    status: planned
-    sections:
-    - id: sec-08-01-gythio-und-der-lakonische-golf
-      title: "Gythio und der Lakonische Golf"
-      path: chapters/08-lakonien-kythira-und-monemvasia/sections/01-gythio-und-der-lakonische-golf.md
-    - id: sec-08-02-elafonisos-und-kap-maleas
-      title: "Elafonisos und Kap Maleas"
-      path: chapters/08-lakonien-kythira-und-monemvasia/sections/02-elafonisos-und-kap-maleas.md
-    - id: sec-08-03-kythira-und-antikythira
-      title: "Kythira und Antikythira"
-      path: chapters/08-lakonien-kythira-und-monemvasia/sections/03-kythira-und-antikythira.md
-    - id: sec-08-04-monemvasia
-      title: "Monemvasia"
-      path: chapters/08-lakonien-kythira-und-monemvasia/sections/04-monemvasia.md
-  - id: ch-09-argolischer-golf
-    title: "Argolischer Golf"
-    path: chapters/09-argolischer-golf
-    status: planned
-    sections:
-    - id: sec-09-01-leonidio-und-kyparissi
-      title: "Leonidio und Kyparissi"
-      path: chapters/09-argolischer-golf/sections/01-leonidio-und-kyparissi.md
-    - id: sec-09-02-nafplio
-      title: "Nafplio"
-      path: chapters/09-argolischer-golf/sections/02-nafplio.md
-    - id: sec-09-03-tolo-und-porto-cheli
-      title: "Tolo und Porto Cheli"
-      path: chapters/09-argolischer-golf/sections/03-tolo-und-porto-cheli.md
-    - id: sec-09-04-spetses
-      title: "Spetses"
-      path: chapters/09-argolischer-golf/sections/04-spetses.md
-    - id: sec-09-05-ermioni
-      title: "Ermioni"
-      path: chapters/09-argolischer-golf/sections/05-ermioni.md
-  - id: ch-10-saronischer-golf
-    title: "Saronischer Golf"
-    path: chapters/10-saronischer-golf
-    status: planned
-    sections:
-    - id: sec-10-01-hydra
-      title: "Hydra"
-      path: chapters/10-saronischer-golf/sections/01-hydra.md
-    - id: sec-10-02-poros
-      title: "Poros"
-      path: chapters/10-saronischer-golf/sections/02-poros.md
-    - id: sec-10-03-methana-und-epidavros
-      title: "Methana und Epidavros"
-      path: chapters/10-saronischer-golf/sections/03-methana-und-epidavros.md
-    - id: sec-10-04-aegina-und-angistri
-      title: "Ägina und Angistri"
-      path: chapters/10-saronischer-golf/sections/04-aegina-und-angistri.md
-    - id: sec-10-05-piraeus
-      title: "Piräus"
-      path: chapters/10-saronischer-golf/sections/05-piraeus.md
-    - id: sec-10-06-die-kueste-von-athen-bis-kap-sounion
-      title: "Die Küste von Athen bis Kap Sounion"
-      path: chapters/10-saronischer-golf/sections/06-die-kueste-von-athen-bis-kap-sounion.md
-    - id: sec-10-07-salamis-und-der-golf-von-elefsina
-      title: "Salamis und der Golf von Elefsina"
-      path: chapters/10-saronischer-golf/sections/07-salamis-und-der-golf-von-elefsina.md
   - id: ch-11-kanal-von-korinth-und-golf-von-korinth
     title: "Kanal von Korinth und Golf von Korinth"
     path: chapters/11-kanal-von-korinth-und-golf-von-korinth
