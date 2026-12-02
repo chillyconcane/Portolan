@@ -1,0 +1,9 @@
+id: ser-portolan-revierfuehrer-mittelmeer
+title: Portolan – Revierführer Mittelmeer
+kind: standalone
+description: 'Revierführer für das gesamte Mittelmeer in zwölf eigenständigen Bänden, nummeriert nach Schreibreihenfolge. Quellen: Sailing Directions PUB 131 (Westliches Mittelmeer) und PUB 132 (Östliches Mittelmeer). Geplante Bände: 1 Ostadria, 2 Ionisches Meer, 3 Rund um Athen (neu), 4 Südägäis, 5 Nordägäis, 6 Türkische Küste und Zypern (neu), 7 Italiens Ostküste (neu), 8 Sizilien und Malta, 9 Tyrrhenisches Meer, 10 Korsika, Sardinien, Toskanischer Archipel, 11 Südfrankreich und Ligurien, 12 Spanien und Balearen. Bänden ohne eigenen Branch werden beim Anlegen an der richtigen Position ergänzt.'
+volumes:
+- buch/adria
+- buch/ionisches-meer
+- buch/suedaegaeis
+- buch/nordaegaeis
