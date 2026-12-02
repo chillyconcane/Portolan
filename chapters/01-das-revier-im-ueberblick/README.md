@@ -16,12 +16,12 @@ Pub. 131, allgemeine Hinweise zu Sektor 1 und 2; Verkehrsvorschriften und Funk w
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Zum Gebrauch des Buchs | `planned` |
-| 1.2 | Wind in der Straße von Gibraltar und im Alboránmeer | `planned` |
-| 1.3 | Strömung, Gezeiten und Seegang | `planned` |
-| 1.4 | Verkehrstrennungsgebiet, Betonnung, Karten, Wetterberichte und Funk | `planned` |
-| 1.5 | Formalitäten in Spanien und Gibraltar | `planned` |
-| 1.6 | Sperr- und Schutzgebiete | `planned` |
+| 1.1 | Zum Gebrauch des Buchs | `writing` |
+| 1.2 | Wind in der Straße von Gibraltar und im Alboránmeer | `writing` |
+| 1.3 | Strömung, Gezeiten und Seegang | `writing` |
+| 1.4 | Verkehrstrennungsgebiet, Betonnung, Karten, Wetterberichte und Funk | `writing` |
+| 1.5 | Formalitäten in Spanien und Gibraltar | `writing` |
+| 1.6 | Sperr- und Schutzgebiete | `writing` |
 
 ## Kapitelstatus
 

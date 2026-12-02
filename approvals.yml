@@ -2,4 +2,40 @@
 # Eintrag (START.md, „Freigaben“). Nur anhängen, nie ändern oder löschen.
 #   kind: writing (Schreibfreigabe) | section (Abschnitt) | chapter (Kapitel)
 #   commit: Stand, den der Benutzer bestätigt hat (expected_head_sha)
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-zum-gebrauch-des-buchs
+  action: granted
+  at: "2026-12-03T00:40:20+01:00"
+  by: chillyconcane
+  commit: af80505cea9b53c2b1083434131197e5c4442c24
+- kind: writing
+  id: sec-01-02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer
+  action: granted
+  at: "2026-12-03T00:40:20+01:00"
+  by: chillyconcane
+  commit: af80505cea9b53c2b1083434131197e5c4442c24
+- kind: writing
+  id: sec-01-03-stroemung-gezeiten-und-seegang
+  action: granted
+  at: "2026-12-03T00:40:20+01:00"
+  by: chillyconcane
+  commit: af80505cea9b53c2b1083434131197e5c4442c24
+- kind: writing
+  id: sec-01-04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk
+  action: granted
+  at: "2026-12-03T00:40:20+01:00"
+  by: chillyconcane
+  commit: af80505cea9b53c2b1083434131197e5c4442c24
+- kind: writing
+  id: sec-01-05-formalitaeten-in-spanien-und-gibraltar
+  action: granted
+  at: "2026-12-03T00:40:20+01:00"
+  by: chillyconcane
+  commit: af80505cea9b53c2b1083434131197e5c4442c24
+- kind: writing
+  id: sec-01-06-sperr-und-schutzgebiete
+  action: granted
+  at: "2026-12-03T00:40:20+01:00"
+  by: chillyconcane
+  commit: af80505cea9b53c2b1083434131197e5c4442c24
