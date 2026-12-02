@@ -1,6 +1,6 @@
 ---
 id: sec-12-03-mesolongi
-number: "12.3"
+number: "8.1"
 title: "Mesolongi"
 status: planned
 fact_check: requested   # disabled | optional | requested
@@ -9,7 +9,7 @@ approvals:
   section: false
 ---
 
-# 12.3 Mesolongi
+# 8.1 Mesolongi
 
 ## Ziel des Abschnitts
 

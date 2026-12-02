@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Wind, Wetter, Strömung, Seezeichen, Funk und Formalitäten für das Ionische Meer und die Gewässer rund um die Peloponnes.
+Wind, Wetter, Strömung, Seezeichen, Funk und Formalitäten für das Ionische Meer, die Westküste der Peloponnes und die Golfe von Patras und Korinth.
 
 ## Ziel des Kapitels
 
@@ -10,7 +10,7 @@ Der Skipper kennt die Bedingungen und Vorschriften, bevor er den Törn im Einzel
 
 ## Vorlage
 
-Pub. 132, allgemeine Hinweise der Sektoren 7, 8, 12 und 13; Vorschriften und Funk werden nachrecherchiert und belegt. Änderungsanfällige Angaben werden nachrecherchiert und belegt.
+Pub. 132, allgemeine Hinweise der Sektoren 7 und 8; Vorschriften und Funk werden nachrecherchiert und belegt. Änderungsanfällige Angaben werden nachrecherchiert und belegt.
 
 ## Abschnitte
 
@@ -18,11 +18,10 @@ Pub. 132, allgemeine Hinweise der Sektoren 7, 8, 12 und 13; Vorschriften und Fun
 |---|---|---|
 | 1.1 | Zum Gebrauch des Buchs | `planned` |
 | 1.2 | Wind im Ionischen Meer | `planned` |
-| 1.3 | Wind im Saronischen und Argolischen Golf | `planned` |
-| 1.4 | Strömung, Gezeiten und Seegang | `planned` |
-| 1.5 | Betonnung, Karten, Wetterberichte und Funk | `planned` |
-| 1.6 | Formalitäten in Griechenland | `planned` |
-| 1.7 | Sperr- und Schutzgebiete | `planned` |
+| 1.3 | Strömung, Gezeiten und Seegang | `planned` |
+| 1.4 | Betonnung, Karten, Wetterberichte und Funk | `planned` |
+| 1.5 | Formalitäten in Griechenland | `planned` |
+| 1.6 | Sperr- und Schutzgebiete | `planned` |
 
 ## Kapitelstatus
 

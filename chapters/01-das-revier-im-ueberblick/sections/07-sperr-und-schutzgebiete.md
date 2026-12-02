@@ -1,6 +1,6 @@
 ---
 id: sec-01-07-sperr-und-schutzgebiete
-number: "1.7"
+number: "1.6"
 title: "Sperr- und Schutzgebiete"
 status: planned
 fact_check: requested   # disabled | optional | requested
@@ -9,7 +9,7 @@ approvals:
   section: false
 ---
 
-# 1.7 Sperr- und Schutzgebiete
+# 1.6 Sperr- und Schutzgebiete
 
 ## Ziel des Abschnitts
 

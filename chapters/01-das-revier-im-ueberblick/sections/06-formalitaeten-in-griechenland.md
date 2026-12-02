@@ -1,6 +1,6 @@
 ---
 id: sec-01-06-formalitaeten-in-griechenland
-number: "1.6"
+number: "1.5"
 title: "Formalitäten in Griechenland"
 status: planned
 fact_check: requested   # disabled | optional | requested
@@ -9,7 +9,7 @@ approvals:
   section: false
 ---
 
-# 1.6 Formalitäten in Griechenland
+# 1.5 Formalitäten in Griechenland
 
 ## Ziel des Abschnitts
 

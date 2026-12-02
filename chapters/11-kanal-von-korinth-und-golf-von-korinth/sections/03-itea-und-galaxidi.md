@@ -1,6 +1,6 @@
 ---
 id: sec-11-03-itea-und-galaxidi
-number: "11.3"
+number: "9.2"
 title: "Itea und Galaxidi"
 status: planned
 fact_check: requested   # disabled | optional | requested
@@ -9,7 +9,7 @@ approvals:
   section: false
 ---
 
-# 11.3 Itea und Galaxidi
+# 9.2 Itea und Galaxidi
 
 ## Ziel des Abschnitts
 

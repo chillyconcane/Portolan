@@ -1,6 +1,6 @@
 ---
 id: sec-12-01-die-meerenge-von-rio-antirrio
-number: "12.1"
+number: "8.3"
 title: "Die Meerenge von Rio-Antirrio"
 status: planned
 fact_check: requested   # disabled | optional | requested
@@ -9,7 +9,7 @@ approvals:
   section: false
 ---
 
-# 12.1 Die Meerenge von Rio-Antirrio
+# 8.3 Die Meerenge von Rio-Antirrio
 
 ## Ziel des Abschnitts
 

@@ -1,12 +1,12 @@
-# Kapitel 11 – Kanal von Korinth und Golf von Korinth
+# Kapitel 9 – Kanal von Korinth und Golf von Korinth
 
 ## Kurzbeschreibung
 
-Die Durchfahrt durch den Kanal von Korinth und die Häfen am Golf von Korinth.
+Die Häfen am Golf von Korinth und die Durchfahrt durch den Kanal von Korinth, den Übergang zum Band „Rund um Athen“.
 
 ## Ziel des Kapitels
 
-Der Skipper kann die Kanaldurchfahrt anmelden und die Strecke durch den Golf planen.
+Der Skipper kann die Strecke durch den Golf planen und die Kanaldurchfahrt anmelden.
 
 ## Vorlage
 
@@ -16,10 +16,10 @@ Pub. 132, Sektor 7 (östlicher Teil). Änderungsanfällige Angaben werden nachre
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 11.1 | Der Kanal von Korinth | `planned` |
-| 11.2 | Korinth und Loutraki | `planned` |
-| 11.3 | Itea und Galaxidi | `planned` |
-| 11.4 | Nafpaktos | `planned` |
+| 9.1 | Nafpaktos | `planned` |
+| 9.2 | Itea und Galaxidi | `planned` |
+| 9.3 | Korinth und Loutraki | `planned` |
+| 9.4 | Der Kanal von Korinth | `planned` |
 
 ## Kapitelstatus
 
