@@ -1,7 +1,7 @@
-upstream: ploeffler/GhostWriter@v1.8.1
-version: 1.8.1
-commit: 0d88152c12630c04229f6359d390421edea19848
-updated_at: '2026-12-02T08:17:32Z'
+upstream: ploeffler/GhostWriter@v1.8.3
+version: 1.8.3
+commit: 2488a9ae54190413dcf664ba93b68cabe6c79c38
+updated_at: '2026-12-02T21:43:15Z'
 skipped_workflows:
 - .github/workflows/analyse.yml
 - .github/workflows/cleanup.yml
