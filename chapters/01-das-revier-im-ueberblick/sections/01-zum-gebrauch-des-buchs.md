@@ -2,10 +2,10 @@
 id: sec-01-01-zum-gebrauch-des-buchs
 number: "1.1"
 title: "Zum Gebrauch des Buchs"
-status: planned
+status: writing
 fact_check: requested   # disabled | optional | requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -25,4 +25,31 @@ Werden in separaten Laufdateien dokumentiert.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Dieser Band folgt der italienischen Westküste von Norden nach Süden. Er setzt südlich des Monte Argentario an der Grenze zwischen Toskana und Latium ein, führt an der flachen Küste Latiums über Civitavecchia und die Tibermündung nach Anzio und weiter zu Capo Circeo, den Pontinischen Inseln und dem Golf von Gaeta. Es folgen der Golf von Neapel mit Ischia, Procida und Capri, die Amalfiküste, Salerno und der Cilento, dann der Golf von Policastro und die tyrrhenische Küste Kalabriens. Der Band endet auf der kalabrischen Seite der Straße von Messina und an der Südspitze bei Capo Spartivento. Kapitel 1 bündelt, was auf der ganzen Strecke gilt.
+
+Die Toskana mit Elba und dem Monte Argentario steht im Band „Ligurien und Toskana“, die sizilianische Seite der Straße von Messina im Band „Sizilien und Malta“.
+
+### Grundlage und Stand
+
+Als Vorlage dient Sektor 13 des US-Seehandbuchs Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 15. Auflage 2011, herausgegeben von der National Geospatial-Intelligence Agency (NGA). Die Leuchtfeuer stammen aus deren Leuchtfeuerverzeichnis Pub. 113, Ausgabe 2011, berichtigt bis zum 27. August 2011.
+
+Die Vorlage beschreibt Häfen und Ansteuerungen aus der Sicht der Berufsschifffahrt. Für Yachthäfen, Ankerplätze und Bojenfelder stützt sich das Buch auf eigene Recherche mit Quellenangabe.
+
+Was nur aus den Vorlagen von 2011 stammt, ist mit „Stand 2011“ gekennzeichnet. Angaben, die nachweislich veralten können oder in der Vorlage fehlen, tragen bis zur Bestätigung einen Prüfvermerk „Quelle prüfen“.
+
+### Angaben im Text
+
+- Kurse und Peilungen: rechtweisend, dreistellig in Grad.
+- Windrichtung: woher der Wind kommt; Stromrichtung: wohin das Wasser setzt.
+- Entfernungen in Seemeilen (sm), Tiefen und Höhen in Metern, Tiefen auf Kartennull.
+- Positionen in Grad und Minuten geografischer Breite und Länge.
+- Ortsnamen italienisch, deutsche Namen beim ersten Auftreten in Klammern, etwa Napoli (Neapel).
+
+### Grenzen
+
+Leuchtfeuer nennt das Buch nur, soweit sie zur Ansteuerung gehören; vollständige Angaben mit Sektoren enthält das Leuchtfeuerverzeichnis. Das Buch tritt nicht an die Stelle amtlicher Seekarten, der Nachrichten für Seefahrer oder der Verordnungen der Hafenbehörden. Für die sichere Führung des Schiffs bleibt der Skipper verantwortlich.
+
+### Quellen
+
+- NGA, Pub. 131, Sailing Directions (Enroute) Western Mediterranean, 15. Aufl. 2011, Sektor 13.
+- NGA, Pub. 113, List of Lights, Radio Aids and Fog Signals, Ausgabe 2011 (Stand 27.8.2011), Sektion 7.
