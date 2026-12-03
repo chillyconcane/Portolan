@@ -27,7 +27,7 @@ Werden in separaten Laufdateien dokumentiert.
 
 ### Gezeiten und Wasserstand
 
-Um Korsika spielt die Gezeit für die Navigation keine Rolle; der Tidenhub ist nach der Vorlage zu vernachlässigen. In Bastia und Ajaccio hängt der Wasserstand fast nur vom Wind ab: Länger anhaltender Starkwind kann ihn spürbar heben oder senken (Stand 2011).
+Für Bastia und Ajaccio beschreibt die Vorlage Wasserstandsschwankungen vor allem als Folge des Windes. Länger anhaltender Starkwind kann den Pegel merklich heben oder senken. Der Tidenhub um Korsika ist dagegen so gering, dass die Gezeit für die Navigation keine Rolle spielt (Stand 2011).
 
 ### Strom an den Küsten
 
@@ -60,6 +60,6 @@ Bei Westwind laufen Wind und Strom gemeinsam nach Osten. Wer gegen den Wind nach
 
 Typische Wellenhöhen bei Mistral und Libeccio an der Westküste und in der Straße von Bonifacio sind nicht ermittelt. Die aktuelle Seegangsvorhersage enthalten die Bulletins von Météo-France für Korsika und die Seegebiete Corse und Maddalena (siehe Abschnitt 1.4).
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), Sektor 11: 11.1 (Tides—Currents), 11.3 (Sainte-Marie), 11.5 (Bastia), 11.16 (Straße von Bonifacio, Tides—Currents), 11.23 (Propriano), 11.26 (Golfe d’Ajaccio), 11.36 bis 11.41 (Calvi, L’Île-Rousse, Golfe de Saint-Florent).
