@@ -1,0 +1,24 @@
+{
+  "book_branch": "buch/ionisches-meer",
+  "status": "approved-design-draft",
+  "print_ready": false,
+  "native_front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "full_preview": "cover/umschlag-vorschau.png",
+  "master": "SVG files contain editable text; embedded logo remains raster",
+  "media_source": "site/portolan-media/assets/ionisches-meer on main",
+  "approval": "quellen/gebietsskizze-20261204/bildfreigabe.json",
+  "references": [
+    {
+      "id": "ref-img-gebietsskizze-ionisches-meer-skizzenstil-2026-12",
+      "file": "reference-images/ref-img-gebietsskizze-ionisches-meer-skizzenstil-2026-12.png",
+      "sha256": "ba02549a6b4eaaea673a70b5206bba893a57f386a6b8946ebec35ea8617f90e5"
+    },
+    {
+      "id": "ref-img-cover-ionisches-meer-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-ionisches-meer-portolan-2026-12-04.png",
+      "sha256": "7a2a3f8780e744eb752f25263f76544c1174e34e46e5566ba5069ade467baf33"
+    }
+  ]
+}
