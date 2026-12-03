@@ -56,7 +56,7 @@ Die Hafenbehörde Poreč verwaltet die Häfen Poreč, Vrsar, Funtana und Červar
 
 [QUELLE PRÜFEN: Ankerplätze und Bojenfelder zwischen Poreč und Limski kanal]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), 20.15 und 20.16.
 - Recherche 27.11.2026 (Lauf run-001): PredictWind, CruisersWiki (Marina Funtana, Marina Vrsar), ADAC Skipper-Portal.
