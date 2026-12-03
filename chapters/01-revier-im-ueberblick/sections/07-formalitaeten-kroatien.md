@@ -77,7 +77,7 @@ Die Änderung von 2026 brachte außerdem neue Regeln für einzelne Fahrwasser: I
 
 Die Vorlage nennt einzelne Fahrverbote, etwa für Fahrzeuge über 500 BRZ und mit gefährlichen Stoffen im Koločepski kanal sowie Sperrzonen von 300 bis 500 m vor einzelnen Kaps und Inseln. Sie sind bei den jeweiligen Küstenabschnitten aufgeführt.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 9.1 und 10.1, Pilotage und Regulations; 10.2 ff., Caution.
 - Recherche 27.11.2026 (Lauf run-001): yacht.de (2025), noonsite, SeaHelp, bebluesailing, SuperyachtNews.
