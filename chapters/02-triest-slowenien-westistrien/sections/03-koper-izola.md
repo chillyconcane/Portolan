@@ -58,7 +58,7 @@ Nach der Vorlage melden alle Schiffe, die slowenische Häfen anlaufen, ihre Anku
 
 [QUELLE PRÜFEN: Einklarieren für Yachten von außerhalb des Schengen-Raums; ob die Voranmeldung nach der Vorlage für Sportboote gilt]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), 20.22 und 20.23.
 - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Koper, Marina Izola), noonsite, dockwalk, Republik Slowenien (Koper VTS, Obvestila za pomorščake 2026), adriaports (2026).
