@@ -55,7 +55,7 @@ Entlang der Küste zwischen Rt Oštro und Hridi Grebeni liegt ein Seekabel.
 
 ![](bild:img-07-02-cavtat-hafenplan)
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 9.26, 9.27 und 9.30.
 - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Cavtat), noonsite, TZ Dubrovnik.
