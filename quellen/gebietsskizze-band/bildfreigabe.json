@@ -1,0 +1,16 @@
+{
+  "image_id": "ref-img-gebietsskizze-lykien-und-zypern",
+  "image_sha256": "c3ff5475e2d0944f374ed2915436e108ba919eeb02bf9ca8293582d366944cae",
+  "book_branch": "buch/lykien-und-zypern",
+  "status": "approved",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "approved_at": "2026-12-03T14:11:48+01:00",
+  "reviewed_book_commit": "12b2b4c37b50e0d1db94139a9424981cd5d64a4d",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170382848
+  },
+  "owner_review_url": "https://github.com/chillyconcane/Portolan/pull/133#pullrequestreview-6170382848",
+  "confirmation": "Ausdrückliche Bildfreigabe des Benutzers für die 21 Gebietsskizzen; nach Prüfung der Bevollmächtigungen erneuert: dann geht das jetzt."
+}
