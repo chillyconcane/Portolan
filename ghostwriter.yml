@@ -231,6 +231,7 @@ structure:
       path: chapters/07-menorca/sections/05-die-suedkueste.md
 
 public:
+  show: true
   site: true
   search: true
   feedback: "off"
