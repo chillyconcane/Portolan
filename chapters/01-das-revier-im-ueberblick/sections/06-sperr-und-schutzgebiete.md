@@ -53,7 +53,7 @@ Auch an der Festlandküste stehen die Seegraswiesen aus Posidonia oceanica unter
 - Rund 22 sm östlich von Cabo Tortosa steht eine Ölförderanlage (Afortunada), um die Sperrbereiche gelten (Stand 2011). Ob sie noch steht, wurde nicht ermittelt. Die Förderplattform Casablanca rund 44 km vor Tarragona hat die Ölförderung im Juni 2021 eingestellt und soll später stillgelegt werden.
 - Vor Tarragona und anderen Industriehäfen liegen Ankerverbotsgebiete über Rohrleitungen; ihre Grenzen stehen in der Seekarte.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), 3.2 (Columbretes, Afortunada), 3.3 (Cabo de Palos, Islas Hormigas), 3.5 (Tabarca), 3.12 (Cabo de San Antonio), 3.25 (Sperrgebiet), Tarragona, Caution; 3.44 (Illes Medes) (Sektor 3).
 - MAPA, Reserva marina de las Islas Columbretes, Características und Información de interés (Stand 3.6.2025): https://www.mapa.gob.es/es/pesca/temas/proteccion-recursos-pesqueros/reservas-marinas-de-espana/islas-columbretes/
