@@ -47,6 +47,6 @@ Die kleine Stadt Shëngjin (41°49'N, 19°36'E) liegt an der Westseite einer kle
 
 [QUELLE PRÜFEN: Shëngjin als Einklarierungshafen für Yachten, Liegeplätze, Lezhë]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 9.1, 9.10 und 9.11.
