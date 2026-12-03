@@ -47,8 +47,8 @@ Verbindliche Gestaltungsreferenz ist die vom Benutzer bestätigte zweite Baleare
 
 Die Referenz ist ein Gestaltungsentwurf, keine fertige Druckvorlage und kein freigegebenes Cover eines Buchbranchs. Aufträge für alle 21 Bände stehen in [Auftragsqueue #265](https://github.com/chillyconcane/Portolan/issues/265).
 
-## Logo – Entwurf
+## Portolan-Logo
 
-`logo.svg` ersetzt über den vorgesehenen GhostWriter-Logo-Slot die generische Feder. Ein kompaktes P in Ultramarin, dessen Bogen an eine Küstenbucht erinnert, erhält einen himbeerroten Ortspunkt. Zusammen mit der aufrechten Serifenschrift-Wortmarke „Portolan“ entsteht das Website-Logo. Das Zeichen allein dient als Favicon. Transparenter Hintergrund, keine Schatten, keine zusätzlichen Farben; die Wortmarke bleibt echter Text.
+Bestätigte Fassung: `logo.png`. Modernes rundes Emblem mit einfachem ultramarinblauem Ring, serifenlosem Schriftzug „PORTOLAN“, vereinfachter blauer Mittelmeerkontur und großem himbeerrotem Anker davor. Kein Tauwerkrand, keine Sterne und keine klassischen Wappenzusätze. Farben und kühler heller Hintergrund passen zur Website. Referenz ist die vom Benutzer mit „passt“ bestätigte reduzierte Marine-Emblem-Fassung.
 
-Die SVG-Datei ist frei skalierbar. Der Austausch erfolgt bevorzugt durch `site/logo.svg`; CSS regelt Größe, Abstand und bei Bedarf alternative Darstellungen. Bei monochromer Wiedergabe beide Flächen in derselben Tintenfarbe setzen. Dies ist ein prüfbarer Logoentwurf, keine Aussage über Markenrechte oder eine bereits erteilte Produktionsfreigabe.
+Die PNG-Datei nutzt den vorgesehenen `site/logo.*`-Slot und dient auch als Favicon. CSS regelt Größe und Abstand. Diese Fassung ist ein Rasterbild; sie wird nicht als skalierbare Vektordatei ausgegeben. Für hochwertige Druckausgaben ist eine saubere Vektor-Reinzeichnung nach dieser Referenz anzufertigen. Vorherige Entwürfe mit P-Monogramm oder Tauwerkrand sind nicht die gültige Logoreferenz.
