@@ -31,6 +31,15 @@ Was westlich von Toulon liegt, vom Cap Sicié bis zur spanischen Grenze, steht i
 
 ### Grundlage
 
+
+Für Toulon, die Riviera und Monaco steht Pub. 131 in einer neueren Ausgabe zum Abgleich bereit.
+
+Vorliegende Abgleichsausgabe:
+- NGA, Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, berichtigt bis 5. Juli 2025 [@src-nga-pub131-2025, Preface, S. II].
+
+Die bisherigen Einzelangaben sind damit noch nicht vollständig neu geprüft. Ältere Fundstellen und der Vermerk „Stand 2011“ behalten ihre Bedeutung, bis die betreffende Angabe mit neuerer Quelle abgeglichen ist. Die hier verwendete *List of Lights*, Pub. 113, bleibt die Ausgabe 2011.
+
+**Bisherige Textgrundlage:**
 Die Gliederung und viele Einzelangaben stützen sich auf zwei Werke der US-amerikanischen National Geospatial-Intelligence Agency (NGA) aus dem Jahr 2011:
 
 - Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 15. Auflage, Sektor 9, der die französische Küste vom Cap Cerbère bis zum Ruisseau Saint-Louis an der italienischen Grenze behandelt;
