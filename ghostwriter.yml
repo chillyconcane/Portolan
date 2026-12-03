@@ -69,7 +69,7 @@ ai_providers:
 workflow:
   current_phase: "writing"
   current_chapter_id: ch-01-revier-im-ueberblick
-  current_section_id: sec-01-01-gebrauch-des-buchs
+  current_section_id: sec-01-02-bora
   require_section_writing_approval: true
   require_section_approval: true
   require_chapter_approval: true
