@@ -1,0 +1,16 @@
+{
+  "image_id": "ref-img-gebietsskizze-ionisches-meer",
+  "image_sha256": "ac49b03a418a9b2ff913fcf7aa27ae5ebe67a5b44e51bcd81c03749abd871e0b",
+  "book_branch": "buch/ionisches-meer",
+  "status": "approved",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "approved_at": "2026-12-03T14:11:36+01:00",
+  "reviewed_book_commit": "b66874812118d570444ef139aded0b2cb0b42bd7",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170381704
+  },
+  "owner_review_url": "https://github.com/chillyconcane/Portolan/pull/133#pullrequestreview-6170381704",
+  "confirmation": "Ausdrückliche Bildfreigabe des Benutzers für die 21 Gebietsskizzen; nach Prüfung der Bevollmächtigungen erneuert: dann geht das jetzt."
+}
