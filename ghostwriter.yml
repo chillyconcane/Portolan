@@ -328,3 +328,6 @@ structure:
 # Quellenverzeichnis (#789): Zitate [@src-…] im Manuskript werden im Buchsatz zu Fußnoten
 sources:
   enabled: true
+
+public:
+  show: true
