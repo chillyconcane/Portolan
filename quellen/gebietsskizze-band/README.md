@@ -20,7 +20,7 @@ Abfragen (vor Auswahl des bandspezifischen Ausschnitts):
 ```
 
 `kuestenlinien.geojson` enthält die vereinfachten OSM-Landpolygone im Kartenrahmen, zugeschnitten und mit der Datensatz-Nummer des Ursprungspakets; `orte.json` die ausgewählten OSM-Originalobjekte samt IDs, Namen und Koordinaten. Ortsmarkierungen verwenden ausschließlich diese abgefragten Koordinaten.
-`gebietsskizze.svg` ist die Vektorquelle, `gebietsskizze.png` die Buchzuordnung als projektweites Bild (Rolle `book_image`, Zustand `stored`). Keine automatische Bildfreigabe und kein Manuskripteinbau.
+`gebietsskizze.svg` ist die Vektorquelle, `gebietsskizze.png` die Buchzuordnung als projektweites Bild (Rolle `book_image`, Zustand `approved`). Keine automatische Bildfreigabe und kein Manuskripteinbau.
 
 ## Lizenz und Grenzen
 
@@ -30,3 +30,7 @@ Gemeinschaftsdaten, nicht amtlich, möglicherweise unvollständig. Keine Tiefen,
 Zusätzliche kleinere Orte: Datenstand 2026-12-03T12:34:51Z; vollständige Abfrage in `kleinere-orte.overpassql`. Grundabfrage in `orte.overpassql`.
 
 Bildzuordnung: `reference-images/ref-img-gebietsskizze-cote-d-azur.yml`, Bilddatei `reference-images/ref-img-gebietsskizze-cote-d-azur.png`; Projektzuordnung `buch/cote-d-azur`. SHA-256 der PNG-Datei: `87e1dc29d5ac1c985bdd4d4859c0d5ec09ab5ac3808fae55ecfd705fb3c14ed5`.
+
+## Persönliche Bildfreigabe
+
+Die unveränderte Gebietsskizze wurde ausdrücklich freigegeben. Konto, Zeitpunkt, Bildprüfsumme, geprüfter Buchstand und persönlich verifizierter Bevollmächtigungsnachweis sind in `bildfreigabe.json` dokumentiert. Dies ist keine Manuskriptplatzierung und kein persönlicher Inhaltsnachweis für eine veröffentlichbare Auflage.
