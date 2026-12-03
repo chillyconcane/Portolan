@@ -32,20 +32,7 @@ Der Stil ist bewusst hell; die dunkle Systemeinstellung ändert die Papierfarben
 
 ## Bandcover
 
-Verbindliche Gestaltungsreferenz ist die vom Benutzer bestätigte zweite Balearen-Fassung: `assets/balearen-cover-stilreferenz.png`. Die Zustimmung gilt dem Stil; Produktionsdateien werden je Band geprüft und freigegeben.
-
-- Hochformat mit einem gemeinsamen linksbündigen Satzspiegel und großzügigen Rändern; Titel, Untertitel und Bildfeld folgen derselben linken Kante.
-- Oben die kleine Serifenschrift-Wortmarke „Portolan“ in Ultramarin, darunter eine einzelne feine graue Trennlinie.
-- Viel freier Raum zwischen Wortmarke und Titelblock. Kleine serifenlose Kategoriezeile „REVIERFÜHRER MITTELMEER“ in Himbeerrot.
-- Großer, leicht kursiver Serifentitel in Graphit, Georgia oder vergleichbar. Untertitel deutlich kleiner, aufrecht und serifenlos. Titel und Untertitel aus den tatsächlichen Buchdaten übernehmen; lange Namen sinnvoll umbrechen.
-- Kühles Weiß `#F6F7FC`, Graphit `#20283B`, Ultramarin `#2449B5`, Himbeerrot `#B22E62`. Die warme Ocker-/Graphitpalette der Skizze darf bewusst davon abweichen.
-- In der unteren Hälfte ein eigenes rechteckiges, warmes Bildfeld mit einer zum Band passenden geografisch geprüften Gebietsskizze. Wichtige Insel-/Gebietsnamen direkt aufnehmen. Keine zweite große Titelzeile im Bildfeld; keine Bildbeschneidung, die zum Band gehörende Gebiete unterschlägt.
-- Kleine OSM-Attribution unter dem Bildfeld. Quellen und Lizenz dokumentieren; alle für Navigation ungeeigneten Darstellungen entsprechend kennzeichnen.
-- Keine zentrierte Gesamtkomposition, Zierlinien mit Punkten, dekorativen Kompassrosen, Schatten oder erfundenen Autoren-, Verlags- und Auflagenangaben.
-- Cover bilden die Website-Gestaltung im Buchformat ab. Eine Gebietsskizze ist nicht automatisch ein Cover. Druckdaten erst nach Festlegung von Endformat, Beschnitt und gegebenenfalls Rückenbreite erzeugen.
-- Lesbarkeit auch als kleines Vorschaubild, korrekte Schreibweisen, Insel-/Küstenlage und Lizenzangaben je Band prüfen. KI-generierte Geografie nicht ungeprüft verwenden; möglichst die geprüften OSM-Vektordaten als Bildgrundlage einsetzen.
-
-Die Referenz ist ein Gestaltungsentwurf, keine fertige Druckvorlage und kein freigegebenes Cover eines Buchbranchs. Aufträge für alle 21 Bände stehen in [Auftragsqueue #265](https://github.com/chillyconcane/Portolan/issues/265).
+Das vollständige verbindliche [Coverregelwerk](COVERREGELWERK.md) beschreibt Vorderseite, Rücken, Rückseite und ihr Zusammenspiel samt bestätigten Referenzen. Es gilt für alle 21 Bände. Aufträge: [Queue #265](https://github.com/chillyconcane/Portolan/issues/265).
 
 ## Portolan-Logo
 
