@@ -1,0 +1,31 @@
+{
+  "book_branch": "buch/tunesien-und-libyen",
+  "reviewed_book_commit": "d9617e4003f4d5861ba300f904be3066c8d04246",
+  "approved_at": "2026-12-04T00:30:22+01:00",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170385952
+  },
+  "confirmation": "Alle 42 als Buchbilder freigeben – ausdrückliche Antwort im Chat am 04.12.2026 auf die vorgelegte vollständige Medienübersicht. Keine Druckfreigabe.",
+  "images": [
+    {
+      "id": "ref-img-gebietsskizze-tunesien-und-libyen-skizzenstil-20",
+      "file": "reference-images/ref-img-gebietsskizze-tunesien-und-libyen-skizzenstil-20.png",
+      "sha256": "470401d646c052e9085a952bd6c10a7946631876e703f3e61c8871b6f9b3d0db"
+    },
+    {
+      "id": "ref-img-cover-tunesien-und-libyen-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-tunesien-und-libyen-portolan-2026-12-04.png",
+      "sha256": "d6b710eeccff9ac7b02b375c886d7313d42f5a039f570777b374da7206de7a1b"
+    }
+  ],
+  "cover_components": {
+    "front.png": "d6b710eeccff9ac7b02b375c886d7313d42f5a039f570777b374da7206de7a1b",
+    "back.png": "6526cc78624d19acd0bd18f6a309520dde95cf7c3457a0dbb4fd467923991fe3",
+    "spine.png": "f0c45b915ec163e9c802a320f567864987f07e082df72c9eb4a871bd922059bd",
+    "umschlag-vorschau.png": "da9a8b5f60357456eef41ea7b4d2cca7056b106941d5327ce1fbe2c39b440e13"
+  },
+  "print_ready": false
+}
