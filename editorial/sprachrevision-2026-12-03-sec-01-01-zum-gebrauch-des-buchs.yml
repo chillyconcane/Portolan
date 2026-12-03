@@ -1,0 +1,9 @@
+bericht: editorial/sprachrevision-2026-12-03-sec-01-01-zum-gebrauch-des-buchs.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-zum-gebrauch-des-buchs
+  schweregrad: mittel
+  art: sprache
+  befund: Prüfstatus als notwendige Serienmetadaten gekennzeichnet, keine Scheineindeutigkeit über Aktualität
+  richtung: Auf Grundlage des ausdrücklichen Überarbeitungsauftrags umgesetzt; fachliche Werte und Quellenbindungen erhalten.
+  status: erledigt
