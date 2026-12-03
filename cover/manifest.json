@@ -1,0 +1,24 @@
+{
+  "book_branch": "buch/lykien-und-zypern",
+  "status": "approved-design-draft",
+  "print_ready": false,
+  "native_front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "full_preview": "cover/umschlag-vorschau.png",
+  "master": "SVG files contain editable text; embedded logo remains raster",
+  "media_source": "site/portolan-media/assets/lykien-und-zypern on main",
+  "approval": "quellen/gebietsskizze-20261204/bildfreigabe.json",
+  "references": [
+    {
+      "id": "ref-img-gebietsskizze-lykien-und-zypern-skizzenstil-2026",
+      "file": "reference-images/ref-img-gebietsskizze-lykien-und-zypern-skizzenstil-2026.png",
+      "sha256": "9b22222b27ceb6ae45954315ad78c94b3414c0a99aef67150108a6b961c57009"
+    },
+    {
+      "id": "ref-img-cover-lykien-und-zypern-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-lykien-und-zypern-portolan-2026-12-04.png",
+      "sha256": "d999526e5313ef1c9617b735f3bcd40d27b2b84cbe8a6d144369d8785d42f59d"
+    }
+  ]
+}
