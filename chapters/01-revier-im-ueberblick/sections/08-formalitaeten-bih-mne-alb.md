@@ -52,7 +52,7 @@ Heute läuft eine Yacht einen Einklarierungshafen an: Shëngjin, Durrës, Vlorë
 
 Neuere Quellen bestätigen, dass die Gefahr nicht überall beseitigt ist. Rund um die Insel Sazan vor der Bucht von Vlorë nennt der albanische Generalstab vier Gefahrenzonen mit Munitionsresten; an der Westküste der Insel liegt auf 5 bis 30 m Tiefe eine Fläche von etwa 5000 m², die nie geräumt wurde (Reporter.al, Mai 2026). Gebiete, die als Minenfelder markiert sind, gelten als weitgehend geräumt, zum Ankern aber weiter als ungeeignet (noonsite, ohne Datum). In Montenegro wurde die Bucht von Kotor zwischen 2002 und 2012 von Unterwasser-Kampfmitteln geräumt; vor der Küste liegen weiter Reste aus dem Zweiten Weltkrieg (ITF, ohne Datum). Vor Albanien deshalb nur auf ausgewiesenen Ankerplätzen und in Häfen ankern und im Bereich Sazan und Vlorë den Seekarten und den Nachrichten für Seefahrer folgen.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 9.1, Regulations und Caution; Sektor 9, Durrës und Gjiri i Vlorës, Caution.
 - NGA, Pub. 131 (2011), 20.1, Caution.
