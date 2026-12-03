@@ -324,14 +324,14 @@
       "auto_merge": false,
       "pending": 1,
       "open_pulls": {
-        "total": 2,
+        "total": 1,
         "changes": 1,
         "chat": 0,
         "claude": 0,
-        "other": 1
+        "other": 0
       },
-      "updated_at": "2026-12-03T16:40:56Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.8.7 (c585e60)",
+      "updated_at": "2026-12-04T00:35:58+01:00",
+      "last_commit": "Merge pull request #284 from chillyconcane/ghostwriter/buch/lykien-und-zypern-medien20261204",
       "editions": [],
       "last_edition": null,
       "series": "ser-portolan-tuerkei-zypern",
@@ -360,15 +360,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 0,
-        "other": 1
-      },
-      "updated_at": "2026-12-03T21:14:00+01:00",
-      "last_commit": "Abschnitt 1.6 in Marokko und Algerien überarbeitet",
+      "updated_at": "2026-12-04T00:36:09+01:00",
+      "last_commit": "Merge pull request #285 from chillyconcane/ghostwriter/buch/marokko-und-algerien-medien20261204",
       "editions": [],
       "last_edition": null,
       "series": "ser-portolan-maghreb",
@@ -398,11 +391,11 @@
       "auto_merge": false,
       "pending": 2,
       "open_pulls": {
-        "total": 1,
+        "total": 2,
         "changes": 1,
         "chat": 0,
         "claude": 0,
-        "other": 0
+        "other": 1
       },
       "updated_at": "2026-12-03T16:41:08Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.7 (c585e60)",
@@ -435,11 +428,11 @@
       "auto_merge": false,
       "pending": 1,
       "open_pulls": {
-        "total": 1,
+        "total": 2,
         "changes": 1,
         "chat": 0,
         "claude": 0,
-        "other": 0
+        "other": 1
       },
       "updated_at": "2026-12-03T21:14:13+01:00",
       "last_commit": "Abschnitt 1.6 in Provence und Golfe du Lion überarbeitet",
