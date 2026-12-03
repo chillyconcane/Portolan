@@ -21,7 +21,7 @@ Reihenfolge der Küstenabschnitte, Vorlage und Stand, Einheiten, Ortsnamen auf Z
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Auswertung von Pub. 132 und List of Lights (Stand 2011) am 2.12.2026; Fundstellen im Abschnitt „Quellen“. Offene Nachrecherchen sind im Text mit „QUELLE PRÜFEN“ markiert.
+Auswertung von Pub. 132 und List of Lights (Stand 2011) am 2.12.2026; Fundstellen im Abschnitt „Quellen“. Nachrecherche im Netz am 3.12.2026 (amtliche Stellen vorrangig, Revierportale zum Abgleich); was sich nicht belegen ließ, steht im Text als „nicht ermittelt“.
 
 ## Manuskript
 
@@ -33,7 +33,7 @@ Westlich der Rhodos-Straße, ab Alobi Burnu, setzt Band 1 dieser Reihe fort, *T�
 
 Ausgangspunkt ist das US-amerikanische Seehandbuch Pub. 132 der National Geospatial-Intelligence Agency (NGA), *Sailing Directions (Enroute) Eastern Mediterranean*, 13. Auflage 2011, mit Sektor 4 (Zypern) und Sektor 5 (türkische Südküste von der Kassab-Bucht bis Alobi Burnu). Ergänzend dient die *List of Lights* Pub. 113 derselben Behörde, Ausgabe 2011. Beide Werke sind für die Berufsschifffahrt gemacht. Marinas, kleine Häfen und Ankerbuchten fehlen dort meist und werden aus weiteren Quellen ergänzt.
 
-Gerade an dieser Küste sind seit 2011 viele Marinas neu entstanden oder gewachsen. Angaben, die nur aus der Vorlage stammen und noch keine neuere Bestätigung haben, tragen den Vermerk „Stand 2011“. Wo eine Nachprüfung noch aussteht, steht „QUELLE PRÜFEN“.
+Gerade an dieser Küste sind seit 2011 viele Marinas neu entstanden oder gewachsen. Angaben, die nur aus der Vorlage stammen und noch keine neuere Bestätigung haben, tragen den Vermerk „Stand 2011“. Neuere Angaben aus der Nachrecherche tragen Quelle und Stand; was sich nicht belegen ließ, ist als „nicht ermittelt“ gekennzeichnet.
 
 ### Einheiten und Richtungen
 

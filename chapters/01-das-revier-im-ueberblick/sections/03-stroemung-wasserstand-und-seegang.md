@@ -21,7 +21,7 @@ Weststrom an der Südküste, Strom um Zypern und bei Kap Andreas, geringe Gezeit
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Auswertung von Pub. 132 und List of Lights (Stand 2011) am 2.12.2026; Fundstellen im Abschnitt „Quellen“. Offene Nachrecherchen sind im Text mit „QUELLE PRÜFEN“ markiert.
+Auswertung von Pub. 132 und List of Lights (Stand 2011) am 2.12.2026; Fundstellen im Abschnitt „Quellen“. Nachrecherche im Netz am 3.12.2026 (amtliche Stellen vorrangig, Revierportale zum Abgleich); was sich nicht belegen ließ, steht im Text als „nicht ermittelt“.
 
 ## Manuskript
 

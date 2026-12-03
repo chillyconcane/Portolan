@@ -68,6 +68,13 @@ sources:
 
   # 2. Behörden und amtliche Stellen
   - {id: ktb-yacht, name: "Ministerium für Kultur und Tourismus der Türkei (ktb.gov.tr), Regeln für Yachten unter fremder Flagge, Yacht Registration Form (Transit Log)", kind: web, category: behoerde, authority: official, url: https://ktb.gov.tr/EN-99340/some-regulations-on-using-foreign-flagged-yachts-in-turkish-waters.html, used_in: {lykien-und-zypern: 1}}
+  - {id: mgm, name: "Türkischer Wetterdienst (Meteoroloji Genel Müdürlüğü, mgm.gov.tr), Broadcasts for Shipping", kind: web, category: wetter, authority: official, url: https://www.mgm.gov.tr, used_in: {lykien-und-zypern: 1}}
+  - {id: dom-cyprus, name: "Department of Meteorology, Republik Zypern, Seewetterbericht", kind: web, category: wetter, authority: official, url: https://www.dom.org.cy, used_in: {lykien-und-zypern: 1}}
+  - {id: dipae, name: "Hafenbehörden der Republik Zypern, Legal ports of entry in the Republic of Cyprus", kind: web, category: behoerde, authority: official, used_in: {lykien-und-zypern: 1}}
+  - {id: cyprus-mail, name: "Cyprus Mail", kind: web, category: presse, authority: supplementary, url: https://cyprus-mail.com, used_in: {lykien-und-zypern: 1}}
+  - {id: coe-bern, name: "Europarat, Berner Konvention, Akte 1995/6 (Lara-Toxeftra)", kind: web, category: schutzgebiet, authority: official, url: https://www.coe.int/en/web/bern-convention, used_in: {lykien-und-zypern: 1}}
+  - {id: hurriyet, name: "Hürriyet Daily News", kind: web, category: presse, authority: supplementary, url: https://www.hurriyetdailynews.com, used_in: {lykien-und-zypern: 1}}
+  - {id: yachting-mag, name: "Yachting Magazine", kind: web, category: presse, authority: supplementary, url: https://www.yachtingmagazine.com, used_in: {lykien-und-zypern: 1}}
   - {id: narodne-novine, name: "Narodne novine (Amtsblatt Kroatien), u. a. Pravilnik o sigurnosti pomorske plovidbe (NN 52/2025, Änderung NN 40/2026), Pravilnik o naknadi za sigurnost plovidbe (NN 116/2016)", kind: web, category: behoerde, authority: official, url: https://narodne-novine.nn.hr, used_in: {revier-adria: 2}}
   - {id: gov-si, name: "Republik Slowenien (gov.si), u. a. Seekarten und Obvestila za pomorščake", kind: web, category: behoerde, authority: official, url: https://www.gov.si, used_in: {revier-adria: 4}}
   - {id: luckauprava-losinj, name: "Hafenverwaltung Lošinj", kind: web, category: behoerde, authority: official, url: https://www.luckauprava-losinj.hr, used_in: {revier-adria: 1}}
@@ -113,7 +120,7 @@ sources:
 
   # 3. Revierportale, Wikis und Seglerdienste
   - {id: cruiserswiki, name: "CruisersWiki", kind: web, category: revierportal, authority: supplementary, url: https://www.cruiserswiki.org, used_in: {revier-adria: 48, lykien-und-zypern: 1}}
-  - {id: noonsite, name: "noonsite", kind: web, category: revierportal, authority: supplementary, url: https://www.noonsite.com, used_in: {revier-adria: 24, lykien-und-zypern: 1}}
+  - {id: noonsite, name: "noonsite", kind: web, category: revierportal, authority: supplementary, url: https://www.noonsite.com, used_in: {revier-adria: 24, lykien-und-zypern: 4}}
   - {id: adac-skipper, name: "ADAC Skipper-Portal", kind: web, category: revierportal, authority: supplementary, url: https://skipper.adac.de, used_in: {revier-adria: "14+1"}}
   - {id: predictwind, name: "PredictWind", kind: web, category: wetter, authority: supplementary, url: https://www.predictwind.com, used_in: {revier-adria: 14}}
   - {id: seahelp, name: "SeaHelp", kind: web, category: seglerdienst, authority: supplementary, url: https://www.sea-help.eu, used_in: {revier-adria: 11}}
@@ -125,9 +132,9 @@ sources:
   - {id: in-your-pocket, name: "In Your Pocket", kind: web, category: reise, authority: supplementary, url: https://www.inyourpocket.com, used_in: {revier-adria: 1}}
   - {id: sail-the-net, name: "sail-the-net", kind: web, category: revierportal, authority: supplementary, url: https://www.sail-the-net.com, used_in: {revier-adria: 1}}
   - {id: marinatips, name: "marinatips", kind: web, category: revierportal, authority: supplementary, url: https://www.marinatips.com, used_in: {revier-adria: "+2"}}
-  - {id: wikipedia, name: "Wikipedia", kind: web, category: wiki, authority: supplementary, url: https://www.wikipedia.org, terms: "CC BY-SA", used_in: {revier-adria: "1+2"}}
+  - {id: wikipedia, name: "Wikipedia", kind: web, category: wiki, authority: supplementary, url: https://www.wikipedia.org, terms: "CC BY-SA", used_in: {revier-adria: "1+2", lykien-und-zypern: 1}}
 
-  - {id: rya, name: "RYA, Country specific advice", kind: web, category: seglerdienst, authority: supplementary, url: https://www.rya.org.uk, used_in: {revier-adria: 2}}
+  - {id: rya, name: "RYA, Country specific advice", kind: web, category: seglerdienst, authority: supplementary, url: https://www.rya.org.uk, used_in: {revier-adria: 2, lykien-und-zypern: 1}}
   - {id: mailasail, name: "mailasail, Navtex-Sendepläne Europa und Mittelmeer", kind: web, category: wetter, authority: supplementary, url: https://weather.mailasail.com, note: "Stand April 2022", used_in: {revier-adria: 1}}
   - {id: roundrobinvela, name: "Round Robin, Guida rapida VHF nautico", kind: web, category: seglerdienst, authority: supplementary, url: https://www.roundrobinvela.com, used_in: {revier-adria: 1}}
   - {id: units-miramare, name: "Universität Triest, Lehrmaterial AMP Miramare", kind: web, category: schutzgebiet, authority: supplementary, url: https://moodle2.units.it, used_in: {revier-adria: 1}}
