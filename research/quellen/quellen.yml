@@ -88,7 +88,15 @@ sources:
   - {id: tax-fin-lex, name: "Tax-Fin-Lex (slowenische Rechtsdatenbank, nicht amtlich), u. a. Verordnung Landschaftspark Strunjan", kind: web, category: datenbank, authority: supplementary, url: https://tax-fin-lex.si, used_in: {revier-adria: 1}}
 
   # Spanien und Gibraltar
-  - {id: aemet, name: "AEMET (Wetterdienst Spanien), Guía de meteorología marítima und Información para zonas costeras", kind: web, category: wetter, authority: official, url: https://www.aemet.es, used_in: {spaniens-ostkueste: 2}}
+  - {id: aemet, name: "AEMET (Wetterdienst Spanien), Guía de meteorología marítima und Información para zonas costeras", kind: web, category: wetter, authority: official, url: https://www.aemet.es, used_in: {spaniens-ostkueste: 3}}
+  - {id: puertos-balizamiento-playas, name: "Puertos del Estado, Resolución de balizamiento de playas", kind: web, category: behoerde, authority: official, url: https://www.puertos.es/es-es/BibliotecaV2/playas.pdf, note: "Februar 2023", used_in: {spaniens-ostkueste: 1}}
+  - {id: capitania-malaga-normas, name: "Capitanía Marítima Málaga, Normas de navegación en zonas de baño", kind: web, category: behoerde, authority: official, url: https://transparencia.nerja.es/wp-content/uploads/2026/03/normas-2026-capitania-maritima.pdf, note: "Resolución 3.3.2026", used_in: {spaniens-ostkueste: 1}}
+  - {id: ihm-catalogo, name: "Instituto Hidrográfico de la Marina, Catálogo de cartas náuticas", kind: web, category: seekarte, authority: official, url: https://publicaciones.defensa.gob.es, note: "Ausgabe 2023", used_in: {spaniens-ostkueste: 1}}
+  - {id: ports-de-balears, name: "Ports de Balears, Navegación segura y sostenible", kind: web, category: behoerde, authority: official, url: https://www.portsdebalears.com, note: "August 2022", used_in: {spaniens-ostkueste: 1}}
+  - {id: mapa-reservas-marinas, name: "MAPA, Reservas marinas de España", kind: web, category: schutzgebiet, authority: official, url: https://www.mapa.gob.es/es/pesca/temas/proteccion-recursos-pesqueros/reservas-marinas-de-espana/, note: "Seiten Stand 3.6.2025", used_in: {spaniens-ostkueste: 1}}
+  - {id: boe, name: "BOE (Boletín Oficial del Estado)", kind: web, category: behoerde, authority: official, url: https://www.boe.es, used_in: {spaniens-ostkueste: 1}}
+  - {id: gva-decreto-64-2022, name: "Generalitat Valenciana, Decreto 64/2022 Seegraswiesen", kind: web, category: schutzgebiet, authority: official, url: https://dogv.gva.es, used_in: {spaniens-ostkueste: 1}}
+  - {id: catalannews, name: "Catalan News", kind: web, category: presse, authority: supplementary, url: https://www.catalannews.com, used_in: {spaniens-ostkueste: 1}}
 
   # 2. Nationalparks und Naturparks
   - {id: pp-telascica, name: "Naturpark Telašćica", kind: web, category: schutzgebiet, authority: official, url: https://www.pp-telascica.hr, used_in: {revier-adria: 1}}
@@ -127,10 +135,10 @@ sources:
   - {id: in-your-pocket, name: "In Your Pocket", kind: web, category: reise, authority: supplementary, url: https://www.inyourpocket.com, used_in: {revier-adria: 1}}
   - {id: sail-the-net, name: "sail-the-net", kind: web, category: revierportal, authority: supplementary, url: https://www.sail-the-net.com, used_in: {revier-adria: 1}}
   - {id: marinatips, name: "marinatips", kind: web, category: revierportal, authority: supplementary, url: https://www.marinatips.com, used_in: {revier-adria: "+2"}}
-  - {id: wikipedia, name: "Wikipedia", kind: web, category: wiki, authority: supplementary, url: https://www.wikipedia.org, terms: "CC BY-SA", used_in: {revier-adria: "1+2"}}
+  - {id: wikipedia, name: "Wikipedia", kind: web, category: wiki, authority: supplementary, url: https://www.wikipedia.org, terms: "CC BY-SA", used_in: {revier-adria: "1+2", spaniens-ostkueste: 1}}
 
   - {id: rya, name: "RYA, Country specific advice", kind: web, category: seglerdienst, authority: supplementary, url: https://www.rya.org.uk, used_in: {revier-adria: 2, spaniens-ostkueste: 1}}
-  - {id: mailasail, name: "mailasail, Navtex-Sendepläne Europa und Mittelmeer", kind: web, category: wetter, authority: supplementary, url: https://weather.mailasail.com, note: "Stand April 2022", used_in: {revier-adria: 1}}
+  - {id: mailasail, name: "mailasail, Navtex-Sendepläne Europa und Mittelmeer", kind: web, category: wetter, authority: supplementary, url: https://weather.mailasail.com, note: "Stand April 2022", used_in: {revier-adria: 1, spaniens-ostkueste: 1}}
   - {id: roundrobinvela, name: "Round Robin, Guida rapida VHF nautico", kind: web, category: seglerdienst, authority: supplementary, url: https://www.roundrobinvela.com, used_in: {revier-adria: 1}}
   - {id: units-miramare, name: "Universität Triest, Lehrmaterial AMP Miramare", kind: web, category: schutzgebiet, authority: supplementary, url: https://moodle2.units.it, used_in: {revier-adria: 1}}
 
