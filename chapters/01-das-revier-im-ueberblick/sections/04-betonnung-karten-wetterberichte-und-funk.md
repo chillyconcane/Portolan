@@ -73,7 +73,7 @@ Für Notfälle auf See ist Salvamento Marítimo zuständig. Die AEMET nennt an d
 
 Häfen und Marinas rufen auf UKW Kanal 9 oder auf einem eigenen Kanal; die Angaben stehen in den Hafenkapiteln.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 113, List of Lights (2011), Spain—Mediterranean Sea, Nr. 4600, 4652, 5300, 5312, 5360, 5504, 5516, 5598, 5632, 5752, 5940, 5988.
 - NGA, Pub. 131 (2011), 2.1 (Leitungen und Wracks); 3.3, 3.5 und 3.44 (Meeresschutzgebiete) (Sektoren 2 und 3).
