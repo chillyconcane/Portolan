@@ -1,0 +1,140 @@
+{
+  "issue": 265,
+  "package": 6,
+  "task_count": 7,
+  "tasks": [
+    {
+      "task": "cover",
+      "book_branch": "buch/sardinien",
+      "source_commit": "d38dccd077e91e15b8466d477f9c395706d98f2d",
+      "title": "Sardinien",
+      "status": "generated-and-visually-reviewed",
+      "print_ready": false,
+      "files": {
+        "site/portolan-media/assets/sardinien/front.png": "5936ff1b03060ba363638bc90a2f0384d482f83aa8c374dc1beae9c742a5b66f",
+        "site/portolan-media/assets/sardinien/front.svg": "9fcf7f46b9d54f613285ff585e4307cc8fe7411dcf51080e9e7139b3f144edd0",
+        "site/portolan-media/assets/sardinien/back.png": "d6fd632ff750d3b6bdde84cf93a07f07a0a0f5eeef4cfd20c0b36e275acff3e4",
+        "site/portolan-media/assets/sardinien/back.svg": "563a83fe89da00a3eb67a6fef5ea3251bde196fbc7a011d2fb275f9ae6184a9c",
+        "site/portolan-media/assets/sardinien/spine.png": "c3965fa795e4ee5d5ab88c63ed4ed6574acce420138f96aba8ff2e118efa1e6b",
+        "site/portolan-media/assets/sardinien/spine.svg": "819022b9530b145875f98b935a5e9d5e33e8a30008989a9db69494a835408a6a",
+        "site/portolan-media/assets/sardinien/umschlag-vorschau.png": "fa404a588a736b4aaf01fb949fdec17eb4b3439337078dadd4d82e9e6a173d22",
+        "site/portolan-media/assets/sardinien/rueckseitentext.md": "f03d0d92b9710c36babf020df76adc3c080e3877f27648fe1cb7751e4f7a5307",
+        "site/portolan-media/assets/sardinien/README.md": "fe656139e2058fbc3204abf285355d9babc7d3d24f29fdecbbd4633119553379"
+      }
+    },
+    {
+      "task": "cover",
+      "book_branch": "buch/sizilien-und-malta",
+      "source_commit": "2bd5c3598fb8b9bb1db20f1fd8828f2429cd5b9b",
+      "title": "Sizilien und Malta",
+      "status": "generated-and-visually-reviewed",
+      "print_ready": false,
+      "files": {
+        "site/portolan-media/assets/sizilien-und-malta/front.png": "555d8bc920cb443ba3e073d546909857413a1aa5d27d11e8ff51211a9cdd666f",
+        "site/portolan-media/assets/sizilien-und-malta/front.svg": "d4b81f50b2896669f7b8c90f2207a60bab9a6f048e8f66434224aa63157b3a4e",
+        "site/portolan-media/assets/sizilien-und-malta/back.png": "ed7f0c0867c4767ec91115579392a5cea533f90d27a7616eddacd0458231a38c",
+        "site/portolan-media/assets/sizilien-und-malta/back.svg": "6d24afc37e8b52ba62bea51d91e1582eda0f992b9eae65c533335864f27bcb77",
+        "site/portolan-media/assets/sizilien-und-malta/spine.png": "12196a5ae1d8553775d144f8187b4fb73c212d631ab5ff22fa77afaccc19b45a",
+        "site/portolan-media/assets/sizilien-und-malta/spine.svg": "87f17728501a3c982399bd923a97b74bdfccafcfc736f2e0584fe4371986ba54",
+        "site/portolan-media/assets/sizilien-und-malta/umschlag-vorschau.png": "b76a37600d875e4d745ad8bb46d8183f61df1d4e46441c8eccf8d42736ca9f38",
+        "site/portolan-media/assets/sizilien-und-malta/rueckseitentext.md": "631f0f7a5acaec515e939e9f0ba4caf1c613ffa657fb53d387f508778523d853",
+        "site/portolan-media/assets/sizilien-und-malta/README.md": "f582ba63d1ebc36cf2b2be7062c9af0a430a82c0c9177cb232ec3f0febe2ca27"
+      }
+    },
+    {
+      "task": "cover",
+      "book_branch": "buch/spaniens-ostkueste",
+      "source_commit": "033ce2e2f172c29aa02360f853709d8da29d81a6",
+      "title": "Spaniens Ostküste",
+      "status": "generated-and-visually-reviewed",
+      "print_ready": false,
+      "files": {
+        "site/portolan-media/assets/spaniens-ostkueste/front.png": "9845f8c4c76d4c27efd62942ba99449d4e3cdf1696c9266799e6d1256b2d2b2c",
+        "site/portolan-media/assets/spaniens-ostkueste/front.svg": "ddfe2fa857202573142494c02f538c583d2d3a4c1d027f7e7ec66ba9cc6add0f",
+        "site/portolan-media/assets/spaniens-ostkueste/back.png": "dbd3fdf406990e5d301ccd6c3b24ed0f56e8542b4f22ab24de46a3b09026cdab",
+        "site/portolan-media/assets/spaniens-ostkueste/back.svg": "0db230fe581452bf2cc73d791b3f8503ad5165c09a375027df2e737adb8ac83b",
+        "site/portolan-media/assets/spaniens-ostkueste/spine.png": "24595fe89d67941b3673aaa5c52fb89a10361b4e622539d9076d5ade15630bdb",
+        "site/portolan-media/assets/spaniens-ostkueste/spine.svg": "7663b76bea63850af9b115561c53f49c7c0c0a2ea1fdc5d495a4ccd9264200ef",
+        "site/portolan-media/assets/spaniens-ostkueste/umschlag-vorschau.png": "5c4b84e78e931eb0c45d2fe885d96c602ee3a3bb9d5f1ceafb90ca327a74ea92",
+        "site/portolan-media/assets/spaniens-ostkueste/rueckseitentext.md": "5d7b3f6990c12be92096f77c5a2c337f84d39af1c5aa0b61e6ff4262b6f19d84",
+        "site/portolan-media/assets/spaniens-ostkueste/README.md": "4589868ef78c47bbc4d0e30c72d9888b8406122ef9202a85110bc10e9141ecfa"
+      }
+    },
+    {
+      "task": "cover",
+      "book_branch": "buch/suedaegaeis",
+      "source_commit": "956fccd331cd0c880119bb4a478adb7e548fc3f5",
+      "title": "Südägäis",
+      "status": "generated-and-visually-reviewed",
+      "print_ready": false,
+      "files": {
+        "site/portolan-media/assets/suedaegaeis/front.png": "c73e30ad349a81314989ead02090783e9709452c198fb4bc4756e6c8187fc4b1",
+        "site/portolan-media/assets/suedaegaeis/front.svg": "c0d3504a2a8d5232256288074c322477c907b50441e6329a454c733da1d2830c",
+        "site/portolan-media/assets/suedaegaeis/back.png": "e159af57fad8dce1b3a5e9fd05e8073e72852f3c3230d4638b73e8417fa9b18f",
+        "site/portolan-media/assets/suedaegaeis/back.svg": "0d8d696de99e7b864a8455d91beeaeec683dcdf511749ac7e3fcc331981fefae",
+        "site/portolan-media/assets/suedaegaeis/spine.png": "178c90876aab873fe2761c89377f16a1c3ff940454e7ed9c2cc88e695da05f4b",
+        "site/portolan-media/assets/suedaegaeis/spine.svg": "6231c5be54950ecc139dff7677fd3564af5abb58223b769d51f7de0f5ce66f77",
+        "site/portolan-media/assets/suedaegaeis/umschlag-vorschau.png": "a0ae446e592cd686bc8d6ceb64041114d7aedc73acbdf5034b09876d808436a4",
+        "site/portolan-media/assets/suedaegaeis/rueckseitentext.md": "d60b5abdad8fe5aa650ee5d1283e9a57cde2f34409140c6c5207b1346733a886",
+        "site/portolan-media/assets/suedaegaeis/README.md": "969dc7e9a91027d31833d382ad5be0745b56f7cf963a408d37f55d095b802c88"
+      }
+    },
+    {
+      "task": "cover",
+      "book_branch": "buch/tuerkische-aegaeis",
+      "source_commit": "8448317e0953dcf8281ba41a426aacaec868956a",
+      "title": "Türkische Ägäis",
+      "status": "generated-and-visually-reviewed",
+      "print_ready": false,
+      "files": {
+        "site/portolan-media/assets/tuerkische-aegaeis/front.png": "8e97db1fda4463567929655683a2994cdbd081f64f7daa3098b923feda3c9639",
+        "site/portolan-media/assets/tuerkische-aegaeis/front.svg": "2d5830797c40a8b173b380a6f09d12f13ae8f99dac8ebc61af9c8ea092641e61",
+        "site/portolan-media/assets/tuerkische-aegaeis/back.png": "d4c6440f67674b7eb5a3523948561c20d173925a28c51d96f830a7892f8db5c3",
+        "site/portolan-media/assets/tuerkische-aegaeis/back.svg": "43023cab28aed5b330abdb11186f3198e2410037bbf24458c5c78bd8a27bb762",
+        "site/portolan-media/assets/tuerkische-aegaeis/spine.png": "bd71bd71c560d63aad495a2798b626510cbf5456b0138b9e8ce0e51dba58c907",
+        "site/portolan-media/assets/tuerkische-aegaeis/spine.svg": "7bbaf5b5afce3f26d0e6ddd90db1f449d7fc82dc031a51045f5587a49e4c5a98",
+        "site/portolan-media/assets/tuerkische-aegaeis/umschlag-vorschau.png": "6da429d4424024213aa82e7677f89673335a1d58f3fa2655860c5e7cfa8ca551",
+        "site/portolan-media/assets/tuerkische-aegaeis/rueckseitentext.md": "6b82de09521f5ccd733c32df60a56f355503c41db1cad081098902a22f30a9c3",
+        "site/portolan-media/assets/tuerkische-aegaeis/README.md": "5278f82b4bc219cd35be68fc32c39dbb6d4883173d528de6c1b38fb747f20ce4"
+      }
+    },
+    {
+      "task": "cover",
+      "book_branch": "buch/tunesien-und-libyen",
+      "source_commit": "d9617e4003f4d5861ba300f904be3066c8d04246",
+      "title": "Tunesien und Libyen",
+      "status": "generated-and-visually-reviewed",
+      "print_ready": false,
+      "files": {
+        "site/portolan-media/assets/tunesien-und-libyen/front.png": "d6b710eeccff9ac7b02b375c886d7313d42f5a039f570777b374da7206de7a1b",
+        "site/portolan-media/assets/tunesien-und-libyen/front.svg": "0c4c8b591914f335baea3b60b2e756c0873bae8fff66a26d98704d0fb7bf3730",
+        "site/portolan-media/assets/tunesien-und-libyen/back.png": "6526cc78624d19acd0bd18f6a309520dde95cf7c3457a0dbb4fd467923991fe3",
+        "site/portolan-media/assets/tunesien-und-libyen/back.svg": "cd843b47ce4393bf258da42fc63e9bccffbbc8053fc84491902ff025f415073d",
+        "site/portolan-media/assets/tunesien-und-libyen/spine.png": "f0c45b915ec163e9c802a320f567864987f07e082df72c9eb4a871bd922059bd",
+        "site/portolan-media/assets/tunesien-und-libyen/spine.svg": "3f29486b436c05e776294412a24b769c4b6a4851c22314df91a6c786bec24fd2",
+        "site/portolan-media/assets/tunesien-und-libyen/umschlag-vorschau.png": "da9a8b5f60357456eef41ea7b4d2cca7056b106941d5327ce1fbe2c39b440e13",
+        "site/portolan-media/assets/tunesien-und-libyen/rueckseitentext.md": "04ef81d797e11bbd0f837c5470ce26a4a3728b6de3bdd94f62415b2076272f14",
+        "site/portolan-media/assets/tunesien-und-libyen/README.md": "a1be4f47548f52e04183cc5dc206582d9616c89e91d099b67c916141d29f1b81"
+      }
+    },
+    {
+      "task": "cover",
+      "book_branch": "buch/tyrrhenisches-meer",
+      "source_commit": "a72a6fd66f756f76c7df9ed7c82b7fec59d1871a",
+      "title": "Tyrrhenisches Meer",
+      "status": "generated-and-visually-reviewed",
+      "print_ready": false,
+      "files": {
+        "site/portolan-media/assets/tyrrhenisches-meer/front.png": "6daef410cc5b23832fd9175c52fc62374164b5cd45af133d1b11420993a2d618",
+        "site/portolan-media/assets/tyrrhenisches-meer/front.svg": "e9dfc78e047cb409a5bdd3ffcccefd6be72794d6877c58f99bb54e7e51242379",
+        "site/portolan-media/assets/tyrrhenisches-meer/back.png": "de8d76d057d0e6ab36d48148cb842029215ba26be43606c90f9ffec144170e39",
+        "site/portolan-media/assets/tyrrhenisches-meer/back.svg": "cd5f6f51d550bcdc58e2550a8f8bf84f49e90e52e1c4ae7a2d196a19bc05251f",
+        "site/portolan-media/assets/tyrrhenisches-meer/spine.png": "9f2ccd42b95681d9d275f075d69fab047224a2a6842ad50d07049b0e7eb22df7",
+        "site/portolan-media/assets/tyrrhenisches-meer/spine.svg": "b4a5e28d7ebd39b5aa6a7e0759e55771b046fb9bb1df15adfa17a416396edb9a",
+        "site/portolan-media/assets/tyrrhenisches-meer/umschlag-vorschau.png": "cbe58c7a7bcbb030f69f9dac750cf3c8379edcf403ac4fc6a62756e6ad67b2f5",
+        "site/portolan-media/assets/tyrrhenisches-meer/rueckseitentext.md": "4d0c915c0a0118e1a5b3fb816e618eb30e638f3e0d273f6e533b64cd2aa7986c",
+        "site/portolan-media/assets/tyrrhenisches-meer/README.md": "533029b1415aee91f22addf88e60ba58a3f6ee2ecf39e443bd8a38e51314dda6"
+      }
+    }
+  ]
+}
