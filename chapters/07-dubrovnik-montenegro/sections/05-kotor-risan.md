@@ -54,7 +54,7 @@ Die Vorlage enthält noch eine Meldung aus dem Kriegsjahr 1999, wonach der Kotor
 
 **Für Yachten:** Heute laufen Schiffe jeder Größe bis zu großen Kreuzfahrtschiffen Kotor an; die Warnung von 1999 ist damit überholt. Kotor ist Einklarierungshafen; dazu macht man am Zolldock fest. Der innere Hafen wird als Marina betrieben: Muringe, Wasser und Strom für 50 bis 60 Yachten bis 50 m auf 5 m. Die Yachtplätze sieht man oft erst, wenn man das Kreuzfahrtschiff am Außenkai gerundet hat; als Landmarke dient ein Denkmal im Park 100 m NNO.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 9.23 bis 9.25.
 - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Kotor), noonsite, Montenegro Yachting Guide, yachting.com.
