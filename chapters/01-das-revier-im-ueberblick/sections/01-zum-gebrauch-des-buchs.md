@@ -38,7 +38,7 @@ Den Rahmen liefern zwei Werke der US-amerikanischen National Geospatial-Intellig
 
 Beide Werke richten sich an die Berufsschifffahrt. Marinas, kleine Häfen und Ankerbuchten behandeln sie knapp oder gar nicht. Was die Vorlagen nicht hergeben, stammt aus eigener Recherche und ist mit Quelle und Abrufdatum belegt.
 
-Seit 2011 haben sich Häfen, Seezeichen, Funkkanäle und Vorschriften verändert. Angaben, die nur auf den Vorlagen beruhen, tragen deshalb den Zusatz „Stand 2011“. Wo eine Angabe erst noch zu überprüfen ist, steht der Vermerk „QUELLE PRÜFEN“ mit einer kurzen Beschreibung, was fehlt.
+Seit 2011 haben sich Häfen, Seezeichen, Funkkanäle und Vorschriften verändert. Angaben, die nur auf den Vorlagen beruhen, tragen deshalb den Zusatz „Stand 2011“. Neuere Angaben stammen aus einer Recherche vom Dezember 2026 und nennen Quelle und Stand. Was sich dabei nicht belegen ließ, ist als „nicht ermittelt“ gekennzeichnet.
 
 ### Schreibweisen
 

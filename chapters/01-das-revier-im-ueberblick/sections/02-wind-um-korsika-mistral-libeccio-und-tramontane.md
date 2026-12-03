@@ -31,7 +31,7 @@ Korsika ist eine Gebirgsinsel. Der Monte Cinto erreicht 2710 m, und die Bergkett
 
 Der Libeccio kommt aus West bis Südwest. Nach der Vorlage ist er bei Bastia das ganze Jahr über der häufigste Wind und weht dort im Sommer am öftesten. Gerade an dieser Küste kann er sehr heftig werden (Stand 2011).
 
-[QUELLE PRÜFEN: Häufigkeit und Stärke des Libeccio an der Westküste, insbesondere Seegang in den nach Westen offenen Golfen]
+Nach einem Beitrag von Figaro Nautisme (Juni 2026) reagieren bei Libeccio vor allem die Balagne, das Cap Corse, die Westküste mit ihren offenen Golfen und die Straße von Bonifacio empfindlich. An den Kaps fallen harte Böen ein. Bei Bastia kann der Wind nach dem Übergang über die Berge als Föhn heiß und sehr heftig werden. Im Herbst und Winter bringt er lange Dünung aus West an die West- und Nordküste; im Sommer ist er meist trocken und warm. Belastbare Zahlen zu Häufigkeit und Stärke an der Westküste sind nicht ermittelt.
 
 ### Mistral und Tramontane
 
@@ -43,7 +43,9 @@ Der Mistral kommt aus dem Rhônetal und erreicht Korsika aus West bis Nordwest, 
 
 (Alle Angaben Stand 2011.)
 
-[QUELLE PRÜFEN: Mistral an der Westküste Korsikas, typische Dauer und Stärke, Vorzeichen; Tramontane am Cap Corse und in der Straße von Bonifacio; Fallböen an der West- und Nordwestküste]
+Der Mistral entsteht nach Météo-France, wenn Südostfrankreich am Rand eines atlantischen Hochs in nordwestlicher Strömung liegt und sich zugleich im Golf von Genua ein Tief bildet; oft folgt er einer Kaltfront. Das Rhônetal bündelt die Luft wie eine Düse. Über See reicht er bis Korsika, wo er aus West ankommt. Am stärksten ist er im Winter und Frühjahr, und er hält mehrere Tage, mitunter über eine Woche an. Ein blauer, trockener Himmel kann dabei täuschen: Die See baut sich rasch auf, während der Wind noch zunimmt.
+
+Nicht ermittelt sind Zahlen zur Stärke des Mistral an der korsischen Westküste, zur Tramontane am Cap Corse und in der Straße von Bonifacio und zu den Fallböen an der West- und Nordwestküste.
 
 ### Wind bei Ajaccio
 
@@ -70,3 +72,7 @@ Im Golf von Galéria an der Nordwestküste kündigt Nebel südwestlich des Capu 
 ### Quellen
 
 - NGA, Pub. 131 (2011), Sektor 11: 11.3 (Monte Cinto), 11.5 (Bastia, Winds—Weather), 11.16 (Straße von Bonifacio, Winds—Weather), 11.21 (Haut-Fond de Latoniccia), 11.22 und 11.23 (Golfe de Valinco, Campo Moro, Propriano), 11.26 (Golfe d’Ajaccio, Winds—Weather), Golfe de Galéria.
+- Recherche 3.12.2026 (Lauf run-002):
+  - Figaro Nautisme: Libeccio (23.6.2026). https://figaronautisme.meteoconsult.fr/actus-meteo-marine/2026-06-23/89517-libeccio-le-vent-de-sud-ouest-qui-peut-bousculer-la-mediterranee, abgerufen 3.12.2026.
+  - Météo-France: Le mistral, vent régional (5.8.2026). https://meteofrance.com/meteo-a-z/le-mistral-vent-regional, abgerufen 3.12.2026.
+  - Figaro Nautisme: Le mistral en Méditerranée (16.3.2026). https://figaronautisme.meteoconsult.fr/actus-meteo-marine/2026-03-16/86639-le-mistral-en-mediterranee-comment-ce-vent-nait-et-pourquoi-il-peut-changer-une-navigation, abgerufen 3.12.2026.
