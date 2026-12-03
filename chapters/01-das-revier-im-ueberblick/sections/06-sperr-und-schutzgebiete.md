@@ -68,7 +68,7 @@ Die Gebiete, in denen die Marine regelmäßig übt, stehen in einer allgemeinen 
 
 Nördlich von Isola di San Pietro und westlich von Capo Altano können Thunfischnetze bis zu 3 sm in See reichen. Sie sind in der Regel bezeichnet (Stand 2011). Zwei dieser Tonnare arbeiten weiter: Die Tonnara Isola Piana bei Carloforte und die Tonnara di Capo Altano bei Portoscuso sind für 2026 bei der Internationalen Kommission für den Schutz des Thunfischs (ICCAT) als Fanganlagen eingetragen. Die Anlagen Porto Paglia und Cala Vinagra stehen dort zuletzt für 2024 (ICCAT, Liste der Thunfischfallen). Gefangen wird im späten Frühjahr, der Juni gilt als ergiebigster Monat (Unione Sarda, 2026). Genaue Zeiten, in denen die Netze stehen, waren nicht zu ermitteln.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), 12.1 (Caution), 12.7 (La Maddalena), 12.11 (Caprera), 12.20 (Golfo Spurlatta, Tavolara), 12.45 und 12.50 (Thunfischnetze), Capo Frasca (Sektor 12); Sektor 11 (Îles Lavezzi, Îles Cerbicale).
 - yacht.de: Sardegna, La Maddalena – nuove regole senza divieto di ancoraggio (14.4.2026). https://www.yacht.de/it/viaggi-e-noleggi/italia/sardegna-la-maddalena-nuove-regole-senza-divieto-di-ancoraggio/, abgerufen 3.12.2026.
