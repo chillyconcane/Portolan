@@ -46,6 +46,6 @@ Die kleine Stadt Vlorë (40°28'N, 19°30'E) liegt an der Nordostseite der Bucht
 
 [QUELLE PRÜFEN: Marina Vlorë und Orikum, Einklarieren in Vlorë, heutiger Stand der Sperrgebiete und Minenwarnung]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 9.4 bis 9.6.
