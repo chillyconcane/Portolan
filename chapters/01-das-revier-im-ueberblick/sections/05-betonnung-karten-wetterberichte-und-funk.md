@@ -51,17 +51,28 @@ Für die Ansteuerung des Reviers sind vor allem diese Feuer wichtig (Kennung, Tr
 | Kap Psaromyta, Golf von Korinth | 38° 19,2′ N, 22° 10,9′ E | Fl(2) W 15 s | 21 sm |
 | Kap Melangavi, vor Loutraki | 38° 01,7′ N, 22° 51,0′ E | Fl W 10 s | 19 sm |
 
-[QUELLE PRÜFEN: Kennungen, Tragweiten und Positionen gegen das aktuelle griechische Leuchtfeuerverzeichnis bzw. die aktuelle Pub. 113 abgleichen; Feuer an der Brücke Rio-Antirrio ergänzen.]
+Eine 2025 überarbeitete Leuchtturmliste bestätigt für Kap Sidero die Kennung Fl(2) W 6 s [@src-web-ibiblio-lighthouses-ionian]. An der Meerenge von Rio-Antirrio stehen nach Pub. 113 zwei Feuer: Kap Antirrio an der Nordseite (38° 19,6′ N, 21° 45,9′ E, Fl(2) W 10 s, 10 sm) und Kap Rio an der Südseite (38° 18,7′ N, 21° 46,7′ E, Fl W 6 s, 6 sm), beide mit Stand 2011 [@src-nga-pub113-2011]. Für Antirrio nennt die neuere Liste dieselbe Kennung [@src-web-ibiblio-lighthouses-west]. Die Beleuchtung der Brücke selbst ist in keiner der beiden Listen aufgeführt. Ob die übrigen Feuer der Tabelle unverändert bestehen, wurde nicht ermittelt; maßgeblich ist das amtliche Leuchtfeuerverzeichnis.
 
 Kleine Feuer an Hafeneinfahrten und auf Inselchen fallen gelegentlich aus oder werden verändert. Bei Nacht ist deshalb mehr als ein Feuer zur Standortbestimmung heranzuziehen.
 
 ### Seekarten
 
-Maßgeblich sind die Seekarten des griechischen Hydrographischen Dienstes. Pub. 132 verweist bei Kabeltrassen, Sperrflächen und Ankerverboten immer wieder auf die Karte, weil sie dort genauer eingetragen sind, als ein Text sie beschreiben kann; das gilt auch für dieses Buch. [QUELLE PRÜFEN: aktuelles Kartenwerk des griechischen Hydrographischen Dienstes für das Ionische Meer (Blattnummern und Maßstäbe) und verbreitete private Kartenwerke für Yachten nennen.]
+Maßgeblich sind die Seekarten des griechischen Hydrographischen Dienstes. Pub. 132 verweist bei Kabeltrassen, Sperrflächen und Ankerverboten immer wieder auf die Karte, weil sie dort genauer eingetragen sind, als ein Text sie beschreiben kann; das gilt auch für dieses Buch.
+
+Im Katalog des griechischen Hydrographischen Dienstes (Stand 2017) finden sich für das Revier unter anderem diese Blätter [@src-web-hnhs-katalog-2017]:
+
+- **Übersegler:** 2 Ionisches Meer (1 : 500.000); 21 nördlicher Teil von Othoni bis Zakynthos und 22 südlicher Teil von Zakynthos bis Kap Tenaro (je 1 : 250.000).
+- **Korfu und Paxos:** 211 Korfu und Straße von Otranto sowie 212 Othoni bis Kap Mytikas mit Korfu und Paxos (je 1 : 150.000); 212/1 Hafen von Korfu mit Ansteuerung (1 : 10.000).
+- **Kefalonia bis Patras:** 030 Kefalonia, Ithaka, Echinaden und Vorgolf von Patras sowie 40 Golf von Patras von Kyllini bis Aigio (je 1 : 100.000); 2311 Ansteuerung der Brücke Rio-Antirrio (1 : 50.000).
+- **Golf von Korinth:** 232 Kap Psaromyta bis Kanal von Korinth (1 : 100.000).
+
+Die meisten dieser Blätter beruhen auf dem Bezugssystem ED50, die Karte 2311 auf WGS 84 [@src-web-hnhs-katalog-2017]. Ob seither neue Ausgaben erschienen sind und welche privaten Kartenwerke derzeit für das Ionische Meer angeboten werden, wurde nicht ermittelt.
 
 ### Wetterberichte
 
-Der griechische Wetterdienst gibt Seewetterberichte für festgelegte Seegebiete heraus. Für dieses Revier sendet die Küstenfunkstelle Kerkyra über NAVTEX auf 518 kHz die Berichte für die Gebiete Südliche Adria, Nördliches und Südliches Ionisches Meer, Golf von Patras, Golf von Korinth und das Meer um Kythira, mehrmals täglich ab 05:40 UTC im Abstand von vier Stunden [@src-web-sailingissues-forecasts]. Die Küstenfunkstelle Olympia Radio sendet Wetterberichte in Griechisch und Englisch über UKW-Relaisstationen, für dieses Revier unter anderem über Korfu (Kanal 02), Kefalonia (Kanal 27), Patras (Kanal 85) und Petalidi im Südwesten der Peloponnes (Kanal 83); Sturmwarnungen gibt es auf Anfrage auch über Kanal 16 [@src-web-sailingissues-forecasts]. [QUELLE PRÜFEN: Sendezeiten und Kanäle von NAVTEX und Olympia Radio gegen die aktuelle Liste des Wetterdienstes und der Küstenfunkstellen prüfen.]
+Der griechische Wetterdienst gibt Seewetterberichte für festgelegte Seegebiete heraus. Für dieses Revier sendet die Küstenfunkstelle Kerkyra über NAVTEX auf 518 kHz die Berichte für die Gebiete Südliche Adria, Nördliches und Südliches Ionisches Meer, Golf von Patras, Golf von Korinth und das Meer um Kythira, mehrmals täglich ab 05:40 UTC im Abstand von vier Stunden [@src-web-sailingissues-forecasts]. Die Küstenfunkstelle Olympia Radio sendet Wetterberichte in Griechisch und Englisch über UKW-Relaisstationen, für dieses Revier unter anderem über Korfu (Kanal 02), Kefalonia (Kanal 27), Patras (Kanal 85) und Petalidi im Südwesten der Peloponnes (Kanal 83); Sturmwarnungen gibt es auf Anfrage auch über Kanal 16 [@src-web-sailingissues-forecasts].
+
+In der Liste der Internationalen Fernmeldeunion steht Kerkyra mit dem Kennbuchstaben K und den Sendezeiten 01.40, 05.40, 09.40, 13.40, 17.40 und 21.40 UTC (Stand 2011) [@src-web-itu-navtex-2011]; das stimmt mit der Angabe oben überein. Olympia Radio hört ständig auf Kanal 16 [@src-web-itu-grc-2017]. Die genannten UKW-Relaiskanäle stammen aus einem Segelportal. Das Verzeichnis der Fernmeldeunion führt für die Relaisstationen nur den DSC-Kanal 70; eine amtliche Bestätigung der Sprechkanäle wurde nicht ermittelt [@src-web-itu-grc-2017].
 
 ### Funk und Verkehrsdienste
 
@@ -69,6 +80,6 @@ Im Revier arbeiten mehrere Verkehrsdienste (VTS). Teilnahmepflichtig sind jeweil
 
 - **Korfu:** Kerkira Traffic auf UKW-Kanal 13 für die Straße von Korfu zwischen der Nordspitze der Insel, der albanischen Grenze und dem Südosten Korfus; Igoumenitsa Traffic auf Kanal 13 oder 14 regelt den Einbahnverkehr in der Zufahrtsrinne nach Igoumenitsa [@src-nga-pub132-2011, Abs. 8.27 und 8.29]. Der Fährverkehr im Hafen von Korfu ist dicht [@src-nga-pub132-2011, Abs. 8.27].
 - **Golf von Patras:** Patrai Traffic auf UKW-Kanal 13 und 14 [@src-nga-pub132-2011, Abs. 7.17].
-- **Brücke Rio-Antirrio:** Rio Traffic auf UKW-Kanal 13 und 14 koordiniert den Verkehr unter der Brücke. Teilnahmepflichtige Fahrzeuge melden sich 12, 5 und 2 sm vor der Brücke: von Osten kommend bei Rio Traffic, von Westen kommend bei Patrai Traffic [@src-nga-pub132-2011, Abs. 7.20]. [QUELLE PRÜFEN: aktuelle Meldepflicht für Yachten an der Brücke Rio-Antirrio und vorgeschriebene Durchfahrtsöffnung.]
+- **Brücke Rio-Antirrio:** Rio Traffic auf UKW-Kanal 13 und 14 koordiniert den Verkehr unter der Brücke. Teilnahmepflichtige Fahrzeuge melden sich 12, 5 und 2 sm vor der Brücke: von Osten kommend bei Rio Traffic, von Westen kommend bei Patrai Traffic [@src-nga-pub132-2011, Abs. 7.20]. Für Yachten beschreibt ein Revierführer von 2026 folgendes Verfahren: Sportboote bis 20 m melden sich etwa 5 sm vor der Brücke auf Kanal 14 bei Rio Traffic mit Name, Bootstyp, Fahrtrichtung und Masthöhe und noch einmal 1 sm vor der Brücke. Die Verkehrszentrale weist das Brückenfeld zu. Die Segel sind zu bergen, die Durchfahrt erfolgt unter Motor mit höchstens 6 kn, Anhalten ist verboten. Die größte Durchfahrtshöhe beträgt 45 m [@src-web-yachtde-golf-korinth-2026]. Nach einer Revierbeschreibung nutzen kleine Fahrzeuge in der Regel die Steuerbordseite des Fahrwassers, große Schiffe das mittlere Feld [@src-web-cruiserswiki-patraikos]. Eine amtliche Fassung dieser Regeln für Yachten wurde nicht ermittelt.
 - **Kanal von Korinth:** Die Kanalverwaltung hört UKW-Kanal 11 (Stand 2011) [@src-nga-pub132-2011, Abs. 7.27]. Einzelheiten in Kapitel 11.
-- **Hafenbehörden:** Die Hafenpolizei (Limenarchio) ist in den größeren Häfen über UKW erreichbar. [QUELLE PRÜFEN: üblicher Arbeitskanal der Hafenbehörden im Revier.]
+- **Hafenbehörden:** Die Hafenpolizei (Limenarchio) ist in den größeren Häfen über UKW erreichbar, nach einer Übersicht für Wassersportler meist auf Kanal 12; einzelne Häfen und Marinas arbeiten auf eigenen Kanälen [@src-web-allovergreece-vhf]. Eine amtliche Gesamtliste wurde nicht ermittelt.
