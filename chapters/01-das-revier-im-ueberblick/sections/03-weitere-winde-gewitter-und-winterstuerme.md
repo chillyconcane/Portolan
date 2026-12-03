@@ -39,7 +39,7 @@ Bei Mykonos sind Stürme und schlechtes Wetter im Februar und März häufig [@sr
 
 ### Gewitter
 
-[QUELLE PRÜFEN: Häufigkeit und Jahreszeit von Gewittern und Gewitterböen in Kykladen, Dodekanes und um Kreta mit aktueller meteorologischer Quelle belegen; Pub. 132 enthält dazu für dieses Revier keine Angaben.]
+Pub. 132 enthält für dieses Revier keine Angaben zu Gewittern. Eine Klimaübersicht beschreibt den Sommer auf den Kykladen, im Dodekanes und an den Küsten Kretas als meist sonnig und trocken; fällt doch Niederschlag, dann als Schauer oder Gewitter aus Quellwolken [@src-web-wikipedia-klima-griechenland]. Wie häufig Gewitter und Gewitterböen in diesem Revier sind und in welchen Monaten sie sich häufen, wurde nicht ermittelt. Die Seewetterberichte (siehe 1.5) enthalten Gewitterwarnungen für die einzelnen Seegebiete.
 
 ### Fallböen an hohen Inseln
 
