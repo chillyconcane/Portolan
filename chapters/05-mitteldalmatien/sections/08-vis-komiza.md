@@ -52,7 +52,7 @@ Nach der Vorlage ist die Fahrt innerhalb von 300 m vor den offenen Küstenstreck
 
 [QUELLE PRÜFEN: ob ein Fahrverbot vor den Küsten von Vis noch gilt; Ankerbuchten der Südküste]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 10.14.
 - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Vis, Vis Town, Komiža), noonsite, TZ Komiža, eNavtika, noforeignland.
