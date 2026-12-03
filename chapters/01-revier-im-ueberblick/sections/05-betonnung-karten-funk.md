@@ -85,7 +85,7 @@ Notrufe gehen überall auf UKW-Kanal 16 oder als digitaler Notruf (DSC) auf Kana
 
 (Quellen: gov.hr; Plovput, 2026; Slowenische Seeverwaltung, Port Information Guide 2026; MIT, 2016; Regierung von Montenegro, ohne Datum; Albanische Seeverwaltung, 2026.) Eine eigene Seenotleitstelle Albaniens mit Rufnummer und Kanälen war in den zugänglichen Quellen nicht zu finden; die Seeüberwachung liegt bei der Küstenwache (REMPEC, ohne Datum).
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), Preface und Explanatory Remarks; 9.1, 10.1 (Regulations), 9.1 (Caution).
 - NGA, Pub. 131 (2011), Preface; Hafenbeschreibungen der Sektoren 17 bis 20.
