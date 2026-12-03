@@ -129,6 +129,7 @@ structure:
       path: chapters/01-das-revier-im-ueberblick/sections/06-sperr-und-schutzgebiete.md
 
 public:
+  show: true
   site: true
   search: true
   feedback: "off"
