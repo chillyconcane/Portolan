@@ -51,7 +51,7 @@ Die Liegeplatzgebühren legt jeder Hafen in einer eigenen Tarifliste fest; eine 
 
 Wer über den Canal du Rhône à Sète oder den Canal du Midi ins Binnenland fährt, braucht die Vignette der Wasserstraßenverwaltung VNF. Nach bateaux.com (Dezember 2023) gibt es sie für einen Tag, sieben Tage, 30 Tage oder als Jahresvignette; der Preis richtet sich nach der Bootslänge. Für ein 10-m-Boot kostete die Jahresvignette 2024 322,20 Euro. Die Vignette ist von außen sichtbar anzubringen. Aktuelle Preise und die Regeln zum Mastlegen und zur Durchfahrtshöhe auf beiden Kanälen sind nicht ermittelt.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), Sektor 9: 9.1 (Regulations, Caution), 9.10 (Sète, Regulations), 9.15 und 9.16 (Golfe de Fos), 9.25 (Marseille, Regulations, Vessel Traffic Service), 9.37 (Toulon, Regulations).
 - Recherche 3.12.2026 (Lauf run-002):
