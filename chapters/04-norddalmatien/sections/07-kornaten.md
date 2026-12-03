@@ -41,7 +41,7 @@ Die Preise für 2027 waren im November 2026 noch nicht veröffentlicht. 2026 kos
 
 [QUELLE PRÜFEN: Parkgrenzen und Ankerverbotszonen nach der Parkkarte; Preisliste 2027 nach Veröffentlichung]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 11.1, 11.11 und 11.12.
 - Recherche 27.11.2026 (Lauf run-001): noforeignland, yachting.com, my-sea, In Your Pocket, bookiscout, HTZ (2023).
