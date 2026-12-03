@@ -46,7 +46,7 @@ Otočić Jabuka (43°06'N, 15°28'E), 96 m hoch, liegt fast in der Mitte der Adr
 - Innerhalb von 300 m vor Sveti Andrija und Jabuka ist die Fahrt verboten (Stand 2011).
 - 2,5 sm NW von Jabuka liegt ein ehemaliges Versenkungsgebiet für Munition.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 10.12, 10.13 und 10.15.
 - Recherche 27.11.2026 (Lauf run-001): TZ Komiža, Total Croatia News, croatiatraveller, kimkim, loudavymkrokem.
