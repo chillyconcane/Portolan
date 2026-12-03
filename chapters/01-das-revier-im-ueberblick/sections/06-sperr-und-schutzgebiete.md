@@ -89,7 +89,7 @@ Die Grenzen dieser Zonen veröffentlicht die Préfecture maritime mit den Erlass
 
 In der Rade de Villefranche und vor Beaulieu nehmen gelegentlich Löschflugzeuge Wasser auf. Im Golfe de la Napoule und im Golfe Juan liegen Landebereiche für Wasserflugzeuge (Stand 2011).
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), Sektor 9: 9.35 (Saint-Mandrier), 9.34 (Cap Sicié), 9.37 (Toulon, Caution), 9.38 (Giens), 9.40 (Port-Cros, Île du Levant), 9.41 (Rade d’Hyères), 9.43 (Cap Bénat), 9.46 und 9.50 (Cap Camarat, Golf von Saint-Tropez), 9.55 (Cap Roux), 9.56 (Golfe de la Napoule), 9.57 (Rade de Cannes), 9.59 und 9.60 (Golfe Juan, Cap de la Croisette), 9.62 (Pointe Bacon), 9.63 (Antibes, Flughafen Nizza), 9.67 bis 9.69 (Villefranche, Beaulieu), 9.71 (Monaco), Cap Martin.
 - Recherche 3.12.2026 (Lauf run-002):

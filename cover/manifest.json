@@ -1,0 +1,24 @@
+{
+  "book_branch": "buch/cote-d-azur",
+  "status": "approved-design-draft",
+  "print_ready": false,
+  "native_front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "full_preview": "cover/umschlag-vorschau.png",
+  "master": "SVG files contain editable text; embedded logo remains raster",
+  "media_source": "site/portolan-media/assets/cote-d-azur on main",
+  "approval": "quellen/gebietsskizze-20261204/bildfreigabe.json",
+  "references": [
+    {
+      "id": "ref-img-gebietsskizze-cote-d-azur-skizzenstil-2026-12-04",
+      "file": "reference-images/ref-img-gebietsskizze-cote-d-azur-skizzenstil-2026-12-04.png",
+      "sha256": "241888b8b79fb1f0f27ab567e7ea609dfc6c63e81bddad16b45c474f26b40a77"
+    },
+    {
+      "id": "ref-img-cover-cote-d-azur-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-cote-d-azur-portolan-2026-12-04.png",
+      "sha256": "c33d9363ccb1c490a8a7cfe23a00b219c5c7870ae96c91ae3c09a4aed64fd3c3"
+    }
+  ]
+}
