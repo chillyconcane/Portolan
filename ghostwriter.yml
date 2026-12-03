@@ -215,6 +215,7 @@ style:
   source: "übernommen aus Band 1 „Ostadria“ am 3.12.2026"
 
 public:
+  show: true
   site: true
   search: true
   feedback: "off"
