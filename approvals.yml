@@ -27,3 +27,10 @@ entries:
   by: ploeffler
   commit: 7eca396128cd3fda51620dbb38461cce6a2a3224
   note: 'Im Chat ausdrücklich beauftragt: Abschnittssperren aufheben, Sprachüberarbeitung durchführen, eigener PR je Abschnitt und Übernahme nach erfolgreichem validate. Bevollmächtigung PR 133, Review 6170385336.'
+- kind: writing
+  id: sec-01-03-weitere-winde-gewitter-und-winterstuerme
+  action: granted
+  at: '2026-12-03T21:07:11+01:00'
+  by: ploeffler
+  commit: c550c453827b625266837232d7d52d3052846179
+  note: 'Im Chat ausdrücklich beauftragt: Abschnittssperren aufheben, Sprachüberarbeitung durchführen, eigener PR je Abschnitt und Übernahme nach erfolgreichem validate. Bevollmächtigung PR 133, Review 6170385336.'

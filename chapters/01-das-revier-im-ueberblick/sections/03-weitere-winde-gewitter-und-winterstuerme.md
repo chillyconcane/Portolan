@@ -5,7 +5,7 @@ title: "Weitere Winde, Gewitter und Winterstürme"
 status: writing
 fact_check: requested   # disabled | optional | requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -25,7 +25,7 @@ Ausgewertet: Pub. 132 (2011), Sektoren 6, 14 und 18; Pub. 113 (2011); ergänzend
 
 ## Manuskript
 
-Außerhalb der Meltemi-Zeit ist das Wetter in der Südägäis wechselhafter, als es der Sommer vermuten lässt. Von Herbst bis Frühjahr ziehen Tiefs durch, und Südwind macht dann Häfen unbrauchbar, die im Sommer gut geschützt sind.
+Häfen, die vor dem sommerlichen Meltemi gut schützen, können bei Südwind unbrauchbar werden. Solche Wetterlagen treten mit den Tiefs auf, die von Herbst bis Frühjahr durch die Südägäis ziehen. Außerhalb der Meltemi-Zeit ist das Revier entsprechend wechselhafter als im Sommer.
 
 ### Südwind und Scirocco
 
