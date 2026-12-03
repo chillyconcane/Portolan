@@ -35,7 +35,11 @@ In Alexandria ist der Winter die Zeit der Wolken und des Regens; Schlechtwetter 
 
 Zwischen Būr Saʿīd und El ʿArīsh tritt im Februar und März häufig dichter Nebel auf. An dieser sehr niedrigen Küste ist das besonders gefährlich, weil das Land erst spät zu erkennen ist.
 
-[QUELLE PRÜFEN: Chamsin, heißer staubbeladener Südwind aus der Wüste im Frühjahr; Häufigkeit, Dauer und Sichtweiten an der ägyptischen Küste. Pub. 132 beschreibt einen solchen Wind nur für Libyen (Sektor 1).]
+### Chamsin
+
+Im Frühjahr kann an der ägyptischen Küste der Chamsin wehen, meist im April, gelegentlich schon im März oder noch im Mai. Er entsteht vor Tiefdruckgebieten, die an der nordafrikanischen Küste entlang nach Osten ziehen, und kommt als heißer, sehr trockener Wind aus südlichen Richtungen über die Wüste. Er trägt Sand und Staub mit und drückt die Sicht stark herunter. Die Temperatur steigt dabei um mehrere Grad über das Übliche, die Luftfeuchte fällt sehr tief. Ein Chamsin dauert meist nur einige Stunden und tritt selten öfter als einmal in der Woche auf. Zieht danach die Kaltfront des Tiefs durch, dreht der Wind, und es kann Schauer oder Gewitter geben (Wikipedia, Khamsin, gelesen 3.12.2026; El-Ashmawy 2007).
+
+Wie oft der Chamsin die Küste selbst erreicht und wie weit die Sicht auf See dabei sinkt, ist nicht ermittelt; die gelesenen Quellen nennen Zahlen nur für Kairo und das Landesinnere.
 
 ### Israel
 
@@ -59,3 +63,5 @@ Vor Al-Lādhiqīya (Latakia) überwiegt Südwestwind, doch sind Stürme aus NO m
 
 - NGA, Pub. 132 (2011), 2.8 El Hamra Oil Terminal, 2.10 Al Iskandariyah, 2.23 Bur Sa’id bis Al’Arish, Winds—Weather und Caution.
 - NGA, Pub. 132 (2011), 3.1 General Remarks, 3.10 Haifa (Hefa), 3.15 Bayrut, 3.19 Tarabulus, 3.24 Al Ladhiqiyah, Winds—Weather.
+- Wikipedia: Khamsin. https://en.wikipedia.org/wiki/Khamsin, abgerufen 3.12.2026.
+- El-Ashmawy, F. M.: Climatology of sandstorms in Egypt. 4th European Conference on Severe Storms, 2007. https://www.essl.org/ECSS/2007/abs/07-Climatology/1177945942el-ashmawy.pdf, abgerufen 3.12.2026.

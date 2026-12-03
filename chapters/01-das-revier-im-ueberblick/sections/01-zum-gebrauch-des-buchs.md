@@ -33,7 +33,7 @@ Hauptquelle ist das Seehandbuch Pub. 132 der US-amerikanischen National Geospati
 
 Beide Werke richten sich an die Berufsschifffahrt. Ölterminals, Lotsenpflicht und Meldefristen für Tanker nehmen dort viel Raum ein, Marinas und Ankerbuchten für Yachten kaum. Wo die Vorlage zu Sportbooten schweigt, stützt sich das Buch auf eigene Recherche und sagt das.
 
-Das Revier hat sich seit 2011 stärker verändert als die meisten anderen Gewässer der Reihe. Häfen wurden gebaut oder erweitert, Grenzen und Sperrgebiete verschoben, die Lage in Gaza, im Libanon und in Syrien hat sich mehrfach grundlegend gewandelt. Jede Angabe zu Einreise, Sperrgebieten und Sicherheitslage gilt deshalb erst, wenn sie mit aktueller Quelle und Datum belegt ist. Bis dahin steht im Text der Vermerk „QUELLE PRÜFEN“; Angaben, die nur aus der Vorlage stammen, tragen den Zusatz „Stand 2011“.
+Das Revier hat sich seit 2011 stärker verändert als die meisten anderen Gewässer der Reihe. Häfen wurden gebaut oder erweitert, Grenzen und Sperrgebiete verschoben, die Lage in Gaza, im Libanon und in Syrien hat sich mehrfach grundlegend gewandelt. Jede Angabe zu Einreise, Sperrgebieten und Sicherheitslage gilt deshalb erst, wenn sie mit aktueller Quelle und Datum belegt ist. Bis dahin steht im Text der Vermerk „QUELLE PRÜFEN“; Angaben, die nur aus der Vorlage stammen, tragen den Zusatz „Stand 2011“. Was sich bei der Nachrecherche nicht belegen ließ, ist als „nicht ermittelt“ gekennzeichnet, alle übrigen Angaben nennen Quelle und Datum.
 
 ### Abgrenzung
 

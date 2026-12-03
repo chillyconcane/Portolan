@@ -51,7 +51,7 @@ Die Küste zwischen den beiden Nilmündungen bei Rashīd (Rosetta) und Dumyāṭ
 
 Wo das Nilwasser ins Meer tritt, ist die Grenze zum klaren Seewasser an der schlammigen Färbung zu erkennen. Sie wurde früher bis höchstens 12 sm vor der Küste beobachtet.
 
-[QUELLE PRÜFEN: heutiger Zustand der Nilmündungen und Küstenerosion; Lage der Barren bei Rashīd und Dumyāṭ.]
+Die Küste weicht weiter zurück. Am Vorsprung von Rashīd wurden zwei Buhnen gebaut, seither ist die Spitze weitgehend gesichert. An den Flanken hinter den Buhnen trug die See zwischen 2000 und 2015 aber bis zu 31 m Land im Jahr ab, während sich weiter östlich Sand anlagert (Kholeif und Ali, One Ocean Science Congress 2025). Die heutige Lage der Barren vor beiden Mündungen und Zahlen für Dumyāṭ sind nicht ermittelt. Die Rinnen über die Barren verändern sich laufend; ohne Ortskenntnis sind beide Mündungen nicht anzulaufen.
 
 ### Seegang
 
@@ -63,3 +63,4 @@ Die niedrige Küste zwischen Būr Saʿīd und El ʿArīsh ist von Untiefen gesä
 
 - NGA, Pub. 132 (2011), 2.7 Khalij al’Arab, 2.8 El Hamra, 2.9 Sidi Kerir, 2.10 Al Iskandariyah, 2.15 River Nile, 2.16 Masabb Rashid, 2.19 Masabb Dumyat, 2.21 Bight of Diba, 2.22 Bur Sa’id, 2.23 Bur Sa’id bis Al’Arish.
 - NGA, Pub. 132 (2011), 3.1 General Remarks, 3.2 Tall Rafah, 3.3 Ashkelon, 3.4 Ashdod, 3.10 Haifa, 3.13 Sidon, 3.15 Bayrut, 3.19 Tarabulus, 3.24 Al Ladhiqiyah, Tides—Currents.
+- Kholeif, S.; Ali, E.: Erosion am Vorsprung von Rosetta (Abstract OOS2025-239), One Ocean Science Congress, 25.3.2025. https://meetingorganizer.copernicus.org/OOS2025/OOS2025-239.html, abgerufen 3.12.2026.
