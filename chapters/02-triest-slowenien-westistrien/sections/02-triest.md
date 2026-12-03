@@ -63,7 +63,7 @@ Die Baia di Muggia schließt südlich an den Hafen an. Sie ist von bebauten Hüg
 
 [QUELLE PRÜFEN: Regeln für Sportboote im Hafengebiet von Triest; Liegeplätze im Ortshafen von Muggia]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), 20.7, 20.24 und 20.25.
 - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Marina San Giusto, Trieste, Porto San Rocco), ADAC Skipper-Portal, Yachtdigest, sea-seek, noonsite, Turismo FVG, Porto San Rocco, Yacht.de (14.10.2026).
