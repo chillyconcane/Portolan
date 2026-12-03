@@ -68,7 +68,7 @@ Die **Luka Slano** (42°47'N, 17°53'E) am Nordwestende des Kanals ist eine fast
 
 [QUELLE PRÜFEN: Liegeplätze auf Koločep]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 10.2 bis 10.4.
 - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Šipan), yachtscroatia, SeaHelp, ADAC Skipper-Portal, justdubrovnik.
