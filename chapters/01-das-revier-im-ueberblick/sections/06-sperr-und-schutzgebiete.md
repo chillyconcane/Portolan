@@ -100,7 +100,7 @@ In den Golfen von Porto-Vecchio und Calvi nehmen Löschflugzeuge Wasser auf, bei
 
 Nach einer Mitteilung der Préfecture maritime (August 2021) wird eine Wasseraufnahmezone aktiv, sobald ein Löschflugzeug sie einmal tief überfliegt. Dann müssen sich alle Boote, Schwimmer und Taucher mehr als 500 m von der Anflugachse entfernen und bis eine Stunde nach dem letzten Überflug fernbleiben. Die Zonen sind im Arrêté 59/2021 aufgeführt und in den Seekarten eingetragen; die Liste ist nicht abschließend, die Flugzeuge können auch andere Wasserflächen nutzen. Auf dem Wasser sind die Zonen nach YACHT (Juli 2026) nicht betonnt. Wer ein Löschflugzeug kreisen sieht, verlässt den Bereich zügig und mit berechenbarem Kurs.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), Sektor 11: 11.5 (Bastia, Caution), 11.9 (Solenzara, Caution), 11.12 (Porto-Vecchio, Caution), 11.13 (Îles Cerbicale), 11.14 (Rondinara, Îles Lavezzi), 11.16 (Straße von Bonifacio, Caution), 11.19 (Bonifacio), 11.21 (Les Moines), 11.26 (Golfe d’Ajaccio), 11.34 (Revellata), 11.36 (Calvi), 11.41 (Golfe de Saint-Florent).
 - Recherche 3.12.2026 (Lauf run-002):
