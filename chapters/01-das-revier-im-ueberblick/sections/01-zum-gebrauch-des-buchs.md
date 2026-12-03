@@ -5,7 +5,7 @@ title: "Zum Gebrauch des Buchs"
 status: writing
 fact_check: requested   # disabled | optional | requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -29,9 +29,18 @@ Dieser Band beschreibt die griechische Westküste vom Nordende Korfus bis zur S�
 
 Die Kapitel folgen der Route von Norden nach Süden: Korfu und die Küste von Epirus, Paxos mit Preveza und dem Amvrakischen Golf, Lefkas mit dem Binnenmeer zwischen den Inseln und dem Festland, Kefalonia und Ithaka, Zakynthos mit der Westküste der Peloponnes und schließlich Messenien und die Mani. Die beiden letzten Kapitel wenden sich nach Osten in den Golf von Patras und den Golf von Korinth. Wer umgekehrt fährt, liest die Kapitel und die Abschnitte darin von hinten nach vorn.
 
-Dieses erste Kapitel fasst zusammen, was für das ganze Revier gilt: Wind, Strömung und Seegang, Seezeichen, Wetterberichte und Funk, Formalitäten sowie Sperr- und Schutzgebiete. Was nur für einen Hafen oder eine Passage gilt, steht im jeweiligen Abschnitt.
+ Was nur für einen Hafen oder eine Passage gilt, steht im jeweiligen Abschnitt.
 
 ### Grundlage und Stand
+
+Für die griechische Westküste und den Golf von Korinth ist die jüngere Fassung von Pub. 132 als Abgleichsquelle verfügbar.
+
+Vorliegende Abgleichsausgabe:
+- NGA, Pub. 132, *Sailing Directions (Enroute) Eastern Mediterranean*, 16. Auflage 2020, berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024 [@src-nga-pub132-2020-stand2024, Preface, S. II].
+
+**Bearbeitungsstand:** Die neueren Ausgaben stehen zum Abgleich bereit; die Einzelangaben sind noch nicht vollständig neu geprüft. „Stand 2011“ bezeichnet weiterhin ältere, nicht neu bestätigte Angaben. Das Leuchtfeuerverzeichnis Pub. 113 wird in der Ausgabe 2011 verwendet.
+
+**Bisherige Textgrundlage:**
 
 Ausgangspunkt ist das amtliche US-Seehandbuch Pub. 132, Sailing Directions (Enroute) Eastern Mediterranean, mit den Sektoren 7 und 8, dazu die Leuchtfeuerangaben aus dem US-Leuchtfeuerverzeichnis Pub. 113 [@src-nga-pub132-2011; @src-nga-pub113-2011]. Beide Werke haben den Stand 2011, sind gemeinfrei und für die Berufsschifffahrt geschrieben. Liegeplätze für Fähren und Tanker, Lotsenpflichten für Handelsschiffe und ähnliche Angaben fehlen hier deshalb weitgehend; was für Yachten zählt, wird aus weiteren, jeweils genannten Quellen ergänzt.
 
