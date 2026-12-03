@@ -27,7 +27,7 @@ Werden in separaten Laufdateien dokumentiert.
 
 ### Gezeiten und Wasserstand
 
-Der Tidenhub an der tyrrhenischen Küste ist klein, in Neapel und Reggio Calabria um 0,3 m bei Springzeit. Wind und Luftdruck bestimmen den Wasserstand stärker: In Neapel steigt das Wasser bei Südwind um bis zu 0,3 m und fällt bei kräftigem Nordwind um etwa denselben Betrag. In Salerno hebt sich der Pegel vor starkem Süd- oder Südwestwind oft so weit, dass die Kais überflutet werden; schlägt das Wetter um, sinkt er rasch und erzeugt Ströme, die das Einlaufen erschweren (Stand 2011).
+An der tyrrhenischen Küste überwiegt beim Wasserstand der Einfluss von Wind und Luftdruck gegenüber der Gezeit. Neapel und Reggio Calabria haben bei Springzeit einen Tidenhub um 0,3 m. Südwind kann den Pegel in Neapel zusätzlich um bis zu 0,3 m heben; kräftiger Nordwind senkt ihn etwa um denselben Betrag. In Salerno können vor starkem Süd- oder Südwestwind die Kais überflutet werden. Beim Wetterumschlag fällt das Wasser rasch zurück, mit Strömungen, die das Einlaufen erschweren (Stand 2011).
 
 ### Carrobio
 
@@ -57,7 +57,7 @@ Ursache der Ströme ist ein Unterschied im Wasserstand zwischen Ionischem und Ty
 
 Libeccio und Scirocco treffen die nach SW und S offenen Häfen am stärksten, so Neapel, Pozzuoli, Castellammare di Stabia und Salerno. Vor Isola di Dino im Golf von Policastro bilden sich bei Wind zwischen ENE und N Strudel, die den Ankerplatz unhaltbar machen. In der Straße von Messina erzeugen Südweststürme gegen den Strom eine kurze, gefährliche See.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), Sektor 13: Civitavecchia, Fiumicino, Anzio, Isole Pontine (13.19), Napoli, Torre Annunziata, Salerno, Isola di Dino (13.60), Vibo Valentia Marina, Scilla (13.76), Punta Pezzo (13.78), Reggio Calabria.
 - Meteored (ilmeteo.net): Alla scoperta delle misteriose correnti dello Stretto di Messina (23.6.2022). https://www.ilmeteo.net/notizie/scienza/stretto-messina-correnti-miti-leggende-vortici-scilla-cariddi.html, abgerufen 3.12.2026.
