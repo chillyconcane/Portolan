@@ -1,0 +1,24 @@
+{
+  "book_branch": "buch/adria",
+  "status": "approved-design-draft",
+  "print_ready": false,
+  "native_front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "full_preview": "cover/umschlag-vorschau.png",
+  "master": "SVG files contain editable text; embedded logo remains raster",
+  "media_source": "site/portolan-media/assets/adria on main",
+  "approval": "quellen/gebietsskizze-20261204/bildfreigabe.json",
+  "references": [
+    {
+      "id": "ref-img-gebietsskizze-ostadria-skizzenstil-2026-12-04",
+      "file": "reference-images/ref-img-gebietsskizze-ostadria-skizzenstil-2026-12-04.png",
+      "sha256": "a25ae6c286f3152f3ea0a56de40bc8bf0d46813fd6710b597258e2157f212689"
+    },
+    {
+      "id": "ref-img-cover-ostadria-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-ostadria-portolan-2026-12-04.png",
+      "sha256": "f4aa9f52f707a726bb4bef0a7499b1a0048a7d1c4edda8099458da675310945e"
+    }
+  ]
+}
