@@ -203,6 +203,7 @@ structure:
       path: chapters/05-antibes-nizza-monaco-und-menton/sections/06-menton.md
 
 public:
+  show: true
   site: true
   search: true
   feedback: "off"
