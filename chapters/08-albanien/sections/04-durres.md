@@ -48,6 +48,6 @@ Der Hafen von Durrës (41°19'N, 19°27'E) liegt dicht östlich von Kep i Durrë
 
 [QUELLE PRÜFEN: Marina und Liegeplätze für Yachten in Durrës, Einklarieren, heutiger Stand der Warnungen zu Minen und Seezeichen]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 9.8 und 9.9.
