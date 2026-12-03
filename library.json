@@ -654,7 +654,7 @@
       "title": "Portolan Adria",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für die Adria nach den Sailing Directions PUB 131 und PUB 132.",
+      "description": "Revierführer für die Adria.",
       "volumes": [
         "buch/adria",
         "buch/italiens-ostkueste"
@@ -665,7 +665,7 @@
       "title": "Portolan Ägypten und Levante",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für die Südostküste des Mittelmeers nach den Sailing Directions PUB 132: Ägypten, Israel, Libanon und Syrien.",
+      "description": "Revierführer für die Südostküste des Mittelmeers: Ägypten, Israel, Libanon und Syrien.",
       "volumes": [
         "buch/aegypten-und-levante"
       ]
@@ -675,7 +675,7 @@
       "title": "Portolan Griechenland",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für Griechenland nach den Sailing Directions PUB 132: Ionisches Meer, Südägäis, Nordägäis, Rund um Athen.",
+      "description": "Revierführer für Griechenland: Ionisches Meer, Südägäis, Nordägäis, Rund um Athen.",
       "volumes": [
         "buch/ionisches-meer",
         "buch/suedaegaeis",
@@ -688,7 +688,7 @@
       "title": "Portolan Italien und Malta",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für die Westküste Italiens, die großen Inseln und Malta nach den Sailing Directions PUB 131: Sizilien mit Liparischen Inseln und Malta, Tyrrhenisches Meer, Sardinien, Ligurien und Toskana.",
+      "description": "Revierführer für die Westküste Italiens, die großen Inseln und Malta: Sizilien mit Liparischen Inseln und Malta, Tyrrhenisches Meer, Sardinien, Ligurien und Toskana.",
       "volumes": [
         "buch/sizilien-und-malta",
         "buch/tyrrhenisches-meer",
@@ -701,7 +701,7 @@
       "title": "Portolan Maghreb",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für die Mittelmeerküste Nordafrikas nach den Sailing Directions PUB 131 und PUB 132: Tunesien und Libyen, Marokko und Algerien.",
+      "description": "Revierführer für die Mittelmeerküste Nordafrikas: Tunesien und Libyen, Marokko und Algerien.",
       "volumes": [
         "buch/tunesien-und-libyen",
         "buch/marokko-und-algerien"
@@ -712,7 +712,7 @@
       "title": "Portolan Spanien und Gibraltar",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für Spanien und Gibraltar nach den Sailing Directions PUB 131: Balearen, Spaniens Ostküste, Costa del Sol und Straße von Gibraltar.",
+      "description": "Revierführer für Spanien und Gibraltar: Balearen, Spaniens Ostküste, Costa del Sol und Straße von Gibraltar.",
       "volumes": [
         "buch/balearen",
         "buch/spaniens-ostkueste",
@@ -724,7 +724,7 @@
       "title": "Portolan Südfrankreich und Korsika",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für die französische Mittelmeerküste und Korsika nach den Sailing Directions PUB 131: Korsika und die Straße von Bonifacio, Côte d'Azur und Monaco, Provence und Golfe du Lion.",
+      "description": "Revierführer für die französische Mittelmeerküste und Korsika: Korsika und die Straße von Bonifacio, Côte d'Azur und Monaco, Provence und Golfe du Lion.",
       "volumes": [
         "buch/korsika",
         "buch/cote-d-azur",
@@ -736,7 +736,7 @@
       "title": "Portolan Türkei und Zypern",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für die türkische Küste und Zypern nach den Sailing Directions PUB 132: Türkische Ägäis, Lykien mit türkischer Südküste und Zypern.",
+      "description": "Revierführer für die türkische Küste und Zypern: Türkische Ägäis, Lykien mit türkischer Südküste und Zypern.",
       "volumes": [
         "buch/tuerkische-aegaeis",
         "buch/lykien-und-zypern"
