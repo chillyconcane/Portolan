@@ -41,6 +41,6 @@ Ein Sperrgebiet umgibt Sazan bis 1 sm seewärts. Nach der Vorlage ist vor dem Be
 
 [QUELLE PRÜFEN: Nationalpark und Meeresschutzgebiet Karaburun–Sazan, Regeln und Ankerbuchten; heutiger Status von Sazan und des Sperrgebiets]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 9.2 bis 9.4.
