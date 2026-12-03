@@ -13,3 +13,10 @@ entries:
   commit: a3b13eeee3112ad6b89041b1d5112675fc2a7abf
   action: revoked
   note: Begrenzte Ausgabenverweis-Korrektur abgeschlossen; bisherige Schreibsperre wiederhergestellt. Keine Text- oder Kapitelfreigabe.
+- kind: writing
+  id: sec-01-01-zum-gebrauch-des-buchs
+  action: granted
+  at: '2026-12-03T21:05:36+01:00'
+  by: ploeffler
+  commit: 0f16e095f57d439977aa299bfc7c7a9387a5a480
+  note: 'Im Chat ausdrücklich beauftragt: Abschnittssperren aufheben, Sprachüberarbeitung durchführen, eigener PR je Abschnitt und Übernahme nach erfolgreichem validate. Bevollmächtigung PR 133, Review 6170385336.'

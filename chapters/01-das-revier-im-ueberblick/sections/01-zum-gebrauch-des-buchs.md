@@ -5,7 +5,7 @@ title: "Zum Gebrauch des Buchs"
 status: writing
 fact_check: requested   # disabled | optional | requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -27,21 +27,21 @@ Ausgewertet: Pub. 132 (2011), Sektoren 6, 14 und 18; Pub. 113 (2011); ergänzend
 
 Dieser Band beschreibt die südliche Ägäis: die Kykladen, den Dodekanes mit Rhodos, die Inselbrücke Karpathos und Kasos mit dem abgelegenen Kastellorizo und schließlich Kreta. Im Westen schließt er an den Band „Rund um Athen“ an, der bei Kap Sounion und der Kea-Straße endet; im Norden übernimmt der Band „Nordägäis“ mit Ikaria, Fourni und Samos. Die türkische Küste gegenüber dem Dodekanes behandelt der Band „Türkische Ägäis“.
 
-Die Kapitel folgen einer Route von West nach Ost und dann nach Süden: Westkykladen von Kea bis Milos, die nördlichen Kykladen von Andros bis Mykonos, die mittleren Kykladen um Paros und Naxos, die Südkykladen bis Santorini und Anafi, danach der nördliche und der südliche Dodekanes, Rhodos, Karpathos mit Kasos und Kastellorizo. Die beiden letzten Kapitel umrunden Kreta, erst die Nordküste von West nach Ost, dann die West- und Südküste. Wer anders herum fährt, liest die Kapitel und Abschnitte in umgekehrter Folge.
+Die Kapitel folgen einer Route von West nach Ost und dann nach Süden: Westkykladen von Kea bis Milos, die nördlichen Kykladen von Andros bis Mykonos, die mittleren Kykladen um Paros und Naxos, die Südkykladen bis Santorini und Anafi, danach der nördliche und der südliche Dodekanes, Rhodos, Karpathos mit Kasos und Kastellorizo. Die beiden letzten Kapitel umrunden Kreta, erst die Nordküste von West nach Ost, dann die West- und Südküste.
 
-Dieses erste Kapitel fasst zusammen, was für das ganze Revier gilt: den Meltemi, die übrigen Winde, Strömung und Seegang, Seezeichen, Wetterberichte und Funk, die Formalitäten mit den Besonderheiten an der Seegrenze zur Türkei sowie Sperr- und Schutzgebiete. Was nur für einen Hafen oder eine Passage gilt, steht im jeweiligen Abschnitt.
+ Was nur für einen Hafen oder eine Passage gilt, steht im jeweiligen Abschnitt.
 
 ### Grundlage und Stand
-
 
 Für die Kykladen, den Dodekanes und Kreta steht die jüngere Fassung von Pub. 132 zum Abgleich bereit.
 
 Vorliegende Abgleichsausgabe:
 - NGA, Pub. 132, *Sailing Directions (Enroute) Eastern Mediterranean*, 16. Auflage 2020, berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024 [@src-nga-pub132-2020-stand2024, Preface, S. II].
 
-Die bisherigen Einzelangaben sind damit noch nicht vollständig neu geprüft. Ältere Fundstellen und der Vermerk „Stand 2011“ behalten ihre Bedeutung, bis die betreffende Angabe mit neuerer Quelle abgeglichen ist. Die hier verwendete *List of Lights*, Pub. 113, bleibt die Ausgabe 2011.
+**Bearbeitungsstand:** Die neueren Ausgaben stehen zum Abgleich bereit; die Einzelangaben sind noch nicht vollständig neu geprüft. „Stand 2011“ bezeichnet weiterhin ältere, nicht neu bestätigte Angaben. Das Leuchtfeuerverzeichnis Pub. 113 wird in der Ausgabe 2011 verwendet.
 
 **Bisherige Textgrundlage:**
+
 Ausgangspunkt ist das amtliche US-Seehandbuch Pub. 132, Sailing Directions (Enroute) Eastern Mediterranean, mit den Sektoren 6 (Rhodos, Karpathos und Kreta), 14 (Kykladen) und 18 (Dodekanes), dazu die Leuchtfeuerangaben aus dem US-Leuchtfeuerverzeichnis Pub. 113 [@src-nga-pub132-2011; @src-nga-pub113-2011]. Beide Werke haben den Stand 2011, sind gemeinfrei und für die Berufsschifffahrt geschrieben. Angaben für Frachter und Fähren fehlen hier deshalb weitgehend; was für Yachten zählt, wird aus weiteren, jeweils genannten Quellen ergänzt.
 
 Seit 2011 haben sich Häfen, Marinas, Gebühren, Vorschriften und Seezeichen vielfach geändert. Für dieses Buch gilt deshalb:
