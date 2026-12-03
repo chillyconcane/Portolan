@@ -47,12 +47,23 @@ In der Bucht von Talamone ist Nordwest oft stark und wirft auf der Reede Seegang
 
 (Alle Angaben Stand 2011.)
 
+Ein neueres Hafenhandbuch bestätigt das Bild für die Küste zwischen La Spezia und dem Argentario: Vom Herbst bis zum Frühjahr kommen die vorherrschenden Winde aus dem Nordostquadranten, und Stürme sind in dieser Zeit häufiger. Die Seebrise, die tagsüber aus W bis SW einsetzt, erreicht selten mehr als 4 Bft. Zirren über dem Kanal von Piombino gelten als Vorzeichen für Libeccio oder Böen aus Süd (Frangente, Nachtrag 2024).
+
+### Genua-Tief
+
+Das Revier liegt dort, wo sich das bekannteste Tief des Mittelmeers bildet. Das Genua-Tief entsteht über dem Golf von Genua und dem Ligurischen Meer, wenn ein Höhentrog von Westen gegen Südfrankreich und die Alpen zieht. Kalte Luft strömt dann durch das Rhônetal ins Mittelmeer, im Löwengolf und über Sardinien und Korsika weht Mistral, während sich auf der Lee-Seite der Alpen das Tief vertieft. Genua selbst bekommt danach Wind aus östlichen Richtungen (ilmeteo.net, 2023). Ein solches Tief kann in jeder Jahreszeit entstehen; im Sommer liegt sein Kern meist weiter südlich. An der ligurischen Küste bringt es oft starken Regen, und auf das Ligurische Meer weht Libeccio (Wikipedia, Genoa low).
+
+Wer im Golf von Genua unterwegs ist, sollte deshalb jede Mistralwarnung für den Löwengolf und Korsika auch als Hinweis auf eine Wetteränderung im eigenen Revier lesen.
+
 ### Nebel
 
 Nebel ist selten. Wenn er auftritt, dann meist am frühen Morgen, und er löst sich kurz nach Sonnenaufgang auf.
 
-[QUELLE PRÜFEN: Häufigkeit von Libeccio- und Mistrallagen im Sommer, Genua-Tief als Wetterlage, Gewitterhäufigkeit an der Riviera; die Vorlage behandelt diese Punkte nicht]
+Zahlen dazu, wie oft im Sommer Libeccio- oder Mistrallagen auftreten und wie häufig Gewitter an der Riviera sind, waren in den zugänglichen Quellen nicht zu ermitteln.
 
 ### Quellen
 
 - NGA, Pub. 131 (2011), 10.1 (Winds—Weather); Sektor 10: Sanremo, Imperia (10.4), Vado Ligure, Genova (10.17), Golfo della Spezia, Marina di Carrara, Marina di Pisa, Portoferraio (10.52); Sektor 13: Piombino (13.3), Talamone (13.7).
+- Frangente: Portolano Cartografico 2, Mar Ligure – Tirreno settentrionale e Corsica, Nachtrag vom 9.9.2024. https://frangente.com/trunk/pr_upd_6750_p2-2-agg-09_2024.pdf, abgerufen 3.12.2026.
+- Meteored (ilmeteo.net): Alla scoperta della „Genoa low“ (24.10.2023). https://www.ilmeteo.net/notizie/scienza/alla-scoperta-della-genoa-low-ciclogenesi-orografica-piu-famosa-del-mediterraneo.html, abgerufen 3.12.2026.
+- Wikipedia: Genoa low. https://en.wikipedia.org/wiki/Genoa_low, abgerufen 3.12.2026.
