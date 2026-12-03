@@ -31,15 +31,15 @@ Kapitel 1 enthält, was für das ganze Revier gilt. Kapitel 2 behandelt die Süd
 
 ### Grundlage und Stand
 
-
 Der Abgleich der marokkanischen und algerischen Mittelmeerküste kann die neuere Ausgabe von Pub. 131 heranziehen.
 
 Vorliegende Abgleichsausgabe:
 - NGA, Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, berichtigt bis 5. Juli 2025 [@src-nga-pub131-2025, Preface, S. II].
 
-Die bisherigen Einzelangaben sind damit noch nicht vollständig neu geprüft. Ältere Fundstellen und der Vermerk „Stand 2011“ behalten ihre Bedeutung, bis die betreffende Angabe mit neuerer Quelle abgeglichen ist. Die hier verwendete *List of Lights*, Pub. 113, bleibt die Ausgabe 2011.
+**Bearbeitungsstand:** Die neueren Ausgaben stehen zum Abgleich bereit; die Einzelangaben sind noch nicht vollständig neu geprüft. „Stand 2011“ bezeichnet weiterhin ältere, nicht neu bestätigte Angaben. Das Leuchtfeuerverzeichnis Pub. 113 wird in der Ausgabe 2011 verwendet.
 
 **Bisherige Textgrundlage:**
+
 Grundlage ist das US-amerikanische Seehandbuch Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 15. Auflage 2011, berichtigt bis zum 4. Juni 2011, herausgegeben von der National Geospatial-Intelligence Agency (NGA). Verwendet sind die Südseite von Sektor 1 (Straße von Gibraltar), Sektor 5 (Marokko), Sektor 6 (Westalgerien bis Cap Matifou) und der Westteil von Sektor 7 bis Cap Roux. Für Leuchtfeuer dient die *List of Lights* der NGA (Pub. 113, Ausgabe 2011).
 
 Pub. 131 richtet sich an die Berufsschifffahrt. Marinas, Fischerhäfen und Ankerplätze kommen nur am Rand vor, Einreiseregeln für Sportboote gar nicht. Diese Teile beruhen auf eigener Recherche mit Quelle und Stand.
@@ -66,7 +66,7 @@ Leuchtfeuer erscheinen nur, wo sie für die Ansteuerung wichtig sind; Kennungen,
 
 Das Buch dient der Planung. Amtliche Seekarten, Leuchtfeuerverzeichnisse, Nachrichten für Seefahrer und die Anweisungen der Hafen- und Marinebehörden ersetzt es nicht. Schwimmende Seezeichen liegen nach dem Warnhinweis der NGA nie exakt auf ihrer Kartenposition; ein Standort darf nicht allein auf eine Tonne gestützt werden. Die aktuellen amtlichen Unterlagen sind vor dem Törn zu beschaffen, die Verantwortung für die Schiffsführung bleibt beim Skipper.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131, Sailing Directions (Enroute) Western Mediterranean, 15. Aufl. 2011
 - NGA, Pub. 113, List of Lights, Radio Aids and Fog Signals, Ausgabe 2011
