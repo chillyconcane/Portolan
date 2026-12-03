@@ -1,0 +1,24 @@
+{
+  "book_branch": "buch/balearen",
+  "status": "approved-design-draft",
+  "print_ready": false,
+  "native_front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "full_preview": "cover/umschlag-vorschau.png",
+  "master": "SVG files contain editable text; embedded logo remains raster",
+  "media_source": "site/portolan-media/assets/balearen on main",
+  "approval": "quellen/gebietsskizze-20261204/bildfreigabe.json",
+  "references": [
+    {
+      "id": "ref-img-gebietsskizze-balearen-skizzenstil-2026-12-04",
+      "file": "reference-images/ref-img-gebietsskizze-balearen-skizzenstil-2026-12-04.png",
+      "sha256": "287045fa7b5fa61d75e9e73d5bc6c8b4f22e4426c848205da93f1ce8664aa3ce"
+    },
+    {
+      "id": "ref-img-cover-balearen-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-balearen-portolan-2026-12-04.png",
+      "sha256": "1cdf9c9a6d4177aee51dffdabd56a6821e040326c8167e75f53bf00c7c665fa8"
+    }
+  ]
+}
