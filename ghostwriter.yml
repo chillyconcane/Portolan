@@ -474,3 +474,6 @@ style:
 ai_disclosure:
   mode: functions
   placement: imprint
+
+public:
+  show: true
