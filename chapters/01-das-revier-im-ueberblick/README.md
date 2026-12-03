@@ -16,17 +16,17 @@ Pub. 132, allgemeine Hinweise der Sektoren 6, 14 und 18; Vorschriften und Funk w
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Zum Gebrauch des Buchs | `planned` |
-| 1.2 | Meltemi | `planned` |
-| 1.3 | Weitere Winde, Gewitter und Winterstürme | `planned` |
-| 1.4 | Strömung und Seegang | `planned` |
-| 1.5 | Betonnung, Karten, Wetterberichte und Funk | `planned` |
-| 1.6 | Formalitäten in Griechenland und Nähe zur Türkei | `planned` |
-| 1.7 | Sperr- und Schutzgebiete | `planned` |
+| 1.1 | Zum Gebrauch des Buchs | `writing` |
+| 1.2 | Meltemi | `writing` |
+| 1.3 | Weitere Winde, Gewitter und Winterstürme | `writing` |
+| 1.4 | Strömung und Seegang | `writing` |
+| 1.5 | Betonnung, Karten, Wetterberichte und Funk | `writing` |
+| 1.6 | Formalitäten in Griechenland und Nähe zur Türkei | `writing` |
+| 1.7 | Sperr- und Schutzgebiete | `writing` |
 
 ## Kapitelstatus
 
-`planned`
+`in_progress`
 
 ## Kapitelzusammenführung
 

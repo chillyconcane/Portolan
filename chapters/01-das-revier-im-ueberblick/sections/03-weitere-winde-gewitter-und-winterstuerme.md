@@ -2,7 +2,7 @@
 id: sec-01-03-weitere-winde-gewitter-und-winterstuerme
 number: "1.3"
 title: "Weitere Winde, Gewitter und Winterstürme"
-status: planned
+status: writing
 fact_check: requested   # disabled | optional | requested
 approvals:
   writing: false
@@ -21,8 +21,26 @@ Scirocco, Südwind- und Sturmlagen im Winterhalbjahr, Fallböen an hohen Inseln.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Werden in separaten Laufdateien dokumentiert.
+Ausgewertet: Pub. 132 (2011), Sektoren 6, 14 und 18; Pub. 113 (2011); ergänzende Webquellen siehe sources/sources.yml. Stand 3.12.2026.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Außerhalb der Meltemi-Zeit ist das Wetter in der Südägäis wechselhafter, als es der Sommer vermuten lässt. Von Herbst bis Frühjahr ziehen Tiefs durch, und Südwind macht dann Häfen unbrauchbar, die im Sommer gut geschützt sind.
+
+### Südwind und Scirocco
+
+Im Winterhalbjahr bringen Südwinde um Rhodos bewölktes, oft auch diesiges Wetter; in dieser Zeit ist die Navigation in der Straße zwischen Rhodos und dem türkischen Festland besonders vorsichtig zu führen [@src-nga-pub132-2011, Abs. 6.2]. Südostwind kann dort sehr heftig werden und eine schwere See aufwerfen; die Ostküste von Rhodos ist im Winter bei Südost kaum anzulaufen [@src-nga-pub132-2011, Abs. 6.2]. Starker Südwind macht die Einfahrt in den Hafen von Rhodos gefährlich [@src-nga-pub132-2011, Abs. 6.9]. Vor Naxos kommt Südwind außer von Juli bis September häufig vor [@src-nga-pub132-2011, Abs. 14.24]. Halten Südwinde lange an, kann sich der Strom in den Meerengen zwischen Kreta, Kasos und Karpathos umkehren oder verstärken (siehe 1.4) [@src-nga-pub132-2011, Abs. 6.10].
+
+Die Südküste Kretas bekommt im Winter schweres Wetter aus Süd ab und hat deshalb kaum gute Ankerplätze. Bei Schlechtwetter aus Südwest laufen vor Elafonisi im Südwesten Kretas einige der höchsten Wellen des Mittelmeers; auch die Westküste der Insel liegt im Winter dem Wetter aus dem Ionischen Becken offen [@src-nga-pub132-2011, Abs. 6.16].
+
+### Winterstürme
+
+Bei Mykonos sind Stürme und schlechtes Wetter im Februar und März häufig [@src-nga-pub132-2011, Abs. 14.32]. An der Nordküste Kretas ist der Golf von Chania dem Nordwind fast ganz offen. Pub. 132 rät, vor Anker sofort auszulaufen, wenn ein Nordsturm angekündigt ist oder wenn nach einer Südwestlage der Luftdruck plötzlich steigt, weil das einen raschen Umsprung auf Nord ankündigt [@src-nga-pub132-2011, Abs. 6.30].
+
+### Gewitter
+
+[QUELLE PRÜFEN: Häufigkeit und Jahreszeit von Gewittern und Gewitterböen in Kykladen, Dodekanes und um Kreta mit aktueller meteorologischer Quelle belegen; Pub. 132 enthält dazu für dieses Revier keine Angaben.]
+
+### Fallböen an hohen Inseln
+
+Auch bei Wind aus anderen Richtungen als Nord fallen unter hohen Küsten Böen. An der Südküste von Sifnos ist die Bucht von Platys Gialos bei starkem Nordwind wegen heftiger Böen vom hohen Land unsicher [@src-nga-pub132-2011, Abs. 14.8]. In der Bucht von Aigiali an der Nordwestküste von Amorgos treten bei unsicherem Wetter wegen des hohen Landes plötzliche Winddreher und heftige Böen auf [@src-nga-pub132-2011, Abs. 14.19]. In der Bucht von Souda auf Kreta ist Nordwind harmlos, Südwind dagegen sehr böig; am Nordufer weht der Wind oft ganz anders als draußen oder in der Buchtmitte [@src-nga-pub132-2011, Abs. 6.32]. In der Durchfahrt zwischen Koufonisi und der Südostküste Kretas fallen bei Nordwind sehr heftige Böen aus den Bergen [@src-nga-pub132-2011, Abs. 6.26], und die Reede bei Spinalonga im Golf von Mirabello ist wegen häufiger heftiger Böen nur mit Vorsicht zu nutzen [@src-nga-pub132-2011, Abs. 6.39].
