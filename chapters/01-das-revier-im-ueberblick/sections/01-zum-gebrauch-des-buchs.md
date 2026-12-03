@@ -31,15 +31,15 @@ Die marokkanische Seite der Meerenge mit Tanger und Ceuta steht im Band Marokko 
 
 ### Grundlage und Stand
 
-
 Für die Straße von Gibraltar und die spanische Südküste ist eine jüngere Ausgabe von Pub. 131 verfügbar.
 
 Vorliegende Abgleichsausgabe:
 - NGA, Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, berichtigt bis 5. Juli 2025 [@src-nga-pub131-2025, Preface, S. II].
 
-Die bisherigen Einzelangaben sind damit noch nicht vollständig neu geprüft. Ältere Fundstellen und der Vermerk „Stand 2011“ behalten ihre Bedeutung, bis die betreffende Angabe mit neuerer Quelle abgeglichen ist. Die hier verwendete *List of Lights*, Pub. 113, bleibt die Ausgabe 2011.
+**Bearbeitungsstand:** Die neueren Ausgaben stehen zum Abgleich bereit; die Einzelangaben sind noch nicht vollständig neu geprüft. „Stand 2011“ bezeichnet weiterhin ältere, nicht neu bestätigte Angaben. Das Leuchtfeuerverzeichnis Pub. 113 wird in der Ausgabe 2011 verwendet.
 
 **Bisherige Textgrundlage:**
+
 Ausgangspunkt ist das US-amerikanische Seehandbuch Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 15. Auflage 2011, herausgegeben von der National Geospatial-Intelligence Agency (NGA); die Meerenge steht dort in Sektor 1, die Küste von Gibraltar bis Cabo de Palos in Sektor 2. Für Leuchtfeuer dient das Leuchtfeuerverzeichnis Pub. 113 derselben Behörde, Ausgabe 2011. Beide Werke sind für die Berufsschifffahrt geschrieben. Die Sporthäfen der Costa del Sol erwähnen sie kaum; was dazu im Buch steht, beruht auf weiterer Recherche, die im jeweiligen Abschnitt belegt ist.
 
 Verkehrsregeln, Funkkanäle und Häfen haben sich seit 2011 geändert, und seit 2020 kommt es in der Meerenge zu Begegnungen mit Orcas, die die Vorlage nicht kennt. Solche Angaben werden nachrecherchiert und mit Quelle und Stand belegt. Was allein aus der Vorlage kommt und noch nicht bestätigt ist, trägt den Vermerk „Stand 2011“. Ließ sich eine Angabe bei der Nachrecherche im Dezember 2026 weder in amtlichen noch in anderen aktuellen Quellen belegen, steht im Text „nicht ermittelt“.
@@ -64,7 +64,7 @@ Leuchtfeuer und Funknavigationshilfen werden nur genannt, soweit sie für die An
 
 Das Buch ersetzt weder amtliche Seekarten noch Leuchtfeuerverzeichnisse, Hafenhandbücher oder Nachrichten für Seefahrer. Vor jedem Törn sind die aktuellen amtlichen Unterlagen und die Bekanntmachungen der Hafenbehörden einzusehen. Die Verantwortung für Schiff und Besatzung trägt der Skipper.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131, Sailing Directions (Enroute) Western Mediterranean, 15. Aufl. 2011, Preface, Sektor 1, Plan, und Sektor 2, Plan.
 - NGA, Pub. 113, List of Lights, Radio Aids and Fog Signals, 2011.
