@@ -33,7 +33,7 @@ Die marokkanische Seite der Meerenge mit Tanger und Ceuta steht im Band Marokko 
 
 Ausgangspunkt ist das US-amerikanische Seehandbuch Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 15. Auflage 2011, herausgegeben von der National Geospatial-Intelligence Agency (NGA); die Meerenge steht dort in Sektor 1, die Küste von Gibraltar bis Cabo de Palos in Sektor 2. Für Leuchtfeuer dient das Leuchtfeuerverzeichnis Pub. 113 derselben Behörde, Ausgabe 2011. Beide Werke sind für die Berufsschifffahrt geschrieben. Die Sporthäfen der Costa del Sol erwähnen sie kaum; was dazu im Buch steht, beruht auf weiterer Recherche, die im jeweiligen Abschnitt belegt ist.
 
-Verkehrsregeln, Funkkanäle und Häfen haben sich seit 2011 geändert, und seit 2020 kommt es in der Meerenge zu Begegnungen mit Orcas, die die Vorlage nicht kennt. Solche Angaben werden nachrecherchiert und mit Quelle und Stand belegt. Was allein aus der Vorlage kommt und noch nicht bestätigt ist, trägt den Vermerk „Stand 2011“; offene Punkte sind mit [QUELLE PRÜFEN] markiert.
+Verkehrsregeln, Funkkanäle und Häfen haben sich seit 2011 geändert, und seit 2020 kommt es in der Meerenge zu Begegnungen mit Orcas, die die Vorlage nicht kennt. Solche Angaben werden nachrecherchiert und mit Quelle und Stand belegt. Was allein aus der Vorlage kommt und noch nicht bestätigt ist, trägt den Vermerk „Stand 2011“. Ließ sich eine Angabe bei der Nachrecherche im Dezember 2026 weder in amtlichen noch in anderen aktuellen Quellen belegen, steht im Text „nicht ermittelt“.
 
 ### Einheiten und Richtungen
 
