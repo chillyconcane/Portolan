@@ -27,7 +27,7 @@ Werden in separaten Laufdateien dokumentiert.
 
 ### Küstenstrom
 
-Das Wasser der Adria kreist gegen den Uhrzeigersinn. Ein Küstenstrom tritt durch die Straße von Korfu (Stenon Kerkiras) in die Adria ein und setzt an der albanischen Küste nach NW, ab Kep i Gjuhëzës in allgemein nördlicher Richtung. Seine Geschwindigkeit ist unregelmäßig und hängt von den vorherrschenden Winden ab; im Mittel beträgt sie etwa 0,5 kn und nimmt bei Kep i Gjuhëzës merklich zu, besonders bei Südostwind.
+Durch die Straße von Korfu (Stenon Kerkiras) gelangt ein Küstenstrom in die Adria und folgt ihrer Ostseite nach Norden. Vor Albanien setzt er zunächst nach NW, ab Kep i Gjuhëzës allgemein nach N. Er gehört zur gegen den Uhrzeigersinn gerichteten Wasserbewegung der Adria. Mit durchschnittlich etwa 0,5 kn bleibt seine Geschwindigkeit unregelmäßig und windabhängig; bei Kep i Gjuhëzës nimmt sie merklich zu, besonders unter Südostwind.
 
 Entlang der dalmatinischen Küste setzt der Strom an der offenen Küste und in den Kanälen nach NW, mit mittlerer Geschwindigkeit von 0,5 kn. Die Achse des Stroms liegt vor Norddalmatien etwa 9 sm vor Dugi otok und Kornat und hat dort 0,4 bis 0,5 kn. Südwestlich von Premuda teilt er sich: Ein Zweig läuft zwischen Unije und Lošinj in den Mali Kvarnerić, der andere setzt sich entlang der Westküste Istriens fort.
 
@@ -53,7 +53,7 @@ Im Kanal Malog Stona bei Ston ändert sich der Wasserstand periodisch und rasch 
 
 Winde aus SO, S und SW können an der Ostküste schweren Seegang aufbauen. Scirocco und Libeccio bringen hohe See an den Westseiten der dalmatinischen Inseln und bei Rt Movar. Im Sommer erzeugt auch der regelmäßige Wechsel von Land- und Seebrise oft eine recht grobe See.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 9.1, 9.2 ff. (albanische Küste), 10.1, 11.1, Tides—Currents; Kanal Malog Stona (Sektor 10).
 - NGA, Pub. 131 (2011), Sektor 17 (Strom an der italienischen Küste), Sektor 19 (Wasserstand Chioggia), Sektor 20 (Grado), Tides—Currents.
