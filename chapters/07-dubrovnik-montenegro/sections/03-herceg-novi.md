@@ -58,7 +58,7 @@ Die Lotsen sind nach der Vorlage über UKW-Kanal 16 erreichbar (Stand 2011).
 - **Herceg Novi** hat Muringe mit Wasser und Strom.
 - Steuerfreien Diesel gibt es in Porto Montenegro, Portonovi und der Marina Bar.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 9.20 und 9.21.
 - Recherche 27.11.2026 (Lauf run-001): noonsite (Montenegro, Herceg Novi), yacht.de, CruisersWiki (Zelenika).
