@@ -2,7 +2,8 @@
 # Gemeinsam für alle Revierbücher. Nur Quellenangaben, keine Buchtexte.
 # Erstfassung aus der Quellenauswertung des Buchs „Adria“ (Stand 29.11.2026);
 # ergänzt um die Nachrecherche zu Adria, Kapitel 1 (Stand 2.12.2026)
-# und zu Tunesien und Libyen sowie Marokko und Algerien, Kapitel 1 (Stand 3.12.2026).
+# und zu Tunesien und Libyen sowie Marokko und Algerien, Kapitel 1 (Stand 3.12.2026),
+# und zu den vier Bänden Italien und Malta, Kapitel 1 (Stand 3.12.2026).
 #
 # authority:
 #   primary        Hauptquelle für Recherche und Einarbeitung ins Buch
@@ -82,7 +83,7 @@ sources:
   - {id: gov-me, name: "Regierung von Montenegro, Maritime Operations Operational Center (MRCC Bar)", kind: web, category: behoerde, authority: official, url: https://www.gov.me, used_in: {revier-adria: 1}}
   - {id: dpdetare, name: "Drejtoria e Përgjithshme Detare (Seeverwaltung Albanien)", kind: web, category: behoerde, authority: official, url: https://dpdetare.gov.al, used_in: {revier-adria: 1}}
   - {id: mit-gov-it, name: "MIT (Verkehrsministerium Italien), Notruf 1530 der Guardia Costiera", kind: web, category: behoerde, authority: official, url: https://www.mit.gov.it, used_in: {revier-adria: 1}}
-  - {id: marina-idrografico, name: "Istituto Idrografico della Marina (Italien), Avvisi ai naviganti", kind: web, category: behoerde, authority: official, url: https://www.marina.difesa.it, used_in: {revier-adria: 1}}
+  - {id: marina-idrografico, name: "Istituto Idrografico della Marina (Italien), Avvisi ai naviganti", kind: web, category: behoerde, authority: official, url: https://www.marina.difesa.it, used_in: {revier-adria: 1, ligurien-und-toskana: 2, sardinien: 2, tyrrhenisches-meer: 1, sizilien-und-malta: 1}}
   - {id: comune-venezia-maree, name: "Comune di Venezia, Centro Previsioni e Segnalazioni Maree", kind: web, category: behoerde, authority: official, url: https://www.comune.venezia.it, used_in: {revier-adria: 1}}
   - {id: rempec, name: "REMPEC (Regionalzentrum Mittelmeer), Länderprofile", kind: web, category: behoerde, authority: official, url: https://www.rempec.org, used_in: {revier-adria: 1, tunesien-und-libyen: 1, marokko-und-algerien: 1}}
   - {id: auswaertiges-amt, name: "Auswärtiges Amt, Reise- und Sicherheitshinweise (Tunesien, Libyen, Marokko, Algerien)", kind: web, category: behoerde, authority: official, url: https://www.auswaertiges-amt.de, used_in: {tunesien-und-libyen: 2, marokko-und-algerien: 2}}
@@ -121,7 +122,7 @@ sources:
 
   # 3. Revierportale, Wikis und Seglerdienste
   - {id: cruiserswiki, name: "CruisersWiki", kind: web, category: revierportal, authority: supplementary, url: https://www.cruiserswiki.org, used_in: {revier-adria: 48, tunesien-und-libyen: 2}}
-  - {id: noonsite, name: "noonsite", kind: web, category: revierportal, authority: supplementary, url: https://www.noonsite.com, used_in: {revier-adria: 24, tunesien-und-libyen: 3, marokko-und-algerien: 3}}
+  - {id: noonsite, name: "noonsite", kind: web, category: revierportal, authority: supplementary, url: https://www.noonsite.com, used_in: {revier-adria: 24, tunesien-und-libyen: 3, marokko-und-algerien: 3, ligurien-und-toskana: 1, sardinien: 1, tyrrhenisches-meer: 2, sizilien-und-malta: 2}}
   - {id: adac-skipper, name: "ADAC Skipper-Portal", kind: web, category: revierportal, authority: supplementary, url: https://skipper.adac.de, used_in: {revier-adria: "14+1"}}
   - {id: predictwind, name: "PredictWind", kind: web, category: wetter, authority: supplementary, url: https://www.predictwind.com, used_in: {revier-adria: 14}}
   - {id: seahelp, name: "SeaHelp", kind: web, category: seglerdienst, authority: supplementary, url: https://www.sea-help.eu, used_in: {revier-adria: 11}}
@@ -133,11 +134,11 @@ sources:
   - {id: in-your-pocket, name: "In Your Pocket", kind: web, category: reise, authority: supplementary, url: https://www.inyourpocket.com, used_in: {revier-adria: 1}}
   - {id: sail-the-net, name: "sail-the-net", kind: web, category: revierportal, authority: supplementary, url: https://www.sail-the-net.com, used_in: {revier-adria: 1}}
   - {id: marinatips, name: "marinatips", kind: web, category: revierportal, authority: supplementary, url: https://www.marinatips.com, used_in: {revier-adria: "+2"}}
-  - {id: wikipedia, name: "Wikipedia", kind: web, category: wiki, authority: supplementary, url: https://www.wikipedia.org, terms: "CC BY-SA", used_in: {revier-adria: "1+2", tunesien-und-libyen: 1}}
+  - {id: wikipedia, name: "Wikipedia", kind: web, category: wiki, authority: supplementary, url: https://www.wikipedia.org, terms: "CC BY-SA", used_in: {revier-adria: "1+2", tunesien-und-libyen: 1, ligurien-und-toskana: 1, sizilien-und-malta: 1}}
 
-  - {id: rya, name: "RYA, Country specific advice", kind: web, category: seglerdienst, authority: supplementary, url: https://www.rya.org.uk, used_in: {revier-adria: 2}}
+  - {id: rya, name: "RYA, Country specific advice", kind: web, category: seglerdienst, authority: supplementary, url: https://www.rya.org.uk, used_in: {revier-adria: 2, ligurien-und-toskana: 1, sardinien: 1, tyrrhenisches-meer: 1, sizilien-und-malta: 1}}
   - {id: mailasail, name: "mailasail, Navtex-Sendepläne Europa und Mittelmeer", kind: web, category: wetter, authority: supplementary, url: https://weather.mailasail.com, note: "Stand April 2022", used_in: {revier-adria: 1}}
-  - {id: roundrobinvela, name: "Round Robin, Guida rapida VHF nautico", kind: web, category: seglerdienst, authority: supplementary, url: https://www.roundrobinvela.com, used_in: {revier-adria: 1}}
+  - {id: roundrobinvela, name: "Round Robin, Guida rapida VHF nautico", kind: web, category: seglerdienst, authority: supplementary, url: https://www.roundrobinvela.com, used_in: {revier-adria: 1, ligurien-und-toskana: 1, sardinien: 1, tyrrhenisches-meer: 1, sizilien-und-malta: 1}}
   - {id: units-miramare, name: "Universität Triest, Lehrmaterial AMP Miramare", kind: web, category: schutzgebiet, authority: supplementary, url: https://moodle2.units.it, used_in: {revier-adria: 1}}
 
   # 3. Marinas, Charter und Yachtagenturen
@@ -162,11 +163,11 @@ sources:
   - {id: skippercity, name: "skippercity", kind: web, category: charter, authority: supplementary, url: https://www.skippercity.com, used_in: {revier-adria: "+1"}}
 
   # 3. Fachzeitschriften und Presse
-  - {id: yacht-de, name: "Yacht (yacht.de)", kind: web, category: presse, authority: supplementary, url: https://www.yacht.de, used_in: {revier-adria: "8+1"}}
+  - {id: yacht-de, name: "Yacht (yacht.de)", kind: web, category: presse, authority: supplementary, url: https://www.yacht.de, used_in: {revier-adria: "8+1", sardinien: 1}}
   - {id: total-croatia-news, name: "Total Croatia News", kind: web, category: presse, authority: supplementary, url: https://www.total-croatia-news.com, used_in: {revier-adria: 4}}
   - {id: dockwalk, name: "Dockwalk", kind: web, category: presse, authority: supplementary, url: https://www.dockwalk.com, used_in: {revier-adria: 3}}
   - {id: adriaports, name: "adriaports", kind: web, category: presse, authority: supplementary, url: https://www.adriaports.com, used_in: {revier-adria: 1}}
-  - {id: figaro-nautisme, name: "Figaro Nautisme", kind: web, category: presse, authority: supplementary, url: https://figaronautisme.meteoconsult.fr, used_in: {revier-adria: 1}}
+  - {id: figaro-nautisme, name: "Figaro Nautisme", kind: web, category: presse, authority: supplementary, url: https://figaronautisme.meteoconsult.fr, used_in: {revier-adria: 1, sardinien: 1, tyrrhenisches-meer: 1}}
   - {id: sta, name: "STA (Slowenische Presseagentur)", kind: web, category: presse, authority: supplementary, url: https://english.sta.si, used_in: {revier-adria: 1}}
   - {id: superyachtnews, name: "SuperyachtNews", kind: web, category: presse, authority: supplementary, url: https://www.superyachtnews.com, used_in: {revier-adria: 1}}
   - {id: slovenia-times, name: "The Slovenia Times", kind: web, category: presse, authority: supplementary, url: https://sloveniatimes.com, used_in: {revier-adria: 1}}
@@ -199,8 +200,41 @@ sources:
   # 4. Kartenwerke und Datenbanken
   - {id: openseamap, name: "OpenSeaMap", kind: geodata, category: karte, authority: supplementary, url: https://www.openseamap.org, tool: openseamap, terms: "Daten ODbL 1.0, Kartenbilder CC BY-SA 2.0", used_in: {revier-adria: "1+1"}}
   - {id: openstreetmap, name: "OpenStreetMap", kind: geodata, category: karte, authority: supplementary, url: https://www.openstreetmap.org, tool: openseamap, terms: "ODbL 1.0; Nennung „© OpenStreetMap-Mitwirkende“", note: "Küstenlinien der Hafenpläne (Bildnachweis in 40 Abschnitten); Abfrage über das Werkzeug openseamap", used_in: {revier-adria: 40}}
-  - {id: mysea, name: "mySea", kind: web, category: datenbank, authority: supplementary, url: https://www.my-sea.com, used_in: {revier-adria: "8+2"}}
+  - {id: mysea, name: "mySea", kind: web, category: datenbank, authority: supplementary, url: https://www.my-sea.com, used_in: {revier-adria: "8+2", sardinien: 2}}
   - {id: noforeignland, name: "noforeignland", kind: web, category: datenbank, authority: supplementary, url: https://www.noforeignland.com, used_in: {revier-adria: 3}}
   - {id: navily, name: "Navily", kind: web, category: datenbank, authority: supplementary, url: https://www.navily.com, used_in: {revier-adria: 2}}
+  # Nachrecherche Italien und Malta, Kapitel 1 (Stand 3.12.2026)
+  - {id: mase-gov-it, name: "Ministero dell'Ambiente e della Sicurezza Energetica (MASE), Verordnungen der Meeresschutzgebiete und Nationalparks", kind: web, category: behoerde, authority: official, url: https://www.mase.gov.it, used_in: {ligurien-und-toskana: 1, sardinien: 1, tyrrhenisches-meer: 1, sizilien-und-malta: 1}}
+  - {id: meteoam, name: "Aeronautica Militare, Seewetterbericht Meteomar", kind: web, category: wetter, authority: official, url: https://www.meteoam.it, used_in: {ligurien-und-toskana: 1, sardinien: 1, tyrrhenisches-meer: 1, sizilien-und-malta: 1}}
+  - {id: meteo-france, name: "Météo-France, Guide marine (Ausgabe 2022)", kind: web, category: wetter, authority: official, url: https://meteofrance.fr, used_in: {ligurien-und-toskana: 1, sardinien: 1}}
+  - {id: isprambiente, name: "ISPRA (Umweltinstitut Italien), Wellenmessnetz", kind: web, category: behoerde, authority: official, url: https://www.isprambiente.gov.it, used_in: {sardinien: 1, sizilien-und-malta: 1}}
+  - {id: apat-atlante-onde, name: "APAT, Atlante delle onde nei mari italiani (2004)", kind: web, category: wetter, authority: official, url: https://ancientportsantiques.com, note: "Textband über eine Drittseite gelesen; Tabellen nicht lesbar", used_in: {ligurien-und-toskana: 1, sardinien: 1}}
+  - {id: iccat, name: "ICCAT, Verzeichnis der genehmigten Thunfischfallen", kind: web, category: behoerde, authority: official, url: https://www.iccat.int, used_in: {sardinien: 1, sizilien-und-malta: 1}}
+  - {id: transport-malta, name: "Transport Malta, Notices to Mariners und Verkehrsdienste", kind: web, category: behoerde, authority: official, url: https://www.transport.gov.mt, used_in: {sizilien-und-malta: 2}}
+  - {id: servizz-gov-mt, name: "servizz.gov.mt (Regierungsportal Malta), Zoll", kind: web, category: behoerde, authority: official, url: https://www.servizz.gov.mt, used_in: {sizilien-und-malta: 1}}
+  - {id: gov-mt, name: "Regierung von Malta, Pressemitteilungen", kind: web, category: behoerde, authority: official, url: https://www.gov.mt, used_in: {sizilien-und-malta: 1}}
+  - {id: portofino-amp, name: "Meeresschutzgebiet Portofino", kind: web, category: schutzgebiet, authority: official, url: https://www.portofinoamp.it, used_in: {ligurien-und-toskana: 1}}
+  - {id: islepark, name: "Nationalpark Arcipelago Toscano", kind: web, category: schutzgebiet, authority: official, url: https://www.islepark.it, used_in: {ligurien-und-toskana: 1}}
+  - {id: pelagos, name: "Pelagos-Schutzgebiet für Meeressäuger", kind: web, category: schutzgebiet, authority: official, url: https://pelagos-sanctuary.org, used_in: {ligurien-und-toskana: 1}}
+  - {id: alghero-parks, name: "Parco di Porto Conte und AMP Capo Caccia – Isola Piana", kind: web, category: schutzgebiet, authority: official, url: https://www.algheroparks.it, used_in: {sardinien: 1}}
+  - {id: comune-cabras, name: "Gemeinde Cabras, AMP Penisola del Sinis – Isola di Mal di Ventre", kind: web, category: schutzgebiet, authority: official, url: https://cabras-api.municipiumapp.it, used_in: {sardinien: 1}}
+  - {id: cilento-ediano, name: "Nationalpark Cilento, AMP Costa degli Infreschi e della Masseta", kind: web, category: schutzgebiet, authority: official, url: https://www.cilentoediano.it, used_in: {tyrrhenisches-meer: 1}}
+  - {id: centrostudi-ustica, name: "Centro Studi Ustica, Regelwerk des Meeresschutzgebiets (Zusammenfassung)", kind: web, category: schutzgebiet, authority: supplementary, url: https://www.centrostudiustica.it, used_in: {sizilien-und-malta: 1}}
+  - {id: oeamtc, name: "ÖAMTC, Revierinformationen Italien", kind: web, category: seglerdienst, authority: supplementary, url: https://www.oeamtc.at, used_in: {ligurien-und-toskana: 2, sardinien: 2, tyrrhenisches-meer: 2, sizilien-und-malta: 2}}
+  - {id: iyba, name: "IYBA, Meldungen zu Zollvorschriften (Rundschreiben 11/2026 der Agenzia delle Dogane)", kind: web, category: seglerdienst, authority: supplementary, url: https://www.iyba.org, note: "amtliches Rundschreiben vor Übernahme gegenlesen", used_in: {ligurien-und-toskana: 1, sardinien: 1, tyrrhenisches-meer: 1, sizilien-und-malta: 1}}
+  - {id: iz0kba, name: "iz0kba, Frequenze nautiche VHF", kind: web, category: seglerdienst, authority: supplementary, url: https://www.iz0kba.it, used_in: {ligurien-und-toskana: 1, sardinien: 1, tyrrhenisches-meer: 1, sizilien-und-malta: 1}}
+  - {id: frangente, name: "Frangente, Portolano Cartografico (Nachträge)", kind: web, category: seehandbuch, authority: supplementary, url: https://frangente.com, used_in: {ligurien-und-toskana: 2}}
+  - {id: filovent, name: "Filovent (Charteragentur), Magazin", kind: web, category: seglerdienst, authority: supplementary, url: https://www.filovent.com, used_in: {sardinien: 2}}
+  - {id: nautica-it, name: "nautica.it", kind: web, category: presse, authority: supplementary, url: https://www.nautica.it, note: "Disciplinare Asinara 2024 dort abgelegt", used_in: {sardinien: 1}}
+  - {id: ilmeteo, name: "Meteored (ilmeteo.net)", kind: web, category: wetter, authority: supplementary, url: https://www.ilmeteo.net, used_in: {ligurien-und-toskana: 1, sardinien: 1, tyrrhenisches-meer: 2, sizilien-und-malta: 2}}
+  - {id: nimbus, name: "Nimbus (Zeitschrift der Società Meteorologica Italiana)", kind: web, category: wetter, authority: supplementary, url: https://www.nimbus.it, used_in: {sardinien: 1}}
+  - {id: windfinder, name: "Windfinder, Windstatistiken", kind: web, category: wetter, authority: supplementary, url: https://www.windfinder.com, used_in: {tyrrhenisches-meer: 1}}
+  - {id: revue-maritime, name: "Revue Maritime (IFM), Nr. 517", kind: web, category: presse, authority: supplementary, url: https://www.ifmer.org, used_in: {sardinien: 2}}
+  - {id: giornale-della-vela, name: "Giornale della Vela", kind: web, category: presse, authority: supplementary, url: https://www.giornaledellavela.com, used_in: {ligurien-und-toskana: 1, sardinien: 1, tyrrhenisches-meer: 1, sizilien-und-malta: 1}}
+  - {id: unione-sarda, name: "L'Unione Sarda", kind: web, category: presse, authority: supplementary, url: https://www.unionesarda.it, used_in: {sardinien: 1}}
+  - {id: qds, name: "Quotidiano di Sicilia (QdS)", kind: web, category: presse, authority: supplementary, url: https://qds.it, used_in: {sizilien-und-malta: 1}}
+  - {id: lapresse, name: "LaPresse", kind: web, category: presse, authority: supplementary, url: https://www.lapresse.it, used_in: {tyrrhenisches-meer: 1}}
+  - {id: mondo-balneare, name: "Mondo Balneare", kind: web, category: presse, authority: supplementary, url: https://www.mondobalneare.com, used_in: {tyrrhenisches-meer: 1}}
+  - {id: dissapore, name: "Dissapore", kind: web, category: presse, authority: supplementary, url: https://www.dissapore.com, used_in: {ligurien-und-toskana: 1}}
   - {id: nga-dnc, name: "NGA Digital Nautical Charts 8, 9 und 10", kind: chart, category: seekarte, authority: official, url: https://msi.nga.mil, note: "nur nach Angabe von Pub. 131/132 genannt", used_in: {revier-adria: 1}}
   - {id: us-charts-54xxx, name: "US-Seekarten 54095 bis 54223 (Kartenrahmen in den NGA-Übersichten)", kind: chart, category: seekarte, authority: official, url: https://msi.nga.mil, used_in: {revier-adria: 0}}
