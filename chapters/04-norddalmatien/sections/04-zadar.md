@@ -61,7 +61,7 @@ Zadar (44°07'N, 15°13'E) liegt auf einer vorgelagerten Halbinsel. Der alte Haf
 - **Privlački zaton** zwischen Rt Artić und Rt Kozjak, 2 sm NW: Ankern unter dem Südufer von Vir auf 11 bis 20 m, weicher Schlick.
 - **Privlački gaz:** 27 m breiter, mit Baken bezeichneter Bootskanal zwischen dem Südostende von Vir und dem Festland, überspannt von einer Brücke mit 9 m lichter Höhe.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 11.9, 11.10 und 11.16.
 - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Zadar, Marinas), noonsite, ADAC Skipper-Portal, PredictWind.
