@@ -1,0 +1,98 @@
+{
+  "issue": 265,
+  "package": 1,
+  "task_count": 7,
+  "tasks": [
+    {
+      "task": "sketch",
+      "book_branch": "buch/adria",
+      "source_commit": "4fbbbbcb4ad447d4eac4c7308158fbfb74305daa",
+      "title": "Ostadria",
+      "status": "generated-and-visually-reviewed",
+      "print_ready": false,
+      "files": {
+        "site/portolan-media/assets/adria/gebietsskizze.png": "a25ae6c286f3152f3ea0a56de40bc8bf0d46813fd6710b597258e2157f212689",
+        "site/portolan-media/assets/adria/gebietsskizze.svg": "0b08acb2edac119a4272d3fb38b9275a1e29a88d83a8adbe19431f6e72a73c4a",
+        "site/portolan-media/assets/adria/buchdaten.json": "5c426a724d6c235e3d24ebadb9ce1f87c7e2639f01aa12c17f3c8a928d5597d9"
+      }
+    },
+    {
+      "task": "sketch",
+      "book_branch": "buch/aegypten-und-levante",
+      "source_commit": "db50d9dae735f273c75e960bb14b4f08c7a485d4",
+      "title": "Ägypten und Levante",
+      "status": "generated-and-visually-reviewed",
+      "print_ready": false,
+      "files": {
+        "site/portolan-media/assets/aegypten-und-levante/gebietsskizze.png": "f7d543d9c2593d2b18f7a7d528e6ac927fc75753b4c9dc70fa60b7d37acbd810",
+        "site/portolan-media/assets/aegypten-und-levante/gebietsskizze.svg": "6fd288521adbee01bbaa99dd6ad12066706a315602f4d7c699eb0ee2051d9b66",
+        "site/portolan-media/assets/aegypten-und-levante/buchdaten.json": "f058cc1755dbf596bc8ab92cbcba4a5d9e84540f5cb5b3943c80692f7a994ebf"
+      }
+    },
+    {
+      "task": "sketch",
+      "book_branch": "buch/balearen",
+      "source_commit": "1b2023bc9d1930b0f5ac0e4ddadfddf190585147",
+      "title": "Balearen",
+      "status": "generated-and-visually-reviewed",
+      "print_ready": false,
+      "files": {
+        "site/portolan-media/assets/balearen/gebietsskizze.png": "287045fa7b5fa61d75e9e73d5bc6c8b4f22e4426c848205da93f1ce8664aa3ce",
+        "site/portolan-media/assets/balearen/gebietsskizze.svg": "6cfff3bf604c013fdc104431417822583ea729d900bc36ef9f398a5d9fca033a",
+        "site/portolan-media/assets/balearen/buchdaten.json": "80f328ce7bce72cf614e1d2f4438813fb173d90ca081528e4fc067354b0ad5db"
+      }
+    },
+    {
+      "task": "sketch",
+      "book_branch": "buch/costa-del-sol",
+      "source_commit": "43f755660cc7d65eb58254937945862ab7d8d0f9",
+      "title": "Costa del Sol",
+      "status": "generated-and-visually-reviewed",
+      "print_ready": false,
+      "files": {
+        "site/portolan-media/assets/costa-del-sol/gebietsskizze.png": "cc3b6c7765c54773902a926eaa795bb9e7c7397d00241ec4b62fef8cac2d2343",
+        "site/portolan-media/assets/costa-del-sol/gebietsskizze.svg": "7377b97e65681207778b11fc592d08e135989ad66c408777a6cf027eb018f832",
+        "site/portolan-media/assets/costa-del-sol/buchdaten.json": "8c5c7e8dcbf4d7b3d2c1338fc33c70f652cde7d03ddb23ff97783e88f980c3ec"
+      }
+    },
+    {
+      "task": "sketch",
+      "book_branch": "buch/cote-d-azur",
+      "source_commit": "c3d54db03bbd5cab430719fae8443cb85534343d",
+      "title": "Côte d'Azur",
+      "status": "generated-and-visually-reviewed",
+      "print_ready": false,
+      "files": {
+        "site/portolan-media/assets/cote-d-azur/gebietsskizze.png": "241888b8b79fb1f0f27ab567e7ea609dfc6c63e81bddad16b45c474f26b40a77",
+        "site/portolan-media/assets/cote-d-azur/gebietsskizze.svg": "bdb4552d242fc327f4e0e160548c3995f2744a64e400c93f09b4cf8b7bfe1b3b",
+        "site/portolan-media/assets/cote-d-azur/buchdaten.json": "1732d2d0a4a2caad5d3893a831a61fd7e70bf64695e3737d3ec8529ffde3ee3d"
+      }
+    },
+    {
+      "task": "sketch",
+      "book_branch": "buch/ionisches-meer",
+      "source_commit": "94aa7d34d00c07c8bc12c274c4bd79bd7458d4ee",
+      "title": "Ionisches Meer",
+      "status": "generated-and-visually-reviewed",
+      "print_ready": false,
+      "files": {
+        "site/portolan-media/assets/ionisches-meer/gebietsskizze.png": "ba02549a6b4eaaea673a70b5206bba893a57f386a6b8946ebec35ea8617f90e5",
+        "site/portolan-media/assets/ionisches-meer/gebietsskizze.svg": "83be82958591ef5e153528774e716f5d4c54c22df2793dd006fe52b3a39b90ba",
+        "site/portolan-media/assets/ionisches-meer/buchdaten.json": "27dad89fd11b52652b8823cd6fc9f25831d9030db367d42826018d4805e4df69"
+      }
+    },
+    {
+      "task": "sketch",
+      "book_branch": "buch/italiens-ostkueste",
+      "source_commit": "0de799dd9707084765706a1e7f72a098b78f9a77",
+      "title": "Italiens Ostküste",
+      "status": "generated-and-visually-reviewed",
+      "print_ready": false,
+      "files": {
+        "site/portolan-media/assets/italiens-ostkueste/gebietsskizze.png": "48c511150a8e169c308b76a3f50449257c388a492aeaae58fcc7a93af24e749d",
+        "site/portolan-media/assets/italiens-ostkueste/gebietsskizze.svg": "cbb4c3ed609cc0e5e9f9d8c05bd96aefd92f225c6826d532b2e61287af14813a",
+        "site/portolan-media/assets/italiens-ostkueste/buchdaten.json": "36f574d3b9db1d469075e8a0b13a462a4cc90fa633a416fe4adcbf1b3182a549"
+      }
+    }
+  ]
+}
