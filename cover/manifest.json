@@ -1,0 +1,24 @@
+{
+  "book_branch": "buch/sardinien",
+  "status": "approved-design-draft",
+  "print_ready": false,
+  "native_front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "full_preview": "cover/umschlag-vorschau.png",
+  "master": "SVG files contain editable text; embedded logo remains raster",
+  "media_source": "site/portolan-media/assets/sardinien on main",
+  "approval": "quellen/gebietsskizze-20261204/bildfreigabe.json",
+  "references": [
+    {
+      "id": "ref-img-gebietsskizze-sardinien-skizzenstil-2026-12-04",
+      "file": "reference-images/ref-img-gebietsskizze-sardinien-skizzenstil-2026-12-04.png",
+      "sha256": "660b32793fb910d8b41c5dfc0525b408e17b22d71a090ef0189c9cf82e4e0add"
+    },
+    {
+      "id": "ref-img-cover-sardinien-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-sardinien-portolan-2026-12-04.png",
+      "sha256": "5936ff1b03060ba363638bc90a2f0384d482f83aa8c374dc1beae9c742a5b66f"
+    }
+  ]
+}
