@@ -66,7 +66,7 @@ Rijeka (45°20'N, 14°26'E) liegt am Nordufer des Riječki zaljev und umfasst de
 
 [QUELLE PRÜFEN: Liegeplätze für Yachten in Rijeka und Stand der dortigen ACI-Marina]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), Sektor 11, allgemeine Hinweise; 11.15 und 11.39 bis 11.42.
 - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Opatija, Marina Opatija, Marina Admiral), ADAC Skipper-Portal, croatia-yachting-charter, chartercroatia, PredictWind.
