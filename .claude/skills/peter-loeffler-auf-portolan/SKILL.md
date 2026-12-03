@@ -61,4 +61,6 @@ Dauerhaft:
 - Programmfehler und Wünsche ungefragt als Issue im Hauptrepo `ploeffler/GhostWriter` melden (Ablauf in `START.md`, „Programmfehler melden“); Portolan als Bibliothek nennen, Nummer und Link angeben.
 - Fachanleitungen (Lektorat, Buchgedächtnis, Material, Gegenlesen, Figurenbild, Anekdoten) bei Bedarf aus `.claude/skills/` bzw. `docs/` lesen.
 
+- Bibliotheksweite Bezeichnung der Quellenlisten und des erzeugten Quellenverzeichnisses: **„Für die Recherche verwendete Quellen“**. Dies gilt für alle Bände und neu angelegte Abschnitte. Interne Quellenkennungen und Belege bleiben unverändert.
+
 <!-- Ende eigene Ergänzungen -->
