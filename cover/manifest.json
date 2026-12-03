@@ -1,0 +1,24 @@
+{
+  "book_branch": "buch/italiens-ostkueste",
+  "status": "approved-design-draft",
+  "print_ready": false,
+  "native_front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "full_preview": "cover/umschlag-vorschau.png",
+  "master": "SVG files contain editable text; embedded logo remains raster",
+  "media_source": "site/portolan-media/assets/italiens-ostkueste on main",
+  "approval": "quellen/gebietsskizze-20261204/bildfreigabe.json",
+  "references": [
+    {
+      "id": "ref-img-gebietsskizze-italiens-ostkueste-skizzenstil-202",
+      "file": "reference-images/ref-img-gebietsskizze-italiens-ostkueste-skizzenstil-202.png",
+      "sha256": "48c511150a8e169c308b76a3f50449257c388a492aeaae58fcc7a93af24e749d"
+    },
+    {
+      "id": "ref-img-cover-italiens-ostkueste-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-italiens-ostkueste-portolan-2026-12-04.png",
+      "sha256": "dc5286b83b260a87d3bef2162e3d222260d2df8498500510f8ab15c504ce03c1"
+    }
+  ]
+}

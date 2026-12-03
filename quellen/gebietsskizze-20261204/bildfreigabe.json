@@ -1,0 +1,31 @@
+{
+  "book_branch": "buch/italiens-ostkueste",
+  "reviewed_book_commit": "0de799dd9707084765706a1e7f72a098b78f9a77",
+  "approved_at": "2026-12-04T00:29:35+01:00",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170381987
+  },
+  "confirmation": "Alle 42 als Buchbilder freigeben – ausdrückliche Antwort im Chat am 04.12.2026 auf die vorgelegte vollständige Medienübersicht. Keine Druckfreigabe.",
+  "images": [
+    {
+      "id": "ref-img-gebietsskizze-italiens-ostkueste-skizzenstil-202",
+      "file": "reference-images/ref-img-gebietsskizze-italiens-ostkueste-skizzenstil-202.png",
+      "sha256": "48c511150a8e169c308b76a3f50449257c388a492aeaae58fcc7a93af24e749d"
+    },
+    {
+      "id": "ref-img-cover-italiens-ostkueste-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-italiens-ostkueste-portolan-2026-12-04.png",
+      "sha256": "dc5286b83b260a87d3bef2162e3d222260d2df8498500510f8ab15c504ce03c1"
+    }
+  ],
+  "cover_components": {
+    "front.png": "dc5286b83b260a87d3bef2162e3d222260d2df8498500510f8ab15c504ce03c1",
+    "back.png": "a4fa576fd798137b9a9c65382322fcecda876b3e10a68028c057ef2a75d23802",
+    "spine.png": "afa2c4093ee349950ffe5fddc55e0da63a3cd5826b4e95ec2e8f1773b9e2a867",
+    "umschlag-vorschau.png": "fb786911a5361a7b6b9898ac8c423e7a7bda3b6738c7020f3d4e06aa58f5cd23"
+  },
+  "print_ready": false
+}

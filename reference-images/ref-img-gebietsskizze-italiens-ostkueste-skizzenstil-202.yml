@@ -1,0 +1,17 @@
+id: ref-img-gebietsskizze-italiens-ostkueste-skizzenstil-202
+file: ref-img-gebietsskizze-italiens-ostkueste-skizzenstil-202.png
+caption: Gebietsskizze Italiens Ostküste – Skizzenstil 2026-12-04
+description: Neue geprüfte Fassung für buch/italiens-ostkueste; Bildfreigabe im Chat ausdrücklich erteilt, keine Druckfreigabe.
+purpose: Aktuelle schematische Gebietsskizze des Bands; Vektorquelle und geprüfte OSM-Rohdaten unter quellen/gebietsskizze-20261204/.
+roles:
+- book_image
+status: approved
+origin: licensed
+license: Kartendaten © OpenStreetMap-Mitwirkende, ODbL 1.0; Portolan-Gestaltung mit DejaVu-Schriften. Quellen und Lizenz im Quellenordner.
+consent: ''
+created_at: '2026-12-03T23:29:35+00:00'
+links:
+- kind: project
+  id: buch/italiens-ostkueste
+width_px: 2160
+height_px: 1440
