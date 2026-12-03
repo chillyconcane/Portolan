@@ -62,7 +62,7 @@ Der Badeort Ulcinj (41°55'N, 19°12'E) liegt 3 sm SO von Rt Mendre und 4 sm NW 
 
 [QUELLE PRÜFEN: ob Ulcinj Ein- oder Ausklarierungshafen ist; Liegeplätze im Hafen Ulcinj]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 9.12 bis 9.15.
 - Recherche 27.11.2026 (Lauf run-001): noonsite (Bar, Montenegro), CruisersWiki (Bar), Yacht Agent Montenegro.
