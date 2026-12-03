@@ -1,0 +1,98 @@
+{
+  "issue": 265,
+  "package": 3,
+  "task_count": 7,
+  "tasks": [
+    {
+      "task": "sketch",
+      "book_branch": "buch/sardinien",
+      "source_commit": "d38dccd077e91e15b8466d477f9c395706d98f2d",
+      "title": "Sardinien",
+      "status": "generated-and-visually-reviewed",
+      "print_ready": false,
+      "files": {
+        "site/portolan-media/assets/sardinien/gebietsskizze.png": "660b32793fb910d8b41c5dfc0525b408e17b22d71a090ef0189c9cf82e4e0add",
+        "site/portolan-media/assets/sardinien/gebietsskizze.svg": "74bdd4c081b1c6d2a83ff2f40c8c7607889c0f4d25dff248dc7f5345b7011840",
+        "site/portolan-media/assets/sardinien/buchdaten.json": "99ae37427e6b024ad327b33670cc42d0b9346604f3559f1e0457d13d6f3577dd"
+      }
+    },
+    {
+      "task": "sketch",
+      "book_branch": "buch/sizilien-und-malta",
+      "source_commit": "2bd5c3598fb8b9bb1db20f1fd8828f2429cd5b9b",
+      "title": "Sizilien und Malta",
+      "status": "generated-and-visually-reviewed",
+      "print_ready": false,
+      "files": {
+        "site/portolan-media/assets/sizilien-und-malta/gebietsskizze.png": "14edf3b669aea8506c8f249cba5cdb39056f50b03eb82b6ba12b691dc9af0f64",
+        "site/portolan-media/assets/sizilien-und-malta/gebietsskizze.svg": "fe97ba84654d9fdd7543c69cde73d7df4116cb139f3f1f6aee1a7368d94df13b",
+        "site/portolan-media/assets/sizilien-und-malta/buchdaten.json": "bee2ca0b5c4d60748d7f077c4d2df76fb5c1fc65a8bc4d05d42320cc8ec18cad"
+      }
+    },
+    {
+      "task": "sketch",
+      "book_branch": "buch/spaniens-ostkueste",
+      "source_commit": "033ce2e2f172c29aa02360f853709d8da29d81a6",
+      "title": "Spaniens Ostküste",
+      "status": "generated-and-visually-reviewed",
+      "print_ready": false,
+      "files": {
+        "site/portolan-media/assets/spaniens-ostkueste/gebietsskizze.png": "2b0e4aa22da70c1ff9439ba066e8cec96b9388370e8d632e5b4a42817ea8a405",
+        "site/portolan-media/assets/spaniens-ostkueste/gebietsskizze.svg": "eb9e2cd72078c70aae5490c4f9429db9f27c1bc043125c9f086360e438891506",
+        "site/portolan-media/assets/spaniens-ostkueste/buchdaten.json": "4d02dd1ffecdb74e63bd858986dd4aa78055674f1b2ccefe7df72f5dffd56c14"
+      }
+    },
+    {
+      "task": "sketch",
+      "book_branch": "buch/suedaegaeis",
+      "source_commit": "956fccd331cd0c880119bb4a478adb7e548fc3f5",
+      "title": "Südägäis",
+      "status": "generated-and-visually-reviewed",
+      "print_ready": false,
+      "files": {
+        "site/portolan-media/assets/suedaegaeis/gebietsskizze.png": "b2df2bf7dab0a4785810db022662a14d230f9e4113c7ec7f4c8016d4f059e529",
+        "site/portolan-media/assets/suedaegaeis/gebietsskizze.svg": "0616567b9ccdf87bde1157f852d927e0eb6bd013bdd1e00caff8b76f5ffd8993",
+        "site/portolan-media/assets/suedaegaeis/buchdaten.json": "2b7e9bb83523d81ab2262e783d1c6658f67d7d6f7c9d87118f14ceecc34ddbf5"
+      }
+    },
+    {
+      "task": "sketch",
+      "book_branch": "buch/tuerkische-aegaeis",
+      "source_commit": "8448317e0953dcf8281ba41a426aacaec868956a",
+      "title": "Türkische Ägäis",
+      "status": "generated-and-visually-reviewed",
+      "print_ready": false,
+      "files": {
+        "site/portolan-media/assets/tuerkische-aegaeis/gebietsskizze.png": "68ebc8baa86a5e57cfa28a077c6b9d6ba2aaafc6421b2026ca8f58ccc92d6fb9",
+        "site/portolan-media/assets/tuerkische-aegaeis/gebietsskizze.svg": "b472a1278fab9c8828b88b9bab6fd6c4eea0916ee7ef6d6c1cb340c9afc6f427",
+        "site/portolan-media/assets/tuerkische-aegaeis/buchdaten.json": "235faa2ebde774b7f3d8f3e1c26ac860e1a8a6abeca74737ee104c6e294043c4"
+      }
+    },
+    {
+      "task": "sketch",
+      "book_branch": "buch/tunesien-und-libyen",
+      "source_commit": "d9617e4003f4d5861ba300f904be3066c8d04246",
+      "title": "Tunesien und Libyen",
+      "status": "generated-and-visually-reviewed",
+      "print_ready": false,
+      "files": {
+        "site/portolan-media/assets/tunesien-und-libyen/gebietsskizze.png": "470401d646c052e9085a952bd6c10a7946631876e703f3e61c8871b6f9b3d0db",
+        "site/portolan-media/assets/tunesien-und-libyen/gebietsskizze.svg": "69ddf963a844a1882475e7a11628a54324a0075210a56704814ba46ebd0857b9",
+        "site/portolan-media/assets/tunesien-und-libyen/buchdaten.json": "5bd558ab6b292a535634a319bbecf1548e94bdcc0dec7a50545356ed69e6249b"
+      }
+    },
+    {
+      "task": "sketch",
+      "book_branch": "buch/tyrrhenisches-meer",
+      "source_commit": "a72a6fd66f756f76c7df9ed7c82b7fec59d1871a",
+      "title": "Tyrrhenisches Meer",
+      "status": "generated-and-visually-reviewed",
+      "print_ready": false,
+      "files": {
+        "site/portolan-media/assets/tyrrhenisches-meer/gebietsskizze.png": "6352647abb4f5a2de21fc7d645e8c357977dd79a9e1314e086f5afaa2f6021db",
+        "site/portolan-media/assets/tyrrhenisches-meer/gebietsskizze.svg": "ba25ac93d2192d8662ad2f814d909a1497b842de457207d5eb2aeebdb0b9e14f",
+        "site/portolan-media/assets/tyrrhenisches-meer/buchdaten.json": "32c26a823a811475f903464e4c2a4bf4e0e68e9850393ef69d5ff1d635a0adf5"
+      }
+    }
+  ]
+}
