@@ -63,4 +63,6 @@ Dauerhaft:
 
 - Bibliotheksweite Bezeichnung der Quellenlisten und des erzeugten Quellenverzeichnisses: **„Für die Recherche verwendete Quellen“**. Dies gilt für alle Bände und neu angelegte Abschnitte. Interne Quellenkennungen und Belege bleiben unverändert.
 
+- Verbindlicher visueller Portolan-Stil für Website, Gebietsskizzen und Bandcover: `site/PORTOLAN-STYLE.md` auf dem Bibliotheks-Standard-Branch laden. Für Cover gilt die dort verlinkte, bestätigte zweite Balearen-Fassung: linksbündiger Satzspiegel, Graphittitel, Ultramarin/Himbeerrot, warmes separates Skizzenfeld. Die Bandbilder dürfen ihre eigene warme Farbpalette behalten. Produktionsaufträge: Issue #265.
+
 <!-- Ende eigene Ergänzungen -->
