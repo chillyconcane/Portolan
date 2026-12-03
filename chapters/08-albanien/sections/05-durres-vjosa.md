@@ -49,6 +49,6 @@ Kep i Lagit (Kep i Turres, 41°09'N, 19°26'E), das Südeinfahrtskap des Gji i D
 
 [QUELLE PRÜFEN: Lagune von Karavasta und Schutzgebiete an der Küste, heutiger Stand der Seevermessung, Ankerplätze für Yachten]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 9.6 und 9.7.
