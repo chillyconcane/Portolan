@@ -25,11 +25,20 @@ Werden in separaten Laufdateien dokumentiert.
 
 ## Manuskript
 
-Der Band beschreibt die französische Küste zwischen Toulon und der italienischen Grenze bei Menton, von West nach Ost. Kapitel 1 fasst zusammen, was für das ganze Revier gilt. Die Kapitel 2 bis 5 folgen der Küste: Toulon und die Îles d’Hyères, die Küste der Maures mit dem Golf von Saint-Tropez, das Estérel mit Cannes und den Îles de Lérins, zuletzt Antibes, Nizza, Monaco und Menton.
+Der Band beschreibt die französische Küste zwischen Toulon und der italienischen Grenze bei Menton, von West nach Ost. Die Kapitel 2 bis 5 folgen der Küste: Toulon und die Îles d’Hyères, die Küste der Maures mit dem Golf von Saint-Tropez, das Estérel mit Cannes und den Îles de Lérins, zuletzt Antibes, Nizza, Monaco und Menton.
 
 Was westlich von Toulon liegt, vom Cap Sicié bis zur spanischen Grenze, steht im Band Provence und Golfe du Lion. Die Riviera östlich von Menton gehört zum Band Ligurien und Toskana der Serie Portolan Italien und Malta.
 
 ### Grundlage
+
+Für Toulon, die Riviera und Monaco steht Pub. 131 in einer neueren Ausgabe zum Abgleich bereit.
+
+Vorliegende Abgleichsausgabe:
+- NGA, Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, berichtigt bis 5. Juli 2025 [@src-nga-pub131-2025, Preface, S. II].
+
+**Bearbeitungsstand:** Die neueren Ausgaben stehen zum Abgleich bereit; die Einzelangaben sind noch nicht vollständig neu geprüft. „Stand 2011“ bezeichnet weiterhin ältere, nicht neu bestätigte Angaben. Das Leuchtfeuerverzeichnis Pub. 113 wird in der Ausgabe 2011 verwendet.
+
+**Bisherige Textgrundlage:**
 
 Die Gliederung und viele Einzelangaben stützen sich auf zwei Werke der US-amerikanischen National Geospatial-Intelligence Agency (NGA) aus dem Jahr 2011:
 
@@ -59,7 +68,7 @@ Orte, Kaps und Inseln heißen wie in den französischen Seekarten, mit Akzenten,
 
 Sektoren von Leuchtfeuern und Einzelheiten der Betonnung beschreibt das Buch nicht. Maßgeblich sind die amtlichen französischen Seekarten, das Leuchtfeuerverzeichnis, die Nachrichten für Seefahrer, die Verordnungen der Préfecture maritime und die Hafenordnungen. Vor dem Törn sind sie in der aktuellen Fassung zu beschaffen. Die Schiffsführung bleibt Sache des Skippers.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), Sektor 9, Plan.
 - NGA, Pub. 113 (2011), Titel und Einführung.
