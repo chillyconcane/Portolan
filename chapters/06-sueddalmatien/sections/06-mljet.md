@@ -43,7 +43,7 @@ Der Mljetski kanal (42°47'N, 17°35'E) zwischen Mljet und Pelješac ist frei vo
 
 [QUELLE PRÜFEN: Saplunara; ob das 500-m-Fahrverbot vor Rt Gruj noch gilt]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 10.5 und 10.6.
 - Recherche 27.11.2026 (Lauf run-001): total-croatia-sailing, NP Mljet (Preisliste 2026), CruisersWiki (Mljet, Polače, Sobra), secret-adriatic.
