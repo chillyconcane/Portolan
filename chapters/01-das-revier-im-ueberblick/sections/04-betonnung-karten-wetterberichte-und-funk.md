@@ -72,7 +72,7 @@ Die Nummern stammen aus einer automatischen Auswertung des Katalogs und sind vor
 - Malta hat einen Küstenverkehrsdienst der maltesischen Streitkräfte, Rufname „Malta VTS“, UKW-Kanäle 16 und 69. Nach der Vorlage müssen sich unter anderem alle Fahrzeuge über 15 m Länge daran beteiligen (Stand 2011). Seit 2026 gilt die Teilnahme an den maltesischen Verkehrsdiensten für alle Fahrzeuge unabhängig von Art und Größe, ausdrücklich auch für Sportboote. Kanäle: Valletta VTS 12, Marsaxlokk VTS 14, Mġarr (Gozo) 10, Malta VTS 69 und 16; Kanal 13 für Marinas. Anzugeben sind Name, voraussichtliche Ankunft, letzter Hafen, Länge, Personen an Bord und Absicht. Einlaufende melden sich zwei Stunden und eine Stunde vor Ankunft, bei 5 sm und 1 sm vor dem Wellenbrecher, am Wellenbrecher und am Liegeplatz; auch vor dem Ankern und vor dem Auslaufen ist eine Meldung fällig (Transport Malta, Bekanntmachung 05/2026 vom 15.1.2026). Eine ältere Seite der Behörde nennt noch eine Grenze von 45 m für Sportboote; die Bekanntmachung von 2026 ist neuer.
 - Große Häfen wie Catania und Siracusa haben eigene Hafenkanäle; sie stehen in den jeweiligen Kapiteln.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 113, List of Lights (2011), Nr. 9784 (Capo Peloro), 10092 (Capo Granitola), 10228 (Capo Passero), 10564 (Delimara Point); Abschnitt IALA Buoyage System.
 - NGA, Pub. 131 (2011), 13.77 (Stretto di Messina, Regulations, VTS), 14.7 (Malta VTS).
