@@ -25,7 +25,7 @@ Werden in separaten Laufdateien dokumentiert.
 
 ## Manuskript
 
-Für die tyrrhenische Küste insgesamt hat die Vorlage keinen allgemeinen Windabschnitt. Sie beschreibt den Wind Hafen für Hafen; aus diesen Angaben ergibt sich das folgende Bild (alle Angaben Stand 2011).
+Die Windverhältnisse an der tyrrhenischen Küste sind in der Vorlage bei den einzelnen Häfen beschrieben. Die folgende Übersicht führt diese örtlichen Angaben zusammen; einen allgemeinen Windabschnitt für die ganze Küste enthält das Handbuch nicht (alle Angaben Stand 2011).
 
 ### Latium
 
@@ -53,7 +53,7 @@ Die Vorlage überliefert Wetterzeichen aus Villa San Giovanni: Ziehen die Höhen
 
 Eine allgemeine Windstatistik für das mittlere und südliche Tyrrhenische Meer war nicht zu finden. Hinweise geben Einzelquellen: An der Windmessstation bei Strombolicchio kam der Wind von 2015 bis 2026 im Jahresmittel aus West mit 7 kn (Windfinder, abgerufen 3.12.2026). Kräftige Mistrallagen, die zwischen Sardinien und dem Festland nach Süden durchgreifen, bauen an der Nordküste Siziliens und der tyrrhenischen Küste Kalabriens 5 bis 6 m hohe See auf (ilmeteo.net, 2019). Wie oft das im Sommer geschieht, war nicht zu ermitteln.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), Sektor 13: Civitavecchia, Gaeta, Napoli, Pozzuoli, Torre Annunziata, Castellammare di Stabia, Salerno, Vibo Valentia Marina, Villa San Giovanni, Reggio Calabria (jeweils Winds—Weather).
 - Windfinder: Wind- und Wetterstatistik Strombolicchio. https://it.windfinder.com/windstatistics/strombolicchio, abgerufen 3.12.2026.

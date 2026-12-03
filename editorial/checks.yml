@@ -14,3 +14,16 @@ checks:
   report: editorial/sprachrevision-2026-12-03-sec-01-01-zum-gebrauch-des-buchs.md
   note: Gezielte Wiederholungs-/Satzbaukorrektur, keine neue fachliche oder rechtliche Gesamtprüfung.
   notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-02-wind-im-tyrrhenischen-meer
+  date: '2026-12-03'
+  result: passed
+  time: '21:07'
+  commit: 71926e46a52ff51184bc51736c22c7c4c471b1b1
+  digests:
+    sec-01-02-wind-im-tyrrhenischen-meer: sha256:8ceb785ddf1a160a
+  report: editorial/sprachrevision-2026-12-03-sec-01-02-wind-im-tyrrhenischen-meer.md
+  note: Gezielte Wiederholungs-/Satzbaukorrektur, keine neue fachliche oder rechtliche Gesamtprüfung.
+  notes: 0
