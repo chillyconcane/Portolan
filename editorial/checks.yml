@@ -27,3 +27,16 @@ checks:
   report: editorial/sprachrevision-2026-12-03-sec-01-02-meltemi.md
   note: Gezielte Wiederholungs-/Satzbaukorrektur, keine neue fachliche oder rechtliche Gesamtprüfung.
   notes: 0
+- id: pr-003
+  kind: language
+  scope:
+  - sec-01-03-weitere-winde-gewitter-und-winterstuerme
+  date: '2026-12-03'
+  result: passed
+  time: '21:07'
+  commit: c550c453827b625266837232d7d52d3052846179
+  digests:
+    sec-01-03-weitere-winde-gewitter-und-winterstuerme: sha256:7785a659fe2808e8
+  report: editorial/sprachrevision-2026-12-03-sec-01-03-weitere-winde-gewitter-und-winterstuerme.md
+  note: Gezielte Wiederholungs-/Satzbaukorrektur, keine neue fachliche oder rechtliche Gesamtprüfung.
+  notes: 0
