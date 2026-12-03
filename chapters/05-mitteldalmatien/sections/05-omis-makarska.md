@@ -62,7 +62,7 @@ Zwischen Rt Rat und Rt Podkapec setzt der Küstenstrom mit 0,5 kn nach NW (siehe
 
 [QUELLE PRÜFEN: Häfen Tučepi, Podgora, Igrane und Drvenik im Einzelnen]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 10.1 und 10.23 bis 10.25.
 - Recherche 27.11.2026 (Lauf run-001): my-sea, CruisersWiki (Makarska, Baška Voda), ADAC Skipper-Portal, SeaHelp, MeteoAlarm.
