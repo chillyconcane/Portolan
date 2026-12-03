@@ -76,3 +76,293 @@ references:
   accessed: *id001
   gw:
     kind: web
+- id: src-web-aade-etepai-faq-2026
+  type: webpage
+  title: 'eTEPAI: Häufige Fragen (Stand 23.1.2026, griechisch)'
+  author:
+  - family: AADE
+    given: Unabhängige Behörde für öffentliche Einnahmen
+  URL: https://www.aade.gr/sites/default/files/2026-02/FAQs_e-tepai.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-aade-etepai-merkblatt
+  type: webpage
+  title: 'eTEPAI: Informationsblatt (englisch)'
+  author:
+  - family: AADE
+    given: Unabhängige Behörde für öffentliche Einnahmen
+  URL: https://aade.gr/dl_assets/etepai/etepai_e-brochure_en.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-aade-transit-log
+  type: webpage
+  title: Transit Log
+  author:
+  - family: AADE
+    given: Unabhängige Behörde für öffentliche Einnahmen
+  URL: https://www.aade.gr/en/transit-log
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-allovergreece-vhf
+  type: webpage
+  title: VHF channels in Greece
+  author:
+  - literal: All Over Greece
+  URL: https://www.allovergreece.com/en/vhf-channels-in-greece
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-corinthcanal-tarif-2026
+  type: webpage
+  title: Τιμολόγιο 2026 (Price list 2026)
+  author:
+  - literal: Corinth Canal S.A.
+  URL: https://corinthcanal.com/wp-content/uploads/2026/07/PRICELIST_2026.pdf
+  accessed: &id002
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-corinthcanal-yachting
+  type: webpage
+  title: Yachting transits
+  author:
+  - literal: Corinth Canal S.A.
+  URL: https://corinthcanal.com/yachting-transits/?lang=en
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-cruiserswiki-patraikos
+  type: webpage
+  title: Patraikos Kolpos
+  author:
+  - literal: CruisersWiki
+  URL: https://www.cruiserswiki.org/wiki/Oxia
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-hnhs-katalog-2017
+  type: webpage
+  title: 'Hellenic Navy Hydrographic Service: Catalogue of Nautical Charts and Publications
+    (12.10.2017)'
+  author:
+  - literal: Hellenic Navy Hydrographic Service
+  URL: https://iho.int/mtg_docs/enc/enc_availability/BckupCharts/Greece_HNHS_CATALOG_EN_20171012.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-ibiblio-lighthouses-ionian
+  type: webpage
+  title: 'Lighthouses of Greece: Ionian Islands (rev. 25.12.2025)'
+  author:
+  - literal: The Lighthouse Directory
+  URL: https://ibiblio.org/lighthouse/grci.htm
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-ibiblio-lighthouses-west
+  type: webpage
+  title: 'Lighthouses of Greece: Western and Northern Greece (rev. 9.12.2025)'
+  author:
+  - literal: The Lighthouse Directory
+  URL: https://ibiblio.org/lighthouse/grcn.htm
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-itu-grc-2017
+  type: webpage
+  title: 'Coast stations: notes for Greece (Olympia Radio), Stand 1.8.2017'
+  author:
+  - literal: Internationale Fernmeldeunion (ITU)
+  URL: https://itu.int/mms/mars/coast/notes/GRC.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-itu-navtex-2011
+  type: webpage
+  title: Coast stations participating in the NAVTEX services (GMDSS.1/Circ.13, Annex
+    7)
+  author:
+  - literal: Internationale Fernmeldeunion (ITU)
+  URL: https://www.itu.int/net/ITU-R/terrestrial/docs/mars/Preface/Table4_CoastStationsParticipatingInTheNAVTEX-services.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-mfa-ees-2026
+  type: webpage
+  title: New EU Digital Entry/Exit System takes full effect on the 10th of April 2026
+    (16.4.2026)
+  author:
+  - family: Griechisches Außenministerium
+    given: Botschaft Dublin
+  URL: https://www.mfa.gr/ireland/en/?p=728
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-noonsite-2025
+  type: webpage
+  title: 'Cruising Greece: What to watch out for in 2025 (9.5.2025)'
+  author:
+  - literal: Noonsite
+  URL: https://v2.noonsite.com/?p=1157127
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-noonsite-corinth-2024
+  type: webpage
+  title: 'Corinth Canal: Clearance (May 2024)'
+  author:
+  - literal: Noonsite
+  URL: https://www.noonsite.com/place/greece/gulfs-of-patras-corinth/corinth-canal/view/clearance
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-noonsite-etl-2024
+  type: webpage
+  title: 'Greece: New Digital Transit Log System for Foreign Yachts (16.8.2024, ergänzt
+    April 2025)'
+  author:
+  - literal: Noonsite
+  URL: https://www.noonsite.com/news/greece-new-digital-transit-log-system-for-foreign-yachts/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-noonsite-rules-2022
+  type: webpage
+  title: 'Greece: Rules Tighten for Visiting Yachts (2022)'
+  author:
+  - literal: Noonsite
+  URL: https://www.noonsite.com/news/greece-rules-tighten-for-visiting-yachts/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-pantaenius-versicherung-2022
+  type: webpage
+  title: What is the mandatory insurance by law for Greece? (13.12.2022)
+  author:
+  - literal: Pantaenius
+  URL: https://www.pantaenius.com/gr-en/insights/journal/article/what-is-the-mandatory-insurance-by-law-for-greece/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-protothema-meeresparks-2025
+  type: webpage
+  title: Greece establishes two new national marine parks in the Ionian and Southern
+    Aegean (21.7.2025)
+  author:
+  - literal: Proto Thema
+  URL: https://en.protothema.gr/2025/07/21/greece-establishes-two-new-national-marine-parks-in-the-ionian-and-southern-aegean
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-sailingissues-formalities
+  type: webpage
+  title: Formalities Greece
+  author:
+  - literal: Sailingissues.com
+  URL: https://sailingissues.com/formalities.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-sailingissues-lefkas
+  type: webpage
+  title: Lefkas sailing holidays
+  author:
+  - literal: Sailingissues.com
+  URL: https://sailingissues.com/greekislands/lefkas.html
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-welcometozante-2024
+  type: webpage
+  title: Map, beaches and rules of the Marine Park of Zakynthos (18.1.2024)
+  author:
+  - literal: Welcome to Zante
+  URL: https://welcometozante.com/en/map-beaches-and-rules-of-the-marine-park-of-zakynthos
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-yachtde-golf-korinth-2026
+  type: webpage
+  title: 'Greece: Sailing Guide to the Gulf of Corinth (19.10.2026)'
+  author:
+  - literal: Yacht
+  URL: https://www.yacht.de/en/travel-and-charter/greece/greece-sailing-guide-to-the-gulf-of-corinth-highlights-tips-and-route/
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-yachtde-ionisches-meer-2020
+  type: webpage
+  title: 'Area info Yacht charter Greece: the Ionian Sea (18.2.2020)'
+  author:
+  - literal: Yacht
+  URL: https://www.yacht.de/en/greece/area-info-yacht-charter-greece-the-ionian-sea/
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-yachting-winde-2025
+  type: webpage
+  title: What are the wind conditions in Greece for sailing? (30.5.2025)
+  author:
+  - literal: Yachting.com
+  URL: https://www.yachting.com/en-gb/news/typical-winds-in-greece
+  accessed: *id002
+  gw:
+    kind: web

@@ -29,7 +29,7 @@ Das Ionische Meer gilt als das gutmütigste Segelrevier Griechenlands, und im So
 
 ### Sommer: Nordwest und Tagesgang
 
-Von etwa Mai bis September herrscht an der Westküste Griechenlands Wind aus Nordwest; die Einheimischen nennen den Nachmittagswind Maistro [@src-nga-pub132-2011, Abs. 7.6] [QUELLE PRÜFEN: Bezeichnung „Maistro“, typischer Tagesgang und Stärke (meist 3 bis 5 Bft am Nachmittag) mit aktueller Quelle belegen]. Er setzt in der Regel gegen Mittag ein, frischt am Nachmittag auf und schläft am Abend ein. Bei ruhiger Wetterlage sind Land- und Seewind an der Küste gut ausgeprägt. Der nächtliche Landwind wird an vielen Stellen von Fallwinden aus den Bergen verstärkt und kann 4 Bft erreichen; vor der Westküste der Peloponnes weht er aus Nord bis Nordost, an der Südküste aus den Golfen heraus [@src-nga-pub132-2011, Abs. 7.6].
+Von etwa Mai bis September herrscht an der Westküste Griechenlands Wind aus Nordwest; die Einheimischen nennen den Nachmittagswind Maistro [@src-nga-pub132-2011, Abs. 7.6]. Neuere Revierbeschreibungen verwenden denselben Namen: Der Wind kommt gegen Mittag oder am frühen Nachmittag auf, weht aus Nordwest und legt sich am Abend [@src-web-sailingissues-lefkas; @src-web-yachting-winde-2025]. Bei der Stärke weichen die Angaben voneinander ab. Eine Quelle nennt 3 bis 4 Bft am Nachmittag [@src-web-yachtde-ionisches-meer-2020], eine zweite 2 bis 5 Bft [@src-web-yachting-winde-2025], eine dritte für die Gewässer um Lefkas 10 bis 25 kn, also bis etwa 6 Bft [@src-web-sailingissues-lefkas]. Im inneren Revier zwischen Lefkas und dem Festland lenken die Inseln den Wind oft auf Nord, West oder Südwest um [@src-web-sailingissues-lefkas]. Bei ruhiger Wetterlage sind Land- und Seewind an der Küste gut ausgeprägt. Der nächtliche Landwind wird an vielen Stellen von Fallwinden aus den Bergen verstärkt und kann 4 Bft erreichen; vor der Westküste der Peloponnes weht er aus Nord bis Nordost, an der Südküste aus den Golfen heraus [@src-nga-pub132-2011, Abs. 7.6].
 
 Stürme aus westlichen Richtungen sind über der offenen See westlich Griechenlands von Mai bis September fast unbekannt. Örtliche Böen kommen im Sommer dagegen häufig vor, besonders an Tagen mit ohnehin kräftigem Wind [@src-nga-pub132-2011, Abs. 8.1]. Nebel ist selten; wenn er auftritt, bildet er sich nachts bei Flaute oder schwachem Wind und klarem Himmel und löst sich kurz nach Sonnenaufgang auf [@src-nga-pub132-2011, Abs. 8.1].
 
@@ -50,4 +50,13 @@ Von Anfang November bis Mitte März sind über der offenen See westlich Griechen
 - **Messenischer Golf:** Der Nordost aus dem Golf ist böig und dreht unvermittelt [@src-nga-pub132-2011, Abs. 7.6].
 - **Golf von Korinth:** Der Nordost nimmt zur Meerenge von Rio hin zu [@src-nga-pub132-2011, Abs. 7.20].
 
-Unter den hohen Inseln Kefalonia, Ithaka und Lefkas und vor der Mani gilt im Sommer wie im Winter: früh reffen, Abstand vom Ufer halten und damit rechnen, dass der Wind hinter dem nächsten Kap aus einer ganz anderen Richtung kommt. [QUELLE PRÜFEN: bekannte Düsen und Fallböen für Yachten (etwa Südspitze Lefkas, Meganisi-Kanal, Kap Tenaro) mit aktueller Revierquelle ergänzen.]
+Unter den hohen Inseln Kefalonia, Ithaka und Lefkas und vor der Mani gilt im Sommer wie im Winter: früh reffen, Abstand vom Ufer halten und damit rechnen, dass der Wind hinter dem nächsten Kap aus einer ganz anderen Richtung kommt.
+
+Für Yachten nennen neuere Revierbeschreibungen vor allem diese Stellen:
+
+- **Bucht von Vasiliki, Südküste Lefkas:** kräftiger Nordwest mit gefährlichen Böen [@src-web-sailingissues-lefkas].
+- **Syvota auf Lefkas:** häufige starke Böen aus Nordwest bis Nordost [@src-web-sailingissues-lefkas].
+- **Meerenge von Kalamos:** bei Nordwest für heftige Böen bekannt; zwischen Kastos und Kalamos wird der Wind kanalisiert und steht als kräftiger Nordost oder Südwest durch, vor Kastos fallen Böen aus Nordost von den Hängen [@src-web-sailingissues-lefkas]. Auch an der Nord- und Westseite von Kalamos werden Düsen beschrieben [@src-web-yachtde-ionisches-meer-2020].
+- **Zwischen Kefalonia und Ithaka:** Düse bei sommerlichem Nordwest [@src-web-yachtde-ionisches-meer-2020].
+
+Im Lee von Kaps können Böen nach einer dieser Quellen 10 bis 20 kn über dem Wind auf freier See liegen [@src-web-sailingissues-lefkas]. Für den Meganisi-Kanal und Kap Tenaro wurden keine eigenen Angaben ermittelt.

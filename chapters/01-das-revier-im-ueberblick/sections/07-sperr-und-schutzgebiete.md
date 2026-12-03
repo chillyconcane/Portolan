@@ -25,7 +25,7 @@ Ausgewertet: Pub. 132 (2011), Sektoren 7 und 8; Pub. 113 (2011); ergänzende Web
 
 ## Manuskript
 
-Im Ionischen Meer liegen Marineanlagen, Wasserflughäfen und Seekabel dicht an viel besuchten Ankerplätzen, und mit dem Meeresnationalpark von Zakynthos gibt es eines der strengsten Schutzgebiete Griechenlands. Die meisten Sperrflächen sind in den Seekarten eingetragen und dort genauer abgegrenzt, als ein Text es kann. Die folgende Übersicht nennt die wichtigsten Gebiete nach Pub. 132 (Stand 2011) und neueren Quellen; sie ist vor der Reise mit der aktuellen Karte abzugleichen. [QUELLE PRÜFEN: Fortbestand und Grenzen der hier genannten Sperrgebiete in aktuellen Seekarten und Nachrichten für Seefahrer prüfen.]
+Im Ionischen Meer liegen Marineanlagen, Wasserflughäfen und Seekabel dicht an viel besuchten Ankerplätzen, und mit dem Meeresnationalpark von Zakynthos gibt es eines der strengsten Schutzgebiete Griechenlands. Die meisten Sperrflächen sind in den Seekarten eingetragen und dort genauer abgegrenzt, als ein Text es kann. Die folgende Übersicht nennt die wichtigsten Gebiete nach Pub. 132 (Stand 2011) und neueren Quellen; sie ist vor der Reise mit der aktuellen Karte abzugleichen. Ob alle Gebiete in dieser Form fortbestehen, ließ sich aus frei zugänglichen Quellen nicht ermitteln; maßgeblich sind die aktuelle Seekarte und die Nachrichten für Seefahrer.
 
 ### Militärische Sperr- und Übungsgebiete
 
@@ -36,7 +36,7 @@ Im Ionischen Meer liegen Marineanlagen, Wasserflughäfen und Seekabel dicht an v
 
 ### Wasserflugzeuge
 
-An mehreren Orten sind Lande- und Startflächen für Wasserflugzeuge ausgewiesen, so vor der Hafeneinfahrt von Pylos, vor Zakynthos-Stadt, vor Paxos nahe Kap Strepounda und nordöstlich von Kap Kommeno auf Korfu [@src-nga-pub132-2011, Abs. 7.8, 7.12, 8.22 und 8.24]. [QUELLE PRÜFEN: welche dieser Flächen heute tatsächlich betrieben werden.] Auf diesen Flächen nicht ankern und bei Flugbetrieb Abstand halten.
+An mehreren Orten sind Lande- und Startflächen für Wasserflugzeuge ausgewiesen, so vor der Hafeneinfahrt von Pylos, vor Zakynthos-Stadt, vor Paxos nahe Kap Strepounda und nordöstlich von Kap Kommeno auf Korfu [@src-nga-pub132-2011, Abs. 7.8, 7.12, 8.22 und 8.24]. Welche dieser Flächen heute tatsächlich angeflogen werden, wurde nicht ermittelt. Auf diesen Flächen nicht ankern und bei Flugbetrieb Abstand halten.
 
 ### Kabel, Leitungen und Ankerverbote
 
@@ -44,8 +44,10 @@ Seekabel und Rohrleitungen queren zahlreiche Kanäle und Buchten; über ihnen is
 
 ### Meeresnationalpark Zakynthos
 
-Die Bucht von Laganas an der Südküste von Zakynthos ist einer der wichtigsten Eiablageplätze der Unechten Karettschildkröte im Mittelmeer und als Meeresnationalpark geschützt. Die Bucht ist in Zonen geteilt: In Zone A ist Bootsverkehr ganz verboten. In Zone B dürfen Boote nur langsam fahren und nicht ankern, in Zone C gilt dieselbe Geschwindigkeitsbegrenzung, das Ankern ist aber erlaubt. Die Strände dürfen vor Sonnenaufgang und nach Sonnenuntergang nicht betreten werden, der Strand von Sekania gar nicht [@src-web-zakynthos-meerespark]. [QUELLE PRÜFEN: Grenzen der Zonen, Geschwindigkeitsgrenze in Knoten (die Quelle nennt 6 „miles per hour“), Saisonzeiten und Regeln für die Strofaden bei der Parkverwaltung bestätigen.]
+Die Bucht von Laganas an der Südküste von Zakynthos ist einer der wichtigsten Eiablageplätze der Unechten Karettschildkröte im Mittelmeer und als Meeresnationalpark geschützt. Die Bucht ist in Zonen geteilt: In Zone A ist Bootsverkehr ganz verboten. In Zone B dürfen Boote nur langsam fahren und nicht ankern, in Zone C gilt dieselbe Geschwindigkeitsbegrenzung, das Ankern ist aber erlaubt. Die Strände dürfen vor Sonnenaufgang und nach Sonnenuntergang nicht betreten werden, der Strand von Sekania gar nicht [@src-web-zakynthos-meerespark]. Eine neuere Übersicht teilt das Gebiet feiner auf und nennt einzelne Orte: Vor Sekania sind Zufahrt, Durchfahrt und Ankern jedes Boots verboten, vor Dafni und Gerakas die Fahrt überhaupt. Um Marathonisi und vor Kalamaki dürfen Boote mit höchstens 6 kn fahren, aber weder ankern noch festmachen [@src-web-welcometozante-2024]. Die ältere Quelle schreibt die Grenze als 6 „miles per hour“ [@src-web-zakynthos-meerespark]; gemeint sind nach der neueren Übersicht Knoten. Für Gerakas gilt vom 1. Mai bis 31. Oktober eine Höchstzahl von Besuchern am Strand [@src-web-welcometozante-2024]. Genaue Grenzen der Zonen, Saisonzeiten für die Bootsregeln und die Regeln für die Strofaden wurden nicht ermittelt; maßgeblich ist die Parkverwaltung.
 
 ### Weitere Schutzgebiete
 
-[QUELLE PRÜFEN: weitere Meeresschutz- und Natura-2000-Gebiete im Revier (etwa Amvrakischer Golf, Lagune von Mesolongi, Echinaden, Navarino-Lagune), Ankerverbote zum Schutz von Seegraswiesen und archäologische Schutzzonen mit Tauch- und Ankerverboten recherchieren und mit Quelle ergänzen.]
+Im Juli 2025 hat Griechenland einen Meeresnationalpark im Ionischen Meer angekündigt. Er soll rund 18.000 km² umfassen und 24 Natura-2000-Gebiete einschließen; begründet wird er vor allem mit dem Schutz der Meeressäuger über dem Ionischen Graben. Grundschleppnetze sollen dort ganz verboten werden, weitere Beschränkungen waren angekündigt, aber noch nicht festgelegt [@src-web-protothema-meeresparks-2025]. Ob der Park inzwischen per Verordnung in Kraft ist, wo genau seine Grenzen verlaufen und ob er Regeln für Yachten enthält, etwa zum Ankern, wurde nicht ermittelt.
+
+Auch für die Natura-2000-Gebiete im Amvrakischen Golf, in der Lagune von Mesolongi, bei den Echinaden und in der Lagune von Navarino, für Ankerverbote über Seegraswiesen und für archäologische Schutzzonen mit Tauch- oder Ankerverbot wurden keine für Yachten verwertbaren Angaben ermittelt. Hinweise darauf gibt die aktuelle Seekarte; im Zweifel weiß die örtliche Hafenpolizei Bescheid.
