@@ -40,3 +40,16 @@ checks:
   report: editorial/sprachrevision-2026-12-03-sec-01-03-stroemung-und-seegang.md
   note: Gezielte Wiederholungs-/Satzbaukorrektur, keine neue fachliche oder rechtliche Gesamtprüfung.
   notes: 0
+- id: pr-004
+  kind: language
+  scope:
+  - sec-01-04-betonnung-karten-wetterberichte-und-funk
+  date: '2026-12-03'
+  result: passed
+  time: '21:08'
+  commit: 6efaddc49464ca5878a5d37e53cf4b2201abcba1
+  digests:
+    sec-01-04-betonnung-karten-wetterberichte-und-funk: sha256:52db4b8c4b811073
+  report: editorial/sprachrevision-2026-12-03-sec-01-04-betonnung-karten-wetterberichte-und-funk.md
+  note: Gezielte Wiederholungs-/Satzbaukorrektur, keine neue fachliche oder rechtliche Gesamtprüfung.
+  notes: 0

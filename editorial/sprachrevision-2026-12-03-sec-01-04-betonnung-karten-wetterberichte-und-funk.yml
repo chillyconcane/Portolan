@@ -1,0 +1,9 @@
+bericht: editorial/sprachrevision-2026-12-03-sec-01-04-betonnung-karten-wetterberichte-und-funk.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-04-betonnung-karten-wetterberichte-und-funk
+  schweregrad: mittel
+  art: sprache
+  befund: Gemeinsamen Wetterfunkblock als Sendeplantabelle mit vorangestellten revierbezogenen Sendern aufgebaut; Zeiten, Kanäle, Sprachen und Quellenwiderspruch erhalten
+  richtung: Auf Grundlage des ausdrücklichen Überarbeitungsauftrags umgesetzt; fachliche Werte und Quellenbindungen erhalten.
+  status: erledigt

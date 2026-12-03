@@ -5,7 +5,7 @@ title: "Betonnung, Karten, Wetterberichte und Funk"
 status: writing
 fact_check: requested   # disabled | optional | requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -56,9 +56,20 @@ Der Hydrographische Dienst der türkischen Marine (Seyir, Hidrografi ve Oşinogr
 
 Hafenbehörden und Lotsen sind nach der Vorlage meist über UKW 16 und einen Arbeitskanal erreichbar; Bodrum hört etwa auf Kanal 16 mit. Für die Seewetterberichte in türkischen Gewässern sind der staatliche Wetterdienst und die Küstenfunkstellen zuständig.
 
-Der Türkische Wetterdienst (Meteoroloji Genel Müdürlüğü, MGM) lässt Seewetter über die Küstenfunkstellen auf UKW-Kanal 67 senden: einen Bericht auf Türkisch und Englisch um 07:00 und 19:00 UTC, eine 72-Stunden-Vorhersage auf Türkisch um 09:00 und 19:30 UTC und Warnungen zu den Berichtszeiten sowie sofort nach Eingang. Zwischen 07:30 und 19:30 UTC folgen alle zwei Stunden Beobachtungen. Für Ägäis und Mittelmeer ist die Station Antalya zuständig, für Marmarameer und Dardanellen İstanbul. Navtex auf 518 kHz sendet İzmir für die Ägäis (ab 01:20 UTC alle vier Stunden) und İstanbul für Marmarameer und Dardanellen (ab 00:30 UTC alle vier Stunden). Die Kennbuchstaben der Stationen stimmen zwischen den Quellen nicht überein; maßgeblich ist das jeweils gültige Verzeichnis der Funkdienste. Die türkische Küstenwache (Sahil Güvenlik) ist über UKW 16 und telefonisch unter 158 erreichbar; Seenotleitstelle ist das MRCC Ankara.
+Die Ägäis und die Zufahrt zu den Meerengen werden von unterschiedlichen Navtex-Sendern versorgt: İzmir sendet für die Ägäis ab 01:20 UTC, İstanbul für Marmarameer und Dardanellen ab 00:30 UTC, jeweils alle vier Stunden auf 518 kHz. Die Quellen nennen unterschiedliche Kennbuchstaben; dafür ist das jeweils gültige Verzeichnis der Funkdienste maßgeblich.
 
-### Quellen
+Seewetter des Türkischen Wetterdienstes (Meteoroloji Genel Müdürlüğü, MGM) läuft über die Küstenfunkstellen:
+
+| Sendung über UKW-Kanal 67 | Sprache | Zeit (UTC) |
+|---|---|---|
+| Seewetterbericht | Türkisch und Englisch | 07:00 und 19:00 |
+| 72-Stunden-Vorhersage | Türkisch | 09:00 und 19:30 |
+| Warnungen | nicht gesondert angegeben | zu den Berichtszeiten und sofort nach Eingang |
+| Beobachtungen | nicht gesondert angegeben | von 07:30 bis 19:30 alle zwei Stunden |
+
+Für Ägäis und Mittelmeer ist nach der verwendeten Quelle Antalya zuständig, für Marmarameer und Dardanellen İstanbul. Die türkische Küstenwache (Sahil Güvenlik) ist auf UKW 16 und telefonisch unter 158 erreichbar; Seenotleitstelle ist das MRCC Ankara.
+
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 113, List of Lights (2011), Nr. 16956, 16980, 19696, 19996; IALA Buoyage System.
 - NGA, Pub. 132 (2011), 18.16 (Bodrum), 20.25 (Dardanellen, Verkehrstrennung, TSVTS).
