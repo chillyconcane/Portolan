@@ -33,13 +33,17 @@ Der Mistral fällt als Nordwestwind aus dem Rhônetal auf die Küste. Nach der V
 
 Bei Marseille ist er der häufigste Wind und am stärksten zwischen Oktober und April. Er bringt wolkenlosen Himmel, sehr gute Sicht und einen deutlichen Temperatursturz. Bei La Ciotat ist das Klima eher mild, doch auch hier setzt der kalte Mistral plötzlich und heftig ein, wenn er von den Bergen herunterkommt. Bei Sète ist Nordwest ebenfalls die häufigste Windrichtung (Stand 2011).
 
-[QUELLE PRÜFEN: Vorzeichen des Mistral, Ausdehnung über See, typische Windstärken im Golfe du Lion; Warnungen von Météo-France]
+Nach Météo-France entsteht der Mistral, wenn Südostfrankreich am Rand eines atlantischen Hochs in nordwestlicher Strömung liegt und sich zugleich im Golf von Genua ein Tief bildet. Häufig folgt er einer Kaltfront, die von Nordwesten über Frankreich gezogen ist. Zentralmassiv und Alpen bündeln die Luft im Rhônetal; am stärksten weht er im Raum Orange, Avignon, Istres und Arles. Böen von 80 bis 100 km/h sind häufig; in Istres gab es von 2000 bis 2025 im Mittel etwa zehn Tage im Jahr mit Böen über 100 km/h. Über See reicht er über den Golfe du Lion bis Korsika.
+
+Für die Yacht im Golfe du Lion heißt das nach Figaro Nautisme (März 2026): Die See wird schnell kurz, steil und ermüdend. Ein klarer, blauer Himmel kann täuschen, weil die See schon steht, während der Wind noch zunimmt. An Kaps und Durchfahrten weht er böig und unregelmäßig. Warnungen gibt Météo-France als Sturmwarnung (BMS) heraus (siehe Abschnitt 1.4).
 
 ### Tramontane
 
 An der Küste des Roussillon heißt der Nordwestwind Tramontane. Die Vorlage führt ihn nicht unter diesem Namen, beschreibt aber für Port-Vendres, dass starker Nordwestwind durch eine Senke in den Hügeln hinter dem Hafen fällt und die Fahrt dort behindert. Lange Perioden mit kräftigem Nordwind treiben vor Port-Vendres einen Strom nach Südost (siehe Abschnitt 1.3) (Stand 2011).
 
-[QUELLE PRÜFEN: Tramontane im Roussillon und vor der Côte Vermeille, Häufigkeit und Stärke; Zusammenhang mit dem Mistral]
+Die Tramontane weht nach Météo-France aus Nordwest bis Nord vom Roussillon bis ins Tal der Aude und in den Westen des Hérault. Sie entsteht bei einem Hoch im Westen, über der Iberischen Halbinsel oder Südwestfrankreich, und Tiefdruck über dem zentralen Mittelmeer; die Lücke zwischen Pyrenäen und Zentralmassiv wirkt als Düse. In exponierten Lagen erreichen die Böen regelmäßig mehr als 100 km/h, bei Perpignan ausnahmsweise etwa 150 km/h (Figaro Nautisme, März 2026).
+
+Mistral und Tramontane gehen auf dieselbe nordwestliche Strömung zurück und treten oft gemeinsam auf. Die Tramontane baut sich meist schneller auf, der Mistral hält oft länger an. Auch bei der Tramontane kann die See unter blauem Himmel binnen Stunden grob werden. Wie häufig sie vor der Côte Vermeille weht, ist nicht ermittelt.
 
 ### Ost- und Südostwind
 
@@ -63,3 +67,8 @@ Zwischen Port-Vendres und dem Cap Leucate tritt bei Ostwind häufig Nebel auf. D
 ### Quellen
 
 - NGA, Pub. 131 (2011), Sektor 9: 9.1 (Winds—Weather), 9.5 (Port-Vendres), 9.6 (Baie de Collioure, Nebel), 9.10 (Sète), 9.16 (Golfe de Fos), 9.21 (Étang de Berre), 9.25 (Marseille, Winds—Weather), 9.30 (La Ciotat).
+- Recherche 3.12.2026 (Lauf run-002):
+  - Météo-France: Le mistral, vent régional (5.8.2026). https://meteofrance.com/meteo-a-z/le-mistral-vent-regional, abgerufen 3.12.2026.
+  - Figaro Nautisme: Le mistral en Méditerranée (16.3.2026). https://figaronautisme.meteoconsult.fr/actus-meteo-marine/2026-03-16/86639-le-mistral-en-mediterranee-comment-ce-vent-nait-et-pourquoi-il-peut-changer-une-navigation, abgerufen 3.12.2026.
+  - Figaro Nautisme: La tramontane (30.3.2026). https://figaronautisme.meteoconsult.fr/actus-meteo-marine/2026-03-30/87062-la-tramontane-ce-vent-puissant-du-nord-qui-balaie-le-languedoc-et-le-roussillon, abgerufen 3.12.2026.
+  - Figaro Nautisme: Mistral ou tramontane, quelles différences (8.4.2026). https://figaronautisme.meteoconsult.fr/actus-meteo-marine/2026-04-08/87204-mistral-ou-tramontane-quelles-differences-entre-ces-deux-vents-majeurs-de-mediterranee, abgerufen 3.12.2026.

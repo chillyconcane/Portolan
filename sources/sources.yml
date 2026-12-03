@@ -27,3 +27,425 @@ references:
   gw:
     kind: book
     license: gemeinfrei (Werk der US-Regierung)
+- id: src-web-meteofrance-mistral
+  type: webpage
+  title: Le mistral, vent régional
+  author:
+  - literal: Météo-France
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://meteofrance.com/meteo-a-z/le-mistral-vent-regional
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2026-08-05'
+- id: src-web-figaronautisme-mistral-2026
+  type: webpage
+  title: Le mistral en Méditerranée
+  author:
+  - literal: Figaro Nautisme
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://figaronautisme.meteoconsult.fr/actus-meteo-marine/2026-03-16/86639-le-mistral-en-mediterranee-comment-ce-vent-nait-et-pourquoi-il-peut-changer-une-navigation
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2026-03-16'
+- id: src-web-figaronautisme-tramontane-2026
+  type: webpage
+  title: La tramontane, ce vent puissant du nord
+  author:
+  - literal: Figaro Nautisme
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://figaronautisme.meteoconsult.fr/actus-meteo-marine/2026-03-30/87062-la-tramontane-ce-vent-puissant-du-nord-qui-balaie-le-languedoc-et-le-roussillon
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2026-03-30'
+- id: src-web-figaronautisme-mistral-tramontane-2026
+  type: webpage
+  title: 'Mistral ou tramontane: quelles différences'
+  author:
+  - literal: Figaro Nautisme
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://figaronautisme.meteoconsult.fr/actus-meteo-marine/2026-04-08/87204-mistral-ou-tramontane-quelles-differences-entre-ces-deux-vents-majeurs-de-mediterranee
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2026-04-08'
+- id: src-web-figaronautisme-tempete-2025
+  type: webpage
+  title: 'Tempête en Méditerranée: des vagues jusqu’à 6 mètres'
+  author:
+  - literal: Figaro Nautisme
+  issued:
+    date-parts:
+    - - 2025
+  URL: https://figaronautisme.meteoconsult.fr/actus-nautisme-escales/2025-03-20/76491-tempete-en-mediterranee-des-vagues-jusqu-a-6-metres-et-un-coup-de-mer-spectaculaire
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2025-03-20'
+- id: src-web-lighthouse-directory-occ-bdr
+  type: webpage
+  title: 'Lighthouses of France: Occitanie, Bouches-du-Rhône und Var'
+  author:
+  - family: Russ Rowlett
+    given: The Lighthouse Directory
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://ibiblio.org/lighthouse/froc.htm
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2026-08-09'
+- id: src-norm-shom-backup-charts-2021
+  type: report
+  title: Liste des cartes papier de secours ECDIS, RP2021-003 v1.12
+  author:
+  - literal: Shom
+  issued:
+    date-parts:
+    - - 2021
+  URL: https://iho.int/uploads/user/enc/enc_availability/BckupCharts/France_BackUp_August2021_v1.12.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-norm-shom-repertoire-2026
+  type: report
+  title: Répertoire des principaux documents 2026 und Liste des prix 2026
+  author:
+  - literal: Shom
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://diffusion.shom.fr/media/R_pertoire-2026.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2026-01-01'
+- id: src-web-dgampa-sauvetage-2024
+  type: webpage
+  title: Sauvetage, remorquage, assistance
+  author:
+  - family: Direction générale des affaires maritimes
+    given: de la pêche et de l’aquaculture
+  issued:
+    date-parts:
+    - - 2024
+  URL: https://www.mer.gouv.fr/sites/default/files/2024-03/Sauvetage%20remorquage%20assistance_4p-18a.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-figaronautisme-semaphores-2026
+  type: webpage
+  title: 'Sémaphores en Méditerranée: une surveillance permanente'
+  author:
+  - literal: Figaro Nautisme
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://figaronautisme.meteoconsult.fr/actus-nautisme-escales/2026-02-14/85677-semaphores-en-mediterranee-une-surveillance-permanente-face-a-lintensification-du-trafic-et-des-incidents-en-mer-en-2026
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2026-02-14'
+- id: src-web-paca-pont-levant-martigues
+  type: webpage
+  title: Pont levant, Martigues
+  author:
+  - literal: Comité régional du tourisme Provence-Alpes-Côte d’Azur
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://provence-alpes-cotedazur.com/que-faire/culture-et-patrimoine/lieux/pont-levant-martigues-fr-2889389/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2026-09-14'
+- id: src-web-paca-viaduc-caronte
+  type: webpage
+  title: Viaduc ferroviaire de Caronte, Martigues
+  author:
+  - literal: Comité régional du tourisme Provence-Alpes-Côte d’Azur
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://provence-alpes-cotedazur.com/que-faire/culture-et-patrimoine/lieux/viaduc-ferroviaire-de-caronte-martigues-fr-2857793/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2026-09-09'
+- id: src-norm-meteofrance-guide-marine-2022
+  type: report
+  title: Guide marine
+  author:
+  - literal: Météo-France
+  issued:
+    date-parts:
+    - - 2022
+  URL: https://meteofrance.fr/sites/meteofrance.fr/files/files/editorial/Guide_marine_octobre2022.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-douane-plaisance-hors-ue
+  type: webpage
+  title: Vous naviguez en provenance ou à destination d’un pays non membre de l’Espace Schengen
+  author:
+  - literal: Direction générale des douanes et droits indirects
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://www.douane.gouv.fr/particuliers/vous-naviguez/vous-naviguez-en-provenance-ou-destination-dun-pays-non-membre-de
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-noonsite-france-clearance
+  type: webpage
+  title: 'France: Clearance'
+  author:
+  - literal: Noonsite
+  issued:
+    date-parts:
+    - - 2025
+  URL: https://v2.noonsite.com/place/france-2/view/clearance
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-bateaux-vignette-vnf-2024
+  type: webpage
+  title: Vignette VNF 2024
+  author:
+  - literal: bateaux.com
+  issued:
+    date-parts:
+    - - 2023
+  URL: https://www.bateaux.com/article/44805/vignette-vnf-2024-les-bateaux-verts-a-l-honneur-pour-ce-peage-annuel
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2023-12-22'
+- id: src-web-calanques-navigation
+  type: webpage
+  title: Navigation et mouillage
+  author:
+  - literal: Parc national des Calanques
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://calanques-parcnational.fr/navigation-et-mouillage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-figaronautisme-calanques-2025
+  type: webpage
+  title: 'Naviguer dans le parc national des Calanques: ce que dit la règlementation'
+  author:
+  - literal: Figaro Nautisme
+  issued:
+    date-parts:
+    - - 2025
+  URL: https://figaronautisme.meteoconsult.fr/actus-nautisme-escales/2025-07-22/79776-naviguer-dans-le-parc-national-des-calanques-ce-que-dit-la-reglementation
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2025-07-22'
+- id: src-decree-premar-005-2022
+  type: legislation
+  title: Arrêté préfectoral n° 005/2022 réglementant la navigation, le mouillage et la plongée dans la réserve naturelle marine de Cerbère-Banyuls
+  author:
+  - literal: Préfecture maritime de la Méditerranée
+  issued:
+    date-parts:
+    - - 2022
+  URL: https://ledepartement66.fr/wp-content/uploads/2025/01/2022_005_AP_Reglementation-RNM-Cerbere-Banyuls-66.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    license: öffentliches Verwaltungsdokument, frei weiterverwendbar (Code des relations entre le public et l’administration, Art. L321-1)
+    attribution: Préfecture maritime de la Méditerranée
+    kind: decree
+    version_date: '2022-01-14'
+- id: src-web-cd66-reserve-marine-depliant
+  type: webpage
+  title: Réserve naturelle marine de Cerbère-Banyuls (Faltblatt)
+  author:
+  - literal: Département des Pyrénées-Orientales
+  issued:
+    date-parts:
+    - - 2018
+  URL: https://www.ledepartement66.fr/wp-content/uploads/2020/09/Reservemarine-depliant-2020-2.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-figaronautisme-mouillages-2019
+  type: webpage
+  title: 'Réglementation des mouillages en Méditerranée: l’arrêté a été signé'
+  author:
+  - literal: Figaro Nautisme
+  issued:
+    date-parts:
+    - - 2019
+  URL: https://figaronautisme.meteoconsult.fr/actus-nautisme/2019-06-19/51340-reglementation-des-mouillages-en-mediterranee-l-arrete-a-ete-signe
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2019-06-19'
+- id: src-web-figaronautisme-mouillages-2022
+  type: webpage
+  title: 'Mouillages en Méditerranée: une réglementation pour les navires de 20 et 24 mètres, et plus'
+  author:
+  - literal: Figaro Nautisme
+  issued:
+    date-parts:
+    - - 2022
+  URL: https://figaronautisme.meteoconsult.fr/actus-nautisme-bateaux/yachting/2022-06-28/63770-mouillages-en-mediterranee-une-reglementation-pour-les-navires-de-20-et-24-metres-et-plus
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2022-06-28'
+- id: src-web-mer-flyer-grande-plaisance-2021
+  type: webpage
+  title: 'Grande plaisance: mouillage et herbiers de posidonie'
+  author:
+  - literal: Ministère de la Mer
+  issued:
+    date-parts:
+    - - 2021
+  URL: https://www.mer.gouv.fr/sites/default/files/2021-09/21137_Flyer%20Grande%20plaisance.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-decree-premar-099-2021
+  type: legislation
+  title: Arrêté préfectoral n° 099/2021 réglementant le mouillage des navires de 24 mètres et plus (Bouches-du-Rhône, Var)
+  author:
+  - literal: Préfecture maritime de la Méditerranée
+  issued:
+    date-parts:
+    - - 2021
+  URL: https://www.calanques-parcnational.fr/sites/calanques-parcnational.fr/files/atoms/files/2021_099_ap_reglementation_mouillage_de_24_metres_bouches-du-rhone_et_var.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    license: öffentliches Verwaltungsdokument, frei weiterverwendbar (Code des relations entre le public et l’administration, Art. L321-1)
+    attribution: Préfecture maritime de la Méditerranée
+    kind: decree
+    version_date: '2021-05-20'
+- id: src-book-shom-instructions-nautiques-sicie-giens
+  type: book
+  title: Instructions nautiques, Auszug Cap Sicié bis Presqu’île de Giens
+  author:
+  - literal: Shom
+  issued:
+    date-parts:
+    - - 2025
+  URL: https://diffusion.shom.fr/downloadable/download/sample/sample_id/121/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: book
