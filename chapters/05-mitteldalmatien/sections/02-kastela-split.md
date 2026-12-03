@@ -65,7 +65,7 @@ Der Westteil des Kaštelanski zaljev ist am Nordufer dicht besiedelt; vor mehrer
 
 [QUELLE PRÜFEN: Regeln für Sportboote im Hafengebiet von Split]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 10.30 bis 10.32.
 - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Split, Marina Split, Marina Kaštela), noonsite.
