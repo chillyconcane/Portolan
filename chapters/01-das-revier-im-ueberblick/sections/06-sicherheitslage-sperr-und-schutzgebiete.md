@@ -76,7 +76,7 @@ Zwei von der IMO angenommene Verkehrstrennungsgebiete liegen vor der tunesischen
 
 (Alle Angaben dieses Abschnitts Stand 2011, soweit nicht anders vermerkt.)
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131, Sailing Directions (Enroute) Western Mediterranean, 15. Aufl. 2011
 - NGA, Pub. 132, Sailing Directions (Enroute) Eastern Mediterranean, 13. Aufl. 2011

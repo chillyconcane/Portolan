@@ -72,7 +72,7 @@ Für die tunesischen Gewässer ist damit Malta die wichtigste Navtex-Quelle; fü
 
 Als ständig erreichbare Stelle für Notfälle auf See nennt Tunesien den Service National de Surveillance Côtière an der Marinebasis La Goulette (REMPEC, 2025). Für Libyen ist eine zuständige Rettungsleitstelle nicht ermittelt. Nach einem Bericht des Internationalen Seenotrettungsverbands IMRF haben viele Staaten der Region keine klar umrissenen Rettungsdienste (IMRF, 2019). Im Notfall gelten die üblichen Wege: Notruf auf UKW-Kanal 16 und DSC-Alarm auf Kanal 70; Malta und Italien sind in diesem Seegebiet erfahrungsgemäß schnell erreichbar.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131, Sailing Directions (Enroute) Western Mediterranean, 15. Aufl. 2011
 - NGA, Pub. 132, Sailing Directions (Enroute) Eastern Mediterranean, 13. Aufl. 2011
