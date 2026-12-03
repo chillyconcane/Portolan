@@ -40,7 +40,7 @@ Vor der Insel Delos ist die Fahrt innerhalb von 0,2 sm vor der Küste und das An
 
 ### Grenzgewässer zur Türkei
 
-Die Seegrenze zwischen Griechenland und der Türkei verläuft im Dodekanes dicht an den Inseln, teils nur wenige Kabellängen vor der Küste. Fahren in türkischen Gewässern ohne Einklarieren ist dort nicht erlaubt, und Patrouillen beider Küstenwachen sind häufig. Wer entlang der Grenze segelt, bleibt mit Hilfe der Karte und des Kartenplotters sicher auf der griechischen Seite. [QUELLE PRÜFEN: Verlauf der Seegrenze, Haltung beider Küstenwachen gegenüber Yachten und bekannte Problemzonen (etwa um Imia/Kardak) mit aktueller Quelle belegen.]
+Die Seegrenze zwischen Griechenland und der Türkei verläuft im Dodekanes dicht an den Inseln. Im Çuka-Kanal zwischen der Nordostseite von Pserimos und den Inselchen vor dem türkischen Festland liegt sie mitten in der Durchfahrt [@src-nga-pub132-2011, Abs. 18.26]. Fahren in türkischen Gewässern ohne Einklarieren ist dort nicht erlaubt, und Patrouillen beider Küstenwachen sind häufig. Wer entlang der Grenze segelt, bleibt mit Hilfe der Karte und des Kartenplotters sicher auf der griechischen Seite. [QUELLE PRÜFEN: Verlauf der Seegrenze, Haltung beider Küstenwachen gegenüber Yachten und bekannte Problemzonen (etwa um Imia/Kardak) mit aktueller Quelle belegen.]
 
 ### Kabel, Leitungen und Ankerverbote
 
