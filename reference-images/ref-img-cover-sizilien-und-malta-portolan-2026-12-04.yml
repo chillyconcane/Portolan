@@ -1,0 +1,17 @@
+id: ref-img-cover-sizilien-und-malta-portolan-2026-12-04
+file: ref-img-cover-sizilien-und-malta-portolan-2026-12-04.png
+caption: Cover Sizilien und Malta – Portolan 2026-12-04
+description: Neue geprüfte Fassung für buch/sizilien-und-malta; Bildfreigabe im Chat ausdrücklich erteilt, keine Druckfreigabe.
+purpose: Bestätigter Coverstil, vollständiger Umschlagentwurf unter cover/. Druckmaße noch offen.
+roles:
+- book_image
+status: approved
+origin: own
+license: Kartendaten © OpenStreetMap-Mitwirkende, ODbL 1.0; Portolan-Gestaltung mit DejaVu-Schriften. Quellen und Lizenz im Quellenordner.
+consent: ''
+created_at: '2026-12-03T23:30:08+00:00'
+links:
+- kind: project
+  id: buch/sizilien-und-malta
+width_px: 1080
+height_px: 1620

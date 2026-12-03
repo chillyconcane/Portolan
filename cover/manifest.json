@@ -1,0 +1,24 @@
+{
+  "book_branch": "buch/sizilien-und-malta",
+  "status": "approved-design-draft",
+  "print_ready": false,
+  "native_front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "full_preview": "cover/umschlag-vorschau.png",
+  "master": "SVG files contain editable text; embedded logo remains raster",
+  "media_source": "site/portolan-media/assets/sizilien-und-malta on main",
+  "approval": "quellen/gebietsskizze-20261204/bildfreigabe.json",
+  "references": [
+    {
+      "id": "ref-img-gebietsskizze-sizilien-und-malta-skizzenstil-202",
+      "file": "reference-images/ref-img-gebietsskizze-sizilien-und-malta-skizzenstil-202.png",
+      "sha256": "14edf3b669aea8506c8f249cba5cdb39056f50b03eb82b6ba12b691dc9af0f64"
+    },
+    {
+      "id": "ref-img-cover-sizilien-und-malta-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-sizilien-und-malta-portolan-2026-12-04.png",
+      "sha256": "555d8bc920cb443ba3e073d546909857413a1aa5d27d11e8ff51211a9cdd666f"
+    }
+  ]
+}
