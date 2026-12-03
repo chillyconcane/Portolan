@@ -46,7 +46,7 @@ Rt Sućuraj (43°08'N, 17°12'E), die Ostspitze von Hvar, liegt 2,5 sm vom Festl
 
 [QUELLE PRÜFEN: Sućuraj und Ankerbuchten der Südküste von Hvar]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 10.21 und 10.22.
 - Recherche 27.11.2026 (Lauf run-001): noonsite, croatiacharter, total-croatia-sailing, sea-seek, onboardonline.
