@@ -25,7 +25,7 @@ Werden in separaten Laufdateien dokumentiert.
 
 ## Manuskript
 
-Die Straße von Gibraltar ist die Stelle im Mittelmeer, an der Strom und Gezeit die Planung am stärksten bestimmen. Östlich davon nehmen beide rasch ab; an der algerischen Küste gibt es praktisch keine Gezeit mehr.
+Strom und Gezeit haben für die Planung an der Straße von Gibraltar eine im Mittelmeer besonders große Bedeutung. Nach Osten nimmt ihr Einfluss rasch ab. An der algerischen Küste ist die Gezeit praktisch nicht mehr spürbar.
 
 ### Gezeitenströme in der Meerenge
 
@@ -73,7 +73,7 @@ Im Osten des Reviers sind die Ströme kräftiger. Am Banc de Matifou und in der 
 
 (Alle Angaben dieses Abschnitts Stand 2011.)
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131, Sailing Directions (Enroute) Western Mediterranean, 15. Aufl. 2011
 - Fundstellen: Pub. 131 (2011), 1.1 (Ströme und Stromkabbelungen der Meerenge), 1.6 (Tarifa), 1.13 (Gibraltar), 1.16 (Tanger), 1.20 (Ceuta), 5.1, 5.8 (Al Hoceïma), 5.11 (Melilla), 6.1, 6.4 (Ghazaouet), 6.10 und 6.11 (Mers el-Kébir, Oran), 6.14 (Arzew), 6.25 (Algier), 7.1, 7.9 (Béjaïa).
