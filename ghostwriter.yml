@@ -193,7 +193,7 @@ structure:
   - id: ch-01-das-revier-im-ueberblick
     title: "Das Revier im Überblick"
     path: chapters/01-das-revier-im-ueberblick
-    status: planned
+    status: in_progress
     sections:
     - id: sec-01-01-zum-gebrauch-des-buchs
       title: "Zum Gebrauch des Buchs"
@@ -379,3 +379,7 @@ style:
 ai_disclosure:
   mode: functions
   placement: imprint
+
+# Quellenverzeichnis (#789): Zitate [@src-…] im Manuskript werden im Buchsatz zu Fußnoten
+sources:
+  enabled: true
