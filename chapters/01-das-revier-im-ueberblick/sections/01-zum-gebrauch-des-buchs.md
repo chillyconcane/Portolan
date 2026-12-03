@@ -33,7 +33,7 @@ Die Küste westlich von Cabo de Palos bis zur Straße von Gibraltar steht im Ban
 
 Ausgangspunkt ist das US-amerikanische Seehandbuch Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 15. Auflage 2011, herausgegeben von der National Geospatial-Intelligence Agency (NGA); diese Küste steht dort in Sektor 3. Für Leuchtfeuer dient das Leuchtfeuerverzeichnis Pub. 113 derselben Behörde, Ausgabe 2011. Beide Werke sind für die Berufsschifffahrt geschrieben. Die vielen Sporthäfen zwischen Alicante und Roses kommen dort kaum vor; was dazu im Buch steht, beruht auf weiterer Recherche, die im jeweiligen Abschnitt belegt ist.
 
-Die Vorlage hält schon 2011 fest, dass weite Teile dieser Küste bebaut sind und viele Orte am Ufer aus Ferienanlagen mit hohen Gebäuden bestehen. Seither sind Häfen erweitert, neue Marinas gebaut und Schutzgebiete eingerichtet worden. Solche Angaben werden nachrecherchiert und mit Quelle und Stand belegt. Was allein aus der Vorlage kommt und noch nicht bestätigt ist, trägt den Vermerk „Stand 2011“; offene Punkte sind mit [QUELLE PRÜFEN] markiert.
+Die Vorlage hält schon 2011 fest, dass weite Teile dieser Küste bebaut sind und viele Orte am Ufer aus Ferienanlagen mit hohen Gebäuden bestehen. Seither sind Häfen erweitert, neue Marinas gebaut und Schutzgebiete eingerichtet worden. Solche Angaben werden nachrecherchiert und mit Quelle und Stand belegt. Was allein aus der Vorlage kommt und noch nicht bestätigt ist, trägt den Vermerk „Stand 2011“. Ließ sich eine Angabe bei der Nachrecherche im Dezember 2026 weder in amtlichen noch in anderen aktuellen Quellen belegen, steht im Text „nicht ermittelt“.
 
 ### Einheiten und Richtungen
 

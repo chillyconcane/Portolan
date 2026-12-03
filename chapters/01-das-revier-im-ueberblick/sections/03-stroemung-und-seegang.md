@@ -29,7 +29,7 @@ Werden in separaten Laufdateien dokumentiert.
 
 Nach der Vorlage setzt der Strom vor Cabo de Palos nach NO. Zwischen Cabo de Palos und Cabo de San Antonio teilt er sich: Ein Zweig läuft nach OSO und zieht südlich an den Balearen vorbei, der andere setzt nach NO in den Golf von Valencia. Wer den Golf bei Ostwind quert, vor allem von N nach S, muss damit rechnen, auf die Küste versetzt zu werden; der Strom erreicht dann zeitweise 3 kn (Stand 2011).
 
-[QUELLE PRÜFEN: Richtung des Küstenstroms nördlich des Ebrodeltas; neuere ozeanographische Darstellungen beschreiben vor Katalonien einen nach SW setzenden Strom aus dem Golfe du Lion]
+Für die Küste nördlich des Ebrodeltas beschreiben ozeanographische Darstellungen einen nach SW setzenden Strom, der aus dem Golfe du Lion kommt. Eine amtliche, für Yachten aufbereitete Angabe zu Richtung und Geschwindigkeit wurde nicht ermittelt; vor Ort zeigen Treibgut und die Lage von Bojen, wohin es setzt.
 
 ### Gezeiten und Wasserstand
 

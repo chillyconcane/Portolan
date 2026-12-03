@@ -37,17 +37,17 @@ Ostwind, an der spanischen Küste Levante genannt, bringt im Winterhalbjahr oft 
 
 ### Tramontana und Mistral
 
-Im Norden der Costa Brava weht die Tramontana aus N bis NW von den Pyrenäen herunter. Am Cap de Creus und im Golf von Roses ist sie am stärksten, oft bei wolkenlosem Himmel und unvermittelt [QUELLE PRÜFEN: Häufigkeit und Stärke der Tramontana am Cap de Creus]. Weiter südlich kommt der Mistral aus dem Golfe du Lion als Nordwind an; vor dem Ebrodelta und den Columbretes kann er Sturmstärke erreichen [QUELLE PRÜFEN: Mistral vor dem Ebrodelta]. Vor Tarragona weht nach der Vorlage im Winter häufig starker Wind aus W und besonders aus NW.
+Im Norden der Costa Brava weht die Tramontana aus N bis NW von den Pyrenäen herunter. Am Cap de Creus und im Golf von Roses ist sie am stärksten, oft bei wolkenlosem Himmel und unvermittelt. Zahlen zu Häufigkeit und Stärke am Cap de Creus wurden in amtlichen Quellen nicht ermittelt. Weiter südlich kommt der Mistral aus dem Golfe du Lion als Nordwind an; vor dem Ebrodelta und den Columbretes kann er Sturmstärke erreichen; eine amtliche Statistik dazu wurde nicht ermittelt. Vor Tarragona weht nach der Vorlage im Winter häufig starker Wind aus W und besonders aus NW.
 
 ### Wetterumschwünge und Unwetter
 
 Im Winter dreht der Wind vor Barcelona nach der Vorlage oft sehr plötzlich. Die Kreuzsee, die dabei entsteht, ist für kleine Fahrzeuge gefährlich. Wind zwischen NO und SO bringt im Winter Regen und bei Stärke schwere See; Südsturm ist selten, richtet in Hafen und Reede aber Schaden an.
 
-Im Herbst können Kaltlufttropfen in der Höhe (DANA, Gota fría) über der warmen See Gewitter mit sehr starkem Regen auslösen, besonders zwischen Valencia und Alicante. Solche Lagen kündigen die Warnungen der AEMET an [QUELLE PRÜFEN: Jahreszeit und Warnstufen, AEMET].
+Im Herbst können Kaltlufttropfen in der Höhe (DANA, Gota fría) über der warmen See Gewitter mit sehr starkem Regen auslösen, besonders zwischen Valencia und Alicante. Solche Lagen kündigen die Warnungen der AEMET an. Eine Statistik zur Häufigkeit und die Einzelheiten der Warnstufen für die See wurden nicht ermittelt; die Seewetterhandbücher der AEMET behandeln das Thema nicht.
 
 Bei Wind aus O oder NO hüllt sich der Montgó bei Dénia (752 m) nach der Vorlage meist in Wolken.
 
 ### Quellen
 
 - NGA, Pub. 131 (2011), Barcelona und Tarragona, Winds—Weather; 3.1, Tides—Currents; 3.13 (Montgó) (Sektor 3).
-- AEMET, Guía de meteorología marítima: https://web2.aemet.es/documentos/es/conocermas/maritima/guiamaritima.pdf (Abgleich der Wind- und Unwetterangaben ausstehend).
+- AEMET, Guía de meteorología marítima: https://web2.aemet.es/documentos/es/conocermas/maritima/guiamaritima.pdf (Juni 2016; enthält keine Angaben zu Tramontana, Mistral vor dem Ebrodelta oder DANA-Lagen).
