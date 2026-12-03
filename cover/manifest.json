@@ -1,0 +1,24 @@
+{
+  "book_branch": "buch/suedaegaeis",
+  "status": "approved-design-draft",
+  "print_ready": false,
+  "native_front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "full_preview": "cover/umschlag-vorschau.png",
+  "master": "SVG files contain editable text; embedded logo remains raster",
+  "media_source": "site/portolan-media/assets/suedaegaeis on main",
+  "approval": "quellen/gebietsskizze-20261204/bildfreigabe.json",
+  "references": [
+    {
+      "id": "ref-img-gebietsskizze-suedaegaeis-skizzenstil-2026-12-04",
+      "file": "reference-images/ref-img-gebietsskizze-suedaegaeis-skizzenstil-2026-12-04.png",
+      "sha256": "b2df2bf7dab0a4785810db022662a14d230f9e4113c7ec7f4c8016d4f059e529"
+    },
+    {
+      "id": "ref-img-cover-suedaegaeis-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-suedaegaeis-portolan-2026-12-04.png",
+      "sha256": "c73e30ad349a81314989ead02090783e9709452c198fb4bc4756e6c8187fc4b1"
+    }
+  ]
+}
