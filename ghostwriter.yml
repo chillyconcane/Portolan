@@ -68,8 +68,8 @@ ai_providers:
 
 workflow:
   current_phase: "writing"
-  current_chapter_id: null
-  current_section_id: null
+  current_chapter_id: ch-01-das-revier-im-ueberblick
+  current_section_id: sec-01-01-zum-gebrauch-des-buchs
   require_section_writing_approval: true
   require_section_approval: true
   require_chapter_approval: true
@@ -265,3 +265,7 @@ style:
 ai_disclosure:
   mode: functions
   placement: imprint
+
+sources:
+  bibliography:
+    title: Für die Recherche verwendete Quellen
