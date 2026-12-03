@@ -234,6 +234,7 @@ structure:
       path: chapters/07-kyrenaika/sections/05-bardia-und-die-grenze-zu-aegypten.md
 
 public:
+  show: true
   site: true
   search: true
   feedback: "off"
