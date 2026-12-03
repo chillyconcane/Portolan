@@ -59,7 +59,7 @@ Port Hercule hat rund 760 Liegeplätze, davon etwa 30 für Gäste; der Hafen Fon
 
 Im September 2026 hat Monaco per Ministerialerlass 2026-489 eine vorübergehende Sperrzone auf See eingerichtet; ihr Inhalt ist nicht ermittelt. Nicht ermittelt sind auch die rechtliche Stellung Monacos zu EU, Schengen-Raum und französischem Zollgebiet und die Ankerregeln vor der Küste.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), Sektor 9: 9.1 (Regulations, Caution), 9.37 (Toulon, Regulations), 9.71 (Monaco, Regulations und Caution).
 - Recherche 3.12.2026 (Lauf run-002):
