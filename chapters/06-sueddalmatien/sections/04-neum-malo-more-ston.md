@@ -58,7 +58,7 @@ Der Stonski kanal (42°47'N, 17°47'E) ist eine tiefe Bucht am Südostende von P
 - Ein schmales Fahrwasser mit befeuerten Baken, auf 2,5 m ausgebaggert, führt 1 sm nach NW nach Ston am Ende der Bucht, mit einem Kai für kleine Küstenschiffe.
 - Große Schiffe ankern etwa 2 sm NO von Rt Grbljava, dem Osteinfahrtskap, auf 38 m, Schlick; kleinere unter dem Nordostufer etwa 0,6 sm OSO von Broce auf 22 m, Schlick.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 10.3, 10.19 und 10.20.
 - Recherche 27.11.2026 (Lauf run-001): Wikivoyage, eNavtika, noonsite (Bosnia, Neum).
