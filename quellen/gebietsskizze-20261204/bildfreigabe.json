@@ -1,0 +1,31 @@
+{
+  "book_branch": "buch/aegypten-und-levante",
+  "reviewed_book_commit": "db50d9dae735f273c75e960bb14b4f08c7a485d4",
+  "approved_at": "2026-12-04T00:29:17+01:00",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170380432
+  },
+  "confirmation": "Alle 42 als Buchbilder freigeben – ausdrückliche Antwort im Chat am 04.12.2026 auf die vorgelegte vollständige Medienübersicht. Keine Druckfreigabe.",
+  "images": [
+    {
+      "id": "ref-img-gebietsskizze-aegypten-und-levante-skizzenstil-2",
+      "file": "reference-images/ref-img-gebietsskizze-aegypten-und-levante-skizzenstil-2.png",
+      "sha256": "f7d543d9c2593d2b18f7a7d528e6ac927fc75753b4c9dc70fa60b7d37acbd810"
+    },
+    {
+      "id": "ref-img-cover-aegypten-und-levante-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-aegypten-und-levante-portolan-2026-12-04.png",
+      "sha256": "3ddebb150cb0d927de7591e0400cf76b3ad7d3f97795f4c1c3aa2182500fb330"
+    }
+  ],
+  "cover_components": {
+    "front.png": "3ddebb150cb0d927de7591e0400cf76b3ad7d3f97795f4c1c3aa2182500fb330",
+    "back.png": "3504093bb1dbb03071d69dee22489df165a0af6600af9949e58f05731476d410",
+    "spine.png": "22d53ec24e03d34b6a383b99f6a0880fe064304f47a3540750c2c007fa632e94",
+    "umschlag-vorschau.png": "2d384d60c000dd1982c1c8b34105bdad470f17d4e6c2766815d66e0f17cb29e5"
+  },
+  "print_ready": false
+}

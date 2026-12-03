@@ -1,0 +1,17 @@
+id: ref-img-cover-aegypten-und-levante-portolan-2026-12-04
+file: ref-img-cover-aegypten-und-levante-portolan-2026-12-04.png
+caption: Cover Ägypten und Levante – Portolan 2026-12-04
+description: Neue geprüfte Fassung für buch/aegypten-und-levante; Bildfreigabe im Chat ausdrücklich erteilt, keine Druckfreigabe.
+purpose: Bestätigter Coverstil, vollständiger Umschlagentwurf unter cover/. Druckmaße noch offen.
+roles:
+- book_image
+status: approved
+origin: own
+license: Kartendaten © OpenStreetMap-Mitwirkende, ODbL 1.0; Portolan-Gestaltung mit DejaVu-Schriften. Quellen und Lizenz im Quellenordner.
+consent: ''
+created_at: '2026-12-03T23:29:17+00:00'
+links:
+- kind: project
+  id: buch/aegypten-und-levante
+width_px: 1080
+height_px: 1620
