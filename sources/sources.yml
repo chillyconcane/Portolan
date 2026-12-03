@@ -1,0 +1,78 @@
+references:
+- id: src-nga-pub132-2011
+  type: book
+  title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2011
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Bethesda, MD
+  gw:
+    kind: book
+    license: gemeinfrei (17 U.S.C. § 105)
+- id: src-nga-pub113-2011
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of
+    Europe and Africa, the Mediterranean Sea, Black Sea and Azovskoye More'
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2011
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Bethesda, MD
+  gw:
+    kind: book
+    license: gemeinfrei (17 U.S.C. § 105)
+- id: src-web-aade-etepai
+  type: webpage
+  title: 'eTEPAI: Fee for Leisure Ships'
+  author:
+  - family: AADE
+    given: Unabhängige Behörde für öffentliche Einnahmen
+  URL: https://www.aade.gr/en/etepai
+  accessed: &id001
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-noonsite-greece
+  type: webpage
+  title: 'Greece: Formalities'
+  author:
+  - literal: Noonsite
+  URL: https://www.noonsite.com/place/greece/
+  accessed: *id001
+  gw:
+    kind: web
+- id: src-web-sailingissues-forecasts
+  type: webpage
+  title: Weather forecasts Greece
+  author:
+  - literal: Sailingissues.com
+  URL: https://sailingissues.com/forecasts.html
+  accessed: *id001
+  gw:
+    kind: web
+- id: src-web-corinthcanal-reopening
+  type: webpage
+  title: Corinth Canal Reopening
+  author:
+  - literal: Corinth Canal S.A.
+  URL: https://corinthcanal.com/corinth-canal-reopening-dear-partners/?lang=en
+  accessed: *id001
+  gw:
+    kind: web
+- id: src-web-zakynthos-meerespark
+  type: webpage
+  title: Map and rules of the Marine Park
+  author:
+  - literal: Zanteisland.com
+  URL: https://www.zanteisland.com/en/marine-park-map.php
+  accessed: *id001
+  gw:
+    kind: web

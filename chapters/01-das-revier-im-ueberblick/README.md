@@ -16,16 +16,16 @@ Pub. 132, allgemeine Hinweise der Sektoren 7 und 8; Vorschriften und Funk werden
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Zum Gebrauch des Buchs | `planned` |
-| 1.2 | Wind im Ionischen Meer | `planned` |
-| 1.3 | Strömung, Gezeiten und Seegang | `planned` |
-| 1.4 | Betonnung, Karten, Wetterberichte und Funk | `planned` |
-| 1.5 | Formalitäten in Griechenland | `planned` |
-| 1.6 | Sperr- und Schutzgebiete | `planned` |
+| 1.1 | Zum Gebrauch des Buchs | `writing` |
+| 1.2 | Wind im Ionischen Meer | `writing` |
+| 1.3 | Strömung, Gezeiten und Seegang | `writing` |
+| 1.4 | Betonnung, Karten, Wetterberichte und Funk | `writing` |
+| 1.5 | Formalitäten in Griechenland | `writing` |
+| 1.6 | Sperr- und Schutzgebiete | `writing` |
 
 ## Kapitelstatus
 
-`planned`
+`in_progress`
 
 ## Kapitelzusammenführung
 
