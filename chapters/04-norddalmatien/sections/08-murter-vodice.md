@@ -58,7 +58,7 @@ Der Pirovački zaljev (43°50'N, 15°37'E) ist eine fast geschlossene Bucht zwis
 
 [QUELLE PRÜFEN: Öffnungszeiten der Brücke Tisno im laufenden Jahr]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 11.7 und 11.8.
 - Recherche 27.11.2026 (Lauf run-001): SeaHelp, HTZ (2023), CruisersWiki (Marina Jezera), my-sea, PredictWind, Yachtrevue (2025).
