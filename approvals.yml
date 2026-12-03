@@ -41,3 +41,10 @@ entries:
   by: ploeffler
   commit: 6efaddc49464ca5878a5d37e53cf4b2201abcba1
   note: 'Im Chat ausdrücklich beauftragt: Abschnittssperren aufheben, Sprachüberarbeitung durchführen, eigener PR je Abschnitt und Übernahme nach erfolgreichem validate. Bevollmächtigung PR 133, Review 6170385640.'
+- kind: writing
+  id: sec-01-05-formalitaeten-in-der-tuerkei-und-grenze-zu-griechenland
+  action: granted
+  at: '2026-12-03T21:09:07+01:00'
+  by: ploeffler
+  commit: b45de1684136763318a2a3be3c7758c2a52ad4b8
+  note: 'Im Chat ausdrücklich beauftragt: Abschnittssperren aufheben, Sprachüberarbeitung durchführen, eigener PR je Abschnitt und Übernahme nach erfolgreichem validate. Bevollmächtigung PR 133, Review 6170385640.'

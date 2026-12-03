@@ -53,3 +53,16 @@ checks:
   report: editorial/sprachrevision-2026-12-03-sec-01-04-betonnung-karten-wetterberichte-und-funk.md
   note: Gezielte Wiederholungs-/Satzbaukorrektur, keine neue fachliche oder rechtliche Gesamtprüfung.
   notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-05-formalitaeten-in-der-tuerkei-und-grenze-zu-griechenland
+  date: '2026-12-03'
+  result: passed
+  time: '21:09'
+  commit: b45de1684136763318a2a3be3c7758c2a52ad4b8
+  digests:
+    sec-01-05-formalitaeten-in-der-tuerkei-und-grenze-zu-griechenland: sha256:3aa4d938e5f750aa
+  report: editorial/sprachrevision-2026-12-03-sec-01-05-formalitaeten-in-der-tuerkei-und-grenze-zu-griechenland.md
+  note: Gezielte Wiederholungs-/Satzbaukorrektur, keine neue fachliche oder rechtliche Gesamtprüfung.
+  notes: 0

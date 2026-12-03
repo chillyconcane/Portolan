@@ -5,7 +5,7 @@ title: "Formalitäten in der Türkei und Grenze zu Griechenland"
 status: writing
 fact_check: requested   # disabled | optional | requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -27,7 +27,7 @@ Auswertung von Pub. 132 und List of Lights (Stand 2011) am 2.12.2026; Fundstelle
 
 ### Einreise in die Türkei
 
-Eine Yacht unter fremder Flagge darf nur in einem Grenzhafen einreisen. Beim Einklarieren wird sie im Pass des Eigners oder Skippers eingetragen; der Eintrag wird bei der Ausreise oder beim Einwintern in einer Marina wieder gelöscht. Alle Angaben zu Zoll, Pass, Gesundheit und Crew stehen im Transitlog (amtlich: Yacht Registration Form). Er wird in jedem Hafen beim Ein- und Auslaufen geprüft und bei der Ausreise abgegeben. Beim Anlaufen ist die gelbe Flagge Q zu setzen. Ein Agent ist nicht vorgeschrieben, erleichtert aber die Formalitäten.
+Das Transitlog, amtlich Yacht Registration Form, begleitet die Yacht durch die türkischen Häfen. Es enthält die Angaben zu Zoll, Pass, Gesundheit und Crew, wird bei jedem Ein- und Auslaufen geprüft und bei der Ausreise abgegeben. Für eine Yacht unter fremder Flagge beginnt die Einreise in einem Grenzhafen; beim Anlaufen ist die gelbe Flagge Q zu setzen. Beim Einklarieren kommt ein Eintrag über die Yacht in den Pass des Eigners oder Skippers. Gelöscht wird er bei der Ausreise oder beim Einwintern in einer Marina. Die Formalitäten können ohne vorgeschriebenen Agenten erledigt werden; seine Hilfe erleichtert sie jedoch.
 
 Eine ausländische Privatyacht darf in türkischen Gewässern nur fahren, wenn der Eigner an Bord ist; bei mehreren Eignern können je Jahr bis zu vier benannt werden. Gäste sind erlaubt, eine gewerbliche Nutzung ist es nicht. In einer zugelassenen Marina darf die Yacht ohne Eigner zurückbleiben; das Ministerium nennt dafür zwei Jahre, bei Bewegung mindestens alle zwei Jahre bis zu fünf Jahre. Als Befähigungsnachweis empfiehlt der britische Seglerverband RYA den Internationalen Bootsführerschein (ICC).
 
@@ -55,7 +55,7 @@ Nicht ermittelt (Stand 3.12.2026): die gegenwärtige Praxis beim Wechsel zwische
 
 An der Küste vor den Dardanellen und im Golf von Saros ist das Anlanden auf türkischen Inseln und Inselchen nach der Vorlage nur mit besonderer Erlaubnis gestattet. Am Nordufer des Kanals zwischen Lesbos und dem Festland ist das Anlanden ebenfalls untersagt. (Stand 2011; neuere Bestätigung nicht ermittelt.)
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 19.4 (Grenze Straße von Samos), 20.17 (Kanal von Lesbos), 20.24 und 20.32 (Anlandeverbote).
 - Ministerium für Kultur und Tourismus der Türkei, „Entry and Exit of Foreign Flagged Yachts“, „Yacht Registration Form (Transit Log)“, „Cabotage Laws“, „Leaving Yachts in Turkish Marinas“, abgerufen 3.12.2026.
