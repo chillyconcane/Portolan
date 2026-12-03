@@ -73,7 +73,7 @@ Dazu kommen Hafenpläne, etwa für La Maddalena und Cagliari. Die Nummern stamme
 
 Not- und Anrufkanal ist UKW-Kanal 16. Hafenkanäle stehen bei den jeweiligen Häfen. Die Guardia Costiera ist für Seenotfälle rund um die Uhr unter der gebührenfreien Nummer 1530 zu erreichen (ÖAMTC, ohne Datum).
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 113, List of Lights (2011), Nr. 8208 (Capo Testa), 8548 (Capo Carbonara), 8432 (Capo Sandalo), 8276 (Capo Caccia); Abschnitt IALA Buoyage System.
 - NGA, Pub. 131 (2011), Sektor 11, The Strait of Bonifacio (Regulations, BONIFREP); Sektor 12: Olbia (12.19), Cagliari, Sarroch (12.37) (jeweils Regulations).
