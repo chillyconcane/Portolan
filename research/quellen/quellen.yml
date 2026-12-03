@@ -1,7 +1,8 @@
 # Recherchequellen der Bibliothek (Portolan)
 # Gemeinsam für alle Revierbücher. Nur Quellenangaben, keine Buchtexte.
 # Erstfassung aus der Quellenauswertung des Buchs „Adria“ (Stand 29.11.2026);
-# ergänzt um die Nachrecherche zu Adria, Kapitel 1 (Stand 2.12.2026).
+# ergänzt um die Nachrecherche zu Adria, Kapitel 1 (Stand 2.12.2026)
+# und zu Tunesien und Libyen sowie Marokko und Algerien, Kapitel 1 (Stand 3.12.2026).
 #
 # authority:
 #   primary        Hauptquelle für Recherche und Einarbeitung ins Buch
@@ -83,7 +84,15 @@ sources:
   - {id: mit-gov-it, name: "MIT (Verkehrsministerium Italien), Notruf 1530 der Guardia Costiera", kind: web, category: behoerde, authority: official, url: https://www.mit.gov.it, used_in: {revier-adria: 1}}
   - {id: marina-idrografico, name: "Istituto Idrografico della Marina (Italien), Avvisi ai naviganti", kind: web, category: behoerde, authority: official, url: https://www.marina.difesa.it, used_in: {revier-adria: 1}}
   - {id: comune-venezia-maree, name: "Comune di Venezia, Centro Previsioni e Segnalazioni Maree", kind: web, category: behoerde, authority: official, url: https://www.comune.venezia.it, used_in: {revier-adria: 1}}
-  - {id: rempec, name: "REMPEC (Regionalzentrum Mittelmeer), Länderprofile", kind: web, category: behoerde, authority: official, url: https://www.rempec.org, used_in: {revier-adria: 1}}
+  - {id: rempec, name: "REMPEC (Regionalzentrum Mittelmeer), Länderprofile", kind: web, category: behoerde, authority: official, url: https://www.rempec.org, used_in: {revier-adria: 1, tunesien-und-libyen: 1, marokko-und-algerien: 1}}
+  - {id: auswaertiges-amt, name: "Auswärtiges Amt, Reise- und Sicherheitshinweise (Tunesien, Libyen, Marokko, Algerien)", kind: web, category: behoerde, authority: official, url: https://www.auswaertiges-amt.de, used_in: {tunesien-und-libyen: 2, marokko-und-algerien: 2}}
+  - {id: ec-taxud, name: "Europäische Kommission, GD Steuern und Zollunion, Ceuta und Melilla", kind: web, category: behoerde, authority: official, url: https://taxation-customs.ec.europa.eu, used_in: {marokko-und-algerien: 1}}
+  - {id: miteco, name: "MITECO (Spanien), Nationalparkverwaltung, Islas Chafarinas", kind: web, category: schutzgebiet, authority: official, url: https://www.miteco.gob.es, used_in: {marokko-und-algerien: 2}}
+  - {id: itu-navtex, name: "ITU, Verzeichnis der Navtex-Sender (Stand 2021)", kind: web, category: behoerde, authority: official, url: https://www.itu.int, used_in: {tunesien-und-libyen: 1, marokko-und-algerien: 1}}
+  - {id: iho-navarea3, name: "IHO, NAVAREA III Self Assessment (WWNWS16, 2024)", kind: web, category: behoerde, authority: official, url: https://iho.int, used_in: {tunesien-und-libyen: 1, marokko-und-algerien: 1}}
+  - {id: aemet, name: "AEMET (Wetterdienst Spanien), Seewetter und UKW-Küstenvorhersagen", kind: web, category: wetter, authority: official, url: https://www.aemet.es, used_in: {marokko-und-algerien: 2}}
+  - {id: rac-spa, name: "RAC/SPA und MedPAN, Meeresschutzgebiete Tunesien", kind: web, category: schutzgebiet, authority: official, url: https://www.rac-spa.org, used_in: {tunesien-und-libyen: 1}}
+  - {id: un-doalos, name: "Vereinte Nationen, DOALOS, Seerechtsgesetze der Staaten", kind: web, category: behoerde, authority: official, url: https://www.un.org/Depts/los, used_in: {tunesien-und-libyen: 1}}
   - {id: zakon-hr, name: "zakon.hr (kroatische Gesetzesdatenbank, nicht amtlich)", kind: web, category: datenbank, authority: supplementary, url: https://www.zakon.hr, note: "amtlichen Wortlaut in Narodne novine gegenprüfen", used_in: {revier-adria: 1}}
   - {id: tax-fin-lex, name: "Tax-Fin-Lex (slowenische Rechtsdatenbank, nicht amtlich), u. a. Verordnung Landschaftspark Strunjan", kind: web, category: datenbank, authority: supplementary, url: https://tax-fin-lex.si, used_in: {revier-adria: 1}}
 
@@ -111,8 +120,8 @@ sources:
   - {id: tz-zadar, name: "Tourismusverband Region Zadar", kind: web, category: tourismus, authority: official, url: https://www.zadar.hr, used_in: {revier-adria: 1}}
 
   # 3. Revierportale, Wikis und Seglerdienste
-  - {id: cruiserswiki, name: "CruisersWiki", kind: web, category: revierportal, authority: supplementary, url: https://www.cruiserswiki.org, used_in: {revier-adria: 48}}
-  - {id: noonsite, name: "noonsite", kind: web, category: revierportal, authority: supplementary, url: https://www.noonsite.com, used_in: {revier-adria: 24}}
+  - {id: cruiserswiki, name: "CruisersWiki", kind: web, category: revierportal, authority: supplementary, url: https://www.cruiserswiki.org, used_in: {revier-adria: 48, tunesien-und-libyen: 2}}
+  - {id: noonsite, name: "noonsite", kind: web, category: revierportal, authority: supplementary, url: https://www.noonsite.com, used_in: {revier-adria: 24, tunesien-und-libyen: 3, marokko-und-algerien: 3}}
   - {id: adac-skipper, name: "ADAC Skipper-Portal", kind: web, category: revierportal, authority: supplementary, url: https://skipper.adac.de, used_in: {revier-adria: "14+1"}}
   - {id: predictwind, name: "PredictWind", kind: web, category: wetter, authority: supplementary, url: https://www.predictwind.com, used_in: {revier-adria: 14}}
   - {id: seahelp, name: "SeaHelp", kind: web, category: seglerdienst, authority: supplementary, url: https://www.sea-help.eu, used_in: {revier-adria: 11}}
@@ -124,7 +133,7 @@ sources:
   - {id: in-your-pocket, name: "In Your Pocket", kind: web, category: reise, authority: supplementary, url: https://www.inyourpocket.com, used_in: {revier-adria: 1}}
   - {id: sail-the-net, name: "sail-the-net", kind: web, category: revierportal, authority: supplementary, url: https://www.sail-the-net.com, used_in: {revier-adria: 1}}
   - {id: marinatips, name: "marinatips", kind: web, category: revierportal, authority: supplementary, url: https://www.marinatips.com, used_in: {revier-adria: "+2"}}
-  - {id: wikipedia, name: "Wikipedia", kind: web, category: wiki, authority: supplementary, url: https://www.wikipedia.org, terms: "CC BY-SA", used_in: {revier-adria: "1+2"}}
+  - {id: wikipedia, name: "Wikipedia", kind: web, category: wiki, authority: supplementary, url: https://www.wikipedia.org, terms: "CC BY-SA", used_in: {revier-adria: "1+2", tunesien-und-libyen: 1}}
 
   - {id: rya, name: "RYA, Country specific advice", kind: web, category: seglerdienst, authority: supplementary, url: https://www.rya.org.uk, used_in: {revier-adria: 2}}
   - {id: mailasail, name: "mailasail, Navtex-Sendepläne Europa und Mittelmeer", kind: web, category: wetter, authority: supplementary, url: https://weather.mailasail.com, note: "Stand April 2022", used_in: {revier-adria: 1}}
@@ -165,6 +174,11 @@ sources:
   - {id: yachtrevue, name: "Yachtrevue", kind: web, category: presse, authority: supplementary, url: https://www.yachtrevue.at, used_in: {revier-adria: 1}}
   - {id: boote, name: "Boote (boote-magazin.de)", kind: web, category: presse, authority: supplementary, url: https://www.boote-magazin.de, used_in: {revier-adria: "+1"}}
   - {id: cruiseandferry, name: "cruiseandferry.net", kind: web, category: presse, authority: supplementary, url: https://www.cruiseandferry.net, used_in: {revier-adria: "+1"}}
+  - {id: imrf, name: "IMRF (Internationaler Seenotrettungsverband)", kind: web, category: organisation, authority: supplementary, url: https://www.international-maritime-rescue.org, used_in: {tunesien-und-libyen: 1, marokko-und-algerien: 1}}
+  - {id: maritime-executive, name: "The Maritime Executive", kind: web, category: presse, authority: supplementary, url: https://maritime-executive.com, used_in: {marokko-und-algerien: 1}}
+  - {id: webdo, name: "Webdo (Tunesien)", kind: web, category: presse, authority: supplementary, url: https://www.webdo.tn, used_in: {tunesien-und-libyen: 1}}
+  - {id: allafrica, name: "allAfrica", kind: web, category: presse, authority: supplementary, url: https://fr.allafrica.com, used_in: {tunesien-und-libyen: 1}}
+  - {id: tunisie-numerique, name: "Tunisie Numérique", kind: web, category: presse, authority: supplementary, url: https://www.tunisienumerique.com, used_in: {tunesien-und-libyen: 1}}
 
   - {id: reporter-al, name: "Reporter.al (Albanien)", kind: web, category: presse, authority: supplementary, url: https://www.reporter.al, used_in: {revier-adria: 1}}
   - {id: il-fatto-quotidiano, name: "Il Fatto Quotidiano", kind: web, category: presse, authority: supplementary, url: https://www.ilfattoquotidiano.it, used_in: {revier-adria: 1}}
