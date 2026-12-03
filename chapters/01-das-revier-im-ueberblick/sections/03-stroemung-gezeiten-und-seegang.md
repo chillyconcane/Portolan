@@ -47,7 +47,7 @@ Ganz anders im Süden. Im Golf von Gabès steigt das Wasser bei Springzeit um ru
 
 Auf der Reede von Sfax setzt der Flutstrom nach NO, der Ebbstrom nach SW; bei Springzeit erreichen beide bis 1,7 kn. Vor Gabès laufen die Gezeitenströme quer zum Zufahrtskanal, besonders nahe den Molenköpfen. Wer im Golf ankert oder durch die flachen Fahrwasser um die Kerkennah-Inseln und Djerba fährt, muss die Gezeit einrechnen wie an einer Atlantikküste.
 
-[QUELLE PRÜFEN: Gezeitenangaben für Houmt Souk, Ajim und Zarzis sowie die Ströme im Kanal von Ajim; die Vorlage nennt dafür keine Werte]
+Für Houmt Souk, Ajim und Zarzis und für den Strom im Kanal von Ajim sind keine Werte ermittelt.
 
 ### Flachwasser im Golf von Gabès
 
