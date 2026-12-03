@@ -48,7 +48,7 @@ Die Ströme um Sizilien sind unregelmäßig und folgen überwiegend dem Wind.
 
 In der ganzen Meerenge und vor den angrenzenden Küsten laufen starke Ströme mit Neeren und Strudeln. Der bei Springzeit nach N setzende Gezeitenstrom wirft östlich der Landzunge San Raineri vor dem Hafen von Messina eine hohe See auf; von S kommend hält man dort guten Abstand. Auf der kalabrischen Seite bei Punta Pezzo entsteht an der Grenze gegenläufiger Ströme eine Kabbelung mit hörbarem Rauschen, örtlich Taglio genannt.
 
-[QUELLE PRÜFEN: Stärke und Kenterzeiten der Gezeitenströme in der Straße von Messina; die Vorlage nennt keine Werte, aktuelle Stromtafeln des Istituto Idrografico della Marina heranziehen]
+Angetrieben werden die Ströme von einem Unterschied im Wasserstand zwischen Ionischem und Tyrrhenischem Meer von etwa 27 bis 28 cm, der sich im Mittel alle sechs Stunden umkehrt. Den nach Süden setzenden Strom nennen die Einheimischen „scendente“, den nach Norden setzenden „montante“. Nach Messungen des Ozeanographen Mosetti (1988 und 1995) erreicht der Strom in Spitzen bis zu 20 km/h, knapp 11 kn; besonders kräftig ist er am Nordeingang zwischen Ganzirri und Punta Pezzo. Trifft der scendente auf starken Scirocco oder Ostro, kann eine steile See von mehr als 3 m entstehen (ilmeteo.net, 2022). Kenterzeiten und Stromstärken für die Törnplanung stehen in den Gezeiten- und Stromtafeln des IIM; sie waren für diese Recherche nicht zugänglich.
 
 ### Untiefen in der Straße von Sizilien
 
@@ -61,3 +61,4 @@ Schwere See bauen vor allem die Winterstürme aus SW an der Nordküste, Südosts
 ### Quellen
 
 - NGA, Pub. 131 (2011), 14.1 (Skerki Bank), 15.1 (Tides—Currents, Marrobbio), 15.41 und 15.42 (Messina), 13.78 (Punta Pezzo); Sektor 14 (Valletta, Mazara del Vallo, Trapani, Marsala, Strom vor Malta).
+- Meteored (ilmeteo.net): Alla scoperta delle misteriose correnti dello Stretto di Messina (23.6.2022). https://www.ilmeteo.net/notizie/scienza/stretto-messina-correnti-miti-leggende-vortici-scilla-cariddi.html, abgerufen 3.12.2026.
