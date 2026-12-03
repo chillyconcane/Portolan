@@ -1,0 +1,24 @@
+{
+  "book_branch": "buch/nordaegaeis",
+  "status": "approved-design-draft",
+  "print_ready": false,
+  "native_front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "full_preview": "cover/umschlag-vorschau.png",
+  "master": "SVG files contain editable text; embedded logo remains raster",
+  "media_source": "site/portolan-media/assets/nordaegaeis on main",
+  "approval": "quellen/gebietsskizze-20261204/bildfreigabe.json",
+  "references": [
+    {
+      "id": "ref-img-gebietsskizze-nordaegaeis-skizzenstil-2026-12-04",
+      "file": "reference-images/ref-img-gebietsskizze-nordaegaeis-skizzenstil-2026-12-04.png",
+      "sha256": "98dbbe9b5f0f3f52463443e6eec7f9f88a8f87b07cb6ec087b334ee071e7b2db"
+    },
+    {
+      "id": "ref-img-cover-nordaegaeis-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-nordaegaeis-portolan-2026-12-04.png",
+      "sha256": "72ef9fb9303b2363b756cff9066ba1fb71173664d95bdca5ff360c332661bc86"
+    }
+  ]
+}
