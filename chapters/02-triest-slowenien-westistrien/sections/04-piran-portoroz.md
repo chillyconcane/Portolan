@@ -53,7 +53,7 @@ Portorož (italienisch Portorose) liegt an der Nordostseite der Bucht. Vor dem O
 
 [QUELLE PRÜFEN: Ankerverbotsgebiet nach heutiger Karte (Piranski zaliv 02); Salinen von Sečovlje und Naturpark]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), 20.21.
 - Recherche 27.11.2026 (Lauf run-001): Republik Slowenien (Arbitration), STA, The Slovenia Times, CruisersWiki (Marina Portoroz, Portoroz), PredictWind, noonsite, Figaro Nautisme.
