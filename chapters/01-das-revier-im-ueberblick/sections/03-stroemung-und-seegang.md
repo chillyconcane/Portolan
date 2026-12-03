@@ -51,7 +51,7 @@ Um die Pontinischen Inseln sind die Ströme gewöhnlich schwach und folgen dem W
 
 Starke Ströme, Neeren und Strudel kennzeichnen die ganze Meerenge. Vor Reggio Calabria laufen sie, besonders um die Tagundnachtgleichen, mit bis zu 5 kn. Bei Punta Pezzo bilden sich häufig Strudel; wo gegenläufige Ströme aufeinandertreffen, kabbelt das Wasser sichtbar und hörbar, örtlich Taglio genannt. Der Ankerplatz vor Scilla liegt im vollen Strom der Meerenge und ist bei auflandigem Wind gefährlich.
 
-[QUELLE PRÜFEN: Kenterzeiten und Stromstärken in der Straße von Messina nach aktuellen Stromtafeln des Istituto Idrografico della Marina]
+Ursache der Ströme ist ein Unterschied im Wasserstand zwischen Ionischem und Tyrrhenischem Meer von etwa 27 bis 28 cm, der sich im Mittel alle sechs Stunden umkehrt. Der nach Süden setzende Strom heißt örtlich „scendente“, der nach Norden setzende „montante“. Nach Messungen des Ozeanographen Mosetti (1988 und 1995) erreicht der Strom in Spitzen bis zu 20 km/h, also knapp 11 kn; am Nordeingang der Meerenge zwischen Ganzirri und Punta Pezzo ist der Strom besonders kräftig. Läuft der scendente gegen starken Scirocco oder Ostro, kann eine steile See von mehr als 3 m entstehen (ilmeteo.net, 2022). Kenterzeiten und Stromstärken für die Planung stehen in den Gezeiten- und Stromtafeln des IIM; sie selbst waren für diese Recherche nicht zugänglich.
 
 ### Seegang
 
@@ -60,3 +60,4 @@ Libeccio und Scirocco treffen die nach SW und S offenen Häfen am stärksten, so
 ### Quellen
 
 - NGA, Pub. 131 (2011), Sektor 13: Civitavecchia, Fiumicino, Anzio, Isole Pontine (13.19), Napoli, Torre Annunziata, Salerno, Isola di Dino (13.60), Vibo Valentia Marina, Scilla (13.76), Punta Pezzo (13.78), Reggio Calabria.
+- Meteored (ilmeteo.net): Alla scoperta delle misteriose correnti dello Stretto di Messina (23.6.2022). https://www.ilmeteo.net/notizie/scienza/stretto-messina-correnti-miti-leggende-vortici-scilla-cariddi.html, abgerufen 3.12.2026.
