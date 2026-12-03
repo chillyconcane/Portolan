@@ -56,7 +56,7 @@ Frankreich und Italien gehören beide zum Schengen-Raum. Für die Fahrt nach Sar
 
 Die Liegeplatzgebühren legt jeder Hafen in einer eigenen Tarifliste fest; eine Übersicht für die korsischen Häfen ist nicht ermittelt. Für das Bojenfeld von Girolata empfiehlt Figaro Nautisme (Juni 2025), im Juli und August vorher zu reservieren. Was die Schutzgebiete verlangen, steht in Abschnitt 1.6.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), Sektor 11: 11.1 (Regulations), 11.5 (Bastia, Regulations), 11.12 (Porto-Vecchio, Regulations), 11.19 (Bonifacio, Caution), 11.26 (Golfe d’Ajaccio, Regulations).
 - Recherche 3.12.2026 (Lauf run-002):
