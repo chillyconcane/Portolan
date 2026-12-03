@@ -27,3 +27,10 @@ entries:
   by: ploeffler
   commit: 15dd3aa47267abdd905cb9b44967d78b84238173
   note: 'Im Chat ausdrücklich beauftragt: Abschnittssperren aufheben, Sprachüberarbeitung durchführen, eigener PR je Abschnitt und Übernahme nach erfolgreichem validate. Bevollmächtigung PR 133, Review 6170385640.'
+- kind: writing
+  id: sec-01-03-stroemung-und-seegang
+  action: granted
+  at: '2026-12-03T21:07:19+01:00'
+  by: ploeffler
+  commit: 7a8e077b1a0999dd5bcfc6e903afaee1e4c2cad1
+  note: 'Im Chat ausdrücklich beauftragt: Abschnittssperren aufheben, Sprachüberarbeitung durchführen, eigener PR je Abschnitt und Übernahme nach erfolgreichem validate. Bevollmächtigung PR 133, Review 6170385640.'
