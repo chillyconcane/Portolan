@@ -1,0 +1,24 @@
+{
+  "book_branch": "buch/tyrrhenisches-meer",
+  "status": "approved-design-draft",
+  "print_ready": false,
+  "native_front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "full_preview": "cover/umschlag-vorschau.png",
+  "master": "SVG files contain editable text; embedded logo remains raster",
+  "media_source": "site/portolan-media/assets/tyrrhenisches-meer on main",
+  "approval": "quellen/gebietsskizze-20261204/bildfreigabe.json",
+  "references": [
+    {
+      "id": "ref-img-gebietsskizze-tyrrhenisches-meer-skizzenstil-202",
+      "file": "reference-images/ref-img-gebietsskizze-tyrrhenisches-meer-skizzenstil-202.png",
+      "sha256": "6352647abb4f5a2de21fc7d645e8c357977dd79a9e1314e086f5afaa2f6021db"
+    },
+    {
+      "id": "ref-img-cover-tyrrhenisches-meer-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-tyrrhenisches-meer-portolan-2026-12-04.png",
+      "sha256": "6daef410cc5b23832fd9175c52fc62374164b5cd45af133d1b11420993a2d618"
+    }
+  ]
+}
