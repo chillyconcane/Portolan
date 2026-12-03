@@ -57,7 +57,13 @@ Selbst bei ruhigem Wetter draußen weht im Golf von Squillace an der kalabrische
 
 ### Böen aus Südwest
 
-Vor Manfredonia fallen Südwestwinde zeitweise in kurzen, harten Böen ein; Ein- und Auslaufen ist dann gefährlich. Für die übrige Küste nennt die Vorlage Südwest selten, doch wo Berge nahe am Wasser stehen, sind Fallböen aus Land bei jeder Wetterlage möglich. [QUELLE PRÜFEN: Gewitterhäufigkeit und Gewitterböen an der italienischen Adriaküste im Sommer; die Vorlage enthält dazu keine Angaben]
+Vor Manfredonia fallen Südwestwinde zeitweise in kurzen, harten Böen ein; Ein- und Auslaufen ist dann gefährlich. Für die übrige Küste nennt die Vorlage Südwest selten, doch wo Berge nahe am Wasser stehen, sind Fallböen aus Land bei jeder Wetterlage möglich.
+
+### Sommergewitter
+
+Im Sommer ist die Adria ein flaches, warmes Becken, und das macht sie anfällig für heftige Gewitter. Zieht eine Kaltfront über das Meer, trifft sie auf feuchtwarme Luft; daraus wachsen Gewitterzellen mit Hagel, Fallböen (*downburst*) und Wasserhosen, die auf See entstehen und an Land ziehen können. Sie treten vor allem am Nachmittag und frühen Abend auf, und an den Küsten von Venetien, Friaul, der Romagna und der Abruzzen bilden sich an manchen Tagen mehrere hintereinander. In italienischen Wetterberichten gilt der August als der anfälligste Monat [@src-web-meteoweb-adriatico-2025]. Gefährlich bleibt auch der Spätsommer: Das Wasser hat sich über Monate aufgeheizt, und die erste kühle Luft im September entlädt sich über ihm oft in Starkregen und großem Hagel. Die flache Nordadria erwärmt sich besonders schnell und gibt solchen Systemen zusätzlichen Antrieb [@src-web-meteogiornale-settembre-2026].
+
+Wie viele Gewittertage ein Sommer an der italienischen Adriaküste im Mittel bringt und welche Böen dabei gemessen werden, ließ sich nicht ermitteln; beide Quellen sind Wetterberichte, keine Klimastatistik. Praktisch heißt das: Bei angesagter Kaltfront den Nachmittag im Hafen verbringen und die Gewitterwarnungen im Seewetterbericht verfolgen (siehe 1.4).
 
 ### Nebel und Sicht
 
@@ -66,3 +72,5 @@ Nebel ist an der Adriaküste nördlich von Ancona ein Thema des Winterhalbjahrs.
 ### Quellen
 
 - National Geospatial-Intelligence Agency: Sailing Directions (Enroute) Western Mediterranean, Pub. 131, 15. Aufl. 2011, Sektor 16 (16.2, 16.4, 16.11, Taranto), Sektor 17 (Otranto, Brindisi, Bari, Manfredonia), Sektor 18 (Ancona, Ravenna) und Sektor 19 (Chioggia, Po-Delta), jeweils Winds—Weather und Tides—Currents.
+- Angelo Ruggieri: Meteo, focus sull'Adriatico: grandine, downburst e trombe marine (MeteoWeb, 3.8.2025, aktualisiert 4.8.2025). https://www.meteoweb.eu/2025/08/meteo-focus-adriatico-grandine-downburst-romagna-abruzzo/1001823965/, abgerufen 3.12.2026.
+- Piero Luciani: Mare bollente a settembre: temporali e grandine più violenti (MeteoGiornale, 29.8.2026). https://www.meteogiornale.it/2026/08/wiki-meteo/mare-bollente-a-settembre-temporali-e-grandine-piu-violenti/, abgerufen 3.12.2026.
