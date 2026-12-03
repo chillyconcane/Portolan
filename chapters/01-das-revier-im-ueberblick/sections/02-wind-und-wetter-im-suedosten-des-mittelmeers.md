@@ -5,7 +5,7 @@ title: "Wind und Wetter im Südosten des Mittelmeers"
 status: writing
 fact_check: requested   # disabled | optional | requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -25,7 +25,7 @@ Werden in separaten Laufdateien dokumentiert.
 
 ## Manuskript
 
-Das Wetter des Reviers folgt zwei Jahreszeiten mit kurzen Übergängen. Der Sommer ist trocken, klar und beständig, der Winter wolkig und mild, mit dem meisten Regen des Jahres und gelegentlichen Stürmen, die Häfen tagelang lahmlegen. An der ägyptischen Küste weht der Wind überwiegend aus westlichen bis nördlichen Richtungen, an der Levanteküste aus West bis Südwest. Im Sommer bestimmt an der ganzen Küste der Tagesgang von See- und Landbrise das Segeln.
+An der ägyptischen Küste kommt der Wind überwiegend aus westlichen bis nördlichen Richtungen, an der Levanteküste aus West bis Südwest. Im Sommer bestimmt entlang der ganzen Küste der Wechsel von See- und Landbrise das Segeln. Diese Jahreszeit ist trocken, klar und beständig. Der milde, wolkige Winter bringt den meisten Regen und gelegentlich Stürme, die Häfen tagelang lahmlegen; die Übergänge zwischen beiden Jahreszeiten sind kurz.
 
 ### Ägyptens Nordküste
 
@@ -59,7 +59,7 @@ Vor Syrien kommt der Wind überwiegend aus W bis SW, im Winter aus wechselnderen
 
 Vor Al-Lādhiqīya (Latakia) überwiegt Südwestwind, doch sind Stürme aus NO mit bis zu 55 kn beobachtet worden. Von November bis März bringen Winterstürme schwere See und Regen für zwei bis drei Tage; der Hafen kann dann unzugänglich sein (Stand 2011).
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 2.8 El Hamra Oil Terminal, 2.10 Al Iskandariyah, 2.23 Bur Sa’id bis Al’Arish, Winds—Weather und Caution.
 - NGA, Pub. 132 (2011), 3.1 General Remarks, 3.10 Haifa (Hefa), 3.15 Bayrut, 3.19 Tarabulus, 3.24 Al Ladhiqiyah, Winds—Weather.
