@@ -31,6 +31,16 @@ Die italienische Küste von Apulien bis zum Golf von Venedig gehört nicht zu di
 
 ### Grundlage und Stand
 
+
+Für den Golf von Triest und die nördliche Ostadria liegt Pub. 131 in neuerer Fassung vor; für die anschließenden Küstenabschnitte ist es Pub. 132.
+
+Vorliegende Abgleichsausgaben:
+- NGA, Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, berichtigt bis 5. Juli 2025 [@src-nga-pub131-2025, Preface, S. II].
+- NGA, Pub. 132, *Sailing Directions (Enroute) Eastern Mediterranean*, 16. Auflage 2020, berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024 [@src-nga-pub132-2020-stand2024, Preface, S. II].
+
+Die bisherigen Einzelangaben sind damit noch nicht vollständig neu geprüft. Ältere Fundstellen und der Vermerk „Stand 2011“ behalten ihre Bedeutung, bis die betreffende Angabe mit neuerer Quelle abgeglichen ist. Die hier verwendete *List of Lights*, Pub. 113, bleibt die Ausgabe 2011.
+
+**Bisherige Textgrundlage:**
 Grundlage sind zwei amtliche Seehandbücher der US-amerikanischen National Geospatial-Intelligence Agency (NGA): Pub. 132, *Sailing Directions (Enroute) Eastern Mediterranean*, 13. Auflage 2011, berichtigt bis 22. Januar 2011 (Notice to Mariners Nr. 4/2011), für die Küste von Albanien bis zum Kvarner, und Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 15. Auflage 2011, berichtigt bis 4. Juni 2011, für den Golf von Triest, Slowenien und Westistrien. Beide Werke sind für die Berufsschifffahrt geschrieben. Kleine Häfen, Marinas und Ankerbuchten fehlen dort oft oder kommen nur knapp vor; diese Teile stützen sich auf eigene Recherche.
 
 Angaben, die sich seit 2011 geändert haben können, werden nachgeprüft und mit Quelle und Stand belegt. Was nur aus der Vorlage stammt und noch nicht bestätigt ist, trägt den Vermerk „Stand 2011“.
