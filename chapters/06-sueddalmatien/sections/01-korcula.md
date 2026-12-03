@@ -55,7 +55,7 @@ Mehrere Seekabel queren den Korčulanski und den Neretvanski kanal.
 - Die **Marina Lumbarda** in der Uvala Prvi Žal, gut 2 sm SO, hat 115 Plätze bis 25 m, UKW 17, und liegt gut geschützt.
 - In Vela Luka liegt die Marina Korkyra, UKW 17. Kleinere Häfen sind Brna und Zavalatica an der Südküste sowie Račišće an der Nordküste.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 10.10, 10.16 und 10.17.
 - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Korčula, Marina Korčula, Marina Lumbarda), total-croatia-sailing, noonsite, PredictWind.
