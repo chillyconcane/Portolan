@@ -1,7 +1,7 @@
 id: ser-portolan-adria
 title: Portolan Adria
 kind: standalone
-description: Revierführer für die Adria nach den Sailing Directions PUB 131 und PUB 132.
+description: Revierführer für die Adria.
 volumes:
 - buch/adria
 - buch/italiens-ostkueste

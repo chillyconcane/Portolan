@@ -1,7 +1,7 @@
 id: ser-portolan-maghreb
 title: Portolan Maghreb
 kind: standalone
-description: 'Revierführer für die Mittelmeerküste Nordafrikas nach den Sailing Directions PUB 131 und PUB 132: Tunesien und Libyen, Marokko und Algerien.'
+description: 'Revierführer für die Mittelmeerküste Nordafrikas: Tunesien und Libyen, Marokko und Algerien.'
 volumes:
 - buch/tunesien-und-libyen
 - buch/marokko-und-algerien
