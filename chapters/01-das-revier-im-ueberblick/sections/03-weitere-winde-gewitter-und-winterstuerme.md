@@ -41,8 +41,8 @@ Im Winterhalbjahr ziehen Tiefs über die Nordägäis. Südwind macht dann nach S
 
 ### Gewitter
 
-[QUELLE PRÜFEN: Häufigkeit und Jahreszeit von Gewittern und Gewitterböen in der Nordägäis (besonders über Chalkidiki, Athos, Thasos und den Sporaden im Spätsommer) mit aktueller meteorologischer Quelle belegen; Pub. 132 enthält dazu für dieses Revier keine Angaben.]
+Pub. 132 nennt für dieses Revier keine Gewitter. Nach einer Klimaübersicht ist der Sommer auf den Inseln der Nordägäis meist sonnig und trocken, und der wenige Niederschlag fällt als Schauer oder Gewitter aus Quellwolken; in den Bergen kommen im Sommer gelegentlich Gewitter vor [@src-web-wikipedia-klima-griechenland]. Wie oft Gewitter und Gewitterböen über Chalkidiki, Athos, Thasos und den Sporaden auftreten und ob sie sich im Spätsommer häufen, wurde nicht ermittelt. Gewitterwarnungen enthalten die Seewetterberichte (siehe 1.5).
 
 ### Saison
 
-Wegen der Winterlagen ist die Segelsaison im Norden kürzer als in der Südägäis. [QUELLE PRÜFEN: übliche Saisonzeiten der Marinas und Charterbasen in Chalkidiki, Volos und auf Lesbos sowie Wassertemperaturen im Frühjahr und Herbst.]
+Wegen der Winterlagen ist die Segelsaison im Norden kürzer als in der Südägäis. Übliche Saisonzeiten der Marinas und Charterbasen in Chalkidiki, Volos und auf Lesbos sowie Wassertemperaturen im Frühjahr und Herbst wurden nicht ermittelt.
