@@ -86,7 +86,7 @@ Für die Meerenge sind das spanische MRCC Tarifa und das marokkanische CSTM Tang
 
 Marokko betreibt eine Rettungsleitstelle bei Rabat (MRCC Rabat in Bouznika), die 2011 im Rahmen eines Abkommens für Nord- und Westafrika eingerichtet wurde (Maritime Executive, 2011; IMRF, 2019). In Algerien ist das Centre National des Opérations de Surveillance et de Sauvetage en Mer (CNOSS) ständig erreichbar; für Marokko nennt REMPEC die Direction de la Marine Marchande (REMPEC, 2025). Beide Angaben stammen aus einer Liste für Meeresverschmutzung und nicht für Seenotfälle. Die genauen Such- und Rettungsgebiete und die Zuständigkeit an der marokkanischen Küste östlich der Meerenge sind nicht ermittelt. Im Notfall gelten wie überall UKW-Kanal 16 und DSC auf Kanal 70.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131, Sailing Directions (Enroute) Western Mediterranean, 15. Aufl. 2011
 - NGA, Pub. 113, List of Lights, Radio Aids and Fog Signals, Ausgabe 2011
