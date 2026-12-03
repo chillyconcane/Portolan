@@ -45,6 +45,6 @@ Der Küstenstrom setzt an dieser Küste nach NW mit durchschnittlich etwa 0,5 kn
 
 [QUELLE PRÜFEN: Himarë, Orikum, Dhërmi und die Häfen und Ankerbuchten der Riviera; die Vorlage beschreibt diese Orte nicht]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 9.2.
