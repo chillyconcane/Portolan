@@ -1,0 +1,24 @@
+{
+  "book_branch": "buch/rund-um-athen",
+  "status": "approved-design-draft",
+  "print_ready": false,
+  "native_front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "full_preview": "cover/umschlag-vorschau.png",
+  "master": "SVG files contain editable text; embedded logo remains raster",
+  "media_source": "site/portolan-media/assets/rund-um-athen on main",
+  "approval": "quellen/gebietsskizze-20261204/bildfreigabe.json",
+  "references": [
+    {
+      "id": "ref-img-gebietsskizze-rund-um-athen-skizzenstil-2026-12",
+      "file": "reference-images/ref-img-gebietsskizze-rund-um-athen-skizzenstil-2026-12.png",
+      "sha256": "073ed1ecadd96a63689001fc78d6436ab1cdc43a978ae1340cba3554984f35b2"
+    },
+    {
+      "id": "ref-img-cover-rund-um-athen-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-rund-um-athen-portolan-2026-12-04.png",
+      "sha256": "d2f4133229be6668a55962ec88f11e99b62ce849a1d2f0cd41e5da2873c396ff"
+    }
+  ]
+}
