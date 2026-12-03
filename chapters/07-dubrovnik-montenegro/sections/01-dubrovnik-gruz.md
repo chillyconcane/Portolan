@@ -61,7 +61,7 @@ Die schmale Luka Zaton (42°41'N, 18°03'E) öffnet sich 0,9 sm NNW von Daksa un
 
 [QUELLE PRÜFEN: heutige Sperrzeiten der Mala vrata]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 9.28 bis 9.31 und 10.2.
 - Recherche 27.11.2026 (Lauf run-001): noonsite (Dubrovnik), CruisersWiki (Dubrovnik, Marina Dubrovnik), TZ Dubrovnik.
