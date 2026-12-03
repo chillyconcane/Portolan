@@ -69,7 +69,7 @@ Weitere Sperrgebiete legt Transport Malta jedes Jahr für die Badesaison fest; d
 
 Von März bis November liegen an vielen Stellen der Nordküste Thunfischnetze dicht unter Land, ebenso zu beiden Seiten der Straße von Messina Stellnetze. Nachts sind die Netze oft schlecht zu erkennen; Abstand zur Küste halten und auf Fischerboote achten (Stand 2011). Für 2026 ist keine sizilianische Tonnara in der Liste der genehmigten Thunfischfallen der ICCAT eingetragen. Favignana war zuletzt für 2023 eingetragen; 2024 wurden ihr die Fangquoten entzogen (ICCAT, Liste der Thunfischfallen; QdS, 4.6.2024). Ob einzelne Anlagen anderer Art an der Nordküste noch ausgelegt werden, war nicht zu ermitteln; mit Stellnetzen ist weiter zu rechnen.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), 14.5 und 14.6 (Lampedusa), 14.10 (Nordküste Malta), 14.12 (Pembroke), 14.24 bis 14.27 (Isole Egadi), 14.37 (Isolotto Porri), 15.1 (Thunfischnetze), 15.3 (Ustica), 15.41 (Messina), 15.50 (Isole Ciclopi).
 - DM vom 1.6.2010, Regolamento AMP Isole Egadi. https://www.mase.gov.it/sites/default/files/dm_01_06_2010_amp_egadi.pdf, abgerufen 3.12.2026.
