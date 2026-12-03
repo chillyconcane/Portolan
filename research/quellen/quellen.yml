@@ -4,7 +4,7 @@
 # ergänzt um die Nachrecherche zu Adria, Kapitel 1 (Stand 2.12.2026)
 # und zu Tunesien und Libyen sowie Marokko und Algerien, Kapitel 1 (Stand 3.12.2026),
 # und zu den vier Bänden Italien und Malta, Kapitel 1 (Stand 3.12.2026);
-# Pub. 132, Ausgabe 2020, ergänzt am 3.12.2026.
+# Pub. 132, Ausgabe 2020, und Pub. 131, Ausgabe 2025, ergänzt am 3.12.2026.
 #
 # authority:
 #   primary        Hauptquelle für Recherche und Einarbeitung ins Buch
@@ -27,6 +27,17 @@ sources:
     terms: "US-Regierungswerk, gemeinfrei; Stand 2011, vor Übernahme auf Aktualität prüfen"
     note: "In Materialnotizen auch als „Adriatic Sea“ geführt; Titel am Deckblatt prüfen."
     used_in: {revier-adria: 38, tunesien-und-libyen: 6, marokko-und-algerien: 6, sizilien-und-malta: 6, tyrrhenisches-meer: 6, sardinien: 6, ligurien-und-toskana: 6}
+  - id: nga-pub-131-2025
+    name: "NGA Pub. 131, Sailing Directions (Enroute) Western Mediterranean, 19. Aufl. 2025"
+    kind: print
+    category: seehandbuch
+    authority: primary
+    location: "Google Drive, Privat/Segeln: Sailing Directions - Western Mediterranean PUB131 2025.pdf"
+    url: https://web.archive.org/web/20251127093424/https://msi.nga.mil/api/publications/download?type=view&key=16694491/SFH00000/Pub131bk.pdf
+    coverage: Straße von Gibraltar, Spanien, Frankreich, Italien mit Inseln, Malta, Slowenien, Nordafrika bis Tunesien
+    terms: "US-Regierungswerk, gemeinfrei; berichtigt bis 5.7.2025, geprüft am PDF (3.12.2026); Archivkopie der NGA-Datei (18,1 MB)"
+    note: "Nachfolger von nga-pub-131 (2011); für neue Recherche diese Ausgabe vorziehen."
+    used_in: {}
   - id: nga-pub-132
     name: "NGA Pub. 132, Sailing Directions (Enroute) Eastern Mediterranean, 13. Aufl. 2011"
     kind: print
@@ -42,7 +53,7 @@ sources:
     kind: print
     category: seehandbuch
     authority: primary
-    location: "Google Drive: von Peter am 3.12.2026 abgelegt (zunächst als „Wayback Machine.pdf“, 7,7 MB; Umbenennung und Ablage unter Privat/Segeln vorgesehen)"
+    location: "Google Drive, Privat/Segeln: Sailing Directions - Eastern Mediterranean PUB132 2020.pdf"
     url: https://web.archive.org/web/20240405043412/https://msi.nga.mil/api/publications/download?key=16694491/SFH00000/Pub132bk.pdf
     coverage: Adria bis Ägypten und Libyen in 20 Sektoren, u. a. Griechenland, Türkei, Zypern, Levante
     terms: "US-Regierungswerk, gemeinfrei; berichtigt bis 6.4.2024 (NtM 14/2024), geprüft am PDF (3.12.2026); Archivkopie der NGA-Datei. Neuere 17. Aufl. 2026 nur gedruckt oder bei NGA"
