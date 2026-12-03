@@ -40,11 +40,11 @@
       "auto_merge": false,
       "pending": 0,
       "open_pulls": {
-        "total": 12,
+        "total": 13,
         "changes": 0,
         "chat": 0,
         "claude": 0,
-        "other": 12
+        "other": 13
       },
       "updated_at": "2026-12-03T21:12:23+01:00",
       "last_commit": "Abschnitt 8.9 in Ostadria überarbeitet",
@@ -106,6 +106,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-03T21:12:19+01:00",
       "last_commit": "Abschnitt 1.4 in Balearen überarbeitet",
       "editions": [],
