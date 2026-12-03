@@ -63,7 +63,7 @@ Der mittlere Velebitski kanal zwischen dem Festland und der Ostseite von Pag hat
 
 [QUELLE PRÜFEN: Hafen Mandre im Einzelnen]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 11.16, 11.20, 11.21 und 11.25.
 - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Pag, Šimuni), onboardonline, sailingeurope.
