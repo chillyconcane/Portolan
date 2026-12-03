@@ -76,15 +76,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 0,
-        "other": 1
-      },
-      "updated_at": "2026-12-03T20:08:05Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-04T00:41:06+01:00",
+      "last_commit": "Merge pull request #296 from chillyconcane/ghostwriter/buch/aegypten-und-levante-medien20261204",
       "editions": [],
       "last_edition": null,
       "series": "ser-portolan-aegypten-levante",
