@@ -74,7 +74,7 @@ Navtex für das Revier sendet die Station La Maddalena auf 518 kHz unter der Ken
 
 Not- und Anrufkanal ist UKW-Kanal 16. Größere Häfen wie Genua, La Spezia und Livorno haben eigene Hafenkanäle, die bei den Häfen stehen. Die Guardia Costiera ist für Seenotfälle rund um die Uhr unter der gebührenfreien Nummer 1530 zu erreichen (ÖAMTC, ohne Datum).
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 113, List of Lights (2011), Nr. 7568 (Lanterna), 7696 (Isola del Tino), 8892 (Scoglietto, Portoferraio); Abschnitt IALA Buoyage System.
 - NGA, Pub. 131 (2011), Sektor 10, Golfo della Spezia (Regulations).
