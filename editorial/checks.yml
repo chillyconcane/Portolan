@@ -14,3 +14,16 @@ checks:
   report: editorial/sprachrevision-2026-12-03-sec-01-01-zum-gebrauch-des-buchs.md
   note: Gezielte Wiederholungs-/Satzbaukorrektur, keine neue fachliche oder rechtliche Gesamtprüfung.
   notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-02-wind-in-der-strasse-von-gibraltar-und-vor-dem-maghreb
+  date: '2026-12-03'
+  result: passed
+  time: '21:06'
+  commit: a0b5c8d4e21ccdafec3c0f12950b1348adebdb01
+  digests:
+    sec-01-02-wind-in-der-strasse-von-gibraltar-und-vor-dem-maghreb: sha256:8add7d655d715d9f
+  report: editorial/sprachrevision-2026-12-03-sec-01-02-wind-in-der-strasse-von-gibraltar-und-vor-dem-maghreb.md
+  note: Gezielte Wiederholungs-/Satzbaukorrektur, keine neue fachliche oder rechtliche Gesamtprüfung.
+  notes: 0

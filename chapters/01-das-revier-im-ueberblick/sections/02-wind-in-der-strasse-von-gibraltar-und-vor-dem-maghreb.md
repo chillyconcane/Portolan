@@ -25,7 +25,7 @@ Werden in separaten Laufdateien dokumentiert.
 
 ## Manuskript
 
-In der Straße von Gibraltar gibt es im Grunde nur zwei Winde: den Levante aus Ost und den Poniente aus West. Das Gebirge auf beiden Seiten zwingt den Wind in die Achse der Meerenge und beschleunigt ihn dort. Weiter östlich, vor der Rif- und der algerischen Küste, wird das Bild vielfältiger.
+An der nordafrikanischen Seite der Straße von Gibraltar wird der Wind ebenso wie gegenüber in Spanien durch die Meerenge gebündelt. Er kommt dort im Wesentlichen entweder als Levante aus Ost oder als Poniente aus West; das Gebirge beschleunigt ihn entlang der Achse der Meerenge. Für die Rifküste und weiter östlich für Algerien reicht diese Unterscheidung nicht mehr aus.
 
 ### Straße von Gibraltar
 
@@ -60,7 +60,7 @@ Wie oft Levante und Poniente in den einzelnen Monaten wehen und wie lange eine L
 
 (Alle Angaben dieses Abschnitts Stand 2011.)
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131, Sailing Directions (Enroute) Western Mediterranean, 15. Aufl. 2011
 - AEMET: Información para zonas costeras (ohne Datum)
