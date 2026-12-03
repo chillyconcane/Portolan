@@ -21,7 +21,7 @@ IALA-Region A, Landfallfeuer, Verkehrstrennung vor den Dardanellen, Seekarten, W
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Auswertung von Pub. 132 und List of Lights (Stand 2011) am 2.12.2026; Fundstellen im Abschnitt „Quellen“. Offene Nachrecherchen sind im Text mit „QUELLE PRÜFEN“ markiert.
+Auswertung von Pub. 132 und List of Lights (Stand 2011) am 2.12.2026; Fundstellen im Abschnitt „Quellen“. Nachrecherche im Netz am 3.12.2026 (amtliche Stellen vorrangig, Revierportale zum Abgleich); was sich nicht belegen ließ, steht im Text als „nicht ermittelt“.
 
 ## Manuskript
 
@@ -38,27 +38,33 @@ Einige markante Landfallfeuer nach der List of Lights, Ausgabe 2011:
 | Baba Burnu | Westspitze Anatoliens | Blz. (4) W 20 s | 18 sm |
 | Teke Burnu | Westeinfahrt Golf von Sığacık | Blz. (3) W 15 s | 8 sm |
 
-Die Angaben dienen nur der Orientierung bei der Törnplanung. Vor der Fahrt mit dem aktuellen Leuchtfeuerverzeichnis abgleichen. (Stand 2011, QUELLE PRÜFEN.)
+Die Angaben dienen nur der Orientierung bei der Törnplanung. Vor der Fahrt mit dem aktuellen Leuchtfeuerverzeichnis abgleichen. (Stand 2011; neuere Bestätigung nicht ermittelt.)
 
 ### Verkehrstrennung vor den Dardanellen
 
 Im Zufahrtsbereich und in den Dardanellen selbst gilt ein von der IMO angenommenes Verkehrstrennungsgebiet. Es reicht etwa 10 sm nach WSW über Mehmetçik Burnu hinaus; wer nach O auf die Einfahrt zuläuft, bleibt südlich der Trennzone. Kleinfahrzeuge, die von Süden innerhalb der Tavşan Adaları kommen, dürfen nach einer Meldung von 1994 nahe der Einfahrt in das Gebiet einscheren. Für die Meerengen ist ein Verkehrsdienst mit Meldesystem eingerichtet (Turkish Straits VTS, TUBRAP). (Stand 2011.)
 
-[QUELLE PRÜFEN: aktuelle Grenzen des Verkehrstrennungsgebiets und Meldepflichten für Sportboote in den Dardanellen]
+Die Verkehrsdienste in Bosporus und Dardanellen betreibt die Generaldirektion für Küstensicherheit (Kıyı Emniyeti); für die Dardanellen ist die Zentrale in Çanakkale zuständig. Seit dem 13. Oktober 2025 gilt eine überarbeitete Verkehrsrichtlinie für die Meerengen. Ihre veröffentlichten Änderungen betreffen große Container-, Passagier- und Gasschiffe, nicht Sportboote. Revierportale raten Yachten, außerhalb der Schifffahrtswege zu bleiben und nordwärts dicht an der Südseite entlangzulaufen, etwa zwischen den 10- und 15-m-Linien. Nicht ermittelt (Stand 3.12.2026): ob und ab welcher Größe sich Sportboote beim Verkehrsdienst Çanakkale melden müssen und auf welchem Kanal, sowie die heutigen Grenzen des Verkehrstrennungsgebiets.
 
 ### Seekarten
 
 Die Vorlage arbeitet mit den Seekarten der NGA und verweist für die Dardanellen auf das britische Black Sea Pilot (NP 24). Amtliche türkische Seekarten gibt der Hydrographische Dienst der Türkei heraus.
 
-[QUELLE PRÜFEN: Seekarten des türkischen Hydrographischen Dienstes (Seyir, Hidrografi ve Oşinografi Dairesi), Bezugsquellen und Kartenbereich]
+Der Hydrographische Dienst der türkischen Marine (Seyir, Hidrografi ve Oşinografi Dairesi, SHOD) gibt neben den amtlichen Seekarten Kartensätze für Yachten heraus. 2006 erschienen die ersten beiden: 3001 für Bodrum bis Marmaris und 3002 von dort bis Finike, jeweils mit Übersichtskarten im Maßstab 1:300 000 und Plänen bis etwa 1:5 000. Weitere Sätze bis Ayvalık waren angekündigt. Nicht ermittelt (Stand 3.12.2026): welche Yachtkartensätze heute für die Ägäisküste nördlich von Bodrum lieferbar sind.
 
 ### Wetterberichte und Funk
 
 Hafenbehörden und Lotsen sind nach der Vorlage meist über UKW 16 und einen Arbeitskanal erreichbar; Bodrum hört etwa auf Kanal 16 mit. Für die Seewetterberichte in türkischen Gewässern sind der staatliche Wetterdienst und die Küstenfunkstellen zuständig.
 
-[QUELLE PRÜFEN: Seewetterberichte des Türkischen Wetterdienstes (MGM), Navtex-Stationen und UKW-Sendezeiten der Küstenfunkstellen; Seenotrufnummer der türkischen Küstenwache]
+Der Türkische Wetterdienst (Meteoroloji Genel Müdürlüğü, MGM) lässt Seewetter über die Küstenfunkstellen auf UKW-Kanal 67 senden: einen Bericht auf Türkisch und Englisch um 07:00 und 19:00 UTC, eine 72-Stunden-Vorhersage auf Türkisch um 09:00 und 19:30 UTC und Warnungen zu den Berichtszeiten sowie sofort nach Eingang. Zwischen 07:30 und 19:30 UTC folgen alle zwei Stunden Beobachtungen. Für Ägäis und Mittelmeer ist die Station Antalya zuständig, für Marmarameer und Dardanellen İstanbul. Navtex auf 518 kHz sendet İzmir für die Ägäis (ab 01:20 UTC alle vier Stunden) und İstanbul für Marmarameer und Dardanellen (ab 00:30 UTC alle vier Stunden). Die Kennbuchstaben der Stationen stimmen zwischen den Quellen nicht überein; maßgeblich ist das jeweils gültige Verzeichnis der Funkdienste. Die türkische Küstenwache (Sahil Güvenlik) ist über UKW 16 und telefonisch unter 158 erreichbar; Seenotleitstelle ist das MRCC Ankara.
 
 ### Quellen
 
 - NGA, Pub. 113, List of Lights (2011), Nr. 16956, 16980, 19696, 19996; IALA Buoyage System.
 - NGA, Pub. 132 (2011), 18.16 (Bodrum), 20.25 (Dardanellen, Verkehrstrennung, TSVTS).
+- MGM, „Broadcasts for Shipping“ (mgm.gov.tr), abgerufen 3.12.2026.
+- noonsite, „Turkish Search and Rescue“ (2016; Notruf 158, MRCC Ankara).
+- noonsite, „New Charts for Yachts by the Turkish Hydrographic Office“ (5.7.2006).
+- Kıyı Emniyeti (Generaldirektion für Küstensicherheit), „Vessel Traffic and Pilotage Services“, abgerufen 3.12.2026.
+- GAC Hot Port News, „Updated maritime traffic regulations coming into force“, Turkish Straits (9.10.2025).
+- CruisersWiki, Dardanelles.
