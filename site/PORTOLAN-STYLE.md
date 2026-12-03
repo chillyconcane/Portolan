@@ -46,3 +46,9 @@ Verbindliche Gestaltungsreferenz ist die vom Benutzer bestätigte zweite Baleare
 - Lesbarkeit auch als kleines Vorschaubild, korrekte Schreibweisen, Insel-/Küstenlage und Lizenzangaben je Band prüfen. KI-generierte Geografie nicht ungeprüft verwenden; möglichst die geprüften OSM-Vektordaten als Bildgrundlage einsetzen.
 
 Die Referenz ist ein Gestaltungsentwurf, keine fertige Druckvorlage und kein freigegebenes Cover eines Buchbranchs. Aufträge für alle 21 Bände stehen in [Auftragsqueue #265](https://github.com/chillyconcane/Portolan/issues/265).
+
+## Logo – Entwurf
+
+`logo.svg` ersetzt über den vorgesehenen GhostWriter-Logo-Slot die generische Feder. Ein kompaktes P in Ultramarin, dessen Bogen an eine Küstenbucht erinnert, erhält einen himbeerroten Ortspunkt. Zusammen mit der aufrechten Serifenschrift-Wortmarke „Portolan“ entsteht das Website-Logo. Das Zeichen allein dient als Favicon. Transparenter Hintergrund, keine Schatten, keine zusätzlichen Farben; die Wortmarke bleibt echter Text.
+
+Die SVG-Datei ist frei skalierbar. Der Austausch erfolgt bevorzugt durch `site/logo.svg`; CSS regelt Größe, Abstand und bei Bedarf alternative Darstellungen. Bei monochromer Wiedergabe beide Flächen in derselben Tintenfarbe setzen. Dies ist ein prüfbarer Logoentwurf, keine Aussage über Markenrechte oder eine bereits erteilte Produktionsfreigabe.
