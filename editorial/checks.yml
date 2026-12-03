@@ -53,3 +53,16 @@ checks:
   report: editorial/sprachrevision-2026-12-03-sec-01-04-stroemung-gezeiten-seegang.md
   note: Gezielte Wiederholungs-/Satzbaukorrektur, keine neue fachliche oder rechtliche Gesamtprüfung.
   notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-06-formalitaeten-italien-slowenien
+  date: '2026-12-03'
+  result: passed
+  time: '21:07'
+  commit: e4033e7178411915962bea35e29da3f5a470dd33
+  digests:
+    sec-01-06-formalitaeten-italien-slowenien: sha256:7f10123b710e2747
+  report: editorial/sprachrevision-2026-12-03-sec-01-06-formalitaeten-italien-slowenien.md
+  note: Gezielte Wiederholungs-/Satzbaukorrektur, keine neue fachliche oder rechtliche Gesamtprüfung.
+  notes: 0

@@ -25,7 +25,7 @@ Werden in separaten Laufdateien dokumentiert.
 
 ## Manuskript
 
-Die Vorlage behandelt Vorschriften nur aus Sicht der Berufsschifffahrt: Meldepflichten für Tanker und die Hafenstaatkontrolle nach dem Paris Memorandum of Understanding. Für Yachten enthält sie keine Einreise- oder Gebührenregeln. Die italienische Küste südlich des Golfs von Triest beschreibt der Band „Italiens Ostküste“; hier geht es um Italien nur so weit, wie es den Golf von Triest betrifft.
+Für diesen Band sind die italienischen Formalitäten nur im Golf von Triest von Bedeutung; die Küste weiter südlich behandelt „Italiens Ostküste“. Einreise- und Gebührenregeln für Yachten enthält die Vorlage nicht. Sie beschreibt Meldepflichten für Tanker und die Hafenstaatkontrolle nach dem Paris Memorandum of Understanding, also Vorschriften der Berufsschifffahrt.
 
 ### Einreise, Papiere und Gebühren
 
@@ -50,7 +50,7 @@ Italien und Slowenien gehören zur EU und zum Schengen-Raum. Eine Yacht unter EU
 
 [QUELLE PRÜFEN: Fahr- und Ankerregeln im Wortlaut der Ausführungsverordnung Miramare von 2009 (Textfassung der Regione FVG nicht lesbar) und im Managementplan des Landschaftsparks Strunjan für den Meeresteil des Naturreservats Strunjan]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - RYA: Italy, country specific advice (aktualisiert 27.10.2025). https://www.rya.org.uk/boating-abroad/country-specific-advice/italy/, abgerufen 1.12.2026.
 - noonsite: Italy, Restrictions (Stand Februar 2024). https://v2.noonsite.com/place/italy/view/restrictions, abgerufen 1.12.2026.
