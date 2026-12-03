@@ -31,6 +31,15 @@ Die Küste westlich von Cabo de Palos bis zur Straße von Gibraltar steht im Ban
 
 ### Grundlage und Stand
 
+Für den Küstenbogen von Cabo de Palos bis zur französischen Grenze liegt eine neuere Ausgabe von Pub. 131 vor.
+
+Vorliegende Abgleichsausgabe:
+- NGA, Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, berichtigt bis 5. Juli 2025 [@src-nga-pub131-2025, Preface, S. II].
+
+**Bearbeitungsstand:** Die neueren Ausgaben stehen zum Abgleich bereit; die Einzelangaben sind noch nicht vollständig neu geprüft. „Stand 2011“ bezeichnet weiterhin ältere, nicht neu bestätigte Angaben. Das Leuchtfeuerverzeichnis Pub. 113 wird in der Ausgabe 2011 verwendet.
+
+**Bisherige Textgrundlage:**
+
 Ausgangspunkt ist das US-amerikanische Seehandbuch Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 15. Auflage 2011, herausgegeben von der National Geospatial-Intelligence Agency (NGA); diese Küste steht dort in Sektor 3. Für Leuchtfeuer dient das Leuchtfeuerverzeichnis Pub. 113 derselben Behörde, Ausgabe 2011. Beide Werke sind für die Berufsschifffahrt geschrieben. Die vielen Sporthäfen zwischen Alicante und Roses kommen dort kaum vor; was dazu im Buch steht, beruht auf weiterer Recherche, die im jeweiligen Abschnitt belegt ist.
 
 Die Vorlage hält schon 2011 fest, dass weite Teile dieser Küste bebaut sind und viele Orte am Ufer aus Ferienanlagen mit hohen Gebäuden bestehen. Seither sind Häfen erweitert, neue Marinas gebaut und Schutzgebiete eingerichtet worden. Solche Angaben werden nachrecherchiert und mit Quelle und Stand belegt. Was allein aus der Vorlage kommt und noch nicht bestätigt ist, trägt den Vermerk „Stand 2011“. Ließ sich eine Angabe bei der Nachrecherche im Dezember 2026 weder in amtlichen noch in anderen aktuellen Quellen belegen, steht im Text „nicht ermittelt“.
@@ -55,7 +64,7 @@ Leuchtfeuer und Funknavigationshilfen werden nur genannt, soweit sie für die An
 
 Das Buch ersetzt weder amtliche Seekarten noch Leuchtfeuerverzeichnisse, Hafenhandbücher oder Nachrichten für Seefahrer. Vor jedem Törn sind die aktuellen amtlichen Unterlagen und die Bekanntmachungen der Hafenbehörden einzusehen. Die Verantwortung für Schiff und Besatzung trägt der Skipper.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131, Sailing Directions (Enroute) Western Mediterranean, 15. Aufl. 2011, Preface und Sektor 3, Plan und 3.1.
 - NGA, Pub. 113, List of Lights, Radio Aids and Fog Signals, 2011.

@@ -1,0 +1,16 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: language
+  scope:
+  - sec-01-01-zum-gebrauch-des-buchs
+  date: '2026-12-03'
+  result: passed
+  time: '21:05'
+  commit: 2746d0593dc579b0bec4004b108e7b0b63842cf4
+  digests:
+    sec-01-01-zum-gebrauch-des-buchs: sha256:584c43ba935119d4
+  report: editorial/sprachrevision-2026-12-03-sec-01-01-zum-gebrauch-des-buchs.md
+  note: Gezielte Wiederholungs-/Satzbaukorrektur, keine neue fachliche oder rechtliche Gesamtprüfung.
+  notes: 0
