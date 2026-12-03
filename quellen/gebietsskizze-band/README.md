@@ -20,7 +20,7 @@ Abfragen (vor Auswahl des bandspezifischen Ausschnitts):
 ```
 
 `kuestenlinien.geojson` enthält die vereinfachten OSM-Landpolygone im Kartenrahmen, zugeschnitten und mit der Datensatz-Nummer des Ursprungspakets; `orte.json` die ausgewählten OSM-Originalobjekte samt IDs, Namen und Koordinaten. Ortsmarkierungen verwenden ausschließlich diese abgefragten Koordinaten.
-`gebietsskizze.svg` ist die Vektorquelle, `gebietsskizze.png` die Buchzuordnung als projektweites Bild (Rolle `book_image`, Zustand `stored`). Keine automatische Bildfreigabe und kein Manuskripteinbau.
+`gebietsskizze.svg` ist die Vektorquelle, `gebietsskizze.png` die Buchzuordnung als projektweites Bild (Rolle `book_image`, Zustand `approved`). Keine automatische Bildfreigabe und kein Manuskripteinbau.
 
 ## Lizenz und Grenzen
 
@@ -30,3 +30,7 @@ Gemeinschaftsdaten, nicht amtlich, möglicherweise unvollständig. Keine Tiefen,
 Zusätzliche kleinere Orte: Datenstand 2026-12-03T12:34:51Z; vollständige Abfrage in `kleinere-orte.overpassql`. Grundabfrage in `orte.overpassql`.
 
 Bildzuordnung: `reference-images/ref-img-gebietsskizze-marokko-und-algerien.yml`, Bilddatei `reference-images/ref-img-gebietsskizze-marokko-und-algerien.png`; Projektzuordnung `buch/marokko-und-algerien`. SHA-256 der PNG-Datei: `442d9afc02d9d33a739eceb4e9a3b2852ee251f99f2c66e5925dac64ee0a4035`.
+
+## Persönliche Bildfreigabe
+
+Die unveränderte Gebietsskizze wurde ausdrücklich freigegeben. Konto, Zeitpunkt, Bildprüfsumme, geprüfter Buchstand und persönlich verifizierter Bevollmächtigungsnachweis sind in `bildfreigabe.json` dokumentiert. Dies ist keine Manuskriptplatzierung und kein persönlicher Inhaltsnachweis für eine veröffentlichbare Auflage.
