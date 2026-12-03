@@ -53,7 +53,7 @@ Cres (44°58'N, 14°24'E), Badeort und Fischereizentrum, liegt am Nordostende de
 
 [QUELLE PRÜFEN: Beli und die Häfen der Ostküste von Cres]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 11.27, 11.29, 11.30 und 11.37.
 - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Marina Cres, Cres Town, Valun, Martinšćica), chartercroatia, dockwalk, secret-adriatic.
