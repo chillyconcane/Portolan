@@ -78,7 +78,7 @@ Zwischen Duino und Triest verläuft eine Wasserleitung am Grund, die 2 m über d
 
 [QUELLE PRÜFEN: Einklarieren in Monfalcone heute]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), 20.3 bis 20.6.
 - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Grado, Darsena San Marco, Lega Navale Grado, Monfalcone, Marina Hannibal, Darsena Nautec), PredictWind (Porto Vecchio di Grado), Turismo FVG (Marina Lepanto, Marina Hannibal), Region Friaul-Julisch Venetien (Avvisi ai naviganti 2026), Ministero dell'Ambiente (Kontakt Capitaneria Monfalcone).
