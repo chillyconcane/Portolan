@@ -31,6 +31,15 @@ Westlich der Grenze schließt der Band „Côte d'Azur“ der Reihe „Portolan 
 
 ### Vorlagen
 
+
+Für die Küsten Liguriens und der Toskana sowie die vorgelagerten Inseln liegt Pub. 131 in neuerer Ausgabe vor.
+
+Vorliegende Abgleichsausgabe:
+- NGA, Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, berichtigt bis 5. Juli 2025 [@src-nga-pub131-2025, Preface, S. II].
+
+Die bisherigen Einzelangaben sind damit noch nicht vollständig neu geprüft. Ältere Fundstellen und der Vermerk „Stand 2011“ behalten ihre Bedeutung, bis die betreffende Angabe mit neuerer Quelle abgeglichen ist. Die hier verwendete *List of Lights*, Pub. 113, bleibt die Ausgabe 2011.
+
+**Bisherige Textgrundlage:**
 Grundlage ist das US-Seehandbuch Pub. 131, *Sailing Directions (Enroute) Western Mediterranean* der National Geospatial-Intelligence Agency (NGA), 15. Auflage 2011. Sektor 10 beschreibt die Küste bis Piombino mit dem Toskanischen Archipel, der Anfang von Sektor 13 die Maremma und den Monte Argentario. Die Leuchtfeuer stammen aus dem Leuchtfeuerverzeichnis Pub. 113 der NGA, Ausgabe 2011, berichtigt bis zum 27. August 2011.
 
 Die Vorlage beschreibt die Häfen so, wie sie Handelsschiffe brauchen; über die vielen Yachthäfen der Riviera und die Ankerbuchten Elbas sagt sie wenig. Dafür greift das Buch auf eigene, mit Quellen belegte Recherche zurück.
