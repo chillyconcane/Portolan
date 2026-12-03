@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/lykien-und-zypern",
+  "source_commit": "53848ff4249e52613d8e68058f76e946abf86f9d",
+  "title": "Lykien, Türkische Südküste und Zypern",
+  "title_short": "Lykien und Zypern",
+  "subtitle": "Lykien, Türkische Südküste und Zypern",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
