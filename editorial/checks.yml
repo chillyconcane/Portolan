@@ -14,3 +14,16 @@ checks:
   report: editorial/sprachrevision-2026-12-03-sec-01-01-zum-gebrauch-des-buchs.md
   note: Gezielte Wiederholungs-/Satzbaukorrektur, keine neue fachliche oder rechtliche Gesamtprüfung.
   notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-02-meltem-und-andere-winde
+  date: '2026-12-03'
+  result: passed
+  time: '21:06'
+  commit: 15dd3aa47267abdd905cb9b44967d78b84238173
+  digests:
+    sec-01-02-meltem-und-andere-winde: sha256:844d5d8a076127b2
+  report: editorial/sprachrevision-2026-12-03-sec-01-02-meltem-und-andere-winde.md
+  note: Gezielte Wiederholungs-/Satzbaukorrektur, keine neue fachliche oder rechtliche Gesamtprüfung.
+  notes: 0

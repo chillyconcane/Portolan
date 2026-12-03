@@ -5,7 +5,7 @@ title: "Meltem und andere Winde"
 status: writing
 fact_check: requested   # disabled | optional | requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -27,7 +27,7 @@ Auswertung von Pub. 132 und List of Lights (Stand 2011) am 2.12.2026; Fundstelle
 
 ### Der Sommerwind aus Norden
 
-Zwischen Mai und September prägen die Etesien das Revier, an der türkischen Küste meist Meltem genannt. Sie wehen aus nördlichen Richtungen, an der Küste oft aus NW, in den Golfen von der Landform abgelenkt. Die Vorlage beschreibt sie für die nördliche Ägäis als zeitweise kräftig bis stürmisch. Wo der Meltem auf hohe Inseln und Steilküsten trifft, wird er in Böen abgelenkt und beschleunigt; im Lee von Bergen fallen diese Böen oft unvermittelt auf das Wasser.
+Der Meltem, wie die Etesien an der türkischen Küste meist heißen, prägt das Revier von Mai bis September. Die Winde kommen aus nördlichen Richtungen, unmittelbar an der Küste oft aus NW; in den Golfen verändert die Landform ihre Richtung. Für die nördliche Ägäis nennt die Vorlage zeitweise kräftigen bis stürmischen Wind. Hohe Inseln und Steilküsten lenken ihn in beschleunigte Böen ab, die im Lee der Berge oft unvermittelt auf das Wasser fallen.
 
 Typische Fallböenlagen nennt die Vorlage für die Reede von Kalymnos und die Täler am Kopf mancher Buchten im Golf von Güllük, etwa bei Türkbükü. Für die Straße von Samos heißt es, die Böen bei Nordwind seien dort schwächer als vor dem Westende von Samos. (Stand 2011.)
 
@@ -47,7 +47,7 @@ Im Winterhalbjahr ziehen Tiefdruckgebiete durch, die Winde drehen häufiger und 
 
 Neben dem Meltem kommen Südwinde vor, und Stürme sind aus Nord wie aus Süd möglich. Nicht ermittelt (Stand 3.12.2026): Beschreibungen der örtlich Lodos (SW) und Poyraz (NO) genannten Winde und ihrer Folgen für einzelne Häfen; die geprüften Quellen unterscheiden Winde nur nach Richtung.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 17.6 (Etesien in der nördlichen Ägäis), 18.18 (Kalymnos), 18.25 ff. (Golf von Güllük), 19.4 (Straße von Samos), 19.21 (Golf von İzmir), 20.9 (Golf von Çandarlı), 20.22 (Kanal von Bozcaada), 20.26 (Gökçeada).
 - sailingissues, „Meltemi“ (undatiert).
