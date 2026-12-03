@@ -76,7 +76,7 @@ Navtex: Für das Tyrrhenische Meer sendet La Maddalena auf 518 kHz unter der Ken
 - In Neapel dürfen Fahrzeuge beim Ein- und Auslaufen nicht schneller als 6 kn fahren (Stand 2011).
 - Die Hafenkanäle der einzelnen Häfen stehen in den jeweiligen Kapiteln.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 113, List of Lights (2011), Nr. 9380 (Capo Miseno), 9652 (Capo Palinuro); Abschnitt IALA Buoyage System.
 - NGA, Pub. 131 (2011), 13.12 (Civitavecchia, TSS), Napoli (TSS, Geschwindigkeit), 13.77 (Stretto di Messina, VTS), Reggio Calabria (VTS).
