@@ -21,7 +21,7 @@ Reihenfolge der Küstenabschnitte, Vorlage und Stand, Einheiten, Ortsnamen, Abgr
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Auswertung von Pub. 132 und List of Lights (Stand 2011) am 2.12.2026; Fundstellen im Abschnitt „Quellen“. Offene Nachrecherchen sind im Text mit „QUELLE PRÜFEN“ markiert.
+Auswertung von Pub. 132 und List of Lights (Stand 2011) am 2.12.2026; Fundstellen im Abschnitt „Quellen“. Nachrecherche im Netz am 3.12.2026 (amtliche Stellen vorrangig, Revierportale zum Abgleich); was sich nicht belegen ließ, steht im Text als „nicht ermittelt“.
 
 ## Manuskript
 
@@ -33,7 +33,7 @@ Die griechischen Inseln vor der Küste, vom Dodekanes bis Lesbos und Limnos, geh
 
 Ausgangspunkt ist das US-amerikanische Seehandbuch Pub. 132 der National Geospatial-Intelligence Agency (NGA), *Sailing Directions (Enroute) Eastern Mediterranean*, 13. Auflage 2011, mit den Sektoren 18 (türkischer Teil), 19 und 20. Ergänzend dient die *List of Lights* Pub. 113 derselben Behörde, ebenfalls Ausgabe 2011. Beide Werke richten sich an die Berufsschifffahrt. Kleine Häfen, Marinas und Ankerbuchten kommen dort selten oder nur am Rand vor und werden aus weiteren Quellen ergänzt.
 
-Seit 2011 hat sich an der türkischen Küste viel verändert, vor allem bei Marinas, Vorschriften und Funkdiensten. Angaben, die allein auf der Vorlage beruhen und noch nicht durch eine neuere Quelle bestätigt sind, tragen den Vermerk „Stand 2011“. Wo eine Nachprüfung noch aussteht, steht im Text „QUELLE PRÜFEN“.
+Seit 2011 hat sich an der türkischen Küste viel verändert, vor allem bei Marinas, Vorschriften und Funkdiensten. Angaben, die allein auf der Vorlage beruhen und noch nicht durch eine neuere Quelle bestätigt sind, tragen den Vermerk „Stand 2011“. Neuere Angaben aus der Nachrecherche tragen Quelle und Stand; was sich nicht belegen ließ, ist als „nicht ermittelt“ gekennzeichnet.
 
 ### Einheiten und Richtungen
 

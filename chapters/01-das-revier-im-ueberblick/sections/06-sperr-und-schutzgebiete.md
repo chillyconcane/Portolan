@@ -21,7 +21,7 @@ Sperrgebiete bei Kumkale und im Golf von Saros, Anlandeverbote, Verkehrstrennung
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Auswertung von Pub. 132 und List of Lights (Stand 2011) am 2.12.2026; Fundstellen im Abschnitt „Quellen“. Offene Nachrecherchen sind im Text mit „QUELLE PRÜFEN“ markiert.
+Auswertung von Pub. 132 und List of Lights (Stand 2011) am 2.12.2026; Fundstellen im Abschnitt „Quellen“. Nachrecherche im Netz am 3.12.2026 (amtliche Stellen vorrangig, Revierportale zum Abgleich); was sich nicht belegen ließ, steht im Text als „nicht ermittelt“.
 
 ## Manuskript
 
@@ -36,7 +36,7 @@ Die Küste zwischen Çanakkale und dem Golf von Saros ist militärisch geprägt.
 
 (Alle Angaben Stand 2011.) Die genaue Lage steht in der amtlichen Seekarte; Sperrgebiete und Schießzeiten werden über Nachrichten für Seefahrer und Navtex bekanntgegeben.
 
-[QUELLE PRÜFEN: aktuelle Schieß- und Übungsgebiete der türkischen Marine an der Ägäisküste und ihre Bekanntgabe]
+Nicht ermittelt (Stand 3.12.2026): die heutigen Schieß- und Übungsgebiete der türkischen Marine an der Ägäisküste. Navigationswarnungen verbreitet Navtex (İzmir, İstanbul).
 
 ### Verkehrstrennung und Großschifffahrt
 
@@ -50,10 +50,13 @@ Vor der Küste stoßen Yachten immer wieder auf Rohrleitungen, Kabel und Ankerve
 
 Mehrere Küstenabschnitte im Revier sind als besondere Umweltschutzgebiete ausgewiesen, mit Regeln zum Ankern, Fischen und zur Abwasserentsorgung. Die Vorlage nennt keines davon.
 
-[QUELLE PRÜFEN: besondere Umweltschutzgebiete (Özel Çevre Koruma Bölgesi) im Revier, etwa Golf von Gökova und Datça-Bozburun, mit Ankerverboten und Regeln für Posidonia-Wiesen]
+Für alle Buchten gilt die Abwasserpflicht (siehe 1.5); in einzelnen Schutzgebieten dürfen Boote ohne Grau- und Schwarzwassertank nicht ankern. Nach Berichten von 2025 wird die Pflicht in der Bucht von Bozburun häufig kontrolliert, im Golf von Gökova und im Golf von Hisarönü seltener. Nicht ermittelt (Stand 3.12.2026): Grenzen und Regeln der Umweltschutzgebiete Gökova und Datça-Bozburun (Ankerverbote, Seegraswiesen, Fischerei).
 
-[QUELLE PRÜFEN: Nationalpark Gelibolu (historisches Gebiet) und Regeln für Anlanden und Ankern]
+Die Halbinsel Gelibolu ist seit 1973 als historischer Nationalpark geschützt, heute als Historische Stätte von über 33 000 ha unter einer eigenen Verwaltung (ÇATAB). Nicht ermittelt (Stand 3.12.2026): besondere Regeln für Yachten zum Ankern und Anlanden an der Halbinsel.
 
 ### Quellen
 
 - NGA, Pub. 132 (2011), 18.16 (Bodrum), 20.17 (Kanal von Lesbos), 20.24 (Kumkale Burnu), 20.25 (Verkehrstrennung), 20.31 und 20.32 (Golf von Saros).
+- noonsite, „Turkey: Grey Water and Black Water Disposal Requirements“ (2022, ergänzt bis Oktober 2025); noonsite, „Turkey: Blue Card scheme rolled out to all Turkish waters“ (30.10.2013).
+- Wikipedia, Gallipoli Peninsula Historical Site; CruisersWiki, Canakkale.
+- MGM, „Broadcasts for Shipping“ (Navtex), abgerufen 3.12.2026.

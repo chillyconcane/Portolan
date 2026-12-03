@@ -21,7 +21,7 @@ Meltem im Sommer, Fallböen an hohen Küsten, Land- und Seewind im Golf von İzm
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Auswertung von Pub. 132 und List of Lights (Stand 2011) am 2.12.2026; Fundstellen im Abschnitt „Quellen“. Offene Nachrecherchen sind im Text mit „QUELLE PRÜFEN“ markiert.
+Auswertung von Pub. 132 und List of Lights (Stand 2011) am 2.12.2026; Fundstellen im Abschnitt „Quellen“. Nachrecherche im Netz am 3.12.2026 (amtliche Stellen vorrangig, Revierportale zum Abgleich); was sich nicht belegen ließ, steht im Text als „nicht ermittelt“.
 
 ## Manuskript
 
@@ -31,7 +31,7 @@ Zwischen Mai und September prägen die Etesien das Revier, an der türkischen K�
 
 Typische Fallböenlagen nennt die Vorlage für die Reede von Kalymnos und die Täler am Kopf mancher Buchten im Golf von Güllük, etwa bei Türkbükü. Für die Straße von Samos heißt es, die Böen bei Nordwind seien dort schwächer als vor dem Westende von Samos. (Stand 2011.)
 
-[QUELLE PRÜFEN: Häufigkeit und Stärke des Meltem an der türkischen Küste nach Monaten; die Vorlage liefert für diesen Abschnitt keine Statistik]
+Nach Revierportalen weht der Meltem an der türkischen Ägäisküste vor allem von Juni bis August, einzelne Tage gibt es auch im Mai und Oktober. Er kommt aus N bis NW und folgt dem Verlauf der Küste. Meist setzt er gegen Mittag oder am frühen Nachmittag mit 4 bis 5 Beaufort ein und schläft gegen Sonnenuntergang ein. An manchen Tagen erreicht er 6 bis 7 Beaufort, weht dann auch nachts durch und hält mehrere Tage an. In den Durchlässen zwischen der türkischen Küste und den griechischen Inseln wird er wie in einer Düse beschleunigt, und die See steht dort deutlich höher als auf freiem Wasser; an Hängen fallen die Böen stärker ein als draußen.
 
 ### Land- und Seewind
 
@@ -45,8 +45,10 @@ Im Kanal zwischen Bozcaada und dem Festland dominieren das ganze Jahr Winde aus 
 
 Im Winterhalbjahr ziehen Tiefdruckgebiete durch, die Winde drehen häufiger und Südstürme sind möglich, auch im Kanal von Bozcaada. Im Golf von İzmir bringen die Wintermonate die stärksten Winde aus NW; Sturmstärke erreichen sie nach der Vorlage nur alle zwei bis drei Jahre und dann nicht lange. Bei Saip İskelesi kann SO-Wind kräftig aus dem Golf herauswehen. Im Golf von Çandarlı sind Winterwinde aus N und NO häufig. (Stand 2011.)
 
-[QUELLE PRÜFEN: Lodos (SW-Sturm) und Poyraz (NO-Wind) als örtliche Bezeichnungen und ihre Auswirkungen auf die Häfen; nicht in der Vorlage]
+Neben dem Meltem kommen Südwinde vor, und Stürme sind aus Nord wie aus Süd möglich. Nicht ermittelt (Stand 3.12.2026): Beschreibungen der örtlich Lodos (SW) und Poyraz (NO) genannten Winde und ihrer Folgen für einzelne Häfen; die geprüften Quellen unterscheiden Winde nur nach Richtung.
 
 ### Quellen
 
 - NGA, Pub. 132 (2011), 17.6 (Etesien in der nördlichen Ägäis), 18.18 (Kalymnos), 18.25 ff. (Golf von Güllük), 19.4 (Straße von Samos), 19.21 (Golf von İzmir), 20.9 (Golf von Çandarlı), 20.22 (Kanal von Bozcaada), 20.26 (Gökçeada).
+- sailingissues, „Meltemi“ (undatiert).
+- noonsite, „The rich variety of Turkey’s cruising grounds“ (zuletzt aktualisiert um 2021).

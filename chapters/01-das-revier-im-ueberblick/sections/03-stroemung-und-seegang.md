@@ -21,7 +21,7 @@ Ausstrom der Dardanellen, Strom im Kanal von Bozcaada und in der Straße von Sam
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Auswertung von Pub. 132 und List of Lights (Stand 2011) am 2.12.2026; Fundstellen im Abschnitt „Quellen“. Offene Nachrecherchen sind im Text mit „QUELLE PRÜFEN“ markiert.
+Auswertung von Pub. 132 und List of Lights (Stand 2011) am 2.12.2026; Fundstellen im Abschnitt „Quellen“. Nachrecherche im Netz am 3.12.2026 (amtliche Stellen vorrangig, Revierportale zum Abgleich); was sich nicht belegen ließ, steht im Text als „nicht ermittelt“.
 
 ## Manuskript
 
@@ -29,7 +29,7 @@ Auswertung von Pub. 132 und List of Lights (Stand 2011) am 2.12.2026; Fundstelle
 
 Aus den Dardanellen fließt ständig Oberflächenwasser in die Ägäis. Am Eingang zwischen Kumkale Burnu und Mehmetçik Burnu setzt der Hauptstrom nach WSW, im Mittel mit etwa 1,5 kn; Spitzen bis 3 kn sind möglich. Auf der Südseite, am Rand der Küstenbank vor Yenişehir Burnu, läuft er am kräftigsten. Nördlich der Tavşan Adaları setzt er mit rund 2,5 kn nach WSW, im Kanal zwischen diesen Inseln und Bozcaada mit 1,5 bis 2 kn nach S. Hält Südwind längere Zeit an, kann der Strom im Kanal von Bozcaada zeitweise ganz einschlafen. Vor der Westküste der Halbinsel Gelibolu setzt er meist mit etwa 1,5 kn nach NNW, je nach Wind auch anders. (Stand 2011.)
 
-Für Yachten heißt das: Auf dem Weg nach Norden bringt die Kombination aus Gegenstrom und Nordwind im Kanal von Bozcaada eine steile, kurze See. Wer nach Süden läuft, hat beides im Rücken.
+Für Yachten heißt das: Auf dem Weg nach Norden bringt die Kombination aus Gegenstrom und Nordwind im Kanal von Bozcaada eine steile, kurze See. Revierportale bestätigen, dass Nordfahrern in den Dardanellen meist NO-Wind und ein Strom von 1 bis 2 kn entgegenstehen. Wer nach Süden läuft, hat beides im Rücken.
 
 ### Engen weiter südlich
 
@@ -39,7 +39,7 @@ In der Straße von Samos setzt der Strom meist nach O, an der engsten Stelle mit
 
 Der Tidenhub ist in diesem Revier gering und für die Navigation von Yachten kaum von Belang. Wind wirkt stärker auf den Wasserstand als die Gezeit.
 
-[QUELLE PRÜFEN: Tidenhub und windbedingte Wasserstandsschwankungen an der türkischen Ägäisküste; die Vorlage nennt für die Sektoren 18 bis 20 keine Werte]
+Nicht ermittelt (Stand 3.12.2026): Werte für Tidenhub und windbedingte Wasserstandsschwankungen an der türkischen Ägäisküste; keine der geprüften Quellen nennt Zahlen.
 
 ### Seegang
 
@@ -48,3 +48,4 @@ Bei kräftigem Meltem baut sich auf den offenen Strecken zwischen den Inseln gro
 ### Quellen
 
 - NGA, Pub. 132 (2011), 19.3 (Vathy, Samos), 19.4 (Straße von Samos), 19.21 (Golf von İzmir), 20.22 bis 20.25 (Kanal von Bozcaada, Tavşan Adaları, Dardanellen).
+- noonsite, „The rich variety of Turkey’s cruising grounds“ (zuletzt aktualisiert um 2021).
