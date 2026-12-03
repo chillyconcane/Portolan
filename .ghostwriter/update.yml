@@ -1,6 +1,6 @@
-upstream: ploeffler/GhostWriter@v1.8.6
-version: 1.8.6
-commit: 9bc885ce9e4f4a5ba7a17bfc63d0979b107fd3e0
-updated_at: '2026-12-03T13:12:50Z'
+upstream: ploeffler/GhostWriter@v1.8.7
+version: 1.8.7
+commit: c585e60f5f5dbdc1bf599f84397481444afc535f
+updated_at: '2026-12-03T16:39:53Z'
 skipped_workflows:
 - .github/workflows/site.yml
