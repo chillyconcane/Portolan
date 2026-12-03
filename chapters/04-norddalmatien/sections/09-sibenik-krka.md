@@ -65,7 +65,7 @@ Das Wasser der Krka fließt im Nordostteil in das Becken und erzeugt den ständi
 
 Die Preisliste des Nationalparks für 2027 kennt keine Gebühr für private Boote; bezahlt wird der Eintritt je Person. Erwachsene zahlen 2027 von Jänner bis März sowie im November und Dezember 7 €, im April, Mai und Oktober 20 € und von Juni bis September 40 € (ab 15 Uhr 30 €). Das Boot zum Skradinski buk fährt vom 1. April bis 31. Oktober.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 11.1, 11.5 und 11.6.
 - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Krka, Marina Skradin), total-croatia-sailing, SeaHelp, my-sea.
