@@ -40,7 +40,7 @@ Beide wenden sich an die Handelsschifffahrt. Für die zahlreichen Yachthäfen zw
 
 ### Stand der Angaben
 
-Seit 2011 können Häfen ausgebaut, Fahrwasser verlegt und Schutzgebiete neu ausgewiesen worden sein. Alles, was nur den Vorlagen entnommen ist, trägt den Hinweis „Stand 2011“. Der Vermerk „QUELLE PRÜFEN“ steht dort, wo noch eine aktuelle Bestätigung fehlt.
+Seit 2011 können Häfen ausgebaut, Fahrwasser verlegt und Schutzgebiete neu ausgewiesen worden sein. Alles, was nur den Vorlagen entnommen ist, trägt den Hinweis „Stand 2011“. Neuere Angaben stammen aus einer Recherche vom Dezember 2026 und nennen Quelle und Stand. Was sich dabei nicht belegen ließ, ist als „nicht ermittelt“ gekennzeichnet.
 
 ### Ortsnamen
 
