@@ -58,7 +58,7 @@ Der Tihi kanal (45°13'N, 14°37'E) verbindet auf 3 sm das Nordwestende des Vino
 
 [QUELLE PRÜFEN: ob für den Tihi kanal eine Genehmigungspflicht gilt; Durchfahrtshöhe der Krk-Brücke]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), Sektor 11, allgemeine Hinweise; 11.33 und 11.34.
 - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Kraljevica, Crikvenica), croatiacharter, Croatia Cruising Companion, ADAC Skipper-Portal.
