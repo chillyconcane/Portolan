@@ -31,6 +31,15 @@ Die Südseite der Straße von Bonifacio mit dem Archipel von La Maddalena gehör
 
 ### Vorlagen und ihr Alter
 
+
+Für Korsika und die Straße von Bonifacio steht eine jüngere Ausgabe von Pub. 131 zur Verfügung.
+
+Vorliegende Abgleichsausgabe:
+- NGA, Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, berichtigt bis 5. Juli 2025 [@src-nga-pub131-2025, Preface, S. II].
+
+Die bisherigen Einzelangaben sind damit noch nicht vollständig neu geprüft. Ältere Fundstellen und der Vermerk „Stand 2011“ behalten ihre Bedeutung, bis die betreffende Angabe mit neuerer Quelle abgeglichen ist. Die hier verwendete *List of Lights*, Pub. 113, bleibt die Ausgabe 2011.
+
+**Bisherige Textgrundlage:**
 Den Rahmen liefern zwei Werke der US-amerikanischen National Geospatial-Intelligence Agency (NGA), beide aus dem Jahr 2011:
 
 - Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 15. Auflage. Korsika steht dort im Sektor 11.
