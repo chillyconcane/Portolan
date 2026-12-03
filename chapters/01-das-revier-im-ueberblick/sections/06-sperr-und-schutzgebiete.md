@@ -90,7 +90,7 @@ Die Vorlage nennt unter anderem (Stand 2011):
 
 Löschflugzeuge können im Hafengebiet von Fos Wasser aufnehmen, besonders in der Zufahrt. In der Rade de Marseille gibt es Flugbetrieb mit Wasserflugzeugen (Stand 2011).
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), Sektor 9: 9.1 (Caution), 9.3 (Banyuls), 9.4 (Cap Oullestrell), 9.5 (Cap Béar), 9.6 (Canet), 9.9 (Cap d’Agde), 9.14 (Beauduc), 9.16 (Golfe de Fos), 9.17 (Fos), 9.24 und 9.25 (Marseille), 9.27 und 9.28 (Île de Riou, Port-Miou), 9.32 (Bandol), 9.33 (Le Brusc).
 - Recherche 3.12.2026 (Lauf run-002):
