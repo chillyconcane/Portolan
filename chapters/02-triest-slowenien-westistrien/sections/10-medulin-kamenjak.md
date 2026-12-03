@@ -55,7 +55,7 @@ Rt Marlera (44°48'N, 14°00'E) ist der östliche Eckpunkt der Südspitze Istrie
 
 [QUELLE PRÜFEN: Ankerplätze und Bojenfelder bei Premantura und im Schutzgebiet Kamenjak; Untiefen im inneren Medulinski zaljev; Angaben zur Marina Porto Volme]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), 20.8 und 20.9.
 - Recherche 27.11.2026 (Lauf run-001): ADAC Skipper-Portal, CruisersWiki (Marina Pomer), istra.hr, kroati.de.
