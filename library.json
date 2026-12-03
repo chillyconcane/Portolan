@@ -651,7 +651,7 @@
   "series": [
     {
       "id": "ser-portolan-adria",
-      "title": "Portolan Adria",
+      "title": "Adria",
       "subtitle": "",
       "kind": "standalone",
       "description": "Revierführer für die Adria.",
@@ -662,7 +662,7 @@
     },
     {
       "id": "ser-portolan-aegypten-levante",
-      "title": "Portolan Ägypten und Levante",
+      "title": "Ägypten und Levante",
       "subtitle": "",
       "kind": "standalone",
       "description": "Revierführer für die Südostküste des Mittelmeers: Ägypten, Israel, Libanon und Syrien.",
@@ -672,7 +672,7 @@
     },
     {
       "id": "ser-portolan-griechenland",
-      "title": "Portolan Griechenland",
+      "title": "Griechenland",
       "subtitle": "",
       "kind": "standalone",
       "description": "Revierführer für Griechenland: Ionisches Meer, Südägäis, Nordägäis, Rund um Athen.",
@@ -685,7 +685,7 @@
     },
     {
       "id": "ser-portolan-italien-malta",
-      "title": "Portolan Italien und Malta",
+      "title": "Italien und Malta",
       "subtitle": "",
       "kind": "standalone",
       "description": "Revierführer für die Westküste Italiens, die großen Inseln und Malta: Sizilien mit Liparischen Inseln und Malta, Tyrrhenisches Meer, Sardinien, Ligurien und Toskana.",
@@ -698,7 +698,7 @@
     },
     {
       "id": "ser-portolan-maghreb",
-      "title": "Portolan Maghreb",
+      "title": "Maghreb",
       "subtitle": "",
       "kind": "standalone",
       "description": "Revierführer für die Mittelmeerküste Nordafrikas: Tunesien und Libyen, Marokko und Algerien.",
@@ -709,7 +709,7 @@
     },
     {
       "id": "ser-portolan-spanien-gibraltar",
-      "title": "Portolan Spanien und Gibraltar",
+      "title": "Spanien und Gibraltar",
       "subtitle": "",
       "kind": "standalone",
       "description": "Revierführer für Spanien und Gibraltar: Balearen, Spaniens Ostküste, Costa del Sol und Straße von Gibraltar.",
@@ -721,7 +721,7 @@
     },
     {
       "id": "ser-portolan-suedfrankreich-korsika",
-      "title": "Portolan Südfrankreich und Korsika",
+      "title": "Südfrankreich und Korsika",
       "subtitle": "",
       "kind": "standalone",
       "description": "Revierführer für die französische Mittelmeerküste und Korsika: Korsika und die Straße von Bonifacio, Côte d'Azur und Monaco, Provence und Golfe du Lion.",
@@ -733,7 +733,7 @@
     },
     {
       "id": "ser-portolan-tuerkei-zypern",
-      "title": "Portolan Türkei und Zypern",
+      "title": "Türkei und Zypern",
       "subtitle": "",
       "kind": "standalone",
       "description": "Revierführer für die türkische Küste und Zypern: Türkische Ägäis, Lykien mit türkischer Südküste und Zypern.",
