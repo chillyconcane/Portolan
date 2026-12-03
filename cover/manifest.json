@@ -1,0 +1,24 @@
+{
+  "book_branch": "buch/costa-del-sol",
+  "status": "approved-design-draft",
+  "print_ready": false,
+  "native_front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "full_preview": "cover/umschlag-vorschau.png",
+  "master": "SVG files contain editable text; embedded logo remains raster",
+  "media_source": "site/portolan-media/assets/costa-del-sol on main",
+  "approval": "quellen/gebietsskizze-20261204/bildfreigabe.json",
+  "references": [
+    {
+      "id": "ref-img-gebietsskizze-costa-del-sol-skizzenstil-2026-12",
+      "file": "reference-images/ref-img-gebietsskizze-costa-del-sol-skizzenstil-2026-12.png",
+      "sha256": "cc3b6c7765c54773902a926eaa795bb9e7c7397d00241ec4b62fef8cac2d2343"
+    },
+    {
+      "id": "ref-img-cover-costa-del-sol-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-costa-del-sol-portolan-2026-12-04.png",
+      "sha256": "0e00b9d3df9324ae0118300a88cbb129bbce198c95cb68439455f07a3eb7bcde"
+    }
+  ]
+}
