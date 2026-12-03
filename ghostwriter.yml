@@ -214,6 +214,7 @@ structure:
       path: chapters/06-von-la-ciotat-bis-cap-sicie/sections/03-sanary-sur-mer-und-le-brusc.md
 
 public:
+  show: true
   site: true
   search: true
   feedback: "off"
