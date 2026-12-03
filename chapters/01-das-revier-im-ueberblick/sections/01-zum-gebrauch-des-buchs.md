@@ -33,6 +33,15 @@ Dieses erste Kapitel fasst zusammen, was für das ganze Revier gilt: Wind, Strö
 
 ### Grundlage und Stand
 
+
+Für die griechische Westküste und den Golf von Korinth ist die jüngere Fassung von Pub. 132 als Abgleichsquelle verfügbar.
+
+Vorliegende Abgleichsausgabe:
+- NGA, Pub. 132, *Sailing Directions (Enroute) Eastern Mediterranean*, 16. Auflage 2020, berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024 [@src-nga-pub132-2020-stand2024, Preface, S. II].
+
+Die bisherigen Einzelangaben sind damit noch nicht vollständig neu geprüft. Ältere Fundstellen und der Vermerk „Stand 2011“ behalten ihre Bedeutung, bis die betreffende Angabe mit neuerer Quelle abgeglichen ist. Die hier verwendete *List of Lights*, Pub. 113, bleibt die Ausgabe 2011.
+
+**Bisherige Textgrundlage:**
 Ausgangspunkt ist das amtliche US-Seehandbuch Pub. 132, Sailing Directions (Enroute) Eastern Mediterranean, mit den Sektoren 7 und 8, dazu die Leuchtfeuerangaben aus dem US-Leuchtfeuerverzeichnis Pub. 113 [@src-nga-pub132-2011; @src-nga-pub113-2011]. Beide Werke haben den Stand 2011, sind gemeinfrei und für die Berufsschifffahrt geschrieben. Liegeplätze für Fähren und Tanker, Lotsenpflichten für Handelsschiffe und ähnliche Angaben fehlen hier deshalb weitgehend; was für Yachten zählt, wird aus weiteren, jeweils genannten Quellen ergänzt.
 
 Seit 2011 hat sich im Ionischen Meer viel verändert: Neue Marinas sind entstanden, Häfen wurden umgebaut, Gebühren und Vorschriften haben sich geändert. Für dieses Buch gilt deshalb:
