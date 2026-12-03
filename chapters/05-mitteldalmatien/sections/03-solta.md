@@ -50,7 +50,7 @@ Der Šoltanski kanal (43°25'N, 16°10'E) zwischen Šolta und Veli Drvenik wird 
 - Der Scirocco weht meist quer zum Kanal, wird aber manchmal in die Einfahrten abgelenkt. Er kann den nach Westen setzenden Ebbstrom auf 2 kn verstärken und Wirbel erzeugen.
 - Die Ströme sind überwiegend Gezeitenströme, aber stark vom Wind beeinflusst.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 10.27 bis 10.29.
 - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Šolta, Maslinica, Stomorska), total-croatia-sailing, onboardonline, yachtscroatia, yacht.de.
