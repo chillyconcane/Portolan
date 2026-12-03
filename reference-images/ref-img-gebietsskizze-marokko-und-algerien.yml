@@ -1,0 +1,17 @@
+id: ref-img-gebietsskizze-marokko-und-algerien
+file: ref-img-gebietsskizze-marokko-und-algerien.png
+caption: Gebietsskizze Marokko und Algerien
+description: 'Übersicht des vom Band behandelten Reviers mit fünf nummerierten Orten: Tanger, Al Hoceïma, Oran, Alger, Annaba. Küstengeometrie vereinfacht; keine Seekarte, nicht zur Navigation.'
+purpose: Gebietsskizze des Bands; Quellen und SVG unter quellen/gebietsskizze-band/.
+roles:
+- book_image
+status: stored
+origin: licensed
+license: 'Kartendaten © OpenStreetMap-Mitwirkende, ODbL 1.0; https://www.openstreetmap.org/copyright. Küste: OSM land polygons, Stand 02.12.2026 23:00 UTC. Orte: Overpass, 03.12.2026. Gestaltung Peter Löffler.'
+consent: ''
+created_at: '2026-12-03T12:39:14+00:00'
+links:
+- kind: project
+  id: buch/marokko-und-algerien
+width_px: 1800
+height_px: 1440
