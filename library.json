@@ -136,15 +136,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 0,
-        "other": 1
-      },
-      "updated_at": "2026-12-03T21:12:43+01:00",
-      "last_commit": "Abschnitt 1.4 in Costa del Sol überarbeitet",
+      "updated_at": "2026-12-04T00:33:47+01:00",
+      "last_commit": "Merge pull request #278 from chillyconcane/ghostwriter/buch/costa-del-sol-medien20261204",
       "editions": [],
       "last_edition": null,
       "series": "ser-portolan-spanien-gibraltar",
@@ -174,14 +167,14 @@
       "auto_merge": false,
       "pending": 2,
       "open_pulls": {
-        "total": 2,
+        "total": 1,
         "changes": 1,
         "chat": 0,
         "claude": 0,
-        "other": 1
+        "other": 0
       },
-      "updated_at": "2026-12-03T21:13:11+01:00",
-      "last_commit": "Abschnitt 1.6 in Côte d'Azur überarbeitet",
+      "updated_at": "2026-12-04T00:33:50+01:00",
+      "last_commit": "Merge pull request #279 from chillyconcane/ghostwriter/buch/cote-d-azur-medien20261204",
       "editions": [],
       "last_edition": null,
       "series": "ser-portolan-suedfrankreich-korsika",
@@ -210,6 +203,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-03T20:05:23Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -240,6 +240,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-03T20:05:36Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
