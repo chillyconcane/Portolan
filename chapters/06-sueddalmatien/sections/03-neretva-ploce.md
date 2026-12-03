@@ -46,7 +46,7 @@ Die Neretva führt Lastkähne und kleine Fahrzeuge zu den Orten an ihren Ufern. 
 
 [QUELLE PRÜFEN: heutige Tiefe über der Barre der Neretva]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 10.17 und 10.18.
 - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Ploče), my-sea, PredictWind.
