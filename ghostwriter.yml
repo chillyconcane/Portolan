@@ -95,3 +95,4 @@ public:
   site: true
   search: true
   feedback: "off"
+  theme: revier
