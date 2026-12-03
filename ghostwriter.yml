@@ -243,6 +243,7 @@ structure:
       path: chapters/07-costa-brava/sections/05-cadaques-cap-de-creus-und-portbou.md
 
 public:
+  show: true
   site: true
   search: true
   feedback: "off"
