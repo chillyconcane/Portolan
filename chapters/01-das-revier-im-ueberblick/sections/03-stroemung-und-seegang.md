@@ -35,7 +35,7 @@ Stärker wirkt der Wind. In Nizza kann er den Wasserstand um 0,3 bis 0,6 m versc
 
 Vor der französischen Mittelmeerküste setzt der Strom nach der Vorlage im Allgemeinen nach West und Südwest. Er ist schwach und wird meist vom windgetriebenen Oberflächenstrom überlagert. Bei Toulon läuft der Strom unregelmäßig und folgt dem Wind. Ein Schiff, das 1,1 sm westnordwestlich der Pointe Bataignier bei Cannes ankerte, meldete 1998 einen westwärts setzenden Strom von 2 kn (Stand 2011).
 
-[QUELLE PRÜFEN: Ligurischer Strom vor der Côte d’Azur, mittlere Geschwindigkeit und Lage der Stromachse]
+Ozeanographische Messungen beschreiben die Strömung genauer. Der Nordstrom (Liguro-Provenzalischer Strom) bildet sich im Ligurischen Meer und läuft vor der Riviera und der Provence nach Südwest. Im Ligurischen Meer erreicht er im Mittel mehr als 0,3 m/s, gut 0,5 kn; nach Westen wird er schwächer. Er ist 30 bis 50 km breit und hält sich etwa 35 bis 40 km vor der Küste; vor Toulon lag sein Kern bei einer Messung im Dezember 2011 rund 25 km vor Land. Im Winter ist er stärker, schmaler und näher an der Küste, im Sommer schwächer und breiter; am kräftigsten ist er von Februar bis April. Starker Nordwestwind über mehrere Tage schwächt ihn deutlich ab.
 
 ### Seegang und Schwell
 
@@ -48,8 +48,11 @@ Viele Häfen der Côte d’Azur liegen zum Meer hin offen und reagieren auf Schw
 
 (Alle Angaben Stand 2011.)
 
-[QUELLE PRÜFEN: Seegang bei Mistral im Bereich der Îles d’Hyères und vor dem Cap Camarat; Wellenhöhen bei Ostwetterlagen; aktuelle Seegangsvorhersagen]
+Wellenhöhen bei Mistral im Bereich der Îles d’Hyères und vor dem Cap Camarat und bei Ostwetterlagen an der Côte d’Azur sind nicht ermittelt. Die aktuelle Seegangsvorhersage enthalten die Bulletins von Météo-France (siehe Abschnitt 1.4).
 
 ### Quellen
 
 - NGA, Pub. 131 (2011), Sektor 9: 9.1 (Tides—Currents), 9.37 (Toulon, Tides—Currents), 9.52 (Saint-Raphaël), 9.57 (Rade de Cannes, Winds—Weather und Tides—Currents), 9.58 (Îles de Lérins), 9.63 (Antibes), 9.66 (Nizza), 9.71 (Monaco).
+- Recherche 3.12.2026 (Lauf run-002):
+  - Carret u. a.: Northern Current, Ocean Science 15, 269–290 (2019). https://os.copernicus.org/articles/15/269/2019/os-15-269-2019.pdf, abgerufen 3.12.2026.
+  - Berta u. a.: Northern Current, Ocean Science 14, 689–710 (2018). https://os.copernicus.org/articles/14/689/2018/os-14-689-2018.pdf, abgerufen 3.12.2026.

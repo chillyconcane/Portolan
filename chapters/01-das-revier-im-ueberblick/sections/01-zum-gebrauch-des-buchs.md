@@ -40,7 +40,7 @@ Beide Werke schreiben für Handelsschiffe. Die vielen Yachthäfen der Côte d’
 
 ### Wie aktuell die Angaben sind
 
-Die Vorlagen sind von 2011. Hafenanlagen, Liegeplatzregeln, Funkkanäle und Schutzgebiete haben sich seither an vielen Stellen geändert. Angaben, die allein aus den Vorlagen stammen, sind mit „Stand 2011“ gekennzeichnet. Ein Vermerk „QUELLE PRÜFEN“ zeigt an, dass ein Punkt noch mit einer aktuellen Quelle abgeglichen werden muss.
+Die Vorlagen sind von 2011. Hafenanlagen, Liegeplatzregeln, Funkkanäle und Schutzgebiete haben sich seither an vielen Stellen geändert. Angaben, die allein aus den Vorlagen stammen, sind mit „Stand 2011“ gekennzeichnet. Neuere Angaben stammen aus einer Recherche vom Dezember 2026 und nennen Quelle und Stand. Was sich dabei nicht belegen ließ, ist als „nicht ermittelt“ gekennzeichnet.
 
 ### Namen
 
