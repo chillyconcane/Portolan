@@ -5,7 +5,7 @@ description: 'Übersicht des vom Band behandelten Reviers mit fünf nummerierten
 purpose: Gebietsskizze des Bands; Quellen und SVG unter quellen/gebietsskizze-band/.
 roles:
 - book_image
-status: stored
+status: approved
 origin: licensed
 license: 'Kartendaten © OpenStreetMap-Mitwirkende, ODbL 1.0; https://www.openstreetmap.org/copyright. Küste: OSM land polygons, Stand 02.12.2026 23:00 UTC. Orte: Overpass, 03.12.2026. Gestaltung Peter Löffler.'
 consent: ''
