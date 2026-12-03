@@ -1,0 +1,24 @@
+{
+  "book_branch": "buch/aegypten-und-levante",
+  "status": "approved-design-draft",
+  "print_ready": false,
+  "native_front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "full_preview": "cover/umschlag-vorschau.png",
+  "master": "SVG files contain editable text; embedded logo remains raster",
+  "media_source": "site/portolan-media/assets/aegypten-und-levante on main",
+  "approval": "quellen/gebietsskizze-20261204/bildfreigabe.json",
+  "references": [
+    {
+      "id": "ref-img-gebietsskizze-aegypten-und-levante-skizzenstil-2",
+      "file": "reference-images/ref-img-gebietsskizze-aegypten-und-levante-skizzenstil-2.png",
+      "sha256": "f7d543d9c2593d2b18f7a7d528e6ac927fc75753b4c9dc70fa60b7d37acbd810"
+    },
+    {
+      "id": "ref-img-cover-aegypten-und-levante-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-aegypten-und-levante-portolan-2026-12-04.png",
+      "sha256": "3ddebb150cb0d927de7591e0400cf76b3ad7d3f97795f4c1c3aa2182500fb330"
+    }
+  ]
+}
