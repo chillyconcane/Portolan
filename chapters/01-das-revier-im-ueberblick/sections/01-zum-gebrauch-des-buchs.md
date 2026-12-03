@@ -31,16 +31,16 @@ Kapitel 1 bündelt, was für das ganze Revier gilt. Die Kapitel 2 bis 4 behandel
 
 ### Grundlage und Stand
 
-
 Für die tunesische Küste liegt Pub. 131 in neuerer Ausgabe vor; den Abgleich der libyschen Küste ermöglicht die jüngere Fassung von Pub. 132.
 
 Vorliegende Abgleichsausgaben:
 - NGA, Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, berichtigt bis 5. Juli 2025 [@src-nga-pub131-2025, Preface, S. II].
 - NGA, Pub. 132, *Sailing Directions (Enroute) Eastern Mediterranean*, 16. Auflage 2020, berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024 [@src-nga-pub132-2020-stand2024, Preface, S. II].
 
-Die bisherigen Einzelangaben sind damit noch nicht vollständig neu geprüft. Ältere Fundstellen und der Vermerk „Stand 2011“ behalten ihre Bedeutung, bis die betreffende Angabe mit neuerer Quelle abgeglichen ist. Die hier verwendete *List of Lights*, Pub. 113, bleibt die Ausgabe 2011.
+**Bearbeitungsstand:** Die neueren Ausgaben stehen zum Abgleich bereit; die Einzelangaben sind noch nicht vollständig neu geprüft. „Stand 2011“ bezeichnet weiterhin ältere, nicht neu bestätigte Angaben. Das Leuchtfeuerverzeichnis Pub. 113 wird in der Ausgabe 2011 verwendet.
 
 **Bisherige Textgrundlage:**
+
 Das Gerüst liefern drei Werke der US-amerikanischen National Geospatial-Intelligence Agency (NGA), alle aus dem Jahr 2011:
 
 - Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 15. Auflage, Berichtigungsstand 4. Juni 2011. Daraus stammen die Angaben zur tunesischen Küste (Sektor 7, Ostteil ab Cap Roux, und Sektor 8).
@@ -71,7 +71,7 @@ Leuchtfeuer werden nur genannt, wo sie für die Ansteuerung zählen; Kennungen, 
 
 Das Buch ist eine Planungshilfe. Es ersetzt weder amtliche Seekarten noch Leuchtfeuerverzeichnisse, Nachrichten für Seefahrer, Reisewarnungen oder die Anweisungen der Hafenbehörden. Schon die Vorlage warnt, dass schwimmende Seezeichen nie ganz genau auf ihrer Kartenposition liegen und eine Ortsbestimmung nicht auf eine einzelne Tonne gestützt werden soll. Vor dem Törn sind die aktuellen amtlichen Unterlagen zu beschaffen; die Verantwortung für Schiff und Besatzung trägt der Skipper.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131, Sailing Directions (Enroute) Western Mediterranean, 15. Aufl. 2011
 - NGA, Pub. 132, Sailing Directions (Enroute) Eastern Mediterranean, 13. Aufl. 2011
