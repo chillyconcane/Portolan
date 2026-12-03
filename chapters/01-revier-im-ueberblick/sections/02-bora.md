@@ -25,7 +25,7 @@ Werden in separaten Laufdateien dokumentiert.
 
 ## Manuskript
 
-Die Bora ist ein kalter, trockener Fallwind aus Nordost bis Nord. Sie weht mit großer Stärke vor allem in der kühlen Jahreszeit, im Herbst und Winter; im Sommer ist sie seltener und meist schwächer. Sie ist auf beiden Seiten der Adria zu spüren und am heftigsten dort, wo Gebirge steil zur Küste abfallen. In Norddalmatien hält eine Borawetterlage oft zwei bis drei Tage an (Stand 2011).
+Besonders heftig trifft die Bora jene Küstenabschnitte, an denen das Gebirge steil zum Meer abfällt. Dieser kalte, trockene Fallwind kommt aus Nordost bis Nord und ist an beiden Seiten der Adria zu spüren. Im Herbst und Winter erreicht er große Stärke; im Sommer tritt er seltener auf und bleibt meist schwächer. Eine Borawetterlage dauert in Norddalmatien oft zwei bis drei Tage (Stand 2011).
 
 ### Vorzeichen
 
@@ -49,7 +49,7 @@ Eine Bora kündigt sich auch im Barometer an: Häufig geht ihr Scirocco voraus, 
 
 Buchten am Fuß der Gebirge bieten keinen sicheren Schutz, weil die Böen von oben einfallen (yacht.de, 2026). Wer im Kvarner, im Velebitkanal oder unter der Küste zwischen Omiš und Makarska unterwegs ist, läuft bei angekündigter Bora rechtzeitig einen sicheren Hafen an (SeaHelp, 2021). Welche Häfen und Buchten bei Bora Schutz bieten, steht bei den einzelnen Revieren.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 9.1, 10.1 und 11.1, Winds—Weather.
 - DHMZ, Warnungen: https://meteo.hr/naslovnica-upozorenja.php?lang=en, abgerufen 1.12.2026.
