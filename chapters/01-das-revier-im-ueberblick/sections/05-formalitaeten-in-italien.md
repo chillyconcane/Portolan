@@ -25,7 +25,7 @@ Werden in separaten Laufdateien dokumentiert.
 
 ## Manuskript
 
-Über Einreise, Papiere und Gebühren für Sportboote sagt die Vorlage nichts. Sie regelt nur, was Handelsschiffe betrifft, etwa die Meldepflicht für Tanker vor den italienischen Hoheitsgewässern oder die Lotsenpflicht in der Straße von Messina für große Schiffe. Die folgenden Angaben stammen aus Seglerdiensten, Automobilclubs und Veröffentlichungen der Behörden (Stand Dezember 2026).
+Schiffspapiere, Einreise und Gebühren für Sportboote müssen aus anderen Quellen als der Vorlage ermittelt werden. Dort stehen Vorschriften der Handelsschifffahrt, etwa die Tankermeldung vor italienischen Hoheitsgewässern und die Lotsenpflicht für große Schiffe in der Straße von Messina. Der folgende Überblick stützt sich auf Seglerdienste, Automobilclubs und Behördenveröffentlichungen (Stand Dezember 2026).
 
 ### Behörden
 
@@ -53,7 +53,7 @@ Italien gehört zur EU und zum Schengen-Raum. Eine Yacht unter EU-Flagge mit EU-
 
 Eine jährliche Abgabe für ausländische Sportboote war in den Quellen nicht zu finden; die italienische Luxussteuer auf Boote betrifft nur Eigner mit Wohnsitz in Italien (ÖAMTC). Die Liegegebühren in staatlichen Häfen waren nicht gesammelt zu ermitteln; sie legt die jeweilige Hafenbehörde fest.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), 13.1 (Regulations), 13.77 (Pilotage Stretto di Messina).
 - RYA: Italy, country specific advice (aktualisiert 27.10.2025). https://www.rya.org.uk/boating-abroad/country-specific-advice/italy/, abgerufen 3.12.2026.
