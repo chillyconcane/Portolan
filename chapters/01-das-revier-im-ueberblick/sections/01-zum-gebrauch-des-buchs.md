@@ -25,11 +25,20 @@ Werden in separaten Laufdateien dokumentiert.
 
 ## Manuskript
 
-Dieser Band führt einmal um Korsika herum, im Uhrzeigersinn. Er setzt an der Nordspitze des Cap Corse an, folgt der Ostseite der Halbinsel nach Bastia und der flachen Ostküste nach Süden bis Porto-Vecchio. Danach kommen Bonifacio und die Straße von Bonifacio, die Westküste mit den Golfen von Valinco, Ajaccio, Sagone und Porto und zuletzt die Balagne mit Calvi, L’Île-Rousse und Saint-Florent. Kapitel 1 enthält, was für die ganze Insel gilt. Die Kapitel 2 bis 6 nehmen sich je ein Küstenstück vor.
+Dieser Band führt einmal um Korsika herum, im Uhrzeigersinn. Er setzt an der Nordspitze des Cap Corse an, folgt der Ostseite der Halbinsel nach Bastia und der flachen Ostküste nach Süden bis Porto-Vecchio. Danach kommen Bonifacio und die Straße von Bonifacio, die Westküste mit den Golfen von Valinco, Ajaccio, Sagone und Porto und zuletzt die Balagne mit Calvi, L’Île-Rousse und Saint-Florent. Die Kapitel 2 bis 6 nehmen sich je ein Küstenstück vor.
 
 Die Südseite der Straße von Bonifacio mit dem Archipel von La Maddalena gehört zu Sardinien und steht im Band Sardinien der Serie Portolan Italien und Malta. Hier kommt sie nur vor, soweit sie für die Durchfahrt der Straße wichtig ist.
 
 ### Vorlagen und ihr Alter
+
+Für Korsika und die Straße von Bonifacio steht eine jüngere Ausgabe von Pub. 131 zur Verfügung.
+
+Vorliegende Abgleichsausgabe:
+- NGA, Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, berichtigt bis 5. Juli 2025 [@src-nga-pub131-2025, Preface, S. II].
+
+**Bearbeitungsstand:** Die neueren Ausgaben stehen zum Abgleich bereit; die Einzelangaben sind noch nicht vollständig neu geprüft. „Stand 2011“ bezeichnet weiterhin ältere, nicht neu bestätigte Angaben. Das Leuchtfeuerverzeichnis Pub. 113 wird in der Ausgabe 2011 verwendet.
+
+**Bisherige Textgrundlage:**
 
 Den Rahmen liefern zwei Werke der US-amerikanischen National Geospatial-Intelligence Agency (NGA), beide aus dem Jahr 2011:
 
@@ -57,7 +66,7 @@ Korsika ist zweisprachig beschildert. Ortsnamen stehen in der amtlichen französ
 
 Das Buch nennt nur die wichtigsten Leuchtfeuer und keine Sektorgrenzen. Für die Navigation gelten die amtlichen französischen Seekarten, das aktuelle Leuchtfeuerverzeichnis, die Nachrichten für Seefahrer und die Bekanntmachungen der Hafen- und Seebehörden. Wer einen Törn plant, besorgt sich diese Unterlagen in der aktuellen Fassung. Die Verantwortung an Bord trägt der Skipper.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), Sektor 11, Plan und 11.1.
 - NGA, Pub. 113 (2011), Titel und Einführung.
