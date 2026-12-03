@@ -272,3 +272,16 @@ ai_disclosure:
 # Quellenverzeichnis (#789): Zitate [@src-…] im Manuskript werden im Buchsatz zu Fußnoten
 sources:
   enabled: true
+
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
+  background: '#F6F7FC'
+  text_color: '#20283B'
+  spine_direction: down
+  back_blurb_position: bottom
+  panel_backgrounds:
+    front: '#F6F7FC'
+    spine: '#F6F7FC'
+    back: '#F6F7FC'
