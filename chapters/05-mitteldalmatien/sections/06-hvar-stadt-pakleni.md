@@ -56,7 +56,7 @@ Die Luka Hvar (43°10'N, 16°27'E), der einzige nennenswerte Hafen der Südküst
 
 [QUELLE PRÜFEN: Bojenfelder in den Pakleni otoci und ihre Gebühren]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 10.21 und 10.22.
 - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Hvar), noonsite, PredictWind.
