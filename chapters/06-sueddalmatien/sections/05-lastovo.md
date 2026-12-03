@@ -61,7 +61,7 @@ Palagruža (42°24'N, 16°16'E), eine kroatische Insel 24 sm SSW von Sušac, ist
 
 [QUELLE PRÜFEN: Preise des laufenden Jahres; ob das 300-m-Fahrverbot vor der Südwestküste noch gilt]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 10.7 bis 10.9.
 - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Lastovo), Naturpark Lastovo, yachtscroatia, eNavtika, navily.
