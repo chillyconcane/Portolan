@@ -63,7 +63,7 @@ Die italienischen Übungs- und Schießgebiete, in denen die Marine regelmäßig 
 
 Zwischen Viareggio und Livorno liegen mehrere Wracks; Lage nach der Seekarte. Vor Capo Mortola an der französischen Grenze tritt in 14 m Tiefe eine Süßwasserquelle aus; sie ist durch eine Leuchttonne bezeichnet.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), 10.1 (Caution), 10.2 (Capo Mortola), Golfo della Spezia (Caution, Signals), 10.35 (Wracks), 10.41 (Arcipelago Toscano), 10.55 (Montecristo), 10.57 (Giglio); Sektor 13: 13.11 (Schutzgebiet), Castiglione della Pescaia (Caution).
 - DPR vom 22.7.1996, Istituzione dell'Ente Parco nazionale dell'Arcipelago Toscano, Anlage A. https://www.mase.gov.it/sites/default/files/dpr_22_07_1996_pn_arctoscano.pdf, abgerufen 3.12.2026.
