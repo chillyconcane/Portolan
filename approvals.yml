@@ -1,5 +1,15 @@
-# Freigabe-Protokoll: jede erteilte oder zurückgenommene Freigabe als eigener
-# Eintrag (START.md, „Freigaben“). Nur anhängen, nie ändern oder löschen.
-#   kind: writing (Schreibfreigabe) | section (Abschnitt) | chapter (Kapitel)
-#   commit: Stand, den der Benutzer bestätigt hat (expected_head_sha)
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-zum-gebrauch-des-buchs
+  at: '2026-12-03T19:24:08+01:00'
+  by: ploeffler
+  commit: 254a28c4a4e7db7a20cc1a07d382b11fed9dfcca
+  action: granted
+  note: Im Chat ausdrücklich nur für den Ausgabenverweis in 1.1 erlaubt; Bevollmächtigung PR 133, Review 6170385640.
+- kind: writing
+  id: sec-01-01-zum-gebrauch-des-buchs
+  at: '2026-12-03T19:24:08+01:00'
+  by: ploeffler
+  commit: 254a28c4a4e7db7a20cc1a07d382b11fed9dfcca
+  action: revoked
+  note: Begrenzte Ausgabenverweis-Korrektur abgeschlossen; bisherige Schreibsperre wiederhergestellt. Keine Text- oder Kapitelfreigabe.

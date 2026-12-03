@@ -31,6 +31,15 @@ Die griechischen Inseln vor der Küste, vom Dodekanes bis Lesbos und Limnos, geh
 
 ### Grundlage und Stand
 
+
+Für die türkische Ägäisküste und die Dardanellenzufahrt ist eine jüngere Fassung von Pub. 132 verfügbar.
+
+Vorliegende Abgleichsausgabe:
+- NGA, Pub. 132, *Sailing Directions (Enroute) Eastern Mediterranean*, 16. Auflage 2020, berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024 [@src-nga-pub132-2020-stand2024, Preface, S. II].
+
+Die bisherigen Einzelangaben sind damit noch nicht vollständig neu geprüft. Ältere Fundstellen und der Vermerk „Stand 2011“ behalten ihre Bedeutung, bis die betreffende Angabe mit neuerer Quelle abgeglichen ist. Die hier verwendete *List of Lights*, Pub. 113, bleibt die Ausgabe 2011.
+
+**Bisherige Textgrundlage:**
 Ausgangspunkt ist das US-amerikanische Seehandbuch Pub. 132 der National Geospatial-Intelligence Agency (NGA), *Sailing Directions (Enroute) Eastern Mediterranean*, 13. Auflage 2011, mit den Sektoren 18 (türkischer Teil), 19 und 20. Ergänzend dient die *List of Lights* Pub. 113 derselben Behörde, ebenfalls Ausgabe 2011. Beide Werke richten sich an die Berufsschifffahrt. Kleine Häfen, Marinas und Ankerbuchten kommen dort selten oder nur am Rand vor und werden aus weiteren Quellen ergänzt.
 
 Seit 2011 hat sich an der türkischen Küste viel verändert, vor allem bei Marinas, Vorschriften und Funkdiensten. Angaben, die allein auf der Vorlage beruhen und noch nicht durch eine neuere Quelle bestätigt sind, tragen den Vermerk „Stand 2011“. Neuere Angaben aus der Nachrecherche tragen Quelle und Stand; was sich nicht belegen ließ, ist als „nicht ermittelt“ gekennzeichnet.
