@@ -1,0 +1,24 @@
+{
+  "book_branch": "buch/marokko-und-algerien",
+  "status": "approved-design-draft",
+  "print_ready": false,
+  "native_front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "full_preview": "cover/umschlag-vorschau.png",
+  "master": "SVG files contain editable text; embedded logo remains raster",
+  "media_source": "site/portolan-media/assets/marokko-und-algerien on main",
+  "approval": "quellen/gebietsskizze-20261204/bildfreigabe.json",
+  "references": [
+    {
+      "id": "ref-img-gebietsskizze-marokko-und-algerien-skizzenstil-2",
+      "file": "reference-images/ref-img-gebietsskizze-marokko-und-algerien-skizzenstil-2.png",
+      "sha256": "f4a3345ffeaeebc7aa1e25698dfd67f0384c4852114271968fd67a4733fb960a"
+    },
+    {
+      "id": "ref-img-cover-marokko-und-algerien-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-marokko-und-algerien-portolan-2026-12-04.png",
+      "sha256": "d88662e52b8eb971b348e4bda864d98a25b4df2718bb98ac4ed243768cf2d79c"
+    }
+  ]
+}
