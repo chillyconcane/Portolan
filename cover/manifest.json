@@ -1,0 +1,24 @@
+{
+  "book_branch": "buch/tunesien-und-libyen",
+  "status": "approved-design-draft",
+  "print_ready": false,
+  "native_front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "full_preview": "cover/umschlag-vorschau.png",
+  "master": "SVG files contain editable text; embedded logo remains raster",
+  "media_source": "site/portolan-media/assets/tunesien-und-libyen on main",
+  "approval": "quellen/gebietsskizze-20261204/bildfreigabe.json",
+  "references": [
+    {
+      "id": "ref-img-gebietsskizze-tunesien-und-libyen-skizzenstil-20",
+      "file": "reference-images/ref-img-gebietsskizze-tunesien-und-libyen-skizzenstil-20.png",
+      "sha256": "470401d646c052e9085a952bd6c10a7946631876e703f3e61c8871b6f9b3d0db"
+    },
+    {
+      "id": "ref-img-cover-tunesien-und-libyen-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-tunesien-und-libyen-portolan-2026-12-04.png",
+      "sha256": "d6b710eeccff9ac7b02b375c886d7313d42f5a039f570777b374da7206de7a1b"
+    }
+  ]
+}
