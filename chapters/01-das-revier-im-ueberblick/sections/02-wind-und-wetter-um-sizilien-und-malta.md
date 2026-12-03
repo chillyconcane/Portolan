@@ -51,12 +51,14 @@ Im Winter herrschen in der Meerenge Winde aus N und NE vor; liegt auf den Bergen
 
 Der Gregale, maltesisch Grigal, ein kräftiger Nordost, baut vor der Einfahrt in den Grand Harbour von Valletta grobe See und Dünung auf; das Einlaufen kann dann gefährlich werden. Für Marsala und Catania warnt die Vorlage vor dem Einlaufen bei Sturm aus SE (Stand 2011).
 
-[QUELLE PRÜFEN: Häufigkeit von Scirocco und Mistral-Ausläufern in der Straße von Sizilien und um Malta; die Vorlage nennt diese Winde nur für einzelne Häfen]
+Wie oft Scirocco oder Ausläufer des Mistrals die Straße von Sizilien und Malta erreichen, ließ sich in den zugänglichen Quellen nicht beziffern. Starke Mistrallagen bauen an der Nordküste Siziliens 5 bis 6 m hohe See auf (ilmeteo.net, 2019). Beim Sturm vom November 2022 maß die Wellenboje vor Mazara del Vallo eine signifikante Wellenhöhe von 3,7 m aus Südwest (ISPRA, 2022).
 
 ### Nebel und Sicht
 
-Südostwind bringt an der Küste häufig Dunst. Nebel ist im Revier selten und meist auf die Morgenstunden beschränkt. [QUELLE PRÜFEN: Nebelhäufigkeit für Sizilien; die Vorlage macht dazu nur Angaben für einzelne Häfen]
+Südostwind bringt an der Küste häufig Dunst. Nebel ist im Revier selten und meist auf die Morgenstunden beschränkt. Zahlen zur Häufigkeit von Nebel auf Sizilien waren nicht zu ermitteln.
 
 ### Quellen
 
 - NGA, Pub. 131 (2011), 15.1 (Winds—Weather), 15.41 (Stretto di Messina), Sektor 14 (Valletta, Marsala), Sektor 15 (Catania).
+- Meteored (ilmeteo.net): Il maestrale, l'impetuoso vento che esce dalla valle del Rodano (14.8.2019). https://www.ilmeteo.net/notizie/divulgazione/maestrale-vento-impetuoso-valle-rodano-come-si-forma.html, abgerufen 3.12.2026.
+- ISPRA: Forti mareggiate sul Tirreno e il canale di Sicilia (22.11.2022). https://www.isprambiente.gov.it/it/archivio/notizie-e-novita-normative/notizie-ispra/2022/11/forti-mareggiate-sul-tirreno-e-il-canale-di-sicilia, abgerufen 3.12.2026.
