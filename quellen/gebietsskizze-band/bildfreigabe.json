@@ -1,0 +1,16 @@
+{
+  "image_id": "ref-img-gebietsskizze-provence-und-golfe-du-lion",
+  "image_sha256": "2a449968441e66748d094833334d121f35e55e792f60c1ca36d63645e7ba4944",
+  "book_branch": "buch/provence-und-golfe-du-lion",
+  "status": "approved",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "approved_at": "2026-12-03T14:11:56+01:00",
+  "reviewed_book_commit": "b108ccebbcc8c5d5604c0ed16db04d9254dd94ac",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170383796
+  },
+  "owner_review_url": "https://github.com/chillyconcane/Portolan/pull/133#pullrequestreview-6170383796",
+  "confirmation": "Ausdrückliche Bildfreigabe des Benutzers für die 21 Gebietsskizzen; nach Prüfung der Bevollmächtigungen erneuert: dann geht das jetzt."
+}

@@ -20,7 +20,7 @@ Abfragen (vor Auswahl des bandspezifischen Ausschnitts):
 ```
 
 `kuestenlinien.geojson` enthält die vereinfachten OSM-Landpolygone im Kartenrahmen, zugeschnitten und mit der Datensatz-Nummer des Ursprungspakets; `orte.json` die ausgewählten OSM-Originalobjekte samt IDs, Namen und Koordinaten. Ortsmarkierungen verwenden ausschließlich diese abgefragten Koordinaten.
-`gebietsskizze.svg` ist die Vektorquelle, `gebietsskizze.png` die Buchzuordnung als projektweites Bild (Rolle `book_image`, Zustand `stored`). Keine automatische Bildfreigabe und kein Manuskripteinbau.
+`gebietsskizze.svg` ist die Vektorquelle, `gebietsskizze.png` die Buchzuordnung als projektweites Bild (Rolle `book_image`, Zustand `approved`). Keine automatische Bildfreigabe und kein Manuskripteinbau.
 
 ## Lizenz und Grenzen
 
@@ -30,3 +30,7 @@ Gemeinschaftsdaten, nicht amtlich, möglicherweise unvollständig. Keine Tiefen,
 Zusätzliche kleinere Orte: Datenstand 2026-12-03T12:34:51Z; vollständige Abfrage in `kleinere-orte.overpassql`. Grundabfrage in `orte.overpassql`.
 
 Bildzuordnung: `reference-images/ref-img-gebietsskizze-provence-und-golfe-du-lion.yml`, Bilddatei `reference-images/ref-img-gebietsskizze-provence-und-golfe-du-lion.png`; Projektzuordnung `buch/provence-und-golfe-du-lion`. SHA-256 der PNG-Datei: `2a449968441e66748d094833334d121f35e55e792f60c1ca36d63645e7ba4944`.
+
+## Persönliche Bildfreigabe
+
+Die unveränderte Gebietsskizze wurde ausdrücklich freigegeben. Konto, Zeitpunkt, Bildprüfsumme, geprüfter Buchstand und persönlich verifizierter Bevollmächtigungsnachweis sind in `bildfreigabe.json` dokumentiert. Dies ist keine Manuskriptplatzierung und kein persönlicher Inhaltsnachweis für eine veröffentlichbare Auflage.
