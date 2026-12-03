@@ -20,7 +20,7 @@ Abfragen (vor Auswahl des bandspezifischen Ausschnitts):
 ```
 
 `kuestenlinien.geojson` enthält die vereinfachten OSM-Landpolygone im Kartenrahmen, zugeschnitten und mit der Datensatz-Nummer des Ursprungspakets; `orte.json` die ausgewählten OSM-Originalobjekte samt IDs, Namen und Koordinaten. Ortsmarkierungen verwenden ausschließlich diese abgefragten Koordinaten.
-`gebietsskizze.svg` ist die Vektorquelle, `gebietsskizze.png` die Buchzuordnung als projektweites Bild (Rolle `book_image`, Zustand `stored`). Keine automatische Bildfreigabe und kein Manuskripteinbau.
+`gebietsskizze.svg` ist die Vektorquelle, `gebietsskizze.png` die Buchzuordnung als projektweites Bild (Rolle `book_image`, Zustand `approved`). Keine automatische Bildfreigabe und kein Manuskripteinbau.
 
 ## Lizenz und Grenzen
 
@@ -30,3 +30,7 @@ Gemeinschaftsdaten, nicht amtlich, möglicherweise unvollständig. Keine Tiefen,
 Zusätzliche kleinere Orte: Datenstand 2026-12-03T12:34:51Z; vollständige Abfrage in `kleinere-orte.overpassql`. Grundabfrage in `orte.overpassql`.
 
 Bildzuordnung: `reference-images/ref-img-gebietsskizze-aegypten-und-levante.yml`, Bilddatei `reference-images/ref-img-gebietsskizze-aegypten-und-levante.png`; Projektzuordnung `buch/aegypten-und-levante`. SHA-256 der PNG-Datei: `1916430fad5af5b734e9255bdde047a6a17de5264087b871fe8636241a535cdc`.
+
+## Persönliche Bildfreigabe
+
+Die unveränderte Gebietsskizze wurde ausdrücklich freigegeben. Konto, Zeitpunkt, Bildprüfsumme, geprüfter Buchstand und persönlich verifizierter Bevollmächtigungsnachweis sind in `bildfreigabe.json` dokumentiert. Dies ist keine Manuskriptplatzierung und kein persönlicher Inhaltsnachweis für eine veröffentlichbare Auflage.
