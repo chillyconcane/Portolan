@@ -58,7 +58,7 @@ Bei Westwind laufen Wind und Strom gemeinsam nach Osten. Wer gegen den Wind nach
 
 (Alle Angaben Stand 2011.)
 
-[QUELLE PRÜFEN: typische Wellenhöhen bei Mistral und Libeccio an der Westküste und in der Straße von Bonifacio; aktuelle Seegangsvorhersage für Korsika]
+Typische Wellenhöhen bei Mistral und Libeccio an der Westküste und in der Straße von Bonifacio sind nicht ermittelt. Die aktuelle Seegangsvorhersage enthalten die Bulletins von Météo-France für Korsika und die Seegebiete Corse und Maddalena (siehe Abschnitt 1.4).
 
 ### Quellen
 
