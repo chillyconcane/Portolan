@@ -33,7 +33,7 @@ Die spanische Festlandküste ist nicht Teil dieses Bands. Sie steht in den Bänd
 
 Ausgangspunkt ist das US-amerikanische Seehandbuch Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 15. Auflage 2011, herausgegeben von der National Geospatial-Intelligence Agency (NGA); die Balearen stehen dort in Sektor 4. Für Leuchtfeuer dient das Leuchtfeuerverzeichnis Pub. 113 derselben Behörde, Ausgabe 2011. Beide Werke richten sich an die Berufsschifffahrt. Marinas, Bojenfelder und kleine Calas erwähnen sie kaum; was dazu im Buch steht, beruht auf weiterer Recherche, die im jeweiligen Abschnitt belegt ist.
 
-Seit 2011 hat sich auf den Balearen viel geändert, vor allem bei Liegeplätzen, Ankerregeln und Schutzgebieten. Solche Angaben werden nachrecherchiert und mit Quelle und Stand belegt. Was allein aus der Vorlage kommt und noch nicht bestätigt ist, trägt den Vermerk „Stand 2011“; offene Punkte sind mit [QUELLE PRÜFEN] markiert.
+Seit 2011 hat sich auf den Balearen viel geändert, vor allem bei Liegeplätzen, Ankerregeln und Schutzgebieten. Solche Angaben werden nachrecherchiert und mit Quelle und Stand belegt. Was allein aus der Vorlage kommt und noch nicht bestätigt ist, trägt den Vermerk „Stand 2011“. Ließ sich eine Angabe bei der Nachrecherche im Dezember 2026 weder in amtlichen noch in anderen aktuellen Quellen belegen, steht im Text „nicht ermittelt“.
 
 ### Einheiten und Richtungen
 
