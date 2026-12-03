@@ -57,7 +57,7 @@ Eine Leitung quert das Westende des Mljetski kanal.
 - **Lovište** an der Nordwestspitze hat eine kleine Marina mit 20 Plätzen bis 20 m.
 - **Trpanj** an der Nordküste ist Fährhafen nach Ploče; Wasser und Strom für Yachten gibt es nicht, die Tankstelle ist zu flach. Etwa 0,5 sm WNW der Einfahrt liegt eine Untiefe unter 4 m.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 10.4, 10.6, 10.10 und 10.11.
 - Recherche 27.11.2026 (Lauf run-001): Wikivoyage, eNavtika, Total Croatia News, CruisersWiki (Orebić, Trpanj), croatia-yachting-charter.
