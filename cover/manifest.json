@@ -1,0 +1,24 @@
+{
+  "book_branch": "buch/provence-und-golfe-du-lion",
+  "status": "approved-design-draft",
+  "print_ready": false,
+  "native_front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "full_preview": "cover/umschlag-vorschau.png",
+  "master": "SVG files contain editable text; embedded logo remains raster",
+  "media_source": "site/portolan-media/assets/provence-und-golfe-du-lion on main",
+  "approval": "quellen/gebietsskizze-20261204/bildfreigabe.json",
+  "references": [
+    {
+      "id": "ref-img-gebietsskizze-provence-und-golfe-du-lion-skizzen",
+      "file": "reference-images/ref-img-gebietsskizze-provence-und-golfe-du-lion-skizzen.png",
+      "sha256": "3cec611b4fd074607942486899ae28fd9bf26dd345244105184cdcd1bca1f80c"
+    },
+    {
+      "id": "ref-img-cover-provence-und-golfe-du-lion-portolan-2026-1",
+      "file": "reference-images/ref-img-cover-provence-und-golfe-du-lion-portolan-2026-1.png",
+      "sha256": "672be38c18b24d3c2f4e4fe3a32887739341dad38faab90faaea421e155c4473"
+    }
+  ]
+}
