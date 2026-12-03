@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/cote-d-azur",
+  "source_commit": "c3d54db03bbd5cab430719fae8443cb85534343d",
+  "title": "Côte d'Azur und Monaco – Toulon bis Menton",
+  "title_short": "Côte d'Azur",
+  "subtitle": "Toulon bis Menton",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
