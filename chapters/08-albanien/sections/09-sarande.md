@@ -39,6 +39,6 @@ Nach der Vorlage besteht Lotsenpflicht, Lotsen nur bei Tag; der Hafen hört UKW-
 
 [QUELLE PRÜFEN: Sarandë als Einklarierungshafen für Yachten, Liegeplätze, Nähe zu Korfu und Ausklarieren nach Griechenland]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 8.32 und 9.2.
