@@ -208,6 +208,7 @@ structure:
       path: chapters/06-die-nordwestkueste-und-die-balagne/sections/04-saint-florent-und-die-agriates.md
 
 public:
+  show: true
   site: true
   search: true
   feedback: "off"
