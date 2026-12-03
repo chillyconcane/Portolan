@@ -62,7 +62,7 @@ Der Brački kanal (43°22'N, 16°52'E) zwischen dem Festland und Brač ist über
 
 [QUELLE PRÜFEN: Liegeplätze in Supetar und Pučišća]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 10.1, 10.23 und 10.26.
 - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Milna), ADAC Skipper-Portal, PredictWind, sailingclick, yachtscroatia, Total Croatia News.
