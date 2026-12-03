@@ -88,8 +88,16 @@ sources:
   - {id: tax-fin-lex, name: "Tax-Fin-Lex (slowenische Rechtsdatenbank, nicht amtlich), u. a. Verordnung Landschaftspark Strunjan", kind: web, category: datenbank, authority: supplementary, url: https://tax-fin-lex.si, used_in: {revier-adria: 1}}
 
   # Spanien und Gibraltar
-  - {id: aemet, name: "AEMET (Wetterdienst Spanien), Guía de meteorología marítima und Información para zonas costeras", kind: web, category: wetter, authority: official, url: https://www.aemet.es, used_in: {balearen: 2}}
+  - {id: aemet, name: "AEMET (Wetterdienst Spanien), Guía de meteorología marítima und Información para zonas costeras", kind: web, category: wetter, authority: official, url: https://www.aemet.es, used_in: {balearen: 3}}
   - {id: caib-posidonia, name: "Govern de les Illes Balears, Cuidam Posidonia (Decreto 25/2018, Bojenfelder)", kind: web, category: schutzgebiet, authority: official, url: https://www.caib.es/sites/cuidamposidonia, used_in: {balearen: 2}}
+  - {id: caib-cabrera, name: "Govern de les Illes Balears, Nationalpark Cabrera: Befahren, Bojen, Tauchen", kind: web, category: schutzgebiet, authority: official, url: https://www.caib.es/sites/espaisnaturalsprotegits, note: "gelesen 3.12.2026", used_in: {balearen: 1}}
+  - {id: caib-reservesmarines, name: "Govern de les Illes Balears, Reserves marines", kind: web, category: schutzgebiet, authority: official, url: https://www.caib.es/sites/reservesmarines, note: "gelesen 3.12.2026", used_in: {balearen: 1}}
+  - {id: puertos-balizamiento-playas, name: "Puertos del Estado, Resolución de balizamiento de playas", kind: web, category: behoerde, authority: official, url: https://www.puertos.es/es-es/BibliotecaV2/playas.pdf, note: "Februar 2023", used_in: {balearen: 1}}
+  - {id: capitania-malaga-normas, name: "Capitanía Marítima Málaga, Normas de navegación en zonas de baño", kind: web, category: behoerde, authority: official, url: https://transparencia.nerja.es/wp-content/uploads/2026/03/normas-2026-capitania-maritima.pdf, note: "Resolución 3.3.2026", used_in: {balearen: 1}}
+  - {id: ihm-catalogo, name: "Instituto Hidrográfico de la Marina, Catálogo de cartas náuticas", kind: web, category: seekarte, authority: official, url: https://publicaciones.defensa.gob.es, note: "Ausgabe 2023", used_in: {balearen: 1}}
+  - {id: ports-de-balears, name: "Ports de Balears, Navegación segura y sostenible", kind: web, category: behoerde, authority: official, url: https://www.portsdebalears.com, note: "August 2022", used_in: {balearen: 1}}
+  - {id: jansa-2007-rissaga, name: "Jansa, Monserrat, Gomis: The rissaga of 15 June 2006 in Ciutadella, Adv. Geosci. 12, 2007", kind: web, category: fachliteratur, authority: supplementary, url: https://adgeo.copernicus.org/articles/12/1/2007/, used_in: {balearen: 1}}
+  - {id: mallorcadiario, name: "mallorcadiario", kind: web, category: presse, authority: supplementary, url: https://www.mallorcadiario.com, used_in: {balearen: 1}}
 
   # 2. Nationalparks und Naturparks
   - {id: pp-telascica, name: "Naturpark Telašćica", kind: web, category: schutzgebiet, authority: official, url: https://www.pp-telascica.hr, used_in: {revier-adria: 1}}
@@ -128,10 +136,10 @@ sources:
   - {id: in-your-pocket, name: "In Your Pocket", kind: web, category: reise, authority: supplementary, url: https://www.inyourpocket.com, used_in: {revier-adria: 1}}
   - {id: sail-the-net, name: "sail-the-net", kind: web, category: revierportal, authority: supplementary, url: https://www.sail-the-net.com, used_in: {revier-adria: 1}}
   - {id: marinatips, name: "marinatips", kind: web, category: revierportal, authority: supplementary, url: https://www.marinatips.com, used_in: {revier-adria: "+2"}}
-  - {id: wikipedia, name: "Wikipedia", kind: web, category: wiki, authority: supplementary, url: https://www.wikipedia.org, terms: "CC BY-SA", used_in: {revier-adria: "1+2"}}
+  - {id: wikipedia, name: "Wikipedia", kind: web, category: wiki, authority: supplementary, url: https://www.wikipedia.org, terms: "CC BY-SA", used_in: {revier-adria: "1+2", balearen: 1}}
 
   - {id: rya, name: "RYA, Country specific advice", kind: web, category: seglerdienst, authority: supplementary, url: https://www.rya.org.uk, used_in: {revier-adria: 2, balearen: 1}}
-  - {id: mailasail, name: "mailasail, Navtex-Sendepläne Europa und Mittelmeer", kind: web, category: wetter, authority: supplementary, url: https://weather.mailasail.com, note: "Stand April 2022", used_in: {revier-adria: 1}}
+  - {id: mailasail, name: "mailasail, Navtex-Sendepläne Europa und Mittelmeer", kind: web, category: wetter, authority: supplementary, url: https://weather.mailasail.com, note: "Stand April 2022", used_in: {revier-adria: 1, balearen: 1}}
   - {id: roundrobinvela, name: "Round Robin, Guida rapida VHF nautico", kind: web, category: seglerdienst, authority: supplementary, url: https://www.roundrobinvela.com, used_in: {revier-adria: 1}}
   - {id: units-miramare, name: "Universität Triest, Lehrmaterial AMP Miramare", kind: web, category: schutzgebiet, authority: supplementary, url: https://moodle2.units.it, used_in: {revier-adria: 1}}
 
@@ -157,7 +165,7 @@ sources:
   - {id: skippercity, name: "skippercity", kind: web, category: charter, authority: supplementary, url: https://www.skippercity.com, used_in: {revier-adria: "+1"}}
 
   # 3. Fachzeitschriften und Presse
-  - {id: yacht-de, name: "Yacht (yacht.de)", kind: web, category: presse, authority: supplementary, url: https://www.yacht.de, used_in: {revier-adria: "8+1"}}
+  - {id: yacht-de, name: "Yacht (yacht.de)", kind: web, category: presse, authority: supplementary, url: https://www.yacht.de, used_in: {revier-adria: "8+1", balearen: 1}}
   - {id: total-croatia-news, name: "Total Croatia News", kind: web, category: presse, authority: supplementary, url: https://www.total-croatia-news.com, used_in: {revier-adria: 4}}
   - {id: dockwalk, name: "Dockwalk", kind: web, category: presse, authority: supplementary, url: https://www.dockwalk.com, used_in: {revier-adria: 3}}
   - {id: adriaports, name: "adriaports", kind: web, category: presse, authority: supplementary, url: https://www.adriaports.com, used_in: {revier-adria: 1}}
