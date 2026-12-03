@@ -1,0 +1,24 @@
+{
+  "book_branch": "buch/ligurien-und-toskana",
+  "status": "approved-design-draft",
+  "print_ready": false,
+  "native_front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "full_preview": "cover/umschlag-vorschau.png",
+  "master": "SVG files contain editable text; embedded logo remains raster",
+  "media_source": "site/portolan-media/assets/ligurien-und-toskana on main",
+  "approval": "quellen/gebietsskizze-20261204/bildfreigabe.json",
+  "references": [
+    {
+      "id": "ref-img-gebietsskizze-ligurien-und-toskana-skizzenstil-2",
+      "file": "reference-images/ref-img-gebietsskizze-ligurien-und-toskana-skizzenstil-2.png",
+      "sha256": "23eb29876bcf3ed8fe2af4c29279c6b6ee8ff3be6b6e3b48543b90d708517ef8"
+    },
+    {
+      "id": "ref-img-cover-ligurien-und-toskana-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-ligurien-und-toskana-portolan-2026-12-04.png",
+      "sha256": "8de619e8d9657fe010aba93304ed788b2db6b66308349d947051faf38fe23de0"
+    }
+  ]
+}
