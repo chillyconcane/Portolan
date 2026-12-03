@@ -1,0 +1,16 @@
+bericht: editorial/sprachrevision-2026-12-03-sec-01-04-betonnung-karten-wetterberichte-und-funk.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-04-betonnung-karten-wetterberichte-und-funk
+  schweregrad: mittel
+  art: sprache
+  befund: Identischen langen Funkabsatz in revierbezogenen Empfangsplan und gemeinsame fachliche Übersicht getrennt; alle Sender, Gebiete und Grenzwerte erhalten
+  richtung: Auf Grundlage des ausdrücklichen Überarbeitungsauftrags umgesetzt; fachliche Werte und Quellenbindungen erhalten.
+  status: erledigt
+- id: b-002
+  abschnitt: sec-01-04-betonnung-karten-wetterberichte-und-funk
+  schweregrad: mittel
+  art: sprache
+  befund: Navtex und Online-Bezug knapp in den jeweiligen regionalen Funküberblick eingebunden; ausgefallenen Dienst nicht als aktiv dargestellt
+  richtung: Auf Grundlage des ausdrücklichen Überarbeitungsauftrags umgesetzt; fachliche Werte und Quellenbindungen erhalten.
+  status: erledigt
