@@ -1,0 +1,9 @@
+bericht: editorial/sprachrevision-2026-12-03-sec-01-03-stroemung-und-seegang.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-03-stroemung-und-seegang
+  schweregrad: mittel
+  art: sprache
+  befund: Strömungsangaben nach räumlichem Zusammenhang statt Reihenfolge der Vorlage gegliedert; Zahlen und Richtungen erhalten
+  richtung: Auf Grundlage des ausdrücklichen Überarbeitungsauftrags umgesetzt; fachliche Werte und Quellenbindungen erhalten.
+  status: erledigt
