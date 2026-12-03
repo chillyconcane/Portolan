@@ -1,0 +1,31 @@
+{
+  "book_branch": "buch/cote-d-azur",
+  "reviewed_book_commit": "c3d54db03bbd5cab430719fae8443cb85534343d",
+  "approved_at": "2026-12-04T00:29:27+01:00",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170381408
+  },
+  "confirmation": "Alle 42 als Buchbilder freigeben – ausdrückliche Antwort im Chat am 04.12.2026 auf die vorgelegte vollständige Medienübersicht. Keine Druckfreigabe.",
+  "images": [
+    {
+      "id": "ref-img-gebietsskizze-cote-d-azur-skizzenstil-2026-12-04",
+      "file": "reference-images/ref-img-gebietsskizze-cote-d-azur-skizzenstil-2026-12-04.png",
+      "sha256": "241888b8b79fb1f0f27ab567e7ea609dfc6c63e81bddad16b45c474f26b40a77"
+    },
+    {
+      "id": "ref-img-cover-cote-d-azur-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-cote-d-azur-portolan-2026-12-04.png",
+      "sha256": "c33d9363ccb1c490a8a7cfe23a00b219c5c7870ae96c91ae3c09a4aed64fd3c3"
+    }
+  ],
+  "cover_components": {
+    "front.png": "c33d9363ccb1c490a8a7cfe23a00b219c5c7870ae96c91ae3c09a4aed64fd3c3",
+    "back.png": "06c0da38d16ad8beda16106f3211ae2f6ecb49498c0f7e7a14dd1c1b26767436",
+    "spine.png": "3623ac27351ea535f4260e11d324be794682591f6663d3944aa47f2f79ef588b",
+    "umschlag-vorschau.png": "0d00ddddb407421596dea1ef0431551d3e8eef29ebb7e5fd10a1fa38b0e2a00e"
+  },
+  "print_ready": false
+}
