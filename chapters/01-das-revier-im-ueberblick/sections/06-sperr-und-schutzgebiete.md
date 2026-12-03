@@ -21,11 +21,11 @@ Militärische Sperrgebiete im Saronischen Golf und bei Euböa, Schifffahrtswege 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Ausgewertet: Pub. 132 (2011), Sektoren 12, 13, 15 und Abs. 14.1; Pub. 113 (2011); ergänzende Webquellen siehe sources/sources.yml. Stand 2.12.2026.
+Ausgewertet: Pub. 132 (2011), Sektoren 12, 13, 15 und Abs. 14.1; Pub. 113 (2011); ergänzende Webquellen siehe sources/sources.yml. Nachrecherche der Prüfvermerke am 3.12.2026.
 
 ## Manuskript
 
-Rund um Athen liegen viele militärische Anlagen, Häfen der Marine und Industrieanlagen dicht an beliebten Segelrevieren. Die meisten Sperrflächen sind in den Seekarten eingetragen und dort genauer abgegrenzt, als ein Text es kann. Die folgende Übersicht nennt die wichtigsten Gebiete nach Pub. 132 (Stand 2011); sie ist vor der Reise mit der aktuellen Karte abzugleichen. [QUELLE PRÜFEN: Fortbestand und Grenzen der hier genannten Sperrgebiete in aktuellen Seekarten und Nachrichten für Seefahrer prüfen.]
+Rund um Athen liegen viele militärische Anlagen, Häfen der Marine und Industrieanlagen dicht an beliebten Segelrevieren. Die meisten Sperrflächen sind in den Seekarten eingetragen und dort genauer abgegrenzt, als ein Text es kann. Die folgende Übersicht nennt die wichtigsten Gebiete nach Pub. 132 (Stand 2011); sie ist vor der Reise mit der aktuellen Karte abzugleichen. Ob alle Gebiete in dieser Form fortbestehen, ließ sich aus frei zugänglichen Quellen nicht ermitteln; maßgeblich sind die aktuelle Seekarte und die Nachrichten für Seefahrer.
 
 ### Verkehrstrennungsgebiet im Saronischen Golf
 
@@ -52,4 +52,6 @@ Zahlreiche Seekabel und Rohrleitungen queren die Kanäle und Buchten des Reviers
 
 ### Schutzgebiete
 
-Pub. 132 nennt für dieses Revier keine Natur- oder Meeresschutzgebiete. [QUELLE PRÜFEN: Meeresschutzgebiete und Natura-2000-Gebiete im Revier, Ankerverbote zum Schutz von Seegraswiesen und archäologische Schutzzonen mit Tauch- und Ankerverboten recherchieren und mit Quelle ergänzen.]
+Pub. 132 nennt für dieses Revier keine Natur- oder Meeresschutzgebiete. Griechenland hat 2025 zwei nationale Meeresparks angekündigt, im Ionischen Meer und in der südlichen Ägäis [@src-web-protothema-meeresparks-2025]. Der Entwurf für den Park in den südlichen Kykladen liegt seit Oktober 2026 beim Staatsrat zur Prüfung; er sieht unter anderem schrittweise Beschränkungen für das Ankern auf Seegraswiesen vor [@src-web-protothema-suedaegaeis-2026]. Beide Parks liegen außerhalb dieses Reviers. Ein landesweites Ankerverbot auf Seegraswiesen (Posidonia) wurde nicht gefunden.
+
+Für Natura-2000-Gebiete an den Küsten des Reviers und mögliche Auflagen für Yachten wurden keine belastbaren Angaben ermittelt. Dasselbe gilt für archäologische Schutzzonen: Die Ephorie für Unterwasseraltertümer forscht unter anderem vor Antikythira, bei der Franchthi-Höhle im Argolischen Golf, bei Pavlopetri in Lakonien und im südlichen Euböa [@src-web-kulturministerium-unterwasser]. Ob dort Tauch- oder Ankerverbote gelten, wurde nicht ermittelt.

@@ -78,3 +78,268 @@ references:
       - 2
   gw:
     kind: web
+- id: src-web-wikipedia-etesian
+  type: webpage
+  title: Etesian
+  author:
+  - literal: Wikipedia
+  URL: https://en.wikipedia.org/wiki/Etesian
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-sailingissues-meltemi
+  type: webpage
+  title: Meltemi
+  author:
+  - literal: Sailingissues.com
+  URL: https://sailingissues.com/meltemi.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-ibiblio-lighthouses-greece
+  type: webpage
+  title: 'Lighthouses of Greece: Saronic, Argolic and Lakonian coasts (überarbeitet 30.10.2023)'
+  author:
+  - family: Russ Rowlett
+    given: The Lighthouse Directory
+  URL: https://ibiblio.org/lighthouse/grca.htm
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-hnhs-katalog-2017
+  type: webpage
+  title: 'Hellenic Navy Hydrographic Service: Catalogue of Nautical Charts and Publications (12.10.2017)'
+  author:
+  - literal: Hellenic Navy Hydrographic Service
+  URL: https://iho.int/mtg_docs/enc/enc_availability/BckupCharts/Greece_HNHS_CATALOG_EN_20171012.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-imray-g14
+  type: webpage
+  title: 'Imray Chart G14: Saronic and Argolic Gulfs (Ausgabe 2024)'
+  author:
+  - literal: MD Nautical (Händlerseite)
+  URL: https://mdnautical.com/greece-and-turkey-region/19469-imray-chart-g14-saronic-and-argolic-gulfs.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-hartis-saronikos
+  type: webpage
+  title: Saronic Gulf Pilot Nautical Chart (PC1, Ausgabe 2016)
+  author:
+  - literal: Hartis
+  URL: https://hartis.org/en/p_1279_Nautical_Charts_South_Aegean_Saronic_Gulf_Saronic_Gulf_Pilot_Nautical_Chart
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-itu-navtex-2011
+  type: webpage
+  title: Coast stations participating in the NAVTEX services (GMDSS.1/Circ.13, Annex 7)
+  author:
+  - literal: Internationale Fernmeldeunion (ITU)
+  URL: https://www.itu.int/net/ITU-R/terrestrial/docs/mars/Preface/Table4_CoastStationsParticipatingInTheNAVTEX-services.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-itu-grc-2017
+  type: webpage
+  title: 'Coast stations: notes for Greece (Olympia Radio), Stand 1.8.2017'
+  author:
+  - literal: Internationale Fernmeldeunion (ITU)
+  URL: https://itu.int/mms/mars/coast/notes/GRC.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-allovergreece-vhf
+  type: webpage
+  title: VHF channels in Greece
+  author:
+  - literal: All Over Greece
+  URL: https://www.allovergreece.com/en/vhf-channels-in-greece
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-aade-etepai-merkblatt
+  type: webpage
+  title: 'eTEPAI: Informationsblatt (englisch)'
+  author:
+  - family: AADE
+    given: Unabhängige Behörde für öffentliche Einnahmen
+  URL: https://aade.gr/dl_assets/etepai/etepai_e-brochure_en.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-aade-etepai-faq-2026
+  type: webpage
+  title: 'eTEPAI: Häufige Fragen (Stand 23.1.2026, griechisch)'
+  author:
+  - family: AADE
+    given: Unabhängige Behörde für öffentliche Einnahmen
+  URL: https://www.aade.gr/sites/default/files/2026-02/FAQs_e-tepai.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-aade-transit-log
+  type: webpage
+  title: Transit Log
+  author:
+  - family: AADE
+    given: Unabhängige Behörde für öffentliche Einnahmen
+  URL: https://www.aade.gr/en/transit-log
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-noonsite-etl-2024
+  type: webpage
+  title: 'Greece: New Digital Transit Log System for Foreign Yachts (16.8.2024, ergänzt April 2025)'
+  author:
+  - literal: Noonsite
+  URL: https://www.noonsite.com/news/greece-new-digital-transit-log-system-for-foreign-yachts/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-noonsite-rules-2022
+  type: webpage
+  title: 'Greece: Rules Tighten for Visiting Yachts (2022)'
+  author:
+  - literal: Noonsite
+  URL: https://www.noonsite.com/news/greece-rules-tighten-for-visiting-yachts/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-pantaenius-versicherung-2022
+  type: webpage
+  title: What is the mandatory insurance by law for Greece? (13.12.2022)
+  author:
+  - literal: Pantaenius
+  URL: https://www.pantaenius.com/gr-en/insights/journal/article/what-is-the-mandatory-insurance-by-law-for-greece/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-sailingissues-formalities
+  type: webpage
+  title: Formalities Greece
+  author:
+  - literal: Sailingissues.com
+  URL: https://sailingissues.com/formalities.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-mfa-ees-2026
+  type: webpage
+  title: New EU Digital Entry/Exit System takes full effect on the 10th of April 2026 (16.4.2026)
+  author:
+  - family: Griechisches Außenministerium
+    given: Botschaft Dublin
+  URL: https://www.mfa.gr/ireland/en/?p=728
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-protothema-meeresparks-2025
+  type: webpage
+  title: Greece establishes two new national marine parks in the Ionian and Southern Aegean (21.7.2025)
+  author:
+  - literal: Proto Thema
+  URL: https://en.protothema.gr/2025/07/21/greece-establishes-two-new-national-marine-parks-in-the-ionian-and-southern-aegean
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-protothema-suedaegaeis-2026
+  type: webpage
+  title: South Aegean marine park plan submitted to Greece's top administrative court (23.10.2026)
+  author:
+  - literal: Proto Thema
+  URL: https://en.protothema.gr/2026/10/23/south-aegean-marine-park-plan-submitted-to-greeces-top-administrative-court/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-kulturministerium-unterwasser
+  type: webpage
+  title: 'Ephorate of Underwater Antiquities: Activities'
+  author:
+  - literal: Griechisches Kulturministerium
+  URL: https://culture.gov.gr/en/ministry/SitePages/drastiriotites.aspx?iID=1369
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web

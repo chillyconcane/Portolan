@@ -21,7 +21,7 @@ Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 132 von 2011 und wie geprüfte Ang
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Ausgewertet: Pub. 132 (2011), Sektoren 12, 13, 15 und Abs. 14.1; Pub. 113 (2011); ergänzende Webquellen siehe sources/sources.yml. Stand 2.12.2026.
+Ausgewertet: Pub. 132 (2011), Sektoren 12, 13, 15 und Abs. 14.1; Pub. 113 (2011); ergänzende Webquellen siehe sources/sources.yml. Nachrecherche der Prüfvermerke am 3.12.2026.
 
 ## Manuskript
 
