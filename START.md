@@ -12,7 +12,7 @@ Lektorat: `docs/LEKTORAT.md` laden.
 - Bediensprache: `de`; Client: `unknown`; Profil auf dem Standard-Branch: assistant.yml.
 - Start-Werkzeug: `nicht konfiguriert / not configured`; Datei-Lesewerkzeug: `nicht konfiguriert / not configured`. Fehlende Zuordnungen sind keine Werkzeugnamen: nur tatsächlich verfügbare Werkzeuge, nichts erfinden.
 
-Standard: übersichtlich, Antworten einfach, Chatwahl geht vor; Claude Widgets, sonst Markdown.
+Standard: erweitert, Antworten einfach, Chatwahl geht vor; Claude Widgets, sonst Markdown.
 
 ## Beginn eines Chats
 
