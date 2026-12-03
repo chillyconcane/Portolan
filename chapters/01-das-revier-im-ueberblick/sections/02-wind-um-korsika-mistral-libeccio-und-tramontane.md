@@ -25,7 +25,7 @@ Werden in separaten Laufdateien dokumentiert.
 
 ## Manuskript
 
-Korsika ist eine Gebirgsinsel. Der Monte Cinto erreicht 2710 m, und die Bergkette zieht sich bis in die Halbinsel des Cap Corse. Diese Höhen lenken den Wind um die Insel herum, beschleunigen ihn an den Kaps und in der Straße von Bonifacio und lassen ihn an manchen Küsten in Böen von den Hängen fallen. Der Wind an einem Ankerplatz kann deshalb deutlich von dem auf offener See abweichen.
+Am Ankerplatz kann der Wind deutlich anders wehen als auf offener See. Das Gebirge Korsikas lenkt ihn um die Insel, beschleunigt ihn an den Kaps und in der Straße von Bonifacio und lässt ihn örtlich als Bö von den Hängen fallen. Die Bergkette reicht bis in die Halbinsel des Cap Corse; ihr höchster Gipfel, der Monte Cinto, liegt auf 2710 m.
 
 ### Libeccio
 
@@ -69,7 +69,7 @@ Für eine Durchfahrt in Ost-West-Richtung bei Westwind folgt daraus, dass der fr
 
 Im Golf von Galéria an der Nordwestküste kündigt Nebel südwestlich des Capu Tondu nach der Vorlage meist Schwell aus West an; dann ist der Golf als Ankerplatz nicht mehr zu halten (Stand 2011).
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), Sektor 11: 11.3 (Monte Cinto), 11.5 (Bastia, Winds—Weather), 11.16 (Straße von Bonifacio, Winds—Weather), 11.21 (Haut-Fond de Latoniccia), 11.22 und 11.23 (Golfe de Valinco, Campo Moro, Propriano), 11.26 (Golfe d’Ajaccio, Winds—Weather), Golfe de Galéria.
 - Recherche 3.12.2026 (Lauf run-002):
