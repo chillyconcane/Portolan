@@ -1,0 +1,24 @@
+{
+  "book_branch": "buch/spaniens-ostkueste",
+  "status": "approved-design-draft",
+  "print_ready": false,
+  "native_front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "full_preview": "cover/umschlag-vorschau.png",
+  "master": "SVG files contain editable text; embedded logo remains raster",
+  "media_source": "site/portolan-media/assets/spaniens-ostkueste on main",
+  "approval": "quellen/gebietsskizze-20261204/bildfreigabe.json",
+  "references": [
+    {
+      "id": "ref-img-gebietsskizze-spaniens-ostkueste-skizzenstil-202",
+      "file": "reference-images/ref-img-gebietsskizze-spaniens-ostkueste-skizzenstil-202.png",
+      "sha256": "2b0e4aa22da70c1ff9439ba066e8cec96b9388370e8d632e5b4a42817ea8a405"
+    },
+    {
+      "id": "ref-img-cover-spaniens-ostkueste-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-spaniens-ostkueste-portolan-2026-12-04.png",
+      "sha256": "9845f8c4c76d4c27efd62942ba99449d4e3cdf1696c9266799e6d1256b2d2b2c"
+    }
+  ]
+}
