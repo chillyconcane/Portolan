@@ -5,7 +5,7 @@ title: "Zum Gebrauch des Buchs"
 status: writing
 fact_check: requested   # disabled | optional | requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -25,11 +25,20 @@ Werden in separaten Laufdateien dokumentiert.
 
 ## Manuskript
 
-Dieser Band folgt der italienischen Küste vom Ionischen Meer bis in den innersten Winkel der Adria. Er setzt am Capo Spartivento an der Stiefelspitze Kalabriens ein, läuft durch den Golf von Tarent bis Santa Maria di Leuca und von dort an der Adriaküste nach Norden: Apulien, der Gargano mit den Tremiti-Inseln, die lange Flachküste der Abruzzen, Marken und Romagna, das Po-Delta und zuletzt der Golf von Venedig bis zur Mündung des Tagliamento. Kapitel 1 bündelt, was für die ganze Strecke gilt. Die Kapitel 2 bis 5 gehen die Küste Abschnitt für Abschnitt durch.
+Dieser Band folgt der italienischen Küste vom Ionischen Meer bis in den innersten Winkel der Adria. Er setzt am Capo Spartivento an der Stiefelspitze Kalabriens ein, läuft durch den Golf von Tarent bis Santa Maria di Leuca und von dort an der Adriaküste nach Norden: Apulien, der Gargano mit den Tremiti-Inseln, die lange Flachküste der Abruzzen, Marken und Romagna, das Po-Delta und zuletzt der Golf von Venedig bis zur Mündung des Tagliamento. Die Kapitel 2 bis 5 gehen die Küste Abschnitt für Abschnitt durch.
 
 Die gegenüberliegende Seite der Adria, vom Golf von Triest bis Albanien, beschreibt Band 1 der Reihe, „Ostadria“. Wer die Adria quert, braucht beide Bände.
 
 ### Woher die Angaben stammen
+
+Der weitere Abgleich der italienischen Adria und des Golfs von Tarent kann auf die neuere Ausgabe von Pub. 131 zurückgreifen.
+
+Vorliegende Abgleichsausgabe:
+- NGA, Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, berichtigt bis 5. Juli 2025 [@src-nga-pub131-2025, Preface, S. II].
+
+**Bearbeitungsstand:** Die neueren Ausgaben stehen zum Abgleich bereit; die Einzelangaben sind noch nicht vollständig neu geprüft. „Stand 2011“ bezeichnet weiterhin ältere, nicht neu bestätigte Angaben. Das Leuchtfeuerverzeichnis Pub. 113 wird in der Ausgabe 2011 verwendet.
+
+**Bisherige Textgrundlage:**
 
 Das Gerüst liefern zwei Werke der US-amerikanischen National Geospatial-Intelligence Agency (NGA): das Seehandbuch Pub. 131 für das westliche Mittelmeer in der 15. Auflage von 2011, berichtigt bis zum 4. Juni 2011, und das Leuchtfeuerverzeichnis Pub. 113 desselben Jahrgangs [@src-book-pub131-2011, Preface; @src-book-pub113-2011]. Als Werke der US-Regierung sind beide gemeinfrei. Geschrieben sind sie für Handels- und Kriegsschiffe: Ein Hafen interessiert sie, sobald ein Frachter mit sieben Metern Tiefgang hineinpasst, eine Marina mit dreihundert Liegeplätzen dagegen kaum. Was Sportbootfahrer brauchen, also Marinas, Liegeplätze, Ankerbuchten und Vorschriften für Yachten, kommt deshalb aus eigener Recherche.
 
@@ -56,7 +65,7 @@ Leuchtfeuer sind nur so weit beschrieben, wie sie zum Erkennen der Küste helfen
 
 Das Buch dient der Planung. Navigiert wird nach berichtigten amtlichen Seekarten, nach dem aktuellen Leuchtfeuerverzeichnis und unter Beachtung der Nachrichten für Seefahrer und der Verordnungen der örtlichen Hafenbehörden (*Capitaneria di porto*). Für Schiff und Besatzung verantwortlich bleibt der Skipper, auch wenn das Buch etwas anderes behaupten sollte.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - National Geospatial-Intelligence Agency: Sailing Directions (Enroute) Western Mediterranean, Pub. 131, 15. Aufl. 2011, Preface und Explanatory Remarks.
 - National Geospatial-Intelligence Agency: List of Lights, Radio Aids and Fog Signals, Pub. 113, 2011, Description.
