@@ -3,7 +3,8 @@
 # Erstfassung aus der Quellenauswertung des Buchs „Adria“ (Stand 29.11.2026);
 # ergänzt um die Nachrecherche zu Adria, Kapitel 1 (Stand 2.12.2026)
 # und zu Tunesien und Libyen sowie Marokko und Algerien, Kapitel 1 (Stand 3.12.2026),
-# und zu den vier Bänden Italien und Malta, Kapitel 1 (Stand 3.12.2026).
+# und zu den vier Bänden Italien und Malta, Kapitel 1 (Stand 3.12.2026);
+# Pub. 132, Ausgabe 2020, ergänzt am 3.12.2026.
 #
 # authority:
 #   primary        Hauptquelle für Recherche und Einarbeitung ins Buch
@@ -36,6 +37,17 @@ sources:
     coverage: Kroatien ab Kvarner, Montenegro, Albanien, östliches Mittelmeer mit Libyen
     terms: "US-Regierungswerk, gemeinfrei; Stand 2011, vor Übernahme auf Aktualität prüfen"
     used_in: {revier-adria: 58, tunesien-und-libyen: 6}
+  - id: nga-pub-132-2020
+    name: "NGA Pub. 132, Sailing Directions (Enroute) Eastern Mediterranean, 16. Aufl. 2020"
+    kind: print
+    category: seehandbuch
+    authority: primary
+    location: "Google Drive: von Peter am 3.12.2026 abgelegt (zunächst als „Wayback Machine.pdf“, 7,7 MB; Umbenennung und Ablage unter Privat/Segeln vorgesehen)"
+    url: https://web.archive.org/web/20240405043412/https://msi.nga.mil/api/publications/download?key=16694491/SFH00000/Pub132bk.pdf
+    coverage: Adria bis Ägypten und Libyen in 20 Sektoren, u. a. Griechenland, Türkei, Zypern, Levante
+    terms: "US-Regierungswerk, gemeinfrei; berichtigt bis 6.4.2024 (NtM 14/2024), geprüft am PDF (3.12.2026); Archivkopie der NGA-Datei. Neuere 17. Aufl. 2026 nur gedruckt oder bei NGA"
+    note: "Nachfolger von nga-pub-132 (2011); für neue Recherche diese Ausgabe vorziehen."
+    used_in: {}
   - id: list-of-lights
     name: "NGA Pub. 113, List of Lights, Radio Aids and Fog Signals, Ausgabe 2011 (Leuchtfeuerverzeichnis)"
     kind: print
