@@ -21,7 +21,7 @@ Jahreszeitlicher Wind an der Südküste, Golf von İskenderun, Mersin, Antalya, 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Auswertung von Pub. 132 und List of Lights (Stand 2011) am 2.12.2026; Fundstellen im Abschnitt „Quellen“. Offene Nachrecherchen sind im Text mit „QUELLE PRÜFEN“ markiert.
+Auswertung von Pub. 132 und List of Lights (Stand 2011) am 2.12.2026; Fundstellen im Abschnitt „Quellen“. Nachrecherche im Netz am 3.12.2026 (amtliche Stellen vorrangig, Revierportale zum Abgleich); was sich nicht belegen ließ, steht im Text als „nicht ermittelt“.
 
 ## Manuskript
 
@@ -33,7 +33,7 @@ Bei İskenderun bleibt es im Frühwinter meist ruhig, unterbrochen von Böen und
 
 Im Golf von Antalya kommt der Sommerwind mäßig aus N und W. Im Herbst und Winter weht es öfter mit bis zu Stärke 6 aus S bis OSO; dann wird die Reede unruhig und Schwell läuft in den Hafen. Für den Marinestützpunkt Aksaz in der Bucht von Karaağaç, östlich von Marmaris, beschreibt die Vorlage das Wetter als das ganze Jahr gut, mit gelegentlich kräftigem Wind im Winter. (Stand 2011.)
 
-[QUELLE PRÜFEN: Meltem-Einfluss an der lykischen Küste zwischen Marmaris und Kaş im Sommer, Fallböen bei Kap Gelidonya und am Kap Anamur; nicht in der Vorlage]
+Der Meltem der Ägäis reicht nach Revierportalen an der Mittelmeerküste etwa bis Finike; östlich davon löst er sich auf. Nicht ermittelt (Stand 3.12.2026): Fallböen am Kap Gelidonya und am Kap Anamur.
 
 ### Zypern
 
@@ -48,3 +48,4 @@ Nebel ist selten. Seenebel tritt ab April auf, mit dem Höhepunkt im Juni; bei L
 ### Quellen
 
 - NGA, Pub. 132 (2011), 4.1 (Zypern, Wind und Wetter), 4.12 (Famagusta), 5.1 und 5.4 (türkische Südküste, Golf von İskenderun), 5.5 (İskenderun), 5.13 (Mersin), 5.22 (Antalya), 5.31 (Karaağaç Limanı, Aksaz).
+- noonsite, „The rich variety of Turkey’s cruising grounds“ (zuletzt aktualisiert um 2021).
