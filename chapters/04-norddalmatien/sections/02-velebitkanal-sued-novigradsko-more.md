@@ -69,7 +69,7 @@ An den Ufern beider Becken liegen Muschel- und Austernzuchten und Thunfischfanga
 
 [QUELLE PRÜFEN: Liegeplätze in Novigrad und am Karinsko more]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 11.17 bis 11.19.
 - Recherche 27.11.2026 (Lauf run-001): sea-seek (nach NGA Pub. 132), everand (Reisebericht).
