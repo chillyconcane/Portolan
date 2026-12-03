@@ -1,0 +1,31 @@
+{
+  "book_branch": "buch/provence-und-golfe-du-lion",
+  "reviewed_book_commit": "ab43ba934bbbd791775b08af3e1d1bcd67f8bf1d",
+  "approved_at": "2026-12-04T00:29:56+01:00",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170383796
+  },
+  "confirmation": "Alle 42 als Buchbilder freigeben – ausdrückliche Antwort im Chat am 04.12.2026 auf die vorgelegte vollständige Medienübersicht. Keine Druckfreigabe.",
+  "images": [
+    {
+      "id": "ref-img-gebietsskizze-provence-und-golfe-du-lion-skizzen",
+      "file": "reference-images/ref-img-gebietsskizze-provence-und-golfe-du-lion-skizzen.png",
+      "sha256": "3cec611b4fd074607942486899ae28fd9bf26dd345244105184cdcd1bca1f80c"
+    },
+    {
+      "id": "ref-img-cover-provence-und-golfe-du-lion-portolan-2026-1",
+      "file": "reference-images/ref-img-cover-provence-und-golfe-du-lion-portolan-2026-1.png",
+      "sha256": "672be38c18b24d3c2f4e4fe3a32887739341dad38faab90faaea421e155c4473"
+    }
+  ],
+  "cover_components": {
+    "front.png": "672be38c18b24d3c2f4e4fe3a32887739341dad38faab90faaea421e155c4473",
+    "back.png": "c31ccd4ca9e24189d5a5736e9c6d968cdce217676003db7a1b73da543c55e921",
+    "spine.png": "94dcff85d41ec94e8c0a46ddf9244b35c4e232f302ee1b810653c001a746bb9d",
+    "umschlag-vorschau.png": "2001afafe991d2ab5fea2f5f3127b46722dafdd212fd057ccdb8e31142297e1a"
+  },
+  "print_ready": false
+}
