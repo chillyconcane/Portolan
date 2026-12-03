@@ -67,7 +67,7 @@ Bei Divulje, 2 sm ONO von Trogir an der Nordosteinfahrt, liegt ein früherer Was
 
 [QUELLE PRÜFEN: Durchfahrtshöhe der neuen Čiovo-Brücke]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 10.28 bis 10.30 und 10.32 bis 10.34.
 - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (ACI Marina Trogir, Čiovo, Marina Baotić), chartercroatia, PredictWind, croatia-yachting-charter.
