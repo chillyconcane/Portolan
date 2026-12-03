@@ -1,0 +1,16 @@
+{
+  "image_id": "ref-img-gebietsskizze-korsika",
+  "image_sha256": "0792f49a9c666a7ee12cd6e3f73f1f0b5fd4146f2051ca61a92d6ee5b67623bd",
+  "book_branch": "buch/korsika",
+  "status": "approved",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "approved_at": "2026-12-03T14:11:42+01:00",
+  "reviewed_book_commit": "24f45af3392ef8bf979d4feb3d1ccc11d450a589",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170382239
+  },
+  "owner_review_url": "https://github.com/chillyconcane/Portolan/pull/133#pullrequestreview-6170382239",
+  "confirmation": "Ausdrückliche Bildfreigabe des Benutzers für die 21 Gebietsskizzen; nach Prüfung der Bevollmächtigungen erneuert: dann geht das jetzt."
+}
