@@ -56,7 +56,7 @@ Rt Korente (45°04'N, 13°38'E) liegt südlich von Rovinj, 6,5 sm NW von Rt Barb
 
 [QUELLE PRÜFEN: Bojenfelder bei den Inseln vor Rovinj; ob im Schutzgebiet Limski kanal weitere Einschränkungen gelten, etwa fürs Ankern]
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), 20.13 bis 20.15.
 - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Rovinj, Marina Rovinj), PredictWind, croatia-yachting-charter, Istria Tourist Board (Merkblatt Sicherheit der Navigation), HHI (Adriatic sea pilot, Nachträge 2026).
