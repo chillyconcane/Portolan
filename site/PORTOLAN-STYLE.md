@@ -46,3 +46,9 @@ Verbindliche Gestaltungsreferenz ist die vom Benutzer bestätigte zweite Baleare
 - Lesbarkeit auch als kleines Vorschaubild, korrekte Schreibweisen, Insel-/Küstenlage und Lizenzangaben je Band prüfen. KI-generierte Geografie nicht ungeprüft verwenden; möglichst die geprüften OSM-Vektordaten als Bildgrundlage einsetzen.
 
 Die Referenz ist ein Gestaltungsentwurf, keine fertige Druckvorlage und kein freigegebenes Cover eines Buchbranchs. Aufträge für alle 21 Bände stehen in [Auftragsqueue #265](https://github.com/chillyconcane/Portolan/issues/265).
+
+## Portolan-Logo
+
+Bestätigte Fassung: `logo.png`. Modernes rundes Emblem mit einfachem ultramarinblauem Ring, serifenlosem Schriftzug „PORTOLAN“, vereinfachter blauer Mittelmeerkontur und großem himbeerrotem Anker davor. Kein Tauwerkrand, keine Sterne und keine klassischen Wappenzusätze. Farben und kühler heller Hintergrund passen zur Website. Referenz ist die vom Benutzer mit „passt“ bestätigte reduzierte Marine-Emblem-Fassung.
+
+Die PNG-Datei nutzt den vorgesehenen `site/logo.*`-Slot und dient auch als Favicon. CSS regelt Größe und Abstand. Diese Fassung ist ein Rasterbild; sie wird nicht als skalierbare Vektordatei ausgegeben. Für hochwertige Druckausgaben ist eine saubere Vektor-Reinzeichnung nach dieser Referenz anzufertigen. Vorherige Entwürfe mit P-Monogramm oder Tauwerkrand sind nicht die gültige Logoreferenz.
