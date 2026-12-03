@@ -1,22 +1,24 @@
 # Portolan – visueller Stil
 
-Eine maritime Bibliothek mit der Ruhe eines gedruckten Revierführers: Papier, Tinte, gezeichnete Küsten und sorgfältige Typografie. Der Stil verbindet Website und Gebietsskizzen.
+Eine maritime Bibliothek mit der Ruhe eines gedruckten Revierführers: Kühles Weiß, Tinte, gezeichnete Küsten und sorgfältige Typografie. Die Website besitzt eine eigene Farbpalette. Gebietsskizzen behalten unabhängig davon ihren warmen Papierstil.
 
 ## Farben
 
 | Rolle | Farbe | Verwendung |
 | --- | --- | --- |
-| Papier | `#FAF7EE` | Seitenfläche, großzügiger Weißraum |
-| Graphit | `#30342F` | Fließtext und Überschriften |
-| Petrol | `#175E64` | Links, Navigation, primäre Aktion |
-| Rostorange | `#A4492E` | Gebietsmarkierungen, Hinweise, kleine Akzente |
-| Leinen | `#F1EDDF` | Dezente Hinterlegung |
+| Kühles Weiß | `#F6F7FC` | Seitenfläche, großzügiger Weißraum |
+| Graphit | `#20283B` | Fließtext und Überschriften |
+| Ultramarin | `#2449B5` | Links, Navigation, primäre Aktion |
+| Himbeerrot | `#B22E62` | Gebietsmarkierungen, Hinweise, kleine Akzente |
+| Leinen | `#E9EDF8` | Dezente Hinterlegung |
 
-Petrol und Rostorange sind die beiden Kontrastfarben. Keine zusätzlichen bunten Statusfarben. Unterschiede auch durch Text, Linien und Form vermitteln. Beide Akzentfarben sind für normale Schrift auf Papier mit mindestens 4,5:1 Kontrast geeignet; Weiß auf Petrol ebenfalls.
+Ultramarin und Himbeerrot sind die beiden Kontrastfarben. Keine zusätzlichen bunten Statusfarben. Unterschiede auch durch Text, Linien und Form vermitteln. Beide Akzentfarben sind für normale Schrift auf Papier mit mindestens 4,5:1 Kontrast geeignet; Weiß auf Ultramarin ebenfalls.
 
 ## Schrift und Rhythmus
 
 Georgia für große, leicht kursive Titel und gut lesbaren Fließtext; System-Grotesk für Navigation und Metadaten. Fließtext 18 px, Zeilenhöhe 1,75, Lesebreite höchstens 39 rem. Wenige feine Linien, kaum Rundungen, keine dekorativen Schatten. Großzügiger oberer Rand; Titel und Untertitel als zusammengehörigen Block behandeln.
+
+Die Akzentfarben der Website sind unabhängig von der warmen Ocker-/Graphitpalette der Bandbilder; Bilder werden durch diesen Skin nicht umgefärbt.
 
 ## Gebietsskizzen
 
