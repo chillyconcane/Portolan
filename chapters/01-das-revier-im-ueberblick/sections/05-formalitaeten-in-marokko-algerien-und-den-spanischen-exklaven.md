@@ -25,7 +25,7 @@ Werden in separaten Laufdateien dokumentiert.
 
 ## Manuskript
 
-Die Vorlage regelt nur, was Handelsschiffe betrifft: Ankunftsmeldungen, Lotsen, Hafenstaatkontrolle. Für Yachten nennt sie keine Einreiseregeln. Dieser Abschnitt hält fest, was sich aus ihr ergibt, und zeigt, was vor dem Törn zu klären ist.
+Die Einreise mit einer Yacht lässt sich aus den Vorschriften der Vorlage nicht klären. Dort geht es um Ankunftsmeldungen, Lotsen und Hafenstaatkontrolle für Handelsschiffe. Dieser Abschnitt trennt die daraus ableitbaren Angaben von den Fragen, die vor einem Törn nach Marokko oder Algerien noch geklärt werden müssen.
 
 ### Drei Staaten auf einer Küste
 
@@ -69,7 +69,7 @@ Die Landgrenze zwischen Marokko und Algerien ist geschlossen. Ob eine Yacht dire
 
 Die Landgrenze ist seit 1994 geschlossen; nach dem Auswärtigen Amt sind Ein- und Ausreisen zwischen Algerien und Marokko derzeit nicht möglich, und von Reisen in die Grenzregion wird abgeraten (AA Algerien, Stand 2.12.2026; AA Marokko, Stand 3.12.2026). Ob eine Yacht direkt von Saïdia nach Ghazaouet fahren darf, ist nicht ermittelt. Wer an Algerien vorbeifährt, ohne einzulaufen, bleibt nach noonsite außerhalb der 12-Seemeilen-Zone.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131, Sailing Directions (Enroute) Western Mediterranean, 15. Aufl. 2011
 - Auswärtiges Amt: Marokko, Reise- und Sicherheitshinweise (Stand 3.12.2026, unverändert gültig seit 2.11.2026)

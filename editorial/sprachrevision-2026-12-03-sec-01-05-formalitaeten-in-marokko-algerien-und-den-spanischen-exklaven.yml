@@ -1,0 +1,9 @@
+bericht: editorial/sprachrevision-2026-12-03-sec-01-05-formalitaeten-in-marokko-algerien-und-den-spanischen-exklaven.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-05-formalitaeten-in-marokko-algerien-und-den-spanischen-exklaven
+  schweregrad: mittel
+  art: sprache
+  befund: Wiederholte Quellenrahmung auf die praktische Funktion des Abschnitts ausgerichtet; Rechtsaussagen und Unsicherheiten nicht erweitert
+  richtung: Auf Grundlage des ausdrücklichen Überarbeitungsauftrags umgesetzt; fachliche Werte und Quellenbindungen erhalten.
+  status: erledigt

@@ -40,3 +40,16 @@ checks:
   report: editorial/sprachrevision-2026-12-03-sec-01-03-stroemung-und-seegang.md
   note: Gezielte Wiederholungs-/Satzbaukorrektur, keine neue fachliche oder rechtliche Gesamtprüfung.
   notes: 0
+- id: pr-004
+  kind: language
+  scope:
+  - sec-01-05-formalitaeten-in-marokko-algerien-und-den-spanischen-exklaven
+  date: '2026-12-03'
+  result: passed
+  time: '21:07'
+  commit: 6267207b39ae1eecc688f6f82fd3d2a0fd422248
+  digests:
+    sec-01-05-formalitaeten-in-marokko-algerien-und-den-spanischen-exklaven: sha256:db0d4fdcd75ec5db
+  report: editorial/sprachrevision-2026-12-03-sec-01-05-formalitaeten-in-marokko-algerien-und-den-spanischen-exklaven.md
+  note: Gezielte Wiederholungs-/Satzbaukorrektur, keine neue fachliche oder rechtliche Gesamtprüfung.
+  notes: 0
