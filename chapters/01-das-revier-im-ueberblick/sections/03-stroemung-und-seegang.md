@@ -21,7 +21,7 @@ Schwache Oberflächenströme, Seegang bei Meltemi und Südlagen, der Gezeitenstr
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Ausgewertet: Pub. 132 (2011), Sektoren 12, 13, 15 und Abs. 14.1; Pub. 113 (2011); ergänzende Webquellen siehe sources/sources.yml. Stand 2.12.2026.
+Ausgewertet: Pub. 132 (2011), Sektoren 12, 13, 15 und Abs. 14.1; Pub. 113 (2011); ergänzende Webquellen siehe sources/sources.yml. Nachrecherche der Prüfvermerke am 3.12.2026.
 
 ## Manuskript
 
@@ -53,4 +53,4 @@ Die Durchfahrt ist deshalb nur bei Stauwasser oder mit dem Strom sinnvoll; die B
 
 ### Seegang
 
-Der Seegang bleibt in den Golfen meist kurz und steil. Ein Südwind im Winter läuft jedoch ungehindert in den Saronischen Golf hinein. Nach Süden offene Buchten werden dann unruhig bis unhaltbar: In der Bucht von Neapoli am Nordrand der Elafonisos-Straße steht bei Südwind schwerer Schwell, und die Bucht von Kapsali auf Kythira ist bei Wind zwischen Südost und Südwest nicht sicher [@src-nga-pub132-2011, Abs. 12.9 und 12.10]. Vor steilen Küsten kann zurückgeworfener Schwell eine unregelmäßige Kreuzsee erzeugen, etwa in der Bucht Fana an der Westküste von Kythira [QUELLE PRÜFEN: heutiger Name der Bucht (Pub. 132: Ormos Fana Kopia)] [@src-nga-pub132-2011, Abs. 12.10].
+Der Seegang bleibt in den Golfen meist kurz und steil. Ein Südwind im Winter läuft jedoch ungehindert in den Saronischen Golf hinein. Nach Süden offene Buchten werden dann unruhig bis unhaltbar: In der Bucht von Neapoli am Nordrand der Elafonisos-Straße steht bei Südwind schwerer Schwell, und die Bucht von Kapsali auf Kythira ist bei Wind zwischen Südost und Südwest nicht sicher [@src-nga-pub132-2011, Abs. 12.9 und 12.10]. Vor steilen Küsten kann zurückgeworfener Schwell eine unregelmäßige Kreuzsee erzeugen, etwa in der Bucht, die Pub. 132 Ormos Fana Kopia nennt, an der Westküste von Kythira; ihr heute gebräuchlicher Name wurde nicht ermittelt [@src-nga-pub132-2011, Abs. 12.10].
