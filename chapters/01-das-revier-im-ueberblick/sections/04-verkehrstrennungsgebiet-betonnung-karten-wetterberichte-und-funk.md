@@ -69,7 +69,7 @@ Die Küstenfunkstellen der Gruppe Málaga senden um 0833, 1133 und 2003 UTC. Nav
 
 Für Notfälle auf See ist Salvamento Marítimo zuständig, mit Leitstellen in Tarifa, Algeciras, Almería und Cartagena; diese vier nennt auch die AEMET. Notruf auf UKW-Kanal 16 und DSC-Kanal 70, telefonisch über 900 202 202 (Salvamento Marítimo) oder 112.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), 1.1, Traffic Control und Caution; Gibraltar, Regulations und Vessel Traffic Service (Sektor 1).
 - NGA, Pub. 113, List of Lights (2011), Nr. 4080, 4116, 4128, 4220, 4420, 4492, 22780, 4600.
