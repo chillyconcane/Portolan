@@ -72,7 +72,7 @@ Der Naturpark Ses Salines umfasst die Salinen im Süden von Ibiza, den Norden vo
 
 Um die Balearen üben häufig U-Boote. Zahlreiche Seekabel laufen zwischen den Inseln und zum Festland; über Kabeltrassen ist das Ankern verboten. Die Lage steht in der Seekarte.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), 4.1, Caution.
 - Govern de les Illes Balears, Cuidam Posidonia, Decreto 25/2018 und Normativa de los campos de boyas regulados (Seitenstand 28.10.2026): https://www.caib.es/sites/cuidamposidonia/es/decree_posidonia/ und https://www.caib.es/sites/cuidamposidonia/es/normativa_de_aplicacian_en_los_campos_de_boyas_regulados/; Karte: https://ideib.caib.es/posidonia/
