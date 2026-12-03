@@ -1,0 +1,17 @@
+id: ref-img-gebietsskizze-provence-und-golfe-du-lion
+file: ref-img-gebietsskizze-provence-und-golfe-du-lion.png
+caption: Gebietsskizze Provence und Golfe du Lion
+description: 'Übersicht des vom Band behandelten Reviers mit fünf nummerierten Orten: Port-Vendres, Sète, Marseille, La Ciotat, Sanary-sur-Mer. Küstengeometrie vereinfacht; keine Seekarte, nicht zur Navigation.'
+purpose: Gebietsskizze des Bands; Quellen und SVG unter quellen/gebietsskizze-band/.
+roles:
+- book_image
+status: stored
+origin: licensed
+license: 'Kartendaten © OpenStreetMap-Mitwirkende, ODbL 1.0; https://www.openstreetmap.org/copyright. Küste: OSM land polygons, Stand 02.12.2026 23:00 UTC. Orte: Overpass, 03.12.2026. Gestaltung Peter Löffler.'
+consent: ''
+created_at: '2026-12-03T12:39:16+00:00'
+links:
+- kind: project
+  id: buch/provence-und-golfe-du-lion
+width_px: 1800
+height_px: 1440
