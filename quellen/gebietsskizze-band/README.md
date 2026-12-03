@@ -20,7 +20,7 @@ Abfragen (vor Auswahl des bandspezifischen Ausschnitts):
 ```
 
 `kuestenlinien.geojson` enthält die vereinfachten OSM-Landpolygone im Kartenrahmen, zugeschnitten und mit der Datensatz-Nummer des Ursprungspakets; `orte.json` die ausgewählten OSM-Originalobjekte samt IDs, Namen und Koordinaten. Ortsmarkierungen verwenden ausschließlich diese abgefragten Koordinaten.
-`gebietsskizze.svg` ist die Vektorquelle, `gebietsskizze.png` die Buchzuordnung als projektweites Bild (Rolle `book_image`, Zustand `stored`). Keine automatische Bildfreigabe und kein Manuskripteinbau.
+`gebietsskizze.svg` ist die Vektorquelle, `gebietsskizze.png` die Buchzuordnung als projektweites Bild (Rolle `book_image`, Zustand `approved`). Keine automatische Bildfreigabe und kein Manuskripteinbau.
 
 ## Lizenz und Grenzen
 
@@ -30,3 +30,7 @@ Gemeinschaftsdaten, nicht amtlich, möglicherweise unvollständig. Keine Tiefen,
 Zusätzliche kleinere Orte: Datenstand 2026-12-03T12:34:51Z; vollständige Abfrage in `kleinere-orte.overpassql`. Grundabfrage in `orte.overpassql`.
 
 Bildzuordnung: `reference-images/ref-img-gebietsskizze-sardinien.yml`, Bilddatei `reference-images/ref-img-gebietsskizze-sardinien.png`; Projektzuordnung `buch/sardinien`. SHA-256 der PNG-Datei: `5db11a8a6bc46a35c1d0127f97a49fbb79c4d62ad66ce1f3870052da7dbaddce`.
+
+## Persönliche Bildfreigabe
+
+Die unveränderte Gebietsskizze wurde ausdrücklich freigegeben. Konto, Zeitpunkt, Bildprüfsumme, geprüfter Buchstand und persönlich verifizierter Bevollmächtigungsnachweis sind in `bildfreigabe.json` dokumentiert. Dies ist keine Manuskriptplatzierung und kein persönlicher Inhaltsnachweis für eine veröffentlichbare Auflage.
