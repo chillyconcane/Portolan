@@ -69,7 +69,7 @@ Die spanischen Islas Chafarinas sind ein Schutzgebiet des Netzes Natura 2000 mit
 
 (Alle Angaben dieses Abschnitts Stand 2011, soweit nicht anders vermerkt.)
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131, Sailing Directions (Enroute) Western Mediterranean, 15. Aufl. 2011
 - Auswärtiges Amt: Algerien, Teilreisewarnung (Stand 2.12.2026, unverändert gültig seit 29.8.2026)
