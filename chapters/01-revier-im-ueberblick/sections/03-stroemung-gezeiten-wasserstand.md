@@ -29,7 +29,9 @@ An der italienischen Küste der Adria ist der Wind der Motor fast jeder Wasserbe
 
 ### Küstenstrom
 
-Großräumig dreht sich das Wasser der Adria gegen den Uhrzeiger: an der Balkanseite hinauf nach Norden, an der italienischen Seite wieder hinab. Für Yachten auf dem Weg von Venedig nach Apulien läuft der Strom also mit, auf dem Weg nach Norden dagegen. [QUELLE PRÜFEN: Den Umlauf beschreibt Pub. 132, die Vorlage für Band 1; die Pub. 131 nennt nur den örtlichen Küstenstrom. Typische Stromstärken an der italienischen Küste mit aktueller Quelle bestätigen]
+Großräumig dreht sich das Wasser der Adria gegen den Uhrzeiger: an der Balkanseite hinauf nach Norden, an der italienischen Seite wieder hinab. Für Yachten auf dem Weg von Venedig nach Apulien läuft der Strom also mit, auf dem Weg nach Norden dagegen.
+
+Messungen bestätigen dieses Bild. Mit Driftbojen und Strömungsprofilern haben Ozeanografen gezeigt, dass die Adria in drei Becken zerfällt, in denen das Wasser jeweils gegen den Uhrzeiger kreist. An der italienischen Küste entsteht daraus ein Randstrom nach Süden, den das Süßwasser des Po speist [@src-article-ursella-gacic-2001]. Wie kräftig er läuft, hängt vom Wind ab: Bora und Maestral verstärken ihn und schieben ihn weiter von der Küste weg, ein anhaltender Scirocco drückt das Wasser dagegen nach Norden. Am lebhaftesten ist die Strömung im Herbst, im Sommer am schwächsten [@src-article-ursella-poulain-signell-2007]. Eine typische Stromstärke für die italienische Küste nennen beide Arbeiten nicht; einzelne Messungen lagen an der Oberfläche um 10 bis 20 cm/s, also bei 0,2 bis 0,4 kn. Für die Törnplanung bleiben die örtlichen Werte der Vorlage maßgeblich, die bei Starkwind deutlich höher liegen.
 
 Die Vorlage beschreibt diesen Strom an mehreren Stellen der apulischen Küste. Vor Monopoli und Bari folgt er der Küste nach Südost; frischer Nordwind kann ihn auf 2 bis 3 kn beschleunigen. Ein kräftiger Südost kann ihn vor Bari umkehren. Vor Otranto läuft er selbst gegen einen Südostwind südwärts; in den Sommermonaten sind dort Werte bis 1,5 kn beobachtet. Vor Tarent, auf der anderen Seite des Absatzes, setzt der Strom schwach nach West und macht sich nur bei starkem Ostwind bemerkbar.
 
@@ -55,7 +57,11 @@ Weht der Wind längere Zeit auf die Küste, staut er das Wasser auf. Die Vorlage
 - **Bora vor Ancona:** Nord bis Nordost hebt den Wasserspiegel um bis zu 0,9 m.
 - **Südost in der Nordadria:** Starker Scirocco schiebt das Wasser in die Lagune. In Chioggia steigt es dann um bis zu 1,2 m über das Normalmaß; in Venedig können Südostlagen zur Springzeit die Kais überfluten.
 
-Dieses Hochwasser heißt in Venedig *acqua alta*. Die höchsten Wasserstände bringt das Jahr von Oktober bis Dezember, die niedrigsten im Januar und Februar. Die Stadt Venedig veröffentlicht eine Vorhersage des Wasserstands, die 2011 rund 36 Stunden vorausreichte. [QUELLE PRÜFEN: heutige Hochwasservorhersage für Venedig und die Nordadria (Centro Previsioni e Segnalazioni Maree), Vorhersagezeitraum und Adresse; Betrieb der Sperrwerke MOSE an den Lagunenzugängen, deren Bau 2008 begonnen hatte]
+Dieses Hochwasser heißt in Venedig *acqua alta*. Die höchsten Wasserstände bringt das Jahr von Oktober bis Dezember, die niedrigsten im Januar und Februar. Die Stadt Venedig veröffentlicht eine Vorhersage des Wasserstands, die 2011 rund 36 Stunden vorausreichte.
+
+Heute gibt das Centro Previsioni e Segnalazioni Maree der Stadt Venedig die Wasserstandsvorhersage heraus, gemeinsam mit dem staatlichen Umweltinstitut ISPRA und dem Forschungsrat CNR. Sie bezieht sich auf den Pegel Punta della Salute und reicht zwei bis drei Tage voraus [@src-web-venezia-tavolo-tecnico-2024]. Auf der Seite des Centro stehen Grafik und Bulletin zum Herunterladen, Messwerte in Echtzeit und eine Wellenvorhersage; über einen Telegram-Dienst des Centro (centromareevenezia_bot) kommen Vorhersagen und Messungen aufs Telefon, über den Kanal „Centro Maree Avvisa“ die Hochwasserwarnungen [@src-web-venezia-centro-maree-2026].
+
+Seit 2020 können die Lagunenzugänge Lido, Malamocco und Chioggia bei drohendem Hochwasser mit den beweglichen Sperrwerken des MOSE geschlossen werden. Solange die Tore stehen, ist die Durchfahrt gesperrt; beim Einsatz im Oktober 2020 dauerte das rund neun Stunden [@src-web-fattoquotidiano-mose-2020]. Wer bei Scirocco und Springzeit in die Lagune will oder hinaus, fragt vorher beim Hafen oder bei der Capitaneria nach. Wie oft und nach welcher Schwelle der MOSE heute geschlossen wird, ließ sich nicht aus einer aktuellen amtlichen Quelle ermitteln.
 
 ### Strom in Einfahrten
 
@@ -74,3 +80,8 @@ Viele kleinere Häfen zwischen Gargano und Po-Delta liegen an Flussmündungen od
 ### Quellen
 
 - National Geospatial-Intelligence Agency: Sailing Directions (Enroute) Western Mediterranean, Pub. 131, 15. Aufl. 2011, Explanatory Remarks (Currents), 16.11 (Taranto), 17.4 (Otranto), 17.9 (Monopoli), Bari, 17.18 (Golfo di Manfredonia), 18.18 (Ancona), Ravenna, 19.2 (Po-Delta), Chioggia, 19.9 (Malamocco), 19.10 (Lido) und 20.4 bis 20.6 (Grado), jeweils Tides—Currents.
+- L. Ursella, M. Gačić: Use of the Acoustic Doppler Current Profiler (ADCP) in the study of the circulation of the Adriatic Sea. Annales Geophysicae 19 (2001), 1183–1193. https://angeo.copernicus.org/articles/19/1183/2001/angeo-19-1183-2001.pdf, abgerufen 3.12.2026.
+- L. Ursella, P.-M. Poulain, R. P. Signell: Surface drifter derived circulation in the northern and middle Adriatic Sea: Response to wind regime and season. Journal of Geophysical Research 112 (2007), doi:10.1029/2005JC003177; Zusammenfassung beim USGS. https://www.usgs.gov/publications/surface-drifter-derived-circulation-northern-and-middle-adriatic-sea-response-wind, abgerufen 3.12.2026.
+- Comune di Venezia, Centro Previsioni e Segnalazioni Maree: Tavolo tecnico (3.10.2024). https://comune.venezia.it/sites/comune.venezia.it/files/documenti/Centro_Maree/Tavolo_tecnico_20241003.pdf, abgerufen 1.12.2026.
+- Comune di Venezia: Centro Previsioni e Segnalazioni Maree (aktualisiert 26.11.2026). https://www.comune.venezia.it/it/content/centro-previsioni-e-segnalazioni-maree, abgerufen 3.12.2026.
+- Il Fatto Quotidiano: Il dilemma di Venezia, quando il Mose è attivo il commercio navale resta bloccato per ore (28.10.2020). https://www.ilfattoquotidiano.it/2020/10/28/il-dilemma-di-venezia-quando-il-mose-e-attivo-il-commercio-navale-resta-bloccato-per-ore-la-soluzione-ce-gia-ma-e-ferma-da-errori-e-ritardi/5980183/, abgerufen 1.12.2026.
