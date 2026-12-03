@@ -5,7 +5,7 @@ title: "Meltemi"
 status: writing
 fact_check: requested   # disabled | optional | requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -25,7 +25,7 @@ Ausgewertet: Pub. 132 (2011), Sektoren 6, 14 und 18; Pub. 113 (2011); ergänzend
 
 ## Manuskript
 
-Der Meltemi prägt das Segeln in der Südägäis mehr als jeder andere Umstand. Wer ihn in die Planung einbezieht, segelt schnell und sicher; wer ihn ignoriert, sitzt tagelang im Hafen oder kämpft sich gegenan durch eine kurze, steile See.
+Der Meltemi bestimmt im Sommer wesentlich, welche Schläge in der Südägäis möglich sind. Gegen ihn zu kreuzen bedeutet oft kurze, steile See; je nach Lage kann er eine Yacht tagelang im Hafen festhalten. Seine Richtung und Stärke gehören deshalb von Anfang an in die Törnplanung.
 
 ### Zeit und Richtung
 
