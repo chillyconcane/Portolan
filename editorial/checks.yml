@@ -27,3 +27,16 @@ checks:
   report: editorial/sprachrevision-2026-12-03-sec-01-02-bora.md
   note: Gezielte Wiederholungs-/Satzbaukorrektur, keine neue fachliche oder rechtliche Gesamtprüfung.
   notes: 0
+- id: pr-003
+  kind: language
+  scope:
+  - sec-01-03-scirocco-maestral-gewitter
+  date: '2026-12-03'
+  result: passed
+  time: '21:05'
+  commit: 125c3238706bb7d9d644aeca5198e1222e3211e5
+  digests:
+    sec-01-03-scirocco-maestral-gewitter: sha256:df99fea24392e469
+  report: editorial/sprachrevision-2026-12-03-sec-01-03-scirocco-maestral-gewitter.md
+  note: Gezielte Wiederholungs-/Satzbaukorrektur, keine neue fachliche oder rechtliche Gesamtprüfung.
+  notes: 0

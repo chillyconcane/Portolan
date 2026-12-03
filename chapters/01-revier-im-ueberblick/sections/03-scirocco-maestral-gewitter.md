@@ -25,7 +25,7 @@ Werden in separaten Laufdateien dokumentiert.
 
 ## Manuskript
 
-Neben der Bora bestimmen vor allem der Scirocco aus Südost, der Libeccio aus Südwest und im Sommer der Maestral aus Nordwest das Wetter in der Adria. Im Süden der Ostküste herrschen nach der Vorlage im Winter Winde aus NNW über N bis NNO vor, Südost- und Südwestwinde sind aber häufig. Im Sommer weht der Wind dort überwiegend aus WNW über N bis NO, Südost- und Südwestwinde sind dann selten (Stand 2011).
+Für die südliche Ostadria unterscheidet die Vorlage deutlich zwischen Winter und Sommer. Im Winter überwiegen dort Winde aus NNW über N bis NNO; häufig weht es auch aus Südost und Südwest. Im Sommer herrschen Richtungen von WNW über N bis NO vor, während Südost und Südwest selten sind (Stand 2011). Neben der Bora zählen der Scirocco aus Südost, der Libeccio aus Südwest und der sommerliche Maestral aus Nordwest zu den prägenden Winden der Adria.
 
 ### Scirocco
 
@@ -62,7 +62,7 @@ Vorzeichen sind Quellwolken, die schon am Vormittag höher als breit wachsen, un
 
 Im Süden und in den dalmatinischen Kanälen verschlechtert der Scirocco die Sicht.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 9.1, 10.1 und 11.1, Winds—Weather.
 - NGA, Pub. 131 (2011), Sektor 19 (Chioggia), Tides—Currents (Wasserstand bei Scirocco).
