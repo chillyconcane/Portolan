@@ -240,6 +240,7 @@ structure:
       path: chapters/07-kalabrische-seite-der-strasse-von-messina/sections/03-von-capo-dellarmi-bis-capo-spartivento.md
 
 public:
+  show: true
   site: true
   search: true
   feedback: "off"
