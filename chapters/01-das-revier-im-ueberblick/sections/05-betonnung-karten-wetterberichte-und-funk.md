@@ -47,20 +47,49 @@ Für die Ansteuerung des Reviers sind vor allem diese Feuer wichtig (Kennung, Tr
 | Sigri, Westküste Lesbos | 39° 12,8′ N, 25° 49,9′ E | Fl(2) W 15 s | 21 sm |
 | Kap Papas, Westspitze Ikaria | 37° 30,8′ N, 25° 58,8′ E | Fl W 20 s | 25 sm |
 
-[QUELLE PRÜFEN: Kennungen, Tragweiten und Positionen gegen das aktuelle griechische Leuchtfeuerverzeichnis bzw. die aktuelle Pub. 113 abgleichen; Feuer für Thasos, Samothraki, Chios und Samos ergänzen.]
+Ergänzend für Thasos, Samothraki, Chios und Samos nach Pub. 113 (Stand 2011) [@src-nga-pub113-2011]:
+
+| Feuer | Lage | Kennung | Tragweite |
+|---|---|---|---|
+| Thasos, Kopf des Westwellenbrechers | 40° 47,0′ N, 24° 42,7′ E | Fl G 2 s | 4 sm |
+| Kamariotissa, Samothraki, Wellenbrecher | 40° 28,4′ N, 25° 28,1′ E | Fl R 3 s | 3 sm |
+| Venetiko, Südküste Chios | 38° 07,6′ N, 26° 00,8′ E | Fl(2) W 15 s | 12 sm |
+| Strovilo, nördlich der Stadt Chios | 38° 33,3′ N, 26° 09,8′ E | Fl W 5 s | 10 sm |
+| Pasas, Oinousses | 38° 30,1′ N, 26° 17,7′ E | Fl(2) W 20 s | 11 sm |
+| Vathy, Samos, Molenkopf | 37° 45,3′ N, 26° 58,2′ E | Fl R 3 s | 4 sm |
+
+Für Venetiko, Strovilo und Pasas nennt eine 2025 überarbeitete Leuchtturmliste dieselben Kennungen [@src-web-ibiblio-lighthouses-aegean]. Für die Hafenfeuer von Thasos, Samothraki und Samos und für die übrigen Feuer der ersten Tabelle wurde kein Abgleich mit einer aktuellen Liste ermittelt; maßgeblich ist das amtliche Leuchtfeuerverzeichnis.
 
 Kleine Feuer an Hafeneinfahrten und auf Inselchen fallen gelegentlich aus oder werden verändert. Bei Nacht ist deshalb mehr als ein Feuer zur Standortbestimmung heranzuziehen.
 
 ### Seekarten
 
-Maßgeblich sind die Seekarten des griechischen Hydrographischen Dienstes. Pub. 132 verweist bei Kabeltrassen, Sperrflächen und Ankerverboten immer wieder auf die Karte, weil sie dort genauer eingetragen sind, als ein Text sie beschreiben kann. In den Sporaden ist die Vermessung teils lückenhaft, und bei Nordost treibt dort häufig Seegras und Treibholz [@src-nga-pub132-2011, Abs. 16.10]. [QUELLE PRÜFEN: aktuelles Kartenwerk des griechischen Hydrographischen Dienstes für die Nordägäis (Blattnummern und Maßstäbe) und verbreitete private Kartenwerke für Yachten nennen.]
+Maßgeblich sind die Seekarten des griechischen Hydrographischen Dienstes. Pub. 132 verweist bei Kabeltrassen, Sperrflächen und Ankerverboten immer wieder auf die Karte, weil sie dort genauer eingetragen sind, als ein Text sie beschreiben kann. In den Sporaden ist die Vermessung teils lückenhaft, und bei Nordost treibt dort häufig Seegras und Treibholz [@src-nga-pub132-2011, Abs. 16.10].
+
+Aus dem Katalog des griechischen Hydrographischen Dienstes (Stand 2017) betreffen unter anderem diese Blätter das Revier [@src-web-hnhs-katalog-2017]:
+
+- **Übersegler:** 31 Nördlicher Euböischer Golf bis Golf von Kavala (1 : 250.000).
+- **Thessaloniki bis Thasos:** 3111 Ansteuerung von Thessaloniki (1 : 50.000); 3211 Strymonischer Golf und Golf von Ierissos bis Thasos sowie 3212 Kap Vrasidas bis Kap Fanari mit Thasos (je 1 : 75.000); 321 Strymonischer Golf bis Limnos (1 : 150.000).
+- **Sporaden und Pagasitischer Golf:** 312 Kap Platamon bis Skyros mit dem Pagasitischen Golf und 331 Nördliche Sporaden bis Agios Efstratios (je 1 : 150.000); 3312 Alonissos bis Psathoura (1 : 50.000).
+- **Ostägäis (je 1 : 150.000):** 323 Limnos und Agios Efstratios, 332 Lesbos, 333 Kafireas-Straße bis Chios, 334 Chios und Psara bis Samos, jeweils mit der gegenüberliegenden kleinasiatischen Küste.
+
+Die meisten Blätter beruhen auf ED50, die Karte 321 auf WGS 84 [@src-web-hnhs-katalog-2017]. Neuere Ausgaben und die derzeit angebotenen privaten Kartenwerke für die Nordägäis wurden nicht ermittelt.
 
 ### Wetterberichte
 
-Der griechische Wetterdienst gibt Seewetterberichte für festgelegte Seegebiete heraus. Für dieses Revier sendet vor allem die Küstenfunkstelle Limnos über NAVTEX auf 518 kHz; sie deckt unter anderem die nordwestliche und nordöstliche Ägäis, das Thrakische Meer, den Thermaischen Golf, die mittlere Ägäis und das Meer um Samos ab. Für Ikaria, Fourni und Samos überträgt auch die Station Iraklio die Berichte [@src-web-sailingissues-forecasts]. Die Küstenfunkstelle Olympia Radio sendet Wetterberichte in Griechisch und Englisch über UKW-Relaisstationen, für dieses Revier unter anderem über Pilio für Volos und Skiathos (Kanal 60), Sfendami bei Thessaloniki (Kanal 23), Thasos (Kanal 85), Limnos (Kanal 82), Mytilini (Kanal 01) und Chios (Kanal 85); Sturmwarnungen gibt es auf Anfrage auch über Kanal 16 [@src-web-sailingissues-forecasts]. [QUELLE PRÜFEN: Sendezeiten und Kanäle von NAVTEX und Olympia Radio gegen die aktuelle Liste des Wetterdienstes und der Küstenfunkstellen prüfen.]
+Der griechische Wetterdienst gibt Seewetterberichte für festgelegte Seegebiete heraus. Für dieses Revier sendet vor allem die Küstenfunkstelle Limnos über NAVTEX auf 518 kHz; sie deckt unter anderem die nordwestliche und nordöstliche Ägäis, das Thrakische Meer, den Thermaischen Golf, die mittlere Ägäis und das Meer um Samos ab. Für Ikaria, Fourni und Samos überträgt auch die Station Iraklio die Berichte [@src-web-sailingissues-forecasts]. Die Küstenfunkstelle Olympia Radio sendet Wetterberichte in Griechisch und Englisch über UKW-Relaisstationen, für dieses Revier unter anderem über Pilio für Volos und Skiathos (Kanal 60), Sfendami bei Thessaloniki (Kanal 23), Thasos (Kanal 85), Limnos (Kanal 82), Mytilini (Kanal 01) und Chios (Kanal 85); Sturmwarnungen gibt es auf Anfrage auch über Kanal 16 [@src-web-sailingissues-forecasts].
+
+In der Liste der Internationalen Fernmeldeunion (Stand 2011) sind die beiden Stationen so verzeichnet [@src-web-itu-navtex-2011]:
+
+| Station | Kennbuchstabe | Sendezeiten (UTC) |
+|---|---|---|
+| Limnos | L | 01.50, 05.50, 09.50, 13.50, 17.50, 21.50 |
+| Iraklio | H | 01.10, 05.10, 09.10, 13.10, 17.10, 21.10 |
+
+Olympia Radio hört ständig auf Kanal 16 [@src-web-itu-grc-2017]. Die oben genannten Relaiskanäle stammen aus einem Segelportal; das Verzeichnis der Fernmeldeunion nennt für die Relaisstationen nur den DSC-Kanal 70 [@src-web-itu-grc-2017]. Für Thessaloniki gibt eine Revierbeschreibung von 2017 die Kanäle 23 und 24 an [@src-web-cruiserswiki-thessaloniki]. Amtlich bestätigt wurden die Sprechkanäle nicht.
 
 ### Funk und Verkehrsdienste
 
-- **Hafenbehörden:** Die Hafenpolizei (Limenarchio) ist in den größeren Häfen über UKW erreichbar. [QUELLE PRÜFEN: üblicher Arbeitskanal der Hafenbehörden im Revier.]
-- **Thessaloniki und Volos:** In beiden Häfen gibt es Verkehrs- und Lotsendienste für die Berufsschifffahrt. [QUELLE PRÜFEN: aktuelle VTS-Kanäle für Thessaloniki und Volos.]
+- **Hafenbehörden:** Die Hafenpolizei (Limenarchio) ist in den größeren Häfen über UKW erreichbar, nach einer Übersicht für Wassersportler in der Regel auf Kanal 12, wobei einzelne Häfen und Marinas eigene Kanäle haben [@src-web-allovergreece-vhf]. In Thessaloniki hört die Küstenwache nach einer Revierbeschreibung Kanal 12, die Marina Aretsou Kanal 9 (Stand 2017) [@src-web-cruiserswiki-thessaloniki]. Eine amtliche Gesamtliste wurde nicht ermittelt.
+- **Thessaloniki und Volos:** In beiden Häfen gibt es Verkehrs- und Lotsendienste für die Berufsschifffahrt. Ihre aktuellen UKW-Kanäle wurden nicht ermittelt; die ausgewerteten Übersichten führen für diese Häfen keinen Verkehrsdienst auf [@src-web-allovergreece-vhf; @src-web-cruiserswiki-thessaloniki].
 - **Türkische Küste:** Nahe der Seegrenze hört man auch türkische Stationen. Hinweise zur Seegrenze in Abschnitt 1.6.

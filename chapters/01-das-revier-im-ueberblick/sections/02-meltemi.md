@@ -31,7 +31,9 @@ Auch in der Nordägäis ist der Meltemi der Wind, nach dem sich die Sommerplanun
 
 Die Seehandbücher nennen den Meltemi Etesien. Über der Ägäis ist Nordwind von Mai bis September am wahrscheinlichsten [@src-nga-pub132-2011, Abs. 14.37]. Vor Thessaloniki weht er im Sommer zeitweise sehr kräftig, erreicht Sturmstärke und wirbelt an Land Staub auf [@src-nga-pub132-2011, Abs. 17.5–17.8]. Um Chios herrschen von April bis Oktober Nordwinde vor [@src-nga-pub132-2011, Abs. 19.10], um Samos von März bis Oktober Nordwest [@src-nga-pub132-2011, Abs. 19.1]. Vor Lesbos kommt der Sommerwind meist aus Nord und Ost [@src-nga-pub132-2011, Abs. 20.8], vor der Südküste von Limnos überwiegt das ganze Jahr über Ostwind [@src-nga-pub132-2011, Abs. 20.19].
 
-[QUELLE PRÜFEN: typische Stärke (oft 4 bis 6 Bft, in Spitzen 7 bis 8 Bft), Tagesgang und Unterschiede zwischen westlicher Nordägäis (Sporaden, Chalkidiki) und Ostägäis (Lesbos bis Samos) mit aktueller meteorologischer Quelle belegen.]
+Über der ganzen Ägäis hat der Meltemi seine Hauptzeit von etwa Mitte Mai bis Mitte September; in Einzelfällen bringt er es auf 7 bis 8 Bft und kann ohne Vorzeichen bei klarem Himmel aufkommen [@src-web-wikipedia-etesian]. Im Juli und August weht er am häufigsten und am stärksten. An einem typischen Tag nimmt er nach einem Segelportal am frühen Nachmittag auf 4 bis 5 Bft zu und lässt gegen Abend nach; nicht selten erreicht er aber 5 bis 7 Bft, weht dann durch die Nacht und hält mehrere Tage, gelegentlich bis zu zehn [@src-web-sailingissues-meltemi].
+
+Innerhalb des Reviers gibt es Unterschiede. In den Sporaden kommt er nach einer weiteren Quelle meist aus Nordost mit 4 bis 7 Bft, in Chalkidiki dagegen weht er selten [@src-web-yachting-winde-2025]. Für die Ostägäis zwischen Lesbos und Samos wurden keine eigenen Angaben zu Stärke und Tagesgang ermittelt; dort gelten die Beobachtungen aus Pub. 132 oben.
 
 ### Wo der Meltemi voll trifft
 

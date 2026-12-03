@@ -67,3 +67,333 @@ references:
   accessed: *id001
   gw:
     kind: web
+- id: src-web-aade-etepai-faq-2026
+  type: webpage
+  title: 'eTEPAI: Häufige Fragen (Stand 23.1.2026, griechisch)'
+  author:
+  - family: AADE
+    given: Unabhängige Behörde für öffentliche Einnahmen
+  URL: https://www.aade.gr/sites/default/files/2026-02/FAQs_e-tepai.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-aade-etepai-merkblatt
+  type: webpage
+  title: 'eTEPAI: Informationsblatt (englisch)'
+  author:
+  - family: AADE
+    given: Unabhängige Behörde für öffentliche Einnahmen
+  URL: https://aade.gr/dl_assets/etepai/etepai_e-brochure_en.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-aade-transit-log
+  type: webpage
+  title: Transit Log
+  author:
+  - family: AADE
+    given: Unabhängige Behörde für öffentliche Einnahmen
+  URL: https://www.aade.gr/en/transit-log
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-allovergreece-vhf
+  type: webpage
+  title: VHF channels in Greece
+  author:
+  - literal: All Over Greece
+  URL: https://www.allovergreece.com/en/vhf-channels-in-greece
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-athosguide-avaton-2026
+  type: webpage
+  title: Athos Avaton (14.4.2026)
+  author:
+  - literal: Athos Guide
+  URL: https://athos.guide/en/blog/athos-avaton
+  accessed: &id002
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-bgen-prinos-2026
+  type: webpage
+  title: EnEarth gets permit for carbon storage at offshore oil field in Greece (12.3.2026)
+  author:
+  - literal: Balkan Green Energy News
+  URL: https://balkangreenenergynews.com/enearth-gets-permit-for-carbon-storage-at-offshore-oil-field-in-greece/
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-cruiserswiki-samos-sea
+  type: webpage
+  title: Cruising the Samos Sea Islands
+  author:
+  - literal: CruisersWiki
+  URL: https://www.cruiserswiki.org/wiki/Cruising_the_Samos_Sea_Islands
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-cruiserswiki-thessaloniki
+  type: webpage
+  title: Salonica
+  author:
+  - literal: CruisersWiki
+  URL: https://www.cruiserswiki.org/wiki/Salonica
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-figaro-alonissos-2026
+  type: webpage
+  title: 'Parc marin d''Alonissos : quelles règles pour naviguer dans les Sporades
+    du Nord (19.8.2026)'
+  author:
+  - literal: Figaro Nautisme
+  URL: https://figaronautisme.meteoconsult.fr/actus-nautisme-escales/2026-08-19/91241-parc-marin-dalonissos-quelles-regles-pour-naviguer-dans-les-sporades-du-nord
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-hnhs-katalog-2017
+  type: webpage
+  title: 'Hellenic Navy Hydrographic Service: Catalogue of Nautical Charts and Publications
+    (12.10.2017)'
+  author:
+  - literal: Hellenic Navy Hydrographic Service
+  URL: https://iho.int/mtg_docs/enc/enc_availability/BckupCharts/Greece_HNHS_CATALOG_EN_20171012.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-ibiblio-lighthouses-aegean
+  type: webpage
+  title: 'Lighthouses of Greece: Northern Aegean Islands (rev. 22.11.2025)'
+  author:
+  - literal: The Lighthouse Directory
+  URL: https://ibiblio.org/lighthouse/grcae.htm
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-itu-grc-2017
+  type: webpage
+  title: 'Coast stations: notes for Greece (Olympia Radio), Stand 1.8.2017'
+  author:
+  - literal: Internationale Fernmeldeunion (ITU)
+  URL: https://itu.int/mms/mars/coast/notes/GRC.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-itu-navtex-2011
+  type: webpage
+  title: Coast stations participating in the NAVTEX services (GMDSS.1/Circ.13, Annex
+    7)
+  author:
+  - literal: Internationale Fernmeldeunion (ITU)
+  URL: https://www.itu.int/net/ITU-R/terrestrial/docs/mars/Preface/Table4_CoastStationsParticipatingInTheNAVTEX-services.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-medgulets-fourni-2026
+  type: webpage
+  title: Fourni (17.8.2026)
+  author:
+  - literal: MedGulets
+  URL: https://blog.medgulets.com/greece/fourni
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-mfa-ees-2026
+  type: webpage
+  title: New EU Digital Entry/Exit System takes full effect on the 10th of April 2026
+    (16.4.2026)
+  author:
+  - family: Griechisches Außenministerium
+    given: Botschaft Dublin
+  URL: https://www.mfa.gr/ireland/en/?p=728
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-necca-alonissos
+  type: webpage
+  title: Management Unit of Alonissos – Northern Sporades National Park
+  author:
+  - literal: NECCA
+  URL: https://necca.gov.gr/en/mdpp/management-unit-of-alonissos-northern-sporades-national-park-and-protected-areas-of-eastern-thessaly/
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-noonsite-2025
+  type: webpage
+  title: 'Cruising Greece: What to watch out for in 2025 (9.5.2025)'
+  author:
+  - literal: Noonsite
+  URL: https://v2.noonsite.com/?p=1157127
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-noonsite-etl-2024
+  type: webpage
+  title: 'Greece: New Digital Transit Log System for Foreign Yachts (16.8.2024, ergänzt
+    April 2025)'
+  author:
+  - literal: Noonsite
+  URL: https://www.noonsite.com/news/greece-new-digital-transit-log-system-for-foreign-yachts/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-noonsite-lesvos
+  type: webpage
+  title: 'Lesvos: Clearance (2015/2018)'
+  author:
+  - literal: Noonsite
+  URL: https://www.noonsite.com/place/greece/eastern-sporades/lesvos/view/clearance
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-noonsite-rules-2022
+  type: webpage
+  title: 'Greece: Rules Tighten for Visiting Yachts (2022)'
+  author:
+  - literal: Noonsite
+  URL: https://www.noonsite.com/news/greece-rules-tighten-for-visiting-yachts/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-pantaenius-versicherung-2022
+  type: webpage
+  title: What is the mandatory insurance by law for Greece? (13.12.2022)
+  author:
+  - literal: Pantaenius
+  URL: https://www.pantaenius.com/gr-en/insights/journal/article/what-is-the-mandatory-insurance-by-law-for-greece/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-sailingissues-formalities
+  type: webpage
+  title: Formalities Greece
+  author:
+  - literal: Sailingissues.com
+  URL: https://sailingissues.com/formalities.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-sailingissues-greece-turkey
+  type: webpage
+  title: Sailing between Greece and Turkey
+  author:
+  - literal: Sailingissues.com
+  URL: https://sailingissues.com/yachting-guide/sailing-between-greece-turkey.html
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-sailingissues-meltemi
+  type: webpage
+  title: Meltemi
+  author:
+  - literal: Sailingissues.com
+  URL: https://sailingissues.com/meltemi.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-wikipedia-etesian
+  type: webpage
+  title: Etesian
+  author:
+  - literal: Wikipedia
+  URL: https://en.wikipedia.org/wiki/Etesian
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-wikipedia-klima-griechenland
+  type: webpage
+  title: Climate of Greece
+  author:
+  - literal: Wikipedia
+  URL: https://en.wikipedia.org/wiki/Climate_of_Greece
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-wikipedia-mycale
+  type: webpage
+  title: Mycale Strait
+  author:
+  - literal: Wikipedia
+  URL: https://en.wikipedia.org/wiki/Mycale_Strait
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-yachting-winde-2025
+  type: webpage
+  title: What are the wind conditions in Greece for sailing? (30.5.2025)
+  author:
+  - literal: Yachting.com
+  URL: https://www.yachting.com/en-gb/news/typical-winds-in-greece
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-yachtingmonthly-athos-2025
+  type: webpage
+  title: Sailing to the monastic republic of Mount Athos (25.6.2025)
+  author:
+  - literal: Yachting Monthly
+  URL: https://www.yachtingmonthly.com/cruising/cruising-life/sailing-to-the-monastic-republic-of-mount-athos-102012
+  accessed: *id002
+  gw:
+    kind: web
