@@ -67,7 +67,7 @@ Für Notfälle auf See ist Salvamento Marítimo zuständig, die staatliche Seeno
 
 Häfen und Marinas rufen auf UKW Kanal 9 oder auf einem eigenen Kanal; die Angaben stehen in den Hafenkapiteln.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 113, List of Lights (2011), Islas Baleares, Nr. 4748, 4784, 4804, 5032, 4892, 4872, 5116, 5224, 5236, 5180 (Reihenfolge wie in der Tabelle) und 5030 (Illa Mitjana).
 - NGA, Pub. 131 (2011), Preface und Sektor 4.
