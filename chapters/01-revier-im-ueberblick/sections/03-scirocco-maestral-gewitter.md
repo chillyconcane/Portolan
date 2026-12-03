@@ -34,12 +34,11 @@ Der Scirocco (kroatisch *jugo*) weht aus Südost. Mit Winden aus SO, S und SW ka
 - Er bringt oft diesiges Wetter und schlechte Sicht, was das Anlaufen der Häfen erschwert.
 - In Mitteldalmatien weht er frisch durch die Kanäle zwischen den Inseln und bringt Nebel. Er kündigt sich durch Wolken über den Gipfeln des Festlands und der großen Inseln an; oft ist die Luft vorher so klar, dass von Dalmatien aus der Gargano zu sehen ist.
 - In Norddalmatien bringen Südostwinde im Frühjahr und Sommer Regenböen und halten meist zwei bis drei Tage an. Im Winter weht der Scirocco dort stark und mit Dauerregen, im nördlichen Mali Kvarnerić stärker als im südlichen.
-- Vor der Reede von Manfredonia weht der Scirocco selten stark, und die See wird dort nie sehr hoch.
-- Bei Chioggia bringen Südostwinde meist Regen und sind im Herbst am häufigsten. Starker Scirocco hebt dort den Wasserstand an (siehe 1.4).
+- An der italienischen Gegenküste hebt starker Scirocco den Wasserstand an, bei Chioggia um bis zu 1,2 m (siehe 1.4).
 
 ### Libeccio
 
-Der Libeccio aus Südwest tritt in Norddalmatien für einige Stunden mit großer Stärke auf, flaut dann ab und hält mit Dunst und Regen oft lange an. Scirocco und Libeccio bauen bei Rt Movar und an den Westseiten der Inseln hohen Seegang und starke Ebbströme auf. Südwestwinde erreichen auch im Sommer häufig beträchtliche Stärke und bringen hohe See. Vor Manfredonia fallen sie gelegentlich in kurzen, schweren Böen ein, die das Ein- und Auslaufen gefährlich machen.
+Der Libeccio aus Südwest tritt in Norddalmatien für einige Stunden mit großer Stärke auf, flaut dann ab und hält mit Dunst und Regen oft lange an. Scirocco und Libeccio bauen bei Rt Movar und an den Westseiten der Inseln hohen Seegang und starke Ebbströme auf. Südwestwinde erreichen auch im Sommer häufig beträchtliche Stärke und bringen hohe See.
 
 ### Maestral und Tagesgang
 
@@ -61,12 +60,12 @@ Vorzeichen sind Quellwolken, die schon am Vormittag höher als breit wachsen, un
 
 ### Nebel und Sicht
 
-Bei Chioggia ist Nebel im Winter häufig; ihm geht oft ein schwacher Wind aus W oder SW voraus. Im Süden und in den dalmatinischen Kanälen verschlechtert der Scirocco die Sicht.
+Im Süden und in den dalmatinischen Kanälen verschlechtert der Scirocco die Sicht.
 
 ### Quellen
 
 - NGA, Pub. 132 (2011), 9.1, 10.1 und 11.1, Winds—Weather.
-- NGA, Pub. 131 (2011), Sektor 17 (Manfredonia) und Sektor 19 (Chioggia), Winds—Weather.
+- NGA, Pub. 131 (2011), Sektor 19 (Chioggia), Tides—Currents (Wasserstand bei Scirocco).
 - SeaHelp: Gewitter auf See (8.5.2022). https://www.sea-help.eu/en/guide/croatia-thunderstorms-at-sea/, abgerufen 1.12.2026.
 - SeaHelp: Wind und Wetter in der Adria, Bora (27.4.2021, aktualisiert 30.4.2021). https://www.sea-help.eu/en/adriatic-sea-news/wind-weather-adriatic-croatia-bora/, abgerufen 1.12.2026.
 - yacht.de: Bora, Jugo, Nevera – wann Adria-Winde in Kroatien gefährlich werden (21.7.2026). https://www.yacht.de/segelwissen/wetterkunde/bora-jugo-nevera-winde-kroatien-adria/, abgerufen 1.12.2026.

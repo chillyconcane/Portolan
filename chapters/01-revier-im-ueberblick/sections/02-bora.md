@@ -40,9 +40,6 @@ Wo das Küstengebirge Einschnitte und Pässe hat, bricht die Bora gebündelt zur
 - **Norddalmatien:** Im Süden des Gebiets ist die Bora gemäßigter als im Norden.
 - **Mitteldalmatien:** Am stärksten weht sie vor der Uvala Vrulja am Ostende des Brački kanal. Der ganze Splitski kanal mit seinen Zufahrten und die Südküste von Brač liegen in starken Borawinden. Bei Vis weht sie gleichmäßiger und schwächer als in Lee von Hvar und unter dem Festland.
 - **Albanien:** An der Nordwestküste der Drin-Bucht (Pellg i Drinit) ist die Bora im Winter heftig und häufig; sie wechselt dort mit dem Scirocco ab.
-- **Apulien und Gargano:** In der Zufahrt nach Otranto kann die Bora besonders im Winter heftig wehen und hält meist einige Tage an. Am Gargano heißt sie örtlich *monterese*; sie fällt in heftigen Böen durch die Schluchten des Gebirges auf die Reede von Manfredonia.
-
-An der italienischen Küste kann die Bora auch den Wasserstand anheben, bei Ancona um bis zu 0,9 m.
 
 ### Warnungen und Verhalten
 
@@ -55,7 +52,6 @@ Buchten am Fuß der Gebirge bieten keinen sicheren Schutz, weil die Böen von ob
 ### Quellen
 
 - NGA, Pub. 132 (2011), 9.1, 10.1 und 11.1, Winds—Weather.
-- NGA, Pub. 131 (2011), Sektor 17 (Otranto, Manfredonia) und Sektor 18 (Ancona), Winds—Weather und Tides—Currents.
 - DHMZ, Warnungen: https://meteo.hr/naslovnica-upozorenja.php?lang=en, abgerufen 1.12.2026.
 - yacht.de: Bora, Jugo, Nevera – wann Adria-Winde in Kroatien gefährlich werden (21.7.2026). https://www.yacht.de/segelwissen/wetterkunde/bora-jugo-nevera-winde-kroatien-adria/, abgerufen 1.12.2026.
 - SeaHelp: Wind und Wetter in der Adria, Bora (27.4.2021, aktualisiert 30.4.2021). https://www.sea-help.eu/en/adriatic-sea-news/wind-weather-adriatic-croatia-bora/, abgerufen 1.12.2026.
