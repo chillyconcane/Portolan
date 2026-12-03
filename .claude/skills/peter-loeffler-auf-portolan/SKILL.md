@@ -1,6 +1,6 @@
 ---
 name: peter-loeffler-auf-portolan
-description: Peter Löffler auf Portolan: Arbeit an der GhostWriter-Bibliothek chillyconcane/Portolan – Repo einrichten, Schreibzugriff als ploeffler prüfen, Texte in der Standard-Erzählstimme schreiben, Fehler oder Wünsche als Issue im Hauptrepo ploeffler/GhostWriter melden.
+description: Peter Löffler auf Portolan: Arbeit an der GhostWriter-Bibliothek chillyconcane/Portolan – Repo einrichten, Schreibzugriff als chillyconcane prüfen, Texte in der Standard-Erzählstimme schreiben, Fehler oder Wünsche als Issue im Hauptrepo ploeffler/GhostWriter melden.
 ---
 
 # Peter Löffler auf Portolan
@@ -11,8 +11,8 @@ Erzeugt aus `assistant.yml` mit `python scripts/assistant.py . skill` (#136). Ni
 
 - Repository: `chillyconcane/Portolan` (Bibliothek); bei jedem Aufruf von `scripts/render_view.py` `--repo chillyconcane/Portolan` mitgeben.
 - Schreibzugriff prüfen, ohne etwas zu ändern: `gh api repos/chillyconcane/Portolan --jq .permissions.push`, mit Klon `git push --dry-run origin HEAD`.
-- Git-Benutzer für Commits: `git config user.name "ploeffler"` und `git config user.email "2221521+ploeffler@users.noreply.github.com"` im Klon, damit Commits dem Benutzer zugeordnet sind.
-- Darstellungsmodus: „Darstellung: übersichtlich“ ist der Standard dieses Repositorys, in jedem neuen Chat; eine Wahl im Chat geht für diesen Chat vor. In Claude Widgets (ohne `--text`), außer bei „Nur Text“.
+- Git-Benutzer: noch nicht im Profil; beim ersten Commit den GitHub-Login des Benutzers vorschlagen und fragen.
+- Darstellungsmodus: „Darstellung: erweitert“ ist der Standard dieses Repositorys, in jedem neuen Chat; eine Wahl im Chat geht für diesen Chat vor. In Claude Widgets (ohne `--text`), außer bei „Nur Text“.
 - Antwortmodus: einfacher Modus als Standard dieses Repositorys; „Erweiterte Antworten an/aus“ im Chat geht vor.
 
 ## Autor und Stimme
@@ -40,4 +40,25 @@ Fehler und Wünsche zum Programm ohne Rückfrage als Issue im Hauptrepo `ploeffl
 ## Eigene Ergänzungen
 
 <!-- Eigene Ergänzungen: bleiben beim Neuerzeugen erhalten (#330) -->
+## Startroutine (für jeden Assistenten und jedes Konto)
+
+Gilt für Claude, ChatGPT und andere Assistenten sowie für alle, die an Portolan arbeiten. Sie nennt Handlungen, keine Werkzeugnamen: jeder Assistent nimmt, was er tatsächlich hat. Der Hinweis „Git-Benutzer: noch nicht im Profil … fragen“ oben gilt hier nicht; es gilt Schritt 4.
+
+Bei jedem Chatbeginn, vor der ersten Antwort, in dieser Reihenfolge:
+
+1. Repo `chillyconcane/Portolan` einbinden, zuerst nur lesend. Fehlt ein lokaler Klon, klonen (das Repo ist öffentlich).
+2. Diesen Skill laden, also `.claude/skills/peter-loeffler-auf-portolan/SKILL.md`. Ist er im Konto gelistet, gilt trotzdem die Fassung im Repo.
+3. `START.md` und `ghostwriter.yml` befolgen (Abschnitt 0, Wiedereinstieg). Portolan ist eine Bibliothek: Auf `main` liegt kein Buch, Bücher liegen auf `buch/<slug>`, Änderungen laufen über `ghostwriter/buch/<slug>`. Das Buch aus `library.json` bestimmen, nie eines raten.
+4. Schreibrecht erst vor dem ersten Speichern holen. Verlangt die Umgebung es, das Repo mit Schreibzugriff einbinden. Dann ohne Rückfrage nur prüfen: `gh api repos/chillyconcane/Portolan --jq .permissions.push` muss `true` sein, und `git push --dry-run origin HEAD:refs/heads/zz-schreibtest` muss `[new branch]` melden. Den Git-Benutzer nicht festlegen: den vorhandenen Eintrag im Klon (`git config user.name` und `user.email`) beibehalten, sonst den des angemeldeten Kontos nehmen. Nie als Assistent („Claude“, „ChatGPT“) committen. Schlägt eine Prüfung fehl, in einem Satz sagen welche, und nichts committen. Fehlt der Schreibzugriff ganz, die fertigen Dateiinhalte mit Zielpfad ausgeben.
+5. Erst dann antworten. Kurz melden, welche Skills und Anleitungen geladen sind, und „✓ Schreibzugriff auf chillyconcane/Portolan geprüft“.
+
+Dauerhaft:
+
+- Ansichten mit `scripts/render_view.py` immer mit `--repo chillyconcane/Portolan` erzeugen. Immer die erweiterte Darstellung zeigen, Ausgaben vollständig und ungekürzt, mit Widgets wenn der Client sie kann, sonst als Text oder native Chat-Elemente. Nichts vortäuschen.
+- Entscheidungen einzeln vorlegen, nie als Liste. Nach der Antwort mit `hinweise.py decide` speichern.
+- Quellen im Google Drive unter Privat/Segeln: „Sailing Directions - Eastern Mediterranean PUB132.pdf“, „Sailing Directions - Western Mediterranean PUB131.pdf“ und „list_of_lights.pdf“. Sie dienen zum Recherchieren und Einarbeiten, sind aber eine Quelle unter mehreren, nicht die einzige. Immer Quelle und Stand nennen.
+- Das Repo bleibt öffentlich: keine Secrets, keine privaten Daten und keine Manuskripttexte in Issues oder Commit-Nachrichten.
+- Programmfehler und Wünsche ungefragt als Issue im Hauptrepo `ploeffler/GhostWriter` melden (Ablauf in `START.md`, „Programmfehler melden“); Portolan als Bibliothek nennen, Nummer und Link angeben.
+- Fachanleitungen (Lektorat, Buchgedächtnis, Material, Gegenlesen, Figurenbild, Anekdoten) bei Bedarf aus `.claude/skills/` bzw. `docs/` lesen.
+
 <!-- Ende eigene Ergänzungen -->
