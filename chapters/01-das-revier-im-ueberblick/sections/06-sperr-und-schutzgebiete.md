@@ -61,7 +61,7 @@ In den staatlichen Meeresschutzgebieten (Aree marine protette) gilt fast überal
 
 An der Küste der Straße von Messina wird zu beiden Seiten viel mit Netzen gefischt; nachts auf schlecht beleuchtete Netze und kleine Fischerboote achten.
 
-### Quellen
+### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), 13.19 und 13.20 (Isole Pontine), 13.22 (Gaeta), Nisida, 13.49, 13.50 und 13.56 (Cilento), 13.66 (Scoglio Isca), 15.41 (Fischerei Straße von Messina).
 - Figaro Nautisme: Naviguer à Ventotene et Santo Stefano en 2026 (12.9.2026). https://figaronautisme.meteoconsult.fr/actus-nautisme-escales/2026-09-12/91742-naviguer-a-ventotene-et-santo-stefano-en-2026-les-regles-a-connaitre-dans-laire-marine-protegee, abgerufen 3.12.2026.
