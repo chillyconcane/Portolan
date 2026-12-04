@@ -1,0 +1,325 @@
+{
+  "source_branch": "buch/tuerkische-aegaeis",
+  "source_commit": "719c069777ea7f6d69835334ef686b429b65040b",
+  "source_chapter_id": "ch-01-das-revier-im-ueberblick",
+  "source_chapter_path": "chapters/01-das-revier-im-ueberblick",
+  "source_chapter_title": "Das Revier im Überblick",
+  "target_branch": "buch/revier-tuerkische-aegaeis-grundlagen",
+  "series": "ser-revier-tuerkische-aegaeis",
+  "base_program_commit": "c889257943e99e25121bc7a28399e99219ad4112",
+  "author": "",
+  "copied_words": 3357,
+  "target_chapters": 6,
+  "target_sections": 27,
+  "mapping": [
+    {
+      "source_section_id": "sec-01-01-zum-gebrauch-des-buchs",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md",
+      "source_manuscript_sha256": "06d95ba747520610301e1f75fd0050878fe84cc953f7256c439143e369e56c9b",
+      "target_chapter_id": "ch-01-zum-gebrauch-des-buchs",
+      "sections": [
+        {
+          "id": "sec-01-01-ueberblick",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "51d0fb1f0109948e131ec0861396d957a55b44779eaf09a14720183f0c215081",
+          "content_sha256": "5fa60d5b6a4ba9d2699aa9480f692a84f0a7566f4cca6a219897dfc739d8a5ed"
+        },
+        {
+          "id": "sec-01-02-grundlage-und-stand",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md",
+          "title": "Grundlage und Stand",
+          "source_piece_sha256": "3af094d8845bf50c64b2dbe9d231064ed5aa72cb733408bf3fb1b35337573af8",
+          "content_sha256": "d808c811836729223ce588f50c8e0340f6617b4fe3b800d9cda5fe1d28fdeaec"
+        },
+        {
+          "id": "sec-01-03-einheiten-und-richtungen",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/03-einheiten-und-richtungen.md",
+          "title": "Einheiten und Richtungen",
+          "source_piece_sha256": "801b48467ae02e0feda45f21f5caaed19625703731812fcd960630baa5ad1443",
+          "content_sha256": "11e32d938d75d327bd2c267adb867132650529b1316049d524c7e6444f166aab"
+        },
+        {
+          "id": "sec-01-04-ortsnamen",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/04-ortsnamen.md",
+          "title": "Ortsnamen",
+          "source_piece_sha256": "7133b445d10e227da38be8222fe8719e3bea3ccff711a115423f97cb66eeba98",
+          "content_sha256": "264392acec9d30524d196d2ae87e4fd921d593414c5ef44ddc0d7cc0499cb13f"
+        },
+        {
+          "id": "sec-01-05-was-das-buch-weglaesst",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/05-was-das-buch-weglaesst.md",
+          "title": "Was das Buch weglässt",
+          "source_piece_sha256": "ca01c6b07c286f0c3ebe88bc1c4cbb44ac8e6b4cde6d342519e8e27181fd59ea",
+          "content_sha256": "cadb54c293e9c0bd8f61273f771bdcac51f02c2ac6bd07ad4c22a5cdcd2df226"
+        },
+        {
+          "id": "sec-01-06-nicht-zur-navigation",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/06-nicht-zur-navigation.md",
+          "title": "Nicht zur Navigation",
+          "source_piece_sha256": "fc7720790ba5c6e99772a9bb2b92e43394f61a7db701c83ad434d1adc45d2a92",
+          "content_sha256": "79f3b567ad159db70e7c740e9ff15415cf9766df30661905c5d4500d82e157d3"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-02-meltem-und-andere-winde",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/02-meltem-und-andere-winde.md",
+      "source_manuscript_sha256": "844d5d8a076127b25a84ea3af6528c13428afffcc644277d7bf022725eb80350",
+      "target_chapter_id": "ch-02-meltem-und-andere-winde",
+      "sections": [
+        {
+          "id": "sec-02-01-der-sommerwind-aus-norden",
+          "path": "chapters/02-meltem-und-andere-winde/sections/01-der-sommerwind-aus-norden.md",
+          "title": "Der Sommerwind aus Norden",
+          "source_piece_sha256": "5994c6781514422d001cb3652918387920445ecc8ea18100f920fe0061e4559b",
+          "content_sha256": "27c1e88a16d93ba335c48b3a6a79c5c17b7edcde52e4317f29419a125ff02cc5"
+        },
+        {
+          "id": "sec-02-02-land-und-seewind",
+          "path": "chapters/02-meltem-und-andere-winde/sections/02-land-und-seewind.md",
+          "title": "Land- und Seewind",
+          "source_piece_sha256": "b0948e6c5927db061ef199589b7fc74f976717430961b309883667b7097d566b",
+          "content_sha256": "0a5d3cfd9ed982de445c26c6e4aa22755e339586407ac3b063cdcb1cb75802a9"
+        },
+        {
+          "id": "sec-02-03-der-norden-vor-den-dardanellen",
+          "path": "chapters/02-meltem-und-andere-winde/sections/03-der-norden-vor-den-dardanellen.md",
+          "title": "Der Norden vor den Dardanellen",
+          "source_piece_sha256": "c6d3c899830eca67ebcd3e1720890b7338bca94e0eaebb16618741c56ccb9442",
+          "content_sha256": "d53c41f39d9a1e85c3f6f7a0b46c88f4b7d48cdf7445d57fb73b0e58d4b479ac"
+        },
+        {
+          "id": "sec-02-04-winter",
+          "path": "chapters/02-meltem-und-andere-winde/sections/04-winter.md",
+          "title": "Winter",
+          "source_piece_sha256": "8049fa790736a82b11d7922aea2b357c33a556c7d39357d64ae6323a95109ba2",
+          "content_sha256": "9f3ba996f39c9893fe3437dd6d853b3b77dd6288d5ef540382c7d5558ebd22d1"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-03-stroemung-und-seegang",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/03-stroemung-und-seegang.md",
+      "source_manuscript_sha256": "2816a0b1f93fd069e791c049c9ee480187ec8d509e7caca172a3b19132d0d5e5",
+      "target_chapter_id": "ch-03-stroemung-und-seegang",
+      "sections": [
+        {
+          "id": "sec-03-01-der-ausstrom-der-dardanellen",
+          "path": "chapters/03-stroemung-und-seegang/sections/01-der-ausstrom-der-dardanellen.md",
+          "title": "Der Ausstrom der Dardanellen",
+          "source_piece_sha256": "2f86100a3bf28645e8dfe2c2bb3666ed667142f00d47a78f2e285e9e5ab507ba",
+          "content_sha256": "adebed67598008630c15f7aed05d00c438b594e4df33ebfe412ae818ce9d38f6"
+        },
+        {
+          "id": "sec-03-02-engen-weiter-suedlich",
+          "path": "chapters/03-stroemung-und-seegang/sections/02-engen-weiter-suedlich.md",
+          "title": "Engen weiter südlich",
+          "source_piece_sha256": "31db208a8131f5b4efdbd47f2720630bdacd8deda6416e70e723319cf7962e74",
+          "content_sha256": "195709e568e1c6298356e573bac61d619eefad5ed3492a521b07f4149afc7bb1"
+        },
+        {
+          "id": "sec-03-03-gezeiten-und-wasserstand",
+          "path": "chapters/03-stroemung-und-seegang/sections/03-gezeiten-und-wasserstand.md",
+          "title": "Gezeiten und Wasserstand",
+          "source_piece_sha256": "322415496bcb4de380dd62fcf3a7149dd609d56e3d5147e5cb386ba11e296df7",
+          "content_sha256": "32430d6409bba4581f5f9f4080525d03be98d401f44944e3de2c634de4e4f4d4"
+        },
+        {
+          "id": "sec-03-04-seegang",
+          "path": "chapters/03-stroemung-und-seegang/sections/04-seegang.md",
+          "title": "Seegang",
+          "source_piece_sha256": "c90a8488fbafa204ecb2b12a7bdd718ceea88d8a7c7f2fe415ac879fa4a2b811",
+          "content_sha256": "25e614b3a883d6af07a9bb76ccadd25e6bac5569602b047b32aff2ca0e1ba085"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-04-betonnung-karten-wetterberichte-und-funk",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/04-betonnung-karten-wetterberichte-und-funk.md",
+      "source_manuscript_sha256": "52db4b8c4b811073877997c1165007560e50f817014fc12317d41078b5ae5102",
+      "target_chapter_id": "ch-04-betonnung-karten-wetterberichte-und-funk",
+      "sections": [
+        {
+          "id": "sec-04-01-betonnung",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md",
+          "title": "Betonnung",
+          "source_piece_sha256": "6b8040509e0f3259a5b52fc72f5de9e465859074cdf4f2d04ea96db0e4f9525b",
+          "content_sha256": "cd86d64f263ccdad329523551fdea9880ea572b012f1f82f59a7c45b228cb77f"
+        },
+        {
+          "id": "sec-04-02-verkehrstrennung-vor-den-dardanellen",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-verkehrstrennung-vor-den-dardanellen.md",
+          "title": "Verkehrstrennung vor den Dardanellen",
+          "source_piece_sha256": "ddcd42dfa495c0593a6e539ae0b91cc51d0a5368daa40ea29a6e7b5244fa93fc",
+          "content_sha256": "dcd2f5ee847497a8e506ab01e4bd2251b9021ae7fd1ba0180712c12c8824845c"
+        },
+        {
+          "id": "sec-04-03-seekarten",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/03-seekarten.md",
+          "title": "Seekarten",
+          "source_piece_sha256": "ddbefb7d1c5aa2e15e784b64db18cfa9a72a8d27d49054cb29ba72eb0d10d62f",
+          "content_sha256": "1c8b105ef045f609744d8c8360081d091795bf82e6e4c88842209b060559c7c1"
+        },
+        {
+          "id": "sec-04-04-wetterberichte-und-funk",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-wetterberichte-und-funk.md",
+          "title": "Wetterberichte und Funk",
+          "source_piece_sha256": "9e141abe3c411b6339bccbd066cc74d43b35c43d4cb5bfd3aa6be903e222a424",
+          "content_sha256": "ef78bb8108f1f5a4c8b3d8458e4163aa2e2d80ab324a16154b02f95f911dafdd"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-05-formalitaeten-in-der-tuerkei-und-grenze-zu-griechenland",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/05-formalitaeten-in-der-tuerkei-und-grenze-zu-griechenland.md",
+      "source_manuscript_sha256": "3aa4d938e5f750aa9e42dec59a253a989e6e341c1e0cba36c2e1297c136a0083",
+      "target_chapter_id": "ch-05-formalitaeten-in-der-tuerkei-und-grenze-zu-griechenland",
+      "sections": [
+        {
+          "id": "sec-05-01-einreise-in-die-tuerkei",
+          "path": "chapters/05-formalitaeten-in-der-tuerkei-und-grenze-zu-griechenland/sections/01-einreise-in-die-tuerkei.md",
+          "title": "Einreise in die Türkei",
+          "source_piece_sha256": "dd8ab68f9313a666f25798ab60335455a8178561b8eb74cbba4e624afc4babe4",
+          "content_sha256": "677966cbcf772e5a40fb6aac6321eda17a7951ac0ed30219508ad0bead001758"
+        },
+        {
+          "id": "sec-05-02-abwasser",
+          "path": "chapters/05-formalitaeten-in-der-tuerkei-und-grenze-zu-griechenland/sections/02-abwasser.md",
+          "title": "Abwasser",
+          "source_piece_sha256": "ba43f4d4311a6ad98481fdb88ac3bf2e0b536abd702f4a2990d1bb87438478e0",
+          "content_sha256": "2189f1cc1c25f6ac9eeaeb54f319ca8eb76c69f7e33e97a124d60956ebbe1b22"
+        },
+        {
+          "id": "sec-05-03-visum",
+          "path": "chapters/05-formalitaeten-in-der-tuerkei-und-grenze-zu-griechenland/sections/03-visum.md",
+          "title": "Visum",
+          "source_piece_sha256": "ea6f386a380a55c4658b8f9d9e19168ca67bbef34f504ffbb614a3627e9b6537",
+          "content_sha256": "41e5216d77df45749bbc85d31c01246a9f35a2148642e5cb2a234cbd4c64f597"
+        },
+        {
+          "id": "sec-05-04-grenze-zu-griechenland",
+          "path": "chapters/05-formalitaeten-in-der-tuerkei-und-grenze-zu-griechenland/sections/04-grenze-zu-griechenland.md",
+          "title": "Grenze zu Griechenland",
+          "source_piece_sha256": "7eebc6cf081590a98cb938bd7a5ea5c4ea2e2b8e8d017f75ecd9f1f0054bb9e5",
+          "content_sha256": "f78223d3d7d0483f1a101771c8158e1051a76ea8e4916314d44b885c5475ce51"
+        },
+        {
+          "id": "sec-05-05-anlanden-auf-inseln",
+          "path": "chapters/05-formalitaeten-in-der-tuerkei-und-grenze-zu-griechenland/sections/05-anlanden-auf-inseln.md",
+          "title": "Anlanden auf Inseln",
+          "source_piece_sha256": "1ddf7cc341f2e3b8fae6ed2d7f63b7674bf6d9e7fb2ec64307d393b1eba1e6c6",
+          "content_sha256": "c1547a91e020aa42097528305b5b463458694d68c3b490dc3bee138166cfde22"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-06-sperr-und-schutzgebiete",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/06-sperr-und-schutzgebiete.md",
+      "source_manuscript_sha256": "fa7bf1709f5c2639c25753f19cfb1b564b36b3ac007fe0a22a8f66541fbaf58f",
+      "target_chapter_id": "ch-06-sperr-und-schutzgebiete",
+      "sections": [
+        {
+          "id": "sec-06-01-militaerische-sperr-und-warngebiete",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/01-militaerische-sperr-und-warngebiete.md",
+          "title": "Militärische Sperr- und Warngebiete",
+          "source_piece_sha256": "f272978d7e286d51caa62c650aebf188ceaf624b12b735eb48b256c023095ade",
+          "content_sha256": "d9f7165fe37f3fa7a94450157b1a656d32eee9bb00ce353613438a717dc24ec0"
+        },
+        {
+          "id": "sec-06-02-verkehrstrennung-und-grossschifffahrt",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/02-verkehrstrennung-und-grossschifffahrt.md",
+          "title": "Verkehrstrennung und Großschifffahrt",
+          "source_piece_sha256": "f4a71ea20848545aafabdbda49dcfa4b614e74df20add83052d900a0b2112ec1",
+          "content_sha256": "0143f098d607234f86f7cf354a475838109a3c584f4ecc6c03b05e51d015e227"
+        },
+        {
+          "id": "sec-06-03-weitere-hinweise-der-vorlage",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/03-weitere-hinweise-der-vorlage.md",
+          "title": "Weitere Hinweise der Vorlage",
+          "source_piece_sha256": "e02f782ae9d2bc5f311ffdef8ddcf4d298919ab56371c3e63b7ab8a53f397b0b",
+          "content_sha256": "056bf5fa01645c392783e3938d8066aa70b2232315c668957561fe3977009fd2"
+        },
+        {
+          "id": "sec-06-04-schutzgebiete",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/04-schutzgebiete.md",
+          "title": "Schutzgebiete",
+          "source_piece_sha256": "5afe37e58dc32c244ff34ed7dac0275817267d90993572caa6acbd491d74f319",
+          "content_sha256": "e82dcedcc95a2acc9a4737f61f03bb3d4f58c0e6d8a6c639ff9e62db21d1be1d"
+        }
+      ]
+    }
+  ],
+  "unchanged_source_blobs": {
+    "quellen/gebietsskizze-20261204/README.md": {
+      "sha": "d7e5f6d8d4127769a7f07932353bd73cd0897a38",
+      "source_path": "quellen/gebietsskizze-20261204/README.md"
+    },
+    "quellen/gebietsskizze-20261204/bildfreigabe.json": {
+      "sha": "0b2c7f6857c42053425bdc0c4918bc1c00091c96",
+      "source_path": "quellen/gebietsskizze-20261204/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-20261204/buchdaten.json": {
+      "sha": "f150bc670eead841fdd78a004814bee728b96707",
+      "source_path": "quellen/gebietsskizze-20261204/buchdaten.json"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.png": {
+      "sha": "ad4829becd55be7d4a3ff833634b04a9c9a2692b",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.png"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.svg": {
+      "sha": "4766e1829ea01d61e6567eb4fd49ce67cf46970c",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-20261204/kuestenlinien.geojson": {
+      "sha": "57ad7273f04cafe481a78ae173b49bbd5372363f",
+      "source_path": "quellen/gebietsskizze-20261204/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-20261204/orte.json": {
+      "sha": "a6d2e826be06fed5645f8331748dfdeecfe106d9",
+      "source_path": "quellen/gebietsskizze-20261204/orte.json"
+    },
+    "quellen/gebietsskizze-band/README.md": {
+      "sha": "bd1444508971372f6eb3ec5b2b724ecf42253547",
+      "source_path": "quellen/gebietsskizze-band/README.md"
+    },
+    "quellen/gebietsskizze-band/bildfreigabe.json": {
+      "sha": "c53a5be53ff77dd9a9f5748db32279d5ef841748",
+      "source_path": "quellen/gebietsskizze-band/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-band/gebietsskizze.svg": {
+      "sha": "5a2ddf4b8ba30f1749eba31f86b70e13e1bac746",
+      "source_path": "quellen/gebietsskizze-band/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-band/kleinere-orte.overpassql": {
+      "sha": "5b276dc130a1aee4c237ae399c04a7ea59ec5cf9",
+      "source_path": "quellen/gebietsskizze-band/kleinere-orte.overpassql"
+    },
+    "quellen/gebietsskizze-band/kuestenlinien.geojson": {
+      "sha": "57ad7273f04cafe481a78ae173b49bbd5372363f",
+      "source_path": "quellen/gebietsskizze-band/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-band/orte.json": {
+      "sha": "a6d2e826be06fed5645f8331748dfdeecfe106d9",
+      "source_path": "quellen/gebietsskizze-band/orte.json"
+    },
+    "quellen/gebietsskizze-band/orte.overpassql": {
+      "sha": "e7ec1959407e3ff84fc77e5ceb2640fc9accb93e",
+      "source_path": "quellen/gebietsskizze-band/orte.overpassql"
+    },
+    "sources/sources.yml": {
+      "sha": "da72749f1327c523d0ddc872e07e07a791aa1b1a",
+      "source_path": "sources/sources.yml"
+    }
+  },
+  "approvals_inherited": false,
+  "public_show": false,
+  "notes": [
+    "Vorhandene Formulierungen und Zahlen werden nicht redaktionell überarbeitet.",
+    "Quell-Unterüberschriften werden als Ziel-Abschnittstitel geführt; verbleibende Überschriften eine Ebene angehoben.",
+    "Quellenabsätze bleiben beim letzten Abschnitt ihres bisherigen Zusammenhangs.",
+    "Alte Kapitel-/Abschnittsnummern und bandübergreifende Verweise sind vor Veröffentlichung zu überarbeiten.",
+    "Überblickskapitel bleiben eigene Grundlagenbände; keine stillschweigende Umwandlung in Vorworte.",
+    "Bilder behalten Quelldaten, beginnen hier jedoch als Entwurf. Keine Freigabe wurde übernommen."
+  ]
+}
