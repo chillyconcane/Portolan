@@ -1,1 +1,57 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:47+00:00'
+  by: chillyconcane
+  commit: 3f0c482b1f3f4fc8aa95dcc9b803d4a25009f7aa
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:47+00:00'
+  by: chillyconcane
+  commit: 3f0c482b1f3f4fc8aa95dcc9b803d4a25009f7aa
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:47+00:00'
+  by: chillyconcane
+  commit: 3f0c482b1f3f4fc8aa95dcc9b803d4a25009f7aa
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:47+00:00'
+  by: chillyconcane
+  commit: 3f0c482b1f3f4fc8aa95dcc9b803d4a25009f7aa
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-04-02-stylida-altes-fahrwasser-und-quelle
+  action: granted
+  at: '2026-12-04T21:37:47+00:00'
+  by: chillyconcane
+  commit: 3f0c482b1f3f4fc8aa95dcc9b803d4a25009f7aa
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-04-03-amtliche-baumeldung-von-2026
+  action: granted
+  at: '2026-12-04T21:37:47+00:00'
+  by: chillyconcane
+  commit: 3f0c482b1f3f4fc8aa95dcc9b803d4a25009f7aa
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-05-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:47+00:00'
+  by: chillyconcane
+  commit: 3f0c482b1f3f4fc8aa95dcc9b803d4a25009f7aa
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-05-02-oreoi-glyfa-und-gardiki
+  action: granted
+  at: '2026-12-04T21:37:47+00:00'
+  by: chillyconcane
+  commit: 3f0c482b1f3f4fc8aa95dcc9b803d4a25009f7aa
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'

@@ -85,7 +85,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Larymna und die südwestlichen Buchten
       path: chapters/01-larymna/sections/01-ueberblick.md
   - id: ch-02-limni
     title: Limni
@@ -93,7 +93,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Limni und die Ostküste des Golfs
       path: chapters/02-limni/sections/01-ueberblick.md
   - id: ch-03-loutra-edipsou
     title: Loutra Edipsou
@@ -101,7 +101,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Loutra Edipsou und Atalanti
       path: chapters/03-loutra-edipsou/sections/01-ueberblick.md
   - id: ch-04-stylida-und-der-malische-golf
     title: Stylida und der Malische Golf
@@ -109,16 +109,25 @@ structure:
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Malischer Golf und Lichaden
       path: chapters/04-stylida-und-der-malische-golf/sections/01-ueberblick.md
+    - id: sec-04-02-stylida-altes-fahrwasser-und-quelle
+      title: 'Stylida: altes Fahrwasser und Quelle'
+      path: chapters/04-stylida-und-der-malische-golf/sections/02-stylida-altes-fahrwasser-und-quelle.md
+    - id: sec-04-03-amtliche-baumeldung-von-2026
+      title: Amtliche Baumeldung von 2026
+      path: chapters/04-stylida-und-der-malische-golf/sections/03-amtliche-baumeldung-von-2026.md
   - id: ch-05-oreoi-kanal-und-oreoi
     title: Oreoi-Kanal und Oreoi
     path: chapters/05-oreoi-kanal-und-oreoi
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Oreoi-Kanal
       path: chapters/05-oreoi-kanal-und-oreoi/sections/01-ueberblick.md
+    - id: sec-05-02-oreoi-glyfa-und-gardiki
+      title: Oreoi, Glyfa und Gardiki
+      path: chapters/05-oreoi-kanal-und-oreoi/sections/02-oreoi-glyfa-und-gardiki.md
 public:
   show: true
 style:
@@ -141,3 +150,7 @@ ai_disclosure:
   placement: imprint
 sources:
   enabled: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
