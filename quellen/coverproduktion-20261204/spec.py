@@ -1,0 +1,1 @@
+SPECS={'revier-balearen-formentera': ([1.25, 38.55, 2.6, 38.9], [('Isla Sabina / La Savina', 38.733333333333334, 1.4166666666666667), ('s’Espalmador', 38.78333333333333, 1.4333333333333333), ('Punta del Faro / La Mola', 38.666666666666664, 1.5833333333333335), ('Cap de Barbaria', 38.63333333333333, 1.3833333333333333), ('Banco del Emile Baudot', 38.71666666666667, 2.5)])}

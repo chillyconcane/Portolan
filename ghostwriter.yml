@@ -87,6 +87,12 @@ structure:
     - id: sec-01-01-ueberblick
       title: Überblick
       path: chapters/01-la-savina/sections/01-ueberblick.md
+    - id: sec-01-02-getrennte-ein-und-ausfahrtsbereiche
+      title: Getrennte Ein- und Ausfahrtsbereiche
+      path: chapters/01-la-savina/sections/02-getrennte-ein-und-ausfahrtsbereiche.md
+    - id: sec-01-03-cala-sabina-und-ensenada-del-cabrito
+      title: Cala Sabina und Ensenada del Cabrito
+      path: chapters/01-la-savina/sections/03-cala-sabina-und-ensenada-del-cabrito.md
   - id: ch-02-espalmador-und-die-freus
     title: Espalmador und die Freus
     path: chapters/02-espalmador-und-die-freus
@@ -95,6 +101,12 @@ structure:
     - id: sec-02-01-ueberblick
       title: Überblick
       path: chapters/02-espalmador-und-die-freus/sections/01-ueberblick.md
+    - id: sec-02-02-es-porcs-sespardell-und-la-estancia
+      title: Es Porcs, s’Espardell und La Estancia
+      path: chapters/02-espalmador-und-die-freus/sections/02-es-porcs-sespardell-und-la-estancia.md
+    - id: sec-02-03-meeresschutzgebiet-und-grenzen-der-ankernutzung
+      title: Meeresschutzgebiet und Grenzen der Ankernutzung
+      path: chapters/02-espalmador-und-die-freus/sections/03-meeresschutzgebiet-und-grenzen-der-ankernutzung.md
   - id: ch-03-rund-um-formentera
     title: Rund um Formentera
     path: chapters/03-rund-um-formentera
@@ -103,6 +115,18 @@ structure:
     - id: sec-03-01-ueberblick
       title: Überblick
       path: chapters/03-rund-um-formentera/sections/01-ueberblick.md
+    - id: sec-03-02-punta-prima-es-pujols-und-tramuntana
+      title: Punta Prima, es Pujols und Tramuntana
+      path: chapters/03-rund-um-formentera/sections/02-punta-prima-es-pujols-und-tramuntana.md
+    - id: sec-03-03-la-mola-und-die-ostspitze
+      title: La Mola und die Ostspitze
+      path: chapters/03-rund-um-formentera/sections/03-la-mola-und-die-ostspitze.md
+    - id: sec-03-04-cap-de-barbaria-und-migjorn
+      title: Cap de Barbaria und Migjorn
+      path: chapters/03-rund-um-formentera/sections/04-cap-de-barbaria-und-migjorn.md
+    - id: sec-03-05-vorgelagerte-baenke
+      title: Vorgelagerte Bänke
+      path: chapters/03-rund-um-formentera/sections/05-vorgelagerte-baenke.md
 public:
   show: true
 style:
@@ -126,3 +150,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

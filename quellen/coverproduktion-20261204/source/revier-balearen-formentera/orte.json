@@ -1,0 +1,115 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Isla Sabina / La Savina",
+      "point": {
+        "lat": 38.733333333333334,
+        "lon": 1.4166666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "Abschn. 4.2, gedruckte S. 82, PDF-S. 91: Isla Sabina 38°44′N, 1°25′E; bezeichnet die Insel am Hafen, keine Einfahrtsposition."
+    },
+    {
+      "label": "s’Espalmador",
+      "point": {
+        "lat": 38.78333333333333,
+        "lon": 1.4333333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "Abschn. 4.5, gedruckte S. 83, PDF-S. 92: Isla Espalmador 38°47′N, 1°26′E."
+    },
+    {
+      "label": "Punta del Faro / La Mola",
+      "point": {
+        "lat": 38.666666666666664,
+        "lon": 1.5833333333333335
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "Abschn. 4.3, gedruckte S. 82, PDF-S. 91: Punta del Faro 38°40′N, 1°35′E."
+    },
+    {
+      "label": "Cap de Barbaria",
+      "point": {
+        "lat": 38.63333333333333,
+        "lon": 1.3833333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "Abschn. 4.4, gedruckte S. 82, PDF-S. 91: Cabo Berberia 38°38′N, 1°23′E."
+    },
+    {
+      "label": "Banco del Emile Baudot",
+      "point": {
+        "lat": 38.71666666666667,
+        "lon": 2.5
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "Abschn. 4.5, gedruckte S. 83, PDF-S. 92: Banco del Emile Baudot 38°43′N, 2°30′E."
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Die Bbox schließt Formentera, die behandelten nördlichen Inseln und den rund 43 sm östlich beschriebenen Banco del Emile Baudot ein. Für die weitere, unbenannte Bank etwa 11 sm ostnordöstlich der Ostspitze liefert die gelesene NGA-Stelle keine exakte Position; deshalb erhält sie keinen erfundenen Punkt. Die Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Koordinaten ausschließlich aus Pub. 131, Abschn. 4.2–4.5, gedruckte S. 82–83 / PDF-S. 91–92, in Dezimalgrad umgerechnet.",
+  "sources": [
+    {
+      "id": "src-apb-la-savina-hafen",
+      "type": "webpage",
+      "title": "La Savina – Hafeninformation und amtlicher Hafenplan 2025",
+      "author": [
+        {
+          "literal": "Autoridad Portuaria de Baleares"
+        }
+      ],
+      "URL": "https://www.portsdebalears.com/index.php/es/la-savina",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "src-apb-la-savina-ordnung-2025",
+      "type": "report",
+      "title": "Ordenanza portuaria: entrada y salida de buques y embarcaciones en el puerto de la Savina",
+      "author": [
+        {
+          "literal": "Autoridad Portuaria de Baleares"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            25
+          ]
+        ]
+      },
+      "URL": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-12947",
+      "note": "BOE152; Art.2,4–10 und Anhang1."
+    },
+    {
+      "id": "src-consell-formentera-freus",
+      "type": "webpage",
+      "title": "Reserva Marina des Freus",
+      "author": [
+        {
+          "literal": "Consell Insular de Formentera, Área de Turisme"
+        }
+      ],
+      "URL": "https://www.formentera.es/ca/lilla/flora-i-fauna/reserva-marina-des-freus/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      }
+    }
+  ],
+  "primary_nautical_source": "Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025, Abschnitte 4.2–4.5, gedruckte Seiten 82–83, PDF-Seiten 91–92"
+}

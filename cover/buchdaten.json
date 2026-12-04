@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-balearen-formentera",
+  "source_commit": "8817d3b9ca51a0143b1f8088252404196be02db4",
+  "title": "Formentera",
+  "title_short": "Formentera",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
