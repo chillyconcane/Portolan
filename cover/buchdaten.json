@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-provence-und-golfe-du-lion-camargue-golfe-de-fos-und-cote-bleue",
+  "source_commit": "e250b5d6e10a967e31a2bf184a22469933f1a133",
+  "title": "Camargue, Golfe de Fos und Côte Bleue",
+  "title_short": "Camargue, Golfe de Fos und Côte Bleue",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

@@ -1,0 +1,91 @@
+{
+  "bbox": [
+    4.15,
+    43.15,
+    5.4,
+    43.62
+  ],
+  "places": [
+    {
+      "label": "Saintes-Maries",
+      "lat": 43.45,
+      "lon": 4.433333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.14, S. 163 / PDF 172"
+    },
+    {
+      "label": "Beauduc",
+      "lat": 43.36666666666667,
+      "lon": 4.566666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.15, S. 163 / PDF 172"
+    },
+    {
+      "label": "Rhône-Mündung",
+      "lat": 43.333333333333336,
+      "lon": 4.833333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.16, S. 163 / PDF 172"
+    },
+    {
+      "label": "Port-Saint-Louis",
+      "lat": 43.38333333333333,
+      "lon": 4.816666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.18, S. 166 / PDF 175"
+    },
+    {
+      "label": "Port-de-Bouc",
+      "lat": 43.4,
+      "lon": 4.983333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.20, S. 167 / PDF 176"
+    },
+    {
+      "label": "Méjean",
+      "lat": 43.333333333333336,
+      "lon": 5.233333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.24, S. 169 / PDF 178"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Saintes-Maries",
+      "lon": 4.433333333333334,
+      "lat": 43.45,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Beauduc",
+      "lon": 4.566666666666666,
+      "lat": 43.36666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Rhône-Mündung",
+      "lon": 4.833333333333333,
+      "lat": 43.333333333333336,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Port-Saint-Louis",
+      "lon": 4.816666666666666,
+      "lat": 43.38333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Port-de-Bouc",
+      "lon": 4.983333333333333,
+      "lat": 43.4,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Méjean",
+      "lon": 5.233333333333333,
+      "lat": 43.333333333333336,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+}

@@ -1,0 +1,173 @@
+{
+  "branch": "buch/revier-provence-und-golfe-du-lion-camargue-golfe-de-fos-und-cote-bleue",
+  "source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.14–9.24, gedruckte S. 163–169, PDF-S. 172–178. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-saintes-maries-de-la-mer-und-die-rhone-muendungen",
+      "sections": [
+        {
+          "title": "Saintes-Maries und Petit Rhône",
+          "manuscript": "Die Küste östlich Espiguettes ist niedrig und schwer auszumachen. Saintes-Maries erscheint bei sehr guter Sicht mit seiner Kirche wie ein isolierter Hügel. An der Petit-Rhône-Mündung nennt die NGA nur 1,6 m und Versandungsgefahr. Port Gardian liegt östlich davon als eigener, durch Wellenbrecher geschützter Yachthafen. Die Flussöffnung ist somit kein aus dem Molenbild ableitbarer Hafenzugang. [@src-nga-pub131-2025, Abschn. 9.14, S. 163]"
+        },
+        {
+          "title": "Beauduc, Faraman und Grand Rhône",
+          "manuscript": "Nördlich Pointe de Beauducs nennt die NGA bei Ostwind 10 bis 12 m über gut haltendem Sand mit Schlamm, verlangt aber Ortskenntnis. Ein Anker- und Baggerverbotsgebiet schließt sich nordwestlich an. Bis zur Rhône-Mündung liegen gefährliche Wracks. Nach starkem Ost- oder Südostwind kann westsetzender Küstenstrom über 3 kn erreichen. Die Rhône verfärbt das Meer weit hinaus; ihre Barren und Sedimentbänke ändern sich. Historische Vorbauraten werden nicht als heutige Küstenposition extrapoliert. [@src-nga-pub131-2025, Abschn. 9.15–9.16, S. 163]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-port-saint-louis-du-rhone",
+      "sections": [
+        {
+          "title": "Canal Saint-Louis statt Flussbarre",
+          "manuscript": "Port-Saint-Louis liegt an der Westseite des Golfe de Fos. Der Canal Saint-Louis verbindet über eine Schleuse den Golf mit dem Grand Rhône. Wegen der Barre an der eigentlichen Flussmündung beschreibt die NGA diesen Kanal als üblichen Zugang. Nord- und Nordwestwind können den Kanalwasserstand um 0,5 m senken; Südost hebt ihn. Kanal, Hafenbecken und Schleuse besitzen unterschiedliche Querschnitte und Tiefen. [@src-nga-pub131-2025, Abschn. 9.17–9.18, S. 163–166]"
+        },
+        {
+          "title": "Schleuse und Außenbereich",
+          "manuscript": "Die NGA nennt für die Schleuse 135 m Länge, 19 m nutzbare Breite, 5,5 m Tiefe an den Seiten und 6,9 m in der Mitte. Fahrwasser und Kanal sind im damaligen Stand auf 7,9 m gebaggert. Diese Werte sind keine Garantie heutiger Schleusenverfügbarkeit oder Durchfahrtstiefe. Muschelkulturflächen liegen nahe dem Einfahrtsfahrwasser; südöstlich des Molenendes beschreibt die Quelle einen Ankerraum mit 7 bis 10 m. Die Fahrwasser und Liegeplätze stehen unter der Verkehrsregelung von Marseille-Fos. [@src-nga-pub131-2025, Abschn. 9.18, S. 166]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-golfe-de-fos-und-port-de-bouc",
+      "sections": [
+        {
+          "title": "Fos: tiefe Industrieanlagen vor niedrigen Ufern",
+          "manuscript": "Der Golf ist nach Süden offen; starker Südwest und Südost verursachen schwere See. Nord- und Westufer sind niedrig und veränderlich, die Ostküste steigt zu Fels an. Container-, Erz-, Öl- und Gasanlagen beanspruchen getrennte, tiefe Becken und Zugangskanäle. Die NGA warnt vor verzerrter Entfernungsschätzung, weil große Industrieanlagen deutlicher erscheinen als der Ufersaum. Der tief gebaggerte Handelszugang ist kein allgemeiner Yachtliegeraum. [@src-nga-pub131-2025, Abschn. 9.17, 9.19, S. 163–167]"
+        },
+        {
+          "title": "Port-de-Bouc und Caronte",
+          "manuscript": "Port-de-Bouc liegt am Zugang zum Étang de Berre. Nordseitig bestehen Fischerei- und Yachtanlagen, südseitig die Tankerterminals Lavéra. Im Kanal setzt nach NGA gewöhnlich 2 bis 3 kn; nach Regen und Nordostwind kann Ausstrom 4 kn erreichen. Kraftwerksabgaben können Stärke und Richtung zusätzlich ändern. Begegnung und Kreuzen im Einfahrtskanal sind im beschriebenen Verfahren verboten, Ausläufer haben Vorrang. Südwestwind kann Einlaufen erschweren. Brücken und Strom machen Caronte zu einer gesondert vorzubereitenden Passage. [@src-nga-pub131-2025, Abschn. 9.20–9.21, S. 167–168]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-die-cote-bleue",
+      "sections": [
+        {
+          "title": "Die Côte Bleue und ihre kleinen Häfen",
+          "manuscript": "Östlich Couronne folgen niedrige Felsen und markante Viadukte. Vor Aragnon besteht keine sichere uferseitige Passage. Sausset-les-Pins, Carry-le-Rouet und Méjean liegen in getrennten kleinen Buchten. Die NGA nennt Carry für ortskundige Fahrzeuge bis 3 m Tiefgang, während Méjean vorwiegend der Fischerei dient. Die Unterwasserfelsen und künstlichen Habitate vor dieser Küste sind nicht vollständig durch die sichtbaren Inselchen erklärt. [@src-nga-pub131-2025, Abschn. 9.23–9.24, S. 169]"
+        },
+        {
+          "title": "Ankerverbote und Schutzflächen",
+          "manuscript": "Die Verwaltung des Parc Marin de la Côte Bleue unterscheidet im Abrufstand 04.12.2026 örtliche Verbotsflächen für alle Fahrzeuge und zusätzliche Regeln für größere Schiffe. Carry-le-Rouet und Cap Couronne besitzen stark geschützte Flächen mit Verbot des Ankerns, Gerätetauchens und Fischfangs; die aktuelle Aktivitätsseite erlaubt dort Navigation und Treibenlassen. Weitere örtliche Ankerverbote bestehen unter anderem bei Laurons, Tamaris, Sausset und Erevine. Die genauen Grenzen stammen aus den verlinkten amtlichen Anordnungen und dürfen nicht auf den gesamten Park verallgemeinert werden. [@src-cotebleue-west]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-cotebleue-west",
+      "type": "webpage",
+      "title": "Activités maritimes – Plaisance et réglementation",
+      "author": [
+        {
+          "literal": "Parc Marin de la Côte Bleue"
+        }
+      ],
+      "URL": "https://parcmarincotebleue.fr/activites-maritimes/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    }
+  ],
+  "map": {
+    "bbox": [
+      4.15,
+      43.15,
+      5.4,
+      43.62
+    ],
+    "places": [
+      {
+        "label": "Saintes-Maries",
+        "lat": 43.45,
+        "lon": 4.433333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.14, S. 163 / PDF 172"
+      },
+      {
+        "label": "Beauduc",
+        "lat": 43.36666666666667,
+        "lon": 4.566666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.15, S. 163 / PDF 172"
+      },
+      {
+        "label": "Rhône-Mündung",
+        "lat": 43.333333333333336,
+        "lon": 4.833333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.16, S. 163 / PDF 172"
+      },
+      {
+        "label": "Port-Saint-Louis",
+        "lat": 43.38333333333333,
+        "lon": 4.816666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.18, S. 166 / PDF 175"
+      },
+      {
+        "label": "Port-de-Bouc",
+        "lat": 43.4,
+        "lon": 4.983333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.20, S. 167 / PDF 176"
+      },
+      {
+        "label": "Méjean",
+        "lat": 43.333333333333336,
+        "lon": 5.233333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.24, S. 169 / PDF 178"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Saintes-Maries",
+        "lon": 4.433333333333334,
+        "lat": 43.45,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Beauduc",
+        "lon": 4.566666666666666,
+        "lat": 43.36666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Rhône-Mündung",
+        "lon": 4.833333333333333,
+        "lat": 43.333333333333336,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Port-Saint-Louis",
+        "lon": 4.816666666666666,
+        "lat": 43.38333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Port-de-Bouc",
+        "lon": 4.983333333333333,
+        "lat": 43.4,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Méjean",
+        "lon": 5.233333333333333,
+        "lat": 43.333333333333336,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+  },
+  "cover_back": "Die Camargue reicht von Saintes-Maries und Beauduc zu den Mündungen der Rhône. Östlich öffnet sich der Golfe de Fos mit Port-Saint-Louis und Port-de-Bouc; daran schließt die felsigere Côte Bleue an. Niedrige Sandküsten und große Industrieanlagen prägen den Übergang zwischen beiden Landschaften.\n\nFlussbarren, wandernde Sedimentbänke und küstennahe Wracks begrenzen die Deltaansteuerung. Der Zugang zur Rhône erfolgt über einen eigenen Kanal mit Schleuse. Im Golf von Fos liegen tiefe Handels- und Tankerfahrwasser, während die Côte Bleue kleine Buchten und voneinander getrennte Fischerei- und Freizeithäfen besitzt.\n\nWind beeinflusst Wasserstände und Küstenstrom; im Caronte-Kanal kommen wechselnde Lagunen- und Kraftwerksabflüsse hinzu. Südliche See trifft den offenen Golf, während die Côte Bleue eigene Schutzflächen und Ankerverbote aufweist. Hafenbecken, Durchfahrtskanäle und natürliche Buchten verlangen daher jeweils eine andere nautische Vorbereitung."
+}

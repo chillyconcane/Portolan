@@ -1,23 +1,12 @@
 # Kapitel 1 – Saintes-Maries-de-la-Mer und die Rhône-Mündungen
 
-## Kurzbeschreibung
-
-Port Gardian, Petit Rhône und Grand Rhône, Untiefen vor dem Delta.
-
-## Ziel des Kapitels
-
-Saintes-Maries-de-la-Mer und die Rhône-Mündungen so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
+| 1.1 | Saintes-Maries und Petit Rhône | `revision` |
+| 1.2 | Beauduc, Faraman und Grand Rhône | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

@@ -1,23 +1,12 @@
 # Kapitel 4 – Die Côte Bleue
 
-## Kurzbeschreibung
-
-Sausset-les-Pins, Carry-le-Rouet, Niolon und L’Estaque.
-
-## Ziel des Kapitels
-
-Die Côte Bleue so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Überblick | `revision` |
+| 4.1 | Die Côte Bleue und ihre kleinen Häfen | `revision` |
+| 4.2 | Ankerverbote und Schutzflächen | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
