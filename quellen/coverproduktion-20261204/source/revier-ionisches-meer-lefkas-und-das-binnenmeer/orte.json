@@ -1,0 +1,75 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Lefkas-Kanal",
+      "point": {
+        "lat": 38.81666666666667,
+        "lon": 20.733333333333334
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "8.15, S.137"
+    },
+    {
+      "label": "Stenon Meganisiou",
+      "point": {
+        "lat": 38.63333333333333,
+        "lon": 20.733333333333334
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "8.10, S.135"
+    },
+    {
+      "label": "Kalamos",
+      "point": {
+        "lat": 38.63333333333333,
+        "lon": 20.916666666666668
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "8.13, S.136"
+    },
+    {
+      "label": "Kastos",
+      "point": {
+        "lat": 38.56666666666667,
+        "lon": 20.9
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "8.13, S.136"
+    },
+    {
+      "label": "Astakos",
+      "point": {
+        "lat": 38.516666666666666,
+        "lon": 21.083333333333332
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "8.12, S.136"
+    }
+  ],
+  "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt.",
+  "sources": [
+    {
+      "id": "src-hnhs-ntm-20261204",
+      "type": "webpage",
+      "title": "Notices to Mariners",
+      "author": [
+        {
+          "literal": "Hellenic Navy Hydrographic Service"
+        }
+      ],
+      "URL": "https://hnhs.gr/en/online-services/notices-to-mariners/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.8.8–8.15; gedruckte S.135–137, PDF-S.136–138. Meganisi-Koordinate in8.9 nicht übernommen."
+}

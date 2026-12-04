@@ -1,1 +1,78 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:36:51+00:00'
+  by: chillyconcane
+  commit: 0bcddc103488a8be8d9f14c31abd870fd34dc708
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-01-02-wind-strom-und-bruecke
+  action: granted
+  at: '2026-12-04T21:36:51+00:00'
+  by: chillyconcane
+  commit: 0bcddc103488a8be8d9f14c31abd870fd34dc708
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-01-03-warten-vor-den-einfahrten
+  action: granted
+  at: '2026-12-04T21:36:51+00:00'
+  by: chillyconcane
+  commit: 0bcddc103488a8be8d9f14c31abd870fd34dc708
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:36:51+00:00'
+  by: chillyconcane
+  commit: 0bcddc103488a8be8d9f14c31abd870fd34dc708
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-02-nidri-und-syvota-grenzen-der-quelle
+  action: granted
+  at: '2026-12-04T21:36:51+00:00'
+  by: chillyconcane
+  commit: 0bcddc103488a8be8d9f14c31abd870fd34dc708
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:36:51+00:00'
+  by: chillyconcane
+  commit: 0bcddc103488a8be8d9f14c31abd870fd34dc708
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-02-thilia-und-quellenwiderspruch
+  action: granted
+  at: '2026-12-04T21:36:51+00:00'
+  by: chillyconcane
+  commit: 0bcddc103488a8be8d9f14c31abd870fd34dc708
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:36:51+00:00'
+  by: chillyconcane
+  commit: 0bcddc103488a8be8d9f14c31abd870fd34dc708
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-04-02-formikoula-und-kabel
+  action: granted
+  at: '2026-12-04T21:36:51+00:00'
+  by: chillyconcane
+  commit: 0bcddc103488a8be8d9f14c31abd870fd34dc708
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-05-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:36:51+00:00'
+  by: chillyconcane
+  commit: 0bcddc103488a8be8d9f14c31abd870fd34dc708
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-05-02-astakos-mytikas-und-palairos
+  action: granted
+  at: '2026-12-04T21:36:51+00:00'
+  by: chillyconcane
+  commit: 0bcddc103488a8be8d9f14c31abd870fd34dc708
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
