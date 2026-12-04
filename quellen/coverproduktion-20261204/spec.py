@@ -1,0 +1,1 @@
+SPECS={'test-adria-ost-reviergrundlagen': ((12.7, 39.3, 20.8, 46.1), [('Koper', 45.55, 13.73), ('Zadar', 44.12, 15.23), ('Split', 43.51, 16.44), ('Dubrovnik', 42.65, 18.09), ('Sarandë', 39.87, 20.01)])}
