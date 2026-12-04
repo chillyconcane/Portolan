@@ -1,0 +1,19 @@
+{
+  "book_branch": "buch/revier-ligurien-und-toskana-grundlagen",
+  "source_commit": "036d3c344d24fb09b9a5a02dd34ec0e182079393",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "reference_image_id": "ref-img-cover-ligurien-und-toskana-reviergrundlagen-port",
+  "status": "image_approved",
+  "image_approved": true,
+  "print_ready": false,
+  "spine_width": "illustrative_only",
+  "approval": {
+    "by": "chillyconcane",
+    "basis": "verified_repository_owner",
+    "source": "Ausdrückliche Bildfreigabe im Chat",
+    "commit": "cf0ae75cb4697b48d12e793950389c95d7e57575"
+  }
+}
