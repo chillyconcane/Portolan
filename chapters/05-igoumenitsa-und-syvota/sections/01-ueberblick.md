@@ -1,28 +1,27 @@
 ---
 id: sec-05-01-ueberblick
 number: '5.1'
-title: Überblick
-status: planned
+title: 'Igoumenitsa: Zugang und Fahrwasser'
+status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
-
-# 5.1 Überblick
+# 5.1 Igoumenitsa: Zugang und Fahrwasser
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Quellenbasierte Revierbeschreibung.
 
 ## Kurzbeschreibung
 
-Fährhafen Igoumenitsa und die Inselgruppe vor Syvota.
+Igoumenitsa: Zugang und Fahrwasser nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.8.21, 8.24–8.31; gedruckte S.138–144, PDF-S.139–145.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Die Bucht von Igoumenitsa liegt hinter einer Barre und gehört nach der NGA zu den geschütztesten Buchten dieser Küste. Ein betonntes Fahrwasser führt über die Barre. Die dort angegebene geringste Tiefe von 7,9 m trägt ausdrücklich den Messstand 1993; sie ist keine aktuelle Solltiefe. Westlich der Einfahrt liegt eine abgesetzte Stelle mit 5,5 m. In der Bucht nennt die Quelle überwiegend 16–26 m. Begegnungen im engen Zugang sind nach dem beschriebenen Verkehrsregime ausgeschlossen; die Verkehrsführung erfolgt über VTS. [@src-nga-pub132-2020-stand2024, Abschn. 8.29, S. 143]

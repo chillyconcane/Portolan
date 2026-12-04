@@ -1,0 +1,20 @@
+{
+  "branch": "buch/revier-ionisches-meer-korfu-und-die-kueste-von-epirus",
+  "expected_head": "aca0ff5df49997a12e336cd24db4f7b8f3ed1651",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.8.21, 8.24–8.31; gedruckte S.138–144, PDF-S.139–145.",
+  "section_count": 15,
+  "manuscript_approval": false,
+  "writing_approval_changed": false,
+  "source_file_sha256": [
+    {
+      "file": "pub131-2025.pdf",
+      "pages": 521,
+      "sha256": "ab23256a81490e9dd4ccd883b829901fb8b06accaf90ab41a142f7a929f9eeaf"
+    },
+    {
+      "file": "pub132-2020.pdf",
+      "pages": 301,
+      "sha256": "aac71644e35de5e2b2f982d828e9b83254bd62be7c6edcbb44305f9645c3fff2"
+    }
+  ]
+}

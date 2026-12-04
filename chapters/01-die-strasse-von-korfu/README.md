@@ -1,23 +1,13 @@
 # Kapitel 1 – Die Straße von Korfu
 
-## Kurzbeschreibung
-
-Nordkanal an der Grenze zu Albanien, Fahrwasser, Fährverkehr und Ein- und Ausreise.
-
-## Ziel des Kapitels
-
-Die Straße von Korfu so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
+| 1.1 | Südlicher Zugang und Inselufer | `revision` |
+| 1.2 | Nördliche Enge und Verkehr | `revision` |
+| 1.3 | Verkehrsdienst: amtlicher Abrufstand | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

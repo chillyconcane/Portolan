@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-ionisches-meer-korfu-und-die-kueste-von-epirus",
+  "source_commit": "aca0ff5df49997a12e336cd24db4f7b8f3ed1651",
+  "title": "Korfu und die Küste von Epirus",
+  "title_short": "Korfu und die Küste von Epirus",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

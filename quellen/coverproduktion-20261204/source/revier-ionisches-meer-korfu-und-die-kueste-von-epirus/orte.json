@@ -1,0 +1,75 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Kerkyra",
+      "point": {
+        "lat": 39.61666666666667,
+        "lon": 19.933333333333334
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "8.27, S.140"
+    },
+    {
+      "label": "Gouvia",
+      "point": {
+        "lat": 39.65,
+        "lon": 19.85
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "8.28, S.143"
+    },
+    {
+      "label": "Igoumenitsa",
+      "point": {
+        "lat": 39.5,
+        "lon": 20.233333333333334
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "8.29, S.143"
+    },
+    {
+      "label": "Parga",
+      "point": {
+        "lat": 39.28333333333333,
+        "lon": 20.4
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "8.21, S.139"
+    },
+    {
+      "label": "Othonoi",
+      "point": {
+        "lat": 39.85,
+        "lon": 19.4
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "8.25, S.140"
+    }
+  ],
+  "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt.",
+  "sources": [
+    {
+      "id": "src-hcg-vts-20261204",
+      "type": "webpage",
+      "title": "Κέντρα Διαχείρισης Θαλάσσιας Κυκλοφορίας (VTS)",
+      "author": [
+        {
+          "literal": "Hellenic Coast Guard"
+        }
+      ],
+      "URL": "https://www.hcg.gr/el/epikoinwnia/kentra-diaxeirishs-8alassias-kykloforias-vts/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.8.21, 8.24–8.31; gedruckte S.138–144, PDF-S.139–145."
+}

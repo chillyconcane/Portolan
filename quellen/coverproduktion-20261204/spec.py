@@ -1,0 +1,1 @@
+SPECS={'revier-ionisches-meer-korfu-und-die-kueste-von-epirus': ([19.25, 39.2, 20.5, 39.97], [('Kerkyra', 39.61666666666667, 19.933333333333334), ('Gouvia', 39.65, 19.85), ('Igoumenitsa', 39.5, 20.233333333333334), ('Parga', 39.28333333333333, 20.4), ('Othonoi', 39.85, 19.4)])}

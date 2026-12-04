@@ -1,28 +1,27 @@
 ---
 id: sec-06-01-ueberblick
 number: '6.1'
-title: Überblick
-status: planned
+title: Zwei Buchten unter der Festung
+status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
-
-# 6.1 Überblick
+# 6.1 Zwei Buchten unter der Festung
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Quellenbasierte Revierbeschreibung.
 
 ## Kurzbeschreibung
 
-Bucht und Ankerplätze von Parga.
+Zwei Buchten unter der Festung nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.8.21, 8.24–8.31; gedruckte S.138–144, PDF-S.139–145.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Parga liegt an zwei Einschnitten, die ein hoher kegelförmiger Vorsprung mit Festungsruine trennt. Eine Kette kleiner Inseln und Felsen begrenzt den östlichen Einschnitt nach Südosten und reicht etwa 0,3 sm südsüdwestlich von der Küste. Der Ort zieht von der Festung entlang des Nordufers ostwärts; am östlichen Ortsende liegt ein kleiner Pier. Die Vorlage beschränkt das Ankern in den inneren Buchten auf Küstenfahrzeuge mit Ortskenntnis. [@src-nga-pub132-2020-stand2024, Abschn. 8.21, S. 139]
