@@ -1,0 +1,1 @@
+SPECS={'test-adria-west-reviergrundlagen': ((11.6, 39.3, 19.1, 46.0), [('Taranto', 40.47, 17.24), ('Bari', 41.13, 16.87), ('Ancona', 43.62, 13.52), ('Venezia', 45.44, 12.34), ('Lignano Sabbiadoro', 45.69, 13.14)])}
