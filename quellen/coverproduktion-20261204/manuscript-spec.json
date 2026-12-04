@@ -1,0 +1,270 @@
+{
+  "branch": "buch/revier-tunesien-und-libyen-golf-von-gabes",
+  "source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 8.26–8.38, gedruckte S. 147–152, PDF-S. 156–161. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-sfax",
+      "sections": [
+        {
+          "title": "Sfax: schmaler Zugang zwischen Flachgründen",
+          "manuscript": "Sfax liegt westlich der Kerkennah-Inseln. Die NGA beschreibt eine nordwestlich führende gebaggerte Zufahrt mit 11 m Tiefe und nur 40 m Breite sowie einen getrennten, flacheren Zugang zum Fischereihafen. Auf der Reede setzt der Flutstrom nordöstlich, der Ebbstrom südwestlich; bei Springzeit werden bis 1,7 kn genannt. In der NGA-Gezeitentabelle liegen mittleres Springhochwasser bei 1,7 m und mittleres Springniedrigwasser bei 0,3 m über Kartennull. Diese Höhen sind von einem Wasserstand für eine konkrete Ankunft zu unterscheiden. [@src-nga-pub131-2025, Abschn. 8.28, S. 148]"
+        },
+        {
+          "title": "Reede, Wracks und Kabel",
+          "manuscript": "Die NGA beschreibt nordöstlich des äußeren Fahrwasserbeginns geschützte Reede mit gutem Halt auf Schlamm beziehungsweise Sand und Seegras. Ein gefährliches Wrack liegt am nördlichen Kanalrand; weitere Wrack- und Untiefenmeldungen liegen östlich bis südlich. Die 3-m-Meldung südlich des Hafens stammt ausdrücklich von 1962. Südwestlich der Einfahrt beginnt ein Kabel. Nächtliches Einlaufen wird in der Ausgabe trotz verfügbarer Lotsen nicht empfohlen; für Tanker ist Nachtverkehr dort ausgeschlossen. Das sind datierte Betriebsangaben, keine aktuelle Freigabe. [@src-nga-pub131-2025, Abschn. 8.28, S. 148–149]"
+        },
+        {
+          "title": "Abweichender OMMP-Abrufstand",
+          "manuscript": "Die Hafenbehörde beschreibt im Abrufstand 04.12.2026 einen längeren, auf 11 m unter hydrographischem Bezugsniveau gebaggerten Kanal: auf der hafennahen Strecke 60 m breit, seewärts bis 150 m aufweitend. Sie nennt Querströmung beim Kanalpassieren und Tidenströme unter 1,5 kn. Diese Angaben weichen von der NGA-Zusammenfassung ab und bleiben als eigener undatierter Betreiberstand getrennt. Für die Ankunft sind aktuelle Kanalweisung und Peilung maßgeblich. [@src-ommp-sfax-west]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-kerkennah-inseln",
+      "sections": [
+        {
+          "title": "Kerkennah-Bänke und Inseln",
+          "manuscript": "Die Kerkennah-Bänke reichen weit vor die Küste zwischen Ras Kaboudia und Ras Bou Rmada. Sand, Schlamm und Bewuchs bilden ausgedehnte Flachgründe mit untiefengesäumtem Außenrand und zahlreichen Wracks. Die niedrigen Hauptinseln Chergui und Gharbi sind von See schwer auszumachen. Der Canal des Kerkennah führt über den inneren Bankteil; die NGA nennt ihn nur für Fahrzeuge bis 3 m Tiefgang. Die Betonnung ist kein Nachweis unveränderlicher Tiefen. [@src-nga-pub131-2025, Abschn. 8.26, S. 147]"
+        },
+        {
+          "title": "Kleine Häfen und Offshore-Anlagen",
+          "manuscript": "Chergui besitzt Fischereianlagen im Norden und bei El Attaia, dessen markierter Kanal Ortskenntnis verlangt. Rass Sidi Youssef liegt am Westende Gharbis und ist mit Sfax durch Fährverkehr verbunden. Ein Anker- und Fischereiverbotsgebiet kreuzt den Kanal zwischen Insel und Festland; gefährliche Wracks liegen in den südlichen Zugängen. Weiter südlich liegt der Ashtart-Ölterminal mit Plattform, Lager- und Einpunktliegeplatz. Seine Warte- und Sperrräume sind von der Inselnavigation getrennt und bilden keine allgemeinen Außenliegeplätze. [@src-nga-pub131-2025, Abschn. 8.26–8.27, S. 147–148]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-gabes-und-la-skhira",
+      "sections": [
+        {
+          "title": "Nordwestlicher Golf und La Skhira",
+          "manuscript": "Der Golf öffnet sich zwischen Ras Yonga und Djerbas Nordwestspitze. Seine Ufer sind überwiegend von Sandbänken gesäumt; zwischen Yonga und Skhira el Kedima reicht trockenfallender Schlamm- und Bewuchsgrund weit hinaus. Kneiss liegt auf dieser Bank. La Skhira ist ein Ölterminal in der Baie des Sur-Kenis mit langem Landungssteg und Dalben. Die NGA nennt Reeden auf 18 beziehungsweise 23 m süd-südöstlich der Anlage, warnt aber vor Weststürmen. Die OMMP bestätigt im Abrufstand den spezialisierten Öl- und Chemieterminalcharakter. [@src-ommp-skhira-west] [@src-nga-pub131-2025, Abschn. 8.29–8.31, S. 149–150]"
+        },
+        {
+          "title": "Gabès und Ghannouche",
+          "manuscript": "Der Handelshafen Ghannouche und der südliche Fischereihafen Gabès sind getrennte Anlagen. Die NGA nennt 12,5 m im gebaggerten Handelszugang und 3 bis 4 m im Fischereibecken. Tidenstrom setzt besonders bei den Wellenbrechern quer über das Fahrwasser. Die Reede südlich des Kanals liegt auf 12 bis 24 m mit sehr schlechtem Halt. Diese Warnung ist bei der Beurteilung einer Warteposition wesentlich; Hafenmolen und große Wassertiefe bieten außerhalb nicht automatisch sicheren Aufenthalt. [@src-nga-pub131-2025, Abschn. 8.32, S. 150–151]"
+        },
+        {
+          "title": "Heutiger Quellenvergleich ohne Tiefengarantie",
+          "manuscript": "Die OMMP beschreibt Gabès im Abrufstand 04.12.2026 als industriell geprägten Hafen für Chemikalien und Massengüter. Die Zugangsbeschreibung unterscheidet einen äußeren Kanal mit 13,50 m und eine auf 12,50 m gebaggerte Einfahrt. Einzelne Kai- und Gezeitenwerte der Seite sind uneinheitlich dargestellt; sie werden nicht zu einer eigenen garantierten Tiefe oder Gezeitenvorhersage kombiniert. Der Industriehafen ist zudem kein aus der Quelle belegter Yachtstützpunkt. [@src-ommp-gabes-west]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-djerba",
+      "sections": [
+        {
+          "title": "Djerba und die nördliche Bank",
+          "manuscript": "Djerba ist flach und palmenbestanden. Vor der Nordküste liegt eine weite Schlamm- und Bewuchsbank mit weniger als 5,5 m, an deren Außenkante nach NGA schon geringe Windstärken schwere See erzeugen. Bordj Djellidj bildet die Nordwestspitze. Houmt Souks Hafen liegt innerhalb der Flachgründe; die Vorlage beschreibt eine Hauptzufahrt und eine nur 15 m breite, auf 4 m gebaggerte Nebenzufahrt für kleine ortskundige Fahrzeuge bei Tag. Der Außenplatz schützt nur gegen südliche Winde. [@src-nga-pub131-2025, Abschn. 8.34–8.35, S. 151–152]"
+        },
+        {
+          "title": "Adjim und Bahiret el Bou Grara",
+          "manuscript": "Die südliche Bucht wird von Djerbas gegliedertem Ufer und dem Festland eingeschlossen. Der westliche Zugang führt durch Canal d’Adjim, der östliche ist durch den Damm versperrt. Trotz 11 bis 14 m in der Buchtmitte begrenzen flache Enden der schmalen Fahrwasser den Tiefgang in der NGA auf etwa 3 m. Ein Freileitungskabel mit dort genannten 30 m Durchfahrtshöhe und ein Unterwasserkabel kreuzen den Kanal. Vor Taguermess liegen weitere Untiefen und Wracks; die Küstenumrundung und die innere Lagunenfahrt sind daher verschiedene Aufgaben. [@src-nga-pub131-2025, Abschn. 8.33, 8.36, S. 151–152]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-zarzis-und-ras-ajdir",
+      "sections": [
+        {
+          "title": "Zarzis: Handelszugang und Becken",
+          "manuscript": "Zarzis wird durch einen langen Wellenbrecher geschützt und über einen weiten markierten Kanal erreicht. Die NGA nennt 13 m im gebaggerten Zugang, 12 m im Hafenbecken und getrennte kommerzielle, Tanker- und Fischereifunktionen. Diese Angaben gelten als Quellenstand Juli 2025; eine Marina oder ein allgemein zugänglicher Gastkai wird damit nicht belegt. Die OMMP führt Zarzis weiterhin im Netz der Handelshäfen. [@src-ommp-netz-west] [@src-nga-pub131-2025, Abschn. 8.37, S. 152]"
+        },
+        {
+          "title": "Bis Ras Ajdir",
+          "manuscript": "Die Küste südöstlich Zarzis bleibt niedrig und lagunengesäumt. Eine Sand- und Bewuchsbank mit zahlreichen Untiefen reicht weit hinaus; Tiefen unter 20 m enden stellenweise erst 12 sm vor dem Ufer. Burj al Biban steht auf einem Inselchen am Laguneneingang. Die NGA nennt für ortskundige Fahrzeuge 7 m nördlich bis nordöstlich des Forts. Seewärts der Bank finden häufig Bohrarbeiten statt. Ras Ajdir markiert den Grenzraum zu Libyen; der niedrige Küstenverlauf ist kein freies küstennahes Fahrwasser. [@src-nga-pub131-2025, Abschn. 8.38, S. 152]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-ommp-sfax-west",
+      "type": "webpage",
+      "title": "Sfax – Données nautiques",
+      "author": [
+        {
+          "literal": "Office de la Marine Marchande et des Ports"
+        }
+      ],
+      "URL": "https://www.ommp.nat.tn/ports/Sfax/?id_port=5",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    },
+    {
+      "id": "src-ommp-skhira-west",
+      "type": "webpage",
+      "title": "Skhira – Port de commerce",
+      "author": [
+        {
+          "literal": "Office de la Marine Marchande et des Ports"
+        }
+      ],
+      "URL": "https://www.ommp.nat.tn/ports/skhira/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    },
+    {
+      "id": "src-ommp-gabes-west",
+      "type": "webpage",
+      "title": "Gabès – Données nautiques",
+      "author": [
+        {
+          "literal": "Office de la Marine Marchande et des Ports"
+        }
+      ],
+      "URL": "https://www.ommp.nat.tn/ports/gabes/?id_port=6",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    },
+    {
+      "id": "src-ommp-netz-west",
+      "type": "webpage",
+      "title": "Ports de commerce tunisiens",
+      "author": [
+        {
+          "literal": "Office de la Marine Marchande et des Ports"
+        }
+      ],
+      "URL": "https://www.ommp.nat.tn/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    }
+  ],
+  "map": {
+    "bbox": [
+      9.9,
+      33,
+      12.05,
+      35.3
+    ],
+    "places": [
+      {
+        "label": "Sfax",
+        "lat": 34.733333333333334,
+        "lon": 10.766666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "8.28, S. 148 / PDF 157"
+      },
+      {
+        "label": "Kerkennah",
+        "lat": 34.666666666666664,
+        "lon": 11.166666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "8.26, S. 147 / PDF 156"
+      },
+      {
+        "label": "La Skhira",
+        "lat": 34.28333333333333,
+        "lon": 10.1,
+        "source": "src-nga-pub131-2025",
+        "locator": "8.31, S. 149 / PDF 158"
+      },
+      {
+        "label": "Gabès",
+        "lat": 33.9,
+        "lon": 10.116666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "8.32, S. 150 / PDF 159"
+      },
+      {
+        "label": "Djerba",
+        "lat": 33.833333333333336,
+        "lon": 10.833333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "8.33, S. 151 / PDF 160"
+      },
+      {
+        "label": "Zarzis",
+        "lat": 33.5,
+        "lon": 11.116666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "8.37, S. 152 / PDF 161"
+      },
+      {
+        "label": "Ras Ajdir",
+        "lat": 33.166666666666664,
+        "lon": 11.55,
+        "source": "src-nga-pub131-2025",
+        "locator": "8.38, S. 152 / PDF 161"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Sfax",
+        "lon": 10.766666666666667,
+        "lat": 34.733333333333334,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Kerkennah",
+        "lon": 11.166666666666666,
+        "lat": 34.666666666666664,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "La Skhira",
+        "lon": 10.1,
+        "lat": 34.28333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Gabès",
+        "lon": 10.116666666666667,
+        "lat": 33.9,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Djerba",
+        "lon": 10.833333333333334,
+        "lat": 33.833333333333336,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Zarzis",
+        "lon": 11.116666666666667,
+        "lat": 33.5,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Ras Ajdir",
+        "lon": 11.55,
+        "lat": 33.166666666666664,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+  },
+  "cover_back": "Der Golf von Gabès verbindet Sfax und die Kerkennah-Inseln mit La Skhira, Gabès und Djerba. Südöstlich folgen Zarzis und die niedrige Lagunenküste bis Ras Ajdir. Weite Bänke aus Sand, Schlamm und Bewuchs prägen diesen Küstenraum stärker als einzelne Landvorsprünge.\n\nGroße Handels- und Industrieterminals stehen kleinen Fischereihäfen und schmalen Inselzugängen gegenüber. Die niedrigen Kerkennah-Inseln und Djerbas flache Ufer sind aus der Ferne schwer zuzuordnen. Gebaggerte Fahrwasser verbinden tiefe Becken mit dem offenen Wasser; angrenzende Flachgründe bleiben davon unabhängig bestehen.\n\nTiden und Wind verändern Wasserstand und Strömung an den Zugängen. Bei Gabès setzt Strom quer über das Fahrwasser, vor Djerbas Nordbank baut sich rasch schwere See auf. Reeden unterscheiden sich erheblich im Haltegrund; große Buchten sind daher nicht mit überall sicheren Ankerflächen gleichzusetzen."
+}

@@ -31,3 +31,51 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-ommp-sfax-west
+  type: webpage
+  title: Sfax – Données nautiques
+  author:
+  - literal: Office de la Marine Marchande et des Ports
+  URL: https://www.ommp.nat.tn/ports/Sfax/?id_port=5
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 4
+  note: Undatierte amtliche Internetseite; Abrufstand 04.12.2026.
+- id: src-ommp-skhira-west
+  type: webpage
+  title: Skhira – Port de commerce
+  author:
+  - literal: Office de la Marine Marchande et des Ports
+  URL: https://www.ommp.nat.tn/ports/skhira/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 4
+  note: Undatierte amtliche Internetseite; Abrufstand 04.12.2026.
+- id: src-ommp-gabes-west
+  type: webpage
+  title: Gabès – Données nautiques
+  author:
+  - literal: Office de la Marine Marchande et des Ports
+  URL: https://www.ommp.nat.tn/ports/gabes/?id_port=6
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 4
+  note: Undatierte amtliche Internetseite; Abrufstand 04.12.2026.
+- id: src-ommp-netz-west
+  type: webpage
+  title: Ports de commerce tunisiens
+  author:
+  - literal: Office de la Marine Marchande et des Ports
+  URL: https://www.ommp.nat.tn/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 4
+  note: Undatierte amtliche Internetseite; Abrufstand 04.12.2026.

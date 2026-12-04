@@ -1,23 +1,13 @@
 # Kapitel 3 – Gabès und La Skhira
 
-## Kurzbeschreibung
-
-Industriehafen Gabès, Ölterminal La Skhira und die Häfen am Golfende.
-
-## Ziel des Kapitels
-
-Gabès und La Skhira so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
+| 3.1 | Nordwestlicher Golf und La Skhira | `revision` |
+| 3.2 | Gabès und Ghannouche | `revision` |
+| 3.3 | Heutiger Quellenvergleich ohne Tiefengarantie | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

@@ -1,23 +1,13 @@
 # Kapitel 1 – Sfax
 
-## Kurzbeschreibung
-
-Handels- und Fischereihafen, Ansteuerung über das betonnte Fahrwasser, Liegeplätze für Yachten.
-
-## Ziel des Kapitels
-
-Sfax so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
+| 1.1 | Sfax: schmaler Zugang zwischen Flachgründen | `revision` |
+| 1.2 | Reede, Wracks und Kabel | `revision` |
+| 1.3 | Abweichender OMMP-Abrufstand | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

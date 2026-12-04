@@ -1,0 +1,156 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Sfax",
+      "point": {
+        "lat": 34.733333333333334,
+        "lon": 10.766666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "8.28, S. 148 / PDF 157"
+    },
+    {
+      "label": "Kerkennah",
+      "point": {
+        "lat": 34.666666666666664,
+        "lon": 11.166666666666666
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "8.26, S. 147 / PDF 156"
+    },
+    {
+      "label": "La Skhira",
+      "point": {
+        "lat": 34.28333333333333,
+        "lon": 10.1
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "8.31, S. 149 / PDF 158"
+    },
+    {
+      "label": "Gabès",
+      "point": {
+        "lat": 33.9,
+        "lon": 10.116666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "8.32, S. 150 / PDF 159"
+    },
+    {
+      "label": "Djerba",
+      "point": {
+        "lat": 33.833333333333336,
+        "lon": 10.833333333333334
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "8.33, S. 151 / PDF 160"
+    },
+    {
+      "label": "Zarzis",
+      "point": {
+        "lat": 33.5,
+        "lon": 11.116666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "8.37, S. 152 / PDF 161"
+    },
+    {
+      "label": "Ras Ajdir",
+      "point": {
+        "lat": 33.166666666666664,
+        "lon": 11.55
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "8.38, S. 152 / PDF 161"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+  "sources": [
+    {
+      "id": "src-ommp-sfax-west",
+      "type": "webpage",
+      "title": "Sfax – Données nautiques",
+      "author": [
+        {
+          "literal": "Office de la Marine Marchande et des Ports"
+        }
+      ],
+      "URL": "https://www.ommp.nat.tn/ports/Sfax/?id_port=5",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    },
+    {
+      "id": "src-ommp-skhira-west",
+      "type": "webpage",
+      "title": "Skhira – Port de commerce",
+      "author": [
+        {
+          "literal": "Office de la Marine Marchande et des Ports"
+        }
+      ],
+      "URL": "https://www.ommp.nat.tn/ports/skhira/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    },
+    {
+      "id": "src-ommp-gabes-west",
+      "type": "webpage",
+      "title": "Gabès – Données nautiques",
+      "author": [
+        {
+          "literal": "Office de la Marine Marchande et des Ports"
+        }
+      ],
+      "URL": "https://www.ommp.nat.tn/ports/gabes/?id_port=6",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    },
+    {
+      "id": "src-ommp-netz-west",
+      "type": "webpage",
+      "title": "Ports de commerce tunisiens",
+      "author": [
+        {
+          "literal": "Office de la Marine Marchande et des Ports"
+        }
+      ],
+      "URL": "https://www.ommp.nat.tn/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    }
+  ],
+  "primary_nautical_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 8.26–8.38, gedruckte S. 147–152, PDF-S. 156–161. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln."
+}
