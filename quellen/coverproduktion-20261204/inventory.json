@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-balearen-menorca",
+    "branch": "buch/revier-balearen-menorca",
+    "sha": "a47a1c8a607caca7333e1bb4fbc4a701b7af4663",
+    "library": {
+      "title_short": "Menorca",
+      "title": "Menorca"
+    },
+    "manuscript_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 4.30–4.36, gedruckte S. 91–93, PDF-S. 100–102. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

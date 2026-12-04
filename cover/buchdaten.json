@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-balearen-menorca",
+  "source_commit": "a47a1c8a607caca7333e1bb4fbc4a701b7af4663",
+  "title": "Menorca",
+  "title_short": "Menorca",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
