@@ -1,0 +1,498 @@
+references:
+- id: src-book-nga-pub-131-2011
+  type: book
+  title: Sailing Directions (Enroute) Western Mediterranean, Pub. 131, 15. Auflage
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2011
+  URL: https://msi.nga.mil/Publications/SDEnroute
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Bethesda, MD
+  gw:
+    kind: book
+    license: gemeinfrei (Werk der US-Regierung)
+- id: src-book-nga-pub-113-2011
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals: The West Coasts of Europe and Africa, the Mediterranean Sea, Black Sea and Azovskoye More, Pub. 113'
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2011
+  URL: https://msi.nga.mil/Publications/NGALOL
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Bethesda, MD
+  gw:
+    kind: book
+    license: gemeinfrei (Werk der US-Regierung)
+- id: src-web-figaronautisme-libeccio-2026
+  type: webpage
+  title: 'Libeccio: le vent de sud-ouest qui peut bousculer la Méditerranée'
+  author:
+  - literal: Figaro Nautisme
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://figaronautisme.meteoconsult.fr/actus-meteo-marine/2026-06-23/89517-libeccio-le-vent-de-sud-ouest-qui-peut-bousculer-la-mediterranee
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2026-06-23'
+- id: src-web-meteofrance-mistral
+  type: webpage
+  title: Le mistral, vent régional
+  author:
+  - literal: Météo-France
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://meteofrance.com/meteo-a-z/le-mistral-vent-regional
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2026-08-05'
+- id: src-web-figaronautisme-mistral-2026
+  type: webpage
+  title: Le mistral en Méditerranée
+  author:
+  - literal: Figaro Nautisme
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://figaronautisme.meteoconsult.fr/actus-meteo-marine/2026-03-16/86639-le-mistral-en-mediterranee-comment-ce-vent-nait-et-pourquoi-il-peut-changer-une-navigation
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2026-03-16'
+- id: src-web-lighthouse-directory-corse
+  type: webpage
+  title: 'Lighthouses of France: Corse (Corsica)'
+  author:
+  - family: Russ Rowlett
+    given: The Lighthouse Directory
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://ibiblio.org/lighthouse/cor.htm
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2026-07-04'
+- id: src-norm-shom-backup-charts-2021
+  type: report
+  title: Liste des cartes papier de secours ECDIS, RP2021-003 v1.12
+  author:
+  - literal: Shom
+  issued:
+    date-parts:
+    - - 2021
+  URL: https://iho.int/uploads/user/enc/enc_availability/BckupCharts/France_BackUp_August2021_v1.12.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-norm-shom-repertoire-2026
+  type: report
+  title: Répertoire des principaux documents 2026 und Liste des prix 2026
+  author:
+  - literal: Shom
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://diffusion.shom.fr/media/R_pertoire-2026.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2026-01-01'
+- id: src-web-dgampa-sauvetage-2024
+  type: webpage
+  title: Sauvetage, remorquage, assistance
+  author:
+  - family: Direction générale des affaires maritimes
+    given: de la pêche et de l’aquaculture
+  issued:
+    date-parts:
+    - - 2024
+  URL: https://www.mer.gouv.fr/sites/default/files/2024-03/Sauvetage%20remorquage%20assistance_4p-18a.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-corsenetinfos-cross-corse-2023
+  type: webpage
+  title: Depuis Ajaccio, le CROSS Med veille sur les eaux corses
+  author:
+  - literal: Corse Net Infos
+  issued:
+    date-parts:
+    - - 2023
+  URL: https://www.corsenetinfos.corsica/Depuis-Ajaccio-le-CROSS-Med-veille-sur-les-eaux-corses_a72954.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2023-08-18'
+- id: src-web-figaronautisme-semaphores-2026
+  type: webpage
+  title: 'Sémaphores en Méditerranée: une surveillance permanente'
+  author:
+  - literal: Figaro Nautisme
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://figaronautisme.meteoconsult.fr/actus-nautisme-escales/2026-02-14/85677-semaphores-en-mediterranee-une-surveillance-permanente-face-a-lintensification-du-trafic-et-des-incidents-en-mer-en-2026
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2026-02-14'
+- id: src-norm-meteofrance-guide-marine-2022
+  type: report
+  title: Guide marine
+  author:
+  - literal: Météo-France
+  issued:
+    date-parts:
+    - - 2022
+  URL: https://meteofrance.fr/sites/meteofrance.fr/files/files/editorial/Guide_marine_octobre2022.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-mailasail-franks-weather
+  type: webpage
+  title: 'Marine Weather Forecasts: Mediterranean and Adriatic'
+  author:
+  - family: Frank Singleton
+    given: Mailasail
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://weather.mailasail.com/Franks-Weather/Marine-Weather-Forecasts-Mediterranean-Adriatic
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-douane-plaisance-hors-ue
+  type: webpage
+  title: Vous naviguez en provenance ou à destination d’un pays non membre de l’Espace Schengen
+  author:
+  - literal: Direction générale des douanes et droits indirects
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://www.douane.gouv.fr/particuliers/vous-naviguez/vous-naviguez-en-provenance-ou-destination-dun-pays-non-membre-de
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-noonsite-france-clearance
+  type: webpage
+  title: 'France: Clearance'
+  author:
+  - literal: Noonsite
+  issued:
+    date-parts:
+    - - 2025
+  URL: https://v2.noonsite.com/place/france-2/view/clearance
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-figaronautisme-girolata-2025
+  type: webpage
+  title: 'Baie de Girolata: escale sauvage'
+  author:
+  - literal: Figaro Nautisme
+  issued:
+    date-parts:
+    - - 2025
+  URL: https://figaronautisme.meteoconsult.fr/actus-nautisme-escales/2025-06-18/78895-baie-de-girolata-escale-sauvage-et-inoubliable-au-coeur-de-la-corse-maritime
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2025-06-18'
+- id: src-web-figaronautisme-bonifacio-2026
+  type: webpage
+  title: 'Navigation dans les Bouches de Bonifacio: les règles à connaître'
+  author:
+  - literal: Figaro Nautisme
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://figaronautisme.meteoconsult.fr/actus-nautisme-escales/2026-06-02/88793-navigation-dans-les-bouches-de-bonifacio-les-regles-a-connaitre-avant-de-prendre-la-mer
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2026-06-02'
+- id: src-web-figaronautisme-lavezzi-2026
+  type: webpage
+  title: 'Îles Lavezzi: 4 zones interdites à la navigation et au mouillage'
+  author:
+  - literal: Figaro Nautisme
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://figaronautisme.meteoconsult.fr/actus-nautisme-escales/2026-04-19/87497-iles-lavezzi-4-zones-interdites-a-la-navigation-et-au-mouillage-pour-proteger-les-oiseaux-marins
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2026-04-19'
+- id: src-web-maddalena-permit
+  type: webpage
+  title: Permit to enter the park
+  author:
+  - literal: Parco Nazionale Arcipelago di La Maddalena
+  issued:
+    date-parts:
+    - - 2025
+  URL: https://www.lamaddalenapark.it/pagina191449_permit-to-enter-the-park.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-yacht-maddalena-2026
+  type: webpage
+  title: 'Sardegna, La Maddalena: nuove regole senza divieto di ancoraggio'
+  author:
+  - literal: YACHT
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://www.yacht.de/it/viaggi-e-noleggi/italia/sardegna-la-maddalena-nuove-regole-senza-divieto-di-ancoraggio/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2026-04-14'
+- id: src-book-frangente-portolano-13-2026
+  type: book
+  title: 'Portolano 13: Sardegna e Bocche di Bonifacio, 2. Auflage, Nachtrag Juni 2026'
+  author:
+  - literal: Edizioni Il Frangente
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://www.frangente.com/wp-content/uploads/P13_IT-SARDEGNA-e-BOCCHE-agg-06_2026.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: book
+- id: src-web-figaronautisme-scandola-2026
+  type: webpage
+  title: 'La réserve de Scandola en bateau: les règles à connaître'
+  author:
+  - literal: Figaro Nautisme
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://figaronautisme.meteoconsult.fr/actus-nautisme-escales/2026-05-21/88624-la-reserve-de-scandola-en-bateau-mouillage-peche-plongee-les-regles-a-connaitre-avant-dentrer-dans-la-reserve
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2026-05-30'
+- id: src-web-figaronautisme-scandola-tournant-2026
+  type: webpage
+  title: La réserve de Scandola prépare un tournant
+  author:
+  - literal: Figaro Nautisme
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://figaronautisme.meteoconsult.fr/actus-nautisme-escales/2026-05-07/88042-la-reserve-de-scandola-prepare-un-tournant-pour-limiter-la-pression-touristique-des-cet-ete
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2026-05-07'
+- id: src-web-figaronautisme-mouillages-2019
+  type: webpage
+  title: 'Réglementation des mouillages en Méditerranée: l’arrêté a été signé'
+  author:
+  - literal: Figaro Nautisme
+  issued:
+    date-parts:
+    - - 2019
+  URL: https://figaronautisme.meteoconsult.fr/actus-nautisme/2019-06-19/51340-reglementation-des-mouillages-en-mediterranee-l-arrete-a-ete-signe
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2019-06-19'
+- id: src-web-figaronautisme-mouillages-2022
+  type: webpage
+  title: 'Mouillages en Méditerranée: une réglementation pour les navires de 20 et 24 mètres, et plus'
+  author:
+  - literal: Figaro Nautisme
+  issued:
+    date-parts:
+    - - 2022
+  URL: https://figaronautisme.meteoconsult.fr/actus-nautisme-bateaux/yachting/2022-06-28/63770-mouillages-en-mediterranee-une-reglementation-pour-les-navires-de-20-et-24-metres-et-plus
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2022-06-28'
+- id: src-web-mer-flyer-grande-plaisance-2021
+  type: webpage
+  title: 'Grande plaisance: mouillage et herbiers de posidonie'
+  author:
+  - literal: Ministère de la Mer
+  issued:
+    date-parts:
+    - - 2021
+  URL: https://www.mer.gouv.fr/sites/default/files/2021-09/21137_Flyer%20Grande%20plaisance.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-figaronautisme-criques-2025
+  type: webpage
+  title: 'Corse, Sardaigne: ces criques où jeter l’ancre est désormais interdit'
+  author:
+  - literal: Figaro Nautisme
+  issued:
+    date-parts:
+    - - 2025
+  URL: https://figaronautisme.meteoconsult.fr/actus-nautisme-escales/2025-10-26/82230-corse-sardaigne-ces-criques-ou-jeter-lancre-est-desormais-interdit
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2025-10-26'
+- id: src-web-corsenetinfos-canadair-2021
+  type: webpage
+  title: 'Préfecture maritime de la Méditerranée: ne gênez pas les Canadair'
+  author:
+  - literal: Corse Net Infos
+  issued:
+    date-parts:
+    - - 2021
+  URL: https://www.corsenetinfos.corsica/Prefecture-maritime-de-la-Mediterranee-ne-genez-pas-les-Canadair_a59475.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2021-08-12'
+- id: src-web-yacht-ecopage-2026
+  type: webpage
+  title: 'Feux de forêt: avions bombardiers d’eau, comment se comporter en tant que skipper'
+  author:
+  - literal: YACHT
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://www.yacht.de/fr/feux-de-foret-avions-bombardiers-d-eau-dans-la-region-comment-se-comporter-correctement-en-tant-que-skipper/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2026-07-30'
+- id: src-nga-pub131-2025
+  type: book
+  title: Sailing Directions (Enroute) Western Mediterranean, Pub. 131
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '19'
+  issued:
+    date-parts:
+    - - 2025
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications/SDEnroute
+  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
