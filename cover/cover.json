@@ -1,0 +1,19 @@
+{
+  "book_branch": "buch/revier-spaniens-ostkueste-grundlagen",
+  "source_commit": "7014fdd0a57224d5c4f9b9d9fc6c54a83c6409f2",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "reference_image_id": "ref-img-cover-spaniens-ostkueste-reviergrundlagen-portol",
+  "status": "image_approved",
+  "image_approved": true,
+  "print_ready": false,
+  "spine_width": "illustrative_only",
+  "approval": {
+    "by": "chillyconcane",
+    "basis": "verified_repository_owner",
+    "source": "Ausdrückliche Bildfreigabe im Chat",
+    "commit": "13cad9b6489c62d2f7abcf00b809403e79f7c5a8"
+  }
+}
