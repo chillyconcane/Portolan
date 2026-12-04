@@ -1,1 +1,36 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:46+00:00'
+  by: chillyconcane
+  commit: 110502df7216d6e8e16fec0428f018e2203b7ba5
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:46+00:00'
+  by: chillyconcane
+  commit: 110502df7216d6e8e16fec0428f018e2203b7ba5
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:46+00:00'
+  by: chillyconcane
+  commit: 110502df7216d6e8e16fec0428f018e2203b7ba5
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-02-chalkis-stromsystem-und-engste-stelle
+  action: granted
+  at: '2026-12-04T21:37:46+00:00'
+  by: chillyconcane
+  commit: 110502df7216d6e8e16fec0428f018e2203b7ba5
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-03-bruecke-wartebecken-und-quellenstand
+  action: granted
+  at: '2026-12-04T21:37:46+00:00'
+  by: chillyconcane
+  commit: 110502df7216d6e8e16fec0428f018e2203b7ba5
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'

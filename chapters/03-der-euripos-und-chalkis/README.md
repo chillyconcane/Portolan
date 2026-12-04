@@ -1,23 +1,13 @@
 # Kapitel 3 – Der Euripos und Chalkis
 
-## Kurzbeschreibung
-
-Die Enge bei Chalkis, Gezeitenstrom, Brückenöffnung und Hafen.
-
-## Ziel des Kapitels
-
-Der Euripos und Chalkis so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
+| 3.1 | Südliche Euripos-Zugänge | `revision` |
+| 3.2 | Chalkis: Stromsystem und engste Stelle | `revision` |
+| 3.3 | Brücke, Wartebecken und Quellenstand | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

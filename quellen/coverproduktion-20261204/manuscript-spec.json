@@ -1,0 +1,112 @@
+{
+  "branch": "buch/revier-rund-um-athen-suedlicher-euboeischer-golf-und-euripos",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.15.10–15.18; gedruckte S.238–240, PDF-S.229–231.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-eretria-und-oropos",
+      "sections": [
+        {
+          "title": "Oropos und Eretria",
+          "manuscript": "Oropos liegt am Südufer des südlichen Euböischen Golfs und ist Nordwind ausgesetzt. Die NGA nennt 15–25 m Sand, bei freizuhaltendem Fahrwasser vor den Fährpiers. Eretria gegenüber besitzt einen Kleinfahrzeughafen hinter einer westlichen Mole und einer östlichen, dammverbundenen Insel. Vor dem Hafen sind mit Ortskenntnis 15 m beschrieben. Die Quelle empfiehlt Anfahrt aus Südsüdwest, weil Inselchen und Unterwasserhindernisse bis 1,4 sm südöstlich und südwestlich des Hafens stehen. [@src-nga-pub132-2020-stand2024, Abschn. 15.10,15.12, S. 238]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-aliveri-und-karavos",
+      "sections": [
+        {
+          "title": "Aliveri und Karavos",
+          "manuscript": "Die große Aliveri-Bucht liegt am Nordufer. Karavos mit kleinem befestigtem Hafen steht an ihrem Kopf, Aliveri höher im Norden. Die NGA nennt am Hauptkai eine damalige Tiefgangsgrenze von 4 m und küstennah gute Ankerstellen auf 27–29 m. Östlich und südöstlich liegen Kraftwerk und Zementwerk mit tiefen Industriepiers, Tonnenliegeplätzen und Unterwasserleitungen. Die Industrieanlagen sind von dem kleinen Ortshafen zu unterscheiden. [@src-nga-pub132-2020-stand2024, Abschn. 15.11, S. 238]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-der-euripos-und-chalkis",
+      "sections": [
+        {
+          "title": "Südliche Euripos-Zugänge",
+          "manuscript": "Die südliche Zufahrt nach Chalkis besteht aus Avlida-Straße, Steno-Kanal und dem Becken Notios Limin. Zwischen den flachen Randbänken ist das Fahrwasser zunächst rund 400 m, im Steno nur rund 60 m breit. Die NGA nennt eine Brücke mit 36 m und eine Freileitung mit 37 m lichter Höhe. Passandassi bildet eine markierte steile Felsstelle. Kabel und Leitungen queren die Zufahrt; Ankern und Fischerei sind in den entsprechenden Bereichen ausgeschlossen. [@src-nga-pub132-2020-stand2024, Abschn. 15.13–15.16, S. 238–239]"
+        },
+        {
+          "title": "Chalkis: Stromsystem und engste Stelle",
+          "manuscript": "Die engste Euripos-Stelle besitzt bei der Schiebebrücke nur 39 m Breite. Unterschiedliche Wasserstandsphasen nördlich und südlich verursachen laut NGA bis 7 kn Strom bei Springzeit. Eigenschwingungen der beiden Becken können zusätzliche unregelmäßige Richtungswechsel bewirken. Stillwasser dauert unter Umständen nur zehn Minuten und kann von der Vorhersage um etwa 15 Minuten abweichen. Die Passage setzt deshalb neben passendem Strom eine Freigabe und geöffnete Brücke voraus. [@src-nga-pub132-2020-stand2024, Abschn. 15.17, S. 239]"
+        },
+        {
+          "title": "Brücke, Wartebecken und Quellenstand",
+          "manuscript": "Die NGA beschreibt eine Brückenöffnung überwiegend nachts auf Anforderung und nennt UKW 12; die damaligen Wartungstage und Uhrzeiten werden nicht als aktueller Fahrplan ausgegeben. Schlechtwetter kann die Öffnung auch bei günstigem Strom verhindern. Im westlichen Teil von Notios Limin nennt die Quelle 7–9 m Schlick außerhalb des Fahrwassers als Wartefläche. Im Euripos selbst verhindern Kabel und Leitungen das Ankern. Gemeldete geringere Tiefen als kartiert tragen den Stand 2016. [@src-nga-pub132-2020-stand2024, Abschn. 15.16–15.18, S. 239–240]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-hnhs-ntm-20261204",
+      "type": "webpage",
+      "title": "Notices to Mariners",
+      "author": [
+        {
+          "literal": "Hellenic Navy Hydrographic Service"
+        }
+      ],
+      "URL": "https://hnhs.gr/en/online-services/notices-to-mariners/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "map": {
+    "bbox": [
+      23.45,
+      38.25,
+      24.15,
+      38.56
+    ],
+    "places": [
+      {
+        "label": "Oropos",
+        "lat": 38.333333333333336,
+        "lon": 23.8,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "15.12, S.238"
+      },
+      {
+        "label": "Eretria",
+        "lat": 38.38333333333333,
+        "lon": 23.8,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "15.12, S.238"
+      },
+      {
+        "label": "Aliveri-Bucht",
+        "lat": 38.38333333333333,
+        "lon": 24.033333333333335,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "15.11, S.238"
+      },
+      {
+        "label": "Avlida",
+        "lat": 38.43333333333333,
+        "lon": 23.616666666666667,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "15.14, S.238"
+      },
+      {
+        "label": "Euripos/Chalkis",
+        "lat": 38.46666666666667,
+        "lon": 23.583333333333332,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "15.17, S.239"
+      }
+    ],
+    "labels": [],
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+  },
+  "cover_back": "Der südliche Euböische Golf führt zwischen Festland und Euböa nach Chalkis. Oropos und Eretria liegen einander gegenüber, Aliveri und Karavos weiter östlich am Nordufer. Über Avlida, den Steno-Kanal und Notios Limin verengt sich die innere Route schließlich zum Euripos.\n\nDie großen Golfabschnitte besitzen tiefere freie Mittelräume, während Inselchen, Bänke und flache Landzungen einzelne Hafenanfahrten einengen. Industrieanlagen prägen Aliveri und die südliche Chalkis-Zufahrt. Stadt, Festungsreste und ufernahe Kais begleiten den engsten, von einer beweglichen Brücke überspannten Teil des inneren Wegs.\n\nIm Euripos verursachen unterschiedliche Wasserstandsphasen kräftigen Strom und kurze Stillwasserzeiten. Eigenschwingungen der angrenzenden Becken bringen zusätzliche unregelmäßige Wechsel. Brückenfreigabe, passender Strom und ausreichende Tiefe müssen zusammenkommen; die Warteflächen außerhalb des Fahrwassers sind vom eigentlichen engen Durchgang zu unterscheiden."
+}
