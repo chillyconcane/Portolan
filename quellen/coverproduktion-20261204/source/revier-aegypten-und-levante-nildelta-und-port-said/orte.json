@@ -1,0 +1,75 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Abu Qir",
+      "point": {
+        "lat": 31.333333333333332,
+        "lon": 30.066666666666666
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "2.12, S. 35"
+    },
+    {
+      "label": "Nelson Island",
+      "point": {
+        "lat": 31.35,
+        "lon": 30.1
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "2.13, S. 37"
+    },
+    {
+      "label": "Rosetta-Mündung",
+      "point": {
+        "lat": 31.5,
+        "lon": 30.333333333333332
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "2.17, S. 38"
+    },
+    {
+      "label": "Damietta",
+      "point": {
+        "lat": 31.466666666666665,
+        "lon": 31.75
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "2.19, S. 39"
+    },
+    {
+      "label": "Port Said",
+      "point": {
+        "lat": 31.266666666666666,
+        "lon": 32.3
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "2.23, S. 41"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+  "sources": [
+    {
+      "id": "src-sca-yachts-2024",
+      "type": "webpage",
+      "title": "Circular No. 4/2024 – Tourist Yachts Transiting the Suez Canal",
+      "author": [
+        {
+          "literal": "Suez Canal Authority"
+        }
+      ],
+      "URL": "https://www.suezcanal.gov.eg/English/Navigation/NavigationCirculars/pages/navpc_9-10-2024.aspx",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020, Nutzerfassung berichtigt 06.04.2024; gedruckte Seiten 35–42; PDF-Seiten 45–52."
+}
