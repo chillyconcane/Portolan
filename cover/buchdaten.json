@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-tunesien-und-libyen-cap-bon-und-golf-von-hammamet",
+  "source_commit": "61239d34a5ea6e09db839a365b4dc582d7c1eb50",
+  "title": "Cap Bon und Golf von Hammamet",
+  "title_short": "Cap Bon und Golf von Hammamet",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

@@ -1,0 +1,17 @@
+id: ref-img-cover-cap-bon-und-golf-von-hammamet-portolan2026
+file: ref-img-cover-cap-bon-und-golf-von-hammamet-portolan2026.png
+caption: Cover Cap Bon und Golf von Hammamet – Portolan20261204
+description: Vorderseite und vollständiger Umschlag unter cover/. Vom Nutzer als Buchbild freigegeben; keine Druckfreigabe und keine Freigabe des Manuskripttexts.
+purpose: Buchbildentwurf dieses Bands.
+roles:
+- book_image
+status: approved
+origin: own
+license: Portolan-Gestaltung mit bestätigtem Logo und DejaVu-Schriften. Küstengeometrie ©OpenStreetMap-Mitwirkende,ODbL1.0. Nautische Ortspositionen aus den getrennt dokumentierten NGA-/Primärquellen.
+consent: ''
+created_at: '2026-12-04T21:38:26+00:00'
+links:
+- kind: project
+  id: buch/revier-tunesien-und-libyen-cap-bon-und-golf-von-hammamet
+width_px: 1080
+height_px: 1620

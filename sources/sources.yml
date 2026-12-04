@@ -31,3 +31,15 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-yasmine-west
+  type: webpage
+  title: Port Yasmine Hammamet – Plan d’eau et formalités
+  author:
+  - literal: Port Yasmine Hammamet
+  URL: https://www.portyasmine.com.tn/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 4
+  note: Betreiberseite; undatierte nautische Angaben, abgerufen 04.12.2026. Keine amtliche Peilung.
