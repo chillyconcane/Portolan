@@ -2,11 +2,11 @@
 id: sec-07-03-lopud
 number: '7.3'
 title: Lopud
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 7.3 Lopud

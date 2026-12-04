@@ -2,11 +2,11 @@
 id: sec-05-04-lastovski-kanal
 number: '5.4'
 title: Lastovski kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.4 Lastovski kanal

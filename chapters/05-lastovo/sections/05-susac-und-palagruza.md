@@ -2,11 +2,11 @@
 id: sec-05-05-susac-und-palagruza
 number: '5.5'
 title: Sušac und Palagruža
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.5 Sušac und Palagruža

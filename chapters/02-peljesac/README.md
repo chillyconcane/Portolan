@@ -12,9 +12,9 @@ Die Halbinsel Pelješac beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `revision` |
-| 2.2 | Pelješki kanal | `revision` |
-| 2.3 | Südwestküste am Mljetski kanal | `revision` |
+| 2.1 | Überblick | `approved` |
+| 2.2 | Pelješki kanal | `approved` |
+| 2.3 | Südwestküste am Mljetski kanal | `approved` |
 
 ## Kapitelstatus
 

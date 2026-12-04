@@ -2,11 +2,11 @@
 id: sec-01-02-vela-luka
 number: '1.2'
 title: Vela Luka
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.2 Vela Luka

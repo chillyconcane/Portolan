@@ -2,11 +2,11 @@
 id: sec-07-02-kolocep-und-kolocepska-vrata
 number: '7.2'
 title: Koločep und Koločepska vrata
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 7.2 Koločep und Koločepska vrata
