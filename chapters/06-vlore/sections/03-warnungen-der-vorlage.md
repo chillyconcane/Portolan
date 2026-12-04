@@ -1,0 +1,36 @@
+---
+id: sec-06-03-warnungen-der-vorlage
+number: '6.3'
+title: Warnungen der Vorlage
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 6.3 Warnungen der Vorlage
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Gji i Vlorës, Hafen und Marina Vlorë, Kep i Treporteve.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+- Die Zufahrten zum Gjiri i Vlorës gelten wegen Minen als unsicher. Nur bei Tag und genau auf dem empfohlenen Weg einlaufen (siehe 1.8).
+- Entlang der Südwestküste der Bucht reicht ein Sperrgebiet bis 1 sm hinaus.
+- Im Gjiri i Dukatit, dem Südteil der Bucht, ist Ankern verboten.
+
+[QUELLE PRÜFEN: Marina Vlorë und Orikum, Einklarieren in Vlorë, heutiger Stand der Sperrgebiete und Minenwarnung]
+
+### Für die Recherche verwendete Quellen
+
+- NGA, Pub. 132 (2011), 9.4 bis 9.6.

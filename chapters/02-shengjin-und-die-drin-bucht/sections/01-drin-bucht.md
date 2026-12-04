@@ -1,0 +1,30 @@
+---
+id: sec-02-01-drin-bucht
+number: '2.1'
+title: Drin-Bucht
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 2.1 Drin-Bucht
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Shëngjin als Einklarierungshafen, Drin-Bucht, Lezhë.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Die Drin-Bucht (Pellg i Drinit, 41°43'N, 19°29'E) ist ein weiter Golf zwischen Kep i Rodonit und Rt Mendre, 25 sm NW. Ihre Ost- und Nordufer sind flach und aus den Deltas mehrerer Flüsse gebildet; hinter dem Nordostufer ziehen Berge fast parallel zur Küste. Den Flussdeltas nicht dicht nähern, die Tiefen ändern sich häufig.
+
+Im Südostteil der Bucht ankert man etwa 1 sm vor dem Ufer auf 11 bis 22 m, Schlick, geschützt gegen SW-, aber offen gegen NW-Wind. Im Winter ist die Bora an der Nordwestküste der Bucht heftig und häufig; sie wechselt mit dem Scirocco ab, der im Herbst häufiger ist als im Winter (siehe 1.2 und 1.3).
