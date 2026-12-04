@@ -1,0 +1,65 @@
+{
+  "branch": "buch/test-mitteldalmatien",
+  "bbox": [
+    15.65,
+    42.72,
+    17.45,
+    43.68
+  ],
+  "place_matching_anchors": [
+    [
+      "Trogir",
+      43.52,
+      16.25
+    ],
+    [
+      "Split",
+      43.51,
+      16.44
+    ],
+    [
+      "Hvar",
+      43.17,
+      16.44
+    ],
+    [
+      "Vis",
+      43.06,
+      16.18
+    ],
+    [
+      "Makarska",
+      43.3,
+      17.02
+    ]
+  ],
+  "region_label_anchors": [
+    [
+      "Šolta",
+      16.28,
+      43.38
+    ],
+    [
+      "Brač",
+      16.68,
+      43.31
+    ],
+    [
+      "Hvar",
+      16.74,
+      43.14
+    ],
+    [
+      "Vis",
+      16.13,
+      43.03
+    ],
+    [
+      "Biševo",
+      16.02,
+      42.98
+    ]
+  ],
+  "render_source": "chillyconcane/Portolan main:site/portolan-media/render.py mapdraw/save; adapted layout see render-study.py",
+  "png_sha256": "fb192970a838c13a2a3dcee4e42b9c269451957daac1eff3644701fac859d42b"
+}
