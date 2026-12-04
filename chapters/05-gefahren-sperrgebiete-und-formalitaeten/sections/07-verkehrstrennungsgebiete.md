@@ -2,11 +2,11 @@
 id: sec-05-07-verkehrstrennungsgebiete
 number: '5.7'
 title: Verkehrstrennungsgebiete
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.7 Verkehrstrennungsgebiete

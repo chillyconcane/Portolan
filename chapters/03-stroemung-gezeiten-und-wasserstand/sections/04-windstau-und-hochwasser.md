@@ -2,11 +2,11 @@
 id: sec-03-04-windstau-und-hochwasser
 number: '3.4'
 title: Windstau und Hochwasser
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.4 Windstau und Hochwasser

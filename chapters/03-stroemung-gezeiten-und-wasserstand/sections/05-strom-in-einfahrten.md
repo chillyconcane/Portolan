@@ -2,11 +2,11 @@
 id: sec-03-05-strom-in-einfahrten
 number: '3.5'
 title: Strom in Einfahrten
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.5 Strom in Einfahrten

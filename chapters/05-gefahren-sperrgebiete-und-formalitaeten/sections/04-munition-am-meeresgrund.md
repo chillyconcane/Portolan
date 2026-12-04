@@ -2,11 +2,11 @@
 id: sec-05-04-munition-am-meeresgrund
 number: '5.4'
 title: Munition am Meeresgrund
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.4 Munition am Meeresgrund

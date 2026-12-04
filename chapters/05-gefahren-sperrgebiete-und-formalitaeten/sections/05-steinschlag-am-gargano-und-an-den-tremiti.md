@@ -2,11 +2,11 @@
 id: sec-05-05-steinschlag-am-gargano-und-an-den-tremiti
 number: '5.5'
 title: Steinschlag am Gargano und an den Tremiti
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.5 Steinschlag am Gargano und an den Tremiti

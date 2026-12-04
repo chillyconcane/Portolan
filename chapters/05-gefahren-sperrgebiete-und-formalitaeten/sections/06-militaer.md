@@ -2,11 +2,11 @@
 id: sec-05-06-militaer
 number: '5.6'
 title: Militär
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.6 Militär

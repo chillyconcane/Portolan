@@ -2,11 +2,11 @@
 id: sec-04-03-racons-und-plattformen
 number: '4.3'
 title: Racons und Plattformen
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.3 Racons und Plattformen

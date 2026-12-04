@@ -2,11 +2,11 @@
 id: sec-02-07-sommergewitter
 number: '2.7'
 title: Sommergewitter
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.7 Sommergewitter
