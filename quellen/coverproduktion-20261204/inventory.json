@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-tyrrhenisches-meer-amalfikueste-und-cilento",
+    "branch": "buch/revier-tyrrhenisches-meer-amalfikueste-und-cilento",
+    "sha": "a9cac6e91417a46b1d09dd214f74d2a656b05a89",
+    "library": {
+      "title_short": "Amalfiküste und Cilento",
+      "title": "Amalfiküste und Cilento"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 323–329; PDF-Seiten 330–336.",
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

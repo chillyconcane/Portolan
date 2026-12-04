@@ -1,0 +1,1 @@
+SPECS={'revier-tyrrhenisches-meer-amalfikueste-und-cilento': ([14.25, 39.9, 15.5, 40.8], [('Positano', 40.63333333333333, 14.483333333333333), ('Amalfi', 40.63333333333333, 14.6), ('Salerno', 40.666666666666664, 14.75), ('Agropoli', 40.35, 14.983333333333333), ('Marina di Camerota', 40, 15.416666666666666)])}

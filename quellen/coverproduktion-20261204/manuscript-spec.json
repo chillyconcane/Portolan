@@ -1,0 +1,157 @@
+{
+  "branch": "buch/revier-tyrrhenisches-meer-amalfikueste-und-cilento",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 323–329; PDF-Seiten 330–336.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-positano-und-amalfi",
+      "sections": [
+        {
+          "title": "Positano und Amalfi",
+          "manuscript": "Positano steht am Ausgang eines breiten Tales amphitheaterartig bis ans Meer. Kleine Fahrzeuge können laut NGA auf Sandgrund rund 0,2 sm vor dem Ort bei Nordwind ankern; beim ersten Anzeichen von Südwind ist die Reede zu verlassen. Amalfi besitzt einen kleinen, durch Wellenbrecher und Mole geschützten Hafen; die Vorlage nennt 4 m als Tiefgangsgrenze. Kräftige Winde von Nordost bis Südost machen die Einfahrt gefährlich, Südostwind erzeugt starken Rückschwell. Vor Atrani nennt die NGA 15 m, vor Maiori 14–20 m mit gutem Halt, aber ebenfalls gefährliche Bedingungen bei Südwind. Durch Ablagerungen können die Küstentiefen geringer als kartiert sein. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 13.42–13.44, S. 323–324]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-salerno",
+      "sections": [
+        {
+          "title": "Salerno und die nordöstliche Golfecke",
+          "manuscript": "Salerno liegt am äußersten Nordrand des Golfs unter ansteigenden Bergen. Der Handelshafen wird durch Wellenbrecher geschützt. Die NGA nennt 260 m Einfahrtsbreite und 13 m Tiefe. Nach Passieren des Westwellenbrechers ist eine scharfe Kursänderung nötig. Heftige nördliche Fallböen belasten die Festmacher; Süd- bis Südsüdwestwind erzeugt Brandung und erschwert die Einfahrt. Bei Wetterumschwung kann auf erhöhten Wasserstand rascher Abfall mit starken Strömungen folgen. Die äußeren Reedegebiete A–D unterscheiden sich nach Schiffsgröße und werden zugewiesen. Vor Vietri bestehen kleinere Reedeplätze auf 5–6 m mit Nordwest- und Nordostschutz. [@src-nga-pub131-2025, Abschn. 13.45–13.46, S. 324–326]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-agropoli",
+      "sections": [
+        {
+          "title": "Agropoli und Castellabate",
+          "manuscript": "Agropoli liegt auf der Südwestseite eines steilen Felsvorsprungs mit Punta del Fortino. Nordnordwestlich beschreibt die NGA einen Reedeplatz auf 13 m über gut haltendem Sand. Er bleibt von Südwest über West bis Nordwest offen; mehrtägiger kräftiger Nordwestwind erzeugt im Winter schwere See. Westlich der Stadt liegt ein gefährliches Wrack. Vor Santa Maria di Castellabate nennt die Vorlage 20 m über Sand und vor San Marco 10 m mit gutem Halt. Bei Wind aus den westlichen Quadranten werden die offenen Plätze unhaltbar. Künstliche Betonhindernisse gegen illegale Schleppnetzfischerei liegen entlang der weiteren Küste. [@src-nga-pub131-2025, Abschn. 13.49, S. 327–328]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-acciaroli-und-casal-velino",
+      "sections": [
+        {
+          "title": "Acciaroli und Casal Velino",
+          "manuscript": "Acciaroli besitzt einen kleinen Fischereihafen. Die Küste bei Acciaroli und La Punta verlangt laut NGA mindestens 1 sm Abstand wegen zahlreicher brandender Gefahren. Südöstlich folgt Marina di Casal Velino, an einem verfallenen quadratischen Turm auf steilem Küstenrücken erkennbar. Hinter der niedrigen Sandküste liegt das weite Tal des Alento. Ascea und Pisciotta stehen erhöht unter den Bergen. Vor Pisciotta beschreibt die Quelle nur mit Ortskenntnis einen Platz auf 15–20 m über Seegras und Fels und empfiehlt einen Ankerboje zur Kennzeichnung der Ankerposition. Versenkte Fischereihindernisse und zugehörige Sperrflächen sind zu beachten. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 13.51–13.53, S. 328–329]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-palinuro-und-marina-di-camerota",
+      "sections": [
+        {
+          "title": "Palinuro und die Südseite des Kaps",
+          "manuscript": "Capo Palinuro ist ein 203 m hoher, oben flacher, steil felsiger Vorsprung. Porto Palinuro an der Nordseite bietet nach der NGA 18 m mit gutem Halt und guten Südostschutz. Bei Südwestwind kann rücklaufende See vom Ufer den Platz erreichen; besonders gefährlich ist das heftige Drehen auf West und Nordwest am Ende einer Schlechtwetterphase. An der Südseite folgen Molpa mit 9–10 m im Westteil und Marina di Camerota, wo die Quelle 13 m über Sand westlich des Turms von Punta Zincalo nennt. Wracks und ein gemeldetes Flugzeugwrack vor Camerota ergänzen die Gefahren. [@src-nga-pub131-2025, Abschn. 13.54–13.56, S. 328–329]"
+        },
+        {
+          "title": "Meeresschutzgebiet Infreschi und Masseta",
+          "manuscript": "Das amtlich verwaltete Schutzgebiet Costa degli Infreschi e della Masseta reicht von Torre dello Zancale bei Marina di Camerota bis Scario. Die Nationalparkverwaltung veröffentlicht die Zonierung und ergänzende Nutzungsregeln, darunter die Fassung 2026. Hydrographisch beschriebene Buchten und Reedeplätze sind daher gegen den amtlichen Zonenplan und die geltenden Ankerberechtigungen zu prüfen. [@src-parco-infreschi-2026]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-parco-infreschi-2026",
+      "type": "webpage",
+      "title": "Costa degli Infreschi e della Masseta: area marina e disciplinari",
+      "author": [
+        {
+          "literal": "Parco Nazionale del Cilento, Vallo di Diano e Alburni"
+        }
+      ],
+      "URL": "https://www.cilentoediano.it/aree-marine-protette/costa-degli-infreschi-e-della-masseta/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Schutzgebietsseite mit Reglementen; abgerufen 04.12.2026."
+    }
+  ],
+  "map": {
+    "bbox": [
+      14.25,
+      39.9,
+      15.5,
+      40.8
+    ],
+    "places": [
+      {
+        "label": "Positano",
+        "lat": 40.63333333333333,
+        "lon": 14.483333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "13.42, S. 323"
+      },
+      {
+        "label": "Amalfi",
+        "lat": 40.63333333333333,
+        "lon": 14.6,
+        "source": "src-nga-pub131-2025",
+        "locator": "13.43, S. 324"
+      },
+      {
+        "label": "Salerno",
+        "lat": 40.666666666666664,
+        "lon": 14.75,
+        "source": "src-nga-pub131-2025",
+        "locator": "13.46, S. 325"
+      },
+      {
+        "label": "Agropoli",
+        "lat": 40.35,
+        "lon": 14.983333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "13.49, S. 327"
+      },
+      {
+        "label": "Marina di Camerota",
+        "lat": 40,
+        "lon": 15.416666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "13.56, S. 329"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Positano",
+        "lat": 40.63333333333333,
+        "lon": 14.483333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Amalfi",
+        "lat": 40.63333333333333,
+        "lon": 14.6,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Salerno",
+        "lat": 40.666666666666664,
+        "lon": 14.75,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Agropoli",
+        "lat": 40.35,
+        "lon": 14.983333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Marina di Camerota",
+        "lat": 40,
+        "lon": 15.416666666666666,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+  },
+  "cover_back": "Von Positano und Amalfi führt die Küste über Salerno nach Agropoli und weiter entlang des Cilento bis Palinuro und Camerota. Hohe felsige Nordufer stehen dem breiten sandigen Golfscheitel gegenüber; südlich wechseln wieder markante Kaps und kleine Buchten.\n\nDie offenen Reeden reagieren empfindlich auf südliche Winde. Amalfis enger Hafen kann durch Rückschwell gefährlich werden, Salerno durch Fallböen und rasche Wasserstandsänderungen. Vor Agropoli und Castellabate bestimmen westliche Windrichtungen die Nutzbarkeit der Außenplätze stärker als der stellenweise gut haltende Grund.\n\nPalinuro bietet an seiner Nordseite Schutz gegen Südostwind, wird jedoch bei westlicher Drehung des Wetters unruhig. Camerota liegt am Rand des Infreschi-Schutzgebiets. Künstliche Fischereihindernisse, Wracks, Küstenleitungen und Reservatszonen ergänzen die wechselnden Tiefen- und Expositionsverhältnisse dieses langen, sehr unterschiedlich gegliederten Küstenabschnitts."
+}
