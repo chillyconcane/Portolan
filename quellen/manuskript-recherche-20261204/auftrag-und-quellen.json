@@ -1,0 +1,20 @@
+{
+  "branch": "buch/revier-ligurien-und-toskana-riviera-di-ponente-ventimiglia-bis-savona",
+  "expected_head": "c20c838e78cb5910971294919e757d58a526af39",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 201–206, 211; PDF-Seiten 210–215, 220.",
+  "section_count": 6,
+  "manuscript_approval": false,
+  "writing_approval_changed": false,
+  "source_file_sha256": [
+    {
+      "file": "pub131-2025.pdf",
+      "pages": 521,
+      "sha256": "ab23256a81490e9dd4ccd883b829901fb8b06accaf90ab41a142f7a929f9eeaf"
+    },
+    {
+      "file": "pub132-2020.pdf",
+      "pages": 301,
+      "sha256": "aac71644e35de5e2b2f982d828e9b83254bd62be7c6edcbb44305f9645c3fff2"
+    }
+  ]
+}

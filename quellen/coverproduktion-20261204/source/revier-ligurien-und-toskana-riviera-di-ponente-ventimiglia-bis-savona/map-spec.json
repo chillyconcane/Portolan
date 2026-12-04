@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    7.45,
+    43.65,
+    8.7,
+    44.45
+  ],
+  "places": [
+    {
+      "label": "Grenze San Luigi",
+      "lat": 43.78333333333333,
+      "lon": 7.533333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "10.2, S. 201"
+    },
+    {
+      "label": "Sanremo",
+      "lat": 43.81666666666667,
+      "lon": 7.783333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "10.4, S. 202"
+    },
+    {
+      "label": "Imperia",
+      "lat": 43.88333333333333,
+      "lon": 8.033333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "10.6, S. 203"
+    },
+    {
+      "label": "Alassio",
+      "lat": 44,
+      "lon": 8.166666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "10.8, S. 205"
+    },
+    {
+      "label": "Varazze",
+      "lat": 44.36666666666667,
+      "lon": 8.583333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "10.13, S. 211"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Grenze San Luigi",
+      "lat": 43.78333333333333,
+      "lon": 7.533333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Sanremo",
+      "lat": 43.81666666666667,
+      "lon": 7.783333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Imperia",
+      "lat": 43.88333333333333,
+      "lon": 8.033333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Alassio",
+      "lat": 44,
+      "lon": 8.166666666666666,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Varazze",
+      "lat": 44.36666666666667,
+      "lon": 8.583333333333334,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}

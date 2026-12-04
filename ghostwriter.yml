@@ -85,7 +85,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Ventimiglia, Mortola und Bordighera
       path: chapters/01-ventimiglia-und-bordighera/sections/01-ueberblick.md
   - id: ch-02-sanremo
     title: Sanremo
@@ -93,7 +93,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Sanremo und die Reeden
       path: chapters/02-sanremo/sections/01-ueberblick.md
   - id: ch-03-imperia
     title: Imperia
@@ -101,7 +101,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Porto Maurizio und Oneglia
       path: chapters/03-imperia/sections/01-ueberblick.md
   - id: ch-04-alassio-loano-und-finale-ligure
     title: Alassio, Loano und Finale Ligure
@@ -109,7 +109,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Alassio, Loano und Finale Ligure
       path: chapters/04-alassio-loano-und-finale-ligure/sections/01-ueberblick.md
   - id: ch-05-savona-und-varazze
     title: Savona und Varazze
@@ -117,8 +117,11 @@ structure:
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Savona, Vado und Varazze
       path: chapters/05-savona-und-varazze/sections/01-ueberblick.md
+    - id: sec-05-02-ergaenzende-amtliche-einordnung
+      title: Ergänzende amtliche Einordnung
+      path: chapters/05-savona-und-varazze/sections/02-ergaenzende-amtliche-einordnung.md
 public:
   show: true
 style:
@@ -142,3 +145,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

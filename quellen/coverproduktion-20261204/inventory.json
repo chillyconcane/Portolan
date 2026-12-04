@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-ligurien-und-toskana-riviera-di-ponente-ventimiglia-bis-savona",
+    "branch": "buch/revier-ligurien-und-toskana-riviera-di-ponente-ventimiglia-bis-savona",
+    "sha": "c20c838e78cb5910971294919e757d58a526af39",
+    "library": {
+      "title_short": "Riviera di Ponente – Ventimiglia bis Savona",
+      "title": "Riviera di Ponente – Ventimiglia bis Savona"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 201–206, 211; PDF-Seiten 210–215, 220.",
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]
