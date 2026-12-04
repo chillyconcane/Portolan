@@ -1,0 +1,16 @@
+{
+  "image_id": "ref-img-gebietsskizze-costa-del-sol",
+  "image_sha256": "a830098f7bebebd1134ecaf5cb58aaf9f51b776e3463eee41c047de6553c01ab",
+  "book_branch": "buch/costa-del-sol",
+  "status": "approved",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "approved_at": "2026-12-03T14:11:30+01:00",
+  "reviewed_book_commit": "e24ca9c7bf3a55ccda5eca70b02c205207d7ecfd",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170381076
+  },
+  "owner_review_url": "https://github.com/chillyconcane/Portolan/pull/133#pullrequestreview-6170381076",
+  "confirmation": "Ausdrückliche Bildfreigabe des Benutzers für die 21 Gebietsskizzen; nach Prüfung der Bevollmächtigungen erneuert: dann geht das jetzt."
+}
