@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-rund-um-athen-lakonien-kythira-und-monemvasia",
+  "source_commit": "0e0eb0b8df893332429f81e9d10cf7237969097e",
+  "title": "Lakonien, Kythira und Monemvasia",
+  "title_short": "Lakonien, Kythira und Monemvasia",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

@@ -1,0 +1,54 @@
+{
+  "bbox": [
+    22.3,
+    35.65,
+    23.5,
+    36.9
+  ],
+  "places": [
+    {
+      "label": "Gythio",
+      "lat": 36.75,
+      "lon": 22.566666666666666,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "12.6, S.196"
+    },
+    {
+      "label": "Elafonisos",
+      "lat": 36.483333333333334,
+      "lon": 22.966666666666665,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "12.8, S.196"
+    },
+    {
+      "label": "Maleas",
+      "lat": 36.43333333333333,
+      "lon": 23.2,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "12.15, S.198"
+    },
+    {
+      "label": "Kythira",
+      "lat": 36.25,
+      "lon": 23,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "12.10, S.197"
+    },
+    {
+      "label": "Antikythira",
+      "lat": 35.86666666666667,
+      "lon": 23.3,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "12.13, S.198"
+    },
+    {
+      "label": "Monemvasia",
+      "lat": 36.68333333333333,
+      "lon": 23.05,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "12.15, S.198"
+    }
+  ],
+  "labels": [],
+  "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+}

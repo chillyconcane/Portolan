@@ -1,0 +1,1 @@
+SPECS={'revier-rund-um-athen-lakonien-kythira-und-monemvasia': ([22.3, 35.65, 23.5, 36.9], [('Gythio', 36.75, 22.566666666666666), ('Elafonisos', 36.483333333333334, 22.966666666666665), ('Maleas', 36.43333333333333, 23.2), ('Kythira', 36.25, 23), ('Antikythira', 35.86666666666667, 23.3), ('Monemvasia', 36.68333333333333, 23.05)])}
