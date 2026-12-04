@@ -1,0 +1,13 @@
+{
+  "book_branch": "buch/test-sueddalmatien",
+  "source_commit": "2ec9cb471b84b3fbbf7f46d836247a7a9c53eb18",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "reference_image_id": "ref-img-cover-sueddalmatien-portolan-20261204",
+  "status": "image_approved",
+  "image_approved": true,
+  "print_ready": false,
+  "spine_width": "illustrative_only"
+}
