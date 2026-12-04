@@ -1,0 +1,96 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Cap Rosso",
+      "point": {
+        "lat": 42.233333333333334,
+        "lon": 8.533333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "11.32, S. 259"
+    },
+    {
+      "label": "Gargalo",
+      "point": {
+        "lat": 42.36666666666667,
+        "lon": 8.55
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "11.33, S. 260"
+    },
+    {
+      "label": "Calvi",
+      "point": {
+        "lat": 42.56666666666667,
+        "lon": 8.766666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "11.36, S. 260"
+    },
+    {
+      "label": "L’Ile-Rousse",
+      "point": {
+        "lat": 42.63333333333333,
+        "lon": 8.933333333333334
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "11.39, S. 261"
+    },
+    {
+      "label": "Saint-Florent-Golf",
+      "point": {
+        "lat": 42.7,
+        "lon": 9.3
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "11.41, S. 262"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+  "sources": [
+    {
+      "id": "src-pnrc-scandola",
+      "type": "webpage",
+      "title": "Scandola – Gestion du site et réglementation",
+      "author": [
+        {
+          "literal": "Parc naturel régional de Corse"
+        }
+      ],
+      "URL": "https://www.pnr.corsica/fr/patrimoine-naturel-culturel/gestion-des-sites/scandola",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    },
+    {
+      "id": "src-pnm-cap-corse-navigation",
+      "type": "webpage",
+      "title": "La navigation de plaisance",
+      "author": [
+        {
+          "literal": "Parc naturel marin du Cap Corse et de l’Agriate"
+        }
+      ],
+      "URL": "https://parc-marin-cap-corse-agriate.fr/editorial/la-navigation-de-plaisance",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 259–263; PDF-Seiten 266–270."
+}

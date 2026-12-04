@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    8.3,
+    42.15,
+    9.4,
+    42.85
+  ],
+  "places": [
+    {
+      "label": "Cap Rosso",
+      "lat": 42.233333333333334,
+      "lon": 8.533333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "11.32, S. 259"
+    },
+    {
+      "label": "Gargalo",
+      "lat": 42.36666666666667,
+      "lon": 8.55,
+      "source": "src-nga-pub131-2025",
+      "locator": "11.33, S. 260"
+    },
+    {
+      "label": "Calvi",
+      "lat": 42.56666666666667,
+      "lon": 8.766666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "11.36, S. 260"
+    },
+    {
+      "label": "L’Ile-Rousse",
+      "lat": 42.63333333333333,
+      "lon": 8.933333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "11.39, S. 261"
+    },
+    {
+      "label": "Saint-Florent-Golf",
+      "lat": 42.7,
+      "lon": 9.3,
+      "source": "src-nga-pub131-2025",
+      "locator": "11.41, S. 262"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Cap Rosso",
+      "lat": 42.233333333333334,
+      "lon": 8.533333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Gargalo",
+      "lat": 42.36666666666667,
+      "lon": 8.55,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Calvi",
+      "lat": 42.56666666666667,
+      "lon": 8.766666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "L’Ile-Rousse",
+      "lat": 42.63333333333333,
+      "lon": 8.933333333333334,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Saint-Florent-Golf",
+      "lat": 42.7,
+      "lon": 9.3,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}

@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-korsika-die-nordwestkueste-und-die-balagne",
+  "source_commit": "d20875de6c34cf776261aca35c5365b5bcd90c7a",
+  "title": "Die Nordwestküste und die Balagne",
+  "title_short": "Die Nordwestküste und die Balagne",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

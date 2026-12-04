@@ -85,32 +85,44 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Porto und Girolata
       path: chapters/01-der-golfe-de-porto-girolata-und-scandola/sections/01-ueberblick.md
+    - id: sec-01-02-scandola-und-die-reservatsgrenzen
+      title: Scandola und die Reservatsgrenzen
+      path: chapters/01-der-golfe-de-porto-girolata-und-scandola/sections/02-scandola-und-die-reservatsgrenzen.md
   - id: ch-02-calvi
     title: Calvi
     path: chapters/02-calvi
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Galeria und die westliche Ansteuerung von Calvi
       path: chapters/02-calvi/sections/01-ueberblick.md
+    - id: sec-02-02-calvi-golfreede-und-hafen
+      title: Calvi, Golfreede und Hafen
+      path: chapters/02-calvi/sections/02-calvi-golfreede-und-hafen.md
   - id: ch-03-lile-rousse
     title: L’Île-Rousse
     path: chapters/03-lile-rousse
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Inselgruppe, Hafen und Außenreede
       path: chapters/03-lile-rousse/sections/01-ueberblick.md
+    - id: sec-03-02-vorgelagerte-untiefen
+      title: Vorgelagerte Untiefen
+      path: chapters/03-lile-rousse/sections/02-vorgelagerte-untiefen.md
   - id: ch-04-saint-florent-und-die-agriates
     title: Saint-Florent und die Agriates
     path: chapters/04-saint-florent-und-die-agriates
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Agriates und der äußere Golf
       path: chapters/04-saint-florent-und-die-agriates/sections/01-ueberblick.md
+    - id: sec-04-02-saint-florent-und-innere-liegeflaechen
+      title: Saint-Florent und innere Liegeflächen
+      path: chapters/04-saint-florent-und-die-agriates/sections/02-saint-florent-und-innere-liegeflaechen.md
 public:
   show: true
 style:
@@ -134,3 +146,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

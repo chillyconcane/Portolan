@@ -496,3 +496,39 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub132-2020-stand2024
+  type: book
+  title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '16'
+  issued:
+    date-parts:
+    - - 2020
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/Publications/SDEnroute
+  note: Nutzer-Originalfassung, Erstellung April 2024; Berichtigungsstand laut Vorwort 6. April 2024. Nicht als heutiger Navigationsstand ausgeben.
+- id: src-pnrc-scandola
+  type: webpage
+  title: Scandola – Gestion du site et réglementation
+  author:
+  - literal: Parc naturel régional de Corse
+  URL: https://www.pnr.corsica/fr/patrimoine-naturel-culturel/gestion-des-sites/scandola
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 4
+  note: Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung.
+- id: src-pnm-cap-corse-navigation
+  type: webpage
+  title: La navigation de plaisance
+  author:
+  - literal: Parc naturel marin du Cap Corse et de l’Agriate
+  URL: https://parc-marin-cap-corse-agriate.fr/editorial/la-navigation-de-plaisance
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 4
+  note: Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung.
