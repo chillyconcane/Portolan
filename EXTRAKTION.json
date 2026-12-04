@@ -1,0 +1,339 @@
+{
+  "source_branch": "buch/ligurien-und-toskana",
+  "source_commit": "648821e97a6472c8994a55d84ce501038f771eac",
+  "source_chapter_id": "ch-01-das-revier-im-ueberblick",
+  "source_chapter_path": "chapters/01-das-revier-im-ueberblick",
+  "source_chapter_title": "Das Revier im Überblick",
+  "target_branch": "buch/revier-ligurien-und-toskana-grundlagen",
+  "series": "ser-revier-ligurien-und-toskana",
+  "base_program_commit": "c889257943e99e25121bc7a28399e99219ad4112",
+  "author": "",
+  "copied_words": 4328,
+  "target_chapters": 6,
+  "target_sections": 29,
+  "mapping": [
+    {
+      "source_section_id": "sec-01-01-zum-gebrauch-des-buchs",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md",
+      "source_manuscript_sha256": "698392419b420b4082ce28657f7e962fa5ba5fa4232352a1dc00f133ee0d3bbb",
+      "target_chapter_id": "ch-01-zum-gebrauch-des-buchs",
+      "sections": [
+        {
+          "id": "sec-01-01-ueberblick",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "700e013e190aabaa6d6ad158b0a20b99c7331ee22585152b25157598f14494ad",
+          "content_sha256": "db9df34ffe6db0d1409bd0990c2b33401ee79d51d6cdf3afe93f79197506a74b"
+        },
+        {
+          "id": "sec-01-02-vorlagen",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/02-vorlagen.md",
+          "title": "Vorlagen",
+          "source_piece_sha256": "313958262dcffd42ea73f3720a0948d00bebf2bd3f0b9379039a305dd29b4508",
+          "content_sha256": "8c20f3ecbf13e2103900ac412e6247cfb6dc55fc12790f408680e5c517632212"
+        },
+        {
+          "id": "sec-01-03-darstellung",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/03-darstellung.md",
+          "title": "Darstellung",
+          "source_piece_sha256": "ca45239d2868ffda55eeb4496e25933018cca2590bd56accc482907108638826",
+          "content_sha256": "593db5150d5799dc7a6725ac430bae1aca9ccd9ef237a28bd5f2bf965a5c680b"
+        },
+        {
+          "id": "sec-01-04-was-nicht-im-buch-steht",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/04-was-nicht-im-buch-steht.md",
+          "title": "Was nicht im Buch steht",
+          "source_piece_sha256": "145405c45af8100e7a0593b45d05ff8b17e91271dddb2947ef1c152cf424bdac",
+          "content_sha256": "a62d959e2729de3dd99d94b9e68b9a39e0644032dd96347fb37e878cc10c7ee1"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-02-wind-im-ligurischen-meer-und-um-elba",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/02-wind-im-ligurischen-meer-und-um-elba.md",
+      "source_manuscript_sha256": "06c476ecf0902f38b432f48b58cf93735068b5bdf93754ac1893ec5587b5fa15",
+      "target_chapter_id": "ch-02-wind-im-ligurischen-meer-und-um-elba",
+      "sections": [
+        {
+          "id": "sec-02-01-ueberblick",
+          "path": "chapters/02-wind-im-ligurischen-meer-und-um-elba/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "599a4bfc61da533479c1dfdb9a293243101f7aeb6b5da0b93467aed538d82670",
+          "content_sha256": "34649110923e5e64438fd411c88bf4a1d71051d4eb476efd5e71d0589eb38ab2"
+        },
+        {
+          "id": "sec-02-02-riviera-und-genua",
+          "path": "chapters/02-wind-im-ligurischen-meer-und-um-elba/sections/02-riviera-und-genua.md",
+          "title": "Riviera und Genua",
+          "source_piece_sha256": "93315d3b5b2fddca621b4fea832748306beee3cd01181ab66cb1870cb3c31dd1",
+          "content_sha256": "aa68552f0aa39f30198803f573fecad2607878f9f6c76767da85e255044a9640"
+        },
+        {
+          "id": "sec-02-03-golf-von-la-spezia-und-versilia",
+          "path": "chapters/02-wind-im-ligurischen-meer-und-um-elba/sections/03-golf-von-la-spezia-und-versilia.md",
+          "title": "Golf von La Spezia und Versilia",
+          "source_piece_sha256": "1456dd325aa2ab345062707ec99dada5c04ae9f8280887df70e260a48dc3605b",
+          "content_sha256": "0675d3f8f27ebc5bda3e4d85b818f2286b3e9fac8e4b60976aad06bbab6c6fd8"
+        },
+        {
+          "id": "sec-02-04-toskanische-kueste-und-elba",
+          "path": "chapters/02-wind-im-ligurischen-meer-und-um-elba/sections/04-toskanische-kueste-und-elba.md",
+          "title": "Toskanische Küste und Elba",
+          "source_piece_sha256": "db9f9dc1700c12f2c2e9bab50f3306daba28bc90b3a243b69a5b92a3a1e05491",
+          "content_sha256": "885fea2deee2fe0fd8047519c278ac8ca67fb487825bfe70d0797ee334be7992"
+        },
+        {
+          "id": "sec-02-05-genua-tief",
+          "path": "chapters/02-wind-im-ligurischen-meer-und-um-elba/sections/05-genua-tief.md",
+          "title": "Genua-Tief",
+          "source_piece_sha256": "016bc3726242216dae1fe977c0000d07f97e1b58fbcb9fa7d34487675649ad54",
+          "content_sha256": "807d44de3505bfa6e14ee7b4c03f6f203e77624ba778c938241b18c3bc55a23f"
+        },
+        {
+          "id": "sec-02-06-nebel",
+          "path": "chapters/02-wind-im-ligurischen-meer-und-um-elba/sections/06-nebel.md",
+          "title": "Nebel",
+          "source_piece_sha256": "4f67a5b873b543e524e49fc7e4a2525eaf7a8fe03260a15b574e669574828e31",
+          "content_sha256": "aaf05465ae833c0b94af66a1cc05e26c304b471cdf9684b914255b0403ce8cdd"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-03-stroemung-und-seegang",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/03-stroemung-und-seegang.md",
+      "source_manuscript_sha256": "240c06edd7d5f1e73a6cd9a344f434c4b3589c086026d40d379f4f7d493e419c",
+      "target_chapter_id": "ch-03-stroemung-und-seegang",
+      "sections": [
+        {
+          "id": "sec-03-01-wasserstand",
+          "path": "chapters/03-stroemung-und-seegang/sections/01-wasserstand.md",
+          "title": "Wasserstand",
+          "source_piece_sha256": "9bd0b1804f846776f42e5fe689dc4eadf8fbd38ce43ef0275c4332cdb1363bca",
+          "content_sha256": "0b22272d73933a46b04c85a9943ca077a48cfa374101f6f921fcc03bdd1ac652"
+        },
+        {
+          "id": "sec-03-02-strom",
+          "path": "chapters/03-stroemung-und-seegang/sections/02-strom.md",
+          "title": "Strom",
+          "source_piece_sha256": "e386932c881049cda14765c39ae86dd5842b474cc6c65834acb783b884c5f443",
+          "content_sha256": "0fd813510b48dfbbfc28c13b87ba191bb6cd3b259e1cc7b430297061eeb61af0"
+        },
+        {
+          "id": "sec-03-03-secche-della-meloria",
+          "path": "chapters/03-stroemung-und-seegang/sections/03-secche-della-meloria.md",
+          "title": "Secche della Meloria",
+          "source_piece_sha256": "c96054d78a4fa8de349458bf9146b87dc0533edea03a728c2a6739bce279d4b6",
+          "content_sha256": "937133c2417fef4695ecf5677ec46850e64446c2b4d46ece151bf2b72340d9fb"
+        },
+        {
+          "id": "sec-03-04-seegang",
+          "path": "chapters/03-stroemung-und-seegang/sections/04-seegang.md",
+          "title": "Seegang",
+          "source_piece_sha256": "f2c3b75c20a94d1900f01b81520367c87982612f3077754a3226d61651399426",
+          "content_sha256": "a3011da5d3bd7393334c9b162d984f416db67b3c93c2f1239eb3e8ebb147710e"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-04-betonnung-karten-wetterberichte-und-funk",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/04-betonnung-karten-wetterberichte-und-funk.md",
+      "source_manuscript_sha256": "5f69c048c0e04c7939ddeae065370c9ea74219f98f939c166557a66678fe120d",
+      "target_chapter_id": "ch-04-betonnung-karten-wetterberichte-und-funk",
+      "sections": [
+        {
+          "id": "sec-04-01-seezeichen",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-seezeichen.md",
+          "title": "Seezeichen",
+          "source_piece_sha256": "8454db49c1135e6b554ae7a54dfaa6692277f42448dffe1e191d6070c7ed3272",
+          "content_sha256": "51464c0371c35e8e11f03417e77ae50ea1a47d5bd99d9e6d88005314635b29ba"
+        },
+        {
+          "id": "sec-04-02-leuchtfeuer",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-leuchtfeuer.md",
+          "title": "Leuchtfeuer",
+          "source_piece_sha256": "c653cf62461b6a2580e8ca4475ee91e0c1f52e4cee66488bc3f3d6f812627947",
+          "content_sha256": "b40a1b65144752a251bf4cd5fcdd8ab36c39242194f3800dd72c5a9a96bec7c4"
+        },
+        {
+          "id": "sec-04-03-pflichtwege-im-golf-von-la-spezia",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/03-pflichtwege-im-golf-von-la-spezia.md",
+          "title": "Pflichtwege im Golf von La Spezia",
+          "source_piece_sha256": "c53ea9582b873b0bb71ac024ad96467a7397ded42d94aad028d7b2e776ce6613",
+          "content_sha256": "02ffc7b126d4a9d2b55b43ab0d1f6969a6211b700ed00d6d348937fbe76e5444"
+        },
+        {
+          "id": "sec-04-04-seekarten",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-seekarten.md",
+          "title": "Seekarten",
+          "source_piece_sha256": "1eaa80db4f79643ab35fed1fca518debc2314e5019435b39b421732f4db8020a",
+          "content_sha256": "b65354d6f6f891d5c3ab9a0a72f16a1d9aebf67bd90cfbabb197ddf794f779f8"
+        },
+        {
+          "id": "sec-04-05-wetterberichte",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/05-wetterberichte.md",
+          "title": "Wetterberichte",
+          "source_piece_sha256": "1bb73acf133cae7bc3e6358df3d6fd81128e20ddf85d2d1a696a1196482442a0",
+          "content_sha256": "3f385a8d4c90f77bf01a177a14b24266f52882fa542fc1ec844a96234b17ba0a"
+        },
+        {
+          "id": "sec-04-06-funk",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/06-funk.md",
+          "title": "Funk",
+          "source_piece_sha256": "8683ca61c87622d8887dcb77d63b11ed1aa8cca54f92e146f69f7890540108c4",
+          "content_sha256": "04e71e3e5a6b025b103cbbc2b1b9f2ee7bb5199e24d61527d2b389b3008a9847"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-05-formalitaeten-in-italien",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/05-formalitaeten-in-italien.md",
+      "source_manuscript_sha256": "6adc7c350dd74d1c12422d74d731fd98797b9776a2d467d1fe0f2b86a2cadd00",
+      "target_chapter_id": "ch-05-formalitaeten-in-italien",
+      "sections": [
+        {
+          "id": "sec-05-01-ueberblick",
+          "path": "chapters/05-formalitaeten-in-italien/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "65a382f268f13ec1ef023c558a04af79510d8cf4a06fe4c335c16c12f5148e92",
+          "content_sha256": "b5b67dbc11d06ec7d01f60b0f83bf45ed779e1110b1acbd237d8253e26fc1a92"
+        },
+        {
+          "id": "sec-05-02-behoerden",
+          "path": "chapters/05-formalitaeten-in-italien/sections/02-behoerden.md",
+          "title": "Behörden",
+          "source_piece_sha256": "24ab7cc70024bdf742886300db8e962a73bf617c7675e8f1801ab754eab0f243",
+          "content_sha256": "31473ac7552ee886d8d8fac5225a672ec50d2901dade4ceeaeeedef4d6ead739"
+        },
+        {
+          "id": "sec-05-03-papiere",
+          "path": "chapters/05-formalitaeten-in-italien/sections/03-papiere.md",
+          "title": "Papiere",
+          "source_piece_sha256": "8d0c649a082fa7c9eb2aef865662df3686113fee9076bf792362651ba470c1c5",
+          "content_sha256": "c1d5bc1490f517d2e79aa80e82bf1fba0916eec21a1913336f889ecf2ce3600a"
+        },
+        {
+          "id": "sec-05-04-von-frankreich-nach-italien",
+          "path": "chapters/05-formalitaeten-in-italien/sections/04-von-frankreich-nach-italien.md",
+          "title": "Von Frankreich nach Italien",
+          "source_piece_sha256": "148a3df4cdcfb1f3354f3cd37db7dc97a20065dda22bd34870914a9350997c6f",
+          "content_sha256": "5443b0ca539bdc4441311d9fff65481763c11117df19a8d1be8edff27c8d602b"
+        },
+        {
+          "id": "sec-05-05-nationalpark-und-inseln",
+          "path": "chapters/05-formalitaeten-in-italien/sections/05-nationalpark-und-inseln.md",
+          "title": "Nationalpark und Inseln",
+          "source_piece_sha256": "3bae3913dba807fe1e09424609c8397994ded4f45346c2e6d0682bcbc8bee0b5",
+          "content_sha256": "92c04ca7099a310935439b2b9b221f75919376ac91d87c399567c8a5e0e767d7"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-06-sperr-und-schutzgebiete",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/06-sperr-und-schutzgebiete.md",
+      "source_manuscript_sha256": "a70e0e031b90ef28b812dceb5df3ff6af3b8305578e5d2a7db3364d1c99f9509",
+      "target_chapter_id": "ch-06-sperr-und-schutzgebiete",
+      "sections": [
+        {
+          "id": "sec-06-01-toskanischer-archipel",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/01-toskanischer-archipel.md",
+          "title": "Toskanischer Archipel",
+          "source_piece_sha256": "0cbe223b414b9b723f335733c39b60bee2be6941244cb547b175e448c1fadc94",
+          "content_sha256": "7f5d9d6c92da0caec51046068a271f0cbc8ca7e4c22deddaa19aaa35fd05c878"
+        },
+        {
+          "id": "sec-06-02-schutzgebiete-an-der-kueste",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/02-schutzgebiete-an-der-kueste.md",
+          "title": "Schutzgebiete an der Küste",
+          "source_piece_sha256": "40a959405ed7a7cb0e417ff2585f67682047f1843179bbc6ef92d650e5c92832",
+          "content_sha256": "33bc94bf9cdf71ce226def37195ec74135b9f33085efcf4656fbf751825bf943"
+        },
+        {
+          "id": "sec-06-03-militaerische-gebiete",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/03-militaerische-gebiete.md",
+          "title": "Militärische Gebiete",
+          "source_piece_sha256": "986836da536900678570fe48b04317489efb922e06ace11fb77659e0c0eff482",
+          "content_sha256": "5b4ff9361442d997a7c4b9c381e63a68870d06c6f2fa9e0b4fff0c4c0001eb53"
+        },
+        {
+          "id": "sec-06-04-weitere-hindernisse",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/04-weitere-hindernisse.md",
+          "title": "Weitere Hindernisse",
+          "source_piece_sha256": "ead5fba08a012c614f7bb006c761dbba4bcfcae6a5a68625f302b8e75f530d93",
+          "content_sha256": "2636f0fbcf780716f1b68029e434b1455343a102762d5d40c85624aa2a75dc12"
+        }
+      ]
+    }
+  ],
+  "unchanged_source_blobs": {
+    "quellen/gebietsskizze-20261204/README.md": {
+      "sha": "3ba779f5c2f709f9afcce9e041bcd780c3524e24",
+      "source_path": "quellen/gebietsskizze-20261204/README.md"
+    },
+    "quellen/gebietsskizze-20261204/bildfreigabe.json": {
+      "sha": "53d10ba6eea6d9a35e4ba2c4e76d7bc8e8150ebf",
+      "source_path": "quellen/gebietsskizze-20261204/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-20261204/buchdaten.json": {
+      "sha": "785c80180bfc440890226b6aa2f65cd581da6f16",
+      "source_path": "quellen/gebietsskizze-20261204/buchdaten.json"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.png": {
+      "sha": "f544fdc629492b4cb93f2c76a1e6168e5370c9a0",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.png"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.svg": {
+      "sha": "03e96a01f653a6114c0a4d8351ae1d188b20fc42",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-20261204/kuestenlinien.geojson": {
+      "sha": "c75bee418a4a6566ac597096c0191b47b90f1d37",
+      "source_path": "quellen/gebietsskizze-20261204/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-20261204/orte.json": {
+      "sha": "bf70e08331b74fc1482edc6ba90a050f735280d7",
+      "source_path": "quellen/gebietsskizze-20261204/orte.json"
+    },
+    "quellen/gebietsskizze-band/README.md": {
+      "sha": "f21e5f24cacca1f30860566e8af690537ee775eb",
+      "source_path": "quellen/gebietsskizze-band/README.md"
+    },
+    "quellen/gebietsskizze-band/bildfreigabe.json": {
+      "sha": "dbee2aae4fae0458205569aa4a2c967cc67dc6b3",
+      "source_path": "quellen/gebietsskizze-band/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-band/gebietsskizze.svg": {
+      "sha": "739823c748ae9c15d93a711f996406d190886d25",
+      "source_path": "quellen/gebietsskizze-band/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-band/kleinere-orte.overpassql": {
+      "sha": "5b276dc130a1aee4c237ae399c04a7ea59ec5cf9",
+      "source_path": "quellen/gebietsskizze-band/kleinere-orte.overpassql"
+    },
+    "quellen/gebietsskizze-band/kuestenlinien.geojson": {
+      "sha": "c75bee418a4a6566ac597096c0191b47b90f1d37",
+      "source_path": "quellen/gebietsskizze-band/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-band/orte.json": {
+      "sha": "bf70e08331b74fc1482edc6ba90a050f735280d7",
+      "source_path": "quellen/gebietsskizze-band/orte.json"
+    },
+    "quellen/gebietsskizze-band/orte.overpassql": {
+      "sha": "e7ec1959407e3ff84fc77e5ceb2640fc9accb93e",
+      "source_path": "quellen/gebietsskizze-band/orte.overpassql"
+    },
+    "sources/sources.yml": {
+      "sha": "9deda2e08738bb2cf4473de8ade11265426a5c03",
+      "source_path": "sources/sources.yml"
+    }
+  },
+  "approvals_inherited": false,
+  "public_show": false,
+  "notes": [
+    "Vorhandene Formulierungen und Zahlen werden nicht redaktionell überarbeitet.",
+    "Quell-Unterüberschriften werden als Ziel-Abschnittstitel geführt; verbleibende Überschriften eine Ebene angehoben.",
+    "Quellenabsätze bleiben beim letzten Abschnitt ihres bisherigen Zusammenhangs.",
+    "Alte Kapitel-/Abschnittsnummern und bandübergreifende Verweise sind vor Veröffentlichung zu überarbeiten.",
+    "Überblickskapitel bleiben eigene Grundlagenbände; keine stillschweigende Umwandlung in Vorworte.",
+    "Bilder behalten Quelldaten, beginnen hier jedoch als Entwurf. Keine Freigabe wurde übernommen."
+  ]
+}

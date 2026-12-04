@@ -1,0 +1,36 @@
+---
+id: sec-06-02-schutzgebiete-an-der-kueste
+number: '6.2'
+title: Schutzgebiete an der Küste
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 6.2 Schutzgebiete an der Küste
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Meeresschutzgebiete (Portofino, Cinque Terre, Secche della Meloria), Nationalpark Toskanischer Archipel mit gesperrten Inseln, Walschutzgebiet Pelagos.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Ein Schutzgebiet mit 500 m Radius um die Position 42° 20,0' N, 11° 27,4' E vor der Küste südöstlich von Ansedonia ist für Fischerei, Ankern, Tauchen und Schleppnetze gesperrt (Stand 2011).
+
+**Portofino.** Wassermotorräder und Wasserski sind verboten. In der Zone A ist freies Fahren untersagt. In den Zonen B und C dürfen Segel-, Ruder- und Elektroboote fahren; Motorboote nur, wenn sie die Umweltanforderungen erfüllen (Fäkalientank, Motor nach Richtlinie 2003/44/EG oder umweltverträgliches Antifouling), sonst nur auf direktem Weg zu den Bojenfeldern. Die Höchstgeschwindigkeit beträgt 5 kn. Ankern ist in den Zonen A und B verboten, in der Zone C erlaubt, außer in der Bucht von Paraggi, in Badebereichen, an Bojenfeldern und zwischen Punta Cannette und Tonnarella. In der Zone B liegen Bojenfelder bei Punta Chiappa, in San Fruttuoso und in der Cala degli Inglesi; sie sind genehmigungs- und gebührenpflichtig (Regolamento AMP Portofino, englische Fassung).
+
+**Cinque Terre.** Die Zonen A liegen an der Punta Mesco und am Capo Montenegro. Dort dürfen nur Segel-, Ruder- und Elektroboote mit Genehmigung und höchstens 5 kn fahren. In der Zone B gilt in Verdrängerfahrt höchstens 5 kn bis 300 m vor der Küste und 10 kn zwischen 300 und 600 m; geankert werden darf nur dort, außerhalb besonders empfindlicher Bereiche, und nur von Booten, die die Umweltanforderungen erfüllen. Festmachen ist an den Bojenfeldern der Zone B erlaubt (DM vom 20.7.2011, Nr. 189). Genehmigungspflichtige Tätigkeiten sind nach diesem Text erst zulässig, wenn die Durchführungsbestimmungen in Kraft sind; deren Stand war nicht zu ermitteln.
+
+**Secche della Meloria.** Die Zone A liegt westlich des Torre della Meloria; Baden und Tauchen sind dort verboten. Tauchboote fahren bis 300 m vor Turm und Feuer höchstens 5 kn, zwischen 300 und 600 m höchstens 10 kn (DM vom 18.4.2014). Nach einer automatischen Auswertung des übrigen Texts ist die Fahrt in der Zone A ganz verboten und Ankern in den Zonen B und C nur mit Genehmigung, bei Tag und auf Sand erlaubt; das ist vor Ort zu prüfen.
+
+**Pelagos-Schutzgebiet für Meeressäuger.** Das gesamte Ligurische Meer gehört zum Schutzgebiet Pelagos, das Italien, Frankreich und Monaco gemeinsam betreuen. Nach seinem Verhaltenskodex fährt man ab der Sichtung von Walen oder Delfinen langsam und gleichmäßig, vor allem innerhalb von 300 m, bleibt mindestens 100 m entfernt und beobachtet höchstens 30 Minuten, 15 Minuten, wenn andere Boote warten. Innerhalb von 300 m soll nur ein Boot sein; Anfassen, Füttern und Mitschwimmen sind tabu (Pelagos, Code de bonne conduite). In der Cinque Terre sind diese Regeln verbindlich und strenger: nie näher als 50 m, im Bereich bis 100 m nur ein Boot für höchstens 30 Minuten, bis 300 m höchstens 5 kn (DM vom 20.7.2011, Art. 5). Rennen mit Motorbooten sind in den italienischen Gewässern des Schutzgebiets verboten (Pelagos, Merkblatt Wassermotorräder, 2025).

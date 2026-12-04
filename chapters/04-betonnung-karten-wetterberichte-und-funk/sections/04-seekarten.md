@@ -1,0 +1,40 @@
+---
+id: sec-04-04-seekarten
+number: '4.4'
+title: Seekarten
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 4.4 Seekarten
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+IALA-Region A, italienische Seekarten des Istituto Idrografico della Marina, Wetterberichte der Guardia Costiera und des Meteomar, UKW-Kanäle der Küstenfunkstellen.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Amtliche Seekarten der italienischen Gewässer gibt das Istituto Idrografico della Marina (IIM) in Genua heraus. Für dieses Revier nennt sein Katalog unter anderem (Ausgabe 2025, berichtigt bis Nachtrag 14/2026):
+
+| Nr. | Gebiet | Maßstab |
+|---|---|---|
+| 2 | Imperia bis Portofino | 1:100 000 |
+| 3 | Portofino bis San Rossore | 1:100 000 |
+| 115 | Küste vor La Spezia | 1:30 000 |
+| 4 | San Rossore bis Kanal von Piombino, mit Elba, Capraia und Gorgona | 1:100 000 |
+| 5 | Kanal von Piombino bis Argentario | 1:100 000 |
+| 117 | Isola d'Elba | 1:40 000 |
+| 119 | Isola del Giglio | 1:20 000 |
+
+Dazu kommen Hafenpläne, etwa für Genua, La Spezia, Livorno, Piombino und Portoferraio. Die Nummern stammen aus einer automatischen Auswertung des Katalogs und sind vor dem Kauf im Katalog selbst zu prüfen. Papierkarten verkauft das IIM in Genua und über seinen Internetladen. Elektronische Seekarten (ENC) des IIM, rund 250 Zellen, gibt es nur über zugelassene Händler; amtlicher Vertrieb ist IC-ENC (IIM, Catalogo generale; IIM, ENC). Eine eigene Kartenserie für Sportboote war im Katalog nicht zu finden.

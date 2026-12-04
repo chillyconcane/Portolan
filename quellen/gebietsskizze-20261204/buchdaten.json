@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/ligurien-und-toskana",
+  "source_commit": "91f8c64056df04155c1c4948f07e83e49fe4b3c1",
+  "title": "Ligurien und Toskana mit Elba",
+  "title_short": "Ligurien und Toskana",
+  "subtitle": "mit Elba",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

@@ -1,0 +1,32 @@
+---
+id: sec-04-05-wetterberichte
+number: '4.5'
+title: Wetterberichte
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 4.5 Wetterberichte
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+IALA-Region A, italienische Seekarten des Istituto Idrografico della Marina, Wetterberichte der Guardia Costiera und des Meteomar, UKW-Kanäle der Küstenfunkstellen.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+**Italien.** Den Seewetterbericht Meteomar gibt der Wetterdienst der Luftwaffe (Aeronautica Militare) heraus; im Internet steht er auf meteoam.it. Nach Seglerquellen läuft er auf UKW-Kanal 68 ständig als Bandansage; eine amtliche Bestätigung der Kanäle und Sendezeiten war nicht zu finden (Round Robin, 2026; iz0kba, 2026).
+
+Navtex für das Revier sendet die Station La Maddalena auf 518 kHz unter der Kennung R auf Englisch, mit Wetterberichten um 06:50 und 18:50 UTC; auf 490 kHz sendet Piombino unter der Kennung N, Wetterberichte um 06:10 und 18:10 UTC. Diese Zeiten stammen aus einer Änderung des italienischen Funkdienstverzeichnisses von 2015 und gelten nach dessen Stand 2026 weiter (IIM, Radioservizi per la navigazione, Teil II, Stand Nachtrag 13/2026). Eine französische Quelle von 2022 führt die Kennung R noch unter dem Namen Rom; das ist durch die italienische Liste überholt.
+
+**Frankreich und Monaco.** Westlich der Grenze sendet CROSS La Garde über die Station Pic de l'Ours bei Cannes auf UKW-Kanal 64 alle 30 Minuten den Küstenbericht von Saint-Raphaël bis Menton auf Französisch. Monaco Radio sendet Küstenberichte ständig auf den Kanälen 23 und 24, der zweite gilt für Korsika. Navtex La Garde sendet auf 518 kHz unter W auf Englisch, alle vier Stunden ab 03:40 UTC. Für das Seegebiet um Korsika senden die Stationen des CROSS Med auf den Kanälen 79 und 80 (IIM, Radioservizi, Stand 2026; Météo-France, Guide marine 2022).
