@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-suedaegaeis-kreta-west-und-suedkueste",
+  "source_commit": "e48b47e559e152cf120ad3fac1605000ffbea9c9",
+  "title": "Kreta: West- und Südküste",
+  "title_short": "Kreta: West- und Südküste",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
