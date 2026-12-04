@@ -531,10 +531,3 @@ entries:
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
   note: content_sha256=bb4e738668b1b3a1156414318b592b451186f58642af3deec1c8601c76f74e4b
-- kind: image
-  id: img-cover-20261204
-  action: granted
-  at: '2026-12-04T21:05:29.115994+00:00'
-  by: ploeffler
-  commit: 4241d494aacde2577e6e2bb5868b730ee8417c8a
-  note: 'Ausdrückliche Bildfreigabe im Chat: bilder freigeben und übernehmen. Vollständiger Umschlag; keine Druckfreigabe. Referenzbild-ID: ref-img-cover-golf-von-triest-slowenien-und-westistrien'
