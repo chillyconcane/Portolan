@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    35.05,
+    33.1,
+    36.05,
+    34.65
+  ],
+  "places": [
+    {
+      "label": "Tyros",
+      "lat": 33.266666666666666,
+      "lon": 35.18333333333333,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "3.12, S. 54"
+    },
+    {
+      "label": "Sidon",
+      "lat": 33.5,
+      "lon": 35.35,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "3.13, S. 55"
+    },
+    {
+      "label": "Beirut",
+      "lat": 33.9,
+      "lon": 35.516666666666666,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "3.15, S. 56"
+    },
+    {
+      "label": "Jounieh",
+      "lat": 33.983333333333334,
+      "lon": 35.61666666666667,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "3.17, S. 59"
+    },
+    {
+      "label": "Tripoli",
+      "lat": 34.45,
+      "lon": 35.833333333333336,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "3.20, S. 61"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Tyros",
+      "lat": 33.266666666666666,
+      "lon": 35.18333333333333,
+      "source": "src-nga-pub132-2020-stand2024"
+    },
+    {
+      "label": "Sidon",
+      "lat": 33.5,
+      "lon": 35.35,
+      "source": "src-nga-pub132-2020-stand2024"
+    },
+    {
+      "label": "Beirut",
+      "lat": 33.9,
+      "lon": 35.516666666666666,
+      "source": "src-nga-pub132-2020-stand2024"
+    },
+    {
+      "label": "Jounieh",
+      "lat": 33.983333333333334,
+      "lon": 35.61666666666667,
+      "source": "src-nga-pub132-2020-stand2024"
+    },
+    {
+      "label": "Tripoli",
+      "lat": 34.45,
+      "lon": 35.833333333333336,
+      "source": "src-nga-pub132-2020-stand2024"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}

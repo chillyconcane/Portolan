@@ -1,0 +1,29 @@
+---
+id: sec-01-02-sidon-und-zahrani
+number: '1.2'
+title: Sidon und Zahrani
+status: revision
+fact_check: requested
+approvals:
+  writing: true
+  section: false
+---
+# 1.2 Sidon und Zahrani
+
+## Ziel des Abschnitts
+
+Quellenbasierte Revierbeschreibung.
+
+## Kurzbeschreibung
+
+Sidon und Zahrani nach der Originalquelle und den genannten Ergänzungsquellen.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020, Nutzerfassung berichtigt 06.04.2024; gedruckte Seiten 47, 54–63; PDF-Seiten 57, 64–73.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+
+## Manuskript
+
+Sidon besitzt einen küstenparallelen äußeren Wellenbrecher und eine von der Stadt nach Nordnordwest reichende Mole. Das innere Hafenbecken beschreibt die Quelle als nahezu vollständig versandet; Güterliegeplätze liegen an der Außenseite. Die Öl-Liegeplätze von Zahrani sind eigene Offshoreanlagen mit Leitungen und Ankerverbotsflächen. Vor Sidon kann gelegentlich kräftiger südsetzender Strom auftreten. Historische Reedeplätze dürfen nicht auf Terminal- und Sicherheitszonen ausgedehnt werden. [@src-nga-pub132-2020-stand2024, Abschn. 3.13, S. 55–56]
+
+Die am 04.12.2026 geprüfte FCDO-Information warnt vor Reisen in südliche Teile Libanons und beschreibt fortbestehende Spannungen sowie eine UN-Präsenz südlich des Litani. Für Tyros und Sidon ist daher aus den älteren nautischen Beschreibungen keine aktuelle zivile Zugänglichkeit abzuleiten. [@src-fcdo-lebanon-regional-2026]
