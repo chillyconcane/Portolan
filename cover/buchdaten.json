@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-nordaegaeis-thermaischer-golf-und-thessaloniki",
+  "source_commit": "acbd8f314a11e0a88051033baf7ca167d410a062",
+  "title": "Thermaischer Golf und Thessaloniki",
+  "title_short": "Thermaischer Golf und Thessaloniki",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

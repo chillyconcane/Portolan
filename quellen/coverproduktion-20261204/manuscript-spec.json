@@ -1,0 +1,116 @@
+{
+  "branch": "buch/revier-nordaegaeis-thermaischer-golf-und-thessaloniki",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.17.2–17.6; gedruckte S.257–259, PDF-S.244–246.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-westkueste-von-platamonas-bis-zum-axios",
+      "sections": [
+        {
+          "title": "Platamonas bis Axios: flache Küstensäume",
+          "manuscript": "Am Westufer des Thermaischen Golfs weichen die Berge nördlich des Pinios zunehmend von der Küste zurück. Um Platamon liegen flache Landzungen und vorgelagerte Untiefen; die niedrige Sandküste bis Atherida ist zeitweise schwerer Brandung ausgesetzt. Weiter nordnordöstlich folgt sumpfiges, ständig veränderliches Schwemmland. Der Axios bildet westlich Vardaris ein ausgedehntes Delta; seine Ablagerungen und die benachbarter Flüsse verursachen starke Verflachung. Muschelkulturen und andere Meeresfarmen belegen küstennahe Flächen. [@src-nga-pub132-2020-stand2024, Abschn. 17.2–17.3, S. 257]"
+        },
+        {
+          "title": "Flussmündungen und Ankerangaben",
+          "manuscript": "Vor Stomio nennt die NGA bei gutem Wetter 12 m für kleinere Fahrzeuge und weiter draußen 18 m Sand und Schlick für größere. Vor der Pinios-Mündung liegen beschriebene Ankerstellen auf 16–18 m Schlick; zeitweilige Versandung ist ausdrücklich genannt. Im März und April beobachteter starker Ausstrom aus dem Golf wird mit Schmelzwasser und erhöhten Flussabflüssen erklärt. Solche Mündungsräume sind daher keine dauerhaft unveränderlichen Tiefenflächen. [@src-nga-pub132-2020-stand2024, Abschn. 17.2, S. 257]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-thessaloniki",
+      "sections": [
+        {
+          "title": "Thessaloniki: Zufahrt und Stadtbild",
+          "manuscript": "Die innere Bucht wird zwischen Vardaris und Megalo Emvolo erreicht. Trübes Flusswasser kann quer über den Zugang stehen. Eine empfohlene, in der Karte dargestellte Route führt nordnordwestlich und dann nordöstlich zum Hafen. Die NGA warnt vor fast dauernder Luftspiegelung über dem niedrigen Nordwestufer. Der alte Stadtteil steigt mit Mauern und Türmen am Hang auf; die modernen Viertel liegen tiefer. Ein abgesetzter Wellenbrecher schützt den östlichen und mittleren Hafenraum. [@src-nga-pub132-2020-stand2024, Abschn. 17.5–17.6, S. 258–259]"
+        },
+        {
+          "title": "Vardaris, Wasserstand und Reede",
+          "manuscript": "Der kalte, trockene Nordwestwind Vardaris fällt meist im Winter plötzlich aus dem Axios-Tal ein, hält 1–5 Tage an und erreicht häufig Stärke 6–8. Er erzeugt schwierige See auf der Reede. Anhaltender Nordwind senkt den Wasserstand um bis 0,6 m. Die NGA nennt südlich des Hafens 10–20 m Schlick mit gutem Halt, aber ohne Schutz gegen Südwest. Wracks, eine 5,8-m-Stelle südwestlich des Wellenbrechers, Auslassleitungen und ein nach Süden reichender Kabelkorridor begrenzen den nutzbaren Raum. Tiefen unter den damaligen Kartenwerten sind ausdrücklich gemeldet. [@src-nga-pub132-2020-stand2024, Abschn. 17.6, S. 258–259]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-epanomi-bis-nea-moudania",
+      "sections": [
+        {
+          "title": "Epanomi und Emvolo",
+          "manuscript": "Epanomi ist eine sehr niedrige Spitze mit nach Südsüdwesten vorspringender Sandzunge. Die NGA empfiehlt mindestens 2 sm Abstand. In der Nähe liegen gestrandete Wracks; weiter westnordwestlich und nordwestlich nennt sie Wracks mit 22 und 25 m Wasser darüber. Tourla nördlich davon ist ebenfalls niedrig und aus manchen Richtungen schwer erkennbar. Das klippige Megalo Emvolo mit seiner alten Befestigung und dem höher liegenden Angelohori hebt sich dagegen deutlich ab. [@src-nga-pub132-2020-stand2024, Abschn. 17.4, S. 258]"
+        },
+        {
+          "title": "Nea Moudania und Potidea",
+          "manuscript": "Nea Moudania besitzt einen kleinen, durch Mole geschützten Hafen nordnordwestlich des westlichen Potidea-Kanalzugangs. Die NGA gibt im gelesenen Abschnitt keine vollständigen Liegeplatztiefen für diesen Hafen. Der Kanal selbst ist versandungsanfällig; seine älteren Bagger- und Brückenmaße dürfen daher nicht auf eine gegenwärtig zulässige Durchfahrt oder auf die Wassertiefen in Nea Moudania übertragen werden. [@src-nga-pub132-2020-stand2024, Abschn. 17.4, S. 257–258]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-hnhs-ntm-20261204",
+      "type": "webpage",
+      "title": "Notices to Mariners",
+      "author": [
+        {
+          "literal": "Hellenic Navy Hydrographic Service"
+        }
+      ],
+      "URL": "https://hnhs.gr/en/online-services/notices-to-mariners/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "map": {
+    "bbox": [
+      22.4,
+      39.7,
+      23.4,
+      40.78
+    ],
+    "places": [
+      {
+        "label": "Kap Dermatas",
+        "lat": 39.8,
+        "lon": 22.85,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "17.2, S.257: Akra Dermatas als südlicher Bezugspunkt"
+      },
+      {
+        "label": "Atherida",
+        "lat": 40.36666666666667,
+        "lon": 22.666666666666668,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "17.3, S.257"
+      },
+      {
+        "label": "Vardaris",
+        "lat": 40.516666666666666,
+        "lon": 22.75,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "17.3, S.257"
+      },
+      {
+        "label": "Thessaloniki",
+        "lat": 40.63333333333333,
+        "lon": 22.933333333333334,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "17.6, S.258"
+      },
+      {
+        "label": "Epanomi",
+        "lat": 40.36666666666667,
+        "lon": 22.883333333333333,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "17.4, S.258"
+      }
+    ],
+    "labels": [],
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+  },
+  "cover_back": "Der Thermaische Golf führt zwischen dem griechischen Festland und Kassandra nordwärts nach Thessaloniki. Die westliche Küste reicht von Platamonas zu den großen Flussdeltas. Gegenüber verbinden Epanomi, die Emvolo-Kaps und Nea Moudania den inneren Golf mit der Chalkidiki und ihren südlichen Gewässern.\n\nBerge treten im Südwesten nahe an die Küste, weichen weiter nördlich aber breiten niedrigen Ufern. Axios und andere Flüsse schaffen veränderliche Schwemmlandflächen. Sandspitzen und flache Bänke begleiten auch die Ostseite, während einzelne klippige Kaps deutlich aus dem Küstenverlauf hervortreten und Orientierung bieten.\n\nVerflachung, Muschelkulturen und Luftspiegelungen erschweren die Uferannäherung. Vor Thessaloniki erzeugt der winterliche Vardaris plötzlich schwere Bedingungen und senkt den Wasserstand. Die Reede besitzt guten Schlickgrund, bleibt Südwestwind jedoch ausgesetzt; Kabelräume und Wracks begrenzen den nutzbaren Platz außerhalb der Handelsanlagen."
+}
