@@ -120,7 +120,7 @@ structure:
       title: Überblick
       path: chapters/05-die-suedkueste/sections/01-ueberblick.md
 public:
-  show: false
+  show: true
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
