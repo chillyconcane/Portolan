@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-tyrrhenisches-meer-kalabrische-seite-der-strasse-von-messina",
+  "source_commit": "6e12a06f62c3910a72732c3b9bc85f7996e56cec",
+  "title": "Kalabrische Seite der Straße von Messina",
+  "title_short": "Kalabrische Seite der Straße von Messina",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

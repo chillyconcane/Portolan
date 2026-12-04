@@ -85,7 +85,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Scilla und die Reeden am Nordeingang
       path: chapters/01-scilla/sections/01-ueberblick.md
   - id: ch-02-villa-san-giovanni-und-reggio-calabria
     title: Villa San Giovanni und Reggio Calabria
@@ -93,16 +93,22 @@ structure:
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Villa San Giovanni
       path: chapters/02-villa-san-giovanni-und-reggio-calabria/sections/01-ueberblick.md
+    - id: sec-02-02-reggio-calabria-und-pentimele
+      title: Reggio Calabria und Pentimele
+      path: chapters/02-villa-san-giovanni-und-reggio-calabria/sections/02-reggio-calabria-und-pentimele.md
   - id: ch-03-von-capo-dell-armi-bis-capo-spartivento
     title: Von Capo dell'Armi bis Capo Spartivento
     path: chapters/03-von-capo-dell-armi-bis-capo-spartivento
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Capo dell’Armi, Bova und Spartivento
       path: chapters/03-von-capo-dell-armi-bis-capo-spartivento/sections/01-ueberblick.md
+    - id: sec-03-02-spartivento-und-die-suedliche-kuestenreede
+      title: Spartivento und die südliche Küstenreede
+      path: chapters/03-von-capo-dell-armi-bis-capo-spartivento/sections/02-spartivento-und-die-suedliche-kuestenreede.md
 public:
   show: true
 style:
@@ -126,3 +132,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

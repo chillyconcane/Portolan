@@ -1,0 +1,75 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Scilla",
+      "point": {
+        "lat": 38.25,
+        "lon": 15.716666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "13.76, S. 336"
+    },
+    {
+      "label": "Villa San Giovanni",
+      "point": {
+        "lat": 38.21666666666667,
+        "lon": 15.633333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "13.79, S. 339"
+    },
+    {
+      "label": "Reggio Calabria",
+      "point": {
+        "lat": 38.11666666666667,
+        "lon": 15.65
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "13.81, S. 339"
+    },
+    {
+      "label": "Capo dell’Armi",
+      "point": {
+        "lat": 37.95,
+        "lon": 15.683333333333334
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "13.83, S. 341"
+    },
+    {
+      "label": "Capo Spartivento",
+      "point": {
+        "lat": 37.916666666666664,
+        "lon": 16.066666666666666
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "13.85, S. 342"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+  "sources": [
+    {
+      "id": "src-adsp-stretto",
+      "type": "webpage",
+      "title": "Autorità di Sistema Portuale dello Stretto – porti",
+      "author": [
+        {
+          "literal": "Autorità di Sistema Portuale dello Stretto"
+        }
+      ],
+      "URL": "https://adspstretto.it/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Zuständigkeit für Messina, Milazzo, Tremestieri, Villa San Giovanni, Reggio Calabria und Saline; abgerufen 04.12.2026."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 336, 339–342; PDF-Seiten 343, 346–349."
+}

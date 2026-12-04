@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-tyrrhenisches-meer-kalabrische-seite-der-strasse-von-messina",
+    "branch": "buch/revier-tyrrhenisches-meer-kalabrische-seite-der-strasse-von-messina",
+    "sha": "6e12a06f62c3910a72732c3b9bc85f7996e56cec",
+    "library": {
+      "title_short": "Kalabrische Seite der Straße von Messina",
+      "title": "Kalabrische Seite der Straße von Messina"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 336, 339–342; PDF-Seiten 343, 346–349.",
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

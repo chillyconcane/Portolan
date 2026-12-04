@@ -1,0 +1,1 @@
+SPECS={'revier-tyrrhenisches-meer-kalabrische-seite-der-strasse-von-messina': ([15.5, 37.8, 16.2, 38.35], [('Scilla', 38.25, 15.716666666666667), ('Villa San Giovanni', 38.21666666666667, 15.633333333333333), ('Reggio Calabria', 38.11666666666667, 15.65), ('Capo dell’Armi', 37.95, 15.683333333333334), ('Capo Spartivento', 37.916666666666664, 16.066666666666666)])}

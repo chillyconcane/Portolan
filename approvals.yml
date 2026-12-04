@@ -1,1 +1,36 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:36+00:00'
+  by: chillyconcane
+  commit: 6e12a06f62c3910a72732c3b9bc85f7996e56cec
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:36+00:00'
+  by: chillyconcane
+  commit: 6e12a06f62c3910a72732c3b9bc85f7996e56cec
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-02-reggio-calabria-und-pentimele
+  action: granted
+  at: '2026-12-04T21:38:36+00:00'
+  by: chillyconcane
+  commit: 6e12a06f62c3910a72732c3b9bc85f7996e56cec
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:36+00:00'
+  by: chillyconcane
+  commit: 6e12a06f62c3910a72732c3b9bc85f7996e56cec
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-02-spartivento-und-die-suedliche-kuestenreede
+  action: granted
+  at: '2026-12-04T21:38:36+00:00'
+  by: chillyconcane
+  commit: 6e12a06f62c3910a72732c3b9bc85f7996e56cec
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
