@@ -23,6 +23,7 @@ Die Hauptquellen sind von 2011. Angaben, die sich ändern (Liegeplätze, Gebühr
 | National- und Naturparks | 9 | Telašćica, Brijuni, Mljet, Kornati, Krka, Tremiti |
 | Tourismusverbände | 9 | Istrien, HTZ, Turismo FVG, Dubrovnik |
 | Revierportale, Wikis, Seglerdienste | 18 | CruisersWiki, noonsite, ADAC Skipper-Portal, PredictWind, SeaHelp |
+| Foren und Community-Plattformen | 5 | Cruisers Forum, YBW Forum, Cruiser Log, Trans-Ocean, Segeln-Forum (dazu noonsite, noforeignland und Navily) |
 | Marinas, Charter, Yachtagenturen | 19 | Marina Punat, Marina Frapa, Croatia Yachting Charter |
 | Fachzeitschriften und Presse | 16 | Yacht, Yachtrevue, Dockwalk, Total Croatia News |
 | Reiseportale und Reiseblogs | 9 | secret-adriatic, croatiatraveller |
@@ -31,6 +32,7 @@ Die Hauptquellen sind von 2011. Angaben, die sich ändern (Liegeplätze, Gebühr
 ## Pflege
 
 - Neue Quelle aus einem anderen Revierbuch: Eintrag mit eigener `id` ergänzen und unter `used_in` das Buch nennen, z. B. `revier-ionisches-meer: 4`.
+- Foren und Community-Plattformen (`category: forum`, ebenso noonsite, noforeignland, Navily) sind nutzergenerierte, nicht amtliche Quellen: für Erfahrungsberichte und Hinweise gut, Angaben aber vor der Übernahme gegen amtliche Quellen oder die Hauptquellen prüfen. `language` nennt die Sprache, `use` wofür die Quelle taugt.
 - Nutzungsbedingungen (`terms`) nur eintragen, wenn sie geprüft sind. Ohne Eintrag gilt: vor dem Übernehmen von Inhalten prüfen, Fakten mit eigenen Worten wiedergeben, Quelle nennen.
 - Quellen, die abgefragt werden (Schnittstellen), stehen zusätzlich unter [Werkzeuge](../werkzeuge/README.md) mit Anleitung.
 
