@@ -1,0 +1,75 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Capo Testa",
+      "point": {
+        "lat": 41.233333333333334,
+        "lon": 9.133333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "12.51, S. 293"
+    },
+    {
+      "label": "Punta Falcone",
+      "point": {
+        "lat": 41.266666666666666,
+        "lon": 9.233333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "12.2, S. 265"
+    },
+    {
+      "label": "Punta Sardegna",
+      "point": {
+        "lat": 41.2,
+        "lon": 9.366666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "12.3, S. 265"
+    },
+    {
+      "label": "La Maddalena-Reede",
+      "point": {
+        "lat": 41.2,
+        "lon": 9.4
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "12.8, S. 267"
+    },
+    {
+      "label": "Caprera",
+      "point": {
+        "lat": 41.21666666666667,
+        "lon": 9.466666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "12.10, S. 268"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+  "sources": [
+    {
+      "id": "src-parco-maddalena-permessi",
+      "type": "webpage",
+      "title": "Autorizzazioni per la navigazione",
+      "author": [
+        {
+          "literal": "Parco Nazionale dell’Arcipelago di La Maddalena"
+        }
+      ],
+      "URL": "https://lamaddalenapark.iswebcloud.it/area_letturaNotizia/176261/pagsistema.html",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 252–254, 265–268, 293; PDF-Seiten 259–261, 272–275, 300."
+}

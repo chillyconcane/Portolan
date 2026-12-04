@@ -1,0 +1,1 @@
+SPECS={'revier-sardinien-strasse-von-bonifacio-und-la-maddalena': ([8.95, 41.05, 9.65, 41.45], [('Capo Testa', 41.233333333333334, 9.133333333333333), ('Punta Falcone', 41.266666666666666, 9.233333333333333), ('Punta Sardegna', 41.2, 9.366666666666667), ('La Maddalena-Reede', 41.2, 9.4), ('Caprera', 41.21666666666667, 9.466666666666667)])}

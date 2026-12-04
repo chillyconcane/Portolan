@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    8.95,
+    41.05,
+    9.65,
+    41.45
+  ],
+  "places": [
+    {
+      "label": "Capo Testa",
+      "lat": 41.233333333333334,
+      "lon": 9.133333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.51, S. 293"
+    },
+    {
+      "label": "Punta Falcone",
+      "lat": 41.266666666666666,
+      "lon": 9.233333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.2, S. 265"
+    },
+    {
+      "label": "Punta Sardegna",
+      "lat": 41.2,
+      "lon": 9.366666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.3, S. 265"
+    },
+    {
+      "label": "La Maddalena-Reede",
+      "lat": 41.2,
+      "lon": 9.4,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.8, S. 267"
+    },
+    {
+      "label": "Caprera",
+      "lat": 41.21666666666667,
+      "lon": 9.466666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.10, S. 268"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Capo Testa",
+      "lat": 41.233333333333334,
+      "lon": 9.133333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Punta Falcone",
+      "lat": 41.266666666666666,
+      "lon": 9.233333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Punta Sardegna",
+      "lat": 41.2,
+      "lon": 9.366666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "La Maddalena-Reede",
+      "lat": 41.2,
+      "lon": 9.4,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Caprera",
+      "lat": 41.21666666666667,
+      "lon": 9.466666666666667,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}
