@@ -1,0 +1,1 @@
+SPECS={'revier-ligurien-und-toskana-grundlagen': ((7.3, 42.1, 11.65, 44.8), [('Sanremo', 43.82, 7.78), ('Genova', 44.41, 8.93), ('La Spezia', 44.1, 9.82), ('Portoferraio', 42.81, 10.31), ('Porto Santo Stefano', 42.44, 11.12)])}
