@@ -85,47 +85,62 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: 'Mytilini: zwei Häfen am Burgvorsprung'
       path: chapters/01-mytilini/sections/01-ueberblick.md
+    - id: sec-01-02-landmarken-und-kuestenfortsetzung
+      title: Landmarken und Küstenfortsetzung
+      path: chapters/01-mytilini/sections/02-landmarken-und-kuestenfortsetzung.md
   - id: ch-02-golf-von-gera
     title: Golf von Gera
     path: chapters/02-golf-von-gera
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: 'Gera: gewundener Zugang'
       path: chapters/02-golf-von-gera/sections/01-ueberblick.md
+    - id: sec-02-02-inneres-becken-und-suedliches-vorfeld
+      title: Inneres Becken und südliches Vorfeld
+      path: chapters/02-golf-von-gera/sections/02-inneres-becken-und-suedliches-vorfeld.md
   - id: ch-03-golf-von-kalloni
     title: Golf von Kalloni
     path: chapters/03-golf-von-kalloni
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: 'Kalloni: enger Eingang'
       path: chapters/03-golf-von-kalloni/sections/01-ueberblick.md
+    - id: sec-03-02-strom-und-ankerraum
+      title: Strom und Ankerraum
+      path: chapters/03-golf-von-kalloni/sections/02-strom-und-ankerraum.md
   - id: ch-04-sigri-und-skala-eresou
     title: Sigri und Skala Eresou
     path: chapters/04-sigri-und-skala-eresou
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Sigri hinter den Inseln
       path: chapters/04-sigri-und-skala-eresou/sections/01-ueberblick.md
+    - id: sec-04-02-skala-eresou-und-offene-suedkueste
+      title: Skala Eresou und offene Südküste
+      path: chapters/04-sigri-und-skala-eresou/sections/02-skala-eresou-und-offene-suedkueste.md
   - id: ch-05-molyvos-und-die-nordkueste
     title: Molyvos und die Nordküste
     path: chapters/05-molyvos-und-die-nordkueste
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Molyvos und Mithymna
       path: chapters/05-molyvos-und-die-nordkueste/sections/01-ueberblick.md
+    - id: sec-05-02-petra-und-nordwestkueste
+      title: Petra und Nordwestküste
+      path: chapters/05-molyvos-und-die-nordkueste/sections/02-petra-und-nordwestkueste.md
   - id: ch-06-plomari
     title: Plomari
     path: chapters/06-plomari
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
-      title: Überblick
+      title: Plomari
       path: chapters/06-plomari/sections/01-ueberblick.md
 sources:
   enabled: true
@@ -133,3 +148,7 @@ sources:
     title: Für die Recherche verwendete Quellen
 public:
   show: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

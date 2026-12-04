@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-nordaegaeis-lesbos",
+    "branch": "buch/revier-nordaegaeis-lesbos",
+    "sha": "fe283cc3e48563961b5d8b6e537f9f31c3a2e29b",
+    "library": {
+      "title_short": "Lesbos",
+      "title": "Lesbos"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.20.2–20.8; gedruckte S.291–293, PDF-S.273–275.",
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt.",
+    "coordinate_sources": [
+      "src-nga-pub132-2020-stand2024"
+    ]
+  }
+]

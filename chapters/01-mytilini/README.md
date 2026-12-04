@@ -1,23 +1,12 @@
 # Kapitel 1 – Mytilini
 
-## Kurzbeschreibung
-
-Der Hafen der Hauptstadt und die Meerenge von Mytilini.
-
-## Ziel des Kapitels
-
-Mytilini so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
+| 1.1 | Mytilini: zwei Häfen am Burgvorsprung | `revision` |
+| 1.2 | Landmarken und Küstenfortsetzung | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
