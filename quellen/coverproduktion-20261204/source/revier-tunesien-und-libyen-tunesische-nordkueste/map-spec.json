@@ -1,0 +1,61 @@
+{
+  "bbox": [
+    8.65,
+    36.6,
+    11.15,
+    37.6
+  ],
+  "places": [
+    {
+      "label": "Tabarka",
+      "lat": 36.9666667,
+      "lon": 8.7666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "7.26, S.137"
+    },
+    {
+      "label": "Cap Serrat",
+      "lat": 37.2333333,
+      "lon": 9.2166667,
+      "source": "src-nga-pub131-2025",
+      "locator": "8.2, S.139"
+    },
+    {
+      "label": "Bizerte",
+      "lat": 37.2833333,
+      "lon": 9.8833333,
+      "source": "src-nga-pub131-2025",
+      "locator": "8.5, S.139"
+    },
+    {
+      "label": "Cap Carthage",
+      "lat": 36.8666667,
+      "lon": 10.3666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "8.9, S.142"
+    },
+    {
+      "label": "La Goulette",
+      "lat": 36.8,
+      "lon": 10.3,
+      "source": "src-nga-pub131-2025",
+      "locator": "8.10, S.142"
+    },
+    {
+      "label": "Tunis",
+      "lat": 36.8,
+      "lon": 10.2,
+      "source": "src-nga-pub131-2025",
+      "locator": "8.11, S.144 / PDF-S.153; 36°48′N, 10°12′E"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Golfe de Tunis",
+      "lon": 10.6,
+      "lat": 36.95,
+      "source": "src-nga-pub131-2025,8.8; Beschriftungsanker"
+    }
+  ],
+  "coverage_note": "Tabarka bis westlicher Golf von Tunis einschließlich Bizerte-See, La Goulette, Radès und des inneren Hafens Tunis. Cap Bon bildet den östlichen Golfkontext. Die Punkte sind Ortsbezüge aus der NGA, keine Ansteuerungspositionen; die redaktionelle Bbox umfasst alle behandelten Gebiete und keine verbindlichen Fahrwasser- oder Sperrgrenzen."
+}

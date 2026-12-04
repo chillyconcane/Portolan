@@ -1,23 +1,13 @@
 # Kapitel 3 – Bizerte
 
-## Kurzbeschreibung
-
-Hafen, Marina und der Kanal in den See von Bizerte, Militärhafen und Sperrgebiete.
-
-## Ziel des Kapitels
-
-Bizerte so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
+| 3.1 | Hafengliederung und Zufahrt | `revision` |
+| 3.2 | Tiefen und Verbindung zum See | `revision` |
+| 3.3 | Betrieb, Ankerplätze und Gefahren | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

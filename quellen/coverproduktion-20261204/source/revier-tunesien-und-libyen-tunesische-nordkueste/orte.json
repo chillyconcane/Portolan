@@ -1,0 +1,104 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Tabarka",
+      "point": {
+        "lat": 36.9666667,
+        "lon": 8.7666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "7.26, S.137"
+    },
+    {
+      "label": "Cap Serrat",
+      "point": {
+        "lat": 37.2333333,
+        "lon": 9.2166667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "8.2, S.139"
+    },
+    {
+      "label": "Bizerte",
+      "point": {
+        "lat": 37.2833333,
+        "lon": 9.8833333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "8.5, S.139"
+    },
+    {
+      "label": "Cap Carthage",
+      "point": {
+        "lat": 36.8666667,
+        "lon": 10.3666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "8.9, S.142"
+    },
+    {
+      "label": "La Goulette",
+      "point": {
+        "lat": 36.8,
+        "lon": 10.3
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "8.10, S.142"
+    },
+    {
+      "label": "Tunis",
+      "point": {
+        "lat": 36.8,
+        "lon": 10.2
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "8.11, S.144 / PDF-S.153; 36°48′N, 10°12′E"
+    }
+  ],
+  "coverage_note": "Tabarka bis westlicher Golf von Tunis einschließlich Bizerte-See, La Goulette, Radès und des inneren Hafens Tunis. Cap Bon bildet den östlichen Golfkontext. Die Punkte sind Ortsbezüge aus der NGA, keine Ansteuerungspositionen; die redaktionelle Bbox umfasst alle behandelten Gebiete und keine verbindlichen Fahrwasser- oder Sperrgrenzen.",
+  "sources": [
+    {
+      "id": "src-ommp-ports-2026",
+      "type": "webpage",
+      "title": "Ports de commerce – Office de la Marine Marchande et des Ports",
+      "author": [
+        {
+          "literal": "Office de la Marine Marchande et des Ports"
+        }
+      ],
+      "URL": "https://www.ommp.nat.tn/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Aktueller amtlicher Hafenüberblick und Kontaktzuordnung; keine pauschale Bestätigung aller NGA-Tiefen."
+    },
+    {
+      "id": "src-tunisie-transport-ports",
+      "type": "webpage",
+      "title": "Transport maritime – Présentation",
+      "author": [
+        {
+          "literal": "Ministère du Transport, Tunisie"
+        }
+      ],
+      "URL": "https://www.transport.tn/fr/maritime/presentation",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      }
+    }
+  ],
+  "primary_nautical_source": "NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.27 und 8.1–8.11; gedruckte Seiten 137 und 139–144 / PDF-Seiten 146 und 148–153. Ergänzend OMMP und tunesisches Verkehrsministerium, Abruf 04.12.2026."
+}

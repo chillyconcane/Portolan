@@ -1,23 +1,15 @@
 # Kapitel 5 – Tunis, La Goulette und Sidi Bou Saïd
 
-## Kurzbeschreibung
-
-Hafen La Goulette, der Kanal nach Tunis, die Marinas Sidi Bou Saïd und Gammarth.
-
-## Ziel des Kapitels
-
-Tunis, La Goulette und Sidi Bou Saïd so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Überblick | `revision` |
+| 5.1 | Sidi Bou Saïd und Cap Carthage | `revision` |
+| 5.2 | La Goulette, Radès und der Kanal nach Tunis | `revision` |
+| 5.3 | Verkehr, Reede und örtliche Beschränkungen | `revision` |
+| 5.4 | Canal de Tunis und die inneren Hafenbecken | `revision` |
+| 5.5 | Tunis: Wetterentwicklung und Kanalbetrieb | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

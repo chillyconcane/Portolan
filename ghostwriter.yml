@@ -85,40 +85,76 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Insel, Hafen und Ansteuerungsbild
       path: chapters/01-tabarka/sections/01-ueberblick.md
+    - id: sec-01-02-reeden-und-windabhaengigkeit
+      title: Reeden und Windabhängigkeit
+      path: chapters/01-tabarka/sections/02-reeden-und-windabhaengigkeit.md
+    - id: sec-01-03-kuestenstrecke-bis-cap-serrat
+      title: Küstenstrecke bis Cap Serrat
+      path: chapters/01-tabarka/sections/03-kuestenstrecke-bis-cap-serrat.md
   - id: ch-02-cap-serrat-bis-bizerte
     title: Cap Serrat bis Bizerte
     path: chapters/02-cap-serrat-bis-bizerte
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Cap Serrat und die Felsenküste
       path: chapters/02-cap-serrat-bis-bizerte/sections/01-ueberblick.md
+    - id: sec-02-02-les-fratelli-und-ras-ennghela
+      title: Les Fratelli und Ras Ennghela
+      path: chapters/02-cap-serrat-bis-bizerte/sections/02-les-fratelli-und-ras-ennghela.md
+    - id: sec-02-03-wasserstaende-und-verkehr-vor-bizerte
+      title: Wasserstände und Verkehr vor Bizerte
+      path: chapters/02-cap-serrat-bis-bizerte/sections/03-wasserstaende-und-verkehr-vor-bizerte.md
   - id: ch-03-bizerte
     title: Bizerte
     path: chapters/03-bizerte
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Hafengliederung und Zufahrt
       path: chapters/03-bizerte/sections/01-ueberblick.md
+    - id: sec-03-02-tiefen-und-verbindung-zum-see
+      title: Tiefen und Verbindung zum See
+      path: chapters/03-bizerte/sections/02-tiefen-und-verbindung-zum-see.md
+    - id: sec-03-03-betrieb-ankerplaetze-und-gefahren
+      title: Betrieb, Ankerplätze und Gefahren
+      path: chapters/03-bizerte/sections/03-betrieb-ankerplaetze-und-gefahren.md
   - id: ch-04-ghar-el-melh-und-der-golf-von-tunis
     title: Ghar el Melh und der Golf von Tunis
     path: chapters/04-ghar-el-melh-und-der-golf-von-tunis
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Cap Zebib, Cani und Cap Farina
       path: chapters/04-ghar-el-melh-und-der-golf-von-tunis/sections/01-ueberblick.md
+    - id: sec-04-02-lagune-von-ghar-el-melh-und-medjerda-delta
+      title: Lagune von Ghar el Melh und Medjerda-Delta
+      path: chapters/04-ghar-el-melh-und-der-golf-von-tunis/sections/02-lagune-von-ghar-el-melh-und-medjerda-delta.md
+    - id: sec-04-03-cap-gammarth-und-westlicher-golf
+      title: Cap Gammarth und westlicher Golf
+      path: chapters/04-ghar-el-melh-und-der-golf-von-tunis/sections/03-cap-gammarth-und-westlicher-golf.md
   - id: ch-05-tunis-la-goulette-und-sidi-bou-said
     title: Tunis, La Goulette und Sidi Bou Saïd
     path: chapters/05-tunis-la-goulette-und-sidi-bou-said
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Sidi Bou Saïd und Cap Carthage
       path: chapters/05-tunis-la-goulette-und-sidi-bou-said/sections/01-ueberblick.md
+    - id: sec-05-02-la-goulette-rades-und-der-kanal-nach-tunis
+      title: La Goulette, Radès und der Kanal nach Tunis
+      path: chapters/05-tunis-la-goulette-und-sidi-bou-said/sections/02-la-goulette-rades-und-der-kanal-nach-tunis.md
+    - id: sec-05-03-verkehr-reede-und-oertliche-beschraenkungen
+      title: Verkehr, Reede und örtliche Beschränkungen
+      path: chapters/05-tunis-la-goulette-und-sidi-bou-said/sections/03-verkehr-reede-und-oertliche-beschraenkungen.md
+    - id: sec-05-04-canal-de-tunis-und-die-inneren-hafenbecken
+      title: Canal de Tunis und die inneren Hafenbecken
+      path: chapters/05-tunis-la-goulette-und-sidi-bou-said/sections/04-canal-de-tunis-und-die-inneren-hafenbecken.md
+    - id: sec-05-05-tunis-wetterentwicklung-und-kanalbetrieb
+      title: 'Tunis: Wetterentwicklung und Kanalbetrieb'
+      path: chapters/05-tunis-la-goulette-und-sidi-bou-said/sections/05-tunis-wetterentwicklung-und-kanalbetrieb.md
 public:
   show: true
 style:
@@ -142,3 +178,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

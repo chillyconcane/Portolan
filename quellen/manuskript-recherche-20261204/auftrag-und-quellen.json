@@ -1,0 +1,20 @@
+{
+  "branch": "buch/revier-tunesien-und-libyen-tunesische-nordkueste",
+  "expected_head": "f609c69a9bbac641c7c9db1137e2bc56d5caaf46",
+  "source": "NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.27 und 8.1–8.11; gedruckte Seiten 137 und 139–144 / PDF-Seiten 146 und 148–153. Ergänzend OMMP und tunesisches Verkehrsministerium, Abruf 04.12.2026.",
+  "section_count": 17,
+  "manuscript_approval": false,
+  "writing_approval_changed": false,
+  "source_file_sha256": [
+    {
+      "file": "pub131-2025.pdf",
+      "pages": 521,
+      "sha256": "ab23256a81490e9dd4ccd883b829901fb8b06accaf90ab41a142f7a929f9eeaf"
+    },
+    {
+      "file": "pub132-2020.pdf",
+      "pages": 301,
+      "sha256": "aac71644e35de5e2b2f982d828e9b83254bd62be7c6edcbb44305f9645c3fff2"
+    }
+  ]
+}
