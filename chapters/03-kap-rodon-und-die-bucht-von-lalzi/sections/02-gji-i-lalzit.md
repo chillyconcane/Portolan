@@ -2,11 +2,11 @@
 id: sec-03-02-gji-i-lalzit
 number: '3.2'
 title: Gji i Lalzit
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.2 Gji i Lalzit

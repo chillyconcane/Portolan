@@ -12,9 +12,9 @@ Den Golf von Vlorë beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Gjiri i Vlorës | `revision` |
-| 6.2 | Vlorë | `revision` |
-| 6.3 | Warnungen der Vorlage | `revision` |
+| 6.1 | Gjiri i Vlorës | `approved` |
+| 6.2 | Vlorë | `approved` |
+| 6.3 | Warnungen der Vorlage | `approved` |
 
 ## Kapitelstatus
 

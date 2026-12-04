@@ -2,11 +2,11 @@
 id: sec-09-02-kep-i-kefali
 number: '9.2'
 title: Kep i Kefali
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 9.2 Kep i Kefali

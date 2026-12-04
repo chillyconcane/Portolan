@@ -2,11 +2,11 @@
 id: sec-02-01-drin-bucht
 number: '2.1'
 title: Drin-Bucht
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.1 Drin-Bucht

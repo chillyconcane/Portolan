@@ -2,11 +2,11 @@
 id: sec-08-04-rruge-e-bardhe
 number: '8.4'
 title: Rrugë e Bardhë
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 8.4 Rrugë e Bardhë

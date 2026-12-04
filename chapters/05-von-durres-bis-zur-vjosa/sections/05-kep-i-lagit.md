@@ -2,11 +2,11 @@
 id: sec-05-05-kep-i-lagit
 number: '5.5'
 title: Kep i Lagit
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.5 Kep i Lagit

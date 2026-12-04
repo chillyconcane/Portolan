@@ -12,9 +12,9 @@ Sarandë als südlichsten Hafen beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 9.1 | Überblick | `revision` |
-| 9.2 | Kep i Kefali | `revision` |
-| 9.3 | Gji i Sarandës | `revision` |
+| 9.1 | Überblick | `approved` |
+| 9.2 | Kep i Kefali | `approved` |
+| 9.3 | Gji i Sarandës | `approved` |
 
 ## Kapitelstatus
 

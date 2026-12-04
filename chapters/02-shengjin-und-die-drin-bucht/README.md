@@ -12,9 +12,9 @@ Den nördlichen Hafen Albaniens beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Drin-Bucht | `revision` |
-| 2.2 | Kep i Shëngjinit | `revision` |
-| 2.3 | Shëngjin | `revision` |
+| 2.1 | Drin-Bucht | `approved` |
+| 2.2 | Kep i Shëngjinit | `approved` |
+| 2.3 | Shëngjin | `approved` |
 
 ## Kapitelstatus
 
