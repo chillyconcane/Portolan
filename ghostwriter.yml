@@ -85,32 +85,44 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: 'Andros: Ostbuchten'
       path: chapters/01-andros/sections/01-ueberblick.md
+    - id: sec-01-02-gavrio-und-batsi
+      title: Gavrio und Batsi
+      path: chapters/01-andros/sections/02-gavrio-und-batsi.md
   - id: ch-02-tinos
     title: Tinos
     path: chapters/02-tinos
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Tinos und südliche Reeden
       path: chapters/02-tinos/sections/01-ueberblick.md
+    - id: sec-02-02-panormos-und-disvato
+      title: Panormos und Disvato
+      path: chapters/02-tinos/sections/02-panormos-und-disvato.md
   - id: ch-03-syros
     title: Syros
     path: chapters/03-syros
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Syros und Ermoupolis
       path: chapters/03-syros/sections/01-ueberblick.md
+    - id: sec-03-02-reeden-und-finikas
+      title: Reeden und Finikas
+      path: chapters/03-syros/sections/02-reeden-und-finikas.md
   - id: ch-04-mykonos-und-delos
     title: Mykonos und Delos
     path: chapters/04-mykonos-und-delos
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: 'Mykonos: westliche Hafenräume'
       path: chapters/04-mykonos-und-delos/sections/01-ueberblick.md
+    - id: sec-04-02-ornos-suedkueste-und-delos
+      title: Ornos, Südküste und Delos
+      path: chapters/04-mykonos-und-delos/sections/02-ornos-suedkueste-und-delos.md
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
@@ -135,3 +147,7 @@ sources:
     title: Für die Recherche verwendete Quellen
 public:
   show: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-suedaegaeis-noerdliche-kykladen",
+  "source_commit": "544d7e8ea95d36c68d9d15f60cdf74a86f9e0e10",
+  "title": "Nördliche Kykladen",
+  "title_short": "Nördliche Kykladen",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
