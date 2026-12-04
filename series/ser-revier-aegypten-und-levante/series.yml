@@ -1,0 +1,12 @@
+id: ser-revier-aegypten-und-levante
+title: Ägypten und Levante – Revierbände
+kind: standalone
+description: Zusätzliche Revierbände aus den Kapiteln von Ägypten und Levante. Originalband
+  buch/aegypten-und-levante bleibt unverändert.
+volumes:
+- buch/revier-aegypten-und-levante-grundlagen
+- buch/revier-aegypten-und-levante-aegyptens-nordkueste-sollum-bis-alexandria
+- buch/revier-aegypten-und-levante-nildelta-und-port-said
+- buch/revier-aegypten-und-levante-israel-und-die-kueste-vor-gaza
+- buch/revier-aegypten-und-levante-libanon
+- buch/revier-aegypten-und-levante-syrien
