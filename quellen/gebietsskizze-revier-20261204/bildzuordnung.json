@@ -1,0 +1,23 @@
+{
+  "key": "test-apulien",
+  "branch": "buch/test-apulien",
+  "title": "Apulien",
+  "bbox": [
+    15.6,
+    39.65,
+    18.65,
+    41.9
+  ],
+  "places": [
+    "Santa Maria di Leuca",
+    "Otranto",
+    "Brindisi",
+    "Bari",
+    "Manfredonia"
+  ],
+  "png_sha256": "70366b38387fd09c4012bd77e1da0b99a38efc66171c7c24558c6df90fcba8e1",
+  "status": "stored",
+  "path": "/home/oe6pld/Dokumente/ChatGPT/Portolan/test-skizzen-20261204/books/test-apulien",
+  "image_id": "ref-img-gebietsskizze-apulien",
+  "image_file": "reference-images/ref-img-gebietsskizze-apulien.png"
+}

@@ -1,0 +1,60 @@
+{
+  "branch": "buch/test-apulien",
+  "bbox": [
+    15.6,
+    39.65,
+    18.65,
+    41.9
+  ],
+  "place_matching_anchors": [
+    [
+      "Santa Maria di Leuca",
+      39.8,
+      18.35
+    ],
+    [
+      "Otranto",
+      40.15,
+      18.49
+    ],
+    [
+      "Brindisi",
+      40.63,
+      17.94
+    ],
+    [
+      "Bari",
+      41.13,
+      16.87
+    ],
+    [
+      "Manfredonia",
+      41.63,
+      15.92
+    ]
+  ],
+  "region_label_anchors": [
+    [
+      "Gargano",
+      16.0,
+      41.76
+    ],
+    [
+      "Apulien",
+      16.7,
+      41.1
+    ],
+    [
+      "Salento",
+      18.15,
+      40.3
+    ],
+    [
+      "Adria",
+      17.68,
+      41.31
+    ]
+  ],
+  "render_source": "chillyconcane/Portolan main:site/portolan-media/render.py mapdraw/save; adapted layout see render-study.py",
+  "png_sha256": "70366b38387fd09c4012bd77e1da0b99a38efc66171c7c24558c6df90fcba8e1"
+}
