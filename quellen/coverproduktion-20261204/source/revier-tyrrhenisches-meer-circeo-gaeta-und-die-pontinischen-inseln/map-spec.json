@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    12.7,
+    40.65,
+    13.85,
+    41.4
+  ],
+  "places": [
+    {
+      "label": "Capo Circeo",
+      "lat": 41.233333333333334,
+      "lon": 13.066666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "13.18, S. 306"
+    },
+    {
+      "label": "Palmarola",
+      "lat": 40.93333333333333,
+      "lon": 12.85,
+      "source": "src-nga-pub131-2025",
+      "locator": "13.19, S. 307"
+    },
+    {
+      "label": "Ponza",
+      "lat": 40.9,
+      "lon": 12.966666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "13.20, S. 307"
+    },
+    {
+      "label": "Ventotene",
+      "lat": 40.8,
+      "lon": 13.433333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "13.20, S. 307"
+    },
+    {
+      "label": "Gaeta",
+      "lat": 41.21666666666667,
+      "lon": 13.583333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "13.22, S. 307"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Capo Circeo",
+      "lat": 41.233333333333334,
+      "lon": 13.066666666666666,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Palmarola",
+      "lat": 40.93333333333333,
+      "lon": 12.85,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Ponza",
+      "lat": 40.9,
+      "lon": 12.966666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Ventotene",
+      "lat": 40.8,
+      "lon": 13.433333333333334,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Gaeta",
+      "lat": 41.21666666666667,
+      "lon": 13.583333333333334,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}

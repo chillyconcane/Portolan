@@ -1,23 +1,11 @@
 # Kapitel 1 – San Felice Circeo und Terracina
 
-## Kurzbeschreibung
-
-Häfen am Fuß des Monte Circeo.
-
-## Ziel des Kapitels
-
-San Felice Circeo und Terracina so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
+| 1.1 | Circeo und Terracina | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

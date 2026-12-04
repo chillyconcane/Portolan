@@ -1,0 +1,148 @@
+{
+  "branch": "buch/revier-tyrrhenisches-meer-circeo-gaeta-und-die-pontinischen-inseln",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 306–309; PDF-Seiten 313–316.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-san-felice-circeo-und-terracina",
+      "sections": [
+        {
+          "title": "Circeo und Terracina",
+          "manuscript": "Capo Circeo bildet den südwestlichen Rand eines markanten Bergvorsprungs, der über eine niedrige Ebene mit dem Festland verbunden ist. Von Nordwesten erscheint er wie eine hohe spitze Insel. Nördlich schließt die niedrige, gleichförmige Sandküste mit schmalen küstennahen Seen an. Die ausgewertete NGA-Passage beschreibt San Felice nicht mit eigenen Hafentiefen. Terracina besitzt einen Kleinfahrzeughafen an einer flachen Kanalmündung. Die NGA begrenzt ihn auf weniger als 50 m Länge und höchstens 2,7 m Tiefgang; östlich der Einfahrt nennt sie 5–15 m über Sand mit gutem Halt außerhalb der Verbotsfläche. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 13.18, 13.21, S. 306–307]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-ponza-und-palmarola",
+      "sections": [
+        {
+          "title": "Ponza und Palmarola",
+          "manuscript": "Die nordwestliche Gruppe der Pontinischen Inseln besteht aus Palmarola, Ponza und Zannone. Palmarolas hohe unregelmäßige Küste bietet laut NGA nur in Cala del Porto einen Ankerplatz: 8–9 m über Sand bei ablandigem Wind. Ponza ist hoch, zerklüftet und unregelmäßig. Sein Hafen liegt südlich der Cala di Ponza und besitzt laut Vorlage 2,6–6 m. Für die äußere Reede werden 10–22 m über Schlamm genannt, für kleinere Fahrzeuge nahe Punta Torrione 4–7 m. Nach schweren Stürmen kann der gewöhnlich schwache Strom in den Inselpassagen kräftig werden. Erdrutschgefährdete Küstenabschnitte besitzen Sperrflächen. [@src-nga-pub131-2025, Abschn. 13.19–13.20, S. 306–307]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-ventotene-und-santo-stefano",
+      "sections": [
+        {
+          "title": "Ventotene und Santo Stefano",
+          "manuscript": "Ventotene und das östlich anschließende Santo Stefano bilden die südöstliche Inselgruppe und sind Reste eines alten Vulkankraters. Der kleine Fährhafen Ventotenes liegt vor dem Ort an der Nordostseite; eine auffällige gelbe Burg steht am Südende des Orts. Santo Stefano trägt ein großes gelbes Gebäude. Die NGA verzeichnet um beide Inseln Naturreservatsflächen und warnt vor möglichen Küstenabbrüchen an Ventotene. Eigene belastbare Hafentiefen nennt diese Passage nicht. [@src-nga-pub131-2025, Abschn. 13.19–13.20, S. 306–307]\n\nDie Schutzgebietsverwaltung veröffentlicht für 2025 ein ergänzendes Reglement mit nach Aktivität und Fahrzeugklasse unterschiedenen Berechtigungen. Die amtliche Besucherinformation trennt die nicht frei zugängliche Zone A von den weiter gefassten Zonen B und C; Ankern ist dort an geeignete inerte Böden und die jeweiligen Genehmigungsregeln gebunden. Vor der Liegeplatzwahl sind Zone und Berechtigung zu prüfen. [@src-amp-ventotene-2025]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-gaeta-und-formia",
+      "sections": [
+        {
+          "title": "Gaeta, Formia und die große Reede",
+          "manuscript": "Gaeta liegt an der Westseite des Golfs unter einem markanten Vorsprung; Formia besitzt zwei kleine Häfen am nordwestlichen Reederand. Im Winter können plötzlich einsetzende Nordböen heftig werden. Der Garigliano aus Nordost bis Ostnordost erschwert Manöver, Südost- bis Südsüdwestwind erzeugt starke Brandung besonders vor Porto Salvo. Die Reedezufahrt ist tief und frei von abgesetzten Gefahren, die Uferbereiche enthalten jedoch Muschelkulturen, Kabel und Leitungen. [@src-nga-pub131-2025, Abschn. 13.22, S. 307–309]"
+        },
+        {
+          "title": "Reedeplätze und Schutzflächen",
+          "manuscript": "Die NGA unterscheidet zugewiesene Ankerplätze für Tanker, andere Handelsschiffe sowie Fahrzeuge für Formia und Gaeta. Vor Formia beschreibt sie 12–14 m über Schlamm mit gutem Halt, aber nur bei gutem Wetter und ablandigem Wind. Ein gefährliches Wrack liegt nahe einem der Formia-Ankerplätze. Die Südseite des Monte Orlando ist Meeresschutzgebiet. Küstenabbrüche können zusätzliche kleinräumige Sperrflächen erfordern. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 13.22, S. 309]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-amp-ventotene-2025",
+      "type": "webpage",
+      "title": "Disciplinare integrativo Ventotene 2025",
+      "author": [
+        {
+          "literal": "Area Marina Protetta Isole di Ventotene e Santo Stefano"
+        }
+      ],
+      "URL": "https://www.riservaventotene.it/pdf/Disciplinare_integrativo_Ventotene_2025.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Stand 2025, abgerufen 04.12.2026; Zonen und Ankerberechtigungen."
+    }
+  ],
+  "map": {
+    "bbox": [
+      12.7,
+      40.65,
+      13.85,
+      41.4
+    ],
+    "places": [
+      {
+        "label": "Capo Circeo",
+        "lat": 41.233333333333334,
+        "lon": 13.066666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "13.18, S. 306"
+      },
+      {
+        "label": "Palmarola",
+        "lat": 40.93333333333333,
+        "lon": 12.85,
+        "source": "src-nga-pub131-2025",
+        "locator": "13.19, S. 307"
+      },
+      {
+        "label": "Ponza",
+        "lat": 40.9,
+        "lon": 12.966666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "13.20, S. 307"
+      },
+      {
+        "label": "Ventotene",
+        "lat": 40.8,
+        "lon": 13.433333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "13.20, S. 307"
+      },
+      {
+        "label": "Gaeta",
+        "lat": 41.21666666666667,
+        "lon": 13.583333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "13.22, S. 307"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Capo Circeo",
+        "lat": 41.233333333333334,
+        "lon": 13.066666666666666,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Palmarola",
+        "lat": 40.93333333333333,
+        "lon": 12.85,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Ponza",
+        "lat": 40.9,
+        "lon": 12.966666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Ventotene",
+        "lat": 40.8,
+        "lon": 13.433333333333334,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Gaeta",
+        "lat": 41.21666666666667,
+        "lon": 13.583333333333334,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+  },
+  "cover_back": "Zwischen dem markanten Circeo-Vorsprung und Gaeta liegt ein Küstenbogen mit Terracina und den vorgelagerten Pontinischen Inseln. Ponza, Palmarola und Zannone bilden die nordwestliche Gruppe; Ventotene und Santo Stefano liegen als eigenes Paar weiter südöstlich vor dem Festland.\n\nFelsige Inselküsten, kleine Hafenbecken und offene Reeden verlangen unterschiedliche Ansteuerungen. Nach Stürmen verstärkt sich der Strom in den Inselpassagen. Palmarolas westlicher Ankerplatz, Ponzas östliche Hafenbucht und Ventotenes kleiner Fährhafen bieten keine unter allen Windrichtungen gleichwertigen Möglichkeiten zum Schutz oder längeren Aufenthalt.\n\nGaetas große Reede und Formias kleine Häfen liegen unter hohen Küstenvorsprüngen. Winterliche Böen, Südbrandung und zugewiesene Ankerbereiche bestimmen ihre Nutzung. In den Inseln ergänzen Naturreservate und Küstenabbrüche die nautischen Grenzen; erlaubter Aufenthalt und hydrographisch möglicher Liegeplatz sind deshalb jeweils getrennt zu prüfen."
+}
