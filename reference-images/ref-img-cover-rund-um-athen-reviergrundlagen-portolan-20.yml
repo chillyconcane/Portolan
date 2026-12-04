@@ -1,0 +1,17 @@
+id: ref-img-cover-rund-um-athen-reviergrundlagen-portolan-20
+file: ref-img-cover-rund-um-athen-reviergrundlagen-portolan-20.png
+caption: Cover Rund um Athen – Reviergrundlagen – Portolan 20261204
+description: Vollständiger Gestaltungsentwurf mit Vorderseite, Rücken und Rückseite im Ordner cover/. Noch nicht als Buchbild freigegeben.
+purpose: Cover dieses Bands; vollständige bearbeitbare Umschlagdateien unter cover/.
+roles:
+- book_image
+status: approved
+origin: own
+license: Portolan-Gestaltung mit DejaVu-Schriften und bestätigtem Logo. Kartendaten © OpenStreetMap-Mitwirkende, ODbL 1.0; genaue Quellen und Stand im Quellenordner.
+consent: ''
+created_at: '2026-12-04T20:40:16+00:00'
+links:
+- kind: project
+  id: buch/revier-rund-um-athen-grundlagen
+width_px: 1080
+height_px: 1620

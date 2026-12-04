@@ -1,0 +1,19 @@
+{
+  "book_branch": "buch/revier-rund-um-athen-grundlagen",
+  "source_commit": "19709a4d33f21f78767f8469e5f300697876df76",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "reference_image_id": "ref-img-cover-rund-um-athen-reviergrundlagen-portolan-20",
+  "status": "image_approved",
+  "image_approved": true,
+  "print_ready": false,
+  "spine_width": "illustrative_only",
+  "approval": {
+    "by": "chillyconcane",
+    "basis": "verified_repository_owner",
+    "source": "Ausdrückliche Bildfreigabe im Chat",
+    "commit": "2aa36382e58e338d8b54f6b6b5ad2eec4cad1083"
+  }
+}
