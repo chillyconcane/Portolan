@@ -194,7 +194,7 @@ structure:
       title: Wracks, Leitungen und Kabel
       path: chapters/06-sperr-und-schutzgebiete/sections/05-wracks-leitungen-und-kabel.md
 public:
-  show: false
+  show: true
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
