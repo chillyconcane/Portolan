@@ -1,0 +1,47 @@
+{
+  "bbox": [
+    25.35,
+    38.05,
+    26.4,
+    38.75
+  ],
+  "places": [
+    {
+      "label": "Chios",
+      "lat": 38.36666666666667,
+      "lon": 26.133333333333333,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "19.13, S.282"
+    },
+    {
+      "label": "Oinousses",
+      "lat": 38.516666666666666,
+      "lon": 26.25,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "19.17, S.283"
+    },
+    {
+      "label": "Volissos",
+      "lat": 38.46666666666667,
+      "lon": 25.916666666666668,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "19.11, S.282"
+    },
+    {
+      "label": "Kap Mesta",
+      "lat": 38.25,
+      "lon": 25.866666666666667,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "19.10, S.282; Kap, nicht Hafenposition"
+    },
+    {
+      "label": "Psara",
+      "lat": 38.583333333333336,
+      "lon": 25.583333333333332,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "19.15, S.283"
+    }
+  ],
+  "labels": [],
+  "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+}
