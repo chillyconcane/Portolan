@@ -85,7 +85,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Golf von Palmas
       path: chapters/01-golf-von-palmas/sections/01-ueberblick.md
   - id: ch-02-sant-antioco-und-calasetta
     title: Sant'Antioco und Calasetta
@@ -93,7 +93,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Sant’Antioco und Calasetta
       path: chapters/02-sant-antioco-und-calasetta/sections/01-ueberblick.md
   - id: ch-03-carloforte-und-san-pietro
     title: Carloforte und San Pietro
@@ -101,7 +101,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Carloforte und San Pietro
       path: chapters/03-carloforte-und-san-pietro/sections/01-ueberblick.md
   - id: ch-04-von-portoscuso-bis-capo-pecora
     title: Von Portoscuso bis Capo Pecora
@@ -109,7 +109,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Portoscuso, Portovesme und Pecora
       path: chapters/04-von-portoscuso-bis-capo-pecora/sections/01-ueberblick.md
 public:
   show: true
@@ -131,3 +131,7 @@ style:
 ai_disclosure:
   mode: functions
   placement: imprint
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

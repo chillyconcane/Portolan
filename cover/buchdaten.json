@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-sardinien-sant-antioco-und-san-pietro",
+  "source_commit": "fa06b7c859303780d1febc3d18de92869e9733ef",
+  "title": "Sant'Antioco und San Pietro",
+  "title_short": "Sant'Antioco und San Pietro",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
