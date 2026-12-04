@@ -4,7 +4,7 @@ project:
   title_short: "Sardinien"          # Kurztitel für Badge, Listen und Auflagen-Namen
   working_title: "Sardinien und La Maddalena"
   subtitle: ""
-  author: "CyberLefl325"
+  author: ""
   language: "de"
   translations_planned: [en, it]   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
   description_short: "Ein Revierführer für Skipper, die einen Törn rund um Sardinien selbst planen: die Straße von Bonifacio und der La-Maddalena-Archipel, die Costa Smeralda, die Ost-, Süd- und Westküste mit den vorgelagerten Inseln bis zur Asinara, außerdem Wind, Wetter und Strömung, mit nachgeprüften und belegten Angaben."   # ein Satz
