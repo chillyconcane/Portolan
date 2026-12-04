@@ -1,23 +1,12 @@
 # Kapitel 1 – Tarragona
 
-## Kurzbeschreibung
-
-Hafen, Marina und Ansteuerung.
-
-## Ziel des Kapitels
-
-Tarragona so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
+| 1.1 | Tarragona: Hafen und Witterung | `revision` |
+| 1.2 | Molen, Wirbel und Reedezuweisung | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
