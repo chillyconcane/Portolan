@@ -1,0 +1,19 @@
+{
+  "book_branch": "buch/revier-marokko-und-algerien-grundlagen",
+  "source_commit": "f918d4ea03751aab85a854ad23857184775fc725",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "reference_image_id": "ref-img-cover-marokko-und-algerien-reviergrundlagen-port",
+  "status": "image_approved",
+  "image_approved": true,
+  "print_ready": false,
+  "spine_width": "illustrative_only",
+  "approval": {
+    "by": "chillyconcane",
+    "basis": "verified_repository_owner",
+    "source": "Ausdrückliche Bildfreigabe im Chat",
+    "commit": "56618f7bc6e2e814c86645522950ef2f7bf5a1d1"
+  }
+}
