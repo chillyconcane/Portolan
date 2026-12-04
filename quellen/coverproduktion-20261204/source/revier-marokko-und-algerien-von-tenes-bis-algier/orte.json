@@ -1,0 +1,75 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Ténès",
+      "point": {
+        "lat": 36.53333333333333,
+        "lon": 1.3166666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "6.18, S. 117 / PDF 126"
+    },
+    {
+      "label": "Cherchell",
+      "point": {
+        "lat": 36.61666666666667,
+        "lon": 2.183333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "6.21, S. 118 / PDF 127"
+    },
+    {
+      "label": "Tipasa",
+      "point": {
+        "lat": 36.6,
+        "lon": 2.45
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "6.23, S. 119 / PDF 128"
+    },
+    {
+      "label": "Sidi Fredj",
+      "point": {
+        "lat": 36.766666666666666,
+        "lon": 2.85
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "6.24, S. 119 / PDF 128"
+    },
+    {
+      "label": "Algier",
+      "point": {
+        "lat": 36.766666666666666,
+        "lon": 3.066666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "6.26, S. 120 / PDF 129"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+  "sources": [
+    {
+      "id": "src-alger-west",
+      "type": "webpage",
+      "title": "Port d’Alger – Présentation",
+      "author": [
+        {
+          "literal": "Entreprise Portuaire d’Alger"
+        }
+      ],
+      "URL": "https://www.portalger.dz/about",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    }
+  ],
+  "primary_nautical_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.18–6.26, gedruckte S. 117–122, PDF-S. 126–131. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln."
+}

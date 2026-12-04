@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    1.15,
+    36.4,
+    3.35,
+    36.98
+  ],
+  "places": [
+    {
+      "label": "Ténès",
+      "lat": 36.53333333333333,
+      "lon": 1.3166666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "6.18, S. 117 / PDF 126"
+    },
+    {
+      "label": "Cherchell",
+      "lat": 36.61666666666667,
+      "lon": 2.183333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "6.21, S. 118 / PDF 127"
+    },
+    {
+      "label": "Tipasa",
+      "lat": 36.6,
+      "lon": 2.45,
+      "source": "src-nga-pub131-2025",
+      "locator": "6.23, S. 119 / PDF 128"
+    },
+    {
+      "label": "Sidi Fredj",
+      "lat": 36.766666666666666,
+      "lon": 2.85,
+      "source": "src-nga-pub131-2025",
+      "locator": "6.24, S. 119 / PDF 128"
+    },
+    {
+      "label": "Algier",
+      "lat": 36.766666666666666,
+      "lon": 3.066666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "6.26, S. 120 / PDF 129"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Ténès",
+      "lon": 1.3166666666666667,
+      "lat": 36.53333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Cherchell",
+      "lon": 2.183333333333333,
+      "lat": 36.61666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Tipasa",
+      "lon": 2.45,
+      "lat": 36.6,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Sidi Fredj",
+      "lon": 2.85,
+      "lat": 36.766666666666666,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Algier",
+      "lon": 3.066666666666667,
+      "lat": 36.766666666666666,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+}

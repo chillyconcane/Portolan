@@ -85,32 +85,44 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Ténès und der abgesetzte Wellenbrecher
       path: chapters/01-tenes/sections/01-ueberblick.md
+    - id: sec-01-02-reede-und-cap-tenes
+      title: Reede und Cap Ténès
+      path: chapters/01-tenes/sections/02-reede-und-cap-tenes.md
   - id: ch-02-cherchell-und-tipasa
     title: Cherchell und Tipasa
     path: chapters/02-cherchell-und-tipasa
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Cherchell und seine exponierte Reede
       path: chapters/02-cherchell-und-tipasa/sections/01-ueberblick.md
+    - id: sec-02-02-chenoua-und-tipasa
+      title: Chenoua und Tipasa
+      path: chapters/02-cherchell-und-tipasa/sections/02-chenoua-und-tipasa.md
   - id: ch-03-sidi-fredj
     title: Sidi Fredj
     path: chapters/03-sidi-fredj
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Sidi Fredj und die Nachbarhäfen
       path: chapters/03-sidi-fredj/sections/01-ueberblick.md
+    - id: sec-03-02-pointe-pescade-und-windstrom
+      title: Pointe Pescade und Windstrom
+      path: chapters/03-sidi-fredj/sections/02-pointe-pescade-und-windstrom.md
   - id: ch-04-algier
     title: Algier
     path: chapters/04-algier
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Bucht und Hafenbecken
       path: chapters/04-algier/sections/01-ueberblick.md
+    - id: sec-04-02-wasserstand-reeden-und-verkehr
+      title: Wasserstand, Reeden und Verkehr
+      path: chapters/04-algier/sections/02-wasserstand-reeden-und-verkehr.md
 public:
   show: true
 style:
@@ -134,3 +146,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
