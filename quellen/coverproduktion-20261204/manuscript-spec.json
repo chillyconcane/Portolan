@@ -1,0 +1,143 @@
+{
+  "branch": "buch/revier-tyrrhenisches-meer-kalabrische-seite-der-strasse-von-messina",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 336, 339–342; PDF-Seiten 343, 346–349.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-scilla",
+      "sections": [
+        {
+          "title": "Scilla und die Reeden am Nordeingang",
+          "manuscript": "Scilla steht an einem 72 m hohen Felsvorsprung unter einer markanten Burg. Eine kleine nach Nordosten reichende Mole bietet Fischereifahrzeugen und Kleinfahrzeugen Schutz. Vor Marina Grande nennt die NGA 9 m über gut haltendem Sand, doch ist der Platz dem starken Strom der Meerenge und auflandigem Wind ausgesetzt. Östlich der Burg werden 27–29 m genannt. Vor Chianalea ist der Grund mit großen Blöcken und dichtem Seegras bedeckt; Ankern wird dort nicht empfohlen. Capo Paci markiert den kalabrischen Rand des nördlichen Meerengeeingangs. [@src-nga-pub131-2025, Abschn. 13.76, S. 336]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-villa-san-giovanni-und-reggio-calabria",
+      "sections": [
+        {
+          "title": "Villa San Giovanni",
+          "manuscript": "Villa San Giovanni ist ein großer Fährhafen mit engen Manöverflächen. Zufahrten und Fähranlagen müssen freibleiben. Die NGA nennt 6,7 m Baggertiefe im Fährbecken und durchschnittlich 5,2 m an den Fährliegeplätzen, warnt zugleich vor Versandung. Nordwestwind kann das Einlaufen und Verbleiben gefährlich machen. Südsetzender Meerenge-Strom kann gegen die Mole und in das Becken drücken. Ankern vor dem Hafen wird wegen starken Stroms und schlecht haltenden Felsgrunds abgeraten. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 13.79, S. 339]"
+        },
+        {
+          "title": "Reggio Calabria und Pentimele",
+          "manuscript": "Reggio besitzt einen durch Westmole und Wellenbrecher geschützten Hafen mit Handels-, Fähr- und Yachtbereichen. Vor der Einfahrt kann der Strom bis 5 kn erreichen; in Verbindung mit Südwestwind erschwert er die Ansteuerung. Die NGA nennt außerdem gelegentliche rasche Wasserstandsänderungen bis etwa 1 m. Nördlich liegt die Reede Pentimele auf 46–49 m etwa 400 m vor dem Ufer, mit gutem Halt und vergleichsweise schwächerem Strom. Die Hafenvorschriften verbieten laut Vorlage Stoppen und Ankern innerhalb von 0,5 sm vor der Einfahrt. [@src-nga-pub131-2025, Abschn. 13.81, S. 339–341]\n\nFür Villa San Giovanni, Reggio und Saline ist die Autorità di Sistema Portuale dello Stretto die aktuelle gemeinsame Hafenbehörde. Ihre veröffentlichten Hafeninformationen ergänzen die NGA; die Fähreinrichtungen sind keine frei verfügbaren Yachtliegeplätze. [@src-adsp-stretto]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-von-capo-dell-armi-bis-capo-spartivento",
+      "sections": [
+        {
+          "title": "Capo dell’Armi, Bova und Spartivento",
+          "manuscript": "Capo dell’Armi erhebt sich als kahles weißliches Kliff unmittelbar aus dem Meer. Östlich liegen Saline Ioniche und der durch Wellenbrecher geschützte Industriehafen mit einer in der NGA genannten Marina. Die historischen Baggertiefen von 12 m im Wendebecken und 8 m im Hafenbecken sind keine Bestätigung seines heutigen Zugangs. Vor Bova Marina nennt die Quelle 29 m für größere beziehungsweise 6–7 m für kleine Fahrzeuge und guten Schutz bei Nordwind. Bei Torre Mozza reichen Felsbänke mit nur 0,5 m bis 0,3 sm hinaus. [@src-nga-pub131-2025, Abschn. 13.83–13.85, S. 341–342]"
+        },
+        {
+          "title": "Spartivento und die südliche Küstenreede",
+          "manuscript": "Capo Spartivento ist an weißlichen, dünenartig wirkenden Geländespornflächen erkennbar. Wegen felsiger Stellen verlangt die NGA mindestens 0,5 sm Abstand vom Kap. Westlich davon beschreibt sie zwischen Torre Mozza und Punta di Spropoli Nordwindschutz auf 10 m rund 500 m vor dem Ufer oder 15–20 m weiter außen. Der Strand wächst seewärts; zusätzlich bestehen Wracks und eine kreisförmige Sperrfläche südlich Torre Mozza. Diese Tiefen und Gefahrenangaben entsprechen Juli 2025. [@src-nga-pub131-2025, Abschn. 13.85, S. 342]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-adsp-stretto",
+      "type": "webpage",
+      "title": "Autorità di Sistema Portuale dello Stretto – porti",
+      "author": [
+        {
+          "literal": "Autorità di Sistema Portuale dello Stretto"
+        }
+      ],
+      "URL": "https://adspstretto.it/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Zuständigkeit für Messina, Milazzo, Tremestieri, Villa San Giovanni, Reggio Calabria und Saline; abgerufen 04.12.2026."
+    }
+  ],
+  "map": {
+    "bbox": [
+      15.5,
+      37.8,
+      16.2,
+      38.35
+    ],
+    "places": [
+      {
+        "label": "Scilla",
+        "lat": 38.25,
+        "lon": 15.716666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "13.76, S. 336"
+      },
+      {
+        "label": "Villa San Giovanni",
+        "lat": 38.21666666666667,
+        "lon": 15.633333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "13.79, S. 339"
+      },
+      {
+        "label": "Reggio Calabria",
+        "lat": 38.11666666666667,
+        "lon": 15.65,
+        "source": "src-nga-pub131-2025",
+        "locator": "13.81, S. 339"
+      },
+      {
+        "label": "Capo dell’Armi",
+        "lat": 37.95,
+        "lon": 15.683333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "13.83, S. 341"
+      },
+      {
+        "label": "Capo Spartivento",
+        "lat": 37.916666666666664,
+        "lon": 16.066666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "13.85, S. 342"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Scilla",
+        "lat": 38.25,
+        "lon": 15.716666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Villa San Giovanni",
+        "lat": 38.21666666666667,
+        "lon": 15.633333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Reggio Calabria",
+        "lat": 38.11666666666667,
+        "lon": 15.65,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Capo dell’Armi",
+        "lat": 37.95,
+        "lon": 15.683333333333334,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Capo Spartivento",
+        "lat": 37.916666666666664,
+        "lon": 16.066666666666666,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+  },
+  "cover_back": "Kalabriens Seite der Straße von Messina reicht von Scilla und Punta Pezzo über Villa San Giovanni und Reggio bis Pellaro. Südlich schließen Capo dell’Armi, Bova Marina und Capo Spartivento an. Hohe Gebirgshänge, Flussbetten und schmale Küstenstreifen bestimmen den Verlauf.\n\nStarke Strömungen, Wirbel und dicht querender Fährverkehr prägen die Meerenge. Scillas Reeden und Villas enger Fährhafen bieten nur eingeschränkte Möglichkeiten bei auflandigem Wind. Reggios geschütztes Hafenbecken unterscheidet sich von der tiefen Reede Pentimele, in der der Strom gewöhnlich weniger heftig wirkt.\n\nÖstlich Capo dell’Armi verändert sich die Exposition zur offenen Südküste. Bova und die Reeden vor Spartivento können Nordwindschutz bieten, doch Felsbänke, Wracks und Küstenablagerungen begrenzen die Annäherung. Die Verbindung von Wind, Strom und örtlichem Grund bleibt entlang dieser gesamten Übergangsstrecke entscheidend."
+}
