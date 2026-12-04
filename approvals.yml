@@ -434,9 +434,9 @@ entries:
   commit: 461eac3f7ced2d934faa4aeb4eb73146bc04c32f
   note: content_sha256=f6ab8da5711bc3789a7440285503db274880296347308db729cc7dd787779044
 - kind: image
-  id: ref-img-cover-albanien-portolan-20261204
+  id: img-cover-20261204
   action: granted
   at: '2026-12-04T21:06:13.183346+00:00'
   by: ploeffler
   commit: e2233869e644c2ea5c7f47cd25fe2f66d46ae974
-  note: 'Ausdrückliche Bildfreigabe im Chat: bilder freigeben und übernehmen. Vollständiger Umschlag; keine Druckfreigabe.'
+  note: 'Ausdrückliche Bildfreigabe im Chat: bilder freigeben und übernehmen. Vollständiger Umschlag; keine Druckfreigabe. Referenzbild-ID: ref-img-cover-albanien-portolan-20261204'
