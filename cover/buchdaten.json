@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-ionisches-meer-golf-von-patras",
+  "source_commit": "3efb47f9eb3ff365e8fba02019f8834e094004f7",
+  "title": "Golf von Patras",
+  "title_short": "Golf von Patras",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

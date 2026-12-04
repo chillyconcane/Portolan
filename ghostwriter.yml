@@ -85,24 +85,33 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Lagune und Zugang von Mesolongi
       path: chapters/01-mesolongi/sections/01-ueberblick.md
+    - id: sec-01-02-tourlis-und-aeussere-warteflaechen
+      title: Tourlis und äußere Warteflächen
+      path: chapters/01-mesolongi/sections/02-tourlis-und-aeussere-warteflaechen.md
   - id: ch-02-patras
     title: Patras
     path: chapters/02-patras
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: 'Patras: Hafenräume'
       path: chapters/02-patras/sections/01-ueberblick.md
+    - id: sec-02-02-wetter-strom-und-reede
+      title: Wetter, Strom und Reede
+      path: chapters/02-patras/sections/02-wetter-strom-und-reede.md
   - id: ch-03-die-meerenge-von-rio-antirrio
     title: Die Meerenge von Rio-Antirrio
     path: chapters/03-die-meerenge-von-rio-antirrio
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: 'Rio–Antirrio: Strom und Brücke'
       path: chapters/03-die-meerenge-von-rio-antirrio/sections/01-ueberblick.md
+    - id: sec-03-02-verkehrsregelung-und-faehren
+      title: Verkehrsregelung und Fähren
+      path: chapters/03-die-meerenge-von-rio-antirrio/sections/02-verkehrsregelung-und-faehren.md
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
@@ -127,3 +136,7 @@ sources:
     title: Für die Recherche verwendete Quellen
 public:
   show: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

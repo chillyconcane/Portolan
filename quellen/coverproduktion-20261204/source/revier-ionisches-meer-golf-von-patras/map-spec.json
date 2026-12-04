@@ -1,0 +1,47 @@
+{
+  "bbox": [
+    21,
+    38.05,
+    21.9,
+    38.48
+  ],
+  "places": [
+    {
+      "label": "Mesolongi",
+      "lat": 38.36666666666667,
+      "lon": 21.416666666666668,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "7.20, S.126"
+    },
+    {
+      "label": "Patras",
+      "lat": 38.25,
+      "lon": 21.733333333333334,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "7.18, S.125"
+    },
+    {
+      "label": "Rio",
+      "lat": 38.31666666666667,
+      "lon": 21.783333333333335,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "7.17, S.125"
+    },
+    {
+      "label": "Antirrio",
+      "lat": 38.333333333333336,
+      "lon": 21.766666666666666,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "7.20, S.126"
+    },
+    {
+      "label": "Oxia",
+      "lat": 38.28333333333333,
+      "lon": 21.1,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "7.19, S.126"
+    }
+  ],
+  "labels": [],
+  "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+}

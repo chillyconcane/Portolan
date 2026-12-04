@@ -1,23 +1,12 @@
 # Kapitel 3 – Die Meerenge von Rio-Antirrio
 
-## Kurzbeschreibung
-
-Durchfahrt unter der Brücke, Meldepflicht und Verkehrsregelung.
-
-## Ziel des Kapitels
-
-Die Meerenge von Rio-Antirrio so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
+| 3.1 | Rio–Antirrio: Strom und Brücke | `revision` |
+| 3.2 | Verkehrsregelung und Fähren | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
