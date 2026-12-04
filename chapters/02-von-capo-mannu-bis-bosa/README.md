@@ -1,23 +1,11 @@
 # Kapitel 2 – Von Capo Mannu bis Bosa
 
-## Kurzbeschreibung
-
-Die offene Küste zwischen Oristano und Bosa.
-
-## Ziel des Kapitels
-
-Von Capo Mannu bis Bosa so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `revision` |
+| 2.1 | San Marco, Mannu und die offene Küste | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

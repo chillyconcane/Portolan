@@ -1,23 +1,11 @@
 # Kapitel 3 – Bosa
 
-## Kurzbeschreibung
-
-Bosa Marina und die Flussmündung.
-
-## Ziel des Kapitels
-
-Bosa so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
+| 3.1 | Bosa und die Temo-Mündung | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

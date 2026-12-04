@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-sardinien-westkueste-oristano-bis-capo-caccia",
+  "source_commit": "b5e093977d962a485f90d941c16fd8a3edfb3970",
+  "title": "Westküste – Oristano bis Capo Caccia",
+  "title_short": "Westküste – Oristano bis Capo Caccia",
+  "subtitle": "Oristano bis Capo Caccia",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

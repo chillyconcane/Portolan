@@ -85,7 +85,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Oristano und der Handelshafen
       path: chapters/01-golf-von-oristano/sections/01-ueberblick.md
   - id: ch-02-von-capo-mannu-bis-bosa
     title: Von Capo Mannu bis Bosa
@@ -93,7 +93,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: San Marco, Mannu und die offene Küste
       path: chapters/02-von-capo-mannu-bis-bosa/sections/01-ueberblick.md
   - id: ch-03-bosa
     title: Bosa
@@ -101,7 +101,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Bosa und die Temo-Mündung
       path: chapters/03-bosa/sections/01-ueberblick.md
   - id: ch-04-alghero
     title: Alghero
@@ -109,7 +109,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Alghero und seine westoffene Reede
       path: chapters/04-alghero/sections/01-ueberblick.md
   - id: ch-05-capo-caccia-und-porto-conte
     title: Capo Caccia und Porto Conte
@@ -117,7 +117,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Porto Conte und Capo Caccia
       path: chapters/05-capo-caccia-und-porto-conte/sections/01-ueberblick.md
 public:
   show: true
@@ -139,3 +139,7 @@ style:
 ai_disclosure:
   mode: functions
   placement: imprint
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
