@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-suedaegaeis-suedkykladen",
+  "source_commit": "c38c62a03605f83966ff37785176fbf238734c2d",
+  "title": "Südkykladen",
+  "title_short": "Südkykladen",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

@@ -1,0 +1,125 @@
+{
+  "branch": "buch/revier-suedaegaeis-suedkykladen",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.14.13–14.18; gedruckte S.224–226, PDF-S.217–219.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-folegandros-und-sikinos",
+      "sections": [
+        {
+          "title": "Folegandros und seine Inselpassagen",
+          "manuscript": "Folegandros besteht aus zwei durch einen schmalen Hals verbundenen hohen Inselteilen. Vathi an der Südwestseite ist nach Südwest offen und wird als Schutz bei Nord- und Ostwind genutzt. Die NGA nennt 15 m Sand und Bewuchs, dazwischen zum Ufer jedoch ein 3,5-m-Riff. Karavostasi im Südosten besitzt einen Kleinfahrzeughafen und 12 m in der Buchtenmitte. Inselchen mit flachen Rändern begleiten beide Seiten seiner Anfahrt. [@src-nga-pub132-2020-stand2024, Abschn. 14.16, S. 225]"
+        },
+        {
+          "title": "Sikinos und Zwischeninseln",
+          "manuscript": "Zwischen Folegandros und Sikinos liegen Adelfia, Kardiotissa, Kalogeros und mehrere Untiefen. Eine 4,5-m-Stelle liegt nordwestlich der westlichen Adelfia-Insel, eine 6,7-m-Stelle westlich Kalogeros. Sikinos selbst ist felsig und kahl; Skala an der Südostseite besitzt einen kleinen Hafen und eine beschriebene 6-m-Ankerstelle im Zentrum. Die Straße nach Ios ist dagegen rund 3 sm breit, tief und frei. [@src-nga-pub132-2020-stand2024, Abschn. 14.16–14.17, S. 225]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-ios",
+      "sections": [
+        {
+          "title": "Ios: Hafenbucht und Süden",
+          "manuscript": "Ios ist bergig, mit teils fruchtbaren Tälern. Der Hafen liegt an der Ostseite der nordwestlichen Ios-Bucht; an den Kais nennt die NGA 2–6 m, innen 10–20 m als ortskundig nutzbaren Ankerraum. Kap Fanari an der Westeinfahrt ist riffgesäumt. Manganari im Süden ist nach Süden offen und bietet 10–20 m festen Sand, günstiger auf 11 m südlich des Inselchens Pori. [@src-nga-pub132-2020-stand2024, Abschn. 14.17–14.18, S. 225–226]"
+        },
+        {
+          "title": "Östliche Buchten",
+          "manuscript": "Tris Klisies bietet bei Nord- und Westwind Schutz und eine beschriebene 20-m-Ankerstelle auf Schlick und Sand. Kalamos weiter nördlich besitzt zeitweiligen Ankerraum bei Westwind auf 10–18 m, doch Felsen begleiten die Ufer. Die NGA verlangt allgemein mindestens 1 sm Küstenabstand wegen vorgelagerter Inselchen und Felsen; örtliche Buchtenanfahrten erfordern den genaueren Kartenabgleich. [@src-nga-pub132-2020-stand2024, Abschn. 14.17, S. 225]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-santorini",
+      "sections": [
+        {
+          "title": "Santorini: Kaldera und Zugänge",
+          "manuscript": "Santorinis Inselgruppe bildet den Rest eines ehemaligen ringförmigen Vulkans. Dunkle, 150–300 m hohe Kliffs begrenzen die Kaldera; Palea und Nea Kameni steigen in deren Mitte aus großer Tiefe. Die nördliche Einfahrt zwischen Thira und Thirasia ist rund 0,8 sm breit und sehr tief. Die westliche und südwestliche Einfahrt besitzen nach der NGA dagegen Barren mit 18 beziehungsweise 12 m. Aspronisi und das isolierte Mansell-Riff mit 2,7 m liegen im westlichen Vorfeld. [@src-nga-pub132-2020-stand2024, Abschn. 14.13–14.14, S. 224–225]"
+        },
+        {
+          "title": "Häfen und äußere Ankerstellen",
+          "manuscript": "Skala Thira liegt am Fuß der östlichen Kliffs und ist über eine Seilbahn mit der Oberstadt verbunden. Festmachetonnen dienen großen Passagierschiffen; Athinios weiter südlich ist der Fährhafen. Die Kaldera ist überwiegend zu tief zum Ankern. Die NGA nennt bei ablandigem Wind 16 m nordöstlich Exomitis und südliche Einschnitte mit 12–15 m Sand und Bewuchs als Schutz vor Nordwind. Diese äußeren Ankerstellen sind nicht mit den tiefen inneren Häfen gleichzusetzen. [@src-nga-pub132-2020-stand2024, Abschn. 14.14, S. 224–225]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-anafi",
+      "sections": [
+        {
+          "title": "Anafi und die südlichen Außengefahren",
+          "manuscript": "Anafi ist hügelig, kahl und von Felsen und Untiefen umgeben. Der Ort liegt oberhalb der mittleren Südküste. Ein nach Süden zu einem Inselchen reichender Wellenbrecher schützt den kleinen Hafen von Westen; im Quellenstand sind vor dem Hafen 3 m Sand mit gutem Halt für kleine Fahrzeuge genannt. Südlich liegen Ftena und Flini mit unreinem Grund, weiter draußen die höheren Inseln Pachia und Makra. Von Makra reichen Felsen und Untiefen stellenweise bis 1 sm seewärts. [@src-nga-pub132-2020-stand2024, Abschn. 14.15, S. 225]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-hnhs-ntm-20261204",
+      "type": "webpage",
+      "title": "Notices to Mariners",
+      "author": [
+        {
+          "literal": "Hellenic Navy Hydrographic Service"
+        }
+      ],
+      "URL": "https://hnhs.gr/en/online-services/notices-to-mariners/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "map": {
+    "bbox": [
+      24.7,
+      36.15,
+      26.02,
+      36.85
+    ],
+    "places": [
+      {
+        "label": "Folegandros",
+        "lat": 36.63333333333333,
+        "lon": 24.9,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "14.16, S.225"
+      },
+      {
+        "label": "Sikinos",
+        "lat": 36.68333333333333,
+        "lon": 25.116666666666667,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "14.17, S.225"
+      },
+      {
+        "label": "Ios",
+        "lat": 36.733333333333334,
+        "lon": 25.333333333333332,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "14.17, S.225"
+      },
+      {
+        "label": "Santorini",
+        "lat": 36.4,
+        "lon": 25.4,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "14.13, S.224"
+      },
+      {
+        "label": "Anafi",
+        "lat": 36.36666666666667,
+        "lon": 25.783333333333335,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "14.15, S.225"
+      }
+    ],
+    "labels": [],
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+  },
+  "cover_back": "Folegandros und Sikinos bilden den westlichen Teil dieser südlichen Inselreihe, Ios den bergigen Übergang nach Osten. Santorini besitzt einen eigenen Kalderaraum; Anafi liegt weiter östlich abgesetzt. Kleine Zwischeninseln und Untiefen gliedern die Wege zwischen den größeren Inselkörpern und ihren Hafenbuchten.\n\nSteile kahle Ufer prägen Folegandros und Sikinos, hohe Berge das Innere von Ios. Santorini verbindet dunkle Kraterwände mit den jungen Kameni-Inseln in tiefem Wasser. Anafi ist hügelig und felsgesäumt; südlich liegen weitere Inseln mit eigenen flachen Rändern und vorgelagerten Gefahren.\n\nDie Kaldera ist überwiegend zu tief zum Ankern, während ihre südlichen und westlichen Zugänge Barren besitzen. Außerhalb liegen kleinere wetterabhängige Reeden. Karavostasi, Ios und Anafi besitzen begrenzte Hafenräume; die geschützte Lage einzelner Buchten bleibt stets an Windrichtung, Grund und sichere Anfahrt gebunden."
+}

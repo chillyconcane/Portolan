@@ -1,23 +1,12 @@
 # Kapitel 3 – Santorini
 
-## Kurzbeschreibung
-
-Caldera, Vlychada und die Häfen von Thira.
-
-## Ziel des Kapitels
-
-Santorini so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
+| 3.1 | Santorini: Kaldera und Zugänge | `revision` |
+| 3.2 | Häfen und äußere Ankerstellen | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
