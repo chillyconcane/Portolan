@@ -112,7 +112,7 @@ structure:
       title: Überblick
       path: chapters/04-viareggio/sections/01-ueberblick.md
 public:
-  show: false
+  show: true
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
