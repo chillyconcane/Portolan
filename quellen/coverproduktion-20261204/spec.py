@@ -1,0 +1,1 @@
+SPECS={'revier-ligurien-und-toskana-toskanischer-archipel': ([9.5, 42.15, 11.2, 43.55], [('Gorgona', 43.43333333333333, 9.9), ('Capraia', 43.03333333333333, 9.65), ('Pianosa', 42.583333333333336, 10.083333333333334), ('Montecristo', 42.333333333333336, 10.316666666666666), ('Giannutri', 42.25, 11.1)])}

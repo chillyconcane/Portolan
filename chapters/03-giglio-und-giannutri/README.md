@@ -1,23 +1,12 @@
 # Kapitel 3 – Giglio und Giannutri
 
-## Kurzbeschreibung
-
-Giglio Porto, Campese und Ankerplätze vor Giannutri.
-
-## Ziel des Kapitels
-
-Giglio und Giannutri so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
+| 3.1 | Giglio und sein Osthafen | `revision` |
+| 3.2 | Giannutri: tiefe Buchten und Zugangskorridore | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

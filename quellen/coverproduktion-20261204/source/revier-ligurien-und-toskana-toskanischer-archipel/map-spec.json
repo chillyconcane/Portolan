@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    9.5,
+    42.15,
+    11.2,
+    43.55
+  ],
+  "places": [
+    {
+      "label": "Gorgona",
+      "lat": 43.43333333333333,
+      "lon": 9.9,
+      "source": "src-nga-pub131-2025",
+      "locator": "10.33, S. 238"
+    },
+    {
+      "label": "Capraia",
+      "lat": 43.03333333333333,
+      "lon": 9.65,
+      "source": "src-nga-pub131-2025",
+      "locator": "10.33, S. 238"
+    },
+    {
+      "label": "Pianosa",
+      "lat": 42.583333333333336,
+      "lon": 10.083333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "10.41, S. 241"
+    },
+    {
+      "label": "Montecristo",
+      "lat": 42.333333333333336,
+      "lon": 10.316666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "10.42, S. 242"
+    },
+    {
+      "label": "Giannutri",
+      "lat": 42.25,
+      "lon": 11.1,
+      "source": "src-nga-pub131-2025",
+      "locator": "10.44, S. 242"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Gorgona",
+      "lat": 43.43333333333333,
+      "lon": 9.9,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Capraia",
+      "lat": 43.03333333333333,
+      "lon": 9.65,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Pianosa",
+      "lat": 42.583333333333336,
+      "lon": 10.083333333333334,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Montecristo",
+      "lat": 42.333333333333336,
+      "lon": 10.316666666666666,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Giannutri",
+      "lat": 42.25,
+      "lon": 11.1,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}
