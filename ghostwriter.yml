@@ -85,32 +85,47 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Golf von Sollum und Sidi Barrani
       path: chapters/01-sollum-und-die-kueste-bis-marsa-matruh/sections/01-ueberblick.md
+    - id: sec-01-02-kueste-bis-marsa-matruh
+      title: Küste bis Marsa Matruh
+      path: chapters/01-sollum-und-die-kueste-bis-marsa-matruh/sections/02-kueste-bis-marsa-matruh.md
   - id: ch-02-marsa-matruh
     title: Marsa Matruh
     path: chapters/02-marsa-matruh
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Bucht, Zufahrt und Hafen
       path: chapters/02-marsa-matruh/sections/01-ueberblick.md
+    - id: sec-02-02-tiefen-und-ausbauangaben
+      title: Tiefen und Ausbauangaben
+      path: chapters/02-marsa-matruh/sections/02-tiefen-und-ausbauangaben.md
   - id: ch-03-el-alamein-und-die-kueste-bis-alexandria
     title: El Alamein und die Küste bis Alexandria
     path: chapters/03-el-alamein-und-die-kueste-bis-alexandria
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Ras al Hikmah und Khalij al Arab
       path: chapters/03-el-alamein-und-die-kueste-bis-alexandria/sections/01-ueberblick.md
+    - id: sec-03-02-el-alamein-und-die-oelterminals
+      title: El Alamein und die Ölterminals
+      path: chapters/03-el-alamein-und-die-kueste-bis-alexandria/sections/02-el-alamein-und-die-oelterminals.md
   - id: ch-04-alexandria
     title: Alexandria
     path: chapters/04-alexandria
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Die drei Hafenräume
       path: chapters/04-alexandria/sections/01-ueberblick.md
+    - id: sec-04-02-wind-wasserstand-und-ansteuerungsgrenzen
+      title: Wind, Wasserstand und Ansteuerungsgrenzen
+      path: chapters/04-alexandria/sections/02-wind-wasserstand-und-ansteuerungsgrenzen.md
+    - id: sec-04-03-ergaenzende-amtliche-einordnung
+      title: Ergänzende amtliche Einordnung
+      path: chapters/04-alexandria/sections/03-ergaenzende-amtliche-einordnung.md
 public:
   show: true
 style:
@@ -134,3 +149,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

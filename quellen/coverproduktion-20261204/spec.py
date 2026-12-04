@@ -1,0 +1,1 @@
+SPECS={'revier-aegypten-und-levante-aegyptens-nordkueste-sollum-bis-alexandria': ([25, 30.7, 30.1, 32], [('Sollum', 31.55, 25.166666666666668), ('Ras Hulaymah', 31.633333333333333, 25.916666666666668), ('Marsa Matruh', 31.35, 27.233333333333334), ('El Hamra', 30.983333333333334, 28.866666666666667), ('Alexandria', 31.166666666666668, 29.833333333333332)])}

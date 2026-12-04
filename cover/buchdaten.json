@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-aegypten-und-levante-aegyptens-nordkueste-sollum-bis-alexandria",
+  "source_commit": "39ba932b32e1953e43be5b73eeda7dbb8e39b069",
+  "title": "Ägyptens Nordküste – Sollum bis Alexandria",
+  "title_short": "Ägyptens Nordküste – Sollum bis Alexandria",
+  "subtitle": "Sollum bis Alexandria",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
