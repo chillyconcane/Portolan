@@ -2,11 +2,11 @@
 id: sec-06-01-santo-spirito-und-giovinazzo
 number: '6.1'
 title: Santo Spirito und Giovinazzo
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.1 Santo Spirito und Giovinazzo

@@ -2,11 +2,11 @@
 id: sec-02-02-porto-di-otranto
 number: '2.2'
 title: Porto di Otranto
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.2 Porto di Otranto

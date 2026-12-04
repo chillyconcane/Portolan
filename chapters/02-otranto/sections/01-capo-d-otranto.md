@@ -2,11 +2,11 @@
 id: sec-02-01-capo-d-otranto
 number: '2.1'
 title: Capo d'Otranto
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.1 Capo d'Otranto

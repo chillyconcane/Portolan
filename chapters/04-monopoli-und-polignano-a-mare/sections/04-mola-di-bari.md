@@ -2,11 +2,11 @@
 id: sec-04-04-mola-di-bari
 number: '4.4'
 title: Mola di Bari
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.4 Mola di Bari

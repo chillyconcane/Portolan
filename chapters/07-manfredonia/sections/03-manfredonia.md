@@ -2,11 +2,11 @@
 id: sec-07-03-manfredonia
 number: '7.3'
 title: Manfredonia
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 7.3 Manfredonia

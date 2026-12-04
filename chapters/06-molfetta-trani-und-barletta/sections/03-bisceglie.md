@@ -2,11 +2,11 @@
 id: sec-06-03-bisceglie
 number: '6.3'
 title: Bisceglie
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.3 Bisceglie

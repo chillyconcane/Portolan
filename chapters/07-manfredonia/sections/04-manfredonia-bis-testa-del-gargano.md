@@ -2,11 +2,11 @@
 id: sec-07-04-manfredonia-bis-testa-del-gargano
 number: '7.4'
 title: Manfredonia bis Testa del Gargano
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 7.4 Manfredonia bis Testa del Gargano
