@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-ionisches-meer-zakynthos-und-die-westkueste-der-peloponnes",
+    "branch": "buch/revier-ionisches-meer-zakynthos-und-die-westkueste-der-peloponnes",
+    "sha": "37d2a0bd1b2e452d7633fe09ec4ec03e032dc0e0",
+    "library": {
+      "title_short": "Zakynthos und die Westküste der Peloponnes",
+      "title": "Zakynthos und die Westküste der Peloponnes"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.7.9–7.14; gedruckte S.123–124, PDF-S.126–127. Kyparissia in der NGA nicht einzeln ausgearbeitet.",
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt.",
+    "coordinate_sources": [
+      "src-nga-pub132-2020-stand2024"
+    ]
+  }
+]

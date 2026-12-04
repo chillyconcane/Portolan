@@ -1,0 +1,20 @@
+{
+  "branch": "buch/revier-ionisches-meer-zakynthos-und-die-westkueste-der-peloponnes",
+  "expected_head": "37d2a0bd1b2e452d7633fe09ec4ec03e032dc0e0",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.7.9–7.14; gedruckte S.123–124, PDF-S.126–127. Kyparissia in der NGA nicht einzeln ausgearbeitet.",
+  "section_count": 9,
+  "manuscript_approval": false,
+  "writing_approval_changed": false,
+  "source_file_sha256": [
+    {
+      "file": "pub131-2025.pdf",
+      "pages": 521,
+      "sha256": "ab23256a81490e9dd4ccd883b829901fb8b06accaf90ab41a142f7a929f9eeaf"
+    },
+    {
+      "file": "pub132-2020.pdf",
+      "pages": 301,
+      "sha256": "aac71644e35de5e2b2f982d828e9b83254bd62be7c6edcbb44305f9645c3fff2"
+    }
+  ]
+}

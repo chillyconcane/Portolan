@@ -85,31 +85,40 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Hafen von Zakynthos
       path: chapters/01-zakynthos-stadt/sections/01-ueberblick.md
+    - id: sec-01-02-aussenreede-und-kabel
+      title: Außenreede und Kabel
+      path: chapters/01-zakynthos-stadt/sections/02-aussenreede-und-kabel.md
   - id: ch-02-kuesten-von-zakynthos-und-der-meeresnationalpark
     title: Küsten von Zakynthos und der Meeresnationalpark
     path: chapters/02-kuesten-von-zakynthos-und-der-meeresnationalpark
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Küstencharakter und Laganas
       path: chapters/02-kuesten-von-zakynthos-und-der-meeresnationalpark/sections/01-ueberblick.md
+    - id: sec-02-02-nationalpark-zustaendige-stelle
+      title: 'Nationalpark: zuständige Stelle'
+      path: chapters/02-kuesten-von-zakynthos-und-der-meeresnationalpark/sections/02-nationalpark-zustaendige-stelle.md
   - id: ch-03-kyllini
     title: Kyllini
     path: chapters/03-kyllini
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Kyllini und das flache Vorfeld
       path: chapters/03-kyllini/sections/01-ueberblick.md
+    - id: sec-03-02-aeussere-gefahren
+      title: Äußere Gefahren
+      path: chapters/03-kyllini/sections/02-aeussere-gefahren.md
   - id: ch-04-katakolo
     title: Katakolo
     path: chapters/04-katakolo
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Katakolo und seine Reede
       path: chapters/04-katakolo/sections/01-ueberblick.md
   - id: ch-05-kyparissia-und-die-strofaden
     title: Kyparissia und die Strofaden
@@ -117,8 +126,11 @@ structure:
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Strofaden und vorgelagerte Inseln
       path: chapters/05-kyparissia-und-die-strofaden/sections/01-ueberblick.md
+    - id: sec-05-02-kyparissia-quellenluecke
+      title: 'Kyparissia: Quellenlücke'
+      path: chapters/05-kyparissia-und-die-strofaden/sections/02-kyparissia-quellenluecke.md
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
@@ -143,3 +155,7 @@ sources:
     title: Für die Recherche verwendete Quellen
 public:
   show: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

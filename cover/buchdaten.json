@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-ionisches-meer-zakynthos-und-die-westkueste-der-peloponnes",
+  "source_commit": "37d2a0bd1b2e452d7633fe09ec4ec03e032dc0e0",
+  "title": "Zakynthos und die Westküste der Peloponnes",
+  "title_short": "Zakynthos und die Westküste der Peloponnes",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
