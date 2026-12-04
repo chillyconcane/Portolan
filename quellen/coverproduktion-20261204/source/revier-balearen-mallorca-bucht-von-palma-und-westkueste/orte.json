@@ -1,0 +1,62 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Palma",
+      "point": {
+        "lat": 39.56666666666667,
+        "lon": 2.6333333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "4.17, S. 87 / PDF 96"
+    },
+    {
+      "label": "Cap Blanc",
+      "point": {
+        "lat": 39.36666666666667,
+        "lon": 2.783333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "4.16, S. 87 / PDF 96"
+    },
+    {
+      "label": "Cap de Cala Figuera",
+      "point": {
+        "lat": 39.46666666666667,
+        "lon": 2.5166666666666666
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "4.18, S. 89 / PDF 98"
+    },
+    {
+      "label": "Andratx",
+      "point": {
+        "lat": 39.55,
+        "lon": 2.3833333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "4.20, S. 89 / PDF 98"
+    },
+    {
+      "label": "Dragonera",
+      "point": {
+        "lat": 39.583333333333336,
+        "lon": 2.3166666666666664
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "4.20, S. 89 / PDF 98"
+    },
+    {
+      "label": "Sóller",
+      "point": {
+        "lat": 39.8,
+        "lon": 2.6833333333333336
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "4.21, S. 89 / PDF 98"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+  "sources": [],
+  "primary_nautical_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 4.1, 4.16–4.22, gedruckte S. 82, 87–89, PDF-S. 91, 96–98. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln."
+}

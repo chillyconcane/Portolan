@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-balearen-mallorca-bucht-von-palma-und-westkueste",
+  "source_commit": "3d1a41c3e7ec4f6f7b26424c69709059687daf12",
+  "title": "Mallorca – Bucht von Palma und Westküste",
+  "title_short": "Mallorca – Bucht von Palma und Westküste",
+  "subtitle": "Bucht von Palma und Westküste",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

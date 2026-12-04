@@ -1,0 +1,151 @@
+{
+  "branch": "buch/revier-balearen-mallorca-bucht-von-palma-und-westkueste",
+  "source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 4.1, 4.16–4.22, gedruckte S. 82, 87–89, PDF-S. 91, 96–98. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-palma",
+      "sections": [
+        {
+          "title": "Hafen und Erkennung",
+          "manuscript": "Palma liegt am Scheitel der gleichnamigen Bucht. Dique del Oeste begrenzt den Hafen im Süden, Dique de Levante im Norden. Die NGA trennt den kommerziellen Südwestteil mit Fracht-, Ro-Ro- und Tankerverkehr von den weitläufigen Yacht- und Sportbootanlagen. Auf der Halbinsel Sant Carles liegen Feuer und Fort; dahinter steht eine auffällige Burg. Die rötliche Kathedrale erhebt sich am Nordostende des Hafenraums. Eine alte Meldung von 1990 schränkt ihre Verwendbarkeit als Landmarke auf größere Entfernung ein. [@src-nga-pub131-2025, Abschn. 4.17, S. 87]"
+        },
+        {
+          "title": "Wind, Wasserstand und Ansteuerung",
+          "manuscript": "Die NGA nennt sommerliche Nordost- und Südwestwinde sowie im Winter Nordost- und Nordwestwinde. Sehr heftige Nordwestböen kommen vor. Süd- und Südwestwind kann im Winter erhebliche See aufbauen; die Dünung wird mitunter vor dem verursachenden Wind bemerkt. Der astronomische Tidenhub ist klein. Lotsen- und Hafenangaben der Quelle gelten als Stand Juli 2025; eine Ansteuerung zwischen kommerziellen Verkehrsflächen und Marinas bedarf aktueller Zuweisung. [@src-nga-pub131-2025, Abschn. 4.17, S. 87]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-die-bucht-von-palma",
+      "sections": [
+        {
+          "title": "Offene Bucht zwischen den Kaps",
+          "manuscript": "Die Bucht öffnet sich zwischen Cap Blanc und Cap de Cala Figuera. Cap Blanc trägt weiße, steile Kliffs. Von dort bis Cap Enderrocat setzt sich die helle, oben flache Steilküste fort. Küstennah liegen Inselchen, Felsen und kleinere Yachthäfen; die Uferbebauung ist weithin sichtbar. Die NGA nennt mehrere durch Kabel bedingte Anker- und Fischereiverbotsgebiete sowie Flächen mit künstlichen Riffen. Deren Grenzen sind der amtlichen Karte zu entnehmen. Freies Wasser im Blickfeld bedeutet hier keinen freien Ankergrund. [@src-nga-pub131-2025, Abschn. 4.16, S. 87]"
+        },
+        {
+          "title": "Cala Figuera, Toro und Santa Ponça",
+          "manuscript": "Cap de Cala Figuera fällt steil ab und ist von einem kleinen Riff gesäumt. Westnordwestlich folgen die schmale Punta de Sas Barbinas und die vorgelagerten Toro-Inselchen. Die Ensenada de Santa Ponsa liegt zwischen Cap Malgrats und Cap Andritxol. Die NGA beschreibt einen Ankerplatz mit 10 m im Nordwestteil und einen durch Wellenbrecher geschützten Yachthafen im Südosten. Kabel und künstliche Riffe werden auch in diesem Küstenraum ausdrücklich genannt. Die Beschreibungen belegen den Quellenstand, keine heutige Ankererlaubnis. [@src-nga-pub131-2025, Abschn. 4.18–4.19, S. 89]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-andratx-und-dragonera",
+      "sections": [
+        {
+          "title": "Port d’Andratx",
+          "manuscript": "Der Hafen liegt nordöstlich Cap de la Mola in einer Bucht. Ein äußerer und zwei innere Wellenbrecher schützen die Anlagen, die nach NGA überwiegend Yachten dienen. Ein schmaler, betonnt beschriebener Kanal führt zur Einfahrt. Die Küste nordwestlich bis Punta Galinda ist felsig und gegliedert; die kleinen Buchten weiter bis Punta Galera bezeichnet die Quelle lediglich als geeignet für kleine ortskundige Fahrzeuge. Es Pantaleu liegt nahe der Küste, Mitjana weiter nördlich. [@src-nga-pub131-2025, Abschn. 4.20, S. 89]"
+        },
+        {
+          "title": "Sa Dragonera und der Freu",
+          "manuscript": "Sa Dragonera erreicht nach der NGA 357 m. Ihre Südwest- und Nordostspitze tragen Leuchtfeuer; um die Insel besteht ein Meeresschutzgebiet. Der Freu de la Dragonera trennt sie vom Westende Mallorcas. Für diesen rund 0,4 sm breiten Wasserraum meldet die Quelle unregelmäßige Strömungen und ein weiteres Schutzgebiet zwischen Insel und Küste. Die nautische Beschreibung ist getrennt von den heutigen Schutzgebietsvorschriften zu lesen. [@src-nga-pub131-2025, Abschn. 4.20, S. 89]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-soller-und-die-nordwestkueste",
+      "sections": [
+        {
+          "title": "Die klippige Nordwestküste",
+          "manuscript": "Zwischen dem Westende Mallorcas und Sóller folgt eine hohe, klippige Küste mit einzelnen vorgelagerten Inselchen. Sa Foradada ragt als durchbrochene Halbinsel vor; das große Felsfenster ist ihr Erkennungsmerkmal. Cap Gros bildet einen massigen Vorsprung am westlichen Eingang von Sóller, Punta de sa Creu den östlichen. Bei starkem auflandigem Wind verlangt die allgemeine NGA-Revierbeschreibung für die Nordwestküste besonders großen Abstand. [@src-nga-pub131-2025, Abschn. 4.1, 4.20, S. 82, 89]"
+        },
+        {
+          "title": "Port de Sóller",
+          "manuscript": "Der Hafen liegt zwischen Cap Gros und Punta de sa Creu vor gebirgigem Hinterland. Ein altes Kastell steht am östlichen Ende. Die NGA berichtet von zeitweise eindringender schwerer Dünung und von Versandung; diese Meldungen dürfen nicht in garantierte Tiefen umgedeutet werden. Als sommerlichen Kurzaufenthalt bei gutem Wetter nennt sie Ankern südlich des Außenmolenkopfes auf 11 bis 13 m. Weiter nordöstlich liegt die Ensenada sa Costera. Die Quelle nennt dort ein auffälliges Kraftwerksgebäude als Landmarke. [@src-nga-pub131-2025, Abschn. 4.21–4.22, S. 89]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [],
+  "map": {
+    "bbox": [
+      2.15,
+      39.25,
+      2.9,
+      40.08
+    ],
+    "places": [
+      {
+        "label": "Palma",
+        "lat": 39.56666666666667,
+        "lon": 2.6333333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "4.17, S. 87 / PDF 96"
+      },
+      {
+        "label": "Cap Blanc",
+        "lat": 39.36666666666667,
+        "lon": 2.783333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "4.16, S. 87 / PDF 96"
+      },
+      {
+        "label": "Cap de Cala Figuera",
+        "lat": 39.46666666666667,
+        "lon": 2.5166666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "4.18, S. 89 / PDF 98"
+      },
+      {
+        "label": "Andratx",
+        "lat": 39.55,
+        "lon": 2.3833333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "4.20, S. 89 / PDF 98"
+      },
+      {
+        "label": "Dragonera",
+        "lat": 39.583333333333336,
+        "lon": 2.3166666666666664,
+        "source": "src-nga-pub131-2025",
+        "locator": "4.20, S. 89 / PDF 98"
+      },
+      {
+        "label": "Sóller",
+        "lat": 39.8,
+        "lon": 2.6833333333333336,
+        "source": "src-nga-pub131-2025",
+        "locator": "4.21, S. 89 / PDF 98"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Palma",
+        "lon": 2.6333333333333333,
+        "lat": 39.56666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Cap Blanc",
+        "lon": 2.783333333333333,
+        "lat": 39.36666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Cap de Cala Figuera",
+        "lon": 2.5166666666666666,
+        "lat": 39.46666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Andratx",
+        "lon": 2.3833333333333333,
+        "lat": 39.55,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Dragonera",
+        "lon": 2.3166666666666664,
+        "lat": 39.583333333333336,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Sóller",
+        "lon": 2.6833333333333336,
+        "lat": 39.8,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+  },
+  "cover_back": "Palmas weite Bucht bildet den südlichen Schwerpunkt dieses Küstenraums. Westlich folgen Santa Ponça, Andratx und Sa Dragonera; nordöstlich davon zieht die hohe Nordwestküste nach Sóller. Weiße Kliffs, felsige Vorsprünge und einzelne Inseln wechseln mit geschützten Hafenbecken und offenen Küstenbuchten.\n\nDer große Hafen Palma vereint Handelsverkehr und zahlreiche Yachtanlagen. Andratx besitzt eine schmale Zufahrt in eine geschützte Bucht, Sóller liegt zwischen Cap Gros und Punta de sa Creu vor gebirgigem Hinterland. Diese unterschiedlichen Zugänge verlangen jeweils eine eigene nautische Betrachtung.\n\nDie Nordwestküste bleibt bei auflandigem Starkwind besonders ausgesetzt. Auch in Sóller kann schwere Dünung eindringen. Kabel, künstliche Riffe und Schutzgebiete begrenzen die Nutzung vor den südwestlichen Buchten; im Freu de la Dragonera kommen unregelmäßige Strömungen zur engen Inselpassage hinzu."
+}
