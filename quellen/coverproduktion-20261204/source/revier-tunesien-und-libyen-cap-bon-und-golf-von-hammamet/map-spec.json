@@ -1,0 +1,91 @@
+{
+  "bbox": [
+    10.35,
+    35.35,
+    11.8,
+    37.45
+  ],
+  "places": [
+    {
+      "label": "Cap Bon",
+      "lat": 37.083333333333336,
+      "lon": 11.05,
+      "source": "src-nga-pub131-2025",
+      "locator": "8.14, S. 144 / PDF 153"
+    },
+    {
+      "label": "Kélibia",
+      "lat": 36.833333333333336,
+      "lon": 11.116666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "8.17, S. 145 / PDF 154"
+    },
+    {
+      "label": "Hammamet",
+      "lat": 36.4,
+      "lon": 10.616666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "8.19, S. 145 / PDF 154"
+    },
+    {
+      "label": "Sousse",
+      "lat": 35.833333333333336,
+      "lon": 10.65,
+      "source": "src-nga-pub131-2025",
+      "locator": "8.21, S. 145 / PDF 154"
+    },
+    {
+      "label": "Monastir",
+      "lat": 35.766666666666666,
+      "lon": 10.833333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "8.22, S. 146 / PDF 155"
+    },
+    {
+      "label": "Mahdia",
+      "lat": 35.5,
+      "lon": 11.066666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "8.24, S. 147 / PDF 156"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Cap Bon",
+      "lon": 11.05,
+      "lat": 37.083333333333336,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Kélibia",
+      "lon": 11.116666666666667,
+      "lat": 36.833333333333336,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Hammamet",
+      "lon": 10.616666666666667,
+      "lat": 36.4,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Sousse",
+      "lon": 10.65,
+      "lat": 35.833333333333336,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Monastir",
+      "lon": 10.833333333333334,
+      "lat": 35.766666666666666,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Mahdia",
+      "lon": 11.066666666666666,
+      "lat": 35.5,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+}

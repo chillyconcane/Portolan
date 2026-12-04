@@ -1,0 +1,84 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Cap Bon",
+      "point": {
+        "lat": 37.083333333333336,
+        "lon": 11.05
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "8.14, S. 144 / PDF 153"
+    },
+    {
+      "label": "Kélibia",
+      "point": {
+        "lat": 36.833333333333336,
+        "lon": 11.116666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "8.17, S. 145 / PDF 154"
+    },
+    {
+      "label": "Hammamet",
+      "point": {
+        "lat": 36.4,
+        "lon": 10.616666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "8.19, S. 145 / PDF 154"
+    },
+    {
+      "label": "Sousse",
+      "point": {
+        "lat": 35.833333333333336,
+        "lon": 10.65
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "8.21, S. 145 / PDF 154"
+    },
+    {
+      "label": "Monastir",
+      "point": {
+        "lat": 35.766666666666666,
+        "lon": 10.833333333333334
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "8.22, S. 146 / PDF 155"
+    },
+    {
+      "label": "Mahdia",
+      "point": {
+        "lat": 35.5,
+        "lon": 11.066666666666666
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "8.24, S. 147 / PDF 156"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+  "sources": [
+    {
+      "id": "src-yasmine-west",
+      "type": "webpage",
+      "title": "Port Yasmine Hammamet – Plan d’eau et formalités",
+      "author": [
+        {
+          "literal": "Port Yasmine Hammamet"
+        }
+      ],
+      "URL": "https://www.portyasmine.com.tn/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Betreiberseite; undatierte nautische Angaben, abgerufen 04.12.2026. Keine amtliche Peilung."
+    }
+  ],
+  "primary_nautical_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 8.14–8.26, gedruckte S. 144–147, PDF-S. 153–156. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln."
+}

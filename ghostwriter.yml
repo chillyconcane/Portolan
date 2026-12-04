@@ -85,40 +85,55 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Cap Bon und der äußere Wasserraum
       path: chapters/01-cap-bon-el-haouaria-und-kelibia/sections/01-ueberblick.md
+    - id: sec-01-02-ras-ed-drek-und-kelibia
+      title: Ras ed Drek und Kélibia
+      path: chapters/01-cap-bon-el-haouaria-und-kelibia/sections/02-ras-ed-drek-und-kelibia.md
   - id: ch-02-hammamet-und-yasmine-hammamet
     title: Hammamet und Yasmine Hammamet
     path: chapters/02-hammamet-und-yasmine-hammamet
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Hammamet und die offene Reede
       path: chapters/02-hammamet-und-yasmine-hammamet/sections/01-ueberblick.md
+    - id: sec-02-02-port-yasmine-eigener-betreiberstand
+      title: 'Port Yasmine: eigener Betreiberstand'
+      path: chapters/02-hammamet-und-yasmine-hammamet/sections/02-port-yasmine-eigener-betreiberstand.md
   - id: ch-03-sousse-und-port-el-kantaoui
     title: Sousse und Port El-Kantaoui
     path: chapters/03-sousse-und-port-el-kantaoui
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Hergla und El-Kantaoui
       path: chapters/03-sousse-und-port-el-kantaoui/sections/01-ueberblick.md
+    - id: sec-03-02-sousse-hafen-boeen-und-reede
+      title: 'Sousse: Hafen, Böen und Reede'
+      path: chapters/03-sousse-und-port-el-kantaoui/sections/02-sousse-hafen-boeen-und-reede.md
   - id: ch-04-monastir
     title: Monastir
     path: chapters/04-monastir
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Monastir und die Inseln
       path: chapters/04-monastir/sections/01-ueberblick.md
+    - id: sec-04-02-bucht-von-monastir
+      title: Bucht von Monastir
+      path: chapters/04-monastir/sections/02-bucht-von-monastir.md
   - id: ch-05-mahdia
     title: Mahdia
     path: chapters/05-mahdia
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Mahdia und Cap Afrique
       path: chapters/05-mahdia/sections/01-ueberblick.md
+    - id: sec-05-02-suedlicher-uebergang-nach-salakta
+      title: Südlicher Übergang nach Salakta
+      path: chapters/05-mahdia/sections/02-suedlicher-uebergang-nach-salakta.md
 public:
   show: true
 style:
@@ -142,3 +157,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
