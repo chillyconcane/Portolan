@@ -220,7 +220,7 @@ structure:
       path: chapters/06-ostalgerien/sections/06-el-kala.md
 
 public:
-  show: true
+  show: false
   site: true
   search: true
   feedback: "off"
