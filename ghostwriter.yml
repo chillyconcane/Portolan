@@ -260,7 +260,7 @@ structure:
       path: chapters/08-asinara-und-nordkueste/sections/04-von-isola-rossa-bis-capo-testa.md
 
 public:
-  show: true
+  show: false
   site: true
   search: true
   feedback: "off"
