@@ -1,0 +1,353 @@
+{
+  "source_branch": "buch/tunesien-und-libyen",
+  "source_commit": "2ab7ecff090f55134327b411bf560d92b917154d",
+  "source_chapter_id": "ch-01-das-revier-im-ueberblick",
+  "source_chapter_path": "chapters/01-das-revier-im-ueberblick",
+  "source_chapter_title": "Das Revier im Überblick",
+  "target_branch": "buch/revier-tunesien-und-libyen-grundlagen",
+  "series": "ser-revier-tunesien-und-libyen",
+  "base_program_commit": "c889257943e99e25121bc7a28399e99219ad4112",
+  "author": "",
+  "copied_words": 5076,
+  "target_chapters": 6,
+  "target_sections": 31,
+  "mapping": [
+    {
+      "source_section_id": "sec-01-01-zum-gebrauch-des-buchs",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md",
+      "source_manuscript_sha256": "c551e67a33eacd1aaed6ec81de42b61cf1c6e6eed6605eb65689c0770350e895",
+      "target_chapter_id": "ch-01-zum-gebrauch-des-buchs",
+      "sections": [
+        {
+          "id": "sec-01-01-ueberblick",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "884b462b235dbfb8f246e0602ad0bef49d2d89d7af8cf3bcfbb4819dc6cae2f8",
+          "content_sha256": "d38653943a9f9fb0c0b54086a10c1b1eb7a0b6f7223c15da981e30ece7a5338c"
+        },
+        {
+          "id": "sec-01-02-grundlage-und-stand",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md",
+          "title": "Grundlage und Stand",
+          "source_piece_sha256": "e3a6e892db32e1996a63fcc078424d97e37a99904ce47736b1ea8f6550f8358e",
+          "content_sha256": "c984d2d1ab0e3f6191d283fd7f329ec963a12340cd4e1e4a8cf32958b54c6bc5"
+        },
+        {
+          "id": "sec-01-03-einheiten-und-richtungen",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/03-einheiten-und-richtungen.md",
+          "title": "Einheiten und Richtungen",
+          "source_piece_sha256": "9bc69edc3dbbcfa0f4bfe8c0417329ca03b5bd4adaeae31a198cd12708c273b9",
+          "content_sha256": "cb45174940141ab4a711edf88cbb1cbbd32ff6f8e65421bd70b422472d1b0b26"
+        },
+        {
+          "id": "sec-01-04-ortsnamen",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/04-ortsnamen.md",
+          "title": "Ortsnamen",
+          "source_piece_sha256": "8c9db79bdcbef8910459d0bf6409c5a616bbce07babda511aa9ef6420f876122",
+          "content_sha256": "d7ecd95258813e4f64f4c9b3cbc9151749aa289ecf5ae05d3bb3ad417a75605f"
+        },
+        {
+          "id": "sec-01-05-was-das-buch-nicht-beschreibt",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/05-was-das-buch-nicht-beschreibt.md",
+          "title": "Was das Buch nicht beschreibt",
+          "source_piece_sha256": "f7c76643f00c9531881cda31c7757861fbf401bf9482090f5a7a4acd05cd3e2c",
+          "content_sha256": "ef48c63177e846be992851f5b2940b262cb4ac9ef0bc9626d0f0b2238ae9816d"
+        },
+        {
+          "id": "sec-01-06-nicht-zur-navigation",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/06-nicht-zur-navigation.md",
+          "title": "Nicht zur Navigation",
+          "source_piece_sha256": "7d5bbdb6bb6be120ca4961e31016530de0613b8590f2278e3aa66595a800c074",
+          "content_sha256": "5b1199a6543dfc0bf8382b1b0a3a87260107cef92a1dd0d250b67e9ed8ccacdb"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-02-wind-vor-tunesien-und-libyen",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/02-wind-vor-tunesien-und-libyen.md",
+      "source_manuscript_sha256": "ca34b2c6508ae71681f5555affa147eb71fa861255fe066607a187ed211ae75a",
+      "target_chapter_id": "ch-02-wind-vor-tunesien-und-libyen",
+      "sections": [
+        {
+          "id": "sec-02-01-ueberblick",
+          "path": "chapters/02-wind-vor-tunesien-und-libyen/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "3d199d91498bb4d4c19c8215ea1768a55fe1aaa455b7813e7ffa6e79226f3dee",
+          "content_sha256": "c285a206287ac848f5bd71287b4beab4c5f48100c256aebde20de33b5d3fa182"
+        },
+        {
+          "id": "sec-02-02-tunesische-nord-und-ostkueste",
+          "path": "chapters/02-wind-vor-tunesien-und-libyen/sections/02-tunesische-nord-und-ostkueste.md",
+          "title": "Tunesische Nord- und Ostküste",
+          "source_piece_sha256": "183d83f4d36d9bc30e0d34b233042e0bdae59a7ed6294558623a32e530e47905",
+          "content_sha256": "6b53d4749b2a079995f4dff504cec10e27afbf7f1167e56887282d7fb3a38a4a"
+        },
+        {
+          "id": "sec-02-03-libysche-kueste",
+          "path": "chapters/02-wind-vor-tunesien-und-libyen/sections/03-libysche-kueste.md",
+          "title": "Libysche Küste",
+          "source_piece_sha256": "6887da74fa05bbfb27ba4ec3fe48cbd34e822172623fa874670d40a2648a2a1b",
+          "content_sha256": "ab1460da59ab620301e9d8f0d4514a4c9308cd2ca8e3368528a3752ae2d30bb2"
+        },
+        {
+          "id": "sec-02-04-ghibli-und-wuestenstaub",
+          "path": "chapters/02-wind-vor-tunesien-und-libyen/sections/04-ghibli-und-wuestenstaub.md",
+          "title": "Ghibli und Wüstenstaub",
+          "source_piece_sha256": "0692ddc3e9c6d3d01fb5cb8a33a9496a124ad1bc77ad9ecdddece66b29dd4e6d",
+          "content_sha256": "ab0051e81d87946a07e3cabfb4582d2702f7e30b2f71b1e543b4383c370eda76"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-03-stroemung-gezeiten-und-seegang",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/03-stroemung-gezeiten-und-seegang.md",
+      "source_manuscript_sha256": "a1d286bb892d4bf9577e63b595e4bcf04dac9e1121b45ec6ba2061e56374beac",
+      "target_chapter_id": "ch-03-stroemung-gezeiten-und-seegang",
+      "sections": [
+        {
+          "id": "sec-03-01-ueberblick",
+          "path": "chapters/03-stroemung-gezeiten-und-seegang/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "80154072dc25d85ff89d185bbedaf33dbf91df412374be7c72e797eede0b580e",
+          "content_sha256": "5096d4ec361e42d4cb4cfe29f1fb60e1d194cddf2d507da1392a4dc09cb1f751"
+        },
+        {
+          "id": "sec-03-02-stroemung-an-der-tunesischen-nordkueste",
+          "path": "chapters/03-stroemung-gezeiten-und-seegang/sections/02-stroemung-an-der-tunesischen-nordkueste.md",
+          "title": "Strömung an der tunesischen Nordküste",
+          "source_piece_sha256": "c8dce5d9db9e91423abe494f53bb77e46fb36daa1f78d65bc030259b60baf845",
+          "content_sha256": "6a043daa8e5ec3291ecf8a8abe640f873cdee8e98650b3812d5ac0450f987107"
+        },
+        {
+          "id": "sec-03-03-gezeiten-in-tunesien",
+          "path": "chapters/03-stroemung-gezeiten-und-seegang/sections/03-gezeiten-in-tunesien.md",
+          "title": "Gezeiten in Tunesien",
+          "source_piece_sha256": "b1f5f3179d0a3fe609eca630dc51020c69f7946a8ca2a83be17bf579a3456060",
+          "content_sha256": "d749f7df239a1d18f59431e1d95b4cd4fd0e2f6ba1591cbc37ec87d1dda43e70"
+        },
+        {
+          "id": "sec-03-04-flachwasser-im-golf-von-gabes",
+          "path": "chapters/03-stroemung-gezeiten-und-seegang/sections/04-flachwasser-im-golf-von-gabes.md",
+          "title": "Flachwasser im Golf von Gabès",
+          "source_piece_sha256": "08e3d67d62a48317288a088e07e1738a738aed5b46fc40393bac345584b2ad35",
+          "content_sha256": "a3bfb81f8ccc814b3b57b4be1d788ce36b479537884620a0f8c240ba19dd3227"
+        },
+        {
+          "id": "sec-03-05-stroemung-und-wasserstand-vor-libyen",
+          "path": "chapters/03-stroemung-gezeiten-und-seegang/sections/05-stroemung-und-wasserstand-vor-libyen.md",
+          "title": "Strömung und Wasserstand vor Libyen",
+          "source_piece_sha256": "fb10dee0b32cb1f950e531456f20d94163a060749f64b6ab4f6cd2926953e061",
+          "content_sha256": "7acac61a02cd8a6550f099b9ea8bdc328de45997128e88d0ef74323c438773ac"
+        },
+        {
+          "id": "sec-03-06-seegang",
+          "path": "chapters/03-stroemung-gezeiten-und-seegang/sections/06-seegang.md",
+          "title": "Seegang",
+          "source_piece_sha256": "8c131d9b20f204d3fd19fdf25dd1b70b8e842a3c4a0355b7cadf28cdb2ce5a2c",
+          "content_sha256": "01470b42ab766178ffd9badb0a52945a4e11779f8b57e302bbbc155fb23b4765"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-04-betonnung-karten-wetterberichte-und-funk",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/04-betonnung-karten-wetterberichte-und-funk.md",
+      "source_manuscript_sha256": "b91e826b9217caf20fc2cf6676b6352407c8cdad5a996e0819029754758254f1",
+      "target_chapter_id": "ch-04-betonnung-karten-wetterberichte-und-funk",
+      "sections": [
+        {
+          "id": "sec-04-01-betonnung",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md",
+          "title": "Betonnung",
+          "source_piece_sha256": "44b5856d2284c88d7b139f2b471dcdaef92448189f2a1135cb49b4b6ab121cf3",
+          "content_sha256": "29020596d3f0b07b5b096cc8afc77274f32f2a5ce68648c38ae7c6b2a51f6b69"
+        },
+        {
+          "id": "sec-04-02-leuchtfeuer",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-leuchtfeuer.md",
+          "title": "Leuchtfeuer",
+          "source_piece_sha256": "99a34d30bfe1f8e1bf3989b9875c35a556c58a1c3d5e685283d7e081cd9e6872",
+          "content_sha256": "d42317fd4e5ec53aae9f12b1081481304d4860dc39760bc889ca55efe3e6d6dc"
+        },
+        {
+          "id": "sec-04-03-seekarten",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/03-seekarten.md",
+          "title": "Seekarten",
+          "source_piece_sha256": "9ef760bd5aba96347dece1c911dc16516bba0eea457f0e8d00b9b4aa0c56efda",
+          "content_sha256": "5daf097a35f363811781e0cdf06ff2c5e27e179160fcbf836929bc629d7adc87"
+        },
+        {
+          "id": "sec-04-04-hafenbehoerden-und-ukw",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-hafenbehoerden-und-ukw.md",
+          "title": "Hafenbehörden und UKW",
+          "source_piece_sha256": "683d438f32b1dc4ab2e3cd090ac708708d6274b6517c229c7e9561da156aa3c9",
+          "content_sha256": "72031cae22fd7b9ffbc25e3201ceef2487ba021ae68d61927de549dd5868f844"
+        },
+        {
+          "id": "sec-04-05-wetterberichte-und-kuestenfunk",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/05-wetterberichte-und-kuestenfunk.md",
+          "title": "Wetterberichte und Küstenfunk",
+          "source_piece_sha256": "00654959c5de6e6c0ff46655ccf1e621da3a6d42c0ea90d0d617419c42936c33",
+          "content_sha256": "dccd65c86137a6dcf5fbeaed8a9818d17286512f34d9cac8d089099d063f355e"
+        },
+        {
+          "id": "sec-04-06-seenotrettung",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/06-seenotrettung.md",
+          "title": "Seenotrettung",
+          "source_piece_sha256": "1ec93ebb7396555741c52b6663663c82ef5265923f280d0be2e049e24574c09f",
+          "content_sha256": "b22a5762a2fa04fa42340c3ae92d9906b140e917a6a2175fcebe91bee72173e7"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-05-formalitaeten-in-tunesien-und-libyen",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/05-formalitaeten-in-tunesien-und-libyen.md",
+      "source_manuscript_sha256": "a1ae6923393be6321248f3570b51c333724d6f120fe88ae34ed5b05fc0db74b4",
+      "target_chapter_id": "ch-05-formalitaeten-in-tunesien-und-libyen",
+      "sections": [
+        {
+          "id": "sec-05-01-ueberblick",
+          "path": "chapters/05-formalitaeten-in-tunesien-und-libyen/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "7f96fe837101ca86e6bc697dec4a711a58550b921bdf44b4ce3ee66676e1e98d",
+          "content_sha256": "d219e5d879b11870a5bae6de355ed280bdfa62f54691084a73da1b543848fc3a"
+        },
+        {
+          "id": "sec-05-02-tunesien",
+          "path": "chapters/05-formalitaeten-in-tunesien-und-libyen/sections/02-tunesien.md",
+          "title": "Tunesien",
+          "source_piece_sha256": "4bfe3c73dc76ad806830621ab31e3618b1b68bbdeafcfa78e4c10f4fafe8c2e8",
+          "content_sha256": "c41a2b95cfc9897cf0bf4e08c3ede9e9762174730a1e06e528aa46162b3f3979"
+        },
+        {
+          "id": "sec-05-03-libyen",
+          "path": "chapters/05-formalitaeten-in-tunesien-und-libyen/sections/03-libyen.md",
+          "title": "Libyen",
+          "source_piece_sha256": "095666faa09ad8bbbbc111f778fc2c68f2765d0ae76ae77483f9bbcb377e1ea7",
+          "content_sha256": "7c29598fdf69a0a805556c51eb100acda8794fb6f3a5269531b7f8206c318b23"
+        },
+        {
+          "id": "sec-05-04-ueberfuehrung-zwischen-tunesien-und-aegypten",
+          "path": "chapters/05-formalitaeten-in-tunesien-und-libyen/sections/04-ueberfuehrung-zwischen-tunesien-und-aegypten.md",
+          "title": "Überführung zwischen Tunesien und Ägypten",
+          "source_piece_sha256": "5eb21f2080f620622ca7e65671f143d269553a36f7c3912625e513d89b2091f2",
+          "content_sha256": "fcf0926ede9688b4f2968dc105159a7537d0b61afd04658396d5911ddaef36ac"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-06-sicherheitslage-sperr-und-schutzgebiete",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/06-sicherheitslage-sperr-und-schutzgebiete.md",
+      "source_manuscript_sha256": "38be915b7af77cdce5a4d74993bb6e51594495e74ef05284b3606276e090edad",
+      "target_chapter_id": "ch-06-sicherheitslage-sperr-und-schutzgebiete",
+      "sections": [
+        {
+          "id": "sec-06-01-sicherheitslage",
+          "path": "chapters/06-sicherheitslage-sperr-und-schutzgebiete/sections/01-sicherheitslage.md",
+          "title": "Sicherheitslage",
+          "source_piece_sha256": "29dcbb29dcb4e1b58eeee1d80f7a574eb4bfaa8d8028b92979bc169bc3589d86",
+          "content_sha256": "f1752851bfd60d805555271bbbbe4dd7325a4b46085292408f13e71d45b4503b"
+        },
+        {
+          "id": "sec-06-02-sperrgebiete-vor-libyen",
+          "path": "chapters/06-sicherheitslage-sperr-und-schutzgebiete/sections/02-sperrgebiete-vor-libyen.md",
+          "title": "Sperrgebiete vor Libyen",
+          "source_piece_sha256": "588df0bd5ea6d421abd20d29e3b5bb0681fec0b3b3af14dc6effe5b3ffaa4ce0",
+          "content_sha256": "5ed5171d64766e09790e72c20e05ddbcefd0bda62aba9d084602a38b942b4c76"
+        },
+        {
+          "id": "sec-06-03-weitere-gefahren-vor-libyen",
+          "path": "chapters/06-sicherheitslage-sperr-und-schutzgebiete/sections/03-weitere-gefahren-vor-libyen.md",
+          "title": "Weitere Gefahren vor Libyen",
+          "source_piece_sha256": "9cadc5eba06f52a8a74a38bd26725081eb25f2945eaae7ad841c2fbc68e19129",
+          "content_sha256": "a7c50db61d9d0eb4a5d58742a1a3029d16755d0c1a924558b3f5483a7915bd79"
+        },
+        {
+          "id": "sec-06-04-sperr-und-gefahrengebiete-vor-tunesien",
+          "path": "chapters/06-sicherheitslage-sperr-und-schutzgebiete/sections/04-sperr-und-gefahrengebiete-vor-tunesien.md",
+          "title": "Sperr- und Gefahrengebiete vor Tunesien",
+          "source_piece_sha256": "d39ec32eeeb08bf1da4acd1e1b621760306a6e52f4f49f0afb48936ca8c20521",
+          "content_sha256": "b20ec08235973f0c539801a9eee6608599ad018596bf131e1c07923a6ef15fdc"
+        },
+        {
+          "id": "sec-06-05-verkehrstrennungsgebiete",
+          "path": "chapters/06-sicherheitslage-sperr-und-schutzgebiete/sections/05-verkehrstrennungsgebiete.md",
+          "title": "Verkehrstrennungsgebiete",
+          "source_piece_sha256": "59c385b198694cc1dd6dd55822f914ddd4e7326d5aaba952743214558215af72",
+          "content_sha256": "b48c4b15c58565141c1eece95d687aa506d452e453b85bb97434175c912561b0"
+        }
+      ]
+    }
+  ],
+  "unchanged_source_blobs": {
+    "quellen/gebietsskizze-20261204/README.md": {
+      "sha": "358d1cb110a2039931b4844cc8952970c16b507b",
+      "source_path": "quellen/gebietsskizze-20261204/README.md"
+    },
+    "quellen/gebietsskizze-20261204/bildfreigabe.json": {
+      "sha": "bf7db02076f27b680758868bd3709cb7a8c9713f",
+      "source_path": "quellen/gebietsskizze-20261204/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-20261204/buchdaten.json": {
+      "sha": "f6372b3e3c7ed22f6725c27d88b1acbdc1574a40",
+      "source_path": "quellen/gebietsskizze-20261204/buchdaten.json"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.png": {
+      "sha": "22d87b84e9fbfc3cae744337673f43a2815179c1",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.png"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.svg": {
+      "sha": "0280c73d96b13c785f57d6c9915ebb567aab109f",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-20261204/kuestenlinien.geojson": {
+      "sha": "f5d540d34ce42621770bdf66d1b36545dcc39898",
+      "source_path": "quellen/gebietsskizze-20261204/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-20261204/orte.json": {
+      "sha": "34174481341a4fcc75948ef9454d667bfe41d31c",
+      "source_path": "quellen/gebietsskizze-20261204/orte.json"
+    },
+    "quellen/gebietsskizze-band/README.md": {
+      "sha": "855f692d354b40410ca66820a2aa08495923e118",
+      "source_path": "quellen/gebietsskizze-band/README.md"
+    },
+    "quellen/gebietsskizze-band/bildfreigabe.json": {
+      "sha": "de013ce12e6c7ae59103b667554bb574e4460872",
+      "source_path": "quellen/gebietsskizze-band/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-band/gebietsskizze.svg": {
+      "sha": "9cb3ce2586795a399627ed0c6bb73b65a4aa6b7f",
+      "source_path": "quellen/gebietsskizze-band/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-band/kleinere-orte.overpassql": {
+      "sha": "5b276dc130a1aee4c237ae399c04a7ea59ec5cf9",
+      "source_path": "quellen/gebietsskizze-band/kleinere-orte.overpassql"
+    },
+    "quellen/gebietsskizze-band/kuestenlinien.geojson": {
+      "sha": "f5d540d34ce42621770bdf66d1b36545dcc39898",
+      "source_path": "quellen/gebietsskizze-band/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-band/orte.json": {
+      "sha": "34174481341a4fcc75948ef9454d667bfe41d31c",
+      "source_path": "quellen/gebietsskizze-band/orte.json"
+    },
+    "quellen/gebietsskizze-band/orte.overpassql": {
+      "sha": "e7ec1959407e3ff84fc77e5ceb2640fc9accb93e",
+      "source_path": "quellen/gebietsskizze-band/orte.overpassql"
+    },
+    "sources/sources.yml": {
+      "sha": "b6038e3316147337089e0d091b4095003ec09ac2",
+      "source_path": "sources/sources.yml"
+    }
+  },
+  "approvals_inherited": false,
+  "public_show": false,
+  "notes": [
+    "Vorhandene Formulierungen und Zahlen werden nicht redaktionell überarbeitet.",
+    "Quell-Unterüberschriften werden als Ziel-Abschnittstitel geführt; verbleibende Überschriften eine Ebene angehoben.",
+    "Quellenabsätze bleiben beim letzten Abschnitt ihres bisherigen Zusammenhangs.",
+    "Alte Kapitel-/Abschnittsnummern und bandübergreifende Verweise sind vor Veröffentlichung zu überarbeiten.",
+    "Überblickskapitel bleiben eigene Grundlagenbände; keine stillschweigende Umwandlung in Vorworte.",
+    "Bilder behalten Quelldaten, beginnen hier jedoch als Entwurf. Keine Freigabe wurde übernommen."
+  ]
+}

@@ -1,0 +1,34 @@
+---
+id: sec-06-01-sicherheitslage
+number: '6.1'
+title: Sicherheitslage
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 6.1 Sicherheitslage
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Lage in Libyen und an der Grenze, Ölfelder und Terminals vor der Küste, militärische Sperrgebiete, Fischfarmen und Schutzgebiete.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Die Vorlage stammt aus dem Januar 2011, also aus der Zeit unmittelbar vor dem Umbruch in Tunesien und vor dem Bürgerkrieg in Libyen. Alles, was sie über Häfen, Lotsen, Behörden und Erreichbarkeit in Libyen sagt, beschreibt einen Staat, den es so nicht mehr gibt. Die Angaben dieses Bandes zu Libyen sind deshalb als nautische Beschreibung der Küste zu lesen, nicht als Hinweis, dass ein Anlaufen möglich oder ratsam ist.
+
+Das Auswärtige Amt warnt vor Reisen nach Libyen. Das Land hat zwei konkurrierende Regierungen im Westen und im Osten, der Staat hat kein Gewaltmonopol, die Lage in Tripolis gilt als brüchig, und Zawiya westlich der Hauptstadt wird als Brennpunkt genannt (AA, Stand 2.12.2026). Der Seglerdienst noonsite rät seit 2014 durchgehend davon ab, Libyen anzulaufen, und nennt Kriminalität und Entführungsgefahr (noonsite, Security, aktualisiert November 2023). Berichte über festgesetzte Yachten fanden sich in den geprüften Quellen nicht; daraus folgt nicht, dass es keine gab.
+
+Auch der Süden Tunesiens ist betroffen. Das Auswärtige Amt rät von Reisen südlich einer Linie ab, die von der algerischen Grenze über Tozeur, Douz und Tataouine bis Zarzis reicht; Ben Guerdane und die Region an der libyschen Grenze gelten als besonders angespannt. Entlang der ganzen libyschen Grenze liegt ein etwa 20 km breites militärisches Sperrgebiet, das nur mit Genehmigung betreten werden darf. Für das ganze Land gilt der Ausnahmezustand, die Terrorgefahr ist erhöht; im Mai 2023 gab es einen Anschlag an der Synagoge La Ghriba auf Djerba. Militärische Anlagen dürfen nicht fotografiert, Drohnen nicht geflogen werden (AA, Stand 3.12.2026). Für die Küstenorte, die Yachten anlaufen, nennen Seglerberichte vor allem Gelegenheitsdiebstahl.
+
+Wegen der Migration über das zentrale Mittelmeer patrouillieren Marine und Küstenwachen verstärkt zwischen Sizilien, Malta, Tunesien und Libyen. Nachts ist mit kleinen, unbeleuchteten Booten voller Menschen zu rechnen (noonsite, 2023). Wer auf ein Boot in Seenot trifft, ist zur Hilfe verpflichtet und meldet den Fall der nächsten Rettungsleitstelle; Kontrollen durch Küstenwachen sind in diesem Seegebiet häufig.

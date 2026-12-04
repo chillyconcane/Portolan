@@ -1,0 +1,28 @@
+---
+id: sec-03-01-ueberblick
+number: '3.1'
+title: Überblick
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 3.1 Überblick
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Der ostsetzende Küstenstrom, die für das Mittelmeer ungewöhnlich hohen Gezeiten im Golf von Gabès, ausgedehnte Flachwasserzonen und kurzer, steiler Seegang.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Auffällig sind in diesem Revier zwei Dinge: Im Golf von Gabès gibt es Gezeiten, wie man sie im Mittelmeer sonst kaum kennt, und an der libyschen Küste können Wind und Schwall den Wasserstand und die Ströme vor den Häfen stärker verändern als die Gezeit.
