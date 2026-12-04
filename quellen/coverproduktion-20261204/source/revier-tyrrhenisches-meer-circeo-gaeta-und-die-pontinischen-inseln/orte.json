@@ -1,0 +1,75 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Capo Circeo",
+      "point": {
+        "lat": 41.233333333333334,
+        "lon": 13.066666666666666
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "13.18, S. 306"
+    },
+    {
+      "label": "Palmarola",
+      "point": {
+        "lat": 40.93333333333333,
+        "lon": 12.85
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "13.19, S. 307"
+    },
+    {
+      "label": "Ponza",
+      "point": {
+        "lat": 40.9,
+        "lon": 12.966666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "13.20, S. 307"
+    },
+    {
+      "label": "Ventotene",
+      "point": {
+        "lat": 40.8,
+        "lon": 13.433333333333334
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "13.20, S. 307"
+    },
+    {
+      "label": "Gaeta",
+      "point": {
+        "lat": 41.21666666666667,
+        "lon": 13.583333333333334
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "13.22, S. 307"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+  "sources": [
+    {
+      "id": "src-amp-ventotene-2025",
+      "type": "webpage",
+      "title": "Disciplinare integrativo Ventotene 2025",
+      "author": [
+        {
+          "literal": "Area Marina Protetta Isole di Ventotene e Santo Stefano"
+        }
+      ],
+      "URL": "https://www.riservaventotene.it/pdf/Disciplinare_integrativo_Ventotene_2025.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Stand 2025, abgerufen 04.12.2026; Zonen und Ankerberechtigungen."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 306–309; PDF-Seiten 313–316."
+}

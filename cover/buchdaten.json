@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-tyrrhenisches-meer-circeo-gaeta-und-die-pontinischen-inseln",
+  "source_commit": "5ad744820181b78668440e109da37ef715f79e65",
+  "title": "Circeo, Gaeta und die Pontinischen Inseln",
+  "title_short": "Circeo, Gaeta und die Pontinischen Inseln",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

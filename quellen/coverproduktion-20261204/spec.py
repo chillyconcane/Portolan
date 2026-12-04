@@ -1,0 +1,1 @@
+SPECS={'revier-tyrrhenisches-meer-circeo-gaeta-und-die-pontinischen-inseln': ([12.7, 40.65, 13.85, 41.4], [('Capo Circeo', 41.233333333333334, 13.066666666666666), ('Palmarola', 40.93333333333333, 12.85), ('Ponza', 40.9, 12.966666666666667), ('Ventotene', 40.8, 13.433333333333334), ('Gaeta', 41.21666666666667, 13.583333333333334)])}
