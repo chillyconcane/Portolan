@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-suedaegaeis-kreta-west-und-suedkueste",
+    "branch": "buch/revier-suedaegaeis-kreta-west-und-suedkueste",
+    "sha": "e48b47e559e152cf120ad3fac1605000ffbea9c9",
+    "library": {
+      "title_short": "Kreta: West- und Südküste",
+      "title": "Kreta: West- und Südküste"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.6.16–6.29; gedruckte S.108–111, PDF-S.113–116.",
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt.",
+    "coordinate_sources": [
+      "src-nga-pub132-2020-stand2024"
+    ]
+  }
+]

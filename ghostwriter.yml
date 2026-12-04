@@ -85,39 +85,51 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Kissamos und Gramvousa
       path: chapters/01-kissamos-und-gramvousa/sections/01-ueberblick.md
+    - id: sec-01-02-offene-westkueste
+      title: Offene Westküste
+      path: chapters/01-kissamos-und-gramvousa/sections/02-offene-westkueste.md
   - id: ch-02-paleochora-und-sfakia
     title: Paleochora und Sfakia
     path: chapters/02-paleochora-und-sfakia
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Paleochora
       path: chapters/02-paleochora-und-sfakia/sections/01-ueberblick.md
+    - id: sec-02-02-loutro-und-sfakia
+      title: Loutro und Sfakia
+      path: chapters/02-paleochora-und-sfakia/sections/02-loutro-und-sfakia.md
   - id: ch-03-agia-galini-und-kaloi-limenes
     title: Agia Galini und Kaloi Limenes
     path: chapters/03-agia-galini-und-kaloi-limenes
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Agia Galini und Messara
       path: chapters/03-agia-galini-und-kaloi-limenes/sections/01-ueberblick.md
+    - id: sec-03-02-kaloi-limenes-und-die-bunkerstation
+      title: Kaloi Limenes und die Bunkerstation
+      path: chapters/03-agia-galini-und-kaloi-limenes/sections/02-kaloi-limenes-und-die-bunkerstation.md
   - id: ch-04-ierapetra
     title: Ierapetra
     path: chapters/04-ierapetra
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Ierapetra und die südöstliche Küste
       path: chapters/04-ierapetra/sections/01-ueberblick.md
+    - id: sec-04-02-chrissi-und-koufonisi
+      title: Chrissi und Koufonisi
+      path: chapters/04-ierapetra/sections/02-chrissi-und-koufonisi.md
   - id: ch-05-gavdos
     title: Gavdos
     path: chapters/05-gavdos
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Gavdos und Gavdopoula
       path: chapters/05-gavdos/sections/01-ueberblick.md
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
@@ -143,3 +155,7 @@ sources:
     title: Für die Recherche verwendete Quellen
 public:
   show: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

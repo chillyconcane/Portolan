@@ -1,0 +1,145 @@
+{
+  "branch": "buch/revier-suedaegaeis-kreta-west-und-suedkueste",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.6.16–6.29; gedruckte S.108–111, PDF-S.113–116.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-kissamos-und-gramvousa",
+      "sections": [
+        {
+          "title": "Kissamos und Gramvousa",
+          "manuscript": "Kissamos liegt am Kopf eines nach Norden offenen Golfs. Die NGA beschreibt einen kleinen Hafen nordwestlich des Orts mit 6,5 m an den Liegeplätzen, rät vom Ankern im weiten Golf wegen Nordexposition und schlechten Halts jedoch allgemein ab. Gramvousa westlich besitzt steile, riffgesäumte Ufer und eine auffällige Festungsruine. Zwischen ihrer Südspitze und Tigani liegt ein ortskundig nutzbarer Ankerraum auf 6–15 m. Südlich der Insel ist ein gefährliches Wrack verzeichnet. [@src-nga-pub132-2020-stand2024, Abschn. 6.27–6.29, S. 110–111]"
+        },
+        {
+          "title": "Offene Westküste",
+          "manuscript": "Kretas Westküste ist winterlicher Dünung aus dem Ionischen Becken ausgesetzt. Kleine Buchten sind meist von küstennahen Felsen begleitet. Bei Koutri nennt die NGA 20–29 m, überwiegend Fels mit Sandflecken. Elafonisi im Südwesten ist niedrig und von zahlreichen Felsstellen umgeben; der enge Weg zum Festland ist weitgehend versperrt. Bei schlechtem Südwestwetter tritt hier sehr große Dünung auf. Vroulia südöstlich bietet bei Nordsturm einen beschriebenen vorübergehenden Ankerraum auf 14–22 m Sand. [@src-nga-pub132-2020-stand2024, Abschn. 6.16–6.17,6.27, S. 108,110]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-paleochora-und-sfakia",
+      "sections": [
+        {
+          "title": "Paleochora",
+          "manuscript": "Paleochora bildet eine niedrige Halbinsel mit Festungsresten. Der Ort liegt am östlichen Isthmus; weiße Kirche mit roter Kuppel und hoher Turm sind auffällig. Der östliche kleine Bootshafen ist durch eine Mole geschützt. Westlich liegt eine ortskundig nutzbare Ankernische. Die NGA liefert hier keinen vollständigen Tiefenplan des Hafens. Umliegende Kaps und Felsen, darunter Schisto vor dem Südwestende, sind bei der Küstenannäherung eigenständig zu berücksichtigen. [@src-nga-pub132-2020-stand2024, Abschn. 6.18, S. 108]"
+        },
+        {
+          "title": "Loutro und Sfakia",
+          "manuscript": "Loutro liegt östlich des riffgesäumten Kaps Mouros. Die NGA nennt 28–37 m Sand vor dem Eingang und für kleine ortskundige Fahrzeuge 27–36 m nördlich des westlichen Inselchens. Sie bezeichnet den Raum als günstigen winterlichen Schutzplatz dieser Südküste. Sfakia weiter östlich besitzt dagegen nur eine Sommerreede auf 28 m Sand mit gutem Halt. Nordwind erzeugt entlang der Südküste schwere plötzliche Fallböen aus den Bergen. [@src-nga-pub132-2020-stand2024, Abschn. 6.16,6.18, S. 108]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-agia-galini-und-kaloi-limenes",
+      "sections": [
+        {
+          "title": "Agia Galini und Messara",
+          "manuscript": "Agia Galini liegt an der Nordseite des Messara-Golfs. Der Kleinhafen besitzt in der NGA 1–6 m und schützt gegen Südwest, West und Nord. Südöstlich des Wellenbrecherkopfs sind mit Ortskenntnis 7–10 m als Ankerraum genannt. Vor der westlichen Golfeinfahrt liegen die beiden hohen Paximadia-Inseln; ihr enger Zwischenraum ist von Felsen belegt. Die offenen Messara-Flächen reagieren auf Wetter und Fallböen anders als der kleine Hafen. [@src-nga-pub132-2020-stand2024, Abschn. 6.20–6.21, S. 109]"
+        },
+        {
+          "title": "Kaloi Limenes und die Bunkerstation",
+          "manuscript": "Kaloi Limenes besitzt im westlichen Teil natürlichen Schutz. Auf Agios Pavlos liegen Tanks und Bunkerpiers, südlich der Insel zahlreiche Felsen. Kabelverbote, die schwarze Mavronisi-Felsinsel und weitere Randsäume unterbrechen den Ankerraum. Bei Nord oder West nennt die NGA zwischen Agios Pavlos und Mavronisi 10–37 m. Der Schutz bei Nord ist günstiger als im offenen Messara-Golf, doch die industrielle Bunkeranlage ist kein allgemeiner Kleinfahrzeugliegeplatz. [@src-nga-pub132-2020-stand2024, Abschn. 6.21–6.22, S. 109]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-ierapetra",
+      "sections": [
+        {
+          "title": "Ierapetra und die südöstliche Küste",
+          "manuscript": "Ierapetra liegt an einer niedrigen Spitze mit auffälligem Fort und Bootshafen. Östlich des Forts nennt die NGA für ortskundige kleine Fahrzeuge 7–9 m Sand. Weiter östlich stehen bei Fotia Felsen vor; Makry Gialos bietet zeitweiliges Ankern auf Sand, wird aber an der Osteinfahrt von flachen Einzelsteinen begleitet. An der südöstlichen Küste können Nordwindböen aus den Bergen so heftig sein, dass die NGA selbst innerhalb von 4–5 sm vor der Küste vor gefährlicher Passage warnt. [@src-nga-pub132-2020-stand2024, Abschn. 6.16,6.24–6.25, S. 108,110]"
+        },
+        {
+          "title": "Chrissi und Koufonisi",
+          "manuscript": "Chrissi südlich Ierapetras ist niedrig und besitzt je nach Wind vor Nord- oder Südufer vorübergehenden Schutz. Bei Südwind nennt die NGA 15 m feinen Sand nordöstlich des Inselendes; bei Südost- oder Südsturm 18–37 m weißen Sand mit mindestens 0,5 sm Abstand vom Nordufer. Koufonisi weiter östlich ist von Inselchen, Riffen und Wracks umgeben. Seine Verbindung zum Festland ist in der Mitte tief, bei Nordwind jedoch außergewöhnlich böig. Nautisch beschriebener Schutz bedeutet keine heutige naturschutzrechtliche Ankererlaubnis. [@src-nga-pub132-2020-stand2024, Abschn. 6.24–6.26, S. 110]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-gavdos",
+      "sections": [
+        {
+          "title": "Gavdos und Gavdopoula",
+          "manuscript": "Gavdos liegt südlich Loutros. Hohe Kliffs prägen den Südwesten, niedriger flach abfallender Grund den Norden. Ein unterseeisches Riff mit zwei Felsinselchen reicht bis 1,6 sm nordwärts. Die NGA nennt ortskundigen Fahrzeugen vor der Ostküste 20–40 m auf Schlick und Sand, bei Nordwind außerdem 25 m östlich der Südspitze Tripiti mit ihren drei natürlichen Bögen. Gavdopoula liegt nordwestlich; im Zwischenraum empfiehlt die Quelle die ihr nähere Seite. Zwischen Gavdos und Kreta sind wechselnde Ströme bis 3,5 kn beobachtet. [@src-nga-pub132-2020-stand2024, Abschn. 6.19, S. 108–109]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-hnhs-ntm-20261204",
+      "type": "webpage",
+      "title": "Notices to Mariners",
+      "author": [
+        {
+          "literal": "Hellenic Navy Hydrographic Service"
+        }
+      ],
+      "URL": "https://hnhs.gr/en/online-services/notices-to-mariners/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "map": {
+    "bbox": [
+      23.3,
+      34.65,
+      26.4,
+      35.77
+    ],
+    "places": [
+      {
+        "label": "Kissamos",
+        "lat": 35.5,
+        "lon": 23.666666666666668,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "6.29, S.111"
+      },
+      {
+        "label": "Gramvousa",
+        "lat": 35.61666666666667,
+        "lon": 23.583333333333332,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "6.28, S.110"
+      },
+      {
+        "label": "Paleochora",
+        "lat": 35.233333333333334,
+        "lon": 23.683333333333334,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "6.18, S.108"
+      },
+      {
+        "label": "Kaloi Limenes",
+        "lat": 34.93333333333333,
+        "lon": 24.816666666666666,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "6.22, S.109"
+      },
+      {
+        "label": "Ierapetra",
+        "lat": 35,
+        "lon": 25.733333333333334,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "6.24, S.109"
+      },
+      {
+        "label": "Gavdos",
+        "lat": 34.833333333333336,
+        "lon": 24.083333333333332,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "6.19, S.108"
+      }
+    ],
+    "labels": [],
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+  },
+  "cover_back": "Kretas West- und Südküste führt von Kissamos und Gramvousa über Elafonisi, Paleochora und Sfakia bis Agia Galini, Kaloi Limenes und Ierapetra. Gavdos und Gavdopoula liegen südlich abgesetzt. Die Strecke verbindet offene Küsten, kleinere Naturbuchten und nur wenige befestigte Hafenräume unter hohem Gebirge.\n\nKliffs, markante Schluchten und felsige Kaps prägen die Südküste. Die Westseite besitzt zahlreiche küstennahe Riffe und winterliche Dünungsexposition. Südlich Ierapetras liegt das niedrige Chrissi; Gavdos verbindet hohe Südwestkliffs mit flacheren nördlichen Rändern und einem weit vorgeschobenen unterseeischen Riff mit kleinen Felsinseln.\n\nNordwind erzeugt entlang der Südküste plötzlich schwere Fallböen. Gute Ankertiefen liegen oft dicht vor rasch abfallendem Grund. Loutro und Kaloi Limenes bieten andere Schutzrichtungen als offene Reeden bei Sfakia oder Ierapetra. Zwischen Gavdos und Kreta treten kräftige, in der Richtung wechselnde Ströme auf."
+}
