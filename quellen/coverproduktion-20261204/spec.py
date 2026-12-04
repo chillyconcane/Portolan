@@ -1,0 +1,1 @@
+SPECS={'revier-nordaegaeis-grundlagen': ((22.3, 37.2, 27.5, 41.4), [('Skiathos', 39.16, 23.49), ('Thessaloniki', 40.64, 22.94), ('Kavala', 40.94, 24.41), ('Mytilene', 39.11, 26.55), ('Samos', 37.75, 26.98)])}

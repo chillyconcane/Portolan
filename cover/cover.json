@@ -1,0 +1,13 @@
+{
+  "book_branch": "buch/revier-nordaegaeis-grundlagen",
+  "source_commit": "220c515290a9ecc50c8f9e38d00b31bfb895708b",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "reference_image_id": "ref-img-cover-nordaegaeis-reviergrundlagen-portolan-2026",
+  "status": "draft",
+  "image_approved": false,
+  "print_ready": false,
+  "spine_width": "illustrative_only"
+}
