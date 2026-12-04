@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-suedaegaeis-mittlere-kykladen",
+  "source_commit": "57cacc556bf33cdb6bec7427747fc7381c7c4ba5",
+  "title": "Mittlere Kykladen",
+  "title_short": "Mittlere Kykladen",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

@@ -1,0 +1,136 @@
+{
+  "branch": "buch/revier-suedaegaeis-mittlere-kykladen",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.14.18–14.26; gedruckte S.226–228, PDF-S.219–221.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-paros-und-antiparos",
+      "sections": [
+        {
+          "title": "Paros und Antiparos",
+          "manuscript": "Paros besitzt zwei hohe Gipfel und stark gegliederte, von Inseln und Riffen begleitete Ufer. Parikia liegt an der Nordwestseite; die Anfahrt von Westen führt nach der NGA nördlich der Portes-Felsen. Zahlreiche Riffe mit mindestens 6,6 m begleiten die Inselkette südwestlich der Bucht. Antiparos ist im engen Zwischenraum zu Paros durch Felsen und Untiefen getrennt; die Quelle beschreibt dort zwei flache örtliche Bootskanäle. Die äußeren Tiefen sind keine Aussage zur Passierbarkeit dieser inneren Wege. [@src-nga-pub132-2020-stand2024, Abschn. 14.20,14.22, S. 226–227]"
+        },
+        {
+          "title": "Naoussa und Despotiko",
+          "manuscript": "Naoussa bildet einen großen Naturhafen mit mehreren getrennten Einschnitten: Agios Ioannis mit 11–16 m, Plastira mit 7–10 m und Langeri mit 11 m, dessen Eingang von Untiefen belegt ist. Vor der nordöstlichen Halbinsel stehen Felsen bis 0,9 sm vor. Despotiko südwestlich Antiparos bietet mit Ortskenntnis 5–10 m festen Sand; Tsimindiri sperrt die nördliche Verbindung bis auf flache Bootskanäle. Die gedruckte Kratzi-Position 37°38′N in14.21 passt nicht zum beschriebenen Paros-Ostufer und wird nicht verwendet. [@src-nga-pub132-2020-stand2024, Abschn. 14.20–14.21, S. 226–227]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-naxos",
+      "sections": [
+        {
+          "title": "Naxos: Stadt und Westküste",
+          "manuscript": "Naxos ist die größte Kykladeninsel und gebirgig. Die Stadt an der Westseite liegt auf einem Kegelhügel; die vorgelagerte, dammverbundene Apollon-Insel trägt den sichtbaren Tempelrest. Die NGA nennt bis 7 m am Hauptpier. Die Außenbucht ist nach Norden offen; zeitweise macht Dünung die Reede unsicher. Frouros vor Moungri ist fast überspült, weitere flache Felsstellen liegen daneben. Der Weg nördlich dieser Gefahren wird gegenüber dem engen Zwischenraum empfohlen. [@src-nga-pub132-2020-stand2024, Abschn. 14.23–14.24, S. 227]"
+        },
+        {
+          "title": "Südliche Buchten und Chapman Rock",
+          "manuscript": "Kalando im Süden bietet bei Nordwind 15–35 m, günstiger auf 18 m festem Sand. Um Roga an der Südwestseite liegen Buchten mit 9–16 m. Prokopi besitzt 11–13 m auf Sand und Bewuchs mit gutem Halt, aber Chapman Rock südwestlich des Kaps hat nur 2,5 m; südlich davon liegt ein gefährliches Wrack. An Südost- und Südwestküste reichen Felsen und Flachstellen stellenweise bis 0,9 sm vor. [@src-nga-pub132-2020-stand2024, Abschn. 14.23–14.24, S. 227]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-die-kleinen-kykladen",
+      "sections": [
+        {
+          "title": "Koufonisia und Keros",
+          "manuscript": "Die Kleinen Kykladen bilden ein unübersichtliches Feld aus Inseln, Felsen und einzelnen flachen Verbindungen. Zwischen Ano und Kato Koufonisi nennt die NGA 5–7 m; bei günstigen Bedingungen sind im südöstlichen Zugang 11–15 m auf festem Sand als Ankerraum beschrieben. Südöstlich liegt Keros mit weiteren vorgelagerten Inselchen. Drima und Antikaros weiter südlich besitzen zwischen sich nur rund 3 m. Diese Wege setzen Ortskenntnis und die konkrete Tiefgangsprüfung voraus. [@src-nga-pub132-2020-stand2024, Abschn. 14.25, S. 228]"
+        },
+        {
+          "title": "Schinoussa, Iraklia und Donoussa",
+          "manuscript": "Schinoussa ist von Felsen und Untiefen begleitet; Psili Ammos und Mersini sind örtliche Schutzräume für kleine Fahrzeuge. Iraklia steigt an der Südküste steil bis zum Pappas auf und besitzt weitere Inselchen vor West- und Ostseite. Donoussa im Nordosten ist küstennah tief, doch besonders vor Nord-, Nordwest- und Südwestseite stehen Gefahren bis 1 sm vor. Die NGA nennt eine weiße Kapelle am Kopf der südlichen Dendron-Bucht, aber keinen vollständigen Tiefenplan des Inselhafens. [@src-nga-pub132-2020-stand2024, Abschn. 14.25–14.26, S. 228]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-amorgos",
+      "sections": [
+        {
+          "title": "Amorgos: Katapola",
+          "manuscript": "Amorgos besitzt hohe, teils unmittelbar aus dem Meer steigende Kliffs. Katapola an der Nordwestseite bietet am Kopf guten Halt auf hellem Sand unter 20 m; die NGA beschreibt sicheren Aufenthalt auch bei starkem Nordost mit Böen. Nahe dem Nordufer liegt jedoch eine 5-m-Stelle. Der Ortshafen besitzt einen 60-m-Hauptkai. Westlich liegen Gramvousa und vorgelagerte Felsen; der enge südliche Weg ist zwar mit 13 m beschrieben, wird wegen felsiger Ränder jedoch gegenüber dem äußeren Weg nördlich der Inselchen zurückgestellt. [@src-nga-pub132-2020-stand2024, Abschn. 14.18, S. 226]"
+        },
+        {
+          "title": "Nikouria und Aigiali",
+          "manuscript": "Die Verbindung östlich Nikourias zum Inselufer ist flach und unrein. Südlich der Insel liegt Kalotiri mit 33–37 m, nach Westen offen und böenanfällig. Aigiali liegt in der ebenfalls westoffenen Agia-Anna-Bucht, deren loser Kies schlecht hält; die NGA nennt nur einen Notankerraum auf 25 m im Nordostwinkel. Am Fährliegeplatz sind bis 6 m beschrieben. Bei unbeständigem Wetter treten plötzliche Windwechsel und schwere Böen auf. Die Amorgos-Südküste bietet laut Quelle keine bedeutenden Schutzräume. [@src-nga-pub132-2020-stand2024, Abschn. 14.19, S. 226]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-hnhs-ntm-20261204",
+      "type": "webpage",
+      "title": "Notices to Mariners",
+      "author": [
+        {
+          "literal": "Hellenic Navy Hydrographic Service"
+        }
+      ],
+      "URL": "https://hnhs.gr/en/online-services/notices-to-mariners/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "map": {
+    "bbox": [
+      24.85,
+      36.67,
+      26.22,
+      37.3
+    ],
+    "places": [
+      {
+        "label": "Paros",
+        "lat": 37.05,
+        "lon": 25.183333333333334,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "14.20, S.226"
+      },
+      {
+        "label": "Antiparos",
+        "lat": 37,
+        "lon": 25.05,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "14.20, S.226"
+      },
+      {
+        "label": "Naxos-Stadt",
+        "lat": 37.1,
+        "lon": 25.35,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "14.24, S.227"
+      },
+      {
+        "label": "Koufonisia",
+        "lat": 36.93333333333333,
+        "lon": 25.6,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "14.25, S.228"
+      },
+      {
+        "label": "Iraklia",
+        "lat": 36.833333333333336,
+        "lon": 25.45,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "14.26, S.228"
+      },
+      {
+        "label": "Katapola",
+        "lat": 36.833333333333336,
+        "lon": 25.866666666666667,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "14.18, S.226"
+      }
+    ],
+    "labels": [],
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+  },
+  "cover_back": "Die Mittleren Kykladen verbinden Paros und Antiparos mit Naxos, den Kleinen Kykladen und Amorgos. Naoussa und Parikia gliedern Paros Nord- und Westseite. Naxos besitzt eigene westliche und südliche Reeden; östlich folgen kleinere Inselgruppen bis zu den tiefen Einschnitten von Katapola und Aigiali.\n\nHohe Inselberge stehen neben niedrigen Inselchen, Felsketten und flachen Verbindungen. Antiparos und Despotiko besitzen enge innere Wege, die sich stark von den tiefen äußeren Straßen unterscheiden. Amorgos bildet den schroffen östlichen Abschluss mit hohen Kliffs und wenigen bedeutenden Schutzräumen an der Südküste.\n\nNordwind, wechselnder Strom und Fallböen bestimmen die nutzbaren Buchten. Naxos-Stadts Reede kann durch Dünung unsicher werden, während Katapola im Inneren guten Halt bietet. Riffe, Kabel und flache Bootskanäle begrenzen die kleinen Inselpassagen; tiefe Außenwasser sind keine Gewähr für freie innere Wege."
+}
