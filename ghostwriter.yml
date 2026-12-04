@@ -85,24 +85,33 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: La Ciotat und Île Verte
       path: chapters/01-la-ciotat/sections/01-ueberblick.md
+    - id: sec-01-02-reede-und-haltegrund
+      title: Reede und Haltegrund
+      path: chapters/01-la-ciotat/sections/02-reede-und-haltegrund.md
   - id: ch-02-les-lecques-und-bandol
     title: Les Lecques und Bandol
     path: chapters/02-les-lecques-und-bandol
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Les Lecques
       path: chapters/02-les-lecques-und-bandol/sections/01-ueberblick.md
+    - id: sec-02-02-bandol-und-bendor
+      title: Bandol und Bendor
+      path: chapters/02-les-lecques-und-bandol/sections/02-bandol-und-bendor.md
   - id: ch-03-sanary-sur-mer-und-le-brusc
     title: Sanary-sur-Mer und Le Brusc
     path: chapters/03-sanary-sur-mer-und-le-brusc
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Sanary und La Coudoulière
       path: chapters/03-sanary-sur-mer-und-le-brusc/sections/01-ueberblick.md
+    - id: sec-03-02-le-brusc-embiez-und-rouveau
+      title: Le Brusc, Embiez und Rouveau
+      path: chapters/03-sanary-sur-mer-und-le-brusc/sections/02-le-brusc-embiez-und-rouveau.md
 public:
   show: true
 style:
@@ -123,3 +132,7 @@ style:
 ai_disclosure:
   mode: functions
   placement: imprint
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

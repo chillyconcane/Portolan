@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-provence-und-golfe-du-lion-von-la-ciotat-bis-cap-sicie",
+  "source_commit": "452d9a85c278bb0fc53b2a73b21b7076344f498e",
+  "title": "Von La Ciotat bis Cap Sicié",
+  "title_short": "Von La Ciotat bis Cap Sicié",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

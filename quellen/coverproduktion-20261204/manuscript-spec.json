@@ -1,0 +1,147 @@
+{
+  "branch": "buch/revier-provence-und-golfe-du-lion-von-la-ciotat-bis-cap-sicie",
+  "source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.30–9.35, gedruckte S. 178–180, PDF-S. 187–189. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-la-ciotat",
+      "sections": [
+        {
+          "title": "La Ciotat und Île Verte",
+          "manuscript": "Bec de l’Aigle bildet hohe, kahle, gelbliche Kliffs; nördlich schließen sich rötliche Steilwände an. Östlich liegt Île Verte, westlich davon eine 0,9-m-Untiefe. La Ciotat liegt im Westteil der Bucht, Les Lecques im Nordosten. Die NGA beschreibt Werft, Yacht- und Fischereiverkehr und bezeichnet den Hafen als für kommerziellen Umschlag geschlossen. Die Formulierung ist der Stand Juli 2025, keine Aussage über den heutigen Werftbetrieb. [@src-nga-pub131-2025, Abschn. 9.30–9.31, S. 178–179]"
+        },
+        {
+          "title": "Reede und Haltegrund",
+          "manuscript": "Schlamm und Seegras halten nach NGA schlecht; bei starkem Wind können Fahrzeuge vertreiben. Weiter außen fällt der Grund steil ab. Die Quelle nennt einen küstennahen Liegeraum nordöstlich des Hafens und 14 m in der Rade de Ceyreste. Zugleich sind beschränkte Ankerflächen und ein Hindernis verzeichnet. Der Nationalpark veröffentlicht für große Fahrzeuge eigene Pflichtzonen in La Ciotat und Saint-Cyr. Die alte Reedenbeschreibung ist deshalb mit dem aktuellen Flächenplan zu verbinden. [@src-calanques-west] [@src-nga-pub131-2025, Abschn. 9.31, S. 179]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-les-lecques-und-bandol",
+      "sections": [
+        {
+          "title": "Les Lecques",
+          "manuscript": "Les Lecques besitzt zwei durch einen Wellenbrecher geschützte Becken und umfangreiche Yachtanlagen. Die NGA nennt für ortskundige Fahrzeuge 9 m zum Ankern südöstlich des Hafens. Pointe du Deffend fällt mit weißen Kliffs auf; östlich folgt die rötliche Baie de la Moutte mit eigener Wasserflugzeugfläche und seewärtiger Rohrleitung. Die geschützte Marina und die offenen Zwischenbuchten sind unterschiedliche Liegesituationen. [@src-nga-pub131-2025, Abschn. 9.30, S. 178]"
+        },
+        {
+          "title": "Bandol und Bendor",
+          "manuscript": "Die Insel vor Bandol ist durch eine Bank mit nur 0,2 bis 2 m vom nördlichen Vorsprung getrennt. La Fourmigue östlich davon steht auf einer Untiefe; die NGA warnt vor der Passage zwischen ihrer Bake und der Insel. Auch Cride besitzt ein südwestliches Riff. Bandols Hafen dient Yachten und Kleinfahrzeugen; die Quelle nennt Tiefgänge bis 4 m, aber Versandungsgefahr. Östlich der Einfahrt liegt unreiner Grund aus versenkten Moorings. [@src-nga-pub131-2025, Abschn. 9.32–9.33, S. 179]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-sanary-sur-mer-und-le-brusc",
+      "sections": [
+        {
+          "title": "Sanary und La Coudoulière",
+          "manuscript": "Sanarys Bucht schützt nach NGA gegen Nordwest über Nordost bis Südost. Starker West- oder Südwestwind schickt dagegen schwere See hinein. Süd-südwestlich der Einfahrt nennt die Quelle 10 bis 12 m über gut haltendem Sand und Seegras, westlich des Hafens eine Abwasserleitung. La Coudoulière ist ein eigener Kleinfahrzeughafen; vor seiner west-nordwestlichen Zufahrt liegt ein gemeldetes Hindernis. Süd-südwestlich Cride besteht ein wegen Minen ausgewiesenes Anker-, Fischerei- und Tauchverbot. [@src-nga-pub131-2025, Abschn. 9.33, S. 179]"
+        },
+        {
+          "title": "Le Brusc, Embiez und Rouveau",
+          "manuscript": "Le Bruscs Einfahrt ist nach NGA 46 m breit. Westlich ziehen Bänke und Inseln bis Grand Rouveau und zu den Magnons-Riffen vor. Die Passage zwischen Embiez und Grand Rouveau ist durch zahlreiche Felsen versperrt. Port Saint-Pierre an Embiez’ Nordseite wird über ein markiertes Fahrwasser erreicht. Die Reede von Brusc schützt gegen Ost über Süd bis Westsüdwest, hält aber besonders im Norden schlecht. Die NGA nennt 11 bis 13 m als örtlich besseren Liegeraum; Kabel- und militärische Übungsgebiete südlich der Inseln begrenzen die Nutzung zusätzlich. [@src-nga-pub131-2025, Abschn. 9.34–9.35, S. 179–180]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-calanques-west",
+      "type": "webpage",
+      "title": "Navigation et mouillage",
+      "author": [
+        {
+          "literal": "Parc national des Calanques"
+        }
+      ],
+      "URL": "https://calanques-parcnational.fr/navigation-et-mouillage",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    }
+  ],
+  "map": {
+    "bbox": [
+      5.48,
+      42.95,
+      6,
+      43.3
+    ],
+    "places": [
+      {
+        "label": "La Ciotat",
+        "lat": 43.166666666666664,
+        "lon": 5.616666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.31, S. 178 / PDF 187"
+      },
+      {
+        "label": "Pointe du Deffend",
+        "lat": 43.15,
+        "lon": 5.7,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.30, S. 178 / PDF 187"
+      },
+      {
+        "label": "Bandol",
+        "lat": 43.13333333333333,
+        "lon": 5.75,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.33, S. 179 / PDF 188"
+      },
+      {
+        "label": "Le Brusc",
+        "lat": 43.083333333333336,
+        "lon": 5.8,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.34, S. 179 / PDF 188"
+      },
+      {
+        "label": "Cap Sicié",
+        "lat": 43.05,
+        "lon": 5.866666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.35, S. 180 / PDF 189"
+      }
+    ],
+    "labels": [
+      {
+        "label": "La Ciotat",
+        "lon": 5.616666666666667,
+        "lat": 43.166666666666664,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Pointe du Deffend",
+        "lon": 5.7,
+        "lat": 43.15,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Bandol",
+        "lon": 5.75,
+        "lat": 43.13333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Le Brusc",
+        "lon": 5.8,
+        "lat": 43.083333333333336,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Cap Sicié",
+        "lon": 5.866666666666667,
+        "lat": 43.05,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+  },
+  "cover_back": "Zwischen La Ciotat und Cap Sicié folgen die Bucht von Les Lecques, Bandol, Sanary und Le Brusc aufeinander. Hohe gelbliche und rötliche Kliffs gehen in kleinere Halbinseln und Inselgruppen über. Embiez und Rouveau bilden den äußeren Abschluss einer flachen, felsigen Küstenbank.\n\nWerftanlagen, Fischereibecken und große Marinas liegen neben offenen Reeden. Vor La Ciotat steht Île Verte, vor Bandol die riffgesäumte Insel mit engen Zwischenräumen. Bei Le Brusc führen markierte Fahrwasser zwischen Inseln und Untiefen zu den geschützten Hafenanlagen und trennen nutzbare Passagen voneinander.\n\nDer Haltegrund ist nicht überall zuverlässig: Vor La Ciotat und in Teilen der Brusc-Reede droht bei Starkwind Vertreiben. Sanary bleibt gegen West und Südwest offen. Rohrleitungen, versenkte Molenreste und militärisch genutzte Flächen begrenzen die Ansteuerung zusätzlich zur jeweiligen Wetterexposition."
+}

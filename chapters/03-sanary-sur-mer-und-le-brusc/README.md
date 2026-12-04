@@ -1,23 +1,12 @@
 # Kapitel 3 – Sanary-sur-Mer und Le Brusc
 
-## Kurzbeschreibung
-
-Hafen Sanary, Le Brusc und die Îles des Embiez, Rundung von Cap Sicié nach Toulon.
-
-## Ziel des Kapitels
-
-Sanary-sur-Mer und Le Brusc so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
+| 3.1 | Sanary und La Coudoulière | `revision` |
+| 3.2 | Le Brusc, Embiez und Rouveau | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

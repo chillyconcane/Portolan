@@ -1,0 +1,1 @@
+SPECS={'revier-provence-und-golfe-du-lion-von-la-ciotat-bis-cap-sicie': ([5.48, 42.95, 6, 43.3], [('La Ciotat', 43.166666666666664, 5.616666666666667), ('Pointe du Deffend', 43.15, 5.7), ('Bandol', 43.13333333333333, 5.75), ('Le Brusc', 43.083333333333336, 5.8), ('Cap Sicié', 43.05, 5.866666666666667)])}
