@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/spaniens-ostkueste",
+  "source_commit": "033ce2e2f172c29aa02360f853709d8da29d81a6",
+  "title": "Spaniens Ostküste – Costa Blanca bis Costa Brava",
+  "title_short": "Spaniens Ostküste",
+  "subtitle": "Costa Blanca bis Costa Brava",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
