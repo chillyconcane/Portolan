@@ -1,0 +1,13 @@
+{
+  "book_branch": "buch/test-dubrovnik-und-montenegro",
+  "source_commit": "7ab73b021a5ad99050f14ea53adfd34a465f0ec3",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "reference_image_id": "ref-img-cover-dubrovnik-und-montenegro-portolan-20261204",
+  "status": "draft",
+  "image_approved": false,
+  "print_ready": false,
+  "spine_width": "illustrative_only"
+}
