@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-aegypten-und-levante-syrien",
+  "source_commit": "71e6ba00202e939e4cdc6df7518f5b2b0b742229",
+  "title": "Syrien",
+  "title_short": "Syrien",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

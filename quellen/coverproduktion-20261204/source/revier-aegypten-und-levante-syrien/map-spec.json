@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    35.55,
+    34.6,
+    36.1,
+    36.05
+  ],
+  "places": [
+    {
+      "label": "Arwad",
+      "lat": 34.85,
+      "lon": 35.85,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "3.21, S. 63"
+    },
+    {
+      "label": "Tartus",
+      "lat": 34.9,
+      "lon": 35.86666666666667,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "3.22, S. 64"
+    },
+    {
+      "label": "Baniyas",
+      "lat": 35.18333333333333,
+      "lon": 35.95,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "3.23, S. 65"
+    },
+    {
+      "label": "Latakia",
+      "lat": 35.53333333333333,
+      "lon": 35.78333333333333,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "3.25, S. 67"
+    },
+    {
+      "label": "Ras al Bassit",
+      "lat": 35.86666666666667,
+      "lon": 35.8,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "3.26, S. 69"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Arwad",
+      "lat": 34.85,
+      "lon": 35.85,
+      "source": "src-nga-pub132-2020-stand2024"
+    },
+    {
+      "label": "Tartus",
+      "lat": 34.9,
+      "lon": 35.86666666666667,
+      "source": "src-nga-pub132-2020-stand2024"
+    },
+    {
+      "label": "Baniyas",
+      "lat": 35.18333333333333,
+      "lon": 35.95,
+      "source": "src-nga-pub132-2020-stand2024"
+    },
+    {
+      "label": "Latakia",
+      "lat": 35.53333333333333,
+      "lon": 35.78333333333333,
+      "source": "src-nga-pub132-2020-stand2024"
+    },
+    {
+      "label": "Ras al Bassit",
+      "lat": 35.86666666666667,
+      "lon": 35.8,
+      "source": "src-nga-pub132-2020-stand2024"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}
