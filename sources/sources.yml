@@ -1,0 +1,388 @@
+references:
+- id: src-nga-pub132-2011
+  type: book
+  title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2011
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Bethesda, MD
+  gw:
+    kind: book
+    license: gemeinfrei (17 U.S.C. § 105)
+- id: src-nga-pub113-2011
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of
+    Europe and Africa, the Mediterranean Sea, Black Sea and Azovskoye More'
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2011
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Bethesda, MD
+  gw:
+    kind: book
+    license: gemeinfrei (17 U.S.C. § 105)
+- id: src-web-aade-etepai
+  type: webpage
+  title: 'eTEPAI: Fee for Leisure Ships'
+  author:
+  - family: AADE
+    given: Unabhängige Behörde für öffentliche Einnahmen
+  URL: https://www.aade.gr/en/etepai
+  accessed: &id001
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-noonsite-greece
+  type: webpage
+  title: 'Greece: Formalities'
+  author:
+  - literal: Noonsite
+  URL: https://www.noonsite.com/place/greece/
+  accessed: *id001
+  gw:
+    kind: web
+- id: src-web-sailingissues-forecasts
+  type: webpage
+  title: Weather forecasts Greece
+  author:
+  - literal: Sailingissues.com
+  URL: https://sailingissues.com/forecasts.html
+  accessed: *id001
+  gw:
+    kind: web
+- id: src-web-aade-etepai-faq-2026
+  type: webpage
+  title: 'eTEPAI: Häufige Fragen (Stand 23.1.2026, griechisch)'
+  author:
+  - family: AADE
+    given: Unabhängige Behörde für öffentliche Einnahmen
+  URL: https://www.aade.gr/sites/default/files/2026-02/FAQs_e-tepai.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-aade-etepai-merkblatt
+  type: webpage
+  title: 'eTEPAI: Informationsblatt (englisch)'
+  author:
+  - family: AADE
+    given: Unabhängige Behörde für öffentliche Einnahmen
+  URL: https://aade.gr/dl_assets/etepai/etepai_e-brochure_en.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-aade-transit-log
+  type: webpage
+  title: Transit Log
+  author:
+  - family: AADE
+    given: Unabhängige Behörde für öffentliche Einnahmen
+  URL: https://www.aade.gr/en/transit-log
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-allovergreece-vhf
+  type: webpage
+  title: VHF channels in Greece
+  author:
+  - literal: All Over Greece
+  URL: https://www.allovergreece.com/en/vhf-channels-in-greece
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-hnhs-katalog-2017
+  type: webpage
+  title: 'Hellenic Navy Hydrographic Service: Catalogue of Nautical Charts and Publications
+    (12.10.2017)'
+  author:
+  - literal: Hellenic Navy Hydrographic Service
+  URL: https://iho.int/mtg_docs/enc/enc_availability/BckupCharts/Greece_HNHS_CATALOG_EN_20171012.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-ibiblio-lighthouses-crete
+  type: webpage
+  title: 'Lighthouses of Greece: Crete (rev. 30.11.2025)'
+  author:
+  - literal: The Lighthouse Directory
+  URL: https://ibiblio.org/lighthouse/grck.htm
+  accessed: &id002
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-ibiblio-lighthouses-dodecanese
+  type: webpage
+  title: 'Lighthouses of Greece: Dodecanese (rev. 9.10.2023)'
+  author:
+  - literal: The Lighthouse Directory
+  URL: https://ibiblio.org/lighthouse/grce.htm
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-itu-grc-2017
+  type: webpage
+  title: 'Coast stations: notes for Greece (Olympia Radio), Stand 1.8.2017'
+  author:
+  - literal: Internationale Fernmeldeunion (ITU)
+  URL: https://itu.int/mms/mars/coast/notes/GRC.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-itu-navtex-2011
+  type: webpage
+  title: Coast stations participating in the NAVTEX services (GMDSS.1/Circ.13, Annex
+    7)
+  author:
+  - literal: Internationale Fernmeldeunion (ITU)
+  URL: https://www.itu.int/net/ITU-R/terrestrial/docs/mars/Preface/Table4_CoastStationsParticipatingInTheNAVTEX-services.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-mfa-ees-2026
+  type: webpage
+  title: New EU Digital Entry/Exit System takes full effect on the 10th of April 2026
+    (16.4.2026)
+  author:
+  - family: Griechisches Außenministerium
+    given: Botschaft Dublin
+  URL: https://www.mfa.gr/ireland/en/?p=728
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-noonsite-2025
+  type: webpage
+  title: 'Cruising Greece: What to watch out for in 2025 (9.5.2025)'
+  author:
+  - literal: Noonsite
+  URL: https://v2.noonsite.com/?p=1157127
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-noonsite-etl-2024
+  type: webpage
+  title: 'Greece: New Digital Transit Log System for Foreign Yachts (16.8.2024, ergänzt
+    April 2025)'
+  author:
+  - literal: Noonsite
+  URL: https://www.noonsite.com/news/greece-new-digital-transit-log-system-for-foreign-yachts/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-noonsite-kos-2019
+  type: webpage
+  title: 'Kos: Clearance (May 2019)'
+  author:
+  - literal: Noonsite
+  URL: https://noonsite.com/place/greece/dodecanese/kos/view/clearance
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-noonsite-rules-2022
+  type: webpage
+  title: 'Greece: Rules Tighten for Visiting Yachts (2022)'
+  author:
+  - literal: Noonsite
+  URL: https://www.noonsite.com/news/greece-rules-tighten-for-visiting-yachts/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-pantaenius-versicherung-2022
+  type: webpage
+  title: What is the mandatory insurance by law for Greece? (13.12.2022)
+  author:
+  - literal: Pantaenius
+  URL: https://www.pantaenius.com/gr-en/insights/journal/article/what-is-the-mandatory-insurance-by-law-for-greece/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-protothema-meeresparks-2025
+  type: webpage
+  title: Greece establishes two new national marine parks in the Ionian and Southern
+    Aegean (21.7.2025)
+  author:
+  - literal: Proto Thema
+  URL: https://en.protothema.gr/2025/07/21/greece-establishes-two-new-national-marine-parks-in-the-ionian-and-southern-aegean
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-protothema-suedaegaeis-2026
+  type: webpage
+  title: South Aegean marine park plan submitted to Greece's top administrative court
+    (23.10.2026)
+  author:
+  - literal: Proto Thema
+  URL: https://en.protothema.gr/2026/10/23/south-aegean-marine-park-plan-submitted-to-greeces-top-administrative-court/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-sailingissues-formalities
+  type: webpage
+  title: Formalities Greece
+  author:
+  - literal: Sailingissues.com
+  URL: https://sailingissues.com/formalities.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-sailingissues-greece-turkey
+  type: webpage
+  title: Sailing between Greece and Turkey
+  author:
+  - literal: Sailingissues.com
+  URL: https://sailingissues.com/yachting-guide/sailing-between-greece-turkey.html
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-sailingissues-meltemi
+  type: webpage
+  title: Meltemi
+  author:
+  - literal: Sailingissues.com
+  URL: https://sailingissues.com/meltemi.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-sailingissues-mykonos
+  type: webpage
+  title: Mykonos & Delos sailing holidays
+  author:
+  - literal: Sailingissues.com
+  URL: https://sailingissues.com/greekislands/mykonos.html
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-visitgreece-rinia
+  type: webpage
+  title: 'The other Delos: Rinia'
+  author:
+  - literal: Greek National Tourism Organisation
+  URL: https://www.visitgreece.gr/en/experiences/nature/small-islands/rinia
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-wikipedia-etesian
+  type: webpage
+  title: Etesian
+  author:
+  - literal: Wikipedia
+  URL: https://en.wikipedia.org/wiki/Etesian
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-wikipedia-imia
+  type: webpage
+  title: Imia
+  author:
+  - literal: Wikipedia
+  URL: https://en.wikipedia.org/wiki/Imia
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-wikipedia-klima-griechenland
+  type: webpage
+  title: Climate of Greece
+  author:
+  - literal: Wikipedia
+  URL: https://en.wikipedia.org/wiki/Climate_of_Greece
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-web-yachting-winde-2025
+  type: webpage
+  title: What are the wind conditions in Greece for sailing? (30.5.2025)
+  author:
+  - literal: Yachting.com
+  URL: https://www.yachting.com/en-gb/news/typical-winds-in-greece
+  accessed: *id002
+  gw:
+    kind: web
+- id: src-nga-pub132-2020-stand2024
+  type: book
+  title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '16'
+  issued:
+    date-parts:
+    - - 2020
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications/SDEnroute
+  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
