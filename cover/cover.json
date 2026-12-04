@@ -1,0 +1,17 @@
+{
+  "book_branch": "buch/revier-sardinien-costa-smeralda-und-gallura",
+  "source_commit": "97a2c19372b43d587f17031f23e7b7fd02594ece",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "map": "cover/gebietsskizze.svg",
+  "reference_image_id": "ref-img-cover-costa-smeralda-und-gallura-portolan2026120",
+  "status": "image_approved",
+  "image_approved": true,
+  "print_ready": false,
+  "spine_width": "illustrative_only",
+  "coordinate_source": "Nautical manuscript positions with source and locator; OSM only coastline geometry.",
+  "approval_by": "chillyconcane",
+  "approval_basis": "Explicit user approval of all109 book images; verified repository owner chillyconcane, ID351102904, matching local owner-identity-verified.json. No print or manuscript finalization approval."
+}

@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-sardinien-costa-smeralda-und-gallura",
+  "source_commit": "97a2c19372b43d587f17031f23e7b7fd02594ece",
+  "title": "Costa Smeralda und Gallura",
+  "title_short": "Costa Smeralda und Gallura",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
