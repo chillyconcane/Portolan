@@ -96,7 +96,7 @@ structure:
       title: Überblick
       path: chapters/02-die-oelhaefen-der-syrte/sections/01-ueberblick.md
 public:
-  show: false
+  show: true
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
