@@ -1,0 +1,1 @@
+SPECS={'test-dubrovnik-und-montenegro': ((18.0, 41.8, 19.55, 42.95), [('Dubrovnik', 42.65, 18.09), ('Herceg Novi', 42.45, 18.54), ('Kotor', 42.42, 18.77), ('Budva', 42.29, 18.84), ('Ulcinj', 41.93, 19.21)])}
