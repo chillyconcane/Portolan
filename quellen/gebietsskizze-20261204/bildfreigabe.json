@@ -1,0 +1,31 @@
+{
+  "book_branch": "buch/marokko-und-algerien",
+  "reviewed_book_commit": "feedd2fd21e2179182c6e706ff5c7124732ce4d4",
+  "approved_at": "2026-12-04T00:29:49+01:00",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170383186
+  },
+  "confirmation": "Alle 42 als Buchbilder freigeben – ausdrückliche Antwort im Chat am 04.12.2026 auf die vorgelegte vollständige Medienübersicht. Keine Druckfreigabe.",
+  "images": [
+    {
+      "id": "ref-img-gebietsskizze-marokko-und-algerien-skizzenstil-2",
+      "file": "reference-images/ref-img-gebietsskizze-marokko-und-algerien-skizzenstil-2.png",
+      "sha256": "f4a3345ffeaeebc7aa1e25698dfd67f0384c4852114271968fd67a4733fb960a"
+    },
+    {
+      "id": "ref-img-cover-marokko-und-algerien-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-marokko-und-algerien-portolan-2026-12-04.png",
+      "sha256": "d88662e52b8eb971b348e4bda864d98a25b4df2718bb98ac4ed243768cf2d79c"
+    }
+  ],
+  "cover_components": {
+    "front.png": "d88662e52b8eb971b348e4bda864d98a25b4df2718bb98ac4ed243768cf2d79c",
+    "back.png": "1247cd7266251cd0ed97420a517f298651d86f410ed0b5ab8ace8a639c7c94c9",
+    "spine.png": "afb8bb894eefc6772d75838cb825c813abccd4a2269b5cee75aa544036bf9651",
+    "umschlag-vorschau.png": "403e0ae427bb0090de3d392a48afd8a95ee4132eb761cc803669a9906ad5bef6"
+  },
+  "print_ready": false
+}

@@ -1,0 +1,16 @@
+{
+  "image_id": "ref-img-gebietsskizze-marokko-und-algerien",
+  "image_sha256": "442d9afc02d9d33a739eceb4e9a3b2852ee251f99f2c66e5925dac64ee0a4035",
+  "book_branch": "buch/marokko-und-algerien",
+  "status": "approved",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "approved_at": "2026-12-03T14:11:51+01:00",
+  "reviewed_book_commit": "e249997e84576a6814d275877929134cc5ae13ad",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170383186
+  },
+  "owner_review_url": "https://github.com/chillyconcane/Portolan/pull/133#pullrequestreview-6170383186",
+  "confirmation": "Ausdrückliche Bildfreigabe des Benutzers für die 21 Gebietsskizzen; nach Prüfung der Bevollmächtigungen erneuert: dann geht das jetzt."
+}

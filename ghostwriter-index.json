@@ -1,0 +1,12 @@
+{"format":1,"project":{"title":"Straße von Gibraltar, Südseite","title_short":"Straße von Gibraltar, Südseite","author":"","current_edition":0,"cost":{"amount":null,"estimated":false,"text":"–"}},"workflow":{"current_chapter_id":"ch-01-kap-spartel-und-tanger","current_section_id":"sec-01-01-ueberblick"},
+"chapters":[
+{"id":"ch-01-kap-spartel-und-tanger","number":1,"title":"Kap Spartel und Tanger","subtitle":"","path":"chapters/01-kap-spartel-und-tanger","status":"in_progress","sections_total":1,"sections_approved":0,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0},"sections":[
+{"id":"sec-01-01-ueberblick","number":"1.1","title":"Überblick","path":"chapters/01-kap-spartel-und-tanger/sections/01-ueberblick.md","status":"planned","fact_check":"requested","approvals":{"writing":false,"section":false},"has_goal":true,"has_summary":true,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0}}
+]},
+{"id":"ch-02-tanger-med-und-ksar-es-seghir","number":2,"title":"Tanger Med und Ksar es-Seghir","subtitle":"","path":"chapters/02-tanger-med-und-ksar-es-seghir","status":"in_progress","sections_total":1,"sections_approved":0,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0},"sections":[
+{"id":"sec-02-01-ueberblick","number":"2.1","title":"Überblick","path":"chapters/02-tanger-med-und-ksar-es-seghir/sections/01-ueberblick.md","status":"planned","fact_check":"requested","approvals":{"writing":false,"section":false},"has_goal":true,"has_summary":true,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0}}
+]},
+{"id":"ch-03-ceuta","number":3,"title":"Ceuta","subtitle":"","path":"chapters/03-ceuta","status":"in_progress","sections_total":1,"sections_approved":0,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0},"sections":[
+{"id":"sec-03-01-ueberblick","number":"3.1","title":"Überblick","path":"chapters/03-ceuta/sections/01-ueberblick.md","status":"planned","fact_check":"requested","approvals":{"writing":false,"section":false},"has_goal":true,"has_summary":true,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0}}
+]}
+]}
