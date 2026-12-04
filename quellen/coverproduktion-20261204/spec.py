@@ -1,0 +1,1 @@
+SPECS={'revier-spaniens-ostkueste-grundlagen': ((-1.6, 37.3, 3.65, 42.8), [('Alicante', 38.35, -0.49), ('València', 39.47, -0.38), ('Tarragona', 41.12, 1.25), ('Barcelona', 41.39, 2.17), ('Roses', 42.26, 3.18)])}
