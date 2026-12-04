@@ -12,7 +12,7 @@ Platzhalter, bis das Kapitel nach Pub. 131, Sektor 16, gegliedert ist.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
+| 1.1 | Überblick | `approved` |
 
 ## Kapitelstatus
 

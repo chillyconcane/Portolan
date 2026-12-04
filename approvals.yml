@@ -1,1 +1,15 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-04T15:16:31+00:00'
+  by: ploeffler
+  commit: 07f2787163f9a8760e5b377a80ccec2e23bd94dc
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-04T15:16:31+00:00'
+  by: ploeffler
+  commit: 07f2787163f9a8760e5b377a80ccec2e23bd94dc
+  note: content_sha256=96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56
