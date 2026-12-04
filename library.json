@@ -582,7 +582,9 @@
       "updated_at": "2026-12-04T09:53:53Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-test",
+      "volume": 1
     },
     {
       "branch": "buch/test-adria-west-reviergrundlagen",
@@ -610,7 +612,9 @@
       "updated_at": "2026-12-04T10:55:14+01:00",
       "last_commit": "Neues Testbuch aus Quellkapitel angelegt: Adria West – Das Revier im Überblick",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-test",
+      "volume": 9
     },
     {
       "branch": "buch/test-albanien",
@@ -638,7 +642,9 @@
       "updated_at": "2026-12-04T09:55:21Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-test",
+      "volume": 8
     },
     {
       "branch": "buch/test-apulien",
@@ -666,7 +672,9 @@
       "updated_at": "2026-12-04T10:55:27+01:00",
       "last_commit": "Neues Testbuch aus Quellkapitel angelegt: Apulien",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-test",
+      "volume": 11
     },
     {
       "branch": "buch/test-dubrovnik-und-montenegro",
@@ -694,7 +702,9 @@
       "updated_at": "2026-12-04T09:55:05Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-test",
+      "volume": 7
     },
     {
       "branch": "buch/test-golf-von-tarent",
@@ -722,7 +732,9 @@
       "updated_at": "2026-12-04T10:55:18+01:00",
       "last_commit": "Neues Testbuch aus Quellkapitel angelegt: Golf von Tarent",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-test",
+      "volume": 10
     },
     {
       "branch": "buch/test-golf-von-triest-slowenien-und-westistrien",
@@ -750,7 +762,9 @@
       "updated_at": "2026-12-04T09:54:05Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-test",
+      "volume": 2
     },
     {
       "branch": "buch/test-golf-von-venedig",
@@ -778,7 +792,9 @@
       "updated_at": "2026-12-04T10:55:45+01:00",
       "last_commit": "Neues Testbuch aus Quellkapitel angelegt: Golf von Venedig",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-test",
+      "volume": 13
     },
     {
       "branch": "buch/test-kvarner",
@@ -806,7 +822,9 @@
       "updated_at": "2026-12-04T09:54:21Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-test",
+      "volume": 3
     },
     {
       "branch": "buch/test-mitteldalmatien",
@@ -834,7 +852,9 @@
       "updated_at": "2026-12-04T09:54:45Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-test",
+      "volume": 5
     },
     {
       "branch": "buch/test-norddalmatien",
@@ -862,7 +882,9 @@
       "updated_at": "2026-12-04T09:54:41Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-test",
+      "volume": 4
     },
     {
       "branch": "buch/test-sueddalmatien",
@@ -890,7 +912,9 @@
       "updated_at": "2026-12-04T09:54:57Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-test",
+      "volume": 6
     },
     {
       "branch": "buch/test-vom-gargano-bis-zum-po-delta",
@@ -918,7 +942,9 @@
       "updated_at": "2026-12-04T10:55:38+01:00",
       "last_commit": "Neues Testbuch aus Quellkapitel angelegt: Vom Gargano bis zum Po-Delta",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-test",
+      "volume": 12
     },
     {
       "branch": "buch/tuerkische-aegaeis",
@@ -1112,7 +1138,21 @@
       "subtitle": "",
       "kind": "standalone",
       "description": "Versuchsserie für kleinere Revierbände und deren Zusammenstellung.",
-      "volumes": []
+      "volumes": [
+        "buch/test-adria-ost-reviergrundlagen",
+        "buch/test-golf-von-triest-slowenien-und-westistrien",
+        "buch/test-kvarner",
+        "buch/test-norddalmatien",
+        "buch/test-mitteldalmatien",
+        "buch/test-sueddalmatien",
+        "buch/test-dubrovnik-und-montenegro",
+        "buch/test-albanien",
+        "buch/test-adria-west-reviergrundlagen",
+        "buch/test-golf-von-tarent",
+        "buch/test-apulien",
+        "buch/test-vom-gargano-bis-zum-po-delta",
+        "buch/test-golf-von-venedig"
+      ]
     }
   ],
   "secrets": {
