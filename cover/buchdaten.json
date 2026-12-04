@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-sizilien-und-malta-nordkueste-cefalu-bis-palermo",
+  "source_commit": "9f5970b3af67f89a6924b17a38b6a3f8067193bd",
+  "title": "Nordküste – Cefalù bis Palermo",
+  "title_short": "Nordküste – Cefalù bis Palermo",
+  "subtitle": "Cefalù bis Palermo",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

@@ -15,3 +15,39 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub132-2020-stand2024
+  type: book
+  title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '16'
+  issued:
+    date-parts:
+    - - 2020
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/Publications/SDEnroute
+  note: Nutzer-Originalfassung, Erstellung April 2024; Berichtigungsstand laut Vorwort 6. April 2024. Nicht als heutiger Navigationsstand ausgeben.
+- id: src-amp-ustica-norme
+  type: webpage
+  title: Normativa e disciplinare integrativo
+  author:
+  - literal: Area Marina Protetta Isola di Ustica
+  URL: https://ampustica.com/normativa/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 4
+  note: Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung.
+- id: src-adsp-sicilia-ovest-contatti
+  type: webpage
+  title: Contatti e sedi territoriali
+  author:
+  - literal: Autorità di Sistema Portuale del Mare di Sicilia Occidentale
+  URL: https://www.adsppalermo.it/contatti
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 4
+  note: Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung.

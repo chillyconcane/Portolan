@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-sizilien-und-malta-nordkueste-cefalu-bis-palermo",
+    "branch": "buch/revier-sizilien-und-malta-nordkueste-cefalu-bis-palermo",
+    "sha": "9f5970b3af67f89a6924b17a38b6a3f8067193bd",
+    "library": {
+      "title_short": "Nordküste – Cefalù bis Palermo",
+      "title": "Nordküste – Cefalù bis Palermo"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 371, 373–374, 377, 379–380; PDF-Seiten 377, 379–380, 383, 385–386.",
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

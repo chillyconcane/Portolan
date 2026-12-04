@@ -1,0 +1,165 @@
+{
+  "branch": "buch/revier-sizilien-und-malta-nordkueste-cefalu-bis-palermo",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 371, 373–374, 377, 379–380; PDF-Seiten 377, 379–380, 383, 385–386.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-cefalu",
+      "sections": [
+        {
+          "title": "Cefalù und der östliche Küstenbogen",
+          "manuscript": "Cefalù liegt westlich eines auffälligen kegelförmigen Felsbergs mit Burgruine. Dom und Doppeltürme bestimmen das Stadtbild. Der Kleinfahrzeughafen befindet sich östlich des Kaps und besitzt eine Anlegestelle für Tragflächenboote. Eine lange Unterwasserleitung läuft nordostwärts hinaus. Die Bucht östlich Cefalùs ist offen und kann heftige Fallböen aus den Bergen aufnehmen; nur eine kleine Einbuchtung nahe dem Kap bietet Kleinfahrzeugen Südwestschutz. Die NGA nennt keine allgemeine Hafentiefe für Yachtliegeplätze. Felsige steil abfallende Abschnitte wechseln weiter östlich mit steinigen Stränden unter dicht gegliederten Bergen. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 15.16, S. 380]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-termini-imerese",
+      "sections": [
+        {
+          "title": "Termini Imerese",
+          "manuscript": "Termini Imerese besitzt einen durch Wellenbrecher und Schüttsteinmole geschützten Hafen. Nord- und Westwinde werden abgeschirmt, die offene Ostseite macht starke Ost- und Südostwinde problematisch. Kräftige südwestliche Fallböen können aus den Bergen herabkommen, ohne entsprechend hohe See im Becken aufzubauen. Der sonst oft westsetzende Küstenstrom wird bei starkem Westwind umgekehrt. Außenreeden liegen auf weichem Schlamm, sind jedoch völlig gegen Osten offen und nach Fahrzeugart zugewiesen. Vor dem Ankern verlangt die NGA Kontakt zur Hafenbehörde. Industriepiers östlich des Hafens und Küstenleitungen sind von den Freizeitanlagen getrennt. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 15.14–15.15, S. 379]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-palermo",
+      "sections": [
+        {
+          "title": "Palermo: Reede, Handelshafen und Industrieanlagen",
+          "manuscript": "Der Golf von Palermo liegt unter dem markanten Monte Pellegrino und wird von zerklüfteten Bergen mit kultivierten Tälern gerahmt. Der Handels- und Fährhafen befindet sich im Südwestwinkel, die Industrie- und Reparaturanlagen unmittelbar nördlich. Im Winter überwiegen Südwest- und Nordwestwinde, zeitweise treten Nordoststürme auf. Die NGA nennt vor der Einfahrt 46–64 m mit gutem Halt, aber offener Lage gegen Nord und Ost. Auslässe und Sperrgebiete liegen an der südlichen Golfküste. Großschiffsreede und innere Marinaliegeplätze sind daher unterschiedliche Räume. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 15.10–15.11, S. 373–374, 377]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-ustica",
+      "sections": [
+        {
+          "title": "Ustica und das Schutzgebiet",
+          "manuscript": "Ustica ist vulkanisch und erscheint aus Osten oder Westen wie zwei benachbarte Inseln. An der Südostseite liegt der Ort über Cala Santa Maria mit kleinem Hafen. Die NGA nennt innen 7 m über Sand und Seegras, außen 37 m, jeweils mit Ortskenntnis. Eine eigene Ankerverbotsfläche und ein historisches Wrack liegen dort. Vor der Nordseite besitzt Secca Colombara nur 1,5 m. Die westlichen Reeden auf 20 beziehungsweise 38 m haben felsigen Grund und sind nur bei geeigneten ablandigen Winden beschrieben. [@src-nga-pub131-2025, Abschn. 15.3–15.4, S. 371]\n\nDie Schutzgebietsverwaltung veröffentlicht eine eigene Normen- und Reglementsammlung. Ihre Zonierung und Berechtigungen ergänzen die nautischen Reedeangaben; der historische Hinweis auf einen möglichen Platz erlaubt kein freies Ankern im gesamten Reservat. Recherche: 04.12.2026. [@src-amp-ustica-norme]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-amp-ustica-norme",
+      "type": "webpage",
+      "title": "Normativa e disciplinare integrativo",
+      "author": [
+        {
+          "literal": "Area Marina Protetta Isola di Ustica"
+        }
+      ],
+      "URL": "https://ampustica.com/normativa/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    },
+    {
+      "id": "src-adsp-sicilia-ovest-contatti",
+      "type": "webpage",
+      "title": "Contatti e sedi territoriali",
+      "author": [
+        {
+          "literal": "Autorità di Sistema Portuale del Mare di Sicilia Occidentale"
+        }
+      ],
+      "URL": "https://www.adsppalermo.it/contatti",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    }
+  ],
+  "map": {
+    "bbox": [
+      13,
+      37.85,
+      14.2,
+      38.85
+    ],
+    "places": [
+      {
+        "label": "Cefalù",
+        "lat": 38.03333333333333,
+        "lon": 14.033333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "15.16, S. 380"
+      },
+      {
+        "label": "Termini Imerese",
+        "lat": 37.983333333333334,
+        "lon": 13.7,
+        "source": "src-nga-pub131-2025",
+        "locator": "15.14, S. 379"
+      },
+      {
+        "label": "Palermo-Golf",
+        "lat": 38.13333333333333,
+        "lon": 13.416666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "15.10, S. 373"
+      },
+      {
+        "label": "Capo Gallo",
+        "lat": 38.21666666666667,
+        "lon": 13.316666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "15.9, S. 373"
+      },
+      {
+        "label": "Ustica",
+        "lat": 38.7,
+        "lon": 13.166666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "15.3, S. 371"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Cefalù",
+        "lat": 38.03333333333333,
+        "lon": 14.033333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Termini Imerese",
+        "lat": 37.983333333333334,
+        "lon": 13.7,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Palermo-Golf",
+        "lat": 38.13333333333333,
+        "lon": 13.416666666666666,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Capo Gallo",
+        "lat": 38.21666666666667,
+        "lon": 13.316666666666666,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Ustica",
+        "lat": 38.7,
+        "lon": 13.166666666666666,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+  },
+  "cover_back": "Siziliens Nordküste führt von Cefalù über Termini Imerese zum großen Golf von Palermo. Hohe Berge stehen hinter offenen Buchten, Stränden und felsigen Vorsprüngen. Ustica liegt davon getrennt als kleine vulkanische Insel weit nördlich vor der Küste und bildet ein eigenes Inselrevier.\n\nCefalùs markanter Felsberg und Palermos Monte Pellegrino sind großräumige Orientierungspunkte. Die Hafenräume bieten jedoch unterschiedlichen Schutz: Termini ist nach Osten offen, Palermos tiefe Außenreede gegen nördliche und östliche Winde. Fallböen aus den Bergen und Küstenleitungen begrenzen die scheinbar freien Wasserflächen zusätzlich.\n\nUsticas hohe Kliffs, flache Köpfe im Norden und felsige westliche Reeden verlangen eine eigenständige Beurteilung. Cala Santa Maria verbindet kleinen Hafen und tiefe Außenreede. Im Meeresschutzgebiet kommen Zonen und Nutzungsregeln hinzu, sodass geeigneter Grund und erlaubter Ankerplatz nicht überall deckungsgleich sind."
+}
