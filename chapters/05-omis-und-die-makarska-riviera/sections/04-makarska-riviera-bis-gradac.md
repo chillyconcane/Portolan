@@ -2,11 +2,11 @@
 id: sec-05-04-makarska-riviera-bis-gradac
 number: '5.4'
 title: Makarska-Riviera bis Gradac
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.4 Makarska-Riviera bis Gradac

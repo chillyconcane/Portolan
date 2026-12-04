@@ -2,11 +2,11 @@
 id: sec-01-04-trogir-und-trogirski-kanal
 number: '1.4'
 title: Trogir und Trogirski kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.4 Trogir und Trogirski kanal

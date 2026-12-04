@@ -12,10 +12,10 @@ Die Festlandsküste südöstlich von Split beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Dugi Rat und Omiš | `revision` |
-| 5.2 | Uvala Vrulja | `revision` |
-| 5.3 | Makarska | `revision` |
-| 5.4 | Makarska-Riviera bis Gradac | `revision` |
+| 5.1 | Dugi Rat und Omiš | `approved` |
+| 5.2 | Uvala Vrulja | `approved` |
+| 5.3 | Makarska | `approved` |
+| 5.4 | Makarska-Riviera bis Gradac | `approved` |
 
 ## Kapitelstatus
 

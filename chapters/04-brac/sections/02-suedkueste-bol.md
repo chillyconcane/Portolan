@@ -2,11 +2,11 @@
 id: sec-04-02-suedkueste-bol
 number: '4.2'
 title: 'Südküste: Bol'
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.2 Südküste: Bol

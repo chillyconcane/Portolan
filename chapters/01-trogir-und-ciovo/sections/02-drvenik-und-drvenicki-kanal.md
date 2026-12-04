@@ -2,11 +2,11 @@
 id: sec-01-02-drvenik-und-drvenicki-kanal
 number: '1.2'
 title: Drvenik und Drvenički kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.2 Drvenik und Drvenički kanal

@@ -2,11 +2,11 @@
 id: sec-07-01-starigradski-zaljev
 number: '7.1'
 title: Starigradski zaljev
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 7.1 Starigradski zaljev

@@ -2,11 +2,11 @@
 id: sec-01-05-ciovo
 number: '1.5'
 title: Čiovo
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.5 Čiovo

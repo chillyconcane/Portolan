@@ -2,11 +2,11 @@
 id: sec-01-01-rt-ploca-bis-stari-trogir
 number: '1.1'
 title: Rt Ploča bis Stari Trogir
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.1 Rt Ploča bis Stari Trogir

@@ -2,11 +2,11 @@
 id: sec-02-03-kastelanski-zaljev
 number: '2.3'
 title: Kaštelanski zaljev
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.3 Kaštelanski zaljev

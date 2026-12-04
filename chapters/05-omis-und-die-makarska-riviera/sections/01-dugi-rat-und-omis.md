@@ -2,11 +2,11 @@
 id: sec-05-01-dugi-rat-und-omis
 number: '5.1'
 title: Dugi Rat und Omiš
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.1 Dugi Rat und Omiš

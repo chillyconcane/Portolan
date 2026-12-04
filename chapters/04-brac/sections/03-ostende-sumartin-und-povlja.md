@@ -2,11 +2,11 @@
 id: sec-04-03-ostende-sumartin-und-povlja
 number: '4.3'
 title: 'Ostende: Sumartin und Povlja'
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.3 Ostende: Sumartin und Povlja

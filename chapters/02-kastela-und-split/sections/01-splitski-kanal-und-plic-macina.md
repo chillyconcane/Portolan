@@ -2,11 +2,11 @@
 id: sec-02-01-splitski-kanal-und-plic-macina
 number: '2.1'
 title: Splitski kanal und Plić Mačina
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.1 Splitski kanal und Plić Mačina

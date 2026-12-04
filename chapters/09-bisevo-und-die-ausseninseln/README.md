@@ -12,9 +12,9 @@ Die abgelegenen Inseln Mitteldalmatiens beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 9.1 | Biševo | `revision` |
-| 9.2 | Sveti Andrija und Brusnik | `revision` |
-| 9.3 | Jabuka | `revision` |
+| 9.1 | Biševo | `approved` |
+| 9.2 | Sveti Andrija und Brusnik | `approved` |
+| 9.3 | Jabuka | `approved` |
 
 ## Kapitelstatus
 
