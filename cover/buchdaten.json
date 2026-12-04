@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-tyrrhenisches-meer-golf-von-neapel",
+  "source_commit": "f064251e6f5cc9af58630e90631abb3b70243edf",
+  "title": "Golf von Neapel",
+  "title_short": "Golf von Neapel",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

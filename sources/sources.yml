@@ -15,3 +15,27 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub132-2020-stand2024
+  type: book
+  title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '16'
+  issued:
+    date-parts:
+    - - 2020
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/Publications/SDEnroute
+  note: Nutzer-Originalfassung, Erstellung April 2024; Berichtigungsstand laut Vorwort 6. April 2024. Nicht als heutiger Navigationsstand ausgeben.
+- id: src-amp-nettuno-servizi
+  type: webpage
+  title: Servizi e autorizzazioni
+  author:
+  - literal: Area Marina Protetta Regno di Nettuno
+  URL: https://www.nettunoamp.it/servizi.php
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 4
+  note: Abgerufen 04.12.2026; digitales Verfahren für Anker- und Fischereiberechtigungen.

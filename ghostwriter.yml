@@ -85,15 +85,18 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Ischia und seine Hafenorte
       path: chapters/01-ischia/sections/01-ueberblick.md
+    - id: sec-01-02-regno-di-nettuno
+      title: Regno di Nettuno
+      path: chapters/01-ischia/sections/02-regno-di-nettuno.md
   - id: ch-02-procida
     title: Procida
     path: chapters/02-procida
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Procida, Vivara und die Kanäle
       path: chapters/02-procida/sections/01-ueberblick.md
   - id: ch-03-pozzuoli-und-baia
     title: Pozzuoli und Baia
@@ -101,15 +104,18 @@ structure:
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Pozzuoli und der innere Golf
       path: chapters/03-pozzuoli-und-baia/sections/01-ueberblick.md
+    - id: sec-03-02-baia-und-unterwasserparks
+      title: Baia und Unterwasserparks
+      path: chapters/03-pozzuoli-und-baia/sections/02-baia-und-unterwasserparks.md
   - id: ch-04-neapel
     title: Neapel
     path: chapters/04-neapel
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: 'Neapel: großer Hafen mit dichtem Fährverkehr'
       path: chapters/04-neapel/sections/01-ueberblick.md
   - id: ch-05-castellammare-di-stabia-und-sorrent
     title: Castellammare di Stabia und Sorrent
@@ -117,16 +123,22 @@ structure:
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Castellammare di Stabia
       path: chapters/05-castellammare-di-stabia-und-sorrent/sections/01-ueberblick.md
+    - id: sec-05-02-sorrent-und-seine-offene-reede
+      title: Sorrent und seine offene Reede
+      path: chapters/05-castellammare-di-stabia-und-sorrent/sections/02-sorrent-und-seine-offene-reede.md
   - id: ch-06-capri
     title: Capri
     path: chapters/06-capri
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
-      title: Überblick
+      title: Capri und Marina Grande
       path: chapters/06-capri/sections/01-ueberblick.md
+    - id: sec-06-02-suedkueste-faraglioni-und-marina-piccola
+      title: Südküste, Faraglioni und Marina Piccola
+      path: chapters/06-capri/sections/02-suedkueste-faraglioni-und-marina-piccola.md
 public:
   show: true
 style:
@@ -150,3 +162,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

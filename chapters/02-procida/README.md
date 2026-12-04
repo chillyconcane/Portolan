@@ -1,23 +1,11 @@
 # Kapitel 2 – Procida
 
-## Kurzbeschreibung
-
-Marina Grande, Chiaiolella und der Kanal von Procida.
-
-## Ziel des Kapitels
-
-Procida so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `revision` |
+| 2.1 | Procida, Vivara und die Kanäle | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

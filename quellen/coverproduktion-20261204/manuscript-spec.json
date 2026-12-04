@@ -1,0 +1,178 @@
+{
+  "branch": "buch/revier-tyrrhenisches-meer-golf-von-neapel",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 309–312, 319–323; PDF-Seiten 316–319, 326–330.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-ischia",
+      "sections": [
+        {
+          "title": "Ischia und seine Hafenorte",
+          "manuscript": "Ischia bildet die äußere und größte der Phlegräischen Inseln. Monte Epomeo erhebt sich im Westteil und prägt die Ansteuerung. Forio an der Westküste besitzt einen kleinen versandungsgefährdeten Hafen. Lacco Ameno und Casamicciola liegen an der Nordküste; die NGA nennt bei Lacco Ameno 6 m am Pierkopf, aber Gefahren dicht daneben. Porto d’Ischia an der Nordostseite liegt in einem alten Vulkankrater und bietet allseitigen Windschutz; die Vorlage begrenzt die Aufnahme auf 70 m Länge und 4 m Tiefgang. Westlich der Insel warnt sie vor Hindernissen und explosiven Kampfmitteln am Grund. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 13.25–13.26, S. 309–310]"
+        },
+        {
+          "title": "Regno di Nettuno",
+          "manuscript": "Ischia, Procida und Vivara liegen im zonierten Meeresschutzgebiet Regno di Nettuno. Die Verwaltung bietet ein eigenes Verfahren für Anker- und Fischereiberechtigungen an. Hydrographisch geeigneter Grund bedeutet deshalb keine automatische Ankererlaubnis; die zugehörige Zone und Fahrzeugkategorie sind entscheidend. Recherche: 04.12.2026. [@src-amp-nettuno-servizi]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-procida",
+      "sections": [
+        {
+          "title": "Procida, Vivara und die Kanäle",
+          "manuscript": "Procida liegt nordöstlich von Ischia; Vivara schließt als kleinere, durch eine Brücke verbundene Insel an seiner Südwestseite an. Der Ort Procida am Nordostende besitzt einen durch Wellenbrecher geschützten Kleinfahrzeughafen. Der Canale d’Ischia zwischen Ischia und Vivara ist an der engsten Stelle rund 1,2 sm breit. Formiche di Vivara mit 4 m beschränkt seine Westseite. Im Canale di Procida zwischen Insel und Festland reduzieren Untiefen die nutzbare Passage auf nur rund 0,2 sm bei 9 m Tiefe. Die NGA bezeichnet den Ischia-Kanal als den günstigeren der beiden. Der Strom kann in den Durchfahrten deutlich stärker als an den äußeren Inselküsten sein. [@src-nga-pub131-2025, Abschn. 13.24, 13.27, S. 309–310]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-pozzuoli-und-baia",
+      "sections": [
+        {
+          "title": "Pozzuoli und der innere Golf",
+          "manuscript": "Der Golf von Pozzuoli reicht zwischen Capo Miseno und Punta della Gaiola. Der Hafen Pozzuoli liegt nordöstlich und wird südlich durch Molo Caligoliano geschützt. Libeccio und Scirocco tragen Dünung hinein; Südwind kann den Wasserstand bis zur Überflutung von Kais erhöhen. Starker West- bis Westsüdwestwind erzeugt gefährlichen Sog an den Piers. Die NGA nennt am Molo Caligoliano 4–5,5 m, an anderen Handelsliegeplätzen bis 8,2 m. Vor dem Hafen liegt Schlammgrund mit gutem Halt; Leitungsauslässe und Kabel müssen freibleiben. [@src-nga-pub131-2025, Abschn. 13.29, 13.31, S. 310–312]"
+        },
+        {
+          "title": "Baia und Unterwasserparks",
+          "manuscript": "Baia liegt im nordwestlichen Golfteil bei auffälligen römischen Ruinen. Die Vorlage nennt im Kleinhafen etwa 3 m, vor ihm eine Reede auf 29 m über gut haltendem Schlamm. Die nebeneinander angeführten Hafen- und Zugangswerte sind nicht als einheitliche Tiefgangsfreigabe zu lesen. Wracks, ehemalige Aquakulturanlagen und untermeerische archäologische Schutzgebiete begrenzen die Gewässer. Die NGA warnt aufgrund der seismischen Vorgeschichte vor unzuverlässigen kartierten Tiefen im Golf. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 13.30, S. 311]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-neapel",
+      "sections": [
+        {
+          "title": "Neapel: großer Hafen mit dichtem Fährverkehr",
+          "manuscript": "Neapel liegt am Rand einer Ebene unter dem Vesuv. Mehrere große Becken werden durch ein System von Wellenbrechern geschützt. Die NGA nennt für Bocca di Ponente 29–34 m und für die östliche Nebeneinfahrt 14,8 m Baggertiefe. Sie meldet 2025 Arbeiten zur Verlängerung der Diga Duca d’Aosta. Starker Libeccio trägt schwere Dünung in den Hafen; Nord- und Südwind verändern den Wasserstand um etwa 0,3 m. Viele schnell fahrende Fähren kreuzen die Zufahrten. Unbefeuerte Festmachetonnen, Wracks und örtlich geringere Tiefen als kartiert verlangen besondere Aufmerksamkeit. Die genannten Großschiffstiefen sind keine Angaben für jede Marina im Stadtgebiet. [@src-nga-pub131-2025, Abschn. 13.33, S. 312, 319]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-castellammare-di-stabia-und-sorrent",
+      "sections": [
+        {
+          "title": "Castellammare di Stabia",
+          "manuscript": "Castellammare liegt im Südostwinkel des Golfs und besitzt einen Wellenbrecher vor den inneren Liegestellen. West- und Südwestwind erzeugen schwere See und Schwell; bei Südostwind können heftige Fallböen aus den Bergen Fahrzeuge an der inneren Wellenbrecherseite gefährden. Die NGA nennt 15 m an der Einfahrt, mindestens 9 m in der Beckenmitte und 4–8,5 m an den beschriebenen Kais. Die äußeren Ankerflächen sind für bestimmte Fahrzeuggrößen zugewiesen, nicht frei austauschbar. Zwischen Torre Annunziata und Castellammare liegen Anker- und Fischereiverbotsflächen. [@src-nga-pub131-2025, Abschn. 13.34–13.35, S. 320–321]"
+        },
+        {
+          "title": "Sorrent und seine offene Reede",
+          "manuscript": "Sorrent steht auf einer hohen Terrasse und besitzt einen kleinen durch eine Mole geschützten Hafen. Die Kuppel und der Glockenturm nahe dem Hafen sind auffällige Merkmale. Die NGA nennt vor der Mole einen tiefen Reedeplatz auf 40 m mit gutem Halt. Bei auf Nordost drehendem Winterwind wird er gefährlich und ist zu verlassen. An der Küste bestehen zudem Anker- und Fischereiverbotsflächen bis etwa 0,5 sm hinaus. Die Außenreede ist daher kein allgemeiner Ersatz für einen geschützten Liegeplatz. [@src-nga-pub131-2025, Abschn. 13.36, S. 321]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-06-capri",
+      "sections": [
+        {
+          "title": "Capri und Marina Grande",
+          "manuscript": "Capri liegt zwischen dem Golf von Neapel und dem Golf von Salerno. Der tiefe Bocca-Piccola-Durchlass trennt die Insel von Punta Campanella. Monte Solaro erreicht 589 m. Marina Grande an der Nordseite ist der Haupthafen mit Wellenbrechern, Fährverkehr und Yachtliegeplätzen. Schon rund 320 m vor der Küste liegen mehr als 29 m. Die NGA beschreibt Nordostexposition und kabbelige See bei Nordost- wie Südwestwind. Die in der Vorlage genannten 5 kn im Hafen sind Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 13.38–13.39, S. 322]"
+        },
+        {
+          "title": "Südküste, Faraglioni und Marina Piccola",
+          "manuscript": "Die Westküste Capris ist steil, kahl und felsig. Punta Carena trägt das markante Feuer im Südwesten. An der Südseite liegt Marina Piccola unter begrünten Hängen und weißen Villen. Für ortskundige Fahrzeuge nennt die NGA dort 7–10 m über Seegras. Weiter östlich stehen die hohen Faraglioni-Felsen vor Punta di Tragara. Kabelgebiete verlaufen zwischen Insel und Festland; nordöstlich Capo Tiberio liegt eine zusätzliche Sperrfläche. Vor der Nordwestseite verzeichnet die Vorlage Explosivstoffversenkungsgebiete. [@src-nga-pub131-2025, Abschn. 13.39–13.40, S. 322–323]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-amp-nettuno-servizi",
+      "type": "webpage",
+      "title": "Servizi e autorizzazioni",
+      "author": [
+        {
+          "literal": "Area Marina Protetta Regno di Nettuno"
+        }
+      ],
+      "URL": "https://www.nettunoamp.it/servizi.php",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; digitales Verfahren für Anker- und Fischereiberechtigungen."
+    }
+  ],
+  "map": {
+    "bbox": [
+      13.75,
+      40.45,
+      14.6,
+      40.95
+    ],
+    "places": [
+      {
+        "label": "Ischia",
+        "lat": 40.71666666666667,
+        "lon": 13.916666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "13.25, S. 309"
+      },
+      {
+        "label": "Procida",
+        "lat": 40.75,
+        "lon": 14.016666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "13.24, S. 309"
+      },
+      {
+        "label": "Pozzuoli",
+        "lat": 40.81666666666667,
+        "lon": 14.116666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "13.31, S. 311"
+      },
+      {
+        "label": "Neapel",
+        "lat": 40.85,
+        "lon": 14.266666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "13.33, S. 312"
+      },
+      {
+        "label": "Capri",
+        "lat": 40.55,
+        "lon": 14.233333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "13.39, S. 322"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Ischia",
+        "lat": 40.71666666666667,
+        "lon": 13.916666666666666,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Procida",
+        "lat": 40.75,
+        "lon": 14.016666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Pozzuoli",
+        "lat": 40.81666666666667,
+        "lon": 14.116666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Neapel",
+        "lat": 40.85,
+        "lon": 14.266666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Capri",
+        "lat": 40.55,
+        "lon": 14.233333333333333,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+  },
+  "cover_back": "Der Golf von Neapel wird nordwestlich von Ischia, Procida und Vivara, südöstlich von Capri begrenzt. Dazwischen liegen Pozzuoli, der große Hafen Neapels und Castellammare unter dem Vesuv. Sorrents hohe Terrassen bilden die südliche Innenseite des Golfs und führen weiter zur Bocca Piccola.\n\nDie Inselkanäle unterscheiden sich durch Breite, Tiefen und vorgelagerte Untiefen. Porto d’Ischias Kraterhafen bietet anderen Schutz als Capris nordoffene Marina Grande oder Sorrents tiefe Außenreede. Libeccio, Südostwind und Fallböen erzeugen je nach Uferform Schwell, Sog oder erhebliche Belastungen an den Liegestellen.\n\nFährverkehr, Industrieanlagen, Unterwasserparks und Meeresschutzgebiete gliedern den Golf zusätzlich. Die archäologischen Gewässer von Baia verlangen ebenso eigene Beachtung wie Leitungen und Wracks vor den Handelshäfen. Der Band verbindet diese Nutzungsräume mit den natürlichen Unterschieden zwischen tiefen Buchten, offenen Reeden und schmalen Hafeneinfahrten."
+}

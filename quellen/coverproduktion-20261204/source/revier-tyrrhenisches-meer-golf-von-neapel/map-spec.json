@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    13.75,
+    40.45,
+    14.6,
+    40.95
+  ],
+  "places": [
+    {
+      "label": "Ischia",
+      "lat": 40.71666666666667,
+      "lon": 13.916666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "13.25, S. 309"
+    },
+    {
+      "label": "Procida",
+      "lat": 40.75,
+      "lon": 14.016666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "13.24, S. 309"
+    },
+    {
+      "label": "Pozzuoli",
+      "lat": 40.81666666666667,
+      "lon": 14.116666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "13.31, S. 311"
+    },
+    {
+      "label": "Neapel",
+      "lat": 40.85,
+      "lon": 14.266666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "13.33, S. 312"
+    },
+    {
+      "label": "Capri",
+      "lat": 40.55,
+      "lon": 14.233333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "13.39, S. 322"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Ischia",
+      "lat": 40.71666666666667,
+      "lon": 13.916666666666666,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Procida",
+      "lat": 40.75,
+      "lon": 14.016666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Pozzuoli",
+      "lat": 40.81666666666667,
+      "lon": 14.116666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Neapel",
+      "lat": 40.85,
+      "lon": 14.266666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Capri",
+      "lat": 40.55,
+      "lon": 14.233333333333333,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}

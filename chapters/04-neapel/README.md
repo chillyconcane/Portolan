@@ -1,23 +1,11 @@
 # Kapitel 4 – Neapel
 
-## Kurzbeschreibung
-
-Hafen, Marinas und Ansteuerung.
-
-## Ziel des Kapitels
-
-Neapel so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Überblick | `revision` |
+| 4.1 | Neapel: großer Hafen mit dichtem Fährverkehr | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

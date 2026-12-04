@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-tyrrhenisches-meer-golf-von-neapel",
+    "branch": "buch/revier-tyrrhenisches-meer-golf-von-neapel",
+    "sha": "f064251e6f5cc9af58630e90631abb3b70243edf",
+    "library": {
+      "title_short": "Golf von Neapel",
+      "title": "Golf von Neapel"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 309–312, 319–323; PDF-Seiten 316–319, 326–330.",
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]
