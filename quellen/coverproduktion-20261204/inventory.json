@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-ligurien-und-toskana-maremma-und-monte-argentario",
+    "branch": "buch/revier-ligurien-und-toskana-maremma-und-monte-argentario",
+    "sha": "2f660bbb567d27ad79a7df5b6a9a325789b2b9a2",
+    "library": {
+      "title_short": "Maremma und Monte Argentario",
+      "title": "Maremma und Monte Argentario"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 297–300; PDF-Seiten 304–307.",
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

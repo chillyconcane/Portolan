@@ -1,28 +1,27 @@
 ---
 id: sec-03-01-ueberblick
 number: '3.1'
-title: Überblick
-status: planned
+title: Bucht von Talamone
+status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
-
-# 3.1 Überblick
+# 3.1 Bucht von Talamone
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Quellenbasierte Revierbeschreibung.
 
 ## Kurzbeschreibung
 
-Hafen am Nordrand des Monte Argentario.
+Bucht von Talamone nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 297–300; PDF-Seiten 304–307.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Talamones Bucht ist an der Einfahrt rund 1,2 sm breit und wird von einer Bank gesäumt, die sich häufig durch verfärbtes Wasser abzeichnet. Der Ort liegt an der westlichen Eingangsspitze unter einer alten Festung; Hafenmole und Wellenbrecher schützen Kleinfahrzeuge. Bei Nordwind nennt die NGA einen guten Reedeplatz auf 12 m über Schlamm südöstlich des Friedhofs. Eine dreieckige Ankerverbotsfläche reicht 0,7 sm südlich des Orts, und ein gefährliches Wrack liegt südöstlich davon. Die Verfärbung des Wassers ist kein Ersatz für die kartierte Bankgrenze. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 13.7, S. 298]

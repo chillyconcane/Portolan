@@ -1,0 +1,1 @@
+SPECS={'revier-ligurien-und-toskana-maremma-und-monte-argentario': ([10.45, 42.3, 11.4, 43.05], [('Follonica', 42.916666666666664, 10.766666666666667), ('Punta Ala', 42.8, 10.733333333333333), ('Talamone', 42.55, 11.15), ('Santo Stefano', 42.43333333333333, 11.116666666666667), ('Porto Ercole', 42.38333333333333, 11.216666666666667)])}
