@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-tyrrhenisches-meer-latium-civitavecchia-bis-anzio",
+    "branch": "buch/revier-tyrrhenisches-meer-latium-civitavecchia-bis-anzio",
+    "sha": "4462c9e87f10529572685aa8a00601692f58310c",
+    "library": {
+      "title_short": "Latium – Civitavecchia bis Anzio",
+      "title": "Latium – Civitavecchia bis Anzio"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 300–306; PDF-Seiten 307–313.",
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

@@ -1,1 +1,50 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:31+00:00'
+  by: chillyconcane
+  commit: 4462c9e87f10529572685aa8a00601692f58310c
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-01-02-riva-di-traiano
+  action: granted
+  at: '2026-12-04T21:38:31+00:00'
+  by: chillyconcane
+  commit: 4462c9e87f10529572685aa8a00601692f58310c
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:31+00:00'
+  by: chillyconcane
+  commit: 4462c9e87f10529572685aa8a00601692f58310c
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:31+00:00'
+  by: chillyconcane
+  commit: 4462c9e87f10529572685aa8a00601692f58310c
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-02-terminalgewaesser-und-verkehrsbereiche
+  action: granted
+  at: '2026-12-04T21:38:31+00:00'
+  by: chillyconcane
+  commit: 4462c9e87f10529572685aa8a00601692f58310c
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:31+00:00'
+  by: chillyconcane
+  commit: 4462c9e87f10529572685aa8a00601692f58310c
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-04-02-nettuno-und-vorgelagerte-hindernisse
+  action: granted
+  at: '2026-12-04T21:38:31+00:00'
+  by: chillyconcane
+  commit: 4462c9e87f10529572685aa8a00601692f58310c
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'

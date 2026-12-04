@@ -1,23 +1,11 @@
 # Kapitel 2 – Santa Marinella und Santa Severa
 
-## Kurzbeschreibung
-
-Kleine Häfen zwischen Civitavecchia und Rom.
-
-## Ziel des Kapitels
-
-Santa Marinella und Santa Severa so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `revision` |
+| 2.1 | Santa Marinella und Santa Severa | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
