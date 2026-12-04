@@ -1,23 +1,13 @@
 # Kapitel 3 – Kythira und Antikythira
 
-## Kurzbeschreibung
-
-Häfen der Inseln und die Passagen zur Ägäis.
-
-## Ziel des Kapitels
-
-Kythira und Antikythira so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
+| 3.1 | Kythira: westliche und südliche Buchten | `revision` |
+| 3.2 | Ostküste, Diakofti und Agia Pelagia | `revision` |
+| 3.3 | Antikythira und die äußeren Passagen | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

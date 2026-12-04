@@ -1,0 +1,17 @@
+id: ref-img-cover-lakonien-kythira-und-monemvasia-portolan20
+file: ref-img-cover-lakonien-kythira-und-monemvasia-portolan20.png
+caption: Cover Lakonien, Kythira und Monemvasia – Portolan20261204
+description: Vorderseite und vollständiger Umschlag unter cover/. Vom Nutzer als Buchbild freigegeben; keine Druckfreigabe und keine Freigabe des Manuskripttexts.
+purpose: Buchbildentwurf dieses Bands.
+roles:
+- book_image
+status: approved
+origin: own
+license: Portolan-Gestaltung mit bestätigtem Logo und DejaVu-Schriften. Küstengeometrie ©OpenStreetMap-Mitwirkende,ODbL1.0. Nautische Ortspositionen aus den getrennt dokumentierten NGA-/Primärquellen.
+consent: ''
+created_at: '2026-12-04T21:37:41+00:00'
+links:
+- kind: project
+  id: buch/revier-rund-um-athen-lakonien-kythira-und-monemvasia
+width_px: 1080
+height_px: 1620
