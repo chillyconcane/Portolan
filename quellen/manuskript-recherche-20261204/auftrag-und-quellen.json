@@ -1,0 +1,20 @@
+{
+  "branch": "buch/revier-tunesien-und-libyen-grosse-syrte",
+  "expected_head": "2aa61d29b15af8a509ead2f0ee227ee5bc8816b3",
+  "source": "NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020; vom Nutzer bereitgestellte Fassung berichtigt bis 06.04.2024. Abschn. 1.14–1.23, gedruckte S. 9–17, PDF-S. 20–28. Die Orts-, Tiefen- und Hafenbeschreibungen sind dieser historische Quellenstand; zahlreiche Einzelmeldungen sind ausdrücklich älter. Keine heutige Betriebs-, Sicherheits- oder Yachtzugangszusage.",
+  "section_count": 9,
+  "manuscript_approval": false,
+  "writing_approval_changed": false,
+  "source_file_sha256": [
+    {
+      "file": "pub131-2025.pdf",
+      "pages": 521,
+      "sha256": "ab23256a81490e9dd4ccd883b829901fb8b06accaf90ab41a142f7a929f9eeaf"
+    },
+    {
+      "file": "pub132-2020.pdf",
+      "pages": 301,
+      "sha256": "aac71644e35de5e2b2f982d828e9b83254bd62be7c6edcbb44305f9645c3fff2"
+    }
+  ]
+}

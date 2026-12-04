@@ -1,0 +1,114 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Al-Buwairat",
+      "point": {
+        "lat": 31.4,
+        "lon": 15.733333333333333
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.16, S. 11 / PDF 22"
+    },
+    {
+      "label": "Sirte",
+      "point": {
+        "lat": 31.216666666666665,
+        "lon": 16.583333333333332
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.16, S. 11 / PDF 22"
+    },
+    {
+      "label": "Es Sider",
+      "point": {
+        "lat": 30.633333333333333,
+        "lon": 18.366666666666667
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.17, S. 11 / PDF 22"
+    },
+    {
+      "label": "Ras Lanuf",
+      "point": {
+        "lat": 30.516666666666666,
+        "lon": 18.566666666666666
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.18, S. 13 / PDF 24"
+    },
+    {
+      "label": "Brega",
+      "point": {
+        "lat": 30.416666666666668,
+        "lon": 19.6
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.20, S. 14 / PDF 25"
+    },
+    {
+      "label": "Zueitina-Terminal",
+      "point": {
+        "lat": 30.85,
+        "lon": 20.05
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.22, S. 16 / PDF 27"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Koordinaten aus den gelesenen NGA-Fundstellen, in Dezimalgrad umgerechnet. Die grobe Bbox ist keine Staats-, Schutz- oder Sicherheitsgrenze. Aktuelle Sperrgebiete und Minengefahren sind nicht als vollständig kartiert zu verstehen.",
+  "sources": [
+    {
+      "id": "src-harouge-lanuf-west",
+      "type": "webpage",
+      "title": "Ras Lanuf Terminal",
+      "author": [
+        {
+          "literal": "Harouge Oil Operations"
+        }
+      ],
+      "URL": "https://www.harouge.com/en/operations/ras-lanuf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    },
+    {
+      "id": "src-fcdo-libya-west",
+      "type": "webpage",
+      "title": "Libya travel advice – Warnings and insurance",
+      "author": [
+        {
+          "literal": "Foreign, Commonwealth & Development Office"
+        }
+      ],
+      "URL": "https://www.gov.uk/foreign-travel-advice/libya",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Aktualisiert 21.07.2026, gültig und abgerufen 04.12.2026. Differenzierter Länderhinweis; keine Hafen- oder Yachtzugangsfreigabe.",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            7,
+            21
+          ]
+        ]
+      }
+    }
+  ],
+  "primary_nautical_source": "NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020; vom Nutzer bereitgestellte Fassung berichtigt bis 06.04.2024. Abschn. 1.14–1.23, gedruckte S. 9–17, PDF-S. 20–28. Die Orts-, Tiefen- und Hafenbeschreibungen sind dieser historische Quellenstand; zahlreiche Einzelmeldungen sind ausdrücklich älter. Keine heutige Betriebs-, Sicherheits- oder Yachtzugangszusage."
+}

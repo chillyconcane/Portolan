@@ -1,0 +1,197 @@
+{
+  "branch": "buch/revier-tunesien-und-libyen-grosse-syrte",
+  "source": "NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020; vom Nutzer bereitgestellte Fassung berichtigt bis 06.04.2024. Abschn. 1.14–1.23, gedruckte S. 9–17, PDF-S. 20–28. Die Orts-, Tiefen- und Hafenbeschreibungen sind dieser historische Quellenstand; zahlreiche Einzelmeldungen sind ausdrücklich älter. Keine heutige Betriebs-, Sicherheits- oder Yachtzugangszusage.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-al-buwairat-und-sirte",
+      "sections": [
+        {
+          "title": "Großer Golf und Witterung",
+          "manuscript": "Die Große Syrte, in der NGA Khalij Surt, öffnet sich zwischen Misrata und Bengasi. Nordwest- und Nordostwinde heben häufig schwere Dünung an den Ufern. Der heiße, trockene Ghibli aus Süd bis Südost führt Sand und Staub mit sich und tritt besonders im Frühjahr und Herbst auf. Die Quelle beschreibt saisonal wechselnde Strömungen und im Ostteil eine großräumige Umlaufbewegung. Diese Übersicht ist keine ortsgenaue Stromvorhersage für die gesamte Bucht. [@src-nga-pub132-2020-stand2024, Abschn. 1.14, S. 9–10]"
+        },
+        {
+          "title": "Al-Buwairat und Sirte",
+          "manuscript": "Bu’ayrat al Hasun wird in der NGA als kleiner Küstenort mit weißem Fort und Kuppeldenkmal beschrieben. Nordöstlich nennt sie 6 m zum Ankern; vor der Zwischenküste liegen gefährliche Wracks. Bei winterlichem Nordwest setzt der Strom südöstlich mit 1 bis 2 kn, im Sommer überwiegend nordwestlich schwächer. Sirtes Hafen besitzt in der Vorlage einen 150 m breiten Kanal mit 10,5 m, ein auf 9,5 m gebaggertes Becken und 8 m neben dem inneren Pier. Die Quelle warnt ausdrücklich vor Versandung und geringeren als kartierten Tiefen. [@src-nga-pub132-2020-stand2024, Abschn. 1.16, S. 11]"
+        },
+        {
+          "title": "Ras as Sultan und die westlichen Ölanlagen",
+          "manuscript": "Westlich Sirtes beschreibt die NGA einen Kraftwerks- und Entsalzungsbereich mit eigenem Einpunktliegeplatz, Manövrierraum und Leitungen. Weiter östlich reicht ein Riff von Ras as Sultan hinaus; kleine Fahrzeuge können laut historischer Quelle unter dessen Lee auf 9 m liegen. Ras al’Uwayja ist hoch und felsig; sein Riff zieht weit ost-südöstlich vor. Die kleine Bucht mit 9 bis 14 m verlangt Ortskenntnis. Plattformen, Bohrgeräte und Versorgungsschiffe können den Übergang zu Es Sider weit vor der Küste beanspruchen. [@src-nga-pub132-2020-stand2024, Abschn. 1.16, S. 11]"
+        },
+        {
+          "title": "Länderhinweis vom 04.12.2026",
+          "manuscript": "Für den hier beschriebenen Syrte-Küstenraum außerhalb der gesondert genannten Städte rät das FCDO im Stand 04.12.2026 von jeder Reise ab. Die historischen Reeden- und Hafentiefen sind keine Aussage zur gegenwärtigen Sicherheit oder Zugänglichkeit. [@src-fcdo-libya-west]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-die-oelhaefen-der-syrte",
+      "sections": [
+        {
+          "title": "Es Sider: offene Ladereede",
+          "manuscript": "Es Sider, in der NGA As Sidr, ist ein Offshore-Ölterminal vor einem kleinen Betriebsbootshafen. Rohrleitungen verbinden die Ladeplätze mit Land. Zwei ältere Plätze sind in der Vorlage bereits als aufgegeben beziehungsweise 2019 geschlossen geführt, obwohl Bojen verbleiben. Der historische Warteplatz liegt auf 27 bis 33 m über Sand. Die offenen Ladeplätze sind bei Starkwind unhaltbar; die Maschinen müssen einsatzbereit bleiben. Zeitweise gezeigte Terminalrichtfeuer dienen den Mooringmastern und sind keine allgemeine Ansteuerungslinie. [@src-nga-pub132-2020-stand2024, Abschn. 1.17, S. 11–13]"
+        },
+        {
+          "title": "Ras Lanuf: Hafen und Außenliegeplätze",
+          "manuscript": "Ras Lanuf verbindet einen Wellenbrecherhafen mit getrennten Offshore-Ladeplätzen. Die NGA nennt 15,5 m in der gebaggerten Hafenzufahrt und 11,5 bis 14 m an den inneren Ölkais. Der windbedingte Strom kann bis 3 kn erreichen und noch 12 bis 24 Stunden nach Windende fortbestehen. Zwei getrennte Reeden dienen Innenhafen und Offshore-Terminal; sie besitzen 30 bis 31 m über gut haltendem Sand. Ein ausgedehnter beschränkter Raum ist anderen Fahrzeugen in der Vorlage verschlossen. [@src-nga-pub132-2020-stand2024, Abschn. 1.18, S. 13–14]"
+        },
+        {
+          "title": "Betreiberbeschreibung Ras Lanuf",
+          "manuscript": "Harouge Oil Operations beschreibt Ras Lanuf weiterhin als Ölexportterminal mit vier Offshore-Ladeplätzen: zwei konventionellen und zwei Einpunktliegeplätzen. Diese undatierte Betreiberseite, abgerufen am 04.12.2026, bestätigt den spezialisierten Terminalcharakter. Einzelne Schiffsgrößen sind dort widersprüchlich und werden nicht als heutige Betriebsgrenzen übernommen. [@src-harouge-lanuf-west]"
+        },
+        {
+          "title": "Brega und die flache innere Golfküste",
+          "manuscript": "Zwischen Lanuf und Brega liegen niedrige, teilweise unreine Kaps und offene Liegeräume. Die NGA nennt Al Uqaylah auf 16 bis 18 m nur als Tagesankerplatz. Brega, in der Vorlage Marsa al Burayqah, umfasst Innenhafen und vorgelagerte Ölplätze. Reste außer Betrieb genommener Grundketten, Bojenverankerungen und Rohrleitungen liegen nach Quelle noch im Wasser. Felsiger unreiner Grund und eine flache Küstenbank begrenzen den Zugang. Die historische Reede auf 36 m liegt außerhalb der östlichen Richtlinie; der Terminalbereich ist für fremde Nutzung beschränkt. [@src-nga-pub132-2020-stand2024, Abschn. 1.19–1.20, S. 14–16]"
+        },
+        {
+          "title": "Zueitina und die Ostseite",
+          "manuscript": "Zwischen Brega und Zueitina reichen Riffe, Felsen und Inselchen bis fast 5 sm vor die Küste. Tre Scogli und die überspülte Trinity Shoal liegen im Ansteuerungsraum des LPG-Terminals. Die NGA beschreibt besondere Lade- und Warteflächen, ein Ankerverbot im gebaggerten Vorbereich und ein Wrack nahe einem Einpunktliegeplatz. Plötzlicher Starkwind und schwere Dünung können im Winter sowohl Ladeplätze als auch Reede unhaltbar machen. Die Richtung Bengasi anschließende Küste besitzt weitere Wracks sowie wind- und strombedingte Landwärtsversetzung. [@src-nga-pub132-2020-stand2024, Abschn. 1.21–1.23, S. 16–17]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-harouge-lanuf-west",
+      "type": "webpage",
+      "title": "Ras Lanuf Terminal",
+      "author": [
+        {
+          "literal": "Harouge Oil Operations"
+        }
+      ],
+      "URL": "https://www.harouge.com/en/operations/ras-lanuf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    },
+    {
+      "id": "src-fcdo-libya-west",
+      "type": "webpage",
+      "title": "Libya travel advice – Warnings and insurance",
+      "author": [
+        {
+          "literal": "Foreign, Commonwealth & Development Office"
+        }
+      ],
+      "URL": "https://www.gov.uk/foreign-travel-advice/libya",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Aktualisiert 21.07.2026, gültig und abgerufen 04.12.2026. Differenzierter Länderhinweis; keine Hafen- oder Yachtzugangsfreigabe.",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            7,
+            21
+          ]
+        ]
+      }
+    }
+  ],
+  "map": {
+    "bbox": [
+      15.2,
+      30.05,
+      20.25,
+      32.5
+    ],
+    "places": [
+      {
+        "label": "Al-Buwairat",
+        "lat": 31.4,
+        "lon": 15.733333333333333,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "1.16, S. 11 / PDF 22"
+      },
+      {
+        "label": "Sirte",
+        "lat": 31.216666666666665,
+        "lon": 16.583333333333332,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "1.16, S. 11 / PDF 22"
+      },
+      {
+        "label": "Es Sider",
+        "lat": 30.633333333333333,
+        "lon": 18.366666666666667,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "1.17, S. 11 / PDF 22"
+      },
+      {
+        "label": "Ras Lanuf",
+        "lat": 30.516666666666666,
+        "lon": 18.566666666666666,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "1.18, S. 13 / PDF 24"
+      },
+      {
+        "label": "Brega",
+        "lat": 30.416666666666668,
+        "lon": 19.6,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "1.20, S. 14 / PDF 25"
+      },
+      {
+        "label": "Zueitina-Terminal",
+        "lat": 30.85,
+        "lon": 20.05,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "1.22, S. 16 / PDF 27"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Al-Buwairat",
+        "lon": 15.733333333333333,
+        "lat": 31.4,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Sirte",
+        "lon": 16.583333333333332,
+        "lat": 31.216666666666665,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Es Sider",
+        "lon": 18.366666666666667,
+        "lat": 30.633333333333333,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Ras Lanuf",
+        "lon": 18.566666666666666,
+        "lat": 30.516666666666666,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Brega",
+        "lon": 19.6,
+        "lat": 30.416666666666668,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Zueitina-Terminal",
+        "lon": 20.05,
+        "lat": 30.85,
+        "source": "src-nga-pub132-2020-stand2024"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Koordinaten aus den gelesenen NGA-Fundstellen, in Dezimalgrad umgerechnet. Die grobe Bbox ist keine Staats-, Schutz- oder Sicherheitsgrenze. Aktuelle Sperrgebiete und Minengefahren sind nicht als vollständig kartiert zu verstehen."
+  },
+  "cover_back": "Die Große Syrte öffnet sich zwischen Misrata und Bengasi und umfasst eine lange, vielfach niedrige Küste. Al-Buwairat und Sirte liegen am westlichen Teil, weiter östlich folgen Es Sider, Ras Lanuf, Brega und Zueitina als Schwerpunkte der Öl- und Gasverschiffung.\n\nOffene Ladereeden, Einpunktliegeplätze und Wellenbrecherhäfen prägen die Hafenlandschaft. Rohrleitungen und Anlagenreste liegen neben den benutzten Zufahrten. Zwischen den Terminals folgen felsige Kaps, flache Bänke und einzelne Küstenliegeräume; ihre historische Beschreibung belegt keine heutige Verfügbarkeit für Freizeitfahrzeuge oder einen Gastaufenthalt.\n\nNordwest und Nordost heben schwere Dünung, der Ghibli bringt trockene Hitze und Staub vom Land. Windbedingte Strömungen können nach Windende fortbestehen. Die äußeren Ladeplätze und Reeden reagieren empfindlich auf Starkwind; großer Tiefgangsraum ist hier nicht mit verlässlichem Wetterschutz gleichzusetzen."
+}
