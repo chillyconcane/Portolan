@@ -85,40 +85,55 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Naturhafen und Witterung
       path: chapters/01-ciutadella/sections/01-ueberblick.md
+    - id: sec-01-02-westseite-und-cap-dartrutx
+      title: Westseite und Cap d’Artrutx
+      path: chapters/01-ciutadella/sections/02-westseite-und-cap-dartrutx.md
   - id: ch-02-die-nordkueste-und-fornells
     title: Die Nordküste und Fornells
     path: chapters/02-die-nordkueste-und-fornells
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Cavalleria und die Nordküste
       path: chapters/02-die-nordkueste-und-fornells/sections/01-ueberblick.md
+    - id: sec-02-02-fornells
+      title: Fornells
+      path: chapters/02-die-nordkueste-und-fornells/sections/02-fornells.md
   - id: ch-03-addaia-und-cap-de-favaritx
     title: Addaia und Cap de Favàritx
     path: chapters/03-addaia-und-cap-de-favaritx
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Addaia
       path: chapters/03-addaia-und-cap-de-favaritx/sections/01-ueberblick.md
+    - id: sec-03-02-favaritx-und-die-ostkueste
+      title: Favàritx und die Ostküste
+      path: chapters/03-addaia-und-cap-de-favaritx/sections/02-favaritx-und-die-ostkueste.md
   - id: ch-04-mao-mahon
     title: Maó (Mahón)
     path: chapters/04-mao-mahon
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Hafeneinschnitt und Verwechslungsgefahr
       path: chapters/04-mao-mahon/sections/01-ueberblick.md
+    - id: sec-04-02-wind-strom-und-tiefenmeldungen
+      title: Wind, Strom und Tiefenmeldungen
+      path: chapters/04-mao-mahon/sections/02-wind-strom-und-tiefenmeldungen.md
   - id: ch-05-die-suedkueste
     title: Die Südküste
     path: chapters/05-die-suedkueste
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Illa de l’Aire und die Südküste
       path: chapters/05-die-suedkueste/sections/01-ueberblick.md
+    - id: sec-05-02-freu-de-menorca
+      title: Freu de Menorca
+      path: chapters/05-die-suedkueste/sections/02-freu-de-menorca.md
 public:
   show: true
 style:
@@ -142,3 +157,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

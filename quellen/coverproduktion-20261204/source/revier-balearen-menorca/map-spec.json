@@ -1,0 +1,91 @@
+{
+  "bbox": [
+    3.7,
+    39.65,
+    4.5,
+    40.2
+  ],
+  "places": [
+    {
+      "label": "Ciutadella",
+      "lat": 40,
+      "lon": 3.8333333333333335,
+      "source": "src-nga-pub131-2025",
+      "locator": "4.31, S. 92 / PDF 101"
+    },
+    {
+      "label": "Cavalleria",
+      "lat": 40.083333333333336,
+      "lon": 4.083333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "4.32, S. 92 / PDF 101"
+    },
+    {
+      "label": "Fornells",
+      "lat": 40.06666666666667,
+      "lon": 4.133333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "4.33, S. 92 / PDF 101"
+    },
+    {
+      "label": "Addaia",
+      "lat": 40.016666666666666,
+      "lon": 4.2,
+      "source": "src-nga-pub131-2025",
+      "locator": "4.34, S. 92 / PDF 101"
+    },
+    {
+      "label": "Maó",
+      "lat": 39.88333333333333,
+      "lon": 4.266666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "4.35, S. 92 / PDF 101"
+    },
+    {
+      "label": "Illa de l’Aire",
+      "lat": 39.8,
+      "lon": 4.3,
+      "source": "src-nga-pub131-2025",
+      "locator": "4.36, S. 93 / PDF 102"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Ciutadella",
+      "lon": 3.8333333333333335,
+      "lat": 40,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Cavalleria",
+      "lon": 4.083333333333333,
+      "lat": 40.083333333333336,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Fornells",
+      "lon": 4.133333333333334,
+      "lat": 40.06666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Addaia",
+      "lon": 4.2,
+      "lat": 40.016666666666666,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Maó",
+      "lon": 4.266666666666667,
+      "lat": 39.88333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Illa de l’Aire",
+      "lon": 4.3,
+      "lat": 39.8,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+}

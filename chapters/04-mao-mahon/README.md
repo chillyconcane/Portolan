@@ -1,23 +1,12 @@
 # Kapitel 4 – Maó (Mahón)
 
-## Kurzbeschreibung
-
-Der lange Naturhafen, Marinas und Ankerplätze.
-
-## Ziel des Kapitels
-
-Maó (Mahón) so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Überblick | `revision` |
+| 4.1 | Hafeneinschnitt und Verwechslungsgefahr | `revision` |
+| 4.2 | Wind, Strom und Tiefenmeldungen | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
