@@ -90,3 +90,7 @@ main>header.hero+section>h2{display:none}
  .series-tile .strip{grid-column:1/-1;grid-row:2;min-height:8rem;padding:.5rem}
  .strip .vol{flex-basis:4.4rem;max-width:4.4rem}
 }
+/* Auf der Startseite liegen Start und Suche im vorhandenen Kopfblock.
+   Auf Buch- und Suchseiten bleibt die Navigation in ihrer normalen Zeile. */
+.top:has(+main>header.hero){position:relative;z-index:1;top:1.2rem;height:0;padding:0 3rem}
+@media(max-width:700px){.top:has(+main>header.hero){padding:0 2.4rem}header.hero{padding-top:4.5rem}}
