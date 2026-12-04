@@ -1,0 +1,16 @@
+{
+  "image_id": "ref-img-gebietsskizze-sardinien",
+  "image_sha256": "5db11a8a6bc46a35c1d0127f97a49fbb79c4d62ad66ce1f3870052da7dbaddce",
+  "book_branch": "buch/sardinien",
+  "status": "approved",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "approved_at": "2026-12-03T14:12:02+01:00",
+  "reviewed_book_commit": "d9b09595b223edcf50f58ad538db769f35f4a65a",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170384400
+  },
+  "owner_review_url": "https://github.com/chillyconcane/Portolan/pull/133#pullrequestreview-6170384400",
+  "confirmation": "Ausdrückliche Bildfreigabe des Benutzers für die 21 Gebietsskizzen; nach Prüfung der Bevollmächtigungen erneuert: dann geht das jetzt."
+}
