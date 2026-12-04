@@ -1,0 +1,23 @@
+{
+  "key": "test-sueddalmatien",
+  "branch": "buch/test-sueddalmatien",
+  "title": "Süddalmatien",
+  "bbox": [
+    16.2,
+    42.55,
+    18.15,
+    43.26
+  ],
+  "places": [
+    "Korčula",
+    "Vela Luka",
+    "Lastovo",
+    "Ploče",
+    "Ston"
+  ],
+  "png_sha256": "f59f6ff76e867f6d7c8febd94b49e8a81375c75903d4c89d809a58cdbd5d2a0e",
+  "status": "stored",
+  "path": "/home/oe6pld/Dokumente/ChatGPT/Portolan/test-skizzen-20261204/books/test-sueddalmatien",
+  "image_id": "ref-img-gebietsskizze-sueddalmatien",
+  "image_file": "reference-images/ref-img-gebietsskizze-sueddalmatien.png"
+}
