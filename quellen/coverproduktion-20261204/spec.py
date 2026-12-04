@@ -1,0 +1,1 @@
+SPECS={'revier-tunesien-und-libyen-grundlagen': ((8.3, 30.0, 25.4, 37.8), [('Tabarka', 36.95, 8.76), ('Tunis', 36.8, 10.18), ('Tripoli', 32.89, 13.19), ('Benghazi', 32.12, 20.07), ('Tobruk', 32.08, 23.96)])}

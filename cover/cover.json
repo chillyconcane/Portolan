@@ -1,0 +1,13 @@
+{
+  "book_branch": "buch/revier-tunesien-und-libyen-grundlagen",
+  "source_commit": "5d924fdbfa7b128527c8d7deff97f2cea289bf1f",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "reference_image_id": "ref-img-cover-tunesien-und-libyen-reviergrundlagen-porto",
+  "status": "draft",
+  "image_approved": false,
+  "print_ready": false,
+  "spine_width": "illustrative_only"
+}
