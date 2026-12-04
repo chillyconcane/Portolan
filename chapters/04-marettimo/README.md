@@ -1,23 +1,11 @@
 # Kapitel 4 – Marettimo
 
-## Kurzbeschreibung
-
-Die äußerste der Ägadischen Inseln.
-
-## Ziel des Kapitels
-
-Marettimo so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Überblick | `revision` |
+| 4.1 | Marettimo | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

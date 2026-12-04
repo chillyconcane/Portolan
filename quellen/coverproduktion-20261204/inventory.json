@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-sizilien-und-malta-trapani-und-die-aegadischen-inseln",
+    "branch": "buch/revier-sizilien-und-malta-trapani-und-die-aegadischen-inseln",
+    "sha": "969e0c4768f53de170c4f4aefd73319714ee52c3",
+    "library": {
+      "title_short": "Trapani und die Ägadischen Inseln",
+      "title": "Trapani und die Ägadischen Inseln"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 359–364, 370–371; PDF-Seiten 365–370, 376–377.",
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

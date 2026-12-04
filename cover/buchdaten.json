@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-sizilien-und-malta-trapani-und-die-aegadischen-inseln",
+  "source_commit": "969e0c4768f53de170c4f4aefd73319714ee52c3",
+  "title": "Trapani und die Ägadischen Inseln",
+  "title_short": "Trapani und die Ägadischen Inseln",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

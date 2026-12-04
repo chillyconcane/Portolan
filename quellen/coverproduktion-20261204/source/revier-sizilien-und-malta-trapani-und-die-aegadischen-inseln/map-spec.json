@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    11.9,
+    37.65,
+    13.2,
+    38.3
+  ],
+  "places": [
+    {
+      "label": "San Vito",
+      "lat": 38.18333333333333,
+      "lon": 12.733333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "14.18, S. 359"
+    },
+    {
+      "label": "Trapani",
+      "lat": 38.016666666666666,
+      "lon": 12.5,
+      "source": "src-nga-pub131-2025",
+      "locator": "14.19, S. 359"
+    },
+    {
+      "label": "Levanzo",
+      "lat": 38.016666666666666,
+      "lon": 12.333333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "14.26, S. 363"
+    },
+    {
+      "label": "Favignana",
+      "lat": 37.93333333333333,
+      "lon": 12.333333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "14.27, S. 364"
+    },
+    {
+      "label": "Marettimo",
+      "lat": 37.96666666666667,
+      "lon": 12.05,
+      "source": "src-nga-pub131-2025",
+      "locator": "14.25, S. 363"
+    }
+  ],
+  "labels": [
+    {
+      "label": "San Vito",
+      "lat": 38.18333333333333,
+      "lon": 12.733333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Trapani",
+      "lat": 38.016666666666666,
+      "lon": 12.5,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Levanzo",
+      "lat": 38.016666666666666,
+      "lon": 12.333333333333334,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Favignana",
+      "lat": 37.93333333333333,
+      "lon": 12.333333333333334,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Marettimo",
+      "lat": 37.96666666666667,
+      "lon": 12.05,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}
