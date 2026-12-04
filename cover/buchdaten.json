@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-nordaegaeis-chios-oinousses-und-psara",
+  "source_commit": "907329ce04e608607338b34cc031fe9824349fe0",
+  "title": "Chios, Oinousses und Psara",
+  "title_short": "Chios, Oinousses und Psara",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

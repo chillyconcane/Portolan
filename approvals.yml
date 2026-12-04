@@ -1,1 +1,50 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:31+00:00'
+  by: chillyconcane
+  commit: 907329ce04e608607338b34cc031fe9824349fe0
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:31+00:00'
+  by: chillyconcane
+  commit: 907329ce04e608607338b34cc031fe9824349fe0
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:31+00:00'
+  by: chillyconcane
+  commit: 907329ce04e608607338b34cc031fe9824349fe0
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:31+00:00'
+  by: chillyconcane
+  commit: 907329ce04e608607338b34cc031fe9824349fe0
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-04-02-suedkueste-masticho-und-kalamoti
+  action: granted
+  at: '2026-12-04T21:37:31+00:00'
+  by: chillyconcane
+  commit: 907329ce04e608607338b34cc031fe9824349fe0
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-05-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:31+00:00'
+  by: chillyconcane
+  commit: 907329ce04e608607338b34cc031fe9824349fe0
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-05-02-antipsara-lageangabe-der-quelle
+  action: granted
+  at: '2026-12-04T21:37:31+00:00'
+  by: chillyconcane
+  commit: 907329ce04e608607338b34cc031fe9824349fe0
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'

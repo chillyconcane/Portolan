@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-nordaegaeis-chios-oinousses-und-psara",
+    "branch": "buch/revier-nordaegaeis-chios-oinousses-und-psara",
+    "sha": "907329ce04e608607338b34cc031fe9824349fe0",
+    "library": {
+      "title_short": "Chios, Oinousses und Psara",
+      "title": "Chios, Oinousses und Psara"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.19.10–19.17; gedruckte S.282–283, PDF-S.266–267. Widersprüchliche Koordinaten Mesta und Antipsara ausgeschlossen.",
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt.",
+    "coordinate_sources": [
+      "src-nga-pub132-2020-stand2024"
+    ]
+  }
+]

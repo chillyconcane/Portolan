@@ -85,7 +85,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Chios-Stadt
       path: chapters/01-chios-stadt/sections/01-ueberblick.md
   - id: ch-02-oinousses
     title: Oinousses
@@ -93,7 +93,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Oinousses und die beiden äußeren Passagen
       path: chapters/02-oinousses/sections/01-ueberblick.md
   - id: ch-03-volissos-und-die-westkueste
     title: Volissos und die Westküste
@@ -101,7 +101,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Volissos und Nordwestküste
       path: chapters/03-volissos-und-die-westkueste/sections/01-ueberblick.md
   - id: ch-04-mesta-und-suedchios
     title: Mesta und Südchios
@@ -109,19 +109,29 @@ structure:
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Mesta und die südliche Inselküste
       path: chapters/04-mesta-und-suedchios/sections/01-ueberblick.md
+    - id: sec-04-02-suedkueste-masticho-und-kalamoti
+      title: Südküste, Masticho und Kalamoti
+      path: chapters/04-mesta-und-suedchios/sections/02-suedkueste-masticho-und-kalamoti.md
   - id: ch-05-psara-und-antipsara
     title: Psara und Antipsara
     path: chapters/05-psara-und-antipsara
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Psara und seine Reede
       path: chapters/05-psara-und-antipsara/sections/01-ueberblick.md
+    - id: sec-05-02-antipsara-lageangabe-der-quelle
+      title: 'Antipsara: Lageangabe der Quelle'
+      path: chapters/05-psara-und-antipsara/sections/02-antipsara-lageangabe-der-quelle.md
 sources:
   enabled: true
   bibliography:
     title: Für die Recherche verwendete Quellen
 public:
   show: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
