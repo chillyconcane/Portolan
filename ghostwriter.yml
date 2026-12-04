@@ -194,7 +194,7 @@ structure:
       title: Militärische Übungsgebiete und Kabel
       path: chapters/06-sperr-und-schutzgebiete/sections/05-militaerische-uebungsgebiete-und-kabel.md
 public:
-  show: false
+  show: true
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
