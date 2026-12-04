@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    9.3,
+    40.5,
+    9.9,
+    41.2
+  ],
+  "places": [
+    {
+      "label": "Porto Cervo",
+      "lat": 41.13333333333333,
+      "lon": 9.533333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.12, S. 269"
+    },
+    {
+      "label": "Cala di Volpe",
+      "lat": 41.083333333333336,
+      "lon": 9.533333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.14, S. 270"
+    },
+    {
+      "label": "Golfo Aranci",
+      "lat": 41,
+      "lon": 9.616666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.17, S. 271"
+    },
+    {
+      "label": "Coda Cavallo",
+      "lat": 40.833333333333336,
+      "lon": 9.733333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.20, S. 274"
+    },
+    {
+      "label": "La Caletta",
+      "lat": 40.61666666666667,
+      "lon": 9.75,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.20, S. 274"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Porto Cervo",
+      "lat": 41.13333333333333,
+      "lon": 9.533333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Cala di Volpe",
+      "lat": 41.083333333333336,
+      "lon": 9.533333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Golfo Aranci",
+      "lat": 41,
+      "lon": 9.616666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Coda Cavallo",
+      "lat": 40.833333333333336,
+      "lon": 9.733333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "La Caletta",
+      "lat": 40.61666666666667,
+      "lon": 9.75,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}

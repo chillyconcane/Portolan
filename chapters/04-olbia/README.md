@@ -1,23 +1,11 @@
 # Kapitel 4 – Olbia
 
-## Kurzbeschreibung
-
-Fährhafen, Marinas und Ansteuerung.
-
-## Ziel des Kapitels
-
-Olbia so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Überblick | `revision` |
+| 4.1 | Olbia und sein langer Innenzugang | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
