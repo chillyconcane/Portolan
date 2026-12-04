@@ -1,0 +1,19 @@
+{
+  "book_branch": "buch/revier-provence-und-golfe-du-lion-grundlagen",
+  "source_commit": "54ff0ac5b5c5ba6ad9f4a4282345fc39c11defae",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "reference_image_id": "ref-img-cover-provence-und-golfe-du-lion-reviergrundlage",
+  "status": "image_approved",
+  "image_approved": true,
+  "print_ready": false,
+  "spine_width": "illustrative_only",
+  "approval": {
+    "by": "chillyconcane",
+    "basis": "verified_repository_owner",
+    "source": "Ausdrückliche Bildfreigabe im Chat",
+    "commit": "42cf06487d0808a323b5d7830440bfe41ea73bb8"
+  }
+}

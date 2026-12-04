@@ -1,0 +1,1 @@
+SPECS={'revier-provence-und-golfe-du-lion-grundlagen': ((2.65, 42.3, 6.1, 43.95), [('Port-Vendres', 42.52, 3.11), ('Sète', 43.4, 3.7), ('Marseille', 43.3, 5.37), ('La Ciotat', 43.17, 5.61), ('Sanary-sur-Mer', 43.12, 5.8)])}
