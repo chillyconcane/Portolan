@@ -15,3 +15,39 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub132-2020-stand2024
+  type: book
+  title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '16'
+  issued:
+    date-parts:
+    - - 2020
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/Publications/SDEnroute
+  note: Nutzer-Originalfassung, Erstellung April 2024; Berichtigungsstand laut Vorwort 6. April 2024. Nicht als heutiger Navigationsstand ausgeben.
+- id: src-plemmirio-disciplinare-2025
+  type: webpage
+  title: Disciplinare integrativo Plemmirio 2025
+  author:
+  - literal: Consorzio Plemmirio
+  URL: https://www.plemmirio.eu/wp-content/uploads/2025/Disciplinare_Integrativo_Plemmirio_2025_MASE.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 4
+  note: Stand 2025; Ankerverbot Zone C zugunsten eingerichteter Bojenfelder; abgerufen 04.12.2026.
+- id: src-adsp-sicilia-est
+  type: webpage
+  title: Porti e imprese portuali
+  author:
+  - literal: Autorità di Sistema Portuale del Mare di Sicilia Orientale
+  URL: https://www.adspmaresiciliaorientale.it/servizi/imprese-portuali/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 4
+  note: Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung.

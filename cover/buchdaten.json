@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-sizilien-und-malta-ostkueste-siracusa-bis-taormina",
+  "source_commit": "f970290d77488a9fcc3b1d61c0350943b7f5a6e1",
+  "title": "Ostküste – Siracusa bis Taormina",
+  "title_short": "Ostküste – Siracusa bis Taormina",
+  "subtitle": "Siracusa bis Taormina",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
