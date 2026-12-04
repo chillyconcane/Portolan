@@ -1,7 +1,7 @@
 {
   "branch": "buch/test-mitteldalmatien",
   "bbox": [
-    15.65,
+    15.3,
     42.72,
     17.45,
     43.68
@@ -61,5 +61,5 @@
     ]
   ],
   "render_source": "chillyconcane/Portolan main:site/portolan-media/render.py mapdraw/save; adapted layout see render-study.py",
-  "png_sha256": "fb192970a838c13a2a3dcee4e42b9c269451957daac1eff3644701fac859d42b"
+  "png_sha256": "fa89f62bd607a866fc234c5b1593da1e70fb3cafa607d6a24e77d8623d5baaff"
 }
