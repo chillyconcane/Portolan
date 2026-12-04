@@ -1,0 +1,1 @@
+SPECS={'revier-marokko-und-algerien-strasse-von-gibraltar-suedseite': ([-6.1, 35.65, -5.1, 36.03], [('Cap Spartel', 35.78333333333333, -5.933333333333334), ('Malabata', 35.81666666666667, -5.75), ('Tanger', 35.78333333333333, -5.816666666666666), ('Ksar es-Seghir', 35.85, -5.566666666666666), ('Tanger Med', 35.9, -5.5), ('Ceuta', 35.9, -5.316666666666666)])}

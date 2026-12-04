@@ -1,0 +1,164 @@
+{
+  "branch": "buch/revier-marokko-und-algerien-strasse-von-gibraltar-suedseite",
+  "source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 1.14–1.23, gedruckte S. 16–23, PDF-S. 26–33. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-kap-spartel-und-tanger",
+      "sections": [
+        {
+          "title": "Cap Spartel und die südliche Straße",
+          "manuscript": "Cap Spartel bildet die Nordwestspitze Afrikas. Der schwarze, höckerartige Fels am Kap kann wie ein Inselchen erscheinen. Die NGA warnt vor der nächtlichen Verwechslung einer Landsenke südlich des Kaps mit der Einfahrt in die Straße und verlangt beim Runden mindestens 1 sm Küstenabstand. Westlich liegen die häufig brechenden Lajas de Spartel; weiter nordöstlich ist Banco de Fénix mit 15,3 m die wesentliche vorgelagerte Gefahr. [@src-nga-pub131-2025, Abschn. 1.14–1.16, S. 16]"
+        },
+        {
+          "title": "Tanger: Bucht und Hafen",
+          "manuscript": "Tangers Bucht öffnet sich zwischen Amaier und Malabata und besitzt überwiegend sandige Ufer. Im Osten liegen Sevil du Burj mit 3,6 m und Gandouri mit 5,5 m. Almirante Rock nördlich Malabatas besitzt 6,3 m und bricht bei schwerer See; die küstennahe Passage ist nach NGA für tiefgehende Fahrzeuge nur im Notfall vorgesehen. Die Reede ist nach Nord und Nordost offen. Die NGA nennt nahe Malabata bei schwerem Levante 11 bis 15 m, verlangt aber die Prüfung felsiger Grundstellen. [@src-nga-pub131-2025, Abschn. 1.16–1.17, S. 16–18]"
+        },
+        {
+          "title": "Stadthafen und Quellenstand",
+          "manuscript": "Die offizielle Hafenkarte des Tanger City Port zeigt den Stadthafen und die Tanja Marina Bay als eigene, von Wellenbrechern eingeschlossene Bereiche. Sie wird als Planstand 2025 geführt. Die NGA-Kaitabelle enthält mehrere als geschlossen bezeichnete ältere Anlagen; diese Angaben werden nicht zu einer aktuellen Liegeplatzliste umgedeutet. Die NGA-Meldung von 1993 über unzuverlässige Seezeichen ist eine alte Meldung, keine bestätigte heutige Zustandsbeschreibung. [@src-tanger-chart-west] [@src-nga-pub131-2025, Abschn. 1.17, S. 17–18]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-tanger-med-und-ksar-es-seghir",
+      "sections": [
+        {
+          "title": "Ksar es-Seghir und die Zwischenküste",
+          "manuscript": "Die Küste östlich Malabatas ist durch steile Kaps und Buchten gegliedert. Für Cala Grande nennt die NGA vorübergehendes Ankern auf 16 bis 18 m, zugleich starken Tidenstrom und fehlenden Schutz gegen ablandigen Wind. Punta de Alcazar bei Ksar es-Seghir ist hoch und felsengesäumt. Die offene Küstenreede ist von den geregelten Reeden des Großhafens Tanger Med zu unterscheiden. [@src-nga-pub131-2025, Abschn. 1.18, S. 19]"
+        },
+        {
+          "title": "Tanger Med und die östlichen Kaps",
+          "manuscript": "Tanger Med umfasst die Containerbecken und einen getrennten Passagier- und Ro-Ro-Hafen. Die NGA meldet 2019 geringere als kartierte Tiefen in Med 1 und Med 2. Die alten Bauhinweise von 2017 sind nicht als heutiger Baustand zu lesen. Östlich folgen Ras Cires mit scharfem Bergrücken und Felsinseln, Almansa sowie Perejil. Der Kanal zwischen Perejil und Festland ist durch Felsen versperrt; den südöstlichen Liegeraum nennt die NGA nur für Notfälle. [@src-nga-pub131-2025, Abschn. 1.19–1.20, S. 19–22]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-ceuta",
+      "sections": [
+        {
+          "title": "Halbinsel Almina und Gefahren",
+          "manuscript": "Ceuta liegt auf dem Isthmus zur Halbinsel Almina. Monte Hacho mit Fort bestimmt das Bild. Die nördliche Bucht öffnet sich nach Norden. Vor Santa Catalina liegt Bajo Isabel mit 3,6 m und kräftiger Stromkabbelung; westlich folgen zahlreiche felsige Untiefen bei Punta Blanca und Benzú. Unter dem scheinbar klaren Wasser sichtbare Riffe sind keine verlässliche Abstandsmessung. [@src-nga-pub131-2025, Abschn. 1.21–1.22, S. 22]"
+        },
+        {
+          "title": "Hafen und Reeden",
+          "manuscript": "Poniente und Levante schließen den Hafen ein; die NGA nennt 300 m Einfahrtsbreite. Neben Fracht- und Fährverkehr bestehen umfangreiche Fischereianlagen. Nördlich Ponientes beschreibt sie einen etwas exponierten Sandankerplatz auf 26 m, ausdrücklich nicht östlich des Molenkopfes. Südöstlicher Starkwind baut schwere See auf, Westwind schwere Fallböen vom Berg. Die südliche Reede ist deshalb kein bedenkenloser Ausweichplatz. Lotsen- und Anmeldeverfahren gelten als Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 1.23, S. 22–23]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-tanger-chart-west",
+      "type": "webpage",
+      "title": "Tangier City Port Marine Chart",
+      "author": [
+        {
+          "literal": "Tanger City Port"
+        }
+      ],
+      "URL": "https://www.tangerport.com/wp-content/uploads/2025/02/TANGIER-CITY-PORT-MARINE-CHART.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Hafenkarte, Veröffentlichungspfad Februar 2025; Abruf 04.12.2026."
+    }
+  ],
+  "map": {
+    "bbox": [
+      -6.1,
+      35.65,
+      -5.1,
+      36.03
+    ],
+    "places": [
+      {
+        "label": "Cap Spartel",
+        "lat": 35.78333333333333,
+        "lon": -5.933333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "1.15, S. 16 / PDF 26"
+      },
+      {
+        "label": "Malabata",
+        "lat": 35.81666666666667,
+        "lon": -5.75,
+        "source": "src-nga-pub131-2025",
+        "locator": "1.16, S. 16 / PDF 26"
+      },
+      {
+        "label": "Tanger",
+        "lat": 35.78333333333333,
+        "lon": -5.816666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "1.17, S. 17 / PDF 27"
+      },
+      {
+        "label": "Ksar es-Seghir",
+        "lat": 35.85,
+        "lon": -5.566666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "1.18, S. 19 / PDF 29"
+      },
+      {
+        "label": "Tanger Med",
+        "lat": 35.9,
+        "lon": -5.5,
+        "source": "src-nga-pub131-2025",
+        "locator": "1.19, S. 19 / PDF 29"
+      },
+      {
+        "label": "Ceuta",
+        "lat": 35.9,
+        "lon": -5.316666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "1.23, S. 22 / PDF 32"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Cap Spartel",
+        "lon": -5.933333333333334,
+        "lat": 35.78333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Malabata",
+        "lon": -5.75,
+        "lat": 35.81666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Tanger",
+        "lon": -5.816666666666666,
+        "lat": 35.78333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Ksar es-Seghir",
+        "lon": -5.566666666666666,
+        "lat": 35.85,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Tanger Med",
+        "lon": -5.5,
+        "lat": 35.9,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Ceuta",
+        "lon": -5.316666666666666,
+        "lat": 35.9,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+  },
+  "cover_back": "Von Cap Spartel führt die südliche Seite der Straße über Tanger und Ksar es-Seghir zu Tanger Med und Ceuta. Schwarze Felsvorsprünge, hohe Bergrücken und sandige Buchten wechseln miteinander. Jebel Moussa und der Felsen von Gibraltar markieren den östlichen Ausgang.\n\nTangers Stadthafen und seine Marina liegen abseits des großen Container- und Fährhafens Tanger Med. Weiter östlich folgen kleine Inseln und felsengesäumte Kaps vor Ceutas Halbinsel Almina. Banken, Wracks und enge Küstenpassagen begrenzen den Raum zwischen den markanten Landmassen.\n\nDie Reeden sind unterschiedlich exponiert. Tanger bleibt gegen Nord und Nordost offen, während Levante andernorts Fallböen und schwere See bringt. Vor Ceuta und den östlichen Kaps kommen starke Strömungen und Kabbelung hinzu; natürlicher Windschutz allein beschreibt keinen verlässlichen Liegeplatz."
+}

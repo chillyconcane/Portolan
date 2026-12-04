@@ -85,24 +85,36 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Cap Spartel und die südliche Straße
       path: chapters/01-kap-spartel-und-tanger/sections/01-ueberblick.md
+    - id: sec-01-02-tanger-bucht-und-hafen
+      title: 'Tanger: Bucht und Hafen'
+      path: chapters/01-kap-spartel-und-tanger/sections/02-tanger-bucht-und-hafen.md
+    - id: sec-01-03-stadthafen-und-quellenstand
+      title: Stadthafen und Quellenstand
+      path: chapters/01-kap-spartel-und-tanger/sections/03-stadthafen-und-quellenstand.md
   - id: ch-02-tanger-med-und-ksar-es-seghir
     title: Tanger Med und Ksar es-Seghir
     path: chapters/02-tanger-med-und-ksar-es-seghir
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Ksar es-Seghir und die Zwischenküste
       path: chapters/02-tanger-med-und-ksar-es-seghir/sections/01-ueberblick.md
+    - id: sec-02-02-tanger-med-und-die-oestlichen-kaps
+      title: Tanger Med und die östlichen Kaps
+      path: chapters/02-tanger-med-und-ksar-es-seghir/sections/02-tanger-med-und-die-oestlichen-kaps.md
   - id: ch-03-ceuta
     title: Ceuta
     path: chapters/03-ceuta
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Halbinsel Almina und Gefahren
       path: chapters/03-ceuta/sections/01-ueberblick.md
+    - id: sec-03-02-hafen-und-reeden
+      title: Hafen und Reeden
+      path: chapters/03-ceuta/sections/02-hafen-und-reeden.md
 public:
   show: true
 style:
@@ -126,3 +138,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

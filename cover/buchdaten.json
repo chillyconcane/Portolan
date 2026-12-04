@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-marokko-und-algerien-strasse-von-gibraltar-suedseite",
+  "source_commit": "e84fbbf2f3e36d89b008f0166586b5f036b258c3",
+  "title": "Straße von Gibraltar, Südseite",
+  "title_short": "Straße von Gibraltar, Südseite",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
