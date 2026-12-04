@@ -1,0 +1,136 @@
+{
+  "branch": "buch/revier-rund-um-athen-attika-und-der-petalische-golf",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.15.3–15.9; gedruckte S.235–238, PDF-S.226–229.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-lavrio",
+      "sections": [
+        {
+          "title": "Lavrio und Makronisos-Straße",
+          "manuscript": "Lavrio liegt an der Westseite einer kleinen Naturbucht. Schornsteine auf den Hängen und eine große Halde an der südlichen Einfahrt prägen die in der NGA beschriebene Industrieansicht. Die damaligen Hauptliegeplätze besitzen 5–7 m. Vor der nördlichen Einfahrtsspitze Ergastiria liegt eine 5-m-Riffstelle. Im größeren Makronisos-Kanal bleibt die Mitte tief und frei, doch Passa, Makri und Tripiti bilden eigenständige Gefahren, darunter ein fast überspülter Felsen und eine 3-m-Stelle. [@src-nga-pub132-2020-stand2024, Abschn. 15.3–15.4, S. 235–236]"
+        },
+        {
+          "title": "Warten und Verkehrsdienst",
+          "manuscript": "Ankern in Lavrios enger Hafenbucht empfiehlt die NGA nicht; vor dem Südufer liegen Abwrackreste und Hulks. Thoriko nördlich davon bietet eine geschützte 18-m-Reede auf Schlick und Bewuchs mit gutem Halt. Die NGA beschreibt Lavrio-VTS noch als Versuchsbetrieb. Das aktuelle Verzeichnis der Küstenwache führt am 04.12.2026 eine regulär benannte VTS-Stelle Lavrio mit UKW 71/74; die heutige Meldepflicht ist gesondert anzuwenden. [@src-hcg-vts-20261204] [@src-nga-pub132-2020-stand2024, Abschn. 15.4, S. 235–236]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-porto-rafti-und-rafina",
+      "sections": [
+        {
+          "title": "Porto Rafti: Inselgeschützte Teilräume",
+          "manuscript": "Porto Rafti öffnet sich gegen Osten. Raftis mit einer großen weißen Statue und Raftopoula liegen im Eingang; beide können nach der NGA beiderseits passiert werden. Die schmale Halbinsel Pounda teilt den Kopf in zwei bewohnte Buchten mit Kleinfahrzeughäfen. Der Ankerraum ist weit, aber stellenweise tief und der Halt schlechter als in Thoriko. Die NGA nennt günstige Plätze auf 15 m südwestlich oder nordöstlich von Pounda. [@src-nga-pub132-2020-stand2024, Abschn. 15.6, S. 236]"
+        },
+        {
+          "title": "Rafina und die nördliche Attikaküste",
+          "manuscript": "Rafina liegt an einer kleinen sandigen Einbuchtung hinter Mole und Wellenbrecher; die NGA nennt bis 6 m und Fähr- sowie Freizeitschifffahrt. Südlich liegen am niedrigen Kap Velani die Kokkinonisia auf einer flachen Bank. Die damalige VTS-Beschreibung wird durch das aktuelle Küstenwachenverzeichnis ergänzt: Rafina ist am 04.12.2026 mit UKW 11/74 als eigene Stelle geführt. Diese Kontaktangabe bestätigt weder die alten Hafentiefen noch den früher beschriebenen Versuchsbetrieb. [@src-hcg-vts-20261204] [@src-nga-pub132-2020-stand2024, Abschn. 15.6, S. 236–237]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-karystos-und-marmari",
+      "sections": [
+        {
+          "title": "Karystos: Schutz mit Grenzen",
+          "manuscript": "Karystos bietet einen Warteplatz für Fahrzeuge, die bei starkem Nordost nicht durch die Kafireas-Straße kommen. Der Hafen am Buchtenkopf besitzt in der NGA 2,6–5 m; die Außenreede südlich der Hauptmole liegt auf 18–30 m Sand. Der Halt ist dort jedoch schlecht, Südwinde stehen offen hinein und Nordwind erzeugt schwere Fallböen vom Gebirge. Eine Schutzbucht vor Gegenwind ist damit kein uneingeschränkt sicherer Schlechtwetterhafen. [@src-nga-pub132-2020-stand2024, Abschn. 15.7, S. 237]"
+        },
+        {
+          "title": "Marmari und die Xero-Passage",
+          "manuscript": "Marmari liegt vor niedriger Küste an der Ostseite einer kleinen Bucht. Ein Molenkörper schützt den Hafen für Fähren, Fischerei und Yachten. Vor dem Ort nennt die NGA 22–31 m Schlick. Die Xero-Passage zwischen den Petalii-Inseln und Euböa verengt sich im Norden durch vorspringende Bänke und besitzt mindestens 11 m; südlich liegen zwei weitere Untiefen im Zugang. Die Strömung zwischen den Inseln ist kräftig und windabhängig. [@src-nga-pub132-2020-stand2024, Abschn. 15.8, S. 237]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-petalii-inseln",
+      "sections": [
+        {
+          "title": "Petalii-Inseln und ihre nördlichen Nachbarn",
+          "manuscript": "Die Petalii-Gruppe liegt dicht vor Euböas Südwestseite. Megalo Petali ist die größte und südwestlichste Insel und erreicht 371 m. Die NGA betont starke, vom vorherrschenden Wind beeinflusste Ströme zwischen Inseln und Inselchen. Weiter nördlich liegen Elafi, Akio und Dipsa; im enger werdenden nördlichen Golf folgen die Verdougi- und Stouronisia-Gruppen. Ein tiefes Hauptfahrwasser ist von flachen Inselrändern und Seitenwegen zu unterscheiden. [@src-nga-pub132-2020-stand2024, Abschn. 15.8–15.9, S. 237]"
+        },
+        {
+          "title": "Verdougi und Agia Marina",
+          "manuscript": "Westlich der Verdougi-Gruppe nennt die NGA mindestens 11 m, östlich tiefes freies Wasser. Nordwestlich Fonias liegt eine 3,7-m-Stelle. Agia Marina auf der Festlandseite bietet in zwei Buchtenwinkeln Ankerraum für kleine Fahrzeuge, ist bei Nordwind jedoch gelegentlich schweren Böen ausgesetzt. Am Nordufer liegt ein militärischer Sperrbereich. Die alten Schutzangaben bedeuten deshalb keine freie Wahl sämtlicher ufernaher Flächen. [@src-nga-pub132-2020-stand2024, Abschn. 15.9, S. 237–238]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-hcg-vts-20261204",
+      "type": "webpage",
+      "title": "Κέντρα Διαχείρισης Θαλάσσιας Κυκλοφορίας (VTS)",
+      "author": [
+        {
+          "literal": "Hellenic Coast Guard"
+        }
+      ],
+      "URL": "https://www.hcg.gr/el/epikoinwnia/kentra-diaxeirishs-8alassias-kykloforias-vts/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "map": {
+    "bbox": [
+      23.9,
+      37.58,
+      24.65,
+      38.27
+    ],
+    "places": [
+      {
+        "label": "Lavrio",
+        "lat": 37.71666666666667,
+        "lon": 24.066666666666666,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "15.4, S.235"
+      },
+      {
+        "label": "Porto Rafti",
+        "lat": 37.88333333333333,
+        "lon": 24.033333333333335,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "15.6, S.236"
+      },
+      {
+        "label": "Rafina",
+        "lat": 38.016666666666666,
+        "lon": 24.016666666666666,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "15.6, S.237"
+      },
+      {
+        "label": "Karystos",
+        "lat": 37.983333333333334,
+        "lon": 24.433333333333334,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "15.7, S.237"
+      },
+      {
+        "label": "Marmari",
+        "lat": 38.05,
+        "lon": 24.316666666666666,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "15.8, S.237"
+      },
+      {
+        "label": "Petalii",
+        "lat": 38,
+        "lon": 24.25,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "15.8, S.237"
+      }
+    ],
+    "labels": [],
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+  },
+  "cover_back": "Lavrio und die Makronisos-Straße verbinden Sounion mit dem Petalischen Golf. Porto Rafti und Rafina liegen am westlichen Festlandufer, Karystos und Marmari auf Euböa gegenüber. Die Petalii-Inseln gliedern den Übergang in die engeren nördlichen Gewässer und die inneren Wege entlang Euböas.\n\nSteile Inselränder, niedrige Sandspitzen und weit eingeschnittene Buchten wechseln entlang beider Ufer. Makronisos bildet einen langen schroffen Inselkörper, während die Petalii ein Feld kleinerer Inseln und Passagen schaffen. In Karystos treten die hohen Berge unmittelbar hinter den Hafen- und Reedenraum.\n\nNordwind erzeugt Fallböen und starke Ströme zwischen den Inseln. Karystos bietet Schutz vor Gegenwind, hat außen aber schlechten Halt und Südexposition. Rafti bleibt nach Osten offen; vor Lavrio begrenzen Industrieanlagen und Hindernisse die Liegeflächen. Die größeren Hafenanfahrten werden durch Verkehrsdienste begleitet."
+}

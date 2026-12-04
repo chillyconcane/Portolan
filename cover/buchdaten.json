@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-rund-um-athen-attika-und-der-petalische-golf",
+  "source_commit": "3b17e3990e3bd6053e4f76365d2a64a000a2f9d9",
+  "title": "Attika und der Petalische Golf",
+  "title_short": "Attika und der Petalische Golf",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

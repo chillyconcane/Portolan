@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-rund-um-athen-attika-und-der-petalische-golf",
+    "branch": "buch/revier-rund-um-athen-attika-und-der-petalische-golf",
+    "sha": "3b17e3990e3bd6053e4f76365d2a64a000a2f9d9",
+    "library": {
+      "title_short": "Attika und der Petalische Golf",
+      "title": "Attika und der Petalische Golf"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.15.3–15.9; gedruckte S.235–238, PDF-S.226–229.",
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt.",
+    "coordinate_sources": [
+      "src-nga-pub132-2020-stand2024"
+    ]
+  }
+]
