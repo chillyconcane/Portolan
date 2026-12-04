@@ -1,28 +1,27 @@
 ---
 id: sec-01-01-ueberblick
 number: '1.1'
-title: Überblick
-status: planned
+title: Küstenraum und Quellenstand
+status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
-
-# 1.1 Überblick
+# 1.1 Küstenraum und Quellenstand
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Quellenbasierte Revierbeschreibung.
 
 ## Kurzbeschreibung
 
-Die Küste ab der Grenze, Abu Kammash, Zuwara und das Gasterminal Mellitah mit dem Feld Bouri vor der Küste.
+Küstenraum und Quellenstand nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020; vom Nutzer bereitgestellte Fassung berichtigt bis 06.04.2024. Abschn. 1.1–1.15, gedruckte S. 3–11, PDF-S. 14–22. Die Orts-, Tiefen- und Hafenbeschreibungen sind dieser historische Quellenstand; zahlreiche Einzelmeldungen sind ausdrücklich älter. Keine heutige Betriebs-, Sicherheits- oder Yachtzugangszusage.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Die niedrige Küste von Ras Ajdir bis Zuwara ist im NGA-Quellenstand von flachen Bänken gesäumt. Bei Ras Ajdir und Ras at Talijah reichen Untiefen bis 6 sm nach Norden und Osten. Küstennah setzt starker Strom südöstlich. Die Beschreibung der libyschen Küste warnt allgemein vor nur kleinmaßstäblich erfassten und teilweise unkartierten Hindernissen, Thunfischnetzen und Kabelschutzzonen. Diese Hinweise werden als Grenzen der historischen Vorlage geführt; eine heutige Freihaltung des Küstenwassers ist nicht belegt. [@src-nga-pub132-2020-stand2024, Abschn. 1.1–1.2, S. 3]

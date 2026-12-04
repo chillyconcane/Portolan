@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-tunesien-und-libyen-tripolitanien",
+  "source_commit": "3b4d477c31d4d1df73ed37ebb105688f43408580",
+  "title": "Tripolitanien",
+  "title_short": "Tripolitanien",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

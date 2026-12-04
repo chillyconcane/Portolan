@@ -1,0 +1,91 @@
+{
+  "bbox": [
+    11.3,
+    32.15,
+    15.5,
+    34.1
+  ],
+  "places": [
+    {
+      "label": "Ras Ajdir",
+      "lat": 33.166666666666664,
+      "lon": 11.566666666666666,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.2, S. 3 / PDF 14"
+    },
+    {
+      "label": "Zuwara",
+      "lat": 32.93333333333333,
+      "lon": 12.116666666666667,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.5, S. 4 / PDF 15"
+    },
+    {
+      "label": "Mellitah",
+      "lat": 32.86666666666667,
+      "lon": 12.233333333333333,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.5, S. 4 / PDF 15"
+    },
+    {
+      "label": "Tripolis",
+      "lat": 32.9,
+      "lon": 13.183333333333334,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.8, S. 5 / PDF 16"
+    },
+    {
+      "label": "Al-Chums",
+      "lat": 32.68333333333333,
+      "lon": 14.25,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.12, S. 8 / PDF 19"
+    },
+    {
+      "label": "Misrata",
+      "lat": 32.36666666666667,
+      "lon": 15.216666666666667,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.15, S. 10 / PDF 21"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Ras Ajdir",
+      "lon": 11.566666666666666,
+      "lat": 33.166666666666664,
+      "source": "src-nga-pub132-2020-stand2024"
+    },
+    {
+      "label": "Zuwara",
+      "lon": 12.116666666666667,
+      "lat": 32.93333333333333,
+      "source": "src-nga-pub132-2020-stand2024"
+    },
+    {
+      "label": "Mellitah",
+      "lon": 12.233333333333333,
+      "lat": 32.86666666666667,
+      "source": "src-nga-pub132-2020-stand2024"
+    },
+    {
+      "label": "Tripolis",
+      "lon": 13.183333333333334,
+      "lat": 32.9,
+      "source": "src-nga-pub132-2020-stand2024"
+    },
+    {
+      "label": "Al-Chums",
+      "lon": 14.25,
+      "lat": 32.68333333333333,
+      "source": "src-nga-pub132-2020-stand2024"
+    },
+    {
+      "label": "Misrata",
+      "lon": 15.216666666666667,
+      "lat": 32.36666666666667,
+      "source": "src-nga-pub132-2020-stand2024"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Koordinaten aus den gelesenen NGA-Fundstellen, in Dezimalgrad umgerechnet. Die grobe Bbox ist keine Staats-, Schutz- oder Sicherheitsgrenze. Aktuelle Sperrgebiete und Minengefahren sind nicht als vollständig kartiert zu verstehen."
+}
