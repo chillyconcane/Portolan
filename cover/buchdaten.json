@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-cote-d-azur-toulon-und-die-iles-dhyeres",
+  "source_commit": "2bb99396b39debd9e39284900fb0fd287b419ea5",
+  "title": "Toulon und die Îles d’Hyères",
+  "title_short": "Toulon und die Îles d’Hyères",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

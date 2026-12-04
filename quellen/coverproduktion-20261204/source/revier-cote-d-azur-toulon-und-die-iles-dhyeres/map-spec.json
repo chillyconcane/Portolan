@@ -1,0 +1,91 @@
+{
+  "bbox": [
+    5.8,
+    42.85,
+    6.65,
+    43.25
+  ],
+  "places": [
+    {
+      "label": "Toulon",
+      "lat": 43.1,
+      "lon": 5.916666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.38, S. 181 / PDF 190"
+    },
+    {
+      "label": "Giens",
+      "lat": 43.03333333333333,
+      "lon": 6.133333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.39, S. 183 / PDF 192"
+    },
+    {
+      "label": "Porquerolles",
+      "lat": 43,
+      "lon": 6.2,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.40, S. 184 / PDF 193"
+    },
+    {
+      "label": "Port-Cros",
+      "lat": 43,
+      "lon": 6.4,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.41, S. 184 / PDF 193"
+    },
+    {
+      "label": "Le Levant",
+      "lat": 43.03333333333333,
+      "lon": 6.466666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.41, S. 184 / PDF 193"
+    },
+    {
+      "label": "Le Lavandou",
+      "lat": 43.13333333333333,
+      "lon": 6.366666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.45, S. 185 / PDF 194"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Toulon",
+      "lon": 5.916666666666667,
+      "lat": 43.1,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Giens",
+      "lon": 6.133333333333334,
+      "lat": 43.03333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Porquerolles",
+      "lon": 6.2,
+      "lat": 43,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Port-Cros",
+      "lon": 6.4,
+      "lat": 43,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Le Levant",
+      "lon": 6.466666666666667,
+      "lat": 43.03333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Le Lavandou",
+      "lon": 6.366666666666666,
+      "lat": 43.13333333333333,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+}
