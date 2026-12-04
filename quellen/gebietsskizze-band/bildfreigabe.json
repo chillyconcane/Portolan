@@ -1,0 +1,16 @@
+{
+  "image_id": "ref-img-gebietsskizze-aegypten-und-levante",
+  "image_sha256": "1916430fad5af5b734e9255bdde047a6a17de5264087b871fe8636241a535cdc",
+  "book_branch": "buch/aegypten-und-levante",
+  "status": "approved",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "approved_at": "2026-12-03T14:11:25+01:00",
+  "reviewed_book_commit": "bb71c23f5e0ea8f21f4c4cb03980c7482b49ae2f",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170380432
+  },
+  "owner_review_url": "https://github.com/chillyconcane/Portolan/pull/133#pullrequestreview-6170380432",
+  "confirmation": "Ausdrückliche Bildfreigabe des Benutzers für die 21 Gebietsskizzen; nach Prüfung der Bevollmächtigungen erneuert: dann geht das jetzt."
+}

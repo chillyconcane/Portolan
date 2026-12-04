@@ -1,0 +1,12 @@
+{"format":1,"project":{"title":"Syrien","title_short":"Syrien","author":"","current_edition":0,"cost":{"amount":null,"estimated":false,"text":"–"}},"workflow":{"current_chapter_id":"ch-01-tartus-und-arwad","current_section_id":"sec-01-01-ueberblick"},
+"chapters":[
+{"id":"ch-01-tartus-und-arwad","number":1,"title":"Tartus und Arwad","subtitle":"","path":"chapters/01-tartus-und-arwad","status":"in_progress","sections_total":1,"sections_approved":0,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0},"sections":[
+{"id":"sec-01-01-ueberblick","number":"1.1","title":"Überblick","path":"chapters/01-tartus-und-arwad/sections/01-ueberblick.md","status":"planned","fact_check":"requested","approvals":{"writing":false,"section":false},"has_goal":true,"has_summary":true,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0}}
+]},
+{"id":"ch-02-baniyas-und-jableh","number":2,"title":"Baniyas und Jableh","subtitle":"","path":"chapters/02-baniyas-und-jableh","status":"in_progress","sections_total":1,"sections_approved":0,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0},"sections":[
+{"id":"sec-02-01-ueberblick","number":"2.1","title":"Überblick","path":"chapters/02-baniyas-und-jableh/sections/01-ueberblick.md","status":"planned","fact_check":"requested","approvals":{"writing":false,"section":false},"has_goal":true,"has_summary":true,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0}}
+]},
+{"id":"ch-03-latakia-und-die-kueste-bis-ras-al-bassit","number":3,"title":"Latakia und die Küste bis Ras al-Bassit","subtitle":"","path":"chapters/03-latakia-und-die-kueste-bis-ras-al-bassit","status":"in_progress","sections_total":1,"sections_approved":0,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0},"sections":[
+{"id":"sec-03-01-ueberblick","number":"3.1","title":"Überblick","path":"chapters/03-latakia-und-die-kueste-bis-ras-al-bassit/sections/01-ueberblick.md","status":"planned","fact_check":"requested","approvals":{"writing":false,"section":false},"has_goal":true,"has_summary":true,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0}}
+]}
+]}
