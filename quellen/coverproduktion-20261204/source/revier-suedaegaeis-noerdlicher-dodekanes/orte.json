@@ -1,0 +1,84 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Patmos/Skala",
+      "point": {
+        "lat": 37.3,
+        "lon": 26.55
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "18.25, S.273"
+    },
+    {
+      "label": "Lipsi",
+      "point": {
+        "lat": 37.3,
+        "lon": 26.75
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "18.24, S.272"
+    },
+    {
+      "label": "Agathonisi",
+      "point": {
+        "lat": 37.46666666666667,
+        "lon": 26.966666666666665
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "18.31, S.274"
+    },
+    {
+      "label": "Lakki",
+      "point": {
+        "lat": 37.11666666666667,
+        "lon": 26.833333333333332
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "18.23, S.272"
+    },
+    {
+      "label": "Kalymnos",
+      "point": {
+        "lat": 36.95,
+        "lon": 26.983333333333334
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "18.20, S.271"
+    },
+    {
+      "label": "Astypalea",
+      "point": {
+        "lat": 36.6,
+        "lon": 26.416666666666668
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "18.4, S.267"
+    }
+  ],
+  "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt.",
+  "sources": [
+    {
+      "id": "src-hnhs-ntm-20261204",
+      "type": "webpage",
+      "title": "Notices to Mariners",
+      "author": [
+        {
+          "literal": "Hellenic Navy Hydrographic Service"
+        }
+      ],
+      "URL": "https://hnhs.gr/en/online-services/notices-to-mariners/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.18.4–18.5,18.15,18.20–18.25,18.31; gedruckte S.267–274, PDF-S.253–260."
+}

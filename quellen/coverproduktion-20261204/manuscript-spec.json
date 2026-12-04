@@ -1,0 +1,149 @@
+{
+  "branch": "buch/revier-suedaegaeis-noerdlicher-dodekanes",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.18.4–18.5,18.15,18.20–18.25,18.31; gedruckte S.267–274, PDF-S.253–260.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-patmos",
+      "sections": [
+        {
+          "title": "Patmos und Skala",
+          "manuscript": "Patmos besteht aus drei kahlen, zerklüfteten Landmassen, verbunden durch zwei niedrige schmale Landhälse. Skala liegt in einem inneren Einschnitt; über dem Ort steht das auffällige Kloster. Der Hafen ist durch einen Wellenbrecher geschützt. Die NGA nennt am Hauptkai 7,5 m, vor dem Molenkopf 26 m und für größere Fahrzeuge nahe der nördlichen Einfahrt 40 m Sand. Weitere äußere Reeden liegen im Norden des größeren Buchtenraums auf 29–37 m. [@src-nga-pub132-2020-stand2024, Abschn. 18.25, S. 273]"
+        },
+        {
+          "title": "Außengefahren und Quellenfehler",
+          "manuscript": "Chelia südöstlich der Insel ist von Riffen und Felsgruppen begleitet. Nordwestlich liegen Anydros, Petrokaravo und das Fournoi-Riff mit 8,8 m. Die NGA bezeichnet außerdem eine Wasserflugzeugfläche bei Koumana. Die in18.25 gedruckte Position des Ostkaps Germanos 37°20′N,26°45′E steht im Widerspruch zur beschriebenen Insellage und wird für die Skizze ausgeschlossen. Die relative Küstenbeschreibung wird dadurch nicht stillschweigend in eine korrigierte Position umgewandelt. [@src-nga-pub132-2020-stand2024, Abschn. 18.25, S. 273]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-lipsi-arki-und-agathonisi",
+      "sections": [
+        {
+          "title": "Lipsi und Arki",
+          "manuscript": "Lipsi besitzt einen kleinen Hafen am Kopf einer südwestlichen Bucht. Kleine Fahrzeuge können innen ankern, doch Kabel belegen Einfahrt und Anfahrt. Um die Insel liegen Kalapodia, Saraki, Frangos, Chalavra, Aspronisia und Manoli mit zahlreichen Felsen und Flachstellen. Arki ist die größte einer weiteren, bis 5 sm nördlich Lipsi gelegenen Inselgruppe. Die NGA verlangt Abstand zu deren flachen Rändern, ohne im gelesenen Abschnitt sämtliche inneren Yachtbuchten einzeln auszuarbeiten. [@src-nga-pub132-2020-stand2024, Abschn. 18.24, S. 272]"
+        },
+        {
+          "title": "Agathonisi",
+          "manuscript": "Agathonisi heißt in der NGA auch Gaidharos. Die kleine, bis 201 m hohe Insel liegt vor der türkischen Küste und ist von Inselchen und felsigen Untiefen umgeben. Kouneli liegt rund 0,9 sm südlich und hebt sich mit 56 m deutlich ab. Die Vorlage nennt ein Feuer an der Südwestseite, liefert hier jedoch keine vollständige Hafen- oder Ankerplatzbeschreibung. Liegeplatztiefen werden deshalb nicht von Lipsi oder Arki übertragen. [@src-nga-pub132-2020-stand2024, Abschn. 18.31, S. 274]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-leros",
+      "sections": [
+        {
+          "title": "Leros: Lakki",
+          "manuscript": "Lakki schneidet als schmale tiefe Bucht die Südwestseite ein. Ihre Einfahrt ist außer aus Südwest schwer zu erkennen. Steile Kaps begrenzen sie; innen wechseln Felsufer mit flachen sandigen Nischen. Der Ort liegt am Nordufer des Kopfs, mit 2–11 m an den Kais im Quellenstand. Die Bucht bietet 12–46 m Schlick mit gutem Halt, ist bei Südweststurm jedoch unsicher. Felsflächen verlangen Ortskenntnis; versunkene U-Boot-Netze liegen quer vor der Einfahrt. [@src-nga-pub132-2020-stand2024, Abschn. 18.23, S. 272]"
+        },
+        {
+          "title": "Partheni und Alinda",
+          "manuscript": "Partheni im Nordwesten bietet laut NGA Schutz vor allen Winden und guten Halt. Der Zugang führt durch Inselpassagen; Tripiti und Archangelos bilden äußere Bezugspunkte. Alinda im Nordosten schützt bei Nordwind, bleibt nach Osten offen und besitzt vor Agia Marina 18–33 m. Unreiner Grund liegt quer über dem Zugang, Wracks im Innenraum. Marineanlagen und ein ufernahes Beschränkungsgebiet begrenzen zusätzlich die Nutzung Lakkis. Die Schutzeigenschaften der Buchten sind daher jeweils mit ihren Gefahren zu lesen. [@src-nga-pub132-2020-stand2024, Abschn. 18.22–18.23, S. 272]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-kalymnos-und-pserimos",
+      "sections": [
+        {
+          "title": "Kalymnos: Haupthafen und Außenbucht",
+          "manuscript": "Kalymnos-Hafen liegt am Kopf einer südöstlichen Bucht. Die NGA nennt an den Kais 2,5–6,6 m, vor dem Molenkopf 11 m und weiter draußen 22–37 m auf Schlick, Sand und Bewuchs. Bei starkem Nordwind rät sie von der inneren Reede wegen äußerst heftiger Fallböen ab. Kabel ziehen vom Ostufer in die Bucht. Kirche mit Kuppel, Uhrturm und Tanks sind als Landmarken genannt. [@src-nga-pub132-2020-stand2024, Abschn. 18.20, S. 271]"
+        },
+        {
+          "title": "Westküste und Pserimos",
+          "manuscript": "Arginonta im Nordwesten besitzt 18–27 m Schlick mit gutem Halt, ist jedoch nur bei gutem Wetter geeignet. Bei Kalavros in der Anfahrt liegt eine isolierte 7-m-Stelle. Telendos bildet einen hohen westlichen Inselkörper mit weiteren Felsen. Pserimos zwischen Kalymnos und Kos ist von Inselchen und Außengefahren begleitet; südlich seines Kaps Roussa liegt ein Wrack mit 11 m. Die NGA enthält hier keinen vollständigen Tiefenplan des kleinen Pserimos-Hafens. [@src-nga-pub132-2020-stand2024, Abschn. 18.15,18.21, S. 270–271]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-astypalea",
+      "sections": [
+        {
+          "title": "Astypalea: Skala und Livadi",
+          "manuscript": "Astypalea besitzt zwei felsige, durch einen schmalen Isthmus verbundene Hauptteile und wirkt aus der Ferne wie zwei Inseln. Die Stadt mit ihrer auffälligen Burg trennt Livadi von Skala. Skala besitzt im Quellenstand einen Fährkai mit 5–5,9 m. Innen nennt die NGA 10 m mit gutem Halt, warnt jedoch bei Nord und Nordwest vor gefährlichen Fallböen. Livadi ist als ortskundig nutzbarer Kleinfahrzeugraum beschrieben. [@src-nga-pub132-2020-stand2024, Abschn. 18.4–18.5, S. 267–268]"
+        },
+        {
+          "title": "Maltezana und äußere Inseln",
+          "manuscript": "Maltezana ist durch Inselchen und Felsen im Süden geschützt. Drei Zugänge führen hinein; der westliche bleibt kleinen ortskundigen Fahrzeugen vorbehalten, der mittlere ist nur rund 200 m breit. Die östliche Vrissi-Passage bezeichnet die NGA als sichersten und meistgenutzten Weg. In der Mitte liegen 24 m als Ankertiefe. Südöstlich stehen Kounoupoi und weitere Inselchen vor, westlich die klippige Ofidousa mit einer 8,5-m-Stelle nördlich ihres Nordendes. [@src-nga-pub132-2020-stand2024, Abschn. 18.4–18.5, S. 267–268]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-hnhs-ntm-20261204",
+      "type": "webpage",
+      "title": "Notices to Mariners",
+      "author": [
+        {
+          "literal": "Hellenic Navy Hydrographic Service"
+        }
+      ],
+      "URL": "https://hnhs.gr/en/online-services/notices-to-mariners/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "map": {
+    "bbox": [
+      26.05,
+      36.4,
+      27.22,
+      37.57
+    ],
+    "places": [
+      {
+        "label": "Patmos/Skala",
+        "lat": 37.3,
+        "lon": 26.55,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "18.25, S.273"
+      },
+      {
+        "label": "Lipsi",
+        "lat": 37.3,
+        "lon": 26.75,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "18.24, S.272"
+      },
+      {
+        "label": "Agathonisi",
+        "lat": 37.46666666666667,
+        "lon": 26.966666666666665,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "18.31, S.274"
+      },
+      {
+        "label": "Lakki",
+        "lat": 37.11666666666667,
+        "lon": 26.833333333333332,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "18.23, S.272"
+      },
+      {
+        "label": "Kalymnos",
+        "lat": 36.95,
+        "lon": 26.983333333333334,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "18.20, S.271"
+      },
+      {
+        "label": "Astypalea",
+        "lat": 36.6,
+        "lon": 26.416666666666668,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "18.4, S.267"
+      }
+    ],
+    "labels": [],
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+  },
+  "cover_back": "Der nördliche Dodekanes verbindet Patmos, Lipsi, Arki und Agathonisi mit Leros und Kalymnos. Astypalea liegt weiter westlich als eigener Inselraum. Zwischen den Gruppen führen tiefe äußere Passagen, während zahlreiche Inselchen und Felsen die kleineren Buchten und inneren Wege voneinander trennen.\n\nKahle felsige Landmassen und schmale Isthmen prägen Patmos und Astypalea. Leros besitzt mehrere tiefe Einschnitte mit sehr unterschiedlichen Öffnungen. Kalymnos ist hoch und von weiteren Inselkörpern begleitet. Lipsi und Arki bilden kleinere, von Untiefen und Kabelräumen gegliederte Reviere mit begrenzten inneren Schutzflächen.\n\nFallböen beeinträchtigen die Reeden vor Kalymnos und Astypalea trotz günstiger Küstenlage. Lakki verliert bei Südweststurm Schutz; Partheni ist anders ausgerichtet. Versunkene Netze, Wracks und Marinebereiche verlangen örtliche Trennung. Die engen Wege bei Pserimos und den nördlichen Inselgruppen sind nicht mit den tiefen Außenstraßen gleichzusetzen."
+}

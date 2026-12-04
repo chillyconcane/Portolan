@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-suedaegaeis-noerdlicher-dodekanes",
+    "branch": "buch/revier-suedaegaeis-noerdlicher-dodekanes",
+    "sha": "b27fef574f007b18fef9e65d1359206e99ad1702",
+    "library": {
+      "title_short": "Nördlicher Dodekanes",
+      "title": "Nördlicher Dodekanes"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.18.4–18.5,18.15,18.20–18.25,18.31; gedruckte S.267–274, PDF-S.253–260.",
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt.",
+    "coordinate_sources": [
+      "src-nga-pub132-2020-stand2024"
+    ]
+  }
+]
