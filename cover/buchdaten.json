@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-ionisches-meer-paxos-preveza-und-der-amvrakische-golf",
+  "source_commit": "66e91fb841114cd6a91252b98fc5ecd0deb337b0",
+  "title": "Paxos, Preveza und der Amvrakische Golf",
+  "title_short": "Paxos, Preveza und der Amvrakische Golf",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

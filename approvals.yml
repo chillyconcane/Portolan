@@ -1,1 +1,57 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:36:50+00:00'
+  by: chillyconcane
+  commit: 66e91fb841114cd6a91252b98fc5ecd0deb337b0
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-01-02-mongonisi-longos-und-antipaxos
+  action: granted
+  at: '2026-12-04T21:36:50+00:00'
+  by: chillyconcane
+  commit: 66e91fb841114cd6a91252b98fc5ecd0deb337b0
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:36:50+00:00'
+  by: chillyconcane
+  commit: 66e91fb841114cd6a91252b98fc5ecd0deb337b0
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-02-strom-und-hafen
+  action: granted
+  at: '2026-12-04T21:36:50+00:00'
+  by: chillyconcane
+  commit: 66e91fb841114cd6a91252b98fc5ecd0deb337b0
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:36:50+00:00'
+  by: chillyconcane
+  commit: 66e91fb841114cd6a91252b98fc5ecd0deb337b0
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-02-salaora-und-die-nordseite
+  action: granted
+  at: '2026-12-04T21:36:50+00:00'
+  by: chillyconcane
+  commit: 66e91fb841114cd6a91252b98fc5ecd0deb337b0
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-03-vonitsa-loutraki-und-amfilochia
+  action: granted
+  at: '2026-12-04T21:36:50+00:00'
+  by: chillyconcane
+  commit: 66e91fb841114cd6a91252b98fc5ecd0deb337b0
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-04-nationalpark-und-nutzung
+  action: granted
+  at: '2026-12-04T21:36:50+00:00'
+  by: chillyconcane
+  commit: 66e91fb841114cd6a91252b98fc5ecd0deb337b0
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'

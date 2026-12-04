@@ -14,8 +14,7 @@ references:
     license: gemeinfrei (17 U.S.C. § 105)
 - id: src-nga-pub113-2011
   type: book
-  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of
-    Europe and Africa, the Mediterranean Sea, Black Sea and Azovskoye More'
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea, Black Sea and Azovskoye More'
   author:
   - literal: National Geospatial-Intelligence Agency
   issued:
@@ -164,8 +163,7 @@ references:
     kind: web
 - id: src-web-hnhs-katalog-2017
   type: webpage
-  title: 'Hellenic Navy Hydrographic Service: Catalogue of Nautical Charts and Publications
-    (12.10.2017)'
+  title: 'Hellenic Navy Hydrographic Service: Catalogue of Nautical Charts and Publications (12.10.2017)'
   author:
   - literal: Hellenic Navy Hydrographic Service
   URL: https://iho.int/mtg_docs/enc/enc_availability/BckupCharts/Greece_HNHS_CATALOG_EN_20171012.pdf
@@ -209,8 +207,7 @@ references:
     kind: web
 - id: src-web-itu-navtex-2011
   type: webpage
-  title: Coast stations participating in the NAVTEX services (GMDSS.1/Circ.13, Annex
-    7)
+  title: Coast stations participating in the NAVTEX services (GMDSS.1/Circ.13, Annex 7)
   author:
   - literal: Internationale Fernmeldeunion (ITU)
   URL: https://www.itu.int/net/ITU-R/terrestrial/docs/mars/Preface/Table4_CoastStationsParticipatingInTheNAVTEX-services.pdf
@@ -223,8 +220,7 @@ references:
     kind: web
 - id: src-web-mfa-ees-2026
   type: webpage
-  title: New EU Digital Entry/Exit System takes full effect on the 10th of April 2026
-    (16.4.2026)
+  title: New EU Digital Entry/Exit System takes full effect on the 10th of April 2026 (16.4.2026)
   author:
   - family: Griechisches Außenministerium
     given: Botschaft Dublin
@@ -256,8 +252,7 @@ references:
     kind: web
 - id: src-web-noonsite-etl-2024
   type: webpage
-  title: 'Greece: New Digital Transit Log System for Foreign Yachts (16.8.2024, ergänzt
-    April 2025)'
+  title: 'Greece: New Digital Transit Log System for Foreign Yachts (16.8.2024, ergänzt April 2025)'
   author:
   - literal: Noonsite
   URL: https://www.noonsite.com/news/greece-new-digital-transit-log-system-for-foreign-yachts/
@@ -296,8 +291,7 @@ references:
     kind: web
 - id: src-web-protothema-meeresparks-2025
   type: webpage
-  title: Greece establishes two new national marine parks in the Ionian and Southern
-    Aegean (21.7.2025)
+  title: Greece establishes two new national marine parks in the Ionian and Southern Aegean (21.7.2025)
   author:
   - literal: Proto Thema
   URL: https://en.protothema.gr/2025/07/21/greece-establishes-two-new-national-marine-parks-in-the-ionian-and-southern-aegean
@@ -382,3 +376,27 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub131-2025
+  type: book
+  title: Sailing Directions (Enroute) Western Mediterranean, Pub. 131
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '19'
+  issued:
+    date-parts:
+    - - 2025
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/Publications/SDEnroute
+  note: Nutzer-Originalfassung; berichtigt bis 5. Juli 2025. Quellenstand, keine pauschale Bestätigung heutiger Navigationsgültigkeit.
+- id: src-necca-amvrakikos-20261204
+  type: webpage
+  title: Management Unit of Acheloos Valley and Amvrakikos Gulf Protected Areas
+  author:
+  - literal: Natural Environment and Climate Change Agency
+  URL: https://necca.gov.gr/en/mdpp/management-unit-of-acheloos-valley-and-amvrakikos-gulf-protected-areas/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 4
+  note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
