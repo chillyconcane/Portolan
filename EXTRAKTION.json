@@ -1,0 +1,360 @@
+{
+  "source_branch": "buch/aegypten-und-levante",
+  "source_commit": "e78f13d31938e81e61139254b5654d38ae3cea8b",
+  "source_chapter_id": "ch-01-das-revier-im-ueberblick",
+  "source_chapter_path": "chapters/01-das-revier-im-ueberblick",
+  "source_chapter_title": "Das Revier im Überblick",
+  "target_branch": "buch/revier-aegypten-und-levante-grundlagen",
+  "series": "ser-revier-aegypten-und-levante",
+  "base_program_commit": "c889257943e99e25121bc7a28399e99219ad4112",
+  "author": "",
+  "copied_words": 5950,
+  "target_chapters": 6,
+  "target_sections": 32,
+  "mapping": [
+    {
+      "source_section_id": "sec-01-01-zum-gebrauch-des-buchs",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md",
+      "source_manuscript_sha256": "44423ad830b669044de14ab2f73f47fffcf98db8ad9f857c1b67e94141aea053",
+      "target_chapter_id": "ch-01-zum-gebrauch-des-buchs",
+      "sections": [
+        {
+          "id": "sec-01-01-ueberblick",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "26409596df9697a476743471c0380f0946dc2f9fd3d6541536c681ca2de1f8bc",
+          "content_sha256": "b47ad84b793f03fc861c3dbc6397e65b55d991efc7c682575b852e05346c6bda"
+        },
+        {
+          "id": "sec-01-02-grundlage-und-stand",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md",
+          "title": "Grundlage und Stand",
+          "source_piece_sha256": "aba8818000f43f8eeb42e4dee9a1ab193346ba002077683a36ad433f9491c7ca",
+          "content_sha256": "fe463229b866e61740fa0266fc76381bc122d998f0860ae69e30d328fd31e88a"
+        },
+        {
+          "id": "sec-01-03-abgrenzung",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/03-abgrenzung.md",
+          "title": "Abgrenzung",
+          "source_piece_sha256": "ceccba3d127e7447141ae2efb946b0234ec17f58d347e11bacbbd65f32763bea",
+          "content_sha256": "456e22b626428bfab833e10fc275d76deb26caf6e36995c8587cd009d5b40ae9"
+        },
+        {
+          "id": "sec-01-04-einheiten-und-richtungen",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/04-einheiten-und-richtungen.md",
+          "title": "Einheiten und Richtungen",
+          "source_piece_sha256": "6081d96f5dcde48e9902765d6f4a81ec5eb8053f318ab60773608014ba27d307",
+          "content_sha256": "e16df41fb28cc20155d5d8417ea87a569750c4d1cf7e853632c278ce8255a9e9"
+        },
+        {
+          "id": "sec-01-05-ortsnamen",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/05-ortsnamen.md",
+          "title": "Ortsnamen",
+          "source_piece_sha256": "fc731e33d4cf7bdacd6899cb19a697b3c17093a86b02527afce3da6dc6cbc534",
+          "content_sha256": "ac80f0e3cbce1ed147b5dfa1e6d9ade0c9d2c19b8c906afc191f2bdc9e7fb50e"
+        },
+        {
+          "id": "sec-01-06-was-das-buch-nicht-leistet",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/06-was-das-buch-nicht-leistet.md",
+          "title": "Was das Buch nicht leistet",
+          "source_piece_sha256": "7f0ea5b420d0a7d9a2af4a5977bcecb4c7800e62b75a203862cac0fb34b3db3e",
+          "content_sha256": "53c8f96f704883781fccb02c1ad578a16e05cf079f829d472c926f5b26ce2941"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-02-wind-und-wetter-im-suedosten-des-mittelmeers",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/02-wind-und-wetter-im-suedosten-des-mittelmeers.md",
+      "source_manuscript_sha256": "7508488851efa9aa7d40062f7cb9b59ae8874d568ff2a21adf6a5885ab159e2b",
+      "target_chapter_id": "ch-02-wind-und-wetter-im-suedosten-des-mittelmeers",
+      "sections": [
+        {
+          "id": "sec-02-01-ueberblick",
+          "path": "chapters/02-wind-und-wetter-im-suedosten-des-mittelmeers/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "00068cee1f926bb760694a5b8b4e3075f6600e4b9a6baddb896dd19bb92f40b7",
+          "content_sha256": "275994380769535f87f38c86c37d3943e8fa301c258311c2262ddae9a48754f9"
+        },
+        {
+          "id": "sec-02-02-aegyptens-nordkueste",
+          "path": "chapters/02-wind-und-wetter-im-suedosten-des-mittelmeers/sections/02-aegyptens-nordkueste.md",
+          "title": "Ägyptens Nordküste",
+          "source_piece_sha256": "d1eb091bfe084282563baa9aa3fade83f62a935fb23ec21199afac8775fc732b",
+          "content_sha256": "93e276a18b944f01718a23e4a4d14725d9c81c600206aefa5303233808320c42"
+        },
+        {
+          "id": "sec-02-03-chamsin",
+          "path": "chapters/02-wind-und-wetter-im-suedosten-des-mittelmeers/sections/03-chamsin.md",
+          "title": "Chamsin",
+          "source_piece_sha256": "d357bf79ecbca62d4ee3ab7d41091619559f52ad3b583221d9699e1225f633b8",
+          "content_sha256": "8c4464b1c48279dedb2a867516faba0edab463a45d1303fb0dd931fa0e501fa9"
+        },
+        {
+          "id": "sec-02-04-israel",
+          "path": "chapters/02-wind-und-wetter-im-suedosten-des-mittelmeers/sections/04-israel.md",
+          "title": "Israel",
+          "source_piece_sha256": "76b433855a5ed76b23846583b9fa660b3b67f36ea8bd832026f4352c86670c91",
+          "content_sha256": "46daedd75bd633799e052f95f0b61f9b359641917b996077c6a32e0f2695f6b9"
+        },
+        {
+          "id": "sec-02-05-libanon",
+          "path": "chapters/02-wind-und-wetter-im-suedosten-des-mittelmeers/sections/05-libanon.md",
+          "title": "Libanon",
+          "source_piece_sha256": "11dcd8c91c2a78fb83242be33e2fea8a99b330b2894dc9b8f2ac74e72402b704",
+          "content_sha256": "c59d4a909bf2ad94f575ff5bb8ff8ead25e5e3a98bcde09ef8084d12ac4851ed"
+        },
+        {
+          "id": "sec-02-06-syrien",
+          "path": "chapters/02-wind-und-wetter-im-suedosten-des-mittelmeers/sections/06-syrien.md",
+          "title": "Syrien",
+          "source_piece_sha256": "d82fcd63372e235500850712c37dbc9527e0a850a4096b1bb10e4d869e01ef8d",
+          "content_sha256": "c2c1a0ed919f1c873508498d4169e1983ee4723969965a437a676f6d7b162c07"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-03-stroemung-und-seegang",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/03-stroemung-und-seegang.md",
+      "source_manuscript_sha256": "4a486351175c3cd270726ea31c903cdb66a80fd23a8c950051413efdd71941ec",
+      "target_chapter_id": "ch-03-stroemung-und-seegang",
+      "sections": [
+        {
+          "id": "sec-03-01-kuestenstrom",
+          "path": "chapters/03-stroemung-und-seegang/sections/01-kuestenstrom.md",
+          "title": "Küstenstrom",
+          "source_piece_sha256": "b494f18e3717e7a49f54a85d647084634b68bd8a24c431f81eebad04b84d9920",
+          "content_sha256": "ae5701ec18528565512a44ad7ac9875ddb48accf9140ca2022a0aaed82bf7da6"
+        },
+        {
+          "id": "sec-03-02-gezeiten-und-wasserstand",
+          "path": "chapters/03-stroemung-und-seegang/sections/02-gezeiten-und-wasserstand.md",
+          "title": "Gezeiten und Wasserstand",
+          "source_piece_sha256": "b413d01e96546d2cb8cd05b4b7864124e7bf9ae63f7fda5212924cb5d1ab4227",
+          "content_sha256": "4cc2ef309d6573def96b5a3fe81342a803fc814b7b035eac38e6c991576fad0b"
+        },
+        {
+          "id": "sec-03-03-das-nildelta",
+          "path": "chapters/03-stroemung-und-seegang/sections/03-das-nildelta.md",
+          "title": "Das Nildelta",
+          "source_piece_sha256": "f3dae4ed330e2ed52d9746709a7dfa3cfb3c762d0377253a9e59f4e8309af2d0",
+          "content_sha256": "7e314696399a3ef51128107dea4baeba220c9fb70973450fe6e6bbf11b20b116"
+        },
+        {
+          "id": "sec-03-04-seegang",
+          "path": "chapters/03-stroemung-und-seegang/sections/04-seegang.md",
+          "title": "Seegang",
+          "source_piece_sha256": "290903098a6364234db2d71035c8a937240528d5c7b791fd79fde0ba582b7caa",
+          "content_sha256": "c1a3ae8e7688867a76abe38cd83b2eeb73c6a42f77cd778ee99d7f2e486cce87"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-04-betonnung-karten-wetterberichte-und-funk",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/04-betonnung-karten-wetterberichte-und-funk.md",
+      "source_manuscript_sha256": "6c06b83d21e2a61f80ede20f21f2c1a655c0e295eb9c7c016c995078b8bc34b1",
+      "target_chapter_id": "ch-04-betonnung-karten-wetterberichte-und-funk",
+      "sections": [
+        {
+          "id": "sec-04-01-betonnung",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md",
+          "title": "Betonnung",
+          "source_piece_sha256": "02b0eb5528ccadbffb9207ce87235108cd8c22a9869a5739479c8c1c5693f053",
+          "content_sha256": "f5af3ef14c079b4a4211e481ab20b06d1f9eff5deae9865c962e775f9f50fec0"
+        },
+        {
+          "id": "sec-04-02-landfallfeuer",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-landfallfeuer.md",
+          "title": "Landfallfeuer",
+          "source_piece_sha256": "25ebc436cceeadf92efc341b3d376c6a42d61cedfa502cfe997cee052816d9cb",
+          "content_sha256": "f8687d595f078b9be021f8fb4cee3e7c0586c12955eae49a39c237a6aaab3366"
+        },
+        {
+          "id": "sec-04-03-seekarten",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/03-seekarten.md",
+          "title": "Seekarten",
+          "source_piece_sha256": "617f77339f3561413b3eb60b0f10754e80d2ddbc9a9721680f685b5be4bd1a23",
+          "content_sha256": "e346378506d0b14c4099bb615fa58176bf7b4355f97f79434defff2ca2a6fe45"
+        },
+        {
+          "id": "sec-04-04-funk-und-meldungen",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-funk-und-meldungen.md",
+          "title": "Funk und Meldungen",
+          "source_piece_sha256": "1a4609a47370e9b93a372123c27208e53fb0e5c3ea8b5ed75285218eb3ee2619",
+          "content_sha256": "0f5d7bca8504c30cc3cb54ce756e69b1a782c55c8580568bf9b41e02566efbcf"
+        },
+        {
+          "id": "sec-04-05-wetterberichte",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/05-wetterberichte.md",
+          "title": "Wetterberichte",
+          "source_piece_sha256": "7ac125f48657c047d94b39aaaf74d391b8ac99576bd95802f8de8df520e5c121",
+          "content_sha256": "9795e5a95ff7107b2b00b78d95584baa23ac9e073f978eab3d8cbd5d3bb73203"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-05-formalitaeten-in-aegypten-israel-libanon-und-syrien",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/05-formalitaeten-in-aegypten-israel-libanon-und-syrien.md",
+      "source_manuscript_sha256": "50c1296a8d5a4aa9ec24de22084e35b999e1eed4e3fb6c90072c84cc420d9384",
+      "target_chapter_id": "ch-05-formalitaeten-in-aegypten-israel-libanon-und-syrien",
+      "sections": [
+        {
+          "id": "sec-05-01-ueberblick",
+          "path": "chapters/05-formalitaeten-in-aegypten-israel-libanon-und-syrien/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "a050cc7abf9f5e5248127ba94422df071e68dd981e2007e1ecc6b054062b78c9",
+          "content_sha256": "c6b8defb22b1274179d5ed0d32861a10478ad001ffb371d0a087205c9ba947cd"
+        },
+        {
+          "id": "sec-05-02-aegypten",
+          "path": "chapters/05-formalitaeten-in-aegypten-israel-libanon-und-syrien/sections/02-aegypten.md",
+          "title": "Ägypten",
+          "source_piece_sha256": "4212141c0ed29ae43e5545676ddf91b64060ffa9d5dcf3580709935ba08706d2",
+          "content_sha256": "4697855327a9ef146c5ce77e069b7264c38acc839b825edd5d9c9decf0cc79f1"
+        },
+        {
+          "id": "sec-05-03-israel",
+          "path": "chapters/05-formalitaeten-in-aegypten-israel-libanon-und-syrien/sections/03-israel.md",
+          "title": "Israel",
+          "source_piece_sha256": "5487746bbf1f201fdeb581bd3efa9540cd5cde642189ef80ac89a849cee48522",
+          "content_sha256": "c8cb0da7547dbf7ea4e60da99d91e442f529ca5ecb42abde69633430ca8c7849"
+        },
+        {
+          "id": "sec-05-04-libanon-und-syrien",
+          "path": "chapters/05-formalitaeten-in-aegypten-israel-libanon-und-syrien/sections/04-libanon-und-syrien.md",
+          "title": "Libanon und Syrien",
+          "source_piece_sha256": "a284c72fb8ed19dbcadc3ddd8523ad87985198999f8328173252183339423d6d",
+          "content_sha256": "d4dac84b2ae93b65385eba08607e6d97d2d62e171535cd59b94015decac8c651"
+        },
+        {
+          "id": "sec-05-05-weiterfahrt-zwischen-den-laendern",
+          "path": "chapters/05-formalitaeten-in-aegypten-israel-libanon-und-syrien/sections/05-weiterfahrt-zwischen-den-laendern.md",
+          "title": "Weiterfahrt zwischen den Ländern",
+          "source_piece_sha256": "2570af9616e77da04c8691273c6646a2379cc4cfda3fb2e48fd104bf1fe93aa8",
+          "content_sha256": "9839d54bc8bd8a1f36a362f5053ae8e8590e0a93e0540e35e460b6f886d6847f"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-06-sicherheitslage-sperr-und-schutzgebiete",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/06-sicherheitslage-sperr-und-schutzgebiete.md",
+      "source_manuscript_sha256": "5126504c43cb7c2e48cd453677e86fae4a061ebc48f0693e6c56ad4a4b6b8895",
+      "target_chapter_id": "ch-06-sicherheitslage-sperr-und-schutzgebiete",
+      "sections": [
+        {
+          "id": "sec-06-01-ueberblick",
+          "path": "chapters/06-sicherheitslage-sperr-und-schutzgebiete/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "15eb284ca52849c8896a0c70912909b4e01ade4a65a36972a2167bab7a55f4aa",
+          "content_sha256": "d22a671f6de5a85d75e965be855108ebf8840ba4084032985417e30391d65fcd"
+        },
+        {
+          "id": "sec-06-02-aegypten",
+          "path": "chapters/06-sicherheitslage-sperr-und-schutzgebiete/sections/02-aegypten.md",
+          "title": "Ägypten",
+          "source_piece_sha256": "d75cc47019d4e905240ccf1b9a6680c78e12c0147bb6daeb60f25bbeedfa7104",
+          "content_sha256": "23e57712de557bdf1ae2516ad1d6460fd5e60e3961e8051a0276cc2b52c8a72d"
+        },
+        {
+          "id": "sec-06-03-gaza-und-israel",
+          "path": "chapters/06-sicherheitslage-sperr-und-schutzgebiete/sections/03-gaza-und-israel.md",
+          "title": "Gaza und Israel",
+          "source_piece_sha256": "d9873450efd92bde91ab087cce13b66b30467d33af0b3283d6dd84919375f55a",
+          "content_sha256": "5a5216ec2e7026ceb026684cc3001253ec85439911a00edcffbc6d00d3eaef28"
+        },
+        {
+          "id": "sec-06-04-libanon",
+          "path": "chapters/06-sicherheitslage-sperr-und-schutzgebiete/sections/04-libanon.md",
+          "title": "Libanon",
+          "source_piece_sha256": "cc04e12bb200fe001b911a7a4646dc00f4b1c9badc63eb73e18ac7107bf30f48",
+          "content_sha256": "310f508b0d5630ba18291eaca70bec5909ccc587ee05ea8b0504e96ea74e58f3"
+        },
+        {
+          "id": "sec-06-05-syrien",
+          "path": "chapters/06-sicherheitslage-sperr-und-schutzgebiete/sections/05-syrien.md",
+          "title": "Syrien",
+          "source_piece_sha256": "87711d844a00e31b578325637ae64b9bcbb34631cd495f38dc654fb3e759bc8d",
+          "content_sha256": "db865df83e638a9e1b6d5f6bdfa84832dc5caa2cc68f7122fb3f5f18b8a7082f"
+        },
+        {
+          "id": "sec-06-06-schutzgebiete",
+          "path": "chapters/06-sicherheitslage-sperr-und-schutzgebiete/sections/06-schutzgebiete.md",
+          "title": "Schutzgebiete",
+          "source_piece_sha256": "5c7d2ecc5f5f7a5a51db73daba483138e0fe4fd78ae44765d0a2b4798a5380dc",
+          "content_sha256": "b23a67f170e791f7329f3f7ddaef630bc59b7526ae45d757595d7b452712edc9"
+        }
+      ]
+    }
+  ],
+  "unchanged_source_blobs": {
+    "quellen/gebietsskizze-20261204/README.md": {
+      "sha": "2ad7b44ba9e1d9bbd19eb3dea9373a6889303132",
+      "source_path": "quellen/gebietsskizze-20261204/README.md"
+    },
+    "quellen/gebietsskizze-20261204/bildfreigabe.json": {
+      "sha": "7b45de0883d6f0c719a33a055e943bfd31fc08e2",
+      "source_path": "quellen/gebietsskizze-20261204/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-20261204/buchdaten.json": {
+      "sha": "91710ef5989a57569e85b5b09eb546d77b5235c0",
+      "source_path": "quellen/gebietsskizze-20261204/buchdaten.json"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.png": {
+      "sha": "04dafabb0f13002f5d3e10f22c80a7ba5f89d3a0",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.png"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.svg": {
+      "sha": "97d2048aa1608dcbd0218a069f6a4dd8f266a99d",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-20261204/kuestenlinien.geojson": {
+      "sha": "889686083a20ce6536d061c781b0ae27f86d5f40",
+      "source_path": "quellen/gebietsskizze-20261204/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-20261204/orte.json": {
+      "sha": "15b989d65d0c7ba84798f924b4d1b149f4787cfa",
+      "source_path": "quellen/gebietsskizze-20261204/orte.json"
+    },
+    "quellen/gebietsskizze-band/README.md": {
+      "sha": "7d4512a047ec63ecc12f66e2172c042cc4dc8c4f",
+      "source_path": "quellen/gebietsskizze-band/README.md"
+    },
+    "quellen/gebietsskizze-band/bildfreigabe.json": {
+      "sha": "9adf108d64269dd4b8f688ca5501fbfa1cbc16fb",
+      "source_path": "quellen/gebietsskizze-band/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-band/gebietsskizze.svg": {
+      "sha": "db2dd54613624f57319e80e56e59c27dc127296e",
+      "source_path": "quellen/gebietsskizze-band/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-band/kleinere-orte.overpassql": {
+      "sha": "5b276dc130a1aee4c237ae399c04a7ea59ec5cf9",
+      "source_path": "quellen/gebietsskizze-band/kleinere-orte.overpassql"
+    },
+    "quellen/gebietsskizze-band/kuestenlinien.geojson": {
+      "sha": "889686083a20ce6536d061c781b0ae27f86d5f40",
+      "source_path": "quellen/gebietsskizze-band/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-band/orte.json": {
+      "sha": "15b989d65d0c7ba84798f924b4d1b149f4787cfa",
+      "source_path": "quellen/gebietsskizze-band/orte.json"
+    },
+    "quellen/gebietsskizze-band/orte.overpassql": {
+      "sha": "e7ec1959407e3ff84fc77e5ceb2640fc9accb93e",
+      "source_path": "quellen/gebietsskizze-band/orte.overpassql"
+    },
+    "sources/sources.yml": {
+      "sha": "da72749f1327c523d0ddc872e07e07a791aa1b1a",
+      "source_path": "sources/sources.yml"
+    }
+  },
+  "approvals_inherited": false,
+  "public_show": false,
+  "notes": [
+    "Vorhandene Formulierungen und Zahlen werden nicht redaktionell überarbeitet.",
+    "Quell-Unterüberschriften werden als Ziel-Abschnittstitel geführt; verbleibende Überschriften eine Ebene angehoben.",
+    "Quellenabsätze bleiben beim letzten Abschnitt ihres bisherigen Zusammenhangs.",
+    "Alte Kapitel-/Abschnittsnummern und bandübergreifende Verweise sind vor Veröffentlichung zu überarbeiten.",
+    "Überblickskapitel bleiben eigene Grundlagenbände; keine stillschweigende Umwandlung in Vorworte.",
+    "Bilder behalten Quelldaten, beginnen hier jedoch als Entwurf. Keine Freigabe wurde übernommen."
+  ]
+}
