@@ -1,0 +1,37 @@
+---
+id: sec-06-08-verbotszonen-ueber-kabeln-und-an-wracks
+number: '6.8'
+title: Verbotszonen über Kabeln und an Wracks
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 6.8 Verbotszonen über Kabeln und an Wracks
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Meeresnaturpark Golfe du Lion, Nationalpark der Calanques, Industriehäfen von Fos, Schießgebiete und Ankerverbote.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Die Vorlage nennt unter anderem (Stand 2011):
+
+- ein Anker- und Schleppnetzverbot über Kabeln beim Cap Béar, 1,5 sm breit, bis 5,5 sm ostsüdöstlich und 11 sm nördlich des Kaps; innerhalb von 6 sm um das Kap liegen viele Wracks;
+- ein Ankerverbot im Umkreis von 500 m vor der Nordostspitze des Cap Oullestrell;
+- vor Canet-en-Roussillon ein Gebiet mit Unterwasserhindernissen und ein betonntes Wrack;
+- ein Ankerverbot 1,2 sm südöstlich der Hafeneinfahrt von Cap d’Agde;
+- ein Anker- und Baggerverbot nordwestlich der Pointe de Beauduc und Wracks bis 2,5 sm vor der Küste bis zur Rhônemündung;
+- ein Ankerverbot, das vom Cap Couronne bis 26 sm seewärts reicht;
+- Ankerverbote über Kabeln zwischen den Inseln vor Marseille und der Pointe d’Endoume und in den Hafenzufahrten;
+- ein Ankerverbot entlang einer Leitung, die 4 sm südsüdwestlich von Port-Miou ins Meer führt.

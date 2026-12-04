@@ -1,0 +1,23 @@
+# Kapitel 5 – Formalitäten in Frankreich
+
+## Kurzbeschreibung
+
+Einreise, Bootspapiere, Zoll für Yachten aus Nicht-EU-Staaten, Liegeplatzgebühren, Übergang aus Spanien.
+
+## Ziel des Kapitels
+
+Formalitäten in Frankreich so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+
+## Abschnitte
+
+| Nummer | Abschnitt | Status |
+|---|---|---|
+| 5.1 | Was die Vorlage regelt | `revision` |
+
+## Kapitelstatus
+
+`in_progress`
+
+## Kapitelzusammenführung
+
+Aus dem Quellabschnitt extrahierter Strukturversuch.

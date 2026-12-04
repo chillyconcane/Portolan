@@ -1,0 +1,32 @@
+---
+id: sec-02-03-tramontane
+number: '2.3'
+title: Tramontane
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 2.3 Tramontane
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Mistral im Rhônetal und vor Marseille, Tramontane im Roussillon, Seewind, Ostwetterlagen mit Starkwind und Gewitter.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+An der Küste des Roussillon heißt der Nordwestwind Tramontane. Die Vorlage führt ihn nicht unter diesem Namen, beschreibt aber für Port-Vendres, dass starker Nordwestwind durch eine Senke in den Hügeln hinter dem Hafen fällt und die Fahrt dort behindert. Lange Perioden mit kräftigem Nordwind treiben vor Port-Vendres einen Strom nach Südost (siehe Abschnitt 1.3) (Stand 2011).
+
+Die Tramontane weht nach Météo-France aus Nordwest bis Nord vom Roussillon bis ins Tal der Aude und in den Westen des Hérault. Sie entsteht bei einem Hoch im Westen, über der Iberischen Halbinsel oder Südwestfrankreich, und Tiefdruck über dem zentralen Mittelmeer; die Lücke zwischen Pyrenäen und Zentralmassiv wirkt als Düse. In exponierten Lagen erreichen die Böen regelmäßig mehr als 100 km/h, bei Perpignan ausnahmsweise etwa 150 km/h (Figaro Nautisme, März 2026).
+
+Mistral und Tramontane gehen auf dieselbe nordwestliche Strömung zurück und treten oft gemeinsam auf. Die Tramontane baut sich meist schneller auf, der Mistral hält oft länger an. Auch bei der Tramontane kann die See unter blauem Himmel binnen Stunden grob werden. Wie häufig sie vor der Côte Vermeille weht, ist nicht ermittelt.

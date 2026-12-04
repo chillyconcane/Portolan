@@ -1,0 +1,232 @@
+belege:
+- id: bel-0001
+  src: src-book-nga-pub-131-2011
+  claim: 'Abschnitt 1.1 „Zum Gebrauch des Buchs“: Angaben zu Wind, Strom, Vorschriften und Gefahren nach der Vorlage, Stand 2011, frei formuliert'
+  locator: Sektor 9, Plan
+  certainty: likely
+  sections:
+  - sec-01-01-zum-gebrauch-des-buchs
+- id: bel-0002
+  src: src-book-nga-pub-113-2011
+  claim: 'Abschnitt 1.1 „Zum Gebrauch des Buchs“: Leuchtfeuer und Hinweise zu Seezeichen nach der Vorlage, Stand 2011, frei formuliert'
+  locator: Titel und Einführung
+  certainty: likely
+  sections:
+  - sec-01-01-zum-gebrauch-des-buchs
+- id: bel-0003
+  src: src-book-nga-pub-131-2011
+  claim: 'Abschnitt 1.2 „Wind im Golfe du Lion: Mistral und Tramontane“: Angaben zu Wind, Strom, Vorschriften und Gefahren nach der Vorlage, Stand 2011, frei formuliert'
+  locator: 'Sektor 9: 9.1 (Winds—Weather), 9.5 (Port-Vendres), 9.6 (Baie de Collioure, Nebel), 9.10 (Sète), 9.16 (Golfe de Fos), 9.21 (Étang de Berre), 9.25 (Marseille, Winds—Weather), 9.30 (La Ciotat)'
+  certainty: likely
+  sections:
+  - sec-01-02-wind-im-golfe-du-lion-mistral-und-tramontane
+- id: bel-0004
+  src: src-book-nga-pub-131-2011
+  claim: 'Abschnitt 1.3 „Strömung, Seegang und Wasserstand“: Angaben zu Wind, Strom, Vorschriften und Gefahren nach der Vorlage, Stand 2011, frei formuliert'
+  locator: 'Sektor 9: 9.1 (Tides—Currents), 9.5 (Port-Vendres), 9.7 (Port-La-Nouvelle), 9.10 (Sète), 9.16 (Golfe de Fos), 9.17 (Port-Saint-Louis-du-Rhône), 9.19 und 9.20 (Port-de-Bouc, Canal de Caronte), 9.21 (Étang de Berre), 9.25 (Marseille)'
+  certainty: likely
+  sections:
+  - sec-01-03-stroemung-seegang-und-wasserstand
+- id: bel-0005
+  src: src-book-nga-pub-113-2011
+  claim: 'Abschnitt 1.4 „Betonnung, Karten, Wetterberichte und Funk“: Leuchtfeuer und Hinweise zu Seezeichen nach der Vorlage, Stand 2011, frei formuliert'
+  locator: Warning on Use of Floating Aids; Feuer Nr. 6008, 6020, 6088, 6136, 6164, 6320, 6356, 6544, 6688, 6760, 6788
+  certainty: likely
+  sections:
+  - sec-01-04-betonnung-karten-wetterberichte-und-funk
+- id: bel-0006
+  src: src-book-nga-pub-131-2011
+  claim: 'Abschnitt 1.4 „Betonnung, Karten, Wetterberichte und Funk“: Angaben zu Wind, Strom, Vorschriften und Gefahren nach der Vorlage, Stand 2011, frei formuliert'
+  locator: 'Sektor 9: 9.13 (Pointe de l’Espiguette, Caution), 9.15 und 9.16 (Golfe de Fos, Vessel Traffic Service, Regulations), 9.19 und 9.20 (Port-de-Bouc, Canal de Caronte), 9.25 (Marseille, Vessel Traffic Service)'
+  certainty: likely
+  sections:
+  - sec-01-04-betonnung-karten-wetterberichte-und-funk
+- id: bel-0007
+  src: src-book-nga-pub-131-2011
+  claim: 'Abschnitt 1.5 „Formalitäten in Frankreich“: Angaben zu Wind, Strom, Vorschriften und Gefahren nach der Vorlage, Stand 2011, frei formuliert'
+  locator: 'Sektor 9: 9.1 (Regulations, Caution), 9.10 (Sète, Regulations), 9.15 und 9.16 (Golfe de Fos), 9.25 (Marseille, Regulations, Vessel Traffic Service), 9.37 (Toulon, Regulations)'
+  certainty: likely
+  sections:
+  - sec-01-05-formalitaeten-in-frankreich
+- id: bel-0008
+  src: src-book-nga-pub-131-2011
+  claim: 'Abschnitt 1.6 „Sperr- und Schutzgebiete“: Angaben zu Wind, Strom, Vorschriften und Gefahren nach der Vorlage, Stand 2011, frei formuliert'
+  locator: 'Sektor 9: 9.1 (Caution), 9.3 (Banyuls), 9.4 (Cap Oullestrell), 9.5 (Cap Béar), 9.6 (Canet), 9.9 (Cap d’Agde), 9.14 (Beauduc), 9.16 (Golfe de Fos), 9.17 (Fos), 9.24 und 9.25 (Marseille), 9.27 und 9.28 (Île de Riou, Port-Miou), 9.32 (Bandol), 9.33 (Le Brusc)'
+  certainty: likely
+  sections:
+  - sec-01-06-sperr-und-schutzgebiete
+- id: bel-0009
+  src: src-web-meteofrance-mistral
+  claim: 'Abschnitt 1.2 „Wind im Golfe du Lion: Mistral und Tramontane“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-01-02-wind-im-golfe-du-lion-mistral-und-tramontane
+- id: bel-0010
+  src: src-web-figaronautisme-mistral-2026
+  claim: 'Abschnitt 1.2 „Wind im Golfe du Lion: Mistral und Tramontane“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-01-02-wind-im-golfe-du-lion-mistral-und-tramontane
+- id: bel-0011
+  src: src-web-figaronautisme-tramontane-2026
+  claim: 'Abschnitt 1.2 „Wind im Golfe du Lion: Mistral und Tramontane“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-01-02-wind-im-golfe-du-lion-mistral-und-tramontane
+- id: bel-0012
+  src: src-web-figaronautisme-mistral-tramontane-2026
+  claim: 'Abschnitt 1.2 „Wind im Golfe du Lion: Mistral und Tramontane“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-01-02-wind-im-golfe-du-lion-mistral-und-tramontane
+- id: bel-0013
+  src: src-web-figaronautisme-tempete-2025
+  claim: 'Abschnitt 1.3 „Strömung, Seegang und Wasserstand“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-01-03-stroemung-seegang-und-wasserstand
+- id: bel-0014
+  src: src-web-lighthouse-directory-occ-bdr
+  claim: 'Abschnitt 1.4 „Betonnung, Karten, Wetterberichte und Funk“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-01-04-betonnung-karten-wetterberichte-und-funk
+- id: bel-0015
+  src: src-norm-shom-backup-charts-2021
+  claim: 'Abschnitt 1.4 „Betonnung, Karten, Wetterberichte und Funk“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-01-04-betonnung-karten-wetterberichte-und-funk
+- id: bel-0016
+  src: src-norm-shom-repertoire-2026
+  claim: 'Abschnitt 1.4 „Betonnung, Karten, Wetterberichte und Funk“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-01-04-betonnung-karten-wetterberichte-und-funk
+- id: bel-0017
+  src: src-web-dgampa-sauvetage-2024
+  claim: 'Abschnitt 1.4 „Betonnung, Karten, Wetterberichte und Funk“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-01-04-betonnung-karten-wetterberichte-und-funk
+- id: bel-0018
+  src: src-web-figaronautisme-semaphores-2026
+  claim: 'Abschnitt 1.4 „Betonnung, Karten, Wetterberichte und Funk“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-01-04-betonnung-karten-wetterberichte-und-funk
+- id: bel-0019
+  src: src-web-paca-pont-levant-martigues
+  claim: 'Abschnitt 1.4 „Betonnung, Karten, Wetterberichte und Funk“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-01-04-betonnung-karten-wetterberichte-und-funk
+- id: bel-0020
+  src: src-web-paca-viaduc-caronte
+  claim: 'Abschnitt 1.4 „Betonnung, Karten, Wetterberichte und Funk“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-01-04-betonnung-karten-wetterberichte-und-funk
+- id: bel-0021
+  src: src-norm-meteofrance-guide-marine-2022
+  claim: 'Abschnitt 1.4 „Betonnung, Karten, Wetterberichte und Funk“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-01-04-betonnung-karten-wetterberichte-und-funk
+- id: bel-0022
+  src: src-web-douane-plaisance-hors-ue
+  claim: 'Abschnitt 1.5 „Formalitäten in Frankreich“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-01-05-formalitaeten-in-frankreich
+- id: bel-0023
+  src: src-web-noonsite-france-clearance
+  claim: 'Abschnitt 1.5 „Formalitäten in Frankreich“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-01-05-formalitaeten-in-frankreich
+- id: bel-0024
+  src: src-web-bateaux-vignette-vnf-2024
+  claim: 'Abschnitt 1.5 „Formalitäten in Frankreich“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-01-05-formalitaeten-in-frankreich
+- id: bel-0025
+  src: src-web-calanques-navigation
+  claim: 'Abschnitt 1.6 „Sperr- und Schutzgebiete“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-01-06-sperr-und-schutzgebiete
+- id: bel-0026
+  src: src-web-figaronautisme-calanques-2025
+  claim: 'Abschnitt 1.6 „Sperr- und Schutzgebiete“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-01-06-sperr-und-schutzgebiete
+- id: bel-0027
+  src: src-decree-premar-005-2022
+  claim: 'Abschnitt 1.6 „Sperr- und Schutzgebiete“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-01-06-sperr-und-schutzgebiete
+- id: bel-0028
+  src: src-web-cd66-reserve-marine-depliant
+  claim: 'Abschnitt 1.6 „Sperr- und Schutzgebiete“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-01-06-sperr-und-schutzgebiete
+- id: bel-0029
+  src: src-web-figaronautisme-mouillages-2019
+  claim: 'Abschnitt 1.6 „Sperr- und Schutzgebiete“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-01-06-sperr-und-schutzgebiete
+- id: bel-0030
+  src: src-web-figaronautisme-mouillages-2022
+  claim: 'Abschnitt 1.6 „Sperr- und Schutzgebiete“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-01-06-sperr-und-schutzgebiete
+- id: bel-0031
+  src: src-web-mer-flyer-grande-plaisance-2021
+  claim: 'Abschnitt 1.6 „Sperr- und Schutzgebiete“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-01-06-sperr-und-schutzgebiete
+- id: bel-0032
+  src: src-decree-premar-099-2021
+  claim: 'Abschnitt 1.6 „Sperr- und Schutzgebiete“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-01-06-sperr-und-schutzgebiete
+- id: bel-0033
+  src: src-book-shom-instructions-nautiques-sicie-giens
+  claim: 'Abschnitt 1.6 „Sperr- und Schutzgebiete“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-01-06-sperr-und-schutzgebiete

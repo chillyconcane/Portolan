@@ -1,0 +1,30 @@
+---
+id: sec-06-05-ankern-ueber-seegraswiesen
+number: '6.5'
+title: Ankern über Seegraswiesen
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 6.5 Ankern über Seegraswiesen
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Meeresnaturpark Golfe du Lion, Nationalpark der Calanques, Industriehäfen von Fos, Schießgebiete und Ankerverbote.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Seegraswiesen (Posidonia) stehen in Frankreich seit 1988 unter Schutz. 2019 hat die Préfecture maritime de la Méditerranée mit dem Arrêté 123/2019 einen Rahmen geschaffen: Wo das Ankern die Wiesen schädigt, ist es verboten. Welche Zonen das sind und ab welcher Schiffslänge sie gelten, legen eigene Erlasse für einzelne Küstenabschnitte fest. Bisher richten sie sich an Yachten ab 20 oder 24 m und an sehr große Schiffe ab 45 m. Für diese Küste sind bekannt: Im Nationalpark der Calanques dürfen Yachten ab 24 m nach dem Arrêté 099/2021 nur seewärts einer festgelegten Linie ankern, Schiffe ab 45 m nur in Pflichtzonen. In der Reserve Cerbère–Banyuls gilt für Schiffe ab 24 m eine Grenze nach dem Arrêté 221/2020, und geankert wird dort nur außerhalb von Seegras. Für die Küste des Languedoc sind keine weiteren Zonen ermittelt.
+
+Die Grenzen dieser Zonen veröffentlicht die Préfecture maritime mit den Erlassen; sie stehen außerdem in den Karten des SHOM und in der App Donia. Kleineren Yachten bleiben Sandflecken zwischen den Wiesen; in den Schutzgebieten gelten dazu deren eigene Regeln (siehe oben).

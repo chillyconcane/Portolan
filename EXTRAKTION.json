@@ -1,0 +1,353 @@
+{
+  "source_branch": "buch/provence-und-golfe-du-lion",
+  "source_commit": "d4ab59e525f6333ad4b4b39fd0f1a3dcae6ef0b5",
+  "source_chapter_id": "ch-01-das-revier-im-ueberblick",
+  "source_chapter_path": "chapters/01-das-revier-im-ueberblick",
+  "source_chapter_title": "Das Revier im Überblick",
+  "target_branch": "buch/revier-provence-und-golfe-du-lion-grundlagen",
+  "series": "ser-revier-provence-und-golfe-du-lion",
+  "base_program_commit": "c889257943e99e25121bc7a28399e99219ad4112",
+  "author": "",
+  "copied_words": 4768,
+  "target_chapters": 6,
+  "target_sections": 31,
+  "mapping": [
+    {
+      "source_section_id": "sec-01-01-zum-gebrauch-des-buchs",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md",
+      "source_manuscript_sha256": "cf62fba25265ccc0c9723413721a08066c565559f7e70382a6062f15afd484db",
+      "target_chapter_id": "ch-01-zum-gebrauch-des-buchs",
+      "sections": [
+        {
+          "id": "sec-01-01-ueberblick",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "b4f31bf30aaed9955500d6e4d7916a735eccf41d775bf24f2a5d5f6726937139",
+          "content_sha256": "d02008361c7ee2ce07e3eea47508814aee02b0cfbb01be590958286a747ba955"
+        },
+        {
+          "id": "sec-01-02-grundlage",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage.md",
+          "title": "Grundlage",
+          "source_piece_sha256": "07e8d57aa8185b0ab7de23947583e7ea40352ba90bf5544e83b869f4c0335122",
+          "content_sha256": "8af4a557a96f616f6b3995b7737c61d3455453d99b552cd86f3a38e584b7343f"
+        },
+        {
+          "id": "sec-01-03-stand-der-angaben",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/03-stand-der-angaben.md",
+          "title": "Stand der Angaben",
+          "source_piece_sha256": "11f133ef2a46daf1dc0d44a99c13886f08ede25f3a20152f621f42ecbc6ba627",
+          "content_sha256": "ed40634a2f7ba9192984715b06875114121d4829b104e9bf24a7db08ae5b2987"
+        },
+        {
+          "id": "sec-01-04-ortsnamen",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/04-ortsnamen.md",
+          "title": "Ortsnamen",
+          "source_piece_sha256": "79b3b42f9b5958c58058647e2f1480b0521c5f9e31358fc45986d8fbea78b33f",
+          "content_sha256": "7a51bcb7565096f4bd628c6900806bca9d99eb41a62e3ee16d2bc705e29e7b8d"
+        },
+        {
+          "id": "sec-01-05-zahlen-und-richtungen",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/05-zahlen-und-richtungen.md",
+          "title": "Zahlen und Richtungen",
+          "source_piece_sha256": "825ecef35538e8652386829d1050f5ca454f6ff98c55d3871ca3e8b8e472d6be",
+          "content_sha256": "d89a7ddae0fd74be8a72c7ee4c476166dbdaa95de17ee485e4253532c805053c"
+        },
+        {
+          "id": "sec-01-06-was-das-buch-nicht-leistet",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/06-was-das-buch-nicht-leistet.md",
+          "title": "Was das Buch nicht leistet",
+          "source_piece_sha256": "b0ae0c2df95a2711eac26e5c585f37e7642b6ffedff98780dbd6e165b0893a32",
+          "content_sha256": "8c577b175d34ffc90aca8a0771ccdcee571c6565a69295ae53b862e8bf99a3b9"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-02-wind-im-golfe-du-lion-mistral-und-tramontane",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/02-wind-im-golfe-du-lion-mistral-und-tramontane.md",
+      "source_manuscript_sha256": "91e2d65a34aea7ceff07523db35fe61f592f330b00789ab5dc8056ef6240c95d",
+      "target_chapter_id": "ch-02-wind-im-golfe-du-lion-mistral-und-tramontane",
+      "sections": [
+        {
+          "id": "sec-02-01-ueberblick",
+          "path": "chapters/02-wind-im-golfe-du-lion-mistral-und-tramontane/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "c9101e67015a71fbdd771e02fa9314f193043a6c1510697ed1b787bf2ebeae79",
+          "content_sha256": "55001362c826919016b381b637863728c256c19e6c8510e9c319c31171ad5290"
+        },
+        {
+          "id": "sec-02-02-mistral",
+          "path": "chapters/02-wind-im-golfe-du-lion-mistral-und-tramontane/sections/02-mistral.md",
+          "title": "Mistral",
+          "source_piece_sha256": "a486b69367479a36256afca531156069a8865465572024f33aaadd313997cfb3",
+          "content_sha256": "440ddc1c39cb355cb115c6e6d7468c6c71c038cdb6e8f85a87b2dc075f86f7f4"
+        },
+        {
+          "id": "sec-02-03-tramontane",
+          "path": "chapters/02-wind-im-golfe-du-lion-mistral-und-tramontane/sections/03-tramontane.md",
+          "title": "Tramontane",
+          "source_piece_sha256": "7fbcbd2810b9da128da8c7f9318067eb1d85bd06f9331277e485887224b987b4",
+          "content_sha256": "116079a7c33f6dbcc046002c612fea3498357051c1682796d1852989ec54c485"
+        },
+        {
+          "id": "sec-02-04-ost-und-suedostwind",
+          "path": "chapters/02-wind-im-golfe-du-lion-mistral-und-tramontane/sections/04-ost-und-suedostwind.md",
+          "title": "Ost- und Südostwind",
+          "source_piece_sha256": "7ead1407d900265c67726760ef55dcf2e93494241c7437af415c16f9dc80d344",
+          "content_sha256": "40b750ba5403c54ffb9386e7115c3d60e2830d0c33c4d9cc96c660bd6b5b549e"
+        },
+        {
+          "id": "sec-02-05-nebel-und-sicht",
+          "path": "chapters/02-wind-im-golfe-du-lion-mistral-und-tramontane/sections/05-nebel-und-sicht.md",
+          "title": "Nebel und Sicht",
+          "source_piece_sha256": "f8458c354954ca5f7837360d60c77da152ea1a69be4c61822f28e7ae63b618d4",
+          "content_sha256": "ccc3e0014a23faec3dcdef6e131261296826035e03724e6fa03e40a8b6c88f70"
+        },
+        {
+          "id": "sec-02-06-etang-de-berre",
+          "path": "chapters/02-wind-im-golfe-du-lion-mistral-und-tramontane/sections/06-etang-de-berre.md",
+          "title": "Étang de Berre",
+          "source_piece_sha256": "61f316e3b21fd3fa40785f45671aa4ff556d44ea6a2c75ed2afcf6f2f942d5c7",
+          "content_sha256": "7c730dc6d1e30e2d2ea624c10f1ad5f9b75fdf3ab258f99407c9c43e37334f0f"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-03-stroemung-seegang-und-wasserstand",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/03-stroemung-seegang-und-wasserstand.md",
+      "source_manuscript_sha256": "f9b70cdc92decb59ac5505c81dae5a4e5bbf00030006fb14b583960acb4999c9",
+      "target_chapter_id": "ch-03-stroemung-seegang-und-wasserstand",
+      "sections": [
+        {
+          "id": "sec-03-01-kuestenstrom",
+          "path": "chapters/03-stroemung-seegang-und-wasserstand/sections/01-kuestenstrom.md",
+          "title": "Küstenstrom",
+          "source_piece_sha256": "887626d3829d6b5fd0756eb14349994188d52cb42d90a9091815e502cd3cd3d8",
+          "content_sha256": "65e5ebcfc31eaf96b201d6fb3ba2c8d6fff06dbb45ab374f1cccb5f94aeb0d36"
+        },
+        {
+          "id": "sec-03-02-strom-vor-haefen-und-kanaelen",
+          "path": "chapters/03-stroemung-seegang-und-wasserstand/sections/02-strom-vor-haefen-und-kanaelen.md",
+          "title": "Strom vor Häfen und Kanälen",
+          "source_piece_sha256": "9efb3b59bfb448abf9f378ff2220759faf3ccca89f61704991c400bdfae0e43a",
+          "content_sha256": "b457afe85ca74c050aab5907f5170e697e4827720edbbb7484a77089a0301b98"
+        },
+        {
+          "id": "sec-03-03-gezeiten-und-wasserstand",
+          "path": "chapters/03-stroemung-seegang-und-wasserstand/sections/03-gezeiten-und-wasserstand.md",
+          "title": "Gezeiten und Wasserstand",
+          "source_piece_sha256": "36c5c944be52a51f54cd38694794df9b58831bc5efafb2f88c4e08ab847978aa",
+          "content_sha256": "1e97e6ae2fcb115e86c9a9043fee44c1201ff5bca0623d339785e4168ff275cb"
+        },
+        {
+          "id": "sec-03-04-seegang",
+          "path": "chapters/03-stroemung-seegang-und-wasserstand/sections/04-seegang.md",
+          "title": "Seegang",
+          "source_piece_sha256": "3f44c863db9fc7414f951ae92d6d9bbc6d5124b5e1f807b34dd6c2b4a8a48695",
+          "content_sha256": "c835b631e16862c4ef741e632c334fe3921f69c30f897653c24c61034866fa84"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-04-betonnung-karten-wetterberichte-und-funk",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/04-betonnung-karten-wetterberichte-und-funk.md",
+      "source_manuscript_sha256": "9a9fe8d93bd8dca122e501c124b3b85b05589e9ca268ff6253855c372725f38f",
+      "target_chapter_id": "ch-04-betonnung-karten-wetterberichte-und-funk",
+      "sections": [
+        {
+          "id": "sec-04-01-betonnung",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md",
+          "title": "Betonnung",
+          "source_piece_sha256": "6469444b96de6fa281b76775276981748ff819ee118df2ba2bd4e6269db7ae17",
+          "content_sha256": "826b3c33d1ed59d70d2bef8b48d1e81c718492c5214571539d12415c3fd7358e"
+        },
+        {
+          "id": "sec-04-02-grosse-leuchtfeuer",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-grosse-leuchtfeuer.md",
+          "title": "Große Leuchtfeuer",
+          "source_piece_sha256": "7f7a7191db45d4c227836424312c513f99dfcf3888babb2a052697966bfa8ae0",
+          "content_sha256": "131ebed9d2971fe5e13b9199118377dcdbec915188c17f09ef0ab913e97054dc"
+        },
+        {
+          "id": "sec-04-03-seekarten",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/03-seekarten.md",
+          "title": "Seekarten",
+          "source_piece_sha256": "1701dbfde335a6f67f87a7858559838a3901d72a9eb524937a7de310d971308f",
+          "content_sha256": "6e3afc07b6891d8269b5c06199c706b63bcf1796e464f23b6e707b1e43f945ef"
+        },
+        {
+          "id": "sec-04-04-verkehrsdienste-und-funk",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-verkehrsdienste-und-funk.md",
+          "title": "Verkehrsdienste und Funk",
+          "source_piece_sha256": "d05bb6152ac556822502c6a89f9f9af728b5feda203789e87260cd0b3e4521a3",
+          "content_sha256": "558c1e104196d1b4ab590659935168ffd1557a8699f277e67e5f455722836bd8"
+        },
+        {
+          "id": "sec-04-05-wetterberichte",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/05-wetterberichte.md",
+          "title": "Wetterberichte",
+          "source_piece_sha256": "7d00d67cb70ce689c4b3e7364780b82cd59315207f4da56a023f0919588a5545",
+          "content_sha256": "c55937a13c301924f0826db60f38c145bbb837323a68b9efa950a3872b9492a5"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-05-formalitaeten-in-frankreich",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/05-formalitaeten-in-frankreich.md",
+      "source_manuscript_sha256": "7634fae6c24649c7b414284a9ee6d27e2b050b251731d07f9e6d9be4b5f84465",
+      "target_chapter_id": "ch-05-formalitaeten-in-frankreich",
+      "sections": [
+        {
+          "id": "sec-05-01-was-die-vorlage-regelt",
+          "path": "chapters/05-formalitaeten-in-frankreich/sections/01-was-die-vorlage-regelt.md",
+          "title": "Was die Vorlage regelt",
+          "source_piece_sha256": "7634fae6c24649c7b414284a9ee6d27e2b050b251731d07f9e6d9be4b5f84465",
+          "content_sha256": "b24c58b328d6611f3b65023d532d287a1e580ad1c7a75e029fa2d56d6767c5ab"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-06-sperr-und-schutzgebiete",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/06-sperr-und-schutzgebiete.md",
+      "source_manuscript_sha256": "a5300e57ef6d6c9bedcd16bd4bcab609045b751d04b72114efb7def685dcfecf",
+      "target_chapter_id": "ch-06-sperr-und-schutzgebiete",
+      "sections": [
+        {
+          "id": "sec-06-01-ueberblick",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "d2cdc63f8eee39c4656b64fc6a569ae5db07fde15c34db8a84c7476628d3dbbc",
+          "content_sha256": "3fc6c8f81823de37a70ccc4ed2dccdbdd8d9f76465e0bd977f910db7c4785dd3"
+        },
+        {
+          "id": "sec-06-02-meeresschutzgebiete",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/02-meeresschutzgebiete.md",
+          "title": "Meeresschutzgebiete",
+          "source_piece_sha256": "d15cfde7fcbb191794a65286c52cf73879b070f56cd8e29bd7cc1670bca0d628",
+          "content_sha256": "4aa3ca2d9d0ff80a864eeb149ef5705b22cf69b8738b3fff909cf1d2a13e8dc6"
+        },
+        {
+          "id": "sec-06-03-nationalpark-der-calanques",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/03-nationalpark-der-calanques.md",
+          "title": "Nationalpark der Calanques",
+          "source_piece_sha256": "7af52bc739ea17e0dcb4a47f4ad52edfcc516170578da0861f80cb0ce719cbb1",
+          "content_sha256": "2e58076523ee8b4e22c5f305c1c54c42cacef1ecda6fc3cd2d49c0456d42cf53"
+        },
+        {
+          "id": "sec-06-04-meeresnaturpark-golfe-du-lion-und-reserve-cerberebanyuls",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/04-meeresnaturpark-golfe-du-lion-und-reserve-cerberebanyuls.md",
+          "title": "Meeresnaturpark Golfe du Lion und Reserve Cerbère–Banyuls",
+          "source_piece_sha256": "06d9a5d0721ebea72ad005968f950bf655e9fe645186c07d3f608603d249eda4",
+          "content_sha256": "7de59656d1de99364ba9f25882ed670067a60a3345b03f0deb3ab46a0ae152d6"
+        },
+        {
+          "id": "sec-06-05-ankern-ueber-seegraswiesen",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/05-ankern-ueber-seegraswiesen.md",
+          "title": "Ankern über Seegraswiesen",
+          "source_piece_sha256": "dd303001e314f70b17ab6153591b9253dee171d1808d882202d27503e328e9d1",
+          "content_sha256": "e37fdd14630248f35b80daa1c418b6fa49d728ce93f7c6e8c45e4a6754f8b0e6"
+        },
+        {
+          "id": "sec-06-06-kuenstliche-riffe-und-fischgruende",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/06-kuenstliche-riffe-und-fischgruende.md",
+          "title": "Künstliche Riffe und Fischgründe",
+          "source_piece_sha256": "5e64635ba2a00df02c16c31e3da573cfd6abbe095d0e3de18cd62dc5e3146bea",
+          "content_sha256": "be2bbdfdc9311995125e190635c37a1d9b4ba767b6449e414162a54fc0869977"
+        },
+        {
+          "id": "sec-06-07-militaerische-gebiete",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/07-militaerische-gebiete.md",
+          "title": "Militärische Gebiete",
+          "source_piece_sha256": "e79ee897df3c91bc1a3cd5adeab6c16e44ede5a08b7c070005a1c43eed693a61",
+          "content_sha256": "2bc6da7cab2211d79cb542f26db398cc8940b044648a346b799f51bc08d53461"
+        },
+        {
+          "id": "sec-06-08-verbotszonen-ueber-kabeln-und-an-wracks",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/08-verbotszonen-ueber-kabeln-und-an-wracks.md",
+          "title": "Verbotszonen über Kabeln und an Wracks",
+          "source_piece_sha256": "186a7c5f67960c82d53e84af0b5c44c712af5e3a1b63b20817fd86000222ee28",
+          "content_sha256": "f26d600e750a8c88b5554e5ec986ebef6a9245e3d6e66df3ac136b39114256f0"
+        },
+        {
+          "id": "sec-06-09-wasserflugzeuge",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/09-wasserflugzeuge.md",
+          "title": "Wasserflugzeuge",
+          "source_piece_sha256": "dd12592a180ce2609e57f67dea0643ea7ae4eec2e6be94675bef182c77f520dd",
+          "content_sha256": "734d20344f65fcbc068d3140b3da18cadc8d3660dfc23e248b1bd2c94d5fb13c"
+        }
+      ]
+    }
+  ],
+  "unchanged_source_blobs": {
+    "quellen/gebietsskizze-20261204/README.md": {
+      "sha": "76d28880035cb91e62c7cc16ccb4bc0849256b4d",
+      "source_path": "quellen/gebietsskizze-20261204/README.md"
+    },
+    "quellen/gebietsskizze-20261204/bildfreigabe.json": {
+      "sha": "815083ea16edf8738c4d19cb0f138aef3dbb994d",
+      "source_path": "quellen/gebietsskizze-20261204/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-20261204/buchdaten.json": {
+      "sha": "d0a92f35b1d1fa0821ca6184e5363dfe7410db95",
+      "source_path": "quellen/gebietsskizze-20261204/buchdaten.json"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.png": {
+      "sha": "fefbe17ffee3aa1ef9d8da88f3a42e080ccff29a",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.png"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.svg": {
+      "sha": "a030beeb77018b8d9493c46e507b28a274f39d78",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-20261204/kuestenlinien.geojson": {
+      "sha": "320872b8683a428d80cca3c76c0843efdc287350",
+      "source_path": "quellen/gebietsskizze-20261204/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-20261204/orte.json": {
+      "sha": "930ed638036c7e96d6c682ae4ad48037c8d97b22",
+      "source_path": "quellen/gebietsskizze-20261204/orte.json"
+    },
+    "quellen/gebietsskizze-band/README.md": {
+      "sha": "c5e05a2c53288ded2e5ab004b6d864a557449d3e",
+      "source_path": "quellen/gebietsskizze-band/README.md"
+    },
+    "quellen/gebietsskizze-band/bildfreigabe.json": {
+      "sha": "5c60bcc4b9263c79ea74fcb48f7f45324a651119",
+      "source_path": "quellen/gebietsskizze-band/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-band/gebietsskizze.svg": {
+      "sha": "ee1da24fbcb232b49168fcff42dc92e8554537ae",
+      "source_path": "quellen/gebietsskizze-band/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-band/kleinere-orte.overpassql": {
+      "sha": "5b276dc130a1aee4c237ae399c04a7ea59ec5cf9",
+      "source_path": "quellen/gebietsskizze-band/kleinere-orte.overpassql"
+    },
+    "quellen/gebietsskizze-band/kuestenlinien.geojson": {
+      "sha": "320872b8683a428d80cca3c76c0843efdc287350",
+      "source_path": "quellen/gebietsskizze-band/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-band/orte.json": {
+      "sha": "930ed638036c7e96d6c682ae4ad48037c8d97b22",
+      "source_path": "quellen/gebietsskizze-band/orte.json"
+    },
+    "quellen/gebietsskizze-band/orte.overpassql": {
+      "sha": "e7ec1959407e3ff84fc77e5ceb2640fc9accb93e",
+      "source_path": "quellen/gebietsskizze-band/orte.overpassql"
+    },
+    "sources/sources.yml": {
+      "sha": "a0db4f39c0ff5d0d4efd7ee3cd128de939ff6d71",
+      "source_path": "sources/sources.yml"
+    }
+  },
+  "approvals_inherited": false,
+  "public_show": false,
+  "notes": [
+    "Vorhandene Formulierungen und Zahlen werden nicht redaktionell überarbeitet.",
+    "Quell-Unterüberschriften werden als Ziel-Abschnittstitel geführt; verbleibende Überschriften eine Ebene angehoben.",
+    "Quellenabsätze bleiben beim letzten Abschnitt ihres bisherigen Zusammenhangs.",
+    "Alte Kapitel-/Abschnittsnummern und bandübergreifende Verweise sind vor Veröffentlichung zu überarbeiten.",
+    "Überblickskapitel bleiben eigene Grundlagenbände; keine stillschweigende Umwandlung in Vorworte.",
+    "Bilder behalten Quelldaten, beginnen hier jedoch als Entwurf. Keine Freigabe wurde übernommen."
+  ]
+}

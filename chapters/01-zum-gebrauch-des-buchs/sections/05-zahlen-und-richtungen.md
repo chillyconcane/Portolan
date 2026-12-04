@@ -1,0 +1,33 @@
+---
+id: sec-01-05-zahlen-und-richtungen
+number: '1.5'
+title: Zahlen und Richtungen
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 1.5 Zahlen und Richtungen
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Aufbau, Fahrtrichtung von West nach Ost, Quellen und Stand der Angaben, Grenzen des Buchs, Anschluss an die Nachbarbände.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+- Kurse und Peilungen sind rechtweisend und dreistellig in Grad angegeben.
+- Ein Westwind kommt aus Westen; ein Weststrom fließt nach Westen.
+- Entfernungen stehen in Seemeilen (sm), kleine Abstände in Metern.
+- Tiefen sind auf Kartennull bezogen, Höhen auf die Bezugsfläche der Seekarte, jeweils in Metern.
+- Positionen sind in Grad und Minuten angegeben.
+- Leuchtfeuer werden in internationaler Schreibweise abgekürzt, zum Beispiel Fl(3) W 15s für drei weiße Blitze in einer Wiederkehr von 15 Sekunden.
