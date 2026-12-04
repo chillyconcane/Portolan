@@ -16,7 +16,7 @@ Ultramarin und Himbeerrot sind die beiden Kontrastfarben. Keine zusätzlichen bu
 
 ## Schrift und Rhythmus
 
-Georgia für große, leicht kursive Titel und gut lesbaren Fließtext; System-Grotesk für Navigation und Metadaten. Fließtext 18 px, Zeilenhöhe 1,75, Lesebreite höchstens 39 rem. Wenige feine Linien, kaum Rundungen, keine dekorativen Schatten. Großzügiger oberer Rand; Titel und Untertitel als zusammengehörigen Block behandeln.
+Georgia für große, leicht kursive Seitentitel und gut lesbaren Lesetext; System-Grotesk für Navigation, Reviernamen, Serienkarten und Metadaten. Fließtext 18 px, Zeilenhöhe 1,75, Lesebreite höchstens 39 rem. Wenige feine Linien, keine dekorativen Schatten. Serienkarten erhalten dezente Rundungen; Titel und Untertitel als zusammengehörigen Block behandeln.
 
 Die Akzentfarben der Website sind unabhängig von der warmen Ocker-/Graphitpalette der Bandbilder; Bilder werden durch diesen Skin nicht umgefärbt.
 
@@ -42,4 +42,13 @@ Die PNG-Datei nutzt den vorgesehenen `site/logo.*`-Slot und dient auch als Favic
 
 ## Regal und Serienkarten (Entscheidung 4.12.2026)
 
-Variante A „Ultramarin und Leinen“, umgesetzt nur in `site/theme.css`: kühles Weiß als Seitenfläche, Serienkarten in leicht getöntem Leinengrau (`#eef1f9`, nicht strahlend weiß), Cover-Leiste `#e1e6f3`, Cover mit feiner Linie statt Schatten, rote Kapselmarken, kursiver Seitentitel. Geschlossene Karten mindestens 24 rem breit. Verworfen: warme Papierpalette (Petrol/Terrakotta, Commit 6c8a71d) und dunkles Kopfband. Eigenes Reihen-Cover je Serie ist gewünscht, braucht aber eine Programmerweiterung im Hauptrepo (Issue noch anzulegen). Vorschauen: `/mnt/project-files/webpage/vorschlaege/`.
+Die bisherige Variante A wird durch **Marineatelier mit modernen Serienkarten** ersetzt, bestätigt im Designchat am 4.12.2026. Umsetzung ausschließlich in `site/theme.css`; keine Erweiterung des Generators, keine zusätzlichen Skripte oder Datenfelder.
+
+- Hellblauer Auftakt (`#e8edf9`) mit großem kursivem ultramarinblauem Titel, kleinem roten Kategoriehinweis und dem vorhandenen Portolan-Emblem rechts. Auf schmalen Bildschirmen wird das Emblem kleiner.
+- Die Überschrift „Regal“ wird nur auf der Bibliotheksstartseite per CSS ausgeblendet. Filter, Bücher und die übrigen Überschriften bleiben erhalten.
+- Serien als breite, leicht gerundete Einträge in `#eef2fb`: große serifenlose Reviernamen links, dezente weiße Bandanzahl-Marke, roter Randakzent und runder blauer Öffnungspfeil.
+- Vorhandene Bandcover rechts größer, leicht gedreht und überlappend, vor einer zurückhaltenden blauen Fläche (`#dce5f8`). Keine zusätzlichen Reihenbilder nötig. Bis zu vier Cover und die vorhandene Restanzahl bleiben erhalten.
+- Ganze Einträge sind mit der vorhandenen `details`-/`summary`-Funktion aufklappbar, auch ohne JavaScript. Geöffnet erscheinen die vorhandenen Reihenangaben und Bandlinks als gut lesbare Buchkarten mit sanftem Leinenhintergrund (`#e9edf8`) statt hartem Weiß. Auf sehr schmalen Bildschirmen stehen die Cover unter dem Reviernamen.
+- Das Marineatelier ändert weder Buchinhalte noch öffentliche Sichtbarkeit, Suche oder Freigaben. Buch- und Leseseiten behalten die bestehende Grundgestaltung.
+
+Verworfen bleiben die warme Papierpalette (Petrol/Terrakotta, Commit 6c8a71d) und das dunkle Kopfband. Ein eigenes Reihen-Cover je Serie gehört nicht zu dieser Umsetzung.
