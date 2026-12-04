@@ -1,0 +1,173 @@
+{
+  "branch": "buch/revier-costa-del-sol-costa-tropical-und-almeria",
+  "source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 2.2, 2.14–2.21, gedruckte S. 26, 33–37, PDF-S. 36, 43–47. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-marina-del-este-und-motril",
+      "sections": [
+        {
+          "title": "La Herradura und Marina del Este",
+          "manuscript": "La Herradura liegt zwischen Cerro Gordo und Punta de la Mona. Die NGA beschreibt Sand mit Schlamm und stellenweise Fels; die Reede gilt im Winter als gefährlich. Nordöstlich Punta de la Mona liegt ein geschützter Yachthafen, die im Kapitel gemeinte Marina del Este. Almuñécar steht über der riffgesäumten Punta de San Cristóbal. Mehrere Abwasserleitungen reichen vor die Küste. [@src-nga-pub131-2025, Abschn. 2.14, S. 33]"
+        },
+        {
+          "title": "Motril und Sacratif",
+          "manuscript": "Motril liegt nordöstlich der durch Sedimente wachsenden Punta del Río. Zwei Wellenbrecher schützen den Handelshafen, ein Yachtbecken liegt im Nordwesten. Die Reede östlich des Hafens ist flach und von Brandung gesäumt. Die NGA verzeichnet außerdem ein gefährliches Wrack südöstlich des Westmolenkopfes. Ihre Lotsenposition trägt irrtümlich Ostlänge; auch bei Sacratif erscheint eine unplausible Ostlänge. Beide werden hier nicht als Kartenposition übernommen. Die Warnung vor Untiefen südöstlich Sacratifs bleibt vom Koordinatenfehler unabhängig. [@src-nga-pub131-2025, Abschn. 2.15–2.16, S. 34–35]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-adra-und-almerimar",
+      "sections": [
+        {
+          "title": "Adra",
+          "manuscript": "Adra wird durch zwei Schüttsteinwellenbrecher und innere Molen geschützt. Torre de los Perdigones hebt sich als kegelstumpfförmige, zweifarbige Landmarke von anderen Türmen ab. Die NGA warnt vor häufig wechselnden Tiefen durch Versandung und verlangt Ortskenntnis für die Einfahrt. Auch der äußere Ankerplatz ist bei auflandigem Wind gefährlich. Die Böschung der Schüttsteinköpfe reicht unter Wasser über die sichtbaren Molen hinaus. [@src-nga-pub131-2025, Abschn. 2.18, S. 35]"
+        },
+        {
+          "title": "Almerimar und die flache Küste",
+          "manuscript": "Östlich Adras beginnt die niedrige Ebene Campo de Dalías. Ihre scheinbare Verschmelzung mit dem Horizont vor höherem Hinterland kann die Entfernungsschätzung täuschen. Almerimar ist ein durch Wellenbrecher geschützter großer Yachthafen. Bei Punta de los Baños liegt das Riff Bajo Culo de Perros; bei Punta de las Entinas setzen sich Untiefen nach Süden und Südosten fort. Die NGA verzeichnet dort auch ein gefährliches Wrack. Eine unauffällige Küstenlinie ist hier kein Hinweis auf freies Wasser. [@src-nga-pub131-2025, Abschn. 2.19, S. 35–36]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-almeria",
+      "sections": [
+        {
+          "title": "Golf und Ansteuerungsbild",
+          "manuscript": "Der Golf von Almería liegt zwischen Punta Elena und Cap de Gata. Sein westliches Ufer ist klippig, das östliche niedrig und flach. Die Sierra de Gádor prägt das Hinterland. Roquetas de Mar und Aguadulce besitzen eigene Kleinfahrzeuganlagen. Die NGA nennt Kabel sowie küstennahe Aquakulturflächen. Die allgemeine Aussage über die zugänglichen Golfufer darf nicht auf diese belegten oder gesperrten Flächen übertragen werden. [@src-nga-pub131-2025, Abschn. 2.20, S. 36]"
+        },
+        {
+          "title": "Almería: Hafen und Quellenfehler",
+          "manuscript": "Almería liegt am Golfscheitel hinter einem langen Schutzdamm. Die Alcazaba und ein benachbartes Denkmal bilden auffällige Landmarken. Östlich liegt die sedimentgeprägte Andarax-Mündung; die NGA warnt vor dem Passieren nördlich der dort beschriebenen Fahrwasserbegrenzung. Ein abgesetzter Wellenbrecher liegt südwestlich des Handelshafens. Die abgedruckte Lotsenposition passt geografisch zu Sacratif statt Almería und wird nicht übernommen. Die heutige Lotsenübernahme und Hafenzuweisung bleiben amtlich zu bestätigen. [@src-nga-pub131-2025, Abschn. 2.21, S. 36–37]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-isla-de-alboran",
+      "sections": [
+        {
+          "title": "Insel, Felsgürtel und Reede",
+          "manuscript": "Alborán ist flach, rötlich und von unter Wasser liegenden Felsen gesäumt. Nordöstlich liegt das kleine Islote de la Nube. Die NGA nennt in mehreren Richtungen weniger als 11 m innerhalb von 0,2 sm zur Insel. Der nur vorübergehend nutzbare Ankerplatz östlich des Feuers bietet etwas Schutz gegen West und Nordwest; zugleich meldet die Quelle dort mehrere unmarkierte Kabel. Eine Ansteuerung ist deshalb nicht aus der scheinbar einfachen Inselgestalt abzuleiten. [@src-nga-pub131-2025, Abschn. 2.2, S. 26]"
+        },
+        {
+          "title": "Meeresschutz und Fischereigebiet",
+          "manuscript": "Die NGA unterscheidet einen Fischereischutzraum und ein engeres Meeresschutzgebiet. Die amtliche spanische Veröffentlichung führt Alborán weiterhin als Reserva Marina. Die Fischereiregeln werden 2025 geändert; damit kann die Übersicht von Juli 2025 nicht als vollständiger heutiger Regelstand gelten. [@src-boe-alboran-west]\n\nDie örtlichen Schutzgrenzen, zulässige Nutzung und jede Erlaubnis zum Aufenthalt sind vor einem Besuch anhand der geltenden amtlichen Unterlagen zu klären. Die Reedenbeschreibung aus der NGA stellt weder eine Landgangs- noch eine Ankererlaubnis dar. [@src-nga-pub131-2025, Abschn. 2.2, S. 26]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-boe-alboran-west",
+      "type": "webpage",
+      "title": "Real Decreto 933/2025: modificación de la reserva marina y de pesca de Alborán",
+      "author": [
+        {
+          "literal": "Gobierno de España"
+        }
+      ],
+      "URL": "https://boe.es/buscar/doc.php?id=BOE-A-2025-22606",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Änderung vom 21.10.2025; Abruf 04.12.2026. Keine vollständige Prüfung aller örtlichen Aufenthaltsregeln."
+    }
+  ],
+  "map": {
+    "bbox": [
+      -3.85,
+      35.75,
+      -2.05,
+      36.95
+    ],
+    "places": [
+      {
+        "label": "La Herradura",
+        "lat": 36.733333333333334,
+        "lon": -3.75,
+        "source": "src-nga-pub131-2025",
+        "locator": "2.14, S. 33 / PDF 43"
+      },
+      {
+        "label": "Motril",
+        "lat": 36.75,
+        "lon": -3.5166666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "Hafenüberschrift S. 33 / PDF 43"
+      },
+      {
+        "label": "Adra",
+        "lat": 36.733333333333334,
+        "lon": -3.033333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "2.18, S. 35 / PDF 45"
+      },
+      {
+        "label": "Almerimar",
+        "lat": 36.7,
+        "lon": -2.8,
+        "source": "src-nga-pub131-2025",
+        "locator": "2.19, S. 36 / PDF 46"
+      },
+      {
+        "label": "Almería",
+        "lat": 36.833333333333336,
+        "lon": -2.466666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "2.21, S. 36 / PDF 46"
+      },
+      {
+        "label": "Alborán",
+        "lat": 35.93333333333333,
+        "lon": -3.033333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "2.2, S. 26 / PDF 36"
+      }
+    ],
+    "labels": [
+      {
+        "label": "La Herradura",
+        "lon": -3.75,
+        "lat": 36.733333333333334,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Motril",
+        "lon": -3.5166666666666666,
+        "lat": 36.75,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Adra",
+        "lon": -3.033333333333333,
+        "lat": 36.733333333333334,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Almerimar",
+        "lon": -2.8,
+        "lat": 36.7,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Almería",
+        "lon": -2.466666666666667,
+        "lat": 36.833333333333336,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Alborán",
+        "lon": -3.033333333333333,
+        "lat": 35.93333333333333,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+  },
+  "cover_back": "La Herradura, Motril, Adra und Almería gliedern die Küste vor dem hohen andalusischen Hinterland. Dazwischen liegen steile Vorsprünge und die niedrige Ebene Campo de Dalías. Weiter südlich steht Alborán als flache, rötliche Insel mit vorgelagerten Felsen im offenen Meer.\n\nMarinas und Fischereihäfen liegen neben Handelsanlagen und ausgedehnten offenen Reeden. Die flache Küste bei Almerimar kann vor dem Gebirge weiter entfernt erscheinen, als sie ist. Riffe, Wracks und Versandung begrenzen die Annäherung; bei Flussmündungen kommen veränderliche Ablagerungen hinzu.\n\nDer Schutz der Buchten bleibt windabhängig. La Herradura ist im Winter gefährdet, Adras Außenplatz bei auflandigem Wind unsicher. Alboráns vorübergehende Reede bietet nur begrenzte Deckung und liegt nahe Kabeln. Meeresschutz und Fischereiregeln bestimmen die zulässige Nutzung zusätzlich zur nautischen Eignung."
+}

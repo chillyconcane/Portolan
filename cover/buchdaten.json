@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-costa-del-sol-costa-tropical-und-almeria",
+  "source_commit": "8b9050f8b3adcc1c98d93093b06fa4d46f26e31c",
+  "title": "Costa Tropical und Almería",
+  "title_short": "Costa Tropical und Almería",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

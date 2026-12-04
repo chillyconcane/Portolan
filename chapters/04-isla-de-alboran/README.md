@@ -1,23 +1,12 @@
 # Kapitel 4 – Isla de Alborán
 
-## Kurzbeschreibung
-
-Die Insel mitten im Alboránmeer, Sperr- und Schutzgebiet.
-
-## Ziel des Kapitels
-
-Isla de Alborán so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Überblick | `revision` |
+| 4.1 | Insel, Felsgürtel und Reede | `revision` |
+| 4.2 | Meeresschutz und Fischereigebiet | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

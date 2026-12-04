@@ -1,23 +1,12 @@
 # Kapitel 3 – Almería
 
-## Kurzbeschreibung
-
-Hafen, Marina und Ansteuerung.
-
-## Ziel des Kapitels
-
-Almería so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
+| 3.1 | Golf und Ansteuerungsbild | `revision` |
+| 3.2 | Almería: Hafen und Quellenfehler | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

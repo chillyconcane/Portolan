@@ -1,0 +1,84 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "La Herradura",
+      "point": {
+        "lat": 36.733333333333334,
+        "lon": -3.75
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "2.14, S. 33 / PDF 43"
+    },
+    {
+      "label": "Motril",
+      "point": {
+        "lat": 36.75,
+        "lon": -3.5166666666666666
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "Hafenüberschrift S. 33 / PDF 43"
+    },
+    {
+      "label": "Adra",
+      "point": {
+        "lat": 36.733333333333334,
+        "lon": -3.033333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "2.18, S. 35 / PDF 45"
+    },
+    {
+      "label": "Almerimar",
+      "point": {
+        "lat": 36.7,
+        "lon": -2.8
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "2.19, S. 36 / PDF 46"
+    },
+    {
+      "label": "Almería",
+      "point": {
+        "lat": 36.833333333333336,
+        "lon": -2.466666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "2.21, S. 36 / PDF 46"
+    },
+    {
+      "label": "Alborán",
+      "point": {
+        "lat": 35.93333333333333,
+        "lon": -3.033333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "2.2, S. 26 / PDF 36"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+  "sources": [
+    {
+      "id": "src-boe-alboran-west",
+      "type": "webpage",
+      "title": "Real Decreto 933/2025: modificación de la reserva marina y de pesca de Alborán",
+      "author": [
+        {
+          "literal": "Gobierno de España"
+        }
+      ],
+      "URL": "https://boe.es/buscar/doc.php?id=BOE-A-2025-22606",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Änderung vom 21.10.2025; Abruf 04.12.2026. Keine vollständige Prüfung aller örtlichen Aufenthaltsregeln."
+    }
+  ],
+  "primary_nautical_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 2.2, 2.14–2.21, gedruckte S. 26, 33–37, PDF-S. 36, 43–47. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln."
+}
