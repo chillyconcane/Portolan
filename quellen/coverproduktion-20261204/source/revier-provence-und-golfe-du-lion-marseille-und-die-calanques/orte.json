@@ -1,0 +1,96 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Marseille",
+      "point": {
+        "lat": 43.31666666666667,
+        "lon": 5.366666666666666
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.27, S. 170 / PDF 179"
+    },
+    {
+      "label": "Île d’If",
+      "point": {
+        "lat": 43.28333333333333,
+        "lon": 5.333333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.25, S. 170 / PDF 179"
+    },
+    {
+      "label": "Pomègues",
+      "point": {
+        "lat": 43.266666666666666,
+        "lon": 5.3
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.26, S. 170 / PDF 179"
+    },
+    {
+      "label": "Riou",
+      "point": {
+        "lat": 43.166666666666664,
+        "lon": 5.383333333333334
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.28, S. 178 / PDF 187"
+    },
+    {
+      "label": "Cassis",
+      "point": {
+        "lat": 43.21666666666667,
+        "lon": 5.533333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.29, S. 178 / PDF 187"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+  "sources": [
+    {
+      "id": "src-calanques-west",
+      "type": "webpage",
+      "title": "Navigation et mouillage",
+      "author": [
+        {
+          "literal": "Parc national des Calanques"
+        }
+      ],
+      "URL": "https://calanques-parcnational.fr/navigation-et-mouillage",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    },
+    {
+      "id": "src-portmiou-west",
+      "type": "webpage",
+      "title": "Informations – Calanque de Port-Miou",
+      "author": [
+        {
+          "literal": "Port-Miou"
+        }
+      ],
+      "URL": "https://portmiou.com/informations/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    }
+  ],
+  "primary_nautical_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.25–9.29, gedruckte S. 169–178, PDF-S. 178–187. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln."
+}

@@ -85,32 +85,44 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: 'Marseille: getrennte Hafenräume'
       path: chapters/01-marseille/sections/01-ueberblick.md
+    - id: sec-01-02-endoume-und-aeussere-reeden
+      title: Endoume und äußere Reeden
+      path: chapters/01-marseille/sections/02-endoume-und-aeussere-reeden.md
   - id: ch-02-die-frioul-inseln
     title: Die Frioul-Inseln
     path: chapters/02-die-frioul-inseln
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Pomègues, Ratonneau und Frioul
       path: chapters/02-die-frioul-inseln/sections/01-ueberblick.md
+    - id: sec-02-02-kabel-kuenstliche-riffe-und-aussenliegen
+      title: Kabel, künstliche Riffe und Außenliegen
+      path: chapters/02-die-frioul-inseln/sections/02-kabel-kuenstliche-riffe-und-aussenliegen.md
   - id: ch-03-die-calanques-und-die-ile-de-riou
     title: Die Calanques und die Île de Riou
     path: chapters/03-die-calanques-und-die-ile-de-riou
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Riou und die Inselkette
       path: chapters/03-die-calanques-und-die-ile-de-riou/sections/01-ueberblick.md
+    - id: sec-03-02-calanques-nutzungszonen
+      title: 'Calanques: Nutzungszonen'
+      path: chapters/03-die-calanques-und-die-ile-de-riou/sections/02-calanques-nutzungszonen.md
   - id: ch-04-cassis
     title: Cassis
     path: chapters/04-cassis
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Cassis und die offene Reede
       path: chapters/04-cassis/sections/01-ueberblick.md
+    - id: sec-04-02-port-miou-und-heutige-liegenutzung
+      title: Port-Miou und heutige Liegenutzung
+      path: chapters/04-cassis/sections/02-port-miou-und-heutige-liegenutzung.md
 public:
   show: true
 style:
@@ -131,3 +143,7 @@ style:
 ai_disclosure:
   mode: functions
   placement: imprint
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

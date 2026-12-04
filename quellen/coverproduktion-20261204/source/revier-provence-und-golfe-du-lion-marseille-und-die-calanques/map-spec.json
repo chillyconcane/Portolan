@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    5.15,
+    43.04,
+    5.65,
+    43.43
+  ],
+  "places": [
+    {
+      "label": "Marseille",
+      "lat": 43.31666666666667,
+      "lon": 5.366666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.27, S. 170 / PDF 179"
+    },
+    {
+      "label": "Île d’If",
+      "lat": 43.28333333333333,
+      "lon": 5.333333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.25, S. 170 / PDF 179"
+    },
+    {
+      "label": "Pomègues",
+      "lat": 43.266666666666666,
+      "lon": 5.3,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.26, S. 170 / PDF 179"
+    },
+    {
+      "label": "Riou",
+      "lat": 43.166666666666664,
+      "lon": 5.383333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.28, S. 178 / PDF 187"
+    },
+    {
+      "label": "Cassis",
+      "lat": 43.21666666666667,
+      "lon": 5.533333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.29, S. 178 / PDF 187"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Marseille",
+      "lon": 5.366666666666666,
+      "lat": 43.31666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Île d’If",
+      "lon": 5.333333333333333,
+      "lat": 43.28333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Pomègues",
+      "lon": 5.3,
+      "lat": 43.266666666666666,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Riou",
+      "lon": 5.383333333333334,
+      "lat": 43.166666666666664,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Cassis",
+      "lon": 5.533333333333333,
+      "lat": 43.21666666666667,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+}

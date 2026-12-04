@@ -1,0 +1,181 @@
+{
+  "branch": "buch/revier-provence-und-golfe-du-lion-marseille-und-die-calanques",
+  "source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.25–9.29, gedruckte S. 169–178, PDF-S. 178–187. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-marseille",
+      "sections": [
+        {
+          "title": "Marseille: getrennte Hafenräume",
+          "manuscript": "Marseille liegt hinter einem langen System abgesetzter Wellenbrecher. Der Vieux Port ist vom ausgedehnten Handelshafen mit Fähr-, Container-, Kreuzfahrt- und Werftbecken zu unterscheiden. Südliche Ansteuerungen führen zwischen Château d’If und den Gefahren westlich Endoumes; die nördlich Ratonneaus beschriebene Außenroute ist tief. Notre-Dame de la Garde bildet die auffällige Stadtlandmarke. Mistral beeinträchtigt den Hafenbetrieb besonders zwischen Oktober und April; gute Sicht bei Nordwest ist kein Hinweis auf geringe Windlast. [@src-nga-pub131-2025, Abschn. 9.25–9.27, S. 169–171]"
+        },
+        {
+          "title": "Endoume und äußere Reeden",
+          "manuscript": "Banc du Sourdaras besitzt 1,6 m, weitere Felsstellen liegen westlich Endoumes. Die NGA rät von der offenen Rade de Marseille ab: Westwind trifft sie unmittelbar, winterlicher Ostwind bringt kräftige Böen. Rade d’Endoume bietet bei gutem Wetter 21 bis 26 m für größere und 11 bis 13 m für kleinere Fahrzeuge zwischen zwei Ankerverbotsgebieten. Sand und Seegras wechseln mit Felsstellen. Kabel, Wracks und möglicherweise nicht mehr gebaggerte Handelsbecken verlangen aktuelle Hafenanweisung statt einer Tiefengarantie aus der Ausgabe. [@src-nga-pub131-2025, Abschn. 9.25, 9.27, S. 170, 177–178]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-die-frioul-inseln",
+      "sections": [
+        {
+          "title": "Pomègues, Ratonneau und Frioul",
+          "manuscript": "Pomègues ist hoch, kahl und steil, Ratonneaus Ufer sind durch Buchten gegliedert. Ein Damm verbindet beide. Port du Frioul liegt östlich dieses Damms zwischen den Inseln und dient vorwiegend Yachten. Östlich des Wellenbrecheransatzes liegt eine markierte Untiefe mit 2,5 m. Der kleine Port de Pomègues liegt dagegen in einer Verbotsfläche. Die Namen dürfen nicht als zwei gleichartig zugängliche Marinas behandelt werden. [@src-nga-pub131-2025, Abschn. 9.26, S. 170]"
+        },
+        {
+          "title": "Kabel, künstliche Riffe und Außenliegen",
+          "manuscript": "Zwischen Inseln und Endoume liegen Kabel und Leitungen mit Ankerverbot. Südöstlich Ratonneaus verzeichnet die NGA unkartierte künstliche Riffe; Tiefen können dort bis 7 m geringer als kartiert sein. Westlich des Verbindungsdamms bietet Grand-Soufre vorübergehenden Nordwindschutz auf 20 m. Die aktuelle Nationalparkseite beschränkt in Cambara und Sanlafond bestimmte Liegezonen auf Fahrzeuge unter 10 m. Eine Buchtform oder NGA-Ankertiefe hebt diese örtlichen Regeln nicht auf. [@src-calanques-west] [@src-nga-pub131-2025, Abschn. 9.26–9.27, S. 170, 177]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-die-calanques-und-die-ile-de-riou",
+      "sections": [
+        {
+          "title": "Riou und die Inselkette",
+          "manuscript": "Zwischen Cap Croisette und Riou liegen Jarre, Calseraigne und weitere Felsen. Südöstlich Jarres nennt die NGA 2,5 m, südlich Calseraigne 3,3 m. Riou ist kahl und steigt zu einem scharfen, weithin sichtbaren Gipfel auf. Nordöstlich Riou bis Calseraigne liegt ein Anker-, Fischerei- und Baggerverbotsgebiet mit schwimmenden und versenkten Hindernissen. Plateau des Chèvres vor der Festlandküste besteht aus Fels und Seegras mit mindestens 6,7 m. [@src-nga-pub131-2025, Abschn. 9.28–9.29, S. 178]"
+        },
+        {
+          "title": "Calanques: Nutzungszonen",
+          "manuscript": "Die Nationalparkverwaltung nennt im Abrufstand 04.12.2026 5 kn innerhalb des 300-m-Küstenstreifens und ein Verbot, auf Posidonia oder koralligenen Riffen zu ankern. In Port-Pin und En-Vau sind Ankern und Treibenlassen verboten. Fahrzeuge über 20 m dürfen Port-Miou, Port-Pin und En-Vau nicht befahren. Vor Riou müssen Fahrzeuge unter 24 m die für sie ausgewiesene Ankerzone benutzen. Gelbe Betonnungsbojen sind keine Mooringbojen. Diese Regeln sind vom allgemeinen Windschutz einer Calanque zu trennen. [@src-calanques-west]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-cassis",
+      "sections": [
+        {
+          "title": "Cassis und die offene Reede",
+          "manuscript": "Cassis liegt am Scheitel seiner Bucht unter einem auffälligen Kastell. Die NGA beschreibt einen durch Mole geschützten Yacht- und Kleinfahrzeughafen. Außen liegen 10 bis 12 m über Sand und Seegras mit gutem Halt; starker Südwind hebt jedoch schwere See. Port-Miou ist ein eigener schmaler Einschnitt westlich der Bucht. Die NGA beschreibt dort 6 bis 7 m und guten Wetterschutz, nennt zugleich die seewärtige Rohrleitung und ein Ankerverbotsgebiet. [@src-nga-pub131-2025, Abschn. 9.29, S. 178]"
+        },
+        {
+          "title": "Port-Miou und heutige Liegenutzung",
+          "manuscript": "Die Betreiberinformation von Port-Miou untersagt das Ankern in der gesamten Calanque seit 2004 und verweist auf Mooringbojen im äußeren Bereich. Die Nationalparkseite verlangt für Fahrzeuge unter 24 m in der Bucht von Cassis die ausgewiesenen Ankerflächen und ermöglicht die Reservierung von Port-Miou-Bojen über die Capitainerie. Stand ist der Abruf 04.12.2026; die NGA-Aussage zum Wetterschutz ist keine Freigabe zum freien Ankern. [@src-portmiou-west] [@src-calanques-west]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-calanques-west",
+      "type": "webpage",
+      "title": "Navigation et mouillage",
+      "author": [
+        {
+          "literal": "Parc national des Calanques"
+        }
+      ],
+      "URL": "https://calanques-parcnational.fr/navigation-et-mouillage",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    },
+    {
+      "id": "src-portmiou-west",
+      "type": "webpage",
+      "title": "Informations – Calanque de Port-Miou",
+      "author": [
+        {
+          "literal": "Port-Miou"
+        }
+      ],
+      "URL": "https://portmiou.com/informations/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    }
+  ],
+  "map": {
+    "bbox": [
+      5.15,
+      43.04,
+      5.65,
+      43.43
+    ],
+    "places": [
+      {
+        "label": "Marseille",
+        "lat": 43.31666666666667,
+        "lon": 5.366666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.27, S. 170 / PDF 179"
+      },
+      {
+        "label": "Île d’If",
+        "lat": 43.28333333333333,
+        "lon": 5.333333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.25, S. 170 / PDF 179"
+      },
+      {
+        "label": "Pomègues",
+        "lat": 43.266666666666666,
+        "lon": 5.3,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.26, S. 170 / PDF 179"
+      },
+      {
+        "label": "Riou",
+        "lat": 43.166666666666664,
+        "lon": 5.383333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.28, S. 178 / PDF 187"
+      },
+      {
+        "label": "Cassis",
+        "lat": 43.21666666666667,
+        "lon": 5.533333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.29, S. 178 / PDF 187"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Marseille",
+        "lon": 5.366666666666666,
+        "lat": 43.31666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Île d’If",
+        "lon": 5.333333333333333,
+        "lat": 43.28333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Pomègues",
+        "lon": 5.3,
+        "lat": 43.266666666666666,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Riou",
+        "lon": 5.383333333333334,
+        "lat": 43.166666666666664,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Cassis",
+        "lon": 5.533333333333333,
+        "lat": 43.21666666666667,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+  },
+  "cover_back": "Marseille liegt am Ostufer seines großen Golfs, gegenüber den Inseln If, Pomègues und Ratonneau. Südlich folgen Cap Croisette, Riou und die eingeschnittene Calanques-Küste bis Cassis. Hohe kahle Felsen, einzelne Inseln und geschützte Hafenbecken stehen hier in engem räumlichem Zusammenhang.\n\nDer Vieux Port ist vom ausgedehnten Handels- und Fährhafen zu unterscheiden. Frioul liegt zwischen zwei durch einen Damm verbundenen Inseln; Port-Miou bildet einen schmalen Einschnitt westlich Cassis. Zwischen diesen Liegeräumen liegen Felsbänke, Kabel, künstliche Riffe und ausdrücklich gesperrte Wasserflächen.\n\nMistral, offene südliche See und örtliche Fallböen wirken je nach Küstenlage verschieden. Guter natürlicher Schutz erlaubt dennoch nicht überall freies Ankern. Die Nationalparkzonen trennen Moorings, ausgewiesene Ankerbereiche und gesperrte Calanques; Seegras und koralligene Riffe bleiben von der Ankernutzung ausgenommen."
+}

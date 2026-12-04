@@ -1,23 +1,12 @@
 # Kapitel 2 – Die Frioul-Inseln
 
-## Kurzbeschreibung
-
-Hafen Frioul, Ankerplätze, Château d’If.
-
-## Ziel des Kapitels
-
-Die Frioul-Inseln so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `revision` |
+| 2.1 | Pomègues, Ratonneau und Frioul | `revision` |
+| 2.2 | Kabel, künstliche Riffe und Außenliegen | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

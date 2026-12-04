@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-provence-und-golfe-du-lion-marseille-und-die-calanques",
+    "branch": "buch/revier-provence-und-golfe-du-lion-marseille-und-die-calanques",
+    "sha": "090f6daee79374923dd6d58ba1be3744aa232f75",
+    "library": {
+      "title_short": "Marseille und die Calanques",
+      "title": "Marseille und die Calanques"
+    },
+    "manuscript_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.25–9.29, gedruckte S. 169–178, PDF-S. 178–187. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]
