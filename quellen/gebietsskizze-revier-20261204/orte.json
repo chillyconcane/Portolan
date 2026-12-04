@@ -1,0 +1,168 @@
+{
+  "license": "ODbL-1.0",
+  "places": [
+    {
+      "label": "Taranto",
+      "osm": {
+        "type": "node",
+        "id": 68528603,
+        "lat": 40.4712427,
+        "lon": 17.2432278,
+        "tags": {
+          "capital": "6",
+          "gfoss_id": "6235",
+          "name": "Taranto",
+          "name:ar": "تارانتو",
+          "name:ast": "Tarento",
+          "name:be": "Таранта",
+          "name:ca": "Tàrent",
+          "name:de": "Tarent",
+          "name:el": "Τάραντας",
+          "name:en": "Taranto",
+          "name:es": "Tarento",
+          "name:fa": "تارانتو",
+          "name:fi": "Taranto",
+          "name:fr": "Tarente",
+          "name:it": "Taranto",
+          "name:ko": "타란토",
+          "name:la": "Tarentum",
+          "name:mk": "Таранто",
+          "name:ml": "ടാറൻ്റോ",
+          "name:nl": "Tarente",
+          "name:pl": "Tarent",
+          "name:pt": "Tarento",
+          "name:ru": "Таранто",
+          "name:sk": "Tarent",
+          "name:sr": "Таранто",
+          "name:uk": "Таранто",
+          "name:ur": "تارانتو",
+          "name:zh": "塔兰托",
+          "place": "city",
+          "population": "201100",
+          "source": "geodati.gfoss.it",
+          "wikidata": "Q13498",
+          "wikipedia": "it:Taranto"
+        }
+      },
+      "source": "Overpass, Datenstand 2026-12-03; Ursprungsknoten und Tags erhalten (bestehende Abrufe 12:31:48/12:34:51 UTC)"
+    },
+    {
+      "label": "Gallipoli",
+      "osm": {
+        "type": "node",
+        "id": 68529693,
+        "lat": 40.0546937,
+        "lon": 17.975785,
+        "tags": {
+          "gfoss_id": "6288",
+          "name": "Gallipoli",
+          "name:el": "Καλλίπολη",
+          "place": "town",
+          "population": "20724",
+          "source": "geodati.gfoss.it",
+          "wikidata": "Q52143"
+        }
+      },
+      "source": "Overpass, Datenstand 2026-12-03; Ursprungsknoten und Tags erhalten (bestehende Abrufe 12:31:48/12:34:51 UTC)"
+    },
+    {
+      "label": "Santa Maria di Leuca",
+      "osm": {
+        "type": "node",
+        "id": 650263497,
+        "lat": 39.7967494,
+        "lon": 18.3544897,
+        "tags": {
+          "name": "Santa Maria di Leuca",
+          "place": "village"
+        },
+        "response": {
+          "place_id": 55948559,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "node",
+          "osm_id": 650263497,
+          "lat": "39.7967494",
+          "lon": "18.3544897",
+          "category": "place",
+          "type": "village",
+          "place_rank": 19,
+          "importance": 0.4268457730448817,
+          "addresstype": "village",
+          "name": "Santa Maria di Leuca",
+          "display_name": "Santa Maria di Leuca, Castrignano del Capo, Lecce, Puglia, 73053, Italia",
+          "namedetails": {
+            "name": "Santa Maria di Leuca",
+            "name:el": "Λευκά",
+            "alt_name": "Leuca",
+            "loc_name": "Lèviche"
+          },
+          "boundingbox": [
+            "39.7767494",
+            "39.8167494",
+            "18.3344897",
+            "18.3744897"
+          ]
+        }
+      },
+      "source": "Nominatim, Abruf 2026-12-04; kein Datenbank-Zeitstempel"
+    },
+    {
+      "label": "Crotone",
+      "osm": {
+        "type": "node",
+        "id": 67273310,
+        "lat": 39.0806223,
+        "lon": 17.127196,
+        "tags": {
+          "alt_name": "Krotone",
+          "alt_name:ar": "كروتوني",
+          "capital": "6",
+          "gfoss_id": "7957",
+          "name": "Crotone",
+          "name:ar": "كروتوني",
+          "name:el": "Κρότωνας",
+          "name:es": "Crotona",
+          "name:fa": "کروتون",
+          "name:it": "Crotone",
+          "name:ko": "크로토네",
+          "name:lt": "Krotonė",
+          "name:ru": "Кротоне",
+          "name:scn": "Cutroni",
+          "name:uk": "Кротоне",
+          "name:ur": "کروتونے",
+          "name:zh": "克羅托內",
+          "name:zh-Hans": "克罗托内",
+          "old_name": "Cotrone",
+          "place": "city",
+          "population": "62178",
+          "source": "geodati.gfoss.it",
+          "wikidata": "Q6681",
+          "wikipedia": "it:Crotone"
+        }
+      },
+      "source": "Overpass, Datenstand 2026-12-03; Ursprungsknoten und Tags erhalten (bestehende Abrufe 12:31:48/12:34:51 UTC)"
+    },
+    {
+      "label": "Cariati",
+      "osm": {
+        "type": "node",
+        "id": 67274398,
+        "lat": 39.4960395,
+        "lon": 16.9461255,
+        "timestamp": "2026-03-16T22:36:50Z",
+        "version": 7,
+        "changeset": 179974096,
+        "user": "Rick69",
+        "uid": 1220849,
+        "tags": {
+          "gfoss_id": "6510",
+          "name": "Cariati",
+          "place": "village",
+          "population": "8289",
+          "source": "geodati.gfoss.it"
+        }
+      },
+      "source": "OSM API 0.6, Siedlungsknoten über admin_centre/label der Verwaltungsrelation; Abruf 2026-12-04"
+    }
+  ]
+}
