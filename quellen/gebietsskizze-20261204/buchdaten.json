@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/korsika",
+  "source_commit": "dc22604cd7acfad51f5b7fd96c98300f8122b31c",
+  "title": "Korsika und die Straße von Bonifacio",
+  "title_short": "Korsika",
+  "subtitle": "und die Straße von Bonifacio",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
