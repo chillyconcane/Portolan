@@ -1,0 +1,426 @@
+{
+  "source_branch": "buch/italiens-ostkueste",
+  "source_commit": "b5b7e53de9fe2f1a459af95743ed5e008f3dcdf5",
+  "source_chapter_id": "ch-04-gargano-po-delta",
+  "source_chapter_path": "chapters/04-gargano-po-delta",
+  "source_chapter_title": "Vom Gargano bis zum Po-Delta",
+  "target_branch": "buch/test-vom-gargano-bis-zum-po-delta",
+  "series": "ser-test",
+  "base_program_commit": "74363c099145106b82b6ecdc9473c123071cd776",
+  "author": "",
+  "copied_words": 4629,
+  "target_chapters": 9,
+  "target_sections": 38,
+  "mapping": [
+    {
+      "source_section_id": "sec-10-01-vieste-peschici",
+      "source_path": "chapters/04-gargano-po-delta/sections/01-vieste-peschici.md",
+      "source_manuscript_sha256": "7a51caec02fa4a9bd6976de7baa69bf89f06e5394818c4388eddafe703f2e07e",
+      "target_chapter_id": "ch-01-vieste-und-peschici",
+      "sections": [
+        {
+          "id": "sec-01-01-ueberblick",
+          "path": "chapters/01-vieste-und-peschici/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "e87df7ae4e2306de1def04491ab96724edbe0c8ca6a55ffbcbe0dde28b4f13d1",
+          "content_sha256": "8de36460992c8b1d52843ec94a0234ee1ae4b1da1dfe13fed68906c84b54dfa0"
+        },
+        {
+          "id": "sec-01-02-testa-del-gargano-bis-vieste",
+          "path": "chapters/01-vieste-und-peschici/sections/02-testa-del-gargano-bis-vieste.md",
+          "title": "Testa del Gargano bis Vieste",
+          "source_piece_sha256": "b7d7318c7f071714b1d7084f497592a6cc2b322254c940cdd2be13a9f8906756",
+          "content_sha256": "b4fe6ed748a6e9e11786b4b5f493ed1665c6d7c923a47dda003873352e1bcfb8"
+        },
+        {
+          "id": "sec-01-03-vieste",
+          "path": "chapters/01-vieste-und-peschici/sections/03-vieste.md",
+          "title": "Vieste",
+          "source_piece_sha256": "ebb5b73532584f2cc20e814fc32ee042ddc3db772e9edfa14abe36c13fbfc89e",
+          "content_sha256": "07c1d0e28ea5dde528228dbbb1f2afc414b84dec1bbcc9459891620d085354f8"
+        },
+        {
+          "id": "sec-01-04-peschici-und-rodi-garganico",
+          "path": "chapters/01-vieste-und-peschici/sections/04-peschici-und-rodi-garganico.md",
+          "title": "Peschici und Rodi Garganico",
+          "source_piece_sha256": "8ab0184456db7ecebc87631b688185873c458b2b3509b2cb51fb51e35f064c8d",
+          "content_sha256": "e3541ff36015b4ef8c21c69c8833c34e6d241ae488ba29f8259e44817869e7da"
+        },
+        {
+          "id": "sec-01-05-monte-d-elio-und-lago-di-lesina",
+          "path": "chapters/01-vieste-und-peschici/sections/05-monte-d-elio-und-lago-di-lesina.md",
+          "title": "Monte d'Elio und Lago di Lesina",
+          "source_piece_sha256": "f2701881d297f080b70e9d715be952bc81980096b576470daeb1585bd7e9c89b",
+          "content_sha256": "85ee9fa8e25f7d94b8ae3e75229afd354fec603931b68598e0e391ec535c5e94"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-10-02-tremiti",
+      "source_path": "chapters/04-gargano-po-delta/sections/02-tremiti.md",
+      "source_manuscript_sha256": "171aba215b9d1f58df283fe8f1f3244ae9d998c8db087aa5d5c778250e9e7b72",
+      "target_chapter_id": "ch-02-die-tremiti-inseln",
+      "sections": [
+        {
+          "id": "sec-02-01-isole-tremiti",
+          "path": "chapters/02-die-tremiti-inseln/sections/01-isole-tremiti.md",
+          "title": "Isole Tremiti",
+          "source_piece_sha256": "8eb7f8119257ae580fa894673f53fa8d187e53e982ec5f68ee3b3af286b96d77",
+          "content_sha256": "d930e81c966c048f89852059b305a459b5091db7108ca2a93eb0aab83dae77a5"
+        },
+        {
+          "id": "sec-02-02-pianosa",
+          "path": "chapters/02-die-tremiti-inseln/sections/02-pianosa.md",
+          "title": "Pianosa",
+          "source_piece_sha256": "fd7462eaa53ba7e07483dea3abcdf32268ea96d9fb24e84f8fde13f4d248db0c",
+          "content_sha256": "20d1f7137f33a2b6e057ec7d0b2c569c0386d897c8e66f0972fb999af933c85b"
+        },
+        {
+          "id": "sec-02-03-palagruza",
+          "path": "chapters/02-die-tremiti-inseln/sections/03-palagruza.md",
+          "title": "Palagruža",
+          "source_piece_sha256": "b67e740d9b26c21978b70b6d9639e8bcd754aadb6914ec383d203bc19fa2a846",
+          "content_sha256": "5eecebb53f453aee9b3234783297d8cc61e48af85e9bd8a24e2312e6af8d3a96"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-10-03-termoli-vasto-ortona",
+      "source_path": "chapters/04-gargano-po-delta/sections/03-termoli-vasto-ortona.md",
+      "source_manuscript_sha256": "b7edccbef76656b8a36d0708c9545f5ce030bf927c13b45b5d62ec9c2ec9962a",
+      "target_chapter_id": "ch-03-termoli-vasto-und-ortona",
+      "sections": [
+        {
+          "id": "sec-03-01-fortore-bis-termoli",
+          "path": "chapters/03-termoli-vasto-und-ortona/sections/01-fortore-bis-termoli.md",
+          "title": "Fortore bis Termoli",
+          "source_piece_sha256": "52d0452e03aa3d9f0c132ddac7e8d58b228d54271d65d7301b7ad7e67c6e0c20",
+          "content_sha256": "5e8ccb5f9b22398d2a21b44df23d5a26da96585b31d222fad58db1e28f42a475"
+        },
+        {
+          "id": "sec-03-02-termoli",
+          "path": "chapters/03-termoli-vasto-und-ortona/sections/02-termoli.md",
+          "title": "Termoli",
+          "source_piece_sha256": "f14e83ee0176f355864c6e6c068d9494a8e070ce747e4dfe5afdd6f2f9b3c989",
+          "content_sha256": "1108979abbf60fe01dcc17b8023375ecaf5d02e856f7bb79b42229bf83420fae"
+        },
+        {
+          "id": "sec-03-03-vasto-und-punta-della-penna",
+          "path": "chapters/03-termoli-vasto-und-ortona/sections/03-vasto-und-punta-della-penna.md",
+          "title": "Vasto und Punta della Penna",
+          "source_piece_sha256": "b008d81103d2b9e25d89f163c4c11b92b656cf7c8010283cb71b5edf5b3e7995",
+          "content_sha256": "d99f3855fd11857d22daaeeb0632bc8cd97fa725251082c910363fd318037522"
+        },
+        {
+          "id": "sec-03-04-ortona",
+          "path": "chapters/03-termoli-vasto-und-ortona/sections/04-ortona.md",
+          "title": "Ortona",
+          "source_piece_sha256": "c5c2e226282fb482ee868740e8e7044a5df3c3c0830a0bda97629af3143f39ef",
+          "content_sha256": "0245c3f31277d7df2c373f48cd97440d367cf5e00037c17b3feeb4426ca973ec"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-10-04-pescara",
+      "source_path": "chapters/04-gargano-po-delta/sections/04-pescara.md",
+      "source_manuscript_sha256": "08931534e1e5b5c6f7c65eac82e7ee8820c2f23378e772c514d26c6ccfdfa7f4",
+      "target_chapter_id": "ch-04-pescara",
+      "sections": [
+        {
+          "id": "sec-04-01-pescara",
+          "path": "chapters/04-pescara/sections/01-pescara.md",
+          "title": "Pescara",
+          "source_piece_sha256": "ef7a6e71efc6d55c80175c91e4f434d7fd9b61dd4f48aee1864a83ed01cbe933",
+          "content_sha256": "750bec63ef07e5f6a6b45d6a203abfeb5de623d59e68f1f19af20f694f233380"
+        },
+        {
+          "id": "sec-04-02-silvi-und-torre-di-cerrano",
+          "path": "chapters/04-pescara/sections/02-silvi-und-torre-di-cerrano.md",
+          "title": "Silvi und Torre di Cerrano",
+          "source_piece_sha256": "15b62b4e4b1da7ee10976e777587343171896284e36e7d418156f65563d0ecf2",
+          "content_sha256": "a451ace6408b3989c469a9d29c3852f7a88d14593db8c91cf95edc592ab5217a"
+        },
+        {
+          "id": "sec-04-03-giulianova",
+          "path": "chapters/04-pescara/sections/03-giulianova.md",
+          "title": "Giulianova",
+          "source_piece_sha256": "7eb031285e575243a15bb6615619293063a45b8e5a6cc3d38bb3b26737625b91",
+          "content_sha256": "f872c47c801d5db3836b2556c4014aa99468e48a0969d4c41c905302a730ac89"
+        },
+        {
+          "id": "sec-04-04-tronto",
+          "path": "chapters/04-pescara/sections/04-tronto.md",
+          "title": "Tronto",
+          "source_piece_sha256": "e173da9ad5c1baeac1103b7d205efd664575593a2857474c6d47afa74ac7bd7b",
+          "content_sha256": "8c7602eaf3b624599a2011f15d4ba7e9beeb4b1c87f820ab70f4295bc869538e"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-10-05-san-benedetto-civitanova",
+      "source_path": "chapters/04-gargano-po-delta/sections/05-san-benedetto-civitanova.md",
+      "source_manuscript_sha256": "4299f048282ec7614cc4c9b8a2d52fe4cac1be665ee5946d0bca44514dfb4b92",
+      "target_chapter_id": "ch-05-von-san-benedetto-bis-civitanova",
+      "sections": [
+        {
+          "id": "sec-05-01-ueberblick",
+          "path": "chapters/05-von-san-benedetto-bis-civitanova/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "a46109f94edaeb08020663fda84754d261fb18a84efde5b3b8996db78fead294",
+          "content_sha256": "d0963a1691be78e5d00219418dc348e2ed747089ce20e08f4b1a8eb4373e60e4"
+        },
+        {
+          "id": "sec-05-02-san-benedetto-del-tronto",
+          "path": "chapters/05-von-san-benedetto-bis-civitanova/sections/02-san-benedetto-del-tronto.md",
+          "title": "San Benedetto del Tronto",
+          "source_piece_sha256": "7e40f69b457bade138f1c957e69348322c474c33eb330296682bc646424dbb66",
+          "content_sha256": "0c2b5c1aef840c6ebb3cbf81272c4007539ed8d496c7753ab999b50c32ca922c"
+        },
+        {
+          "id": "sec-05-03-tesino-bis-porto-san-giorgio",
+          "path": "chapters/05-von-san-benedetto-bis-civitanova/sections/03-tesino-bis-porto-san-giorgio.md",
+          "title": "Tesino bis Porto San Giorgio",
+          "source_piece_sha256": "dd52f3890ed547a4f6097793d483b94b9a627c8a52633fca1525e13f04e01367",
+          "content_sha256": "488b94fce0cc89853dc49339535d47ffe2c1c85a8dfac4d5dbf7be5f152a47e9"
+        },
+        {
+          "id": "sec-05-04-civitanova-marche",
+          "path": "chapters/05-von-san-benedetto-bis-civitanova/sections/04-civitanova-marche.md",
+          "title": "Civitanova Marche",
+          "source_piece_sha256": "6ae9adb5b88d36d3d5db51b618cd7f4173a49eb894a6b85bb49af295b427fff1",
+          "content_sha256": "5040584aa267a8c39a1d676353458e2a3593a156861530546ba44a273641d13a"
+        },
+        {
+          "id": "sec-05-05-porto-recanati",
+          "path": "chapters/05-von-san-benedetto-bis-civitanova/sections/05-porto-recanati.md",
+          "title": "Porto Recanati",
+          "source_piece_sha256": "f860010515bf83f94f9c43efbe0184defefa995151339455d421254d608160a8",
+          "content_sha256": "720b1482edaded3c14411043b17f9a1ca437b404673be9e18478368a71c22cdf"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-10-06-ancona",
+      "source_path": "chapters/04-gargano-po-delta/sections/06-ancona.md",
+      "source_manuscript_sha256": "ac53cfb522798f54d834f50dc31cf1c60f1864161a234c3b0ad984c952cebfec",
+      "target_chapter_id": "ch-06-ancona",
+      "sections": [
+        {
+          "id": "sec-06-01-monte-conero-und-numana",
+          "path": "chapters/06-ancona/sections/01-monte-conero-und-numana.md",
+          "title": "Monte Conero und Numana",
+          "source_piece_sha256": "9e9e7b5a2007521b9d84f3901be941e2cbb63126db6479f16a9d7221c4a152aa",
+          "content_sha256": "fe3de7e49c7112773660fb0cfa37fd04094b8f6a9a92df2cb5a5496498d13948"
+        },
+        {
+          "id": "sec-06-02-porto-nuovo",
+          "path": "chapters/06-ancona/sections/02-porto-nuovo.md",
+          "title": "Porto Nuovo",
+          "source_piece_sha256": "93f3e837339d08431ee109637087271b24043bb36c1339d5cbd133683f60db44",
+          "content_sha256": "57c6c18974d48e2ca242228a211ce48c7997cb8dba703e592657142a667cde6c"
+        },
+        {
+          "id": "sec-06-03-porto-di-ancona",
+          "path": "chapters/06-ancona/sections/03-porto-di-ancona.md",
+          "title": "Porto di Ancona",
+          "source_piece_sha256": "1035f78e2553201147a7e9fe7567d8b135ae69a0c8353eb17fba196147a0d587",
+          "content_sha256": "a491faecf2a2dd4324fd995bfc85ce5814f87d490ef24c6b8727c2808ce00a7d"
+        },
+        {
+          "id": "sec-06-04-falconara-marittima",
+          "path": "chapters/06-ancona/sections/04-falconara-marittima.md",
+          "title": "Falconara Marittima",
+          "source_piece_sha256": "2a5ebe7ab8ecbdd0abc6834e33b29168dab6d74609fd8293f795ee5234374faf",
+          "content_sha256": "943a5e6aee74a75faab7c1e98e90566ed33504d230f7b5d20ccb52f1f0cd1f97"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-10-07-fano-pesaro",
+      "source_path": "chapters/04-gargano-po-delta/sections/07-fano-pesaro.md",
+      "source_manuscript_sha256": "9a986c68a77d5c5ef2cddd467740c150cb5e9a0ccd59bcd4570eaae0f911c261",
+      "target_chapter_id": "ch-07-fano-und-pesaro",
+      "sections": [
+        {
+          "id": "sec-07-01-ueberblick",
+          "path": "chapters/07-fano-und-pesaro/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "44be5e0859bf0186c000ce5c9a1170fb609d97674336717908941e505cf16a40",
+          "content_sha256": "ab4a3bb7719e81b68a64ea60f8577adf4b98998b88fba47b8429ef82b4b7294f"
+        },
+        {
+          "id": "sec-07-02-esino-bis-senigallia",
+          "path": "chapters/07-fano-und-pesaro/sections/02-esino-bis-senigallia.md",
+          "title": "Esino bis Senigallia",
+          "source_piece_sha256": "39d06288a49b658aca74c2c8f4a3bf4bc04c1e4df24319bd3c55e2fe8060326d",
+          "content_sha256": "399bea733c4bcb34ac83ad4d397a33b6e4d8dc54b59e2ae53120bc3f1f1d1af1"
+        },
+        {
+          "id": "sec-07-03-fano",
+          "path": "chapters/07-fano-und-pesaro/sections/03-fano.md",
+          "title": "Fano",
+          "source_piece_sha256": "c753b4458b6d02f885302f03edd6a18541e9af488f580326ea6937621fcbd749",
+          "content_sha256": "0d99455547ff8346174666293f080f5dfc315a1be84a16f55e93eff90ccfe145"
+        },
+        {
+          "id": "sec-07-04-pesaro",
+          "path": "chapters/07-fano-und-pesaro/sections/04-pesaro.md",
+          "title": "Pesaro",
+          "source_piece_sha256": "5684297f31c7fddfb39dba40fe16c71ab9adfc0d506e64ad5f34861bd3b04cf4",
+          "content_sha256": "4bada553c8e8738ed5d7e3f15f64f47136bfb94cc40590acdb061615d230b435"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-10-08-rimini-cervia",
+      "source_path": "chapters/04-gargano-po-delta/sections/08-rimini-cervia.md",
+      "source_manuscript_sha256": "77c52ab92fab04d3888758f244be2dabd72fc365536a1876daf5f298cb3ac88a",
+      "target_chapter_id": "ch-08-rimini-und-cervia",
+      "sections": [
+        {
+          "id": "sec-08-01-ueberblick",
+          "path": "chapters/08-rimini-und-cervia/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "c88f65956ccde89424b4e87083de0c5ff8aefb688bbc9b67e7c101278f33d3be",
+          "content_sha256": "e434044095b0ee2e3506473e93b3dea710530167def3b22fc26234883fe50460"
+        },
+        {
+          "id": "sec-08-02-cattolica",
+          "path": "chapters/08-rimini-und-cervia/sections/02-cattolica.md",
+          "title": "Cattolica",
+          "source_piece_sha256": "b0135e694d3367b07f07aead729ddca82875ed3f93573291766084d905d3e3e2",
+          "content_sha256": "90735ff841929ae40756d830b674a294eb933ee890e03dc680a6ef1cd3a61d60"
+        },
+        {
+          "id": "sec-08-03-riccione",
+          "path": "chapters/08-rimini-und-cervia/sections/03-riccione.md",
+          "title": "Riccione",
+          "source_piece_sha256": "e03a50c2a2a37dc1ce438cfbf204075b40543f4e6dbd0e36264d210d1b5b80c5",
+          "content_sha256": "3c6f8c569654075bf72e703436c1a7275f378a339c7f473ca2d062ffd76fa40f"
+        },
+        {
+          "id": "sec-08-04-rimini",
+          "path": "chapters/08-rimini-und-cervia/sections/04-rimini.md",
+          "title": "Rimini",
+          "source_piece_sha256": "0b3b603333d513f2af39e918a4b1450a578ba1060c20c2fdd95253803f7142a9",
+          "content_sha256": "4e6b3fbfd47bbc949e94039d859428b3f984881209b14548182b2423e63d47f3"
+        },
+        {
+          "id": "sec-08-05-bellaria-und-cesenatico",
+          "path": "chapters/08-rimini-und-cervia/sections/05-bellaria-und-cesenatico.md",
+          "title": "Bellaria und Cesenatico",
+          "source_piece_sha256": "042ae62cb2e0e85096dc18ed88e34f2aa127375d43696a0cd924265786f8f7a4",
+          "content_sha256": "76688cd99ab498add306c29f3967558914c3496c6a5267160e78b9f98563d36c"
+        },
+        {
+          "id": "sec-08-06-cervia",
+          "path": "chapters/08-rimini-und-cervia/sections/06-cervia.md",
+          "title": "Cervia",
+          "source_piece_sha256": "9af61c0b47c99d8bbf2b5db4d7b8fd1a09b4a68d0ff3c9e5a1b34fb3ca4dfc99",
+          "content_sha256": "275794020bfda7193dacb06b2170d0d5320fd34df3e4ba23fafb0fa88aeafc76"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-10-09-ravenna-porto-garibaldi",
+      "source_path": "chapters/04-gargano-po-delta/sections/09-ravenna-porto-garibaldi.md",
+      "source_manuscript_sha256": "931c1dbcfdd867a56af272c82d60f9188905f928f28e4287247e52e0f3abe097",
+      "target_chapter_id": "ch-09-ravenna-und-porto-garibaldi",
+      "sections": [
+        {
+          "id": "sec-09-01-cervia-bis-porto-corsini",
+          "path": "chapters/09-ravenna-und-porto-garibaldi/sections/01-cervia-bis-porto-corsini.md",
+          "title": "Cervia bis Porto Corsini",
+          "source_piece_sha256": "1646fb4287d9be12d6eb9dae60fa70e50fa8c1977e4eaec4484b4d39c741a5f9",
+          "content_sha256": "ddb00c09736fada3b4b0cebd2c89932be0cd16155e60adfacad1fc327e40308a"
+        },
+        {
+          "id": "sec-09-02-porto-corsini-ravenna",
+          "path": "chapters/09-ravenna-und-porto-garibaldi/sections/02-porto-corsini-ravenna.md",
+          "title": "Porto Corsini (Ravenna)",
+          "source_piece_sha256": "d1935c6df4f59be31fdcfb41923832be80dce1cc52ad851e2ee02bb5695c9716",
+          "content_sha256": "7b3edc015f04f95e0e951979a067c9e8a4e7c2f145b9d030179dc2ac0c5bf527"
+        },
+        {
+          "id": "sec-09-03-porto-garibaldi",
+          "path": "chapters/09-ravenna-und-porto-garibaldi/sections/03-porto-garibaldi.md",
+          "title": "Porto Garibaldi",
+          "source_piece_sha256": "3034b071a0d7925fe5832f3c8c78e34be89ee8542a99dd76da4d28168255c826",
+          "content_sha256": "788455f3208125d63d5051d0fff2043684e351b2467be8b19fe63074d39f2a10"
+        }
+      ]
+    }
+  ],
+  "unchanged_source_blobs": {
+    "quellen/gebietsskizze-20261204/README.md": {
+      "sha": "1c19c61d323488127b17901cb2162ee61af49dfd",
+      "source_path": "quellen/gebietsskizze-20261204/README.md"
+    },
+    "quellen/gebietsskizze-20261204/bildfreigabe.json": {
+      "sha": "105c6bb805801f82e35cf875ac09c18a78e2f35a",
+      "source_path": "quellen/gebietsskizze-20261204/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-20261204/buchdaten.json": {
+      "sha": "2334da8b950b96c74e6988e8c3fbb45e113d3542",
+      "source_path": "quellen/gebietsskizze-20261204/buchdaten.json"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.png": {
+      "sha": "e1bd379502b471eb3216831d48880d8780227561",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.png"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.svg": {
+      "sha": "2278d959fc02a0994f584feda67b4a390c6dc5b2",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-20261204/kuestenlinien.geojson": {
+      "sha": "68c784e265ed59b96d047bd5c51850d4b93840db",
+      "source_path": "quellen/gebietsskizze-20261204/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-20261204/orte.json": {
+      "sha": "385901480fde269b12c60a8f727a434b2193dfaa",
+      "source_path": "quellen/gebietsskizze-20261204/orte.json"
+    },
+    "quellen/gebietsskizze-band/README.md": {
+      "sha": "baf5c534c8e3ec663943efa8ba702e53007738ce",
+      "source_path": "quellen/gebietsskizze-band/README.md"
+    },
+    "quellen/gebietsskizze-band/bildfreigabe.json": {
+      "sha": "34b60e0e4df58a51f1d53eb220a8a9aaa126158e",
+      "source_path": "quellen/gebietsskizze-band/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-band/gebietsskizze.svg": {
+      "sha": "ff1a437b97508d979629ede1e11292aea0c1eb69",
+      "source_path": "quellen/gebietsskizze-band/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-band/kleinere-orte.overpassql": {
+      "sha": "5b276dc130a1aee4c237ae399c04a7ea59ec5cf9",
+      "source_path": "quellen/gebietsskizze-band/kleinere-orte.overpassql"
+    },
+    "quellen/gebietsskizze-band/kuestenlinien.geojson": {
+      "sha": "68c784e265ed59b96d047bd5c51850d4b93840db",
+      "source_path": "quellen/gebietsskizze-band/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-band/orte.json": {
+      "sha": "385901480fde269b12c60a8f727a434b2193dfaa",
+      "source_path": "quellen/gebietsskizze-band/orte.json"
+    },
+    "quellen/gebietsskizze-band/orte.overpassql": {
+      "sha": "e7ec1959407e3ff84fc77e5ceb2640fc9accb93e",
+      "source_path": "quellen/gebietsskizze-band/orte.overpassql"
+    },
+    "sources/sources.yml": {
+      "sha": "42a51be7d046ab52773e1fa5da67068aa760b9ff",
+      "source_path": "sources/sources.yml"
+    }
+  },
+  "approvals_inherited": false,
+  "public_show": false,
+  "notes": [
+    "Vorhandene Formulierungen und Zahlen werden nicht redaktionell überarbeitet.",
+    "Quell-Unterüberschriften werden als Ziel-Abschnittstitel geführt; verbleibende Überschriften eine Ebene angehoben.",
+    "Quellenabsätze bleiben beim letzten Abschnitt ihres bisherigen Zusammenhangs.",
+    "Alte Kapitel-/Abschnittsnummern und bandübergreifende Verweise sind vor Veröffentlichung zu überarbeiten.",
+    "Beide ersten Überblickskapitel bleiben eigene Testbände; keine stillschweigende Umwandlung in Vorworte.",
+    "Bilder behalten Quelldaten, beginnen hier jedoch als Entwurf. Keine Freigabe wurde übernommen."
+  ]
+}

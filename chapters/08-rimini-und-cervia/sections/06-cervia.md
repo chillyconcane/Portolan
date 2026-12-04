@@ -1,0 +1,34 @@
+---
+id: sec-08-06-cervia
+number: '8.6'
+title: Cervia
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 8.6 Cervia
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Cattolica, Riccione, Rimini, Bellaria, Cesenatico, Cervia.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Cervia (44°16'N, 12°21'E), ein bekannter Badeort am Südende eines großen Pinienwalds, lebt von der Salzgewinnung in den Salzwiesen. Dicht NO der Stadt liegt ein kleiner, flacher Hafen zwischen zwei Molen. Gute Landmarken sind der Glockenturm der Kathedrale, ein großes vierstöckiges Hotel mit Terrasse und ein Hochhaus im Norden; Leuchtfeuer auf einem 16 m hohen Turm an der Südseite des Hafens. Ankern NO des Hafens in passender Tiefe, Schlick, guter Haltegrund. Bei 44°20,3'N, 12°23,0'E liegt ein gefährliches Wrack. Der Hafen hört nach der Vorlage UKW-Kanal 14 und 16 ab (Stand 2011).
+
+[QUELLE PRÜFEN: Marinas in Cattolica, Riccione, Rimini, Cesenatico und Cervia; Betrieb des Sperrwerks Cesenatico]
+
+### Quellen
+
+- NGA, Pub. 131 (2011), 18.24 bis 18.27.

@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/italiens-ostkueste",
+  "source_commit": "0de799dd9707084765706a1e7f72a098b78f9a77",
+  "title": "Italiens Ostküste – Venedig, Apulien und Golf von Tarent",
+  "title_short": "Italiens Ostküste",
+  "subtitle": "Venedig, Apulien und Golf von Tarent",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

@@ -1,0 +1,28 @@
+---
+id: sec-01-02-testa-del-gargano-bis-vieste
+number: '1.2'
+title: Testa del Gargano bis Vieste
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 1.2 Testa del Gargano bis Vieste
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Testa del Gargano, Vieste, Peschici, Rodi Garganico.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Von der Testa del Gargano (siehe 3.7) nach Norden ist die Küste von Felsen gesäumt, mit mehreren auffälligen Türmen. Der Scoglio di Porto Nuovo, ein kleines Inselchen 0,3 sm vor der Küste und 1 sm NNW der Testa del Gargano, ist von Riffen umgeben; weiträumig umfahren.
