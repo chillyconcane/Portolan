@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-costa-del-sol-strasse-von-gibraltar-nordseite",
+  "source_commit": "8293d2565e40c1941920da4205e1c7ef412db48f",
+  "title": "Straße von Gibraltar – Nordseite",
+  "title_short": "Straße von Gibraltar – Nordseite",
+  "subtitle": "Nordseite",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

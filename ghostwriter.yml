@@ -85,32 +85,44 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: 'Trafalgar: Bänke und Küstenbild'
       path: chapters/01-cabo-trafalgar-und-barbate/sections/01-ueberblick.md
+    - id: sec-01-02-barbate-und-die-buchten-bis-bolonia
+      title: Barbate und die Buchten bis Bolonia
+      path: chapters/01-cabo-trafalgar-und-barbate/sections/02-barbate-und-die-buchten-bis-bolonia.md
   - id: ch-02-tarifa
     title: Tarifa
     path: chapters/02-tarifa
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Tarifa und die engste Passage
       path: chapters/02-tarifa/sections/01-ueberblick.md
+    - id: sec-02-02-paloma-und-valdevaqueros
+      title: Paloma und Valdevaqueros
+      path: chapters/02-tarifa/sections/02-paloma-und-valdevaqueros.md
   - id: ch-03-algeciras-und-die-bucht-von-gibraltar
     title: Algeciras und die Bucht von Gibraltar
     path: chapters/03-algeciras-und-die-bucht-von-gibraltar
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Punta Carnero und die offene Bucht
       path: chapters/03-algeciras-und-die-bucht-von-gibraltar/sections/01-ueberblick.md
+    - id: sec-03-02-algeciras-und-die-verkehrsflaechen
+      title: Algeciras und die Verkehrsflächen
+      path: chapters/03-algeciras-und-die-bucht-von-gibraltar/sections/02-algeciras-und-die-verkehrsflaechen.md
   - id: ch-04-gibraltar
     title: Gibraltar
     path: chapters/04-gibraltar
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Felsen und Hafen
       path: chapters/04-gibraltar/sections/01-ueberblick.md
+    - id: sec-04-02-stroemung-und-geregelter-zugang
+      title: Strömung und geregelter Zugang
+      path: chapters/04-gibraltar/sections/02-stroemung-und-geregelter-zugang.md
 public:
   show: true
 style:
@@ -134,3 +146,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
