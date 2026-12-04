@@ -209,7 +209,7 @@ structure:
       title: Schutzgebiete
       path: chapters/06-verkehrstrennung-sperr-und-schutzgebiete/sections/06-schutzgebiete.md
 public:
-  show: false
+  show: true
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
