@@ -1,0 +1,163 @@
+{
+  "source_branch": "buch/tunesien-und-libyen",
+  "source_commit": "2ab7ecff090f55134327b411bf560d92b917154d",
+  "source_chapter_id": "ch-04-golf-von-gabes",
+  "source_chapter_path": "chapters/04-golf-von-gabes",
+  "source_chapter_title": "Golf von Gabès",
+  "target_branch": "buch/revier-tunesien-und-libyen-golf-von-gabes",
+  "series": "ser-revier-tunesien-und-libyen",
+  "base_program_commit": "c889257943e99e25121bc7a28399e99219ad4112",
+  "author": "",
+  "copied_words": 15,
+  "target_chapters": 5,
+  "target_sections": 5,
+  "mapping": [
+    {
+      "source_section_id": "sec-04-01-sfax",
+      "source_path": "chapters/04-golf-von-gabes/sections/01-sfax.md",
+      "source_manuscript_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+      "target_chapter_id": "ch-01-sfax",
+      "sections": [
+        {
+          "id": "sec-01-01-ueberblick",
+          "path": "chapters/01-sfax/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+          "content_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-04-02-kerkennah-inseln",
+      "source_path": "chapters/04-golf-von-gabes/sections/02-kerkennah-inseln.md",
+      "source_manuscript_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+      "target_chapter_id": "ch-02-kerkennah-inseln",
+      "sections": [
+        {
+          "id": "sec-02-01-ueberblick",
+          "path": "chapters/02-kerkennah-inseln/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+          "content_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-04-03-gabes-und-la-skhira",
+      "source_path": "chapters/04-golf-von-gabes/sections/03-gabes-und-la-skhira.md",
+      "source_manuscript_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+      "target_chapter_id": "ch-03-gabes-und-la-skhira",
+      "sections": [
+        {
+          "id": "sec-03-01-ueberblick",
+          "path": "chapters/03-gabes-und-la-skhira/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+          "content_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-04-04-djerba",
+      "source_path": "chapters/04-golf-von-gabes/sections/04-djerba.md",
+      "source_manuscript_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+      "target_chapter_id": "ch-04-djerba",
+      "sections": [
+        {
+          "id": "sec-04-01-ueberblick",
+          "path": "chapters/04-djerba/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+          "content_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-04-05-zarzis-und-ras-ajdir",
+      "source_path": "chapters/04-golf-von-gabes/sections/05-zarzis-und-ras-ajdir.md",
+      "source_manuscript_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+      "target_chapter_id": "ch-05-zarzis-und-ras-ajdir",
+      "sections": [
+        {
+          "id": "sec-05-01-ueberblick",
+          "path": "chapters/05-zarzis-und-ras-ajdir/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+          "content_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56"
+        }
+      ]
+    }
+  ],
+  "unchanged_source_blobs": {
+    "quellen/gebietsskizze-20261204/README.md": {
+      "sha": "358d1cb110a2039931b4844cc8952970c16b507b",
+      "source_path": "quellen/gebietsskizze-20261204/README.md"
+    },
+    "quellen/gebietsskizze-20261204/bildfreigabe.json": {
+      "sha": "bf7db02076f27b680758868bd3709cb7a8c9713f",
+      "source_path": "quellen/gebietsskizze-20261204/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-20261204/buchdaten.json": {
+      "sha": "f6372b3e3c7ed22f6725c27d88b1acbdc1574a40",
+      "source_path": "quellen/gebietsskizze-20261204/buchdaten.json"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.png": {
+      "sha": "22d87b84e9fbfc3cae744337673f43a2815179c1",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.png"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.svg": {
+      "sha": "0280c73d96b13c785f57d6c9915ebb567aab109f",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-20261204/kuestenlinien.geojson": {
+      "sha": "f5d540d34ce42621770bdf66d1b36545dcc39898",
+      "source_path": "quellen/gebietsskizze-20261204/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-20261204/orte.json": {
+      "sha": "34174481341a4fcc75948ef9454d667bfe41d31c",
+      "source_path": "quellen/gebietsskizze-20261204/orte.json"
+    },
+    "quellen/gebietsskizze-band/README.md": {
+      "sha": "855f692d354b40410ca66820a2aa08495923e118",
+      "source_path": "quellen/gebietsskizze-band/README.md"
+    },
+    "quellen/gebietsskizze-band/bildfreigabe.json": {
+      "sha": "de013ce12e6c7ae59103b667554bb574e4460872",
+      "source_path": "quellen/gebietsskizze-band/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-band/gebietsskizze.svg": {
+      "sha": "9cb3ce2586795a399627ed0c6bb73b65a4aa6b7f",
+      "source_path": "quellen/gebietsskizze-band/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-band/kleinere-orte.overpassql": {
+      "sha": "5b276dc130a1aee4c237ae399c04a7ea59ec5cf9",
+      "source_path": "quellen/gebietsskizze-band/kleinere-orte.overpassql"
+    },
+    "quellen/gebietsskizze-band/kuestenlinien.geojson": {
+      "sha": "f5d540d34ce42621770bdf66d1b36545dcc39898",
+      "source_path": "quellen/gebietsskizze-band/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-band/orte.json": {
+      "sha": "34174481341a4fcc75948ef9454d667bfe41d31c",
+      "source_path": "quellen/gebietsskizze-band/orte.json"
+    },
+    "quellen/gebietsskizze-band/orte.overpassql": {
+      "sha": "e7ec1959407e3ff84fc77e5ceb2640fc9accb93e",
+      "source_path": "quellen/gebietsskizze-band/orte.overpassql"
+    },
+    "sources/sources.yml": {
+      "sha": "b6038e3316147337089e0d091b4095003ec09ac2",
+      "source_path": "sources/sources.yml"
+    }
+  },
+  "approvals_inherited": false,
+  "public_show": false,
+  "notes": [
+    "Vorhandene Formulierungen und Zahlen werden nicht redaktionell überarbeitet.",
+    "Quell-Unterüberschriften werden als Ziel-Abschnittstitel geführt; verbleibende Überschriften eine Ebene angehoben.",
+    "Quellenabsätze bleiben beim letzten Abschnitt ihres bisherigen Zusammenhangs.",
+    "Alte Kapitel-/Abschnittsnummern und bandübergreifende Verweise sind vor Veröffentlichung zu überarbeiten.",
+    "Überblickskapitel bleiben eigene Grundlagenbände; keine stillschweigende Umwandlung in Vorworte.",
+    "Bilder behalten Quelldaten, beginnen hier jedoch als Entwurf. Keine Freigabe wurde übernommen."
+  ]
+}
