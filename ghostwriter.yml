@@ -209,7 +209,7 @@ structure:
       title: Löschflugzeuge
       path: chapters/06-sperr-und-schutzgebiete/sections/09-loeschflugzeuge.md
 public:
-  show: false
+  show: true
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
