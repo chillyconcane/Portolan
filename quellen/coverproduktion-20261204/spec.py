@@ -1,0 +1,1 @@
+SPECS={'test-golf-von-venedig': ((11.85, 44.75, 13.35, 45.9), [('Porto Viro', 45.025, 12.225), ('Chioggia', 45.22, 12.28), ('Venezia', 45.44, 12.34), ('Caorle', 45.6, 12.89), ('Lignano Sabbiadoro', 45.69, 13.14)])}
