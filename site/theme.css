@@ -20,7 +20,7 @@ main{padding:0 1.5rem}.eyebrow{font:500 .8rem/1.5 var(--font-ui);text-transform:
 .editorial{display:grid;grid-template-columns:1fr 1.5fr;gap:4rem}.editorial p{max-width:var(--measure)}.notice{border-left:3px solid var(--contrast);background:var(--soft);padding:1rem 1.4rem;font-size:.95rem}.swatches{display:flex;gap:1rem;flex-wrap:wrap}.swatch{flex:1;min-width:9rem;font:.85rem/1.6 var(--font-ui)}.swatch i{display:block;height:4rem;margin-bottom:.6rem;background:var(--sample);border:1px solid var(--line)}.foot{max-width:76rem;padding:1.4rem 1.5rem;font-size:.8rem}.reading article{max-width:39rem}
 @media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:3rem;gap:1rem}.hero figure{margin:0 -1rem}.editorial{grid-template-columns:1fr;gap:1rem}.top nav a{margin:0 1rem 0 0}.chapter{padding:2rem 0}.hero h1{font-size:3.8rem}}
 /* Native GhostWriter-Seiten: Bibliothek, Reihen, Buch und Lesen. Variante A: Ultramarin und Leinen. */
-:root{--card:#fff;--stripbg:#e9edf8;--volborder:1px solid #c9d0e6;--card-border:1px solid var(--line)}
+:root{--card:#eef1f9;--stripbg:#e1e6f3;--volborder:1px solid #c3cae2;--card-border:1px solid var(--line)}
 header.hero{display:block;max-width:none;padding:4rem 0 2rem}header.hero h1{font-size:clamp(3rem,7vw,5.6rem);font-style:italic;margin:0 0 .6rem}header.hero .lead{max-width:36rem;font-size:1.2rem}
 main>section>h2{border-top:1px solid var(--line);padding-top:1.6rem}
 .shelf-series{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,24rem),1fr));gap:1.5rem;margin:2rem 0}
