@@ -1,1 +1,50 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:08+00:00'
+  by: chillyconcane
+  commit: 5ffa27e550cb37c16a4b901fcb1d337947dd83af
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:08+00:00'
+  by: chillyconcane
+  commit: 5ffa27e550cb37c16a4b901fcb1d337947dd83af
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-02-vinaros
+  action: granted
+  at: '2026-12-04T21:38:08+00:00'
+  by: chillyconcane
+  commit: 5ffa27e550cb37c16a4b901fcb1d337947dd83af
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:08+00:00'
+  by: chillyconcane
+  commit: 5ffa27e550cb37c16a4b901fcb1d337947dd83af
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-02-la-rapita-und-die-aeussere-deltakueste
+  action: granted
+  at: '2026-12-04T21:38:08+00:00'
+  by: chillyconcane
+  commit: 5ffa27e550cb37c16a4b901fcb1d337947dd83af
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:08+00:00'
+  by: chillyconcane
+  commit: 5ffa27e550cb37c16a4b901fcb1d337947dd83af
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-04-02-sant-jordi-bis-salou
+  action: granted
+  at: '2026-12-04T21:38:08+00:00'
+  by: chillyconcane
+  commit: 5ffa27e550cb37c16a4b901fcb1d337947dd83af
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'

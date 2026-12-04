@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-spaniens-ostkueste-costa-del-azahar-und-ebrodelta",
+  "source_commit": "5ffa27e550cb37c16a4b901fcb1d337947dd83af",
+  "title": "Costa del Azahar und Ebrodelta",
+  "title_short": "Costa del Azahar und Ebrodelta",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

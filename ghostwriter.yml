@@ -85,7 +85,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Benicàssim und Orpesa
       path: chapters/01-oropesa-und-benicassim/sections/01-ueberblick.md
   - id: ch-02-peniscola-und-vinaros
     title: Peníscola und Vinaròs
@@ -93,24 +93,33 @@ structure:
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Peníscola und Benicarló
       path: chapters/02-peniscola-und-vinaros/sections/01-ueberblick.md
+    - id: sec-02-02-vinaros
+      title: Vinaròs
+      path: chapters/02-peniscola-und-vinaros/sections/02-vinaros.md
   - id: ch-03-ebrodelta-und-sant-carles-de-la-rapita
     title: Ebrodelta und Sant Carles de la Ràpita
     path: chapters/03-ebrodelta-und-sant-carles-de-la-rapita
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Delta und Els Alfacs
       path: chapters/03-ebrodelta-und-sant-carles-de-la-rapita/sections/01-ueberblick.md
+    - id: sec-03-02-la-rapita-und-die-aeussere-deltakueste
+      title: La Ràpita und die äußere Deltaküste
+      path: chapters/03-ebrodelta-und-sant-carles-de-la-rapita/sections/02-la-rapita-und-die-aeussere-deltakueste.md
   - id: ch-04-von-l-ampolla-bis-cap-de-salou
     title: Von L'Ampolla bis Cap de Salou
     path: chapters/04-von-l-ampolla-bis-cap-de-salou
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: L’Ampolla und der nördliche Deltaraum
       path: chapters/04-von-l-ampolla-bis-cap-de-salou/sections/01-ueberblick.md
+    - id: sec-04-02-sant-jordi-bis-salou
+      title: Sant Jordi bis Salou
+      path: chapters/04-von-l-ampolla-bis-cap-de-salou/sections/02-sant-jordi-bis-salou.md
 public:
   show: true
 style:
@@ -134,3 +143,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

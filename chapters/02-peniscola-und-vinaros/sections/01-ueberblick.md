@@ -1,28 +1,27 @@
 ---
 id: sec-02-01-ueberblick
 number: '2.1'
-title: Überblick
-status: planned
+title: Peníscola und Benicarló
+status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
-
-# 2.1 Überblick
+# 2.1 Peníscola und Benicarló
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Quellenbasierte Revierbeschreibung.
 
 ## Kurzbeschreibung
 
-Häfen an der nördlichen Costa del Azahar.
+Peníscola und Benicarló nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 3.22–3.27, gedruckte S. 62–64, PDF-S. 72–74. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Peníscola bildet eine kleine felsige, befestigte Halbinsel mit großem Kastell. Nördlich nennt die NGA 6 m mit Südwestschutz, jedoch Offenheit nach Osten. Der Hafen liegt südwestlich. Benicarló weiter nordöstlich ist versandungsanfällig; seine äußere Reede auf 5 bis 12 m bleibt gegen Seewind offen. Die starke visuelle Wirkung des Kastells darf nicht von diesen unterschiedlichen Expositionen ablenken. [@src-nga-pub131-2025, Abschn. 3.22, S. 62]
