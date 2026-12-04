@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-provence-und-golfe-du-lion-marseille-und-die-calanques",
+  "source_commit": "090f6daee79374923dd6d58ba1be3744aa232f75",
+  "title": "Marseille und die Calanques",
+  "title_short": "Marseille und die Calanques",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
