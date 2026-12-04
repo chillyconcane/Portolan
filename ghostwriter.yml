@@ -136,7 +136,7 @@ structure:
       title: Überblick
       path: chapters/07-capo-passero-und-portopalo/sections/01-ueberblick.md
 public:
-  show: false
+  show: true
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
