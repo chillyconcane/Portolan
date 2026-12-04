@@ -85,48 +85,66 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Cap de Gata und Genoveses
       path: chapters/01-cabo-de-gata-und-san-jose/sections/01-ueberblick.md
+    - id: sec-01-02-san-jose-und-die-schutzkueste
+      title: San José und die Schutzküste
+      path: chapters/01-cabo-de-gata-und-san-jose/sections/02-san-jose-und-die-schutzkueste.md
   - id: ch-02-carboneras-und-garrucha
     title: Carboneras und Garrucha
     path: chapters/02-carboneras-und-garrucha
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: 'Carboneras: getrennte Häfen'
       path: chapters/02-carboneras-und-garrucha/sections/01-ueberblick.md
+    - id: sec-02-02-garrucha-und-die-reede
+      title: Garrucha und die Reede
+      path: chapters/02-carboneras-und-garrucha/sections/02-garrucha-und-die-reede.md
   - id: ch-03-aguilas
     title: Águilas
     path: chapters/03-aguilas
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Águilas und Hornillo
       path: chapters/03-aguilas/sections/01-ueberblick.md
+    - id: sec-03-02-calabardina-und-cope
+      title: Calabardina und Cope
+      path: chapters/03-aguilas/sections/02-calabardina-und-cope.md
   - id: ch-04-mazarron
     title: Mazarrón
     path: chapters/04-mazarron
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Mazarrón und La Azohía
       path: chapters/04-mazarron/sections/01-ueberblick.md
+    - id: sec-04-02-tinoso-und-die-vorgelagerten-gefahren
+      title: Tiñoso und die vorgelagerten Gefahren
+      path: chapters/04-mazarron/sections/02-tinoso-und-die-vorgelagerten-gefahren.md
   - id: ch-05-cartagena
     title: Cartagena
     path: chapters/05-cartagena
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Naturhafen und getrennte Zufahrten
       path: chapters/05-cartagena/sections/01-ueberblick.md
+    - id: sec-05-02-verkehr-wasserstand-und-tiefenvorbehalt
+      title: Verkehr, Wasserstand und Tiefenvorbehalt
+      path: chapters/05-cartagena/sections/02-verkehr-wasserstand-und-tiefenvorbehalt.md
   - id: ch-06-von-cartagena-bis-cabo-de-palos
     title: Von Cartagena bis Cabo de Palos
     path: chapters/06-von-cartagena-bis-cabo-de-palos
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
-      title: Überblick
+      title: Escombreras bis Portmán
       path: chapters/06-von-cartagena-bis-cabo-de-palos/sections/01-ueberblick.md
+    - id: sec-06-02-bis-cap-de-palos
+      title: Bis Cap de Palos
+      path: chapters/06-von-cartagena-bis-cabo-de-palos/sections/02-bis-cap-de-palos.md
 public:
   show: true
 style:
@@ -150,3 +168,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

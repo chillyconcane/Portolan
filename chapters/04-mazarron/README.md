@@ -1,23 +1,12 @@
 # Kapitel 4 – Mazarrón
 
-## Kurzbeschreibung
-
-Hafen und Bucht von Mazarrón.
-
-## Ziel des Kapitels
-
-Mazarrón so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Überblick | `revision` |
+| 4.1 | Mazarrón und La Azohía | `revision` |
+| 4.2 | Tiñoso und die vorgelagerten Gefahren | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

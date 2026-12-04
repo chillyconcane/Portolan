@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-costa-del-sol-cabo-de-gata-bis-cabo-de-palos",
+    "branch": "buch/revier-costa-del-sol-cabo-de-gata-bis-cabo-de-palos",
+    "sha": "0f62f9005e33e53a4913f5554617a13d848b1eb0",
+    "library": {
+      "title_short": "Cabo de Gata bis Cabo de Palos",
+      "title": "Cabo de Gata bis Cabo de Palos"
+    },
+    "manuscript_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 2.22–2.37, gedruckte S. 37–46, PDF-S. 47–56. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

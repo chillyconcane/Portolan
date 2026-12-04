@@ -1,0 +1,199 @@
+{
+  "branch": "buch/revier-costa-del-sol-cabo-de-gata-bis-cabo-de-palos",
+  "source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 2.22–2.37, gedruckte S. 37–46, PDF-S. 47–56. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-cabo-de-gata-und-san-jose",
+      "sections": [
+        {
+          "title": "Cap de Gata und Genoveses",
+          "manuscript": "Cap de Gata bildet das schroffe Südende der Sierra de Gata. Südöstlich des Feuers liegt eine felsige Untiefe mit 3,3 m; die NGA verbietet in ihrer Ansteuerungsempfehlung die Passage zwischen Fels und Kap. Nordwestlich liegen künstliche Riffe. Östlich folgt der Vorsprung Vela Blanca mit weißem Fleck am Fuß. Genoveses ist durch ein kegelförmiges Vorgebirge begrenzt; die NGA nennt dort für ortskundige Fahrzeuge Ankern auf 8 bis 10 m. [@src-nga-pub131-2025, Abschn. 2.22–2.23, S. 37–38]"
+        },
+        {
+          "title": "San José und die Schutzküste",
+          "manuscript": "Monte del Fortín trennt Genoveses von San José. Am Nordende der Bucht liegt ein durch Wellenbrecher geschützter Yachthafen. Weiter nordöstlich folgen los Escullos, Los Frailes und Punta de la Polacra. Die NGA weist ein Meeresschutzgebiet bis Punta de los Muertos aus; nautisch beschriebener Schutz in einer Bucht ist daher von der rechtlich zulässigen Nutzung zu trennen. Die andalusische Hafenübersicht führt San José im Abrufstand 04.12.2026 als Sportboothafen. [@src-appp-sistema-west] [@src-nga-pub131-2025, Abschn. 2.23–2.24, S. 38]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-carboneras-und-garrucha",
+      "sections": [
+        {
+          "title": "Carboneras: getrennte Häfen",
+          "manuscript": "Die NGA unterscheidet den kleinen Fischereihafen bei Punta Carboneras von den südlich gelegenen Industrieanlagen für Kohle, Zement und Gips. Mesa de Roldán bildet das markante Hochplateau südwestlich davon. Ein großer Schornstein ist als industrielle Landmarke beschrieben. Die angegebenen Handelshafentiefen und Lotsenverfahren sind keine Beschreibung von Gastliegeplätzen. Die Position und heutige Nutzung einzelner Industriebecken ist wegen widersprüchlicher Richtungsangaben der Vorlage besonders mit amtlichen Plänen abzugleichen. [@src-nga-pub131-2025, Abschn. 2.24–2.26, S. 38–40]"
+        },
+        {
+          "title": "Garrucha und die Reede",
+          "manuscript": "Garrucha besitzt einen Fischereikai im Norden und ein Yachtbecken im Westen. Das Hinterland mit Sierra Cabrera und dem auf einem Hügel gelegenen Mojácar ist weithin sichtbar. Die NGA warnt vor zu weit seewärts gewähltem Ankern, da die 100-m-Linie nahe der Hafeneinfahrt liegt. Ihr Reedenpolygon trägt irrtümlich Ostlängen statt Westlängen; es wird nicht als navigierbare Fläche übernommen. Die gültigen Reedegrenzen und die Zuweisung bleiben durch die Hafenbehörde zu klären. [@src-nga-pub131-2025, Abschn. 2.26–2.27, S. 40]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-aguilas",
+      "sections": [
+        {
+          "title": "Águilas und Hornillo",
+          "manuscript": "Die rötliche, kegelförmige Halbinsel mit Castillo de San Juan bildet die Westseite des Hafens Águilas. Östlich liegen Punta de la Aguilica, ein vorgelagertes Inselchen und die Bucht Hornillo; weiter außen begrenzt Isla del Fraile den Raum. Die NGA beschreibt Handels-, Fischerei- und Yachtanlagen getrennt. Hornillo wird als Erzumschlaganlage dem Hafen Águilas zugerechnet und ist keine aus der bloßen Buchtform ableitbare Marina. [@src-nga-pub131-2025, Abschn. 2.29–2.30, S. 40–41]"
+        },
+        {
+          "title": "Calabardina und Cope",
+          "manuscript": "Calabardina liegt nordöstlich Hornillos und bietet nach NGA für ortskundige Fahrzeuge Schutz vor Ostwind. Cap Cope bildet die östliche Begrenzung als hoher, rötlicher, südöstlich steil abfallender Vorsprung. Die genannten Ankerplätze besitzen unterschiedliche Sand-, Kies- und Seegrasgründe. Sie sind als Stand Juli 2025 zu lesen; örtliche Schutz- und Nutzungsgrenzen bleiben unabhängig vom beschriebenen Windschutz zu prüfen. [@src-nga-pub131-2025, Abschn. 2.30, S. 41]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-mazarron",
+      "sections": [
+        {
+          "title": "Mazarrón und La Azohía",
+          "manuscript": "Die Reede von Mazarrón liegt zwischen Cabezo del Puerto und Punta de la Azohía. Meist sandige Ufer wechseln mit felsigen Vorsprüngen, kleinen Häfen und den Felsen La Galerica. Ein Denkmal über Cabezo del Puerto und der achteckige Turm von La Azohía sind die beschriebenen Landmarken. Für die Zwischenküste nennt die NGA mehrere Ankertiefen; diese gelten nicht pauschal für freie Flächen im heutigen Revier. [@src-nga-pub131-2025, Abschn. 2.31, S. 41]"
+        },
+        {
+          "title": "Tiñoso und die vorgelagerten Gefahren",
+          "manuscript": "Cap Tiñoso ist hoch, schroff und rötlich. Die NGA meldet häufig starke, gewöhnlich ostsetzende Strömungen. Ein Meeresschutzgebiet umfasst den Küstenraum von Isla Plana über Tiñoso bis Cala Mojarra. Weiter östlich warnt die Vorlage vor geringeren als kartierten Tiefen bei Isla de las Palomas und La Terrosa; um die Insel besteht ein weiteres Schutzgebiet. Übungsräume und ehemalige Munitionsversenkungsflächen liegen vorgelagert. Die Grenzen sind aus aktuellen amtlichen Karten zu entnehmen. [@src-nga-pub131-2025, Abschn. 2.31–2.33, S. 41]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-cartagena",
+      "sections": [
+        {
+          "title": "Naturhafen und getrennte Zufahrten",
+          "manuscript": "Cartagena liegt im natürlichen Einschnitt zwischen Punta de la Podadera und Bajo de Santa Ana und dient zugleich als Marinestützpunkt. Navidad und Curra schützen die Einfahrt. Stadtmauern, Castillo de la Concepción und die umgebenden Kastelle bilden das markante Hintergrundbild. Die NGA beschreibt im Einfahrtsraum Bajo de las Losas und die Untiefen bei Escombreras. Das weiter südöstlich gelegene Escombreras ist ein eigener Industriehafenraum. [@src-nga-pub131-2025, Abschn. 2.34–2.35, S. 42–43]"
+        },
+        {
+          "title": "Verkehr, Wasserstand und Tiefenvorbehalt",
+          "manuscript": "Südwind kann nach NGA den Hafenwasserstand erhöhen, Nordwind ihn absenken. Im kommerziellen Verkehr werden Ansteuerpunkt und Liegeplatz durch Port Control koordiniert; die Quelle verlangt auch von Fahrzeugen unter 500 BRZ eine Meldung vor Ein- und Ausfahrt. Sie warnt ausdrücklich vor geringeren als kartierten Tiefen im zivilen und militärischen Hafen sowie an Kais, außerdem vor Hindernissen nördlich Curra. Die zahlreichen zugewiesenen Reeden dürfen nicht als freie Ankerplätze gelesen werden. [@src-nga-pub131-2025, Abschn. 2.35, S. 43–45]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-06-von-cartagena-bis-cabo-de-palos",
+      "sections": [
+        {
+          "title": "Escombreras bis Portmán",
+          "manuscript": "Im Ansteuerungsraum Escombreras können Tanker die Zufahrt nach Cartagena kreuzen. Bei starkem Ostwind fallen vor Cap del Agua schwere Böen ein. Cala del Gorguel wird von der NGA als örtlicher Schutz vor Nordwind beschrieben. Die frühere Kleinfahrzeugzufahrt Portmáns gilt in der Vorlage wegen wiederholter Rutschungen als geschlossen. Der Fels La Bola liegt vor Punta de la Chapa; die Quelle nennt 2,7 m und Brandung bei auflandigem Wind. [@src-nga-pub131-2025, Abschn. 2.36–2.37, S. 45–46]"
+        },
+        {
+          "title": "Bis Cap de Palos",
+          "manuscript": "Cap Negrete ist hoch, rau und dunkel. Die beiden Juncos-Hügel bilden auffällige Landmarken. Vor Punta de la Espada liegt Bajo del Descargador mit 2,9 m. Cala Avellán liegt am Isthmus der Halbinsel von Cap de Palos; das kleine, durch einen Wellenbrecher geschützte Becken dient nach NGA Fischerei und Freizeitbooten. Die Ansteuerung des Kaps mit den Hormigas setzt sich im benachbarten Band fort und darf nicht aus dieser Küstenübersicht vereinfacht werden. [@src-nga-pub131-2025, Abschn. 2.37, S. 46]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-appp-sistema-west",
+      "type": "webpage",
+      "title": "Sistema portuario andaluz",
+      "author": [
+        {
+          "literal": "Agencia Pública de Puertos de Andalucía"
+        }
+      ],
+      "URL": "https://www.puertosdeandalucia.es/la-agencia/documentacion/publicaciones/item/96-sistema-portuario-andaluz",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    }
+  ],
+  "map": {
+    "bbox": [
+      -2.35,
+      36.58,
+      -0.55,
+      37.78
+    ],
+    "places": [
+      {
+        "label": "Cap de Gata",
+        "lat": 36.71666666666667,
+        "lon": -2.2,
+        "source": "src-nga-pub131-2025",
+        "locator": "2.22, S. 37 / PDF 47"
+      },
+      {
+        "label": "Garrucha",
+        "lat": 37.166666666666664,
+        "lon": -1.8333333333333335,
+        "source": "src-nga-pub131-2025",
+        "locator": "2.27, S. 40 / PDF 50"
+      },
+      {
+        "label": "Águilas",
+        "lat": 37.4,
+        "lon": -1.5666666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "2.29, S. 40 / PDF 50"
+      },
+      {
+        "label": "Mazarrón",
+        "lat": 37.55,
+        "lon": -1.2166666666666668,
+        "source": "src-nga-pub131-2025",
+        "locator": "2.31, S. 41 / PDF 51"
+      },
+      {
+        "label": "Cartagena",
+        "lat": 37.583333333333336,
+        "lon": -0.9833333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "2.35, S. 42 / PDF 52"
+      },
+      {
+        "label": "Cap de Palos",
+        "lat": 37.63333333333333,
+        "lon": -0.6833333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "2.37, S. 46 / PDF 56"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Cap de Gata",
+        "lon": -2.2,
+        "lat": 36.71666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Garrucha",
+        "lon": -1.8333333333333335,
+        "lat": 37.166666666666664,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Águilas",
+        "lon": -1.5666666666666667,
+        "lat": 37.4,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Mazarrón",
+        "lon": -1.2166666666666668,
+        "lat": 37.55,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Cartagena",
+        "lon": -0.9833333333333333,
+        "lat": 37.583333333333336,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Cap de Palos",
+        "lon": -0.6833333333333333,
+        "lat": 37.63333333333333,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+  },
+  "cover_back": "Vom schroffen Cap de Gata führt die Küste über San José und Carboneras nach Garrucha, Águilas und Mazarrón. Östlich folgen Cap Tiñoso, Cartagena und die felsige Strecke bis Cap de Palos. Hohe Vorsprünge wechseln mit offenen Reeden und eingeschnittenen Hafenräumen.\n\nDie Nutzungen sind deutlich getrennt: kleine Yachthäfen und Fischereibecken, große Kohle- und Zementanlagen sowie die Handels-, Marine- und Tankerhäfen um Cartagena. Dazwischen liegen Felsinseln, küstennahe Untiefen und ehemalige Hafenöffnungen, deren heutige Nutzbarkeit nicht aus dem Landschaftsbild hervorgeht.\n\nBöen vor den hohen Kaps, zeitweise starke Strömungen und auflandige See prägen die Außenstrecken. Schutzgebiete und industrielle Sicherheitsflächen begrenzen das Ankern. Im Raum Cartagena kreuzen sich unterschiedliche Schiffswege; der natürliche Hafeneinschnitt entbindet deshalb nicht von einer geregelten Ansteuerung."
+}
