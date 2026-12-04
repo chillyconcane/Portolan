@@ -1,23 +1,12 @@
 # Kapitel 1 – Palma
 
-## Kurzbeschreibung
-
-Hafen, Marinas und Ansteuerung.
-
-## Ziel des Kapitels
-
-Palma so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
+| 1.1 | Hafen und Erkennung | `revision` |
+| 1.2 | Wind, Wasserstand und Ansteuerung | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

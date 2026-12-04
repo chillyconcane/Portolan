@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-balearen-mallorca-bucht-von-palma-und-westkueste",
+    "branch": "buch/revier-balearen-mallorca-bucht-von-palma-und-westkueste",
+    "sha": "3d1a41c3e7ec4f6f7b26424c69709059687daf12",
+    "library": {
+      "title_short": "Mallorca – Bucht von Palma und Westküste",
+      "title": "Mallorca – Bucht von Palma und Westküste"
+    },
+    "manuscript_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 4.1, 4.16–4.22, gedruckte S. 82, 87–89, PDF-S. 91, 96–98. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]
