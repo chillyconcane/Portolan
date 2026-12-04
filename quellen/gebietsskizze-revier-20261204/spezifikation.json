@@ -1,0 +1,60 @@
+{
+  "branch": "buch/test-albanien",
+  "bbox": [
+    19.0,
+    39.6,
+    20.25,
+    42.0
+  ],
+  "place_matching_anchors": [
+    [
+      "Shëngjin",
+      41.81,
+      19.59
+    ],
+    [
+      "Durrës",
+      41.32,
+      19.45
+    ],
+    [
+      "Vlorë",
+      40.47,
+      19.49
+    ],
+    [
+      "Himarë",
+      40.1,
+      19.75
+    ],
+    [
+      "Sarandë",
+      39.87,
+      20.01
+    ]
+  ],
+  "region_label_anchors": [
+    [
+      "Albanien",
+      19.94,
+      41.05
+    ],
+    [
+      "Karaburun",
+      19.34,
+      40.36
+    ],
+    [
+      "Sazan",
+      19.28,
+      40.5
+    ],
+    [
+      "Albanische Riviera",
+      19.59,
+      39.95
+    ]
+  ],
+  "render_source": "chillyconcane/Portolan main:site/portolan-media/render.py mapdraw/save; adapted layout see render-study.py",
+  "png_sha256": "158b3070b098375e9f05caf439d5f56a67d452f1ee81711184fff5eea560486b"
+}
