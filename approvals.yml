@@ -490,9 +490,9 @@ entries:
   commit: 3cb3087b65d865e7b233e12e1e066d8b1605e543
   note: content_sha256=fe79d5b7dbdcf00e778b046a4da5ff9344df3cdb50561455504ade548cd1714c
 - kind: image
-  id: ref-img-cover-mitteldalmatien-portolan-20261204
+  id: img-cover-20261204
   action: granted
   at: '2026-12-04T21:05:51.859372+00:00'
   by: ploeffler
   commit: a14fc1d64527c9ac0994c75b9c864eaea8338c4d
-  note: 'Ausdrückliche Bildfreigabe im Chat: bilder freigeben und übernehmen. Vollständiger Umschlag; keine Druckfreigabe.'
+  note: 'Ausdrückliche Bildfreigabe im Chat: bilder freigeben und übernehmen. Vollständiger Umschlag; keine Druckfreigabe. Referenzbild-ID: ref-img-cover-mitteldalmatien-portolan-20261204'
