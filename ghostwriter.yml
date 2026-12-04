@@ -74,8 +74,29 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Gestalt des Golfs und offene Küsten
       path: chapters/01-der-golf-von-tarent-im-ueberblick/sections/01-ueberblick.md
+    - id: sec-01-02-punta-alice-und-die-westliche-golfkueste
+      title: Punta Alice und die westliche Golfküste
+      path: chapters/01-der-golf-von-tarent-im-ueberblick/sections/02-punta-alice-und-die-westliche-golfkueste.md
+    - id: sec-01-03-sibari-trebisacce-und-der-nordwestbogen
+      title: Sibari, Trebisacce und der Nordwestbogen
+      path: chapters/01-der-golf-von-tarent-im-ueberblick/sections/03-sibari-trebisacce-und-der-nordwestbogen.md
+    - id: sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+      title: Die Flussmündungen und die nördliche Küste
+      path: chapters/01-der-golf-von-tarent-im-ueberblick/sections/04-die-flussmuendungen-und-die-noerdliche-kueste.md
+    - id: sec-01-05-tarent-mar-grande-und-mar-piccolo
+      title: 'Tarent: Mar Grande und Mar Piccolo'
+      path: chapters/01-der-golf-von-tarent-im-ueberblick/sections/05-tarent-mar-grande-und-mar-piccolo.md
+    - id: sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
+      title: Wetter, Ankerflächen und Verkehr in Tarent
+      path: chapters/01-der-golf-von-tarent-im-ueberblick/sections/06-wetter-ankerflaechen-und-verkehr-in-tarent.md
+    - id: sec-01-07-porto-cesareo-und-gallipoli
+      title: Porto Cesareo und Gallipoli
+      path: chapters/01-der-golf-von-tarent-im-ueberblick/sections/07-porto-cesareo-und-gallipoli.md
+    - id: sec-01-08-ugento-und-leuca
+      title: Ugento und Leuca
+      path: chapters/01-der-golf-von-tarent-im-ueberblick/sections/08-ugento-und-leuca.md
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
@@ -96,3 +117,7 @@ public:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

@@ -1,0 +1,20 @@
+{
+  "branch": "buch/test-golf-von-tarent",
+  "expected_head": "be3be6237243614cf202ce5e22601c7c79d618bb",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 403, 406–417; PDF-Seiten jeweils gedruckte Seite + 6 (Sektor 16).",
+  "section_count": 8,
+  "manuscript_approval": false,
+  "writing_approval_changed": true,
+  "source_file_sha256": [
+    {
+      "file": "pub131-2025.pdf",
+      "pages": 521,
+      "sha256": "ab23256a81490e9dd4ccd883b829901fb8b06accaf90ab41a142f7a929f9eeaf"
+    },
+    {
+      "file": "pub132-2020.pdf",
+      "pages": 301,
+      "sha256": "aac71644e35de5e2b2f982d828e9b83254bd62be7c6edcbb44305f9645c3fff2"
+    }
+  ]
+}

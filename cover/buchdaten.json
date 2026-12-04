@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/test-golf-von-tarent",
+  "source_commit": "be3be6237243614cf202ce5e22601c7c79d618bb",
+  "title": "Golf von Tarent",
+  "title_short": "Golf von Tarent",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

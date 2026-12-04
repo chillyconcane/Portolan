@@ -1,0 +1,145 @@
+{
+  "branch": "buch/test-golf-von-tarent",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 403, 406–417; PDF-Seiten 409, 412–423.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-der-golf-von-tarent-im-ueberblick",
+      "sections": [
+        {
+          "title": "Gestalt des Golfs und offene Küsten",
+          "manuscript": "Der Golf von Tarent öffnet sich zwischen Capo Colonne und Capo Santa Maria di Leuca über rund 72 sm. Die Westseite steht unter den weithin sichtbaren kalabrischen Bergen; die Nordostseite ist niedrig und flach. Sandstrände und örtlich sumpfige Niederungen säumen große Teile des Golfs. Eine zusammenhängende geschützte Binnenreede entsteht dadurch nicht. Die NGA verzeichnet U-Boot-Übungsräume und zahlreiche saisonale Fischereianlagen. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 16.1, 16.7, S. 403, 406]"
+        },
+        {
+          "title": "Punta Alice und die westliche Golfküste",
+          "manuscript": "Punta Alice ist niedrig und fällt seewärts steil ab. Nördlich des Vorsprungs liegt ein Industrieanleger für Mineralsalz; die NGA nennt 10 m am Kopf. Weiter nordwestlich folgen Capo Trionto und die Reeden vor Rossano. Vor San Angelo di Rossano beschreibt die Quelle einen tiefen, ufernahen Platz auf 37 m mit Heckleinen zu Land, verlangt Ortskenntnis und das Verlassen bei ersten Anzeichen auflandigen Winds. Vor Schiavonea und Corigliano werden 15–20 m über gut haltendem Schlamm und Sand genannt; die Ankerplätze sind behördlich zugewiesen. [@src-nga-pub131-2025, Abschn. 16.7–16.8, S. 406–407]"
+        },
+        {
+          "title": "Sibari, Trebisacce und der Nordwestbogen",
+          "manuscript": "Die große Yachtanlage Sibari liegt unmittelbar nördlich der Crati-Mündung und wird durch einen Kanal mit zwei Außenmolen erreicht. Die NGA nennt 4 m im Kanal; wegen der alluvialen Küste ist das keine fortdauernde Tiefengarantie. Vor Trebisacce besteht gut haltender Sandgrund; für größere Fahrzeuge werden 20 m rund 1 sm vor dem Ufer genannt. Unter Land nimmt die Tiefe rasch ab. Nahe Capo Spulico finden kleine ortskundige Fahrzeuge südlich des Kaps Schutz von West bis Nordnordost. Die vorgelagerte Amendolara-Bank besitzt mindestens 26 m. [@src-nga-pub131-2025, Abschn. 16.8–16.9, S. 407]"
+        },
+        {
+          "title": "Die Flussmündungen und die nördliche Küste",
+          "manuscript": "Sinni und Agri münden durch eine niedrige Küste mit Lagunen, Sümpfen und Waldstreifen. Trübes Flusswasser kann weit hinausreichen. Vor Torre Scanzano nennt die NGA auf 13 m einen nur mit Ortskenntnis nutzbaren Platz, gefährlich bei Ostsüdost- und Südwind. Vor Rocca Imperiale werden 14 m über Sand und Schlamm mit gutem Halt beschrieben. Östlich Torre Lato liegt Secca Armeleia mit mindestens 8 m; bei starkem Südwind bricht See darüber. Ein Torpedoversuchsbereich und verschiedene abgesetzte Untiefen begrenzen die Annäherung an Tarent. [@src-nga-pub131-2025, Abschn. 16.10, S. 407–408]"
+        },
+        {
+          "title": "Tarent: Mar Grande und Mar Piccolo",
+          "manuscript": "Tarents großer Hafen gliedert sich in den äußeren Mar Grande, die beiden inneren Buchten des Mar Piccolo, den Handelshafen und die Industrieanlagen. Die Altstadt liegt auf der schmalen felsigen Trennung zwischen den Wasserflächen. Der Zugang zum Mar Piccolo führt durch einen schmalen Kanal mit Drehbrücke und unterliegt gesonderter Marineaufsicht; aus einer geeigneten Durchfahrtstiefe folgt keine allgemeine Zulassung für Freizeitfahrzeuge. Im Mar Grande liegen Secca della Sirena mit 7,2 m und Secca della Tarantola mit 2,9 m. [@src-nga-pub131-2025, Abschn. 16.11, S. 408–412]\n\nDie Hafenbehörde bestätigt die räumliche Trennung zwischen der weiten Außenreede Mar Grande und dem inneren Mar Piccolo sowie die Konzentration von Handels- und Industrieanlagen im Nordwesten. Ihre allgemeine Hafenbeschreibung ist keine Einlauf- oder Ankererlaubnis. [@src-adsp-taranto-info]"
+        },
+        {
+          "title": "Wetter, Ankerflächen und Verkehr in Tarent",
+          "manuscript": "Südwestwind erzeugt im Mar Grande bewegte See und erhöhten Wasserstand. Kräftiger Südostwind kann besonders im Winter den Umschlag stören; im Frühjahr treten kurze starke Westböen auf. Ankern ist vor den Hafen- und Kanalzugängen, im Umfeld militärischer Anlagen und innerhalb festgelegter Abstände von Inseln und Wellenbrechern eingeschränkt. Die NGA gibt zusätzlich eine saisonale allgemeine Aufenthalts- und Ankerbeschränkung im Hafenbezirk vom 1. Mai bis 1. Oktober außerhalb zugewiesener Flächen wieder. Sie muss wegen ihrer weiten Reichweite vor Anwendung unmittelbar amtlich bestätigt werden. Der VTS-Dienst arbeitet nach der Quelle auf Kanal 13 und 16; eigene Meldepflichten bestehen auch für bestimmte nicht teilnahmepflichtige Fahrzeuge. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 16.11, S. 408, 413–415]"
+        },
+        {
+          "title": "Porto Cesareo und Gallipoli",
+          "manuscript": "Südöstlich Tarents folgt eine überwiegend niedrige felsige Küste. Porto Cesareo besitzt laut NGA 5 m in der Einfahrt und 1,5–4 m im Becken; das gleichnamige Meeresschutzgebiet reicht weit vor die Küste. Gallipoli liegt teilweise auf einer felsigen, über eine Brücke verbundenen Insel. Der Handelshafen befindet sich nördlich, der kleine Canneto-Hafen südlich der Brücke. Secca del Rafo nordwestlich des äußeren Molenkopfs besitzt nur 2,6 m. Kräftige Nordwest- und Nordostwinde erschweren die Einfahrt, gefährliche Wracks und Sperrflächen liegen westlich der Stadt. [@src-nga-pub131-2025, Abschn. 16.12–16.13, S. 416–417]"
+        },
+        {
+          "title": "Ugento und Leuca",
+          "manuscript": "Zwischen Torre San Giovanni und Torre I Pali reichen die Secche d’Ugento mit weniger als 5,5 m örtlich 2 sm seewärts. Küstenparallele Felsrücken und Fischernetze bilden weitere Hindernisse. Vor Leuca liegt Banco la Scala mit 11–18 m. Die NGA nennt vor dem Ort einen Reedeplatz auf 12 m mit Nordostschutz, aber Gefahr bei Südwind. Bei schlechter Sicht empfiehlt sie vor Ugento und Banco la Scala Abstand in mehr als 30 m Wassertiefe. Das hohe Feuer von Santa Maria di Leuca markiert den östlichen Golfabschluss. [@src-nga-pub131-2025, Abschn. 16.14, S. 417]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-adsp-taranto-info",
+      "type": "webpage",
+      "title": "Informazioni generali – Porto di Taranto",
+      "author": [
+        {
+          "literal": "Autorità di Sistema Portuale del Mar Ionio"
+        }
+      ],
+      "URL": "https://port.taranto.it/index.php/it/il-porto/11-il-porto/35-informazioni-generali",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    }
+  ],
+  "map": {
+    "bbox": [
+      16.4,
+      38.85,
+      18.5,
+      40.65
+    ],
+    "places": [
+      {
+        "label": "Punta Alice",
+        "lat": 39.4,
+        "lon": 17.15,
+        "source": "src-nga-pub131-2025",
+        "locator": "16.7, S. 406"
+      },
+      {
+        "label": "Sibari Marina",
+        "lat": 39.733333333333334,
+        "lon": 16.516666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "16.8, S. 407"
+      },
+      {
+        "label": "Tarent",
+        "lat": 40.45,
+        "lon": 17.2,
+        "source": "src-nga-pub131-2025",
+        "locator": "16.11, S. 408"
+      },
+      {
+        "label": "Gallipoli",
+        "lat": 40.05,
+        "lon": 17.983333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "16.13, S. 416"
+      },
+      {
+        "label": "Santa Maria di Leuca",
+        "lat": 39.8,
+        "lon": 18.366666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "16.14, S. 417"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Punta Alice",
+        "lat": 39.4,
+        "lon": 17.15,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Sibari Marina",
+        "lat": 39.733333333333334,
+        "lon": 16.516666666666666,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Tarent",
+        "lat": 40.45,
+        "lon": 17.2,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Gallipoli",
+        "lat": 40.05,
+        "lon": 17.983333333333334,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Santa Maria di Leuca",
+        "lat": 39.8,
+        "lon": 18.366666666666667,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+  },
+  "cover_back": "Der Golf von Tarent öffnet sich zwischen Kalabriens östlichen Vorsprüngen und Santa Maria di Leuca. Seine westliche Seite steht unter hohen Bergen, die nördliche und östliche Küste ist vielfach niedrig, sandig und von Flussmündungen sowie Lagunen begleitet.\n\nPunta Alice, Corigliano und Sibari bilden unterschiedliche Zugänge entlang des westlichen Küstenbogens. Offene Reeden verlangen passende Windrichtung und ausreichenden Abstand von Ablagerungsbänken. Tarents Mar Grande und Mar Piccolo sind dagegen große, durch Inseln, Wellenbrecher und einen schmalen Kanal gegliederte Hafenräume mit eigenständigen Verkehrsaufgaben.\n\nSüdöstlich folgen Porto Cesareo und Gallipoli bis zu den weit ausgreifenden Untiefen von Ugento und der Reede von Leuca. Industrieanlagen, Marineflächen, Leitungen und Schutzgebiete ergänzen die natürlichen Gefahren. Der weite Golf bleibt damit ein Zusammenhang vieler örtlicher Reviere mit jeweils eigenen Zugangs- und Ankerbedingungen."
+}
