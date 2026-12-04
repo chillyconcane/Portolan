@@ -2,11 +2,11 @@
 id: sec-03-03-kep-i-palit
 number: '3.3'
 title: Kep i Palit
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.3 Kep i Palit

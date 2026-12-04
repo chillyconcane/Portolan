@@ -2,11 +2,11 @@
 id: sec-09-03-gji-i-sarandes
 number: '9.3'
 title: Gji i Sarandës
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 9.3 Gji i Sarandës

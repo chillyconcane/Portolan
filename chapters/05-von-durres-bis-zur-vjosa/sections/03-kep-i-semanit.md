@@ -2,11 +2,11 @@
 id: sec-05-03-kep-i-semanit
 number: '5.3'
 title: Kep i Semanit
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.3 Kep i Semanit

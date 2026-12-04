@@ -12,9 +12,9 @@ Den größten Hafen Albaniens beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Gji i Durrësit | `revision` |
-| 4.2 | Durrës | `revision` |
-| 4.3 | Warnungen der Vorlage | `revision` |
+| 4.1 | Gji i Durrësit | `approved` |
+| 4.2 | Durrës | `approved` |
+| 4.3 | Warnungen der Vorlage | `approved` |
 
 ## Kapitelstatus
 

@@ -2,11 +2,11 @@
 id: sec-05-04-seman-und-shkumbin
 number: '5.4'
 title: Seman und Shkumbin
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.4 Seman und Shkumbin

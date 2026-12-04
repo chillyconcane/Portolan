@@ -12,10 +12,10 @@ Die Küste zwischen Shëngjin und Durrës beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Kep i Rodonit | `revision` |
-| 3.2 | Gji i Lalzit | `revision` |
-| 3.3 | Kep i Palit | `revision` |
-| 3.4 | Küste bis Durrës | `revision` |
+| 3.1 | Kep i Rodonit | `approved` |
+| 3.2 | Gji i Lalzit | `approved` |
+| 3.3 | Kep i Palit | `approved` |
+| 3.4 | Küste bis Durrës | `approved` |
 
 ## Kapitelstatus
 

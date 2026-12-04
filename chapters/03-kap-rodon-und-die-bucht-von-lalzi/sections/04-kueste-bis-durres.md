@@ -2,11 +2,11 @@
 id: sec-03-04-kueste-bis-durres
 number: '3.4'
 title: Küste bis Durrës
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.4 Küste bis Durrës

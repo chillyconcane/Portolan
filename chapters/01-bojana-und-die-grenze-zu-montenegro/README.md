@@ -12,9 +12,9 @@ Den Übergang nach Albanien beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Bojana | `revision` |
-| 1.2 | Hrid Deran und die Küste bis Ulcinj | `revision` |
-| 1.3 | Küstenstrom | `revision` |
+| 1.1 | Bojana | `approved` |
+| 1.2 | Hrid Deran und die Küste bis Ulcinj | `approved` |
+| 1.3 | Küstenstrom | `approved` |
 
 ## Kapitelstatus
 

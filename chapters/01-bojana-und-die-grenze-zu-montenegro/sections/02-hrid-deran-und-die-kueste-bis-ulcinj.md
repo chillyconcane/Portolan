@@ -2,11 +2,11 @@
 id: sec-01-02-hrid-deran-und-die-kueste-bis-ulcinj
 number: '1.2'
 title: Hrid Deran und die Küste bis Ulcinj
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.2 Hrid Deran und die Küste bis Ulcinj

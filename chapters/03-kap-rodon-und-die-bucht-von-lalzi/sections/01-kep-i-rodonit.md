@@ -2,11 +2,11 @@
 id: sec-03-01-kep-i-rodonit
 number: '3.1'
 title: Kep i Rodonit
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.1 Kep i Rodonit

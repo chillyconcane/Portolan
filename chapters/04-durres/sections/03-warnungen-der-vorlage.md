@@ -2,11 +2,11 @@
 id: sec-04-03-warnungen-der-vorlage
 number: '4.3'
 title: Warnungen der Vorlage
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.3 Warnungen der Vorlage
