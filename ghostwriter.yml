@@ -260,7 +260,7 @@ ai_disclosure:
   mode: functions
   placement: imprint
 public:
-  show: false
+  show: true
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
