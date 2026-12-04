@@ -1,0 +1,31 @@
+{
+  "book_branch": "buch/sardinien",
+  "reviewed_book_commit": "d38dccd077e91e15b8466d477f9c395706d98f2d",
+  "approved_at": "2026-12-04T00:30:04+01:00",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170384400
+  },
+  "confirmation": "Alle 42 als Buchbilder freigeben – ausdrückliche Antwort im Chat am 04.12.2026 auf die vorgelegte vollständige Medienübersicht. Keine Druckfreigabe.",
+  "images": [
+    {
+      "id": "ref-img-gebietsskizze-sardinien-skizzenstil-2026-12-04",
+      "file": "reference-images/ref-img-gebietsskizze-sardinien-skizzenstil-2026-12-04.png",
+      "sha256": "660b32793fb910d8b41c5dfc0525b408e17b22d71a090ef0189c9cf82e4e0add"
+    },
+    {
+      "id": "ref-img-cover-sardinien-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-sardinien-portolan-2026-12-04.png",
+      "sha256": "5936ff1b03060ba363638bc90a2f0384d482f83aa8c374dc1beae9c742a5b66f"
+    }
+  ],
+  "cover_components": {
+    "front.png": "5936ff1b03060ba363638bc90a2f0384d482f83aa8c374dc1beae9c742a5b66f",
+    "back.png": "d6fd632ff750d3b6bdde84cf93a07f07a0a0f5eeef4cfd20c0b36e275acff3e4",
+    "spine.png": "c3965fa795e4ee5d5ab88c63ed4ed6574acce420138f96aba8ff2e118efa1e6b",
+    "umschlag-vorschau.png": "fa404a588a736b4aaf01fb949fdec17eb4b3439337078dadd4d82e9e6a173d22"
+  },
+  "print_ready": false
+}
