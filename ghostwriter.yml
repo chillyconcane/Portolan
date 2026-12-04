@@ -197,7 +197,7 @@ structure:
       title: Weitere Hindernisse
       path: chapters/06-sperr-und-schutzgebiete/sections/04-weitere-hindernisse.md
 public:
-  show: false
+  show: true
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
