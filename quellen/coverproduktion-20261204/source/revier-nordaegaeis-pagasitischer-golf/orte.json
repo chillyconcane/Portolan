@@ -1,0 +1,75 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Trikeri-Kanal",
+      "point": {
+        "lat": 39.083333333333336,
+        "lon": 23.166666666666668
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "16.18, S.250"
+    },
+    {
+      "label": "Kavoulia",
+      "point": {
+        "lat": 39.1,
+        "lon": 23.05
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "16.18, S.251"
+    },
+    {
+      "label": "Amaliapoli",
+      "point": {
+        "lat": 39.166666666666664,
+        "lon": 22.9
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "16.20, S.251"
+    },
+    {
+      "label": "Sourpi",
+      "point": {
+        "lat": 39.166666666666664,
+        "lon": 22.85
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "16.20, S.251"
+    },
+    {
+      "label": "Volos",
+      "point": {
+        "lat": 39.36666666666667,
+        "lon": 22.95
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "16.22, S.251"
+    }
+  ],
+  "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt.",
+  "sources": [
+    {
+      "id": "src-ynanp-hafenprojekte-2026",
+      "type": "webpage",
+      "title": "13 major port projects worth €78.4 million completed across Greece",
+      "author": [
+        {
+          "literal": "Ministry of Maritime Affairs and Insular Policy"
+        }
+      ],
+      "URL": "https://www.ynanp.gr/en/press-and-communications-office/v-kikilias-13-major-port-projects-worth-78-4-million-completed-across-greece/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.16.18–16.22; gedruckte S.250–253, PDF-S.239–242."
+}

@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-nordaegaeis-pagasitischer-golf",
+  "source_commit": "82065c1a0a82d83e06ec397fad041bc3df211f24",
+  "title": "Pagasitischer Golf",
+  "title_short": "Pagasitischer Golf",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
