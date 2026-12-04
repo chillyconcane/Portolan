@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-rund-um-athen-noerdlicher-euboeischer-golf-und-malischer-golf",
+  "source_commit": "3f0c482b1f3f4fc8aa95dcc9b803d4a25009f7aa",
+  "title": "Nördlicher Euböischer Golf und Malischer Golf",
+  "title_short": "Nördlicher Euböischer Golf und Malischer Golf",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

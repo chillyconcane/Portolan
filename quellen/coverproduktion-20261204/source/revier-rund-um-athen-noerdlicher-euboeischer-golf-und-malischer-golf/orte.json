@@ -1,0 +1,75 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Larymna/Larmes",
+      "point": {
+        "lat": 38.56666666666667,
+        "lon": 23.283333333333335
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "15.21, S.241"
+    },
+    {
+      "label": "Limni",
+      "point": {
+        "lat": 38.766666666666666,
+        "lon": 23.316666666666666
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "15.22, S.241"
+    },
+    {
+      "label": "Edipsou-Bucht",
+      "point": {
+        "lat": 38.86666666666667,
+        "lon": 23.016666666666666
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "15.22, S.241"
+    },
+    {
+      "label": "Stylida",
+      "point": {
+        "lat": 38.916666666666664,
+        "lon": 22.616666666666667
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "15.25, S.242"
+    },
+    {
+      "label": "Oreoi-Kanal",
+      "point": {
+        "lat": 38.93333333333333,
+        "lon": 23
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "15.26, S.242"
+    }
+  ],
+  "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt.",
+  "sources": [
+    {
+      "id": "src-hnhs-stylida-1146-2026",
+      "type": "webpage",
+      "title": "Hellenic Navwarns:1146/2026, Maliakos Gulf – Stylida Channel",
+      "author": [
+        {
+          "literal": "Hellenic Navy Hydrographic Service"
+        }
+      ],
+      "URL": "https://hnhs.gr/en/category/hellenic-navwarns/page/6/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.15.19–15.27; gedruckte S.240–242, PDF-S.231–233."
+}

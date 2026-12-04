@@ -1,0 +1,1 @@
+SPECS={'revier-rund-um-athen-noerdlicher-euboeischer-golf-und-malischer-golf': ([22.45, 38.4, 23.75, 39.12], [('Larymna/Larmes', 38.56666666666667, 23.283333333333335), ('Limni', 38.766666666666666, 23.316666666666666), ('Edipsou-Bucht', 38.86666666666667, 23.016666666666666), ('Stylida', 38.916666666666664, 22.616666666666667), ('Oreoi-Kanal', 38.93333333333333, 23)])}
