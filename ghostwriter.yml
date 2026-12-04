@@ -4,7 +4,7 @@ project:
   title_short: "Spaniens Ostküste"          # Kurztitel für Badge, Listen und Auflagen-Namen
   working_title: "Spaniens Ostküste – Costa Blanca bis Costa Brava"
   subtitle: ""
-  author: "CyberLefl325"
+  author: ""
   language: "de"
   translations_planned: [en, it]   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
   description_short: "Ein Revierführer für Skipper, die einen Törn an Spaniens Ostküste selbst planen: von Cabo de Palos über Costa Blanca, Valencia, Ebrodelta und Barcelona bis zur Costa Brava an der französischen Grenze, außerdem Wind, Wetter und Seegang, mit nachgeprüften und belegten Angaben."   # ein Satz
