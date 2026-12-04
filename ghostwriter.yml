@@ -1,98 +1,144 @@
-data_version: 1   # Datenstruktur-Version des Buchs (scripts/migrate_project.py), nicht von Hand ändern
+data_version: 1
 project:
-  title: ""
-  title_short: ""          # Kurztitel für Badge, Listen und Auflagen-Namen
-  working_title: ""
-  subtitle: ""
-  author: ""
-  language: "de"
-  translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: ""   # ein Satz
-  description: ""          # ausführliche Beschreibung
-  target_audience: ""
-  book_type: ""
-  status: "concept"
-  current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
-
+  title: Golf von Policastro und Kalabrien
+  title_short: Golf von Policastro und Kalabrien
+  working_title: Golf von Policastro und Kalabrien
+  subtitle: ''
+  author: ''
+  language: de
+  translations_planned: []
+  description_short: Versuchsband aus Kapitel 6 des Quellbands buch/tyrrhenisches-meer.
+  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  target_audience: 'Skipper, die einen Törn an der Küste von Latium, Kampanien oder Kalabrien selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
+  book_type: Fachbuch
+  status: concept
+  current_edition: 0
 ai_settings:
-  hallucination_policy: "strict"
-  source_policy: "required"
-  uncertainty_policy: "explicit"
-  creativity: "balanced"
-  web_research: "research"
-
-# Welcher KI-Anbieter übernimmt welche Aufgabe?
-# provider: ID aus providers.yml, "chat" = aktueller Chat-Assistent, "" = noch nicht gewählt
-# model:    frei wählbarer Modellname des Anbieters ("" = Standardmodell des Anbieters)
-# Leere Rollen erben von `default`. Globale KI-Regeln (ai_settings) gelten für alle Anbieter.
-# available: Dienste, die du schon hast (IDs aus providers.yml). Nur diese werden Aufgaben
-#            zugeteilt; weitere später im Formular „KI-Dienste“ hinzufügen.
+  hallucination_policy: strict
+  source_policy: required
+  uncertainty_policy: explicit
+  creativity: balanced
+  web_research: research
 ai_providers:
-  available: []
+  available:
+  - google
+  services:
+    google:
+      access: api
+      github_connected: false
+      api_key_secret: GEMINI_API_KEY
+      price_input_per_mtok: 0.65
+      price_output_per_mtok: 3.26
+      price_per_1k_searches: 0
   default:
-    provider: "chat"
-    model: ""
+    provider: chat
+    model: ''
   research:
-    provider: ""
-    model: ""
-    search_tools: []        # optional, IDs aus providers.yml > search_tools
+    provider: ''
+    model: ''
+    search_tools: []
   brainstorming:
-    provider: ""
-    model: ""
+    provider: ''
+    model: ''
   writing:
-    provider: ""
-    model: ""
+    provider: ''
+    model: ''
   revision:
-    provider: ""
-    model: ""
+    provider: ''
+    model: ''
   fact_check:
-    provider: ""
-    model: ""
+    provider: ''
+    model: ''
   queue_processing:
-    agent: "manual"         # ID aus providers.yml > queue_agents
-    model: ""
+    agent: manual
+    model: ''
   rules:
-    fact_check_independent_of_writing: recommended   # recommended | required | off
+    fact_check_independent_of_writing: recommended
     require_web_research_for_research_role: true
-
 workflow:
-  current_phase: "wizard"
-  current_chapter_id: null
-  current_section_id: null
+  current_phase: writing
+  current_chapter_id: ch-01-golf-von-policastro
+  current_section_id: sec-01-01-ueberblick
   require_section_writing_approval: true
   require_section_approval: true
   require_chapter_approval: true
-  fact_checking_default: "optional"
-
+  fact_checking_default: optional
 updates:
-  auto: true          # neue GhostWriter-Versionen automatisch einspielen (docs/UPDATES.md)
+  auto: true
 changes:
-  auto_merge: false   # gespeicherte Änderungen sofort übernehmen statt über „Änderungen übernehmen“ (START.md, Abschnitt 0)
+  auto_merge: false
+limits:
+  actions_minutes_monthly: 8667
 typesetting:
-  # Buchsatz für PDF, DOCX und EPUB der Auflagen (Projekteinstellungen)
-  page_size: a5        # a5 | 12x19 | 13.5x21.5 | a4
-  font: serif          # serif | sans
-  font_size: 11        # 10 | 10.5 | 11 | 11.5 | 12 (pt)
-  title_page: true     # Titelei: Titelseite
-  imprint: true        # Titelei: Impressum
-  toc: true            # Inhaltsverzeichnis
-  toc_depth: 1         # 1 = nur Kapitel, 2 = Kapitel und Abschnitte
-
-# Kapitel in Reihenfolge; Abschnitte je Kapitel in Reihenfolge.
-# Sichtbare Nummern ergeben sich aus der Reihenfolge, IDs bleiben stabil.
-#   - id: ch-01-einleitung
-#     title: "Einleitung"
-#     path: chapters/01-einleitung
-#     status: planned
-#     sections:
-#       - id: sec-01-01-zielsetzung
-#         title: "Zielsetzung"
-#         path: chapters/01-einleitung/sections/01-zielsetzung.md
+  page_size: a5
+  font: serif
+  font_size: 11
+  title_page: true
+  imprint: true
+  toc: true
+  toc_depth: 1
 structure:
-  chapters: []
-
+  chapters:
+  - id: ch-01-golf-von-policastro
+    title: Golf von Policastro
+    path: chapters/01-golf-von-policastro
+    status: in_progress
+    sections:
+    - id: sec-01-01-ueberblick
+      title: Überblick
+      path: chapters/01-golf-von-policastro/sections/01-ueberblick.md
+  - id: ch-02-von-scalea-bis-amantea
+    title: Von Scalea bis Amantea
+    path: chapters/02-von-scalea-bis-amantea
+    status: in_progress
+    sections:
+    - id: sec-02-01-ueberblick
+      title: Überblick
+      path: chapters/02-von-scalea-bis-amantea/sections/01-ueberblick.md
+  - id: ch-03-golf-von-sant-eufemia
+    title: Golf von Sant'Eufemia
+    path: chapters/03-golf-von-sant-eufemia
+    status: in_progress
+    sections:
+    - id: sec-03-01-ueberblick
+      title: Überblick
+      path: chapters/03-golf-von-sant-eufemia/sections/01-ueberblick.md
+  - id: ch-04-tropea-und-capo-vaticano
+    title: Tropea und Capo Vaticano
+    path: chapters/04-tropea-und-capo-vaticano
+    status: in_progress
+    sections:
+    - id: sec-04-01-ueberblick
+      title: Überblick
+      path: chapters/04-tropea-und-capo-vaticano/sections/01-ueberblick.md
+  - id: ch-05-golf-von-gioia
+    title: Golf von Gioia
+    path: chapters/05-golf-von-gioia
+    status: in_progress
+    sections:
+    - id: sec-05-01-ueberblick
+      title: Überblick
+      path: chapters/05-golf-von-gioia/sections/01-ueberblick.md
 public:
-  site: true
-  search: true
-  feedback: "off"
-  theme: revier
+  show: false
+style:
+  perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
+  tense: Präsens
+  address: keine direkte Leseransprache als Grundform; Handlungsempfehlungen knapp im Imperativ oder unpersönlich
+  register: neutrales Standarddeutsch für Leser in Deutschland, Österreich und der Schweiz; seemännische Fachsprache auf dem Niveau eines Segelscheins
+  tone:
+  - sachlich
+  - knapp und nüchtern, wie ein Hafenhandbuch
+  features:
+  - Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten
+  - Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend
+  - Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen
+  - Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben
+  - keine touristischen Werbeformeln, keine Anekdoten
+  source: übernommen aus Band 1 (Revier Adria) am 29.11.2026
+ai_disclosure:
+  mode: functions
+  placement: imprint
+sources:
+  bibliography:
+    title: Für die Recherche verwendete Quellen
