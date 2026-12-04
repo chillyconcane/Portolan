@@ -1,0 +1,23 @@
+{
+  "key": "test-golf-von-triest-slowenien-und-westistrien",
+  "branch": "buch/test-golf-von-triest-slowenien-und-westistrien",
+  "title": "Golf von Triest, Slowenien und Westistrien",
+  "bbox": [
+    12.95,
+    44.65,
+    14.25,
+    45.92
+  ],
+  "places": [
+    "Triest",
+    "Koper",
+    "Poreč",
+    "Rovinj",
+    "Pula"
+  ],
+  "png_sha256": "580aa6d26fe0e7dafee7f0f3913da14879e9421a55d2cc7b286725874a665dd1",
+  "status": "stored",
+  "path": "/home/oe6pld/Dokumente/ChatGPT/Portolan/test-skizzen-20261204/books/test-golf-von-triest-slowenien-und-westistrien",
+  "image_id": "ref-img-gebietsskizze-golf-von-triest-slowenien-und-west",
+  "image_file": "reference-images/ref-img-gebietsskizze-golf-von-triest-slowenien-und-west.png"
+}
