@@ -1,0 +1,96 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Capo Falcone",
+      "point": {
+        "lat": 40.96666666666667,
+        "lon": 8.2
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "12.47, S. 291"
+    },
+    {
+      "label": "Asinara",
+      "point": {
+        "lat": 41.06666666666667,
+        "lon": 8.266666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "12.48, S. 291"
+    },
+    {
+      "label": "Punta Scorno",
+      "point": {
+        "lat": 41.11666666666667,
+        "lon": 8.316666666666666
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "12.48, S. 291"
+    },
+    {
+      "label": "Punta Tramontana",
+      "point": {
+        "lat": 40.88333333333333,
+        "lon": 8.633333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "12.50, S. 293"
+    },
+    {
+      "label": "Capo Testa",
+      "point": {
+        "lat": 41.233333333333334,
+        "lon": 9.133333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "12.51, S. 293"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+  "sources": [
+    {
+      "id": "src-parco-asinara-arrivo",
+      "type": "webpage",
+      "title": "Come arrivare: accesso privato e campi boe",
+      "author": [
+        {
+          "literal": "Parco Nazionale dell’Asinara"
+        }
+      ],
+      "URL": "https://www.parcoasinara.org/visitare-il-parco/come-arrivare/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    },
+    {
+      "id": "src-adsp-sardegna-piani-2026",
+      "type": "webpage",
+      "title": "Documento di programmazione strategica di sistema 2026",
+      "author": [
+        {
+          "literal": "Autorità di Sistema Portuale del Mare di Sardegna"
+        }
+      ],
+      "URL": "https://www.adspmaredisardegna.it/dpss-2026/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 291–293; PDF-Seiten 298–300."
+}

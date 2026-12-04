@@ -85,7 +85,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Stintino und die Asinara-Durchlässe
       path: chapters/01-stintino-und-die-asinara/sections/01-ueberblick.md
   - id: ch-02-porto-torres
     title: Porto Torres
@@ -93,7 +93,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Porto Torres
       path: chapters/02-porto-torres/sections/01-ueberblick.md
   - id: ch-03-castelsardo
     title: Castelsardo
@@ -101,7 +101,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Castelsardo und die Golfostseite
       path: chapters/03-castelsardo/sections/01-ueberblick.md
   - id: ch-04-von-isola-rossa-bis-capo-testa
     title: Von Isola Rossa bis Capo Testa
@@ -109,7 +109,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Isola Rossa bis Capo Testa
       path: chapters/04-von-isola-rossa-bis-capo-testa/sections/01-ueberblick.md
 public:
   show: true
@@ -131,3 +131,7 @@ style:
 ai_disclosure:
   mode: functions
   placement: imprint
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

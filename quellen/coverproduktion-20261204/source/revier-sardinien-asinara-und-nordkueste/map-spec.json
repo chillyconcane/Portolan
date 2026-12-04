@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    8,
+    40.75,
+    9.3,
+    41.35
+  ],
+  "places": [
+    {
+      "label": "Capo Falcone",
+      "lat": 40.96666666666667,
+      "lon": 8.2,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.47, S. 291"
+    },
+    {
+      "label": "Asinara",
+      "lat": 41.06666666666667,
+      "lon": 8.266666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.48, S. 291"
+    },
+    {
+      "label": "Punta Scorno",
+      "lat": 41.11666666666667,
+      "lon": 8.316666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.48, S. 291"
+    },
+    {
+      "label": "Punta Tramontana",
+      "lat": 40.88333333333333,
+      "lon": 8.633333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.50, S. 293"
+    },
+    {
+      "label": "Capo Testa",
+      "lat": 41.233333333333334,
+      "lon": 9.133333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.51, S. 293"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Capo Falcone",
+      "lat": 40.96666666666667,
+      "lon": 8.2,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Asinara",
+      "lat": 41.06666666666667,
+      "lon": 8.266666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Punta Scorno",
+      "lat": 41.11666666666667,
+      "lon": 8.316666666666666,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Punta Tramontana",
+      "lat": 40.88333333333333,
+      "lon": 8.633333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Capo Testa",
+      "lat": 41.233333333333334,
+      "lon": 9.133333333333333,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}
