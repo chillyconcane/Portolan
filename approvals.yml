@@ -1,1 +1,57 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:10+00:00'
+  by: chillyconcane
+  commit: 50377a1b9307052e1132617fabe78062a0a53c85
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-01-02-molen-wirbel-und-reedezuweisung
+  action: granted
+  at: '2026-12-04T21:38:10+00:00'
+  by: chillyconcane
+  commit: 50377a1b9307052e1132617fabe78062a0a53c85
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:10+00:00'
+  by: chillyconcane
+  commit: 50377a1b9307052e1132617fabe78062a0a53c85
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
+  action: granted
+  at: '2026-12-04T21:38:10+00:00'
+  by: chillyconcane
+  commit: 50377a1b9307052e1132617fabe78062a0a53c85
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:10+00:00'
+  by: chillyconcane
+  commit: 50377a1b9307052e1132617fabe78062a0a53c85
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-02-wind-wasserstand-und-ansteuerungsverkehr
+  action: granted
+  at: '2026-12-04T21:38:10+00:00'
+  by: chillyconcane
+  commit: 50377a1b9307052e1132617fabe78062a0a53c85
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:10+00:00'
+  by: chillyconcane
+  commit: 50377a1b9307052e1132617fabe78062a0a53c85
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-04-02-el-balis-caldetes-und-arenys
+  action: granted
+  at: '2026-12-04T21:38:10+00:00'
+  by: chillyconcane
+  commit: 50377a1b9307052e1132617fabe78062a0a53c85
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'

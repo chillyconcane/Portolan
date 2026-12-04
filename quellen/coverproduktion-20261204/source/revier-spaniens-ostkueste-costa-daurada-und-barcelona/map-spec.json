@@ -1,0 +1,91 @@
+{
+  "bbox": [
+    1.05,
+    40.95,
+    2.7,
+    41.72
+  ],
+  "places": [
+    {
+      "label": "Tarragona",
+      "lat": 41.1,
+      "lon": 1.2333333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.28, S. 64 / PDF 74"
+    },
+    {
+      "label": "Vilanova",
+      "lat": 41.21666666666667,
+      "lon": 1.7333333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.29, S. 67 / PDF 77"
+    },
+    {
+      "label": "Sitges",
+      "lat": 41.233333333333334,
+      "lon": 1.8,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.29, S. 68 / PDF 78"
+    },
+    {
+      "label": "Barcelona",
+      "lat": 41.35,
+      "lon": 2.1666666666666665,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.30, S. 68 / PDF 78"
+    },
+    {
+      "label": "El Masnou",
+      "lat": 41.483333333333334,
+      "lon": 2.3166666666666664,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.32, S. 74 / PDF 84"
+    },
+    {
+      "label": "Caldetes",
+      "lat": 41.56666666666667,
+      "lon": 2.533333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.33, S. 75 / PDF 85"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Tarragona",
+      "lon": 1.2333333333333334,
+      "lat": 41.1,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Vilanova",
+      "lon": 1.7333333333333334,
+      "lat": 41.21666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Sitges",
+      "lon": 1.8,
+      "lat": 41.233333333333334,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Barcelona",
+      "lon": 2.1666666666666665,
+      "lat": 41.35,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "El Masnou",
+      "lon": 2.3166666666666664,
+      "lat": 41.483333333333334,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Caldetes",
+      "lon": 2.533333333333333,
+      "lat": 41.56666666666667,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+}

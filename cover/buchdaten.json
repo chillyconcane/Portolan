@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-spaniens-ostkueste-costa-daurada-und-barcelona",
+  "source_commit": "50377a1b9307052e1132617fabe78062a0a53c85",
+  "title": "Costa Daurada und Barcelona",
+  "title_short": "Costa Daurada und Barcelona",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

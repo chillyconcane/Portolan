@@ -1,0 +1,151 @@
+{
+  "branch": "buch/revier-spaniens-ostkueste-costa-daurada-und-barcelona",
+  "source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 3.28–3.33, gedruckte S. 64–75, PDF-S. 74–85. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-tarragona",
+      "sections": [
+        {
+          "title": "Tarragona: Hafen und Witterung",
+          "manuscript": "Tarragona liegt nordöstlich Cap Salous und umfasst den großen Handelshafen sowie vorgelagerte Ölterminals. Kathedrale und Befestigungsreste auf dem Stadthügel, Silos und Raffinerie prägen das Ansteuerungsbild. Die NGA beschreibt guten Ostwindschutz, aber fehlenden Westwindschutz. Südwest kann direkt in die Einfahrt blasen und schwere See heben. Der Wasserstand kann windabhängig um 0,9 m steigen oder fallen. [@src-nga-pub131-2025, Abschn. 3.28, S. 64–67]"
+        },
+        {
+          "title": "Molen, Wirbel und Reedezuweisung",
+          "manuscript": "Starke Wirbel vor den Molenköpfen erfordern besondere Vorsicht; bei schwerer See rät die NGA vom Einlaufen ab. Die Reede liegt östlich des Wellenbrechers und wird mit dem Lotsendienst abgestimmt. Rohrleitungen begründen zusätzliche Ankerverbote. Die Quelle nennt Ausbauarbeiten ohne heutigen Abschlussnachweis; aus diesen Meldungen wird kein aktueller Baustand abgeleitet. Fähr-, Fracht-, Öl- und Yachtanlagen bleiben getrennte betriebliche Bereiche. [@src-nga-pub131-2025, Abschn. 3.28, S. 66–67]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-vilanova-i-la-geltru-und-sitges",
+      "sections": [
+        {
+          "title": "Vilanova i la Geltrú",
+          "manuscript": "Die Küste östlich Tarragonas wechselt zunächst zwischen Hügeln, Sandstränden und Felsspitzen. Bei starkem auflandigem Wind bricht See über Felsgrund weit draußen. Vilanova besitzt einen durch Wellenbrecher geschützten Hafen für Freizeitboote, Fischerei und kleinere Küstenschiffe. Die NGA nennt bei ablandigem Wind außen 7 bis 11 m über Sand. Süd-südöstlich liegt die isolierte Untiefe El Montanazo mit 17,7 m. Kirchen und industrielle Schornsteine bilden das Stadtbild. [@src-nga-pub131-2025, Abschn. 3.29, S. 67–68]"
+        },
+        {
+          "title": "Sitges, Garraf und die Küste zum Llobregat",
+          "manuscript": "Sitges ist an der Kirche auf einem Felsvorsprung erkennbar. Die NGA nennt bei Nordwestwind 10 bis 12 m über Sand; der Yachthafen liegt östlich des Ortes. Garraf ist versandungsanfällig. Vor der langen Vallbona-Küste brechen schwere See und landwärts setzender Strom; die NGA verlangt Abstand. Beim Runden nahe der Llobregat-Mündung nennt sie mindestens 2 sm. Rohrleitungen und Mündungsablagerungen sind von den separaten Marinaeinfahrten zu unterscheiden. [@src-nga-pub131-2025, Abschn. 3.29, S. 68]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-barcelona",
+      "sections": [
+        {
+          "title": "Barcelona: Hafen und Großlandmarken",
+          "manuscript": "Barcelona liegt hinter einem ausgedehnten Wellenbrechersystem. Montjuïc bildet die Nahlandmarke, Montserrat und Montseny das entfernte Gebirgsbild. Die NGA warnt, dass Molenfeuer in Stadtlichtern und tagsüber zwischen Hafenbauten schwer auszumachen sind. Port Vell und seine Freizeitflächen sind von Container-, Fähr-, Kreuzfahrt-, Tanker- und Werftbecken zu unterscheiden. Die angegebenen kommerziellen Tiefen sind gebaggert und bedürfen aktueller Bestätigung. [@src-nga-pub131-2025, Abschn. 3.30, S. 68–72]"
+        },
+        {
+          "title": "Wind, Wasserstand und Ansteuerungsverkehr",
+          "manuscript": "Von Herbst bis Winter erzeugen Winde zwischen Nord über Ost bis Süd schwere See an der Einfahrt und Dünung im Außenbecken. Plötzliche Winddrehungen verursachen gefährliche Kreuzsee für kleine Fahrzeuge. Südostwind kann wechselnde Strömungen in der Einfahrt erzeugen. Auflandiger Wind hebt nach NGA den Wasserstand um bis 0,9 m, ablandiger senkt ihn um 0,3 m. Die Reede schützt nur gegen ablandigen Wind und ist im Winter gefährlich. Zugangskanäle, Reedezuweisung und Kabelverbote sind keine frei wählbare Außenliegefläche. [@src-nga-pub131-2025, Abschn. 3.30, S. 68–73]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-der-maresme-von-el-masnou-bis-arenys-de-mar",
+      "sections": [
+        {
+          "title": "El Masnou bis Mataró",
+          "manuscript": "El Masnou besitzt einen Yachthafen vor dem markanten Turó de Mona. Los Colls bildet seewärts eine Sandbank mit 6 bis 9 m. Premià besitzt einen eigenen Hafen; vor Vilassar liegt felsiger Grund und ein Kabelgebiet mit Anker- und Fischereiverbot. Matarós Reede bietet nach NGA örtlichen Südwestschutz, ist aber vollständig gegen Nordost ausgesetzt. Die alte Reihe offener Reeden darf nicht als durchgehend geschützte Küstenroute gelesen werden. [@src-nga-pub131-2025, Abschn. 3.31–3.33, S. 74–75]"
+        },
+        {
+          "title": "El Balís, Caldetes und Arenys",
+          "manuscript": "El Balís ist ein durch Wellenbrecher geschützter Yachthafen; süd-südöstlich liegt die steinige Bank El Vell mit 15,7 m. Caldetes und Arenys folgen nordöstlich. Die NGA nennt vor Arenys 6 m für kleine Fahrzeuge, warnt für größere aber vor sandbedeckten Felsbänken bis 1,5 sm vom Ufer. Nordöstlich Richtung Calella und Malgrat wird die flache Küste durch weitere Bänke und Hindernisse begleitet; sie gehört nur mit eigener Kartenprüfung zu einer Fortsetzung des Törns. [@src-nga-pub131-2025, Abschn. 3.33, S. 75]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [],
+  "map": {
+    "bbox": [
+      1.05,
+      40.95,
+      2.7,
+      41.72
+    ],
+    "places": [
+      {
+        "label": "Tarragona",
+        "lat": 41.1,
+        "lon": 1.2333333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "3.28, S. 64 / PDF 74"
+      },
+      {
+        "label": "Vilanova",
+        "lat": 41.21666666666667,
+        "lon": 1.7333333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "3.29, S. 67 / PDF 77"
+      },
+      {
+        "label": "Sitges",
+        "lat": 41.233333333333334,
+        "lon": 1.8,
+        "source": "src-nga-pub131-2025",
+        "locator": "3.29, S. 68 / PDF 78"
+      },
+      {
+        "label": "Barcelona",
+        "lat": 41.35,
+        "lon": 2.1666666666666665,
+        "source": "src-nga-pub131-2025",
+        "locator": "3.30, S. 68 / PDF 78"
+      },
+      {
+        "label": "El Masnou",
+        "lat": 41.483333333333334,
+        "lon": 2.3166666666666664,
+        "source": "src-nga-pub131-2025",
+        "locator": "3.32, S. 74 / PDF 84"
+      },
+      {
+        "label": "Caldetes",
+        "lat": 41.56666666666667,
+        "lon": 2.533333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "3.33, S. 75 / PDF 85"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Tarragona",
+        "lon": 1.2333333333333334,
+        "lat": 41.1,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Vilanova",
+        "lon": 1.7333333333333334,
+        "lat": 41.21666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Sitges",
+        "lon": 1.8,
+        "lat": 41.233333333333334,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Barcelona",
+        "lon": 2.1666666666666665,
+        "lat": 41.35,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "El Masnou",
+        "lon": 2.3166666666666664,
+        "lat": 41.483333333333334,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Caldetes",
+        "lon": 2.533333333333333,
+        "lat": 41.56666666666667,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+  },
+  "cover_back": "Tarragona und Barcelona bilden die großen Handelshäfen dieses Küstenraums. Dazwischen liegen Vilanova, Sitges und die felsigen Abschnitte bei Garraf. Nordöstlich Barcelonas setzt sich der Maresme mit El Masnou, Premià, Mataró und Arenys als überwiegend offene, von einzelnen Häfen gegliederte Küste fort.\n\nFracht-, Fähr- und Tankerbecken sind von den Marinas und kleineren Fischereihäfen zu unterscheiden. Flussmündungen, Sandstrände und Felsbänke begleiten die Zufahrten. Hinter den niedrigen Ufern stehen markante Gebirgszüge; innerhalb der Städte können Hafenfeuer dagegen zwischen Gebäuden und Lichtern schwer erkennbar sein.\n\nAuflandiger Wind erzeugt Brandung und landwärts setzenden Strom, während plötzliche Winddrehungen Kreuzsee verursachen können. Vor Tarragona wirken zusätzlich starke Wirbel an den Molenköpfen. Die offenen Reeden des Maresme bieten jeweils nur begrenzten Windschutz; Kabel, Leitungen und Felsbänke schränken ihre Nutzung ein."
+}

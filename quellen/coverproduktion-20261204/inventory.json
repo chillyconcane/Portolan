@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-spaniens-ostkueste-costa-daurada-und-barcelona",
+    "branch": "buch/revier-spaniens-ostkueste-costa-daurada-und-barcelona",
+    "sha": "50377a1b9307052e1132617fabe78062a0a53c85",
+    "library": {
+      "title_short": "Costa Daurada und Barcelona",
+      "title": "Costa Daurada und Barcelona"
+    },
+    "manuscript_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 3.28–3.33, gedruckte S. 64–75, PDF-S. 74–85. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]
