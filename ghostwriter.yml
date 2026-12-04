@@ -120,7 +120,7 @@ structure:
       title: Überblick
       path: chapters/05-piombino-und-der-kanal-von-piombino/sections/01-ueberblick.md
 public:
-  show: false
+  show: true
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
