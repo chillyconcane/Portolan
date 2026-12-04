@@ -1,0 +1,1 @@
+SPECS={'revier-tuerkische-aegaeis-grundlagen': ((25.35, 36.35, 29.0, 40.85), [('Bozburun', 36.69, 28.05), ('Bodrum', 37.04, 27.43), ('İzmir', 38.42, 27.14), ('Ayvalık', 39.32, 26.69), ('Çanakkale', 40.15, 26.41)])}
