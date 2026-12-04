@@ -1,0 +1,84 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Hydra",
+      "point": {
+        "lat": 37.35,
+        "lon": 23.466666666666665
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "12.28, S.201"
+    },
+    {
+      "label": "Poros",
+      "point": {
+        "lat": 37.5,
+        "lon": 23.45
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "13.4, S.206"
+    },
+    {
+      "label": "Ägina",
+      "point": {
+        "lat": 37.71666666666667,
+        "lon": 23.5
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "13.7, S.206"
+    },
+    {
+      "label": "Piräus",
+      "point": {
+        "lat": 37.93333333333333,
+        "lon": 23.633333333333333
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "13.15, S.208"
+    },
+    {
+      "label": "Sounion",
+      "point": {
+        "lat": 37.65,
+        "lon": 24.033333333333335
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "13.11, S.207"
+    },
+    {
+      "label": "Elefsina",
+      "point": {
+        "lat": 38.03333333333333,
+        "lon": 23.55
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "13.29, S.215"
+    }
+  ],
+  "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt.",
+  "sources": [
+    {
+      "id": "src-hnhs-ntm-20261204",
+      "type": "webpage",
+      "title": "Notices to Mariners",
+      "author": [
+        {
+          "literal": "Hellenic Navy Hydrographic Service"
+        }
+      ],
+      "URL": "https://hnhs.gr/en/online-services/notices-to-mariners/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.12.27–12.29,13.1–13.15,13.17–13.29; gedruckte S.201–216, PDF-S.197–211."
+}

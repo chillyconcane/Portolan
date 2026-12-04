@@ -1,0 +1,20 @@
+{
+  "branch": "buch/revier-rund-um-athen-saronischer-golf",
+  "expected_head": "6e4486c667552c7f54a53f86c80382678136d2eb",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.12.27–12.29,13.1–13.15,13.17–13.29; gedruckte S.201–216, PDF-S.197–211.",
+  "section_count": 14,
+  "manuscript_approval": false,
+  "writing_approval_changed": false,
+  "source_file_sha256": [
+    {
+      "file": "pub131-2025.pdf",
+      "pages": 521,
+      "sha256": "ab23256a81490e9dd4ccd883b829901fb8b06accaf90ab41a142f7a929f9eeaf"
+    },
+    {
+      "file": "pub132-2020.pdf",
+      "pages": 301,
+      "sha256": "aac71644e35de5e2b2f982d828e9b83254bd62be7c6edcbb44305f9645c3fff2"
+    }
+  ]
+}

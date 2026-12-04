@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-rund-um-athen-saronischer-golf",
+    "branch": "buch/revier-rund-um-athen-saronischer-golf",
+    "sha": "6e4486c667552c7f54a53f86c80382678136d2eb",
+    "library": {
+      "title_short": "Saronischer Golf",
+      "title": "Saronischer Golf"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.12.27–12.29,13.1–13.15,13.17–13.29; gedruckte S.201–216, PDF-S.197–211.",
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt.",
+    "coordinate_sources": [
+      "src-nga-pub132-2020-stand2024"
+    ]
+  }
+]
