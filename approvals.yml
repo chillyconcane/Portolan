@@ -405,3 +405,10 @@ entries:
   by: ploeffler
   commit: cf604071f28a265f70b211c0a10a31076e9d513e
   note: content_sha256=e21dbcf52c9ce3c0ec120c6f51b2638609e3c23ef97dd8b5e8882ea37965756e
+- kind: image
+  id: ref-img-cover-dubrovnik-und-montenegro-portolan-20261204
+  action: granted
+  at: '2026-12-04T21:06:06.555860+00:00'
+  by: ploeffler
+  commit: d230306f610f5dd3fe5a017f544fccb778aacd52
+  note: 'Ausdrückliche Bildfreigabe im Chat: bilder freigeben und übernehmen. Vollständiger Umschlag; keine Druckfreigabe.'
