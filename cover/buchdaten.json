@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-provence-und-golfe-du-lion-die-kueste-des-languedoc",
+  "source_commit": "fe43147c4cce613ac684748ecf8daf2e99cbb6f9",
+  "title": "Die Küste des Languedoc",
+  "title_short": "Die Küste des Languedoc",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

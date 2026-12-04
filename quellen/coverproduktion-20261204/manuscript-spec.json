@@ -1,0 +1,164 @@
+{
+  "branch": "buch/revier-provence-und-golfe-du-lion-die-kueste-des-languedoc",
+  "source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.7–9.13, gedruckte S. 156–163, PDF-S. 165–172. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-port-la-nouvelle-und-gruissan",
+      "sections": [
+        {
+          "title": "Port-la-Nouvelle: Kanal und Wetter",
+          "manuscript": "Der Hafen ist in der NGA als Kanal mit offenen Becken zwischen Meer und Étang de Sigean beschrieben. Nordwestwind senkt, Südostwind hebt den Wasserstand; bei anhaltendem starkem Südost werden erhebliche Abweichungen gemeldet. Auflandiger Wind bewirkt Versandung und veränderliche Kanaltiefen. Die als Warteflächen ausgewiesenen Reeden nordöstlich des Kanals sind bei auf Ost oder Südost drehendem Wind unverzüglich zu verlassen. See kann nahe der Einfahrt brechen. Die Tiefenwerte der Ausgabe beschreiben den Stand Juli 2025, keinen bestätigten Ausbauzustand 2026. [@src-nga-pub131-2025, Abschn. 9.7, S. 156–157]"
+        },
+        {
+          "title": "Gruissan und die Zwischenküste",
+          "manuscript": "Gruissan liegt nordöstlich an der niedrigen Küste hinter Schutzmolen. Südöstlich der Einfahrt verzeichnet die NGA ein Verbotsgebiet; weiter nordöstlich zieht eine Rohrleitung seewärts, nahebei liegt die Untiefe Pech Rouge. Vor Grau de la Vieille Nouvelle liegt eine Hindernisfläche mit 8 m. Die NGA nennt außerdem Löschflugzeugbetrieb und das 2024 in Entwicklung befindliche schwimmende Windprojekt Folmed vor Port-la-Nouvelle. Dessen damaliger Bauhinweis ist keine heutige Betriebs- oder Freigabemeldung. [@src-nga-pub131-2025, Abschn. 9.7–9.8, S. 157]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-von-narbonne-plage-bis-cap-dagde",
+      "sections": [
+        {
+          "title": "Narbonne-Plage bis zur Orb-Mündung",
+          "manuscript": "Narbonne-Plage ist ein großer Yachthafen zwischen Wellenbrechern. Östlich liegen beschränkte Flächen; Rocher Saint-Pierre ist eine auffällige niedrige Landmarke. Valras besitzt Hafenanlagen innerhalb der Orb-Mündung, erkennbar an großen Uferbauten und Wasserturm. Die Quelle beschreibt diese Mündungshäfen, gibt aber keine verlässlich heutige Barren- oder Gastliegetiefe an. Die Lage zwischen niedriger Küste und Mündungsablagerungen verlangt eigene Hafeninformationen. [@src-nga-pub131-2025, Abschn. 9.8, S. 157–158]"
+        },
+        {
+          "title": "Cap d’Agde und Brescou",
+          "manuscript": "Cap d’Agde ist niedrig und felsig; der isolierte kegelförmige Mont d’Agde bildet die Landmarke. Zwischen Kap und Hérault-Mündung liegen Felsen und Felsspitzen. Brescou ist von Gefahren und unreinem Grund umgeben. Die NGA nennt östlich bis nordöstlich des Kaps bei West und Nordwest 5 bis 6 m über Sand und Fels mit schlechtem Halt. Fischhabitate und Ankerverbotsflächen liegen zusätzlich vor der Küste. Die Marina westlich des Kaps und Ambonne nordöstlich sind getrennte Anlagen. [@src-nga-pub131-2025, Abschn. 9.9, S. 158]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-sete-und-der-etang-de-thau",
+      "sections": [
+        {
+          "title": "Sète: Strömung und Einfahrten",
+          "manuscript": "Sète liegt am Fuß des Mont Saint-Clair. Der Hafen umfasst Außenhafen, Kanalbecken, Industrieanlagen im Étang de Thau und einen Offshore-Terminal. Vor dem Eingang setzt Strom gewöhnlich südwestlich mit 1 bis 3 kn; im Hafen können durch Wasseraustausch mit der Lagune 3 bis 4 kn auftreten. Nordwestwind verstärkt den Ausstrom, Seewind gewöhnlich den Einstrom. Die westliche Einfahrt ist flach und teilweise versperrt; die NGA nennt sie nur für kleine ortskundige Fahrzeuge. Die östliche Haupteinfahrt wird betrieblich geregelt. [@src-nga-pub131-2025, Abschn. 9.10, S. 158–161]"
+        },
+        {
+          "title": "Étang de Thau und Hafennutzung",
+          "manuscript": "Ein betonntes Fahrwasser verbindet den Hafen mit der industriell genutzten Ostseite des Étang de Thau. Die NGA nennt hierfür 7,5 m, jedoch nur 2 m im Kanal vom Hafen Marseillan-Plage zur Lagune. Diese unterschiedlichen Zugänge sind nicht austauschbar. Brücken, Fahrwasserbreiten und Lotsen- beziehungsweise Hafenfreigaben begrenzen die Passage. Vor Sète liegen außerdem Kabel, beschränkte Reeden und Wrackmeldungen. Die allgemeinen Handelskais ergeben keine frei verfügbare Freizeitbelegung. [@src-nga-pub131-2025, Abschn. 9.9–9.10, S. 158–161]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-von-frontignan-bis-la-grande-motte",
+      "sections": [
+        {
+          "title": "Frontignan und Palavas",
+          "manuscript": "Frontignan-Le Peyrade bildet den Zugang zum Rhône-Sète-Kanal, während die große Marina Frontignan separat nordöstlich liegt. Dazwischen und weiter vor der Küste liegen künstliche Fischhabitate und Hindernisflächen. Palavas ist ein Kleinfahrzeug- und Yachthafen vor markanten Uferbauten. Die Kirche Maguelonne im Pinienbestand und die hinterliegenden Höhen dienen der Orientierung an der niedrigen Küste. Ein als ungefähr 6 m tief gemeldetes Wrack liegt süd-südöstlich der Leitung vor Palavas. [@src-nga-pub131-2025, Abschn. 9.11, S. 162]"
+        },
+        {
+          "title": "La Grande-Motte",
+          "manuscript": "La Grande-Motte ist an den pyramidenförmigen Gebäuden erkennbar und durch zwei Wellenbrecher geschützt. Westlich folgen die niedrigen Ufer um Grau de Pérols. Der Golfe d’Aigues-Mortes besitzt parallel zum Nordufer felsige Bänke und Kanten bis weit vor die Küste. Die NGA warnt vor gefährlichem Ankergrund und betrachtet das Ankern im Golf insgesamt nicht als sicher, auch wenn bei Windstille oder Nordwest außerhalb der Bänke vorübergehend gelegen werden kann. [@src-nga-pub131-2025, Abschn. 9.12, S. 162]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-port-camargue-und-le-grau-du-roi",
+      "sections": [
+        {
+          "title": "Le Grau-du-Roi und Port-Camargue",
+          "manuscript": "Le Grau-du-Roi liegt an der seeseitigen Öffnung des Kanals nach Aigues-Mortes. Die von Molen gefasste Einfahrt dient vorwiegend Fischerei und Yachten. Port-Camargue ist der getrennte große Yachthafen süd-südwestlich davon. Die weiter südlich gelegene Öffnung eines flachen Kanals ist nicht mit der Marinaeinfahrt gleichzusetzen. Ein gefährliches Wrack wird west-südwestlich Le Grau-du-Rois gemeldet. [@src-nga-pub131-2025, Abschn. 9.12, S. 162]"
+        },
+        {
+          "title": "Espiguette und die wandernde Flachküste",
+          "manuscript": "Pointe de l’Espiguette ist eine veränderliche Sandspitze. Die NGA meldet westwärtiges Wachstum und 5 m bis etwa 1 sm vor der Küste. Die hohen Dünen Les Baronnets und der Feuerturm bilden die wenigen sichtbaren Merkmale. Weiter östlich bis Fos ist die Küste sehr niedrig, lagunengesäumt und arm an Landmarken; zahlreiche gefährliche Wracks liegen vor ihr. Die in der Quelle genannten jährlichen Wachstumsraten sind historische Meldungen und werden nicht linear auf die heutige Lage fortgeschrieben. [@src-nga-pub131-2025, Abschn. 9.13, S. 162–163]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [],
+  "map": {
+    "bbox": [
+      2.95,
+      42.9,
+      4.3,
+      43.7
+    ],
+    "places": [
+      {
+        "label": "Port-la-Nouvelle",
+        "lat": 43.016666666666666,
+        "lon": 3.066666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.7, S. 156 / PDF 165"
+      },
+      {
+        "label": "Rocher Saint-Pierre",
+        "lat": 43.18333333333333,
+        "lon": 3.183333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.8, S. 158 / PDF 167"
+      },
+      {
+        "label": "Cap d’Agde",
+        "lat": 43.266666666666666,
+        "lon": 3.5166666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.9, S. 158 / PDF 167"
+      },
+      {
+        "label": "Sète",
+        "lat": 43.4,
+        "lon": 3.7,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.10, S. 158 / PDF 167"
+      },
+      {
+        "label": "Palavas",
+        "lat": 43.53333333333333,
+        "lon": 3.9333333333333336,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.11, S. 162 / PDF 171"
+      },
+      {
+        "label": "Espiguette",
+        "lat": 43.483333333333334,
+        "lon": 4.133333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.13, S. 162 / PDF 171"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Port-la-Nouvelle",
+        "lon": 3.066666666666667,
+        "lat": 43.016666666666666,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Rocher Saint-Pierre",
+        "lon": 3.183333333333333,
+        "lat": 43.18333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Cap d’Agde",
+        "lon": 3.5166666666666666,
+        "lat": 43.266666666666666,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Sète",
+        "lon": 3.7,
+        "lat": 43.4,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Palavas",
+        "lon": 3.9333333333333336,
+        "lat": 43.53333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Espiguette",
+        "lon": 4.133333333333334,
+        "lat": 43.483333333333334,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+  },
+  "cover_back": "Die Languedoc-Küste führt von Port-la-Nouvelle und Gruissan über die Mündungshäfen bei Narbonne und Valras nach Agde und Sète. Östlich folgen Frontignan, Palavas und die Häfen des Golfe d’Aigues-Mortes. Niedrige Sandbarrieren trennen das offene Meer von den dahinterliegenden Lagunen.\n\nMündungskanäle, künstliche Hafenbecken und der felsige Vorsprung von Agde schaffen unterschiedliche Zufahrten. Brescou liegt auf unreinem Grund vor der Küste. Sète verbindet Handelsbecken und Kanäle mit dem Étang de Thau; dort bestimmt der Wasseraustausch mit der Lagune die Strömungsverhältnisse im Hafen.\n\nAuflandiger Wind bringt Versandung, Brandung und steigende Wasserstände. Bei Sète kann kräftiger Lagunenstrom hinzukommen. Felsbänke und künstliche Fischhabitate begrenzen die äußeren Liegeflächen; im Golfe d’Aigues-Mortes ergibt sich aus der weiten Wasserfläche deshalb keine durchgehend sichere Ankerreede für Freizeitfahrzeuge."
+}
