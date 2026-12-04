@@ -1,0 +1,23 @@
+{
+  "key": "test-kvarner",
+  "branch": "buch/test-kvarner",
+  "title": "Kvarner",
+  "bbox": [
+    13.95,
+    44.35,
+    15.2,
+    45.46
+  ],
+  "places": [
+    "Rijeka",
+    "Krk",
+    "Cres",
+    "Mali Lošinj",
+    "Rab"
+  ],
+  "png_sha256": "ead683af0c4e264db79d396985477dcbcb01e9f8ccec6b5b3734c2e66a3c1921",
+  "status": "stored",
+  "path": "/home/oe6pld/Dokumente/ChatGPT/Portolan/test-skizzen-20261204/books/test-kvarner",
+  "image_id": "ref-img-gebietsskizze-kvarner",
+  "image_file": "reference-images/ref-img-gebietsskizze-kvarner.png"
+}
