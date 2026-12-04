@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-spaniens-ostkueste-golf-von-valencia",
+  "source_commit": "b9e06d20f96fbcb40f2a41c84c31a5b059c045cf",
+  "title": "Golf von Valencia",
+  "title_short": "Golf von Valencia",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

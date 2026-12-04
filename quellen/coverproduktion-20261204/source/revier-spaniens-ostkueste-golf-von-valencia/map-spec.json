@@ -1,0 +1,104 @@
+{
+  "bbox": [
+    -0.5,
+    38.78,
+    0.85,
+    40.12
+  ],
+  "places": [
+    {
+      "label": "Oliva",
+      "lat": 38.916666666666664,
+      "lon": -0.11666666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.12, S. 54 / PDF 64"
+    },
+    {
+      "label": "Gandia",
+      "lat": 39,
+      "lon": -0.15,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.13, S. 54 / PDF 64"
+    },
+    {
+      "label": "Cullera",
+      "lat": 39.18333333333333,
+      "lon": -0.21666666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.14, S. 55 / PDF 65"
+    },
+    {
+      "label": "València",
+      "lat": 39.45,
+      "lon": -0.31666666666666665,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.15, S. 55 / PDF 65"
+    },
+    {
+      "label": "Sagunt",
+      "lat": 39.65,
+      "lon": -0.21666666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.17, S. 58 / PDF 68"
+    },
+    {
+      "label": "Castelló",
+      "lat": 39.96666666666667,
+      "lon": 0.016666666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.21, S. 61 / PDF 71"
+    },
+    {
+      "label": "Columbretes",
+      "lat": 39.9,
+      "lon": 0.6833333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.2, S. 48 / PDF 58"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Oliva",
+      "lon": -0.11666666666666667,
+      "lat": 38.916666666666664,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Gandia",
+      "lon": -0.15,
+      "lat": 39,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Cullera",
+      "lon": -0.21666666666666667,
+      "lat": 39.18333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "València",
+      "lon": -0.31666666666666665,
+      "lat": 39.45,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Sagunt",
+      "lon": -0.21666666666666667,
+      "lat": 39.65,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Castelló",
+      "lon": 0.016666666666666666,
+      "lat": 39.96666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Columbretes",
+      "lon": 0.6833333333333333,
+      "lat": 39.9,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+}

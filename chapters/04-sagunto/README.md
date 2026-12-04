@@ -1,23 +1,12 @@
 # Kapitel 4 – Sagunto
 
-## Kurzbeschreibung
-
-Industrie- und Sporthafen nördlich von Valencia.
-
-## Ziel des Kapitels
-
-Sagunto so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Überblick | `revision` |
+| 4.1 | Sagunt und seine Reeden | `revision` |
+| 4.2 | Cap Canet und La Llosa | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
