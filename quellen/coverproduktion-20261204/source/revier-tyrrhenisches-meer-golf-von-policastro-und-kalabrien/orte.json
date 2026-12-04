@@ -1,0 +1,96 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Scario",
+      "point": {
+        "lat": 40.05,
+        "lon": 15.483333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "13.58, S. 329"
+    },
+    {
+      "label": "Sapri",
+      "point": {
+        "lat": 40.06666666666667,
+        "lon": 15.633333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "13.59, S. 330"
+    },
+    {
+      "label": "Scalea-Kap",
+      "point": {
+        "lat": 39.833333333333336,
+        "lon": 15.766666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "13.62, S. 331"
+    },
+    {
+      "label": "Capo Vaticano",
+      "point": {
+        "lat": 38.61666666666667,
+        "lon": 15.833333333333334
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "13.71, S. 334"
+    },
+    {
+      "label": "Gioia Tauro",
+      "point": {
+        "lat": 38.43333333333333,
+        "lon": 15.9
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "13.73, S. 334"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+  "sources": [
+    {
+      "id": "src-parco-infreschi-2026",
+      "type": "webpage",
+      "title": "Costa degli Infreschi e della Masseta: area marina e disciplinari",
+      "author": [
+        {
+          "literal": "Parco Nazionale del Cilento, Vallo di Diano e Alburni"
+        }
+      ],
+      "URL": "https://www.cilentoediano.it/aree-marine-protette/costa-degli-infreschi-e-della-masseta/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Schutzgebietsseite mit Reglementen; abgerufen 04.12.2026."
+    },
+    {
+      "id": "src-regione-calabria-porti",
+      "type": "webpage",
+      "title": "Rete Portuale",
+      "author": [
+        {
+          "literal": "Regione Calabria"
+        }
+      ],
+      "URL": "https://www.regione.calabria.it/infrastrutture-difesa-del-suolo-e-mobilita/infrastrutture-di-trasporto/rete-portuale/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 329–334; PDF-Seiten 336–341."
+}

@@ -1,23 +1,11 @@
 # Kapitel 2 – Von Scalea bis Amantea
 
-## Kurzbeschreibung
-
-Cetraro, Paola und die offene Küste.
-
-## Ziel des Kapitels
-
-Von Scalea bis Amantea so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `revision` |
+| 2.1 | Scalea, Cirella und die Küste bis Amantea | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
