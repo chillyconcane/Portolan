@@ -1,28 +1,27 @@
 ---
 id: sec-02-01-ueberblick
 number: '2.1'
-title: Überblick
-status: planned
+title: Pantelleria
+status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
-
-# 2.1 Überblick
+# 2.1 Pantelleria
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Quellenbasierte Revierbeschreibung.
 
 ## Kurzbeschreibung
 
-Hafen und Ankerplätze der Vulkaninsel.
+Pantelleria nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 345–347, 368; PDF-Seiten 351–353, 374.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Pantelleria ist eine gebirgige Vulkaninsel unter der 834 m hohen Montagna Grande. Küstenströmungen folgen wechselnd dem Wind. Der kleine Hafen liegt nordwestlich hinter Wellenbrechern. Die NGA beschränkt Ankern auf sechs zugewiesene Bereiche nach Erlaubnis der Hafenbehörde Trapani und empfiehlt Ortskenntnis. Bei Punta Tracino nennt sie 20–22 m über Sand und Felsflecken, bei Dietro Isola 22–27 m über grobem Sand und Fels; beide Plätze setzen Ortskenntnis voraus. Hohe felsige Küsten und sehr unterschiedliche Expositionen verlangen eine windabhängige Auswahl. Verbotsflächen liegen unter anderem bei Gadir und Bue Marino. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 14.2–14.3, S. 345–346]

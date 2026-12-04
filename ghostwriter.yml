@@ -85,7 +85,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Bänke in der Straße von Sizilien
       path: chapters/01-die-strasse-von-sizilien/sections/01-ueberblick.md
   - id: ch-02-pantelleria
     title: Pantelleria
@@ -93,7 +93,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Pantelleria
       path: chapters/02-pantelleria/sections/01-ueberblick.md
   - id: ch-03-lampedusa-und-linosa
     title: Lampedusa und Linosa
@@ -101,7 +101,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Lampedusa, Linosa und Lampione
       path: chapters/03-lampedusa-und-linosa/sections/01-ueberblick.md
 public:
   show: true
@@ -123,3 +123,7 @@ style:
 ai_disclosure:
   mode: functions
   placement: imprint
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

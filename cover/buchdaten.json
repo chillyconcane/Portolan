@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-sizilien-und-malta-pantelleria-und-die-pelagischen-inseln",
+  "source_commit": "97e7801c35504d49298603b4444c343474c0feb0",
+  "title": "Pantelleria und die Pelagischen Inseln",
+  "title_short": "Pantelleria und die Pelagischen Inseln",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
