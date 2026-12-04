@@ -85,15 +85,18 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: 'Karpathos: Pigadia und Ostküste'
       path: chapters/01-karpathos/sections/01-ueberblick.md
+    - id: sec-01-02-finiki-tristomo-und-saria
+      title: Finiki, Tristomo und Saria
+      path: chapters/01-karpathos/sections/02-finiki-tristomo-und-saria.md
   - id: ch-02-kasos
     title: Kasos
     path: chapters/02-kasos
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Kasos und die nordwestlichen Inseln
       path: chapters/02-kasos/sections/01-ueberblick.md
   - id: ch-03-kastellorizo
     title: Kastellorizo
@@ -101,8 +104,11 @@ structure:
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Kastellorizo und der geschützte Hafen
       path: chapters/03-kastellorizo/sections/01-ueberblick.md
+    - id: sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge
+      title: Ro, Strongyli und die äußeren Zugänge
+      path: chapters/03-kastellorizo/sections/02-ro-strongyli-und-die-aeusseren-zugaenge.md
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
@@ -127,3 +133,7 @@ sources:
     title: Für die Recherche verwendete Quellen
 public:
   show: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

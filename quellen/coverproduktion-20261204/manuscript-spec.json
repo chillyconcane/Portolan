@@ -1,0 +1,112 @@
+{
+  "branch": "buch/revier-suedaegaeis-karpathos-kasos-und-kastellorizo",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.5.26–5.27,6.11–6.15; gedruckte S.98,106–107, PDF-S.104,111–112.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-karpathos",
+      "sections": [
+        {
+          "title": "Karpathos: Pigadia und Ostküste",
+          "manuscript": "Karpathos wird von einer hohen Gebirgskette mit dem 1.215 m hohen Kalolimni durchzogen. Pigadia liegt an der Südseite einer östlichen Bucht. Die NGA nennt gewöhnlich 20–28 m östlich eines vorgelagerten Felsinselchens, bei Nordwest alternativ 9–18 m im Nordwestteil. Dort liegen jedoch Kabelverbotsflächen und zwei Kraftwerksleitungen bis 300 m vor der Küste. Die Ankerangabe ist deshalb nur zusammen mit den kartierten Leitungskorridoren sinnvoll. [@src-nga-pub132-2020-stand2024, Abschn. 6.11,6.13, S. 106–107]"
+        },
+        {
+          "title": "Finiki, Tristomo und Saria",
+          "manuscript": "Finiki an der Westseite besitzt eine geschützte kleine Kaianlage; Arkasa und andere westliche Nischen setzen Ortskenntnis voraus. Tristomo im Norden bietet natürlichen Schutz, hat aber im Quellenstand nur 4,9 m auf der Barre. Die NGA beschreibt den Zugang von Juni bis Mitte September wegen anhaltender Nordwestsee und starken Stroms als allgemein geschlossen. Saria nördlich ist hoch und klippig. Bei Diafani an der Ostseite ist ein gefährliches Wrack nordnordöstlich des Orts verzeichnet. [@src-nga-pub132-2020-stand2024, Abschn. 6.12–6.14, S. 107]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-kasos",
+      "sections": [
+        {
+          "title": "Kasos und die nordwestlichen Inseln",
+          "manuscript": "Kasos ist eine bergige Kalkinsel mit flachem kleinem Hafen bei Fri an der Nordseite. Bei gutem Wetter nennt die NGA außen 6 m. Die Kasonisia-Inseln liegen annähernd parallel vor der Nordwestküste; Armathia ist die größte, Makronisi ein markanter weiterer Inselkörper. Im westlichen Zwischenraum liegt Kaso Rock mit nur 4,6 m. Im Lee der Inselchen ist bei Nordwest Ankern möglich; die NGA nennt als günstigere Stelle 18–22 m vor der Mitte Makronisis. [@src-nga-pub132-2020-stand2024, Abschn. 6.14–6.15, S. 107]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-kastellorizo",
+      "sections": [
+        {
+          "title": "Kastellorizo und der geschützte Hafen",
+          "manuscript": "Kastellorizo, in der NGA Meyisti, liegt vor der türkischen Küste. Der Hafen an der Nordostseite bildet einen geschützten engen Einschnitt. Im mittleren Einfahrtsweg nennt die Quelle 6–12 m, auf der vorgelagerten Reede 6–13 m für ortskundige Fahrzeuge. Zwischen Insel und Festland liegen weitere Inselgruppen und Felsen; Besmi steht im mittleren Weg zwischen den Außengefahren. Die begrenzte innere Ankerfläche setzt Ortskenntnis voraus. [@src-nga-pub132-2020-stand2024, Abschn. 5.26, S. 98]"
+        },
+        {
+          "title": "Ro, Strongyli und die äußeren Zugänge",
+          "manuscript": "Strongyli bildet die äußere hohe Insel einer von Ulu Burnu nach Südwesten ziehenden Kette. Der günstigste größere Zugang zum Kastellorizo-Golf ist laut NGA der Vathi-Kanal. Ro westlich Meyistis ist überwiegend steil am Wasser; zwei kleine Inselchen liegen östlich davor. Eine südliche Einbuchtung besitzt 10–15 m und bietet kleinen ortskundigen Fahrzeugen Schutz. Die zahlreichen kleinen Inseln und Felsen sind eigenständige Hindernisse, obwohl die äußeren Meerengen insgesamt tief sind. [@src-nga-pub132-2020-stand2024, Abschn. 5.26–5.27, S. 98]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-hnhs-ntm-20261204",
+      "type": "webpage",
+      "title": "Notices to Mariners",
+      "author": [
+        {
+          "literal": "Hellenic Navy Hydrographic Service"
+        }
+      ],
+      "URL": "https://hnhs.gr/en/online-services/notices-to-mariners/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "map": {
+    "bbox": [
+      26.7,
+      35.3,
+      29.82,
+      36.35
+    ],
+    "places": [
+      {
+        "label": "Pigadia",
+        "lat": 35.516666666666666,
+        "lon": 27.233333333333334,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "6.13, S.107"
+      },
+      {
+        "label": "Saria",
+        "lat": 35.86666666666667,
+        "lon": 27.216666666666665,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "6.14, S.107"
+      },
+      {
+        "label": "Kasos",
+        "lat": 35.4,
+        "lon": 26.966666666666665,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "6.14, S.107"
+      },
+      {
+        "label": "Kastellorizo",
+        "lat": 36.15,
+        "lon": 29.616666666666667,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "5.26, S.98"
+      },
+      {
+        "label": "Ro",
+        "lat": 36.15,
+        "lon": 29.5,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "5.27, S.98"
+      }
+    ],
+    "labels": [],
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+  },
+  "cover_back": "Karpathos und Kasos liegen zwischen Rhodos und Kreta an den südöstlichen Ägäiszugängen. Saria schließt Karpathos im Norden ab, die Kasonisia begleiten Kasos Nordwestseite. Kastellorizo bildet weit östlich davon vor der türkischen Küste einen eigenen kleinen Inselraum mit Ro und Strongyli.\n\nHohe Gebirgsketten und steile Küsten prägen Karpathos, bergiger Kalkstein die Insel Kasos. Kleinere Inseln und Felsbänke begrenzen ihre Hafenanfahrten. Kastellorizos geschützter Hafen liegt in einem schmalen Einschnitt unter hohen Inselhängen; ringsum stehen weitere Inselchen und niedrige Felsen in den Passagen zum Festland.\n\nNordwestwind kann die Passage in Tristomo durch schwere See und Strom verhindern. Pigadias Ankerflächen sind von Leitungen und Kabeln unterbrochen; vor Kasos liegt ein isolierter flacher Felsen im Inselkanal. Kastellorizos innere Reede besitzt wenig Raum und verlangt eine von den äußeren Straßen getrennte Beurteilung."
+}

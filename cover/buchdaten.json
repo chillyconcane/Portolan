@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-suedaegaeis-karpathos-kasos-und-kastellorizo",
+  "source_commit": "13c1ac94606fd80eba5455a2487b4f43a6e77824",
+  "title": "Karpathos, Kasos und Kastellorizo",
+  "title_short": "Karpathos, Kasos und Kastellorizo",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

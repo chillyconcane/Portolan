@@ -1,1 +1,36 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:21+00:00'
+  by: chillyconcane
+  commit: 13c1ac94606fd80eba5455a2487b4f43a6e77824
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-01-02-finiki-tristomo-und-saria
+  action: granted
+  at: '2026-12-04T21:38:21+00:00'
+  by: chillyconcane
+  commit: 13c1ac94606fd80eba5455a2487b4f43a6e77824
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:21+00:00'
+  by: chillyconcane
+  commit: 13c1ac94606fd80eba5455a2487b4f43a6e77824
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:21+00:00'
+  by: chillyconcane
+  commit: 13c1ac94606fd80eba5455a2487b4f43a6e77824
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge
+  action: granted
+  at: '2026-12-04T21:38:21+00:00'
+  by: chillyconcane
+  commit: 13c1ac94606fd80eba5455a2487b4f43a6e77824
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
