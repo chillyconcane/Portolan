@@ -1,0 +1,62 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "La Vila Joiosa",
+      "point": {
+        "lat": 38.5,
+        "lon": -0.23333333333333334
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "3.9, S. 52 / PDF 62"
+    },
+    {
+      "label": "Benidorm",
+      "point": {
+        "lat": 38.53333333333333,
+        "lon": -0.13333333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "3.9, S. 52 / PDF 62"
+    },
+    {
+      "label": "Altea",
+      "point": {
+        "lat": 38.6,
+        "lon": -0.05
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "3.10, S. 52 / PDF 62"
+    },
+    {
+      "label": "Cap de la Nau",
+      "point": {
+        "lat": 38.733333333333334,
+        "lon": 0.23333333333333334
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "3.11, S. 53 / PDF 63"
+    },
+    {
+      "label": "Xàbia",
+      "point": {
+        "lat": 38.8,
+        "lon": 0.18333333333333332
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "3.11, S. 53 / PDF 63"
+    },
+    {
+      "label": "Dénia",
+      "point": {
+        "lat": 38.833333333333336,
+        "lon": 0.11666666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "3.12, S. 53 / PDF 63"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+  "sources": [],
+  "primary_nautical_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 3.9–3.12, gedruckte S. 52–54, PDF-S. 62–64. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln."
+}

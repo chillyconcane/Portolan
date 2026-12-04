@@ -1,0 +1,151 @@
+{
+  "branch": "buch/revier-spaniens-ostkueste-costa-blanca",
+  "source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 3.9–3.12, gedruckte S. 52–54, PDF-S. 62–64. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-villajoyosa-und-benidorm",
+      "sections": [
+        {
+          "title": "La Vila Joiosa und Benidorm",
+          "manuscript": "La Vila Joiosa besitzt einen durch Wellenbrecher geschützten Fischereihafen mit Marina. Weiter östlich liegt das weißliche Cabezo del Tosal vor der Bucht von Benidorm. Die NGA beschreibt Schutz gegen Nordwest und Nordost und nennt vor der Stadt bei ablandigem Wind 20 bis 26 m über schlammigem Sand und Seegras. Unterwasserfundamente am Molenkopf und Versandung verlangen Abstand. Die gedruckte Länge des Benidorm-Inselchens ist geografisch unplausibel und wird nicht als Kartenposition übernommen. [@src-nga-pub131-2025, Abschn. 3.9, S. 52]"
+        },
+        {
+          "title": "Insel, Untiefe und Serra Gelada",
+          "manuscript": "Das kahle, rötliche Inselchen vor Benidorm ist klippig; südlich liegt eine flache felsige Stelle mit 5,8 m. Die Serra Gelada fällt seewärts steil ab und landeinwärts sanfter. Die küstennahe Illa Mitjana kann vor dem Kliffhintergrund schwer auszumachen sein. Die NGA weist auf das Meeresschutzgebiet und jahreszeitliche Thunfischnetze im Ostteil der Bucht hin. Die natürliche Leeangabe ist damit von der rechtlich zulässigen Liegenutzung zu trennen. [@src-nga-pub131-2025, Abschn. 3.9–3.10, S. 52]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-altea-und-calp",
+      "sections": [
+        {
+          "title": "Altea und das nördliche Ufer",
+          "manuscript": "Altea wird durch die hohen blau-weißen Kirchenkuppeln erkennbar. Süd-südwestlich des Ortes liegt der Hafen mit Marina. Die NGA nennt außen 16 bis 20 m über Schlamm, aber ein gefährliches Wrack süd-südöstlich der Einfahrt. Vor der Illa de l’Olla liegt ein Riff zum Festland; ein weiteres Wrack und zahlreiche Fischhabitate begrenzen die Bucht. [@src-nga-pub131-2025, Abschn. 3.10, S. 52–53]"
+        },
+        {
+          "title": "Calp und Ifac",
+          "manuscript": "Ifac bildet eine hochklippige rötliche Halbinsel, die wegen des niedrigen Hinterlands aus Südwest und Nordost wie eine Insel erscheint. Der Hafen liegt nordwestlich davon. Die NGA nennt in der Bucht nur bei gutem Wetter 12 m über Sand und Seegras; bei West oder Südwest 26 m vor der nördlichen Playa de la Fossa. Gefährliches Wrack, Aquakultur und künstliche Riffe sind bei der Platzwahl auszusparen. Der markante Fels schafft keinen Schutz gegen jede Windrichtung. [@src-nga-pub131-2025, Abschn. 3.10–3.11, S. 53]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-cabo-de-la-nao-und-javea",
+      "sections": [
+        {
+          "title": "Moraira und Cap de la Nau",
+          "manuscript": "Moraira liegt zwischen Cap Blanc und Cap Moraira. Die NGA beschreibt örtlichen Schutz vor West, Nord und Ost und 16 m über Sand oder Schlamm. Nordöstlich steigt Monte Isabela auf. Cap de la Nau fällt relativ steil ab; an seinem Fuß liegen Fels und Höhle. Die schmale Passage zwischen Illa del Descobridor und Festland ist unbrauchbar. Weiter nördlich liegen das felsige Cap Negre, Portitxol und Cap de Sant Martí. [@src-nga-pub131-2025, Abschn. 3.11, S. 53]"
+        },
+        {
+          "title": "Xàbia und Sant Antoni",
+          "manuscript": "Xàbias Hafen liegt in einer Bucht unter dem hohen, oben flachen Cap de Sant Antoni. Östlich des Hafens nennt die NGA 14 bis 20 m über Sand. Südlich beginnen Kabel, die seewärts ziehen. Windmühlen und ein Signalposten prägen den Kamm des Kaps; der Montgó bildet die entfernte Berglandmarke. Das Meeresschutzgebiet erstreckt sich im NGA-Überblick bis Dénia. Sein heutiger Zonenplan ist von den alten Ankerbeschreibungen getrennt zu prüfen. [@src-nga-pub131-2025, Abschn. 3.11, S. 53]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-denia",
+      "sections": [
+        {
+          "title": "Dénia und die Einfahrt",
+          "manuscript": "Dénia liegt westnordwestlich Sant Antonis hinter zwei Wellenbrechern. Kastell, Kirchtürme und hohe Stadtbauten bilden die Landmarken. Die NGA nennt einen auf 5 m gebaggerten Kanal, warnt aber vor Bajo la Androna mit 3,4 m nahe dem Südmolenkopf, der in die Einfahrt hineinragt. Die gedruckte Lotsenposition mit über 8° Ost passt nicht zum Hafen und wird nicht übernommen. Fähr-, Yacht- und Freizeitverkehr erfordern getrennte aktuelle Zuweisungen. [@src-nga-pub131-2025, Abschn. 3.12, S. 53–54]"
+        },
+        {
+          "title": "Äußere Reede und Algar de l’Almadrava",
+          "manuscript": "Für größere Fahrzeuge nennt die NGA 12 bis 18 m auf der Reede beziehungsweise 26 m nordöstlich der Nordmole. Eine Leitung zieht von der Nordwestseite des Hafens hinaus. Nordwestlich liegt der ausgedehnte unreine Grund Algar de la Almadraba in 25 bis 36 m. Auflandiger Wind hebt darüber schwere See. Das Küstenmeer zwischen Dénia und Oliva ist deshalb nicht allein anhand der relativ großen Tiefenzahlen zu beurteilen. [@src-nga-pub131-2025, Abschn. 3.12, S. 54]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [],
+  "map": {
+    "bbox": [
+      -0.4,
+      38.35,
+      0.4,
+      39.02
+    ],
+    "places": [
+      {
+        "label": "La Vila Joiosa",
+        "lat": 38.5,
+        "lon": -0.23333333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "3.9, S. 52 / PDF 62"
+      },
+      {
+        "label": "Benidorm",
+        "lat": 38.53333333333333,
+        "lon": -0.13333333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "3.9, S. 52 / PDF 62"
+      },
+      {
+        "label": "Altea",
+        "lat": 38.6,
+        "lon": -0.05,
+        "source": "src-nga-pub131-2025",
+        "locator": "3.10, S. 52 / PDF 62"
+      },
+      {
+        "label": "Cap de la Nau",
+        "lat": 38.733333333333334,
+        "lon": 0.23333333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "3.11, S. 53 / PDF 63"
+      },
+      {
+        "label": "Xàbia",
+        "lat": 38.8,
+        "lon": 0.18333333333333332,
+        "source": "src-nga-pub131-2025",
+        "locator": "3.11, S. 53 / PDF 63"
+      },
+      {
+        "label": "Dénia",
+        "lat": 38.833333333333336,
+        "lon": 0.11666666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "3.12, S. 53 / PDF 63"
+      }
+    ],
+    "labels": [
+      {
+        "label": "La Vila Joiosa",
+        "lon": -0.23333333333333334,
+        "lat": 38.5,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Benidorm",
+        "lon": -0.13333333333333333,
+        "lat": 38.53333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Altea",
+        "lon": -0.05,
+        "lat": 38.6,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Cap de la Nau",
+        "lon": 0.23333333333333334,
+        "lat": 38.733333333333334,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Xàbia",
+        "lon": 0.18333333333333332,
+        "lat": 38.8,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Dénia",
+        "lon": 0.11666666666666667,
+        "lat": 38.833333333333336,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+  },
+  "cover_back": "Von La Vila Joiosa führt die Costa Blanca über Benidorm und Altea zu Ifac, Moraira und Cap de la Nau. Xàbia und Dénia liegen beiderseits des hohen Cap de Sant Antoni. Steile Kaps und weithin sichtbare Berge gliedern die offenen Küstenbuchten.\n\nDie Marinas und Fischereihäfen liegen unter sehr unterschiedlichen Landformen. Ifac erscheint aus bestimmten Richtungen wie eine Insel; vor Benidorm, Portitxol und der Nau liegen weitere Felsen und Inselchen. Flache Bänke, Wracks und künstliche Habitate unterbrechen die scheinbar offenen Räume zwischen den Häfen.\n\nDie Ankerbuchten bieten jeweils Schutz gegen bestimmte Windrichtungen. Auflandige See belastet besonders unreinen Grund vor Dénia, während einzelne Kaps und Inseln nur eng begrenztes Lee schaffen. Schutzgebiete und Kabelräume ergänzen die nautischen Grenzen einer Passage entlang dieser stark gegliederten Küste."
+}

@@ -1,0 +1,91 @@
+{
+  "bbox": [
+    -0.4,
+    38.35,
+    0.4,
+    39.02
+  ],
+  "places": [
+    {
+      "label": "La Vila Joiosa",
+      "lat": 38.5,
+      "lon": -0.23333333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.9, S. 52 / PDF 62"
+    },
+    {
+      "label": "Benidorm",
+      "lat": 38.53333333333333,
+      "lon": -0.13333333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.9, S. 52 / PDF 62"
+    },
+    {
+      "label": "Altea",
+      "lat": 38.6,
+      "lon": -0.05,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.10, S. 52 / PDF 62"
+    },
+    {
+      "label": "Cap de la Nau",
+      "lat": 38.733333333333334,
+      "lon": 0.23333333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.11, S. 53 / PDF 63"
+    },
+    {
+      "label": "Xàbia",
+      "lat": 38.8,
+      "lon": 0.18333333333333332,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.11, S. 53 / PDF 63"
+    },
+    {
+      "label": "Dénia",
+      "lat": 38.833333333333336,
+      "lon": 0.11666666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.12, S. 53 / PDF 63"
+    }
+  ],
+  "labels": [
+    {
+      "label": "La Vila Joiosa",
+      "lon": -0.23333333333333334,
+      "lat": 38.5,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Benidorm",
+      "lon": -0.13333333333333333,
+      "lat": 38.53333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Altea",
+      "lon": -0.05,
+      "lat": 38.6,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Cap de la Nau",
+      "lon": 0.23333333333333334,
+      "lat": 38.733333333333334,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Xàbia",
+      "lon": 0.18333333333333332,
+      "lat": 38.8,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Dénia",
+      "lon": 0.11666666666666667,
+      "lat": 38.833333333333336,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+}

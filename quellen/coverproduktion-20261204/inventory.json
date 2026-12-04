@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-spaniens-ostkueste-costa-blanca",
+    "branch": "buch/revier-spaniens-ostkueste-costa-blanca",
+    "sha": "b725977d03efb88208d9f43a5c4bb2c4380515a8",
+    "library": {
+      "title_short": "Costa Blanca",
+      "title": "Costa Blanca"
+    },
+    "manuscript_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 3.9–3.12, gedruckte S. 52–54, PDF-S. 62–64. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]
