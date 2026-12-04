@@ -120,7 +120,7 @@ structure:
       title: Überblick
       path: chapters/05-palinuro-und-marina-di-camerota/sections/01-ueberblick.md
 public:
-  show: false
+  show: true
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
