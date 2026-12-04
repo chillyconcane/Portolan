@@ -531,10 +531,3 @@ entries:
   by: ploeffler
   commit: bfdaf67a17814947812bc810d064ab1c7524e1b0
   note: content_sha256=788455f3208125d63d5051d0fff2043684e351b2467be8b19fe63074d39f2a10
-- kind: image
-  id: img-cover-20261204
-  action: granted
-  at: '2026-12-04T21:06:33.954670+00:00'
-  by: ploeffler
-  commit: 24c5f4238eaf7588a60b64cf9969d09b4804b4e9
-  note: 'Ausdrückliche Bildfreigabe im Chat: bilder freigeben und übernehmen. Vollständiger Umschlag; keine Druckfreigabe. Referenzbild-ID: ref-img-cover-vom-gargano-bis-zum-po-delta-portolan-2026'
