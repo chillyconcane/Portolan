@@ -1,0 +1,55 @@
+{
+  "branch": "buch/test-dubrovnik-und-montenegro",
+  "bbox": [
+    18.0,
+    41.8,
+    19.55,
+    42.95
+  ],
+  "place_matching_anchors": [
+    [
+      "Dubrovnik",
+      42.65,
+      18.09
+    ],
+    [
+      "Herceg Novi",
+      42.45,
+      18.54
+    ],
+    [
+      "Kotor",
+      42.42,
+      18.77
+    ],
+    [
+      "Budva",
+      42.29,
+      18.84
+    ],
+    [
+      "Ulcinj",
+      41.93,
+      19.21
+    ]
+  ],
+  "region_label_anchors": [
+    [
+      "Bucht von Kotor",
+      18.68,
+      42.55
+    ],
+    [
+      "Montenegro",
+      19.12,
+      42.6
+    ],
+    [
+      "Adria",
+      18.51,
+      42.1
+    ]
+  ],
+  "render_source": "chillyconcane/Portolan main:site/portolan-media/render.py mapdraw/save; adapted layout see render-study.py",
+  "png_sha256": "2ea6ea5a673a394462b4c41b2aa1b8269a13d3824966fe53a7d6b9c67b75c40d"
+}
