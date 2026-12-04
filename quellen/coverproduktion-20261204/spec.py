@@ -1,0 +1,1 @@
+SPECS={'revier-sardinien-sant-antioco-und-san-pietro': ([8.1, 38.8, 8.7, 39.55], [('Palmas-Golf', 39, 8.5), ('Ponte Romano', 39.05, 8.466666666666667), ('San Pietro', 39.15, 8.283333333333333), ('Carloforte', 39.13333333333333, 8.316666666666666), ('Capo Pecora', 39.45, 8.383333333333333)])}

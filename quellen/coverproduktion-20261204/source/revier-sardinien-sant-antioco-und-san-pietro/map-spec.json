@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    8.1,
+    38.8,
+    8.7,
+    39.55
+  ],
+  "places": [
+    {
+      "label": "Palmas-Golf",
+      "lat": 39,
+      "lon": 8.5,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.32, S. 283"
+    },
+    {
+      "label": "Ponte Romano",
+      "lat": 39.05,
+      "lon": 8.466666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.33, S. 283"
+    },
+    {
+      "label": "San Pietro",
+      "lat": 39.15,
+      "lon": 8.283333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.36, S. 285"
+    },
+    {
+      "label": "Carloforte",
+      "lat": 39.13333333333333,
+      "lon": 8.316666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.37, S. 285"
+    },
+    {
+      "label": "Capo Pecora",
+      "lat": 39.45,
+      "lon": 8.383333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.41, S. 287"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Palmas-Golf",
+      "lat": 39,
+      "lon": 8.5,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Ponte Romano",
+      "lat": 39.05,
+      "lon": 8.466666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "San Pietro",
+      "lat": 39.15,
+      "lon": 8.283333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Carloforte",
+      "lat": 39.13333333333333,
+      "lon": 8.316666666666666,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Capo Pecora",
+      "lat": 39.45,
+      "lon": 8.383333333333333,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}

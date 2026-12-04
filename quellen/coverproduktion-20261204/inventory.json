@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-sardinien-sant-antioco-und-san-pietro",
+    "branch": "buch/revier-sardinien-sant-antioco-und-san-pietro",
+    "sha": "fa06b7c859303780d1febc3d18de92869e9733ef",
+    "library": {
+      "title_short": "Sant'Antioco und San Pietro",
+      "title": "Sant'Antioco und San Pietro"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 283–287; PDF-Seiten 290–294.",
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]
