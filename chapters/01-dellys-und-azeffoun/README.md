@@ -1,23 +1,12 @@
 # Kapitel 1 – Dellys und Azeffoun
 
-## Kurzbeschreibung
-
-Die Küste der Kabylei mit den Häfen Dellys und Azeffoun.
-
-## Ziel des Kapitels
-
-Dellys und Azeffoun so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
+| 1.1 | Dellys und der geregelte Küstenzugang | `revision` |
+| 1.2 | Azeffoun und die felsige Küste | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-marokko-und-algerien-ostalgerien",
+  "source_commit": "1ff1c8ae8ff76819a2435117bb68c3a8aadad264",
+  "title": "Ostalgerien",
+  "title_short": "Ostalgerien",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

@@ -1,0 +1,104 @@
+{
+  "bbox": [
+    3.75,
+    36.5,
+    8.7,
+    37.25
+  ],
+  "places": [
+    {
+      "label": "Dellys",
+      "lat": 36.916666666666664,
+      "lon": 3.9166666666666665,
+      "source": "src-nga-pub131-2025",
+      "locator": "7.5, S. 126 / PDF 135"
+    },
+    {
+      "label": "Béjaïa",
+      "lat": 36.75,
+      "lon": 5.083333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "7.9, S. 127 / PDF 136"
+    },
+    {
+      "label": "Jijel",
+      "lat": 36.833333333333336,
+      "lon": 5.783333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "7.10, S. 129 / PDF 138"
+    },
+    {
+      "label": "Djen Djen",
+      "lat": 36.81666666666667,
+      "lon": 5.883333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "7.11, S. 129 / PDF 138"
+    },
+    {
+      "label": "Skikda",
+      "lat": 36.88333333333333,
+      "lon": 6.916666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "7.17, S. 131 / PDF 140"
+    },
+    {
+      "label": "Annaba",
+      "lat": 36.916666666666664,
+      "lon": 7.766666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "7.22, S. 135 / PDF 144"
+    },
+    {
+      "label": "El Kala",
+      "lat": 36.9,
+      "lon": 8.45,
+      "source": "src-nga-pub131-2025",
+      "locator": "7.24, S. 137 / PDF 146"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Dellys",
+      "lon": 3.9166666666666665,
+      "lat": 36.916666666666664,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Béjaïa",
+      "lon": 5.083333333333333,
+      "lat": 36.75,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Jijel",
+      "lon": 5.783333333333333,
+      "lat": 36.833333333333336,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Djen Djen",
+      "lon": 5.883333333333333,
+      "lat": 36.81666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Skikda",
+      "lon": 6.916666666666667,
+      "lat": 36.88333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Annaba",
+      "lon": 7.766666666666667,
+      "lat": 36.916666666666664,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "El Kala",
+      "lon": 8.45,
+      "lat": 36.9,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+}
