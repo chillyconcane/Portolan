@@ -1,0 +1,75 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Capo Bianco",
+      "point": {
+        "lat": 43,
+        "lon": 9.35
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "11.2, S. 247"
+    },
+    {
+      "label": "Giraglia",
+      "point": {
+        "lat": 43.03333333333333,
+        "lon": 9.4
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "11.2, S. 247"
+    },
+    {
+      "label": "Finocchiarola",
+      "point": {
+        "lat": 42.983333333333334,
+        "lon": 9.466666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "11.4, S. 247"
+    },
+    {
+      "label": "Capo Sagro",
+      "point": {
+        "lat": 42.8,
+        "lon": 9.5
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "11.4, S. 248"
+    },
+    {
+      "label": "Bastia",
+      "point": {
+        "lat": 42.7,
+        "lon": 9.45
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "11.5, S. 248"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+  "sources": [
+    {
+      "id": "src-dreal-cap-corse",
+      "type": "webpage",
+      "title": "La réserve naturelle des îles du Cap Corse",
+      "author": [
+        {
+          "literal": "DREAL Corse"
+        }
+      ],
+      "URL": "https://www.corse.developpement-durable.gouv.fr/la-reserve-naturelle-des-iles-du-cap-corse-a1381.html",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Schutzgebietsinformation zum Dekret vom 28.03.2017; abgerufen 04.12.2026."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 247–249, 263; PDF-Seiten 254–256, 270."
+}

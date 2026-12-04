@@ -1,0 +1,147 @@
+{
+  "branch": "buch/revier-korsika-cap-corse-und-bastia",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 247–249, 263; PDF-Seiten 254–256, 270.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-centuri-und-die-westseite-des-cap-corse",
+      "sections": [
+        {
+          "title": "Centuri und die westliche Steilküste",
+          "manuscript": "Die Westseite des Cap Corse wird von küstennahen Bergen und steilen Felsabschnitten bestimmt. Nonza steht auf einem steilen Felsen unter einem auffälligen Turm; weiter nördlich folgen die weißen Kliffs von Albo und die Höhen bei Canari, Minervio und Pino. Centuri liegt im Südostwinkel seiner Bucht. Ein kleiner, durch eine Mole geschützter Hafen dient Fischerei und Yachten. Vor der Küste liegt Isola Centuri, durch einen Felsrücken mit dem Land verbunden und von über- sowie unterseeischen Felsen umgeben. [@src-nga-pub131-2025, Abschn. 11.42–11.43, S. 263]"
+        },
+        {
+          "title": "Ankergrund und vorgelagerte Bänke",
+          "manuscript": "Die NGA nennt in der Bucht 15–18 m Ankertiefe, ausgenommen bei Westwind; der Halt ist nicht besonders gut. Ein Felsenschelf mit weniger als 5 m erstreckt sich örtlich 250 m vor das Ufer, eine Stelle von nur 0,3 m liegt nordnordwestlich der Insel. Rund 3 sm nordwestlich der Insel liegt Hautfond de Centuri mit 13,8 m geringster Tiefe. Bei schlechtem Wetter bricht dort schwere See. Alle Tiefen gehören zum Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 11.43, S. 263]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-die-giraglia-und-macinaggio",
+      "sections": [
+        {
+          "title": "Giraglia, Sainte-Marie und Macinaggio",
+          "manuscript": "Die Insel Giraglia liegt nördlich des Cap Corse am Rand der Küstenbank. Westlich ihrer Nordspitze liegt ein überspülter Fels, südlich eine 5,3-m-Stelle. Östlich des Kaps folgen die Untiefen von Sainte-Marie: Die flachste Stelle des Danger de Sainte-Marie besitzt 5 m, Banc de Sainte-Marie 9,3 m; bei schlechtem Wetter bricht dort schwere See. Die Reede zwischen diesen Gefahren und der Küste bietet begrenzten Westwindschutz. Die NGA beschreibt 11–12 m über Seegras. Macinaggio besitzt weiter südlich einen durch zwei Molen geschützten Yacht- und Kleinfahrzeughafen. [@src-nga-pub131-2025, Abschn. 11.2–11.4, S. 247–248]"
+        },
+        {
+          "title": "Schutzinseln am Kap",
+          "manuscript": "Giraglia, Capense und die Finocchiarola-Inseln gehören zur Réserve naturelle des îles du Cap Corse. Nach der amtlichen DREAL-Information ist Ankern innerhalb von 10 m vor Giraglia und Capense sowie im gesamten an die Finocchiarola-Inseln angrenzenden marinen Reservatsbereich untersagt. Die Grenzen des Schutzgebiets sind dem amtlichen Plan zu entnehmen; Schutzregeln sind von den hydrographisch möglichen Reedeplätzen bei Sainte-Marie zu unterscheiden. Stand der Recherche: 04.12.2026. [@src-dreal-cap-corse]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-bastia",
+      "sections": [
+        {
+          "title": "Drei getrennte Hafenbereiche",
+          "manuscript": "Bastia besitzt drei räumlich und funktional getrennte Häfen: Port Saint-Nicolas dient dem Handels- und Fährverkehr, Vieux-Port im Süden Fischerei und Freizeitbooten, Toga im Norden Yachten und Kleinfahrzeugen. Die Berge des Cap Corse steigen unmittelbar hinter dem schmalen Stadtstreifen an. Le Pigno mit seinem markanten Mast und die Kirche Sainte-Marie in der Zitadelle bilden größere Landmarken. Der Libeccio aus West bis Südwest kann hier besonders heftig wehen. Gezeiten und regelmäßiger Strom sind gering; der Wasserstand wird wesentlich durch Wind beeinflusst. [@src-nga-pub131-2025, Abschn. 11.5, S. 248]"
+        },
+        {
+          "title": "Reede und Verkehrsräume",
+          "manuscript": "Die NGA beschreibt in Anse de Porto Vecchio südlich des Vieux-Port einen Reedeplatz auf 15–30 m für Westwind. Vor dem Ankern verlangt sie eine Sichtprüfung des Grundes zum Schutz der Lebensgemeinschaften. In den Hafenzufahrten liegen Anker-, Fischerei- und Tauchverbotsflächen. Vor dem Handelshafen sind Sonderzufahrten für Gefahrgutschiffe und andere Fahrzeuge getrennt; die für große Handelsschiffe angeführten Tiefen gelten nicht für die Marinas. Südlich der Stadt können im Bereich der anlandenden Stromkabel magnetische Abweichungen bis 2°30′ auftreten. [@src-nga-pub131-2025, Abschn. 11.5, S. 248–249]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-dreal-cap-corse",
+      "type": "webpage",
+      "title": "La réserve naturelle des îles du Cap Corse",
+      "author": [
+        {
+          "literal": "DREAL Corse"
+        }
+      ],
+      "URL": "https://www.corse.developpement-durable.gouv.fr/la-reserve-naturelle-des-iles-du-cap-corse-a1381.html",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Schutzgebietsinformation zum Dekret vom 28.03.2017; abgerufen 04.12.2026."
+    }
+  ],
+  "map": {
+    "bbox": [
+      9.2,
+      42.65,
+      9.6,
+      43.1
+    ],
+    "places": [
+      {
+        "label": "Capo Bianco",
+        "lat": 43,
+        "lon": 9.35,
+        "source": "src-nga-pub131-2025",
+        "locator": "11.2, S. 247"
+      },
+      {
+        "label": "Giraglia",
+        "lat": 43.03333333333333,
+        "lon": 9.4,
+        "source": "src-nga-pub131-2025",
+        "locator": "11.2, S. 247"
+      },
+      {
+        "label": "Finocchiarola",
+        "lat": 42.983333333333334,
+        "lon": 9.466666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "11.4, S. 247"
+      },
+      {
+        "label": "Capo Sagro",
+        "lat": 42.8,
+        "lon": 9.5,
+        "source": "src-nga-pub131-2025",
+        "locator": "11.4, S. 248"
+      },
+      {
+        "label": "Bastia",
+        "lat": 42.7,
+        "lon": 9.45,
+        "source": "src-nga-pub131-2025",
+        "locator": "11.5, S. 248"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Capo Bianco",
+        "lat": 43,
+        "lon": 9.35,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Giraglia",
+        "lat": 43.03333333333333,
+        "lon": 9.4,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Finocchiarola",
+        "lat": 42.983333333333334,
+        "lon": 9.466666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Capo Sagro",
+        "lat": 42.8,
+        "lon": 9.5,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Bastia",
+        "lat": 42.7,
+        "lon": 9.45,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+  },
+  "cover_back": "Cap Corse bildet einen schmalen gebirgigen Ausläufer Korsikas zwischen Centuri, Giraglia und Bastia. An der Westseite steigen steile Felsufer unmittelbar aus dem Meer. Die Ostseite gliedert sich in kleine Buchten und Hafenorte unter dem nahen Bergzug.\n\nCenturi besitzt einen kleinen Fischereihafen und eine westoffene Reede. Um Giraglia, Sainte-Marie und Finocchiarola liegen Felsen und Bänke, auf denen bei schlechtem Wetter schwere See bricht. Natürlicher Windschutz und tatsächlich erlaubte Liegeflächen fallen im Schutzgebiet nicht überall zusammen.\n\nMacinaggio und Bastia bilden unterschiedliche Hafenräume. Bastias Handelshafen, Vieux-Port und Toga tragen getrennte Aufgaben; der heftige Libeccio beeinflusst alle Ansteuerungen. Kabelgebiete, lokale magnetische Abweichungen und Naturschutzgrenzen ergänzen die Hindernisse, die sich bereits aus dem felsigen Küstenbild ergeben."
+}
