@@ -1,0 +1,20 @@
+{
+  "branch": "buch/revier-korsika-bonifacio-und-die-strasse-von-bonifacio",
+  "expected_head": "5b3f051f5df9013804464859f056e2e306e543de",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 252–255; PDF-Seiten 259–262.",
+  "section_count": 8,
+  "manuscript_approval": false,
+  "writing_approval_changed": false,
+  "source_file_sha256": [
+    {
+      "file": "pub131-2025.pdf",
+      "pages": 521,
+      "sha256": "ab23256a81490e9dd4ccd883b829901fb8b06accaf90ab41a142f7a929f9eeaf"
+    },
+    {
+      "file": "pub132-2020.pdf",
+      "pages": 301,
+      "sha256": "aac71644e35de5e2b2f982d828e9b83254bd62be7c6edcbb44305f9645c3fff2"
+    }
+  ]
+}

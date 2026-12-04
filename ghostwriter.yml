@@ -85,32 +85,44 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Windverstärkung und Strom in der Meerenge
       path: chapters/01-die-strasse-von-bonifacio/sections/01-ueberblick.md
+    - id: sec-01-02-windstrom-und-verkehrsfuehrung
+      title: Windstrom und Verkehrsführung
+      path: chapters/01-die-strasse-von-bonifacio/sections/02-windstrom-und-verkehrsfuehrung.md
   - id: ch-02-bonifacio
     title: Bonifacio
     path: chapters/02-bonifacio
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Fjordartiger Hafen unter den Kalkkliffs
       path: chapters/02-bonifacio/sections/01-ueberblick.md
+    - id: sec-02-02-hafenraeume-und-ankerflaechen
+      title: Hafenräume und Ankerflächen
+      path: chapters/02-bonifacio/sections/02-hafenraeume-und-ankerflaechen.md
   - id: ch-03-die-lavezzi-inseln-und-cavallo
     title: Die Lavezzi-Inseln und Cavallo
     path: chapters/03-die-lavezzi-inseln-und-cavallo
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Lavezzi, Cavallo und ihre Gefahren
       path: chapters/03-die-lavezzi-inseln-und-cavallo/sections/01-ueberblick.md
+    - id: sec-03-02-reservat-und-ruhebereiche
+      title: Reservat und Ruhebereiche
+      path: chapters/03-die-lavezzi-inseln-und-cavallo/sections/02-reservat-und-ruhebereiche.md
   - id: ch-04-von-bonifacio-bis-roccapina
     title: Von Bonifacio bis Roccapina
     path: chapters/04-von-bonifacio-bis-roccapina
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Figari und die Olmeto-Gefahren
       path: chapters/04-von-bonifacio-bis-roccapina/sections/01-ueberblick.md
+    - id: sec-04-02-les-moines-und-die-kueste-nach-nordwesten
+      title: Les Moines und die Küste nach Nordwesten
+      path: chapters/04-von-bonifacio-bis-roccapina/sections/02-les-moines-und-die-kueste-nach-nordwesten.md
 public:
   show: true
 style:
@@ -134,3 +146,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

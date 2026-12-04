@@ -1,0 +1,96 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Bonifacio",
+      "point": {
+        "lat": 41.38333333333333,
+        "lon": 9.15
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "11.19, S. 254"
+    },
+    {
+      "label": "Lavezzi",
+      "point": {
+        "lat": 41.35,
+        "lon": 9.25
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "11.15, S. 252"
+    },
+    {
+      "label": "Razzoli",
+      "point": {
+        "lat": 41.3,
+        "lon": 9.35
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "11.18, S. 253"
+    },
+    {
+      "label": "Cap de Feno",
+      "point": {
+        "lat": 41.38333333333333,
+        "lon": 9.1
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "11.20, S. 254"
+    },
+    {
+      "label": "Les Moines",
+      "point": {
+        "lat": 41.45,
+        "lon": 8.9
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "11.21, S. 255"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+  "sources": [
+    {
+      "id": "src-premar-lavezzi-2023",
+      "type": "webpage",
+      "title": "Réglementation de la fréquentation autour des îles Lavezzi",
+      "author": [
+        {
+          "literal": "Préfecture maritime de la Méditerranée"
+        }
+      ],
+      "URL": "https://www.premar-mediterranee.gouv.fr/communiques-presse/le-prefet-maritime-de-la-mediterranee-reglemente-la-frequentation-autour-des-iles-lavezzi-en-corse-du-sud-afin-de-preserver-plusieurs-especes-d-oiseaux-protegees",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Erläuterung zur Verfügung 235/2023; fünfjährige Schutzregelung; abgerufen 04.12.2026."
+    },
+    {
+      "id": "src-bonifacio-reglements",
+      "type": "webpage",
+      "title": "Réglementation du port et des mouillages",
+      "author": [
+        {
+          "literal": "Capitainerie du port de Bonifacio"
+        }
+      ],
+      "URL": "https://www.bonifacio-marina.corsica/fr/reglementations/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 252–255; PDF-Seiten 259–262."
+}

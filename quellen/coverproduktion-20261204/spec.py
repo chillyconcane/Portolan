@@ -1,0 +1,1 @@
+SPECS={'revier-korsika-bonifacio-und-die-strasse-von-bonifacio': ([8.8, 41.2, 9.55, 41.6], [('Bonifacio', 41.38333333333333, 9.15), ('Lavezzi', 41.35, 9.25), ('Razzoli', 41.3, 9.35), ('Cap de Feno', 41.38333333333333, 9.1), ('Les Moines', 41.45, 8.9)])}

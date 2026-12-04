@@ -1,0 +1,181 @@
+{
+  "branch": "buch/revier-korsika-bonifacio-und-die-strasse-von-bonifacio",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 252–255; PDF-Seiten 259–262.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-die-strasse-von-bonifacio",
+      "sections": [
+        {
+          "title": "Windverstärkung und Strom in der Meerenge",
+          "manuscript": "Die Straße von Bonifacio ist insgesamt etwa 6,5 sm breit; Inseln und Gefahren verengen die Hauptpassage auf rund 3 sm. Zwischen Lavezzi und Razzoli nennt die NGA im Fahrwasser mindestens 53 m. Im Sommer herrschen Westwinde, im Winter Nordostwinde vor. Die Meerenge verstärkt und dreht den Wind. Nachts lässt er häufig nach und erreicht mittags erneut große Stärke; Nordwestwind kann rasch aufkommen. [@src-nga-pub131-2025, Abschn. 11.16, S. 252]"
+        },
+        {
+          "title": "Windstrom und Verkehrsführung",
+          "manuscript": "Der Gezeitenstrom ist schwach und wechselnd, der Windstrom dagegen erheblich: Die Vorlage nennt bei Nordwestwind bis 2 kn nach Osten, bei Westwind bis 4 kn nach Osten und bei Ostwind bis 3 kn nach Westen. Das sind beschriebene Bedingungen, keine Vorhersage. BONIFREP erfasst Schiffe ab 300 BRZ; die kartierten Zweirichtungswege sind laut NGA für Fahrzeuge ab 20 m Länge verbindlich. Kabelgebiete und die Einstufung als besonders empfindliches Meeresgebiet begrenzen die Nutzung zusätzlich. Quellenstand: Juli 2025. [@src-nga-pub131-2025, Abschn. 11.16, 11.18, S. 252–254]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-bonifacio",
+      "sections": [
+        {
+          "title": "Fjordartiger Hafen unter den Kalkkliffs",
+          "manuscript": "Bonifacio liegt in einer schmalen, tief ins Land reichenden Bucht an der Nordseite der Meerenge. Die Stadt steht auf der felsigen südlichen Halbinsel; überhängende weiße Kalkkliffs mit dunklen Spalten und Festungsmauern prägen die Ansteuerung. Die Einfahrt kann aus größerer Entfernung schwer zu erkennen sein. Innen bietet die Bucht ausgezeichneten Schutz und wird durch Fähren, Fischereifahrzeuge und Freizeitboote genutzt. [@src-nga-pub131-2025, Abschn. 11.19, S. 254]"
+        },
+        {
+          "title": "Hafenräume und Ankerflächen",
+          "manuscript": "Der 60 m lange Handelskai besitzt nach der NGA 7 m Wassertiefe; die für größere Fahrzeuge genannten Grenzmaße betragen 100 m Länge und 6 m Tiefgang. Diese Werte betreffen den Handelsliegeplatz. Mehrere kleinräumige Ankerflächen sind ausgewiesen, und einzelne Wasserflächen sowie Kais bleiben der Marine vorbehalten. Der Hafen liegt innerhalb eines geregelten Bereichs. [@src-nga-pub131-2025, Abschn. 11.19, S. 254]\n\nDie Hafenverwaltung veröffentlicht eigene Vorschriften für La Catena sowie gesonderte Anker- und Stoppregeln für Fahrzeuge über 24 m. Die jeweilige Kategorie und der amtliche Zonenplan sind ausschlaggebend; eine freie Wahl irgendeiner Fläche in der Hafenbucht folgt aus den NGA-Reedeangaben nicht. [@src-bonifacio-reglements]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-die-lavezzi-inseln-und-cavallo",
+      "sections": [
+        {
+          "title": "Lavezzi, Cavallo und ihre Gefahren",
+          "manuscript": "Der Lavezzi-Archipel besteht aus zwei größeren Inseln und zahlreichen Inselchen, Riffen und Untiefen. Cavallo ist rundum von Felsen und Flachstellen umgeben; zwischen Cavallo und Lavezzi liegt unreiner Grund. Bei Perduto setzen sich über- und unterseeische Gefahren bis etwa 0,4 sm fort. Südlich von Lavezzi liegt Ecueil de Lavezzi mit nur 3,1 m. Der küstennahe Passage de la Piantarella besitzt nach der NGA mindestens 9 m im Fahrwasser und ist auf Tageslicht bei klar erkennbaren Baken beschränkt. [@src-nga-pub131-2025, Abschn. 11.15, 11.18, S. 252, 254]"
+        },
+        {
+          "title": "Reservat und Ruhebereiche",
+          "manuscript": "Die Präfecture maritime erläutert zur Verfügung 235/2023 zusätzliche Ruhebereiche um Lavezzi sowie Ratino, Porraggia und Perduto zum Schutz brütender und ruhender Seevögel. Die auf fünf Jahre angelegte Regelung betrifft Navigation und Ankern in genau abgegrenzten Zonen. Sie ergänzt die allgemeinen Regeln der Réserve naturelle des Bouches de Bonifacio. Die pauschale ältere NGA-Formulierung zu Tauch- und Fischereiverboten wird deshalb nicht als vollständiger heutiger Zonenkatalog übernommen. Recherche: 04.12.2026. [@src-premar-lavezzi-2023]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-von-bonifacio-bis-roccapina",
+      "sections": [
+        {
+          "title": "Figari und die Olmeto-Gefahren",
+          "manuscript": "Westlich Bonifacios folgt Cap de Feno mit einer dreigipfligen Höhenrippe. Ventilegne besitzt felsige Bänke am Nord- und Ostufer. Figari bietet nach der NGA guten Schutz außer bei Südwestwind und setzt Ortskenntnis voraus. Als günstigen Platz nennt sie 16 m nahe Tour de Figari; der Grund besteht aus Sand, Schlamm und Seegras mit mäßig gutem Halt. Vor Tour d’Olmeto erstrecken sich drei getrennte Gefahrengruppen bis etwa 2 sm südwestlich: Petit Ecueil 3,9 m, Grand Ecueil 0,2 m und Ecueil du Pretre 0,8 m. [@src-nga-pub131-2025, Abschn. 11.20, S. 254–255]"
+        },
+        {
+          "title": "Les Moines und die Küste nach Nordwesten",
+          "manuscript": "Les Moines besteht aus drei gefährlichen Felsgruppen westlich der Olmeto-Untiefen. Rocks und Untiefen reichen über das Feuer hinaus; eine isolierte 17-m-Stelle liegt weiter westlich. Die NGA beschreibt um Les Moines ein Naturreservat mit Zutrittsverbot. Vor Capu di Zivia liegen weitere Felsen und unreiner Grund; über Haut-Fond de Latoniccia mit 23 m kann Westwind durch Wirbel schwere See erzeugen. Die in der Kapitelüberschrift genannte Küste bis Roccapina liegt im Anschluss an diesen Gefahrenraum; die vorliegenden Passagen liefern keine gesonderte sichere Einfahrtsbeschreibung der Bucht Roccapina. [@src-nga-pub131-2025, Abschn. 11.21, S. 255]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-premar-lavezzi-2023",
+      "type": "webpage",
+      "title": "Réglementation de la fréquentation autour des îles Lavezzi",
+      "author": [
+        {
+          "literal": "Préfecture maritime de la Méditerranée"
+        }
+      ],
+      "URL": "https://www.premar-mediterranee.gouv.fr/communiques-presse/le-prefet-maritime-de-la-mediterranee-reglemente-la-frequentation-autour-des-iles-lavezzi-en-corse-du-sud-afin-de-preserver-plusieurs-especes-d-oiseaux-protegees",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Erläuterung zur Verfügung 235/2023; fünfjährige Schutzregelung; abgerufen 04.12.2026."
+    },
+    {
+      "id": "src-bonifacio-reglements",
+      "type": "webpage",
+      "title": "Réglementation du port et des mouillages",
+      "author": [
+        {
+          "literal": "Capitainerie du port de Bonifacio"
+        }
+      ],
+      "URL": "https://www.bonifacio-marina.corsica/fr/reglementations/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    }
+  ],
+  "map": {
+    "bbox": [
+      8.8,
+      41.2,
+      9.55,
+      41.6
+    ],
+    "places": [
+      {
+        "label": "Bonifacio",
+        "lat": 41.38333333333333,
+        "lon": 9.15,
+        "source": "src-nga-pub131-2025",
+        "locator": "11.19, S. 254"
+      },
+      {
+        "label": "Lavezzi",
+        "lat": 41.35,
+        "lon": 9.25,
+        "source": "src-nga-pub131-2025",
+        "locator": "11.15, S. 252"
+      },
+      {
+        "label": "Razzoli",
+        "lat": 41.3,
+        "lon": 9.35,
+        "source": "src-nga-pub131-2025",
+        "locator": "11.18, S. 253"
+      },
+      {
+        "label": "Cap de Feno",
+        "lat": 41.38333333333333,
+        "lon": 9.1,
+        "source": "src-nga-pub131-2025",
+        "locator": "11.20, S. 254"
+      },
+      {
+        "label": "Les Moines",
+        "lat": 41.45,
+        "lon": 8.9,
+        "source": "src-nga-pub131-2025",
+        "locator": "11.21, S. 255"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Bonifacio",
+        "lat": 41.38333333333333,
+        "lon": 9.15,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Lavezzi",
+        "lat": 41.35,
+        "lon": 9.25,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Razzoli",
+        "lat": 41.3,
+        "lon": 9.35,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Cap de Feno",
+        "lat": 41.38333333333333,
+        "lon": 9.1,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Les Moines",
+        "lat": 41.45,
+        "lon": 8.9,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+  },
+  "cover_back": "Bonifacio liegt unter weißen Kalkkliffs an der Nordseite einer von Inseln und Untiefen gegliederten Meerenge. Der Band verbindet den schmalen Hafen mit Lavezzi und Cavallo sowie der westlich anschließenden Küste über Figari und die Olmeto-Gefahren hinaus.\n\nDie Straße beschleunigt Wind und windgetriebenen Strom. Breite und große Tiefen der Hauptpassage stehen engen küstennahen Durchlässen gegenüber. Felsinseln, fast überspülte Köpfe und Kabelgebiete bestimmen, welche scheinbar offenen Zwischenräume tatsächlich für eine Passage in Betracht kommen und welche zusätzlichen Beschränkungen besitzen.\n\nBonifacios tiefe Hafenbucht bietet anderen Schutz als die offenen Reeden westlich der Stadt. Im Lavezzi-Archipel ergänzen Reservatsgrenzen und Vogelruhezonen die natürlichen Gefahren. Les Moines und die vorgelagerten Felsfelder machen die Weiterfahrt entlang der südwestlichen Küste zu einem eigenständigen nautischen Abschnitt."
+}
