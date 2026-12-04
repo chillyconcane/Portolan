@@ -1,0 +1,1 @@
+SPECS={'revier-tyrrhenisches-meer-grundlagen': ((10.8, 37.65, 16.85, 42.5), [('Civitavecchia', 42.09, 11.79), ('Anzio', 41.45, 12.62), ('Napoli', 40.85, 14.27), ('Salerno', 40.68, 14.76), ('Reggio Calabria', 38.11, 15.65)])}

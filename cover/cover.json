@@ -1,0 +1,13 @@
+{
+  "book_branch": "buch/revier-tyrrhenisches-meer-grundlagen",
+  "source_commit": "4d81d1ae43e11b025db3137d8f505927c79b8785",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "reference_image_id": "ref-img-cover-tyrrhenisches-meer-reviergrundlagen-portol",
+  "status": "draft",
+  "image_approved": false,
+  "print_ready": false,
+  "spine_width": "illustrative_only"
+}
