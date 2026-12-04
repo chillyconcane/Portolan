@@ -5,7 +5,7 @@ description: Vollständiger Gestaltungsentwurf mit Vorderseite, Rücken und Rüc
 purpose: Cover dieses Bands; vollständige bearbeitbare Umschlagdateien unter cover/.
 roles:
 - book_image
-status: stored
+status: approved
 origin: own
 license: Portolan-Gestaltung mit DejaVu-Schriften und bestätigtem Logo. Kartendaten © OpenStreetMap-Mitwirkende, ODbL 1.0; genaue Quellen und Stand im Quellenordner.
 consent: ''
