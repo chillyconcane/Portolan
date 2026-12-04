@@ -1,23 +1,12 @@
 # Kapitel 3 – Port Grimaud und Sainte-Maxime
 
-## Kurzbeschreibung
-
-Lagunenstadt Port Grimaud, Marines de Cogolin, Sainte-Maxime.
-
-## Ziel des Kapitels
-
-Port Grimaud und Sainte-Maxime so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
+| 3.1 | Golf und getrennte Hafenräume | `revision` |
+| 3.2 | Sainte-Maxime und Sardinaux | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
