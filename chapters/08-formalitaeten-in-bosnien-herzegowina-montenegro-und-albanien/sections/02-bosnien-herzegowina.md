@@ -2,11 +2,11 @@
 id: sec-08-02-bosnien-herzegowina
 number: '8.2'
 title: Bosnien-Herzegowina
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 8.2 Bosnien-Herzegowina

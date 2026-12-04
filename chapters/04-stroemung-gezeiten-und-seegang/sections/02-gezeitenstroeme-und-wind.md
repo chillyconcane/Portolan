@@ -2,11 +2,11 @@
 id: sec-04-02-gezeitenstroeme-und-wind
 number: '4.2'
 title: Gezeitenströme und Wind
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.2 Gezeitenströme und Wind

@@ -2,11 +2,11 @@
 id: sec-02-04-warnungen-und-verhalten
 number: '2.4'
 title: Warnungen und Verhalten
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.4 Warnungen und Verhalten

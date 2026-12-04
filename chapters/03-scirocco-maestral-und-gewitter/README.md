@@ -12,12 +12,12 @@ Die übrigen typischen Wetterlagen einordnen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
-| 3.2 | Scirocco | `revision` |
-| 3.3 | Libeccio | `revision` |
-| 3.4 | Maestral und Tagesgang | `revision` |
-| 3.5 | Gewitter | `revision` |
-| 3.6 | Nebel und Sicht | `revision` |
+| 3.1 | Überblick | `approved` |
+| 3.2 | Scirocco | `approved` |
+| 3.3 | Libeccio | `approved` |
+| 3.4 | Maestral und Tagesgang | `approved` |
+| 3.5 | Gewitter | `approved` |
+| 3.6 | Nebel und Sicht | `approved` |
 
 ## Kapitelstatus
 

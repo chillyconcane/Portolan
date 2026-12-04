@@ -2,11 +2,11 @@
 id: sec-06-02-einreise-papiere-und-gebuehren
 number: '6.2'
 title: Einreise, Papiere und Gebühren
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.2 Einreise, Papiere und Gebühren

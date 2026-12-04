@@ -12,13 +12,13 @@ Das Einklarieren und die Gebühren in Kroatien erklären.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 7.1 | Überblick | `revision` |
-| 7.2 | Einklarieren | `revision` |
-| 7.3 | Vignette und Gebühren | `revision` |
-| 7.4 | Nationalparks und Naturparks | `revision` |
-| 7.5 | Ankern und Bojenfelder | `revision` |
-| 7.6 | Fahren und Ankern in Küstennähe | `revision` |
-| 7.7 | Fahrverbote | `revision` |
+| 7.1 | Überblick | `approved` |
+| 7.2 | Einklarieren | `approved` |
+| 7.3 | Vignette und Gebühren | `approved` |
+| 7.4 | Nationalparks und Naturparks | `approved` |
+| 7.5 | Ankern und Bojenfelder | `approved` |
+| 7.6 | Fahren und Ankern in Küstennähe | `approved` |
+| 7.7 | Fahrverbote | `approved` |
 
 ## Kapitelstatus
 

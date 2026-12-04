@@ -12,10 +12,10 @@ Die gefährlichste Windlage der Adria verständlich machen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `revision` |
-| 2.2 | Vorzeichen | `revision` |
-| 2.3 | Wo sie am stärksten weht | `revision` |
-| 2.4 | Warnungen und Verhalten | `revision` |
+| 2.1 | Überblick | `approved` |
+| 2.2 | Vorzeichen | `approved` |
+| 2.3 | Wo sie am stärksten weht | `approved` |
+| 2.4 | Warnungen und Verhalten | `approved` |
 
 ## Kapitelstatus
 

@@ -2,11 +2,11 @@
 id: sec-04-04-seegang
 number: '4.4'
 title: Seegang
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.4 Seegang

@@ -2,11 +2,11 @@
 id: sec-02-02-vorzeichen
 number: '2.2'
 title: Vorzeichen
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.2 Vorzeichen

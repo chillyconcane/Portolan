@@ -2,11 +2,11 @@
 id: sec-08-04-albanien
 number: '8.4'
 title: Albanien
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 8.4 Albanien

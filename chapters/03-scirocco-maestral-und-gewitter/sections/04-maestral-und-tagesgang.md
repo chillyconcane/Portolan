@@ -2,11 +2,11 @@
 id: sec-03-04-maestral-und-tagesgang
 number: '3.4'
 title: Maestral und Tagesgang
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.4 Maestral und Tagesgang

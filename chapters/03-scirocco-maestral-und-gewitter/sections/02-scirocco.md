@@ -2,11 +2,11 @@
 id: sec-03-02-scirocco
 number: '3.2'
 title: Scirocco
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.2 Scirocco

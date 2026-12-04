@@ -2,11 +2,11 @@
 id: sec-08-05-warnungen-der-vorlage
 number: '8.5'
 title: Warnungen der Vorlage
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 8.5 Warnungen der Vorlage

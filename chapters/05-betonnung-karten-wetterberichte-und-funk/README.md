@@ -12,12 +12,12 @@ Zeigen, welche Hilfsmittel der Skipper unterwegs nutzt.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Überblick | `revision` |
-| 5.2 | Betonnung | `revision` |
-| 5.3 | Seekarten | `revision` |
-| 5.4 | Wetterberichte | `revision` |
-| 5.5 | Wetter im Internet | `revision` |
-| 5.6 | Funk | `revision` |
+| 5.1 | Überblick | `approved` |
+| 5.2 | Betonnung | `approved` |
+| 5.3 | Seekarten | `approved` |
+| 5.4 | Wetterberichte | `approved` |
+| 5.5 | Wetter im Internet | `approved` |
+| 5.6 | Funk | `approved` |
 
 ## Kapitelstatus
 

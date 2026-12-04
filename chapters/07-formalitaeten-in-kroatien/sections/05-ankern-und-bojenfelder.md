@@ -2,11 +2,11 @@
 id: sec-07-05-ankern-und-bojenfelder
 number: '7.5'
 title: Ankern und Bojenfelder
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 7.5 Ankern und Bojenfelder

@@ -12,9 +12,9 @@ Die Einreise- und Bootsvorschriften beider Länder zusammenfassen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Überblick | `revision` |
-| 6.2 | Einreise, Papiere und Gebühren | `revision` |
-| 6.3 | Schutzgebiete | `revision` |
+| 6.1 | Überblick | `approved` |
+| 6.2 | Einreise, Papiere und Gebühren | `approved` |
+| 6.3 | Schutzgebiete | `approved` |
 
 ## Kapitelstatus
 

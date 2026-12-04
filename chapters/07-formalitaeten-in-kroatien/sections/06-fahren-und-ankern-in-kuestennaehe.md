@@ -2,11 +2,11 @@
 id: sec-07-06-fahren-und-ankern-in-kuestennaehe
 number: '7.6'
 title: Fahren und Ankern in Küstennähe
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 7.6 Fahren und Ankern in Küstennähe

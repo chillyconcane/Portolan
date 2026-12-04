@@ -2,11 +2,11 @@
 id: sec-08-03-montenegro
 number: '8.3'
 title: Montenegro
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 8.3 Montenegro
