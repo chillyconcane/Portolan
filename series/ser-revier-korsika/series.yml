@@ -1,0 +1,12 @@
+id: ser-revier-korsika
+title: Korsika
+kind: standalone
+description: Zusätzliche Revierbände aus den Kapiteln von Korsika. Originalband buch/korsika
+  bleibt unverändert.
+volumes:
+- buch/revier-korsika-grundlagen
+- buch/revier-korsika-cap-corse-und-bastia
+- buch/revier-korsika-die-ostkueste
+- buch/revier-korsika-bonifacio-und-die-strasse-von-bonifacio
+- buch/revier-korsika-die-suedwestkueste
+- buch/revier-korsika-die-nordwestkueste-und-die-balagne
