@@ -2,11 +2,11 @@
 id: sec-05-02-novi-vinodolski
 number: '5.2'
 title: Novi Vinodolski
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.2 Novi Vinodolski

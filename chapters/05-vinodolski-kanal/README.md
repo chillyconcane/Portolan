@@ -12,9 +12,9 @@ Das Fahrwasser zwischen Krk und Festland beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Vinodolski kanal | `revision` |
-| 5.2 | Novi Vinodolski | `revision` |
-| 5.3 | Tihi kanal | `revision` |
+| 5.1 | Vinodolski kanal | `approved` |
+| 5.2 | Novi Vinodolski | `approved` |
+| 5.3 | Tihi kanal | `approved` |
 
 ## Kapitelstatus
 

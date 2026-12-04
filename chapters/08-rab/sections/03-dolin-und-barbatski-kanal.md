@@ -2,11 +2,11 @@
 id: sec-08-03-dolin-und-barbatski-kanal
 number: '8.3'
 title: Dolin und Barbatski kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 8.3 Dolin und Barbatski kanal

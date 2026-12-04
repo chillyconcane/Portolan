@@ -2,11 +2,11 @@
 id: sec-02-01-rijecki-zaljev-und-seine-zufahrten
 number: '2.1'
 title: Riječki zaljev und seine Zufahrten
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.1 Riječki zaljev und seine Zufahrten

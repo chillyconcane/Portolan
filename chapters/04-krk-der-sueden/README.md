@@ -12,11 +12,11 @@ Die Südhälfte von Krk beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Krk-Stadt und Krčki zaljev | `revision` |
-| 4.2 | Puntarska draga | `revision` |
-| 4.3 | Baška | `revision` |
-| 4.4 | Srednja vrata und Plavnik | `revision` |
-| 4.5 | Senjska vrata | `revision` |
+| 4.1 | Krk-Stadt und Krčki zaljev | `approved` |
+| 4.2 | Puntarska draga | `approved` |
+| 4.3 | Baška | `approved` |
+| 4.4 | Srednja vrata und Plavnik | `approved` |
+| 4.5 | Senjska vrata | `approved` |
 
 ## Kapitelstatus
 

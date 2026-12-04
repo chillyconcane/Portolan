@@ -2,11 +2,11 @@
 id: sec-03-05-malinska-njivice-und-omisalj
 number: '3.5'
 title: Malinska, Njivice und Omišalj
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.5 Malinska, Njivice und Omišalj

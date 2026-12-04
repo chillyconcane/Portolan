@@ -2,11 +2,11 @@
 id: sec-01-04-rt-crna-punta-bis-rabac
 number: '1.4'
 title: Rt Crna Punta bis Rabac
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.4 Rt Crna Punta bis Rabac

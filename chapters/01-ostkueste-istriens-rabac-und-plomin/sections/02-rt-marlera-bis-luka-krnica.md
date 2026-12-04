@@ -2,11 +2,11 @@
 id: sec-01-02-rt-marlera-bis-luka-krnica
 number: '1.2'
 title: Rt Marlera bis Luka Krnica
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.2 Rt Marlera bis Luka Krnica

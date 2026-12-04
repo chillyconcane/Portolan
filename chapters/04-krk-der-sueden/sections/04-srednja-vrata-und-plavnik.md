@@ -2,11 +2,11 @@
 id: sec-04-04-srednja-vrata-und-plavnik
 number: '4.4'
 title: Srednja vrata und Plavnik
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.4 Srednja vrata und Plavnik

@@ -12,12 +12,12 @@ Lošinj und die Außeninseln beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 7.1 | Lošinj | `revision` |
-| 7.2 | Luka Mali Lošinj | `revision` |
-| 7.3 | Lošinjski kanal und Osor | `revision` |
-| 7.4 | Unije und Srakane | `revision` |
-| 7.5 | Unijski kanal | `revision` |
-| 7.6 | Susak und Galiola | `revision` |
+| 7.1 | Lošinj | `approved` |
+| 7.2 | Luka Mali Lošinj | `approved` |
+| 7.3 | Lošinjski kanal und Osor | `approved` |
+| 7.4 | Unije und Srakane | `approved` |
+| 7.5 | Unijski kanal | `approved` |
+| 7.6 | Susak und Galiola | `approved` |
 
 ## Kapitelstatus
 

@@ -2,11 +2,11 @@
 id: sec-09-03-goli-sveti-grgur-und-rapski-kanal
 number: '9.3'
 title: Goli, Sveti Grgur und Rapski kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 9.3 Goli, Sveti Grgur und Rapski kanal

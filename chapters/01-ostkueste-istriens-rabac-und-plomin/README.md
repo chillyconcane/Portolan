@@ -12,10 +12,10 @@ Die istrische Kvarnerküste beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
-| 1.2 | Rt Marlera bis Luka Krnica | `revision` |
-| 1.3 | Raški zaljev | `revision` |
-| 1.4 | Rt Crna Punta bis Rabac | `revision` |
+| 1.1 | Überblick | `approved` |
+| 1.2 | Rt Marlera bis Luka Krnica | `approved` |
+| 1.3 | Raški zaljev | `approved` |
+| 1.4 | Rt Crna Punta bis Rabac | `approved` |
 
 ## Kapitelstatus
 

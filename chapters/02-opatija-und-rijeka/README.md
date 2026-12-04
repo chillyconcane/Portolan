@@ -12,11 +12,11 @@ Den inneren Kvarner mit seinen Häfen erschließen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Riječki zaljev und seine Zufahrten | `revision` |
-| 2.2 | Vela Vrata | `revision` |
-| 2.3 | Rijeka | `revision` |
-| 2.4 | Martinšćica bis Bakar | `revision` |
-| 2.5 | Riviera von Opatija | `revision` |
+| 2.1 | Riječki zaljev und seine Zufahrten | `approved` |
+| 2.2 | Vela Vrata | `approved` |
+| 2.3 | Rijeka | `approved` |
+| 2.4 | Martinšćica bis Bakar | `approved` |
+| 2.5 | Riviera von Opatija | `approved` |
 
 ## Kapitelstatus
 

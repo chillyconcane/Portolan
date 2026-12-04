@@ -2,11 +2,11 @@
 id: sec-07-03-losinjski-kanal-und-osor
 number: '7.3'
 title: Lošinjski kanal und Osor
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 7.3 Lošinjski kanal und Osor

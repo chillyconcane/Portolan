@@ -2,11 +2,11 @@
 id: sec-06-02-cres-stadt
 number: '6.2'
 title: Cres-Stadt
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.2 Cres-Stadt

@@ -2,11 +2,11 @@
 id: sec-03-03-rt-zaglav-und-uvala-sapan
 number: '3.3'
 title: Rt Zaglav und Uvala Sapan
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.3 Rt Zaglav und Uvala Sapan

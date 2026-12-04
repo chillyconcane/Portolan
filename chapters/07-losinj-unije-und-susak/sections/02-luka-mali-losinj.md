@@ -2,11 +2,11 @@
 id: sec-07-02-luka-mali-losinj
 number: '7.2'
 title: Luka Mali Lošinj
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 7.2 Luka Mali Lošinj

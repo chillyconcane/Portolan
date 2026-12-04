@@ -2,11 +2,11 @@
 id: sec-05-01-vinodolski-kanal
 number: '5.1'
 title: Vinodolski kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.1 Vinodolski kanal

@@ -2,11 +2,11 @@
 id: sec-09-02-jablanac
 number: '9.2'
 title: Jablanac
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 9.2 Jablanac

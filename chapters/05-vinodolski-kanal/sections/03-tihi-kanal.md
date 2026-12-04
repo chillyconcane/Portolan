@@ -2,11 +2,11 @@
 id: sec-05-03-tihi-kanal
 number: '5.3'
 title: Tihi kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.3 Tihi kanal
