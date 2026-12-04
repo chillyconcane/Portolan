@@ -1,23 +1,12 @@
 # Kapitel 1 – Karpathos
 
-## Kurzbeschreibung
-
-Pigadia, Diafani und die Passagen bei Karpathos.
-
-## Ziel des Kapitels
-
-Karpathos so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
+| 1.1 | Karpathos: Pigadia und Ostküste | `revision` |
+| 1.2 | Finiki, Tristomo und Saria | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
