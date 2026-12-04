@@ -206,7 +206,7 @@ structure:
       path: chapters/05-cabo-de-gata-bis-cabo-de-palos/sections/06-von-cartagena-bis-cabo-de-palos.md
 
 public:
-  show: true
+  show: false
   site: true
   search: true
   feedback: "off"
