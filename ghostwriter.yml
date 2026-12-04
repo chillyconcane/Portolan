@@ -4,7 +4,7 @@ project:
   title_short: "Balearen"          # Kurztitel für Badge, Listen und Auflagen-Namen
   working_title: "Balearen – Mallorca, Menorca, Ibiza und Formentera"
   subtitle: ""
-  author: "CyberLefl325"
+  author: ""
   language: "de"
   translations_planned: [en, it]   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
   description_short: "Ein Revierführer für Skipper, die einen Törn auf den Balearen selbst planen: Formentera, Ibiza, Mallorca mit Cabrera und Menorca, außerdem Wind, Wetter und Seegang, mit nachgeprüften und belegten Angaben."   # ein Satz
