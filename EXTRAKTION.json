@@ -1,0 +1,311 @@
+{
+  "source_branch": "buch/lykien-und-zypern",
+  "source_commit": "4e2891c40515a250912d25fb16331993a6c93dd8",
+  "source_chapter_id": "ch-01-das-revier-im-ueberblick",
+  "source_chapter_path": "chapters/01-das-revier-im-ueberblick",
+  "source_chapter_title": "Das Revier im Überblick",
+  "target_branch": "buch/revier-lykien-und-zypern-grundlagen",
+  "series": "ser-revier-lykien-und-zypern",
+  "base_program_commit": "c889257943e99e25121bc7a28399e99219ad4112",
+  "author": "",
+  "copied_words": 3556,
+  "target_chapters": 6,
+  "target_sections": 25,
+  "mapping": [
+    {
+      "source_section_id": "sec-01-01-zum-gebrauch-des-buchs",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md",
+      "source_manuscript_sha256": "f123cb1f551abe3be67b22c0a9aed2b809c06c067494f88d4819a0c709c835f5",
+      "target_chapter_id": "ch-01-zum-gebrauch-des-buchs",
+      "sections": [
+        {
+          "id": "sec-01-01-ueberblick",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "8537cfb686f26542ff137ce3569dc2cc0068d01fb5222f769168e66782d1a6b2",
+          "content_sha256": "9d9fd6011862e29a795c6b812272a2c469ea0448a528752bd97bfb8875d418ed"
+        },
+        {
+          "id": "sec-01-02-grundlage-und-stand",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md",
+          "title": "Grundlage und Stand",
+          "source_piece_sha256": "9fceb9ef8721d78ce1d58024edcccd706a979858f9acd6a7499f52870949d650",
+          "content_sha256": "724a669944f73071a6fe75c07e99faf0b771f9af025389129a9d3528e3d96ac2"
+        },
+        {
+          "id": "sec-01-03-einheiten-und-richtungen",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/03-einheiten-und-richtungen.md",
+          "title": "Einheiten und Richtungen",
+          "source_piece_sha256": "801b48467ae02e0feda45f21f5caaed19625703731812fcd960630baa5ad1443",
+          "content_sha256": "11e32d938d75d327bd2c267adb867132650529b1316049d524c7e6444f166aab"
+        },
+        {
+          "id": "sec-01-04-ortsnamen",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/04-ortsnamen.md",
+          "title": "Ortsnamen",
+          "source_piece_sha256": "0c2ca3a9370a687e5b6177c4916b64a4f59c51ba97f50f3e09c0a23fc53ec301",
+          "content_sha256": "92ba97eed5fd948cacd8ee93379103a79493152f86d118074c8633349d9dd86f"
+        },
+        {
+          "id": "sec-01-05-was-das-buch-weglaesst",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/05-was-das-buch-weglaesst.md",
+          "title": "Was das Buch weglässt",
+          "source_piece_sha256": "136b5bb9197107f57fb6421cf8b6decfff75eff916b27a420ea5b3d48988ee39",
+          "content_sha256": "e9c5ac16fddf1e38f9e6ab9487e61281d7ff9b3f560bd3289623c61112c19cab"
+        },
+        {
+          "id": "sec-01-06-nicht-zur-navigation",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/06-nicht-zur-navigation.md",
+          "title": "Nicht zur Navigation",
+          "source_piece_sha256": "a8edf6b79c5dfc52a42543d4f099aa565ca37edff078aa3a51dfde28820b54be",
+          "content_sha256": "6cebbf14d375a87edad288f946897fb9e9b9bfc2e165d65329168a7bf876e2ea"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-02-wind-und-wetter-an-der-suedkueste-und-um-zypern",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/02-wind-und-wetter-an-der-suedkueste-und-um-zypern.md",
+      "source_manuscript_sha256": "4d7a541a52c88725017c819ac64f0801563b8050cc852f047e7753a23d5607bc",
+      "target_chapter_id": "ch-02-wind-und-wetter-an-der-suedkueste-und-um-zypern",
+      "sections": [
+        {
+          "id": "sec-02-01-tuerkische-suedkueste",
+          "path": "chapters/02-wind-und-wetter-an-der-suedkueste-und-um-zypern/sections/01-tuerkische-suedkueste.md",
+          "title": "Türkische Südküste",
+          "source_piece_sha256": "9308b93ecc173854ad3063c967620c39b80641a987ffb7807bb9788028af7c42",
+          "content_sha256": "3937266367ffc1cf5ee5fbe0465bff5a8f5bd838bb3cd19a6f5e5c9468dc5c4b"
+        },
+        {
+          "id": "sec-02-02-zypern",
+          "path": "chapters/02-wind-und-wetter-an-der-suedkueste-und-um-zypern/sections/02-zypern.md",
+          "title": "Zypern",
+          "source_piece_sha256": "6ba918561845dcd62eff2cf8c563a8e5dfbdc7334725e776fabff4b4b70cdda0",
+          "content_sha256": "db7608628210ca95efec5b911c69ef875a9128303ba36e9d86d9d18c2a177bc3"
+        },
+        {
+          "id": "sec-02-03-sicht",
+          "path": "chapters/02-wind-und-wetter-an-der-suedkueste-und-um-zypern/sections/03-sicht.md",
+          "title": "Sicht",
+          "source_piece_sha256": "f47107733c0979b726e032fb49337e6ea0890a249e2cee8b6266ef83feb9d160",
+          "content_sha256": "20358b135132dad19d67b128cbe574ea62e0cbb298f3e8cc0400e496cf5cc398"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-03-stroemung-wasserstand-und-seegang",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/03-stroemung-wasserstand-und-seegang.md",
+      "source_manuscript_sha256": "565a9f7ebf48449a425b9ff2ce2279b4bcdadd3c7cb1a3aff96a1e37248f92b6",
+      "target_chapter_id": "ch-03-stroemung-wasserstand-und-seegang",
+      "sections": [
+        {
+          "id": "sec-03-01-strom-an-der-tuerkischen-suedkueste",
+          "path": "chapters/03-stroemung-wasserstand-und-seegang/sections/01-strom-an-der-tuerkischen-suedkueste.md",
+          "title": "Strom an der türkischen Südküste",
+          "source_piece_sha256": "4d7cb4931ab52bd62f54ddc5f5a9bdfff0e532cd91d4c6e8ceffed17b03c0aa5",
+          "content_sha256": "96c20585533af5d7498fba998fee623151db578fc870d661367ee762fe49974c"
+        },
+        {
+          "id": "sec-03-02-strom-um-zypern",
+          "path": "chapters/03-stroemung-wasserstand-und-seegang/sections/02-strom-um-zypern.md",
+          "title": "Strom um Zypern",
+          "source_piece_sha256": "276e212310027480b29127384d0e7f6e97f64bba22f2cd493324e825a77c39fd",
+          "content_sha256": "c31f18e77b31f71cde9331e59bccf540d2ecf9868e97d57a822c4a5b046a87ec"
+        },
+        {
+          "id": "sec-03-03-gezeiten-und-wasserstand",
+          "path": "chapters/03-stroemung-wasserstand-und-seegang/sections/03-gezeiten-und-wasserstand.md",
+          "title": "Gezeiten und Wasserstand",
+          "source_piece_sha256": "a5cc56e53ad5cbf621fa8a4ea7b328e991006932151671ae36ed00223853454d",
+          "content_sha256": "9a6f3a1ee00cdc355e9a19f2366a5c20003a4adaa57a3f47e6930a25b6f64993"
+        },
+        {
+          "id": "sec-03-04-seegang",
+          "path": "chapters/03-stroemung-wasserstand-und-seegang/sections/04-seegang.md",
+          "title": "Seegang",
+          "source_piece_sha256": "9655018457c99baf98a1ed9008d5d93bbf9d69f9f0bc75a7b192fa0829549c26",
+          "content_sha256": "7f7aab82ab29e5184abdea912a1d99470ef1099624540a5cb9fd97aa77bc9b51"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-04-betonnung-karten-wetterberichte-und-funk",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/04-betonnung-karten-wetterberichte-und-funk.md",
+      "source_manuscript_sha256": "e8109401609de3f242e2411275c1e1a9dd9b35388c91b2aae5f8d9a8d1c62732",
+      "target_chapter_id": "ch-04-betonnung-karten-wetterberichte-und-funk",
+      "sections": [
+        {
+          "id": "sec-04-01-betonnung",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md",
+          "title": "Betonnung",
+          "source_piece_sha256": "0f43202020c917bdd5e896439982024169746aa1262bae9f13902b198790161b",
+          "content_sha256": "8ecc670611d81063b56efc6a230b5df5a52547211fc5ee5a8ed8669399f9728a"
+        },
+        {
+          "id": "sec-04-02-seekarten",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-seekarten.md",
+          "title": "Seekarten",
+          "source_piece_sha256": "2977945c74b03a531b8e965c711ebd6b37c8c67eed6e029c7c6c584b89992669",
+          "content_sha256": "713aa9ea6167833fc0475aeac3c4e83d5e9e219c32b8ee3ee13d0f4413abafb4"
+        },
+        {
+          "id": "sec-04-03-funk",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/03-funk.md",
+          "title": "Funk",
+          "source_piece_sha256": "e1f6cfa9868830f7825645e656a071ec99e3d43aecb2e4e8f2041785b1fdf671",
+          "content_sha256": "96cf7458a3914d456fa4b713f64544f84988624524fa8c521e678efa9e8bb886"
+        },
+        {
+          "id": "sec-04-04-wetterberichte",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-wetterberichte.md",
+          "title": "Wetterberichte",
+          "source_piece_sha256": "96637b79fe3d3bbfbab33f4493a5f9d78901a786b65e1cb6442f6fe1bf35a5a5",
+          "content_sha256": "8067a0c12b6c954f583114fe16c3b1f7a29dca589a9d015b55c39bb99bbc2c65"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-05-formalitaeten-in-der-tuerkei-und-auf-zypern",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/05-formalitaeten-in-der-tuerkei-und-auf-zypern.md",
+      "source_manuscript_sha256": "5325a7a1fab0a911758aed35e590cd3acc26dc0502ab82527323ac08a9162720",
+      "target_chapter_id": "ch-05-formalitaeten-in-der-tuerkei-und-auf-zypern",
+      "sections": [
+        {
+          "id": "sec-05-01-einreise-in-die-tuerkei",
+          "path": "chapters/05-formalitaeten-in-der-tuerkei-und-auf-zypern/sections/01-einreise-in-die-tuerkei.md",
+          "title": "Einreise in die Türkei",
+          "source_piece_sha256": "815b5f101dfe1740a1064c1451d34cca21ddd43cdab4c6deeb54969ba0f39013",
+          "content_sha256": "b0a69c2a09056ab052f6b196d182a5a498bb81bb7b8c81be2c9bfa96cd13a755"
+        },
+        {
+          "id": "sec-05-02-abwasser",
+          "path": "chapters/05-formalitaeten-in-der-tuerkei-und-auf-zypern/sections/02-abwasser.md",
+          "title": "Abwasser",
+          "source_piece_sha256": "b48b00f683146657137ba244096e263ec016718670a6577088e98838c68f4501",
+          "content_sha256": "559013826b9e1ed652cd99e8c31a9ea4a6f01aa3eecf2d0e80a6313331f6e4b2"
+        },
+        {
+          "id": "sec-05-03-kastellorizo",
+          "path": "chapters/05-formalitaeten-in-der-tuerkei-und-auf-zypern/sections/03-kastellorizo.md",
+          "title": "Kastellorizo",
+          "source_piece_sha256": "f989b954275b503e0163e17b11201df7672768f4b32d457c05acbb3a709d3462",
+          "content_sha256": "52e8a7358360c454ec93938450f2afca4df218ba215a9c85920f24f4ff0f46d7"
+        },
+        {
+          "id": "sec-05-04-zypern-eine-geteilte-insel",
+          "path": "chapters/05-formalitaeten-in-der-tuerkei-und-auf-zypern/sections/04-zypern-eine-geteilte-insel.md",
+          "title": "Zypern: eine geteilte Insel",
+          "source_piece_sha256": "973f68384c6a699729326d5a4a9d540bc9e3fc702b4f4142f0a89978d46fab4a",
+          "content_sha256": "631ce2271ccde7f3a10ceb1fef0075388c9eb7736ab4ef920f96a0af4d954df0"
+        },
+        {
+          "id": "sec-05-05-britische-hoheitsgebiete",
+          "path": "chapters/05-formalitaeten-in-der-tuerkei-und-auf-zypern/sections/05-britische-hoheitsgebiete.md",
+          "title": "Britische Hoheitsgebiete",
+          "source_piece_sha256": "30028deaa7e06ddc5e8528d6172e7e3be1f7a7c6b54222fbf9746882b3ee170f",
+          "content_sha256": "5f7e748ba0d3a79e28c303aa3bc17c1ec9f8dd8df6af920a7781ca6f159ed396"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-06-sperr-und-schutzgebiete",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/06-sperr-und-schutzgebiete.md",
+      "source_manuscript_sha256": "ca865ade05a552f0cdf3bb53b71c9b03189b034912b98c759c8885e1ade849ac",
+      "target_chapter_id": "ch-06-sperr-und-schutzgebiete",
+      "sections": [
+        {
+          "id": "sec-06-01-militaerische-sperr-und-uebungsgebiete",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/01-militaerische-sperr-und-uebungsgebiete.md",
+          "title": "Militärische Sperr- und Übungsgebiete",
+          "source_piece_sha256": "cfc38a94ba45bf65570b9c77f47b9470a2a17a9901313ad9e850ff85da23b559",
+          "content_sha256": "ebdace87e12a68908365057405ad73c8665221d4888e90cd97b1703e2191880b"
+        },
+        {
+          "id": "sec-06-02-weitere-verbots-und-kontrollzonen",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/02-weitere-verbots-und-kontrollzonen.md",
+          "title": "Weitere Verbots- und Kontrollzonen",
+          "source_piece_sha256": "92021a8d05f8954e0d956b61f83e54cc8aba4bd694da1c3d644f3c81f045a4a9",
+          "content_sha256": "aab7ec5f95c11585ec00e0fa07b3c3f0bab2831b92c901bee1ff2b3fc5d62d43"
+        },
+        {
+          "id": "sec-06-03-schutzgebiete",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/03-schutzgebiete.md",
+          "title": "Schutzgebiete",
+          "source_piece_sha256": "df7bad3495c4be1284f8dc318a94db531aa744bbf72d28094d36b70007877168",
+          "content_sha256": "c7b5680627553d1ed14230b8e4755a53288769448388c9c066b959f74c2a4fb1"
+        }
+      ]
+    }
+  ],
+  "unchanged_source_blobs": {
+    "quellen/gebietsskizze-20261204/README.md": {
+      "sha": "a0d8acc080de90be35a8227b5572c405e2f06219",
+      "source_path": "quellen/gebietsskizze-20261204/README.md"
+    },
+    "quellen/gebietsskizze-20261204/bildfreigabe.json": {
+      "sha": "b77724c21e43a21537cdbeba1b4003c663563c55",
+      "source_path": "quellen/gebietsskizze-20261204/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-20261204/buchdaten.json": {
+      "sha": "aa79e946193da2589b0a82711ff337e8bbd0c6b4",
+      "source_path": "quellen/gebietsskizze-20261204/buchdaten.json"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.png": {
+      "sha": "1142efb6bcd127ab56a8ccc200ed1d265e5b2782",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.png"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.svg": {
+      "sha": "baa18dfec04fcfe1d82e743de906f473e959ff55",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-20261204/kuestenlinien.geojson": {
+      "sha": "419241ce3d03cd07c0a148b0dcf1504d0f934907",
+      "source_path": "quellen/gebietsskizze-20261204/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-20261204/orte.json": {
+      "sha": "3d8f9bf8ba62c83cb0bf845421a6bbdea80c0dda",
+      "source_path": "quellen/gebietsskizze-20261204/orte.json"
+    },
+    "quellen/gebietsskizze-band/README.md": {
+      "sha": "b4a363bd4cbf267c675e439468950722d026f9bf",
+      "source_path": "quellen/gebietsskizze-band/README.md"
+    },
+    "quellen/gebietsskizze-band/bildfreigabe.json": {
+      "sha": "c04b16e685a710e38be1b6363f47e53dbbf2a751",
+      "source_path": "quellen/gebietsskizze-band/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-band/gebietsskizze.svg": {
+      "sha": "a9c78796d084d7907e4b49e1b9158bc792dcafbe",
+      "source_path": "quellen/gebietsskizze-band/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-band/kleinere-orte.overpassql": {
+      "sha": "5b276dc130a1aee4c237ae399c04a7ea59ec5cf9",
+      "source_path": "quellen/gebietsskizze-band/kleinere-orte.overpassql"
+    },
+    "quellen/gebietsskizze-band/kuestenlinien.geojson": {
+      "sha": "419241ce3d03cd07c0a148b0dcf1504d0f934907",
+      "source_path": "quellen/gebietsskizze-band/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-band/orte.json": {
+      "sha": "3d8f9bf8ba62c83cb0bf845421a6bbdea80c0dda",
+      "source_path": "quellen/gebietsskizze-band/orte.json"
+    },
+    "quellen/gebietsskizze-band/orte.overpassql": {
+      "sha": "e7ec1959407e3ff84fc77e5ceb2640fc9accb93e",
+      "source_path": "quellen/gebietsskizze-band/orte.overpassql"
+    },
+    "sources/sources.yml": {
+      "sha": "da72749f1327c523d0ddc872e07e07a791aa1b1a",
+      "source_path": "sources/sources.yml"
+    }
+  },
+  "approvals_inherited": false,
+  "public_show": false,
+  "notes": [
+    "Vorhandene Formulierungen und Zahlen werden nicht redaktionell überarbeitet.",
+    "Quell-Unterüberschriften werden als Ziel-Abschnittstitel geführt; verbleibende Überschriften eine Ebene angehoben.",
+    "Quellenabsätze bleiben beim letzten Abschnitt ihres bisherigen Zusammenhangs.",
+    "Alte Kapitel-/Abschnittsnummern und bandübergreifende Verweise sind vor Veröffentlichung zu überarbeiten.",
+    "Überblickskapitel bleiben eigene Grundlagenbände; keine stillschweigende Umwandlung in Vorworte.",
+    "Bilder behalten Quelldaten, beginnen hier jedoch als Entwurf. Keine Freigabe wurde übernommen."
+  ]
+}
