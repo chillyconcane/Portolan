@@ -85,24 +85,33 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: 'Rhodos-Stadt: drei Hafenbecken'
       path: chapters/01-rhodos-stadt/sections/01-ueberblick.md
+    - id: sec-01-02-aussenreede-und-nordkap
+      title: Außenreede und Nordkap
+      path: chapters/01-rhodos-stadt/sections/02-aussenreede-und-nordkap.md
   - id: ch-02-ostkueste-und-lindos
     title: Ostküste und Lindos
     path: chapters/02-ostkueste-und-lindos
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Lindos und seine Riffanfahrt
       path: chapters/02-ostkueste-und-lindos/sections/01-ueberblick.md
+    - id: sec-02-02-ostkueste-zwischen-sommerlee-und-wintersee
+      title: Ostküste zwischen Sommerlee und Wintersee
+      path: chapters/02-ostkueste-und-lindos/sections/02-ostkueste-zwischen-sommerlee-und-wintersee.md
   - id: ch-03-westkueste-und-suedkap
     title: Westküste und Südkap
     path: chapters/03-westkueste-und-suedkap
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Westküste und Langonia
       path: chapters/03-westkueste-und-suedkap/sections/01-ueberblick.md
+    - id: sec-03-02-prasonisi-und-die-suedliche-bank
+      title: Prasonisi und die südliche Bank
+      path: chapters/03-westkueste-und-suedkap/sections/02-prasonisi-und-die-suedliche-bank.md
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
@@ -127,3 +136,7 @@ sources:
     title: Für die Recherche verwendete Quellen
 public:
   show: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

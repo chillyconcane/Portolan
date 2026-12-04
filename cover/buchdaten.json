@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-suedaegaeis-rhodos",
+  "source_commit": "fc1a1174432aa7bd7160d0e3f53fae2654c0f4c7",
+  "title": "Rhodos",
+  "title_short": "Rhodos",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

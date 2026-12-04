@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-suedaegaeis-rhodos",
+    "branch": "buch/revier-suedaegaeis-rhodos",
+    "sha": "fc1a1174432aa7bd7160d0e3f53fae2654c0f4c7",
+    "library": {
+      "title_short": "Rhodos",
+      "title": "Rhodos"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.6.2–6.9; gedruckte S.103–106, PDF-S.108–111.",
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt.",
+    "coordinate_sources": [
+      "src-nga-pub132-2020-stand2024"
+    ]
+  }
+]

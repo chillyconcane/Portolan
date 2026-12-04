@@ -1,1 +1,43 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:20+00:00'
+  by: chillyconcane
+  commit: fc1a1174432aa7bd7160d0e3f53fae2654c0f4c7
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-01-02-aussenreede-und-nordkap
+  action: granted
+  at: '2026-12-04T21:38:20+00:00'
+  by: chillyconcane
+  commit: fc1a1174432aa7bd7160d0e3f53fae2654c0f4c7
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:20+00:00'
+  by: chillyconcane
+  commit: fc1a1174432aa7bd7160d0e3f53fae2654c0f4c7
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-02-ostkueste-zwischen-sommerlee-und-wintersee
+  action: granted
+  at: '2026-12-04T21:38:20+00:00'
+  by: chillyconcane
+  commit: fc1a1174432aa7bd7160d0e3f53fae2654c0f4c7
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:20+00:00'
+  by: chillyconcane
+  commit: fc1a1174432aa7bd7160d0e3f53fae2654c0f4c7
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-02-prasonisi-und-die-suedliche-bank
+  action: granted
+  at: '2026-12-04T21:38:20+00:00'
+  by: chillyconcane
+  commit: fc1a1174432aa7bd7160d0e3f53fae2654c0f4c7
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
