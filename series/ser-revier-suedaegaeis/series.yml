@@ -1,0 +1,17 @@
+id: ser-revier-suedaegaeis
+title: Südägäis
+kind: standalone
+description: Zusätzliche Revierbände aus den Kapiteln von Südägäis. Originalband buch/suedaegaeis
+  bleibt unverändert.
+volumes:
+- buch/revier-suedaegaeis-grundlagen
+- buch/revier-suedaegaeis-westkykladen
+- buch/revier-suedaegaeis-noerdliche-kykladen
+- buch/revier-suedaegaeis-mittlere-kykladen
+- buch/revier-suedaegaeis-suedkykladen
+- buch/revier-suedaegaeis-noerdlicher-dodekanes
+- buch/revier-suedaegaeis-suedlicher-dodekanes
+- buch/revier-suedaegaeis-rhodos
+- buch/revier-suedaegaeis-karpathos-kasos-und-kastellorizo
+- buch/revier-suedaegaeis-kreta-nordkueste
+- buch/revier-suedaegaeis-kreta-west-und-suedkueste
