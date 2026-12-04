@@ -1,0 +1,148 @@
+{
+  "source_branch": "buch/ionisches-meer",
+  "source_commit": "796f83cbc2049e2207099b362bb2212740e345e7",
+  "source_chapter_id": "ch-05-kefalonia-und-ithaka",
+  "source_chapter_path": "chapters/05-kefalonia-und-ithaka",
+  "source_chapter_title": "Kefalonia und Ithaka",
+  "target_branch": "buch/revier-ionisches-meer-kefalonia-und-ithaka",
+  "series": "ser-revier-ionisches-meer",
+  "base_program_commit": "c889257943e99e25121bc7a28399e99219ad4112",
+  "author": "",
+  "copied_words": 12,
+  "target_chapters": 4,
+  "target_sections": 4,
+  "mapping": [
+    {
+      "source_section_id": "sec-05-01-ithaka",
+      "source_path": "chapters/05-kefalonia-und-ithaka/sections/01-ithaka.md",
+      "source_manuscript_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+      "target_chapter_id": "ch-01-ithaka",
+      "sections": [
+        {
+          "id": "sec-01-01-ueberblick",
+          "path": "chapters/01-ithaka/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+          "content_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-05-02-fiskardo-und-nordkefalonia",
+      "source_path": "chapters/05-kefalonia-und-ithaka/sections/02-fiskardo-und-nordkefalonia.md",
+      "source_manuscript_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+      "target_chapter_id": "ch-02-fiskardo-und-nordkefalonia",
+      "sections": [
+        {
+          "id": "sec-02-01-ueberblick",
+          "path": "chapters/02-fiskardo-und-nordkefalonia/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+          "content_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-05-03-sami-und-poros",
+      "source_path": "chapters/05-kefalonia-und-ithaka/sections/03-sami-und-poros.md",
+      "source_manuscript_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+      "target_chapter_id": "ch-03-sami-und-poros",
+      "sections": [
+        {
+          "id": "sec-03-01-ueberblick",
+          "path": "chapters/03-sami-und-poros/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+          "content_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-05-04-argostoli-und-lixouri",
+      "source_path": "chapters/05-kefalonia-und-ithaka/sections/04-argostoli-und-lixouri.md",
+      "source_manuscript_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+      "target_chapter_id": "ch-04-argostoli-und-lixouri",
+      "sections": [
+        {
+          "id": "sec-04-01-ueberblick",
+          "path": "chapters/04-argostoli-und-lixouri/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+          "content_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56"
+        }
+      ]
+    }
+  ],
+  "unchanged_source_blobs": {
+    "quellen/gebietsskizze-20261204/README.md": {
+      "sha": "c4b87cb5eaf0c7ae2ad84ab28c97d5b15a3771fc",
+      "source_path": "quellen/gebietsskizze-20261204/README.md"
+    },
+    "quellen/gebietsskizze-20261204/bildfreigabe.json": {
+      "sha": "612a7a93cd46aa3841d5a9e15c841c65c1118008",
+      "source_path": "quellen/gebietsskizze-20261204/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-20261204/buchdaten.json": {
+      "sha": "556be34a5e6465a878032658346c5b7844a078e7",
+      "source_path": "quellen/gebietsskizze-20261204/buchdaten.json"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.png": {
+      "sha": "fe1298ff97827767b0e4032ed2937e40443ffd64",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.png"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.svg": {
+      "sha": "ec5772c51cbbc63851419caf8d285e212cf4ce1c",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-20261204/kuestenlinien.geojson": {
+      "sha": "1221cbfb506dfe0495011bb7fb14f46465dc0c9a",
+      "source_path": "quellen/gebietsskizze-20261204/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-20261204/orte.json": {
+      "sha": "791a796ab081df9a7eb37a3eda78cf7f0b04bca1",
+      "source_path": "quellen/gebietsskizze-20261204/orte.json"
+    },
+    "quellen/gebietsskizze-band/README.md": {
+      "sha": "3fb033a983e2c7c70b5b307287907c2ec1e5420b",
+      "source_path": "quellen/gebietsskizze-band/README.md"
+    },
+    "quellen/gebietsskizze-band/bildfreigabe.json": {
+      "sha": "47a37c955fdbd7871cfb349fd1ac909b1dd6a578",
+      "source_path": "quellen/gebietsskizze-band/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-band/gebietsskizze.svg": {
+      "sha": "19b9cc6daa06585c79711d64bb0778c6625a54f9",
+      "source_path": "quellen/gebietsskizze-band/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-band/kleinere-orte.overpassql": {
+      "sha": "5b276dc130a1aee4c237ae399c04a7ea59ec5cf9",
+      "source_path": "quellen/gebietsskizze-band/kleinere-orte.overpassql"
+    },
+    "quellen/gebietsskizze-band/kuestenlinien.geojson": {
+      "sha": "1221cbfb506dfe0495011bb7fb14f46465dc0c9a",
+      "source_path": "quellen/gebietsskizze-band/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-band/orte.json": {
+      "sha": "791a796ab081df9a7eb37a3eda78cf7f0b04bca1",
+      "source_path": "quellen/gebietsskizze-band/orte.json"
+    },
+    "quellen/gebietsskizze-band/orte.overpassql": {
+      "sha": "e7ec1959407e3ff84fc77e5ceb2640fc9accb93e",
+      "source_path": "quellen/gebietsskizze-band/orte.overpassql"
+    },
+    "sources/sources.yml": {
+      "sha": "f07953928f844d8697fa6f2ba9fa705af77eff31",
+      "source_path": "sources/sources.yml"
+    }
+  },
+  "approvals_inherited": false,
+  "public_show": false,
+  "notes": [
+    "Vorhandene Formulierungen und Zahlen werden nicht redaktionell überarbeitet.",
+    "Quell-Unterüberschriften werden als Ziel-Abschnittstitel geführt; verbleibende Überschriften eine Ebene angehoben.",
+    "Quellenabsätze bleiben beim letzten Abschnitt ihres bisherigen Zusammenhangs.",
+    "Alte Kapitel-/Abschnittsnummern und bandübergreifende Verweise sind vor Veröffentlichung zu überarbeiten.",
+    "Überblickskapitel bleiben eigene Grundlagenbände; keine stillschweigende Umwandlung in Vorworte.",
+    "Bilder behalten Quelldaten, beginnen hier jedoch als Entwurf. Keine Freigabe wurde übernommen."
+  ]
+}
