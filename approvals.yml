@@ -237,10 +237,3 @@ entries:
   by: ploeffler
   commit: c33389c67931b44fc5f7167122328439d2092dc9
   note: content_sha256=c3c7fc51d4aede4570afd0637c0ddcce13f41cfcce3aa0cdf453a542756dc933
-- kind: image
-  id: img-cover-20261204
-  action: granted
-  at: '2026-12-04T21:06:40.919303+00:00'
-  by: ploeffler
-  commit: 7f659e718d34b2a0c906e7f33d73369bb3f1ba49
-  note: 'Ausdrückliche Bildfreigabe im Chat: bilder freigeben und übernehmen. Vollständiger Umschlag; keine Druckfreigabe. Referenzbild-ID: ref-img-cover-golf-von-venedig-portolan-20261204'
