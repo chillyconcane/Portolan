@@ -1,0 +1,93 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Smir",
+      "point": {
+        "lat": 35.75,
+        "lon": -5.333333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "5.3, S. 96 / PDF 105"
+    },
+    {
+      "label": "M’diq",
+      "point": {
+        "lat": 35.68333333333333,
+        "lon": -5.316666666666666
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "5.4, S. 96 / PDF 105"
+    },
+    {
+      "label": "Cala Iris",
+      "point": {
+        "lat": 35.166666666666664,
+        "lon": -4.366666666666666
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "5.8, S. 97 / PDF 106"
+    },
+    {
+      "label": "Al Hoceïma",
+      "point": {
+        "lat": 35.25,
+        "lon": -3.9166666666666665
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "5.10, S. 98 / PDF 107"
+    },
+    {
+      "label": "Nador",
+      "point": {
+        "lat": 35.28333333333333,
+        "lon": -2.9333333333333336
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "5.14, S. 101 / PDF 110"
+    },
+    {
+      "label": "Chafarinas",
+      "point": {
+        "lat": 35.18333333333333,
+        "lon": -2.4333333333333336
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "5.2, S. 95 / PDF 104"
+    },
+    {
+      "label": "Saïdia",
+      "point": {
+        "lat": 35.083333333333336,
+        "lon": -2.216666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "5.15, S. 103 / PDF 112"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+  "sources": [
+    {
+      "id": "src-anp-hoceima-west",
+      "type": "webpage",
+      "title": "Nouvelle zone de plaisance au port d’Al-Hoceima",
+      "author": [
+        {
+          "literal": "Agence Nationale des Ports"
+        }
+      ],
+      "URL": "https://www.anp.org.ma/fra/CommuniquesPress/CM_ZONE_PLAISANCE_AL_HOCEIMA.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Mitteilung zur Inbetriebnahme; historisches Dokument, Abruf 04.12.2026, keine aktuelle Platzbestätigung."
+    }
+  ],
+  "primary_nautical_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 5.1–5.15, gedruckte S. 95–103, PDF-S. 104–112. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln."
+}

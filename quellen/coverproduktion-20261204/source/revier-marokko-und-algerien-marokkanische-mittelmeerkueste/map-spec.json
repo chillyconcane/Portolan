@@ -1,0 +1,104 @@
+{
+  "bbox": [
+    -5.45,
+    34.9,
+    -2.05,
+    35.95
+  ],
+  "places": [
+    {
+      "label": "Smir",
+      "lat": 35.75,
+      "lon": -5.333333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "5.3, S. 96 / PDF 105"
+    },
+    {
+      "label": "M’diq",
+      "lat": 35.68333333333333,
+      "lon": -5.316666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "5.4, S. 96 / PDF 105"
+    },
+    {
+      "label": "Cala Iris",
+      "lat": 35.166666666666664,
+      "lon": -4.366666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "5.8, S. 97 / PDF 106"
+    },
+    {
+      "label": "Al Hoceïma",
+      "lat": 35.25,
+      "lon": -3.9166666666666665,
+      "source": "src-nga-pub131-2025",
+      "locator": "5.10, S. 98 / PDF 107"
+    },
+    {
+      "label": "Nador",
+      "lat": 35.28333333333333,
+      "lon": -2.9333333333333336,
+      "source": "src-nga-pub131-2025",
+      "locator": "5.14, S. 101 / PDF 110"
+    },
+    {
+      "label": "Chafarinas",
+      "lat": 35.18333333333333,
+      "lon": -2.4333333333333336,
+      "source": "src-nga-pub131-2025",
+      "locator": "5.2, S. 95 / PDF 104"
+    },
+    {
+      "label": "Saïdia",
+      "lat": 35.083333333333336,
+      "lon": -2.216666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "5.15, S. 103 / PDF 112"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Smir",
+      "lon": -5.333333333333333,
+      "lat": 35.75,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "M’diq",
+      "lon": -5.316666666666666,
+      "lat": 35.68333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Cala Iris",
+      "lon": -4.366666666666666,
+      "lat": 35.166666666666664,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Al Hoceïma",
+      "lon": -3.9166666666666665,
+      "lat": 35.25,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Nador",
+      "lon": -2.9333333333333336,
+      "lat": 35.28333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Chafarinas",
+      "lon": -2.4333333333333336,
+      "lat": 35.18333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Saïdia",
+      "lon": -2.216666666666667,
+      "lat": 35.083333333333336,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+}
