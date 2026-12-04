@@ -1,0 +1,1 @@
+SPECS={'revier-rund-um-athen-grundlagen': ((21.9, 35.65, 24.85, 39.35), [('Kythira', 36.15, 22.99), ('Monemvasia', 36.69, 23.05), ('Nafplio', 37.57, 22.8), ('Piraeus', 37.94, 23.65), ('Chalkida', 38.46, 23.6)])}

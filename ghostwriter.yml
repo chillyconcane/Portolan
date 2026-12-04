@@ -230,3 +230,7 @@ ai_disclosure:
   placement: imprint
 sources:
   enabled: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
