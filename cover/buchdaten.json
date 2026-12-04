@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-sardinien-ostkueste-golf-von-orosei-bis-capo-carbonara",
+  "source_commit": "953141e6d663104697867e3237d5421b69105434",
+  "title": "Ostküste – Golf von Orosei bis Capo Carbonara",
+  "title_short": "Ostküste – Golf von Orosei bis Capo Carbonara",
+  "subtitle": "Golf von Orosei bis Capo Carbonara",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
