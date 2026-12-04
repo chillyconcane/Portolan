@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-costa-del-sol-costa-del-sol",
+  "source_commit": "b51a703bb32b53b8c0ff61019b8fefa045a9cfb5",
+  "title": "Costa del Sol",
+  "title_short": "Costa del Sol",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

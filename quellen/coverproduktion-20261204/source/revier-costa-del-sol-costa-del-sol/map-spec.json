@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    -5.45,
+    36.15,
+    -3.75,
+    36.85
+  ],
+  "places": [
+    {
+      "label": "Estepona",
+      "lat": 36.416666666666664,
+      "lon": -5.15,
+      "source": "src-nga-pub131-2025",
+      "locator": "2.6, S. 28 / PDF 38"
+    },
+    {
+      "label": "Puerto Banús",
+      "lat": 36.483333333333334,
+      "lon": -4.95,
+      "source": "src-nga-pub131-2025",
+      "locator": "2.7, S. 28 / PDF 38"
+    },
+    {
+      "label": "Fuengirola",
+      "lat": 36.53333333333333,
+      "lon": -4.616666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "2.9, S. 29 / PDF 39"
+    },
+    {
+      "label": "Málaga",
+      "lat": 36.71666666666667,
+      "lon": -4.416666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "2.12, S. 30 / PDF 40"
+    },
+    {
+      "label": "Nerja",
+      "lat": 36.75,
+      "lon": -3.8666666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "2.14, S. 33 / PDF 43"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Estepona",
+      "lon": -5.15,
+      "lat": 36.416666666666664,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Puerto Banús",
+      "lon": -4.95,
+      "lat": 36.483333333333334,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Fuengirola",
+      "lon": -4.616666666666667,
+      "lat": 36.53333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Málaga",
+      "lon": -4.416666666666667,
+      "lat": 36.71666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Nerja",
+      "lon": -3.8666666666666667,
+      "lat": 36.75,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+}
