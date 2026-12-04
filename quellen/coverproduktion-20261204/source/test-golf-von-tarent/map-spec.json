@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    16.4,
+    38.85,
+    18.5,
+    40.65
+  ],
+  "places": [
+    {
+      "label": "Punta Alice",
+      "lat": 39.4,
+      "lon": 17.15,
+      "source": "src-nga-pub131-2025",
+      "locator": "16.7, S. 406"
+    },
+    {
+      "label": "Sibari Marina",
+      "lat": 39.733333333333334,
+      "lon": 16.516666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "16.8, S. 407"
+    },
+    {
+      "label": "Tarent",
+      "lat": 40.45,
+      "lon": 17.2,
+      "source": "src-nga-pub131-2025",
+      "locator": "16.11, S. 408"
+    },
+    {
+      "label": "Gallipoli",
+      "lat": 40.05,
+      "lon": 17.983333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "16.13, S. 416"
+    },
+    {
+      "label": "Santa Maria di Leuca",
+      "lat": 39.8,
+      "lon": 18.366666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "16.14, S. 417"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Punta Alice",
+      "lat": 39.4,
+      "lon": 17.15,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Sibari Marina",
+      "lat": 39.733333333333334,
+      "lon": 16.516666666666666,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Tarent",
+      "lat": 40.45,
+      "lon": 17.2,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Gallipoli",
+      "lat": 40.05,
+      "lon": 17.983333333333334,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Santa Maria di Leuca",
+      "lat": 39.8,
+      "lon": 18.366666666666667,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}

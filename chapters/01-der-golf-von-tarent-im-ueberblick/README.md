@@ -1,23 +1,18 @@
 # Kapitel 1 – Der Golf von Tarent im Überblick
 
-## Kurzbeschreibung
-
-Küstenverlauf, Häfen und Gefahren im Golf von Tarent im Überblick; die weiteren Abschnitte folgen mit der Gliederung des Kapitels.
-
-## Ziel des Kapitels
-
-Platzhalter, bis das Kapitel nach Pub. 131, Sektor 16, gegliedert ist.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `approved` |
+| 1.1 | Gestalt des Golfs und offene Küsten | `revision` |
+| 1.2 | Punta Alice und die westliche Golfküste | `revision` |
+| 1.3 | Sibari, Trebisacce und der Nordwestbogen | `revision` |
+| 1.4 | Die Flussmündungen und die nördliche Küste | `revision` |
+| 1.5 | Tarent: Mar Grande und Mar Piccolo | `revision` |
+| 1.6 | Wetter, Ankerflächen und Verkehr in Tarent | `revision` |
+| 1.7 | Porto Cesareo und Gallipoli | `revision` |
+| 1.8 | Ugento und Leuca | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
