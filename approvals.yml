@@ -573,3 +573,10 @@ entries:
   by: ploeffler
   commit: f8621c1dc7f4ec7bfa8e783d489c086a7fae6005
   note: content_sha256=431121dda0eca564c3582e796e1c9358aca157dfc7b480a96ab56c5040278b76
+- kind: image
+  id: ref-img-cover-adria-ost-das-revier-im-ueberblick-portola
+  action: granted
+  at: '2026-12-04T21:05:21.689441+00:00'
+  by: ploeffler
+  commit: ea1fdf4565804ce88df7eb9ca3078c73ff7b0590
+  note: 'Ausdrückliche Bildfreigabe im Chat: bilder freigeben und übernehmen. Vollständiger Umschlag; keine Druckfreigabe.'
