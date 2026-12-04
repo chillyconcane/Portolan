@@ -1,8 +1,0 @@
-id: ser-portolan-spanien-gibraltar
-title: Spanien und Gibraltar
-kind: standalone
-description: 'Revierführer für Spanien und Gibraltar: Balearen, Spaniens Ostküste, Costa del Sol und Straße von Gibraltar.'
-volumes:
-- buch/balearen
-- buch/spaniens-ostkueste
-- buch/costa-del-sol
