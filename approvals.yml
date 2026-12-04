@@ -475,10 +475,3 @@ entries:
   by: ploeffler
   commit: 6a2afde04d22575c06c832961e9d8112ab0e100e
   note: content_sha256=24ee48c4cf7526df9ec1a4453b1fdadc5da0ac363dabfcf1a55fbe8e06806906
-- kind: image
-  id: img-cover-20261204
-  action: granted
-  at: '2026-12-04T21:06:20.006040+00:00'
-  by: ploeffler
-  commit: 4eacef67546d9258ccdbc141a257f06c4e624987
-  note: 'Ausdrückliche Bildfreigabe im Chat: bilder freigeben und übernehmen. Vollständiger Umschlag; keine Druckfreigabe. Referenzbild-ID: ref-img-cover-adria-west-das-revier-im-ueberblick-portol'
