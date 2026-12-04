@@ -1,0 +1,186 @@
+{
+  "branch": "buch/revier-cote-d-azur-toulon-und-die-iles-dhyeres",
+  "source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.36–9.45, gedruckte S. 180–185, PDF-S. 189–194. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-toulon-und-saint-mandrier",
+      "sections": [
+        {
+          "title": "Große und kleine Reede",
+          "manuscript": "Toulons Grande Rade öffnet sich zwischen Cap Cépet und Pointe de Carqueiranne. Die Halbinsel Saint-Mandrier bildet ihre Südwestseite, die Grande Jetée die Grenze zur Petite Rade. Die Haupteinfahrt liegt zwischen deren südlichem Ende und Saint-Mandrier. Die NGA beschreibt guten natürlichen Schutz außer gegen Süd und Südost. Militäranlagen säumen große Teile des Ufers; Handels-, Marine- und Freizeitflächen sind zu unterscheiden. [@src-nga-pub131-2025, Abschn. 9.36–9.38, S. 180–183]"
+        },
+        {
+          "title": "Wind, Untiefen und Hafenbetrieb",
+          "manuscript": "Mistral und Westwind überwiegen und erreichen nach NGA sehr große Stärke. Der Strom ist schwach, unregelmäßig und meist windabhängig. Banc de l’Ane begrenzt den östlichen Südteil der Petite Rade mit weniger als 11 m; Kabel und Leitungen kreuzen die Einfahrt. Anker- und Fischereiverbote, Abstände zu Militäranlagen und Bojen sowie der geregelte Zugangskanal bestimmen die Nutzung. Wasserflugzeuge können die Grande Rade für Löschwasseraufnahme beanspruchen; während solcher Einsätze beschreibt die NGA ein Navigationsverbot. [@src-nga-pub131-2025, Abschn. 9.37–9.38, S. 180–183]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-die-halbinsel-giens-und-hyeres",
+      "sections": [
+        {
+          "title": "Golfe de Giens und die Halbinsel",
+          "manuscript": "Der Golfe de Giens liegt westlich des niedrigen Isthmus zur Halbinsel. Flachwasser reicht vor dessen Ufer weit seewärts; Inselchen und Felsen säumen die Halbinsel. Die NGA beschreibt Schlamm und Seegras mit gutem Halt und Schutz von Nord über Ost bis Süd, jedoch Offenheit nach Westen. Mehrere Sperrflächen, Leitungen und Unterwasserhindernisse schließen eine pauschale Nutzung des Golfs als Ankerraum aus. [@src-nga-pub131-2025, Abschn. 9.36–9.37, S. 180–181]"
+        },
+        {
+          "title": "Hyères und die nördlichen Häfen",
+          "manuscript": "Die Rade d’Hyères wird von den Inseln abgeschirmt. Port d’Hyères-Plage dient Yachten, kleineren Marinefahrzeugen und Fähren. Vor dem Hafen nennt die NGA 15 m; nördlich beginnt jedoch ein Ankerverbotsbereich. Ayguade-Ceinturon wird als versandungsanfällig beschrieben. Port Pothuau besitzt getrennte Marine-, Fischerei- und Freizeitbereiche; Miramar ist klein und flach. Die niedrigen Ufer, die Stadt am Berghang und Le Fenouillet prägen das Ansteuerungsbild. [@src-nga-pub131-2025, Abschn. 9.42–9.43, S. 184–185]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-porquerolles",
+      "sections": [
+        {
+          "title": "Inselgestalt und nördliche Zufahrten",
+          "manuscript": "Porquerolles besitzt eine klippige Südküste mit Cap d’Armes; der höchste Rücken liegt im Ostteil. Vor dem Nordwestende liegen Inselchen, eine flache Bank und ein gefährliches Wrack nordöstlich ihrer Begrenzung. Die NGA nennt in der dortigen Bucht 7 m über Seegras. Der Hafen liegt mittig an der Nordküste; nördlich seines Piers nennt die Quelle 10 m. Auch das Nordost- und Südostende sind von Felsen beziehungsweise Inselchen gesäumt. Die gedruckte Position eines weit südlichen Hindernisses enthält eine unplausible Länge und wird nicht übernommen. [@src-nga-pub131-2025, Abschn. 9.40, S. 184]"
+        },
+        {
+          "title": "Zonierung der Meeresnutzung",
+          "manuscript": "Die amtliche Nationalparkseite stellt eigene Betonnungs- und Nutzungspläne für Porquerolles und Port-Cros bereit. Sie regeln Verkehr, Geschwindigkeit und Festmachen beziehungsweise Ankern. Im Abrufstand 04.12.2026 ist deshalb der örtliche Plan maßgeblich; die NGA-Ankerbeschreibungen von Juli 2025 bezeichnen weder eine heutige Freifläche noch eine pauschale Erlaubnis. [@src-portcros-navigation-west]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-port-cros-und-die-ile-du-levant",
+      "sections": [
+        {
+          "title": "Port-Cros und Bagaud",
+          "manuscript": "Bagaud ist felsig und bewaldet, Port-Cros höher und überwiegend bewaldet. Ein Gebäude mit zwei weißen Kuppeln hebt sich auf dem Gipfel Port-Cros’ ab. Die NGA bezeichnet beide Inseln als Nationalpark und schreibt pauschal ein Verbot von Navigation, Ankern und Fischerei innerhalb von 600 m. Diese Verallgemeinerung ist gegenüber den differenzierten amtlichen Betonnungs- und Zonenplänen zu prüfen; der Park veröffentlicht ausdrücklich eigene Verkehrs- und Liegeplatzregeln. [@src-portcros-navigation-west] [@src-nga-pub131-2025, Abschn. 9.41, S. 184]"
+        },
+        {
+          "title": "Île du Levant und militärische Nutzung",
+          "manuscript": "Le Levant ist bewaldet und trägt an Pointe du Titan ein Feuer. Östlich liegt eine flache felsige Stelle mit 1,4 m. Rund um die Insel beschreibt die NGA Zielanlagen und Bojen, militärische Sperrflächen, Anker- und Fischereiverbote sowie Schieß- und Bombenübungsräume. Eine in der Quelle genannte saisonale Ausnahme darf nicht ohne aktuelle amtliche Aktivitätsmeldung als freie Passage verstanden werden. Der westliche zivile Zugang ist von den militärischen Uferbereichen zu trennen. [@src-nga-pub131-2025, Abschn. 9.41, S. 184]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-bormes-les-mimosas-und-le-lavandou",
+      "sections": [
+        {
+          "title": "Brégançon und Cap Bénat",
+          "manuscript": "Brégançon liegt auf einem mit dem Festland verbundenen Felsinselchen mit Fort. Cap Bénat bildet den hohen, rauen Südostvorsprung der anschließenden Küste. Östlich liegt ein markierter Fels, nördlich vor Pointe de l’Esquillette ein felsiger Sporn. Bormes-La Favière ist ein durch Wellenbrecher geschützter Yachthafen. La Fourmigue nordöstlich des Kaps ist von unter Wasser liegenden Felsen umgeben und darf nicht nur nach dem sichtbaren Kopf beurteilt werden. [@src-nga-pub131-2025, Abschn. 9.43–9.44, S. 185]"
+        },
+        {
+          "title": "Le Lavandou",
+          "manuscript": "Die NGA beschreibt einen älteren Hafen mit 1 bis 4 m und ein großes südöstliches Yachtbecken. Im alten Becken verbieten Grundketten das Ankern; Kaibereiche dienen örtlichen Fähren. Vor dem Hafen nennt die Quelle 15 bis 20 m über schlammigem Sand mit gutem Halt. Bei Cap Nègre endet die dunkle Küste in steilen Kliffs; ein Haus mit zwei Türmen hebt sich ab. Kabelbedingte Verbote nördlich Bormes und die heutige Seegraszonierung bleiben beim Außenliegen zusätzlich zu beachten. [@src-nga-pub131-2025, Abschn. 9.44–9.45, S. 185]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-portcros-navigation-west",
+      "type": "webpage",
+      "title": "Navigation plaisance",
+      "author": [
+        {
+          "literal": "Parc national de Port-Cros"
+        }
+      ],
+      "URL": "https://portcros-parcnational.fr/votre-visite/la-reglementation/navigation-plaisance",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    }
+  ],
+  "map": {
+    "bbox": [
+      5.8,
+      42.85,
+      6.65,
+      43.25
+    ],
+    "places": [
+      {
+        "label": "Toulon",
+        "lat": 43.1,
+        "lon": 5.916666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.38, S. 181 / PDF 190"
+      },
+      {
+        "label": "Giens",
+        "lat": 43.03333333333333,
+        "lon": 6.133333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.39, S. 183 / PDF 192"
+      },
+      {
+        "label": "Porquerolles",
+        "lat": 43,
+        "lon": 6.2,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.40, S. 184 / PDF 193"
+      },
+      {
+        "label": "Port-Cros",
+        "lat": 43,
+        "lon": 6.4,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.41, S. 184 / PDF 193"
+      },
+      {
+        "label": "Le Levant",
+        "lat": 43.03333333333333,
+        "lon": 6.466666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.41, S. 184 / PDF 193"
+      },
+      {
+        "label": "Le Lavandou",
+        "lat": 43.13333333333333,
+        "lon": 6.366666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.45, S. 185 / PDF 194"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Toulon",
+        "lon": 5.916666666666667,
+        "lat": 43.1,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Giens",
+        "lon": 6.133333333333334,
+        "lat": 43.03333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Porquerolles",
+        "lon": 6.2,
+        "lat": 43,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Port-Cros",
+        "lon": 6.4,
+        "lat": 43,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Le Levant",
+        "lon": 6.466666666666667,
+        "lat": 43.03333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Le Lavandou",
+        "lon": 6.366666666666666,
+        "lat": 43.13333333333333,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+  },
+  "cover_back": "Toulons große Reede, die Halbinsel Giens und die Inseln von Hyères bilden einen zusammenhängenden, aber stark gegliederten Küstenraum. Porquerolles, Bagaud, Port-Cros und Le Levant liegen vor den nördlichen Buchten; östlich folgen Cap Bénat, Bormes und Le Lavandou.\n\nMilitäranlagen und Handelshäfen stehen neben Marinas, Fähranlegern und geschützten Inselgewässern. Felsige Kaps, niedrige Landengen und vorgelagerte Inselchen erzeugen unterschiedliche Zufahrtsbilder. Kabel, Leitungen, Zielanlagen und Untiefen unterbrechen die Wasserflächen und verlangen eine genaue Unterscheidung der jeweiligen Hafen- und Küstenbereiche.\n\nMistral und Westwind belasten die offenen Räume, während südliche Winde auch in scheinbar geschützte Reeden eindringen können. Um Port-Cros und Porquerolles gelten eigene Verkehrs- und Liegezonen. Der natürliche Schutz einer Inselbucht ist deshalb stets zusammen mit ihrer zulässigen Nutzung zu betrachten."
+}

@@ -1,0 +1,84 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Toulon",
+      "point": {
+        "lat": 43.1,
+        "lon": 5.916666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.38, S. 181 / PDF 190"
+    },
+    {
+      "label": "Giens",
+      "point": {
+        "lat": 43.03333333333333,
+        "lon": 6.133333333333334
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.39, S. 183 / PDF 192"
+    },
+    {
+      "label": "Porquerolles",
+      "point": {
+        "lat": 43,
+        "lon": 6.2
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.40, S. 184 / PDF 193"
+    },
+    {
+      "label": "Port-Cros",
+      "point": {
+        "lat": 43,
+        "lon": 6.4
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.41, S. 184 / PDF 193"
+    },
+    {
+      "label": "Le Levant",
+      "point": {
+        "lat": 43.03333333333333,
+        "lon": 6.466666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.41, S. 184 / PDF 193"
+    },
+    {
+      "label": "Le Lavandou",
+      "point": {
+        "lat": 43.13333333333333,
+        "lon": 6.366666666666666
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.45, S. 185 / PDF 194"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+  "sources": [
+    {
+      "id": "src-portcros-navigation-west",
+      "type": "webpage",
+      "title": "Navigation plaisance",
+      "author": [
+        {
+          "literal": "Parc national de Port-Cros"
+        }
+      ],
+      "URL": "https://portcros-parcnational.fr/votre-visite/la-reglementation/navigation-plaisance",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    }
+  ],
+  "primary_nautical_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.36–9.45, gedruckte S. 180–185, PDF-S. 189–194. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln."
+}
