@@ -2,11 +2,11 @@
 id: sec-04-02-silvi-und-torre-di-cerrano
 number: '4.2'
 title: Silvi und Torre di Cerrano
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.2 Silvi und Torre di Cerrano

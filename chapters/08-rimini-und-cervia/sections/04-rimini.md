@@ -2,11 +2,11 @@
 id: sec-08-04-rimini
 number: '8.4'
 title: Rimini
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 8.4 Rimini

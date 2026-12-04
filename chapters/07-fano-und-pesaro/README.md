@@ -12,10 +12,10 @@ Die nördlichen Marken beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 7.1 | Überblick | `revision` |
-| 7.2 | Esino bis Senigallia | `revision` |
-| 7.3 | Fano | `revision` |
-| 7.4 | Pesaro | `revision` |
+| 7.1 | Überblick | `approved` |
+| 7.2 | Esino bis Senigallia | `approved` |
+| 7.3 | Fano | `approved` |
+| 7.4 | Pesaro | `approved` |
 
 ## Kapitelstatus
 

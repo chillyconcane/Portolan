@@ -2,11 +2,11 @@
 id: sec-03-04-ortona
 number: '3.4'
 title: Ortona
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.4 Ortona

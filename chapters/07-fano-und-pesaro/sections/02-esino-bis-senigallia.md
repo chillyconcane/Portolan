@@ -2,11 +2,11 @@
 id: sec-07-02-esino-bis-senigallia
 number: '7.2'
 title: Esino bis Senigallia
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 7.2 Esino bis Senigallia

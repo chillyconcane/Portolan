@@ -2,11 +2,11 @@
 id: sec-09-01-cervia-bis-porto-corsini
 number: '9.1'
 title: Cervia bis Porto Corsini
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 9.1 Cervia bis Porto Corsini
