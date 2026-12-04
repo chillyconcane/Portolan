@@ -31,3 +31,32 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-lpma-ports-west
+  type: webpage
+  title: Our Ports
+  author:
+  - literal: Libyan Ports and Maritime Transport Authority
+  URL: https://lpma.gov.ly/en/ports
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 4
+  note: Undatierte amtliche Internetseite; Abrufstand 04.12.2026.
+- id: src-fcdo-libya-west
+  type: webpage
+  title: Libya travel advice – Warnings and insurance
+  author:
+  - literal: Foreign, Commonwealth & Development Office
+  URL: https://www.gov.uk/foreign-travel-advice/libya
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 4
+  note: Aktualisiert 21.07.2026, gültig und abgerufen 04.12.2026. Differenzierter Länderhinweis; keine Hafen- oder Yachtzugangsfreigabe.
+  issued:
+    date-parts:
+    - - 2026
+      - 7
+      - 21

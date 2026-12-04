@@ -85,40 +85,58 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: 'Bengasi: niedrige Küste und Hafen'
       path: chapters/01-bengasi/sections/01-ueberblick.md
+    - id: sec-01-02-reede-riffe-und-kabel
+      title: Reede, Riffe und Kabel
+      path: chapters/01-bengasi/sections/02-reede-riffe-und-kabel.md
+    - id: sec-01-03-aktuelle-behoerdendarstellung-und-laenderhinweis
+      title: Aktuelle Behördendarstellung und Länderhinweis
+      path: chapters/01-bengasi/sections/03-aktuelle-behoerdendarstellung-und-laenderhinweis.md
   - id: ch-02-tocra-tolmeita-und-marsa-susa
     title: Tocra, Tolmeita und Marsa Susa
     path: chapters/02-tocra-tolmeita-und-marsa-susa
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Tocra und Tolmeita
       path: chapters/02-tocra-tolmeita-und-marsa-susa/sections/01-ueberblick.md
+    - id: sec-02-02-marsa-susa-und-die-hohe-zwischenkueste
+      title: Marsa Susa und die hohe Zwischenküste
+      path: chapters/02-tocra-tolmeita-und-marsa-susa/sections/02-marsa-susa-und-die-hohe-zwischenkueste.md
   - id: ch-03-derna
     title: Derna
     path: chapters/03-derna
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Ras al Hilal bis Derna
       path: chapters/03-derna/sections/01-ueberblick.md
+    - id: sec-03-02-derna-historischer-hafenstand
+      title: 'Derna: historischer Hafenstand'
+      path: chapters/03-derna/sections/02-derna-historischer-hafenstand.md
   - id: ch-04-golf-von-bomba-und-tobruk
     title: Golf von Bomba und Tobruk
     path: chapters/04-golf-von-bomba-und-tobruk
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Golf von Bomba
       path: chapters/04-golf-von-bomba-und-tobruk/sections/01-ueberblick.md
+    - id: sec-04-02-tobruk-und-hariga
+      title: Tobruk und Hariga
+      path: chapters/04-golf-von-bomba-und-tobruk/sections/02-tobruk-und-hariga.md
   - id: ch-05-bardia-und-die-grenze-zu-aegypten
     title: Bardia und die Grenze zu Ägypten
     path: chapters/05-bardia-und-die-grenze-zu-aegypten
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Küste östlich Tobruks
       path: chapters/05-bardia-und-die-grenze-zu-aegypten/sections/01-ueberblick.md
+    - id: sec-05-02-bardia-und-die-landesgrenze
+      title: Bardia und die Landesgrenze
+      path: chapters/05-bardia-und-die-grenze-zu-aegypten/sections/02-bardia-und-die-landesgrenze.md
 public:
   show: true
 style:
@@ -142,3 +160,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
