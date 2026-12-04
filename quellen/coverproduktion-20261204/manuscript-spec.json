@@ -1,0 +1,160 @@
+{
+  "branch": "buch/revier-korsika-die-ostkueste",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 247, 249–251; PDF-Seiten 254, 256–258.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-von-bastia-bis-campoloro",
+      "sections": [
+        {
+          "title": "Lagunen, offene Küste und Campoloro",
+          "manuscript": "Südlich Bastias begleitet eine schmale bewachsene Nehrung den Étang de Biguglia. Bis Alistro ist die Küste überwiegend niedrig; die Berge stehen weiter landeinwärts. Die Mündung des Golo und die Ebene beim Fium’Alto unterbrechen das Gebirgsbild. Campoloro ist ein durch zwei Wellenbrecher geschützter Yachthafen südlich von Marine de Padulella. Zwischen Alistro und Solenzara folgt dagegen eine niedrige, sumpfige Küste ohne geschützten Ankerplatz. Die bei Arco beschriebenen 20 m über Sand und Seegras bezeichnen eine offene Reede, keinen Hafen. [@src-nga-pub131-2025, Abschn. 11.6–11.8, S. 249–250]"
+        },
+        {
+          "title": "Terminal- und Kabelbereiche",
+          "manuscript": "Die Gas- und Ölterminals südlich Bastias liegen an seewärtigen Festmacheanlagen mit Unterwasserleitungen. Ihre Zufahrten und Warteflächen sind geregelt und von freien Yachtliegeflächen zu unterscheiden. Die NGA verzeichnet örtliche magnetische Anomalien an der Ostküste, besonders zwischen 42°17′ N und 41°35′ N, mit Abweichungen bis 5°. Die Passage östlich des Étang de Diane wird ebenfalls eigens genannt. [@src-nga-pub131-2025, Abschn. 11.1, 11.6–11.8, S. 247, 249–250]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-solenzara",
+      "sections": [
+        {
+          "title": "Solenzara und die Buchten nach Süden",
+          "manuscript": "Der Ort Solenzara steht südlich der gleichnamigen Flussmündung. Der 1.124 m hohe Sommet de Mozza im Westen wirkt wie eine große Säule. Südlich verändert sich die Küste: felsige Ufer werden von pinienbewachsenen Bergen begleitet. Cannella ist an roten Kliffs über dem Strand erkennbar, Favone an einer Kapelle auf der nördlichen Einfahrtsspitze. Die NGA-Passage beschreibt diese Küstenmerkmale, enthält aber keine belastbare Tiefenstaffelung für die Yachtliegeplätze von Solenzara. Das weiter nördlich gelegene Ölterminal und seine beschränkte Wartefläche dürfen damit nicht verwechselt werden. [@src-nga-pub131-2025, Abschn. 11.9–11.10, S. 250]"
+        },
+        {
+          "title": "Pinarellu und San Ciprianu",
+          "manuscript": "Den Golfe de Pinarellu begrenzen im Süden die Insel und ihr auffälliger Turm. In der Einfahrt liegen die Roscana-Felsen. Die NGA nennt im mittleren Golf 12–15 m, schlechten Halt und fehlenden Schutz gegen Ostwind. San Ciprianu besitzt Inseln vor seiner Nordseite; die Quelle beschreibt für kleine Fahrzeuge 6 m und Schutz von West über Nord bis Nordost, aber ebenfalls keinen guten Haltegrund. Diese Angaben sind Stand Juli 2025 und setzen die Beachtung örtlicher Anker- und Seegrasschutzregeln voraus. [@src-nga-pub131-2025, Abschn. 11.10, S. 250–251]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-porto-vecchio-und-sein-golf",
+      "sections": [
+        {
+          "title": "Golfzufahrt und äußere Reede",
+          "manuscript": "Der Golf von Porto-Vecchio öffnet sich zwischen Punta San Ciprianu und Punta de la Chiappa. Die Roches de Pecorella liegen mitten im vorgelagerten Gefahrenraum, weitere Felsen und Untiefen schließen an. Der nördliche und der östliche Durchlass führen auf unterschiedlichen Seiten daran vorbei. Östlich von Punta di Benedettu beschreibt die NGA 10–20 m über Schlamm und Seegras mit gutem Halt, aber offener Lage gegen Ostwind. Die Sandzunge vor Punta di l’Arena verlangt Abstand. [@src-nga-pub131-2025, Abschn. 11.11, S. 251]"
+        },
+        {
+          "title": "Innerer Hafen und Liegeplatzunterschiede",
+          "manuscript": "Porto-Vecchio liegt am südwestlichen Golfende. Der Yachthafen vor der Stadt und der Handelskai bei den Salinen sind getrennte Anlagen. Für den Handelskai nennt die NGA insgesamt 250 m Liegelänge und 5,5 m Tiefe, entsprechend einem in der Vorlage genannten Höchsttiefgang von 5,2 m. Das ist keine Tiefenangabe für jeden Yachtliegeplatz. Bei Ilot Ziglione nennt sie eine innere Reede auf etwa 6 m über Schlamm und Seegras. Löschflugzeuge können im Golf Wasser aufnehmen. Quellenstand: Juli 2025. [@src-nga-pub131-2025, Abschn. 11.11–11.12, S. 251]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-die-cerbicale-inseln-rondinara-und-santa-manza",
+      "sections": [
+        {
+          "title": "Cerbicale und Toro",
+          "manuscript": "Die Cerbicale-Inseln bestehen aus mehreren Inseln mit dazwischenliegenden Untiefen und Felsen. Östlich liegt Rocher de la Vacca; südöstlich davon besitzt Danger de la Vacca zwei Köpfe von 4–4,5 m. Weiter südlich liegt die kompakte Felsgruppe Toro; Hautfond du Toro östlich davon weist nur 2,7 m auf. Die NGA warnt vor dem gesamten umgebenden unreinen Grund. Die Inselgruppe ist Naturschutzgebiet; die in der NGA wiedergegebene saisonale Landungsbeschränkung ersetzt keine Prüfung des aktuellen Reservatsreglements. [@src-nga-pub131-2025, Abschn. 11.13, S. 251]"
+        },
+        {
+          "title": "Rondinara und Santa Manza",
+          "manuscript": "Die rötliche Punta di Rondinara gehört zu einer erhöhten Halbinsel mit niedrigem Isthmus. Südlich öffnet sich Santa Manza bis zur Punta di u Capicciolu. Weiße, 46 m hohe Kliffs am inneren Golf kontrastieren mit den übrigen Küstenformen. Nordöstlich von Rondinara verzeichnet die NGA ein gefährliches Wrack mit einer umgebenden Verbotsfläche für Ankern, Fischerei und Tauchen von 300 m Radius. Im Golf liegt außerdem ein Einsatzbereich für Wasserflugzeuge. Die Passage enthält keine pauschale Freigabe sämtlicher Buchten zum Ankern. [@src-nga-pub131-2025, Abschn. 11.14, S. 251]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-pnm-cap-corse-navigation",
+      "type": "webpage",
+      "title": "La navigation de plaisance",
+      "author": [
+        {
+          "literal": "Parc naturel marin du Cap Corse et de l’Agriate"
+        }
+      ],
+      "URL": "https://parc-marin-cap-corse-agriate.fr/editorial/la-navigation-de-plaisance",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    }
+  ],
+  "map": {
+    "bbox": [
+      9.15,
+      41.35,
+      9.65,
+      42.75
+    ],
+    "places": [
+      {
+        "label": "Bastia",
+        "lat": 42.7,
+        "lon": 9.45,
+        "source": "src-nga-pub131-2025",
+        "locator": "11.5, S. 248"
+      },
+      {
+        "label": "Punta di Arcu",
+        "lat": 42.56666666666667,
+        "lon": 9.516666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "11.7, S. 249"
+      },
+      {
+        "label": "Solenzara-Ölterminal",
+        "lat": 41.916666666666664,
+        "lon": 9.416666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "11.9, S. 250"
+      },
+      {
+        "label": "Porto-Vecchio",
+        "lat": 41.583333333333336,
+        "lon": 9.283333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "11.12, S. 251"
+      },
+      {
+        "label": "Santa Manza",
+        "lat": 41.43333333333333,
+        "lon": 9.266666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "11.14, S. 251"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Bastia",
+        "lat": 42.7,
+        "lon": 9.45,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Punta di Arcu",
+        "lat": 42.56666666666667,
+        "lon": 9.516666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Solenzara-Ölterminal",
+        "lat": 41.916666666666664,
+        "lon": 9.416666666666666,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Porto-Vecchio",
+        "lat": 41.583333333333336,
+        "lon": 9.283333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Santa Manza",
+        "lat": 41.43333333333333,
+        "lon": 9.266666666666667,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+  },
+  "cover_back": "Korsikas Ostküste reicht von Bastias Lagunen- und Sandküste über Campoloro und Solenzara bis zu den tiefen Einbuchtungen im Süden. Niedrige sumpfige Ufer wechseln allmählich mit felsigen Vorsprüngen und Bergen, die dicht hinter der Küste aufsteigen.\n\nDie lange offene Strecke bietet nur wenige natürliche Schutzplätze. Pinarellu und San Ciprianu besitzen unterschiedliche Windabdeckungen und teilweise schlechten Haltegrund. Der Golf von Porto-Vecchio reicht dagegen tief ins Land, doch Felsgruppen und Sandzungen begrenzen seinen Zugang und die inneren Reeden.\n\nVor den Cerbicale-Inseln und Toro liegen ausgedehnte Gefahrenfelder. Weiter südlich folgen Rondinara und Santa Manza mit eigenen Wrack- und Betriebsflächen. Industriepiers, Yachtanlagen, Schutzgebiete und Wasserflugzeuge beanspruchen verschiedene Küstenräume, deren nautische Möglichkeiten deshalb jeweils gesondert beurteilt werden müssen."
+}

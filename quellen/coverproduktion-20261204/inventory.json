@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-korsika-die-ostkueste",
+    "branch": "buch/revier-korsika-die-ostkueste",
+    "sha": "78a329b7b0466d6ac19e7d10577c0f26152b9b50",
+    "library": {
+      "title_short": "Die Ostküste",
+      "title": "Die Ostküste"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 247, 249–251; PDF-Seiten 254, 256–258.",
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

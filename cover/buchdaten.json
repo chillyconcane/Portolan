@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-korsika-die-ostkueste",
+  "source_commit": "78a329b7b0466d6ac19e7d10577c0f26152b9b50",
+  "title": "Die Ostküste",
+  "title_short": "Die Ostküste",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

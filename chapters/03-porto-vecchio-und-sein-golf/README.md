@@ -1,23 +1,12 @@
 # Kapitel 3 – Porto-Vecchio und sein Golf
 
-## Kurzbeschreibung
-
-Golf, Fahrwasser zur Marina, Ankerplätze, San Ciprianu.
-
-## Ziel des Kapitels
-
-Porto-Vecchio und sein Golf so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
+| 3.1 | Golfzufahrt und äußere Reede | `revision` |
+| 3.2 | Innerer Hafen und Liegeplatzunterschiede | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    9.15,
+    41.35,
+    9.65,
+    42.75
+  ],
+  "places": [
+    {
+      "label": "Bastia",
+      "lat": 42.7,
+      "lon": 9.45,
+      "source": "src-nga-pub131-2025",
+      "locator": "11.5, S. 248"
+    },
+    {
+      "label": "Punta di Arcu",
+      "lat": 42.56666666666667,
+      "lon": 9.516666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "11.7, S. 249"
+    },
+    {
+      "label": "Solenzara-Ölterminal",
+      "lat": 41.916666666666664,
+      "lon": 9.416666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "11.9, S. 250"
+    },
+    {
+      "label": "Porto-Vecchio",
+      "lat": 41.583333333333336,
+      "lon": 9.283333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "11.12, S. 251"
+    },
+    {
+      "label": "Santa Manza",
+      "lat": 41.43333333333333,
+      "lon": 9.266666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "11.14, S. 251"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Bastia",
+      "lat": 42.7,
+      "lon": 9.45,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Punta di Arcu",
+      "lat": 42.56666666666667,
+      "lon": 9.516666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Solenzara-Ölterminal",
+      "lat": 41.916666666666664,
+      "lon": 9.416666666666666,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Porto-Vecchio",
+      "lat": 41.583333333333336,
+      "lon": 9.283333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Santa Manza",
+      "lat": 41.43333333333333,
+      "lon": 9.266666666666667,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}
