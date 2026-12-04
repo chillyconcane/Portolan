@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-tyrrhenisches-meer-golf-von-policastro-und-kalabrien",
+    "branch": "buch/revier-tyrrhenisches-meer-golf-von-policastro-und-kalabrien",
+    "sha": "67534756e30230dfb6da50864f8c2fe0389647e0",
+    "library": {
+      "title_short": "Golf von Policastro und Kalabrien",
+      "title": "Golf von Policastro und Kalabrien"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 329–334; PDF-Seiten 336–341.",
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

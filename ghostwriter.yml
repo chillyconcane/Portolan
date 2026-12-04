@@ -85,7 +85,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Policastro, Scario, Sapri und Maratea
       path: chapters/01-golf-von-policastro/sections/01-ueberblick.md
   - id: ch-02-von-scalea-bis-amantea
     title: Von Scalea bis Amantea
@@ -93,7 +93,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Scalea, Cirella und die Küste bis Amantea
       path: chapters/02-von-scalea-bis-amantea/sections/01-ueberblick.md
   - id: ch-03-golf-von-sant-eufemia
     title: Golf von Sant'Eufemia
@@ -101,7 +101,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Sant’Eufemia und Vibo Valentia
       path: chapters/03-golf-von-sant-eufemia/sections/01-ueberblick.md
   - id: ch-04-tropea-und-capo-vaticano
     title: Tropea und Capo Vaticano
@@ -109,7 +109,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Tropea und Capo Vaticano
       path: chapters/04-tropea-und-capo-vaticano/sections/01-ueberblick.md
   - id: ch-05-golf-von-gioia
     title: Golf von Gioia
@@ -117,7 +117,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Gioia und der Containerhafen
       path: chapters/05-golf-von-gioia/sections/01-ueberblick.md
 public:
   show: true
@@ -142,3 +142,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

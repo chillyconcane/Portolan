@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-tyrrhenisches-meer-golf-von-policastro-und-kalabrien",
+  "source_commit": "67534756e30230dfb6da50864f8c2fe0389647e0",
+  "title": "Golf von Policastro und Kalabrien",
+  "title_short": "Golf von Policastro und Kalabrien",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
