@@ -85,23 +85,29 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: 'Kea: Agios Nikolaos und Korissia'
       path: chapters/01-kea/sections/01-ueberblick.md
+    - id: sec-01-02-kea-strasse-und-strom
+      title: Kea-Straße und Strom
+      path: chapters/01-kea/sections/02-kea-strasse-und-strom.md
   - id: ch-02-kythnos
     title: Kythnos
     path: chapters/02-kythnos
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: 'Kythnos: Merichas und Apokrousi'
       path: chapters/02-kythnos/sections/01-ueberblick.md
+    - id: sec-02-02-loutra-und-agios-stefanos
+      title: Loutra und Agios Stefanos
+      path: chapters/02-kythnos/sections/02-loutra-und-agios-stefanos.md
   - id: ch-03-serifos
     title: Serifos
     path: chapters/03-serifos
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: 'Serifos: Livadi und Koutalas'
       path: chapters/03-serifos/sections/01-ueberblick.md
   - id: ch-04-sifnos
     title: Sifnos
@@ -109,16 +115,22 @@ structure:
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: 'Sifnos: Vathi und Kamares'
       path: chapters/04-sifnos/sections/01-ueberblick.md
+    - id: sec-04-02-faros-und-platy-gialos
+      title: Faros und Platy Gialos
+      path: chapters/04-sifnos/sections/02-faros-und-platy-gialos.md
   - id: ch-05-milos-und-kimolos
     title: Milos und Kimolos
     path: chapters/05-milos-und-kimolos
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: 'Milos: große Bucht und Adamas'
       path: chapters/05-milos-und-kimolos/sections/01-ueberblick.md
+    - id: sec-05-02-suedkueste-kimolos-und-polyaigos
+      title: Südküste, Kimolos und Polyaigos
+      path: chapters/05-milos-und-kimolos/sections/02-suedkueste-kimolos-und-polyaigos.md
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
@@ -143,3 +155,7 @@ sources:
     title: Für die Recherche verwendete Quellen
 public:
   show: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

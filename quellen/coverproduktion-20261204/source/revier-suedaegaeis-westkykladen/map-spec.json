@@ -1,0 +1,54 @@
+{
+  "bbox": [
+    23.95,
+    36.4,
+    24.95,
+    37.83
+  ],
+  "places": [
+    {
+      "label": "Kea",
+      "lat": 37.63333333333333,
+      "lon": 24.333333333333332,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "14.12, S.224"
+    },
+    {
+      "label": "Kythnos",
+      "lat": 37.4,
+      "lon": 24.416666666666668,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "14.10, S.223"
+    },
+    {
+      "label": "Serifos",
+      "lat": 37.166666666666664,
+      "lon": 24.483333333333334,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "14.9, S.223"
+    },
+    {
+      "label": "Sifnos",
+      "lat": 36.96666666666667,
+      "lon": 24.7,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "14.7, S.222"
+    },
+    {
+      "label": "Milos",
+      "lat": 36.68333333333333,
+      "lon": 24.45,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "14.2, S.221"
+    },
+    {
+      "label": "Kimolos",
+      "lat": 36.78333333333333,
+      "lon": 24.566666666666666,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "14.6, S.222"
+    }
+  ],
+  "labels": [],
+  "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+}

@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-suedaegaeis-westkykladen",
+  "source_commit": "e787640e5b3ebd179f46e6b2363148c5f013830a",
+  "title": "Westkykladen",
+  "title_short": "Westkykladen",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

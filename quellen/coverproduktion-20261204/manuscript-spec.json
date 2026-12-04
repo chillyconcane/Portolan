@@ -1,0 +1,145 @@
+{
+  "branch": "buch/revier-suedaegaeis-westkykladen",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.14.1–14.12; gedruckte S.221–224, PDF-S.214–217.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-kea",
+      "sections": [
+        {
+          "title": "Kea: Agios Nikolaos und Korissia",
+          "manuscript": "Kea ist gebirgig; ein Rücken begleitet die Ostseite. Agios Nikolaos an der Nordwestseite bildet den günstigsten Naturhafen der Insel. Korissia liegt am südlichen Innenarm mit kleinem befestigtem Hafen. Die NGA beschreibt einen 80-m-Hauptliegeplatz mit 6,5 m sowie weitere Kleinfahrzeuganlagen. Für größere Fahrzeuge nennt sie im nordwestlichen Buchtraum 25–30 m Schlick. Livadi unmittelbar vor Korissia ist dagegen als Ankerverbotsbereich bezeichnet. [@src-nga-pub132-2020-stand2024, Abschn. 14.12, S. 224]"
+        },
+        {
+          "title": "Kea-Straße und Strom",
+          "manuscript": "Die offene Straße zwischen Kea und Makronisos ist in der Mitte tief und frei. Der allgemeine Süd- bis Südweststrom erreicht nach der NGA meist 2–3 kn, bei sehr starkem Nordwind auch 5–7 kn. Kleine oder schwach motorisierte Fahrzeuge können deshalb bei einer Passage nordostwärts Schwierigkeiten haben. Auch in der südlichen Kythnos-Straße erzeugt Sommerwind kräftigen Südweststrom. Die tiefen breiten Passagen sind damit nicht automatisch leicht gegenan zu befahren. [@src-nga-pub132-2020-stand2024, Abschn. 14.1,14.12, S. 221,223–224]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-kythnos",
+      "sections": [
+        {
+          "title": "Kythnos: Merichas und Apokrousi",
+          "manuscript": "Merichas liegt an der Westküste hinter einer Mole. Die NGA nennt bis 6 m am Kai und 20–29 m Schlick und Bewuchs mit gutem Halt in der Buchtenmitte. Unmittelbar nördlich des vorgelagerten Merikou liegt ein gefährliches Wrack mit nur 1 m Wasser darüber; weitere Wracks sind in der Anfahrt genannt. Apokrousi nördlich bietet ortskundigen kleinen Fahrzeugen 10–24 m festen Sand und Muscheln. [@src-nga-pub132-2020-stand2024, Abschn. 14.10–14.11, S. 223]"
+        },
+        {
+          "title": "Loutra und Agios Stefanos",
+          "manuscript": "Loutra an der Nordostseite besitzt eine geschützte Kaianlage; die NGA nennt in der Buchtenmitte 25–35 m, warnt aber vor zahlreichen von den Ufern vorspringenden Untiefen. Agios Stefanos im Südosten bietet kleinen Fahrzeugen Schutz, doch der äußere Teil ist zu tief zum Ankern. Rund um Kythnos treten während der sommerlichen Etesien hohe Windstärken auf. Die einzelnen Buchten erfordern daher eine von den offenen Meerengen getrennte Wetterbeurteilung. [@src-nga-pub132-2020-stand2024, Abschn. 14.10–14.11, S. 223]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-serifos",
+      "sections": [
+        {
+          "title": "Serifos: Livadi und Koutalas",
+          "manuscript": "Serifos ist bergig und kahl, mit alten Bergbauspuren. Livadi an der Südostseite bietet geschützten Ankerraum auf 15–20 m festem Sand für ortskundige kleine Fahrzeuge; am Kopf liegt ein Kleinfahrzeughafen. Koutalas im Südwesten besitzt ebenfalls ortskundig nutzbaren Ankerraum und einen früheren Erzladesteg. Östlich liegt Vous mit unreinem felsigem Rand, nordöstlich Serifopoula und das keilförmige Piperi, in dessen Umgebung die NGA kräftige Ströme nennt. [@src-nga-pub132-2020-stand2024, Abschn. 14.9, S. 223]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-sifnos",
+      "sections": [
+        {
+          "title": "Sifnos: Vathi und Kamares",
+          "manuscript": "Sifnos ist von einer Nord-Süd-Gebirgskette durchzogen und besitzt meist steile Küsten. Vathi im Südwesten bietet im Nordteil 5–8 m Sand für kleine Fahrzeuge. Kamares weiter nördlich schützt gegen Nordwind; im Buchtenzentrum nennt die NGA 25–35 m. Südöstlich des Kapfeuers Kokkala liegen zwei Riffe mit 15 und 31 m geringster Tiefe. Die günstige Nordwindlage schließt diese Gefahren in der Anfahrt nicht aus. [@src-nga-pub132-2020-stand2024, Abschn. 14.7, S. 222–223]"
+        },
+        {
+          "title": "Faros und Platy Gialos",
+          "manuscript": "Faros an der Südküste besitzt vor dem Dorf eine beschriebene 10–12-m-Ankerstelle auf festem Sand. Die kirchengekrönte kleine Insel Chrysopigi begrenzt den Zugang. Platy Gialos weiter südwestlich ist nach Südosten offen; die NGA nennt 12 m Sand und Bewuchs, warnt aber bei starkem Nordwind vor so heftigen Fallböen, dass der Platz unsicher wird. Kitriani und eine südlich vorgelagerte 8,8-m-Stelle begrenzen den südwestlichen Küstenraum. [@src-nga-pub132-2020-stand2024, Abschn. 14.7–14.8, S. 222–223]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-milos-und-kimolos",
+      "sections": [
+        {
+          "title": "Milos: große Bucht und Adamas",
+          "manuscript": "Die große Milos-Bucht schneidet die Insel von Norden fast in zwei Hälften. Hohe Ufer begrenzen sie, der Kopf ist niedrig und sumpfig. Adamas liegt an dessen Nordseite mit Mole und Steg; die NGA nennt bis 5,5 m an den Liegeplätzen. In der Bucht sind 18–45 m Schlick als Ankergrund beschrieben. Wracks, unreine Stellen und mehrere kartierte Ankerverbotsflächen unterbrechen den sonst weiten Liegeraum. [@src-nga-pub132-2020-stand2024, Abschn. 14.2–14.3, S. 221–222]"
+        },
+        {
+          "title": "Südküste, Kimolos und Polyaigos",
+          "manuscript": "Milos südliche Buchten bieten teils Schutz vor Nordwind, besitzen aber vorgelagerte Felsen und Riffe, darunter 2 m bei Zefiros und 3,7 m südöstlich Stili. Zwischen Milos und Kimolos verengen felsige Randbänke den tieferen Weg auf etwa 200 m. Kabelkorridore sind vom Ankern ausgenommen. Kimolos und das kahle Polyaigos sind von Inselchen, Felsen und einzelnen Flachstellen begleitet; die weiten Meerengen nach Sifnos und Folegandros beschreibt die NGA in ihrer Mitte dagegen als tief und frei. [@src-nga-pub132-2020-stand2024, Abschn. 14.2,14.4–14.6, S. 221–222]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-hnhs-ntm-20261204",
+      "type": "webpage",
+      "title": "Notices to Mariners",
+      "author": [
+        {
+          "literal": "Hellenic Navy Hydrographic Service"
+        }
+      ],
+      "URL": "https://hnhs.gr/en/online-services/notices-to-mariners/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "map": {
+    "bbox": [
+      23.95,
+      36.4,
+      24.95,
+      37.83
+    ],
+    "places": [
+      {
+        "label": "Kea",
+        "lat": 37.63333333333333,
+        "lon": 24.333333333333332,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "14.12, S.224"
+      },
+      {
+        "label": "Kythnos",
+        "lat": 37.4,
+        "lon": 24.416666666666668,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "14.10, S.223"
+      },
+      {
+        "label": "Serifos",
+        "lat": 37.166666666666664,
+        "lon": 24.483333333333334,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "14.9, S.223"
+      },
+      {
+        "label": "Sifnos",
+        "lat": 36.96666666666667,
+        "lon": 24.7,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "14.7, S.222"
+      },
+      {
+        "label": "Milos",
+        "lat": 36.68333333333333,
+        "lon": 24.45,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "14.2, S.221"
+      },
+      {
+        "label": "Kimolos",
+        "lat": 36.78333333333333,
+        "lon": 24.566666666666666,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "14.6, S.222"
+      }
+    ],
+    "labels": [],
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+  },
+  "cover_back": "Die Westkykladen ziehen von Kea vor Attika über Kythnos, Serifos und Sifnos bis Milos und Kimolos. Tiefe äußere Meerengen verbinden die Inseln. Die größeren Hafenräume liegen meist in Einschnitten, die sich deutlich von den offenen Küstenstrecken und den äußeren Riffen unterscheiden.\n\nKahle Berge, steile Kliffs und kleinere fruchtbare Niederungen prägen die Inselreihe. Kea besitzt einen gegliederten Naturhafen im Nordwesten, Milos eine große nahezu inselteilende Bucht. An Sifnos und Kythnos stehen tiefere Reeden neben kleinen Buchten mit günstigeren Ankertiefen und engeren Zugängen.\n\nSommerlicher Nordwind verstärkt den Strom in der Kea-Straße und erzeugt heftige Fallböen in einzelnen südlichen Buchten. Vor Merichas liegen Wracks, vor Kamares Riffe. Kabel und Verbotsflächen begrenzen weitere Liegeräume; gute Tiefe im äußeren Fahrwasser sagt wenig über die felsigen inneren Passagen aus."
+}

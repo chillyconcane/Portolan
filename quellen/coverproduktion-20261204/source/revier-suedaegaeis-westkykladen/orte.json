@@ -1,0 +1,84 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Kea",
+      "point": {
+        "lat": 37.63333333333333,
+        "lon": 24.333333333333332
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "14.12, S.224"
+    },
+    {
+      "label": "Kythnos",
+      "point": {
+        "lat": 37.4,
+        "lon": 24.416666666666668
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "14.10, S.223"
+    },
+    {
+      "label": "Serifos",
+      "point": {
+        "lat": 37.166666666666664,
+        "lon": 24.483333333333334
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "14.9, S.223"
+    },
+    {
+      "label": "Sifnos",
+      "point": {
+        "lat": 36.96666666666667,
+        "lon": 24.7
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "14.7, S.222"
+    },
+    {
+      "label": "Milos",
+      "point": {
+        "lat": 36.68333333333333,
+        "lon": 24.45
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "14.2, S.221"
+    },
+    {
+      "label": "Kimolos",
+      "point": {
+        "lat": 36.78333333333333,
+        "lon": 24.566666666666666
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "14.6, S.222"
+    }
+  ],
+  "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt.",
+  "sources": [
+    {
+      "id": "src-hnhs-ntm-20261204",
+      "type": "webpage",
+      "title": "Notices to Mariners",
+      "author": [
+        {
+          "literal": "Hellenic Navy Hydrographic Service"
+        }
+      ],
+      "URL": "https://hnhs.gr/en/online-services/notices-to-mariners/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.14.1–14.12; gedruckte S.221–224, PDF-S.214–217."
+}
