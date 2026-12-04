@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-ionisches-meer-kanal-von-korinth-und-golf-von-korinth",
+  "source_commit": "6ba786bd12e242a287e7670731ec998bb7cac117",
+  "title": "Kanal von Korinth und Golf von Korinth",
+  "title_short": "Kanal von Korinth und Golf von Korinth",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
