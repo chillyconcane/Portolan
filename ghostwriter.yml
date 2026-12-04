@@ -260,7 +260,7 @@ structure:
       path: chapters/08-toskanischer-archipel/sections/03-giglio-und-giannutri.md
 
 public:
-  show: true
+  show: false
   site: true
   search: true
   feedback: "off"
