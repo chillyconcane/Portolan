@@ -1,0 +1,15 @@
+{"format":1,"project":{"title":"Libanon","title_short":"Libanon","author":"","current_edition":0,"cost":{"amount":null,"estimated":false,"text":"–"}},"workflow":{"current_chapter_id":"ch-01-tyros-und-sidon","current_section_id":"sec-01-01-ueberblick"},
+"chapters":[
+{"id":"ch-01-tyros-und-sidon","number":1,"title":"Tyros und Sidon","subtitle":"","path":"chapters/01-tyros-und-sidon","status":"in_progress","sections_total":1,"sections_approved":0,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0},"sections":[
+{"id":"sec-01-01-ueberblick","number":"1.1","title":"Überblick","path":"chapters/01-tyros-und-sidon/sections/01-ueberblick.md","status":"planned","fact_check":"requested","approvals":{"writing":false,"section":false},"has_goal":true,"has_summary":true,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0}}
+]},
+{"id":"ch-02-beirut","number":2,"title":"Beirut","subtitle":"","path":"chapters/02-beirut","status":"in_progress","sections_total":1,"sections_approved":0,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0},"sections":[
+{"id":"sec-02-01-ueberblick","number":"2.1","title":"Überblick","path":"chapters/02-beirut/sections/01-ueberblick.md","status":"planned","fact_check":"requested","approvals":{"writing":false,"section":false},"has_goal":true,"has_summary":true,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0}}
+]},
+{"id":"ch-03-jounieh-und-byblos","number":3,"title":"Jounieh und Byblos","subtitle":"","path":"chapters/03-jounieh-und-byblos","status":"in_progress","sections_total":1,"sections_approved":0,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0},"sections":[
+{"id":"sec-03-01-ueberblick","number":"3.1","title":"Überblick","path":"chapters/03-jounieh-und-byblos/sections/01-ueberblick.md","status":"planned","fact_check":"requested","approvals":{"writing":false,"section":false},"has_goal":true,"has_summary":true,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0}}
+]},
+{"id":"ch-04-tripoli","number":4,"title":"Tripoli","subtitle":"","path":"chapters/04-tripoli","status":"in_progress","sections_total":1,"sections_approved":0,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0},"sections":[
+{"id":"sec-04-01-ueberblick","number":"4.1","title":"Überblick","path":"chapters/04-tripoli/sections/01-ueberblick.md","status":"planned","fact_check":"requested","approvals":{"writing":false,"section":false},"has_goal":true,"has_summary":true,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0}}
+]}
+]}
