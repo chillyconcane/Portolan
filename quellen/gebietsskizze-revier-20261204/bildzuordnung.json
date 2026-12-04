@@ -1,0 +1,23 @@
+{
+  "key": "test-mitteldalmatien",
+  "branch": "buch/test-mitteldalmatien",
+  "title": "Mitteldalmatien",
+  "bbox": [
+    15.65,
+    42.72,
+    17.45,
+    43.68
+  ],
+  "places": [
+    "Trogir",
+    "Split",
+    "Hvar",
+    "Vis",
+    "Makarska"
+  ],
+  "png_sha256": "fb192970a838c13a2a3dcee4e42b9c269451957daac1eff3644701fac859d42b",
+  "status": "stored",
+  "path": "/home/oe6pld/Dokumente/ChatGPT/Portolan/test-skizzen-20261204/books/test-mitteldalmatien",
+  "image_id": "ref-img-gebietsskizze-mitteldalmatien",
+  "image_file": "reference-images/ref-img-gebietsskizze-mitteldalmatien.png"
+}

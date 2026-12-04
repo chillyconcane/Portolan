@@ -1,0 +1,17 @@
+id: ref-img-gebietsskizze-mitteldalmatien
+file: ref-img-gebietsskizze-mitteldalmatien.png
+caption: Gebietsskizze Mitteldalmatien
+description: Individueller Ausschnitt für diesen Revierband; fünf belegte OSM-Ortspositionen, vereinfachte Küsten und Gebietsnamen. Nicht zur Navigation. Gespeicherter Entwurf ohne Bildfreigabe.
+purpose: Gebietsskizze dieses Bands. Vektorquelle, Geodaten und Provenienz unter quellen/gebietsskizze-revier-20261204/.
+roles:
+- book_image
+status: stored
+origin: licensed
+license: Kartendaten © OpenStreetMap-Mitwirkende, ODbL 1.0; https://www.openstreetmap.org/copyright. Küsten 02.12.2026, Orte 03./04.12.2026. Portolan-Gestaltung mit DejaVu-Schriften.
+consent: ''
+created_at: '2026-12-04T15:06:00+00:00'
+links:
+- kind: project
+  id: buch/test-mitteldalmatien
+width_px: 2160
+height_px: 1440
