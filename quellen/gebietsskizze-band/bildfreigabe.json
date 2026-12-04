@@ -1,0 +1,16 @@
+{
+  "image_id": "ref-img-gebietsskizze-suedaegaeis",
+  "image_sha256": "de8f4839a68764fe0f7f1f6c4d68c39e1c8918c62cc6d509dba3c3a7252951e4",
+  "book_branch": "buch/suedaegaeis",
+  "status": "approved",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "approved_at": "2026-12-03T14:12:10+01:00",
+  "reviewed_book_commit": "b649ae1d6c005a34bcb8426daf58ee100419a2a4",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170385336
+  },
+  "owner_review_url": "https://github.com/chillyconcane/Portolan/pull/133#pullrequestreview-6170385336",
+  "confirmation": "Ausdrückliche Bildfreigabe des Benutzers für die 21 Gebietsskizzen; nach Prüfung der Bevollmächtigungen erneuert: dann geht das jetzt."
+}
