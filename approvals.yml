@@ -588,9 +588,9 @@ entries:
   commit: d62132685e84acf739f820265831c6c659da28e7
   note: content_sha256=bd23ae81613ea5c7073798de0d03f902c6708b3dc921dc6b62cf86b93cbc5f13
 - kind: image
-  id: ref-img-cover-kvarner-portolan-20261204
+  id: img-cover-20261204
   action: granted
   at: '2026-12-04T21:05:36.841478+00:00'
   by: ploeffler
   commit: 31668ea24ec1e3b3cc502438800d863b02cb8f87
-  note: 'Ausdrückliche Bildfreigabe im Chat: bilder freigeben und übernehmen. Vollständiger Umschlag; keine Druckfreigabe.'
+  note: 'Ausdrückliche Bildfreigabe im Chat: bilder freigeben und übernehmen. Vollständiger Umschlag; keine Druckfreigabe. Referenzbild-ID: ref-img-cover-kvarner-portolan-20261204'
