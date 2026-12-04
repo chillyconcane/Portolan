@@ -1,0 +1,32 @@
+---
+id: sec-04-03-verkehrsregeln-in-der-strasse-von-bonifacio
+number: '4.3'
+title: Verkehrsregeln in der Straße von Bonifacio
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 4.3 Verkehrsregeln in der Straße von Bonifacio
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+IALA-Region A, italienische Seekarten des Istituto Idrografico della Marina, Wetterberichte der Guardia Costiera und des Meteomar, UKW-Kanäle der Küstenfunkstellen.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+In der Meerenge besteht ein Verkehrstrennungsgebiet mit einem Meldesystem für die Berufsschifffahrt, Rufname Bonifacio Traffic. Es umfasst den Umkreis von 20 sm um Bonifacio. Meldungen nehmen die italienische Küstenwache in La Maddalena und der französische Marine-Signalposten Pertusato auf Korsika entgegen. Gemeldet wird auf UKW-Kanal 10, Anruf auch auf 16. Meldepflichtig waren 2011 Fahrzeuge ab 300 BRT. Schiffen unter italienischer oder französischer Flagge mit gefährlicher Ladung ist die Durchfahrt verboten.
+
+Seit dem 1. Dezember 1998 gilt in der Meerenge ein von der IMO empfohlener Weg für Fahrzeuge über 20 m. Meldepflichtig bei Bonifacio Traffic sind Schiffe ab 300 BRZ, sobald sie in eines der Vorsichtsgebiete an den Enden der Straße einlaufen; sie halten danach ständige Hörbereitschaft. Für Yachten unter dieser Größe besteht keine Meldepflicht. Das Verbot für Tanker und Schiffe mit gefährlicher Ladung gilt seit 1993 nur für die italienische und die französische Flagge. 2013 hat die IMO die Meerenge als besonders empfindliches Meeresgebiet (PSSA) ausgewiesen; seit 2015 wird ein Lotsendienst angeboten, der aber nicht vorgeschrieben ist (Ricci, Revue Maritime 517, 2020). Eine aktuelle Bestätigung des Meldekanals 10 fand sich in dieser Quelle nicht. Wer die Straße quert, hört am besten Kanal 10 mit, um die Berufsschifffahrt zu verfolgen.
+
+Weitere Verkehrstrennungsgebiete liegen in der Ansteuerung von Olbia und Golfo Aranci, vor Cagliari und vor den Ölterminals von Sarroch (Stand 2011).

@@ -1,0 +1,311 @@
+{
+  "source_branch": "buch/sardinien",
+  "source_commit": "88fce29b077368277a971f429993948e382e5a6c",
+  "source_chapter_id": "ch-01-das-revier-im-ueberblick",
+  "source_chapter_path": "chapters/01-das-revier-im-ueberblick",
+  "source_chapter_title": "Das Revier im Überblick",
+  "target_branch": "buch/revier-sardinien-grundlagen",
+  "series": "ser-revier-sardinien",
+  "base_program_commit": "c889257943e99e25121bc7a28399e99219ad4112",
+  "author": "",
+  "copied_words": 4559,
+  "target_chapters": 6,
+  "target_sections": 25,
+  "mapping": [
+    {
+      "source_section_id": "sec-01-01-zum-gebrauch-des-buchs",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md",
+      "source_manuscript_sha256": "2e1f6a9f11e58484fbb4f61d8728abdedc33b9a4e704f865dba3b1a840da9462",
+      "target_chapter_id": "ch-01-zum-gebrauch-des-buchs",
+      "sections": [
+        {
+          "id": "sec-01-01-ueberblick",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "154d1c035badb624abd4891dd26ec84ca210a44ce1b4e3b9d22195f6ba318959",
+          "content_sha256": "5b5b658ae7dee8a2aa1f99b5b7690626db2bf65ffc53a26086eaa27cc14b11de"
+        },
+        {
+          "id": "sec-01-02-woher-die-angaben-stammen",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/02-woher-die-angaben-stammen.md",
+          "title": "Woher die Angaben stammen",
+          "source_piece_sha256": "29cee6c157f1371853e97a3698fccc54dfdc0e48261855e5218ab460f4ba2cf9",
+          "content_sha256": "8748e14990d670ac0ad6c3d3c6f53c7f70608ace983bacd7745abc3631769d44"
+        },
+        {
+          "id": "sec-01-03-masse-und-namen",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/03-masse-und-namen.md",
+          "title": "Maße und Namen",
+          "source_piece_sha256": "86921cdce58d4133e680a8ab3040edd13f0bc548e0c1ee656bbb41b11a2502f2",
+          "content_sha256": "6dd98c480ee5c4fbbee5bfefa72c0db7767c0b50fe125cf9632aabb7b5596b12"
+        },
+        {
+          "id": "sec-01-04-wofuer-das-buch-nicht-reicht",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/04-wofuer-das-buch-nicht-reicht.md",
+          "title": "Wofür das Buch nicht reicht",
+          "source_piece_sha256": "7fec25a4efc5ac774a6724127093ce3c27e3efcb7bbf9c6c35ed209596b7889c",
+          "content_sha256": "dfc1cccf4d944d900577727aa89aabbe7ec12a5082c2af3326d43100d7fcf530"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-02-wind-um-sardinien",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/02-wind-um-sardinien.md",
+      "source_manuscript_sha256": "077211cb3f8eb00d26949f5b221c7f460c98b68ff30b9fda4d404311b7c639bc",
+      "target_chapter_id": "ch-02-wind-um-sardinien",
+      "sections": [
+        {
+          "id": "sec-02-01-maestrale",
+          "path": "chapters/02-wind-um-sardinien/sections/01-maestrale.md",
+          "title": "Maestrale",
+          "source_piece_sha256": "634efb3a2db56aca049fd08a5fdd8d66d2bbe7e9d2748c286d7dfba16524d955",
+          "content_sha256": "73df9f166d9a7730f94ab6d0b180c85d78fe8a83f897f9ebaec5d0a6cf93f6df"
+        },
+        {
+          "id": "sec-02-02-strasse-von-bonifacio",
+          "path": "chapters/02-wind-um-sardinien/sections/02-strasse-von-bonifacio.md",
+          "title": "Straße von Bonifacio",
+          "source_piece_sha256": "8115b69577bb01f59d92b3f0ac841ef220ac72dc65b310dd0ce45623d4c2d1b1",
+          "content_sha256": "01341e2ea0d76e6d7b29ddebfdf51608f73ca137e724597270c7f68c840377fb"
+        },
+        {
+          "id": "sec-02-03-sued-und-ostkueste",
+          "path": "chapters/02-wind-um-sardinien/sections/03-sued-und-ostkueste.md",
+          "title": "Süd- und Ostküste",
+          "source_piece_sha256": "be8878a7068d806dbef17efa6f2d15da06c0134d396debca7c9b3fd124dea0c3",
+          "content_sha256": "21992db8653cc334a6ae91ff55b644731b75558a86714152d1abf35aea3ffb6e"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-03-stroemung-und-seegang",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/03-stroemung-und-seegang.md",
+      "source_manuscript_sha256": "a1398112fa170be57b7b6cec0c02539c6b4aa815d903d95136c77dd977fda986",
+      "target_chapter_id": "ch-03-stroemung-und-seegang",
+      "sections": [
+        {
+          "id": "sec-03-01-gezeiten",
+          "path": "chapters/03-stroemung-und-seegang/sections/01-gezeiten.md",
+          "title": "Gezeiten",
+          "source_piece_sha256": "00a2b79a139913f3838903c851a626465df2878764e5dbbbba4d2dade0886c18",
+          "content_sha256": "ca312c7dab024d1b9fc8b70e50d009a96bd2e6d43f8a077e30b203107d9a4cb8"
+        },
+        {
+          "id": "sec-03-02-stroemung-in-der-strasse-von-bonifacio",
+          "path": "chapters/03-stroemung-und-seegang/sections/02-stroemung-in-der-strasse-von-bonifacio.md",
+          "title": "Strömung in der Straße von Bonifacio",
+          "source_piece_sha256": "1f35c0f3521b2381cbf555f7aeec58bf658a076c34ecb961083554eafa761664",
+          "content_sha256": "9326e83fca367d13abea902a21ac529c59463728592773e562fe2a17f59b8eb4"
+        },
+        {
+          "id": "sec-03-03-strom-an-den-uebrigen-kuesten",
+          "path": "chapters/03-stroemung-und-seegang/sections/03-strom-an-den-uebrigen-kuesten.md",
+          "title": "Strom an den übrigen Küsten",
+          "source_piece_sha256": "74b3f76b3f01f905b213b8fb468da90039f4e6a11fdab972c1805c0e5c3342fa",
+          "content_sha256": "48e33559bc68696ce74d377ab6ff7000d15b846e7d1f0254f6f6ee59a2e59b48"
+        },
+        {
+          "id": "sec-03-04-seegang",
+          "path": "chapters/03-stroemung-und-seegang/sections/04-seegang.md",
+          "title": "Seegang",
+          "source_piece_sha256": "ca8d3ca56e37a9534adf79a98d2801a95fc4c8a52f4163f92f503e5701b702f4",
+          "content_sha256": "789cdd4e0fb70f570e59c63cc9d43dc96d47c7dcfaf4ad854dab755c22d72dec"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-04-betonnung-karten-wetterberichte-und-funk",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/04-betonnung-karten-wetterberichte-und-funk.md",
+      "source_manuscript_sha256": "687faa7db16a2667799bf0d8bb2476bd47451cb9d9717ed24a7b456633f6dcf8",
+      "target_chapter_id": "ch-04-betonnung-karten-wetterberichte-und-funk",
+      "sections": [
+        {
+          "id": "sec-04-01-betonnung",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md",
+          "title": "Betonnung",
+          "source_piece_sha256": "04a57348cd3e2d3ca1322d41b92d70d58f66c6e5cf05bba9f14ca76226fc623b",
+          "content_sha256": "35b95a0510ccf23f7c5d4c8220d924b87723a143fccf1a61f377b11690998b13"
+        },
+        {
+          "id": "sec-04-02-leuchtfeuer",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-leuchtfeuer.md",
+          "title": "Leuchtfeuer",
+          "source_piece_sha256": "87ad8cbee3e3bc8b5ff8ee7c9d8cc2e8f2c40359153f9f7eee0daceaf7c9d581",
+          "content_sha256": "6cba3a574a7b9b8747c2d3072c541a2afac582ea8a28ac4cc5b93f7a9c5c8fdc"
+        },
+        {
+          "id": "sec-04-03-verkehrsregeln-in-der-strasse-von-bonifacio",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/03-verkehrsregeln-in-der-strasse-von-bonifacio.md",
+          "title": "Verkehrsregeln in der Straße von Bonifacio",
+          "source_piece_sha256": "7526fd7a5ad52d37ee34b96b7b2af3829ccac7988652c2847501dbc59455ed0e",
+          "content_sha256": "b2d337ad9dd6908fff25d2d54becacb414c88a6140a115a19adf75821ee54c52"
+        },
+        {
+          "id": "sec-04-04-seekarten",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-seekarten.md",
+          "title": "Seekarten",
+          "source_piece_sha256": "22df21c2cbc474d323ba67f7bc9a27b364622c7835bfd48f009e990c59653f2d",
+          "content_sha256": "a063c21c903c648b1b1ac67c9e41aa8ae6f55dbf27625d7f2874dd5ceec64bd8"
+        },
+        {
+          "id": "sec-04-05-wetterberichte-und-funk",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/05-wetterberichte-und-funk.md",
+          "title": "Wetterberichte und Funk",
+          "source_piece_sha256": "4d9bb84308610cea30470239903ac2fcbe071840fe9946a19e4a81752e67655b",
+          "content_sha256": "e849b6013ad76f0b564639c8b588c3a502eb794d93a3dbb38b266efc1321c5ff"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-05-formalitaeten-in-italien",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/05-formalitaeten-in-italien.md",
+      "source_manuscript_sha256": "63866709c07ea4e7ac5daa81236b6053415de0fc24de62dd8d165a9c719cf720",
+      "target_chapter_id": "ch-05-formalitaeten-in-italien",
+      "sections": [
+        {
+          "id": "sec-05-01-ueberblick",
+          "path": "chapters/05-formalitaeten-in-italien/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "68f8cf0bbd13e3da9a56032671c8f26b4d4ab62001c2bf934eb6605f090c85c9",
+          "content_sha256": "3a3730a6d56e10e1541381985105ca44e39b33404cafead8f7ab7798feced12b"
+        },
+        {
+          "id": "sec-05-02-behoerden-auf-sardinien",
+          "path": "chapters/05-formalitaeten-in-italien/sections/02-behoerden-auf-sardinien.md",
+          "title": "Behörden auf Sardinien",
+          "source_piece_sha256": "0750fb448d21ae1331ce1378c9369cc78b2cda45a5f1c2df84de9897b74712da",
+          "content_sha256": "73c3aef83cce5b687b26db8ffa53f73f33a1abc12d1ddae4191479d866ee8347"
+        },
+        {
+          "id": "sec-05-03-papiere",
+          "path": "chapters/05-formalitaeten-in-italien/sections/03-papiere.md",
+          "title": "Papiere",
+          "source_piece_sha256": "a78057d5234e781c65b8e6d6b357efd9ad1111f7be7dcf603b991b3fcf6b3e54",
+          "content_sha256": "94e4b9219845721d262885dc0d34b7a3c66cf15075afc70a1b3ed96d42da7bbe"
+        },
+        {
+          "id": "sec-05-04-von-korsika-nach-sardinien",
+          "path": "chapters/05-formalitaeten-in-italien/sections/04-von-korsika-nach-sardinien.md",
+          "title": "Von Korsika nach Sardinien",
+          "source_piece_sha256": "dbb8e628b2a103753f1505c56c51dcb82c2a958eb8bbb2f1760ca6adec3d76df",
+          "content_sha256": "ff2dca5e4cd40455148285e55a0d49161e8d248099297bebaed93689f9bb826b"
+        },
+        {
+          "id": "sec-05-05-nationalpark-la-maddalena",
+          "path": "chapters/05-formalitaeten-in-italien/sections/05-nationalpark-la-maddalena.md",
+          "title": "Nationalpark La Maddalena",
+          "source_piece_sha256": "a22e957969f6682b77fad4314e679e11d8b3a4a8f85046afc400e8fd6770399e",
+          "content_sha256": "7d7a813e21b248c873f95cb71a46b6c052b1af29420eaa1a0bc9caf80df65a06"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-06-sperr-und-schutzgebiete",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/06-sperr-und-schutzgebiete.md",
+      "source_manuscript_sha256": "ff93f58cd9777ccee9d69708ff64a2aacb0f103ed612550773a27de8a1618642",
+      "target_chapter_id": "ch-06-sperr-und-schutzgebiete",
+      "sections": [
+        {
+          "id": "sec-06-01-schutzgebiete",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/01-schutzgebiete.md",
+          "title": "Schutzgebiete",
+          "source_piece_sha256": "3060e8d1d1bf69a5a1392a1bd56be5507d0b089ddd067c43606ba55d9906e8ba",
+          "content_sha256": "1b3485307bfd214ea59ffe3b990459e2f7fb113c2f5653f5d759802fd33b96b4"
+        },
+        {
+          "id": "sec-06-02-militaerische-uebungsgebiete",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/02-militaerische-uebungsgebiete.md",
+          "title": "Militärische Übungsgebiete",
+          "source_piece_sha256": "a7c933c318bfb5802ba367382adf3dd58bca7b6f64f1bd5a36e60f7d1bc2f15b",
+          "content_sha256": "520a8c664691438577aac5aaa68601664eb48ba5b4ebc7b7ffa993dd2d4ce26d"
+        },
+        {
+          "id": "sec-06-03-seekabel-und-rohrleitungen",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/03-seekabel-und-rohrleitungen.md",
+          "title": "Seekabel und Rohrleitungen",
+          "source_piece_sha256": "d7d5420662e1ae2ec845cf39e4e1e5c364fbb0bc260e9d2e3d4e5edfaa7e0c18",
+          "content_sha256": "f0c8a41f637b562087839b458f9d45d4337c5e00a505e913e835f15ed335277b"
+        },
+        {
+          "id": "sec-06-04-fischerei",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/04-fischerei.md",
+          "title": "Fischerei",
+          "source_piece_sha256": "2e30607a14fd952c153ce9830c2336a037929f1179ae954238d2a5fbd6a403e8",
+          "content_sha256": "3421aab7c74a63dfe4698c72b2951ce0cecc4567249628c7e90f66f11206dacd"
+        }
+      ]
+    }
+  ],
+  "unchanged_source_blobs": {
+    "quellen/gebietsskizze-20261204/README.md": {
+      "sha": "e0497f1b17edc61c98b4a36fc0209db726567c52",
+      "source_path": "quellen/gebietsskizze-20261204/README.md"
+    },
+    "quellen/gebietsskizze-20261204/bildfreigabe.json": {
+      "sha": "e2ec60a0ea737892116c764169be2ce221440150",
+      "source_path": "quellen/gebietsskizze-20261204/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-20261204/buchdaten.json": {
+      "sha": "f2fbe4d6eba996751e19c1785f51fe0825778b45",
+      "source_path": "quellen/gebietsskizze-20261204/buchdaten.json"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.png": {
+      "sha": "1a217555f3096a7b07e0a0e13ba23e509bf2fcf1",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.png"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.svg": {
+      "sha": "01f0b5abb998a814e2e4adc81bbcdeb1f9e0bf8d",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-20261204/kuestenlinien.geojson": {
+      "sha": "6c8f6e299244fba785d88ba856cca4437be36ecb",
+      "source_path": "quellen/gebietsskizze-20261204/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-20261204/orte.json": {
+      "sha": "520fe83dbc9fafd99aadc926c55a7926839dce53",
+      "source_path": "quellen/gebietsskizze-20261204/orte.json"
+    },
+    "quellen/gebietsskizze-band/README.md": {
+      "sha": "593704d8f86448d85e3ce0cafe553941c301c686",
+      "source_path": "quellen/gebietsskizze-band/README.md"
+    },
+    "quellen/gebietsskizze-band/bildfreigabe.json": {
+      "sha": "8b82618675742c171b70f3f9376e0d0f16cd802a",
+      "source_path": "quellen/gebietsskizze-band/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-band/gebietsskizze.svg": {
+      "sha": "43cee88e7664216e567c14642ff704eab3f2da48",
+      "source_path": "quellen/gebietsskizze-band/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-band/kleinere-orte.overpassql": {
+      "sha": "5b276dc130a1aee4c237ae399c04a7ea59ec5cf9",
+      "source_path": "quellen/gebietsskizze-band/kleinere-orte.overpassql"
+    },
+    "quellen/gebietsskizze-band/kuestenlinien.geojson": {
+      "sha": "6c8f6e299244fba785d88ba856cca4437be36ecb",
+      "source_path": "quellen/gebietsskizze-band/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-band/orte.json": {
+      "sha": "520fe83dbc9fafd99aadc926c55a7926839dce53",
+      "source_path": "quellen/gebietsskizze-band/orte.json"
+    },
+    "quellen/gebietsskizze-band/orte.overpassql": {
+      "sha": "e7ec1959407e3ff84fc77e5ceb2640fc9accb93e",
+      "source_path": "quellen/gebietsskizze-band/orte.overpassql"
+    },
+    "sources/sources.yml": {
+      "sha": "9deda2e08738bb2cf4473de8ade11265426a5c03",
+      "source_path": "sources/sources.yml"
+    }
+  },
+  "approvals_inherited": false,
+  "public_show": false,
+  "notes": [
+    "Vorhandene Formulierungen und Zahlen werden nicht redaktionell überarbeitet.",
+    "Quell-Unterüberschriften werden als Ziel-Abschnittstitel geführt; verbleibende Überschriften eine Ebene angehoben.",
+    "Quellenabsätze bleiben beim letzten Abschnitt ihres bisherigen Zusammenhangs.",
+    "Alte Kapitel-/Abschnittsnummern und bandübergreifende Verweise sind vor Veröffentlichung zu überarbeiten.",
+    "Überblickskapitel bleiben eigene Grundlagenbände; keine stillschweigende Umwandlung in Vorworte.",
+    "Bilder behalten Quelldaten, beginnen hier jedoch als Entwurf. Keine Freigabe wurde übernommen."
+  ]
+}
