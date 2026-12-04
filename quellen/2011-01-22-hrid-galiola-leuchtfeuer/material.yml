@@ -1,0 +1,35 @@
+art: dokument
+name: Hrid Galiola Leuchtfeuer
+datum: '2011-01-22'
+original: original.png
+minderjaehrige: false
+beschreibung: 'Schwarz-weiße Strichzeichnung (PDF-Seite 132) mit der Bildunterschrift „Hrid Galiola Light“: zweigeschossiges Leuchtturmwärterhaus mit Walmdach, Außentreppe und rundem Turm mit Laterne in der Mitte des Dachs, auf flachem, bewachsenem Felsen; davor Wasserlinien.'
+offen:
+- Ansicht ohne Peilung und Abstand.
+- Aussehen heute nicht belegt.
+bearbeitung: []
+personen: []
+buch:
+  kapitel: ch-03-kvarner
+  abschnitte:
+  - sec-03-07-losinj-unije-susak
+  verwendung: Ansteuerungsskizze Hrid Galiola
+  bildunterschrift: Leuchtfeuer Hrid Galiola (Stand 2011)
+  quelle: NGA, Pub. 132 Sailing Directions (Enroute) Mediterranean (Eastern), 13. Auflage (Stand 22.1.2011), Sektor 11
+  rechte: Veröffentlichung einer US-Bundesbehörde (NGA); in den USA in der Regel gemeinfrei. Vor der Veröffentlichung im Buch prüfen.
+  stand: '2011'
+  vorgemerkt: true
+  orte:
+  - pl-hrid-galiola
+neuzeichnung:
+  dateien:
+  - neuzeichnung-galiola-unije.svg
+  - neuzeichnung-galiola-unije.png
+  stand: '2026-11-27'
+  stil: siehe quellen/stilanalyse-kapitel-2.md (gilt auch für Kapitel 3)
+  quellen:
+  - OpenStreetMap-Mitwirkende (ODbL)
+  - OpenSeaMap (Seezeichen)
+  - Manuskript Kapitel 3
+  hinweis: Nicht zur Navigation. Vor dem Druck gegen aktuelle Seekarte prüfen.
+  freigegeben: false

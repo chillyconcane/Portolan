@@ -1,0 +1,42 @@
+---
+id: sec-07-03-rt-korente-bis-rt-barbariga
+number: '7.3'
+title: Rt Korente bis Rt Barbariga
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 7.3 Rt Korente bis Rt Barbariga
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Ansteuerung, Hafen und Marina, Inselgruppe vor Rovinj, Ankerplätze und Verbotszonen.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Rt Korente (45°04'N, 13°38'E) liegt südlich von Rovinj, 6,5 sm NW von Rt Barbariga. Die Küste bis Rt Barbariga ist von Inselchen, Felsen und Unterwassergefahren gesäumt. Die äußere Gefahr, Plićina Porer, liegt etwa 2 sm vor der Küste und hat 8,1 m Mindesttiefe. [QUELLE PRÜFEN: Name der Untiefe; Porer heißt das Leuchtfeuer vor Rt Kamenjak, siehe 2.10] Von Rt Korente reicht eine Kette von Inselchen und Felsen 1,5 sm nach SSW. An ihrem Südwestende liegt der 9 m hohe Felsen Hrid Sveti Ivan na Pučini mit einem Leuchtfeuer auf einem 15 m hohen Turm. Etwa 2 sm NW davon soll ein gefährliches Wrack liegen. 
+
+**Für Yachten:**
+
+- ACI Marina Rovinj am Südostrand des Stadthafens, ganzjährig: UKW 17, Tel. +385 52 813 133; guter Schutz außer bei starkem SW-Wind. Die Zahl der Plätze geben die Quellen sehr unterschiedlich an.
+- Stadthafen (Hafenbehörde Rovinj): UKW 10, Lotse UKW 12; Rovinj ist Einklarierungshafen.
+- In der Bucht von Rovinj ist Ankern außer im Notfall verboten.
+- Den Limski kanal dürfen Sportboote nach heutigen Quellen befahren, Gleitfahrt ist dort verboten.
+
+[QUELLE PRÜFEN: Bojenfelder bei den Inseln vor Rovinj; ob im Schutzgebiet Limski kanal weitere Einschränkungen gelten, etwa fürs Ankern]
+
+### Für die Recherche verwendete Quellen
+
+- NGA, Pub. 131 (2011), 20.13 bis 20.15.
+- Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Rovinj, Marina Rovinj), PredictWind, croatia-yachting-charter, Istria Tourist Board (Merkblatt Sicherheit der Navigation), HHI (Adriatic sea pilot, Nachträge 2026).

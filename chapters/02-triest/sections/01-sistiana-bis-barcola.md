@@ -1,0 +1,35 @@
+---
+id: sec-02-01-sistiana-bis-barcola
+number: '2.1'
+title: Sistiana bis Barcola
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 2.1 Sistiana bis Barcola
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Ansteuerung, Sistiana, Häfen und Marinas der Stadt, Verkehrstrennung und Berufsschifffahrt, Bora-Lage.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Sistiana (45°46'N, 13°38'E) liegt am Ende einer Bucht zwischen grün bewachsenen Hügeln und ist an den offenen Kalksteinbrüchen der Umgebung leicht zu erkennen. Vor dem Ort liegt ein kleiner, von zwei Wellenbrechern geschützter Hafen mit 200 m Liegeplätzen und 4 bis 4,9 m Tiefe; er wird von kleinen Fahrzeugen, Sportbooten und Fähren genutzt. Vor dem Hafen liegt ein Wrack auf 9 m Tiefe in 45°46,0'N, 13°37,7'E.
+
+Zwischen Sistiana und Miramare, 5,5 sm SO, ist die Küste hoch und steil. Auffällig sind ein Wasserturm mit zugemauerten fensterartigen Öffnungen an der Kliffkante 1 sm SO von Sistiana und 1 sm weiter das Aquädukt von Aurisina. Südöstlich davon liegt ein kleiner Bootshafen, darüber der Ort Santa Croce di Trieste. Auf Miramare steht das auffällige Schloss.
+
+- **Valle Grignano:** kleiner Hafen in einer Bucht an der Nordwestseite von Miramare, mit kurzem Wellenbrecher und Mole, 2 bis 6 m tief, vor allem für Sportboote.
+- **Barcola:** kleiner Hafen 2,2 sm SO von Miramare in der nordwestlichen Zufahrt nach Triest, mit Winkelwellenbrecher und Mole, zwei Becken mit 2,5 bis 3,5 m Tiefe, vor allem für Sportboote.
+
+Bei 45°44,8'N, 13°37,6'E und 45°42,5'N, 13°40,9'E liegen Wasserungsgebiete für Löschflugzeuge (Stand 2011).

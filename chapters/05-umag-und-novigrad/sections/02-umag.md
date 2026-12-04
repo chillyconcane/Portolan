@@ -1,0 +1,33 @@
+---
+id: sec-05-02-umag
+number: '5.2'
+title: Umag
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 5.2 Umag
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Rt Savudrija, Umag als Einklarierungshafen, Novigrad und Mirna-Mündung, Untiefen vor der Küste.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Die Luka Umag (45°26'N, 13°31'E) ist eine kleine Bucht. Die Stadt Umag, ein Badeort, liegt auf dem südlichen Einfahrtskap. Ein gebogener Wellenbrecher führt von der Stadt nach NW und bildet einen kleinen Hafen mit 4 m Tiefe. Die Bucht eignet sich für kleine Fahrzeuge mit wenig Tiefgang.
+
+- Ankern westlich des Kirchturms der Stadt auf 18 m, Schlick; kleine Fahrzeuge ankern in der Mitte des Hafens.
+- Wer von Norden kommt, muss die Paklena-Untiefe meiden.
+- 0,4 sm südlich des Wellenbrechers geht ein Seekabel an Land.
+- Der Hafen hört nach der Vorlage UKW-Kanal 10 und 16 ab (Stand 2011).

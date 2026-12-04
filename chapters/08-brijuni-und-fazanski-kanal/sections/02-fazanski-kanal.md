@@ -1,0 +1,37 @@
+---
+id: sec-08-02-fazanski-kanal
+number: '8.2'
+title: Fažanski kanal
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 8.2 Fažanski kanal
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Brionische Inseln als Nationalpark mit Sonderregeln, Fažanski kanal, Fažana.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Der Fažanski kanal (44°53'N, 13°48'E) liegt zwischen dem Festland und den Brijuni und reicht von Rt Kristo bis Rt Barbariga, 6,4 sm NO. Im südlichen Teil liegen Sveti Jerolim, Kozada und die Untiefe Plićina Kozada mitten im Kanal; der beste Weg führt westlich an allen dreien vorbei. An der engsten Stelle ist das Fahrwasser etwa 300 m breit und mindestens 10,4 m tief. Die Ostseite säumt ein schmales, flaches Riff mit kleinen, flachen Buchten.
+
+- Sveti Jerolim hat zwei Hügel, der höhere im Nordwesten ist 17 m hoch, und einen auffälligen, steilwandigen Steinbruch. Von der Nordwestseite führt ein kurzer Steg ab.
+- Kozada ist 9 m hoch und von einem schmalen Riff umgeben; an ihrer Nordostseite liegt ein kurzer Steg mit 3 m Tiefe.
+
+Nach der Vorlage ist die Durchfahrt durch den Fažanski kanal allen Fahrzeugen ohne vorherige Genehmigung verboten. In der Nordeinfahrt üben häufig U-Boote. Mehrere Seekabel und Leitungen queren den südlichen und mittleren Kanal (Stand 2011).
+
+Nach den Angaben des Nationalparks können größere Schiffe im Fažanski kanal selbst ankern. Um Sveti Jerolim dürfen Boote mit geringem Tiefgang gegen Gebühr fahren, um Kozada ohne Gebühr. Hinweise auf eine Genehmigungspflicht für die Durchfahrt oder auf U-Boot-Übungen fanden sich in heutigen Quellen nicht.
+
+[QUELLE PRÜFEN: Durchfahrtsregeln im Fažanski kanal nach heutiger Seekarte und Hafenordnung]
