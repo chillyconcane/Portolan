@@ -92,7 +92,7 @@ style:
   - keine touristischen Werbeformeln, keine Anekdoten
   source: übernommen aus Band 1 „Ostadria“ am 3.12.2026
 public:
-  show: false
+  show: true
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
