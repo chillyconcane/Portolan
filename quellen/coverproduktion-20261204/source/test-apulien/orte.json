@@ -1,0 +1,194 @@
+{
+  "license": "ODbL-1.0",
+  "places": [
+    {
+      "label": "Santa Maria di Leuca",
+      "osm": {
+        "type": "node",
+        "id": 650263497,
+        "lat": 39.7967494,
+        "lon": 18.3544897,
+        "tags": {
+          "name": "Santa Maria di Leuca",
+          "place": "village"
+        },
+        "response": {
+          "place_id": 55948559,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "node",
+          "osm_id": 650263497,
+          "lat": "39.7967494",
+          "lon": "18.3544897",
+          "category": "place",
+          "type": "village",
+          "place_rank": 19,
+          "importance": 0.4268457730448817,
+          "addresstype": "village",
+          "name": "Santa Maria di Leuca",
+          "display_name": "Santa Maria di Leuca, Castrignano del Capo, Lecce, Puglia, 73053, Italia",
+          "namedetails": {
+            "name": "Santa Maria di Leuca",
+            "name:el": "Λευκά",
+            "alt_name": "Leuca",
+            "loc_name": "Lèviche"
+          },
+          "boundingbox": [
+            "39.7767494",
+            "39.8167494",
+            "18.3344897",
+            "18.3744897"
+          ]
+        }
+      },
+      "source": "Nominatim, Abruf 2026-12-04; kein Datenbank-Zeitstempel"
+    },
+    {
+      "label": "Otranto",
+      "osm": {
+        "type": "node",
+        "id": 68529917,
+        "lat": 40.1456661,
+        "lon": 18.490757,
+        "tags": {
+          "gfoss_id": "6314",
+          "name": "Otranto",
+          "name:el": "Οτράντο",
+          "name:ru": "Отранто",
+          "place": "town",
+          "population": "5282",
+          "source": "geodati.gfoss.it",
+          "wikidata": "Q52174"
+        }
+      },
+      "source": "Overpass, Datenstand 2026-12-03; Ursprungsknoten und Tags erhalten (bestehende Abrufe 12:31:48/12:34:51 UTC)"
+    },
+    {
+      "label": "Brindisi",
+      "osm": {
+        "type": "node",
+        "id": 68528589,
+        "lat": 40.6375408,
+        "lon": 17.9454957,
+        "tags": {
+          "alt_name:ar": "أبرندس;برينديزي",
+          "capital": "6",
+          "gfoss_id": "6238",
+          "name": "Brindisi",
+          "name:ar": "أبرنطس",
+          "name:azb": "بریندیزی",
+          "name:be": "Брындызі",
+          "name:el": "Mπρίντιζι",
+          "name:es": "Bríndisi",
+          "name:fa": "بریندیزی",
+          "name:grc": "Βρεντήσιον",
+          "name:kn": "ಬ್ರಿಂಡೀಸಿ",
+          "name:ko": "브린디시",
+          "name:mk": "Бриндизи",
+          "name:ml": "ബ്രിണ്ടിസി",
+          "name:ru": "Бриндизи",
+          "name:sr": "Бриндизи",
+          "name:uk": "Бриндізі",
+          "name:ur": "بریندیزی",
+          "name:zh": "布林迪西",
+          "place": "city",
+          "population": "88302",
+          "source": "geodati.gfoss.it",
+          "wikidata": "Q13496",
+          "wikipedia": "en:Brindisi"
+        }
+      },
+      "source": "Overpass, Datenstand 2026-12-03; Ursprungsknoten und Tags erhalten (bestehende Abrufe 12:31:48/12:34:51 UTC)"
+    },
+    {
+      "label": "Bari",
+      "osm": {
+        "type": "node",
+        "id": 68528585,
+        "lat": 41.1257843,
+        "lon": 16.8620293,
+        "tags": {
+          "capital": "4",
+          "gfoss_id": "6166",
+          "name": "Bari",
+          "name:am": "ባሪ፣ ጣልያን",
+          "name:ar": "باري",
+          "name:be": "Бары",
+          "name:bg": "Бари",
+          "name:ca": "Bari",
+          "name:ce": "Бари",
+          "name:cv": "Бари",
+          "name:el": "Μπάρι",
+          "name:en": "Bari",
+          "name:fa": "باری",
+          "name:fi": "Bari",
+          "name:he": "בארי",
+          "name:hi": "बारी",
+          "name:hy": "Բարի",
+          "name:it": "Bari",
+          "name:ja": "バーリ",
+          "name:ka": "ბარი",
+          "name:kk": "Бари",
+          "name:ko": "바리",
+          "name:ks": "باری",
+          "name:la": "Barium",
+          "name:lt": "Baris",
+          "name:mk": "Бари",
+          "name:ml": "ബാറി",
+          "name:mr": "बारी",
+          "name:ms": "Bari",
+          "name:nl": "Bari",
+          "name:oc": "Bari",
+          "name:os": "Бари",
+          "name:ro": "Bari",
+          "name:ru": "Бари",
+          "name:sa": "बारी",
+          "name:sk": "Bari",
+          "name:sq": "Bari",
+          "name:sr": "Бари",
+          "name:sw": "Bari",
+          "name:tg": "Бари",
+          "name:th": "บารี",
+          "name:tt": "Бари",
+          "name:uk": "Барі",
+          "name:ur": "باری",
+          "name:vi": "Bari",
+          "name:yi": "בארי",
+          "name:zh": "巴里",
+          "name:zh-Hant": "巴里",
+          "place": "city",
+          "population": "326344",
+          "rank": "20",
+          "source": "geodati.gfoss.it",
+          "wikidata": "Q3519",
+          "wikipedia": "it:Bari"
+        }
+      },
+      "source": "Overpass, Datenstand 2026-12-03; Ursprungsknoten und Tags erhalten (bestehende Abrufe 12:31:48/12:34:51 UTC)"
+    },
+    {
+      "label": "Manfredonia",
+      "osm": {
+        "type": "node",
+        "id": 68528929,
+        "lat": 41.6254728,
+        "lon": 15.9095926,
+        "tags": {
+          "ele": "5",
+          "gfoss_id": "65837",
+          "istat_id": "2147483647",
+          "name": "Manfredonia",
+          "name:ru": "Манфредония",
+          "place": "town",
+          "population": "53015",
+          "population:date": "2025-12-31",
+          "source": "Istat 2001 - ISTAT 2011 - geodati.gfoss.it",
+          "source:population": "wikipedia",
+          "website": "https://www.comune.manfredonia.fg.it/",
+          "wikidata": "Q19286",
+          "wikipedia": "it:Manfredonia"
+        }
+      },
+      "source": "Overpass, Datenstand 2026-12-03; Ursprungsknoten und Tags erhalten (bestehende Abrufe 12:31:48/12:34:51 UTC)"
+    }
+  ]
+}
