@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-balearen-mallorca-nordkueste",
+    "branch": "buch/revier-balearen-mallorca-nordkueste",
+    "sha": "bd98e9b944d19ca7745702c9fd746f2b175600c9",
+    "library": {
+      "title_short": "Mallorca – Nordküste",
+      "title": "Mallorca – Nordküste"
+    },
+    "manuscript_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 4.1, 4.22–4.25, gedruckte S. 82, 89–90, PDF-S. 91, 98–99. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

@@ -1,0 +1,1 @@
+SPECS={'revier-balearen-mallorca-nordkueste': ([2.95, 39.65, 3.5, 40.08], [('Formentor', 39.96666666666667, 3.2), ('Bahia de Pollensa', 39.9, 3.1666666666666665), ('Cap Menorca', 39.86666666666667, 3.2), ('Bahia de Alcudia', 39.81666666666667, 3.1333333333333333), ('Port d’Alcúdia', 39.833333333333336, 3.1333333333333333)])}

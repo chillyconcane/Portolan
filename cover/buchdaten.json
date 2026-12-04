@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-balearen-mallorca-nordkueste",
+  "source_commit": "bd98e9b944d19ca7745702c9fd746f2b175600c9",
+  "title": "Mallorca – Nordküste",
+  "title_short": "Mallorca – Nordküste",
+  "subtitle": "Nordküste",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

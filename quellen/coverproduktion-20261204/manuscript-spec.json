@@ -1,0 +1,112 @@
+{
+  "branch": "buch/revier-balearen-mallorca-nordkueste",
+  "source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 4.1, 4.22–4.25, gedruckte S. 82, 89–90, PDF-S. 91, 98–99. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-cap-de-formentor-und-pollenca",
+      "sections": [
+        {
+          "title": "Formentor als Landmarke",
+          "manuscript": "Cap de Formentor ist die Nordspitze Mallorcas. Die Halbinsel ist gebirgig und wirkt aus größerer nördlicher Entfernung wie eine Reihe von Inselchen. Näher kann der niedrige Isthmus den Eindruck einer einzelnen Insel erzeugen. Das Kap trägt nach NGA ein Leuchtfeuer. Die Küste westlich bis Sóller ist hoch und klippig. Die Erscheinung der Halbinsel hilft bei der Orientierung, ersetzt aber keine eindeutige Bestimmung des jeweiligen Kaps. [@src-nga-pub131-2025, Abschn. 4.22, S. 89]"
+        },
+        {
+          "title": "Bucht von Pollença: Exposition und Innenbereiche",
+          "manuscript": "Die Bucht liegt zwischen Formentor und Cap des Pinar und ist nach Osten offen. Die NGA warnt vor den häufigen, aus dem Golfe du Lion kommenden Stürmen und vor plötzlich einfallenden Böen unter dem hohen Nordufer. Punta de l’Avançada teilt den inneren Raum; an ihr stehen Batterie und kleines Kastell. Nordwestlich folgen Hafenanlagen. Die NGA nennt Ankerplätze südlich und südöstlich der Landspitze ausdrücklich für gutes Wetter. Bauverdichtung kann die Identifizierung alter kartierter Landmarken erschweren. [@src-nga-pub131-2025, Abschn. 4.23, S. 89–90]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-alcudia",
+      "sections": [
+        {
+          "title": "Bucht und Küstenmerkmale",
+          "manuscript": "Die Bucht von Alcúdia öffnet sich zwischen Cap Menorca und Cap Farrutx. Wegen des niedrigen Landes am Scheitel wirkt sie von See tiefer eingeschnitten, als sie ist. Bei Cap Farrutx steigt das Gelände steil zum felsigen Vorgebirge an. Aucanada liegt dicht vor dem Nordufer und ist durch ein Riff mit der Hauptinsel verbunden. Die allgemeine Revierbeschreibung warnt für Alcúdia und Pollença vor schwerer See und Dünung bei Nordost- und Oststürmen. [@src-nga-pub131-2025, Abschn. 4.1, 4.24, S. 82, 90]"
+        },
+        {
+          "title": "Hafen und vorgelagerte Gewässer",
+          "manuscript": "Der Hafen liegt am nordwestlichen Ende der Bucht. Die NGA unterscheidet kommerzielle Kais und einen weitläufigen Sportboothafen im Nordwestteil. Punta del Castillo, ein alter Turm und zwei Schornsteine nahe dem Ansatz des Schutzdamms sind beschriebene Landmarken. Die aus der Bucht sichtbare Stadt zeigt nur Teile ihrer Mauern und hohe Gebäude. Die Quelle nennt mehrere Ankerplätze südlich des Hafens, daneben jedoch Wasserflugzeugnutzung, U-Bootübungen, Einlaufleitungen und ein küstennahes Verbotsgebiet mit Hindernissen. Diese Nutzungshinweise sind als Stand Juli 2025 zu prüfen, bevor aus der Tiefenangabe ein Liegeplatz abgeleitet wird. [@src-nga-pub131-2025, Abschn. 4.25, S. 90]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [],
+  "map": {
+    "bbox": [
+      2.95,
+      39.65,
+      3.5,
+      40.08
+    ],
+    "places": [
+      {
+        "label": "Formentor",
+        "lat": 39.96666666666667,
+        "lon": 3.2,
+        "source": "src-nga-pub131-2025",
+        "locator": "4.22, S. 89 / PDF 98"
+      },
+      {
+        "label": "Bahia de Pollensa",
+        "lat": 39.9,
+        "lon": 3.1666666666666665,
+        "source": "src-nga-pub131-2025",
+        "locator": "4.23, S. 89 / PDF 98"
+      },
+      {
+        "label": "Cap Menorca",
+        "lat": 39.86666666666667,
+        "lon": 3.2,
+        "source": "src-nga-pub131-2025",
+        "locator": "4.24, S. 90 / PDF 99"
+      },
+      {
+        "label": "Bahia de Alcudia",
+        "lat": 39.81666666666667,
+        "lon": 3.1333333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "4.24, S. 90 / PDF 99"
+      },
+      {
+        "label": "Port d’Alcúdia",
+        "lat": 39.833333333333336,
+        "lon": 3.1333333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "4.25, S. 90 / PDF 99"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Formentor",
+        "lon": 3.2,
+        "lat": 39.96666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Bahia de Pollensa",
+        "lon": 3.1666666666666665,
+        "lat": 39.9,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Cap Menorca",
+        "lon": 3.2,
+        "lat": 39.86666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Bahia de Alcudia",
+        "lon": 3.1333333333333333,
+        "lat": 39.81666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Port d’Alcúdia",
+        "lon": 3.1333333333333333,
+        "lat": 39.833333333333336,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+  },
+  "cover_back": "Formentor und die beiden großen Buchten Pollença und Alcúdia bilden Mallorcas nördlichen Küstenraum. Die gebirgige Halbinsel Formentor wirkt aus der Ferne wie eine Inselkette. Am Scheitel Alcúdias lässt niedriges Land die Bucht tiefer eingeschnitten erscheinen, als sie tatsächlich ist.\n\nDie Hafenanlagen liegen innerhalb sehr unterschiedlicher Landschaften: Pollença unter dem hohen Nordufer, Alcúdia im nordwestlichen Winkel seiner weit geöffneten Bucht. Kleine Inseln, felsige Kaps und vorspringende Halbinseln gliedern die Zufahrten und trennen innere Liegeräume von den äußeren Reeden.\n\nBeide Buchten sind gegen Ost und Nordost exponiert. Schwere See und Dünung können deshalb weit in sie hineinreichen; unter den nördlichen Höhen Pollenças fallen zusätzliche Böen ein. Hafennutzung, Einlaufleitungen und ausgewiesene Sperrflächen begrenzen die Wahl eines äußeren Liegeplatzes."
+}
