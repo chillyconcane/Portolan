@@ -2,11 +2,11 @@
 id: sec-05-03-biograd
 number: '5.3'
 title: Biograd
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.3 Biograd

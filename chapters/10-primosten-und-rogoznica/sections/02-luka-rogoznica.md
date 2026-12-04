@@ -2,11 +2,11 @@
 id: sec-10-02-luka-rogoznica
 number: '10.2'
 title: Luka Rogoznica
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 10.2 Luka Rogoznica

@@ -2,11 +2,11 @@
 id: sec-02-03-kanal-nove-povljane
 number: '2.3'
 title: Kanal Nove Povljane
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.3 Kanal Nove Povljane

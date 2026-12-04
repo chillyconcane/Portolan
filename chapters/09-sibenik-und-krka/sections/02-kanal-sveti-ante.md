@@ -2,11 +2,11 @@
 id: sec-09-02-kanal-sveti-ante
 number: '9.2'
 title: Kanal Sveti Ante
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 9.2 Kanal Sveti Ante

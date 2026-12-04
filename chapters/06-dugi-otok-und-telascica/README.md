@@ -12,10 +12,10 @@ Dugi otok und den Naturpark beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Dugi otok | `revision` |
-| 6.2 | Srednji kanal | `revision` |
-| 6.3 | Prolaz Maknare | `revision` |
-| 6.4 | Telašćica | `revision` |
+| 6.1 | Dugi otok | `approved` |
+| 6.2 | Srednji kanal | `approved` |
+| 6.3 | Prolaz Maknare | `approved` |
+| 6.4 | Telašćica | `approved` |
 
 ## Kapitelstatus
 

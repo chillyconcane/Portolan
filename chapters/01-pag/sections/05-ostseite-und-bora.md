@@ -2,11 +2,11 @@
 id: sec-01-05-ostseite-und-bora
 number: '1.5'
 title: Ostseite und Bora
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.5 Ostseite und Bora

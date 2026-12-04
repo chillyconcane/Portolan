@@ -2,11 +2,11 @@
 id: sec-02-05-novigradsko-more-und-karinsko-more
 number: '2.5'
 title: Novigradsko more und Karinsko more
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.5 Novigradsko more und Karinsko more

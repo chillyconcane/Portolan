@@ -2,11 +2,11 @@
 id: sec-03-03-silba-und-olib
 number: '3.3'
 title: Silba und Olib
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.3 Silba und Olib
