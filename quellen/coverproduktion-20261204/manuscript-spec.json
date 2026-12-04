@@ -1,0 +1,135 @@
+{
+  "branch": "buch/revier-sizilien-und-malta-pantelleria-und-die-pelagischen-inseln",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 345–347, 368; PDF-Seiten 351–353, 374.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-die-strasse-von-sizilien",
+      "sections": [
+        {
+          "title": "Bänke in der Straße von Sizilien",
+          "manuscript": "Zwischen Sizilien, Pantelleria und der tunesischen Küste liegen ausgedehnte Bänke und einzelne sehr flache Köpfe. Skerki Bank besitzt bei Keith Reef nur 0,3 m; dortige Strömungen sind unregelmäßig und Brandung markiert die flachen Stellen nicht zuverlässig. Adventure Bank reicht von südwestlich Marsala bis nördlich Pantelleria. Talbot Shoal besitzt 8,8 m, Pantelleria Shoal 12 m. Graham Shoal ist der Rest einer Vulkaninsel mit mindestens 6,9 m; die NGA nennt dort wechselnden Strom und zeitweise 3 kn nach Nordost. Diese Gefahren gehören zur offenen Passageplanung und nicht nur zu den unmittelbaren Inselansteuerungen. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 14.1, 14.36–14.37, S. 345, 368]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-pantelleria",
+      "sections": [
+        {
+          "title": "Pantelleria",
+          "manuscript": "Pantelleria ist eine gebirgige Vulkaninsel unter der 834 m hohen Montagna Grande. Küstenströmungen folgen wechselnd dem Wind. Der kleine Hafen liegt nordwestlich hinter Wellenbrechern. Die NGA beschränkt Ankern auf sechs zugewiesene Bereiche nach Erlaubnis der Hafenbehörde Trapani und empfiehlt Ortskenntnis. Bei Punta Tracino nennt sie 20–22 m über Sand und Felsflecken, bei Dietro Isola 22–27 m über grobem Sand und Fels; beide Plätze setzen Ortskenntnis voraus. Hohe felsige Küsten und sehr unterschiedliche Expositionen verlangen eine windabhängige Auswahl. Verbotsflächen liegen unter anderem bei Gadir und Bue Marino. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 14.2–14.3, S. 345–346]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-lampedusa-und-linosa",
+      "sections": [
+        {
+          "title": "Lampedusa, Linosa und Lampione",
+          "manuscript": "Linosa ist vulkanisch mit mehreren markanten Kegeln. Östlich Punta Calcarella liegt eine 3,9-m-Felsstelle. Lampedusa ist dagegen flach, kahl und tafelförmig; Lampione wirkt mit seinem flachen Kliffblock aus Nordwesten wie eine Mauer im Meer. Lampedusas südöstlicher Hafen besteht aus drei Buchten und bleibt nach Süden offen. Die NGA nennt für den inneren geschützten Teil weniger als 30 m Fahrzeuglänge und bis 3 m Tiefgang. Außen werden 14 m über Sand und Seegras beschrieben. Ein gefährliches Wrack liegt an der Einfahrt; ausländische Fahrzeuge haben nach der Vorlage eigene Meldepflichten. [@src-nga-pub131-2025, Abschn. 14.4–14.6, S. 346–347]\n\nFür die Pelagischen Inseln veröffentlicht die Schutzgebietsverwaltung ein eigenes Regelwerk und Genehmigungsverfahren für Navigation, Tauchen, Fischerei und weitere Nutzungen. Die nautische Inselbeschreibung ist keine pauschale Schutzgebietsfreigabe. Recherche: 04.12.2026. [@src-amp-pelagie-norme]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-amp-pelagie-norme",
+      "type": "webpage",
+      "title": "Normativa AMP Isole Pelagie",
+      "author": [
+        {
+          "literal": "Area Marina Protetta Isole Pelagie"
+        }
+      ],
+      "URL": "https://www.ampisolepelagie.it/normativa/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    }
+  ],
+  "map": {
+    "bbox": [
+      10.5,
+      35.35,
+      13.2,
+      38
+    ],
+    "places": [
+      {
+        "label": "Skerki Bank",
+        "lat": 37.833333333333336,
+        "lon": 10.916666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "14.1, S. 345"
+      },
+      {
+        "label": "Pantelleria",
+        "lat": 36.8,
+        "lon": 12,
+        "source": "src-nga-pub131-2025",
+        "locator": "14.2, S. 345"
+      },
+      {
+        "label": "Linosa",
+        "lat": 35.86666666666667,
+        "lon": 12.866666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "14.4, S. 346"
+      },
+      {
+        "label": "Lampione",
+        "lat": 35.55,
+        "lon": 12.316666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "14.5, S. 346"
+      },
+      {
+        "label": "Lampedusa",
+        "lat": 35.5,
+        "lon": 12.6,
+        "source": "src-nga-pub131-2025",
+        "locator": "14.6, S. 346"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Skerki Bank",
+        "lat": 37.833333333333336,
+        "lon": 10.916666666666666,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Pantelleria",
+        "lat": 36.8,
+        "lon": 12,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Linosa",
+        "lat": 35.86666666666667,
+        "lon": 12.866666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Lampione",
+        "lat": 35.55,
+        "lon": 12.316666666666666,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Lampedusa",
+        "lat": 35.5,
+        "lon": 12.6,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+  },
+  "cover_back": "Pantelleria und die Pelagischen Inseln liegen zwischen Sizilien und Nordafrika in einem Seegebiet mit weit vorgelagerten Bänken. Die hohe vulkanische Pantelleria, Linosas Kegel und Lampedusas flache Tafel bilden deutlich unterschiedliche Inselkörper vor der offenen Straße von Sizilien.\n\nSkerki, Adventure und die kleineren isolierten Bänke gehören zur Passageplanung zwischen den Inseln. Ihre flachen Köpfe und wechselnden Strömungen liegen teilweise fern sichtbaren Landes. Pantellerias Küstenplätze bieten nur richtungsabhängigen Schutz und verlangen wegen felsigen Grundes sowie beträchtlicher Tiefen ausreichende Ortskenntnis.\n\nLampedusas südöstlicher Hafen besteht aus mehreren Buchten und bleibt nach Süden offen. Lampione erhebt sich als kleiner Kliffblock westlich davon. Schutzgebietszonen, eigene Meldepflichten und genehmigte Reeden ergänzen die natürlichen Bedingungen, die sich aus Inselgestalt, Wassertiefe und der Exposition zum offenen Meer ergeben."
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-sizilien-und-malta-pantelleria-und-die-pelagischen-inseln",
+    "branch": "buch/revier-sizilien-und-malta-pantelleria-und-die-pelagischen-inseln",
+    "sha": "97e7801c35504d49298603b4444c343474c0feb0",
+    "library": {
+      "title_short": "Pantelleria und die Pelagischen Inseln",
+      "title": "Pantelleria und die Pelagischen Inseln"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 345–347, 368; PDF-Seiten 351–353, 374.",
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

@@ -1,0 +1,1 @@
+SPECS={'revier-sizilien-und-malta-pantelleria-und-die-pelagischen-inseln': ([10.5, 35.35, 13.2, 38], [('Skerki Bank', 37.833333333333336, 10.916666666666666), ('Pantelleria', 36.8, 12), ('Linosa', 35.86666666666667, 12.866666666666667), ('Lampione', 35.55, 12.316666666666666), ('Lampedusa', 35.5, 12.6)])}

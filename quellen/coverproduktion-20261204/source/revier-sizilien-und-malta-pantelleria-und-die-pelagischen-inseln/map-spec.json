@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    10.5,
+    35.35,
+    13.2,
+    38
+  ],
+  "places": [
+    {
+      "label": "Skerki Bank",
+      "lat": 37.833333333333336,
+      "lon": 10.916666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "14.1, S. 345"
+    },
+    {
+      "label": "Pantelleria",
+      "lat": 36.8,
+      "lon": 12,
+      "source": "src-nga-pub131-2025",
+      "locator": "14.2, S. 345"
+    },
+    {
+      "label": "Linosa",
+      "lat": 35.86666666666667,
+      "lon": 12.866666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "14.4, S. 346"
+    },
+    {
+      "label": "Lampione",
+      "lat": 35.55,
+      "lon": 12.316666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "14.5, S. 346"
+    },
+    {
+      "label": "Lampedusa",
+      "lat": 35.5,
+      "lon": 12.6,
+      "source": "src-nga-pub131-2025",
+      "locator": "14.6, S. 346"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Skerki Bank",
+      "lat": 37.833333333333336,
+      "lon": 10.916666666666666,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Pantelleria",
+      "lat": 36.8,
+      "lon": 12,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Linosa",
+      "lat": 35.86666666666667,
+      "lon": 12.866666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Lampione",
+      "lat": 35.55,
+      "lon": 12.316666666666666,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Lampedusa",
+      "lat": 35.5,
+      "lon": 12.6,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}

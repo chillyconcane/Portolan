@@ -1,28 +1,27 @@
 ---
 id: sec-01-01-ueberblick
 number: '1.1'
-title: Überblick
-status: planned
+title: Bänke in der Straße von Sizilien
+status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
-
-# 1.1 Überblick
+# 1.1 Bänke in der Straße von Sizilien
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Quellenbasierte Revierbeschreibung.
 
 ## Kurzbeschreibung
 
-Bänke, Untiefen und Strömungen zwischen Sizilien und Tunesien.
+Bänke in der Straße von Sizilien nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 345–347, 368; PDF-Seiten 351–353, 374.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Zwischen Sizilien, Pantelleria und der tunesischen Küste liegen ausgedehnte Bänke und einzelne sehr flache Köpfe. Skerki Bank besitzt bei Keith Reef nur 0,3 m; dortige Strömungen sind unregelmäßig und Brandung markiert die flachen Stellen nicht zuverlässig. Adventure Bank reicht von südwestlich Marsala bis nördlich Pantelleria. Talbot Shoal besitzt 8,8 m, Pantelleria Shoal 12 m. Graham Shoal ist der Rest einer Vulkaninsel mit mindestens 6,9 m; die NGA nennt dort wechselnden Strom und zeitweise 3 kn nach Nordost. Diese Gefahren gehören zur offenen Passageplanung und nicht nur zu den unmittelbaren Inselansteuerungen. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 14.1, 14.36–14.37, S. 345, 368]
