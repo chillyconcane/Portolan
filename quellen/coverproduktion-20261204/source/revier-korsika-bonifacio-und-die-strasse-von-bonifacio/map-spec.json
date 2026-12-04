@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    8.8,
+    41.2,
+    9.55,
+    41.6
+  ],
+  "places": [
+    {
+      "label": "Bonifacio",
+      "lat": 41.38333333333333,
+      "lon": 9.15,
+      "source": "src-nga-pub131-2025",
+      "locator": "11.19, S. 254"
+    },
+    {
+      "label": "Lavezzi",
+      "lat": 41.35,
+      "lon": 9.25,
+      "source": "src-nga-pub131-2025",
+      "locator": "11.15, S. 252"
+    },
+    {
+      "label": "Razzoli",
+      "lat": 41.3,
+      "lon": 9.35,
+      "source": "src-nga-pub131-2025",
+      "locator": "11.18, S. 253"
+    },
+    {
+      "label": "Cap de Feno",
+      "lat": 41.38333333333333,
+      "lon": 9.1,
+      "source": "src-nga-pub131-2025",
+      "locator": "11.20, S. 254"
+    },
+    {
+      "label": "Les Moines",
+      "lat": 41.45,
+      "lon": 8.9,
+      "source": "src-nga-pub131-2025",
+      "locator": "11.21, S. 255"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Bonifacio",
+      "lat": 41.38333333333333,
+      "lon": 9.15,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Lavezzi",
+      "lat": 41.35,
+      "lon": 9.25,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Razzoli",
+      "lat": 41.3,
+      "lon": 9.35,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Cap de Feno",
+      "lat": 41.38333333333333,
+      "lon": 9.1,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Les Moines",
+      "lat": 41.45,
+      "lon": 8.9,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}

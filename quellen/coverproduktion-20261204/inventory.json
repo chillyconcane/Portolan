@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-korsika-bonifacio-und-die-strasse-von-bonifacio",
+    "branch": "buch/revier-korsika-bonifacio-und-die-strasse-von-bonifacio",
+    "sha": "5b3f051f5df9013804464859f056e2e306e543de",
+    "library": {
+      "title_short": "Bonifacio und die Straße von Bonifacio",
+      "title": "Bonifacio und die Straße von Bonifacio"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 252–255; PDF-Seiten 259–262.",
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

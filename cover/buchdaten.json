@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-korsika-bonifacio-und-die-strasse-von-bonifacio",
+  "source_commit": "5b3f051f5df9013804464859f056e2e306e543de",
+  "title": "Bonifacio und die Straße von Bonifacio",
+  "title_short": "Bonifacio und die Straße von Bonifacio",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
