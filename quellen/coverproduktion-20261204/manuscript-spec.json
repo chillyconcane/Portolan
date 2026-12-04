@@ -1,0 +1,116 @@
+{
+  "branch": "buch/revier-suedaegaeis-rhodos",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.6.2–6.9; gedruckte S.103–106, PDF-S.108–111.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-rhodos-stadt",
+      "sections": [
+        {
+          "title": "Rhodos-Stadt: drei Hafenbecken",
+          "manuscript": "Rhodos besitzt drei durch Wellenbrecher geschützte Hafenräume. Mandraki im Westen dient vorwiegend kleinen Fahrzeugen und Yachten; die NGA nennt 3–6 m an den Kais. Emborikos bildet den zentralen Handelshafen, Akandia den östlichen äußeren Raum. In Akandia liegen außen 7–18 m, ufernäher weniger als 9 m; der Innenbereich ist versandungsanfällig. Altstadtmauer, Marktgebäude mit grüner Kuppel, Agios-Nikolaos-Fort und drei Windmühlen prägen die Ansteuerung. [@src-nga-pub132-2020-stand2024, Abschn. 6.9, S. 105–106]"
+        },
+        {
+          "title": "Außenreede und Nordkap",
+          "manuscript": "Die Reede vor den Häfen ist bei Südost, Nordost und Nord laut NGA unhaltbar. Stark südlicher Wind kann außerdem die Einfahrt gefährlich machen. Südwind hebt, Nordwind senkt den Wasserstand etwas. Nahe dem niedrigen sandigen Nordkap Milon setzt der überwiegend westliche Strom bei Nord bis Nordwest auf das Kap. Nördlich einer durch den Kapbereich laufenden Linie ist Ankern in der Vorlage untersagt. Die Hafenbecken und die offene Reede sind deshalb getrennt zu beurteilen. [@src-nga-pub132-2020-stand2024, Abschn. 6.2,6.8–6.9, S. 103,105–106]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-ostkueste-und-lindos",
+      "sections": [
+        {
+          "title": "Lindos und seine Riffanfahrt",
+          "manuscript": "Lindos liegt unter einem felsigen Burgberg. Zwei kleine Innenbuchten bilden einen Naturhafen mit 5–7,3 m, dessen Nutzung die NGA auf ortskundige kleine Fahrzeuge begrenzt. Südlich liegen die Pendanisos-Felsgruppen und mehrere abgesetzte Stellen, darunter 6,1 m südöstlich Soumani. Paximada steht als hoher steiler Felsen weiter südlich. Die Sicht auf Burg und hohe Ufer allein legt keinen freien Einfahrtsweg fest. [@src-nga-pub132-2020-stand2024, Abschn. 6.4, S. 104]"
+        },
+        {
+          "title": "Ostküste zwischen Sommerlee und Wintersee",
+          "manuscript": "Im Sommer schützt die Ostküste vor dem häufigen West- bis Nordwestwind; dieser kann jedoch so kräftig sein, dass das Anlanden unmöglich wird. Im Winter macht Südostwind die Küste zeitweise unzugänglich. Viglika besitzt nach der NGA 12–35 m Schlick im Südwestteil, Malonas gilt als schlechter Ankerraum. Weiter nördlich liegen flache Stellen vor Afandou und im Kalithea-Raum sowie Kraftwerksleitungen. Die einzelnen Buchten lassen sich daher nicht zu einem pauschalen Ostküstenankerplatz zusammenfassen. [@src-nga-pub132-2020-stand2024, Abschn. 6.2,6.4–6.5, S. 103–104]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-westkueste-und-suedkap",
+      "sections": [
+        {
+          "title": "Westküste und Langonia",
+          "manuscript": "Die Westküste ist im sommerlichen Westwind stark ausgesetzt; Nordwest erzeugt auch in Trianda schwere Brandung. Langonia nahe Kopria bietet dagegen örtlichen Schutz vor Westen und einen kleinen Hafen mit Mole. Südwestlich wechseln hohe felsige Abschnitte mit kleinen Buchten; vor ihnen liegen Karavolas, Ktenies und weitere riffgesäumte Inselchen. Kraftwerksleitungen und Festmachetonnen liegen an der Küste bei Tholos. [@src-nga-pub132-2020-stand2024, Abschn. 6.6,6.8, S. 104–105]"
+        },
+        {
+          "title": "Prasonisi und die südliche Bank",
+          "manuscript": "Prasonisi bildet einen felsigen, über einen niedrigen Sandhals angebundenen Vorsprung. Eine Bank unter 200 m reicht bis 8 sm südsüdwestlich. Der dort nordwestlich setzende Strom bis 1,5 kn erzeugt bei Nordwest eine gefährliche Kreuzsee für tief beladene kleine Fahrzeuge. Östlich liegen die niedrigen schwer sichtbaren China-Inselchen und eine 4,6-m-Stelle bei Katavia. Plimmiri bietet eine beschriebene 10-m-Sandreede, besitzt aber nahe Istros ein gefährliches Wrack. [@src-nga-pub132-2020-stand2024, Abschn. 6.2–6.3, S. 103–104]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-hnhs-ntm-20261204",
+      "type": "webpage",
+      "title": "Notices to Mariners",
+      "author": [
+        {
+          "literal": "Hellenic Navy Hydrographic Service"
+        }
+      ],
+      "URL": "https://hnhs.gr/en/online-services/notices-to-mariners/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "map": {
+    "bbox": [
+      27.55,
+      35.72,
+      28.4,
+      36.57
+    ],
+    "places": [
+      {
+        "label": "Rhodos-Stadt",
+        "lat": 36.45,
+        "lon": 28.233333333333334,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "6.9, S.105"
+      },
+      {
+        "label": "Lindos",
+        "lat": 36.1,
+        "lon": 28.083333333333332,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "6.4, S.104"
+      },
+      {
+        "label": "Vagia",
+        "lat": 36.25,
+        "lon": 28.166666666666668,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "6.5, S.104"
+      },
+      {
+        "label": "Prasonisi",
+        "lat": 35.86666666666667,
+        "lon": 27.75,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "6.3, S.103"
+      },
+      {
+        "label": "Kopria",
+        "lat": 36.266666666666666,
+        "lon": 27.8,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "6.8, S.105"
+      }
+    ],
+    "labels": [],
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+  },
+  "cover_back": "Rhodos bildet einen langen Inselkörper zwischen dem türkischen Festland und den südöstlichen Ägäispassagen. Die Stadt mit ihren drei Hafenbecken liegt im Norden. An der Ostküste folgen Lindos und kleinere Buchten; die westliche Küste führt über Kopria und Monolithos zum südlichen Prasonisi.\n\nGebirgiges Inneres, kultivierte Täler und unterschiedliche Küstensäume bestimmen die Insel. Im Westen wechseln hohe felsige Abschnitte mit längeren Strandstrecken. Lindos liegt unter einem Burgberg, Rhodos-Stadt hinter Mauern und Wellenbrechern. Prasonisi ist über einen niedrigen Sandhals mit der Hauptinsel verbunden und wirkt zeitweise abgesetzt.\n\nIm Sommer bietet die Ostseite Lee vor Westwind, kann aber heftige Böen behalten. Winterlicher Südost macht dieselben Küstenräume schwer zugänglich. Am Nordkap setzt Strom auf die Küste; südlich Prasonisis erzeugen Strom und Nordwestwind Kreuzsee. Hafenbecken und Außenreeden verlangen deshalb getrennte Wetterbeurteilungen."
+}

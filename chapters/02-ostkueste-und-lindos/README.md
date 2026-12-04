@@ -1,23 +1,12 @@
 # Kapitel 2 – Ostküste und Lindos
 
-## Kurzbeschreibung
-
-Buchten der geschützten Ostküste bis Lindos.
-
-## Ziel des Kapitels
-
-Ostküste und Lindos so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `revision` |
+| 2.1 | Lindos und seine Riffanfahrt | `revision` |
+| 2.2 | Ostküste zwischen Sommerlee und Wintersee | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
