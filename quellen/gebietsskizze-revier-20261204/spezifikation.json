@@ -1,0 +1,55 @@
+{
+  "branch": "buch/test-golf-von-venedig",
+  "bbox": [
+    11.85,
+    44.75,
+    13.35,
+    45.9
+  ],
+  "place_matching_anchors": [
+    [
+      "Porto Viro",
+      45.025,
+      12.225
+    ],
+    [
+      "Chioggia",
+      45.22,
+      12.28
+    ],
+    [
+      "Venezia",
+      45.44,
+      12.34
+    ],
+    [
+      "Caorle",
+      45.6,
+      12.89
+    ],
+    [
+      "Lignano Sabbiadoro",
+      45.69,
+      13.14
+    ]
+  ],
+  "region_label_anchors": [
+    [
+      "Po-Delta",
+      12.3,
+      44.89
+    ],
+    [
+      "Lagune von Venedig",
+      12.48,
+      45.48
+    ],
+    [
+      "Golf von Venedig",
+      12.91,
+      45.08
+    ]
+  ],
+  "render_source": "chillyconcane/Portolan main:site/portolan-media/render.py mapdraw/save; adapted layout see render-study.py",
+  "png_sha256": "ec5031c6d17fcb89545901bbffb3721f5e04239506fd38c4ad72c7e10cca95c6"
+}
