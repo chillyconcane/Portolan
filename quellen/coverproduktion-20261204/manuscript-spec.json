@@ -1,0 +1,151 @@
+{
+  "branch": "buch/revier-nordaegaeis-lesbos",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.20.2–20.8; gedruckte S.291–293, PDF-S.273–275.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-mytilini",
+      "sections": [
+        {
+          "title": "Mytilini: zwei Häfen am Burgvorsprung",
+          "manuscript": "Mytilini besitzt Häfen nördlich und südlich der kleinen Halbinsel mit Kap Kastro und der auffälligen Festung. Der nördliche Hafen ist flach und dient überwiegend der Fischerei. Der südliche Hafen besitzt Innen- und Außenbecken; die NGA nennt innen allgemein 5–8 m und an den Kais bis 5,9 m. Am Hauptkai des Außenbeckens beschreibt sie 8 m. Nordwestlich der Stadt liegt ein Kraftwerk mit gesondertem Tonnenliegeplatz und Unterwasserleitungen. [@src-nga-pub132-2020-stand2024, Abschn. 20.6–20.7, S. 292]"
+        },
+        {
+          "title": "Landmarken und Küstenfortsetzung",
+          "manuscript": "Friedhofskapelle, Kathedrale, ein 15 m hohes Denkmal nahe der Südmole und eine Kirche am Innenbecken dienen der Orientierung. Richtung Nordostkap Skamnia liegen zahlreiche küstennahe Felsen und Inselchen; zusätzliche Verflachung der Küstenbank ist gemeldet. Die NGA verlangt daher großzügigen Abstand. Die Hauptstraße zwischen Lesbos und dem türkischen Festland besitzt in ihrer Mitte tiefes, freies Wasser, was die inneren Ufergefahren nicht aufhebt. [@src-nga-pub132-2020-stand2024, Abschn. 20.7–20.8,20.13, S. 292,295]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-golf-von-gera",
+      "sections": [
+        {
+          "title": "Gera: gewundener Zugang",
+          "manuscript": "Der Golf von Gera ist ein von olivenbewachsenen Hügeln und Bergen umgebenes Binnenbecken. Der Zugang führt nordwestlich an Perama vorbei. Bis zum Ort nennt die NGA mehr als 10 m; nördlich davon ist der Kanal mindestens 250 m breit, das Fahrwasser mit wenigstens 8,8 m jedoch nur etwa 90 m. Mehrere Überwasserfelsen liegen im Zugang. Die Vorlage rät von Ein- und Ausfahrt nachts und bei schlechter Sicht ab und verlangt nördlich Peramas Ortskenntnis. [@src-nga-pub132-2020-stand2024, Abschn. 20.6, S. 292]"
+        },
+        {
+          "title": "Inneres Becken und südliches Vorfeld",
+          "manuscript": "Im inneren Golf beschreibt die NGA für ortskundige Fahrzeuge Ankern auf 13–18 m Schlick. Außerhalb liegt Profilaki als südöstliche Außengefahr vor der Inselküste. Kap Malea besitzt eine vorspringende Bank mit Überwasserfelsen. Der Schutz des inneren Beckens setzt eine sichere Passage des gewundenen Zugangs voraus und ist nicht auf dessen äußere Ansteuerung übertragbar. [@src-nga-pub132-2020-stand2024, Abschn. 20.5–20.6, S. 292]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-golf-von-kalloni",
+      "sections": [
+        {
+          "title": "Kalloni: enger Eingang",
+          "manuscript": "Der Golf von Kalloni bietet landumschlossenen Schutz, ist jedoch schweren Fallböen vom hohen Ufer ausgesetzt. Die Einfahrt zwischen Vromousa und Makara wird durch eine große flache Bank sowie die riffgesäumte Insel Kalloni eingeengt. Östlich der Insel liegt das Hauptfahrwasser, an der engsten Stelle nur 64 m breit und laut NGA mindestens 17 m tief. Ein nördlicher Nebenweg besitzt etwa 200 m Breite und 6,7 m. Die beiden Wege sind daher nautisch nicht gleichwertig. [@src-nga-pub132-2020-stand2024, Abschn. 20.4, S. 291]"
+        },
+        {
+          "title": "Strom und Ankerraum",
+          "manuscript": "Im engen Zugang erreicht der Gezeitenstrom gewöhnlich bis 1,5 kn; auslaufender Strom wird zeitweise mit bis 4 kn gemeldet. Innerhalb des Golfs beschreibt die NGA 7–18 m Schlick als geeigneten Ankergrund und verlangt Ortskenntnis. Skala Polichnitou mit zwei auffälligen Schornsteinen liegt an der Südostseite. Die tieferen Innenflächen dürfen nicht zu einer großzügigen Einschätzung der engen, stark durchströmten Einfahrt verleiten. [@src-nga-pub132-2020-stand2024, Abschn. 20.4, S. 291]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-sigri-und-skala-eresou",
+      "sections": [
+        {
+          "title": "Sigri hinter den Inseln",
+          "manuscript": "Sigri ist durch Megalonisi und Sedousa nach Westen abgeschirmt. Der Hauptzugang führt südlich Megalonisis und kann beiderseits Sedousas erreicht werden; ein schmalerer Weg liegt nördlich Megalonisis. Sedousa ist von einer flachen Bank und zahlreichen Felsen umgeben. Die NGA nennt mit Ortskenntnis einen Ankerplatz auf 20 m rund 0,3 sm westnordwestlich der Festungsruine des Orts. [@src-nga-pub132-2020-stand2024, Abschn. 20.2–20.3, S. 291]"
+        },
+        {
+          "title": "Skala Eresou und offene Südküste",
+          "manuscript": "Skala Eresou liegt vor einem gut erkennbaren Strand mit kleinem Inselchen am Ostende und einem Tal dahinter. Bei starkem Nord- bis Nordostwind beschreibt die NGA einen vorübergehenden Ankerraum auf 12–18 m. Westlich des Inselchens ist ein gefährliches Wrack gemeldet. Kap Kopanos ist von Riff und Überwasserfelsen gesäumt. Die offene Küstenreede Eresous unterscheidet sich damit vom inselgeschützten Sigri. [@src-nga-pub132-2020-stand2024, Abschn. 20.3, S. 291]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-molyvos-und-die-nordkueste",
+      "sections": [
+        {
+          "title": "Molyvos und Mithymna",
+          "manuscript": "Der Hafen bei Molyvos liegt südöstlich eines klippigen, unregelmäßigen Kaps hinter einem gebogenen Wellenbrecher. Vor Mithymna nennt die NGA bei Ostwind 18–37 m als Ankerraum. Die Tiefe nimmt seewärts rasch zu. Sommerlicher Nord- und Ostwind erzeugt nach der Vorlage Dünung auf dieser Reede; die genannte Windrichtung allein bedeutet deshalb keinen ruhigen Liegeplatz. Südwestlich des Kaps reicht eine Abwasserleitung rund 330 m westwärts. [@src-nga-pub132-2020-stand2024, Abschn. 20.8, S. 293]"
+        },
+        {
+          "title": "Petra und Nordwestküste",
+          "manuscript": "Vor Petra liegt ein gleichnamiges Inselchen; nördlich davon nennt die NGA einen Felsen mit 3,5 m. Weiter westlich liegt Gavadhas, dessen Ufer in einem 0,3-sm-Saum Tiefen unter 10 m besitzen. Die Nordwestküste endet klippig am Kap Fournia. Auf der östlichen Nordküste belegen die Tokmakia-Inseln und weitere Felsen größere Teile der Bucht Makris Gialos. Diese Gefahren bleiben bei der Wahl eines Küstenwegs getrennt zu berücksichtigen. [@src-nga-pub132-2020-stand2024, Abschn. 20.8, S. 292–293]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-06-plomari",
+      "sections": [
+        {
+          "title": "Plomari",
+          "manuscript": "Plomari liegt an der Südküste Lesbos vor einem durch zwei Wellenbrecher geschützten kleinen Fischereihafen. Ein weißes Schulgebäude nordöstlich des südlichen Wellenbrecherkopfs ist von Osten ein gutes Erkennungsmerkmal, von Westen aber nicht sichtbar. Für den Innenhafen enthält die gelesene NGA-Stelle keine vollständigen Tiefen- und Liegeplatzdaten. Westlich am Kap Agios Fokas steht ein Riff bis 0,5 sm vor; die Quelle verlangt weiten Abstand. [@src-nga-pub132-2020-stand2024, Abschn. 20.5, S. 291–292]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-hnhs-ntm-20261204",
+      "type": "webpage",
+      "title": "Notices to Mariners",
+      "author": [
+        {
+          "literal": "Hellenic Navy Hydrographic Service"
+        }
+      ],
+      "URL": "https://hnhs.gr/en/online-services/notices-to-mariners/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "map": {
+    "bbox": [
+      25.7,
+      38.85,
+      26.7,
+      39.48
+    ],
+    "places": [
+      {
+        "label": "Mytilini",
+        "lat": 39.1,
+        "lon": 26.566666666666666,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "20.7, S.292"
+      },
+      {
+        "label": "Gera",
+        "lat": 39.016666666666666,
+        "lon": 26.55,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "20.6, S.292"
+      },
+      {
+        "label": "Kalloni",
+        "lat": 39.083333333333336,
+        "lon": 26.083333333333332,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "20.4, S.291"
+      },
+      {
+        "label": "Molyvos",
+        "lat": 39.36666666666667,
+        "lon": 26.166666666666668,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "20.8, S.293"
+      },
+      {
+        "label": "Plomari",
+        "lat": 38.983333333333334,
+        "lon": 26.366666666666667,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "20.5, S.291"
+      }
+    ],
+    "labels": [],
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+  },
+  "cover_back": "Lesbos gliedert sich in eine lange äußere Küste und die tief einspringenden Golfe von Gera und Kalloni. Mytilini liegt im Osten, Plomari im Süden, Sigri im Westen und Molyvos im Norden. Die beiden inneren Golfräume werden jeweils durch eigene enge Zugänge erreicht.\n\nGebirgige, teils bewaldete Höhen und olivenbewachsene Hänge umschließen die inneren Becken. An der Westseite schützen Megalonisi und Sedousa die Bucht von Sigri. Vor der Nordostküste liegen zahlreiche kleinere Inseln und Felsen, während Molyvos auf einem klippigen Vorsprung über zwei benachbarten Buchten steht.\n\nKalloni verbindet tiefen inneren Ankerraum mit einer schmalen, stark durchströmten Einfahrt. Gera besitzt einen gewundenen Zugang mit begrenzter Fahrwasserbreite. Offene Reeden wie Skala Eresou und Mithymna reagieren dagegen unmittelbar auf Wind und Dünung; Kabel, Felsen und Wracks bleiben örtliche Grenzen."
+}

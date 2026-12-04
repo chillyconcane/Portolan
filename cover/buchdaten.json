@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-nordaegaeis-lesbos",
+  "source_commit": "fe283cc3e48563961b5d8b6e537f9f31c3a2e29b",
+  "title": "Lesbos",
+  "title_short": "Lesbos",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
