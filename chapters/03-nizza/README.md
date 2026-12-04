@@ -1,23 +1,12 @@
 # Kapitel 3 – Nizza
 
-## Kurzbeschreibung
-
-Port Lympia, Ansteuerung, Fährverkehr.
-
-## Ziel des Kapitels
-
-Nizza so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
+| 3.1 | Nizza: Hafen und Witterung | `revision` |
+| 3.2 | Becken und geregelte Einfahrt | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

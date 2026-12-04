@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-cote-d-azur-antibes-nizza-monaco-und-menton",
+    "branch": "buch/revier-cote-d-azur-antibes-nizza-monaco-und-menton",
+    "sha": "845ec5b474a4101b02dccca7858dc95c2f6dbe01",
+    "library": {
+      "title_short": "Antibes, Nizza, Monaco und Menton",
+      "title": "Antibes, Nizza, Monaco und Menton"
+    },
+    "manuscript_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.60–9.74, gedruckte S. 192–199, PDF-S. 201–208. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

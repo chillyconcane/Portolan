@@ -1,0 +1,91 @@
+{
+  "bbox": [
+    6.95,
+    43.42,
+    7.65,
+    43.9
+  ],
+  "places": [
+    {
+      "label": "Golfe-Juan",
+      "lat": 43.55,
+      "lon": 7.1,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.60, S. 192 / PDF 201"
+    },
+    {
+      "label": "Antibes",
+      "lat": 43.583333333333336,
+      "lon": 7.133333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.64, S. 193 / PDF 202"
+    },
+    {
+      "label": "Nizza",
+      "lat": 43.7,
+      "lon": 7.283333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.67, S. 195 / PDF 204"
+    },
+    {
+      "label": "Villefranche",
+      "lat": 43.7,
+      "lon": 7.316666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.68, S. 196 / PDF 205"
+    },
+    {
+      "label": "Monaco",
+      "lat": 43.733333333333334,
+      "lon": 7.416666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.72, S. 197 / PDF 206"
+    },
+    {
+      "label": "Menton",
+      "lat": 43.78333333333333,
+      "lon": 7.516666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.74, S. 199 / PDF 208"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Golfe-Juan",
+      "lon": 7.1,
+      "lat": 43.55,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Antibes",
+      "lon": 7.133333333333334,
+      "lat": 43.583333333333336,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Nizza",
+      "lon": 7.283333333333333,
+      "lat": 43.7,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Villefranche",
+      "lon": 7.316666666666666,
+      "lat": 43.7,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Monaco",
+      "lon": 7.416666666666667,
+      "lat": 43.733333333333334,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Menton",
+      "lon": 7.516666666666667,
+      "lat": 43.78333333333333,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+}
