@@ -85,40 +85,55 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Cap de Palos und die vorgelagerten Hormigas
       path: chapters/01-cabo-de-palos-und-islas-hormigas/sections/01-ueberblick.md
+    - id: sec-01-02-getrennte-schutzgebietsregelungen
+      title: Getrennte Schutzgebietsregelungen
+      path: chapters/01-cabo-de-palos-und-islas-hormigas/sections/02-getrennte-schutzgebietsregelungen.md
   - id: ch-02-mar-menor-und-san-pedro-del-pinatar
     title: Mar Menor und San Pedro del Pinatar
     path: chapters/02-mar-menor-und-san-pedro-del-pinatar
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: La Manga, Estacio und Mar Menor
       path: chapters/02-mar-menor-und-san-pedro-del-pinatar/sections/01-ueberblick.md
+    - id: sec-02-02-san-pedro-del-pinatar
+      title: San Pedro del Pinatar
+      path: chapters/02-mar-menor-und-san-pedro-del-pinatar/sections/02-san-pedro-del-pinatar.md
   - id: ch-03-torrevieja
     title: Torrevieja
     path: chapters/03-torrevieja
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Torrevieja und die Hafenfunktionen
       path: chapters/03-torrevieja/sections/01-ueberblick.md
+    - id: sec-03-02-cervera-und-guardamar
+      title: Cervera und Guardamar
+      path: chapters/03-torrevieja/sections/02-cervera-und-guardamar.md
   - id: ch-04-santa-pola-und-tabarca
     title: Santa Pola und Tabarca
     path: chapters/04-santa-pola-und-tabarca
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Santa Pola
       path: chapters/04-santa-pola-und-tabarca/sections/01-ueberblick.md
+    - id: sec-04-02-tabarca-und-der-freu
+      title: Tabarca und der Freu
+      path: chapters/04-santa-pola-und-tabarca/sections/02-tabarca-und-der-freu.md
   - id: ch-05-alicante
     title: Alicante
     path: chapters/05-alicante
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: 'Alicante: Bucht und Landmarken'
       path: chapters/05-alicante/sections/01-ueberblick.md
+    - id: sec-05-02-reede-und-winterlicher-wind
+      title: Reede und winterlicher Wind
+      path: chapters/05-alicante/sections/02-reede-und-winterlicher-wind.md
 public:
   show: true
 style:
@@ -142,3 +157,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

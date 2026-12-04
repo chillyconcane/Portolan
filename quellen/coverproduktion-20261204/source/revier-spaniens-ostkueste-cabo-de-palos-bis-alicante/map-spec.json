@@ -1,0 +1,91 @@
+{
+  "bbox": [
+    -0.9,
+    37.5,
+    -0.25,
+    38.48
+  ],
+  "places": [
+    {
+      "label": "Cap de Palos",
+      "lat": 37.63333333333333,
+      "lon": -0.6833333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.3, S. 48 / PDF 58"
+    },
+    {
+      "label": "Estacio",
+      "lat": 37.75,
+      "lon": -0.7166666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.4, S. 49 / PDF 59"
+    },
+    {
+      "label": "Torrevieja",
+      "lat": 37.96666666666667,
+      "lon": -0.6833333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.5, S. 49 / PDF 59"
+    },
+    {
+      "label": "Santa Pola",
+      "lat": 38.18333333333333,
+      "lon": -0.5666666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.6, S. 50 / PDF 60"
+    },
+    {
+      "label": "Tabarca",
+      "lat": 38.166666666666664,
+      "lon": -0.4666666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.6, S. 50 / PDF 60"
+    },
+    {
+      "label": "Alicante",
+      "lat": 38.333333333333336,
+      "lon": -0.48333333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.8, S. 50 / PDF 60"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Cap de Palos",
+      "lon": -0.6833333333333333,
+      "lat": 37.63333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Estacio",
+      "lon": -0.7166666666666667,
+      "lat": 37.75,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Torrevieja",
+      "lon": -0.6833333333333333,
+      "lat": 37.96666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Santa Pola",
+      "lon": -0.5666666666666667,
+      "lat": 38.18333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Tabarca",
+      "lon": -0.4666666666666667,
+      "lat": 38.166666666666664,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Alicante",
+      "lon": -0.48333333333333334,
+      "lat": 38.333333333333336,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+}

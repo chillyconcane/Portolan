@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-spaniens-ostkueste-cabo-de-palos-bis-alicante",
+  "source_commit": "559bd4ed3aa0bab052a2ac4201ca08cd51630c1d",
+  "title": "Cabo de Palos bis Alicante",
+  "title_short": "Cabo de Palos bis Alicante",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

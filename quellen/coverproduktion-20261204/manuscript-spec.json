@@ -1,0 +1,207 @@
+{
+  "branch": "buch/revier-spaniens-ostkueste-cabo-de-palos-bis-alicante",
+  "source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 3.3–3.8, gedruckte S. 48–52, PDF-S. 58–62. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-cabo-de-palos-und-islas-hormigas",
+      "sections": [
+        {
+          "title": "Cap de Palos und die vorgelagerten Hormigas",
+          "manuscript": "Das Kap bildet das Ende einer schmal angebundenen Halbinsel mit felsigem Ufersaum. Das hohe Feuer ist die Hauptlandmarke. Die Hormigas ziehen als Kette aus Inselchen und Untiefen nordöstlich hinaus; Bajo de Fuera besitzt nach NGA 3,8 m. Östlich liegt ein Verkehrstrennungssystem mit Küstenverkehrszone. Im Kabelraum südöstlich des Kaps besteht nach Quelle Anker- und Fischereiverbot. Die 1993 fehlend gemeldete Messboje wird nicht als heutiger Zustand ausgegeben. [@src-nga-pub131-2025, Abschn. 3.3, S. 48–49]"
+        },
+        {
+          "title": "Getrennte Schutzgebietsregelungen",
+          "manuscript": "Die Verwaltung Murcias führt im Abrufstand 04.12.2026 ein Genehmigungsverfahren für Freizeitfahrzeuge in den inneren Gewässern der regulierten beziehungsweise beschränkten Nutzungszonen von Cabo de Palos–Islas Hormigas. Es betrifft reservierbare Liegepunkte und Zeitintervalle. Die äußeren Schutzgewässer unterliegen einer eigenen staatlichen Regelung. Eine pauschale NGA-Aussage zu Reservaten ist deshalb nicht als für sämtliche Zonen gleichlautende heutige Erlaubnis oder Sperre zu lesen. [@src-carm-palos-west]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-mar-menor-und-san-pedro-del-pinatar",
+      "sections": [
+        {
+          "title": "La Manga, Estacio und Mar Menor",
+          "manuscript": "Der Mar Menor liegt hinter der langen Küstenbarriere nordnordwestlich des Kaps. Die NGA beschreibt mehrere kleine Yachthäfen in der Lagune und die große Marina westlich Punta del Estacio am Hauptzugang. Vor der Außenküste liegt die hohe, steilseitige Isla Grosa. Nordöstlich El Farallón liegt La Laja mit 1,3 m. Cabezo Gordo im Hinterland kann aus Nordost, besonders im Dunst, mit Isla Grosa verwechselt werden. [@src-nga-pub131-2025, Abschn. 3.4, S. 49]"
+        },
+        {
+          "title": "San Pedro del Pinatar",
+          "manuscript": "San Pedro besitzt einen durch zwei Wellenbrecher geschützten Handels- und Fischereihafen. Östlich und südöstlich sind künstliche Fischhabitate verzeichnet. Nördlich folgen der Kleinfahrzeughafen bei Torre de la Horadada und die Marina westlich Cap Roigs. Die NGA liefert für die innere Lagunenfahrt und bewegliche Brücken keine vollständige Anleitung; Einfahrts- und Brückenbedingungen dürfen aus der bloßen Beschreibung des Estacio-Zugangs nicht ergänzt werden. [@src-nga-pub131-2025, Abschn. 3.4, S. 49]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-torrevieja",
+      "sections": [
+        {
+          "title": "Torrevieja und die Hafenfunktionen",
+          "manuscript": "Torrevieja liegt nördlich Punta Primas hinter Wellenbrechern. Die NGA beschreibt Handelskais und eine große Marina im nördlichen Hafenteil. Die Kaitiefen sind vom Fahrwasser und von Gastliegeplätzen zu unterscheiden; die Vorlage enthält zudem unterschiedliche Angaben für maximale Hafen- und Kaitiefen. Eine weiter seewärts gelegene Gefahrgutreede ist kein allgemeiner Yachtankerplatz. [@src-nga-pub131-2025, Abschn. 3.5, S. 49–50]"
+        },
+        {
+          "title": "Cervera und Guardamar",
+          "manuscript": "Cap Cervera ist niedrig und trägt eine Turmruine. Guardamar steht weiter nördlich am Fuß eines mit Kastellruinen gekrönten Hügels. Östlich liegt eine Hindernisfläche mit Fischereiverbot. Die dunkle, zerklüftete Sierra de Callosa bildet die entfernte Landmarke. Der Übergang zur flachen Bucht von Santa Pola besitzt keine durchgehende Freihaltungsgarantie, auch wenn die Küste aus der Ferne niedrig und offen erscheint. [@src-nga-pub131-2025, Abschn. 3.5–3.6, S. 50]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-santa-pola-und-tabarca",
+      "sections": [
+        {
+          "title": "Santa Pola",
+          "manuscript": "Die Bucht besitzt küstennahe Tiefen unter 9 m bis weit hinaus und mehrere künstliche Fischhabitate. Die NGA verlangt Ortskenntnis. Tamarit im Nordwesten wird auf 5 bis 6 m über Seegras beschrieben. Santa Polas Hafen liegt am Nordufer, außen nennt die Quelle 6 bis 7 m südlich der Einfahrt und 12 bis 14 m weiter südöstlich. Eine markierte Wrackstelle liegt vor dem Wellenbrecher. Diese Räume sind von den An- und Abfahrtsflächen der örtlichen Schifffahrt zu trennen. [@src-nga-pub131-2025, Abschn. 3.6, S. 50]"
+        },
+        {
+          "title": "Tabarca und der Freu",
+          "manuscript": "Tabarca ist niedrig und eben; Nord- und Südseite sind felsengesäumt. Bajo del Oeste besitzt 4,2 m, Bajo de la Nao weiter östlich 3,7 m. Die NGA rät tiefgehenden und nicht ortskundigen Fahrzeugen vom Freu zwischen Insel und Festland ab. Eine Wasserleitung kreuzt ihn mit Anker- und Fischereiverbot. Das spanische Ministerium beschreibt Mooringbojen nur in dafür zugelassenen Zonen und getrennte Bojen für autorisierte Tauchboote. Die Reservatsgrenzen bleiben vom nautisch tief erscheinenden Wasser zu unterscheiden. [@src-tabarca-west] [@src-nga-pub131-2025, Abschn. 3.6, S. 50]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-alicante",
+      "sections": [
+        {
+          "title": "Alicante: Bucht und Landmarken",
+          "manuscript": "Alicante liegt im Nordwesten der Bucht zwischen Santa Pola und Cap de les Hortes. Santa Bárbara auf dem steilen Stadthügel ist die Nahlandmarke; Fontcalent und Jijona prägen das Hinterland. Die NGA unterscheidet Nord- und Südhafen sowie inneren und äußeren Teil des Nordhafens. Die Marina liegt an dessen nördlicher Innenseite. Albufereta nordöstlich ist ein eigener Yachthafen. [@src-nga-pub131-2025, Abschn. 3.7–3.8, S. 50–52]"
+        },
+        {
+          "title": "Reede und winterlicher Wind",
+          "manuscript": "Die NGA nennt vor dem äußeren Wellenbrecher 16 m über gut haltendem Grund. Im Winter können Fahrzeuge bei starkem Nordwestwind vertreiben, wenn sie zu weit draußen liegen. Küstenleitungen, Tanker- und Fähranlagen sind von diesem Liegeraum auszusparen. Die Tiefen und Lotsenverfahren der Ausgabe Juli 2025 belegen den damaligen Betrieb; sie ersetzen keine aktuelle Zuweisung für eine bestimmte Marina oder einen kommerziellen Kai. [@src-nga-pub131-2025, Abschn. 3.8, S. 51–52]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-carm-palos-west",
+      "type": "webpage",
+      "title": "Autorización de fondeo de embarcaciones recreativas en reservas marinas de interés pesquero",
+      "author": [
+        {
+          "literal": "Comunidad Autónoma de la Región de Murcia"
+        }
+      ],
+      "URL": "https://sede.carm.es/web/pagina?IDCONTENIDO=3562&IDTIPO=240&RASTRO=c%24m40293",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    },
+    {
+      "id": "src-tabarca-west",
+      "type": "webpage",
+      "title": "Reserva Marina Isla de Tabarca – Características",
+      "author": [
+        {
+          "literal": "Ministerio de Agricultura, Pesca y Alimentación"
+        }
+      ],
+      "URL": "https://www.mapa.gob.es/es/pesca/temas/proteccion-recursos-pesqueros/reservas-marinas-de-espana/isla-de-tabarca/caracteristicas",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    }
+  ],
+  "map": {
+    "bbox": [
+      -0.9,
+      37.5,
+      -0.25,
+      38.48
+    ],
+    "places": [
+      {
+        "label": "Cap de Palos",
+        "lat": 37.63333333333333,
+        "lon": -0.6833333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "3.3, S. 48 / PDF 58"
+      },
+      {
+        "label": "Estacio",
+        "lat": 37.75,
+        "lon": -0.7166666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "3.4, S. 49 / PDF 59"
+      },
+      {
+        "label": "Torrevieja",
+        "lat": 37.96666666666667,
+        "lon": -0.6833333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "3.5, S. 49 / PDF 59"
+      },
+      {
+        "label": "Santa Pola",
+        "lat": 38.18333333333333,
+        "lon": -0.5666666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "3.6, S. 50 / PDF 60"
+      },
+      {
+        "label": "Tabarca",
+        "lat": 38.166666666666664,
+        "lon": -0.4666666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "3.6, S. 50 / PDF 60"
+      },
+      {
+        "label": "Alicante",
+        "lat": 38.333333333333336,
+        "lon": -0.48333333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "3.8, S. 50 / PDF 60"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Cap de Palos",
+        "lon": -0.6833333333333333,
+        "lat": 37.63333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Estacio",
+        "lon": -0.7166666666666667,
+        "lat": 37.75,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Torrevieja",
+        "lon": -0.6833333333333333,
+        "lat": 37.96666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Santa Pola",
+        "lon": -0.5666666666666667,
+        "lat": 38.18333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Tabarca",
+        "lon": -0.4666666666666667,
+        "lat": 38.166666666666664,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Alicante",
+        "lon": -0.48333333333333334,
+        "lat": 38.333333333333336,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+  },
+  "cover_back": "Cap de Palos und die vorgelagerten Hormigas markieren den südlichen Beginn dieses Küstenraums. Hinter La Manga liegt der Mar Menor, nördlich folgen San Pedro und Torrevieja. Santa Pola, Tabarca und Alicante verbinden anschließend niedrige Buchten, markante Kaps und ausgedehnte Hafenanlagen.\n\nFelsige Inselketten und Untiefen begleiten die offenen Zufahrten, während die Lagune hinter einer langen Küstenbarriere liegt. Tabarca ist niedrig und von Felsen umgeben. Handels- und Fährflächen sind in Torrevieja und Alicante von den Marinas und kleineren Freizeitbecken zu unterscheiden.\n\nAußenliegen bleibt von Wind und Grund abhängig. Die Freus und Inselpassagen verlangen Ortskenntnis; Kabel und Leitungen begrenzen das Ankern. Bei Palos und Tabarca kommen eigene Reservatszonen und Genehmigungs- beziehungsweise Bojenregelungen hinzu, die nicht aus einer nautisch brauchbaren Tiefe abgeleitet werden können."
+}
