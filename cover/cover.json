@@ -1,0 +1,13 @@
+{
+  "book_branch": "buch/revier-aegypten-und-levante-grundlagen",
+  "source_commit": "5556e20d3131add5e24b6872e38b564659a750ee",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "reference_image_id": "ref-img-cover-aegypten-und-levante-reviergrundlagen-port",
+  "status": "draft",
+  "image_approved": false,
+  "print_ready": false,
+  "spine_width": "illustrative_only"
+}
