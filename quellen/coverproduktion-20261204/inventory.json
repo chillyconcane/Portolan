@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-marokko-und-algerien-von-tenes-bis-algier",
+    "branch": "buch/revier-marokko-und-algerien-von-tenes-bis-algier",
+    "sha": "caed3790280f66a36936ac079ab89854dd9bf7d3",
+    "library": {
+      "title_short": "Von Ténès bis Algier",
+      "title": "Von Ténès bis Algier"
+    },
+    "manuscript_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.18–6.26, gedruckte S. 117–122, PDF-S. 126–131. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

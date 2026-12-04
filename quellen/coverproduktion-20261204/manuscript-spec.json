@@ -1,0 +1,160 @@
+{
+  "branch": "buch/revier-marokko-und-algerien-von-tenes-bis-algier",
+  "source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.18–6.26, gedruckte S. 117–122, PDF-S. 126–131. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-tenes",
+      "sections": [
+        {
+          "title": "Ténès und der abgesetzte Wellenbrecher",
+          "manuscript": "Ténès besitzt einen abgesetzten Schutzdamm und kann von beiden Enden angelaufen werden. Die NGA bevorzugt die westliche Einfahrt; die östliche eignet sich nur für kleine Fahrzeuge. Sie nennt 6 bis 7 m an den Kais und schwierige Manövrierverhältnisse für größere Schiffe. Stadt und auffälliger Getreidesilo bestimmen das Ansteuerungsbild. Wracks liegen nahe der Hafenzufahrt. Die heutige Einlaufweisung hat Vorrang vor den datierten Tiefgangs- und Lotsenangaben. [@src-nga-pub131-2025, Abschn. 6.18, S. 117]"
+        },
+        {
+          "title": "Reede und Cap Ténès",
+          "manuscript": "Im Sommer nennt die NGA 14 bis 16 m über gut haltendem Sand nördlich bis nordnordwestlich der Stadt. Die Reede bleibt gegen West bis Nord ausgesetzt; See bricht in erheblichem Abstand vor der Küste. Cap Ténès erscheint je nach Richtung als hoher, gerundeter Rücken mit scharfem Gipfel oder aus Norden flacher als tatsächlich. Östlich bietet Terarenia örtlichen Westwindschutz auf 8 bis 12 m für ortskundige Fahrzeuge. Beni Haoua und weitere kleine Buchten sind ebenfalls nur bedingt nutzbare Küstenreeden. [@src-nga-pub131-2025, Abschn. 6.18–6.20, S. 117–118]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-cherchell-und-tipasa",
+      "sections": [
+        {
+          "title": "Cherchell und seine exponierte Reede",
+          "manuscript": "Cherchell liegt zwischen Îlot Joinville und Festland. Die NGA nennt nur 24 m Fahrwasserbreite und 3,5 bis 4,2 m an den Kais. Der graue konische Feuerturm auf Joinville hebt sich vor Himmel beziehungsweise Vegetation ab. Die Außenreede ist vollständig offen; selbst mäßige Brisen heben schwere See. Auf 14 m liegt Sand, doch zahlreiche Felsstellen verlangen Grundprüfung. Im Winter nennt die Quelle größere Entfernung und Bereitschaft, bei ersten Schlechtwetterzeichen auszulaufen. [@src-nga-pub131-2025, Abschn. 6.21, S. 118]"
+        },
+        {
+          "title": "Chenoua und Tipasa",
+          "manuscript": "Östlich Cherchells liegen Écueil du Sphinx mit 1,8 m und der von unreinem Grund umgebene Berinshel. Djebel Chenoua ist die große Landmarke. Seine Buchten bieten nur örtlichen West- beziehungsweise Nordwestschutz; Sand wechselt mit Fels. Vor Tipasa liegen Banc des Romains mit 8 bis 18 m und die Sidi-Saïd-Inselchen. Die NGA nennt für kleine Fahrzeuge 12 bis 14 m südlich der Bank, für große 20 bis 30 m nördlich davon. Die Lage zur Bank gehört zur Ankerbeschreibung und darf nicht entfallen. [@src-nga-pub131-2025, Abschn. 6.22–6.23, S. 118–119]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-sidi-fredj",
+      "sections": [
+        {
+          "title": "Sidi Fredj und die Nachbarhäfen",
+          "manuscript": "Cap Sidi Ferruch, heute Sidi Fredj, bildet eine kleine, von Inselchen gesäumte Halbinsel mit Kleinfahrzeughafen an der Nordostseite. Die NGA nennt südwestlich des äußeren Felsens 18 m zum Ankern. Ras Acrata ist felsengesäumt; nahebei liegen weitere kleine Häfen und Aïn Benian. Vor Cap Caxine liegt eine Messboje, nördlich davon ein Wrack. Die äußeren Tiefen und markanten Kaps sind von den separaten, teils flachen Einfahrten zu unterscheiden. [@src-nga-pub131-2025, Abschn. 6.23–6.24, S. 119]"
+        },
+        {
+          "title": "Pointe Pescade und Windstrom",
+          "manuscript": "Pointe Pescade ist doppelt ausgeprägt, mit fast uferverbundenem westlichen Inselchen und zwei östlichen Inselchen. Unter ihrem Lee nennt die NGA Westwindschutz für kleine ortskundige Fahrzeuge. Nordwestwind kann vor der Küste zwischen Mazafran und Sidi Fredj kräftige Strömungen erzeugen. Die Buchten liegen im Übergang zur großen Bucht von Algier und bieten daher keine aus dem Kartenumriss ableitbare allseitige Sicherheit. [@src-nga-pub131-2025, Abschn. 6.1, 6.24, S. 105, 119–120]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-algier",
+      "sections": [
+        {
+          "title": "Bucht und Hafenbecken",
+          "manuscript": "Die Bucht von Algier öffnet sich zwischen Pointe Pescade und Cap Matifou. Die hohen westlichen Landmassen und das niedrige östliche Kap können aus der Ferne wie Inseln erscheinen. Der Hafen liegt an der Westseite und umfasst Vieux Port, Mustapha und den zwischen beiden erreichbaren Agha-Hafen. Handel und Marine teilen den großen Anlagenraum. Die NGA nennt für Nord- und Südzufahrt unterschiedliche Breiten und Tiefen; diese sind kein beliebig austauschbarer Yachtzugang. [@src-nga-pub131-2025, Abschn. 6.25–6.26, S. 120]"
+        },
+        {
+          "title": "Wasserstand, Reeden und Verkehr",
+          "manuscript": "Westwind hebt und Ostwind senkt den Wasserstand; die NGA nennt bis 0,9 m Unterschied. Auslaufende Schiffe haben im beschriebenen Verfahren Vorrang; im Zufahrtskanal besteht Ankerverbot. Vier Reeden unterscheiden normale Fracht, Gefahrgut, kleine Fahrzeuge mit Genehmigung und den Bereich bei Matifou. Kabel, Wracks und ein gefährliches Wrack im südlichen Zufahrtsraum sind ausgespart. Der heutige Betreiber bestätigt den großen kommerziellen Hafencharakter, aber keine allgemeine Zulassung von Gastliegeplätzen. [@src-alger-west] [@src-nga-pub131-2025, Abschn. 6.26, S. 120–122]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-alger-west",
+      "type": "webpage",
+      "title": "Port d’Alger – Présentation",
+      "author": [
+        {
+          "literal": "Entreprise Portuaire d’Alger"
+        }
+      ],
+      "URL": "https://www.portalger.dz/about",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    }
+  ],
+  "map": {
+    "bbox": [
+      1.15,
+      36.4,
+      3.35,
+      36.98
+    ],
+    "places": [
+      {
+        "label": "Ténès",
+        "lat": 36.53333333333333,
+        "lon": 1.3166666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "6.18, S. 117 / PDF 126"
+      },
+      {
+        "label": "Cherchell",
+        "lat": 36.61666666666667,
+        "lon": 2.183333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "6.21, S. 118 / PDF 127"
+      },
+      {
+        "label": "Tipasa",
+        "lat": 36.6,
+        "lon": 2.45,
+        "source": "src-nga-pub131-2025",
+        "locator": "6.23, S. 119 / PDF 128"
+      },
+      {
+        "label": "Sidi Fredj",
+        "lat": 36.766666666666666,
+        "lon": 2.85,
+        "source": "src-nga-pub131-2025",
+        "locator": "6.24, S. 119 / PDF 128"
+      },
+      {
+        "label": "Algier",
+        "lat": 36.766666666666666,
+        "lon": 3.066666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "6.26, S. 120 / PDF 129"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Ténès",
+        "lon": 1.3166666666666667,
+        "lat": 36.53333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Cherchell",
+        "lon": 2.183333333333333,
+        "lat": 36.61666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Tipasa",
+        "lon": 2.45,
+        "lat": 36.6,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Sidi Fredj",
+        "lon": 2.85,
+        "lat": 36.766666666666666,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Algier",
+        "lon": 3.066666666666667,
+        "lat": 36.766666666666666,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+  },
+  "cover_back": "Zwischen Ténès und Algier wechseln hohe Vorsprünge, kleine Buchten und offene Reeden. Cherchell und Tipasa liegen unter dem Chenoua-Massiv, Sidi Fredj auf einer kleinen Halbinsel. Östlich öffnet sich die große Bucht von Algier zwischen Pointe Pescade und Cap Matifou.\n\nDie kleinen Fischerei- und Freizeitbereiche unterscheiden sich von den engen Hafenpassagen Cherchells und den ausgedehnten Handels- und Marinebecken Algiers. Vor der Küste liegen Felsinseln, flache Bänke und Wracks. Markante Berge und Türme helfen bei der Zuordnung, bestimmen jedoch keinen freien Zufahrtskorridor.\n\nViele Außenplätze schützen nur gegen einzelne Windrichtungen. Cherchells Reede reagiert bereits auf mäßige Brisen mit schwerer See; bei Ténès brechen Wellen weit vor der Küste. Algier besitzt dagegen geregelte Zufahrten und getrennte Reeden, deren Nutzung vom jeweiligen Verkehr und Hafenzweck abhängt."
+}

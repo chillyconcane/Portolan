@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-marokko-und-algerien-von-tenes-bis-algier",
+  "source_commit": "caed3790280f66a36936ac079ab89854dd9bf7d3",
+  "title": "Von Ténès bis Algier",
+  "title_short": "Von Ténès bis Algier",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

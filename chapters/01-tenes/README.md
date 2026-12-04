@@ -1,23 +1,12 @@
 # Kapitel 1 – Ténès
 
-## Kurzbeschreibung
-
-Hafen Ténès und die Küste bis Cap Ténès.
-
-## Ziel des Kapitels
-
-Ténès so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
+| 1.1 | Ténès und der abgesetzte Wellenbrecher | `revision` |
+| 1.2 | Reede und Cap Ténès | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
