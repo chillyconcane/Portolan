@@ -1,28 +1,27 @@
 ---
 id: sec-02-01-ueberblick
 number: '2.1'
-title: Überblick
-status: planned
+title: Ksar es-Seghir und die Zwischenküste
+status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
-
-# 2.1 Überblick
+# 2.1 Ksar es-Seghir und die Zwischenküste
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Quellenbasierte Revierbeschreibung.
 
 ## Kurzbeschreibung
 
-Der Containerhafen Tanger Med mit seinen Sperrzonen, die Küste bis Punta Cires.
+Ksar es-Seghir und die Zwischenküste nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 1.14–1.23, gedruckte S. 16–23, PDF-S. 26–33. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Die Küste östlich Malabatas ist durch steile Kaps und Buchten gegliedert. Für Cala Grande nennt die NGA vorübergehendes Ankern auf 16 bis 18 m, zugleich starken Tidenstrom und fehlenden Schutz gegen ablandigen Wind. Punta de Alcazar bei Ksar es-Seghir ist hoch und felsengesäumt. Die offene Küstenreede ist von den geregelten Reeden des Großhafens Tanger Med zu unterscheiden. [@src-nga-pub131-2025, Abschn. 1.18, S. 19]

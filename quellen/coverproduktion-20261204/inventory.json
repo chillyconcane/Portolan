@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-marokko-und-algerien-strasse-von-gibraltar-suedseite",
+    "branch": "buch/revier-marokko-und-algerien-strasse-von-gibraltar-suedseite",
+    "sha": "e84fbbf2f3e36d89b008f0166586b5f036b258c3",
+    "library": {
+      "title_short": "Straße von Gibraltar, Südseite",
+      "title": "Straße von Gibraltar, Südseite"
+    },
+    "manuscript_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 1.14–1.23, gedruckte S. 16–23, PDF-S. 26–33. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

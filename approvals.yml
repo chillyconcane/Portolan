@@ -1,1 +1,50 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:14+00:00'
+  by: chillyconcane
+  commit: e84fbbf2f3e36d89b008f0166586b5f036b258c3
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-01-02-tanger-bucht-und-hafen
+  action: granted
+  at: '2026-12-04T21:37:14+00:00'
+  by: chillyconcane
+  commit: e84fbbf2f3e36d89b008f0166586b5f036b258c3
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-01-03-stadthafen-und-quellenstand
+  action: granted
+  at: '2026-12-04T21:37:14+00:00'
+  by: chillyconcane
+  commit: e84fbbf2f3e36d89b008f0166586b5f036b258c3
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:14+00:00'
+  by: chillyconcane
+  commit: e84fbbf2f3e36d89b008f0166586b5f036b258c3
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-02-tanger-med-und-die-oestlichen-kaps
+  action: granted
+  at: '2026-12-04T21:37:14+00:00'
+  by: chillyconcane
+  commit: e84fbbf2f3e36d89b008f0166586b5f036b258c3
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:14+00:00'
+  by: chillyconcane
+  commit: e84fbbf2f3e36d89b008f0166586b5f036b258c3
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-02-hafen-und-reeden
+  action: granted
+  at: '2026-12-04T21:37:14+00:00'
+  by: chillyconcane
+  commit: e84fbbf2f3e36d89b008f0166586b5f036b258c3
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'

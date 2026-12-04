@@ -1,0 +1,84 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Cap Spartel",
+      "point": {
+        "lat": 35.78333333333333,
+        "lon": -5.933333333333334
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "1.15, S. 16 / PDF 26"
+    },
+    {
+      "label": "Malabata",
+      "point": {
+        "lat": 35.81666666666667,
+        "lon": -5.75
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "1.16, S. 16 / PDF 26"
+    },
+    {
+      "label": "Tanger",
+      "point": {
+        "lat": 35.78333333333333,
+        "lon": -5.816666666666666
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "1.17, S. 17 / PDF 27"
+    },
+    {
+      "label": "Ksar es-Seghir",
+      "point": {
+        "lat": 35.85,
+        "lon": -5.566666666666666
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "1.18, S. 19 / PDF 29"
+    },
+    {
+      "label": "Tanger Med",
+      "point": {
+        "lat": 35.9,
+        "lon": -5.5
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "1.19, S. 19 / PDF 29"
+    },
+    {
+      "label": "Ceuta",
+      "point": {
+        "lat": 35.9,
+        "lon": -5.316666666666666
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "1.23, S. 22 / PDF 32"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+  "sources": [
+    {
+      "id": "src-tanger-chart-west",
+      "type": "webpage",
+      "title": "Tangier City Port Marine Chart",
+      "author": [
+        {
+          "literal": "Tanger City Port"
+        }
+      ],
+      "URL": "https://www.tangerport.com/wp-content/uploads/2025/02/TANGIER-CITY-PORT-MARINE-CHART.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Hafenkarte, Veröffentlichungspfad Februar 2025; Abruf 04.12.2026."
+    }
+  ],
+  "primary_nautical_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 1.14–1.23, gedruckte S. 16–23, PDF-S. 26–33. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln."
+}
