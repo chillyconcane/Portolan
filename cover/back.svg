@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="432pt" height="648pt" viewBox="0 0 432 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T22:34:00.881894</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.7+dfsg1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648
+L 432 648
+L 432 0
+L 0 0
+z
+" style="fill: #f6f7fc"/>
+  </g>
+  <g id="line2d_1">
+   <path d="M 38.88 590.328
+L 39.864304 590.096323
+L 40.848608 589.866111
+L 41.832911 589.63882
+L 42.817215 589.415885
+L 43.801519 589.198717
+L 44.785823 588.988689
+L 45.770127 588.787129
+L 46.75443 588.59531
+L 47.738734 588.414446
+L 48.723038 588.24568
+L 49.707342 588.090079
+L 50.691646 587.948627
+L 51.675949 587.822218
+L 52.660253 587.711651
+L 53.644557 587.617626
+L 54.628861 587.540737
+L 55.613165 587.48147
+L 56.597468 587.440199
+L 57.581772 587.417186
+L 58.566076 587.412576
+L 59.55038 587.426399
+L 60.534684 587.458566
+L 61.518987 587.508875
+L 62.503291 587.577007
+L 63.487595 587.662532
+L 64.471899 587.764908
+L 65.456203 587.88349
+L 66.440506 588.017526
+L 67.42481 588.16617
+L 68.409114 588.328482
+L 69.393418 588.503435
+L 70.377722 588.689924
+L 71.362025 588.886769
+L 72.346329 589.092727
+L 73.330633 589.306494
+L 74.314937 589.526719
+L 75.299241 589.75201
+L 76.283544 589.980943
+L 77.267848 590.21207
+L 78.252152 590.44393
+L 79.236456 590.675057
+L 80.220759 590.90399
+L 81.205063 591.129281
+L 82.189367 591.349506
+L 83.173671 591.563273
+L 84.157975 591.769231
+L 85.142278 591.966076
+L 86.126582 592.152565
+L 87.110886 592.327518
+L 88.09519 592.48983
+L 89.079494 592.638474
+L 90.063797 592.77251
+L 91.048101 592.891092
+L 92.032405 592.993468
+L 93.016709 593.078993
+L 94.001013 593.147125
+L 94.985316 593.197434
+L 95.96962 593.229601
+L 96.953924 593.243424
+L 97.938228 593.238814
+L 98.922532 593.215801
+L 99.906835 593.17453
+L 100.891139 593.115263
+L 101.875443 593.038374
+L 102.859747 592.944349
+L 103.844051 592.833782
+L 104.828354 592.707373
+L 105.812658 592.565921
+L 106.796962 592.41032
+L 107.781266 592.241554
+L 108.76557 592.06069
+L 109.749873 591.868871
+L 110.734177 591.667311
+L 111.718481 591.457283
+L 112.702785 591.240115
+L 113.687089 591.01718
+L 114.671392 590.789889
+L 115.655696 590.559677
+L 116.64 590.328
+" style="fill: none; stroke: #2449b5; stroke-width: 0.9; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_2">
+   <path d="M 38.88 596.808
+L 39.864304 596.576323
+L 40.848608 596.346111
+L 41.832911 596.11882
+L 42.817215 595.895885
+L 43.801519 595.678717
+L 44.785823 595.468689
+L 45.770127 595.267129
+L 46.75443 595.07531
+L 47.738734 594.894446
+L 48.723038 594.72568
+L 49.707342 594.570079
+L 50.691646 594.428627
+L 51.675949 594.302218
+L 52.660253 594.191651
+L 53.644557 594.097626
+L 54.628861 594.020737
+L 55.613165 593.96147
+L 56.597468 593.920199
+L 57.581772 593.897186
+L 58.566076 593.892576
+L 59.55038 593.906399
+L 60.534684 593.938566
+L 61.518987 593.988875
+L 62.503291 594.057007
+L 63.487595 594.142532
+L 64.471899 594.244908
+L 65.456203 594.36349
+L 66.440506 594.497526
+L 67.42481 594.64617
+L 68.409114 594.808482
+L 69.393418 594.983435
+L 70.377722 595.169924
+L 71.362025 595.366769
+L 72.346329 595.572727
+L 73.330633 595.786494
+L 74.314937 596.006719
+L 75.299241 596.23201
+L 76.283544 596.460943
+L 77.267848 596.69207
+L 78.252152 596.92393
+L 79.236456 597.155057
+L 80.220759 597.38399
+L 81.205063 597.609281
+L 82.189367 597.829506
+L 83.173671 598.043273
+L 84.157975 598.249231
+L 85.142278 598.446076
+L 86.126582 598.632565
+L 87.110886 598.807518
+L 88.09519 598.96983
+L 89.079494 599.118474
+L 90.063797 599.25251
+L 91.048101 599.371092
+L 92.032405 599.473468
+L 93.016709 599.558993
+L 94.001013 599.627125
+L 94.985316 599.677434
+L 95.96962 599.709601
+L 96.953924 599.723424
+L 97.938228 599.718814
+L 98.922532 599.695801
+L 99.906835 599.65453
+L 100.891139 599.595263
+L 101.875443 599.518374
+L 102.859747 599.424349
+L 103.844051 599.313782
+L 104.828354 599.187373
+L 105.812658 599.045921
+L 106.796962 598.89032
+L 107.781266 598.721554
+L 108.76557 598.54069
+L 109.749873 598.348871
+L 110.734177 598.147311
+L 111.718481 597.937283
+L 112.702785 597.720115
+L 113.687089 597.49718
+L 114.671392 597.269889
+L 115.655696 597.039677
+L 116.64 596.808
+" style="fill: none; stroke: #2449b5; stroke-width: 0.9; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_3">
+   <path d="M 38.88 607.176
+L 51.84 607.176
+" style="fill: none; stroke: #b22e62; stroke-width: 1.1; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_4">
+   <path d="M 341.28 607.176
+L 393.12 607.176
+" style="fill: none; stroke: #b22e62; stroke-linecap: square"/>
+  </g>
+  <g id="text_1">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="337.318594" transform="rotate(-0 38.88 337.318594)">Latiums Küste führt von Civitavecchia über Santa Marinella und Santa Severa</text>
+  </g>
+  <g id="text_2">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="348.318594" transform="rotate(-0 38.88 348.318594)">zu den beiden Tibermündungen und weiter nach Anzio und Nettuno. Niedrige</text>
+  </g>
+  <g id="text_3">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="359.318594" transform="rotate(-0 38.88 359.318594)">Sandufer, Flusslandschaften und einzelne Felsvorsprünge verbinden große</text>
+  </g>
+  <g id="text_4">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="370.318594" transform="rotate(-0 38.88 370.318594)">Hafenanlagen mit kleineren Fischerei- und Yachthäfen entlang der offenen</text>
+  </g>
+  <g id="text_5">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="381.318594" transform="rotate(-0 38.88 381.318594)">Festlandküste.</text>
+  </g>
+  <g id="text_6">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="401.390594" transform="rotate(-0 38.88 401.390594)">Civitavecchias historische Hafenräume besitzen eine neue südliche Zufahrt</text>
+  </g>
+  <g id="text_7">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="412.390594" transform="rotate(-0 38.88 412.390594)">neben dem großen Handels- und Fährhafen. Südlich liegen offene Reeden vor</text>
+  </g>
+  <g id="text_8">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="423.390594" transform="rotate(-0 38.88 423.390594)">Burgen und Küstenorten. Der Tiber erzeugt vor Fiumicino kräftige,</text>
+  </g>
+  <g id="text_9">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="434.390594" transform="rotate(-0 38.88 434.390594)">veränderliche Strömungen; Offshoreterminals und Leitungen begrenzen die</text>
+  </g>
+  <g id="text_10">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="445.390594" transform="rotate(-0 38.88 445.390594)">für andere Fahrzeuge verfügbaren Wasserflächen.</text>
+  </g>
+  <g id="text_11">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="465.462594" transform="rotate(-0 38.88 465.462594)">Anzios flache Einfahrt und die benachbarte Yachtmarina Nettunos sind</text>
+  </g>
+  <g id="text_12">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="476.462594" transform="rotate(-0 38.88 476.462594)">getrennte Anlagen. Versandung, Dünung und Windstau beeinflussen</text>
+  </g>
+  <g id="text_13">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="487.462594" transform="rotate(-0 38.88 487.462594)">besonders kleine Hafenräume. Wracks, Küstenkabel und</text>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="498.462594" transform="rotate(-0 38.88 498.462594)">Schutzgebietsflächen ergänzen die natürlichen Gefahren, die entlang der</text>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="509.462594" transform="rotate(-0 38.88 509.462594)">niedrigen Strände von außen häufig weniger deutlich sichtbar sind als an</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="520.462594" transform="rotate(-0 38.88 520.462594)">hohen Felsküsten.</text>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="540.534594" transform="rotate(-0 38.88 540.534594)">Die Informationen werden aus nautischen Publikationen, amtlichen Angaben</text>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="551.534594" transform="rotate(-0 38.88 551.534594)">und ergänzenden Recherchen zusammengestellt. Quellen und ihr Stand</text>
+  </g>
+  <g id="text_19">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="562.534594" transform="rotate(-0 38.88 562.534594)">werden dokumentiert; offene Fragen bleiben kenntlich.</text>
+  </g>
+  <g id="text_20">
+   <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2449b5" x="38.88" y="620.136" transform="rotate(-0 38.88 620.136)">REVIERFÜHRER MITTELMEER</text>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 12px; font-family: 'DejaVu Serif'; text-anchor: end; fill: #2449b5" x="393.12" y="620.136" transform="rotate(-0 393.12 620.136)">Portolan</text>
+  </g>
+ </g>
+</svg>

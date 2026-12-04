@@ -85,15 +85,18 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Handelshafen und neue südliche Zufahrt
       path: chapters/01-civitavecchia-und-riva-di-traiano/sections/01-ueberblick.md
+    - id: sec-01-02-riva-di-traiano
+      title: Riva di Traiano
+      path: chapters/01-civitavecchia-und-riva-di-traiano/sections/02-riva-di-traiano.md
   - id: ch-02-santa-marinella-und-santa-severa
     title: Santa Marinella und Santa Severa
     path: chapters/02-santa-marinella-und-santa-severa
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Santa Marinella und Santa Severa
       path: chapters/02-santa-marinella-und-santa-severa/sections/01-ueberblick.md
   - id: ch-03-fiumicino-und-ostia
     title: Fiumicino und Ostia
@@ -101,16 +104,22 @@ structure:
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Zwei Mündungen, starke Flussströmung
       path: chapters/03-fiumicino-und-ostia/sections/01-ueberblick.md
+    - id: sec-03-02-terminalgewaesser-und-verkehrsbereiche
+      title: Terminalgewässer und Verkehrsbereiche
+      path: chapters/03-fiumicino-und-ostia/sections/02-terminalgewaesser-und-verkehrsbereiche.md
   - id: ch-04-anzio-und-nettuno
     title: Anzio und Nettuno
     path: chapters/04-anzio-und-nettuno
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: 'Anzio: beschränkte Einfahrt und offene Reede'
       path: chapters/04-anzio-und-nettuno/sections/01-ueberblick.md
+    - id: sec-04-02-nettuno-und-vorgelagerte-hindernisse
+      title: Nettuno und vorgelagerte Hindernisse
+      path: chapters/04-anzio-und-nettuno/sections/02-nettuno-und-vorgelagerte-hindernisse.md
 public:
   show: true
 style:
@@ -134,3 +143,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

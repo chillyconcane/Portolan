@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-tyrrhenisches-meer-latium-civitavecchia-bis-anzio",
+  "source_commit": "4462c9e87f10529572685aa8a00601692f58310c",
+  "title": "Latium – Civitavecchia bis Anzio",
+  "title_short": "Latium – Civitavecchia bis Anzio",
+  "subtitle": "Civitavecchia bis Anzio",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
