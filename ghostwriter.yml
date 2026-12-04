@@ -85,7 +85,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Gozo und Comino
       path: chapters/01-gozo-und-comino/sections/01-ueberblick.md
   - id: ch-02-valletta-und-grand-harbour
     title: Valletta und Grand Harbour
@@ -93,7 +93,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Valletta und Grand Harbour
       path: chapters/02-valletta-und-grand-harbour/sections/01-ueberblick.md
   - id: ch-03-marsamxett-und-msida
     title: Marsamxett und Msida
@@ -101,7 +101,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Marsamxett und Msida
       path: chapters/03-marsamxett-und-msida/sections/01-ueberblick.md
   - id: ch-04-nordkueste-maltas
     title: Nordküste Maltas
@@ -109,7 +109,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Maltas Nordküste
       path: chapters/04-nordkueste-maltas/sections/01-ueberblick.md
   - id: ch-05-marsaxlokk-und-die-suedkueste
     title: Marsaxlokk und die Südküste
@@ -117,7 +117,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Marsaxlokk und die Südküste
       path: chapters/05-marsaxlokk-und-die-suedkueste/sections/01-ueberblick.md
 public:
   show: true
@@ -139,3 +139,7 @@ style:
 ai_disclosure:
   mode: functions
   placement: imprint
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

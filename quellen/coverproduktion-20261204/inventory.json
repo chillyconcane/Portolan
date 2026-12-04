@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-sizilien-und-malta-malta",
+    "branch": "buch/revier-sizilien-und-malta-malta",
+    "sha": "5a8167434f6bcf1ee1240b37428c670eb3eb5f55",
+    "library": {
+      "title_short": "Malta",
+      "title": "Malta"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 349–350, 355–359; PDF-Seiten 355–356, 361–365.",
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

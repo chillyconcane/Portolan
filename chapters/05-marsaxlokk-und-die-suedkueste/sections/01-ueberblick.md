@@ -1,28 +1,27 @@
 ---
 id: sec-05-01-ueberblick
 number: '5.1'
-title: Überblick
-status: planned
+title: Marsaxlokk und die Südküste
+status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
-
-# 5.1 Überblick
+# 5.1 Marsaxlokk und die Südküste
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Quellenbasierte Revierbeschreibung.
 
 ## Kurzbeschreibung
 
-Marsaxlokk, Freeport und Filfla.
+Marsaxlokk und die Südküste nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 349–350, 355–359; PDF-Seiten 355–356, 361–365.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Marsaxlokk liegt zwischen Delimara und Benghajsa. Der weite Hafen dient Industrie, Containern, Tankern und Fischerei. Er schützt außer gegen Südwind; sein Grund besteht aus feinem Sand und Schlamm zwischen harten Seegrasstellen. Nach längerem Südostwind kann etwa 1 sm vor der Einfahrt starker Nordoststrom auftreten. Hurd Bank ist eine tiefe offene Außenreede, kein allseitig geschützter Hafen. Maltas südwestliche Küste besteht weitgehend aus steilen Kliffs; Hamrija Bank und die Felsen um Filfla sind zusätzliche Gefahren. Um Filfla nennt die NGA eine Sperrfläche mit 1 sm Radius. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 14.14–14.17, S. 356–359]

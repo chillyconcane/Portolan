@@ -1,0 +1,153 @@
+{
+  "branch": "buch/revier-sizilien-und-malta-malta",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 349–350, 355–359; PDF-Seiten 355–356, 361–365.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-gozo-und-comino",
+      "sections": [
+        {
+          "title": "Gozo und Comino",
+          "manuscript": "Gozo erhebt sich von hohen Kliffs zu einem Plateau. Vor Mgarr nennt die NGA eine vorübergehende Reede auf 18 m Sandgrund, offen gegen Ost-, Süd- und Südwestwind. Comino teilt den Wasserraum in zwei Kanäle. Ihre Ströme sind wechselnd und können dem Wind entgegenlaufen; meist bleiben sie unter 1 kn. Felsen und Flachstellen um Cominotto sowie Sultan Rock mit 6 m begrenzen die Passage. Auf Cominos Westseite beschreibt die Quelle mit Ortskenntnis 16–21 m. Kabel zwischen den Inseln und Schutzflächen liegen zusätzlich im Revier. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 14.8–14.9, S. 349]\n\nTransport Malta veröffentlicht 2026 weitere kleinräumige Beschränkungen im Comino-Raum, unter anderem wegen Felssturzgefahr. Die dynamischen Local Notices sind deshalb Teil der Anlaufprüfung und gehen einer älteren allgemeinen Buchtenbeschreibung vor. [@src-tm-notices-2026]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-valletta-und-grand-harbour",
+      "sections": [
+        {
+          "title": "Valletta und Grand Harbour",
+          "manuscript": "Vallettas Hafensystem besteht aus zwei natürlichen, jeweils mehrfach verzweigten Buchten. Grand Harbour ist der große Handels- und Einlaufhafen. Der Grecale aus Nordost erzeugt in Ansteuerung und Einfahrt schwere See und kann den Zugang gefährlich machen. Marrobbio kann den Wasserstand rasch um 0,3 m senken und kräftige innere Strömungen auslösen. Die NGA nennt außen 21–23 m und im inneren Fahrwasser unterschiedliche Tiefen; diese Großschiffswerte gelten nicht für jeden Yachtliegeplatz. Zahlreiche Hafenflächen besitzen Ankerverbote. Kabel führen von St Elmo nach außen. Der Hafen unterliegt Verkehrsüberwachung und geregelten Bewegungen. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 14.13, S. 350, 355]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-marsamxett-und-msida",
+      "sections": [
+        {
+          "title": "Marsamxett und Msida",
+          "manuscript": "Marsamxett liegt nördlich der Valletta-Halbinsel und wird zwischen Tigné und St Elmo erreicht. Sliema, Lazaretto, Msida und Pietà bilden seine Verzweigungen. Die NGA beschreibt eine große Yachtanlage neben begrenzten Marine- und Reparaturnutzungen, aber nur geringe allgemeine Handelsaktivität. Die Tiefenangaben des Grand Harbour sind deshalb nicht auf die inneren Marinafinger von Msida übertragbar. Kabel, Festmachebereiche und örtliche Hafenverbote bestimmen die tatsächlich nutzbaren Flächen. Weil Transport Malta fortlaufend Pontonverlegungen und andere Korrekturen veröffentlicht, benötigen Liegeplatzzuweisung und Einlaufplan einen aktuellen Stand. [@src-nga-pub131-2025, Abschn. 14.13, S. 350, 355] [@src-tm-notices-2026]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-nordkueste-maltas",
+      "sections": [
+        {
+          "title": "Maltas Nordküste",
+          "manuscript": "Von Cirkewwa folgen mehrere Buchten nach Südosten: Mellieha, St Paul’s, Salina, St George’s und St Julian’s. Vor der niedrigen Nordwestspitze liegen Felsen und Untiefen. Mellieha bietet nur ortskundig nutzbare Ankerflächen bei ablandigem Wind; die Bucht enthält selbst Hindernisse. Nordöstlich liegt die flache Balls Bank. Vor St George’s setzen sich Felszungen weit seewärts fort, darunter Spinola Rock mit weniger als 1,8 m. Schutzflächen für Seevögel, Schießgebiete und kleinräumige Ankerverbote begrenzen die Küstennutzung. Die gedruckte Breite von St George’s Point ist auffällig und wird nicht für die Gebietsskizze benutzt. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 14.10–14.12, S. 349–350]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-marsaxlokk-und-die-suedkueste",
+      "sections": [
+        {
+          "title": "Marsaxlokk und die Südküste",
+          "manuscript": "Marsaxlokk liegt zwischen Delimara und Benghajsa. Der weite Hafen dient Industrie, Containern, Tankern und Fischerei. Er schützt außer gegen Südwind; sein Grund besteht aus feinem Sand und Schlamm zwischen harten Seegrasstellen. Nach längerem Südostwind kann etwa 1 sm vor der Einfahrt starker Nordoststrom auftreten. Hurd Bank ist eine tiefe offene Außenreede, kein allseitig geschützter Hafen. Maltas südwestliche Küste besteht weitgehend aus steilen Kliffs; Hamrija Bank und die Felsen um Filfla sind zusätzliche Gefahren. Um Filfla nennt die NGA eine Sperrfläche mit 1 sm Radius. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 14.14–14.17, S. 356–359]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-tm-notices-2026",
+      "type": "webpage",
+      "title": "Local waters – Official Notices",
+      "author": [
+        {
+          "literal": "Transport Malta"
+        }
+      ],
+      "URL": "https://www.transport.gov.mt/maritime/local-waters-1837",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    }
+  ],
+  "map": {
+    "bbox": [
+      14.05,
+      35.65,
+      14.75,
+      36.15
+    ],
+    "places": [
+      {
+        "label": "Gozo",
+        "lat": 36.05,
+        "lon": 14.25,
+        "source": "src-nga-pub131-2025",
+        "locator": "14.8, S. 349"
+      },
+      {
+        "label": "Comino",
+        "lat": 36.016666666666666,
+        "lon": 14.333333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "14.9, S. 349"
+      },
+      {
+        "label": "Valletta",
+        "lat": 35.9,
+        "lon": 14.516666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "14.13, S. 350"
+      },
+      {
+        "label": "Marsaxlokk",
+        "lat": 35.81666666666667,
+        "lon": 14.55,
+        "source": "src-nga-pub131-2025",
+        "locator": "14.15, S. 357"
+      },
+      {
+        "label": "Filfla",
+        "lat": 35.78333333333333,
+        "lon": 14.416666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "14.17, S. 359"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Gozo",
+        "lat": 36.05,
+        "lon": 14.25,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Comino",
+        "lat": 36.016666666666666,
+        "lon": 14.333333333333334,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Valletta",
+        "lat": 35.9,
+        "lon": 14.516666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Marsaxlokk",
+        "lat": 35.81666666666667,
+        "lon": 14.55,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Filfla",
+        "lat": 35.78333333333333,
+        "lon": 14.416666666666666,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+  },
+  "cover_back": "Malta, Gozo und Comino bilden einen eng verbundenen Archipel mit hohen Kliffs, flachen Buchten und tief eingeschnittenen Hafenräumen. Valletta und Marsamxett liegen an der Ostseite Maltas, Marsaxlokk im Süden; die kleinen Inselkanäle verbinden die nördlichen Teile des Reviers.\n\nDie beiden Comino-Kanäle besitzen wechselnde Strömungen und vorgelagerte Felsen. Gozos offene Reede vor Mgarr und Maltas nördliche Buchten bieten nur richtungsabhängigen Schutz. Grand Harbour und Marsamxett sind größere verzweigte Hafenräume, werden aber durch Grecale-Schwell, örtliche Strömungen und begrenzte Verkehrsflächen ebenfalls beeinflusst.\n\nMarsaxlokks Industrie- und Fischereibereiche unterscheiden sich von Msidas Yachtanlagen und den offenen Außenreeden. An der Südküste begrenzen Kliffs und Filflas Felsen die Annäherung. Kabel, Schutzgebiete, Felssturzflächen und laufende amtliche Hafenänderungen ergänzen die dauerhafteren Zusammenhänge zwischen Küstenform, Seegang und den einzelnen Zufahrten."
+}

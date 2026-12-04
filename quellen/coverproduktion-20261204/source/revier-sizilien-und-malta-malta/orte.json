@@ -1,0 +1,75 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Gozo",
+      "point": {
+        "lat": 36.05,
+        "lon": 14.25
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "14.8, S. 349"
+    },
+    {
+      "label": "Comino",
+      "point": {
+        "lat": 36.016666666666666,
+        "lon": 14.333333333333334
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "14.9, S. 349"
+    },
+    {
+      "label": "Valletta",
+      "point": {
+        "lat": 35.9,
+        "lon": 14.516666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "14.13, S. 350"
+    },
+    {
+      "label": "Marsaxlokk",
+      "point": {
+        "lat": 35.81666666666667,
+        "lon": 14.55
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "14.15, S. 357"
+    },
+    {
+      "label": "Filfla",
+      "point": {
+        "lat": 35.78333333333333,
+        "lon": 14.416666666666666
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "14.17, S. 359"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+  "sources": [
+    {
+      "id": "src-tm-notices-2026",
+      "type": "webpage",
+      "title": "Local waters – Official Notices",
+      "author": [
+        {
+          "literal": "Transport Malta"
+        }
+      ],
+      "URL": "https://www.transport.gov.mt/maritime/local-waters-1837",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 349–350, 355–359; PDF-Seiten 355–356, 361–365."
+}

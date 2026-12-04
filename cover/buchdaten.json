@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-sizilien-und-malta-malta",
+  "source_commit": "5a8167434f6bcf1ee1240b37428c670eb3eb5f55",
+  "title": "Malta",
+  "title_short": "Malta",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

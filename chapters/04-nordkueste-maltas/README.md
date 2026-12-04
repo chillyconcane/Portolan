@@ -1,23 +1,11 @@
 # Kapitel 4 – Nordküste Maltas
 
-## Kurzbeschreibung
-
-St. Paul's Bay, Mellieħa und die Buchten im Norden.
-
-## Ziel des Kapitels
-
-Nordküste Maltas so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Überblick | `revision` |
+| 4.1 | Maltas Nordküste | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
