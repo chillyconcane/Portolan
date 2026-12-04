@@ -1,0 +1,165 @@
+{
+  "branch": "buch/revier-sardinien-asinara-und-nordkueste",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 291–293; PDF-Seiten 298–300.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-stintino-und-die-asinara",
+      "sections": [
+        {
+          "title": "Stintino und die Asinara-Durchlässe",
+          "manuscript": "Capo Falcone trägt den markanten Turm über der niedrigen Isola Piana. Die beiden Durchlässe zwischen Sardinien und Asinara sind eingeschränkt: Pelosa ist nur für kleine ortskundige Fahrzeuge beschrieben, Fornelli besitzt nach der NGA 3 m im Fahrwasser und ist nur bei gutem Wetter und Ortskenntnis nutzbar. Die westliche Einfahrt wird von einem Kabel mit 25 m Höhe überspannt. Asinaras Westküste ist kahl und unzugänglich, die Ostseite abwechselnd felsig und sandig. Scogli Neri reicht weit in die Reale-Bucht; historische Ankerplätze auf 10 m sind in der Vorlage nur für Notfälle vorgesehen. [@src-nga-pub131-2025, Abschn. 12.47–12.48, S. 291]\n\nDer Nationalpark nennt für private Segelboote Zugang mit Aufenthalt an verwalteten Bojenfeldern zwischen Fornelli und Cala d’Oliva. Die konkrete Ankunft und Festmacheberechtigung ist innerhalb der Schutzgebietsordnung zu regeln; die alten Reedeplätze sind keine freie Ankererlaubnis. [@src-parco-asinara-arrivo]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-porto-torres",
+      "sections": [
+        {
+          "title": "Porto Torres",
+          "manuscript": "Porto Torres liegt am inneren Golfende und umfasst alten und neuen Hafen. Der alte östliche Hafen ist durch zwei Wellenbrecher mit nordöstlich offener Einfahrt geschützt. Heftiger winterlicher Nordwestwind kann schwere See und Brandung in den Ansteuerungen erzeugen. Zwei ausgewiesene Reeden nordöstlich dienen unterschiedlichen Wartefunktionen. Im alten Hafeneingang liegt ein Stromkabel, weitere Kabel führen nördlich von der Küste. Industrielichter können die Seezeichen überstrahlen. Die Großschiffshäfen und ihre zugewiesenen Warteflächen sind von den Freizeitanlagen getrennt zu betrachten. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 12.49, S. 292–293]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-castelsardo",
+      "sections": [
+        {
+          "title": "Castelsardo und die Golfostseite",
+          "manuscript": "Castelsardo steht auf einem kleinen kegelförmigen Vorsprung unter einer befestigten Zitadelle. Der Kirchturm erscheint von Westen tief neben dem Hügel und kann mit einem Leuchtfeuer verwechselt werden. Rund 5,5 sm nördlich liegt die abgesetzte Secca di Castelsardo mit 11 m; bei starkem Nordwind bricht See darüber. Westlich der Stadt liegt die 9-m-Stelle von Punta Spinosa. Ein Fischschutzgebiet mit beschränktem Bereich liegt weiter draußen. Die Coghinas-Mündung östlich der Stadt ist aus See schwer auszumachen und verfärbt das Wasser vor allem bei Hochwasser. Für einzelne Marinaliegeplätze nennt diese Passage keine Tiefen. [@src-nga-pub131-2025, Abschn. 12.50, S. 293]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-von-isola-rossa-bis-capo-testa",
+      "sections": [
+        {
+          "title": "Isola Rossa bis Capo Testa",
+          "manuscript": "Isola Rossa ist niedrig, rötlich und von Felsen umgeben; südlich liegt eine 7,9-m-Stelle. Weiter nordöstlich folgen Punta Vignola mit einem abgesetzten 9,4-m-Kopf und das rötliche Capo Monte Russu. Westlich des Kaps liegen weitere Köpfe von 6,5 und 7,5 m, auf denen bei rauer Nordwestsee schwere Brandung steht. Capo Testa schließt den Küstenbogen als hoher zerklüfteter Vorsprung ab. Seine südöstlichen Buchten können Nordostschutz bieten, doch bleibt die nördliche und westliche Außenküste offen. Felsen, Reservats- und Kampfmittelbereiche verlangen eine vom jeweiligen Wind abhängige Routenwahl. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 12.50–12.51, S. 293]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-parco-asinara-arrivo",
+      "type": "webpage",
+      "title": "Come arrivare: accesso privato e campi boe",
+      "author": [
+        {
+          "literal": "Parco Nazionale dell’Asinara"
+        }
+      ],
+      "URL": "https://www.parcoasinara.org/visitare-il-parco/come-arrivare/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    },
+    {
+      "id": "src-adsp-sardegna-piani-2026",
+      "type": "webpage",
+      "title": "Documento di programmazione strategica di sistema 2026",
+      "author": [
+        {
+          "literal": "Autorità di Sistema Portuale del Mare di Sardegna"
+        }
+      ],
+      "URL": "https://www.adspmaredisardegna.it/dpss-2026/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    }
+  ],
+  "map": {
+    "bbox": [
+      8,
+      40.75,
+      9.3,
+      41.35
+    ],
+    "places": [
+      {
+        "label": "Capo Falcone",
+        "lat": 40.96666666666667,
+        "lon": 8.2,
+        "source": "src-nga-pub131-2025",
+        "locator": "12.47, S. 291"
+      },
+      {
+        "label": "Asinara",
+        "lat": 41.06666666666667,
+        "lon": 8.266666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "12.48, S. 291"
+      },
+      {
+        "label": "Punta Scorno",
+        "lat": 41.11666666666667,
+        "lon": 8.316666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "12.48, S. 291"
+      },
+      {
+        "label": "Punta Tramontana",
+        "lat": 40.88333333333333,
+        "lon": 8.633333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "12.50, S. 293"
+      },
+      {
+        "label": "Capo Testa",
+        "lat": 41.233333333333334,
+        "lon": 9.133333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "12.51, S. 293"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Capo Falcone",
+        "lat": 40.96666666666667,
+        "lon": 8.2,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Asinara",
+        "lat": 41.06666666666667,
+        "lon": 8.266666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Punta Scorno",
+        "lat": 41.11666666666667,
+        "lon": 8.316666666666666,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Punta Tramontana",
+        "lat": 40.88333333333333,
+        "lon": 8.633333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Capo Testa",
+        "lat": 41.233333333333334,
+        "lon": 9.133333333333333,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+  },
+  "cover_back": "Asinara liegt vor Sardiniens Nordwestspitze und trennt die offene Westseite vom weiten gleichnamigen Golf. Der Küstenbogen führt über Porto Torres und Castelsardo nach Isola Rossa und Capo Testa, wo der Zugang zur Straße von Bonifacio beginnt.\n\nDie flachen Durchlässe bei Piana und Fornelli sind keine mit dem offenen Golf vergleichbaren Wasserwege. Asinaras kahle Westküste steht gegliederten östlichen Buchten gegenüber. Porto Torres trägt großen Hafenverkehr; Castelsardo erhebt sich als markante befestigte Stadt über einem von abgesetzten Bänken begrenzten Küstenraum.\n\nHeftiger Nordwestwind prägt die äußeren Gewässer und kann auf isolierten Untiefen schwere Brandung erzeugen. Schutzgebietsregeln bestimmen den Aufenthalt um Asinara. Weiter östlich wechseln Sandufer und Granitvorsprünge; erst die nach Südost gerichteten Buchten bei Capo Testa bieten andere Deckung gegen nordöstliche Winde."
+}

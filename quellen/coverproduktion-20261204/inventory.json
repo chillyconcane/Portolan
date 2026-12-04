@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-sardinien-asinara-und-nordkueste",
+    "branch": "buch/revier-sardinien-asinara-und-nordkueste",
+    "sha": "89f15793ab50f2cffbea204becfc58b6d6dd750e",
+    "library": {
+      "title_short": "Asinara und Nordküste",
+      "title": "Asinara und Nordküste"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 291–293; PDF-Seiten 298–300.",
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

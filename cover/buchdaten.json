@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-sardinien-asinara-und-nordkueste",
+  "source_commit": "89f15793ab50f2cffbea204becfc58b6d6dd750e",
+  "title": "Asinara und Nordküste",
+  "title_short": "Asinara und Nordküste",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
