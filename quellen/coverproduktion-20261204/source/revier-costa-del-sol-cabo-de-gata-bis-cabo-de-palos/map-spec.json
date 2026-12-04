@@ -1,0 +1,91 @@
+{
+  "bbox": [
+    -2.35,
+    36.58,
+    -0.55,
+    37.78
+  ],
+  "places": [
+    {
+      "label": "Cap de Gata",
+      "lat": 36.71666666666667,
+      "lon": -2.2,
+      "source": "src-nga-pub131-2025",
+      "locator": "2.22, S. 37 / PDF 47"
+    },
+    {
+      "label": "Garrucha",
+      "lat": 37.166666666666664,
+      "lon": -1.8333333333333335,
+      "source": "src-nga-pub131-2025",
+      "locator": "2.27, S. 40 / PDF 50"
+    },
+    {
+      "label": "Águilas",
+      "lat": 37.4,
+      "lon": -1.5666666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "2.29, S. 40 / PDF 50"
+    },
+    {
+      "label": "Mazarrón",
+      "lat": 37.55,
+      "lon": -1.2166666666666668,
+      "source": "src-nga-pub131-2025",
+      "locator": "2.31, S. 41 / PDF 51"
+    },
+    {
+      "label": "Cartagena",
+      "lat": 37.583333333333336,
+      "lon": -0.9833333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "2.35, S. 42 / PDF 52"
+    },
+    {
+      "label": "Cap de Palos",
+      "lat": 37.63333333333333,
+      "lon": -0.6833333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "2.37, S. 46 / PDF 56"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Cap de Gata",
+      "lon": -2.2,
+      "lat": 36.71666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Garrucha",
+      "lon": -1.8333333333333335,
+      "lat": 37.166666666666664,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Águilas",
+      "lon": -1.5666666666666667,
+      "lat": 37.4,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Mazarrón",
+      "lon": -1.2166666666666668,
+      "lat": 37.55,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Cartagena",
+      "lon": -0.9833333333333333,
+      "lat": 37.583333333333336,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Cap de Palos",
+      "lon": -0.6833333333333333,
+      "lat": 37.63333333333333,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+}

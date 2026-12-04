@@ -1,23 +1,12 @@
 # Kapitel 5 – Cartagena
 
-## Kurzbeschreibung
-
-Hafen, Marina und Ansteuerung, militärische Bereiche.
-
-## Ziel des Kapitels
-
-Cartagena so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Überblick | `revision` |
+| 5.1 | Naturhafen und getrennte Zufahrten | `revision` |
+| 5.2 | Verkehr, Wasserstand und Tiefenvorbehalt | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

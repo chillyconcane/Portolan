@@ -1,23 +1,12 @@
 # Kapitel 2 – Carboneras und Garrucha
 
-## Kurzbeschreibung
-
-Häfen an der Küste nördlich des Cabo de Gata.
-
-## Ziel des Kapitels
-
-Carboneras und Garrucha so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `revision` |
+| 2.1 | Carboneras: getrennte Häfen | `revision` |
+| 2.2 | Garrucha und die Reede | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

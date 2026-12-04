@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-costa-del-sol-cabo-de-gata-bis-cabo-de-palos",
+  "source_commit": "0f62f9005e33e53a4913f5554617a13d848b1eb0",
+  "title": "Cabo de Gata bis Cabo de Palos",
+  "title_short": "Cabo de Gata bis Cabo de Palos",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
