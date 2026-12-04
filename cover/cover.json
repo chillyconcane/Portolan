@@ -1,0 +1,13 @@
+{
+  "book_branch": "buch/test-albanien",
+  "source_commit": "527a455d6c398ff10abc72dcf0d6ee19a05407b8",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "reference_image_id": "ref-img-cover-albanien-portolan-20261204",
+  "status": "image_approved",
+  "image_approved": true,
+  "print_ready": false,
+  "spine_width": "illustrative_only"
+}
