@@ -1,0 +1,11 @@
+id: ser-revier-cote-d-azur
+title: Côte d'Azur
+kind: standalone
+description: Zusätzliche Revierbände aus den Kapiteln von Côte d'Azur. Originalband
+  buch/cote-d-azur bleibt unverändert.
+volumes:
+- buch/revier-cote-d-azur-grundlagen
+- buch/revier-cote-d-azur-toulon-und-die-iles-dhyeres
+- buch/revier-cote-d-azur-die-kueste-der-maures-und-der-golf-von-saint-tropez
+- buch/revier-cote-d-azur-das-esterel-und-cannes
+- buch/revier-cote-d-azur-antibes-nizza-monaco-und-menton
