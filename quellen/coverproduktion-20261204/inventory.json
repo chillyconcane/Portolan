@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-tunesien-und-libyen-tunesische-nordkueste",
+    "branch": "buch/revier-tunesien-und-libyen-tunesische-nordkueste",
+    "sha": "f609c69a9bbac641c7c9db1137e2bc56d5caaf46",
+    "library": {
+      "title_short": "Tunesische Nordküste",
+      "title": "Tunesische Nordküste"
+    },
+    "manuscript_source": "NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.27 und 8.1–8.11; gedruckte Seiten 137 und 139–144 / PDF-Seiten 146 und 148–153. Ergänzend OMMP und tunesisches Verkehrsministerium, Abruf 04.12.2026.",
+    "coverage_note": "Tabarka bis westlicher Golf von Tunis einschließlich Bizerte-See, La Goulette, Radès und des inneren Hafens Tunis. Cap Bon bildet den östlichen Golfkontext. Die Punkte sind Ortsbezüge aus der NGA, keine Ansteuerungspositionen; die redaktionelle Bbox umfasst alle behandelten Gebiete und keine verbindlichen Fahrwasser- oder Sperrgrenzen.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

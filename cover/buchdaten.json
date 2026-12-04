@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-tunesien-und-libyen-tunesische-nordkueste",
+  "source_commit": "f609c69a9bbac641c7c9db1137e2bc56d5caaf46",
+  "title": "Tunesische Nordküste",
+  "title_short": "Tunesische Nordküste",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

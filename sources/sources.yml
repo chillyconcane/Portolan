@@ -31,3 +31,26 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-ommp-ports-2026
+  type: webpage
+  title: Ports de commerce – Office de la Marine Marchande et des Ports
+  author:
+  - literal: Office de la Marine Marchande et des Ports
+  URL: https://www.ommp.nat.tn/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 4
+  note: Aktueller amtlicher Hafenüberblick und Kontaktzuordnung; keine pauschale Bestätigung aller NGA-Tiefen.
+- id: src-tunisie-transport-ports
+  type: webpage
+  title: Transport maritime – Présentation
+  author:
+  - literal: Ministère du Transport, Tunisie
+  URL: https://www.transport.tn/fr/maritime/presentation
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 4

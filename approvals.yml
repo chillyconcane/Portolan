@@ -1,1 +1,120 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:25+00:00'
+  by: chillyconcane
+  commit: f609c69a9bbac641c7c9db1137e2bc56d5caaf46
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-01-02-reeden-und-windabhaengigkeit
+  action: granted
+  at: '2026-12-04T21:38:25+00:00'
+  by: chillyconcane
+  commit: f609c69a9bbac641c7c9db1137e2bc56d5caaf46
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-01-03-kuestenstrecke-bis-cap-serrat
+  action: granted
+  at: '2026-12-04T21:38:25+00:00'
+  by: chillyconcane
+  commit: f609c69a9bbac641c7c9db1137e2bc56d5caaf46
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:25+00:00'
+  by: chillyconcane
+  commit: f609c69a9bbac641c7c9db1137e2bc56d5caaf46
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-02-les-fratelli-und-ras-ennghela
+  action: granted
+  at: '2026-12-04T21:38:25+00:00'
+  by: chillyconcane
+  commit: f609c69a9bbac641c7c9db1137e2bc56d5caaf46
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-03-wasserstaende-und-verkehr-vor-bizerte
+  action: granted
+  at: '2026-12-04T21:38:25+00:00'
+  by: chillyconcane
+  commit: f609c69a9bbac641c7c9db1137e2bc56d5caaf46
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:25+00:00'
+  by: chillyconcane
+  commit: f609c69a9bbac641c7c9db1137e2bc56d5caaf46
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-02-tiefen-und-verbindung-zum-see
+  action: granted
+  at: '2026-12-04T21:38:25+00:00'
+  by: chillyconcane
+  commit: f609c69a9bbac641c7c9db1137e2bc56d5caaf46
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-03-betrieb-ankerplaetze-und-gefahren
+  action: granted
+  at: '2026-12-04T21:38:25+00:00'
+  by: chillyconcane
+  commit: f609c69a9bbac641c7c9db1137e2bc56d5caaf46
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:25+00:00'
+  by: chillyconcane
+  commit: f609c69a9bbac641c7c9db1137e2bc56d5caaf46
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-04-02-lagune-von-ghar-el-melh-und-medjerda-delta
+  action: granted
+  at: '2026-12-04T21:38:25+00:00'
+  by: chillyconcane
+  commit: f609c69a9bbac641c7c9db1137e2bc56d5caaf46
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-04-03-cap-gammarth-und-westlicher-golf
+  action: granted
+  at: '2026-12-04T21:38:25+00:00'
+  by: chillyconcane
+  commit: f609c69a9bbac641c7c9db1137e2bc56d5caaf46
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-05-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:25+00:00'
+  by: chillyconcane
+  commit: f609c69a9bbac641c7c9db1137e2bc56d5caaf46
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-05-02-la-goulette-rades-und-der-kanal-nach-tunis
+  action: granted
+  at: '2026-12-04T21:38:25+00:00'
+  by: chillyconcane
+  commit: f609c69a9bbac641c7c9db1137e2bc56d5caaf46
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-05-03-verkehr-reede-und-oertliche-beschraenkungen
+  action: granted
+  at: '2026-12-04T21:38:25+00:00'
+  by: chillyconcane
+  commit: f609c69a9bbac641c7c9db1137e2bc56d5caaf46
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-05-04-canal-de-tunis-und-die-inneren-hafenbecken
+  action: granted
+  at: '2026-12-04T21:38:25+00:00'
+  by: chillyconcane
+  commit: f609c69a9bbac641c7c9db1137e2bc56d5caaf46
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-05-05-tunis-wetterentwicklung-und-kanalbetrieb
+  action: granted
+  at: '2026-12-04T21:38:25+00:00'
+  by: chillyconcane
+  commit: f609c69a9bbac641c7c9db1137e2bc56d5caaf46
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'

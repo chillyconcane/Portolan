@@ -1,0 +1,1 @@
+SPECS={'revier-tunesien-und-libyen-tunesische-nordkueste': ([8.65, 36.6, 11.15, 37.6], [('Tabarka', 36.9666667, 8.7666667), ('Cap Serrat', 37.2333333, 9.2166667), ('Bizerte', 37.2833333, 9.8833333), ('Cap Carthage', 36.8666667, 10.3666667), ('La Goulette', 36.8, 10.3), ('Tunis', 36.8, 10.2)])}
