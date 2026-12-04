@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-ligurien-und-toskana-toskanischer-archipel",
+  "source_commit": "281e2ba33ab88e2f9ec70cb75655f463936b750a",
+  "title": "Toskanischer Archipel",
+  "title_short": "Toskanischer Archipel",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

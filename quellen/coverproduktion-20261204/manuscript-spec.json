@@ -1,0 +1,185 @@
+{
+  "branch": "buch/revier-ligurien-und-toskana-toskanischer-archipel",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 238–243; PDF-Seiten 247–252.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-gorgona-und-capraia",
+      "sections": [
+        {
+          "title": "Gorgona und Capraia",
+          "manuscript": "Gorgona besitzt eine hohe felsige Westküste und einen niedriger gegliederten Osten. Der Hauptlandeplatz Cala dello Scalo liegt an der Ostseite. Wegen steilen Tiefenabfalls und felsigen Grundes nennt die NGA keinen sicheren allgemeinen Ankerplatz; zusätzlich bestehen Haftanstalts- und Schutzgebietsbeschränkungen. Capraia ist vulkanisch, westlich steil und zerklüftet, östlich sanfter. Der Hafen liegt in einer nordöstlichen Bucht hinter einer L-förmigen Mole. Monte Castello und Monte Arpagna prägen die Silhouette. An der Nordspitze liegen Le Formiche; südlich kennzeichnen rote Kliffs und der Zenobito-Turm die Insel. Die Passage enthält keine aktuelle einzelne Gastliegeplatztiefe. [@src-nga-pub131-2025, Abschn. 10.33, S. 238–239]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-pianosa-und-montecristo",
+      "sections": [
+        {
+          "title": "Pianosa: flache Insel und strenger Schutz",
+          "manuscript": "Pianosa unterscheidet sich durch ihre flache gleichförmige Silhouette von den übrigen Inseln. Vor Punta del Marchese reicht unreiner Grund weit nach Osten, vor Brigantina liegen weniger als 3 m. La Scola ist höher als die Hauptinsel und liegt in einem felsigen Flachwassergebiet. Die NGA beschreibt historische Reedeplätze bei Cala Ruta auf 18 m und in Golfo della Botte auf 10 m, weist jedoch zugleich auf Aufenthaltsbeschränkungen hin. [@src-nga-pub131-2025, Abschn. 10.41, S. 241–242]\n\nDer Nationalpark bestätigt das Meer um Pianosa bis 1 sm Abstand als besonders geschützte Zone 1. Die hydrographischen Ankerbeschreibungen sind deshalb keine Erlaubnis zur freien Nutzung. Für die Zugänge gelten die konkreten amtlichen Ausnahmen und organisierten Verfahren. [@src-pnat-faq]"
+        },
+        {
+          "title": "Montecristo und Scoglio d’Affrica",
+          "manuscript": "Montecristo besteht aus kahlem Granit, steigt steil auf 645 m und bietet wegen großer küstennaher Tiefen und vieler Felsen keine Reede für große Schiffe. Die NGA beschreibt kleine Buchten für Boote, untersagt aber Navigation innerhalb 500 m und Landung ohne Erlaubnis. Westlich liegt Scoglio d’Affrica auf einer ausgedehnten Bank mit abgesetzten Köpfen von 6 m und 7,5 m. Die niedrige Felsinsel ist bei schlechtem Wetter schwer zu erkennen; die Quelle verlangt mindestens 1 sm Abstand. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 10.42–10.43, S. 242]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-giglio-und-giannutri",
+      "sections": [
+        {
+          "title": "Giglio und sein Osthafen",
+          "manuscript": "Giglio ist granitisch mit hohen überwiegend steil abfallenden Küsten. Das hoch liegende Giglio Castello und die Feuer an Fenaio und Capel Rosso bilden weithin sichtbare Merkmale. Giglio Marina liegt östlich und besitzt einen kleinen, nach Norden offenen Hafen zwischen zwei Molen. Die NGA nennt 50 m Einfahrtsbreite und 4 m im Hafen. Ein Kampfmittelhinweis betrifft tieferes Wasser südlich des Hafens. Westlich der Insel besteht außerdem ein gesondertes beschränktes Gebiet. Die Tiefenangaben entsprechen Juli 2025. [@src-nga-pub131-2025, Abschn. 10.43, S. 242]"
+        },
+        {
+          "title": "Giannutri: tiefe Buchten und Zugangskorridore",
+          "manuscript": "Giannutri hat felsige steil abfallende Küsten. Cala Maestra liegt westlich, Golfo degli Spalmatoi östlich und schützt außer gegen Südostwind. Die NGA beschreibt im großen Golf rund 40 m über Fels, in der kleinen inneren Cala Spalmatoi 13 m nur bei Ortskenntnis. Ihre älteren Küstenabstandsverbote werden durch die heutige Nationalpark-Zonierung ergänzt. [@src-nga-pub131-2025, Abschn. 10.44, S. 242–243]\n\nDie amtliche Nationalparkseite nennt zwei außerhalb der marinen Schutzgebietsgrenzen liegende Zugangskorridore zu Cala dello Spalmatoio und Cala Maestra. Daraus folgt keine Freigabe der angrenzenden Zone 1. Für bestimmte Bewohner bestehen gesonderte Ausnahmen zum bloßen Transit. Recherche: 04.12.2026. [@src-pnat-giannutri-regole]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-pnat-faq",
+      "type": "webpage",
+      "title": "FAQ: regole di fruizione delle isole",
+      "author": [
+        {
+          "literal": "Parco Nazionale Arcipelago Toscano"
+        }
+      ],
+      "URL": "https://www.islepark.it/faq/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    },
+    {
+      "id": "src-pnat-giannutri-regole",
+      "type": "webpage",
+      "title": "Giannutri: le regole di fruizione",
+      "author": [
+        {
+          "literal": "Parco Nazionale Arcipelago Toscano"
+        }
+      ],
+      "URL": "https://www.islepark.it/isola-di-giannutri/modalita-di-fruizione-dell-isola-di-giannutri/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    },
+    {
+      "id": "src-adsp-tirreno-programma-2026",
+      "type": "webpage",
+      "title": "Piano operativo triennale 2024–2026",
+      "author": [
+        {
+          "literal": "Autorità di Sistema Portuale del Mar Tirreno Settentrionale"
+        }
+      ],
+      "URL": "https://www.portialtotirreno.it/wp-content/uploads/2024/11/POT2024_2026.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtlicher Entwicklungsplan für Livorno, Piombino, Portoferraio, Rio Marina, Cavo und Capraia; abgerufen 04.12.2026."
+    }
+  ],
+  "map": {
+    "bbox": [
+      9.5,
+      42.15,
+      11.2,
+      43.55
+    ],
+    "places": [
+      {
+        "label": "Gorgona",
+        "lat": 43.43333333333333,
+        "lon": 9.9,
+        "source": "src-nga-pub131-2025",
+        "locator": "10.33, S. 238"
+      },
+      {
+        "label": "Capraia",
+        "lat": 43.03333333333333,
+        "lon": 9.65,
+        "source": "src-nga-pub131-2025",
+        "locator": "10.33, S. 238"
+      },
+      {
+        "label": "Pianosa",
+        "lat": 42.583333333333336,
+        "lon": 10.083333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "10.41, S. 241"
+      },
+      {
+        "label": "Montecristo",
+        "lat": 42.333333333333336,
+        "lon": 10.316666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "10.42, S. 242"
+      },
+      {
+        "label": "Giannutri",
+        "lat": 42.25,
+        "lon": 11.1,
+        "source": "src-nga-pub131-2025",
+        "locator": "10.44, S. 242"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Gorgona",
+        "lat": 43.43333333333333,
+        "lon": 9.9,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Capraia",
+        "lat": 43.03333333333333,
+        "lon": 9.65,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Pianosa",
+        "lat": 42.583333333333336,
+        "lon": 10.083333333333334,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Montecristo",
+        "lat": 42.333333333333336,
+        "lon": 10.316666666666666,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Giannutri",
+        "lat": 42.25,
+        "lon": 11.1,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+  },
+  "cover_back": "Der Toskanische Archipel erstreckt sich von Gorgona und Capraia über Pianosa und Montecristo bis Giglio und Giannutri. Die Inseln unterscheiden sich stark: hohe vulkanische oder granitische Küsten stehen Pianosas flacher Silhouette und den tiefen felsigen Buchten Giannutris gegenüber.\n\nGroße küstennahe Tiefen und felsiger Grund begrenzen viele Reeden. Capraias Hafen, Giglios Osthafen und Giannutris Buchten bilden eigene Zugangssituationen; die schmalen inneren Plätze sind von den tiefen Außenreeden getrennt. Abgesetzte Bänke bei Scoglio d’Affrica erweitern den Gefahrenraum weit über unmittelbare Inselnähe hinaus.\n\nNationalparkzonen und besondere Zugangsvorgaben bestimmen die tatsächliche Nutzung. Pianosas geschützter Meeresgürtel, Montecristos Genehmigungspflichten und Giannutris zwei Zugangskorridore verlangen unterschiedliche Verfahren. Die Beschreibungen verbinden deshalb Küstenform und möglichen Wetterschutz mit den Grenzen erlaubter Navigation, Landung und Nutzung der jeweiligen Reedeplätze."
+}

@@ -1,1 +1,36 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:12+00:00'
+  by: chillyconcane
+  commit: 281e2ba33ab88e2f9ec70cb75655f463936b750a
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:12+00:00'
+  by: chillyconcane
+  commit: 281e2ba33ab88e2f9ec70cb75655f463936b750a
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-02-montecristo-und-scoglio-daffrica
+  action: granted
+  at: '2026-12-04T21:37:12+00:00'
+  by: chillyconcane
+  commit: 281e2ba33ab88e2f9ec70cb75655f463936b750a
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:12+00:00'
+  by: chillyconcane
+  commit: 281e2ba33ab88e2f9ec70cb75655f463936b750a
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-02-giannutri-tiefe-buchten-und-zugangskorridore
+  action: granted
+  at: '2026-12-04T21:37:12+00:00'
+  by: chillyconcane
+  commit: 281e2ba33ab88e2f9ec70cb75655f463936b750a
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
