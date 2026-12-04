@@ -85,40 +85,55 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: 'Navarino: Zugang und Orientierung'
       path: chapters/01-pylos-und-die-bucht-von-navarino/sections/01-ueberblick.md
+    - id: sec-01-02-hafen-und-ankerraum
+      title: Hafen und Ankerraum
+      path: chapters/01-pylos-und-die-bucht-von-navarino/sections/02-hafen-und-ankerraum.md
   - id: ch-02-methoni-und-sapientza
     title: Methoni und Sapientza
     path: chapters/02-methoni-und-sapientza
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Methoni und der Inselkanal
       path: chapters/02-methoni-und-sapientza/sections/01-ueberblick.md
+    - id: sec-02-02-sapientza-und-schiza
+      title: Sapientza und Schiza
+      path: chapters/02-methoni-und-sapientza/sections/02-sapientza-und-schiza.md
   - id: ch-03-koroni
     title: Koroni
     path: chapters/03-koroni
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Koroni und Kap Livadies
       path: chapters/03-koroni/sections/01-ueberblick.md
+    - id: sec-03-02-nemi-und-suedliches-vorfeld
+      title: Nemi und südliches Vorfeld
+      path: chapters/03-koroni/sections/02-nemi-und-suedliches-vorfeld.md
   - id: ch-04-kalamata
     title: Kalamata
     path: chapters/04-kalamata
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: 'Kalamata: Hafen und Vorfeld'
       path: chapters/04-kalamata/sections/01-ueberblick.md
+    - id: sec-04-02-ankern-und-versandung
+      title: Ankern und Versandung
+      path: chapters/04-kalamata/sections/02-ankern-und-versandung.md
   - id: ch-05-die-mani-bis-kap-tenaro
     title: Die Mani bis Kap Tenaro
     path: chapters/05-die-mani-bis-kap-tenaro
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Limeni, Kardamyli und Kitries
       path: chapters/05-die-mani-bis-kap-tenaro/sections/01-ueberblick.md
+    - id: sec-05-02-suedliche-mani-bis-tenaro
+      title: Südliche Mani bis Tenaro
+      path: chapters/05-die-mani-bis-kap-tenaro/sections/02-suedliche-mani-bis-tenaro.md
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
@@ -143,3 +158,7 @@ sources:
     title: Für die Recherche verwendete Quellen
 public:
   show: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

@@ -1,1 +1,71 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:36:54+00:00'
+  by: chillyconcane
+  commit: b26e64faa41e032aece92a3f8f3a89aa4c9f2539
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-01-02-hafen-und-ankerraum
+  action: granted
+  at: '2026-12-04T21:36:54+00:00'
+  by: chillyconcane
+  commit: b26e64faa41e032aece92a3f8f3a89aa4c9f2539
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:36:54+00:00'
+  by: chillyconcane
+  commit: b26e64faa41e032aece92a3f8f3a89aa4c9f2539
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-02-sapientza-und-schiza
+  action: granted
+  at: '2026-12-04T21:36:54+00:00'
+  by: chillyconcane
+  commit: b26e64faa41e032aece92a3f8f3a89aa4c9f2539
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:36:54+00:00'
+  by: chillyconcane
+  commit: b26e64faa41e032aece92a3f8f3a89aa4c9f2539
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-02-nemi-und-suedliches-vorfeld
+  action: granted
+  at: '2026-12-04T21:36:54+00:00'
+  by: chillyconcane
+  commit: b26e64faa41e032aece92a3f8f3a89aa4c9f2539
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:36:54+00:00'
+  by: chillyconcane
+  commit: b26e64faa41e032aece92a3f8f3a89aa4c9f2539
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-04-02-ankern-und-versandung
+  action: granted
+  at: '2026-12-04T21:36:54+00:00'
+  by: chillyconcane
+  commit: b26e64faa41e032aece92a3f8f3a89aa4c9f2539
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-05-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:36:54+00:00'
+  by: chillyconcane
+  commit: b26e64faa41e032aece92a3f8f3a89aa4c9f2539
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-05-02-suedliche-mani-bis-tenaro
+  action: granted
+  at: '2026-12-04T21:36:54+00:00'
+  by: chillyconcane
+  commit: b26e64faa41e032aece92a3f8f3a89aa4c9f2539
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
