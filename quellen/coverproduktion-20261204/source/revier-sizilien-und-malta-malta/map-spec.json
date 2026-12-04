@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    14.05,
+    35.65,
+    14.75,
+    36.15
+  ],
+  "places": [
+    {
+      "label": "Gozo",
+      "lat": 36.05,
+      "lon": 14.25,
+      "source": "src-nga-pub131-2025",
+      "locator": "14.8, S. 349"
+    },
+    {
+      "label": "Comino",
+      "lat": 36.016666666666666,
+      "lon": 14.333333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "14.9, S. 349"
+    },
+    {
+      "label": "Valletta",
+      "lat": 35.9,
+      "lon": 14.516666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "14.13, S. 350"
+    },
+    {
+      "label": "Marsaxlokk",
+      "lat": 35.81666666666667,
+      "lon": 14.55,
+      "source": "src-nga-pub131-2025",
+      "locator": "14.15, S. 357"
+    },
+    {
+      "label": "Filfla",
+      "lat": 35.78333333333333,
+      "lon": 14.416666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "14.17, S. 359"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Gozo",
+      "lat": 36.05,
+      "lon": 14.25,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Comino",
+      "lat": 36.016666666666666,
+      "lon": 14.333333333333334,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Valletta",
+      "lat": 35.9,
+      "lon": 14.516666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Marsaxlokk",
+      "lat": 35.81666666666667,
+      "lon": 14.55,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Filfla",
+      "lat": 35.78333333333333,
+      "lon": 14.416666666666666,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}
