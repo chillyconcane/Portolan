@@ -1,0 +1,16 @@
+{
+  "image_id": "ref-img-gebietsskizze-balearen",
+  "image_sha256": "1c4521f007b58ed997ee107f901f434a3d818536e096912391e13890de49691f",
+  "book_branch": "buch/balearen",
+  "status": "approved",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "approved_at": "2026-12-03T14:11:27+01:00",
+  "reviewed_book_commit": "0166417023c65fe4cd535c89c4c5709b6a7582e3",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170380728
+  },
+  "owner_review_url": "https://github.com/chillyconcane/Portolan/pull/133#pullrequestreview-6170380728",
+  "confirmation": "Ausdrückliche Bildfreigabe des Benutzers für die 21 Gebietsskizzen; nach Prüfung der Bevollmächtigungen erneuert: dann geht das jetzt."
+}
