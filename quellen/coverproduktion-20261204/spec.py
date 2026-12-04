@@ -1,0 +1,1 @@
+SPECS={'revier-ionisches-meer-grundlagen': ((19.1, 36.1, 23.35, 40.0), [('Kerkyra', 39.62, 19.92), ('Preveza', 38.96, 20.75), ('Argostoli', 38.18, 20.49), ('Kalamata', 37.04, 22.11), ('Korinth', 37.94, 22.93)])}

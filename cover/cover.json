@@ -1,0 +1,13 @@
+{
+  "book_branch": "buch/revier-ionisches-meer-grundlagen",
+  "source_commit": "1312818c9190ac402a9bab14f972c4a7b6f88b80",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "reference_image_id": "ref-img-cover-ionisches-meer-reviergrundlagen-portolan-2",
+  "status": "draft",
+  "image_approved": false,
+  "print_ready": false,
+  "spine_width": "illustrative_only"
+}

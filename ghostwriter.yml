@@ -232,3 +232,7 @@ sources:
     title: Für die Recherche verwendete Quellen
 public:
   show: false
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
