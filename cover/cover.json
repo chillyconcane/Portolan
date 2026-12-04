@@ -1,0 +1,19 @@
+{
+  "book_branch": "buch/revier-balearen-grundlagen",
+  "source_commit": "84b31b632b9b1bf30a5ded2175890c314e52f11f",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "reference_image_id": "ref-img-cover-balearen-reviergrundlagen-portolan-2026120",
+  "status": "image_approved",
+  "image_approved": true,
+  "print_ready": false,
+  "spine_width": "illustrative_only",
+  "approval": {
+    "by": "chillyconcane",
+    "basis": "verified_repository_owner",
+    "source": "Ausdrückliche Bildfreigabe im Chat",
+    "commit": "5919d4dabd607230f0ce7d79e61bdf5a91471bae"
+  }
+}

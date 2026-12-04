@@ -1,0 +1,1 @@
+SPECS={'revier-balearen-grundlagen': ((1.0, 38.5, 4.6, 40.2), [('Sant Francesc de Formentera', 38.71, 1.43), ('Eivissa', 38.91, 1.43), ('Palma', 39.57, 2.65), ('Ciutadella', 40.0, 3.84), ('Maó', 39.89, 4.26)])}
