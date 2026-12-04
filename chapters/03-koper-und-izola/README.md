@@ -14,10 +14,10 @@ Die nördliche slowenische Küste beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Koperski zaliv | `revision` |
-| 3.2 | Koper | `revision` |
-| 3.3 | Izola | `revision` |
-| 3.4 | Anlaufen Sloweniens | `revision` |
+| 3.1 | Koperski zaliv | `approved` |
+| 3.2 | Koper | `approved` |
+| 3.3 | Izola | `approved` |
+| 3.4 | Anlaufen Sloweniens | `approved` |
 
 ## Kapitelstatus
 

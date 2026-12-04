@@ -2,11 +2,11 @@
 id: sec-07-03-rt-korente-bis-rt-barbariga
 number: '7.3'
 title: Rt Korente bis Rt Barbariga
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 7.3 Rt Korente bis Rt Barbariga

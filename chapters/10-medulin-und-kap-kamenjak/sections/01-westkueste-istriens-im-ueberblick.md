@@ -2,11 +2,11 @@
 id: sec-10-01-westkueste-istriens-im-ueberblick
 number: '10.1'
 title: Westküste Istriens im Überblick
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 10.1 Westküste Istriens im Überblick

@@ -2,11 +2,11 @@
 id: sec-08-02-fazanski-kanal
 number: '8.2'
 title: Fažanski kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 8.2 Fažanski kanal

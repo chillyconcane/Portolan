@@ -2,11 +2,11 @@
 id: sec-02-02-porto-di-trieste
 number: '2.2'
 title: Porto di Trieste
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.2 Porto di Trieste

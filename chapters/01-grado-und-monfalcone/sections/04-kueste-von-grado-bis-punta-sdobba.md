@@ -2,11 +2,11 @@
 id: sec-01-04-kueste-von-grado-bis-punta-sdobba
 number: '1.4'
 title: Küste von Grado bis Punta Sdobba
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.4 Küste von Grado bis Punta Sdobba
