@@ -1,0 +1,177 @@
+{
+  "branch": "buch/revier-cote-d-azur-antibes-nizza-monaco-und-menton",
+  "source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.60–9.74, gedruckte S. 192–199, PDF-S. 201–208. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-golfe-juan-und-cap-dantibes",
+      "sections": [
+        {
+          "title": "Golfe-Juan: Bänke und Zufahrten",
+          "manuscript": "Der Golf liegt zwischen Croisette und Pointe de l’Ilette. Die Lérins-Inseln und südliche Untiefen schirmen ihn teilweise ab. Die westliche Hauptzufahrt liegt zwischen Sainte-Marguerite und La Fourmigue, die östliche zwischen Le Sécanion und Cap d’Antibes. Basses de la Fourmigue besitzt felsige Stellen mit 5 bis 9 m; Le Sécanion bildet ihr östliches Ende. In Port Gallice führt das Fahrwasser unmittelbar südöstlich einer 2-m-Untiefe vorbei. [@src-nga-pub131-2025, Abschn. 9.60–9.62, S. 192–193]"
+        },
+        {
+          "title": "Ankern und Cap d’Antibes",
+          "manuscript": "Die NGA beschreibt im Golf Schutz vor Nordwestwind; Südsüdost baut erhebliche See auf. Für kleinere Fahrzeuge nennt sie 10 bis 12 m weiter nördlich, für Mouillage du Piton 14 bis 16 m über weichem Schlamm und Seegras mit Schutz gegen Ost, jedoch Offenheit nach Süd. Kabel, eine Reservatzone und die Rohrleitung vor Golfe-Juan begrenzen das Ankern. Östlich des Cap d’Antibes liegt bei Cap Gros eine 4,6-m-Untiefe; die Garoupe-Bucht besitzt nach NGA 18 bis 20 m. [@src-nga-pub131-2025, Abschn. 9.61–9.63, S. 193]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-antibes-und-die-baie-des-anges",
+      "sections": [
+        {
+          "title": "Port Vauban",
+          "manuscript": "Antibes liegt auf dem befestigten Vorsprung zwischen Hafen und südlicher Bucht. Fort Carré beherrscht die Nordseite des Hafens; zwei große quadratische Türme flankieren die Stadt. Die NGA unterscheidet Yacht-, Fischerei- und Kleinfahrzeugbecken. Außerhalb ist der feine Sandgrund östlich und nordöstlich der Einfahrt als schlecht haltend beschrieben. Die dort genannten Ankertiefen von 10 bis 20 m dürfen nicht über diesen Haltevorbehalt hinwegtäuschen. [@src-nga-pub131-2025, Abschn. 9.64, S. 193–194]"
+        },
+        {
+          "title": "Baie des Anges und Var-Mündung",
+          "manuscript": "Die Marina Baie des Anges ist durch markante pyramidenförmige Wohnbauten erkennbar. Saint-Laurent-du-Var liegt weiter nordöstlich; die Flussmündung selbst ist kein Hafenzugang. Die NGA warnt vor nächtlicher Annäherung an die vorspringenden Mündungsufer. Vor dem aufgeschütteten Flughafen bestehen Sperrzonen und höhenabhängige Beschränkungen. Leitungen und Kabel liegen auch vor den übrigen niedrigen Golfufern. [@src-nga-pub131-2025, Abschn. 9.65–9.66, S. 194–195]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-nizza",
+      "sections": [
+        {
+          "title": "Nizza: Hafen und Witterung",
+          "manuscript": "Nizza liegt zwischen dem bewaldeten Schlosshügel und Mont Boron. Der Hafen ist von See schwer zu unterscheiden; die NGA nennt das Observatorium auf Mont Gros als Orientierung, bis die Einfahrt sicher identifiziert ist. Süd- und Südwestböen mit Regenschauern können starke Dünung im Einfahrtskanal verursachen. Trotz kleiner astronomischer Tide verändern Wind und Böen den Wasserstand merklich. [@src-nga-pub131-2025, Abschn. 9.67, S. 195–196]"
+        },
+        {
+          "title": "Becken und geregelte Einfahrt",
+          "manuscript": "Die NGA beschreibt vier Becken mit getrennten Yacht-, Kleinfahrzeug-, Fähr- und Handelsschifffunktionen. Ihre Tiefenangaben liegen im allgemeinen Beschreibungstext teils unter den Werten der beigesetzten Kaitabelle und werden nicht zu einer eigenen garantierten Tiefe verdichtet. Südlich der Einfahrt liegen beschränkte Flächen; die Flughafenzonen wirken zusätzlich auf die westlichen Zufahrten. Die Lotsenregelung der Ausgabe gilt als datierter Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 9.67, S. 195–196]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-villefranche-und-saint-jean-cap-ferrat",
+      "sections": [
+        {
+          "title": "Rade de Villefranche",
+          "manuscript": "Die tiefe Bucht zwischen Mont Boron und Cap Ferrat zieht nordwärts ein. Die NGA beschreibt guten natürlichen Schutz und bei l’Espalmador besonderen Schutz gegen Ostwind. Zugleich enthält die Ausgabe gegensätzliche Angaben: Einerseits nennt sie die Westseite als Ankerraum, andererseits verbietet sie freies Ankern und erlaubt nur Festmachen an Mooringbojen. Diese Aussagen werden nicht als freie Ankerempfehlung vereinheitlicht. Hafen- und aktuelle Zonenweisung müssen den nutzbaren Liegeplatz bestimmen. [@src-nga-pub131-2025, Abschn. 9.68–9.69, S. 196–197]"
+        },
+        {
+          "title": "Saint-Jean-Cap-Ferrat und Beaulieu",
+          "manuscript": "Die Halbinsel Saint-Hospice trägt Kapelle und Turm. Die NGA nennt vor Scaletta 6 bis 13 m über Sand mit Schlamm und Seegras, für den Hafen Saint-Jean damalige Tiefgänge bis 4 m. Beaulieu besitzt den sehr kleinen, flachen Port des Fourmis und den größeren, durch einen abgesetzten Wellenbrecher geschützten Hafen. Sperrflächen, Seegrasschutz und möglicher Löschflugzeugbetrieb begrenzen die praktische Nutzung der umliegenden Reeden. [@src-nga-pub131-2025, Abschn. 9.70, S. 197]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-monaco",
+      "sections": [
+        {
+          "title": "Monaco und seine Hafenräume",
+          "manuscript": "Monaco steht auf dem Vorsprung südlich des Haupthafens; La Condamine liegt westlich, Monte-Carlo nördlich. Fontvieille und das benachbarte Cap-d’Ail-Becken sind vom Haupthafen zu unterscheiden. Tête de Chien, Mont Agel, das Ozeanografische Museum und das Casino bilden auffällige Landmarken. Ost- bis Südoststürme verursachen nach NGA schwere See im Hafen. [@src-nga-pub131-2025, Abschn. 9.71–9.72, S. 197–198]"
+        },
+        {
+          "title": "Außenliegen und Beschränkungen",
+          "manuscript": "Die NGA nennt östlich der Haupteinfahrt 60 bis 85 m über Schlamm und Sand. Geschützte Lebensgemeinschaften am Grund verlangen das Freihalten bewachsener Flächen; diese Tiefen stellen keine allgemeine Yachtankerempfehlung dar. Vor Fontvieille und dem Heliport bestehen Sperrflächen, bei Larvotto Schutzgebiete mit Verboten für Motorboote, Ankern und Fischerei. Auch vor dem schwimmenden Wellenbrecher ist Ankern nach der Quelle untersagt. [@src-nga-pub131-2025, Abschn. 9.72, S. 199]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-06-menton",
+      "sections": [
+        {
+          "title": "Cap Martin und Menton",
+          "manuscript": "Baie de Roquebrune liegt zwischen Pointe de la Vieille und Cap Martin. Die NGA nennt Ankern nur bei gutem Wetter auf 10 bis 20 m über Fels und Seegras. Cap Martin ist bewaldet und niedrig; eine Leitung zieht südwärts. Mentons Altstadt steht am östlichen Ende eines Strandes amphitheaterartig am Hang. Quadratischer Uferturm und Kirchturm sind von See markant. [@src-nga-pub131-2025, Abschn. 9.73–9.74, S. 199]"
+        },
+        {
+          "title": "Häfen und wetterabhängige Reede",
+          "manuscript": "Der alte Hafen wird durch zwei Molen geschützt und dient Fischerei und Yachten. Garavan liegt nordöstlich als eigener großer Sportboothafen. Die NGA nennt bei gutem Wetter östlich bis südöstlich der alten Einfahrt 10 bis 15 m, weiter außen 20 bis 25 m. Bei auf Ost oder Süd drehendem Wind muss die offene Reede verlassen werden. Ein ausgewiesener Ankerkreis liegt zugleich in einem Wasserflugzeuglandebereich; er ist deshalb kein beliebig nutzbarer Dauerliegeplatz. [@src-nga-pub131-2025, Abschn. 9.74, S. 199]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [],
+  "map": {
+    "bbox": [
+      6.95,
+      43.42,
+      7.65,
+      43.9
+    ],
+    "places": [
+      {
+        "label": "Golfe-Juan",
+        "lat": 43.55,
+        "lon": 7.1,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.60, S. 192 / PDF 201"
+      },
+      {
+        "label": "Antibes",
+        "lat": 43.583333333333336,
+        "lon": 7.133333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.64, S. 193 / PDF 202"
+      },
+      {
+        "label": "Nizza",
+        "lat": 43.7,
+        "lon": 7.283333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.67, S. 195 / PDF 204"
+      },
+      {
+        "label": "Villefranche",
+        "lat": 43.7,
+        "lon": 7.316666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.68, S. 196 / PDF 205"
+      },
+      {
+        "label": "Monaco",
+        "lat": 43.733333333333334,
+        "lon": 7.416666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.72, S. 197 / PDF 206"
+      },
+      {
+        "label": "Menton",
+        "lat": 43.78333333333333,
+        "lon": 7.516666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.74, S. 199 / PDF 208"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Golfe-Juan",
+        "lon": 7.1,
+        "lat": 43.55,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Antibes",
+        "lon": 7.133333333333334,
+        "lat": 43.583333333333336,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Nizza",
+        "lon": 7.283333333333333,
+        "lat": 43.7,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Villefranche",
+        "lon": 7.316666666666666,
+        "lat": 43.7,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Monaco",
+        "lon": 7.416666666666667,
+        "lat": 43.733333333333334,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Menton",
+        "lon": 7.516666666666667,
+        "lat": 43.78333333333333,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+  },
+  "cover_back": "Golfe-Juan und Cap d’Antibes leiten zu den niedrigen Ufern der Baie des Anges über. Östlich Nizzas steigen die Berge wieder näher an die Küste. Villefranche, Cap Ferrat, Monaco und Menton bilden weitere, landschaftlich klar voneinander getrennte Hafen- und Buchtenräume.\n\nFelsbänke schützen Golfe-Juan teilweise vor der offenen See und begrenzen zugleich seine Zufahrten. Antibes liegt unter alten Befestigungen, Nizza zwischen markanten Stadthügeln. In Monaco und Menton liegen mehrere getrennte Hafenbecken; Flughafenzonen, Heliportflächen und Schutzgebiete beanspruchen Teile des äußeren Wassers.\n\nDie Reeden unterscheiden sich nach Windschutz und Haltegrund. Ost- und Südostwinde belasten mehrere Einfahrten, während offene Plätze vor Menton bei südlichem Wind verlassen werden müssen. Natürlicher Schutz, zugewiesene Moorings und längenabhängige Ankerregeln sind deshalb gemeinsam zu beurteilen."
+}

@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-cote-d-azur-antibes-nizza-monaco-und-menton",
+  "source_commit": "845ec5b474a4101b02dccca7858dc95c2f6dbe01",
+  "title": "Antibes, Nizza, Monaco und Menton",
+  "title_short": "Antibes, Nizza, Monaco und Menton",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

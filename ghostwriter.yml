@@ -85,48 +85,66 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: 'Golfe-Juan: Bänke und Zufahrten'
       path: chapters/01-golfe-juan-und-cap-dantibes/sections/01-ueberblick.md
+    - id: sec-01-02-ankern-und-cap-dantibes
+      title: Ankern und Cap d’Antibes
+      path: chapters/01-golfe-juan-und-cap-dantibes/sections/02-ankern-und-cap-dantibes.md
   - id: ch-02-antibes-und-die-baie-des-anges
     title: Antibes und die Baie des Anges
     path: chapters/02-antibes-und-die-baie-des-anges
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Port Vauban
       path: chapters/02-antibes-und-die-baie-des-anges/sections/01-ueberblick.md
+    - id: sec-02-02-baie-des-anges-und-var-muendung
+      title: Baie des Anges und Var-Mündung
+      path: chapters/02-antibes-und-die-baie-des-anges/sections/02-baie-des-anges-und-var-muendung.md
   - id: ch-03-nizza
     title: Nizza
     path: chapters/03-nizza
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: 'Nizza: Hafen und Witterung'
       path: chapters/03-nizza/sections/01-ueberblick.md
+    - id: sec-03-02-becken-und-geregelte-einfahrt
+      title: Becken und geregelte Einfahrt
+      path: chapters/03-nizza/sections/02-becken-und-geregelte-einfahrt.md
   - id: ch-04-villefranche-und-saint-jean-cap-ferrat
     title: Villefranche und Saint-Jean-Cap-Ferrat
     path: chapters/04-villefranche-und-saint-jean-cap-ferrat
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Rade de Villefranche
       path: chapters/04-villefranche-und-saint-jean-cap-ferrat/sections/01-ueberblick.md
+    - id: sec-04-02-saint-jean-cap-ferrat-und-beaulieu
+      title: Saint-Jean-Cap-Ferrat und Beaulieu
+      path: chapters/04-villefranche-und-saint-jean-cap-ferrat/sections/02-saint-jean-cap-ferrat-und-beaulieu.md
   - id: ch-05-monaco
     title: Monaco
     path: chapters/05-monaco
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Monaco und seine Hafenräume
       path: chapters/05-monaco/sections/01-ueberblick.md
+    - id: sec-05-02-aussenliegen-und-beschraenkungen
+      title: Außenliegen und Beschränkungen
+      path: chapters/05-monaco/sections/02-aussenliegen-und-beschraenkungen.md
   - id: ch-06-menton
     title: Menton
     path: chapters/06-menton
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
-      title: Überblick
+      title: Cap Martin und Menton
       path: chapters/06-menton/sections/01-ueberblick.md
+    - id: sec-06-02-haefen-und-wetterabhaengige-reede
+      title: Häfen und wetterabhängige Reede
+      path: chapters/06-menton/sections/02-haefen-und-wetterabhaengige-reede.md
 public:
   show: true
 style:
@@ -150,3 +168,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
