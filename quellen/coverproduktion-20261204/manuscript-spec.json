@@ -1,0 +1,133 @@
+{
+  "branch": "buch/revier-ionisches-meer-kefalonia-und-ithaka",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.8.2–8.7; gedruckte S.133–135, PDF-S.134–136.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-ithaka",
+      "sections": [
+        {
+          "title": "Ithaka und der Golf von Molos",
+          "manuscript": "Ithaka ist hoch, gebirgig und überwiegend steil am Wasser. Der tiefe Golf von Molos schneidet von Osten fast bis zur Westseite ein; seine inneren Ufer sind ebenfalls steil. Vathi liegt in einer Seitenbucht an seiner Südostseite. Die tiefe Meerenge zwischen Ithaka und Kefalonia unterscheidet sich deutlich von den engen inneren Hafenräumen. Im Winter treten in Vathi häufig starke West- und Nordwestböen auf. [@src-nga-pub132-2020-stand2024, Abschn. 8.6, S. 134]"
+        },
+        {
+          "title": "Vathi und Frikes",
+          "manuscript": "Vor Vathi liegt eine kleine Insel mit einem auffälligen früheren Gefängnisgebäude. Zwischen ihr und dem Westufer nennt die NGA 14 m auf Schlick und Sand, östlich davon 16–18 m. Der kleine Handelspier besitzt im Quellenstand 7 m und dient unter anderem Fähren. Frikes an der Nordostseite liegt an einer offenen Bucht mit kleinem Hafen; die Vorlage nennt 3–6 m für den Ankerraum. In der südöstlichen Anfahrt liegt eine abgesetzte Stelle mit 9,1 m. Der offene Golf Afales im Nordwesten ist nach der NGA für sicheren Ankerhalt zu tief. [@src-nga-pub132-2020-stand2024, Abschn. 8.6–8.7, S. 134–135]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-fiskardo-und-nordkefalonia",
+      "sections": [
+        {
+          "title": "Fiskardo und die nördlichen Kaps",
+          "manuscript": "Das Kap Fiskardo an Kefalonias Nordostseite ist durch einen Rundturm und zwei ruinöse viereckige Türme gekennzeichnet. Die kleine Bucht öffnet sich unmittelbar südlich davon; das Dorf liegt an ihrem Westufer und besitzt einen durch Wellenbrecher geschützten Kleinfahrzeughafen. Für Küstenfahrzeuge mit Ortskenntnis nennt die NGA am Buchtenkopf 14 m und guten Halt. Sie beschreibt damit eine historische Reede, keine heutige Belegungs- oder Liegeplatzgarantie. [@src-nga-pub132-2020-stand2024, Abschn. 8.5, S. 134]"
+        },
+        {
+          "title": "Assos und die offene Westseite",
+          "manuscript": "Südlich des Nordkaps Dafnoudi begleiten hohe rötliche Kliffs die Küste. Weiter südwestlich liegt die tiefe, ausgesetzte Myrtos-Bucht. Die Assos-Halbinsel an ihrer Nordostseite besitzt zwei Gipfel und auffällige Festungsruinen. Unmittelbar nördlich davon nennt die NGA einen zeitweiligen Ankerraum auf 24–31 m. Zwischen Atheras und Gerogombos stehen steile Kliffs; Gerogombos bildet das felsige Südwestkap. Die offenen Westküstenplätze besitzen eine andere Wetterexposition als die geschützten Ostbuchten. [@src-nga-pub132-2020-stand2024, Abschn. 8.4, S. 134]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-sami-und-poros",
+      "sections": [
+        {
+          "title": "Sami und Agia Efimia",
+          "manuscript": "Die große Bucht von Sami liegt westlich des felsigen Kaps Dikhali. Sie bietet nach der NGA Schutz gegen alle Richtungen außer Norden. Sami am Südufer besitzt einen durch zwei Molen geschützten Hafen mit 5–7 m im Quellenstand, genutzt von Küstenschifffahrt und Fähren. Vor dem Ort nennt die Vorlage 7 m als Ankertiefe. Agia Efimia liegt am Nordwestende der größeren Bucht; vor dem Pier sind 4–14 m und guter Halt beschrieben. [@src-nga-pub132-2020-stand2024, Abschn. 8.5, S. 134]"
+        },
+        {
+          "title": "Poros und die Südostküste",
+          "manuscript": "Poros liegt nordwestlich des steilen Ostkaps Kapri. Die NGA führt am Kap Poros ein auffälliges Gebäude als Landmarke auf und bezeichnet die kleine Bucht nördlich des Kaps als Ankerverbotsbereich. Weiter nordwestlich folgt die steile Küste bis Dikhali; das Kap Sikia besitzt dort eine auffällige senkrechte Felswand von 30–40 m Höhe. Für eine kleine Bucht unmittelbar südlich Dikhali nennt die Quelle sommerliches, vorübergehendes Ankern auf 18–22 m. [@src-nga-pub132-2020-stand2024, Abschn. 8.5, S. 134]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-argostoli-und-lixouri",
+      "sections": [
+        {
+          "title": "Golf von Argostoli und Lixouri",
+          "manuscript": "Der lange Golf von Argostoli öffnet sich zwischen Agios Georgios und Lardhigos. Sein östliches Ufer ist hoch und steil, die Westseite niedriger. Im Fahrwasser beschreibt die NGA 18–28 m, zum Kopf hin 11 m und weniger. Lixouri an der Westseite besitzt einen von zwei Wellenbrechern geschützten Hafen mit 4–5 m im Quellenstand; größere Fahrzeuge finden vor der Einfahrt einen beschriebenen Ankerraum auf 11–18 m Schlick. Im Winter treten im Golf häufig schwere Böen auf. [@src-nga-pub132-2020-stand2024, Abschn. 8.2, S. 133]"
+        },
+        {
+          "title": "Argostoli: innere Bucht und Hindernisse",
+          "manuscript": "Argostoli liegt an der Westseite eines geschützten inneren Einschnitts. Der Handelspier wird mit 210 m Länge und 5,5–7 m beschrieben; vor ihm führt eine Anfahrt mit 6,1–7 m. Größere Fahrzeuge liegen im mittleren Buchtraum auf 18 m weichem Schlick. Obelisk am Damm, Friedhofskapelle und Windmühlen dienen der Orientierung. Die NGA warnt vor durch Erdbeben verursachten Tiefen- und Geländeveränderungen. Bei der Kraftwerksanlage reichen Leitungen bis 240 m ins Wasser; ihre Lage ist gesondert zu berücksichtigen. [@src-nga-pub132-2020-stand2024, Abschn. 8.3, S. 133–134]"
+        },
+        {
+          "title": "Vardiani und südliche Anfahrt",
+          "manuscript": "Die niedrige Insel Vardiani vor dem Golf ist von einem Riff unter 9 m Tiefe eingefasst, das nach Westen bis 0,5 sm vorsteht. Die Verbindung zum nördlichen Festland ist überwiegend unrein und nach der NGA nur kleinen Fahrzeugen mit Ortskenntnis zugänglich. Am Südostkap Mounda reicht ein Riff mit 2,4 m geringster Tiefe etwa 1,7 sm nach Südosten. Eine großzügig erscheinende Außenansteuerung ersetzt daher weder den Abstand zu den Riffen noch den Abgleich mit der aktuellen Karte. [@src-nga-pub132-2020-stand2024, Abschn. 8.2, S. 133]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-hnhs-ntm-20261204",
+      "type": "webpage",
+      "title": "Notices to Mariners",
+      "author": [
+        {
+          "literal": "Hellenic Navy Hydrographic Service"
+        }
+      ],
+      "URL": "https://hnhs.gr/en/online-services/notices-to-mariners/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "map": {
+    "bbox": [
+      20.25,
+      38,
+      20.92,
+      38.58
+    ],
+    "places": [
+      {
+        "label": "Vathi",
+        "lat": 38.36666666666667,
+        "lon": 20.716666666666665,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "8.6, S.134"
+      },
+      {
+        "label": "Fiskardo",
+        "lat": 38.46666666666667,
+        "lon": 20.583333333333332,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "8.5, S.134"
+      },
+      {
+        "label": "Sami",
+        "lat": 38.266666666666666,
+        "lon": 20.65,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "8.5, S.134"
+      },
+      {
+        "label": "Argostoli",
+        "lat": 38.18333333333333,
+        "lon": 20.516666666666666,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "8.3, S.133"
+      },
+      {
+        "label": "Lixouri",
+        "lat": 38.2,
+        "lon": 20.45,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "8.2, S.133"
+      }
+    ],
+    "labels": [],
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+  },
+  "cover_back": "Kefalonia und Ithaka liegen beiderseits einer tiefen Meerenge. An der Ostseite Kefalonias folgen Fiskardo, Sami und Poros; im Südwesten öffnet sich der lange Golf von Argostoli. Ithakas großer Molos-Einschnitt führt zu Vathi und weiteren kleinen Küstenbuchten.\n\nHohe Berge und steile Ufer bestimmen beide Inseln. Im Westen Kefalonias liegen die offene Myrtos-Bucht und die befestigte Assos-Halbinsel. Ithakas stärker gegliederte Ostküste bietet kleinere Einschnitte, während die nordwestlichen Golfräume teilweise zu tief für verlässlichen Ankerraum bleiben.\n\nDer Schutz der inneren Buchten unterscheidet sich deutlich von der Exposition ihrer Zugänge. Nordwind steht in Sami offen hinein; winterliche Böen treffen Vathi und Argostoli. Riffe, Leitungen und durch Erdbeben veränderliche Tiefen begrenzen die Übertragbarkeit älterer Hafenangaben."
+}

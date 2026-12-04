@@ -1,23 +1,13 @@
 # Kapitel 4 – Argostoli und Lixouri
 
-## Kurzbeschreibung
-
-Golf von Argostoli, Stadthafen und Lixouri.
-
-## Ziel des Kapitels
-
-Argostoli und Lixouri so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Überblick | `revision` |
+| 4.1 | Golf von Argostoli und Lixouri | `revision` |
+| 4.2 | Argostoli: innere Bucht und Hindernisse | `revision` |
+| 4.3 | Vardiani und südliche Anfahrt | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
