@@ -1,0 +1,31 @@
+{
+  "book_branch": "buch/sizilien-und-malta",
+  "reviewed_book_commit": "2bd5c3598fb8b9bb1db20f1fd8828f2429cd5b9b",
+  "approved_at": "2026-12-04T00:30:08+01:00",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170384731
+  },
+  "confirmation": "Alle 42 als Buchbilder freigeben – ausdrückliche Antwort im Chat am 04.12.2026 auf die vorgelegte vollständige Medienübersicht. Keine Druckfreigabe.",
+  "images": [
+    {
+      "id": "ref-img-gebietsskizze-sizilien-und-malta-skizzenstil-202",
+      "file": "reference-images/ref-img-gebietsskizze-sizilien-und-malta-skizzenstil-202.png",
+      "sha256": "14edf3b669aea8506c8f249cba5cdb39056f50b03eb82b6ba12b691dc9af0f64"
+    },
+    {
+      "id": "ref-img-cover-sizilien-und-malta-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-sizilien-und-malta-portolan-2026-12-04.png",
+      "sha256": "555d8bc920cb443ba3e073d546909857413a1aa5d27d11e8ff51211a9cdd666f"
+    }
+  ],
+  "cover_components": {
+    "front.png": "555d8bc920cb443ba3e073d546909857413a1aa5d27d11e8ff51211a9cdd666f",
+    "back.png": "ed7f0c0867c4767ec91115579392a5cea533f90d27a7616eddacd0458231a38c",
+    "spine.png": "12196a5ae1d8553775d144f8187b4fb73c212d631ab5ff22fa77afaccc19b45a",
+    "umschlag-vorschau.png": "b76a37600d875e4d745ad8bb46d8183f61df1d4e46441c8eccf8d42736ca9f38"
+  },
+  "print_ready": false
+}
