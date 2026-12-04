@@ -1,0 +1,20 @@
+{
+  "branch": "buch/revier-tunesien-und-libyen-tripolitanien",
+  "expected_head": "3b4d477c31d4d1df73ed37ebb105688f43408580",
+  "source": "NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020; vom Nutzer bereitgestellte Fassung berichtigt bis 06.04.2024. Abschn. 1.1–1.15, gedruckte S. 3–11, PDF-S. 14–22. Die Orts-, Tiefen- und Hafenbeschreibungen sind dieser historische Quellenstand; zahlreiche Einzelmeldungen sind ausdrücklich älter. Keine heutige Betriebs-, Sicherheits- oder Yachtzugangszusage.",
+  "section_count": 11,
+  "manuscript_approval": false,
+  "writing_approval_changed": false,
+  "source_file_sha256": [
+    {
+      "file": "pub131-2025.pdf",
+      "pages": 521,
+      "sha256": "ab23256a81490e9dd4ccd883b829901fb8b06accaf90ab41a142f7a929f9eeaf"
+    },
+    {
+      "file": "pub132-2020.pdf",
+      "pages": 301,
+      "sha256": "aac71644e35de5e2b2f982d828e9b83254bd62be7c6edcbb44305f9645c3fff2"
+    }
+  ]
+}

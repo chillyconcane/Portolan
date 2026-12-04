@@ -85,24 +85,48 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Küstenraum und Quellenstand
       path: chapters/01-zuwara-und-mellitah/sections/01-ueberblick.md
+    - id: sec-01-02-zuwara-und-die-offenen-buchten
+      title: Zuwara und die offenen Buchten
+      path: chapters/01-zuwara-und-mellitah/sections/02-zuwara-und-die-offenen-buchten.md
+    - id: sec-01-03-mellitah-zawiya-und-offshore-anlagen
+      title: Mellitah, Zawiya und Offshore-Anlagen
+      path: chapters/01-zuwara-und-mellitah/sections/03-mellitah-zawiya-und-offshore-anlagen.md
+    - id: sec-01-04-laenderhinweis-vom-04-12-2026
+      title: Länderhinweis vom 04.12.2026
+      path: chapters/01-zuwara-und-mellitah/sections/04-laenderhinweis-vom-04-12-2026.md
   - id: ch-02-tripolis
     title: Tripolis
     path: chapters/02-tripolis
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Tripolis und seine äußeren Riffe
       path: chapters/02-tripolis/sections/01-ueberblick.md
+    - id: sec-02-02-wind-refraktion-und-marrobbio
+      title: Wind, Refraktion und Marrobbio
+      path: chapters/02-tripolis/sections/02-wind-refraktion-und-marrobbio.md
+    - id: sec-02-03-hafenbecken-reede-und-gefahren
+      title: Hafenbecken, Reede und Gefahren
+      path: chapters/02-tripolis/sections/03-hafenbecken-reede-und-gefahren.md
   - id: ch-03-al-chums-und-misrata
     title: Al-Chums und Misrata
     path: chapters/03-al-chums-und-misrata
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Al-Chums und die westliche Zwischenküste
       path: chapters/03-al-chums-und-misrata/sections/01-ueberblick.md
+    - id: sec-03-02-bis-misrata-riffe-und-windstrom
+      title: 'Bis Misrata: Riffe und Windstrom'
+      path: chapters/03-al-chums-und-misrata/sections/02-bis-misrata-riffe-und-windstrom.md
+    - id: sec-03-03-misrata-und-getrennte-quellenstaende
+      title: Misrata und getrennte Quellenstände
+      path: chapters/03-al-chums-und-misrata/sections/03-misrata-und-getrennte-quellenstaende.md
+    - id: sec-03-04-amtliche-hafeninformation-abruf-04-12-2026
+      title: Amtliche Hafeninformation, Abruf 04.12.2026
+      path: chapters/03-al-chums-und-misrata/sections/04-amtliche-hafeninformation-abruf-04-12-2026.md
 public:
   show: true
 style:
@@ -126,3 +150,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

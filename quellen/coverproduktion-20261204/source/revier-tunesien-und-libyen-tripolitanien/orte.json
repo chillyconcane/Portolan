@@ -1,0 +1,114 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Ras Ajdir",
+      "point": {
+        "lat": 33.166666666666664,
+        "lon": 11.566666666666666
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.2, S. 3 / PDF 14"
+    },
+    {
+      "label": "Zuwara",
+      "point": {
+        "lat": 32.93333333333333,
+        "lon": 12.116666666666667
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.5, S. 4 / PDF 15"
+    },
+    {
+      "label": "Mellitah",
+      "point": {
+        "lat": 32.86666666666667,
+        "lon": 12.233333333333333
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.5, S. 4 / PDF 15"
+    },
+    {
+      "label": "Tripolis",
+      "point": {
+        "lat": 32.9,
+        "lon": 13.183333333333334
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.8, S. 5 / PDF 16"
+    },
+    {
+      "label": "Al-Chums",
+      "point": {
+        "lat": 32.68333333333333,
+        "lon": 14.25
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.12, S. 8 / PDF 19"
+    },
+    {
+      "label": "Misrata",
+      "point": {
+        "lat": 32.36666666666667,
+        "lon": 15.216666666666667
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.15, S. 10 / PDF 21"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Koordinaten aus den gelesenen NGA-Fundstellen, in Dezimalgrad umgerechnet. Die grobe Bbox ist keine Staats-, Schutz- oder Sicherheitsgrenze. Aktuelle Sperrgebiete und Minengefahren sind nicht als vollständig kartiert zu verstehen.",
+  "sources": [
+    {
+      "id": "src-lpma-misrata-west",
+      "type": "webpage",
+      "title": "Misrata Port",
+      "author": [
+        {
+          "literal": "Libyan Ports and Maritime Transport Authority"
+        }
+      ],
+      "URL": "https://lpma.gov.ly/en/ports/misrata-port",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    },
+    {
+      "id": "src-fcdo-libya-west",
+      "type": "webpage",
+      "title": "Libya travel advice – Warnings and insurance",
+      "author": [
+        {
+          "literal": "Foreign, Commonwealth & Development Office"
+        }
+      ],
+      "URL": "https://www.gov.uk/foreign-travel-advice/libya",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Aktualisiert 21.07.2026, gültig und abgerufen 04.12.2026. Differenzierter Länderhinweis; keine Hafen- oder Yachtzugangsfreigabe.",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            7,
+            21
+          ]
+        ]
+      }
+    }
+  ],
+  "primary_nautical_source": "NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020; vom Nutzer bereitgestellte Fassung berichtigt bis 06.04.2024. Abschn. 1.1–1.15, gedruckte S. 3–11, PDF-S. 14–22. Die Orts-, Tiefen- und Hafenbeschreibungen sind dieser historische Quellenstand; zahlreiche Einzelmeldungen sind ausdrücklich älter. Keine heutige Betriebs-, Sicherheits- oder Yachtzugangszusage."
+}

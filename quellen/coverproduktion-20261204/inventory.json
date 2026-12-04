@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-tunesien-und-libyen-tripolitanien",
+    "branch": "buch/revier-tunesien-und-libyen-tripolitanien",
+    "sha": "3b4d477c31d4d1df73ed37ebb105688f43408580",
+    "library": {
+      "title_short": "Tripolitanien",
+      "title": "Tripolitanien"
+    },
+    "manuscript_source": "NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020; vom Nutzer bereitgestellte Fassung berichtigt bis 06.04.2024. Abschn. 1.1–1.15, gedruckte S. 3–11, PDF-S. 14–22. Die Orts-, Tiefen- und Hafenbeschreibungen sind dieser historische Quellenstand; zahlreiche Einzelmeldungen sind ausdrücklich älter. Keine heutige Betriebs-, Sicherheits- oder Yachtzugangszusage.",
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Koordinaten aus den gelesenen NGA-Fundstellen, in Dezimalgrad umgerechnet. Die grobe Bbox ist keine Staats-, Schutz- oder Sicherheitsgrenze. Aktuelle Sperrgebiete und Minengefahren sind nicht als vollständig kartiert zu verstehen.",
+    "coordinate_sources": [
+      "src-nga-pub132-2020-stand2024"
+    ]
+  }
+]

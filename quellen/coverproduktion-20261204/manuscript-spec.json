@@ -1,0 +1,210 @@
+{
+  "branch": "buch/revier-tunesien-und-libyen-tripolitanien",
+  "source": "NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020; vom Nutzer bereitgestellte Fassung berichtigt bis 06.04.2024. Abschn. 1.1–1.15, gedruckte S. 3–11, PDF-S. 14–22. Die Orts-, Tiefen- und Hafenbeschreibungen sind dieser historische Quellenstand; zahlreiche Einzelmeldungen sind ausdrücklich älter. Keine heutige Betriebs-, Sicherheits- oder Yachtzugangszusage.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-zuwara-und-mellitah",
+      "sections": [
+        {
+          "title": "Küstenraum und Quellenstand",
+          "manuscript": "Die niedrige Küste von Ras Ajdir bis Zuwara ist im NGA-Quellenstand von flachen Bänken gesäumt. Bei Ras Ajdir und Ras at Talijah reichen Untiefen bis 6 sm nach Norden und Osten. Küstennah setzt starker Strom südöstlich. Die Beschreibung der libyschen Küste warnt allgemein vor nur kleinmaßstäblich erfassten und teilweise unkartierten Hindernissen, Thunfischnetzen und Kabelschutzzonen. Diese Hinweise werden als Grenzen der historischen Vorlage geführt; eine heutige Freihaltung des Küstenwassers ist nicht belegt. [@src-nga-pub132-2020-stand2024, Abschn. 1.1–1.2, S. 3]"
+        },
+        {
+          "title": "Zuwara und die offenen Buchten",
+          "manuscript": "Zuwaras kleiner Molenhafen besitzt nach NGA 4 bis 5 m, jedoch unregelmäßige Tiefen und Untiefen in der Ansteuerung. Er wird nur für kleine, ortskundige Fahrzeuge beschrieben. Ein gefährliches Wrack liegt nördlich. Marsa Zuwaghah und Sabratha weiter östlich werden mit 5 bis 7 m über Fels als kleine Fischerei- und Küstenliegeräume genannt. Die Ruinen des Amphitheaters bei Sabratha gehören zum beschriebenen Uferbild, nicht zu einem nautischen Schutzmerkmal. [@src-nga-pub132-2020-stand2024, Abschn. 1.5, S. 4]"
+        },
+        {
+          "title": "Mellitah, Zawiya und Offshore-Anlagen",
+          "manuscript": "Mellitah ist in der Vorlage ein Gas-, Schwefel-, Rohöl- und Kondensathafen mit Schlepperbecken, kein beschriebener Yachtstützpunkt. Einpunktliegeplätze, Rohrleitungen und betriebliche Warteflächen liegen davor. Zawiyas Ladeplätze liegen offen; starke Winde können den Betrieb unterbrechen, die Maschine muss im dargestellten Verfahren einsatzbereit bleiben. Die Reede wird auf 25 m über Sand auf Fels genannt. Bouri und Al Jurf liegen weit draußen mit eigenen Plattform-, Lade- und Sperrräumen. Deren damalige Schiffsmaße begründen keine heutige Betriebsbestätigung. [@src-nga-pub132-2020-stand2024, Abschn. 1.4–1.6, S. 4–5]"
+        },
+        {
+          "title": "Länderhinweis vom 04.12.2026",
+          "manuscript": "Das FCDO rät im Stand 04.12.2026 für große Teile Libyens von jeder Reise ab, für Tripolis und Misrata von nicht notwendigen Reisen. Die Differenzierung ist keine Erlaubnis zur Yachtansteuerung; Hafen- und Einreisezugang sind damit nicht bestätigt. [@src-fcdo-libya-west]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-tripolis",
+      "sections": [
+        {
+          "title": "Tripolis und seine äußeren Riffe",
+          "manuscript": "Tripolis, in der NGA Tarabulus, liegt in einer flachen Küstenoase. Die ummauerte Altstadt steht auf felsigem Vorsprung; der Hafen liegt nordöstlich. Ras az Zur säumt die spanische Mole, Kaliyusha Reef zieht ostnordöstlich hinaus und besitzt 2,7 m. Das Riff bricht bei starkem Nordwind, ein gefährliches Wrack liegt an seinem Ostteil. Die Zufahrt führt durch einen markierten Riffdurchlass. Die 2018 außer Betrieb gemeldeten Richtfeuer werden ausdrücklich als alte Meldung geführt. [@src-nga-pub132-2020-stand2024, Abschn. 1.8, S. 5–6]"
+        },
+        {
+          "title": "Wind, Refraktion und Marrobbio",
+          "manuscript": "Die NGA beschreibt im Winter vorherrschenden Nord- und Nordwestwind, im Sommer Nordost. Heißer, staubiger Südwind beeinträchtigt im Frühjahr und Herbst die Sicht. Refraktion kann Entfernungen stark verfälschen. Nordwind oder Marrobbio, eine Folge von Wellen und Schwingungen, kann den Wasserstand um 1 m heben. Der zugehörige Oberflächenstrom kann mit über 3 kn quer oder durch die Einfahrt setzen, sich nach kurzer Zeit kräftig umkehren und Wirbel sowie Kabbelung verursachen. Diese historische Beobachtung ersetzt keine aktuelle Wasserstands- oder Strommeldung. [@src-nga-pub132-2020-stand2024, Abschn. 1.8, S. 5–6]"
+        },
+        {
+          "title": "Hafenbecken, Reede und Gefahren",
+          "manuscript": "Die Vorlage nennt gebaggerte Zufahrten mit 12 m über mindestens 150 m Breite sowie getrennte innere und äußere Hafenräume mit Marineanlagen. Die Reede nordwestlich der Nordmole gilt als gut haltend, enthält aber Wracks an ihren Rändern und weitere Wracks östlich davon. Plötzliche Böen, besonders zwischen Oktober und Februar, können Ankern sehr gefährlich machen. Östlich der Nordmole bestehen Kabelverbote; die Quelle bezeichnet weitere Ansteuerungsflächen als vermint. Dieser Quellenstand darf weder als heutiger Minenplan noch als Nachweis geräumter Gewässer ausgelegt werden. [@src-nga-pub132-2020-stand2024, Abschn. 1.8–1.9, S. 6–8]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-al-chums-und-misrata",
+      "sections": [
+        {
+          "title": "Al-Chums und die westliche Zwischenküste",
+          "manuscript": "Zwischen Tripolis und Al-Chums beschreibt die NGA niedrige Kaps, vorgelagerte Felsen, Kabel und verminte beziehungsweise gesperrte Küstenflächen. Die Entfernungsangabe zwischen Tajura und Hallab ist in der Vorlage offensichtlich widersprüchlich und wird nicht übernommen. Al-Chums wird als künstlicher Handels- und Marinehafen mit 150 m Einfahrtsbreite beschrieben. Die angegebenen 8 bis 12 m an den älteren Kais und der damalige Tageslichtbetrieb sind historische Betriebsangaben, keine heutige Zusage. Eine Offshore-Reede liegt außerhalb der Kabelbereiche. [@src-nga-pub132-2020-stand2024, Abschn. 1.9–1.12, S. 7–9]"
+        },
+        {
+          "title": "Bis Misrata: Riffe und Windstrom",
+          "manuscript": "Östlich Al-Chums folgen Kraftwerksanlagen, kleine Küstenreeden und der flache Felsvorsprung Ras al Barq bei Qasr Ahmad. Riffe reichen abschnittsweise weit vor; die NGA nennt gestrandete und gefährliche Wracks. Zwischen Al-Chums und Misrata ist der Strom stark windabhängig: Bei winterlichem Nordwest wird südwestlicher beziehungsweise an Misrata südöstlicher Strom bis 4 kn beschrieben. Die örtlichen Aussagen gelten jeweils für ihren Küstenabschnitt und dürfen nicht zu einer einzigen gleichgerichteten Küstenströmung zusammengefasst werden. [@src-nga-pub132-2020-stand2024, Abschn. 1.12–1.15, S. 8–10]"
+        },
+        {
+          "title": "Misrata und getrennte Quellenstände",
+          "manuscript": "Qasr Ahmad beziehungsweise Misrata ist ein Wellenbrecherhafen mit Fracht-, Ro-Ro-, Container- und Stahlwerksanlagen. Die NGA nennt 13 m im Einfahrtskanal, 12 m im Wendebecken und 11 bis 12 m an älteren Handelskais. Ihre Reede ostnordöstlich Ras al Barqs besitzt 25 bis 37 m und schlechten Halt; bei drohendem Starkwind soll sie nach der Vorlage verlassen werden. Versandung verändert die gebaggerten Tiefen. [@src-nga-pub132-2020-stand2024, Abschn. 1.15, S. 10–11]"
+        },
+        {
+          "title": "Amtliche Hafeninformation, Abruf 04.12.2026",
+          "manuscript": "Die libysche Hafenbehörde führt Misrata als aktiven Hafen mit Freizonen- und Umschlagfunktionen. Ihre undatierte Übersicht nennt 13 m als „Draft Depth“, vierzehn Liegeplätze und insgesamt 2.400 m Kailänge. Diese zusammenfassenden Betreiberwerte bilden einen eigenen Abrufstand; sie bestätigen keine einzelne NGA-Kaitiefe und keinen Zugang für Freizeitfahrzeuge. [@src-lpma-misrata-west]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-lpma-misrata-west",
+      "type": "webpage",
+      "title": "Misrata Port",
+      "author": [
+        {
+          "literal": "Libyan Ports and Maritime Transport Authority"
+        }
+      ],
+      "URL": "https://lpma.gov.ly/en/ports/misrata-port",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    },
+    {
+      "id": "src-fcdo-libya-west",
+      "type": "webpage",
+      "title": "Libya travel advice – Warnings and insurance",
+      "author": [
+        {
+          "literal": "Foreign, Commonwealth & Development Office"
+        }
+      ],
+      "URL": "https://www.gov.uk/foreign-travel-advice/libya",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Aktualisiert 21.07.2026, gültig und abgerufen 04.12.2026. Differenzierter Länderhinweis; keine Hafen- oder Yachtzugangsfreigabe.",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            7,
+            21
+          ]
+        ]
+      }
+    }
+  ],
+  "map": {
+    "bbox": [
+      11.3,
+      32.15,
+      15.5,
+      34.1
+    ],
+    "places": [
+      {
+        "label": "Ras Ajdir",
+        "lat": 33.166666666666664,
+        "lon": 11.566666666666666,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "1.2, S. 3 / PDF 14"
+      },
+      {
+        "label": "Zuwara",
+        "lat": 32.93333333333333,
+        "lon": 12.116666666666667,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "1.5, S. 4 / PDF 15"
+      },
+      {
+        "label": "Mellitah",
+        "lat": 32.86666666666667,
+        "lon": 12.233333333333333,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "1.5, S. 4 / PDF 15"
+      },
+      {
+        "label": "Tripolis",
+        "lat": 32.9,
+        "lon": 13.183333333333334,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "1.8, S. 5 / PDF 16"
+      },
+      {
+        "label": "Al-Chums",
+        "lat": 32.68333333333333,
+        "lon": 14.25,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "1.12, S. 8 / PDF 19"
+      },
+      {
+        "label": "Misrata",
+        "lat": 32.36666666666667,
+        "lon": 15.216666666666667,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "1.15, S. 10 / PDF 21"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Ras Ajdir",
+        "lon": 11.566666666666666,
+        "lat": 33.166666666666664,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Zuwara",
+        "lon": 12.116666666666667,
+        "lat": 32.93333333333333,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Mellitah",
+        "lon": 12.233333333333333,
+        "lat": 32.86666666666667,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Tripolis",
+        "lon": 13.183333333333334,
+        "lat": 32.9,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Al-Chums",
+        "lon": 14.25,
+        "lat": 32.68333333333333,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Misrata",
+        "lon": 15.216666666666667,
+        "lat": 32.36666666666667,
+        "source": "src-nga-pub132-2020-stand2024"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Koordinaten aus den gelesenen NGA-Fundstellen, in Dezimalgrad umgerechnet. Die grobe Bbox ist keine Staats-, Schutz- oder Sicherheitsgrenze. Aktuelle Sperrgebiete und Minengefahren sind nicht als vollständig kartiert zu verstehen."
+  },
+  "cover_back": "Tripolitanien reicht von der tunesischen Grenze über Zuwara und Mellitah nach Tripolis, Al-Chums und Misrata. Die Küste bleibt über weite Strecken niedrig. Kleine felsige Vorsprünge, offene Buchten und flache Bänke gliedern den Übergang zwischen Küstenorten und großen Hafenanlagen.\n\nDie Hafenfunktionen unterscheiden sich deutlich: kleine Fischereibecken, künstliche Handelshäfen, Marinebereiche und spezialisierte Öl- und Gasterminals. Vor den Einfahrten liegen Riffe, Kabel und Wracks; weiter draußen folgen Offshore-Felder. Die historischen Beschreibungen erlauben keine Gleichsetzung zwischen vorhandenen Anlagen und zugänglichen Gastliegeplätzen.\n\nWinterlicher Nordwestwind kann schwere See an offenen Reeden und Hafeneinfahrten erzeugen. Staubwind und Refraktion beeinträchtigen die Sicht und Entfernungsschätzung. Vor Tripolis kommen zeitweise starke, rasch wechselnde Strömungen hinzu; natürlicher Windschutz und große gebaggerte Tiefen beschreiben deshalb allein keinen verlässlichen Aufenthalt."
+}
