@@ -332,7 +332,7 @@ sources:
     title: Für die Recherche verwendete Quellen
 
 public:
-  show: true
+  show: false
 
 cover:
   image: cover/front.png
