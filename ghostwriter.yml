@@ -85,40 +85,55 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Smir und Kabila
       path: chapters/01-marina-smir-kabila-und-mdiq/sections/01-ueberblick.md
+    - id: sec-01-02-mdiq-und-cabo-negro
+      title: M’diq und Cabo Negro
+      path: chapters/01-marina-smir-kabila-und-mdiq/sections/02-mdiq-und-cabo-negro.md
   - id: ch-02-von-cap-mazari-bis-al-hoceima
     title: Von Cap Mazari bis Al Hoceïma
     path: chapters/02-von-cap-mazari-bis-al-hoceima
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Mazari, Oued Laou und Banco Cotelle
       path: chapters/02-von-cap-mazari-bis-al-hoceima/sections/01-ueberblick.md
+    - id: sec-02-02-pescadores-cala-iris-und-cap-baba
+      title: Pescadores, Cala Iris und Cap Baba
+      path: chapters/02-von-cap-mazari-bis-al-hoceima/sections/02-pescadores-cala-iris-und-cap-baba.md
   - id: ch-03-al-hoceima
     title: Al Hoceïma
     path: chapters/03-al-hoceima
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Bucht und Hafen Al Hoceïma
       path: chapters/03-al-hoceima/sections/01-ueberblick.md
+    - id: sec-03-02-reeden-und-sportbootbereich
+      title: Reeden und Sportbootbereich
+      path: chapters/03-al-hoceima/sections/02-reeden-und-sportbootbereich.md
   - id: ch-04-melilla-und-nador
     title: Melilla und Nador
     path: chapters/04-melilla-und-nador
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Trois Fourches und die Ansteuerung Melillas
       path: chapters/04-melilla-und-nador/sections/01-ueberblick.md
+    - id: sec-04-02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen
+      title: 'Melilla und Nador: ein Zufahrtsraum, getrennte Häfen'
+      path: chapters/04-melilla-und-nador/sections/02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen.md
   - id: ch-05-islas-chafarinas-und-saidia
     title: Islas Chafarinas und Saïdia
     path: chapters/05-islas-chafarinas-und-saidia
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Chafarinas und Ras el Ma
       path: chapters/05-islas-chafarinas-und-saidia/sections/01-ueberblick.md
+    - id: sec-05-02-moulouya-und-saidia
+      title: Moulouya und Saïdia
+      path: chapters/05-islas-chafarinas-und-saidia/sections/02-moulouya-und-saidia.md
 public:
   show: true
 style:
@@ -142,3 +157,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

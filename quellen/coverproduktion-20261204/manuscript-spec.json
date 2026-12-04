@@ -1,0 +1,199 @@
+{
+  "branch": "buch/revier-marokko-und-algerien-marokkanische-mittelmeerkueste",
+  "source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 5.1–5.15, gedruckte S. 95–103, PDF-S. 104–112. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-marina-smir-kabila-und-mdiq",
+      "sections": [
+        {
+          "title": "Smir und Kabila",
+          "manuscript": "Die Ensenada de Ceuta zieht von Almina südwärts bis Cabo Negro. Stellenweise felsiger Grund und saisonale Thunfischnetze begrenzen das Außenliegen. Marina Smir nennt die NGA als Einklarierungshafen mit von der Marine kontrollierten Bewegungen und gemeldeten 3 m in der Einfahrt. Für Kabila an der Smir-Mündung nennt sie ein Minimum von 2,5 m an der Ostseite des Kanals. Beide Werte sind Quellenstand Juli 2025, keine garantierten heutigen Durchfahrtstiefen. [@src-nga-pub131-2025, Abschn. 5.3, S. 96]"
+        },
+        {
+          "title": "M’diq und Cabo Negro",
+          "manuscript": "M’diqs kleiner Hafen liegt östlich des Ortes und dient Küstenfahrzeugen und Yachten. Die NGA nennt am Hauptkai 5 m und außen Sandankergrund auf 10 bis 22 m mit Schutz gegen Süd und Südsüdost, jedoch Offenheit nach Norden. Cabo Negro ist klippig und von Monte Taifor überragt. Vor dem Kap treten zeitweise starke Tidenströme und innerhalb von 1 sm Wirbel auf. [@src-nga-pub131-2025, Abschn. 5.4–5.5, S. 96]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-von-cap-mazari-bis-al-hoceima",
+      "sections": [
+        {
+          "title": "Mazari, Oued Laou und Banco Cotelle",
+          "manuscript": "Mazaris Bucht besitzt nach NGA 13 bis 15 m über Sand; auflandiger Wind baut schwere See auf. Vor Oued Laou liegen mehrere Kabel, darunter ein als unkartiert gemeldetes. Banco Cotelle östlich Targa ist eine ununtersuchte Meldung von etwa 1,5 m, ohne verlässliche Brandungsanzeige. Die NGA verlangt hier 2 bis 3 sm Abstand. Die Meldung bleibt als ungesicherte Quellenangabe kenntlich und wird nicht in eine genaue Kartenposition umgerechnet. [@src-nga-pub131-2025, Abschn. 5.6–5.7, S. 96–97]"
+        },
+        {
+          "title": "Pescadores, Cala Iris und Cap Baba",
+          "manuscript": "Pointe des Pêcheurs ist dunkel und klippig mit turmartigem Fels auf dem Gipfel. Die westliche Bucht bietet bei gutem Wetter örtlichen Schutz, doch frische Brisen schicken schwere Dünung hinein. Iris ist über ein Riff mit weniger als 1,8 m ans Festland angebunden; die NGA nennt westlich 6 bis 11 m nur bei ruhigem, beständigem Wetter. Vor Cap Baba kann westsetzender Strom 2 kn erreichen. Kabel bei Vélez de la Gomera begrenzen die vorübergehenden Liegeplätze. [@src-nga-pub131-2025, Abschn. 5.7–5.8, S. 97]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-al-hoceima",
+      "sections": [
+        {
+          "title": "Bucht und Hafen Al Hoceïma",
+          "manuscript": "Die Bucht liegt zwischen Ras Tarf und Ras Sidi Chaib, an den Seiten gebirgig, am Scheitel niedrig. Al Hoceïma liegt an ihrer Westseite und ist nach NGA Fischerei-, Marine- und Einklarierungshafen. Starke winterliche Nordoststürme verursachen schwere Schäden; der Strom ist windabhängig und unregelmäßig. Die Einfahrt besitzt nach der Ausgabe 13 bis 20 m, innen liegen meist weniger als 6 m; Versandung bleibt ausdrücklich genannt. [@src-nga-pub131-2025, Abschn. 5.9–5.10, S. 97–98]"
+        },
+        {
+          "title": "Reeden und Sportbootbereich",
+          "manuscript": "Die NGA nennt bei gutem Wetter 11 m östlich des Peñón de Alhucemas, bei Nordostwind 12 m im Südostwinkel und bei Ostwind 10 bis 20 m an der Ostseite. Sand überwiegt, doch Felsstellen verlangen Grundprüfung. Die amtliche ANP-Mitteilung dokumentiert einen eigenen Sportbootbereich; sie ist von einer älteren Betriebsordnung zu unterscheiden, die nur kurzzeitiges Anlegen nach Platzverfügbarkeit vorsieht. Eine heutige Zusage zu Liegeplatz oder Aufenthalt wird daraus nicht abgeleitet. [@src-anp-hoceima-west] [@src-nga-pub131-2025, Abschn. 5.10, S. 98–99]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-melilla-und-nador",
+      "sections": [
+        {
+          "title": "Trois Fourches und die Ansteuerung Melillas",
+          "manuscript": "Cap des Trois Fourches ist ein auffälliger mehrspitziger Vorsprung. Ostwind hebt davor oft schwere See; die NGA verlangt Abstand. Nahe Tacsafet liegen weniger als 1,8 m, nordwestlich Tío Pinar eine 0,3-m-Stelle. Los Farallones und die gewöhnlich brechende Laja Lipiana liegen an der Ostseite. Diese Gefahren bleiben vom gut sichtbaren Gebirgsvorsprung zu unterscheiden. [@src-nga-pub131-2025, Abschn. 5.12, S. 99]"
+        },
+        {
+          "title": "Melilla und Nador: ein Zufahrtsraum, getrennte Häfen",
+          "manuscript": "Nador-Beni Enzar grenzt unmittelbar an Melilla; die NGA beschreibt eine gemeinsame äußere Zufahrt, aber getrennte Hafenräume und Behörden. Melillas Reede östlich der Einfahrt liegt auf 25 bis 40 m über Schlamm und Sand und ist gegen Nordost und Ost ausgesetzt. Innerhalb 0,5 sm vom Kopf Dique del Nordeste warnt die Quelle vor Wrackresten. Versandung und laufende Baggerung sind ausdrücklich genannt. Nador besitzt kommerzielle, Fähr-, Fischerei- und Tankeranlagen; diese sind kein Ersatz für einen bestätigten Yachtliegeplatz. [@src-nga-pub131-2025, Abschn. 5.13–5.14, S. 100–102]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-islas-chafarinas-und-saidia",
+      "sections": [
+        {
+          "title": "Chafarinas und Ras el Ma",
+          "manuscript": "Die Chafarinas bestehen aus Congreso, Isabel II und Rey. Von Nord sind sie vor dem Hinterland schwer zu unterscheiden. Die NGA nennt 10 bis 17 m über gut haltendem Sand mit Schlamm; starke Ost- und Nordostwinde schicken dennoch beträchtliche Dünung beziehungsweise See durch die Zwischenräume. Südwind kommt im Winter vor. Zwischen Inseln und Festland liegen Aquakulturflächen und stillgelegte Kabel. Die Reedenbeschreibung begründet keine Erlaubnis zum Landgang oder zur Schutzgebietsnutzung. [@src-nga-pub131-2025, Abschn. 5.2, S. 95–96]"
+        },
+        {
+          "title": "Moulouya und Saïdia",
+          "manuscript": "Ras el Ma ist ein flaches, von Gebäuden und Befestigungen geprägtes Kap mit Fischerei- und Yachthafen an der Ostseite. Östlich mündet die große Moulouya. Saïdia liegt nahe der Grenzmündung Oued Kiss und wird in der NGA nur als Ort mit auffälligen Türmen beschrieben. Eine Beschreibung der heutigen Marina, ihrer Einfahrtsmaße oder Dienstleistungen fehlt in dieser Fundstelle und wird nicht aus der Ortsnennung ergänzt. [@src-nga-pub131-2025, Abschn. 5.15, S. 102–103]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-anp-hoceima-west",
+      "type": "webpage",
+      "title": "Nouvelle zone de plaisance au port d’Al-Hoceima",
+      "author": [
+        {
+          "literal": "Agence Nationale des Ports"
+        }
+      ],
+      "URL": "https://www.anp.org.ma/fra/CommuniquesPress/CM_ZONE_PLAISANCE_AL_HOCEIMA.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Mitteilung zur Inbetriebnahme; historisches Dokument, Abruf 04.12.2026, keine aktuelle Platzbestätigung."
+    }
+  ],
+  "map": {
+    "bbox": [
+      -5.45,
+      34.9,
+      -2.05,
+      35.95
+    ],
+    "places": [
+      {
+        "label": "Smir",
+        "lat": 35.75,
+        "lon": -5.333333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "5.3, S. 96 / PDF 105"
+      },
+      {
+        "label": "M’diq",
+        "lat": 35.68333333333333,
+        "lon": -5.316666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "5.4, S. 96 / PDF 105"
+      },
+      {
+        "label": "Cala Iris",
+        "lat": 35.166666666666664,
+        "lon": -4.366666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "5.8, S. 97 / PDF 106"
+      },
+      {
+        "label": "Al Hoceïma",
+        "lat": 35.25,
+        "lon": -3.9166666666666665,
+        "source": "src-nga-pub131-2025",
+        "locator": "5.10, S. 98 / PDF 107"
+      },
+      {
+        "label": "Nador",
+        "lat": 35.28333333333333,
+        "lon": -2.9333333333333336,
+        "source": "src-nga-pub131-2025",
+        "locator": "5.14, S. 101 / PDF 110"
+      },
+      {
+        "label": "Chafarinas",
+        "lat": 35.18333333333333,
+        "lon": -2.4333333333333336,
+        "source": "src-nga-pub131-2025",
+        "locator": "5.2, S. 95 / PDF 104"
+      },
+      {
+        "label": "Saïdia",
+        "lat": 35.083333333333336,
+        "lon": -2.216666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "5.15, S. 103 / PDF 112"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Smir",
+        "lon": -5.333333333333333,
+        "lat": 35.75,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "M’diq",
+        "lon": -5.316666666666666,
+        "lat": 35.68333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Cala Iris",
+        "lon": -4.366666666666666,
+        "lat": 35.166666666666664,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Al Hoceïma",
+        "lon": -3.9166666666666665,
+        "lat": 35.25,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Nador",
+        "lon": -2.9333333333333336,
+        "lat": 35.28333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Chafarinas",
+        "lon": -2.4333333333333336,
+        "lat": 35.18333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Saïdia",
+        "lon": -2.216666666666667,
+        "lat": 35.083333333333336,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+  },
+  "cover_back": "Die marokkanische Mittelmeerküste reicht von Smir und M’diq über die gebirgige Rifküste nach Al Hoceïma, Melilla und Nador. Östlich folgen die Chafarinas, Ras el Ma und die niedrigen Mündungsufer bei Saïdia. Hohe Kaps und offene Küstenbuchten gliedern die langen Zwischenstrecken.\n\nMarinas und Fischereihäfen wechseln mit kleinen Naturreeden und großen Handelsanlagen. Die gemeinsame äußere Zufahrt von Melilla und Nador führt zu getrennten Hafenräumen. Felsriffe, Inselketten, Kabel und Aquakulturflächen begleiten die Küste; einzelne gemeldete Untiefen bleiben nur unzureichend untersucht.\n\nNordoststürme belasten die offenen Buchten und können auch Hafenanlagen treffen. Einige Reeden bieten nur bei beständigem Wetter oder einer bestimmten Windrichtung Schutz. Vor den vorspringenden Kaps treten kräftige Strömungen auf; die Wahl des Liegeraums verlangt deshalb Wetter- und Grundbeurteilung zugleich."
+}
