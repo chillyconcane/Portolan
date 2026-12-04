@@ -1,0 +1,367 @@
+belege:
+- id: bel-0001
+  src: src-book-nga-pub-131-2011
+  claim: 'Abschnitt 1.1 „Zum Gebrauch des Buchs“: Angaben zu Wind, Strom, Vorschriften und Gefahren nach der Vorlage, Stand 2011, frei formuliert'
+  locator: Sektor 9, Plan
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-grundlage
+  - sec-01-03-wie-aktuell-die-angaben-sind
+  - sec-01-04-namen
+  - sec-01-05-angaben-und-abkuerzungen
+  - sec-01-06-was-dieses-buch-nicht-ersetzt
+- id: bel-0002
+  src: src-book-nga-pub-113-2011
+  claim: 'Abschnitt 1.1 „Zum Gebrauch des Buchs“: Leuchtfeuer und Hinweise zu Seezeichen nach der Vorlage, Stand 2011, frei formuliert'
+  locator: Titel und Einführung
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-grundlage
+  - sec-01-03-wie-aktuell-die-angaben-sind
+  - sec-01-04-namen
+  - sec-01-05-angaben-und-abkuerzungen
+  - sec-01-06-was-dieses-buch-nicht-ersetzt
+- id: bel-0003
+  src: src-book-nga-pub-131-2011
+  claim: 'Abschnitt 1.2 „Wind an der Côte d’Azur: Mistral, Ostwind und Gewitter“: Angaben zu Wind, Strom, Vorschriften und Gefahren nach der Vorlage, Stand 2011, frei formuliert'
+  locator: 'Sektor 9: 9.1 (Winds—Weather), 9.37 (Toulon, Winds—Weather), 9.52 (Saint-Raphaël, Caution), 9.57 (Rade de Cannes, Winds—Weather), 9.66 (Nizza, Winds—Weather, Tides—Currents), 9.71 (Monaco, Winds—Weather)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-mistral
+  - sec-02-03-ost-und-suedostwind
+  - sec-02-04-sommerwind-an-der-riviera
+  - sec-02-05-wind-und-haefen
+- id: bel-0004
+  src: src-book-nga-pub-131-2011
+  claim: 'Abschnitt 1.3 „Strömung und Seegang“: Angaben zu Wind, Strom, Vorschriften und Gefahren nach der Vorlage, Stand 2011, frei formuliert'
+  locator: 'Sektor 9: 9.1 (Tides—Currents), 9.37 (Toulon, Tides—Currents), 9.52 (Saint-Raphaël), 9.57 (Rade de Cannes, Winds—Weather und Tides—Currents), 9.58 (Îles de Lérins), 9.63 (Antibes), 9.66 (Nizza), 9.71 (Monaco)'
+  certainty: likely
+  sections:
+  - sec-03-01-gezeiten-und-wasserstand
+  - sec-03-02-strom
+  - sec-03-03-seegang-und-schwell
+- id: bel-0005
+  src: src-book-nga-pub-113-2011
+  claim: 'Abschnitt 1.4 „Betonnung, Karten, Wetterberichte und Funk“: Leuchtfeuer und Hinweise zu Seezeichen nach der Vorlage, Stand 2011, frei formuliert'
+  locator: Warning on Use of Floating Aids; Feuer Nr. 6788, 6896, 6908, 6956, 6976, 6988, 7136, 7216
+  certainty: likely
+  sections:
+  - sec-04-01-betonnung
+  - sec-04-02-grosse-leuchtfeuer
+  - sec-04-03-seekarten
+  - sec-04-04-funk-und-verkehrsregeln
+  - sec-04-05-wetterberichte
+- id: bel-0006
+  src: src-book-nga-pub-131-2011
+  claim: 'Abschnitt 1.4 „Betonnung, Karten, Wetterberichte und Funk“: Angaben zu Wind, Strom, Vorschriften und Gefahren nach der Vorlage, Stand 2011, frei formuliert'
+  locator: 'Sektor 9: 9.37 (Toulon, Regulations), 9.57 (Rade de Cannes, Regulations), 9.58 (Îles de Lérins), 9.66 (Nizza, Caution), 9.67 (Rade de Villefranche, Caution), 9.71 (Monaco, Regulations)'
+  certainty: likely
+  sections:
+  - sec-04-01-betonnung
+  - sec-04-02-grosse-leuchtfeuer
+  - sec-04-03-seekarten
+  - sec-04-04-funk-und-verkehrsregeln
+  - sec-04-05-wetterberichte
+- id: bel-0007
+  src: src-book-nga-pub-131-2011
+  claim: 'Abschnitt 1.5 „Formalitäten in Frankreich und Monaco“: Angaben zu Wind, Strom, Vorschriften und Gefahren nach der Vorlage, Stand 2011, frei formuliert'
+  locator: 'Sektor 9: 9.1 (Regulations, Caution), 9.37 (Toulon, Regulations), 9.71 (Monaco, Regulations und Caution)'
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-frankreich
+  - sec-05-03-monaco
+- id: bel-0008
+  src: src-book-nga-pub-131-2011
+  claim: 'Abschnitt 1.6 „Sperr- und Schutzgebiete“: Angaben zu Wind, Strom, Vorschriften und Gefahren nach der Vorlage, Stand 2011, frei formuliert'
+  locator: 'Sektor 9: 9.35 (Saint-Mandrier), 9.34 (Cap Sicié), 9.37 (Toulon, Caution), 9.38 (Giens), 9.40 (Port-Cros, Île du Levant), 9.41 (Rade d’Hyères), 9.43 (Cap Bénat), 9.46 und 9.50 (Cap Camarat, Golf von Saint-Tropez), 9.55 (Cap Roux), 9.56 (Golfe de la Napoule), 9.57 (Rade de Cannes), 9.59 und 9.60 (Golfe Juan, Cap de la Croisette), 9.62 (Pointe Bacon), 9.63 (Antibes, Flughafen Nizza), 9.67 bis 9.69 (Villefranche, Beaulieu), 9.71 (Monaco), Cap Martin'
+  certainty: likely
+  sections:
+  - sec-06-01-ueberblick
+  - sec-06-02-nationalpark-port-cros
+  - sec-06-03-ile-du-levant-und-die-reede-von-toulon
+  - sec-06-04-weitere-gebiete
+  - sec-06-05-ankern-ueber-seegraswiesen
+  - sec-06-06-loeschflugzeuge
+- id: bel-0009
+  src: src-web-meteofrance-mistral
+  claim: 'Abschnitt 1.2 „Wind an der Côte d’Azur: Mistral, Ostwind und Gewitter“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-mistral
+  - sec-02-03-ost-und-suedostwind
+  - sec-02-04-sommerwind-an-der-riviera
+  - sec-02-05-wind-und-haefen
+- id: bel-0010
+  src: src-article-carret-2019-northern-current
+  claim: 'Abschnitt 1.3 „Strömung und Seegang“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-03-01-gezeiten-und-wasserstand
+  - sec-03-02-strom
+  - sec-03-03-seegang-und-schwell
+- id: bel-0011
+  src: src-article-berta-2018-northern-current
+  claim: 'Abschnitt 1.3 „Strömung und Seegang“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-03-01-gezeiten-und-wasserstand
+  - sec-03-02-strom
+  - sec-03-03-seegang-und-schwell
+- id: bel-0012
+  src: src-web-lighthouse-directory-var-am
+  claim: 'Abschnitt 1.4 „Betonnung, Karten, Wetterberichte und Funk“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-04-01-betonnung
+  - sec-04-02-grosse-leuchtfeuer
+  - sec-04-03-seekarten
+  - sec-04-04-funk-und-verkehrsregeln
+  - sec-04-05-wetterberichte
+- id: bel-0013
+  src: src-norm-shom-backup-charts-2021
+  claim: 'Abschnitt 1.4 „Betonnung, Karten, Wetterberichte und Funk“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-04-01-betonnung
+  - sec-04-02-grosse-leuchtfeuer
+  - sec-04-03-seekarten
+  - sec-04-04-funk-und-verkehrsregeln
+  - sec-04-05-wetterberichte
+- id: bel-0014
+  src: src-norm-shom-repertoire-2026
+  claim: 'Abschnitt 1.4 „Betonnung, Karten, Wetterberichte und Funk“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-04-01-betonnung
+  - sec-04-02-grosse-leuchtfeuer
+  - sec-04-03-seekarten
+  - sec-04-04-funk-und-verkehrsregeln
+  - sec-04-05-wetterberichte
+- id: bel-0015
+  src: src-web-dgampa-sauvetage-2024
+  claim: 'Abschnitt 1.4 „Betonnung, Karten, Wetterberichte und Funk“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-04-01-betonnung
+  - sec-04-02-grosse-leuchtfeuer
+  - sec-04-03-seekarten
+  - sec-04-04-funk-und-verkehrsregeln
+  - sec-04-05-wetterberichte
+- id: bel-0016
+  src: src-web-figaronautisme-semaphores-2026
+  claim: 'Abschnitt 1.4 „Betonnung, Karten, Wetterberichte und Funk“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-04-01-betonnung
+  - sec-04-02-grosse-leuchtfeuer
+  - sec-04-03-seekarten
+  - sec-04-04-funk-und-verkehrsregeln
+  - sec-04-05-wetterberichte
+- id: bel-0017
+  src: src-web-visitmonaco-arriving-by-boat
+  claim: 'Abschnitt 1.4 „Betonnung, Karten, Wetterberichte und Funk“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-04-01-betonnung
+  - sec-04-02-grosse-leuchtfeuer
+  - sec-04-03-seekarten
+  - sec-04-04-funk-und-verkehrsregeln
+  - sec-04-05-wetterberichte
+- id: bel-0018
+  src: src-web-noonsite-monaco
+  claim: 'Abschnitt 1.4 „Betonnung, Karten, Wetterberichte und Funk“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-04-01-betonnung
+  - sec-04-02-grosse-leuchtfeuer
+  - sec-04-03-seekarten
+  - sec-04-04-funk-und-verkehrsregeln
+  - sec-04-05-wetterberichte
+- id: bel-0019
+  src: src-norm-meteofrance-guide-marine-2022
+  claim: 'Abschnitt 1.4 „Betonnung, Karten, Wetterberichte und Funk“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-04-01-betonnung
+  - sec-04-02-grosse-leuchtfeuer
+  - sec-04-03-seekarten
+  - sec-04-04-funk-und-verkehrsregeln
+  - sec-04-05-wetterberichte
+- id: bel-0020
+  src: src-web-douane-plaisance-hors-ue
+  claim: 'Abschnitt 1.5 „Formalitäten in Frankreich und Monaco“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-frankreich
+  - sec-05-03-monaco
+- id: bel-0021
+  src: src-web-noonsite-france-clearance
+  claim: 'Abschnitt 1.5 „Formalitäten in Frankreich und Monaco“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-frankreich
+  - sec-05-03-monaco
+- id: bel-0022
+  src: src-web-ycm-formalites-police
+  claim: 'Abschnitt 1.5 „Formalitäten in Frankreich und Monaco“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-frankreich
+  - sec-05-03-monaco
+- id: bel-0023
+  src: src-web-visitmonaco-arriving-by-boat
+  claim: 'Abschnitt 1.5 „Formalitäten in Frankreich und Monaco“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-frankreich
+  - sec-05-03-monaco
+- id: bel-0024
+  src: src-web-ports-monaco-captains
+  claim: 'Abschnitt 1.5 „Formalitäten in Frankreich und Monaco“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-frankreich
+  - sec-05-03-monaco
+- id: bel-0025
+  src: src-web-noonsite-monaco
+  claim: 'Abschnitt 1.5 „Formalitäten in Frankreich und Monaco“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-frankreich
+  - sec-05-03-monaco
+- id: bel-0026
+  src: src-web-pnpc-port-cros-2025
+  claim: 'Abschnitt 1.6 „Sperr- und Schutzgebiete“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-06-01-ueberblick
+  - sec-06-02-nationalpark-port-cros
+  - sec-06-03-ile-du-levant-und-die-reede-von-toulon
+  - sec-06-04-weitere-gebiete
+  - sec-06-05-ankern-ueber-seegraswiesen
+  - sec-06-06-loeschflugzeuge
+- id: bel-0027
+  src: src-web-pnpc-porquerolles-2026
+  claim: 'Abschnitt 1.6 „Sperr- und Schutzgebiete“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-06-01-ueberblick
+  - sec-06-02-nationalpark-port-cros
+  - sec-06-03-ile-du-levant-und-die-reede-von-toulon
+  - sec-06-04-weitere-gebiete
+  - sec-06-05-ankern-ueber-seegraswiesen
+  - sec-06-06-loeschflugzeuge
+- id: bel-0028
+  src: src-web-figaronautisme-port-cros-2025
+  claim: 'Abschnitt 1.6 „Sperr- und Schutzgebiete“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-06-01-ueberblick
+  - sec-06-02-nationalpark-port-cros
+  - sec-06-03-ile-du-levant-und-die-reede-von-toulon
+  - sec-06-04-weitere-gebiete
+  - sec-06-05-ankern-ueber-seegraswiesen
+  - sec-06-06-loeschflugzeuge
+- id: bel-0029
+  src: src-web-gendarmerie-levant-2023
+  claim: 'Abschnitt 1.6 „Sperr- und Schutzgebiete“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-06-01-ueberblick
+  - sec-06-02-nationalpark-port-cros
+  - sec-06-03-ile-du-levant-und-die-reede-von-toulon
+  - sec-06-04-weitere-gebiete
+  - sec-06-05-ankern-ueber-seegraswiesen
+  - sec-06-06-loeschflugzeuge
+- id: bel-0030
+  src: src-web-dirm-zones-levant
+  claim: 'Abschnitt 1.6 „Sperr- und Schutzgebiete“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-06-01-ueberblick
+  - sec-06-02-nationalpark-port-cros
+  - sec-06-03-ile-du-levant-und-die-reede-von-toulon
+  - sec-06-04-weitere-gebiete
+  - sec-06-05-ankern-ueber-seegraswiesen
+  - sec-06-06-loeschflugzeuge
+- id: bel-0031
+  src: src-book-shom-instructions-nautiques-sicie-giens
+  claim: 'Abschnitt 1.6 „Sperr- und Schutzgebiete“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-06-01-ueberblick
+  - sec-06-02-nationalpark-port-cros
+  - sec-06-03-ile-du-levant-und-die-reede-von-toulon
+  - sec-06-04-weitere-gebiete
+  - sec-06-05-ankern-ueber-seegraswiesen
+  - sec-06-06-loeschflugzeuge
+- id: bel-0032
+  src: src-web-figaronautisme-mouillages-2019
+  claim: 'Abschnitt 1.6 „Sperr- und Schutzgebiete“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-06-01-ueberblick
+  - sec-06-02-nationalpark-port-cros
+  - sec-06-03-ile-du-levant-und-die-reede-von-toulon
+  - sec-06-04-weitere-gebiete
+  - sec-06-05-ankern-ueber-seegraswiesen
+  - sec-06-06-loeschflugzeuge
+- id: bel-0033
+  src: src-web-figaronautisme-mouillages-2022
+  claim: 'Abschnitt 1.6 „Sperr- und Schutzgebiete“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-06-01-ueberblick
+  - sec-06-02-nationalpark-port-cros
+  - sec-06-03-ile-du-levant-und-die-reede-von-toulon
+  - sec-06-04-weitere-gebiete
+  - sec-06-05-ankern-ueber-seegraswiesen
+  - sec-06-06-loeschflugzeuge
+- id: bel-0034
+  src: src-web-mer-flyer-grande-plaisance-2021
+  claim: 'Abschnitt 1.6 „Sperr- und Schutzgebiete“: Nachrecherche zu offenen Punkten, aktuelle Angaben frei formuliert'
+  locator: gesamte Seite
+  certainty: likely
+  sections:
+  - sec-06-01-ueberblick
+  - sec-06-02-nationalpark-port-cros
+  - sec-06-03-ile-du-levant-und-die-reede-von-toulon
+  - sec-06-04-weitere-gebiete
+  - sec-06-05-ankern-ueber-seegraswiesen
+  - sec-06-06-loeschflugzeuge

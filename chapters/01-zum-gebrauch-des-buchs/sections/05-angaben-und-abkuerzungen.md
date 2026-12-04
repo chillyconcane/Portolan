@@ -1,0 +1,33 @@
+---
+id: sec-01-05-angaben-und-abkuerzungen
+number: '1.5'
+title: Angaben und Abkürzungen
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 1.5 Angaben und Abkürzungen
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Aufbau, Fahrtrichtung von West nach Ost, Quellen und Stand der Angaben, Grenzen des Buchs.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+- Richtungen sind rechtweisend; Kurse und Peilungen in Grad von 000° bis 359°.
+- Windrichtung bedeutet die Richtung, aus der der Wind kommt; Stromrichtung die Richtung, in die das Wasser fließt.
+- Entfernungen in Seemeilen (sm), kurze Abstände in Metern.
+- Tiefen in Metern unter Kartennull, Höhen in Metern über der Bezugsfläche der Seekarte.
+- Positionen in Grad und Minuten.
+- Leuchtfeuerkennungen in der internationalen Kurzform, etwa Fl(4) W 15s für eine Gruppe aus vier weißen Blitzen, die sich alle 15 Sekunden wiederholt.

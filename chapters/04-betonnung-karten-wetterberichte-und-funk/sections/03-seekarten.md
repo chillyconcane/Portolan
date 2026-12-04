@@ -1,0 +1,40 @@
+---
+id: sec-04-03-seekarten
+number: '4.3'
+title: Seekarten
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 4.3 Seekarten
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+IALA A, französische Seekarten (SHOM), Wetterberichte von Météo-France, CROSS Med und Funkkanäle.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Die amtlichen Seekarten für diese Küste gibt der französische hydrographische Dienst SHOM heraus.
+
+Für die Küste von Toulon bis Menton gibt der SHOM nach seiner Kartenliste von 2021 diese Karten heraus:
+
+- 6951 (1:250 000): Fos-sur-Mer bis Capo Mele
+- 7406: Marseille bis Toulon
+- 7407: Toulon bis Cavalaire-sur-Mer mit den Îles d’Hyères
+- 7408: Cavalaire-sur-Mer bis zur Rade d’Agay
+- 7409: Rade d’Agay bis Monaco
+- 7443: Cap Ferrat bis Capo San Lorenzo, mit Monaco
+- 7091 (1:25 000): Zufahrten von Toulon
+
+Die Karten 7406 bis 7443 haben Maßstäbe um 1:50 000. Ob alle Nummern 2026 noch gelten, ist nicht geprüft. Eine Papierkarte kostet 2026 beim SHOM 43 Euro ohne Mehrwertsteuer. Elektronisch vertreibt der SHOM seine Karten als Rasterkarten und als Vektorkarten im Format S-57. Eigene Karten für die monegassischen Gewässer sind nicht ermittelt.
