@@ -1,0 +1,254 @@
+{
+  "branch": "buch/revier-marokko-und-algerien-ostalgerien",
+  "source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 7.1, 7.4–7.25, gedruckte S. 125–137, PDF-S. 134–146. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-dellys-und-azeffoun",
+      "sections": [
+        {
+          "title": "Dellys und der geregelte Küstenzugang",
+          "manuscript": "Dellys liegt östlich der schmalen, riffgesäumten Pointe de Dellys. Die NGA beschreibt einen Fischerei- und Handelshafen mit Kais von 5,5 beziehungsweise 6 m im datierten Stand. Die Reede süd-südöstlich der Spitze bietet auf 13 bis 24 m Schutz vor West und Nordwest. Für die Küste zwischen Matifou und Tedles nennt die NGA eine seit 1996 bestehende, zuletzt Dezember 2019 bestätigte Navigationsbeschränkung mit gesonderten Zugängen nach Zemmouri, Dellys und Tigzirt. Diese alte Bestätigung wird nicht als heutiger Rechtsstand ausgegeben; die Zufahrt bedarf amtlicher Klärung. [@src-nga-pub131-2025, Abschn. 7.1, 7.4–7.5, S. 125–126]"
+        },
+        {
+          "title": "Azeffoun und die felsige Küste",
+          "manuscript": "Östlich Dellys begleitet ein Gürtel aus Felsen, Riffen und Untiefen die Küste. Die NGA rät bis Cap Sigli von Wassertiefen unter 37 m ab. Bei Sidi Khaled bieten die Felsen örtlichen Westwindschutz, aber schlechten Halt. Azeffoun liegt im Südostteil der Bucht westlich Cap Corbelins; für ortskundige Fahrzeuge nennt die Quelle westlich des Piers 7 bis 10 m mit Ostwindschutz. Vor Mers el Farm reichen überspülte Felsen und Untiefen bis 1 sm hinaus. [@src-nga-pub131-2025, Abschn. 7.4, 7.6, S. 126–127]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-bejaia",
+      "sections": [
+        {
+          "title": "Cap Carbon und der Golf",
+          "manuscript": "Cap Carbon und der von Fort gekrönte Djebel Gouraya bilden die auffällige Westbegrenzung des Golfs von Béjaïa. Die südlichen Ufer sind gebirgig. Im Osten liegen Banc des Kabyles mit 7 m und Écueil de la Salamandre mit 4 m vor Ras Afia; bei schlechtem Wetter bricht See über der Bank. Der Golf enthält nach NGA außer bei Béjaïa keinen sicheren Ankerplatz für große Schiffe. Starker Strom in der nördlichen Ansteuerung setzt zeitweise in den Golf. [@src-nga-pub131-2025, Abschn. 7.1, 7.7–7.8, S. 125, 127]"
+        },
+        {
+          "title": "Béjaïa: Reede, Hafen und Schwell",
+          "manuscript": "Der Hafen ist in drei Becken gegliedert; die NGA nennt 13,5 m im gebaggerten Eingang und einen schmaleren Übergang zu den inneren Becken. Im Außenraum setzt gewöhnlich ein kräftiger Gegenstrom nordwärts. Die Reede auf 20 bis 30 m schützt außer gegen Nord bis Nordost; harter Schlamm hält gut, weicher schlecht. Zwischen Dezember und März dringt bei und nach anhaltendem Nordwestwind zeitweise schwere Dünung ein und verursacht heftiges Längsschwojen. Eine heutige Betreiberinformation bestätigt die doppelte Funktion für Stückgut und Kohlenwasserstoffe. [@src-bejaia-west] [@src-nga-pub131-2025, Abschn. 7.9, S. 127–129]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-jijel-und-djen-djen",
+      "sections": [
+        {
+          "title": "Jijel",
+          "manuscript": "Die NGA beschreibt Jijel als ehemaligen Handelshafen, der im Stand Juli 2025 nur von Marine- und Fischereifahrzeugen benutzt wird. Sie nennt 10 bis 11 m in einem 120 m breiten Ansteuerungskanal, warnt jedoch vor Felsen am Nordufer und Nordwellenbrecher. Nordwestwind kann Brandung im Hafen erzeugen und das Anlegen erschweren. Die Reede liegt 0,5 bis 1 sm nördlich auf 21 bis 36 m. Die industrielle Kaitabelle ist deshalb keine Empfehlung zum Yachtbesuch. [@src-nga-pub131-2025, Abschn. 7.10, S. 129]"
+        },
+        {
+          "title": "Djen Djen",
+          "manuscript": "Djen Djen liegt östlich Jijels und ist ein eigener großer Fracht- und Erzhafen. Die NGA beschreibt Kais mit 11 m sowie eine Stahlproduktanlage mit bis zu 18 m. Sie nennt Lotsenpflicht und Schließung bei Nordwestwind über 22 bis 27 kn; bereits liegende Schiffe können zum Auslaufen aufgefordert werden. Die wechselnde Schreibweise Jenndjene bezeichnet denselben Hafen. Über den aktuellen Betreiberzugang ist die Capitainerie erreichbar; die alten NGA-Kontakte werden nicht als heutige Dienstgarantie übernommen. [@src-djendjen-west] [@src-nga-pub131-2025, Abschn. 7.11, S. 129–130]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-collo-und-skikda",
+      "sections": [
+        {
+          "title": "Bougaroun und Collo",
+          "manuscript": "Vor Cap Bougaroun kann nordsetzender Strom bei Nordwind wirre See erzeugen. Die Buchten südöstlich des Kaps bieten örtlichen Westwindschutz; Beni Saïd enthält jedoch ein flaches Riff. Collo liegt im Nordwesten seiner Bucht. Die NGA bezeichnet die offene Reede als gut gegen West und Nord geschützt und nennt für große Schiffe 27 m, für kleine 6 bis 10 m küstennäher. Meist ist der Halt sehr gut. Der kleine Hafen besitzt nach Quelle 4,2 bis 5 m an den Kais. [@src-nga-pub131-2025, Abschn. 7.1, 7.14–7.15, S. 125, 130–131]"
+        },
+        {
+          "title": "Skikda und Port Méthanier",
+          "manuscript": "Skikda und der östliche Öl- und Gashafen sind getrennte Anlagen im Golfe de Stora. Bei Nordwestwind läuft schwere See in den Golf, während die Reede vor Westwind besser schützt. Die NGA nennt bereits bei 2 m Dünung auf der Reede problematische Sogbewegungen an den Liegeplätzen Port Méthaniers. Die Molenköpfe fallen unter Wasser nicht steil ab und sind mit Abstand zu passieren. Verkehrstrennung, Lotsenpflicht, Reedezuweisung und ein Ankerverbot bei Îlot des Singes bestimmen den geregelten Zugang. [@src-nga-pub131-2025, Abschn. 7.16–7.17, S. 131–133]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-annaba",
+      "sections": [
+        {
+          "title": "Golf von Annaba",
+          "manuscript": "Ras el Hamra begrenzt den Golf im Westen, Cap Rosa im Osten. Die niedrige Ebene am Scheitel lässt ihn aus der Ferne größer erscheinen. Die Seybouse-Mündung besitzt flache, nach Regenzeiten wechselnde Tiefen. Vor der Hafeneinfahrt liegen mehrere felsige Stellen mit 13 m und weiter südöstlich eine mit 8 m. Nordweststürme verursachen schwere See im Zufahrtsraum. [@src-nga-pub131-2025, Abschn. 7.21–7.22, S. 134–136]"
+        },
+        {
+          "title": "Hafen und datierte Tiefen",
+          "manuscript": "Die NGA beschreibt drei Becken sowie kommerzielle Kais und Tankeranlagen. Ihre Reede reicht von der Baie du Lazaret südwärts bis zum Wellenbrecher auf 20 bis 45 m über Schlamm. Kabelreste und ein gefährliches Wrack begrenzen Teilflächen. Die Behörde veröffentlicht im Abrufstand 04.12.2026 für den äußeren Zugang 245 m Breite und 15 m Tiefe, für Babayaud 250 m und 13,5 m. Diese undatierten Betreiberangaben sind ein eigener Quellenstand und keine flächige Bestätigung aller NGA-Tiefen. [@src-annaba-west] [@src-nga-pub131-2025, Abschn. 7.22, S. 135–136]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-06-el-kala",
+      "sections": [
+        {
+          "title": "El Kala und die westliche Reede",
+          "manuscript": "El Kala liegt zwischen Pointe Noire und der bebauten Îlot de France, die am Südostende mit dem Festland verbunden ist. Die NGA nennt im äußeren Becken 4,6 m, innen 3 m und Einlaufen nur bei gutem Wetter. Versandung macht die Tiefen unzuverlässig. Die Bucht nordwestlich Pointe Noires schützt gegen West, erhält aber bei Nordwest schwere Dünung. Auf der offenen Reede nördlich des Feuers liegen 20 bis 26 m über schlecht haltendem Sand und Kies. Beide Liegeräume werden bei Nordwest oder Nordost im Allgemeinen unhaltbar. [@src-nga-pub131-2025, Abschn. 7.24, S. 137]"
+        },
+        {
+          "title": "Bis zur Grenze",
+          "manuscript": "Cap Rosa ist felsig und bewachsen mit rötlichen Westkliffs. Die beiden Canier-Buchten schützen nur bedingt vor West bis Westnordwest und bleiben nach Nordost offen. Östlich El Kalas folgen Monte Rotondo und das an roten Westkliffs erkennbare Cap Roux. Die tunesische Grenze liegt östlich davon. Diese Küstenbeschreibung ergänzt keine unbestätigten Einreise- oder Durchfahrtserlaubnisse. [@src-nga-pub131-2025, Abschn. 7.23, 7.25, S. 136–137]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-bejaia-west",
+      "type": "webpage",
+      "title": "Entreprise Portuaire de Béjaïa – Présentation",
+      "author": [
+        {
+          "literal": "Entreprise Portuaire de Béjaïa"
+        }
+      ],
+      "URL": "https://portdebejaia.dz/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    },
+    {
+      "id": "src-djendjen-west",
+      "type": "webpage",
+      "title": "Contacts – Capitainerie",
+      "author": [
+        {
+          "literal": "Entreprise Portuaire de Djen Djen"
+        }
+      ],
+      "URL": "https://djendjen-port.dz/contacts/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    },
+    {
+      "id": "src-annaba-west",
+      "type": "webpage",
+      "title": "Nautical Information",
+      "author": [
+        {
+          "literal": "Entreprise Portuaire de Annaba"
+        }
+      ],
+      "URL": "https://annaba-port.com/en/informations-nautiques",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    }
+  ],
+  "map": {
+    "bbox": [
+      3.75,
+      36.5,
+      8.7,
+      37.25
+    ],
+    "places": [
+      {
+        "label": "Dellys",
+        "lat": 36.916666666666664,
+        "lon": 3.9166666666666665,
+        "source": "src-nga-pub131-2025",
+        "locator": "7.5, S. 126 / PDF 135"
+      },
+      {
+        "label": "Béjaïa",
+        "lat": 36.75,
+        "lon": 5.083333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "7.9, S. 127 / PDF 136"
+      },
+      {
+        "label": "Jijel",
+        "lat": 36.833333333333336,
+        "lon": 5.783333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "7.10, S. 129 / PDF 138"
+      },
+      {
+        "label": "Djen Djen",
+        "lat": 36.81666666666667,
+        "lon": 5.883333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "7.11, S. 129 / PDF 138"
+      },
+      {
+        "label": "Skikda",
+        "lat": 36.88333333333333,
+        "lon": 6.916666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "7.17, S. 131 / PDF 140"
+      },
+      {
+        "label": "Annaba",
+        "lat": 36.916666666666664,
+        "lon": 7.766666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "7.22, S. 135 / PDF 144"
+      },
+      {
+        "label": "El Kala",
+        "lat": 36.9,
+        "lon": 8.45,
+        "source": "src-nga-pub131-2025",
+        "locator": "7.24, S. 137 / PDF 146"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Dellys",
+        "lon": 3.9166666666666665,
+        "lat": 36.916666666666664,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Béjaïa",
+        "lon": 5.083333333333333,
+        "lat": 36.75,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Jijel",
+        "lon": 5.783333333333333,
+        "lat": 36.833333333333336,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Djen Djen",
+        "lon": 5.883333333333333,
+        "lat": 36.81666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Skikda",
+        "lon": 6.916666666666667,
+        "lat": 36.88333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Annaba",
+        "lon": 7.766666666666667,
+        "lat": 36.916666666666664,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "El Kala",
+        "lon": 8.45,
+        "lat": 36.9,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+  },
+  "cover_back": "Die östliche algerische Küste führt von Dellys und Azeffoun über Béjaïa und Jijel zu Collo, Skikda und Annaba. Hohe, weit vorspringende Kaps gliedern die großen Golfe. Nahe der tunesischen Grenze folgen Cap Rosa, El Kala und die felsige Küste bei Cap Roux.\n\nGebirgiges Hinterland, niedrige Flussmündungen und küstennahe Inselchen erzeugen wechselnde Ansteuerungsbilder. Die Häfen verbinden Fischerei, Handel und Marine; eigene Öl- und Gasanlagen liegen neben ihnen. Vor den Kaps setzen sich Felsbänke fort, während an den Mündungen Sedimente die Tiefen verändern.\n\nNordwestwind bringt schwere See und kann selbst innerhalb der Hafenanlagen kräftigen Schwell verursachen. Collo bietet vergleichsweise guten West- und Nordwindschutz, andere Reeden bleiben deutlich offener. Strömungen, örtliche Zufahrtsregeln und veränderliche Tiefen begrenzen die Nutzung unabhängig von der Größe eines Hafenbeckens."
+}
