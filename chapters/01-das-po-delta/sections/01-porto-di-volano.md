@@ -2,11 +2,11 @@
 id: sec-01-01-porto-di-volano
 number: '1.1'
 title: Porto di Volano
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.1 Porto di Volano

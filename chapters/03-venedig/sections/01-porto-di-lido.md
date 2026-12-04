@@ -2,11 +2,11 @@
 id: sec-03-01-porto-di-lido
 number: '3.1'
 title: Porto di Lido
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.1 Porto di Lido

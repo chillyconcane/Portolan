@@ -2,11 +2,11 @@
 id: sec-04-03-fahren-in-der-lagune
 number: '4.3'
 title: Fahren in der Lagune
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.3 Fahren in der Lagune
