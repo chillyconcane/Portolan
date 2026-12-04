@@ -243,7 +243,7 @@ structure:
       path: chapters/07-noerdlicher-euboeischer-golf-und-malischer-golf/sections/05-oreoi-kanal-und-oreoi.md
 
 public:
-  show: true
+  show: false
   site: true
   search: true
   feedback: "off"
