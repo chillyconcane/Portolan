@@ -85,32 +85,44 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Paros und Antiparos
       path: chapters/01-paros-und-antiparos/sections/01-ueberblick.md
+    - id: sec-01-02-naoussa-und-despotiko
+      title: Naoussa und Despotiko
+      path: chapters/01-paros-und-antiparos/sections/02-naoussa-und-despotiko.md
   - id: ch-02-naxos
     title: Naxos
     path: chapters/02-naxos
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: 'Naxos: Stadt und Westküste'
       path: chapters/02-naxos/sections/01-ueberblick.md
+    - id: sec-02-02-suedliche-buchten-und-chapman-rock
+      title: Südliche Buchten und Chapman Rock
+      path: chapters/02-naxos/sections/02-suedliche-buchten-und-chapman-rock.md
   - id: ch-03-die-kleinen-kykladen
     title: Die Kleinen Kykladen
     path: chapters/03-die-kleinen-kykladen
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Koufonisia und Keros
       path: chapters/03-die-kleinen-kykladen/sections/01-ueberblick.md
+    - id: sec-03-02-schinoussa-iraklia-und-donoussa
+      title: Schinoussa, Iraklia und Donoussa
+      path: chapters/03-die-kleinen-kykladen/sections/02-schinoussa-iraklia-und-donoussa.md
   - id: ch-04-amorgos
     title: Amorgos
     path: chapters/04-amorgos
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: 'Amorgos: Katapola'
       path: chapters/04-amorgos/sections/01-ueberblick.md
+    - id: sec-04-02-nikouria-und-aigiali
+      title: Nikouria und Aigiali
+      path: chapters/04-amorgos/sections/02-nikouria-und-aigiali.md
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
@@ -135,3 +147,7 @@ sources:
     title: Für die Recherche verwendete Quellen
 public:
   show: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
