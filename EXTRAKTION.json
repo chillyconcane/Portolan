@@ -1,0 +1,333 @@
+{
+  "source_branch": "buch/italiens-ostkueste",
+  "source_commit": "b5b7e53de9fe2f1a459af95743ed5e008f3dcdf5",
+  "source_chapter_id": "ch-03-apulien",
+  "source_chapter_path": "chapters/03-apulien",
+  "source_chapter_title": "Apulien",
+  "target_branch": "buch/test-apulien",
+  "series": "ser-test",
+  "base_program_commit": "74363c099145106b82b6ecdc9473c123071cd776",
+  "author": "",
+  "copied_words": 3516,
+  "target_chapters": 7,
+  "target_sections": 27,
+  "mapping": [
+    {
+      "source_section_id": "sec-09-01-leuca-castro",
+      "source_path": "chapters/03-apulien/sections/01-leuca-castro.md",
+      "source_manuscript_sha256": "272738296a96d87ecdb0a08df94a0c145d800d4f82f783bf09b3bb9ded178069",
+      "target_chapter_id": "ch-01-santa-maria-di-leuca-und-castro",
+      "sections": [
+        {
+          "id": "sec-01-01-ueberblick",
+          "path": "chapters/01-santa-maria-di-leuca-und-castro/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "a586458c6db3346b1270cddd32b46d3b1d76ccf3235e52e0e8cc16bae823a34d",
+          "content_sha256": "710baa5241940a3124bcf3699875f79a57e0dc0b915c87f218dcbfbe0df27774"
+        },
+        {
+          "id": "sec-01-02-capo-santa-maria-di-leuca",
+          "path": "chapters/01-santa-maria-di-leuca-und-castro/sections/02-capo-santa-maria-di-leuca.md",
+          "title": "Capo Santa Maria di Leuca",
+          "source_piece_sha256": "69f2948584c630bea0bf0775653623da288dd6674864f3261e42f1c404138a89",
+          "content_sha256": "9c4713e35f92939680a06ed08a41e04905a19f5b6e298451f27386e00a8153e9"
+        },
+        {
+          "id": "sec-01-03-kueste-bis-castro",
+          "path": "chapters/01-santa-maria-di-leuca-und-castro/sections/03-kueste-bis-castro.md",
+          "title": "Küste bis Castro",
+          "source_piece_sha256": "88015e4bbd289a3de18fdcf366e73199a39623d5172fe44d31ca8b97578724ef",
+          "content_sha256": "887a3779c8592087b9fb05da718d2eb0a82c62f40fa8210777a4eb1285c866e0"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-09-02-otranto",
+      "source_path": "chapters/03-apulien/sections/02-otranto.md",
+      "source_manuscript_sha256": "b8d730c4e3ca8bc8e6ba090e1c0544d89efd25fa66148772a9599807ef4b21b6",
+      "target_chapter_id": "ch-02-otranto",
+      "sections": [
+        {
+          "id": "sec-02-01-capo-d-otranto",
+          "path": "chapters/02-otranto/sections/01-capo-d-otranto.md",
+          "title": "Capo d'Otranto",
+          "source_piece_sha256": "ec340458f252f9b298529034644fff38e8244614ac4c6c938908f1b088e601cc",
+          "content_sha256": "492974751c6cd486bf122a9ced754fb9fae3857279bb76a980cc6db37edcd07c"
+        },
+        {
+          "id": "sec-02-02-porto-di-otranto",
+          "path": "chapters/02-otranto/sections/02-porto-di-otranto.md",
+          "title": "Porto di Otranto",
+          "source_piece_sha256": "d7b587d815d3904154178b2af7bdb29460e17c49726a2b6672e8e80f8bbde6c4",
+          "content_sha256": "0863577b759a05711316cb29cfc53decbfd6e30c3a182263d7a2bc5c1c4f5cd1"
+        },
+        {
+          "id": "sec-02-03-baia-di-alimini-bis-punta-san-cataldo",
+          "path": "chapters/02-otranto/sections/03-baia-di-alimini-bis-punta-san-cataldo.md",
+          "title": "Baia di Alimini bis Punta San Cataldo",
+          "source_piece_sha256": "94749cabd40502973c1b46f7031434e6dd1a2253814a5dea331d87f5d6ae3110",
+          "content_sha256": "f7b716675b508b8d3de1fa114f424d5edffb75a40557a191324eaa3f137e2a65"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-09-03-brindisi",
+      "source_path": "chapters/03-apulien/sections/03-brindisi.md",
+      "source_manuscript_sha256": "331dfb4474ba33ab497ae2ee157d7407f82400b3b930c0042099b50ae2c1bd4f",
+      "target_chapter_id": "ch-03-brindisi",
+      "sections": [
+        {
+          "id": "sec-03-01-kueste-vor-brindisi",
+          "path": "chapters/03-brindisi/sections/01-kueste-vor-brindisi.md",
+          "title": "Küste vor Brindisi",
+          "source_piece_sha256": "017989ef0d592440be6728239185acb34cc8ab52dc5251b1c59e0f44b662cfe9",
+          "content_sha256": "4751eceef29ff4f7d1c2bf1b43368ca9ac7cc18a275123ad7dcfe3ca6e645452"
+        },
+        {
+          "id": "sec-03-02-capo-cavallo",
+          "path": "chapters/03-brindisi/sections/02-capo-cavallo.md",
+          "title": "Capo Cavallo",
+          "source_piece_sha256": "4ac3f5c7f8fd684d2f81a098b5fbd20e14f98cfb4e240725adb7634d7a5229e9",
+          "content_sha256": "821a40c7ebc10f8dc9daa14a1de7ee4082c567c96ba62724fc5ee55bc99ad290"
+        },
+        {
+          "id": "sec-03-03-porto-di-brindisi",
+          "path": "chapters/03-brindisi/sections/03-porto-di-brindisi.md",
+          "title": "Porto di Brindisi",
+          "source_piece_sha256": "b5a37b299352785987e5a22782c1bec2ef73682ddbc4644a35988d6b8999a285",
+          "content_sha256": "677f2d6fd0314f46bd4576d231f9bc30c8d8c6899bfff46da8c3f930676691ec"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-09-04-monopoli-polignano",
+      "source_path": "chapters/03-apulien/sections/04-monopoli-polignano.md",
+      "source_manuscript_sha256": "e783af3f49403e6b49d91c605fdc2abe292895cd093938bff70bbd0d3ad512f0",
+      "target_chapter_id": "ch-04-monopoli-und-polignano-a-mare",
+      "sections": [
+        {
+          "id": "sec-04-01-torre-canne-und-villanova",
+          "path": "chapters/04-monopoli-und-polignano-a-mare/sections/01-torre-canne-und-villanova.md",
+          "title": "Torre Canne und Villanova",
+          "source_piece_sha256": "5e7d502111393e23bac42ffd75d6986195bfb79eca7d66e66bc4ce05eda9e440",
+          "content_sha256": "2938aa0a8674fb814760f21d3b53de71c73f3fe6ae3a621f5bf190ff7321e162"
+        },
+        {
+          "id": "sec-04-02-monopoli",
+          "path": "chapters/04-monopoli-und-polignano-a-mare/sections/02-monopoli.md",
+          "title": "Monopoli",
+          "source_piece_sha256": "6a87e1309eea1724c0b3fa34dbef5b9cafd461567bff492839f0378d0f7f7920",
+          "content_sha256": "a0ce4f895d915cf129fc84b8efe8dd02cdce93ad14e185f38d08df030ad15ac3"
+        },
+        {
+          "id": "sec-04-03-polignano-a-mare",
+          "path": "chapters/04-monopoli-und-polignano-a-mare/sections/03-polignano-a-mare.md",
+          "title": "Polignano a Mare",
+          "source_piece_sha256": "4143aedacb3910a8c568d09d840c25ebe8d963be3f56c67d359b644926661150",
+          "content_sha256": "3d23bced5356273f879c4917493baa7ba16e28bff9387ecf95946be01e01d11b"
+        },
+        {
+          "id": "sec-04-04-mola-di-bari",
+          "path": "chapters/04-monopoli-und-polignano-a-mare/sections/04-mola-di-bari.md",
+          "title": "Mola di Bari",
+          "source_piece_sha256": "0bb442978152f8204e840e6cf8aa094405868dcdf66271dda20ac30250e58012",
+          "content_sha256": "acdcb440327b22dc8c25f121a0a2cadc2fdb9daf83ffd9a559af725da02ba285"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-09-05-bari",
+      "source_path": "chapters/03-apulien/sections/05-bari.md",
+      "source_manuscript_sha256": "e7f71255ca75b47121899aaf8a4a64e2c3d259f4150e1bc8aa9cb95626342445",
+      "target_chapter_id": "ch-05-bari",
+      "sections": [
+        {
+          "id": "sec-05-01-ueberblick",
+          "path": "chapters/05-bari/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "fb3e146fdfab894be3ac2300c0175a1acdb48db8fc401bfb03da5ee1666cc671",
+          "content_sha256": "efbd2a682f3c1e23ecab4b46221e3766f01ffe83df62af1c94ab29d0ae884b3e"
+        },
+        {
+          "id": "sec-05-02-ansteuerung",
+          "path": "chapters/05-bari/sections/02-ansteuerung.md",
+          "title": "Ansteuerung",
+          "source_piece_sha256": "bb21f17ec02b0b343a680567cde169fc80ddb39ac27dbadc1e19046e9d94443e",
+          "content_sha256": "0ab9ee0920854bdf5dad85404e7ac7df693574bdf48845c9b8d5d67cff3d7c0e"
+        },
+        {
+          "id": "sec-05-03-wind-und-strom",
+          "path": "chapters/05-bari/sections/03-wind-und-strom.md",
+          "title": "Wind und Strom",
+          "source_piece_sha256": "da52f91a151ba7c41bc753a5ee8f3f59645eef4b7b811a4b7994ad665770fdfc",
+          "content_sha256": "43d3bd1b23cf85b797c4b83428d6d44ef59968ac7a3941706d7ed48fba9df3a7"
+        },
+        {
+          "id": "sec-05-04-verkehrsregeln-stand-2011",
+          "path": "chapters/05-bari/sections/04-verkehrsregeln-stand-2011.md",
+          "title": "Verkehrsregeln (Stand 2011)",
+          "source_piece_sha256": "b39ef74a7d1a9c9e1b0c0964e7487b6b37c76a741080988259723d988f521f37",
+          "content_sha256": "5800dd14c8be4102e76202e0d5437778b2fb0e31a748bfad6c32c814866206f3"
+        },
+        {
+          "id": "sec-05-05-ankern-und-gefahren",
+          "path": "chapters/05-bari/sections/05-ankern-und-gefahren.md",
+          "title": "Ankern und Gefahren",
+          "source_piece_sha256": "d14a4c4d7401728efcaaf921f9ba1757bceae4216fc03ecc5e937abff30bf788",
+          "content_sha256": "46daf4fc0e010285ca7e86c8ac2005647581e335cc10375e371e77a9246c1281"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-09-06-molfetta-trani-barletta",
+      "source_path": "chapters/03-apulien/sections/06-molfetta-trani-barletta.md",
+      "source_manuscript_sha256": "795580a1ceab8e1495ec35e35018b1e357065d07f0a7fe395c1c1e880b4ad908",
+      "target_chapter_id": "ch-06-molfetta-trani-und-barletta",
+      "sections": [
+        {
+          "id": "sec-06-01-santo-spirito-und-giovinazzo",
+          "path": "chapters/06-molfetta-trani-und-barletta/sections/01-santo-spirito-und-giovinazzo.md",
+          "title": "Santo Spirito und Giovinazzo",
+          "source_piece_sha256": "aa597cf9aae9a475bbc291ce8434e4698c908cb5a3d04270623a96b2bc9743de",
+          "content_sha256": "88e0fdce48880be535491fcb87dd26508374924de5d8cac41ffea3ce01c3301e"
+        },
+        {
+          "id": "sec-06-02-molfetta",
+          "path": "chapters/06-molfetta-trani-und-barletta/sections/02-molfetta.md",
+          "title": "Molfetta",
+          "source_piece_sha256": "3286dce93a98f71df8f89cffa8cc5ddd2f108f7c5109f536a71eea352a9a5a2f",
+          "content_sha256": "7c5583c39edc5f41daab3900fd82799b2d2fbf9bd119f2b8da1423fd2762c05c"
+        },
+        {
+          "id": "sec-06-03-bisceglie",
+          "path": "chapters/06-molfetta-trani-und-barletta/sections/03-bisceglie.md",
+          "title": "Bisceglie",
+          "source_piece_sha256": "7095ba3374d6cd9321ef293ec0b78312e4575d526f9b210b83a08ea878c3706d",
+          "content_sha256": "31ff3e7404438c0ebc40d5dcc7821106c267817f78aacc54a5dd8021fd319bd7"
+        },
+        {
+          "id": "sec-06-04-trani",
+          "path": "chapters/06-molfetta-trani-und-barletta/sections/04-trani.md",
+          "title": "Trani",
+          "source_piece_sha256": "9ad1713e1cda58e33ae07f3be9af117640c079eb99f115dd66fc9ef912a08d5f",
+          "content_sha256": "69874693158a556c9fe8472436df34662f69ae5fc84187e201b80a5be904020b"
+        },
+        {
+          "id": "sec-06-05-barletta",
+          "path": "chapters/06-molfetta-trani-und-barletta/sections/05-barletta.md",
+          "title": "Barletta",
+          "source_piece_sha256": "6c36058cc9f4a0c3ab2b74ceb7e7b2d2b64badb44dc3bfe774380001416cfde6",
+          "content_sha256": "2aeae7ce1c727f236f8fffc2eb82e60543845b82b75341efe548001ced77211a"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-09-07-manfredonia",
+      "source_path": "chapters/03-apulien/sections/07-manfredonia.md",
+      "source_manuscript_sha256": "d8d16da05ffc23e317824b3e7c25ddf7522d90fe5bb798f83249fd6952a33d36",
+      "target_chapter_id": "ch-07-manfredonia",
+      "sections": [
+        {
+          "id": "sec-07-01-golfo-di-manfredonia",
+          "path": "chapters/07-manfredonia/sections/01-golfo-di-manfredonia.md",
+          "title": "Golfo di Manfredonia",
+          "source_piece_sha256": "433825e293336d3cd50c8efd7eae5e36fb227d04194656ea88ffea41068d6d46",
+          "content_sha256": "f1640808cbe55db665ef019cb8d8b43f744a3e580e1d9a7d1621625c61ad05d5"
+        },
+        {
+          "id": "sec-07-02-margherita-di-savoia-bis-zapponeta",
+          "path": "chapters/07-manfredonia/sections/02-margherita-di-savoia-bis-zapponeta.md",
+          "title": "Margherita di Savoia bis Zapponeta",
+          "source_piece_sha256": "556996660bf7b1f4afd0035eb2e9107d102bb0b1c276761ea044f4a4938e037f",
+          "content_sha256": "49da7100c5c2791bfe7a809bf28b4004301460d1659baf57f177bd327aaac5d1"
+        },
+        {
+          "id": "sec-07-03-manfredonia",
+          "path": "chapters/07-manfredonia/sections/03-manfredonia.md",
+          "title": "Manfredonia",
+          "source_piece_sha256": "654b0668531efbf17cb420c375fd59c51175c667aaf245f5920958e32a90b812",
+          "content_sha256": "2d17a4b2fcf83bc5c79f319978cc0586f31a0051cdb8af84f93b14870b80d181"
+        },
+        {
+          "id": "sec-07-04-manfredonia-bis-testa-del-gargano",
+          "path": "chapters/07-manfredonia/sections/04-manfredonia-bis-testa-del-gargano.md",
+          "title": "Manfredonia bis Testa del Gargano",
+          "source_piece_sha256": "4a4b80d193e16686e02076aababd21c10a1d0c3a16f55c3fc568c53c8c8594ef",
+          "content_sha256": "a2481f6c0352d8552764c560ed1badbda302c598acf93a420048b604324b308f"
+        }
+      ]
+    }
+  ],
+  "unchanged_source_blobs": {
+    "quellen/gebietsskizze-20261204/README.md": {
+      "sha": "1c19c61d323488127b17901cb2162ee61af49dfd",
+      "source_path": "quellen/gebietsskizze-20261204/README.md"
+    },
+    "quellen/gebietsskizze-20261204/bildfreigabe.json": {
+      "sha": "105c6bb805801f82e35cf875ac09c18a78e2f35a",
+      "source_path": "quellen/gebietsskizze-20261204/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-20261204/buchdaten.json": {
+      "sha": "2334da8b950b96c74e6988e8c3fbb45e113d3542",
+      "source_path": "quellen/gebietsskizze-20261204/buchdaten.json"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.png": {
+      "sha": "e1bd379502b471eb3216831d48880d8780227561",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.png"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.svg": {
+      "sha": "2278d959fc02a0994f584feda67b4a390c6dc5b2",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-20261204/kuestenlinien.geojson": {
+      "sha": "68c784e265ed59b96d047bd5c51850d4b93840db",
+      "source_path": "quellen/gebietsskizze-20261204/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-20261204/orte.json": {
+      "sha": "385901480fde269b12c60a8f727a434b2193dfaa",
+      "source_path": "quellen/gebietsskizze-20261204/orte.json"
+    },
+    "quellen/gebietsskizze-band/README.md": {
+      "sha": "baf5c534c8e3ec663943efa8ba702e53007738ce",
+      "source_path": "quellen/gebietsskizze-band/README.md"
+    },
+    "quellen/gebietsskizze-band/bildfreigabe.json": {
+      "sha": "34b60e0e4df58a51f1d53eb220a8a9aaa126158e",
+      "source_path": "quellen/gebietsskizze-band/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-band/gebietsskizze.svg": {
+      "sha": "ff1a437b97508d979629ede1e11292aea0c1eb69",
+      "source_path": "quellen/gebietsskizze-band/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-band/kleinere-orte.overpassql": {
+      "sha": "5b276dc130a1aee4c237ae399c04a7ea59ec5cf9",
+      "source_path": "quellen/gebietsskizze-band/kleinere-orte.overpassql"
+    },
+    "quellen/gebietsskizze-band/kuestenlinien.geojson": {
+      "sha": "68c784e265ed59b96d047bd5c51850d4b93840db",
+      "source_path": "quellen/gebietsskizze-band/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-band/orte.json": {
+      "sha": "385901480fde269b12c60a8f727a434b2193dfaa",
+      "source_path": "quellen/gebietsskizze-band/orte.json"
+    },
+    "quellen/gebietsskizze-band/orte.overpassql": {
+      "sha": "e7ec1959407e3ff84fc77e5ceb2640fc9accb93e",
+      "source_path": "quellen/gebietsskizze-band/orte.overpassql"
+    },
+    "sources/sources.yml": {
+      "sha": "42a51be7d046ab52773e1fa5da67068aa760b9ff",
+      "source_path": "sources/sources.yml"
+    }
+  },
+  "approvals_inherited": false,
+  "public_show": false,
+  "notes": [
+    "Vorhandene Formulierungen und Zahlen werden nicht redaktionell überarbeitet.",
+    "Quell-Unterüberschriften werden als Ziel-Abschnittstitel geführt; verbleibende Überschriften eine Ebene angehoben.",
+    "Quellenabsätze bleiben beim letzten Abschnitt ihres bisherigen Zusammenhangs.",
+    "Alte Kapitel-/Abschnittsnummern und bandübergreifende Verweise sind vor Veröffentlichung zu überarbeiten.",
+    "Beide ersten Überblickskapitel bleiben eigene Testbände; keine stillschweigende Umwandlung in Vorworte.",
+    "Bilder behalten Quelldaten, beginnen hier jedoch als Entwurf. Keine Freigabe wurde übernommen."
+  ]
+}

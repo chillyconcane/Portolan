@@ -1,0 +1,497 @@
+references:
+- id: src-book-pub131-2011
+  type: book
+  title: Sailing Directions (Enroute) Western Mediterranean, Pub. 131, 15. Auflage
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2011
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, VA
+  gw:
+    kind: book
+    version_date: '2011-06-04'
+    license: gemeinfrei (US-Regierungswerk, 17 U.S.C. § 105)
+- id: src-book-pub113-2011
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea, Black Sea and Azovskoye More'
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2011
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, VA
+  gw:
+    kind: book
+    license: gemeinfrei (US-Regierungswerk, 17 U.S.C. § 105)
+- id: src-article-davenia-servizio-fari-2023
+  type: article
+  title: 'Sicurezza della navigazione: il servizio fari nazionale'
+  author:
+  - literal: Antonello D'Avenia
+  issued:
+    date-parts:
+    - - 2023
+  URL: https://www.difesa.it/assets/allegati/48167/05_sicurezza_della_navigazione_il_servizio_fari_nazionale__antonello_d_avenia.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: article
+- id: src-article-ursella-gacic-2001
+  type: article-journal
+  title: Use of the Acoustic Doppler Current Profiler (ADCP) in the study of the circulation of the Adriatic Sea
+  author:
+  - literal: L. Ursella; M. Gačić
+  issued:
+    date-parts:
+    - - 2001
+  URL: https://angeo.copernicus.org/articles/19/1183/2001/angeo-19-1183-2001.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: article
+- id: src-article-ursella-poulain-signell-2007
+  type: article-journal
+  title: 'Surface drifter derived circulation in the northern and middle Adriatic Sea: Response to wind regime and season'
+  author:
+  - literal: L. Ursella; P.-M. Poulain; R. P. Signell
+  issued:
+    date-parts:
+    - - 2007
+  URL: https://www.usgs.gov/publications/surface-drifter-derived-circulation-northern-and-middle-adriatic-sea-response-wind
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: article
+- id: src-doc-capitaneria-molfetta-2024
+  type: document
+  title: 'Ordinanza: Brillamento di ordigni bellici al largo di Molfetta'
+  author:
+  - literal: Capitaneria di porto Molfetta
+  issued:
+    date-parts:
+    - - 2024
+  URL: https://ilfattodimolfetta.it/wp-content/uploads/capitaneriadiporto070524.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: decree
+    license: amtliches Werk (Art. 5 L. 633/1941)
+    attribution: Capitaneria di porto Molfetta
+    version_date: '2024-05-02'
+- id: src-doc-iim-premessa-2024
+  type: document
+  title: Avvisi ai naviganti, Premessa, Fascicolo 1/2024
+  author:
+  - family: Marina Militare
+    given: Istituto Idrografico
+  issued:
+    date-parts:
+    - - 2024
+  URL: https://www.marina.difesa.it/noi-siamo-la-marina/pilastro-logistico/scientifici/idrografico/Documents/idrografico/2024/Premessa%202024_01.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-doc-imo-msc78-routeing
+  type: document
+  title: 'MSC 78/26/Add.2, Annex 21: New and amended traffic separation schemes'
+  author:
+  - literal: International Maritime Organization
+  issued:
+    date-parts:
+    - - 2004
+  URL: https://www.navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/MSC160(78).pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: norm
+    license: amtliches Dokument der IMO, zitiert
+    attribution: International Maritime Organization
+    version_date: '2004-05-20'
+- id: src-web-arpae-piattaforme-2023
+  type: webpage
+  title: Piattaforme attive, agg. 2023
+  author:
+  - literal: ARPAE Emilia-Romagna
+  issued:
+    date-parts:
+    - - 2025
+  URL: https://dati.arpae.it/dataset/arpa_mare_infrastrutture_piattaforme_attive_e23
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-fattoquotidiano-mose-2020
+  type: webpage
+  title: Il dilemma di Venezia, quando il Mose è attivo il commercio navale resta bloccato per ore
+  author:
+  - literal: Il Fatto Quotidiano
+  issued:
+    date-parts:
+    - - 2020
+  URL: https://www.ilfattoquotidiano.it/2020/10/28/il-dilemma-di-venezia-quando-il-mose-e-attivo-il-commercio-navale-resta-bloccato-per-ore-la-soluzione-ce-gia-ma-e-ferma-da-errori-e-ritardi/5980183/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 1
+  gw:
+    kind: web
+- id: src-web-ibiblio-lighthouses-puglia-2024
+  type: webpage
+  title: 'Lighthouses of Italy: Southern Puglia (Apulia)'
+  author:
+  - family: Russ Rowlett
+    given: The Lighthouse Directory
+  issued:
+    date-parts:
+    - - 2024
+  URL: https://www.ibiblio.org/lighthouse/itase2.htm
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-iim-avvisi-2026
+  type: webpage
+  title: Avvisi ai naviganti 2026, Fascicolo 15
+  author:
+  - family: Marina Militare
+    given: Istituto Idrografico
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://www.marina.difesa.it/noi-siamo-la-marina/pilastro-logistico/scientifici/idrografico/Documents/idrografico/2026/fascicolo/15_26.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 1
+  gw:
+    kind: web
+- id: src-web-iz0kba-vhf-2026
+  type: webpage
+  title: Frequenze nautiche VHF
+  author:
+  - literal: iz0kba
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://www.iz0kba.it/frequenze-nautiche-vhf/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-mailasail-navtex-2022
+  type: webpage
+  title: European and Mediterranean Navtex Schedules
+  author:
+  - literal: mailasail
+  issued:
+    date-parts:
+    - - 2022
+  URL: https://weather.mailasail.com/Franks-Weather/European-And-Mediterranean-Navtex-Schedules
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 1
+  gw:
+    kind: web
+- id: src-web-mareonline-tassa-2012
+  type: webpage
+  title: Tassa sulle barche, si cambia
+  author:
+  - literal: MareOnLine
+  issued:
+    date-parts:
+    - - 2012
+  URL: https://www.mareonline.it/tassa-sulle-barche-si-cambia-obiettivo-evitare-la-fuga-dai-porti-italiani/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-meteogiornale-settembre-2026
+  type: webpage
+  title: 'Mare bollente a settembre: temporali e grandine più violenti'
+  author:
+  - literal: Piero Luciani (MeteoGiornale)
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://www.meteogiornale.it/2026/08/wiki-meteo/mare-bollente-a-settembre-temporali-e-grandine-piu-violenti/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-meteoweb-adriatico-2025
+  type: webpage
+  title: 'Meteo, focus sull''Adriatico: grandine, downburst e trombe marine'
+  author:
+  - literal: Angelo Ruggieri (MeteoWeb)
+  issued:
+    date-parts:
+    - - 2025
+  URL: https://www.meteoweb.eu/2025/08/meteo-focus-adriatico-grandine-downburst-romagna-abruzzo/1001823965/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-mit-1530
+  type: webpage
+  title: 1530 – Emergenza in mare
+  author:
+  - literal: Ministero delle Infrastrutture e dei Trasporti
+  issued:
+    date-parts:
+    - - 2016
+  URL: https://www.mit.gov.it/index.php/come-fare-per/sicurezza/sicurezza-mare/1530-emergenza-mare
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-noonsite-italy-clearance-2025
+  type: webpage
+  title: 'Italy: Clearance'
+  author:
+  - literal: noonsite
+  issued:
+    date-parts:
+    - - 2025
+  URL: https://v2.noonsite.com/place/italy/view/clearance
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-noonsite-italy-restrictions-2024
+  type: webpage
+  title: 'Italy: Restrictions'
+  author:
+  - literal: noonsite
+  issued:
+    date-parts:
+    - - 2024
+  URL: https://v2.noonsite.com/place/italy/view/restrictions
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-parcogargano-tremiti-2026
+  type: webpage
+  title: Disciplinare Area Marina Protetta Isole Tremiti 2026
+  author:
+  - literal: Ente Parco Nazionale del Gargano
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://www.parcogargano.it/wp-content/uploads/2026/04/DISCIPLINARE-TREMITI-2026_def.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 1
+  gw:
+    kind: web
+- id: src-web-rya-italy-2025
+  type: webpage
+  title: 'Italy: country specific advice'
+  author:
+  - literal: Royal Yachting Association
+  issued:
+    date-parts:
+    - - 2025
+  URL: https://www.rya.org.uk/boating-abroad/country-specific-advice/italy/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-venezia-centro-maree-2026
+  type: webpage
+  title: Centro Previsioni e Segnalazioni Maree
+  author:
+  - literal: Comune di Venezia
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://www.comune.venezia.it/it/content/centro-previsioni-e-segnalazioni-maree
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-venezia-tavolo-tecnico-2024
+  type: webpage
+  title: 'Centro Previsioni e Segnalazioni Maree: Tavolo tecnico 3.10.2024'
+  author:
+  - literal: Comune di Venezia
+  issued:
+    date-parts:
+    - - 2024
+  URL: https://comune.venezia.it/sites/comune.venezia.it/files/documenti/Centro_Maree/Tavolo_tecnico_20241003.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 1
+  gw:
+    kind: web
+- id: src-web-wikipedia-mattanza
+  type: webpage
+  title: Mattanza
+  author:
+  - literal: Wikipedia
+  URL: https://en.wikipedia.org/wiki/Mattanza
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-iim-carte-nautiche
+  type: webpage
+  title: Nautical Charts; Electronic Navigational Charts
+  author:
+  - family: Marina Militare
+    given: Istituto Idrografico
+  URL: https://www.marina.difesa.it/noi-siamo-la-marina/pilastro-logistico/scientifici/idrografico/Pagine/NauticalCharts.aspx
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-meteoam-meteomar
+  type: webpage
+  title: Meteomar; Avviso di burrasca
+  author:
+  - literal: Aeronautica Militare
+  URL: https://www.meteoam.it/it/meteomar
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-predictwind-taranto
+  type: webpage
+  title: Porto di Taranto
+  author:
+  - literal: PredictWind
+  URL: https://www.predictwind.com/marinas/italy/apulia/porto-di-taranto
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-wikipedia-leuca-lighthouse
+  type: webpage
+  title: Capo Santa Maria di Leuca Lighthouse
+  author:
+  - literal: Wikipedia
+  URL: https://en.wikipedia.org/wiki/Capo_Santa_Maria_di_Leuca_Lighthouse
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-wikipedia-mpa-italy
+  type: webpage
+  title: List of Marine Protected Areas of Italy
+  author:
+  - literal: Wikipedia
+  URL: https://en.wikipedia.org/wiki/List_of_Marine_Protected_Areas_of_Italy
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-wikipedia-navtex
+  type: webpage
+  title: List of Navtex stations
+  author:
+  - literal: Wikipedia
+  URL: https://en.wikipedia.org/wiki/List_of_Navtex_stations
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 1
+  gw:
+    kind: web
+- id: src-nga-pub131-2025
+  type: book
+  title: Sailing Directions (Enroute) Western Mediterranean, Pub. 131
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '19'
+  issued:
+    date-parts:
+    - - 2025
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications/SDEnroute
+  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt

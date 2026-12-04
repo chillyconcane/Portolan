@@ -1,0 +1,16 @@
+{
+  "image_id": "ref-img-gebietsskizze-italiens-ostkueste",
+  "image_sha256": "87796352e0c21f7744c787de8d44e98006c0be9e5b0b4b82b4e0fa0b81dd5649",
+  "book_branch": "buch/italiens-ostkueste",
+  "status": "approved",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "approved_at": "2026-12-03T14:11:39+01:00",
+  "reviewed_book_commit": "95cbebb70e674558a37b14bc676a27c2d9546b88",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170381987
+  },
+  "owner_review_url": "https://github.com/chillyconcane/Portolan/pull/133#pullrequestreview-6170381987",
+  "confirmation": "Ausdrückliche Bildfreigabe des Benutzers für die 21 Gebietsskizzen; nach Prüfung der Bevollmächtigungen erneuert: dann geht das jetzt."
+}

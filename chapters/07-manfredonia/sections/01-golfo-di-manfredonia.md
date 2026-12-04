@@ -1,0 +1,30 @@
+---
+id: sec-07-01-golfo-di-manfredonia
+number: '7.1'
+title: Golfo di Manfredonia
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 7.1 Golfo di Manfredonia
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Golfo di Manfredonia, Hafen Manfredonia, Punta Grugno.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Der Golfo di Manfredonia (41°30'N, 16°10'E) öffnet sich zwischen Barletta und der Testa del Gargano, 30 sm nördlich. Die Südwestküste ist bis 3 sm vor Manfredonia flach und sumpfig, mit Seen und Salzwiesen im Hinterland. Ab Manfredonia wird die Nordostküste hoch und steil, hinter ihr das Bergland des Gargano. Im Golf sind viele Fischerboote unterwegs.
+
+Der Ofanto mündet 4,3 sm WNW von Barletta; seine Sedimente werden nach SO verfrachtet und lassen viele Häfen in dieser Richtung versanden. Die weiße Torre d'Ofanto ragt 0,7 sm südlich der Mündung über die Bäume.

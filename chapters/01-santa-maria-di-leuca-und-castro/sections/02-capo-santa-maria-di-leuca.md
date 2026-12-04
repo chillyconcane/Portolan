@@ -1,0 +1,30 @@
+---
+id: sec-01-02-capo-santa-maria-di-leuca
+number: '1.2'
+title: Capo Santa Maria di Leuca
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 1.2 Capo Santa Maria di Leuca
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Capo Santa Maria di Leuca, Hafen Leuca, Castro, Grotten an der Steilküste.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Das Capo Santa Maria di Leuca (39°48'N, 18°22'E) bildet den Absatz des italienischen Stiefels. Das 140 m hohe Kap wirkt von Süden felsig und steil, aus anderen Richtungen sanfter. Ein Leuchtfeuer mit Nebenfeuer steht auf einem auffälligen weißen, 48 m hohen Turm auf einem Gebäude, 0,2 sm NNE von Punta Meliso, der Südwestspitze. 1,5 sm NW steht eine auffällige Signalstation, ein Turm mit Rundbogenfenstern; die alte Signalstation 1,5 sm NO ist nur aus der Nähe zu sehen. Westlich des Kaps fallen in Leuca ein Hochhaus und der Glockenturm der Kathedrale sehr auf. Das Dorf Gagliano del Capo, 3 sm nördlich, ist aus wenigen Meilen über dem Kap gut zu sehen, mit auffälligem Kirchturm.
+
+[QUELLE PRÜFEN: Hafen und Marina Santa Maria di Leuca; die Vorlage beschreibt den Hafen nicht]
