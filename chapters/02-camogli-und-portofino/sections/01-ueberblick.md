@@ -1,28 +1,27 @@
 ---
 id: sec-02-01-ueberblick
 number: '2.1'
-title: Überblick
-status: planned
+title: Camogli und der Portofino-Vorsprung
+status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
-
-# 2.1 Überblick
+# 2.1 Camogli und der Portofino-Vorsprung
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Quellenbasierte Revierbeschreibung.
 
 ## Kurzbeschreibung
 
-Häfen und Meeresschutzgebiet am Vorgebirge.
+Camogli und der Portofino-Vorsprung nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 212, 217–222; PDF-Seiten 221, 226–231.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Zwischen Nervi und Camogli fällt eine stark gegliederte felsige Küste steil zum Meer. Leitungen reichen teils 1 sm hinaus, südwestlich Camoglis liegt unreiner Grund. Der Portofino-Vorsprung erhebt sich bis 610 m und besitzt hohe, zerklüftete Seiten. Portofinos schmaler Yachthafen liegt geschützt innerhalb der Nordostseite; nur Nordostwind erreicht ihn unmittelbarer, nach der NGA jedoch mit geringer See. Vor Punta del Pedale werden 20–30 m über Schlamm beschrieben. [@src-nga-pub131-2025, Abschn. 10.16–10.19, S. 219–220]

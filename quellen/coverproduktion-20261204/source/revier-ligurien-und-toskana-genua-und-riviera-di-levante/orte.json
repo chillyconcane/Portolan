@@ -1,0 +1,117 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Nervi",
+      "point": {
+        "lat": 44.38333333333333,
+        "lon": 9.033333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "10.16, S. 219"
+    },
+    {
+      "label": "Portofino",
+      "point": {
+        "lat": 44.3,
+        "lon": 9.216666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "10.19, S. 220"
+    },
+    {
+      "label": "Rapallo",
+      "point": {
+        "lat": 44.35,
+        "lon": 9.233333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "10.19, S. 221"
+    },
+    {
+      "label": "Sestri Levante",
+      "point": {
+        "lat": 44.266666666666666,
+        "lon": 9.383333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "10.20, S. 221"
+    },
+    {
+      "label": "Levanto",
+      "point": {
+        "lat": 44.166666666666664,
+        "lon": 9.616666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "10.21, S. 222"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+  "sources": [
+    {
+      "id": "src-regione-liguria-diga-2026",
+      "type": "webpage",
+      "title": "Nuova diga foranea di Genova: fase B, opere in mare",
+      "author": [
+        {
+          "literal": "Regione Liguria"
+        }
+      ],
+      "URL": "https://www.regione.liguria.it/homepage-giunta/giunta-regionale/comunicati-stampa-della-giunta-regionale/item/46539-colonne-diga-foranea.html",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Mitteilung 2026 über Arbeiten im Wasser; abgerufen 04.12.2026."
+    },
+    {
+      "id": "src-amp-portofino-nautica",
+      "type": "webpage",
+      "title": "Normativa nautica – AMP Portofino",
+      "author": [
+        {
+          "literal": "Area Marina Protetta Portofino"
+        }
+      ],
+      "URL": "https://www.portofinoamp.it/nautica/normativa",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    },
+    {
+      "id": "src-amp-cinque-2026",
+      "type": "webpage",
+      "title": "Disciplinare AMP Cinque Terre 2026",
+      "author": [
+        {
+          "literal": "Parco Nazionale delle Cinque Terre"
+        }
+      ],
+      "URL": "https://www.parconazionale5terre.it/pdf/Disciplinare-AMPCinque%20Terre-2026.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Gültig für 2026 vorbehaltlich höherer Normen; abgerufen 04.12.2026."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 212, 217–222; PDF-Seiten 221, 226–231."
+}

@@ -1,28 +1,29 @@
 ---
 id: sec-01-01-ueberblick
 number: '1.1'
-title: Überblick
-status: planned
+title: Genua und die großen Hafenbereiche
+status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
-
-# 1.1 Überblick
+# 1.1 Genua und die großen Hafenbereiche
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Quellenbasierte Revierbeschreibung.
 
 ## Kurzbeschreibung
 
-Hafen, Marinas und Ansteuerung.
+Genua und die großen Hafenbereiche nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 212, 217–222; PDF-Seiten 221, 226–231.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Genua besitzt einen ausgedehnten Handels-, Fähr- und Reparaturhafen mit gesonderten Container-, Öl- und Güterbereichen. Sommerlicher Scirocco und zeitweise heftiger Libeccio bestimmen das Wetter; starker Südwestwind kann hohen Schwell in die Hafenanlagen tragen. Die NGA unterscheidet mehrere zugewiesene Außenreeden für Pra, Multedo und die östlichen Hafenbereiche. Im Haupthafen gibt es keine frei schwojenden allgemeinen Ankerplätze. Zufahrtskanäle und Rohrleitungsgebiete besitzen Anker- und Aufenthaltsverbote. [@src-nga-pub131-2025, Abschn. 10.15, S. 212, 217–218]
+
+Die Region Ligurien meldet 2026 den Beginn der Arbeiten im Wasser für Phase B des neuen äußeren Wellenbrechers. Zusammen mit den laufenden übrigen Bauabschnitten verändert das die vorgelagerten Arbeits- und Verkehrsflächen gegenüber dem NGA-Stand Juli 2025. Maßgeblich sind aktuelle Hafenbekanntmachungen und Arbeitsgebietsgrenzen. [@src-regione-liguria-diga-2026]
