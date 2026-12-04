@@ -1,0 +1,19 @@
+{
+  "book_branch": "buch/revier-lykien-und-zypern-grundlagen",
+  "source_commit": "89ab296dc766802333bd8246b446514ca7c8eb22",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "reference_image_id": "ref-img-cover-lykien-und-zypern-reviergrundlagen-portola",
+  "status": "image_approved",
+  "image_approved": true,
+  "print_ready": false,
+  "spine_width": "illustrative_only",
+  "approval": {
+    "by": "chillyconcane",
+    "basis": "verified_repository_owner",
+    "source": "Ausdrückliche Bildfreigabe im Chat",
+    "commit": "6077a00514a957a15f9b0c673efd78c8260eb0d8"
+  }
+}
