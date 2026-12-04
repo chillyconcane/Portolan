@@ -1,0 +1,148 @@
+{
+  "source_branch": "buch/tyrrhenisches-meer",
+  "source_commit": "be1e38809eb6f86e98d3404f9cb33ac71743657e",
+  "source_chapter_id": "ch-03-circeo-gaeta-und-die-pontinischen-inseln",
+  "source_chapter_path": "chapters/03-circeo-gaeta-und-die-pontinischen-inseln",
+  "source_chapter_title": "Circeo, Gaeta und die Pontinischen Inseln",
+  "target_branch": "buch/revier-tyrrhenisches-meer-circeo-gaeta-und-die-pontinischen-inseln",
+  "series": "ser-revier-tyrrhenisches-meer",
+  "base_program_commit": "c889257943e99e25121bc7a28399e99219ad4112",
+  "author": "",
+  "copied_words": 12,
+  "target_chapters": 4,
+  "target_sections": 4,
+  "mapping": [
+    {
+      "source_section_id": "sec-03-01-san-felice-circeo-und-terracina",
+      "source_path": "chapters/03-circeo-gaeta-und-die-pontinischen-inseln/sections/01-san-felice-circeo-und-terracina.md",
+      "source_manuscript_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+      "target_chapter_id": "ch-01-san-felice-circeo-und-terracina",
+      "sections": [
+        {
+          "id": "sec-01-01-ueberblick",
+          "path": "chapters/01-san-felice-circeo-und-terracina/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+          "content_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-03-02-ponza-und-palmarola",
+      "source_path": "chapters/03-circeo-gaeta-und-die-pontinischen-inseln/sections/02-ponza-und-palmarola.md",
+      "source_manuscript_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+      "target_chapter_id": "ch-02-ponza-und-palmarola",
+      "sections": [
+        {
+          "id": "sec-02-01-ueberblick",
+          "path": "chapters/02-ponza-und-palmarola/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+          "content_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-03-03-ventotene-und-santo-stefano",
+      "source_path": "chapters/03-circeo-gaeta-und-die-pontinischen-inseln/sections/03-ventotene-und-santo-stefano.md",
+      "source_manuscript_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+      "target_chapter_id": "ch-03-ventotene-und-santo-stefano",
+      "sections": [
+        {
+          "id": "sec-03-01-ueberblick",
+          "path": "chapters/03-ventotene-und-santo-stefano/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+          "content_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-03-04-gaeta-und-formia",
+      "source_path": "chapters/03-circeo-gaeta-und-die-pontinischen-inseln/sections/04-gaeta-und-formia.md",
+      "source_manuscript_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+      "target_chapter_id": "ch-04-gaeta-und-formia",
+      "sections": [
+        {
+          "id": "sec-04-01-ueberblick",
+          "path": "chapters/04-gaeta-und-formia/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+          "content_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56"
+        }
+      ]
+    }
+  ],
+  "unchanged_source_blobs": {
+    "quellen/gebietsskizze-20261204/README.md": {
+      "sha": "d28c8c5e5f22648c744493c5cda5ee46528a0c36",
+      "source_path": "quellen/gebietsskizze-20261204/README.md"
+    },
+    "quellen/gebietsskizze-20261204/bildfreigabe.json": {
+      "sha": "76b943e2e6a5a10a30f1d9226ccf646322da4a1d",
+      "source_path": "quellen/gebietsskizze-20261204/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-20261204/buchdaten.json": {
+      "sha": "92eb815ba6fe6bc781d931c14911cc71bbfd8437",
+      "source_path": "quellen/gebietsskizze-20261204/buchdaten.json"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.png": {
+      "sha": "997bd50b32a8b81b3511fbaff34080e73d5dd909",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.png"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.svg": {
+      "sha": "db989a9d9066fb307786e764b3ef03333c4f7464",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-20261204/kuestenlinien.geojson": {
+      "sha": "15c8189f04899eeb027d3cfd1a432e1ad9789e41",
+      "source_path": "quellen/gebietsskizze-20261204/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-20261204/orte.json": {
+      "sha": "5d65bed8f99bc6a42ad9e3a3750a3b9a0bc211d4",
+      "source_path": "quellen/gebietsskizze-20261204/orte.json"
+    },
+    "quellen/gebietsskizze-band/README.md": {
+      "sha": "e931c09d9883a93b2c60affae8456f61efa11fa2",
+      "source_path": "quellen/gebietsskizze-band/README.md"
+    },
+    "quellen/gebietsskizze-band/bildfreigabe.json": {
+      "sha": "ec077f8a2d7f4651d76962820e50195577839026",
+      "source_path": "quellen/gebietsskizze-band/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-band/gebietsskizze.svg": {
+      "sha": "d373cb38ac9f89dea8fdcfc2c8bb29117bdbf0f6",
+      "source_path": "quellen/gebietsskizze-band/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-band/kleinere-orte.overpassql": {
+      "sha": "5b276dc130a1aee4c237ae399c04a7ea59ec5cf9",
+      "source_path": "quellen/gebietsskizze-band/kleinere-orte.overpassql"
+    },
+    "quellen/gebietsskizze-band/kuestenlinien.geojson": {
+      "sha": "15c8189f04899eeb027d3cfd1a432e1ad9789e41",
+      "source_path": "quellen/gebietsskizze-band/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-band/orte.json": {
+      "sha": "5d65bed8f99bc6a42ad9e3a3750a3b9a0bc211d4",
+      "source_path": "quellen/gebietsskizze-band/orte.json"
+    },
+    "quellen/gebietsskizze-band/orte.overpassql": {
+      "sha": "e7ec1959407e3ff84fc77e5ceb2640fc9accb93e",
+      "source_path": "quellen/gebietsskizze-band/orte.overpassql"
+    },
+    "sources/sources.yml": {
+      "sha": "9deda2e08738bb2cf4473de8ade11265426a5c03",
+      "source_path": "sources/sources.yml"
+    }
+  },
+  "approvals_inherited": false,
+  "public_show": false,
+  "notes": [
+    "Vorhandene Formulierungen und Zahlen werden nicht redaktionell überarbeitet.",
+    "Quell-Unterüberschriften werden als Ziel-Abschnittstitel geführt; verbleibende Überschriften eine Ebene angehoben.",
+    "Quellenabsätze bleiben beim letzten Abschnitt ihres bisherigen Zusammenhangs.",
+    "Alte Kapitel-/Abschnittsnummern und bandübergreifende Verweise sind vor Veröffentlichung zu überarbeiten.",
+    "Überblickskapitel bleiben eigene Grundlagenbände; keine stillschweigende Umwandlung in Vorworte.",
+    "Bilder behalten Quelldaten, beginnen hier jedoch als Entwurf. Keine Freigabe wurde übernommen."
+  ]
+}
