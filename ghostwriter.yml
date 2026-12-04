@@ -85,40 +85,55 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Chania und die offene Nordwestbucht
       path: chapters/01-chania-und-die-souda-bucht/sections/01-ueberblick.md
+    - id: sec-01-02-souda-tiefer-naturhafen-und-marinegebiet
+      title: 'Souda: tiefer Naturhafen und Marinegebiet'
+      path: chapters/01-chania-und-die-souda-bucht/sections/02-souda-tiefer-naturhafen-und-marinegebiet.md
   - id: ch-02-rethymno
     title: Rethymno
     path: chapters/02-rethymno
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: 'Rethymno: Hafen und sommerliche Reeden'
       path: chapters/02-rethymno/sections/01-ueberblick.md
+    - id: sec-02-02-panormo-und-die-kuestenfortsetzung
+      title: Panormo und die Küstenfortsetzung
+      path: chapters/02-rethymno/sections/02-panormo-und-die-kuestenfortsetzung.md
   - id: ch-03-heraklion
     title: Heraklion
     path: chapters/03-heraklion
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: 'Heraklion: Hafen und Zufahrt'
       path: chapters/03-heraklion/sections/01-ueberblick.md
+    - id: sec-03-02-dia-und-die-westlichen-anlagen
+      title: Dia und die westlichen Anlagen
+      path: chapters/03-heraklion/sections/02-dia-und-die-westlichen-anlagen.md
   - id: ch-04-agios-nikolaos-und-spinalonga
     title: Agios Nikolaos und Spinalonga
     path: chapters/04-agios-nikolaos-und-spinalonga
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Agios Nikolaos
       path: chapters/04-agios-nikolaos-und-spinalonga/sections/01-ueberblick.md
+    - id: sec-04-02-spinalonga-und-die-inneren-buchten
+      title: Spinalonga und die inneren Buchten
+      path: chapters/04-agios-nikolaos-und-spinalonga/sections/02-spinalonga-und-die-inneren-buchten.md
   - id: ch-05-sitia
     title: Sitia
     path: chapters/05-sitia
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Sitia und ihr Hafen
       path: chapters/05-sitia/sections/01-ueberblick.md
+    - id: sec-05-02-dionysaden-und-kap-sidero
+      title: Dionysaden und Kap Sidero
+      path: chapters/05-sitia/sections/02-dionysaden-und-kap-sidero.md
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
@@ -143,3 +158,7 @@ sources:
     title: Für die Recherche verwendete Quellen
 public:
   show: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

@@ -1,0 +1,149 @@
+{
+  "branch": "buch/revier-suedaegaeis-kreta-nordkueste",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.6.29–6.43; gedruckte S.111–117, PDF-S.116–122.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-chania-und-die-souda-bucht",
+      "sections": [
+        {
+          "title": "Chania und die offene Nordwestbucht",
+          "manuscript": "Chanias kleiner alter Hafen liegt hinter einem Wellenbrecher an der Südostseite einer großen Bucht. Die NGA nennt am Hauptkai 3,7 m und eine offene Außenreede auf 37 m rund 0,7 sm nördlich des Wellenbrechers. Die größere Chania-Bucht ist nahezu vollständig Nordwind ausgesetzt. Bei drohendem Nordsturm oder raschem Drehen von Südwest nach Nord verlangt die Quelle, rechtzeitig freien Seeraum aufzusuchen. Felsen und starke Norddünung begleiten außerdem die Akrotiri-Nordseite. [@src-nga-pub132-2020-stand2024, Abschn. 6.29–6.31, S. 111–112]"
+        },
+        {
+          "title": "Souda: tiefer Naturhafen und Marinegebiet",
+          "manuscript": "Souda liegt südlich der Akrotiri-Halbinsel und besitzt einen tiefen, von steilen Hügeln begleiteten Wasserraum. Das bezeichnete Hauptfahrwasser läuft südlich der Insel Souda zum Kopf. Nördliche Winde sind innen weniger gefährlich, südliche sehr böig; selbst zwischen Nordufer und Buchtmitte können Richtung und Stärke erheblich abweichen. Die NGA nennt 23–30 m als günstigen Ankerraum, doch Marine-, Anker- und Fischereiverbotsgebiete sowie historische Wrackschutzräume begrenzen die nutzbaren Flächen. Tiefenänderungen nördlich des Hauptkais sind ausdrücklich verzeichnet. [@src-nga-pub132-2020-stand2024, Abschn. 6.32, S. 112–113]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-rethymno",
+      "sections": [
+        {
+          "title": "Rethymno: Hafen und sommerliche Reeden",
+          "manuscript": "Rethymno besitzt einen durch zwei Molen gebildeten Hafen. Die NGA nennt 5–8 m an den Kais. Zitadelle mit Kuppel, Uhrturm, zwei Minarette und eine Kirche bilden das Stadtprofil. Nordöstlich des Orts nennt die Quelle eine 9-m-Reede auf schlammigem Sand, die nach Norden offen und nur bei gutem Sommerwetter oder beständigem Wind geeignet ist. Größere Fahrzeuge liegen nordwestlich auf 18 m Sand; weitere äußere Wartezonen sind gesondert abgegrenzt. [@src-nga-pub132-2020-stand2024, Abschn. 6.34, S. 113–115]"
+        },
+        {
+          "title": "Panormo und die Küstenfortsetzung",
+          "manuscript": "Östlich Rethymnos folgen das felsige Kap Chondros Kavos und Panormo unmittelbar westlich davon. Die Küste bis Stavros ist gegliedert und von kleinen Inselchen begleitet. Eine in der NGA verzeichnete Explosivstoffstelle bei 35°22,4′N,24°28,6′E bleibt ein datierter Gefahrenhinweis, kein Nachweis ihrer heutigen Beseitigung. Die Exposition der offenen Nordküste wird durch einen inneren Molenschutz nicht auf der Außenreede aufgehoben. [@src-nga-pub132-2020-stand2024, Abschn. 6.34, S. 115]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-heraklion",
+      "sections": [
+        {
+          "title": "Heraklion: Hafen und Zufahrt",
+          "manuscript": "Heraklion liegt hinter einem langen äußeren Wellenbrecher. Die NGA nennt im kleinen Innenbecken 2–3,7 m für Yachten und Kleinfahrzeuge, an den größeren Kais 6–11 m. Das Fort an der Wellenbrecherwurzel, die Kathedrale mit Kuppel und zwei Türmen sowie der südliche Giouchtas bilden Landmarken. Vor der Einfahrt ist der Strom windabhängig und setzt häufig nordwestlich bis 1,5 kn. Ein Kabelverbotsbereich liegt östlich der Hafeneinfahrt. [@src-nga-pub132-2020-stand2024, Abschn. 6.37, S. 115–116]"
+        },
+        {
+          "title": "Dia und die westlichen Anlagen",
+          "manuscript": "Die Insel Dia steht als hohe Kalkmasse nordöstlich des Golfs. An ihrer Südseite liegen tiefe Buchten, die nach der NGA ortskundigen Fahrzeugen winterlichen Schutz bieten; genannt sind unter anderem Mesaios mit 44–69 m und Agrilia mit 25 m. Westlich Heraklions liegen bei Linoperamata Ölanlagen, Piers und bis 400 m reichende Leitungen. Die Sommerreede vor dem Stadthafen auf 33 m Schlick und Sand ist von diesen Industrie- und Kabelräumen getrennt zu betrachten. [@src-nga-pub132-2020-stand2024, Abschn. 6.35–6.37, S. 115–116]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-agios-nikolaos-und-spinalonga",
+      "sections": [
+        {
+          "title": "Agios Nikolaos",
+          "manuscript": "Agios Nikolaos liegt an der Westseite des Mirabello-Golfs mit einem kleinen geschützten Hafen. Die NGA nennt 3–8,5 m an den Kais. Agii Pantes mit Kapelle und das kleinere Mikronisi liegen vor der Einfahrt; die größere Insel kann südwestlich oder nordwestlich passiert werden. Größere Fahrzeuge ankern vor deren Südende. Nördlich des Hafens ist ein beschränkter Bereich verzeichnet. Die alte Hafentiefenliste ist von heutigen Marina- und Handelsliegeplatzzuweisungen zu unterscheiden. [@src-nga-pub132-2020-stand2024, Abschn. 6.40, S. 116]"
+        },
+        {
+          "title": "Spinalonga und die inneren Buchten",
+          "manuscript": "Die befestigte Insel Spinalonga liegt am Zugang zur inneren Bucht westlich der gleichnamigen Halbinsel. Die NGA nennt außen tieferen Ankerraum, warnt aber vor begrenztem Platz und schweren Böen. Westlich der Insel sind nur ortskundige Fahrzeuge unter 5 m Tiefgang beschrieben; eine flache Barre sperrt Teile des inneren Raums. Poros südöstlich der Halbinsel bietet 27–36 m auf Schlick, Sand und Bewuchs als Schutz bei Nord- und Nordoststurm. Eine 31-m-Korallenbank liegt im Buchtenzentrum. [@src-nga-pub132-2020-stand2024, Abschn. 6.39, S. 116]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-sitia",
+      "sections": [
+        {
+          "title": "Sitia und ihr Hafen",
+          "manuscript": "Sitia liegt an der Westseite einer kleinen Bucht unter einer Festungsruine. Ein Wellenbrecher schützt Hafen und Marina. Die NGA nennt 10 m am Fährpier sowie 3–4 m an einem kleineren Steg, warnt aber vor Versandung. Östlich der Stegspitze liegt ein beschriebener Ankerraum auf 11 m Schlick und Sand, weiter draußen 26 m Schlick für größere Fahrzeuge. Kap Vamvakia an der westlichen Einfahrt ist felsig vorgelagert. [@src-nga-pub132-2020-stand2024, Abschn. 6.41, S. 117]"
+        },
+        {
+          "title": "Dionysaden und Kap Sidero",
+          "manuscript": "Nördlich Sitias liegen die steilen Dionysaden; östlich der südlichen Insel steht der isolierte Spitfire-Felsen. Kap Sidero bildet das nordöstliche Ende Kretas. Überwasser- und überspülte Felsen sowie weitere Untiefen umgeben das Kap; die NGA rät von der Passage zwischen den Riffen und der Küste ab. Ein gefährliches Wrack ist auf dem inneren Riff gemeldet. Die große Sichtbarkeit des Hochlands lässt die niedrigen Außengefahren nicht verschwinden. [@src-nga-pub132-2020-stand2024, Abschn. 6.42–6.43, S. 117]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-hnhs-ntm-20261204",
+      "type": "webpage",
+      "title": "Notices to Mariners",
+      "author": [
+        {
+          "literal": "Hellenic Navy Hydrographic Service"
+        }
+      ],
+      "URL": "https://hnhs.gr/en/online-services/notices-to-mariners/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "map": {
+    "bbox": [
+      23.4,
+      35.05,
+      26.5,
+      35.76
+    ],
+    "places": [
+      {
+        "label": "Chania",
+        "lat": 35.516666666666666,
+        "lon": 24.016666666666666,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "6.30, S.111"
+      },
+      {
+        "label": "Souda",
+        "lat": 35.483333333333334,
+        "lon": 24.183333333333334,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "6.32, S.112"
+      },
+      {
+        "label": "Rethymno",
+        "lat": 35.36666666666667,
+        "lon": 24.466666666666665,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "6.34, S.113"
+      },
+      {
+        "label": "Heraklion",
+        "lat": 35.35,
+        "lon": 25.15,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "6.37, S.115"
+      },
+      {
+        "label": "Agios Nikolaos",
+        "lat": 35.2,
+        "lon": 25.716666666666665,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "6.40, S.116"
+      },
+      {
+        "label": "Sitia",
+        "lat": 35.21666666666667,
+        "lon": 26.116666666666667,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "6.41, S.117"
+      }
+    ],
+    "labels": [],
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+  },
+  "cover_back": "Kretas Nordküste verbindet Chania und die Souda-Bucht mit Rethymno, Heraklion, Agios Nikolaos und Sitia. Große Halbinseln teilen den westlichen Küstenraum. Im Osten öffnen sich der Mirabello-Golf und kleinere Buchten, bevor Kap Sidero den Übergang zur steilen Ostseite der Insel bildet.\n\nHohe Berge stehen hinter den Häfen, doch niedrige Ebenen reichen stellenweise bis zum Wasser. Souda liegt zwischen steilen Hügeln, Dia als Kalkinsel vor Heraklion. Spinalonga und die gleichnamige Halbinsel schaffen einen gegliederten inneren Raum; vor Sitia folgen die Dionysaden als äußere Inselgruppe.\n\nNordwind und Dünung unterscheiden die offenen Reeden von den geschützten Hafenbecken. Souda besitzt zusätzlichen Marine- und Wrackschutzraum. In Rethymno bleiben Außenplätze wetterabhängig, in Sitia kommt Versandung hinzu. Kabel, industrielle Leitungen und weit vorstehende Felsen bestimmen die Grenzen sicher nutzbarer Anfahrten und Liegeflächen."
+}
