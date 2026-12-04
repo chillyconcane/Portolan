@@ -1,0 +1,178 @@
+{
+  "branch": "buch/revier-ligurien-und-toskana-riviera-di-ponente-ventimiglia-bis-savona",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 201–206, 211; PDF-Seiten 210–215, 220.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-ventimiglia-und-bordighera",
+      "sections": [
+        {
+          "title": "Ventimiglia, Mortola und Bordighera",
+          "manuscript": "Ventimiglia liegt an der Roja-Mündung. Vor dem Ort nennt die NGA bei Ost- und Nordostwind eine Reede auf 17 m mit gutem Halt; Südwind macht sie unhaltbar. Östlich der Villa Hanbury am Capo Mortola bieten 7–10 m über Sand mäßigen Südwestschutz. Der vorspringende Felsrücken südlich des Kaps bleibt frei. Bordighera liegt bei Capo Sant’Ampelio und besitzt einen kleinen aus zwei Molen gebildeten Hafen. Die NGA warnt dort ausdrücklich vor geringeren Tiefen als kartiert und vor küstenparallelen Leitungen mit Ankerverboten. Wolken an den Bergen, dunkler Horizont und zunehmende Dünung können auflandigen Wind ankündigen. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 10.2–10.3, S. 201–202]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-sanremo",
+      "sections": [
+        {
+          "title": "Sanremo und die Reeden",
+          "manuscript": "Sanremo liegt unter dem dunklen Monte Bignone und besitzt einen von zwei Wellenbrechern geschützten Hafen mit großer Yachtanlage im Osten. Die NGA nennt 10–11 m in der Einfahrt und am 100-m-Handelskai 6 m; die für größere Fahrzeuge angeführten 4,3 m Grenztiefgang gelten nicht als Mindesttiefe sämtlicher Yachtliegeplätze. Ostwind kann starke Brandung und schwierige Manöver verursachen. Vor der Einfahrt liegt eine Reede auf 12 m über gut haltendem Sand, bei starkem Südwind ungeeignet. Östlich der Einfahrt liegt ein gefährliches Wrack, mehrere Auslässe und ein Ankerverbotsbereich ergänzen die Gefahren. [@src-nga-pub131-2025, Abschn. 10.4, S. 202]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-imperia",
+      "sections": [
+        {
+          "title": "Porto Maurizio und Oneglia",
+          "manuscript": "Imperia umfasst die westliche Anlage Porto Maurizio und das östliche Oneglia an der Impero-Mündung. Kräftiger Ost- und Südostwind erzeugt schwere Brandung und verändert den Wasserstand; der Tidenhub ist dagegen klein. Die NGA beschreibt westlich zwei Wellenbrecher und eine Marina im nördlichen Becken. Vor Imperia liegen geregelte Reedegebiete auf 11–13 m über gut haltendem Sand, teilweise nach Schiffsgröße getrennt. Eine lange seewärtige Leitung von der Flussmündung besitzt eine Ankerverbotsfläche. Saisonale Wasserskiflächen zwischen den Häfen sind laut Vorlage für normalen Verkehr gesperrt. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 10.6, S. 203–204]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-alassio-loano-und-finale-ligure",
+      "sections": [
+        {
+          "title": "Alassio, Loano und Finale Ligure",
+          "manuscript": "Alassios Hafen Luca Ferrari liegt nördlich Capo Santa Croce. Die NGA nennt 80 m Einfahrtsbreite und Tiefen bis 4 m, warnt aber vor Versandung. Loano besitzt einen von zwei Wellenbrechern geschützten Hafen; vor dem Ort nennt die Vorlage 18 m, während ein Fischschutzgebiet Ankern und Fischerei ausschließt. Finale Ligure erstreckt sich unter Caprazoppa bis Punta San Donato; der Yacht- und Kleinfahrzeughafen liegt hinter dem von diesem Vorsprung ausgehenden Wellenbrecher. Vor Noli besteht Westwindschutz. Die markanten Kaps tragen Felsen, küstennahe Leitungen und abgesetzte Hindernisse; offene Reeden sind von den Hafenbecken zu unterscheiden. [@src-nga-pub131-2025, Abschn. 10.8–10.10, S. 205–206]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-savona-und-varazze",
+      "sections": [
+        {
+          "title": "Savona, Vado und Varazze",
+          "manuscript": "Vado gliedert sich in Außenreede, Hafen und Offshoreleitungsterminal. Im Winter können heftige Nordostwinde, ebenso starker Südwestwind, den Umschlag unterbrechen. Vor Savonas Zufahrt bestehen weit reichende Anker-, Stopp- und Fischereiverbote, ergänzt durch Leitungen und Schutzflächen. Varazze liegt weiter nordöstlich unter Monte Grosso und besitzt einen durch Wellenbrecher geschützten Kleinfahrzeughafen westlich der Stadt. Die NGA nennt bei Ortskenntnis 11 m über Sand vor dem Ort. Ein historisches Wrack mit umgebender Verbotsfläche liegt südöstlich Punta dell’Aspera. Die Reeden stehen unter der Savona-Verkehrsüberwachung. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 10.11–10.14, S. 206, 211]"
+        },
+        {
+          "title": "Ergänzende amtliche Einordnung",
+          "manuscript": "Das italienische Hydrographische Institut führt für Savona–Vado eine eigene amtliche Hafenkarte. Sie ist für die räumliche Trennung der beiden Hafenbereiche und den Abgleich von Zufahrten und Verbotsflächen heranzuziehen. Die Katalogseite bestätigt den kartographischen Zuständigkeitsbereich, nennt jedoch keine für diesen Text zusätzlich verifizierte aktuelle Baggertiefe. Recherche: 04.12.2026. [@src-ihm-savona-vado]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-regione-liguria-diga-2026",
+      "type": "webpage",
+      "title": "Nuova diga foranea di Genova: fase B, opere in mare",
+      "author": [
+        {
+          "literal": "Regione Liguria"
+        }
+      ],
+      "URL": "https://www.regione.liguria.it/homepage-giunta/giunta-regionale/comunicati-stampa-della-giunta-regionale/item/46539-colonne-diga-foranea.html",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Mitteilung 2026 über Arbeiten im Wasser; abgerufen 04.12.2026."
+    },
+    {
+      "id": "src-ihm-savona-vado",
+      "type": "webpage",
+      "title": "Porto di Savona–Vado: carta nautica ufficiale",
+      "author": [
+        {
+          "literal": "Istituto Idrografico della Marina"
+        }
+      ],
+      "URL": "https://www.istitutoidrografico.it/it/catalogo-16/documentazione-nautica-ufficiale-carte-carte-nauti/porto-di-savona-vado",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Recherche 04.12.2026. Keine pauschale Einlauf- oder Tiefengarantie."
+    }
+  ],
+  "map": {
+    "bbox": [
+      7.45,
+      43.65,
+      8.7,
+      44.45
+    ],
+    "places": [
+      {
+        "label": "Grenze San Luigi",
+        "lat": 43.78333333333333,
+        "lon": 7.533333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "10.2, S. 201"
+      },
+      {
+        "label": "Sanremo",
+        "lat": 43.81666666666667,
+        "lon": 7.783333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "10.4, S. 202"
+      },
+      {
+        "label": "Imperia",
+        "lat": 43.88333333333333,
+        "lon": 8.033333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "10.6, S. 203"
+      },
+      {
+        "label": "Alassio",
+        "lat": 44,
+        "lon": 8.166666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "10.8, S. 205"
+      },
+      {
+        "label": "Varazze",
+        "lat": 44.36666666666667,
+        "lon": 8.583333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "10.13, S. 211"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Grenze San Luigi",
+        "lat": 43.78333333333333,
+        "lon": 7.533333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Sanremo",
+        "lat": 43.81666666666667,
+        "lon": 7.783333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Imperia",
+        "lat": 43.88333333333333,
+        "lon": 8.033333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Alassio",
+        "lat": 44,
+        "lon": 8.166666666666666,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Varazze",
+        "lat": 44.36666666666667,
+        "lon": 8.583333333333334,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+  },
+  "cover_back": "Die Riviera di Ponente zieht vom Grenzraum bei Ventimiglia über Sanremo und Imperia nach Savona und Varazze. Hohe küstennahe Berge, kurze Flussmündungen und dicht bebaute Strände werden von felsigen Kaps unterbrochen, die den Küstenverlauf und die Ansteuerung gliedern.\n\nSanremo, Porto Maurizio und Oneglia verbinden Yachtanlagen mit Fischerei und kleineren Handelsbereichen. Alassio, Loano und Finale besitzen eigene Hafenbecken. Ihre Außenreeden bleiben von den geschützten Liegestellen getrennt; südliche und östliche Winde können Brandung, Schwell und erhebliche Schwierigkeiten bei Hafenmanövern verursachen.\n\nUntiefen vor den Kaps, Wracks, Küstenleitungen und künstliche Fischereihindernisse begrenzen die Annäherung. Savona und Vado bringen größeren Handelsverkehr hinzu. Die wechselnde Schutzwirkung der Vorsprünge erklärt, weshalb ein geeigneter Sandgrund allein noch keinen bei jeder Wetterlage nutzbaren Küstenliegeplatz ergibt."
+}

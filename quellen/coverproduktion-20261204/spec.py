@@ -1,0 +1,1 @@
+SPECS={'revier-ligurien-und-toskana-riviera-di-ponente-ventimiglia-bis-savona': ([7.45, 43.65, 8.7, 44.45], [('Grenze San Luigi', 43.78333333333333, 7.533333333333333), ('Sanremo', 43.81666666666667, 7.783333333333333), ('Imperia', 43.88333333333333, 8.033333333333333), ('Alassio', 44, 8.166666666666666), ('Varazze', 44.36666666666667, 8.583333333333334)])}

@@ -1,28 +1,27 @@
 ---
 id: sec-05-01-ueberblick
 number: '5.1'
-title: Überblick
-status: planned
+title: Savona, Vado und Varazze
+status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
-
-# 5.1 Überblick
+# 5.1 Savona, Vado und Varazze
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Quellenbasierte Revierbeschreibung.
 
 ## Kurzbeschreibung
 
-Hafen Savona und die Marina von Varazze.
+Savona, Vado und Varazze nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 201–206, 211; PDF-Seiten 210–215, 220.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Vado gliedert sich in Außenreede, Hafen und Offshoreleitungsterminal. Im Winter können heftige Nordostwinde, ebenso starker Südwestwind, den Umschlag unterbrechen. Vor Savonas Zufahrt bestehen weit reichende Anker-, Stopp- und Fischereiverbote, ergänzt durch Leitungen und Schutzflächen. Varazze liegt weiter nordöstlich unter Monte Grosso und besitzt einen durch Wellenbrecher geschützten Kleinfahrzeughafen westlich der Stadt. Die NGA nennt bei Ortskenntnis 11 m über Sand vor dem Ort. Ein historisches Wrack mit umgebender Verbotsfläche liegt südöstlich Punta dell’Aspera. Die Reeden stehen unter der Savona-Verkehrsüberwachung. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 10.11–10.14, S. 206, 211]
