@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-spaniens-ostkueste-costa-brava",
+  "source_commit": "fa8ce383c76286f690abf8303aefd68da3a5f761",
+  "title": "Costa Brava",
+  "title_short": "Costa Brava",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

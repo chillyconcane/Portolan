@@ -85,40 +85,55 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Blanes und Tordera
       path: chapters/01-blanes-und-tossa-de-mar/sections/01-ueberblick.md
+    - id: sec-01-02-lloret-und-tossa
+      title: Lloret und Tossa
+      path: chapters/01-blanes-und-tossa-de-mar/sections/02-lloret-und-tossa.md
   - id: ch-02-sant-feliu-de-guixols-und-palamos
     title: Sant Feliu de Guíxols und Palamós
     path: chapters/02-sant-feliu-de-guixols-und-palamos
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Sant Feliu de Guíxols und Sant Pol
       path: chapters/02-sant-feliu-de-guixols-und-palamos/sections/01-ueberblick.md
+    - id: sec-02-02-palamos
+      title: Palamós
+      path: chapters/02-sant-feliu-de-guixols-und-palamos/sections/02-palamos.md
   - id: ch-03-cap-de-begur-und-l-estartit
     title: Cap de Begur und L'Estartit
     path: chapters/03-cap-de-begur-und-l-estartit
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Begur und die felsige Außenküste
       path: chapters/03-cap-de-begur-und-l-estartit/sections/01-ueberblick.md
+    - id: sec-03-02-lestartit-und-die-medes
+      title: L’Estartit und die Medes
+      path: chapters/03-cap-de-begur-und-l-estartit/sections/02-lestartit-und-die-medes.md
   - id: ch-04-der-golf-von-roses
     title: Der Golf von Roses
     path: chapters/04-der-golf-von-roses
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Golf von Roses und Montgrí-Küste
       path: chapters/04-der-golf-von-roses/sections/01-ueberblick.md
+    - id: sec-04-02-roses-hafen-und-reede
+      title: 'Roses: Hafen und Reede'
+      path: chapters/04-der-golf-von-roses/sections/02-roses-hafen-und-reede.md
   - id: ch-05-cadaques-cap-de-creus-und-portbou
     title: Cadaqués, Cap de Creus und Portbou
     path: chapters/05-cadaques-cap-de-creus-und-portbou
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Cadaqués und Cap de Creus
       path: chapters/05-cadaques-cap-de-creus-und-portbou/sections/01-ueberblick.md
+    - id: sec-05-02-selva-llanca-colera-und-portbou
+      title: Selva, Llançà, Colera und Portbou
+      path: chapters/05-cadaques-cap-de-creus-und-portbou/sections/02-selva-llanca-colera-und-portbou.md
 public:
   show: true
 style:
@@ -142,3 +157,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

@@ -1,23 +1,12 @@
 # Kapitel 3 – Cap de Begur und L'Estartit
 
-## Kurzbeschreibung
-
-Les Formigues, Cap de Begur, L'Estartit und die Illes Medes.
-
-## Ziel des Kapitels
-
-Cap de Begur und L'Estartit so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
+| 3.1 | Begur und die felsige Außenküste | `revision` |
+| 3.2 | L’Estartit und die Medes | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
