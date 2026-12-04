@@ -85,7 +85,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Nafpaktos und die nördliche Küste
       path: chapters/01-nafpaktos/sections/01-ueberblick.md
   - id: ch-02-itea-und-galaxidi
     title: Itea und Galaxidi
@@ -93,24 +93,36 @@ structure:
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: 'Itea: innerer Golf und Hafen'
       path: chapters/02-itea-und-galaxidi/sections/01-ueberblick.md
+    - id: sec-02-02-galaxidi-und-seine-vorgelagerten-inseln
+      title: Galaxidi und seine vorgelagerten Inseln
+      path: chapters/02-itea-und-galaxidi/sections/02-galaxidi-und-seine-vorgelagerten-inseln.md
   - id: ch-03-korinth-und-loutraki
     title: Korinth und Loutraki
     path: chapters/03-korinth-und-loutraki
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Korinth und Loutraki
       path: chapters/03-korinth-und-loutraki/sections/01-ueberblick.md
+    - id: sec-03-02-loutraki-und-kabelgebiet
+      title: Loutraki und Kabelgebiet
+      path: chapters/03-korinth-und-loutraki/sections/02-loutraki-und-kabelgebiet.md
   - id: ch-04-der-kanal-von-korinth
     title: Der Kanal von Korinth
     path: chapters/04-der-kanal-von-korinth
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Kanalgeometrie und Strömung
       path: chapters/04-der-kanal-von-korinth/sections/01-ueberblick.md
+    - id: sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln
+      title: Enger Einschnitt und ältere Betriebsregeln
+      path: chapters/04-der-kanal-von-korinth/sections/02-enger-einschnitt-und-aeltere-betriebsregeln.md
+    - id: sec-04-03-betriebsstand-vom-04-12-2026
+      title: Betriebsstand vom 04.12.2026
+      path: chapters/04-der-kanal-von-korinth/sections/03-betriebsstand-vom-04-12-2026.md
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
@@ -135,3 +147,7 @@ sources:
     title: Für die Recherche verwendete Quellen
 public:
   show: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
