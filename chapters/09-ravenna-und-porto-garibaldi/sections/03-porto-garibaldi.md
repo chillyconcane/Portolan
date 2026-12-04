@@ -2,11 +2,11 @@
 id: sec-09-03-porto-garibaldi
 number: '9.3'
 title: Porto Garibaldi
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 9.3 Porto Garibaldi

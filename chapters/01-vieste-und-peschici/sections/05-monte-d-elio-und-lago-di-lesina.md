@@ -2,11 +2,11 @@
 id: sec-01-05-monte-d-elio-und-lago-di-lesina
 number: '1.5'
 title: Monte d'Elio und Lago di Lesina
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.5 Monte d'Elio und Lago di Lesina

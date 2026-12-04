@@ -2,11 +2,11 @@
 id: sec-08-05-bellaria-und-cesenatico
 number: '8.5'
 title: Bellaria und Cesenatico
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 8.5 Bellaria und Cesenatico

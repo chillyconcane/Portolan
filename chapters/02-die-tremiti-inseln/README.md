@@ -12,9 +12,9 @@ Die Tremiti und Pianosa beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Isole Tremiti | `revision` |
-| 2.2 | Pianosa | `revision` |
-| 2.3 | Palagruža | `revision` |
+| 2.1 | Isole Tremiti | `approved` |
+| 2.2 | Pianosa | `approved` |
+| 2.3 | Palagruža | `approved` |
 
 ## Kapitelstatus
 

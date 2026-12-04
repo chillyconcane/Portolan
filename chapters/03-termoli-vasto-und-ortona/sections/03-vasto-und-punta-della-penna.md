@@ -2,11 +2,11 @@
 id: sec-03-03-vasto-und-punta-della-penna
 number: '3.3'
 title: Vasto und Punta della Penna
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.3 Vasto und Punta della Penna

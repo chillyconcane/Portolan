@@ -2,11 +2,11 @@
 id: sec-04-01-pescara
 number: '4.1'
 title: Pescara
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.1 Pescara

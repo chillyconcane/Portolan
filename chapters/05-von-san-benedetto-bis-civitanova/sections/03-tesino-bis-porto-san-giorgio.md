@@ -2,11 +2,11 @@
 id: sec-05-03-tesino-bis-porto-san-giorgio
 number: '5.3'
 title: Tesino bis Porto San Giorgio
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.3 Tesino bis Porto San Giorgio

@@ -2,11 +2,11 @@
 id: sec-06-04-falconara-marittima
 number: '6.4'
 title: Falconara Marittima
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.4 Falconara Marittima

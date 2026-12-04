@@ -2,11 +2,11 @@
 id: sec-03-01-fortore-bis-termoli
 number: '3.1'
 title: Fortore bis Termoli
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.1 Fortore bis Termoli

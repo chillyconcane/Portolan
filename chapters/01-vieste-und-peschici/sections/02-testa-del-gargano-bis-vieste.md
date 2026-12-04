@@ -2,11 +2,11 @@
 id: sec-01-02-testa-del-gargano-bis-vieste
 number: '1.2'
 title: Testa del Gargano bis Vieste
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.2 Testa del Gargano bis Vieste

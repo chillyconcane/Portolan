@@ -2,11 +2,11 @@
 id: sec-08-06-cervia
 number: '8.6'
 title: Cervia
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 8.6 Cervia

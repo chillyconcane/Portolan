@@ -2,11 +2,11 @@
 id: sec-06-01-monte-conero-und-numana
 number: '6.1'
 title: Monte Conero und Numana
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.1 Monte Conero und Numana

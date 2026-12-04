@@ -2,11 +2,11 @@
 id: sec-09-02-porto-corsini-ravenna
 number: '9.2'
 title: Porto Corsini (Ravenna)
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 9.2 Porto Corsini (Ravenna)

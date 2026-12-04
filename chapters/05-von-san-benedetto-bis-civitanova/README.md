@@ -12,11 +12,11 @@ Die südlichen Marken beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Überblick | `revision` |
-| 5.2 | San Benedetto del Tronto | `revision` |
-| 5.3 | Tesino bis Porto San Giorgio | `revision` |
-| 5.4 | Civitanova Marche | `revision` |
-| 5.5 | Porto Recanati | `revision` |
+| 5.1 | Überblick | `approved` |
+| 5.2 | San Benedetto del Tronto | `approved` |
+| 5.3 | Tesino bis Porto San Giorgio | `approved` |
+| 5.4 | Civitanova Marche | `approved` |
+| 5.5 | Porto Recanati | `approved` |
 
 ## Kapitelstatus
 
