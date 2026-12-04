@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    10.45,
+    42.3,
+    11.4,
+    43.05
+  ],
+  "places": [
+    {
+      "label": "Follonica",
+      "lat": 42.916666666666664,
+      "lon": 10.766666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "13.4, S. 297"
+    },
+    {
+      "label": "Punta Ala",
+      "lat": 42.8,
+      "lon": 10.733333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "13.5, S. 297"
+    },
+    {
+      "label": "Talamone",
+      "lat": 42.55,
+      "lon": 11.15,
+      "source": "src-nga-pub131-2025",
+      "locator": "13.7, S. 298"
+    },
+    {
+      "label": "Santo Stefano",
+      "lat": 42.43333333333333,
+      "lon": 11.116666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "13.9, S. 298"
+    },
+    {
+      "label": "Porto Ercole",
+      "lat": 42.38333333333333,
+      "lon": 11.216666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "13.10, S. 299"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Follonica",
+      "lat": 42.916666666666664,
+      "lon": 10.766666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Punta Ala",
+      "lat": 42.8,
+      "lon": 10.733333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Talamone",
+      "lat": 42.55,
+      "lon": 11.15,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Santo Stefano",
+      "lat": 42.43333333333333,
+      "lon": 11.116666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Porto Ercole",
+      "lat": 42.38333333333333,
+      "lon": 11.216666666666667,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}

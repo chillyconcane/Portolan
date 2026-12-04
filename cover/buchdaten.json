@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-ligurien-und-toskana-maremma-und-monte-argentario",
+  "source_commit": "2f660bbb567d27ad79a7df5b6a9a325789b2b9a2",
+  "title": "Maremma und Monte Argentario",
+  "title_short": "Maremma und Monte Argentario",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

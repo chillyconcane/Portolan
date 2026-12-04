@@ -1,0 +1,178 @@
+{
+  "branch": "buch/revier-ligurien-und-toskana-maremma-und-monte-argentario",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 297–300; PDF-Seiten 304–307.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-follonica-und-punta-ala",
+      "sections": [
+        {
+          "title": "Follonica und Punta Ala",
+          "manuscript": "Der Golf von Follonica liegt zwischen Piombino und Punta Ala. Seine Nord- und Nordostufer sind niedrig und sumpfig, die Südostseite besitzt Sandstrand unter grünen Hügeln. Die NGA unterscheidet zugewiesene Reeden für den Industrieanleger und Torre del Sale von sonstigen Wasserflächen. Vor der Küste liegen Betonhindernisse gegen Schleppnetzfischerei und ein gefährliches Wrack mit Verbotszone. Punta Ala trägt ein auffälliges Fort und eine große Yachtanlage. Besonders bei sommerlichem Nordwestwind kann kräftiger Strom gegen die Porchetti-Felsen setzen. Der Durchlass zwischen diesen Felsen und Sparviero soll nicht benutzt werden. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 13.4–13.5, S. 297]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-castiglione-della-pescaia",
+      "sections": [
+        {
+          "title": "Castiglione und die Ombrone-Küste",
+          "manuscript": "Castiglione della Pescaia liegt nördlich eines Kanals teils auf der Ebene, teils an einem von der alten Zitadelle gekrönten Hang. Südöstlich folgen Marina di Grosseto, die Ombrone-Mündung und die Türme der Uccellina-Küste. Der niedrigen Ombrone-Mündung ist weiter Abstand zu geben. Westlich Castigliones meldet die NGA Kampfmittel in 6,4 m Tiefe. Zwischen Ombrone und Cala Forno beschreibt sie wegen verteilter Munition ein Anker- und Fischereiverbot bis 1,5 sm vor der Küste. Die kleine Cala Forno besitzt in ihrer Mitte 5 m, ist damit aber nicht automatisch ein zugelassener Ankerplatz. [@src-nga-pub131-2025, Abschn. 13.6, S. 297–298]"
+        },
+        {
+          "title": "Ergänzende amtliche Einordnung",
+          "manuscript": "Der Regionalpark Maremma beschreibt den geschützten Küstenabschnitt von Principina a Mare bis Talamone und führt Cala di Forno als eigenen Besucherbereich. Die terrestrischen Besucherwege und die nautisch möglichen Reedeplätze sind verschiedene Nutzungen. Aus der NGA-Tiefenangabe folgt daher keine allgemeine Erlaubnis zur Landung am geschützten Strand. Recherche: 04.12.2026. [@src-parco-maremma-spiagge]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-talamone",
+      "sections": [
+        {
+          "title": "Bucht von Talamone",
+          "manuscript": "Talamones Bucht ist an der Einfahrt rund 1,2 sm breit und wird von einer Bank gesäumt, die sich häufig durch verfärbtes Wasser abzeichnet. Der Ort liegt an der westlichen Eingangsspitze unter einer alten Festung; Hafenmole und Wellenbrecher schützen Kleinfahrzeuge. Bei Nordwind nennt die NGA einen guten Reedeplatz auf 12 m über Schlamm südöstlich des Friedhofs. Eine dreieckige Ankerverbotsfläche reicht 0,7 sm südlich des Orts, und ein gefährliches Wrack liegt südöstlich davon. Die Verfärbung des Wassers ist kein Ersatz für die kartierte Bankgrenze. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 13.7, S. 298]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-porto-santo-stefano",
+      "sections": [
+        {
+          "title": "Porto Santo Stefano und Argentario",
+          "manuscript": "Argentario wirkt aus der Ferne inselartig und besitzt zerklüftete steile Felsküsten. Porto Santo Stefano liegt an seiner Nordostseite und gliedert sich in Porto del Valle und Porto Vecchio. Die NGA nennt am Eingang des Valle 11 m und innen allgemein 5–10 m. Kräftiger Nordwestwind erzeugt See auf der Reede; Nordostwind, besonders Nordnordost, ist an den Kais gefährlich. Getrennte äußere Reeden sind Güterschiffen und Tankern zugewiesen. Kabel nach Giglio und Verkehrsflächen vor dem Hafen besitzen Anker- und Fischereiverbote; der Ausbau der Garibaldi-Mole hinterlässt in der Vorlage unvermessen beschriebene Bereiche. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 13.8–13.9, S. 298–299]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-porto-ercole-und-ansedonia",
+      "sections": [
+        {
+          "title": "Porto Ercole und Ansedonia",
+          "manuscript": "Porto Ercole liegt auf der Südostseite Argentarios in einer kleinen Einbuchtung hinter einem Wellenbrecher. Abgerundete Hügel mit alten Forts begrenzen die Bucht. Die NGA nennt vor der Einfahrt 14 m über Sand und zusätzlich eine kleinräumige Sperrfläche wegen eines vermuteten Sprengkörpers. Südwestlich liegen die steilen Türme und Kliffs des Vorgebirges; westlich Argentarola setzt sich eine flache Spitze unter Wasser fort. Ansedonia bildet östlich des Hafens einen hohen felsigen Vorsprung zwischen zwei Stränden. Die folgenden niedrigen Sandküsten dürfen nicht zu einer freien Passage dicht unter dem Kap verallgemeinert werden. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 13.10–13.11, S. 299–300]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-pnat-giannutri-regole",
+      "type": "webpage",
+      "title": "Giannutri: le regole di fruizione",
+      "author": [
+        {
+          "literal": "Parco Nazionale Arcipelago Toscano"
+        }
+      ],
+      "URL": "https://www.islepark.it/isola-di-giannutri/modalita-di-fruizione-dell-isola-di-giannutri/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    },
+    {
+      "id": "src-parco-maremma-spiagge",
+      "type": "webpage",
+      "title": "Le spiagge del Parco",
+      "author": [
+        {
+          "literal": "Ente Parco Regionale della Maremma"
+        }
+      ],
+      "URL": "https://parco-maremma.it/visita-il-parco/le-spiagge-del-parco/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Recherche 04.12.2026. Keine pauschale Einlauf- oder Tiefengarantie."
+    }
+  ],
+  "map": {
+    "bbox": [
+      10.45,
+      42.3,
+      11.4,
+      43.05
+    ],
+    "places": [
+      {
+        "label": "Follonica",
+        "lat": 42.916666666666664,
+        "lon": 10.766666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "13.4, S. 297"
+      },
+      {
+        "label": "Punta Ala",
+        "lat": 42.8,
+        "lon": 10.733333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "13.5, S. 297"
+      },
+      {
+        "label": "Talamone",
+        "lat": 42.55,
+        "lon": 11.15,
+        "source": "src-nga-pub131-2025",
+        "locator": "13.7, S. 298"
+      },
+      {
+        "label": "Santo Stefano",
+        "lat": 42.43333333333333,
+        "lon": 11.116666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "13.9, S. 298"
+      },
+      {
+        "label": "Porto Ercole",
+        "lat": 42.38333333333333,
+        "lon": 11.216666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "13.10, S. 299"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Follonica",
+        "lat": 42.916666666666664,
+        "lon": 10.766666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Punta Ala",
+        "lat": 42.8,
+        "lon": 10.733333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Talamone",
+        "lat": 42.55,
+        "lon": 11.15,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Santo Stefano",
+        "lat": 42.43333333333333,
+        "lon": 11.116666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Porto Ercole",
+        "lat": 42.38333333333333,
+        "lon": 11.216666666666667,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+  },
+  "cover_back": "Von Follonica und Punta Ala führt die Maremma-Küste über Castiglione und Talamone zum hohen Argentario. Lange Sandstrände, Flussmündungen und Lagunen stehen felsigen Vorsprüngen gegenüber. Porto Santo Stefano und Porto Ercole liegen an unterschiedlichen Seiten des markanten Vorgebirges.\n\nPunta Alas vorgelagerte Felsen und der Strom an den Porchetti bestimmen den südlichen Golfrand. Ombrones niedrige Mündung und die Türme der Uccellina-Küste gliedern die anschließende Strecke. Talamone bietet eine eigene innere Reede, deren nutzbare Fläche durch Bank, Wrack und Verbotszone begrenzt wird.\n\nAm Argentario ändern sich Küstenform und Schutzwirkung deutlich. Nordöstliche Winde können an den Kais Santo Stefanos gefährlich werden; Ercole besitzt einen kleineren Zugang unter alten Forts. Kabel, Kampfmittelhinweise und getrennte Handelsreeden ergänzen die natürlichen Unterschiede zwischen den einzelnen Hafen- und Küstenabschnitten."
+}

@@ -85,7 +85,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Follonica und Punta Ala
       path: chapters/01-follonica-und-punta-ala/sections/01-ueberblick.md
   - id: ch-02-castiglione-della-pescaia
     title: Castiglione della Pescaia
@@ -93,15 +93,18 @@ structure:
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Castiglione und die Ombrone-Küste
       path: chapters/02-castiglione-della-pescaia/sections/01-ueberblick.md
+    - id: sec-02-02-ergaenzende-amtliche-einordnung
+      title: Ergänzende amtliche Einordnung
+      path: chapters/02-castiglione-della-pescaia/sections/02-ergaenzende-amtliche-einordnung.md
   - id: ch-03-talamone
     title: Talamone
     path: chapters/03-talamone
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Bucht von Talamone
       path: chapters/03-talamone/sections/01-ueberblick.md
   - id: ch-04-porto-santo-stefano
     title: Porto Santo Stefano
@@ -109,7 +112,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Porto Santo Stefano und Argentario
       path: chapters/04-porto-santo-stefano/sections/01-ueberblick.md
   - id: ch-05-porto-ercole-und-ansedonia
     title: Porto Ercole und Ansedonia
@@ -117,7 +120,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Porto Ercole und Ansedonia
       path: chapters/05-porto-ercole-und-ansedonia/sections/01-ueberblick.md
 public:
   show: true
@@ -142,3 +145,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
