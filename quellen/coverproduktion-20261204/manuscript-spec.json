@@ -1,0 +1,160 @@
+{
+  "branch": "buch/revier-provence-und-golfe-du-lion-cote-vermeille-und-roussillon",
+  "source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.1–9.6, gedruckte S. 154–156, PDF-S. 163–165. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-cerbere-und-banyuls-sur-mer",
+      "sections": [
+        {
+          "title": "Cerbère und die Felsküste",
+          "manuscript": "Cap Cerbère bildet ein steiles, dreieckig erscheinendes Ende der Albères. Die gleichnamige Bucht schützt kleine ortskundige Fahrzeuge gegen Süd über West bis Nord. Die schmale Passage zwischen den Felsen vor Cap Canadell und dem Kap ist nicht sicher. Terrambou weiter nördlich ist als Ankerplatz ungeeignet. Hohe, raue und felsengesäumte Küste begleitet den Weg bis Banyuls. [@src-nga-pub131-2025, Abschn. 9.2, S. 154–155]"
+        },
+        {
+          "title": "Banyuls und das Meeresschutzgebiet",
+          "manuscript": "Die Marina liegt in der östlichen Anse de Fontaulé, die Anse de la Ville westlich davon vor dem Ort. Die NGA nennt bei Nord- und Nordwestwind 5 bis 6 m über Seegras; Oststurm baut schwere See auf. Der amtliche Regelzugang des Départements veröffentlicht die Navigation, Ankern und Tauchen regelnde Anordnung 005/2022 mit Zonenplan. Diese differenzierten Grenzen sind zusätzlich zur NGA-Übersicht maßgeblich; ein damaliger Ankerplatz über Seegras ist keine heutige Erlaubnis. [@src-banyuls-west] [@src-nga-pub131-2025, Abschn. 9.3, S. 155]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-port-vendres-und-collioure",
+      "sections": [
+        {
+          "title": "Béar und Port-Vendres",
+          "manuscript": "Cap Béar endet in einer schwarzen senkrechten Felswand. Feuer, Signalstation und Fort bilden auffällige Merkmale. Die NGA nennt zahlreiche Wracks und ein weitreichendes Kabelgebiet mit Anker- und Schleppfischereiverbot. Port-Vendres liegt westnordwestlich in einem natürlichen, gegen See und Dünung geschützten Hafen mit Handel, Fischerei und Freizeitbooten. Starker Nordwestwind kann durch eine Lücke im nahen Gebirge hindurchfegen. Nach längerem Nordwind erreicht der südostsetzende Küstenstrom vor dem Hafen laut Quelle bis 5 kn. [@src-nga-pub131-2025, Abschn. 9.4–9.5, S. 155–156]"
+        },
+        {
+          "title": "Collioure und Paulilles",
+          "manuscript": "Collioures Bucht ist durch Kapelle und Zitadelle erkennbar. Sie bietet kleinen ortskundigen Fahrzeugen nur vorübergehenden Schutz bei Südwest bis Nord; Nordost bis Ostsüdost macht sie gefährlich. Die NGA nennt 6 m. Paulilles südlich Béars bietet Nordwindschutz, ist aber schwerer Dünung ausgesetzt. Roche La Lioze liegt mit 4,7 m mitten in der Bucht. Die historische Fabriknennung der NGA beschreibt das Uferbild und ist keine Aussage über heutigen Industriebetrieb. [@src-nga-pub131-2025, Abschn. 9.4, 9.6, S. 155–156]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-argeles-saint-cyprien-und-canet-en-roussillon",
+      "sections": [
+        {
+          "title": "Übergang zur niedrigen Sandküste",
+          "manuscript": "Nördlich Collioures endet die Felsküste; bis Leucate überwiegen Sand beziehungsweise Sand mit Schlamm. Die NGA nennt Fischerei- und Yachthäfen bei Argelès-Massane, Saint-Cyprien und Canet. Aus ihrer bloßen Aufzählung lassen sich keine modernen Einfahrts- oder Tiefgangswerte ableiten. Bei Ostwind tritt häufig Nebel auf; für schlechtes Wetter rät die Quelle zu Wassertiefen über 25 m. Kirchtürme, Resortbauten und der Turm bei Canet gliedern die sonst niedrige Küste. [@src-nga-pub131-2025, Abschn. 9.6, S. 156]"
+        },
+        {
+          "title": "Canet: Hindernis- und Wrackflächen",
+          "manuscript": "Nordöstlich Canets beschreibt die NGA eine rechteckige Unterwasserhindernisfläche. Südöstlich der Hafenzufahrt liegt ein durch Leuchttonnen markiertes, beschränktes Wrackgebiet, das teilweise in eine weitere Verbotsfläche übergeht. Die flach aussehende Sandküste erlaubt deshalb keine beliebige Annäherung außerhalb der Hafenfahrwasser. Die Lage der aktuellen Grenzen ist anhand der amtlichen Karte zu bestimmen. [@src-nga-pub131-2025, Abschn. 9.6, S. 156]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-port-barcares-und-port-leucate",
+      "sections": [
+        {
+          "title": "Barcarès und Leucate",
+          "manuscript": "Die NGA führt Barcarès, Grau Saint-Ange und Port Leucate als Fischerei- und Yachthäfen. Ein gestrandetes, weiß gestrichenes und nachts beleuchtetes Schiff nördlich Barcarès’ ist eine Landmarke und darf nicht als fahrendes oder ankerndes Schiff missverstanden werden. Cap Leucate ist ein weißlicher, oben flacher, steil aus dem Meer steigender Vorsprung mit Feuer südlich der eigentlichen Kapspitze. [@src-nga-pub131-2025, Abschn. 9.6, S. 156]"
+        },
+        {
+          "title": "Wetter und Quellenumfang",
+          "manuscript": "Der Golfe du Lion ist für plötzliche Wetterwechsel und lang anhaltenden Mistral bekannt. Die NGA beschreibt für die niedrige Küste häufigen Ostwindnebel und empfiehlt bei schlechtem Wetter große Tiefen statt enger Küstenfahrt. Die aufgeführten Häfen sind jeweils eigenständig anzusteuern; eine zusammenhängende Küstenlinie ist keine Fahrwasserbeschreibung. Aktuelle Einfahrtspeilungen und Gastbelegung bleiben außerhalb des von dieser NGA-Fundstelle belegten Umfangs. [@src-nga-pub131-2025, Abschn. 9.1, 9.6, S. 154, 156]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-banyuls-west",
+      "type": "webpage",
+      "title": "Réglementation de la Réserve Marine de Cerbère-Banyuls",
+      "author": [
+        {
+          "literal": "Département des Pyrénées-Orientales"
+        }
+      ],
+      "URL": "https://www.ledepartement66.fr/reglementation/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    }
+  ],
+  "map": {
+    "bbox": [
+      2.92,
+      42.33,
+      3.35,
+      43.04
+    ],
+    "places": [
+      {
+        "label": "Cap Cerbère",
+        "lat": 42.43333333333333,
+        "lon": 3.183333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.2, S. 154 / PDF 163"
+      },
+      {
+        "label": "Banyuls / Cap Dosne",
+        "lat": 42.483333333333334,
+        "lon": 3.1333333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.3, S. 155 / PDF 164"
+      },
+      {
+        "label": "Port-Vendres",
+        "lat": 42.516666666666666,
+        "lon": 3.1166666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.5, S. 155 / PDF 164"
+      },
+      {
+        "label": "Cap Gros",
+        "lat": 42.53333333333333,
+        "lon": 3.1,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.6, S. 156 / PDF 165"
+      },
+      {
+        "label": "Cap Leucate",
+        "lat": 42.916666666666664,
+        "lon": 3.066666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.6, S. 156 / PDF 165"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Cap Cerbère",
+        "lon": 3.183333333333333,
+        "lat": 42.43333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Banyuls / Cap Dosne",
+        "lon": 3.1333333333333333,
+        "lat": 42.483333333333334,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Port-Vendres",
+        "lon": 3.1166666666666667,
+        "lat": 42.516666666666666,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Cap Gros",
+        "lon": 3.1,
+        "lat": 42.53333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Cap Leucate",
+        "lon": 3.066666666666667,
+        "lat": 42.916666666666664,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+  },
+  "cover_back": "Die Côte Vermeille beginnt an der steilen Grenze bei Cerbère und führt über Banyuls, Béar und Port-Vendres nach Collioure. Nördlich endet die Felsküste. Bis Leucate begleiten niedrige Sandufer, Lagunen und mehrere getrennte Fischerei- und Yachthäfen den Übergang ins Roussillon.\n\nKleine felsige Buchten stehen dem natürlichen Hafen Port-Vendres und den künstlichen Einfahrten der Sandküste gegenüber. Türme, Kastelle und hohe Gebirgszüge bilden südlich deutliche Landmarken. Weiter nördlich werden Bebauung und Cap Leucate wichtiger, während Unterwasserhindernisse vor dem flachen Ufer unsichtbar bleiben.\n\nOstwind kann Nebel und schwere See bringen, Nordwind kräftigen Küstenstrom vor Port-Vendres. Collioures und Banyuls’ Außenplätze sind nur richtungsabhängig geschützt. Das Meeresschutzgebiet zwischen Cerbère und Banyuls gliedert die Nutzung zusätzlich und trennt Ankerflächen von besonders geschützten Zonen und Fahrbereichen."
+}

@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-provence-und-golfe-du-lion-cote-vermeille-und-roussillon",
+  "source_commit": "5b922a8bbf9d62e96284ed97c8095bc94fb53b9f",
+  "title": "Côte Vermeille und Roussillon",
+  "title_short": "Côte Vermeille und Roussillon",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

@@ -1,1 +1,57 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:34+00:00'
+  by: chillyconcane
+  commit: 5b922a8bbf9d62e96284ed97c8095bc94fb53b9f
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-01-02-banyuls-und-das-meeresschutzgebiet
+  action: granted
+  at: '2026-12-04T21:37:34+00:00'
+  by: chillyconcane
+  commit: 5b922a8bbf9d62e96284ed97c8095bc94fb53b9f
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:34+00:00'
+  by: chillyconcane
+  commit: 5b922a8bbf9d62e96284ed97c8095bc94fb53b9f
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-02-collioure-und-paulilles
+  action: granted
+  at: '2026-12-04T21:37:34+00:00'
+  by: chillyconcane
+  commit: 5b922a8bbf9d62e96284ed97c8095bc94fb53b9f
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:34+00:00'
+  by: chillyconcane
+  commit: 5b922a8bbf9d62e96284ed97c8095bc94fb53b9f
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-02-canet-hindernis-und-wrackflaechen
+  action: granted
+  at: '2026-12-04T21:37:34+00:00'
+  by: chillyconcane
+  commit: 5b922a8bbf9d62e96284ed97c8095bc94fb53b9f
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:34+00:00'
+  by: chillyconcane
+  commit: 5b922a8bbf9d62e96284ed97c8095bc94fb53b9f
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-04-02-wetter-und-quellenumfang
+  action: granted
+  at: '2026-12-04T21:37:34+00:00'
+  by: chillyconcane
+  commit: 5b922a8bbf9d62e96284ed97c8095bc94fb53b9f
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'

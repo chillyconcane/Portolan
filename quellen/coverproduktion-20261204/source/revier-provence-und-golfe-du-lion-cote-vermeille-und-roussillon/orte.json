@@ -1,0 +1,75 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Cap Cerbère",
+      "point": {
+        "lat": 42.43333333333333,
+        "lon": 3.183333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.2, S. 154 / PDF 163"
+    },
+    {
+      "label": "Banyuls / Cap Dosne",
+      "point": {
+        "lat": 42.483333333333334,
+        "lon": 3.1333333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.3, S. 155 / PDF 164"
+    },
+    {
+      "label": "Port-Vendres",
+      "point": {
+        "lat": 42.516666666666666,
+        "lon": 3.1166666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.5, S. 155 / PDF 164"
+    },
+    {
+      "label": "Cap Gros",
+      "point": {
+        "lat": 42.53333333333333,
+        "lon": 3.1
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.6, S. 156 / PDF 165"
+    },
+    {
+      "label": "Cap Leucate",
+      "point": {
+        "lat": 42.916666666666664,
+        "lon": 3.066666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.6, S. 156 / PDF 165"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+  "sources": [
+    {
+      "id": "src-banyuls-west",
+      "type": "webpage",
+      "title": "Réglementation de la Réserve Marine de Cerbère-Banyuls",
+      "author": [
+        {
+          "literal": "Département des Pyrénées-Orientales"
+        }
+      ],
+      "URL": "https://www.ledepartement66.fr/reglementation/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    }
+  ],
+  "primary_nautical_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.1–9.6, gedruckte S. 154–156, PDF-S. 163–165. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln."
+}
