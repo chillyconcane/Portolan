@@ -1,0 +1,104 @@
+{
+  "bbox": [
+    19.8,
+    31.6,
+    25.3,
+    33.15
+  ],
+  "places": [
+    {
+      "label": "Bengasi",
+      "lat": 32.11666666666667,
+      "lon": 20.05,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.24, S. 17 / PDF 28"
+    },
+    {
+      "label": "Tocra",
+      "lat": 32.53333333333333,
+      "lon": 20.566666666666666,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.26, S. 19 / PDF 30"
+    },
+    {
+      "label": "Tolmeita",
+      "lat": 32.71666666666667,
+      "lon": 20.95,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.26, S. 19 / PDF 30"
+    },
+    {
+      "label": "Marsa Susa",
+      "lat": 32.9,
+      "lon": 21.966666666666665,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.28, S. 20 / PDF 31"
+    },
+    {
+      "label": "Derna",
+      "lat": 32.766666666666666,
+      "lon": 22.65,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.30, S. 20 / PDF 31"
+    },
+    {
+      "label": "Tobruk",
+      "lat": 32.083333333333336,
+      "lon": 23.983333333333334,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.34, S. 22 / PDF 33"
+    },
+    {
+      "label": "Bardia",
+      "lat": 31.766666666666666,
+      "lon": 25.1,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.36, S. 24 / PDF 35"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Bengasi",
+      "lon": 20.05,
+      "lat": 32.11666666666667,
+      "source": "src-nga-pub132-2020-stand2024"
+    },
+    {
+      "label": "Tocra",
+      "lon": 20.566666666666666,
+      "lat": 32.53333333333333,
+      "source": "src-nga-pub132-2020-stand2024"
+    },
+    {
+      "label": "Tolmeita",
+      "lon": 20.95,
+      "lat": 32.71666666666667,
+      "source": "src-nga-pub132-2020-stand2024"
+    },
+    {
+      "label": "Marsa Susa",
+      "lon": 21.966666666666665,
+      "lat": 32.9,
+      "source": "src-nga-pub132-2020-stand2024"
+    },
+    {
+      "label": "Derna",
+      "lon": 22.65,
+      "lat": 32.766666666666666,
+      "source": "src-nga-pub132-2020-stand2024"
+    },
+    {
+      "label": "Tobruk",
+      "lon": 23.983333333333334,
+      "lat": 32.083333333333336,
+      "source": "src-nga-pub132-2020-stand2024"
+    },
+    {
+      "label": "Bardia",
+      "lon": 25.1,
+      "lat": 31.766666666666666,
+      "source": "src-nga-pub132-2020-stand2024"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Koordinaten aus den gelesenen NGA-Fundstellen, in Dezimalgrad umgerechnet. Die grobe Bbox ist keine Staats-, Schutz- oder Sicherheitsgrenze. Aktuelle Sperrgebiete und Minengefahren sind nicht als vollständig kartiert zu verstehen."
+}

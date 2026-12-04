@@ -1,23 +1,12 @@
 # Kapitel 2 – Tocra, Tolmeita und Marsa Susa
 
-## Kurzbeschreibung
-
-Die kleinen Häfen und Ankerplätze an der Küste des Grünen Bergs.
-
-## Ziel des Kapitels
-
-Tocra, Tolmeita und Marsa Susa so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `revision` |
+| 2.1 | Tocra und Tolmeita | `revision` |
+| 2.2 | Marsa Susa und die hohe Zwischenküste | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

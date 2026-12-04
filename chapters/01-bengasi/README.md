@@ -1,23 +1,13 @@
 # Kapitel 1 – Bengasi
 
-## Kurzbeschreibung
-
-Hafen Bengasi, Ansteuerung über die Riffe und das Ölterminal.
-
-## Ziel des Kapitels
-
-Bengasi so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
+| 1.1 | Bengasi: niedrige Küste und Hafen | `revision` |
+| 1.2 | Reede, Riffe und Kabel | `revision` |
+| 1.3 | Aktuelle Behördendarstellung und Länderhinweis | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

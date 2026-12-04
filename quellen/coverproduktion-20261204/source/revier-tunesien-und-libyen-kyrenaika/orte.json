@@ -1,0 +1,123 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Bengasi",
+      "point": {
+        "lat": 32.11666666666667,
+        "lon": 20.05
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.24, S. 17 / PDF 28"
+    },
+    {
+      "label": "Tocra",
+      "point": {
+        "lat": 32.53333333333333,
+        "lon": 20.566666666666666
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.26, S. 19 / PDF 30"
+    },
+    {
+      "label": "Tolmeita",
+      "point": {
+        "lat": 32.71666666666667,
+        "lon": 20.95
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.26, S. 19 / PDF 30"
+    },
+    {
+      "label": "Marsa Susa",
+      "point": {
+        "lat": 32.9,
+        "lon": 21.966666666666665
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.28, S. 20 / PDF 31"
+    },
+    {
+      "label": "Derna",
+      "point": {
+        "lat": 32.766666666666666,
+        "lon": 22.65
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.30, S. 20 / PDF 31"
+    },
+    {
+      "label": "Tobruk",
+      "point": {
+        "lat": 32.083333333333336,
+        "lon": 23.983333333333334
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.34, S. 22 / PDF 33"
+    },
+    {
+      "label": "Bardia",
+      "point": {
+        "lat": 31.766666666666666,
+        "lon": 25.1
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "1.36, S. 24 / PDF 35"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Koordinaten aus den gelesenen NGA-Fundstellen, in Dezimalgrad umgerechnet. Die grobe Bbox ist keine Staats-, Schutz- oder Sicherheitsgrenze. Aktuelle Sperrgebiete und Minengefahren sind nicht als vollständig kartiert zu verstehen.",
+  "sources": [
+    {
+      "id": "src-lpma-ports-west",
+      "type": "webpage",
+      "title": "Our Ports",
+      "author": [
+        {
+          "literal": "Libyan Ports and Maritime Transport Authority"
+        }
+      ],
+      "URL": "https://lpma.gov.ly/en/ports",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    },
+    {
+      "id": "src-fcdo-libya-west",
+      "type": "webpage",
+      "title": "Libya travel advice – Warnings and insurance",
+      "author": [
+        {
+          "literal": "Foreign, Commonwealth & Development Office"
+        }
+      ],
+      "URL": "https://www.gov.uk/foreign-travel-advice/libya",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Aktualisiert 21.07.2026, gültig und abgerufen 04.12.2026. Differenzierter Länderhinweis; keine Hafen- oder Yachtzugangsfreigabe.",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            7,
+            21
+          ]
+        ]
+      }
+    }
+  ],
+  "primary_nautical_source": "NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020; vom Nutzer bereitgestellte Fassung berichtigt bis 06.04.2024. Abschn. 1.23–1.36, gedruckte S. 17–24, PDF-S. 28–35. Die Orts-, Tiefen- und Hafenbeschreibungen sind dieser historische Quellenstand; zahlreiche Einzelmeldungen sind ausdrücklich älter. Keine heutige Betriebs-, Sicherheits- oder Yachtzugangszusage."
+}

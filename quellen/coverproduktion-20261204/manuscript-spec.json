@@ -1,0 +1,233 @@
+{
+  "branch": "buch/revier-tunesien-und-libyen-kyrenaika",
+  "source": "NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020; vom Nutzer bereitgestellte Fassung berichtigt bis 06.04.2024. Abschn. 1.23–1.36, gedruckte S. 17–24, PDF-S. 28–35. Die Orts-, Tiefen- und Hafenbeschreibungen sind dieser historische Quellenstand; zahlreiche Einzelmeldungen sind ausdrücklich älter. Keine heutige Betriebs-, Sicherheits- oder Yachtzugangszusage.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-bengasi",
+      "sections": [
+        {
+          "title": "Bengasi: niedrige Küste und Hafen",
+          "manuscript": "Bengasi, in der NGA Banghazi, liegt auf einem niedrigen Vorsprung am östlichen Eingang der Syrte. Der Hafen wird durch Wellenbrecher geschützt und in äußere, mittlere und innere Teile gegliedert. Die im Text genannten Zufahrts- und Beckentiefen beruhen teilweise auf Meldungen von 1988 und 1993; sie werden nicht als aktuelle Peilungen behandelt. Wind kann den Hafenwasserstand um 0,6 m verändern. West und Nordwest verstärken den süd- bis südwestsetzenden Außenstrom und können schweren Schwell in den Hafen tragen. [@src-nga-pub132-2020-stand2024, Abschn. 1.24, S. 17–18]"
+        },
+        {
+          "title": "Reede, Riffe und Kabel",
+          "manuscript": "Die historische Reede nordwestlich der Nordmole ist offen und bei starkem Westwind gefährlich; im Winter wird sie kaum genutzt. Für Ansteuerung aus Südwest verlangt die NGA 2 bis 3 sm Abstand wegen Küstenuntiefen. Kabelverbote ziehen südlich der Einfahrt weit hinaus, alte Kabel liegen auch nahe der Nordmole. Weiter nordöstlich folgt der gesonderte Ölterminal; Driana Reef zieht als langgestreckter Untiefenraum vor die niedrige Küste. Diese Anlagen und Gefahren sind keine heutige vollständige Ansteuerungsanweisung. [@src-nga-pub132-2020-stand2024, Abschn. 1.24–1.25, S. 18–19]"
+        },
+        {
+          "title": "Aktuelle Behördendarstellung und Länderhinweis",
+          "manuscript": "Die libysche Hafenbehörde führt Bengasi und Tobruk im Abrufstand 04.12.2026 als aktive Häfen; daraus ergibt sich keine Zulassung für Yachten. [@src-lpma-ports-west]\n\nDas FCDO rät im Stand 04.12.2026 für Bengasi, Derna und den ausdrücklich abgegrenzten Jebel-Akhdar-Raum von nicht notwendigen Reisen ab, für die übrigen hier behandelten Gebiete von jeder Reise. Dies bestätigt keinen Seezugang. [@src-fcdo-libya-west]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-tocra-tolmeita-und-marsa-susa",
+      "sections": [
+        {
+          "title": "Tocra und Tolmeita",
+          "manuscript": "Tocra, in der NGA Tukrah, erscheint als kleine befestigte Küstensiedlung. Tolmeita, dort Tulmaythah, liegt vor Hügeln mit Feuer und Wasserturm als beschriebenen Landmarken. Die offene Reede besitzt nach Vorlage auf 18 m guten Sandhalt; südwestlich reichen Riffe und Felsen weit vor die Küste. Die guten Halteeigenschaften ändern nichts an der Exposition. Die Bauwerke dienen hier nur als historisches Ansteuerungsbild, ihre heutige Erhaltung wird nicht vorausgesetzt. [@src-nga-pub132-2020-stand2024, Abschn. 1.26, S. 19–20]"
+        },
+        {
+          "title": "Marsa Susa und die hohe Zwischenküste",
+          "manuscript": "Bei Al Haniyah gliedern sandige Buchten die niedrige Felsküste, meist ohne Schutz. Weiter östlich steigen Hügel mit wandartigem Seeabfall und tiefen Schluchten an. Marsa Susa liegt nach NGA zwischen befestigten Hügeln; unreiner Grund zieht nördlich und östlich vor. Die Reede westlich des Ortsfeuers wird auf 10 bis 18 m als gut haltend, aber gegen auflandigen Wind offen beschrieben. Felsen östlich des Ortes und die Stromteilung bei Ras al Hamamah begrenzen eine enge Küstenfahrt. [@src-nga-pub132-2020-stand2024, Abschn. 1.27–1.28, S. 20]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-derna",
+      "sections": [
+        {
+          "title": "Ras al Hilal bis Derna",
+          "manuscript": "Ras al Hilal ist von unreinem Grund und Felsstellen gesäumt. Die offene Bucht südlich bietet laut NGA auf 11 bis 18 m über Sand und Seegras Schutz gegen ablandigen Wind. Vor dem Pier liegen versenkte Blöcke. Zwischen Hilal und Derna liegt die Gruppe Karissah vor der steilen Felsküste; der landwärtige Kanal wird nicht empfohlen. Eine weiter draußen gemeldete 10,9-m-Stelle stammt ausdrücklich von 1964 und bleibt als alte Meldung gekennzeichnet. [@src-nga-pub132-2020-stand2024, Abschn. 1.29, S. 20]"
+        },
+        {
+          "title": "Derna: historischer Hafenstand",
+          "manuscript": "Derna liegt an der Mündung des gleichnamigen Wadis. Die NGA nennt eine 1984 auf 10 m gebaggerte Einfahrt sowie 6 m am alten Kai und 8 bis 9 m an neueren Kais. Der Hafen ist nach dieser historischen Beschreibung ständiger Versandung und durch den Strom eingeschwemmtem Seegras ausgesetzt. Die breite Wadi-Schlucht und alte Forts bilden das damalige Ansteuerungsbild. Weder diese Gebäudebeschreibung noch die Tiefenangaben belegen den Zustand nach späteren Ereignissen; eine aktuelle Hafenpeilung ist im Entwurf nicht nachgewiesen. [@src-nga-pub132-2020-stand2024, Abschn. 1.30, S. 20–21]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-golf-von-bomba-und-tobruk",
+      "sections": [
+        {
+          "title": "Golf von Bomba",
+          "manuscript": "Ras at Tin bildet eine niedrige, felsengesäumte Landzunge; die NGA verlangt mindestens 1,5 sm Abstand. Der Golf von Bomba besitzt niedrige Sandufer vor höherem Hinterland, morgendlichen Dunst und Refraktion. Einzelne Buchten bieten West- oder Nordwindschutz; die Vorlage nennt 14 m bei Umm al Qarami und 11 m südlich Punta Bumbahs. Inseln und Untiefen ziehen teils weit hinaus. Westlich der niedrigen al-Ulbah nennt sie einen örtlichen Ostwindliegeraum nur für kleine ortskundige Fahrzeuge. [@src-nga-pub132-2020-stand2024, Abschn. 1.31–1.32, S. 22]"
+        },
+        {
+          "title": "Tobruk und Hariga",
+          "manuscript": "Tobruks geräumiger Einschnitt öffnet sich nach Osten; der Hafen liegt am Nordufer, Harigas Ölterminal am Südufer. Die NGA beschreibt Schutz gegen alle Richtungen außer Ost. Ghibli kann im Frühjahr und Herbst kräftig aus Süd bis Ost einfallen. Unreine Flächen liegen innerhalb des Einschnitts, vor der Zufahrt weitere Untiefen. Tiefen und zulässige Tankermaße widersprechen sich zwischen Beschreibungstext und Kaitabelle; sie werden nicht zu einer eigenen Betriebsgrenze vereinheitlicht. Terminalraum und örtliche Reede sind von einer möglichen Freizeitnutzung zu trennen. [@src-nga-pub132-2020-stand2024, Abschn. 1.33–1.34, S. 22–23]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-bardia-und-die-grenze-zu-aegypten",
+      "sections": [
+        {
+          "title": "Küste östlich Tobruks",
+          "manuscript": "Östlich Punta Tobruks liegen isolierte Untiefen mit 9,8 m, Secca Ahal mit 5,2 m und Shiek Rocks mit 0,6 m. Unreiner Grund verbindet die letzteren mit der Küste. Bis Ras Azzaz begleiten Felsen und Untiefen den Ufersaum; zwischen Azzaz und Muraysah verlangt die NGA weiten Abstand wegen flachen Wassers und landwärts setzenden Stroms. Der örtliche Westwindschutz bei Muraysah ist kein Ersatz für die Freihaltung dieser äußeren Gefahren. [@src-nga-pub132-2020-stand2024, Abschn. 1.35, S. 23–24]"
+        },
+        {
+          "title": "Bardia und die Landesgrenze",
+          "manuscript": "Bardia, in der NGA Mina Bardiyah, bildet einen kleinen natürlichen Einschnitt nordwestlich eines hohen, befeuerten Vorsprungs. Die Vorlage nennt geschütztes Ankern für kleine Fahrzeuge innen und außen 42 m über Sand ostnordöstlich des Turms. Sie beschreibt große Teile der Siedlung als Ruinen; diese historische Zustandsmeldung wird nicht aktualisiert. Die ägyptische Grenze liegt südlich. Bei Ghibli treten hier ungewöhnliche Refraktion und Luftspiegelungen auf, sodass scheinbare Entfernungen und Küstenformen besonders unsicher sein können. [@src-nga-pub132-2020-stand2024, Abschn. 1.36, S. 24]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-lpma-ports-west",
+      "type": "webpage",
+      "title": "Our Ports",
+      "author": [
+        {
+          "literal": "Libyan Ports and Maritime Transport Authority"
+        }
+      ],
+      "URL": "https://lpma.gov.ly/en/ports",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    },
+    {
+      "id": "src-fcdo-libya-west",
+      "type": "webpage",
+      "title": "Libya travel advice – Warnings and insurance",
+      "author": [
+        {
+          "literal": "Foreign, Commonwealth & Development Office"
+        }
+      ],
+      "URL": "https://www.gov.uk/foreign-travel-advice/libya",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Aktualisiert 21.07.2026, gültig und abgerufen 04.12.2026. Differenzierter Länderhinweis; keine Hafen- oder Yachtzugangsfreigabe.",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            7,
+            21
+          ]
+        ]
+      }
+    }
+  ],
+  "map": {
+    "bbox": [
+      19.8,
+      31.6,
+      25.3,
+      33.15
+    ],
+    "places": [
+      {
+        "label": "Bengasi",
+        "lat": 32.11666666666667,
+        "lon": 20.05,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "1.24, S. 17 / PDF 28"
+      },
+      {
+        "label": "Tocra",
+        "lat": 32.53333333333333,
+        "lon": 20.566666666666666,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "1.26, S. 19 / PDF 30"
+      },
+      {
+        "label": "Tolmeita",
+        "lat": 32.71666666666667,
+        "lon": 20.95,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "1.26, S. 19 / PDF 30"
+      },
+      {
+        "label": "Marsa Susa",
+        "lat": 32.9,
+        "lon": 21.966666666666665,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "1.28, S. 20 / PDF 31"
+      },
+      {
+        "label": "Derna",
+        "lat": 32.766666666666666,
+        "lon": 22.65,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "1.30, S. 20 / PDF 31"
+      },
+      {
+        "label": "Tobruk",
+        "lat": 32.083333333333336,
+        "lon": 23.983333333333334,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "1.34, S. 22 / PDF 33"
+      },
+      {
+        "label": "Bardia",
+        "lat": 31.766666666666666,
+        "lon": 25.1,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "1.36, S. 24 / PDF 35"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Bengasi",
+        "lon": 20.05,
+        "lat": 32.11666666666667,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Tocra",
+        "lon": 20.566666666666666,
+        "lat": 32.53333333333333,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Tolmeita",
+        "lon": 20.95,
+        "lat": 32.71666666666667,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Marsa Susa",
+        "lon": 21.966666666666665,
+        "lat": 32.9,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Derna",
+        "lon": 22.65,
+        "lat": 32.766666666666666,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Tobruk",
+        "lon": 23.983333333333334,
+        "lat": 32.083333333333336,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Bardia",
+        "lon": 25.1,
+        "lat": 31.766666666666666,
+        "source": "src-nga-pub132-2020-stand2024"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Koordinaten aus den gelesenen NGA-Fundstellen, in Dezimalgrad umgerechnet. Die grobe Bbox ist keine Staats-, Schutz- oder Sicherheitsgrenze. Aktuelle Sperrgebiete und Minengefahren sind nicht als vollständig kartiert zu verstehen."
+  },
+  "cover_back": "Kyrenaikas Küste führt von Bengasi über Tocra, Tolmeita und Marsa Susa nach Derna. Östlich folgen der Golf von Bomba, Tobruk und Bardia an der Grenze zu Ägypten. Niedrige Ufer wechseln mit hohen Felswänden, Schluchten, kleinen Buchten und markanten vorspringenden Kaps.\n\nOffene Reeden und kleine Küsteneinschnitte stehen den großen Handels- und Ölterminalanlagen Bengasis und Tobruks gegenüber. Inseln, felsige Bänke und Kabelräume begrenzen die Zufahrten. Tobruks langer Hafenarm bietet eine andere natürliche Deckung als die meist deutlich exponierteren Plätze vor der Zwischenküste.\n\nWind beeinflusst Strömung, Wasserstand und Dünung. Westliche Wetterlagen belasten Bengasis Reede, auflandige See die kleinen Küstenplätze. Weiter östlich erschweren Dunst, Ghibli und Luftspiegelungen die Entfernungsschätzung. Die historischen Hafenbeschreibungen und Tiefenangaben sind deshalb von jeder heutigen Betriebs- oder Zugangszusage zu trennen."
+}

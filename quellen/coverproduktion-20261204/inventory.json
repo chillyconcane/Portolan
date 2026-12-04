@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-tunesien-und-libyen-kyrenaika",
+    "branch": "buch/revier-tunesien-und-libyen-kyrenaika",
+    "sha": "70c49d3dc66ee5d3378847c4870f6dcad651b637",
+    "library": {
+      "title_short": "Kyrenaika",
+      "title": "Kyrenaika"
+    },
+    "manuscript_source": "NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020; vom Nutzer bereitgestellte Fassung berichtigt bis 06.04.2024. Abschn. 1.23–1.36, gedruckte S. 17–24, PDF-S. 28–35. Die Orts-, Tiefen- und Hafenbeschreibungen sind dieser historische Quellenstand; zahlreiche Einzelmeldungen sind ausdrücklich älter. Keine heutige Betriebs-, Sicherheits- oder Yachtzugangszusage.",
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Koordinaten aus den gelesenen NGA-Fundstellen, in Dezimalgrad umgerechnet. Die grobe Bbox ist keine Staats-, Schutz- oder Sicherheitsgrenze. Aktuelle Sperrgebiete und Minengefahren sind nicht als vollständig kartiert zu verstehen.",
+    "coordinate_sources": [
+      "src-nga-pub132-2020-stand2024"
+    ]
+  }
+]

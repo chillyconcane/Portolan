@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-tunesien-und-libyen-kyrenaika",
+  "source_commit": "70c49d3dc66ee5d3378847c4870f6dcad651b637",
+  "title": "Kyrenaika",
+  "title_short": "Kyrenaika",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
