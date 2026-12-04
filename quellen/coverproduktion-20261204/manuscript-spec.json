@@ -1,0 +1,124 @@
+{
+  "branch": "buch/revier-ionisches-meer-paxos-preveza-und-der-amvrakische-golf",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.8.16–8.23; gedruckte S.137–139, PDF-S.138–140.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-paxos-und-antipaxos",
+      "sections": [
+        {
+          "title": "Paxos: Küstenbild und Gefahren",
+          "manuscript": "Paxos liegt etwa 8,5 sm vor der Festlandküste. Die Insel wirkt überwiegend flach, erreicht im Inneren jedoch 230 m; dort nennt die NGA einen auffälligen Funkmast. Die Westküste besitzt steile weiße Kliffs. Gaios liegt an der Ostseite, das Nordkap Lakka trägt ein Feuer. Nordöstlich des Südendes liegt das isolierte Riff Panagia, von flachen Stellen eingefasst; die Quelle nennt eine geringste Tiefe von nur 1 m. Es ist eine eigenständige Gefahr im sonst tieferen äußeren Inselraum. [@src-nga-pub132-2020-stand2024, Abschn. 8.22, S. 139]"
+        },
+        {
+          "title": "Mongonisi, Longos und Antipaxos",
+          "manuscript": "Mongonisi ist mit dem Südostende von Paxos verbunden. Der dadurch gebildete Einschnitt bietet nach der NGA kleinen Fahrzeugen mit Ortskenntnis Ankerraum auf 2–4 m. Longos an der Ostküste ist durch einen Wellenbrecher geschützt. Antipaxos liegt jenseits einer etwa 1 sm breiten Durchfahrt; die Insel steigt im Nordwesten auf 118 m. Rund 0,8 sm südlich ihres Südostkaps Ovoros liegen die Inselchen und Felsen von Daskalia. Von der Ostseite von Paxos laufen Unterseekabel seewärts. Für Gaios und Lakka gibt die gelesene Vorlage keine vollständigen inneren Hafenpläne. [@src-nga-pub132-2020-stand2024, Abschn. 8.22–8.23, S. 139]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-preveza",
+      "sections": [
+        {
+          "title": "Die Barre vor Preveza",
+          "manuscript": "Die gewundene Straße von Preveza führt vom Ionischen Meer in den Amvrakischen Golf. Vor ihr liegt eine aus grobem Sand, Kies und Bewuchs bestehende Barre. Durch diese führt das ausgebaggerte Fahrwasser Alexandrou Chrisanthi, das die NGA mit 60 m Breite und 8,8 m Baggertiefe beschreibt. Feuer, Richtlinie und Leuchttonnen kennzeichnen es im Quellenstand. Etwa 1 sm westlich des mittleren Eingangsbereichs verzeichnet die Quelle ein gefährliches Wrack. Die alten Fahrwassertiefen werden nicht als heutige Freigabe übernommen. [@src-nga-pub132-2020-stand2024, Abschn. 8.16, S. 137–138]"
+        },
+        {
+          "title": "Strom und Hafen",
+          "manuscript": "Der Strom ist trotz überwiegenden Gezeiteneinflusses unregelmäßig. Auslaufender Strom erreicht zusammen mit Nordwind laut NGA bis 3,5 kn. Er folgt im mittleren Teil der Fahrwasserachse, dreht aber an den beiden Enden mit dem Verlauf des Kanals. Dadurch wechselt die seitliche Stromwirkung während der Passage. Preveza liegt an der Westseite der inneren Bucht; Aktion steht auf der gegenüberliegenden Seite. Die Handelskais besitzen im Quellenstand 4–13 m; vor dem Ort nennt die Vorlage 12 m Schlick als Ankergrund. Kabel und Leitungen queren die Straße, in deren Nähe Ankern untersagt ist. [@src-nga-pub132-2020-stand2024, Abschn. 8.17, S. 138]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-der-amvrakische-golf",
+      "sections": [
+        {
+          "title": "Küsten und innere Aufteilung",
+          "manuscript": "Der Amvrakische Golf bildet einen weitgehend abgeschlossenen Wasserraum mit stark gegliederten Ufern. Süd- und Ostseite fallen meist steiler ab; im Norden liegen sumpfige Niederungen und Lagunen. Bei Akra Akra reichen zahlreiche Untiefen und Flächen unter 5 m in den Übergang zum Hauptbecken. Eine vom Nordufer nach Südosten vorspringende Halbinsel teilt den Westteil; zwischen ihr und dem von Süden vorspringenden Kap Panagia öffnet sich das Hauptbecken. [@src-nga-pub132-2020-stand2024, Abschn. 8.18, S. 138]"
+        },
+        {
+          "title": "Salaora und die Nordseite",
+          "manuscript": "In der Bucht von Salaora reicht eine Bank mit weniger als 8 m bis zu 2 sm vom Nordufer nach Süden. Südlich des Kaps Salaora nennt die NGA 6–7 m. Auch weiter östlich begleiten vorspringende Untiefen das niedrige, von Flüssen und Kanälen durchzogene Ufer. Im Nordosten liegt Kopraina mit Aliki und Menidi; eine beschriebene Ankerstelle liegt dort auf 12–18 m Schlick. Die weiten Lagunenflächen sind damit nicht als frei befahrbare Fortsetzung des Golfs zu verstehen. [@src-nga-pub132-2020-stand2024, Abschn. 8.19, S. 138]"
+        },
+        {
+          "title": "Vonitsa, Loutraki und Amfilochia",
+          "manuscript": "Vonitsa liegt am Kopf einer außen tiefen Bucht im Südwesten. Eine Festung auf dem Hügel westlich des Ortes und das nach Süden ziehende Tal kennzeichnen die Lage. Die NGA nennt 10–14 m nördlich des Orts. Die Bucht Loutraki besitzt einen tiefen Mittelteil und einen engen inneren Einschnitt mit 4–6 m vor dem Dorf; an der Westseite liegt Palaiomilos mit 6–8 m Schlick. Amfilochia bildet den langgezogenen Südostarm; vor dem Ort nennt die Vorlage 15–20 m. [@src-nga-pub132-2020-stand2024, Abschn. 8.20, S. 138]"
+        },
+        {
+          "title": "Nationalpark und Nutzung",
+          "manuscript": "Die zuständige NECCA-Verwaltung beschreibt den Amvrakikos als Nationalpark mit abgestuften Schutzzonen, darunter strengere Naturzonen und Bereiche besonderer Nutzungsregelung. Die alte nautische Beschreibung einzelner Ankerstellen belegt deshalb keine heutige Erlaubnis in einer bestimmten Parkzone. Maßgeblich sind die konkrete Zonengrenze und die zuständige Parkverwaltung. [@src-necca-amvrakikos-20261204]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-necca-amvrakikos-20261204",
+      "type": "webpage",
+      "title": "Management Unit of Acheloos Valley and Amvrakikos Gulf Protected Areas",
+      "author": [
+        {
+          "literal": "Natural Environment and Climate Change Agency"
+        }
+      ],
+      "URL": "https://necca.gov.gr/en/mdpp/management-unit-of-acheloos-valley-and-amvrakikos-gulf-protected-areas/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "map": {
+    "bbox": [
+      20.05,
+      38.82,
+      21.25,
+      39.3
+    ],
+    "places": [
+      {
+        "label": "Paxos",
+        "lat": 39.2,
+        "lon": 20.183333333333334,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "8.22, S.139"
+      },
+      {
+        "label": "Antipaxos",
+        "lat": 39.15,
+        "lon": 20.233333333333334,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "8.23, S.139"
+      },
+      {
+        "label": "Preveza",
+        "lat": 38.95,
+        "lon": 20.75,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "8.17, S.138"
+      },
+      {
+        "label": "Salaora",
+        "lat": 39.016666666666666,
+        "lon": 20.8,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "8.19, S.138"
+      },
+      {
+        "label": "Amfilochia",
+        "lat": 38.9,
+        "lon": 21.15,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "8.20, S.138"
+      }
+    ],
+    "labels": [],
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+  },
+  "cover_back": "Paxos und Antipaxos bilden die äußere Inselgruppe vor dem Festland. Weiter südlich führt die Straße von Preveza in den Amvrakischen Golf. Zwischen den offenen Inselküsten und dem fast abgeschlossenen inneren Wasserraum liegen deutlich verschiedene nautische Landschaften.\n\nPaxos besitzt besonders im Westen hohe weiße Kliffs; kleine Buchten gliedern die Ostseite. Im Amvrakischen Golf wechseln steilere Süd- und Ostufer mit niedrigen Lagunen und Schwemmland im Norden. Vonitsa, Loutraki und Amfilochia liegen an eigenen Buchtenarmen.\n\nDer Zugang bei Preveza führt durch ein enges Fahrwasser über eine Barre und wird von kräftigem, wechselndem Strom beeinflusst. Innen begrenzen Untiefen und Naturschutzzonen die Nutzung. Die äußeren Inselreeden besitzen andere Anforderungen als die flachen Räume am Nordufer."
+}

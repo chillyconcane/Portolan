@@ -1,0 +1,1 @@
+SPECS={'revier-ionisches-meer-paxos-preveza-und-der-amvrakische-golf': ([20.05, 38.82, 21.25, 39.3], [('Paxos', 39.2, 20.183333333333334), ('Antipaxos', 39.15, 20.233333333333334), ('Preveza', 38.95, 20.75), ('Salaora', 39.016666666666666, 20.8), ('Amfilochia', 38.9, 21.15)])}
