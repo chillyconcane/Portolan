@@ -1,0 +1,149 @@
+{
+  "branch": "buch/revier-rund-um-athen-argolischer-golf",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.12.16,12.18–12.25,12.30; gedruckte S.199–202, PDF-S.195–198.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-leonidio-und-kyparissi",
+      "sections": [
+        {
+          "title": "Leonidio und Kyparissi",
+          "manuscript": "Plaka, der Hafen von Leonidio, liegt im Nordwesten der Poulithra-Bucht. Eine Mole schützt die Kais mit bis 6 m im Quellenstand. Die NGA nennt im äußeren Buchtraum 9–27 m als Ankertiefen. Ein weißer Strand und eine markante weiße Kirche kennzeichnen den Ort. Kyparissi weiter südlich liegt zwischen den Kaps Nisaki und Kortia. Vor Nisaki stehen im Osten Felsen; innerhalb der Bucht nennt die Vorlage für ortskundige kleine Fahrzeuge 11–25 m. [@src-nga-pub132-2020-stand2024, Abschn. 12.16, S. 199]"
+        },
+        {
+          "title": "Küstenbuchten und sommerlicher Wind",
+          "manuscript": "Nördlich Leonidios folgen Tyros mit drei Windmühlen auf dem riffgesäumten Kap sowie die kleinere Zaritsi-Bucht. Im Argolischen Golf setzt der sommerliche Seewind häufig gegen 11 Uhr aus Südsüdost ein, erreicht nach der NGA am Nachmittag Stärke 4–5 und hält bis in den Abend. Danach folgt oft Nordnordost-Landwind; die Übergänge bleiben unregelmäßig. Diese örtliche Folge erklärt wechselnde Belastung der offenen Küstenreeden. [@src-nga-pub132-2020-stand2024, Abschn. 12.18, S. 199]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-nafplio",
+      "sections": [
+        {
+          "title": "Nafplio: geschützter Hafen am Golfkopf",
+          "manuscript": "Nafplio liegt nördlich der flachen Akronafplia-Halbinsel. Ein südwestlicher Molenkörper und ein langer nördlicher Steinwellenbrecher schützen den Hafen. Das Einfahrtsfahrwasser besitzt im Quellenstand 5,5–7 m, die Kais 2–6,4 m. Die befestigte Insel Bourtzi steht westlich des Hafens; Palamidi erhebt sich als markante Festung östlich der Halbinsel. Die Einfahrt führt dicht nördlich am westlichen Molenkopf vorbei. [@src-nga-pub132-2020-stand2024, Abschn. 12.20, S. 200]"
+        },
+        {
+          "title": "Reede und Golfkopf",
+          "manuscript": "Die NGA nennt westnordwestlich von Panagitsa eine Reede auf 10–14 m. Ein Kabel und eine Leitung ziehen südlich von Bourtzi und begrenzen den nutzbaren Grund. Der weitere Golfkopf ist niedrig und sumpfig, während die Seiten von Bergen begleitet werden. Vor Kiveri nennt die Vorlage vorübergehendes Ankern auf 11–15 m Sand, vor Miloi 13 m mit gutem Halt; Hindernisse und unreine Flächen bleiben im gesamten Kopfbereich gesondert zu beachten. [@src-nga-pub132-2020-stand2024, Abschn. 12.19–12.20, S. 199–200]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-tolo-und-porto-cheli",
+      "sections": [
+        {
+          "title": "Tolo und Romvi",
+          "manuscript": "Tolo liegt nordwestlich der felsigen Insel Romvi. Die Passage zwischen deren Nordseite und Festland besitzt in der NGA mindestens 12,8 m. Südöstlich der Insel liegt jedoch das Tolo-Riff mit 3,6 m; Daskalia steht vor einer südlichen Nebenbucht. Der Ort besitzt einen Kleinfahrzeughafen und vor ihm Koronisi. Östlich liegt Drepano, dessen schmale Einfahrt laut Quelle schwer zu erkennen ist; hohe Ufer bieten dort Schutz gegen alle Richtungen. [@src-nga-pub132-2020-stand2024, Abschn. 12.21, S. 200]"
+        },
+        {
+          "title": "Porto Cheli und Koilada",
+          "manuscript": "Porto Cheli bildet einen Naturhafen hinter einem rund 0,2 sm breiten Zugang. Die NGA nennt innen 6–10 m Schlick mit gutem Halt; Fähren und Yachten nutzen den kleinen Ortshafen. In der äußeren Anfahrt liegen Chinitsa, eine abgesetzte 7-m-Felsstelle und die Riffe beim Kap Aimilianos. Koilada weiter nördlich wird beiderseits einer Insel erreicht. Die Fahrwasser verflachen auf 5 m; der nordöstliche Weg ist leichter, soll laut Vorlage aber nicht nachts benutzt werden. Kabel belegen den inneren Raum. [@src-nga-pub132-2020-stand2024, Abschn. 12.22–12.23, S. 200–201]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-spetses",
+      "sections": [
+        {
+          "title": "Spetses und sein Küstenraum",
+          "manuscript": "Spetses ist im Süden und Westen bewaldet, im Nordosten kahler. Der Ort zieht rund 1 sm am Nordostufer entlang und besitzt einen kleinen Hafen mit bis 6 m im Quellenstand. Vor dem Ort nennt die NGA 22–27 m auf Schlick, Sand und kleinen Korallenresten. Baltiza nahe dem östlichen Kap Fanari ist ein engerer Kleinfahrzeugraum mit 5–7 m im äußeren Teil. Die vor dem Südostende gelegene Spetsopoula ist durch einen Kabelkorridor mit Ankerverbot von Spetses getrennt. [@src-nga-pub132-2020-stand2024, Abschn. 12.25, S. 201]"
+        },
+        {
+          "title": "Spetses-Straße und Quellenwiderspruch",
+          "manuscript": "Die Straße zum Festland ist etwa 1 sm breit und überwiegend frei; im südöstlichen Zugang liegen die isolierten 7-m- und 5-m-Stellen Aimilianos und Trikeri. Windabhängiger Strom kann dort kräftig werden. Die gedruckte Spetsopoula-Position 37°32′N, 22°49′E passt nicht zur im selben Abschnitt beschriebenen Südostlage vor Spetses und wird nicht für die Gebietsskizze verwendet. Die relative Beschreibung bleibt erhalten, die widersprüchliche Zahl bleibt offen. [@src-nga-pub132-2020-stand2024, Abschn. 12.24–12.25, S. 201]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-ermioni",
+      "sections": [
+        {
+          "title": "Ermioni und Kapari",
+          "manuscript": "Ermioni steht auf einer niedrigen Landzunge, deren östliche Spitze Kastri bildet. Nördlich liegt die kleine Bucht Kastri mit 5–15 m. Die Kais und Piers an ihrer Südseite besitzen in der NGA nur 1–3,5 m und dienen Fähren und kleinen ortskundigen Fahrzeugen. Für den südlichen Teil der Kapari-Bucht nennt die Quelle 16–24 m festen Schlick mit gutem Halt. Vor dem Kap Steno liegen Kapari-Inselchen und Felsen auf einer bis 0,8 sm vorstehenden Bank; weiter außen liegt eine 9-m-Stelle. [@src-nga-pub132-2020-stand2024, Abschn. 12.30, S. 202]"
+        },
+        {
+          "title": "Baumeldung und östliche Küste",
+          "manuscript": "Die NGA vermerkt Hafenarbeiten mit Stand 2023. Östlich Ermionis liegen Dardiza mit Industrieanlagen und weiter Metochi. Zwischen diesem Küstenpunkt und Hydras Nordseite besteht wegen Unterseekabeln ein kartiertes Anker- und Fischereiverbot. Ein freier Blick über den Golf lässt daher nicht auf frei wählbare Liegeflächen schließen. Die alten Kais und Tiefen sind keine vollständige heutige Hafenaufnahme. [@src-nga-pub132-2020-stand2024, Abschn. 12.30, S. 202]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-hnhs-ntm-20261204",
+      "type": "webpage",
+      "title": "Notices to Mariners",
+      "author": [
+        {
+          "literal": "Hellenic Navy Hydrographic Service"
+        }
+      ],
+      "URL": "https://hnhs.gr/en/online-services/notices-to-mariners/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "map": {
+    "bbox": [
+      22.6,
+      36.85,
+      23.45,
+      37.7
+    ],
+    "places": [
+      {
+        "label": "Leonidio/Plaka",
+        "lat": 37.166666666666664,
+        "lon": 22.866666666666667,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "12.16, S.199"
+      },
+      {
+        "label": "Nafplio",
+        "lat": 37.56666666666667,
+        "lon": 22.8,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "12.20, S.200"
+      },
+      {
+        "label": "Tolo/Romvi",
+        "lat": 37.5,
+        "lon": 22.866666666666667,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "12.21, S.200"
+      },
+      {
+        "label": "Porto Cheli",
+        "lat": 37.31666666666667,
+        "lon": 23.15,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "12.23, S.200"
+      },
+      {
+        "label": "Spetses",
+        "lat": 37.266666666666666,
+        "lon": 23.166666666666668,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "12.25, S.201"
+      },
+      {
+        "label": "Ermioni/Kapari",
+        "lat": 37.38333333333333,
+        "lon": 23.25,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "12.30, S.202"
+      }
+    ],
+    "labels": [],
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+  },
+  "cover_back": "Der Argolische Golf verbindet Leonidio und Kyparissi mit dem weiten Kopf bei Nafplio. Am östlichen Ufer liegen Tolo, Koilada und Porto Cheli. Spetses begrenzt den südöstlichen Übergang; Ermioni führt weiter zum Golf von Hydra und seinen vorgelagerten Inseln und engen Passagen.\n\nHohe Ufer begleiten große Teile des Golfs, während sein nördlicher Kopf niedrig und stellenweise sumpfig ist. Befestigte Vorsprünge und vorgelagerte Inseln prägen Nafplio und Tolo. Porto Cheli liegt hinter einem schmalen Naturhafenzugang, Ermioni auf einer niedrigen Landzunge zwischen getrennten Buchtenräumen.\n\nDer sommerliche Wechsel von See- und Landwind verändert die Belastung offener Reeden. Riffe und einzelne Flachstellen liegen in den Anfahrten von Tolo und Spetses. In den geschützten Buchten kommen Kabel, begrenzte Tiefen und Fährverkehr hinzu; Ankerhalt und Schwojraum bleiben örtliche Fragen."
+}

@@ -359,3 +359,27 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub131-2025
+  type: book
+  title: Sailing Directions (Enroute) Western Mediterranean, Pub. 131
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '19'
+  issued:
+    date-parts:
+    - - 2025
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/Publications/SDEnroute
+  note: Nutzer-Originalfassung; berichtigt bis 5. Juli 2025. Quellenstand, keine pauschale Bestätigung heutiger Navigationsgültigkeit.
+- id: src-hnhs-ntm-20261204
+  type: webpage
+  title: Notices to Mariners
+  author:
+  - literal: Hellenic Navy Hydrographic Service
+  URL: https://hnhs.gr/en/online-services/notices-to-mariners/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 4
+  note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
