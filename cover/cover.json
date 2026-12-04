@@ -1,0 +1,13 @@
+{
+  "book_branch": "buch/test-golf-von-triest-slowenien-und-westistrien",
+  "source_commit": "58aa8cb58b747419b4301a15f3fa2837bcbd7b54",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "reference_image_id": "ref-img-cover-golf-von-triest-slowenien-und-westistrien",
+  "status": "image_approved",
+  "image_approved": true,
+  "print_ready": false,
+  "spine_width": "illustrative_only"
+}
