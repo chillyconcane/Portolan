@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-sizilien-und-malta-suedkueste-mazara-del-vallo-bis-capo-passero",
+  "source_commit": "febd33ab3d43f8c55fd319f4cfcf16ce2920c380",
+  "title": "Südküste – Mazara del Vallo bis Capo Passero",
+  "title_short": "Südküste – Mazara del Vallo bis Capo Passero",
+  "subtitle": "Mazara del Vallo bis Capo Passero",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

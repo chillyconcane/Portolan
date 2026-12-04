@@ -1,23 +1,11 @@
 # Kapitel 4 – Licata
 
-## Kurzbeschreibung
-
-Hafen und Marina.
-
-## Ziel des Kapitels
-
-Licata so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Überblick | `revision` |
+| 4.1 | Licata | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
