@@ -2,11 +2,11 @@
 id: sec-03-01-koperski-zaliv
 number: '3.1'
 title: Koperski zaliv
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.1 Koperski zaliv

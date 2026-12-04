@@ -14,10 +14,10 @@ Pula als Hafen und Werftstadt beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 9.1 | Überblick | `revision` |
-| 9.2 | Ansteuerung | `revision` |
-| 9.3 | Hafen | `revision` |
-| 9.4 | Ankern und Sperrgebiete | `revision` |
+| 9.1 | Überblick | `approved` |
+| 9.2 | Ansteuerung | `approved` |
+| 9.3 | Hafen | `approved` |
+| 9.4 | Ankern und Sperrgebiete | `approved` |
 
 ## Kapitelstatus
 

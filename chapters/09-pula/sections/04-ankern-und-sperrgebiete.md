@@ -2,11 +2,11 @@
 id: sec-09-04-ankern-und-sperrgebiete
 number: '9.4'
 title: Ankern und Sperrgebiete
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 9.4 Ankern und Sperrgebiete

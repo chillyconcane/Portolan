@@ -2,11 +2,11 @@
 id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
 number: '6.3'
 title: Küste von Poreč bis zum Limski kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.3 Küste von Poreč bis zum Limski kanal

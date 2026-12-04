@@ -2,11 +2,11 @@
 id: sec-09-02-ansteuerung
 number: '9.2'
 title: Ansteuerung
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 9.2 Ansteuerung

@@ -2,11 +2,11 @@
 id: sec-08-01-brijuni
 number: '8.1'
 title: Brijuni
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 8.1 Brijuni

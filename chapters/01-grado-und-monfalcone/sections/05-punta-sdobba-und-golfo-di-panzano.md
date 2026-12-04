@@ -2,11 +2,11 @@
 id: sec-01-05-punta-sdobba-und-golfo-di-panzano
 number: '1.5'
 title: Punta Sdobba und Golfo di Panzano
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.5 Punta Sdobba und Golfo di Panzano

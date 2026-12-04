@@ -2,11 +2,11 @@
 id: sec-10-04-rt-marlera
 number: '10.4'
 title: Rt Marlera
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 10.4 Rt Marlera

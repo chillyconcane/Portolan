@@ -2,11 +2,11 @@
 id: sec-10-02-rt-kamenjak
 number: '10.2'
 title: Rt Kamenjak
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 10.2 Rt Kamenjak

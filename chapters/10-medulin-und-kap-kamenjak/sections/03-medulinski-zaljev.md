@@ -2,11 +2,11 @@
 id: sec-10-03-medulinski-zaljev
 number: '10.3'
 title: Medulinski zaljev
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 10.3 Medulinski zaljev

@@ -1,0 +1,16 @@
+{
+  "book_branch": "buch/test-golf-von-triest-slowenien-und-westistrien",
+  "verified": {
+    "receipt": {
+      "pull_request": 337,
+      "review_id": 6187686721
+    },
+    "granted": {
+      "login": "ploeffler",
+      "basis": "delegation"
+    }
+  },
+  "user_confirmation": "in der test-serie: in allen bänden alle abschnitte freigeben",
+  "scope": "Abschnittsabschluss; keine Auflagen- oder Druckfreigabe",
+  "content_changed": false
+}

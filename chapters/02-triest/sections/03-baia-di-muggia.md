@@ -2,11 +2,11 @@
 id: sec-02-03-baia-di-muggia
 number: '2.3'
 title: Baia di Muggia
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.3 Baia di Muggia
