@@ -1,23 +1,11 @@
 # Kapitel 4 – Südküste und Marina di Campo
 
-## Kurzbeschreibung
-
-Buchten zwischen Punta dei Ripalti und Punta di Fetovaia.
-
-## Ziel des Kapitels
-
-Südküste und Marina di Campo so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Überblick | `revision` |
+| 4.1 | Südküste, Lacona und Campo | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

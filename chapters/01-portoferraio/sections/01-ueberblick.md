@@ -1,28 +1,27 @@
 ---
 id: sec-01-01-ueberblick
 number: '1.1'
-title: Überblick
-status: planned
+title: 'Portoferraio: Hafen und weite Bucht'
+status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
-
-# 1.1 Überblick
+# 1.1 Portoferraio: Hafen und weite Bucht
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Quellenbasierte Revierbeschreibung.
 
 ## Kurzbeschreibung
 
-Hafen, Marinas und die Bucht von Portoferraio.
+Portoferraio: Hafen und weite Bucht nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 239–241; PDF-Seiten 248–250.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Portoferraios Bucht öffnet sich zwischen Punta Falcone und Punta Falconaia. Die NGA nennt am Eingang 25–40 m, nach innen allmählich abnehmend. Die Stadt bleibt bei seewärtiger Annäherung hinter ihrer Halbinsel verborgen, während Forte Falcone und Forte Stella sichtbar sind. Die alte Darsena besitzt laut Vorlage 12 m in der Mitte und rund 4 m an ihren Rändern; die Fähranlagen liegen gesondert. Auf der Außenreede kann heftiger Nordwind schwere See erzeugen. Der weiche Schlamm bietet schlechten Halt, sodass Fahrzeuge besonders bei Südostwind schleppen können. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 10.38–10.39, S. 240–241]
