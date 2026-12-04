@@ -1,0 +1,247 @@
+{
+  "source_branch": "buch/italiens-ostkueste",
+  "source_commit": "b5b7e53de9fe2f1a459af95743ed5e008f3dcdf5",
+  "source_chapter_id": "ch-05-golf-von-venedig",
+  "source_chapter_path": "chapters/05-golf-von-venedig",
+  "source_chapter_title": "Golf von Venedig",
+  "target_branch": "buch/test-golf-von-venedig",
+  "series": "ser-test",
+  "base_program_commit": "74363c099145106b82b6ecdc9473c123071cd776",
+  "author": "",
+  "copied_words": 2809,
+  "target_chapters": 5,
+  "target_sections": 17,
+  "mapping": [
+    {
+      "source_section_id": "sec-11-01-po-delta",
+      "source_path": "chapters/05-golf-von-venedig/sections/01-po-delta.md",
+      "source_manuscript_sha256": "a400b4849ff1d83599abe5fb29bda261b4469dcf5c23632e02e250c61fa7def4",
+      "target_chapter_id": "ch-01-das-po-delta",
+      "sections": [
+        {
+          "id": "sec-01-01-porto-di-volano",
+          "path": "chapters/01-das-po-delta/sections/01-porto-di-volano.md",
+          "title": "Porto di Volano",
+          "source_piece_sha256": "47d2a2636d1d27ef782beae7daf5eab55d4944f408f8c4f9b833ec70f5134ef9",
+          "content_sha256": "8bd25bc88f06905d03fe998af0f3103e924ea7437a0ba4647323b7ae3a5c2409"
+        },
+        {
+          "id": "sec-01-02-sacca-di-goro",
+          "path": "chapters/01-das-po-delta/sections/02-sacca-di-goro.md",
+          "title": "Sacca di Goro",
+          "source_piece_sha256": "0326b5a61010d6495afa4bf514a60d13972671a2c35d703db1dcc66e3ee06eb7",
+          "content_sha256": "03a60ff2420893726ce8fbf41b897936bb3ddb76d48ed841c590bb53e3c174cb"
+        },
+        {
+          "id": "sec-01-03-das-delta",
+          "path": "chapters/01-das-po-delta/sections/03-das-delta.md",
+          "title": "Das Delta",
+          "source_piece_sha256": "44da5af96316863b40f5f95b09d3ba936ae7cb1803a73a8e5d57d033a47a4856",
+          "content_sha256": "875c86711ce8e0eb406993a9f0d7afd43216b19275afd5aaa559386cbf1054f6"
+        },
+        {
+          "id": "sec-01-04-po-di-levante-bis-brenta",
+          "path": "chapters/01-das-po-delta/sections/04-po-di-levante-bis-brenta.md",
+          "title": "Po di Levante bis Brenta",
+          "source_piece_sha256": "b6084bb5d2edc7d880178a8898e25d8a9175ad892b321d98ad03826859bb13c0",
+          "content_sha256": "49bc927d9d46f7503d743b59a1939381190ddc73b9db16c21e30dfe8597a8609"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-11-02-chioggia",
+      "source_path": "chapters/05-golf-von-venedig/sections/02-chioggia.md",
+      "source_manuscript_sha256": "26f1d4a9f6b7dd058cdf5a90ff7f3e5a980e61e5685103d831c498c5277e4591",
+      "target_chapter_id": "ch-02-chioggia",
+      "sections": [
+        {
+          "id": "sec-02-01-porto-di-chioggia",
+          "path": "chapters/02-chioggia/sections/01-porto-di-chioggia.md",
+          "title": "Porto di Chioggia",
+          "source_piece_sha256": "dd56bfb041a119ca047888bb0674c46b79f0a1d2a39b7e6db897f120ca12835a",
+          "content_sha256": "fafb62247371373b86ace00eff531e127a1c39b0c877b85dc4baa3c24555b6a7"
+        },
+        {
+          "id": "sec-02-02-zufahrten-zur-lagune",
+          "path": "chapters/02-chioggia/sections/02-zufahrten-zur-lagune.md",
+          "title": "Zufahrten zur Lagune",
+          "source_piece_sha256": "67271241a9e4a4dfa533d58d350ca08c4fea359c220aa290d607cb979b811ad9",
+          "content_sha256": "13f0e5835b35d6b9573d663a943cba1fcb244c47552784f51bd801aefbe3861a"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-11-03-venedig",
+      "source_path": "chapters/05-golf-von-venedig/sections/03-venedig.md",
+      "source_manuscript_sha256": "0aa55043ea4a24d9735876598db5cecb3b3b4c02f88c34ad2850bdda8d13ac1c",
+      "target_chapter_id": "ch-03-venedig",
+      "sections": [
+        {
+          "id": "sec-03-01-porto-di-lido",
+          "path": "chapters/03-venedig/sections/01-porto-di-lido.md",
+          "title": "Porto di Lido",
+          "source_piece_sha256": "4c4155d9cba5521b847e7237e36852f6f7d77349ead6a8a4a034e0330000ee94",
+          "content_sha256": "36ec4fc291526b5a6430e139d6ac9ea852ed992b6e7f274d8bb43d246e8aa7c7"
+        },
+        {
+          "id": "sec-03-02-kanaele-zur-stadt",
+          "path": "chapters/03-venedig/sections/02-kanaele-zur-stadt.md",
+          "title": "Kanäle zur Stadt",
+          "source_piece_sha256": "b6df3a344db410c031e21d50f38bdece6ec413bcb312b885721f3a498dcfb104",
+          "content_sha256": "0c899fedb2fd0e83f3cfe0f00666cb893ff0e6771c5cd16246090185d968dd22"
+        },
+        {
+          "id": "sec-03-03-ankern",
+          "path": "chapters/03-venedig/sections/03-ankern.md",
+          "title": "Ankern",
+          "source_piece_sha256": "83f3e1056b8b232fa24082a41c2b922fd038018def7972fbeb06f929cd144e41",
+          "content_sha256": "e555f4b205cbcf4bc2cef9530a28f9fe25471f425da82a5ed9c8545187bd08d4"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-11-04-lagune",
+      "source_path": "chapters/05-golf-von-venedig/sections/04-lagune.md",
+      "source_manuscript_sha256": "daa49cb96cd0275107fc6d87d5a7b89be4c61f8c86dc7e3edb841059293266ba",
+      "target_chapter_id": "ch-04-die-lagune-von-venedig",
+      "sections": [
+        {
+          "id": "sec-04-01-laguna-veneta",
+          "path": "chapters/04-die-lagune-von-venedig/sections/01-laguna-veneta.md",
+          "title": "Laguna Veneta",
+          "source_piece_sha256": "a5b131cdaa603a0bef12a14c30c85a1b29da8b069c30e27d756bd0285947a424",
+          "content_sha256": "40624657eb74d776db2d37e5b7d8c23e92cdafc6deb3802127c8dcd677d1f422"
+        },
+        {
+          "id": "sec-04-02-porto-di-malamocco",
+          "path": "chapters/04-die-lagune-von-venedig/sections/02-porto-di-malamocco.md",
+          "title": "Porto di Malamocco",
+          "source_piece_sha256": "76435f8bff613b4398da2e51187546249a6df276ba94880b2e5ef298d80f6c0f",
+          "content_sha256": "c8ae2d642047f14290e1e907b080c718218dded05b6c2862df0222dbe7e64c0e"
+        },
+        {
+          "id": "sec-04-03-fahren-in-der-lagune",
+          "path": "chapters/04-die-lagune-von-venedig/sections/03-fahren-in-der-lagune.md",
+          "title": "Fahren in der Lagune",
+          "source_piece_sha256": "2c0605310bcb04011132cef639e5e7d85e76e849c6041e8f32bad5b67c57eb44",
+          "content_sha256": "576a2e6e9b60582adc847b1aa903c3d0a4827a4e079e311ea6c8975a5bf5318c"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-11-05-caorle-lignano",
+      "source_path": "chapters/05-golf-von-venedig/sections/05-caorle-lignano.md",
+      "source_manuscript_sha256": "92bd73f7b272522eda13c4e3db0bfa51daa7ddb92a94a661eb3318dfb5ba978b",
+      "target_chapter_id": "ch-05-caorle-und-lignano",
+      "sections": [
+        {
+          "id": "sec-05-01-ueberblick",
+          "path": "chapters/05-caorle-und-lignano/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "dea00cf2a098f71bbae9fa6453838aa2f6b5095854930b063a0ef0e4d829e254",
+          "content_sha256": "0ead7c90247a3ed9251b80046e600689645c65be27b404daa863706ca38ab59d"
+        },
+        {
+          "id": "sec-05-02-piave-vecchia-und-cortellazzo",
+          "path": "chapters/05-caorle-und-lignano/sections/02-piave-vecchia-und-cortellazzo.md",
+          "title": "Piave Vecchia und Cortellazzo",
+          "source_piece_sha256": "6a8844128e30d75a015f84f06772518bcb4eed7e27de8b0a5a436a409f12b987",
+          "content_sha256": "737568ee967820239d039d2890e3156ea08314f826ab71fc3feaa15435e3975f"
+        },
+        {
+          "id": "sec-05-03-caorle",
+          "path": "chapters/05-caorle-und-lignano/sections/03-caorle.md",
+          "title": "Caorle",
+          "source_piece_sha256": "48681ad7941a4c30f77c9a15e0210e5e8387edcb1431c2863bc0a7ba8a16cb69",
+          "content_sha256": "733c771c280ec30d1bf72eefeae86d927014cbfabad5e45382fdd17f8c67b11c"
+        },
+        {
+          "id": "sec-05-04-falconera-und-baseleghe",
+          "path": "chapters/05-caorle-und-lignano/sections/04-falconera-und-baseleghe.md",
+          "title": "Falconera und Baseleghe",
+          "source_piece_sha256": "4e29ff649d26a74e8903f91ad78ae027875c267b4784d6ac9c1a2fb35a5d2775",
+          "content_sha256": "8ce4d5febd783abdac13ce87236d3f3258590fe03ed2d7419aacf37419c2b19b"
+        },
+        {
+          "id": "sec-05-05-lignano",
+          "path": "chapters/05-caorle-und-lignano/sections/05-lignano.md",
+          "title": "Lignano",
+          "source_piece_sha256": "4a304907fa1d4c443b4e7546d919fd2c07270135478387af1beb9a317b9fa2c7",
+          "content_sha256": "c3c7fc51d4aede4570afd0637c0ddcce13f41cfcce3aa0cdf453a542756dc933"
+        }
+      ]
+    }
+  ],
+  "unchanged_source_blobs": {
+    "quellen/gebietsskizze-20261204/README.md": {
+      "sha": "1c19c61d323488127b17901cb2162ee61af49dfd",
+      "source_path": "quellen/gebietsskizze-20261204/README.md"
+    },
+    "quellen/gebietsskizze-20261204/bildfreigabe.json": {
+      "sha": "105c6bb805801f82e35cf875ac09c18a78e2f35a",
+      "source_path": "quellen/gebietsskizze-20261204/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-20261204/buchdaten.json": {
+      "sha": "2334da8b950b96c74e6988e8c3fbb45e113d3542",
+      "source_path": "quellen/gebietsskizze-20261204/buchdaten.json"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.png": {
+      "sha": "e1bd379502b471eb3216831d48880d8780227561",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.png"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.svg": {
+      "sha": "2278d959fc02a0994f584feda67b4a390c6dc5b2",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-20261204/kuestenlinien.geojson": {
+      "sha": "68c784e265ed59b96d047bd5c51850d4b93840db",
+      "source_path": "quellen/gebietsskizze-20261204/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-20261204/orte.json": {
+      "sha": "385901480fde269b12c60a8f727a434b2193dfaa",
+      "source_path": "quellen/gebietsskizze-20261204/orte.json"
+    },
+    "quellen/gebietsskizze-band/README.md": {
+      "sha": "baf5c534c8e3ec663943efa8ba702e53007738ce",
+      "source_path": "quellen/gebietsskizze-band/README.md"
+    },
+    "quellen/gebietsskizze-band/bildfreigabe.json": {
+      "sha": "34b60e0e4df58a51f1d53eb220a8a9aaa126158e",
+      "source_path": "quellen/gebietsskizze-band/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-band/gebietsskizze.svg": {
+      "sha": "ff1a437b97508d979629ede1e11292aea0c1eb69",
+      "source_path": "quellen/gebietsskizze-band/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-band/kleinere-orte.overpassql": {
+      "sha": "5b276dc130a1aee4c237ae399c04a7ea59ec5cf9",
+      "source_path": "quellen/gebietsskizze-band/kleinere-orte.overpassql"
+    },
+    "quellen/gebietsskizze-band/kuestenlinien.geojson": {
+      "sha": "68c784e265ed59b96d047bd5c51850d4b93840db",
+      "source_path": "quellen/gebietsskizze-band/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-band/orte.json": {
+      "sha": "385901480fde269b12c60a8f727a434b2193dfaa",
+      "source_path": "quellen/gebietsskizze-band/orte.json"
+    },
+    "quellen/gebietsskizze-band/orte.overpassql": {
+      "sha": "e7ec1959407e3ff84fc77e5ceb2640fc9accb93e",
+      "source_path": "quellen/gebietsskizze-band/orte.overpassql"
+    },
+    "sources/sources.yml": {
+      "sha": "42a51be7d046ab52773e1fa5da67068aa760b9ff",
+      "source_path": "sources/sources.yml"
+    }
+  },
+  "approvals_inherited": false,
+  "public_show": false,
+  "notes": [
+    "Vorhandene Formulierungen und Zahlen werden nicht redaktionell überarbeitet.",
+    "Quell-Unterüberschriften werden als Ziel-Abschnittstitel geführt; verbleibende Überschriften eine Ebene angehoben.",
+    "Quellenabsätze bleiben beim letzten Abschnitt ihres bisherigen Zusammenhangs.",
+    "Alte Kapitel-/Abschnittsnummern und bandübergreifende Verweise sind vor Veröffentlichung zu überarbeiten.",
+    "Beide ersten Überblickskapitel bleiben eigene Testbände; keine stillschweigende Umwandlung in Vorworte.",
+    "Bilder behalten Quelldaten, beginnen hier jedoch als Entwurf. Keine Freigabe wurde übernommen."
+  ]
+}
