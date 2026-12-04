@@ -1,23 +1,13 @@
 # Kapitel 2 – Die Südwestküste und Es Vedrà
 
-## Kurzbeschreibung
-
-Von Punta Portes über Cap Llentrisca bis zu den Inseln vor der Westküste.
-
-## Ziel des Kapitels
-
-Die Südwestküste und Es Vedrà so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `revision` |
+| 2.1 | Von ses Portes bis Llentrisca | `revision` |
+| 2.2 | Es Vedrà und die westlichen Inseln | `revision` |
+| 2.3 | Cala Vadella und die Küstenbuchten | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

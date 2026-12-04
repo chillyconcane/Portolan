@@ -1,1 +1,85 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:36:33+00:00'
+  by: chillyconcane
+  commit: 27040822726c1ed61d54e086db5efeb2bce94f47
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-01-02-dado-malvi-und-die-suedliche-hafenumgebung
+  action: granted
+  at: '2026-12-04T21:36:33+00:00'
+  by: chillyconcane
+  commit: 27040822726c1ed61d54e086db5efeb2bce94f47
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-01-03-hafenbetrieb-datierter-quellenstand
+  action: granted
+  at: '2026-12-04T21:36:33+00:00'
+  by: chillyconcane
+  commit: 27040822726c1ed61d54e086db5efeb2bce94f47
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:36:33+00:00'
+  by: chillyconcane
+  commit: 27040822726c1ed61d54e086db5efeb2bce94f47
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-02-es-vedra-und-die-westlichen-inseln
+  action: granted
+  at: '2026-12-04T21:36:33+00:00'
+  by: chillyconcane
+  commit: 27040822726c1ed61d54e086db5efeb2bce94f47
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-03-cala-vadella-und-die-kuestenbuchten
+  action: granted
+  at: '2026-12-04T21:36:33+00:00'
+  by: chillyconcane
+  commit: 27040822726c1ed61d54e086db5efeb2bce94f47
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:36:33+00:00'
+  by: chillyconcane
+  commit: 27040822726c1ed61d54e086db5efeb2bce94f47
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-02-ankern-und-aeussere-bucht
+  action: granted
+  at: '2026-12-04T21:36:33+00:00'
+  by: chillyconcane
+  commit: 27040822726c1ed61d54e086db5efeb2bce94f47
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:36:33+00:00'
+  by: chillyconcane
+  commit: 27040822726c1ed61d54e086db5efeb2bce94f47
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-04-02-punta-de-la-creu-bis-moscarter
+  action: granted
+  at: '2026-12-04T21:36:33+00:00'
+  by: chillyconcane
+  commit: 27040822726c1ed61d54e086db5efeb2bce94f47
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-05-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:36:33+00:00'
+  by: chillyconcane
+  commit: 27040822726c1ed61d54e086db5efeb2bce94f47
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-05-02-santa-eularia-und-der-weg-nach-eivissa
+  action: granted
+  at: '2026-12-04T21:36:33+00:00'
+  by: chillyconcane
+  commit: 27040822726c1ed61d54e086db5efeb2bce94f47
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'

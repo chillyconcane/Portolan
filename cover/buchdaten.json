@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-balearen-ibiza",
+  "source_commit": "27040822726c1ed61d54e086db5efeb2bce94f47",
+  "title": "Ibiza",
+  "title_short": "Ibiza",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
