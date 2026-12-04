@@ -1,0 +1,54 @@
+{
+  "bbox": [
+    23.15,
+    39.82,
+    24.5,
+    40.65
+  ],
+  "places": [
+    {
+      "label": "Potidea",
+      "lat": 40.2,
+      "lon": 23.316666666666666,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "17.4, S.257"
+    },
+    {
+      "label": "Paliouri",
+      "lat": 39.916666666666664,
+      "lon": 23.75,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "17.3, S.257"
+    },
+    {
+      "label": "Porto Koufo",
+      "lat": 39.96666666666667,
+      "lon": 23.916666666666668,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "17.9, S.260"
+    },
+    {
+      "label": "Diaporos",
+      "lat": 40.21666666666667,
+      "lon": 23.783333333333335,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "17.11, S.260"
+    },
+    {
+      "label": "Ammouliani",
+      "lat": 40.333333333333336,
+      "lon": 23.9,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "17.11, S.260"
+    },
+    {
+      "label": "Ierissos-Golf",
+      "lat": 40.46666666666667,
+      "lon": 23.933333333333334,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "17.13, S.261"
+    }
+  ],
+  "labels": [],
+  "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+}

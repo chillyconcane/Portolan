@@ -1,0 +1,158 @@
+{
+  "branch": "buch/revier-nordaegaeis-chalkidiki",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.17.3–17.4,17.7–17.14; gedruckte S.257–261, PDF-S.244–248.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-kanal-von-potidea-und-kap-paliouri",
+      "sections": [
+        {
+          "title": "Potidea-Kanal und Kassandra",
+          "manuscript": "Der Potidea-Kanal durchschneidet den Isthmus am Nordende Kassandras. Die NGA nennt 35 m geringste Oberflächenbreite, 2,7 m Baggertiefe und eine Brücke mit 18 m lichter Höhe am Ostende; Versandung ist ausdrücklich vermerkt. Die Passage wird von Fischereifahrzeugen genutzt. Kassandra endet südöstlich am niedrigen Kap Paliouri, dem ein gefährlicher Felsen vorliegt. Ankerplätze an der Halbinsel sind nicht mit der engen Kanaldurchfahrt gleichzusetzen. [@src-nga-pub132-2020-stand2024, Abschn. 17.3–17.4, S. 257]"
+        },
+        {
+          "title": "Äußerer Golf und Kaps",
+          "manuscript": "Der Toronäische Golf zwischen Kassandra und Sithonia ist meist zu tief zum Ankern; nutzbare Räume liegen eher am Kopf. Das felsengesäumte Kap Soulina vor Afitos, Nea Fokea mit Turm und Schulgebäude sowie das flache nördliche Golfende bilden räumliche Orientierungspunkte. Südlich liegen die Kapräume Paliouri und Kassandra; die NGA nennt bei Nordwest bis Nordostwind östlich bis südöstlich des Kassandra-Feuers 24 m feinen Sand und Muscheln. [@src-nga-pub132-2020-stand2024, Abschn. 17.3,17.8, S. 257,260]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-neos-marmaras-und-toroni",
+      "sections": [
+        {
+          "title": "Neos Marmaras und Porto Carras",
+          "manuscript": "Neos Marmaras liegt an Sithonias Westseite; die NGA beschreibt einen kleinen Pier und eine Ankerreede südwestlich des Orts. Porto Carras südlich davon ist als Yachtbecken genannt, mit einem auffälligen Hotel an der Nordeinfahrt. Eine selbständige aktuelle Marinatiefen- oder Ausstattungsangabe enthält der Abschnitt nicht. Südlich im Vorfeld liegen Kelifos mit flachem Randsaum und die Gruppe Spalathronisia. [@src-nga-pub132-2020-stand2024, Abschn. 17.9, S. 260]"
+        },
+        {
+          "title": "Toroni und die westlichen Außengefahren",
+          "manuscript": "Toronis kleiner Einschnitt liegt östlich des Kaps Papadia und bietet nach der NGA kleinen Fahrzeugen mit Ortskenntnis Ankerraum. Ein kleines befeuertes Inselchen steht unmittelbar vor dem Kap. Weiter nördlich am Kap Kastro reicht eine Bank rund 1,2 sm nach Südsüdwesten; an deren äußerem Ende liegt eine flache felsige Stelle, die weiten Abstand erfordert. Die großen Tiefen der Golfmitte dürfen daher nicht auf die Küstenpassagen übertragen werden. [@src-nga-pub132-2020-stand2024, Abschn. 17.9, S. 260]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-porto-koufo",
+      "sections": [
+        {
+          "title": "Porto Koufo als Naturhafen",
+          "manuscript": "Porto Koufo liegt nahe dem südlichen Eingang des Toronäischen Golfs. Hohe, markante Ufer begrenzen die Einfahrt; der Ort Koufos liegt an der Nordostseite des inneren Beckens. Die NGA bezeichnet die kleine Bucht als gegen alle Windrichtungen geschützt und nennt vor allem Fischereiverkehr. Sie liefert in diesem Abschnitt jedoch weder einen vollständigen Tiefenplan noch präzise Ankerstellen. Die Aussage zum natürlichen Schutz ist deshalb von heutigen Liegeflächen und inneren Hindernissen zu trennen. [@src-nga-pub132-2020-stand2024, Abschn. 17.9, S. 260]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-diaporos-und-die-ostkueste-sithonias",
+      "sections": [
+        {
+          "title": "Diaporos und die nördlichen Buchten",
+          "manuscript": "Diaporos liegt als größere bewaldete Insel dicht vor Sithonias Ostküste, umgeben von weiteren Inselchen und Felsen. Mesopanagia südöstlich davon bietet nach der NGA ortskundigen kleinen Fahrzeugen Ankerraum auf 7–16 m. Dimitri nordwestlich der Insel wird zwischen zwei kleinen Inselchen erreicht und dient ebenfalls als Schutzraum mit Ortskenntnis. Die Quelle beschreibt einzelne geschützte Einschnitte, keine durchgehend freie Durchfahrt zwischen allen Inseln. [@src-nga-pub132-2020-stand2024, Abschn. 17.11, S. 260]"
+        },
+        {
+          "title": "Sykia und Adolo",
+          "manuscript": "Am südöstlichen Sithonia reicht gefährliches Felsriff bis 1,5 sm südöstlich vom Kap Adolo. Die Sykia-Bucht zwischen Adolo und dem ebenfalls von Inselchen und Felsen begleiteten Kap Sykia bietet Schutz für kleinere Fahrzeuge. Im tiefen Fahrwasser nennt die NGA rund 0,6 sm Breite, in der Bucht 30 m und zum Kopf 9–18 m. Den günstigeren kleinen Ankerraum legt sie in die Südwestecke. Zwei Windmühlen am Strand sind als Landmarken genannt. [@src-nga-pub132-2020-stand2024, Abschn. 17.10, S. 260]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-athos-dafni-und-ammouliani",
+      "sections": [
+        {
+          "title": "Athos und Dafni",
+          "manuscript": "Der 2.033 m hohe Athos steht als isolierter weißer Kalkkegel nahe dem südöstlichen Halbinselende. Schwere Fallböen treten entlang der südöstlichen Küste auf. Dafni an der südwestlichen Küstenseite besitzt einen kleinen Pier und dient der Anlandung von Besuchern der Klostergemeinschaft. Die NGA schildert damit die Funktion des Hafens, ohne allgemeine Besuchs-, Anlande- oder Aufenthaltsrechte zu begründen. [@src-nga-pub132-2020-stand2024, Abschn. 17.10–17.11, S. 260]"
+        },
+        {
+          "title": "Ammouliani und Provlakas",
+          "manuscript": "Ammouliani liegt im nordöstlichen Singitischen Golf. Zwischen ihrem Südostende und dem Festland stehen kleinere Inseln und Felsen. Provlakas erstreckt sich zwischen der Nordseite der Insel und dem Isthmus der Athos-Halbinsel; für größere Fahrzeuge nennt die NGA Ankertiefen über 40 m. Kabel queren die Bucht von Ammoulianis Nordseite. Auf der äußeren Nordostküste des Athos liegen die Stiliaria-Inseln vor Kap Arapis; der enge Weg zum Kap ist unrein. [@src-nga-pub132-2020-stand2024, Abschn. 17.11–17.12, S. 260–261]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-06-ierissos-und-stratoni",
+      "sections": [
+        {
+          "title": "Ierissos und Plati",
+          "manuscript": "Der tiefe Golf von Ierissos öffnet sich zwischen den Stiliaria-Inseln und Kap Elefthera. Ierissos liegt im Südwestteil und besitzt einen Kleinfahrzeughafen. Rund 0,4 sm vor dem Ort nennt die NGA 27 m Sand als gute Reede. Plati unmittelbar im südöstlichen Zugang bietet Schutz auf 5–16 m, doch der gemischte Grund aus Schlick, Sand, Muscheln und Steinen hält laut Vorlage schlecht. Schutz vor See und Ankerhalt fallen dort nicht zusammen. [@src-nga-pub132-2020-stand2024, Abschn. 17.13, S. 261]"
+        },
+        {
+          "title": "Stratoni und Erzverladung",
+          "manuscript": "Stratoni liegt im Nordwesten des Golfs vor einem Erzterminal. Förderanlage, Öfen und zahlreiche Häuser kennzeichnen den Ort. Ein T-Pier besitzt im Quellenstand eine nutzbare Tiefgangsgrenze von 4,6 m; größere Fahrzeuge liegen an einem gesonderten Ladegestell mit Festmachetonnen. Im Vorfeld liegt ein versunkener Damm mit 14 m Wasser darüber. Die Industrieanlagen sind kein frei nutzbarer Yachthafen; die NGA beschreibt gesonderte Lotsen- und Festmacheverfahren. [@src-nga-pub132-2020-stand2024, Abschn. 17.14, S. 261]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-hnhs-ntm-20261204",
+      "type": "webpage",
+      "title": "Notices to Mariners",
+      "author": [
+        {
+          "literal": "Hellenic Navy Hydrographic Service"
+        }
+      ],
+      "URL": "https://hnhs.gr/en/online-services/notices-to-mariners/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "map": {
+    "bbox": [
+      23.15,
+      39.82,
+      24.5,
+      40.65
+    ],
+    "places": [
+      {
+        "label": "Potidea",
+        "lat": 40.2,
+        "lon": 23.316666666666666,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "17.4, S.257"
+      },
+      {
+        "label": "Paliouri",
+        "lat": 39.916666666666664,
+        "lon": 23.75,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "17.3, S.257"
+      },
+      {
+        "label": "Porto Koufo",
+        "lat": 39.96666666666667,
+        "lon": 23.916666666666668,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "17.9, S.260"
+      },
+      {
+        "label": "Diaporos",
+        "lat": 40.21666666666667,
+        "lon": 23.783333333333335,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "17.11, S.260"
+      },
+      {
+        "label": "Ammouliani",
+        "lat": 40.333333333333336,
+        "lon": 23.9,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "17.11, S.260"
+      },
+      {
+        "label": "Ierissos-Golf",
+        "lat": 40.46666666666667,
+        "lon": 23.933333333333334,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "17.13, S.261"
+      }
+    ],
+    "labels": [],
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+  },
+  "cover_back": "Chalkidikis drei Halbinseln Kassandra, Sithonia und Athos trennen große, tief eingeschnittene Golfräume. Der Potidea-Kanal verbindet den Thermaischen mit dem Toronäischen Golf. Neos Marmaras und Porto Koufo liegen westlich Sithonias, Diaporos östlich, Ammouliani und Ierissos weiter nördlich am Athos-Isthmus und seinem Vorfeld.\n\nBewaldete Gebirge, kahle Kaps und zahlreiche vorgelagerte Inselchen prägen die Halbinseln. Porto Koufo besitzt hohe Einfahrtsufer und einen geschützten Innenraum. Diaporos liegt in einem Feld kleiner Inseln und Felsen. Athos überragt die östliche Halbinsel mit seinem weithin erkennbaren weißen Kalkkegel.\n\nTiefe Golfmitten und enge Küstenpassagen stellen unterschiedliche Anforderungen. Potideas geringe Tiefe und Versandung begrenzen die Kanalnutzung. Fallböen treffen die Athos-Küste und einzelne Sithonia-Buchten; guter natürlicher Schutz bedeutet nicht überall guten Ankerhalt oder frei zugängliche Liegeflächen vor Klöstern und Industrieanlagen."
+}

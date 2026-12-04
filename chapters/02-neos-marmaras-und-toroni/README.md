@@ -1,23 +1,12 @@
 # Kapitel 2 – Neos Marmaras und Toroni
 
-## Kurzbeschreibung
-
-Die Westküste Sithonias am Golf von Kassandra.
-
-## Ziel des Kapitels
-
-Neos Marmaras und Toroni so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `revision` |
+| 2.1 | Neos Marmaras und Porto Carras | `revision` |
+| 2.2 | Toroni und die westlichen Außengefahren | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

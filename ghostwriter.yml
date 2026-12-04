@@ -85,23 +85,29 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Potidea-Kanal und Kassandra
       path: chapters/01-kanal-von-potidea-und-kap-paliouri/sections/01-ueberblick.md
+    - id: sec-01-02-aeusserer-golf-und-kaps
+      title: Äußerer Golf und Kaps
+      path: chapters/01-kanal-von-potidea-und-kap-paliouri/sections/02-aeusserer-golf-und-kaps.md
   - id: ch-02-neos-marmaras-und-toroni
     title: Neos Marmaras und Toroni
     path: chapters/02-neos-marmaras-und-toroni
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Neos Marmaras und Porto Carras
       path: chapters/02-neos-marmaras-und-toroni/sections/01-ueberblick.md
+    - id: sec-02-02-toroni-und-die-westlichen-aussengefahren
+      title: Toroni und die westlichen Außengefahren
+      path: chapters/02-neos-marmaras-und-toroni/sections/02-toroni-und-die-westlichen-aussengefahren.md
   - id: ch-03-porto-koufo
     title: Porto Koufo
     path: chapters/03-porto-koufo
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Porto Koufo als Naturhafen
       path: chapters/03-porto-koufo/sections/01-ueberblick.md
   - id: ch-04-diaporos-und-die-ostkueste-sithonias
     title: Diaporos und die Ostküste Sithonias
@@ -109,27 +115,40 @@ structure:
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Diaporos und die nördlichen Buchten
       path: chapters/04-diaporos-und-die-ostkueste-sithonias/sections/01-ueberblick.md
+    - id: sec-04-02-sykia-und-adolo
+      title: Sykia und Adolo
+      path: chapters/04-diaporos-und-die-ostkueste-sithonias/sections/02-sykia-und-adolo.md
   - id: ch-05-athos-dafni-und-ammouliani
     title: 'Athos: Dafni und Ammouliani'
     path: chapters/05-athos-dafni-und-ammouliani
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Athos und Dafni
       path: chapters/05-athos-dafni-und-ammouliani/sections/01-ueberblick.md
+    - id: sec-05-02-ammouliani-und-provlakas
+      title: Ammouliani und Provlakas
+      path: chapters/05-athos-dafni-und-ammouliani/sections/02-ammouliani-und-provlakas.md
   - id: ch-06-ierissos-und-stratoni
     title: Ierissos und Stratoni
     path: chapters/06-ierissos-und-stratoni
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
-      title: Überblick
+      title: Ierissos und Plati
       path: chapters/06-ierissos-und-stratoni/sections/01-ueberblick.md
+    - id: sec-06-02-stratoni-und-erzverladung
+      title: Stratoni und Erzverladung
+      path: chapters/06-ierissos-und-stratoni/sections/02-stratoni-und-erzverladung.md
 sources:
   enabled: true
   bibliography:
     title: Für die Recherche verwendete Quellen
 public:
   show: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

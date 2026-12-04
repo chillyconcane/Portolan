@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-nordaegaeis-chalkidiki",
+  "source_commit": "75f28ee705267367bc0bd6db3aca9c663f2f16bc",
+  "title": "Chalkidiki",
+  "title_short": "Chalkidiki",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
