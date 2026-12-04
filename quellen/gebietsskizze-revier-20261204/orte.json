@@ -1,0 +1,175 @@
+{
+  "license": "ODbL-1.0",
+  "places": [
+    {
+      "label": "Vieste",
+      "osm": {
+        "type": "node",
+        "id": 68529247,
+        "lat": 41.8827595,
+        "lon": 16.1791791,
+        "tags": {
+          "ele": "43",
+          "gfoss_id": "6156",
+          "name": "Vieste",
+          "place": "town",
+          "population": "13234",
+          "population:date": "2025-12-31",
+          "source": "geodati.gfoss.it",
+          "source:population": "wikipedia",
+          "website": "https://www.comune.vieste.fg.it/",
+          "wikidata": "Q51967",
+          "wikipedia": "it:Vieste"
+        }
+      },
+      "source": "Overpass, Datenstand 2026-12-03; Ursprungsknoten und Tags erhalten (bestehende Abrufe 12:31:48/12:34:51 UTC)"
+    },
+    {
+      "label": "Termoli",
+      "osm": {
+        "type": "node",
+        "id": 687333685,
+        "lat": 41.9983273,
+        "lon": 14.9939366,
+        "tags": {
+          "ele": "15",
+          "gfoss_id": "6090",
+          "name": "Termoli",
+          "name:uk": "Термолі",
+          "place": "town",
+          "population": "31754",
+          "population:date": "2025-12-31",
+          "source": "geodati.gfoss.it",
+          "source:population": "wikipedia",
+          "website": "https://www.comune.termoli.cb.it/",
+          "wikidata": "Q118642",
+          "wikipedia": "it:Termoli"
+        }
+      },
+      "source": "Overpass, Datenstand 2026-12-03; Ursprungsknoten und Tags erhalten (bestehende Abrufe 12:31:48/12:34:51 UTC)"
+    },
+    {
+      "label": "Pescara",
+      "osm": {
+        "type": "node",
+        "id": 1778115456,
+        "lat": 42.469613,
+        "lon": 14.2059269,
+        "tags": {
+          "admin_level": "8",
+          "capital": "6",
+          "contact:facebook": "https://www.facebook.com/comunedipescara/",
+          "contact:instagram": "https://www.instagram.com/comunepescara/",
+          "contact:youtube": "https://www.youtube.com/channel/UCY3SM7iISEafkDUSzYuaRhQ",
+          "gfoss_id": "5890",
+          "name": "Pescara",
+          "name:ar": "بسكارا",
+          "name:el": "Πεσκάρα",
+          "name:en": "Pescara",
+          "name:eo": "Peskaro",
+          "name:ko": "페스카라",
+          "name:ml": "പെസ്കാറ",
+          "name:ru": "Пескара",
+          "name:uk": "Пескара",
+          "name:zh": "佩斯卡拉",
+          "name:zh-Hant": "佩斯卡拉",
+          "place": "city",
+          "population": "116286",
+          "source": "geodati.gfoss.it",
+          "website": "https://www.comune.pescara.it/",
+          "wikidata": "Q2704",
+          "wikimedia_commons": "Category:Pescara",
+          "wikipedia": "it:Pescara"
+        }
+      },
+      "source": "Overpass, Datenstand 2026-12-03; Ursprungsknoten und Tags erhalten (bestehende Abrufe 12:31:48/12:34:51 UTC)"
+    },
+    {
+      "label": "Ancona",
+      "osm": {
+        "type": "node",
+        "id": 70978800,
+        "lat": 43.6170137,
+        "lon": 13.5170982,
+        "tags": {
+          "capital": "4",
+          "gfoss_id": "4229",
+          "name": "Ancona",
+          "name:ar": "أنكونا",
+          "name:az": "Ankona",
+          "name:de": "Ancona",
+          "name:el": "Ανκόνα",
+          "name:en": "Ancona",
+          "name:fa": "آنکونا",
+          "name:fr": "Ancône",
+          "name:fur": "Ancone",
+          "name:he": "אנקונה",
+          "name:hr": "Ancona",
+          "name:it": "Ancona",
+          "name:ko": "안코나",
+          "name:lmo": "Ancona",
+          "name:lt": "Ankona",
+          "name:ml": "അങ്കോണ",
+          "name:nap": "Ancona",
+          "name:pl": "Ankona",
+          "name:ru": "Анкона",
+          "name:sl": "Ancona",
+          "name:sq": "Ankona",
+          "name:sr": "Анкона",
+          "name:uk": "Анкона",
+          "name:zh": "安科纳",
+          "name:zh-Hant": "安科納",
+          "old_name:hr": "Jakin",
+          "old_name:sl": "Jakin",
+          "place": "city",
+          "population": "99469",
+          "population:date": "2025-01-01",
+          "source": "geodati.gfoss.it",
+          "source:population": "https://demo.istat.it/app/?i=POS&l=it",
+          "wikidata": "Q3415",
+          "wikipedia": "it:Ancona"
+        }
+      },
+      "source": "Overpass, Datenstand 2026-12-03; Ursprungsknoten und Tags erhalten (bestehende Abrufe 12:31:48/12:34:51 UTC)"
+    },
+    {
+      "label": "Ravenna",
+      "osm": {
+        "type": "node",
+        "id": 69300015,
+        "lat": 44.4161414,
+        "lon": 12.2017617,
+        "tags": {
+          "capital": "6",
+          "gfoss_id": "4126",
+          "name": "Ravenna",
+          "name:ar": "ربنة",
+          "name:be": "Равена",
+          "name:el": "Ραβέννα",
+          "name:en": "Ravenna",
+          "name:es": "Rávena",
+          "name:fr": "Ravenne",
+          "name:he": "רוונה",
+          "name:it": "Ravenna",
+          "name:kn": "ರವೆನ್ನಾ",
+          "name:ko": "라벤나",
+          "name:ml": "രാവെന്ന",
+          "name:oc": "Ravena",
+          "name:pl": "Rawenna",
+          "name:rgn": "Ravêna",
+          "name:ru": "Равенна",
+          "name:uk": "Равенна",
+          "name:zh": "拉文納",
+          "old_name:de": "Raben",
+          "old_name:lat": "Ravenna",
+          "place": "city",
+          "population": "38088",
+          "source": "geodati.gfoss.it",
+          "wikidata": "Q13364",
+          "wikipedia": "it:Ravenna"
+        }
+      },
+      "source": "Overpass, Datenstand 2026-12-03; Ursprungsknoten und Tags erhalten (bestehende Abrufe 12:31:48/12:34:51 UTC)"
+    }
+  ]
+}

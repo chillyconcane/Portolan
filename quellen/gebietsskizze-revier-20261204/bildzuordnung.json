@@ -1,0 +1,23 @@
+{
+  "key": "test-vom-gargano-bis-zum-po-delta",
+  "branch": "buch/test-vom-gargano-bis-zum-po-delta",
+  "title": "Vom Gargano bis zum Po-Delta",
+  "bbox": [
+    11.9,
+    41.5,
+    16.4,
+    44.95
+  ],
+  "places": [
+    "Vieste",
+    "Termoli",
+    "Pescara",
+    "Ancona",
+    "Ravenna"
+  ],
+  "png_sha256": "9c2bce33c0dff6252da3b8cab3a43f324f95e598719995a0e1a59f88f58a8ebf",
+  "status": "stored",
+  "path": "/home/oe6pld/Dokumente/ChatGPT/Portolan/test-skizzen-20261204/books/test-vom-gargano-bis-zum-po-delta",
+  "image_id": "ref-img-gebietsskizze-vom-gargano-bis-zum-po-delta",
+  "image_file": "reference-images/ref-img-gebietsskizze-vom-gargano-bis-zum-po-delta.png"
+}
