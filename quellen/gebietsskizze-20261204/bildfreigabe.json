@@ -1,0 +1,31 @@
+{
+  "book_branch": "buch/korsika",
+  "reviewed_book_commit": "dc22604cd7acfad51f5b7fd96c98300f8122b31c",
+  "approved_at": "2026-12-04T00:29:38+01:00",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170382239
+  },
+  "confirmation": "Alle 42 als Buchbilder freigeben – ausdrückliche Antwort im Chat am 04.12.2026 auf die vorgelegte vollständige Medienübersicht. Keine Druckfreigabe.",
+  "images": [
+    {
+      "id": "ref-img-gebietsskizze-korsika-skizzenstil-2026-12-04",
+      "file": "reference-images/ref-img-gebietsskizze-korsika-skizzenstil-2026-12-04.png",
+      "sha256": "af0ceed067fe0a3068001075457cc89602607ec03ae7105cf62b3591158fdea0"
+    },
+    {
+      "id": "ref-img-cover-korsika-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-korsika-portolan-2026-12-04.png",
+      "sha256": "7d317274268ffffc3a98b43278db7a674c68f0f2e40d311716ebad9d377074ff"
+    }
+  ],
+  "cover_components": {
+    "front.png": "7d317274268ffffc3a98b43278db7a674c68f0f2e40d311716ebad9d377074ff",
+    "back.png": "1a06d68e7995997d23b934d53410ae04a3ae0b5d5347fa0c25dd9ce6ab9adb6f",
+    "spine.png": "abaa5cccfbd7bbd9a595736db1bacfdd56c2cf219d3e87c658bfa1f7db554ba7",
+    "umschlag-vorschau.png": "b3826948469d4a536de0a4f4140e053414ea96b28424d2d10ac383611abea58a"
+  },
+  "print_ready": false
+}

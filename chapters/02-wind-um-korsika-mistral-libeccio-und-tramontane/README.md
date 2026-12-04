@@ -1,0 +1,28 @@
+# Kapitel 2 – Wind um Korsika: Mistral, Libeccio und Tramontane
+
+## Kurzbeschreibung
+
+Mistral und Westwind an der Westküste, Libeccio, Düseneffekte an Cap Corse und in der Straße von Bonifacio, Fallböen unter hohen Küsten, Gewitter.
+
+## Ziel des Kapitels
+
+Wind um Korsika: Mistral, Libeccio und Tramontane so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+
+## Abschnitte
+
+| Nummer | Abschnitt | Status |
+|---|---|---|
+| 2.1 | Überblick | `revision` |
+| 2.2 | Libeccio | `revision` |
+| 2.3 | Mistral und Tramontane | `revision` |
+| 2.4 | Wind bei Ajaccio | `revision` |
+| 2.5 | Wind in der Straße von Bonifacio | `revision` |
+| 2.6 | Nebel als Vorbote | `revision` |
+
+## Kapitelstatus
+
+`in_progress`
+
+## Kapitelzusammenführung
+
+Aus dem Quellabschnitt extrahierter Strukturversuch.
