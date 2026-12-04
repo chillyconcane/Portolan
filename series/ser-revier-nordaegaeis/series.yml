@@ -1,0 +1,17 @@
+id: ser-revier-nordaegaeis
+title: Nordägäis
+kind: standalone
+description: Zusätzliche Revierbände aus den Kapiteln von Nordägäis. Originalband
+  buch/nordaegaeis bleibt unverändert.
+volumes:
+- buch/revier-nordaegaeis-grundlagen
+- buch/revier-nordaegaeis-ostkueste-euboeas-und-skyros
+- buch/revier-nordaegaeis-noerdliche-sporaden
+- buch/revier-nordaegaeis-pagasitischer-golf
+- buch/revier-nordaegaeis-thermaischer-golf-und-thessaloniki
+- buch/revier-nordaegaeis-chalkidiki
+- buch/revier-nordaegaeis-thrakische-kueste-und-thasos
+- buch/revier-nordaegaeis-samothraki-limnos-und-agios-efstratios
+- buch/revier-nordaegaeis-lesbos
+- buch/revier-nordaegaeis-chios-oinousses-und-psara
+- buch/revier-nordaegaeis-samos-ikaria-und-fourni
