@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    34.05,
+    31.2,
+    35.2,
+    33.2
+  ],
+  "places": [
+    {
+      "label": "Tall Rafah",
+      "lat": 31.316666666666666,
+      "lon": 34.21666666666667,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "3.2, S. 47"
+    },
+    {
+      "label": "Aschkelon-Terminal",
+      "lat": 31.666666666666668,
+      "lon": 34.5,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "3.3, S. 47"
+    },
+    {
+      "label": "Aschdod",
+      "lat": 31.816666666666666,
+      "lon": 34.65,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "3.4, S. 49"
+    },
+    {
+      "label": "Tel Aviv–Jaffa",
+      "lat": 32.06666666666667,
+      "lon": 34.766666666666666,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "3.6, S. 50"
+    },
+    {
+      "label": "Rosch haNikra",
+      "lat": 33.1,
+      "lon": 35.1,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "3.11, S. 54"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Tall Rafah",
+      "lat": 31.316666666666666,
+      "lon": 34.21666666666667,
+      "source": "src-nga-pub132-2020-stand2024"
+    },
+    {
+      "label": "Aschkelon-Terminal",
+      "lat": 31.666666666666668,
+      "lon": 34.5,
+      "source": "src-nga-pub132-2020-stand2024"
+    },
+    {
+      "label": "Aschdod",
+      "lat": 31.816666666666666,
+      "lon": 34.65,
+      "source": "src-nga-pub132-2020-stand2024"
+    },
+    {
+      "label": "Tel Aviv–Jaffa",
+      "lat": 32.06666666666667,
+      "lon": 34.766666666666666,
+      "source": "src-nga-pub132-2020-stand2024"
+    },
+    {
+      "label": "Rosch haNikra",
+      "lat": 33.1,
+      "lon": 35.1,
+      "source": "src-nga-pub132-2020-stand2024"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}

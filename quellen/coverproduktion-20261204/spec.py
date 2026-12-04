@@ -1,0 +1,1 @@
+SPECS={'revier-aegypten-und-levante-israel-und-die-kueste-vor-gaza': ([34.05, 31.2, 35.2, 33.2], [('Tall Rafah', 31.316666666666666, 34.21666666666667), ('Aschkelon-Terminal', 31.666666666666668, 34.5), ('Aschdod', 31.816666666666666, 34.65), ('Tel Aviv–Jaffa', 32.06666666666667, 34.766666666666666), ('Rosch haNikra', 33.1, 35.1)])}
