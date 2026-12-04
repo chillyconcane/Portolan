@@ -1,0 +1,1 @@
+SPECS={'revier-marokko-und-algerien-grundlagen': ((-6.3, 34.8, 8.9, 37.8), [('Tanger', 35.77, -5.8), ('Al Hoceïma', 35.25, -3.93), ('Oran', 35.7, -0.64), ('Alger', 36.75, 3.06), ('Annaba', 36.9, 7.76)])}
