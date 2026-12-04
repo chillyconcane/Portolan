@@ -350,9 +350,9 @@ entries:
   commit: 30094a205bc019411ec4dc37b7f3fb5a46442fdf
   note: content_sha256=dfbc00c7aa286076cf747266fc41a7c989f8b918fbc1f5d1f944552918ebcddf
 - kind: image
-  id: ref-img-cover-sueddalmatien-portolan-20261204
+  id: img-cover-20261204
   action: granted
   at: '2026-12-04T21:05:59.373573+00:00'
   by: ploeffler
   commit: aa155b50892b9b05cebfbf0a0065ee69011d3d51
-  note: 'Ausdrückliche Bildfreigabe im Chat: bilder freigeben und übernehmen. Vollständiger Umschlag; keine Druckfreigabe.'
+  note: 'Ausdrückliche Bildfreigabe im Chat: bilder freigeben und übernehmen. Vollständiger Umschlag; keine Druckfreigabe. Referenzbild-ID: ref-img-cover-sueddalmatien-portolan-20261204'
