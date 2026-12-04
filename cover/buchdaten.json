@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-nordaegaeis-thrakische-kueste-und-thasos",
+  "source_commit": "9bacf7e97d4209c7702e0681dab672d128cfd91a",
+  "title": "Thrakische Küste und Thasos",
+  "title_short": "Thrakische Küste und Thasos",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

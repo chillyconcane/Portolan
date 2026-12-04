@@ -1,23 +1,12 @@
 # Kapitel 4 – Thasos
 
-## Kurzbeschreibung
-
-Der Hafen von Thasos-Stadt, die Thasos-Straße und Prinos.
-
-## Ziel des Kapitels
-
-Thasos so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Überblick | `revision` |
+| 4.1 | Thasos-Stadt und Nordküste | `revision` |
+| 4.2 | Limenaria und Prinos | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

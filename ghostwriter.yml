@@ -85,39 +85,51 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Strymonischer Golf
       path: chapters/01-strymonischer-golf/sections/01-ueberblick.md
+    - id: sec-01-02-kavanas-stavros-und-strymon
+      title: Kavanas, Stavros und Strymon
+      path: chapters/01-strymonischer-golf/sections/02-kavanas-stavros-und-strymon.md
   - id: ch-02-kavala
     title: Kavala
     path: chapters/02-kavala
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: 'Kavala: Hafen und Landmarken'
       path: chapters/02-kavala/sections/01-ueberblick.md
+    - id: sec-02-02-wetter-und-vorgelagerte-anlagen
+      title: Wetter und vorgelagerte Anlagen
+      path: chapters/02-kavala/sections/02-wetter-und-vorgelagerte-anlagen.md
   - id: ch-03-keramoti
     title: Keramoti
     path: chapters/03-keramoti
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Keramoti und Thasos-Straße
       path: chapters/03-keramoti/sections/01-ueberblick.md
+    - id: sec-03-02-nestos-und-kuestenbaenke
+      title: Nestos und Küstenbänke
+      path: chapters/03-keramoti/sections/02-nestos-und-kuestenbaenke.md
   - id: ch-04-thasos
     title: Thasos
     path: chapters/04-thasos
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Thasos-Stadt und Nordküste
       path: chapters/04-thasos/sections/01-ueberblick.md
+    - id: sec-04-02-limenaria-und-prinos
+      title: Limenaria und Prinos
+      path: chapters/04-thasos/sections/02-limenaria-und-prinos.md
   - id: ch-05-porto-lagos-und-fanari
     title: Porto Lagos und Fanari
     path: chapters/05-porto-lagos-und-fanari
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Porto Lagos und Fanari
       path: chapters/05-porto-lagos-und-fanari/sections/01-ueberblick.md
   - id: ch-06-alexandroupolis
     title: Alexandroupolis
@@ -125,11 +137,18 @@ structure:
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
-      title: Überblick
+      title: 'Alexandroupolis: Hafen vor flacher Küste'
       path: chapters/06-alexandroupolis/sections/01-ueberblick.md
+    - id: sec-06-02-reede-und-unsichere-wetterlagen
+      title: Reede und unsichere Wetterlagen
+      path: chapters/06-alexandroupolis/sections/02-reede-und-unsichere-wetterlagen.md
 sources:
   enabled: true
   bibliography:
     title: Für die Recherche verwendete Quellen
 public:
   show: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
