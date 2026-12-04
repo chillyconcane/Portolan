@@ -1,0 +1,44 @@
+---
+id: sec-02-03-zupski-zaljev
+number: '2.3'
+title: Župski zaljev
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 2.3 Župski zaljev
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Župski zaliv, Cavtat als Ausklarierungshafen, Molunat.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Der Župski zaljev (42°36'N, 18°12'E) öffnet sich zwischen Rt Sustjepan und Rt Pelegrin, 2,5 sm NW. Seine Ost- und Südostufer sind von Bergen begleitet; am Nordufer mündet ein Fluss durch ein Tal. Die Malaštica, 628 m, 1 sm nördlich der Bucht, hat einen spitzen Gipfel und ist von See aus gut zu sehen; an der Nordwestseite der Bucht steht eine auffällige Kirche.
+
+- Ankern etwa 0,5 sm vor dem Ostufer auf 28 bis 37 m, Schlick, geschützt gegen S- und SO-Wind. NW- und SW-Wind treiben manchmal schwere See hinein.
+- Otok Supetar, 8 m hoch, mit auffälligem Gebäude, liegt 0,7 sm NNW von Rt Sustjepan; der Überwasserfelsen Hrid Superka liegt etwa 0,3 sm SO davon auf einem Felsgrund.
+
+Entlang der Küste zwischen Rt Oštro und Hridi Grebeni liegt ein Seekabel.
+
+**Für Yachten:** Cavtat ist in der Saison Einklarierungshafen mit Zoll und der letzte Hafen vor der Grenze zu Montenegro. Wer von Süden kommt, muss hier einklarieren, weil Kroatien den nächstgelegenen Einklarierungshafen vorschreibt. Zum Ein- und Ausklarieren macht man am abgesperrten Kaiabschnitt mit dem gelben „Q“-Schild fest. Sonst liegen Gäste mit dem Heck am Kai, an den Stegen in der Uvala Tiha oder vor Anker in beiden Buchten.
+
+[QUELLE PRÜFEN: Öffnungszeiten der Grenzstelle Cavtat im laufenden Jahr]
+
+![](bild:img-07-02-cavtat-hafenplan)
+
+### Für die Recherche verwendete Quellen
+
+- NGA, Pub. 132 (2011), 9.26, 9.27 und 9.30.
+- Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Cavtat), noonsite, TZ Dubrovnik.

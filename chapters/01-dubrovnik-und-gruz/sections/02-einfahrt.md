@@ -1,0 +1,30 @@
+---
+id: sec-01-02-einfahrt
+number: '1.2'
+title: Einfahrt
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 1.2 Einfahrt
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Rt Bat, Luka Gruž, Marina in der Rijeka dubrovačka, Altstadthafen, Lokrum.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Wer nach Gruž oder in die Rijeka dubrovačka will, fährt durch die **Velika vrata** westlich von Hridi Grebeni und dann beidseits an Daksa vorbei. In der südlichen **Mala vrata** hält man sich an die Nordwestseite, weil eine Bank das Festlandsufer säumt. Nach der Vorlage ist die Mala vrata vom 1. April bis 1. Oktober für alle Fahrzeuge gesperrt (Stand 2011). Starke NW- und S-Winde treiben schwere See in die Velika vrata, meist aber nur kurz.
+
+Rt Kantafig, 0,9 sm östlich von Daksa, ist das Südwesteinfahrtskap der Rijeka dubrovačka und das Nordwestkap der Luka Gruž; Leuchtfeuer auf einem 5 m hohen Turm.

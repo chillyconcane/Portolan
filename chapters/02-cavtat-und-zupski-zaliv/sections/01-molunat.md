@@ -1,0 +1,33 @@
+---
+id: sec-02-01-molunat
+number: '2.1'
+title: Molunat
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 2.1 Molunat
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Župski zaliv, Cavtat als Ausklarierungshafen, Molunat.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Rt Jubuka (42°27'N, 18°25'E), 7 sm NW von Rt Oštro, ist das Nordwestende eines hammerkopfförmigen Vorsprungs, der 1 sm vor die Küste ragt und zwei kleine Buchten bildet. Ostrvo Molunat, 49 m hoch und mit Leuchtfeuer, ist das größere von zwei Inselchen dicht vor dem Südostende.
+
+- **Luka Mali Molunat**, die südöstliche Bucht, bietet ortskundigen kleinen Fahrzeugen geschützten Ankergrund; man fährt durch die enge Öffnung zwischen Ostrvo Molunat und dem Festland im NO ein.
+- **Luka Veliki Molunat**, die nordwestliche Bucht, ist eine vorübergehende Zuflucht bei Südoststurm, aber nach NW offen; oft läuft schwere See hinein.
+
+Die Snježnica, 1.234 m, 4 sm landeinwärts und 6,5 sm NNW von Rt Jubuka, hat einen kahlen, auffälligen Gipfel, der von überall vor dieser Küste zu sehen ist.
