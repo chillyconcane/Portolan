@@ -1,0 +1,104 @@
+{
+  "bbox": [
+    9.9,
+    33,
+    12.05,
+    35.3
+  ],
+  "places": [
+    {
+      "label": "Sfax",
+      "lat": 34.733333333333334,
+      "lon": 10.766666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "8.28, S. 148 / PDF 157"
+    },
+    {
+      "label": "Kerkennah",
+      "lat": 34.666666666666664,
+      "lon": 11.166666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "8.26, S. 147 / PDF 156"
+    },
+    {
+      "label": "La Skhira",
+      "lat": 34.28333333333333,
+      "lon": 10.1,
+      "source": "src-nga-pub131-2025",
+      "locator": "8.31, S. 149 / PDF 158"
+    },
+    {
+      "label": "Gabès",
+      "lat": 33.9,
+      "lon": 10.116666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "8.32, S. 150 / PDF 159"
+    },
+    {
+      "label": "Djerba",
+      "lat": 33.833333333333336,
+      "lon": 10.833333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "8.33, S. 151 / PDF 160"
+    },
+    {
+      "label": "Zarzis",
+      "lat": 33.5,
+      "lon": 11.116666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "8.37, S. 152 / PDF 161"
+    },
+    {
+      "label": "Ras Ajdir",
+      "lat": 33.166666666666664,
+      "lon": 11.55,
+      "source": "src-nga-pub131-2025",
+      "locator": "8.38, S. 152 / PDF 161"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Sfax",
+      "lon": 10.766666666666667,
+      "lat": 34.733333333333334,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Kerkennah",
+      "lon": 11.166666666666666,
+      "lat": 34.666666666666664,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "La Skhira",
+      "lon": 10.1,
+      "lat": 34.28333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Gabès",
+      "lon": 10.116666666666667,
+      "lat": 33.9,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Djerba",
+      "lon": 10.833333333333334,
+      "lat": 33.833333333333336,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Zarzis",
+      "lon": 11.116666666666667,
+      "lat": 33.5,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Ras Ajdir",
+      "lon": 11.55,
+      "lat": 33.166666666666664,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+}

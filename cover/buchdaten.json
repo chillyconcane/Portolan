@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-tunesien-und-libyen-golf-von-gabes",
+  "source_commit": "84b922bead9b85165f12f09fd7b3e4d4099bbd65",
+  "title": "Golf von Gabès",
+  "title_short": "Golf von Gabès",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
