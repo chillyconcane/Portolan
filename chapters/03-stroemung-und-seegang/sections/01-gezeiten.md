@@ -1,0 +1,28 @@
+---
+id: sec-03-01-gezeiten
+number: '3.1'
+title: Gezeiten
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 3.1 Gezeiten
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Gezeitenströme in der Straße von Messina, Oberflächenströme in der Straße von Sizilien und an der Ostküste, Seegang bei Scirocco und Mistral.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Ebbe und Flut spielen im Revier kaum eine Rolle. In Valletta beträgt der Tidenhub bei Springzeit etwa 0,3 m, in Mazara del Vallo 0,3 bis 0,5 m, in Trapani ist er kaum messbar (Stand 2011). Wind und Luftdruck verändern den Wasserstand stärker als die Gezeit.

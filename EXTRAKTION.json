@@ -1,0 +1,360 @@
+{
+  "source_branch": "buch/sizilien-und-malta",
+  "source_commit": "ef96942451714be4d13eca1409cca4eeaf182a91",
+  "source_chapter_id": "ch-01-das-revier-im-ueberblick",
+  "source_chapter_path": "chapters/01-das-revier-im-ueberblick",
+  "source_chapter_title": "Das Revier im Überblick",
+  "target_branch": "buch/revier-sizilien-und-malta-grundlagen",
+  "series": "ser-revier-sizilien-und-malta",
+  "base_program_commit": "c889257943e99e25121bc7a28399e99219ad4112",
+  "author": "",
+  "copied_words": 4822,
+  "target_chapters": 6,
+  "target_sections": 32,
+  "mapping": [
+    {
+      "source_section_id": "sec-01-01-zum-gebrauch-des-buchs",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md",
+      "source_manuscript_sha256": "937435e90015095ba391fc4ecfc405939ce6e53352e2a332d689723a7d7ffc2a",
+      "target_chapter_id": "ch-01-zum-gebrauch-des-buchs",
+      "sections": [
+        {
+          "id": "sec-01-01-ueberblick",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "2d4cbfddb5ea0237d31ec85f6a0d0f3cff83e7262b85b6852505b50979c68428",
+          "content_sha256": "f9faec59edec954bcfe78d0c70d0c5358e0804795e556f82492e0b9781730ca5"
+        },
+        {
+          "id": "sec-01-02-grundlage-und-stand",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md",
+          "title": "Grundlage und Stand",
+          "source_piece_sha256": "a873a9b08ff59c28a68f179936077e134645dde473f948acab745e5114e87910",
+          "content_sha256": "8c4071a2da01b1cc2bd12fcbb746a9d332c016a3285806bebdb8dd8015c6afab"
+        },
+        {
+          "id": "sec-01-03-einheiten-und-schreibweisen",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/03-einheiten-und-schreibweisen.md",
+          "title": "Einheiten und Schreibweisen",
+          "source_piece_sha256": "025912b0282166a7f39055225defd67bd3e8ebc55219a0896e3308392b29b409",
+          "content_sha256": "15aef432125ea12a8edb6b6cbbf65f6a21a105dfe72e78e430bc2233fa0d1e55"
+        },
+        {
+          "id": "sec-01-04-was-das-buch-nicht-leistet",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/04-was-das-buch-nicht-leistet.md",
+          "title": "Was das Buch nicht leistet",
+          "source_piece_sha256": "10125e911143b4662304a723527e5c163051b841ed20fb21f387b7852ac3c6d0",
+          "content_sha256": "ec193ef4eac04cfa88db1d659168702d13e99e9463647f16db239c318e45f1c6"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-02-wind-und-wetter-um-sizilien-und-malta",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/02-wind-und-wetter-um-sizilien-und-malta.md",
+      "source_manuscript_sha256": "4709166b0b3c7038b5c5575f5ecd5e73cd3ed635c8d4d00d4cf9e332ef2c924d",
+      "target_chapter_id": "ch-02-wind-und-wetter-um-sizilien-und-malta",
+      "sections": [
+        {
+          "id": "sec-02-01-jahreszeiten-an-der-nordkueste",
+          "path": "chapters/02-wind-und-wetter-um-sizilien-und-malta/sections/01-jahreszeiten-an-der-nordkueste.md",
+          "title": "Jahreszeiten an der Nordküste",
+          "source_piece_sha256": "01e531ac295603e24852013e062f53e1cca341d255edf8c219848a7141e02d63",
+          "content_sha256": "ba1db3de4b4ffc9c09dbae123592ea7e6642337b72f20bf12bfb80d66036243e"
+        },
+        {
+          "id": "sec-02-02-land-und-seewind",
+          "path": "chapters/02-wind-und-wetter-um-sizilien-und-malta/sections/02-land-und-seewind.md",
+          "title": "Land- und Seewind",
+          "source_piece_sha256": "6515cfe5f49b55a7f9d413a6566c74b65bc0989c4cbc93d488653722b9949a18",
+          "content_sha256": "92d20b0166e5e104e054fad8841e2238659bc8301c659956e3bef1eaf1ba447d"
+        },
+        {
+          "id": "sec-02-03-strasse-von-messina",
+          "path": "chapters/02-wind-und-wetter-um-sizilien-und-malta/sections/03-strasse-von-messina.md",
+          "title": "Straße von Messina",
+          "source_piece_sha256": "600ec4802b98ad5a0eafd09c24c4f055363ff8e2defe9e9b66a8f4b806819c6f",
+          "content_sha256": "bb18e1dde57bfeb896aa3a73abba096426c47170e7c18e4d4064b0dddd790953"
+        },
+        {
+          "id": "sec-02-04-ostkueste-und-aetna",
+          "path": "chapters/02-wind-und-wetter-um-sizilien-und-malta/sections/04-ostkueste-und-aetna.md",
+          "title": "Ostküste und Ätna",
+          "source_piece_sha256": "2714e2f3966938f71874bad221e3a911300a35b8fee589c7d1856c712b6a2b7e",
+          "content_sha256": "c730ff943340ec3d18b843e8938ab9947d1aaed1b606b17f04e07ca0158aaa84"
+        },
+        {
+          "id": "sec-02-05-strasse-von-sizilien-und-malta",
+          "path": "chapters/02-wind-und-wetter-um-sizilien-und-malta/sections/05-strasse-von-sizilien-und-malta.md",
+          "title": "Straße von Sizilien und Malta",
+          "source_piece_sha256": "b7bd06658a6e14adc57edaaa4df41056ddb753c79531f08ff238f7d66c295898",
+          "content_sha256": "16b3be0cddf61f43feb75f188cb75178410d98aec3b1bb4ff755cac350b931e5"
+        },
+        {
+          "id": "sec-02-06-nebel-und-sicht",
+          "path": "chapters/02-wind-und-wetter-um-sizilien-und-malta/sections/06-nebel-und-sicht.md",
+          "title": "Nebel und Sicht",
+          "source_piece_sha256": "af536e5da31e409f163173d8eaa6e5eb208a0c0f757edfb60314ddcc2d43d273",
+          "content_sha256": "2d54480b0dc8a5ef7720f89fd5355672bb918f6a4b6af55cbe080f299eae4581"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-03-stroemung-und-seegang",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/03-stroemung-und-seegang.md",
+      "source_manuscript_sha256": "81e5bb04db6b68188dbb55f34851384eca438f5b53e526034964307d3b0a3936",
+      "target_chapter_id": "ch-03-stroemung-und-seegang",
+      "sections": [
+        {
+          "id": "sec-03-01-gezeiten",
+          "path": "chapters/03-stroemung-und-seegang/sections/01-gezeiten.md",
+          "title": "Gezeiten",
+          "source_piece_sha256": "cdd630698bf44e90147d76d7701b376b599f28ba10e07ff1dc68bc7491ffefeb",
+          "content_sha256": "5e8f08f5199978a1d7d1a4484c956185ae4224a7ef3fa4275cfb7b7b5a8f85f9"
+        },
+        {
+          "id": "sec-03-02-marrobbio",
+          "path": "chapters/03-stroemung-und-seegang/sections/02-marrobbio.md",
+          "title": "Marrobbio",
+          "source_piece_sha256": "47cdcd3b5aa39a7e52a5820ef105c84e99fdf996f5de15b773b818afa7cf8c39",
+          "content_sha256": "3f0ac4d98bc9d86db2b5511ebf9d404e0c6cd2da8a43b8d90382af92d787bc31"
+        },
+        {
+          "id": "sec-03-03-strom-an-den-kuesten",
+          "path": "chapters/03-stroemung-und-seegang/sections/03-strom-an-den-kuesten.md",
+          "title": "Strom an den Küsten",
+          "source_piece_sha256": "3fe0c9cc11b677968c297c8152476aae54ccaf191305518e185dd9558903a2f7",
+          "content_sha256": "16a72d033ca5a956940419c5a2933e9cebe60a72d91ade459d951475e3be431d"
+        },
+        {
+          "id": "sec-03-04-strasse-von-messina",
+          "path": "chapters/03-stroemung-und-seegang/sections/04-strasse-von-messina.md",
+          "title": "Straße von Messina",
+          "source_piece_sha256": "c7d236f023a1caf8269c9fd010b0290ebd3ff6f83d01e654c0efd734fee80314",
+          "content_sha256": "7b08127dc1c9f6c61294ba1f5e4ee1a344b04808366b593defc9373e1c958c81"
+        },
+        {
+          "id": "sec-03-05-untiefen-in-der-strasse-von-sizilien",
+          "path": "chapters/03-stroemung-und-seegang/sections/05-untiefen-in-der-strasse-von-sizilien.md",
+          "title": "Untiefen in der Straße von Sizilien",
+          "source_piece_sha256": "e4a77a5256b106abfc4f6672fa3a6ecba246e1f41ce866c411e15689527dcd2e",
+          "content_sha256": "132c1efb56f80658eab932c7ab5209d8921ed4838aae8c5175b54ef0ad3d2dd6"
+        },
+        {
+          "id": "sec-03-06-seegang",
+          "path": "chapters/03-stroemung-und-seegang/sections/06-seegang.md",
+          "title": "Seegang",
+          "source_piece_sha256": "9c7e971ed8ef4d20afe05e1c969b5c68df9537d73f1d7f0d08139a5dfad167b6",
+          "content_sha256": "247ef07ee17fda86cddd32a67afa7fc87c4ab2e07158c23542bfce5ab34ae3db"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-04-betonnung-karten-wetterberichte-und-funk",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/04-betonnung-karten-wetterberichte-und-funk.md",
+      "source_manuscript_sha256": "71ed7e6ed71ac6e652d4284209cf489f40dda00a6df623b13201686f469132ce",
+      "target_chapter_id": "ch-04-betonnung-karten-wetterberichte-und-funk",
+      "sections": [
+        {
+          "id": "sec-04-01-betonnung",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md",
+          "title": "Betonnung",
+          "source_piece_sha256": "ddee78df5b212e8a6cd9a38706191c44e33200d17639c7c0b1426b29a79de74f",
+          "content_sha256": "4d1c10edd82950d56c13d58be11ea4fc775e58421fd4b38bad5507385e00c618"
+        },
+        {
+          "id": "sec-04-02-leuchtfeuer",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-leuchtfeuer.md",
+          "title": "Leuchtfeuer",
+          "source_piece_sha256": "b9e338fffc2dfc286b6b2c61ebc98e073bf52f68b4cb4f52dd946c7dfc4ea40a",
+          "content_sha256": "3cd250238904be6c1ad7397b309c55db6e2888da6e1e5b334b463a257122e601"
+        },
+        {
+          "id": "sec-04-03-seekarten",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/03-seekarten.md",
+          "title": "Seekarten",
+          "source_piece_sha256": "570284dd5af5a80ea9cf9d6873b47fe075d563305bd9b99e73fe3bababc2c766",
+          "content_sha256": "31ce37d8c80c88a05a117b7ac02b88f5eaacc4178c2f99e0fee8c1c86fcc7a23"
+        },
+        {
+          "id": "sec-04-04-wetterberichte",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-wetterberichte.md",
+          "title": "Wetterberichte",
+          "source_piece_sha256": "cfae4c8ffe600110bfc468458c17fb0838b9f954db705d87f529a18c6e57ed65",
+          "content_sha256": "67dde91d411a74f548e9a9c409b07b095e627c94e8ee94615d7ad3ae61136754"
+        },
+        {
+          "id": "sec-04-05-funk",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/05-funk.md",
+          "title": "Funk",
+          "source_piece_sha256": "19d58de38ea0622377ede06b97ca30aad9efe81b7917c8d72262548741384a60",
+          "content_sha256": "22cb83c9681760bddd96907752e2462f74fe57d538a4f8069aef08663f3f705b"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-05-formalitaeten-in-italien-und-malta",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/05-formalitaeten-in-italien-und-malta.md",
+      "source_manuscript_sha256": "b6c7b3441c010b3c7ae06b0bb197f6b6c31892565e8881bc4c8e897f202369a2",
+      "target_chapter_id": "ch-05-formalitaeten-in-italien-und-malta",
+      "sections": [
+        {
+          "id": "sec-05-01-ueberblick",
+          "path": "chapters/05-formalitaeten-in-italien-und-malta/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "b34ae58ed407243afa6ad779397a1cb01f67d5f6b730a88ff1dccda553f965b1",
+          "content_sha256": "32f37f37b398adc1ae30bd6c3ec158e991d8e7120e5234211f913d6e704482fb"
+        },
+        {
+          "id": "sec-05-02-zustaendige-stellen",
+          "path": "chapters/05-formalitaeten-in-italien-und-malta/sections/02-zustaendige-stellen.md",
+          "title": "Zuständige Stellen",
+          "source_piece_sha256": "1155a1423b44e0c3550cc8e94e41565746e6ae9ad34639230e68897734e1e1e3",
+          "content_sha256": "9135826832adf32ffeb6c88baf42baea17896a19a01227e8f8be32e425ca71eb"
+        },
+        {
+          "id": "sec-05-03-papiere-an-bord",
+          "path": "chapters/05-formalitaeten-in-italien-und-malta/sections/03-papiere-an-bord.md",
+          "title": "Papiere an Bord",
+          "source_piece_sha256": "0ac18efa64f4ead8f1971643b3ef48a88ca564da2fe792b62ff5076406c81df7",
+          "content_sha256": "2c555a6644f00e795a7e7897aa114b104f19bcc45a4f28dcad215c820a3b05a6"
+        },
+        {
+          "id": "sec-05-04-einreise-nach-italien",
+          "path": "chapters/05-formalitaeten-in-italien-und-malta/sections/04-einreise-nach-italien.md",
+          "title": "Einreise nach Italien",
+          "source_piece_sha256": "e1b3b6ed3dda330c8a2dade2af93f6a95ba50a2840b134bc7d9902e959184327",
+          "content_sha256": "d34817ed596853e54e6a1588d589b69e71ca303079b8429e4eae2179bb58f38e"
+        },
+        {
+          "id": "sec-05-05-gebuehren-und-steuern",
+          "path": "chapters/05-formalitaeten-in-italien-und-malta/sections/05-gebuehren-und-steuern.md",
+          "title": "Gebühren und Steuern",
+          "source_piece_sha256": "d8cd29c875fbe531461af7e30c3d221c34d58a85cdd1a02195d6bc09fe1f8fcd",
+          "content_sha256": "fc78fe76ec9089a94bb8679f8463bed81da9396563289c957478c97299ea2920"
+        },
+        {
+          "id": "sec-05-06-zwischen-italien-und-malta",
+          "path": "chapters/05-formalitaeten-in-italien-und-malta/sections/06-zwischen-italien-und-malta.md",
+          "title": "Zwischen Italien und Malta",
+          "source_piece_sha256": "db89e5bc6a6bd57c86325647989eb38666e5bc4b425fea1814fefadab37f7194",
+          "content_sha256": "1ea23cf64baf46442aeb2eac39ea4ab1df01b355341495c54653100a0a67876e"
+        },
+        {
+          "id": "sec-05-07-anlaufen-von-haefen",
+          "path": "chapters/05-formalitaeten-in-italien-und-malta/sections/07-anlaufen-von-haefen.md",
+          "title": "Anlaufen von Häfen",
+          "source_piece_sha256": "2ea6c259f8674332a2b4af28ff2c02c6a8484fe9f0bd228608eb41af4a6729dc",
+          "content_sha256": "5d0fc7a70624ceb5bc6d0fd3d0906101bb180baa2e6713a022c92c17a38d4f53"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-06-sperr-und-schutzgebiete",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/06-sperr-und-schutzgebiete.md",
+      "source_manuscript_sha256": "25823a8fe6e5d9ec4789956ac7b1f80b146b0cf86c5c698e19472b20fa70ff12",
+      "target_chapter_id": "ch-06-sperr-und-schutzgebiete",
+      "sections": [
+        {
+          "id": "sec-06-01-meeresschutzgebiete",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/01-meeresschutzgebiete.md",
+          "title": "Meeresschutzgebiete",
+          "source_piece_sha256": "6f45abf4d4212bfb6776a6720625263b3a4f16d30fdb8a71837ef908021ad21d",
+          "content_sha256": "8bd5de99ec8b30d6683cb54552385db7cda7007b2f182c0547b018cc1fa32988"
+        },
+        {
+          "id": "sec-06-02-malta",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/02-malta.md",
+          "title": "Malta",
+          "source_piece_sha256": "8d8d9b103b9c6b63fc54f19ae19d7d90fb3563a7ef74c13347ba9951048d87f8",
+          "content_sha256": "84dc38b3999eef1d4b484ddfc266672e9edaa06d05f53527a67deb00ccb4d049"
+        },
+        {
+          "id": "sec-06-03-militaerische-und-sonstige-sperrgebiete",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/03-militaerische-und-sonstige-sperrgebiete.md",
+          "title": "Militärische und sonstige Sperrgebiete",
+          "source_piece_sha256": "e5b7e7146d41513c1705e7d6edb0cc93b92389c8550b34a5ee9e6f9e51536c91",
+          "content_sha256": "6c61746a319d21f2598e4f1f07244276176644f54ea9a5c04d1bda27642a47e1"
+        },
+        {
+          "id": "sec-06-04-fischerei",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/04-fischerei.md",
+          "title": "Fischerei",
+          "source_piece_sha256": "0cc11468d24f7e37af624e0f19c8fc15d447041f985d47b15bed1de5613d6aa8",
+          "content_sha256": "9eddf4f65c6e1d6ecb7a5d3c6ac5057ef7fc0b7987487623a06a4fe0428486c1"
+        }
+      ]
+    }
+  ],
+  "unchanged_source_blobs": {
+    "quellen/gebietsskizze-20261204/README.md": {
+      "sha": "7169324517f98d2eb40bb8e9859920a25570b246",
+      "source_path": "quellen/gebietsskizze-20261204/README.md"
+    },
+    "quellen/gebietsskizze-20261204/bildfreigabe.json": {
+      "sha": "d805871cab473bc6c8f972a816fc666c2815f0fc",
+      "source_path": "quellen/gebietsskizze-20261204/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-20261204/buchdaten.json": {
+      "sha": "e0afa2ba54ce5bdec0f9cab35a1d719aaf358a0e",
+      "source_path": "quellen/gebietsskizze-20261204/buchdaten.json"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.png": {
+      "sha": "5f9de1a66a3912182a30db1e01d55c05726f4833",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.png"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.svg": {
+      "sha": "dc323fe922f749ef108083e9f73334e5b4509f2f",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-20261204/kuestenlinien.geojson": {
+      "sha": "5c39f1df967614bda695f0b5d24c315f5cbea61d",
+      "source_path": "quellen/gebietsskizze-20261204/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-20261204/orte.json": {
+      "sha": "8a5501f4f6332a14c1dffe26506c4dd7fe7cf860",
+      "source_path": "quellen/gebietsskizze-20261204/orte.json"
+    },
+    "quellen/gebietsskizze-band/README.md": {
+      "sha": "505f516d342f6389c45d5532bab6915801fd0fbb",
+      "source_path": "quellen/gebietsskizze-band/README.md"
+    },
+    "quellen/gebietsskizze-band/bildfreigabe.json": {
+      "sha": "e3fccd468f3c025a7c9717e0bc84f92e2e944fe9",
+      "source_path": "quellen/gebietsskizze-band/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-band/gebietsskizze.svg": {
+      "sha": "106ae5dfb7ae1f9456a30343699b7cdd59afa48d",
+      "source_path": "quellen/gebietsskizze-band/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-band/kleinere-orte.overpassql": {
+      "sha": "5b276dc130a1aee4c237ae399c04a7ea59ec5cf9",
+      "source_path": "quellen/gebietsskizze-band/kleinere-orte.overpassql"
+    },
+    "quellen/gebietsskizze-band/kuestenlinien.geojson": {
+      "sha": "5c39f1df967614bda695f0b5d24c315f5cbea61d",
+      "source_path": "quellen/gebietsskizze-band/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-band/orte.json": {
+      "sha": "8a5501f4f6332a14c1dffe26506c4dd7fe7cf860",
+      "source_path": "quellen/gebietsskizze-band/orte.json"
+    },
+    "quellen/gebietsskizze-band/orte.overpassql": {
+      "sha": "e7ec1959407e3ff84fc77e5ceb2640fc9accb93e",
+      "source_path": "quellen/gebietsskizze-band/orte.overpassql"
+    },
+    "sources/sources.yml": {
+      "sha": "9deda2e08738bb2cf4473de8ade11265426a5c03",
+      "source_path": "sources/sources.yml"
+    }
+  },
+  "approvals_inherited": false,
+  "public_show": false,
+  "notes": [
+    "Vorhandene Formulierungen und Zahlen werden nicht redaktionell überarbeitet.",
+    "Quell-Unterüberschriften werden als Ziel-Abschnittstitel geführt; verbleibende Überschriften eine Ebene angehoben.",
+    "Quellenabsätze bleiben beim letzten Abschnitt ihres bisherigen Zusammenhangs.",
+    "Alte Kapitel-/Abschnittsnummern und bandübergreifende Verweise sind vor Veröffentlichung zu überarbeiten.",
+    "Überblickskapitel bleiben eigene Grundlagenbände; keine stillschweigende Umwandlung in Vorworte.",
+    "Bilder behalten Quelldaten, beginnen hier jedoch als Entwurf. Keine Freigabe wurde übernommen."
+  ]
+}
