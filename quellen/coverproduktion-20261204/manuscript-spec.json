@@ -1,0 +1,153 @@
+{
+  "branch": "buch/revier-sardinien-westkueste-oristano-bis-capo-caccia",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 287–291; PDF-Seiten 294–298.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-golf-von-oristano",
+      "sections": [
+        {
+          "title": "Oristano und der Handelshafen",
+          "manuscript": "Der Golf von Oristano liegt zwischen den Vorsprüngen Frasca und San Marco. Der Handelshafen wird über ein ausgebaggertes Fahrwasser erreicht. Die NGA nennt 200 m Breite und 13 m Baggertiefe, kennzeichnet diesen Tiefenwert aber ausdrücklich als Angabe von 1982. Er ist deshalb keine aktuelle Tiefenbestätigung. Die Lagune San Giusti beeinflusst über ihren Verbindungskanal die Strömung: Bei hohem Wasser fließt sie zum Hafen, bei niedrigem davon weg. Vor Torre Grande werden 6 m für kleine Fahrzeuge genannt; die übrigen Ankerplätze sind bestimmten Grenztiefgängen zugeordnet. Kap-, Militär- und Kampfmittelbereiche begrenzen die nutzbaren Wasserflächen. [@src-nga-pub131-2025, Abschn. 12.41–12.43, S. 287–289]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-von-capo-mannu-bis-bosa",
+      "sections": [
+        {
+          "title": "San Marco, Mannu und die offene Küste",
+          "manuscript": "Capo San Marco ist eine felsige Halbinsel mit niedrigem Isthmus und einem markanten Feuer. Südöstlich meldet die NGA Kampfmittel. Seewärts liegen Catalano und weitere abgesetzte Untiefen; große verankerte Messbojen können weit draußen liegen. Capo Mannu erscheint von Nord oder Süd wie zwei flache Inseln. Cala Saline südlich des Kaps schützt gegen Nordost- und Südostwind, setzt aber Ortskenntnis voraus. Weiter nördlich folgt eine hohe, zerklüftete Küste bis Capo Marargiu. Der Küstenverlauf und die einzelnen Schutzrichtungen rechtfertigen keine allgemeine Leeküste bei starkem Westwind. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 12.43–12.44, S. 289]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-bosa",
+      "sections": [
+        {
+          "title": "Bosa und die Temo-Mündung",
+          "manuscript": "Bosa Marina liegt an der Temo-Mündung nahe der durch einen Damm angebundenen Isola Rossa. Die NGA nennt am Pierkopf bei der Insel 4 m und am 115 m langen Kai des Orts 3 m. Davor liegt eine offene Reede auf 16 m nordwestlich der Insel. Die große Marina- und Kleinfahrzeuganlage ist von diesen Einzelkais zu unterscheiden. Nördlich ist Capo Marargiu an grünlichem Fels erkennbar, besitzt aber eine abgesetzte 5-m-Stelle südwestlich. Die Tiefenangaben entsprechen Juli 2025 und ersetzen keine aktuelle Bestätigung für die Fluss- und Hafenmündung. [@src-nga-pub131-2025, Abschn. 12.45, S. 290]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-alghero",
+      "sections": [
+        {
+          "title": "Alghero und seine westoffene Reede",
+          "manuscript": "Alghero steht auf einem kleinen felsigen Vorsprung innerhalb mittelalterlicher Mauern. Der Hafen liegt hinter zwei Wellenbrechern; die NGA nennt bis 70 m Länge und 4 m Tiefgang. Die weite Reede hat ein niedriges sandiges Ostufer und ein hügeliges felsiges Westufer. Südwestwind kann lange anhalten und schwere See erzeugen. Als Reedeplätze werden 20 m über gut haltendem Sand und Seegras westlich der Maddalena-Insel sowie 14 m östlich Torre Lazzaretto genannt. Um das Inselchen erstrecken sich flache Bänke. Fertilia am nördlichen Reederand besitzt einen eigenen kleinen, flachen Hafen. [@src-nga-pub131-2025, Abschn. 12.45, S. 290]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-capo-caccia-und-porto-conte",
+      "sections": [
+        {
+          "title": "Porto Conte und Capo Caccia",
+          "manuscript": "Porto Conte öffnet sich zwischen Punta del Giglio und Capo Caccia. Es bietet allseitigen Schutz; die NGA beschreibt Ankern aber nur zum vorübergehenden Wetterschutz bis 48 Stunden mit vorheriger Erlaubnis. Innen werden 6–20 m mit gutem Halt genannt. Bei starkem Nordwind bietet die Nordwestseite im Lee Monte Timidones bessere Deckung. Das dunkle Capo Caccia fällt fast senkrecht ins Meer; westlich und nördlich folgen hohe unzugängliche Kliffs, Foradada und Piana. Meeresschutzgebiet und Kliffabstände begrenzen die Nutzung zusätzlich. Der Wert einer Schutzbucht hebt diese Grenzen nicht auf. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 12.46–12.47, S. 290–291]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-adsp-sardegna-piani-2026",
+      "type": "webpage",
+      "title": "Documento di programmazione strategica di sistema 2026",
+      "author": [
+        {
+          "literal": "Autorità di Sistema Portuale del Mare di Sardegna"
+        }
+      ],
+      "URL": "https://www.adspmaredisardegna.it/dpss-2026/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    }
+  ],
+  "map": {
+    "bbox": [
+      7.95,
+      39.65,
+      8.75,
+      40.8
+    ],
+    "places": [
+      {
+        "label": "San Marco",
+        "lat": 39.86666666666667,
+        "lon": 8.433333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "12.43, S. 289"
+      },
+      {
+        "label": "Bosa Marina",
+        "lat": 40.266666666666666,
+        "lon": 8.533333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "12.45, S. 290"
+      },
+      {
+        "label": "Marargiu",
+        "lat": 40.333333333333336,
+        "lon": 8.383333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "12.45, S. 290"
+      },
+      {
+        "label": "Alghero",
+        "lat": 40.56666666666667,
+        "lon": 8.316666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "12.45, S. 290"
+      },
+      {
+        "label": "Capo Caccia",
+        "lat": 40.56666666666667,
+        "lon": 8.166666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "12.47, S. 290"
+      }
+    ],
+    "labels": [
+      {
+        "label": "San Marco",
+        "lat": 39.86666666666667,
+        "lon": 8.433333333333334,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Bosa Marina",
+        "lat": 40.266666666666666,
+        "lon": 8.533333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Marargiu",
+        "lat": 40.333333333333336,
+        "lon": 8.383333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Alghero",
+        "lat": 40.56666666666667,
+        "lon": 8.316666666666666,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Capo Caccia",
+        "lat": 40.56666666666667,
+        "lon": 8.166666666666666,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+  },
+  "cover_back": "Sardiniens Westküste führt vom Golf von Oristano über die felsigen Vorsprünge von San Marco und Mannu nach Bosa, Alghero und Capo Caccia. Niedrige Lagunen- und Mündungsgebiete wechseln mit hohen, zerklüfteten und streckenweise kaum zugänglichen Außenküsten.\n\nOristanos Handelshafen hängt von einem ausgebaggerten Fahrwasser ab; Bosa liegt an der Temo-Mündung. Algheros große Reede ist gegen Südwesten offen und besitzt andere Bedingungen als ihr innerer Hafen. Abgesetzte Felsstellen, Küstenbänke und veränderliche Sedimente begrenzen die Annäherung und die Auswahl möglicher Reedeplätze.\n\nPorto Conte bietet zwischen hohen Landmassen weitgehenden Wetterschutz, unterliegt jedoch besonderen Nutzungsregeln. Das fast senkrechte Capo Caccia und die Inseln Foradada und Piana gliedern seinen äußeren Zugang. Schutzgebiete, Kampfmittelhinweise und historische Tiefenstände ergänzen die natürlichen Unterschiede entlang dieses weit nach Westen offenen Küstenbogens."
+}

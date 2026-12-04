@@ -1,0 +1,75 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "San Marco",
+      "point": {
+        "lat": 39.86666666666667,
+        "lon": 8.433333333333334
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "12.43, S. 289"
+    },
+    {
+      "label": "Bosa Marina",
+      "point": {
+        "lat": 40.266666666666666,
+        "lon": 8.533333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "12.45, S. 290"
+    },
+    {
+      "label": "Marargiu",
+      "point": {
+        "lat": 40.333333333333336,
+        "lon": 8.383333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "12.45, S. 290"
+    },
+    {
+      "label": "Alghero",
+      "point": {
+        "lat": 40.56666666666667,
+        "lon": 8.316666666666666
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "12.45, S. 290"
+    },
+    {
+      "label": "Capo Caccia",
+      "point": {
+        "lat": 40.56666666666667,
+        "lon": 8.166666666666666
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "12.47, S. 290"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+  "sources": [
+    {
+      "id": "src-adsp-sardegna-piani-2026",
+      "type": "webpage",
+      "title": "Documento di programmazione strategica di sistema 2026",
+      "author": [
+        {
+          "literal": "Autorità di Sistema Portuale del Mare di Sardegna"
+        }
+      ],
+      "URL": "https://www.adspmaredisardegna.it/dpss-2026/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 287–291; PDF-Seiten 294–298."
+}
