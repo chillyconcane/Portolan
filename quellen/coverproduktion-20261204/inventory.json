@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-nordaegaeis-ostkueste-euboeas-und-skyros",
+    "branch": "buch/revier-nordaegaeis-ostkueste-euboeas-und-skyros",
+    "sha": "85701568b44dad2fd5d5b8e730de79d368151670",
+    "library": {
+      "title_short": "Ostküste Euböas und Skyros",
+      "title": "Ostküste Euböas und Skyros"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.16.1–16.8; gedruckte S.247–249, PDF-S.236–238.",
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt.",
+    "coordinate_sources": [
+      "src-nga-pub132-2020-stand2024"
+    ]
+  }
+]

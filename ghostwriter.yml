@@ -85,27 +85,40 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Kafireas bis Ochthonia
       path: chapters/01-kap-kafireas-und-die-ostkueste/sections/01-ueberblick.md
+    - id: sec-01-02-petries-und-das-noerdliche-vorfeld
+      title: Petries und das nördliche Vorfeld
+      path: chapters/01-kap-kafireas-und-die-ostkueste/sections/02-petries-und-das-noerdliche-vorfeld.md
   - id: ch-02-kymi
     title: Kymi
     path: chapters/02-kymi
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: 'Kymi: Hafen und Außenreede'
       path: chapters/02-kymi/sections/01-ueberblick.md
+    - id: sec-02-02-prasouda-und-die-kuestenfortsetzung
+      title: Prasouda und die Küstenfortsetzung
+      path: chapters/02-kymi/sections/02-prasouda-und-die-kuestenfortsetzung.md
   - id: ch-03-skyros-linaria-und-kalamitsa
     title: 'Skyros: Linaria und Kalamitsa'
     path: chapters/03-skyros-linaria-und-kalamitsa
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: 'Skyros: Kalamitsa und Linaria'
       path: chapters/03-skyros-linaria-und-kalamitsa/sections/01-ueberblick.md
+    - id: sec-03-02-tris-boukes-und-die-inselgefahren
+      title: Tris Boukes und die Inselgefahren
+      path: chapters/03-skyros-linaria-und-kalamitsa/sections/02-tris-boukes-und-die-inselgefahren.md
 sources:
   enabled: true
   bibliography:
     title: Für die Recherche verwendete Quellen
 public:
   show: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
