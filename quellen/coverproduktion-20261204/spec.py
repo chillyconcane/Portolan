@@ -1,0 +1,1 @@
+SPECS={'test-apulien': ((15.6, 39.65, 18.65, 41.9), [('Santa Maria di Leuca', 39.8, 18.35), ('Otranto', 40.15, 18.49), ('Brindisi', 40.63, 17.94), ('Bari', 41.13, 16.87), ('Manfredonia', 41.63, 15.92)])}

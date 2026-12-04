@@ -1,0 +1,3 @@
+DATA={'test-apulien': (('Gargano', 16.0, 41.76), 'Santa Maria di Leuca und Castro bilden den südlichen Teil des behandelten Reviers. Otranto führt an die adriatische Küste Apuliens.|Brindisi, Monopoli und Polignano a Mare gliedern die Strecke nach Norden. Bari ergänzt sie als weiterer Hafenraum des Bands.|Molfetta, Trani und Barletta verbinden die mittlere Küste mit Manfredonia. Die Beschreibungen folgen den Hafenorten und Küstenabschnitten dieses Reviers.')}
+EXTRA={'test-apulien': [('Apulien', 16.7, 41.1), ('Salento', 18.15, 40.3), ('Adria', 17.68, 41.31)]}
+METHOD='Die Informationen werden aus nautischen Publikationen, amtlichen Angaben und ergänzenden Recherchen zusammengestellt. Quellen und ihr Stand werden dokumentiert; offene Fragen bleiben kenntlich.'
