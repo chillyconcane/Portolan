@@ -85,7 +85,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Castellammare und San Vito
       path: chapters/01-golf-von-castellammare-und-san-vito-lo-capo/sections/01-ueberblick.md
   - id: ch-02-trapani
     title: Trapani
@@ -93,7 +93,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Trapani
       path: chapters/02-trapani/sections/01-ueberblick.md
   - id: ch-03-favignana-und-levanzo
     title: Favignana und Levanzo
@@ -101,7 +101,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Favignana und Levanzo
       path: chapters/03-favignana-und-levanzo/sections/01-ueberblick.md
   - id: ch-04-marettimo
     title: Marettimo
@@ -109,7 +109,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Marettimo
       path: chapters/04-marettimo/sections/01-ueberblick.md
   - id: ch-05-marsala
     title: Marsala
@@ -117,7 +117,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Marsala und die Salinenküste
       path: chapters/05-marsala/sections/01-ueberblick.md
 public:
   show: true
@@ -139,3 +139,7 @@ style:
 ai_disclosure:
   mode: functions
   placement: imprint
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
