@@ -476,7 +476,7 @@ ai_disclosure:
   placement: imprint
 
 public:
-  show: true
+  show: false
 
 sources:
   bibliography:
