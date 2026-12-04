@@ -1,0 +1,1 @@
+SPECS={'revier-ligurien-und-toskana-toskanische-kueste-pisa-bis-piombino': ([10.05, 42.85, 10.7, 43.8], [('Marina di Pisa', 43.666666666666664, 10.266666666666667), ('Meloria', 43.56666666666667, 10.216666666666667), ('Livorno', 43.55, 10.316666666666666), ('Vada', 43.35, 10.45), ('Baratti', 43, 10.5)])}

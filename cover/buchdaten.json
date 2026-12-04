@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-ligurien-und-toskana-toskanische-kueste-pisa-bis-piombino",
+  "source_commit": "68075a8d20c872197a5590b9a227317e455ed79e",
+  "title": "Toskanische Küste – Pisa bis Piombino",
+  "title_short": "Toskanische Küste – Pisa bis Piombino",
+  "subtitle": "Pisa bis Piombino",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

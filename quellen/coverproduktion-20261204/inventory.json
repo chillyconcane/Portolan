@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-ligurien-und-toskana-toskanische-kueste-pisa-bis-piombino",
+    "branch": "buch/revier-ligurien-und-toskana-toskanische-kueste-pisa-bis-piombino",
+    "sha": "68075a8d20c872197a5590b9a227317e455ed79e",
+    "library": {
+      "title_short": "Toskanische Küste – Pisa bis Piombino",
+      "title": "Toskanische Küste – Pisa bis Piombino"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 229–230, 235–238, 241, 296–297; PDF-Seiten 238–239, 244–247, 250, 303–304.",
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]
