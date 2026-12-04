@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-suedaegaeis-kreta-nordkueste",
+  "source_commit": "699bb985be0a20c40594ba6a99a611c2566df1b0",
+  "title": "Kreta: Nordküste",
+  "title_short": "Kreta: Nordküste",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

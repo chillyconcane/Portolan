@@ -1,23 +1,12 @@
 # Kapitel 2 – Rethymno
 
-## Kurzbeschreibung
-
-Hafen und Marina von Rethymno.
-
-## Ziel des Kapitels
-
-Rethymno so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `revision` |
+| 2.1 | Rethymno: Hafen und sommerliche Reeden | `revision` |
+| 2.2 | Panormo und die Küstenfortsetzung | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
