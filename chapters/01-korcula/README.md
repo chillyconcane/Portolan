@@ -12,9 +12,9 @@ Die Insel Korčula beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
-| 1.2 | Vela Luka | `revision` |
-| 1.3 | Korčulanski kanal | `revision` |
+| 1.1 | Überblick | `approved` |
+| 1.2 | Vela Luka | `approved` |
+| 1.3 | Korčulanski kanal | `approved` |
 
 ## Kapitelstatus
 

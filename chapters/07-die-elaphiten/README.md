@@ -12,12 +12,12 @@ Die Inseln vor Dubrovnik beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 7.1 | Überblick | `revision` |
-| 7.2 | Koločep und Koločepska vrata | `revision` |
-| 7.3 | Lopud | `revision` |
-| 7.4 | Šipan | `revision` |
-| 7.5 | Sveti Andrija, Jakljan und Olipa | `revision` |
-| 7.6 | Koločepski kanal | `revision` |
+| 7.1 | Überblick | `approved` |
+| 7.2 | Koločep und Koločepska vrata | `approved` |
+| 7.3 | Lopud | `approved` |
+| 7.4 | Šipan | `approved` |
+| 7.5 | Sveti Andrija, Jakljan und Olipa | `approved` |
+| 7.6 | Koločepski kanal | `approved` |
 
 ## Kapitelstatus
 

@@ -12,8 +12,8 @@ Mljet und den Nationalpark beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Überblick | `revision` |
-| 6.2 | Mljetski kanal | `revision` |
+| 6.1 | Überblick | `approved` |
+| 6.2 | Mljetski kanal | `approved` |
 
 ## Kapitelstatus
 

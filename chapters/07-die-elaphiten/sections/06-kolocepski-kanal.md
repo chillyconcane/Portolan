@@ -2,11 +2,11 @@
 id: sec-07-06-kolocepski-kanal
 number: '7.6'
 title: Koločepski kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 7.6 Koločepski kanal

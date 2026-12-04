@@ -2,11 +2,11 @@
 id: sec-05-02-skrivena-luka-und-velji-lago
 number: '5.2'
 title: Skrivena Luka und Velji Lago
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.2 Skrivena Luka und Velji Lago

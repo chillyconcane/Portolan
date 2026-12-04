@@ -12,9 +12,9 @@ Die bosnische Küste und die Bucht von Ston beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Malo more und Kanal Malog Stona | `revision` |
-| 4.2 | Neum | `revision` |
-| 4.3 | Stonski kanal und Ston | `revision` |
+| 4.1 | Malo more und Kanal Malog Stona | `approved` |
+| 4.2 | Neum | `approved` |
+| 4.3 | Stonski kanal und Ston | `approved` |
 
 ## Kapitelstatus
 

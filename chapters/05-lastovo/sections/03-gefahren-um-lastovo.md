@@ -2,11 +2,11 @@
 id: sec-05-03-gefahren-um-lastovo
 number: '5.3'
 title: Gefahren um Lastovo
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.3 Gefahren um Lastovo

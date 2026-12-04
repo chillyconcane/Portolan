@@ -12,11 +12,11 @@ Die Insel Lastovo und ihren Naturpark beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Überblick | `revision` |
-| 5.2 | Skrivena Luka und Velji Lago | `revision` |
-| 5.3 | Gefahren um Lastovo | `revision` |
-| 5.4 | Lastovski kanal | `revision` |
-| 5.5 | Sušac und Palagruža | `revision` |
+| 5.1 | Überblick | `approved` |
+| 5.2 | Skrivena Luka und Velji Lago | `approved` |
+| 5.3 | Gefahren um Lastovo | `approved` |
+| 5.4 | Lastovski kanal | `approved` |
+| 5.5 | Sušac und Palagruža | `approved` |
 
 ## Kapitelstatus
 

@@ -2,11 +2,11 @@
 id: sec-04-03-stonski-kanal-und-ston
 number: '4.3'
 title: Stonski kanal und Ston
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.3 Stonski kanal und Ston

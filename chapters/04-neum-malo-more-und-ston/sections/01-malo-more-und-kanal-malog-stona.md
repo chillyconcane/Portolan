@@ -2,11 +2,11 @@
 id: sec-04-01-malo-more-und-kanal-malog-stona
 number: '4.1'
 title: Malo more und Kanal Malog Stona
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.1 Malo more und Kanal Malog Stona
