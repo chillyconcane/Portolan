@@ -1,0 +1,138 @@
+{
+  "branch": "buch/revier-cote-d-azur-das-esterel-und-cannes",
+  "source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.52–9.59, gedruckte S. 187–192, PDF-S. 196–201. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-saint-raphael-und-frejus",
+      "sections": [
+        {
+          "title": "Fréjus und die südlich offene Reede",
+          "manuscript": "Der Golf von Fréjus liegt zwischen Issambres und Dramont. Die sandige West- und Nordwestküste wird von der Argens-Mündung und einer niedrigen Ebene geprägt. Port Fréjus und Santa Lucia sind eigene Yachtanlagen. Die Reede von Saint-Raphaël ist nach Süden offen; die NGA beschreibt zähen, schlammigen Ton als guten Haltegrund und damalige Ankertiefen von 12 bis 20 m nach Fahrzeugart. Wracks, eine Hindernisfläche vor der Argens-Mündung und benachbarte Sperrflächen sind ausgespart. [@src-nga-pub131-2025, Abschn. 9.52, S. 187–188]"
+        },
+        {
+          "title": "Saint-Raphaël",
+          "manuscript": "Der Hafen wird durch zwei breite Molen geschützt. Die 60 m breite Einfahrt ist an ihrer Nordseite versandungsanfällig. Nordwestwind erzeugt kurze, unruhige See im Hafen; Südwind schickt starke Brandung hinein. Die NGA bezeichnet ihn bei schlechtem Wetter zeitweise als unzugänglich. Kirchenkuppel und quadratischer Uhrturm helfen bei der Erkennung. Die umfangreichen Voranmelde- und Tiefgangsangaben der Quelle gelten als Stand Juli 2025 und sind mit dem jeweiligen Hafenbetrieb abzugleichen. [@src-nga-pub131-2025, Abschn. 9.53, S. 188]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-agay-und-die-kueste-des-esterel",
+      "sections": [
+        {
+          "title": "Dramont und Agay",
+          "manuscript": "Dramont bildet ein hohes rötliches Kliff mit alter Signalstation. Vor seiner Südostseite liegen Felsen und Inselchen. Westlich steht auf der Île d’Or ein auffälliger quadratischer Turm; ein Felsrücken mit überspültem Hindernis zieht südwestlich vor. Agay öffnet sich zwischen Dramont und Baumette. Die NGA nennt guten Halt über Schlamm und Seegras, Schutz gegen Mistral und Offenheit gegen Südost; seewärtige Dünung kann einlaufen. Genannt werden 15 bis 16 m westlich Baumette sowie 7 bis 8 m am Buchtscheitel. [@src-nga-pub131-2025, Abschn. 9.54–9.55, S. 188]"
+        },
+        {
+          "title": "Rote Kaps bis Théoule",
+          "manuscript": "Bei Pointe des Vieilles liegen Inselchen, flache Felsen und ein Wrack. Cap Roux besitzt einen roten Sattel mit Felszahn; der höhere Mont du Cap Roux steht landeinwärts. Die Küste bleibt felsengesäumt. Esquillon wird durch Kliffs, Waldhänge und Viadukt erkennbar. Vor Pointe de l’Aiguille liegt ein Fels mit 1,8 m. Die kleinen Häfen Figueirette und Galère sind von dieser Außenküste getrennte Einfahrten; die NGA weist bei Cap Roux außerdem eine Fischereiverbotsfläche aus. [@src-nga-pub131-2025, Abschn. 9.55–9.56, S. 189]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-mandelieu-und-cannes",
+      "sections": [
+        {
+          "title": "Golfe de la Napoule",
+          "manuscript": "Der Golf liegt zwischen Pointe de l’Aiguille und Croisette. Im Westen laufen die Gebirgsausläufer in den Piton San Peyre aus; im Osten liegt Cannes. Die NGA beschreibt Théoule, La Napoule und Anlagen an der Siagne-Mündung als Kleinfahrzeughäfen. Der nautisch wichtige Übergang vom felsigen Westufer zur niedrigen Flussmündung verlangt eine eindeutige Unterscheidung der Einfahrten. [@src-nga-pub131-2025, Abschn. 9.57, S. 189]"
+        },
+        {
+          "title": "Cannes und Pierre Canto",
+          "manuscript": "Cannes umfasst den Vieux Port im Westen und Pierre Canto im Osten. Vor der südöstlichen Zufahrtsseite liegen Felsen und Untiefen; die NGA verlangt beim Einlaufen in den Vieux Port das Passieren südwestlich der dortigen Begrenzung. Für Pierre Canto nennt sie 3 bis 8 m. Die Reede südwestlich Cannes ist beschränkt; Kabel, Leitungen und mehrere Felsstellen begrenzen die Annäherung. Häufig dichter Yachtverkehr und örtliche Vorfahrts- und Geschwindigkeitsregeln sind Teil des Hafenbetriebs, keine bloßen Komfortfragen. [@src-nga-pub131-2025, Abschn. 9.58, S. 189–192]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-die-iles-de-lerins",
+      "sections": [
+        {
+          "title": "Inseln auf felsiger Bank",
+          "manuscript": "Sainte-Marguerite und Saint-Honorat liegen auf einer weit südwärts reichenden felsigen Bank mit weniger als 5 m. Vor dem Nordwestende Sainte-Marguerites zieht eine Untiefe mit weniger als 2 m vor; weiter nordwestlich bricht bei Südwind See über einer 8,6-m-Stelle. Saint-Honorat ist östlich von Felsen und Inselchen umgeben. Das südliche Bankende ist markiert. Zitadelle, Abtei und das schlossartige Gebäude an der Südküste sind die beschriebenen Landmarken. [@src-nga-pub131-2025, Abschn. 9.59, S. 192]"
+        },
+        {
+          "title": "Zwischenraum und Kabel",
+          "manuscript": "Die NGA nennt zwischen beiden Inseln Sand mit Schlamm und Seegras als guten Haltegrund sowie Schutz gegen Nord- und Südwind. Geankert werden soll östlich oder westlich der dazwischenliegenden Felsbank, nicht auf ihr. Weitere Plätze nennt die Quelle nördlich Sainte-Marguerites und östlich ihrer Zitadelle. Kabel liegen auf der Bank und zwischen den Inseln; die Vorlage nennt für den Zwischenkanal 5 kn. Diese Angaben gehören zum Stand Juli 2025 und sind mit der heutigen Seegras- und Ankerzonierung abzugleichen. [@src-nga-pub131-2025, Abschn. 9.59, S. 192]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [],
+  "map": {
+    "bbox": [
+      6.6,
+      43.3,
+      7.18,
+      43.7
+    ],
+    "places": [
+      {
+        "label": "Saint-Raphaël",
+        "lat": 43.416666666666664,
+        "lon": 6.766666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.53, S. 188 / PDF 197"
+      },
+      {
+        "label": "Dramont",
+        "lat": 43.416666666666664,
+        "lon": 6.85,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.54, S. 188 / PDF 197"
+      },
+      {
+        "label": "Agay",
+        "lat": 43.43333333333333,
+        "lon": 6.866666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.54, S. 188 / PDF 197"
+      },
+      {
+        "label": "Cannes",
+        "lat": 43.55,
+        "lon": 7.016666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.58, S. 189 / PDF 198"
+      },
+      {
+        "label": "Lérins",
+        "lat": 43.516666666666666,
+        "lon": 7.05,
+        "source": "src-nga-pub131-2025",
+        "locator": "9.59, S. 192 / PDF 201"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Saint-Raphaël",
+        "lon": 6.766666666666667,
+        "lat": 43.416666666666664,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Dramont",
+        "lon": 6.85,
+        "lat": 43.416666666666664,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Agay",
+        "lon": 6.866666666666667,
+        "lat": 43.43333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Cannes",
+        "lon": 7.016666666666667,
+        "lat": 43.55,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Lérins",
+        "lon": 7.05,
+        "lat": 43.516666666666666,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+  },
+  "cover_back": "Der Golf von Fréjus bildet den westlichen Auftakt, die rote Küste des Estérel den felsigen Mittelteil. Östlich öffnen sich La Napoule und Cannes; vor Croisette liegen Sainte-Marguerite und Saint-Honorat auf einer gemeinsamen felsigen Bank mit zahlreichen flachen Randbereichen.\n\nSandige Mündungsufer bei Fréjus wechseln mit hohen Kaps, kleinen Häfen und vorgelagerten Felsinseln. Dramont und die Île d’Or bilden markante Orientierungspunkte. Cannes besitzt getrennte Hafenbecken, während die Lérins-Inseln durch Bänke, Kabel und felsige Fortsetzungen miteinander verbunden sind.\n\nAgay bietet Deckung gegen Mistral, bleibt aber nach Südost offen. Auch Saint-Raphaëls Hafen kann bei schlechtem Wetter schwer zugänglich werden. Zwischen den Lérins-Inseln bestehen geschütztere Liegeräume, doch die Felsbank in ihrer Mitte und die örtlichen Nutzungsflächen begrenzen die freie Platzwahl."
+}

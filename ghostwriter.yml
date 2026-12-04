@@ -85,32 +85,44 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Fréjus und die südlich offene Reede
       path: chapters/01-saint-raphael-und-frejus/sections/01-ueberblick.md
+    - id: sec-01-02-saint-raphael
+      title: Saint-Raphaël
+      path: chapters/01-saint-raphael-und-frejus/sections/02-saint-raphael.md
   - id: ch-02-agay-und-die-kueste-des-esterel
     title: Agay und die Küste des Estérel
     path: chapters/02-agay-und-die-kueste-des-esterel
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Dramont und Agay
       path: chapters/02-agay-und-die-kueste-des-esterel/sections/01-ueberblick.md
+    - id: sec-02-02-rote-kaps-bis-theoule
+      title: Rote Kaps bis Théoule
+      path: chapters/02-agay-und-die-kueste-des-esterel/sections/02-rote-kaps-bis-theoule.md
   - id: ch-03-mandelieu-und-cannes
     title: Mandelieu und Cannes
     path: chapters/03-mandelieu-und-cannes
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Golfe de la Napoule
       path: chapters/03-mandelieu-und-cannes/sections/01-ueberblick.md
+    - id: sec-03-02-cannes-und-pierre-canto
+      title: Cannes und Pierre Canto
+      path: chapters/03-mandelieu-und-cannes/sections/02-cannes-und-pierre-canto.md
   - id: ch-04-die-iles-de-lerins
     title: Die Îles de Lérins
     path: chapters/04-die-iles-de-lerins
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Inseln auf felsiger Bank
       path: chapters/04-die-iles-de-lerins/sections/01-ueberblick.md
+    - id: sec-04-02-zwischenraum-und-kabel
+      title: Zwischenraum und Kabel
+      path: chapters/04-die-iles-de-lerins/sections/02-zwischenraum-und-kabel.md
 public:
   show: true
 style:
@@ -134,3 +146,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

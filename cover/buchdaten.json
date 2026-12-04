@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-cote-d-azur-das-esterel-und-cannes",
+  "source_commit": "0800dc556c36dc5b48e437441d95cd6e5182ecf9",
+  "title": "Das Estérel und Cannes",
+  "title_short": "Das Estérel und Cannes",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

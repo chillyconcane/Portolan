@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    6.6,
+    43.3,
+    7.18,
+    43.7
+  ],
+  "places": [
+    {
+      "label": "Saint-Raphaël",
+      "lat": 43.416666666666664,
+      "lon": 6.766666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.53, S. 188 / PDF 197"
+    },
+    {
+      "label": "Dramont",
+      "lat": 43.416666666666664,
+      "lon": 6.85,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.54, S. 188 / PDF 197"
+    },
+    {
+      "label": "Agay",
+      "lat": 43.43333333333333,
+      "lon": 6.866666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.54, S. 188 / PDF 197"
+    },
+    {
+      "label": "Cannes",
+      "lat": 43.55,
+      "lon": 7.016666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.58, S. 189 / PDF 198"
+    },
+    {
+      "label": "Lérins",
+      "lat": 43.516666666666666,
+      "lon": 7.05,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.59, S. 192 / PDF 201"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Saint-Raphaël",
+      "lon": 6.766666666666667,
+      "lat": 43.416666666666664,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Dramont",
+      "lon": 6.85,
+      "lat": 43.416666666666664,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Agay",
+      "lon": 6.866666666666667,
+      "lat": 43.43333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Cannes",
+      "lon": 7.016666666666667,
+      "lat": 43.55,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Lérins",
+      "lon": 7.05,
+      "lat": 43.516666666666666,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+}
