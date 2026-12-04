@@ -1,0 +1,12 @@
+{"format":1,"project":{"title":"Cap Corse und Bastia","title_short":"Cap Corse und Bastia","author":"","current_edition":0,"cost":{"amount":null,"estimated":false,"text":"–"}},"workflow":{"current_chapter_id":"ch-01-centuri-und-die-westseite-des-cap-corse","current_section_id":"sec-01-01-ueberblick"},
+"chapters":[
+{"id":"ch-01-centuri-und-die-westseite-des-cap-corse","number":1,"title":"Centuri und die Westseite des Cap Corse","subtitle":"","path":"chapters/01-centuri-und-die-westseite-des-cap-corse","status":"in_progress","sections_total":1,"sections_approved":0,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0},"sections":[
+{"id":"sec-01-01-ueberblick","number":"1.1","title":"Überblick","path":"chapters/01-centuri-und-die-westseite-des-cap-corse/sections/01-ueberblick.md","status":"planned","fact_check":"requested","approvals":{"writing":false,"section":false},"has_goal":true,"has_summary":true,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0}}
+]},
+{"id":"ch-02-die-giraglia-und-macinaggio","number":2,"title":"Die Giraglia und Macinaggio","subtitle":"","path":"chapters/02-die-giraglia-und-macinaggio","status":"in_progress","sections_total":1,"sections_approved":0,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0},"sections":[
+{"id":"sec-02-01-ueberblick","number":"2.1","title":"Überblick","path":"chapters/02-die-giraglia-und-macinaggio/sections/01-ueberblick.md","status":"planned","fact_check":"requested","approvals":{"writing":false,"section":false},"has_goal":true,"has_summary":true,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0}}
+]},
+{"id":"ch-03-bastia","number":3,"title":"Bastia","subtitle":"","path":"chapters/03-bastia","status":"in_progress","sections_total":1,"sections_approved":0,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0},"sections":[
+{"id":"sec-03-01-ueberblick","number":"3.1","title":"Überblick","path":"chapters/03-bastia/sections/01-ueberblick.md","status":"planned","fact_check":"requested","approvals":{"writing":false,"section":false},"has_goal":true,"has_summary":true,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0}}
+]}
+]}
