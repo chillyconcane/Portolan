@@ -1,0 +1,23 @@
+{
+  "key": "test-golf-von-venedig",
+  "branch": "buch/test-golf-von-venedig",
+  "title": "Golf von Venedig",
+  "bbox": [
+    11.85,
+    44.75,
+    13.35,
+    45.9
+  ],
+  "places": [
+    "Porto Viro",
+    "Chioggia",
+    "Venezia",
+    "Caorle",
+    "Lignano Sabbiadoro"
+  ],
+  "png_sha256": "ec5031c6d17fcb89545901bbffb3721f5e04239506fd38c4ad72c7e10cca95c6",
+  "status": "stored",
+  "path": "/home/oe6pld/Dokumente/ChatGPT/Portolan/test-skizzen-20261204/books/test-golf-von-venedig",
+  "image_id": "ref-img-gebietsskizze-golf-von-venedig",
+  "image_file": "reference-images/ref-img-gebietsskizze-golf-von-venedig.png"
+}
