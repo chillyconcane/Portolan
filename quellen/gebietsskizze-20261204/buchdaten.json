@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/nordaegaeis",
+  "source_commit": "a4bdfd21736a20b44311bb64d0012c5af0b0eb7b",
+  "title": "Nordägäis – Euböa, Sporaden, Chalkidiki und die Inseln der Ostägäis",
+  "title_short": "Nordägäis",
+  "subtitle": "Euböa, Sporaden, Chalkidiki und die Inseln der Ostägäis",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
