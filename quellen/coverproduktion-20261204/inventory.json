@@ -1,0 +1,11 @@
+[
+  {
+    "slug": "test-kvarner",
+    "branch": "buch/test-kvarner",
+    "sha": "1c858390a77cf3b6755c0da4927b079ed83c6013",
+    "library": {
+      "title_short": "Kvarner",
+      "title": "Kvarner"
+    }
+  }
+]
