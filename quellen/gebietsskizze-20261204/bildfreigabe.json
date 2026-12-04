@@ -1,0 +1,31 @@
+{
+  "book_branch": "buch/nordaegaeis",
+  "reviewed_book_commit": "a4bdfd21736a20b44311bb64d0012c5af0b0eb7b",
+  "approved_at": "2026-12-04T00:29:52+01:00",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170383514
+  },
+  "confirmation": "Alle 42 als Buchbilder freigeben – ausdrückliche Antwort im Chat am 04.12.2026 auf die vorgelegte vollständige Medienübersicht. Keine Druckfreigabe.",
+  "images": [
+    {
+      "id": "ref-img-gebietsskizze-nordaegaeis-skizzenstil-2026-12-04",
+      "file": "reference-images/ref-img-gebietsskizze-nordaegaeis-skizzenstil-2026-12-04.png",
+      "sha256": "98dbbe9b5f0f3f52463443e6eec7f9f88a8f87b07cb6ec087b334ee071e7b2db"
+    },
+    {
+      "id": "ref-img-cover-nordaegaeis-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-nordaegaeis-portolan-2026-12-04.png",
+      "sha256": "72ef9fb9303b2363b756cff9066ba1fb71173664d95bdca5ff360c332661bc86"
+    }
+  ],
+  "cover_components": {
+    "front.png": "72ef9fb9303b2363b756cff9066ba1fb71173664d95bdca5ff360c332661bc86",
+    "back.png": "fb2c9cdf565abf5ce580f95ef31d5d2f8ed5105d28d1bc565e646c622f4c368c",
+    "spine.png": "2c1e6dd6a42f1c3264e11cdb7ed79a31cc1830ece7a90331c84aec0394c63820",
+    "umschlag-vorschau.png": "c6b77dfee5129fc7d8d72c9e8f283226080baee8d9a79704d59a822a5dfd1655"
+  },
+  "print_ready": false
+}
