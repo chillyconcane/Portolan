@@ -85,24 +85,33 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Centuri und die westliche Steilküste
       path: chapters/01-centuri-und-die-westseite-des-cap-corse/sections/01-ueberblick.md
+    - id: sec-01-02-ankergrund-und-vorgelagerte-baenke
+      title: Ankergrund und vorgelagerte Bänke
+      path: chapters/01-centuri-und-die-westseite-des-cap-corse/sections/02-ankergrund-und-vorgelagerte-baenke.md
   - id: ch-02-die-giraglia-und-macinaggio
     title: Die Giraglia und Macinaggio
     path: chapters/02-die-giraglia-und-macinaggio
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Giraglia, Sainte-Marie und Macinaggio
       path: chapters/02-die-giraglia-und-macinaggio/sections/01-ueberblick.md
+    - id: sec-02-02-schutzinseln-am-kap
+      title: Schutzinseln am Kap
+      path: chapters/02-die-giraglia-und-macinaggio/sections/02-schutzinseln-am-kap.md
   - id: ch-03-bastia
     title: Bastia
     path: chapters/03-bastia
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Drei getrennte Hafenbereiche
       path: chapters/03-bastia/sections/01-ueberblick.md
+    - id: sec-03-02-reede-und-verkehrsraeume
+      title: Reede und Verkehrsräume
+      path: chapters/03-bastia/sections/02-reede-und-verkehrsraeume.md
 public:
   show: true
 style:
@@ -126,3 +135,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

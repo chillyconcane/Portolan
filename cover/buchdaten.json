@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-korsika-cap-corse-und-bastia",
+  "source_commit": "b66e38c95d91614457895c2f2117b104c06bc4e2",
+  "title": "Cap Corse und Bastia",
+  "title_short": "Cap Corse und Bastia",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

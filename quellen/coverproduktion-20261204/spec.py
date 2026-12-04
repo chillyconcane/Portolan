@@ -1,0 +1,1 @@
+SPECS={'revier-korsika-cap-corse-und-bastia': ([9.2, 42.65, 9.6, 43.1], [('Capo Bianco', 43, 9.35), ('Giraglia', 43.03333333333333, 9.4), ('Finocchiarola', 42.983333333333334, 9.466666666666667), ('Capo Sagro', 42.8, 9.5), ('Bastia', 42.7, 9.45)])}
