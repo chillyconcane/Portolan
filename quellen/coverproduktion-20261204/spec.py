@@ -1,0 +1,1 @@
+SPECS={'revier-nordaegaeis-samothraki-limnos-und-agios-efstratios': ([24.85, 39.4, 25.95, 40.65], [('Samothraki', 40.45, 25.583333333333332), ('Zourafa', 40.46666666666667, 25.833333333333332), ('Myrina', 39.86666666666667, 25.05), ('Moudros', 39.833333333333336, 25.25), ('Agios Efstratios', 39.53333333333333, 25.033333333333335)])}

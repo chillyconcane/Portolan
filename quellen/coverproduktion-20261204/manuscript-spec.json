@@ -1,0 +1,121 @@
+{
+  "branch": "buch/revier-nordaegaeis-samothraki-limnos-und-agios-efstratios",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.20.18–20.21,20.28–20.29; gedruckte S.296–299, PDF-S.278–281.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-samothraki",
+      "sections": [
+        {
+          "title": "Samothraki und Kamariotissa",
+          "manuscript": "Samothraki erhebt sich als teilweise bewaldete Marmorinsel bis zum 1.611 m hohen Fengari. Das westliche Kap Akrotiri bleibt dagegen niedrig. Östlich davon liegt Kamariotissa am Kopf seiner Bucht. Die NGA beschreibt einen durch Wellenbrecher geschützten, überwiegend von Fischerei und Fähren genutzten Hafen mit 2,2–7 m. Westnordwestlich des Wellenbrecherkopfs nennt sie in etwa 200 m Abstand eine Reede auf 25–30 m. [@src-nga-pub132-2020-stand2024, Abschn. 20.28, S. 299]"
+        },
+        {
+          "title": "Zourafa und Entfernungstäuschung",
+          "manuscript": "Östlich der Nordostspitze Samothrakis liegt Zourafa, ein gefährlicher rund 30 m langer Felsrücken, überwiegend überspült und nur an zwei Stellen wenig über Wasser. Südlich des dortigen Feuers nennt die NGA 4 m. In der Umgebung wurde 2 kn Oststrom beobachtet. Nachts und bei schlechter Sicht erschwert die unmittelbare Nähe des hohen Inselinneren besonders bei Akrotiri die Entfernungsschätzung. [@src-nga-pub132-2020-stand2024, Abschn. 20.29, S. 299]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-limnos-myrina",
+      "sections": [
+        {
+          "title": "Myrina und die Westküste",
+          "manuscript": "Myrina liegt auf dem niedrigen Hals eines 116 m hohen Felsvorsprungs mit Burg zwischen zwei Buchten. Der kleine Hafen liegt am nordöstlichen Kopf der südlichen Bucht. Die NGA nennt bis 5,2 m an den Kais. Vor dem Wellenbrecherkopf liegen auf rund 18 m Sand Ankerstellen, doch der Halt wird ausdrücklich als schlecht bezeichnet. Westnordwestlich des Burgvorsprungs liegt eine abgesetzte 10-m-Stelle. Südlich stehen bei Tigani Felsen, ein trockenfallender Stein und eine 1,4-m-Stelle vor. [@src-nga-pub132-2020-stand2024, Abschn. 20.21, S. 297]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-limnos-moudros",
+      "sections": [
+        {
+          "title": "Moudros: großer innerer Ankerraum",
+          "manuscript": "Die große Moudros-Bucht schneidet tief in die Südseite Limnos ein. Die Kaps Velanidia und Koumbi sowie die riffverbundene Insel Koumbi begrenzen den Zugang. Drei Fahrwasser führen in den inneren Raum; der mittlere ist laut NGA rund 0,2 sm breit und besitzt 11,3 m geringste Tiefe. Moudros liegt am Ostufer mit einer auffälligen zweiturmigen Kathedrale und kleinem Hafen für Fähren und Fischerei. [@src-nga-pub132-2020-stand2024, Abschn. 20.20, S. 297]"
+        },
+        {
+          "title": "Ankergrund, Sperrraum und Ostgefahren",
+          "manuscript": "Die NGA beschreibt Moudros als hervorragenden Sommerankerraum auf Schlick und führt auch eine Meldung zur Wintertauglichkeit an. Im inneren Becken sind 11–18 m auf Sand und Schlick genannt, ausgenommen ein beschränkter Nordbereich und die ausgewiesenen Untiefen. Im Osten Limnos liegt weit vor der Küste Keros mit zahlreichen felsigen Stellen und einer geringsten Tiefe von 1,5 m. Das große flache Vorfeld ist von der tiefen Moudros-Anfahrt zu unterscheiden. [@src-nga-pub132-2020-stand2024, Abschn. 20.19–20.20, S. 297]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-agios-efstratios",
+      "sections": [
+        {
+          "title": "Agios Efstratios und sein Vorfeld",
+          "manuscript": "Agios Efstratios erreicht im Südosten 298 m und ist von Felsen und Untiefen gesäumt. Der gleichnamige Ort liegt am Kopf einer kleinen Bucht an der Nordwestküste; ein Wellenbrecher schützt den Kleinfahrzeughafen. Die NGA enthält hier keinen vollständigen Tiefenplan des Hafens. Am Nordkap Kalamaki ist die kleine Insel Agioi Apostoli durch ein Riff mit der Hauptinsel verbunden. An der Ostseite liegen unreiner Grund, weitere Felsen und ein als gefährlich bezeichnetes Wrack nahe einem vorgelagerten Inselchen. [@src-nga-pub132-2020-stand2024, Abschn. 20.18, S. 296–297]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-hnhs-ntm-20261204",
+      "type": "webpage",
+      "title": "Notices to Mariners",
+      "author": [
+        {
+          "literal": "Hellenic Navy Hydrographic Service"
+        }
+      ],
+      "URL": "https://hnhs.gr/en/online-services/notices-to-mariners/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "map": {
+    "bbox": [
+      24.85,
+      39.4,
+      25.95,
+      40.65
+    ],
+    "places": [
+      {
+        "label": "Samothraki",
+        "lat": 40.45,
+        "lon": 25.583333333333332,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "20.28, S.299"
+      },
+      {
+        "label": "Zourafa",
+        "lat": 40.46666666666667,
+        "lon": 25.833333333333332,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "20.29, S.299"
+      },
+      {
+        "label": "Myrina",
+        "lat": 39.86666666666667,
+        "lon": 25.05,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "20.21, S.297"
+      },
+      {
+        "label": "Moudros",
+        "lat": 39.833333333333336,
+        "lon": 25.25,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "20.20, S.297"
+      },
+      {
+        "label": "Agios Efstratios",
+        "lat": 39.53333333333333,
+        "lon": 25.033333333333335,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "20.18, S.296"
+      }
+    ],
+    "labels": [],
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+  },
+  "cover_back": "Samothraki, Limnos und Agios Efstratios bilden drei deutlich getrennte Inselräume der nördlichen Ägäis. Kamariotissa liegt am westlichen Samothraki, Myrina an Limnos Westseite und Moudros im tiefen südlichen Einschnitt. Agios Efstratios besitzt seinen kleinen Hafen an der Nordwestküste der Insel.\n\nDer hohe Fengari bestimmt Samothrakis Erscheinung. Limnos bleibt niedriger, ist aber von Buchten tief gegliedert und an mehreren Seiten von ausgedehnten Untiefen begleitet. Agios Efstratios steigt im Südosten kräftig an und besitzt felsige Küstenränder mit kleineren vorgelagerten Inselchen und Flachstellen.\n\nDer große Ankerraum von Moudros unterscheidet sich vom schlechten Halt vor Myrina. Östlich Limnos reicht Keros weit ins offene Wasser; Zourafa bildet eine niedrige gefährliche Felsbank östlich Samothrakis. Hohe Inselkonturen können bei schlechter Sicht die Entfernungsbeurteilung zu niedrigen Kaps erschweren."
+}
