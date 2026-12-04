@@ -1,0 +1,30 @@
+---
+id: sec-05-01-einreise-und-papiere
+number: '5.1'
+title: Einreise und Papiere
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 5.1 Einreise und Papiere
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Papiere, Befähigungsnachweise, Steuern und Abgaben, Regeln für Ankern und Liegeplätze.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Für Yachten unter der Flagge eines EU-Staats, die aus einem anderen Schengen-Staat kommen, gibt es keine Ein- oder Ausklarierung; das gilt auch für die Fahrt von Frankreich über Cap Cerbère nach Spanien. An Bord gehören die Schiffspapiere (Registrierung oder Flaggenzertifikat), der Nachweis der Haftpflichtversicherung, die Funklizenz und die Ausweise der Besatzung. Der Skipper braucht den Befähigungsnachweis, den der Flaggenstaat für Größe und Fahrtgebiet verlangt; unter Umständen ist es der Schein seines Wohnsitz- oder Heimatlands. Spanien hat die UNECE-Resolution 40 nicht übernommen, die britische RYA empfiehlt trotzdem, das Internationale Zertifikat (ICC) mitzuführen. Welche ausländischen Scheine für spanisch geflaggte Boote gelten, auch für Charteryachten ohne Skipper, regelt Anhang IX des Real Decreto 875/2014 in der Fassung von 2021. Die Behörden können die Scheine an Bord kontrollieren.
+
+Yachten aus Nicht-EU-Staaten oder aus Gibraltar klarieren im ersten spanischen Hafen ein, in dem Zoll und Grenzpolizei vertreten sind. Eine amtliche Liste dieser Häfen an der Ostküste wurde nicht ermittelt.
