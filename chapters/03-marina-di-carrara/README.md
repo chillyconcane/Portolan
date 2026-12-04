@@ -1,23 +1,12 @@
 # Kapitel 3 – Marina di Carrara
 
-## Kurzbeschreibung
-
-Hafen und Küste bis Marina di Massa.
-
-## Ziel des Kapitels
-
-Marina di Carrara so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
+| 3.1 | Marina di Carrara | `revision` |
+| 3.2 | Ergänzende amtliche Einordnung | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

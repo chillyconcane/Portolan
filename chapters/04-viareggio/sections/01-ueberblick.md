@@ -1,28 +1,27 @@
 ---
 id: sec-04-01-ueberblick
 number: '4.1'
-title: Überblick
-status: planned
+title: Viareggio und die Sandküste
+status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
-
-# 4.1 Überblick
+# 4.1 Viareggio und die Sandküste
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Quellenbasierte Revierbeschreibung.
 
 ## Kurzbeschreibung
 
-Hafen und Ansteuerung.
+Viareggio und die Sandküste nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 222–223, 228–229; PDF-Seiten 231–232, 237–238.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Zwischen Forte dei Marmi und Viareggio begleitet eine fast geschlossene Bebauung die niedrige Sandküste, dahinter stehen Pinienwälder. Viareggios Hafen und Marina liegen an der Mündung des Burlamacca-Kanals hinter Wellenbrechern. Die NGA nennt ausgewiesene Reeden auf 10–12 m, untersagt aber Stoppen innerhalb 1 sm vor der Einfahrt. Ein gefährliches, dicht unter der Oberfläche liegendes zementbeladenes Wrack liegt nahe nordwestlich der Einfahrt. Die Tiefen und Bänke vor den Flussmündungen ändern sich; die Quelle rät auf Küstentransit mindestens 1 sm Abstand. Die gedruckte Liste der Reede-Koordinaten enthält auffällige Breitenwidersprüche und wird hier nicht als Positionsanweisung wiederholt. [@src-nga-pub131-2025, Abschn. 10.27, S. 229]

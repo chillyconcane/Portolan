@@ -1,0 +1,1 @@
+SPECS={'revier-ligurien-und-toskana-golf-von-la-spezia-und-versilia': ([9.65, 43.75, 10.4, 44.2], [('Palmaria', 44.03333333333333, 9.85), ('Tino', 44.016666666666666, 9.85), ('La Spezia', 44.1, 9.833333333333334), ('Carrara', 44.03333333333333, 10.033333333333333), ('Viareggio', 43.86666666666667, 10.25)])}

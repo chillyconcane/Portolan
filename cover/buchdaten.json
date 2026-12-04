@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-ligurien-und-toskana-golf-von-la-spezia-und-versilia",
+  "source_commit": "f8148d2a65ee69e115f2057192ae64b344944d64",
+  "title": "Golf von La Spezia und Versilia",
+  "title_short": "Golf von La Spezia und Versilia",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

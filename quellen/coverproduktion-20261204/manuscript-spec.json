@@ -1,0 +1,169 @@
+{
+  "branch": "buch/revier-ligurien-und-toskana-golf-von-la-spezia-und-versilia",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 222–223, 228–229; PDF-Seiten 231–232, 237–238.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-portovenere-und-palmaria",
+      "sections": [
+        {
+          "title": "Portovenere und die Inselpassagen",
+          "manuscript": "Portovenere liegt am geschützten nordwestlichen Rand des Golfs hinter Palmaria. Die kleine Hafenanlage wird durch zwei Molen geschützt; ihre Reede bietet nach der NGA 10–12 m über gut haltendem Schlamm und Westwindschutz. Der enge Durchlass zwischen Punta San Pietro und Palmaria ist nur für kleine Fahrzeuge geeignet. Zwischen Palmaria und Tino liegen 27 m, doch kann nach starkem Wind erheblicher Strom stehen; die NGA nennt 6 kn als Geschwindigkeitsgrenze. Tinetto ist durch Felsrücken mit Tino verbunden, südlich setzen sich Gefahren fort. Kabel-, Anker- und Fischereiverbote sowie das Schutzgebiet sind von den hydrographisch passierbaren Flächen zu unterscheiden. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 10.22–10.23, S. 222–223]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-la-spezia-und-lerici",
+      "sections": [
+        {
+          "title": "La Spezia, Lerici und die innere Reede",
+          "manuscript": "Der Golf reicht zwischen Tino und Capo Corvo rund 5,5 sm nach Nordwesten. Berge und der lange freiliegende Innenwellenbrecher schützen die große Reede. La Spezia besitzt Handelshäfen und eine bedeutende Marinebasis. Die NGA nennt am östlichen Durchlass 228 m Breite und 11 m Tiefe, im westlichen Hauptfahrwasser 410 m Breite und 13,9 m Baggertiefe. Innen besteht gut haltender zäher Schlamm auf 6–12 m; Ankerplätze sind unterschiedlichen Nutzern zugewiesen. Muschelkulturen, Kabel, militärische Übungsräume und geregelte Verkehrswege schränken den Golf ein. Für Lericis Yachtliegeplätze enthält die ausgewertete Passage keine eigene Tiefenstaffelung. [@src-nga-pub131-2025, Abschn. 10.23–10.24, S. 223, 228]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-marina-di-carrara",
+      "sections": [
+        {
+          "title": "Marina di Carrara",
+          "manuscript": "Marina di Carrara liegt vor der niedrigen Sandküste unter den weithin erkennbaren Marmorbrüchen der Apuanischen Alpen. Der durch Wellenbrecher geschützte Hafen dient insbesondere dem Güterverkehr. Die NGA nennt bis 11 m Baggertiefe an den Handelsliegestellen, zugleich Versandung und veränderliche Tiefen auch in den Ansteuerungen. Starker Südwestwind erzeugt beträchtliche See im Hafen. Molenköpfe sind wegen unterseeischer Fundamente weiträumig freizuhalten. Die äußeren ausgewiesenen Ankerplätze sind zugewiesene Warteflächen für Handelsschiffe und keine frei austauschbaren Yachtankerplätze. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 10.25–10.26, S. 228–229]"
+        },
+        {
+          "title": "Ergänzende amtliche Einordnung",
+          "manuscript": "Die Region Toscana ordnet Marina di Carrara zusammen mit La Spezia der Autorità di Sistema Portuale del Mar Ligure Orientale zu. Damit sind die für Tiefen, Liegeplatzzuweisung und bauliche Veränderungen zuständigen Hafeninformationen von denen anderer toskanischer Häfen zu unterscheiden. Die regionale Übersicht enthält keine zusätzliche aktuelle Tiefenfreigabe. Recherche: 04.12.2026. [@src-regione-toscana-porti]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-viareggio",
+      "sections": [
+        {
+          "title": "Viareggio und die Sandküste",
+          "manuscript": "Zwischen Forte dei Marmi und Viareggio begleitet eine fast geschlossene Bebauung die niedrige Sandküste, dahinter stehen Pinienwälder. Viareggios Hafen und Marina liegen an der Mündung des Burlamacca-Kanals hinter Wellenbrechern. Die NGA nennt ausgewiesene Reeden auf 10–12 m, untersagt aber Stoppen innerhalb 1 sm vor der Einfahrt. Ein gefährliches, dicht unter der Oberfläche liegendes zementbeladenes Wrack liegt nahe nordwestlich der Einfahrt. Die Tiefen und Bänke vor den Flussmündungen ändern sich; die Quelle rät auf Küstentransit mindestens 1 sm Abstand. Die gedruckte Liste der Reede-Koordinaten enthält auffällige Breitenwidersprüche und wird hier nicht als Positionsanweisung wiederholt. [@src-nga-pub131-2025, Abschn. 10.27, S. 229]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-amp-cinque-2026",
+      "type": "webpage",
+      "title": "Disciplinare AMP Cinque Terre 2026",
+      "author": [
+        {
+          "literal": "Parco Nazionale delle Cinque Terre"
+        }
+      ],
+      "URL": "https://www.parconazionale5terre.it/pdf/Disciplinare-AMPCinque%20Terre-2026.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Gültig für 2026 vorbehaltlich höherer Normen; abgerufen 04.12.2026."
+    },
+    {
+      "id": "src-regione-toscana-porti",
+      "type": "webpage",
+      "title": "Porti: autorità competenti",
+      "author": [
+        {
+          "literal": "Regione Toscana"
+        }
+      ],
+      "URL": "https://www.regione.toscana.it/it/porti",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Recherche 04.12.2026. Keine pauschale Einlauf- oder Tiefengarantie."
+    }
+  ],
+  "map": {
+    "bbox": [
+      9.65,
+      43.75,
+      10.4,
+      44.2
+    ],
+    "places": [
+      {
+        "label": "Palmaria",
+        "lat": 44.03333333333333,
+        "lon": 9.85,
+        "source": "src-nga-pub131-2025",
+        "locator": "10.22, S. 222"
+      },
+      {
+        "label": "Tino",
+        "lat": 44.016666666666666,
+        "lon": 9.85,
+        "source": "src-nga-pub131-2025",
+        "locator": "10.22, S. 222"
+      },
+      {
+        "label": "La Spezia",
+        "lat": 44.1,
+        "lon": 9.833333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "10.24, S. 223"
+      },
+      {
+        "label": "Carrara",
+        "lat": 44.03333333333333,
+        "lon": 10.033333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "10.26, S. 228"
+      },
+      {
+        "label": "Viareggio",
+        "lat": 43.86666666666667,
+        "lon": 10.25,
+        "source": "src-nga-pub131-2025",
+        "locator": "10.27, S. 229"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Palmaria",
+        "lat": 44.03333333333333,
+        "lon": 9.85,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Tino",
+        "lat": 44.016666666666666,
+        "lon": 9.85,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "La Spezia",
+        "lat": 44.1,
+        "lon": 9.833333333333334,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Carrara",
+        "lat": 44.03333333333333,
+        "lon": 10.033333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Viareggio",
+        "lat": 43.86666666666667,
+        "lon": 10.25,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+  },
+  "cover_back": "Der Golf von La Spezia liegt hinter Palmaria und Tino und reicht zwischen hohen Küsten bis zur großen inneren Reede. Nach Osten und Süden folgt die niedrige Versilia mit Marina di Carrara und Viareggio unter den Apuanischen Alpen.\n\nPortovenere besitzt eine geschützte kleine Bucht, während La Spezias weite Hafenräume Handel und Marine aufnehmen. Inselpassagen, freiliegender Wellenbrecher und festgelegte Verkehrswege gliedern den Golf. Muschelkulturen, Kabel und militärische Nutzungsflächen begrenzen dort die scheinbar frei verfügbaren Wasserflächen und die tatsächlichen Ankerplätze.\n\nAn der offenen Sandküste bestimmen Versandung und veränderliche Mündungsbänke die Hafenzugänge stärker. Südwestwind kann selbst in geschützte Becken erhebliche See tragen. Carraras Handelsreeden und Viareggios Ansteuerung verlangen deshalb eine andere Beurteilung als die tiefere, durch Berge und Inseln gedeckte Golfreede."
+}

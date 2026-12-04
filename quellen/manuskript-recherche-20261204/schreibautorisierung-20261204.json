@@ -1,0 +1,11 @@
+{
+  "repository": "chillyconcane/Portolan",
+  "verified_actor": "chillyconcane",
+  "verified_user_id": 351102904,
+  "verification": "GitHub-Connector get_user_login und get_repo; Eigentümer-ID identisch, permissions.push true. Lokal vom koordinierenden Agenten bereitgestellter Nachweis.",
+  "user_instruction": "abschnitte selbständig nach quelle erstellen",
+  "writing_authorized": true,
+  "section_finalization_authorized": false,
+  "source_head": "f8148d2a65ee69e115f2057192ae64b344944d64",
+  "owner_proof_sha256": "f73da0c21547dc08f8f3c5e5089b96bb9b2d6c343bda2bdef1236b54261ffecb"
+}
