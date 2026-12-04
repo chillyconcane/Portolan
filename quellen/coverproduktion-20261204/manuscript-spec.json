@@ -1,0 +1,173 @@
+{
+  "branch": "buch/revier-costa-del-sol-costa-del-sol",
+  "source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 2.3–2.14, gedruckte S. 27–33, PDF-S. 37–43. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-sotogrande-und-estepona",
+      "sections": [
+        {
+          "title": "Sotogrande und die Küste nach Estepona",
+          "manuscript": "Die NGA beschreibt nördlich der Mündung des Guadiaro einen ausgedehnten, durch Wellenbrecher geschützten Yachthafen. Die Flussmündung selbst besitzt einen flachen Barren und ist nicht mit der Marinaeinfahrt gleichzusetzen. Bei Punta de la Chullera liegen Riff und Wachturm; weiter nordöstlich folgen die Felsen um Piedra Alcorrín. Laja de Salto de la Mora ist eine trockenfallende, gewöhnlich brechende Untiefe vor der Küste und verlangt Abstand. [@src-nga-pub131-2025, Abschn. 2.3–2.5, S. 27]"
+        },
+        {
+          "title": "Estepona",
+          "manuscript": "Der Yachthafen liegt zwischen Punta de la Sal Vieja und Punta de la Doncella. Die NGA nennt eine 80 m breite Einfahrt und im damaligen Stand 5 m im Eingang, 3 bis 4,5 m in den Becken. Das achteckige Feuergebäude auf Doncella ist eine beschriebene Landmarke. Küstennah liegen Felsköpfe; vor Guadalmaza weist die Quelle Ankerverbote und eine weitere felsige Untiefe aus. Die Tiefenangaben ersetzen keine aktuelle Hafenpeilung. [@src-nga-pub131-2025, Abschn. 2.6, S. 28]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-puerto-banus-und-marbella",
+      "sections": [
+        {
+          "title": "Puerto Banús",
+          "manuscript": "Puerto Banús liegt östlich des Torre de Duque und wird durch Wellenbrecher geschützt. Westlich liegt das ufernahe Riff Laja de Duque. Für die Hafenbecken nennt die NGA 3 bis 7,5 m, warnt aber zugleich vor Versandung. Die Sierra de Marbella fällt zum Küstenraum ab und bildet mit ihren Gipfeln das markante Hinterland. Diese Großlandmarken dienen der Zuordnung der Küstenabschnitte; sie bestimmen nicht die Einfahrt zwischen Molen und Untiefen. [@src-nga-pub131-2025, Abschn. 2.7, S. 28]"
+        },
+        {
+          "title": "Marbella und Cabopino",
+          "manuscript": "Die NGA unterscheidet den Fischereihafen, den städtischen Yachthafen und weitere kleine Schutzmolen. Sie nennt für den städtischen Yachthafen nur geringe Tiefen; vorgelagert liegen zahlreiche künstliche Fischhabitate. Der als sandig beschriebene Ankergrund vor dem Fischereihafen gilt ausdrücklich für ablandigen Wind. Cabopino weiter östlich ist flach und wird der Vorlage zufolge zeitweise wegen Versandung geschlossen. Eine solche Quellenmeldung belegt weder heutige Öffnung noch Sperre. [@src-nga-pub131-2025, Abschn. 2.7–2.8, S. 28–29]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-fuengirola-und-benalmadena",
+      "sections": [
+        {
+          "title": "Fuengirola",
+          "manuscript": "Punta de Calaburras ist eine gut erkennbare Landspitze; die Sierra de Mijas mit dem weißen Ortsband am Südhang erhebt sich dahinter. Fuengirolas Wellenbrecherhafen dient Yachten und Fischereifahrzeugen. Die ehemalige Reede südöstlich des Hafens ist nach NGA durch ein Fischhabitat belegt. Nordöstlich liegen Aquakulturflächen mit künstlichen Riffen, denen die Vorlage ausdrücklich Abstand verlangt. [@src-nga-pub131-2025, Abschn. 2.8–2.9, S. 29]"
+        },
+        {
+          "title": "Benalmádena",
+          "manuscript": "Der ausgedehnte Yachthafen liegt nordöstlich Punta Negra und besitzt nach NGA Tiefen bis 4 m; zugleich wird Versandung gemeldet. Südlich der Südmole liegt Laja de Bermeja, ein felsiger Untiefenbereich mit damals angegebenen 2,5 m. Ein Fischhabitat setzt sich nordöstlich des Hafens fort. Ein weiter Schwenk vor der Einfahrt ist daher nicht allein nach der Lage der Molenköpfe zu planen. [@src-nga-pub131-2025, Abschn. 2.9, S. 29]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-malaga",
+      "sections": [
+        {
+          "title": "Bucht und Hafenbild",
+          "manuscript": "Die Bucht von Málaga liegt zwischen Torremolinos und Punta de los Cantales vor hohem Hinterland. Der Hafen wird durch zwei Wellenbrecher geschützt und umfasst zwei Hauptbecken sowie den Innenhafen. Kathedrale, Stierkampfarena und Castillo de Gibralfaro bilden die markanten Gebäude im Stadtbild. Südostwind kann nach NGA schwere Dünung im Außenhafen verursachen. [@src-nga-pub131-2025, Abschn. 2.10–2.12, S. 29–31]"
+        },
+        {
+          "title": "Zufahrten und Reeden",
+          "manuscript": "Die NGA beschreibt kommerzielle, Fähr-, Kreuzfahrt-, Fischerei- und Ro-Ro-Anlagen getrennt. Ihre zugewiesenen Reeden liegen östlich und südöstlich des Wellenbrechers. Im Ansteuerungsraum liegen Kabel, gefährliche Wracks und eine Rohrleitung vor der Guadalmedina-Mündung. Südwestlich der Einfahrt sind Verbotsbereiche zu meiden. Diese Industrie- und Verkehrsflächen sind keine frei verfügbaren Yachtliegeplätze; Hafen- und Marinaweisung bleiben mit aktuellem Stand zu klären. [@src-nga-pub131-2025, Abschn. 2.11–2.12, S. 30–32]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-caleta-de-velez-und-nerja",
+      "sections": [
+        {
+          "title": "Caleta de Vélez und Torre del Mar",
+          "manuscript": "Die niedrige Punta de Vélez-Málaga wächst durch Flussablagerungen seewärts und darf nach NGA nicht eng passiert werden. Caleta de Vélez besitzt einen durch Wellenbrecher geschützten Kleinfahrzeughafen. Östlich davon reicht eine Abwasserleitung seewärts. Die Reede vor Torre del Mar bietet nach der Vorlage bei ablandigem Wind Sand- und Schlammgrund; zahlreiche Aquakulturflächen begrenzen die nutzbaren Räume. [@src-nga-pub131-2025, Abschn. 2.13, S. 32–33]"
+        },
+        {
+          "title": "Torrox und Nerja",
+          "manuscript": "Punta de Torrox ist niedrig und trägt ein Feuer; das Hinterland steigt allmählich an. Die NGA nennt vor Nerja 15 bis 20 m über Sand und benachbarten Felsgrund. Die offene Reede ist dadurch nicht zu einem allseitig geschützten Ankerplatz erklärt. Rohrleitungen ziehen sich abschnittsweise weit vor die Küste. Die amtliche andalusische Hafenübersicht führt Caleta de Vélez weiterhin als Fischerei- und Sportboothafen, Stand Abruf 04.12.2026; sie bestätigt keine der älteren Tiefenangaben. [@src-appp-sistema-west] [@src-nga-pub131-2025, Abschn. 2.13–2.14, S. 32–33]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-appp-sistema-west",
+      "type": "webpage",
+      "title": "Sistema portuario andaluz",
+      "author": [
+        {
+          "literal": "Agencia Pública de Puertos de Andalucía"
+        }
+      ],
+      "URL": "https://www.puertosdeandalucia.es/la-agencia/documentacion/publicaciones/item/96-sistema-portuario-andaluz",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    }
+  ],
+  "map": {
+    "bbox": [
+      -5.45,
+      36.15,
+      -3.75,
+      36.85
+    ],
+    "places": [
+      {
+        "label": "Estepona",
+        "lat": 36.416666666666664,
+        "lon": -5.15,
+        "source": "src-nga-pub131-2025",
+        "locator": "2.6, S. 28 / PDF 38"
+      },
+      {
+        "label": "Puerto Banús",
+        "lat": 36.483333333333334,
+        "lon": -4.95,
+        "source": "src-nga-pub131-2025",
+        "locator": "2.7, S. 28 / PDF 38"
+      },
+      {
+        "label": "Fuengirola",
+        "lat": 36.53333333333333,
+        "lon": -4.616666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "2.9, S. 29 / PDF 39"
+      },
+      {
+        "label": "Málaga",
+        "lat": 36.71666666666667,
+        "lon": -4.416666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "2.12, S. 30 / PDF 40"
+      },
+      {
+        "label": "Nerja",
+        "lat": 36.75,
+        "lon": -3.8666666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "2.14, S. 33 / PDF 43"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Estepona",
+        "lon": -5.15,
+        "lat": 36.416666666666664,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Puerto Banús",
+        "lon": -4.95,
+        "lat": 36.483333333333334,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Fuengirola",
+        "lon": -4.616666666666667,
+        "lat": 36.53333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Málaga",
+        "lon": -4.416666666666667,
+        "lat": 36.71666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Nerja",
+        "lon": -3.8666666666666667,
+        "lat": 36.75,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+  },
+  "cover_back": "Die Costa del Sol zieht von der Guadiaro-Mündung über Estepona, Marbella und Fuengirola nach Málaga und weiter bis Nerja. Zwischen niedrigen Ufern stehen felsige Landspitzen; das Gebirge bildet weithin sichtbare Landmarken hinter einer vielfach dicht bebauten Küste und ihren Häfen.\n\nGroße Marinas wechseln mit Fischereihäfen, kleineren Schutzbecken und den ausgedehnten Handelsanlagen Málagas. Vor den Einfahrten liegen örtlich Riffe und felsige Untiefen. Versandung verändert mehrere Hafenbecken; künstliche Fischhabitate, Aquakulturflächen und Rohrleitungen unterbrechen scheinbar frei nutzbare Räume entlang der Küste.\n\nOffene Reeden bieten vielfach nur bei ablandigem Wind Schutz. Südost kann schwere Dünung in den Außenhafen Málagas schicken, während Mündungsablagerungen vor Vélez die Küstenlinie verändern. Die Wahl des Liegeplatzes hängt deshalb von Windrichtung, Grundbeschaffenheit und eindeutig bestimmter Hafenzufahrt ab."
+}
