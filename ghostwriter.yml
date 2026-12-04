@@ -4,7 +4,7 @@ project:
   title_short: "Ostadria"          # Kurztitel für Badge, Listen und Auflagen-Namen
   working_title: "Ostadria – Slowenien, Kroatien, Montenegro und Albanien"
   subtitle: ""
-  author: "CyberLefl325"
+  author: ""
   language: "de"
   translations_planned: [en, it]   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
   description_short: "Ein Revierführer für Skipper, die einen Törn an der Ostküste der Adria selbst planen: Küsten, Inseln, Kanäle, Häfen und Ankerplätze vom Golf von Triest über Slowenien und Kroatien bis Montenegro und Albanien, dazu Wind, Wetter und Strömung, mit nachgeprüften und belegten Angaben."   # ein Satz
