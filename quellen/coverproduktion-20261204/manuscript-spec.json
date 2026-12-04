@@ -1,0 +1,144 @@
+{
+  "branch": "buch/revier-sizilien-und-malta-strasse-von-messina-und-nordostkueste",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 336–339, 386–389; PDF-Seiten: Sektor 13, gedruckt 336–339 = PDF 343–346; Sektor 15, gedruckt 386–389 = PDF 392–395.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-die-strasse-von-messina",
+      "sections": [
+        {
+          "title": "Meerenge, Strom und Verkehrswege",
+          "manuscript": "Die Straße von Messina verbindet Tyrrhenisches und Ionisches Meer zwischen Sizilien und Kalabrien. Im Winter können Nord- und Nordoststürme mit südlichen Winden zusammentreffen und schwere unregelmäßige See erzeugen. Engstellen, Gegenströme und Wirbel verlangen eine nach Stromphase und Wetter geplante Passage. Im Bereich Punta Pezzo treten besonders kräftige Stromgrenzen auf. Die NGA beschreibt ein Verkehrstrennungsgebiet und einen VTS-Bereich mit Meldepflichten nach Fahrzeugart und Größe. Fähren queren die Meerenge und erzeugen zusätzliche Verkehrskomplexität. Die in der Ausgabe erwähnten Brückenpläne sind kein Nachweis eines tatsächlich vorhandenen Bauhindernisses. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 13.77–13.78, 15.32, S. 336–339, 389]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-messina",
+      "sections": [
+        {
+          "title": "Messina und die nördlichen Reeden",
+          "manuscript": "Messinas Hafen liegt hinter der gekrümmten Halbinsel San Raineri. Er ist nach Norden offen; starker Nord- und Nordostwind trägt Schwell hinein. Springzeitlicher nordsetzender Strom kann außen schwere See erzeugen. Die Reede Paradiso nördlich des Hafens besitzt laut NGA 50–70 m und guten Halt, aber gesondert bezeichnete Plätze; ein Platz ist wegen eines Wracks nicht verfügbar. Küstenkabel, Fährfahrwasser und Hafenbewegungen begrenzen die nutzbaren Flächen. Capo Peloro nördlich davon ist niedrig und sandig, mit vorliegenden Bänken und starkem Strömungseinfluss. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 15.31–15.35, S. 388–389]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-milazzo",
+      "sections": [
+        {
+          "title": "Milazzo: Fähr- und Industriehafen",
+          "manuscript": "Milazzo liegt an der Basis einer schmalen felsigen Halbinsel, deren nördliches Kap aus Westen oder Osten inselartig wirkt. Zwei Molen schützen das Hauptbecken; östlich liegen gesonderte Tanker- und LPG-Piers. Sommerlicher Ostsüdostwind erschwert gelegentlich das Liegen, kurze Nordoststürme können Reedefahrzeuge gefährden. Die NGA nennt für Fährliegeplätze unterschiedliche Grenztiefgänge von etwa 7–12 m. Vor der Hafeneinfahrt besteht ein Ankerverbot; größere Schiffe erhalten zugewiesene äußere Plätze. Unterseeische Vorsprünge reichen an einzelnen Molen bis 18 m vor den Kai. [@src-nga-pub131-2025, Abschn. 15.28–15.29, S. 386–388]\n\nMessina und Milazzo gehören zur Autorità di Sistema Portuale dello Stretto. Hafen- und Terminalangaben sind anhand ihrer aktuellen örtlichen Verfügungen zu prüfen. [@src-adsp-stretto]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-golf-von-patti-und-capo-d-orlando",
+      "sections": [
+        {
+          "title": "Patti und Capo d’Orlando",
+          "manuscript": "Der Golf von Patti ist eine große offene Bucht mit überwiegend steil abfallenden Ufern zwischen Capo Calavà und Capo Milazzo. Kleine Felsen säumen Calavàs Ostseite. Capo d’Orlando ist ein markanter, etwa 100 m hoher Felsvorsprung mit Kirche und Feuer; Riffe reichen bis etwa 0,5 sm hinaus. Zwischen den Kaps liegen sandige Küstenstrecken unter hohen Bergen. Die offene Bucht bietet keinen allseitigen Wetterschutz. Die ausgewertete NGA-Passage nennt für die neueren Freizeitliegeplätze bei Capo d’Orlando keine eigene Tiefenstaffelung; sie wird daher nicht aus Milazzos Handelsanlagen abgeleitet. [@src-nga-pub131-2025, Abschn. 15.26–15.28, S. 386]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-adsp-stretto",
+      "type": "webpage",
+      "title": "Autorità di Sistema Portuale dello Stretto – porti",
+      "author": [
+        {
+          "literal": "Autorità di Sistema Portuale dello Stretto"
+        }
+      ],
+      "URL": "https://adspstretto.it/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    }
+  ],
+  "map": {
+    "bbox": [
+      14.6,
+      38,
+      15.75,
+      38.4
+    ],
+    "places": [
+      {
+        "label": "Capo Peloro",
+        "lat": 38.266666666666666,
+        "lon": 15.65,
+        "source": "src-nga-pub131-2025",
+        "locator": "15.31, S. 388"
+      },
+      {
+        "label": "Paradiso",
+        "lat": 38.21666666666667,
+        "lon": 15.566666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "15.34, S. 389"
+      },
+      {
+        "label": "Capo Milazzo",
+        "lat": 38.266666666666666,
+        "lon": 15.233333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "15.28, S. 386"
+      },
+      {
+        "label": "Patti-Golf",
+        "lat": 38.166666666666664,
+        "lon": 15.083333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "15.27, S. 386"
+      },
+      {
+        "label": "Capo d’Orlando",
+        "lat": 38.166666666666664,
+        "lon": 14.75,
+        "source": "src-nga-pub131-2025",
+        "locator": "15.26, S. 386"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Capo Peloro",
+        "lat": 38.266666666666666,
+        "lon": 15.65,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Paradiso",
+        "lat": 38.21666666666667,
+        "lon": 15.566666666666666,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Capo Milazzo",
+        "lat": 38.266666666666666,
+        "lon": 15.233333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Patti-Golf",
+        "lat": 38.166666666666664,
+        "lon": 15.083333333333334,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Capo d’Orlando",
+        "lat": 38.166666666666664,
+        "lon": 14.75,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+  },
+  "cover_back": "Die Nordostküste Siziliens verbindet die Straße von Messina mit Milazzo, dem Golf von Patti und Capo d’Orlando. Niedrige Sandspitzen, steile Gebirgshänge und lange Strände wechseln innerhalb eines Reviers, das durch Fährverkehr und kräftige Strömungen besonders geprägt wird.\n\nMessinas Hafen liegt hinter der gekrümmten Halbinsel San Raineri und bleibt gegen nördlichen Schwell offen. Paradisos tiefe Reede besitzt eigene zugewiesene Plätze. In der Meerenge bilden Stromgrenzen, Wirbel und querende Fähren zusätzliche Bedingungen, die eine bloße Entfernung zu sichtbaren Küstenpunkten nicht erklärt.\n\nMilazzo verbindet Fährhafen und Industrieanlagen unter einem weit vorspringenden Kap. Der offene Golf von Patti bietet anderen Schutz als die inneren Hafenbecken. Felsbänke bei Capo d’Orlando, Kabel und geregelte Verkehrswege gliedern die Weiterfahrt entlang der hohen, stellenweise dicht besiedelten Nordküste."
+}

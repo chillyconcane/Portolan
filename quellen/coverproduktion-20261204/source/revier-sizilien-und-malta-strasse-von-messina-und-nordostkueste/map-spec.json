@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    14.6,
+    38,
+    15.75,
+    38.4
+  ],
+  "places": [
+    {
+      "label": "Capo Peloro",
+      "lat": 38.266666666666666,
+      "lon": 15.65,
+      "source": "src-nga-pub131-2025",
+      "locator": "15.31, S. 388"
+    },
+    {
+      "label": "Paradiso",
+      "lat": 38.21666666666667,
+      "lon": 15.566666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "15.34, S. 389"
+    },
+    {
+      "label": "Capo Milazzo",
+      "lat": 38.266666666666666,
+      "lon": 15.233333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "15.28, S. 386"
+    },
+    {
+      "label": "Patti-Golf",
+      "lat": 38.166666666666664,
+      "lon": 15.083333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "15.27, S. 386"
+    },
+    {
+      "label": "Capo d’Orlando",
+      "lat": 38.166666666666664,
+      "lon": 14.75,
+      "source": "src-nga-pub131-2025",
+      "locator": "15.26, S. 386"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Capo Peloro",
+      "lat": 38.266666666666666,
+      "lon": 15.65,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Paradiso",
+      "lat": 38.21666666666667,
+      "lon": 15.566666666666666,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Capo Milazzo",
+      "lat": 38.266666666666666,
+      "lon": 15.233333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Patti-Golf",
+      "lat": 38.166666666666664,
+      "lon": 15.083333333333334,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Capo d’Orlando",
+      "lat": 38.166666666666664,
+      "lon": 14.75,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}
