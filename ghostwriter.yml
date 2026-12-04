@@ -203,7 +203,7 @@ structure:
       title: Wasserflugzeuge
       path: chapters/06-sperr-und-schutzgebiete/sections/09-wasserflugzeuge.md
 public:
-  show: false
+  show: true
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
