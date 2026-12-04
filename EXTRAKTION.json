@@ -1,0 +1,178 @@
+{
+  "source_branch": "buch/cote-d-azur",
+  "source_commit": "e7f5765e3cba84e142ed2869ff4c47382ac99973",
+  "source_chapter_id": "ch-05-antibes-nizza-monaco-und-menton",
+  "source_chapter_path": "chapters/05-antibes-nizza-monaco-und-menton",
+  "source_chapter_title": "Antibes, Nizza, Monaco und Menton",
+  "target_branch": "buch/revier-cote-d-azur-antibes-nizza-monaco-und-menton",
+  "series": "ser-revier-cote-d-azur",
+  "base_program_commit": "c889257943e99e25121bc7a28399e99219ad4112",
+  "author": "",
+  "copied_words": 18,
+  "target_chapters": 6,
+  "target_sections": 6,
+  "mapping": [
+    {
+      "source_section_id": "sec-05-01-golfe-juan-und-cap-dantibes",
+      "source_path": "chapters/05-antibes-nizza-monaco-und-menton/sections/01-golfe-juan-und-cap-dantibes.md",
+      "source_manuscript_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+      "target_chapter_id": "ch-01-golfe-juan-und-cap-dantibes",
+      "sections": [
+        {
+          "id": "sec-01-01-ueberblick",
+          "path": "chapters/01-golfe-juan-und-cap-dantibes/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+          "content_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-05-02-antibes-und-die-baie-des-anges",
+      "source_path": "chapters/05-antibes-nizza-monaco-und-menton/sections/02-antibes-und-die-baie-des-anges.md",
+      "source_manuscript_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+      "target_chapter_id": "ch-02-antibes-und-die-baie-des-anges",
+      "sections": [
+        {
+          "id": "sec-02-01-ueberblick",
+          "path": "chapters/02-antibes-und-die-baie-des-anges/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+          "content_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-05-03-nizza",
+      "source_path": "chapters/05-antibes-nizza-monaco-und-menton/sections/03-nizza.md",
+      "source_manuscript_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+      "target_chapter_id": "ch-03-nizza",
+      "sections": [
+        {
+          "id": "sec-03-01-ueberblick",
+          "path": "chapters/03-nizza/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+          "content_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-05-04-villefranche-und-saint-jean-cap-ferrat",
+      "source_path": "chapters/05-antibes-nizza-monaco-und-menton/sections/04-villefranche-und-saint-jean-cap-ferrat.md",
+      "source_manuscript_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+      "target_chapter_id": "ch-04-villefranche-und-saint-jean-cap-ferrat",
+      "sections": [
+        {
+          "id": "sec-04-01-ueberblick",
+          "path": "chapters/04-villefranche-und-saint-jean-cap-ferrat/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+          "content_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-05-05-monaco",
+      "source_path": "chapters/05-antibes-nizza-monaco-und-menton/sections/05-monaco.md",
+      "source_manuscript_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+      "target_chapter_id": "ch-05-monaco",
+      "sections": [
+        {
+          "id": "sec-05-01-ueberblick",
+          "path": "chapters/05-monaco/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+          "content_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-05-06-menton",
+      "source_path": "chapters/05-antibes-nizza-monaco-und-menton/sections/06-menton.md",
+      "source_manuscript_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+      "target_chapter_id": "ch-06-menton",
+      "sections": [
+        {
+          "id": "sec-06-01-ueberblick",
+          "path": "chapters/06-menton/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+          "content_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56"
+        }
+      ]
+    }
+  ],
+  "unchanged_source_blobs": {
+    "quellen/gebietsskizze-20261204/README.md": {
+      "sha": "083ab483224691e6d215d9a07411aa108fb44ab8",
+      "source_path": "quellen/gebietsskizze-20261204/README.md"
+    },
+    "quellen/gebietsskizze-20261204/bildfreigabe.json": {
+      "sha": "1aa8e91c104f1976e9fe0a63608502ddbce9b2d7",
+      "source_path": "quellen/gebietsskizze-20261204/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-20261204/buchdaten.json": {
+      "sha": "63b4c5d87dff638101a377391c6797da396b4e03",
+      "source_path": "quellen/gebietsskizze-20261204/buchdaten.json"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.png": {
+      "sha": "5e389522bb74f6e3d4e78fcd66474149e26e3810",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.png"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.svg": {
+      "sha": "9d6a9068edd35caa3fbc6751944170c6d999161d",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-20261204/kuestenlinien.geojson": {
+      "sha": "70128639bf3fd8eaa72a8659fba2f3f218d6ea48",
+      "source_path": "quellen/gebietsskizze-20261204/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-20261204/orte.json": {
+      "sha": "a806af48d9273996f601a0c7116b7badfe496e2f",
+      "source_path": "quellen/gebietsskizze-20261204/orte.json"
+    },
+    "quellen/gebietsskizze-band/README.md": {
+      "sha": "00a580e72dcd648df9e71ee717ac43def8d573cb",
+      "source_path": "quellen/gebietsskizze-band/README.md"
+    },
+    "quellen/gebietsskizze-band/bildfreigabe.json": {
+      "sha": "e87b8ebe124e095a4892982544df5e93d553dde8",
+      "source_path": "quellen/gebietsskizze-band/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-band/gebietsskizze.svg": {
+      "sha": "3983dd097f9c03dbb45a59c509fec1cc9b898c28",
+      "source_path": "quellen/gebietsskizze-band/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-band/kleinere-orte.overpassql": {
+      "sha": "5b276dc130a1aee4c237ae399c04a7ea59ec5cf9",
+      "source_path": "quellen/gebietsskizze-band/kleinere-orte.overpassql"
+    },
+    "quellen/gebietsskizze-band/kuestenlinien.geojson": {
+      "sha": "70128639bf3fd8eaa72a8659fba2f3f218d6ea48",
+      "source_path": "quellen/gebietsskizze-band/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-band/orte.json": {
+      "sha": "a806af48d9273996f601a0c7116b7badfe496e2f",
+      "source_path": "quellen/gebietsskizze-band/orte.json"
+    },
+    "quellen/gebietsskizze-band/orte.overpassql": {
+      "sha": "e7ec1959407e3ff84fc77e5ceb2640fc9accb93e",
+      "source_path": "quellen/gebietsskizze-band/orte.overpassql"
+    },
+    "sources/sources.yml": {
+      "sha": "95ead3ac658ba9407bd721cad2119929fcc2efe8",
+      "source_path": "sources/sources.yml"
+    }
+  },
+  "approvals_inherited": false,
+  "public_show": false,
+  "notes": [
+    "Vorhandene Formulierungen und Zahlen werden nicht redaktionell überarbeitet.",
+    "Quell-Unterüberschriften werden als Ziel-Abschnittstitel geführt; verbleibende Überschriften eine Ebene angehoben.",
+    "Quellenabsätze bleiben beim letzten Abschnitt ihres bisherigen Zusammenhangs.",
+    "Alte Kapitel-/Abschnittsnummern und bandübergreifende Verweise sind vor Veröffentlichung zu überarbeiten.",
+    "Überblickskapitel bleiben eigene Grundlagenbände; keine stillschweigende Umwandlung in Vorworte.",
+    "Bilder behalten Quelldaten, beginnen hier jedoch als Entwurf. Keine Freigabe wurde übernommen."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "image_id": "ref-img-gebietsskizze-cote-d-azur",
+  "image_sha256": "87e1dc29d5ac1c985bdd4d4859c0d5ec09ab5ac3808fae55ecfd705fb3c14ed5",
+  "book_branch": "buch/cote-d-azur",
+  "status": "approved",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "approved_at": "2026-12-03T14:11:33+01:00",
+  "reviewed_book_commit": "9dec22f376fb8835160b6a2822ba52be31cd7fd3",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170381408
+  },
+  "owner_review_url": "https://github.com/chillyconcane/Portolan/pull/133#pullrequestreview-6170381408",
+  "confirmation": "Ausdrückliche Bildfreigabe des Benutzers für die 21 Gebietsskizzen; nach Prüfung der Bevollmächtigungen erneuert: dann geht das jetzt."
+}
