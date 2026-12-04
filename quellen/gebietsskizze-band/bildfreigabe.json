@@ -1,0 +1,16 @@
+{
+  "image_id": "ref-img-gebietsskizze-sizilien-und-malta",
+  "image_sha256": "719cd1b4fb0d096831dd87f3cbd20c4b179df1755209d7f177f7f3c35e3a0746",
+  "book_branch": "buch/sizilien-und-malta",
+  "status": "approved",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "approved_at": "2026-12-03T14:12:05+01:00",
+  "reviewed_book_commit": "b09281c73bec31e2c943af85520d6b9021e10324",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170384731
+  },
+  "owner_review_url": "https://github.com/chillyconcane/Portolan/pull/133#pullrequestreview-6170384731",
+  "confirmation": "Ausdrückliche Bildfreigabe des Benutzers für die 21 Gebietsskizzen; nach Prüfung der Bevollmächtigungen erneuert: dann geht das jetzt."
+}
