@@ -1,0 +1,13 @@
+{
+  "book_branch": "buch/revier-costa-del-sol-grundlagen",
+  "source_commit": "d902b15f9b7407479c783c195ba41523ee4d8601",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "reference_image_id": "ref-img-cover-costa-del-sol-reviergrundlagen-portolan-20",
+  "status": "draft",
+  "image_approved": false,
+  "print_ready": false,
+  "spine_width": "illustrative_only"
+}

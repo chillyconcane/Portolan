@@ -1,0 +1,1 @@
+SPECS={'revier-costa-del-sol-grundlagen': ((-6.3, 35.7, -0.4, 38.1), [('Tarifa', 36.01, -5.6), ('Gibraltar', 36.14, -5.35), ('Málaga', 36.72, -4.42), ('Almería', 36.84, -2.46), ('Cartagena', 37.6, -0.99)])}
