@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    15,
+    36.65,
+    15.45,
+    37.95
+  ],
+  "places": [
+    {
+      "label": "Giardini",
+      "lat": 37.833333333333336,
+      "lon": 15.266666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "15.38, S. 393"
+    },
+    {
+      "label": "Riposto",
+      "lat": 37.733333333333334,
+      "lon": 15.216666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "15.39, S. 393"
+    },
+    {
+      "label": "Brucoli",
+      "lat": 37.28333333333333,
+      "lon": 15.183333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "15.43, S. 396"
+    },
+    {
+      "label": "Siracusa",
+      "lat": 37.05,
+      "lon": 15.283333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "15.49, S. 399"
+    },
+    {
+      "label": "Calabernardo",
+      "lat": 36.86666666666667,
+      "lon": 15.133333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "15.52, S. 401"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Giardini",
+      "lat": 37.833333333333336,
+      "lon": 15.266666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Riposto",
+      "lat": 37.733333333333334,
+      "lon": 15.216666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Brucoli",
+      "lat": 37.28333333333333,
+      "lon": 15.183333333333334,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Siracusa",
+      "lat": 37.05,
+      "lon": 15.283333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Calabernardo",
+      "lat": 36.86666666666667,
+      "lon": 15.133333333333333,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}

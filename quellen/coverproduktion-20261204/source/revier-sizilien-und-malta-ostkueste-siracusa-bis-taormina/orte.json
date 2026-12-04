@@ -1,0 +1,96 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Giardini",
+      "point": {
+        "lat": 37.833333333333336,
+        "lon": 15.266666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "15.38, S. 393"
+    },
+    {
+      "label": "Riposto",
+      "point": {
+        "lat": 37.733333333333334,
+        "lon": 15.216666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "15.39, S. 393"
+    },
+    {
+      "label": "Brucoli",
+      "point": {
+        "lat": 37.28333333333333,
+        "lon": 15.183333333333334
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "15.43, S. 396"
+    },
+    {
+      "label": "Siracusa",
+      "point": {
+        "lat": 37.05,
+        "lon": 15.283333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "15.49, S. 399"
+    },
+    {
+      "label": "Calabernardo",
+      "point": {
+        "lat": 36.86666666666667,
+        "lon": 15.133333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "15.52, S. 401"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+  "sources": [
+    {
+      "id": "src-plemmirio-disciplinare-2025",
+      "type": "webpage",
+      "title": "Disciplinare integrativo Plemmirio 2025",
+      "author": [
+        {
+          "literal": "Consorzio Plemmirio"
+        }
+      ],
+      "URL": "https://www.plemmirio.eu/wp-content/uploads/2025/Disciplinare_Integrativo_Plemmirio_2025_MASE.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Stand 2025; Ankerverbot Zone C zugunsten eingerichteter Bojenfelder; abgerufen 04.12.2026."
+    },
+    {
+      "id": "src-adsp-sicilia-est",
+      "type": "webpage",
+      "title": "Porti e imprese portuali",
+      "author": [
+        {
+          "literal": "Autorità di Sistema Portuale del Mare di Sicilia Orientale"
+        }
+      ],
+      "URL": "https://www.adspmaresiciliaorientale.it/servizi/imprese-portuali/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 393, 395–401; PDF-Seiten 399, 401–407."
+}

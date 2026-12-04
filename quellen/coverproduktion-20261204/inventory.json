@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-sizilien-und-malta-ostkueste-siracusa-bis-taormina",
+    "branch": "buch/revier-sizilien-und-malta-ostkueste-siracusa-bis-taormina",
+    "sha": "f970290d77488a9fcc3b1d61c0350943b7f5a6e1",
+    "library": {
+      "title_short": "Ostküste – Siracusa bis Taormina",
+      "title": "Ostküste – Siracusa bis Taormina"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 393, 395–401; PDF-Seiten 399, 401–407.",
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

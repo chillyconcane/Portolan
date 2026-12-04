@@ -1,0 +1,178 @@
+{
+  "branch": "buch/revier-sizilien-und-malta-ostkueste-siracusa-bis-taormina",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 393, 395–401; PDF-Seiten 399, 401–407.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-marzamemi-und-vendicari",
+      "sections": [
+        {
+          "title": "Marzamemi und Vendicari",
+          "manuscript": "Vendicari liegt an einer von Salinen begleiteten niedrigen Küste mit markantem dachlosem Turm und kleiner vorgelagerter Insel. Die NGA beschreibt einen ortskundig zu nutzenden Kleinfahrzeugplatz zwischen Turm und Insel, ohne eine allgemeine Tiefe zu nennen. Zwischen Vendicari und Marzamemi reichen Untiefen bis 1 sm hinaus; abgesetzte Köpfe von 11 m liegen weiter draußen. Marzamemi steht auf einer kleinen felsigen Spitze. Südlich liegen Piccola und Grande in einer flachen Bucht; der kleine Hafen Fossa dell’Isola Grande wird durch eine Mole geschützt. Quellenstand Juli 2025. Schutz- und Landungsregeln des Naturgebiets sind gesondert zu beachten. [@src-nga-pub131-2025, Abschn. 15.52, S. 401]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-siracusa",
+      "sections": [
+        {
+          "title": "Siracusa und Ortigia",
+          "manuscript": "Siracusas Porto Grande ist eine große natürliche Bucht zwischen der Südspitze Ortigias und Punta Castelluccio. Die Handelsliegestellen liegen nordöstlich, kleinere Fischer- und Yachtliegestellen haben in der NGA 3,6–4,6 m. Porto Piccolo nördlich davon ist ein eigener, mit 3 m beschriebener Hafen. Nordost- und Ostwind können Schwell in Porto Grande erzeugen, heftiger Südwestwind das Liegen an Kais gefährden. Der Abfluss von Anapo und Darsena kann westlich Ortigias mit 1–3 kn durch die Einfahrt setzen. Östlich der Insel liegt Secca dei Cani, südlich begrenzen weitere flache Spitzen das Fahrwasser. [@src-nga-pub131-2025, Abschn. 15.48–15.49, S. 399–400]"
+        },
+        {
+          "title": "Plemmirio",
+          "manuscript": "Südlich der Hafenzufahrt umfasst das Meeresschutzgebiet Plemmirio die felsige Halbinsel um Capo Murro di Porco. Das amtliche ergänzende Reglement 2025 verbietet freies Ankern in den nördlichen und südlichen Teilen der Zone C zugunsten eingerichteter Festmachefelder. Diese konkrete Neuregelung geht über eine allgemeine NGA-Küstenbeschreibung hinaus und ist bei der Auswahl der Reede zu berücksichtigen. [@src-plemmirio-disciplinare-2025]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-augusta",
+      "sections": [
+        {
+          "title": "Augusta und die Industriegewässer",
+          "manuscript": "Augusta gliedert sich in Porto Xifonio, Porto Megarese und Seno del Priolo. Die weiten durch Wellenbrecher geschützten Gewässer dienen Industrie, Tankern, Handel und Marine. Anhaltender Nordost- und Südostwind ist im Winter kräftig; frischer Westsüdwestwind erzeugt schwere See auf den Reeden. Die NGA beschreibt zwölf äußere Ankerplätze auf 16–50 m, innen aber zahlreiche Verbots- und Kabelbereiche. Bei schlechtem Wetter kann See über den Wellenbrechern brechen. Südlich liegen weitere Ölterminals bei Magnisi und Santa Panagia. Ihre tiefen Liegeplätze sind keine frei verfügbaren Yachtankerplätze. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 15.43–15.47, S. 396–399]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-catania",
+      "sections": [
+        {
+          "title": "Catania",
+          "manuscript": "Catania liegt im Nordwestwinkel seines Golfs unter dem Ätna. Wellenbrecher schützen zwei Hafenbecken. Vor dem Hafen bestehen gesondert bezeichnete Ankerplätze östlich der Außenmole; eine südlich gelegene Verbotsfläche für Ankern und Schleppnetzfischerei reicht weit hinaus. Kleine Fahrzeuge können nur außerhalb des Einfahrtsraums liegen. Weiter nördlich prägen dunkle Basaltfelsen bei Aci Castello und den Ciclopi-Inseln die Küste, südlich folgt längerer Sandstrand bis Brucoli. Der Vulkan ist ein großräumiges Merkmal, keine verlässliche Sichtmarke bei Wolken. Die historischen Handelsanlagen und inneren Yachtliegeflächen sind getrennt zu beurteilen. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 15.41–15.43, S. 395–396]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-riposto-und-giardini-naxos",
+      "sections": [
+        {
+          "title": "Riposto und Giardini Naxos",
+          "manuscript": "Riposto liegt an der Ätna-Küste hinter zwei Wellenbrechern. Domkuppel, Zollgebäude und das Feuer bei Punta del Chiancore kennzeichnen den Ort. Nördlich wechseln Lava- und Schwemmlandküste. Giardini liegt an der westlichen Seite der Bucht unter Taormina; Capo Schisò bildet ihren niedrigen schwarzen Südrand aus altem Lavagestein. Die NGA beschreibt die Orts- und Küstenmerkmale, liefert hier aber keine belastbaren aktuellen Tiefen einzelner Marinaliegeplätze oder eines vollständigen Bojenfelds. Starke lokale Wetter- und Schwellbedingungen sind deshalb für offene Liegeplätze gesondert zu bewerten. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 15.38–15.40, S. 393]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-plemmirio-disciplinare-2025",
+      "type": "webpage",
+      "title": "Disciplinare integrativo Plemmirio 2025",
+      "author": [
+        {
+          "literal": "Consorzio Plemmirio"
+        }
+      ],
+      "URL": "https://www.plemmirio.eu/wp-content/uploads/2025/Disciplinare_Integrativo_Plemmirio_2025_MASE.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Stand 2025; Ankerverbot Zone C zugunsten eingerichteter Bojenfelder; abgerufen 04.12.2026."
+    },
+    {
+      "id": "src-adsp-sicilia-est",
+      "type": "webpage",
+      "title": "Porti e imprese portuali",
+      "author": [
+        {
+          "literal": "Autorità di Sistema Portuale del Mare di Sicilia Orientale"
+        }
+      ],
+      "URL": "https://www.adspmaresiciliaorientale.it/servizi/imprese-portuali/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    }
+  ],
+  "map": {
+    "bbox": [
+      15,
+      36.65,
+      15.45,
+      37.95
+    ],
+    "places": [
+      {
+        "label": "Giardini",
+        "lat": 37.833333333333336,
+        "lon": 15.266666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "15.38, S. 393"
+      },
+      {
+        "label": "Riposto",
+        "lat": 37.733333333333334,
+        "lon": 15.216666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "15.39, S. 393"
+      },
+      {
+        "label": "Brucoli",
+        "lat": 37.28333333333333,
+        "lon": 15.183333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "15.43, S. 396"
+      },
+      {
+        "label": "Siracusa",
+        "lat": 37.05,
+        "lon": 15.283333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "15.49, S. 399"
+      },
+      {
+        "label": "Calabernardo",
+        "lat": 36.86666666666667,
+        "lon": 15.133333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "15.52, S. 401"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Giardini",
+        "lat": 37.833333333333336,
+        "lon": 15.266666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Riposto",
+        "lat": 37.733333333333334,
+        "lon": 15.216666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Brucoli",
+        "lat": 37.28333333333333,
+        "lon": 15.183333333333334,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Siracusa",
+        "lat": 37.05,
+        "lon": 15.283333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Calabernardo",
+        "lat": 36.86666666666667,
+        "lon": 15.133333333333333,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+  },
+  "cover_back": "Siziliens Ostküste verbindet die niedrigen Ufer um Marzamemi und Vendicari mit Siracusa, Augusta, Catania und den Orten unter Taormina. Der Ätna prägt den nördlichen Abschnitt, während felsige Halbinseln und große natürliche Hafenbuchten die südlichen und mittleren Küstenräume gliedern.\n\nSiracusas Porto Grande liegt zwischen Ortigia und Castelluccio; Porto Piccolo bildet einen eigenen Zugang. Augusta verbindet mehrere industrielle und militärische Hafenräume. Catania und Riposto besitzen wieder andere Einlaufbedingungen. Strömung, Schwell, Küstenriffe und ausgewiesene Warteflächen begrenzen die tatsächlich nutzbaren Wasserbereiche der unterschiedlichen Häfen.\n\nPlemmirios geschützte Küste ergänzt südlich Siracusas die Hafenlandschaft. Weiter südlich liegen flache Inseln und vorgelagerte Köpfe vor Vendicari und Marzamemi. Die Beschreibung unterscheidet historische Anlegestellen, heutige größere Anlagen und offene Buchten; fehlende örtliche Tiefen werden dabei ausdrücklich nicht aus benachbarten Handelshäfen abgeleitet."
+}

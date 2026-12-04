@@ -1,28 +1,27 @@
 ---
 id: sec-02-01-ueberblick
 number: '2.1'
-title: Überblick
-status: planned
+title: Siracusa und Ortigia
+status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
-
-# 2.1 Überblick
+# 2.1 Siracusa und Ortigia
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Quellenbasierte Revierbeschreibung.
 
 ## Kurzbeschreibung
 
-Porto Grande, Marina und Ankerplätze vor Ortigia.
+Siracusa und Ortigia nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 393, 395–401; PDF-Seiten 399, 401–407.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Siracusas Porto Grande ist eine große natürliche Bucht zwischen der Südspitze Ortigias und Punta Castelluccio. Die Handelsliegestellen liegen nordöstlich, kleinere Fischer- und Yachtliegestellen haben in der NGA 3,6–4,6 m. Porto Piccolo nördlich davon ist ein eigener, mit 3 m beschriebener Hafen. Nordost- und Ostwind können Schwell in Porto Grande erzeugen, heftiger Südwestwind das Liegen an Kais gefährden. Der Abfluss von Anapo und Darsena kann westlich Ortigias mit 1–3 kn durch die Einfahrt setzen. Östlich der Insel liegt Secca dei Cani, südlich begrenzen weitere flache Spitzen das Fahrwasser. [@src-nga-pub131-2025, Abschn. 15.48–15.49, S. 399–400]
