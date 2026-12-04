@@ -4,7 +4,7 @@ project:
   title_short: "Costa del Sol"          # Kurztitel für Badge, Listen und Auflagen-Namen
   working_title: "Costa del Sol und die Straße von Gibraltar"
   subtitle: ""
-  author: "CyberLefl325"
+  author: ""
   language: "de"
   translations_planned: [en, it]   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
   description_short: "Ein Revierführer für Skipper, die einen Törn an der spanischen Südküste selbst planen: durch die Straße von Gibraltar von Cabo Trafalgar bis Gibraltar und weiter an der Costa del Sol, der Costa Tropical und Almería entlang bis Cartagena und Cabo de Palos, außerdem Wind, Strömung und Verkehr in der Meerenge, mit nachgeprüften und belegten Angaben."   # ein Satz
