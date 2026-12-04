@@ -1,0 +1,1 @@
+SPECS={'revier-provence-und-golfe-du-lion-cote-vermeille-und-roussillon': ([2.92, 42.33, 3.35, 43.04], [('Cap Cerbère', 42.43333333333333, 3.183333333333333), ('Banyuls / Cap Dosne', 42.483333333333334, 3.1333333333333333), ('Port-Vendres', 42.516666666666666, 3.1166666666666667), ('Cap Gros', 42.53333333333333, 3.1), ('Cap Leucate', 42.916666666666664, 3.066666666666667)])}

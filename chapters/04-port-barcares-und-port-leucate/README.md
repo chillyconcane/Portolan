@@ -1,23 +1,12 @@
 # Kapitel 4 – Port-Barcarès und Port Leucate
 
-## Kurzbeschreibung
-
-Lagunenhäfen, Cap Leucate.
-
-## Ziel des Kapitels
-
-Port-Barcarès und Port Leucate so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Überblick | `revision` |
+| 4.1 | Barcarès und Leucate | `revision` |
+| 4.2 | Wetter und Quellenumfang | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
