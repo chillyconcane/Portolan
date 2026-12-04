@@ -2,11 +2,11 @@
 id: sec-01-04-po-di-levante-bis-brenta
 number: '1.4'
 title: Po di Levante bis Brenta
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.4 Po di Levante bis Brenta

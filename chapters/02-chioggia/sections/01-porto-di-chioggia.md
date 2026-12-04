@@ -2,11 +2,11 @@
 id: sec-02-01-porto-di-chioggia
 number: '2.1'
 title: Porto di Chioggia
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.1 Porto di Chioggia

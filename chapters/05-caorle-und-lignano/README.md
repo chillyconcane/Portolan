@@ -12,11 +12,11 @@ Die Küste bis zum Golf von Triest beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Überblick | `revision` |
-| 5.2 | Piave Vecchia und Cortellazzo | `revision` |
-| 5.3 | Caorle | `revision` |
-| 5.4 | Falconera und Baseleghe | `revision` |
-| 5.5 | Lignano | `revision` |
+| 5.1 | Überblick | `approved` |
+| 5.2 | Piave Vecchia und Cortellazzo | `approved` |
+| 5.3 | Caorle | `approved` |
+| 5.4 | Falconera und Baseleghe | `approved` |
+| 5.5 | Lignano | `approved` |
 
 ## Kapitelstatus
 

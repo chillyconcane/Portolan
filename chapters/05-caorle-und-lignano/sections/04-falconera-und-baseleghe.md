@@ -2,11 +2,11 @@
 id: sec-05-04-falconera-und-baseleghe
 number: '5.4'
 title: Falconera und Baseleghe
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.4 Falconera und Baseleghe

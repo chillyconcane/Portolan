@@ -2,11 +2,11 @@
 id: sec-05-05-lignano
 number: '5.5'
 title: Lignano
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.5 Lignano

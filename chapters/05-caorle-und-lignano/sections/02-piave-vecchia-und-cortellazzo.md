@@ -2,11 +2,11 @@
 id: sec-05-02-piave-vecchia-und-cortellazzo
 number: '5.2'
 title: Piave Vecchia und Cortellazzo
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.2 Piave Vecchia und Cortellazzo
