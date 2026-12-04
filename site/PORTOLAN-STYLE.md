@@ -39,3 +39,7 @@ Das vollständige verbindliche [Coverregelwerk](COVERREGELWERK.md) beschreibt Vo
 Bestätigte Fassung: `logo.png`. Modernes rundes Emblem mit einfachem ultramarinblauem Ring, serifenlosem Schriftzug „PORTOLAN“, vereinfachter blauer Mittelmeerkontur und großem himbeerrotem Anker davor. Kein Tauwerkrand, keine Sterne und keine klassischen Wappenzusätze. Farben und kühler heller Hintergrund passen zur Website. Referenz ist die vom Benutzer mit „passt“ bestätigte reduzierte Marine-Emblem-Fassung.
 
 Die PNG-Datei nutzt den vorgesehenen `site/logo.*`-Slot und dient auch als Favicon. CSS regelt Größe und Abstand. Diese Fassung ist ein Rasterbild; sie wird nicht als skalierbare Vektordatei ausgegeben. Für hochwertige Druckausgaben ist eine saubere Vektor-Reinzeichnung nach dieser Referenz anzufertigen. Vorherige Entwürfe mit P-Monogramm oder Tauwerkrand sind nicht die gültige Logoreferenz.
+
+## Regal und Serienkarten (Entscheidung 4.12.2026)
+
+Variante A „Ultramarin und Leinen“, umgesetzt nur in `site/theme.css`: kühles Weiß als Seitenfläche, Serienkarten in leicht getöntem Leinengrau (`#eef1f9`, nicht strahlend weiß), Cover-Leiste `#e1e6f3`, Cover mit feiner Linie statt Schatten, rote Kapselmarken, kursiver Seitentitel. Geschlossene Karten mindestens 24 rem breit. Verworfen: warme Papierpalette (Petrol/Terrakotta, Commit 6c8a71d) und dunkles Kopfband. Eigenes Reihen-Cover je Serie ist gewünscht, braucht aber eine Programmerweiterung im Hauptrepo (Issue noch anzulegen). Vorschauen: `/mnt/project-files/webpage/vorschlaege/`.
