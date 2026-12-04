@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-rund-um-athen-suedlicher-euboeischer-golf-und-euripos",
+  "source_commit": "110502df7216d6e8e16fec0428f018e2203b7ba5",
+  "title": "Südlicher Euböischer Golf und Euripos",
+  "title_short": "Südlicher Euböischer Golf und Euripos",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
