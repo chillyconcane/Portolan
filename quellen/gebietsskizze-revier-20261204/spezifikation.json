@@ -1,0 +1,55 @@
+{
+  "branch": "buch/test-golf-von-triest-slowenien-und-westistrien",
+  "bbox": [
+    12.95,
+    44.65,
+    14.25,
+    45.92
+  ],
+  "place_matching_anchors": [
+    [
+      "Triest",
+      45.65,
+      13.77
+    ],
+    [
+      "Koper",
+      45.55,
+      13.73
+    ],
+    [
+      "Poreč",
+      45.23,
+      13.6
+    ],
+    [
+      "Rovinj",
+      45.08,
+      13.64
+    ],
+    [
+      "Pula",
+      44.87,
+      13.85
+    ]
+  ],
+  "region_label_anchors": [
+    [
+      "Istrien",
+      14.04,
+      45.18
+    ],
+    [
+      "Brijuni",
+      13.69,
+      44.91
+    ],
+    [
+      "Golf von Triest",
+      13.45,
+      45.67
+    ]
+  ],
+  "render_source": "chillyconcane/Portolan main:site/portolan-media/render.py mapdraw/save; adapted layout see render-study.py",
+  "png_sha256": "580aa6d26fe0e7dafee7f0f3913da14879e9421a55d2cc7b286725874a665dd1"
+}
