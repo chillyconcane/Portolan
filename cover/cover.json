@@ -6,8 +6,14 @@
   "spine": "cover/spine.svg",
   "preview": "cover/umschlag-vorschau.png",
   "reference_image_id": "ref-img-cover-nordaegaeis-reviergrundlagen-portolan-2026",
-  "status": "draft",
-  "image_approved": false,
+  "status": "image_approved",
+  "image_approved": true,
   "print_ready": false,
-  "spine_width": "illustrative_only"
+  "spine_width": "illustrative_only",
+  "approval": {
+    "by": "chillyconcane",
+    "basis": "verified_repository_owner",
+    "source": "Ausdrückliche Bildfreigabe im Chat",
+    "commit": "071a7ffdc512bf737e70878450d63b566c0226de"
+  }
 }
