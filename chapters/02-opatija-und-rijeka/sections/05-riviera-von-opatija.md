@@ -2,11 +2,11 @@
 id: sec-02-05-riviera-von-opatija
 number: '2.5'
 title: Riviera von Opatija
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.5 Riviera von Opatija

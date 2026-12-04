@@ -2,11 +2,11 @@
 id: sec-09-04-prvic-und-senjska-vrata
 number: '9.4'
 title: Prvić und Senjska vrata
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 9.4 Prvić und Senjska vrata

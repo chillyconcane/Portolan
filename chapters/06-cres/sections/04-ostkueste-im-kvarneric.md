@@ -2,11 +2,11 @@
 id: sec-06-04-ostkueste-im-kvarneric
 number: '6.4'
 title: Ostküste im Kvarnerić
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.4 Ostküste im Kvarnerić

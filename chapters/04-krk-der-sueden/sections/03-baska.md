@@ -2,11 +2,11 @@
 id: sec-04-03-baska
 number: '4.3'
 title: Baška
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.3 Baška

@@ -12,11 +12,11 @@ Den bora-anfälligsten Abschnitt des Reviers beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 9.1 | Nördlicher Velebitski kanal | `revision` |
-| 9.2 | Jablanac | `revision` |
-| 9.3 | Goli, Sveti Grgur und Rapski kanal | `revision` |
-| 9.4 | Prvić und Senjska vrata | `revision` |
-| 9.5 | Senj | `revision` |
+| 9.1 | Nördlicher Velebitski kanal | `approved` |
+| 9.2 | Jablanac | `approved` |
+| 9.3 | Goli, Sveti Grgur und Rapski kanal | `approved` |
+| 9.4 | Prvić und Senjska vrata | `approved` |
+| 9.5 | Senj | `approved` |
 
 ## Kapitelstatus
 

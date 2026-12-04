@@ -2,11 +2,11 @@
 id: sec-09-01-noerdlicher-velebitski-kanal
 number: '9.1'
 title: Nördlicher Velebitski kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 9.1 Nördlicher Velebitski kanal

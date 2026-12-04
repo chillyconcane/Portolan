@@ -2,11 +2,11 @@
 id: sec-04-01-krk-stadt-und-krcki-zaljev
 number: '4.1'
 title: Krk-Stadt und Krčki zaljev
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.1 Krk-Stadt und Krčki zaljev

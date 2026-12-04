@@ -2,11 +2,11 @@
 id: sec-08-04-westspitze-und-supetarska-draga
 number: '8.4'
 title: Westspitze und Supetarska draga
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 8.4 Westspitze und Supetarska draga

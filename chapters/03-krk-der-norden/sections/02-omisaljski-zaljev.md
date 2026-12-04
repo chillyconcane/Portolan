@@ -2,11 +2,11 @@
 id: sec-03-02-omisaljski-zaljev
 number: '3.2'
 title: Omišaljski zaljev
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.2 Omišaljski zaljev

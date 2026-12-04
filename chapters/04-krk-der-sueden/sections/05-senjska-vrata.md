@@ -2,11 +2,11 @@
 id: sec-04-05-senjska-vrata
 number: '4.5'
 title: Senjska vrata
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.5 Senjska vrata

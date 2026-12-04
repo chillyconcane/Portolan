@@ -2,11 +2,11 @@
 id: sec-06-03-westkueste-im-kvarner
 number: '6.3'
 title: Westküste im Kvarner
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.3 Westküste im Kvarner

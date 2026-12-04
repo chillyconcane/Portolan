@@ -2,11 +2,11 @@
 id: sec-07-04-unije-und-srakane
 number: '7.4'
 title: Unije und Srakane
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 7.4 Unije und Srakane
