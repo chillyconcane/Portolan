@@ -1,23 +1,12 @@
 # Kapitel 1 – Zakynthos-Stadt
 
-## Kurzbeschreibung
-
-Hafen und Marina von Zakynthos.
-
-## Ziel des Kapitels
-
-Zakynthos-Stadt so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
+| 1.1 | Hafen von Zakynthos | `revision` |
+| 1.2 | Außenreede und Kabel | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

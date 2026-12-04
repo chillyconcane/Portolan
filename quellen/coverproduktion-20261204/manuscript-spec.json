@@ -1,0 +1,138 @@
+{
+  "branch": "buch/revier-ionisches-meer-zakynthos-und-die-westkueste-der-peloponnes",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.7.9–7.14; gedruckte S.123–124, PDF-S.126–127. Kyparissia in der NGA nicht einzeln ausgearbeitet.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-zakynthos-stadt",
+      "sections": [
+        {
+          "title": "Hafen von Zakynthos",
+          "manuscript": "Zakynthos-Stadt liegt an der Nordwestseite der kleinen Bucht südlich des Kaps Krioneri. Ein Wellenbrecher schützt den Hafen. Die NGA beschreibt allgemeine Hafentiefen von 2–4 m und am damaligen Hauptkai 5–6,7 m. Kirche, Glockenturm nahe der Südmole, Festungsruinen hinter dem Ort und ein roter Schornstein dienen in der Vorlage als Landmarken. Die Handels- und Fähranlagen sind von den für kleine Fahrzeuge nutzbaren Innenräumen zu unterscheiden. [@src-nga-pub132-2020-stand2024, Abschn. 7.11–7.12, S. 123–124]"
+        },
+        {
+          "title": "Außenreede und Kabel",
+          "manuscript": "Nordöstlich des nördlichen Wellenbrecherkopfs nennt die NGA etwa 0,5 sm entfernt eine Reede auf 18–22 m. Westlich davon verhindern Unterseekabel das beliebige Verlegen eines Ankerplatzes. In der Hafenanfahrt verzeichnet die Vorlage Wasserflugzeugflächen. Nördlich Krioneri ist außerdem eine 1988 gemeldete Stelle mit 4,8 m genannt. Diese ältere Meldung und die ehemaligen Reedegrenzen werden als Quellenstand wiedergegeben, ohne eine heutige Freigabe zu behaupten. [@src-nga-pub132-2020-stand2024, Abschn. 7.11–7.12, S. 123–124]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-kuesten-von-zakynthos-und-der-meeresnationalpark",
+      "sections": [
+        {
+          "title": "Küstencharakter und Laganas",
+          "manuscript": "Der Westen von Zakynthos ist bergig, der Osten besteht aus einer bewaldeten und kultivierten Ebene. Kap Skinari im Nordwesten bildet ein 61 m hohes, oben flaches Kap; südlich davon steigt das Inselinnere auf 676 m. Laganas schneidet die Südostseite ein. Die NGA bezeichnet die Bucht wegen Felsen, Untiefen und felsigem Grund als wenig genutzt. Diese ältere nautische Bewertung sagt nichts über die dortigen heutigen Naturschutz- und Verkehrsregeln. [@src-nga-pub132-2020-stand2024, Abschn. 7.11, S. 123]"
+        },
+        {
+          "title": "Nationalpark: zuständige Stelle",
+          "manuscript": "Für den Meeresnationalpark und die übrigen Schutzgebiete der Ionischen Inseln führt NECCA am 04.12.2026 eine eigene Verwaltungseinheit für Zakynthos und Ainos. Für die Wahl eines Aufenthalts- oder Ankerplatzes in Laganas sind die aktuelle Zonierung und die Regeln der Parkverwaltung heranzuziehen. Die hier gelesene amtliche Kontaktseite enthält keine vollständige Seekarte der zulässigen Liegeflächen; daraus wird keine pauschale Ankererlaubnis abgeleitet. [@src-necca-contact-20261204]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-kyllini",
+      "sections": [
+        {
+          "title": "Kyllini und das flache Vorfeld",
+          "manuscript": "Kyllini liegt östlich des niedrigen, felsigen Kaps Killinis hinter einem Wellenbrecher. Westlich des Kaps liegt das niedrige Inselchen Kafkalida. Die NGA beschreibt Tiefen unter 10 m bis 0,8 sm nordwestlich und nordöstlich des Kaps sowie unreinen Grund bis 1,2 sm nach Norden. Für kleine Fahrzeuge nennt sie eine Außenreede etwa 0,8 sm östlich des Wellenbrechers auf 9–11 m. Das Kap ist daher mit deutlichem Abstand zu runden. [@src-nga-pub132-2020-stand2024, Abschn. 7.13, S. 124]"
+        },
+        {
+          "title": "Äußere Gefahren",
+          "manuscript": "Das Mesokanali-Riff liegt nach der NGA 7 sm nordwestlich von Tripiti und besitzt eine geringste Tiefe von 5 m. Ein Munitionsversenkungsgebiet liegt etwa 4 sm nordnordwestlich von Kyllini; seine Grenzen ergeben sich aus der amtlichen Karte. Nördlich von Tripiti zieht außerdem ein Unterseekabel seewärts. Diese voneinander getrennten Gefahrenflächen lassen sich nicht mit einer einzigen Küstenabstandslinie abdecken. [@src-nga-pub132-2020-stand2024, Abschn. 7.13–7.14, S. 124]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-katakolo",
+      "sections": [
+        {
+          "title": "Katakolo und seine Reede",
+          "manuscript": "Katakolo liegt östlich des langen, nach Süden vorspringenden Kaps Katakolou an der Westseite einer Bucht. Der Ort besitzt einen durch Wellenbrecher geschützten Hafen. Im Quellenstand nennt die NGA 600 m Handelsliegeplätze mit 3–8 m Wassertiefe. Südöstlich der Molenköpfe ist auf rund 9 m eine Ankerstelle beschrieben. Der markierte südliche Kapvorsprung und das erhöhte Pyrgos im Hinterland bilden größere Orientierungspunkte. Die alten Tiefen und Kaiangaben sind keine aktuelle Liegeplatzzusage. [@src-nga-pub132-2020-stand2024, Abschn. 7.9–7.10, S. 123]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-kyparissia-und-die-strofaden",
+      "sections": [
+        {
+          "title": "Strofaden und vorgelagerte Inseln",
+          "manuscript": "Die Strofaden bestehen aus zwei niedrigen Inseln, die ein Rücken unterseeischer Felsen verbindet. Die südliche, größere Insel besitzt bis 11 m hohe Kliffs und ein auffälliges steinernes Kloster am Nordufer. Die geringe Inselhöhe unterscheidet diese Gruppe deutlich von den hohen Ionischen Hauptinseln. Weiter südöstlich liegt Proti vor Kap Marathos; die Durchfahrt zwischen Proti und Festland beschreibt die NGA als flach und nur für kleine Fahrzeuge geeignet. [@src-nga-pub132-2020-stand2024, Abschn. 7.9, S. 123]"
+        },
+        {
+          "title": "Kyparissia: Quellenlücke",
+          "manuscript": "Für den Hafen Kyparissia enthält der hier einschlägige NGA-Küstenabschnitt keine eigenständige, vollständige Hafenbeschreibung. Aus den Nachbarorten werden daher weder Einfahrtstiefen noch Liegeplätze übertragen. Die Quelle beschreibt im weiteren Küstenraum vor Marathos 13 m auf Sand und Fels und führt für äußere Plätze bei Proti eine Meldung von 1981 an. Das ist eine räumliche Ergänzung, kein Ersatz für die fehlenden belastbaren Hafendaten Kyparissias. [@src-nga-pub132-2020-stand2024, Abschn. 7.9, S. 123]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-necca-contact-20261204",
+      "type": "webpage",
+      "title": "Contact: Management Units of Protected Areas",
+      "author": [
+        {
+          "literal": "Natural Environment and Climate Change Agency"
+        }
+      ],
+      "URL": "https://necca.gov.gr/en/contact/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "map": {
+    "bbox": [
+      20.5,
+      36.98,
+      21.8,
+      38.05
+    ],
+    "places": [
+      {
+        "label": "Zakynthos",
+        "lat": 37.78333333333333,
+        "lon": 20.9,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "7.12, S.123"
+      },
+      {
+        "label": "Strofaden",
+        "lat": 37.25,
+        "lon": 21,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "7.9, S.123"
+      },
+      {
+        "label": "Katakolo",
+        "lat": 37.65,
+        "lon": 21.316666666666666,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "7.10, S.123"
+      },
+      {
+        "label": "Tripiti",
+        "lat": 37.833333333333336,
+        "lon": 21.1,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "7.13, S.124"
+      },
+      {
+        "label": "Marathos",
+        "lat": 37.05,
+        "lon": 21.566666666666666,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "7.9, S.123"
+      }
+    ],
+    "labels": [],
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+  },
+  "cover_back": "Zakynthos und die westliche Peloponnes bilden einen weiten Raum zwischen Inselhäfen, Festlandspitzen und äußeren Inselgruppen. Zakynthos-Stadt liegt an der Ostseite, Kyllini und Katakolo gegenüber am Festland. Im Süden gehören die Strofaden und die Küste bei Kyparissia dazu.\n\nDer bergige Westen Zakynthos steht einer flacheren bewaldeten Ostseite gegenüber. Laganas ist von Felsen und Untiefen gegliedert und Teil eines geschützten Meeresraums. Niedrige Inseln und einzelne Felsrücken prägen die Strofaden, während Kyllinis Vorfeld weitreichende flache Bänke besitzt.\n\nGeschützte Hafenbecken, offene Reeden und Naturschutzzonen verlangen unterschiedliche Entscheidungen. Kabel, alte Wrackmeldungen und Munitionsflächen begrenzen die möglichen Ankergründe. Die Tiefen am Handelskai beschreiben nicht automatisch die nutzbaren Flächen für kleine Fahrzeuge oder die Bedingungen auf der Außenreede."
+}

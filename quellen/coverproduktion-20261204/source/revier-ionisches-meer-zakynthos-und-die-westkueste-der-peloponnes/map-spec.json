@@ -1,0 +1,47 @@
+{
+  "bbox": [
+    20.5,
+    36.98,
+    21.8,
+    38.05
+  ],
+  "places": [
+    {
+      "label": "Zakynthos",
+      "lat": 37.78333333333333,
+      "lon": 20.9,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "7.12, S.123"
+    },
+    {
+      "label": "Strofaden",
+      "lat": 37.25,
+      "lon": 21,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "7.9, S.123"
+    },
+    {
+      "label": "Katakolo",
+      "lat": 37.65,
+      "lon": 21.316666666666666,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "7.10, S.123"
+    },
+    {
+      "label": "Tripiti",
+      "lat": 37.833333333333336,
+      "lon": 21.1,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "7.13, S.124"
+    },
+    {
+      "label": "Marathos",
+      "lat": 37.05,
+      "lon": 21.566666666666666,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "7.9, S.123"
+    }
+  ],
+  "labels": [],
+  "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+}

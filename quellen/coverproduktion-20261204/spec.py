@@ -1,0 +1,1 @@
+SPECS={'revier-ionisches-meer-zakynthos-und-die-westkueste-der-peloponnes': ([20.5, 36.98, 21.8, 38.05], [('Zakynthos', 37.78333333333333, 20.9), ('Strofaden', 37.25, 21), ('Katakolo', 37.65, 21.316666666666666), ('Tripiti', 37.833333333333336, 21.1), ('Marathos', 37.05, 21.566666666666666)])}
