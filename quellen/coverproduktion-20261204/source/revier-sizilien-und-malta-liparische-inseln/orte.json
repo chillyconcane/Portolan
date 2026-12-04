@@ -1,0 +1,75 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Alicudi",
+      "point": {
+        "lat": 38.55,
+        "lon": 14.35
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "15.18, S. 381"
+    },
+    {
+      "label": "Filicudi",
+      "point": {
+        "lat": 38.583333333333336,
+        "lon": 14.55
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "15.18, S. 381"
+    },
+    {
+      "label": "Salina",
+      "point": {
+        "lat": 38.56666666666667,
+        "lon": 14.85
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "15.19, S. 381"
+    },
+    {
+      "label": "Lipari",
+      "point": {
+        "lat": 38.483333333333334,
+        "lon": 14.966666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "15.23, S. 383"
+    },
+    {
+      "label": "Strombolicchio",
+      "point": {
+        "lat": 38.81666666666667,
+        "lon": 15.25
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "15.25, S. 385"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+  "sources": [
+    {
+      "id": "src-dpc-stromboli",
+      "type": "webpage",
+      "title": "Stromboli: rischio vulcanico e rischio maremoto",
+      "author": [
+        {
+          "literal": "Dipartimento della Protezione Civile"
+        }
+      ],
+      "URL": "https://rischi.protezionecivile.gov.it/it/approfondimento/stromboli/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 381–385; PDF-Seiten 387–391."
+}

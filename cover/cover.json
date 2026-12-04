@@ -1,0 +1,17 @@
+{
+  "book_branch": "buch/revier-sizilien-und-malta-liparische-inseln",
+  "source_commit": "9077511cb056f12fb2bff192fd135ae7833b0551",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "map": "cover/gebietsskizze.svg",
+  "reference_image_id": "ref-img-cover-liparische-inseln-portolan20261204",
+  "status": "image_approved",
+  "image_approved": true,
+  "print_ready": false,
+  "spine_width": "illustrative_only",
+  "coordinate_source": "Nautical manuscript positions with source and locator; OSM only coastline geometry.",
+  "approval_by": "chillyconcane",
+  "approval_basis": "Explicit user approval of all109 book images; verified repository owner chillyconcane, ID351102904, matching local owner-identity-verified.json. No print or manuscript finalization approval."
+}

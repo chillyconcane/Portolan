@@ -85,7 +85,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: 'Lipari: Küsten und Reede'
       path: chapters/01-lipari/sections/01-ueberblick.md
   - id: ch-02-vulcano
     title: Vulcano
@@ -93,7 +93,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Vulcano
       path: chapters/02-vulcano/sections/01-ueberblick.md
   - id: ch-03-salina
     title: Salina
@@ -101,7 +101,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Salina
       path: chapters/03-salina/sections/01-ueberblick.md
   - id: ch-04-panarea
     title: Panarea
@@ -109,7 +109,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Panarea und ihre Reeden
       path: chapters/04-panarea/sections/01-ueberblick.md
   - id: ch-05-stromboli
     title: Stromboli
@@ -117,7 +117,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: 'Stromboli: tiefe Küste und Vulkanrisiko'
       path: chapters/05-stromboli/sections/01-ueberblick.md
   - id: ch-06-filicudi-und-alicudi
     title: Filicudi und Alicudi
@@ -125,7 +125,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
-      title: Überblick
+      title: Filicudi und Alicudi
       path: chapters/06-filicudi-und-alicudi/sections/01-ueberblick.md
 public:
   show: true
@@ -147,3 +147,7 @@ style:
 ai_disclosure:
   mode: functions
   placement: imprint
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
