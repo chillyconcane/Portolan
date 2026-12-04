@@ -208,7 +208,7 @@ structure:
       path: chapters/06-syrien/sections/03-latakia-und-die-kueste-bis-ras-al-bassit.md
 
 public:
-  show: true
+  show: false
   site: true
   search: true
   feedback: "off"
