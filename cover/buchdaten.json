@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-suedaegaeis-noerdlicher-dodekanes",
+  "source_commit": "b27fef574f007b18fef9e65d1359206e99ad1702",
+  "title": "Nördlicher Dodekanes",
+  "title_short": "Nördlicher Dodekanes",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
