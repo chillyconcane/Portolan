@@ -1,23 +1,12 @@
 # Kapitel 2 – Kavala
 
-## Kurzbeschreibung
-
-Hafen von Kavala und der Golf.
-
-## Ziel des Kapitels
-
-Kavala so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `revision` |
+| 2.1 | Kavala: Hafen und Landmarken | `revision` |
+| 2.2 | Wetter und vorgelagerte Anlagen | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
