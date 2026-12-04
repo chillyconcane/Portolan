@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-sardinien-ostkueste-golf-von-orosei-bis-capo-carbonara",
+    "branch": "buch/revier-sardinien-ostkueste-golf-von-orosei-bis-capo-carbonara",
+    "sha": "953141e6d663104697867e3237d5421b69105434",
+    "library": {
+      "title_short": "Ostküste – Golf von Orosei bis Capo Carbonara",
+      "title": "Ostküste – Golf von Orosei bis Capo Carbonara"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 275–277; PDF-Seiten 282–284.",
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

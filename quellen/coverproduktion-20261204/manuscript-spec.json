@@ -1,0 +1,165 @@
+{
+  "branch": "buch/revier-sardinien-ostkueste-golf-von-orosei-bis-capo-carbonara",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 275–277; PDF-Seiten 282–284.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-golf-von-orosei",
+      "sections": [
+        {
+          "title": "Golf von Orosei",
+          "manuscript": "Der Golf von Orosei beginnt südlich Punta Nera. Die nördliche Küstenbank reicht weit nach Südwesten; wegen Cedrino-Ablagerungen verlangt die NGA dort mindestens 1 sm Abstand. Dahinter liegt niedriges sumpfiges Land, während die übrigen Golfufer überwiegend hoch, steil und schwer zugänglich sind. Vor dem Nordteil nennt die Quelle 18–30 m mit mäßigem Halt. Cala Gonone unterbricht mit seiner Bebauung die sonst wenig besiedelte Küste. Ein Wrack mit gefährlichem Inhalt besitzt eine kreisförmige Sperrfläche von 1.000 m Radius. Capo Monte Santu bildet weiter südlich eine steile hohe Terrasse mit rötlichen Kliffs. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 12.21–12.22, S. 275]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-arbatax",
+      "sections": [
+        {
+          "title": "Arbatax und Tortolì",
+          "manuscript": "Arbatax liegt nördlich des felsigen Capo Bellavista im Golf von Tortolì. Zwei Wellenbrecher bilden eine nordwestlich offene Einfahrt; die NGA nennt außen 12 m und an den beschriebenen Handelskais 5,6–8,7 m. Das ist keine Mindesttiefe sämtlicher Yachtliegeplätze. Nördlich liegen die Ogliastra-Felsen, die Küstenpassage besitzt 8,5 m. Die Reeden daneben auf 8 beziehungsweise 15 m werden bei Südostwind gefährlich. Nordwest- und Nordostwinde können plötzlich sehr heftig einsetzen und mehrere Tage dauern. Die Quelle nennt eine äußere zugewiesene Reede und einen Einsatzbereich für Wasserflugzeuge. [@src-nga-pub131-2025, Abschn. 12.22–12.23, S. 275–276]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-von-capo-bellavista-bis-capo-ferrato",
+      "sections": [
+        {
+          "title": "Bellavista bis Ferrato",
+          "manuscript": "Porto Frailis südlich Bellavista bietet laut NGA auf 20 m Sandgrund Schutz gegen Nordwestwind. Weiter südlich wechseln hohe Felsstrecken mit niedrigen sandigen und sumpfigen Abschnitten. Quirras Inselpassage setzt Ortskenntnis voraus. Bei Capo San Lorenzo und südlich Porto Corallo säumen Untiefen die Küste; die NGA verlangt mindestens 0,5 sm Abstand. Sie meldet Kampfmittel im Raum Murtas–Monte Rosso und weit um Capo San Lorenzo. Ferrato ist ein weißlicher steiler Vorsprung unter Monte Ferru; südlich liegt eine abgesetzte 12,5-m-Felsstelle. Zwischen Sant’Elmo und Punta dei Cappuccini werden 20 m über Sand nur bei ablandigem Wind genannt. [@src-nga-pub131-2025, Abschn. 12.24–12.25, S. 276–277]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-villasimius-und-capo-carbonara",
+      "sections": [
+        {
+          "title": "Villasimius und Carbonara",
+          "manuscript": "Capo Carbonara bildet die Südostspitze Sardiniens auf einer steilen Halbinsel mit niedrigem Sandisthmus. Cavoli liegt dicht südöstlich davor; Serpentara weiter nordöstlich trägt vorgelagerte Felsinselchen. Secca dei Berni besitzt nur 2,4 m. Porto Giunco bietet nach der NGA 17 m über Sand und Seegras, darf aber bei Nordost- und Südostwind nicht als Schutzplatz benutzt werden. Die Passage beschreibt diese Außenbuchten, liefert jedoch keine aktuelle Tiefenstaffelung der Marina Villasimius. [@src-nga-pub131-2025, Abschn. 12.25–12.26, S. 277]\n\nFür das Meeresschutzgebiet Capo Carbonara gilt ein eigenes Ausführungsreglement mit getrennten Bestimmungen für Navigation, Festmachen und Ankern sowie Genehmigungsverfahren. Eine hydrographisch geeignete Reede ist deshalb nur innerhalb der jeweiligen Schutzgebietsregel nutzbar. [@src-amp-carbonara-regolamento]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-amp-carbonara-regolamento",
+      "type": "webpage",
+      "title": "Regolamento di esecuzione e organizzazione 2017",
+      "author": [
+        {
+          "literal": "Area Marina Protetta Capo Carbonara"
+        }
+      ],
+      "URL": "https://www.ampcapocarbonara.it/uploads/pdf/2017_Regolamento%20di%20Esecuzione%20ed%20Organizzazione.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    },
+    {
+      "id": "src-adsp-sardegna-piani-2026",
+      "type": "webpage",
+      "title": "Documento di programmazione strategica di sistema 2026",
+      "author": [
+        {
+          "literal": "Autorità di Sistema Portuale del Mare di Sardegna"
+        }
+      ],
+      "URL": "https://www.adspmaredisardegna.it/dpss-2026/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    }
+  ],
+  "map": {
+    "bbox": [
+      9.4,
+      39,
+      9.95,
+      40.5
+    ],
+    "places": [
+      {
+        "label": "Orosei-Golf",
+        "lat": 40.233333333333334,
+        "lon": 9.716666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "12.21, S. 275"
+      },
+      {
+        "label": "Monte Santu",
+        "lat": 40.083333333333336,
+        "lon": 9.733333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "12.22, S. 275"
+      },
+      {
+        "label": "Arbatax",
+        "lat": 39.93333333333333,
+        "lon": 9.7,
+        "source": "src-nga-pub131-2025",
+        "locator": "12.23, S. 275"
+      },
+      {
+        "label": "Capo Ferrato",
+        "lat": 39.3,
+        "lon": 9.633333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "12.25, S. 277"
+      },
+      {
+        "label": "Carbonara",
+        "lat": 39.1,
+        "lon": 9.516666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "12.26, S. 277"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Orosei-Golf",
+        "lat": 40.233333333333334,
+        "lon": 9.716666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Monte Santu",
+        "lat": 40.083333333333336,
+        "lon": 9.733333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Arbatax",
+        "lat": 39.93333333333333,
+        "lon": 9.7,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Capo Ferrato",
+        "lat": 39.3,
+        "lon": 9.633333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Carbonara",
+        "lat": 39.1,
+        "lon": 9.516666666666667,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+  },
+  "cover_back": "Sardiniens Ostküste reicht vom Golf von Orosei über die hohen Kliffs von Monte Santu und das Hafenrevier von Arbatax bis Capo Ferrato und Carbonara. Niedrige Mündungslandschaften wechseln mit steilen, über lange Strecken schwer zugänglichen Felsufern.\n\nOroseis nördliche Küstenbank entsteht unter dem Einfluss des Cedrino. Weiter südlich bestimmen Fallböen und offene Reeden die Bedingungen vor Ogliastra und Tortolì. Arbatax bildet einen größeren geschützten Hafenraum; Frailis und die anschließenden Küstenbuchten bieten dagegen nur bei passenden Winden ausreichende Deckung.\n\nAn der Quirra-Küste ergänzen Kampfmittel- und Übungsbereiche das natürliche Gefahrenbild. Um Serpentara, Cavoli und Carbonara liegen Inseln, flache Köpfe und zonierte Schutzgewässer. Villasimius und seine Außenbuchten verlangen deshalb eine getrennte Betrachtung von Hafenliegeplatz, Reedegrund, Windexposition und erlaubter Nutzung der umgebenden Meeresflächen."
+}

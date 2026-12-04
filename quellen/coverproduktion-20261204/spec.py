@@ -1,0 +1,1 @@
+SPECS={'revier-sardinien-ostkueste-golf-von-orosei-bis-capo-carbonara': ([9.4, 39, 9.95, 40.5], [('Orosei-Golf', 40.233333333333334, 9.716666666666667), ('Monte Santu', 40.083333333333336, 9.733333333333333), ('Arbatax', 39.93333333333333, 9.7), ('Capo Ferrato', 39.3, 9.633333333333333), ('Carbonara', 39.1, 9.516666666666667)])}

@@ -1,28 +1,27 @@
 ---
 id: sec-01-01-ueberblick
 number: '1.1'
-title: Überblick
-status: planned
+title: Golf von Orosei
+status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
-
-# 1.1 Überblick
+# 1.1 Golf von Orosei
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Quellenbasierte Revierbeschreibung.
 
 ## Kurzbeschreibung
 
-Orosei, Cala Gonone und die Buchten an der Steilküste.
+Golf von Orosei nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 275–277; PDF-Seiten 282–284.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Der Golf von Orosei beginnt südlich Punta Nera. Die nördliche Küstenbank reicht weit nach Südwesten; wegen Cedrino-Ablagerungen verlangt die NGA dort mindestens 1 sm Abstand. Dahinter liegt niedriges sumpfiges Land, während die übrigen Golfufer überwiegend hoch, steil und schwer zugänglich sind. Vor dem Nordteil nennt die Quelle 18–30 m mit mäßigem Halt. Cala Gonone unterbricht mit seiner Bebauung die sonst wenig besiedelte Küste. Ein Wrack mit gefährlichem Inhalt besitzt eine kreisförmige Sperrfläche von 1.000 m Radius. Capo Monte Santu bildet weiter südlich eine steile hohe Terrasse mit rötlichen Kliffs. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 12.21–12.22, S. 275]

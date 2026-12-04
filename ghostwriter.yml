@@ -85,7 +85,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Golf von Orosei
       path: chapters/01-golf-von-orosei/sections/01-ueberblick.md
   - id: ch-02-arbatax
     title: Arbatax
@@ -93,7 +93,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Arbatax und Tortolì
       path: chapters/02-arbatax/sections/01-ueberblick.md
   - id: ch-03-von-capo-bellavista-bis-capo-ferrato
     title: Von Capo Bellavista bis Capo Ferrato
@@ -101,7 +101,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Bellavista bis Ferrato
       path: chapters/03-von-capo-bellavista-bis-capo-ferrato/sections/01-ueberblick.md
   - id: ch-04-villasimius-und-capo-carbonara
     title: Villasimius und Capo Carbonara
@@ -109,7 +109,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Villasimius und Carbonara
       path: chapters/04-villasimius-und-capo-carbonara/sections/01-ueberblick.md
 public:
   show: true
@@ -131,3 +131,7 @@ style:
 ai_disclosure:
   mode: functions
   placement: imprint
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

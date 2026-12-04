@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    9.4,
+    39,
+    9.95,
+    40.5
+  ],
+  "places": [
+    {
+      "label": "Orosei-Golf",
+      "lat": 40.233333333333334,
+      "lon": 9.716666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.21, S. 275"
+    },
+    {
+      "label": "Monte Santu",
+      "lat": 40.083333333333336,
+      "lon": 9.733333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.22, S. 275"
+    },
+    {
+      "label": "Arbatax",
+      "lat": 39.93333333333333,
+      "lon": 9.7,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.23, S. 275"
+    },
+    {
+      "label": "Capo Ferrato",
+      "lat": 39.3,
+      "lon": 9.633333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.25, S. 277"
+    },
+    {
+      "label": "Carbonara",
+      "lat": 39.1,
+      "lon": 9.516666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.26, S. 277"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Orosei-Golf",
+      "lat": 40.233333333333334,
+      "lon": 9.716666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Monte Santu",
+      "lat": 40.083333333333336,
+      "lon": 9.733333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Arbatax",
+      "lat": 39.93333333333333,
+      "lon": 9.7,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Capo Ferrato",
+      "lat": 39.3,
+      "lon": 9.633333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Carbonara",
+      "lat": 39.1,
+      "lon": 9.516666666666667,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}
