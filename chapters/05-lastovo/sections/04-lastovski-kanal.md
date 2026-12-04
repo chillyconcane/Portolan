@@ -1,0 +1,28 @@
+---
+id: sec-05-04-lastovski-kanal
+number: '5.4'
+title: Lastovski kanal
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 5.4 Lastovski kanal
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Ubli, Lastovo, Skrivena Luka, Naturpark, Glavat, Sušac.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Der Lastovski kanal (42°50'N, 16°51'E) zwischen Lastovo und Korčula ist frei, breit und tief und setzt den Mljetski kanal nach Westen fort. Gewöhnlich setzt ein Strom nach Westen, der bei Ostwind an der Westeinfahrt Wirbel bildet. Im Winter weht die Bora hier heftig; Segelboote und schwach motorisierte Fahrzeuge suchen nach der Vorlage beim ersten Anzeichen Schutz.

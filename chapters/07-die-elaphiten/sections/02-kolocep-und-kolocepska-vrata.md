@@ -1,0 +1,30 @@
+---
+id: sec-07-02-kolocep-und-kolocepska-vrata
+number: '7.2'
+title: Koločep und Koločepska vrata
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 7.2 Koločep und Koločepska vrata
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Šipan, Lopud, Koločep, Koločepski kanal.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Koločep (42°40'N, 18°01'E) ist die südöstliche Insel der Kette, nahe dem Westende 125 m hoch, und liegt an der Nordwestseite der Einfahrt nach Gruž. Sie ist kahl und felsig bis auf einen bewaldeten Gipfel im Süden; an der Südostspitze steht ein Leuchtfeuer.
+
+Die Koločepska vrata zwischen Koločep und Lopud: Das Inselchen Skupio mit einer Untiefe von 5,8 m dicht östlich liegt an der Nordwestseite, 0,6 sm SW der Südostspitze von Lopud. Fast mitten in der engsten Stelle liegt eine Untiefe mit 3,5 m; das bessere Fahrwasser führt westlich daran vorbei.

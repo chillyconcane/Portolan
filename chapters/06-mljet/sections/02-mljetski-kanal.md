@@ -1,0 +1,41 @@
+---
+id: sec-06-02-mljetski-kanal
+number: '6.2'
+title: Mljetski kanal
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 6.2 Mljetski kanal
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Polače, Pomena, Okuklje, Saplunara, Mljetski kanal, Nationalpark-Regeln.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Der Mljetski kanal (42°47'N, 17°35'E) zwischen Mljet und Pelješac ist frei von Gefahren und leicht zugänglich. Sein Nordostufer an Pelješac ist hoch und weißlich (siehe 6.2). An seinem Westende quert eine Leitung, und mehrere Seekabel verbinden die Inseln mit dem Festland.
+
+**Für Yachten:** Im Nationalpark im Westen von Mljet dürfen Boote nur in Pomena und Polače fahren und ankern; die Seen Malo und Veliko jezero und der Kanal Soline sind gesperrt. Ankern und Festmachen kosten nach der Preisliste des Parks, die es auch im Webshop gibt.
+
+- **Polače**: breite, gut geschützte Bucht mit Kai und Bojen der Restaurants.
+- **Sobra**: Fährhafen mit Tankstelle, Muringe der Restaurants auf 4 bis 5 m.
+- **Okuklje**: bei allen Winden geschützt, viele Plätze vor den Restaurants.
+
+[QUELLE PRÜFEN: Saplunara; ob das 500-m-Fahrverbot vor Rt Gruj noch gilt]
+
+### Für die Recherche verwendete Quellen
+
+- NGA, Pub. 132 (2011), 10.5 und 10.6.
+- Recherche 27.11.2026 (Lauf run-001): total-croatia-sailing, NP Mljet (Preisliste 2026), CruisersWiki (Mljet, Polače, Sobra), secret-adriatic.

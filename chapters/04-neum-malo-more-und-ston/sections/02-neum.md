@@ -1,0 +1,40 @@
+---
+id: sec-04-02-neum
+number: '4.2'
+title: Neum
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 4.2 Neum
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Zaliv Klek-Neum, Grenzen und Durchfahrt, Malo more, Ston.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Der schmale Zaliv Klek-Neum (42°56'N, 17°35'E), ein Badegebiet an der Nordostseite des Kanals Malog Stona, öffnet sich zwischen Rt Rep Kleka, 5,3 sm NW von Rt Nedjelja, und Rt Međed, 0,4 sm NW. Die Ufer sind nicht besonders steil, aber dicht von steilen Bergen begleitet.
+
+- Rt Rep Kleka ist von einer Bank gesäumt und trägt ein Leuchtfeuer. Hrid Lopata, ein flacher Felsen auf einem Riff 0,6 sm östlich davon, ist zu meiden.
+- Das Dorf Polače mit einem Kai an der Nordseite des Ostteils der Bucht dient der Stadt Neum, 0,5 sm landeinwärts. Klek, 0,8 sm NNE von Rt Rep Kleka, hat zwei auffällige Türme und ein Kreuz.
+- In der Bucht kann nach Belieben geankert werden, außer im Ostteil: dort ist Ankern wegen nicht explodierter Munition verboten.
+- Etwa 90 m südlich der Uvala Moračna soll ein gesunkenes U-Boot mit Munition liegen; Meldungen von 2008 bezweifeln das.
+- Die Bora fällt bei Klek-Neum zeitweise in heftigen Böen von den Bergen.
+
+**Grenze:** Die Grenze zwischen Kroatien und Bosnien-Herzegowina reicht bei Rt Međed nach SW in den Nordwestteil des Kanals Malog Stona, verläuft dann etwa in der Kanalmitte nach SO bis vor Rt Nedjelja und von dort nach NO zur Festlandsküste. Seit dem 26. Juli 2022 überspannt die Pelješac-Brücke den Zaliv Malog Stona zwischen Komarna und Brijesta, 2.404 m lang, mit 55 m Durchfahrtshöhe.
+
+**Für Yachten:** Neum hat keine Einrichtungen für Yachten; amtliche Formalitäten für Yachten sind nicht bekannt. Die Bucht ist gegen Seewind geschützt, vor der Küste liegen viele Muschelzuchten.
+
+[QUELLE PRÜFEN: Rechtslage beim Anlaufen von Neum mit einer Yacht aus dem Schengen-Raum (siehe 1.8)]
