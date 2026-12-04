@@ -1,0 +1,53 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Formentor",
+      "point": {
+        "lat": 39.96666666666667,
+        "lon": 3.2
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "4.22, S. 89 / PDF 98"
+    },
+    {
+      "label": "Bahia de Pollensa",
+      "point": {
+        "lat": 39.9,
+        "lon": 3.1666666666666665
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "4.23, S. 89 / PDF 98"
+    },
+    {
+      "label": "Cap Menorca",
+      "point": {
+        "lat": 39.86666666666667,
+        "lon": 3.2
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "4.24, S. 90 / PDF 99"
+    },
+    {
+      "label": "Bahia de Alcudia",
+      "point": {
+        "lat": 39.81666666666667,
+        "lon": 3.1333333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "4.24, S. 90 / PDF 99"
+    },
+    {
+      "label": "Port d’Alcúdia",
+      "point": {
+        "lat": 39.833333333333336,
+        "lon": 3.1333333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "4.25, S. 90 / PDF 99"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+  "sources": [],
+  "primary_nautical_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 4.1, 4.22–4.25, gedruckte S. 82, 89–90, PDF-S. 91, 98–99. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln."
+}

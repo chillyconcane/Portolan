@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    2.95,
+    39.65,
+    3.5,
+    40.08
+  ],
+  "places": [
+    {
+      "label": "Formentor",
+      "lat": 39.96666666666667,
+      "lon": 3.2,
+      "source": "src-nga-pub131-2025",
+      "locator": "4.22, S. 89 / PDF 98"
+    },
+    {
+      "label": "Bahia de Pollensa",
+      "lat": 39.9,
+      "lon": 3.1666666666666665,
+      "source": "src-nga-pub131-2025",
+      "locator": "4.23, S. 89 / PDF 98"
+    },
+    {
+      "label": "Cap Menorca",
+      "lat": 39.86666666666667,
+      "lon": 3.2,
+      "source": "src-nga-pub131-2025",
+      "locator": "4.24, S. 90 / PDF 99"
+    },
+    {
+      "label": "Bahia de Alcudia",
+      "lat": 39.81666666666667,
+      "lon": 3.1333333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "4.24, S. 90 / PDF 99"
+    },
+    {
+      "label": "Port d’Alcúdia",
+      "lat": 39.833333333333336,
+      "lon": 3.1333333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "4.25, S. 90 / PDF 99"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Formentor",
+      "lon": 3.2,
+      "lat": 39.96666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Bahia de Pollensa",
+      "lon": 3.1666666666666665,
+      "lat": 39.9,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Cap Menorca",
+      "lon": 3.2,
+      "lat": 39.86666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Bahia de Alcudia",
+      "lon": 3.1333333333333333,
+      "lat": 39.81666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Port d’Alcúdia",
+      "lon": 3.1333333333333333,
+      "lat": 39.833333333333336,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+}

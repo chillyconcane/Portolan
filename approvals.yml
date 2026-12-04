@@ -1,1 +1,29 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:36:35+00:00'
+  by: chillyconcane
+  commit: bd98e9b944d19ca7745702c9fd746f2b175600c9
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-01-02-bucht-von-pollenca-exposition-und-innenbereiche
+  action: granted
+  at: '2026-12-04T21:36:35+00:00'
+  by: chillyconcane
+  commit: bd98e9b944d19ca7745702c9fd746f2b175600c9
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:36:35+00:00'
+  by: chillyconcane
+  commit: bd98e9b944d19ca7745702c9fd746f2b175600c9
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-02-hafen-und-vorgelagerte-gewaesser
+  action: granted
+  at: '2026-12-04T21:36:35+00:00'
+  by: chillyconcane
+  commit: bd98e9b944d19ca7745702c9fd746f2b175600c9
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
