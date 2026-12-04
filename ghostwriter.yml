@@ -85,7 +85,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Mazara del Vallo
       path: chapters/01-mazara-del-vallo/sections/01-ueberblick.md
   - id: ch-02-sciacca
     title: Sciacca
@@ -93,7 +93,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Sciacca und Capo San Marco
       path: chapters/02-sciacca/sections/01-ueberblick.md
   - id: ch-03-porto-empedocle
     title: Porto Empedocle
@@ -101,7 +101,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Porto Empedocle
       path: chapters/03-porto-empedocle/sections/01-ueberblick.md
   - id: ch-04-licata
     title: Licata
@@ -109,7 +109,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Licata
       path: chapters/04-licata/sections/01-ueberblick.md
   - id: ch-05-gela-und-scoglitti
     title: Gela und Scoglitti
@@ -117,7 +117,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Gela und Scoglitti
       path: chapters/05-gela-und-scoglitti/sections/01-ueberblick.md
   - id: ch-06-marina-di-ragusa-und-pozzallo
     title: Marina di Ragusa und Pozzallo
@@ -125,7 +125,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
-      title: Überblick
+      title: Ragusa und Pozzallo
       path: chapters/06-marina-di-ragusa-und-pozzallo/sections/01-ueberblick.md
   - id: ch-07-capo-passero-und-portopalo
     title: Capo Passero und Portopalo
@@ -133,7 +133,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-07-01-ueberblick
-      title: Überblick
+      title: Capo Passero und Portopalo
       path: chapters/07-capo-passero-und-portopalo/sections/01-ueberblick.md
 public:
   show: true
@@ -155,3 +155,7 @@ style:
 ai_disclosure:
   mode: functions
   placement: imprint
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

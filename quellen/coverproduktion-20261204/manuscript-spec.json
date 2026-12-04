@@ -1,0 +1,192 @@
+{
+  "branch": "buch/revier-sizilien-und-malta-suedkueste-mazara-del-vallo-bis-capo-passero",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 362–368, 370, 401; PDF-Seiten 368–374, 376, 407.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-mazara-del-vallo",
+      "sections": [
+        {
+          "title": "Mazara del Vallo",
+          "manuscript": "Mazara liegt östlich des sehr niedrigen Capo Feto an einer Flussmündung. Zwei Molen und ein freiliegender Wellenbrecher schützen den vorwiegend fischereilich genutzten Hafen. Die NGA nennt bis 5,6 m an Handelskais und 5,5 m Grenztiefgang. Eine eigene Yachtanlage liegt östlich davon. Westlich und südlich bestehen Unterwassergasleitungen und zugehörige Anker- und Fischereiverbote. Die zugewiesenen Reeden liegen teils südwestlich des Hafens, teils weiter südöstlich bei Granitola. Ihre Nutzung ist zeitlich und nach Ladung geregelt; das offene Küstenwasser ist kein freier Ersatzliegeplatz. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 14.22–14.23, S. 362–363]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-sciacca",
+      "sections": [
+        {
+          "title": "Sciacca und Capo San Marco",
+          "manuscript": "Sciacca liegt östlich des rötlichen Capo San Marco unter niedrigen Kliffs und Hügeln. Sein durch Wellenbrecher geschützter Hafen dient Fischerei und Yachten. Die NGA nennt in den Becken 4,5–10 m, weist jedoch vor dem Hafen eine Ankerverbotsfläche aus. Die Tiefen sind nicht auf jede Liegestelle übertragbar. An der gesamten südlichen Küste liegen örtlich Kampfmittel und technische Offshoreeinrichtungen. Der Marrobbio kann auch bei sonst ungestörtem Wetter rasche Wasserstandsänderungen und gefährliche Strömungen in engen Hafenräumen auslösen. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 14.29–14.30, 15.1, S. 364, 370]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-porto-empedocle",
+      "sections": [
+        {
+          "title": "Porto Empedocle",
+          "manuscript": "Porto Empedocle liegt östlich des dunklen rötlichen Capo Rossello. Die NGA beschreibt vor der Einfahrt eine offene Reede auf 12 m über gut haltendem Schlamm sowie getrennte zugewiesene Plätze für gefährliche und übrige Ladungen. Sie warnt vor Kabelgebieten, Küstenauslässen, künstlichen Fischereihindernissen und einem teilweise überspülten Wrack östlich des Außenwellenbrechers. Eine Kampfmittel-Sperrfläche liegt weit westsüdwestlich. Der gute Halt der Reede bedeutet deshalb weder allseitigen Wetterschutz noch die freie Nutzbarkeit benachbarter Wasserflächen. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 14.31, S. 364–365]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-licata",
+      "sections": [
+        {
+          "title": "Licata",
+          "manuscript": "Licata liegt westlich der Salso-Mündung. Molen und Wellenbrecher schützen den Hafen; eine Leitwand soll Sedimentablagerung im Liegebereich mindern. Die NGA nennt 6,4 m über der Barre und 6,1 m am Hauptkai. Außen wird ein Platz auf 13 m über gut haltendem Schlamm und Sand genannt, bei Südost- und Südwestwind wegen schwerer See ungeeignet. Nordwestwind kann im Außenhafen bis 3 kn ostsetzenden Strom erzeugen. Versandung und zahlreiche Änderungen an Hydrographie und Anlagen sind ausdrücklich verzeichnet. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 14.32, S. 365–366]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-gela-und-scoglitti",
+      "sections": [
+        {
+          "title": "Gela und Scoglitti",
+          "manuscript": "Gelas Kleinfahrzeughafen und das südöstlich gelegene Ölterminal Porto Isola sind getrennte Anlagen. Die NGA meldet 2024 strukturelle Schäden und Nichtnutzung bestimmter Tankerliegeplätze. Leitungen verbinden äußere Förderplattformen mit Land; die Umgebung besitzt ausgedehnte Anker- und Fischereiverbote sowie eine vollständige Sperrfläche südwestlich. Scoglitti liegt weiter südöstlich mit einem kleinen durch zwei Molen geschützten Hafen. Die folgende Küste bis Scaramia ist felsgesäumt; das Kap verlangt Abstand. Historische Terminaltiefen Gelas dürfen nicht zur Beurteilung einer Yachtanlage übertragen werden. [@src-nga-pub131-2025, Abschn. 14.33–14.34, S. 366–367]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-06-marina-di-ragusa-und-pozzallo",
+      "sections": [
+        {
+          "title": "Ragusa und Pozzallo",
+          "manuscript": "Marina di Ragusa liegt östlich Capo Scaramia. Die NGA beschreibt hier nur Ort und Pier; eine hinreichende Beschreibung der neueren großen Marina fehlt in der ausgewerteten Passage und wird nicht durch geschätzte Tiefen ersetzt. Pozzallo besitzt dagegen einen kleinen Fischereihafen und einen gesonderten neuen Handelsbereich mit laut Vorlage bis 9,3 m Grenztiefgang. Verkehrstrennung, Einfahrtsfahrwasser und zugewiesene Reeden ordnen den Anlauf. Vorherrschende Winde sind West und Nordwest. Diese Handelsangaben gelten nicht für jeden Kleinfahrzeugliegeplatz. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 14.34–14.35, S. 367–368]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-07-capo-passero-und-portopalo",
+      "sections": [
+        {
+          "title": "Capo Passero und Portopalo",
+          "manuscript": "Capo Passero bildet die Ostspitze einer küstennahen Insel und den südöstlichen Abschluss Siziliens. Westlich verbindet flacher Grund Insel und Festland, die übrigen Seiten fallen steiler ab. Burg und Leuchtfeuer prägen die Ansteuerung. Die NGA nennt nordnordwestlich 16–18 m mit Schutz bei Westwind. Portopalo liegt unter dem markanten Cozzo-Spadaro-Feuer auf der Festlandseite. Ein gestrandetes Wrack liegt südlich des Inselfeuers. Der flache Inselzwischenraum ist keine aus der bloßen Küstenanordnung ableitbare sichere Durchfahrt. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 15.53, S. 401]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-adsp-sicilia-ovest-contatti",
+      "type": "webpage",
+      "title": "Contatti e sedi territoriali",
+      "author": [
+        {
+          "literal": "Autorità di Sistema Portuale del Mare di Sicilia Occidentale"
+        }
+      ],
+      "URL": "https://www.adsppalermo.it/contatti",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    },
+    {
+      "id": "src-adsp-sicilia-est",
+      "type": "webpage",
+      "title": "Porti e imprese portuali",
+      "author": [
+        {
+          "literal": "Autorità di Sistema Portuale del Mare di Sicilia Orientale"
+        }
+      ],
+      "URL": "https://www.adspmaresiciliaorientale.it/servizi/imprese-portuali/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    }
+  ],
+  "map": {
+    "bbox": [
+      12.35,
+      36.55,
+      15.3,
+      37.75
+    ],
+    "places": [
+      {
+        "label": "Mazara",
+        "lat": 37.65,
+        "lon": 12.583333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "14.23, S. 362"
+      },
+      {
+        "label": "Sciacca",
+        "lat": 37.5,
+        "lon": 13.083333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "14.30, S. 364"
+      },
+      {
+        "label": "Empedocle",
+        "lat": 37.28333333333333,
+        "lon": 13.533333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "14.31, S. 364"
+      },
+      {
+        "label": "Licata",
+        "lat": 37.1,
+        "lon": 13.933333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "14.32, S. 365"
+      },
+      {
+        "label": "Passero",
+        "lat": 36.68333333333333,
+        "lon": 15.166666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "15.53, S. 401"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Mazara",
+        "lat": 37.65,
+        "lon": 12.583333333333334,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Sciacca",
+        "lat": 37.5,
+        "lon": 13.083333333333334,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Empedocle",
+        "lat": 37.28333333333333,
+        "lon": 13.533333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Licata",
+        "lat": 37.1,
+        "lon": 13.933333333333334,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Passero",
+        "lat": 36.68333333333333,
+        "lon": 15.166666666666666,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+  },
+  "cover_back": "Siziliens Südküste reicht von Mazara del Vallo über Sciacca, Porto Empedocle und Licata bis Gela, Ragusa, Pozzallo und Capo Passero. Niedrige Strände und Flussmündungen wechseln mit Kliffs, flachen Vorsprüngen sowie eigenen Fischerei-, Handels- und Industriebereichen.\n\nDie Hafenanlagen bieten sehr unterschiedliche Tiefen und Schutzwirkungen. Versandung beeinflusst besonders Mündungen und innere Fahrwasser; offene Reeden bleiben südlichen Winden ausgesetzt. Marrobbio kann bei sonst ruhigem Wetter rasche Wasserstandsänderungen und starke Strömungen in engen Buchten und Hafenräumen entlang dieser Küste erzeugen.\n\nVor Gela prägen Offshoreplattformen, Leitungen und gesonderte Terminalflächen das Revier. Weiter östlich stehen neue Hafenbereiche neben kleineren historischen Anlagen. Capo Passeros Insel und flacher Zwischenraum schließen die Strecke ab. Der Band trennt diese örtlichen Situationen, statt Handelswerte auf beliebige Yachtliegeplätze zu übertragen."
+}

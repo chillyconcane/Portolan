@@ -1,0 +1,1 @@
+SPECS={'revier-sizilien-und-malta-suedkueste-mazara-del-vallo-bis-capo-passero': ([12.35, 36.55, 15.3, 37.75], [('Mazara', 37.65, 12.583333333333334), ('Sciacca', 37.5, 13.083333333333334), ('Empedocle', 37.28333333333333, 13.533333333333333), ('Licata', 37.1, 13.933333333333334), ('Passero', 36.68333333333333, 15.166666666666666)])}

@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    12.35,
+    36.55,
+    15.3,
+    37.75
+  ],
+  "places": [
+    {
+      "label": "Mazara",
+      "lat": 37.65,
+      "lon": 12.583333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "14.23, S. 362"
+    },
+    {
+      "label": "Sciacca",
+      "lat": 37.5,
+      "lon": 13.083333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "14.30, S. 364"
+    },
+    {
+      "label": "Empedocle",
+      "lat": 37.28333333333333,
+      "lon": 13.533333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "14.31, S. 364"
+    },
+    {
+      "label": "Licata",
+      "lat": 37.1,
+      "lon": 13.933333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "14.32, S. 365"
+    },
+    {
+      "label": "Passero",
+      "lat": 36.68333333333333,
+      "lon": 15.166666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "15.53, S. 401"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Mazara",
+      "lat": 37.65,
+      "lon": 12.583333333333334,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Sciacca",
+      "lat": 37.5,
+      "lon": 13.083333333333334,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Empedocle",
+      "lat": 37.28333333333333,
+      "lon": 13.533333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Licata",
+      "lat": 37.1,
+      "lon": 13.933333333333334,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Passero",
+      "lat": 36.68333333333333,
+      "lon": 15.166666666666666,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}

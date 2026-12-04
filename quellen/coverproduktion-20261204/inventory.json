@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-sizilien-und-malta-suedkueste-mazara-del-vallo-bis-capo-passero",
+    "branch": "buch/revier-sizilien-und-malta-suedkueste-mazara-del-vallo-bis-capo-passero",
+    "sha": "febd33ab3d43f8c55fd319f4cfcf16ce2920c380",
+    "library": {
+      "title_short": "Südküste – Mazara del Vallo bis Capo Passero",
+      "title": "Südküste – Mazara del Vallo bis Capo Passero"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 362–368, 370, 401; PDF-Seiten 368–374, 376, 407.",
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]
