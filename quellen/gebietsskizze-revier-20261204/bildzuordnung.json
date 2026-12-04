@@ -1,0 +1,23 @@
+{
+  "key": "test-norddalmatien",
+  "branch": "buch/test-norddalmatien",
+  "title": "Norddalmatien",
+  "bbox": [
+    14.45,
+    43.4,
+    16.15,
+    44.85
+  ],
+  "places": [
+    "Pag",
+    "Zadar",
+    "Sali",
+    "Murter",
+    "Šibenik"
+  ],
+  "png_sha256": "4290bbfa2d25546f49677d93e5852e5ecc0f110d0486f8a44753d562e87ed10c",
+  "status": "stored",
+  "path": "/home/oe6pld/Dokumente/ChatGPT/Portolan/test-skizzen-20261204/books/test-norddalmatien",
+  "image_id": "ref-img-gebietsskizze-norddalmatien",
+  "image_file": "reference-images/ref-img-gebietsskizze-norddalmatien.png"
+}
