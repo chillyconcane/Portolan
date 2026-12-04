@@ -2,11 +2,11 @@
 id: sec-01-03-trogirski-zaljev
 number: '1.3'
 title: Trogirski zaljev
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.3 Trogirski zaljev

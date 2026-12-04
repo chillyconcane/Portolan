@@ -2,11 +2,11 @@
 id: sec-04-05-westende-milna
 number: '4.5'
 title: 'Westende: Milna'
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.5 Westende: Milna

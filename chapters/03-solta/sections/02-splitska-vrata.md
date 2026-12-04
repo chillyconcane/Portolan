@@ -2,11 +2,11 @@
 id: sec-03-02-splitska-vrata
 number: '3.2'
 title: Splitska vrata
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.2 Splitska vrata

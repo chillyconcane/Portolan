@@ -2,11 +2,11 @@
 id: sec-09-02-sveti-andrija-und-brusnik
 number: '9.2'
 title: Sveti Andrija und Brusnik
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 9.2 Sveti Andrija und Brusnik

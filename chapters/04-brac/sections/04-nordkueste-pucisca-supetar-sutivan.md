@@ -2,11 +2,11 @@
 id: sec-04-04-nordkueste-pucisca-supetar-sutivan
 number: '4.4'
 title: 'Nordküste: Pučišća, Supetar, Sutivan'
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.4 Nordküste: Pučišća, Supetar, Sutivan

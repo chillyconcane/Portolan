@@ -2,11 +2,11 @@
 id: sec-06-03-pakleni-kanal
 number: '6.3'
 title: Pakleni kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.3 Pakleni kanal

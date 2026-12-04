@@ -2,11 +2,11 @@
 id: sec-06-04-luka-hvar
 number: '6.4'
 title: Luka Hvar
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.4 Luka Hvar

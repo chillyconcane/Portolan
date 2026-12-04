@@ -12,9 +12,9 @@ Die Insel Šolta beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
-| 3.2 | Splitska vrata | `revision` |
-| 3.3 | Šoltanski kanal | `revision` |
+| 3.1 | Überblick | `approved` |
+| 3.2 | Splitska vrata | `approved` |
+| 3.3 | Šoltanski kanal | `approved` |
 
 ## Kapitelstatus
 

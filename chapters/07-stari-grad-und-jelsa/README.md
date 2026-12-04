@@ -12,9 +12,9 @@ Den Norden und Osten von Hvar beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 7.1 | Starigradski zaljev | `revision` |
-| 7.2 | Hvarski kanal | `revision` |
-| 7.3 | Sućuraj | `revision` |
+| 7.1 | Starigradski zaljev | `approved` |
+| 7.2 | Hvarski kanal | `approved` |
+| 7.3 | Sućuraj | `approved` |
 
 ## Kapitelstatus
 
