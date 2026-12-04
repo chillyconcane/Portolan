@@ -1,0 +1,31 @@
+{
+  "book_branch": "buch/spaniens-ostkueste",
+  "reviewed_book_commit": "033ce2e2f172c29aa02360f853709d8da29d81a6",
+  "approved_at": "2026-12-04T00:30:11+01:00",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170385040
+  },
+  "confirmation": "Alle 42 als Buchbilder freigeben – ausdrückliche Antwort im Chat am 04.12.2026 auf die vorgelegte vollständige Medienübersicht. Keine Druckfreigabe.",
+  "images": [
+    {
+      "id": "ref-img-gebietsskizze-spaniens-ostkueste-skizzenstil-202",
+      "file": "reference-images/ref-img-gebietsskizze-spaniens-ostkueste-skizzenstil-202.png",
+      "sha256": "2b0e4aa22da70c1ff9439ba066e8cec96b9388370e8d632e5b4a42817ea8a405"
+    },
+    {
+      "id": "ref-img-cover-spaniens-ostkueste-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-spaniens-ostkueste-portolan-2026-12-04.png",
+      "sha256": "9845f8c4c76d4c27efd62942ba99449d4e3cdf1696c9266799e6d1256b2d2b2c"
+    }
+  ],
+  "cover_components": {
+    "front.png": "9845f8c4c76d4c27efd62942ba99449d4e3cdf1696c9266799e6d1256b2d2b2c",
+    "back.png": "dbd3fdf406990e5d301ccd6c3b24ed0f56e8542b4f22ab24de46a3b09026cdab",
+    "spine.png": "24595fe89d67941b3673aaa5c52fb89a10361b4e622539d9076d5ade15630bdb",
+    "umschlag-vorschau.png": "5c4b84e78e931eb0c45d2fe885d96c602ee3a3bb9d5f1ceafb90ca327a74ea92"
+  },
+  "print_ready": false
+}
