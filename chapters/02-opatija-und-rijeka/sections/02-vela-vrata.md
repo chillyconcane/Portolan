@@ -1,0 +1,32 @@
+---
+id: sec-02-02-vela-vrata
+number: '2.2'
+title: Vela Vrata
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 2.2 Vela Vrata
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Opatija-Riviera, Rijeka als Handelshafen, Marinas, Ölterminal Omišalj und Industriebereiche.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Die Vela Vrata (45°08'N, 14°15'E) verbinden das Nordende des Kvarner mit dem Riječki zaljev, zwischen der Nordspitze von Cres im Osten und dem Festland im Westen. Der Kanal ist tief und frei, der Grund Schlick. Rt Prestenice an der Ostseite ist steil und teils bewaldet und trägt ein Leuchtfeuer auf einem 13 m hohen Turm; Rt Brestova an der Westseite, 2,3 sm WNW, trägt ein Leuchtfeuer auf einem 5 m hohen Gitterturm.
+
+Ein ständiger Küstenstrom läuft aus dem Tihi kanal in den Riječki zaljev, an dessen Nord- und Westufer entlang und durch die Vela Vrata hinaus, im Mittel mit 0,5 kn. Bei starker, anhaltender Bora kann er in den Vela Vrata 4 kn erreichen.
+
+In den Vela Vrata gilt ein Verkehrstrennungsgebiet, das nicht von der IMO angenommen ist. Alle Fahrzeuge über 20 m Länge müssen die Verkehrswege benutzen (Stand 2011).

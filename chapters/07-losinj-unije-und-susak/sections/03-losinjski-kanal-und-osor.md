@@ -1,0 +1,32 @@
+---
+id: sec-07-03-losinjski-kanal-und-osor
+number: '7.3'
+title: Lošinjski kanal und Osor
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 7.3 Lošinjski kanal und Osor
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Mali Lošinj, Veli Lošinj, Lošinjski kanal, Unije und Susak, Ankerplätze.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Die Otočići Orjule, zwei helle Inselchen auf einer Bank 0,8 sm östlich der Südostspitze von Lošinj, das nördliche 30 m hoch, markieren den Beginn des Lošinjski kanal (44°30'N, 14°34'E). Er zieht 13 sm nach NW an der Ostseite von Lošinj entlang. Sein Nordende ist flach und läuft im **Osorski tjesnac** zusammen, einer Enge zwischen Lošinj und der Südostseite von Cres, die das Ende des Lošinjski kanal mit dem Kvarner verbindet. Die Durchfahrt ist 150 m lang und nur 12 m breit, für kleine Fahrzeuge unter 3 m Tiefgang befahrbar und von einer Drehbrücke überspannt. Wegen des Wasserstandsunterschieds zwischen Lošinjski kanal und Kvarner laufen im Nordteil starke, unregelmäßige Ströme.
+
+**Für Yachten:** Die Drehbrücke über die Kavuada öffnet täglich um 9 und um 17 Uhr. Bei starkem Wind bleibt sie zu, ausfahrende Boote haben Vorrang, und der Strom kann kräftig setzen. Die Tiefe geben die Quellen unterschiedlich an, zwischen 2 und 3,5 m. Am Steg beim Restaurant neben der Brücke ist es am Kopf 2,5 m tief, innen etwa 1 m.
+
+[QUELLE PRÜFEN: Tiefe der Durchfahrt Osor nach heutiger Karte]

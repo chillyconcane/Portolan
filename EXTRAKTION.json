@@ -1,0 +1,918 @@
+{
+  "source_branch": "buch/adria",
+  "source_commit": "6a6672a63e3bcda1dff126c1d224caf8729ee226",
+  "source_chapter_id": "ch-03-kvarner",
+  "source_chapter_path": "chapters/03-kvarner",
+  "source_chapter_title": "Kvarner",
+  "target_branch": "buch/test-kvarner",
+  "series": "ser-test",
+  "base_program_commit": "74363c099145106b82b6ecdc9473c123071cd776",
+  "author": "",
+  "copied_words": 4920,
+  "target_chapters": 9,
+  "target_sections": 42,
+  "mapping": [
+    {
+      "source_section_id": "sec-03-01-rabac-plomin",
+      "source_path": "chapters/03-kvarner/sections/01-rabac-plomin.md",
+      "source_manuscript_sha256": "30c8515019c048788e93273ee0809f6b366ecffebd1cca447019b1fdcaa4711f",
+      "target_chapter_id": "ch-01-ostkueste-istriens-rabac-und-plomin",
+      "sections": [
+        {
+          "id": "sec-01-01-ueberblick",
+          "path": "chapters/01-ostkueste-istriens-rabac-und-plomin/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "ec372b946647227a58a5674ceaa3c57ef2725b83defd72eaf1c1474a610aded0",
+          "content_sha256": "04292a14bf995e87a1c3c87c808a3b3f0c36124e8818bceded2e4b3e5b10f29b"
+        },
+        {
+          "id": "sec-01-02-rt-marlera-bis-luka-krnica",
+          "path": "chapters/01-ostkueste-istriens-rabac-und-plomin/sections/02-rt-marlera-bis-luka-krnica.md",
+          "title": "Rt Marlera bis Luka Krnica",
+          "source_piece_sha256": "eb7e58defee4aea1841bb9ad8bf2ecee04dec77e3b1c1b39233f4a53082d5ad1",
+          "content_sha256": "b2a6f25e273c38286871a93c5da0dcf5e5c9e8b6b59350b26c2f6f28caff2edd"
+        },
+        {
+          "id": "sec-01-03-raski-zaljev",
+          "path": "chapters/01-ostkueste-istriens-rabac-und-plomin/sections/03-raski-zaljev.md",
+          "title": "Raški zaljev",
+          "source_piece_sha256": "59e0c230ec88d1b623d9e20c2b3a88d2a4536b7712cd90a0331f408918e917a8",
+          "content_sha256": "04523926b69ae25a74eca0b16c34ccd3041f1a214cf6419fbab0b79998770603"
+        },
+        {
+          "id": "sec-01-04-rt-crna-punta-bis-rabac",
+          "path": "chapters/01-ostkueste-istriens-rabac-und-plomin/sections/04-rt-crna-punta-bis-rabac.md",
+          "title": "Rt Crna Punta bis Rabac",
+          "source_piece_sha256": "35a06284d737d1c45296610d9dcb4b5ccb01cbfdc69c71f210b589e5b9b492d1",
+          "content_sha256": "a744cf37d8cd330593301963c2ca52226d9d6887af20292f5bf8b43317f4808d"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-03-02-opatija-rijeka",
+      "source_path": "chapters/03-kvarner/sections/02-opatija-rijeka.md",
+      "source_manuscript_sha256": "10111a3bbd526916594951649a888a6125771dac7b5a7e9843a3c9e1903958f1",
+      "target_chapter_id": "ch-02-opatija-und-rijeka",
+      "sections": [
+        {
+          "id": "sec-02-01-rijecki-zaljev-und-seine-zufahrten",
+          "path": "chapters/02-opatija-und-rijeka/sections/01-rijecki-zaljev-und-seine-zufahrten.md",
+          "title": "Riječki zaljev und seine Zufahrten",
+          "source_piece_sha256": "40cd3130176e3c21407fac7056e5c5229aa78c79e0d6203fdac0b7fb34cabd63",
+          "content_sha256": "2cdfc24ea0ead7c648fac68e043e84d42a87e18bfa4f00074822e9e861c1c3a3"
+        },
+        {
+          "id": "sec-02-02-vela-vrata",
+          "path": "chapters/02-opatija-und-rijeka/sections/02-vela-vrata.md",
+          "title": "Vela Vrata",
+          "source_piece_sha256": "70ce9b0a3641a1ec4fd4fbf1c7cbf88657b093339adad3f7d402377729ec9372",
+          "content_sha256": "93897478ae2ac851dea7685a854f1f5f4893e019551ea63f4a949eaf88d60936"
+        },
+        {
+          "id": "sec-02-03-rijeka",
+          "path": "chapters/02-opatija-und-rijeka/sections/03-rijeka.md",
+          "title": "Rijeka",
+          "source_piece_sha256": "da046249badd71cd43135d46e134e8b0804ada92bc96454d4c39fd1e4f222d79",
+          "content_sha256": "a2f8ef40a97121e3b33ec802533bed56bab7a79c89103cce43f40918e579559a"
+        },
+        {
+          "id": "sec-02-04-martinscica-bis-bakar",
+          "path": "chapters/02-opatija-und-rijeka/sections/04-martinscica-bis-bakar.md",
+          "title": "Martinšćica bis Bakar",
+          "source_piece_sha256": "6667550dc305f29677a6becc2e8f20440c0917e7e9e211a16b8903053254b9b1",
+          "content_sha256": "b38eb8ed133478e70ff429a9b554c01dc15bc6a4b2a3452d88dcbdbf13cfbd39"
+        },
+        {
+          "id": "sec-02-05-riviera-von-opatija",
+          "path": "chapters/02-opatija-und-rijeka/sections/05-riviera-von-opatija.md",
+          "title": "Riviera von Opatija",
+          "source_piece_sha256": "24f791d4c8ede8575f7993ab044d6e0b4f4ed612ef34fc02b78f0a83398591a7",
+          "content_sha256": "398c32014be7f3d3e3f5368df6c0bbc774bce729c3becf36dce49debbb4b8779"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-03-03-krk-nord",
+      "source_path": "chapters/03-kvarner/sections/03-krk-nord.md",
+      "source_manuscript_sha256": "c2b2998be8bc1596a9b758c78bde1c50565c25f26b5e98c643e168c1bd29eb6c",
+      "target_chapter_id": "ch-03-krk-der-norden",
+      "sections": [
+        {
+          "id": "sec-03-01-ueberblick",
+          "path": "chapters/03-krk-der-norden/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "6e808ec85e83241da708e8bb25a537721c1e9c7683606e55f260a5ec601c8b66",
+          "content_sha256": "72d27a9c79b2a619c5829506376809b16d249cb0fa7a7249d18b9e36ad389339"
+        },
+        {
+          "id": "sec-03-02-omisaljski-zaljev",
+          "path": "chapters/03-krk-der-norden/sections/02-omisaljski-zaljev.md",
+          "title": "Omišaljski zaljev",
+          "source_piece_sha256": "76d9113a42cbd957f1337a813d3e878fdc47dfa8e96b110400726390b1e6192b",
+          "content_sha256": "339301586374d30ecf1e3208382193b08f278e533eace4798817c14a49ee1c02"
+        },
+        {
+          "id": "sec-03-03-rt-zaglav-und-uvala-sapan",
+          "path": "chapters/03-krk-der-norden/sections/03-rt-zaglav-und-uvala-sapan.md",
+          "title": "Rt Zaglav und Uvala Sapan",
+          "source_piece_sha256": "8d493d676b156188db43577ea410fdd6ec675c826cc445678e6598c1669f6fb2",
+          "content_sha256": "646a61db64354f4bccd5129db5a6b24c1cd91ae9b848d8a98ed7b78c2089761a"
+        },
+        {
+          "id": "sec-03-04-tihi-kanal",
+          "path": "chapters/03-krk-der-norden/sections/04-tihi-kanal.md",
+          "title": "Tihi kanal",
+          "source_piece_sha256": "d0f584e10c5955148410fc71b31d11f99905956f6c52dacaa176205513bc0457",
+          "content_sha256": "ac431986104d5c0681b840b8335e02c35c6d1dbd1047a30a97accc5dad08cf62"
+        },
+        {
+          "id": "sec-03-05-malinska-njivice-und-omisalj",
+          "path": "chapters/03-krk-der-norden/sections/05-malinska-njivice-und-omisalj.md",
+          "title": "Malinska, Njivice und Omišalj",
+          "source_piece_sha256": "eca14889b570ef62e79cd15f980b409de028d1f409e528b9eed2d946d24dc91c",
+          "content_sha256": "63bcd2b0038687cd87fcc44226da172dee2d867111133cd6857c0671c0936409"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-03-04-krk-sued",
+      "source_path": "chapters/03-kvarner/sections/04-krk-sued.md",
+      "source_manuscript_sha256": "22b494a682fd519ff973f0daa71405ad44684c49477b2892e8c25e2323eaecf0",
+      "target_chapter_id": "ch-04-krk-der-sueden",
+      "sections": [
+        {
+          "id": "sec-04-01-krk-stadt-und-krcki-zaljev",
+          "path": "chapters/04-krk-der-sueden/sections/01-krk-stadt-und-krcki-zaljev.md",
+          "title": "Krk-Stadt und Krčki zaljev",
+          "source_piece_sha256": "aa61decb61dd018f65abc63c1d4fa36f7e63e9efd66e109366bf5416de0b12fa",
+          "content_sha256": "afcce5b0f44901f032d77bbec988f56c3e564a2e551138bde6e2ae7349a53bce"
+        },
+        {
+          "id": "sec-04-02-puntarska-draga",
+          "path": "chapters/04-krk-der-sueden/sections/02-puntarska-draga.md",
+          "title": "Puntarska draga",
+          "source_piece_sha256": "2d76f2393c7e36d16c7f9a4048d4563e9710308e678344cea7f8b4ab56a6e957",
+          "content_sha256": "a4f00a63d7114e22db0ad8d1133dccd6b57a9ab40391e3f658dcf30e4c5eb77f"
+        },
+        {
+          "id": "sec-04-03-baska",
+          "path": "chapters/04-krk-der-sueden/sections/03-baska.md",
+          "title": "Baška",
+          "source_piece_sha256": "45c90bd274623df750833ed96448d2b5bed0154357525dfd3317e1559de24ffe",
+          "content_sha256": "d30df9581179049bab3c026bf1a21c1e7a7d27c517d2232dfea07e871bca6506"
+        },
+        {
+          "id": "sec-04-04-srednja-vrata-und-plavnik",
+          "path": "chapters/04-krk-der-sueden/sections/04-srednja-vrata-und-plavnik.md",
+          "title": "Srednja vrata und Plavnik",
+          "source_piece_sha256": "f517dbfd51542c2fd553192d558d8090223939b398f9051ff3367b2d28aff3f7",
+          "content_sha256": "3df5578cd1b5a85384198055da954fde0bbf6cdd6b58cab3b66ed7452c38a0f7"
+        },
+        {
+          "id": "sec-04-05-senjska-vrata",
+          "path": "chapters/04-krk-der-sueden/sections/05-senjska-vrata.md",
+          "title": "Senjska vrata",
+          "source_piece_sha256": "d7d1ca11535d3bff886af41463011db8adc18fb255601ee3c2d627919d2e4705",
+          "content_sha256": "777cd5281716b823b56ccfc2708f80cb8a6b2a8443c1c67908ae2468b64b4042"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-03-05-vinodolski-kanal",
+      "source_path": "chapters/03-kvarner/sections/05-vinodolski-kanal.md",
+      "source_manuscript_sha256": "b658a89ebd193cfd246d90b2ee2f5804958ee3066d38e8a8e77e5e3179337c3d",
+      "target_chapter_id": "ch-05-vinodolski-kanal",
+      "sections": [
+        {
+          "id": "sec-05-01-vinodolski-kanal",
+          "path": "chapters/05-vinodolski-kanal/sections/01-vinodolski-kanal.md",
+          "title": "Vinodolski kanal",
+          "source_piece_sha256": "fab90a28fcab7aeb5999922844a3546c3848ca5ffc753f5246e1f5abad4884e2",
+          "content_sha256": "0e1eb59e51074ab938f82dcb07f86d885cb92039999b1363abcad98e5375ef1a"
+        },
+        {
+          "id": "sec-05-02-novi-vinodolski",
+          "path": "chapters/05-vinodolski-kanal/sections/02-novi-vinodolski.md",
+          "title": "Novi Vinodolski",
+          "source_piece_sha256": "78df65080562e969a55d0bd05cbc74981f6e1fbe6cc5e1e960c59d2394535416",
+          "content_sha256": "9dd5a90a49a1c14a872add90067a2e819986b812d57bc4783b9b3f196e57fc94"
+        },
+        {
+          "id": "sec-05-03-tihi-kanal",
+          "path": "chapters/05-vinodolski-kanal/sections/03-tihi-kanal.md",
+          "title": "Tihi kanal",
+          "source_piece_sha256": "2c4f8ec08022fbd8bb737c63f8e1c1b17ce462682630deb2fcf677b75a097746",
+          "content_sha256": "6cdf768206851b473a63959d02bb449b4cadab8b05bd33ba223ee3848cc64582"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-03-06-cres",
+      "source_path": "chapters/03-kvarner/sections/06-cres.md",
+      "source_manuscript_sha256": "e60a60da6692bdd638991a02221bf600a97129d881ba4dbe7eb811c1afd6bc75",
+      "target_chapter_id": "ch-06-cres",
+      "sections": [
+        {
+          "id": "sec-06-01-ueberblick",
+          "path": "chapters/06-cres/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "34a604c8ddfd161284c069f5179429978c745061c5b54a0d9ab612dbc5b0ecfc",
+          "content_sha256": "e304046558a9eadf29da87acae3cb840360427eb03c66d66efe534e82f72faac"
+        },
+        {
+          "id": "sec-06-02-cres-stadt",
+          "path": "chapters/06-cres/sections/02-cres-stadt.md",
+          "title": "Cres-Stadt",
+          "source_piece_sha256": "02353782a8e14e4cbc30a642ffc488ec05cb64991c01e0541bd46869be5a884f",
+          "content_sha256": "f4d64d619dfe587b91e842c04eedc4decf30cfd77dffe23eaeda079707ae1fac"
+        },
+        {
+          "id": "sec-06-03-westkueste-im-kvarner",
+          "path": "chapters/06-cres/sections/03-westkueste-im-kvarner.md",
+          "title": "Westküste im Kvarner",
+          "source_piece_sha256": "6b61afb6dff9aa79d05b932e291c4268e62f190a2d17eb49a76d54261a8866d7",
+          "content_sha256": "05dccc9fb0d1028ce023bf560c495559c666f26b9a39bd7cc9e459610713110d"
+        },
+        {
+          "id": "sec-06-04-ostkueste-im-kvarneric",
+          "path": "chapters/06-cres/sections/04-ostkueste-im-kvarneric.md",
+          "title": "Ostküste im Kvarnerić",
+          "source_piece_sha256": "75d0ab54133cf1c6c14717071915c13188da710be49ab97e2b68d4896fdfa45c",
+          "content_sha256": "abf092b7c34fc64a7d0c9846276f0687c09c96e75136a74f76bb3ecc19acfd12"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-03-07-losinj-unije-susak",
+      "source_path": "chapters/03-kvarner/sections/07-losinj-unije-susak.md",
+      "source_manuscript_sha256": "2e7d2d70df0761a5896762b7e9fe0d3c4b024c55a26d7f94e294d71b8d8c6ae8",
+      "target_chapter_id": "ch-07-losinj-unije-und-susak",
+      "sections": [
+        {
+          "id": "sec-07-01-losinj",
+          "path": "chapters/07-losinj-unije-und-susak/sections/01-losinj.md",
+          "title": "Lošinj",
+          "source_piece_sha256": "fa8ead969c66f8127d6e86e74e9367efd9ee98a1db259e7b3bdd2b194cb4be5d",
+          "content_sha256": "468b77dcf334c81ccd2845b11c8094475aea37874c0e64273d480f7912328c1c"
+        },
+        {
+          "id": "sec-07-02-luka-mali-losinj",
+          "path": "chapters/07-losinj-unije-und-susak/sections/02-luka-mali-losinj.md",
+          "title": "Luka Mali Lošinj",
+          "source_piece_sha256": "fba7dc92f1febe70ca8d23f9def6b643fa46c30af1db9e769a003395f4ba0f3d",
+          "content_sha256": "bca0f9e65524b463141156fc6eeda47b749544d1e413c0f684f4c734727b5adc"
+        },
+        {
+          "id": "sec-07-03-losinjski-kanal-und-osor",
+          "path": "chapters/07-losinj-unije-und-susak/sections/03-losinjski-kanal-und-osor.md",
+          "title": "Lošinjski kanal und Osor",
+          "source_piece_sha256": "cd6adffc5c630c5420b3693073697d26744a1c838f897a1ca3ddde1b5d295283",
+          "content_sha256": "327483c627ad98b27216289da7c509ae1156d558fdb4fcf5aeb99dc424ac15f7"
+        },
+        {
+          "id": "sec-07-04-unije-und-srakane",
+          "path": "chapters/07-losinj-unije-und-susak/sections/04-unije-und-srakane.md",
+          "title": "Unije und Srakane",
+          "source_piece_sha256": "620d050989396280f6bf63386a8cbb68549f227554de0b611ac9b6b3f5eb4f23",
+          "content_sha256": "9019c5c5c3a1aaa2dd8547c4fbc51f10a74190a201ca917210adc533627910ce"
+        },
+        {
+          "id": "sec-07-05-unijski-kanal",
+          "path": "chapters/07-losinj-unije-und-susak/sections/05-unijski-kanal.md",
+          "title": "Unijski kanal",
+          "source_piece_sha256": "3e7847c4a2c8cdcb1fb7c60585136ec328ee36ba273a7a2d5aaf1a8d195884db",
+          "content_sha256": "9a360590593caa2ab630a74667b34973e6e9ac116ccdec9dcd82d3780ffa88c6"
+        },
+        {
+          "id": "sec-07-06-susak-und-galiola",
+          "path": "chapters/07-losinj-unije-und-susak/sections/06-susak-und-galiola.md",
+          "title": "Susak und Galiola",
+          "source_piece_sha256": "b0d6c462dcf8f9b82686d2ad926f38e612bd8db55c2daa964c4c0d5387df30a5",
+          "content_sha256": "ca2a405f024d5fb84b35e473f6798ae7ea79e69c2967b78e948fa9166ce697bf"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-03-08-rab",
+      "source_path": "chapters/03-kvarner/sections/08-rab.md",
+      "source_manuscript_sha256": "46c0978d62e066b723f66022963ff5966f392d22f20e259c1db743e850595270",
+      "target_chapter_id": "ch-08-rab",
+      "sections": [
+        {
+          "id": "sec-08-01-ueberblick",
+          "path": "chapters/08-rab/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "f3dc9f12701509a7305665b9e8352bb708f2b62575d2679adc7295348ecb165d",
+          "content_sha256": "ddbd75face4e47680e35fc89bccca59b46afe83a202d24b99ba57aa8298ae036"
+        },
+        {
+          "id": "sec-08-02-rab-stadt",
+          "path": "chapters/08-rab/sections/02-rab-stadt.md",
+          "title": "Rab-Stadt",
+          "source_piece_sha256": "14a03a2ae5820470ed5273b96e8a92135107d6540c82d8f35a8a41c468d6b45f",
+          "content_sha256": "2e83ce8f61c85554365aebbd3c5c0f287918481f89bb82b4bc8a128033a678da"
+        },
+        {
+          "id": "sec-08-03-dolin-und-barbatski-kanal",
+          "path": "chapters/08-rab/sections/03-dolin-und-barbatski-kanal.md",
+          "title": "Dolin und Barbatski kanal",
+          "source_piece_sha256": "82c55928e6a22d6088bf666c2b0e3cf4efb8e856094222d8fa2ef432783e7724",
+          "content_sha256": "7c5a1a96c44669a29330a91469e7584d7da6d39a52bd4ce499cb8abd8802a962"
+        },
+        {
+          "id": "sec-08-04-westspitze-und-supetarska-draga",
+          "path": "chapters/08-rab/sections/04-westspitze-und-supetarska-draga.md",
+          "title": "Westspitze und Supetarska draga",
+          "source_piece_sha256": "2908d76151077b2e6180e6c16b3da01fe0d47f83c26ea85d8fac6ace7ee4d582",
+          "content_sha256": "8cb8da21c2c30a162273dde9984bd24b0ce929d718669431da58591a7071b435"
+        },
+        {
+          "id": "sec-08-05-lopar-und-suedostspitze",
+          "path": "chapters/08-rab/sections/05-lopar-und-suedostspitze.md",
+          "title": "Lopar und Südostspitze",
+          "source_piece_sha256": "7e16fef0ce49991241fc604fa381aab7fad3913065e676b66319aa0aa00732e2",
+          "content_sha256": "edb13fabca9ddccd7f2e57a67c963289e3be0c21484814cd800a218572bc1ef7"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-03-09-senj-velebitkanal-nord",
+      "source_path": "chapters/03-kvarner/sections/09-senj-velebitkanal-nord.md",
+      "source_manuscript_sha256": "0327843d3e55afc684a877a3336fc690c792b061c3ca195df6b4c7ed9296fca8",
+      "target_chapter_id": "ch-09-senj-und-der-noerdliche-velebitkanal",
+      "sections": [
+        {
+          "id": "sec-09-01-noerdlicher-velebitski-kanal",
+          "path": "chapters/09-senj-und-der-noerdliche-velebitkanal/sections/01-noerdlicher-velebitski-kanal.md",
+          "title": "Nördlicher Velebitski kanal",
+          "source_piece_sha256": "e598dfc44a42526d71dd489ba219e1bcb8ed566f282739c28dde6ef116261a74",
+          "content_sha256": "bf7643592a5ad7b30355e213bf6058ab5eed4b299e4ecab3a1dac493cb655b3b"
+        },
+        {
+          "id": "sec-09-02-jablanac",
+          "path": "chapters/09-senj-und-der-noerdliche-velebitkanal/sections/02-jablanac.md",
+          "title": "Jablanac",
+          "source_piece_sha256": "ca5a6bf6af4989e2e883ac8068b4e5722ee5153fd5eca8e1d5743d4643b9d65e",
+          "content_sha256": "9c0a5f459aa7121dc22a4a3a85b3f35afaa52404a42b9bbbf9b090409c8294ac"
+        },
+        {
+          "id": "sec-09-03-goli-sveti-grgur-und-rapski-kanal",
+          "path": "chapters/09-senj-und-der-noerdliche-velebitkanal/sections/03-goli-sveti-grgur-und-rapski-kanal.md",
+          "title": "Goli, Sveti Grgur und Rapski kanal",
+          "source_piece_sha256": "5a6e06821280a0f0a393ea67c197f287dddce8fa1e98b61616e8e1f4cbb84cf4",
+          "content_sha256": "4651b9631eebe018c70dbdeeb42c8b70e6024e67849f14dd8eb8c3f4c4e6ba55"
+        },
+        {
+          "id": "sec-09-04-prvic-und-senjska-vrata",
+          "path": "chapters/09-senj-und-der-noerdliche-velebitkanal/sections/04-prvic-und-senjska-vrata.md",
+          "title": "Prvić und Senjska vrata",
+          "source_piece_sha256": "4c42d575cdcf59b3c8c6559dc6466058cd344c8882fadabbb38af944f2beed0b",
+          "content_sha256": "6003a27536b56b0e9198500d4cda41a7dd8b0e44963463257667a1ff0230882f"
+        },
+        {
+          "id": "sec-09-05-senj",
+          "path": "chapters/09-senj-und-der-noerdliche-velebitkanal/sections/05-senj.md",
+          "title": "Senj",
+          "source_piece_sha256": "eebdc34ed5ce16d2bc7645eb2bcce47c803308f656ba84991fc7e0497a441313",
+          "content_sha256": "bd23ae81613ea5c7073798de0d03f902c6708b3dc921dc6b62cf86b93cbc5f13"
+        }
+      ]
+    }
+  ],
+  "unchanged_source_blobs": {
+    "quellen/2011-01-22-hrid-galiola-leuchtfeuer/material.yml": {
+      "sha": "eed748e1b5948263b265c4855b99cbf48e2bcf46",
+      "source_path": "quellen/2011-01-22-hrid-galiola-leuchtfeuer/material.yml"
+    },
+    "quellen/2011-01-22-hrid-galiola-leuchtfeuer/neuzeichnung-galiola-unije.png": {
+      "sha": "f2501ed12935922f926d3d7c1e793e30da6e1486",
+      "source_path": "quellen/2011-01-22-hrid-galiola-leuchtfeuer/neuzeichnung-galiola-unije.png"
+    },
+    "quellen/2011-01-22-hrid-galiola-leuchtfeuer/neuzeichnung-galiola-unije.svg": {
+      "sha": "1c82f08ebd8cd11454ca2e6a20cef255a66d39cf",
+      "source_path": "quellen/2011-01-22-hrid-galiola-leuchtfeuer/neuzeichnung-galiola-unije.svg"
+    },
+    "quellen/2011-01-22-hrid-galiola-leuchtfeuer/original.png": {
+      "sha": "4281133f149f8af3965ac77eeaf3e7ee86cd6910",
+      "source_path": "quellen/2011-01-22-hrid-galiola-leuchtfeuer/original.png"
+    },
+    "quellen/2011-01-22-kartenuebersicht-sektor-11/material.yml": {
+      "sha": "3829c5801e2431f0a72d9332b59ec94032ea8c16",
+      "source_path": "quellen/2011-01-22-kartenuebersicht-sektor-11/material.yml"
+    },
+    "quellen/2011-01-22-kartenuebersicht-sektor-11/neuzeichnung-kapitel3-uebersicht.png": {
+      "sha": "9ff29d4ccf0a71902200267a2235831e82d19a11",
+      "source_path": "quellen/2011-01-22-kartenuebersicht-sektor-11/neuzeichnung-kapitel3-uebersicht.png"
+    },
+    "quellen/2011-01-22-kartenuebersicht-sektor-11/neuzeichnung-kapitel3-uebersicht.svg": {
+      "sha": "e957ed9e28b2b3af1439b2e8ba25e777b2391752",
+      "source_path": "quellen/2011-01-22-kartenuebersicht-sektor-11/neuzeichnung-kapitel3-uebersicht.svg"
+    },
+    "quellen/2011-01-22-kartenuebersicht-sektor-11/original.png": {
+      "sha": "48207f5a22f5efcbabd84a64361ae8e1b28c5440",
+      "source_path": "quellen/2011-01-22-kartenuebersicht-sektor-11/original.png"
+    },
+    "quellen/2011-06-04-kartenuebersicht-sektor-20/material.yml": {
+      "sha": "31c5911b7d27b4443b6fe7bad7fce8015d7016c3",
+      "source_path": "quellen/2011-06-04-kartenuebersicht-sektor-20/material.yml"
+    },
+    "quellen/2011-06-04-kartenuebersicht-sektor-20/neuzeichnung-kapitel2-uebersicht.png": {
+      "sha": "aa639d28e512391ab02c4677fa9f2111a08b02a0",
+      "source_path": "quellen/2011-06-04-kartenuebersicht-sektor-20/neuzeichnung-kapitel2-uebersicht.png"
+    },
+    "quellen/2011-06-04-kartenuebersicht-sektor-20/neuzeichnung-kapitel2-uebersicht.svg": {
+      "sha": "bf25a58cf44aed0f6a2bc537b9cb8c927097fe34",
+      "source_path": "quellen/2011-06-04-kartenuebersicht-sektor-20/neuzeichnung-kapitel2-uebersicht.svg"
+    },
+    "quellen/2011-06-04-kartenuebersicht-sektor-20/original.png": {
+      "sha": "a53d319d8b660b4756e7c622d0e3445dd24131be",
+      "source_path": "quellen/2011-06-04-kartenuebersicht-sektor-20/original.png"
+    },
+    "quellen/2011-06-04-kuestenansicht-rovinj/material.yml": {
+      "sha": "b9a42eae06c6e3f61b6ec5c90ea6e99017a68252",
+      "source_path": "quellen/2011-06-04-kuestenansicht-rovinj/material.yml"
+    },
+    "quellen/2011-06-04-kuestenansicht-rovinj/neuzeichnung-rovinj-kuestenansicht.png": {
+      "sha": "efdbd62b32bb38d3b49756166c4e003db4871b64",
+      "source_path": "quellen/2011-06-04-kuestenansicht-rovinj/neuzeichnung-rovinj-kuestenansicht.png"
+    },
+    "quellen/2011-06-04-kuestenansicht-rovinj/neuzeichnung-rovinj-kuestenansicht.svg": {
+      "sha": "1664dcf91ccef3cdbe3f9d1d70aa5b9cbede3102",
+      "source_path": "quellen/2011-06-04-kuestenansicht-rovinj/neuzeichnung-rovinj-kuestenansicht.svg"
+    },
+    "quellen/2011-06-04-kuestenansicht-rovinj/neuzeichnung-rovinj-lageplan.png": {
+      "sha": "c9cad9c3a786f36e30cf2ba047821a47437b08e6",
+      "source_path": "quellen/2011-06-04-kuestenansicht-rovinj/neuzeichnung-rovinj-lageplan.png"
+    },
+    "quellen/2011-06-04-kuestenansicht-rovinj/neuzeichnung-rovinj-lageplan.svg": {
+      "sha": "bddd12652a6b1071f1554d8d8a5cb066d8c65dba",
+      "source_path": "quellen/2011-06-04-kuestenansicht-rovinj/neuzeichnung-rovinj-lageplan.svg"
+    },
+    "quellen/2011-06-04-kuestenansicht-rovinj/original.png": {
+      "sha": "eb7c0f444579b019923256710a3604f505ad422d",
+      "source_path": "quellen/2011-06-04-kuestenansicht-rovinj/original.png"
+    },
+    "quellen/2011-06-04-rt-zub-leuchtfeuer/material.yml": {
+      "sha": "3bca00af694b5e3f867c4d3d78eb4a1c4c901a80",
+      "source_path": "quellen/2011-06-04-rt-zub-leuchtfeuer/material.yml"
+    },
+    "quellen/2011-06-04-rt-zub-leuchtfeuer/neuzeichnung-rt-zub-luka-mirna.png": {
+      "sha": "c97bad667b7a36dc7592f0b35eedc8e83f6907d6",
+      "source_path": "quellen/2011-06-04-rt-zub-leuchtfeuer/neuzeichnung-rt-zub-luka-mirna.png"
+    },
+    "quellen/2011-06-04-rt-zub-leuchtfeuer/neuzeichnung-rt-zub-luka-mirna.svg": {
+      "sha": "e94dec9e62d09c8492a30eb8bd268d98445c9b36",
+      "source_path": "quellen/2011-06-04-rt-zub-leuchtfeuer/neuzeichnung-rt-zub-luka-mirna.svg"
+    },
+    "quellen/2011-06-04-rt-zub-leuchtfeuer/original.png": {
+      "sha": "de2ec7e161a7449ac7ed0387d90d0fb479fe6f98",
+      "source_path": "quellen/2011-06-04-rt-zub-leuchtfeuer/original.png"
+    },
+    "quellen/2011-06-04-triest-porto-franco-nuovo/material.yml": {
+      "sha": "e84b58930c2ee986caf0e7dafbe91a9fb5c63dfd",
+      "source_path": "quellen/2011-06-04-triest-porto-franco-nuovo/material.yml"
+    },
+    "quellen/2011-06-04-triest-porto-franco-nuovo/original.png": {
+      "sha": "947c65d64f65363ee66c40d4fa1e77dabc24c9ea",
+      "source_path": "quellen/2011-06-04-triest-porto-franco-nuovo/original.png"
+    },
+    "quellen/gebietsskizze-20261204/README.md": {
+      "sha": "1c9a84915216616ebeea285750f8ebde90d6278a",
+      "source_path": "quellen/gebietsskizze-20261204/README.md"
+    },
+    "quellen/gebietsskizze-20261204/bildfreigabe.json": {
+      "sha": "be1d22720124057d0f0f9190044e8ee7f5f15433",
+      "source_path": "quellen/gebietsskizze-20261204/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-20261204/buchdaten.json": {
+      "sha": "af04d8b28c1d60c2034dde65477871d818df0639",
+      "source_path": "quellen/gebietsskizze-20261204/buchdaten.json"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.png": {
+      "sha": "848074339ba20ae6e5f2d36d5c194183d549a0c1",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.png"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.svg": {
+      "sha": "812a745369d2d96045747367bc48905a01a2b5fa",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-20261204/kuestenlinien.geojson": {
+      "sha": "f456730f07aed500492ff210a75fb5e92ee5764f",
+      "source_path": "quellen/gebietsskizze-20261204/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-20261204/orte.json": {
+      "sha": "fa6547c99e0b423f9d484fc5d7cd1cd93443fea4",
+      "source_path": "quellen/gebietsskizze-20261204/orte.json"
+    },
+    "quellen/gebietsskizze-band/README.md": {
+      "sha": "a30813262ba1baba8c0b7b7737f27975e31085b0",
+      "source_path": "quellen/gebietsskizze-band/README.md"
+    },
+    "quellen/gebietsskizze-band/bildfreigabe.json": {
+      "sha": "07e087cbd47681e8680045e8735954c7a9247515",
+      "source_path": "quellen/gebietsskizze-band/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-band/gebietsskizze.svg": {
+      "sha": "66e89184815719aea4b67b42dad426984ac637ed",
+      "source_path": "quellen/gebietsskizze-band/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-band/kleinere-orte.overpassql": {
+      "sha": "5b276dc130a1aee4c237ae399c04a7ea59ec5cf9",
+      "source_path": "quellen/gebietsskizze-band/kleinere-orte.overpassql"
+    },
+    "quellen/gebietsskizze-band/kuestenlinien.geojson": {
+      "sha": "f456730f07aed500492ff210a75fb5e92ee5764f",
+      "source_path": "quellen/gebietsskizze-band/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-band/orte.json": {
+      "sha": "fa6547c99e0b423f9d484fc5d7cd1cd93443fea4",
+      "source_path": "quellen/gebietsskizze-band/orte.json"
+    },
+    "quellen/gebietsskizze-band/orte.overpassql": {
+      "sha": "e7ec1959407e3ff84fc77e5ceb2640fc9accb93e",
+      "source_path": "quellen/gebietsskizze-band/orte.overpassql"
+    },
+    "quellen/hafenplaene-kapitel-2/README.md": {
+      "sha": "1537e49ad1f3a9aa9417301473d2fa54f68ddca8",
+      "source_path": "quellen/hafenplaene-kapitel-2/README.md"
+    },
+    "quellen/hafenplaene-kapitel-2/kapitel2-uebersicht.svg": {
+      "sha": "eba071e4f117e3a0edb68e7f996c77fdc5813cc9",
+      "source_path": "quellen/hafenplaene-kapitel-2/kapitel2-uebersicht.svg"
+    },
+    "quellen/hafenplaene-kapitel-2/lage-brijuni.svg": {
+      "sha": "28f22da611cddb2e6cfe25ce6e811c29e2ae1ab4",
+      "source_path": "quellen/hafenplaene-kapitel-2/lage-brijuni.svg"
+    },
+    "quellen/hafenplaene-kapitel-2/lage-koper.svg": {
+      "sha": "4beb9298806dee6941830452533e964154eabed9",
+      "source_path": "quellen/hafenplaene-kapitel-2/lage-koper.svg"
+    },
+    "quellen/hafenplaene-kapitel-2/lage-medulin.svg": {
+      "sha": "73742d526ee83428f0584ef6cb436396fb50ba7d",
+      "source_path": "quellen/hafenplaene-kapitel-2/lage-medulin.svg"
+    },
+    "quellen/hafenplaene-kapitel-2/lage-pula.svg": {
+      "sha": "d9f095d1a160d25318bf7393ee8a686d5257b68a",
+      "source_path": "quellen/hafenplaene-kapitel-2/lage-pula.svg"
+    },
+    "quellen/hafenplaene-kapitel-2/lage-triest.svg": {
+      "sha": "0a31eaa5b985272536332de83c6dd7d3beedb41c",
+      "source_path": "quellen/hafenplaene-kapitel-2/lage-triest.svg"
+    },
+    "quellen/hafenplaene-kapitel-2/lage-umag.svg": {
+      "sha": "3341f3eb1bd4b1cd96904ac6c952e9fff322b0d9",
+      "source_path": "quellen/hafenplaene-kapitel-2/lage-umag.svg"
+    },
+    "quellen/hafenplaene-kapitel-2/rovinj-lageplan-2.svg": {
+      "sha": "bfebeedd2ae236113226f1b9829459ad323669fb",
+      "source_path": "quellen/hafenplaene-kapitel-2/rovinj-lageplan-2.svg"
+    },
+    "quellen/hafenplaene-kapitel-3/README.md": {
+      "sha": "28660379b63986b610d3b322c7391d53e42e7aea",
+      "source_path": "quellen/hafenplaene-kapitel-3/README.md"
+    },
+    "quellen/hafenplaene-kapitel-3/hafen-cres.svg": {
+      "sha": "bdaf2dca9cf4e732ccb3f7e91712dfaed6c3c765",
+      "source_path": "quellen/hafenplaene-kapitel-3/hafen-cres.svg"
+    },
+    "quellen/hafenplaene-kapitel-3/hafen-losinj.svg": {
+      "sha": "47653dcdf41fdbe2a381c82ef8199ffd20389e29",
+      "source_path": "quellen/hafenplaene-kapitel-3/hafen-losinj.svg"
+    },
+    "quellen/hafenplaene-kapitel-3/hafen-rab.svg": {
+      "sha": "338c1ce41b44c371f008904f786c1f1d87f33ccf",
+      "source_path": "quellen/hafenplaene-kapitel-3/hafen-rab.svg"
+    },
+    "quellen/hafenplaene-kapitel-3/hafen-rijeka.svg": {
+      "sha": "7e84911e336423880a451afb8bbb6e3613f2fd3f",
+      "source_path": "quellen/hafenplaene-kapitel-3/hafen-rijeka.svg"
+    },
+    "quellen/hafenplaene-kapitel-3/hafen-senj.svg": {
+      "sha": "41acefdfbc08366d5eff41d681cb47d80ed4a92f",
+      "source_path": "quellen/hafenplaene-kapitel-3/hafen-senj.svg"
+    },
+    "quellen/hafenplaene-kapitel-3/k3-s1.svg": {
+      "sha": "513eb9747ac8872563bd7510b00c840b262ed258",
+      "source_path": "quellen/hafenplaene-kapitel-3/k3-s1.svg"
+    },
+    "quellen/hafenplaene-kapitel-3/k3-s2.svg": {
+      "sha": "a239608407e6e5c4a5dc7188fb457537800ae1a1",
+      "source_path": "quellen/hafenplaene-kapitel-3/k3-s2.svg"
+    },
+    "quellen/hafenplaene-kapitel-3/k3-s3.svg": {
+      "sha": "0c40224625ee5cf2784d16a71c598d842c4dab36",
+      "source_path": "quellen/hafenplaene-kapitel-3/k3-s3.svg"
+    },
+    "quellen/hafenplaene-kapitel-3/k3-s4.svg": {
+      "sha": "0d1f01c9e0796a20623fdbcae33d278f6b3b3ed2",
+      "source_path": "quellen/hafenplaene-kapitel-3/k3-s4.svg"
+    },
+    "quellen/hafenplaene-kapitel-3/k3-s5.svg": {
+      "sha": "323c826842fad4753b45315cb7794e9216cfcbc7",
+      "source_path": "quellen/hafenplaene-kapitel-3/k3-s5.svg"
+    },
+    "quellen/hafenplaene-kapitel-3/k3-s6.svg": {
+      "sha": "ac005ece14a64a0fd8b2b95bd8a41295ecd3c8cf",
+      "source_path": "quellen/hafenplaene-kapitel-3/k3-s6.svg"
+    },
+    "quellen/hafenplaene-kapitel-3/k3-s7.svg": {
+      "sha": "31347647d8e179eb7e4bf2eb378660b5f11a4843",
+      "source_path": "quellen/hafenplaene-kapitel-3/k3-s7.svg"
+    },
+    "quellen/hafenplaene-kapitel-3/k3-s8.svg": {
+      "sha": "b43c7c7fae57850cd14dbc556d4384ee6a1bbafd",
+      "source_path": "quellen/hafenplaene-kapitel-3/k3-s8.svg"
+    },
+    "quellen/hafenplaene-kapitel-3/k3-s9.svg": {
+      "sha": "4df00442591caf41fa2318f1b6e45a7fb96ce4b8",
+      "source_path": "quellen/hafenplaene-kapitel-3/k3-s9.svg"
+    },
+    "quellen/hafenplaene-kapitel-3/kapitel3-uebersicht.svg": {
+      "sha": "47be12f3e9d3a338bdb7117d4b96f46572f6dc32",
+      "source_path": "quellen/hafenplaene-kapitel-3/kapitel3-uebersicht.svg"
+    },
+    "quellen/hafenplaene-kapitel-4/README.md": {
+      "sha": "208c86d73854f8d8c64933ef838999d62839dda6",
+      "source_path": "quellen/hafenplaene-kapitel-4/README.md"
+    },
+    "quellen/hafenplaene-kapitel-4/hafen-rogoznica.svg": {
+      "sha": "1c158c17b50f6e57d44cd5218c38062de8b0ea3d",
+      "source_path": "quellen/hafenplaene-kapitel-4/hafen-rogoznica.svg"
+    },
+    "quellen/hafenplaene-kapitel-4/hafen-sibenik.svg": {
+      "sha": "bd0ff8930375fb17889a2bbd6e176ccef5d7fd87",
+      "source_path": "quellen/hafenplaene-kapitel-4/hafen-sibenik.svg"
+    },
+    "quellen/hafenplaene-kapitel-4/hafen-telascica.svg": {
+      "sha": "78ff0d4b0e3e6dcffc4cf9ce6310e5b7abfb5ea8",
+      "source_path": "quellen/hafenplaene-kapitel-4/hafen-telascica.svg"
+    },
+    "quellen/hafenplaene-kapitel-4/hafen-zadar.svg": {
+      "sha": "9cfb5631eb627470e495727c4a4f88bb77231d2a",
+      "source_path": "quellen/hafenplaene-kapitel-4/hafen-zadar.svg"
+    },
+    "quellen/hafenplaene-kapitel-4/k4-s1.svg": {
+      "sha": "429e99b932c3ac01ab0ba1037c8ee9ec82c28101",
+      "source_path": "quellen/hafenplaene-kapitel-4/k4-s1.svg"
+    },
+    "quellen/hafenplaene-kapitel-4/k4-s2.svg": {
+      "sha": "c0da2bc9b1dcbe0146bfa235628e18208c9d51e8",
+      "source_path": "quellen/hafenplaene-kapitel-4/k4-s2.svg"
+    },
+    "quellen/hafenplaene-kapitel-4/k4-s3.svg": {
+      "sha": "214b1ea3b1824a3d18bab43d1776e764b916c46b",
+      "source_path": "quellen/hafenplaene-kapitel-4/k4-s3.svg"
+    },
+    "quellen/hafenplaene-kapitel-4/k4-s4.svg": {
+      "sha": "e2a77fd52359e17085883b627049c77814f515b5",
+      "source_path": "quellen/hafenplaene-kapitel-4/k4-s4.svg"
+    },
+    "quellen/hafenplaene-kapitel-4/k4-s5.svg": {
+      "sha": "82fef5c5016c3eeafe2aa389e79077d3877b4326",
+      "source_path": "quellen/hafenplaene-kapitel-4/k4-s5.svg"
+    },
+    "quellen/hafenplaene-kapitel-4/k4-s6.svg": {
+      "sha": "4957bfb4df7ab0f1c1eb7d68d238d9628bcdc329",
+      "source_path": "quellen/hafenplaene-kapitel-4/k4-s6.svg"
+    },
+    "quellen/hafenplaene-kapitel-4/k4-s7.svg": {
+      "sha": "4b3d34c946c322b7564ea618613b090253d64e33",
+      "source_path": "quellen/hafenplaene-kapitel-4/k4-s7.svg"
+    },
+    "quellen/hafenplaene-kapitel-4/k4-s8.svg": {
+      "sha": "5320f22de3a8298471314028465f30dbeb035517",
+      "source_path": "quellen/hafenplaene-kapitel-4/k4-s8.svg"
+    },
+    "quellen/hafenplaene-kapitel-4/k4-s9.svg": {
+      "sha": "9a1c3b26a56bcb096e80f95d12081043a75480bc",
+      "source_path": "quellen/hafenplaene-kapitel-4/k4-s9.svg"
+    },
+    "quellen/hafenplaene-kapitel-4/k4-sa.svg": {
+      "sha": "c69c7b31c58c5a839027c85737ea464f77598125",
+      "source_path": "quellen/hafenplaene-kapitel-4/k4-sa.svg"
+    },
+    "quellen/hafenplaene-kapitel-4/kapitel4-uebersicht.svg": {
+      "sha": "492f8e7d2cf647b8b3c706a0be649c2514ac44a4",
+      "source_path": "quellen/hafenplaene-kapitel-4/kapitel4-uebersicht.svg"
+    },
+    "quellen/hafenplaene-kapitel-5/README.md": {
+      "sha": "d8a9560cbe3c287b4e0bc9a737d29d7a8396442d",
+      "source_path": "quellen/hafenplaene-kapitel-5/README.md"
+    },
+    "quellen/hafenplaene-kapitel-5/hafen-hvar.svg": {
+      "sha": "0ce04403b5c395b8f022bc5924d1f66727b421d7",
+      "source_path": "quellen/hafenplaene-kapitel-5/hafen-hvar.svg"
+    },
+    "quellen/hafenplaene-kapitel-5/hafen-komiza.svg": {
+      "sha": "4ed0125d95ae81523f6ee12a4454966d3db0ca99",
+      "source_path": "quellen/hafenplaene-kapitel-5/hafen-komiza.svg"
+    },
+    "quellen/hafenplaene-kapitel-5/hafen-split.svg": {
+      "sha": "086cef946452643baaa7bac72fbdffce0c35796b",
+      "source_path": "quellen/hafenplaene-kapitel-5/hafen-split.svg"
+    },
+    "quellen/hafenplaene-kapitel-5/kapitel5-uebersicht.svg": {
+      "sha": "e7ca0e1f0b1f39eb32287614ba3e72a20469fdda",
+      "source_path": "quellen/hafenplaene-kapitel-5/kapitel5-uebersicht.svg"
+    },
+    "quellen/hafenplaene-kapitel-6/README.md": {
+      "sha": "f45a401fa9894a5cb663bcb5535831fbce0d4d18",
+      "source_path": "quellen/hafenplaene-kapitel-6/README.md"
+    },
+    "quellen/hafenplaene-kapitel-6/hafen-korcula.svg": {
+      "sha": "fb2499383a4f71e4b7fa6b218a2df2668c21af9b",
+      "source_path": "quellen/hafenplaene-kapitel-6/hafen-korcula.svg"
+    },
+    "quellen/hafenplaene-kapitel-6/hafen-polace.svg": {
+      "sha": "40136f12c623f5aee34d0df286aec9492e9195fc",
+      "source_path": "quellen/hafenplaene-kapitel-6/hafen-polace.svg"
+    },
+    "quellen/hafenplaene-kapitel-6/hafen-ubli.svg": {
+      "sha": "800900fc8e6178592b78f774bb363b811fe38051",
+      "source_path": "quellen/hafenplaene-kapitel-6/hafen-ubli.svg"
+    },
+    "quellen/hafenplaene-kapitel-6/kapitel6-uebersicht.svg": {
+      "sha": "70d1b2562ac411bbf13ce06f4e3df33d62ba3b25",
+      "source_path": "quellen/hafenplaene-kapitel-6/kapitel6-uebersicht.svg"
+    },
+    "quellen/hafenplaene-kapitel-7/README.md": {
+      "sha": "9ebbfcc8cf6bc5fc48c474eb2c042e0b8efeb685",
+      "source_path": "quellen/hafenplaene-kapitel-7/README.md"
+    },
+    "quellen/hafenplaene-kapitel-7/hafen-bar.svg": {
+      "sha": "45364439d3a9b5d196426d78d08345c89f687632",
+      "source_path": "quellen/hafenplaene-kapitel-7/hafen-bar.svg"
+    },
+    "quellen/hafenplaene-kapitel-7/hafen-budva.svg": {
+      "sha": "d4209d6dc6240d30c70b846b1225c1c375a7bab6",
+      "source_path": "quellen/hafenplaene-kapitel-7/hafen-budva.svg"
+    },
+    "quellen/hafenplaene-kapitel-7/hafen-cavtat.svg": {
+      "sha": "c00a78bc78cd17bed58aacd5197ff49f8938e271",
+      "source_path": "quellen/hafenplaene-kapitel-7/hafen-cavtat.svg"
+    },
+    "quellen/hafenplaene-kapitel-7/kapitel7-uebersicht.svg": {
+      "sha": "a70708020aacd179f1a94b6a05ae2d6647b8c044",
+      "source_path": "quellen/hafenplaene-kapitel-7/kapitel7-uebersicht.svg"
+    },
+    "quellen/stilanalyse-kapitel-2.md": {
+      "sha": "868ba077ebe0cdee51464638fff54ae23f81c807",
+      "source_path": "quellen/stilanalyse-kapitel-2.md"
+    },
+    "quellen/verzeichnis.md": {
+      "sha": "46acd42acd3c753b00936d738627f2965769ad01",
+      "source_path": "quellen/verzeichnis.md"
+    },
+    "sources/sources.yml": {
+      "sha": "b6038e3316147337089e0d091b4095003ec09ac2",
+      "source_path": "sources/sources.yml"
+    },
+    "chapters/01-ostkueste-istriens-rabac-und-plomin/images/sec-01-01-ueberblick/img-03-01-kvarner-uebersicht.png": {
+      "sha": "b3d9fd5762e731910e032c12e98fa0d0f5e79239",
+      "source_path": "chapters/03-kvarner/images/sec-03-01-rabac-plomin/img-03-01-kvarner-uebersicht.png"
+    },
+    "chapters/01-ostkueste-istriens-rabac-und-plomin/images/sec-01-01-ueberblick/img-03-01-rabac-abschnittsuebersicht.png": {
+      "sha": "b9c44411309c47c0ac3ce2b41ed0e4f3ae717523",
+      "source_path": "chapters/03-kvarner/images/sec-03-01-rabac-plomin/img-03-01-rabac-abschnittsuebersicht.png"
+    },
+    "chapters/01-ostkueste-istriens-rabac-und-plomin/images/sec-01-01-ueberblick/run-001.md": {
+      "sha": "2b077f8dbc0905cfe71d488106454e3561d60d56",
+      "source_path": "chapters/03-kvarner/images/sec-03-01-rabac-plomin/run-001.md"
+    },
+    "chapters/01-ostkueste-istriens-rabac-und-plomin/images/sec-01-01-ueberblick/run-002.md": {
+      "sha": "569646450cc812cb8b109f5a24f6f9c4372cb850",
+      "source_path": "chapters/03-kvarner/images/sec-03-01-rabac-plomin/run-002.md"
+    },
+    "chapters/02-opatija-und-rijeka/images/sec-02-01-rijecki-zaljev-und-seine-zufahrten/img-03-02-rijeka-abschnittsuebersicht.png": {
+      "sha": "5e9f19b817a1d8ea41a6149f81808097f8027c77",
+      "source_path": "chapters/03-kvarner/images/sec-03-02-opatija-rijeka/img-03-02-rijeka-abschnittsuebersicht.png"
+    },
+    "chapters/02-opatija-und-rijeka/images/sec-02-01-rijecki-zaljev-und-seine-zufahrten/img-03-02-rijeka-hafenplan.png": {
+      "sha": "5d378b598f9adb27136a441beabd28582bb68147",
+      "source_path": "chapters/03-kvarner/images/sec-03-02-opatija-rijeka/img-03-02-rijeka-hafenplan.png"
+    },
+    "chapters/02-opatija-und-rijeka/images/sec-02-01-rijecki-zaljev-und-seine-zufahrten/run-001.md": {
+      "sha": "4062c0775a0d050d899bec0751e7c90a06b88f64",
+      "source_path": "chapters/03-kvarner/images/sec-03-02-opatija-rijeka/run-001.md"
+    },
+    "chapters/02-opatija-und-rijeka/images/sec-02-01-rijecki-zaljev-und-seine-zufahrten/run-002.md": {
+      "sha": "f7dec44b5a9a8e21708dd3f320e348c6e26b5c0b",
+      "source_path": "chapters/03-kvarner/images/sec-03-02-opatija-rijeka/run-002.md"
+    },
+    "chapters/03-krk-der-norden/images/sec-03-01-ueberblick/img-03-03-omisalj-abschnittsuebersicht.png": {
+      "sha": "f8b9ca3692ad793f5e719296ecb36abc85e56e51",
+      "source_path": "chapters/03-kvarner/images/sec-03-03-krk-nord/img-03-03-omisalj-abschnittsuebersicht.png"
+    },
+    "chapters/03-krk-der-norden/images/sec-03-01-ueberblick/run-001.md": {
+      "sha": "87ebd1af4b290918286bf9992f021d4b2ea9c950",
+      "source_path": "chapters/03-kvarner/images/sec-03-03-krk-nord/run-001.md"
+    },
+    "chapters/04-krk-der-sueden/images/sec-04-01-krk-stadt-und-krcki-zaljev/img-03-04-krk-stadt-abschnittsuebersicht.png": {
+      "sha": "481fc00206399b68b8676af59a9758f1eb3c9189",
+      "source_path": "chapters/03-kvarner/images/sec-03-04-krk-sued/img-03-04-krk-stadt-abschnittsuebersicht.png"
+    },
+    "chapters/04-krk-der-sueden/images/sec-04-01-krk-stadt-und-krcki-zaljev/run-001.md": {
+      "sha": "fe45e9051926e26d4f42498d94881f8dc6b22ad0",
+      "source_path": "chapters/03-kvarner/images/sec-03-04-krk-sued/run-001.md"
+    },
+    "chapters/05-vinodolski-kanal/images/sec-05-01-vinodolski-kanal/img-03-05-novi-vinodolski-abschnittsuebersicht.png": {
+      "sha": "f0d54f6acc6db3014c899e3ed51debdffc6ba5c1",
+      "source_path": "chapters/03-kvarner/images/sec-03-05-vinodolski-kanal/img-03-05-novi-vinodolski-abschnittsuebersicht.png"
+    },
+    "chapters/05-vinodolski-kanal/images/sec-05-01-vinodolski-kanal/run-001.md": {
+      "sha": "96550bc3ab4f0824bd9d197095524b45932e3c59",
+      "source_path": "chapters/03-kvarner/images/sec-03-05-vinodolski-kanal/run-001.md"
+    },
+    "chapters/06-cres/images/sec-06-01-ueberblick/img-03-06-cres-stadt-abschnittsuebersicht.png": {
+      "sha": "2c18d487fec69d6e59c5feb49f485c827b2291e8",
+      "source_path": "chapters/03-kvarner/images/sec-03-06-cres/img-03-06-cres-stadt-abschnittsuebersicht.png"
+    },
+    "chapters/06-cres/images/sec-06-01-ueberblick/img-03-06-cres-stadt-hafenplan.png": {
+      "sha": "ac0a43b461f68d84e1287b93fee2f5d5712fad22",
+      "source_path": "chapters/03-kvarner/images/sec-03-06-cres/img-03-06-cres-stadt-hafenplan.png"
+    },
+    "chapters/06-cres/images/sec-06-01-ueberblick/originals/img-03-06-cres-stadt-abschnittsuebersicht.png": {
+      "sha": "6b9b4932206766a1e3f46c19e2b49d38af95257e",
+      "source_path": "chapters/03-kvarner/images/sec-03-06-cres/originals/img-03-06-cres-stadt-abschnittsuebersicht.png"
+    },
+    "chapters/06-cres/images/sec-06-01-ueberblick/run-001.md": {
+      "sha": "9561938c37d76001ba41e7cc6e8244cffa515593",
+      "source_path": "chapters/03-kvarner/images/sec-03-06-cres/run-001.md"
+    },
+    "chapters/06-cres/images/sec-06-01-ueberblick/run-002.md": {
+      "sha": "59c2b848b8a1d3114f857a7cc9f8b8445ebe0f6b",
+      "source_path": "chapters/03-kvarner/images/sec-03-06-cres/run-002.md"
+    },
+    "chapters/07-losinj-unije-und-susak/images/sec-07-01-losinj/img-03-07-hrid-galiola-lageplan.png": {
+      "sha": "f2501ed12935922f926d3d7c1e793e30da6e1486",
+      "source_path": "chapters/03-kvarner/images/sec-03-07-losinj-unije-susak/img-03-07-hrid-galiola-lageplan.png"
+    },
+    "chapters/07-losinj-unije-und-susak/images/sec-07-01-losinj/img-03-07-mali-losinj-abschnittsuebersicht.png": {
+      "sha": "f58b17fe248f7676b2421a0a729349f90a96a4c1",
+      "source_path": "chapters/03-kvarner/images/sec-03-07-losinj-unije-susak/img-03-07-mali-losinj-abschnittsuebersicht.png"
+    },
+    "chapters/07-losinj-unije-und-susak/images/sec-07-01-losinj/img-03-07-mali-losinj-hafenplan.png": {
+      "sha": "b351a84cc05986d8b7227f71c580e2accc320820",
+      "source_path": "chapters/03-kvarner/images/sec-03-07-losinj-unije-susak/img-03-07-mali-losinj-hafenplan.png"
+    },
+    "chapters/07-losinj-unije-und-susak/images/sec-07-01-losinj/run-001.md": {
+      "sha": "21d0820fe1eeca113eb6714b32fab55b48cec521",
+      "source_path": "chapters/03-kvarner/images/sec-03-07-losinj-unije-susak/run-001.md"
+    },
+    "chapters/07-losinj-unije-und-susak/images/sec-07-01-losinj/run-002.md": {
+      "sha": "1147998fd5126dcc52c168c2a98a4ac79e6d8c54",
+      "source_path": "chapters/03-kvarner/images/sec-03-07-losinj-unije-susak/run-002.md"
+    },
+    "chapters/07-losinj-unije-und-susak/images/sec-07-01-losinj/run-003.md": {
+      "sha": "17ba302f3e6cc057cbcb633643ad97a8a503d67e",
+      "source_path": "chapters/03-kvarner/images/sec-03-07-losinj-unije-susak/run-003.md"
+    },
+    "chapters/08-rab/images/sec-08-01-ueberblick/img-03-08-rab-stadt-abschnittsuebersicht.png": {
+      "sha": "4982fff415eb1267a1843f1ea0f906ef63d4e012",
+      "source_path": "chapters/03-kvarner/images/sec-03-08-rab/img-03-08-rab-stadt-abschnittsuebersicht.png"
+    },
+    "chapters/08-rab/images/sec-08-01-ueberblick/img-03-08-rab-stadt-hafenplan.png": {
+      "sha": "5dc84299d10e472f008c2adf67f2289fdb757d0e",
+      "source_path": "chapters/03-kvarner/images/sec-03-08-rab/img-03-08-rab-stadt-hafenplan.png"
+    },
+    "chapters/08-rab/images/sec-08-01-ueberblick/run-001.md": {
+      "sha": "8466f257bc06a679f3820c4248f9033d57039336",
+      "source_path": "chapters/03-kvarner/images/sec-03-08-rab/run-001.md"
+    },
+    "chapters/08-rab/images/sec-08-01-ueberblick/run-002.md": {
+      "sha": "53f85041f28b2207a8cb3fb52c068add84660484",
+      "source_path": "chapters/03-kvarner/images/sec-03-08-rab/run-002.md"
+    },
+    "chapters/09-senj-und-der-noerdliche-velebitkanal/images/sec-09-01-noerdlicher-velebitski-kanal/img-03-09-senj-abschnittsuebersicht.png": {
+      "sha": "0aadc7e552450c1b47cd453307df88268dd2cb5e",
+      "source_path": "chapters/03-kvarner/images/sec-03-09-senj-velebitkanal-nord/img-03-09-senj-abschnittsuebersicht.png"
+    },
+    "chapters/09-senj-und-der-noerdliche-velebitkanal/images/sec-09-01-noerdlicher-velebitski-kanal/img-03-09-senj-hafenplan.png": {
+      "sha": "3519fa713f4b33e18d9fa35d9bc25cc2831e43ff",
+      "source_path": "chapters/03-kvarner/images/sec-03-09-senj-velebitkanal-nord/img-03-09-senj-hafenplan.png"
+    },
+    "chapters/09-senj-und-der-noerdliche-velebitkanal/images/sec-09-01-noerdlicher-velebitski-kanal/originals/img-03-09-senj-abschnittsuebersicht.png": {
+      "sha": "bbb652289295609fbcd0f9bf669a83b97e97d576",
+      "source_path": "chapters/03-kvarner/images/sec-03-09-senj-velebitkanal-nord/originals/img-03-09-senj-abschnittsuebersicht.png"
+    },
+    "chapters/09-senj-und-der-noerdliche-velebitkanal/images/sec-09-01-noerdlicher-velebitski-kanal/run-001.md": {
+      "sha": "a33862e70637c8be4b82d3acafb0873d6353f7d0",
+      "source_path": "chapters/03-kvarner/images/sec-03-09-senj-velebitkanal-nord/run-001.md"
+    },
+    "chapters/09-senj-und-der-noerdliche-velebitkanal/images/sec-09-01-noerdlicher-velebitski-kanal/run-002.md": {
+      "sha": "963e3846c2acd8214cf68a672608ab3f72d93579",
+      "source_path": "chapters/03-kvarner/images/sec-03-09-senj-velebitkanal-nord/run-002.md"
+    }
+  },
+  "approvals_inherited": false,
+  "public_show": false,
+  "notes": [
+    "Vorhandene Formulierungen und Zahlen werden nicht redaktionell überarbeitet.",
+    "Quell-Unterüberschriften werden als Ziel-Abschnittstitel geführt; verbleibende Überschriften eine Ebene angehoben.",
+    "Quellenabsätze bleiben beim letzten Abschnitt ihres bisherigen Zusammenhangs.",
+    "Alte Kapitel-/Abschnittsnummern und bandübergreifende Verweise sind vor Veröffentlichung zu überarbeiten.",
+    "Beide ersten Überblickskapitel bleiben eigene Testbände; keine stillschweigende Umwandlung in Vorworte.",
+    "Bilder behalten Quelldaten, beginnen hier jedoch als Entwurf. Keine Freigabe wurde übernommen."
+  ]
+}

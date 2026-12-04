@@ -1,0 +1,28 @@
+---
+id: sec-06-01-ueberblick
+number: '6.1'
+title: Überblick
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 6.1 Überblick
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Hafen Cres, Ankerbuchten der West- und Ostküste, Osor und die Drehbrücke nach Lošinj.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Cres (44°52'N, 14°21'E) ist 35 sm lang; eine Bergkette zieht sich über die ganze Insel. Die Ostküste, im Süden stark gegliedert, bildet die Westseite des Kvarnerić, die Westküste die Ostseite des Kvarner. An der Westküste liegen im Norden mehrere Dörfer, das Land dahinter trägt Oliven und Wein. Die höchsten Gipfel stehen im Norden; der höchste, 604 m, liegt 6 sm südlich von Rt Jablanac, der Nordspitze. Der mittlere Teil ist niedriger und hat einen Binnensee, steigt aber an der Westseite auf 482 m an. Der Süden ist bewaldet, mit Gipfeln von 60 bis 154 m.

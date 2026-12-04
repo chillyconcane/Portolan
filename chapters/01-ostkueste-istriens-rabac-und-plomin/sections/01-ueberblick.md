@@ -1,0 +1,28 @@
+---
+id: sec-01-01-ueberblick
+number: '1.1'
+title: Überblick
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 1.1 Überblick
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Rt Marlera bis Plomin, Kanal Vela Vrata, Rabac und die Buchten der Ostküste.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Die Ostküste Istriens begleitet von Rt Marlera nach Norden die Westseite des Kvarner. Sie ist steil, mit tief eingeschnittenen Buchten, und wird von der Učka beherrscht.

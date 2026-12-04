@@ -1,0 +1,67 @@
+art: dokument
+name: Kartenuebersicht Sektor 20
+datum: '2011-06-04'
+original: original.png
+minderjaehrige: false
+beschreibung: 'Farbige Übersichtskarte der Vorlage (PDF-Seite 353, gedruckt S. 375) zum Sektor 20: Golf von Triest und Westküste Istriens von Monfalcone bis Rt Kamenjak und Rt Marlera, mit Ländergrenzen Italien, Slowenien, Kroatien, Gradnetz 13° bis 14° E und 45° N, eingezeichneten Orten, den Kartenrahmen der Seekarten 54140, 54165, 54168, 54169 und 54180, Hinweis auf die Generalkarten 54125 und 54131 sowie einer Lagekarte Italiens und der Adria. Beschriftungen englisch.'
+offen:
+- Zeigt Seekartennummern der US-Seekarten; für ein deutsches Buch durch eine eigene Übersichtskarte mit kroatischen bzw. italienischen Seekarten ersetzen?
+- Ortsnamen ohne diakritische Zeichen (Porec, Fazanski) und teils italienisch; im Buch gelten die Schreibweisen des Manuskripts.
+bearbeitung: []
+personen: []
+buch:
+  kapitel: ch-02-triest-slowenien-westistrien
+  abschnitte:
+  - sec-02-01-grado-monfalcone
+  - sec-02-02-triest
+  - sec-02-03-koper-izola
+  - sec-02-04-piran-portoroz
+  - sec-02-05-umag-novigrad
+  - sec-02-06-porec
+  - sec-02-07-rovinj
+  - sec-02-08-brijuni-fazanski-kanal
+  - sec-02-09-pula
+  - sec-02-10-medulin-kamenjak
+  verwendung: Kapitelauftakt Übersichtskarte
+  bildunterschrift: Übersicht Golf von Triest und Westküste Istriens (Stand 2011)
+  quelle: NGA, Pub. 131 Sailing Directions (Enroute) Adriatic Sea, 15. Auflage (Stand 4.6.2011), Sektor 20
+  rechte: Veröffentlichung einer US-Bundesbehörde (NGA); in den USA in der Regel gemeinfrei. Vor der Veröffentlichung im Buch prüfen.
+  stand: '2011'
+  vorgemerkt: true
+  orte:
+  - pl-monfalcone
+  - pl-punta-sdobba
+  - pl-grado
+  - pl-triest
+  - pl-muggia
+  - pl-koperski-zaliv
+  - pl-koper
+  - pl-izola
+  - pl-piran
+  - pl-piranski-zaliv
+  - pl-portoroz
+  - pl-rt-gornja-savudrija
+  - pl-umag
+  - pl-luka-mirna
+  - pl-novigrad
+  - pl-porec
+  - pl-limski-kanal
+  - pl-rovinj
+  - pl-fazanski-kanal
+  - pl-brijuni
+  - pl-luka-pula
+  - pl-rt-kamenjak
+  - pl-rt-marlera
+  - pl-golf-von-triest
+neuzeichnung:
+  dateien:
+  - neuzeichnung-kapitel2-uebersicht.svg
+  - neuzeichnung-kapitel2-uebersicht.png
+  stand: '2026-11-26'
+  stil: siehe quellen/stilanalyse-kapitel-2.md
+  quellen:
+  - OpenStreetMap-Mitwirkende (ODbL)
+  - OpenSeaMap (Seezeichen)
+  - Manuskript Kapitel 2 (Höhen, Peilung, Abstand)
+  hinweis: Nicht zur Navigation. Vor dem Druck gegen aktuelle Seekarte prüfen.
+  freigegeben: false

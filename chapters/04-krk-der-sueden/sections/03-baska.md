@@ -1,0 +1,28 @@
+---
+id: sec-04-03-baska
+number: '4.3'
+title: Baška
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 4.3 Baška
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Krk-Stadt, Punat und die Bucht von Puntarska draga, Baška, Bora-Lage an der Ostseite.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Die Baščanska draga (44°58'N, 14°45'E) öffnet sich an der Südostspitze von Krk zwischen Rt Škuljica mit Leuchtfeuer und Rt Rebica, 0,3 sm ONO. Am Buchtende liegt unter steilen Hängen der kleine Badeort Baška mit einem kleinen Hafen für die örtlichen Fähren. Größere Schiffe ankern nahe dem Buchtende etwa 0,3 sm SO des Orts auf 20 bis 30 m, weicher Schlick, geschützt außer gegen SO. Der Hafen hört nach der Vorlage UKW-Kanal 10 und 16 ab (Stand 2011).
