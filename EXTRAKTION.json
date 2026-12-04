@@ -1,0 +1,148 @@
+{
+  "source_branch": "buch/suedaegaeis",
+  "source_commit": "9894572085ba5f5059c4b7c483bdf19783884663",
+  "source_chapter_id": "ch-03-noerdliche-kykladen",
+  "source_chapter_path": "chapters/03-noerdliche-kykladen",
+  "source_chapter_title": "Nördliche Kykladen",
+  "target_branch": "buch/revier-suedaegaeis-noerdliche-kykladen",
+  "series": "ser-revier-suedaegaeis",
+  "base_program_commit": "c889257943e99e25121bc7a28399e99219ad4112",
+  "author": "",
+  "copied_words": 12,
+  "target_chapters": 4,
+  "target_sections": 4,
+  "mapping": [
+    {
+      "source_section_id": "sec-03-01-andros",
+      "source_path": "chapters/03-noerdliche-kykladen/sections/01-andros.md",
+      "source_manuscript_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+      "target_chapter_id": "ch-01-andros",
+      "sections": [
+        {
+          "id": "sec-01-01-ueberblick",
+          "path": "chapters/01-andros/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+          "content_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-03-02-tinos",
+      "source_path": "chapters/03-noerdliche-kykladen/sections/02-tinos.md",
+      "source_manuscript_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+      "target_chapter_id": "ch-02-tinos",
+      "sections": [
+        {
+          "id": "sec-02-01-ueberblick",
+          "path": "chapters/02-tinos/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+          "content_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-03-03-syros",
+      "source_path": "chapters/03-noerdliche-kykladen/sections/03-syros.md",
+      "source_manuscript_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+      "target_chapter_id": "ch-03-syros",
+      "sections": [
+        {
+          "id": "sec-03-01-ueberblick",
+          "path": "chapters/03-syros/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+          "content_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-03-04-mykonos-und-delos",
+      "source_path": "chapters/03-noerdliche-kykladen/sections/04-mykonos-und-delos.md",
+      "source_manuscript_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+      "target_chapter_id": "ch-04-mykonos-und-delos",
+      "sections": [
+        {
+          "id": "sec-04-01-ueberblick",
+          "path": "chapters/04-mykonos-und-delos/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56",
+          "content_sha256": "96b743716743d3cd14d2a05d78b5d240e8757213b700b96e4f260c85cf7d4f56"
+        }
+      ]
+    }
+  ],
+  "unchanged_source_blobs": {
+    "quellen/gebietsskizze-20261204/README.md": {
+      "sha": "4882fc56be24d6f17aca553a07685de3fae6ac45",
+      "source_path": "quellen/gebietsskizze-20261204/README.md"
+    },
+    "quellen/gebietsskizze-20261204/bildfreigabe.json": {
+      "sha": "5522148e8f37cfec25041181193394b116be0aa9",
+      "source_path": "quellen/gebietsskizze-20261204/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-20261204/buchdaten.json": {
+      "sha": "79442cf932ec24ce245fb2abedc76b8dc89f7bf3",
+      "source_path": "quellen/gebietsskizze-20261204/buchdaten.json"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.png": {
+      "sha": "801c7cc78127beafb864a04ede45256fab7adb34",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.png"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.svg": {
+      "sha": "439074a18b39804321469ad368437ee6275377a6",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-20261204/kuestenlinien.geojson": {
+      "sha": "a9e7e27fc1f3ba8cb02e41f69366eb413b952309",
+      "source_path": "quellen/gebietsskizze-20261204/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-20261204/orte.json": {
+      "sha": "346d59e58079250b0906695d158d159483613276",
+      "source_path": "quellen/gebietsskizze-20261204/orte.json"
+    },
+    "quellen/gebietsskizze-band/README.md": {
+      "sha": "ab272cb9847722ebdb2628a9527e76766405adce",
+      "source_path": "quellen/gebietsskizze-band/README.md"
+    },
+    "quellen/gebietsskizze-band/bildfreigabe.json": {
+      "sha": "b9978b7d732c4f5761c8b19e2fd8c2c64967a087",
+      "source_path": "quellen/gebietsskizze-band/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-band/gebietsskizze.svg": {
+      "sha": "da172948e96157c336646e0f3510d74bf693bb7f",
+      "source_path": "quellen/gebietsskizze-band/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-band/kleinere-orte.overpassql": {
+      "sha": "5b276dc130a1aee4c237ae399c04a7ea59ec5cf9",
+      "source_path": "quellen/gebietsskizze-band/kleinere-orte.overpassql"
+    },
+    "quellen/gebietsskizze-band/kuestenlinien.geojson": {
+      "sha": "a9e7e27fc1f3ba8cb02e41f69366eb413b952309",
+      "source_path": "quellen/gebietsskizze-band/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-band/orte.json": {
+      "sha": "346d59e58079250b0906695d158d159483613276",
+      "source_path": "quellen/gebietsskizze-band/orte.json"
+    },
+    "quellen/gebietsskizze-band/orte.overpassql": {
+      "sha": "e7ec1959407e3ff84fc77e5ceb2640fc9accb93e",
+      "source_path": "quellen/gebietsskizze-band/orte.overpassql"
+    },
+    "sources/sources.yml": {
+      "sha": "615cca909571a5edb59d35c608e85313dc2f341c",
+      "source_path": "sources/sources.yml"
+    }
+  },
+  "approvals_inherited": false,
+  "public_show": false,
+  "notes": [
+    "Vorhandene Formulierungen und Zahlen werden nicht redaktionell überarbeitet.",
+    "Quell-Unterüberschriften werden als Ziel-Abschnittstitel geführt; verbleibende Überschriften eine Ebene angehoben.",
+    "Quellenabsätze bleiben beim letzten Abschnitt ihres bisherigen Zusammenhangs.",
+    "Alte Kapitel-/Abschnittsnummern und bandübergreifende Verweise sind vor Veröffentlichung zu überarbeiten.",
+    "Überblickskapitel bleiben eigene Grundlagenbände; keine stillschweigende Umwandlung in Vorworte.",
+    "Bilder behalten Quelldaten, beginnen hier jedoch als Entwurf. Keine Freigabe wurde übernommen."
+  ]
+}
