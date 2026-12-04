@@ -1,0 +1,1 @@
+SPECS={'revier-lykien-und-zypern-grundlagen': ((27.7, 34.3, 36.7, 37.25), [('Marmaris', 36.85, 28.27), ('Fethiye', 36.62, 29.12), ('Antalya', 36.89, 30.7), ('İskenderun', 36.59, 36.17), ('Larnaka', 34.92, 33.63)])}
