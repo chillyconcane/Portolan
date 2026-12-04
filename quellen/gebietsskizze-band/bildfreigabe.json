@@ -1,0 +1,16 @@
+{
+  "image_id": "ref-img-gebietsskizze-ostadria",
+  "image_sha256": "affbaa31cf8335b5b5ab247d18bdbb36189af9cb874740a538445ec0e6f87aa7",
+  "book_branch": "buch/adria",
+  "status": "approved",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "approved_at": "2026-12-03T14:11:21+01:00",
+  "reviewed_book_commit": "db57c16d1c999552e90589d3b2ba1fe905e54936",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170380098
+  },
+  "owner_review_url": "https://github.com/chillyconcane/Portolan/pull/133#pullrequestreview-6170380098",
+  "confirmation": "Ausdrückliche Bildfreigabe des Benutzers für die 21 Gebietsskizzen; nach Prüfung der Bevollmächtigungen erneuert: dann geht das jetzt."
+}

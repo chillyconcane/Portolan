@@ -1,0 +1,34 @@
+---
+id: sec-02-03-wo-sie-am-staerksten-weht
+number: '2.3'
+title: Wo sie am stärksten weht
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 2.3 Wo sie am stärksten weht
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Entstehung, Vorzeichen, Jahreszeiten und Stärke der Bora, Düsenstrecken an den Gebirgsküsten (Senj, Velebitkanal, Makarska), Verhalten an Bord und vor Anker.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Wo das Küstengebirge Einschnitte und Pässe hat, bricht die Bora gebündelt zur Küste durch (Borapforten). Als die drei großen Austrittsstellen gelten Triest, Rijeka und Senj (Wikipedia, 2026). Die bekannteste Pforte liegt über Senj: Durch den rund 700 m hohen Vratnik-Pass zwischen Velebit und Velika Kapela strömt die Kaltluft zur Küste. Weht am Pass starke Bora, weht sie in rund neun von zehn Fällen auch in Senj stark (Večenaj u. a., 2011). Auf See ist die Senjska vrata zwischen Krk und Prvić ein bekannter Boraweg (yacht.de, 2026).
+
+- **Velebitkanal und Tihi kanal:** Die hohe Nordostküste des Velebitkanals erzeugt heftige Boraböen, die die Navigation gefährlich machen, zumal es dort wenige brauchbare Ankerplätze gibt. Im Tihi kanal und seiner Umgebung erreicht die Bora Orkanstärke. Kleine Fahrzeuge halten sich nach der Vorlage dicht unter der Nordostküste, um schnell in eine Bucht ausweichen zu können, und sind im Winter nachts nicht unterwegs.
+- **Mali Kvarnerić:** Die Bora weht heftig; zeitweise findet sich Schutz in Lee einzelner Inseln.
+- **Norddalmatien:** Im Süden des Gebiets ist die Bora gemäßigter als im Norden.
+- **Mitteldalmatien:** Am stärksten weht sie vor der Uvala Vrulja am Ostende des Brački kanal. Der ganze Splitski kanal mit seinen Zufahrten und die Südküste von Brač liegen in starken Borawinden. Bei Vis weht sie gleichmäßiger und schwächer als in Lee von Hvar und unter dem Festland.
+- **Albanien:** An der Nordwestküste der Drin-Bucht (Pellg i Drinit) ist die Bora im Winter heftig und häufig; sie wechselt dort mit dem Scirocco ab.
