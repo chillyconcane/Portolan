@@ -203,7 +203,7 @@ structure:
       title: Verkehrstrennungsgebiete
       path: chapters/06-sicherheitslage-sperr-und-schutzgebiete/sections/05-verkehrstrennungsgebiete.md
 public:
-  show: false
+  show: true
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
