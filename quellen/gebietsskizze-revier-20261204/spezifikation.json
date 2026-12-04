@@ -1,0 +1,65 @@
+{
+  "branch": "buch/test-kvarner",
+  "bbox": [
+    13.95,
+    44.35,
+    15.2,
+    45.46
+  ],
+  "place_matching_anchors": [
+    [
+      "Rijeka",
+      45.33,
+      14.44
+    ],
+    [
+      "Krk",
+      45.03,
+      14.58
+    ],
+    [
+      "Cres",
+      44.96,
+      14.41
+    ],
+    [
+      "Mali Lošinj",
+      44.53,
+      14.47
+    ],
+    [
+      "Rab",
+      44.76,
+      14.76
+    ]
+  ],
+  "region_label_anchors": [
+    [
+      "Istrien",
+      14.04,
+      45.14
+    ],
+    [
+      "Cres",
+      14.4,
+      44.76
+    ],
+    [
+      "Krk",
+      14.64,
+      45.1
+    ],
+    [
+      "Rab",
+      14.82,
+      44.81
+    ],
+    [
+      "Lošinj",
+      14.42,
+      44.63
+    ]
+  ],
+  "render_source": "chillyconcane/Portolan main:site/portolan-media/render.py mapdraw/save; adapted layout see render-study.py",
+  "png_sha256": "ead683af0c4e264db79d396985477dcbcb01e9f8ccec6b5b3734c2e66a3c1921"
+}
