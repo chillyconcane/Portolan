@@ -21,7 +21,8 @@ main{padding:0 1.5rem}.eyebrow{font:500 .8rem/1.5 var(--font-ui);text-transform:
 @media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:3rem;gap:1rem}.hero figure{margin:0 -1rem}.editorial{grid-template-columns:1fr;gap:1rem}.top nav a{margin:0 1rem 0 0}.chapter{padding:2rem 0}.hero h1{font-size:3.8rem}}
 /* Marineatelier, bestätigt am 4.12.2026. Nur der Instanz-Skin; keine neuen Funktionen. */
 :root{--card:#eef2fb;--stripbg:#dce5f8;--volborder:1px solid #c3cae2;--card-border:1px solid var(--line)}
-.top{max-width:76rem;margin:0 auto;padding:1.2rem 1.5rem;border:0}
+.top{max-width:76rem;margin:0 auto;padding:1.2rem 1.5rem;border:0;justify-content:flex-end}
+.top .brand{display:none}
 .brand{gap:.65rem;color:var(--accent)}
 .brand img{width:2.2rem;height:2.2rem;object-fit:contain;flex:none;mix-blend-mode:multiply}
 main{padding:0 1.5rem}
@@ -89,3 +90,8 @@ main>header.hero+section>h2{display:none}
  .series-tile .strip{grid-column:1/-1;grid-row:2;min-height:8rem;padding:.5rem}
  .strip .vol{flex-basis:4.4rem;max-width:4.4rem}
 }
+/* Auf der Startseite liegen Start und Suche im vorhandenen Kopfblock.
+   Auf Buch- und Suchseiten bleibt die Navigation in ihrer normalen Zeile. */
+.top:has(+main>header.hero){position:relative;z-index:1;top:1.2rem;height:0;padding:0 3rem}
+@media(max-width:700px){.top:has(+main>header.hero){padding:0 2.4rem}header.hero{padding-top:4.5rem}}
+@media(max-width:480px){header.hero::after{top:auto;bottom:1.6rem;width:4rem}header.hero h1{padding-right:0}header.hero .lead{padding-right:3rem}}
