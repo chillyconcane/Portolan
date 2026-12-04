@@ -85,15 +85,18 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Kos-Stadt und die nördlichen Flachgründe
       path: chapters/01-kos/sections/01-ueberblick.md
+    - id: sec-01-02-reeden-kefalos-und-kardamena
+      title: Reeden, Kefalos und Kardamena
+      path: chapters/01-kos/sections/02-reeden-kefalos-und-kardamena.md
   - id: ch-02-nisyros
     title: Nisyros
     path: chapters/02-nisyros
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Nisyros und Giali
       path: chapters/02-nisyros/sections/01-ueberblick.md
   - id: ch-03-tilos
     title: Tilos
@@ -101,7 +104,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: 'Tilos: Livadia und Agios Antonios'
       path: chapters/03-tilos/sections/01-ueberblick.md
   - id: ch-04-symi
     title: Symi
@@ -109,15 +112,18 @@ structure:
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: 'Symi: Hafen und Pedi'
       path: chapters/04-symi/sections/01-ueberblick.md
+    - id: sec-04-02-panormitis-und-nimos
+      title: Panormitis und Nimos
+      path: chapters/04-symi/sections/02-panormitis-und-nimos.md
   - id: ch-05-chalki
     title: Chalki
     path: chapters/05-chalki
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Chalki und Alimia
       path: chapters/05-chalki/sections/01-ueberblick.md
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
@@ -143,3 +149,7 @@ sources:
     title: Für die Recherche verwendete Quellen
 public:
   show: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

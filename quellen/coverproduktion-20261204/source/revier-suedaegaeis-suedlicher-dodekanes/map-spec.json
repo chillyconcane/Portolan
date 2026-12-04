@@ -1,0 +1,47 @@
+{
+  "bbox": [
+    26.8,
+    36.1,
+    28.05,
+    37.03
+  ],
+  "places": [
+    {
+      "label": "Kos-Stadt",
+      "lat": 36.9,
+      "lon": 27.283333333333335,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "18.14, S.269"
+    },
+    {
+      "label": "Nisyros",
+      "lat": 36.583333333333336,
+      "lon": 27.166666666666668,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "18.8, S.268"
+    },
+    {
+      "label": "Tilos",
+      "lat": 36.45,
+      "lon": 27.35,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "18.7, S.268"
+    },
+    {
+      "label": "Symi",
+      "lat": 36.583333333333336,
+      "lon": 27.833333333333332,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "18.10, S.268"
+    },
+    {
+      "label": "Chalki",
+      "lat": 36.21666666666667,
+      "lon": 27.566666666666666,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "6.7, S.104"
+    }
+  ],
+  "labels": [],
+  "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+}

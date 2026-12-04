@@ -1,0 +1,130 @@
+{
+  "branch": "buch/revier-suedaegaeis-suedlicher-dodekanes",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.6.7,18.7–18.10,18.13–18.15; gedruckte S.104–105,268–270, PDF-S.109–110,254–256.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-kos",
+      "sections": [
+        {
+          "title": "Kos-Stadt und die nördlichen Flachgründe",
+          "manuscript": "Kos-Stadt liegt am Nordostende der Insel hinter einer engen Hafeneinfahrt von rund 70 m. Die NGA nennt 5,6–9,1 m am äußeren Kai und einen gesonderten kleinen Tragflügelbootpier. Ein gefährliches Wrack liegt am südöstlichen Ende der nordöstlichen Kaifront. Die Marina liegt südöstlich des alten Hafenbeckens. Vor Ammoglossa reicht eine Bank unter 9 m bis 0,8 sm nach Norden; die weitere Nordküste besitzt ebenfalls breite flache Säume. [@src-nga-pub132-2020-stand2024, Abschn. 18.13–18.14, S. 269]"
+        },
+        {
+          "title": "Reeden, Kefalos und Kardamena",
+          "manuscript": "Die Reede vor Kos ist laut NGA bei kräftigem Nordwest günstig, wird bei auflandigem Wind zwischen Nord über Ost bis Süd jedoch unhaltbar. Eine beschriebene Stelle liegt auf 11 m östlich des neuen Kais. Kefalos an der Südwestseite besitzt einen kleinen Hafen und weiter außen eine tiefe 40-m-Reede. Kardamena liegt weiter nordöstlich mit Kleinfahrzeughafen. Der tiefere nördliche Weg der Kos-Straße ist von den flachen Rändern und Felsen vor beiden Ufern zu unterscheiden. [@src-nga-pub132-2020-stand2024, Abschn. 18.13–18.15, S. 269–270]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-nisyros",
+      "sections": [
+        {
+          "title": "Nisyros und Giali",
+          "manuscript": "Nisyros ist eine steile, terrassierte Vulkaninsel mit heißen Quellen und Fruchthainen. Mandraki am Nordwestende ist gut erkennbar; Paloi östlich davon besitzt einen kleinen geschützten Fischereihafen. Die NGA enthält hier keine vollständigen Hafentiefen. Giali nordwestlich besteht aus zwei durch einen niedrigen Hals verbundenen Teilen. In seiner südöstlichen Bucht liegen Bimsverladung, Förderanlage, Festmachetonnen und eine küstennahe Bank; innen sind 5–7 m als Ankerraum beschrieben. Der industrielle Liegeplatz ist von kleinen Buchtenliegeflächen zu trennen. [@src-nga-pub132-2020-stand2024, Abschn. 18.8–18.9, S. 268]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-tilos",
+      "sections": [
+        {
+          "title": "Tilos: Livadia und Agios Antonios",
+          "manuscript": "Tilos ist zerklüftet und gebirgig. Livadia an der Ostseite gilt in der NGA als günstigster Ankerraum der Insel, bleibt aber Nordostwind ausgesetzt. Im Südostteil nennt sie 20–26 m und guten Halt. Die Nordbucht Plagio mit Agios Antonios ist nach Norden offen. Vor dem kleinen Hafen stehen 14–18 m Sand mit schlechtem Halt sowie eine kleinere 10-m-Stelle nordnordwestlich des östlichen Wellenbrechers. Gaidaros liegt auf einer Bank vor dem Nordwestende. [@src-nga-pub132-2020-stand2024, Abschn. 18.7, S. 268]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-symi",
+      "sections": [
+        {
+          "title": "Symi: Hafen und Pedi",
+          "manuscript": "Symis Hafen liegt im tiefen nordöstlichen Buchtenraum unter den Hängen der Stadt. Die NGA nennt bis 6 m an den Kais, aber einen Felsen mit 4,6 m nahe der Einfahrt. Pedi südlich davon ist innen tief, hat jedoch einen engen Zugang mit einem Überwasserfelsen im mittleren Fahrwasser. Die Tiefen liegen zwischen 9 und 37 m; der kleine Pier am Kopf besitzt 6,4 m. Ortskenntnis bleibt für beide Räume Teil der Beschreibung. [@src-nga-pub132-2020-stand2024, Abschn. 18.10, S. 268]"
+        },
+        {
+          "title": "Panormitis und Nimos",
+          "manuscript": "Panormitis an der südlichen Westseite bietet kleinen ortskundigen Fahrzeugen Schutz. Windmühle am Zugang und Kloster am Kopf sind markant. Nimos nördlich Symis ist durch einen nur 150 m breiten, im Quellenstand 4 m tiefen Weg getrennt. Westlich Nimos und südwestlich Symis stehen weitere Felsen und Inselketten. Eine tiefe äußere Ansteuerung ist deshalb nicht mit den schmalen inneren Durchfahrten gleichzusetzen. [@src-nga-pub132-2020-stand2024, Abschn. 18.10, S. 268–269]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-chalki",
+      "sections": [
+        {
+          "title": "Chalki und Alimia",
+          "manuscript": "Chalki erreicht 600 m; Emborio liegt im Südosten unter den Ortshängen. Ein vorgelagertes 78 m hohes Inselchen schützt von Osten. Die NGA nennt sommerlichen Schutz für ortskundige kleine Fahrzeuge, aber ausdrücklich schlechten Ankerhalt. Alimia nordöstlich besitzt im Südwesten einen Naturhafen mit 14–18 m vor dem verlassenen Dorf. Zwischen Chalki, Alimia und Tragousa liegen zahlreiche Inselchen und Felsen; wegen möglicher nicht kartierter Gefahren verlangt die Quelle große Vorsicht. Der äußere Weg östlich Alimia und Tragousa ist tief und frei. [@src-nga-pub132-2020-stand2024, Abschn. 6.7, S. 104–105]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-hnhs-ntm-20261204",
+      "type": "webpage",
+      "title": "Notices to Mariners",
+      "author": [
+        {
+          "literal": "Hellenic Navy Hydrographic Service"
+        }
+      ],
+      "URL": "https://hnhs.gr/en/online-services/notices-to-mariners/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "map": {
+    "bbox": [
+      26.8,
+      36.1,
+      28.05,
+      37.03
+    ],
+    "places": [
+      {
+        "label": "Kos-Stadt",
+        "lat": 36.9,
+        "lon": 27.283333333333335,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "18.14, S.269"
+      },
+      {
+        "label": "Nisyros",
+        "lat": 36.583333333333336,
+        "lon": 27.166666666666668,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "18.8, S.268"
+      },
+      {
+        "label": "Tilos",
+        "lat": 36.45,
+        "lon": 27.35,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "18.7, S.268"
+      },
+      {
+        "label": "Symi",
+        "lat": 36.583333333333336,
+        "lon": 27.833333333333332,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "18.10, S.268"
+      },
+      {
+        "label": "Chalki",
+        "lat": 36.21666666666667,
+        "lon": 27.566666666666666,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "6.7, S.104"
+      }
+    ],
+    "labels": [],
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+  },
+  "cover_back": "Kos, Nisyros und Tilos bilden den westlichen Teil dieses Dodekanes-Raums. Symi liegt nördlich von Rhodos vor der türkischen Küste, Chalki westlich davon. Größere Außenstraßen verbinden die Inseln, deren Hafenräume sich als kleine Einschnitte, tiefe Buchten oder befestigte Becken ausbilden.\n\nKos besitzt ein gebirgiges südliches Rückgrat und flachere nördliche Küsten. Nisyros zeigt steile vulkanische Terrassen, Tilos zerklüftete Berge. Symi ist von tiefen Buchten und vorgelagerten Inseln geprägt. Chalkis Ortshänge stehen über Emborio, während Alimia einen eigenen kleinen Naturhafen im Südwesten besitzt.\n\nKos-Stadts Reede reagiert stark auf auflandigen Wind, Livadia auf Tilos bleibt Nordost ausgesetzt. In Symis engen Hafenzugängen liegen einzelne Felsen; vor Chalki begrenzt schlechter Halt die sommerliche Ankernutzung. Industrielle Anlagen auf Giali und zahlreiche Inselränder erfordern jeweils eigene Abstandsräume und Anfahrten."
+}
