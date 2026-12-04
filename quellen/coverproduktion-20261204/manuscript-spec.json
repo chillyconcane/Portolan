@@ -1,0 +1,160 @@
+{
+  "branch": "buch/revier-costa-del-sol-strasse-von-gibraltar-nordseite",
+  "source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 1.2–1.13, gedruckte S. 4–15, PDF-S. 14–25. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-cabo-trafalgar-und-barbate",
+      "sections": [
+        {
+          "title": "Trafalgar: Bänke und Küstenbild",
+          "manuscript": "Cap Trafalgar ist eine kleine sandige Halbinsel mit niedrigem Isthmus und kann aus Nordwest oder Südost wie eine Insel wirken. Seewärts liegen mehrere gefährliche Bänke: Banco de Trafalgar, Placer de Meca und die felsige Rippe bis Bajo Aceitera. Die NGA rät von der Passage zwischen Bajo Aceitera und dem Kap ausdrücklich ab. Über den Bänken brechen bei schwerem Wetter See und Stromkabbelung; die geringeren Tiefen sind kein Küstenfahrwasser. [@src-nga-pub131-2025, Abschn. 1.2–1.3, S. 4–5]"
+        },
+        {
+          "title": "Barbate und die Buchten bis Bolonia",
+          "manuscript": "Barbate liegt an einer von einem flachen Barren versperrten Flussmündung; der künstliche Hafen befindet sich westlich davon. Die NGA beschreibt seine Nutzung durch Fischerei und Freizeitfahrzeuge mit Ortskenntnis. Die Reede ist bei Seewind unsicher. Für April bis August nennt die Quelle Thunfischnetze südlich der Einfahrt. Zahara bietet bei Levante örtlichen Schutz, erlebt jedoch schwere Fallböen; auch in Bolonia ist der Grund stellenweise felsig. Die naturparkrechtlichen Beschränkungen sind getrennt von diesen alten Ankerbeschreibungen zu prüfen. [@src-nga-pub131-2025, Abschn. 1.2–1.4, S. 4–5]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-tarifa",
+      "sections": [
+        {
+          "title": "Tarifa und die engste Passage",
+          "manuscript": "Die flache Isla de Tarifa ist durch einen Damm mit dem Festland verbunden und trägt ein auffälliges Feuer. Der Hafen liegt nordnordöstlich davor und ist durch zwei Wellenbrecher geschützt. Die NGA beschreibt Fähr-, Fischerei- und kleinere Marinefahrzeuge. Tidenstrom setzt nach ihrer lokalen Hafenbeschreibung bei Flut westwärts, bei Ebbe ostwärts. Diese Aussage darf nicht als alleinige Stromvorhersage für die gesamte Straße verwendet werden. [@src-nga-pub131-2025, Abschn. 1.5–1.6, S. 5]"
+        },
+        {
+          "title": "Paloma und Valdevaqueros",
+          "manuscript": "Punta Paloma ist eine Küstenlandmarke vor der vielgipfligen Sierra de San Bartolomé. Ein breites, kahles Sandband steigt am Hang auf. Die NGA beschreibt Valdevaqueros als bei Nordostwind geschützte Bucht mit einem küstennahen Ankerplatz auf 8 bis 10 m. Zwischen Punta de Gracia und Punta de San García bestehen nach derselben Quelle Naturpark- und Reservatzonen mit Einschränkungen. Der historische Ankerhinweis begründet dort keine heutige Erlaubnis. [@src-nga-pub131-2025, Abschn. 1.2, 1.5, S. 4–5]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-algeciras-und-die-bucht-von-gibraltar",
+      "sections": [
+        {
+          "title": "Punta Carnero und die offene Bucht",
+          "manuscript": "Die Bucht von Gibraltar öffnet sich vollständig nach Süden zwischen Punta Carnero und Europa Point. Große Tiefen reichen weit in sie hinein. Punta Carnero ist von Gefahren und einem gefährlichen Wrack gesäumt. Die NGA warnt vor starkem nordwest- bis nordostsetzendem Tidenstrom entlang des Kaps und rät vom küstennahen Passieren ab. In Getares besteht nach ihrem Kartenverweis Ankerverbot. [@src-nga-pub131-2025, Abschn. 1.8, S. 6–7]"
+        },
+        {
+          "title": "Algeciras und die Verkehrsflächen",
+          "manuscript": "Algeciras erstreckt sich um die durch Landgewinnung eingebundene ehemalige Isla Verde. Hafenanlagen für Container, Fähren, Fischerei und Industrie setzen sich bis zum Buchtscheitel fort. Terminals, Rohrleitungen und Einpunktliegeplatz besitzen eigene Sicherheits- und Ankerverbotsbereiche. Die NGA führt mehrere zugewiesene Reeden; deren teils große Tiefen sind keine Empfehlung für Yachten. Algeciras Traffic und Lotsendienst koordinieren den dichten Verkehr. Funk- und Meldeverfahren der Ausgabe Juli 2025 bedürfen aktueller Bestätigung. [@src-nga-pub131-2025, Abschn. 1.9–1.12, S. 7–12]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-gibraltar",
+      "sections": [
+        {
+          "title": "Felsen und Hafen",
+          "manuscript": "Der Felsen steigt am Ostende der Straße steil auf. Nord- und Ostseite sind schroff; an der Westseite liegen Stadt, Handelshafen, Marinehafen und Werften. Ein niedriger Isthmus mit Flughafen verbindet ihn mit dem Festland. Bei starkem Westwind treten östlich des Felsens abwärts gerichtete Luftströmungen auf. Die NGA berichtet von sehr heftigen Böen bei West- und Oststürmen. [@src-nga-pub131-2025, Abschn. 1.13, S. 12–13]"
+        },
+        {
+          "title": "Strömung und geregelter Zugang",
+          "manuscript": "An Nord- und Südeinfahrt ändern Stromrichtung, Wirbel an Molenköpfen und Schiffsbewegungen die Versetzung. Die NGA betont, dass im Inneren schwacher und unregelmäßiger Strom eine kräftige Querwirkung an der Einfahrt nicht ausschließt. Sie beschreibt Yachtanlagen nördlich der Nordmole und getrennte, genehmigungspflichtige Hafen- und Militärgewässer. [@src-gibraltar-vts-west]\n\nDie amtliche VTS-Seite bestätigt im Abrufstand 04.12.2026 die Verkehrskoordination in den Territorialgewässern. Die NGA nennt zudem Beschränkungen vor dem Flughafen und Europa Point. Widersprüchliche Abstände für die Ostreede innerhalb der Vorlage werden nicht zu einer eigenen Ankeranweisung vereinheitlicht; die zugewiesene Position und heutige Hafenanweisung sind maßgeblich. [@src-nga-pub131-2025, Abschn. 1.13, S. 12–15]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-gibraltar-vts-west",
+      "type": "webpage",
+      "title": "Vessel Traffic Services",
+      "author": [
+        {
+          "literal": "Gibraltar Port Authority"
+        }
+      ],
+      "URL": "https://www.gibraltarport.com/port-information/vessel-traffic-services",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    }
+  ],
+  "map": {
+    "bbox": [
+      -6.3,
+      35.9,
+      -5.25,
+      36.3
+    ],
+    "places": [
+      {
+        "label": "Trafalgar",
+        "lat": 36.18333333333333,
+        "lon": -6.033333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "1.3, S. 4 / PDF 14"
+      },
+      {
+        "label": "Tarifa",
+        "lat": 36.016666666666666,
+        "lon": -5.6,
+        "source": "src-nga-pub131-2025",
+        "locator": "1.6, S. 5 / PDF 15"
+      },
+      {
+        "label": "Punta Carnero",
+        "lat": 36.06666666666667,
+        "lon": -5.433333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "1.8, S. 6 / PDF 16"
+      },
+      {
+        "label": "Algeciras",
+        "lat": 36.13333333333333,
+        "lon": -5.45,
+        "source": "src-nga-pub131-2025",
+        "locator": "1.9, S. 7 / PDF 17"
+      },
+      {
+        "label": "Gibraltar",
+        "lat": 36.13333333333333,
+        "lon": -5.35,
+        "source": "src-nga-pub131-2025",
+        "locator": "1.13, S. 12 / PDF 22"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Trafalgar",
+        "lon": -6.033333333333333,
+        "lat": 36.18333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Tarifa",
+        "lon": -5.6,
+        "lat": 36.016666666666666,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Punta Carnero",
+        "lon": -5.433333333333334,
+        "lat": 36.06666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Algeciras",
+        "lon": -5.45,
+        "lat": 36.13333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Gibraltar",
+        "lon": -5.35,
+        "lat": 36.13333333333333,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+  },
+  "cover_back": "Zwischen Trafalgar, Tarifa und Gibraltar öffnet sich die Nordseite der Meerenge zu sehr unterschiedlichen Küstenräumen. Sandige Halbinseln und offene Buchten gehen in die strömungsreiche Engstelle über; weiter östlich liegen Algeciras und Gibraltar an den gegenüberliegenden Seiten einer großen Bucht.\n\nVor Trafalgar liegen gefährliche Bänke und Felsrippen, vor Punta Carnero treffen Küstengefahren und kräftiger Tidenstrom zusammen. In der Bucht von Gibraltar beanspruchen Containerhäfen, Fähren, Tankerterminals, Marineanlagen und Yachtbereiche getrennte Flächen. Auch die äußerlich weite Reede bleibt damit betrieblich gegliedert.\n\nWind und Strom verstärken die Unterschiede zwischen den Liegeräumen. Levante kann schwere Fallböen bringen; an den Hafeneinfahrten wirken Querströme und Wirbel. Naturparkzonen, Kabel und Verkehrsanweisungen ergänzen die wetterbedingten Grenzen einer Route entlang dieser stark befahrenen Seite der Straße."
+}

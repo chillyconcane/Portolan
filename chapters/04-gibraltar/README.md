@@ -1,23 +1,12 @@
 # Kapitel 4 – Gibraltar
 
-## Kurzbeschreibung
-
-Marinas, Ansteuerung um Europa Point und Vorschriften im britischen Gebiet.
-
-## Ziel des Kapitels
-
-Gibraltar so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Überblick | `revision` |
+| 4.1 | Felsen und Hafen | `revision` |
+| 4.2 | Strömung und geregelter Zugang | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
