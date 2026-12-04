@@ -1,0 +1,16 @@
+{
+  "image_id": "ref-img-gebietsskizze-tunesien-und-libyen",
+  "image_sha256": "814420c1a9aead9844e31f83fb5ca281b949dad9cc45167f64e02e3ef7eb429d",
+  "book_branch": "buch/tunesien-und-libyen",
+  "status": "approved",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "approved_at": "2026-12-03T14:12:17+01:00",
+  "reviewed_book_commit": "9d5a06bb46707447d1a53fb79df0bbc68468aeac",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170385952
+  },
+  "owner_review_url": "https://github.com/chillyconcane/Portolan/pull/133#pullrequestreview-6170385952",
+  "confirmation": "Ausdrückliche Bildfreigabe des Benutzers für die 21 Gebietsskizzen; nach Prüfung der Bevollmächtigungen erneuert: dann geht das jetzt."
+}
