@@ -1,0 +1,28 @@
+---
+id: sec-06-02-hafenbehoerden
+number: '6.2'
+title: Hafenbehörden
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 6.2 Hafenbehörden
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Einreise, Papiere und Gebühren in Griechenland; Seegrenze zur Türkei bei Lesbos, Chios und Samos.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Zuständig für Yachten ist die Hafenpolizei (Limenarchio, englisch Port Police oder Coast Guard). Sie kontrolliert Schiffspapiere, Besatzungsliste und Versicherung und stempelt bei Bedarf die Bootsdokumente. Die Praxis unterscheidet sich von Hafen zu Hafen; Erfahrungsberichte schildern sie teils widersprüchlich [@src-web-noonsite-greece].
