@@ -12,11 +12,11 @@ Die Vorschriften der Nicht-EU-Staaten an der Adria zusammenfassen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 8.1 | Überblick | `revision` |
-| 8.2 | Bosnien-Herzegowina | `revision` |
-| 8.3 | Montenegro | `revision` |
-| 8.4 | Albanien | `revision` |
-| 8.5 | Warnungen der Vorlage | `revision` |
+| 8.1 | Überblick | `approved` |
+| 8.2 | Bosnien-Herzegowina | `approved` |
+| 8.3 | Montenegro | `approved` |
+| 8.4 | Albanien | `approved` |
+| 8.5 | Warnungen der Vorlage | `approved` |
 
 ## Kapitelstatus
 

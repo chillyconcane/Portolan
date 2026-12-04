@@ -2,11 +2,11 @@
 id: sec-02-03-wo-sie-am-staerksten-weht
 number: '2.3'
 title: Wo sie am stärksten weht
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.3 Wo sie am stärksten weht

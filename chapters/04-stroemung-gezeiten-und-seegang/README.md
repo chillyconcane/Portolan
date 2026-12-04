@@ -12,10 +12,10 @@ Die Wasserbewegungen im Revier beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Küstenstrom | `revision` |
-| 4.2 | Gezeitenströme und Wind | `revision` |
-| 4.3 | Gezeiten und Wasserstand | `revision` |
-| 4.4 | Seegang | `revision` |
+| 4.1 | Küstenstrom | `approved` |
+| 4.2 | Gezeitenströme und Wind | `approved` |
+| 4.3 | Gezeiten und Wasserstand | `approved` |
+| 4.4 | Seegang | `approved` |
 
 ## Kapitelstatus
 

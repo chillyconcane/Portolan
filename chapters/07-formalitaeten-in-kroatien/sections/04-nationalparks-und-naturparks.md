@@ -2,11 +2,11 @@
 id: sec-07-04-nationalparks-und-naturparks
 number: '7.4'
 title: Nationalparks und Naturparks
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 7.4 Nationalparks und Naturparks

@@ -2,11 +2,11 @@
 id: sec-07-03-vignette-und-gebuehren
 number: '7.3'
 title: Vignette und Gebühren
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 7.3 Vignette und Gebühren

@@ -2,11 +2,11 @@
 id: sec-03-03-libeccio
 number: '3.3'
 title: Libeccio
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.3 Libeccio

@@ -1,0 +1,16 @@
+{
+  "book_branch": "buch/test-adria-ost-reviergrundlagen",
+  "verified": {
+    "receipt": {
+      "pull_request": 337,
+      "review_id": 6187685025
+    },
+    "granted": {
+      "login": "ploeffler",
+      "basis": "delegation"
+    }
+  },
+  "user_confirmation": "in der test-serie: in allen bänden alle abschnitte freigeben",
+  "scope": "Abschnittsabschluss; keine Auflagen- oder Druckfreigabe",
+  "content_changed": false
+}

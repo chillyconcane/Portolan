@@ -2,11 +2,11 @@
 id: sec-07-07-fahrverbote
 number: '7.7'
 title: Fahrverbote
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 7.7 Fahrverbote
