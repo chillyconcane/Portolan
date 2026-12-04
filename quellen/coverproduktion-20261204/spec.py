@@ -1,0 +1,1 @@
+SPECS={'revier-aegypten-und-levante-grundlagen': ((24.3, 30.7, 36.4, 36.1), [('Sollum', 31.56, 25.15), ('Alexandria', 31.2, 29.92), ('Port Said', 31.26, 32.3), ('Beirut', 33.89, 35.5), ('Latakia', 35.52, 35.78)])}
