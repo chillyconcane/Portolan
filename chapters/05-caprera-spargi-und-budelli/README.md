@@ -1,23 +1,11 @@
 # Kapitel 5 – Caprera, Spargi und Budelli
 
-## Kurzbeschreibung
-
-Ankerplätze und Regeln im Nationalpark.
-
-## Ziel des Kapitels
-
-Caprera, Spargi und Budelli so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Überblick | `revision` |
+| 5.1 | Caprera, Spargi und Budelli | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

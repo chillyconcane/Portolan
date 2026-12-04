@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-sardinien-strasse-von-bonifacio-und-la-maddalena",
+  "source_commit": "9e20ae1372bce0acc3e33e1d9e6cae183a8e2905",
+  "title": "Straße von Bonifacio und La Maddalena",
+  "title_short": "Straße von Bonifacio und La Maddalena",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-sardinien-strasse-von-bonifacio-und-la-maddalena",
+    "branch": "buch/revier-sardinien-strasse-von-bonifacio-und-la-maddalena",
+    "sha": "9e20ae1372bce0acc3e33e1d9e6cae183a8e2905",
+    "library": {
+      "title_short": "Straße von Bonifacio und La Maddalena",
+      "title": "Straße von Bonifacio und La Maddalena"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 252–254, 265–268, 293; PDF-Seiten 259–261, 272–275, 300.",
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

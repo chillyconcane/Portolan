@@ -85,7 +85,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Wind und Passage
       path: chapters/01-die-strasse-von-bonifacio/sections/01-ueberblick.md
   - id: ch-02-santa-teresa-gallura-und-capo-testa
     title: Santa Teresa Gallura und Capo Testa
@@ -93,7 +93,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Capo Testa und Santa Teresa
       path: chapters/02-santa-teresa-gallura-und-capo-testa/sections/01-ueberblick.md
   - id: ch-03-palau-porto-pozzo-und-porto-liscia
     title: Palau, Porto Pozzo und Porto Liscia
@@ -101,7 +101,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Porto Pozzo, Porto Liscia und Palau
       path: chapters/03-palau-porto-pozzo-und-porto-liscia/sections/01-ueberblick.md
   - id: ch-04-la-maddalena
     title: La Maddalena
@@ -109,7 +109,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: La Maddalena und die Reede
       path: chapters/04-la-maddalena/sections/01-ueberblick.md
   - id: ch-05-caprera-spargi-und-budelli
     title: Caprera, Spargi und Budelli
@@ -117,7 +117,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Caprera, Spargi und Budelli
       path: chapters/05-caprera-spargi-und-budelli/sections/01-ueberblick.md
   - id: ch-06-golf-von-arzachena
     title: Golf von Arzachena
@@ -125,7 +125,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
-      title: Überblick
+      title: Arzachena und Tre Monti
       path: chapters/06-golf-von-arzachena/sections/01-ueberblick.md
 public:
   show: true
@@ -147,3 +147,7 @@ style:
 ai_disclosure:
   mode: functions
   placement: imprint
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
