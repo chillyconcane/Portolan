@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    14.25,
+    39.9,
+    15.5,
+    40.8
+  ],
+  "places": [
+    {
+      "label": "Positano",
+      "lat": 40.63333333333333,
+      "lon": 14.483333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "13.42, S. 323"
+    },
+    {
+      "label": "Amalfi",
+      "lat": 40.63333333333333,
+      "lon": 14.6,
+      "source": "src-nga-pub131-2025",
+      "locator": "13.43, S. 324"
+    },
+    {
+      "label": "Salerno",
+      "lat": 40.666666666666664,
+      "lon": 14.75,
+      "source": "src-nga-pub131-2025",
+      "locator": "13.46, S. 325"
+    },
+    {
+      "label": "Agropoli",
+      "lat": 40.35,
+      "lon": 14.983333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "13.49, S. 327"
+    },
+    {
+      "label": "Marina di Camerota",
+      "lat": 40,
+      "lon": 15.416666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "13.56, S. 329"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Positano",
+      "lat": 40.63333333333333,
+      "lon": 14.483333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Amalfi",
+      "lat": 40.63333333333333,
+      "lon": 14.6,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Salerno",
+      "lat": 40.666666666666664,
+      "lon": 14.75,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Agropoli",
+      "lat": 40.35,
+      "lon": 14.983333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Marina di Camerota",
+      "lat": 40,
+      "lon": 15.416666666666666,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}

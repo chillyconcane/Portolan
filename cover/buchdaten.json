@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-tyrrhenisches-meer-amalfikueste-und-cilento",
+  "source_commit": "a9cac6e91417a46b1d09dd214f74d2a656b05a89",
+  "title": "Amalfiküste und Cilento",
+  "title_short": "Amalfiküste und Cilento",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

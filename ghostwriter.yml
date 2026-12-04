@@ -85,7 +85,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Positano und Amalfi
       path: chapters/01-positano-und-amalfi/sections/01-ueberblick.md
   - id: ch-02-salerno
     title: Salerno
@@ -93,7 +93,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Salerno und die nordöstliche Golfecke
       path: chapters/02-salerno/sections/01-ueberblick.md
   - id: ch-03-agropoli
     title: Agropoli
@@ -101,7 +101,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Agropoli und Castellabate
       path: chapters/03-agropoli/sections/01-ueberblick.md
   - id: ch-04-acciaroli-und-casal-velino
     title: Acciaroli und Casal Velino
@@ -109,7 +109,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Acciaroli und Casal Velino
       path: chapters/04-acciaroli-und-casal-velino/sections/01-ueberblick.md
   - id: ch-05-palinuro-und-marina-di-camerota
     title: Palinuro und Marina di Camerota
@@ -117,8 +117,11 @@ structure:
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Palinuro und die Südseite des Kaps
       path: chapters/05-palinuro-und-marina-di-camerota/sections/01-ueberblick.md
+    - id: sec-05-02-meeresschutzgebiet-infreschi-und-masseta
+      title: Meeresschutzgebiet Infreschi und Masseta
+      path: chapters/05-palinuro-und-marina-di-camerota/sections/02-meeresschutzgebiet-infreschi-und-masseta.md
 public:
   show: true
 style:
@@ -142,3 +145,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

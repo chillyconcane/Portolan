@@ -1,0 +1,75 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Positano",
+      "point": {
+        "lat": 40.63333333333333,
+        "lon": 14.483333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "13.42, S. 323"
+    },
+    {
+      "label": "Amalfi",
+      "point": {
+        "lat": 40.63333333333333,
+        "lon": 14.6
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "13.43, S. 324"
+    },
+    {
+      "label": "Salerno",
+      "point": {
+        "lat": 40.666666666666664,
+        "lon": 14.75
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "13.46, S. 325"
+    },
+    {
+      "label": "Agropoli",
+      "point": {
+        "lat": 40.35,
+        "lon": 14.983333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "13.49, S. 327"
+    },
+    {
+      "label": "Marina di Camerota",
+      "point": {
+        "lat": 40,
+        "lon": 15.416666666666666
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "13.56, S. 329"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+  "sources": [
+    {
+      "id": "src-parco-infreschi-2026",
+      "type": "webpage",
+      "title": "Costa degli Infreschi e della Masseta: area marina e disciplinari",
+      "author": [
+        {
+          "literal": "Parco Nazionale del Cilento, Vallo di Diano e Alburni"
+        }
+      ],
+      "URL": "https://www.cilentoediano.it/aree-marine-protette/costa-degli-infreschi-e-della-masseta/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Schutzgebietsseite mit Reglementen; abgerufen 04.12.2026."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 323–329; PDF-Seiten 330–336."
+}
