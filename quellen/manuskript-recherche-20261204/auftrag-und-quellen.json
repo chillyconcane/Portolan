@@ -1,0 +1,20 @@
+{
+  "branch": "buch/revier-sizilien-und-malta-strasse-von-messina-und-nordostkueste",
+  "expected_head": "86d832f07b3874d38be1030e284fcab0e1da739b",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 336–339, 386–389; PDF-Seiten: Sektor 13, gedruckt 336–339 = PDF 343–346; Sektor 15, gedruckt 386–389 = PDF 392–395.",
+  "section_count": 4,
+  "manuscript_approval": false,
+  "writing_approval_changed": false,
+  "source_file_sha256": [
+    {
+      "file": "pub131-2025.pdf",
+      "pages": 521,
+      "sha256": "ab23256a81490e9dd4ccd883b829901fb8b06accaf90ab41a142f7a929f9eeaf"
+    },
+    {
+      "file": "pub132-2020.pdf",
+      "pages": 301,
+      "sha256": "aac71644e35de5e2b2f982d828e9b83254bd62be7c6edcbb44305f9645c3fff2"
+    }
+  ]
+}

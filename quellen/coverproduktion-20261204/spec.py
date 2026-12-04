@@ -1,0 +1,1 @@
+SPECS={'revier-sizilien-und-malta-strasse-von-messina-und-nordostkueste': ([14.6, 38, 15.75, 38.4], [('Capo Peloro', 38.266666666666666, 15.65), ('Paradiso', 38.21666666666667, 15.566666666666666), ('Capo Milazzo', 38.266666666666666, 15.233333333333333), ('Patti-Golf', 38.166666666666664, 15.083333333333334), ('Capo d’Orlando', 38.166666666666664, 14.75)])}

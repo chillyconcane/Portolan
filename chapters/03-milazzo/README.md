@@ -1,23 +1,11 @@
 # Kapitel 3 – Milazzo
 
-## Kurzbeschreibung
-
-Hafen und Ansteuerung, Ausgangshafen für die Liparischen Inseln.
-
-## Ziel des Kapitels
-
-Milazzo so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
+| 3.1 | Milazzo: Fähr- und Industriehafen | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
