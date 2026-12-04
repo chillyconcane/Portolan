@@ -4,7 +4,7 @@ project:
   title_short: "Südägäis"          # Kurztitel für Badge, Listen und Auflagen-Namen
   working_title: "Südägäis – Kykladen, Dodekanes und Kreta"
   subtitle: ""
-  author: "CyberLefl325"
+  author: ""
   language: "de"
   translations_planned: [en, it]   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
   description_short: "Ein Revierführer für Skipper, die einen Törn in der Südägäis selbst planen: Kykladen, Dodekanes, Rhodos, Karpathos und Kreta mit ihren Häfen und Ankerplätzen, dazu Meltemi, Wetter und Strömung, mit nachgeprüften und belegten Angaben."   # ein Satz
