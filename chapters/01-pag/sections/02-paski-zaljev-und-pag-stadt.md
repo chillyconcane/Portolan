@@ -2,11 +2,11 @@
 id: sec-01-02-paski-zaljev-und-pag-stadt
 number: '1.2'
 title: Paški zaljev und Pag-Stadt
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.2 Paški zaljev und Pag-Stadt

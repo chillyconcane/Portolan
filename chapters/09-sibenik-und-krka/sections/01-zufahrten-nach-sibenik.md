@@ -2,11 +2,11 @@
 id: sec-09-01-zufahrten-nach-sibenik
 number: '9.1'
 title: Zufahrten nach Šibenik
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 9.1 Zufahrten nach Šibenik

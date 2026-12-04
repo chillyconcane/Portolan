@@ -12,7 +12,7 @@ Den Nationalpark Kornaten beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 7.1 | Überblick | `revision` |
+| 7.1 | Überblick | `approved` |
 
 ## Kapitelstatus
 

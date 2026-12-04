@@ -2,11 +2,11 @@
 id: sec-10-01-rt-movar-und-hrid-mulo
 number: '10.1'
 title: Rt Movar und Hrid Mulo
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 10.1 Rt Movar und Hrid Mulo

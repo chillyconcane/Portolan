@@ -12,9 +12,9 @@ Die Küste zwischen Kornaten und Šibenik beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 8.1 | Žirjanski kanal | `revision` |
-| 8.2 | Vrgadski kanal | `revision` |
-| 8.3 | Pirovački zaljev | `revision` |
+| 8.1 | Žirjanski kanal | `approved` |
+| 8.2 | Vrgadski kanal | `approved` |
+| 8.3 | Pirovački zaljev | `approved` |
 
 ## Kapitelstatus
 

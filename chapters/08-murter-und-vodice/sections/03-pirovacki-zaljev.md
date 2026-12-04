@@ -2,11 +2,11 @@
 id: sec-08-03-pirovacki-zaljev
 number: '8.3'
 title: Pirovački zaljev
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 8.3 Pirovački zaljev

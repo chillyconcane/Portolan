@@ -2,11 +2,11 @@
 id: sec-08-02-vrgadski-kanal
 number: '8.2'
 title: Vrgadski kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 8.2 Vrgadski kanal

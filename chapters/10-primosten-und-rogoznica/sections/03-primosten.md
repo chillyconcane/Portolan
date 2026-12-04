@@ -2,11 +2,11 @@
 id: sec-10-03-primosten
 number: '10.3'
 title: Primošten
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 10.3 Primošten
