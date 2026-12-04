@@ -1,23 +1,13 @@
 # Kapitel 4 – Alexandria
 
-## Kurzbeschreibung
-
-West- und Osthafen, Ansteuerung, Liegeplätze für Yachten, Einklarieren und Versorgung.
-
-## Ziel des Kapitels
-
-Alexandria so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Überblick | `revision` |
+| 4.1 | Die drei Hafenräume | `revision` |
+| 4.2 | Wind, Wasserstand und Ansteuerungsgrenzen | `revision` |
+| 4.3 | Ergänzende amtliche Einordnung | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
