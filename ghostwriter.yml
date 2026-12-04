@@ -213,3 +213,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

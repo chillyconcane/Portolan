@@ -1,0 +1,13 @@
+{
+  "book_branch": "buch/revier-tuerkische-aegaeis-grundlagen",
+  "source_commit": "8bbcd30e63edf130dc50a115de17292398b69d28",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "reference_image_id": "ref-img-cover-tuerkische-aegaeis-reviergrundlagen-portol",
+  "status": "draft",
+  "image_approved": false,
+  "print_ready": false,
+  "spine_width": "illustrative_only"
+}

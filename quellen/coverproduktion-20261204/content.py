@@ -1,0 +1,3 @@
+DATA={'revier-tuerkische-aegaeis-grundlagen': (['ÄGÄIS', 26.5, 38.4], 'Von den Dardanellen führt der Band entlang der türkischen Ägäisküste nach Süden. Die Meerenge bildet den nördlichen Auftakt.|Der Küstenbogen Anatoliens ist durch Halbinseln, Buchten und vorgelagerte Inseln gegliedert. Küstenorte dienen als Bezugspunkte für die räumliche Übersicht.|Der Raum um Bodrum bildet den südlichen Schwerpunkt des Bands. Die Übersicht stellt die Verbindung zwischen den einzelnen Küstenabschnitten her.')}
+EXTRA={'revier-tuerkische-aegaeis-grundlagen': [('ANATOLIEN', 28.5, 39.2)]}
+METHOD='Die Informationen werden aus nautischen Publikationen, amtlichen Angaben und ergänzenden Recherchen zusammengestellt. Quellen und ihr Stand werden dokumentiert; offene Fragen bleiben kenntlich.'
