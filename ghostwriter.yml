@@ -112,7 +112,7 @@ structure:
       title: Überblick
       path: chapters/04-von-isola-rossa-bis-capo-testa/sections/01-ueberblick.md
 public:
-  show: false
+  show: true
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
