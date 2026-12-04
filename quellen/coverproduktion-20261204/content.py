@@ -1,0 +1,3 @@
+DATA={'revier-sardinien-grundlagen': (['SARDINIEN', 9.0, 40.02], 'Die Straße von Bonifacio und La Maddalena markieren Sardiniens Norden. Gallura und die Costa Smeralda führen weiter an die Ostseite.|Die Ostküste reicht vom Golf von Orosei bis zum Capo Carbonara. Im Süden schließen der Golf von Cagliari sowie Sant’Antioco und San Pietro an.|Die Westküste führt über Oristano zum Capo Caccia. Asinara und die Nordküste vervollständigen den räumlichen Überblick um die Insel.')}
+EXTRA={'revier-sardinien-grundlagen': [('KORSIKA', 9.2, 41.46)]}
+METHOD='Die Informationen werden aus nautischen Publikationen, amtlichen Angaben und ergänzenden Recherchen zusammengestellt. Quellen und ihr Stand werden dokumentiert; offene Fragen bleiben kenntlich.'

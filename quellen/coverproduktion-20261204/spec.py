@@ -1,0 +1,1 @@
+SPECS={'revier-sardinien-grundlagen': ((7.9, 38.65, 10.0, 41.5), [('Santa Teresa Gallura', 41.24, 9.19), ('Olbia', 40.92, 9.5), ('Tortolì', 39.93, 9.66), ('Cagliari', 39.22, 9.12), ('Alghero', 40.56, 8.32)])}

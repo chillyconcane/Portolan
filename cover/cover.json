@@ -1,0 +1,13 @@
+{
+  "book_branch": "buch/revier-sardinien-grundlagen",
+  "source_commit": "e142e29a72e404ebd1d792e8006f0f57ec90af0c",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "reference_image_id": "ref-img-cover-sardinien-reviergrundlagen-portolan-202612",
+  "status": "draft",
+  "image_approved": false,
+  "print_ready": false,
+  "spine_width": "illustrative_only"
+}
