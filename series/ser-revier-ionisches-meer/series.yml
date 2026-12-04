@@ -1,0 +1,15 @@
+id: ser-revier-ionisches-meer
+title: Ionisches Meer
+kind: standalone
+description: Zusätzliche Revierbände aus den Kapiteln von Ionisches Meer. Originalband
+  buch/ionisches-meer bleibt unverändert.
+volumes:
+- buch/revier-ionisches-meer-grundlagen
+- buch/revier-ionisches-meer-korfu-und-die-kueste-von-epirus
+- buch/revier-ionisches-meer-paxos-preveza-und-der-amvrakische-golf
+- buch/revier-ionisches-meer-lefkas-und-das-binnenmeer
+- buch/revier-ionisches-meer-kefalonia-und-ithaka
+- buch/revier-ionisches-meer-zakynthos-und-die-westkueste-der-peloponnes
+- buch/revier-ionisches-meer-messenien-und-die-mani
+- buch/revier-ionisches-meer-golf-von-patras
+- buch/revier-ionisches-meer-kanal-von-korinth-und-golf-von-korinth
