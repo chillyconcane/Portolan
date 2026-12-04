@@ -1,0 +1,28 @@
+---
+id: sec-01-01-ueberblick
+number: '1.1'
+title: Überblick
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 1.1 Überblick
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Hafen Pag, Novalja, Paška vrata, Bora an der Nordostseite.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Pag (44°25'N, 15°04'E) ist eine lange, schmale, zerrissene Insel. Sie liegt nordwestlich und westlich der Festlandsküste und bildet die Südwestseite des südlichen Velebitski kanal (Planinski kanal). Mehrere Buchten schneiden in die Insel, einige mit gutem Schutz. Der Sveti Vid, 349 m, ist der höchste Punkt und trägt eine auffällige Kapelle; er steigt nahe der Inselmitte steil an und ist auch vor den höheren Bergen des Festlands gut zu erkennen.

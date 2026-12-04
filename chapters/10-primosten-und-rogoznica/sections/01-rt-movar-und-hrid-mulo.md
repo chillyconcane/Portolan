@@ -1,0 +1,33 @@
+---
+id: sec-10-01-rt-movar-und-hrid-mulo
+number: '10.1'
+title: Rt Movar und Hrid Mulo
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 10.1 Rt Movar und Hrid Mulo
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Primošten, Luka Rogoznica als Schutzhafen, Rt Movar, Rt Kremik, Blitvenica.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Rt Movar (43°30'N, 15°57'E), ein runder, hügeliger Vorsprung, liegt 4,5 sm NW der Westeinfahrt in den Drvenički kanal nach Split. Nördlich davon ist die Küste stark gegliedert, von vielen Inselchen und Untiefen gesäumt und von kahlem, zerklüftetem Bergland begleitet. Scirocco und Libeccio bauen hier hohen Seegang und starke Ebbströme auf (siehe 1.3).
+
+- **Hrid Mulo** (43°31'N, 15°55'E), ein kleines Felsinselchen 1,5 sm WNW von Rt Movar, ist von Süden gut zu sehen und trägt ein Leuchtfeuer auf einem auffälligen 18 m hohen Turm.
+- **Plić Veli Brak**, eine einzelne Untiefe mit 4,5 m etwa 1 sm NNW von Hrid Mulo, ist mit einer Tonne bezeichnet, die sich bei schwerem Wetter losreißen kann.
+- **Svilan**, 36 m hoch, liegt 2 sm NW von Hrid Mulo; **Smokvica Vela** 0,5 sm NW von Rt Movar, mit einer Bank, die etwa 0,5 sm NNE reicht.
+- **Rt Konj**, 35 m, 0,6 sm nördlich von Rt Movar, ist die Nordwestspitze eines kleinen Vorsprungs.

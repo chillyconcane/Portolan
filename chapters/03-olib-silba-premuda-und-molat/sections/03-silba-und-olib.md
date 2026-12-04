@@ -1,0 +1,36 @@
+---
+id: sec-03-03-silba-und-olib
+number: '3.3'
+title: Silba und Olib
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 3.3 Silba und Olib
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Kleine Häfen und Ankerbuchten, Olipski kanal, Bojenfelder, Versorgung.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+- **Silba** (44°23'N, 14°42'E) ist in der Mitte flach, mit Hügeln an beiden Enden, höchster Punkt 83 m im Norden. Das Dorf Silba nimmt die ganze Breite des flachen Mittelteils ein und hat an beiden Küsten kleine Häfen; zwei Kirchtürme sind auffällig. Die Häfen hören nach der Vorlage UKW-Kanal 10 und 16 ab (Stand 2011).
+- **Olib** (44°23'N, 14°47'E) ist ähnlich gebaut, höchster Punkt 74 m im Süden, die Hänge meist mit Oliven bewachsen. Das Dorf Olib an der Westseite hat einen kleinen Hafen und einen auffälligen Kapellenturm. Vom Nordende reicht eine Bank mit Inselchen und Felsen nach NW; die äußere Gefahr, Plić Morovnik mit 4,6 m, liegt etwa 3 sm NW.
+- **Planik**, eine kleine buschbewachsene Insel 2,8 sm NO des Südendes von Olib, hat im SO eine Felsbank bis 1,2 sm und 1 sm SSW eine Untiefe mit 4,6 m.
+
+![](bild:img-04-03-silba-abschnittsuebersicht)
+
+Der **Olipski kanal** (44°22'N, 14°44'E) zwischen Silba und Olib ist tief und mindestens 0,7 sm breit. Etwa 0,6 sm vor dem Hafen von Olib ankert man an der Ostseite des Kanals auf 13 bis 18 m, Schlick.
+
+Der **Silbanski kanal** (44°22'N, 14°38'E) zwischen Premuda und Silba wird durch eine Kette schmaler Inselchen und Felsen, die von der Nordspitze von Ist nach NW reicht, ungefähr in der Mitte geteilt.

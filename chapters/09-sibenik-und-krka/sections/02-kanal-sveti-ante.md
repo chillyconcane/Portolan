@@ -1,0 +1,35 @@
+---
+id: sec-09-02-kanal-sveti-ante
+number: '9.2'
+title: Kanal Sveti Ante
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 9.2 Kanal Sveti Ante
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Kanal Sv. Ante, Stadt Šibenik, Skradin, Nationalpark Krka, Sibenski kanal.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Der Kanal Sveti Ante führt zwischen Felswänden in das Becken von Šibenik. Er ist gewunden und eng, aber steil und tief. Rt Jadrija, das Nordeinfahrtskap, trägt ein Leuchtfeuer auf einem auffälligen Turm. Die Festung Sveti Nikola auf einem Inselchen an der Südseite der Einfahrt, 0,2 sm östlich von Rt Jadrija, ist von den Zufahrten aus sehr auffällig. Hrid Ročni mit Leuchtfeuer, 0,2 sm SO von Rt Jadrija, ist der nördlichste Überwasserfelsen einer Gruppe auf einer Bank vor dem Festland.
+
+![](bild:img-04-09-kanal-sveti-ante-hafenplan)
+
+- Ein ständiger Strom setzt mit 0,5 bis 1,5 kn auswärts, nach starkem Regen mit bis zu 3 kn und mit Stromkabbelungen (siehe 1.4).
+- Nach der Vorlage regeln die Behörden den Verkehr von Fahrzeugen über 50 BRZ und von Schleppverbänden im Kanal. Die Reihenfolge richtet sich meist nach der Anmeldung, Kriegsschiffe und Linienschiffe haben Vorrang. Höchstgeschwindigkeit 6 kn; auf Rt Burnji Turan steht eine Signalstation (Stand 2011).
+- Bis 1,5 sm westlich der seeseitigen Einfahrt ist Ankern verboten.
+- Lotsen nach der Vorlage über UKW-Kanal 9 oder 12 (Stand 2011).

@@ -1,0 +1,32 @@
+---
+id: sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal
+number: '2.2'
+title: Ljubačka vrata und Ninsko-Ljubački kanal
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 2.2 Ljubačka vrata und Ninsko-Ljubački kanal
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Südlicher Velebitkanal, Maslenica-Brücke, Novigradsko more, Karinsko more, Zrmanja.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Die Ljubačka vrata (44°19'N, 15°16'E) sind eine enge, tiefe Durchfahrt zwischen dem Südende von Pag und dem Festland. Sie verbinden den Ninsko-Ljubački kanal mit dem südlichen Velebitski kanal und werden von einer Brücke mit 35 m lichter Höhe überspannt. Meist setzt hier ein Strom von 1 kn nach Süden, zeitweise wurden 3 kn gemessen.
+
+Nach der Vorlage geben Fahrzeuge über 50 BRZ und alle Schleppverbände bei klarem Wetter vor der Einfahrt einen langen Ton; wer zuerst signalisiert, hat Vorrang, alle anderen warten. Schiffe in der Durchfahrt antworten mit mindestens vier kurzen Tönen. Bei unsichtigem Wetter gelten besondere Signale (Stand 2011).
+
+Der gewundene Ninsko-Ljubački kanal (44°18'N, 15°15'E) führt durch die tiefen Buchten der Südostküste von Pag und des Festlands. Er öffnet sich zwischen Rt Prutna, der Südspitze von Pag mit Leuchtfeuer, und dem Nordwestende der Halbinsel Jesenovo. In jeder dieser Buchten lässt sich je nach Tiefgang ankern.

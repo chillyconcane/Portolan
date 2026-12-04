@@ -1,0 +1,42 @@
+---
+id: sec-05-03-biograd
+number: '5.3'
+title: Biograd
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 5.3 Biograd
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Preko, Kukljica, Pašmanski kanal mit Brücke und Tiefgangsgrenzen, Tkon.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Biograd liegt an der Nordostseite des Kanals, 2 sm NW von Ostarije. Ein auffälliges modernes Hotel ist von der ganzen Länge des Kanals aus zu sehen. Nördlich oder nordwestlich der Stadt ankert man je nach Tiefgang auf 5 bis 11 m, Schlick und Sand. Zwischen Biograd und Otočić Komornik, 3 sm NW, gilt wegen der vielen Liegeplätze kleiner Fahrzeuge eine Höchstgeschwindigkeit von 10 kn. Der Hafen hört nach der Vorlage UKW-Kanal 9, 10 und 16 ab (Stand 2011).
+
+![](bild:img-04-05-biograd-abschnittsuebersicht)
+
+Im südlichen Pašmanski kanal südlich von Rt Podvara (44°03'N, 15°18'E) ist die Durchfahrt für Fahrzeuge über 500 BRZ und mit gefährlichen Stoffen verboten.
+
+**Für Yachten:**
+
+- Die **Marina Kornati** im Westteil von Biograd hat rund 700 Plätze bis 23 m, UKW 17, Tel. +385 23 383 800; getankt wird 200 m südlich der Einfahrt. Dazu kommt die Marina Šangulin.
+- Auf Ugljan liegen die Marinas Preko und Olive Island (Sutomišćica), auf Iž die Marina Veli Iž; die Marina Dalmacija in Sukošan steht in 4.4.
+- Pašman ist mit Ugljan durch die Brücke am Ždrelac verbunden und mit Biograd durch eine Fähre ab Tkon.
+
+- **Tkon:** Rund 100 m nordwestlich des Fähranlegers liegt ein kleiner Hafen mit mehreren Becken. Man läuft von NE ein, bei 3 bis 3,5 m; am Kai gibt es Wasser und Strom. Geschützt ist er außer bei starkem NE und E.
+
+[QUELLE PRÜFEN: Häfen Preko und Kukljica im Einzelnen]

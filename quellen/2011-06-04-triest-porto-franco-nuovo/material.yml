@@ -1,0 +1,24 @@
+art: foto
+name: Triest Porto Franco Nuovo
+datum: '2011-06-04'
+original: original.png
+minderjaehrige: false
+beschreibung: 'Farbiges Luftbild (PDF-Seite 361, gedruckt S. 384) mit der Bildunterschrift „Porto Franco Nuovo“: Blick von See über die Umschlaganlagen von Triest mit Molen, Kränen und Lagerflächen, dahinter die Stadt und die bewaldete Küste nach Norden. Niedrige Auflösung (432 × 282 Pixel, 72 dpi).'
+offen:
+- Auflösung reicht für den Druck nicht; besseres Bild oder eigenes Foto nötig.
+- Herkunft des Fotos in der Vorlage nicht angegeben; Rechte vor Veröffentlichung klären.
+bearbeitung: []
+personen: []
+buch:
+  kapitel: ch-02-triest-slowenien-westistrien
+  abschnitte:
+  - sec-02-02-triest
+  verwendung: Abschnitt Porto di Trieste
+  bildunterschrift: Triest, Porto Franco Nuovo (Stand 2011)
+  quelle: NGA, Pub. 131 Sailing Directions (Enroute) Adriatic Sea, 15. Auflage (Stand 4.6.2011), Sektor 20
+  rechte: Veröffentlichung einer US-Bundesbehörde (NGA); in den USA in der Regel gemeinfrei. Vor der Veröffentlichung im Buch prüfen.
+  stand: '2011'
+  vorgemerkt: true
+  orte:
+  - pl-triest
+  - pl-porto-franco-nuovo

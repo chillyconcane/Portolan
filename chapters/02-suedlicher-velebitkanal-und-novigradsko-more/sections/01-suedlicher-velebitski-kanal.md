@@ -1,0 +1,30 @@
+---
+id: sec-02-01-suedlicher-velebitski-kanal
+number: '2.1'
+title: Südlicher Velebitski kanal
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 2.1 Südlicher Velebitski kanal
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Südlicher Velebitkanal, Maslenica-Brücke, Novigradsko more, Karinsko more, Zrmanja.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Der Südteil des Velebitski kanal zieht von der Ostausfahrt der Ljubačka vrata 12 sm nach SO bis zur Einfahrt in das Novsko ždrilo. Sein Nordostufer ist hoch und steil, die Südwestseite von niedrigen, sanften Hügeln begleitet.
+
+Die Otočići Ražanci, drei kleine, flache Inselchen auf einer Bank mitten im Kanal 3 sm OSO der Ostausfahrt der Ljubačka vrata, sind bei schlechter Sicht schwer auszumachen. Auf dem Südostende von Ražanac Veli, dem größten, steht ein Leuchtfeuer auf einem 6 m hohen Turm, auf dem Gipfel eine auffällige Statue. Die Durchfahrt nördlich der Inselchen ist vorzuziehen; zwischen ihnen nicht hindurchfahren. 5 sm SO der Ražanci verengt sich der Kanal, und Küstenbänke und Riffe säumen das Fahrwasser.

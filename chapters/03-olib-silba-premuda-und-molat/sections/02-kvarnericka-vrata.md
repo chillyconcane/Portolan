@@ -1,0 +1,33 @@
+---
+id: sec-03-02-kvarnericka-vrata
+number: '3.2'
+title: Kvarnerićka vrata
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 3.2 Kvarnerićka vrata
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Kleine Häfen und Ankerbuchten, Olipski kanal, Bojenfelder, Versorgung.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Die Kvarnerićka vrata (44°26'N, 14°34'E), 5 sm breit, sind der wichtigste Zugang von See in den Südteil des Mali Kvarnerić, zwischen Premuda und Silba im Süden und Ilovik im Norden. Mitten darin liegt Hrid Grujica (44°25'N, 14°34'E) mit Leuchtfeuer auf einem 15 m hohen Turm.
+
+- Die Hauptdurchfahrt, 2,5 sm breit, führt südlich von Grujica und nördlich der Inselchen vor der Nordspitze von Premuda.
+- Nördlich von Grujica liegt fast mitten im Weg eine unbezeichnete Untiefe mit 7 m; nur mit Ortskenntnis.
+- Etwa 1,5 sm SO von Grujica liegt eine Untiefe mit 9,5 m; man meidet sie, indem man etwa 0,6 sm SO des Inselchens passiert.
+- Veli Brak, ein Felsgrund mit 2 m, liegt etwa 3,2 sm NO von Grujica und trägt eine befeuerte Bake.
