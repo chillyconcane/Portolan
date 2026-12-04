@@ -231,4 +231,4 @@ sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
 public:
-  show: false
+  show: true
