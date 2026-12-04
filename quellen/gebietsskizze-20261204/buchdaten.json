@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/rund-um-athen",
+  "source_commit": "34028513a47076fed5a7a7d14ac385b36b7af52c",
+  "title": "Rund um Athen – Saronischer und Argolischer Golf, Kythira und Euböa",
+  "title_short": "Rund um Athen",
+  "subtitle": "Saronischer und Argolischer Golf, Kythira und Euböa",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

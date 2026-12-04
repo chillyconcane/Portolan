@@ -1,0 +1,31 @@
+{
+  "book_branch": "buch/rund-um-athen",
+  "reviewed_book_commit": "34028513a47076fed5a7a7d14ac385b36b7af52c",
+  "approved_at": "2026-12-04T00:30:00+01:00",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170384128
+  },
+  "confirmation": "Alle 42 als Buchbilder freigeben – ausdrückliche Antwort im Chat am 04.12.2026 auf die vorgelegte vollständige Medienübersicht. Keine Druckfreigabe.",
+  "images": [
+    {
+      "id": "ref-img-gebietsskizze-rund-um-athen-skizzenstil-2026-12",
+      "file": "reference-images/ref-img-gebietsskizze-rund-um-athen-skizzenstil-2026-12.png",
+      "sha256": "073ed1ecadd96a63689001fc78d6436ab1cdc43a978ae1340cba3554984f35b2"
+    },
+    {
+      "id": "ref-img-cover-rund-um-athen-portolan-2026-12-04",
+      "file": "reference-images/ref-img-cover-rund-um-athen-portolan-2026-12-04.png",
+      "sha256": "d2f4133229be6668a55962ec88f11e99b62ce849a1d2f0cd41e5da2873c396ff"
+    }
+  ],
+  "cover_components": {
+    "front.png": "d2f4133229be6668a55962ec88f11e99b62ce849a1d2f0cd41e5da2873c396ff",
+    "back.png": "68f34482cd8e7fdda5a1309d5863eb692b3f5a272779f1ddd7923925288a68e5",
+    "spine.png": "e5c9b9a660f558527c0da8266d2159479a1cc34573151c8e242c82d5d23b59fa",
+    "umschlag-vorschau.png": "0d472ca87f741dc74334a2894295cd100e33a8f98de9cf6a51fe9fbc0ef5cb7a"
+  },
+  "print_ready": false
+}
