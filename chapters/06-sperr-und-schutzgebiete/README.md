@@ -1,0 +1,28 @@
+# Kapitel 6 – Sperr- und Schutzgebiete
+
+## Kurzbeschreibung
+
+Militärische Sperrgebiete im Saronischen Golf und bei Euböa, Schifffahrtswege vor Piräus, Schutzgebiete.
+
+## Ziel des Kapitels
+
+Sperr- und Schutzgebiete so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+
+## Abschnitte
+
+| Nummer | Abschnitt | Status |
+|---|---|---|
+| 6.1 | Überblick | `revision` |
+| 6.2 | Verkehrstrennungsgebiet im Saronischen Golf | `revision` |
+| 6.3 | U-Boot-Übungsgebiete | `revision` |
+| 6.4 | Militärische Sperrgebiete | `revision` |
+| 6.5 | Kabel, Leitungen und Ankerverbote | `revision` |
+| 6.6 | Schutzgebiete | `revision` |
+
+## Kapitelstatus
+
+`in_progress`
+
+## Kapitelzusammenführung
+
+Aus dem Quellabschnitt extrahierter Strukturversuch.

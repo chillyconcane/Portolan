@@ -1,98 +1,232 @@
-data_version: 1   # Datenstruktur-Version des Buchs (scripts/migrate_project.py), nicht von Hand ändern
+data_version: 1
 project:
-  title: ""
-  title_short: ""          # Kurztitel für Badge, Listen und Auflagen-Namen
-  working_title: ""
-  subtitle: ""
-  author: ""
-  language: "de"
-  translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: ""   # ein Satz
-  description: ""          # ausführliche Beschreibung
-  target_audience: ""
-  book_type: ""
-  status: "concept"
-  current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
-
+  title: Rund um Athen – Reviergrundlagen
+  title_short: Rund um Athen – Reviergrundlagen
+  working_title: Das Revier im Überblick
+  subtitle: ''
+  author: ''
+  language: de
+  translations_planned: []
+  description_short: Versuchsband aus Kapitel 1 des Quellbands buch/rund-um-athen.
+  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  target_audience: 'Skipper, die einen Törn im Saronischen oder Argolischen Golf, rund um Kythira oder in den Golfen zwischen Euböa und dem Festland selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
+  book_type: Fachbuch
+  status: concept
+  current_edition: 0
 ai_settings:
-  hallucination_policy: "strict"
-  source_policy: "required"
-  uncertainty_policy: "explicit"
-  creativity: "balanced"
-  web_research: "research"
-
-# Welcher KI-Anbieter übernimmt welche Aufgabe?
-# provider: ID aus providers.yml, "chat" = aktueller Chat-Assistent, "" = noch nicht gewählt
-# model:    frei wählbarer Modellname des Anbieters ("" = Standardmodell des Anbieters)
-# Leere Rollen erben von `default`. Globale KI-Regeln (ai_settings) gelten für alle Anbieter.
-# available: Dienste, die du schon hast (IDs aus providers.yml). Nur diese werden Aufgaben
-#            zugeteilt; weitere später im Formular „KI-Dienste“ hinzufügen.
+  hallucination_policy: strict
+  source_policy: required
+  uncertainty_policy: explicit
+  creativity: balanced
+  web_research: research
 ai_providers:
-  available: []
+  available:
+  - google
+  services:
+    google:
+      access: api
+      github_connected: false
+      api_key_secret: GEMINI_API_KEY
+      price_input_per_mtok: 0.65
+      price_output_per_mtok: 3.26
+      price_per_1k_searches: 0
   default:
-    provider: "chat"
-    model: ""
+    provider: chat
+    model: ''
   research:
-    provider: ""
-    model: ""
-    search_tools: []        # optional, IDs aus providers.yml > search_tools
+    provider: ''
+    model: ''
+    search_tools: []
   brainstorming:
-    provider: ""
-    model: ""
+    provider: ''
+    model: ''
   writing:
-    provider: ""
-    model: ""
+    provider: ''
+    model: ''
   revision:
-    provider: ""
-    model: ""
+    provider: ''
+    model: ''
   fact_check:
-    provider: ""
-    model: ""
+    provider: ''
+    model: ''
   queue_processing:
-    agent: "manual"         # ID aus providers.yml > queue_agents
-    model: ""
+    agent: manual
+    model: ''
   rules:
-    fact_check_independent_of_writing: recommended   # recommended | required | off
+    fact_check_independent_of_writing: recommended
     require_web_research_for_research_role: true
-
 workflow:
-  current_phase: "wizard"
-  current_chapter_id: null
-  current_section_id: null
+  current_phase: writing
+  current_chapter_id: ch-01-zum-gebrauch-des-buchs
+  current_section_id: sec-01-01-ueberblick
   require_section_writing_approval: true
   require_section_approval: true
   require_chapter_approval: true
-  fact_checking_default: "optional"
-
+  fact_checking_default: optional
 updates:
-  auto: true          # neue GhostWriter-Versionen automatisch einspielen (docs/UPDATES.md)
+  auto: true
 changes:
-  auto_merge: false   # gespeicherte Änderungen sofort übernehmen statt über „Änderungen übernehmen“ (START.md, Abschnitt 0)
+  auto_merge: false
+limits:
+  actions_minutes_monthly: 8667
 typesetting:
-  # Buchsatz für PDF, DOCX und EPUB der Auflagen (Projekteinstellungen)
-  page_size: a5        # a5 | 12x19 | 13.5x21.5 | a4
-  font: serif          # serif | sans
-  font_size: 11        # 10 | 10.5 | 11 | 11.5 | 12 (pt)
-  title_page: true     # Titelei: Titelseite
-  imprint: true        # Titelei: Impressum
-  toc: true            # Inhaltsverzeichnis
-  toc_depth: 1         # 1 = nur Kapitel, 2 = Kapitel und Abschnitte
-
-# Kapitel in Reihenfolge; Abschnitte je Kapitel in Reihenfolge.
-# Sichtbare Nummern ergeben sich aus der Reihenfolge, IDs bleiben stabil.
-#   - id: ch-01-einleitung
-#     title: "Einleitung"
-#     path: chapters/01-einleitung
-#     status: planned
-#     sections:
-#       - id: sec-01-01-zielsetzung
-#         title: "Zielsetzung"
-#         path: chapters/01-einleitung/sections/01-zielsetzung.md
+  page_size: a5
+  font: serif
+  font_size: 11
+  title_page: true
+  imprint: true
+  toc: true
+  toc_depth: 1
 structure:
-  chapters: []
-
+  chapters:
+  - id: ch-01-zum-gebrauch-des-buchs
+    title: Zum Gebrauch des Buchs
+    path: chapters/01-zum-gebrauch-des-buchs
+    status: in_progress
+    sections:
+    - id: sec-01-01-ueberblick
+      title: Überblick
+      path: chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md
+    - id: sec-01-02-grundlage-und-stand
+      title: Grundlage und Stand
+      path: chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md
+    - id: sec-01-03-namen-masse-und-richtungen
+      title: Namen, Maße und Richtungen
+      path: chapters/01-zum-gebrauch-des-buchs/sections/03-namen-masse-und-richtungen.md
+  - id: ch-02-wind-im-saronischen-und-argolischen-golf
+    title: Wind im Saronischen und Argolischen Golf
+    path: chapters/02-wind-im-saronischen-und-argolischen-golf
+    status: in_progress
+    sections:
+    - id: sec-02-01-ueberblick
+      title: Überblick
+      path: chapters/02-wind-im-saronischen-und-argolischen-golf/sections/01-ueberblick.md
+    - id: sec-02-02-sommer-nordwind
+      title: 'Sommer: Nordwind'
+      path: chapters/02-wind-im-saronischen-und-argolischen-golf/sections/02-sommer-nordwind.md
+    - id: sec-02-03-winterhalbjahr-sued-und-suedwestwind
+      title: 'Winterhalbjahr: Süd- und Südwestwind'
+      path: chapters/02-wind-im-saronischen-und-argolischen-golf/sections/03-winterhalbjahr-sued-und-suedwestwind.md
+    - id: sec-02-04-land-und-seewind
+      title: Land- und Seewind
+      path: chapters/02-wind-im-saronischen-und-argolischen-golf/sections/04-land-und-seewind.md
+    - id: sec-02-05-fallboeen-und-duesen
+      title: Fallböen und Düsen
+      path: chapters/02-wind-im-saronischen-und-argolischen-golf/sections/05-fallboeen-und-duesen.md
+  - id: ch-03-stroemung-und-seegang
+    title: Strömung und Seegang
+    path: chapters/03-stroemung-und-seegang
+    status: in_progress
+    sections:
+    - id: sec-03-01-ueberblick
+      title: Überblick
+      path: chapters/03-stroemung-und-seegang/sections/01-ueberblick.md
+    - id: sec-03-02-stroemung-in-den-golfen-und-an-den-kaps
+      title: Strömung in den Golfen und an den Kaps
+      path: chapters/03-stroemung-und-seegang/sections/02-stroemung-in-den-golfen-und-an-den-kaps.md
+    - id: sec-03-03-kafireas-strasse-und-kea-strasse
+      title: Kafireas-Straße und Kea-Straße
+      path: chapters/03-stroemung-und-seegang/sections/03-kafireas-strasse-und-kea-strasse.md
+    - id: sec-03-04-wasserstand
+      title: Wasserstand
+      path: chapters/03-stroemung-und-seegang/sections/04-wasserstand.md
+    - id: sec-03-05-die-enge-von-chalkida-evripos
+      title: Die Enge von Chalkida (Evripos)
+      path: chapters/03-stroemung-und-seegang/sections/05-die-enge-von-chalkida-evripos.md
+    - id: sec-03-06-seegang
+      title: Seegang
+      path: chapters/03-stroemung-und-seegang/sections/06-seegang.md
+  - id: ch-04-betonnung-karten-wetterberichte-und-funk
+    title: Betonnung, Karten, Wetterberichte und Funk
+    path: chapters/04-betonnung-karten-wetterberichte-und-funk
+    status: in_progress
+    sections:
+    - id: sec-04-01-betonnung
+      title: Betonnung
+      path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md
+    - id: sec-04-02-leuchtfeuer
+      title: Leuchtfeuer
+      path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-leuchtfeuer.md
+    - id: sec-04-03-seekarten
+      title: Seekarten
+      path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/03-seekarten.md
+    - id: sec-04-04-wetterberichte
+      title: Wetterberichte
+      path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-wetterberichte.md
+    - id: sec-04-05-funk
+      title: Funk
+      path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/05-funk.md
+    - id: sec-04-06-hafensignale-in-piraeus
+      title: Hafensignale in Piräus
+      path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/06-hafensignale-in-piraeus.md
+  - id: ch-05-formalitaeten-in-griechenland
+    title: Formalitäten in Griechenland
+    path: chapters/05-formalitaeten-in-griechenland
+    status: in_progress
+    sections:
+    - id: sec-05-01-ueberblick
+      title: Überblick
+      path: chapters/05-formalitaeten-in-griechenland/sections/01-ueberblick.md
+    - id: sec-05-02-hafenbehoerden
+      title: Hafenbehörden
+      path: chapters/05-formalitaeten-in-griechenland/sections/02-hafenbehoerden.md
+    - id: sec-05-03-kreuzfahrtsteuer-tepai
+      title: Kreuzfahrtsteuer (TEPAI)
+      path: chapters/05-formalitaeten-in-griechenland/sections/03-kreuzfahrtsteuer-tepai.md
+    - id: sec-05-04-bootsdokumente-dekpa-und-transit-log
+      title: 'Bootsdokumente: DEKPA und Transit Log'
+      path: chapters/05-formalitaeten-in-griechenland/sections/04-bootsdokumente-dekpa-und-transit-log.md
+    - id: sec-05-05-versicherung-und-fuehrerschein
+      title: Versicherung und Führerschein
+      path: chapters/05-formalitaeten-in-griechenland/sections/05-versicherung-und-fuehrerschein.md
+    - id: sec-05-06-einreise-der-besatzung
+      title: Einreise der Besatzung
+      path: chapters/05-formalitaeten-in-griechenland/sections/06-einreise-der-besatzung.md
+    - id: sec-05-07-gebuehren-in-diesem-revier
+      title: Gebühren in diesem Revier
+      path: chapters/05-formalitaeten-in-griechenland/sections/07-gebuehren-in-diesem-revier.md
+  - id: ch-06-sperr-und-schutzgebiete
+    title: Sperr- und Schutzgebiete
+    path: chapters/06-sperr-und-schutzgebiete
+    status: in_progress
+    sections:
+    - id: sec-06-01-ueberblick
+      title: Überblick
+      path: chapters/06-sperr-und-schutzgebiete/sections/01-ueberblick.md
+    - id: sec-06-02-verkehrstrennungsgebiet-im-saronischen-golf
+      title: Verkehrstrennungsgebiet im Saronischen Golf
+      path: chapters/06-sperr-und-schutzgebiete/sections/02-verkehrstrennungsgebiet-im-saronischen-golf.md
+    - id: sec-06-03-u-boot-uebungsgebiete
+      title: U-Boot-Übungsgebiete
+      path: chapters/06-sperr-und-schutzgebiete/sections/03-u-boot-uebungsgebiete.md
+    - id: sec-06-04-militaerische-sperrgebiete
+      title: Militärische Sperrgebiete
+      path: chapters/06-sperr-und-schutzgebiete/sections/04-militaerische-sperrgebiete.md
+    - id: sec-06-05-kabel-leitungen-und-ankerverbote
+      title: Kabel, Leitungen und Ankerverbote
+      path: chapters/06-sperr-und-schutzgebiete/sections/05-kabel-leitungen-und-ankerverbote.md
+    - id: sec-06-06-schutzgebiete
+      title: Schutzgebiete
+      path: chapters/06-sperr-und-schutzgebiete/sections/06-schutzgebiete.md
 public:
-  site: true
-  search: true
-  feedback: "off"
-  theme: revier
+  show: false
+style:
+  perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
+  tense: Präsens
+  address: keine direkte Leseransprache als Grundform; Handlungsempfehlungen knapp im Imperativ oder unpersönlich
+  register: neutrales Standarddeutsch für Leser in Deutschland, Österreich und der Schweiz; seemännische Fachsprache auf dem Niveau eines Segelscheins
+  tone:
+  - sachlich
+  - knapp und nüchtern, wie ein Hafenhandbuch
+  features:
+  - Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten
+  - Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend
+  - Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen
+  - Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben
+  - keine touristischen Werbeformeln, keine Anekdoten
+  source: übernommen aus Band 1 (Revier Adria) am 29.11.2026
+ai_disclosure:
+  mode: functions
+  placement: imprint
+sources:
+  enabled: true

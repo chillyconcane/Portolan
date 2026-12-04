@@ -1,0 +1,16 @@
+{
+  "image_id": "ref-img-gebietsskizze-rund-um-athen",
+  "image_sha256": "a45f1d37ad31a57afb0b1171c7962e4442935ab3a42fa0f261224edc256e0fbf",
+  "book_branch": "buch/rund-um-athen",
+  "status": "approved",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "approved_at": "2026-12-03T14:11:59+01:00",
+  "reviewed_book_commit": "d7238813ef0112611c8204ac6805811db632e61f",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170384128
+  },
+  "owner_review_url": "https://github.com/chillyconcane/Portolan/pull/133#pullrequestreview-6170384128",
+  "confirmation": "Ausdrückliche Bildfreigabe des Benutzers für die 21 Gebietsskizzen; nach Prüfung der Bevollmächtigungen erneuert: dann geht das jetzt."
+}

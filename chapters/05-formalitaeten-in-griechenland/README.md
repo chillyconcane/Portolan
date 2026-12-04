@@ -1,0 +1,29 @@
+# Kapitel 5 – Formalitäten in Griechenland
+
+## Kurzbeschreibung
+
+Transitlog, Kreuzfahrtsteuer TEPAI, Hafenbehörden, Einklarieren für Yachten aus Nicht-EU-Staaten.
+
+## Ziel des Kapitels
+
+Formalitäten in Griechenland so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+
+## Abschnitte
+
+| Nummer | Abschnitt | Status |
+|---|---|---|
+| 5.1 | Überblick | `revision` |
+| 5.2 | Hafenbehörden | `revision` |
+| 5.3 | Kreuzfahrtsteuer (TEPAI) | `revision` |
+| 5.4 | Bootsdokumente: DEKPA und Transit Log | `revision` |
+| 5.5 | Versicherung und Führerschein | `revision` |
+| 5.6 | Einreise der Besatzung | `revision` |
+| 5.7 | Gebühren in diesem Revier | `revision` |
+
+## Kapitelstatus
+
+`in_progress`
+
+## Kapitelzusammenführung
+
+Aus dem Quellabschnitt extrahierter Strukturversuch.
