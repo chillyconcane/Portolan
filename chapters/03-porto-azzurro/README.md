@@ -1,23 +1,11 @@
 # Kapitel 3 – Porto Azzurro
 
-## Kurzbeschreibung
-
-Golf von Porto Azzurro und die Südostküste.
-
-## Ziel des Kapitels
-
-Porto Azzurro so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
+| 3.1 | Porto Azzurro und sein Golf | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

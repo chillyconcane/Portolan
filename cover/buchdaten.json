@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-ligurien-und-toskana-elba",
+  "source_commit": "f5c50f1f6eac4d126def229c30263e5e62b2165c",
+  "title": "Elba",
+  "title_short": "Elba",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

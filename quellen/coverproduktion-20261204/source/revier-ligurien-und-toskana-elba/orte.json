@@ -1,0 +1,75 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Portoferraio",
+      "point": {
+        "lat": 42.81666666666667,
+        "lon": 10.333333333333334
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "10.39, S. 240"
+    },
+    {
+      "label": "Capo Vita",
+      "point": {
+        "lat": 42.86666666666667,
+        "lon": 10.416666666666666
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "10.34, S. 239"
+    },
+    {
+      "label": "Rio Marina",
+      "point": {
+        "lat": 42.81666666666667,
+        "lon": 10.433333333333334
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "10.35, S. 239"
+    },
+    {
+      "label": "Porto Azzurro-Golf",
+      "point": {
+        "lat": 42.766666666666666,
+        "lon": 10.4
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "10.35, S. 239"
+    },
+    {
+      "label": "Marciana Marina",
+      "point": {
+        "lat": 42.8,
+        "lon": 10.2
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "10.38, S. 240"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+  "sources": [
+    {
+      "id": "src-adsp-tirreno-programma-2026",
+      "type": "webpage",
+      "title": "Piano operativo triennale 2024–2026",
+      "author": [
+        {
+          "literal": "Autorità di Sistema Portuale del Mar Tirreno Settentrionale"
+        }
+      ],
+      "URL": "https://www.portialtotirreno.it/wp-content/uploads/2024/11/POT2024_2026.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtlicher Entwicklungsplan für Livorno, Piombino, Portoferraio, Rio Marina, Cavo und Capraia; abgerufen 04.12.2026."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 239–241; PDF-Seiten 248–250."
+}

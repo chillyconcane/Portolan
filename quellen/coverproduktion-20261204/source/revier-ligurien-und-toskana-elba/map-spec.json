@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    10.05,
+    42.65,
+    10.55,
+    42.95
+  ],
+  "places": [
+    {
+      "label": "Portoferraio",
+      "lat": 42.81666666666667,
+      "lon": 10.333333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "10.39, S. 240"
+    },
+    {
+      "label": "Capo Vita",
+      "lat": 42.86666666666667,
+      "lon": 10.416666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "10.34, S. 239"
+    },
+    {
+      "label": "Rio Marina",
+      "lat": 42.81666666666667,
+      "lon": 10.433333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "10.35, S. 239"
+    },
+    {
+      "label": "Porto Azzurro-Golf",
+      "lat": 42.766666666666666,
+      "lon": 10.4,
+      "source": "src-nga-pub131-2025",
+      "locator": "10.35, S. 239"
+    },
+    {
+      "label": "Marciana Marina",
+      "lat": 42.8,
+      "lon": 10.2,
+      "source": "src-nga-pub131-2025",
+      "locator": "10.38, S. 240"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Portoferraio",
+      "lat": 42.81666666666667,
+      "lon": 10.333333333333334,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Capo Vita",
+      "lat": 42.86666666666667,
+      "lon": 10.416666666666666,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Rio Marina",
+      "lat": 42.81666666666667,
+      "lon": 10.433333333333334,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Porto Azzurro-Golf",
+      "lat": 42.766666666666666,
+      "lon": 10.4,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Marciana Marina",
+      "lat": 42.8,
+      "lon": 10.2,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}

@@ -1,0 +1,153 @@
+{
+  "branch": "buch/revier-ligurien-und-toskana-elba",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 239–241; PDF-Seiten 248–250.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-portoferraio",
+      "sections": [
+        {
+          "title": "Portoferraio: Hafen und weite Bucht",
+          "manuscript": "Portoferraios Bucht öffnet sich zwischen Punta Falcone und Punta Falconaia. Die NGA nennt am Eingang 25–40 m, nach innen allmählich abnehmend. Die Stadt bleibt bei seewärtiger Annäherung hinter ihrer Halbinsel verborgen, während Forte Falcone und Forte Stella sichtbar sind. Die alte Darsena besitzt laut Vorlage 12 m in der Mitte und rund 4 m an ihren Rändern; die Fähranlagen liegen gesondert. Auf der Außenreede kann heftiger Nordwind schwere See erzeugen. Der weiche Schlamm bietet schlechten Halt, sodass Fahrzeuge besonders bei Südostwind schleppen können. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 10.38–10.39, S. 240–241]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-ostkueste-cavo-und-rio-marina",
+      "sections": [
+        {
+          "title": "Cavo und Rio Marina",
+          "manuscript": "Cavo liegt in einer kleinen Bucht südöstlich von Capo Castello. Der Fähr- und Kleinfahrzeugpier besitzt in der NGA 2–7 m. Nördlich des Elba-Kaps Vita liegt eine abgesetzte 6-m-Stelle. Rio Marina liegt unter rötlichen Bergen und besitzt einen geschützten, aber versandungsanfälligen Hafen mit allgemeinen Tiefen von 6 m. Davor nennt die Quelle 30 m über gut haltendem Schlamm. Die Küste südlich des Orts ist felsig; Ortano ist durch einen Felsrücken mit dem Land verbunden. Alte Erzpiers bilden keine allgemeinen Gastliegeplätze. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 10.34–10.35, S. 239]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-porto-azzurro",
+      "sections": [
+        {
+          "title": "Porto Azzurro und sein Golf",
+          "manuscript": "Der Golf von Porto Azzurro liegt zwischen Punta dello Stendardo und Capo Focardo unter einer großen Zitadelle. Der kleine Hafen befindet sich unmittelbar westlich des Zitadellenvorsprungs und wird durch eine Mole geschützt. Für ortskundige kleine Fahrzeuge nennt die NGA bis 80 m Länge und 5 m Tiefgang. Sie warnt zugleich vor möglicher Minengefahr beim Ankern in weniger als 50 m im Umfeld Porto Azzurros. Die Passage enthält außerdem eine Warnung vor Küstenabbrüchen an Punta dello Stendardo. Diese historischen Gefahrenhinweise werden beibehalten, sind aber keine Aussage über aktuell freigegebene Ankerflächen. [@src-nga-pub131-2025, Abschn. 10.35, S. 239]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-suedkueste-und-marina-di-campo",
+      "sections": [
+        {
+          "title": "Südküste, Lacona und Campo",
+          "manuscript": "Die Südküste ist durch vorspringende Halbinseln und breite Golfe gegliedert. In Golfo Stella nennt die NGA 11 m über Sand im Nordwestwinkel; Lacona bietet Nordwindschutz und 5–16 m mit gutem Halt. Marina di Campo besitzt einen kleinen Hafen hinter einem Wellenbrecher mit in der Vorlage 4 m. Der Golf schützt außer bei Südostwind; ein äußerer Platz nordöstlich des Hafens wird auf 12 m mit gutem Halt beschrieben. Bei den Gemini-Inseln warnt die Quelle vor explosiven Resten in weniger als 40 m. Die westliche und nordwestliche Küste jenseits Fetovaia ist hoch, felsig und bietet keinen sicheren allgemeinen Wetterschutz. [@src-nga-pub131-2025, Abschn. 10.35–10.36, S. 239–240]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-westkueste-und-marciana-marina",
+      "sections": [
+        {
+          "title": "Marciana Marina, Procchio und Enfola",
+          "manuscript": "Marciana Marina liegt hinter einem Wellenbrecher und besitzt laut NGA 3–6 m. Torre Medicea am Westende und ein niedriger Hügel im Osten kennzeichnen den Ort. Im Golf von Procchio liegt eine Sandreede auf 24 m. Viticcio bietet einen nur vorübergehenden Platz auf 10 m über Fels und Seegras an der Südseite des Enfola-Isthmus. Nördlich und östlich davon liegen Santa-Lucia- und Capo-Bianco-Untiefen sowie Scoglietto. Westlich Elbas verzeichnet die NGA ein großräumiges Anker- und Fischereiverbot um ein Wrack; dessen aktuelle Geltung und Grenze bedürfen der amtlichen Kartenprüfung. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 10.37–10.38, S. 240]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-adsp-tirreno-programma-2026",
+      "type": "webpage",
+      "title": "Piano operativo triennale 2024–2026",
+      "author": [
+        {
+          "literal": "Autorità di Sistema Portuale del Mar Tirreno Settentrionale"
+        }
+      ],
+      "URL": "https://www.portialtotirreno.it/wp-content/uploads/2024/11/POT2024_2026.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtlicher Entwicklungsplan für Livorno, Piombino, Portoferraio, Rio Marina, Cavo und Capraia; abgerufen 04.12.2026."
+    }
+  ],
+  "map": {
+    "bbox": [
+      10.05,
+      42.65,
+      10.55,
+      42.95
+    ],
+    "places": [
+      {
+        "label": "Portoferraio",
+        "lat": 42.81666666666667,
+        "lon": 10.333333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "10.39, S. 240"
+      },
+      {
+        "label": "Capo Vita",
+        "lat": 42.86666666666667,
+        "lon": 10.416666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "10.34, S. 239"
+      },
+      {
+        "label": "Rio Marina",
+        "lat": 42.81666666666667,
+        "lon": 10.433333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "10.35, S. 239"
+      },
+      {
+        "label": "Porto Azzurro-Golf",
+        "lat": 42.766666666666666,
+        "lon": 10.4,
+        "source": "src-nga-pub131-2025",
+        "locator": "10.35, S. 239"
+      },
+      {
+        "label": "Marciana Marina",
+        "lat": 42.8,
+        "lon": 10.2,
+        "source": "src-nga-pub131-2025",
+        "locator": "10.38, S. 240"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Portoferraio",
+        "lat": 42.81666666666667,
+        "lon": 10.333333333333334,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Capo Vita",
+        "lat": 42.86666666666667,
+        "lon": 10.416666666666666,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Rio Marina",
+        "lat": 42.81666666666667,
+        "lon": 10.433333333333334,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Porto Azzurro-Golf",
+        "lat": 42.766666666666666,
+        "lon": 10.4,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Marciana Marina",
+        "lat": 42.8,
+        "lon": 10.2,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+  },
+  "cover_back": "Elba besitzt eine tief eingeschnittene Nordküste, kleinere östliche Hafenorte und breite Golfe an der Südseite. Die westliche Inselhälfte steigt hoch und felsig aus dem Meer. Portoferraio, Cavo, Rio Marina, Porto Azzurro und Campo erschließen jeweils unterschiedliche Küstenräume.\n\nPortoferraios große Bucht verbindet weite Reeden mit geschützten Hafenbecken, doch weicher Schlamm und kräftige Winde begrenzen den Halt. Im Süden wechseln Stella, Lacona und Campo ihre Schutzwirkung mit der Windrichtung. Die westliche Außenküste bietet dagegen kaum einen allgemeinen Rückzugsraum vor schlechtem Wetter.\n\nFelsinseln, abgesetzte Untiefen und alte Industrieanleger gliedern die östlichen Ansteuerungen. Marciana, Procchio und Enfola besitzen eigenständige Hafen- oder Reedecharaktere. Kabelgebiete und historische Kampfmittelhinweise ergänzen das natürliche Gefahrenbild; große Handelshafentiefen lassen sich dabei nicht auf einzelne Yachtliegeplätze der benachbarten Anlagen übertragen."
+}
