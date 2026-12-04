@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-aegypten-und-levante-nildelta-und-port-said",
+    "branch": "buch/revier-aegypten-und-levante-nildelta-und-port-said",
+    "sha": "a7bd30bd99ea39e677ed900a8811eaccb1e974ec",
+    "library": {
+      "title_short": "Nildelta und Port Said",
+      "title": "Nildelta und Port Said"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020, Nutzerfassung berichtigt 06.04.2024; gedruckte Seiten 35–42; PDF-Seiten 45–52.",
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+    "coordinate_sources": [
+      "src-nga-pub132-2020-stand2024"
+    ]
+  }
+]

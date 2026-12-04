@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-aegypten-und-levante-nildelta-und-port-said",
+  "source_commit": "a7bd30bd99ea39e677ed900a8811eaccb1e974ec",
+  "title": "Nildelta und Port Said",
+  "title_short": "Nildelta und Port Said",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

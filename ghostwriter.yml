@@ -85,24 +85,33 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Abu Qir und seine vorgelagerten Gefahren
       path: chapters/01-abu-qir-und-rosetta/sections/01-ueberblick.md
+    - id: sec-01-02-rosetta-muendung-und-deltakueste
+      title: Rosetta-Mündung und Deltaküste
+      path: chapters/01-abu-qir-und-rosetta/sections/02-rosetta-muendung-und-deltakueste.md
   - id: ch-02-damietta
     title: Damietta
     path: chapters/02-damietta
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Seehafen und Nilarm sind getrennte Zufahrten
       path: chapters/02-damietta/sections/01-ueberblick.md
+    - id: sec-02-02-die-veraenderliche-flussmuendung
+      title: Die veränderliche Flussmündung
+      path: chapters/02-damietta/sections/02-die-veraenderliche-flussmuendung.md
   - id: ch-03-port-said-und-die-zufahrt-zum-suezkanal
     title: Port Said und die Zufahrt zum Suezkanal
     path: chapters/03-port-said-und-die-zufahrt-zum-suezkanal
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Port Said und die beiden Kanalzugänge
       path: chapters/03-port-said-und-die-zufahrt-zum-suezkanal/sections/01-ueberblick.md
+    - id: sec-03-02-diba-bucht-und-yachttransit
+      title: Diba-Bucht und Yachttransit
+      path: chapters/03-port-said-und-die-zufahrt-zum-suezkanal/sections/02-diba-bucht-und-yachttransit.md
 public:
   show: true
 style:
@@ -126,3 +135,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

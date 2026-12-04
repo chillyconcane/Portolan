@@ -1,0 +1,147 @@
+{
+  "branch": "buch/revier-aegypten-und-levante-nildelta-und-port-said",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020, Nutzerfassung berichtigt 06.04.2024; gedruckte Seiten 35–42; PDF-Seiten 45–52.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-abu-qir-und-rosetta",
+      "sections": [
+        {
+          "title": "Abu Qir und seine vorgelagerten Gefahren",
+          "manuscript": "Die Bucht von Abu Qir reicht von Burg Fort bis zur Rosetta-Mündung. Ihre Ufer sind sehr niedrig und sandig. Im Südwesten liegen um Nelson Island zahlreiche Riffe, Felsen und unreiner Grund; die Mitte der Bucht nimmt ein Gasfeld mit Plattformen, Bohrköpfen und Leitungen ein. Die NGA nennt gefährliche Wracks nordnordöstlich und nordöstlich von Nelson Island sowie ein ausgedehntes Anker- und Fischereiverbotsgebiet vor der Ostküste der Bucht. [@src-nga-pub132-2020-stand2024, Abschn. 2.12–2.13, S. 35–37]"
+        },
+        {
+          "title": "Rosetta-Mündung und Deltaküste",
+          "manuscript": "Der westliche Nilarm mündet bei Masabb Rashid durch ausgedehnte, veränderliche Sandbänke. Der in der Vorlage nur etwa 2 m tiefe Durchlass verändert Lage und Tiefe ständig; örtliche Fahrzeuge werden durch einen Lotsen geführt, der unmittelbar vorher lotet. Die NGA berichtet sogar eine gegenüber älteren Karten um bis zu 2 sm südöstlich abweichende Mündungslage. Innen nimmt die Tiefe rasch auf 3–6 m zu. Zwischen beiden Nilarmen besteht der küstennahe Grund aus dunklem, schwerem Sand. Die niedrige sandige Deltaküste ist erosionsgefährdet; vor ihr liegen zahlreiche Offshoreanlagen und Leitungen. [@src-nga-pub132-2020-stand2024, Abschn. 2.16–2.18, S. 38]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-damietta",
+      "sections": [
+        {
+          "title": "Seehafen und Nilarm sind getrennte Zufahrten",
+          "manuscript": "Der Tiefwasserhafen Damietta liegt rund 5 sm westlich der Nilarmmündung und ist über einen Binnenschifffahrtskanal mit dem Fluss verbunden. Zwei Wellenbrecher schützen das Hafenbecken. Das befeuerte und betonnte Einlaufwasser beginnt weit vor der Küste; ein Verkehrstrennungsgebiet besitzt westliche und östliche Äste. Die Nutzerfassung nennt für die Hafenzufahrt 250–300 m Breite und 15 m Baggertiefe. Westlich liegen die Damietta Banks mit 2,8–9,8 m und einer Ausdehnung bis 8,5 sm vor die Küste. Diese Tiefen sind Stand April 2024. [@src-nga-pub132-2020-stand2024, Abschn. 2.19, S. 39–40]"
+        },
+        {
+          "title": "Die veränderliche Flussmündung",
+          "manuscript": "Masabb Dumyat liegt zwischen Ras al Barr und Kawa Burun. Eine teilweise überspülte Sandbank versperrt den größten Teil der Mündung; die beiden sehr engen Durchlässe weisen nach der Vorlage höchstens 2,4 m beziehungsweise 1,2 m über der wandernden Barre auf. Nach schweren Stürmen ändern sich Lage und Tiefe. Die NGA verlangt selbst für Boote einen örtlichen Lotsen. Auf der Barre bricht häufig schwere Brandung. Das Flusswasser wird innerhalb der Barre deutlich tiefer; das erlaubt keinen Rückschluss auf die gerade verfügbare Einfahrtstiefe. [@src-nga-pub132-2020-stand2024, Abschn. 2.20–2.21, S. 40]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-port-said-und-die-zufahrt-zum-suezkanal",
+      "sections": [
+        {
+          "title": "Port Said und die beiden Kanalzugänge",
+          "manuscript": "Port Said liegt am Nordende des Suezkanals. Die Stadt befindet sich westlich, Port Fouad östlich der Wasserstraße. Mehrere Hafenbecken schließen an den Hauptwasserweg an; östlich der Stadt liegt der gesonderte Bypasszugang. Die NGA beschreibt unterschiedliche Verkehrsführungen für Hauptkanal und Bypass. Bei längerem Nord- oder Nordwestwind nennt sie in den Zufahrten südöstlichen Strom mit 0,5–1,5 kn und örtlich plötzlich einsetzenden starken Querstrom. Die damalige Kanalführung ersetzt keine aktuelle Anordnung der Suez Canal Authority. [@src-nga-pub132-2020-stand2024, Abschn. 2.23, S. 41]"
+        },
+        {
+          "title": "Diba-Bucht und Yachttransit",
+          "manuscript": "Zwischen Damietta und Port Said trennt nur ein sehr niedriger Sandstreifen den Manzala-See vom Meer. Vor der Diba-Bucht liegen laut NGA Anker- und Fischereiverbotsflächen bis weit vor der Küste; das trübe Nilwasser zeigt eine wechselnde Ausdehnung. Ein küstennaher freier Ankerstreifen kann daraus nicht abgeleitet werden. [@src-nga-pub132-2020-stand2024, Abschn. 2.22, S. 41]\n\nDie Suez Canal Authority veröffentlicht für Tourist Yachts ein eigenes Rundschreiben Nr. 4/2024. Es behandelt besondere Transit- und Marinabedingungen; die Marina von Port Said dient damit einem geregelten Yachtverkehr am nördlichen Kanalende. Gebühren, Rabatte und Berechtigung sind unmittelbar vor dem Transit anhand des geltenden Rundschreibens zu prüfen. [@src-sca-yachts-2024]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-sca-yachts-2024",
+      "type": "webpage",
+      "title": "Circular No. 4/2024 – Tourist Yachts Transiting the Suez Canal",
+      "author": [
+        {
+          "literal": "Suez Canal Authority"
+        }
+      ],
+      "URL": "https://www.suezcanal.gov.eg/English/Navigation/NavigationCirculars/pages/navpc_9-10-2024.aspx",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    }
+  ],
+  "map": {
+    "bbox": [
+      29.95,
+      31.1,
+      32.55,
+      31.8
+    ],
+    "places": [
+      {
+        "label": "Abu Qir",
+        "lat": 31.333333333333332,
+        "lon": 30.066666666666666,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "2.12, S. 35"
+      },
+      {
+        "label": "Nelson Island",
+        "lat": 31.35,
+        "lon": 30.1,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "2.13, S. 37"
+      },
+      {
+        "label": "Rosetta-Mündung",
+        "lat": 31.5,
+        "lon": 30.333333333333332,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "2.17, S. 38"
+      },
+      {
+        "label": "Damietta",
+        "lat": 31.466666666666665,
+        "lon": 31.75,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "2.19, S. 39"
+      },
+      {
+        "label": "Port Said",
+        "lat": 31.266666666666666,
+        "lon": 32.3,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "2.23, S. 41"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Abu Qir",
+        "lat": 31.333333333333332,
+        "lon": 30.066666666666666,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Nelson Island",
+        "lat": 31.35,
+        "lon": 30.1,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Rosetta-Mündung",
+        "lat": 31.5,
+        "lon": 30.333333333333332,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Damietta",
+        "lat": 31.466666666666665,
+        "lon": 31.75,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Port Said",
+        "lat": 31.266666666666666,
+        "lon": 32.3,
+        "source": "src-nga-pub132-2020-stand2024"
+      }
+    ],
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+  },
+  "cover_back": "Das Nildelta liegt zwischen der Bucht von Abu Qir und Port Said als niedrige, von Flussmündungen, Lagunen und Sandnehrungen geprägte Küstenlandschaft. Rosetta und Damietta bilden unterschiedliche Zugänge zum Fluss, während moderne Seehäfen eigene Zufahrten besitzen.\n\nWandernde Barren und kräftige Brandung erschweren die Einfahrt in die Nilarmmündungen. Vor dem Delta liegen flache Bänke, Wracks und ausgedehnte Gasfelder. Trübes Flusswasser macht den Sedimenteinfluss sichtbar, bezeichnet aber weder eine verlässliche Fahrwassergrenze noch eine sichere Tiefe.\n\nPort Said verbindet das Mittelmeer mit dem Suezkanal. Hauptzugang, Bypass und Hafenbecken tragen unterschiedliche Verkehrsaufgaben; Wind und Querstrom beeinflussen ihre Nutzung. Der Yachttransit folgt eigenen Verfahren, die von den Reede- und Handelshafenangaben des übrigen Küstenabschnitts getrennt bleiben."
+}

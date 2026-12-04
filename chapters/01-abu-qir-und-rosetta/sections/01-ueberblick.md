@@ -1,28 +1,27 @@
 ---
 id: sec-01-01-ueberblick
 number: '1.1'
-title: Überblick
-status: planned
+title: Abu Qir und seine vorgelagerten Gefahren
+status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
-
-# 1.1 Überblick
+# 1.1 Abu Qir und seine vorgelagerten Gefahren
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Quellenbasierte Revierbeschreibung.
 
 ## Kurzbeschreibung
 
-Bucht von Abu Qir, Nilmündung bei Rosetta (Raschid), Untiefen und Fischfanggebiete.
+Abu Qir und seine vorgelagerten Gefahren nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020, Nutzerfassung berichtigt 06.04.2024; gedruckte Seiten 35–42; PDF-Seiten 45–52.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Die Bucht von Abu Qir reicht von Burg Fort bis zur Rosetta-Mündung. Ihre Ufer sind sehr niedrig und sandig. Im Südwesten liegen um Nelson Island zahlreiche Riffe, Felsen und unreiner Grund; die Mitte der Bucht nimmt ein Gasfeld mit Plattformen, Bohrköpfen und Leitungen ein. Die NGA nennt gefährliche Wracks nordnordöstlich und nordöstlich von Nelson Island sowie ein ausgedehntes Anker- und Fischereiverbotsgebiet vor der Ostküste der Bucht. [@src-nga-pub132-2020-stand2024, Abschn. 2.12–2.13, S. 35–37]

@@ -1,0 +1,1 @@
+SPECS={'revier-aegypten-und-levante-nildelta-und-port-said': ([29.95, 31.1, 32.55, 31.8], [('Abu Qir', 31.333333333333332, 30.066666666666666), ('Nelson Island', 31.35, 30.1), ('Rosetta-Mündung', 31.5, 30.333333333333332), ('Damietta', 31.466666666666665, 31.75), ('Port Said', 31.266666666666666, 32.3)])}

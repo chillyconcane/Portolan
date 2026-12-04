@@ -1,23 +1,12 @@
 # Kapitel 2 – Damietta
 
-## Kurzbeschreibung
-
-Hafen Damietta (Dumyat), Ansteuerung, Gasfelder vor der Küste.
-
-## Ziel des Kapitels
-
-Damietta so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `revision` |
+| 2.1 | Seehafen und Nilarm sind getrennte Zufahrten | `revision` |
+| 2.2 | Die veränderliche Flussmündung | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
