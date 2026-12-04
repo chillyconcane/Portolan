@@ -1,0 +1,55 @@
+{
+  "branch": "buch/test-golf-von-tarent",
+  "bbox": [
+    16.25,
+    38.95,
+    18.55,
+    40.75
+  ],
+  "place_matching_anchors": [
+    [
+      "Taranto",
+      40.47,
+      17.24
+    ],
+    [
+      "Gallipoli",
+      40.06,
+      17.99
+    ],
+    [
+      "Santa Maria di Leuca",
+      39.8,
+      18.35
+    ],
+    [
+      "Crotone",
+      39.08,
+      17.12
+    ],
+    [
+      "Cariati",
+      39.5,
+      16.96
+    ]
+  ],
+  "region_label_anchors": [
+    [
+      "Kalabrien",
+      16.55,
+      39.65
+    ],
+    [
+      "Salento",
+      18.18,
+      40.31
+    ],
+    [
+      "Golf von Tarent",
+      17.25,
+      40.08
+    ]
+  ],
+  "render_source": "chillyconcane/Portolan main:site/portolan-media/render.py mapdraw/save; adapted layout see render-study.py",
+  "png_sha256": "58e958253ebef20bc71371b2ab61be4b4b767b6c5c365647bcb0ec62de4799c5"
+}
