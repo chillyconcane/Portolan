@@ -1,0 +1,30 @@
+---
+id: sec-02-05-golf-von-tarent
+number: '2.5'
+title: Golf von Tarent
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 2.5 Golf von Tarent
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Bora mit ihren Schwerpunkten Otranto, Brindisi, Gargano und Ancona; Scirocco mit Regen, Dunst und Hochwasser; Nordost im Winter der Nordadria; Golf von Tarent; Böen aus Südwest; Nebel im Po-Delta und an der Romagnaküste.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Im Golf von Tarent herrschen im Winter Winde aus Nordost bis Südost, im Frühjahr überwiegt Nordost. Vor der Stadt Tarent wechseln von September bis März Nordwest und Nordost einander ab; der Nordost kann im Mare Piccolo, dem inneren Becken, See aufwerfen. Südwest erzeugt im Mare Grande kabbeligen Seegang und erhöht dort den Wasserstand. Im Frühjahr fallen kurze, kräftige Westböen über die Reede ein, die gegen Sonnenuntergang nachlassen. Südost bringt besonders im Mai und Juni Dunst und Regen.
+
+Selbst bei ruhigem Wetter draußen weht im Golf von Squillace an der kalabrischen Küste fast immer etwas Wind.
