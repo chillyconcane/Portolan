@@ -1,0 +1,1 @@
+SPECS={'revier-balearen-mallorca-ost-und-suedkueste-und-cabrera': ([2.8, 38.98, 3.6, 39.9], [('Cap de Capdepera', 39.71666666666667, 3.466666666666667), ('Portocolom', 39.416666666666664, 3.2666666666666666), ('Portopetro', 39.35, 3.216666666666667), ('Cap de ses Salines', 39.266666666666666, 3.05), ('Cabrera', 39.15, 2.9333333333333336)])}

@@ -1,0 +1,165 @@
+{
+  "branch": "buch/revier-balearen-mallorca-ost-und-suedkueste-und-cabrera",
+  "source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 4.15, 4.26–4.29, gedruckte S. 87, 90–91, PDF-S. 96, 99–100. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-cala-rajada-und-cap-de-capdepera",
+      "sections": [
+        {
+          "title": "Cap de Capdepera und die nordöstliche Küste",
+          "manuscript": "Die NGA bezeichnet Mallorcas östlichstes Kap als Cabo Pera. Es ist rötlich und felsig und trägt ein Leuchtfeuer. Nordwestlich liegt Cap des Freu, ein schmaler Ausläufer des von einem Turm gekrönten Atalaya de Son Jaumell. Die Küste zwischen Cap Farrutx und Capdepera ist hoch und durch Buchten gegliedert. Die Ortschaft Capdepera steht auf einem landeinwärts gelegenen Hügel und ist von See auffällig. Für Cala Rajada selbst liefert diese Fundstelle keine belastbare Beschreibung heutiger Liegeplätze; Hafenmaße und Gastbelegung bleiben offen. [@src-nga-pub131-2025, Abschn. 4.26, S. 90]"
+        },
+        {
+          "title": "Südlich bis Porto Cristo",
+          "manuscript": "Südlich des Kaps folgen das kahle, rötliche Cap Vermell und die niedrige Punta de n’Amer mit einem alten Kastell. Für die Bucht von Artà nennt die NGA bei Winden zwischen Südwest und Nordwest Ankermöglichkeiten für ortskundige Fahrzeuge. Porto Cristo liegt in einer eingeschnittenen Bucht und dient nach der Vorlage vorwiegend kleinen Fahrzeugen und Yachten. Diese knappe Nennung trägt keine heutigen Tiefen- oder Versorgungsangaben. [@src-nga-pub131-2025, Abschn. 4.26, S. 90]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-portocolom",
+      "sections": [
+        {
+          "title": "Einfahrt und Landmarken",
+          "manuscript": "Portocolom liegt zwischen Punta de la Bateria und Punta de la Farola. Die NGA verlangt für die Einfahrt Ortskenntnis. Punta de la Bateria trägt auffällige Häuser und Hotelbauten; auf Punta de la Farola stehen ein Turm und das Leuchtfeuer. Nordwestlich erhebt sich der deutlich höhere, kegelförmige Puig de Sant Salvador. Einsiedelei, Kapelle, Denkmal und Kreuz bilden seine beschriebenen Gipfelmerkmale. Die Quelle nennt eine große Marina innerhalb des Hafenraums, jedoch keine auf den heutigen Stand bestätigten Gastliegeplätze. [@src-nga-pub131-2025, Abschn. 4.26–4.27, S. 90–91]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-portopetro-und-cala-d-or",
+      "sections": [
+        {
+          "title": "Cala Llonga und Cala d’Or",
+          "manuscript": "Die NGA beschreibt Cala Llonga südwestlich Portocoloms als Bucht mit einem alten Fort an der südlichen Eingangsspitze. Beide Eingangsspitzen sind in der Vorlage befeuert. Innen liegen ein Pier und eine ausgedehnte Marina; für kleine ortskundige Fahrzeuge nennt die Quelle 7 bis 8 m zum Ankern. Die geografische Zuordnung ist aus der Kartenlage zu prüfen, da der Name Cala Llonga mehrfach vorkommt; gemeint ist hier der mallorquinische Küstenabschnitt bei Cala d’Or. [@src-nga-pub131-2025, Abschn. 4.27, S. 91]"
+        },
+        {
+          "title": "Portopetro",
+          "manuscript": "Portopetro ist ein sehr kleiner Naturhafen. Die NGA nennt eine 260 m breite Einfahrt mit 18 m in der Mitte und innen 5 bis 10 m. Für frei schwojende Fahrzeuge beschreibt sie nur Platz für ein oder zwei kleine Schiffe. Bei schlechtem Wetter gilt die enge Einfahrt in der Vorlage als gefährlich. Ein hoher, quadratischer Turm nahe der südwestlichen Eingangsspitze hebt sich durch seine Bauform von anderen Küstentürmen ab. Alle Maße sind der Stand Juli 2025 und keine Zusicherung freier Manövrierfläche. [@src-nga-pub131-2025, Abschn. 4.28, S. 91]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-die-suedkueste-bis-cap-de-ses-salines",
+      "sections": [
+        {
+          "title": "Cala Figuera und Cap de ses Salines",
+          "manuscript": "Cala Figuera bildet südwestlich Portopetros einen kleinen Fischereihafen. An der östlichen Eingangsspitze stehen nach der NGA ein Feuer und nahebei ein Turm. Die Kirche von Santanyí ist landeinwärts als Landmarke sichtbar. Bis Cap de ses Salines bleibt die Küste felsig und durch kleine Buchten gegliedert. Das Kap selbst ist niedrig und von einer flachen Bank gesäumt; hinter ihm steigt das Land sanft an. Die kleineren Durchfahrten zwischen Ufer und vorgelagerten Inselchen sind aus dieser Übersicht nicht als frei zu folgern. [@src-nga-pub131-2025, Abschn. 4.15, 4.28, S. 87, 91]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-cabrera",
+      "sections": [
+        {
+          "title": "Inselgruppe und äußerer Wasserraum",
+          "manuscript": "Cabrera liegt südwestlich Cap de ses Salines und ist mit seinen Nachbarinseln Teil des Nationalparks. Die Hauptinsel ist rau und hügelig. Punta Anciola bildet die Südwest-, Cap Llebeig die Nordwest- und Cap Ventós die Nordostspitze. Zahlreiche kleinere Inseln säumen den Archipel. Der Freu de Cabrera zwischen Mallorca und na Foradada wird in der NGA als frei von Gefahren beschrieben; zugleich warnt sie vor starken, mit dem Wind gerichteten Ost- oder Westströmen sowie vor unbeleuchteten Fischerbooten und Bojen. [@src-nga-pub131-2025, Abschn. 4.29, S. 91]"
+        },
+        {
+          "title": "Es Port und Genehmigungen",
+          "manuscript": "Die NGA beschreibt den Hafen von Cabrera zwischen Cap Llebeig und Punta Creueta und nennt geschützten Sand- und Seegrasgrund im östlichen Teil. Ihre Aussage zu pauschalen Navigationsverboten im Schutzgebiet wird durch die amtliche CAIB-Besucherinformation differenziert: Im Abrufstand 04.12.2026 verlangt die Behörde eine Navigationserlaubnis; gesperrt bleiben die Reservatzonen. Für Übernachtung beziehungsweise Bojennutzung bestehen eigene Genehmigungen. Die NGA-Ankertiefe ist daher keine Erlaubnis zum freien Ausbringen des Ankers. [@src-caib-cabrera-west]\n\nDer Hafen und die geschützten Inselgewässer sind nach den jeweils geltenden Zonenplänen und Genehmigungsbedingungen zu benutzen. Die alte Behördenbezeichnung ICONA in der NGA ist keine aktuelle Antragsadresse. [@src-nga-pub131-2025, Abschn. 4.29, S. 91]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-caib-cabrera-west",
+      "type": "webpage",
+      "title": "Parque Nacional Marítimo-terrestre del Archipiélago de Cabrera",
+      "author": [
+        {
+          "literal": "Govern de les Illes Balears"
+        }
+      ],
+      "URL": "https://www.caib.es/sites/espaisnaturalsprotegits/es/parque_nacional_maritimoterrestre_del_archipielago_de_cabrera",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    }
+  ],
+  "map": {
+    "bbox": [
+      2.8,
+      38.98,
+      3.6,
+      39.9
+    ],
+    "places": [
+      {
+        "label": "Cap de Capdepera",
+        "lat": 39.71666666666667,
+        "lon": 3.466666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "4.26, S. 90 / PDF 99"
+      },
+      {
+        "label": "Portocolom",
+        "lat": 39.416666666666664,
+        "lon": 3.2666666666666666,
+        "source": "src-nga-pub131-2025",
+        "locator": "4.26, S. 90 / PDF 99"
+      },
+      {
+        "label": "Portopetro",
+        "lat": 39.35,
+        "lon": 3.216666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "4.28, S. 91 / PDF 100"
+      },
+      {
+        "label": "Cap de ses Salines",
+        "lat": 39.266666666666666,
+        "lon": 3.05,
+        "source": "src-nga-pub131-2025",
+        "locator": "4.15, S. 87 / PDF 96"
+      },
+      {
+        "label": "Cabrera",
+        "lat": 39.15,
+        "lon": 2.9333333333333336,
+        "source": "src-nga-pub131-2025",
+        "locator": "4.29, S. 91 / PDF 100"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Cap de Capdepera",
+        "lon": 3.466666666666667,
+        "lat": 39.71666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Portocolom",
+        "lon": 3.2666666666666666,
+        "lat": 39.416666666666664,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Portopetro",
+        "lon": 3.216666666666667,
+        "lat": 39.35,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Cap de ses Salines",
+        "lon": 3.05,
+        "lat": 39.266666666666666,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Cabrera",
+        "lon": 2.9333333333333336,
+        "lat": 39.15,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+  },
+  "cover_back": "Die Ostküste Mallorcas führt von Capdepera über Portocolom und Portopetro zu den felsigen Buchten der Südküste. Jenseits des niedrigen Cap de ses Salines liegt Cabrera mit seinen hügeligen Hauptinseln, kleinen Felseilanden und dem tief eingeschnittenen Hafenraum im Nordwesten.\n\nHohe Kaps und auffällige Türme wechseln mit schmalen Naturhäfen und ausgebauten Marinas. Portopetros Eingang und begrenzter Innenraum unterscheiden sich deutlich von den offenen Küstenabschnitten. Vor Cabrera setzen sich Inselketten und felsige Bänke bis in den Wasserraum nach Mallorca fort.\n\nOrtskenntnis, Wetterlage und Schutzgebietszonierung gehören hier zusammen. Enge Einfahrten können bei schlechtem Wetter gefährlich werden; offene Buchten bieten nur richtungsabhängigen Schutz. Cabreras Gewässer unterliegen einem eigenen Genehmigungssystem, sodass natürlicher Hafenschutz und zulässige Nutzung getrennt zu beurteilen sind."
+}

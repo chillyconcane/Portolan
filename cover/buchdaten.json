@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-balearen-mallorca-ost-und-suedkueste-und-cabrera",
+  "source_commit": "6d6b4a08ccf17f9e9920e0c8fd3bd06d02f99672",
+  "title": "Mallorca – Ost- und Südküste und Cabrera",
+  "title_short": "Mallorca – Ost- und Südküste und Cabrera",
+  "subtitle": "Ost- und Südküste und Cabrera",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
