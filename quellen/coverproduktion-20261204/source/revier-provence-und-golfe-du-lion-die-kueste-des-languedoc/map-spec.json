@@ -1,0 +1,91 @@
+{
+  "bbox": [
+    2.95,
+    42.9,
+    4.3,
+    43.7
+  ],
+  "places": [
+    {
+      "label": "Port-la-Nouvelle",
+      "lat": 43.016666666666666,
+      "lon": 3.066666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.7, S. 156 / PDF 165"
+    },
+    {
+      "label": "Rocher Saint-Pierre",
+      "lat": 43.18333333333333,
+      "lon": 3.183333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.8, S. 158 / PDF 167"
+    },
+    {
+      "label": "Cap d’Agde",
+      "lat": 43.266666666666666,
+      "lon": 3.5166666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.9, S. 158 / PDF 167"
+    },
+    {
+      "label": "Sète",
+      "lat": 43.4,
+      "lon": 3.7,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.10, S. 158 / PDF 167"
+    },
+    {
+      "label": "Palavas",
+      "lat": 43.53333333333333,
+      "lon": 3.9333333333333336,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.11, S. 162 / PDF 171"
+    },
+    {
+      "label": "Espiguette",
+      "lat": 43.483333333333334,
+      "lon": 4.133333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.13, S. 162 / PDF 171"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Port-la-Nouvelle",
+      "lon": 3.066666666666667,
+      "lat": 43.016666666666666,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Rocher Saint-Pierre",
+      "lon": 3.183333333333333,
+      "lat": 43.18333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Cap d’Agde",
+      "lon": 3.5166666666666666,
+      "lat": 43.266666666666666,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Sète",
+      "lon": 3.7,
+      "lat": 43.4,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Palavas",
+      "lon": 3.9333333333333336,
+      "lat": 43.53333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Espiguette",
+      "lon": 4.133333333333334,
+      "lat": 43.483333333333334,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+}
