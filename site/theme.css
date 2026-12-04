@@ -19,21 +19,73 @@ main{padding:0 1.5rem}.eyebrow{font:500 .8rem/1.5 var(--font-ui);text-transform:
 .filter{font:1rem var(--font-ui);margin:1rem 0}.filter button{border-radius:2px;padding:.5rem .85rem;font-size:.9rem}.shelf{grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:0 2rem}.shelf a{background:transparent;border:0;border-top:1px solid var(--line);padding:1.3rem 0;gap:.45rem}.shelf a:hover{color:var(--accent)}.shelf strong{font:400 1.5rem/1.2 var(--font-head)}.shelf small{font:.8rem/1.5 var(--font-ui);color:var(--muted)}.band-type{font:.75rem var(--font-ui);color:var(--contrast);text-transform:uppercase;letter-spacing:.1em}
 .editorial{display:grid;grid-template-columns:1fr 1.5fr;gap:4rem}.editorial p{max-width:var(--measure)}.notice{border-left:3px solid var(--contrast);background:var(--soft);padding:1rem 1.4rem;font-size:.95rem}.swatches{display:flex;gap:1rem;flex-wrap:wrap}.swatch{flex:1;min-width:9rem;font:.85rem/1.6 var(--font-ui)}.swatch i{display:block;height:4rem;margin-bottom:.6rem;background:var(--sample);border:1px solid var(--line)}.foot{max-width:76rem;padding:1.4rem 1.5rem;font-size:.8rem}.reading article{max-width:39rem}
 @media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:3rem;gap:1rem}.hero figure{margin:0 -1rem}.editorial{grid-template-columns:1fr;gap:1rem}.top nav a{margin:0 1rem 0 0}.chapter{padding:2rem 0}.hero h1{font-size:3.8rem}}
-/* Native GhostWriter-Seiten: Bibliothek, Reihen, Buch und Lesen. Variante A: Ultramarin und Leinen. */
-:root{--card:#eef1f9;--stripbg:#e1e6f3;--volborder:1px solid #c3cae2;--card-border:1px solid var(--line)}
-header.hero{display:block;max-width:none;padding:4rem 0 2rem}header.hero h1{font-size:clamp(3rem,7vw,5.6rem);font-style:italic;margin:0 0 .6rem}header.hero .lead{max-width:36rem;font-size:1.2rem}
-main>section>h2{border-top:1px solid var(--line);padding-top:1.6rem}
-.shelf-series{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,24rem),1fr));gap:1.5rem;margin:2rem 0}
-.series-tile details{background:var(--card);border-radius:var(--radius);box-shadow:none}
-.series-tile summary{cursor:pointer;display:flex;align-items:stretch;list-style:none}
-.series-tile summary::after{content:'+';font:1.6rem var(--font-ui);margin-left:auto;padding:0 1.2rem;align-self:center;color:var(--contrast)}.series-tile details[open] summary::after{content:'\2212'}
-.strip{background:var(--stripbg);flex:0 0 40%;padding:1.2rem 1rem 1.2rem 1.4rem;min-height:9rem}
-.strip .vol{width:24%;max-width:4.6rem;margin-left:-14px;border:var(--volborder);box-shadow:none}.strip .vol:first-child{margin-left:0}
-.label strong{font:400 1.7rem/1.2 var(--font-head)}
-.badge{align-self:flex-start;border:1px solid var(--contrast);border-radius:999px;padding:0 .6rem;font:.75rem/1.6 var(--font-ui);color:var(--contrast)}.open,.more{font:.8rem/1.5 var(--font-ui);color:var(--accent)}
-.series-card{padding:.4rem 1.4rem 1.4rem}.series-card h3{margin-top:0}
-.volumes li{flex:0 0 10rem}.volumes img{border:var(--volborder)}.volumes strong{font:400 1.05rem/1.3 var(--font-head)}
+/* Marineatelier, bestätigt am 4.12.2026. Nur der Instanz-Skin; keine neuen Funktionen. */
+:root{--card:#eef2fb;--stripbg:#dce5f8;--volborder:1px solid #c3cae2;--card-border:1px solid var(--line)}
+.top{max-width:76rem;margin:0 auto;padding:1.2rem 1.5rem;border:0}
+.brand{gap:.65rem;color:var(--accent)}
+.brand img{width:2.2rem;height:2.2rem;object-fit:contain;flex:none;mix-blend-mode:multiply}
+main{padding:0 1.5rem}
+/* Der vorhandene Bibliothekskopf erhält das vorhandene Logo als dekoratives Motiv. */
+header.hero{display:block;position:relative;isolation:isolate;overflow:hidden;max-width:none;margin:0 0 2rem;padding:4.2rem 39% 3.2rem 2.5rem;min-height:20rem;border:1px solid #d0daef;background:#e8edf9}
+header.hero::before{content:'REVIERFÜHRER MITTELMEER';display:block;margin-bottom:1.3rem;font:500 .75rem/1.5 var(--font-ui);letter-spacing:.15em;color:var(--contrast)}
+header.hero::after{content:'';position:absolute;z-index:-1;right:6%;top:50%;transform:translateY(-50%);width:25%;max-width:14rem;aspect-ratio:1;border-radius:50%;background:url('logo.png') center/contain no-repeat;mix-blend-mode:multiply}
+header.hero h1{font:italic 400 clamp(3rem,7vw,5.3rem)/1.05 var(--font-head);letter-spacing:-.04em;color:var(--accent);margin:0 0 1.1rem;overflow-wrap:anywhere}
+header.hero .lead{max-width:25rem;margin:0;font:400 1.3rem/1.5 var(--font-body);color:var(--muted)}
+/* Nur die Regal-Überschrift der Startseite ausblenden; Filter und Bücher bleiben. */
+main>header.hero+section>h2{display:none}
+.shelf-series{list-style:none;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:.8rem;margin:0 0 2rem}
+.shelf-series>li{min-width:0}
+.series-tile details{position:relative;border:0;border-radius:.7rem;box-shadow:none;background:var(--card);overflow:hidden}
+.series-tile details::before{content:'';position:absolute;left:0;top:1.4rem;width:4px;height:2rem;background:var(--contrast);border-radius:0 3px 3px 0}
+.series-tile summary{cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) minmax(12rem,24rem) 2.5rem;gap:1.3rem;align-items:center;padding:1.4rem;min-height:12rem;list-style:none}
+.series-tile summary:hover{background:#e8eefb}
+.series-tile summary::after{content:'›';display:flex;align-items:center;justify-content:center;grid-column:3;grid-row:1;width:2.5rem;height:2.5rem;margin:0;padding:0;border-radius:50%;background:var(--accent);color:var(--on-accent);font:400 1.8rem/1 var(--font-ui)}
+.series-tile details[open] summary::after{transform:rotate(90deg)}
+.series-tile .label{grid-column:1;grid-row:1;gap:.8rem;min-width:0;padding:0}
+.series-tile .label strong{order:-1;font:500 clamp(1.6rem,3.3vw,2.4rem)/1.1 var(--font-ui);letter-spacing:-.04em;color:var(--accent);overflow-wrap:anywhere}
+.series-tile .badge{align-self:flex-start;border:0;border-radius:.35rem;padding:.25rem .6rem;background:#fff;color:var(--muted);font:400 .8rem/1.5 var(--font-ui)}
+.series-tile .open{display:none}
+.series-tile .strip{grid-column:2;grid-row:1;position:relative;isolation:isolate;display:flex;justify-content:center;align-items:center;min-width:0;min-height:9rem;padding:.5rem .3rem;background:transparent;overflow:visible}
+.series-tile .strip::before{content:'';position:absolute;z-index:-1;width:80%;max-width:19rem;height:75%;border-radius:5rem 1rem 5rem 1rem;transform:rotate(-9deg);background:var(--stripbg)}
+.strip .vol{flex:0 1 5.7rem;width:25%;max-width:5.7rem;min-width:0;aspect-ratio:2/3;margin-left:-.8rem;border:var(--volborder);border-radius:0;box-shadow:none;transform:rotate(-7deg);background:var(--bg)}
+.strip .vol:first-child{margin-left:0}
+.strip .vol:nth-child(even){transform:translateY(.4rem) rotate(7deg)}
+.strip .more{flex:none;margin-left:.8rem;color:var(--accent);font:500 .85rem/1.4 var(--font-ui)}
+.series-card{padding:0 1.4rem 1.4rem;border-top:0;font:400 1rem/1.65 var(--font-ui)}
+.series-card h3{margin:0;font:500 1.4rem/1.3 var(--font-ui);color:var(--accent)}
+.series-card .start{font-weight:500}
+.volumes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1rem;margin:1rem 0 0;padding:0;overflow:visible}
+.volumes li{min-width:0;padding:1rem;background:#fff;border-radius:.5rem}
+.volumes a{display:grid;grid-template-columns:4rem minmax(0,1fr);column-gap:1rem;align-content:center}
+.volumes img,.volumes .initial{grid-column:1;grid-row:1/4;align-self:center;width:4rem;border:var(--volborder);border-radius:0}
+.volumes strong{grid-column:2;font:500 1rem/1.4 var(--font-ui);overflow-wrap:anywhere}
+.volumes .muted{grid-column:2;font-size:.8rem}
 .initial{font-family:var(--font-head);font-style:italic;font-weight:400}
 .book{padding-top:2rem}.book h1,.reading h1{font-size:clamp(2rem,4vw,3.8rem)}.reading{padding-top:2rem}.reading article img{max-width:100%;height:auto}.top nav a[aria-current]{text-decoration:underline}
-/* Eigenes Logo über den vorgesehenen Logo-Slot; feste Proportionen verhindern Verzerrung. */
-.brand img{width:2.1rem;height:2.1rem;object-fit:contain;flex:none}.brand{gap:.65rem}
+@media(max-width:700px){
+ .top{padding:1rem}.brand{font-size:1.4rem}.top nav a{margin:0 0 0 1rem}
+ main{padding:0 1rem}
+ header.hero{padding:2.5rem 37% 2.5rem 1.4rem;min-height:16rem}
+ header.hero::before{font-size:.65rem;letter-spacing:.08em}
+ header.hero::after{right:3%;width:30%}
+ header.hero h1{font-size:clamp(2.6rem,9vw,4rem)}
+ header.hero .lead{font-size:1.1rem}
+ .series-tile summary{grid-template-columns:minmax(0,1fr) minmax(8rem,12rem) 2rem;gap:.7rem;padding:1.1rem;min-height:10rem}
+ .series-tile .label strong{font-size:clamp(1.4rem,4vw,2rem)}
+ .series-tile summary::after{width:2rem;height:2rem;font-size:1.5rem}
+ .strip .vol{flex-basis:3.7rem;max-width:3.7rem;margin-left:-.6rem}
+ .series-tile .strip{min-height:7rem}
+ .series-card{padding:0 1.1rem 1.1rem}
+}
+@media(max-width:480px){
+ header.hero{padding:2rem 1.3rem;min-height:0}
+ header.hero::after{right:1rem;top:1.5rem;transform:none;width:4.8rem}
+ header.hero::before{max-width:12rem;padding-right:2rem}
+ header.hero h1{padding-right:3rem}
+ header.hero .lead{max-width:16rem}
+ .series-tile summary{grid-template-columns:minmax(0,1fr) 2.5rem;gap:1rem;min-height:0;padding:1.2rem}
+ .series-tile .label strong{font-size:1.8rem}
+ .series-tile summary::after{grid-column:2;width:2.5rem;height:2.5rem}
+ .series-tile .strip{grid-column:1/-1;grid-row:2;min-height:8rem;padding:.5rem}
+ .strip .vol{flex-basis:4.4rem;max-width:4.4rem}
+}
