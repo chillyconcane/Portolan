@@ -459,6 +459,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T16:38:56Z",
       "last_commit": "Buch fürs Web freigeschaltet (public.show: true)",
       "editions": [],
@@ -639,6 +646,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T16:39:09Z",
       "last_commit": "Buch fürs Web freigeschaltet (public.show: true)",
       "editions": [],
@@ -909,6 +923,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T16:39:22Z",
       "last_commit": "Buch fürs Web freigeschaltet (public.show: true)",
       "editions": [],
@@ -1059,6 +1080,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T16:39:32Z",
       "last_commit": "Buch fürs Web freigeschaltet (public.show: true)",
       "editions": [],
@@ -1149,6 +1177,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T16:39:42Z",
       "last_commit": "Buch fürs Web freigeschaltet (public.show: true)",
       "editions": [],
@@ -1539,6 +1574,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T16:40:00Z",
       "last_commit": "Buch fürs Web freigeschaltet (public.show: true)",
       "editions": [],
@@ -1659,6 +1701,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T16:40:14Z",
       "last_commit": "Buch fürs Web freigeschaltet (public.show: true)",
       "editions": [],
@@ -1809,6 +1858,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T16:40:30Z",
       "last_commit": "Buch fürs Web freigeschaltet (public.show: true)",
       "editions": [],
@@ -1839,6 +1895,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T16:40:32Z",
       "last_commit": "Buch fürs Web freigeschaltet (public.show: true)",
       "editions": [],
@@ -2079,6 +2142,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T16:40:43Z",
       "last_commit": "Buch fürs Web freigeschaltet (public.show: true)",
       "editions": [],
@@ -2439,6 +2509,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T16:41:04Z",
       "last_commit": "Buch fürs Web freigeschaltet (public.show: true)",
       "editions": [],
@@ -2589,6 +2666,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T16:41:17Z",
       "last_commit": "Buch fürs Web freigeschaltet (public.show: true)",
       "editions": [],
@@ -2829,6 +2913,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T16:41:30Z",
       "last_commit": "Buch fürs Web freigeschaltet (public.show: true)",
       "editions": [],
@@ -2979,6 +3070,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T16:41:48Z",
       "last_commit": "Buch fürs Web freigeschaltet (public.show: true)",
       "editions": [],
@@ -3429,6 +3527,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T16:42:07Z",
       "last_commit": "Buch fürs Web freigeschaltet (public.show: true)",
       "editions": [],
@@ -3459,6 +3564,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T16:42:21Z",
       "last_commit": "Buch fürs Web freigeschaltet (public.show: true)",
       "editions": [],
@@ -3789,6 +3901,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T16:42:43Z",
       "last_commit": "Buch fürs Web freigeschaltet (public.show: true)",
       "editions": [],
@@ -3909,6 +4028,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T16:42:45Z",
       "last_commit": "Buch fürs Web freigeschaltet (public.show: true)",
       "editions": [],
@@ -4149,6 +4275,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T16:42:59Z",
       "last_commit": "Buch fürs Web freigeschaltet (public.show: true)",
       "editions": [],
@@ -4389,6 +4522,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T16:43:12Z",
       "last_commit": "Buch fürs Web freigeschaltet (public.show: true)",
       "editions": [],
@@ -4419,6 +4559,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T16:43:14Z",
       "last_commit": "Buch fürs Web freigeschaltet (public.show: true)",
       "editions": [],
@@ -4449,6 +4596,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T15:23:36Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -4479,6 +4633,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T16:23:31+01:00",
       "last_commit": "Merge pull request #361 from chillyconcane/ghostwriter/buch/test-apulien-abschnitte-abschliessen",
       "editions": [],
@@ -4509,6 +4670,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T15:24:14Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -4569,6 +4737,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T15:23:44Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -4599,6 +4774,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T16:23:45+01:00",
       "last_commit": "Merge pull request #363 from chillyconcane/ghostwriter/buch/test-golf-von-venedig-abschnitte-abschliessen",
       "editions": [],
@@ -4629,6 +4811,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T15:24:12Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -4659,6 +4848,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T16:26:29+01:00",
       "last_commit": "Merge pull request #364 from chillyconcane/ghostwriter/buch/test-mitteldalmatien-gebietsskizze-ausseninseln",
       "editions": [],
@@ -4689,6 +4885,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T15:23:49Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -4719,6 +4922,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T16:26:54+01:00",
       "last_commit": "Merge pull request #365 from chillyconcane/ghostwriter/buch/test-sueddalmatien-gebietsskizze-ausseninseln",
       "editions": [],
@@ -4749,6 +4959,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T16:23:38+01:00",
       "last_commit": "Merge pull request #362 from chillyconcane/ghostwriter/buch/test-vom-gargano-bis-zum-po-delta-abschnitte-abschliessen",
       "editions": [],
