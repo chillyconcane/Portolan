@@ -1,0 +1,15 @@
+id: ser-revier-sizilien-und-malta
+title: Sizilien und Malta
+kind: standalone
+description: Zusätzliche Revierbände aus den Kapiteln von Sizilien und Malta. Originalband
+  buch/sizilien-und-malta bleibt unverändert.
+volumes:
+- buch/revier-sizilien-und-malta-grundlagen
+- buch/revier-sizilien-und-malta-strasse-von-messina-und-nordostkueste
+- buch/revier-sizilien-und-malta-liparische-inseln
+- buch/revier-sizilien-und-malta-nordkueste-cefalu-bis-palermo
+- buch/revier-sizilien-und-malta-trapani-und-die-aegadischen-inseln
+- buch/revier-sizilien-und-malta-suedkueste-mazara-del-vallo-bis-capo-passero
+- buch/revier-sizilien-und-malta-ostkueste-siracusa-bis-taormina
+- buch/revier-sizilien-und-malta-pantelleria-und-die-pelagischen-inseln
+- buch/revier-sizilien-und-malta-malta
