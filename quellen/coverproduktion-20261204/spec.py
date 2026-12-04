@@ -1,0 +1,1 @@
+SPECS={'revier-suedaegaeis-grundlagen': ((22.9, 34.6, 30.0, 37.95), [('Ermoupoli', 37.44, 24.94), ('Thira', 36.42, 25.43), ('Rhodes', 36.44, 28.22), ('Heraklion', 35.34, 25.13), ('Chania', 35.51, 24.02)])}

@@ -1,0 +1,17 @@
+id: ref-img-cover-suedaegaeis-reviergrundlagen-portolan-2026
+file: ref-img-cover-suedaegaeis-reviergrundlagen-portolan-2026.png
+caption: Cover Südägäis – Reviergrundlagen – Portolan 20261204
+description: Vollständiger Gestaltungsentwurf mit Vorderseite, Rücken und Rückseite im Ordner cover/. Noch nicht als Buchbild freigegeben.
+purpose: Cover dieses Bands; vollständige bearbeitbare Umschlagdateien unter cover/.
+roles:
+- book_image
+status: approved
+origin: own
+license: Portolan-Gestaltung mit DejaVu-Schriften und bestätigtem Logo. Kartendaten © OpenStreetMap-Mitwirkende, ODbL 1.0; genaue Quellen und Stand im Quellenordner.
+consent: ''
+created_at: '2026-12-04T20:40:20+00:00'
+links:
+- kind: project
+  id: buch/revier-suedaegaeis-grundlagen
+width_px: 1080
+height_px: 1620

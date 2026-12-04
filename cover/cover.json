@@ -1,0 +1,19 @@
+{
+  "book_branch": "buch/revier-suedaegaeis-grundlagen",
+  "source_commit": "bc6b622ca50e29247674c7fd02aa9d8ba76bbf48",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "reference_image_id": "ref-img-cover-suedaegaeis-reviergrundlagen-portolan-2026",
+  "status": "image_approved",
+  "image_approved": true,
+  "print_ready": false,
+  "spine_width": "illustrative_only",
+  "approval": {
+    "by": "chillyconcane",
+    "basis": "verified_repository_owner",
+    "source": "Ausdrückliche Bildfreigabe im Chat",
+    "commit": "203f80607d7983ff5391a35f02965a98f75832b0"
+  }
+}
