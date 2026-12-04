@@ -1,23 +1,13 @@
 # Kapitel 1 – Der Lefkas-Kanal und Lefkas-Stadt
 
-## Kurzbeschreibung
-
-Drehbrücke, Kanalfahrwasser, Stadthafen und Marina.
-
-## Ziel des Kapitels
-
-Der Lefkas-Kanal und Lefkas-Stadt so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
+| 1.1 | Kanalverlauf und Quellenstand | `revision` |
+| 1.2 | Wind, Strom und Brücke | `revision` |
+| 1.3 | Warten vor den Einfahrten | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

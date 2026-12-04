@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-ionisches-meer-lefkas-und-das-binnenmeer",
+  "source_commit": "0bcddc103488a8be8d9f14c31abd870fd34dc708",
+  "title": "Lefkas und das Binnenmeer",
+  "title_short": "Lefkas und das Binnenmeer",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

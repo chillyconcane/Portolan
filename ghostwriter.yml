@@ -85,40 +85,58 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Kanalverlauf und Quellenstand
       path: chapters/01-der-lefkas-kanal-und-lefkas-stadt/sections/01-ueberblick.md
+    - id: sec-01-02-wind-strom-und-bruecke
+      title: Wind, Strom und Brücke
+      path: chapters/01-der-lefkas-kanal-und-lefkas-stadt/sections/02-wind-strom-und-bruecke.md
+    - id: sec-01-03-warten-vor-den-einfahrten
+      title: Warten vor den Einfahrten
+      path: chapters/01-der-lefkas-kanal-und-lefkas-stadt/sections/03-warten-vor-den-einfahrten.md
   - id: ch-02-nidri-vlycho-und-syvota
     title: Nidri, Vlycho und Syvota
     path: chapters/02-nidri-vlycho-und-syvota
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Vlycho und die Inselpassagen
       path: chapters/02-nidri-vlycho-und-syvota/sections/01-ueberblick.md
+    - id: sec-02-02-nidri-und-syvota-grenzen-der-quelle
+      title: 'Nidri und Syvota: Grenzen der Quelle'
+      path: chapters/02-nidri-vlycho-und-syvota/sections/02-nidri-und-syvota-grenzen-der-quelle.md
   - id: ch-03-meganisi
     title: Meganisi
     path: chapters/03-meganisi
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Inselform und Buchten
       path: chapters/03-meganisi/sections/01-ueberblick.md
+    - id: sec-03-02-thilia-und-quellenwiderspruch
+      title: Thilia und Quellenwiderspruch
+      path: chapters/03-meganisi/sections/02-thilia-und-quellenwiderspruch.md
   - id: ch-04-kalamos-und-kastos
     title: Kalamos und Kastos
     path: chapters/04-kalamos-und-kastos
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Kalamos und Kastos
       path: chapters/04-kalamos-und-kastos/sections/01-ueberblick.md
+    - id: sec-04-02-formikoula-und-kabel
+      title: Formikoula und Kabel
+      path: chapters/04-kalamos-und-kastos/sections/02-formikoula-und-kabel.md
   - id: ch-05-festlandkueste-und-echinaden
     title: Festlandküste und Echinaden
     path: chapters/05-festlandkueste-und-echinaden
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Acheloos-Mündung und Echinaden
       path: chapters/05-festlandkueste-und-echinaden/sections/01-ueberblick.md
+    - id: sec-05-02-astakos-mytikas-und-palairos
+      title: Astakos, Mytikas und Palairos
+      path: chapters/05-festlandkueste-und-echinaden/sections/02-astakos-mytikas-und-palairos.md
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
@@ -143,3 +161,7 @@ sources:
     title: Für die Recherche verwendete Quellen
 public:
   show: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

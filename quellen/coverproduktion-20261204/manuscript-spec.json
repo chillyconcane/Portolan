@@ -1,0 +1,146 @@
+{
+  "branch": "buch/revier-ionisches-meer-lefkas-und-das-binnenmeer",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.8.8–8.15; gedruckte S.135–137, PDF-S.136–138. Meganisi-Koordinate in8.9 nicht übernommen.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-der-lefkas-kanal-und-lefkas-stadt",
+      "sections": [
+        {
+          "title": "Kanalverlauf und Quellenstand",
+          "manuscript": "Der Lefkas-Kanal trennt das nordöstliche Inselende vom Festland und verkürzt den Weg zwischen der westlichen Peloponnes und Preveza. Die NGA beschreibt rund 3,5 sm Länge, annähernd 30 m Breite und 4,3 m geringste Tiefe; daneben steht eine Meldung von 4,9 m. Diese voneinander abweichenden Werte bleiben als Quellenangaben nebeneinander stehen. Die Nordeinfahrt ist ausdrücklich versandungsgefährdet. Die Quelle beschränkt die damalige Passage auf Fahrzeuge bis 4 m Tiefgang bei Tageslicht. Daraus folgt keine heutige Tiefgangszulassung. [@src-nga-pub132-2020-stand2024, Abschn. 8.15, S. 137]"
+        },
+        {
+          "title": "Wind, Strom und Brücke",
+          "manuscript": "Nordwind senkt den Wasserstand im Kanal laut NGA um etwa 0,3 m, Südwind hebt ihn in ähnlicher Größenordnung. Auch der Strom reagiert auf den Wind; häufig setzt er mit 1–2,5 kn südwärts. An der Nordeinfahrt quert eine schwimmende Drehbrücke mit einer beschriebenen Hauptöffnung von 30 m. Freileitungen sind mit 40 m Durchfahrtshöhe angegeben. Öffnungszeiten, Freigaben und der tatsächliche freie Luftraum benötigen eine aktuelle amtliche Bestätigung. Lefkas-Stadt und ihr Kleinfahrzeughafen liegen westlich des Kanals. [@src-nga-pub132-2020-stand2024, Abschn. 8.15, S. 137]"
+        },
+        {
+          "title": "Warten vor den Einfahrten",
+          "manuscript": "Die Außenreede nordöstlich der Zitadelle besitzt im Quellenstand etwa 10 m, weiter draußen 16–18 m; bei Nord- und Nordwestwind entsteht dort schwere See. Vor der Südeinfahrt nennt die NGA westlich des Fahrwassers 12 m Schlick und Bewuchs. Ankern im eigentlichen Kanalfahrwasser ist untersagt. In der südlichen Anfahrt liegen das Kap Kefali, das Riff Miaouli mit 2,7 m und die kleine Insel Volios; die tiefere Bucht Drepanou verflacht zum Kanalkopf auf etwa 8 m. [@src-nga-pub132-2020-stand2024, Abschn. 8.14–8.15, S. 137]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-nidri-vlycho-und-syvota",
+      "sections": [
+        {
+          "title": "Vlycho und die Inselpassagen",
+          "manuscript": "Die Bucht Vlycho liegt hinter einem engen, von Norden kommenden Zugang, für den die NGA 7,3 m geringste Tiefe nennt. Hohe Ufer umschließen den inneren Raum; der Ort Vlycho liegt an der Westseite. Als ältere Ankerstelle beschreibt die Vorlage den mittleren Buchtraum auf 7 m Schlick. Die Inseln Madouri und Sparti liegen in der Anfahrt. Bei Skorpios, Skorpidi und Sokava verzweigt sich die Passage; von Sokava zieht unreiner Grund nach Nordnordwesten. [@src-nga-pub132-2020-stand2024, Abschn. 8.10, S. 135–136]"
+        },
+        {
+          "title": "Nidri und Syvota: Grenzen der Quelle",
+          "manuscript": "Die NGA beschreibt die Gewässer vor Nidri über die Inselpassagen und Vlycho, arbeitet jedoch keine einzelnen heutigen Nidri-Liegeplätze aus. Für Syvota an der Südostseite Lefkas liegt im gelesenen Abschnitt ebenfalls keine selbständige Hafenbeschreibung vor. Ersatzweise lässt sich daraus keine aktuelle Marinaausstattung ableiten. Im weiteren Südküstenraum beschreibt die Vorlage Vasiliki mit gutem Schutz, 22–28 m auf Sand am Buchtenkopf und 18 m westlich des Dorfs. Die örtliche Wind- und Dünungslage bleibt dabei entscheidend. [@src-nga-pub132-2020-stand2024, Abschn. 8.9–8.10, S. 135–136]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-meganisi",
+      "sections": [
+        {
+          "title": "Inselform und Buchten",
+          "manuscript": "Meganisi ist durch eine schmale, tiefe Durchfahrt von Lefkas getrennt. Im Südwesten zieht eine lange schmale Halbinsel bis zum Kap Kefali. Die von ihr eingefasste große Einbuchtung ist tief und von hohen Kliffs begleitet. Im Norden gliedern mehrere Einschnitte die Küste; die NGA nennt Spilia und Vathi als Schutzräume für kleine Fahrzeuge mit Ortskenntnis. Eine pauschale Aussage über freie Plätze oder Kaiausstattung enthält sie nicht. [@src-nga-pub132-2020-stand2024, Abschn. 8.9–8.10, S. 135]"
+        },
+        {
+          "title": "Thilia und Quellenwiderspruch",
+          "manuscript": "Westlich von Meganisis Nordwestteil liegt Thilia. Die NGA nennt für den dazwischenliegenden Ankerraum 18–22 m auf Sand. In der umgebenden Meerenge liegen Unterseekabel mit Ankerverbot in ihrer Nähe. Die in Abschn.8.9 gedruckte Inselposition 38°04′N, 20°47′E widerspricht dem beschriebenen räumlichen Zusammenhang und der in Abschn.8.10 angegebenen Meerenge bei 38°38′N, 20°44′E. Sie wird deshalb weder als gesicherte Position noch für die Gebietsskizze verwendet. [@src-nga-pub132-2020-stand2024, Abschn. 8.9–8.10, S. 135–136]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-kalamos-und-kastos",
+      "sections": [
+        {
+          "title": "Kalamos und Kastos",
+          "manuscript": "Kalamos ist eine bergige Insel mit auffälligem, oben flachem Gipfel. Der Ort liegt an der Südostseite hinter einem abgewinkelten Wellenbrecher. Nordöstlich davon beschreibt die NGA in etwa 0,2 sm Küstenabstand einen Ankerplatz auf 14–16 m. Kastos liegt südlich jenseits einer tiefen Durchfahrt; die schmale Insel besitzt kleine Häfen an Ost- und Westseite. Im Quellenstand ist südwestlich bei 38°32,3′N, 20°53,5′E ein überspülter Felsen gemeldet. [@src-nga-pub132-2020-stand2024, Abschn. 8.13, S. 136]"
+        },
+        {
+          "title": "Formikoula und Kabel",
+          "manuscript": "Südwestlich von Kalamos liegt die niedrige, oben flache Insel Formikoula. Aus dem Wasser ragende Felsen säumen sie; ein flaches Untiefenfeld reicht bis etwa 0,8 sm nordnordwestlich und nordwestlich davon. In der direkten Anfahrt aus dem Golf von Patras bilden Insel und Untiefen ein wichtiges Hindernis. Kabel verlaufen zwischen Festland und Kalamos sowie zwischen Kalamos und Kastos; in deren Nähe ist Ankern nach der NGA ausgeschlossen. [@src-nga-pub132-2020-stand2024, Abschn. 8.13, S. 136–137]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-festlandkueste-und-echinaden",
+      "sections": [
+        {
+          "title": "Acheloos-Mündung und Echinaden",
+          "manuscript": "An der Acheloos-Mündung liegt eine Barre mit nur 0,6 m im Quellenstand, die bei Südwestwind bricht. Fast überspülte Sandbänke begrenzen die schmalen Flussarme. Die Echinaden liegen westlich und nordwestlich dieses Schwemmlandufers. Vromonas bildet den äußeren, oben flachen Inselkörper der südlichen Gruppe, Makri besitzt einen auffälligen Kegelgipfel. Die NGA beschreibt die dazwischenliegenden Hauptpassagen als tief. In der nördlichen Dhragonera-Gruppe gibt es dagegen zahlreiche Inseln und Überwasserfelsen. [@src-nga-pub132-2020-stand2024, Abschn. 8.11–8.12, S. 136]"
+        },
+        {
+          "title": "Astakos, Mytikas und Palairos",
+          "manuscript": "Astakos liegt vor steil ansteigendem Hinterland am Nordwestkopf seiner Bucht. Die NGA nennt dort 22–24 m Schlick südöstlich des Fährpiers; Platygyali südlich davon ist ein geschützter Industriehafen mit gesonderten Anlagen. Nördlich liegen Vourkos und Mytikas mit beschriebenen Ankerstellen auf Sand. Das Kap Kamilafka besitzt unregelmäßige Tiefen und verlangt Abstand. Palairos liegt weiter nordwestlich vor einer offenen Bucht; am Kopf nennt die Vorlage 18 m Schlick. Alle Tiefen bezeichnen den Stand der alten Quelle. [@src-nga-pub132-2020-stand2024, Abschn. 8.12–8.14, S. 136–137]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-hnhs-ntm-20261204",
+      "type": "webpage",
+      "title": "Notices to Mariners",
+      "author": [
+        {
+          "literal": "Hellenic Navy Hydrographic Service"
+        }
+      ],
+      "URL": "https://hnhs.gr/en/online-services/notices-to-mariners/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "map": {
+    "bbox": [
+      20.45,
+      38.2,
+      21.2,
+      38.92
+    ],
+    "places": [
+      {
+        "label": "Lefkas-Kanal",
+        "lat": 38.81666666666667,
+        "lon": 20.733333333333334,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "8.15, S.137"
+      },
+      {
+        "label": "Stenon Meganisiou",
+        "lat": 38.63333333333333,
+        "lon": 20.733333333333334,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "8.10, S.135"
+      },
+      {
+        "label": "Kalamos",
+        "lat": 38.63333333333333,
+        "lon": 20.916666666666668,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "8.13, S.136"
+      },
+      {
+        "label": "Kastos",
+        "lat": 38.56666666666667,
+        "lon": 20.9,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "8.13, S.136"
+      },
+      {
+        "label": "Astakos",
+        "lat": 38.516666666666666,
+        "lon": 21.083333333333332,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "8.12, S.136"
+      }
+    ],
+    "labels": [],
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+  },
+  "cover_back": "Der Lefkas-Kanal verbindet die nördlichen Ionischen Gewässer mit dem Inselraum östlich von Lefkas. Meganisi, Kalamos und Kastos gliedern das Binnenmeer. Gegenüber folgen die Festlandbuchten von Palairos und Mytikas bis Astakos und zu den Echinaden im Süden.\n\nGebirgige Inseln, tiefe Meerengen und schmale Buchteneinschnitte wechseln auf engem Raum. Vlycho liegt hinter einem engen nördlichen Zugang, Meganisis Nordküste besitzt mehrere geschützte Arme. Vor dem Acheloos prägen dagegen flache Sandbänke und ein niedriger Mündungsraum die Küste.\n\nDie Kanalpassage hängt von Wasserstand, Versandung und Brückenfreigabe ab. Im Inselraum begrenzen Kabel und felsige Randsäume einzelne Liegeflächen. Formikoula und seine Untiefen bilden eigenständige Gefahren auf dem Weg aus dem Golf von Patras in das Binnenmeer."
+}
