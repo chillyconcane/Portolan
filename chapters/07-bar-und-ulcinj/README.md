@@ -12,10 +12,10 @@ Die südliche Küste Montenegros beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 7.1 | Küste nördlich von Bar | `revision` |
-| 7.2 | Barski zaliv und Bar | `revision` |
-| 7.3 | Rt Mendre und Ulcinj | `revision` |
-| 7.4 | Ulcinj | `revision` |
+| 7.1 | Küste nördlich von Bar | `approved` |
+| 7.2 | Barski zaliv und Bar | `approved` |
+| 7.3 | Rt Mendre und Ulcinj | `approved` |
+| 7.4 | Ulcinj | `approved` |
 
 ## Kapitelstatus
 

@@ -2,11 +2,11 @@
 id: sec-06-05-sveti-nikola-und-sveti-stefan
 number: '6.5'
 title: Sveti Nikola und Sveti Stefan
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.5 Sveti Nikola und Sveti Stefan

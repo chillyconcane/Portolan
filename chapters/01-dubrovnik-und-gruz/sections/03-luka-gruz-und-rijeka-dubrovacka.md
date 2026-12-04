@@ -2,11 +2,11 @@
 id: sec-01-03-luka-gruz-und-rijeka-dubrovacka
 number: '1.3'
 title: Luka Gruž und Rijeka dubrovačka
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.3 Luka Gruž und Rijeka dubrovačka

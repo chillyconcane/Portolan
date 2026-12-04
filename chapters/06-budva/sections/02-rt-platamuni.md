@@ -2,11 +2,11 @@
 id: sec-06-02-rt-platamuni
 number: '6.2'
 title: Rt Platamuni
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.2 Rt Platamuni

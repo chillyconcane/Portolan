@@ -2,11 +2,11 @@
 id: sec-07-02-barski-zaliv-und-bar
 number: '7.2'
 title: Barski zaliv und Bar
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 7.2 Barski zaliv und Bar

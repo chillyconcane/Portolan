@@ -12,10 +12,10 @@ Tivat und seine Bucht beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Kumborski tjesnac | `revision` |
-| 4.2 | Tivatski zaliv | `revision` |
-| 4.3 | Tivat | `revision` |
-| 4.4 | Verige | `revision` |
+| 4.1 | Kumborski tjesnac | `approved` |
+| 4.2 | Tivatski zaliv | `approved` |
+| 4.3 | Tivat | `approved` |
+| 4.4 | Verige | `approved` |
 
 ## Kapitelstatus
 

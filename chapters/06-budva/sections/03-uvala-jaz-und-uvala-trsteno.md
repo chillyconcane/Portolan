@@ -2,11 +2,11 @@
 id: sec-06-03-uvala-jaz-und-uvala-trsteno
 number: '6.3'
 title: Uvala Jaz und Uvala Trsteno
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.3 Uvala Jaz und Uvala Trsteno

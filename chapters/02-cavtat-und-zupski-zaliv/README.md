@@ -12,9 +12,9 @@ Die Küste südlich von Dubrovnik beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Molunat | `revision` |
-| 2.2 | Cavtat | `revision` |
-| 2.3 | Župski zaljev | `revision` |
+| 2.1 | Molunat | `approved` |
+| 2.2 | Cavtat | `approved` |
+| 2.3 | Župski zaljev | `approved` |
 
 ## Kapitelstatus
 

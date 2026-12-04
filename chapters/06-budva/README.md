@@ -12,12 +12,12 @@ Die mittlere Küste Montenegros beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Zaliv Trašte | `revision` |
-| 6.2 | Rt Platamuni | `revision` |
-| 6.3 | Uvala Jaz und Uvala Trsteno | `revision` |
-| 6.4 | Budva | `revision` |
-| 6.5 | Sveti Nikola und Sveti Stefan | `revision` |
-| 6.6 | Petrovac | `revision` |
+| 6.1 | Zaliv Trašte | `approved` |
+| 6.2 | Rt Platamuni | `approved` |
+| 6.3 | Uvala Jaz und Uvala Trsteno | `approved` |
+| 6.4 | Budva | `approved` |
+| 6.5 | Sveti Nikola und Sveti Stefan | `approved` |
+| 6.6 | Petrovac | `approved` |
 
 ## Kapitelstatus
 

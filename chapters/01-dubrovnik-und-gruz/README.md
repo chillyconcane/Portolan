@@ -12,11 +12,11 @@ Dubrovnik für Sportboote erschließen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Ansteuerung von Dubrovnik | `revision` |
-| 1.2 | Einfahrt | `revision` |
-| 1.3 | Luka Gruž und Rijeka dubrovačka | `revision` |
-| 1.4 | Stara luka | `revision` |
-| 1.5 | Luka Zaton und Rt Bat | `revision` |
+| 1.1 | Ansteuerung von Dubrovnik | `approved` |
+| 1.2 | Einfahrt | `approved` |
+| 1.3 | Luka Gruž und Rijeka dubrovačka | `approved` |
+| 1.4 | Stara luka | `approved` |
+| 1.5 | Luka Zaton und Rt Bat | `approved` |
 
 ## Kapitelstatus
 

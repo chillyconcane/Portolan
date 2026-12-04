@@ -2,11 +2,11 @@
 id: sec-07-03-rt-mendre-und-ulcinj
 number: '7.3'
 title: Rt Mendre und Ulcinj
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 7.3 Rt Mendre und Ulcinj
