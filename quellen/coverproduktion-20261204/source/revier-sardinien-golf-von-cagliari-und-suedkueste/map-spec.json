@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    8.5,
+    38.75,
+    9.35,
+    39.3
+  ],
+  "places": [
+    {
+      "label": "Cagliari-Golf",
+      "lat": 39.166666666666664,
+      "lon": 9.116666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.27, S. 278"
+    },
+    {
+      "label": "Sarroch-Terminal",
+      "lat": 39.083333333333336,
+      "lon": 9.033333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.30, S. 281"
+    },
+    {
+      "label": "Capo Pula",
+      "lat": 38.983333333333334,
+      "lon": 9.016666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.31, S. 282"
+    },
+    {
+      "label": "Spartivento",
+      "lat": 38.88333333333333,
+      "lon": 8.85,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.32, S. 282"
+    },
+    {
+      "label": "Capo Teulada",
+      "lat": 38.86666666666667,
+      "lon": 8.65,
+      "source": "src-nga-pub131-2025",
+      "locator": "12.32, S. 283"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Cagliari-Golf",
+      "lat": 39.166666666666664,
+      "lon": 9.116666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Sarroch-Terminal",
+      "lat": 39.083333333333336,
+      "lon": 9.033333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Capo Pula",
+      "lat": 38.983333333333334,
+      "lon": 9.016666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Spartivento",
+      "lat": 38.88333333333333,
+      "lon": 8.85,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Capo Teulada",
+      "lat": 38.86666666666667,
+      "lon": 8.65,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}

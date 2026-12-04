@@ -1,0 +1,135 @@
+{
+  "branch": "buch/revier-sardinien-golf-von-cagliari-und-suedkueste",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 278–283; PDF-Seiten 285–290.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-cagliari",
+      "sections": [
+        {
+          "title": "Cagliari: Golf, Stadthafen und Industrieanlagen",
+          "manuscript": "Der Golf von Cagliari liegt zwischen Carbonara und Pula. Hohe seitliche Küsten und ein langer sandiger Scheitel mit Lagunen begrenzen ihn; Capo Sant’Elia unterbricht die niedrige Küstenlinie. Cagliari liegt am inneren Golfende. Nordwestwind ist häufig und ausdauernd; Südostwind trägt See auf die Reede und Schwell in Teile des Hafens. Die NGA beschreibt mehrere zugewiesene äußere Reedegebiete, getrennte Hafenbereiche und Verkehrstrennung. Die Tiefwasser-, Industrie- und Fähranlagen sind von Yachtliegeplätzen zu unterscheiden. Die Tide ist klein, kräftiger Wind verändert die Verhältnisse deutlicher. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 12.27–12.28, S. 278–280]\n\nDer amtliche strategische Hafenplan 2026 trennt den historischen Hafen, Porto Canale, ehemalige Enichem-Anlagen und Sarroch ausdrücklich in funktionale Bereiche. Diese Unterteilung hilft, gleichnamige Reede- und Liegeplatzangaben der nautischen Vorlage nicht zu vermischen. [@src-adsp-sardegna-piani-2026]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-von-sarroch-bis-capo-spartivento",
+      "sections": [
+        {
+          "title": "Sarroch, Pula und Spartivento",
+          "manuscript": "Sarrochs Ölterminal besitzt lange Industriepiers, Leitungen, fest zugewiesene Reeden und eine Sperrfläche, die nur Terminal- und Hafenfahrzeuge passieren dürfen. Südlich folgen Punta Zavorra und die dunkle niedrige Halbinsel Pula mit vorgelagerten Inseln. Bis Spartivento überwiegen helle Sandstrände, hinter denen Berge aufsteigen. Unterwasserfelsen erfordern nach der NGA 1 sm Küstenabstand. Spartivento ist steil und felsig; auch bis 0,5 sm seewärts liegen Felsstellen. Malfatano westlich des Kaps besitzt einen äußeren Platz auf 15 m über Seegras und Fels. Industrie-Reedeplätze Sarrochs sind kein Ersatz für diese Küstenbuchten. [@src-nga-pub131-2025, Abschn. 12.30–12.32, S. 281–282]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-golf-von-teulada",
+      "sections": [
+        {
+          "title": "Golf von Teulada",
+          "manuscript": "Teulada öffnet sich zwischen Malfatano und dem hohen Capo Teulada. Die Ostseite ist hügelig und kahl. Der innere Porto di Teulada schützt bei Nordost- und Nordwestwind; vor seiner westlichen Seite liegt eine 7,5-m-Felsstelle. Südöstlich Torre Budello nennt die NGA 16 m über Sand und Seegras mit Schutz gegen Nordost- und Südwestwind. Cala Brigantina und Porto Scudo bleiben dagegen nach Südost offen. Anker- und Fischereiverbote, Wracks, überspülte Felsen und Kampfmittelbereiche sind ausdrücklich verzeichnet. Die hydrographischen Plätze sind daher nur zusammen mit den aktuellen militärischen Nutzungs- und Sperrgebietsbekanntmachungen zu beurteilen. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 12.32, S. 283]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-adsp-sardegna-piani-2026",
+      "type": "webpage",
+      "title": "Documento di programmazione strategica di sistema 2026",
+      "author": [
+        {
+          "literal": "Autorità di Sistema Portuale del Mare di Sardegna"
+        }
+      ],
+      "URL": "https://www.adspmaredisardegna.it/dpss-2026/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    }
+  ],
+  "map": {
+    "bbox": [
+      8.5,
+      38.75,
+      9.35,
+      39.3
+    ],
+    "places": [
+      {
+        "label": "Cagliari-Golf",
+        "lat": 39.166666666666664,
+        "lon": 9.116666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "12.27, S. 278"
+      },
+      {
+        "label": "Sarroch-Terminal",
+        "lat": 39.083333333333336,
+        "lon": 9.033333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "12.30, S. 281"
+      },
+      {
+        "label": "Capo Pula",
+        "lat": 38.983333333333334,
+        "lon": 9.016666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "12.31, S. 282"
+      },
+      {
+        "label": "Spartivento",
+        "lat": 38.88333333333333,
+        "lon": 8.85,
+        "source": "src-nga-pub131-2025",
+        "locator": "12.32, S. 282"
+      },
+      {
+        "label": "Capo Teulada",
+        "lat": 38.86666666666667,
+        "lon": 8.65,
+        "source": "src-nga-pub131-2025",
+        "locator": "12.32, S. 283"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Cagliari-Golf",
+        "lat": 39.166666666666664,
+        "lon": 9.116666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Sarroch-Terminal",
+        "lat": 39.083333333333336,
+        "lon": 9.033333333333333,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Capo Pula",
+        "lat": 38.983333333333334,
+        "lon": 9.016666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Spartivento",
+        "lat": 38.88333333333333,
+        "lon": 8.85,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Capo Teulada",
+        "lat": 38.86666666666667,
+        "lon": 8.65,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+  },
+  "cover_back": "Sardiniens Südküste gliedert sich in den großen Golf von Cagliari, die Industriegewässer von Sarroch und die westlich anschließenden Buchten bis Teulada. Lagunen und weite Sandstrände im Golfscheitel stehen hohen seitlichen Küsten und markanten felsigen Kaps gegenüber.\n\nCagliari besitzt verschiedene Handels-, Fähr- und Hafenbereiche, deren Reeden und Zufahrten getrennt geregelt sind. Sarrochs lange Ölpiers und Leitungen bilden einen eigenen Verkehrsraum. Zwischen Pula und Spartivento begrenzen Unterwasserfelsen die Küstennähe, obwohl helle Strände aus der Entfernung einen gleichförmigen Eindruck vermitteln können.\n\nMalfatano und Teulada bieten unterschiedliche Schutzrichtungen. Weiter westlich liegen nach Südost offene Buchten unter dem hohen Capo Teulada. Wracks, flache Felsstellen, Kampfmittel und militärische Nutzungen ergänzen die nautische Beurteilung; natürliche Deckung und tatsächlich erlaubte Ankerflächen müssen deshalb jeweils zusammen betrachtet werden."
+}

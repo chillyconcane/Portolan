@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-sardinien-golf-von-cagliari-und-suedkueste",
+  "source_commit": "ff9bdb02c365610c44038923db9ffdefeec3d8b7",
+  "title": "Golf von Cagliari und Südküste",
+  "title_short": "Golf von Cagliari und Südküste",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

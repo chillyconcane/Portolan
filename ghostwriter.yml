@@ -85,7 +85,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: 'Cagliari: Golf, Stadthafen und Industrieanlagen'
       path: chapters/01-cagliari/sections/01-ueberblick.md
   - id: ch-02-von-sarroch-bis-capo-spartivento
     title: Von Sarroch bis Capo Spartivento
@@ -93,7 +93,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Sarroch, Pula und Spartivento
       path: chapters/02-von-sarroch-bis-capo-spartivento/sections/01-ueberblick.md
   - id: ch-03-golf-von-teulada
     title: Golf von Teulada
@@ -101,7 +101,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Golf von Teulada
       path: chapters/03-golf-von-teulada/sections/01-ueberblick.md
 public:
   show: true
@@ -123,3 +123,7 @@ style:
 ai_disclosure:
   mode: functions
   placement: imprint
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
