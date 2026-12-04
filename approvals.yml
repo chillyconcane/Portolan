@@ -1,1 +1,57 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:04+00:00'
+  by: chillyconcane
+  commit: d20875de6c34cf776261aca35c5365b5bcd90c7a
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-01-02-scandola-und-die-reservatsgrenzen
+  action: granted
+  at: '2026-12-04T21:37:04+00:00'
+  by: chillyconcane
+  commit: d20875de6c34cf776261aca35c5365b5bcd90c7a
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:04+00:00'
+  by: chillyconcane
+  commit: d20875de6c34cf776261aca35c5365b5bcd90c7a
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-02-calvi-golfreede-und-hafen
+  action: granted
+  at: '2026-12-04T21:37:04+00:00'
+  by: chillyconcane
+  commit: d20875de6c34cf776261aca35c5365b5bcd90c7a
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:04+00:00'
+  by: chillyconcane
+  commit: d20875de6c34cf776261aca35c5365b5bcd90c7a
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-02-vorgelagerte-untiefen
+  action: granted
+  at: '2026-12-04T21:37:04+00:00'
+  by: chillyconcane
+  commit: d20875de6c34cf776261aca35c5365b5bcd90c7a
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:04+00:00'
+  by: chillyconcane
+  commit: d20875de6c34cf776261aca35c5365b5bcd90c7a
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-04-02-saint-florent-und-innere-liegeflaechen
+  action: granted
+  at: '2026-12-04T21:37:04+00:00'
+  by: chillyconcane
+  commit: d20875de6c34cf776261aca35c5365b5bcd90c7a
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
