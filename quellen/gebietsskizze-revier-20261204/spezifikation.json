@@ -1,0 +1,65 @@
+{
+  "branch": "buch/test-vom-gargano-bis-zum-po-delta",
+  "bbox": [
+    11.9,
+    41.5,
+    16.4,
+    44.95
+  ],
+  "place_matching_anchors": [
+    [
+      "Vieste",
+      41.88,
+      16.17
+    ],
+    [
+      "Termoli",
+      42.0,
+      15.0
+    ],
+    [
+      "Pescara",
+      42.46,
+      14.21
+    ],
+    [
+      "Ancona",
+      43.62,
+      13.52
+    ],
+    [
+      "Ravenna",
+      44.42,
+      12.2
+    ]
+  ],
+  "region_label_anchors": [
+    [
+      "Gargano",
+      15.9,
+      41.73
+    ],
+    [
+      "Tremiti",
+      15.49,
+      42.12
+    ],
+    [
+      "Marken",
+      13.05,
+      43.6
+    ],
+    [
+      "Romagna",
+      12.15,
+      44.05
+    ],
+    [
+      "Adria",
+      14.42,
+      43.5
+    ]
+  ],
+  "render_source": "chillyconcane/Portolan main:site/portolan-media/render.py mapdraw/save; adapted layout see render-study.py",
+  "png_sha256": "9c2bce33c0dff6252da3b8cab3a43f324f95e598719995a0e1a59f88f58a8ebf"
+}
