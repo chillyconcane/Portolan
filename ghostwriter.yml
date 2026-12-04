@@ -185,7 +185,7 @@ structure:
       title: Fischerei
       path: chapters/06-sperr-und-schutzgebiete/sections/04-fischerei.md
 public:
-  show: false
+  show: true
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
