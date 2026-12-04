@@ -1,0 +1,443 @@
+references:
+- id: src-book-nga-pub-131-2011
+  type: book
+  title: Sailing Directions (Enroute) Western Mediterranean, Pub. 131, 15. Auflage
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2011
+  URL: https://msi.nga.mil/Publications/SDEnroute
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Bethesda, MD
+  gw:
+    kind: book
+    license: gemeinfrei (Werk der US-Regierung)
+- id: src-book-nga-pub-113-2011
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals: The West Coasts of Europe and Africa, the Mediterranean Sea, Black Sea and Azovskoye More, Pub. 113'
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2011
+  URL: https://msi.nga.mil/Publications/NGALOL
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Bethesda, MD
+  gw:
+    kind: book
+    license: gemeinfrei (Werk der US-Regierung)
+- id: src-web-meteofrance-mistral
+  type: webpage
+  title: Le mistral, vent régional
+  author:
+  - literal: Météo-France
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://meteofrance.com/meteo-a-z/le-mistral-vent-regional
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2026-08-05'
+- id: src-article-carret-2019-northern-current
+  type: article-journal
+  title: Seasonal variability of the Northern Current in the north-western Mediterranean (Ocean Science 15, 269–290)
+  author:
+  - family: Carret
+    given: A. u. a.
+  issued:
+    date-parts:
+    - - 2019
+  URL: https://os.copernicus.org/articles/15/269/2019/os-15-269-2019.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: article
+    version_date: '2019-03-13'
+- id: src-article-berta-2018-northern-current
+  type: article-journal
+  title: Wind-induced variability in the Northern Current (Ocean Science 14, 689–710)
+  author:
+  - family: Berta
+    given: M. u. a.
+  issued:
+    date-parts:
+    - - 2018
+  URL: https://os.copernicus.org/articles/14/689/2018/os-14-689-2018.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: article
+    version_date: '2018-07-25'
+- id: src-web-lighthouse-directory-var-am
+  type: webpage
+  title: 'Lighthouses of France: Var und Alpes-Maritimes'
+  author:
+  - family: Russ Rowlett
+    given: The Lighthouse Directory
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://ibiblio.org/lighthouse/frvar.htm
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2026-07-26'
+- id: src-norm-shom-backup-charts-2021
+  type: report
+  title: Liste des cartes papier de secours ECDIS, RP2021-003 v1.12
+  author:
+  - literal: Shom
+  issued:
+    date-parts:
+    - - 2021
+  URL: https://iho.int/uploads/user/enc/enc_availability/BckupCharts/France_BackUp_August2021_v1.12.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-norm-shom-repertoire-2026
+  type: report
+  title: Répertoire des principaux documents 2026 und Liste des prix 2026
+  author:
+  - literal: Shom
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://diffusion.shom.fr/media/R_pertoire-2026.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2026-01-01'
+- id: src-web-dgampa-sauvetage-2024
+  type: webpage
+  title: Sauvetage, remorquage, assistance
+  author:
+  - family: Direction générale des affaires maritimes
+    given: de la pêche et de l’aquaculture
+  issued:
+    date-parts:
+    - - 2024
+  URL: https://www.mer.gouv.fr/sites/default/files/2024-03/Sauvetage%20remorquage%20assistance_4p-18a.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-figaronautisme-semaphores-2026
+  type: webpage
+  title: 'Sémaphores en Méditerranée: une surveillance permanente'
+  author:
+  - literal: Figaro Nautisme
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://figaronautisme.meteoconsult.fr/actus-nautisme-escales/2026-02-14/85677-semaphores-en-mediterranee-une-surveillance-permanente-face-a-lintensification-du-trafic-et-des-incidents-en-mer-en-2026
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2026-02-14'
+- id: src-web-visitmonaco-arriving-by-boat
+  type: webpage
+  title: Arriving in Monaco by boat
+  author:
+  - literal: Visit Monaco
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://cvb.visitmonaco.com/en/practical-information/arriving-in-the-principality/arriving-by-boat
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-noonsite-monaco
+  type: webpage
+  title: 'Principality of Monaco: Formalities'
+  author:
+  - literal: Noonsite
+  issued:
+    date-parts:
+    - - 2022
+  URL: https://www.noonsite.com/place/principality-of-monaco/formalities
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-norm-meteofrance-guide-marine-2022
+  type: report
+  title: Guide marine
+  author:
+  - literal: Météo-France
+  issued:
+    date-parts:
+    - - 2022
+  URL: https://meteofrance.fr/sites/meteofrance.fr/files/files/editorial/Guide_marine_octobre2022.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-douane-plaisance-hors-ue
+  type: webpage
+  title: Vous naviguez en provenance ou à destination d’un pays non membre de l’Espace Schengen
+  author:
+  - literal: Direction générale des douanes et droits indirects
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://www.douane.gouv.fr/particuliers/vous-naviguez/vous-naviguez-en-provenance-ou-destination-dun-pays-non-membre-de
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-noonsite-france-clearance
+  type: webpage
+  title: 'France: Clearance'
+  author:
+  - literal: Noonsite
+  issued:
+    date-parts:
+    - - 2025
+  URL: https://v2.noonsite.com/place/france-2/view/clearance
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-ycm-formalites-police
+  type: webpage
+  title: Maritime and port police formalities
+  author:
+  - literal: Yacht Club de Monaco
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://yacht-club-monaco.mc/en/marina-ycm/maritime-and-port-police-formalities
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-ports-monaco-captains
+  type: webpage
+  title: Captains
+  author:
+  - literal: Société d’Exploitation des Ports de Monaco
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://ports-monaco.com/en/crew-information/captains
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-pnpc-port-cros-2025
+  type: webpage
+  title: 'Port-Cros: réglementation marine 2025'
+  author:
+  - literal: Parc national de Port-Cros
+  issued:
+    date-parts:
+    - - 2025
+  URL: https://portcros-parcnational.fr/sites/portcros-parcnational.fr/files/2025-05/2025_DEPLIANT%20PORT-CROS_REGLEMENTATION%20MARINE_FRANCAIS.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-pnpc-porquerolles-2026
+  type: webpage
+  title: 'Porquerolles: réglementation marine 2026'
+  author:
+  - literal: Parc national de Port-Cros
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://portcros-parcnational.fr/sites/portcros-parcnational.fr/files/2026-05/2026_FR_PORQUEROLLES_%20REGLEMENTATION%20MARINE_KM_web.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-web-figaronautisme-port-cros-2025
+  type: webpage
+  title: 'Naviguer dans le parc national de Port-Cros: ce que dit la règlementation'
+  author:
+  - literal: Figaro Nautisme
+  issued:
+    date-parts:
+    - - 2025
+  URL: https://figaronautisme.meteoconsult.fr/actus-nautisme-escales/2025-07-15/79583-naviguer-dans-le-parc-national-de-port-cros-ce-que-dit-la-reglementation
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2025-07-15'
+- id: src-web-gendarmerie-levant-2023
+  type: webpage
+  title: 'Gendarmerie de l’Armement: les gardiens invisibles de l’île du Levant'
+  author:
+  - literal: Gendarmerie nationale
+  issued:
+    date-parts:
+    - - 2023
+  URL: https://www.gendarmerie.interieur.gouv.fr/gendinfo/sur-le-terrain/immersion/2023/gendarmerie-de-l-armement-les-gardiens-invisibles-de-l-ile-du-levant
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2023-11-11'
+- id: src-web-dirm-zones-levant
+  type: webpage
+  title: Zones réglementées de l’île du Levant (Karte)
+  author:
+  - literal: Direction interrégionale de la mer Méditerranée
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://www.dirm.mediterranee.developpement-durable.gouv.fr/IMG/pdf/zones_ile_du_levant.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-book-shom-instructions-nautiques-sicie-giens
+  type: book
+  title: Instructions nautiques, Auszug Cap Sicié bis Presqu’île de Giens
+  author:
+  - literal: Shom
+  issued:
+    date-parts:
+    - - 2025
+  URL: https://diffusion.shom.fr/downloadable/download/sample/sample_id/121/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: book
+- id: src-web-figaronautisme-mouillages-2019
+  type: webpage
+  title: 'Réglementation des mouillages en Méditerranée: l’arrêté a été signé'
+  author:
+  - literal: Figaro Nautisme
+  issued:
+    date-parts:
+    - - 2019
+  URL: https://figaronautisme.meteoconsult.fr/actus-nautisme/2019-06-19/51340-reglementation-des-mouillages-en-mediterranee-l-arrete-a-ete-signe
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2019-06-19'
+- id: src-web-figaronautisme-mouillages-2022
+  type: webpage
+  title: 'Mouillages en Méditerranée: une réglementation pour les navires de 20 et 24 mètres, et plus'
+  author:
+  - literal: Figaro Nautisme
+  issued:
+    date-parts:
+    - - 2022
+  URL: https://figaronautisme.meteoconsult.fr/actus-nautisme-bateaux/yachting/2022-06-28/63770-mouillages-en-mediterranee-une-reglementation-pour-les-navires-de-20-et-24-metres-et-plus
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+    version_date: '2022-06-28'
+- id: src-web-mer-flyer-grande-plaisance-2021
+  type: webpage
+  title: 'Grande plaisance: mouillage et herbiers de posidonie'
+  author:
+  - literal: Ministère de la Mer
+  issued:
+    date-parts:
+    - - 2021
+  URL: https://www.mer.gouv.fr/sites/default/files/2021-09/21137_Flyer%20Grande%20plaisance.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 3
+  gw:
+    kind: web
+- id: src-nga-pub131-2025
+  type: book
+  title: Sailing Directions (Enroute) Western Mediterranean, Pub. 131
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '19'
+  issued:
+    date-parts:
+    - - 2025
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications/SDEnroute
+  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
