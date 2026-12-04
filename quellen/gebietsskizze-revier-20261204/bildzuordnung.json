@@ -1,0 +1,23 @@
+{
+  "key": "test-dubrovnik-und-montenegro",
+  "branch": "buch/test-dubrovnik-und-montenegro",
+  "title": "Dubrovnik und Montenegro",
+  "bbox": [
+    18.0,
+    41.8,
+    19.55,
+    42.95
+  ],
+  "places": [
+    "Dubrovnik",
+    "Herceg Novi",
+    "Kotor",
+    "Budva",
+    "Ulcinj"
+  ],
+  "png_sha256": "2ea6ea5a673a394462b4c41b2aa1b8269a13d3824966fe53a7d6b9c67b75c40d",
+  "status": "stored",
+  "path": "/home/oe6pld/Dokumente/ChatGPT/Portolan/test-skizzen-20261204/books/test-dubrovnik-und-montenegro",
+  "image_id": "ref-img-gebietsskizze-dubrovnik-und-montenegro",
+  "image_file": "reference-images/ref-img-gebietsskizze-dubrovnik-und-montenegro.png"
+}
