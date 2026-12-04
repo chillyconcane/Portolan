@@ -1,0 +1,332 @@
+{
+  "source_branch": "buch/balearen",
+  "source_commit": "086643579c4d7dafb139b5fd20ad78b7fb70b675",
+  "source_chapter_id": "ch-01-das-revier-im-ueberblick",
+  "source_chapter_path": "chapters/01-das-revier-im-ueberblick",
+  "source_chapter_title": "Das Revier im Überblick",
+  "target_branch": "buch/revier-balearen-grundlagen",
+  "series": "ser-revier-balearen",
+  "base_program_commit": "c889257943e99e25121bc7a28399e99219ad4112",
+  "author": "",
+  "copied_words": 3380,
+  "target_chapters": 6,
+  "target_sections": 28,
+  "mapping": [
+    {
+      "source_section_id": "sec-01-01-zum-gebrauch-des-buchs",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md",
+      "source_manuscript_sha256": "77d34dc524911fac8bb89602a857f91e2abbcc43d19e361571df619da64e0813",
+      "target_chapter_id": "ch-01-zum-gebrauch-des-buchs",
+      "sections": [
+        {
+          "id": "sec-01-01-ueberblick",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "15b71f4ddf14b1070f837fc8272a9afd93e9026c1d1bb2d88a849e17b07a6137",
+          "content_sha256": "37672738040fbb4b65b7cbcc2f599cb875d3a7ef5e54bbda4e352981ad3625d0"
+        },
+        {
+          "id": "sec-01-02-grundlage-und-stand",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md",
+          "title": "Grundlage und Stand",
+          "source_piece_sha256": "fc36a7d7278cb6693112110a6991c4321deec5c027f668243a716a8136e0d356",
+          "content_sha256": "e39aa79765b1a72dbce532ab39ab49653f6396207bffcfb5117687e5f438b483"
+        },
+        {
+          "id": "sec-01-03-einheiten-und-richtungen",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/03-einheiten-und-richtungen.md",
+          "title": "Einheiten und Richtungen",
+          "source_piece_sha256": "d9283757846605fb648e3c20c9cd5eefa1c65242a289a6f0b8f9924be735519d",
+          "content_sha256": "17fb73c0e973ba66bb293a4dfd21eff274285d17e475c3fcbdbac584a21ef9be"
+        },
+        {
+          "id": "sec-01-04-ortsnamen",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/04-ortsnamen.md",
+          "title": "Ortsnamen",
+          "source_piece_sha256": "48a3ad365457a3804c8409a6a5d51e20159446ddbd0e6adfe96b532c0e0f4050",
+          "content_sha256": "a1099354f91bd52f2e8b9bd514913c922e3996848a10a851d7a1d902a8bf68c1"
+        },
+        {
+          "id": "sec-01-05-was-das-buch-nicht-beschreibt",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/05-was-das-buch-nicht-beschreibt.md",
+          "title": "Was das Buch nicht beschreibt",
+          "source_piece_sha256": "09544f3e00aab17bf8cf52cc1ecb0ff0ed7bfc1b3c984fdd768021c7970f6a3e",
+          "content_sha256": "9b33ad42cc68803c9cd973187870afb2af0ee39b22fab10c110b6732dc755c18"
+        },
+        {
+          "id": "sec-01-06-nicht-zur-navigation",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/06-nicht-zur-navigation.md",
+          "title": "Nicht zur Navigation",
+          "source_piece_sha256": "49d6854f53496b399eb3b5c6f0ed6522ae8ee8d2ee11af815532fbd77cb250bb",
+          "content_sha256": "2e1b2a518bf5904b5e8b664cb88d9f25ebeab5e83e0a677034a591592bf7fdc0"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-02-wind-und-wetter-auf-den-balearen",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/02-wind-und-wetter-auf-den-balearen.md",
+      "source_manuscript_sha256": "8b04fe6135bfb73ab1fbc8f55ad4d303da54d73ee14d2dd2362268f5483d7e07",
+      "target_chapter_id": "ch-02-wind-und-wetter-auf-den-balearen",
+      "sections": [
+        {
+          "id": "sec-02-01-sommer",
+          "path": "chapters/02-wind-und-wetter-auf-den-balearen/sections/01-sommer.md",
+          "title": "Sommer",
+          "source_piece_sha256": "0a8b0c81b614f4b6c3d06d74c63a83e70e32a9d33fc7a99fe98e4f1751e46eb7",
+          "content_sha256": "d116f9c409310cceec5f410f23737a1293fbdbd1e08a3a1d7908c22de3493dd9"
+        },
+        {
+          "id": "sec-02-02-winter",
+          "path": "chapters/02-wind-und-wetter-auf-den-balearen/sections/02-winter.md",
+          "title": "Winter",
+          "source_piece_sha256": "e2e722df28538d4fdced4f7522460d1579d298e2a9a49394d1725d108b67e6c6",
+          "content_sha256": "ebbb796684c142a7c18037fd909e53b1b2489f3b36b43fd320f1eed1d1b597bc"
+        },
+        {
+          "id": "sec-02-03-oertliche-besonderheiten",
+          "path": "chapters/02-wind-und-wetter-auf-den-balearen/sections/03-oertliche-besonderheiten.md",
+          "title": "Örtliche Besonderheiten",
+          "source_piece_sha256": "5a89d573bd0aa24b58cc7a63cdda0bbe4c7c407183d198c9a81dccff27cfe287",
+          "content_sha256": "63d972a5789c24acb1fc82f190aa214ae918eca5d82e0fbd4cfb8df8da70ac27"
+        },
+        {
+          "id": "sec-02-04-gewitter-und-herbst",
+          "path": "chapters/02-wind-und-wetter-auf-den-balearen/sections/04-gewitter-und-herbst.md",
+          "title": "Gewitter und Herbst",
+          "source_piece_sha256": "778cf95159552e5a93d58c0b5e0d9d88dad08a394cac884769f9184c69553e17",
+          "content_sha256": "b7b13fbb13a91b8e720d39b71e251757b6729905f4250f3e6b84efb0b699ca34"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-03-stroemung-und-seegang",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/03-stroemung-und-seegang.md",
+      "source_manuscript_sha256": "bdc95f8d6e41be6d572f20aff201ad3018f8b174575e1a0fae79044eaf456656",
+      "target_chapter_id": "ch-03-stroemung-und-seegang",
+      "sections": [
+        {
+          "id": "sec-03-01-stroemung",
+          "path": "chapters/03-stroemung-und-seegang/sections/01-stroemung.md",
+          "title": "Strömung",
+          "source_piece_sha256": "3deb8bf941c0ff803fb89c58b6ddbba43d56aee04b349a982104e69ab1dae0d5",
+          "content_sha256": "5f88fe5be560eac4c38f5e4884c38dba31450fb097ed2846c5861a1b3ed0aa68"
+        },
+        {
+          "id": "sec-03-02-gezeiten-und-wasserstand",
+          "path": "chapters/03-stroemung-und-seegang/sections/02-gezeiten-und-wasserstand.md",
+          "title": "Gezeiten und Wasserstand",
+          "source_piece_sha256": "4d77e597c0d9e46f99cc8448f108ade607abbb87d37d8a4252ff5273c3a7e18d",
+          "content_sha256": "10294d2d7f2036e1fffd5dfb398b65f711a890fddf79263efa97d5ee5cb9aa56"
+        },
+        {
+          "id": "sec-03-03-seegang",
+          "path": "chapters/03-stroemung-und-seegang/sections/03-seegang.md",
+          "title": "Seegang",
+          "source_piece_sha256": "8916429c8233897f5f351697c6f6b9719e2ec9e9a80add6f76448e935ac189ab",
+          "content_sha256": "7672807f3dd19a908a139b10f1ab91b121ba166b0314a9d5c390b7ee430df6a8"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-04-betonnung-karten-wetterberichte-und-funk",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/04-betonnung-karten-wetterberichte-und-funk.md",
+      "source_manuscript_sha256": "3d444bd436f7ce05319cac6461c77c4843d003a693dcb9f9277b4bac56978daa",
+      "target_chapter_id": "ch-04-betonnung-karten-wetterberichte-und-funk",
+      "sections": [
+        {
+          "id": "sec-04-01-betonnung",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md",
+          "title": "Betonnung",
+          "source_piece_sha256": "99dc17fc0c98b133f6be4940380f760aaa064a1762a01677bf4804005cdc99a8",
+          "content_sha256": "03d30e742e4c80d754a8756ad9ecd628f86a5fda7be3284b4ed611444ddaec11"
+        },
+        {
+          "id": "sec-04-02-wichtige-leuchtfeuer",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-wichtige-leuchtfeuer.md",
+          "title": "Wichtige Leuchtfeuer",
+          "source_piece_sha256": "26a9e63d59713a1d735cd71344f9959a7e3fe36e67d656fe370996c0d7dd2c29",
+          "content_sha256": "dae190ad105509ba1c5623642b3ec1d00dee803b11338f6be66d0aadac4ea687"
+        },
+        {
+          "id": "sec-04-03-seekarten-und-bekanntmachungen",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/03-seekarten-und-bekanntmachungen.md",
+          "title": "Seekarten und Bekanntmachungen",
+          "source_piece_sha256": "91d0c36c7fbe3b942ae1140dc24389fdf6c111b30b79469a030f72a8ea0c3862",
+          "content_sha256": "a6253597809a4e82c7e1a16c5fce54d9092b580a174b32e871d2c792d5077103"
+        },
+        {
+          "id": "sec-04-04-wetterberichte",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-wetterberichte.md",
+          "title": "Wetterberichte",
+          "source_piece_sha256": "3dc9c2d06f53f7e0b6cbcc9161eb9cb444e859d17681fd5cee02552a1eb307f9",
+          "content_sha256": "700a68a4c04c9545cf4eecfd2255e6d73a71e5621cb2aa1d1850ff193bdc2b26"
+        },
+        {
+          "id": "sec-04-05-funk-und-seenotrettung",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/05-funk-und-seenotrettung.md",
+          "title": "Funk und Seenotrettung",
+          "source_piece_sha256": "906580a6ca0954d13ad3ccb4569cdaabb0ae4ccbd44bf47b70d88941a6a02a1c",
+          "content_sha256": "9f639d38e2208b4a4daba00b955d1d2d2813a50dc6cb214d053148d6d715a619"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-05-formalitaeten-in-spanien",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/05-formalitaeten-in-spanien.md",
+      "source_manuscript_sha256": "ac23712d154c4b582cff086de22153d9bc87c22123c57002236bd49e8f3f6898",
+      "target_chapter_id": "ch-05-formalitaeten-in-spanien",
+      "sections": [
+        {
+          "id": "sec-05-01-einreise-und-papiere",
+          "path": "chapters/05-formalitaeten-in-spanien/sections/01-einreise-und-papiere.md",
+          "title": "Einreise und Papiere",
+          "source_piece_sha256": "dbeeae91a18ee130ceb14eb793d94df6feea180b493f6e719aa031454a2286ff",
+          "content_sha256": "0fb4291493ba615f5988c86977ca2e2791b868b713f638ee453ebca38b85825f"
+        },
+        {
+          "id": "sec-05-02-versicherung",
+          "path": "chapters/05-formalitaeten-in-spanien/sections/02-versicherung.md",
+          "title": "Versicherung",
+          "source_piece_sha256": "c97dce3a5bf105257d9d170dc6720a9c99f8ced92f9f0d39e816fbef2895abf4",
+          "content_sha256": "36c5d06d29ad01aab46e86c0bc66fcf0b30a879f91ab3ab114ca0d3ed8db9b82"
+        },
+        {
+          "id": "sec-05-03-steuern-und-abgaben",
+          "path": "chapters/05-formalitaeten-in-spanien/sections/03-steuern-und-abgaben.md",
+          "title": "Steuern und Abgaben",
+          "source_piece_sha256": "053b253a011e45f70219ecad9189bb91ffaabf8c67cc60de330ca94d5a3efddd",
+          "content_sha256": "ad0e6968c7b7a7fa211522041608c258394d5d5847a096649919de0592979776"
+        },
+        {
+          "id": "sec-05-04-ankern-und-bojenfelder",
+          "path": "chapters/05-formalitaeten-in-spanien/sections/04-ankern-und-bojenfelder.md",
+          "title": "Ankern und Bojenfelder",
+          "source_piece_sha256": "d2db8ad1b3e2ebe4b484b529745e3e888e582ff69948c8c4ed7e46c386272a85",
+          "content_sha256": "4b2b1732d924b0e4c4e16e21d899e85c760ca4d84dcdd613bc2efbc10f6aa452"
+        },
+        {
+          "id": "sec-05-05-charter",
+          "path": "chapters/05-formalitaeten-in-spanien/sections/05-charter.md",
+          "title": "Charter",
+          "source_piece_sha256": "a247a44976a76576f79af776db2023684039daa730a4dd1b08c610e6f317d5f0",
+          "content_sha256": "62eaed4196c663cccf497ee18dac3880a1bd808b9636ce61c0a2b828ab7cf191"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-06-sperr-und-schutzgebiete",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/06-sperr-und-schutzgebiete.md",
+      "source_manuscript_sha256": "ec89e3348c0447babfd53a300a66dfde312dae45479687004b166250fb37e66d",
+      "target_chapter_id": "ch-06-sperr-und-schutzgebiete",
+      "sections": [
+        {
+          "id": "sec-06-01-seegraswiesen",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/01-seegraswiesen.md",
+          "title": "Seegraswiesen",
+          "source_piece_sha256": "0dc3fca9a8885cd45611f0dd6d749ac71213adff2283dafdd8e6d12c8ec449f1",
+          "content_sha256": "7a424e24ce80b6783f435c5e8eafc9bcd27c329a377b3cc79df1da8e7d39dadf"
+        },
+        {
+          "id": "sec-06-02-bojenfelder",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/02-bojenfelder.md",
+          "title": "Bojenfelder",
+          "source_piece_sha256": "a4769b100a0d7edb4c864b0f9d93429f4c2d1925d2135069cdb24b480bd97844",
+          "content_sha256": "e9a66e8acc9a20827e27ee66b08cd75cec67cdbe0076c2081e02f814053d6208"
+        },
+        {
+          "id": "sec-06-03-nationalpark-cabrera",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/03-nationalpark-cabrera.md",
+          "title": "Nationalpark Cabrera",
+          "source_piece_sha256": "fb9fabefac803bdec6035b55b18030c8d9de100c69153fd24693d7b9751f5a4f",
+          "content_sha256": "88278a7b795b62f8f6a043b4a652803b264e373374a9c2af9bffc5d1e7cba6fb"
+        },
+        {
+          "id": "sec-06-04-meeresschutzgebiete",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/04-meeresschutzgebiete.md",
+          "title": "Meeresschutzgebiete",
+          "source_piece_sha256": "a3cdf377d48d711338ac6b9a16780dbeb30393e9c85219bb28573d8976c349bb",
+          "content_sha256": "0c55a99a9e3a460851193cf45b1487a9281d963037d15e4f1341e4d50481e4b3"
+        },
+        {
+          "id": "sec-06-05-militaerische-uebungsgebiete-und-kabel",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/05-militaerische-uebungsgebiete-und-kabel.md",
+          "title": "Militärische Übungsgebiete und Kabel",
+          "source_piece_sha256": "6f6db581bf4e47d28827ef082cd989de492dfa9e25c344b23bc4e0b8c61ae658",
+          "content_sha256": "8ac8e2a5189e31d3cbdcf00b15cdf2c73fb78d9cc1a8d9fbf40f8323467ebfae"
+        }
+      ]
+    }
+  ],
+  "unchanged_source_blobs": {
+    "quellen/gebietsskizze-20261204/README.md": {
+      "sha": "1595d6a13d5952145ef34160b11547ece51f46db",
+      "source_path": "quellen/gebietsskizze-20261204/README.md"
+    },
+    "quellen/gebietsskizze-20261204/bildfreigabe.json": {
+      "sha": "fbcdedf072df6e72e9f52eb0492815a1ddb7050a",
+      "source_path": "quellen/gebietsskizze-20261204/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-20261204/buchdaten.json": {
+      "sha": "9e6e6c943be9e5643ebd9b049921f523b5b1609d",
+      "source_path": "quellen/gebietsskizze-20261204/buchdaten.json"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.png": {
+      "sha": "71168db355a40934950c14ed8e5cd5bcc0fd3c7e",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.png"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.svg": {
+      "sha": "453ab5deaa807c70253c2fa101b6aca3e6ab9d9b",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-20261204/kuestenlinien.geojson": {
+      "sha": "2aa51780e69ce3d67146785accb359a6ac30aa69",
+      "source_path": "quellen/gebietsskizze-20261204/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-20261204/orte.json": {
+      "sha": "d538ccc2df6ca364ab1f2b13e068ccd034950019",
+      "source_path": "quellen/gebietsskizze-20261204/orte.json"
+    },
+    "quellen/gebietsskizze-band/README.md": {
+      "sha": "9464d6e0be5e47752be22498361f70ed0a15f960",
+      "source_path": "quellen/gebietsskizze-band/README.md"
+    },
+    "quellen/gebietsskizze-band/bildfreigabe.json": {
+      "sha": "cb1474ea9dbe4897c04844d7b07ce49bfe825d4b",
+      "source_path": "quellen/gebietsskizze-band/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-band/gebietsskizze.svg": {
+      "sha": "4de930e627725af071093e40cbe04f6625a081b1",
+      "source_path": "quellen/gebietsskizze-band/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-band/kleinere-orte.overpassql": {
+      "sha": "5b276dc130a1aee4c237ae399c04a7ea59ec5cf9",
+      "source_path": "quellen/gebietsskizze-band/kleinere-orte.overpassql"
+    },
+    "quellen/gebietsskizze-band/kuestenlinien.geojson": {
+      "sha": "2aa51780e69ce3d67146785accb359a6ac30aa69",
+      "source_path": "quellen/gebietsskizze-band/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-band/orte.json": {
+      "sha": "d538ccc2df6ca364ab1f2b13e068ccd034950019",
+      "source_path": "quellen/gebietsskizze-band/orte.json"
+    },
+    "quellen/gebietsskizze-band/orte.overpassql": {
+      "sha": "e7ec1959407e3ff84fc77e5ceb2640fc9accb93e",
+      "source_path": "quellen/gebietsskizze-band/orte.overpassql"
+    },
+    "sources/sources.yml": {
+      "sha": "9deda2e08738bb2cf4473de8ade11265426a5c03",
+      "source_path": "sources/sources.yml"
+    }
+  },
+  "approvals_inherited": false,
+  "public_show": false,
+  "notes": [
+    "Vorhandene Formulierungen und Zahlen werden nicht redaktionell überarbeitet.",
+    "Quell-Unterüberschriften werden als Ziel-Abschnittstitel geführt; verbleibende Überschriften eine Ebene angehoben.",
+    "Quellenabsätze bleiben beim letzten Abschnitt ihres bisherigen Zusammenhangs.",
+    "Alte Kapitel-/Abschnittsnummern und bandübergreifende Verweise sind vor Veröffentlichung zu überarbeiten.",
+    "Überblickskapitel bleiben eigene Grundlagenbände; keine stillschweigende Umwandlung in Vorworte.",
+    "Bilder behalten Quelldaten, beginnen hier jedoch als Entwurf. Keine Freigabe wurde übernommen."
+  ]
+}
