@@ -1,0 +1,136 @@
+{
+  "branch": "buch/revier-suedaegaeis-noerdliche-kykladen",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.14.27–14.37; gedruckte S.228–231, PDF-S.221–224.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-andros",
+      "sections": [
+        {
+          "title": "Andros: Ostbuchten",
+          "manuscript": "Andros ist hoch und bewaldet, im Winter tragen die Gipfel zeitweise Schnee. Korthi an der Ostseite bietet 9–17 m Sand und Bewuchs mit gutem Halt, ist bei Nordost bis Ost jedoch unsicher; Nordwind setzt beträchtliche Dünung hinein. Andros-Stadt liegt auf einer schmalen Landzunge zwischen Kastro und Paraporti. Tourlitis steht vorgelagert auf einer Felsbank. Südlich des nördlichen Molenkopfs nennt die NGA 10–20 m als Ankerraum. [@src-nga-pub132-2020-stand2024, Abschn. 14.34–14.35, S. 231]"
+        },
+        {
+          "title": "Gavrio und Batsi",
+          "manuscript": "Gavrios größere Bucht ist durch die sechs Gavrionisia-Inseln im Zugang gegliedert. Am inneren Hafen nennt die NGA 1,7–5 m, westlich des nördlichen Stegkopfs 6–7 m mit gutem Halt auf Bewuchs. Bei Nordwind treten schwere Fallböen auf. Batsi südöstlich davon bietet außen 11–14 m Sand und Schutz außer gegen Südwind; Fournos und Petros sind weitere Ankerbuchten mit 10–17 m. Im südlichen Teil der Gavrio-Bucht liegt das gefährliche Riff Vouvi. [@src-nga-pub132-2020-stand2024, Abschn. 14.36, S. 231]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-tinos",
+      "sections": [
+        {
+          "title": "Tinos und südliche Reeden",
+          "manuscript": "Tinos-Stadt besitzt einen Hafen hinter zwei Wellenbrechern; die NGA nennt 5–10 m am damaligen Hauptliegeplatz. Vom Ankern unmittelbar außerhalb rät sie ab, außer im Notfall auf 30–35 m. Agios Nikolaos südöstlich bietet 10–15 m festen Sand, doch schwere Nordwindböen bleiben möglich. Stavros westlich hat 18–36 m, schlechten Halt und heftige Nordböen. Der Schutz der Insel vor direktem Nordseegang beseitigt die Fallböengefahr nicht. [@src-nga-pub132-2020-stand2024, Abschn. 14.33–14.34, S. 230]"
+        },
+        {
+          "title": "Panormos und Disvato",
+          "manuscript": "Panormos an der Nordseite bietet ortskundigen kleinen Fahrzeugen Schutz am Westufer. Planitis am Zugang ist durch einen schmalen Hals mit Tinos verbunden. Die Disvato-Straße zwischen Tinos und Andros ist in der Mitte tief und frei; bei Nordwind setzt der Strom südwestlich. Die NGA nennt sie für schwach motorisierte nordwestwärts fahrende Fahrzeuge als günstigere Alternative zur stärker durchströmten Kafireas-Straße. Ufernah stehen jedoch Inselchen und Felsen vor. [@src-nga-pub132-2020-stand2024, Abschn. 14.34, S. 230–231]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-syros",
+      "sections": [
+        {
+          "title": "Syros und Ermoupolis",
+          "manuscript": "Ermoupolis steigt an der Ostküste in zwei mit weißen Häusern besetzten Hügeln auf, beide von Kirchen gekrönt. Der Hafen liegt hinter zwei Wellenbrechern; im Quellenstand nennt die NGA an der Nordseite 5,5–9,1 m. Südlich prägen Werften, Werkstätten und Tanks das Hafenbild. Der Zugang führt südwestlich oder nördlich von Didimi, dessen Umgebung weitere Inselchen, Riffe und Unterwasserhindernisse besitzt. [@src-nga-pub132-2020-stand2024, Abschn. 14.27–14.29, S. 228–229]"
+        },
+        {
+          "title": "Reeden und Finikas",
+          "manuscript": "Die unmittelbare Außenreede bezeichnet die NGA wegen Bewuchs und schlechten Halts als wenig geeignet. Südlich Didimi findet sich sommerlich Schutz gegen Nord auf 20 m; südwestlich davon nennt die Vorlage bei Nordost 22–33 m groben Sand und Muscheln mit Bewuchsflecken. Ankerverbotsflächen und Kabelkorridore bleiben ausgenommen. Finikas im Südwesten besitzt einen kleinen Yachthafen und ortskundig nutzbaren Ankerraum; Inselchen stehen in seiner westlichen und südöstlichen Anfahrt. [@src-nga-pub132-2020-stand2024, Abschn. 14.28–14.29, S. 228–229]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-mykonos-und-delos",
+      "sections": [
+        {
+          "title": "Mykonos: westliche Hafenräume",
+          "manuscript": "Die NGA beschreibt Mykonos-Stadt mit kleinem Hafen, 4–7 m am Kleinfahrzeugkai und tieferen Fährliegeplätzen. Tourlos nördlich ist West und Südwest ausgesetzt, bietet im Sommer aber Schutz vor Nordost. Die dortige Baumeldung von 1996 ist ausdrücklich historisch und kein heutiger Hafenplan. Korfos südlich der Stadt ist nach Norden offen und besitzt 22–24 m festen Sand; eine Kraftwerksleitung reicht in die Bucht. [@src-nga-pub132-2020-stand2024, Abschn. 14.31–14.32, S. 230]"
+        },
+        {
+          "title": "Ornos, Südküste und Delos",
+          "manuscript": "Ornos bietet nahe dem Kopf 6–12 m mit gutem Halt; über den niedrigen Isthmus nach Korfos bläst Nordwind jedoch kräftig. Agia Anna an der Südküste hat 16–18 m festen Sand. Delos und Rinia westlich besitzen einen durch Inselchen geteilten Kanal mit starkem Nordwindstrom; sein westlicher enger Weg hat 7–9 m. Die NGA dokumentiert eine Erlaubnispflicht für Annäherung innerhalb 0,2 sm an Delos und für das Anlanden. Die antike Uferanlage ist kein allgemeiner Yachtliegeplatz. [@src-nga-pub132-2020-stand2024, Abschn. 14.30–14.32, S. 229–230]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-hnhs-ntm-20261204",
+      "type": "webpage",
+      "title": "Notices to Mariners",
+      "author": [
+        {
+          "literal": "Hellenic Navy Hydrographic Service"
+        }
+      ],
+      "URL": "https://hnhs.gr/en/online-services/notices-to-mariners/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "map": {
+    "bbox": [
+      24.6,
+      37.2,
+      25.72,
+      38.2
+    ],
+    "places": [
+      {
+        "label": "Andros",
+        "lat": 37.833333333333336,
+        "lon": 24.833333333333332,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "14.34, S.231"
+      },
+      {
+        "label": "Gavrio",
+        "lat": 37.86666666666667,
+        "lon": 24.733333333333334,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "14.36, S.231"
+      },
+      {
+        "label": "Tinos-Stadt",
+        "lat": 37.53333333333333,
+        "lon": 25.166666666666668,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "14.34, S.230"
+      },
+      {
+        "label": "Ermoupolis",
+        "lat": 37.43333333333333,
+        "lon": 24.95,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "14.29, S.228"
+      },
+      {
+        "label": "Mykonos-Stadt",
+        "lat": 37.45,
+        "lon": 25.333333333333332,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "14.32, S.230"
+      },
+      {
+        "label": "Delos",
+        "lat": 37.38333333333333,
+        "lon": 25.266666666666666,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "14.30, S.229"
+      }
+    ],
+    "labels": [],
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+  },
+  "cover_back": "Andros und Tinos bilden den nördlichen Rand der Kykladen. Syros liegt südwestlich, Mykonos mit Delos und Rinia südöstlich davon. Die größeren Meerengen verbinden diese Inseln, während Gavrio, Tinos-Stadt und Ermoupolis sowie die westlichen Mykonos-Buchten eigene Hafen- und Reedenräume bilden.\n\nHohe bewaldete Berge auf Andros und Tinos stehen kahleren Inselkonturen bei Syros und Mykonos gegenüber. Die Ufer sind oft steil und von Inselchen begleitet. Ermoupolis steigt in zwei bebauten Hügeln auf; Delos besitzt eine niedrige antike Uferlandschaft im engen Raum zwischen Nachbarinseln.\n\nNordwindstrom und Fallböen unterscheiden die Passagen voneinander. Gavrio bietet inneren Schutz, Korthi bleibt Ost- und Nordostwetter ausgesetzt. Vor Syros erschwert Bewuchs den Ankerhalt, bei Tinos treten heftige Böen auf. Um Delos kommen Zugangsbeschränkungen zu den engen Fahrwassern und vorgelagerten Felsen hinzu."
+}

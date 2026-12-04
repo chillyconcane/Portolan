@@ -1,23 +1,12 @@
 # Kapitel 2 – Tinos
 
-## Kurzbeschreibung
-
-Stadthafen und Buchten von Tinos.
-
-## Ziel des Kapitels
-
-Tinos so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `revision` |
+| 2.1 | Tinos und südliche Reeden | `revision` |
+| 2.2 | Panormos und Disvato | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
