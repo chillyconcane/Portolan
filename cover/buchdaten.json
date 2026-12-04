@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-marokko-und-algerien-westalgerien",
+  "source_commit": "153665f8e86fef426fe49b9d33450df5ed772855",
+  "title": "Westalgerien",
+  "title_short": "Westalgerien",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

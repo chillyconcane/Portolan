@@ -1,0 +1,173 @@
+{
+  "branch": "buch/revier-marokko-und-algerien-westalgerien",
+  "source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.1–6.16, gedruckte S. 105–116, PDF-S. 114–125. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-ghazaouet-und-die-iles-habibas",
+      "sections": [
+        {
+          "title": "Ghazaouet: Hafen und Reede",
+          "manuscript": "Ghazaouet liegt östlich der Grenzmündung Oued Kiss und ist ein Handels-, Fähr- und Massenguthafen. Les Deux Frères, zwei säulenartige Felsen an der Südseite der Einfahrt, und das Plateau de Touent bestimmen das Nahbild. Die NGA beschreibt einen 225 m breiten äußeren und 166 m breiten inneren Kanal; die Tiefenangaben lauten 12 bis 20 m außen und 10 m innen. Regelmäßige Baggerung ist ausdrücklich genannt. Die offene Reede nördlich des Wellenbrechers besitzt 18 bis 22 m über feinem Sand, ist aber bei schlechtem Wetter nicht empfohlen. Westwind schickt Dünung in die Einfahrt und den Westhafen. [@src-nga-pub131-2025, Abschn. 6.3–6.4, S. 105–107]"
+        },
+        {
+          "title": "Habibas und die Inselgefahren",
+          "manuscript": "Die Habibas bestehen aus zwei Inseln sowie vielen Felsen und Inselchen. Die Passage zwischen den Hauptinseln ist unrein. Im Kanal zur Festlandküste verlangt die NGA mindestens 1 sm Abstand zu den Inseln; die Strömungen sind stark und unregelmäßig. Weiter östlich liegen Les Moules mit vorgelagerten Untiefen und Île Plane. Vesta Rock nordnordwestlich Île Planes besitzt 3,7 m und bricht bei mäßiger See nicht. Die fehlende Brandung ist daher kein Freihaltungsmerkmal. [@src-nga-pub131-2025, Abschn. 6.2, S. 105]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-beni-saf",
+      "sections": [
+        {
+          "title": "Beni Saf: Einfahrt und Versandung",
+          "manuscript": "Beni Saf ist ein künstlicher, überwiegend von der Fischerei genutzter Hafen. Die NGA nennt 160 m Einfahrtsbreite; vor dem Eingang setzt ein Strom ostwärts. Eine Sandbank zieht vom Wellenbrecherkopf rund 320 m nordöstlich vor. Die Hafentiefen ändern sich durch Versandung. Bei schwerem Wetter kann See bis 1 sm vor der Küste brechen; Einlaufen ist dann gefährlich. Bei frischem Nord- oder Nordwestwind bezeichnet die Quelle die Einfahrt als schwierig und ortskundige Hilfe als erforderlich. [@src-nga-pub131-2025, Abschn. 6.6, S. 108]"
+        },
+        {
+          "title": "Rachgoun und die westliche Küste",
+          "manuscript": "Île Leila beziehungsweise Rachgoun liegt vor Cap d’Acra und ist felsengesäumt. Die NGA beschreibt den breiten Kanal südlich der Insel mit meist ostsetzendem Strom und Schutz gegen Nord und Nordwest. Sand und Schlamm wechseln mit zahlreichen Felsstellen. Honaïne weiter westlich bietet kleinen ortskundigen Fahrzeugen auf 6 m Schutz, bleibt aber nach Nordwest offen. Die Passage landwärts der Île de Mokrane ist durch Felsen versperrt. [@src-nga-pub131-2025, Abschn. 6.2, 6.5, S. 105, 107]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-oran-und-mers-el-kebir",
+      "sections": [
+        {
+          "title": "Golfe d’Oran und Mers el-Kébir",
+          "manuscript": "Der Golf liegt zwischen Cap Falcon und Cap de l’Aiguille. Mers el-Kébir ist in der NGA ausdrücklich Militärhafen; Handels-, Fischerei- und Freizeitfahrzeuge dürfen Zufahrt und Ansteuerungsraum nur mit Genehmigung der Marinebehörden in Oran benutzen. Auch außerhalb der Wellenbrecher besteht ein definierter Militärbereich mit Anker-, Fischerei- und Tauchverbot. Die beschriebenen großen Hafentiefen begründen somit keine zivile Ausweichmöglichkeit. Nord- bis Ostwinde und Fallböen können Liegeplätze beziehungsweise Einfahrt stark belasten. [@src-nga-pub131-2025, Abschn. 6.9–6.10, S. 108–109]"
+        },
+        {
+          "title": "Oran: Handelsbecken, Strom und Reede",
+          "manuscript": "Oran liegt östlich Mers el-Kébirs hinter Wellenbrechern. Die NGA unterscheidet sieben Becken; der Vieux Port dient Hafenfahrzeugen und Freizeitbooten. Westwind hebt, Ostwind senkt den Wasserstand; die Differenz kann nach Quelle 0,7 m erreichen. Bei Weststurm setzt Strom südwärts über die Einfahrt. Als äußere Reede nennt die NGA 26 bis 40 m außerhalb der Sperrflächen. Kabel, Pflichtlotsung und das örtliche Verkehrstrennungssystem gehören zum Quellenstand Juli 2025 und sind vor der Ansteuerung amtlich zu bestätigen. [@src-nga-pub131-2025, Abschn. 6.11, S. 109–111]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-arzew-und-mostaganem",
+      "sections": [
+        {
+          "title": "Arzew und Bethioua",
+          "manuscript": "Der Golf umfasst Arzew im Westen, den Erdgas- und Tankerhafen Bethioua am Scheitel und Mostaganem im Osten. Niedrige Ufer können vor zurückliegenden Hügeln weiter entfernt erscheinen, als sie sind. Bei starkem Nordwest- oder Nordwind wird See von der Ostküste in Richtung Arzew abgelenkt. Vor Arzew liegen Banc de Madrague mit 9,3 m und Trois Doigts mit 4,3 m. Rohrleitungen, Einpunktliegeplätze und Sicherheitszonen strukturieren den Industriehafenraum. Die NGA erlaubt Ankern nordöstlich Bethiouas nur ausnahmsweise und nach Zustimmung. Der Hafenbetreiber erläutert den örtlichen Lotsendienst, bestätigt aber damit keine freien Yachtliegeplätze. [@src-arzew-west] [@src-nga-pub131-2025, Abschn. 6.13–6.15, S. 111–115]"
+        },
+        {
+          "title": "Mostaganem",
+          "manuscript": "Mostaganem ist ein kleiner Handels- und Fischereihafen am Ostufer. Weiße Stadtbauten heben sich gegen graue Hügel ab. Die Küstenbank reicht bis vor die südwestliche Zufahrt. Die Reede ist vollständig offen; Wind zwischen West und Nord macht sie gefährlich. Für Winter und Frühjahr nennt die NGA häufige Hafenschließungen bei starkem Nord- und Westwind und hoher See. Außer in Notfällen erfolgt die Einfahrt im beschriebenen Stand nicht nachts. Die Sedimentzunge der Cheliff-Mündung nördlich des Hafens wächst seewärts und verlangt Abstand. [@src-nga-pub131-2025, Abschn. 6.13, 6.16, S. 112, 115–116]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-arzew-west",
+      "type": "webpage",
+      "title": "Entreprise Portuaire d’Arzew – Activités et pilotage",
+      "author": [
+        {
+          "literal": "Entreprise Portuaire d’Arzew"
+        }
+      ],
+      "URL": "https://www.arzewports.dz/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    }
+  ],
+  "map": {
+    "bbox": [
+      -2.25,
+      34.98,
+      0.3,
+      36.25
+    ],
+    "places": [
+      {
+        "label": "Ghazaouet",
+        "lat": 35.1,
+        "lon": -1.8666666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "6.4, S. 105 / PDF 114"
+      },
+      {
+        "label": "Habibas",
+        "lat": 35.71666666666667,
+        "lon": -1.1333333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "6.2, S. 105 / PDF 114"
+      },
+      {
+        "label": "Beni Saf",
+        "lat": 35.3,
+        "lon": -1.3833333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "6.6, S. 108 / PDF 117"
+      },
+      {
+        "label": "Oran",
+        "lat": 35.7,
+        "lon": -0.6333333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "6.11, S. 109 / PDF 118"
+      },
+      {
+        "label": "Arzew",
+        "lat": 35.85,
+        "lon": -0.3,
+        "source": "src-nga-pub131-2025",
+        "locator": "6.14, S. 112 / PDF 121"
+      },
+      {
+        "label": "Mostaganem",
+        "lat": 35.93333333333333,
+        "lon": 0.08333333333333333,
+        "source": "src-nga-pub131-2025",
+        "locator": "6.16, S. 115 / PDF 124"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Ghazaouet",
+        "lon": -1.8666666666666667,
+        "lat": 35.1,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Habibas",
+        "lon": -1.1333333333333333,
+        "lat": 35.71666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Beni Saf",
+        "lon": -1.3833333333333333,
+        "lat": 35.3,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Oran",
+        "lon": -0.6333333333333333,
+        "lat": 35.7,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Arzew",
+        "lon": -0.3,
+        "lat": 35.85,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Mostaganem",
+        "lon": 0.08333333333333333,
+        "lat": 35.93333333333333,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+  },
+  "cover_back": "Westalgeriens Küste verbindet Ghazaouet und Beni Saf mit den Inselgruppen vor Oran sowie dem großen Golf von Arzew. Felsige Kaps und Kliffs wechseln mit niedrigen Ufern. Mers el-Kébir, Oran, Arzew, Bethioua und Mostaganem besitzen deutlich unterschiedliche Hafenfunktionen und Zufahrten.\n\nDie Habibas und weitere Inseln liegen in strömungsreichen Gewässern vor dem Festland. Zwischen sichtbaren Felsköpfen setzen sich Riffe und Untiefen fort. An Land folgen Fischerei- und Handelsbecken, militärische Anlagen sowie ausgedehnte Öl- und Gasterminals mit eigenen Sicherheitsflächen und Leitungen.\n\nWest- und Nordwinde belasten viele Reeden und Hafeneinfahrten. Bei Beni Saf kommen Versandung und weit vorgelagerte Brandung hinzu; Mostaganems Reede bleibt vollständig offen. Windbedingte Wasserstandsänderungen und lokale Gegenströme ergänzen die Unterschiede zwischen geschützten Becken und den äußeren Liegeräumen."
+}
