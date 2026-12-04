@@ -85,16 +85,37 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Großer Golf und Witterung
       path: chapters/01-al-buwairat-und-sirte/sections/01-ueberblick.md
+    - id: sec-01-02-al-buwairat-und-sirte
+      title: Al-Buwairat und Sirte
+      path: chapters/01-al-buwairat-und-sirte/sections/02-al-buwairat-und-sirte.md
+    - id: sec-01-03-ras-as-sultan-und-die-westlichen-oelanlagen
+      title: Ras as Sultan und die westlichen Ölanlagen
+      path: chapters/01-al-buwairat-und-sirte/sections/03-ras-as-sultan-und-die-westlichen-oelanlagen.md
+    - id: sec-01-04-laenderhinweis-vom-04-12-2026
+      title: Länderhinweis vom 04.12.2026
+      path: chapters/01-al-buwairat-und-sirte/sections/04-laenderhinweis-vom-04-12-2026.md
   - id: ch-02-die-oelhaefen-der-syrte
     title: Die Ölhäfen der Syrte
     path: chapters/02-die-oelhaefen-der-syrte
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: 'Es Sider: offene Ladereede'
       path: chapters/02-die-oelhaefen-der-syrte/sections/01-ueberblick.md
+    - id: sec-02-02-ras-lanuf-hafen-und-aussenliegeplaetze
+      title: 'Ras Lanuf: Hafen und Außenliegeplätze'
+      path: chapters/02-die-oelhaefen-der-syrte/sections/02-ras-lanuf-hafen-und-aussenliegeplaetze.md
+    - id: sec-02-03-betreiberbeschreibung-ras-lanuf
+      title: Betreiberbeschreibung Ras Lanuf
+      path: chapters/02-die-oelhaefen-der-syrte/sections/03-betreiberbeschreibung-ras-lanuf.md
+    - id: sec-02-04-brega-und-die-flache-innere-golfkueste
+      title: Brega und die flache innere Golfküste
+      path: chapters/02-die-oelhaefen-der-syrte/sections/04-brega-und-die-flache-innere-golfkueste.md
+    - id: sec-02-05-zueitina-und-die-ostseite
+      title: Zueitina und die Ostseite
+      path: chapters/02-die-oelhaefen-der-syrte/sections/05-zueitina-und-die-ostseite.md
 public:
   show: true
 style:
@@ -118,3 +139,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

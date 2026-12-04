@@ -1,1 +1,64 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:29+00:00'
+  by: chillyconcane
+  commit: 2aa61d29b15af8a509ead2f0ee227ee5bc8816b3
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-01-02-al-buwairat-und-sirte
+  action: granted
+  at: '2026-12-04T21:38:29+00:00'
+  by: chillyconcane
+  commit: 2aa61d29b15af8a509ead2f0ee227ee5bc8816b3
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-01-03-ras-as-sultan-und-die-westlichen-oelanlagen
+  action: granted
+  at: '2026-12-04T21:38:29+00:00'
+  by: chillyconcane
+  commit: 2aa61d29b15af8a509ead2f0ee227ee5bc8816b3
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-01-04-laenderhinweis-vom-04-12-2026
+  action: granted
+  at: '2026-12-04T21:38:29+00:00'
+  by: chillyconcane
+  commit: 2aa61d29b15af8a509ead2f0ee227ee5bc8816b3
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:38:29+00:00'
+  by: chillyconcane
+  commit: 2aa61d29b15af8a509ead2f0ee227ee5bc8816b3
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-02-ras-lanuf-hafen-und-aussenliegeplaetze
+  action: granted
+  at: '2026-12-04T21:38:29+00:00'
+  by: chillyconcane
+  commit: 2aa61d29b15af8a509ead2f0ee227ee5bc8816b3
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-03-betreiberbeschreibung-ras-lanuf
+  action: granted
+  at: '2026-12-04T21:38:29+00:00'
+  by: chillyconcane
+  commit: 2aa61d29b15af8a509ead2f0ee227ee5bc8816b3
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-04-brega-und-die-flache-innere-golfkueste
+  action: granted
+  at: '2026-12-04T21:38:29+00:00'
+  by: chillyconcane
+  commit: 2aa61d29b15af8a509ead2f0ee227ee5bc8816b3
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-05-zueitina-und-die-ostseite
+  action: granted
+  at: '2026-12-04T21:38:29+00:00'
+  by: chillyconcane
+  commit: 2aa61d29b15af8a509ead2f0ee227ee5bc8816b3
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'

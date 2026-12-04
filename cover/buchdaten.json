@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-tunesien-und-libyen-grosse-syrte",
+  "source_commit": "2aa61d29b15af8a509ead2f0ee227ee5bc8816b3",
+  "title": "Große Syrte",
+  "title_short": "Große Syrte",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
