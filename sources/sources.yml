@@ -14,8 +14,7 @@ references:
     license: gemeinfrei (17 U.S.C. § 105)
 - id: src-nga-pub113-2011
   type: book
-  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of
-    Europe and Africa, the Mediterranean Sea, Black Sea and Azovskoye More'
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea, Black Sea and Azovskoye More'
   author:
   - literal: National Geospatial-Intelligence Agency
   issued:
@@ -164,8 +163,7 @@ references:
     kind: web
 - id: src-web-figaro-alonissos-2026
   type: webpage
-  title: 'Parc marin d''Alonissos : quelles règles pour naviguer dans les Sporades
-    du Nord (19.8.2026)'
+  title: 'Parc marin d''Alonissos : quelles règles pour naviguer dans les Sporades du Nord (19.8.2026)'
   author:
   - literal: Figaro Nautisme
   URL: https://figaronautisme.meteoconsult.fr/actus-nautisme-escales/2026-08-19/91241-parc-marin-dalonissos-quelles-regles-pour-naviguer-dans-les-sporades-du-nord
@@ -174,8 +172,7 @@ references:
     kind: web
 - id: src-web-hnhs-katalog-2017
   type: webpage
-  title: 'Hellenic Navy Hydrographic Service: Catalogue of Nautical Charts and Publications
-    (12.10.2017)'
+  title: 'Hellenic Navy Hydrographic Service: Catalogue of Nautical Charts and Publications (12.10.2017)'
   author:
   - literal: Hellenic Navy Hydrographic Service
   URL: https://iho.int/mtg_docs/enc/enc_availability/BckupCharts/Greece_HNHS_CATALOG_EN_20171012.pdf
@@ -210,8 +207,7 @@ references:
     kind: web
 - id: src-web-itu-navtex-2011
   type: webpage
-  title: Coast stations participating in the NAVTEX services (GMDSS.1/Circ.13, Annex
-    7)
+  title: Coast stations participating in the NAVTEX services (GMDSS.1/Circ.13, Annex 7)
   author:
   - literal: Internationale Fernmeldeunion (ITU)
   URL: https://www.itu.int/net/ITU-R/terrestrial/docs/mars/Preface/Table4_CoastStationsParticipatingInTheNAVTEX-services.pdf
@@ -233,8 +229,7 @@ references:
     kind: web
 - id: src-web-mfa-ees-2026
   type: webpage
-  title: New EU Digital Entry/Exit System takes full effect on the 10th of April 2026
-    (16.4.2026)
+  title: New EU Digital Entry/Exit System takes full effect on the 10th of April 2026 (16.4.2026)
   author:
   - family: Griechisches Außenministerium
     given: Botschaft Dublin
@@ -266,8 +261,7 @@ references:
     kind: web
 - id: src-web-noonsite-etl-2024
   type: webpage
-  title: 'Greece: New Digital Transit Log System for Foreign Yachts (16.8.2024, ergänzt
-    April 2025)'
+  title: 'Greece: New Digital Transit Log System for Foreign Yachts (16.8.2024, ergänzt April 2025)'
   author:
   - literal: Noonsite
   URL: https://www.noonsite.com/news/greece-new-digital-transit-log-system-for-foreign-yachts/
@@ -413,3 +407,27 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub131-2025
+  type: book
+  title: Sailing Directions (Enroute) Western Mediterranean, Pub. 131
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '19'
+  issued:
+    date-parts:
+    - - 2025
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/Publications/SDEnroute
+  note: Nutzer-Originalfassung; berichtigt bis 5. Juli 2025. Quellenstand, keine pauschale Bestätigung heutiger Navigationsgültigkeit.
+- id: src-hnhs-ntm-20261204
+  type: webpage
+  title: Notices to Mariners
+  author:
+  - literal: Hellenic Navy Hydrographic Service
+  URL: https://hnhs.gr/en/online-services/notices-to-mariners/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 4
+  note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.

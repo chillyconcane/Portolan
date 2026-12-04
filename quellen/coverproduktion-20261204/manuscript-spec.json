@@ -1,0 +1,134 @@
+{
+  "branch": "buch/revier-nordaegaeis-samos-ikaria-und-fourni",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.18.26–18.27,19.2–19.4; gedruckte S.273,279–280, PDF-S.259,263–264.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-vathy",
+      "sections": [
+        {
+          "title": "Vathy: tiefer Einschnitt an der Nordküste",
+          "manuscript": "Vathy liegt an der Ostseite des niedrigen Kopfs einer großen, von bewaldeten Hügeln gesäumten Bucht. Ein kleiner, durch Mole geschützter Hafen besitzt nach der NGA 2–8 m an den Kais. Vor dem Hafen sind 5–18 m Schlick beschrieben, im weiteren Innenraum 10–38 m bei gutem Halt. Von März bis Oktober vorherrschender Nordwestwind setzt jedoch häufig schwere Dünung in die Bucht. Westnordwestlich der Einfahrt liegen Kraftwerk und ein gesonderter Tanker-Tonnenliegeplatz mit Leitung. [@src-nga-pub132-2020-stand2024, Abschn. 19.3, S. 279]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-pythagorio",
+      "sections": [
+        {
+          "title": "Pythagorio und die südöstliche Anfahrt",
+          "manuscript": "Pythagorio liegt westlich Kap Fonias und ist von Südwesten durch einen Wellenbrecher geschützt. Ein befestigtes Kloster und eine Kirche stehen nahe seiner Wurzel. Die NGA nennt an der Nordseite des Wellenbrechers 5–8 m. Bei Nordwind beschreibt sie Ankerraum in den Buchten östlich und westlich des Hafens. Weiter östlich führt die Samos-Straße mit kräftigem Strom am Inselchen Baytak vorbei; im nördlichen Weg treten starke Stromkabbelungen auf und eine 9-m-Stelle liegt nordöstlich des Inselchens. [@src-nga-pub132-2020-stand2024, Abschn. 19.3–19.4, S. 279–280]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-karlovasi-und-marathokampos",
+      "sections": [
+        {
+          "title": "Karlovasi",
+          "manuscript": "Karlovasi an der Nordwestküste besitzt einen kleinen befestigten Hafen hinter zwei Wellenbrechern. Die NGA nennt allgemein bis 4 m und am Hauptkai 3,6–5,6 m. Die Einfahrt ist an der Oberfläche 145 m breit, der für den damals maximalen Tiefgang angenommene sichere Bereich jedoch nur 55 m. Bauarbeiten tragen den Meldestand 2007. Nordwestlich des westlichen Wellenbrecherkopfs nennt die Quelle 27–37 m auf Sand und Bewuchs. [@src-nga-pub132-2020-stand2024, Abschn. 19.2, S. 279]"
+        },
+        {
+          "title": "Marathokampos und Fallböen",
+          "manuscript": "Marathokampos liegt am Kopf einer südlichen Einbuchtung, das Dorf oberhalb eines kleinen geschützten Hafens. Die NGA rät vom Ankern in der weiten Bucht wegen gefährlicher Fallböen bei Nordwind ab. Die drei kahlen, weißen Spitzen des 1.434 m hohen Kerkis überragen den westlichen Inselteil. Ein kleiner beschränkter Bereich dient nach der Vorlage der Sprengung von Explosivstoffen; die damaligen Grenzen sind kartengebunden. [@src-nga-pub132-2020-stand2024, Abschn. 19.2–19.3, S. 279]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-ikaria",
+      "sections": [
+        {
+          "title": "Ikaria: Gebirgsküste und Evdilos",
+          "manuscript": "Ikaria bildet eine lange schmale Gebirgsinsel mit Gipfeln von 610–1.037 m. Drapanon im Nordosten ist flach, Papas im Südwesten fällt steil ins Meer. Armenistis im Nordwesten besitzt südöstlich eine kleine Bucht mit 31 m als Ankerstelle bei Südwind. Evdilos weiter östlich liegt an einer kleinen Bucht hinter einem nach Osten reichenden Wellenbrecher. Die NGA beschreibt dort einen Kleinfahrzeughafen, ohne vollständigen aktuellen Tiefenplan. [@src-nga-pub132-2020-stand2024, Abschn. 18.27, S. 273]"
+        },
+        {
+          "title": "Agios Kirykos",
+          "manuscript": "Agios Kirykos an der Südseite ist durch einen 300 m langen befestigten Molenkörper geprägt. Der Fährliegeplatz an dessen Nordseite besitzt im Quellenstand 6–7 m. Im nördlichen Hafenraum nennt die NGA 7–9 m für kleine Fahrzeuge, bezeichnet den Schutz jedoch ausdrücklich als schlecht, weil der Raum zwischen Nordost und Südost offen bleibt. Die auffällige blau gekuppelte Kirche dient als Landmarke. [@src-nga-pub132-2020-stand2024, Abschn. 18.27, S. 273]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-fourni",
+      "sections": [
+        {
+          "title": "Fourni: Inseln und Strom",
+          "manuscript": "Die Fourni-Gruppe besteht aus Inseln, Felsen und kleinen Schutzbuchten, deren Nutzung Ortskenntnis voraussetzt. Fourni, die Hauptinsel, besitzt zwei durch einen schmalen Hals verbundene Teile. Thymaina liegt westlich; Alatonisi bildet die südwestliche Außengefahr, mit einer isolierten flachen Stelle westsüdwestlich davor. In der Passage zwischen Fourni und Samos beschreibt die NGA nordwärts setzenden Strom und verworrene See. [@src-nga-pub132-2020-stand2024, Abschn. 18.26, S. 273]"
+        },
+        {
+          "title": "Korseon und enger innerer Weg",
+          "manuscript": "Korseon an der Westseite Fournis bietet kleinen Fahrzeugen guten Ankerraum auf Sand und Bewuchs, ist aber Wind zwischen West und Nord ausgesetzt. Zwei Windmühlen stehen südwestlich des Orts; ein kleiner Pier liegt hinter einem Wellenbrecher. Die Passage zwischen Thymaina und Fourni ist laut NGA nur bei Notwendigkeit zu nutzen. Der durch Diaporoi eingeengte Weg besitzt 137 m Breite und 18 m geringste Tiefe; große Tiefe beseitigt dort weder Enge noch Stromrisiko. [@src-nga-pub132-2020-stand2024, Abschn. 18.26, S. 273]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-hnhs-ntm-20261204",
+      "type": "webpage",
+      "title": "Notices to Mariners",
+      "author": [
+        {
+          "literal": "Hellenic Navy Hydrographic Service"
+        }
+      ],
+      "URL": "https://hnhs.gr/en/online-services/notices-to-mariners/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "map": {
+    "bbox": [
+      25.85,
+      37.4,
+      27.15,
+      37.9
+    ],
+    "places": [
+      {
+        "label": "Vathy",
+        "lat": 37.75,
+        "lon": 26.966666666666665,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "19.3, S.279"
+      },
+      {
+        "label": "Pythagorio",
+        "lat": 37.68333333333333,
+        "lon": 26.95,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "19.3, S.279"
+      },
+      {
+        "label": "Karlovasi",
+        "lat": 37.8,
+        "lon": 26.683333333333334,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "19.2, S.279"
+      },
+      {
+        "label": "Ikaria",
+        "lat": 37.6,
+        "lon": 26.166666666666668,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "18.27, S.273"
+      },
+      {
+        "label": "Fourni",
+        "lat": 37.583333333333336,
+        "lon": 26.5,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "18.26, S.273"
+      }
+    ],
+    "labels": [],
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+  },
+  "cover_back": "Samos liegt vor der türkischen Küste, Ikaria westlich davon und Fourni im südlichen Zwischenraum. Vathy öffnet sich an Samos Nordseite, Pythagorio liegt im Südosten. Karlovasi und Marathokampos bilden eigene Hafenräume am Westteil; auf Ikaria verbinden Evdilos und Agios Kirykos die beiden Küstenseiten.\n\nHohe Gebirge und steile Hänge bestimmen Samos und Ikaria. Fourni besteht dagegen aus mehreren Inseln, Felsen und schmalen Zwischenräumen. Tiefe äußere Meerengen umgeben kleinere Buchten, deren Zugänge und Schutzrichtung sich stark unterscheiden und die vielfach nur mit Ortskenntnis sinnvoll zu nutzen sind.\n\nNordwestwind setzt Dünung nach Vathy, während Nordwind gefährliche Fallböen in Marathokampos erzeugt. Die Samos-Straße besitzt kräftigen Strom und Kabbelwasser. Bei Fourni trifft nordwärts setzender Strom auf ein eng gegliedertes Inselrevier; natürlicher Buchtenraum und tatsächlicher Hafenschutz bleiben voneinander zu unterscheiden."
+}

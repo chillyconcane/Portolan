@@ -85,7 +85,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: 'Vathy: tiefer Einschnitt an der Nordküste'
       path: chapters/01-vathy/sections/01-ueberblick.md
   - id: ch-02-pythagorio
     title: Pythagorio
@@ -93,7 +93,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Pythagorio und die südöstliche Anfahrt
       path: chapters/02-pythagorio/sections/01-ueberblick.md
   - id: ch-03-karlovasi-und-marathokampos
     title: Karlovasi und Marathokampos
@@ -101,27 +101,40 @@ structure:
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Karlovasi
       path: chapters/03-karlovasi-und-marathokampos/sections/01-ueberblick.md
+    - id: sec-03-02-marathokampos-und-fallboeen
+      title: Marathokampos und Fallböen
+      path: chapters/03-karlovasi-und-marathokampos/sections/02-marathokampos-und-fallboeen.md
   - id: ch-04-ikaria
     title: Ikaria
     path: chapters/04-ikaria
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: 'Ikaria: Gebirgsküste und Evdilos'
       path: chapters/04-ikaria/sections/01-ueberblick.md
+    - id: sec-04-02-agios-kirykos
+      title: Agios Kirykos
+      path: chapters/04-ikaria/sections/02-agios-kirykos.md
   - id: ch-05-fourni
     title: Fourni
     path: chapters/05-fourni
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: 'Fourni: Inseln und Strom'
       path: chapters/05-fourni/sections/01-ueberblick.md
+    - id: sec-05-02-korseon-und-enger-innerer-weg
+      title: Korseon und enger innerer Weg
+      path: chapters/05-fourni/sections/02-korseon-und-enger-innerer-weg.md
 sources:
   enabled: true
   bibliography:
     title: Für die Recherche verwendete Quellen
 public:
   show: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
