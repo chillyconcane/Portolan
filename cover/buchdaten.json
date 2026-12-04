@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-cote-d-azur-die-kueste-der-maures-und-der-golf-von-saint-tropez",
+  "source_commit": "ce28ed42197fcd3d731472c34a6989f91f129737",
+  "title": "Die Küste der Maures und der Golf von Saint-Tropez",
+  "title_short": "Die Küste der Maures und der Golf von Saint-Tropez",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

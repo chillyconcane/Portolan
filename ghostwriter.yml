@@ -85,24 +85,33 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Cavalaire und Cap Lardier
       path: chapters/01-cavalaire-und-die-baie-de-cavalaire/sections/01-ueberblick.md
+    - id: sec-01-02-briande-und-taillat
+      title: Briande und Taillat
+      path: chapters/01-cavalaire-und-die-baie-de-cavalaire/sections/02-briande-und-taillat.md
   - id: ch-02-cap-camarat-und-saint-tropez
     title: Cap Camarat und Saint-Tropez
     path: chapters/02-cap-camarat-und-saint-tropez
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Camarat und Pampelonne
       path: chapters/02-cap-camarat-und-saint-tropez/sections/01-ueberblick.md
+    - id: sec-02-02-saint-tropez-und-die-aeusseren-gefahren
+      title: Saint-Tropez und die äußeren Gefahren
+      path: chapters/02-cap-camarat-und-saint-tropez/sections/02-saint-tropez-und-die-aeusseren-gefahren.md
   - id: ch-03-port-grimaud-und-sainte-maxime
     title: Port Grimaud und Sainte-Maxime
     path: chapters/03-port-grimaud-und-sainte-maxime
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Golf und getrennte Hafenräume
       path: chapters/03-port-grimaud-und-sainte-maxime/sections/01-ueberblick.md
+    - id: sec-03-02-sainte-maxime-und-sardinaux
+      title: Sainte-Maxime und Sardinaux
+      path: chapters/03-port-grimaud-und-sainte-maxime/sections/02-sainte-maxime-und-sardinaux.md
 public:
   show: true
 style:
@@ -126,3 +135,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

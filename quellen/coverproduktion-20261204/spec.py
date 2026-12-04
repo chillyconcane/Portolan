@@ -1,0 +1,1 @@
+SPECS={'revier-cote-d-azur-die-kueste-der-maures-und-der-golf-von-saint-tropez': ([6.4, 43.05, 6.85, 43.45], [('Cavalaire', 43.166666666666664, 6.566666666666666), ('Camarat', 43.2, 6.683333333333334), ('Cap de Saint-Tropez', 43.266666666666666, 6.7), ('Saint-Tropez', 43.266666666666666, 6.633333333333333), ('Sardinaux', 43.31666666666667, 6.666666666666667)])}

@@ -1,0 +1,53 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Cavalaire",
+      "point": {
+        "lat": 43.166666666666664,
+        "lon": 6.566666666666666
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.46, S. 185 / PDF 194"
+    },
+    {
+      "label": "Camarat",
+      "point": {
+        "lat": 43.2,
+        "lon": 6.683333333333334
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.47, S. 186 / PDF 195"
+    },
+    {
+      "label": "Cap de Saint-Tropez",
+      "point": {
+        "lat": 43.266666666666666,
+        "lon": 6.7
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.48, S. 186 / PDF 195"
+    },
+    {
+      "label": "Saint-Tropez",
+      "point": {
+        "lat": 43.266666666666666,
+        "lon": 6.633333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.51, S. 187 / PDF 196"
+    },
+    {
+      "label": "Sardinaux",
+      "point": {
+        "lat": 43.31666666666667,
+        "lon": 6.666666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.50, S. 187 / PDF 196"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+  "sources": [],
+  "primary_nautical_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.46–9.51, gedruckte S. 185–187, PDF-S. 194–196. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln."
+}

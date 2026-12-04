@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    6.4,
+    43.05,
+    6.85,
+    43.45
+  ],
+  "places": [
+    {
+      "label": "Cavalaire",
+      "lat": 43.166666666666664,
+      "lon": 6.566666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.46, S. 185 / PDF 194"
+    },
+    {
+      "label": "Camarat",
+      "lat": 43.2,
+      "lon": 6.683333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.47, S. 186 / PDF 195"
+    },
+    {
+      "label": "Cap de Saint-Tropez",
+      "lat": 43.266666666666666,
+      "lon": 6.7,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.48, S. 186 / PDF 195"
+    },
+    {
+      "label": "Saint-Tropez",
+      "lat": 43.266666666666666,
+      "lon": 6.633333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.51, S. 187 / PDF 196"
+    },
+    {
+      "label": "Sardinaux",
+      "lat": 43.31666666666667,
+      "lon": 6.666666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "9.50, S. 187 / PDF 196"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Cavalaire",
+      "lon": 6.566666666666666,
+      "lat": 43.166666666666664,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Camarat",
+      "lon": 6.683333333333334,
+      "lat": 43.2,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Cap de Saint-Tropez",
+      "lon": 6.7,
+      "lat": 43.266666666666666,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Saint-Tropez",
+      "lon": 6.633333333333333,
+      "lat": 43.266666666666666,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Sardinaux",
+      "lon": 6.666666666666667,
+      "lat": 43.31666666666667,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+}

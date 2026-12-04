@@ -1,0 +1,17 @@
+{
+  "book_branch": "buch/revier-cote-d-azur-die-kueste-der-maures-und-der-golf-von-saint-tropez",
+  "source_commit": "ce28ed42197fcd3d731472c34a6989f91f129737",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "map": "cover/gebietsskizze.svg",
+  "reference_image_id": "ref-img-cover-die-kueste-der-maures-und-der-golf-von-sai",
+  "status": "image_approved",
+  "image_approved": true,
+  "print_ready": false,
+  "spine_width": "illustrative_only",
+  "coordinate_source": "Nautical manuscript positions with source and locator; OSM only coastline geometry.",
+  "approval_by": "chillyconcane",
+  "approval_basis": "Explicit user approval of all109 book images; verified repository owner chillyconcane, ID351102904, matching local owner-identity-verified.json. No print or manuscript finalization approval."
+}
