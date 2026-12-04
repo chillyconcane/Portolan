@@ -85,15 +85,18 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Cap de Capdepera und die nordöstliche Küste
       path: chapters/01-cala-rajada-und-cap-de-capdepera/sections/01-ueberblick.md
+    - id: sec-01-02-suedlich-bis-porto-cristo
+      title: Südlich bis Porto Cristo
+      path: chapters/01-cala-rajada-und-cap-de-capdepera/sections/02-suedlich-bis-porto-cristo.md
   - id: ch-02-portocolom
     title: Portocolom
     path: chapters/02-portocolom
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Einfahrt und Landmarken
       path: chapters/02-portocolom/sections/01-ueberblick.md
   - id: ch-03-portopetro-und-cala-d-or
     title: Portopetro und Cala d'Or
@@ -101,15 +104,18 @@ structure:
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Cala Llonga und Cala d’Or
       path: chapters/03-portopetro-und-cala-d-or/sections/01-ueberblick.md
+    - id: sec-03-02-portopetro
+      title: Portopetro
+      path: chapters/03-portopetro-und-cala-d-or/sections/02-portopetro.md
   - id: ch-04-die-suedkueste-bis-cap-de-ses-salines
     title: Die Südküste bis Cap de ses Salines
     path: chapters/04-die-suedkueste-bis-cap-de-ses-salines
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Cala Figuera und Cap de ses Salines
       path: chapters/04-die-suedkueste-bis-cap-de-ses-salines/sections/01-ueberblick.md
   - id: ch-05-cabrera
     title: Cabrera
@@ -117,8 +123,11 @@ structure:
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Inselgruppe und äußerer Wasserraum
       path: chapters/05-cabrera/sections/01-ueberblick.md
+    - id: sec-05-02-es-port-und-genehmigungen
+      title: Es Port und Genehmigungen
+      path: chapters/05-cabrera/sections/02-es-port-und-genehmigungen.md
 public:
   show: true
 style:
@@ -142,3 +151,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

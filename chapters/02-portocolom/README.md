@@ -1,23 +1,11 @@
 # Kapitel 2 – Portocolom
 
-## Kurzbeschreibung
-
-Naturhafen und Ankerplatz an der Ostküste.
-
-## Ziel des Kapitels
-
-Portocolom so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `revision` |
+| 2.1 | Einfahrt und Landmarken | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
