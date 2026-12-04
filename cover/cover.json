@@ -6,8 +6,8 @@
   "spine": "cover/spine.svg",
   "preview": "cover/umschlag-vorschau.png",
   "reference_image_id": "ref-img-cover-golf-von-triest-slowenien-und-westistrien",
-  "status": "draft",
-  "image_approved": false,
+  "status": "image_approved",
+  "image_approved": true,
   "print_ready": false,
   "spine_width": "illustrative_only"
 }
