@@ -1,28 +1,27 @@
 ---
 id: sec-04-01-ueberblick
 number: '4.1'
-title: Überblick
-status: planned
+title: Inseln auf felsiger Bank
+status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
-
-# 4.1 Überblick
+# 4.1 Inseln auf felsiger Bank
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Quellenbasierte Revierbeschreibung.
 
 ## Kurzbeschreibung
 
-Sainte-Marguerite und Saint-Honorat, Ankerplatz im Plateau du Milieu, Schutzbestimmungen.
+Inseln auf felsiger Bank nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.52–9.59, gedruckte S. 187–192, PDF-S. 196–201. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Sainte-Marguerite und Saint-Honorat liegen auf einer weit südwärts reichenden felsigen Bank mit weniger als 5 m. Vor dem Nordwestende Sainte-Marguerites zieht eine Untiefe mit weniger als 2 m vor; weiter nordwestlich bricht bei Südwind See über einer 8,6-m-Stelle. Saint-Honorat ist östlich von Felsen und Inselchen umgeben. Das südliche Bankende ist markiert. Zitadelle, Abtei und das schlossartige Gebäude an der Südküste sind die beschriebenen Landmarken. [@src-nga-pub131-2025, Abschn. 9.59, S. 192]
