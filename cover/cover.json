@@ -6,8 +6,14 @@
   "spine": "cover/spine.svg",
   "preview": "cover/umschlag-vorschau.png",
   "reference_image_id": "ref-img-cover-sizilien-und-malta-reviergrundlagen-portol",
-  "status": "draft",
-  "image_approved": false,
+  "status": "image_approved",
+  "image_approved": true,
   "print_ready": false,
-  "spine_width": "illustrative_only"
+  "spine_width": "illustrative_only",
+  "approval": {
+    "by": "chillyconcane",
+    "basis": "verified_repository_owner",
+    "source": "Ausdrückliche Bildfreigabe im Chat",
+    "commit": "b56f9493fdfa0ec1cb540a0b33f7dc5731c59bfa"
+  }
 }
