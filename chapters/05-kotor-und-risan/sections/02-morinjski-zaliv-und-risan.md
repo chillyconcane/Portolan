@@ -2,11 +2,11 @@
 id: sec-05-02-morinjski-zaliv-und-risan
 number: '5.2'
 title: Morinjski zaliv und Risan
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.2 Morinjski zaliv und Risan

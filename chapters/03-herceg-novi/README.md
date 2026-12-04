@@ -12,9 +12,9 @@ Die Einfahrt in die Boka Kotorska beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Boka Kotorska | `revision` |
-| 3.2 | Einfahrt | `revision` |
-| 3.3 | Topaljski zaliv | `revision` |
+| 3.1 | Boka Kotorska | `approved` |
+| 3.2 | Einfahrt | `approved` |
+| 3.3 | Topaljski zaliv | `approved` |
 
 ## Kapitelstatus
 

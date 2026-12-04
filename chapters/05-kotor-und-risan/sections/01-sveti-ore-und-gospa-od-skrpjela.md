@@ -2,11 +2,11 @@
 id: sec-05-01-sveti-ore-und-gospa-od-skrpjela
 number: '5.1'
 title: Sveti Đorđe und Gospa od Škrpjela
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.1 Sveti Đorđe und Gospa od Škrpjela

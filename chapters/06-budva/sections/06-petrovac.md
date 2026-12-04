@@ -2,11 +2,11 @@
 id: sec-06-06-petrovac
 number: '6.6'
 title: Petrovac
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.6 Petrovac

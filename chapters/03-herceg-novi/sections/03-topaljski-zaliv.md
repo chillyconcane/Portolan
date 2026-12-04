@@ -2,11 +2,11 @@
 id: sec-03-03-topaljski-zaliv
 number: '3.3'
 title: Topaljski zaliv
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.3 Topaljski zaliv

@@ -2,11 +2,11 @@
 id: sec-02-03-zupski-zaljev
 number: '2.3'
 title: Župski zaljev
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.3 Župski zaljev

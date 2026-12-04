@@ -12,10 +12,10 @@ Den inneren Teil der Boka Kotorska beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Sveti Đorđe und Gospa od Škrpjela | `revision` |
-| 5.2 | Morinjski zaliv und Risan | `revision` |
-| 5.3 | Kotorski zaliv | `revision` |
-| 5.4 | Kotor | `revision` |
+| 5.1 | Sveti Đorđe und Gospa od Škrpjela | `approved` |
+| 5.2 | Morinjski zaliv und Risan | `approved` |
+| 5.3 | Kotorski zaliv | `approved` |
+| 5.4 | Kotor | `approved` |
 
 ## Kapitelstatus
 

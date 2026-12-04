@@ -2,11 +2,11 @@
 id: sec-01-02-einfahrt
 number: '1.2'
 title: Einfahrt
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.2 Einfahrt

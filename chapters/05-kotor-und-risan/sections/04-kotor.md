@@ -2,11 +2,11 @@
 id: sec-05-04-kotor
 number: '5.4'
 title: Kotor
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.4 Kotor

@@ -2,11 +2,11 @@
 id: sec-01-04-stara-luka
 number: '1.4'
 title: Stara luka
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.4 Stara luka

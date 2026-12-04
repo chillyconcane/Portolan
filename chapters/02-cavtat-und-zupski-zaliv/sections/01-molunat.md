@@ -2,11 +2,11 @@
 id: sec-02-01-molunat
 number: '2.1'
 title: Molunat
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.1 Molunat
