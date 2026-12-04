@@ -1,23 +1,12 @@
 # Kapitel 4 – Spetses
 
-## Kurzbeschreibung
-
-Häfen und Ankerplätze von Spetses.
-
-## Ziel des Kapitels
-
-Spetses so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Überblick | `revision` |
+| 4.1 | Spetses und sein Küstenraum | `revision` |
+| 4.2 | Spetses-Straße und Quellenwiderspruch | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

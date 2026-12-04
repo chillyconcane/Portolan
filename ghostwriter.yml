@@ -85,40 +85,55 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Leonidio und Kyparissi
       path: chapters/01-leonidio-und-kyparissi/sections/01-ueberblick.md
+    - id: sec-01-02-kuestenbuchten-und-sommerlicher-wind
+      title: Küstenbuchten und sommerlicher Wind
+      path: chapters/01-leonidio-und-kyparissi/sections/02-kuestenbuchten-und-sommerlicher-wind.md
   - id: ch-02-nafplio
     title: Nafplio
     path: chapters/02-nafplio
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: 'Nafplio: geschützter Hafen am Golfkopf'
       path: chapters/02-nafplio/sections/01-ueberblick.md
+    - id: sec-02-02-reede-und-golfkopf
+      title: Reede und Golfkopf
+      path: chapters/02-nafplio/sections/02-reede-und-golfkopf.md
   - id: ch-03-tolo-und-porto-cheli
     title: Tolo und Porto Cheli
     path: chapters/03-tolo-und-porto-cheli
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Tolo und Romvi
       path: chapters/03-tolo-und-porto-cheli/sections/01-ueberblick.md
+    - id: sec-03-02-porto-cheli-und-koilada
+      title: Porto Cheli und Koilada
+      path: chapters/03-tolo-und-porto-cheli/sections/02-porto-cheli-und-koilada.md
   - id: ch-04-spetses
     title: Spetses
     path: chapters/04-spetses
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Spetses und sein Küstenraum
       path: chapters/04-spetses/sections/01-ueberblick.md
+    - id: sec-04-02-spetses-strasse-und-quellenwiderspruch
+      title: Spetses-Straße und Quellenwiderspruch
+      path: chapters/04-spetses/sections/02-spetses-strasse-und-quellenwiderspruch.md
   - id: ch-05-ermioni
     title: Ermioni
     path: chapters/05-ermioni
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Ermioni und Kapari
       path: chapters/05-ermioni/sections/01-ueberblick.md
+    - id: sec-05-02-baumeldung-und-oestliche-kueste
+      title: Baumeldung und östliche Küste
+      path: chapters/05-ermioni/sections/02-baumeldung-und-oestliche-kueste.md
 public:
   show: true
 style:
@@ -141,3 +156,7 @@ ai_disclosure:
   placement: imprint
 sources:
   enabled: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
