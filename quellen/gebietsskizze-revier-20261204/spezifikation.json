@@ -2,7 +2,7 @@
   "branch": "buch/test-sueddalmatien",
   "bbox": [
     16.2,
-    42.55,
+    42.25,
     18.15,
     43.26
   ],
@@ -61,5 +61,5 @@
     ]
   ],
   "render_source": "chillyconcane/Portolan main:site/portolan-media/render.py mapdraw/save; adapted layout see render-study.py",
-  "png_sha256": "f59f6ff76e867f6d7c8febd94b49e8a81375c75903d4c89d809a58cdbd5d2a0e"
+  "png_sha256": "3c38690cfdb039af81f1df0ddcac37a4329bccc9c79884478975220792be4b1c"
 }
