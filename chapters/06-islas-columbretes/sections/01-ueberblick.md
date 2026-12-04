@@ -1,28 +1,27 @@
 ---
 id: sec-06-01-ueberblick
 number: '6.1'
-title: Überblick
-status: planned
+title: Vulkanische Inselgruppen
+status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
-
-# 6.1 Überblick
+# 6.1 Vulkanische Inselgruppen
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Quellenbasierte Revierbeschreibung.
 
 ## Kurzbeschreibung
 
-Vulkaninseln vor der Küste, Meeresschutzgebiet und Bojen.
+Vulkanische Inselgruppen nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 3.1–3.2, 3.12–3.21, gedruckte S. 48, 54–62, PDF-S. 58, 64–72. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Die Columbretes bestehen aus vier Gruppen mit tiefen Zwischenkanälen, aber vielen küstennahen Gefahren. Die Inseln sind überwiegend steil und schwer zugänglich. Illa Grossa ist sichelförmig, mit niedrigem Mittelteil aus Lava und Fels; Bergantín wirkt aus der Ferne wie ein rahgetakeltes Schiff. Fels- und Untiefengürtel säumen Ferrera und Foradada. Südlich Ferrera liegt ein flacher Felskörper mit mindestens 1,8 m. [@src-nga-pub131-2025, Abschn. 3.2, S. 48]

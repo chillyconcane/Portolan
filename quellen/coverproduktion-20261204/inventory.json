@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-spaniens-ostkueste-golf-von-valencia",
+    "branch": "buch/revier-spaniens-ostkueste-golf-von-valencia",
+    "sha": "b9e06d20f96fbcb40f2a41c84c31a5b059c045cf",
+    "library": {
+      "title_short": "Golf von Valencia",
+      "title": "Golf von Valencia"
+    },
+    "manuscript_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 3.1–3.2, 3.12–3.21, gedruckte S. 48, 54–62, PDF-S. 58, 64–72. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

@@ -85,48 +85,66 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Oliva und die niedrige Küste
       path: chapters/01-oliva-und-gandia/sections/01-ueberblick.md
+    - id: sec-01-02-gandia
+      title: Gandia
+      path: chapters/01-oliva-und-gandia/sections/02-gandia.md
   - id: ch-02-cullera
     title: Cullera
     path: chapters/02-cullera
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Cullera und die Júcar-Mündung
       path: chapters/02-cullera/sections/01-ueberblick.md
+    - id: sec-02-02-bis-zur-albufera
+      title: Bis zur Albufera
+      path: chapters/02-cullera/sections/02-bis-zur-albufera.md
   - id: ch-03-valencia
     title: Valencia
     path: chapters/03-valencia
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: 'València: Hafen und getrennte Sportbootzugänge'
       path: chapters/03-valencia/sections/01-ueberblick.md
+    - id: sec-03-02-niedrige-kueste-und-stromversatz
+      title: Niedrige Küste und Stromversatz
+      path: chapters/03-valencia/sections/02-niedrige-kueste-und-stromversatz.md
   - id: ch-04-sagunto
     title: Sagunto
     path: chapters/04-sagunto
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Sagunt und seine Reeden
       path: chapters/04-sagunto/sections/01-ueberblick.md
+    - id: sec-04-02-cap-canet-und-la-llosa
+      title: Cap Canet und La Llosa
+      path: chapters/04-sagunto/sections/02-cap-canet-und-la-llosa.md
   - id: ch-05-burriana-und-castellon
     title: Burriana und Castellón
     path: chapters/05-burriana-und-castellon
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Borriana
       path: chapters/05-burriana-und-castellon/sections/01-ueberblick.md
+    - id: sec-05-02-castello-und-offshore-terminal
+      title: Castelló und Offshore-Terminal
+      path: chapters/05-burriana-und-castellon/sections/02-castello-und-offshore-terminal.md
   - id: ch-06-islas-columbretes
     title: Islas Columbretes
     path: chapters/06-islas-columbretes
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
-      title: Überblick
+      title: Vulkanische Inselgruppen
       path: chapters/06-islas-columbretes/sections/01-ueberblick.md
+    - id: sec-06-02-schwere-see-und-schutzstatus
+      title: Schwere See und Schutzstatus
+      path: chapters/06-islas-columbretes/sections/02-schwere-see-und-schutzstatus.md
 public:
   show: true
 style:
@@ -150,3 +168,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
