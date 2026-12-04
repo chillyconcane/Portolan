@@ -1,0 +1,332 @@
+{
+  "source_branch": "buch/costa-del-sol",
+  "source_commit": "338ff05e3db77a7a1a96f0c9d394c8af116c1134",
+  "source_chapter_id": "ch-01-das-revier-im-ueberblick",
+  "source_chapter_path": "chapters/01-das-revier-im-ueberblick",
+  "source_chapter_title": "Das Revier im Überblick",
+  "target_branch": "buch/revier-costa-del-sol-grundlagen",
+  "series": "ser-revier-costa-del-sol",
+  "base_program_commit": "c889257943e99e25121bc7a28399e99219ad4112",
+  "author": "",
+  "copied_words": 3690,
+  "target_chapters": 6,
+  "target_sections": 28,
+  "mapping": [
+    {
+      "source_section_id": "sec-01-01-zum-gebrauch-des-buchs",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md",
+      "source_manuscript_sha256": "3a3a4fc0db499395eeca7cf57570ec9fea7958b340c413c7c5b07cf38cca8af6",
+      "target_chapter_id": "ch-01-zum-gebrauch-des-buchs",
+      "sections": [
+        {
+          "id": "sec-01-01-ueberblick",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "3d99318b2014370401cf27d8224dbe060a5830a2c039c774ac4e479e47dce337",
+          "content_sha256": "bb077097af5322de77239b3ff3d5797a274a08ab20f986432c49fd33249fd030"
+        },
+        {
+          "id": "sec-01-02-grundlage-und-stand",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md",
+          "title": "Grundlage und Stand",
+          "source_piece_sha256": "59302ac2e12b10201eb90e091d14bacbcf3c62b8b508bbe29397816c70e17c7c",
+          "content_sha256": "2785b5cd5f071558f2192f27032273d7bf3eab428c9d3a42e79b05111f0b5b1e"
+        },
+        {
+          "id": "sec-01-03-einheiten-und-richtungen",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/03-einheiten-und-richtungen.md",
+          "title": "Einheiten und Richtungen",
+          "source_piece_sha256": "590eb717e831f99943fd0135600fe130f87764fc6357c0a5e288ec1315f9d9e5",
+          "content_sha256": "d1832c0e4fbc383b03f070ae79455e9613aa79cbadd007461d1cbb017546cc2a"
+        },
+        {
+          "id": "sec-01-04-ortsnamen",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/04-ortsnamen.md",
+          "title": "Ortsnamen",
+          "source_piece_sha256": "ccc0a9fd274bfa6996f72414a62f2252eec232f988e010dc96527b12d7f00526",
+          "content_sha256": "b6c0d28a0538ef6d0226e088141cd22ad5fa48901b112c07236b75bbc89d5c33"
+        },
+        {
+          "id": "sec-01-05-was-das-buch-nicht-beschreibt",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/05-was-das-buch-nicht-beschreibt.md",
+          "title": "Was das Buch nicht beschreibt",
+          "source_piece_sha256": "6bfcf3f250f46247d3770b534dc0a7a16f4d5f3a7565da913b0617144849fad7",
+          "content_sha256": "83099c45bed550d390477ee014f05825c16f247fc1cd8d7960127356e65bf8d1"
+        },
+        {
+          "id": "sec-01-06-nicht-zur-navigation",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/06-nicht-zur-navigation.md",
+          "title": "Nicht zur Navigation",
+          "source_piece_sha256": "d90e652a52a290dfd55c64ac987b62b1d23ec6876aee4c7b67880ddb80f1ebda",
+          "content_sha256": "4a009b3c20b7de19d6320a06c8a8b6df3fb459ed52d90aed01f6c09cef779857"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer.md",
+      "source_manuscript_sha256": "6e7800c0b3bd99637781b6bb1a1cc56137b1c496f4cd2b51bb52a2b889574dd9",
+      "target_chapter_id": "ch-02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer",
+      "sections": [
+        {
+          "id": "sec-02-01-levante-und-poniente",
+          "path": "chapters/02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer/sections/01-levante-und-poniente.md",
+          "title": "Levante und Poniente",
+          "source_piece_sha256": "1d116c9c190410ca82f92faba8a673b1cd3b263bb43e41d3cfc6f793adf38d0d",
+          "content_sha256": "75a693551a881a02f802c98909a024595bbeea35e34d6f8b366d1e5081632b18"
+        },
+        {
+          "id": "sec-02-02-gibraltar",
+          "path": "chapters/02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer/sections/02-gibraltar.md",
+          "title": "Gibraltar",
+          "source_piece_sha256": "fa6c0e21989a81a91a48bca4c195cf7be4e640a52696a75955562ba8d2e6d836",
+          "content_sha256": "9e1b9da0e5deb983ae83ef8e20db31fb816832315de867b5e17c91dbb5ac159f"
+        },
+        {
+          "id": "sec-02-03-costa-del-sol-und-alboranmeer",
+          "path": "chapters/02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer/sections/03-costa-del-sol-und-alboranmeer.md",
+          "title": "Costa del Sol und Alboránmeer",
+          "source_piece_sha256": "a57ba000509a04e010cf0cc3f324f1883c48a840a063f829970935d04f849708",
+          "content_sha256": "a3e9560d4aa123e978a218d10c2d2efe607d4e4d39117e124949449a5519cb47"
+        },
+        {
+          "id": "sec-02-04-sicht",
+          "path": "chapters/02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer/sections/04-sicht.md",
+          "title": "Sicht",
+          "source_piece_sha256": "05a3ce566f4bf55920aa17b6914d0df957ba577ef20efed4d1ec7e3d0d09fe88",
+          "content_sha256": "dc8c1c6d7e1d6a0b2f5189cc1d5fc9b65436f988b576fe6df8528b3a1d7b7d7f"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-03-stroemung-gezeiten-und-seegang",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/03-stroemung-gezeiten-und-seegang.md",
+      "source_manuscript_sha256": "e360e45ef0f8ba638cbb886032a7ec3b64a0b4d72d58e4fb975fffd13a073909",
+      "target_chapter_id": "ch-03-stroemung-gezeiten-und-seegang",
+      "sections": [
+        {
+          "id": "sec-03-01-stroemung-in-der-meerenge",
+          "path": "chapters/03-stroemung-gezeiten-und-seegang/sections/01-stroemung-in-der-meerenge.md",
+          "title": "Strömung in der Meerenge",
+          "source_piece_sha256": "4f748b7d3465fbb6733742587a871dc9fd3123e8ed6f4786536183666466ed4b",
+          "content_sha256": "ef81dea1a9ccdf21c6cd9f8f49f578e5f1089c04fe98236be97dec1b05f330a9"
+        },
+        {
+          "id": "sec-03-02-stromkabbelungen",
+          "path": "chapters/03-stroemung-gezeiten-und-seegang/sections/02-stromkabbelungen.md",
+          "title": "Stromkabbelungen",
+          "source_piece_sha256": "e4a1377ee332197924f113bf7e4a13ba7bf47dd014669f7035566fc9a60a31f7",
+          "content_sha256": "529f9e6559fce3a6b1e45240d8dcb062270c35d985e406c0d709f2bbcece121e"
+        },
+        {
+          "id": "sec-03-03-gezeiten",
+          "path": "chapters/03-stroemung-gezeiten-und-seegang/sections/03-gezeiten.md",
+          "title": "Gezeiten",
+          "source_piece_sha256": "c43ec4d860694e92fc7f9f2731e74d6ebf42d1df2ac2141ce5e0dda9251c2cec",
+          "content_sha256": "8155507cfcc4c26ea8e81d5abaa9a6557c831aefa309425b18d4d60e5b7d5eea"
+        },
+        {
+          "id": "sec-03-04-stroeme-vor-gibraltar",
+          "path": "chapters/03-stroemung-gezeiten-und-seegang/sections/04-stroeme-vor-gibraltar.md",
+          "title": "Ströme vor Gibraltar",
+          "source_piece_sha256": "837da5f88ecdf23bf546b87ea2c7a4366587d52817f697b877e7d1282d4f03f9",
+          "content_sha256": "a27450ac13312ea6cb11a79f18e4687858fa961818c39e62980bdd7d15fc3273"
+        },
+        {
+          "id": "sec-03-05-seegang",
+          "path": "chapters/03-stroemung-gezeiten-und-seegang/sections/05-seegang.md",
+          "title": "Seegang",
+          "source_piece_sha256": "04718f89482d27a7d3e24b1becba57060dd8ebf6b9c7e436f4f48a2a6c52f062",
+          "content_sha256": "4ec74e6549599acc5b8329ac22bdfb529f28ce28d0fcdb0a348bd2e0bdb8a0a4"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk.md",
+      "source_manuscript_sha256": "249efac6c99d97316b2b40b1d8557ce2309f4de79554df3a6f090ed5f73b8cc1",
+      "target_chapter_id": "ch-04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk",
+      "sections": [
+        {
+          "id": "sec-04-01-verkehrstrennungsgebiet-und-meldesystem",
+          "path": "chapters/04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk/sections/01-verkehrstrennungsgebiet-und-meldesystem.md",
+          "title": "Verkehrstrennungsgebiet und Meldesystem",
+          "source_piece_sha256": "167ba66c648bc118a567010ef04cd8e1dfbc3ec577569e668cdf40036945502c",
+          "content_sha256": "5ddb80f1993a26d02abb4e8d04d02ad65088368d4dec8bb56632bcddb8a5fe38"
+        },
+        {
+          "id": "sec-04-02-gibraltar-vts",
+          "path": "chapters/04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk/sections/02-gibraltar-vts.md",
+          "title": "Gibraltar VTS",
+          "source_piece_sha256": "a6cb7bdbb8a6edb9f3e51f5c42d690d864271040d564913cba84797df182643a",
+          "content_sha256": "3052000cb8174fba7a38043cf5ff2189f33f79d0bae74d902fb11ac7ce0a9dcc"
+        },
+        {
+          "id": "sec-04-03-betonnung-und-thunfischnetze",
+          "path": "chapters/04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk/sections/03-betonnung-und-thunfischnetze.md",
+          "title": "Betonnung und Thunfischnetze",
+          "source_piece_sha256": "0ff5cd0c2dd5587ef124057747997d8b618e3b70e7004d0a84aa9b169cc58f07",
+          "content_sha256": "6afa24d3199589a5928e06e73986c104f7685f644097a817577f7f56b17ad5cf"
+        },
+        {
+          "id": "sec-04-04-wichtige-leuchtfeuer",
+          "path": "chapters/04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk/sections/04-wichtige-leuchtfeuer.md",
+          "title": "Wichtige Leuchtfeuer",
+          "source_piece_sha256": "10c2045d0122b4ef76b577a2e6c6ae24b63b1655cd725257764a6e433e63d788",
+          "content_sha256": "2ac6d9e8e75916540a7d903728a85c2e76161b7b1f34bffa81a5ce39eeb5e520"
+        },
+        {
+          "id": "sec-04-05-seekarten-wetterberichte-und-seenotrettung",
+          "path": "chapters/04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk/sections/05-seekarten-wetterberichte-und-seenotrettung.md",
+          "title": "Seekarten, Wetterberichte und Seenotrettung",
+          "source_piece_sha256": "482eef7c262de807476ee0cd0aff579b937922b428a1dc102bfb4b08dd7023b9",
+          "content_sha256": "5c069544a638cdd84f8413cc8b72bdee15ae6ab7e55fbb0338ee69ed89f4e392"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-05-formalitaeten-in-spanien-und-gibraltar",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/05-formalitaeten-in-spanien-und-gibraltar.md",
+      "source_manuscript_sha256": "e5f696677bee4d08c2da45f3670fe62a2eafb07a0c6599cb38afcca018daef88",
+      "target_chapter_id": "ch-05-formalitaeten-in-spanien-und-gibraltar",
+      "sections": [
+        {
+          "id": "sec-05-01-spanien",
+          "path": "chapters/05-formalitaeten-in-spanien-und-gibraltar/sections/01-spanien.md",
+          "title": "Spanien",
+          "source_piece_sha256": "a6b000e886013aba099c98cbc5f0aeaaf986ee114a04123ee41db7c95128098a",
+          "content_sha256": "7856bcb133dde9d1cfcfabc01b4bae8fb03c283764c2c5abf796ccaa57ab84a8"
+        },
+        {
+          "id": "sec-05-02-gibraltar",
+          "path": "chapters/05-formalitaeten-in-spanien-und-gibraltar/sections/02-gibraltar.md",
+          "title": "Gibraltar",
+          "source_piece_sha256": "9944f466d47bf8ee30f4368cf17bca6bcd27d468e3d932814a8b2e91c884ff7b",
+          "content_sha256": "095cffd224deb3755cb742d02c5d87551ec96e153c7510540fe5a1ff3f42b95e"
+        },
+        {
+          "id": "sec-05-03-meldepflicht-der-berufsschifffahrt",
+          "path": "chapters/05-formalitaeten-in-spanien-und-gibraltar/sections/03-meldepflicht-der-berufsschifffahrt.md",
+          "title": "Meldepflicht der Berufsschifffahrt",
+          "source_piece_sha256": "c83ac08c4db8735a73894bb6d63f0979404eb99bff0e8998dc69dfb01b66463a",
+          "content_sha256": "eb0761e84359395a269140c7c0567d25da9224ca4277b3f3bd7c755ab9b860aa"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-06-sperr-und-schutzgebiete",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/06-sperr-und-schutzgebiete.md",
+      "source_manuscript_sha256": "60bd3f406ec0fe446b00b265cae997ca5bcc7842614e49c3b035abee0d477009",
+      "target_chapter_id": "ch-06-sperr-und-schutzgebiete",
+      "sections": [
+        {
+          "id": "sec-06-01-orcas-in-der-meerenge",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/01-orcas-in-der-meerenge.md",
+          "title": "Orcas in der Meerenge",
+          "source_piece_sha256": "362da7cfc0d2c07f2093b73f9cb8bd910d1e74e26df1ff124261ce597822afa3",
+          "content_sha256": "5eec0f3dd24c989b70157010e255fcbfb56183fb9e9edd472cbee1980d36168a"
+        },
+        {
+          "id": "sec-06-02-wale",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/02-wale.md",
+          "title": "Wale",
+          "source_piece_sha256": "775698a877861cc69ad5ad6820ee26107b45f031e0eb46877158aad0a52cfc22",
+          "content_sha256": "8b34492e8838b37dda70206496f0f6064cc4a9e55138923a59cbee5b76d658f5"
+        },
+        {
+          "id": "sec-06-03-meeresschutzgebiete",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/03-meeresschutzgebiete.md",
+          "title": "Meeresschutzgebiete",
+          "source_piece_sha256": "c5c9359e39801eac14f6b45cabace8af11308b4dfba9b22de268740390de5aff",
+          "content_sha256": "a015d3e5c1130ea218152b056b222a92591918c31e24e67d69c69a9b48f00413"
+        },
+        {
+          "id": "sec-06-04-militaerische-gebiete-und-sperrgebiete",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/04-militaerische-gebiete-und-sperrgebiete.md",
+          "title": "Militärische Gebiete und Sperrgebiete",
+          "source_piece_sha256": "27341e27c1b4f937dc1b78a580bbcfbbd3cb54dbaea38fc1bcc70a14ad5ab377",
+          "content_sha256": "c59ede5bdbf11f14d67781315d3588a13be174f9670892881e36cb6aa39ec111"
+        },
+        {
+          "id": "sec-06-05-wracks-leitungen-und-kabel",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/05-wracks-leitungen-und-kabel.md",
+          "title": "Wracks, Leitungen und Kabel",
+          "source_piece_sha256": "1f46b4e694e1dc7ea2da7fcc0a6acd8fb1477c2fdb16e7b7d81850fd21c5dfcd",
+          "content_sha256": "852834237d64ec5e0f06a6fc7fa77146a8856e533001beb5765c4873d233ad92"
+        }
+      ]
+    }
+  ],
+  "unchanged_source_blobs": {
+    "quellen/gebietsskizze-20261204/README.md": {
+      "sha": "809f743457462eac668310b9f641435c648ec293",
+      "source_path": "quellen/gebietsskizze-20261204/README.md"
+    },
+    "quellen/gebietsskizze-20261204/bildfreigabe.json": {
+      "sha": "5a5bbefe889f9df798b96f6ca8e59d2c7f956659",
+      "source_path": "quellen/gebietsskizze-20261204/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-20261204/buchdaten.json": {
+      "sha": "9633ed825c3f61b8501fcb213513e0e8c22ca076",
+      "source_path": "quellen/gebietsskizze-20261204/buchdaten.json"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.png": {
+      "sha": "925db0db31c576e0963994bbee49509ad41f4756",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.png"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.svg": {
+      "sha": "04bb9784652216c9f1464880c11ef0de84b5f650",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-20261204/kuestenlinien.geojson": {
+      "sha": "d07079f2464a93f7a2baa123169f30e472c8c8e3",
+      "source_path": "quellen/gebietsskizze-20261204/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-20261204/orte.json": {
+      "sha": "d99cb1251b18d1cd916ab8f575eb7f3529495333",
+      "source_path": "quellen/gebietsskizze-20261204/orte.json"
+    },
+    "quellen/gebietsskizze-band/README.md": {
+      "sha": "04e04fe0c3dc443b538ea5ff4c6b81276c14bef2",
+      "source_path": "quellen/gebietsskizze-band/README.md"
+    },
+    "quellen/gebietsskizze-band/bildfreigabe.json": {
+      "sha": "ab0f48152082b71e87babd7478cd269845378dc8",
+      "source_path": "quellen/gebietsskizze-band/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-band/gebietsskizze.svg": {
+      "sha": "042cb96611acfc630775fa5105875fe452bd9532",
+      "source_path": "quellen/gebietsskizze-band/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-band/kleinere-orte.overpassql": {
+      "sha": "5b276dc130a1aee4c237ae399c04a7ea59ec5cf9",
+      "source_path": "quellen/gebietsskizze-band/kleinere-orte.overpassql"
+    },
+    "quellen/gebietsskizze-band/kuestenlinien.geojson": {
+      "sha": "d07079f2464a93f7a2baa123169f30e472c8c8e3",
+      "source_path": "quellen/gebietsskizze-band/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-band/orte.json": {
+      "sha": "d99cb1251b18d1cd916ab8f575eb7f3529495333",
+      "source_path": "quellen/gebietsskizze-band/orte.json"
+    },
+    "quellen/gebietsskizze-band/orte.overpassql": {
+      "sha": "e7ec1959407e3ff84fc77e5ceb2640fc9accb93e",
+      "source_path": "quellen/gebietsskizze-band/orte.overpassql"
+    },
+    "sources/sources.yml": {
+      "sha": "9deda2e08738bb2cf4473de8ade11265426a5c03",
+      "source_path": "sources/sources.yml"
+    }
+  },
+  "approvals_inherited": false,
+  "public_show": false,
+  "notes": [
+    "Vorhandene Formulierungen und Zahlen werden nicht redaktionell überarbeitet.",
+    "Quell-Unterüberschriften werden als Ziel-Abschnittstitel geführt; verbleibende Überschriften eine Ebene angehoben.",
+    "Quellenabsätze bleiben beim letzten Abschnitt ihres bisherigen Zusammenhangs.",
+    "Alte Kapitel-/Abschnittsnummern und bandübergreifende Verweise sind vor Veröffentlichung zu überarbeiten.",
+    "Überblickskapitel bleiben eigene Grundlagenbände; keine stillschweigende Umwandlung in Vorworte.",
+    "Bilder behalten Quelldaten, beginnen hier jedoch als Entwurf. Keine Freigabe wurde übernommen."
+  ]
+}
