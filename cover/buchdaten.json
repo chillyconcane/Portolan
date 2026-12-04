@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-nordaegaeis-samos-ikaria-und-fourni",
+  "source_commit": "c16095f1a58cbcf3e1b3d2409823de9108d1ee5b",
+  "title": "Samos, Ikaria und Fourni",
+  "title_short": "Samos, Ikaria und Fourni",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

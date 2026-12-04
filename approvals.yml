@@ -1,1 +1,57 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:33+00:00'
+  by: chillyconcane
+  commit: c16095f1a58cbcf3e1b3d2409823de9108d1ee5b
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:33+00:00'
+  by: chillyconcane
+  commit: c16095f1a58cbcf3e1b3d2409823de9108d1ee5b
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:33+00:00'
+  by: chillyconcane
+  commit: c16095f1a58cbcf3e1b3d2409823de9108d1ee5b
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-02-marathokampos-und-fallboeen
+  action: granted
+  at: '2026-12-04T21:37:33+00:00'
+  by: chillyconcane
+  commit: c16095f1a58cbcf3e1b3d2409823de9108d1ee5b
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:33+00:00'
+  by: chillyconcane
+  commit: c16095f1a58cbcf3e1b3d2409823de9108d1ee5b
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-04-02-agios-kirykos
+  action: granted
+  at: '2026-12-04T21:37:33+00:00'
+  by: chillyconcane
+  commit: c16095f1a58cbcf3e1b3d2409823de9108d1ee5b
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-05-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:37:33+00:00'
+  by: chillyconcane
+  commit: c16095f1a58cbcf3e1b3d2409823de9108d1ee5b
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-05-02-korseon-und-enger-innerer-weg
+  action: granted
+  at: '2026-12-04T21:37:33+00:00'
+  by: chillyconcane
+  commit: c16095f1a58cbcf3e1b3d2409823de9108d1ee5b
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'

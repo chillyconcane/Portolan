@@ -1,0 +1,20 @@
+{
+  "branch": "buch/revier-nordaegaeis-samos-ikaria-und-fourni",
+  "expected_head": "c16095f1a58cbcf3e1b3d2409823de9108d1ee5b",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.18.26–18.27,19.2–19.4; gedruckte S.273,279–280, PDF-S.259,263–264.",
+  "section_count": 8,
+  "manuscript_approval": false,
+  "writing_approval_changed": false,
+  "source_file_sha256": [
+    {
+      "file": "pub131-2025.pdf",
+      "pages": 521,
+      "sha256": "ab23256a81490e9dd4ccd883b829901fb8b06accaf90ab41a142f7a929f9eeaf"
+    },
+    {
+      "file": "pub132-2020.pdf",
+      "pages": 301,
+      "sha256": "aac71644e35de5e2b2f982d828e9b83254bd62be7c6edcbb44305f9645c3fff2"
+    }
+  ]
+}
