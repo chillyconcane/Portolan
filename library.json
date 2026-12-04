@@ -4851,7 +4851,7 @@
   "series": [
     {
       "id": "ser-portolan-adria",
-      "title": "Adria",
+      "title": "XX-Adria",
       "subtitle": "",
       "kind": "standalone",
       "description": "Revierführer für die Adria.",
@@ -5242,7 +5242,7 @@
     },
     {
       "id": "ser-test",
-      "title": "test",
+      "title": "Adria",
       "subtitle": "",
       "kind": "standalone",
       "description": "Versuchsserie für kleinere Revierbände und deren Zusammenstellung.",
