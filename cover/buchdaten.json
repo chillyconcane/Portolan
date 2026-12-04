@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-ligurien-und-toskana-genua-und-riviera-di-levante",
+  "source_commit": "add8e9289a5f23b46a1c03dc971272d6fc349601",
+  "title": "Genua und Riviera di Levante",
+  "title_short": "Genua und Riviera di Levante",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

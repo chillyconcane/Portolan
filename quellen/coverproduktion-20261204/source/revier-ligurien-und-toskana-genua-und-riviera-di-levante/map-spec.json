@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    8.65,
+    43.95,
+    9.85,
+    44.55
+  ],
+  "places": [
+    {
+      "label": "Nervi",
+      "lat": 44.38333333333333,
+      "lon": 9.033333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "10.16, S. 219"
+    },
+    {
+      "label": "Portofino",
+      "lat": 44.3,
+      "lon": 9.216666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "10.19, S. 220"
+    },
+    {
+      "label": "Rapallo",
+      "lat": 44.35,
+      "lon": 9.233333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "10.19, S. 221"
+    },
+    {
+      "label": "Sestri Levante",
+      "lat": 44.266666666666666,
+      "lon": 9.383333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "10.20, S. 221"
+    },
+    {
+      "label": "Levanto",
+      "lat": 44.166666666666664,
+      "lon": 9.616666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "10.21, S. 222"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Nervi",
+      "lat": 44.38333333333333,
+      "lon": 9.033333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Portofino",
+      "lat": 44.3,
+      "lon": 9.216666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Rapallo",
+      "lat": 44.35,
+      "lon": 9.233333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Sestri Levante",
+      "lat": 44.266666666666666,
+      "lon": 9.383333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Levanto",
+      "lat": 44.166666666666664,
+      "lon": 9.616666666666667,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}

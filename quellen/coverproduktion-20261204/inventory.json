@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-ligurien-und-toskana-genua-und-riviera-di-levante",
+    "branch": "buch/revier-ligurien-und-toskana-genua-und-riviera-di-levante",
+    "sha": "add8e9289a5f23b46a1c03dc971272d6fc349601",
+    "library": {
+      "title_short": "Genua und Riviera di Levante",
+      "title": "Genua und Riviera di Levante"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 212, 217–222; PDF-Seiten 221, 226–231.",
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

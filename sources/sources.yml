@@ -15,3 +15,51 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub132-2020-stand2024
+  type: book
+  title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '16'
+  issued:
+    date-parts:
+    - - 2020
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/Publications/SDEnroute
+  note: Nutzer-Originalfassung, Erstellung April 2024; Berichtigungsstand laut Vorwort 6. April 2024. Nicht als heutiger Navigationsstand ausgeben.
+- id: src-regione-liguria-diga-2026
+  type: webpage
+  title: 'Nuova diga foranea di Genova: fase B, opere in mare'
+  author:
+  - literal: Regione Liguria
+  URL: https://www.regione.liguria.it/homepage-giunta/giunta-regionale/comunicati-stampa-della-giunta-regionale/item/46539-colonne-diga-foranea.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 4
+  note: Amtliche Mitteilung 2026 über Arbeiten im Wasser; abgerufen 04.12.2026.
+- id: src-amp-portofino-nautica
+  type: webpage
+  title: Normativa nautica – AMP Portofino
+  author:
+  - literal: Area Marina Protetta Portofino
+  URL: https://www.portofinoamp.it/nautica/normativa
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 4
+  note: Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung.
+- id: src-amp-cinque-2026
+  type: webpage
+  title: Disciplinare AMP Cinque Terre 2026
+  author:
+  - literal: Parco Nazionale delle Cinque Terre
+  URL: https://www.parconazionale5terre.it/pdf/Disciplinare-AMPCinque%20Terre-2026.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 4
+  note: Gültig für 2026 vorbehaltlich höherer Normen; abgerufen 04.12.2026.

@@ -85,7 +85,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Genua und die großen Hafenbereiche
       path: chapters/01-genua/sections/01-ueberblick.md
   - id: ch-02-camogli-und-portofino
     title: Camogli und Portofino
@@ -93,15 +93,18 @@ structure:
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Camogli und der Portofino-Vorsprung
       path: chapters/02-camogli-und-portofino/sections/01-ueberblick.md
+    - id: sec-02-02-schutzgebiet-und-festmachefelder
+      title: Schutzgebiet und Festmachefelder
+      path: chapters/02-camogli-und-portofino/sections/02-schutzgebiet-und-festmachefelder.md
   - id: ch-03-santa-margherita-ligure-und-rapallo
     title: Santa Margherita Ligure und Rapallo
     path: chapters/03-santa-margherita-ligure-und-rapallo
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Santa Margherita und Rapallo
       path: chapters/03-santa-margherita-ligure-und-rapallo/sections/01-ueberblick.md
   - id: ch-04-chiavari-lavagna-und-sestri-levante
     title: Chiavari, Lavagna und Sestri Levante
@@ -109,7 +112,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Entella-Mündung und Sestri Levante
       path: chapters/04-chiavari-lavagna-und-sestri-levante/sections/01-ueberblick.md
   - id: ch-05-cinque-terre-und-levanto
     title: Cinque Terre und Levanto
@@ -117,7 +120,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Levanto und die Cinque Terre
       path: chapters/05-cinque-terre-und-levanto/sections/01-ueberblick.md
 public:
   show: true
@@ -142,3 +145,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
