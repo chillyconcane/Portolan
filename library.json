@@ -579,6 +579,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T11:29:59+01:00",
       "last_commit": "Merge pull request #323 from chillyconcane/ghostwriter/buch/test-adria-ost-reviergrundlagen/public-visible",
       "editions": [],
@@ -609,6 +616,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-04T11:30:10+01:00",
       "last_commit": "Merge pull request #331 from chillyconcane/ghostwriter/buch/test-adria-west-reviergrundlagen/public-visible",
       "editions": [],
