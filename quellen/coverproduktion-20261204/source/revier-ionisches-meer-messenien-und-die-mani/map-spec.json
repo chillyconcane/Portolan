@@ -1,0 +1,47 @@
+{
+  "bbox": [
+    21.5,
+    36.3,
+    22.58,
+    37.13
+  ],
+  "places": [
+    {
+      "label": "Navarino",
+      "lat": 36.9,
+      "lon": 21.666666666666668,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "7.8, S.122"
+    },
+    {
+      "label": "Methoni/Sakouli",
+      "lat": 36.81666666666667,
+      "lon": 21.7,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "7.7, S.122"
+    },
+    {
+      "label": "Kalamata",
+      "lat": 37.016666666666666,
+      "lon": 22.116666666666667,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "7.5, S.122"
+    },
+    {
+      "label": "Kitries",
+      "lat": 36.916666666666664,
+      "lon": 22.133333333333333,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "7.3, S.121"
+    },
+    {
+      "label": "Tenaro",
+      "lat": 36.38333333333333,
+      "lon": 22.483333333333334,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "7.3, S.121"
+    }
+  ],
+  "labels": [],
+  "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+}

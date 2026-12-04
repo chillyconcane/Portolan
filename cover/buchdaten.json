@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-ionisches-meer-messenien-und-die-mani",
+  "source_commit": "b26e64faa41e032aece92a3f8f3a89aa4c9f2539",
+  "title": "Messenien und die Mani",
+  "title_short": "Messenien und die Mani",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

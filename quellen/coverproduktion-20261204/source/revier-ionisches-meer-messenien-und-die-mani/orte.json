@@ -1,0 +1,75 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Navarino",
+      "point": {
+        "lat": 36.9,
+        "lon": 21.666666666666668
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "7.8, S.122"
+    },
+    {
+      "label": "Methoni/Sakouli",
+      "point": {
+        "lat": 36.81666666666667,
+        "lon": 21.7
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "7.7, S.122"
+    },
+    {
+      "label": "Kalamata",
+      "point": {
+        "lat": 37.016666666666666,
+        "lon": 22.116666666666667
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "7.5, S.122"
+    },
+    {
+      "label": "Kitries",
+      "point": {
+        "lat": 36.916666666666664,
+        "lon": 22.133333333333333
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "7.3, S.121"
+    },
+    {
+      "label": "Tenaro",
+      "point": {
+        "lat": 36.38333333333333,
+        "lon": 22.483333333333334
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "7.3, S.121"
+    }
+  ],
+  "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt.",
+  "sources": [
+    {
+      "id": "src-hnhs-ntm-20261204",
+      "type": "webpage",
+      "title": "Notices to Mariners",
+      "author": [
+        {
+          "literal": "Hellenic Navy Hydrographic Service"
+        }
+      ],
+      "URL": "https://hnhs.gr/en/online-services/notices-to-mariners/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.7.2–7.8; gedruckte S.121–123, PDF-S.124–126."
+}

@@ -1,23 +1,12 @@
 # Kapitel 3 – Koroni
 
-## Kurzbeschreibung
-
-Hafen und Reede von Koroni.
-
-## Ziel des Kapitels
-
-Koroni so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
+| 3.1 | Koroni und Kap Livadies | `revision` |
+| 3.2 | Nemi und südliches Vorfeld | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
