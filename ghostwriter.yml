@@ -4,7 +4,7 @@ project:
   title_short: "Korsika"          # Kurztitel für Badge, Listen und Auflagen-Namen
   working_title: "Korsika und die Straße von Bonifacio"
   subtitle: ""
-  author: "CyberLefl325"
+  author: ""
   language: "de"
   translations_planned: [en, fr]   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
   description_short: "Ein Revierführer für Skipper, die einen Törn rund um Korsika selbst planen: von Cap Corse über die Ostküste und Porto-Vecchio durch die Straße von Bonifacio und an der Westküste entlang bis Calvi und Saint-Florent, außerdem Wind, Wetter und Strömung, mit nachgeprüften und belegten Angaben."   # ein Satz
