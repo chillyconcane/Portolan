@@ -1,0 +1,158 @@
+{
+  "branch": "buch/revier-nordaegaeis-noerdliche-sporaden",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.16.1,16.9–16.17; gedruckte S.247,249–250, PDF-S.236,238–239.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-skiathos",
+      "sections": [
+        {
+          "title": "Skiathos: Hafen und Inselvorfeld",
+          "manuscript": "Skiathos ist steil und bewaldet. Der Haupthafen liegt am Nordufer einer Bucht an der Südostseite. Ein durch Damm angebundenes Inselchen mit rot gedecktem Gebäude bildet eine Landmarke. Mehrere Fahrwasser führen zwischen Inselchen und Felsen zum Hafen. Die NGA nennt an den Kais 2–6,7 m und verlangt Ortskenntnis. Vor dem Hafen bietet Schlick auf 20 m nach der Quelle guten Halt. Repi bildet die äußere Gefahr im Osten, Tsougria diejenige der südlichen Anfahrt. [@src-nga-pub132-2020-stand2024, Abschn. 16.9–16.10, S. 249]"
+        },
+        {
+          "title": "Skiathos-Straße und Lefteris",
+          "manuscript": "Die Passage zwischen Skiathos und dem Festland besitzt in der NGA mindestens 18 m im Fahrwasser, ist aber für große Tiefgänger wegen unvollkommener Vermessung nicht empfohlen. Am Südende liegt Lefteris auf der Westseite des Fahrwassers; die Quelle verlangt großzügigen Abstand. Agia Eleni liegt mit 2,5 m im südwestlichen Inselvorfeld. Kabel queren die Meerenge. Der Strom setzt häufig nordwärts mit 1–2 kn, reagiert jedoch stark auf Wind; bei Nordost kann Treibgut auftreten. [@src-nga-pub132-2020-stand2024, Abschn. 16.1, 16.10, S. 247, 249]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-skopelos",
+      "sections": [
+        {
+          "title": "Skopelos: offene Nordostbucht",
+          "manuscript": "Der Haupthafen von Skopelos liegt in einer nach Nordosten offenen Bucht, die gegen die zeitweise starken vorherrschenden Nordwinde ungeschützt ist. Der Ort steht auf einem Felsvorsprung an der Südwestseite. Zwei Wellenbrecher schützen den kleinen Hafen mit 3–5 m im Quellenstand. Unter den Kliffs im Nordwestteil nennt die NGA einen nur mit Ortskenntnis geeigneten Ankerraum auf 12–18 m mit zusätzlicher Landfeste. Im Winter rät sie wegen kurzer, schwerer Nordostsee außer in Notfällen vom Ankern in der Bucht ab. [@src-nga-pub132-2020-stand2024, Abschn. 16.11, S. 249]"
+        },
+        {
+          "title": "Westküste und Inselpassagen",
+          "manuscript": "Dhasia, Strongylo, Kasidha und Paximada bilden die Gefahren vor der Westküste. Ein gefährlicher untergetauchter Felsen liegt nordwestlich Paximadas. Von den engen Wegen zwischen Dhasia und Strongylo sowie Dhasia und Skopelos rät die NGA kleinen Fahrzeugen und Seglern wegen starker, wechselnder Ströme und heftiger Böen ab. Die größere Skopelos-Straße zwischen Skiathos und Skopelos empfiehlt sie für den Durchgangsverkehr, unter Bevorzugung der Skiathos-Seite wegen der östlichen Außengefahren. [@src-nga-pub132-2020-stand2024, Abschn. 16.12–16.13, S. 249]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-glossa-und-loutraki",
+      "sections": [
+        {
+          "title": "Glossa und Loutraki",
+          "manuscript": "Der in der NGA als Hafen von Glossa beschriebene Kleinfahrzeughafen liegt südöstlich des Nordkapfeuers Gourouni. Glossa mit seiner auffälligen Kirche steht nordöstlich oberhalb, Klima südöstlich. Der Hafen ist durch Wellenbrecher geschützt und dient Fischerei, Fähren und kleinen Fahrzeugen. Die Vorlage nennt bis 4,2 m im Hafen und 13 m rund 0,3 sm südlich des nördlichen Wellenbrecherkopfs. Diese Daten bezeichnen den Quellenstand 2024; eine freie Liegestelle oder einen heutigen Hafenplan weisen sie nicht nach. [@src-nga-pub132-2020-stand2024, Abschn. 16.11, S. 249]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-alonnisos",
+      "sections": [
+        {
+          "title": "Alonnisos und die westliche Anfahrt",
+          "manuscript": "Die westliche Durchfahrt nach Alonnisos ist durch Agios Georgios und Mikro gegliedert. Der Hauptweg zwischen Mikro und Alonnisos ist nach der NGA rund 0,7 sm breit, tief und frei. Der Weg zwischen den beiden vorgelagerten Inselchen ist nur etwa 0,2 sm breit und wird kaum genutzt; bei Wind erreichen die Ströme erhebliche Stärke. Alonnisos selbst ist hügelig und an mehreren Stellen von Felsen und Inselchen gesäumt. Das tiefrote Kap Kokkinokastro bildet ein auffälliges Küstenmerkmal. [@src-nga-pub132-2020-stand2024, Abschn. 16.14, S. 250]"
+        },
+        {
+          "title": "Patitiri und Nationalpark",
+          "manuscript": "Die heutige Parkverwaltung nennt Patitiri als Hauptort und Hafen von Alonnisos. Ihr Zuständigkeitsbereich umfasst neben Alonnisos unter anderem Peristera, Kyra Panagia, Gioura, Psathoura, Piperi und Skantzoura. Für die sensible Zone A besteht ein Eintrittsverfahren. Die Webseite beschreibt damit die Verwaltung und Besuchsordnung; aus ihr werden keine Tiefen oder Kaiabmessungen Patitiris abgeleitet. [@src-necca-sporades-20261204]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-05-peristera-kyra-panagia-gioura-und-psathoura",
+      "sections": [
+        {
+          "title": "Peristera und die südlichen Gefahren",
+          "manuscript": "Peristera liegt parallel zur Südostküste Alonnisos. Südlich und südöstlich liegen die niedrigen Gaidouronisia, über die zeitweise schwere Brandung läuft, sowie Adelfi mit einer nach Nordnordosten ziehenden Kette aus Inselchen, Felsen und Untiefen. Diese Außengefahren gehören zur Planung zwischen den Hauptinseln und den östlichen Sporaden. Die reine Sicht auf die höheren Inselkörper reicht zur Beurteilung des dazwischenliegenden Wassers nicht. [@src-nga-pub132-2020-stand2024, Abschn. 16.15, S. 250]"
+        },
+        {
+          "title": "Kyra Panagia, Gioura und Psathoura",
+          "manuscript": "Kyra Panagia heißt in der NGA Pelagos. Die Buchten Kyra Panagia im Südwesten und Planitis im Norden bieten kleinen Fahrzeugen mit Ortskenntnis Schutz. Gioura besitzt steile, fast unzugängliche Hügel; Prasson und eine weitere Felsenkette liegen südwestlich davor. Psathoura im Norden ist niedrig und von Untiefen gesäumt. Die Verbindung zu Miga südlich davon ist unrein und nach der Quelle nicht zu benutzen. Strom setzt bei Nordwind und selbst bei Windstille kräftig auf Psathoura zu. [@src-nga-pub132-2020-stand2024, Abschn. 16.16–16.17, S. 250]"
+        },
+        {
+          "title": "Schutzgebiet und damaliges Meidegebiet",
+          "manuscript": "Die NGA beschreibt ein IMO-Meidegebiet um den nordöstlichen Sporadenraum für bestimmte Gefahrgut- und Öltankerverkehre. Diese Verkehrsmaßnahme ist von den örtlichen Nationalparkzonen zu unterscheiden. Die aktuelle NECCA-Seite bestätigt das Eintrittsverfahren für Zone A; eine alte Ankerbeschreibung in Planitis oder Kyra Panagia bedeutet deshalb keine Befreiung von Parkregeln. [@src-necca-sporades-20261204] [@src-nga-pub132-2020-stand2024, Abschn. 16.17, S. 250]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-06-skantzoura",
+      "sections": [
+        {
+          "title": "Skantzoura und Korakas",
+          "manuscript": "Skantzoura ist die größte Insel einer Gruppe niedriger Inselchen östlich bis südöstlich von Alonnisos. Korakas liegt rund 2,2 sm südwestlich ihres Südendes und bildet die südliche Außengefahr. Etwa 0,5 sm südöstlich Korakas liegt eine Untiefe mit 3 m, die nach der NGA meist durch schwere Brandung erkennbar ist. Eine detaillierte innere Ankerbuchtbeschreibung oder verlässliche heutige Liegeplatzangaben enthält der gelesene Abschnitt nicht. [@src-nga-pub132-2020-stand2024, Abschn. 16.15, S. 250]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-necca-sporades-20261204",
+      "type": "webpage",
+      "title": "Management Unit of Sporades National Park",
+      "author": [
+        {
+          "literal": "Natural Environment and Climate Change Agency"
+        }
+      ],
+      "URL": "https://necca.gov.gr/en/mdpp/management-unit-of-alonissos-northern-sporades-national-park-and-protected-areas-of-eastern-thessaly/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "map": {
+    "bbox": [
+      23.2,
+      38.95,
+      24.48,
+      39.63
+    ],
+    "places": [
+      {
+        "label": "Skiathos",
+        "lat": 39.166666666666664,
+        "lon": 23.5,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "16.9, S.249"
+      },
+      {
+        "label": "Skopelos",
+        "lat": 39.13333333333333,
+        "lon": 23.733333333333334,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "16.11, S.249"
+      },
+      {
+        "label": "Alonnisos",
+        "lat": 39.21666666666667,
+        "lon": 23.916666666666668,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "16.14, S.250"
+      },
+      {
+        "label": "Kyra Panagia",
+        "lat": 39.333333333333336,
+        "lon": 24.083333333333332,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "16.16, S.250"
+      },
+      {
+        "label": "Psathoura",
+        "lat": 39.5,
+        "lon": 24.166666666666668,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "16.17, S.250"
+      },
+      {
+        "label": "Skantzoura",
+        "lat": 39.083333333333336,
+        "lon": 24.1,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "16.15, S.250"
+      }
+    ],
+    "labels": [],
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+  },
+  "cover_back": "Die Nördlichen Sporaden ziehen von Skiathos über Skopelos und Alonnisos zu den äußeren Inseln um Kyra Panagia, Gioura und Psathoura. Skantzoura liegt südöstlich abgesetzt. Zwischen den Hauptinseln verbinden größere Meerengen die Ägäis mit den nördlichen Küstengewässern und den inneren Golfzugängen.\n\nBewaldete Hügel auf Skiathos und Skopelos stehen kahleren Inseln, steilen Kliffs und niedrigen Felsgruppen gegenüber. Die Buchten öffnen sich in verschiedene Richtungen. Psathoura ist niedrig und flach gesäumt; Gioura und Piperi besitzen dagegen hohe, schwer zugängliche Ufer mit wenigen Anlandemöglichkeiten.\n\nWindabhängiger Strom, heftige Böen und kurze schwere See bestimmen einzelne Passagen und Reeden. Die Nordostbucht von Skopelos ist anders zu beurteilen als die inneren Buchten Kyra Panagias. Im Nationalpark kommen Schutzgebiete und Eintrittsregeln zu den nautischen Grenzen des Ankerraums hinzu."
+}

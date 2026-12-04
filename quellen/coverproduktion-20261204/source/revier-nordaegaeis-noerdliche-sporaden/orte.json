@@ -1,0 +1,84 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Skiathos",
+      "point": {
+        "lat": 39.166666666666664,
+        "lon": 23.5
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "16.9, S.249"
+    },
+    {
+      "label": "Skopelos",
+      "point": {
+        "lat": 39.13333333333333,
+        "lon": 23.733333333333334
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "16.11, S.249"
+    },
+    {
+      "label": "Alonnisos",
+      "point": {
+        "lat": 39.21666666666667,
+        "lon": 23.916666666666668
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "16.14, S.250"
+    },
+    {
+      "label": "Kyra Panagia",
+      "point": {
+        "lat": 39.333333333333336,
+        "lon": 24.083333333333332
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "16.16, S.250"
+    },
+    {
+      "label": "Psathoura",
+      "point": {
+        "lat": 39.5,
+        "lon": 24.166666666666668
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "16.17, S.250"
+    },
+    {
+      "label": "Skantzoura",
+      "point": {
+        "lat": 39.083333333333336,
+        "lon": 24.1
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "16.15, S.250"
+    }
+  ],
+  "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt.",
+  "sources": [
+    {
+      "id": "src-necca-sporades-20261204",
+      "type": "webpage",
+      "title": "Management Unit of Sporades National Park",
+      "author": [
+        {
+          "literal": "Natural Environment and Climate Change Agency"
+        }
+      ],
+      "URL": "https://necca.gov.gr/en/mdpp/management-unit-of-alonissos-northern-sporades-national-park-and-protected-areas-of-eastern-thessaly/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.16.1,16.9–16.17; gedruckte S.247,249–250, PDF-S.236,238–239."
+}
