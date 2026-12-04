@@ -1,23 +1,12 @@
 # Kapitel 1 – Ithaka
 
-## Kurzbeschreibung
-
-Vathy, Kioni, Frikes und die Ankerbuchten.
-
-## Ziel des Kapitels
-
-Ithaka so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
+| 1.1 | Ithaka und der Golf von Molos | `revision` |
+| 1.2 | Vathi und Frikes | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

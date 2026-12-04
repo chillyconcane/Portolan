@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-ionisches-meer-kefalonia-und-ithaka",
+  "source_commit": "d6d5d54a49dc9f92ba1264e84f576f255aba5d47",
+  "title": "Kefalonia und Ithaka",
+  "title_short": "Kefalonia und Ithaka",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
