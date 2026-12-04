@@ -1,0 +1,96 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Valinco",
+      "point": {
+        "lat": 41.666666666666664,
+        "lon": 8.816666666666666
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "11.22, S. 255"
+    },
+    {
+      "label": "Propriano",
+      "point": {
+        "lat": 41.68333333333333,
+        "lon": 8.9
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "11.23, S. 255"
+    },
+    {
+      "label": "Capo di Muro",
+      "point": {
+        "lat": 41.733333333333334,
+        "lon": 8.666666666666666
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "11.25, S. 256"
+    },
+    {
+      "label": "Ajaccio",
+      "point": {
+        "lat": 41.916666666666664,
+        "lon": 8.75
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "11.28, S. 257"
+    },
+    {
+      "label": "Cargèse",
+      "point": {
+        "lat": 42.13333333333333,
+        "lon": 8.583333333333334
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "11.31, S. 259"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+  "sources": [
+    {
+      "id": "src-bonifacio-reglements",
+      "type": "webpage",
+      "title": "Réglementation du port et des mouillages",
+      "author": [
+        {
+          "literal": "Capitainerie du port de Bonifacio"
+        }
+      ],
+      "URL": "https://www.bonifacio-marina.corsica/fr/reglementations/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    },
+    {
+      "id": "src-ajaccio-ornano-officiel",
+      "type": "webpage",
+      "title": "Port Charles Ornano – site officiel",
+      "author": [
+        {
+          "literal": "Ville d’Ajaccio – Port Charles Ornano"
+        }
+      ],
+      "URL": "https://port.ajaccio.fr/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Recherche 04.12.2026. Keine pauschale Einlauf- oder Tiefengarantie."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 255–259; PDF-Seiten 262–266."
+}
