@@ -85,48 +85,75 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Südlicher Zugang und Inselufer
       path: chapters/01-die-strasse-von-korfu/sections/01-ueberblick.md
+    - id: sec-01-02-noerdliche-enge-und-verkehr
+      title: Nördliche Enge und Verkehr
+      path: chapters/01-die-strasse-von-korfu/sections/02-noerdliche-enge-und-verkehr.md
+    - id: sec-01-03-verkehrsdienst-amtlicher-abrufstand
+      title: 'Verkehrsdienst: amtlicher Abrufstand'
+      path: chapters/01-die-strasse-von-korfu/sections/03-verkehrsdienst-amtlicher-abrufstand.md
   - id: ch-02-kerkyra-stadt-und-gouvia
     title: Kerkyra-Stadt und Gouvia
     path: chapters/02-kerkyra-stadt-und-gouvia
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: 'Kerkyra: Hafen und Reede'
       path: chapters/02-kerkyra-stadt-und-gouvia/sections/01-ueberblick.md
+    - id: sec-02-02-hindernisse-im-hafenbereich
+      title: Hindernisse im Hafenbereich
+      path: chapters/02-kerkyra-stadt-und-gouvia/sections/02-hindernisse-im-hafenbereich.md
+    - id: sec-02-03-gouvia-und-ipsos
+      title: Gouvia und Ipsos
+      path: chapters/02-kerkyra-stadt-und-gouvia/sections/03-gouvia-und-ipsos.md
   - id: ch-03-nord-und-westkueste-korfus
     title: Nord- und Westküste Korfus
     path: chapters/03-nord-und-westkueste-korfus
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Westküste und nordwestliche Inseln
       path: chapters/03-nord-und-westkueste-korfus/sections/01-ueberblick.md
+    - id: sec-03-02-mathraki-othonoi-und-erikousa
+      title: Mathraki, Othonoi und Erikousa
+      path: chapters/03-nord-und-westkueste-korfus/sections/02-mathraki-othonoi-und-erikousa.md
+    - id: sec-03-03-nord-und-nordostkueste
+      title: Nord- und Nordostküste
+      path: chapters/03-nord-und-westkueste-korfus/sections/03-nord-und-nordostkueste.md
   - id: ch-04-suedkorfu-und-lefkimmi
     title: Südkorfu und Lefkimmi
     path: chapters/04-suedkorfu-und-lefkimmi
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Asprokavos und Lefkimmi
       path: chapters/04-suedkorfu-und-lefkimmi/sections/01-ueberblick.md
+    - id: sec-04-02-kuestenbogen-nach-garitsa
+      title: Küstenbogen nach Garitsa
+      path: chapters/04-suedkorfu-und-lefkimmi/sections/02-kuestenbogen-nach-garitsa.md
   - id: ch-05-igoumenitsa-und-syvota
     title: Igoumenitsa und Syvota
     path: chapters/05-igoumenitsa-und-syvota
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: 'Igoumenitsa: Zugang und Fahrwasser'
       path: chapters/05-igoumenitsa-und-syvota/sections/01-ueberblick.md
+    - id: sec-05-02-hafenbecken-und-syvota
+      title: Hafenbecken und Syvota
+      path: chapters/05-igoumenitsa-und-syvota/sections/02-hafenbecken-und-syvota.md
   - id: ch-06-parga
     title: Parga
     path: chapters/06-parga
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
-      title: Überblick
+      title: Zwei Buchten unter der Festung
       path: chapters/06-parga/sections/01-ueberblick.md
+    - id: sec-06-02-aussenreede-und-benachbarte-kueste
+      title: Außenreede und benachbarte Küste
+      path: chapters/06-parga/sections/02-aussenreede-und-benachbarte-kueste.md
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
@@ -151,3 +178,7 @@ sources:
     title: Für die Recherche verwendete Quellen
 public:
   show: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
