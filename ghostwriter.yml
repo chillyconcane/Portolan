@@ -85,32 +85,44 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Lavrio und Makronisos-Straße
       path: chapters/01-lavrio/sections/01-ueberblick.md
+    - id: sec-01-02-warten-und-verkehrsdienst
+      title: Warten und Verkehrsdienst
+      path: chapters/01-lavrio/sections/02-warten-und-verkehrsdienst.md
   - id: ch-02-porto-rafti-und-rafina
     title: Porto Rafti und Rafina
     path: chapters/02-porto-rafti-und-rafina
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: 'Porto Rafti: Inselgeschützte Teilräume'
       path: chapters/02-porto-rafti-und-rafina/sections/01-ueberblick.md
+    - id: sec-02-02-rafina-und-die-noerdliche-attikakueste
+      title: Rafina und die nördliche Attikaküste
+      path: chapters/02-porto-rafti-und-rafina/sections/02-rafina-und-die-noerdliche-attikakueste.md
   - id: ch-03-karystos-und-marmari
     title: Karystos und Marmari
     path: chapters/03-karystos-und-marmari
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: 'Karystos: Schutz mit Grenzen'
       path: chapters/03-karystos-und-marmari/sections/01-ueberblick.md
+    - id: sec-03-02-marmari-und-die-xero-passage
+      title: Marmari und die Xero-Passage
+      path: chapters/03-karystos-und-marmari/sections/02-marmari-und-die-xero-passage.md
   - id: ch-04-petalii-inseln
     title: Petalii-Inseln
     path: chapters/04-petalii-inseln
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Petalii-Inseln und ihre nördlichen Nachbarn
       path: chapters/04-petalii-inseln/sections/01-ueberblick.md
+    - id: sec-04-02-verdougi-und-agia-marina
+      title: Verdougi und Agia Marina
+      path: chapters/04-petalii-inseln/sections/02-verdougi-und-agia-marina.md
 public:
   show: true
 style:
@@ -133,3 +145,7 @@ ai_disclosure:
   placement: imprint
 sources:
   enabled: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
