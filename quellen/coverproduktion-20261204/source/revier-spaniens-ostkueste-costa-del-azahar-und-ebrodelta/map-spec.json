@@ -1,0 +1,104 @@
+{
+  "bbox": [
+    -0.05,
+    39.95,
+    1.3,
+    41.2
+  ],
+  "places": [
+    {
+      "label": "Benicàssim",
+      "lat": 40.05,
+      "lon": 0.06666666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.22, S. 62 / PDF 72"
+    },
+    {
+      "label": "Orpesa",
+      "lat": 40.083333333333336,
+      "lon": 0.15,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.22, S. 62 / PDF 72"
+    },
+    {
+      "label": "Peníscola",
+      "lat": 40.35,
+      "lon": 0.4,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.22, S. 62 / PDF 72"
+    },
+    {
+      "label": "Vinaròs",
+      "lat": 40.46666666666667,
+      "lon": 0.48333333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.23, S. 62 / PDF 72"
+    },
+    {
+      "label": "La Ràpita",
+      "lat": 40.61666666666667,
+      "lon": 0.6,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.25, S. 63 / PDF 73"
+    },
+    {
+      "label": "Tortosa",
+      "lat": 40.71666666666667,
+      "lon": 0.9,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.26, S. 63 / PDF 73"
+    },
+    {
+      "label": "Cap Salou",
+      "lat": 41.05,
+      "lon": 1.1666666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "3.27, S. 64 / PDF 74"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Benicàssim",
+      "lon": 0.06666666666666667,
+      "lat": 40.05,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Orpesa",
+      "lon": 0.15,
+      "lat": 40.083333333333336,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Peníscola",
+      "lon": 0.4,
+      "lat": 40.35,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Vinaròs",
+      "lon": 0.48333333333333334,
+      "lat": 40.46666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "La Ràpita",
+      "lon": 0.6,
+      "lat": 40.61666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Tortosa",
+      "lon": 0.9,
+      "lat": 40.71666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Cap Salou",
+      "lon": 1.1666666666666667,
+      "lat": 41.05,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+}

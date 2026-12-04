@@ -1,0 +1,160 @@
+{
+  "branch": "buch/revier-spaniens-ostkueste-costa-del-azahar-und-ebrodelta",
+  "source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 3.22–3.27, gedruckte S. 62–64, PDF-S. 72–74. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-oropesa-und-benicassim",
+      "sections": [
+        {
+          "title": "Benicàssim und Orpesa",
+          "manuscript": "Vor Benicàssim nennt die NGA eine Reede mit 7 bis 11 m zwischen 0,6 und 1 sm vom Ufer. Östlich bis südöstlich liegen Unterwasserhindernisse weiter draußen. Cap d’Orpesa ist das niedrige Ende der dreigipfligen Los Colls, mit Feuer und altem Wachturm. Die Küste weiter nach Norden besitzt mehrere Aquakulturflächen. Die Reedenbeschreibung aus Juli 2025 belegt weder heutige freie Liegefläche noch Schutz vor auflandigem Wetter. [@src-nga-pub131-2025, Abschn. 3.22, S. 62]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-peniscola-und-vinaros",
+      "sections": [
+        {
+          "title": "Peníscola und Benicarló",
+          "manuscript": "Peníscola bildet eine kleine felsige, befestigte Halbinsel mit großem Kastell. Nördlich nennt die NGA 6 m mit Südwestschutz, jedoch Offenheit nach Osten. Der Hafen liegt südwestlich. Benicarló weiter nordöstlich ist versandungsanfällig; seine äußere Reede auf 5 bis 12 m bleibt gegen Seewind offen. Die starke visuelle Wirkung des Kastells darf nicht von diesen unterschiedlichen Expositionen ablenken. [@src-nga-pub131-2025, Abschn. 3.22, S. 62]"
+        },
+        {
+          "title": "Vinaròs",
+          "manuscript": "Vinaròs besitzt nach NGA eine 200 m breite, auf 7 m gebaggerte Einfahrt und 3,5 bis 7 m an den Kais. Der Hafen schützt außer gegen Süd bis Südwest. Die Quelle beschreibt sehr guten Halt, auch wenn diese Winde kräftig wehen, und nennt außen östlich der Ostmole 10 bis 11 m. Sol del Riu, die kleinen Anlagen Alcanars, Aquakultur, Gasleitung und eine seewärtige Verbotsfläche gliedern die anschließende Küste. [@src-nga-pub131-2025, Abschn. 3.23–3.24, S. 62]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-ebrodelta-und-sant-carles-de-la-rapita",
+      "sections": [
+        {
+          "title": "Delta und Els Alfacs",
+          "manuscript": "Das Ebrodelta ist eine niedrige, durch Ablagerungen und wandernde Untiefen geprägte Küstenlandschaft. Die Flussmündung besitzt einen flachen Barren und veränderliche Untiefen; nur flachgehende Fahrzeuge mit Ortskenntnis kommen nach NGA infrage. Els Alfacs liegt südlich hinter einer langen Sandhalbinsel. Die Quelle nennt maximal 6,5 m, anhaltende Versandung und windbedingten Wasserstandswechsel. Kräftige Böen verursachen schwierige See im Flachwasser und können trotz meist brauchbaren Schlammgrunds zum Vertreiben führen. [@src-nga-pub131-2025, Abschn. 3.24, S. 62–63]"
+        },
+        {
+          "title": "La Ràpita und die äußere Deltaküste",
+          "manuscript": "La Ràpita liegt im Nordwestwinkel der Bucht und besitzt Fischerei-, Handels- und Yachtbereiche. Die NGA nennt 90 m Einfahrtsbreite und 4 bis 6 m an den kommerziellen Kais. Vor Cap Tortosa verlangt sie mindestens 2 sm Abstand, besonders nachts und bei schlechter Sicht. Die Quelle beschreibt Küstenvorbau, versandete frühere Flussarme und teilweise überflutete Flächen; diese historischen Veränderungsmeldungen dürfen nicht in heutige Uferlinien extrapoliert werden. [@src-nga-pub131-2025, Abschn. 3.25–3.26, S. 63]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-von-l-ampolla-bis-cap-de-salou",
+      "sections": [
+        {
+          "title": "L’Ampolla und der nördliche Deltaraum",
+          "manuscript": "Der Golf von l’Ampolla liegt zwischen Punta del Fangar und dem niedrigen Cap Roig. Die NGA beschreibt den kleinen Hafen vor dem Ort und einen Außenplatz südwestlich Cap Roigs auf 6 m über Schlamm und Sand. Fangar ist veränderlich; innerhalb der 25-m-Linie liegen zahlreiche Fischfarmen und künstliche Habitate. Im südwestlichen Golf verzeichnet die Quelle eigens Riffmodule, deren Flächen zu meiden sind. [@src-nga-pub131-2025, Abschn. 3.27, S. 63–64]"
+        },
+        {
+          "title": "Sant Jordi bis Salou",
+          "manuscript": "Sant Jordi ist am Kastell zu erkennen; bei Vandellòs liegen große Kraftwerksgebäude und markierte Wasserfassungen. L’Ametlla, l’Hospitalet und Cambrils besitzen getrennte kleine Hafenanlagen. Cap Salou ist felsig und kann wegen niedrigen Hinterlands wie eine Insel erscheinen. Die Reede westlich schützt nach NGA gegen Nordwest über Nord bis Ost auf 10 bis 12 m. Bei Anzeichen von Südwind ist sie zu verlassen, besonders im Winter. Das ist der wesentliche Wettervorbehalt dieser Küstenstrecke. [@src-nga-pub131-2025, Abschn. 3.27, S. 64]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [],
+  "map": {
+    "bbox": [
+      -0.05,
+      39.95,
+      1.3,
+      41.2
+    ],
+    "places": [
+      {
+        "label": "Benicàssim",
+        "lat": 40.05,
+        "lon": 0.06666666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "3.22, S. 62 / PDF 72"
+      },
+      {
+        "label": "Orpesa",
+        "lat": 40.083333333333336,
+        "lon": 0.15,
+        "source": "src-nga-pub131-2025",
+        "locator": "3.22, S. 62 / PDF 72"
+      },
+      {
+        "label": "Peníscola",
+        "lat": 40.35,
+        "lon": 0.4,
+        "source": "src-nga-pub131-2025",
+        "locator": "3.22, S. 62 / PDF 72"
+      },
+      {
+        "label": "Vinaròs",
+        "lat": 40.46666666666667,
+        "lon": 0.48333333333333334,
+        "source": "src-nga-pub131-2025",
+        "locator": "3.23, S. 62 / PDF 72"
+      },
+      {
+        "label": "La Ràpita",
+        "lat": 40.61666666666667,
+        "lon": 0.6,
+        "source": "src-nga-pub131-2025",
+        "locator": "3.25, S. 63 / PDF 73"
+      },
+      {
+        "label": "Tortosa",
+        "lat": 40.71666666666667,
+        "lon": 0.9,
+        "source": "src-nga-pub131-2025",
+        "locator": "3.26, S. 63 / PDF 73"
+      },
+      {
+        "label": "Cap Salou",
+        "lat": 41.05,
+        "lon": 1.1666666666666667,
+        "source": "src-nga-pub131-2025",
+        "locator": "3.27, S. 64 / PDF 74"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Benicàssim",
+        "lon": 0.06666666666666667,
+        "lat": 40.05,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Orpesa",
+        "lon": 0.15,
+        "lat": 40.083333333333336,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Peníscola",
+        "lon": 0.4,
+        "lat": 40.35,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Vinaròs",
+        "lon": 0.48333333333333334,
+        "lat": 40.46666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "La Ràpita",
+        "lon": 0.6,
+        "lat": 40.61666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Tortosa",
+        "lon": 0.9,
+        "lat": 40.71666666666667,
+        "source": "src-nga-pub131-2025"
+      },
+      {
+        "label": "Cap Salou",
+        "lon": 1.1666666666666667,
+        "lat": 41.05,
+        "source": "src-nga-pub131-2025"
+      }
+    ],
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt."
+  },
+  "cover_back": "Von Benicàssim und Orpesa zieht die Küste über Peníscola und Vinaròs zum Ebrodelta. Dort liegen Els Alfacs und La Ràpita hinter langen Sandhalbinseln. Nördlich folgen Fangar, l’Ampolla und die Küstenstrecke über Sant Jordi und Cambrils bis zum felsigen Cap Salou.\n\nBefestigte Felsvorsprünge und künstliche Hafenbecken wechseln mit niedrigen Mündungs- und Deltaufern. Der Ebro verlagert Untiefen und Sedimentbänke; Flussbarre und Lagunen sind von den ausgebauten Hafenzufahrten zu unterscheiden. Aquakultur und künstliche Riffe beanspruchen weitere Flächen entlang des flachen Küstenmeers.\n\nWind verändert die Wasserstände in Els Alfacs und kann dort trotz geschützter Lage schwierige See erzeugen. Versandung begrenzt die nutzbaren Tiefen. Salous Reede bietet Schutz gegen nördliche Richtungen, muss bei Südwind jedoch verlassen werden; die offenen Zwischenstrecken verlangen entsprechende Wetterbeurteilung."
+}
