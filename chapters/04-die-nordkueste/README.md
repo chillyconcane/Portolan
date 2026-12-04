@@ -1,23 +1,12 @@
 # Kapitel 4 – Die Nordküste
 
-## Kurzbeschreibung
-
-Von Cap Nonó bis Portinatx und Punta Moscarter.
-
-## Ziel des Kapitels
-
-Die Nordküste so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Überblick | `revision` |
+| 4.1 | Cap Nonó bis Eubarca | `revision` |
+| 4.2 | Punta de la Creu bis Moscarter | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.

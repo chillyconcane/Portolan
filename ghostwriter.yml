@@ -85,40 +85,61 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Hafenraum und Ansteuerungsbild
       path: chapters/01-eivissa-ibiza-stadt/sections/01-ueberblick.md
+    - id: sec-01-02-dado-malvi-und-die-suedliche-hafenumgebung
+      title: Dado, Malví und die südliche Hafenumgebung
+      path: chapters/01-eivissa-ibiza-stadt/sections/02-dado-malvi-und-die-suedliche-hafenumgebung.md
+    - id: sec-01-03-hafenbetrieb-datierter-quellenstand
+      title: 'Hafenbetrieb: datierter Quellenstand'
+      path: chapters/01-eivissa-ibiza-stadt/sections/03-hafenbetrieb-datierter-quellenstand.md
   - id: ch-02-die-suedwestkueste-und-es-vedra
     title: Die Südwestküste und Es Vedrà
     path: chapters/02-die-suedwestkueste-und-es-vedra
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Von ses Portes bis Llentrisca
       path: chapters/02-die-suedwestkueste-und-es-vedra/sections/01-ueberblick.md
+    - id: sec-02-02-es-vedra-und-die-westlichen-inseln
+      title: Es Vedrà und die westlichen Inseln
+      path: chapters/02-die-suedwestkueste-und-es-vedra/sections/02-es-vedra-und-die-westlichen-inseln.md
+    - id: sec-02-03-cala-vadella-und-die-kuestenbuchten
+      title: Cala Vadella und die Küstenbuchten
+      path: chapters/02-die-suedwestkueste-und-es-vedra/sections/03-cala-vadella-und-die-kuestenbuchten.md
   - id: ch-03-sant-antoni-de-portmany
     title: Sant Antoni de Portmany
     path: chapters/03-sant-antoni-de-portmany
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Bucht, Hafen und Landmarken
       path: chapters/03-sant-antoni-de-portmany/sections/01-ueberblick.md
+    - id: sec-03-02-ankern-und-aeussere-bucht
+      title: Ankern und äußere Bucht
+      path: chapters/03-sant-antoni-de-portmany/sections/02-ankern-und-aeussere-bucht.md
   - id: ch-04-die-nordkueste
     title: Die Nordküste
     path: chapters/04-die-nordkueste
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Cap Nonó bis Eubarca
       path: chapters/04-die-nordkueste/sections/01-ueberblick.md
+    - id: sec-04-02-punta-de-la-creu-bis-moscarter
+      title: Punta de la Creu bis Moscarter
+      path: chapters/04-die-nordkueste/sections/02-punta-de-la-creu-bis-moscarter.md
   - id: ch-05-santa-eularia-und-die-ostkueste
     title: Santa Eulària und die Ostküste
     path: chapters/05-santa-eularia-und-die-ostkueste
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Nordöstliche Kaps und Tagomago
       path: chapters/05-santa-eularia-und-die-ostkueste/sections/01-ueberblick.md
+    - id: sec-05-02-santa-eularia-und-der-weg-nach-eivissa
+      title: Santa Eulària und der Weg nach Eivissa
+      path: chapters/05-santa-eularia-und-die-ostkueste/sections/02-santa-eularia-und-der-weg-nach-eivissa.md
 public:
   show: true
 style:
@@ -142,3 +163,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
