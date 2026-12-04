@@ -1,0 +1,16 @@
+{
+  "image_id": "ref-img-gebietsskizze-ligurien-und-toskana",
+  "image_sha256": "c51d8fa5b0e2e179e4635f8d3d27ef6cbe92d64f8288ecee89215d4ba888e72f",
+  "book_branch": "buch/ligurien-und-toskana",
+  "status": "approved",
+  "by": "ploeffler",
+  "basis": "delegation",
+  "approved_at": "2026-12-03T14:11:45+01:00",
+  "reviewed_book_commit": "9d38659c111b3eb78dfa999e9c80b835b9e97472",
+  "owner_delegation": {
+    "pull_request": 133,
+    "review_id": 6170382518
+  },
+  "owner_review_url": "https://github.com/chillyconcane/Portolan/pull/133#pullrequestreview-6170382518",
+  "confirmation": "Ausdrückliche Bildfreigabe des Benutzers für die 21 Gebietsskizzen; nach Prüfung der Bevollmächtigungen erneuert: dann geht das jetzt."
+}
