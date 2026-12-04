@@ -1,0 +1,28 @@
+---
+id: sec-06-03-wasserflugzeuge
+number: '6.3'
+title: Wasserflugzeuge
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 6.3 Wasserflugzeuge
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Militärische Übungsgebiete, Meeresnationalpark Zakynthos und weitere Schutzzonen.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+An mehreren Orten sind Lande- und Startflächen für Wasserflugzeuge ausgewiesen, so vor der Hafeneinfahrt von Pylos, vor Zakynthos-Stadt, vor Paxos nahe Kap Strepounda und nordöstlich von Kap Kommeno auf Korfu [@src-nga-pub132-2011, Abs. 7.8, 7.12, 8.22 und 8.24]. Welche dieser Flächen heute tatsächlich angeflogen werden, wurde nicht ermittelt. Auf diesen Flächen nicht ankern und bei Flugbetrieb Abstand halten.

@@ -1,0 +1,37 @@
+---
+id: sec-04-03-seekarten
+number: '4.3'
+title: Seekarten
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 4.3 Seekarten
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+IALA-Region A, griechische Seekarten, Wetterberichte und Küstenfunk.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Maßgeblich sind die Seekarten des griechischen Hydrographischen Dienstes. Pub. 132 verweist bei Kabeltrassen, Sperrflächen und Ankerverboten immer wieder auf die Karte, weil sie dort genauer eingetragen sind, als ein Text sie beschreiben kann; das gilt auch für dieses Buch.
+
+Im Katalog des griechischen Hydrographischen Dienstes (Stand 2017) finden sich für das Revier unter anderem diese Blätter [@src-web-hnhs-katalog-2017]:
+
+- **Übersegler:** 2 Ionisches Meer (1 : 500.000); 21 nördlicher Teil von Othoni bis Zakynthos und 22 südlicher Teil von Zakynthos bis Kap Tenaro (je 1 : 250.000).
+- **Korfu und Paxos:** 211 Korfu und Straße von Otranto sowie 212 Othoni bis Kap Mytikas mit Korfu und Paxos (je 1 : 150.000); 212/1 Hafen von Korfu mit Ansteuerung (1 : 10.000).
+- **Kefalonia bis Patras:** 030 Kefalonia, Ithaka, Echinaden und Vorgolf von Patras sowie 40 Golf von Patras von Kyllini bis Aigio (je 1 : 100.000); 2311 Ansteuerung der Brücke Rio-Antirrio (1 : 50.000).
+- **Golf von Korinth:** 232 Kap Psaromyta bis Kanal von Korinth (1 : 100.000).
+
+Die meisten dieser Blätter beruhen auf dem Bezugssystem ED50, die Karte 2311 auf WGS 84 [@src-web-hnhs-katalog-2017]. Ob seither neue Ausgaben erschienen sind und welche privaten Kartenwerke derzeit für das Ionische Meer angeboten werden, wurde nicht ermittelt.

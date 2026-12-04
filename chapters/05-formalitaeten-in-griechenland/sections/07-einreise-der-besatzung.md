@@ -1,0 +1,28 @@
+---
+id: sec-05-07-einreise-der-besatzung
+number: '5.7'
+title: Einreise der Besatzung
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 5.7 Einreise der Besatzung
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Einklarieren, Transitlog, Bootssteuer, Hafengebühren und Papiere an Bord.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Wer aus einem anderen Schengen-Staat kommt, braucht keine Grenzkontrolle. Besatzungsmitglieder aus Staaten außerhalb des Schengen-Raums reisen in einem Hafen mit Grenzkontrollstelle ein und benötigen gegebenenfalls ein Visum [@src-web-noonsite-greece]. Seit dem 10. April 2026 ist das Ein- und Ausreisesystem der EU (EES) im ganzen Schengen-Raum vollständig in Betrieb. Wer einen Pass aus einem Drittstaat hat, wird an der Außengrenze mit Fingerabdrücken und Gesichtsbild elektronisch registriert; Stempel gibt es nicht mehr. Eine Anmeldung vorab oder eine Gebühr ist nicht vorgesehen, wer die Erfassung verweigert, kann abgewiesen werden [@src-web-mfa-ees-2026]. Für Besatzungen, die aus Albanien kommen, betrifft das die Einreise in Korfu. Wie die Erfassung in den Häfen für Yachtbesatzungen organisiert ist, wurde nicht ermittelt.

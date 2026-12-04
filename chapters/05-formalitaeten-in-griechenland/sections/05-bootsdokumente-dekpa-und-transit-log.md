@@ -1,0 +1,30 @@
+---
+id: sec-05-05-bootsdokumente-dekpa-und-transit-log
+number: '5.5'
+title: 'Bootsdokumente: DEKPA und Transit Log'
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 5.5 Bootsdokumente: DEKPA und Transit Log
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Einklarieren, Transitlog, Bootssteuer, Hafengebühren und Papiere an Bord.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Yachten unter EU-Flagge erhalten bei der ersten Einreise ein griechisches Verkehrsdokument (DEKPA). Yachten unter einer Flagge außerhalb der EU benötigen ein Transit Log, das in jedem angelaufenen Hafen vorzulegen ist [@src-web-noonsite-greece].
+
+Das Transit Log gibt die Zollverwaltung seit August 2024 nur noch elektronisch über das Portal myAADE aus; es betrifft private Sportboote über 7 m [@src-web-aade-transit-log]. Seine Gültigkeit richtet sich nach Flagge, Wohnsitz des Eigners und Zollstatus des Boots [@src-web-noonsite-etl-2024]. Seit einer Neuregelung von 2022 gilt es 18 Monate und kann verlängert werden; in jedem Hafen ist es bei der Hafenbehörde abzustempeln, sonst droht nach Berichten ein Bußgeld von 500 € [@src-web-noonsite-rules-2022]. Seit 2025 erwarten die Behörden nach Erfahrungsberichten, dass es vor der Ankunft beantragt wird; ein Bußgeld von 300 € für Versäumnisse ist belegt [@src-web-noonsite-etl-2024; @src-web-noonsite-2025]. Sowohl das Transit Log als auch das DEKPA setzen voraus, dass die TEPAI mindestens für den laufenden Monat bezahlt ist [@src-web-aade-etepai-merkblatt; @src-web-aade-etepai-faq-2026]. Gebühren und das heutige Verfahren für das DEKPA wurden in amtlichen Quellen nicht ermittelt.

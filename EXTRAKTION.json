@@ -1,0 +1,367 @@
+{
+  "source_branch": "buch/ionisches-meer",
+  "source_commit": "796f83cbc2049e2207099b362bb2212740e345e7",
+  "source_chapter_id": "ch-01-das-revier-im-ueberblick",
+  "source_chapter_path": "chapters/01-das-revier-im-ueberblick",
+  "source_chapter_title": "Das Revier im Überblick",
+  "target_branch": "buch/revier-ionisches-meer-grundlagen",
+  "series": "ser-revier-ionisches-meer",
+  "base_program_commit": "c889257943e99e25121bc7a28399e99219ad4112",
+  "author": "",
+  "copied_words": 4885,
+  "target_chapters": 6,
+  "target_sections": 33,
+  "mapping": [
+    {
+      "source_section_id": "sec-01-01-zum-gebrauch-des-buchs",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/01-zum-gebrauch-des-buchs.md",
+      "source_manuscript_sha256": "e9fa10e6581244ce0278ecb673e6f475d8dc308251a3eb33c911518ee0e9570f",
+      "target_chapter_id": "ch-01-zum-gebrauch-des-buchs",
+      "sections": [
+        {
+          "id": "sec-01-01-ueberblick",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "2cd17f4c44a61ce78cdd065acf3a91935e4900bd33bcfc829d5037ba30069f20",
+          "content_sha256": "ee13e382dcd1fab1fe514ebc7d6241308e6ef12de2e37e74816a2d31e390dfc4"
+        },
+        {
+          "id": "sec-01-02-grundlage-und-stand",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md",
+          "title": "Grundlage und Stand",
+          "source_piece_sha256": "d2c405fdb90e9cb6413a0eca5c38d6be0035d08e9a98760fd059055c940a42fa",
+          "content_sha256": "3127183811ba3c3fdb6dda3fb885d31047a1da71cc49992987ff8340fb5dcba7"
+        },
+        {
+          "id": "sec-01-03-namen-masse-und-richtungen",
+          "path": "chapters/01-zum-gebrauch-des-buchs/sections/03-namen-masse-und-richtungen.md",
+          "title": "Namen, Maße und Richtungen",
+          "source_piece_sha256": "53c0e76df5a5705df5df7f303a1f78884d69c77f1693d6171befb8cc89085f06",
+          "content_sha256": "2515344ccd142422d3ecf5919853dbdc742a55b1ddd213709bebd65e8e9bbadc"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-02-wind-im-ionischen-meer",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/02-wind-im-ionischen-meer.md",
+      "source_manuscript_sha256": "e84d70d51bdbb1cdc7bed4e46b6f770b35ee7217847cacca0235fb82559b2dbf",
+      "target_chapter_id": "ch-02-wind-im-ionischen-meer",
+      "sections": [
+        {
+          "id": "sec-02-01-ueberblick",
+          "path": "chapters/02-wind-im-ionischen-meer/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "b7b153ae976f9ca1aa316bebeb88242e3e76dcc484b3b84b2aab46d2a9aaa06d",
+          "content_sha256": "cc198b9049cf21556b2afa3fa2857c95cb3005c71cdf86271d63a2b1e03c01ed"
+        },
+        {
+          "id": "sec-02-02-sommer-nordwest-und-tagesgang",
+          "path": "chapters/02-wind-im-ionischen-meer/sections/02-sommer-nordwest-und-tagesgang.md",
+          "title": "Sommer: Nordwest und Tagesgang",
+          "source_piece_sha256": "eb76f48c989da45686532cd30b41d020def7c9d9a626080db9c8751ef168364f",
+          "content_sha256": "3e2bc3370d641f6a2b9fae764572fcecd0a0f69fe3a4a58d0a4dd2bf7cf89f69"
+        },
+        {
+          "id": "sec-02-03-golf-von-patras-und-golf-von-korinth",
+          "path": "chapters/02-wind-im-ionischen-meer/sections/03-golf-von-patras-und-golf-von-korinth.md",
+          "title": "Golf von Patras und Golf von Korinth",
+          "source_piece_sha256": "89b57dc430b52d52307a702d1ccf7a2ce300663a80c24cf13767902d787eaf63",
+          "content_sha256": "356a91054b68f6c245884027cdb13d180a171d794142e271a8dfc62526f257f1"
+        },
+        {
+          "id": "sec-02-04-winterhalbjahr-sued-nordost-und-scirocco",
+          "path": "chapters/02-wind-im-ionischen-meer/sections/04-winterhalbjahr-sued-nordost-und-scirocco.md",
+          "title": "Winterhalbjahr: Süd, Nordost und Scirocco",
+          "source_piece_sha256": "e72ee652f545bbf4c3b15ba00df14b99bf37b39ed7be115025821cf74a27518c",
+          "content_sha256": "e7a31b8d40a57b38d01a174c2ac8b762d27e3575b5b69170eed37c29eb7c1353"
+        },
+        {
+          "id": "sec-02-05-fallboeen-an-inseln-und-kaps",
+          "path": "chapters/02-wind-im-ionischen-meer/sections/05-fallboeen-an-inseln-und-kaps.md",
+          "title": "Fallböen an Inseln und Kaps",
+          "source_piece_sha256": "5fa53b4be677ec9461f44937e66da6cbe001a23abfa6e84af5d9988c4c5e9f9d",
+          "content_sha256": "4f94c63163cb8ac073b5a6cba5d016fe2d7bfa05e078593ab19c5ac0c30e520d"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-04-stroemung-gezeiten-und-seegang",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/04-stroemung-gezeiten-und-seegang.md",
+      "source_manuscript_sha256": "1a2d9b3529f22bfa0c22ace1f724a3f3eda346de1409983c771a5b8aa5ed9934",
+      "target_chapter_id": "ch-03-stroemung-gezeiten-und-seegang",
+      "sections": [
+        {
+          "id": "sec-03-01-ueberblick",
+          "path": "chapters/03-stroemung-gezeiten-und-seegang/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "9e1ecc0df5650a7e7f83769fd21d944220b816f1580ba251f419f60aedce6617",
+          "content_sha256": "221d1f1d6ea8fb0c2b117d851f45d90cd91e33757a03f8bd39ade2bcba8d384e"
+        },
+        {
+          "id": "sec-03-02-allgemeine-stroemung",
+          "path": "chapters/03-stroemung-gezeiten-und-seegang/sections/02-allgemeine-stroemung.md",
+          "title": "Allgemeine Strömung",
+          "source_piece_sha256": "ff9a0078c4a62df7345982c3238e39ddf1e91ee4ce4d2d4a036153836cb296ce",
+          "content_sha256": "f447e6e8fa4bf05d129c1da3826bb12bba0fb244d15225a65f0e8f268c0bb751"
+        },
+        {
+          "id": "sec-03-03-golf-von-patras-und-die-meerenge-von-rio",
+          "path": "chapters/03-stroemung-gezeiten-und-seegang/sections/03-golf-von-patras-und-die-meerenge-von-rio.md",
+          "title": "Golf von Patras und die Meerenge von Rio",
+          "source_piece_sha256": "c1f1304965059ab5fbcc9df1f9699c7b0844a947688588c099b949d28e68b2e1",
+          "content_sha256": "2a273f82b065025e8488abd84a13bfa426b379578304ab382a9fe7ef622463c9"
+        },
+        {
+          "id": "sec-03-04-kanal-von-korinth",
+          "path": "chapters/03-stroemung-gezeiten-und-seegang/sections/04-kanal-von-korinth.md",
+          "title": "Kanal von Korinth",
+          "source_piece_sha256": "b2faca3a6d8a9bc0378b71c56e79510e04d6a7ae85f3a4ff9dcb04b146ac502a",
+          "content_sha256": "6d19ab9b044719d456f6a6d6dfac795e015b38bd7a06258f990c0c410cc43e9e"
+        },
+        {
+          "id": "sec-03-05-preveza-und-der-lefkas-kanal",
+          "path": "chapters/03-stroemung-gezeiten-und-seegang/sections/05-preveza-und-der-lefkas-kanal.md",
+          "title": "Preveza und der Lefkas-Kanal",
+          "source_piece_sha256": "3351b5ca4effc048bc6882d03bfe85312a5e6bfd95e0c5289986697940df5cc2",
+          "content_sha256": "690025423e1f272cbbe7daa8c16550b1ba6d5b4a617bb37e262a8feee758e2bb"
+        },
+        {
+          "id": "sec-03-06-seegang",
+          "path": "chapters/03-stroemung-gezeiten-und-seegang/sections/06-seegang.md",
+          "title": "Seegang",
+          "source_piece_sha256": "3e6a317bbfe29e3e7b52d31789f62e450dab1163795be22b7fe478107f9d71d2",
+          "content_sha256": "67229d716ce50b0328be0738e73cf215137417447c2a7a9be7abcd9088acf032"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-05-betonnung-karten-wetterberichte-und-funk",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/05-betonnung-karten-wetterberichte-und-funk.md",
+      "source_manuscript_sha256": "4072ae4665e6c5b4343fd55cb1305db579ebdc9d7a97ec56eec6385265008ac4",
+      "target_chapter_id": "ch-04-betonnung-karten-wetterberichte-und-funk",
+      "sections": [
+        {
+          "id": "sec-04-01-betonnung",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md",
+          "title": "Betonnung",
+          "source_piece_sha256": "0a69936a49f03fc765e9bc92fa4587486f7d08a66b63ec5c482d62ead615fae3",
+          "content_sha256": "9e3dc2846e4bdaef44d58bb2579d24c0850c0491143c4d2754527240dfe25635"
+        },
+        {
+          "id": "sec-04-02-leuchtfeuer",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-leuchtfeuer.md",
+          "title": "Leuchtfeuer",
+          "source_piece_sha256": "ec50e4335d7858fa5a1dc6c25bfa5e1cc25d31648e16fb5809bd14f8c75f068a",
+          "content_sha256": "a73c160ab041bbe6ff6b9748761433e02a51e5f85c8c3779a04cfcc835488a26"
+        },
+        {
+          "id": "sec-04-03-seekarten",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/03-seekarten.md",
+          "title": "Seekarten",
+          "source_piece_sha256": "4e41c437d2f34ca1203b8480fac533c5b4c1de1047d650101650efeaa6a22862",
+          "content_sha256": "26353eb01d5cddf3413c7c036dd325f4ba945d7b926c3c5e17bfdeed4ae8f9b1"
+        },
+        {
+          "id": "sec-04-04-wetterberichte",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-wetterberichte.md",
+          "title": "Wetterberichte",
+          "source_piece_sha256": "cf8da96d2025c10e8394a30e5e45fec2a4649cefda1eb93fc773cd30ccdb3f78",
+          "content_sha256": "83c2d88e05d7a0fcc24989b740a2791b180047f8d882c12789c67db3bd3ba589"
+        },
+        {
+          "id": "sec-04-05-funk-und-verkehrsdienste",
+          "path": "chapters/04-betonnung-karten-wetterberichte-und-funk/sections/05-funk-und-verkehrsdienste.md",
+          "title": "Funk und Verkehrsdienste",
+          "source_piece_sha256": "9b08db6fea5c9129b5082653a0872db462d4f90cc1d511bfb88451f50bbdfe5c",
+          "content_sha256": "fb229733f15166ffff26cff07ff08ea7eb066dde1025341f0989d7386ff8e26f"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-06-formalitaeten-in-griechenland",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/06-formalitaeten-in-griechenland.md",
+      "source_manuscript_sha256": "a2faf8b87e5e6b7db24037e67ec0780b2dd4cc5449ed1402296ef1cfdf492f3f",
+      "target_chapter_id": "ch-05-formalitaeten-in-griechenland",
+      "sections": [
+        {
+          "id": "sec-05-01-ueberblick",
+          "path": "chapters/05-formalitaeten-in-griechenland/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "78adc81a9704392fc659f51db24461bfc7cf64383b0c6a26c44f6768df895f60",
+          "content_sha256": "aff67d93ff730096ba0da89e85da5856488c01b24ddd6b459e2ba10bef66b591"
+        },
+        {
+          "id": "sec-05-02-ankunft-aus-albanien-oder-italien",
+          "path": "chapters/05-formalitaeten-in-griechenland/sections/02-ankunft-aus-albanien-oder-italien.md",
+          "title": "Ankunft aus Albanien oder Italien",
+          "source_piece_sha256": "e2d111409477af6ebe3ab19edc3701fe4f81bb2c1cd12e281ca8d785b85ec5d6",
+          "content_sha256": "2dd88ba1a485ee59bd430f38df015735dba542f9c2ee803290fe6aa7bf66b43c"
+        },
+        {
+          "id": "sec-05-03-hafenbehoerden",
+          "path": "chapters/05-formalitaeten-in-griechenland/sections/03-hafenbehoerden.md",
+          "title": "Hafenbehörden",
+          "source_piece_sha256": "c6107db0d7920b2a59cbabe7fecaddeb6816b0d39c73880327265d4c08a9579e",
+          "content_sha256": "7074a9c170b652970b10b803dc8c6ad4310b5c82dd204fe622cca1749e8fce8e"
+        },
+        {
+          "id": "sec-05-04-kreuzfahrtsteuer-tepai",
+          "path": "chapters/05-formalitaeten-in-griechenland/sections/04-kreuzfahrtsteuer-tepai.md",
+          "title": "Kreuzfahrtsteuer (TEPAI)",
+          "source_piece_sha256": "8577a79702132439efd98d2f9770eb01371f9089bea1ec91e3ac647f1510446c",
+          "content_sha256": "717a1cef905b5dc0cff7c8c8e19c7c63dad06531869163ce2f0f9201b7aa232d"
+        },
+        {
+          "id": "sec-05-05-bootsdokumente-dekpa-und-transit-log",
+          "path": "chapters/05-formalitaeten-in-griechenland/sections/05-bootsdokumente-dekpa-und-transit-log.md",
+          "title": "Bootsdokumente: DEKPA und Transit Log",
+          "source_piece_sha256": "f59a6a02a003c6fb2957ada943dc0fa7718e8441266aabf47aa713c2fd4037fb",
+          "content_sha256": "654782dba843ac5d55e055d9464203e592fea04a62a08ce03d8300b9aa4b2f52"
+        },
+        {
+          "id": "sec-05-06-versicherung-und-papiere-an-bord",
+          "path": "chapters/05-formalitaeten-in-griechenland/sections/06-versicherung-und-papiere-an-bord.md",
+          "title": "Versicherung und Papiere an Bord",
+          "source_piece_sha256": "72a1f0304f07a6d40ac806961d5dbf8fb53d78c456ca766c8c2617d80bfd4881",
+          "content_sha256": "dc979b221c00034d71d6e3c38f48b271d190ebea4747f71e9634603c011e943e"
+        },
+        {
+          "id": "sec-05-07-einreise-der-besatzung",
+          "path": "chapters/05-formalitaeten-in-griechenland/sections/07-einreise-der-besatzung.md",
+          "title": "Einreise der Besatzung",
+          "source_piece_sha256": "03afd1828629f15d4be344886284b48ec8888fc104324202b80fe66f5ebd8ae7",
+          "content_sha256": "97b6a33d9097e1c60de16da947da9153e1b49d49a5e04acb70e1ba90192cf4ef"
+        },
+        {
+          "id": "sec-05-08-gebuehren-in-diesem-revier",
+          "path": "chapters/05-formalitaeten-in-griechenland/sections/08-gebuehren-in-diesem-revier.md",
+          "title": "Gebühren in diesem Revier",
+          "source_piece_sha256": "78116e7e48090c7cf95bc74bed9b10c169a86f4f37aa2bddbff7e520de47a30c",
+          "content_sha256": "bd44882980c048342ad0918985aec870d8a59ce2c449268a1e218e15bad1076b"
+        }
+      ]
+    },
+    {
+      "source_section_id": "sec-01-07-sperr-und-schutzgebiete",
+      "source_path": "chapters/01-das-revier-im-ueberblick/sections/07-sperr-und-schutzgebiete.md",
+      "source_manuscript_sha256": "ae67798b22dc60b2d6d816c1dcd258f37a774480888bb3b1572aa05c15f613b3",
+      "target_chapter_id": "ch-06-sperr-und-schutzgebiete",
+      "sections": [
+        {
+          "id": "sec-06-01-ueberblick",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/01-ueberblick.md",
+          "title": "Überblick",
+          "source_piece_sha256": "97032c8274d027c75cbd5118d6821d63e686cf933afe2a4d65e06cd4b4425f42",
+          "content_sha256": "0d00d551dc452f740ceef5b371d4a4d67bbfadec66551a3bb109d659e243b374"
+        },
+        {
+          "id": "sec-06-02-militaerische-sperr-und-uebungsgebiete",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/02-militaerische-sperr-und-uebungsgebiete.md",
+          "title": "Militärische Sperr- und Übungsgebiete",
+          "source_piece_sha256": "8e47517878eb7335bf51ec7b7b15775e9835a471cf241587a159397ce44e801a",
+          "content_sha256": "24dcc741a0fe266d2e41bac3fd691482e5d388c1ccf55289b2dd301221a03e83"
+        },
+        {
+          "id": "sec-06-03-wasserflugzeuge",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/03-wasserflugzeuge.md",
+          "title": "Wasserflugzeuge",
+          "source_piece_sha256": "e37e89adc32cd44c1f96dd4ed9737a0d8bbd97df13490c75a317497329c6ce6c",
+          "content_sha256": "4dae658156a733cce3764fb840ce2e8a4a7211cd2c3b8d47efb639484bfce96f"
+        },
+        {
+          "id": "sec-06-04-kabel-leitungen-und-ankerverbote",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/04-kabel-leitungen-und-ankerverbote.md",
+          "title": "Kabel, Leitungen und Ankerverbote",
+          "source_piece_sha256": "52e397a8f822026914b76281d5d4a3b8c8c16390c460c101828a926921d97b5d",
+          "content_sha256": "4619ff818ba5998708932faf5656f137d79ab1a23bc3b9051fbd8912b2a4190a"
+        },
+        {
+          "id": "sec-06-05-meeresnationalpark-zakynthos",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/05-meeresnationalpark-zakynthos.md",
+          "title": "Meeresnationalpark Zakynthos",
+          "source_piece_sha256": "41f34fd005b95d301cd2eb43ee46f77d14fd2e31ed3567d4f0e7d3dcb67e1b81",
+          "content_sha256": "997c81264dd45a5fb64ed0d31f510550a516ea7a9c1423d5307d104897f21479"
+        },
+        {
+          "id": "sec-06-06-weitere-schutzgebiete",
+          "path": "chapters/06-sperr-und-schutzgebiete/sections/06-weitere-schutzgebiete.md",
+          "title": "Weitere Schutzgebiete",
+          "source_piece_sha256": "95f1e8ed08449159a21d900bb3200302b7ccb1500ade196976d5e53e7be73147",
+          "content_sha256": "8ddc2e2f024a88848bdaeda2f68c04996b67e9cbc0485e4814161d0873977576"
+        }
+      ]
+    }
+  ],
+  "unchanged_source_blobs": {
+    "quellen/gebietsskizze-20261204/README.md": {
+      "sha": "c4b87cb5eaf0c7ae2ad84ab28c97d5b15a3771fc",
+      "source_path": "quellen/gebietsskizze-20261204/README.md"
+    },
+    "quellen/gebietsskizze-20261204/bildfreigabe.json": {
+      "sha": "612a7a93cd46aa3841d5a9e15c841c65c1118008",
+      "source_path": "quellen/gebietsskizze-20261204/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-20261204/buchdaten.json": {
+      "sha": "556be34a5e6465a878032658346c5b7844a078e7",
+      "source_path": "quellen/gebietsskizze-20261204/buchdaten.json"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.png": {
+      "sha": "fe1298ff97827767b0e4032ed2937e40443ffd64",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.png"
+    },
+    "quellen/gebietsskizze-20261204/gebietsskizze.svg": {
+      "sha": "ec5772c51cbbc63851419caf8d285e212cf4ce1c",
+      "source_path": "quellen/gebietsskizze-20261204/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-20261204/kuestenlinien.geojson": {
+      "sha": "1221cbfb506dfe0495011bb7fb14f46465dc0c9a",
+      "source_path": "quellen/gebietsskizze-20261204/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-20261204/orte.json": {
+      "sha": "791a796ab081df9a7eb37a3eda78cf7f0b04bca1",
+      "source_path": "quellen/gebietsskizze-20261204/orte.json"
+    },
+    "quellen/gebietsskizze-band/README.md": {
+      "sha": "3fb033a983e2c7c70b5b307287907c2ec1e5420b",
+      "source_path": "quellen/gebietsskizze-band/README.md"
+    },
+    "quellen/gebietsskizze-band/bildfreigabe.json": {
+      "sha": "47a37c955fdbd7871cfb349fd1ac909b1dd6a578",
+      "source_path": "quellen/gebietsskizze-band/bildfreigabe.json"
+    },
+    "quellen/gebietsskizze-band/gebietsskizze.svg": {
+      "sha": "19b9cc6daa06585c79711d64bb0778c6625a54f9",
+      "source_path": "quellen/gebietsskizze-band/gebietsskizze.svg"
+    },
+    "quellen/gebietsskizze-band/kleinere-orte.overpassql": {
+      "sha": "5b276dc130a1aee4c237ae399c04a7ea59ec5cf9",
+      "source_path": "quellen/gebietsskizze-band/kleinere-orte.overpassql"
+    },
+    "quellen/gebietsskizze-band/kuestenlinien.geojson": {
+      "sha": "1221cbfb506dfe0495011bb7fb14f46465dc0c9a",
+      "source_path": "quellen/gebietsskizze-band/kuestenlinien.geojson"
+    },
+    "quellen/gebietsskizze-band/orte.json": {
+      "sha": "791a796ab081df9a7eb37a3eda78cf7f0b04bca1",
+      "source_path": "quellen/gebietsskizze-band/orte.json"
+    },
+    "quellen/gebietsskizze-band/orte.overpassql": {
+      "sha": "e7ec1959407e3ff84fc77e5ceb2640fc9accb93e",
+      "source_path": "quellen/gebietsskizze-band/orte.overpassql"
+    },
+    "sources/sources.yml": {
+      "sha": "f07953928f844d8697fa6f2ba9fa705af77eff31",
+      "source_path": "sources/sources.yml"
+    }
+  },
+  "approvals_inherited": false,
+  "public_show": false,
+  "notes": [
+    "Vorhandene Formulierungen und Zahlen werden nicht redaktionell überarbeitet.",
+    "Quell-Unterüberschriften werden als Ziel-Abschnittstitel geführt; verbleibende Überschriften eine Ebene angehoben.",
+    "Quellenabsätze bleiben beim letzten Abschnitt ihres bisherigen Zusammenhangs.",
+    "Alte Kapitel-/Abschnittsnummern und bandübergreifende Verweise sind vor Veröffentlichung zu überarbeiten.",
+    "Überblickskapitel bleiben eigene Grundlagenbände; keine stillschweigende Umwandlung in Vorworte.",
+    "Bilder behalten Quelldaten, beginnen hier jedoch als Entwurf. Keine Freigabe wurde übernommen."
+  ]
+}

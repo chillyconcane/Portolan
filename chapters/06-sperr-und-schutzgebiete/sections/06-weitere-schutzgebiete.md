@@ -1,0 +1,30 @@
+---
+id: sec-06-06-weitere-schutzgebiete
+number: '6.6'
+title: Weitere Schutzgebiete
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 6.6 Weitere Schutzgebiete
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Militärische Übungsgebiete, Meeresnationalpark Zakynthos und weitere Schutzzonen.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Im Juli 2025 hat Griechenland einen Meeresnationalpark im Ionischen Meer angekündigt. Er soll rund 18.000 km² umfassen und 24 Natura-2000-Gebiete einschließen; begründet wird er vor allem mit dem Schutz der Meeressäuger über dem Ionischen Graben. Grundschleppnetze sollen dort ganz verboten werden, weitere Beschränkungen waren angekündigt, aber noch nicht festgelegt [@src-web-protothema-meeresparks-2025]. Ob der Park inzwischen per Verordnung in Kraft ist, wo genau seine Grenzen verlaufen und ob er Regeln für Yachten enthält, etwa zum Ankern, wurde nicht ermittelt.
+
+Auch für die Natura-2000-Gebiete im Amvrakischen Golf, in der Lagune von Mesolongi, bei den Echinaden und in der Lagune von Navarino, für Ankerverbote über Seegraswiesen und für archäologische Schutzzonen mit Tauch- oder Ankerverbot wurden keine für Yachten verwertbaren Angaben ermittelt. Hinweise darauf gibt die aktuelle Seekarte; im Zweifel weiß die örtliche Hafenpolizei Bescheid.

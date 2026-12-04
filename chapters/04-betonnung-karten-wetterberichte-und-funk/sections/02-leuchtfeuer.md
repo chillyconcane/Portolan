@@ -1,0 +1,48 @@
+---
+id: sec-04-02-leuchtfeuer
+number: '4.2'
+title: Leuchtfeuer
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 4.2 Leuchtfeuer
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+IALA-Region A, griechische Seekarten, Wetterberichte und Küstenfunk.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Für die Ansteuerung des Reviers sind vor allem diese Feuer wichtig (Kennung, Tragweite in Seemeilen, Stand 2011 [@src-nga-pub113-2011]):
+
+| Feuer | Lage | Kennung | Tragweite |
+|---|---|---|---|
+| Othoni, nordwestlich Korfu | 39° 51,9′ N, 19° 25,8′ E | Fl W 10 s | 18 sm |
+| Kap Sidero, Zitadelle Korfu-Stadt | 39° 37,4′ N, 19° 55,8′ E | Fl(2) W 6 s | 13 sm |
+| Lakka, Paxos | 39° 14,1′ N, 20° 07,7′ E | Fl(3) W 24 s | 20 sm |
+| Kap Doukato, Südspitze Lefkas | 38° 33,8′ N, 20° 32,5′ E | Fl W 10 s | 20 sm |
+| Kap Gerogombos, Westküste Kefalonia | 38° 10,9′ N, 20° 20,4′ E | LFl(2) W 15 s | 24 sm |
+| Kap Skinari, Nordspitze Zakynthos | 37° 56,0′ N, 20° 42,0′ E | Fl W 5 s | 20 sm |
+| Kap Keri, Südspitze Zakynthos | 37° 39,3′ N, 20° 48,5′ E | Fl W 10 s | 17 sm |
+| Strofaden (Stamfani) | 37° 15,2′ N, 21° 00,3′ E | Fl(2) W 15 s | 17 sm |
+| Sapientza, Südgipfel | 36° 44,5′ N, 21° 41,8′ E | Fl(3) W 20 s | 18 sm |
+| Kap Tenaro | 36° 23,1′ N, 22° 28,8′ E | Fl(2) W 20 s | 22 sm |
+| Kap Oxia, Einfahrt Golf von Patras | 38° 17,1′ N, 21° 06,0′ E | Fl(2) W 15 s | 17 sm |
+| Kap Psaromyta, Golf von Korinth | 38° 19,2′ N, 22° 10,9′ E | Fl(2) W 15 s | 21 sm |
+| Kap Melangavi, vor Loutraki | 38° 01,7′ N, 22° 51,0′ E | Fl W 10 s | 19 sm |
+
+Eine 2025 überarbeitete Leuchtturmliste bestätigt für Kap Sidero die Kennung Fl(2) W 6 s [@src-web-ibiblio-lighthouses-ionian]. An der Meerenge von Rio-Antirrio stehen nach Pub. 113 zwei Feuer: Kap Antirrio an der Nordseite (38° 19,6′ N, 21° 45,9′ E, Fl(2) W 10 s, 10 sm) und Kap Rio an der Südseite (38° 18,7′ N, 21° 46,7′ E, Fl W 6 s, 6 sm), beide mit Stand 2011 [@src-nga-pub113-2011]. Für Antirrio nennt die neuere Liste dieselbe Kennung [@src-web-ibiblio-lighthouses-west]. Die Beleuchtung der Brücke selbst ist in keiner der beiden Listen aufgeführt. Ob die übrigen Feuer der Tabelle unverändert bestehen, wurde nicht ermittelt; maßgeblich ist das amtliche Leuchtfeuerverzeichnis.
+
+Kleine Feuer an Hafeneinfahrten und auf Inselchen fallen gelegentlich aus oder werden verändert. Bei Nacht ist deshalb mehr als ein Feuer zur Standortbestimmung heranzuziehen.
