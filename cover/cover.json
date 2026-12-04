@@ -1,0 +1,19 @@
+{
+  "book_branch": "buch/revier-cote-d-azur-grundlagen",
+  "source_commit": "a46756bc24261f8c879641837dbb4609c84ce30c",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "reference_image_id": "ref-img-cover-cote-d-azur-reviergrundlagen-portolan-2026",
+  "status": "image_approved",
+  "image_approved": true,
+  "print_ready": false,
+  "spine_width": "illustrative_only",
+  "approval": {
+    "by": "chillyconcane",
+    "basis": "verified_repository_owner",
+    "source": "Ausdrückliche Bildfreigabe im Chat",
+    "commit": "64164a20f238929209a5a4a40998c6df509b4aba"
+  }
+}
