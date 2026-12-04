@@ -85,7 +85,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Portovenere und die Inselpassagen
       path: chapters/01-portovenere-und-palmaria/sections/01-ueberblick.md
   - id: ch-02-la-spezia-und-lerici
     title: La Spezia und Lerici
@@ -93,7 +93,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: La Spezia, Lerici und die innere Reede
       path: chapters/02-la-spezia-und-lerici/sections/01-ueberblick.md
   - id: ch-03-marina-di-carrara
     title: Marina di Carrara
@@ -101,15 +101,18 @@ structure:
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Marina di Carrara
       path: chapters/03-marina-di-carrara/sections/01-ueberblick.md
+    - id: sec-03-02-ergaenzende-amtliche-einordnung
+      title: Ergänzende amtliche Einordnung
+      path: chapters/03-marina-di-carrara/sections/02-ergaenzende-amtliche-einordnung.md
   - id: ch-04-viareggio
     title: Viareggio
     path: chapters/04-viareggio
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Viareggio und die Sandküste
       path: chapters/04-viareggio/sections/01-ueberblick.md
 public:
   show: true
@@ -134,3 +137,7 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

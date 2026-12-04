@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-ligurien-und-toskana-golf-von-la-spezia-und-versilia",
+    "branch": "buch/revier-ligurien-und-toskana-golf-von-la-spezia-und-versilia",
+    "sha": "f8148d2a65ee69e115f2057192ae64b344944d64",
+    "library": {
+      "title_short": "Golf von La Spezia und Versilia",
+      "title": "Golf von La Spezia und Versilia"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 222–223, 228–229; PDF-Seiten 231–232, 237–238.",
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

@@ -1,28 +1,27 @@
 ---
 id: sec-01-01-ueberblick
 number: '1.1'
-title: Überblick
-status: planned
+title: Portovenere und die Inselpassagen
+status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
-
-# 1.1 Überblick
+# 1.1 Portovenere und die Inselpassagen
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Quellenbasierte Revierbeschreibung.
 
 ## Kurzbeschreibung
 
-Durchfahrt, Ankerplätze und Hafen.
+Portovenere und die Inselpassagen nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 222–223, 228–229; PDF-Seiten 231–232, 237–238.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Portovenere liegt am geschützten nordwestlichen Rand des Golfs hinter Palmaria. Die kleine Hafenanlage wird durch zwei Molen geschützt; ihre Reede bietet nach der NGA 10–12 m über gut haltendem Schlamm und Westwindschutz. Der enge Durchlass zwischen Punta San Pietro und Palmaria ist nur für kleine Fahrzeuge geeignet. Zwischen Palmaria und Tino liegen 27 m, doch kann nach starkem Wind erheblicher Strom stehen; die NGA nennt 6 kn als Geschwindigkeitsgrenze. Tinetto ist durch Felsrücken mit Tino verbunden, südlich setzen sich Gefahren fort. Kabel-, Anker- und Fischereiverbote sowie das Schutzgebiet sind von den hydrographisch passierbaren Flächen zu unterscheiden. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 10.22–10.23, S. 222–223]

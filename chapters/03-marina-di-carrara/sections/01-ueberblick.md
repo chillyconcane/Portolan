@@ -1,28 +1,27 @@
 ---
 id: sec-03-01-ueberblick
 number: '3.1'
-title: Überblick
-status: planned
+title: Marina di Carrara
+status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
-
-# 3.1 Überblick
+# 3.1 Marina di Carrara
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Quellenbasierte Revierbeschreibung.
 
 ## Kurzbeschreibung
 
-Hafen und Küste bis Marina di Massa.
+Marina di Carrara nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 222–223, 228–229; PDF-Seiten 231–232, 237–238.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Marina di Carrara liegt vor der niedrigen Sandküste unter den weithin erkennbaren Marmorbrüchen der Apuanischen Alpen. Der durch Wellenbrecher geschützte Hafen dient insbesondere dem Güterverkehr. Die NGA nennt bis 11 m Baggertiefe an den Handelsliegestellen, zugleich Versandung und veränderliche Tiefen auch in den Ansteuerungen. Starker Südwestwind erzeugt beträchtliche See im Hafen. Molenköpfe sind wegen unterseeischer Fundamente weiträumig freizuhalten. Die äußeren ausgewiesenen Ankerplätze sind zugewiesene Warteflächen für Handelsschiffe und keine frei austauschbaren Yachtankerplätze. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 10.25–10.26, S. 228–229]
