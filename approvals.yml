@@ -559,10 +559,3 @@ entries:
   by: ploeffler
   commit: 0afcb1e99c6f9eee25661e896b242b244ff42075
   note: content_sha256=00397d0fa04dd2892227ac02635cf764fc6091c5ce55ffa2ddf834f1d7401b57
-- kind: image
-  id: img-cover-20261204
-  action: granted
-  at: '2026-12-04T21:05:43.955540+00:00'
-  by: ploeffler
-  commit: 53c1111bb06d2ef8784945d77d694aa7ed195ffb
-  note: 'Ausdrückliche Bildfreigabe im Chat: bilder freigeben und übernehmen. Vollständiger Umschlag; keine Druckfreigabe. Referenzbild-ID: ref-img-cover-norddalmatien-portolan-20261204'
