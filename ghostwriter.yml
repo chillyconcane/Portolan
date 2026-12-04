@@ -120,7 +120,7 @@ structure:
       title: Überblick
       path: chapters/05-riposto-und-giardini-naxos/sections/01-ueberblick.md
 public:
-  show: false
+  show: true
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
