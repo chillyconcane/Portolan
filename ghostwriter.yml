@@ -85,31 +85,40 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Folegandros und seine Inselpassagen
       path: chapters/01-folegandros-und-sikinos/sections/01-ueberblick.md
+    - id: sec-01-02-sikinos-und-zwischeninseln
+      title: Sikinos und Zwischeninseln
+      path: chapters/01-folegandros-und-sikinos/sections/02-sikinos-und-zwischeninseln.md
   - id: ch-02-ios
     title: Ios
     path: chapters/02-ios
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: 'Ios: Hafenbucht und Süden'
       path: chapters/02-ios/sections/01-ueberblick.md
+    - id: sec-02-02-oestliche-buchten
+      title: Östliche Buchten
+      path: chapters/02-ios/sections/02-oestliche-buchten.md
   - id: ch-03-santorini
     title: Santorini
     path: chapters/03-santorini
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: 'Santorini: Kaldera und Zugänge'
       path: chapters/03-santorini/sections/01-ueberblick.md
+    - id: sec-03-02-haefen-und-aeussere-ankerstellen
+      title: Häfen und äußere Ankerstellen
+      path: chapters/03-santorini/sections/02-haefen-und-aeussere-ankerstellen.md
   - id: ch-04-anafi
     title: Anafi
     path: chapters/04-anafi
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Anafi und die südlichen Außengefahren
       path: chapters/04-anafi/sections/01-ueberblick.md
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
@@ -135,3 +144,7 @@ sources:
     title: Für die Recherche verwendete Quellen
 public:
   show: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
