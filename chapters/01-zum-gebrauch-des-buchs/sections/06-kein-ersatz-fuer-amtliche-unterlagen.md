@@ -2,11 +2,11 @@
 id: sec-01-06-kein-ersatz-fuer-amtliche-unterlagen
 number: '1.6'
 title: Kein Ersatz für amtliche Unterlagen
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.6 Kein Ersatz für amtliche Unterlagen

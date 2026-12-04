@@ -12,14 +12,14 @@ Die Gefahren und Vorschriften zusammenfassen, die an der ganzen italienischen K�
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Überblick | `revision` |
-| 5.2 | Thunfischnetze | `revision` |
-| 5.3 | Plattformen, Leitungen und Fischzuchten | `revision` |
-| 5.4 | Munition am Meeresgrund | `revision` |
-| 5.5 | Steinschlag am Gargano und an den Tremiti | `revision` |
-| 5.6 | Militär | `revision` |
-| 5.7 | Verkehrstrennungsgebiete | `revision` |
-| 5.8 | Einreise und Papiere | `revision` |
+| 5.1 | Überblick | `approved` |
+| 5.2 | Thunfischnetze | `approved` |
+| 5.3 | Plattformen, Leitungen und Fischzuchten | `approved` |
+| 5.4 | Munition am Meeresgrund | `approved` |
+| 5.5 | Steinschlag am Gargano und an den Tremiti | `approved` |
+| 5.6 | Militär | `approved` |
+| 5.7 | Verkehrstrennungsgebiete | `approved` |
+| 5.8 | Einreise und Papiere | `approved` |
 
 ## Kapitelstatus
 

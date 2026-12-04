@@ -2,11 +2,11 @@
 id: sec-04-02-die-grossen-feuer
 number: '4.2'
 title: Die großen Feuer
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.2 Die großen Feuer

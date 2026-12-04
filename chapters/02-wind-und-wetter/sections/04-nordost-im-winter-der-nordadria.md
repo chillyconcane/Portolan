@@ -2,11 +2,11 @@
 id: sec-02-04-nordost-im-winter-der-nordadria
 number: '2.4'
 title: Nordost im Winter der Nordadria
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.4 Nordost im Winter der Nordadria

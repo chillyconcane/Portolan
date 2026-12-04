@@ -2,11 +2,11 @@
 id: sec-01-02-woher-die-angaben-stammen
 number: '1.2'
 title: Woher die Angaben stammen
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.2 Woher die Angaben stammen

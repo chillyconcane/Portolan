@@ -12,12 +12,12 @@ Zeigen, wie die italienische Küste bei Nacht zu erkennen ist, welches Betonnung
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Betonnung | `revision` |
-| 4.2 | Die großen Feuer | `revision` |
-| 4.3 | Racons und Plattformen | `revision` |
-| 4.4 | Seekarten | `revision` |
-| 4.5 | Funk | `revision` |
-| 4.6 | Wetterberichte | `revision` |
+| 4.1 | Betonnung | `approved` |
+| 4.2 | Die großen Feuer | `approved` |
+| 4.3 | Racons und Plattformen | `approved` |
+| 4.4 | Seekarten | `approved` |
+| 4.5 | Funk | `approved` |
+| 4.6 | Wetterberichte | `approved` |
 
 ## Kapitelstatus
 

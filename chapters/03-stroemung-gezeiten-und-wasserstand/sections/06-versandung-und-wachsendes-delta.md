@@ -2,11 +2,11 @@
 id: sec-03-06-versandung-und-wachsendes-delta
 number: '3.6'
 title: Versandung und wachsendes Delta
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.6 Versandung und wachsendes Delta

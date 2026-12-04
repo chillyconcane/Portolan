@@ -2,11 +2,11 @@
 id: sec-05-08-einreise-und-papiere
 number: '5.8'
 title: Einreise und Papiere
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.8 Einreise und Papiere

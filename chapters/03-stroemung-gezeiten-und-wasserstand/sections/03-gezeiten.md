@@ -2,11 +2,11 @@
 id: sec-03-03-gezeiten
 number: '3.3'
 title: Gezeiten
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.3 Gezeiten

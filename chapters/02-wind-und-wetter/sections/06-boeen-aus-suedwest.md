@@ -2,11 +2,11 @@
 id: sec-02-06-boeen-aus-suedwest
 number: '2.6'
 title: Böen aus Südwest
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.6 Böen aus Südwest

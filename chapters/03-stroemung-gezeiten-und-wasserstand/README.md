@@ -12,12 +12,12 @@ Erklären, wie Küstenstrom, Gezeiten und Wind das Wasser an der italienischen K
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
-| 3.2 | Küstenstrom | `revision` |
-| 3.3 | Gezeiten | `revision` |
-| 3.4 | Windstau und Hochwasser | `revision` |
-| 3.5 | Strom in Einfahrten | `revision` |
-| 3.6 | Versandung und wachsendes Delta | `revision` |
+| 3.1 | Überblick | `approved` |
+| 3.2 | Küstenstrom | `approved` |
+| 3.3 | Gezeiten | `approved` |
+| 3.4 | Windstau und Hochwasser | `approved` |
+| 3.5 | Strom in Einfahrten | `approved` |
+| 3.6 | Versandung und wachsendes Delta | `approved` |
 
 ## Kapitelstatus
 

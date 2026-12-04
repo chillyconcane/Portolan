@@ -12,12 +12,12 @@ Klären, wie das Buch aufgebaut ist und wofür es nicht taugt.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
-| 1.2 | Woher die Angaben stammen | `revision` |
-| 1.3 | Maße und Richtungen | `revision` |
-| 1.4 | Ortsnamen | `revision` |
-| 1.5 | Was fehlt | `revision` |
-| 1.6 | Kein Ersatz für amtliche Unterlagen | `revision` |
+| 1.1 | Überblick | `approved` |
+| 1.2 | Woher die Angaben stammen | `approved` |
+| 1.3 | Maße und Richtungen | `approved` |
+| 1.4 | Ortsnamen | `approved` |
+| 1.5 | Was fehlt | `approved` |
+| 1.6 | Kein Ersatz für amtliche Unterlagen | `approved` |
 
 ## Kapitelstatus
 

@@ -2,11 +2,11 @@
 id: sec-02-05-golf-von-tarent
 number: '2.5'
 title: Golf von Tarent
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.5 Golf von Tarent

@@ -2,11 +2,11 @@
 id: sec-05-03-plattformen-leitungen-und-fischzuchten
 number: '5.3'
 title: Plattformen, Leitungen und Fischzuchten
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.3 Plattformen, Leitungen und Fischzuchten
