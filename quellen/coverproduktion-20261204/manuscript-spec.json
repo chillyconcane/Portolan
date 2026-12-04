@@ -1,0 +1,116 @@
+{
+  "branch": "buch/revier-ionisches-meer-golf-von-patras",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.7.15–7.21; gedruckte S.124–127, PDF-S.127–130.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-mesolongi",
+      "sections": [
+        {
+          "title": "Lagune und Zugang von Mesolongi",
+          "manuscript": "Die Nordseite des Golfs von Patras wird zwischen Oxia und Evinos von niedrigen Sandinseln und der dahinterliegenden Lagune von Mesolongi geprägt. Vor der Küste liegt eine weite flache Bank. Der Hafen liegt innerhalb der Lagune und wird durch ein schmales, bezeichnetes Fahrwasser erreicht. Die NGA nennt für dieses 40 m Breite und 5,5 m Baggertiefe ausdrücklich mit Stand 1993. Häufige Versandung betrifft sowohl Fahrwasser als auch Hafen, sodass dieser Wert keine heutige Durchfahrtstiefe bezeichnet. [@src-nga-pub132-2020-stand2024, Abschn. 7.19–7.20, S. 126]"
+        },
+        {
+          "title": "Tourlis und äußere Warteflächen",
+          "manuscript": "Die äußeren Fahrwassertonnen liegen im Quellenstand rund 0,5 sm südwestlich von Tourlis. Dieses kleine Inselchen ist über einen Damm nahe der Ostseite des Fahrwassers mit dem Hafen verbunden. Südlich des Zugangs nennt die NGA 10–13 m als Ankerraum. Agios Sostis liegt weiter westlich vor dem flachen Inselufer. Auch am Kap Evinos verändern Ablagerungen das flache Vorfeld laufend. Die äußere Reede und der enge Lagunenkanal erfordern daher getrennte Betrachtung. [@src-nga-pub132-2020-stand2024, Abschn. 7.19–7.20, S. 126]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-patras",
+      "sections": [
+        {
+          "title": "Patras: Hafenräume",
+          "manuscript": "Patras liegt an der Südseite des Golfs und besitzt zwei große, durch abgesetzte Wellenbrecher geschützte Hafenkomplexe. Die NGA beschreibt Handels-, Fähr- und Ro-Ro-Verkehr sowie eine größere Marina nördlich des Haupthafens. Die damaligen Handelsliegeplätze reichen von 6,5 bis 12 m. Panachaiko im östlichen Hinterland, die mehrkuppelige Pantokrator-Kirche und die Burg bilden größere Orientierungspunkte. Die Aufzählung der Handelskais ist kein heutiger Marina-Liegeplatzplan. [@src-nga-pub132-2020-stand2024, Abschn. 7.18, S. 125]"
+        },
+        {
+          "title": "Wetter, Strom und Reede",
+          "manuscript": "Im Winter herrschen zwischen Nordost und Südost liegende Winde, die Sturmstärke erreichen. Bei starkem Nordost kann vor dem Hafen ein kräftiger Gegenstrom zum Wind entstehen; der schwächere Gezeitenstrom setzt meist beim Fallen südwestlich und beim Steigen nordöstlich. Für größere Fahrzeuge nennt die NGA westlich des Wellenbrechers 22–29 m Schlick und Sand. Ankerverbotsflächen, Wasserflugzeugbereiche, ein Munitionsversenkungsgebiet und mit Stand 2013 gemeldete Bauarbeiten begrenzen die Aussagekraft eines alten Reedeplans. [@src-nga-pub132-2020-stand2024, Abschn. 7.18, S. 125–126]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-die-meerenge-von-rio-antirrio",
+      "sections": [
+        {
+          "title": "Rio–Antirrio: Strom und Brücke",
+          "manuscript": "Die Enge verbindet den Golf von Patras mit dem Golf von Korinth. In der Mitte des Fahrwassers nennt die NGA mindestens 27 m. Der Gezeitenstrom erreicht bei Springzeit etwa 2 kn; bei starkem Wind kann der aus dem Golf setzende Strom im Zentrum 3,5 kn und an den Seiten 5 kn erreichen. Eine Brücke überspannt die Enge; die Vorlage gibt in ihrer Mitte 45 m Durchfahrtshöhe an. Die konkrete Durchfahrtsöffnung und der freie Luftraum benötigen die aktuelle Verkehrsfreigabe. [@src-nga-pub132-2020-stand2024, Abschn. 7.21, S. 126]"
+        },
+        {
+          "title": "Verkehrsregelung und Fähren",
+          "manuscript": "Nach dem in der NGA beschriebenen Verfahren meldet sich ein von Westen kommendes Fahrzeug bei Patrai Traffic, eines von Osten bei Rio Traffic, jeweils in 12, 5 und 2 sm Abstand. Die Quelle nennt Anker- und Fischereiverbote im Bereich der Enge sowie häufig querende Fähren. Diese Regeln sind als Stand 2024 dokumentiert. Die Küstenwache führt am 04.12.2026 weiterhin eine VTS-Stelle Antirrio und UKW 14/13; dies bestätigt die zuständige Stelle, ersetzt aber keine individuelle Passageanweisung. [@src-hcg-vts-20261204] [@src-nga-pub132-2020-stand2024, Abschn. 7.21, S. 126–127]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-hcg-vts-20261204",
+      "type": "webpage",
+      "title": "Κέντρα Διαχείρισης Θαλάσσιας Κυκλοφορίας (VTS)",
+      "author": [
+        {
+          "literal": "Hellenic Coast Guard"
+        }
+      ],
+      "URL": "https://www.hcg.gr/el/epikoinwnia/kentra-diaxeirishs-8alassias-kykloforias-vts/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "map": {
+    "bbox": [
+      21,
+      38.05,
+      21.9,
+      38.48
+    ],
+    "places": [
+      {
+        "label": "Mesolongi",
+        "lat": 38.36666666666667,
+        "lon": 21.416666666666668,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "7.20, S.126"
+      },
+      {
+        "label": "Patras",
+        "lat": 38.25,
+        "lon": 21.733333333333334,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "7.18, S.125"
+      },
+      {
+        "label": "Rio",
+        "lat": 38.31666666666667,
+        "lon": 21.783333333333335,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "7.17, S.125"
+      },
+      {
+        "label": "Antirrio",
+        "lat": 38.333333333333336,
+        "lon": 21.766666666666666,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "7.20, S.126"
+      },
+      {
+        "label": "Oxia",
+        "lat": 38.28333333333333,
+        "lon": 21.1,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "7.19, S.126"
+      }
+    ],
+    "labels": [],
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+  },
+  "cover_back": "Der Golf von Patras liegt zwischen der Peloponnes und dem Festland. Mesolongi bildet den flachen nördlichen Hafenraum, Patras den großen Handels- und Fährhafen im Süden. Östlich führt die Enge von Rio und Antirrio unter der Brücke in den Golf von Korinth.\n\nIm Norden prägen niedrige Sandinseln, Lagunen und Flussablagerungen die Küste. Die südlichen Ufer sind ebenfalls vielfach niedrig, doch hohes Land steht im Hintergrund. Gegenüber den weiten Außenflächen bilden Hafenkanäle und die Brückenenge deutlich begrenzte Verkehrswege mit eigenen Bedingungen.\n\nVersandung bestimmt den Zugang nach Mesolongi, dichter Fährverkehr die Gewässer vor Patras. In der östlichen Enge verstärken Wind und Gezeiten zeitweise den Strom erheblich. Die Brückenpassage erfordert abgestimmten Verkehr; äußere Reeden sind von Fahrwassern und Verbotsflächen getrennt zu halten."
+}
