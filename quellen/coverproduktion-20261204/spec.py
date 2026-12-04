@@ -1,0 +1,1 @@
+SPECS={'revier-korsika-grundlagen': ((8.25, 41.25, 9.85, 43.2), [('Bastia', 42.7, 9.45), ('Porto-Vecchio', 41.59, 9.28), ('Bonifacio', 41.39, 9.16), ('Ajaccio', 41.92, 8.74), ('Calvi', 42.57, 8.76)])}
