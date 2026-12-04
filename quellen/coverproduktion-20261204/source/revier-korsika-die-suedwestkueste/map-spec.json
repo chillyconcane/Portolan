@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    8.45,
+    41.5,
+    9.05,
+    42.2
+  ],
+  "places": [
+    {
+      "label": "Valinco",
+      "lat": 41.666666666666664,
+      "lon": 8.816666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "11.22, S. 255"
+    },
+    {
+      "label": "Propriano",
+      "lat": 41.68333333333333,
+      "lon": 8.9,
+      "source": "src-nga-pub131-2025",
+      "locator": "11.23, S. 255"
+    },
+    {
+      "label": "Capo di Muro",
+      "lat": 41.733333333333334,
+      "lon": 8.666666666666666,
+      "source": "src-nga-pub131-2025",
+      "locator": "11.25, S. 256"
+    },
+    {
+      "label": "Ajaccio",
+      "lat": 41.916666666666664,
+      "lon": 8.75,
+      "source": "src-nga-pub131-2025",
+      "locator": "11.28, S. 257"
+    },
+    {
+      "label": "Cargèse",
+      "lat": 42.13333333333333,
+      "lon": 8.583333333333334,
+      "source": "src-nga-pub131-2025",
+      "locator": "11.31, S. 259"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Valinco",
+      "lat": 41.666666666666664,
+      "lon": 8.816666666666666,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Propriano",
+      "lat": 41.68333333333333,
+      "lon": 8.9,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Capo di Muro",
+      "lat": 41.733333333333334,
+      "lon": 8.666666666666666,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Ajaccio",
+      "lat": 41.916666666666664,
+      "lon": 8.75,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Cargèse",
+      "lat": 42.13333333333333,
+      "lon": 8.583333333333334,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}

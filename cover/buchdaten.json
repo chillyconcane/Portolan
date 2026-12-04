@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-korsika-die-suedwestkueste",
+  "source_commit": "6ad8a420ec743fcb1a9133b15c9b8d4edd328b5a",
+  "title": "Die Südwestküste",
+  "title_short": "Die Südwestküste",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
