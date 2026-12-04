@@ -2,11 +2,11 @@
 id: sec-05-03-wind-und-strom
 number: '5.3'
 title: Wind und Strom
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.3 Wind und Strom

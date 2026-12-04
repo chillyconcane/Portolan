@@ -2,11 +2,11 @@
 id: sec-01-02-capo-santa-maria-di-leuca
 number: '1.2'
 title: Capo Santa Maria di Leuca
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 1.2 Capo Santa Maria di Leuca

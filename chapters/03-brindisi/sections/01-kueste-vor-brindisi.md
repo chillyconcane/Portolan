@@ -2,11 +2,11 @@
 id: sec-03-01-kueste-vor-brindisi
 number: '3.1'
 title: Küste vor Brindisi
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.1 Küste vor Brindisi

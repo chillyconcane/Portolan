@@ -2,11 +2,11 @@
 id: sec-05-05-ankern-und-gefahren
 number: '5.5'
 title: Ankern und Gefahren
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.5 Ankern und Gefahren

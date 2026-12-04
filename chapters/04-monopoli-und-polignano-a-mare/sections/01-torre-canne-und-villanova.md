@@ -2,11 +2,11 @@
 id: sec-04-01-torre-canne-und-villanova
 number: '4.1'
 title: Torre Canne und Villanova
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.1 Torre Canne und Villanova

@@ -2,11 +2,11 @@
 id: sec-03-03-porto-di-brindisi
 number: '3.3'
 title: Porto di Brindisi
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 3.3 Porto di Brindisi

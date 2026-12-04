@@ -2,11 +2,11 @@
 id: sec-07-01-golfo-di-manfredonia
 number: '7.1'
 title: Golfo di Manfredonia
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 7.1 Golfo di Manfredonia
