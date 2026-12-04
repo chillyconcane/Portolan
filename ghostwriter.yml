@@ -85,23 +85,29 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: 'Skiathos: Hafen und Inselvorfeld'
       path: chapters/01-skiathos/sections/01-ueberblick.md
+    - id: sec-01-02-skiathos-strasse-und-lefteris
+      title: Skiathos-Straße und Lefteris
+      path: chapters/01-skiathos/sections/02-skiathos-strasse-und-lefteris.md
   - id: ch-02-skopelos
     title: Skopelos
     path: chapters/02-skopelos
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: 'Skopelos: offene Nordostbucht'
       path: chapters/02-skopelos/sections/01-ueberblick.md
+    - id: sec-02-02-westkueste-und-inselpassagen
+      title: Westküste und Inselpassagen
+      path: chapters/02-skopelos/sections/02-westkueste-und-inselpassagen.md
   - id: ch-03-glossa-und-loutraki
     title: Glossa und Loutraki
     path: chapters/03-glossa-und-loutraki
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Glossa und Loutraki
       path: chapters/03-glossa-und-loutraki/sections/01-ueberblick.md
   - id: ch-04-alonnisos
     title: Alonnisos
@@ -109,23 +115,32 @@ structure:
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Alonnisos und die westliche Anfahrt
       path: chapters/04-alonnisos/sections/01-ueberblick.md
+    - id: sec-04-02-patitiri-und-nationalpark
+      title: Patitiri und Nationalpark
+      path: chapters/04-alonnisos/sections/02-patitiri-und-nationalpark.md
   - id: ch-05-peristera-kyra-panagia-gioura-und-psathoura
     title: Peristera, Kyra Panagia, Gioura und Psathoura
     path: chapters/05-peristera-kyra-panagia-gioura-und-psathoura
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Peristera und die südlichen Gefahren
       path: chapters/05-peristera-kyra-panagia-gioura-und-psathoura/sections/01-ueberblick.md
+    - id: sec-05-02-kyra-panagia-gioura-und-psathoura
+      title: Kyra Panagia, Gioura und Psathoura
+      path: chapters/05-peristera-kyra-panagia-gioura-und-psathoura/sections/02-kyra-panagia-gioura-und-psathoura.md
+    - id: sec-05-03-schutzgebiet-und-damaliges-meidegebiet
+      title: Schutzgebiet und damaliges Meidegebiet
+      path: chapters/05-peristera-kyra-panagia-gioura-und-psathoura/sections/03-schutzgebiet-und-damaliges-meidegebiet.md
   - id: ch-06-skantzoura
     title: Skantzoura
     path: chapters/06-skantzoura
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
-      title: Überblick
+      title: Skantzoura und Korakas
       path: chapters/06-skantzoura/sections/01-ueberblick.md
 sources:
   enabled: true
@@ -133,3 +148,7 @@ sources:
     title: Für die Recherche verwendete Quellen
 public:
   show: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

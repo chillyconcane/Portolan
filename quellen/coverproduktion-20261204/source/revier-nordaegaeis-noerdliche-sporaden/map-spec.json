@@ -1,0 +1,54 @@
+{
+  "bbox": [
+    23.2,
+    38.95,
+    24.48,
+    39.63
+  ],
+  "places": [
+    {
+      "label": "Skiathos",
+      "lat": 39.166666666666664,
+      "lon": 23.5,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "16.9, S.249"
+    },
+    {
+      "label": "Skopelos",
+      "lat": 39.13333333333333,
+      "lon": 23.733333333333334,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "16.11, S.249"
+    },
+    {
+      "label": "Alonnisos",
+      "lat": 39.21666666666667,
+      "lon": 23.916666666666668,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "16.14, S.250"
+    },
+    {
+      "label": "Kyra Panagia",
+      "lat": 39.333333333333336,
+      "lon": 24.083333333333332,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "16.16, S.250"
+    },
+    {
+      "label": "Psathoura",
+      "lat": 39.5,
+      "lon": 24.166666666666668,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "16.17, S.250"
+    },
+    {
+      "label": "Skantzoura",
+      "lat": 39.083333333333336,
+      "lon": 24.1,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "16.15, S.250"
+    }
+  ],
+  "labels": [],
+  "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+}

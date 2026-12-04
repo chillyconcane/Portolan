@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-nordaegaeis-noerdliche-sporaden",
+  "source_commit": "c4e3cbf28e6e3732c98213d11bdf0860e3294149",
+  "title": "Nördliche Sporaden",
+  "title_short": "Nördliche Sporaden",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
