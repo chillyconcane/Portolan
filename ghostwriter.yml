@@ -4,7 +4,7 @@ project:
   title_short: "Côte d'Azur"          # Kurztitel für Badge, Listen und Auflagen-Namen
   working_title: "Côte d'Azur und Monaco – Toulon bis Menton"
   subtitle: ""
-  author: "CyberLefl325"
+  author: ""
   language: "de"
   translations_planned: [en, fr]   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
   description_short: "Ein Revierführer für Skipper, die einen Törn an der Côte d’Azur selbst planen: von Toulon und den Îles d’Hyères über Saint-Tropez, Cannes und Antibes bis Nizza, Monaco und Menton, außerdem Wind, Wetter und Strömung, mit nachgeprüften und belegten Angaben."   # ein Satz
