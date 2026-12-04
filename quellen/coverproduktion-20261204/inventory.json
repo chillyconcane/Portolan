@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-nordaegaeis-pagasitischer-golf",
+    "branch": "buch/revier-nordaegaeis-pagasitischer-golf",
+    "sha": "82065c1a0a82d83e06ec397fad041bc3df211f24",
+    "library": {
+      "title_short": "Pagasitischer Golf",
+      "title": "Pagasitischer Golf"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.16.18–16.22; gedruckte S.250–253, PDF-S.239–242.",
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt.",
+    "coordinate_sources": [
+      "src-nga-pub132-2020-stand2024"
+    ]
+  }
+]
