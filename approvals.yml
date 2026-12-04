@@ -1,1 +1,78 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:36:32+00:00'
+  by: chillyconcane
+  commit: 8817d3b9ca51a0143b1f8088252404196be02db4
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-01-02-getrennte-ein-und-ausfahrtsbereiche
+  action: granted
+  at: '2026-12-04T21:36:32+00:00'
+  by: chillyconcane
+  commit: 8817d3b9ca51a0143b1f8088252404196be02db4
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-01-03-cala-sabina-und-ensenada-del-cabrito
+  action: granted
+  at: '2026-12-04T21:36:32+00:00'
+  by: chillyconcane
+  commit: 8817d3b9ca51a0143b1f8088252404196be02db4
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:36:32+00:00'
+  by: chillyconcane
+  commit: 8817d3b9ca51a0143b1f8088252404196be02db4
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-02-es-porcs-sespardell-und-la-estancia
+  action: granted
+  at: '2026-12-04T21:36:32+00:00'
+  by: chillyconcane
+  commit: 8817d3b9ca51a0143b1f8088252404196be02db4
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-02-03-meeresschutzgebiet-und-grenzen-der-ankernutzung
+  action: granted
+  at: '2026-12-04T21:36:32+00:00'
+  by: chillyconcane
+  commit: 8817d3b9ca51a0143b1f8088252404196be02db4
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-04T21:36:32+00:00'
+  by: chillyconcane
+  commit: 8817d3b9ca51a0143b1f8088252404196be02db4
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-02-punta-prima-es-pujols-und-tramuntana
+  action: granted
+  at: '2026-12-04T21:36:32+00:00'
+  by: chillyconcane
+  commit: 8817d3b9ca51a0143b1f8088252404196be02db4
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-03-la-mola-und-die-ostspitze
+  action: granted
+  at: '2026-12-04T21:36:32+00:00'
+  by: chillyconcane
+  commit: 8817d3b9ca51a0143b1f8088252404196be02db4
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-04-cap-de-barbaria-und-migjorn
+  action: granted
+  at: '2026-12-04T21:36:32+00:00'
+  by: chillyconcane
+  commit: 8817d3b9ca51a0143b1f8088252404196be02db4
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-03-05-vorgelagerte-baenke
+  action: granted
+  at: '2026-12-04T21:36:32+00:00'
+  by: chillyconcane
+  commit: 8817d3b9ca51a0143b1f8088252404196be02db4
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'

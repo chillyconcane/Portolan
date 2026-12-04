@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-balearen-formentera",
+    "branch": "buch/revier-balearen-formentera",
+    "sha": "8817d3b9ca51a0143b1f8088252404196be02db4",
+    "library": {
+      "title_short": "Formentera",
+      "title": "Formentera"
+    },
+    "manuscript_source": "Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025, Abschnitte 4.2–4.5, gedruckte Seiten 82–83, PDF-Seiten 91–92",
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Die Bbox schließt Formentera, die behandelten nördlichen Inseln und den rund 43 sm östlich beschriebenen Banco del Emile Baudot ein. Für die weitere, unbenannte Bank etwa 11 sm ostnordöstlich der Ostspitze liefert die gelesene NGA-Stelle keine exakte Position; deshalb erhält sie keinen erfundenen Punkt. Die Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Koordinaten ausschließlich aus Pub. 131, Abschn. 4.2–4.5, gedruckte S. 82–83 / PDF-S. 91–92, in Dezimalgrad umgerechnet.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

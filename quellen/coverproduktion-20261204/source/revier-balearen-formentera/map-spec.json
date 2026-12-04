@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    1.25,
+    38.55,
+    2.6,
+    38.9
+  ],
+  "places": [
+    {
+      "label": "Isla Sabina / La Savina",
+      "lat": 38.733333333333334,
+      "lon": 1.4166666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "Abschn. 4.2, gedruckte S. 82, PDF-S. 91: Isla Sabina 38°44′N, 1°25′E; bezeichnet die Insel am Hafen, keine Einfahrtsposition."
+    },
+    {
+      "label": "s’Espalmador",
+      "lat": 38.78333333333333,
+      "lon": 1.4333333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "Abschn. 4.5, gedruckte S. 83, PDF-S. 92: Isla Espalmador 38°47′N, 1°26′E."
+    },
+    {
+      "label": "Punta del Faro / La Mola",
+      "lat": 38.666666666666664,
+      "lon": 1.5833333333333335,
+      "source": "src-nga-pub131-2025",
+      "locator": "Abschn. 4.3, gedruckte S. 82, PDF-S. 91: Punta del Faro 38°40′N, 1°35′E."
+    },
+    {
+      "label": "Cap de Barbaria",
+      "lat": 38.63333333333333,
+      "lon": 1.3833333333333333,
+      "source": "src-nga-pub131-2025",
+      "locator": "Abschn. 4.4, gedruckte S. 82, PDF-S. 91: Cabo Berberia 38°38′N, 1°23′E."
+    },
+    {
+      "label": "Banco del Emile Baudot",
+      "lat": 38.71666666666667,
+      "lon": 2.5,
+      "source": "src-nga-pub131-2025",
+      "locator": "Abschn. 4.5, gedruckte S. 83, PDF-S. 92: Banco del Emile Baudot 38°43′N, 2°30′E."
+    }
+  ],
+  "labels": [
+    {
+      "label": "Isla Sabina / La Savina",
+      "lon": 1.4166666666666667,
+      "lat": 38.733333333333334,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "s’Espalmador",
+      "lon": 1.4333333333333333,
+      "lat": 38.78333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Punta del Faro / La Mola",
+      "lon": 1.5833333333333335,
+      "lat": 38.666666666666664,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Cap de Barbaria",
+      "lon": 1.3833333333333333,
+      "lat": 38.63333333333333,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Banco del Emile Baudot",
+      "lon": 2.5,
+      "lat": 38.71666666666667,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Die Bbox schließt Formentera, die behandelten nördlichen Inseln und den rund 43 sm östlich beschriebenen Banco del Emile Baudot ein. Für die weitere, unbenannte Bank etwa 11 sm ostnordöstlich der Ostspitze liefert die gelesene NGA-Stelle keine exakte Position; deshalb erhält sie keinen erfundenen Punkt. Die Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Koordinaten ausschließlich aus Pub. 131, Abschn. 4.2–4.5, gedruckte S. 82–83 / PDF-S. 91–92, in Dezimalgrad umgerechnet."
+}

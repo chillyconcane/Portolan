@@ -1,23 +1,15 @@
 # Kapitel 3 – Rund um Formentera
 
-## Kurzbeschreibung
-
-Cap de Barbaria, Punta de sa Ruda, Ankerbuchten an Süd- und Westküste.
-
-## Ziel des Kapitels
-
-Rund um Formentera so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
-
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 3.1 | Überblick | `revision` |
+| 3.2 | Punta Prima, es Pujols und Tramuntana | `revision` |
+| 3.3 | La Mola und die Ostspitze | `revision` |
+| 3.4 | Cap de Barbaria und Migjorn | `revision` |
+| 3.5 | Vorgelagerte Bänke | `revision` |
 
 ## Kapitelstatus
 
 `in_progress`
-
-## Kapitelzusammenführung
-
-Aus dem Quellabschnitt extrahierter Strukturversuch.
