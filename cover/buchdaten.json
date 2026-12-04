@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-sizilien-und-malta-liparische-inseln",
+  "source_commit": "9077511cb056f12fb2bff192fd135ae7833b0551",
+  "title": "Liparische Inseln",
+  "title_short": "Liparische Inseln",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

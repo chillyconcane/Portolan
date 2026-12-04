@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-sizilien-und-malta-liparische-inseln",
+    "branch": "buch/revier-sizilien-und-malta-liparische-inseln",
+    "sha": "9077511cb056f12fb2bff192fd135ae7833b0551",
+    "library": {
+      "title_short": "Liparische Inseln",
+      "title": "Liparische Inseln"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 381–385; PDF-Seiten 387–391.",
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]

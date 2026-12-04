@@ -1,0 +1,78 @@
+{
+  "bbox": [
+    14.2,
+    38.3,
+    15.35,
+    38.9
+  ],
+  "places": [
+    {
+      "label": "Alicudi",
+      "lat": 38.55,
+      "lon": 14.35,
+      "source": "src-nga-pub131-2025",
+      "locator": "15.18, S. 381"
+    },
+    {
+      "label": "Filicudi",
+      "lat": 38.583333333333336,
+      "lon": 14.55,
+      "source": "src-nga-pub131-2025",
+      "locator": "15.18, S. 381"
+    },
+    {
+      "label": "Salina",
+      "lat": 38.56666666666667,
+      "lon": 14.85,
+      "source": "src-nga-pub131-2025",
+      "locator": "15.19, S. 381"
+    },
+    {
+      "label": "Lipari",
+      "lat": 38.483333333333334,
+      "lon": 14.966666666666667,
+      "source": "src-nga-pub131-2025",
+      "locator": "15.23, S. 383"
+    },
+    {
+      "label": "Strombolicchio",
+      "lat": 38.81666666666667,
+      "lon": 15.25,
+      "source": "src-nga-pub131-2025",
+      "locator": "15.25, S. 385"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Alicudi",
+      "lat": 38.55,
+      "lon": 14.35,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Filicudi",
+      "lat": 38.583333333333336,
+      "lon": 14.55,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Salina",
+      "lat": 38.56666666666667,
+      "lon": 14.85,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Lipari",
+      "lat": 38.483333333333334,
+      "lon": 14.966666666666667,
+      "source": "src-nga-pub131-2025"
+    },
+    {
+      "label": "Strombolicchio",
+      "lat": 38.81666666666667,
+      "lon": 15.25,
+      "source": "src-nga-pub131-2025"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+}
