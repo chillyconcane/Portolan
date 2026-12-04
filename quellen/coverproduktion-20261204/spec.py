@@ -1,0 +1,1 @@
+SPECS={'test-golf-von-triest-slowenien-und-westistrien': ((12.95, 44.65, 14.25, 45.92), [('Triest', 45.65, 13.77), ('Koper', 45.55, 13.73), ('Poreč', 45.23, 13.6), ('Rovinj', 45.08, 13.64), ('Pula', 44.87, 13.85)])}
