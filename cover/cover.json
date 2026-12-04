@@ -1,0 +1,13 @@
+{
+  "book_branch": "buch/test-mitteldalmatien",
+  "source_commit": "dd69103cca2ef856e26ef81634be86b4bbb82edc",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "reference_image_id": "ref-img-cover-mitteldalmatien-portolan-20261204",
+  "status": "draft",
+  "image_approved": false,
+  "print_ready": false,
+  "spine_width": "illustrative_only"
+}
