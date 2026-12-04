@@ -1,0 +1,116 @@
+{
+  "branch": "buch/revier-nordaegaeis-ostkueste-euboeas-und-skyros",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.16.1–16.8; gedruckte S.247–249, PDF-S.236–238.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-kap-kafireas-und-die-ostkueste",
+      "sections": [
+        {
+          "title": "Kafireas bis Ochthonia",
+          "manuscript": "Die Ostküste Euböas ist zwischen Kafireas und Ochthonia fast durchgehend steil und gegen Nordostwind ungeschützt. Starkem Nordost folgt schwere See; zugleich beschleunigt sich der allgemeine südwestliche Strom. Die NGA beschreibt bis 2 kn in Richtung Kafireas und zeitweise 3 kn beim Umlaufen des Kaps. Ochthonia bildet ein auffälliges Vorgebirge mit vorgelagerten Inselchen und Felsen auf einer bis 0,8 sm vorstehenden Bank. Nordwestlich davon liegt ein als gefährlich bezeichnetes Wrack. [@src-nga-pub132-2020-stand2024, Abschn. 16.2–16.3, S. 247]"
+        },
+        {
+          "title": "Petries und das nördliche Vorfeld",
+          "manuscript": "Die Bucht Petries südwestlich von Ochthonia bietet nach der NGA kleinen Fahrzeugen Schutz gegen Nordost. Vor der flachen, von Untiefen eingefassten Insel Gamila liegen Ankerstellen auf 18–20 m Sand. Unmittelbar nordwestlich des Wellenbrecherkopfs ist ein gefährliches Wrack verzeichnet. Weiter nördlich liegen Lithari und Prasouda auf abgesetzten Gefahrenflächen. Die Quelle empfiehlt für die Küstenpassage den Weg östlich dieser Inselchen. [@src-nga-pub132-2020-stand2024, Abschn. 16.3–16.4, S. 247]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-kymi",
+      "sections": [
+        {
+          "title": "Kymi: Hafen und Außenreede",
+          "manuscript": "Kymi liegt oberhalb der Bucht; der Hafenort Paralia Kymi erstreckt sich am Nordwestufer. Der kleine, an den Kais befestigte Hafen ist durch Wellenbrecher geschützt und dient Fähren sowie kleinen Fahrzeugen. Die NGA nennt bis 4,5 m an den Kais. Größere Fahrzeuge finden vorübergehend rund 0,4 sm östlich der Einfahrt 18–22 m. Die offene Außenreede ist damit vom inneren Hafenschutz zu unterscheiden. [@src-nga-pub132-2020-stand2024, Abschn. 16.3, S. 247]"
+        },
+        {
+          "title": "Prasouda und die Küstenfortsetzung",
+          "manuscript": "Östlich des Kaps Kymi liegt Prasouda mit hohen Kliffs und einem Feuer auf dem Gipfel. Südwestlich davon steht das unbefeuerte, 24 m hohe Inselchen Lithari auf einer abgesetzten Bank. Näher am Festland folgen Platia und Koili. Im nördlich anschließenden Mandoudi-Raum warnt die NGA bei Nord- und Südostwind vor Dünung, die den dortigen Erzliegeplatz unbenutzbar macht; diese Exposition unterstreicht die begrenzte Schlechtwettertauglichkeit äußerer Liegeflächen an Euböas Ostseite. [@src-nga-pub132-2020-stand2024, Abschn. 16.4, S. 247–248]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-skyros-linaria-und-kalamitsa",
+      "sections": [
+        {
+          "title": "Skyros: Kalamitsa und Linaria",
+          "manuscript": "Skyros besitzt hohe Gebirge im Südosten und niedrigere, teils bewaldete und kultivierte Gebiete im Nordwesten. Die Bucht Kalamitsa schneidet die Südwestseite ein. An ihrer Nordseite liegen Aragma und Linaria. Aragma bietet im Quellenstand 18–35 m auf Schlick, Kies und Bewuchs mit gutem Halt. Linaria ist besser geschützt, aber erheblich tiefer; westlich des Kleinfahrzeughafens nennt die NGA 46 m. Kabel belegen den westlichen Buchtraum. [@src-nga-pub132-2020-stand2024, Abschn. 16.6–16.7, S. 248]"
+        },
+        {
+          "title": "Tris Boukes und die Inselgefahren",
+          "manuscript": "Tris Boukes an der Südseite ist durch Plati und Sarakina in drei Zugänge gegliedert. Die westliche Marmara-Passage bezeichnet die NGA als günstigsten Zugang. Im mittleren Kanal stehen Untiefen von Plati vor. Die Bucht bietet guten Schutz, doch während Stürmen fallen schwere Böen von den Bergen ein; für Nordsturm nennt die Vorlage 29 m nordnordöstlich von Platis Südostende. Am Nordende Skyros liegen die Podhi-Gruppen, am Nordostkap Pouria weit vorstehende Untiefen. Die dortige Nachtlichtbeschränkung ist nur als älterer Quellenstand dokumentiert. [@src-nga-pub132-2020-stand2024, Abschn. 16.6, 16.8, S. 248–249]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-hnhs-ntm-20261204",
+      "type": "webpage",
+      "title": "Notices to Mariners",
+      "author": [
+        {
+          "literal": "Hellenic Navy Hydrographic Service"
+        }
+      ],
+      "URL": "https://hnhs.gr/en/online-services/notices-to-mariners/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite."
+    }
+  ],
+  "map": {
+    "bbox": [
+      23.25,
+      38.05,
+      24.9,
+      39.12
+    ],
+    "places": [
+      {
+        "label": "Kafireas",
+        "lat": 38.166666666666664,
+        "lon": 24.583333333333332,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "16.2, S.247"
+      },
+      {
+        "label": "Kymi",
+        "lat": 38.61666666666667,
+        "lon": 24.15,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "16.3, S.247"
+      },
+      {
+        "label": "Prasouda",
+        "lat": 38.666666666666664,
+        "lon": 24.25,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "16.4, S.247"
+      },
+      {
+        "label": "Kalamitsa",
+        "lat": 38.81666666666667,
+        "lon": 24.533333333333335,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "16.7, S.248"
+      },
+      {
+        "label": "Tris Boukes",
+        "lat": 38.766666666666666,
+        "lon": 24.583333333333332,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "16.6, S.248"
+      }
+    ],
+    "labels": [],
+    "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+  },
+  "cover_back": "Die Ostküste Euböas führt von Kafireas über Ochthonia und Kymi nach Norden. Östlich davon liegt Skyros mit seinen südwestlichen Buchten Kalamitsa und Linaria. Der offene Küstenweg und die Inselanfahrten besitzen unterschiedliche, durch Gebirge und vorgelagerte Gefahren bestimmte Bedingungen.\n\nSteile Felsufer prägen große Teile Euböas. Vor Kymi liegen abgesetzte Inselchen und Bänke. Skyros besitzt hohe südöstliche Berge, niedrigere nordwestliche Landteile und einen dazwischenliegenden Talzug. Mehrere kleine Inseln teilen die Zugänge zu den Buchten an seiner Süd- und Westseite.\n\nNordostwind erzeugt an Euböas Ostküste schwere See und verstärkt den küstennahen Strom. Kymis Außenreede bleibt vom inneren Hafenschutz verschieden. Auf Skyros stehen tiefe Ankerbuchten, Kabelräume und böenreiche Naturhäfen nebeneinander; die zahlreichen Inselränder erfordern eine genaue räumliche Trennung."
+}

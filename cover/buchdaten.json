@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-nordaegaeis-ostkueste-euboeas-und-skyros",
+  "source_commit": "85701568b44dad2fd5d5b8e730de79d368151670",
+  "title": "Ostküste Euböas und Skyros",
+  "title_short": "Ostküste Euböas und Skyros",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
