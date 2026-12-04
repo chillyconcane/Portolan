@@ -377,3 +377,10 @@ entries:
   by: ploeffler
   commit: c5a53b638e6ee5ae361a9dda9003485d665f6245
   note: content_sha256=a2481f6c0352d8552764c560ed1badbda302c598acf93a420048b604324b308f
+- kind: image
+  id: ref-img-cover-apulien-portolan-20261204
+  action: granted
+  at: '2026-12-04T21:06:26.511972+00:00'
+  by: ploeffler
+  commit: ba5f94224f931e64e5931f241ef2846f861e5423
+  note: 'Ausdrückliche Bildfreigabe im Chat: bilder freigeben und übernehmen. Vollständiger Umschlag; keine Druckfreigabe.'
