@@ -1,0 +1,1 @@
+SPECS={'revier-nordaegaeis-thermaischer-golf-und-thessaloniki': ([22.4, 39.7, 23.4, 40.78], [('Kap Dermatas', 39.8, 22.85), ('Atherida', 40.36666666666667, 22.666666666666668), ('Vardaris', 40.516666666666666, 22.75), ('Thessaloniki', 40.63333333333333, 22.933333333333334), ('Epanomi', 40.36666666666667, 22.883333333333333)])}
