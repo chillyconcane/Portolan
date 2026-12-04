@@ -1,0 +1,12 @@
+{"format":1,"project":{"title":"Nildelta und Port Said","title_short":"Nildelta und Port Said","author":"","current_edition":0,"cost":{"amount":null,"estimated":false,"text":"–"}},"workflow":{"current_chapter_id":"ch-01-abu-qir-und-rosetta","current_section_id":"sec-01-01-ueberblick"},
+"chapters":[
+{"id":"ch-01-abu-qir-und-rosetta","number":1,"title":"Abu Qir und Rosetta","subtitle":"","path":"chapters/01-abu-qir-und-rosetta","status":"in_progress","sections_total":1,"sections_approved":0,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0},"sections":[
+{"id":"sec-01-01-ueberblick","number":"1.1","title":"Überblick","path":"chapters/01-abu-qir-und-rosetta/sections/01-ueberblick.md","status":"planned","fact_check":"requested","approvals":{"writing":false,"section":false},"has_goal":true,"has_summary":true,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0}}
+]},
+{"id":"ch-02-damietta","number":2,"title":"Damietta","subtitle":"","path":"chapters/02-damietta","status":"in_progress","sections_total":1,"sections_approved":0,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0},"sections":[
+{"id":"sec-02-01-ueberblick","number":"2.1","title":"Überblick","path":"chapters/02-damietta/sections/01-ueberblick.md","status":"planned","fact_check":"requested","approvals":{"writing":false,"section":false},"has_goal":true,"has_summary":true,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0}}
+]},
+{"id":"ch-03-port-said-und-die-zufahrt-zum-suezkanal","number":3,"title":"Port Said und die Zufahrt zum Suezkanal","subtitle":"","path":"chapters/03-port-said-und-die-zufahrt-zum-suezkanal","status":"in_progress","sections_total":1,"sections_approved":0,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0},"sections":[
+{"id":"sec-03-01-ueberblick","number":"3.1","title":"Überblick","path":"chapters/03-port-said-und-die-zufahrt-zum-suezkanal/sections/01-ueberblick.md","status":"planned","fact_check":"requested","approvals":{"writing":false,"section":false},"has_goal":true,"has_summary":true,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0}}
+]}
+]}
