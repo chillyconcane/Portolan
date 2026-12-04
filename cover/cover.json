@@ -1,0 +1,17 @@
+{
+  "book_branch": "buch/revier-nordaegaeis-samothraki-limnos-und-agios-efstratios",
+  "source_commit": "ede6f6eb674a3ce46b1b04e5eb2d8dcd1ee60967",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "map": "cover/gebietsskizze.svg",
+  "reference_image_id": "ref-img-cover-samothraki-limnos-und-agios-efstratios-por",
+  "status": "image_approved",
+  "image_approved": true,
+  "print_ready": false,
+  "spine_width": "illustrative_only",
+  "coordinate_source": "Nautical manuscript positions with source and locator; OSM only coastline geometry.",
+  "approval_by": "chillyconcane",
+  "approval_basis": "Explicit user approval of all109 book images; verified repository owner chillyconcane, ID351102904, matching local owner-identity-verified.json. No print or manuscript finalization approval."
+}

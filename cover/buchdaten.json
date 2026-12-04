@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-nordaegaeis-samothraki-limnos-und-agios-efstratios",
+  "source_commit": "ede6f6eb674a3ce46b1b04e5eb2d8dcd1ee60967",
+  "title": "Samothraki, Limnos und Agios Efstratios",
+  "title_short": "Samothraki, Limnos und Agios Efstratios",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
