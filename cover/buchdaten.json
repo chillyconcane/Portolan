@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-spaniens-ostkueste-costa-blanca",
+  "source_commit": "b725977d03efb88208d9f43a5c4bb2c4380515a8",
+  "title": "Costa Blanca",
+  "title_short": "Costa Blanca",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
