@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-aegypten-und-levante-israel-und-die-kueste-vor-gaza",
+  "source_commit": "a71825e112b1b13d527c2665222db0fca3fa355b",
+  "title": "Israel und die Küste vor Gaza",
+  "title_short": "Israel und die Küste vor Gaza",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
