@@ -15,3 +15,27 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub131-2025
+  type: book
+  title: Sailing Directions (Enroute) Western Mediterranean, Pub. 131
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '19'
+  issued:
+    date-parts:
+    - - 2025
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/Publications/SDEnroute
+  note: Nutzer-Originalfassung; berichtigt bis 5. Juli 2025. Quellenstand, keine pauschale Bestätigung heutiger Navigationsgültigkeit.
+- id: src-dpw-tartus-2025
+  type: webpage
+  title: DP World commences operations at Tartus Port
+  author:
+  - literal: DP World
+  URL: https://www.dpworld.com/en/news/dp-world-commences-operations-at-tartus-port
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 4
+  note: Veröffentlicht 12.11.2025. Betreiberinformation zum Handelshafen; keine Yachtfreigabe.

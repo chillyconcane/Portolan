@@ -1,0 +1,75 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Arwad",
+      "point": {
+        "lat": 34.85,
+        "lon": 35.85
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "3.21, S. 63"
+    },
+    {
+      "label": "Tartus",
+      "point": {
+        "lat": 34.9,
+        "lon": 35.86666666666667
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "3.22, S. 64"
+    },
+    {
+      "label": "Baniyas",
+      "point": {
+        "lat": 35.18333333333333,
+        "lon": 35.95
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "3.23, S. 65"
+    },
+    {
+      "label": "Latakia",
+      "point": {
+        "lat": 35.53333333333333,
+        "lon": 35.78333333333333
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "3.25, S. 67"
+    },
+    {
+      "label": "Ras al Bassit",
+      "point": {
+        "lat": 35.86666666666667,
+        "lon": 35.8
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "3.26, S. 69"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+  "sources": [
+    {
+      "id": "src-dpw-tartus-2025",
+      "type": "webpage",
+      "title": "DP World commences operations at Tartus Port",
+      "author": [
+        {
+          "literal": "DP World"
+        }
+      ],
+      "URL": "https://www.dpworld.com/en/news/dp-world-commences-operations-at-tartus-port",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Veröffentlicht 12.11.2025. Betreiberinformation zum Handelshafen; keine Yachtfreigabe."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020, Nutzerfassung berichtigt 06.04.2024; gedruckte Seiten 63–69; PDF-Seiten 73–79."
+}

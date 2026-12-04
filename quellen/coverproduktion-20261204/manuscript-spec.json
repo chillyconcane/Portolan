@@ -1,0 +1,147 @@
+{
+  "branch": "buch/revier-aegypten-und-levante-syrien",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020, Nutzerfassung berichtigt 06.04.2024; gedruckte Seiten 63–69; PDF-Seiten 73–79.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-tartus-und-arwad",
+      "sections": [
+        {
+          "title": "Tartus und Arwad",
+          "manuscript": "Tartus liegt nordöstlich der rötlich erscheinenden Insel Arwad. Die Küste südlich der Insel ist von Felsen und Untiefen gesäumt, die örtlich 2 sm seewärts reichen. Arwad trägt eine große alte Festung; nordöstlich nennt die NGA einen Reedegrund aus Sand und Schlamm. Tartus selbst besitzt einen Handelshafen mit ausgedehnten Wellenbrechern und mehrere Becken. Der Ort ist zugleich Marinebasis. Wracks und ein Ankerverbot bei den Offshoreöl-Liegeplätzen begrenzen die Ansteuerung. [@src-nga-pub132-2020-stand2024, Abschn. 3.21–3.22, S. 63–65]"
+        },
+        {
+          "title": "Betreiberwechsel und heutige Nutzbarkeit",
+          "manuscript": "DP World meldet die Betriebsaufnahme in Tartus zum 12.11.2025 nach Übergabe durch die syrische Hafenbehörde. Damit ist ein wesentlicher organisatorischer Wandel gegenüber der Nutzerfassung der NGA dokumentiert. Die Mitteilung betrifft den Handelshafen und die Modernisierung; sie ist keine allgemeine Einlaufgenehmigung für ausländische Sportfahrzeuge. Aktuelle Tiefen, Lotsenverfahren und Sicherheitsfreigaben bleiben gesondert zu klären. [@src-dpw-tartus-2025]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-baniyas-und-jableh",
+      "sections": [
+        {
+          "title": "Baniyas: Industrie- und Terminalküste",
+          "manuscript": "Baniyas liegt rund 17 sm nördlich von Tartus. Seine Offshoreliegeplätze sind durch Unterwasserleitungen mit dem Ufer verbunden. Ras al Burj, die Burg Al Marqab und markante Schornsteine bilden räumliche Merkmale. Die NGA beschreibt einen östlich führenden Ansteuerungssektor, mehrere Festmacheanlagen und einen gefährlichen Wrackpunkt westlich des Tanklagers. Seewärts der Liegeplätze fallen die Tiefen stark ab; dort rät die Quelle vom Ankern ab. Diese Aussagen geben den nautischen Quellenstand April 2024 wieder. [@src-nga-pub132-2020-stand2024, Abschn. 3.23, S. 65–67]"
+        },
+        {
+          "title": "Jableh und Ras Ziyarah",
+          "manuscript": "Bei Ras Baldat al Malik nördlich des Terminals reichen Felsen und Untiefen bis etwa 0,8 sm hinaus. Jableh (Jablah) liegt weiter nördlich inmitten von Gärten und besitzt einen Kleinfahrzeughafen. Eine Moschee mit drei Kuppeln und Minarett ist als Landmarke beschrieben. Südlich des Orts liegt der 40 m hohe Küstenhügel Tall Sukas. Ras Ziyarah bildet weiter nordwestlich den südlichen Rand der Ansteuerung von Latakia. Für Jableh nennt die Passage keine verlässlich nutzbare heutige Einfahrtstiefe. [@src-nga-pub132-2020-stand2024, Abschn. 3.24, S. 67]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-latakia-und-die-kueste-bis-ras-al-bassit",
+      "sections": [
+        {
+          "title": "Latakia und die Hafenansteuerung",
+          "manuscript": "Latakia liegt auf dem Vorsprung Ras Ziyarah. Sein Hafen schließt nördlich der Stadt an und wird westlich durch einen Wellenbrecher geschützt. Im Winter können schwere See und mehrtägiger Regen den Außenbetrieb unterbrechen und den Zugang zeitweilig verhindern. Der Tidenhub ist klein; die Nutzerfassung beschreibt den Einfahrtsstrom als schwach. Westlich und südwestlich liegen ausgewiesene Warteflächen, nahe dem Wellenbrecherkopf jedoch ein Ankerverbot. Gefährliche Wracks liegen in den äußeren Ansteuerungen. [@src-nga-pub132-2020-stand2024, Abschn. 3.25, S. 67–68]"
+        },
+        {
+          "title": "Ras Ibn Hani bis Ras al Bassit",
+          "manuscript": "Ras Ibn Hani ist die Nordwestspitze einer niedrigen Halbinsel. Ihre flachen Buchten sind durch Riffe beeinträchtigt. Weiter nördlich liegt Minet El Beida, ein kleiner durch Wellenbrecher geschützter Hafen; die NGA nennt weniger als 5,5 m an den Liegestellen. Ras al Fasuri bildet eine auffällige steile Kliffspitze mit tiefem Wasser nahe davor. Ras al Bassit ist dagegen ein niedriger Vorsprung unter einem flachen Kalkhügel. Die syrisch-türkische Küstengrenze liegt weiter nordöstlich nahe Kassab Bay. Angaben zu Häfen und Zugängen sind nicht als Bestätigung ziviler Nutzbarkeit im Dezember 2026 zu verstehen. [@src-nga-pub132-2020-stand2024, Abschn. 3.26, S. 68–69]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-dpw-tartus-2025",
+      "type": "webpage",
+      "title": "DP World commences operations at Tartus Port",
+      "author": [
+        {
+          "literal": "DP World"
+        }
+      ],
+      "URL": "https://www.dpworld.com/en/news/dp-world-commences-operations-at-tartus-port",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Veröffentlicht 12.11.2025. Betreiberinformation zum Handelshafen; keine Yachtfreigabe."
+    }
+  ],
+  "map": {
+    "bbox": [
+      35.55,
+      34.6,
+      36.1,
+      36.05
+    ],
+    "places": [
+      {
+        "label": "Arwad",
+        "lat": 34.85,
+        "lon": 35.85,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "3.21, S. 63"
+      },
+      {
+        "label": "Tartus",
+        "lat": 34.9,
+        "lon": 35.86666666666667,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "3.22, S. 64"
+      },
+      {
+        "label": "Baniyas",
+        "lat": 35.18333333333333,
+        "lon": 35.95,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "3.23, S. 65"
+      },
+      {
+        "label": "Latakia",
+        "lat": 35.53333333333333,
+        "lon": 35.78333333333333,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "3.25, S. 67"
+      },
+      {
+        "label": "Ras al Bassit",
+        "lat": 35.86666666666667,
+        "lon": 35.8,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "3.26, S. 69"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Arwad",
+        "lat": 34.85,
+        "lon": 35.85,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Tartus",
+        "lat": 34.9,
+        "lon": 35.86666666666667,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Baniyas",
+        "lat": 35.18333333333333,
+        "lon": 35.95,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Latakia",
+        "lat": 35.53333333333333,
+        "lon": 35.78333333333333,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Ras al Bassit",
+        "lat": 35.86666666666667,
+        "lon": 35.8,
+        "source": "src-nga-pub132-2020-stand2024"
+      }
+    ],
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+  },
+  "cover_back": "Zwischen Tartus und Ras al Bassit liegen Syriens große Hafenräume, kleinere Küstenorte und eine Reihe markanter Vorsprünge. Arwad steht als vorgelagerte Insel vor Tartus; weiter nördlich folgen Baniyas, Jableh und Latakia mit ihren unterschiedlichen Hafenfunktionen.\n\nDie Küste besitzt felsgesäumte Abschnitte, tiefe offene Reeden und kleine Buchten mit flachen Zugängen. Bei Ras Ibn Hani und Minet El Beida gliedern Riffe den Uferraum. Winterstürme können den Außenbetrieb Latakias unterbrechen und seine Ansteuerung zeitweise verhindern.\n\nIndustrie- und Marineanlagen prägen Tartus und Baniyas; Leitungen und Wracks begrenzen die Wasserflächen. Der Betreiberwechsel in Tartus zeigt zugleich den Wandel gegenüber älteren nautischen Ausgaben. Handelsbetrieb und eine mögliche zivile Yachtzulassung sind deshalb getrennte Fragen, deren aktueller Stand ausdrücklich offen bleibt."
+}
