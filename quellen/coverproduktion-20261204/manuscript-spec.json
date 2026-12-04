@@ -1,0 +1,160 @@
+{
+  "branch": "buch/revier-aegypten-und-levante-libanon",
+  "source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020, Nutzerfassung berichtigt 06.04.2024; gedruckte Seiten 47, 54–63; PDF-Seiten 57, 64–73.",
+  "chapters": [
+    {
+      "chapter_id": "ch-01-tyros-und-sidon",
+      "sections": [
+        {
+          "title": "Tyros und die südliche Küste",
+          "manuscript": "Tyros (Sur) liegt auf einer niedrigen, ebenen Halbinsel. Nach Norden setzt sich eine Kette niedriger Inseln, Felsen und Untiefen fort. Der kleine Hafen an der Nordseite ist in der NGA als stark versandet und auf Kleinfahrzeuge beschränkt beschrieben. Die äußeren Reedeangaben unterscheiden tiefere Plätze nördlich der Stadt von flacheren Stellen östlich der Insel- und Riffkette. Bis Sidon liegen örtlich Hindernisse 1,5 sm vor der Küste. Diese Morphologie ist keine Bestätigung der heutigen Hafennutzbarkeit. [@src-nga-pub132-2020-stand2024, Abschn. 3.12, S. 54–55]"
+        },
+        {
+          "title": "Sidon und Zahrani",
+          "manuscript": "Sidon besitzt einen küstenparallelen äußeren Wellenbrecher und eine von der Stadt nach Nordnordwest reichende Mole. Das innere Hafenbecken beschreibt die Quelle als nahezu vollständig versandet; Güterliegeplätze liegen an der Außenseite. Die Öl-Liegeplätze von Zahrani sind eigene Offshoreanlagen mit Leitungen und Ankerverbotsflächen. Vor Sidon kann gelegentlich kräftiger südsetzender Strom auftreten. Historische Reedeplätze dürfen nicht auf Terminal- und Sicherheitszonen ausgedehnt werden. [@src-nga-pub132-2020-stand2024, Abschn. 3.13, S. 55–56]\n\nDie am 04.12.2026 geprüfte FCDO-Information warnt vor Reisen in südliche Teile Libanons und beschreibt fortbestehende Spannungen sowie eine UN-Präsenz südlich des Litani. Für Tyros und Sidon ist daher aus den älteren nautischen Beschreibungen keine aktuelle zivile Zugänglichkeit abzuleiten. [@src-fcdo-lebanon-regional-2026]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-02-beirut",
+      "sections": [
+        {
+          "title": "Ras Bayrut und Hafenbecken",
+          "manuscript": "Beirut liegt östlich des dicht bebauten Vorsprungs Ras Bayrut. Der große Handelshafen wird nach Norden durch einen langen Wellenbrecher geschützt. Um das Kap liegen felsige Küstensäume und Flachstellen; die NGA verlangt bei Ansteuerung aus Süden großen Abstand. Starker auflandiger Winterwind kann schwere Dünung im Außenhafen und Schwell in den inneren Becken erzeugen. Am Kap ist mit nordsetzendem Strom zu rechnen. [@src-nga-pub132-2020-stand2024, Abschn. 3.14–3.15, S. 56–59]"
+        },
+        {
+          "title": "Grenzen älterer Hafenangaben",
+          "manuscript": "Die Nutzerfassung enthält ausdrücklich die Folgen der Explosion vom August 2020: geschlossene oder eingeschränkt nutzbare Hafenabschnitte, möglicherweise fehlende oder versetzte Seezeichen sowie unsichere Tiefen und Landmarken. Gleichzeitig nennt sie ältere Ausbauvorhaben und erhebliche Landgewinnung im Osten. Insbesondere die damaligen Silo- und Kaibeschreibungen dürfen deshalb nicht unbesehen als heutige Ansteuerungsmerkmale übernommen werden. Aktuelle Freigabe, Arbeitsflächen und Liegeplätze sind mit der Hafenbehörde abzugleichen. [@src-nga-pub132-2020-stand2024, Abschn. 3.1, 3.15, S. 47, 57–59]\n\nDie aktuelle amtliche britische Sicherheitsinformation nennt Risiken in Beiruts südlichen Vororten und dortige Luftangriffe im Jahr 2026. Sie belegt keine allgemeine Schließung oder Öffnung des Seehafens. Für einen konkreten Anlauf bleibt eine unmittelbar aktuelle Bestätigung erforderlich. [@src-fcdo-lebanon-regional-2026]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-03-jounieh-und-byblos",
+      "sections": [
+        {
+          "title": "Bucht von Jounieh",
+          "manuscript": "Jounieh liegt an der Südseite einer tief eingeschnittenen Bucht; der kleine Hafen wird durch Wellenbrecher geschützt. Die nördlichen und mittleren Buchtteile sind tief. Die Statue Notre Dame du Liban am südlichen Hang und Klöster am steilen Nordosthang prägen die Ansteuerung. Die NGA nennt im Hafen Tiefen bis 4 m und beschreibt eine Nutzung durch Kleinfahrzeuge, Yachten und Küstenfahrer. Die Baggertiefen und Grenzmaße sind nicht über den Stand April 2024 hinaus bestätigt. [@src-nga-pub132-2020-stand2024, Abschn. 3.17, S. 59–60]"
+        },
+        {
+          "title": "Byblos, Amchit und die Küste nach Norden",
+          "manuscript": "Nördlich der Mündung des Nahr Ibrahim steht in Jubayl (Byblos) ein auffälliger Turm. Weiter nördlich folgt Ras Aamchite; die steile Spitze Ras Selata trägt wiederum einen Turm. Die NGA behandelt in diesem Abschnitt mehrere Industrie- und Tankerliegeplätze, darunter Zouk und Selaata. Deren Tiefen und Einrichtungen sind nicht auf den kleinen historischen Hafen von Byblos übertragbar. Für Byblos selbst enthält die ausgewertete Passage keine hinreichende Einfahrts- oder Liegeplatzbeschreibung. [@src-nga-pub132-2020-stand2024, Abschn. 3.17–3.18, S. 60]"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04-tripoli",
+      "sections": [
+        {
+          "title": "Al Mina und die vorgelagerten Inseln",
+          "manuscript": "Tripoli erstreckt sich östlich des niedrigen Vorsprungs Al Mina. Vor dessen West- und Nordwestseite liegt eine bis etwa 3,8 sm hinausreichende Kette von Inseln, Felsen und Untiefen mit Jazirat Ramkin am Außenende. Der unbetonnte Sanani-Durchlass ist in der Vorlage nur für kleine, ortskundige Fahrzeuge beschrieben. Wer sich der Reede aus Süden nähert, muss diese äußere Gefahrenkette berücksichtigen; eine geradlinige küstennahe Ansteuerung ist daraus nicht ableitbar. [@src-nga-pub132-2020-stand2024, Abschn. 3.19–3.20, S. 61, 63]"
+        },
+        {
+          "title": "Hafen und äußere Reede",
+          "manuscript": "Der Hafenkomplex besteht aus dem geschützten Güterhafen im Westen und Offshoreöl-Liegeplätzen im Osten. Nordstürme können zwischen Dezember und März den Reedeumschlag über längere Zeit unterbrechen. Die Quelle beschreibt gesonderte Reedeflächen für Güterschiffe und Tanker, unreinen Grund nördlich des äußeren Westwellenbrechers sowie Wracks und Hindernisse in den Zufahrten. Die 2016 bereits veränderte Küstenlinie und widersprüchlich wirkende Tiefenangaben verschiedener Liegeplätze verlangen eine aktuelle Hafenbestätigung statt eines einheitlichen maximalen Tiefgangswerts. [@src-nga-pub132-2020-stand2024, Abschn. 3.20, S. 61–63]"
+        }
+      ]
+    }
+  ],
+  "extra_sources": [
+    {
+      "id": "src-fcdo-lebanon-regional-2026",
+      "type": "webpage",
+      "title": "Lebanon travel advice – Regional risks",
+      "author": [
+        {
+          "literal": "Foreign, Commonwealth & Development Office"
+        }
+      ],
+      "URL": "https://www.gov.uk/foreign-travel-advice/lebanon/regional-risks",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    }
+  ],
+  "map": {
+    "bbox": [
+      35.05,
+      33.1,
+      36.05,
+      34.65
+    ],
+    "places": [
+      {
+        "label": "Tyros",
+        "lat": 33.266666666666666,
+        "lon": 35.18333333333333,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "3.12, S. 54"
+      },
+      {
+        "label": "Sidon",
+        "lat": 33.5,
+        "lon": 35.35,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "3.13, S. 55"
+      },
+      {
+        "label": "Beirut",
+        "lat": 33.9,
+        "lon": 35.516666666666666,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "3.15, S. 56"
+      },
+      {
+        "label": "Jounieh",
+        "lat": 33.983333333333334,
+        "lon": 35.61666666666667,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "3.17, S. 59"
+      },
+      {
+        "label": "Tripoli",
+        "lat": 34.45,
+        "lon": 35.833333333333336,
+        "source": "src-nga-pub132-2020-stand2024",
+        "locator": "3.20, S. 61"
+      }
+    ],
+    "labels": [
+      {
+        "label": "Tyros",
+        "lat": 33.266666666666666,
+        "lon": 35.18333333333333,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Sidon",
+        "lat": 33.5,
+        "lon": 35.35,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Beirut",
+        "lat": 33.9,
+        "lon": 35.516666666666666,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Jounieh",
+        "lat": 33.983333333333334,
+        "lon": 35.61666666666667,
+        "source": "src-nga-pub132-2020-stand2024"
+      },
+      {
+        "label": "Tripoli",
+        "lat": 34.45,
+        "lon": 35.833333333333336,
+        "source": "src-nga-pub132-2020-stand2024"
+      }
+    ],
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt."
+  },
+  "cover_back": "Libanons Küste führt von Tyros und Sidon über Beirut und Jounieh bis Tripoli. Niedrige Halbinseln und kleine historische Häfen wechseln mit steilen Küstenvorsprüngen, tiefen Buchten und dem nahen Gebirge, das viele der sichtbaren Ansteuerungsmerkmale trägt.\n\nVorgelagerte Inselketten, Riffe und Felsen begrenzen die Annäherung besonders im Süden und vor Tripoli. Alte Hafenbecken sind teilweise versandet. Größere Handelsanlagen und Offshoreterminals liegen neben diesen kleinteiligen Küstenräumen und besitzen eigene Zufahrten, Warteflächen und Nutzungsgrenzen.\n\nWinterliche auflandige Winde erzeugen schwere Dünung und Schwell, auch innerhalb größerer Hafenräume. Beirut verlangt wegen veränderter Anlagen besondere Aufmerksamkeit. Sicherheitslage, Wiederaufbau und örtliche Hafenfreigaben bleiben von den dauerhafteren Küstenformen getrennt; die Beschreibung macht diese unterschiedlichen Zeitebenen ausdrücklich erkennbar."
+}

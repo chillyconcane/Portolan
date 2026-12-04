@@ -1,0 +1,75 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Tyros",
+      "point": {
+        "lat": 33.266666666666666,
+        "lon": 35.18333333333333
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "3.12, S. 54"
+    },
+    {
+      "label": "Sidon",
+      "point": {
+        "lat": 33.5,
+        "lon": 35.35
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "3.13, S. 55"
+    },
+    {
+      "label": "Beirut",
+      "point": {
+        "lat": 33.9,
+        "lon": 35.516666666666666
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "3.15, S. 56"
+    },
+    {
+      "label": "Jounieh",
+      "point": {
+        "lat": 33.983333333333334,
+        "lon": 35.61666666666667
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "3.17, S. 59"
+    },
+    {
+      "label": "Tripoli",
+      "point": {
+        "lat": 34.45,
+        "lon": 35.833333333333336
+      },
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "3.20, S. 61"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+  "sources": [
+    {
+      "id": "src-fcdo-lebanon-regional-2026",
+      "type": "webpage",
+      "title": "Lebanon travel advice – Regional risks",
+      "author": [
+        {
+          "literal": "Foreign, Commonwealth & Development Office"
+        }
+      ],
+      "URL": "https://www.gov.uk/foreign-travel-advice/lebanon/regional-risks",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020, Nutzerfassung berichtigt 06.04.2024; gedruckte Seiten 47, 54–63; PDF-Seiten 57, 64–73."
+}

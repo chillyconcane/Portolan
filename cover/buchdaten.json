@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-aegypten-und-levante-libanon",
+  "source_commit": "0750e4abaf0109000620a3c6574e1d920a2d187f",
+  "title": "Libanon",
+  "title_short": "Libanon",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
