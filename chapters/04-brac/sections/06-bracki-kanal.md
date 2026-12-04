@@ -1,0 +1,41 @@
+---
+id: sec-04-06-bracki-kanal
+number: '4.6'
+title: Brački kanal
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 4.6 Brački kanal
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Milna, Bol, Supetar, Pučišća, Bračka vrata.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Der Brački kanal (43°22'N, 16°52'E) zwischen dem Festland und Brač ist überwiegend frei und tief, außer im Nordwestteil mit mehreren Stellen unter 10 m. Die Bora erreicht hier vor der Uvala Vrulja ihre größte Stärke (siehe 5.5).
+
+**Für Yachten:**
+
+- **Milna:** Die ACI Marina mitten in der Bucht hat rund 185 Plätze bis 25 m, bis 7 m, Muringe, UKW 17, Tel. +385 21 636 306, und schützt bei allen Winden. An der Einfahrt der Uvala Vlaška liegt die Marina Vlaška mit 71 Plätzen bis 20 m, dazwischen der Stadtkai. In der Hafeneinfahrt ist Festmachen verboten; bei der Tankstelle an der Südseite liegt ein Wrack.
+- **Bol** ist nach Süden offen und hat Plätze für etwa 50 Yachten bis 40 m sowie eine Tankstelle.
+- Fähren und Katamarane verbinden Supetar mit Split, Sumartin mit Makarska und Bol mit Split und Jelsa.
+
+[QUELLE PRÜFEN: Liegeplätze in Supetar und Pučišća]
+
+### Für die Recherche verwendete Quellen
+
+- NGA, Pub. 132 (2011), 10.1, 10.23 und 10.26.
+- Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Milna), ADAC Skipper-Portal, PredictWind, sailingclick, yachtscroatia, Total Croatia News.

@@ -1,0 +1,39 @@
+---
+id: sec-03-01-ueberblick
+number: '3.1'
+title: Überblick
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 3.1 Überblick
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Stomorska, Maslinica, Šoltanski kanal, Splitska vrata.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Šolta (43°22'N, 16°20'E) liegt mit ihrer Südostspitze Rt Livka 0,8 sm NW von Rt Ražanj, der Südwestspitze von Brač. Auf Rt Livka steht ein Leuchtfeuer auf einem 10 m hohen Turm. Von Süden ist die Insel an einer flachen, bebauten Ebene in ihrer Mitte leicht zu erkennen. Die Südküste fällt steil ab, die Nordküste ist von mehreren Buchten eingeschnitten und stellenweise von Untiefen gesäumt. Höchster Punkt ist die Vela Straža, 235 m, 2,3 sm NW von Rt Livka. In den kleinen Buchten der Nordküste liegen mehrere kleine Häfen für kleine Fahrzeuge und Fähren.
+
+Otočić Stipanska, 67 m hoch und mit dichtem dunkelgrünem Buschwerk bedeckt, liegt 1,4 sm westlich des Westendes von Šolta und ist die äußerste Insel einer Gruppe vor der Westseite. Bei Tag hebt sie sich durch ihren Bewuchs von den übrigen Inselchen ab.
+
+**Für Yachten:**
+
+- **Maslinica** im Westen liegt in einer V-förmigen Bucht hinter einem langen Wellenbrecher; Gäste machen am Südkai an Muringen fest. Die Marina Martinis Marchi am Hotel hat 50 Plätze bis etwa 35 m, größere Yachten liegen außen am Wellenbrecher, UKW 17, Tel. +385 21 659 093. Mit größerem Tiefgang den Platz vorher klären.
+- **Rogač** ist der Fährhafen mit Wasser an Nord- und Südkai.
+- **Nečujam** ist die größte und meistbesuchte Ankerbucht mit fünf Armen; größere Yachten ankern in der Mitte.
+- **Stomorska**, knapp 3 sm SO von Rogač, ist eine nach Norden offene Bucht mit rund 15 Plätzen und kaum Schutz bei Bora und Levante.
+
+[QUELLE PRÜFEN: Lage von Otočić Stipanska nach heutiger Karte; die Vorlage nennt dieselbe Koordinate wie für Rt Ražanj]

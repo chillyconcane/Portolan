@@ -1,0 +1,46 @@
+---
+id: sec-02-02-split
+number: '2.2'
+title: Split
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 2.2 Split
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Kaštelanski zaliv, Hafen Split mit Fähr- und Berufsverkehr, Marinas, Einklarieren.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Der große Hafen von Split (43°30'N, 16°26'E) liegt am Westende des Brački kanal und hat drei Teile:
+
+- **Gradska luka**, der Südhafen an der Südseite der Stadt, vom Brački kanal aus erreichbar und durch Wellenbrecher geschützt, mit 1.700 m Kais und 3 bis 9 m Tiefe; vor allem für Passagierschiffe und Fähren.
+- **Luka Lora**, der Marinehafen, und **Sjeverna luka**, der nördliche Handelshafen, im Ostteil des Kaštelanski zaljev an der Nordseite der Stadt.
+
+**Landmarken:** Kirchtürme, Glockentürme und hohe Gebäude der Stadt sind von See aus gut zu erkennen. An der Ostseite des Südhafens steht ein Leuchtfeuer auf einem auffälligen, 38 m hohen Obelisken. Auf der Westspitze der Halbinsel steht ein auffälliges ozeanographisches Institut.
+
+**Ankern:** Bei gutem Wetter ankern kleine Fahrzeuge ohne Gefahrgut etwa 0,5 sm SSO der Einfahrt in den Südhafen auf 40 bis 45 m, Schlick. Bei Bora oder starkem Südwind ist der Platz ungeeignet; dann in den Kaštelanski zaljev verlegen. Große Schiffe ankern dort SO von Kaštel Kambelovac auf 12 bis 20 m, guter Haltegrund.
+
+**Hindernisse und Verbote:**
+
+- In den östlichen Zufahrten reichen Untiefen vom Ufer nach Süden.
+- Eine Leitung führt 1 sm nach SSO vom Ostteil des Südhafens; ihr Ende bezeichnet eine befeuerte Tonne.
+- An der Südseite der Einfahrt in den Nordhafen, vor Marineanlagen und Werft, sind Anhalten, Ankern und Fischen verboten. Beim Passieren der Werft die Fahrt verringern.
+- Wracks liegen in 43°30,5'N, 16°27,5'E und 43°30,5'N, 16°27,4'E.
+
+Die Lotsen sind nach der Vorlage über UKW-Kanal 12 erreichbar (Stand 2011).
+
+![](bild:img-05-02-split-hafenplan)

@@ -1,0 +1,37 @@
+---
+id: sec-03-03-soltanski-kanal
+number: '3.3'
+title: Šoltanski kanal
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 3.3 Šoltanski kanal
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Stomorska, Maslinica, Šoltanski kanal, Splitska vrata.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Der Šoltanski kanal (43°25'N, 16°10'E) zwischen Šolta und Veli Drvenik wird von SW dicht westlich an Stipanska vorbei angesteuert. Wegen der Inselchen und Untiefen im Westteil der Einfahrt und fehlender Seezeichen ist er nachts nicht zu empfehlen.
+
+- Die Bora fegt mit voller Kraft durch den Kanal.
+- Der Scirocco weht meist quer zum Kanal, wird aber manchmal in die Einfahrten abgelenkt. Er kann den nach Westen setzenden Ebbstrom auf 2 kn verstärken und Wirbel erzeugen.
+- Die Ströme sind überwiegend Gezeitenströme, aber stark vom Wind beeinflusst.
+
+### Für die Recherche verwendete Quellen
+
+- NGA, Pub. 132 (2011), 10.27 bis 10.29.
+- Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Šolta, Maslinica, Stomorska), total-croatia-sailing, onboardonline, yachtscroatia, yacht.de.

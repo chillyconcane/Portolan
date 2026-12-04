@@ -1,0 +1,58 @@
+art: dokument
+name: Kartenuebersicht Sektor 11
+datum: '2011-01-22'
+original: original.png
+minderjaehrige: false
+beschreibung: 'Farbige Übersichtskarte der Vorlage (PDF-Seite 122) zum Sektor 11: kroatische Küste von Rt Marlera und Rijeka bis Rt Movar südlich von Šibenik mit Kvarner, Kvarnerić, Velebitski kanal, Zadarski kanal und den vorgelagerten Inseln; Ländergrenzen, Gradnetz 14° bis 16° E und 44° bis 45° N, Kartenrahmen der US-Seekarten 54095, 54115, 54125, 54140, 54180, 54181, 54195, 54200, 54201, 54223 und Lagekarte. Beschriftungen englisch, ohne Diakritika.'
+offen:
+- Deckt Kapitel 3 und Kapitel 4 ab; für das Buch je Kapitel eine eigene Übersicht zeichnen.
+- US-Kartennummern durch Hinweise auf kroatische Seekarten ersetzen?
+bearbeitung: []
+personen: []
+buch:
+  kapitel: ch-03-kvarner
+  abschnitte:
+  - sec-03-01-rabac-plomin
+  - sec-03-02-opatija-rijeka
+  - sec-03-03-krk-nord
+  - sec-03-04-krk-sued
+  - sec-03-05-vinodolski-kanal
+  - sec-03-06-cres
+  - sec-03-07-losinj-unije-susak
+  - sec-03-08-rab
+  - sec-03-09-senj-velebitkanal-nord
+  verwendung: Kapitelauftakt Übersichtskarte (auch Kapitel 4)
+  bildunterschrift: Übersicht Kvarner und Norddalmatien (Stand 2011)
+  quelle: NGA, Pub. 132 Sailing Directions (Enroute) Mediterranean (Eastern), 13. Auflage (Stand 22.1.2011), Sektor 11
+  rechte: Veröffentlichung einer US-Bundesbehörde (NGA); in den USA in der Regel gemeinfrei. Vor der Veröffentlichung im Buch prüfen.
+  stand: '2011'
+  vorgemerkt: true
+  orte:
+  - pl-rijeka
+  - pl-bakar
+  - pl-omisalj
+  - pl-senj
+  - pl-rab-stadt
+  - pl-cres
+  - pl-losinj
+  - pl-susak
+  - pl-rt-marlera
+  - pl-brsica
+  - pl-kvarner
+  - pl-kvarneric
+  - pl-velebitski-kanal
+  - pl-vinodolski-kanal
+  - pl-srednja-vrata
+  - pl-vela-vrata
+neuzeichnung:
+  dateien:
+  - neuzeichnung-kapitel3-uebersicht.svg
+  - neuzeichnung-kapitel3-uebersicht.png
+  stand: '2026-11-27'
+  stil: siehe quellen/stilanalyse-kapitel-2.md (gilt auch für Kapitel 3)
+  quellen:
+  - OpenStreetMap-Mitwirkende (ODbL)
+  - OpenSeaMap (Seezeichen)
+  - Manuskript Kapitel 3
+  hinweis: Nicht zur Navigation. Vor dem Druck gegen aktuelle Seekarte prüfen.
+  freigegeben: false

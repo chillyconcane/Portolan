@@ -1,0 +1,30 @@
+---
+id: sec-06-03-pakleni-kanal
+number: '6.3'
+title: Pakleni kanal
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 6.3 Pakleni kanal
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Luka Hvar, Pakleni otoci mit Marina und Buchten, Bojen, Andrang in der Saison.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Der Pakleni kanal (43°11'N, 16°22'E) zwischen den Pakleni otoci und Hvar ist tief und breit, an beiden Enden zugänglich und führt zur Luka Hvar. Ortskundige kleine Fahrzeuge nutzen ihn viel; er bietet guten Schutz vor der Bora, doch können schwere Böen einfallen. Die Ströme sind stark und unregelmäßig; sie wechseln mit der Gezeit, hängen aber stark vom vorherrschenden Wind ab.
+
+Otočić Pokonji Dol (43°09'N, 16°27'E) liegt 0,3 sm vor der Küste am Ostende des Kanals und trägt ein Leuchtfeuer auf einem auffälligen 15 m hohen Turm. Kleine Fahrzeuge laufen dicht nördlich an ihm vorbei in den Kanal ein.

@@ -1,0 +1,28 @@
+---
+id: sec-04-05-westende-milna
+number: '4.5'
+title: 'Westende: Milna'
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 4.5 Westende: Milna
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Milna, Bol, Supetar, Pučišća, Bračka vrata.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Der Badeort Milna liegt am Ende der großen Luka Milna, 1,4 sm ONO von Rt Ražanj. Die Bucht ist bei allen Winden außer aus N und NW geschützt. Der Hafen hat 2 bis 5 m Tiefe und wird von kleinen Fahrzeugen und Küstenschiffen genutzt; er hört nach der Vorlage UKW-Kanal 10 und 16 ab (Stand 2011). Große Schiffe ankern in der Buchtmitte auf 26 bis 35 m. Otočić Mrduja, ein buschbewachsenes Inselchen mit auffälliger Ruine und Leuchtfeuer, liegt im Südteil der Zufahrt 1,2 sm nördlich von Rt Ražanj.

@@ -1,0 +1,32 @@
+---
+id: sec-01-04-trogir-und-trogirski-kanal
+number: '1.4'
+title: Trogir und Trogirski kanal
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 1.4 Trogir und Trogirski kanal
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Brücken und Fahrwasser, Marinas, Trogirski zaliv, Drvenicki kanal.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Der Trogirski kanal (43°31'N, 16°15'E) am Westende des Kaštelanski zaljev trennt das Festland von Čiovo. Er ist eng, mit Tonnen bezeichnet und führt durch Schlickflächen mit mindestens 4,1 m. Zwischen Trogir und Čiovo überspannt ihn eine Brücke, die früher als Drehbrücke öffnete; heute öffnet sie nicht mehr (siehe „Für Yachten“). Der Strom setzt meist nach Westen, zeitweise mit bis zu 3 kn. Bei der Drehbrücke sind Ankern und Anhalten verboten.
+
+Trogir liegt auf einem Inselchen an der engsten Stelle des Kanals, durch eine Brücke mit dem Festland verbunden. Der kleine Hafen mit 335 m Liegeplätzen wird von kleinen Fahrzeugen und Küstenschiffen genutzt und hört nach der Vorlage UKW-Kanal 10 und 16 ab (Stand 2011).
+
+Bei Divulje, 2 sm ONO von Trogir an der Nordosteinfahrt, liegt ein früherer Wasserflugplatz mit auffälligen Hallen und einem kleinen Hafen. In einem Gebiet 600 m O und W und 250 m S der Mole von Divulje sind Fahren, Anhalten und Fischen für alle Fahrzeuge außer militärischen verboten.

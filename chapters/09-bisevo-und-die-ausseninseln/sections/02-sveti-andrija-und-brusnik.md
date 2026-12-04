@@ -1,0 +1,30 @@
+---
+id: sec-09-02-sveti-andrija-und-brusnik
+number: '9.2'
+title: Sveti Andrija und Brusnik
+status: revision
+fact_check: requested
+approvals:
+  writing: false
+  section: false
+---
+
+# 9.2 Sveti Andrija und Brusnik
+
+## Ziel des Abschnitts
+
+Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+
+## Kurzbeschreibung
+
+Biševo mit der Blauen Grotte, Sveti Andrija, Brusnik, Jabuka, Hridi Lukavci.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+Siehe EXTRAKTION.json und die Quellmaterialien.
+
+## Manuskript
+
+Sveti Andrija (Svetac, 43°02'N, 15°45'E), 305 m hoch, liegt 13 sm OSO von Jabuka und fällt überwiegend steil ab. Die Küste ist an der Nordwestseite felsig und rötlich; vor dem Südwestende liegen einige Felsen. Der dunkle, zackige Felsen Hrid Kamik liegt 0,7 sm westlich der Südwestspitze.
+
+Otočić Brusnik, dunkel und von Felsen und Riffen umgeben, liegt 1,7 sm SO von Sveti Andrija und ist nicht dicht anzulaufen; etwa 0,2 sm nördlich liegt ein Felsgrund mit 7 m.
