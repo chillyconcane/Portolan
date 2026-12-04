@@ -85,32 +85,44 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Saintes-Maries und Petit Rhône
       path: chapters/01-saintes-maries-de-la-mer-und-die-rhone-muendungen/sections/01-ueberblick.md
+    - id: sec-01-02-beauduc-faraman-und-grand-rhone
+      title: Beauduc, Faraman und Grand Rhône
+      path: chapters/01-saintes-maries-de-la-mer-und-die-rhone-muendungen/sections/02-beauduc-faraman-und-grand-rhone.md
   - id: ch-02-port-saint-louis-du-rhone
     title: Port-Saint-Louis-du-Rhône
     path: chapters/02-port-saint-louis-du-rhone
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: Canal Saint-Louis statt Flussbarre
       path: chapters/02-port-saint-louis-du-rhone/sections/01-ueberblick.md
+    - id: sec-02-02-schleuse-und-aussenbereich
+      title: Schleuse und Außenbereich
+      path: chapters/02-port-saint-louis-du-rhone/sections/02-schleuse-und-aussenbereich.md
   - id: ch-03-golfe-de-fos-und-port-de-bouc
     title: Golfe de Fos und Port-de-Bouc
     path: chapters/03-golfe-de-fos-und-port-de-bouc
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: 'Fos: tiefe Industrieanlagen vor niedrigen Ufern'
       path: chapters/03-golfe-de-fos-und-port-de-bouc/sections/01-ueberblick.md
+    - id: sec-03-02-port-de-bouc-und-caronte
+      title: Port-de-Bouc und Caronte
+      path: chapters/03-golfe-de-fos-und-port-de-bouc/sections/02-port-de-bouc-und-caronte.md
   - id: ch-04-die-cote-bleue
     title: Die Côte Bleue
     path: chapters/04-die-cote-bleue
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: Die Côte Bleue und ihre kleinen Häfen
       path: chapters/04-die-cote-bleue/sections/01-ueberblick.md
+    - id: sec-04-02-ankerverbote-und-schutzflaechen
+      title: Ankerverbote und Schutzflächen
+      path: chapters/04-die-cote-bleue/sections/02-ankerverbote-und-schutzflaechen.md
 public:
   show: true
 style:
@@ -131,3 +143,7 @@ style:
 ai_disclosure:
   mode: functions
   placement: imprint
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

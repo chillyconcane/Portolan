@@ -1,0 +1,84 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Saintes-Maries",
+      "point": {
+        "lat": 43.45,
+        "lon": 4.433333333333334
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.14, S. 163 / PDF 172"
+    },
+    {
+      "label": "Beauduc",
+      "point": {
+        "lat": 43.36666666666667,
+        "lon": 4.566666666666666
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.15, S. 163 / PDF 172"
+    },
+    {
+      "label": "Rhône-Mündung",
+      "point": {
+        "lat": 43.333333333333336,
+        "lon": 4.833333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.16, S. 163 / PDF 172"
+    },
+    {
+      "label": "Port-Saint-Louis",
+      "point": {
+        "lat": 43.38333333333333,
+        "lon": 4.816666666666666
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.18, S. 166 / PDF 175"
+    },
+    {
+      "label": "Port-de-Bouc",
+      "point": {
+        "lat": 43.4,
+        "lon": 4.983333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.20, S. 167 / PDF 176"
+    },
+    {
+      "label": "Méjean",
+      "point": {
+        "lat": 43.333333333333336,
+        "lon": 5.233333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "9.24, S. 169 / PDF 178"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+  "sources": [
+    {
+      "id": "src-cotebleue-west",
+      "type": "webpage",
+      "title": "Activités maritimes – Plaisance et réglementation",
+      "author": [
+        {
+          "literal": "Parc Marin de la Côte Bleue"
+        }
+      ],
+      "URL": "https://parcmarincotebleue.fr/activites-maritimes/",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    }
+  ],
+  "primary_nautical_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.14–9.24, gedruckte S. 163–169, PDF-S. 172–178. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln."
+}
