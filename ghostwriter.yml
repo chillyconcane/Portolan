@@ -286,7 +286,7 @@ structure:
       path: chapters/09-malta/sections/05-marsaxlokk-und-die-suedkueste.md
 
 public:
-  show: true
+  show: false
   site: true
   search: true
   feedback: "off"
