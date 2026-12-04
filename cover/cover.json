@@ -1,0 +1,19 @@
+{
+  "book_branch": "buch/revier-sizilien-und-malta-grundlagen",
+  "source_commit": "3328462f0083989dae1dbbad7d0aee258a8f8e42",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "reference_image_id": "ref-img-cover-sizilien-und-malta-reviergrundlagen-portol",
+  "status": "image_approved",
+  "image_approved": true,
+  "print_ready": false,
+  "spine_width": "illustrative_only",
+  "approval": {
+    "by": "chillyconcane",
+    "basis": "verified_repository_owner",
+    "source": "Ausdrückliche Bildfreigabe im Chat",
+    "commit": "b56f9493fdfa0ec1cb540a0b33f7dc5731c59bfa"
+  }
+}

@@ -1,0 +1,1 @@
+SPECS={'revier-sizilien-und-malta-grundlagen': ((11.4, 35.2, 15.9, 39.05), [('Messina', 38.19, 15.55), ('Palermo', 38.12, 13.36), ('Trapani', 38.02, 12.51), ('Lampedusa', 35.5, 12.61), ('Valletta', 35.9, 14.51)])}
