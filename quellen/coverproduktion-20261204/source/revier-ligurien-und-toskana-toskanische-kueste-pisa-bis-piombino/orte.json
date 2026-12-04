@@ -1,0 +1,75 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Marina di Pisa",
+      "point": {
+        "lat": 43.666666666666664,
+        "lon": 10.266666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "10.27, S. 229"
+    },
+    {
+      "label": "Meloria",
+      "point": {
+        "lat": 43.56666666666667,
+        "lon": 10.216666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "10.28, S. 229"
+    },
+    {
+      "label": "Livorno",
+      "point": {
+        "lat": 43.55,
+        "lon": 10.316666666666666
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "10.29, S. 230"
+    },
+    {
+      "label": "Vada",
+      "point": {
+        "lat": 43.35,
+        "lon": 10.45
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "10.31, S. 237"
+    },
+    {
+      "label": "Baratti",
+      "point": {
+        "lat": 43,
+        "lon": 10.5
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "10.32, S. 238"
+    }
+  ],
+  "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+  "sources": [
+    {
+      "id": "src-adsp-tirreno-programma-2026",
+      "type": "webpage",
+      "title": "Piano operativo triennale 2024–2026",
+      "author": [
+        {
+          "literal": "Autorità di Sistema Portuale del Mar Tirreno Settentrionale"
+        }
+      ],
+      "URL": "https://www.portialtotirreno.it/wp-content/uploads/2024/11/POT2024_2026.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Amtlicher Entwicklungsplan für Livorno, Piombino, Portoferraio, Rio Marina, Cavo und Capraia; abgerufen 04.12.2026."
+    }
+  ],
+  "primary_nautical_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 229–230, 235–238, 241, 296–297; PDF-Seiten 238–239, 244–247, 250, 303–304."
+}

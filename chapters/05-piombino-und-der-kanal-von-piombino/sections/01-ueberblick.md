@@ -1,28 +1,29 @@
 ---
 id: sec-05-01-ueberblick
 number: '5.1'
-title: Überblick
-status: planned
+title: Piombino und der Kanal nach Elba
+status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
-
-# 5.1 Überblick
+# 5.1 Piombino und der Kanal nach Elba
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Quellenbasierte Revierbeschreibung.
 
 ## Kurzbeschreibung
 
-Hafen, Fährverkehr und die Überfahrt nach Elba.
+Piombino und der Kanal nach Elba nach der Originalquelle und den genannten Ergänzungsquellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 229–230, 235–238, 241, 296–297; PDF-Seiten 238–239, 244–247, 250, 303–304.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 ## Manuskript
 
-Noch nicht begonnen.
+Piombino liegt am südöstlichen Rand seines felsigen Vorsprungs gegenüber Elba. Inseln und einzelne Gefahren gliedern den Kanal: Palmaiola ist steil, besitzt aber nördlich ausgreifende Untiefen; Cerboli liegt weiter östlich. Der Handels- und Fährhafen verfügt über unterschiedliche Liegestellen, laut NGA etwa 6–12,5 m. Ein Verkehrstrennungsgebiet ordnet die Zufahrten. Auslaufende Schiffe haben Vorrang, im Fahrwasser gilt Rechtsverkehr bei manöversicher geringer Geschwindigkeit. Starker Süd- und Südostwind erzeugt schwere See auf der Reede. Ankerverbote bei Batterie-Mole und Industrieanleger sind zu beachten. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 10.40, 13.3, S. 241, 296–297]
+
+Der amtliche Entwicklungsplan 2024–2026 behandelt Piombino und die Elba-Häfen gemeinsam; geplante Tiefen und Anlagen sind von bereits freigegebenen Liegeflächen zu unterscheiden. [@src-adsp-tirreno-programma-2026]
