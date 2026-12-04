@@ -1,0 +1,27 @@
+---
+id: sec-01-02-getrennte-schutzgebietsregelungen
+number: '1.2'
+title: Getrennte Schutzgebietsregelungen
+status: revision
+fact_check: requested
+approvals:
+  writing: true
+  section: false
+---
+# 1.2 Getrennte Schutzgebietsregelungen
+
+## Ziel des Abschnitts
+
+Quellenbasierte Revierbeschreibung.
+
+## Kurzbeschreibung
+
+Getrennte Schutzgebietsregelungen nach der Originalquelle und den genannten Ergänzungsquellen.
+
+## Recherche- und Brainstorming-Ergebnisse
+
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 3.3–3.8, gedruckte S. 48–52, PDF-S. 58–62. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+
+## Manuskript
+
+Die Verwaltung Murcias führt im Abrufstand 04.12.2026 ein Genehmigungsverfahren für Freizeitfahrzeuge in den inneren Gewässern der regulierten beziehungsweise beschränkten Nutzungszonen von Cabo de Palos–Islas Hormigas. Es betrifft reservierbare Liegepunkte und Zeitintervalle. Die äußeren Schutzgewässer unterliegen einer eigenen staatlichen Regelung. Eine pauschale NGA-Aussage zu Reservaten ist deshalb nicht als für sämtliche Zonen gleichlautende heutige Erlaubnis oder Sperre zu lesen. [@src-carm-palos-west]

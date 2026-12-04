@@ -1,0 +1,105 @@
+{
+  "coordinate_source": "Explicit manuscript source positions; no OSM place lookup or replacement",
+  "places": [
+    {
+      "label": "Cap de Palos",
+      "point": {
+        "lat": 37.63333333333333,
+        "lon": -0.6833333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "3.3, S. 48 / PDF 58"
+    },
+    {
+      "label": "Estacio",
+      "point": {
+        "lat": 37.75,
+        "lon": -0.7166666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "3.4, S. 49 / PDF 59"
+    },
+    {
+      "label": "Torrevieja",
+      "point": {
+        "lat": 37.96666666666667,
+        "lon": -0.6833333333333333
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "3.5, S. 49 / PDF 59"
+    },
+    {
+      "label": "Santa Pola",
+      "point": {
+        "lat": 38.18333333333333,
+        "lon": -0.5666666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "3.6, S. 50 / PDF 60"
+    },
+    {
+      "label": "Tabarca",
+      "point": {
+        "lat": 38.166666666666664,
+        "lon": -0.4666666666666667
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "3.6, S. 50 / PDF 60"
+    },
+    {
+      "label": "Alicante",
+      "point": {
+        "lat": 38.333333333333336,
+        "lon": -0.48333333333333334
+      },
+      "source": "src-nga-pub131-2025",
+      "locator": "3.8, S. 50 / PDF 60"
+    }
+  ],
+  "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+  "sources": [
+    {
+      "id": "src-carm-palos-west",
+      "type": "webpage",
+      "title": "Autorización de fondeo de embarcaciones recreativas en reservas marinas de interés pesquero",
+      "author": [
+        {
+          "literal": "Comunidad Autónoma de la Región de Murcia"
+        }
+      ],
+      "URL": "https://sede.carm.es/web/pagina?IDCONTENIDO=3562&IDTIPO=240&RASTRO=c%24m40293",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    },
+    {
+      "id": "src-tabarca-west",
+      "type": "webpage",
+      "title": "Reserva Marina Isla de Tabarca – Características",
+      "author": [
+        {
+          "literal": "Ministerio de Agricultura, Pesca y Alimentación"
+        }
+      ],
+      "URL": "https://www.mapa.gob.es/es/pesca/temas/proteccion-recursos-pesqueros/reservas-marinas-de-espana/isla-de-tabarca/caracteristicas",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "note": "Undatierte amtliche Internetseite; Abrufstand 04.12.2026."
+    }
+  ],
+  "primary_nautical_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 3.3–3.8, gedruckte S. 48–52, PDF-S. 58–62. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln."
+}

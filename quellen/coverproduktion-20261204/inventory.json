@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-spaniens-ostkueste-cabo-de-palos-bis-alicante",
+    "branch": "buch/revier-spaniens-ostkueste-cabo-de-palos-bis-alicante",
+    "sha": "559bd4ed3aa0bab052a2ac4201ca08cd51630c1d",
+    "library": {
+      "title_short": "Cabo de Palos bis Alicante",
+      "title": "Cabo de Palos bis Alicante"
+    },
+    "manuscript_source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 3.3–3.8, gedruckte S. 48–52, PDF-S. 58–62. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.",
+    "coverage_note": "Redaktionelle Gebietsskizze, keine Navigation. Punktkoordinaten ausschließlich aus den angegebenen NGA-Fundstellen; Dezimalgrad aus gedruckten Grad/Minuten umgerechnet. Bbox ist eine redaktionelle Begrenzung, keine amtliche Gebietsgrenze. Nicht alle Buchten sind lagegenau belegt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]
