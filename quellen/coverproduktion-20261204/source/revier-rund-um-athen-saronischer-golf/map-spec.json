@@ -1,0 +1,54 @@
+{
+  "bbox": [
+    23.05,
+    37.18,
+    24.15,
+    38.15
+  ],
+  "places": [
+    {
+      "label": "Hydra",
+      "lat": 37.35,
+      "lon": 23.466666666666665,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "12.28, S.201"
+    },
+    {
+      "label": "Poros",
+      "lat": 37.5,
+      "lon": 23.45,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "13.4, S.206"
+    },
+    {
+      "label": "Ägina",
+      "lat": 37.71666666666667,
+      "lon": 23.5,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "13.7, S.206"
+    },
+    {
+      "label": "Piräus",
+      "lat": 37.93333333333333,
+      "lon": 23.633333333333333,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "13.15, S.208"
+    },
+    {
+      "label": "Sounion",
+      "lat": 37.65,
+      "lon": 24.033333333333335,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "13.11, S.207"
+    },
+    {
+      "label": "Elefsina",
+      "lat": 38.03333333333333,
+      "lon": 23.55,
+      "source": "src-nga-pub132-2020-stand2024",
+      "locator": "13.29, S.215"
+    }
+  ],
+  "labels": [],
+  "coverage_note": "Gebietsskizze zur räumlichen Orientierung; Koordinaten aus den genannten NGA-Stellen, keine Ansteuerungspositionen. Bbox ist ein redaktioneller Ausschnitt mit Rand, keine amtliche Gebietsgrenze. Tiefen, Feuer, Meldepflichten und Kontaktangaben der NGA geben ausschließlich den Quellenstand 06.04.2024 wieder; aktuelle Navigationsgültigkeit ist damit nicht belegt."
+}

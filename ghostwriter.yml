@@ -85,56 +85,77 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: 'Hydra: enger Hafen und tiefe Außenbucht'
       path: chapters/01-hydra/sections/01-ueberblick.md
+    - id: sec-01-02-dokos-und-die-suedwestlichen-passagen
+      title: Dokos und die südwestlichen Passagen
+      path: chapters/01-hydra/sections/02-dokos-und-die-suedwestlichen-passagen.md
   - id: ch-02-poros
     title: Poros
     path: chapters/02-poros
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
-      title: Überblick
+      title: 'Poros: zwei verschiedene Zugänge'
       path: chapters/02-poros/sections/01-ueberblick.md
+    - id: sec-02-02-liegeraeume-und-beschraenkungen
+      title: Liegeräume und Beschränkungen
+      path: chapters/02-poros/sections/02-liegeraeume-und-beschraenkungen.md
   - id: ch-03-methana-und-epidavros
     title: Methana und Epidavros
     path: chapters/03-methana-und-epidavros
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
-      title: Überblick
+      title: Methana
       path: chapters/03-methana-und-epidavros/sections/01-ueberblick.md
+    - id: sec-03-02-epidavros-und-die-gebirgige-westkueste
+      title: Epidavros und die gebirgige Westküste
+      path: chapters/03-methana-und-epidavros/sections/02-epidavros-und-die-gebirgige-westkueste.md
   - id: ch-04-aegina-und-angistri
     title: Ägina und Angistri
     path: chapters/04-aegina-und-angistri
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
-      title: Überblick
+      title: 'Ägina: Stadt, Marathonas und Agia Marina'
       path: chapters/04-aegina-und-angistri/sections/01-ueberblick.md
+    - id: sec-04-02-angistri-moni-und-die-engen
+      title: Angistri, Moni und die Engen
+      path: chapters/04-aegina-und-angistri/sections/02-angistri-moni-und-die-engen.md
   - id: ch-05-piraeus
     title: Piräus
     path: chapters/05-piraeus
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: 'Piräus: Handels- und Fährhafen'
       path: chapters/05-piraeus/sections/01-ueberblick.md
+    - id: sec-05-02-psittalia-und-verkehrsdichte
+      title: Psittalia und Verkehrsdichte
+      path: chapters/05-piraeus/sections/02-psittalia-und-verkehrsdichte.md
   - id: ch-06-die-kueste-von-athen-bis-kap-sounion
     title: Die Küste von Athen bis Kap Sounion
     path: chapters/06-die-kueste-von-athen-bis-kap-sounion
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
-      title: Überblick
+      title: Sounion und Legrena
       path: chapters/06-die-kueste-von-athen-bis-kap-sounion/sections/01-ueberblick.md
+    - id: sec-06-02-anavyssos-bis-faliro
+      title: Anavyssos bis Faliro
+      path: chapters/06-die-kueste-von-athen-bis-kap-sounion/sections/02-anavyssos-bis-faliro.md
   - id: ch-07-salamis-und-der-golf-von-elefsina
     title: Salamis und der Golf von Elefsina
     path: chapters/07-salamis-und-der-golf-von-elefsina
     status: in_progress
     sections:
     - id: sec-07-01-ueberblick
-      title: Überblick
+      title: Salamis und der östliche Zugang nach Elefsina
       path: chapters/07-salamis-und-der-golf-von-elefsina/sections/01-ueberblick.md
+    - id: sec-07-02-westlicher-zugang-und-innerer-golf
+      title: Westlicher Zugang und innerer Golf
+      path: chapters/07-salamis-und-der-golf-von-elefsina/sections/02-westlicher-zugang-und-innerer-golf.md
 public:
   show: true
 style:
@@ -157,3 +178,7 @@ ai_disclosure:
   placement: imprint
 sources:
   enabled: true
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-rund-um-athen-saronischer-golf",
+  "source_commit": "6e4486c667552c7f54a53f86c80382678136d2eb",
+  "title": "Saronischer Golf",
+  "title_short": "Saronischer Golf",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
