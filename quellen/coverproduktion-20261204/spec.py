@@ -1,0 +1,1 @@
+SPECS={'revier-sardinien-golf-von-cagliari-und-suedkueste': ([8.5, 38.75, 9.35, 39.3], [('Cagliari-Golf', 39.166666666666664, 9.116666666666667), ('Sarroch-Terminal', 39.083333333333336, 9.033333333333333), ('Capo Pula', 38.983333333333334, 9.016666666666667), ('Spartivento', 38.88333333333333, 8.85), ('Capo Teulada', 38.86666666666667, 8.65)])}

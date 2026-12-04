@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "revier-sardinien-golf-von-cagliari-und-suedkueste",
+    "branch": "buch/revier-sardinien-golf-von-cagliari-und-suedkueste",
+    "sha": "ff9bdb02c365610c44038923db9ffdefeec3d8b7",
+    "library": {
+      "title_short": "Golf von Cagliari und Südküste",
+      "title": "Golf von Cagliari und Südküste"
+    },
+    "manuscript_source": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 278–283; PDF-Seiten 285–290.",
+    "coverage_note": "Gebietsskizze, keine Navigationskarte. Positionen gerundet aus den ausdrücklich genannten Koordinaten der NGA; Grenz- und Sperrgebiete sind nicht dargestellt.",
+    "coordinate_sources": [
+      "src-nga-pub131-2025"
+    ]
+  }
+]
