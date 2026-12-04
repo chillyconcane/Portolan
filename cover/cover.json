@@ -1,0 +1,13 @@
+{
+  "book_branch": "buch/revier-korsika-grundlagen",
+  "source_commit": "eb3ae095db90181a2efb3591cce41a121936effc",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "reference_image_id": "ref-img-cover-korsika-reviergrundlagen-portolan-20261204",
+  "status": "draft",
+  "image_approved": false,
+  "print_ready": false,
+  "spine_width": "illustrative_only"
+}
