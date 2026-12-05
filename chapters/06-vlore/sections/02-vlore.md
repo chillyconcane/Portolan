@@ -23,6 +23,8 @@ Gji i Vlorës, Hafen und Marina Vlorë, Kep i Treporteve.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.5, S. 148; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.3, S. 148; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.2, S. 147–148. Zahlen, Wind- und Funkangaben: 5 von 6 in der Quelle bestätigt; 1 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Die kleine Stadt Vlorë (40°28'N, 19°30'E) liegt an der Nordostseite der Bucht, mit einem kleinen, von zwei Molen geschützten Hafen. Die Burgruine auf einem 379 m hohen Gipfel 1,8 sm OSO des Hafens ist auffällig, ebenso eine Ölraffinerie dicht nördlich von Kep i Kalasë, 2,2 sm südlich des Hafens. Dort liegt auch ein Ölterminal (Krionero).

@@ -23,6 +23,8 @@ Gji i Sarandës, Hafen, Lotsenpflicht laut Vorlage, Nähe zu Korfu.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 8.32, S. 144–145. Zahlen, Wind- und Funkangaben: 5 von 5 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Der Gji i Sarandës (39°51'N, 20°00'E), eine kleine Bucht, öffnet sich zwischen Kep i Dentë, 5,2 sm NNE von Kep i Shkallës, und Kep i Ferrucit, 2 sm NNW. In der Buchtmitte ankert man auf 24 bis 31 m, Schlick und Sand, guter Haltegrund. Die kleine Stadt Sarandë liegt am Nordende der Bucht mit einem Steg für kleine Fahrzeuge. Auf einem Hügel an der Ostseite der Bucht steht ein auffälliges Fort.

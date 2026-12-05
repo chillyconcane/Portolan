@@ -23,6 +23,8 @@ Shëngjin als Einklarierungshafen, Drin-Bucht, Lezhë.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Keine eindeutige Quellzuordnung in Pub. 131/132 gefunden; Abschnitt ist allgemein oder stützt sich auf andere Quellen. Zahlen, Wind- und Funkangaben: 9 von 9 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Die kleine Stadt Shëngjin (41°49'N, 19°36'E) liegt an der Westseite einer kleinen Bucht östlich des Kaps. Der kleine Hafen hat bis 6,5 m Tiefe und wird von Küstenschiffen genutzt; ein 60 m langer Steg hat 1,8 bis 5,5 m.

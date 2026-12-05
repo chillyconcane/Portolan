@@ -23,6 +23,8 @@ Shëngjin als Einklarierungshafen, Drin-Bucht, Lezhë.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.10, S. 150–151; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.6, S. 149; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.1, S. 147. Zahlen, Wind- und Funkangaben: 1 von 3 in der Quelle bestätigt; 2 ohne klaren Ortsbezug. Keine Freigabe.
+
 ## Manuskript
 
 Die Drin-Bucht (Pellg i Drinit, 41°43'N, 19°29'E) ist ein weiter Golf zwischen Kep i Rodonit und Rt Mendre, 25 sm NW. Ihre Ost- und Nordufer sind flach und aus den Deltas mehrerer Flüsse gebildet; hinter dem Nordostufer ziehen Berge fast parallel zur Küste. Den Flussdeltas nicht dicht nähern, die Tiefen ändern sich häufig.

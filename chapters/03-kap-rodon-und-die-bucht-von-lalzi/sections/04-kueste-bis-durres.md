@@ -23,6 +23,8 @@ Kep i Rodonit, Gji i Lalzit, Ankerplätze, Kep i Palit.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Keine eindeutige Quellzuordnung in Pub. 131/132 gefunden; Abschnitt ist allgemein oder stützt sich auf andere Quellen. Keine Freigabe.
+
 ## Manuskript
 
 Zwischen Durrës und Kep i Rodonit wird die Küste kühn und zerklüftet.
