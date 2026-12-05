@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Trogirski zaljev (43°30'N, 16°12'E) ist von NO durch den Trogirski kanal oder vom Ostende des Drvenički kanal aus zu erreichen. Diese Südeinfahrt zwischen der Westspitze von Čiovo und dem Festland, 1,2 sm W, versperrt eine Kette von Inselchen und Felsen mit mehreren engen, tiefen Durchfahrten. Die Bucht teilt sich in zwei Arme:
+Der Trogirski zaljev (43°30'N, 16°12'E) ist von NO durch den Trogirski kanal oder vom Ostende des Drvenički kanal aus zu erreichen. Diese Südeinfahrt zwischen der Westspitze von Čiovo und dem Festland, 1,2 sm W, versperrt eine Kette von Inselchen und Felsen mit mehreren engen, tiefen Durchfahrten. Die Bucht teilt sich in zwei Arme: [@src-nga-pub132-2020-stand2024, Abschn. 10.33, S. 174; @src-nga-pub132-2020-stand2024, Abschn. 10.32, S. 173–174; @src-nga-pub132-2020-stand2024, Abschn. 10.31, S. 172–173]
 
 - **Zaliv Marina** im Westen, zwischen hohem Land; am Ende das Dorf Marina mit flachem Bootskai. Ankern in der Mitte auf 13 bis 37 m.
 - **Zaliv Saldun** im Osten mit überwiegend flachen, sandigen Ufern, Werft und Schwimmdock an der Nordseite. Ankern in der Mitte auf 29 m, Sand und Schlick.

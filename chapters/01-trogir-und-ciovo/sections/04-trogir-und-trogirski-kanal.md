@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Trogirski kanal (43°31'N, 16°15'E) am Westende des Kaštelanski zaljev trennt das Festland von Čiovo. Er ist eng, mit Tonnen bezeichnet und führt durch Schlickflächen mit mindestens 4,1 m. Zwischen Trogir und Čiovo überspannt ihn eine Brücke, die früher als Drehbrücke öffnete; heute öffnet sie nicht mehr (siehe „Für Yachten“). Der Strom setzt meist nach Westen, zeitweise mit bis zu 3 kn. Bei der Drehbrücke sind Ankern und Anhalten verboten.
+Der Trogirski kanal (43°31'N, 16°15'E) am Westende des Kaštelanski zaljev trennt das Festland von Čiovo. Er ist eng, mit Tonnen bezeichnet und führt durch Schlickflächen mit mindestens 4,1 m. Zwischen Trogir und Čiovo überspannt ihn eine Brücke, die früher als Drehbrücke öffnete; heute öffnet sie nicht mehr (siehe „Für Yachten“). Der Strom setzt meist nach Westen, zeitweise mit bis zu 3 kn. Bei der Drehbrücke sind Ankern und Anhalten verboten. [@src-nga-pub132-2020-stand2024, Abschn. 10.32, S. 173–174; @src-nga-pub132-2020-stand2024, Abschn. 10.31, S. 172–173; @src-nga-pub132-2020-stand2024, Abschn. 10.30, S. 171–172]
 
 Trogir liegt auf einem Inselchen an der engsten Stelle des Kanals, durch eine Brücke mit dem Festland verbunden. Der kleine Hafen mit 335 m Liegeplätzen wird von kleinen Fahrzeugen und Küstenschiffen genutzt und hört nach der Vorlage UKW-Kanal 10 und 16 ab (Stand 2011).
 

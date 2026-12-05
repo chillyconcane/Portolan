@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Šolta (43°22'N, 16°20'E) liegt mit ihrer Südostspitze Rt Livka 0,8 sm NW von Rt Ražanj, der Südwestspitze von Brač. Auf Rt Livka steht ein Leuchtfeuer auf einem 10 m hohen Turm. Von Süden ist die Insel an einer flachen, bebauten Ebene in ihrer Mitte leicht zu erkennen. Die Südküste fällt steil ab, die Nordküste ist von mehreren Buchten eingeschnitten und stellenweise von Untiefen gesäumt. Höchster Punkt ist die Vela Straža, 235 m, 2,3 sm NW von Rt Livka. In den kleinen Buchten der Nordküste liegen mehrere kleine Häfen für kleine Fahrzeuge und Fähren.
+Šolta (43°22'N, 16°20'E) liegt mit ihrer Südostspitze Rt Livka 0,8 sm NW von Rt Ražanj, der Südwestspitze von Brač. Auf Rt Livka steht ein Leuchtfeuer auf einem 10 m hohen Turm. Von Süden ist die Insel an einer flachen, bebauten Ebene in ihrer Mitte leicht zu erkennen. Die Südküste fällt steil ab, die Nordküste ist von mehreren Buchten eingeschnitten und stellenweise von Untiefen gesäumt. Höchster Punkt ist die Vela Straža, 235 m, 2,3 sm NW von Rt Livka. In den kleinen Buchten der Nordküste liegen mehrere kleine Häfen für kleine Fahrzeuge und Fähren. [@src-nga-pub132-2020-stand2024, Abschn. 10.27, S. 171; @src-nga-pub132-2020-stand2024, Abschn. 10.26, S. 170–171]
 
 Otočić Stipanska, 67 m hoch und mit dichtem dunkelgrünem Buschwerk bedeckt, liegt 1,4 sm westlich des Westendes von Šolta und ist die äußerste Insel einer Gruppe vor der Westseite. Bei Tag hebt sie sich durch ihren Bewuchs von den übrigen Inselchen ab.
 

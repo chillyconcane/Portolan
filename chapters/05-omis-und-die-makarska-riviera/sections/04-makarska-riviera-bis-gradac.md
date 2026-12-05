@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Von Gradac zieht die Küste nach NW, hinter ihr gebirgiges, auffälliges Gelände. Rt Podkapec (43°08'N, 17°17'E) liegt 3 sm NW von Gradac. Das Brdo Šušvid, 1.155 m, steht 1,4 sm landeinwärts 5,5 sm NW dieses Kaps; sein kegelförmiger Gipfel ist der höchste und auffälligste dieses Küstenabschnitts.
+Von Gradac zieht die Küste nach NW, hinter ihr gebirgiges, auffälliges Gelände. Rt Podkapec (43°08'N, 17°17'E) liegt 3 sm NW von Gradac. Das Brdo Šušvid, 1.155 m, steht 1,4 sm landeinwärts 5,5 sm NW dieses Kaps; sein kegelförmiger Gipfel ist der höchste und auffälligste dieses Küstenabschnitts. [@src-nga-pub132-2020-stand2024, Abschn. 10.23, S. 170]
 
 Der Badeort Gradac (43°06'N, 17°21'E) liegt 5 sm NW von Rt Višnjica, dem Nordeinfahrtskap der Bucht von Ploče, mit einem kleinen, von einem Wellenbrecher geschützten Hafen. Ankern dicht südlich des Orts auf 25 bis 30 m.
 

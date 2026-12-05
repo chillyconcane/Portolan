@@ -27,4 +27,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Bei der Uvala Vrulja, 8,7 sm OSO von Omiš und 8,5 sm NW von Makarska, liegt eine auffällige Schlucht zwischen den Küstengebirgen, durch die die Bora mit besonderer Gewalt fällt. Sie setzt oft plötzlich und ohne Vorwarnung ein, auch im Sommer; dann ist sie von kurzer Dauer.
+Bei der Uvala Vrulja, 8,7 sm OSO von Omiš und 8,5 sm NW von Makarska, liegt eine auffällige Schlucht zwischen den Küstengebirgen, durch die die Bora mit besonderer Gewalt fällt. Sie setzt oft plötzlich und ohne Vorwarnung ein, auch im Sommer; dann ist sie von kurzer Dauer. [@src-nga-pub132-2020-stand2024, Abschn. 10.23, S. 170; @src-nga-pub132-2020-stand2024, Abschn. 10.1, S. 163]

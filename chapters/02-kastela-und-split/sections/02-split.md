@@ -30,7 +30,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 Der große Hafen von Split (43°30'N, 16°26'E) liegt am Westende des Brački kanal und hat drei Teile:
 
 - **Gradska luka**, der Südhafen an der Südseite der Stadt, vom Brački kanal aus erreichbar und durch Wellenbrecher geschützt, mit 1.700 m Kais und 3 bis 9 m Tiefe; vor allem für Passagierschiffe und Fähren.
-- **Luka Lora**, der Marinehafen, und **Sjeverna luka**, der nördliche Handelshafen, im Ostteil des Kaštelanski zaljev an der Nordseite der Stadt.
+- **Luka Lora**, der Marinehafen, und **Sjeverna luka**, der nördliche Handelshafen, im Ostteil des Kaštelanski zaljev an der Nordseite der Stadt. [@src-nga-pub132-2020-stand2024, Abschn. 10.31, S. 172–173; @src-nga-pub132-2020-stand2024, Abschn. 10.30, S. 171–172]
 
 **Landmarken:** Kirchtürme, Glockentürme und hohe Gebäude der Stadt sind von See aus gut zu erkennen. An der Ostseite des Südhafens steht ein Leuchtfeuer auf einem auffälligen, 38 m hohen Obelisken. Auf der Westspitze der Halbinsel steht ein auffälliges ozeanographisches Institut.
 

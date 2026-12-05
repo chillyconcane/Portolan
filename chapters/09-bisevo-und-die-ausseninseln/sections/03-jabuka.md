@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Otočić Jabuka (43°06'N, 15°28'E), 96 m hoch, liegt fast in der Mitte der Adria, etwa 50 sm WSW von Split. Der Fels ist kahl, rötlich und steil; von SW oder NO gesehen ähnelt er einem Schiff unter Segeln. Für Schiffe von der italienischen Küste zu den Kanälen nach Split und Zadar ist er eine ausgezeichnete Landmarke, weithin sichtbar und von allen Seiten gefahrlos anzulaufen. Plićina Jabuka, ein einzelner Felsgrund mit 6,5 m, liegt etwa 1,2 sm WNW.
+Otočić Jabuka (43°06'N, 15°28'E), 96 m hoch, liegt fast in der Mitte der Adria, etwa 50 sm WSW von Split. Der Fels ist kahl, rötlich und steil; von SW oder NO gesehen ähnelt er einem Schiff unter Segeln. Für Schiffe von der italienischen Küste zu den Kanälen nach Split und Zadar ist er eine ausgezeichnete Landmarke, weithin sichtbar und von allen Seiten gefahrlos anzulaufen. Plićina Jabuka, ein einzelner Felsgrund mit 6,5 m, liegt etwa 1,2 sm WNW. [@src-nga-pub132-2020-stand2024, Abschn. 10.12, S. 166]
 
 - Innerhalb von 300 m vor Sveti Andrija und Jabuka ist die Fahrt verboten (Stand 2011).
 - 2,5 sm NW von Jabuka liegt ein ehemaliges Versenkungsgebiet für Munition.

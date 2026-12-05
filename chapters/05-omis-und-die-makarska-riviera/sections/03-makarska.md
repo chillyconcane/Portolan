@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die kleine Bucht Luka Makarska (43°18'N, 17°01'E) liegt am Nordostende des Hvarski kanal, 15,2 sm NW von Rt Podkapec. Rt Sveti Petar, die Westspitze der Halbinsel an ihrer Nordwestseite, trägt ein Leuchtfeuer auf einem 14 m hohen Turm; auf dem Gipfel der Halbinsel steht eine auffällige Kapelle, ihre Seiten bilden auffällige steile, rote Klippen. Der Badeort Makarska liegt an der Nordostseite der Bucht am Fuß der Berge, mit einem kleinen Hafen. Ankern vor der Hafeneinfahrt auf 40 m, Sand. Der Hafen hört nach der Vorlage UKW-Kanal 10 und 16 ab (Stand 2011).
+Die kleine Bucht Luka Makarska (43°18'N, 17°01'E) liegt am Nordostende des Hvarski kanal, 15,2 sm NW von Rt Podkapec. Rt Sveti Petar, die Westspitze der Halbinsel an ihrer Nordwestseite, trägt ein Leuchtfeuer auf einem 14 m hohen Turm; auf dem Gipfel der Halbinsel steht eine auffällige Kapelle, ihre Seiten bilden auffällige steile, rote Klippen. Der Badeort Makarska liegt an der Nordostseite der Bucht am Fuß der Berge, mit einem kleinen Hafen. Ankern vor der Hafeneinfahrt auf 40 m, Sand. Der Hafen hört nach der Vorlage UKW-Kanal 10 und 16 ab (Stand 2011). [@src-nga-pub132-2020-stand2024, Abschn. 10.23, S. 170; @src-nga-pub132-2020-stand2024, Abschn. 10.1, S. 163]
 
 Das Nordufer des Brački kanal ist kahl und öde, mit Bergen dicht hinter der Küste. Der Sveti Jure (in der Vorlage Sveti Fure), 1.762 m, 3,5 sm NNE von Makarska, ist der höchste Gipfel der Umgebung und an seinem kahlen, weißlichen Gipfel zu erkennen.
 

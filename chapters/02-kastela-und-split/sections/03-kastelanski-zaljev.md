@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Westteil des Kaštelanski zaljev ist am Nordufer dicht besiedelt; vor mehreren Badeorten liegen kleine Häfen für Sportboote. Unter der Nordküste mit hohem Land dahinter kann fast überall geankert werden. In den Zufahrten zum Nordhafen liegen mehrere Felsen und Untiefen mit Leuchtfeuern und Tonnen. Nach der Vorlage gilt im ganzen Kaštelanski zaljev Lotsenpflicht für die Berufsschifffahrt (Stand 2011).
+Der Westteil des Kaštelanski zaljev ist am Nordufer dicht besiedelt; vor mehreren Badeorten liegen kleine Häfen für Sportboote. Unter der Nordküste mit hohem Land dahinter kann fast überall geankert werden. In den Zufahrten zum Nordhafen liegen mehrere Felsen und Untiefen mit Leuchtfeuern und Tonnen. Nach der Vorlage gilt im ganzen Kaštelanski zaljev Lotsenpflicht für die Berufsschifffahrt (Stand 2011). [@src-nga-pub132-2020-stand2024, Abschn. 10.31, S. 172–173]
 
 **Für Yachten:** Split ist Einklarierungshafen.
 

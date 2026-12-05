@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-- **Veli Drvenik** (43°27'N, 16°10'E), höchster Punkt Brdo Buhaj 181 m im Nordosten, ist im Osten bewaldet, im Süden mit Oliven bebaut; 1 sm westlich des Gipfels steht eine auffällige Kapelle. Am Ende der Luka Drvenik an der Nordwestküste liegt das Dorf Drvenik mit kleinem Hafen; vor der Einfahrt ankert man auf 46 m, Sand und Kies. 1 sm SO der Südwestspitze liegen Orud (29 m) und Mačaknar auf einer Bank.
+- **Veli Drvenik** (43°27'N, 16°10'E), höchster Punkt Brdo Buhaj 181 m im Nordosten, ist im Osten bewaldet, im Süden mit Oliven bebaut; 1 sm westlich des Gipfels steht eine auffällige Kapelle. Am Ende der Luka Drvenik an der Nordwestküste liegt das Dorf Drvenik mit kleinem Hafen; vor der Einfahrt ankert man auf 46 m, Sand und Kies. 1 sm SO der Südwestspitze liegen Orud (29 m) und Mačaknar auf einer Bank. [@src-nga-pub132-2020-stand2024, Abschn. 10.28, S. 171]
 - **Mali Drvenik** (43°27'N, 16°05'E), 1,5 sm westlich, ist hügelig, ganz bebaut und stark gegliedert. In der Uvala Vela Rina an der Südwestseite gibt es vorübergehend geschützten Ankergrund auf 18 bis 36 m, Sand und Kies.
 - **Otočić Murvica** (43°28'N, 16°04'E), kahl und hell, 1 sm nördlich von Rt Rat, der Westspitze von Mali Drvenik, trägt ein Leuchtfeuer.
 - **Drvenička vrata** zwischen den beiden Drvenik sind nur 0,8 sm breit; der Strom bildet starke Wirbel, und die Nordeinfahrt ist durch ein Inselchen und Untiefen teilweise versperrt. Die Durchfahrt wird selten benutzt.
