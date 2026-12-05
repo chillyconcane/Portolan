@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Tivatski zaliv (42°26'N, 18°40'E), das mittlere Becken der Boka Kotorska, ist an der Südseite steil und felsig; die Nordost- und Nordwestufer vor den Bergen sind flach und bebaut. Am Nordwestufer liegen mehrere kleine Orte, einige mit Stegen für Küstenschiffe.
+Der Tivatski zaliv (42°26'N, 18°40'E), das mittlere Becken der Boka Kotorska, ist an der Südseite steil und felsig; die Nordost- und Nordwestufer vor den Bergen sind flach und bebaut. Am Nordwestufer liegen mehrere kleine Orte, einige mit Stegen für Küstenschiffe. [@src-nga-pub132-2020-stand2024, Abschn. 9.22, S. 155]
 
 Im Südosten liegen die Uvala Kukuljina und die Uvala Krtole, getrennt durch eine Inselgruppe und ein Riff, vor der Niederung des Župa-Tals:
 

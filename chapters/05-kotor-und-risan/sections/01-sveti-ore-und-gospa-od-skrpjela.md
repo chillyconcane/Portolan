@@ -27,4 +27,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Sveti Đorđe und Gospa od Škrpjela, zwei kleine Inselchen dicht beieinander, liegen 0,5 sm nördlich der Nordausfahrt der Verige; jedes trägt eine Kapelle. Man kann sie beidseitig passieren, der südliche Weg ist vorzuziehen; nicht zwischen ihnen hindurchfahren.
+Sveti Đorđe und Gospa od Škrpjela, zwei kleine Inselchen dicht beieinander, liegen 0,5 sm nördlich der Nordausfahrt der Verige; jedes trägt eine Kapelle. Man kann sie beidseitig passieren, der südliche Weg ist vorzuziehen; nicht zwischen ihnen hindurchfahren. [@src-nga-pub132-2020-stand2024, Abschn. 9.23, S. 155]

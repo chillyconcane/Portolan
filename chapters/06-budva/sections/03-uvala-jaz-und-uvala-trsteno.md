@@ -27,4 +27,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die kleine Uvala Jaz (42°17'N, 18°49'E) liegt 1 sm westlich von Budva, die Uvala Trsteno 1 sm westlich davon. Beide sind geschützt, aber nach Süden offen. Unter dem Ostufer der Uvala Jaz ankert man auf 7 bis 18 m, Sand.
+Die kleine Uvala Jaz (42°17'N, 18°49'E) liegt 1 sm westlich von Budva, die Uvala Trsteno 1 sm westlich davon. Beide sind geschützt, aber nach Süden offen. Unter dem Ostufer der Uvala Jaz ankert man auf 7 bis 18 m, Sand. [@src-nga-pub132-2020-stand2024, Abschn. 9.18, S. 154]

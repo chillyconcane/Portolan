@@ -31,7 +31,7 @@ Der Barski zaliv liegt zwischen Rt Volujica und Crni Rt, 4 sm NW, vor kühnem, g
 
 Der Hafen von Bar liegt dicht NO von Rt Volujica in der Südostecke der Bucht, durch Wellenbrecher geschützt. Die Einfahrt ist 200 m breit und 14 m tief. Neben den Kais der Berufsschifffahrt gibt es 760 m Kai mit 6 m Tiefe für kleine Passagierschiffe und Küstenschiffe.
 
-- **Landmarken:** der Petilje, 715 m, 2,3 sm nördlich des Hafens, mit dem Fort Šušanj am Hang 0,5 sm SW des Gipfels; die Altstadt Stari Bar auf einem Hügel 2,5 sm östlich; die Rumija, 1.593 m, 4 sm östlich, der höchste Gipfel der Gegend.
+- **Landmarken:** der Petilje, 715 m, 2,3 sm nördlich des Hafens, mit dem Fort Šušanj am Hang 0,5 sm SW des Gipfels; die Altstadt Stari Bar auf einem Hügel 2,5 sm östlich; die Rumija, 1.593 m, 4 sm östlich, der höchste Gipfel der Gegend. [@src-nga-pub132-2020-stand2024, Abschn. 9.14, S. 152–153]
 - **Ankern:** etwa 1,3 sm NW von Rt Volujica auf 30 m, Schlick. Östlich der Linie Rt Volujica–Rt Rotac ist Ankern verboten.
 - **Wind:** Starke W- und SW-Winde bauen in der Bucht schwere See auf und können die Reede unhaltbar machen.
 - **Funk:** Lotsen nach der Vorlage über UKW-Kanal 14 oder 16; Voranmeldung über Montenegro Radio (Stand 2011).

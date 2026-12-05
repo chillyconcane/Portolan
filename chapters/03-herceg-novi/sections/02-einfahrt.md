@@ -29,7 +29,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 - **Rt Oštro** (42°24'N, 18°32'E), das Westeinfahrtskap, ist 62 m hoch und steil, das Südostende einer schmalen, felsigen Halbinsel, mit auffälliger Festung und Signalstation. Das Leuchtfeuer steht auf einem roten Turm auf einem Haus.
 - **Rt Mirište**, das Osteinfahrtskap, 1,5 sm östlich, trägt den Turm eines alten Forts.
-- **Mamula**, ein kleines Inselchen 1 sm NO von Rt Mirište, trägt eine Festung und ein Leuchtfeuer.
+- **Mamula**, ein kleines Inselchen 1 sm NO von Rt Mirište, trägt eine Festung und ein Leuchtfeuer. [@src-nga-pub132-2020-stand2024, Abschn. 9.20, S. 154–155]
 
 **Strom:** In der Einfahrt setzt der Strom an der Ostseite nach NW und an der Westseite nach SO, oft mit 2,5 kn in beide Richtungen. Im Nordteil des Einfahrtskanals treffen beide beim Gezeitenwechsel aufeinander und können mit Südwind eine schwere, gefährliche See aufbauen. Vor der Einfahrt lenkt bei Südostwind ausströmendes Wasser den Küstenstrom ab, drückt das Wasser zum Ufer und erzeugt Wirbel.
 

@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Kotor (42°25'N, 18°46'E), ein kleiner Hafen an der Ostseite des Buchtendes, liegt 15 sm innerhalb der Einfahrt in die Boka Kotorska. Der Hauptkai vor der Stadt ist etwa 360 m lang, mit 5,1 bis 8 m Tiefe. Die alten Mauern um einen Teil der Stadt sind von See aus gut zu sehen, an der Nordseite der Stadt steht ein auffälliger Obelisk nahe dem Ufer.
+Kotor (42°25'N, 18°46'E), ein kleiner Hafen an der Ostseite des Buchtendes, liegt 15 sm innerhalb der Einfahrt in die Boka Kotorska. Der Hauptkai vor der Stadt ist etwa 360 m lang, mit 5,1 bis 8 m Tiefe. Die alten Mauern um einen Teil der Stadt sind von See aus gut zu sehen, an der Nordseite der Stadt steht ein auffälliger Obelisk nahe dem Ufer. [@src-nga-pub132-2020-stand2024, Abschn. 9.25, S. 155–156; @src-nga-pub132-2020-stand2024, Abschn. 9.20, S. 154–155]
 
 - Ankern etwa 0,3 sm NW des Kaikopfs auf 16 bis 18 m, Schlick; große Schiffe etwa 1 sm NW von Sveti Stasije auf 31 m, Schlick.
 - Lotsen nach der Vorlage über UKW-Kanal 16 (Stand 2011).
