@@ -3882,7 +3882,7 @@
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
-      "volume": 9
+      "volume": 2
     },
     {
       "branch": "buch/test-albanien",
@@ -3912,7 +3912,7 @@
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
-      "volume": 8
+      "volume": 9
     },
     {
       "branch": "buch/test-apulien",
@@ -3972,7 +3972,7 @@
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
-      "volume": 7
+      "volume": 8
     },
     {
       "branch": "buch/test-golf-von-tarent",
@@ -4032,7 +4032,7 @@
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
-      "volume": 2
+      "volume": 3
     },
     {
       "branch": "buch/test-golf-von-venedig",
@@ -4092,7 +4092,7 @@
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
-      "volume": 3
+      "volume": 4
     },
     {
       "branch": "buch/test-mitteldalmatien",
@@ -4122,7 +4122,7 @@
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
-      "volume": 5
+      "volume": 6
     },
     {
       "branch": "buch/test-norddalmatien",
@@ -4152,7 +4152,7 @@
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
-      "volume": 4
+      "volume": 5
     },
     {
       "branch": "buch/test-sueddalmatien",
@@ -4182,7 +4182,7 @@
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
-      "volume": 6
+      "volume": 7
     },
     {
       "branch": "buch/test-vom-gargano-bis-zum-po-delta",
@@ -4225,6 +4225,7 @@
       "description": "Revierführer für die Adria in dreizehn Revierbänden, von den Reviergrundlagen Ost und West bis Albanien und zum Golf von Venedig. Löst die frühere Serie XX-Adria ab; die Originalbände sind unter den Tags archiv/adria und archiv/italiens-ostkueste gesichert.",
       "volumes": [
         "buch/test-adria-ost-reviergrundlagen",
+        "buch/test-adria-west-reviergrundlagen",
         "buch/test-golf-von-triest-slowenien-und-westistrien",
         "buch/test-kvarner",
         "buch/test-norddalmatien",
@@ -4232,7 +4233,6 @@
         "buch/test-sueddalmatien",
         "buch/test-dubrovnik-und-montenegro",
         "buch/test-albanien",
-        "buch/test-adria-west-reviergrundlagen",
         "buch/test-golf-von-tarent",
         "buch/test-apulien",
         "buch/test-vom-gargano-bis-zum-po-delta",
