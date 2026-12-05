@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "book_branch": "buch/revier-sizilien-und-malta-pantelleria-und-die-pelagischen-inseln",
+  "status": "Rohgrafiken für Recherche; keine Bearbeitung und keine Buchbildfreigabe",
+  "files": [
+    {
+      "file": "FOTO-pantelleria-punta-spadillo-sec-02-01-ueberblick-pdf351.jpg",
+      "type": "FOTO",
+      "place": "Punta Spadillo Light",
+      "section_id": "sec-02-01-ueberblick",
+      "source_title": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025",
+      "source_url": "https://msi.nga.mil/Publications/SDEnroute",
+      "printed_page": 345,
+      "pdf_page": 351,
+      "source_caption": "Punta Spadillo Light",
+      "sha256": "136f3c2960b6c9ea846bf6661742c18106de7e9589f9683c5cba7e62da2b3377",
+      "rights_status": "vor Veröffentlichung zu prüfen",
+      "approved_as_book_image": false
+    },
+    {
+      "file": "SKIZZE-linosa-punta-beppe-tuccio-sec-03-01-ueberblick-pdf352.png",
+      "type": "SKIZZE",
+      "place": "Punta Beppe Tuccio Light",
+      "section_id": "sec-03-01-ueberblick",
+      "source_title": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025",
+      "source_url": "https://msi.nga.mil/Publications/SDEnroute",
+      "printed_page": 346,
+      "pdf_page": 352,
+      "source_caption": "Punta Beppe Tuccio Light",
+      "sha256": "6a513dadcc5e60e381b9a047dd642474e6cfd652198be2dce7264c04200e0f28",
+      "rights_status": "vor Veröffentlichung zu prüfen",
+      "approved_as_book_image": false
+    },
+    {
+      "file": "FOTO-lampedusa-capo-grecale-sec-03-01-ueberblick-pdf352.jpg",
+      "type": "FOTO",
+      "place": "Capo Grecale Light",
+      "section_id": "sec-03-01-ueberblick",
+      "source_title": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025",
+      "source_url": "https://msi.nga.mil/Publications/SDEnroute",
+      "printed_page": 346,
+      "pdf_page": 352,
+      "source_caption": "Capo Grecale Light",
+      "sha256": "ce944c500eea5c7749be0896b3760da384bfda4841b54762d21c85a69f71d10f",
+      "rights_status": "vor Veröffentlichung zu prüfen",
+      "approved_as_book_image": false
+    },
+    {
+      "file": "SKIZZE-pelagische-inseln-zonierung-sec-03-01-ueberblick-amp-2026.pdf",
+      "type": "SKIZZE",
+      "place": "Pelagische Inseln (Linosa, Lampedusa, Lampione)",
+      "section_id": "sec-03-01-ueberblick",
+      "source_title": "Area Marina Protetta Isole Pelagie, Zonazione AMP Isole Pelagie",
+      "source_url": "https://www.ampisolepelagie.it/wp-content/uploads/2026/02/Zonazione_AMP_Isole_Pelagie.pdf",
+      "pdf_page": 1,
+      "source_caption": "Zonazione AMP Isole Pelagie",
+      "sha256": "394a3351e3adc022b951160a1b2b361785db6805a441456026a92f13b5aba128",
+      "rights_status": "offen; Urheber-/Nutzungsrechte vor Veröffentlichung ausdrücklich prüfen",
+      "approved_as_book_image": false,
+      "note": "Amtliches Original-PDF unverändert gesichert; lokale PNG-Prüfansicht ist nicht Teil dieses PRs."
+    }
+  ]
+}
