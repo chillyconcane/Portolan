@@ -1,0 +1,16 @@
+[
+  {
+    "file": "research/graphics/lesbos/FOTO-mitilini-sec-01-01-ueberblick-pub132-pdf274.jpeg",
+    "kind": "FOTO",
+    "caption_original": "Mitilini (Mitylene)",
+    "source": "NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024)",
+    "pdf_page": 274,
+    "printed_page": 292,
+    "book": "buch/revier-nordaegaeis-lesbos",
+    "section_id": "sec-01-01-ueberblick",
+    "sha256": "dc94f87d741e9beb8278147bcb114ac5d39e815b3013c55b3e7f901304588be3",
+    "check": "byte-gleich mit dem Bildobjekt der PDF (xref 1083)",
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+  }
+]

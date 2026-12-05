@@ -1,0 +1,462 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: Orte des Manuskripts; Positionen nur aus dem Quelltext
+# (source: text; Minutenangaben NGA Pub. 132 (2020) ±1 sm, Feuerliste Pub. 113 (2011) ±0,2 sm). Keine Positionen für Inseln, Buchten und Berge.
+places:
+- id: pl-lesbos
+  name: Lesbos
+  aliases:
+  - Nisos Lesvos
+  - Lesvos
+  kind: Insel
+  short: Gebirgige Insel dicht vor der türkischen Küste.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-oros-ordhimnos
+  name: Oros Ordhimnos
+  aliases: []
+  kind: Berg
+  short: 512 m hoher Gipfel nahe dem Westende, mit Kloster.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-oros-olimbos
+  name: Oros Olimbos
+  aliases:
+  - Olympos
+  kind: Berg
+  short: Gipfel im Südosten der Insel, nach der NGA 968 m.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-oros-lebetimnos
+  name: Oros Lebetimnos
+  aliases: []
+  kind: Berg
+  short: Gipfel im Norden der Insel, nach der NGA 968 m.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-mytilini
+  name: Mytilini
+  aliases:
+  - Mitilini
+  - Notio Limin
+  - Vorio Limin
+  kind: Hafen
+  short: Hafenstadt mit Nord- und Südhafen beiderseits der Halbinsel mit Akra Kastro.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-landmarken-und-kuestenfortsetzung
+  position:
+    lat: 39.1
+    lon: 26.5667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 20.7, S. 292, Minutenangabe
+- id: pl-akra-kastro
+  name: Akra Kastro
+  aliases: []
+  kind: Kap
+  short: Ostende der Halbinsel vor Mytilini, mit Feuer und Festung.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-landmarken-und-kuestenfortsetzung
+  position:
+    lat: 39.1117
+    lon: 26.5667
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19756, S. 335
+- id: pl-marina-mytilini
+  name: Marina Mytilini
+  aliases: []
+  kind: Marina
+  short: Marina im Südteil des Außenhafens von Mytilini.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-akra-skamnia
+  name: Akra Skamnia
+  aliases:
+  - Akra Korakas
+  - Akra Skamia
+  kind: Kap
+  short: Nordostende von Lesbos, mit Feuer.
+  sections:
+  - sec-01-02-landmarken-und-kuestenfortsetzung
+  - sec-05-02-petra-und-nordwestkueste
+  position:
+    lat: 39.3883
+    lon: 26.3417
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19752, S. 335
+- id: pl-meerenge-mytilini
+  name: Meerenge von Mytilini
+  aliases:
+  - Mitilini Strait
+  kind: Meerenge
+  short: Tiefes, freies Fahrwasser zwischen Lesbos und dem türkischen Festland.
+  sections:
+  - sec-01-02-landmarken-und-kuestenfortsetzung
+- id: pl-maltepe-burnu
+  name: Maltepe Burnu
+  aliases: []
+  kind: Kap
+  short: Steiles Kap an der türkischen Küste, Südeinfahrt der Meerenge.
+  sections:
+  - sec-01-02-landmarken-und-kuestenfortsetzung
+  position:
+    lat: 38.95
+    lon: 26.8
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 20.13, S. 295, Minutenangabe
+- id: pl-maden-ada
+  name: Maden Ada
+  aliases:
+  - Maden Adasi
+  kind: Insel
+  short: Nordwestliche Insel der Gruppe vor der türkischen Küste, Nordeinfahrt der Meerenge.
+  sections:
+  - sec-01-02-landmarken-und-kuestenfortsetzung
+- id: pl-yumurta-adasi
+  name: Yumurta Adasi
+  aliases: []
+  kind: Insel
+  short: Kleines, steiles Inselchen mit Feuer vor der Nordostausfahrt der Meerenge.
+  sections:
+  - sec-01-02-landmarken-und-kuestenfortsetzung
+- id: pl-gunes-kayasi
+  name: Gunes Kayasi
+  aliases: []
+  kind: Gefahr
+  short: Einzelne Untiefe mit 5,6 m, 0,8 sm südlich des Feuers Yumurta Adasi.
+  sections:
+  - sec-01-02-landmarken-und-kuestenfortsetzung
+- id: pl-golf-von-gera
+  name: Golf von Gera
+  aliases:
+  - Kolpos Yeras
+  - Kolpos Geras
+  kind: Bucht
+  short: Großes landumschlossenes Becken im Südosten von Lesbos.
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-inneres-becken-und-suedliches-vorfeld
+- id: pl-akra-valvi
+  name: Akra Valvi
+  aliases: []
+  kind: Kap
+  short: Westliche Grenze der äußeren Ansteuerung des Golfs von Gera.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-akra-kavourolimni
+  name: Akra Kavourolimni
+  aliases: []
+  kind: Kap
+  short: Westseite der Einfahrt in den Kanal von Gera.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-akra-exo
+  name: Akra Exo
+  aliases: []
+  kind: Kap
+  short: Ostseite der Einfahrt in den Kanal von Gera.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-perama-gera
+  name: Perama
+  aliases:
+  - Perama Kolpou Geras
+  kind: Hafen
+  short: Kleiner Ort am Westufer des Kanals von Gera, mit Anleger.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.0417
+    lon: 26.505
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19776, S. 336, Kopf des Anlegers
+- id: pl-nisis-profilaki
+  name: Nisis Profilaki
+  aliases: []
+  kind: Insel
+  short: Inselchen mit Feuer, äußerste Gefahr vor der Südostküste.
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-inneres-becken-und-suedliches-vorfeld
+- id: pl-akra-malea-lesbos
+  name: Akra Malea
+  aliases:
+  - Agrilia
+  - Akra Malea (Aghrilios)
+  kind: Kap
+  short: Südostende von Lesbos, mit Landzunge, Überwasserfelsen und Feuer.
+  sections:
+  - sec-01-02-landmarken-und-kuestenfortsetzung
+  - sec-02-01-ueberblick
+  - sec-02-02-inneres-becken-und-suedliches-vorfeld
+  position:
+    lat: 39.0083
+    lon: 26.6117
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19772, S. 336
+- id: pl-golf-von-kalloni
+  name: Golf von Kalloni
+  aliases:
+  - Kolpos Kallonis
+  kind: Bucht
+  short: Landumschlossener Golf an der Südwestküste mit enger Einfahrt.
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-strom-und-ankerraum
+- id: pl-akra-vromousa
+  name: Akra Vromousa
+  aliases:
+  - Kalloni
+  kind: Kap
+  short: Südostseite der Einfahrt in den Golf von Kalloni.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-akra-makara
+  name: Akra Makara
+  aliases: []
+  kind: Kap
+  short: Nordwestseite der Einfahrt in den Golf von Kalloni.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-vrakhonisis-kalloni
+  name: Vrakhonisis Kalloni
+  aliases: []
+  kind: Insel
+  short: Felsumgebenes Inselchen mit Feuer in der Einfahrt des Golfs von Kalloni.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-lowestoft-hill
+  name: Lowestoft Hill
+  aliases: []
+  kind: Berg
+  short: Runder, auffälliger Hügel 1 sm ostnordöstlich von Akra Vromousa.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-skala-kallonis
+  name: Skala Kallonis
+  aliases: []
+  kind: Hafen
+  short: Ort am Kopf des Golfs von Kalloni, Sitz der Hafenabteilung.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-skala-polichnitou
+  name: Skala Polichnitou
+  aliases:
+  - Skala Polikhnitou
+  - Skala Polikhniton
+  kind: Hafen
+  short: Wichtigster Ort an der Südostseite des Golfs von Kalloni, zwei Schornsteine.
+  sections:
+  - sec-03-02-strom-und-ankerraum
+  position:
+    lat: 39.1017
+    lon: 26.1683
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19724, S. 335
+- id: pl-akra-saratsina
+  name: Akra Saratsina
+  aliases: []
+  kind: Kap
+  short: Westende von Lesbos, steiler Klippenvorsprung mit Feuer.
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-skala-eresou-und-offene-suedkueste
+  position:
+    lat: 39.19
+    lon: 25.8317
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19736, S. 335
+- id: pl-nisis-megalonisi
+  name: Nisis Megalonisi
+  aliases:
+  - Nisiopi
+  - Nisis Sigri
+  kind: Insel
+  short: 62 m hohe Insel mit weißen Klippen und Feuerturm vor Sigri.
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-nisis-sedousa
+  name: Nisis Sedousa
+  aliases:
+  - Nisis Sedhousa
+  kind: Insel
+  short: 43 m hohes Inselchen südwestlich von Megalonisi, von Bank und Felsen umgeben.
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-sigri
+  name: Sigri
+  aliases:
+  - Ormos Sigri
+  kind: Hafen
+  short: Dorf mit kleinem Fischerhafen an der Ostseite von Ormos Sigri.
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-akra-kopanos
+  name: Akra Kopanos
+  aliases: []
+  kind: Kap
+  short: Auffällige Klippenspitze mit Riff und Überwasserfelsen.
+  sections:
+  - sec-04-02-skala-eresou-und-offene-suedkueste
+- id: pl-skala-eresou
+  name: Skala Eresou
+  aliases:
+  - Eresos
+  kind: Anlandeplatz
+  short: Anlandeplatz vor einem Strand mit Inselchen am Ostende.
+  sections:
+  - sec-04-02-skala-eresou-und-offene-suedkueste
+- id: pl-akra-molivos
+  name: Akra Molivos
+  aliases: []
+  kind: Kap
+  short: Klippiges, unregelmäßiges Kap mit Feuer.
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-petra-und-nordwestkueste
+  position:
+    lat: 39.38
+    lon: 26.1867
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19740, S. 335
+- id: pl-mithymna
+  name: Mithymna
+  aliases:
+  - Molyvos
+  - Mithimna
+  kind: Hafen
+  short: Ort mit Bootshafen hinter gebogenem Wellenbrecher südlich von Akra Molivos.
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 39.3633
+    lon: 26.17
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19744, S. 335, Kopf in der Bucht
+- id: pl-nisis-petra
+  name: Nisis Petra
+  aliases:
+  - Petra
+  kind: Insel
+  short: Inselchen 0,5 sm vor der Küste, Felsen mit 3,5 m nördlich davon.
+  sections:
+  - sec-05-02-petra-und-nordwestkueste
+- id: pl-nisis-gavadhas
+  name: Nisis Gavadhas
+  aliases:
+  - Nisis Gavadhes
+  - Gavathas
+  kind: Insel
+  short: Felsiges Inselchen mit Feuer vor der Nordwestküste.
+  sections:
+  - sec-05-02-petra-und-nordwestkueste
+- id: pl-akra-fournia
+  name: Akra Fournia
+  aliases:
+  - Ordhimnos
+  kind: Kap
+  short: Nordwestende der klippigen Nordwestküste.
+  sections:
+  - sec-05-02-petra-und-nordwestkueste
+  position:
+    lat: 39.3
+    lon: 25.9167
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 20.8, S. 293, Minutenangabe
+- id: pl-ormos-makris-yialos
+  name: Ormos Makris Yialos
+  aliases:
+  - Makris Gialos
+  kind: Bucht
+  short: Große Bucht an der östlichen Nordküste.
+  sections:
+  - sec-05-02-petra-und-nordwestkueste
+- id: pl-nisis-prassologos
+  name: Nisis Prassologos
+  aliases: []
+  kind: Gefahr
+  short: Zwei Inselchen mit Riff im Südteil von Ormos Makris Yialos.
+  sections:
+  - sec-05-02-petra-und-nordwestkueste
+- id: pl-nisoi-tokmakia
+  name: Nisoi Tokmakia
+  aliases:
+  - Nisis Panayia
+  - Nisis Panagia
+  kind: Inselgruppe
+  short: Inseln und Felsen im Nordteil von Ormos Makris Yialos, mit Nisis Panayia.
+  sections:
+  - sec-05-02-petra-und-nordwestkueste
+- id: pl-muselim-kanal
+  name: Muselim-Kanal
+  aliases:
+  - Muselim Channel
+  kind: Meerenge
+  short: Durchfahrt zwischen der Nordseite von Lesbos und der türkischen Küste.
+  sections:
+  - sec-05-02-petra-und-nordwestkueste
+- id: pl-muselim-rock
+  name: Muselim Rock
+  aliases: []
+  kind: Gefahr
+  short: Flachfelsen mitten im Muselim-Kanal.
+  sections:
+  - sec-05-02-petra-und-nordwestkueste
+  position:
+    lat: 39.4167
+    lon: 26.25
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 20.17, S. 296, Minutenangabe
+- id: pl-akra-ayios-fokas-lesbos
+  name: Akra Ayios Fokas
+  aliases:
+  - Agios Fokas
+  kind: Kap
+  short: Landspitze mit Riff bis 0,5 sm, weißes Haus nördlich davon.
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 39.0
+    lon: 26.1667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 20.5, S. 291, Minutenangabe
+- id: pl-plomari
+  name: Plomari
+  aliases:
+  - Plomarion
+  kind: Hafen
+  short: Kleinstadt an der Südküste mit Fischerhafen hinter zwei Wellenbrechern.
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 38.975
+    lon: 26.37
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19712, S. 335, Kopf des Ostwellenbrechers
