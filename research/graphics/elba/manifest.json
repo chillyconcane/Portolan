@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "book_branch": "buch/revier-ligurien-und-toskana-elba",
+  "status": "Rohgrafiken für Recherche; keine Bearbeitung und keine Buchbildfreigabe",
+  "files": [
+    {
+      "file": "FOTO-elba-capo-focardo-sec-03-01-ueberblick-pdf249.jpg",
+      "type": "FOTO",
+      "place": "Capo Focardo Light",
+      "section_id": "sec-03-01-ueberblick",
+      "source_title": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025",
+      "source_url": "https://msi.nga.mil/Publications/SDEnroute",
+      "printed_page": 240,
+      "pdf_page": 249,
+      "source_caption": "Capo Focardo Light",
+      "sha256": "79255866ed2394bb577f49020ce57c21e3c035f12d8523e88cb365fd6592df8e",
+      "rights_status": "vor Veröffentlichung zu prüfen",
+      "approved_as_book_image": false
+    },
+    {
+      "file": "FOTO-elba-portoferraio-sec-01-01-ueberblick-pdf250.jpg",
+      "type": "FOTO",
+      "place": "Portoferraio",
+      "section_id": "sec-01-01-ueberblick",
+      "source_title": "NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025",
+      "source_url": "https://msi.nga.mil/Publications/SDEnroute",
+      "printed_page": 241,
+      "pdf_page": 250,
+      "source_caption": "Portoferraio",
+      "sha256": "d10c01791fa7981a50e460bd3f3cfec9f23c9e291c056dce9e7b4e93c4dcd67e",
+      "rights_status": "vor Veröffentlichung zu prüfen",
+      "approved_as_book_image": false
+    }
+  ]
+}
