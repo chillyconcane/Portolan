@@ -1,0 +1,98 @@
+places:
+- id: pl-golf-von-patras
+  name: Golf von Patras
+  aliases: [Patraikos Kolpos]
+  kind: Golf
+  short: Der Golf liegt westlich der Meerenge von Rio–Antirrio.
+  sections: [sec-01-01-ueberblick, sec-02-01-ueberblick, sec-03-01-ueberblick]
+- id: pl-akra-oxia
+  name: Akra Oxia
+  aliases: [Oxia]
+  kind: Kap
+  short: Küstenpunkt westlich des Lagunenzugangs von Mesolongi.
+  sections: [sec-01-01-ueberblick]
+- id: pl-akra-evinos
+  name: Akra Evinos
+  aliases: [Evinos, Kap Evinos]
+  kind: Kap
+  short: Östlich der Lagune von Mesolongi liegender Küstenpunkt.
+  sections: [sec-01-01-ueberblick, sec-01-02-tourlis-und-aeussere-warteflaechen]
+- id: pl-lagune-mesolongi
+  name: Lagune von Mesolongi
+  aliases: [Mesolongion Lagoon]
+  kind: Lagune
+  short: Lagune hinter niedrigen Sandinseln an der Nordseite des Golfs von Patras.
+  sections: [sec-01-01-ueberblick, sec-01-02-tourlis-und-aeussere-warteflaechen]
+- id: pl-hafen-mesolongi
+  name: Hafen Mesolongi
+  aliases: [Limin Mesolongion]
+  kind: Hafen
+  short: Hafen innerhalb der Lagune mit schmalem bezeichnetem Zugang.
+  sections: [sec-01-01-ueberblick, sec-01-02-tourlis-und-aeussere-warteflaechen]
+- id: pl-tourlis
+  name: Tourlis
+  aliases: [Nisos Tourlis]
+  kind: Insel
+  short: Kleines Inselchen nahe der Ostseite des Fahrwassers nach Mesolongi.
+  sections: [sec-01-02-tourlis-und-aeussere-warteflaechen]
+- id: pl-agios-sostis
+  name: Agios Sostis
+  aliases: [Nisis Ayios Sostis]
+  kind: Insel
+  short: Westlich des Mesolongi-Zugangs vor dem flachen Inselufer gelegen.
+  sections: [sec-01-02-tourlis-und-aeussere-warteflaechen]
+- id: pl-patras
+  name: Patras
+  aliases: [Patrai, Patron]
+  kind: Hafenstadt
+  short: Hafenstadt an der Südseite des Golfs von Patras.
+  sections: [sec-02-01-ueberblick, sec-02-02-wetter-strom-und-reede, sec-03-02-verkehrsregelung-und-faehren]
+- id: pl-marina-patras
+  name: Marina Patras
+  kind: Marina
+  short: Nördlich des Haupthafens von Patras gelegene Marina.
+  sections: [sec-02-01-ueberblick]
+- id: pl-panachaiko
+  name: Panachaiko
+  kind: Berg
+  short: Im östlichen Hinterland von Patras gelegener Orientierungspunkt.
+  sections: [sec-02-01-ueberblick]
+- id: pl-pantokrator-kirche-patras
+  name: Pantokrator-Kirche in Patras
+  kind: Gebäude
+  short: Mehrkuppelige Kirche als Orientierungspunkt bei Patras.
+  sections: [sec-02-01-ueberblick]
+- id: pl-burg-patras
+  name: Burg von Patras
+  aliases: [Frourion Patron, Venetia Castle]
+  kind: Burg
+  short: Burg als Orientierungspunkt bei Patras.
+  sections: [sec-02-01-ueberblick]
+- id: pl-meerenge-rio-antirrio
+  name: Meerenge von Rio–Antirrio
+  aliases: [Steno Riou Antirriou]
+  kind: Meerenge
+  short: Verbindung zwischen dem Golf von Patras und dem Golf von Korinth.
+  sections: [sec-03-01-ueberblick, sec-03-02-verkehrsregelung-und-faehren]
+- id: pl-golf-von-korinth
+  name: Golf von Korinth
+  aliases: [Korinthiakos Kolpos]
+  kind: Golf
+  short: Östlich der Meerenge von Rio–Antirrio gelegener Golf.
+  sections: [sec-03-01-ueberblick]
+- id: pl-rio
+  name: Rio
+  aliases: [Akra Rio]
+  kind: Küstenort
+  short: Südlicher Uferbereich der Meerenge von Rio–Antirrio.
+  sections: [sec-03-01-ueberblick, sec-03-02-verkehrsregelung-und-faehren]
+- id: pl-antirrio
+  name: Antirrio
+  kind: Küstenort
+  short: Nördlicher Uferbereich der Meerenge mit einer VTS-Stelle.
+  sections: [sec-03-01-ueberblick, sec-03-02-verkehrsregelung-und-faehren]
+- id: pl-akra-antirrio
+  name: Akra Antirrio
+  kind: Kap
+  short: Nördlicher Küstenpunkt der Meerenge mit einem Leuchtfeuer.
+  sections: [sec-03-01-ueberblick]
