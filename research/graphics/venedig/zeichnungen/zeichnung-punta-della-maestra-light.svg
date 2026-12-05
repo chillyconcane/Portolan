@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#faf6ee"/>
+<!-- Wasser -->
+<rect width="1200" height="800" fill="#dfe6ee"/>
+<g stroke="#8ea3c0" stroke-width="2" stroke-linecap="round" fill="none"><path d="M60 740c20-8 40-8 60 0M1000 730c20-8 40-8 60 0M160 90c20-8 40-8 60 0M900 80c20-8 40-8 60 0M700 740c20-8 40-8 60 0"/></g>
+<!-- Sumpf Inselchen -->
+<g fill="#e9e1c8" stroke="#2a2420" stroke-width="2.5">
+<path d="M0 260 C150 220 330 250 470 235 C640 215 820 255 1010 225 C1100 212 1160 230 1200 240 L1200 350 C1060 330 900 370 700 345 C500 322 280 360 0 340Z"/>
+<path d="M880 560 C940 520 1060 530 1110 570 C1150 600 1120 650 1040 660 C950 665 870 620 880 560Z"/>
+<path d="M60 600 C110 570 200 575 240 610 C270 640 230 675 160 680 C90 680 40 645 60 600Z"/>
+</g>
+<g stroke="#a69a74" stroke-width="1.6" fill="none"><path d="M120 280h90M400 290h110M760 285h130M980 300h110M60 315h100M300 325h130M600 322h120M920 590h100M100 640h90"/></g>
+<!-- Insel Leuchtfeuer -->
+<path d="M290 470 C340 410 760 400 840 460 C890 520 840 650 720 668 C560 685 330 670 280 590 C260 545 260 500 290 470Z" fill="#c9d3b2" stroke="#2a2420" stroke-width="3"/>
+<path d="M270 600 C320 690 700 710 860 640" stroke="#2a2420" stroke-width="2" fill="none" opacity=".4"/>
+<!-- Baeume -->
+<g fill="#a9bb8c" stroke="#2a2420" stroke-width="2"><circle cx="330" cy="500" r="30"/><circle cx="375" cy="470" r="28"/><circle cx="330" cy="580" r="28"/><circle cx="800" cy="480" r="30"/><circle cx="830" cy="560" r="28"/><circle cx="780" cy="630" r="26"/><circle cx="430" cy="640" r="26"/><circle cx="660" cy="640" r="26"/></g>
+<!-- Gebaeude -->
+<g stroke="#2a2420" stroke-width="2.5" stroke-linejoin="round">
+<rect x="430" y="520" width="140" height="80" fill="#e0a07c"/><path d="M430 520 L500 495 L570 520Z" fill="#c9784f"/>
+<rect x="590" y="530" width="100" height="70" fill="#d79a78"/><path d="M590 530 L640 508 L690 530Z" fill="#bb6e49"/>
+<rect x="700" y="550" width="50" height="40" fill="#d79a78"/>
+</g>
+<!-- Turm (von oben schraeg) -->
+<g stroke="#2a2420" stroke-width="3" stroke-linejoin="round">
+<path d="M565 485 L572 340 L596 340 L603 485Z" fill="#fff"/>
+<rect x="562" y="318" width="42" height="22" fill="#fff"/><path d="M566 318 L584 293 L600 318Z" fill="#fff"/><path d="M584 293V275" fill="none"/>
+</g>
+<g stroke="#2a2420" stroke-width="1.5" fill="none" opacity=".5"><path d="M580 350 L584 480"/></g>
+<g stroke="#9b2335" stroke-width="2" ><path d="M584 275V165"/></g>
+<text x="584" y="150" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="26" font-style="italic" fill="#9b2335">Leuchtfeuer Punta della Maestra, 45 m</text>
+<text x="160" y="205" font-family="DejaVu Serif, serif" font-size="22" font-style="italic" fill="#6b5f52">flache, sumpfige Inselchen</text>
+<text x="40" y="775" font-family="DejaVu Serif, serif" font-size="20" font-style="italic" fill="#6b5f52">Schematische Zeichnung nach der Beschreibung der NGA Pub. 131 · Luftansicht, nicht maßstäblich</text>
+</svg>

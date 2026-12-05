@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#faf6ee"/>
+<!-- Himmel Striche -->
+<g stroke="#b9c3d6" stroke-width="2" stroke-linecap="round" fill="none"><path d="M90 120h140M150 150h90M880 100h170M930 130h110M980 70h60"/></g>
+<!-- Strand -->
+<path d="M0 560 C300 545 700 550 1200 565 L1200 690 L0 690Z" fill="#eadfc6"/>
+<g stroke="#c9b88f" stroke-width="1.6" fill="none"><path d="M60 600h120M300 625h160M620 610h140M900 635h180M150 660h100"/></g>
+<!-- Wasser -->
+<path d="M0 690 L1200 690 L1200 800 L0 800Z" fill="#dfe6ee"/>
+<g stroke="#8ea3c0" stroke-width="2" stroke-linecap="round" fill="none"><path d="M80 725c20-8 40-8 60 0M300 750c20-8 40-8 60 0M640 730c20-8 40-8 60 0M900 760c20-8 40-8 60 0"/></g>
+<!-- Gebuesch links -->
+<g fill="#cfd3c2" stroke="#2a2420" stroke-width="2.5"><path d="M60 560c-20-60 10-110 60-105 20-35 80-30 90 15 40 0 60 40 40 90z"/><path d="M200 565c10-40 60-50 100-30 40-10 70 10 70 30z"/></g>
+<!-- Haus -->
+<g stroke="#2a2420" stroke-width="3" stroke-linejoin="round">
+<rect x="500" y="400" width="300" height="160" fill="#f1ece0"/>
+<path d="M480 400 L560 335 L760 335 L830 400Z" fill="#e8d3c5"/>
+<rect x="445" y="500" width="150" height="62" fill="#ebe5d8"/>
+<rect x="540" y="425" width="26" height="46" fill="#faf6ee"/><rect x="620" y="425" width="26" height="46" fill="#faf6ee"/><rect x="700" y="425" width="26" height="46" fill="#faf6ee"/>
+<rect x="620" y="505" width="26" height="40" fill="#faf6ee"/><rect x="700" y="505" width="26" height="40" fill="#faf6ee"/>
+<rect x="590" y="305" width="14" height="32" fill="#e8d3c5"/><rect x="705" y="310" width="14" height="28" fill="#e8d3c5"/>
+</g>
+<!-- Turm -->
+<g stroke="#2a2420" stroke-width="3" stroke-linejoin="round">
+<path d="M345 560 L360 190 L440 190 L455 560Z" fill="#f4f1ea"/>
+<rect x="352" y="170" width="96" height="22" fill="#f4f1ea"/>
+<rect x="372" y="128" width="56" height="42" fill="#fff" />
+<path d="M368 128 L400 92 L432 128Z" fill="#fff"/>
+<path d="M400 92V70" fill="none"/>
+</g>
+<g stroke="#2a2420" stroke-width="2" fill="none"><path d="M352 182h96M376 140h48M376 158h48"/></g>
+<g stroke="#2a2420" stroke-width="1.5" fill="none" opacity=".5"><path d="M370 260 L372 540M430 260 L428 540"/></g>
+<!-- Beschriftung -->
+<path d="M400 50 L400 70" stroke="#9b2335" stroke-width="2"/>
+<text x="400" y="38" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="26" font-style="italic" fill="#9b2335">Leuchtfeuer Punta del Tagliamento, 21 m</text>
+<text x="640" y="285" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="22" font-style="italic" fill="#6b5f52">zweistöckiges Wohnhaus</text>
+<text x="40" y="770" font-family="DejaVu Serif, serif" font-size="20" font-style="italic" fill="#6b5f52">Schematische Zeichnung nach der Beschreibung der NGA Pub. 131 · nicht maßstäblich</text>
+</svg>

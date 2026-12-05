@@ -433,6 +433,34 @@ entries:
   by: ploeffler
   commit: 214a3ffece2ef7586eedac45aeb89f2029bf914a
   note: content_sha256=f297f7889abd7ff9c0a421d82a029de1fbce35223e1f466d2fb59f7e40b7b77d
+- kind: section
+  id: sec-01-03-das-delta
+  action: revoked
+  at: '2026-12-05T23:29:34+00:00'
+  by: ploeffler
+  commit: c1a6cf3cd30ff7242100435568fab0f65a450c23
+  note: Abbildung Leuchtfeuer-Zeichnung eingefügt (Entwurf PR #901); Text sonst unverändert.
+- kind: section
+  id: sec-01-03-das-delta
+  action: granted
+  at: '2026-12-05T23:29:34+00:00'
+  by: ploeffler
+  commit: c1a6cf3cd30ff7242100435568fab0f65a450c23
+  note: content_sha256=cde8f3e7ae91a726b8987885b9e2e57321eb3925d76105479e8d9f71328205a7
+- kind: section
+  id: sec-05-05-lignano
+  action: revoked
+  at: '2026-12-05T23:29:34+00:00'
+  by: ploeffler
+  commit: c1a6cf3cd30ff7242100435568fab0f65a450c23
+  note: Abbildung Leuchtfeuer-Zeichnung eingefügt (Entwurf PR #901); Text sonst unverändert.
+- kind: section
+  id: sec-05-05-lignano
+  action: granted
+  at: '2026-12-05T23:29:34+00:00'
+  by: ploeffler
+  commit: c1a6cf3cd30ff7242100435568fab0f65a450c23
+  note: content_sha256=3dfb43294abf6890d3f4027f5184b69dec793bde614558ae718c684b674ce9f0
 - kind: image
   id: img-05-03-caorle-ansicht
   action: granted

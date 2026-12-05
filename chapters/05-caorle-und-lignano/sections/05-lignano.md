@@ -29,6 +29,10 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Die Punta del Tagliamento (45°38'N, 13°06'E), 5 sm östlich von Baseleghe, ist eine flache Landspitze an der Südseite der durch Untiefen versperrten Tagliamento-Mündung. Ein Leuchtfeuer steht auf einem auffälligen weißen runden Turm auf einem zweistöckigen Wohnhaus, 21 m hoch. 2 sm nördlich sind ein großer Tank und mehrere Gebäude von See aus auffällig; 2 sm NNE liegt ein kleiner Steg mit 2,5 m am Kopf vor einem Badeort. [@src-nga-pub131-2025, Abschn. 19.12, S. 463–465]
 
+![Leuchtfeuer Punta del Tagliamento, schematische Zeichnung](images/sec-05-05-lignano/zeichnung-punta-del-tagliamento-light.png)
+
+*Abb. 5.5: Leuchtfeuer Punta del Tagliamento (21 m), schematische Zeichnung nach der Beschreibung der NGA Pub. 131, nicht maßstäblich.*
+
 Porto Lignano (45°42'N, 13°09'E), ein kleiner Hafen, besteht aus einem 1 sm langen Kanal nach Norden in die Laguna di Marano. Vor ihm liegt eine Sandbarre; er wird vor allem von Fahrzeugen mit wenig Tiefgang, kleinen Fahrzeugen und Yachten genutzt. Ein Hindernisfeuer bezeichnet ein 60 m hohes Gebäude 1,5 sm SW. Ankern etwa 2 sm SO der Einfahrt auf 10 m, Schlick. [@src-nga-pub131-2025, Abschn. 20.2, S. 465]
 
 - Von einem Punkt 1,8 sm SW der Einfahrt führt eine Abwasserleitung 4 sm nach SO, von der Südküste der Isola di Sant'Andrea eine weitere 3,6 sm nach SSO mit befeuerter Tonne am Ende; in ihrer Nähe sind Ankern und Fischen verboten.
