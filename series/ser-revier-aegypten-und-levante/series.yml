@@ -1,8 +1,7 @@
 id: ser-revier-aegypten-und-levante
 title: Ägypten und Levante – Revierbände
 kind: standalone
-description: Zusätzliche Revierbände aus den Kapiteln von Ägypten und Levante. Originalband
-  buch/aegypten-und-levante bleibt unverändert.
+description: Zusätzliche Revierbände aus den Kapiteln von Ägypten und Levante.
 volumes:
 - buch/revier-aegypten-und-levante-grundlagen
 - buch/revier-aegypten-und-levante-aegyptens-nordkueste-sollum-bis-alexandria

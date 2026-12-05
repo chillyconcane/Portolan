@@ -1,8 +1,7 @@
 id: ser-revier-suedaegaeis
 title: Südägäis
 kind: standalone
-description: Zusätzliche Revierbände aus den Kapiteln von Südägäis. Originalband buch/suedaegaeis
-  bleibt unverändert.
+description: Zusätzliche Revierbände aus den Kapiteln von Südägäis.
 volumes:
 - buch/revier-suedaegaeis-grundlagen
 - buch/revier-suedaegaeis-westkykladen

@@ -1,8 +1,7 @@
 id: ser-revier-sardinien
 title: Sardinien
 kind: standalone
-description: Zusätzliche Revierbände aus den Kapiteln von Sardinien. Originalband
-  buch/sardinien bleibt unverändert.
+description: Zusätzliche Revierbände aus den Kapiteln von Sardinien.
 volumes:
 - buch/revier-sardinien-grundlagen
 - buch/revier-sardinien-strasse-von-bonifacio-und-la-maddalena

@@ -1,8 +1,7 @@
 id: ser-revier-ionisches-meer
 title: Ionisches Meer
 kind: standalone
-description: Zusätzliche Revierbände aus den Kapiteln von Ionisches Meer. Originalband
-  buch/ionisches-meer bleibt unverändert.
+description: Zusätzliche Revierbände aus den Kapiteln von Ionisches Meer.
 volumes:
 - buch/revier-ionisches-meer-grundlagen
 - buch/revier-ionisches-meer-korfu-und-die-kueste-von-epirus

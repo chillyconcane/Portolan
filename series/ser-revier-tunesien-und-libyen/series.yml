@@ -1,8 +1,7 @@
 id: ser-revier-tunesien-und-libyen
 title: Tunesien und Libyen
 kind: standalone
-description: Zusätzliche Revierbände aus den Kapiteln von Tunesien und Libyen. Originalband
-  buch/tunesien-und-libyen bleibt unverändert.
+description: Zusätzliche Revierbände aus den Kapiteln von Tunesien und Libyen.
 volumes:
 - buch/revier-tunesien-und-libyen-grundlagen
 - buch/revier-tunesien-und-libyen-tunesische-nordkueste

@@ -1,8 +1,7 @@
 id: ser-revier-ligurien-und-toskana
 title: Ligurien und Toskana
 kind: standalone
-description: Zusätzliche Revierbände aus den Kapiteln von Ligurien und Toskana. Originalband
-  buch/ligurien-und-toskana bleibt unverändert.
+description: Zusätzliche Revierbände aus den Kapiteln von Ligurien und Toskana.
 volumes:
 - buch/revier-ligurien-und-toskana-grundlagen
 - buch/revier-ligurien-und-toskana-riviera-di-ponente-ventimiglia-bis-savona

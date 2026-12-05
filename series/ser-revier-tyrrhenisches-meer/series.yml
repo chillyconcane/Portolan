@@ -1,8 +1,7 @@
 id: ser-revier-tyrrhenisches-meer
 title: Tyrrhenisches Meer
 kind: standalone
-description: Zusätzliche Revierbände aus den Kapiteln von Tyrrhenisches Meer. Originalband
-  buch/tyrrhenisches-meer bleibt unverändert.
+description: Zusätzliche Revierbände aus den Kapiteln von Tyrrhenisches Meer.
 volumes:
 - buch/revier-tyrrhenisches-meer-grundlagen
 - buch/revier-tyrrhenisches-meer-latium-civitavecchia-bis-anzio

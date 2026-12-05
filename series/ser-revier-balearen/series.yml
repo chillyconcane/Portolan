@@ -1,8 +1,7 @@
 id: ser-revier-balearen
 title: Balearen
 kind: standalone
-description: Zusätzliche Revierbände aus den Kapiteln von Balearen. Originalband buch/balearen
-  bleibt unverändert.
+description: Zusätzliche Revierbände aus den Kapiteln von Balearen.
 volumes:
 - buch/revier-balearen-grundlagen
 - buch/revier-balearen-formentera
