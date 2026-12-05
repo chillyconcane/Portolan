@@ -23,6 +23,8 @@ San Benedetto del Tronto, Porto San Giorgio, Civitanova Marche.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 18.17, S. 442. Zahlen, Wind- und Funkangaben: 8 von 8 in der Quelle bestätigt. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Der kleine Hafen Porto Civitanova (43°19'N, 13°44'E), 8,3 sm NNW von Porto San Giorgio, wird von zwei Molen gebildet, 3 bis 5 m tief, mit umfangreichen Anlagen für Fischer und Yachten; empfohlen ist höchstens 3 m Tiefgang. Die Stadt auf einem 155 m hohen Hügel ist an drei auffälligen Campanili und einem viereckigen Turm zu erkennen; dazu ein großer Palast, ein Wasserbehälter und ein hoher Schornstein. Leuchtfeuer auf einem 46 m hohen Turm in der Stadt. Ankern etwa 1 sm vor dem Ufer auf 10 m, Sand, bei NO- oder SO-Wind gefährlich. Der Monte San Vicino mit trapezförmigem Gipfel, etwa 30 sm westlich, ist eine der besten Landmarken dieser Küste.

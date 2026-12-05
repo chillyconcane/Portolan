@@ -23,6 +23,8 @@ Ravenna mit Marina di Ravenna, Porto Corsini, Porto Garibaldi.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 18.29, S. 451–453. Zahlen, Wind- und Funkangaben: 12 von 12 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Der kleine Hafen Porto Garibaldi (44°41'N, 12°15'E), 11,4 sm nördlich von Porto Corsini und 8 sm SW des Po-Deltas, liegt an der Mündung des Canale Pallotta zwischen Molen. Er ist 3,6 bis 3,9 m tief und wird vor allem von Fischern, Yachten und kleinen Fahrzeugen genutzt. Das etwa 40 m breite Zufahrtsfahrwasser versandet und führt zwischen Sandbänken hindurch, die die befahrbare Breite auf etwa 25 m einengen. Ankern etwa 2,5 sm vor dem Hafen auf 9 m. Der Hafen hört nach der Vorlage UKW-Kanal 11 und 16 ab (Stand 2011).

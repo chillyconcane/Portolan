@@ -23,6 +23,8 @@ Testa del Gargano, Vieste, Peschici, Rodi Garganico.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 18.2, S. 436. Zahlen, Wind- und Funkangaben: 6 von 10 in der Quelle bestätigt; nicht gefunden: 2,5 m; 3 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Die Isola Sant'Eufemia (41°53'N, 16°11'E) liegt dicht ONO von Punta Santa Croce in der Zufahrt nach Vieste und trägt ein Leuchtfeuer auf einem auffälligen 27 m hohen Turm. Über die Durchfahrt zwischen Insel und Kap führt eine Freileitung mit etwa 20 m lichter Höhe; Fahrzeuge mit mehr als 18 m Masthöhe dürfen die Durchfahrt nicht benutzen.

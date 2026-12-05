@@ -23,6 +23,8 @@ Termoli, Porto di Vasto (Punta Penna), Ortona.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 18.6, S. 437–438. Zahlen, Wind- und Funkangaben: 8 von 9 in der Quelle bestätigt; 1 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Termoli (42°00'N, 15°00'E) liegt auf einer flachen, felsigen, 21 m hohen Halbinsel. Die Altstadt auf der Spitze ist von einer auffälligen Mauer umgeben, die Neustadt liegt südlich auf einem flachen Hügel. Auf der Festung am Nordende steht ein Leuchtfeuer auf einem weißen Gitterturm.

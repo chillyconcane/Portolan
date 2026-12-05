@@ -23,6 +23,8 @@ San Domino, San Nicola, Meeresschutzgebiet, Isola Pianosa.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 18.3, S. 436–437; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 17.21, S. 434–436. Zahlen, Wind- und Funkangaben: 6 von 8 in der Quelle bestätigt; nicht gefunden: 0,5 sm; 1 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Palagruža (42°24'N, 16°16'E), eine kroatische Insel, ist hoch und felsig und steigt nahe dem Westende auf 103 m. Bis 0,2 sm westlich liegen teils spitze Überwasserfelsen. An der Südwestküste steht ein Leuchtfeuer auf einem 22 m hohen Turm. Mala Palagruža, 51 m hoch, ist mit dem Südostende durch flachen Grund verbunden; Galijula, 8 m hoch, liegt 3 sm OSO, von Riffen bis etwa 0,5 sm umgeben. Innerhalb von 300 m vor Palagruža ist die Fahrt verboten (Stand 2011).

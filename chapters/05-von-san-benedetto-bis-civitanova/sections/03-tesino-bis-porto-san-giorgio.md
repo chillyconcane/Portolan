@@ -23,6 +23,8 @@ San Benedetto del Tronto, Porto San Giorgio, Civitanova Marche.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 18.16, S. 441–442. Zahlen, Wind- und Funkangaben: 10 von 10 in der Quelle bestätigt. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 - Der **Tesino** (42°59'N, 13°52'E) mündet 1,5 sm NNW von San Benedetto durch ein breites Tal, unter einer großen Brücke mit fünf Bögen; daneben zwei hohe zylindrische Wasserfilter. Ripatransone, 508 m, 5 sm WNW, trägt drei Türme.

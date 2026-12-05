@@ -23,6 +23,8 @@ Monte Conero, Numana, Hafen Ancona, Falconara.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 18.19, S. 442–445. Zahlen, Wind- und Funkangaben: 6 von 13 in der Quelle bestätigt; nur in anderem Quellabschnitt: 4 sm; 6 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Ancona (43°37'N, 13°30'E) ist ein wichtiger Marine-, Handels-, Industrie-, Fischerei- und Fährhafen, ein ausgebaggerter, von Wellenbrechern geschützter Hafen mit vielen Kais und einer kleinen Werft im Nordteil. Das Promontorio di Ancona (43°38'N, 13°31'E), 4 sm NW des Nordeinfahrtskaps von Porto Nuovo, springt nach Norden vor.

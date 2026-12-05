@@ -23,6 +23,8 @@ Monte Conero, Numana, Hafen Ancona, Falconara.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 18.18, S. 442. Zahlen, Wind- und Funkangaben: 4 von 4 in der Quelle bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 Zwischen Porto Recanati und Numana fällt das breite Tal des Musone zum Meer ab. Das Dorf Numana, 2,1 sm südlich von Punta Mezzaluna, hat einen kleinen Yachthafen; eine Landspitze mit einem Turm wie ein einzelner Bogen teilt den Ort.

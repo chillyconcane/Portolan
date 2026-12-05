@@ -23,6 +23,8 @@ Termoli, Porto di Vasto (Punta Penna), Ortona.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 18.7, S. 438; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 18.9, S. 439; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 18.8, S. 438–439. Zahlen, Wind- und Funkangaben: 13 von 13 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Torre Petacciato (42°01'N, 14°53'E), ein viereckiger Turm 5 sm WNW von Termoli; etwa 1,5 sm nördlich davon ankert man auf 13 m, Sand. Zwischen Termoli und Vasto ist die Küste ein flacher Sandstrand vor Bergen.

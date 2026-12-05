@@ -23,6 +23,8 @@ Senigallia, Fano, Pesaro.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 18.21, S. 446. Zahlen, Wind- und Funkangaben: 13 von 13 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Der Esino (43°39'N, 13°22'E) mündet durch ein Tal unter einer großen Brücke mit vielen Bögen. Montignano auf einem 99 m hohen Hügel 4 sm WNW und die Torre Albani dicht NW davon sind auffällig.
