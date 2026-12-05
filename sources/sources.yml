@@ -431,3 +431,87 @@ references:
       - 12
       - 4
   note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
+- id: src-web-hcg-limenikes-arxes
+  type: webpage
+  title: Λιμενικές Αρχές (Verzeichnis der Hafenbehörden)
+  author:
+  - literal: Hellenische Küstenwache (Λιμενικό Σώμα – Ελληνική Ακτοφυλακή)
+  URL: https://www.hcg.gr/el/epikoinwnia/limenikes-arxes/
+  accessed: &id951
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026). Am 05.12.2026 über den Browser direkt gelesen; automatische Abrufe sperrt die Seite (403). Für Lesbos genannt sind das Zentrale Hafenamt Mytilini, die Hafenabteilung Skala Kallonis und die Hafenstationen Mithymna, Perama Kolpou Geras, Plomari und Sigri. Kontaktdaten nicht übernommen.
+  gw:
+    kind: web
+- id: src-web-filotis-gr4110003
+  type: webpage
+  title: 'Natura 2000 GR4110003: Lesvos – Dytiki Chersonisos, Apolithomeno Dasos (Standarddatenbogen)'
+  author:
+  - literal: Biotopdatenbank Filotis, Nationale Technische Universität Athen
+  URL: https://filotis.itia.ntua.gr/biotopes/c/GR4110003/
+  accessed: *id951
+  note: Gibt den amtlichen Natura-2000-Datenbogen wieder (Stand 01.05.2009); am 05.12.2026 direkt gelesen.
+  gw:
+    kind: web
+- id: src-web-filotis-gr4110004
+  type: webpage
+  title: 'Natura 2000 GR4110004: Lesvos – Kolpos Kallonis kai Chersaia Paraktia Zoni (Standarddatenbogen)'
+  author:
+  - literal: Biotopdatenbank Filotis, Nationale Technische Universität Athen
+  URL: https://filotis.itia.ntua.gr/biotopes/c/GR4110004/
+  accessed: *id951
+  note: Gibt den amtlichen Natura-2000-Datenbogen wieder (Stand 01.05.2009); am 05.12.2026 direkt gelesen.
+  gw:
+    kind: web
+- id: src-web-filotis-gr4110005
+  type: webpage
+  title: 'Natura 2000 GR4110005: Lesvos – Kolpos Geras, Elos Ntipi kai Oros Olympos (Standarddatenbogen)'
+  author:
+  - literal: Biotopdatenbank Filotis, Nationale Technische Universität Athen
+  URL: https://filotis.itia.ntua.gr/biotopes/c/GR4110005/
+  accessed: *id951
+  note: Gibt den amtlichen Natura-2000-Datenbogen wieder (Stand 01.05.2009); am 05.12.2026 direkt gelesen.
+  gw:
+    kind: web
+- id: src-web-lesvosmuseum-nissiopi
+  type: webpage
+  title: Nissiopi Park
+  author:
+  - literal: Naturkundemuseum des Versteinerten Waldes von Lesbos
+  URL: https://www.lesvosmuseum.gr/en/parks/nissiopi-park
+  accessed: *id951
+  note: Öffentliche Einrichtung, die den Versteinerten Wald betreut (Quellenabgleich 05.12.2026); über den Browser direkt gelesen.
+  gw:
+    kind: web
+- id: src-web-setur-mytilini
+  type: webpage
+  title: Mytilini Marina
+  author:
+  - literal: Setur Marinas
+  URL: https://www.seturmarinas.com/en/marinas/mytilini
+  accessed: *id951
+  note: Ergänzende Quelle, Betreiberangaben (Quellenabgleich 05.12.2026); über den Browser direkt gelesen. Gebühren nicht übernommen.
+  gw:
+    kind: web
+- id: src-web-noonsite-lesvos-docking
+  type: webpage
+  title: 'Lesvos: Docking (Stand 2016/2020)'
+  author:
+  - literal: Noonsite
+  URL: https://www.noonsite.com/place/greece/eastern-sporades/lesvos/view/docking
+  accessed: *id951
+  note: Ergänzende Quelle, nur als Hinweis (Quellenabgleich 05.12.2026); über den Browser direkt gelesen. Im Text nur für die Lage der Marina verwendet.
+  gw:
+    kind: web
+- id: src-web-wikipedia-megalonisi-leuchtturm
+  type: webpage
+  title: Megalonisi Lighthouse
+  author:
+  - literal: Wikipedia
+  URL: https://en.wikipedia.org/wiki/Megalonisi_Lighthouse
+  accessed: *id951
+  note: Ergänzende Quelle (Quellenabgleich 05.12.2026), am 05.12.2026 direkt gelesen (Namensform Nisiopi, Turmhöhe 13,4 m, Feuerhöhe 53 m, Fl.(2)W. 15s, 21 sm, seit 1861).
+  gw:
+    kind: web

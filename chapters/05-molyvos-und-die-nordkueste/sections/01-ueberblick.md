@@ -22,6 +22,14 @@ Molyvos und Mithymna nach der Originalquelle und den genannten Ergänzungsquelle
 
 NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.20.2–20.8; gedruckte S.291–293, PDF-S.273–275.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Quellenabgleich 05.12.2026 (von Hand, nicht-optisch, Entwurf):** NGA Pub. 132 (2020), Abschn. 20.8, gedr. S. 293 (PDF-S. 275), vollständig gelesen und eingepflegt (Akra Molivos, Feuer, Bootshafen, Reede, Abwasserleitung). Skriptbefund „330 m, Ortsbezug offen“: Angabe steht im zitierten Absatz (Leitung 0,6 sm südwestlich von Akra Molivos). Ausgabe 2011, Abschn. 20.8, S. 232: gleichlautend. Feuer nur aus List of Lights Pub. 113, Ausgabe 2011; eine neuere Feuerliste fehlt. Nr. 19740 und 19744, S. 335. Amtlich: Verzeichnis der Hafenbehörden (hcg.gr), am 05.12.2026 direkt gelesen: Hafenstation Mithymna. Ergänzend als Hinweis, nicht übernommen: Noonsite (Stand 10/2016), direkt gelesen: Liegeplätze am Außenwellenbrecher, schlechter Ankergrund, Innenhafen mit sehr enger Einfahrt nur für sehr kleine Yachten; mySea „Mithimna“ (Suchauszug): bis 3 m am Stadtkai, bis 4 m an der Mole, Einfahrt Innenbecken rund 10 m. Tiefen amtlich nicht belegt, in #556. Nicht vollständig geprüft. Keine Freigabe.
+
 ## Manuskript
 
-Der Hafen bei Molyvos liegt südöstlich eines klippigen, unregelmäßigen Kaps hinter einem gebogenen Wellenbrecher. Vor Mithymna nennt die NGA bei Ostwind 18–37 m als Ankerraum. Die Tiefe nimmt seewärts rasch zu. Sommerlicher Nord- und Ostwind erzeugt nach der Vorlage Dünung auf dieser Reede; die genannte Windrichtung allein bedeutet deshalb keinen ruhigen Liegeplatz. Südwestlich des Kaps reicht eine Abwasserleitung rund 330 m westwärts. [@src-nga-pub132-2020-stand2024, Abschn. 20.8, S. 293]
+Akra Molivos ist ein klippiges, unregelmäßiges Kap. Sein Feuer steht auf einer Landspitze 1 sm nordöstlich des Westendes des Kaps. Die Feuerliste 2011 gibt L.Fl.W.G. 10s, 27 m, weiß 12 und grün 8 sm an: weiß von 068° bis 219°, grün bis 239°, weiß bis 263°. [@src-nga-pub132-2020-stand2024, Abschn. 20.8, S. 293; @src-nga-pub113-2011, Nr. 19740, S. 335]
+
+An der Südostseite des Kaps liegt ein kleiner Bootshafen hinter einem gebogenen Wellenbrecher; am Kopf führt die Feuerliste 2011 ein festes rotes Feuer, 12 m, 3 sm. Bei Ostwind kann man auf der Reede vor Mithymna ankern, das am Kopf einer kleinen Bucht an der Südseite des Kaps liegt, auf 18–37 m. Die Tiefe nimmt seewärts rasch zu. Im Sommer weht der Wind meist aus Nord und Ost und setzt Schwell auf die Reede. [@src-nga-pub132-2020-stand2024, Abschn. 20.8, S. 293; @src-nga-pub113-2011, Nr. 19744, S. 335]
+
+Eine Abwasserleitung beginnt 0,6 sm südwestlich von Akra Molivos am Ufer und reicht 330 m nach Westen unter Wasser. [@src-nga-pub132-2020-stand2024, Abschn. 20.8, S. 293]
+
+Zuständig ist die Hafenstation (Limenikos Stathmos) Mithymna. [@src-web-hcg-limenikes-arxes]
