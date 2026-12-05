@@ -17,18 +17,40 @@ places:
   short: Östliche Begrenzung der Öffnung des Golfs von Tarent
   sections:
   - sec-01-01-ueberblick
+  - sec-01-08-ugento-und-leuca
+  position:
+    lat: 39.795
+    lon: 18.3683
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights 2011 Nr. 10780 (Capo Santa Maria di Leuca), Feuerposition; Quellenabgleich 05.12.2026
 - id: pl-punta-alice
   name: Punta Alice
   kind: Kap
   short: Niedriger Küstenvorsprung an der westlichen Golfküste
   sections:
   - sec-01-02-punta-alice-und-die-westliche-golfkueste
+  position:
+    lat: 39.4
+    lon: 17.1583
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights 2011 Nr. 10624 (Punta Alice), Feuerposition; Quellenabgleich 05.12.2026
 - id: pl-capo-trionto
   name: Capo Trionto
   kind: Kap
   short: Küstenvorsprung nordwestlich von Punta Alice
   sections:
   - sec-01-02-punta-alice-und-die-westliche-golfkueste
+  position:
+    lat: 39.6167
+    lon: 16.7667
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights 2011 Nr. 10628 (Capo Trionto), Feuerposition; Quellenabgleich 05.12.2026
 - id: pl-rossano
   name: Rossano
   kind: Küstenort
@@ -41,6 +63,13 @@ places:
   short: Küstenort mit tiefem ufernahem Ankerplatz
   sections:
   - sec-01-02-punta-alice-und-die-westliche-golfkueste
+  position:
+    lat: 39.61667
+    lon: 16.63333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA pub131-2025.pdf Abschn. 16.8, S. 407: 39°37''N., 16°38''E; Quellenabgleich 05.12.2026'
 - id: pl-schiavonea
   name: Schiavonea
   kind: Küstenort
@@ -59,6 +88,13 @@ places:
   short: Yachtanlage nördlich der Crati-Mündung
   sections:
   - sec-01-03-sibari-trebisacce-und-der-nordwestbogen
+  position:
+    lat: 39.73333
+    lon: 16.51667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA pub131-2025.pdf Abschn. 16.8, S. 407: 39°44''N., 16°31''E; Quellenabgleich 05.12.2026'
 - id: pl-fiume-crati
   name: Crati-Mündung
   kind: Flussmündung
@@ -71,12 +107,26 @@ places:
   short: Küstenort mit vorgelagertem Ankergrund
   sections:
   - sec-01-03-sibari-trebisacce-und-der-nordwestbogen
+  position:
+    lat: 39.86667
+    lon: 16.53333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA pub131-2025.pdf Abschn. 16.9, S. 407: 39°52''N., 16°32''E; Quellenabgleich 05.12.2026'
 - id: pl-capo-spulico
   name: Capo Spulico
   kind: Kap
   short: Küstenvorsprung mit örtlich geschütztem Platz südlich davon
   sections:
   - sec-01-03-sibari-trebisacce-und-der-nordwestbogen
+  position:
+    lat: 39.96667
+    lon: 16.63333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA pub131-2025.pdf Abschn. 16.9, S. 407: 39°58''N., 16°38''E; Quellenabgleich 05.12.2026'
 - id: pl-banco-amendolara
   name: Amendolara-Bank
   kind: Bank
@@ -101,6 +151,13 @@ places:
   short: Küstenturm mit vorgelagertem Ankerplatz
   sections:
   - sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+  position:
+    lat: 40.25
+    lon: 16.75
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA pub131-2025.pdf Abschn. 16.10, S. 408: 40°15''N., 16°45''E; Quellenabgleich 05.12.2026'
 - id: pl-rocca-imperiale
   name: Rocca Imperiale
   kind: Küstenort
@@ -113,6 +170,13 @@ places:
   short: Küstenturm westlich von Tarent
   sections:
   - sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+  position:
+    lat: 40.5
+    lon: 16.98333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA pub131-2025.pdf Abschn. 16.10, S. 408: 40°30''N., 16°59''E; Quellenabgleich 05.12.2026'
 - id: pl-secca-armeleia
   name: Secca Armeleia
   kind: Untiefe
@@ -147,6 +211,13 @@ places:
   short: Untiefe im Mar Grande
   sections:
   - sec-01-05-tarent-mar-grande-und-mar-piccolo
+  position:
+    lat: 40.3767
+    lon: 17.2117
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights 2011 Nr. 10650 (TARANTO / Secca della Sirena, S), Feuerposition; Quellenabgleich 05.12.2026
 - id: pl-secca-della-tarantola
   name: Secca della Tarantola
   kind: Untiefe
@@ -159,6 +230,13 @@ places:
   short: Kleiner Hafen südöstlich von Taranto
   sections:
   - sec-01-07-porto-cesareo-und-gallipoli
+  position:
+    lat: 40.2583
+    lon: 17.9033
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights 2011 Nr. 10752 (Porto Cesareo, entrance Range, front), Feuerposition; Quellenabgleich 05.12.2026
 - id: pl-gallipoli
   name: Gallipoli
   kind: Hafenstadt
@@ -177,12 +255,26 @@ places:
   short: Untiefe nordwestlich des äußeren Molenkopfs von Gallipoli
   sections:
   - sec-01-07-porto-cesareo-und-gallipoli
+  position:
+    lat: 40.0633
+    lon: 17.9767
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights 2011 Nr. 10768 (GALLIPOLI / Secca del Rafo), Feuerposition; Quellenabgleich 05.12.2026
 - id: pl-torre-san-giovanni
   name: Torre San Giovanni
   kind: Küstenort
   short: Küstenbereich bei den Secche d’Ugento
   sections:
   - sec-01-08-ugento-und-leuca
+  position:
+    lat: 39.8867
+    lon: 18.1133
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights 2011 Nr. 10776 (Torre San Giovanni), Feuerposition; Quellenabgleich 05.12.2026
 - id: pl-torre-i-pali
   name: Torre I Pali
   kind: Küstenort
@@ -195,19 +287,26 @@ places:
   short: Vorgelagerte Untiefen an der Ostseite des Golfs von Tarent
   sections:
   - sec-01-08-ugento-und-leuca
+  position:
+    lat: 39.83
+    lon: 18.1283
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights 2011 Nr. 10778 (GALLIPOLI / Secche di Ugento), Feuerposition; Quellenabgleich 05.12.2026
 - id: pl-leuca
   name: Leuca
   kind: Küstenort
   short: Ort nahe dem östlichen Golfabschluss
   sections:
   - sec-01-08-ugento-und-leuca
+  - sec-01-01-ueberblick
 - id: pl-banco-la-scala
   name: Banco la Scala
   kind: Bank
   short: Bank vor Leuca
   sections:
   - sec-01-08-ugento-und-leuca
-
 - id: pl-punta-prosciutto
   name: Punta Prosciutto
   kind: Küstenpunkt
