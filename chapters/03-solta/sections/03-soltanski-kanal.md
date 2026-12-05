@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Šoltanski kanal (43°25'N, 16°10'E) zwischen Šolta und Veli Drvenik wird von SW dicht westlich an Stipanska vorbei angesteuert. Wegen der Inselchen und Untiefen im Westteil der Einfahrt und fehlender Seezeichen ist er nachts nicht zu empfehlen.
+Der Šoltanski kanal (43°25'N, 16°10'E) zwischen Šolta und Veli Drvenik wird von SW dicht westlich an Stipanska vorbei angesteuert. Wegen der Inselchen und Untiefen im Westteil der Einfahrt und fehlender Seezeichen ist er nachts nicht zu empfehlen. [@src-nga-pub132-2020-stand2024, Abschn. 10.28, S. 171; @src-nga-pub132-2020-stand2024, Abschn. 10.30, S. 171–172]
 
 - Die Bora fegt mit voller Kraft durch den Kanal.
 - Der Scirocco weht meist quer zum Kanal, wird aber manchmal in die Einfahrten abgelenkt. Er kann den nach Westen setzenden Ebbstrom auf 2 kn verstärken und Wirbel erzeugen.

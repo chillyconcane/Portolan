@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Čiovo (43°30'N, 16°18'E), 218 m hoch, bildet die Südwestseite der Einfahrt und des inneren Kaštelanski zaljev. Von weitem wirkt die Insel wie ein gleichmäßig ansteigender Hügel mit flachem Ostende. Die Südküste ist steil, bis auf das Westende mit Inselchen und Riffen. In der Mitte der Nordseite verbindet die Brücke nach Trogir die Insel mit der Altstadt, seit 2018 eine neue Brücke weiter östlich direkt mit dem Festland.
+Čiovo (43°30'N, 16°18'E), 218 m hoch, bildet die Südwestseite der Einfahrt und des inneren Kaštelanski zaljev. Von weitem wirkt die Insel wie ein gleichmäßig ansteigender Hügel mit flachem Ostende. Die Südküste ist steil, bis auf das Westende mit Inselchen und Riffen. In der Mitte der Nordseite verbindet die Brücke nach Trogir die Insel mit der Altstadt, seit 2018 eine neue Brücke weiter östlich direkt mit dem Festland. [@src-nga-pub132-2020-stand2024, Abschn. 10.32, S. 173–174; @src-nga-pub132-2020-stand2024, Abschn. 10.31, S. 172–173; @src-nga-pub132-2020-stand2024, Abschn. 10.30, S. 171–172]
 
 **Für Yachten:**
 

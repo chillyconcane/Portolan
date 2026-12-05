@@ -25,4 +25,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Bol, der Hauptort, liegt an der Südküste am Südostfuß der Vidova Gora, mit einem kleinen, von Wellenbrechern geschützten Hafen. Große Schiffe ankern SW des Orts auf 30 bis 50 m, Schlick.
+Bol, der Hauptort, liegt an der Südküste am Südostfuß der Vidova Gora, mit einem kleinen, von Wellenbrechern geschützten Hafen. Große Schiffe ankern SW des Orts auf 30 bis 50 m, Schlick. [@src-nga-pub132-2020-stand2024, Abschn. 10.26, S. 170–171]

@@ -25,11 +25,11 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Rt Sućuraj (43°08'N, 17°12'E), die Ostspitze von Hvar, liegt 2,5 sm vom Festland. Das Kap ist flach, mit einer Kapelle und einem Leuchtfeuer auf einem auffälligen 14 m hohen Turm.
+Rt Sućuraj (43°08'N, 17°12'E), die Ostspitze von Hvar, liegt 2,5 sm vom Festland. Das Kap ist flach, mit einer Kapelle und einem Leuchtfeuer auf einem auffälligen 14 m hohen Turm. [@src-nga-pub132-2020-stand2024, Abschn. 10.21, S. 169; @src-nga-pub132-2020-stand2024, Abschn. 10.1, S. 163]
 
 **Für Yachten:**
 
-- **Stari Grad** hat seinen Hafen erweitert: Platz für etwa 100 Yachten an Steinkais mit Muringen, dazu Bojen am Ostende. Im Sommer ist der Ort Einklarierungshafen.
+- **Stari Grad** hat seinen Hafen erweitert: Platz für etwa 100 Yachten an Steinkais mit Muringen, dazu Bojen am Ostende. Im Sommer ist der Ort Einklarierungshafen. [@src-nga-pub132-2020-stand2024, Abschn. 10.22, S. 169]
 - **Jelsa:** Der Innenhafen schützt bei allen Winden, nur der Südteil nicht bei starker Bora; im Außenhafen wird es bei Nordwind und Bora gefährlich.
 - **Vrboska**, 1 sm NW von Jelsa, liegt am Ende einer langen, schmalen Bucht; die ACI-Marina im äußeren Teil ist gut geschützt, UKW 17, Tel. +385 21 774 018. Nachts hält man auf das rote Feuer von Jelsa zu, bis das Feuer auf Rt Križ in Sicht kommt.
 - Die Bora fällt in Böen durch die Hügel über Stari Grad und Jelsa.

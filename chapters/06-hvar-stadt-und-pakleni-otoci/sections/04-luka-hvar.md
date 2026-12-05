@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Die Luka Hvar (43°10'N, 16°27'E), der einzige nennenswerte Hafen der Südküste, liegt an der Nordostseite des Pakleni kanal und ist durch mehrere Inselchen geschützt.
 
-- **Landmarken:** die Kirche Sveti Marko mit hohem, auffälligem Glockenturm an der Westseite der Stadt; die niedrige Kirche Svijećnice auf einem Hügel 1,2 sm nördlich davon; die mächtige Ruine der Festung Španjol am Hang dicht nördlich der Stadt, weit von See aus zu sehen.
+- **Landmarken:** die Kirche Sveti Marko mit hohem, auffälligem Glockenturm an der Westseite der Stadt; die niedrige Kirche Svijećnice auf einem Hügel 1,2 sm nördlich davon; die mächtige Ruine der Festung Španjol am Hang dicht nördlich der Stadt, weit von See aus zu sehen. [@src-nga-pub132-2020-stand2024, Abschn. 10.21, S. 169]
 - **Hafen:** an drei Seiten mit Kais. Der östliche Hauptkai ist 200 m lang, bis 6 m tief und wird von Fähren und kleinen Fahrzeugen bis 5 m Tiefgang genutzt.
 - **Ankern:** Größere Schiffe ankern im äußeren Hafen auf 20 bis 35 m, Schlick mit Seegras. Die Reede ist nach Süden offen; wegen des unebenen Grunds ist Vorsicht geboten, Ortskenntnis ist nötig.
 - **Funk:** nach der Vorlage UKW-Kanal 10 oder 16, örtliche Lotsen verfügbar (Stand 2011).
