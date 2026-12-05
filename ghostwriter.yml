@@ -57,8 +57,8 @@ ai_providers:
     require_web_research_for_research_role: true
 workflow:
   current_phase: writing
-  current_chapter_id: ch-01-eivissa-ibiza-stadt
-  current_section_id: sec-01-01-ueberblick
+  current_chapter_id: ch-05-santa-eularia-und-die-ostkueste
+  current_section_id: sec-05-02-santa-eularia-und-der-weg-nach-eivissa
   require_section_writing_approval: true
   require_section_approval: true
   require_chapter_approval: true
@@ -141,7 +141,7 @@ structure:
       title: Santa Eulària und der Weg nach Eivissa
       path: chapters/05-santa-eularia-und-die-ostkueste/sections/02-santa-eularia-und-der-weg-nach-eivissa.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens

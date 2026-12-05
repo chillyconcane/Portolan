@@ -1,0 +1,280 @@
+places:
+- id: pl-eivissa
+  name: Eivissa
+  kind: Insel
+  sections:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-02-02-es-vedra-und-die-westlichen-inseln
+  - sec-05-02-santa-eularia-und-der-weg-nach-eivissa
+- id: pl-puerto-de-ibiza
+  name: Puerto de Ibiza
+  kind: Hafen
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-03-hafenbetrieb-datierter-quellenstand
+- id: pl-islote-botafoch
+  name: Islote Botafoch
+  kind: Inselchen
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-dado-malvi-und-die-suedliche-hafenumgebung
+  aliases:
+  - Botafoch
+- id: pl-punta-marloca
+  name: Punta Marloca
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-islote-dado-grande
+  name: Islote Dado Grande
+  kind: Inselchen
+  sections:
+  - sec-01-02-dado-malvi-und-die-suedliche-hafenumgebung
+- id: pl-islote-dado-pequeno
+  name: Islote Dado Pequeño
+  kind: Inselchen
+  sections:
+  - sec-01-02-dado-malvi-und-die-suedliche-hafenumgebung
+- id: pl-islote-malvi-del-nord
+  name: Islote Malví del Nord
+  kind: Inselchen
+  sections:
+  - sec-01-02-dado-malvi-und-die-suedliche-hafenumgebung
+- id: pl-islote-malvi-del-sud
+  name: Islote Malví del Sud
+  kind: Inselchen
+  sections:
+  - sec-01-02-dado-malvi-und-die-suedliche-hafenumgebung
+- id: pl-islote-la-esponja
+  name: Islote La Esponja
+  kind: Inselchen
+  sections:
+  - sec-01-02-dado-malvi-und-die-suedliche-hafenumgebung
+- id: pl-punta-portas
+  name: Punta Portas
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-punta-rama
+  name: Punta Rama
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-cap-falco
+  name: Cap Falcó
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-ensenada-de-codola
+  name: Ensenada de Codola
+  kind: Bucht
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-punta-yondal
+  name: Punta Yondal
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-es-vedra
+  name: Es Vedrà
+  kind: Insel
+  sections:
+  - sec-02-02-es-vedra-und-die-westlichen-inseln
+  aliases:
+  - Islote Vedra
+- id: pl-cap-jueus
+  name: Cap Jueus
+  kind: Kap
+  sections:
+  - sec-02-02-es-vedra-und-die-westlichen-inseln
+- id: pl-sespartar
+  name: s’Espartar
+  kind: Insel
+  sections:
+  - sec-02-02-es-vedra-und-die-westlichen-inseln
+  aliases:
+  - Isla del Esparto
+- id: pl-islas-bledas
+  name: Islas Bledas
+  kind: Inselgruppe
+  sections:
+  - sec-02-02-es-vedra-und-die-westlichen-inseln
+  aliases:
+  - die Bledes
+- id: pl-es-bosc
+  name: es Bosc
+  kind: Insel
+  sections:
+  - sec-02-02-es-vedra-und-die-westlichen-inseln
+  aliases:
+  - Islas Bosque
+- id: pl-sa-conillera
+  name: sa Conillera
+  kind: Insel
+  sections:
+  - sec-02-02-es-vedra-und-die-westlichen-inseln
+  aliases:
+  - Isla Conejera
+- id: pl-cap-llentrisca
+  name: Cap Llentrisca
+  kind: Kap
+  sections:
+  - sec-02-03-cala-vadella-und-die-kuestenbuchten
+- id: pl-monte-llentrisca
+  name: Monte Llentrisca
+  kind: Berg
+  sections:
+  - sec-02-03-cala-vadella-und-die-kuestenbuchten
+- id: pl-cap-blanch-cala-vadella
+  name: Cap Blanch
+  kind: Kap
+  sections:
+  - sec-02-03-cala-vadella-und-die-kuestenbuchten
+  short: Kap nördlich von Cap Jueus im Abschnitt Cala Vadella; nicht mit dem gleichnamigen Kap bei Sant Antoni gleichsetzen.
+- id: pl-puig-pelat
+  name: Puig Pelat
+  kind: Berg
+  sections:
+  - sec-02-03-cala-vadella-und-die-kuestenbuchten
+- id: pl-cala-vadella
+  name: Cala Vadella
+  kind: Bucht
+  sections:
+  - sec-02-03-cala-vadella-und-die-kuestenbuchten
+  aliases:
+  - Cala Badella
+- id: pl-punta-embarcado
+  name: Punta Embarcado
+  kind: Kap
+  sections:
+  - sec-02-03-cala-vadella-und-die-kuestenbuchten
+- id: pl-sant-antoni-de-portmany
+  name: Sant Antoni de Portmany
+  kind: Hafen und Ort
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-ankern-und-aeussere-bucht
+  aliases:
+  - Sant Antoni
+- id: pl-punta-chincho
+  name: Punta Chincho
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-cap-nono
+  name: Cap Nonó
+  kind: Kap
+  sections:
+  - sec-03-02-ankern-und-aeussere-bucht
+  - sec-04-01-ueberblick
+- id: pl-punta-galera
+  name: Punta Galera
+  kind: Kap
+  sections:
+  - sec-03-02-ankern-und-aeussere-bucht
+- id: pl-margalides
+  name: Margalides
+  kind: Inselgruppe
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-punta-torretas
+  name: Punta Torretas
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-cap-eubarca
+  name: Cap Eubarca
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-ensenada-de-eubarca
+  name: Ensenada de Eubarca
+  kind: Bucht
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-punta-de-la-creu
+  name: Punta de la Creu
+  kind: Kap
+  sections:
+  - sec-04-02-punta-de-la-creu-bis-moscarter
+- id: pl-punta-cova-de-orenga
+  name: Punta Cova de Orenga
+  kind: Kap
+  sections:
+  - sec-04-02-punta-de-la-creu-bis-moscarter
+- id: pl-punta-moscarter
+  name: Punta Moscarter
+  kind: Kap
+  sections:
+  - sec-04-02-punta-de-la-creu-bis-moscarter
+  aliases:
+  - Punta Moscarte
+- id: pl-punta-del-escullet
+  name: Punta del Escullet
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-islas-hormigas
+  name: Islas Hormigas
+  kind: Inselgruppe
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-punta-grosa
+  name: Punta Grosa
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-punta-valls
+  name: Punta Valls
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-cap-roig
+  name: Cap Roig
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-tagomago
+  name: Tagomago
+  kind: Insel
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-punta-arabi
+  name: Punta Arabí
+  kind: Kap
+  sections:
+  - sec-05-02-santa-eularia-und-der-weg-nach-eivissa
+  aliases:
+  - Punta Arabi
+- id: pl-ensenada-de-santa-eulalia
+  name: Ensenada de Santa Eulalia
+  kind: Bucht
+  sections:
+  - sec-05-02-santa-eularia-und-der-weg-nach-eivissa
+- id: pl-santa-eularia
+  name: Santa Eulària
+  kind: Ort und Hafen
+  sections:
+  - sec-05-02-santa-eularia-und-der-weg-nach-eivissa
+- id: pl-cap-escolo-llibrell
+  name: Cap Escolo Llibrell
+  kind: Kap
+  sections:
+  - sec-05-02-santa-eularia-und-der-weg-nach-eivissa
+- id: pl-cap-martinet
+  name: Cap Martinet
+  kind: Kap
+  sections:
+  - sec-05-02-santa-eularia-und-der-weg-nach-eivissa
+- id: pl-cap-blanch-sant-antoni
+  name: Cap Blanch
+  kind: Kap
+  short: Nördliche Einfahrtsgrenze des Hafens von Sant Antoni, etwa 1 sm nördlich Punta Chincho.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-escull-de-pas
+  name: Escull de Pas
+  kind: Inselchen
+  sections:
+  - sec-05-01-ueberblick
