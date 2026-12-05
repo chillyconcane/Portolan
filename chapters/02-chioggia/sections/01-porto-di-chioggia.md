@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Porto di Chioggia (45°14'N, 12°18'E) ist die südliche der drei Einfahrten in die Lagune von Venedig. Er besteht aus dem Avamporto am Treffpunkt von Canale di Caroman und Canale Perognola, von dem aus Wasserwege nach Malamocco und zum Lido führen, und dem Porto Interno, dem Bacino di Vigo nördlich der Stadt hinter einem Wellenbrecher. Westlich liegt der Lido di Sottomarina mit den Murazzi, den Schutzmauern für Stadt und Lagune.
+Der Porto di Chioggia (45°14'N, 12°18'E) ist die südliche der drei Einfahrten in die Lagune von Venedig. Er besteht aus dem Avamporto am Treffpunkt von Canale di Caroman und Canale Perognola, von dem aus Wasserwege nach Malamocco und zum Lido führen, und dem Porto Interno, dem Bacino di Vigo nördlich der Stadt hinter einem Wellenbrecher. Westlich liegt der Lido di Sottomarina mit den Murazzi, den Schutzmauern für Stadt und Lagune. [@src-nga-pub131-2025, Abschn. 19.8, S. 455–456]
 
 - **Ansteuerung:** Zuerst sieht man meist den auffälligen Campanile von Pellestrina, 2 sm nördlich der Einfahrt, und den hohen rötlichen Campanile der Kathedrale am Südende von Chioggia. Aus der Nähe sind zwei auffällige Forts an den inneren Enden der Wellenbrecher zu sehen; das südliche trägt ein Leuchtfeuer. Befeuerte Baken und Tonnen bezeichnen das Fahrwasser. In der Einfahrt sind 8,4 m.
 - **Wind:** Im Winter sind NO-Winde häufig und halten manchmal über eine Woche an. Südostwind bringt meist Regen und ist im Herbst am häufigsten. Im Winter ist Nebel häufig, oft nach schwachem W- oder SW-Wind.

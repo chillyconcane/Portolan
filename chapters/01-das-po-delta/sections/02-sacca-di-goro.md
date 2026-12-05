@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die Sacca di Goro (44°50'N, 12°18'E) ist voller Untiefen und nur für kleine Fahrzeuge geeignet. In ihrer Einfahrt, etwa 4 sm SO von Volano, ankert man auf 8 m. Das Dorf Goro liegt 1 sm landeinwärts vom Buchtende, Gorino 1 sm landeinwärts an der Nordostseite mit auffälligem Campanile. Ein Fahrwasser mit zwei befeuerten Baken führt nach Norden nach Goro; Ortskenntnis ratsam. Der Hafen Goro hört nach der Vorlage UKW-Kanal 16 ab (Stand 2011).
+Die Sacca di Goro (44°50'N, 12°18'E) ist voller Untiefen und nur für kleine Fahrzeuge geeignet. In ihrer Einfahrt, etwa 4 sm SO von Volano, ankert man auf 8 m. Das Dorf Goro liegt 1 sm landeinwärts vom Buchtende, Gorino 1 sm landeinwärts an der Nordostseite mit auffälligem Campanile. Ein Fahrwasser mit zwei befeuerten Baken führt nach Norden nach Goro; Ortskenntnis ratsam. Der Hafen Goro hört nach der Vorlage UKW-Kanal 16 ab (Stand 2011). [@src-nga-pub131-2025, Abschn. 19.3, S. 453]
 
 Die **Rada di Goro** südlich der Sacca di Goro gibt guten Schutz bei allen Winden außer aus S bis O, die die Reede gefährlich machen. Am besten ankert man etwa 3,5 sm SW des Leuchtfeuers Po di Goro auf 8 m, Schlick und Ton, überall guter Haltegrund. Nach der Vorlage gilt das Fahren im Hafen und davor aber im Allgemeinen selbst für kleine Fahrzeuge als unsicher.
 
