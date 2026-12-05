@@ -1,0 +1,473 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: Orte aus dem Manuskript; Positionen nur aus dem Quelltext
+# (source: text): NGA Pub. 132 (2020) Minutenangaben ±1 sm, Feuerliste Pub. 113 (2011) ±0,2 sm.
+# Keine Positionen für Inseln, Buchten und Meeresstraßen. Plaka ohne Position: NGA-Minutenangabe weicht rund 1,8 sm vom Feuer Leonidhion ab. Akra Metochi ohne Position: NGA-Angabe 37°24'N passt nicht zu „7,4 sm ostnordöstlich von Akra Kastri“ (rund 37°26'N).
+# aliases: Namensform der NGA (BGN-Umschrift) bzw. der Feuerliste.
+places:
+- id: pl-ormos-ierakos-bucht
+  name: Ormos Ierakos
+  kind: Bucht
+  aliases:
+  - Ierakas
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-kyparissi-ort
+  name: Kyparissi
+  kind: Ort
+  aliases:
+  - Ormos Kiparissiou
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-akra-nisaki-kap
+  name: Akra Nisaki
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 36.96667
+    lon: 23.0
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 12.16, S. 199, PDF-S. 195: Akra Nisaki 36°58''N, 23°00''E; Quellenabgleich 05.12.2026'
+- id: pl-akra-kortia-kap
+  name: Akra Kortia
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-akra-sambateki-kap
+  name: Akra Sambateki
+  kind: Kap
+  aliases:
+  - Akra Sambatikis
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-kuestenbuchten-und-sommerlicher-wind
+  position:
+    lat: 37.18833
+    lon: 22.91167
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'Feuerliste NGA Pub. 113 (Ausgabe 2011) Nr. 15120, S. 262: Akra Sambatikis 37°11,3''N, 22°54,7''E; Quellenabgleich 05.12.2026'
+- id: pl-plaka-leonidio-hafen
+  name: Plaka
+  kind: Hafen
+  aliases:
+  - Skala Leonidhion
+  - Leonidio
+  - Leonidhion
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-poulithra-hafen
+  name: Poulithra
+  kind: Hafen
+  aliases:
+  - Ormos Poulithra
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.11667
+    lon: 22.90333
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'Feuerliste NGA Pub. 113 (Ausgabe 2011) Nr. 15117, S. 262: Poulithra, Molenkopf, 37°07,0''N, 22°54,2''E; Quellenabgleich 05.12.2026'
+- id: pl-akra-tirou-kap
+  name: Akra Tirou
+  kind: Kap
+  aliases:
+  - Tyros
+  sections:
+  - sec-01-02-kuestenbuchten-und-sommerlicher-wind
+  position:
+    lat: 37.25
+    lon: 22.88333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 12.18, S. 199, PDF-S. 195: Akra Tirou 37°15''N, 22°53''E; Quellenabgleich 05.12.2026'
+- id: pl-akra-trikeri-arkadien-kap
+  name: Akra Trikeri
+  kind: Kap
+  sections:
+  - sec-01-02-kuestenbuchten-und-sommerlicher-wind
+- id: pl-ormos-zaritsi-bucht
+  name: Zaritsi
+  kind: Bucht
+  aliases:
+  - Ormos Zaritsi
+  sections:
+  - sec-01-02-kuestenbuchten-und-sommerlicher-wind
+- id: pl-paralion-astros-hafen
+  name: Paralion Astros
+  kind: Hafen
+  aliases:
+  - Astros
+  sections:
+  - sec-01-02-kuestenbuchten-und-sommerlicher-wind
+  position:
+    lat: 37.41667
+    lon: 22.76667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 12.19, S. 199, PDF-S. 195: Paralion Astros 37°25''N, 22°46''E; Quellenabgleich 05.12.2026'
+- id: pl-nafplio-hafen
+  name: Nafplio
+  kind: Hafen
+  aliases:
+  - Navplio
+  - Navplion
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-reede-und-golfkopf
+  - sec-04-02-spetses-strasse-und-quellenwiderspruch
+  position:
+    lat: 37.56667
+    lon: 22.8
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 12.20, S. 200, PDF-S. 196: Navplio 37°34''N, 22°48''E; Quellenabgleich 05.12.2026'
+- id: pl-akra-panagitsa-kap
+  name: Akra Panagitsa
+  kind: Kap
+  aliases:
+  - Akra Panayitsa
+  - Akra Panayias
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-reede-und-golfkopf
+  position:
+    lat: 37.56333
+    lon: 22.79333
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'Feuerliste NGA Pub. 113 (Ausgabe 2011) Nr. 15136, S. 263: Akra Panayias 37°33,8''N, 22°47,6''E; Quellenabgleich 05.12.2026'
+- id: pl-bourtzi-insel
+  name: Bourtzi
+  kind: Insel
+  aliases:
+  - Nisis Bourtzi
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-reede-und-golfkopf
+- id: pl-palamidi-festung
+  name: Palamidi
+  kind: Berg
+  aliases:
+  - Lofos Palamidhion
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-ormos-navplion-bucht
+  name: Bucht von Nafplio
+  kind: Bucht
+  aliases:
+  - Ormos Navplion
+  sections:
+  - sec-02-02-reede-und-golfkopf
+- id: pl-kiveri-ort
+  name: Kiveri
+  kind: Ort
+  sections:
+  - sec-02-02-reede-und-golfkopf
+- id: pl-miloi-ort
+  name: Miloi
+  kind: Ort
+  sections:
+  - sec-02-02-reede-und-golfkopf
+- id: pl-nea-kios-hafen
+  name: Nea Kios
+  kind: Hafen
+  sections:
+  - sec-02-02-reede-und-golfkopf
+  position:
+    lat: 37.58333
+    lon: 22.74833
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'Feuerliste NGA Pub. 113 (Ausgabe 2011) Nr. 15135, S. 262: Nea Kios 37°35,0''N, 22°44,9''E; Quellenabgleich 05.12.2026'
+- id: pl-akra-khondros-kap
+  name: Akra Khondros
+  kind: Kap
+  sections:
+  - sec-02-02-reede-und-golfkopf
+  position:
+    lat: 37.53333
+    lon: 22.81667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 12.21, S. 200, PDF-S. 196: Akra Khondros 37°32''N, 22°49''E; Quellenabgleich 05.12.2026'
+- id: pl-ormos-karathona-bucht
+  name: Karathona
+  kind: Bucht
+  aliases:
+  - Ormos Karathona
+  sections:
+  - sec-02-02-reede-und-golfkopf
+- id: pl-nisis-tolo-insel
+  name: Insel Tolo
+  kind: Insel
+  aliases:
+  - Nisis Tolo
+  - Romvi
+  - Nisis Romvi
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-tolo-hafen
+  name: Tolo
+  kind: Hafen
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.515
+    lon: 22.85833
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'Feuerliste NGA Pub. 113 (Ausgabe 2011) Nr. 15143, S. 263: Tolo Bay, Pierkopf, 37°30,9''N, 22°51,5''E; Quellenabgleich 05.12.2026'
+- id: pl-daskalia-insel
+  name: Daskalia
+  kind: Insel
+  aliases:
+  - Nisis Dhaskalia
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-drepano-bucht
+  name: Drepano
+  kind: Bucht
+  aliases:
+  - Limin Dhrepanon
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-platia-insel
+  name: Platia
+  kind: Insel
+  aliases:
+  - Nisis Platia
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-akra-iria-kap
+  name: Akra Iria
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.46667
+    lon: 23.0
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 12.21, S. 200, PDF-S. 196: Akra Iria 37°28''N, 23°00''E; Quellenabgleich 05.12.2026'
+- id: pl-ipsili-insel
+  name: Ipsili
+  kind: Insel
+  aliases:
+  - Nisis Ipsili
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-koilada-ort
+  name: Koilada
+  kind: Ort
+  aliases:
+  - Koilas
+  - Koiladhia
+  sections:
+  - sec-03-02-porto-cheli-und-koilada
+  position:
+    lat: 37.41667
+    lon: 23.11667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 12.22, S. 200, PDF-S. 196: Koilas 37°25''N, 23°07''E; Quellenabgleich 05.12.2026'
+- id: pl-akra-korakas-kap
+  name: Akra Korakas
+  kind: Kap
+  sections:
+  - sec-03-02-porto-cheli-und-koilada
+  position:
+    lat: 37.35333
+    lon: 23.06833
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'Feuerliste NGA Pub. 113 (Ausgabe 2011) Nr. 15164, S. 263: Akra Korakas 37°21,2''N, 23°04,1''E; Quellenabgleich 05.12.2026'
+- id: pl-ormos-ververoudha-bucht
+  name: Ververoudha
+  kind: Bucht
+  aliases:
+  - Ormos Ververoudha
+  sections:
+  - sec-03-02-porto-cheli-und-koilada
+- id: pl-porto-cheli-hafen
+  name: Porto Cheli
+  kind: Hafen
+  aliases:
+  - Limin Kheliou
+  - Porto Heli
+  - Porto Kheli
+  sections:
+  - sec-03-02-porto-cheli-und-koilada
+  position:
+    lat: 37.31667
+    lon: 23.15
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 12.23, S. 200, PDF-S. 196: Limin Kheliou 37°19''N, 23°09''E; Quellenabgleich 05.12.2026'
+- id: pl-chinitsa-insel
+  name: Chinitsa
+  kind: Insel
+  aliases:
+  - Nisis Khinitsa
+  sections:
+  - sec-03-02-porto-cheli-und-koilada
+- id: pl-akra-aimilianos-kap
+  name: Akra Aimilianos
+  kind: Kap
+  aliases:
+  - Akra Milianos
+  sections:
+  - sec-03-02-porto-cheli-und-koilada
+  - sec-04-02-spetses-strasse-und-quellenwiderspruch
+  position:
+    lat: 37.28833
+    lon: 23.2
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'Feuerliste NGA Pub. 113 (Ausgabe 2011) Nr. 15210, S. 264: Akra Aimilianos 37°17,3''N, 23°12,0''E; Quellenabgleich 05.12.2026'
+- id: pl-spetses-insel
+  name: Spetses
+  kind: Insel
+  aliases:
+  - Nisos Spetsai
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-spetses-strasse-und-quellenwiderspruch
+- id: pl-spetses-ort
+  name: Spetses (Ort)
+  kind: Ort
+  aliases:
+  - Spetsai
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.26667
+    lon: 23.16667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 12.25, S. 201, PDF-S. 197: Spetsai 37°16''N, 23°10''E; Quellenabgleich 05.12.2026'
+- id: pl-dapia-hafen
+  name: Dapia
+  kind: Hafen
+  aliases:
+  - Limin Dipias
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.27
+    lon: 23.15833
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'Feuerliste NGA Pub. 113 (Ausgabe 2011) Nr. 15184, S. 263: Limin Dipias, Ostpier, 37°16,2''N, 23°09,5''E; Quellenabgleich 05.12.2026'
+- id: pl-petrokaravo-insel
+  name: Petrokaravo
+  kind: Insel
+  aliases:
+  - Nisis Petrokaravo
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-akra-fanari-kap
+  name: Akra Fanari
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-baltiza-bucht
+  name: Baltiza
+  kind: Bucht
+  aliases:
+  - Ormos Baltiza
+  - Ormos Balitza
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-spetsopoula-insel
+  name: Spetsopoula
+  kind: Insel
+  aliases:
+  - Nisis Spetsopoula
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-spetses-strasse-und-quellenwiderspruch
+- id: pl-steno-spetson-strasse
+  name: Straße von Spetses
+  kind: Meeresstraße
+  aliases:
+  - Steno Spetson
+  sections:
+  - sec-04-02-spetses-strasse-und-quellenwiderspruch
+- id: pl-akra-mouzaki-kap
+  name: Akra Mouzaki
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 37.35
+    lon: 23.27833
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'Feuerliste NGA Pub. 113 (Ausgabe 2011) Nr. 15192, S. 263: Akra Mouzaki 37°21,0''N, 23°16,7''E; Quellenabgleich 05.12.2026'
+- id: pl-akra-steno-kap
+  name: Akra Steno
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-ormos-kapari-bucht
+  name: Kapari
+  kind: Bucht
+  aliases:
+  - Ormos Kapari
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-ermioni-ort
+  name: Ermioni
+  kind: Ort
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-baumeldung-und-oestliche-kueste
+- id: pl-akra-kastri-kap
+  name: Akra Kastri
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-baumeldung-und-oestliche-kueste
+  position:
+    lat: 37.385
+    lon: 23.26167
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'Feuerliste NGA Pub. 113 (Ausgabe 2011) Nr. 15212, S. 264: Akra Kastri 37°23,1''N, 23°15,7''E; Quellenabgleich 05.12.2026'
+- id: pl-dardiza-bucht
+  name: Dardiza
+  kind: Bucht
+  aliases:
+  - Ormos Dardiza
+  - Dartouzas
+  sections:
+  - sec-05-02-baumeldung-und-oestliche-kueste
+- id: pl-akra-metochi-kap
+  name: Akra Metochi
+  kind: Kap
+  aliases:
+  - Akra Metokhion
+  - Metochi
+  sections:
+  - sec-05-02-baumeldung-und-oestliche-kueste

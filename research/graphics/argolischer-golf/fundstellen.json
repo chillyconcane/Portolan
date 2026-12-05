@@ -1,0 +1,17 @@
+[
+  {
+    "file": "research/graphics/argolischer-golf/SKIZZE-ormos-ierakos-bearing-204-sec-01-01-ueberblick-pub132-pdf195.png",
+    "kind": "SKIZZE",
+    "caption_original": "Ormos Ierakos bearing 204°",
+    "source": "NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024)",
+    "source_section": "12.16",
+    "pdf_page": 195,
+    "printed_page": 199,
+    "book": "buch/revier-rund-um-athen-argolischer-golf",
+    "section_id": "sec-01-01-ueberblick",
+    "sha256": "9c1b861a533e50e8397345a752af03a364dbba019253917079ff4c10604a9598",
+    "check": "byte-gleich mit dem Bildobjekt der PDF (xref 780)",
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+  }
+]
