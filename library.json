@@ -3163,7 +3163,7 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": false,
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -4654,7 +4654,14 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": false,
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-04T22:09:53+01:00",
       "last_commit": "Merge pull request #418 from chillyconcane/ghostwriter/buch/test-golf-von-venedig-cover-20261204",
       "editions": [],
