@@ -1,7 +1,7 @@
-id: ser-test
+id: ser-revier-adria
 title: Adria
 kind: standalone
-description: Versuchsserie für kleinere Revierbände und deren Zusammenstellung.
+description: Revierführer für die Adria in dreizehn Revierbänden, von den Reviergrundlagen Ost und West bis Albanien und zum Golf von Venedig. Löst die frühere Serie XX-Adria (buch/adria und buch/italiens-ostkueste, nicht öffentlich) ab.
 volumes:
 - buch/test-adria-ost-reviergrundlagen
 - buch/test-golf-von-triest-slowenien-und-westistrien
