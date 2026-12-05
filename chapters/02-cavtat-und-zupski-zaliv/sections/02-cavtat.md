@@ -23,7 +23,7 @@ Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.26, S. 9. Zahlen, Wind- und Funkangaben: 6 von 9 in der Quelle bestätigt; nicht gefunden: 10, 16; nur in anderem Quellabschnitt: 270 m. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.26, S. 156. Zahlen, Wind- und Funkangaben: 6 von 9 in der Quelle bestätigt; nicht gefunden: 10, 16; nur in anderem Quellabschnitt: 270 m. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
 
 ## Manuskript
 

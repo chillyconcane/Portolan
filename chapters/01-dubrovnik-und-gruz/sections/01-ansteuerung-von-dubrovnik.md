@@ -23,7 +23,7 @@ Rt Bat, Luka Gruž, Marina in der Rijeka dubrovačka, Altstadthafen, Lokrum.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.28, S. 157; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.29, S. 9; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.31, S. 159–161. Zahlen, Wind- und Funkangaben: 10 von 11 in der Quelle bestätigt; nicht gefunden: 0,2 bis 0,6 sm. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.28, S. 156–158; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.29, S. 158; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.31, S. 158–161. Zahlen, Wind- und Funkangaben: 10 von 11 in der Quelle bestätigt; nicht gefunden: 0,2 bis 0,6 sm. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
 ## Manuskript
 
