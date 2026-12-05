@@ -1,0 +1,435 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: Orte des Manuskripts; Positionen nur aus dem Quelltext
+# (source: text; Minutenangaben NGA Pub. 132 (2020) ±1 sm, Feuerliste Pub. 113 (2011) ±0,2 sm). Keine Positionen für Inseln, Buchten, Golfe und Meerengen.
+places:
+- id: pl-akra-kafireas
+  name: Akra Kafireas
+  aliases:
+  - Kafireas
+  kind: Kap
+  short: Südostspitze Euböas.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.1667
+    lon: 24.5833
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 16.2, Minutenangabe
+- id: pl-nisis-arapis
+  name: Nisis Arapis
+  kind: Feuer
+  short: Feuer vor Akra Kafireas.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.1583
+    lon: 24.6017
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16424, Lage des Feuers
+- id: pl-akra-ochthonia
+  name: Akra Ochthonia
+  aliases:
+  - Akra Okhthonia
+  - Akra Oktonia
+  kind: Kap
+  short: Großes, auffälliges Vorgebirge, Ostende des Oros Ochthonia.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-petries-und-das-noerdliche-vorfeld
+  position:
+    lat: 38.5333
+    lon: 24.2333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 16.2, Minutenangabe
+- id: pl-ormos-petrion
+  name: Bucht Petries
+  aliases:
+  - Ormos Petrion
+  - Petries
+  kind: Bucht
+  short: Bucht 7,6 sm südsüdwestlich von Akra Ochthonia, Schutz gegen Nordost.
+  sections:
+  - sec-01-02-petries-und-das-noerdliche-vorfeld
+- id: pl-feuer-petries
+  name: Feuer Petries
+  aliases:
+  - Ormos Petrion, entrance, N. side
+  kind: Feuer
+  short: Feuer an der Nordseite der Einfahrt nach Petries.
+  sections:
+  - sec-01-02-petries-und-das-noerdliche-vorfeld
+  position:
+    lat: 38.4083
+    lon: 24.2083
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16428, Lage des Feuers
+- id: pl-nisis-gamila
+  name: Gamila
+  aliases:
+  - Nisis Gamila
+  kind: Inselchen
+  short: Kleines Inselchen am Südwestufer der Bucht Petries.
+  sections:
+  - sec-01-02-petries-und-das-noerdliche-vorfeld
+- id: pl-ormos-kimis
+  name: Bucht von Kymi
+  aliases:
+  - Ormos Kimis
+  kind: Bucht
+  short: Bucht zwischen Akra Ochthonia und Akra Kymi.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-paralia-kymi
+  name: Paralia Kymi
+  aliases:
+  - Kymi
+  - Kimi
+  kind: Hafen
+  short: Hafenort an der Nordwestseite der Bucht von Kymi.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.6167
+    lon: 24.1333
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16436, Lage des Feuers
+- id: pl-akra-kymi
+  name: Akra Kymi
+  aliases:
+  - Akra Kimis
+  kind: Kap
+  short: Nordende der Bucht von Kymi.
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-prasouda-und-die-kuestenfortsetzung
+- id: pl-nisis-prasoudha
+  name: Prasouda
+  aliases:
+  - Nisis Prasoudha
+  kind: Inselchen
+  short: Steiles Inselchen mit Feuer, 4,5 sm östlich von Akra Kymi.
+  sections:
+  - sec-01-02-petries-und-das-noerdliche-vorfeld
+  - sec-02-02-prasouda-und-die-kuestenfortsetzung
+- id: pl-feuer-prasoudha
+  name: Feuer Prasouda
+  kind: Feuer
+  short: Feuer auf dem Gipfel von Prasouda.
+  sections:
+  - sec-02-02-prasouda-und-die-kuestenfortsetzung
+  position:
+    lat: 38.6667
+    lon: 24.25
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16432, Lage des Feuers
+- id: pl-nisis-lithari-euboea
+  name: Lithari (Euböa)
+  aliases:
+  - Nisis Lithari
+  - Nisis Glaros
+  kind: Inselchen
+  short: Unbefeuertes, 24 m hohes Inselchen auf abgesetzter Bank südsüdwestlich von Prasouda.
+  sections:
+  - sec-01-02-petries-und-das-noerdliche-vorfeld
+  - sec-02-02-prasouda-und-die-kuestenfortsetzung
+- id: pl-ormos-mandoudhi
+  name: Bucht von Mandoudi
+  aliases:
+  - Ormos Mandoudhi
+  - Mantoudi
+  kind: Bucht
+  short: Bucht zwischen Akra Yero und einer Spitze 1 sm südöstlich.
+  sections:
+  - sec-02-02-prasouda-und-die-kuestenfortsetzung
+- id: pl-kymassi
+  name: Kymassi
+  aliases:
+  - Mandoudi, loading pier
+  kind: Hafen
+  short: Erzterminal im Südostteil der Bucht von Mandoudi.
+  sections:
+  - sec-02-02-prasouda-und-die-kuestenfortsetzung
+  position:
+    lat: 38.825
+    lon: 23.5267
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16508, Lage des Feuers
+- id: pl-akra-ayios-vasilios
+  name: Akra Agios Vasilios
+  aliases:
+  - Akra Ayios Vasilios
+  kind: Kap
+  short: Steiles Kap auf schmalem Sandhals.
+  sections:
+  - sec-02-02-prasouda-und-die-kuestenfortsetzung
+  position:
+    lat: 38.8833
+    lon: 23.45
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 16.5, Minutenangabe
+- id: pl-levkonisia
+  name: Levkonisia
+  aliases:
+  - Lefkonisia
+  kind: Feuer
+  short: Feuer auf dem nordöstlichen Inselchen der Gruppe Levkonisia.
+  sections:
+  - sec-02-02-prasouda-und-die-kuestenfortsetzung
+  position:
+    lat: 38.95
+    lon: 23.45
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16512, Lage des Feuers
+- id: pl-mirmingonisia
+  name: Mirmingonisia
+  kind: Felsen
+  short: Felsgruppe 0,8 sm vor der Küste.
+  sections:
+  - sec-02-02-prasouda-und-die-kuestenfortsetzung
+- id: pl-akra-artemision
+  name: Akra Artemision
+  aliases:
+  - Akra Artermision
+  kind: Kap
+  short: Nordostspitze Euböas.
+  sections:
+  - sec-02-02-prasouda-und-die-kuestenfortsetzung
+  position:
+    lat: 39.0333
+    lon: 23.3167
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 16.5, Minutenangabe
+- id: pl-pondikonisi
+  name: Feuer Pondikonisi
+  aliases:
+  - Akra Artemision (Feuerliste)
+  kind: Feuer
+  short: Feuer auf der Nordseite von Pondikonisi, 1 sm nordöstlich von Akra Artemision.
+  sections:
+  - sec-02-02-prasouda-und-die-kuestenfortsetzung
+  position:
+    lat: 39.05
+    lon: 23.3367
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16516, Lage des Feuers
+- id: pl-skyros
+  name: Skyros
+  aliases:
+  - Nisos Skiros
+  kind: Insel
+  short: Größte Insel der Nördlichen Sporaden.
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-tris-boukes-und-die-inselgefahren
+- id: pl-skiropoula
+  name: Skyropoula
+  aliases:
+  - Nisis Skiropoula
+  kind: Inselchen
+  short: 188 m hohes Inselchen vor der Westseite von Skyros.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-ormos-kalamitsas
+  name: Bucht Kalamitsa
+  aliases:
+  - Ormos Kalamitsas
+  kind: Bucht
+  short: Große Bucht an der Südwestseite von Skyros.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-akra-latomion
+  name: Akra Valaxa
+  aliases:
+  - Akra Latomio
+  - Akra Latomion
+  kind: Kap
+  short: Befeuertes Südende der Insel Valaxa.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.8
+    lon: 24.4833
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16448, Lage des Feuers
+- id: pl-ormos-aragma
+  name: Bucht Aragma
+  aliases:
+  - Ormos Aragma
+  kind: Bucht
+  short: Einschnitt an der Nordseite der Bucht Kalamitsa.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-linaria
+  name: Linaria
+  aliases:
+  - Ormos Linaria
+  kind: Hafen
+  short: Kleiner Ort mit Kleinfahrzeughafen an der Ostseite der Bucht Linaria.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.8333
+    lon: 24.5333
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16452, Lage des Feuers
+- id: pl-ormos-tris-boukes
+  name: Bucht Tris Boukes
+  aliases:
+  - Ormos Tris Boukes
+  - Treis Boukes
+  kind: Bucht
+  short: Große Bucht an der Südseite von Skyros.
+  sections:
+  - sec-03-02-tris-boukes-und-die-inselgefahren
+- id: pl-akra-marmara
+  name: Akra Marmara
+  aliases:
+  - Marmara Point
+  kind: Kap
+  short: Befeuerte Westspitze der Einfahrt nach Tris Boukes.
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-tris-boukes-und-die-inselgefahren
+  position:
+    lat: 38.76
+    lon: 24.5683
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16447, Lage des Feuers
+- id: pl-nisis-sarakina
+  name: Sarakino
+  aliases:
+  - Nisis Sarakina
+  - Sarakino Island
+  kind: Inselchen
+  short: 131 m hohes Inselchen vor Tris Boukes, Feuer am Nordostende.
+  sections:
+  - sec-03-02-tris-boukes-und-die-inselgefahren
+- id: pl-nisis-plati-skyros
+  name: Plati (Skyros)
+  aliases:
+  - Nisis Plati
+  kind: Inselchen
+  short: 40 m hohes Inselchen vor Tris Boukes.
+  sections:
+  - sec-03-02-tris-boukes-und-die-inselgefahren
+- id: pl-akra-lithari-skyros
+  name: Akra Lithari (Skyros)
+  aliases:
+  - Akra Lithari
+  kind: Kap
+  short: Befeuerte Südostspitze von Skyros.
+  sections:
+  - sec-03-02-tris-boukes-und-die-inselgefahren
+  position:
+    lat: 38.775
+    lon: 24.68
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16444, Lage des Feuers
+- id: pl-akra-pouria
+  name: Akra Pouria
+  kind: Kap
+  short: Niedrige Spitze mit zwei Windmühlen nördlich des Ortes Skyros.
+  sections:
+  - sec-03-02-tris-boukes-und-die-inselgefahren
+  position:
+    lat: 38.9167
+    lon: 24.5833
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 16.8, Minutenangabe
+- id: pl-skyros-chora
+  name: Skyros (Ort)
+  aliases:
+  - Skiros
+  kind: Ort
+  short: Ort an der Nordostseite der Insel.
+  sections:
+  - sec-03-02-tris-boukes-und-die-inselgefahren
+- id: pl-akra-kartsino
+  name: Akra Kartsino
+  kind: Kap
+  short: Felsige Nordspitze von Skyros.
+  sections:
+  - sec-03-02-tris-boukes-und-die-inselgefahren
+  position:
+    lat: 38.9667
+    lon: 24.4833
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 16.8, Minutenangabe
+- id: pl-notio-podhi
+  name: Notio Podi
+  aliases:
+  - Notio Podhi
+  - Podhi, Vrakhonisis Notio
+  kind: Feuer
+  short: Feuer auf dem größten Inselchen der Gruppe nördlich von Akra Kartsino.
+  sections:
+  - sec-03-02-tris-boukes-und-die-inselgefahren
+  position:
+    lat: 39.0
+    lon: 24.4833
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16456, Lage des Feuers
+- id: pl-vorio-podhi
+  name: Vorio Podi
+  aliases:
+  - Vorio Podhi
+  - Nisis Vorio Podhi
+  kind: Feuer
+  short: Feuer auf dem größten Inselchen der Gruppe 1,2 sm nordwestlich von Notio Podi.
+  sections:
+  - sec-03-02-tris-boukes-und-die-inselgefahren
+  position:
+    lat: 39.0167
+    lon: 24.4667
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16460, Lage des Feuers
+- id: pl-sperrgebiet-skyros
+  name: Sperrgebiet Skyros (Mittelpunkt)
+  kind: Sperrgebiet
+  short: Mittelpunkt des Sperrgebiets mit 3 sm Radius nördlich von Skyros.
+  sections:
+  - sec-03-02-tris-boukes-und-die-inselgefahren
+  position:
+    lat: 39.005
+    lon: 24.4867
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 16.6, Zehntelminutenangabe
