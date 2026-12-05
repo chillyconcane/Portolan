@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der kleine Hafen Porto Garibaldi (44°41'N, 12°15'E), 11,4 sm nördlich von Porto Corsini und 8 sm SW des Po-Deltas, liegt an der Mündung des Canale Pallotta zwischen Molen. Er ist 3,6 bis 3,9 m tief und wird vor allem von Fischern, Yachten und kleinen Fahrzeugen genutzt. Das etwa 40 m breite Zufahrtsfahrwasser versandet und führt zwischen Sandbänken hindurch, die die befahrbare Breite auf etwa 25 m einengen. Ankern etwa 2,5 sm vor dem Hafen auf 9 m. Der Hafen hört nach der Vorlage UKW-Kanal 11 und 16 ab (Stand 2011).
+Der kleine Hafen Porto Garibaldi (44°41'N, 12°15'E), 11,4 sm nördlich von Porto Corsini und 8 sm SW des Po-Deltas, liegt an der Mündung des Canale Pallotta zwischen Molen. Er ist 3,6 bis 3,9 m tief und wird vor allem von Fischern, Yachten und kleinen Fahrzeugen genutzt. Das etwa 40 m breite Zufahrtsfahrwasser versandet und führt zwischen Sandbänken hindurch, die die befahrbare Breite auf etwa 25 m einengen. Ankern etwa 2,5 sm vor dem Hafen auf 9 m. Der Hafen hört nach der Vorlage UKW-Kanal 11 und 16 ab (Stand 2011). [@src-nga-pub131-2025, Abschn. 18.29, S. 451–453]
 
 Comacchio liegt 3 sm WNW am Kanal zwischen Salzwiesen, mit zwei auffälligen Glockentürmen und zwei Türmen. Der einzeln stehende Campanile von Pomposa am Po di Volano, 5 sm NW, ist eine gute Landmarke. Leuchtfeuer auf einem 12 m hohen Turm an der Wurzel der Nordmole.
 

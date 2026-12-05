@@ -25,4 +25,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Zwischen San Benedetto del Tronto und Ancona stehen vor der Küste zahlreiche Öl- und Gasplattformen, Bohrköpfe, Leitungen und Anlagen. Vor der Küste liegen außerdem Betonsperren gegen illegale Schleppnetzfischerei und mehrere, teils gefährliche Wracks.
+Zwischen San Benedetto del Tronto und Ancona stehen vor der Küste zahlreiche Öl- und Gasplattformen, Bohrköpfe, Leitungen und Anlagen. Vor der Küste liegen außerdem Betonsperren gegen illegale Schleppnetzfischerei und mehrere, teils gefährliche Wracks. [@src-nga-pub131-2025, Abschn. 18.16, S. 441–442; @src-nga-pub131-2025, Abschn. 18.15, S. 441]

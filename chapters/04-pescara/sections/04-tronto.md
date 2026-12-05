@@ -25,9 +25,9 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Tronto (42°54'N, 13°55'E) mündet 8,7 sm NNW von Giulianova, dicht nördlich eines Dorfs mit einer auffälligen, 41 m hohen Kirche. Eine Abwasserleitung führt 2 sm nach ONO, etwa 0,5 sm ONO der Mündung liegt ein Wrack auf 3 m, 3,7 sm SSO eine Fischzucht mit befeuerter Tonne. Colonnella auf einem 303 m hohen Hügel 2,6 sm SW ist auffällig.
+Der Tronto (42°54'N, 13°55'E) mündet 8,7 sm NNW von Giulianova, dicht nördlich eines Dorfs mit einer auffälligen, 41 m hohen Kirche. Eine Abwasserleitung führt 2 sm nach ONO, etwa 0,5 sm ONO der Mündung liegt ein Wrack auf 3 m, 3,7 sm SSO eine Fischzucht mit befeuerter Tonne. Colonnella auf einem 303 m hohen Hügel 2,6 sm SW ist auffällig. [@src-nga-pub131-2025, Abschn. 18.14, S. 441]
 
-[QUELLE PRÜFEN: Marina Pescara und Liegeplätze im Fluss, Marina Giulianova, Regeln des Meeresschutzgebiets Torre del Cerrano]
+[QUELLE PRÜFEN: Marina Pescara und Liegeplätze im Fluss, Marina Giulianova, Regeln des Meeresschutzgebiets Torre del Cerrano] [@src-nga-pub131-2025, Abschn. 18.12, S. 441]
 
 ### Quellen
 

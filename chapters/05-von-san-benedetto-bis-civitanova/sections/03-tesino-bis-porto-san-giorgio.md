@@ -25,6 +25,6 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-- Der **Tesino** (42°59'N, 13°52'E) mündet 1,5 sm NNW von San Benedetto durch ein breites Tal, unter einer großen Brücke mit fünf Bögen; daneben zwei hohe zylindrische Wasserfilter. Ripatransone, 508 m, 5 sm WNW, trägt drei Türme.
+- Der **Tesino** (42°59'N, 13°52'E) mündet 1,5 sm NNW von San Benedetto durch ein breites Tal, unter einer großen Brücke mit fünf Bögen; daneben zwei hohe zylindrische Wasserfilter. Ripatransone, 508 m, 5 sm WNW, trägt drei Türme. [@src-nga-pub131-2025, Abschn. 18.16, S. 441–442]
 - **Pedaso**, 7,2 sm NNW des Tesino am Südufer des Aso, mit Brücke mit sechs Bögen; Leuchtfeuer auf einem 22 m hohen Turm 0,7 sm südlich am Hang.
 - **Porto San Giorgio**, 6 sm NNW von Pedaso, ein beliebter Badeort mit bunten Villen am Strand, einem Fort, einem viereckigen Turm, Schornsteinen und einem großen blauen Gebäude. 0,5 sm südlich der Stadt liegt ein kleiner Hafen für Yachten und Fischer. Fermo auf einem 319 m hohen Hügel 3,5 sm landeinwärts ragt über die Umgebung.

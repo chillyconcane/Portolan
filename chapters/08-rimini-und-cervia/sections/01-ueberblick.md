@@ -25,4 +25,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Zwischen Pesaro und Porto Corsini stehen bis 15 sm vor der Küste zahlreiche Öl- und Gasplattformen mit Leitungen. Zwischen Pesaro, Cattolica und Rimini liegen außerdem mehrere mit befeuerten Tonnen bezeichnete Sperrgebiete bis 4 sm vor der Küste.
+Zwischen Pesaro und Porto Corsini stehen bis 15 sm vor der Küste zahlreiche Öl- und Gasplattformen mit Leitungen. Zwischen Pesaro, Cattolica und Rimini liegen außerdem mehrere mit befeuerten Tonnen bezeichnete Sperrgebiete bis 4 sm vor der Küste. [@src-nga-pub131-2025, Abschn. 18.25, S. 447]

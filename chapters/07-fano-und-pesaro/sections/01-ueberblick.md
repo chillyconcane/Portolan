@@ -25,4 +25,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Zwischen Ancona und Pesaro stehen bis 35 sm vor der Küste zahlreiche Öl- und Gasplattformen, Bohrköpfe, Leitungen und Anlagen.
+Zwischen Ancona und Pesaro stehen bis 35 sm vor der Küste zahlreiche Öl- und Gasplattformen, Bohrköpfe, Leitungen und Anlagen. [@src-nga-pub131-2025, Abschn. 18.22, S. 446]

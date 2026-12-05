@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die Isole Tremiti (42°07'N, 15°30'E) sind eine Gruppe aus vier Inseln: San Domino, San Nicola, Caprara und Il Cretaccio. Alle sind im Vergleich zum Festland niedrig.
+Die Isole Tremiti (42°07'N, 15°30'E) sind eine Gruppe aus vier Inseln: San Domino, San Nicola, Caprara und Il Cretaccio. Alle sind im Vergleich zum Festland niedrig. [@src-nga-pub131-2025, Abschn. 18.3, S. 436–437]
 
 - **San Domino**, die größte und südlichste, ist am fruchtbarsten und bebaut, mit felsigen, zerrissenen Küsten und mehreren Grotten. Das Ostende bildet eine kurze gelbliche Halbinsel mit Strand, die Westspitze Punta Secca eine flache, schwärzliche, schmale Halbinsel. Am Südende steht ein 116 m hoher Hügel, an der Südwestspitze ein Leuchtfeuer auf einem 16 m hohen Turm.
 - **San Nicola** ist mit dem Ostende von San Domino durch ein Riff unter 5 m verbunden. Am Südwestende liegt das Dorf Tremiti mit Kirche und Signalstation und einem kleinen Bootshafen; nahe dem Nordende ein Leuchtfeuer. Etwa 250 m nördlich der Südwestspitze liegt ein gefährliches Unterwasserhindernis mit einer Tonne.
