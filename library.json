@@ -736,6 +736,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-05T04:33:07Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
@@ -766,6 +773,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-05T04:33:13Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
@@ -796,6 +810,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-05T04:33:20Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
@@ -826,6 +847,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-05T04:33:26Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
@@ -856,6 +884,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-05T04:33:33Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
@@ -886,6 +921,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-05T04:33:39Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
@@ -916,6 +958,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-05T04:33:46Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
@@ -946,6 +995,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-05T04:33:52Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
@@ -976,6 +1032,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-05T04:33:58Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
@@ -4322,7 +4385,7 @@
       "title": "Adria",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für die Adria in dreizehn Revierbänden, von den Reviergrundlagen Ost und West bis Albanien und zum Golf von Venedig. Löst die frühere Serie XX-Adria (buch/adria und buch/italiens-ostkueste, nicht öffentlich) ab.",
+      "description": "Revierführer für die Adria in dreizehn Revierbänden, von den Reviergrundlagen Ost und West bis Albanien und zum Golf von Venedig. Löst die frühere Serie XX-Adria ab; die Originalbände sind unter den Tags archiv/adria und archiv/italiens-ostkueste gesichert.",
       "volumes": [
         "buch/test-adria-ost-reviergrundlagen",
         "buch/test-golf-von-triest-slowenien-und-westistrien",
@@ -4344,7 +4407,7 @@
       "title": "Ägypten und Levante – Revierbände",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Ägypten und Levante. Originalband buch/aegypten-und-levante bleibt unverändert.",
+      "description": "Zusätzliche Revierbände aus den Kapiteln von Ägypten und Levante.",
       "volumes": [
         "buch/revier-aegypten-und-levante-grundlagen",
         "buch/revier-aegypten-und-levante-aegyptens-nordkueste-sollum-bis-alexandria",
@@ -4359,7 +4422,7 @@
       "title": "Balearen",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Balearen. Originalband buch/balearen bleibt unverändert.",
+      "description": "Zusätzliche Revierbände aus den Kapiteln von Balearen.",
       "volumes": [
         "buch/revier-balearen-grundlagen",
         "buch/revier-balearen-formentera",
@@ -4375,7 +4438,7 @@
       "title": "Costa del Sol",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Costa del Sol. Originalband buch/costa-del-sol bleibt unverändert.",
+      "description": "Zusätzliche Revierbände aus den Kapiteln von Costa del Sol.",
       "volumes": [
         "buch/revier-costa-del-sol-grundlagen",
         "buch/revier-costa-del-sol-strasse-von-gibraltar-nordseite",
@@ -4389,7 +4452,7 @@
       "title": "Côte d'Azur",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Côte d'Azur. Originalband buch/cote-d-azur bleibt unverändert.",
+      "description": "Zusätzliche Revierbände aus den Kapiteln von Côte d'Azur.",
       "volumes": [
         "buch/revier-cote-d-azur-grundlagen",
         "buch/revier-cote-d-azur-toulon-und-die-iles-dhyeres",
@@ -4403,7 +4466,7 @@
       "title": "Ionisches Meer",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Ionisches Meer. Originalband buch/ionisches-meer bleibt unverändert.",
+      "description": "Zusätzliche Revierbände aus den Kapiteln von Ionisches Meer.",
       "volumes": [
         "buch/revier-ionisches-meer-grundlagen",
         "buch/revier-ionisches-meer-korfu-und-die-kueste-von-epirus",
@@ -4421,7 +4484,7 @@
       "title": "Korsika",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Korsika. Originalband buch/korsika bleibt unverändert.",
+      "description": "Zusätzliche Revierbände aus den Kapiteln von Korsika.",
       "volumes": [
         "buch/revier-korsika-grundlagen",
         "buch/revier-korsika-cap-corse-und-bastia",
@@ -4436,7 +4499,7 @@
       "title": "Ligurien und Toskana",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Ligurien und Toskana. Originalband buch/ligurien-und-toskana bleibt unverändert.",
+      "description": "Zusätzliche Revierbände aus den Kapiteln von Ligurien und Toskana.",
       "volumes": [
         "buch/revier-ligurien-und-toskana-grundlagen",
         "buch/revier-ligurien-und-toskana-riviera-di-ponente-ventimiglia-bis-savona",
@@ -4453,7 +4516,7 @@
       "title": "Lykien und Zypern",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Lykien und Zypern. Originalband buch/lykien-und-zypern bleibt unverändert.",
+      "description": "Zusätzliche Revierbände aus den Kapiteln von Lykien und Zypern.",
       "volumes": [
         "buch/revier-lykien-und-zypern-grundlagen"
       ]
@@ -4463,7 +4526,7 @@
       "title": "Marokko und Algerien",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Marokko und Algerien. Originalband buch/marokko-und-algerien bleibt unverändert.",
+      "description": "Zusätzliche Revierbände aus den Kapiteln von Marokko und Algerien.",
       "volumes": [
         "buch/revier-marokko-und-algerien-grundlagen",
         "buch/revier-marokko-und-algerien-strasse-von-gibraltar-suedseite",
@@ -4478,7 +4541,7 @@
       "title": "Nordägäis",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Nordägäis. Originalband buch/nordaegaeis bleibt unverändert.",
+      "description": "Zusätzliche Revierbände aus den Kapiteln von Nordägäis.",
       "volumes": [
         "buch/revier-nordaegaeis-grundlagen",
         "buch/revier-nordaegaeis-ostkueste-euboeas-und-skyros",
@@ -4498,7 +4561,7 @@
       "title": "Provence und Golfe du Lion",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Provence und Golfe du Lion. Originalband buch/provence-und-golfe-du-lion bleibt unverändert.",
+      "description": "Zusätzliche Revierbände aus den Kapiteln von Provence und Golfe du Lion.",
       "volumes": [
         "buch/revier-provence-und-golfe-du-lion-grundlagen",
         "buch/revier-provence-und-golfe-du-lion-cote-vermeille-und-roussillon",
@@ -4513,7 +4576,7 @@
       "title": "Rund um Athen",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Rund um Athen. Originalband buch/rund-um-athen bleibt unverändert.",
+      "description": "Zusätzliche Revierbände aus den Kapiteln von Rund um Athen.",
       "volumes": [
         "buch/revier-rund-um-athen-grundlagen",
         "buch/revier-rund-um-athen-lakonien-kythira-und-monemvasia",
@@ -4529,7 +4592,7 @@
       "title": "Sardinien",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Sardinien. Originalband buch/sardinien bleibt unverändert.",
+      "description": "Zusätzliche Revierbände aus den Kapiteln von Sardinien.",
       "volumes": [
         "buch/revier-sardinien-grundlagen",
         "buch/revier-sardinien-strasse-von-bonifacio-und-la-maddalena",
@@ -4546,7 +4609,7 @@
       "title": "Sizilien und Malta",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Sizilien und Malta. Originalband buch/sizilien-und-malta bleibt unverändert.",
+      "description": "Zusätzliche Revierbände aus den Kapiteln von Sizilien und Malta.",
       "volumes": [
         "buch/revier-sizilien-und-malta-grundlagen",
         "buch/revier-sizilien-und-malta-strasse-von-messina-und-nordostkueste",
@@ -4564,7 +4627,7 @@
       "title": "Spaniens Ostküste",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Spaniens Ostküste. Originalband buch/spaniens-ostkueste bleibt unverändert.",
+      "description": "Zusätzliche Revierbände aus den Kapiteln von Spaniens Ostküste.",
       "volumes": [
         "buch/revier-spaniens-ostkueste-grundlagen",
         "buch/revier-spaniens-ostkueste-cabo-de-palos-bis-alicante",
@@ -4580,7 +4643,7 @@
       "title": "Südägäis",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Südägäis. Originalband buch/suedaegaeis bleibt unverändert.",
+      "description": "Zusätzliche Revierbände aus den Kapiteln von Südägäis.",
       "volumes": [
         "buch/revier-suedaegaeis-grundlagen",
         "buch/revier-suedaegaeis-westkykladen",
@@ -4600,7 +4663,7 @@
       "title": "Türkische Ägäis",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Türkische Ägäis. Originalband buch/tuerkische-aegaeis bleibt unverändert.",
+      "description": "Zusätzliche Revierbände aus den Kapiteln von Türkische Ägäis.",
       "volumes": [
         "buch/revier-tuerkische-aegaeis-grundlagen"
       ]
@@ -4610,7 +4673,7 @@
       "title": "Tunesien und Libyen",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Tunesien und Libyen. Originalband buch/tunesien-und-libyen bleibt unverändert.",
+      "description": "Zusätzliche Revierbände aus den Kapiteln von Tunesien und Libyen.",
       "volumes": [
         "buch/revier-tunesien-und-libyen-grundlagen",
         "buch/revier-tunesien-und-libyen-tunesische-nordkueste",
@@ -4626,7 +4689,7 @@
       "title": "Tyrrhenisches Meer",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Tyrrhenisches Meer. Originalband buch/tyrrhenisches-meer bleibt unverändert.",
+      "description": "Zusätzliche Revierbände aus den Kapiteln von Tyrrhenisches Meer.",
       "volumes": [
         "buch/revier-tyrrhenisches-meer-grundlagen",
         "buch/revier-tyrrhenisches-meer-latium-civitavecchia-bis-anzio",
