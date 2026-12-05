@@ -675,7 +675,7 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": false,
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -1132,7 +1132,7 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": false,
-      "pending": 1,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -1589,7 +1589,7 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": false,
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -3530,7 +3530,14 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": false,
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-04T22:45:52Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -4580,7 +4587,7 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": false,
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
