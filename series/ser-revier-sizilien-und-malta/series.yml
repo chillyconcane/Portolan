@@ -1,8 +1,7 @@
 id: ser-revier-sizilien-und-malta
 title: Sizilien und Malta
 kind: standalone
-description: Zusätzliche Revierbände aus den Kapiteln von Sizilien und Malta. Originalband
-  buch/sizilien-und-malta bleibt unverändert.
+description: Zusätzliche Revierbände aus den Kapiteln von Sizilien und Malta.
 volumes:
 - buch/revier-sizilien-und-malta-grundlagen
 - buch/revier-sizilien-und-malta-strasse-von-messina-und-nordostkueste

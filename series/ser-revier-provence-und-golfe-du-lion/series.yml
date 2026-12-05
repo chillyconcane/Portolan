@@ -2,7 +2,6 @@ id: ser-revier-provence-und-golfe-du-lion
 title: Provence und Golfe du Lion
 kind: standalone
 description: Zusätzliche Revierbände aus den Kapiteln von Provence und Golfe du Lion.
-  Originalband buch/provence-und-golfe-du-lion bleibt unverändert.
 volumes:
 - buch/revier-provence-und-golfe-du-lion-grundlagen
 - buch/revier-provence-und-golfe-du-lion-cote-vermeille-und-roussillon

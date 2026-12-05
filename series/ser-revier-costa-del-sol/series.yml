@@ -1,8 +1,7 @@
 id: ser-revier-costa-del-sol
 title: Costa del Sol
 kind: standalone
-description: Zusätzliche Revierbände aus den Kapiteln von Costa del Sol. Originalband
-  buch/costa-del-sol bleibt unverändert.
+description: Zusätzliche Revierbände aus den Kapiteln von Costa del Sol.
 volumes:
 - buch/revier-costa-del-sol-grundlagen
 - buch/revier-costa-del-sol-strasse-von-gibraltar-nordseite

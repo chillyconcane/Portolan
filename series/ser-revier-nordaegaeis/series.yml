@@ -1,8 +1,7 @@
 id: ser-revier-nordaegaeis
 title: Nordägäis
 kind: standalone
-description: Zusätzliche Revierbände aus den Kapiteln von Nordägäis. Originalband
-  buch/nordaegaeis bleibt unverändert.
+description: Zusätzliche Revierbände aus den Kapiteln von Nordägäis.
 volumes:
 - buch/revier-nordaegaeis-grundlagen
 - buch/revier-nordaegaeis-ostkueste-euboeas-und-skyros

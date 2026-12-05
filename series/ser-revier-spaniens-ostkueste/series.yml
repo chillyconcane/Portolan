@@ -1,8 +1,7 @@
 id: ser-revier-spaniens-ostkueste
 title: Spaniens Ostküste
 kind: standalone
-description: Zusätzliche Revierbände aus den Kapiteln von Spaniens Ostküste. Originalband
-  buch/spaniens-ostkueste bleibt unverändert.
+description: Zusätzliche Revierbände aus den Kapiteln von Spaniens Ostküste.
 volumes:
 - buch/revier-spaniens-ostkueste-grundlagen
 - buch/revier-spaniens-ostkueste-cabo-de-palos-bis-alicante

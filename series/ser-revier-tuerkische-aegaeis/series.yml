@@ -1,7 +1,6 @@
 id: ser-revier-tuerkische-aegaeis
 title: Türkische Ägäis
 kind: standalone
-description: Zusätzliche Revierbände aus den Kapiteln von Türkische Ägäis. Originalband
-  buch/tuerkische-aegaeis bleibt unverändert.
+description: Zusätzliche Revierbände aus den Kapiteln von Türkische Ägäis.
 volumes:
 - buch/revier-tuerkische-aegaeis-grundlagen
