@@ -27,4 +27,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die Mündungen von Seman (Gryka e Semanit) und Shkumbin (Gryka e Shkumbinit) liegen 9 sm N bzw. 13,5 sm NNE von Kep i Semanit. Etwa 2 sm westlich der Semanmündung soll ein Wrack auf 8,5 m liegen.
+Die Mündungen von Seman (Gryka e Semanit) und Shkumbin (Gryka e Shkumbinit) liegen 9 sm N bzw. 13,5 sm NNE von Kep i Semanit. Etwa 2 sm westlich der Semanmündung soll ein Wrack auf 8,5 m liegen. [@src-nga-pub132-2020-stand2024, Abschn. 9.7, S. 149]

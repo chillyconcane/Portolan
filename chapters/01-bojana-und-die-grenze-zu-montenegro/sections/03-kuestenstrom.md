@@ -29,7 +29,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 An dieser Küste setzt der Strom allgemein nach NW mit 0,5 bis 2 kn. Bei Südostwind, manchmal auch bei Flaute, setzt er oft mit etwa 0,7 kn auf das Land zu.
 
-[QUELLE PRÜFEN: Grenzübergang auf See zwischen Montenegro und Albanien, Velipojë, Befahrbarkeit der Bojana für Sportboote]
+[QUELLE PRÜFEN: Grenzübergang auf See zwischen Montenegro und Albanien, Velipojë, Befahrbarkeit der Bojana für Sportboote] [@src-nga-pub132-2020-stand2024, Abschn. 9.12, S. 151–152]
 
 ### Quellen
 

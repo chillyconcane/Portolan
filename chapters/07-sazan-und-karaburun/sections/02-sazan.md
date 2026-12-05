@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Sazan (Ishulli i Sazanit, 40°30'N, 19°17'E) liegt 2,5 sm NNW von Kep i Karlovecit und ist 331 m hoch. Zwei fast gleich hohe Gipfel, durch eine Senke getrennt, lassen die Insel von weitem wie zwei Inseln erscheinen. Die Westseite besteht aus senkrechten Klippen bis 91 m mit Spalten und Höhlen. Die Ostseite ist weniger zerklüftet, aber außer bei Porto San Nicolo im Nordosten meist unzugänglich. Auf dem Gipfel steht eine Signalstation, im Nordwesten ein Leuchtfeuer auf einem auffälligen 12 m hohen Turm.
+Sazan (Ishulli i Sazanit, 40°30'N, 19°17'E) liegt 2,5 sm NNW von Kep i Karlovecit und ist 331 m hoch. Zwei fast gleich hohe Gipfel, durch eine Senke getrennt, lassen die Insel von weitem wie zwei Inseln erscheinen. Die Westseite besteht aus senkrechten Klippen bis 91 m mit Spalten und Höhlen. Die Ostseite ist weniger zerklüftet, aber außer bei Porto San Nicolo im Nordosten meist unzugänglich. Auf dem Gipfel steht eine Signalstation, im Nordwesten ein Leuchtfeuer auf einem auffälligen 12 m hohen Turm. [@src-nga-pub132-2020-stand2024, Abschn. 9.3, S. 148; @src-nga-pub132-2020-stand2024, Abschn. 9.2, S. 147–148; @src-nga-pub132-2020-stand2024, Abschn. 9.5, S. 148]
 
 Porto San Nicolo, ein kleiner Hafen am Ende einer Bucht an der Nordostseite, ist durch Wellenbrecher geschützt; die Einfahrt ist 90 m breit und 4,5 m tief, die 209 m Kai haben 1,8 bis 5 m.
 

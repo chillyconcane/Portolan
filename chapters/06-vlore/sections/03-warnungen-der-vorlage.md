@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-- Die Zufahrten zum Gjiri i Vlorës gelten wegen Minen als unsicher. Nur bei Tag und genau auf dem empfohlenen Weg einlaufen (siehe 1.8).
+- Die Zufahrten zum Gjiri i Vlorës gelten wegen Minen als unsicher. Nur bei Tag und genau auf dem empfohlenen Weg einlaufen (siehe 1.8). [@src-nga-pub132-2020-stand2024, Abschn. 9.5, S. 148]
 - Entlang der Südwestküste der Bucht reicht ein Sperrgebiet bis 1 sm hinaus.
 - Im Gjiri i Dukatit, dem Südteil der Bucht, ist Ankern verboten.
 

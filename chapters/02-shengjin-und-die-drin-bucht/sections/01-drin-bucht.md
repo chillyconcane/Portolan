@@ -27,6 +27,6 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die Drin-Bucht (Pellg i Drinit, 41°43'N, 19°29'E) ist ein weiter Golf zwischen Kep i Rodonit und Rt Mendre, 25 sm NW. Ihre Ost- und Nordufer sind flach und aus den Deltas mehrerer Flüsse gebildet; hinter dem Nordostufer ziehen Berge fast parallel zur Küste. Den Flussdeltas nicht dicht nähern, die Tiefen ändern sich häufig.
+Die Drin-Bucht (Pellg i Drinit, 41°43'N, 19°29'E) ist ein weiter Golf zwischen Kep i Rodonit und Rt Mendre, 25 sm NW. Ihre Ost- und Nordufer sind flach und aus den Deltas mehrerer Flüsse gebildet; hinter dem Nordostufer ziehen Berge fast parallel zur Küste. Den Flussdeltas nicht dicht nähern, die Tiefen ändern sich häufig. [@src-nga-pub132-2020-stand2024, Abschn. 9.10, S. 150–151; @src-nga-pub132-2020-stand2024, Abschn. 9.6, S. 149; @src-nga-pub132-2020-stand2024, Abschn. 9.1, S. 147]
 
 Im Südostteil der Bucht ankert man etwa 1 sm vor dem Ufer auf 11 bis 22 m, Schlick, geschützt gegen SW-, aber offen gegen NW-Wind. Im Winter ist die Bora an der Nordwestküste der Bucht heftig und häufig; sie wechselt mit dem Scirocco ab, der im Herbst häufiger ist als im Winter (siehe 1.2 und 1.3).

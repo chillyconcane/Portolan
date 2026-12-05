@@ -27,4 +27,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Gji i Lalzit ist der Nordostteil der Bucht zwischen Kep i Palit und Kep i Rodonit, 11 sm NNE. Etwa 1 sm vor dem Ufer gibt es vorübergehenden Ankergrund auf 11 m, Schlick. Vorsicht: Die Tiefen in Ufernähe und in der Bucht ändern sich häufig.
+Der Gji i Lalzit ist der Nordostteil der Bucht zwischen Kep i Palit und Kep i Rodonit, 11 sm NNE. Etwa 1 sm vor dem Ufer gibt es vorübergehenden Ankergrund auf 11 m, Schlick. Vorsicht: Die Tiefen in Ufernähe und in der Bucht ändern sich häufig. [@src-nga-pub132-2020-stand2024, Abschn. 9.10, S. 150–151]
