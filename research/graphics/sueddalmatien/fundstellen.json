@@ -1,0 +1,16 @@
+[
+  {
+    "file": "research/graphics/sueddalmatien/FOTO-dubrovnik-old-city-from-se-sec-07-01-ueberblick-pub132-pdf157.jpeg",
+    "kind": "FOTO",
+    "caption_original": "Dubrovnik (Old City) from SE",
+    "source": "NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024)",
+    "pdf_page": 157,
+    "printed_page": 157,
+    "book": "buch/test-sueddalmatien",
+    "section_id": "sec-07-01-ueberblick",
+    "sha256": "aaa1848612166d5c60e9be2d33717d4ab5246066c65b581f830d7be061dafa31",
+    "check": "byte-gleich mit dem Bildobjekt der PDF (xref 640)",
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+  }
+]

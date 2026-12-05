@@ -1,0 +1,162 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen;
+# Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm). Keine Positionen für Inseln, Kanäle, Buchten und Regionen.
+places:
+- id: pl-otocic-proizd
+  name: Otočić Proizd
+  kind: Inselchen
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 42.98333
+    lon: 16.61667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.10, S. 165, PDF-S. 163: 42°59''N, 16°37''E; Quellenabgleich 05.12.2026'
+- id: pl-otocic-plocica
+  name: Otočić Pločica
+  kind: Inselchen
+  sections:
+  - sec-01-03-korculanski-kanal
+  position:
+    lat: 43.03333
+    lon: 16.81667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.17, S. 166, PDF-S. 164: 43°02''N, 16°49''E; Quellenabgleich 05.12.2026'
+- id: pl-neretvanski-kanal
+  name: Neretvanski kanal
+  kind: Kanal
+  sections:
+  - sec-01-03-korculanski-kanal
+  - sec-03-01-neretvanski-kanal
+  - sec-04-01-malo-more-und-kanal-malog-stona
+- id: pl-kolocepski-kanal
+  name: Koločepski kanal
+  kind: Kanal
+  sections:
+  - sec-02-01-ueberblick
+  - sec-04-03-stonski-kanal-und-ston
+  - sec-07-01-ueberblick
+  - sec-07-06-kolocepski-kanal
+- id: pl-mljetski-kanal
+  name: Mljetski kanal
+  kind: Kanal
+  sections:
+  - sec-02-03-suedwestkueste-am-mljetski-kanal
+  - sec-05-04-lastovski-kanal
+  - sec-06-02-mljetski-kanal
+- id: pl-otocic-lirica
+  name: Otočić Lirica
+  kind: Inselchen
+  sections:
+  - sec-02-03-suedwestkueste-am-mljetski-kanal
+  position:
+    lat: 42.88333
+    lon: 17.43333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.6, S. 164, PDF-S. 162: 42°53''N, 17°26''E; Quellenabgleich 05.12.2026'
+- id: pl-kanal-malog-stona
+  name: Kanal Malog Stona
+  kind: Kanal
+  sections:
+  - sec-04-01-malo-more-und-kanal-malog-stona
+- id: pl-rt-nedjelja
+  name: Rt Nedjelja
+  kind: Kap
+  sections:
+  - sec-04-01-malo-more-und-kanal-malog-stona
+  - sec-04-02-neum
+  position:
+    lat: 42.88333
+    lon: 17.65
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.19, S. 169, PDF-S. 167: 42°53''N, 17°39''E; Quellenabgleich 05.12.2026'
+- id: pl-stonski-kanal
+  name: Stonski kanal
+  kind: Kanal
+  sections:
+  - sec-04-03-stonski-kanal-und-ston
+- id: pl-rt-struga
+  name: Rt Struga
+  kind: Kap
+  sections:
+  - sec-05-02-skrivena-luka-und-velji-lago
+  position:
+    lat: 42.71667
+    lon: 16.9
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.7, S. 165, PDF-S. 163: 42°43''N, 16°54''E; Quellenabgleich 05.12.2026'
+- id: pl-otocic-glavat
+  name: Otočić Glavat
+  kind: Inselchen
+  sections:
+  - sec-05-03-gefahren-um-lastovo
+  position:
+    lat: 42.76667
+    lon: 17.15
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.8, S. 165, PDF-S. 163: 42°46''N, 17°09''E; Quellenabgleich 05.12.2026'
+- id: pl-otocic-tajan-velji
+  name: Otočić Tajan Velji
+  kind: Inselchen
+  sections:
+  - sec-05-03-gefahren-um-lastovo
+  position:
+    lat: 42.81667
+    lon: 16.98333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.8, S. 165, PDF-S. 163: 42°49''N, 16°59''E; Quellenabgleich 05.12.2026'
+- id: pl-otocic-bijelac
+  name: Otočić Bijelac
+  kind: Inselchen
+  sections:
+  - sec-05-03-gefahren-um-lastovo
+  position:
+    lat: 42.76667
+    lon: 16.75
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.8, S. 165, PDF-S. 163: 42°46''N, 16°45''E; Quellenabgleich 05.12.2026'
+- id: pl-hrid-pod-mrcaru
+  name: Hrid Pod Mrčaru
+  kind: Felsen
+  sections:
+  - sec-05-03-gefahren-um-lastovo
+  position:
+    lat: 42.78333
+    lon: 16.78333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.8, S. 165, PDF-S. 163: 42°47''N, 16°47''E; Quellenabgleich 05.12.2026'
+- id: pl-lastovski-kanal
+  name: Lastovski kanal
+  kind: Kanal
+  sections:
+  - sec-01-01-ueberblick
+  - sec-05-04-lastovski-kanal
+- id: pl-luka-slano
+  name: Luka Slano
+  kind: Hafen
+  sections:
+  - sec-07-06-kolocepski-kanal
+  position:
+    lat: 42.78333
+    lon: 17.88333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.4, S. 164, PDF-S. 162: 42°47''N, 17°53''E; Quellenabgleich 05.12.2026'

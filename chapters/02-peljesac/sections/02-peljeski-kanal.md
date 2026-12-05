@@ -23,6 +23,8 @@ Pelješki kanal mit Strömung, Orebić, Trpanj, Pelješac-Brücke.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.11, S. 165–166; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.10, S. 165. Zahlen, Wind- und Funkangaben: 8 von 9 in der Quelle bestätigt; nicht gefunden: 500 BRZ. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Der Pelješki kanal (42°58'N, 17°10'E) zwischen Korčula und dem Westende von Pelješac ist an der engsten Stelle gut 0,5 sm breit und auf dem Weg der Großschifffahrt 18 bis 55 m tief.

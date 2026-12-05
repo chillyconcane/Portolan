@@ -23,6 +23,8 @@ Korčula-Stadt, Vela Luka, Lumbarda, Korčulanski kanal.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.10, S. 165. Zahlen, Wind- und Funkangaben: 5 von 5 in der Quelle bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 Der große Zaliv Vela Luka öffnet sich zwischen Rt Vela Luka und Proizd und bietet großen Schiffen guten Ankergrund. Die Ufer sind stark gegliedert und von vielen Inselchen gesäumt. Am Ende liegt die kleine Stadt Vela Luka mit einem kleinen Hafen von 2 bis 4,8 m Tiefe für kleine Fahrzeuge und Fähren.

@@ -23,6 +23,8 @@ Ubli, Lastovo, Skrivena Luka, Naturpark, Glavat, Sušac.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.8, S. 165. Zahlen, Wind- und Funkangaben: 6 von 6 in der Quelle bestätigt. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 - **Otočić Glavat** (42°46'N, 17°09'E), 9 sm östlich des Ostendes von Lastovo, ist die äußerste Gefahr im Osten, kahl und 20 m hoch, mit Leuchtfeuer. Zwischen Lastovo und Glavat ist wegen vieler Unterwasserfelsen und starker Ströme große Vorsicht und Ortskenntnis nötig.
