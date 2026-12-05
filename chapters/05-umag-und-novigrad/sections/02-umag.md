@@ -2,11 +2,11 @@
 id: sec-05-02-umag
 number: '5.2'
 title: Umag
-status: fact_check
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.2 Umag

@@ -2,11 +2,11 @@
 id: sec-05-04-novigrad
 number: '5.4'
 title: Novigrad
-status: fact_check
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.4 Novigrad
