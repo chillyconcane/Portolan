@@ -23,7 +23,7 @@ Mali Lošinj, Veli Lošinj, Lošinjski kanal, Unije und Susak, Ankerplätze.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.40, S. 189; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.35, S. 11; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.28, S. 11. Zahlen, Wind- und Funkangaben: 1 von 3 in der Quelle bestätigt; nur in anderem Quellabschnitt: 5 sm, 19 m. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.40, S. 189–190; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.35, S. 188; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.28, S. 186. Zahlen, Wind- und Funkangaben: 1 von 3 in der Quelle bestätigt; nur in anderem Quellabschnitt: 5 sm, 19 m. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
 ## Manuskript
 

@@ -23,7 +23,7 @@ Rt Marlera bis Plomin, Kanal Vela Vrata, Rabac und die Buchten der Ostküste.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.38, S. 189; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.45, S. 191; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.44, S. 191. Zahlen, Wind- und Funkangaben: 8 von 13 in der Quelle bestätigt; nicht gefunden: 8 bis 12 m, S (Windrichtung); nur in anderem Quellabschnitt: 1 sm; 2 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.38, S. 188–189; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.45, S. 191–192; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.44, S. 191. Zahlen, Wind- und Funkangaben: 8 von 13 in der Quelle bestätigt; nicht gefunden: 8 bis 12 m, S (Windrichtung); nur in anderem Quellabschnitt: 1 sm; 2 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
 ## Manuskript
 

@@ -23,7 +23,7 @@ Opatija-Riviera, Rijeka als Handelshafen, Marinas, Ölterminal Omišalj und Indu
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.39, S. 189; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.15, S. 183; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.40, S. 189. Zahlen, Wind- und Funkangaben: 4 von 6 in der Quelle bestätigt; nur in anderem Quellabschnitt: 0,5 kn, 4 kn. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.39, S. 189; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.15, S. 183; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.40, S. 189–190. Zahlen, Wind- und Funkangaben: 4 von 6 in der Quelle bestätigt; nur in anderem Quellabschnitt: 0,5 kn, 4 kn. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
 ## Manuskript
 
