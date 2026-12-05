@@ -25,6 +25,6 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Torre Calderino (41°14'N, 16°33'E), 2 sm WNW von Molfetta, ist auffällig. Bisceglie (41°15'N, 16°31'E) liegt um eine kleine Bucht mit kleinem, von Wellenbrechern geschütztem Hafen, vor allem für Fischer, im Sommer auch für viele Yachten. Die große weißliche Kuppel der Kathedrale ist auffällig. Ortskundige kleine Fahrzeuge ankern vor der Bucht. Ein Wrack mit Sperrkreis von 0,5 sm liegt bei 41°17,9'N, 16°29,9'E.
+Torre Calderino (41°14'N, 16°33'E), 2 sm WNW von Molfetta, ist auffällig. Bisceglie (41°15'N, 16°31'E) liegt um eine kleine Bucht mit kleinem, von Wellenbrechern geschütztem Hafen, vor allem für Fischer, im Sommer auch für viele Yachten. Die große weißliche Kuppel der Kathedrale ist auffällig. Ortskundige kleine Fahrzeuge ankern vor der Bucht. Ein Wrack mit Sperrkreis von 0,5 sm liegt bei 41°17,9'N, 16°29,9'E. [@src-nga-pub131-2025, Abschn. 17.15, S. 431–432]
 
 Zwischen Bisceglie und Trani, 4,5 sm WNW, fällt felsiges, zerrissenes Gelände steil zu einem schmalen Sandstrand ab. Capo Punta Colonna, 1 sm OSO von Trani, trägt ein großes weißliches Kloster.

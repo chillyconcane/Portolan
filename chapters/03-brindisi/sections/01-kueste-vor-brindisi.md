@@ -25,6 +25,6 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Torre Specchiolla (40°30'N, 18°07'E) steht 11,5 sm NW von Punta San Cataldo; nördlich davon ist die Küste flach und meist felsig, mit wenigen Häusern, aber vielen Türmen. Der spitze Kirchturm von Squinzano, 5 sm landeinwärts und 5,5 sm SW von Torre Specchiolla, ist von See aus sehr auffällig. Torre Mattarella, rot und rechteckig, steht 5,5 sm NW von Torre Specchiolla.
+Torre Specchiolla (40°30'N, 18°07'E) steht 11,5 sm NW von Punta San Cataldo; nördlich davon ist die Küste flach und meist felsig, mit wenigen Häusern, aber vielen Türmen. Der spitze Kirchturm von Squinzano, 5 sm landeinwärts und 5,5 sm SW von Torre Specchiolla, ist von See aus sehr auffällig. Torre Mattarella, rot und rechteckig, steht 5,5 sm NW von Torre Specchiolla. [@src-nga-pub131-2025, Abschn. 17.7, S. 421–422]
 
-Zwischen Torre San Gennaro (40°32,4'N, 18°04,0'E) und Torre Guaceto, 6,5 sm WNW von Punta Penne, ist nach der Vorlage allen Fahrzeugen, die Brindisi nicht anlaufen oder verlassen, die Fahrt in einem 6 sm breiten Küstenstreifen verboten (Stand 2011).
+Zwischen Torre San Gennaro (40°32,4'N, 18°04,0'E) und Torre Guaceto, 6,5 sm WNW von Punta Penne, ist nach der Vorlage allen Fahrzeugen, die Brindisi nicht anlaufen oder verlassen, die Fahrt in einem 6 sm breiten Küstenstreifen verboten (Stand 2011). [@src-nga-pub131-2025, Abschn. 17.6, S. 421]

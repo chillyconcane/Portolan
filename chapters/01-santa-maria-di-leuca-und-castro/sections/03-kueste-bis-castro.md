@@ -28,7 +28,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 Zwischen Capo Santa Maria di Leuca und Capo d'Otranto besteht die Küste aus einer bebauten, felsigen Hochfläche.
 
 - **Porto di Tricase** (39°56'N, 18°24'E): kleine Bucht mit Wellenbrecher und kleinem Hafen; in der Nähe Gebäude, Villen und ein auffälliger Steinviadukt mit Bögen. Der Hafen hört nach der Vorlage UKW-Kanal 16 ab (Stand 2011).
-- **Porto di Castro** (40°00'N, 18°26'E), 4 sm NNE von Tricase: kleine Bucht unter dem Dorf Castro auf einem 99 m hohen Hügel mit auffälliger Burg. Am Nordostende liegt ein kleiner Hafen nur für kleine Boote. Ankern etwa 700 m SW von Punta Mocarone, dem Nordosteinfahrtskap, auf 13 m, Schlick.
+- **Porto di Castro** (40°00'N, 18°26'E), 4 sm NNE von Tricase: kleine Bucht unter dem Dorf Castro auf einem 99 m hohen Hügel mit auffälliger Burg. Am Nordostende liegt ein kleiner Hafen nur für kleine Boote. Ankern etwa 700 m SW von Punta Mocarone, dem Nordosteinfahrtskap, auf 13 m, Schlick. [@src-nga-pub131-2025, Abschn. 17.3, S. 420]
 - **Porto Miggiano**, 2 sm NNE von Castro: kleiner Bootshafen; dazwischen ist die Küste hoch und von Spalten und Buchten zerschnitten.
 - **Terme di Santa Cesarea**, 1 sm NO von Porto Miggiano: Kurort mit auffälligen verzierten Gebäuden auf einem hohen, felsigen Küstenstück; südlich davon mehrere Steinbrüche.
 - **Porto Badisco**, 3 sm nördlich von Porto Miggiano: enge, tiefe Bucht mit hohen Felswänden, nur von örtlichen kleinen Fahrzeugen besucht; dicht westlich der Einfahrt ein graues Gebäude und ein rotes Haus.

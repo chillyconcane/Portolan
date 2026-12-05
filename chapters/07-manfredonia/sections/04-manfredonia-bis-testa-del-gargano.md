@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-- **Punta Grugno** (41°42'N, 16°04'E), 7,5 sm NO von Manfredonia, fällt steil ab. 1 sm NNE liegt Mattinata mit einem kleinen Fischer- und Sportboothafen.
+- **Punta Grugno** (41°42'N, 16°04'E), 7,5 sm NO von Manfredonia, fällt steil ab. 1 sm NNE liegt Mattinata mit einem kleinen Fischer- und Sportboothafen. [@src-nga-pub131-2025, Abschn. 17.21, S. 434–436]
 - **Torre Proposti** (41°47'N, 16°12'E), ein weißes Gebäude mit gedrungenem Eckturm auf massivem rötlichem Sockel, steht 7,8 sm NO von Punta Grugno auf einem steilen Vorgebirge und trägt ein Leuchtfeuer.
 - Zwischen Torre Proposti und der Testa del Gargano, 2,5 sm nördlich, ist die Küste von vielen Buchten mit Unterwasserfelsen und dicht vorgelagerten Inselchen zerschnitten.
 - **Testa del Gargano** (41°50'N, 16°12'E), das Nordostende des Golfs, ist steil, felsig und von Felsen gesäumt, mit Resten eines alten Turms.

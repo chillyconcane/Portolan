@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der kleine Hafen Monopoli (40°57'N, 17°18'E), 35 sm NW von Brindisi, ist durch zwei Molen geschützt und hat 275 m Kai mit 4,5 bis 8,5 m.
+Der kleine Hafen Monopoli (40°57'N, 17°18'E), 35 sm NW von Brindisi, ist durch zwei Molen geschützt und hat 275 m Kai mit 4,5 bis 8,5 m. [@src-nga-pub131-2025, Abschn. 17.9, S. 426]
 
 - **Landmarken:** ein spitzer Glockenturm, die Kirche San Francesco mit Uhr, drei Schornsteine eines Zementwerks und ein Schornstein einer Raffinerie dicht östlich davon; eine Burg an der Wurzel der Südmole. Von SO wirkt die Stadt bei klarem Wetter aus 15 bis 20 sm wie ein schmaler, flacher, weißer Streifen. Conversano, 8 sm westlich, ist wegen seiner Höhe von See aus auffällig.
 - **Strom:** Er folgt der Küste meist nach SO und kann bei N- und NO-Wind 2 bis 3 kn erreichen.

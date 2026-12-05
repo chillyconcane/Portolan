@@ -29,7 +29,7 @@ Der kleine Hafen Mola di Bari (41°03'N, 17°06'E), 11 sm OSO von Bari, ist durc
 
 Zwischen Mola di Bari und Bari, 11 sm WNW, stehen viele Türme und Häuser an der Küste; ein siebenstöckiges Motel 3 sm WNW von Mola ist sehr auffällig.
 
-[QUELLE PRÜFEN: Marinas und Liegeplätze in Monopoli, Polignano und Mola di Bari]
+[QUELLE PRÜFEN: Marinas und Liegeplätze in Monopoli, Polignano und Mola di Bari] [@src-nga-pub131-2025, Abschn. 17.10, S. 426]
 
 ### Quellen
 
