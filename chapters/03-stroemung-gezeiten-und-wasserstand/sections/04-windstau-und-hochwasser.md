@@ -23,6 +23,8 @@ Südwärts setzender Küstenstrom und seine Verstärkung durch Nordwind; geringe
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellenzitate im Manuskript vorhanden; gegen die zitierten Abschnitte geprüft. Zahlen, Wind- und Funkangaben: 2 von 2 in der Quelle bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 Weht der Wind längere Zeit auf die Küste, staut er das Wasser auf. Die Vorlage nennt zwei typische Fälle:

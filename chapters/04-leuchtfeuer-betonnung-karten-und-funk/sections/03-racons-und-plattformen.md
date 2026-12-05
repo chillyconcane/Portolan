@@ -23,6 +23,8 @@ Betonnung nach IALA A; die großen Ansteuerungsfeuer von Capo Spartivento bis Pi
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellenzitate im Manuskript vorhanden; gegen die zitierten Abschnitte geprüft. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Einige Feuer und viele Gasförderplattformen vor der Romagna und dem Po-Delta tragen Radarbaken (Racons), die auf dem Radarschirm einen Morsebuchstaben zeichnen. Die Plattformen selbst sind befeuert, meist mit weißem Funkellicht oder einem Morsezeichen, und haben häufig ein Nebelsignal (siehe 1.5).

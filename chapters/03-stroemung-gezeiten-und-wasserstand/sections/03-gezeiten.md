@@ -23,6 +23,8 @@ Südwärts setzender Küstenstrom und seine Verstärkung durch Nordwind; geringe
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Keine eindeutige Quellzuordnung in Pub. 131/132 gefunden; Abschnitt ist allgemein oder stützt sich auf andere Quellen. Zahlen, Wind- und Funkangaben: 6 von 6 in der Quelle bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 Im Süden ist der Tidenhub kaum messbar und wächst nach Norden langsam an. Einige Werte aus der Vorlage:

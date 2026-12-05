@@ -23,6 +23,8 @@ Thunfischnetze, Öl- und Gasplattformen mit ihren Leitungen, Fischzuchten, Munit
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellenzitate im Manuskript vorhanden; gegen die zitierten Abschnitte geprüft. Zahlen, Wind- und Funkangaben: 2 von 5 in der Quelle bestätigt; nicht gefunden: 1000 m; 2 ohne klaren Ortsbezug. Keine Freigabe.
+
 ## Manuskript
 
 An mehreren Stellen liegen Kampfmittel aus Kriegszeiten auf dem Grund: rund 7 sm nordöstlich von Molfetta, in zwei Anker- und Fischereiverbotsgebieten 9 sm nordöstlich und 10 sm nordwestlich von Ancona und um ein Wrack in der äußeren Zufahrt zur Lagune von Venedig. Für Yachten heißt das vor allem: dort nicht ankern.

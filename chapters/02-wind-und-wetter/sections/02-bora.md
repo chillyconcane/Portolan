@@ -23,6 +23,8 @@ Bora mit ihren Schwerpunkten Otranto, Brindisi, Gargano und Ancona; Scirocco mit
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 18.2, S. 436; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 17.21, S. 434–436; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 17.20, S. 433–434. Zahlen, Wind- und Funkangaben: 0 von 1 in der Quelle bestätigt; nicht gefunden: 0,9 m. Keine Freigabe.
+
 ## Manuskript
 
 Die Bora ist ein trockener, kalter Wind aus Nord bis Nordost, der über das dinarische Gebirge auf die Adria fällt. Auf der italienischen Seite trifft sie mit dem Seegang ein, den sie über die ganze Breite der Adria aufbauen konnte. Sie weht vor allem im Winterhalbjahr und hält dann oft mehrere Tage an.

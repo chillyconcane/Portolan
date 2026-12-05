@@ -23,6 +23,8 @@ Bora mit ihren Schwerpunkten Otranto, Brindisi, Gargano und Ancona; Scirocco mit
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 16.11, S. 408–415; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 1.13, S. 12–16. Zahlen, Wind- und Funkangaben: 1 von 1 in der Quelle bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 Nebel ist an der Adriaküste nördlich von Ancona ein Thema des Winterhalbjahrs. Vor Ravenna tritt dichter Nebel vor allem von September bis März auf. In Chioggia ist er im Winter häufig und kündigt sich oft durch schwachen Wind aus West oder Südwest an. Über dem Po-Delta liegen große Teile des Jahres Dunstfelder, die das ohnehin schwer erkennbare, flache Delta zusätzlich verbergen. Im Golf von Tarent bringen Ost- und Südwinde Nebel; an der kalabrischen Küste begleitet Dunst häufig einen starken Südost.

@@ -23,6 +23,8 @@ Betonnung nach IALA A; die großen Ansteuerungsfeuer von Capo Spartivento bis Pi
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellenzitate im Manuskript vorhanden; gegen die zitierten Abschnitte geprüft. Keine Freigabe.
+
 ## Manuskript
 
 Die amtlichen Seekarten Italiens gibt das Istituto Idrografico della Marina in Genua heraus, auf Papier und als elektronische Karten. Die US-amerikanische NGA deckt das Gebiet mit ihren digitalen Karten DNC 8 und 9 ab [@src-book-pub131-2011, Preface]; für Yachten sind die italienischen Karten und die daraus abgeleiteten Sportbootkarten näher an der Praxis.

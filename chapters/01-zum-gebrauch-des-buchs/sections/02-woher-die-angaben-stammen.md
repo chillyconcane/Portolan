@@ -23,6 +23,8 @@ Reihenfolge der Kapitel von Süden nach Norden, Einheiten (Seemeilen, Meter, rec
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellenzitate im Manuskript vorhanden; gegen die zitierten Abschnitte geprüft. Zahlen, Wind- und Funkangaben: 1 von 2 in der Quelle bestätigt; nicht gefunden: 4. Juni. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Der weitere Abgleich der italienischen Adria und des Golfs von Tarent kann auf die neuere Ausgabe von Pub. 131 zurückgreifen.

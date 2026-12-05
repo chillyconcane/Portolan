@@ -23,6 +23,8 @@ Thunfischnetze, Öl- und Gasplattformen mit ihren Leitungen, Fischzuchten, Munit
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellenzitate im Manuskript vorhanden; gegen die zitierten Abschnitte geprüft. Keine Freigabe.
+
 ## Manuskript
 
 Von März bis November stehen vor vielen Abschnitten der italienischen Küste feste Thunfischnetze (*tonnare*), die weit ins Wasser reichen. Die Vorlage nennt sie für den Golf von Tarent ebenso wie für die Ostküste.

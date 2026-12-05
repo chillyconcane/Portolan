@@ -23,6 +23,8 @@ Betonnung nach IALA A; die großen Ansteuerungsfeuer von Capo Spartivento bis Pi
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellenzitate im Manuskript vorhanden; gegen die zitierten Abschnitte geprüft. Zahlen, Wind- und Funkangaben: 19 von 43 in der Quelle bestätigt; nicht gefunden: 24 bis 25 sm; 23 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Die Küste ist von Kalabrien bis Venedig mit starken Ansteuerungsfeuern besetzt, die meisten mit einer Tragweite um 20 sm und mehr. Die folgende Auswahl stammt aus dem Leuchtfeuerverzeichnis von 2011 und zeigt die Feuer, an denen sich eine Yacht nachts von Kap zu Kap hangeln kann. Höhen sind Feuerhöhen über Wasser.

@@ -23,6 +23,8 @@ Bora mit ihren Schwerpunkten Otranto, Brindisi, Gargano und Ancona; Scirocco mit
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Keine eindeutige Quellzuordnung in Pub. 131/132 gefunden; Abschnitt ist allgemein oder stützt sich auf andere Quellen. Keine Freigabe.
+
 ## Manuskript
 
 Im Golf von Tarent herrschen im Winter Winde aus Nordost bis Südost, im Frühjahr überwiegt Nordost. Vor der Stadt Tarent wechseln von September bis März Nordwest und Nordost einander ab; der Nordost kann im Mare Piccolo, dem inneren Becken, See aufwerfen. Südwest erzeugt im Mare Grande kabbeligen Seegang und erhöht dort den Wasserstand. Im Frühjahr fallen kurze, kräftige Westböen über die Reede ein, die gegen Sonnenuntergang nachlassen. Südost bringt besonders im Mai und Juni Dunst und Regen.
