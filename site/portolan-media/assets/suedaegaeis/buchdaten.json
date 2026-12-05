@@ -1,8 +1,0 @@
-{
-  "book_branch": "buch/suedaegaeis",
-  "source_commit": "956fccd331cd0c880119bb4a478adb7e548fc3f5",
-  "title": "Südägäis – Kykladen, Dodekanes und Kreta",
-  "title_short": "Südägäis",
-  "subtitle": "Kykladen, Dodekanes und Kreta",
-  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
-}

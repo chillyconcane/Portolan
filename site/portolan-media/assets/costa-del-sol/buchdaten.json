@@ -1,8 +1,0 @@
-{
-  "book_branch": "buch/costa-del-sol",
-  "source_commit": "43f755660cc7d65eb58254937945862ab7d8d0f9",
-  "title": "Costa del Sol und die Straße von Gibraltar",
-  "title_short": "Costa del Sol",
-  "subtitle": "und die Straße von Gibraltar",
-  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
-}

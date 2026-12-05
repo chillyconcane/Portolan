@@ -1,8 +1,0 @@
-{
-  "book_branch": "buch/balearen",
-  "source_commit": "1b2023bc9d1930b0f5ac0e4ddadfddf190585147",
-  "title": "Balearen – Mallorca, Menorca, Ibiza und Formentera",
-  "title_short": "Balearen",
-  "subtitle": "Mallorca, Menorca, Ibiza und Formentera",
-  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
-}

@@ -1,8 +1,0 @@
-{
-  "book_branch": "buch/marokko-und-algerien",
-  "source_commit": "feedd2fd21e2179182c6e706ff5c7124732ce4d4",
-  "title": "Marokko und Algerien",
-  "title_short": "Marokko und Algerien",
-  "subtitle": "",
-  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
-}

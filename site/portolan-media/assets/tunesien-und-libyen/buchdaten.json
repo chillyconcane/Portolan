@@ -1,8 +1,0 @@
-{
-  "book_branch": "buch/tunesien-und-libyen",
-  "source_commit": "d9617e4003f4d5861ba300f904be3066c8d04246",
-  "title": "Tunesien und Libyen",
-  "title_short": "Tunesien und Libyen",
-  "subtitle": "",
-  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
-}

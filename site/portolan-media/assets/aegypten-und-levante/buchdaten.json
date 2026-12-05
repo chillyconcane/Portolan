@@ -1,8 +1,0 @@
-{
-  "book_branch": "buch/aegypten-und-levante",
-  "source_commit": "db50d9dae735f273c75e960bb14b4f08c7a485d4",
-  "title": "Ägypten, Israel, Libanon und Syrien",
-  "title_short": "Ägypten und Levante",
-  "subtitle": "Ägypten, Israel, Libanon und Syrien",
-  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
-}

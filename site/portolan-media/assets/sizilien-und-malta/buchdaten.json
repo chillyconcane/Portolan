@@ -1,8 +1,0 @@
-{
-  "book_branch": "buch/sizilien-und-malta",
-  "source_commit": "2bd5c3598fb8b9bb1db20f1fd8828f2429cd5b9b",
-  "title": "Sizilien, Liparische Inseln und Malta",
-  "title_short": "Sizilien und Malta",
-  "subtitle": "Sizilien, Liparische Inseln und Malta",
-  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
-}

@@ -1,8 +1,0 @@
-{
-  "book_branch": "buch/adria",
-  "source_commit": "4fbbbbcb4ad447d4eac4c7308158fbfb74305daa",
-  "title": "Ostadria – Slowenien, Kroatien, Montenegro und Albanien",
-  "title_short": "Ostadria",
-  "subtitle": "Slowenien, Kroatien, Montenegro und Albanien",
-  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
-}
