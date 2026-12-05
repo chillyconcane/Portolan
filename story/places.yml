@@ -1,0 +1,209 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen und in NGA Pub. 132 (2020)
+# genannt werden; Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm).
+# Keine Positionen für Inseln, Buchten und Regionen. Akra Yermanos ohne Position (gedruckte Länge widerspricht der Insellage, Abschnitt 1.2).
+# aliases: Namensform der NGA (BGN-Umschrift).
+places:
+- id: pl-patmos-insel
+  name: Patmos
+  kind: Insel
+  aliases:
+  - Nisos Patmos
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-aussengefahren-und-quellenfehler
+- id: pl-skala-patmos-hafen
+  name: Skala
+  kind: Hafen
+  aliases:
+  - Skala Patmou
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.3
+    lon: 26.55
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 18.25, S. 273, PDF-S. 259: Skala Patmou 37°18''N, 26°33''E; Quellenabgleich 05.12.2026'
+- id: pl-ilias-kap
+  name: Akra Ilias
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.26667
+    lon: 26.56667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 18.25, S. 273, PDF-S. 259: Akra Ilias 37°16''N, 26°34''E (LoL 2011 Nr. 20096: 0,31 sm); Quellenabgleich 05.12.2026'
+- id: pl-yermanos-kap
+  name: Akra Yermanos
+  kind: Kap
+  aliases:
+  - Germanos
+  - Yeranos
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-aussengefahren-und-quellenfehler
+- id: pl-anydros-insel
+  name: Anydros
+  kind: Insel
+  aliases:
+  - Nisis Anidhro
+  sections:
+  - sec-01-02-aussengefahren-und-quellenfehler
+- id: pl-lipsi-insel
+  name: Lipsi
+  kind: Insel
+  aliases:
+  - Nisos Lipsoi
+  - Lipso
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-arki-insel
+  name: Arki
+  kind: Insel
+  aliases:
+  - Nisis Arkoi
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-agathonisi-insel
+  name: Agathonisi
+  kind: Insel
+  aliases:
+  - Nisis Gaidharos
+  - Agathonisis
+  sections:
+  - sec-02-02-agathonisi
+- id: pl-leros-insel
+  name: Leros
+  kind: Insel
+  aliases:
+  - Nisos Leros
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-partheni-und-alinda
+- id: pl-lakki-bucht
+  name: Lakki
+  kind: Bucht
+  aliases:
+  - Ormos Lakki
+  - Lakkion
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-partheni-und-alinda
+- id: pl-partheni-bucht
+  name: Partheni
+  kind: Bucht
+  aliases:
+  - Ormos Partheni
+  sections:
+  - sec-03-02-partheni-und-alinda
+- id: pl-alinda-bucht
+  name: Alinda
+  kind: Bucht
+  aliases:
+  - Ormos Alindhas
+  - Alindha
+  sections:
+  - sec-03-02-partheni-und-alinda
+- id: pl-kalymnos-insel
+  name: Kalymnos
+  kind: Insel
+  aliases:
+  - Nisos Kalimnos
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-westkueste-und-pserimos
+- id: pl-kalymnos-hafen
+  name: Kalymnos-Hafen
+  kind: Hafen
+  aliases:
+  - Kalimnos
+  - Limin Kalimnou
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 36.95
+    lon: 26.98333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 18.20, S. 271, PDF-S. 257: Kalimnos 36°57''N, 26°59''E; Quellenabgleich 05.12.2026'
+- id: pl-arginonta-bucht
+  name: Arginonta
+  kind: Bucht
+  aliases:
+  - Ormos Argano
+  sections:
+  - sec-04-02-westkueste-und-pserimos
+- id: pl-pserimos-insel
+  name: Pserimos
+  kind: Insel
+  aliases:
+  - Nisis Pserimos
+  sections:
+  - sec-04-02-westkueste-und-pserimos
+- id: pl-telendos-insel
+  name: Telendos
+  kind: Insel
+  aliases:
+  - Nisis Telendhos
+  sections:
+  - sec-04-02-westkueste-und-pserimos
+- id: pl-astypalea-insel
+  name: Astypalea
+  kind: Insel
+  aliases:
+  - Nisos Astipalaia
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-maltezana-und-aeussere-inseln
+- id: pl-astypalea-stadt
+  name: Astypalea (Stadt)
+  kind: Stadt
+  aliases:
+  - Astipalaia
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 36.53333
+    lon: 26.35
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 18.5, S. 267, PDF-S. 253: Astipalaia 36°32''N, 26°21''E; Quellenabgleich 05.12.2026'
+- id: pl-skala-astypalea-bucht
+  name: Skala (Astypalea)
+  kind: Bucht
+  aliases:
+  - Ormiskos Skala
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-livadi-bucht
+  name: Livadi
+  kind: Bucht
+  aliases:
+  - Ormos Livadhia
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-maltezana-bucht
+  name: Maltezana
+  kind: Bucht
+  aliases:
+  - Ormos Maltezana
+  sections:
+  - sec-05-02-maltezana-und-aeussere-inseln
+- id: pl-poulari-kap
+  name: Akra Poulari
+  kind: Kap
+  sections:
+  - sec-05-02-maltezana-und-aeussere-inseln
+  position:
+    lat: 36.58333
+    lon: 26.48333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 18.4, S. 267, PDF-S. 253: Akra Poulari 36°35''N, 26°29''E (LoL 2011 Nr. 20320: 0,49 sm); Quellenabgleich 05.12.2026'
