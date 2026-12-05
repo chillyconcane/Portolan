@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Paški zaljev (44°28'N, 15°01'E) an der Ostseite der Insel ist eine große Bucht mit gutem Schutz. Die Einfahrt liegt 11,5 sm NW der Ostausfahrt der Ljubačka vrata, dicht südlich von Rt Kristofor. Das steile Kap trägt ein Leuchtfeuer; flache Felsen reichen 0,4 sm südlich davon. Im Fahrwasser der Einfahrt ist es 20 bis 57 m tief, an seiner Ostseite westlich von Rt Kristofor liegt eine Untiefe mit 10,4 m.
+Der Paški zaljev (44°28'N, 15°01'E) an der Ostseite der Insel ist eine große Bucht mit gutem Schutz. Die Einfahrt liegt 11,5 sm NW der Ostausfahrt der Ljubačka vrata, dicht südlich von Rt Kristofor. Das steile Kap trägt ein Leuchtfeuer; flache Felsen reichen 0,4 sm südlich davon. Im Fahrwasser der Einfahrt ist es 20 bis 57 m tief, an seiner Ostseite westlich von Rt Kristofor liegt eine Untiefe mit 10,4 m. [@src-nga-pub132-2020-stand2024, Abschn. 11.20, S. 184]
 
 ![](bild:img-04-01-pag-stadt-abschnittsuebersicht)
 

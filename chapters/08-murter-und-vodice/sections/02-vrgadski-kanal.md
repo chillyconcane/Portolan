@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Vrgadski kanal (43°50'N, 15°33'E), 7 sm lang, führt zwischen Murter und Vrgada und ist der wichtigste Weg von Süden in den Pašmanski kanal und nach Zadar. Durch den Pašmanski kanal kommen Schiffe bis 6,4 m Tiefgang; tiefere nehmen den Srednji kanal oder fahren außen um Dugi otok herum.
+Der Vrgadski kanal (43°50'N, 15°33'E), 7 sm lang, führt zwischen Murter und Vrgada und ist der wichtigste Weg von Süden in den Pašmanski kanal und nach Zadar. Durch den Pašmanski kanal kommen Schiffe bis 6,4 m Tiefgang; tiefere nehmen den Srednji kanal oder fahren außen um Dugi otok herum. [@src-nga-pub132-2020-stand2024, Abschn. 11.8, S. 180]
 
 ![](bild:img-04-08-murter-abschnittsuebersicht)
 

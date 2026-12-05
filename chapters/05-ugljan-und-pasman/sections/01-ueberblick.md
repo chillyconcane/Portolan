@@ -25,4 +25,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Ugljan und Pašman sind zwei lange, schmale Inseln vor Zadar. Sie trennen den Zadarski und Pašmanski kanal im Osten vom Srednji kanal im Westen.
+Ugljan und Pašman sind zwei lange, schmale Inseln vor Zadar. Sie trennen den Zadarski und Pašmanski kanal im Osten vom Srednji kanal im Westen. [@src-nga-pub132-2020-stand2024, Abschn. 11.11, S. 181–182; @src-nga-pub132-2020-stand2024, Abschn. 11.9, S. 180; @src-nga-pub132-2020-stand2024, Abschn. 11.8, S. 180]

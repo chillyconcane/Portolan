@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Molat (44°14'N, 14°51'E) bildet mit seinem Südende die Nordseite des Prolaz Maknare. Vor der Westseite liegen zahlreiche Inselchen und Untiefen; das größte und äußerste, Tramerka, 1,5 sm vor der Küste, ist 51 m hoch und an seinem Doppelbuckel zu erkennen. Etwa 0,5 sm SO davon liegt der flache Felsen Greben Bačvica, an dem die See oft bricht. Vor der Ostküste liegt etwa 1 sm vor dem Ufer eine Reihe von Inselchen und Untiefen.
+Molat (44°14'N, 14°51'E) bildet mit seinem Südende die Nordseite des Prolaz Maknare. Vor der Westseite liegen zahlreiche Inselchen und Untiefen; das größte und äußerste, Tramerka, 1,5 sm vor der Küste, ist 51 m hoch und an seinem Doppelbuckel zu erkennen. Etwa 0,5 sm SO davon liegt der flache Felsen Greben Bačvica, an dem die See oft bricht. Vor der Ostküste liegt etwa 1 sm vor dem Ufer eine Reihe von Inselchen und Untiefen. [@src-nga-pub132-2020-stand2024, Abschn. 11.14, S. 182; @src-nga-pub132-2020-stand2024, Abschn. 11.20, S. 184]
 
 Rt Bonaster, die Südwestspitze von Molat, trägt ein Leuchtfeuer. Östlich davon öffnet sich der geschützte **Brguljski zaljev**; kleine Fahrzeuge ankern in seiner Mitte auf 35 bis 45 m, Schlick und Fels. Das Dorf Molat liegt am Ende einer Bucht 1,5 sm ONO von Rt Bonaster mit einem kleinen Hafen. Im Brguljski zaljev liegen Seekabel.
 
@@ -36,7 +36,7 @@ Rt Bonaster, die Südwestspitze von Molat, trägt ein Leuchtfeuer. Östlich davo
 - **Ist:** Der Hafen ist für Yachten ausgebaut, mit etwa 30 Plätzen an zwei Molen mit Muringen und rund 40 Bojen. Weitere Bojen liegen im Prolaz Zapuntel.
 - **Molat:** Haupthafen ist die Uvala Lucina an der Ostseite des Brguljski zaljev mit rund 20 Plätzen an Muringen, gut geschützt außer bei starkem Südwest. Bojen gibt es in der Uvala Vrulje, in der Luka Jazi (rund 30 Bojen, Schutz gegen Nord) und in der Uvala Zapuntel.
 
-- **Olib:** Der Hafen liegt an der Westküste. Am langen Fähranleger liegen Muringe auf beiden Seiten bei 2 bis 4 m, mit Wasser und Strom; Bojen gibt es nördlich und südlich davon, und vor dem Hafen ankert man auf 8 m Sand. Bei Westwind ist der Platz ungeschützt. Die Autofähre fährt von Zadar-Gaženica über Ist, Olib, Silba und Premuda nach Mali Lošinj.
+- **Olib:** Der Hafen liegt an der Westküste. Am langen Fähranleger liegen Muringe auf beiden Seiten bei 2 bis 4 m, mit Wasser und Strom; Bojen gibt es nördlich und südlich davon, und vor dem Hafen ankert man auf 8 m Sand. Bei Westwind ist der Platz ungeschützt. Die Autofähre fährt von Zadar-Gaženica über Ist, Olib, Silba und Premuda nach Mali Lošinj. [@src-nga-pub132-2020-stand2024, Abschn. 11.22, S. 184]
 
 ### Quellen
 

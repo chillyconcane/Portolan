@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die Ljubačka vrata (44°19'N, 15°16'E) sind eine enge, tiefe Durchfahrt zwischen dem Südende von Pag und dem Festland. Sie verbinden den Ninsko-Ljubački kanal mit dem südlichen Velebitski kanal und werden von einer Brücke mit 35 m lichter Höhe überspannt. Meist setzt hier ein Strom von 1 kn nach Süden, zeitweise wurden 3 kn gemessen.
+Die Ljubačka vrata (44°19'N, 15°16'E) sind eine enge, tiefe Durchfahrt zwischen dem Südende von Pag und dem Festland. Sie verbinden den Ninsko-Ljubački kanal mit dem südlichen Velebitski kanal und werden von einer Brücke mit 35 m lichter Höhe überspannt. Meist setzt hier ein Strom von 1 kn nach Süden, zeitweise wurden 3 kn gemessen. [@src-nga-pub132-2020-stand2024, Abschn. 11.17, S. 183]
 
 Nach der Vorlage geben Fahrzeuge über 50 BRZ und alle Schleppverbände bei klarem Wetter vor der Einfahrt einen langen Ton; wer zuerst signalisiert, hat Vorrang, alle anderen warten. Schiffe in der Durchfahrt antworten mit mindestens vier kurzen Tönen. Bei unsichtigem Wetter gelten besondere Signale (Stand 2011).
 

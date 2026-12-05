@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Das Novigradsko more (44°12'N, 15°32'E), eine von Land umschlossene Bucht am Südende des Novsko ždrilo, bietet guten Ankergrund. An der Ostseite mündet die Zrmanja, für kleine Fahrzeuge bis Obrovac, 6 sm oberhalb der Mündung, befahrbar. Am Südende liegt die schmale Luka Novigrad mit dem kleinen Ort Novigrad an den Hängen der Ostseite und einem kleinen Hafen.
+Das Novigradsko more (44°12'N, 15°32'E), eine von Land umschlossene Bucht am Südende des Novsko ždrilo, bietet guten Ankergrund. An der Ostseite mündet die Zrmanja, für kleine Fahrzeuge bis Obrovac, 6 sm oberhalb der Mündung, befahrbar. Am Südende liegt die schmale Luka Novigrad mit dem kleinen Ort Novigrad an den Hängen der Ostseite und einem kleinen Hafen. [@src-nga-pub132-2020-stand2024, Abschn. 11.19, S. 184]
 
 ![](bild:img-04-02-novigrad-dalmatien-abschnittsuebersicht)
 

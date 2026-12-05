@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Zadar (44°07'N, 15°13'E) liegt auf einer vorgelagerten Halbinsel. Der alte Hafen liegt in einer Bucht zwischen Halbinsel und Festland und ist durch einen Wellenbrecher geschützt; die Einfahrt ist 70 m breit und 7 m tief. Er wird vor allem von Passagierschiffen und Küstenschiffen genutzt. Der neue Tiefwasserhafen liegt in der Luka Gaženica, 2,5 sm SO der Stadt.
+Zadar (44°07'N, 15°13'E) liegt auf einer vorgelagerten Halbinsel. Der alte Hafen liegt in einer Bucht zwischen Halbinsel und Festland und ist durch einen Wellenbrecher geschützt; die Einfahrt ist 70 m breit und 7 m tief. Er wird vor allem von Passagierschiffen und Küstenschiffen genutzt. Der neue Tiefwasserhafen liegt in der Luka Gaženica, 2,5 sm SO der Stadt. [@src-nga-pub132-2020-stand2024, Abschn. 11.10, S. 180–181]
 
 ![](bild:img-04-04-zadar-hafenplan)
 

@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die Kvarnerićka vrata (44°26'N, 14°34'E), 5 sm breit, sind der wichtigste Zugang von See in den Südteil des Mali Kvarnerić, zwischen Premuda und Silba im Süden und Ilovik im Norden. Mitten darin liegt Hrid Grujica (44°25'N, 14°34'E) mit Leuchtfeuer auf einem 15 m hohen Turm.
+Die Kvarnerićka vrata (44°26'N, 14°34'E), 5 sm breit, sind der wichtigste Zugang von See in den Südteil des Mali Kvarnerić, zwischen Premuda und Silba im Süden und Ilovik im Norden. Mitten darin liegt Hrid Grujica (44°25'N, 14°34'E) mit Leuchtfeuer auf einem 15 m hohen Turm. [@src-nga-pub132-2020-stand2024, Abschn. 11.23, S. 184–185; @src-nga-pub132-2020-stand2024, Abschn. 11.22, S. 184]
 
 - Die Hauptdurchfahrt, 2,5 sm breit, führt südlich von Grujica und nördlich der Inselchen vor der Nordspitze von Premuda.
 - Nördlich von Grujica liegt fast mitten im Weg eine unbezeichnete Untiefe mit 7 m; nur mit Ortskenntnis.

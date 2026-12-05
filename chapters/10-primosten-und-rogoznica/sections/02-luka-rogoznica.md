@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die Luka Rogoznica (43°31'N, 15°58'E) ist eine von Land umschlossene Bucht zwischen Rt Konj und Rt Gradina mit Leuchtfeuer, 0,5 sm NO. Die 72 m hohe Insel Rogoznica, im Norden durch einen Damm mit dem Ufer verbunden, teilt sie. Der kleine Ort Rogoznica liegt an der Nordwestseite der Insel mit einem Kai für kleine Fahrzeuge von 2 bis 3,4 m Tiefe.
+Die Luka Rogoznica (43°31'N, 15°58'E) ist eine von Land umschlossene Bucht zwischen Rt Konj und Rt Gradina mit Leuchtfeuer, 0,5 sm NO. Die 72 m hohe Insel Rogoznica, im Norden durch einen Damm mit dem Ufer verbunden, teilt sie. Der kleine Ort Rogoznica liegt an der Nordwestseite der Insel mit einem Kai für kleine Fahrzeuge von 2 bis 3,4 m Tiefe. [@src-nga-pub132-2020-stand2024, Abschn. 11.3, S. 177–178]
 
 ![](bild:img-04-10-luka-rogoznica-hafenplan)
 

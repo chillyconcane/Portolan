@@ -25,4 +25,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Kanal Nove Povljane (44°19'N, 15°05'E) zwischen Vir und dem Südostende von Pag führt 5 sm nach SO in den Ninski zaljev. Untiefen am inneren Ende engen das Fahrwasser auf etwa 250 m mit 8 m Tiefe ein.
+Der Kanal Nove Povljane (44°19'N, 15°05'E) zwischen Vir und dem Südostende von Pag führt 5 sm nach SO in den Ninski zaljev. Untiefen am inneren Ende engen das Fahrwasser auf etwa 250 m mit 8 m Tiefe ein. [@src-nga-pub132-2020-stand2024, Abschn. 11.16, S. 183; @src-nga-pub132-2020-stand2024, Abschn. 11.17, S. 183]

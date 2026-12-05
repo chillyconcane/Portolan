@@ -25,11 +25,11 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Kornat liegt mit mehreren auffälligen Gipfeln südöstlich von Dugi otok. Der enge Prolaz Proversa trennt beide Inseln; Inselchen und Untiefen versperren ihn teilweise, er eignet sich nur für kleine Fahrzeuge. Südwestlich von Kornat liegen zahlreiche Inseln und Inselchen. Nach der Vorlage sind sie und die Durchfahrten zwischen ihnen nur für ortskundige kleine Fahrzeuge und Küstenschiffe von Bedeutung (Stand 2011).
+Kornat liegt mit mehreren auffälligen Gipfeln südöstlich von Dugi otok. Der enge Prolaz Proversa trennt beide Inseln; Inselchen und Untiefen versperren ihn teilweise, er eignet sich nur für kleine Fahrzeuge. Südwestlich von Kornat liegen zahlreiche Inseln und Inselchen. Nach der Vorlage sind sie und die Durchfahrten zwischen ihnen nur für ortskundige kleine Fahrzeuge und Küstenschiffe von Bedeutung (Stand 2011). [@src-nga-pub132-2020-stand2024, Abschn. 11.12, S. 182]
 
 ![](bild:img-04-07-kornat-abschnittsuebersicht)
 
-In den Kanälen zwischen Kornat und Dugi otok im Westen und Pašman und Ugljan im Osten gilt ein Sperrgebiet für Fahrzeuge über 500 BRZ, für Fahrzeuge mit gefährlichen Stoffen und für nicht gasfreie Fahrzeuge. Es reicht von Žirje im Süden bis Molat im Norden und ist in der Seekarte eingetragen. Ölbeladene Schiffe dürfen es ausnahmsweise mit Lotse vom 1. Oktober bis 31. März befahren.
+In den Kanälen zwischen Kornat und Dugi otok im Westen und Pašman und Ugljan im Osten gilt ein Sperrgebiet für Fahrzeuge über 500 BRZ, für Fahrzeuge mit gefährlichen Stoffen und für nicht gasfreie Fahrzeuge. Es reicht von Žirje im Süden bis Molat im Norden und ist in der Seekarte eingetragen. Ölbeladene Schiffe dürfen es ausnahmsweise mit Lotse vom 1. Oktober bis 31. März befahren. [@src-nga-pub132-2020-stand2024, Abschn. 11.11, S. 181–182]
 
 Der Küstenstrom läuft mit 0,4 bis 0,5 kn etwa 9 sm vor Dugi otok und Kornat nach NW (siehe 1.4).
 

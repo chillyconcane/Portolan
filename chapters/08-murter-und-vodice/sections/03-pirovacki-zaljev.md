@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Pirovački zaljev (43°50'N, 15°37'E) ist eine fast geschlossene Bucht zwischen Murter und dem Festland. Er wird von NW durch eine verwinkelte Durchfahrt erreicht, die Inselchen und flache Felsgründe teilweise versperren; das Fahrwasser hat in der Mitte 6,4 m und verlangt Ortskenntnis. Otočić Artica mit Leuchtfeuer liegt an der Westseite des Zufahrtswegs, 2,8 sm NW von Prišnjak.
+Der Pirovački zaljev (43°50'N, 15°37'E) ist eine fast geschlossene Bucht zwischen Murter und dem Festland. Er wird von NW durch eine verwinkelte Durchfahrt erreicht, die Inselchen und flache Felsgründe teilweise versperren; das Fahrwasser hat in der Mitte 6,4 m und verlangt Ortskenntnis. Otočić Artica mit Leuchtfeuer liegt an der Westseite des Zufahrtswegs, 2,8 sm NW von Prišnjak. [@src-nga-pub132-2020-stand2024, Abschn. 11.8, S. 180]
 
 - Im Inneren ankert man fast überall geschützt bei allen Winden auf 13 bis 24 m, Schlick.
 - Das Dorf Pirovac am Nordostufer hat einen kleinen Hafen.
@@ -33,7 +33,7 @@ Der Pirovački zaljev (43°50'N, 15°37'E) ist eine fast geschlossene Bucht zwis
 
 **Für Yachten:**
 
-- Die Klappbrücke von **Tisno** verbindet Murter mit dem Festland. Sie öffnet zweimal am Tag, morgens um 9 Uhr und am Abend, jeweils für 20 bis 30 Minuten; die Abendzeit geben die Quellen mit 17 bzw. 18 Uhr an. Am Steg SO der Brücke liegt man an Muringen auf 0,5 bis 3 m.
+- Die Klappbrücke von **Tisno** verbindet Murter mit dem Festland. Sie öffnet zweimal am Tag, morgens um 9 Uhr und am Abend, jeweils für 20 bis 30 Minuten; die Abendzeit geben die Quellen mit 17 bzw. 18 Uhr an. Am Steg SO der Brücke liegt man an Muringen auf 0,5 bis 3 m. [@src-nga-pub132-2020-stand2024, Abschn. 11.6, S. 178–179]
 - **ACI Marina Jezera** an der Südostküste von Murter, gut 1 sm südlich der Brücke: rund 225 Plätze bis 20 m, bis 3 m, UKW 17, Tel. +385 22 439 295. Das Inselchen Školjić hält den Ostwind ab.
 - Weitere Marinas sind Hramina und Betina auf Murter, Pirovac, Tribunj und ACI Vodice.
 - In der Einfahrt von **Vodice** liegt eine Untiefe, die man nur an Steuerbord runden kann; nachts bezeichnet sie der Dunkelsektor des Hafenfeuers.
