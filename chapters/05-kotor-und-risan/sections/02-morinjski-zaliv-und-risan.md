@@ -27,6 +27,6 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Der Morinjski zaliv teilt sich in zwei kleine Buchten. An ihren Ufern liegen mehrere kleine Orte, meist mit Kais für Küstenschiffe oder kleine Fahrzeuge.
 
-Risan (42°31'N, 18°42'E) liegt am Nordwestende des Morinjski zaliv mit einem kleinen, durch einen Wellenbrecher geschützten Hafen von 2,7 bis 5,2 m Tiefe für kleine Fahrzeuge und Küstenschiffe. Die Stadt dicht östlich ist an einem großen Krankenhaus im Norden und einer Kirche mit auffälligem Glockenturm in der Mitte zu erkennen. Ankern etwa 0,5 sm SSW der Hafeneinfahrt auf 13 bis 16 m, Schlick. Vorsicht: Böen können mit Stärke in die Bucht einfallen.
+Risan (42°31'N, 18°42'E) liegt am Nordwestende des Morinjski zaliv mit einem kleinen, durch einen Wellenbrecher geschützten Hafen von 2,7 bis 5,2 m Tiefe für kleine Fahrzeuge und Küstenschiffe. Die Stadt dicht östlich ist an einem großen Krankenhaus im Norden und einer Kirche mit auffälligem Glockenturm in der Mitte zu erkennen. Ankern etwa 0,5 sm SSW der Hafeneinfahrt auf 13 bis 16 m, Schlick. Vorsicht: Böen können mit Stärke in die Bucht einfallen. [@src-nga-pub132-2020-stand2024, Abschn. 9.24, S. 155]
 
 [QUELLE PRÜFEN: Liegeplätze für Yachten in Perast und Risan]

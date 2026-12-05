@@ -28,5 +28,5 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 Rt Mendre (41°57'N, 19°09'E), steil und mit grünem Buschwerk bedeckt, springt 3 sm NW von Ulcinj nach WNW vor und trägt ein Leuchtfeuer auf einem auffälligen 8 m hohen Turm.
 
 - **Uvala Valdanos**, eine kleine, nach NW offene Bucht dicht nördlich des Kaps, bietet kleinen Fahrzeugen Ankergrund etwa 0,3 sm innerhalb der Einfahrt auf 10 bis 15 m, Schlick und Seegras.
-- **Otočić Stari Ulcinj**, 44 m hoch, mit einem Gebäude, liegt dicht vor der Küste 2,5 sm nördlich von Rt Mendre und ist durch einen Felsrücken mit dem Ufer verbunden.
+- **Otočić Stari Ulcinj**, 44 m hoch, mit einem Gebäude, liegt dicht vor der Küste 2,5 sm nördlich von Rt Mendre und ist durch einen Felsrücken mit dem Ufer verbunden. [@src-nga-pub132-2020-stand2024, Abschn. 9.13, S. 152]
 - Rt Volujica liegt 9 sm NNW von Rt Mendre.

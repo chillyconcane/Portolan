@@ -25,4 +25,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die Kumborski tjesnac (in der Vorlage Kumborski Strait), eine tiefe Enge, verbindet den Topaljski zaliv mit dem Tivatski zaliv. In ihr setzt der Strom meist sehr stark nach Westen.
+Die Kumborski tjesnac (in der Vorlage Kumborski Strait), eine tiefe Enge, verbindet den Topaljski zaliv mit dem Tivatski zaliv. In ihr setzt der Strom meist sehr stark nach Westen. [@src-nga-pub132-2020-stand2024, Abschn. 9.22, S. 155]

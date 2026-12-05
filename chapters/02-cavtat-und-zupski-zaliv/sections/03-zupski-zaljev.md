@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Župski zaljev (42°36'N, 18°12'E) öffnet sich zwischen Rt Sustjepan und Rt Pelegrin, 2,5 sm NW. Seine Ost- und Südostufer sind von Bergen begleitet; am Nordufer mündet ein Fluss durch ein Tal. Die Malaštica, 628 m, 1 sm nördlich der Bucht, hat einen spitzen Gipfel und ist von See aus gut zu sehen; an der Nordwestseite der Bucht steht eine auffällige Kirche.
+Der Župski zaljev (42°36'N, 18°12'E) öffnet sich zwischen Rt Sustjepan und Rt Pelegrin, 2,5 sm NW. Seine Ost- und Südostufer sind von Bergen begleitet; am Nordufer mündet ein Fluss durch ein Tal. Die Malaštica, 628 m, 1 sm nördlich der Bucht, hat einen spitzen Gipfel und ist von See aus gut zu sehen; an der Nordwestseite der Bucht steht eine auffällige Kirche. [@src-nga-pub132-2020-stand2024, Abschn. 9.27, S. 156; @src-nga-pub132-2020-stand2024, Abschn. 9.28, S. 156–158]
 
 - Ankern etwa 0,5 sm vor dem Ostufer auf 28 bis 37 m, Schlick, geschützt gegen S- und SO-Wind. NW- und SW-Wind treiben manchmal schwere See hinein.
 - Otok Supetar, 8 m hoch, mit auffälligem Gebäude, liegt 0,7 sm NNW von Rt Sustjepan; der Überwasserfelsen Hrid Superka liegt etwa 0,3 sm SO davon auf einem Felsgrund.

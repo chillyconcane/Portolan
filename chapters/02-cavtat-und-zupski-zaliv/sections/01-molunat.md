@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Rt Jubuka (42°27'N, 18°25'E), 7 sm NW von Rt Oštro, ist das Nordwestende eines hammerkopfförmigen Vorsprungs, der 1 sm vor die Küste ragt und zwei kleine Buchten bildet. Ostrvo Molunat, 49 m hoch und mit Leuchtfeuer, ist das größere von zwei Inselchen dicht vor dem Südostende.
+Rt Jubuka (42°27'N, 18°25'E), 7 sm NW von Rt Oštro, ist das Nordwestende eines hammerkopfförmigen Vorsprungs, der 1 sm vor die Küste ragt und zwei kleine Buchten bildet. Ostrvo Molunat, 49 m hoch und mit Leuchtfeuer, ist das größere von zwei Inselchen dicht vor dem Südostende. [@src-nga-pub132-2020-stand2024, Abschn. 9.26, S. 156]
 
 - **Luka Mali Molunat**, die südöstliche Bucht, bietet ortskundigen kleinen Fahrzeugen geschützten Ankergrund; man fährt durch die enge Öffnung zwischen Ostrvo Molunat und dem Festland im NO ein.
 - **Luka Veliki Molunat**, die nordwestliche Bucht, ist eine vorübergehende Zuflucht bei Südoststurm, aber nach NW offen; oft läuft schwere See hinein.

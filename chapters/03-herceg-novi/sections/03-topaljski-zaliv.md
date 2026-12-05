@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Topaljski zaliv, das westliche Becken, ist 3,5 sm lang und von hohem Land mit vielen Siedlungen umgeben. An seinem Nordufer liegen Herceg Novi, Meljine und Zelenika.
+Der Topaljski zaliv, das westliche Becken, ist 3,5 sm lang und von hohem Land mit vielen Siedlungen umgeben. An seinem Nordufer liegen Herceg Novi, Meljine und Zelenika. [@src-nga-pub132-2020-stand2024, Abschn. 9.20, S. 154–155; @src-nga-pub132-2020-stand2024, Abschn. 9.21, S. 155]
 
 - **Herceg Novi** (42°27'N, 18°32'E): kleiner Hafen mit Wellenbrecher an der Südseite und kleinem Steg an der Westseite. Die Stadt nordöstlich davon hebt sich gut vor den terrassierten Hängen ab; im Ostteil stehen ein auffälliger Glockenturm und 0,3 sm ONO ein Kloster. In der Hafeneinfahrt sind 6 bis 8 m; der innere Hafen dient kleinen Fahrzeugen. Der dunkle, zackige Felsen Greben Karatoč dicht SO des Wellenbrechers ist zu meiden.
 - **Meljine** (42°27'N, 18°34'E): kleiner Hafen am Ende einer Bucht, aus zwei Stegen hinter einem kurzen Wellenbrecher, 1 bis 4 m tief, für kleine Fahrzeuge. Nahe dem Westeinfahrtskap stehen ein auffälliges Marinekrankenhaus und ein Kloster, am Nordostufer ein großes Hotel. Der Überwasserfelsen Greben Savina liegt dicht vor dem Ufer südlich des Krankenhauses.

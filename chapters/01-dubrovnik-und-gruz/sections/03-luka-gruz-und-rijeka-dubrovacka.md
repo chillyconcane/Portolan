@@ -25,6 +25,6 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die **Luka Gruž** (42°40'N, 18°05'E), der Haupthafen von Dubrovnik, reicht 0,9 sm nach SO von Rt Kantafig. An der Ostseite liegt der Stadtteil Gruž mit vielen hohen Gebäuden, an der Westseite Lapad mit Villen und Hotels. Die Bucht ist gegen alle Winde geschützt außer gegen die Bora, die hier mit außergewöhnlicher Gewalt weht. In der Zufahrt ist es 35 m tief. Mehrere Wracks liegen in der Bucht und sind mit Tonnen bezeichnet.
+Die **Luka Gruž** (42°40'N, 18°05'E), der Haupthafen von Dubrovnik, reicht 0,9 sm nach SO von Rt Kantafig. An der Ostseite liegt der Stadtteil Gruž mit vielen hohen Gebäuden, an der Westseite Lapad mit Villen und Hotels. Die Bucht ist gegen alle Winde geschützt außer gegen die Bora, die hier mit außergewöhnlicher Gewalt weht. In der Zufahrt ist es 35 m tief. Mehrere Wracks liegen in der Bucht und sind mit Tonnen bezeichnet. [@src-nga-pub132-2020-stand2024, Abschn. 9.31, S. 158–161]
 
 Die **Rijeka dubrovačka**, eine schmale Bucht, reicht 2 sm nach Osten von Rt Kantafig. Nach der Vorlage liegen an den Enden beider Buchten große Marinas (Stand 2011). Wegen Leitungen und Seekabeln gilt in der Einfahrt und im Inneren beider Buchten Ankerverbot in den in der Karte eingetragenen Bereichen.

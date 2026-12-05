@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Rt Crvena Stijena, 323 m hoch, steil und zerklüftet, liegt 2,5 sm NW von Rt Dubovica; dazwischen liegt die kleine Uvala Buljarica. Das Dorf Petrovac, 0,5 sm östlich innerhalb des Kaps, hat einen 50 m langen Steinkai mit 4 m. Hrid Sveta Nedelja, 33 m hoch, mit weißer Kapelle, liegt 0,7 sm SSO des Westendes von Rt Crvena Stijena auf einer Bank unter 9 m; an deren Südende liegt etwa 0,7 sm vor dem Ufer das flache, steile Riff Plić Katić. Bei Petrovac und dicht südlich von Sveti Stefan führen Leitungen etwa 0,7 sm nach SW.
+Rt Crvena Stijena, 323 m hoch, steil und zerklüftet, liegt 2,5 sm NW von Rt Dubovica; dazwischen liegt die kleine Uvala Buljarica. Das Dorf Petrovac, 0,5 sm östlich innerhalb des Kaps, hat einen 50 m langen Steinkai mit 4 m. Hrid Sveta Nedelja, 33 m hoch, mit weißer Kapelle, liegt 0,7 sm SSO des Westendes von Rt Crvena Stijena auf einer Bank unter 9 m; an deren Südende liegt etwa 0,7 sm vor dem Ufer das flache, steile Riff Plić Katić. Bei Petrovac und dicht südlich von Sveti Stefan führen Leitungen etwa 0,7 sm nach SW. [@src-nga-pub132-2020-stand2024, Abschn. 9.15, S. 153]
 
 **Für Yachten:** Fast den ganzen Hafen nimmt die **Marina Budva** (Dukley Marina) ein. Der Innenhafen gehört großen Motoryachten; für Gäste gibt es etwa 50 Plätze an einem Steg und zwei Pontons am Nordende, bis 5 m, UKW 8. Geschützt ist man außer bei starkem Ost. Budva ist von Mai bis Oktober Einklarierungshafen mit Grenzkontrolle von 8 bis 22 Uhr.
 
