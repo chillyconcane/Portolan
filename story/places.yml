@@ -1,0 +1,91 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen;
+# Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm). Keine Positionen für Inseln, Kanäle, Buchten und Regionen.
+places:
+- id: pl-sacca-di-goro
+  name: Sacca di Goro
+  kind: Lagune
+  sections:
+  - sec-01-02-sacca-di-goro
+- id: pl-punta-della-maestra
+  name: Punta della Maestra
+  kind: Kap
+  sections:
+  - sec-01-03-das-delta
+  - sec-01-04-po-di-levante-bis-brenta
+  - sec-05-01-ueberblick
+  position:
+    lat: 44.96667
+    lon: 12.53333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 19.4, S. 453, PDF-S. 458: 44°58''N, 12°32''E; Quellenabgleich 05.12.2026'
+- id: pl-porto-caleri
+  name: Porto Caleri
+  kind: Hafen
+  sections:
+  - sec-01-04-po-di-levante-bis-brenta
+  - sec-04-01-laguna-veneta
+  position:
+    lat: 45.2
+    lon: 12.33333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 19.6, S. 454, PDF-S. 459: 45°12''N, 12°20''E; Quellenabgleich 05.12.2026'
+- id: pl-laguna-veneta
+  name: Laguna Veneta
+  kind: Lagune
+  sections:
+  - sec-04-01-laguna-veneta
+  - sec-05-01-ueberblick
+- id: pl-punta-del-tagliamento
+  name: Punta del Tagliamento
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-04-falconera-und-baseleghe
+  - sec-05-05-lignano
+  position:
+    lat: 45.63333
+    lon: 13.1
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 19.12, S. 463, PDF-S. 468: 45°38''N, 13°06''E; Quellenabgleich 05.12.2026'
+- id: pl-porto-di-piave-vecchia
+  name: Porto di Piave Vecchia
+  kind: Hafen
+  sections:
+  - sec-05-02-piave-vecchia-und-cortellazzo
+  position:
+    lat: 45.48333
+    lon: 12.58333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 19.11, S. 463, PDF-S. 468: 45°29''N, 12°35''E; Quellenabgleich 05.12.2026'
+- id: pl-porto-santa-margherita-di-caorle
+  name: Porto Santa Margherita di Caorle
+  kind: Hafen
+  sections:
+  - sec-05-03-caorle
+  position:
+    lat: 45.58333
+    lon: 12.86667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 19.12, S. 463, PDF-S. 468: 45°35''N, 12°52''E; Quellenabgleich 05.12.2026'
+- id: pl-porto-lignano
+  name: Porto Lignano
+  kind: Hafen
+  sections:
+  - sec-05-05-lignano
+  position:
+    lat: 45.7
+    lon: 13.15
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 20.2, S. 465, PDF-S. 470: 45°42''N, 13°09''E; Quellenabgleich 05.12.2026'

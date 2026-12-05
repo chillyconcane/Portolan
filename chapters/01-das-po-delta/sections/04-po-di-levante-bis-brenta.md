@@ -23,6 +23,8 @@ Porto di Volano, Sacca di Goro, Punta della Maestra, Po di Levante, Porto Caleri
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 19.6, S. 454. Zahlen, Wind- und Funkangaben: 5 von 14 in der Quelle bestätigt; nicht gefunden: 14, 200 BRZ, 2.000 m; nur in anderem Quellabschnitt: 9 sm, 1 sm, 52 m, 9 sm, 5 sm, 1 sm. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 - **Po di Levante** (45°03'N, 12°22'E), 9 sm NW von Punta della Maestra, nur für kleine Fahrzeuge befahrbar, durch eine enge Mündung mit Tonnen, die den Fahrwasseränderungen folgend verlegt werden. 1 sm südlich liegt der kleine Ort Porto Levante mit Campanile. Ein Leuchtfeuer steht auf einem auffälligen Wasserturm mit zwei runden Plattformen, 52 m hoch, auf der Isola Albarella. Der Hafen hört nach der Vorlage UKW-Kanal 14 ab (Stand 2011).

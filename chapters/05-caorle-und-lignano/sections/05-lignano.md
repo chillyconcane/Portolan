@@ -23,6 +23,8 @@ Piave Vecchia, Caorle, Porto Baseleghe, Lignano, Punta del Tagliamento.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.2, S. 465; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 19.12, S. 463–465. Zahlen, Wind- und Funkangaben: 15 von 15 in der Quelle bestätigt. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Die Punta del Tagliamento (45°38'N, 13°06'E), 5 sm östlich von Baseleghe, ist eine flache Landspitze an der Südseite der durch Untiefen versperrten Tagliamento-Mündung. Ein Leuchtfeuer steht auf einem auffälligen weißen runden Turm auf einem zweistöckigen Wohnhaus, 21 m hoch. 2 sm nördlich sind ein großer Tank und mehrere Gebäude von See aus auffällig; 2 sm NNE liegt ein kleiner Steg mit 2,5 m am Kopf vor einem Badeort.
