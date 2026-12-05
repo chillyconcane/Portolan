@@ -1,0 +1,16 @@
+[
+  {
+    "file": "research/graphics/rhodos/FOTO-akra-prasonisi-light-sec-03-02-prasonisi-und-die-suedliche-bank-pub132-pdf108.jpeg",
+    "kind": "FOTO",
+    "caption_original": "Akra Prasonisi Light",
+    "source": "NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024)",
+    "pdf_page": 108,
+    "printed_page": 103,
+    "book": "buch/revier-suedaegaeis-rhodos",
+    "section_id": "sec-03-02-prasonisi-und-die-suedliche-bank",
+    "sha256": "9b53deda4f5ae027a35f9f354d4f853f7174214b5de1ea36cd6604a61eaadf9f",
+    "check": "byte-gleich mit dem Bildobjekt der PDF (xref 446)",
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+  }
+]

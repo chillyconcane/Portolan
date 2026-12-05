@@ -403,3 +403,45 @@ references:
       - 12
       - 4
   note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
+- id: src-web-hcg-limenikes-arxes
+  type: webpage
+  title: 'Λιμενικές Αρχές (Hafenbehörden): Κεντρικό Λιμεναρχείο Ρόδου'
+  author:
+  - literal: Hellenische Küstenwache (Λιμενικό Σώμα – Ελληνική Ακτοφυλακή)
+  URL: https://www.hcg.gr/el/epikoinwnia/limenikes-arxes/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Stelle; Kontaktangaben des Zentralen Hafenamts Rhodos. Über die Websuche gelesen, Seite aus der Sitzung nicht direkt abrufbar.
+  gw:
+    kind: web
+- id: src-web-allovergreece-prasonisi
+  type: webpage
+  title: Φάρος Πράσσο (Πρασονήσι)
+  author:
+  - literal: All Over Greece
+  URL: https://www.allovergreece.com/Hellenic-Lighthouses/Descr/51/el
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Ergänzende, nicht amtliche Quelle zum Feuer Prasonisi.
+  gw:
+    kind: web
+- id: src-web-dimokratiki-mandraki-2025
+  type: webpage
+  title: Έντονες αντιδράσεις προκαλεί η αύξηση έως και 300% στα τέλη ελλιμενισμού των σκαφών στο Μανδράκι (30.10.2025)
+  author:
+  - literal: Dimokratiki (Rhodos)
+  URL: https://www.dimokratiki.gr/30-10-2025/entones-antidrasis-prokali-i-afxisi-eos-ke-300-sta-teli-ellimenismou-ton-skafon-sto-mandraki/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Lokalpresse, nur Hinweis auf Beschluss 116/2025 des Hafenfonds; amtlich nicht gegengeprüft.
+  gw:
+    kind: web

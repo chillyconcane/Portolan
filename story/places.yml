@@ -1,0 +1,205 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: Orte aus dem Manuskript; Positionen nur aus dem Quelltext
+# (source: text): NGA Pub. 132 (2020) Minutenangaben ±1 sm, Feuerliste Pub. 113 (2011) ±0,2 sm.
+# Keine Positionen für Inseln, Buchten und Hafenbecken. aliases: Namensform der NGA (BGN-Umschrift).
+places:
+- id: pl-rhodos-hafen
+  name: Rhodos (Hafen)
+  kind: Hafen
+  aliases:
+  - Rodhos
+  - Limin Rodhou
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-aussenreede-und-nordkap
+  position:
+    lat: 36.45
+    lon: 28.23333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 6.9, S. 105, PDF-S. 110: Rodhos 36°27''N, 28°14''E; Quellenabgleich 05.12.2026'
+- id: pl-mandraki-hafenbecken
+  name: Mandraki
+  kind: Hafenbecken
+  aliases:
+  - Limenas Mandhraki
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-emborikos-hafenbecken
+  name: Emborikos
+  kind: Hafenbecken
+  aliases:
+  - Limenas Emborikos
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-akandia-hafenbecken
+  name: Akandia
+  kind: Hafenbecken
+  aliases:
+  - Limenas Akandia
+  - Acandia
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-akra-milon-kap
+  name: Akra Milon
+  kind: Kap
+  aliases:
+  - Akra Zonari
+  sections:
+  - sec-01-02-aussenreede-und-nordkap
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.455
+    lon: 28.22167
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 20408, S. 351, PDF-S. 383: Akra Milon 36°27,3''N, 28°13,3''E; Quellenabgleich 05.12.2026'
+- id: pl-lindos-hafen
+  name: Lindos
+  kind: Hafen
+  aliases:
+  - Limin Lindhos
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.1
+    lon: 28.08333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 6.4, S. 104, PDF-S. 109: Limin Lindhos 36°06''N, 28°05''E; Quellenabgleich 05.12.2026'
+- id: pl-pendanisos-felsen
+  name: Pendanisos
+  kind: Felsen
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-paximada-feuer
+  name: Paximada
+  kind: Feuer
+  aliases:
+  - Vrakhos Paximadha
+  - Vakros Paximadha
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.01333
+    lon: 28.09333
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 20440, S. 351, PDF-S. 383: Vakros Paximadha 36°0,8''N, 28°5,6''E; Quellenabgleich 05.12.2026'
+- id: pl-viglika-bucht
+  name: Ormos Viglika
+  kind: Bucht
+  sections:
+  - sec-02-02-ostkueste-zwischen-sommerlee-und-wintersee
+- id: pl-akra-vagia-kap
+  name: Akra Vagia
+  kind: Kap
+  aliases:
+  - Akra Vayia
+  sections:
+  - sec-02-02-ostkueste-zwischen-sommerlee-und-wintersee
+  position:
+    lat: 36.25
+    lon: 28.16667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 6.5, S. 104, PDF-S. 109: Akra Vayia 36°15''N, 28°10''E; Quellenabgleich 05.12.2026'
+- id: pl-akra-voudi-kap
+  name: Akra Voudi
+  kind: Kap
+  aliases:
+  - Akra Voudhi
+  sections:
+  - sec-02-02-ostkueste-zwischen-sommerlee-und-wintersee
+  position:
+    lat: 36.38333
+    lon: 28.25
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 6.5, S. 104, PDF-S. 109: Akra Voudhi 36°23''N, 28°15''E; Quellenabgleich 05.12.2026'
+- id: pl-akra-karavolas-kap
+  name: Akra Karavolas
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 35.93333
+    lon: 27.71667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 6.6, S. 104, PDF-S. 109: Akra Karavolas 35°56''N, 27°43''E; Quellenabgleich 05.12.2026'
+- id: pl-ktenies-insel
+  name: Ktenies
+  kind: Insel
+  aliases:
+  - Nisos Khtenies
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-akra-armenistis-kap
+  name: Akra Armenistis
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.15
+    lon: 27.68333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 6.6, S. 104, PDF-S. 109: Akra Armenistis 36°09''N, 27°41''E; Quellenabgleich 05.12.2026'
+- id: pl-akra-kopria-kap
+  name: Akra Kopria
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.26667
+    lon: 27.8
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 6.8, S. 105, PDF-S. 110: Akra Kopria 36°16''N, 27°48''E; Quellenabgleich 05.12.2026'
+- id: pl-langonia-bucht
+  name: Langonia
+  kind: Bucht
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-trianda-bucht
+  name: Trianda
+  kind: Bucht
+  aliases:
+  - Ormos Trianda
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-akra-prasonisi-kap
+  name: Akra Prasonisi
+  kind: Kap
+  sections:
+  - sec-03-02-prasonisi-und-die-suedliche-bank
+  position:
+    lat: 35.87167
+    lon: 27.75
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 20388, S. 350, PDF-S. 382: Akra Prasonisi 35°52,3''N, 27°45,0''E; Quellenabgleich 05.12.2026'
+- id: pl-china-inseln
+  name: China-Inselchen
+  kind: Inselgruppe
+  aliases:
+  - Nisos Khina
+  sections:
+  - sec-03-02-prasonisi-und-die-suedliche-bank
+- id: pl-plimmiri-ort
+  name: Plimmiri
+  kind: Ort
+  aliases:
+  - Plimiri
+  sections:
+  - sec-03-02-prasonisi-und-die-suedliche-bank
