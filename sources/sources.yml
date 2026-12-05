@@ -431,3 +431,97 @@ references:
       - 12
       - 4
   note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
+- id: src-web-ramsar-axios-delta
+  type: webpage
+  title: 'Axios, Loudias, Aliakmon Delta (Ramsar Site Information Sheet 59)'
+  author:
+  - literal: Ramsar-Konvention, Sekretariat
+  URL: https://rsis.ramsar.org/ris/59
+  accessed: &id_therm
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliches Datenblatt des Ramsar-Sekretariats (Stand 1998); Inhalt über Suchauszug geprüft, Seite aus der Arbeitsumgebung nicht geöffnet.
+  gw:
+    kind: web
+- id: src-web-thpa-infobuch-2023
+  type: webpage
+  title: Βιβλίο Πληροφοριών ΟΛΘ Α.Ε. (Informationsbuch der Hafengesellschaft Thessaloniki, 2023)
+  author:
+  - literal: Οργανισμός Λιμένος Θεσσαλονίκης Α.Ε. (ThPA S.A.)
+  URL: https://www.thpa.gr/wp-content/uploads/2023/06/Βιβλίο-Πληροφοριών-ΟΛΘ-Α.Ε.-FINAL-1.pdf
+  accessed: *id_therm
+  note: Betreibergesellschaft des Hafens; Lotsendienst UKW 12 über Suchauszug geprüft, Datei aus der Arbeitsumgebung nicht geöffnet.
+  gw:
+    kind: web
+- id: src-web-parlament-moudania-2022
+  type: webpage
+  title: Anfrage zur Aufwertung der Hafenaußenstelle Nea Moudania (2022)
+  author:
+  - literal: Griechisches Parlament
+  URL: https://www.hellenicparliament.gr/UserFiles/c0d5184d-7550-4265-8e0b-078e1bc7375a/11961606.pdf
+  accessed: *id_therm
+  note: Parlamentsdokument; Zuständigkeit (Β' Λιμενικό Τμήμα unter dem Zentralen Hafenamt Thessaloniki) über Suchauszug geprüft. Ob die Aufwertung inzwischen erfolgt ist, ist offen.
+  gw:
+    kind: web
+- id: src-web-visit-centralmacedonia-potidea
+  type: webpage
+  title: Nea Potidea Canal
+  author:
+  - literal: Region Zentralmakedonien (visit-centralmacedonia.gr)
+  URL: https://visit-centralmacedonia.gr/en/what-to-do/64/culture/388/nea-potidea-canal
+  accessed: *id_therm
+  note: Amtliche Tourismusseite der Region; über Suchauszug, im Text nicht zitiert.
+  gw:
+    kind: web
+- id: src-web-greekreporter-axios-2026
+  type: webpage
+  title: 'The Axios Delta: Thessaloniki''s Floating Community and Mussel Farming Haven (22.6.2026)'
+  author:
+  - literal: Greek Reporter
+  URL: https://greekreporter.com/2026/06/22/axios-delta-thessaloniki-floating-community-mussel-farming-haven/
+  accessed: *id_therm
+  note: Ergänzend, nur Hinweis; im Text nicht zitiert.
+  gw:
+    kind: web
+- id: src-web-noonsite-aretsou
+  type: webpage
+  title: Thessaloniki (Aretsou) Marina
+  author:
+  - literal: Noonsite
+  URL: https://www.noonsite.com/?p=38517
+  accessed: *id_therm
+  note: Ergänzend, nur Hinweis; im Text nicht zitiert.
+  gw:
+    kind: web
+- id: src-web-saillavie-moudania
+  type: webpage
+  title: Harbor of Nea Moudania
+  author:
+  - literal: Sail la Vie
+  URL: https://sail-la-vie.com/destinations/greece/north-east-aegean/nea-propontida/harbor-of-nea-moudania
+  accessed: *id_therm
+  note: Ergänzend, nur Hinweis; im Text nicht zitiert.
+  gw:
+    kind: web
+- id: src-web-necca-thermaikos
+  type: webpage
+  title: Μονάδα Διαχείρισης Προστατευόμενων Περιοχών Κεντρικής Μακεδονίας (Schutzgebiete Thermaischer Golf)
+  author:
+  - literal: NECCA, Organisation für Natur und Klimawandel
+  URL: https://necca.gov.gr/mdpp/m-d-ethnikon-koroneias-volvis-kerkinis-thermaikou-kai-prostatevomenon-periochon-kentrikis-makedonias/
+  accessed: *id_therm
+  note: Amtliche Schutzgebietsverwaltung; am 05.12.2026 direkt gelesen.
+  gw:
+    kind: web
+- id: src-hnhs-navwarn-1491-2026
+  type: webpage
+  title: '1491/2026 – North Aigaio Sea. Thermaikos Gulf. Light unlit (4.12.2026)'
+  author:
+  - literal: Hellenic Navy Hydrographic Service
+  URL: https://hnhs.gr/en/1491-2026-north-aigaio-sea-thermaikos-gulf-light-unlit/
+  accessed: *id_therm
+  note: Amtliche nautische Warnung; vorübergehend, im Text nicht zitiert.
+  gw:
+    kind: web

@@ -1,0 +1,16 @@
+[
+  {
+    "file": "research/graphics/thermaischer-golf/FOTO-port-of-thessaloniki-sec-02-01-ueberblick-pub132-pdf246.jpeg",
+    "kind": "FOTO",
+    "caption_original": "Port of Thessaloniki",
+    "source": "NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024)",
+    "pdf_page": 246,
+    "printed_page": 259,
+    "book": "buch/revier-nordaegaeis-thermaischer-golf-und-thessaloniki",
+    "section_id": "sec-02-01-ueberblick",
+    "sha256": "eadcb2c910c91ed8176762c0d2dcfa2311c1ba90c238f3f6108c72f13eabca88",
+    "check": "byte-gleich mit dem Bildobjekt der PDF (xref 975)",
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+  }
+]
