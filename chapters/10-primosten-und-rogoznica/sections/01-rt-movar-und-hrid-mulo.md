@@ -23,6 +23,8 @@ Primošten, Luka Rogoznica als Schutzhafen, Rt Movar, Rt Kremik, Blitvenica.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.2, S. 177. Zahlen, Wind- und Funkangaben: 11 von 11 in der Quelle bestätigt. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Rt Movar (43°30'N, 15°57'E), ein runder, hügeliger Vorsprung, liegt 4,5 sm NW der Westeinfahrt in den Drvenički kanal nach Split. Nördlich davon ist die Küste stark gegliedert, von vielen Inselchen und Untiefen gesäumt und von kahlem, zerklüftetem Bergland begleitet. Scirocco und Libeccio bauen hier hohen Seegang und starke Ebbströme auf (siehe 1.3).

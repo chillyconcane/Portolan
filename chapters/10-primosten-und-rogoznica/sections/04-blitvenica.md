@@ -23,6 +23,8 @@ Primošten, Luka Rogoznica als Schutzhafen, Rt Movar, Rt Kremik, Blitvenica.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.4, S. 11; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.6, S. 179; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.7, S. 179. Zahlen, Wind- und Funkangaben: 2 von 4 in der Quelle bestätigt; nur in anderem Quellabschnitt: 25 m; 1 ohne klaren Ortsbezug. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Otočić Blitvenica (43°37'N, 15°35'E) ist das südwestliche, äußerste Glied der Inseln, Felsen und Riffe vor dem Festland in der Zufahrt nach Šibenik und trägt ein Leuchtfeuer auf einem auffälligen 21 m hohen Turm.

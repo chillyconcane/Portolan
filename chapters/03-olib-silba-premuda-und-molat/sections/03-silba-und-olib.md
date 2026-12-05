@@ -23,6 +23,8 @@ Kleine Häfen und Ankerbuchten, Olipski kanal, Bojenfelder, Versorgung.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.23, S. 185. Zahlen, Wind- und Funkangaben: 12 von 13 in der Quelle bestätigt; nicht gefunden: 13 bis 18 m. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 - **Silba** (44°23'N, 14°42'E) ist in der Mitte flach, mit Hügeln an beiden Enden, höchster Punkt 83 m im Norden. Das Dorf Silba nimmt die ganze Breite des flachen Mittelteils ein und hat an beiden Küsten kleine Häfen; zwei Kirchtürme sind auffällig. Die Häfen hören nach der Vorlage UKW-Kanal 10 und 16 ab (Stand 2011).

@@ -23,6 +23,8 @@ Kleine Häfen und Ankerbuchten, Olipski kanal, Bojenfelder, Versorgung.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.14, S. 11; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.22, S. 11; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.20, S. 11. Zahlen, Wind- und Funkangaben: 6 von 9 in der Quelle bestätigt; nicht gefunden: 2 bis 4 m; nur in anderem Quellabschnitt: 8 m; 1 ohne klaren Ortsbezug. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Molat (44°14'N, 14°51'E) bildet mit seinem Südende die Nordseite des Prolaz Maknare. Vor der Westseite liegen zahlreiche Inselchen und Untiefen; das größte und äußerste, Tramerka, 1,5 sm vor der Küste, ist 51 m hoch und an seinem Doppelbuckel zu erkennen. Etwa 0,5 sm SO davon liegt der flache Felsen Greben Bačvica, an dem die See oft bricht. Vor der Ostküste liegt etwa 1 sm vor dem Ufer eine Reihe von Inselchen und Untiefen.

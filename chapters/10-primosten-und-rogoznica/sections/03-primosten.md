@@ -23,6 +23,8 @@ Primošten, Luka Rogoznica als Schutzhafen, Rt Movar, Rt Kremik, Blitvenica.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.4, S. 11. Zahlen, Wind- und Funkangaben: 13 von 13 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Rt Kremik (43°35'N, 15°56'E), 4,3 sm NNW von Rt Movar, steigt steil aus dem Meer und ist leicht zu erkennen; er trägt ein Leuchtfeuer auf einem auffälligen 8 m hohen Turm.

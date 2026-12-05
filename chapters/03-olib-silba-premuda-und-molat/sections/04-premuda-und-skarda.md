@@ -23,6 +23,8 @@ Kleine Häfen und Ankerbuchten, Olipski kanal, Bojenfelder, Versorgung.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.22, S. 11. Zahlen, Wind- und Funkangaben: 7 von 7 in der Quelle bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 - **Premuda** (44°20'N, 14°37'E), 88 m hoch, schmal und abgerundet, meist mit Buschwerk, ist von weitem schwer zu erkennen. Ihre Südostspitze Rt Lopata liegt 1 sm NW von Škarda. Ein Riff mit Inselchen und Felsen reicht etwa 1 sm über das Nordwestende hinaus.

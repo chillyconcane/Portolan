@@ -1,0 +1,219 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen;
+# Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm). Keine Positionen für Inseln, Kanäle, Buchten und Regionen.
+places:
+- id: pl-paski-kanal
+  name: Paški kanal
+  kind: Kanal
+  sections:
+  - sec-01-04-rt-lun-und-paski-kanal
+- id: pl-ninsko-ljubacki-kanal
+  name: Ninsko-Ljubački kanal
+  kind: Kanal
+  sections:
+  - sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal
+- id: pl-ljubacka-vrata
+  name: Ljubačka vrata
+  kind: Ort
+  sections:
+  - sec-01-02-paski-zaljev-und-pag-stadt
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal
+  position:
+    lat: 44.31667
+    lon: 15.26667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.17, S. 183, PDF-S. 180: 44°19''N, 15°16''E; Quellenabgleich 05.12.2026'
+- id: pl-novigradsko-more
+  name: Novigradsko more
+  kind: Ort
+  sections:
+  - sec-02-04-novsko-zdrilo
+  - sec-02-05-novigradsko-more-und-karinsko-more
+  position:
+    lat: 44.2
+    lon: 15.53333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.19, S. 184, PDF-S. 181: 44°12''N, 15°32''E; Quellenabgleich 05.12.2026'
+- id: pl-hrid-grujica
+  name: Hrid Grujica
+  kind: Felsen
+  sections:
+  - sec-03-02-kvarnericka-vrata
+  position:
+    lat: 44.41667
+    lon: 14.56667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.23, S. 184, PDF-S. 181: 44°25''N, 14°34''E; Quellenabgleich 05.12.2026'
+- id: pl-silbanski-kanal
+  name: Silbanski kanal
+  kind: Kanal
+  sections:
+  - sec-03-03-silba-und-olib
+- id: pl-prolaz-maknare
+  name: Prolaz Maknare
+  kind: Durchfahrt
+  sections:
+  - sec-03-06-molat
+  - sec-06-03-prolaz-maknare
+- id: pl-pasmanski-kanal
+  name: Pašmanski kanal
+  kind: Kanal
+  sections:
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-01-ueberblick
+  - sec-05-02-pasmanski-kanal
+  - sec-05-03-biograd
+  - sec-08-02-vrgadski-kanal
+- id: pl-otocic-ostarije
+  name: Otočić Ostarije
+  kind: Inselchen
+  sections:
+  - sec-05-02-pasmanski-kanal
+  position:
+    lat: 43.91667
+    lon: 15.46667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.8, S. 180, PDF-S. 177: 43°55''N, 15°28''E; Quellenabgleich 05.12.2026'
+- id: pl-rivanjski-kanal
+  name: Rivanjski kanal
+  kind: Kanal
+  sections:
+  - sec-05-05-rivanjski-kanal
+- id: pl-zirjanski-kanal
+  name: Žirjanski kanal
+  kind: Kanal
+  sections:
+  - sec-08-01-zirjanski-kanal
+- id: pl-otocic-hrbosnjak
+  name: Otočić Hrbošnjak
+  kind: Inselchen
+  sections:
+  - sec-08-01-zirjanski-kanal
+  position:
+    lat: 43.65
+    lon: 15.73333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.7, S. 179, PDF-S. 176: 43°39''N, 15°44''E; Quellenabgleich 05.12.2026'
+- id: pl-plicina-cavlin
+  name: Plićina Čavlin
+  kind: Untiefe
+  sections:
+  - sec-08-01-zirjanski-kanal
+  position:
+    lat: 43.73333
+    lon: 15.55
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.7, S. 179, PDF-S. 176: 43°44''N, 15°33''E; Quellenabgleich 05.12.2026'
+- id: pl-vrgadski-kanal
+  name: Vrgadski kanal
+  kind: Kanal
+  sections:
+  - sec-08-02-vrgadski-kanal
+- id: pl-otocic-prisnjak
+  name: Otočić Prišnjak
+  kind: Inselchen
+  sections:
+  - sec-08-02-vrgadski-kanal
+  position:
+    lat: 43.83333
+    lon: 15.56667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.8, S. 180, PDF-S. 177: 43°50''N, 15°34''E; Quellenabgleich 05.12.2026'
+- id: pl-sibenski-kanal
+  name: Šibenski kanal
+  kind: Kanal
+  sections:
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-09-03-sibenik
+- id: pl-zlarinski-kanal
+  name: Zlarinski kanal
+  kind: Kanal
+  sections:
+  - sec-09-01-zufahrten-nach-sibenik
+- id: pl-rt-movar
+  name: Rt Movar
+  kind: Kap
+  sections:
+  - sec-10-01-rt-movar-und-hrid-mulo
+  - sec-10-03-primosten
+  position:
+    lat: 43.5
+    lon: 15.95
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.2, S. 177, PDF-S. 174: 43°30''N, 15°57''E; Quellenabgleich 05.12.2026'
+- id: pl-hrid-mulo
+  name: Hrid Mulo
+  kind: Felsen
+  sections:
+  - sec-10-01-rt-movar-und-hrid-mulo
+  position:
+    lat: 43.51667
+    lon: 15.91667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.2, S. 177, PDF-S. 174: 43°31''N, 15°55''E; Quellenabgleich 05.12.2026'
+- id: pl-luka-rogoznica
+  name: Luka Rogoznica
+  kind: Hafen
+  sections:
+  - sec-10-02-luka-rogoznica
+  position:
+    lat: 43.51667
+    lon: 15.96667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.3, S. 177, PDF-S. 174: 43°31''N, 15°58''E; Quellenabgleich 05.12.2026'
+- id: pl-rt-kremik
+  name: Rt Kremik
+  kind: Kap
+  sections:
+  - sec-10-03-primosten
+  position:
+    lat: 43.58333
+    lon: 15.93333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.4, S. 178, PDF-S. 175: 43°35''N, 15°56''E; Quellenabgleich 05.12.2026'
+- id: pl-otocic-lukomjak
+  name: Otočić Lukomjak
+  kind: Inselchen
+  sections:
+  - sec-10-03-primosten
+  position:
+    lat: 43.58333
+    lon: 15.86667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.4, S. 178, PDF-S. 175: 43°35''N, 15°52''E; Quellenabgleich 05.12.2026'
+- id: pl-otocic-blitvenica
+  name: Otočić Blitvenica
+  kind: Inselchen
+  sections:
+  - sec-10-04-blitvenica
+  position:
+    lat: 43.61667
+    lon: 15.58333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.7, S. 179, PDF-S. 176: 43°37''N, 15°35''E; Quellenabgleich 05.12.2026'

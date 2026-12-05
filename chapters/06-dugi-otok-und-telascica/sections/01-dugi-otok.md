@@ -23,6 +23,8 @@ Božava, Sali, Naturpark Telašćica, Srednji kanal, Außenküste.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.11, S. 181; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.27, S. 171; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.14, S. 11. Zahlen, Wind- und Funkangaben: 1 von 5 in der Quelle bestätigt; nur in anderem Quellabschnitt: 41 m, 0,4 sm, 1,6 sm, 0,8 sm. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Dugi otok (43°59'N, 15°04'E) besteht aus einer Kette aschgrauer, felsiger Hügel. Wer sich der Seeseite von Westen nähert, sieht zuerst die Vela Straža, 338 m, den höchsten Punkt dicht südlich der Inselmitte. Das Nordwestende ist flach und weißlich.

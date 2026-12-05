@@ -23,6 +23,8 @@ Südlicher Velebitkanal, Maslenica-Brücke, Novigradsko more, Karinsko more, Zrm
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.17, S. 183. Zahlen, Wind- und Funkangaben: 3 von 4 in der Quelle bestätigt; nicht gefunden: 50 BRZ. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Die Ljubačka vrata (44°19'N, 15°16'E) sind eine enge, tiefe Durchfahrt zwischen dem Südende von Pag und dem Festland. Sie verbinden den Ninsko-Ljubački kanal mit dem südlichen Velebitski kanal und werden von einer Brücke mit 35 m lichter Höhe überspannt. Meist setzt hier ein Strom von 1 kn nach Süden, zeitweise wurden 3 kn gemessen.

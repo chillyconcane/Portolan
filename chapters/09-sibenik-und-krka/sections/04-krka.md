@@ -23,6 +23,8 @@ Kanal Sv. Ante, Stadt Šibenik, Skradin, Nationalpark Krka, Sibenski kanal.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.6, S. 179; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.5, S. 11. Zahlen, Wind- und Funkangaben: 1 von 12 in der Quelle bestätigt; nicht gefunden: 27 m, 56 m, 8 sm, 56 m, 1. April, 31. Oktober; nur in anderem Quellabschnitt: 5 kn; 4 ohne klaren Ortsbezug. Keine Freigabe.
+
 ## Manuskript
 
 Das Wasser der Krka fließt im Nordostteil in das Becken und erzeugt den ständigen Strom zum Kanal Sveti Ante (siehe 1.4).

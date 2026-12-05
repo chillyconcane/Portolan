@@ -23,6 +23,8 @@ Südlicher Velebitkanal, Maslenica-Brücke, Novigradsko more, Karinsko more, Zrm
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.19, S. 11. Zahlen, Wind- und Funkangaben: 3 von 3 in der Quelle bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 Das Novigradsko more (44°12'N, 15°32'E), eine von Land umschlossene Bucht am Südende des Novsko ždrilo, bietet guten Ankergrund. An der Ostseite mündet die Zrmanja, für kleine Fahrzeuge bis Obrovac, 6 sm oberhalb der Mündung, befahrbar. Am Südende liegt die schmale Luka Novigrad mit dem kleinen Ort Novigrad an den Hängen der Ostseite und einem kleinen Hafen.
