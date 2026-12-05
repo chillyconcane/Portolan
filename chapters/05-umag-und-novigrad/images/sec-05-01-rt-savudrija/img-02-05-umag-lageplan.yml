@@ -1,15 +1,15 @@
 id: img-02-05-umag-lageplan
 section_id: sec-05-01-rt-savudrija
 file: img-02-05-umag-lageplan.png
-caption: Von Savudrija über Umag bis Novigrad (Lageplan, Stand 2026, nicht zur Navigation)
+caption: Von Savudrija über Umag bis Novigrad (Skizze, Norden oben, nicht zur Navigation)
 alt: Lageplan der Westküste Istriens von Rt Gornja Savudrija und Rt Far über Umag und die Paklena-Untiefe bis Rt Dajla und Novigrad
 status: draft
-ai_generated: true
+ai_generated: false
 source: chat
-original_file: originals/img-02-05-umag-lageplan.png
-original_sha256: 6a28149780d5e11f3649489fa4d6ba09e7d211f1fc41bb880302d8d363d7b5a0
-run: run-001
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1348
-height_px: 3000
+original_file: img-02-05-umag-lageplan.png
+original_sha256: e0929b14ccaceff719062acbe72ec8a09dbd0fa6116b816d6f965f73aae507da
+run: run-002
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil neu gezeichnet
+width_px: 1786
+height_px: 4023
 width_pct: 100
