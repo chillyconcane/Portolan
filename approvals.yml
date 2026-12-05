@@ -1135,6 +1135,66 @@ entries:
   by: ploeffler
   commit: 999217bf833f98d19e742b467724a7975b3ab21d
   note: content_sha256=aae1e7f88cc7acf650ddd5df46b0a88c63657edc85d02f931c350cdb207e6ecc
+- kind: section
+  id: sec-07-03-rt-korente-bis-rt-barbariga
+  action: revoked
+  at: '2026-12-05T23:26:12+00:00'
+  by: ploeffler
+  commit: 7cfa4b761bc1782e2ea56ab0a4bbc8351571e13a
+  note: 'Peter, Auftrag 05.12.2026: „ok, einbinden, danach übernehmen“ und „2“ (Rovinj-Küstenansicht in 7.3, PR #900).'
+- kind: section
+  id: sec-07-03-rt-korente-bis-rt-barbariga
+  action: granted
+  at: '2026-12-05T23:26:12+00:00'
+  by: ploeffler
+  commit: 7cfa4b761bc1782e2ea56ab0a4bbc8351571e13a
+  note: content_sha256=3519481f885bf2e5ed68663d2ead761e27c0f9d3ef38a097d5b31f6cbce7e98f
+- kind: image
+  id: img-02-01-golf-von-triest-uebersicht
+  action: granted
+  at: '2026-12-05T23:19:21+00:00'
+  by: ploeffler
+  commit: 4103aadbbdf94e0539cc5763b6796f50dc711852
+  note: Bildfreigabe durch Peter im Thread (06.12.2026, Antwort „ok übernehmen“) für
+    die neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=76f9184c57d4d56271cd6e75635b4baf487d115c554f44cec221c6ab65895d24
+- kind: image
+  id: img-02-02-triest-lageplan
+  action: granted
+  at: '2026-12-05T23:19:21+00:00'
+  by: ploeffler
+  commit: 4103aadbbdf94e0539cc5763b6796f50dc711852
+  note: Bildfreigabe durch Peter im Thread (06.12.2026, Antwort „ok übernehmen“) für
+    die neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=2e6025c6b3db2c704d8434b1f8d1b31584938135697ba9d8b488f36e116d0f83
+- kind: image
+  id: img-02-03-koper-lageplan
+  action: granted
+  at: '2026-12-05T23:18:03+00:00'
+  by: ploeffler
+  commit: 7cdd15e74aec455660d2f4b7be0324b33f92f165
+  note: Bildfreigabe durch Peter im Thread (06.12.2026, Antwort „übernehmen“) für
+    die neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=4d746e8f4d7e4cd1d7e1269c7711777214e005b52d70f958fac304812e83807f
+- kind: image
+  id: img-02-03-koper-marina
+  action: granted
+  at: '2026-12-05T23:28:06+00:00'
+  by: ploeffler
+  commit: f427ab01fee40c5bbf2b50cb5a71e49daa68e9d8
+  note: Bildfreigabe durch Peter im Thread (06.12.2026, Antwort „super“) für
+    den Detailplan Marina und Stadthafen Koper; png_sha256=08f2e6c61c8681fdac965b25be1bb62ff95673d4dc4a799bd645ac637432a2b8
+- kind: section
+  id: sec-03-02-koper
+  action: revoked
+  at: '2026-12-05T23:33:57+00:00'
+  by: ploeffler
+  commit: d99654bfc0c9ecfb324d78b21ad3cf3c7f3eaf0e
+  note: Detailplan img-02-03-koper-marina nach Peters Okay im Thread (06.12.2026, „hinein“) eingebunden; sonst kein Textwechsel.
+- kind: section
+  id: sec-03-02-koper
+  action: granted
+  at: '2026-12-05T23:33:57+00:00'
+  by: ploeffler
+  commit: d99654bfc0c9ecfb324d78b21ad3cf3c7f3eaf0e
+  note: content_sha256=782da89cd67c94ed79a9a240bd597bfb505020060cc427605338489127779105
 - kind: image
   id: img-02-05-umag-lageplan
   action: granted

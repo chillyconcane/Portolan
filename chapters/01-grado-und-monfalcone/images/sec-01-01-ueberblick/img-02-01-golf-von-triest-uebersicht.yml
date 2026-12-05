@@ -1,16 +1,16 @@
 id: img-02-01-golf-von-triest-uebersicht
 section_id: sec-01-01-ueberblick
 file: img-02-01-golf-von-triest-uebersicht.png
-caption: Golf von Triest und Westküste Istriens (Übersicht, Stand 2026, nicht zur Navigation)
-alt: Übersichtskarte von Grado bis Rt Marlera mit Häfen, Buchten und wichtigen Leuchtfeuern
-status: draft
-ai_generated: true
+caption: 'Golf von Triest und Westküste Istriens: Häfen, Buchten und wichtige Leuchtfeuer von Grado bis Rt Marlera (Skizze, Norden oben, nicht zur Navigation)'
+alt: Übersichtsskizze von Grado bis Rt Marlera mit Häfen, Buchten und wichtigen Leuchtfeuern als rote Sterne
+status: approved
+ai_generated: false
 source: chat
 original_file: img-02-01-golf-von-triest-uebersicht.png
-original_sha256: e5944b6cde10f0130a0406d9e367af3b9540d7c0b1b2474291b4d6a5147cb6c3
-run: run-001
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; nach NGA Pub. 131/132 (2011) neu gezeichnet
-width_px: 1643
-height_px: 2947
+original_sha256: 76f9184c57d4d56271cd6e75635b4baf487d115c554f44cec221c6ab65895d24
+run: run-002
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; nach NGA Pub. 131/132 (2011) neu gezeichnet; im Portolan-Ortsskizzen-Stil neu gezeichnet
+width_px: 1786
+height_px: 3253
 width_pct: 100
 position: top-center
