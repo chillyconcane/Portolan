@@ -23,6 +23,8 @@ Ansteuerung zwischen den vorgelagerten Inseln, Stadthafen und Marina, Ankerplät
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.15, S. 471. Zahlen, Wind- und Funkangaben: 6 von 6 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Die Luka Poreč (45°14'N, 13°35'E) liegt zwischen der kleinen Halbinsel mit der Stadt Poreč und einem Riff, auf dem die Insel Sveti Nikola liegt. Direkt nördlich der Einfahrt liegt der flache Fels Hrid Barbaran auf einem Riff. Von See aus fallen die Burg auf Sveti Nikola sowie Kirchturm und Kathedrale der Stadt auf. Poreč ist ein bedeutender Touristenort.

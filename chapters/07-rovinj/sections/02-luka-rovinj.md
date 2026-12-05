@@ -23,6 +23,8 @@ Ansteuerung, Hafen und Marina, Inselgruppe vor Rovinj, Ankerplätze und Verbotsz
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.14, S. 471. Zahlen, Wind- und Funkangaben: 19 von 20 in der Quelle bestätigt; nur in anderem Quellabschnitt: 34 m. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Rovinj (italienisch Rovigno, 45°05'N, 13°38'E) liegt in einer Bucht zwischen Rt Mučja und Rt Montauro, 0,8 sm S. Rt Montauro, 0,4 sm NNO von Rt Korente, ist 34 m hoch und das Nordende eines abgerundeten Vorgebirges. Eine kleine Halbinsel, die in Rt Sveta Eufemija endet, teilt sie in zwei Teile; die südliche Bucht hat zwei Einbuchtungen. Die Stadt liegt teils auf dieser Halbinsel, teils an den Hängen dahinter.

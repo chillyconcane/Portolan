@@ -1,0 +1,16 @@
+[
+  {
+    "file": "research/graphics/triest-westistrien/SKIZZE-view-in-two-parts-of-the-coast-in-the-vicinity-of-luka-rovin-sec-07-03-rt-korente-bis-rt-barbariga-pub131-pdf473.jpeg",
+    "kind": "SKIZZE",
+    "caption_original": "View, in two parts, of the coast in the vicinity of Luka Rovinj",
+    "source": "NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025)",
+    "pdf_page": 473,
+    "printed_page": 468,
+    "book": "buch/test-golf-von-triest-slowenien-und-westistrien",
+    "section_id": "sec-07-03-rt-korente-bis-rt-barbariga",
+    "sha256": "79cd89571d73ef549c4013987271c8c7c8b37cd71ea5b826ff41e335235c7d7d",
+    "check": "byte-gleich mit dem Bildobjekt der PDF (xref 3625)",
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+  }
+]

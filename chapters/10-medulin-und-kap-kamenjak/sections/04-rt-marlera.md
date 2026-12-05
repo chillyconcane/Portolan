@@ -23,6 +23,8 @@ Rt Kamenjak, Bucht von Medulin mit Untiefen, Ankerplätze, Übergang zum Kvarner
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.9, S. 469. Zahlen, Wind- und Funkangaben: 0 von 5 in der Quelle bestätigt; nicht gefunden: 3,5 m; nur in anderem Quellabschnitt: 21 m, 1,7 sm, 9 m; 1 ohne klaren Ortsbezug. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Rt Marlera (44°48'N, 14°00'E) ist der östliche Eckpunkt der Südspitze Istriens. Das Kap ist 21 m hoch, kahl und steil und ragt 1,7 sm nach SO vor; es trägt ein Leuchtfeuer auf einem 9 m hohen Turm. Hier beginnt der Kvarner (Kapitel 3).

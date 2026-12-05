@@ -23,6 +23,8 @@ Lagune von Grado, Zufahrten, Isonzo-Mündung, Hafen und Marinas von Monfalcone, 
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.4, S. 466. Zahlen, Wind- und Funkangaben: 7 von 8 in der Quelle bestätigt; nicht gefunden: 2,5 sm. Keine Freigabe.
+
 ## Manuskript
 
 Die Kirchtürme von Grado und Aquileia, 5,5 sm nördlich von Grado, sind von See aus gut zu sehen. Zwischen Grado und Punta Sdobba, 7 sm ONO, ist die Küste bis 1,8 sm weit von Untiefen unter 5 m gesäumt. Den Westteil bildet die Banco Mula di Muggia, die größtenteils trockenfällt und sich nach Osten ausdehnen soll; eine befeuerte Bake etwa 2,3 sm SO von Grado bezeichnet sie.
