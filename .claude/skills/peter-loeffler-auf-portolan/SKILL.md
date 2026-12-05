@@ -14,6 +14,7 @@ Erzeugt aus `assistant.yml` mit `python scripts/assistant.py . skill` (#136). Ni
 - Git-Benutzer: noch nicht im Profil; beim ersten Commit den GitHub-Login des Benutzers vorschlagen und fragen.
 - Darstellungsmodus: „Darstellung: erweitert“ ist der Standard dieses Repositorys, in jedem neuen Chat; eine Wahl im Chat geht für diesen Chat vor. In Claude Widgets (ohne `--text`), außer bei „Nur Text“.
 - Antwortmodus: einfacher Modus als Standard dieses Repositorys; „Erweiterte Antworten an/aus“ im Chat geht vor.
+- Antwortstil „Kurz und klar“ (#698) ist der Standard dieses Repositorys: den Skill `ghostwriter-kurz-und-klar` laden und befolgen; „Kurz und klar an/aus“ im Chat geht vor. Er regelt die Form, der Antwortmodus die Detailtiefe; Fehler, Risiken, Kosten und Freigaben fallen nie weg.
 
 ## Autor und Stimme
 
