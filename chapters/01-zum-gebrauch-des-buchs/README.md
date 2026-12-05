@@ -1,4 +1,4 @@
-# Kapitel 1 – Zum Gebrauch des Buchs
+# Kapitel 1 – Zum Gebrauch
 
 ## Kurzbeschreibung
 

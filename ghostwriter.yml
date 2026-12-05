@@ -78,7 +78,7 @@ typesetting:
 structure:
   chapters:
   - id: ch-01-zum-gebrauch-des-buchs
-    title: Zum Gebrauch des Buchs
+    title: "Zum Gebrauch"
     path: chapters/01-zum-gebrauch-des-buchs
     status: in_progress
     sections:
