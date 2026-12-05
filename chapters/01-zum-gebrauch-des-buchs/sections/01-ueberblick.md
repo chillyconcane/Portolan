@@ -23,6 +23,8 @@ Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 132 von 2011 und wie geprüfte Ang
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 131 (2025) und Pub. 132 (2011) und Pub. 132 (2020), ohne NGA-Zitat: Ortsnamen und Zitat geprüft; keine Zahlenangaben im Abschnitt. Offen: Athen (Schreibvariante: Quelle „Athens“); Zitat –: kein Quellenzitat im Manuskript. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
+
 ## Manuskript
 
 Dieser Band beschreibt die griechische Westküste vom Nordende Korfus bis zur Südspitze der Peloponnes und von dort ostwärts durch den Golf von Patras und den Golf von Korinth bis zum Kanal von Korinth. Er schließt im Norden an den Band „Ostadria“ an, der an der albanischen Küste bei Sarandë endet, und übergibt am Kap Tenaro an den Band „Rund um Athen“, der mit Lakonien, Kythira und dem Argolischen Golf fortfährt. Wer durch den Kanal von Korinth in den Saronischen Golf will, findet die Fortsetzung ebenfalls dort.

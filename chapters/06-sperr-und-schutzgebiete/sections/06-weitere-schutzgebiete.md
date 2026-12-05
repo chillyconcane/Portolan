@@ -23,6 +23,8 @@ Militärische Übungsgebiete, Meeresnationalpark Zakynthos und weitere Schutzzon
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 131 (2025) und Pub. 132 (2011) und Pub. 132 (2020), ohne NGA-Zitat: Ortsnamen und Zitat geprüft; keine Zahlenangaben im Abschnitt. Nicht automatisch geprüft: @src-web-protothema-meeresparks-2025. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
+
 ## Manuskript
 
 Im Juli 2025 hat Griechenland einen Meeresnationalpark im Ionischen Meer angekündigt. Er soll rund 18.000 km² umfassen und 24 Natura-2000-Gebiete einschließen; begründet wird er vor allem mit dem Schutz der Meeressäuger über dem Ionischen Graben. Grundschleppnetze sollen dort ganz verboten werden, weitere Beschränkungen waren angekündigt, aber noch nicht festgelegt [@src-web-protothema-meeresparks-2025]. Ob der Park inzwischen per Verordnung in Kraft ist, wo genau seine Grenzen verlaufen und ob er Regeln für Yachten enthält, etwa zum Ankern, wurde nicht ermittelt.

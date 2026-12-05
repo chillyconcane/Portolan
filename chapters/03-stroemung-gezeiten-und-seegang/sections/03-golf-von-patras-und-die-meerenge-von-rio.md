@@ -23,6 +23,8 @@ Strömungen zwischen Inseln und Festland, geringer Tidenhub, Seegang an Kaps und
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2011), Abschn. 7.15; Abschn. 7.17; Abschn. 7.20: 2 von 7 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Offen: Araxos (nicht im zitierten Abschnitt); 1,5 kn (Zahl im Abschnitt, Ortsbezug offen); Antirrio (nicht im zitierten Abschnitt); 0,5 kn (Zahl im Abschnitt, Ortsbezug offen); 2 kn (Zahl im Abschnitt, Ortsbezug offen); Korinth (nicht im zitierten Abschnitt); 3,5 kn (Zahl im Abschnitt, Ortsbezug offen); 5 kn (Zahl im Abschnitt, Ortsbezug offen). Nicht übernommene Hinweise der Quelle: 4 (Abschn. 7.17; Abschn. 7.20). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
+
 ## Manuskript
 
 Im Golf von Patras bestimmt der Wind den Strom. Südwestlich von Kap Araxos setzt er mit 0,2 bis 0,4 kn nach Nordwest. Am Kap selbst entsteht er fast nur durch den Wind: Frischer Nordost schiebt ihn mit 1,5 kn und mehr nach Westen, Nordwest kehrt ihn nach Osten um. An der Südküste des Golfs läuft ein Gegenstrom gegen den Wind [@src-nga-pub132-2011, Abs. 7.15]. Vor Patras ist der Tidenhub mit etwa 0,5 m bei Springzeit gering; der Gezeitenstrom bleibt unter 0,5 kn [@src-nga-pub132-2011, Abs. 7.17].
