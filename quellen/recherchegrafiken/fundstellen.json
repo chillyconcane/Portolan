@@ -8,7 +8,8 @@
     "printed_page": 84,
     "book": "buch/revier-balearen-ibiza",
     "section_id": "sec-01-01-ueberblick",
-    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben"
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "sha256": "d11527249c9a63c16c0b702223ff5dd7e78900711dad26b0976b1548642ff54e"
   },
   {
     "file": "quellen/recherchegrafiken/foto_puerto-de-ibiza-westmole_sec-01-01-ueberblick_pub131-pdf94.jpg",
@@ -19,7 +20,8 @@
     "printed_page": 85,
     "book": "buch/revier-balearen-ibiza",
     "section_id": "sec-01-01-ueberblick",
-    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben"
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "sha256": "374ebcefdf5af4920bf3fb7a16b366a843af11ce5a4a400462afb1fe566a0220"
   },
   {
     "file": "quellen/recherchegrafiken/foto_puerto-de-ibiza_sec-01-01-ueberblick_pub131-pdf95.jpg",
@@ -30,18 +32,20 @@
     "printed_page": 86,
     "book": "buch/revier-balearen-ibiza",
     "section_id": "sec-01-01-ueberblick",
-    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben"
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "sha256": "e1470ece993745b384c10b6312dddf223b5b632e8f96ab2a7852e7b1deff49e0"
   },
   {
     "file": "quellen/recherchegrafiken/skizze_inseln-suedwestlich-ibiza_sec-02-02-es-vedra-und-die-westlichen-inseln_pub131-pdf95.png",
     "kind": "SKIZZE",
-    "caption_original": "Islets off the SW extremity of Ibiza",
+    "caption_original": "Islets off the SW extremity of Ibiza from S",
     "source": "NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025",
     "pdf_page": 95,
     "printed_page": 86,
     "book": "buch/revier-balearen-ibiza",
     "section_id": "sec-02-02-es-vedra-und-die-westlichen-inseln",
-    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben"
+    "status": "Originalbildobjekt aus der PDF, byte-gleich, nicht überarbeitet, nicht freigegeben",
+    "sha256": "aba6c0114521458ebaf7d0cf9ffe81a0780ecb138c54c4d88d7c73089e573b60"
   },
   {
     "file": "quellen/recherchegrafiken/foto_isla-conejera-leuchtfeuer_sec-02-02-es-vedra-und-die-westlichen-inseln_pub131-pdf95.jpg",
@@ -52,6 +56,7 @@
     "printed_page": 86,
     "book": "buch/revier-balearen-ibiza",
     "section_id": "sec-02-02-es-vedra-und-die-westlichen-inseln",
-    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben"
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "sha256": "26b852ad1dcadcf494db11f2aca8f05ede774cccf02f2a996701d64ecdac5d3e"
   }
 ]
