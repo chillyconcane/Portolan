@@ -23,6 +23,8 @@ Primošten, Luka Rogoznica als Schutzhafen, Rt Movar, Rt Kremik, Blitvenica.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.3, S. 177–178. Zahlen, Wind- und Funkangaben: 7 von 7 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Die Luka Rogoznica (43°31'N, 15°58'E) ist eine von Land umschlossene Bucht zwischen Rt Konj und Rt Gradina mit Leuchtfeuer, 0,5 sm NO. Die 72 m hohe Insel Rogoznica, im Norden durch einen Damm mit dem Ufer verbunden, teilt sie. Der kleine Ort Rogoznica liegt an der Nordwestseite der Insel mit einem Kai für kleine Fahrzeuge von 2 bis 3,4 m Tiefe.

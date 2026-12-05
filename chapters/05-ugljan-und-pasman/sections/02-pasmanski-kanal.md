@@ -23,6 +23,8 @@ Preko, Kukljica, Pašmanski kanal mit Brücke und Tiefgangsgrenzen, Tkon.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.9, S. 180; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.8, S. 180. Zahlen, Wind- und Funkangaben: 6 von 6 in der Quelle bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 Der Pašmanski kanal (43°56'N, 15°25'E) ist der übliche Weg mittelgroßer Schiffe von und nach Zadar. Er öffnet sich im SO zwischen Otočić Ostarije und dem Südende von Pašman, 1 sm NO, und ist voller Inseln, Inselchen und Untiefen. Die größte, Babac, teilt ihn in zwei Durchfahrten:

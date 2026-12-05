@@ -23,6 +23,8 @@ Murter, Jezera, Tisno mit Brücke, Vodice, Vrgadski kanal.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.8, S. 180; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.6, S. 178–179. Zahlen, Wind- und Funkangaben: 6 von 11 in der Quelle bestätigt; nicht gefunden: 0,5 bis 3 m, 2,4 m; nur in anderem Quellabschnitt: 20 m, 3 m; 1 ohne klaren Ortsbezug. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Der Pirovački zaljev (43°50'N, 15°37'E) ist eine fast geschlossene Bucht zwischen Murter und dem Festland. Er wird von NW durch eine verwinkelte Durchfahrt erreicht, die Inselchen und flache Felsgründe teilweise versperren; das Fahrwasser hat in der Mitte 6,4 m und verlangt Ortskenntnis. Otočić Artica mit Leuchtfeuer liegt an der Westseite des Zufahrtswegs, 2,8 sm NW von Prišnjak.

@@ -23,6 +23,8 @@ Südlicher Velebitkanal, Maslenica-Brücke, Novigradsko more, Karinsko more, Zrm
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.18, S. 183–184. Zahlen, Wind- und Funkangaben: 6 von 10 in der Quelle bestätigt; nicht gefunden: 500 BRZ, 65 m, 55 m, 55 m. Keine Freigabe.
+
 ## Manuskript
 
 Das Novsko ždrilo (Maslenički kanal, 44°15'N, 15°31'E) öffnet sich im Norden zwischen dem auffälligen braungelben Rt Baljenica und Rt Korotanja, 0,2 sm SW; beide sind von Untiefen mit Tonnen gesäumt. Die Einfahrt hat mindestens 7,9 m, der Kanal ist 2 sm lang, mindestens 200 m breit und 18 bis 33 m tief. Am Südende überspannt ihn eine neue Brücke mit 77 m lichter Höhe.

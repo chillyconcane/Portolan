@@ -23,6 +23,8 @@ Božava, Sali, Naturpark Telašćica, Srednji kanal, Außenküste.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.14, S. 182. Zahlen, Wind- und Funkangaben: 9 von 11 in der Quelle bestätigt; nur in anderem Quellabschnitt: 6,5 m, 0,3 sm. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Der Prolaz Maknare (44°12'N, 14°56'E) führt nach Osten durch die Inselchen vor dem Nordende von Dugi otok in das Virsko more (in der Vorlage Visko More) am Nordende des Zadarski kanal; er ist bei Tag und Nacht befahrbar. Die übliche Mindesttiefe im Fahrwasser ist 10 m, wer den Felsgrund mit 11 m SSW von Rt Bonaster meidet, hat mindestens 15 m. Plić Bonaster mit 6,5 m liegt etwa 0,3 sm östlich von Rt Bonaster.

@@ -23,6 +23,8 @@ Preko, Kukljica, Pašmanski kanal mit Brücke und Tiefgangsgrenzen, Tkon.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.9, S. 180; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.11, S. 181–182. Zahlen, Wind- und Funkangaben: 6 von 12 in der Quelle bestätigt; nicht gefunden: 200 m, 3 bis 3,5 m; nur in anderem Quellabschnitt: 500 BRZ, 23 m, 100 m; 1 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Biograd liegt an der Nordostseite des Kanals, 2 sm NW von Ostarije. Ein auffälliges modernes Hotel ist von der ganzen Länge des Kanals aus zu sehen. Nördlich oder nordwestlich der Stadt ankert man je nach Tiefgang auf 5 bis 11 m, Schlick und Sand. Zwischen Biograd und Otočić Komornik, 3 sm NW, gilt wegen der vielen Liegeplätze kleiner Fahrzeuge eine Höchstgeschwindigkeit von 10 kn. Der Hafen hört nach der Vorlage UKW-Kanal 9, 10 und 16 ab (Stand 2011).

@@ -23,6 +23,8 @@ Hafen Pag, Novalja, Paška vrata, Bora an der Nordostseite.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Keine eindeutige Quellzuordnung in Pub. 131/132 gefunden; Abschnitt ist allgemein oder stützt sich auf andere Quellen. Zahlen, Wind- und Funkangaben: 5 von 6 in der Quelle bestätigt; 1 ohne klaren Ortsbezug. Keine Freigabe.
+
 ## Manuskript
 
 Der mittlere Velebitski kanal zwischen dem Festland und der Ostseite von Pag hat ein hohes, steiles Nordufer und ein niedrigeres, sanft abfallendes Südufer. Das Fahrwasser ist tief, frei und leicht zu befahren, aber den häufigen Nordwestwinden voll ausgesetzt. Die Bora ist an der Nordostseite von Pag besonders heftig (siehe 1.2).

@@ -23,6 +23,8 @@ Kanal Sv. Ante, Stadt Šibenik, Skradin, Nationalpark Krka, Sibenski kanal.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.6, S. 178–179. Zahlen, Wind- und Funkangaben: 7 von 9 in der Quelle bestätigt; nicht gefunden: 50 BRZ; 1 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Der Kanal Sveti Ante führt zwischen Felswänden in das Becken von Šibenik. Er ist gewunden und eng, aber steil und tief. Rt Jadrija, das Nordeinfahrtskap, trägt ein Leuchtfeuer auf einem auffälligen Turm. Die Festung Sveti Nikola auf einem Inselchen an der Südseite der Einfahrt, 0,2 sm östlich von Rt Jadrija, ist von den Zufahrten aus sehr auffällig. Hrid Ročni mit Leuchtfeuer, 0,2 sm SO von Rt Jadrija, ist der nördlichste Überwasserfelsen einer Gruppe auf einer Bank vor dem Festland.

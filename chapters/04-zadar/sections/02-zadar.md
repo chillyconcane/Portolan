@@ -23,6 +23,8 @@ Ansteuerung, Stadthafen und Marinas, Einklarieren, Zadarski kanal.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.10, S. 180–181. Zahlen, Wind- und Funkangaben: 2 von 14 in der Quelle bestätigt; nicht gefunden: 100 m, 40 m; nur in anderem Quellabschnitt: 6 sm; 9 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Zadar (44°07'N, 15°13'E) liegt auf einer vorgelagerten Halbinsel. Der alte Hafen liegt in einer Bucht zwischen Halbinsel und Festland und ist durch einen Wellenbrecher geschützt; die Einfahrt ist 70 m breit und 7 m tief. Er wird vor allem von Passagierschiffen und Küstenschiffen genutzt. Der neue Tiefwasserhafen liegt in der Luka Gaženica, 2,5 sm SO der Stadt.

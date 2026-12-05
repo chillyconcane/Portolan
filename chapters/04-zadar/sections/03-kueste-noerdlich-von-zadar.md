@@ -23,6 +23,8 @@ Ansteuerung, Stadthafen und Marinas, Einklarieren, Zadarski kanal.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.16, S. 183. Zahlen, Wind- und Funkangaben: 11 von 11 in der Quelle bestätigt. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 - **Sidrište Zaton:** kleine Bucht zwischen Rt Skala und Rt Artić, 4,5 sm NNW, mit gutem Ankergrund etwa 1 sm vor dem Ufer auf 14 bis 20 m, Schlick. Etwa 2 sm NW von Rt Skala liegt eine Untiefe mit 8,4 m. Eine befeuerte Tonne dicht westlich von Rt Artić bezeichnet die flache Küstenbank.

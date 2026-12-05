@@ -23,6 +23,8 @@ Božava, Sali, Naturpark Telašćica, Srednji kanal, Außenküste.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.12, S. 182; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.13, S. 182; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.11, S. 181–182. Zahlen, Wind- und Funkangaben: 9 von 16 in der Quelle bestätigt; nicht gefunden: 10 kn, 7 bis 8 m, 2 bis 4 m, 7 bis 11 m, 11 bis 18 m, 7 bis 11 m. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Die Luka Telašćica (43°53'N, 15°10'E) am Südende von Dugi otok reicht 4 sm nach NW. Sie besteht aus mehreren natürlichen Becken zwischen kahlen Hügeln und gilt als einer der besten Ankerplätze der Adria. Die Einfahrt liegt zwischen Rt Vidilica, der Südostspitze von Dugi otok, und der Westseite von Otočić Aba Vela, 0,3 sm ONO. Die Otočići Sestrice, zwei kleine Inselchen 0,8 sm SO von Rt Vidilica, tragen auf dem nordwestlichen ein Leuchtfeuer an einem 26 m hohen Turm mit Wohnhaus.
