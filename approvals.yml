@@ -1151,3 +1151,17 @@ entries:
   commit: 0c4906535c83ce2c89d841c7278f189f90d09e29
   note: Bildfreigabe durch Peter im Thread (06.12.2026, Antwort „beides ok“) für
     die neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=f7238d7932d7969513588d7f271be8ded623d68a5d65c22a81b23d600afe113d
+- kind: writing
+  id: sec-05-04-novigrad
+  action: revoked
+  at: '2026-12-05T23:45:00+00:00'
+  by: ploeffler
+  commit: b9a921f5bd4c3ed414448ec763f304642225eaed
+  note: Abschnitt für den neuen Hafenplan Novigrad (Bildverweis img-02-05-novigrad-hafenplan) wieder geöffnet (Auftrag Peter 06.12.2026); neue Freigabe nur durch Peter.
+- kind: section
+  id: sec-05-04-novigrad
+  action: revoked
+  at: '2026-12-05T23:45:00+00:00'
+  by: ploeffler
+  commit: b9a921f5bd4c3ed414448ec763f304642225eaed
+  note: Abschnitt für den neuen Hafenplan Novigrad (Bildverweis img-02-05-novigrad-hafenplan) wieder geöffnet (Auftrag Peter 06.12.2026); neue Freigabe nur durch Peter.
