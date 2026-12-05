@@ -1,0 +1,217 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen und in NGA Pub. 132 (2020)
+# im zitierten Abschnitt eingeführt werden; Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm).
+# Keine Positionen für Inseln, Buchten, Golfe, Durchfahrten und Regionen. aliases: Namensform der NGA (BGN-Umschrift).
+places:
+- id: pl-potidea-kanal
+  name: Potidea-Kanal
+  kind: Durchfahrt
+  aliases:
+  - Dhiorix Portes (Dhiorix Neas Potidhaias)
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-paliouri-kap
+  name: Paliouri
+  kind: Kap
+  aliases:
+  - Akra Paliourion
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-aeusserer-golf-und-kaps
+  position:
+    lat: 39.91667
+    lon: 23.75
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.3, S. 257, PDF-S. 244: Akra Paliourion 39°55''N, 23°45''E; Quellenabgleich 05.12.2026'
+- id: pl-kassandra-kap
+  name: Kassandra
+  kind: Kap
+  aliases:
+  - Akra Kassandras
+  sections:
+  - sec-01-02-aeusserer-golf-und-kaps
+  position:
+    lat: 39.95
+    lon: 23.35
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.3, S. 257, PDF-S. 244: Akra Kassandras 39°57''N, 23°21''E; Quellenabgleich 05.12.2026'
+- id: pl-soulina-kap
+  name: Soulina
+  kind: Kap
+  aliases:
+  - Akra Soulina
+  sections:
+  - sec-01-02-aeusserer-golf-und-kaps
+  position:
+    lat: 40.1
+    lon: 23.43333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.8, S. 260, PDF-S. 247: Akra Soulina 40°06''N, 23°26''E; Quellenabgleich 05.12.2026'
+- id: pl-toronaeischer-golf
+  name: Toronäischer Golf
+  kind: Golf
+  aliases:
+  - Kolpos Kassandras (Toronaios Kolpos)
+  sections:
+  - sec-01-02-aeusserer-golf-und-kaps
+- id: pl-skala-gerakini
+  name: Skala Gerakini
+  kind: Hafen
+  aliases:
+  - Skala Yerakini
+  sections:
+  - sec-02-02-toroni-und-die-westlichen-aussengefahren
+  position:
+    lat: 40.26667
+    lon: 23.43333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.9, S. 260, PDF-S. 247: Skala Yerakini 40°16''N, 23°26''E; Quellenabgleich 05.12.2026'
+- id: pl-porto-koufo-bucht
+  name: Porto Koufo
+  kind: Bucht
+  aliases:
+  - Limin Koufo
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-singitischer-golf
+  name: Singitischer Golf
+  kind: Golf
+  aliases:
+  - Kolpos Ayiou Orous (Singitikos Kolpos)
+  sections:
+  - sec-04-02-sykia-und-adolo
+  - sec-05-02-ammouliani-und-provlakas
+- id: pl-psevdokavos-kap
+  name: Psevdokavos
+  kind: Kap
+  aliases:
+  - Akra Psevdhokavos
+  sections:
+  - sec-04-02-sykia-und-adolo
+  position:
+    lat: 39.95
+    lon: 24.0
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.10, S. 260, PDF-S. 247: Akra Psevdhokavos 39°57''N, 24°00''E; Quellenabgleich 05.12.2026'
+- id: pl-diaporos-insel
+  name: Diaporos
+  kind: Insel
+  aliases:
+  - Nisis Dhiaporos
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-arkouda-kap
+  name: Arkouda
+  kind: Kap
+  aliases:
+  - Akra Arkoudha
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 40.33333
+    lon: 23.78333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.11, S. 260, PDF-S. 247: Akra Arkoudha 40°20''N, 23°47''E; Quellenabgleich 05.12.2026'
+- id: pl-pinnes-kap
+  name: Pinnes
+  kind: Kap
+  aliases:
+  - Akra Pinnes
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 40.11667
+    lon: 24.31667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.11, S. 260, PDF-S. 247: Akra Pinnes 40°07''N, 24°19''E; Quellenabgleich 05.12.2026'
+- id: pl-akrathos-kap
+  name: Akrathos
+  kind: Kap
+  aliases:
+  - Akra Akrathos
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 40.13333
+    lon: 24.4
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.12, S. 261, PDF-S. 248: Akra Akrathos 40°08''N, 24°24''E; Quellenabgleich 05.12.2026'
+- id: pl-ammouliani-insel
+  name: Ammouliani
+  kind: Insel
+  aliases:
+  - Nisis Ammouliani
+  sections:
+  - sec-05-02-ammouliani-und-provlakas
+- id: pl-arapis-kap
+  name: Arapis
+  kind: Kap
+  aliases:
+  - Akra Arapis
+  sections:
+  - sec-05-02-ammouliani-und-provlakas
+  position:
+    lat: 40.45
+    lon: 24.0
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.12, S. 261, PDF-S. 248: Akra Arapis 40°27''N, 24°00''E; Quellenabgleich 05.12.2026'
+- id: pl-stiliaria-inseln
+  name: Stiliaria
+  kind: Inselgruppe
+  aliases:
+  - Nisidhes Stiliaria
+  sections:
+  - sec-05-02-ammouliani-und-provlakas
+  - sec-06-01-ueberblick
+- id: pl-golf-von-ierissos
+  name: Golf von Ierissos
+  kind: Golf
+  aliases:
+  - Kolpos Ierissou
+  sections:
+  - sec-06-01-ueberblick
+- id: pl-elefthera-kap
+  name: Elefthera
+  kind: Kap
+  aliases:
+  - Akra Elevthera
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 40.53333
+    lon: 23.91667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.13, S. 261, PDF-S. 248: Akra Elevthera 40°32''N, 23°55''E; Quellenabgleich 05.12.2026'
+- id: pl-stratoni-hafen
+  name: Stratoni
+  kind: Hafen
+  aliases:
+  - Stratonion
+  sections:
+  - sec-06-02-stratoni-und-erzverladung
+  position:
+    lat: 40.51667
+    lon: 23.83333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 17.14, S. 261, PDF-S. 248: Stratonion 40°31''N, 23°50''E; Quellenabgleich 05.12.2026'

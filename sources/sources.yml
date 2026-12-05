@@ -431,3 +431,87 @@ references:
       - 12
       - 4
   note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
+- id: src-web-portocarras-marina-2026
+  type: webpage
+  title: Porto Carras Marina
+  author:
+  - literal: Porto Carras Grand Resort (Betreiber)
+  URL: https://www.portocarras.com/porto-carras/portocarrasmarina/
+  accessed: &id005
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Betreiberangabe; Inhalt über Suchauszug geprüft, Seite aus der Arbeitsumgebung nicht geöffnet.
+  gw:
+    kind: web
+- id: src-web-visitgreece-athos-2026
+  type: webpage
+  title: Mount Athos
+  author:
+  - literal: Griechische Zentrale für Fremdenverkehr (visitgreece.gr)
+  URL: https://www.visitgreece.gr/en/experiences/religious-tourism/monasteries/mount-athos
+  accessed: *id005
+  note: Amtliche Tourismusstelle; Inhalt über Suchauszug geprüft, Seite aus der Arbeitsumgebung nicht geöffnet.
+  gw:
+    kind: web
+- id: src-web-eea-natura-gr1270016
+  type: webpage
+  title: 'Natura 2000: Thalassia zoni anatolika kai notia Chersonisou Athona (GR1270016)'
+  author:
+  - literal: European Environment Agency, EUNIS
+  URL: https://eunis.eea.europa.eu/sites/GR1270016
+  accessed: *id005
+  note: Amtliche EU-Datenbank; Inhalt über Suchauszug geprüft.
+  gw:
+    kind: web
+- id: src-web-hcg-limenikes-arxes-2026
+  type: webpage
+  title: Λιμενικές Αρχές (Hafenbehörden)
+  author:
+  - literal: Hellenic Coast Guard (Λιμενικό Σώμα – Ελληνική Ακτοφυλακή)
+  URL: https://www.hcg.gr/el/epikoinwnia/limenikes-arxes/
+  accessed: *id005
+  note: Amtliches Verzeichnis; Inhalt über Suchauszug geprüft, Seite aus der Arbeitsumgebung nicht geöffnet; Stand der Seite laut Suche rund fünf Jahre.
+  gw:
+    kind: web
+- id: src-web-cruiserswiki-porto-koufo
+  type: webpage
+  title: Porto Koufo
+  author:
+  - literal: CruisersWiki
+  URL: https://www.cruiserswiki.org/wiki/Porto_Koufo
+  accessed: *id005
+  note: Ergänzend, nur Hinweis; im Text nicht zitiert.
+  gw:
+    kind: web
+- id: src-web-cruiserswiki-porto-carras
+  type: webpage
+  title: Porto Carras Marina
+  author:
+  - literal: CruisersWiki
+  URL: https://www.cruiserswiki.org/wiki/Porto_Carras_Marina
+  accessed: *id005
+  note: Ergänzend, nur Hinweis; im Text nicht zitiert.
+  gw:
+    kind: web
+- id: src-web-cruiserswiki-tsaki-bay
+  type: webpage
+  title: Ammouliani and Mt. Athos
+  author:
+  - literal: CruisersWiki
+  URL: https://www.cruiserswiki.org/wiki/Tsaki_Bay
+  accessed: *id005
+  note: Ergänzend, nur Hinweis; im Text nicht zitiert.
+  gw:
+    kind: web
+- id: src-web-allovergreece-potidea
+  type: webpage
+  title: Διώρυγα της Ποτίδαιας
+  author:
+  - literal: allovergreece.com
+  URL: https://www.allovergreece.com/Best-Sight/54/2282/el
+  accessed: *id005
+  note: Ergänzend, nur Hinweis; im Text nicht zitiert.
+  gw:
+    kind: web
