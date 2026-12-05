@@ -27,4 +27,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die Ostküste Istriens begleitet von Rt Marlera nach Norden die Westseite des Kvarner. Sie ist steil, mit tief eingeschnittenen Buchten, und wird von der Učka beherrscht.
+Die Ostküste Istriens begleitet von Rt Marlera nach Norden die Westseite des Kvarner. Sie ist steil, mit tief eingeschnittenen Buchten, und wird von der Učka beherrscht. [@src-nga-pub132-2020-stand2024, Abschn. 11.38, S. 188–189]

@@ -27,4 +27,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die steile, schmale Insel Dolin liegt parallel zur Südwestküste von Rab. Zwischen beiden führt der 0,2 sm breite Barbatski kanal.
+Die steile, schmale Insel Dolin liegt parallel zur Südwestküste von Rab. Zwischen beiden führt der 0,2 sm breite Barbatski kanal. [@src-nga-pub132-2020-stand2024, Abschn. 11.26, S. 185]

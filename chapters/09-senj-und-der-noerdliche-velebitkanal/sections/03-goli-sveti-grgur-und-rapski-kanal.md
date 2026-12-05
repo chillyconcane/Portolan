@@ -27,6 +27,6 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-- **Goli** (44°50'N, 14°49'E), im Nordosten kahl und steil, liegt an der Westseite des Kanals 9 sm NNW von Jablanac. Die Insel ist meist steil, außer an der Südostspitze, von der ein Felsriff etwa 0,5 sm nach SO reicht. Rt Sajalo, die Nordwestspitze, trägt ein Leuchtfeuer und ist von Felsen gesäumt.
+- **Goli** (44°50'N, 14°49'E), im Nordosten kahl und steil, liegt an der Westseite des Kanals 9 sm NNW von Jablanac. Die Insel ist meist steil, außer an der Südostspitze, von der ein Felsriff etwa 0,5 sm nach SO reicht. Rt Sajalo, die Nordwestspitze, trägt ein Leuchtfeuer und ist von Felsen gesäumt. [@src-nga-pub132-2020-stand2024, Abschn. 11.32, S. 187]
 - **Sveti Grgur** (44°52'N, 14°46'E), 225 m hoch, liegt 1 sm NW von Goli, meist steil und kahl, mit etwas Buschwerk an der Südseite.
 - **Rapski kanal** zwischen Sveti Grgur und Rab ist tief, wird aber selten benutzt, weil das Fahrwasser stellenweise nur 0,3 sm breit ist und an seiner Südseite mehrere Felsflecken liegen.

@@ -27,8 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-- **Otočić Trstenik** (44°40'N, 14°35'E), von einer Bank gesäumt, liegt 2,5 sm NO der Südostspitze von Cres und trägt auf dem Gipfel ein Leuchtfeuer auf einem auffälligen 12 m hohen Turm.
-- **Oruda-Gruppe:** Otočić Oruda (44°33'N, 14°35'E), fast flach mit wenigen Bäumen, ist das größte von mehreren weißlichen Inselchen und Felsen auf einer Bank, die bis etwa 6 sm SO der Südostspitze von Cres reicht. Der fast überspülte Felsen Hrid Bik liegt 1,5 sm OSO davon.
+- **Otočić Trstenik** (44°40'N, 14°35'E), von einer Bank gesäumt, liegt 2,5 sm NO der Südostspitze von Cres und trägt auf dem Gipfel ein Leuchtfeuer auf einem auffälligen 12 m hohen Turm. [@src-nga-pub132-2020-stand2024, Abschn. 11.30, S. 186–187]
+- **Oruda-Gruppe:** Otočić Oruda (44°33'N, 14°35'E), fast flach mit wenigen Bäumen, ist das größte von mehreren weißlichen Inselchen und Felsen auf einer Bank, die bis etwa 6 sm SO der Südostspitze von Cres reicht. Der fast überspülte Felsen Hrid Bik liegt 1,5 sm OSO davon. [@src-nga-pub132-2020-stand2024, Abschn. 11.26, S. 185]
 
 **Für Yachten:**
 
@@ -40,4 +40,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 ### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 132 (2011), 11.27, 11.29, 11.30 und 11.37.
-- Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Marina Cres, Cres Town, Valun, Martinšćica), chartercroatia, dockwalk, secret-adriatic.
+- Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Marina Cres, Cres Town, Valun, Martinšćica), chartercroatia, dockwalk, secret-adriatic. [@src-nga-pub132-2020-stand2024, Abschn. 11.40, S. 189–190]

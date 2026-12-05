@@ -30,7 +30,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 - ACI Marina Opatija in Ičići, etwa 2 sm südlich von Opatija: rund 280 bis 300 Plätze bis 40 m, UKW 17, ganzjährig. Die Učka schützt sie gegen die Bora; im Hafen gilt 2 kn.
 - Marina Admiral im Zentrum von Opatija: 160 Plätze bis 30 m, 4 m, UKW 17. Die Einfahrt von NO ist bei starkem auflandigem Wind schwierig.
 - Der alte Hafen von Opatija hat eine Tankstelle, ist aber voll mit einheimischen Booten.
-- Die Hafenbehörde in Opatija (Außenstelle Rijeka) hört UKW 10 und 16, Tel. +385 51 711 249. Eine eigene Hafenverwaltung betreut die kleinen Häfen von Preluk, Volosko, Opatija, Ičići, Ika, Lovran, Medveja bis Mošćenička Draga.
+- Die Hafenbehörde in Opatija (Außenstelle Rijeka) hört UKW 10 und 16, Tel. +385 51 711 249. Eine eigene Hafenverwaltung betreut die kleinen Häfen von Preluk, Volosko, Opatija, Ičići, Ika, Lovran, Medveja bis Mošćenička Draga. [@src-nga-pub132-2020-stand2024, Abschn. 11.40, S. 189–190; @src-nga-pub132-2020-stand2024, Abschn. 11.26, S. 185]
 
 [QUELLE PRÜFEN: Liegeplätze für Yachten in Rijeka und Stand der dortigen ACI-Marina]
 

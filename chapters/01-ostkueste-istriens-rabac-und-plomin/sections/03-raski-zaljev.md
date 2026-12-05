@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Raški zaljev (44°59'N, 14°05'E) öffnet sich zwischen Rt Ubac mit Leuchtfeuer, 3,5 sm WSW von Rt Crna Punta, und Rt Mulac, 0,5 sm WSW. Die unregelmäßige, schmale und tiefe Bucht reicht etwa 6 sm nach Norden. Geankert werden kann fast überall; am besten liegt man in den geschützten Buchten der Ostseite. Etwa 0,2 sm südlich des Dorfs Trget, 4,7 sm nördlich von Rt Ubac, ankert man auf 16 m, Schlick und Kies. Am Buchtende liegt Bršica (Raša) mit kleiner Kohlenverladung.
+Der Raški zaljev (44°59'N, 14°05'E) öffnet sich zwischen Rt Ubac mit Leuchtfeuer, 3,5 sm WSW von Rt Crna Punta, und Rt Mulac, 0,5 sm WSW. Die unregelmäßige, schmale und tiefe Bucht reicht etwa 6 sm nach Norden. Geankert werden kann fast überall; am besten liegt man in den geschützten Buchten der Ostseite. Etwa 0,2 sm südlich des Dorfs Trget, 4,7 sm nördlich von Rt Ubac, ankert man auf 16 m, Schlick und Kies. Am Buchtende liegt Bršica (Raša) mit kleiner Kohlenverladung. [@src-nga-pub132-2020-stand2024, Abschn. 11.45, S. 191–192]
 
 - In der Bucht sind örtliche Missweisungsstörungen gemeldet.
 - Entlang der Ufer liegen unbezeichnete Muschelzuchten.

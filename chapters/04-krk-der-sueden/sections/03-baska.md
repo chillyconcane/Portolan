@@ -27,4 +27,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die Baščanska draga (44°58'N, 14°45'E) öffnet sich an der Südostspitze von Krk zwischen Rt Škuljica mit Leuchtfeuer und Rt Rebica, 0,3 sm ONO. Am Buchtende liegt unter steilen Hängen der kleine Badeort Baška mit einem kleinen Hafen für die örtlichen Fähren. Größere Schiffe ankern nahe dem Buchtende etwa 0,3 sm SO des Orts auf 20 bis 30 m, weicher Schlick, geschützt außer gegen SO. Der Hafen hört nach der Vorlage UKW-Kanal 10 und 16 ab (Stand 2011).
+Die Baščanska draga (44°58'N, 14°45'E) öffnet sich an der Südostspitze von Krk zwischen Rt Škuljica mit Leuchtfeuer und Rt Rebica, 0,3 sm ONO. Am Buchtende liegt unter steilen Hängen der kleine Badeort Baška mit einem kleinen Hafen für die örtlichen Fähren. Größere Schiffe ankern nahe dem Buchtende etwa 0,3 sm SO des Orts auf 20 bis 30 m, weicher Schlick, geschützt außer gegen SO. Der Hafen hört nach der Vorlage UKW-Kanal 10 und 16 ab (Stand 2011). [@src-nga-pub132-2020-stand2024, Abschn. 11.31, S. 187]
