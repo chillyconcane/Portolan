@@ -56,6 +56,32 @@
       "sha256": "e4699bd411ee59eda46d2b29839ca17cd2a9dbc9eeb9f3f2efc27a65a8a995df",
       "status": "raw_unedited_not_approved",
       "rights": "Nutzungsrechte vor Buchveröffentlichung prüfen"
+    },
+    {
+      "book": "buch/test-golf-von-venedig",
+      "section": "sec-01-03-das-delta",
+      "kind": "ZEICHNUNG",
+      "caption": "Punta della Maestra Light (Zeichnung)",
+      "source": "Eigene schematische Zeichnung nach der Beschreibung in NGA Sailing Directions (Enroute) Pub. 131, Western Mediterranean, 19. Auflage 2025, korrigiert 05.07.2025, Abschn. 19.4, S. 453–454; NGA-Foto als Anschauung",
+      "file": "research/graphics/venedig/zeichnungen/zeichnung-punta-della-maestra-light.svg",
+      "file_png": "research/graphics/venedig/zeichnungen/zeichnung-punta-della-maestra-light.png",
+      "sha256": "d3ba2149ef93cf01bd7477f7c75a6a95b5325de34c99e28a1506b89c8781f810",
+      "status": "draft_not_approved",
+      "rights": "Eigene Zeichnung; Bildfreigabe ausstehend",
+      "replaces_photo": true
+    },
+    {
+      "book": "buch/test-golf-von-venedig",
+      "section": "sec-05-05-lignano",
+      "kind": "ZEICHNUNG",
+      "caption": "Punta del Tagliamento Light (Zeichnung)",
+      "source": "Eigene schematische Zeichnung nach der Beschreibung in NGA Sailing Directions (Enroute) Pub. 131, Western Mediterranean, 19. Auflage 2025, korrigiert 05.07.2025, Abschn. 19.12, S. 463–465; NGA-Foto als Anschauung",
+      "file": "research/graphics/venedig/zeichnungen/zeichnung-punta-del-tagliamento-light.svg",
+      "file_png": "research/graphics/venedig/zeichnungen/zeichnung-punta-del-tagliamento-light.png",
+      "sha256": "b6031cc2ec068340b235db80d1b8b665d777917d075be9c5394c19c26cc511dc",
+      "status": "draft_not_approved",
+      "rights": "Eigene Zeichnung; Bildfreigabe ausstehend",
+      "replaces_photo": true
     }
   ]
 }
