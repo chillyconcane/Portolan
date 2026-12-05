@@ -1,12 +1,5 @@
-upstream: ploeffler/GhostWriter@v1.8.8
-version: 1.8.8
-commit: caa0d7753cfa84bd0ab4f0b49820f72a64a0bba3
-updated_at: '2026-12-05T04:45:12Z'
-skipped_workflows:
-- .github/workflows/site.yml
-migration:
-  from: null
-  to: null
-  changes:
-  - 'Plugin „erinnerung“ eingeschaltet (genutzt: material)'
-  at: '2026-12-05T04:45:10Z'
+upstream: ploeffler/GhostWriter@v1.8.9
+version: 1.8.9
+commit: 4c6628d4d6652885987ea72bd67d75c1f8754dc3
+updated_at: '2026-12-05T16:58:05Z'
+skipped_workflows: []
