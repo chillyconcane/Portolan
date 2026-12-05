@@ -22,6 +22,12 @@ Patitiri und Nationalpark nach der Originalquelle und den genannten Ergänzungsq
 
 NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.16.1,16.9–16.17; gedruckte S.247,249–250, PDF-S.236,238–239.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Quellenabgleich 05.12.2026 (von Hand, nicht-optisch, Entwurf):** NGA Pub. 132 (2020) beschreibt Patitiri nicht; Abschn. 16.1, gedr. S. 247 (PDF-S. 236), nennt nur das Meeresschutzgebiet. Feuerliste 2011: Nr. 16470–16471, S. 286. Amtlich: NECCA (Abruf 04.12.2026, Zitat beibehalten). Ergänzend: Noonsite und mySea (Suchauszüge): Liegeplätze beiderseits des Fähranlegers, Schwell durch Fähren; Tiefenangaben widersprüchlich (1,5–4 m), daher nicht übernommen. Hafenordnung und Gebühren offen. Webquellen am 05.12.2026 nur über Suchauszüge geprüft; die Seiten selbst waren aus der Arbeitsumgebung nicht abrufbar (Netzsperre), daher nicht vollständig geprüft. Feuer nur aus List of Lights Pub. 113, Ausgabe 2011; eine neuere Feuerliste fehlt. Keine Freigabe.
+
 ## Manuskript
 
-Die heutige Parkverwaltung nennt Patitiri als Hauptort und Hafen von Alonnisos. Ihr Zuständigkeitsbereich umfasst neben Alonnisos unter anderem Peristera, Kyra Panagia, Gioura, Psathoura, Piperi und Skantzoura. Für die sensible Zone A besteht ein Eintrittsverfahren. Die Webseite beschreibt damit die Verwaltung und Besuchsordnung; aus ihr werden keine Tiefen oder Kaiabmessungen Patitiris abgeleitet. [@src-necca-sporades-20261204]
+Den Hafen von Patitiri beschreiben die Sailing Directions nicht; sie vermerken nur, dass die Inselgruppe in einem Meeresschutzgebiet liegt. [@src-nga-pub132-2020-stand2024, Abschn. 16.1, S. 247]
+
+Die Feuerliste in der Ausgabe 2011 führt in der Bucht von Patitiri Fl.G. 1.5s am Wellenbrecherkopf und Fl.R. 1.5s an der Westseite der Bucht, beide in 8–10 m Höhe mit 3 sm Tragweite. [@src-nga-pub113-2011, Nr. 16470–16471, S. 286]
+
+Die heutige Parkverwaltung der Umweltagentur NECCA nennt Patitiri als Hauptort und Hafen von Alonnisos. Ihr Zuständigkeitsbereich umfasst neben Alonnisos unter anderem Peristera, Kyra Panagia, Gioura, Psathoura, Piperi und Skantzoura. Für die streng geschützte Zone A gilt ein Eintrittsverfahren. Tiefen und Kaimaße für Patitiri nennt die Verwaltung nicht. [@src-necca-sporades-20261204]
