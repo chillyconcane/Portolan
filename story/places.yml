@@ -1,0 +1,67 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen und in NGA Pub. 132 (2020)
+# mit eigener Koordinate eingeführt werden; Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm).
+# Keine Positionen für Inseln, Buchten, Golfe, Durchfahrten und Regionen. aliases: Namensform der NGA (BGN-Umschrift).
+places:
+- id: pl-ithaka-insel
+  name: Ithaka
+  kind: Insel
+  aliases:
+  - Nisos Ithaki
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-frikes-bucht
+  name: Frikes
+  kind: Bucht
+  aliases:
+  - Ormos Frikes
+  sections:
+  - sec-01-02-vathi-und-frikes
+- id: pl-fiskardo-kap
+  name: Fiskardo
+  kind: Kap
+  aliases:
+  - Akra Fiskardho
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.46667
+    lon: 20.58333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 8.5, S. 134, PDF-S. 135: Akra Fiskardho 38°28''N, 20°35''E; Quellenabgleich 05.12.2026'
+- id: pl-sami-bucht
+  name: Sami
+  kind: Bucht
+  aliases:
+  - Ormos Samis
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-kapri-kap
+  name: Kapri
+  kind: Kap
+  aliases:
+  - Akra Kapri
+  sections:
+  - sec-03-02-poros-und-die-suedostkueste
+  position:
+    lat: 38.11667
+    lon: 20.81667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 8.5, S. 134, PDF-S. 135: Akra Kapri 38°07''N, 20°49''E; Quellenabgleich 05.12.2026'
+- id: pl-mounda-kap
+  name: Mounda
+  kind: Kap
+  aliases:
+  - Akra Mounda
+  sections:
+  - sec-04-03-vardiani-und-suedliche-anfahrt
+  position:
+    lat: 38.06667
+    lon: 20.78333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 8.2, S. 133, PDF-S. 134: Akra Mounda 38°04''N, 20°47''E; Quellenabgleich 05.12.2026'
