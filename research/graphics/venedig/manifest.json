@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "graphics": [
+    {
+      "book": "buch/test-golf-von-venedig",
+      "section": "sec-03-02-kanaele-zur-stadt",
+      "kind": "FOTO",
+      "caption": "Piazza San Marco",
+      "source": "NGA Sailing Directions (Enroute) Pub. 131, Western Mediterranean, 19. Auflage 2025, korrigiert 05.07.2025",
+      "source_url": "https://msi.nga.mil/Publications/SDEnroute",
+      "pdf_page": 462,
+      "printed_page": 457,
+      "file": "research/graphics/venedig/FOTO-piazza-san-marco-sec-03-02-kanaele-zur-stadt-pub131-pdf462.jpg",
+      "sha256": "6f6fa1082b2e38d7e619c6606af4b3534a7b55b53d754c9ea9e54f3fe30b3a9f",
+      "status": "raw_unedited_not_approved",
+      "rights": "Nutzungsrechte vor Buchveröffentlichung prüfen"
+    },
+    {
+      "book": "buch/test-golf-von-venedig",
+      "section": "sec-05-05-lignano",
+      "kind": "FOTO",
+      "caption": "Punta del Tagliamento Light",
+      "source": "NGA Sailing Directions (Enroute) Pub. 131, Western Mediterranean, 19. Auflage 2025, korrigiert 05.07.2025",
+      "source_url": "https://msi.nga.mil/Publications/SDEnroute",
+      "pdf_page": 470,
+      "printed_page": 465,
+      "file": "research/graphics/venedig/FOTO-punta-del-tagliamento-light-sec-05-05-lignano-pub131-pdf470.jpg",
+      "sha256": "4c5251d853217903ca99884ee0bb163e0740d426aa8a361947302d1268109f7f",
+      "status": "raw_unedited_not_approved",
+      "rights": "Nutzungsrechte vor Buchveröffentlichung prüfen"
+    },
+    {
+      "book": "buch/test-golf-von-venedig",
+      "section": "sec-01-03-das-delta",
+      "kind": "FOTO",
+      "caption": "Punta della Maestra Light",
+      "source": "NGA Sailing Directions (Enroute) Pub. 131, Western Mediterranean, 19. Auflage 2025, korrigiert 05.07.2025",
+      "source_url": "https://msi.nga.mil/Publications/SDEnroute",
+      "pdf_page": 459,
+      "printed_page": 454,
+      "file": "research/graphics/venedig/FOTO-punta-della-maestra-light-sec-01-03-das-delta-pub131-pdf459.jpg",
+      "sha256": "ff4b05dc97913c3759537d684b7782c7afc9fcd15d8d011250e80c05b4159bf5",
+      "status": "raw_unedited_not_approved",
+      "rights": "Nutzungsrechte vor Buchveröffentlichung prüfen"
+    },
+    {
+      "book": "buch/test-golf-von-venedig",
+      "section": "sec-05-03-caorle",
+      "kind": "SKIZZE",
+      "caption": "Campanile di Caorle bearing 095°",
+      "source": "NGA Sailing Directions (Enroute) Pub. 131, Western Mediterranean, 19. Auflage 2025, korrigiert 05.07.2025",
+      "source_url": "https://msi.nga.mil/Publications/SDEnroute",
+      "pdf_page": 461,
+      "printed_page": 456,
+      "file": "research/graphics/venedig/SKIZZE-campanile-di-caorle-sec-05-03-caorle-pub131-pdf461.png",
+      "sha256": "e4699bd411ee59eda46d2b29839ca17cd2a9dbc9eeb9f3f2efc27a65a8a995df",
+      "status": "raw_unedited_not_approved",
+      "rights": "Nutzungsrechte vor Buchveröffentlichung prüfen"
+    }
+  ]
+}
