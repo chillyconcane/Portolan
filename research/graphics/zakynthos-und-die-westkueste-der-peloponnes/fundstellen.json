@@ -1,0 +1,30 @@
+[
+  {
+    "file": "research/graphics/zakynthos-und-die-westkueste-der-peloponnes/FOTO-katakolon-light-sec-04-01-ueberblick-pub132-pdf126.jpeg",
+    "kind": "FOTO",
+    "caption_original": "Katakolon Light",
+    "source": "NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024)",
+    "pdf_page": 126,
+    "printed_page": 123,
+    "book": "buch/revier-ionisches-meer-zakynthos-und-die-westkueste-der-peloponnes",
+    "section_id": "sec-04-01-ueberblick",
+    "sha256": "1554858040fde8f69e90e28bf29cce2d34dd9092af6f7c6a20402377da358287",
+    "check": "byte-gleich mit dem Bildobjekt der PDF (xref 512)",
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+  },
+  {
+    "file": "research/graphics/zakynthos-und-die-westkueste-der-peloponnes/SKIZZE-akra-krioneri-light-sec-01-01-ueberblick-pub132-pdf127.png",
+    "kind": "SKIZZE",
+    "caption_original": "Akra Krioneri Light",
+    "source": "NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024)",
+    "pdf_page": 127,
+    "printed_page": 124,
+    "book": "buch/revier-ionisches-meer-zakynthos-und-die-westkueste-der-peloponnes",
+    "section_id": "sec-01-01-ueberblick",
+    "sha256": "53ce1dfbdec9c5849913ee699f921e61b77db55f0f444e388ffa5b27ea1643f2",
+    "check": "byte-gleich mit dem Bildobjekt der PDF (xref 517)",
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+  }
+]

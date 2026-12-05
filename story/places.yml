@@ -1,0 +1,76 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen und in NGA Pub. 132 (2020)
+# mit eigener Koordinate eingeführt werden; Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm).
+# Keine Positionen für Inseln, Buchten, Golfe, Durchfahrten und Regionen. aliases: Namensform der NGA (BGN-Umschrift).
+places:
+- id: pl-zakynthos-insel
+  name: Zakynthos
+  kind: Insel
+  aliases:
+  - Nisos Zakinthos
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-nationalpark-zustaendige-stelle
+- id: pl-tripiti-kap
+  name: Tripiti
+  kind: Kap
+  aliases:
+  - Akra Tripiti
+  sections:
+  - sec-03-02-aeussere-gefahren
+  position:
+    lat: 37.83333
+    lon: 21.1
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.13, S. 124, PDF-S. 127: Akra Tripiti 37°50''N, 21°06''E; Quellenabgleich 05.12.2026'
+- id: pl-katakolou-kap
+  name: Katakolou
+  kind: Kap
+  aliases:
+  - Akra Katakolou
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.63333
+    lon: 21.31667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.9, S. 123, PDF-S. 126: Akra Katakolou 37°38''N, 21°19''E; Quellenabgleich 05.12.2026'
+- id: pl-katakolo
+  name: Katakolo
+  kind: Ort
+  aliases:
+  - Katakolon
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.65
+    lon: 21.31667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.10, S. 123, PDF-S. 126: Katakolon 37°39''N, 21°19''E; Quellenabgleich 05.12.2026'
+- id: pl-marathos-kap
+  name: Marathos
+  kind: Kap
+  aliases:
+  - Akra Marathos
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-kyparissia-quellenluecke
+  position:
+    lat: 37.05
+    lon: 21.56667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.9, S. 123, PDF-S. 126: Akra Marathos 37°03''N, 21°34''E; Quellenabgleich 05.12.2026'
+- id: pl-strofaden-inseln
+  name: Strofaden
+  kind: Inseln
+  aliases:
+  - Nisoi Strofadhes
+  sections:
+  - sec-05-01-ueberblick
