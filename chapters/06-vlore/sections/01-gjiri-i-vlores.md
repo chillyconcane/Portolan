@@ -23,6 +23,8 @@ Gji i Vlorës, Hafen und Marina Vlorë, Kep i Treporteve.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.4, S. 9; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.6, S. 149; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.5, S. 9. Zahlen, Wind- und Funkangaben: 7 von 7 in der Quelle bestätigt. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Der Gjiri i Vlorës (Bucht von Valona, 40°24'N, 19°26'E) öffnet sich zwischen Kep i Karlovecit und Kep i Treporteve, 5,2 sm NO. Die große Bucht reicht bis 9 sm nach SO und ist etwa 5 sm breit. Die Westseite bildet die hohe, fast senkrechte Halbinsel Karaburun, die von Kep i Gjuhëzës nach SO zieht. Die Ostseite besteht überwiegend aus weißen Sandstränden mit Dünen dahinter. Im Südosten liegen Hügel, das Buchtende ist flach, bewaldet und stellenweise sumpfig.

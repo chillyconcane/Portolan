@@ -1,0 +1,16 @@
+[
+  {
+    "file": "research/graphics/albanien/SKIZZE-durres-from-ssw-sec-04-02-durres-pub132-pdf149.png",
+    "kind": "SKIZZE",
+    "caption_original": "Durres from SSW",
+    "source": "NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024)",
+    "pdf_page": 149,
+    "printed_page": 149,
+    "book": "buch/test-albanien",
+    "section_id": "sec-04-02-durres",
+    "sha256": "45fe9247f80928862f6b789ca420044542735a34076e4ffb781b63e1230baf47",
+    "check": "byte-gleich mit dem Bildobjekt der PDF (xref 612)",
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+  }
+]

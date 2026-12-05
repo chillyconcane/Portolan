@@ -1,0 +1,170 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen;
+# Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm). Keine Positionen für Inseln, Kanäle, Buchten und Regionen.
+places:
+- id: pl-ulcinj
+  name: Ulcinj
+  kind: Ort
+  sections:
+  - sec-01-02-hrid-deran-und-die-kueste-bis-ulcinj
+  position:
+    lat: 41.91667
+    lon: 19.2
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.12, S. 152, PDF-S. 152: 41°55''N, 19°12''E; Quellenabgleich 05.12.2026'
+- id: pl-kep-i-rodonit
+  name: Kep i Rodonit
+  kind: Kap
+  sections:
+  - sec-01-01-bojana
+  - sec-02-01-drin-bucht
+  - sec-02-02-kep-i-shengjinit
+  - sec-03-01-kep-i-rodonit
+  - sec-03-02-gji-i-lalzit
+  - sec-03-04-kueste-bis-durres
+  - sec-06-01-gjiri-i-vlores
+  position:
+    lat: 41.58333
+    lon: 19.45
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.10, S. 151, PDF-S. 151: 41°35''N, 19°27''E; Quellenabgleich 05.12.2026'
+- id: pl-pellg-i-drinit
+  name: Pellg i Drinit
+  kind: Bucht
+  sections:
+  - sec-02-01-drin-bucht
+- id: pl-kep-i-palit
+  name: Kep i Palit
+  kind: Kap
+  sections:
+  - sec-03-02-gji-i-lalzit
+  - sec-03-03-kep-i-palit
+  position:
+    lat: 41.41667
+    lon: 19.38333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.10, S. 150, PDF-S. 150: 41°25''N, 19°23''E; Quellenabgleich 05.12.2026'
+- id: pl-gji-i-durresit
+  name: Gji i Durrësit
+  kind: Bucht
+  sections:
+  - sec-04-01-gji-i-durresit
+  - sec-05-01-ueberblick
+  - sec-05-05-kep-i-lagit
+- id: pl-kep-i-treporteve
+  name: Kep i Treporteve
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-vjosa
+  - sec-05-03-kep-i-semanit
+  - sec-06-01-gjiri-i-vlores
+  position:
+    lat: 40.5
+    lon: 19.41667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.6, S. 149, PDF-S. 149: 40°30''N, 19°25''E; Quellenabgleich 05.12.2026'
+- id: pl-lumi-i-vjoses
+  name: Lumi i Vjosës
+  kind: Fluss
+  sections:
+  - sec-05-02-vjosa
+- id: pl-kep-i-semanit
+  name: Kep i Semanit
+  kind: Kap
+  sections:
+  - sec-05-03-kep-i-semanit
+  - sec-05-04-seman-und-shkumbin
+  position:
+    lat: 40.8
+    lon: 19.36667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.7, S. 149, PDF-S. 149: 40°48''N, 19°22''E; Quellenabgleich 05.12.2026'
+- id: pl-vlore
+  name: Vlorë
+  kind: Ort
+  sections:
+  - sec-06-01-gjiri-i-vlores
+  - sec-06-02-vlore
+  - sec-06-03-warnungen-der-vorlage
+  - sec-07-01-karaburun
+  position:
+    lat: 40.46667
+    lon: 19.5
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.5, S. 148, PDF-S. 148: 40°28''N, 19°30''E; Quellenabgleich 05.12.2026'
+- id: pl-kep-i-karlovecit
+  name: Kep i Karlovecit
+  kind: Kap
+  sections:
+  - sec-06-01-gjiri-i-vlores
+  - sec-06-02-vlore
+  - sec-07-01-karaburun
+  - sec-07-02-sazan
+  position:
+    lat: 40.43333
+    lon: 19.33333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.2, S. 148, PDF-S. 148: 40°26''N, 19°20''E; Quellenabgleich 05.12.2026'
+- id: pl-kep-i-gjuhezes
+  name: Kep i Gjuhëzës
+  kind: Kap
+  sections:
+  - sec-06-01-gjiri-i-vlores
+  - sec-07-01-karaburun
+  - sec-08-01-ueberblick
+  position:
+    lat: 40.41667
+    lon: 19.3
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.2, S. 148, PDF-S. 148: 40°25''N, 19°18''E; Quellenabgleich 05.12.2026'
+- id: pl-ishulli-i-sazanit
+  name: Ishulli i Sazanit
+  kind: Insel
+  sections:
+  - sec-07-02-sazan
+- id: pl-porto-san-nicolo
+  name: Porto San Nicolo
+  kind: Hafen
+  sections:
+  - sec-07-02-sazan
+  position:
+    lat: 40.5
+    lon: 19.28333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.3, S. 148, PDF-S. 148: 40°30''N, 19°17''E; Quellenabgleich 05.12.2026'
+- id: pl-porte-e-palermos
+  name: Portë e Palermos
+  kind: Ort
+  sections:
+  - sec-08-02-porto-palermo
+  position:
+    lat: 40.05
+    lon: 19.78333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.2, S. 147, PDF-S. 147: 40°03''N, 19°47''E; Quellenabgleich 05.12.2026'
+- id: pl-gji-i-sarandes
+  name: Gji i Sarandës
+  kind: Bucht
+  sections:
+  - sec-09-02-kep-i-kefali
+  - sec-09-03-gji-i-sarandes

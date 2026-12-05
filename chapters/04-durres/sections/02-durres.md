@@ -23,6 +23,8 @@ Ansteuerung, Handelshafen, Liegeplätze für Yachten, Gji i Durrësit.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.9, S. 149. Zahlen, Wind- und Funkangaben: 9 von 9 in der Quelle bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 Der Hafen von Durrës (41°19'N, 19°27'E) liegt dicht östlich von Kep i Durrësit, durch Wellenbrecher geschützt. Er ist der größte Hafen Albaniens und Handelszentrum für Tirana.

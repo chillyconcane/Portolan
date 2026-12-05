@@ -23,6 +23,8 @@ Flussmündungen von Shkumbin, Seman und Vjosa, Lagune von Karavasta, Untiefen.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.7, S. 149. Zahlen, Wind- und Funkangaben: 4 von 4 in der Quelle bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 Kep i Semanit (40°48'N, 19°22'E), 18 sm nördlich von Kep i Treporteve, ist ein flacher Vorsprung, der bei schlechtem Wetter überflutet wird. Auf ihm stehen mehrere Gebäude, er soll aber schwer zu erkennen sein. Von seiner Nordseite reicht eine etwa 1 sm lange Sandzunge; zwischen ihr und der Küste liegt das natürliche Becken Skelë e Semanit, das örtliche Fahrzeuge als Ankerplatz nutzen.
