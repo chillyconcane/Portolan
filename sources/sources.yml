@@ -431,3 +431,107 @@ references:
       - 12
       - 4
   note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
+- id: src-web-olk-marinas
+  type: webpage
+  title: Marinas
+  author:
+  - literal: Hafengesellschaft Kavala (Ο.Λ.Κ.)
+  URL: https://www.portkavala.gr/en/marinas-port/
+  accessed: &id003
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026). Abruf 05.12.2026 über Suchauszug; Seite aus der Arbeitsumgebung nicht direkt abrufbar.
+  gw:
+    kind: web
+- id: src-web-olk-dienste
+  type: webpage
+  title: Services
+  author:
+  - literal: Hafengesellschaft Kavala (Ο.Λ.Κ.)
+  URL: https://www.portkavala.gr/en/services/
+  accessed: *id003
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026). Abruf 05.12.2026 über Suchauszug; Seite aus der Arbeitsumgebung nicht direkt abrufbar.
+  gw:
+    kind: web
+- id: src-web-olk-tarif
+  type: webpage
+  title: Regulations – Tariff
+  author:
+  - literal: Hafengesellschaft Kavala (Ο.Λ.Κ.)
+  URL: https://www.portkavala.gr/en/services/regulations-invoices/
+  accessed: *id003
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026). Abruf 05.12.2026 über Suchauszug; Seite aus der Arbeitsumgebung nicht direkt abrufbar.
+  gw:
+    kind: web
+- id: src-web-olk-hafensystem
+  type: webpage
+  title: Port system
+  author:
+  - literal: Hafengesellschaft Kavala (Ο.Λ.Κ.)
+  URL: https://www.portkavala.gr/en/port-system/
+  accessed: *id003
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026). Abruf 05.12.2026 über Suchauszug; Seite aus der Arbeitsumgebung nicht direkt abrufbar.
+  gw:
+    kind: web
+- id: src-web-olk-keramoti
+  type: webpage
+  title: Port of Keramoti
+  author:
+  - literal: Hafengesellschaft Kavala (Ο.Λ.Κ.)
+  URL: https://www.portkavala.gr/en/port-system/port-keramoti/
+  accessed: *id003
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026). Abruf 05.12.2026 über Suchauszug; Seite aus der Arbeitsumgebung nicht direkt abrufbar.
+  gw:
+    kind: web
+- id: src-web-olk-keramoti-baggerung
+  type: webpage
+  title: Εκβάθυνση στο Λιμάνι Κεραμωτής (Ausbaggerung im Hafen Keramoti)
+  author:
+  - literal: Hafengesellschaft Kavala (Ο.Λ.Κ.)
+  URL: https://www.portkavala.gr/ekvathynsi-sto-limani-keramotis/
+  accessed: *id003
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026). Abruf 05.12.2026 über Suchauszug; Seite aus der Arbeitsumgebung nicht direkt abrufbar.
+  gw:
+    kind: web
+- id: src-web-hcg-limenikes-arches
+  type: webpage
+  title: Λιμενικές Αρχές (Verzeichnis der Hafenbehörden)
+  author:
+  - literal: Hellenische Küstenwache
+  URL: https://www.hcg.gr/el/epikoinwnia/limenikes-arxes/
+  accessed: *id003
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026). Abruf 05.12.2026 über Suchauszug; Seite aus der Arbeitsumgebung nicht direkt abrufbar.
+  gw:
+    kind: web
+- id: src-web-ola-kleinboote
+  type: webpage
+  title: Vessels docking special regulation (Sonderregelung Kleinboothafen)
+  author:
+  - literal: Hafengesellschaft Alexandroupolis (ΟΛΑ)
+  URL: https://ola-sa.gr/en/regulations/eidikos-kanonismos-ellimenismoy-mikron-skafon/
+  accessed: *id003
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026). Abruf 05.12.2026 über Suchauszug; Seite aus der Arbeitsumgebung nicht direkt abrufbar.
+  gw:
+    kind: web
+- id: src-web-necca-nestos-vistonida
+  type: webpage
+  title: Management Unit of Nestos Delta, Vistonida, Ismarida and Rhodope National Parks
+  author:
+  - literal: NECCA (Naturschutzbehörde Griechenland)
+  URL: https://necca.gov.gr/en/mdpp/management-unit-of-nestos-delta-vistonida-ismarida-and-rhodope-national-parks/
+  accessed: *id003
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026). Abruf 05.12.2026 über Suchauszug; Seite aus der Arbeitsumgebung nicht direkt abrufbar.
+  gw:
+    kind: web
+- id: src-web-n2k-gr1150010
+  type: webpage
+  title: Natura 2000 Standard Data Form GR1150010
+  author:
+  - literal: Europäische Umweltagentur
+  URL: https://natura2000.eea.europa.eu/natura2000/SDF.aspx?site=GR1150010
+  accessed: *id003
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026). Abruf 05.12.2026 über Suchauszug; Seite aus der Arbeitsumgebung nicht direkt abrufbar.
+  gw:
+    kind: web
