@@ -1,0 +1,244 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen;
+# Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm). Keine Positionen für Inseln, Kanäle, Buchten und Regionen.
+places:
+- id: pl-rt-petka
+  name: Rt Petka
+  kind: Kap
+  sections:
+  - sec-01-01-ansteuerung-von-dubrovnik
+  position:
+    lat: 42.65
+    lon: 18.05
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.28, S. 157, PDF-S. 157: 42°39''N, 18°03''E; Quellenabgleich 05.12.2026'
+- id: pl-hridi-grebeni
+  name: Hridi Grebeni
+  kind: Felsen
+  sections:
+  - sec-01-01-ansteuerung-von-dubrovnik
+  - sec-01-02-einfahrt
+  - sec-02-03-zupski-zaljev
+  position:
+    lat: 42.58333
+    lon: 18.21667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.28, S. 158, PDF-S. 158: 42°35''N, 18°13''E; Quellenabgleich 05.12.2026'
+- id: pl-uvala-sumartin
+  name: Uvala Šumartin
+  kind: Bucht
+  sections:
+  - sec-01-01-ansteuerung-von-dubrovnik
+  position:
+    lat: 42.65
+    lon: 18.05
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.29, S. 158, PDF-S. 158: 42°39''N, 18°03''E; Quellenabgleich 05.12.2026'
+- id: pl-rt-jubuka
+  name: Rt Jubuka
+  kind: Kap
+  sections:
+  - sec-02-01-molunat
+  position:
+    lat: 42.45
+    lon: 18.41667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.26, S. 156, PDF-S. 156: 42°27''N, 18°25''E; Quellenabgleich 05.12.2026'
+- id: pl-rt-sustjepan
+  name: Rt Sustjepan
+  kind: Kap
+  sections:
+  - sec-02-02-cavtat
+  - sec-02-03-zupski-zaljev
+  position:
+    lat: 42.58333
+    lon: 18.21667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.26, S. 156, PDF-S. 156: 42°35''N, 18°13''E; Quellenabgleich 05.12.2026'
+- id: pl-boka-kotorska
+  name: Boka Kotorska
+  kind: Golf
+  sections:
+  - sec-03-01-boka-kotorska
+  - sec-04-02-tivatski-zaliv
+  - sec-05-04-kotor
+- id: pl-meljine
+  name: Meljine
+  kind: Ort
+  sections:
+  - sec-03-03-topaljski-zaliv
+  position:
+    lat: 42.45
+    lon: 18.56667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.21, S. 155, PDF-S. 155: 42°27''N, 18°34''E; Quellenabgleich 05.12.2026'
+- id: pl-zelenika
+  name: Zelenika
+  kind: Ort
+  sections:
+  - sec-03-03-topaljski-zaliv
+  position:
+    lat: 42.45
+    lon: 18.58333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.21, S. 155, PDF-S. 155: 42°27''N, 18°35''E; Quellenabgleich 05.12.2026'
+- id: pl-tivatski-zaliv
+  name: Tivatski zaliv
+  kind: Bucht
+  sections:
+  - sec-04-01-kumborski-tjesnac
+  - sec-04-02-tivatski-zaliv
+  - sec-04-03-tivat
+  - sec-04-04-verige
+- id: pl-tivat
+  name: Tivat
+  kind: Ort
+  sections:
+  - sec-03-03-topaljski-zaliv
+  - sec-04-03-tivat
+  position:
+    lat: 42.43333
+    lon: 18.7
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.23, S. 155, PDF-S. 155: 42°26''N, 18°42''E; Quellenabgleich 05.12.2026'
+- id: pl-risan
+  name: Risan
+  kind: Ort
+  sections:
+  - sec-05-02-morinjski-zaliv-und-risan
+  position:
+    lat: 42.51667
+    lon: 18.7
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.24, S. 155, PDF-S. 155: 42°31''N, 18°42''E; Quellenabgleich 05.12.2026'
+- id: pl-kotor
+  name: Kotor
+  kind: Ort
+  sections:
+  - sec-03-03-topaljski-zaliv
+  - sec-05-03-kotorski-zaliv
+  - sec-05-04-kotor
+  position:
+    lat: 42.41667
+    lon: 18.76667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.25, S. 155, PDF-S. 155: 42°25''N, 18°46''E; Quellenabgleich 05.12.2026'
+- id: pl-zaliv-traste
+  name: Zaliv Trašte
+  kind: Bucht
+  sections:
+  - sec-06-01-zaliv-traste
+- id: pl-uvala-jaz
+  name: Uvala Jaz
+  kind: Bucht
+  sections:
+  - sec-06-03-uvala-jaz-und-uvala-trsteno
+  - sec-06-04-budva
+  position:
+    lat: 42.28333
+    lon: 18.81667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.18, S. 154, PDF-S. 154: 42°17''N, 18°49''E; Quellenabgleich 05.12.2026'
+- id: pl-luka-budva
+  name: Luka Budva
+  kind: Hafen
+  sections:
+  - sec-06-04-budva
+  position:
+    lat: 42.28333
+    lon: 18.83333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.17, S. 153, PDF-S. 153: 42°17''N, 18°50''E; Quellenabgleich 05.12.2026'
+- id: pl-uvala-mala-luka
+  name: Uvala Mala Luka
+  kind: Bucht
+  sections:
+  - sec-06-05-sveti-nikola-und-sveti-stefan
+  position:
+    lat: 42.26667
+    lon: 18.86667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.16, S. 153, PDF-S. 153: 42°16''N, 18°52''E; Quellenabgleich 05.12.2026'
+- id: pl-spicanski-zaliv
+  name: Spičanski zaliv
+  kind: Bucht
+  sections:
+  - sec-07-01-kueste-noerdlich-von-bar
+- id: pl-crni-rt
+  name: Crni Rt
+  kind: Kap
+  sections:
+  - sec-07-01-kueste-noerdlich-von-bar
+  - sec-07-02-barski-zaliv-und-bar
+  position:
+    lat: 42.13333
+    lon: 19.01667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.15, S. 153, PDF-S. 153: 42°08''N, 19°01''E; Quellenabgleich 05.12.2026'
+- id: pl-rt-mendre
+  name: Rt Mendre
+  kind: Kap
+  sections:
+  - sec-07-03-rt-mendre-und-ulcinj
+  - sec-07-04-ulcinj
+  position:
+    lat: 41.95
+    lon: 19.15
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.13, S. 152, PDF-S. 152: 41°57''N, 19°09''E; Quellenabgleich 05.12.2026'
+- id: pl-rt-volujica
+  name: Rt Volujica
+  kind: Kap
+  sections:
+  - sec-07-01-kueste-noerdlich-von-bar
+  - sec-07-02-barski-zaliv-und-bar
+  - sec-07-03-rt-mendre-und-ulcinj
+  position:
+    lat: 42.08333
+    lon: 19.06667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.13, S. 152, PDF-S. 152: 42°05''N, 19°04''E; Quellenabgleich 05.12.2026'
+- id: pl-ulcinj
+  name: Ulcinj
+  kind: Ort
+  sections:
+  - sec-07-03-rt-mendre-und-ulcinj
+  - sec-07-04-ulcinj
+  position:
+    lat: 41.91667
+    lon: 19.2
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.12, S. 152, PDF-S. 152: 41°55''N, 19°12''E; Quellenabgleich 05.12.2026'

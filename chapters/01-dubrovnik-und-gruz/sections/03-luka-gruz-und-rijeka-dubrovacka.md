@@ -23,6 +23,8 @@ Rt Bat, Luka Gruž, Marina in der Rijeka dubrovačka, Altstadthafen, Lokrum.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.31, S. 158–161. Zahlen, Wind- und Funkangaben: 3 von 3 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Die **Luka Gruž** (42°40'N, 18°05'E), der Haupthafen von Dubrovnik, reicht 0,9 sm nach SO von Rt Kantafig. An der Ostseite liegt der Stadtteil Gruž mit vielen hohen Gebäuden, an der Westseite Lapad mit Villen und Hotels. Die Bucht ist gegen alle Winde geschützt außer gegen die Bora, die hier mit außergewöhnlicher Gewalt weht. In der Zufahrt ist es 35 m tief. Mehrere Wracks liegen in der Bucht und sind mit Tonnen bezeichnet.

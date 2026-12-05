@@ -23,6 +23,8 @@ Uvala Jaz, Luka Budva, Sveti Nikola, Sveti Stefan.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.16, S. 153; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.15, S. 153. Zahlen, Wind- und Funkangaben: 7 von 7 in der Quelle bestätigt. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Sveti Nikola (42°16'N, 18°51'E), 121 m hoch, liegt mit der Südspitze 1,5 sm westlich von Sveti Stefan. Die Westküste ist steil und von Felsen gesäumt, die Ostküste flach und bebaut; Leuchtfeuer am Südende, Kapelle am Nordende.

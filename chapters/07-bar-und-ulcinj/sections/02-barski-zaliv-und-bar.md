@@ -23,6 +23,8 @@ Spičanski zaliv, Hafen und Marina Bar, Rt Mendre, Ulcinj.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.14, S. 152–153. Zahlen, Wind- und Funkangaben: 10 von 17 in der Quelle bestätigt; nur in anderem Quellabschnitt: 300 m; 6 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Der Barski zaliv liegt zwischen Rt Volujica und Crni Rt, 4 sm NW, vor kühnem, gebirgigem Land. Rt Volujica (42°05'N, 19°04'E), das Südeinfahrtskap, ist das Nordwestende eines gebirgigen, kahlen Vorsprungs mit auffälligen Tanks und einem Leuchtfeuer auf einem 6 m hohen Turm.

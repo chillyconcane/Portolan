@@ -23,6 +23,8 @@ Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.26, S. 156. Zahlen, Wind- und Funkangaben: 6 von 6 in der Quelle bestätigt. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Rt Jubuka (42°27'N, 18°25'E), 7 sm NW von Rt Oštro, ist das Nordwestende eines hammerkopfförmigen Vorsprungs, der 1 sm vor die Küste ragt und zwei kleine Buchten bildet. Ostrvo Molunat, 49 m hoch und mit Leuchtfeuer, ist das größere von zwei Inselchen dicht vor dem Südostende.

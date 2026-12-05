@@ -23,6 +23,8 @@ Uvala Jaz, Luka Budva, Sveti Nikola, Sveti Stefan.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.19, S. 154. Zahlen, Wind- und Funkangaben: 10 von 10 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Der Zaliv Trašte (42°22'N, 18°41'E), eine recht große Bucht, öffnet sich zwischen Rt Trašte und Rt Kočište, 1,5 sm WNW. Eine flache Landenge am Buchtende verbindet die hügelige Halbinsel an der Westseite mit dem hohen Land im SO. Die Prčja Glava, 409 m, 2,3 sm OSO von Rt Trašte, ist von Westen eine auffällige Landmarke. Rt Trašte trägt ein Leuchtfeuer; eine Bank mit 3,3 m reicht 0,3 sm nach Norden.
