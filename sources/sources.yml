@@ -383,3 +383,143 @@ references:
       - 12
       - 4
   note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
+- id: src-web-hnhs-navwarn-53-2025
+  type: webpage
+  title: '53/2025 – Μυρτώο Πέλαγος. Ανατολικές ακτές Πελοποννήσου. Αργολικός Κόλπος. Φανός εκτός λειτουργίας (ΑΕΦ 4082)'
+  author:
+  - literal: Hellenic Navy Hydrographic Service (Υδρογραφική Υπηρεσία Πολεμικού Ναυτικού)
+  URL: https://hnhs.gr/53-2025-4082/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Stelle; Warnung in der Liste „Προαγγελίες σε ισχύ“ (gültige Warnungen) am Abrufdatum. Rotes Feuer Poulithra außer Betrieb.
+  gw:
+    kind: web
+- id: src-web-hnhs-navwarn-563-2026
+  type: webpage
+  title: '563/2026 – ΝΔ Αιγαίο Πέλαγος, Αργολικός Κόλπος. Όρμος Ναυπλίου. Νέα Κίος. Εγκατάσταση νέων φανών'
+  author:
+  - literal: Hellenic Navy Hydrographic Service (Υδρογραφική Υπηρεσία Πολεμικού Ναυτικού)
+  URL: https://hnhs.gr/563-2026/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Stelle; Warnung in der Liste „Προαγγελίες σε ισχύ“ (gültige Warnungen) am Abrufdatum. Neue Feuer im Hafen Nea Kios; hebt 1774/2021 auf.
+  gw:
+    kind: web
+- id: src-web-hnhs-navwarn-78-2020
+  type: webpage
+  title: '78/2020 – ΝΔ Αιγαίο Πέλαγος. Αργολικός Κόλπος. Όρμος Ναυπλίου. Νέα Κίος. Φανός εκτός λειτουργίας'
+  author:
+  - literal: Hellenic Navy Hydrographic Service (Υδρογραφική Υπηρεσία Πολεμικού Ναυτικού)
+  URL: https://hnhs.gr/78-2020-a/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Stelle; Warnung in der Liste „Προαγγελίες σε ισχύ“ (gültige Warnungen) am Abrufdatum. Rotes Molenfeuer Nea Kios außer Betrieb; am Abrufdatum weiter in der Liste der gültigen Warnungen.
+  gw:
+    kind: web
+- id: src-web-hnhs-navwarn-1783-2023
+  type: webpage
+  title: '1783/2023 – Αργολικός Κόλπος. Κεφαλή λιμενοβραχίονα λιμένα Τολό. Φανός εκτός λειτουργίας (ΑΕΦ 4173)'
+  author:
+  - literal: Hellenic Navy Hydrographic Service (Υδρογραφική Υπηρεσία Πολεμικού Ναυτικού)
+  URL: https://hnhs.gr/1783-2023-argolikos-kolpos-kefali-limenovrachiona-limena-tolo-fanos-ektos-leitourgias-aef-4173/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Stelle; Warnung in der Liste „Προαγγελίες σε ισχύ“ (gültige Warnungen) am Abrufdatum. Rotes Feuer am Wellenbrecherkopf Tolo außer Betrieb.
+  gw:
+    kind: web
+- id: src-web-hnhs-navwarn-352-2023
+  type: webpage
+  title: '352/2023 – Αργολικός Κόλπος. Όρμος Βερβερόντα. Ημιτελής κατασκευή προβλήτας'
+  author:
+  - literal: Hellenic Navy Hydrographic Service (Υδρογραφική Υπηρεσία Πολεμικού Ναυτικού)
+  URL: https://hnhs.gr/352-2023/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Stelle; Warnung in der Liste „Προαγγελίες σε ισχύ“ (gültige Warnungen) am Abrufdatum. Unfertiger Steg 34 × 1,8 m, Gefahr für die Schifffahrt.
+  gw:
+    kind: web
+- id: src-web-hnhs-navwarn-1649-2019
+  type: webpage
+  title: '1649/2019 – Αργολικός Κόλπος. Λιμένας Χελίου. Φανός εκτός λειτουργίας'
+  author:
+  - literal: Hellenic Navy Hydrographic Service (Υδρογραφική Υπηρεσία Πολεμικού Ναυτικού)
+  URL: https://hnhs.gr/1649-2019/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Stelle; Warnung in der Liste „Προαγγελίες σε ισχύ“ (gültige Warnungen) am Abrufdatum. Grünes Feuer SE-Einfahrt Porto Cheli außer Betrieb.
+  gw:
+    kind: web
+- id: src-web-hnhs-navwarn-259-2024
+  type: webpage
+  title: '259/2024 – Αργολικός Κόλπος. Νότια Αργολίδα. Κολώνα Χηνίτσας Πορτοχέλι. Αυθαίρετη κατασκευή'
+  author:
+  - literal: Hellenic Navy Hydrographic Service (Υδρογραφική Υπηρεσία Πολεμικού Ναυτικού)
+  URL: https://hnhs.gr/259-2024-argolikos-kolpos-notia-argolida-kolona-chinitsas-portocheli-afthaireti-kataskevi/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Stelle; Warnung in der Liste „Προαγγελίες σε ισχύ“ (gültige Warnungen) am Abrufdatum. Ungenehmigter Bau 12,5 × 2,4 m, 80 m vor der Küste.
+  gw:
+    kind: web
+- id: src-web-hnhs-navwarn-1265-2026
+  type: webpage
+  title: '1265/2026 – Μυρτώο Πέλαγος. Νήσος Σπέτσαι. Φανός εκτός λειτουργίας (ΑΕΦ 4240)'
+  author:
+  - literal: Hellenic Navy Hydrographic Service (Υδρογραφική Υπηρεσία Πολεμικού Ναυτικού)
+  URL: https://hnhs.gr/1265-2026-4240/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Stelle; Warnung in der Liste „Προαγγελίες σε ισχύ“ (gültige Warnungen) am Abrufdatum. Rotes Feuer Hafen Dapia außer Betrieb, veröffentlicht 16.10.2026.
+  gw:
+    kind: web
+- id: src-web-hnhs-navwarn-1346-2023
+  type: webpage
+  title: '1346/2023 – Σαρωνικός Κόλπος. Λιμένας Ερμιόνης. Εκτέλεση λιμενικών έργων'
+  author:
+  - literal: Hellenic Navy Hydrographic Service (Υδρογραφική Υπηρεσία Πολεμικού Ναυτικού)
+  URL: https://hnhs.gr/1346-2023-saronikos-kolpos-limenas-ermionis-ektelesi-limenikon-ergon/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Stelle; Warnung in der Liste „Προαγγελίες σε ισχύ“ (gültige Warnungen) am Abrufdatum. Hafenarbeiten Ermioni ab 29.09.2023 bis auf Weiteres.
+  gw:
+    kind: web
+- id: src-web-openseamap-overpass-argolikos
+  type: webpage
+  title: 'OpenSeaMap/OpenStreetMap: Häfen und Leuchtfeuer im Argolischen Golf (Overpass-Abfrage)'
+  author:
+  - literal: OpenStreetMap-Mitwirkende
+  URL: https://overpass.kumi.systems/api/interpreter
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: 'Ergänzende, nicht amtliche Quelle, nur zum Abgleich (Datenstand 31.05.2026 bzw. 28.07.2026; Abfragevorlagen research/werkzeuge/openseamap). © OpenStreetMap-Mitwirkende, ODbL 1.0, https://www.openstreetmap.org/copyright. Feuerdaten offenbar aus der Feuerliste 2011 übernommen.'
+  gw:
+    kind: web
