@@ -1,0 +1,55 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen und in NGA Pub. 132 (2020)
+# mit eigener Koordinate eingeführt werden; Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm).
+# Keine Positionen für Inseln, Buchten, Golfe, Durchfahrten und Regionen. aliases: Namensform der NGA (BGN-Umschrift).
+places:
+- id: pl-itea
+  name: Itea
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.43333
+    lon: 22.41667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.24, S. 127, PDF-S. 130: Itea 38°26''N, 22°25''E; Quellenabgleich 05.12.2026'
+- id: pl-korinth-bucht
+  name: Korinth
+  kind: Bucht
+  aliases:
+  - Ormos Korinthou
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-loutraki-und-kabelgebiet
+  - sec-04-01-ueberblick
+- id: pl-korinth
+  name: Korinth
+  kind: Ort
+  aliases:
+  - Korinthos
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-loutraki-und-kabelgebiet
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.95
+    lon: 22.93333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.27, S. 128, PDF-S. 131: Korinthos 37°57''N, 22°56''E; Quellenabgleich 05.12.2026'
+- id: pl-melagkavi-kap
+  name: Melagkavi
+  kind: Kap
+  aliases:
+  - Akra Melagkavi
+  sections:
+  - sec-03-02-loutraki-und-kabelgebiet
+  position:
+    lat: 38.03333
+    lon: 22.85
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.26, S. 128, PDF-S. 131: Akra Melagkavi 38°02''N, 22°51''E; Quellenabgleich 05.12.2026'
