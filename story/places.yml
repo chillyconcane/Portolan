@@ -1,0 +1,229 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: Orte des Manuskripts; Positionen nur aus dem Quelltext
+# (source: text; Minutenangaben NGA Pub. 132 (2020) ±1 sm, Feuerliste Pub. 113 (2011) ±0,2 sm). Keine Positionen für Inseln, Buchten, Golfe, Flüsse und Kanäle.
+places:
+- id: pl-thermaischer-golf
+  name: Thermaischer Golf
+  aliases:
+  - Thermaikos Kolpos
+  kind: Golf
+  short: Großer Golf zwischen Kap Sipias und Kap Paliouri mit Thessaloniki am Kopf.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-flussmuendungen-und-ankerangaben
+- id: pl-kap-dermatas
+  name: Kap Dermatas
+  aliases:
+  - Akra Dhermatas
+  kind: Kap
+  short: Hohes, befeuertes Vorgebirge südlich der Flachküste.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-flussmuendungen-und-ankerangaben
+  position:
+    lat: 39.7967
+    lon: 22.8483
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: Feuerliste Pub. 113 (2011), Nr. 16560
+- id: pl-stomio
+  name: Stomio
+  aliases:
+  - Stomion
+  kind: Ort
+  short: Dorf 6,8 sm nordwestlich von Kap Dermatas mit Ankerstellen davor.
+  sections:
+  - sec-01-02-flussmuendungen-und-ankerangaben
+- id: pl-pinios
+  name: Pinios
+  aliases:
+  - Potamos Pinios
+  kind: Fluss
+  short: Fluss mit Mündung 2 sm nordnordwestlich von Stomio.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-flussmuendungen-und-ankerangaben
+- id: pl-platamon
+  name: Platamon
+  aliases:
+  - Platamonas
+  - Akra Platamon
+  kind: Ort
+  short: Niedriges Kap mit Festungsruinen und Dorf auf felsiger Höhe.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-kap-atherida
+  name: Kap Atherida
+  aliases:
+  - Akra Atheridha
+  - Akheradha
+  kind: Kap
+  short: Niedrige, befeuerte Spitze mit vorgelagerten Untiefen.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.3633
+    lon: 22.6617
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: Feuerliste Pub. 113 (2011), Nr. 16572
+- id: pl-kap-vardaris
+  name: Kap Vardaris
+  aliases:
+  - Akra Vardaris
+  kind: Kap
+  short: Südostende einer niedrigen Nehrung östlich des Axios-Deltas.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  position:
+    lat: 40.5167
+    lon: 22.75
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 17.3, Minutenangabe
+- id: pl-kavoura
+  name: Kavoura
+  aliases:
+  - Nisida Kavoura
+  - Nisis Axios
+  kind: Insel
+  short: Kleine Insel mit Damm, Feuer und Racon südlich von Kap Vardaris.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-axios
+  name: Axios
+  aliases:
+  - Potamos Axios
+  kind: Fluss
+  short: Größter Fluss am Golf mit ausgedehntem Delta.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-02-02-vardaris-wasserstand-und-reede
+- id: pl-thessaloniki
+  name: Thessaloniki
+  aliases:
+  - Salonica
+  kind: Hafen
+  short: Großhafen und Stadt an der Ost- und Nordseite der Reede.
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-vardaris-wasserstand-und-reede
+  position:
+    lat: 40.6333
+    lon: 22.9333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 17.5–17.6, Minutenangabe
+- id: pl-bucht-von-thessaloniki
+  name: Bucht von Thessaloniki
+  aliases:
+  - Kolpos Thessalonikis
+  - Ormos Thessalonikis
+  kind: Bucht
+  short: Innerer Golf zwischen Vardaris und Megalo Emvolo mit 10-kn-Grenze.
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-vardaris-wasserstand-und-reede
+- id: pl-mikro-emvolo
+  name: Mikro Emvolo
+  aliases:
+  - Akra Mikro Emvolo
+  - Akra Mikro Emvolon
+  kind: Kap
+  short: 26 m hohes, befeuertes Kap auf der Ostseite der Bucht.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 40.5833
+    lon: 22.9333
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: Feuerliste Pub. 113 (2011), Nr. 16596
+- id: pl-megalo-emvolo
+  name: Megalo Emvolo
+  aliases:
+  - Akra Megalo Emvolo
+  - Akra Megalo Emvolon
+  kind: Kap
+  short: Klippiges, befeuertes Kap mit alter Befestigung.
+  sections:
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  position:
+    lat: 40.5017
+    lon: 22.8183
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: Feuerliste Pub. 113 (2011), Nr. 16576
+- id: pl-kalochori
+  name: Kalochori
+  aliases:
+  - Kalochorion
+  kind: Ort
+  short: Küstenort mit umweltempfindlichem Seegebiet davor.
+  sections:
+  - sec-02-02-vardaris-wasserstand-und-reede
+- id: pl-epanomi
+  name: Epanomi
+  aliases:
+  - Akra Epanomis
+  - Akra Epanomi
+  kind: Kap
+  short: Sehr niedrige, befeuerte Spitze mit Sandzunge und Wracks.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 40.3767
+    lon: 22.8917
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: Feuerliste Pub. 113 (2011), Nr. 16568
+- id: pl-tourla
+  name: Tourla
+  aliases:
+  - Akra Tourla
+  kind: Kap
+  short: Niedrige Sandnehrung 7,1 sm nordwestlich von Epanomi.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-angelohori
+  name: Angelohori
+  aliases:
+  - Angelokhori
+  kind: Ort
+  short: Auffälliges Dorf 1 sm südöstlich von Megalo Emvolo.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-nea-michaniona
+  name: Nea Michaniona
+  aliases:
+  - Nea Mikhanniona
+  - Nea Mikhaniona
+  kind: Ort
+  short: Ort mit Kirche mit zwei roten Glockentürmen und Fischereihafen.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-potidea-kanal
+  name: Potidea-Kanal
+  aliases:
+  - Dhiorix Portes
+  - Dhiorix Neas Potidhaias
+  kind: Kanal
+  short: Versandungsanfälliger Kanal durch die Landenge von Kassandra.
+  sections:
+  - sec-03-02-nea-moudania-und-potidea
+- id: pl-nea-moudania
+  name: Nea Moudania
+  aliases:
+  - Nea Moudhania
+  kind: Hafen
+  short: Kleiner Molenhafen nordnordwestlich der Kanaleinfahrt.
+  sections:
+  - sec-03-02-nea-moudania-und-potidea
