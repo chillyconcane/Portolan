@@ -1,0 +1,16 @@
+[
+  {
+    "file": "research/graphics/kvarner/SKIZZE-hrid-galiola-light-sec-07-06-susak-und-galiola-pub132-pdf185.png",
+    "kind": "SKIZZE",
+    "caption_original": "Hrid Galiola Light",
+    "source": "NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024)",
+    "pdf_page": 185,
+    "printed_page": 188,
+    "book": "buch/test-kvarner",
+    "section_id": "sec-07-06-susak-und-galiola",
+    "sha256": "3357a50f607d9b52aa14256f279ae99726d01e238484e9d2854a19b70d96d434",
+    "check": "byte-gleich mit dem Bildobjekt der PDF (xref 739)",
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+  }
+]

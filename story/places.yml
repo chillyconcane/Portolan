@@ -1,0 +1,224 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen;
+# Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm). Keine Positionen für Inseln, Kanäle, Buchten und Regionen.
+places:
+- id: pl-luka-budava
+  name: Luka Budava
+  kind: Hafen
+  sections:
+  - sec-01-02-rt-marlera-bis-luka-krnica
+  position:
+    lat: 44.88333
+    lon: 14.0
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.46, S. 192, PDF-S. 189: 44°53''N, 14°00''E; Quellenabgleich 05.12.2026'
+- id: pl-rt-marlera
+  name: Rt Marlera
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-rt-marlera-bis-luka-krnica
+  position:
+    lat: 44.8
+    lon: 14.0
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.46, S. 192, PDF-S. 189: 44°48''N, 14°00''E; Quellenabgleich 05.12.2026'
+- id: pl-vrh-ucka
+  name: Vrh Učka
+  kind: Berg
+  sections:
+  - sec-01-04-rt-crna-punta-bis-rabac
+  position:
+    lat: 45.28333
+    lon: 14.2
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.38, S. 188, PDF-S. 185: 45°17''N, 14°12''E; Quellenabgleich 05.12.2026'
+- id: pl-rt-sveti-andrija
+  name: Rt Sveti Andrija
+  kind: Kap
+  sections:
+  - sec-01-04-rt-crna-punta-bis-rabac
+  position:
+    lat: 45.06667
+    lon: 14.16667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.38, S. 188, PDF-S. 185: 45°04''N, 14°10''E; Quellenabgleich 05.12.2026'
+- id: pl-kvarner
+  name: Kvarner
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-04-rt-crna-punta-bis-rabac
+  - sec-02-01-rijecki-zaljev-und-seine-zufahrten
+  - sec-02-02-vela-vrata
+  - sec-06-01-ueberblick
+  - sec-07-03-losinjski-kanal-und-osor
+  - sec-07-06-susak-und-galiola
+  position:
+    lat: 44.83333
+    lon: 14.16667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.15, S. 183, PDF-S. 180: 44°50''N, 14°10''E; Quellenabgleich 05.12.2026'
+- id: pl-kvarneric
+  name: Kvarnerić
+  kind: Ort
+  sections:
+  - sec-02-01-rijecki-zaljev-und-seine-zufahrten
+  - sec-03-01-ueberblick
+  - sec-04-04-srednja-vrata-und-plavnik
+  - sec-06-01-ueberblick
+  - sec-09-01-noerdlicher-velebitski-kanal
+  - sec-09-04-prvic-und-senjska-vrata
+  position:
+    lat: 44.81667
+    lon: 14.55
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.15, S. 183, PDF-S. 180: 44°49''N, 14°33''E; Quellenabgleich 05.12.2026'
+- id: pl-velebitski-kanal
+  name: Velebitski kanal
+  kind: Kanal
+  sections:
+  - sec-02-01-rijecki-zaljev-und-seine-zufahrten
+  - sec-05-01-vinodolski-kanal
+  - sec-08-02-rab-stadt
+  - sec-08-05-lopar-und-suedostspitze
+  - sec-09-01-noerdlicher-velebitski-kanal
+  - sec-09-02-jablanac
+  - sec-09-04-prvic-und-senjska-vrata
+  - sec-09-05-senj
+- id: pl-rt-prestenice
+  name: Rt Prestenice
+  kind: Kap
+  sections:
+  - sec-02-02-vela-vrata
+  position:
+    lat: 45.11667
+    lon: 14.28333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.39, S. 189, PDF-S. 186: 45°07''N, 14°17''E; Quellenabgleich 05.12.2026'
+- id: pl-bascanska-draga
+  name: Baščanska draga
+  kind: Ort
+  sections:
+  - sec-04-03-baska
+  position:
+    lat: 44.96667
+    lon: 14.75
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.31, S. 187, PDF-S. 184: 44°58''N, 14°45''E; Quellenabgleich 05.12.2026'
+- id: pl-srednja-vrata
+  name: Srednja vrata
+  kind: Ort
+  sections:
+  - sec-02-01-rijecki-zaljev-und-seine-zufahrten
+  - sec-04-04-srednja-vrata-und-plavnik
+  position:
+    lat: 45.0
+    lon: 14.48333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.30, S. 186, PDF-S. 183: 45°00''N, 14°29''E; Quellenabgleich 05.12.2026'
+- id: pl-rt-silo
+  name: Rt Šilo
+  kind: Kap
+  sections:
+  - sec-05-01-vinodolski-kanal
+  position:
+    lat: 45.15
+    lon: 14.66667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.34, S. 187, PDF-S. 184: 45°09''N, 14°40''E; Quellenabgleich 05.12.2026'
+- id: pl-tihi-kanal
+  name: Tihi kanal
+  kind: Kanal
+  sections:
+  - sec-02-01-rijecki-zaljev-und-seine-zufahrten
+  - sec-02-02-vela-vrata
+  - sec-03-04-tihi-kanal
+  - sec-05-01-vinodolski-kanal
+  - sec-05-03-tihi-kanal
+- id: pl-novi-vinodolski
+  name: Novi Vinodolski
+  kind: Ort
+  sections:
+  - sec-05-01-vinodolski-kanal
+  - sec-05-02-novi-vinodolski
+  - sec-05-03-tihi-kanal
+  position:
+    lat: 45.13333
+    lon: 14.78333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.33, S. 187, PDF-S. 184: 45°08''N, 14°47''E; Quellenabgleich 05.12.2026'
+- id: pl-rt-pernat
+  name: Rt Pernat
+  kind: Kap
+  sections:
+  - sec-06-03-westkueste-im-kvarner
+  position:
+    lat: 44.95
+    lon: 14.31667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.37, S. 188, PDF-S. 185: 44°57''N, 14°19''E; Quellenabgleich 05.12.2026'
+- id: pl-otocic-trstenik
+  name: Otočić Trstenik
+  kind: Inselchen
+  sections:
+  - sec-06-04-ostkueste-im-kvarneric
+  position:
+    lat: 44.66667
+    lon: 14.58333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.30, S. 186, PDF-S. 183: 44°40''N, 14°35''E; Quellenabgleich 05.12.2026'
+- id: pl-rab
+  name: Rab
+  kind: Ort
+  sections:
+  - sec-08-01-ueberblick
+  - sec-08-02-rab-stadt
+  - sec-08-03-dolin-und-barbatski-kanal
+  - sec-08-04-westspitze-und-supetarska-draga
+  - sec-08-05-lopar-und-suedostspitze
+  - sec-09-03-goli-sveti-grgur-und-rapski-kanal
+  position:
+    lat: 44.75
+    lon: 14.76667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.26, S. 185, PDF-S. 182: 44°45''N, 14°46''E; Quellenabgleich 05.12.2026'
+- id: pl-otocic-zecevo
+  name: Otočić Zečevo
+  kind: Inselchen
+  sections:
+  - sec-09-05-senj
+  position:
+    lat: 45.0
+    lon: 14.83333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.33, S. 187, PDF-S. 184: 45°00''N, 14°50''E; Quellenabgleich 05.12.2026'

@@ -23,6 +23,8 @@ Rt Marlera bis Plomin, Kanal Vela Vrata, Rabac und die Buchten der Ostküste.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.38, S. 188–189; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.45, S. 191–192; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.44, S. 191. Zahlen, Wind- und Funkangaben: 8 von 13 in der Quelle bestätigt; nicht gefunden: 8 bis 12 m, S (Windrichtung); nur in anderem Quellabschnitt: 1 sm; 2 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Rt Crna Punta (44°57'N, 14°09'E) ist dunkel, steil und dicht bewaldet und trägt ein Leuchtfeuer. Östlich davon liegt eine Doppelbucht: Die kleinere Uvala Vošćice ist zum Ankern nicht zu empfehlen. In der äußeren Uvala Koromačno ankert man geschützt vor N- und W-Wind auf 44 m, Schlick über Fels; im Nordosteck liegen eine Zementfabrik mit hohem Schornstein und ein Kai für kleine Fahrzeuge.

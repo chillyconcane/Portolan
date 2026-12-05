@@ -23,6 +23,8 @@ Brücke zum Festland, Omišalj, Malinska, Njivice, Buchten an der Westseite.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Keine eindeutige Quellzuordnung in Pub. 131/132 gefunden; Abschnitt ist allgemein oder stützt sich auf andere Quellen. Zahlen, Wind- und Funkangaben: 0 von 3 in der Quelle bestätigt; 3 ohne klaren Ortsbezug. Keine Freigabe.
+
 ## Manuskript
 
 - Malinska an der Nordwestküste, auf See etwa 18 sm NW von Krk-Stadt: rund 150 Plätze bis 25 m. Eine rote Tonne bezeichnet das Ende des Wellenbrechers; von W kommend den kleinen Hafen 1 sm SW nicht für Malinska halten. Kein Einklarierungshafen.

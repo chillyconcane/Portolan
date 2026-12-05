@@ -23,6 +23,8 @@ Hafen Rab, Buchten der Westseite, Kvarnerić, Bora an der Ostseite.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.32, S. 187; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.26, S. 185. Zahlen, Wind- und Funkangaben: 1 von 1 in der Quelle bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 Das Nordostende von Rab ist eine stark gegliederte, felsige, von Riffen gesäumte Halbinsel. Am Ende einer Bucht an ihrer Nordseite liegt der Badeort Lopar mit einem kleinen Bootshafen.

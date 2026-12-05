@@ -23,6 +23,8 @@ Hafen Rab, Buchten der Westseite, Kvarnerić, Bora an der Ostseite.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.26, S. 185. Zahlen, Wind- und Funkangaben: 3 von 3 in der Quelle bestätigt. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Rt Kalifront, die Westspitze von Rab, ist eine breite, flache, bewaldete Landspitze mit Leuchtfeuer. Zwischen ihr und Rt Sorinj, 2,7 sm NNE, liegt eine große Einbuchtung mit zwei Buchten. Die nordöstliche, die **Supetarska draga**, bietet guten Ankergrund, geschützt bei allen Winden außer aus NW, auf 20 bis 30 m, weicher Schlick, etwa 1 sm vor dem Buchtende.

@@ -23,6 +23,8 @@ Krk-Stadt, Punat und die Bucht von Puntarska draga, Baška, Bora-Lage an der Ost
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.31, S. 187. Zahlen, Wind- und Funkangaben: 0 von 2 in der Quelle bestätigt; nicht gefunden: 45 m, 3 m. Keine Freigabe.
+
 ## Manuskript
 
 Die Puntarska draga am Ende des Krčki zaljev ist ein fast geschlossenes, sandiges Becken. Der Zugang ist eng und flach, mit Tonnen und befeuerten Baken bezeichnet, und nur für kleine Fahrzeuge geeignet.

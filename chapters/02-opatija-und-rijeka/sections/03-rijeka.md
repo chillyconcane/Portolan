@@ -23,6 +23,8 @@ Opatija-Riviera, Rijeka als Handelshafen, Marinas, Ölterminal Omišalj und Indu
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.40, S. 189–190; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.39, S. 189; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.1, S. 147. Zahlen, Wind- und Funkangaben: 3 von 7 in der Quelle bestätigt; nicht gefunden: 2,5 sm, 47 bis 63 m; 2 ohne klaren Ortsbezug. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Rijeka (45°20'N, 14°26'E) liegt am Nordufer des Riječki zaljev und umfasst den Haupthafen Rijeka Luka und östlich davon die Sušačka Luka; ein langer Wellenbrecher schützt die Anlagen. Die Zufahrten sind tief, im Becken 15 bis 30 m. Neben den Liegeplätzen der Berufsschifffahrt gibt es 450 m Kai mit bis zu 6 m Tiefe für Fähren, Fischer und kleine Fahrzeuge.

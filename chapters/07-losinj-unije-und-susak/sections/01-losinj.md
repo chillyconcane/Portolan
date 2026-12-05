@@ -23,6 +23,8 @@ Mali Lošinj, Veli Lošinj, Lošinjski kanal, Unije und Susak, Ankerplätze.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Keine eindeutige Quellzuordnung in Pub. 131/132 gefunden; Abschnitt ist allgemein oder stützt sich auf andere Quellen. Zahlen, Wind- und Funkangaben: 2 von 2 in der Quelle bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 Lošinj (44°40'N, 14°22'E) ist eine schmale, stark gegliederte Insel aus mehreren Bergen, die durch flache Landengen verbunden sind; von weitem wirkt sie wie drei Inseln. Der höchste Gipfel, 589 m, liegt im Norden, ein Gipfel von 334 m mit auffälliger Kapelle im Süden.
