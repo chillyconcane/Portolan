@@ -1140,12 +1140,12 @@ entries:
   action: revoked
   at: '2026-12-05T23:26:12+00:00'
   by: ploeffler
-  commit: PENDING
+  commit: 7cfa4b761bc1782e2ea56ab0a4bbc8351571e13a
   note: 'Peter, Auftrag 05.12.2026: „ok, einbinden, danach übernehmen“ und „2“ (Rovinj-Küstenansicht in 7.3, PR #900).'
 - kind: section
   id: sec-07-03-rt-korente-bis-rt-barbariga
   action: granted
   at: '2026-12-05T23:26:12+00:00'
   by: ploeffler
-  commit: PENDING
+  commit: 7cfa4b761bc1782e2ea56ab0a4bbc8351571e13a
   note: content_sha256=3519481f885bf2e5ed68663d2ead761e27c0f9d3ef38a097d5b31f6cbce7e98f
