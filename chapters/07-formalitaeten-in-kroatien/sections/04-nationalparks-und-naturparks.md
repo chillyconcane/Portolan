@@ -23,6 +23,8 @@ Einklarierungshäfen, Vignette und Aufenthaltsgebühr, Crewliste, Nationalparks 
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.13, S. 11; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.5, S. 10; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.11, S. 470. Zahlen, Wind- und Funkangaben: 0 von 5 in der Quelle bestätigt; nicht gefunden: 18 m, 11–18 m, 9, 8 kn, 1000 BRZ. Keine Freigabe.
+
 ## Manuskript
 
 Die Eintrittskarten gelten je Boot und Tag und richten sich nach der Länge. Online gekaufte Karten sind billiger als die an der Parkkasse oder beim Kontrollboot.

@@ -23,6 +23,8 @@ IALA-A-Betonnung, amtliche Seekarten und Hafenhandbücher der Länder, Wetterber
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 0.0, S. ?. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Die Vorlage nennt für das Revier die Digital Nautical Charts 8, 9 und 10 der NGA und setzt die größtmaßstäbliche Seekarte voraus. Für Sektor 9 (Albanien, Montenegro und die Küste bis Dubrovnik) warnt sie, dass die Lotungen und die Küstenlinie der Seekarten dort nicht zuverlässig seien (Stand 2011).

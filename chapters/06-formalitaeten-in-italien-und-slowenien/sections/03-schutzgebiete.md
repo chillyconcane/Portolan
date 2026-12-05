@@ -23,6 +23,8 @@ Schengen und EU, Bootspapiere, Befähigungsnachweise, Abgaben, Nationalparks und
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 19.10, S. 457–462; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.18, S. 472–473; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 54.13, S. 1–2. Zahlen, Wind- und Funkangaben: 0 von 1 in der Quelle bestätigt; 1 ohne klaren Ortsbezug. Keine Freigabe.
+
 ## Manuskript
 
 **Miramare (Triest).** Das Meeresschutzgebiet vor dem Schloss Miramare ist ein rund 200 m breiter Küstenstreifen. Fahrt, Zufahrt und Aufenthalt mit Schiffen und Booten jeder Art sind dort verboten, ebenso das Baden; Ausnahmen gibt es nur für Aufsicht, Forschung und genehmigte Besuche unter Aufsicht des Schutzgebiets. Das Dekret sieht Bojen zur Bezeichnung der Grenze vor; überwacht wird das Gebiet von der Capitaneria di porto Triest (Gründungsdekret vom 12.11.1986, Art. 2, 4, 6 und 7). Einzelheiten regelt die Ausführungsverordnung vom 26.5.2009 (Gazzetta Ufficiale Nr. 157 vom 9.7.2009). Ein Ankergebiet oder Bojenfeld für Yachten im Schutzgebiet ist in den geprüften Quellen nicht belegt.

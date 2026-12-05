@@ -23,6 +23,8 @@ Der gegen den Uhrzeigersinn laufende Küstenstrom, Strömung in Kanälen und Eng
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.1, S. 177. Zahlen, Wind- und Funkangaben: 3 von 5 in der Quelle bestätigt; 2 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Durch die Straße von Korfu (Stenon Kerkiras) gelangt ein Küstenstrom in die Adria und folgt ihrer Ostseite nach Norden. Vor Albanien setzt er zunächst nach NW, ab Kep i Gjuhëzës allgemein nach N. Er gehört zur gegen den Uhrzeigersinn gerichteten Wasserbewegung der Adria. Mit durchschnittlich etwa 0,5 kn bleibt seine Geschwindigkeit unregelmäßig und windabhängig; bei Kep i Gjuhëzës nimmt sie merklich zu, besonders unter Südostwind.

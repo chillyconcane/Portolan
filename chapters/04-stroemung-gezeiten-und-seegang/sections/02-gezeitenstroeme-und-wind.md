@@ -23,6 +23,8 @@ Der gegen den Uhrzeigersinn laufende Küstenstrom, Strömung in Kanälen und Eng
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.1, S. 177; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.6, S. 179. Zahlen, Wind- und Funkangaben: 6 von 7 in der Quelle bestätigt; nicht gefunden: NW/SE (Windrichtung). Keine Freigabe.
+
 ## Manuskript
 
 An der Ostküste überlagert ein schwacher Gezeitenstrom den Küstenstrom; der Ebbstrom ist stärker als der Flutstrom. Laufen Ebbstrom und Küstenstrom in dieselbe Richtung, erreicht der Strom an der offenen Küste und in den größeren Kanälen bis zu 1 kn, in engen Kanälen bis zu 1,5 kn. Anhaltender Nordwestwind schwächt den Strom ab, anhaltender Südostwind verstärkt ihn. Im Paški kanal hat der nach NW setzende Strom etwa 1 kn, der Gegenstrom nach SO ist schwach.

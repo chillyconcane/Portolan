@@ -23,6 +23,8 @@ Einklarierungshäfen, Vignette und Aufenthaltsgebühr, Crewliste, Nationalparks 
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.32, S. 173. Zahlen, Wind- und Funkangaben: 0 von 2 in der Quelle bestätigt; nicht gefunden: 10-m, 12 bis 15 m. Keine Freigabe.
+
 ## Manuskript
 
 Gebühren dürfen nur auf Ankerplätzen erhoben werden, die als Konzession vergeben sind, und in Häfen des öffentlichen Verkehrs. Wer kassiert, muss auf Verlangen eine Karte mit Namen des Konzessionsgebers und -inhabers und Kartennummer vorzeigen und eine beglaubigte Preisliste. Die Quittung bleibt an Bord, bis die Yacht die kroatischen Gewässer verlässt; die Abfuhr von Müll ist im Preis enthalten. Wo Seekarten oder Veröffentlichungen des HHI ein Ankerverbot ausweisen, drohen hohe Bußgelder (MMPI, ohne Datum). In Bojenfeldern ist Ankern verboten.

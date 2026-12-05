@@ -23,6 +23,8 @@ Scirocco (Jugo) mit Seegang und Wasserstandsanstieg, sommerlicher Maestral als S
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.21, S. 475–480; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 9.27, S. 170–178; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 9.17, S. 163–166. Zahlen, Wind- und Funkangaben: 0 von 1 in der Quelle bestätigt; nicht gefunden: 19. Juli. Keine Freigabe.
+
 ## Manuskript
 
 Die Vorlage enthält zu Gewittern nichts. Sie treten vor allem im Sommer auf; die Nordadria gilt als besonders gewitterreich, in Vor- und Nachsaison sind sie seltener, aber nicht ausgeschlossen (SeaHelp, 2022). Ab August folgen Gewitter häufig auf eine Scirocco-Lage (SeaHelp, 2021).

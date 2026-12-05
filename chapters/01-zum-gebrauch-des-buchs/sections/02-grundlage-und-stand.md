@@ -23,6 +23,8 @@ Reihenfolge der Kapitel, Einheiten (Seemeilen, Meter, rechtweisende Peilungen), 
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellenzitate im Manuskript vorhanden; gegen die zitierten Abschnitte geprüft. Zahlen, Wind- und Funkangaben: 2 von 4 in der Quelle bestätigt; nicht gefunden: 22. Januar, 4. Juni. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Für den Golf von Triest und die nördliche Ostadria liegt Pub. 131 in neuerer Fassung vor; für die anschließenden Küstenabschnitte ist es Pub. 132.

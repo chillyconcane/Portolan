@@ -23,6 +23,8 @@ Entstehung, Vorzeichen, Jahreszeiten und Stärke der Bora, Düsenstrecken an den
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.23, S. 10; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 2.11, S. 31–35; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.32, S. 187. Zahlen, Wind- und Funkangaben: 1 von 1 in der Quelle bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 Der kroatische Wetterdienst DHMZ gibt Küstenwindwarnungen für die Gebiete Westistrien, Kvarner und Kvarnerić, Velebitkanal sowie Nord-, Mittel- und Süddalmatien heraus, in vier Stufen von Grün bis Rot; dazu einen Seewetterbericht für die Adria und einen eigenen Bericht für Kleinfahrzeuge (meteo.hr, Stand 2026). Dieselben Warnungen senden die kroatischen Küstenfunkstellen über UKW (siehe 1.5).

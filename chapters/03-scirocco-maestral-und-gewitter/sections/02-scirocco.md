@@ -23,6 +23,8 @@ Scirocco (Jugo) mit Seegang und Wasserstandsanstieg, sommerlicher Maestral als S
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.1, S. 163; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.40, S. 189; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.22, S. 11. Zahlen, Wind- und Funkangaben: 1 von 2 in der Quelle bestätigt; nur in anderem Quellabschnitt: 1,2 m. Keine Freigabe.
+
 ## Manuskript
 
 Der Scirocco (kroatisch *jugo*) weht aus Südost. Mit Winden aus SO, S und SW kann er an der Ostküste große Stärke erreichen und schweren Seegang aufbauen. Zusammen mit der Bora tritt er vor allem im Herbst und Winter auf.
