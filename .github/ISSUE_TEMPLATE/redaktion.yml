@@ -1,0 +1,66 @@
+name: Redaktioneller Befund
+description: Offenen Punkt aus Recherche oder Quellenabgleich für die Redaktionsqueue (#556) melden
+title: "Redaktion: <Band> <Abschnitt> – <Kurzbefund>"
+labels: ["redaktion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ein Befund je Formular. Keine Manuskripttexte, keine Personen- oder Kontaktdaten: das Repository ist öffentlich.
+        Ein Eintrag ist keine Freigabe. Grafikaufträge gehören in #265.
+  - type: input
+    id: band
+    attributes:
+      label: Band
+      description: Name oder Branch des Bandes
+      placeholder: "Ibiza (buch/revier-balearen-ibiza)"
+    validations:
+      required: true
+  - type: input
+    id: abschnitt
+    attributes:
+      label: Abschnitt
+      placeholder: "2.1 oder sec-02-01-ueberblick"
+    validations:
+      required: true
+  - type: dropdown
+    id: art
+    attributes:
+      label: Art des Befunds
+      options:
+        - Warnhinweis fehlt oder ist ohne Ortsbezug
+        - Zahl oder Fakt prüfen
+        - Namensform oder Schreibweise
+        - Quellabschnitt nicht verwendet
+        - Ortsregister (places.yml)
+        - Feuer (Kennung, Höhe, Position)
+        - Veraltete Angabe (Gebühren, Regeln, Kontakte)
+        - Sonstiges
+    validations:
+      required: true
+  - type: input
+    id: quelle
+    attributes:
+      label: Fundstelle in der Quelle
+      description: Quelle mit Ausgabe, Abschnitt und Seite
+      placeholder: "NGA Pub. 131, 19. Aufl. 2025, Abschn. 4.6, S. 83"
+    validations:
+      required: true
+  - type: textarea
+    id: befund
+    attributes:
+      label: Befund
+      description: Was weicht ab oder fehlt? In eigenen Worten, kein Manuskripttext.
+    validations:
+      required: true
+  - type: textarea
+    id: vorschlag
+    attributes:
+      label: Vorschlag (optional)
+  - type: checkboxes
+    id: regeln
+    attributes:
+      label: Hinweise
+      options:
+        - label: Keine Manuskripttexte und keine Personen- oder Kontaktdaten im Eintrag
+          required: true
