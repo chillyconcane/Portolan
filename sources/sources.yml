@@ -403,3 +403,59 @@ references:
       - 12
       - 4
   note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
+- id: src-web-hcg-limenikes-arxes
+  type: webpage
+  title: Λιμενικές Αρχές (Verzeichnis der Hafenbehörden)
+  author:
+  - literal: Hellenic Coast Guard
+  URL: https://www.hcg.gr/el/epikoinwnia/limenikes-arxes/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Quelle; aus der Arbeitsumgebung nicht direkt erreichbar, über die Websuche gelesen (Kos, Nisyros, Tilos, Symi, Chalki). Nur im Recherche-Block verwendet.
+  gw:
+    kind: web
+- id: src-web-openseamap-overpass-20261205
+  type: dataset
+  title: OpenSeaMap/OpenStreetMap, Seezeichen und Häfen Kos bis Chalki (Overpass-Abfrage)
+  author:
+  - literal: OpenStreetMap-Mitwirkende
+  URL: https://www.openstreetmap.org/copyright
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Ergänzende Quelle, nicht amtlich, nicht zur Navigation; ODbL 1.0. Abfrage über overpass.kumi.systems, Bereich 36,15–36,95°N, 27,25–27,90°E. Nur im Recherche-Block verwendet.
+  gw:
+    kind: web
+- id: src-web-eunis-gr4210007
+  type: webpage
+  title: 'Natura 2000: Notia Nisyros kai Strongyli, ifaistiako pedio kai paraktia thalassia zoni (GR4210007)'
+  author:
+  - literal: European Environment Agency (EUNIS)
+  URL: https://eunis.eea.europa.eu/sites/GR4210007
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Quelle; über die Websuche gelesen. Nur im Recherche-Block verwendet.
+  gw:
+    kind: web
+- id: src-web-noonsite-tilos-docking
+  type: webpage
+  title: 'Tilos: Docking'
+  author:
+  - literal: Noonsite
+  URL: https://noonsite.com/place/greece/dodecanese/tilos/view/docking
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Hinweis aus einer Plattform (Stand 2017), nicht amtlich; nicht in den Text übernommen.
+  gw:
+    kind: web

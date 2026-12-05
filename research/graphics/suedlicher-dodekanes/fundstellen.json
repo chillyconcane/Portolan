@@ -1,0 +1,16 @@
+[
+  {
+    "file": "research/graphics/suedlicher-dodekanes/FOTO-kos-harbor-sec-01-01-ueberblick-pub132-pdf256.jpeg",
+    "kind": "FOTO",
+    "caption_original": "Kos Harbor",
+    "source": "NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024)",
+    "pdf_page": 256,
+    "printed_page": 270,
+    "book": "buch/revier-suedaegaeis-suedlicher-dodekanes",
+    "section_id": "sec-01-01-ueberblick",
+    "sha256": "691f832f15e80a39d04c1953cad5231c5e9632ab731521c4c832bdc63271a310",
+    "check": "byte-gleich mit dem Bildobjekt der PDF (xref 1010)",
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+  }
+]
