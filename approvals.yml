@@ -1167,3 +1167,17 @@ entries:
   commit: f427ab01fee40c5bbf2b50cb5a71e49daa68e9d8
   note: Bildfreigabe durch Peter im Thread (06.12.2026, Antwort „super“) für
     den Detailplan Marina und Stadthafen Koper; png_sha256=08f2e6c61c8681fdac965b25be1bb62ff95673d4dc4a799bd645ac637432a2b8
+- kind: section
+  id: sec-03-02-koper
+  action: revoked
+  at: '2026-12-05T23:33:57+00:00'
+  by: ploeffler
+  commit: d99654bfc0c9ecfb324d78b21ad3cf3c7f3eaf0e
+  note: Detailplan img-02-03-koper-marina nach Peters Okay im Thread (06.12.2026, „hinein“) eingebunden; sonst kein Textwechsel.
+- kind: section
+  id: sec-03-02-koper
+  action: granted
+  at: '2026-12-05T23:33:57+00:00'
+  by: ploeffler
+  commit: d99654bfc0c9ecfb324d78b21ad3cf3c7f3eaf0e
+  note: content_sha256=782da89cd67c94ed79a9a240bd597bfb505020060cc427605338489127779105
