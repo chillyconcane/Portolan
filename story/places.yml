@@ -1,0 +1,473 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: Orte des Manuskripts; Positionen nur aus dem Quelltext
+# (source: text; Minutenangaben NGA Pub. 132 (2020) ±1 sm, Feuerliste Pub. 113 (2011) ±0,2 sm). Keine Positionen für Inseln, Buchten, Meerengen und Berge.
+places:
+- id: pl-samos
+  name: Samos
+  aliases:
+  - Nisos Samos
+  kind: Insel
+  short: Gebirgige Insel vor der türkischen Küste.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-marathokampos-und-fallboeen
+  - sec-05-01-ueberblick
+- id: pl-bucht-von-vathy
+  name: Bucht von Vathy
+  aliases:
+  - Ormos Vathi
+  kind: Bucht
+  short: Großer Einschnitt am Ostende der Nordküste von Samos.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-vathy
+  name: Vathy
+  aliases:
+  - Vathi
+  - Samos (Stadt)
+  - Limenas Samou
+  kind: Hafen
+  short: Stadt und Hafen an der Ostseite des Buchtkopfs.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.755
+    lon: 26.97
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: Feuerliste Pub. 113 (2011), Nr. 20031
+- id: pl-kap-kendron
+  name: Kap Kendron
+  aliases:
+  - Akra Kendron
+  kind: Kap
+  short: Westlicher Einfahrtspunkt der Bucht von Vathy.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-kap-kotzikas
+  name: Kap Kotzikas
+  aliases:
+  - Akra Kotzikas
+  kind: Kap
+  short: Östlicher Einfahrtspunkt der Bucht von Vathy.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-kokkari
+  name: Kokkari
+  aliases:
+  - Kokkaruion
+  - Akra Kokkari
+  kind: Ort
+  short: Dorf mit Kraftwerk und Tankerliegeplatz westlich der Bucht von Vathy.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-kap-prason
+  name: Kap Prason
+  aliases:
+  - Akra Prason
+  kind: Kap
+  short: Ostspitze einer steilen Halbinsel mit 11-m-Untiefe davor.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.7833
+    lon: 27.0667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 19.3, Minutenangabe
+- id: pl-prasonisi
+  name: Prasonisi
+  aliases:
+  - Vrak Prasonisi
+  kind: Felsen
+  short: Befeuerter Felsen nördlich der Bucht von Vathy.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-kap-gatos
+  name: Kap Gatos
+  aliases:
+  - Akra Gatos
+  kind: Kap
+  short: Befeuerte Südostspitze von Samos.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.7233
+    lon: 27.0683
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: Feuerliste Pub. 113 (2011), Nr. 20036
+- id: pl-kap-fonias
+  name: Kap Fonias
+  aliases:
+  - Akra Fonias
+  kind: Kap
+  short: Befeuertes Kap dicht östlich von Pythagorio.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.6883
+    lon: 26.9533
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: Feuerliste Pub. 113 (2011), Nr. 20040
+- id: pl-kap-asprokavos
+  name: Kap Asprokavos
+  aliases:
+  - Akra Asprokavos
+  kind: Kap
+  short: Kap mit vorgelagerten Gefahren bis 0,7 sm.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-pythagorio
+  name: Pythagorio
+  aliases:
+  - Pithagorion
+  - Tigani
+  kind: Hafen
+  short: Kleiner Hafen westlich von Kap Fonias hinter einem Wellenbrecher.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.6833
+    lon: 26.95
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 19.3, Minutenangabe
+- id: pl-samos-strasse
+  name: Samos-Straße
+  aliases:
+  - Samos Strait
+  - Dilek Boğazı
+  - Dilek Bogazi
+  kind: Meerenge
+  short: Meerenge zwischen Samos und dem Samsun Dağı.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-baytak-adasi
+  name: Baytak Adası
+  aliases:
+  - Baytak Adasi
+  kind: Insel
+  short: Befeuertes Inselchen in der Samos-Straße.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-tavsan-adasi
+  name: Tavşan Adası
+  aliases:
+  - Tavsan Adasi
+  - Tarsan Adasi
+  kind: Insel
+  short: Befeuertes Inselchen an der Südwesteinfahrt der Samos-Straße.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-zeytin-burnu
+  name: Zeytin Burnu
+  kind: Kap
+  short: Südlicher Punkt der Nordosteinfahrt der Samos-Straße.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-karlovasi
+  name: Karlovasi
+  aliases:
+  - Limin Kalovasi
+  - Limin Karlovasi
+  kind: Hafen
+  short: Hafen hinter zwei Wellenbrechern an der Nordwestküste.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.8
+    lon: 26.6833
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 19.2, Minutenangabe
+- id: pl-kap-pangosi
+  name: Kap Pangosi
+  aliases:
+  - Akra Pangosi
+  kind: Kap
+  short: Befeuertes Kap an der Westseite der Hafeneinfahrt von Karlovasi.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.7933
+    lon: 26.6783
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: Feuerliste Pub. 113 (2011), Nr. 20028
+- id: pl-kerkis
+  name: Kerkis
+  aliases:
+  - Oros Kerketevs
+  - Kerketefs
+  kind: Berg
+  short: Höchster Berg von Samos (1.434 m) mit drei weißen Gipfeln.
+  sections:
+  - sec-03-02-marathokampos-und-fallboeen
+- id: pl-karvounis
+  name: Karvounis
+  aliases:
+  - Oros Karvounis
+  - Ampelos
+  kind: Berg
+  short: Bewaldeter Berg in der Inselmitte (1.150 m).
+  sections:
+  - sec-03-02-marathokampos-und-fallboeen
+- id: pl-kap-agios-dominikos
+  name: Kap Agios Dominikos
+  aliases:
+  - Akra Ayios Dhomenikos
+  kind: Kap
+  short: Befeuerte Südwestspitze von Samos.
+  sections:
+  - sec-03-02-marathokampos-und-fallboeen
+  position:
+    lat: 37.6783
+    lon: 26.5917
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: Feuerliste Pub. 113 (2011), Nr. 20052
+- id: pl-bucht-von-marathokampos
+  name: Bucht von Marathokampos
+  aliases:
+  - Kolpos Marathokambou
+  kind: Bucht
+  short: Weite Bucht an der Südküste mit Fallböen und Sprenggebiet.
+  sections:
+  - sec-03-02-marathokampos-und-fallboeen
+- id: pl-marathokampos
+  name: Marathokampos
+  aliases:
+  - Marathokambos
+  - Ormos Koumaiikon
+  kind: Ort
+  short: Dorf auf einem Hügel mit kleinem Hafen davor.
+  sections:
+  - sec-03-02-marathokampos-und-fallboeen
+- id: pl-ikaria
+  name: Ikaria
+  aliases:
+  - Nisos Ikaria
+  kind: Insel
+  short: Lange, schmale Gebirgsinsel westlich von Samos.
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-agios-kirykos
+- id: pl-kap-drapano
+  name: Kap Drapano
+  aliases:
+  - Akra Dhrapanon
+  - Drapanon
+  kind: Kap
+  short: Flache, befeuerte Nordostspitze Ikarias.
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-agios-kirykos
+  position:
+    lat: 37.705
+    lon: 26.3667
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: Feuerliste Pub. 113 (2011), Nr. 20072
+- id: pl-kap-papas
+  name: Kap Papas
+  aliases:
+  - Akra Papas
+  - Akra Pappas
+  kind: Kap
+  short: Steile, befeuerte Südwestspitze Ikarias.
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.5133
+    lon: 25.98
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: Feuerliste Pub. 113 (2011), Nr. 20068
+- id: pl-kap-armenistis
+  name: Kap Armenistis
+  aliases:
+  - Akra Armenistis
+  - Strephoni
+  kind: Kap
+  short: Befeuerte Nordwestspitze Ikarias mit Ankerbucht südöstlich.
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.64
+    lon: 26.07
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: Feuerliste Pub. 113 (2011), Nr. 20080
+- id: pl-evdilos
+  name: Evdilos
+  aliases:
+  - Evdhilos
+  - Ormos Evdhilou
+  kind: Hafen
+  short: Dorf und kleiner Hafen hinter einem Wellenbrecher an der Nordküste.
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.6333
+    lon: 26.1833
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: Feuerliste Pub. 113 (2011), Nr. 20078
+- id: pl-agios-kirykos
+  name: Agios Kirykos
+  aliases:
+  - Ayios Kirikos
+  - Limin Kirikou
+  kind: Hafen
+  short: Hauptort und Fährhafen an der Südseite Ikarias.
+  sections:
+  - sec-04-02-agios-kirykos
+  position:
+    lat: 37.615
+    lon: 26.2967
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: Feuerliste Pub. 113 (2011), Nr. 20070
+- id: pl-fourni-inseln
+  name: Fourni-Inseln
+  aliases:
+  - Nisidhes Fournoi
+  kind: Inselgruppe
+  short: Gruppe aus Inseln und Felsen zwischen Ikaria und Samos.
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-korseon-und-enger-innerer-weg
+- id: pl-stenon-fournon
+  name: Stenon Fournon
+  kind: Meerenge
+  short: Meerenge zwischen Fourni und Samos mit nordsetzendem Strom.
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-fourni
+  name: Fourni
+  aliases:
+  - Nisis Fournoi
+  kind: Insel
+  short: Größte Insel der Gruppe, zwei Teile mit schmaler Landenge.
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-korseon-und-enger-innerer-weg
+- id: pl-kap-alonaki
+  name: Kap Alonaki
+  aliases:
+  - Akra Alonaki
+  - Akra Malaki
+  kind: Kap
+  short: Befeuerte Nordspitze von Fourni.
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 37.655
+    lon: 26.51
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: Feuerliste Pub. 113 (2011), Nr. 20060 (dort „Akra Malaki“)
+- id: pl-chrysomilia
+  name: Chrysomilia
+  aliases:
+  - Khrisomilia
+  kind: Hafen
+  short: Kleiner Molenhafen auf Fourni.
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 37.6267
+    lon: 26.5067
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: Feuerliste Pub. 113 (2011), Nr. 20058
+- id: pl-thymaina
+  name: Thymaina
+  aliases:
+  - Nisis Fimaina
+  - Fimaina
+  kind: Insel
+  short: Westliche Insel der Fourni-Gruppe.
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-korseon-und-enger-innerer-weg
+- id: pl-kap-trachili
+  name: Kap Trachili
+  aliases:
+  - Akra Trakhili
+  - Akra Trakhilas
+  kind: Kap
+  short: Befeuerte Westspitze von Thymaina.
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 37.58
+    lon: 26.3983
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: Feuerliste Pub. 113 (2011), Nr. 20064
+- id: pl-alatonisi
+  name: Alatonisi
+  aliases:
+  - Nisis Alatonisi
+  kind: Insel
+  short: Äußerstes Inselchen an der Südwestseite der Gruppe.
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-korseon
+  name: Korseon
+  aliases:
+  - Ormos Korseon
+  - Fournoi (Ort)
+  kind: Bucht
+  short: Bucht im Südteil von Fourni mit dem Hauptort am Kopf.
+  sections:
+  - sec-05-02-korseon-und-enger-innerer-weg
+- id: pl-kap-sbistokamiyos
+  name: Kap Sbistokamiyos
+  aliases:
+  - Akra Sbistokamiyos
+  kind: Kap
+  short: Befeuertes Kap an der Bucht von Fourni.
+  sections:
+  - sec-05-02-korseon-und-enger-innerer-weg
+  position:
+    lat: 37.575
+    lon: 26.4717
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: Feuerliste Pub. 113 (2011), Nr. 20056
+- id: pl-poros-fournon
+  name: Poros Fournon
+  kind: Passage
+  short: Enge Passage zwischen Thymaina und Fourni.
+  sections:
+  - sec-05-02-korseon-und-enger-innerer-weg
+- id: pl-diaporoi
+  name: Diaporoi
+  aliases:
+  - Nisis Dhiaporoi
+  kind: Insel
+  short: Langes Inselchen an der Ostseite des Poros Fournon.
+  sections:
+  - sec-05-02-korseon-und-enger-innerer-weg
