@@ -23,6 +23,8 @@ Bora mit ihren Schwerpunkten Otranto, Brindisi, Gargano und Ancona; Scirocco mit
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 17.12, S. 427–431. Keine Freigabe.
+
 ## Manuskript
 
 Der Scirocco kommt aus Südost bis Süd und bringt feuchte, warme Luft aus dem südlichen Mittelmeer. Er führt Dunst, tiefe Wolken und Regen mit sich; in Bari gilt er als Träger von Feuchtigkeit und schlechter Sicht. In der Nordadria tritt er am häufigsten im Herbst auf: In Chioggia bringen Südostlagen meist Regen und lassen das Wasser steigen; die höchsten Wasserstände fallen dort in die Monate Oktober bis Dezember (siehe 1.3).

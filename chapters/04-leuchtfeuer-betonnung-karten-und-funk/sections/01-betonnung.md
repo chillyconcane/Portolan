@@ -23,6 +23,8 @@ Betonnung nach IALA A; die großen Ansteuerungsfeuer von Capo Spartivento bis Pi
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellenzitate im Manuskript vorhanden; gegen die zitierten Abschnitte geprüft. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Italien betont nach dem System IALA A, wie ganz Europa: Von See kommend liegen rote Tonnen und Baken an Backbord, grüne an Steuerbord. Kardinalzeichen, Einzelgefahrzeichen und Sonderzeichen sehen so aus wie in Nord- und Ostsee [@src-book-pub113-2011, IALA Buoyage System]. Wer aus der Heimat Region A kennt, muss an dieser Küste nichts umlernen.

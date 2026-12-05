@@ -23,6 +23,8 @@ Thunfischnetze, Öl- und Gasplattformen mit ihren Leitungen, Fischzuchten, Munit
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellenzitate im Manuskript vorhanden; gegen die zitierten Abschnitte geprüft. Zahlen, Wind- und Funkangaben: 0 von 2 in der Quelle bestätigt; 2 ohne klaren Ortsbezug. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Zu den Formalitäten für Sportboote sagt die Vorlage nichts. Für eine Yacht aus einem EU-Staat, die aus einem anderen EU-Land kommt, gibt es bei der Einreise nach Italien keine Grenzkontrolle; bei Ankunft aus einem Drittstaat wie Albanien oder Montenegro sind Einreise und Zoll in einem Hafen mit Grenzkontrollstelle zu erledigen. An Bord gehören in jedem Fall der Bootsschein oder das Flaggenzertifikat, der Nachweis einer Haftpflichtversicherung, ein Befähigungsnachweis für die Schiffsführung und die Funkzeugnisse. Die örtliche Hafenbehörde, die Capitaneria di porto beziehungsweise in kleinen Häfen das Ufficio locale marittimo, erlässt Ordinanzen zu Badezonen, Ankerverboten und Geschwindigkeiten, die meist nur im Sommer gelten.

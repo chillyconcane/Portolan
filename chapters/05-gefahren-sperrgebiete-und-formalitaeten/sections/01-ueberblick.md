@@ -23,6 +23,8 @@ Thunfischnetze, Öl- und Gasplattformen mit ihren Leitungen, Fischzuchten, Munit
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellenzitate im Manuskript vorhanden; gegen die zitierten Abschnitte geprüft. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Das amerikanische Handbuch spricht vor allem die Berufsschifffahrt an. Seine allgemeinen Vorschriften für Italien betreffen Tanker, die sich vor dem Einlaufen bei einer Landstation melden müssen, und die Hafenstaatkontrolle nach dem Pariser Abkommen; beides berührt Yachten nicht [@src-book-pub131-2011, 16.1 bis 19.1]. Die Warnungen dagegen gelten für jeden, der hier unterwegs ist (Stand 2011).

@@ -23,6 +23,8 @@ Thunfischnetze, Öl- und Gasplattformen mit ihren Leitungen, Fischzuchten, Munit
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellenzitate im Manuskript vorhanden; gegen die zitierten Abschnitte geprüft. Zahlen, Wind- und Funkangaben: 1 von 1 in der Quelle bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 Tarent ist in erster Linie ein Marinestützpunkt, und auch Brindisi hat ausgedehnte Anlagen der Marine. In beiden Häfen gelten besondere Regeln für Bewegungen, Liegeplätze und Ankern, und im Mare Grande vor Tarent liegt ein Sperrgebiet. U-Boote üben häufig im Golf von Tarent und an der kalabrischen Küste; ein Übungsgebiet ist in der Karte eingetragen. Wer dort segelt, hält entsprechend Ausguck.

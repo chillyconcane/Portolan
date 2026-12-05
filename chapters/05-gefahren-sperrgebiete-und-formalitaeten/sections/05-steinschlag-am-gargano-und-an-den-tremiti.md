@@ -23,6 +23,8 @@ Thunfischnetze, Öl- und Gasplattformen mit ihren Leitungen, Fischzuchten, Munit
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellenzitate im Manuskript vorhanden; gegen die zitierten Abschnitte geprüft. Zahlen, Wind- und Funkangaben: 1 von 6 in der Quelle bestätigt; 5 ohne klaren Ortsbezug. Keine Freigabe.
+
 ## Manuskript
 
 Die Küsten des Gargano und der Tremiti-Inseln fallen steil ins Meer ab, mit Grotten und Höhlen, aus denen gelegentlich Fels bricht. Für die gefährdeten Abschnitte gelten Verbote, dort durchzufahren oder anzuhalten. Den Gargano umrundet man mit mindestens 1 sm Abstand. Auch an der Küste zwischen Santa Maria di Leuca und dem Gargano warnt die Vorlage vor Erdrutschen.

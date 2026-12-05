@@ -23,6 +23,8 @@ Bora mit ihren Schwerpunkten Otranto, Brindisi, Gargano und Ancona; Scirocco mit
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Keine eindeutige Quellzuordnung in Pub. 131/132 gefunden; Abschnitt ist allgemein oder stützt sich auf andere Quellen. Keine Freigabe.
+
 ## Manuskript
 
 Zwischen Po-Delta und Lagune von Venedig sind Winde aus Nordost im Winter häufig und können länger als eine Woche durchstehen. Sie bauen in den Hafeneinfahrten zwischen den Wellenbrechern starke Strömung auf (siehe 1.3). Vor Ravenna kommen die vorherrschenden Winde aus Nordost bis Südost und können sehr kräftig werden.

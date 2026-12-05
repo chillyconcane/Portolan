@@ -23,6 +23,8 @@ Südwärts setzender Küstenstrom und seine Verstärkung durch Nordwind; geringe
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellenzitate im Manuskript vorhanden; gegen die zitierten Abschnitte geprüft. Zahlen, Wind- und Funkangaben: 3 von 6 in der Quelle bestätigt; nicht gefunden: E (Windrichtung); 2 ohne klaren Ortsbezug. Keine Freigabe.
+
 ## Manuskript
 
 Großräumig dreht sich das Wasser der Adria gegen den Uhrzeiger: an der Balkanseite hinauf nach Norden, an der italienischen Seite wieder hinab. Für Yachten auf dem Weg von Venedig nach Apulien läuft der Strom also mit, auf dem Weg nach Norden dagegen.

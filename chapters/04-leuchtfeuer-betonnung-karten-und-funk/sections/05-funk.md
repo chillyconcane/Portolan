@@ -23,6 +23,8 @@ Betonnung nach IALA A; die großen Ansteuerungsfeuer von Capo Spartivento bis Pi
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellenzitate im Manuskript vorhanden; gegen die zitierten Abschnitte geprüft. Zahlen, Wind- und Funkangaben: 11 von 12 in der Quelle bestätigt; 1 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Fast jeder Hafen der Küste hört UKW-Kanal 16; viele kleinere Häfen arbeiten zusätzlich auf Kanal 11 oder 14. Die Kanäle sind bei den einzelnen Häfen genannt (Stand 2011).

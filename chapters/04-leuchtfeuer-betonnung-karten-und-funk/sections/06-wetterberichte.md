@@ -23,6 +23,8 @@ Betonnung nach IALA A; die großen Ansteuerungsfeuer von Capo Spartivento bis Pi
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellenzitate im Manuskript vorhanden; gegen die zitierten Abschnitte geprüft. Zahlen, Wind- und Funkangaben: 1 von 1 in der Quelle bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 Das amerikanische Handbuch enthält keine Wetterdienste; es verweist auf eigene Funkverzeichnisse. Für Italien sind die Seewetterberichte des militärischen Wetterdienstes (Aeronautica Militare, Dienst Meteomar) die amtliche Grundlage, mit Vorhersagen und Sturmwarnungen für die Seegebiete der südlichen, mittleren und nördlichen Adria sowie des Ionischen Meeres.

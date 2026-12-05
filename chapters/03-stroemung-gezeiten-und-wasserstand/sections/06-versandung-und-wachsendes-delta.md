@@ -23,6 +23,8 @@ Südwärts setzender Küstenstrom und seine Verstärkung durch Nordwind; geringe
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 19.10, S. 457–462; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 19.9, S. 456–457; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 19.7, S. 454–455. Zahlen, Wind- und Funkangaben: 0 von 3 in der Quelle bestätigt; nicht gefunden: 15 sm, 5 sm, 29 m. Keine Freigabe.
+
 ## Manuskript
 
 Viele kleinere Häfen zwischen Gargano und Po-Delta liegen an Flussmündungen oder hinter Molen auf Sandstrand und versanden laufend. Die Tiefenangaben in Karte und Handbuch sind dort nur eine Momentaufnahme; vor einer Barre ist bei auflandigem Wind Vorsicht geboten. Der Po schüttet sein Delta weiter ins Meer hinaus: Es reicht bereits rund 15 sm über die ursprüngliche Küstenlinie nach Osten, und die Tiefen davor ändern sich unberechenbar. Die Vorlage rät, dem Delta nicht näher als 5 sm und nicht in Tiefen unter 29 m zu kommen. Gelbbraunes, trübes Wasser zeigt bei klarer Sicht an, dass das Delta nahe ist.

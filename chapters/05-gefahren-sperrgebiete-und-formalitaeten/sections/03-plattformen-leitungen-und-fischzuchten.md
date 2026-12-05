@@ -23,6 +23,8 @@ Thunfischnetze, Öl- und Gasplattformen mit ihren Leitungen, Fischzuchten, Munit
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellenzitate im Manuskript vorhanden; gegen die zitierten Abschnitte geprüft. Keine Freigabe.
+
 ## Manuskript
 
 Vom Absatz des Stiefels bis zum Po-Delta stehen vor der Küste zahlreiche Öl- und Gasförderanlagen. Zu ihnen gehören Rohrleitungen am Grund und Versorgungsfahrzeuge, die zwischen Plattform und Hafen pendeln. Die Plattformen sind befeuert und haben oft ein Nebelsignal und eine Radarbake (siehe 1.4). Rund um Plattformen und über Leitungen ist Ankern und Fischen verboten; die Grenzen zeigt die Seekarte. Weitere Verbotszonen liegen über Seekabeln, etwa in den Zufahrten von Otranto und Monopoli.

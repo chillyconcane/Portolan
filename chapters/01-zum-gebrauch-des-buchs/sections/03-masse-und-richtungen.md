@@ -23,6 +23,8 @@ Reihenfolge der Kapitel von Süden nach Norden, Einheiten (Seemeilen, Meter, rec
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Keine eindeutige Quellzuordnung in Pub. 131/132 gefunden; Abschnitt ist allgemein oder stützt sich auf andere Quellen. Zahlen, Wind- und Funkangaben: 0 von 1 in der Quelle bestätigt; 1 ohne klaren Ortsbezug. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 - Positionen sind in Grad und Minuten nördlicher Breite und östlicher Länge angegeben.

@@ -23,6 +23,8 @@ Thunfischnetze, Öl- und Gasplattformen mit ihren Leitungen, Fischzuchten, Munit
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellenzitate im Manuskript vorhanden; gegen die zitierten Abschnitte geprüft. Zahlen, Wind- und Funkangaben: 2 von 2 in der Quelle bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 - **Ancona:** In den Zufahrten nach Ancona und Falconara Marittima regelt ein Verkehrstrennungsgebiet den Verkehr. Es ist nicht von der IMO angenommen, aber verbindlich; es gilt Regel 10 der Kollisionsverhütungsregeln. Von Mai bis September sind in den Fahrspuren höchstens 12 kn erlaubt. Gefährlich ist die Stelle, an der die 1,5 sm breite Küstenverkehrszone das Gebiet kreuzt: Dort treffen Fischer, Yachten und Großschifffahrt aufeinander.
