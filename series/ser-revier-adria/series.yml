@@ -3,16 +3,16 @@ title: Adria
 kind: standalone
 description: Revierführer für die Adria in dreizehn Revierbänden, von den Reviergrundlagen Ost und West bis Albanien und zum Golf von Venedig. Löst die frühere Serie XX-Adria ab; die Originalbände sind unter den Tags archiv/adria und archiv/italiens-ostkueste gesichert.
 volumes:
-- buch/test-adria-ost-reviergrundlagen
-- buch/test-golf-von-triest-slowenien-und-westistrien
-- buch/test-kvarner
-- buch/test-norddalmatien
-- buch/test-mitteldalmatien
-- buch/test-sueddalmatien
-- buch/test-dubrovnik-und-montenegro
-- buch/test-albanien
-- buch/test-adria-west-reviergrundlagen
-- buch/test-golf-von-tarent
-- buch/test-apulien
-- buch/test-vom-gargano-bis-zum-po-delta
-- buch/test-golf-von-venedig
+  - buch/test-adria-ost-reviergrundlagen
+  - buch/test-adria-west-reviergrundlagen
+  - buch/test-golf-von-triest-slowenien-und-westistrien
+  - buch/test-kvarner
+  - buch/test-norddalmatien
+  - buch/test-mitteldalmatien
+  - buch/test-sueddalmatien
+  - buch/test-dubrovnik-und-montenegro
+  - buch/test-albanien
+  - buch/test-golf-von-tarent
+  - buch/test-apulien
+  - buch/test-vom-gargano-bis-zum-po-delta
+  - buch/test-golf-von-venedig
