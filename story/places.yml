@@ -3,118 +3,368 @@ places:
   name: Karpathos
   kind: Insel
   short: Hohe Insel mit einer Gebirgskette in Längsrichtung.
-  sections: [sec-01-01-ueberblick]
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-finiki-tristomo-und-saria
+  aliases:
+  - Nisis Karpathos
+  - Nisos Karpathos
 - id: pl-kalolimni
   name: Kalolimni
   kind: Berg
   short: Höchster im Abschnitt genannter Berg auf Karpathos.
-  sections: [sec-01-01-ueberblick]
+  sections:
+  - sec-01-01-ueberblick
+  aliases:
+  - Korifi Kalolimni
+  - Lastra
 - id: pl-pigadia
   name: Pigadia
   kind: Küstenort
   short: Ort an der Südseite einer östlichen Bucht von Karpathos.
-  sections: [sec-01-01-ueberblick]
+  sections:
+  - sec-01-01-ueberblick
+  aliases:
+  - Pigadhia
 - id: pl-ormos-pigadia
   name: Ormos Pigadia
   kind: Bucht
   short: Östliche Bucht bei Pigadia mit mehreren im Quellenstand genannten Ankerräumen.
-  sections: [sec-01-01-ueberblick]
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-finiki-tristomo-und-saria
+  aliases:
+  - Ormos Pigadhia
 - id: pl-finiki
   name: Finiki
   kind: Hafenort
   short: Ort mit kleiner geschützter Kaianlage an der Westseite von Karpathos.
-  sections: [sec-01-02-finiki-tristomo-und-saria]
+  sections:
+  - sec-01-02-finiki-tristomo-und-saria
+  aliases:
+  - Foiniki
+  - Ormiskos Foiniki
 - id: pl-arkasa
   name: Arkasa
   kind: Küstenort
   short: Westlicher Küstenort von Karpathos, dessen Nischen Ortskenntnis erfordern.
-  sections: [sec-01-02-finiki-tristomo-und-saria]
+  sections:
+  - sec-01-02-finiki-tristomo-und-saria
+  aliases:
+  - Ormiskos Arkasa
 - id: pl-tristomo
   name: Tristomo
   kind: Hafenbucht
-  short: Nördliche Bucht von Karpathos mit natürlichem Schutz und flacher Barre.
-  sections: [sec-01-02-finiki-tristomo-und-saria]
+  short: Nordwestliche Bucht von Karpathos mit natürlichem Schutz und flacher Barre.
+  sections:
+  - sec-01-02-finiki-tristomo-und-saria
+  aliases:
+  - Tristoma
+  - Ormos Tristoma
 - id: pl-saria
   name: Saria
   kind: Insel
   short: Hohe klippige Insel nördlich von Karpathos.
-  sections: [sec-01-02-finiki-tristomo-und-saria]
+  sections:
+  - sec-01-02-finiki-tristomo-und-saria
+  - sec-01-01-ueberblick
+  aliases:
+  - Nisis Saria
 - id: pl-diafani
   name: Diafani
   kind: Küstenort
   short: Ort an der Ostseite von Karpathos.
-  sections: [sec-01-02-finiki-tristomo-und-saria]
+  sections:
+  - sec-01-02-finiki-tristomo-und-saria
+  - sec-01-01-ueberblick
+  aliases:
+  - Dhiafana
 - id: pl-kasos
   name: Kasos
   kind: Insel
   short: Bergige Kalkinsel mit kleinem Hafen an der Nordseite.
-  sections: [sec-02-01-ueberblick]
+  sections:
+  - sec-02-01-ueberblick
+  aliases:
+  - Nisos Kasos
 - id: pl-fri
   name: Fri
   kind: Hafenort
   short: Kleiner Hafenort an der Nordseite von Kasos.
-  sections: [sec-02-01-ueberblick]
+  sections:
+  - sec-02-01-ueberblick
+  aliases:
+  - Khorion Ophris
+  - Ophris
 - id: pl-kasonisia
   name: Kasonisia
   kind: Inselgruppe
   short: Inselgruppe annähernd parallel vor der Nordwestküste von Kasos.
-  sections: [sec-02-01-ueberblick]
+  sections:
+  - sec-02-01-ueberblick
 - id: pl-armathia
   name: Armathia
   kind: Insel
   short: Größte der im Abschnitt genannten Kasonisia-Inseln.
-  sections: [sec-02-01-ueberblick]
+  sections:
+  - sec-02-01-ueberblick
+  aliases:
+  - Nisis Armathia
 - id: pl-makronisi
   name: Makronisi
   kind: Insel
   short: Insel der Kasonisia-Gruppe, vor deren Mitte die NGA einen Ankerraum nennt.
-  sections: [sec-02-01-ueberblick]
+  sections:
+  - sec-02-01-ueberblick
 - id: pl-kaso-rock
   name: Kaso Rock
   kind: Untiefe
   short: Felsstelle im westlichen Zwischenraum der Kasonisia-Inseln.
-  sections: [sec-02-01-ueberblick]
+  sections:
+  - sec-02-01-ueberblick
+  aliases:
+  - Ifalos Kasou
 - id: pl-kastellorizo
   name: Kastellorizo
-  aliases: [Meyisti, Nisos Meyisti]
+  aliases:
+  - Meyisti
+  - Nisos Meyisti
   kind: Insel
   short: Insel vor der türkischen Küste mit geschütztem Hafen an der Nordostseite.
-  sections: [sec-03-01-ueberblick, sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge]
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge
 - id: pl-hafen-kastellorizo
   name: Hafen Kastellorizo
-  aliases: [Limin Kastellorizon]
+  aliases:
+  - Meyisti
+  - Kastellorizon
+  - Limin Kastellorizon
   kind: Hafen
   short: Geschützter enger Einschnitt an der Nordostseite der Insel.
-  sections: [sec-03-01-ueberblick]
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 36.15
+    lon: 29.61667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (2020) Abschn. 5.26, S. 98: Meyisti (Kastellorizon) 36°09''N., 29°37''E.'
 - id: pl-besmi
   name: Besmi
   kind: Fels
   short: Felsstelle im mittleren Weg zwischen den Außengefahren vor Kastellorizo.
-  sections: [sec-03-01-ueberblick]
+  sections:
+  - sec-03-01-ueberblick
+  aliases:
+  - Besmi Adasi
 - id: pl-strongyli
   name: Strongyli
   kind: Insel
   short: Hohe äußere Insel einer von Ulu Burnu nach Südwesten ziehenden Kette.
-  sections: [sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge]
+  sections:
+  - sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge
+  aliases:
+  - Vrakhonisis Strongili
+  - Nisis Strongili
 - id: pl-ulu-burnu
   name: Ulu Burnu
   kind: Kap
   short: Ausgangspunkt der nach Südwesten ziehenden Inselkette vor Kastellorizo.
-  sections: [sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge]
+  sections:
+  - sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge
+  - sec-03-01-ueberblick
 - id: pl-kastellorizo-golf
   name: Kastellorizo-Golf
-  aliases: [Kolpos Kastellorizon]
+  aliases:
+  - Kolpos Kastellorizon
   kind: Golf
   short: Golf mit dem im Quellenstand genannten Vathi-Zugang.
-  sections: [sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge]
+  sections:
+  - sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge
+  - sec-03-01-ueberblick
 - id: pl-vathi-kanal
   name: Vathi-Kanal
-  aliases: [Vathi Channel]
+  aliases:
+  - Vathi Channel
   kind: Kanal
   short: Als günstiger größerer Zugang zum Kastellorizo-Golf beschrieben.
-  sections: [sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge]
+  sections:
+  - sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge
 - id: pl-ro
   name: Ro
   kind: Insel
   short: Westlich von Meyisti gelegene Insel mit südlicher Einbuchtung.
-  sections: [sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge]
+  sections:
+  - sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge
+  aliases:
+  - Nisis Ro
+- id: pl-karpathos-strasse
+  name: Karpathos-Straße
+  aliases:
+  - Dhiavlos Karpathou
+  - Scarpanto Strait
+  kind: Meeresstraße
+  short: Straße zwischen Karpathos und Saria im Westen und Rhodos im Osten.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-finiki-tristomo-und-saria
+- id: pl-akra-liki
+  name: Akra Liki
+  aliases:
+  - Akra Lingi
+  kind: Kap
+  short: Kap an der Ostküste von Karpathos, südlich davon Untiefen.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 35.43333
+    lon: 27.16667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (2020) Abschn. 6.13, S. 107: 35°26''N., 27°10''E.'
+- id: pl-ormos-makris-yialos
+  name: Ormos Makris Yialos
+  kind: Bucht
+  short: Ankerbucht dicht nördlich von Akra Liki.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-moira
+  name: Vrakhonis Moira
+  kind: Insel
+  short: Von Felsen gesäumtes Inselchen vor der Ostküste von Karpathos.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-akra-volakas
+  name: Akra Volakas
+  kind: Kap
+  short: Von Felsen gesäumtes Kap südlich von Ormos Pigadia.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-ormos-amorfos
+  name: Ormos Amorfos
+  kind: Bucht
+  short: Ankerbucht dicht südwestlich von Akra Volakas.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-akra-kastellos
+  name: Akra Kastellos
+  kind: Kap
+  short: Befeuerte Südspitze von Karpathos.
+  sections:
+  - sec-01-02-finiki-tristomo-und-saria
+  - sec-01-01-ueberblick
+  position:
+    lat: 35.4
+    lon: 27.13333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (2020) Abschn. 6.12, S. 106: 35°24''N., 27°08''E.'
+- id: pl-ormos-elaaris
+  name: Ormos Elaaris
+  aliases:
+  - Kastellos
+  kind: Bucht
+  short: Bucht nordwestlich von Akra Kastellos, nach Südwesten offen.
+  sections:
+  - sec-01-02-finiki-tristomo-und-saria
+- id: pl-akra-ayioi-theodhoroi
+  name: Akra Ayioi Theodhoroi
+  kind: Kap
+  short: Von unreinem Grund gesäumtes Kap an der Südwestküste von Karpathos.
+  sections:
+  - sec-01-02-finiki-tristomo-und-saria
+- id: pl-ifalos-karpathos
+  name: Ifalos Karpathos
+  kind: Untiefe
+  short: Flache felsige Untiefe westlich von Akra Ayioi Theodhoroi.
+  sections:
+  - sec-01-02-finiki-tristomo-und-saria
+- id: pl-akra-palaiokastron
+  name: Akra Palaiokastron
+  kind: Kap
+  short: Westspitze der Halbinsel bei Arkasa.
+  sections:
+  - sec-01-02-finiki-tristomo-und-saria
+- id: pl-akra-sokastro
+  name: Akra Sokastro
+  kind: Kap
+  short: Westspitze von Karpathos.
+  sections:
+  - sec-01-02-finiki-tristomo-und-saria
+- id: pl-angali-ayia-irini
+  name: Angali Ayia Irini
+  kind: Bucht
+  short: Nothafen für ortskundige kleine Fahrzeuge an der Westküste.
+  sections:
+  - sec-01-02-finiki-tristomo-und-saria
+- id: pl-akra-vourgounda
+  name: Akra Vourgounda
+  kind: Kap
+  short: Nordwestspitze von Karpathos.
+  sections:
+  - sec-01-02-finiki-tristomo-und-saria
+- id: pl-ormiskos-palatia
+  name: Ormiskos Palatia
+  aliases:
+  - Palatia
+  kind: Bucht
+  short: Kleine Sandbucht an der Ostküste von Saria.
+  sections:
+  - sec-01-02-finiki-tristomo-und-saria
+- id: pl-akra-paraspori
+  name: Akra Paraspori
+  kind: Kap
+  short: Befeuerte Nordspitze von Saria.
+  sections:
+  - sec-01-02-finiki-tristomo-und-saria
+- id: pl-kasos-strasse
+  name: Kasos-Straße
+  aliases:
+  - Dhiavlos Kasou
+  - Kaso Strait
+  kind: Meeresstraße
+  short: Straße zwischen Kasos und Kreta.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-priona
+  name: Priona
+  aliases:
+  - Korifi Priona
+  kind: Berg
+  short: Gipfel von Kasos an der Südostseite.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-akra-avlaki
+  name: Akra Avlaki
+  kind: Kap
+  short: Befeuerte Südwestspitze von Kasos.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-nisis-plati
+  name: Nisis Plati
+  kind: Insel
+  short: Äußerstes befeuertes Inselchen vor dem Südwestende von Kasos.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-kolofonos
+  name: Vrakhonisis Kolofonos
+  kind: Fels
+  short: Überwasserfels mit Unterwasserfelsen vor der Küste von Kasos.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-port-vathi
+  name: Port Vathi
+  kind: Hafenbucht
+  short: Geschützter Einschnitt auf türkischer Seite gegenüber Kastellorizo.
+  sections:
+  - sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge
+- id: pl-kormenli-adasi
+  name: Kormenli Adasi
+  kind: Insel
+  short: Inselchen nordöstlich von Ro mit Felsen südsüdöstlich davon.
+  sections:
+  - sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge
