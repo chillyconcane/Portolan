@@ -23,7 +23,7 @@ Reihenfolge der Kapitel von Süden nach Norden, Einheiten (Seemeilen, Meter, rec
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 14.13, S. 350–356; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 1.13, S. 12–16; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 1.17, S. 17–18. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 14.13, S. 350–356; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 1.13, S. 12–16; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 1.17, S. 17–516. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
 ## Manuskript
 
