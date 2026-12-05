@@ -23,7 +23,7 @@ Zaliv Klek-Neum, Grenzen und Durchfahrt, Malo more, Ston.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.19, S. 169; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.20, S. 169; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.18, S. 167. Zahlen, Wind- und Funkangaben: 6 von 6 in der Quelle bestätigt. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.19, S. 168–169; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.20, S. 169; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.18, S. 167–168. Zahlen, Wind- und Funkangaben: 6 von 6 in der Quelle bestätigt. Keine Freigabe.
 
 ## Manuskript
 

@@ -23,7 +23,7 @@ Polače, Pomena, Okuklje, Saplunara, Mljetski kanal, Nationalpark-Regeln.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.5, S. 10; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.19, S. 169; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.6, S. 165. Zahlen, Wind- und Funkangaben: 1 von 2 in der Quelle bestätigt; nicht gefunden: 4 bis 5 m. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.5, S. 164; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.19, S. 168–169; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.6, S. 164–165. Zahlen, Wind- und Funkangaben: 1 von 2 in der Quelle bestätigt; nicht gefunden: 4 bis 5 m. Keine Freigabe.
 
 ## Manuskript
 

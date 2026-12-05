@@ -23,7 +23,7 @@ Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.31, S. 159–161; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.4, S. 10; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.3, S. 10. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.31, S. 158–161; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.4, S. 164; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.3, S. 164. Keine Freigabe.
 
 ## Manuskript
 

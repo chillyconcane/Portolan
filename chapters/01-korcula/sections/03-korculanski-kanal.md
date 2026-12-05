@@ -23,7 +23,7 @@ Korčula-Stadt, Vela Luka, Lumbarda, Korčulanski kanal.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.17, S. 167; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.15, S. 10. Zahlen, Wind- und Funkangaben: 5 von 11 in der Quelle bestätigt; nicht gefunden: 40 m; nur in anderem Quellabschnitt: 2 bis 7 m, 0,5 sm, 2 sm; 2 ohne klaren Ortsbezug. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.17, S. 166–167; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.15, S. 166. Zahlen, Wind- und Funkangaben: 5 von 11 in der Quelle bestätigt; nicht gefunden: 40 m; nur in anderem Quellabschnitt: 2 bis 7 m, 0,5 sm, 2 sm; 2 ohne klaren Ortsbezug. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
 ## Manuskript
 
