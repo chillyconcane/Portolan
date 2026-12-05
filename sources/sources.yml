@@ -383,3 +383,73 @@ references:
       - 12
       - 4
   note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
+- id: src-web-eunis-gr3000005
+  type: webpage
+  title: 'Sounio – Nisida Patroklou kai paraktia thalassia zoni (Natura 2000, GR3000005)'
+  author:
+  - literal: Europäische Umweltagentur (EEA), EUNIS
+  URL: https://eunis.eea.europa.eu/sites/GR3000005
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Datenbank; aus der Arbeitsumgebung nur über Suchauszug gelesen (Quellenabgleich 05.12.2026).
+  gw:
+    kind: web
+- id: src-web-predictwind-piraeus
+  type: webpage
+  title: Port of Piraeus – Athens
+  author:
+  - literal: PredictWind
+  URL: https://predictwind.com/marinas/greece/attica/port-of-piraeus--athens
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Ergänzend, nicht amtlich; nur Hinweis im Recherche-Block (UKW des Verkehrsdienstes Piräus). Über Suchauszug gelesen.
+  gw:
+    kind: web
+- id: src-web-hartis-vts
+  type: webpage
+  title: Vessel Traffic Services (VTS) in Greece
+  author:
+  - literal: Hartis
+  URL: https://hartis.org/navigation/vessels-traffic-services-vts/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Ergänzend, nicht amtlich; nur Hinweis im Recherche-Block. Über Suchauszug gelesen.
+  gw:
+    kind: web
+- id: src-web-noonsite-poros-harbourmaster
+  type: webpage
+  title: Poros Harbour Master
+  author:
+  - literal: Noonsite
+  URL: https://www.noonsite.com/?p=39272
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Plattform, nur Hinweis (Rufnummer laut Kommentar unvollständig); nicht übernommen.
+  gw:
+    kind: web
+- id: src-web-adac-poros
+  type: webpage
+  title: Poros (Hafeninformation)
+  author:
+  - literal: ADAC Skipper-Portal
+  URL: https://skipper.adac.de/en/marinas/poros
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Revierportal, nur Hinweis (UKW 09); nicht übernommen.
+  gw:
+    kind: web

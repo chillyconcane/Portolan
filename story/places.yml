@@ -1,0 +1,677 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: Orte aus dem Manuskript; Positionen nur aus dem Quelltext
+# (source: text): NGA Pub. 132 (2020) Minutenangaben ±1 sm, Feuerliste Pub. 113 (2011) ±0,2 sm.
+# Keine Positionen für Inseln, Buchten, Meeresstraßen und Golfe. aliases: Namensform der NGA (BGN-Umschrift).
+places:
+- id: pl-hydra-insel
+  name: Hydra
+  kind: Insel
+  aliases:
+  - Nisos Idhra
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-dokos-und-die-suedwestlichen-passagen
+- id: pl-hydra-hafen
+  name: Hydra (Hafen)
+  kind: Hafen
+  aliases:
+  - Idhra
+  - Limin Idhras
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.35
+    lon: 23.46667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 12.28, S. 201, PDF-S. 197: Idhra 37°21''N, 23°28''E; Quellenabgleich 05.12.2026'
+- id: pl-akra-zourvas-kap
+  name: Akra Zourvas
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 37.365
+    lon: 23.57833
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 15216, S. 263, PDF-S. 296: Akra Zourvas 37°21,9''N, 23°34,7''E; Quellenabgleich 05.12.2026'
+- id: pl-stenon-idhras-strasse
+  name: Stenon Idhras
+  kind: Meeresstraße
+  aliases:
+  - Straße von Hydra
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-kamini-insel
+  name: Kamini
+  kind: Inselchen
+  aliases:
+  - Nisis Kamini
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-dokos-insel
+  name: Dokos
+  kind: Insel
+  aliases:
+  - Nisis Dhokos
+  sections:
+  - sec-01-02-dokos-und-die-suedwestlichen-passagen
+- id: pl-dokos-petasi-feuer
+  name: Dokos, Nordseite der Petasi-Passage
+  kind: Feuer
+  aliases:
+  - Nisos Dhokos, Stenon Petasi, N. side
+  sections:
+  - sec-01-02-dokos-und-die-suedwestlichen-passagen
+  position:
+    lat: 37.33333
+    lon: 23.35667
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 15196, S. 262, PDF-S. 295: Nisos Dhokos, Stenon Petasi, N. side 37°20,0''N, 23°21,4''E; Quellenabgleich 05.12.2026'
+- id: pl-stenon-petasi-passage
+  name: Petasi-Passage
+  kind: Meeresstraße
+  aliases:
+  - Stenon Petasi
+  sections:
+  - sec-01-02-dokos-und-die-suedwestlichen-passagen
+- id: pl-stenon-dhokou-passage
+  name: Dokos-Passage
+  kind: Meeresstraße
+  aliases:
+  - Stenon Dhokou
+  sections:
+  - sec-01-02-dokos-und-die-suedwestlichen-passagen
+- id: pl-ifalos-stavros-untiefe
+  name: Ifalos Stavros
+  kind: Untiefe
+  sections:
+  - sec-01-02-dokos-und-die-suedwestlichen-passagen
+- id: pl-poros-insel
+  name: Poros
+  kind: Insel
+  aliases:
+  - Nisos Poros
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-liegeraeume-und-beschraenkungen
+- id: pl-poros-stadt
+  name: Poros (Stadt)
+  kind: Hafen
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-liegeraeume-und-beschraenkungen
+  position:
+    lat: 37.5
+    lon: 23.45
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 13.4, S. 206, PDF-S. 201: Poros 37°30''N, 23°27''E; Quellenabgleich 05.12.2026'
+- id: pl-pogonos-bucht
+  name: Pogonos
+  kind: Bucht
+  aliases:
+  - Limin Pogonos
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-liegeraeume-und-beschraenkungen
+- id: pl-stenon-porou-kanal
+  name: Stenon Porou
+  kind: Meeresstraße
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-liegeraeume-und-beschraenkungen
+- id: pl-galatas-ort
+  name: Galatas
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-liegeraeume-und-beschraenkungen
+- id: pl-akra-dana-kap
+  name: Akra Dana
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 37.52833
+    lon: 23.42667
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 15228, S. 263, PDF-S. 296: Akra Dana 37°31,7''N, 23°25,6''E; Quellenabgleich 05.12.2026'
+- id: pl-methana-halbinsel
+  name: Methana
+  kind: Halbinsel
+  aliases:
+  - Khersonisos Methanon
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-methana-hafen
+  name: Methana (Hafen)
+  kind: Hafen
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 37.575
+    lon: 23.39
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 15240, S. 263, PDF-S. 296: Methana, S. point 37°34,5''N, 23°23,4''E; Quellenabgleich 05.12.2026'
+- id: pl-palaia-epidavros-hafen
+  name: Palaia Epidavros
+  kind: Hafen
+  aliases:
+  - Limin Palaias Epidhavrou
+  sections:
+  - sec-03-02-epidavros-und-die-gebirgige-westkueste
+  position:
+    lat: 37.64167
+    lon: 23.17
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 15280, S. 264, PDF-S. 297: Limin Palaias Ediphavron, Akra Yiannouzaina 37°38,5''N, 23°10,2''E; Quellenabgleich 05.12.2026'
+- id: pl-sofiko-bucht
+  name: Sofiko-Bucht
+  kind: Bucht
+  aliases:
+  - Ormos Sofikou
+  sections:
+  - sec-03-02-epidavros-und-die-gebirgige-westkueste
+- id: pl-akra-spiri-kap
+  name: Akra Spiri
+  kind: Kap
+  sections:
+  - sec-03-02-epidavros-und-die-gebirgige-westkueste
+  position:
+    lat: 37.8
+    lon: 23.16667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 13.9, S. 207, PDF-S. 202: Akra Spiri 37°48''N, 23°10''E; Quellenabgleich 05.12.2026'
+- id: pl-aegina-insel
+  name: Ägina
+  kind: Insel
+  aliases:
+  - Nisos Aiyina
+  - Aegina
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-angistri-moni-und-die-engen
+  - sec-03-01-ueberblick
+- id: pl-aegina-hafen
+  name: Ägina (Hafen)
+  kind: Hafen
+  aliases:
+  - Aiyina
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.745
+    lon: 23.425
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 15256, S. 264, PDF-S. 297: Aiyina, N. mole, head 37°44,7''N, 23°25,5''E; Quellenabgleich 05.12.2026'
+- id: pl-akra-plakakia-kap
+  name: Akra Plakakia
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.76167
+    lon: 23.41833
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 15252, S. 263, PDF-S. 296: Akra Plakakia 37°45,7''N, 23°25,1''E; Quellenabgleich 05.12.2026'
+- id: pl-marathonas-bucht
+  name: Marathonas
+  kind: Bucht
+  aliases:
+  - Ormos Marathona
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-agia-marina-aegina
+  name: Agia Marina (Ägina)
+  kind: Hafen
+  aliases:
+  - Ormos Ayias Marinas
+  - Ayia Marina
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.745
+    lon: 23.53833
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 15266, S. 264, PDF-S. 297: Ayia Marina, pier, head 37°44,7''N, 23°32,3''E; Quellenabgleich 05.12.2026'
+- id: pl-akra-tourlos-aegina
+  name: Akra Tourlos (Ägina)
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.76333
+    lon: 23.565
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 15268, S. 264, PDF-S. 297: Akra Tourlos 37°45,8''N, 23°33,9''E; Quellenabgleich 05.12.2026'
+- id: pl-angistri-insel
+  name: Angistri
+  kind: Insel
+  aliases:
+  - Nisis Angistri
+  - Agistri
+  - Angistrion
+  sections:
+  - sec-04-02-angistri-moni-und-die-engen
+  - sec-03-01-ueberblick
+- id: pl-moni-insel
+  name: Moni
+  kind: Insel
+  aliases:
+  - Nisis Moni
+  sections:
+  - sec-04-02-angistri-moni-und-die-engen
+- id: pl-moni-feuer
+  name: Moni, Westspitze
+  kind: Feuer
+  aliases:
+  - Nisis Moni, W. point
+  sections:
+  - sec-04-02-angistri-moni-und-die-engen
+  position:
+    lat: 37.68667
+    lon: 23.42333
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 15248, S. 263, PDF-S. 296: Nisis Moni, W. point 37°41,2''N, 23°25,4''E; Quellenabgleich 05.12.2026'
+- id: pl-metopi-insel
+  name: Metopi
+  kind: Inselchen
+  aliases:
+  - Nisis Metopi
+  sections:
+  - sec-04-02-angistri-moni-und-die-engen
+- id: pl-spalathronisi-feuer
+  name: Spalathronisi
+  kind: Feuer
+  sections:
+  - sec-04-02-angistri-moni-und-die-engen
+  position:
+    lat: 37.70333
+    lon: 23.23667
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 15300, S. 264, PDF-S. 297: Spalathronisi 37°42,2''N, 23°14,2''E; Quellenabgleich 05.12.2026'
+- id: pl-piraeus-hafen
+  name: Piräus
+  kind: Hafen
+  aliases:
+  - Piraievs
+  - Piraeus
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-psittalia-und-verkehrsdichte
+  position:
+    lat: 37.94
+    lon: 23.62333
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 15528, S. 267, PDF-S. 300: Molos Vasileus Yeoryios, head 37°56,4''N, 23°37,4''E; Quellenabgleich 05.12.2026'
+- id: pl-akra-themistokleous-kap
+  name: Akra Themistokleous
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 37.95
+    lon: 23.61667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 13.16, S. 212, PDF-S. 207: Akra Themistokleous 37°57''N, 23°37''E; Quellenabgleich 05.12.2026'
+- id: pl-psittalia-insel
+  name: Psittalia
+  kind: Insel
+  aliases:
+  - Nisis Psittalia
+  sections:
+  - sec-05-02-psittalia-und-verkehrsdichte
+- id: pl-psittalia-feuer
+  name: Psittalia, Nordostende
+  kind: Feuer
+  sections:
+  - sec-05-02-psittalia-und-verkehrsdichte
+  position:
+    lat: 37.94333
+    lon: 23.595
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 15376, S. 265, PDF-S. 298: Nisis Psittalia 37°56,6''N, 23°35,7''E; Quellenabgleich 05.12.2026'
+- id: pl-atalandi-feuer
+  name: Atalandi
+  kind: Feuer
+  aliases:
+  - Nisis Atalandi
+  - Atalanti
+  sections:
+  - sec-05-02-psittalia-und-verkehrsdichte
+  - sec-05-01-ueberblick
+  position:
+    lat: 37.93333
+    lon: 23.56667
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 15372, S. 265, PDF-S. 298: Nisis Atalandi 37°56,0''N, 23°34,0''E; Quellenabgleich 05.12.2026'
+- id: pl-akra-sounion-kap
+  name: Akra Sounion
+  kind: Kap
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 37.65
+    lon: 24.03333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 13.11, S. 207, PDF-S. 202: Akra Sounion 37°39''N, 24°02''E; Quellenabgleich 05.12.2026'
+- id: pl-legrena-bucht
+  name: Legrena
+  kind: Bucht
+  aliases:
+  - Ormos Legrainon
+  sections:
+  - sec-06-01-ueberblick
+- id: pl-patroklos-insel
+  name: Patroklos
+  kind: Insel
+  aliases:
+  - Nisis Patroklou
+  - Gaidhouronisi
+  sections:
+  - sec-06-01-ueberblick
+- id: pl-patroklos-feuer
+  name: Patroklos, Nordseite
+  kind: Feuer
+  aliases:
+  - Nisis Patroklou Gaidouronisis, N. side
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 37.65833
+    lon: 23.95833
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 15604, S. 268, PDF-S. 301: Nisis Patroklou Gaidouronisis, N. side 37°39,5''N, 23°57,5''E; Quellenabgleich 05.12.2026'
+- id: pl-akra-katafili-kap
+  name: Akra Katafili
+  kind: Kap
+  aliases:
+  - Akra Katafiyi
+  sections:
+  - sec-06-01-ueberblick
+  - sec-06-02-anavyssos-bis-faliro
+  position:
+    lat: 37.67333
+    lon: 23.93833
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 15600, S. 268, PDF-S. 301: Akra Katafiyi 37°40,4''N, 23°56,3''E; Quellenabgleich 05.12.2026'
+- id: pl-anavyssos-bucht
+  name: Anavyssos
+  kind: Bucht
+  aliases:
+  - Ormos Anavissou
+  sections:
+  - sec-06-02-anavyssos-bis-faliro
+- id: pl-vouliagmeni-bucht
+  name: Vouliagmeni
+  kind: Bucht
+  aliases:
+  - Ormos Vouliagmenis
+  sections:
+  - sec-06-02-anavyssos-bis-faliro
+- id: pl-vouliagmeni-feuer
+  name: Vouliagmeni, Inselchen
+  kind: Feuer
+  aliases:
+  - Ormos Vouliagmenis, on islet
+  sections:
+  - sec-06-02-anavyssos-bis-faliro
+  position:
+    lat: 37.8
+    lon: 23.78333
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 15588, S. 268, PDF-S. 301: Ormos Vouliagmenis, on islet 37°48,0''N, 23°47,0''E; Quellenabgleich 05.12.2026'
+- id: pl-fleves-feuer
+  name: Fleves
+  kind: Feuer
+  aliases:
+  - Nisis Fleves
+  sections:
+  - sec-06-02-anavyssos-bis-faliro
+  - sec-05-02-psittalia-und-verkehrsdichte
+  position:
+    lat: 37.76667
+    lon: 23.75833
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 15592, S. 268, PDF-S. 301: Nisis Fleves, summit 37°46,0''N, 23°45,5''E; Quellenabgleich 05.12.2026'
+- id: pl-akra-kavouri-kap
+  name: Akra Kavouri
+  kind: Kap
+  sections:
+  - sec-06-02-anavyssos-bis-faliro
+  position:
+    lat: 37.81667
+    lon: 23.76667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 13.13, S. 208, PDF-S. 203: Akra Kavouri 37°49''N, 23°46''E; Quellenabgleich 05.12.2026'
+- id: pl-mermingia-felsen
+  name: Mermingia
+  kind: Felsen
+  aliases:
+  - Vrakhoi Mermingia
+  sections:
+  - sec-06-02-anavyssos-bis-faliro
+  position:
+    lat: 37.84
+    lon: 23.73333
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 15584, S. 268, PDF-S. 301: Vrakhoi Mermingia 37°50,4''N, 23°44,0''E; Quellenabgleich 05.12.2026'
+- id: pl-faliro-bucht
+  name: Faliro
+  kind: Bucht
+  aliases:
+  - Ormos Falirou
+  sections:
+  - sec-06-02-anavyssos-bis-faliro
+- id: pl-salamis-insel
+  name: Salamis
+  kind: Insel
+  aliases:
+  - Nisos Salamis
+  - Salamina
+  sections:
+  - sec-07-01-ueberblick
+  - sec-07-02-westlicher-zugang-und-innerer-golf
+- id: pl-akra-konkhi-kap
+  name: Akra Konkhi
+  kind: Kap
+  aliases:
+  - Akra Kokhi
+  sections:
+  - sec-07-01-ueberblick
+  position:
+    lat: 37.875
+    lon: 23.45
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 15324, S. 264, PDF-S. 297: Akra Kokhi 37°52,5''N, 23°27,0''E; Quellenabgleich 05.12.2026'
+- id: pl-akra-kinosoura-kap
+  name: Akra Kinosoura
+  kind: Kap
+  sections:
+  - sec-07-01-ueberblick
+  position:
+    lat: 37.94833
+    lon: 23.58
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 15388, S. 265, PDF-S. 298: Akra Kinosoura 37°56,9''N, 23°34,8''E; Quellenabgleich 05.12.2026'
+- id: pl-keratsini-bucht
+  name: Keratsini
+  kind: Bucht
+  aliases:
+  - Ormos Keratsiniou
+  sections:
+  - sec-07-01-ueberblick
+- id: pl-navstathmos-enge
+  name: Navstathmos-Enge
+  kind: Meeresstraße
+  aliases:
+  - Stenon Navstathmou
+  sections:
+  - sec-07-01-ueberblick
+- id: pl-perama-ort
+  name: Perama
+  kind: Hafen
+  sections:
+  - sec-07-01-ueberblick
+  position:
+    lat: 37.96667
+    lon: 23.58333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 13.19, S. 213, PDF-S. 208: Perama 37°58''N, 23°35''E; Quellenabgleich 05.12.2026'
+- id: pl-akra-kanakia-kap
+  name: Akra Kanakia
+  kind: Kap
+  sections:
+  - sec-07-02-westlicher-zugang-und-innerer-golf
+  position:
+    lat: 37.88333
+    lon: 23.4
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 13.21, S. 214, PDF-S. 209: Akra Kanakia 37°53''N, 23°24''E; Quellenabgleich 05.12.2026'
+- id: pl-akra-petritis-kap
+  name: Akra Petritis
+  kind: Kap
+  sections:
+  - sec-07-02-westlicher-zugang-und-innerer-golf
+- id: pl-salamis-ort
+  name: Salamis (Ort)
+  kind: Hafen
+  aliases:
+  - Koulouri
+  sections:
+  - sec-07-02-westlicher-zugang-und-innerer-golf
+- id: pl-akra-karas-kap
+  name: Akra Karas
+  kind: Kap
+  sections:
+  - sec-07-02-westlicher-zugang-und-innerer-golf
+  position:
+    lat: 37.95667
+    lon: 23.41667
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 15336, S. 265, PDF-S. 298: Akra Karas 37°57,4''N, 23°25,0''E; Quellenabgleich 05.12.2026'
+- id: pl-revithousa-feuer
+  name: Revithousa
+  kind: Feuer
+  aliases:
+  - Nisis Revithousa
+  sections:
+  - sec-07-02-westlicher-zugang-und-innerer-golf
+  position:
+    lat: 37.96
+    lon: 23.40667
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 15340, S. 265, PDF-S. 298: Nisis Revithousa 37°57,6''N, 23°24,4''E; Quellenabgleich 05.12.2026'
+- id: pl-makronisos-feuer
+  name: Makronisos, Westspitze
+  kind: Feuer
+  aliases:
+  - Nisis Makronisos
+  sections:
+  - sec-07-02-westlicher-zugang-und-innerer-golf
+  position:
+    lat: 37.96667
+    lon: 23.41
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (List of Lights, Ausgabe 2011) Nr. 15356, S. 265, PDF-S. 298: Makronisos, W. head 37°58,0''N, 23°24,6''E; Quellenabgleich 05.12.2026'
+- id: pl-poros-megaron-enge
+  name: Poros Megaron
+  kind: Meeresstraße
+  sections:
+  - sec-07-02-westlicher-zugang-und-innerer-golf
+- id: pl-nea-peramos-ort
+  name: Nea Peramos
+  kind: Ort
+  sections:
+  - sec-07-02-westlicher-zugang-und-innerer-golf
+  position:
+    lat: 38.0
+    lon: 23.41667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 13.27, S. 215, PDF-S. 210: Nea Peramos 38°00''N, 23°25''E; Quellenabgleich 05.12.2026'
+- id: pl-elefsina-hafen
+  name: Elefsina
+  kind: Hafen
+  aliases:
+  - Elevsis
+  sections:
+  - sec-07-02-westlicher-zugang-und-innerer-golf
+  position:
+    lat: 38.03333
+    lon: 23.55
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 13.29, S. 215, PDF-S. 210: Elevsis 38°02''N, 23°33''E; Quellenabgleich 05.12.2026'
+- id: pl-golf-von-elefsina
+  name: Golf von Elefsina
+  kind: Golf
+  aliases:
+  - Kolpos Elevsinos
+  sections:
+  - sec-07-01-ueberblick
+  - sec-07-02-westlicher-zugang-und-innerer-golf
