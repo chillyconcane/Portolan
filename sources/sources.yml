@@ -31,3 +31,87 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub113-2011
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea, Black Sea and Azovskoye More'
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2011
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Bethesda, MD
+  note: Nur die Ausgabe 2011 vorhanden; aktuelle Kennungen offen.
+  gw:
+    kind: book
+    license: gemeinfrei (17 U.S.C. § 105)
+- id: src-web-aci-umag
+  type: webpage
+  title: 'ACI marina Umag'
+  author:
+  - literal: Adriatic Croatia International Club
+  URL: https://aci-marinas.com/marina/aci-umag/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Offizielle Betreiberseite; am Abrufdatum nur über den Suchindex gelesen.
+  gw:
+    kind: web
+- id: src-web-aci-bedingungen
+  type: webpage
+  title: 'General Terms and Conditions for Online Daily Berth Bookings at ACI Marinas'
+  author:
+  - literal: Adriatic Croatia International Club
+  URL: https://aci-marinas.com/general-conditions/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Anmeldung auf UKW 17; am Abrufdatum nur über den Suchindex gelesen.
+  gw:
+    kind: web
+- id: src-web-istra-marina-nautica
+  type: webpage
+  title: 'Marina Nautica'
+  author:
+  - literal: Tourismusverband Istrien (istra.hr)
+  URL: https://www.istra.hr/en/experience/sun-and-sea/nautics/3777
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Offizielles Tourismusportal der Gespanschaft Istrien; am Abrufdatum nur über den Suchindex gelesen.
+  gw:
+    kind: web
+- id: src-web-nautica-karriere
+  type: webpage
+  title: 'Career – Hotel Nautica'
+  author:
+  - literal: Nautica Hotels (Betreiber der Marina)
+  URL: https://nauticahotels.com/career/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Betreiberseite mit Kenndaten der Marina; am Abrufdatum nur über den Suchindex gelesen.
+  gw:
+    kind: web
+- id: src-web-noonsite-marina-nautica
+  type: webpage
+  title: 'Marina Nautica Novigrad'
+  author:
+  - literal: Noonsite
+  URL: https://www.noonsite.com/?p=30111
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Hinweisquelle (Plattform), Stand der Seite 2014; Angaben amtlich gegenprüfen.
+  gw:
+    kind: web

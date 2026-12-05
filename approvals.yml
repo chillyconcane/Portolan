@@ -1051,3 +1051,31 @@ entries:
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
   note: content_sha256=92e8c17476a120ec5286a366ba74812a8abe7d31b4bbdadd408aa3c99349d9b5
+- kind: writing
+  id: sec-05-02-umag
+  action: revoked
+  at: '2026-12-05T14:40:00+00:00'
+  by: ploeffler
+  commit: 006b845b6dc25590a2e7b18e966bd677cf1aba0a
+  note: Abschnitt für Marina-Recherche wieder geöffnet (Auftrag Peter 05.12.2026, ACI Marina Novigrad); neue Freigabe nur durch Peter.
+- kind: section
+  id: sec-05-02-umag
+  action: revoked
+  at: '2026-12-05T14:40:00+00:00'
+  by: ploeffler
+  commit: 006b845b6dc25590a2e7b18e966bd677cf1aba0a
+  note: Abschnitt für Marina-Recherche wieder geöffnet (Auftrag Peter 05.12.2026, ACI Marina Novigrad); neue Freigabe nur durch Peter.
+- kind: writing
+  id: sec-05-04-novigrad
+  action: revoked
+  at: '2026-12-05T14:40:00+00:00'
+  by: ploeffler
+  commit: 006b845b6dc25590a2e7b18e966bd677cf1aba0a
+  note: Abschnitt für Marina-Recherche wieder geöffnet (Auftrag Peter 05.12.2026, ACI Marina Novigrad); neue Freigabe nur durch Peter.
+- kind: section
+  id: sec-05-04-novigrad
+  action: revoked
+  at: '2026-12-05T14:40:00+00:00'
+  by: ploeffler
+  commit: 006b845b6dc25590a2e7b18e966bd677cf1aba0a
+  note: Abschnitt für Marina-Recherche wieder geöffnet (Auftrag Peter 05.12.2026, ACI Marina Novigrad); neue Freigabe nur durch Peter.
