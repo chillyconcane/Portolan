@@ -23,6 +23,8 @@ Kap Madona, Hafen Piran, Marina Portorož, Bucht von Piran und Grenze zu Kroatie
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.18, S. 472–473. Zahlen, Wind- und Funkangaben: 3 von 6 in der Quelle bestätigt; nicht gefunden: 30 m, 3,5 m, 3 m. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Portorož (italienisch Portorose) liegt an der Nordostseite der Bucht. Vor dem Ort liegen ein Kai und ein Steg mit 4,9 m Tiefe. Größere Schiffe ankern im äußeren Teil der Bucht etwa 1,3 sm SW von Rt Madona auf 14 m, Schlick und Ton. Im inneren Teil der Bucht ist Ankern verboten; das Gebiet ist in der Seekarte eingetragen (Stand 2011). [@src-nga-pub131-2025, Abschn. 20.18, S. 472–473]

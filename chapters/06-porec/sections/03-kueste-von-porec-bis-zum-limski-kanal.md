@@ -23,6 +23,8 @@ Ansteuerung zwischen den vorgelagerten Inseln, Stadthafen und Marina, Ankerplät
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.15, S. 471. Zahlen, Wind- und Funkangaben: 3 von 11 in der Quelle bestätigt; nicht gefunden: 25 m, 20 m, 20 m, 1,5 bis 4,5 m, N (Windrichtung), 50 m; nur in anderem Quellabschnitt: 0,5 sm, 12 m. Keine Freigabe.
+
 ## Manuskript
 
 Der Limski kanal liegt 6 sm südlich von Poreč. Die Küste dazwischen ist niedriger als weiter südlich und von Inselchen, Felsen und Untiefen gesäumt, die bis 1,5 sm hinausreichen. Wer keine Ortskenntnis hat und nicht einen der kleinen Häfen dieser Küste anläuft, hält hier gut Abstand. [@src-nga-pub131-2025, Abschn. 20.15, S. 471]

@@ -23,6 +23,8 @@ Rt Savudrija, Umag als Einklarierungshafen, Novigrad und Mirna-Mündung, Untiefe
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.16, S. 472; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.17, S. 472; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.10, S. 469–470. Zahlen, Wind- und Funkangaben: 4 von 8 in der Quelle bestätigt; nicht gefunden: 40 m, 5 m, 40 m; nur in anderem Quellabschnitt: 0,6 sm. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Die Luka Mirna (italienisch Porto Quieto, 45°18'N, 13°34'E) öffnet sich zwischen Rt Zub und Rt Lameja, 1,2 sm NNW. In ihren Nordostteil mündet die Mirna durch ein deutliches Tal. Das Südufer besteht aus Hügeln und Klippen; das Nordufer fällt sanft ab, an seinem Ostende mit steilen rötlichen Klippen. Am Nordufer steht der auffällige Schornstein einer Ziegelei. Die Tiefe nimmt von 20 m in der Einfahrt zum Buchtende gleichmäßig ab. Die Untiefe Plićina Val, 0,5 sm WSW von Rt Lameja, ist die äußere Gefahr an der Nordseite der Einfahrt und mit einer Tonne bezeichnet. [@src-nga-pub131-2025, Abschn. 20.16, S. 472]

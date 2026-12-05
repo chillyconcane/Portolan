@@ -23,6 +23,8 @@ Lagune von Grado, Zufahrten, Isonzo-Mündung, Hafen und Marinas von Monfalcone, 
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 17.12, S. 427–431; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.6, S. 467–468; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.5, S. 466–467. Zahlen, Wind- und Funkangaben: 5 von 8 in der Quelle bestätigt; nicht gefunden: 40 m; nur in anderem Quellabschnitt: 3 m; 1 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Der Hafen von Monfalcone (45°47'N, 13°33'E) liegt in der Nordwestecke des Golfo di Panzano und ist vor allem Umschlagplatz für Massengut mit großer Werft. Die Stadt liegt 1,5 sm landeinwärts und ist von See aus hinter Werft und Hafenanlagen kaum zu sehen. Das 4,5 km lange und 170 m breite Fahrwasser ist mit befeuerten Tonnen und Baken bezeichnet; eine befeuerte Ansteuerungsbake liegt etwa 1,5 sm SSW der Burg Duino. Im Fahrwasser und im Hafen gilt eine Höchstgeschwindigkeit von 5 kn (Stand 2011). [@src-nga-pub131-2025, Abschn. 20.6, S. 467–468; @src-nga-pub131-2025, Abschn. 20.5, S. 466–467]

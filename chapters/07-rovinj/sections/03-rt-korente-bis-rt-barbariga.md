@@ -23,6 +23,8 @@ Ansteuerung, Hafen und Marina, Inselgruppe vor Rovinj, Ankerplätze und Verbotsz
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.13, S. 470–471; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.9, S. 469. Zahlen, Wind- und Funkangaben: 7 von 7 in der Quelle bestätigt. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Rt Korente (45°04'N, 13°38'E) liegt südlich von Rovinj, 6,5 sm NW von Rt Barbariga. Die Küste bis Rt Barbariga ist von Inselchen, Felsen und Unterwassergefahren gesäumt. Die äußere Gefahr, Plićina Porer, liegt etwa 2 sm vor der Küste und hat 8,1 m Mindesttiefe. [QUELLE PRÜFEN: Name der Untiefe; Porer heißt das Leuchtfeuer vor Rt Kamenjak, siehe 2.10] Von Rt Korente reicht eine Kette von Inselchen und Felsen 1,5 sm nach SSW. An ihrem Südwestende liegt der 9 m hohe Felsen Hrid Sveti Ivan na Pučini mit einem Leuchtfeuer auf einem 15 m hohen Turm. Etwa 2 sm NW davon soll ein gefährliches Wrack liegen. [@src-nga-pub131-2025, Abschn. 20.13, S. 470–471; @src-nga-pub131-2025, Abschn. 20.9, S. 469]

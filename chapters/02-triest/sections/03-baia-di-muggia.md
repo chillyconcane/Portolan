@@ -23,6 +23,8 @@ Ansteuerung, Sistiana, Häfen und Marinas der Stadt, Verkehrstrennung und Berufs
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.20, S. 474–475; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.21, S. 475–480. Zahlen, Wind- und Funkangaben: 1 von 8 in der Quelle bestätigt; nicht gefunden: 5 bis 17 m, 2 bis 14 m, 4 bis 17 m; nur in anderem Quellabschnitt: 60 m, 50 m; 2 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Die Baia di Muggia schließt südlich an den Hafen an. Sie ist von bebauten Hügeln umgeben; am Südufer liegt das Städtchen Muggia mit seiner Burg. Im Inneren liegt der Ölterminal SIOT der Transalpinen Ölleitung mit zwei Anlegern; im Canale Sud darf jeweils nur ein Schiff fahren, auslaufende Schiffe haben Vorrang (Stand 2011). Westlich der Diga Luigi Rizzo liegt ein Ankergebiet für Tanker, 1 sm westlich der Punta Sottile ein Wasserungsgebiet für Löschflugzeuge. [@src-nga-pub131-2025, Abschn. 20.20, S. 474–475; @src-nga-pub131-2025, Abschn. 20.21, S. 475–480]

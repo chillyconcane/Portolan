@@ -23,6 +23,8 @@ Ansteuerung, Hafen und Marina, Inselgruppe vor Rovinj, Ankerplätze und Verbotsz
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.15, S. 471. Zahlen, Wind- und Funkangaben: 7 von 7 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Der Limski kanal (45°07'N, 13°36'E) öffnet sich zwischen Rt Križ, 2,4 sm NW von Rovinj, und Rt Sjole, 1 sm NNW. Er ist 5 sm lang, mit steilen, 61 bis 152 m hohen, dicht bewachsenen Ufern, und offen gegen Wind und Seegang aus West. Die Tiefe nimmt von 33 m in der Mündung zum Ende hin gleichmäßig ab. [@src-nga-pub131-2025, Abschn. 20.15, S. 471]

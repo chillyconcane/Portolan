@@ -23,6 +23,8 @@ Ansteuerung, Hafenbecken, Marinas, Militär- und Werftbereiche, Einklarieren.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.10, S. 469–470. Zahlen, Wind- und Funkangaben: 2 von 7 in der Quelle bestätigt; nicht gefunden: 40 m, 1 bis 5 m; nur in anderem Quellabschnitt: 2 sm, 4 sm, 5 bis 6 m. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Im Hafen gibt es mehrere Ankerplätze auf 11 bis 35 m, Schlick, und mehrere Festmachertonnen im äußeren und inneren Hafen. Nach der Vorlage ist für das Ankern eine Genehmigung der Marinebehörde einzuholen (Stand 2011).

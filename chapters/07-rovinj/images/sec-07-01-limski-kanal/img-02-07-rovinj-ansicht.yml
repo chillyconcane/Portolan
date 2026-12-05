@@ -1,15 +1,15 @@
 id: img-02-07-rovinj-ansicht
 section_id: sec-07-01-limski-kanal
 file: img-02-07-rovinj-ansicht.png
-caption: Küste vor Rovinj vom Standort 3,9 sm W des Campanile, Peilung 083° (schematisch, nicht zur Navigation)
+caption: Küste vor Rovinj von See, Standort 3,9 sm W des Campanile, Peilung 083° (Skizze, nicht zur Navigation)
 alt: Schematische Küstenansicht in zwei Teilen von Figarola bis Sveti Ivan na Pučini mit Peilungsskala
-status: draft
-ai_generated: true
+status: approved
+ai_generated: false
 source: chat
 original_file: img-02-07-rovinj-ansicht.png
-original_sha256: 68c033eb86c9ffea24e5812a7301ad5fba84b316104400ba2de554a5cd97affd
-run: run-002
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; nach NGA Pub. 131/132 (2011) neu gezeichnet
-width_px: 1860
-height_px: 1080
+original_sha256: d6705046212285e6cfdc3e3a8d3872c948ccaed750ffff41c7012f242a632bf9
+run: run-004
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; Rohgrafik NGA Pub. 131 (2011), Küstenansicht Rovinj; im Portolan-Ortsskizzen-Stil neu gezeichnet
+width_px: 1786
+height_px: 1037
 width_pct: 100

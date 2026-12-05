@@ -23,6 +23,8 @@ Ansteuerung, Sistiana, Häfen und Marinas der Stadt, Verkehrstrennung und Berufs
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.7, S. 468. Zahlen, Wind- und Funkangaben: 9 von 9 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Sistiana (45°46'N, 13°38'E) liegt am Ende einer Bucht zwischen grün bewachsenen Hügeln und ist an den offenen Kalksteinbrüchen der Umgebung leicht zu erkennen. Vor dem Ort liegt ein kleiner, von zwei Wellenbrechern geschützter Hafen mit 200 m Liegeplätzen und 4 bis 4,9 m Tiefe; er wird von kleinen Fahrzeugen, Sportbooten und Fähren genutzt. Vor dem Hafen liegt ein Wrack auf 9 m Tiefe in 45°46,0'N, 13°37,7'E.

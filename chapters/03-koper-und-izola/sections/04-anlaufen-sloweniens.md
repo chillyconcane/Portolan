@@ -23,6 +23,8 @@ Grenzübergang auf See, Handelshafen und Marina Koper, Izola, Einklarieren in Sl
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.18, S. 472–473. Zahlen, Wind- und Funkangaben: 1 von 6 in der Quelle bestätigt; nicht gefunden: 18 m, 30 m, 4,5 m, 3 m; 1 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Nach der Vorlage melden alle Schiffe, die slowenische Häfen anlaufen, ihre Ankunftszeit und ihren Tiefgang 24 Stunden vorher, Schiffe mit Gefahrgut 48 Stunden vorher über eine Küstenfunkstelle an die slowenische Seefahrtsbehörde. Lotsenpflicht besteht für Fahrzeuge über 500 BRZ (Stand 2011). Für Yachten gelten eigene Regeln (siehe 1.6).

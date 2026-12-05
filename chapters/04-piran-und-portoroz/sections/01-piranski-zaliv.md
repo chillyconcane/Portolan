@@ -23,6 +23,8 @@ Kap Madona, Hafen Piran, Marina Portorož, Bucht von Piran und Grenze zu Kroatie
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.18, S. 472–473. Zahlen, Wind- und Funkangaben: 1 von 3 in der Quelle bestätigt; nicht gefunden: 29. Juni, 30. Dezember. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Der Piranski zaliv (italienisch Baia di Pirano, 45°30'N, 13°34'E) öffnet sich zwischen Rt Savudrija und Rt Madona, 3 sm NO. Beide Kaps tragen ein Leuchtfeuer und einen Turm. Das Nordostufer ist von Hügeln mit Oliven und Zypressen gesäumt, das Südwestufer flach und spärlich bewachsen. Durch die Bucht verläuft die Seegrenze zwischen Slowenien und Kroatien. [@src-nga-pub131-2025, Abschn. 20.18, S. 472–473]

@@ -23,6 +23,8 @@ Ansteuerung, Sistiana, Häfen und Marinas der Stadt, Verkehrstrennung und Berufs
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.21, S. 475–480. Zahlen, Wind- und Funkangaben: 10 von 15 in der Quelle bestätigt; 5 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Triest (45°39'N, 13°46'E) ist einer der größten Häfen der Adria und hat eine Freihandelszone. Der Hafen gliedert sich von Nord nach Süd in Porto Franco Vecchio, den alten Stadthafen Porto Doganale zwischen Molo IV und Molo Fratelli Bandiera, der von Passagierschiffen, Fischern und Sportbooten genutzt wird, und Porto Franco Nuovo mit den großen Umschlaganlagen bis zur Baia di Muggia. Abgesetzte Wellenbrecher schützen die Hafenteile. [@src-nga-pub131-2025, Abschn. 20.21, S. 475–480]
