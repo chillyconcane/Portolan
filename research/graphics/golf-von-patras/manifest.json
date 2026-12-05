@@ -1,0 +1,35 @@
+{
+  "quelle": {
+    "titel": "NGA Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132",
+    "ausgabe": "16. Auflage 2020, Nutzerfassung berichtigt bis 06.04.2024",
+    "url": "https://msi.nga.mil/Publications/SDEnroute",
+    "pdf_seiten_geprueft": [127, 128, 129, 130],
+    "gedruckte_seiten": [124, 125, 126, 127]
+  },
+  "grafiken": [
+    {
+      "typ": "BILD/FOTO",
+      "ort": "Akra Oxia",
+      "quelle_bildunterschrift": "Akra Oxia Light",
+      "abschnitt": "sec-01-01-ueberblick",
+      "datei": "foto_akra-oxia-light_sec-01-01-ueberblick_pub132-pdf-p129.jpg",
+      "sha256": "13e4373695883d5c3be5eb4604cddec73dd52b546457a32b55c897fb3ae31101",
+      "quelle_pdf_seite": 129,
+      "quelle_gedruckte_seite": 126,
+      "status": "Zuordnung zu prüfen; keine Buchbildfreigabe",
+      "bezug": "Oxia wird in Abschnitt 1.1 erwähnt, das Leuchtfeuer nicht."
+    },
+    {
+      "typ": "ZEICHNUNG/SKIZZE",
+      "ort": "Akra Antirrio",
+      "quelle_bildunterschrift": "Akra Antirrio Light",
+      "abschnitt": "sec-03-01-ueberblick",
+      "datei": "skizze_akra-antirrio-light_sec-03-01-ueberblick_pub132-pdf-p129.png",
+      "sha256": "63f2b10c89ba1bb8026d4ba3f9f32a7f08b4088b5d08e498f0a35ab3bc2a8feb",
+      "quelle_pdf_seite": 129,
+      "quelle_gedruckte_seite": 126,
+      "status": "Zuordnung zu prüfen; keine Buchbildfreigabe",
+      "bezug": "Die Meerenge Rio–Antirrio wird in Abschnitt 3.1 behandelt, das Leuchtfeuer nicht."
+    }
+  ]
+}

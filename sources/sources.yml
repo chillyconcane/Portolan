@@ -400,3 +400,16 @@ references:
       - 12
       - 4
   note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
+
+- id: src-olpa-patras-haefen-2026
+  type: webpage
+  title: The Port – South Port, North Port and Marina
+  author:
+  - literal: Patras Port Authority S.A.
+  URL: https://www.patrasport.gr/en/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Offizielle Website der Hafenbehörde; Nord- und Südhafen sowie Marina im Stadtzentrum, Abruf 05.12.2026. Keine Bestätigung historischer Tiefenangaben.
