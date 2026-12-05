@@ -1,8 +1,0 @@
-{
-  "book_branch": "buch/tuerkische-aegaeis",
-  "source_commit": "8448317e0953dcf8281ba41a426aacaec868956a",
-  "title": "Türkische Ägäis – Dardanellen bis Bodrum",
-  "title_short": "Türkische Ägäis",
-  "subtitle": "Dardanellen bis Bodrum",
-  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
-}

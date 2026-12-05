@@ -1,7 +1,0 @@
-id: ser-portolan-adria
-title: XX-Adria
-kind: standalone
-description: Revierführer für die Adria.
-volumes:
-- buch/adria
-- buch/italiens-ostkueste

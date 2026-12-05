@@ -1,8 +1,0 @@
-id: ser-portolan-suedfrankreich-korsika
-title: "XX-Südfrankreich und Korsika"
-kind: standalone
-description: 'Revierführer für die französische Mittelmeerküste und Korsika: Korsika und die Straße von Bonifacio, Côte d''Azur und Monaco, Provence und Golfe du Lion.'
-volumes:
-- buch/korsika
-- buch/cote-d-azur
-- buch/provence-und-golfe-du-lion

@@ -1,8 +1,0 @@
-{
-  "book_branch": "buch/provence-und-golfe-du-lion",
-  "source_commit": "ab43ba934bbbd791775b08af3e1d1bcd67f8bf1d",
-  "title": "Provence und Golfe du Lion – Cerbère bis Toulon",
-  "title_short": "Provence und Golfe du Lion",
-  "subtitle": "Cerbère bis Toulon",
-  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
-}

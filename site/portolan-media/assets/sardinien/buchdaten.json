@@ -1,8 +1,0 @@
-{
-  "book_branch": "buch/sardinien",
-  "source_commit": "d38dccd077e91e15b8466d477f9c395706d98f2d",
-  "title": "Sardinien und La Maddalena",
-  "title_short": "Sardinien",
-  "subtitle": "und La Maddalena",
-  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
-}

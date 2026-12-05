@@ -1,8 +1,0 @@
-{
-  "book_branch": "buch/tyrrhenisches-meer",
-  "source_commit": "a72a6fd66f756f76c7df9ed7c82b7fec59d1871a",
-  "title": "Tyrrhenisches Meer – Latium, Kampanien und Kalabrien",
-  "title_short": "Tyrrhenisches Meer",
-  "subtitle": "Latium, Kampanien und Kalabrien",
-  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
-}

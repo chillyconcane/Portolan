@@ -1,8 +1,0 @@
-{
-  "book_branch": "buch/ionisches-meer",
-  "source_commit": "94aa7d34d00c07c8bc12c274c4bd79bd7458d4ee",
-  "title": "Ionisches Meer – Korfu bis Westpeloponnes, Golf von Korinth",
-  "title_short": "Ionisches Meer",
-  "subtitle": "Korfu bis Westpeloponnes, Golf von Korinth",
-  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
-}
