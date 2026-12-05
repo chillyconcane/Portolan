@@ -23,7 +23,7 @@ Ishulli i Sazanit, Kep i Gjuhëzës, Meeresschutzgebiet, Ankerbuchten.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.3, S. 9; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.2, S. 147; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.5, S. 9. Zahlen, Wind- und Funkangaben: 8 von 9 in der Quelle bestätigt; 1 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.3, S. 148; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.2, S. 147–148; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.5, S. 148. Zahlen, Wind- und Funkangaben: 8 von 9 in der Quelle bestätigt; 1 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
 ## Manuskript
 
