@@ -23,9 +23,11 @@ IALA-Region A, griechische Seekarten, Wetterberichte und Küstenfunkstellen, Haf
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Abgleich an NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024, SHA-256 aac71644e35d…), Zitate der Ausgabe 2011 gegengelesen (SHA-256 220f991ea578…); NGA-Zitat auf die Ausgabe 2020 umgestellt: 13.1 (S. 205 = PDF-S. 200). Eingepflegt: Hinweis auf Kartenverzeichnis je Sektor (12.0, S. 193 = PDF-S. 190). HNHS-Katalog 2017 nicht neu geprüft (hnhs.gr nicht abrufbar). Feuerliste nur in der Ausgabe 2011 (Pub. 113) vorhanden. Nicht vollständig geprüft: amtliche griechische Stellen (hcg.gr, aade.gr, hnhs.gr, emy.gr, olne.gr) waren aus der Arbeitsumgebung nicht abrufbar. Keine Freigabe.
+
 ## Manuskript
 
-Maßgeblich sind die Seekarten des griechischen Hydrographischen Dienstes. Pub. 132 verweist für zahlreiche Sperr- und Ankerverbotsflächen ausdrücklich auf die Karte, weil sie dort genauer eingetragen sind als im Text beschrieben werden können [@src-nga-pub132-2011, Abs. 13.1]. Das gilt auch für dieses Buch: Kabeltrassen, Übungsgebiete und Verkehrstrennungsgebiete sind der aktuellen Karte zu entnehmen.
+Maßgeblich sind die Seekarten des griechischen Hydrographischen Dienstes. Pub. 132 verweist für zahlreiche Sperr- und Ankerverbotsflächen ausdrücklich auf die Karte, weil sie dort genauer eingetragen sind als im Text beschrieben werden können [@src-nga-pub132-2020-stand2024, Abschn. 13.1, S. 205]. Für die Kartenwahl verweist Pub. 132 auf den Kartenkatalog der NGA. [@src-nga-pub132-2020-stand2024, Abschn. 12.0, S. 193] Das gilt auch für dieses Buch: Kabeltrassen, Übungsgebiete und Verkehrstrennungsgebiete sind der aktuellen Karte zu entnehmen.
 
 Der Katalog des griechischen Hydrographischen Dienstes (Stand 2017) führt für das Revier unter anderem diese Blätter [@src-web-hnhs-katalog-2017]:
 

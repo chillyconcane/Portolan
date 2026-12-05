@@ -359,3 +359,31 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-aade-n4211-2013
+  type: legislation
+  title: 'Νόμος 4211/2013 (ΦΕΚ Α΄ 256/28.11.2013), kodifizierte Fassung'
+  author:
+  - literal: Ανεξάρτητη Αρχή Δημοσίων Εσόδων (AADE)
+  URL: https://aade.gr/sites/default/files/2019-05/%CE%9D4211.13_1.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Rechtsgrundlage der TEPAI mit den Monatsbeträgen; kodifizierter Stand 2019. Nur über Suchauszug gelesen, aade.gr war aus der Arbeitsumgebung nicht abrufbar.
+  gw:
+    kind: web
+- id: src-web-olne-bruecke-2025
+  type: webpage
+  title: 'Evripos Bridge: operation dates and times'
+  author:
+  - literal: OLNE S.A. (Hafenbetreiber Chalkida)
+  URL: https://olne.gr/en/117-olne
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Betrieb 1. Juni bis 30. September 2025 täglich außer mittwochs und samstags; Auskunft über die Hafenbehörde Chalkida. Nur über Suchauszug gelesen, olne.gr war nicht abrufbar.
+  gw:
+    kind: web

@@ -23,8 +23,10 @@ Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 132 von 2011 und wie geprüfte Ang
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Abgleich an NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024, SHA-256 aac71644e35d…), Zitate der Ausgabe 2011 gegengelesen (SHA-256 220f991ea578…); Ohne NGA-Zitat; Umschriftbeispiele Piraievs und Aiyina in der Ausgabe 2020 bestätigt (13.15, S. 208 = PDF-S. 203; 13.7, S. 206 = PDF-S. 201). Skriptmeldungen „Piräus“ und „Ägina“ (Quelle „Piraeus“, „Agia“) sind Schreibvarianten ohne Befund. Keine veränderlichen Angaben. Feuerliste nur in der Ausgabe 2011 (Pub. 113) vorhanden. Nicht vollständig geprüft: amtliche griechische Stellen (hcg.gr, aade.gr, hnhs.gr, emy.gr, olne.gr) waren aus der Arbeitsumgebung nicht abrufbar. Keine Freigabe.
+
 ## Manuskript
 
-Griechische Ortsnamen erscheinen in einer heute üblichen lateinischen Umschrift. Die Seehandbücher der USA verwenden eine ältere Umschrift; weicht sie stark ab, steht sie beim ersten Auftreten in Klammern, etwa Piräus (Piraievs) oder Ägina (Aiyina). Deutsche Namen wie Piräus, Ägina oder Euböa werden verwendet, wo sie eingeführt sind.
+Griechische Ortsnamen erscheinen in einer heute üblichen lateinischen Umschrift. Die Seehandbücher der USA verwenden eine ältere Umschrift; weicht sie stark ab, steht sie beim ersten Auftreten in Klammern, etwa Piräus (Piraievs) oder Ägina (Aiyina). [@src-nga-pub132-2020-stand2024, Abschn. 13.7 und 13.15, S. 206 und 208] Deutsche Namen wie Piräus, Ägina oder Euböa werden verwendet, wo sie eingeführt sind.
 
 Positionen sind in Grad und Minuten angegeben, Entfernungen in Seemeilen, Tiefen und Höhen in Metern über bzw. unter dem Kartennull, Peilungen rechtweisend. Windstärken stehen in Beaufort, Strömungen in Knoten. Zeiten sind Ortszeit, sofern nicht UTC dabeisteht.
