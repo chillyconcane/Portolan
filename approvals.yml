@@ -1121,3 +1121,17 @@ entries:
   by: ploeffler
   commit: f3d661461a6aa0eaa90e781ae64a37ce75b36a14
   note: Abschnitt für die Einarbeitung des Stadthafens Porto Mandracchio wieder geöffnet (Auftrag Peter 05.12.2026); neue Freigabe durch Peter (Automerge-Auftrag).
+- kind: writing
+  id: sec-01-03-grado
+  action: granted
+  at: '2026-12-05T14:45:01+00:00'
+  by: ploeffler
+  commit: 999217bf833f98d19e742b467724a7975b3ab21d
+  note: 'Peter, Auftrag 05.12.2026: „Öffnen erlaubt, automerge“ (Stadthafen Porto Mandracchio, PR #616).'
+- kind: section
+  id: sec-01-03-grado
+  action: granted
+  at: '2026-12-05T14:45:01+00:00'
+  by: ploeffler
+  commit: 999217bf833f98d19e742b467724a7975b3ab21d
+  note: content_sha256=aae1e7f88cc7acf650ddd5df46b0a88c63657edc85d02f931c350cdb207e6ecc
