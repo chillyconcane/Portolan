@@ -23,7 +23,7 @@ Božava, Sali, Naturpark Telašćica, Srednji kanal, Außenküste.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.10, S. 181; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.8, S. 11; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.14, S. 11. Zahlen, Wind- und Funkangaben: 2 von 2 in der Quelle bestätigt. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.10, S. 180–181; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.8, S. 180; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.14, S. 182. Zahlen, Wind- und Funkangaben: 2 von 2 in der Quelle bestätigt. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
 ## Manuskript
 

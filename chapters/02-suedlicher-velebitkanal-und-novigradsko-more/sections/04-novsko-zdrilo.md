@@ -23,7 +23,7 @@ Südlicher Velebitkanal, Maslenica-Brücke, Novigradsko more, Karinsko more, Zrm
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.18, S. 183. Zahlen, Wind- und Funkangaben: 6 von 10 in der Quelle bestätigt; nicht gefunden: 500 BRZ, 65 m, 55 m, 55 m. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.18, S. 183–184. Zahlen, Wind- und Funkangaben: 6 von 10 in der Quelle bestätigt; nicht gefunden: 500 BRZ, 65 m, 55 m, 55 m. Keine Freigabe.
 
 ## Manuskript
 

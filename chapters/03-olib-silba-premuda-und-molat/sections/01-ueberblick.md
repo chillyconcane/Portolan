@@ -23,7 +23,7 @@ Kleine Häfen und Ankerbuchten, Olipski kanal, Bojenfelder, Versorgung.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.22, S. 11; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.23, S. 185. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.22, S. 184; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.23, S. 184–185. Keine Freigabe.
 
 ## Manuskript
 

@@ -23,7 +23,7 @@ Kanal Sv. Ante, Stadt Šibenik, Skradin, Nationalpark Krka, Sibenski kanal.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.6, S. 179; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.5, S. 11. Zahlen, Wind- und Funkangaben: 1 von 3 in der Quelle bestätigt; nicht gefunden: 3 bis 10 m; 1 ohne klaren Ortsbezug. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.6, S. 178–179; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.5, S. 178. Zahlen, Wind- und Funkangaben: 1 von 3 in der Quelle bestätigt; nicht gefunden: 3 bis 10 m; 1 ohne klaren Ortsbezug. Keine Freigabe.
 
 ## Manuskript
 

@@ -23,7 +23,7 @@ Preko, Kukljica, Pašmanski kanal mit Brücke und Tiefgangsgrenzen, Tkon.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.11, S. 181. Zahlen, Wind- und Funkangaben: 1 von 3 in der Quelle bestätigt; nicht gefunden: 16,5 m, 8 kn. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.11, S. 181–182. Zahlen, Wind- und Funkangaben: 1 von 3 in der Quelle bestätigt; nicht gefunden: 16,5 m, 8 kn. Keine Freigabe.
 
 ## Manuskript
 

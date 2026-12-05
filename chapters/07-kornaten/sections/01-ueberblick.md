@@ -23,7 +23,7 @@ Regeln und Gebühren des Nationalparks, Ankerbuchten, Konobas mit Bojen, Untiefe
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.11, S. 181; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.12, S. 11. Zahlen, Wind- und Funkangaben: 2 von 7 in der Quelle bestätigt; nicht gefunden: 500 BRZ, 7 bis 11 m, 11 bis 18 m; nur in anderem Quellabschnitt: 0,4 bis 0,5 kn, 9 sm. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.11, S. 181–182; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.12, S. 182. Zahlen, Wind- und Funkangaben: 2 von 7 in der Quelle bestätigt; nicht gefunden: 500 BRZ, 7 bis 11 m, 11 bis 18 m; nur in anderem Quellabschnitt: 0,4 bis 0,5 kn, 9 sm. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
 
 ## Manuskript
 
