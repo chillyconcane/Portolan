@@ -1151,3 +1151,11 @@ entries:
   commit: d57730f05d07b568bd67bef75e66e025cab51446
   note: Bildfreigabe durch Peter im Projekt-Thread (06.12.2026, „pula und briuni ok“) für
     die neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=3f4c260e1ea48a021561ae1640661ae1d3dafa2374c0430a88af6e028f3b71a9
+- kind: image
+  id: img-02-10-rt-kamenjak-lageplan
+  action: granted
+  at: '2026-12-05T23:40:06+00:00'
+  by: ploeffler
+  commit: 29d0f47d1cda3c900c45b81d23324293531991c6
+  note: Bildfreigabe durch Peter im Projekt-Thread (06.12.2026, „super“) für die
+    nach Norden erweiterte Fassung im Ortsskizzen-Stil; png_sha256=43e2d5649bbca4c68bfe005bb5c8216e6d2bbf567dcc717e61163fdec81fb1de
