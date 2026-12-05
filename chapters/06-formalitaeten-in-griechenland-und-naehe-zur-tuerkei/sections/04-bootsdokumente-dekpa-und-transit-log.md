@@ -23,6 +23,8 @@ Einreise, Papiere und Gebühren in Griechenland; Seegrenze zur Türkei bei Lesbo
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Abgleich an NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024, SHA-256 aac71644e35d…), Zitate der Ausgabe 2011 gegengelesen (SHA-256 220f991ea578…); NGA-Zitate im Text auf die Ausgabe 2020 mit gedruckter Seite umgestellt. Keine NGA-Stelle. Veränderliche Angaben amtlich nicht neu prüfbar (aade.gr nicht erreichbar); Stand der Quellen 03.12.2026. Bußgeldangaben stammen aus Erfahrungsberichten (noonsite) und bleiben als solche gekennzeichnet. Feuerliste nur in der Ausgabe 2011 (Pub. 113) vorhanden. Nicht vollständig geprüft: amtliche griechische Stellen (hcg.gr, aade.gr, hnhs.gr, emy.gr) waren aus der Arbeitsumgebung nicht abrufbar. Keine Freigabe.
+
 ## Manuskript
 
 Yachten unter EU-Flagge erhalten bei der ersten Einreise ein griechisches Verkehrsdokument (DEKPA). Yachten unter einer anderen Flagge benötigen ein Transit Log und legen es in jedem angelaufenen Hafen vor [@src-web-noonsite-greece].

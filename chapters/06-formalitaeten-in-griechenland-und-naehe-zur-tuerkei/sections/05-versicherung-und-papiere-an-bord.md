@@ -23,6 +23,8 @@ Einreise, Papiere und Gebühren in Griechenland; Seegrenze zur Türkei bei Lesbo
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Abgleich an NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024, SHA-256 aac71644e35d…), Zitate der Ausgabe 2011 gegengelesen (SHA-256 220f991ea578…); NGA-Zitate im Text auf die Ausgabe 2020 mit gedruckter Seite umgestellt. Keine NGA-Stelle. Mindestdeckungen nach Gesetz 4926/2022 nur über den Versicherer belegt; Gesetzestext nicht abrufbar. Offen für die Redaktion. Feuerliste nur in der Ausgabe 2011 (Pub. 113) vorhanden. Nicht vollständig geprüft: amtliche griechische Stellen (hcg.gr, aade.gr, hnhs.gr, emy.gr) waren aus der Arbeitsumgebung nicht abrufbar. Keine Freigabe.
+
 ## Manuskript
 
 Für Yachten in griechischen Gewässern gilt eine Pflicht zur Haftpflichtversicherung mit gesetzlich festgelegten Mindestsummen; die Police ist mitzuführen [@src-web-noonsite-greece]. An Bord gehören außerdem Registrierungsnachweis, Besatzungsliste, Befähigungsnachweis des Skippers sowie TEPAI-Beleg und DEKPA bzw. Transit Log.

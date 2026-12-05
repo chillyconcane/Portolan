@@ -23,6 +23,8 @@ Betonnungssystem, Seekarten, Wetterberichte, Funk und Verkehrsdienste.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Abgleich an NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024, SHA-256 aac71644e35d…), Zitate der Ausgabe 2011 gegengelesen (SHA-256 220f991ea578…); NGA-Zitate im Text auf die Ausgabe 2020 mit gedruckter Seite umgestellt (S. 249 = PDF-S. 238, S. 250 = PDF-S. 239, S. 297 = PDF-S. 279). Alle 17 Tabellenzeilen gegen die Feuerliste Pub. 113 (2011) geprüft: Lage, Kennung und Tragweite stimmen (Nr. 16444, 16480, 16464, 16528, 16640, 16576, 16836, 16920, 16916, 19732, 20068, 16776, 16852, 19924, 19946, 19968, 20031). Bauwerkshöhen Psathoura (25 m) und Kap Gourouni (14 m) stimmen zwischen Pub. 132 (2020) und Feuerliste; Kap Plaka 21 m in beiden. Die übrigen Höhenabweichungen der Skriptliste sind Fehlzuordnungen des Skripts. Feuerliste nur in der Ausgabe 2011 vorhanden; aktuelle Kennungen nicht amtlich geprüft. Feuerliste nur in der Ausgabe 2011 (Pub. 113) vorhanden. Nicht vollständig geprüft: amtliche griechische Stellen (hcg.gr, aade.gr, hnhs.gr, emy.gr) waren aus der Arbeitsumgebung nicht abrufbar. Keine Freigabe.
+
 ## Manuskript
 
 Für die Ansteuerung des Reviers sind vor allem diese Feuer wichtig (Kennung, Tragweite in Seemeilen, Stand 2011 [@src-nga-pub113-2011]):
@@ -55,3 +57,5 @@ Ergänzend für Thasos, Samothraki, Chios und Samos nach Pub. 113 (Stand 2011) [
 Für Venetiko, Strovilo und Pasas nennt eine 2025 überarbeitete Leuchtturmliste dieselben Kennungen [@src-web-ibiblio-lighthouses-aegean]. Für die Hafenfeuer von Thasos, Samothraki und Samos und für die übrigen Feuer der ersten Tabelle wurde kein Abgleich mit einer aktuellen Liste ermittelt; maßgeblich ist das amtliche Leuchtfeuerverzeichnis.
 
 Kleine Feuer an Hafeneinfahrten und auf Inselchen fallen gelegentlich aus oder werden verändert. Bei Nacht ist deshalb mehr als ein Feuer zur Standortbestimmung heranzuziehen.
+
+Pub. 132 in der Ausgabe 2020 beschreibt einige dieser Feuer genauer: Das Feuer von Psathoura steht auf einem 25 m hohen Bauwerk dicht südsüdwestlich der Nordspitze der Insel [@src-nga-pub132-2020-stand2024, Abschn. 16.17, S. 250], das Feuer bei Kap Gourouni auf einem 14 m hohen Bauwerk 0,5 sm westsüdwestlich des Kaps [@src-nga-pub132-2020-stand2024, Abschn. 16.11, S. 249], das Feuer von Kap Plaka auf Limnos auf einem 21 m hohen Bauwerk [@src-nga-pub132-2020-stand2024, Abschn. 20.19, S. 297]. Die Kennungen dieses Abschnitts stammen aus der Feuerliste von 2011; eine neuere Ausgabe lag für den Abgleich nicht vor.

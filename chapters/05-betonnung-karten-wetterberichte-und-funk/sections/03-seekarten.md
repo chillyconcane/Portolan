@@ -23,9 +23,11 @@ Betonnungssystem, Seekarten, Wetterberichte, Funk und Verkehrsdienste.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Abgleich an NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024, SHA-256 aac71644e35d…), Zitate der Ausgabe 2011 gegengelesen (SHA-256 220f991ea578…); NGA-Zitate im Text auf die Ausgabe 2020 mit gedruckter Seite umgestellt (S. 247 = PDF-S. 236, S. 249 = PDF-S. 238). Zitat 16.10 präzisiert (Skiathos-Kanal). Eingepflegt: Verweise auf die Karte bei Wracks und Fischfarmen (16.1). Kartenkatalog HNHS 2017 nicht neu geprüft (hnhs.gr aus der Arbeitsumgebung nicht erreichbar). Feuerliste nur in der Ausgabe 2011 (Pub. 113) vorhanden. Nicht vollständig geprüft: amtliche griechische Stellen (hcg.gr, aade.gr, hnhs.gr, emy.gr) waren aus der Arbeitsumgebung nicht abrufbar. Keine Freigabe.
+
 ## Manuskript
 
-Maßgeblich sind die Seekarten des griechischen Hydrographischen Dienstes. Pub. 132 verweist bei Kabeltrassen, Sperrflächen und Ankerverboten immer wieder auf die Karte, weil sie dort genauer eingetragen sind, als ein Text sie beschreiben kann. In den Sporaden ist die Vermessung teils lückenhaft, und bei Nordost treibt dort häufig Seegras und Treibholz [@src-nga-pub132-2011, Abs. 16.10].
+Maßgeblich sind die Seekarten des griechischen Hydrographischen Dienstes. Pub. 132 verweist bei Kabeltrassen, Sperrflächen, Fischfarmen, historischen Wracks und Ankerverboten immer wieder auf die Karte, weil sie dort genauer eingetragen sind, als ein Text sie beschreiben kann [@src-nga-pub132-2020-stand2024, Abschn. 16.1, S. 247]. Im Skiathos-Kanal ist die Vermessung unvollkommen, und bei Nordost treiben dort häufig Seegras und Treibholz [@src-nga-pub132-2020-stand2024, Abschn. 16.10, S. 249].
 
 Aus dem Katalog des griechischen Hydrographischen Dienstes (Stand 2017) betreffen unter anderem diese Blätter das Revier [@src-web-hnhs-katalog-2017]:
 

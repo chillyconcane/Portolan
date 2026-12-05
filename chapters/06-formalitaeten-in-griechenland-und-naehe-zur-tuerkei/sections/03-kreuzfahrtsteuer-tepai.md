@@ -23,6 +23,8 @@ Einreise, Papiere und Gebühren in Griechenland; Seegrenze zur Türkei bei Lesbo
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Abgleich an NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024, SHA-256 aac71644e35d…), Zitate der Ausgabe 2011 gegengelesen (SHA-256 220f991ea578…); NGA-Zitate im Text auf die Ausgabe 2020 mit gedruckter Seite umgestellt. Keine NGA-Stelle. Veränderliche Angaben: Pflicht für Sportboote über 7 m unabhängig von der Flagge und 20 % Zusatzrabatt für Boote über 12 m mit ganzjährigem Liegeplatz über die AADE-Seiten (Suchauszug, 05.12.2026) bestätigt; aade.gr selbst aus der Arbeitsumgebung nicht abrufbar. Die Monatssätze stammen aus den AADE-Unterlagen vom 03.12.2026 und wurden heute nicht erneut geöffnet. Feuerliste nur in der Ausgabe 2011 (Pub. 113) vorhanden. Nicht vollständig geprüft: amtliche griechische Stellen (hcg.gr, aade.gr, hnhs.gr, emy.gr) waren aus der Arbeitsumgebung nicht abrufbar. Keine Freigabe.
+
 ## Manuskript
 
 Für private und gewerbliche Sportboote über 7 m Gesamtlänge wird in griechischen Hoheitsgewässern eine Steuer fällig, gleich unter welcher Flagge. Sie wird elektronisch über die Anwendung eTEPAI der griechischen Steuerverwaltung beantragt und bezahlt [@src-web-aade-etepai], und zwar vor der Ankunft in griechischen Gewässern [@src-web-noonsite-greece]. Die monatlichen Sätze für private Boote lauten [@src-web-aade-etepai-merkblatt; @src-web-aade-etepai-faq-2026]:

@@ -23,6 +23,8 @@ Einreise, Papiere und Gebühren in Griechenland; Seegrenze zur Türkei bei Lesbo
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Abgleich an NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024, SHA-256 aac71644e35d…), Zitate der Ausgabe 2011 gegengelesen (SHA-256 220f991ea578…); NGA-Zitate im Text auf die Ausgabe 2020 mit gedruckter Seite umgestellt. Keine NGA-Stelle. EES-Angaben aus der amtlichen Quelle vom 03.12.2026 (mfa.gr); heute nicht erneut geöffnet. Feuerliste nur in der Ausgabe 2011 (Pub. 113) vorhanden. Nicht vollständig geprüft: amtliche griechische Stellen (hcg.gr, aade.gr, hnhs.gr, emy.gr) waren aus der Arbeitsumgebung nicht abrufbar. Keine Freigabe.
+
 ## Manuskript
 
 Griechenland gehört zum Schengen-Raum. Wer aus einem anderen Schengen-Staat kommt, braucht keine Grenzkontrolle. Besatzungsmitglieder aus Staaten außerhalb des Schengen-Raums reisen in einem Hafen mit Grenzkontrollstelle ein und benötigen gegebenenfalls ein Visum [@src-web-noonsite-greece]. Seit dem 10. April 2026 läuft das Ein- und Ausreisesystem der EU (EES) im ganzen Schengen-Raum im Vollbetrieb. Inhaber von Pässen aus Drittstaaten werden an der Außengrenze mit Fingerabdrücken und Gesichtsbild elektronisch erfasst; gestempelt wird nicht mehr. Eine vorherige Registrierung oder Gebühr gibt es nicht, und wer die Erfassung verweigert, kann zurückgewiesen werden [@src-web-mfa-ees-2026]. Im Revier betrifft das vor allem Fahrten zwischen den Inseln der Ostägäis und der türkischen Küste. Wie die Erfassung für Yachtbesatzungen in den Einreisehäfen abläuft, wurde nicht ermittelt.
