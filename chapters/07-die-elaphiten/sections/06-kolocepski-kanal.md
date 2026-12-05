@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Koločepski kanal (42°42'N, 17°58'E) zieht von Rt Bat nach NW zwischen dem Festland und der Inselkette. Er ist zu jeder Jahreszeit leicht zugänglich und bietet fast auf ganzer Länge guten Ankergrund, weil er gegen NO und SW geschützt ist. Zugänge sind die Velika vrata im Süden, die Lopudska vrata in der Mitte und der Veliki Vratnik im Norden.
+Der Koločepski kanal (42°42'N, 17°58'E) zieht von Rt Bat nach NW zwischen dem Festland und der Inselkette. Er ist zu jeder Jahreszeit leicht zugänglich und bietet fast auf ganzer Länge guten Ankergrund, weil er gegen NO und SW geschützt ist. Zugänge sind die Velika vrata im Süden, die Lopudska vrata in der Mitte und der Veliki Vratnik im Norden. [@src-nga-pub132-2020-stand2024, Abschn. 10.3, S. 164; @src-nga-pub132-2020-stand2024, Abschn. 10.4, S. 164]
 
 Fahrzeuge über 500 BRZ, mit gefährlichen Stoffen und nicht gasfreie Fahrzeuge dürfen den Kanal nicht befahren; ölbeladene Schiffe ausnahmsweise mit Lotse und Genehmigung vom 1. Oktober bis 31. März (Stand 2011).
 

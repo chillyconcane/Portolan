@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Korčulanski kanal (43°03'N, 16°35'E) ist von Süden zwischen Vis und Korčula oder von Westen über den Viški kanal zwischen Vis und Hvar zugänglich. Er verbindet sich nach Osten mit dem Neretvanski kanal und ist Teil der Hauptzufahrt nach Ploče. Er ist leicht zu befahren; Šćedro und Pločica können beidseitig passiert werden, für größere Schiffe ist der mittlere Weg sicherer. Die Bora weht hier und im Neretvanski kanal zeitweise mit großer Stärke, und in beiden Kanälen sind Missweisungsstörungen beobachtet worden.
+Der Korčulanski kanal (43°03'N, 16°35'E) ist von Süden zwischen Vis und Korčula oder von Westen über den Viški kanal zwischen Vis und Hvar zugänglich. Er verbindet sich nach Osten mit dem Neretvanski kanal und ist Teil der Hauptzufahrt nach Ploče. Er ist leicht zu befahren; Šćedro und Pločica können beidseitig passiert werden, für größere Schiffe ist der mittlere Weg sicherer. Die Bora weht hier und im Neretvanski kanal zeitweise mit großer Stärke, und in beiden Kanälen sind Missweisungsstörungen beobachtet worden. [@src-nga-pub132-2020-stand2024, Abschn. 10.17, S. 166–167; @src-nga-pub132-2020-stand2024, Abschn. 10.15, S. 166]
 
 - **Hridi Lukavci** (43°05'N, 16°35'E), zwei kahle, helle Felsen auf einem Riff im Westteil des Kanals, mit Leuchtfeuer auf dem südlichen. Bei Ostwind setzt hier starker Strom.
 - **Šćedro** (43°05'N, 16°42'E), 3 sm östlich von Lukavci, ist an beiden Enden hoch und in der Mitte niedrig, mit Buchten und überwiegend steilen Ufern; Leuchtfeuer 0,3 sm SO von Rt Šćedra, der Westspitze.

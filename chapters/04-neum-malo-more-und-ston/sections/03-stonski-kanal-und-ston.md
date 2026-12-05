@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Stonski kanal (42°47'N, 17°47'E) ist eine tiefe Bucht am Südostende von Pelješac am Nordwestende des Koločepski kanal. Die Ufer steigen beidseits rasch an und schützen gegen NO- und SW-Wind.
+Der Stonski kanal (42°47'N, 17°47'E) ist eine tiefe Bucht am Südostende von Pelješac am Nordwestende des Koločepski kanal. Die Ufer steigen beidseits rasch an und schützen gegen NO- und SW-Wind. [@src-nga-pub132-2020-stand2024, Abschn. 10.4, S. 164]
 
 - Das Dorf Broce liegt am Südufer 3,8 sm innerhalb der Einfahrt mit mehreren kleinen Stegen.
 - Ein schmales Fahrwasser mit befeuerten Baken, auf 2,5 m ausgebaggert, führt 1 sm nach NW nach Ston am Ende der Bucht, mit einem Kai für kleine Küstenschiffe.

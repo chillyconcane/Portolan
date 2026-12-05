@@ -27,13 +27,13 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Sušac (42°46'N, 16°31'E) steigt im Südwesten auf 82 m, im Nordosten auf 239 m an und wirkt von weitem wie zwei Inselchen. Die Seiten sind teils bewaldet, klippig und steil. Auf Rt Triščavac, der Südwestspitze, steht ein Leuchtfeuer auf einem auffälligen 20 m hohen Turm.
+Sušac (42°46'N, 16°31'E) steigt im Südwesten auf 82 m, im Nordosten auf 239 m an und wirkt von weitem wie zwei Inselchen. Die Seiten sind teils bewaldet, klippig und steil. Auf Rt Triščavac, der Südwestspitze, steht ein Leuchtfeuer auf einem auffälligen 20 m hohen Turm. [@src-nga-pub132-2020-stand2024, Abschn. 10.9, S. 165]
 
 Palagruža (42°24'N, 16°16'E), eine kroatische Insel 24 sm SSW von Sušac, ist in 10.2 beschrieben.
 
 **Für Yachten:** Lastovo und die umliegenden Inseln sind seit 2006 Naturpark. Parkaufseher kassieren den Eintritt und kontrollieren; die Liegegebühr ist darin nicht enthalten und wird vor Ort bezahlt.
 
-- Haupthafen ist die **Luka Velji Lago** mit dem Yachtkai in Ubli, wo auch Fähre und Hafenbehörde sind.
+- Haupthafen ist die **Luka Velji Lago** mit dem Yachtkai in Ubli, wo auch Fähre und Hafenbehörde sind. [@src-nga-pub132-2020-stand2024, Abschn. 10.7, S. 165]
 - **Zaklopatica** im Norden: 15 Bojen oder Plätze vor den Restaurants, bei allen Winden geschützt.
 - **Pasadur**: 15 Bojen, Ankern verboten.
 - **Skrivena Luka** im Süden: Bojen und Steg am Restaurant.
