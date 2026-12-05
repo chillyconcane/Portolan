@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der kleine Hafen Pesaro (43°55'N, 12°54'E) an der Mündung der Foglia wird von zwei Molen gebildet, mit 580 m Kai und 2 bis 4 m Tiefe. Felsen mit weniger als 1,8 m liegen auf Untiefen bis etwa 400 m vor der Einfahrt; Ortskenntnis ratsam. An den Kais liegen Reste der alten Kaimauer unter Wasser. Auffällig sind eine Kirchenkuppel in der Stadtmitte und ein Pavillon am Strand; das Leuchtfeuer steht auf dem Monte San Bartolo 1 sm NW. Im Hafen gilt höchstens 5 kn; er versandet. Funk nach der Vorlage UKW-Kanal 9, 12, 14 oder 16 (Stand 2011).
+Der kleine Hafen Pesaro (43°55'N, 12°54'E) an der Mündung der Foglia wird von zwei Molen gebildet, mit 580 m Kai und 2 bis 4 m Tiefe. Felsen mit weniger als 1,8 m liegen auf Untiefen bis etwa 400 m vor der Einfahrt; Ortskenntnis ratsam. An den Kais liegen Reste der alten Kaimauer unter Wasser. Auffällig sind eine Kirchenkuppel in der Stadtmitte und ein Pavillon am Strand; das Leuchtfeuer steht auf dem Monte San Bartolo 1 sm NW. Im Hafen gilt höchstens 5 kn; er versandet. Funk nach der Vorlage UKW-Kanal 9, 12, 14 oder 16 (Stand 2011). [@src-nga-pub131-2025, Abschn. 18.23, S. 446–447]
 
 [QUELLE PRÜFEN: Marinas und Liegeplätze in Senigallia, Fano und Pesaro]
 

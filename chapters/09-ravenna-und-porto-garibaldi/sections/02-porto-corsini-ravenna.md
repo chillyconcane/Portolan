@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Porto Corsini (44°30'N, 12°17'E) ist durch den Canale di Ravenna mit der Stadt Ravenna verbunden. Die Außeneinfahrt liegt zwischen zwei Wellenbrechern, die bis 1,5 sm nach Osten reichen. Ein ausgebaggertes, etwa 100 m breites Fahrwasser führt nach WSW zwischen zwei Innenmolen; der Canale Baiona setzt es kurz nach Westen fort, der Canale di Ravenna führt 3 sm nach SW zum neuen Handelshafen Largo San Vitale und weiter zur Darsena di Ravenna.
+Der Porto Corsini (44°30'N, 12°17'E) ist durch den Canale di Ravenna mit der Stadt Ravenna verbunden. Die Außeneinfahrt liegt zwischen zwei Wellenbrechern, die bis 1,5 sm nach Osten reichen. Ein ausgebaggertes, etwa 100 m breites Fahrwasser führt nach WSW zwischen zwei Innenmolen; der Canale Baiona setzt es kurz nach Westen fort, der Canale di Ravenna führt 3 sm nach SW zum neuen Handelshafen Largo San Vitale und weiter zur Darsena di Ravenna. [@src-nga-pub131-2025, Abschn. 18.28, S. 449–451]
 
 - **Wind und Sicht:** Es herrschen Winde aus NO bis SO, zeitweise sehr stark. Dichter Nebel tritt vor allem von September bis März auf.
 - **Gezeiten:** Der Tidenhub ist klein, normal 0,6 m bei Springzeit und 0,5 m bei Nippzeit.

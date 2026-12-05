@@ -27,4 +27,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Porto Nuovo ist eine leicht eingebuchtete, sandige Bucht zwischen dem Conero-Vorgebirge und dem Promontorio di Ancona. Auf dem Südosteinfahrtskap steht ein viereckiger Turm, davor zwei Felsgruppen. Befeuerte Tonnen bis 0,5 sm NO des Turms bezeichnen eine Fischzucht. Das Felsband Scogliera I Trave bildet das Nordwesteinfahrtskap und reicht etwa 0,6 sm nach OSO wie ein natürlicher Wellenbrecher. Im Südostteil der Bucht ankert man gut, geschützt gegen Südwind; Ortskenntnis ratsam.
+Porto Nuovo ist eine leicht eingebuchtete, sandige Bucht zwischen dem Conero-Vorgebirge und dem Promontorio di Ancona. Auf dem Südosteinfahrtskap steht ein viereckiger Turm, davor zwei Felsgruppen. Befeuerte Tonnen bis 0,5 sm NO des Turms bezeichnen eine Fischzucht. Das Felsband Scogliera I Trave bildet das Nordwesteinfahrtskap und reicht etwa 0,6 sm nach OSO wie ein natürlicher Wellenbrecher. Im Südostteil der Bucht ankert man gut, geschützt gegen Südwind; Ortskenntnis ratsam. [@src-nga-pub131-2025, Abschn. 18.18, S. 442]

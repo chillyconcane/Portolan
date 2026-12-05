@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Termoli (42°00'N, 15°00'E) liegt auf einer flachen, felsigen, 21 m hohen Halbinsel. Die Altstadt auf der Spitze ist von einer auffälligen Mauer umgeben, die Neustadt liegt südlich auf einem flachen Hügel. Auf der Festung am Nordende steht ein Leuchtfeuer auf einem weißen Gitterturm.
+Termoli (42°00'N, 15°00'E) liegt auf einer flachen, felsigen, 21 m hohen Halbinsel. Die Altstadt auf der Spitze ist von einer auffälligen Mauer umgeben, die Neustadt liegt südlich auf einem flachen Hügel. Auf der Festung am Nordende steht ein Leuchtfeuer auf einem weißen Gitterturm. [@src-nga-pub131-2025, Abschn. 18.6, S. 437–438]
 
 - Der kleine Hafen östlich der Halbinsel wird von zwei Molen gebildet, in der Einfahrt 4 bis 4,3 m, in der Mitte 3 bis 3,3 m tief. Von hier fährt die Fähre zu den Tremiti.
 - 270 m östlich des Kopfs der Südmole liegt ein Unterwasserfelsen mit 3,4 m.

@@ -29,7 +29,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Cervia (44°16'N, 12°21'E), ein bekannter Badeort am Südende eines großen Pinienwalds, lebt von der Salzgewinnung in den Salzwiesen. Dicht NO der Stadt liegt ein kleiner, flacher Hafen zwischen zwei Molen. Gute Landmarken sind der Glockenturm der Kathedrale, ein großes vierstöckiges Hotel mit Terrasse und ein Hochhaus im Norden; Leuchtfeuer auf einem 16 m hohen Turm an der Südseite des Hafens. Ankern NO des Hafens in passender Tiefe, Schlick, guter Haltegrund. Bei 44°20,3'N, 12°23,0'E liegt ein gefährliches Wrack. Der Hafen hört nach der Vorlage UKW-Kanal 14 und 16 ab (Stand 2011).
 
-[QUELLE PRÜFEN: Marinas in Cattolica, Riccione, Rimini, Cesenatico und Cervia; Betrieb des Sperrwerks Cesenatico]
+[QUELLE PRÜFEN: Marinas in Cattolica, Riccione, Rimini, Cesenatico und Cervia; Betrieb des Sperrwerks Cesenatico] [@src-nga-pub131-2025, Abschn. 18.25, S. 447]
 
 ### Quellen
 

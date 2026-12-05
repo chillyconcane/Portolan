@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Punta di Acquabella (Punta del Moro, 42°20'N, 14°26'E), 1,5 sm OSO von Ortona, ist eine felsige Spitze mit Eisenbahntunnel; darüber San Vito Chietino mit auffälliger Kirche.
+Punta di Acquabella (Punta del Moro, 42°20'N, 14°26'E), 1,5 sm OSO von Ortona, ist eine felsige Spitze mit Eisenbahntunnel; darüber San Vito Chietino mit auffälliger Kirche. [@src-nga-pub131-2025, Abschn. 18.9, S. 439]
 
 Der kleine Hafen Ortona (42°21'N, 14°25'E) wird von zwei Molen gebildet. Den Nordwestteil erreicht man durch ein betonntes, 7,5 m tiefes Fahrwasser, das ständig versandet. Nach der Vorlage gibt es umfangreiche Anlagen für Yachten und Fischer (Stand 2011).
 

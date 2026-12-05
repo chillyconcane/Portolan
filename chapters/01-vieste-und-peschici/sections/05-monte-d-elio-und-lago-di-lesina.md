@@ -27,9 +27,9 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Das Promontorio di Monte d'Elio ist ein Ausläufer der Gargano-Berge; auf seiner Nordspitze stehen die auffällige Torre Mileto und einige weiße Gebäude, am Osthang ein auffälliger Funkmast. Östlich und westlich liegen der Lago di Varano und der Lago di Lesina, durch einen schmalen Dünenstreifen vom Meer getrennt.
+Das Promontorio di Monte d'Elio ist ein Ausläufer der Gargano-Berge; auf seiner Nordspitze stehen die auffällige Torre Mileto und einige weiße Gebäude, am Osthang ein auffälliger Funkmast. Östlich und westlich liegen der Lago di Varano und der Lago di Lesina, durch einen schmalen Dünenstreifen vom Meer getrennt. [@src-nga-pub131-2025, Abschn. 18.5, S. 437]
 
-[QUELLE PRÜFEN: Marinas in Vieste, Peschici und Rodi Garganico; Position von Rodi Garganico und Monte d'Elio (die Vorlage nennt für Rodi dieselbe Position wie für Peschici)]
+[QUELLE PRÜFEN: Marinas in Vieste, Peschici und Rodi Garganico; Position von Rodi Garganico und Monte d'Elio (die Vorlage nennt für Rodi dieselbe Position wie für Peschici)] [@src-nga-pub131-2025, Abschn. 18.4, S. 437]
 
 ### Quellen
 

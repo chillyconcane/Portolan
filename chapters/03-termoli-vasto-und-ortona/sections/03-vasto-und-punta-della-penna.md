@@ -27,11 +27,11 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Torre Petacciato (42°01'N, 14°53'E), ein viereckiger Turm 5 sm WNW von Termoli; etwa 1,5 sm nördlich davon ankert man auf 13 m, Sand. Zwischen Termoli und Vasto ist die Küste ein flacher Sandstrand vor Bergen.
+Torre Petacciato (42°01'N, 14°53'E), ein viereckiger Turm 5 sm WNW von Termoli; etwa 1,5 sm nördlich davon ankert man auf 13 m, Sand. Zwischen Termoli und Vasto ist die Küste ein flacher Sandstrand vor Bergen. [@src-nga-pub131-2025, Abschn. 18.7, S. 438]
 
-Vasto (42°07'N, 14°43'E) liegt auf einem Hügel, Vasto Marina an der Küste mit zwei hohen, auffälligen Schornsteinen. Punta della Penna (42°10'N, 14°43'E) ist 23 m hoch, dunkel, flach und felsig, mit Leuchtfeuer auf einem auffälligen achteckigen Turm.
+Vasto (42°07'N, 14°43'E) liegt auf einem Hügel, Vasto Marina an der Küste mit zwei hohen, auffälligen Schornsteinen. Punta della Penna (42°10'N, 14°43'E) ist 23 m hoch, dunkel, flach und felsig, mit Leuchtfeuer auf einem auffälligen achteckigen Turm. [@src-nga-pub131-2025, Abschn. 18.8, S. 438–439]
 
 Der kleine **Porto di Vasto** (Porto di Punta Penna) dicht westlich der Spitze ist von zwei Molen umschlossen, mit 720 m Liegeplätzen bis 7 m Tiefe. Nach der Vorlage meldet man sich vor dem Einlaufen über UKW-Kanal 16 beim Hafenkapitän (Stand 2011). Ankern im Radius von 0,5 sm um 42°10,5'N, 14°45,5'E, frei vom Wrack 2,3 sm OSO von Punta Penna; bei Ostwind nicht zu empfehlen.
 
 - Zwischen Punta della Penna und Punta di Cavalluccio liegt bis 1,5 sm vor der Küste ein Sperrgebiet mit Förderplattformen und Leitungen; Ankern und Fischen verboten. 11 sm ONO von Punta della Penna liegt ein weiteres Sperrgebiet mit Plattformen.
-- Punta Lotta dicht westlich des Hafens trägt eine kleine, auffällige Säule. Bis Punta di Cavalluccio, 10 sm NW, queren auffällige Brücken die Flussmündungen.
+- Punta Lotta dicht westlich des Hafens trägt eine kleine, auffällige Säule. Bis Punta di Cavalluccio, 10 sm NW, queren auffällige Brücken die Flussmündungen. [@src-nga-pub131-2025, Abschn. 18.9, S. 439]
