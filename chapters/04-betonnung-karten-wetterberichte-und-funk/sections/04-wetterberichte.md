@@ -23,6 +23,8 @@ IALA-Region A, griechische Seekarten, Wetterberichte und Küstenfunkstellen, Haf
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Abgleich an NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024, SHA-256 aac71644e35d…), Zitate der Ausgabe 2011 gegengelesen (SHA-256 220f991ea578…); Kein Pub.-132-Zitat. Pub. 132 (2020) nennt in den Sektoren 12 bis 15 keine Wetterdienste oder NAVTEX-Zeiten. ITU-Listen (2011, 2017) nicht neu geprüft; emy.gr nicht abrufbar. Feuerliste nur in der Ausgabe 2011 (Pub. 113) vorhanden. Nicht vollständig geprüft: amtliche griechische Stellen (hcg.gr, aade.gr, hnhs.gr, emy.gr, olne.gr) waren aus der Arbeitsumgebung nicht abrufbar. Keine Freigabe.
+
 ## Manuskript
 
 Der griechische Wetterdienst gibt Seewetterberichte für festgelegte Seegebiete heraus, darunter Saronischer Golf, Südlicher Euböischer Golf, Kafireas-Straße und Meer um Kythira. Über NAVTEX auf 518 kHz senden die Küstenfunkstellen Iraklio und Limnos diese Berichte auf Englisch; beide decken den Saronischen Golf, den Südlichen Euböischen Golf und die Kafireas-Straße ab, Iraklio zusätzlich das Meer um Kythira [@src-web-sailingissues-forecasts]. Nach der Liste der Internationalen Fernmeldeunion senden die Stationen zu diesen Zeiten (UTC) [@src-web-itu-navtex-2011]:

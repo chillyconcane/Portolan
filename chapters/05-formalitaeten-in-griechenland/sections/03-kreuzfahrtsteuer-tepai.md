@@ -23,9 +23,11 @@ Transitlog, Kreuzfahrtsteuer TEPAI, Hafenbehörden, Einklarieren für Yachten au
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Abgleich an NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024, SHA-256 aac71644e35d…), Zitate der Ausgabe 2011 gegengelesen (SHA-256 220f991ea578…); Kein Pub.-132-Zitat. Monatsbeträge 16, 25, 33 € und 8 € je Meter in einem Suchauszug des kodifizierten Gesetzes 4211/2013 (aade.gr) bestätigt; die Seite selbst war nicht abrufbar, ein Stand 2026 nicht bestätigt. Feuerliste nur in der Ausgabe 2011 (Pub. 113) vorhanden. Nicht vollständig geprüft: amtliche griechische Stellen (hcg.gr, aade.gr, hnhs.gr, emy.gr, olne.gr) waren aus der Arbeitsumgebung nicht abrufbar. Keine Freigabe.
+
 ## Manuskript
 
-Für private und gewerbliche Sportboote mit einer Gesamtlänge über 7 m wird in griechischen Hoheitsgewässern eine Steuer fällig, unabhängig von der Flagge. Sie wird elektronisch über die Anwendung eTEPAI der griechischen Steuerverwaltung beantragt und bezahlt [@src-web-aade-etepai]. Die Monatsbeträge für private Boote [@src-web-aade-etepai-merkblatt; @src-web-aade-etepai-faq-2026]:
+Für private und gewerbliche Sportboote mit einer Gesamtlänge über 7 m wird in griechischen Hoheitsgewässern eine Steuer fällig, unabhängig von der Flagge. Sie wird elektronisch über die Anwendung eTEPAI der griechischen Steuerverwaltung beantragt und bezahlt [@src-web-aade-etepai]. Die Monatsbeträge für private Boote [@src-web-aade-etepai-merkblatt; @src-web-aade-etepai-faq-2026; @src-web-aade-n4211-2013]:
 
 | Länge | Betrag je Monat |
 |---|---|
