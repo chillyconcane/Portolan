@@ -42,7 +42,9 @@
       "updated_at": "2026-12-05T04:29:32Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-originalbaende",
+      "volume": 1
     },
     {
       "branch": "buch/aegypten-und-levante",
@@ -70,7 +72,9 @@
       "updated_at": "2026-12-05T04:29:37Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-originalbaende",
+      "volume": 2
     },
     {
       "branch": "buch/balearen",
@@ -98,7 +102,9 @@
       "updated_at": "2026-12-05T04:29:43Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-originalbaende",
+      "volume": 3
     },
     {
       "branch": "buch/costa-del-sol",
@@ -126,7 +132,9 @@
       "updated_at": "2026-12-05T04:29:49Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-originalbaende",
+      "volume": 4
     },
     {
       "branch": "buch/cote-d-azur",
@@ -154,7 +162,9 @@
       "updated_at": "2026-12-05T04:29:54Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-originalbaende",
+      "volume": 5
     },
     {
       "branch": "buch/ionisches-meer",
@@ -182,7 +192,9 @@
       "updated_at": "2026-12-05T04:30:00Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-originalbaende",
+      "volume": 6
     },
     {
       "branch": "buch/italiens-ostkueste",
@@ -210,7 +222,9 @@
       "updated_at": "2026-12-05T04:30:06Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-originalbaende",
+      "volume": 7
     },
     {
       "branch": "buch/korsika",
@@ -238,7 +252,9 @@
       "updated_at": "2026-12-05T04:30:12Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-originalbaende",
+      "volume": 8
     },
     {
       "branch": "buch/ligurien-und-toskana",
@@ -266,7 +282,9 @@
       "updated_at": "2026-12-05T04:30:18Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-originalbaende",
+      "volume": 9
     },
     {
       "branch": "buch/lykien-und-zypern",
@@ -294,7 +312,9 @@
       "updated_at": "2026-12-05T04:30:24Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-originalbaende",
+      "volume": 10
     },
     {
       "branch": "buch/marokko-und-algerien",
@@ -322,7 +342,9 @@
       "updated_at": "2026-12-05T04:30:30Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-originalbaende",
+      "volume": 11
     },
     {
       "branch": "buch/nordaegaeis",
@@ -350,7 +372,9 @@
       "updated_at": "2026-12-05T04:30:36Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-originalbaende",
+      "volume": 12
     },
     {
       "branch": "buch/provence-und-golfe-du-lion",
@@ -378,7 +402,9 @@
       "updated_at": "2026-12-05T04:30:42Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-originalbaende",
+      "volume": 13
     },
     {
       "branch": "buch/revier-aegypten-und-levante-aegyptens-nordkueste-sollum-bis-alexandria",
@@ -3890,8 +3916,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-04T21:24:09Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-05T04:42:42Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -3920,8 +3946,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-04T22:50:50Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-05T04:42:48Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -3950,8 +3976,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-04T22:49:44Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-05T04:42:54Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -3980,8 +4006,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-04T22:48:00Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-05T04:43:00Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -4010,8 +4036,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-04T22:53:05Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-05T04:43:06Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -4040,8 +4066,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-04T22:52:25Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-05T04:43:12Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -4070,8 +4096,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-04T22:52:32Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-05T04:43:18Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -4100,8 +4126,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-04T22:53:50Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-05T04:43:24Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -4130,8 +4156,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-04T21:24:16Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-05T04:43:30Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -4160,8 +4186,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-04T22:54:29Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-05T04:43:36Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -4190,8 +4216,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-04T22:51:34Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-05T04:43:42Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -4220,10 +4246,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-04T16:53:40+01:00",
-      "last_commit": "Merge pull request #372 from chillyconcane/ghostwriter/buch/rund-um-athen-web-aus-xx",
+      "updated_at": "2026-12-05T04:43:48Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-originalbaende",
+      "volume": 14
     },
     {
       "branch": "buch/sardinien",
@@ -4248,10 +4276,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-04T16:54:01+01:00",
-      "last_commit": "Merge pull request #375 from chillyconcane/ghostwriter/buch/sardinien-web-aus-xx",
+      "updated_at": "2026-12-05T04:43:54Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-originalbaende",
+      "volume": 15
     },
     {
       "branch": "buch/sizilien-und-malta",
@@ -4276,10 +4306,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-04T16:53:47+01:00",
-      "last_commit": "Merge pull request #373 from chillyconcane/ghostwriter/buch/sizilien-und-malta-web-aus-xx",
+      "updated_at": "2026-12-05T04:44:00Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-originalbaende",
+      "volume": 16
     },
     {
       "branch": "buch/spaniens-ostkueste",
@@ -4304,10 +4336,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-04T16:54:36+01:00",
-      "last_commit": "Merge pull request #380 from chillyconcane/ghostwriter/buch/spaniens-ostkueste-web-aus-xx",
+      "updated_at": "2026-12-05T04:44:06Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-originalbaende",
+      "volume": 17
     },
     {
       "branch": "buch/suedaegaeis",
@@ -4332,10 +4366,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-04T16:53:25+01:00",
-      "last_commit": "Merge pull request #370 from chillyconcane/ghostwriter/buch/suedaegaeis-web-aus-xx",
+      "updated_at": "2026-12-05T04:44:12Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-originalbaende",
+      "volume": 18
     },
     {
       "branch": "buch/test-adria-ost-reviergrundlagen",
@@ -4367,8 +4403,8 @@
         "claude": 1,
         "other": 0
       },
-      "updated_at": "2026-12-05T01:54:24Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-05T04:44:24Z",
+      "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -4404,8 +4440,8 @@
         "claude": 1,
         "other": 0
       },
-      "updated_at": "2026-12-05T01:53:35Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-05T04:44:30Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -4435,14 +4471,14 @@
       "auto_merge": false,
       "pending": 0,
       "open_pulls": {
-        "total": 1,
+        "total": 2,
         "changes": 0,
         "chat": 0,
-        "claude": 1,
+        "claude": 2,
         "other": 0
       },
-      "updated_at": "2026-12-05T01:53:43Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-05T04:44:42Z",
+      "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -4472,14 +4508,14 @@
       "auto_merge": false,
       "pending": 0,
       "open_pulls": {
-        "total": 1,
+        "total": 2,
         "changes": 0,
         "chat": 0,
-        "claude": 1,
+        "claude": 2,
         "other": 0
       },
-      "updated_at": "2026-12-05T01:53:52Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-05T04:44:48Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -4509,14 +4545,14 @@
       "auto_merge": false,
       "pending": 0,
       "open_pulls": {
-        "total": 1,
+        "total": 2,
         "changes": 0,
         "chat": 0,
-        "claude": 1,
+        "claude": 2,
         "other": 0
       },
-      "updated_at": "2026-12-05T01:53:46Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-05T04:45:00Z",
+      "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -4552,8 +4588,8 @@
         "claude": 1,
         "other": 0
       },
-      "updated_at": "2026-12-05T03:16:56+01:00",
-      "last_commit": "Merge #531: Golf von Tarent: Quellenlauf und 36 Orte",
+      "updated_at": "2026-12-05T04:45:05Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -4583,14 +4619,14 @@
       "auto_merge": false,
       "pending": 0,
       "open_pulls": {
-        "total": 1,
+        "total": 2,
         "changes": 0,
         "chat": 0,
-        "claude": 1,
+        "claude": 2,
         "other": 0
       },
-      "updated_at": "2026-12-05T01:53:53Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-05T04:45:17Z",
+      "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -4620,14 +4656,14 @@
       "auto_merge": false,
       "pending": 0,
       "open_pulls": {
-        "total": 1,
+        "total": 2,
         "changes": 0,
         "chat": 0,
-        "claude": 1,
+        "claude": 2,
         "other": 0
       },
-      "updated_at": "2026-12-05T03:17:20+01:00",
-      "last_commit": "Merge #537: Golf von Venedig: Quellgrafiken und Recherche-Zwischenstand",
+      "updated_at": "2026-12-05T04:45:23Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -4657,14 +4693,14 @@
       "auto_merge": false,
       "pending": 0,
       "open_pulls": {
-        "total": 1,
+        "total": 2,
         "changes": 0,
         "chat": 0,
-        "claude": 1,
+        "claude": 2,
         "other": 0
       },
-      "updated_at": "2026-12-05T01:54:05Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-05T04:45:35Z",
+      "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -4694,14 +4730,14 @@
       "auto_merge": false,
       "pending": 0,
       "open_pulls": {
-        "total": 1,
+        "total": 2,
         "changes": 0,
         "chat": 0,
-        "claude": 1,
+        "claude": 2,
         "other": 0
       },
-      "updated_at": "2026-12-05T01:54:05Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-05T04:45:47Z",
+      "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -4731,14 +4767,14 @@
       "auto_merge": false,
       "pending": 0,
       "open_pulls": {
-        "total": 1,
+        "total": 2,
         "changes": 0,
         "chat": 0,
-        "claude": 1,
+        "claude": 2,
         "other": 0
       },
-      "updated_at": "2026-12-05T01:54:09Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-05T04:45:59Z",
+      "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -4768,14 +4804,14 @@
       "auto_merge": false,
       "pending": 0,
       "open_pulls": {
-        "total": 1,
+        "total": 2,
         "changes": 0,
         "chat": 0,
-        "claude": 1,
+        "claude": 2,
         "other": 0
       },
-      "updated_at": "2026-12-05T01:54:13Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-05T04:46:11Z",
+      "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -4805,10 +4841,10 @@
       "auto_merge": false,
       "pending": 0,
       "open_pulls": {
-        "total": 1,
+        "total": 2,
         "changes": 0,
         "chat": 0,
-        "claude": 1,
+        "claude": 2,
         "other": 0
       },
       "updated_at": "2026-12-05T01:54:16Z",
@@ -4844,7 +4880,9 @@
       "updated_at": "2026-12-04T16:55:11+01:00",
       "last_commit": "Merge pull request #385 from chillyconcane/ghostwriter/buch/tuerkische-aegaeis-web-aus-xx",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-originalbaende",
+      "volume": 19
     },
     {
       "branch": "buch/tunesien-und-libyen",
@@ -4872,7 +4910,9 @@
       "updated_at": "2026-12-04T16:54:15+01:00",
       "last_commit": "Merge pull request #377 from chillyconcane/ghostwriter/buch/tunesien-und-libyen-web-aus-xx",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-originalbaende",
+      "volume": 20
     },
     {
       "branch": "buch/tyrrhenisches-meer",
@@ -4900,11 +4940,43 @@
       "updated_at": "2026-12-04T16:53:54+01:00",
       "last_commit": "Merge pull request #374 from chillyconcane/ghostwriter/buch/tyrrhenisches-meer-web-aus-xx",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-originalbaende",
+      "volume": 21
     }
   ],
   "sessions": [],
   "series": [
+    {
+      "id": "ser-originalbaende",
+      "title": "Originalbände (nicht öffentlich)",
+      "subtitle": "",
+      "kind": "standalone",
+      "description": "Die 21 ursprünglichen Bandbranches (buch/adria, buch/korsika usw.), aus denen die Revierbände der anderen Serien entstanden sind. Sie bleiben unverändert und erscheinen nicht im Web (public.show false).",
+      "volumes": [
+        "buch/adria",
+        "buch/aegypten-und-levante",
+        "buch/balearen",
+        "buch/costa-del-sol",
+        "buch/cote-d-azur",
+        "buch/ionisches-meer",
+        "buch/italiens-ostkueste",
+        "buch/korsika",
+        "buch/ligurien-und-toskana",
+        "buch/lykien-und-zypern",
+        "buch/marokko-und-algerien",
+        "buch/nordaegaeis",
+        "buch/provence-und-golfe-du-lion",
+        "buch/rund-um-athen",
+        "buch/sardinien",
+        "buch/sizilien-und-malta",
+        "buch/spaniens-ostkueste",
+        "buch/suedaegaeis",
+        "buch/tuerkische-aegaeis",
+        "buch/tunesien-und-libyen",
+        "buch/tyrrhenisches-meer"
+      ]
+    },
     {
       "id": "ser-revier-adria",
       "title": "Adria",
