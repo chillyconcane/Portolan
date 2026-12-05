@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Kanal Sveti Ante führt zwischen Felswänden in das Becken von Šibenik. Er ist gewunden und eng, aber steil und tief. Rt Jadrija, das Nordeinfahrtskap, trägt ein Leuchtfeuer auf einem auffälligen Turm. Die Festung Sveti Nikola auf einem Inselchen an der Südseite der Einfahrt, 0,2 sm östlich von Rt Jadrija, ist von den Zufahrten aus sehr auffällig. Hrid Ročni mit Leuchtfeuer, 0,2 sm SO von Rt Jadrija, ist der nördlichste Überwasserfelsen einer Gruppe auf einer Bank vor dem Festland.
+Der Kanal Sveti Ante führt zwischen Felswänden in das Becken von Šibenik. Er ist gewunden und eng, aber steil und tief. Rt Jadrija, das Nordeinfahrtskap, trägt ein Leuchtfeuer auf einem auffälligen Turm. Die Festung Sveti Nikola auf einem Inselchen an der Südseite der Einfahrt, 0,2 sm östlich von Rt Jadrija, ist von den Zufahrten aus sehr auffällig. Hrid Ročni mit Leuchtfeuer, 0,2 sm SO von Rt Jadrija, ist der nördlichste Überwasserfelsen einer Gruppe auf einer Bank vor dem Festland. [@src-nga-pub132-2020-stand2024, Abschn. 11.6, S. 178–179]
 
 ![](bild:img-04-09-kanal-sveti-ante-hafenplan)
 

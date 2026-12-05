@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Das Novsko ždrilo (Maslenički kanal, 44°15'N, 15°31'E) öffnet sich im Norden zwischen dem auffälligen braungelben Rt Baljenica und Rt Korotanja, 0,2 sm SW; beide sind von Untiefen mit Tonnen gesäumt. Die Einfahrt hat mindestens 7,9 m, der Kanal ist 2 sm lang, mindestens 200 m breit und 18 bis 33 m tief. Am Südende überspannt ihn eine neue Brücke mit 77 m lichter Höhe.
+Das Novsko ždrilo (Maslenički kanal, 44°15'N, 15°31'E) öffnet sich im Norden zwischen dem auffälligen braungelben Rt Baljenica und Rt Korotanja, 0,2 sm SW; beide sind von Untiefen mit Tonnen gesäumt. Die Einfahrt hat mindestens 7,9 m, der Kanal ist 2 sm lang, mindestens 200 m breit und 18 bis 33 m tief. Am Südende überspannt ihn eine neue Brücke mit 77 m lichter Höhe. [@src-nga-pub132-2020-stand2024, Abschn. 11.18, S. 183–184]
 
 Die Vorlage meldet für 1994 ein Durchfahrtsverbot für alle Fahrzeuge und für 1995 die Zerstörung der alten Brücke am Südende; der kleine Bauxithafen Maslenica am Nordostufer der Südausfahrt sei deshalb geschlossen. Vor der Durchfahrt sollen die Behörden in Zadar befragt werden.
 

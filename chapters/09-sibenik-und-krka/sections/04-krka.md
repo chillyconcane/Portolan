@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Das Wasser der Krka fließt im Nordostteil in das Becken und erzeugt den ständigen Strom zum Kanal Sveti Ante (siehe 1.4).
+Das Wasser der Krka fließt im Nordostteil in das Becken und erzeugt den ständigen Strom zum Kanal Sveti Ante (siehe 1.4). [@src-nga-pub132-2020-stand2024, Abschn. 11.6, S. 178–179; @src-nga-pub132-2020-stand2024, Abschn. 11.5, S. 178]
 
 **Für Yachten:**
 

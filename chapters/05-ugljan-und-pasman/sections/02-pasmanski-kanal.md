@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Pašmanski kanal (43°56'N, 15°25'E) ist der übliche Weg mittelgroßer Schiffe von und nach Zadar. Er öffnet sich im SO zwischen Otočić Ostarije und dem Südende von Pašman, 1 sm NO, und ist voller Inseln, Inselchen und Untiefen. Die größte, Babac, teilt ihn in zwei Durchfahrten:
+Der Pašmanski kanal (43°56'N, 15°25'E) ist der übliche Weg mittelgroßer Schiffe von und nach Zadar. Er öffnet sich im SO zwischen Otočić Ostarije und dem Südende von Pašman, 1 sm NO, und ist voller Inseln, Inselchen und Untiefen. Die größte, Babac, teilt ihn in zwei Durchfahrten: [@src-nga-pub132-2020-stand2024, Abschn. 11.9, S. 180; @src-nga-pub132-2020-stand2024, Abschn. 11.8, S. 180]
 
 - **Ostdurchfahrt**, mindestens 6,5 m, gut bezeichnet und leicht zu befahren, meist für den Verkehr nach Norden.
 - **Westdurchfahrt**, mindestens 7,8 m, meist für den Verkehr nach Süden. Untiefen bei Babac engen sie auf etwa 250 m ein; empfohlen ist höchstens 6,4 m Tiefgang.

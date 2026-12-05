@@ -27,13 +27,13 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die Luka Telašćica (43°53'N, 15°10'E) am Südende von Dugi otok reicht 4 sm nach NW. Sie besteht aus mehreren natürlichen Becken zwischen kahlen Hügeln und gilt als einer der besten Ankerplätze der Adria. Die Einfahrt liegt zwischen Rt Vidilica, der Südostspitze von Dugi otok, und der Westseite von Otočić Aba Vela, 0,3 sm ONO. Die Otočići Sestrice, zwei kleine Inselchen 0,8 sm SO von Rt Vidilica, tragen auf dem nordwestlichen ein Leuchtfeuer an einem 26 m hohen Turm mit Wohnhaus.
+Die Luka Telašćica (43°53'N, 15°10'E) am Südende von Dugi otok reicht 4 sm nach NW. Sie besteht aus mehreren natürlichen Becken zwischen kahlen Hügeln und gilt als einer der besten Ankerplätze der Adria. Die Einfahrt liegt zwischen Rt Vidilica, der Südostspitze von Dugi otok, und der Westseite von Otočić Aba Vela, 0,3 sm ONO. Die Otočići Sestrice, zwei kleine Inselchen 0,8 sm SO von Rt Vidilica, tragen auf dem nordwestlichen ein Leuchtfeuer an einem 26 m hohen Turm mit Wohnhaus. [@src-nga-pub132-2020-stand2024, Abschn. 11.12, S. 182; @src-nga-pub132-2020-stand2024, Abschn. 11.11, S. 181–182]
 
 ![](bild:img-04-06-telascica-hafenplan)
 
 - Große Schiffe ankern bei Otočić Korotan, 1,2 sm in der Bucht, auf 20 bis 60 m, Schlick. Fahrzeuge unter 6 m Tiefgang können in den Nordwestteil einfahren und fast überall ankern.
 - Starke Südwinde bauen in der Bucht beträchtlichen Seegang auf.
-- Telašćica ist seit 1988 ein eigener Naturpark und gehört nicht zum Nationalpark Kornati.
+- Telašćica ist seit 1988 ein eigener Naturpark und gehört nicht zum Nationalpark Kornati. [@src-nga-pub132-2020-stand2024, Abschn. 11.13, S. 182]
 
 **Für Yachten:**
 

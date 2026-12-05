@@ -30,6 +30,6 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 Rt Kremik (43°35'N, 15°56'E), 4,3 sm NNW von Rt Movar, steigt steil aus dem Meer und ist leicht zu erkennen; er trägt ein Leuchtfeuer auf einem auffälligen 8 m hohen Turm.
 
 - **Luka Peleš**, 1 sm südlich von Rt Kremik, hat zwei Arme; im nördlichen liegt eine große Marina. Vor der Bucht ist Ankern verboten.
-- **Luka Primošten** öffnet sich zwischen Rt Kremik und Rt Sela, 0,5 sm NNE. Der Badeort Primošten mit auffälligem Kirchturm liegt an der Nordseite mit einem kleinen Hafen; am Ufer stehen viele auffällige Hotels. Im Nordostteil liegt ein 73 m langer Kai mit 5,5 m Tiefe für Autofähren aus Italien. Ankern in der Buchtmitte auf 16 m, Sand. Der Hafen hört nach der Vorlage UKW-Kanal 10 und 16 ab (Stand 2011).
+- **Luka Primošten** öffnet sich zwischen Rt Kremik und Rt Sela, 0,5 sm NNE. Der Badeort Primošten mit auffälligem Kirchturm liegt an der Nordseite mit einem kleinen Hafen; am Ufer stehen viele auffällige Hotels. Im Nordostteil liegt ein 73 m langer Kai mit 5,5 m Tiefe für Autofähren aus Italien. Ankern in der Buchtmitte auf 16 m, Sand. Der Hafen hört nach der Vorlage UKW-Kanal 10 und 16 ab (Stand 2011). [@src-nga-pub132-2020-stand2024, Abschn. 11.4, S. 178]
 
 Otočić Lukomjak (43°35'N, 15°52'E), 23 m hoch, 2 sm westlich von Rt Kremik, ist die äußerste Gefahr einer Gruppe von Inselchen, Felsen und Untiefen vor dem Kap. Etwa 1,8 sm SSW davon liegt eine Untiefe mit 10,1 m.
