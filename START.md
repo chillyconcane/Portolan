@@ -7,8 +7,8 @@ Lektorat: `docs/LEKTORAT.md` laden.
 
 ## Instanz
 
-- Repository: `chillyconcane/Portolan`; dieser Branch: `main`; Standard-Branch: `main`.
-- Typ: `library` (book = Buch, library = Bibliothek); Einstieg: `resume` (resume = Wiedereinstieg, setup = Einrichtung).
+- Repository: `chillyconcane/Portolan`; dieser Branch: `buch/revier-nordaegaeis-thrakische-kueste-und-thasos`; Standard-Branch: `main`.
+- Typ: `book` (book = Buch, library = Bibliothek); Einstieg: `resume` (resume = Wiedereinstieg, setup = Einrichtung).
 - Bediensprache: `de`; Client: `unknown`; Profil auf dem Standard-Branch: assistant.yml.
 - Start-Werkzeug: `nicht konfiguriert / not configured`; Datei-Lesewerkzeug: `nicht konfiguriert / not configured`. Fehlende Zuordnungen sind keine Werkzeugnamen: nur tatsächlich verfügbare Werkzeuge, nichts erfinden.
 
