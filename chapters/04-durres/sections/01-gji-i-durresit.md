@@ -25,6 +25,6 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Gji i Durrësit (41°15'N, 19°29'E) liegt zwischen Kep i Lagit und Kep i Durrësit, 9,8 sm N, und reicht 4 sm nach Osten. Die Ufer sind flach und sandig, außer bei Shkëmbi i Kavajës und an den beiden Einfahrtskaps. Shkëmbi i Kavajës an der Ostseite, 4 sm SO von Kep i Durrësit, ist eine auffällige weiße, 104 m hohe Klippe. Die Selada-Bänke im Südteil reichen bis 4 sm nördlich von Kep i Lagit und können bei unsichtigem Wetter gefährlich werden.
+Der Gji i Durrësit (41°15'N, 19°29'E) liegt zwischen Kep i Lagit und Kep i Durrësit, 9,8 sm N, und reicht 4 sm nach Osten. Die Ufer sind flach und sandig, außer bei Shkëmbi i Kavajës und an den beiden Einfahrtskaps. Shkëmbi i Kavajës an der Ostseite, 4 sm SO von Kep i Durrësit, ist eine auffällige weiße, 104 m hohe Klippe. Die Selada-Bänke im Südteil reichen bis 4 sm nördlich von Kep i Lagit und können bei unsichtigem Wetter gefährlich werden. [@src-nga-pub132-2020-stand2024, Abschn. 9.8, S. 149]
 
 Kep i Durrësit trägt einen runden, 112 m hohen Hügel und ist das Südende eines hohen Küstenrückens, des Mal i Durrësit, der 1,5 sm nördlich mit einem flachen, von See aus auffälligen Gipfel endet. Auf dem Kap steht ein Leuchtfeuer auf einem auffälligen 14 m hohen Turm.

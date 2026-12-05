@@ -25,4 +25,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die Vjosa (Lumi i Vjosës, 40°40'N, 19°19'E) mündet 10 sm NNW von Kep i Treporteve. Ihre Mündung verändert sich stark und ist mit einem Leuchtfeuer bezeichnet. Eine flache Bank aus Schwemmland liegt davor; weiträumig umfahren.
+Die Vjosa (Lumi i Vjosës, 40°40'N, 19°19'E) mündet 10 sm NNW von Kep i Treporteve. Ihre Mündung verändert sich stark und ist mit einem Leuchtfeuer bezeichnet. Eine flache Bank aus Schwemmland liegt davor; weiträumig umfahren. [@src-nga-pub132-2020-stand2024, Abschn. 9.7, S. 149]
