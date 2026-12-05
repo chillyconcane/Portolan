@@ -1079,3 +1079,31 @@ entries:
   by: ploeffler
   commit: 006b845b6dc25590a2e7b18e966bd677cf1aba0a
   note: Abschnitt für Marina-Recherche wieder geöffnet (Auftrag Peter 05.12.2026, ACI Marina Novigrad); neue Freigabe nur durch Peter.
+- kind: writing
+  id: sec-05-02-umag
+  action: granted
+  at: '2026-12-05T14:23:02+00:00'
+  by: ploeffler
+  commit: 56c939e30873af746a74739ce044cd063bb32ce9
+  note: 'Peter, Entscheidungskarte 05.12.2026: „Beide freigeben“ (Marina-Ergänzung PR #614).'
+- kind: section
+  id: sec-05-02-umag
+  action: granted
+  at: '2026-12-05T14:23:02+00:00'
+  by: ploeffler
+  commit: 56c939e30873af746a74739ce044cd063bb32ce9
+  note: content_sha256=2e9c3a0e3945a20b7948c18de8ea348fb3b5c9c5bfef99ef2a782645257754a0
+- kind: writing
+  id: sec-05-04-novigrad
+  action: granted
+  at: '2026-12-05T14:23:02+00:00'
+  by: ploeffler
+  commit: 56c939e30873af746a74739ce044cd063bb32ce9
+  note: 'Peter, Entscheidungskarte 05.12.2026: „Beide freigeben“ (Marina-Ergänzung PR #614).'
+- kind: section
+  id: sec-05-04-novigrad
+  action: granted
+  at: '2026-12-05T14:23:02+00:00'
+  by: ploeffler
+  commit: 56c939e30873af746a74739ce044cd063bb32ce9
+  note: content_sha256=513f2e51c68e286a891b2fa92847c2d4bdb5b2c83f1fb09fbee8da734598de10
