@@ -1,0 +1,127 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen und in NGA Pub. 132 (2020)
+# mit eigener Koordinate eingeführt werden; Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm).
+# Keine Positionen für Inseln, Buchten, Golfe, Durchfahrten und Regionen. aliases: Namensform der NGA (BGN-Umschrift).
+places:
+- id: pl-kefali-kap
+  name: Kefali
+  kind: Kap
+  aliases:
+  - Akra Kefali
+  sections:
+  - sec-01-03-warten-vor-den-einfahrten
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.75
+    lon: 20.75
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 8.14, S. 137, PDF-S. 138: Akra Kefali 38°45''N, 20°45''E; Quellenabgleich 05.12.2026'
+- id: pl-drepanou-bucht
+  name: Drepanou
+  kind: Bucht
+  aliases:
+  - Ormos Dhrepanou
+  sections:
+  - sec-01-03-warten-vor-den-einfahrten
+- id: pl-skorpios-insel
+  name: Skorpios
+  kind: Insel
+  aliases:
+  - Nisos Skorpios
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-vlycho-bucht
+  name: Vlycho
+  kind: Bucht
+  aliases:
+  - Ormos Vlikho
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-nidri-und-syvota-grenzen-der-quelle
+- id: pl-meganisi-insel
+  name: Meganisi
+  kind: Insel
+  aliases:
+  - Nisos Meganisi
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-meganisis-durchfahrt
+  name: Meganisis
+  kind: Durchfahrt
+  aliases:
+  - Stenon Meganisiou
+  sections:
+  - sec-03-02-thilia-und-quellenwiderspruch
+- id: pl-kastos-insel
+  name: Kastos
+  kind: Insel
+  aliases:
+  - Nisos Kastos
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-formikoula-und-kabel
+- id: pl-kalamos-insel
+  name: Kalamos
+  kind: Insel
+  aliases:
+  - Nisos Kalamos
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-formikoula-und-kabel
+- id: pl-formikoula-inselchen
+  name: Formikoula
+  kind: Inselchen
+  aliases:
+  - Nisis Formikoula
+  sections:
+  - sec-04-02-formikoula-und-kabel
+  position:
+    lat: 38.56667
+    lon: 20.86667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 8.13, S. 136, PDF-S. 137: Nisis Formikoula 38°34''N, 20°52''E; Quellenabgleich 05.12.2026'
+- id: pl-echinaden-inseln
+  name: Echinaden
+  kind: Inseln
+  aliases:
+  - Nisoi Ekhinadhes
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-astakos-bucht
+  name: Astakos
+  kind: Bucht
+  aliases:
+  - Ormos Astakou
+  sections:
+  - sec-05-02-astakos-mytikas-und-palairos
+- id: pl-vourkos-bucht
+  name: Vourkos
+  kind: Bucht
+  aliases:
+  - Ormos Vourkos
+  sections:
+  - sec-05-02-astakos-mytikas-und-palairos
+- id: pl-kamilafka-kap
+  name: Kamilafka
+  kind: Kap
+  aliases:
+  - Akra Kamilafka
+  sections:
+  - sec-05-02-astakos-mytikas-und-palairos
+  position:
+    lat: 38.66667
+    lon: 20.91667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 8.13, S. 136, PDF-S. 137: Akra Kamilafka 38°40''N, 20°55''E; Quellenabgleich 05.12.2026'
+- id: pl-palairos-bucht
+  name: Palairos
+  kind: Bucht
+  aliases:
+  - Ormos Palairou
+  sections:
+  - sec-05-02-astakos-mytikas-und-palairos

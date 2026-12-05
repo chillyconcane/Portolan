@@ -1,0 +1,16 @@
+[
+  {
+    "file": "research/graphics/lefkas-und-das-binnenmeer/SKIZZE-nisis-volios-light-sec-01-03-warten-vor-den-einfahrten-pub132-pdf138.png",
+    "kind": "SKIZZE",
+    "caption_original": "Nisis Volios Light",
+    "source": "NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024)",
+    "pdf_page": 138,
+    "printed_page": 137,
+    "book": "buch/revier-ionisches-meer-lefkas-und-das-binnenmeer",
+    "section_id": "sec-01-03-warten-vor-den-einfahrten",
+    "sha256": "09c9135d3b02c52decca3cfdfa46e2569ec218c2217d939ef0727f3d509bcab8",
+    "check": "byte-gleich mit dem Bildobjekt der PDF (xref 564)",
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+  }
+]
