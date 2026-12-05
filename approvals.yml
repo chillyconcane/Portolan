@@ -1135,3 +1135,19 @@ entries:
   by: ploeffler
   commit: 999217bf833f98d19e742b467724a7975b3ab21d
   note: content_sha256=aae1e7f88cc7acf650ddd5df46b0a88c63657edc85d02f931c350cdb207e6ecc
+- kind: image
+  id: img-02-05-umag-lageplan
+  action: granted
+  at: '2026-12-05T23:20:44+00:00'
+  by: ploeffler
+  commit: 0c4906535c83ce2c89d841c7278f189f90d09e29
+  note: Bildfreigabe durch Peter im Thread (06.12.2026, Antwort „beides ok“) für
+    die neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=e0929b14ccaceff719062acbe72ec8a09dbd0fa6116b816d6f965f73aae507da
+- kind: image
+  id: img-02-06-rt-zub-lageplan
+  action: granted
+  at: '2026-12-05T23:20:44+00:00'
+  by: ploeffler
+  commit: 0c4906535c83ce2c89d841c7278f189f90d09e29
+  note: Bildfreigabe durch Peter im Thread (06.12.2026, Antwort „beides ok“) für
+    die neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=f7238d7932d7969513588d7f271be8ded623d68a5d65c22a81b23d600afe113d
