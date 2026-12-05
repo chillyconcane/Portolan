@@ -523,3 +523,17 @@ references:
   note: 'Ergänzende, nicht amtliche Quelle, nur zum Abgleich (Datenstand 31.05.2026 bzw. 28.07.2026; Abfragevorlagen research/werkzeuge/openseamap). © OpenStreetMap-Mitwirkende, ODbL 1.0, https://www.openstreetmap.org/copyright. Feuerdaten offenbar aus der Feuerliste 2011 übernommen.'
   gw:
     kind: web
+- id: src-web-hcg-limenikes-arxes
+  type: webpage
+  title: 'Λιμενικές Αρχές (Hafenbehörden)'
+  author:
+  - literal: Hellenische Küstenwache (Λιμενικό Σώμα – Ελληνική Ακτοφυλακή)
+  URL: https://www.hcg.gr/el/epikoinwnia/limenikes-arxes/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Stelle; Anschrift, Telefon und E-Mail der Hafenbehörden Nafplio, Leonidio, Paralio Astrous, Porto Cheli, Ermioni und Spetses. Aus der Arbeitsumgebung gesperrt (Akamai), über den Browser des Nutzers gelesen. Keine UKW-Kanäle.
+  gw:
+    kind: web
