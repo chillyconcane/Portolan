@@ -1,0 +1,273 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen; Positionen nur aus dem Quelltext
+# der NGA Pub. 132 (2020) (source: text, Minutenangaben ±1 sm). Keine Positionen für Inseln, Buchten, Durchfahrten und Regionen.
+# Mastichari ohne Position: gedruckte Länge der NGA falsch (Feuerliste 2011: 5,3 sm Abstand). aliases: Namensform der NGA (BGN-Umschrift).
+places:
+- id: pl-kos-insel
+  name: Kos
+  kind: Insel
+  aliases:
+  - Nisos Kos
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-reeden-kefalos-und-kardamena
+- id: pl-kos-stadt
+  name: Kos-Stadt
+  kind: Hafen
+  aliases:
+  - Kos
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-reeden-kefalos-und-kardamena
+  position:
+    lat: 36.9
+    lon: 27.28333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 18.14, S. 269, PDF-S. 255: Kos 36°54''N, 27°17''E; Quellenabgleich 05.12.2026'
+- id: pl-akra-agios-fokas-kap
+  name: Akra Agios Fokas
+  kind: Kap
+  aliases:
+  - Akra Ayios Fokas
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-reeden-kefalos-und-kardamena
+  position:
+    lat: 36.85
+    lon: 27.35
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 18.13, S. 269, PDF-S. 255: Akra Ayios Fokas 36°51''N, 27°21''E; Feuerliste 2011 Nr. 20264 0,64 sm entfernt; Quellenabgleich 05.12.2026'
+- id: pl-akra-louros-kap
+  name: Akra Louros
+  kind: Kap
+  aliases:
+  - Akra Louros
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-akra-ammoglossa-kap
+  name: Akra Ammoglossa
+  kind: Kap
+  aliases:
+  - Akra Skandharion
+  - Akra Ammoglossa
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-reeden-kefalos-und-kardamena
+- id: pl-mastichari-hafen
+  name: Mastichari
+  kind: Hafen
+  aliases:
+  - Mastikhari
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-akra-krikellos-kap
+  name: Akra Krikellos
+  kind: Kap
+  aliases:
+  - Akra Krikellos
+  sections:
+  - sec-01-02-reeden-kefalos-und-kardamena
+  position:
+    lat: 36.66667
+    lon: 26.96667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 18.13, S. 269, PDF-S. 255: Akra Krikellos 36°40''N, 26°58''E; Quellenabgleich 05.12.2026'
+- id: pl-kefalos-bucht
+  name: Kefalos
+  kind: Bucht
+  aliases:
+  - Ormos Kefalou
+  sections:
+  - sec-01-02-reeden-kefalos-und-kardamena
+- id: pl-kardamena-hafen
+  name: Kardamena
+  kind: Hafen
+  aliases:
+  - Kardhamania
+  - Cardamena
+  sections:
+  - sec-01-02-reeden-kefalos-und-kardamena
+- id: pl-kos-kanal
+  name: Kos-Kanal
+  kind: Durchfahrt
+  aliases:
+  - Kos Channel
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-reeden-kefalos-und-kardamena
+- id: pl-fener-burnu-kap
+  name: Fener Burnu
+  kind: Kap
+  aliases:
+  - Fener Burnu
+  - Huseyin
+  sections:
+  - sec-01-02-reeden-kefalos-und-kardamena
+  position:
+    lat: 36.96667
+    lon: 27.26667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 18.15, S. 270, PDF-S. 256: Fener Burnu 36°58''N, 27°16''E; Feuerliste 2011 Nr. 20208 0,13 sm entfernt; Quellenabgleich 05.12.2026'
+- id: pl-deveboynu-burnu-kap
+  name: Deveboynu Burnu
+  kind: Kap
+  aliases:
+  - Deveboynu Burnu
+  sections:
+  - sec-01-02-reeden-kefalos-und-kardamena
+  position:
+    lat: 36.68333
+    lon: 27.36667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 18.15, S. 270, PDF-S. 256: Deveboynu Burnu 36°41''N, 27°22''E; Feuerliste 2011 Nr. 20452 0,34 sm entfernt; Quellenabgleich 05.12.2026'
+- id: pl-nisyros-insel
+  name: Nisyros
+  kind: Insel
+  aliases:
+  - Nisos Nisiros
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-mandraki-nisyros-ort
+  name: Mandraki
+  kind: Ort
+  aliases:
+  - Mandrakion
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-paloi-hafen
+  name: Paloi
+  kind: Hafen
+  aliases:
+  - Palos
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-giali-insel
+  name: Giali
+  kind: Insel
+  aliases:
+  - Nisos Yiali
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-tilos-insel
+  name: Tilos
+  kind: Insel
+  aliases:
+  - Nisos Tilos
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-livadia-tilos-bucht
+  name: Livadia
+  kind: Bucht
+  aliases:
+  - Ormos Livadhia
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-plagio-bucht
+  name: Plagio
+  kind: Bucht
+  aliases:
+  - Ormos Playio
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-agios-antonios-tilos-hafen
+  name: Agios Antonios
+  kind: Hafen
+  aliases:
+  - Ayios Andonios
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-gaidaros-insel
+  name: Gaidaros
+  kind: Insel
+  aliases:
+  - Nisis Gaidharos
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-symi-insel
+  name: Symi
+  kind: Insel
+  aliases:
+  - Nisos Simi
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-panormitis-und-nimos
+- id: pl-symi-bucht
+  name: Symi (Hafenbucht)
+  kind: Bucht
+  aliases:
+  - Ormos Simis
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-akra-koutsoumba-kap
+  name: Akra Koutsoumba
+  kind: Kap
+  aliases:
+  - Akra Koutsoumba
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-pedi-bucht
+  name: Pedi
+  kind: Bucht
+  aliases:
+  - Ormos Paidhi
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-panormitis-bucht
+  name: Panormitis
+  kind: Bucht
+  aliases:
+  - Limin Panormitis
+  sections:
+  - sec-04-02-panormitis-und-nimos
+- id: pl-nimos-insel
+  name: Nimos
+  kind: Insel
+  aliases:
+  - Nisis Nimos
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-panormitis-und-nimos
+- id: pl-kouloundros-insel
+  name: Kouloundros
+  kind: Insel
+  aliases:
+  - Nisis Kouloundros
+  sections:
+  - sec-04-02-panormitis-und-nimos
+- id: pl-chalki-insel
+  name: Chalki
+  kind: Insel
+  aliases:
+  - Nisos Khalki
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-emborio-chalki-bucht
+  name: Emborio
+  kind: Bucht
+  aliases:
+  - Ormos Emborio
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-alimia-insel
+  name: Alimia
+  kind: Insel
+  aliases:
+  - Nisis Alimnia
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-tragousa-insel
+  name: Tragousa
+  kind: Insel
+  aliases:
+  - Vrachonisis Tragousa
+  sections:
+  - sec-05-01-ueberblick
