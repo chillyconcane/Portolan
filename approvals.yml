@@ -1135,3 +1135,19 @@ entries:
   by: ploeffler
   commit: 999217bf833f98d19e742b467724a7975b3ab21d
   note: content_sha256=aae1e7f88cc7acf650ddd5df46b0a88c63657edc85d02f931c350cdb207e6ecc
+- kind: image
+  id: img-02-08-brijuni-lageplan
+  action: granted
+  at: '2026-12-05T23:23:46+00:00'
+  by: ploeffler
+  commit: d57730f05d07b568bd67bef75e66e025cab51446
+  note: Bildfreigabe durch Peter im Projekt-Thread (06.12.2026, „pula und briuni ok“) für
+    die neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=17a456af8f22788881de8613e8aba840b20d37be2aa528ecd8e17e454aa59002
+- kind: image
+  id: img-02-09-luka-pula-lageplan
+  action: granted
+  at: '2026-12-05T23:23:46+00:00'
+  by: ploeffler
+  commit: d57730f05d07b568bd67bef75e66e025cab51446
+  note: Bildfreigabe durch Peter im Projekt-Thread (06.12.2026, „pula und briuni ok“) für
+    die neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=3f4c260e1ea48a021561ae1640661ae1d3dafa2374c0430a88af6e028f3b71a9
