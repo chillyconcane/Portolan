@@ -23,7 +23,7 @@ Entstehung, Vorzeichen, Jahreszeiten und Stärke der Bora, Düsenstrecken an den
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.23, S. 10; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 2.11, S. 31–35; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.32, S. 187. Zahlen, Wind- und Funkangaben: 1 von 1 in der Quelle bestätigt. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.23, S. 170; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 2.11, S. 30–35; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.32, S. 187. Zahlen, Wind- und Funkangaben: 1 von 1 in der Quelle bestätigt. Keine Freigabe.
 
 ## Manuskript
 

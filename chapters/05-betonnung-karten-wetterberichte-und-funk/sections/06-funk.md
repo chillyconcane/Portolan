@@ -23,7 +23,7 @@ IALA-A-Betonnung, amtliche Seekarten und Hafenhandbücher der Länder, Wetterber
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 54.13, S. 1; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 0.0, S. ?; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 54.13, S. 1–2. Zahlen, Wind- und Funkangaben: 0 von 3 in der Quelle bestätigt; nicht gefunden: 16, 16, 70. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 54.13, S. -3–1; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 0.0, S. -10–-4; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 54.13, S. -2–2. Zahlen, Wind- und Funkangaben: 0 von 3 in der Quelle bestätigt; nicht gefunden: 16, 16, 70. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
 
 ## Manuskript
 

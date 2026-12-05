@@ -23,7 +23,7 @@ Einklarierungshäfen, Vignette und Aufenthaltsgebühr, Crewliste, Nationalparks 
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.10, S. 469–470; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.31, S. 159–161; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.15, S. 471. Zahlen, Wind- und Funkangaben: 0 von 1 in der Quelle bestätigt; nicht gefunden: 1. Januar. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.10, S. 469–470; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.31, S. 158–161; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.15, S. 471. Zahlen, Wind- und Funkangaben: 0 von 1 in der Quelle bestätigt; nicht gefunden: 1. Januar. Keine Freigabe.
 
 ## Manuskript
 

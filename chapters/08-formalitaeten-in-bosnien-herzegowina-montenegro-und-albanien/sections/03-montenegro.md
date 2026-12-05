@@ -23,7 +23,7 @@ Ein- und Ausklarieren, Vignetten und Gebühren, Agenten, Durchfahrt durch Bosnie
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.20, S. 155; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.31, S. 159–161. Zahlen, Wind- und Funkangaben: 1 von 2 in der Quelle bestätigt; nicht gefunden: 11 bis 17 m. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.20, S. 154–155; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.31, S. 158–161. Zahlen, Wind- und Funkangaben: 1 von 2 in der Quelle bestätigt; nicht gefunden: 11 bis 17 m. Keine Freigabe.
 
 ## Manuskript
 

@@ -23,7 +23,7 @@ Der gegen den Uhrzeigersinn laufende Küstenstrom, Strömung in Kanälen und Eng
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.18, S. 167; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.20, S. 169; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.19, S. 169. Zahlen, Wind- und Funkangaben: 1 von 5 in der Quelle bestätigt; nicht gefunden: 0,9 m, 0,6 m, SE (Windrichtung); nur in anderem Quellabschnitt: 1,2 m. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.18, S. 167–168; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.20, S. 169; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.19, S. 168–169. Zahlen, Wind- und Funkangaben: 1 von 5 in der Quelle bestätigt; nicht gefunden: 0,9 m, 0,6 m, SE (Windrichtung); nur in anderem Quellabschnitt: 1,2 m. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
 
 ## Manuskript
 
