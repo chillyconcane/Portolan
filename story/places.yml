@@ -1,0 +1,87 @@
+places:
+- id: pl-abu-qir-bucht
+  name: Abu-Qir-Bucht
+  aliases: [Bucht von Abu Qir, Khalij Abu Qir]
+  kind: Bucht
+  short: Niedrige sandige Ufer; im Südwesten liegen Riffe und unreiner Grund.
+  sections: [sec-01-01-ueberblick]
+- id: pl-burg-fort
+  name: Burg Fort
+  kind: Küstenpunkt
+  short: Westlicher Begrenzungspunkt der Abu-Qir-Bucht im Abschnitt.
+  sections: [sec-01-01-ueberblick]
+- id: pl-masabb-rashid
+  name: Masabb Rashid
+  aliases: [Rosetta-Mündung]
+  kind: Flussmündung
+  short: Mündung des westlichen Nilarms mit veränderlichen Sandbänken.
+  sections: [sec-01-01-ueberblick, sec-01-02-rosetta-muendung-und-deltakueste]
+- id: pl-nelson-island
+  name: Nelson Island
+  aliases: [Gaziret Dusuqi, Jaziret Disuqi]
+  kind: Insel
+  short: Im Südwesten der Abu-Qir-Bucht von Riffen und unreinem Grund umgeben.
+  sections: [sec-01-01-ueberblick]
+- id: pl-nildelta
+  name: Nildelta
+  aliases: [Deltaküste]
+  kind: Küstengebiet
+  short: Niedrige sandige Küste zwischen den beiden Nilarmen.
+  sections: [sec-01-02-rosetta-muendung-und-deltakueste]
+- id: pl-damietta
+  name: Damietta
+  aliases: [Dumyat]
+  kind: Hafenstadt
+  short: Tiefwasserhafen westlich der Nilarmmündung.
+  sections: [sec-02-01-ueberblick, sec-03-02-diba-bucht-und-yachttransit]
+- id: pl-damietta-banks
+  name: Damietta Banks
+  kind: Untiefengebiet
+  short: Westlich der Hafenzufahrt gelegene Bänke.
+  sections: [sec-02-01-ueberblick]
+- id: pl-masabb-dumyat
+  name: Masabb Dumyat
+  aliases: [Damietta-Mündung]
+  kind: Flussmündung
+  short: Mündung des östlichen Nilarms mit wandernder Barre.
+  sections: [sec-02-01-ueberblick, sec-02-02-die-veraenderliche-flussmuendung]
+- id: pl-ras-al-barr
+  name: Ras al Barr
+  kind: Küstenort
+  short: Einer der beiden im Abschnitt genannten Begrenzungspunkte der Damietta-Mündung.
+  sections: [sec-02-02-die-veraenderliche-flussmuendung]
+- id: pl-kawa-burun
+  name: Kawa Burun
+  kind: Küstenpunkt
+  short: Einer der beiden im Abschnitt genannten Begrenzungspunkte der Damietta-Mündung.
+  sections: [sec-02-02-die-veraenderliche-flussmuendung]
+- id: pl-port-said
+  name: Port Said
+  kind: Hafenstadt
+  short: Stadt am Nordende des Suezkanals westlich der Wasserstraße.
+  sections: [sec-03-01-ueberblick, sec-03-02-diba-bucht-und-yachttransit]
+- id: pl-port-fouad
+  name: Port Fouad
+  kind: Hafenstadt
+  short: Östlich der Wasserstraße gegenüber Port Said gelegen.
+  sections: [sec-03-01-ueberblick]
+- id: pl-suezkanal
+  name: Suezkanal
+  kind: Kanal
+  short: Hauptwasserweg mit nördlichem Eingang bei Port Said.
+  sections: [sec-03-01-ueberblick, sec-03-02-diba-bucht-und-yachttransit]
+- id: pl-diba-bucht
+  name: Diba-Bucht
+  kind: Bucht
+  short: Vor der Bucht liegen Anker- und Fischereiverbotsflächen.
+  sections: [sec-03-02-diba-bucht-und-yachttransit]
+- id: pl-manzala-see
+  name: Manzala-See
+  kind: See
+  short: Zwischen Damietta und Port Said nur durch einen niedrigen Sandstreifen vom Meer getrennt.
+  sections: [sec-03-02-diba-bucht-und-yachttransit]
+- id: pl-marina-port-said
+  name: Marina Port Said
+  kind: Marina
+  short: Marina am nördlichen Ende des Suezkanals für geregelten Yachtverkehr.
+  sections: [sec-03-02-diba-bucht-und-yachttransit]
