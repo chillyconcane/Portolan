@@ -20,7 +20,7 @@ Bänke in der Straße von Sizilien nach der Originalquelle und den genannten Erg
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 345–347, 368; PDF-Seiten 351–353, 374.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 345–347, 368; PDF-Seiten 351–353, 374. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe. Quellenabgleich 05.12.2026: Die Tiefenangaben zu Skerki Bank, Adventure Bank und Graham Shoal wurden mit NGA Pub. 131, Abschn. 14.1 und 14.36–14.37, S. 345 und 368/PDF-S. 351 und 374 abgeglichen; kein eindeutiger Textkorrekturbedarf.
 
 ## Manuskript
 
