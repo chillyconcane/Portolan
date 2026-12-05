@@ -23,6 +23,8 @@ Krk-Stadt, Punat und die Bucht von Puntarska draga, Baška, Bora-Lage an der Ost
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Keine eindeutige Quellzuordnung in Pub. 131/132 gefunden; Abschnitt ist allgemein oder stützt sich auf andere Quellen. Keine Freigabe.
+
 ## Manuskript
 
 Die Durchfahrt zwischen der Südspitze von Krk und Prvić ist in 3.9 beschrieben.

@@ -23,6 +23,8 @@ Opatija-Riviera, Rijeka als Handelshafen, Marinas, Ölterminal Omišalj und Indu
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.40, S. 189; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.26, S. 185. Zahlen, Wind- und Funkangaben: 1 von 5 in der Quelle bestätigt; nicht gefunden: 40 m, 2 kn; nur in anderem Quellabschnitt: 4 m; 1 ohne klaren Ortsbezug. Keine Freigabe.
+
 ## Manuskript
 
 - ACI Marina Opatija in Ičići, etwa 2 sm südlich von Opatija: rund 280 bis 300 Plätze bis 40 m, UKW 17, ganzjährig. Die Učka schützt sie gegen die Bora; im Hafen gilt 2 kn.

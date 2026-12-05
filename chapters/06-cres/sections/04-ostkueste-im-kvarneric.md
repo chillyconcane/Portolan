@@ -23,6 +23,8 @@ Hafen Cres, Ankerbuchten der West- und Ostküste, Osor und die Drehbrücke nach 
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.40, S. 189; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.30, S. 187; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.26, S. 185. Zahlen, Wind- und Funkangaben: 4 von 6 in der Quelle bestätigt; nicht gefunden: 2 bis 3 m, 2,5 m. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 - **Otočić Trstenik** (44°40'N, 14°35'E), von einer Bank gesäumt, liegt 2,5 sm NO der Südostspitze von Cres und trägt auf dem Gipfel ein Leuchtfeuer auf einem auffälligen 12 m hohen Turm.

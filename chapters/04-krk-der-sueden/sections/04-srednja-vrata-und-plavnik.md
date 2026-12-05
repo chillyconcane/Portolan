@@ -23,6 +23,8 @@ Krk-Stadt, Punat und die Bucht von Puntarska draga, Baška, Bora-Lage an der Ost
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.30, S. 187. Zahlen, Wind- und Funkangaben: 8 von 8 in der Quelle bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 Die Srednja vrata (45°00'N, 14°29'E) führen zwischen dem Nordostteil von Cres und der Westseite von Krk und verbinden den Kvarnerić mit dem Riječki zaljev. Die Insel Plavnik (44°58'N, 14°32'E) teilt sie im Süden in zwei Durchfahrten. Plavnik ist 194 m hoch, mit Steilufern, teils bewaldet; von ihrer Südspitze reicht eine Bank mit kleinen Inselchen etwa 1,5 sm nach SO.

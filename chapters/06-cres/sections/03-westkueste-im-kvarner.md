@@ -23,6 +23,8 @@ Hafen Cres, Ankerbuchten der West- und Ostküste, Osor und die Drehbrücke nach 
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.37, S. 11. Zahlen, Wind- und Funkangaben: 6 von 8 in der Quelle bestätigt; nur in anderem Quellabschnitt: 65 m, 8 m. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 - **Rt Pernat** (44°57'N, 14°19'E) ist ein auffälliges, steiles Kap an der Westküste. Der Brdo Helm, 482 m, erhebt sich 5,5 sm SSO und ist gut zu sehen.

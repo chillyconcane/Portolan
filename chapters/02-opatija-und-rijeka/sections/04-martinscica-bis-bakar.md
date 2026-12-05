@@ -23,6 +23,8 @@ Opatija-Riviera, Rijeka als Handelshafen, Marinas, Ölterminal Omišalj und Indu
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.41, S. 11; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.40, S. 189. Zahlen, Wind- und Funkangaben: 3 von 4 in der Quelle bestätigt; nicht gefunden: 24 bis 29 m. Keine Freigabe.
+
 ## Manuskript
 
 - **Martinšćica** (45°19'N, 14°29'E), 1,5 sm SO von Rijeka, ist eine Werft in einer natürlichen Bucht.
