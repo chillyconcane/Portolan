@@ -29,7 +29,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Die Punta del Tagliamento (45°38'N, 13°06'E), 5 sm östlich von Baseleghe, ist eine flache Landspitze an der Südseite der durch Untiefen versperrten Tagliamento-Mündung. Ein Leuchtfeuer steht auf einem auffälligen weißen runden Turm auf einem zweistöckigen Wohnhaus, 21 m hoch. 2 sm nördlich sind ein großer Tank und mehrere Gebäude von See aus auffällig; 2 sm NNE liegt ein kleiner Steg mit 2,5 m am Kopf vor einem Badeort. [@src-nga-pub131-2025, Abschn. 19.12, S. 463–465]
 
-![Leuchtfeuer Punta del Tagliamento, schematische Zeichnung](images/05-lignano/zeichnung-punta-del-tagliamento-light.png)
+![Leuchtfeuer Punta del Tagliamento, schematische Zeichnung](images/sec-05-05-lignano/zeichnung-punta-del-tagliamento-light.png)
 
 *Abb. 5.5: Leuchtfeuer Punta del Tagliamento (21 m), schematische Zeichnung nach der Beschreibung der NGA Pub. 131, nicht maßstäblich.*
 
