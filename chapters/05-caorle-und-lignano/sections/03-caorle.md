@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Porto Santa Margherita di Caorle (45°35'N, 12°52'E) an der Mündung der Livenza ist nur für kleine Boote unter 2 m Tiefgang zugänglich, zwischen zwei Molen. Die auffällige kleine Stadt Caorle, 1 sm NO der Mündung, ist durch eine Steinmauer geschützt, mit auffälligem Campanile; eine Kirche auf einer Landspitze dicht NO trägt einen weiteren Campanile und ein Leuchtfeuer. Eine Unterwassermole reicht 0,3 sm nach SO von einem Punkt 0,2 sm nördlich des Leuchtfeuers; ihr Ende bezeichnet eine rote Fasstonne. Zwischen Piave und Caorle ankert man überall etwa 2 sm vor der Küste auf 12 m, Schlick und Sand.
+Porto Santa Margherita di Caorle (45°35'N, 12°52'E) an der Mündung der Livenza ist nur für kleine Boote unter 2 m Tiefgang zugänglich, zwischen zwei Molen. Die auffällige kleine Stadt Caorle, 1 sm NO der Mündung, ist durch eine Steinmauer geschützt, mit auffälligem Campanile; eine Kirche auf einer Landspitze dicht NO trägt einen weiteren Campanile und ein Leuchtfeuer. Eine Unterwassermole reicht 0,3 sm nach SO von einem Punkt 0,2 sm nördlich des Leuchtfeuers; ihr Ende bezeichnet eine rote Fasstonne. Zwischen Piave und Caorle ankert man überall etwa 2 sm vor der Küste auf 12 m, Schlick und Sand. [@src-nga-pub131-2025, Abschn. 19.12, S. 463–465]
 
 Um ein historisches Wrack sind im Umkreis von 0,2 sm Ankern, Anhalten, Fischen und Tauchen verboten; entlang der Küste liegen mehrere gestrandete Wracks.
 

@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die Laguna Veneta (45°20'N, 12°20'E) ist die größte Lagune dieser Küste. Im Süden begrenzt sie die Brenta, 5,5 sm nördlich von Porto Caleri, im Norden der Sile (45°29'N, 12°35'E). Ein langer, schmaler Landstreifen trennt sie vom Meer; er bildet einen natürlichen Seedeich, verstärkt durch künstliche Mauern, die Murazzi. Bei Venedig heißt er Litorale di Lido. Venedig liegt auf einem kleinen Archipel aus 122 Inselchen im Nordwestteil der Lagune.
+Die Laguna Veneta (45°20'N, 12°20'E) ist die größte Lagune dieser Küste. Im Süden begrenzt sie die Brenta, 5,5 sm nördlich von Porto Caleri, im Norden der Sile (45°29'N, 12°35'E). Ein langer, schmaler Landstreifen trennt sie vom Meer; er bildet einen natürlichen Seedeich, verstärkt durch künstliche Mauern, die Murazzi. Bei Venedig heißt er Litorale di Lido. Venedig liegt auf einem kleinen Archipel aus 122 Inselchen im Nordwestteil der Lagune. [@src-nga-pub131-2025, Abschn. 19.7, S. 454–455]
 
 Drei Hauptzugänge führen in die Lagune:
 

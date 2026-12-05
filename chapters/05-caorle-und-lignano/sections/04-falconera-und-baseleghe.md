@@ -25,5 +25,5 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-- **Porto di Falconera**, 1,3 sm ONO von Caorle, besteht aus dem Unterlauf des Lemene und dem Canale Nicessolo und führt in die Laguna di Caorle; Sandbänke versperren ihn, nur kleine Fahrzeuge.
+- **Porto di Falconera**, 1,3 sm ONO von Caorle, besteht aus dem Unterlauf des Lemene und dem Canale Nicessolo und führt in die Laguna di Caorle; Sandbänke versperren ihn, nur kleine Fahrzeuge. [@src-nga-pub131-2025, Abschn. 19.12, S. 463–465]
 - **Porto di Baseleghe**, 3 sm östlich, an der Mündung des Canale dei Lovi, ist fast ganz von Untiefen versperrt und nur für ortskundige kleine Fahrzeuge. An der Westseite steht ein auffälliges rotes Fachwerkhaus. Bis Punta del Tagliamento ist die Küste flach und bewaldet.

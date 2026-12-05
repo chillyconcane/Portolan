@@ -25,4 +25,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Zwischen dem Sile und der Punta del Tagliamento liegen hinter der Küste zwei Lagunen, die Laguna Veneta und die Laguna di Caorle; Binnenwasserstraßen verbinden sie mit Venedig und anderen Häfen. Von Punta della Maestra bis Punta del Tagliamento bildet die Küste eine große Bucht mit flachem, sandigem, von Sümpfen unterbrochenem Ufer.
+Zwischen dem Sile und der Punta del Tagliamento liegen hinter der Küste zwei Lagunen, die Laguna Veneta und die Laguna di Caorle; Binnenwasserstraßen verbinden sie mit Venedig und anderen Häfen. Von Punta della Maestra bis Punta del Tagliamento bildet die Küste eine große Bucht mit flachem, sandigem, von Sümpfen unterbrochenem Ufer. [@src-nga-pub131-2025, Abschn. 19.11, S. 463; @src-nga-pub131-2025, Abschn. 19.7, S. 454–455; @src-nga-pub131-2025, Abschn. 19.12, S. 463–465]

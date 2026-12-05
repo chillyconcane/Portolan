@@ -29,7 +29,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 - **LNG-Terminal:** etwa 9 sm vor der Küste bei 45°05,3'N, 12°35,1'E, eine feste Plattform mit Racon und vier weißen Lichtern. Um sie liegt ein zu meidendes Gebiet mit 1,5 sm Radius und Ankerverbot; Fahrzeuge ab 200 BRZ brauchen eine Erlaubnis, innen liegt eine Sicherheitszone von 2.000 m.
 - Etwa 5 sm NO der Mündung des Po di Levante liegt ein Sperrgebiet mit befeuerter Tonne; eine Leitung mit befeuerter Bake am Ende führt 1 sm nach NO.
 - **Porto Caleri** (45°12'N, 12°20'E), 1,5 sm NW von Porto Levante, über eine kleine Lagunenöffnung zu erreichen, ist an einem auffälligen Wäldchen zu erkennen; 2,5 sm nördlich ein auffälliger Tank.
-- **Adige und Brenta:** Porto Fossone an der Mündung der Etsch, 4,2 sm nördlich von Porto Caleri, und Porto di Brondolo an der Mündung der Brenta, 1,3 sm weiter, sind nur für kleine Fahrzeuge; flache Untiefen versperren die Mündungen. Bis Chioggia folgen Dünen aus feinem Sand.
+- **Adige und Brenta:** Porto Fossone an der Mündung der Etsch, 4,2 sm nördlich von Porto Caleri, und Porto di Brondolo an der Mündung der Brenta, 1,3 sm weiter, sind nur für kleine Fahrzeuge; flache Untiefen versperren die Mündungen. Bis Chioggia folgen Dünen aus feinem Sand. [@src-nga-pub131-2025, Abschn. 19.6, S. 454]
 
 Bei 45°09,4'N, 12°34,5'E liegt ein Wrack.
 
