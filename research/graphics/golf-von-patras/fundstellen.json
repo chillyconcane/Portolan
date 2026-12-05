@@ -1,0 +1,30 @@
+[
+  {
+    "file": "research/graphics/golf-von-patras/foto_akra-oxia-light_sec-01-01-ueberblick_pub132-pdf-p129.jpg",
+    "kind": "FOTO",
+    "caption_original": "Akra Oxia Light",
+    "source": "NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024)",
+    "pdf_page": 129,
+    "printed_page": 126,
+    "book": "buch/revier-ionisches-meer-golf-von-patras",
+    "section_id": "sec-01-01-ueberblick",
+    "sha256": "13e4373695883d5c3be5eb4604cddec73dd52b546457a32b55c897fb3ae31101",
+    "check": "byte-gleich mit dem Bildobjekt der PDF (xref 525)",
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+  },
+  {
+    "file": "research/graphics/golf-von-patras/SKIZZE-akra-antirrio-light-sec-03-02-verkehrsregelung-und-faehren-pub132-pdf129.png",
+    "kind": "SKIZZE",
+    "caption_original": "Akra Antirrio Light",
+    "source": "NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024)",
+    "pdf_page": 129,
+    "printed_page": 126,
+    "book": "buch/revier-ionisches-meer-golf-von-patras",
+    "section_id": "sec-03-02-verkehrsregelung-und-faehren",
+    "sha256": "e1997cff9620cd00f3e9c25ed9266676e41d5012ee7d2bbd56109b97df8fbda9",
+    "check": "byte-gleich mit dem Bildobjekt der PDF (xref 526)",
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+  }
+]
