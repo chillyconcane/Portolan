@@ -23,7 +23,7 @@ Lagune von Grado, Zufahrten, Isonzo-Mündung, Hafen und Marinas von Monfalcone, 
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.3, S. 465–466. Zahlen, Wind- und Funkangaben: 2 von 2 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.3, S. 465–516. Zahlen, Wind- und Funkangaben: 2 von 2 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
 
 ## Manuskript
 
