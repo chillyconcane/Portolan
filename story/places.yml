@@ -1,0 +1,129 @@
+places:
+- id: pl-golfo-di-cagliari
+  name: Golfo di Cagliari
+  aliases: []
+  kind: Golf
+  short: Golf zwischen Capo Carbonara und Capo di Pula.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-capo-carbonara
+  name: Capo Carbonara
+  aliases: []
+  kind: Kap
+  short: Östlicher Eingangspunkt des Golfo di Cagliari.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-capo-di-pula
+  name: Capo di Pula
+  aliases: []
+  kind: Kap
+  short: Westlicher Eingangspunkt des Golfo di Cagliari.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+- id: pl-capo-santelia
+  name: Capo Sant’Elia
+  aliases: []
+  kind: Kap
+  short: Kap an der Küste vor Cagliari.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-cagliari
+  name: Cagliari
+  aliases: []
+  kind: Hafenstadt
+  short: Stadt und Hafen am inneren Ende des Golfo di Cagliari.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-porto-canale
+  name: Porto Canale
+  aliases: []
+  kind: Hafenbereich
+  short: Vom historischen Hafen Cagliaris getrennter Hafenbereich.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-sarroch
+  name: Sarroch
+  aliases: []
+  kind: Küstenort
+  short: Ort nahe dem gleichnamigen Ölterminal.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+- id: pl-sarroch-oil-terminal-porto-foxi
+  name: Sarroch Oil Terminal (Porto Foxi)
+  aliases: []
+  kind: Ölterminal
+  short: Industrieanlage mit Piers und zugewiesenen Reeden.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-punta-zavorra
+  name: Punta Zavorra
+  aliases: []
+  kind: Kap
+  short: Küstenpunkt südlich des Ölterminals.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-capo-spartivento
+  name: Capo Spartivento
+  aliases: []
+  kind: Kap
+  short: Steiles felsiges Kap südwestlich von Capo di Pula.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-porto-di-malfatano
+  name: Porto di Malfatano
+  aliases: []
+  kind: Bucht
+  short: Bucht westlich von Capo Spartivento mit äußerem Ankerplatz.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-golfo-di-teulada
+  name: Golfo di Teulada
+  aliases: []
+  kind: Golf
+  short: Golf zwischen Capo Malfatano und Capo Teulada.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-capo-malfatano
+  name: Capo Malfatano
+  aliases: []
+  kind: Kap
+  short: Östlicher Eingangspunkt des Golfo di Teulada.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-capo-teulada
+  name: Capo Teulada
+  aliases: []
+  kind: Kap
+  short: Westlicher Eingangspunkt des Golfo di Teulada.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-porto-di-teulada
+  name: Porto di Teulada
+  aliases: []
+  kind: Bucht
+  short: Innere Bucht am Kopf des Golfo di Teulada.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-torre-budello
+  name: Torre Budello
+  aliases: []
+  kind: Turm
+  short: Turm an der Westseite von Porto di Teulada.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-cala-brigantina
+  name: Cala Brigantina
+  aliases: []
+  kind: Bucht
+  short: Nach Südost offene Bucht am Capo Teulada.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-porto-scudo
+  name: Porto Scudo
+  aliases: []
+  kind: Bucht
+  short: Nach Südost offene Bucht neben Cala Brigantina.
+  sections:
+  - sec-03-01-ueberblick
