@@ -1,4 +1,12 @@
 format: 1
-plugins: {}
+plugins:
+  erinnerung:
+    version: 0.2.0
+    tag: erinnerung-v0.2.0
+    commit: 5089fb08f9a5a5b89ef905ad444fc454ce01bb5e
+    sha256: 8eed5707a42863809424399e23d2cd4a06facaeecaea3339fdfbdd03e3eff521
 auto_enabled:
 - erinnerung
+repository: ploeffler/ghostwriter-plugins
+channel: release
+updated_at: '2026-12-05T04:44:41Z'
