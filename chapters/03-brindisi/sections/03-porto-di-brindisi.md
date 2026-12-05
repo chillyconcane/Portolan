@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der große Industrie- und Handelshafen Brindisi (40°39'N, 17°59'E) liegt zwischen Capo Bianco, 1,2 sm WNW von Capo Cavallo, und Punta Riso, 1,5 sm NW. Er hat drei Teile: den Außenhafen Porto Esterno mit Öl- und Petrochemieterminals, den Mittelhafen Porto Medio mit den Umschlaganlagen und den Innenhafen Porto Interno hinter dem Canale Pigonati, mit Fährterminal und großen Marineanlagen.
+Der große Industrie- und Handelshafen Brindisi (40°39'N, 17°59'E) liegt zwischen Capo Bianco, 1,2 sm WNW von Capo Cavallo, und Punta Riso, 1,5 sm NW. Er hat drei Teile: den Außenhafen Porto Esterno mit Öl- und Petrochemieterminals, den Mittelhafen Porto Medio mit den Umschlaganlagen und den Innenhafen Porto Interno hinter dem Canale Pigonati, mit Fährterminal und großen Marineanlagen. [@src-nga-pub131-2025, Abschn. 17.8, S. 422–426]
 
 - **Landmarken:** Die Isole Pedagne, eine Kette flacher Inselchen an der Ostseite; Isolotto Traversa, die westliche, bildet das Südeinfahrtskap des Außenhafens und trägt das Leuchtfeuer Le Pedagne. Die Isola Sant'Andrea im Nordwesten mit Funkturm; dicht südlich das Forte a Mare mit Signalstation. Der Wellenbrecher Diga di Punta Riso bildet die Nordseite des Außenhafens. Dicht westlich des Canale Pigonati steht ein auffälliges Seefahrerdenkmal in Form eines Ruders mit dem Leuchtfeuer Brindisi; dazu Kathedrale und Burg.
 - **Ansteuerung:** Das Land ist flach und schwer zu erkennen, besonders bei Südwind mit Dunst. Der Grund hilft bei der Ortsbestimmung: Seegras vor Capo Cavallo, fester Schlick vor Capo Gallo, dazwischen Fels, Sand oder Kies.
