@@ -23,6 +23,8 @@ Ansteuerung, Hafenbecken, Marinas, Santo Spirito.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 17.12, S. 427–431; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 16.6, S. 405–406. Zahlen, Wind- und Funkangaben: 5 von 5 in der Quelle bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 Drei Ankergebiete liegen vor dem Hafen: A etwa 0,6 sm NO der Haupteinfahrt auf 22 bis 26 m, B dicht OSO davon, C etwa 1,5 sm NW der Einfahrt. Der Grund ist meist Fels mit dünner Schlick- und Sandschicht, Anker verhaken sich oft.

@@ -23,6 +23,8 @@ Torre Specchiolla, Monopoli, Polignano, Mola di Bari.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 17.9, S. 426. Zahlen, Wind- und Funkangaben: 7 von 11 in der Quelle bestätigt; nicht gefunden: 275 m, 4,5 bis 8,5 m, 2 bis 3 kn; 1 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Der kleine Hafen Monopoli (40°57'N, 17°18'E), 35 sm NW von Brindisi, ist durch zwei Molen geschützt und hat 275 m Kai mit 4,5 bis 8,5 m.

@@ -23,6 +23,8 @@ Golfo di Manfredonia, Hafen Manfredonia, Punta Grugno.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 17.18, S. 433. Zahlen, Wind- und Funkangaben: 4 von 4 in der Quelle bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 Der Golfo di Manfredonia (41°30'N, 16°10'E) öffnet sich zwischen Barletta und der Testa del Gargano, 30 sm nördlich. Die Südwestküste ist bis 3 sm vor Manfredonia flach und sumpfig, mit Seen und Salzwiesen im Hinterland. Ab Manfredonia wird die Nordostküste hoch und steil, hinter ihr das Bergland des Gargano. Im Golf sind viele Fischerboote unterwegs.

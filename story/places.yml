@@ -1,0 +1,213 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen;
+# Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm). Keine Positionen für Inseln, Kanäle, Buchten und Regionen.
+places:
+- id: pl-capo-santa-maria-di-leuca
+  name: Capo Santa Maria di Leuca
+  kind: Kap
+  sections:
+  - sec-01-02-capo-santa-maria-di-leuca
+  - sec-01-03-kueste-bis-castro
+  position:
+    lat: 39.8
+    lon: 18.36667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 17.2, S. 420, PDF-S. 425: 39°48''N, 18°22''E; Quellenabgleich 05.12.2026'
+- id: pl-porto-di-castro
+  name: Porto di Castro
+  kind: Hafen
+  sections:
+  - sec-01-03-kueste-bis-castro
+  position:
+    lat: 40.0
+    lon: 18.43333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 17.3, S. 420, PDF-S. 425: 40°00''N, 18°26''E; Quellenabgleich 05.12.2026'
+- id: pl-baia-di-alimini
+  name: Baia di Alimini
+  kind: Bucht
+  sections:
+  - sec-02-03-baia-di-alimini-bis-punta-san-cataldo
+- id: pl-punta-san-cataldo
+  name: Punta San Cataldo
+  kind: Kap
+  sections:
+  - sec-02-03-baia-di-alimini-bis-punta-san-cataldo
+  - sec-03-01-kueste-vor-brindisi
+  - sec-05-02-ansteuerung
+  position:
+    lat: 40.38333
+    lon: 18.3
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 17.5, S. 421, PDF-S. 426: 40°23''N, 18°18''E; Quellenabgleich 05.12.2026'
+- id: pl-torre-specchiolla
+  name: Torre Specchiolla
+  kind: Turm
+  sections:
+  - sec-03-01-kueste-vor-brindisi
+  position:
+    lat: 40.5
+    lon: 18.11667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 17.6, S. 421, PDF-S. 426: 40°30''N, 18°07''E; Quellenabgleich 05.12.2026'
+- id: pl-polignano-a-mare
+  name: Polignano a Mare
+  kind: Ort
+  sections:
+  - sec-04-03-polignano-a-mare
+  position:
+    lat: 41.0
+    lon: 17.21667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 17.10, S. 426, PDF-S. 431: 41°00''N, 17°13''E; Quellenabgleich 05.12.2026'
+- id: pl-mola-di-bari
+  name: Mola di Bari
+  kind: Ort
+  sections:
+  - sec-04-03-polignano-a-mare
+  - sec-04-04-mola-di-bari
+  - sec-05-01-ueberblick
+  position:
+    lat: 41.05
+    lon: 17.1
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 17.11, S. 426, PDF-S. 431: 41°03''N, 17°06''E; Quellenabgleich 05.12.2026'
+- id: pl-santo-spirito
+  name: Santo Spirito
+  kind: Ort
+  sections:
+  - sec-06-01-santo-spirito-und-giovinazzo
+  position:
+    lat: 41.16667
+    lon: 16.75
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 17.13, S. 431, PDF-S. 436: 41°10''N, 16°45''E; Quellenabgleich 05.12.2026'
+- id: pl-molfetta
+  name: Molfetta
+  kind: Ort
+  sections:
+  - sec-06-02-molfetta
+  - sec-06-03-bisceglie
+  - sec-06-05-barletta
+  position:
+    lat: 41.2
+    lon: 16.6
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 17.14, S. 431, PDF-S. 436: 41°12''N, 16°36''E; Quellenabgleich 05.12.2026'
+- id: pl-torre-calderino
+  name: Torre Calderino
+  kind: Turm
+  sections:
+  - sec-06-03-bisceglie
+  position:
+    lat: 41.23333
+    lon: 16.55
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 17.15, S. 431, PDF-S. 436: 41°14''N, 16°33''E; Quellenabgleich 05.12.2026'
+- id: pl-bisceglie
+  name: Bisceglie
+  kind: Ort
+  sections:
+  - sec-06-03-bisceglie
+  position:
+    lat: 41.25
+    lon: 16.51667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 17.15, S. 431, PDF-S. 436: 41°15''N, 16°31''E; Quellenabgleich 05.12.2026'
+- id: pl-porto-di-trani
+  name: Porto di Trani
+  kind: Hafen
+  sections:
+  - sec-06-04-trani
+  position:
+    lat: 41.28333
+    lon: 16.41667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 17.16, S. 432, PDF-S. 437: 41°17''N, 16°25''E; Quellenabgleich 05.12.2026'
+- id: pl-castel-del-monte
+  name: Castel del Monte
+  kind: Ort
+  sections:
+  - sec-06-04-trani
+  position:
+    lat: 41.08333
+    lon: 16.26667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 17.16, S. 432, PDF-S. 437: 41°05''N, 16°16''E; Quellenabgleich 05.12.2026'
+- id: pl-golfo-di-manfredonia
+  name: Golfo di Manfredonia
+  kind: Golf
+  sections:
+  - sec-07-01-golfo-di-manfredonia
+- id: pl-margherita-di-savoia
+  name: Margherita di Savoia
+  kind: Ort
+  sections:
+  - sec-07-02-margherita-di-savoia-bis-zapponeta
+  position:
+    lat: 41.38333
+    lon: 16.13333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 17.19, S. 433, PDF-S. 438: 41°23''N, 16°08''E; Quellenabgleich 05.12.2026'
+- id: pl-punta-grugno
+  name: Punta Grugno
+  kind: Kap
+  sections:
+  - sec-07-04-manfredonia-bis-testa-del-gargano
+  position:
+    lat: 41.7
+    lon: 16.06667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 17.21, S. 434, PDF-S. 439: 41°42''N, 16°04''E; Quellenabgleich 05.12.2026'
+- id: pl-torre-proposti
+  name: Torre Proposti
+  kind: Turm
+  sections:
+  - sec-07-04-manfredonia-bis-testa-del-gargano
+  position:
+    lat: 41.78333
+    lon: 16.2
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 17.21, S. 434, PDF-S. 439: 41°47''N, 16°12''E; Quellenabgleich 05.12.2026'
+- id: pl-testa-del-gargano
+  name: Testa del Gargano
+  kind: Kap
+  sections:
+  - sec-07-01-golfo-di-manfredonia
+  - sec-07-04-manfredonia-bis-testa-del-gargano
+  position:
+    lat: 41.83333
+    lon: 16.2
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 17.21, S. 434, PDF-S. 439: 41°50''N, 16°12''E; Quellenabgleich 05.12.2026'

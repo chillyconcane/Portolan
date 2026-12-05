@@ -23,6 +23,8 @@ Golfo di Manfredonia, Hafen Manfredonia, Punta Grugno.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 17.21, S. 434–436. Zahlen, Wind- und Funkangaben: 5 von 5 in der Quelle bestätigt. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 - **Punta Grugno** (41°42'N, 16°04'E), 7,5 sm NO von Manfredonia, fällt steil ab. 1 sm NNE liegt Mattinata mit einem kleinen Fischer- und Sportboothafen.

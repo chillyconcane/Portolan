@@ -23,6 +23,8 @@ Ansteuerung, Hafenbecken, Marinas, Santo Spirito.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Keine eindeutige Quellzuordnung in Pub. 131/132 gefunden; Abschnitt ist allgemein oder stützt sich auf andere Quellen. Zahlen, Wind- und Funkangaben: 4 von 7 in der Quelle bestätigt; 3 ohne klaren Ortsbezug. Keine Freigabe.
+
 ## Manuskript
 
 - In den Zufahrten liegt ein nicht von der IMO angenommenes Verkehrstrennungsgebiet; es gilt Regel 10 der Kollisionsverhütungsregeln.

@@ -23,6 +23,8 @@ Ansteuerung, Außen- und Innenhafen, Marina, Fährverkehr.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 17.8, S. 422–426. Zahlen, Wind- und Funkangaben: 7 von 10 in der Quelle bestätigt; nicht gefunden: S (Windrichtung); nur in anderem Quellabschnitt: 6-sm; 1 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Der große Industrie- und Handelshafen Brindisi (40°39'N, 17°59'E) liegt zwischen Capo Bianco, 1,2 sm WNW von Capo Cavallo, und Punta Riso, 1,5 sm NW. Er hat drei Teile: den Außenhafen Porto Esterno mit Öl- und Petrochemieterminals, den Mittelhafen Porto Medio mit den Umschlaganlagen und den Innenhafen Porto Interno hinter dem Canale Pigonati, mit Fährterminal und großen Marineanlagen.

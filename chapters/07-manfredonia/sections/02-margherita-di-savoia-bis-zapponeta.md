@@ -23,6 +23,8 @@ Golfo di Manfredonia, Hafen Manfredonia, Punta Grugno.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 17.19, S. 433. Zahlen, Wind- und Funkangaben: 8 von 11 in der Quelle bestätigt; nur in anderem Quellabschnitt: 7 sm, 2 sm; 1 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Margherita di Savoia (41°23'N, 16°08'E) erscheint als Reihe heller Gebäude aus dem Meer. Zwei kurze Molen schützen die Einfahrt in einen Kanal für kleine Fahrzeuge, über den drei auffällige Stahlbrücken führen. Bei gutem Wetter ankert man etwa 1 sm vor der Kanaleinfahrt auf 11 bis 13 m, Schlick. 2,5 sm NO liegt eine Fischzucht, etwa 3 sm NO der Kanaleinfahrt ein gefährliches Wrack. Die Hafenbehörde hört nach der Vorlage UKW-Kanal 16 ab (Stand 2011).
