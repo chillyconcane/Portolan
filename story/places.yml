@@ -1,0 +1,166 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen;
+# Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm). Keine Positionen für Inseln, Kanäle, Buchten und Regionen.
+places:
+- id: pl-rt-ploca
+  name: Rt Ploča
+  kind: Kap
+  sections:
+  - sec-01-01-rt-ploca-bis-stari-trogir
+  position:
+    lat: 43.5
+    lon: 15.96667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.34, S. 174, PDF-S. 172: 43°30''N, 15°58''E; Quellenabgleich 05.12.2026'
+- id: pl-rt-movar
+  name: Rt Movar
+  kind: Kap
+  sections:
+  - sec-01-01-rt-ploca-bis-stari-trogir
+  position:
+    lat: 43.5
+    lon: 15.95
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.34, S. 174, PDF-S. 172: 43°30''N, 15°57''E; Quellenabgleich 05.12.2026'
+- id: pl-otocic-murvica
+  name: Otočić Murvica
+  kind: Inselchen
+  sections:
+  - sec-01-02-drvenik-und-drvenicki-kanal
+  position:
+    lat: 43.46667
+    lon: 16.06667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.28, S. 171, PDF-S. 169: 43°28''N, 16°04''E; Quellenabgleich 05.12.2026'
+- id: pl-plic-macina
+  name: Plić Mačina
+  kind: Ort
+  sections:
+  - sec-02-01-splitski-kanal-und-plic-macina
+  position:
+    lat: 43.45
+    lon: 16.23333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.30, S. 171, PDF-S. 169: 43°27''N, 16°14''E; Quellenabgleich 05.12.2026'
+- id: pl-otocic-stipanska
+  name: Otočić Stipanska
+  kind: Inselchen
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.31667
+    lon: 16.4
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.27, S. 171, PDF-S. 169: 43°19''N, 16°24''E; Quellenabgleich 05.12.2026'
+- id: pl-rt-razanj
+  name: Rt Ražanj
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-04-nordkueste-pucisca-supetar-sutivan
+  - sec-04-05-westende-milna
+  position:
+    lat: 43.31667
+    lon: 16.4
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.26, S. 170, PDF-S. 168: 43°19''N, 16°24''E; Quellenabgleich 05.12.2026'
+- id: pl-bracki-kanal
+  name: Brački kanal
+  kind: Kanal
+  sections:
+  - sec-02-01-splitski-kanal-und-plic-macina
+  - sec-02-02-split
+  - sec-04-06-bracki-kanal
+  - sec-05-03-makarska
+- id: pl-rt-podkapec
+  name: Rt Podkapec
+  kind: Kap
+  sections:
+  - sec-05-03-makarska
+  - sec-05-04-makarska-riviera-bis-gradac
+  position:
+    lat: 43.13333
+    lon: 17.28333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.23, S. 170, PDF-S. 168: 43°08''N, 17°17''E; Quellenabgleich 05.12.2026'
+- id: pl-luka-makarska
+  name: Luka Makarska
+  kind: Hafen
+  sections:
+  - sec-05-03-makarska
+  position:
+    lat: 43.3
+    lon: 17.01667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.23, S. 170, PDF-S. 168: 43°18''N, 17°01''E; Quellenabgleich 05.12.2026'
+- id: pl-rt-pelegrin
+  name: Rt Pelegrin
+  kind: Kap
+  sections:
+  - sec-06-01-hvar
+  - sec-06-02-pakleni-otoci
+  - sec-07-01-starigradski-zaljev
+  position:
+    lat: 43.2
+    lon: 16.36667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.21, S. 169, PDF-S. 167: 43°12''N, 16°22''E; Quellenabgleich 05.12.2026'
+- id: pl-pakleni-kanal
+  name: Pakleni kanal
+  kind: Kanal
+  sections:
+  - sec-06-03-pakleni-kanal
+  - sec-06-04-luka-hvar
+- id: pl-otocic-pokonji-dol
+  name: Otočić Pokonji Dol
+  kind: Inselchen
+  sections:
+  - sec-06-03-pakleni-kanal
+  position:
+    lat: 43.15
+    lon: 16.45
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.21, S. 169, PDF-S. 167: 43°09''N, 16°27''E; Quellenabgleich 05.12.2026'
+- id: pl-hvarski-kanal
+  name: Hvarski kanal
+  kind: Kanal
+  sections:
+  - sec-05-03-makarska
+  - sec-07-02-hvarski-kanal
+- id: pl-rt-sucuraj
+  name: Rt Sućuraj
+  kind: Kap
+  sections:
+  - sec-07-03-sucuraj
+  position:
+    lat: 43.13333
+    lon: 17.2
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.21, S. 169, PDF-S. 167: 43°08''N, 17°12''E; Quellenabgleich 05.12.2026'
+- id: pl-bisevski-kanal
+  name: Biševski kanal
+  kind: Kanal
+  sections:
+  - sec-09-01-bisevo

@@ -23,6 +23,8 @@ Stomorska, Maslinica, Šoltanski kanal, Splitska vrata.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.27, S. 171; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.26, S. 170–171. Zahlen, Wind- und Funkangaben: 7 von 8 in der Quelle bestätigt; nur in anderem Quellabschnitt: 3 sm. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Šolta (43°22'N, 16°20'E) liegt mit ihrer Südostspitze Rt Livka 0,8 sm NW von Rt Ražanj, der Südwestspitze von Brač. Auf Rt Livka steht ein Leuchtfeuer auf einem 10 m hohen Turm. Von Süden ist die Insel an einer flachen, bebauten Ebene in ihrer Mitte leicht zu erkennen. Die Südküste fällt steil ab, die Nordküste ist von mehreren Buchten eingeschnitten und stellenweise von Untiefen gesäumt. Höchster Punkt ist die Vela Straža, 235 m, 2,3 sm NW von Rt Livka. In den kleinen Buchten der Nordküste liegen mehrere kleine Häfen für kleine Fahrzeuge und Fähren.

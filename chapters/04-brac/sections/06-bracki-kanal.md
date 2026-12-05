@@ -23,6 +23,8 @@ Milna, Bol, Supetar, Pučišća, Bračka vrata.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.26, S. 170–171; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.1, S. 163; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.23, S. 170. Zahlen, Wind- und Funkangaben: 2 von 5 in der Quelle bestätigt; nicht gefunden: 25 m, 7 m; nur in anderem Quellabschnitt: 20 m. Keine Freigabe.
+
 ## Manuskript
 
 Der Brački kanal (43°22'N, 16°52'E) zwischen dem Festland und Brač ist überwiegend frei und tief, außer im Nordwestteil mit mehreren Stellen unter 10 m. Die Bora erreicht hier vor der Uvala Vrulja ihre größte Stärke (siehe 5.5).

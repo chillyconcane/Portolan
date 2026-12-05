@@ -23,6 +23,8 @@ Luka Hvar, Pakleni otoci mit Marina und Buchten, Bojen, Andrang in der Saison.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.21, S. 169. Zahlen, Wind- und Funkangaben: 1 von 11 in der Quelle bestätigt; nicht gefunden: 200 m, 20 bis 35 m, 10, 16, 2,4 sm, 30 m; nur in anderem Quellabschnitt: 6 m, 5 m, 3 m. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Die Luka Hvar (43°10'N, 16°27'E), der einzige nennenswerte Hafen der Südküste, liegt an der Nordostseite des Pakleni kanal und ist durch mehrere Inselchen geschützt.
