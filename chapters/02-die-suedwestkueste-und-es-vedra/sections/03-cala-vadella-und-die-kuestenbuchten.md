@@ -22,6 +22,8 @@ Cala Vadella und die Küstenbuchten nach der Originalquelle und den genannten Er
 
 NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 4.6–4.14, gedruckte S. 83–87, PDF-S. 92–96. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+Quellenabgleich 05.12.2026 (Skript, nicht-optisch) an NGA Pub. 131, Abschn. 4.7, S. 83: 1 von 1 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011).
+
 ## Manuskript
 
 Cap Llentrisca bildet ein weißes Kliff; Monte Llentrisca steht dahinter. Nördlich Cap Blanch liegt der gerundete Puig Pelat. In Cala Badella, der Schreibweise der NGA für Cala Vadella, nimmt die angegebene Tiefe von 21 m im Eingang zum Scheitel hin stetig ab. Vor der nördlichen Eingangsspitze liegt eine Untiefe. Die Vorlage nennt die Bucht nur für kleine, ortskundige Fahrzeuge. Zwischen dort und Punta Embarcado folgen weitere kleine Buchten; ihre bloße Erwähnung ist keine ausgewiesene Ankermöglichkeit. [@src-nga-pub131-2025, Abschn. 4.7, S. 83]

@@ -6,6 +6,7 @@ places:
   - sec-01-01-ueberblick
   - sec-02-01-ueberblick
   - sec-02-02-es-vedra-und-die-westlichen-inseln
+  - sec-04-02-punta-de-la-creu-bis-moscarter
   - sec-05-02-santa-eularia-und-der-weg-nach-eivissa
 - id: pl-puerto-de-ibiza
   name: Puerto de Ibiza
@@ -21,6 +22,13 @@ places:
   - sec-01-02-dado-malvi-und-die-suedliche-hafenumgebung
   aliases:
   - Botafoch
+  position:
+    lat: 38.9033
+    lon: 1.4533
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights 2011 Nr. 4808 (Puerto de Ibiza / Islote Botafoch, entrance, E. side), Feuerposition; Quellenabgleich 05.12.2026
 - id: pl-punta-marloca
   name: Punta Marloca
   kind: Kap
@@ -31,6 +39,13 @@ places:
   kind: Inselchen
   sections:
   - sec-01-02-dado-malvi-und-die-suedliche-hafenumgebung
+  position:
+    lat: 38.8917
+    lon: 1.4533
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights 2011 Nr. 4844 (ISLA DE IBIZA / Islote Dado Grande), Feuerposition; Quellenabgleich 05.12.2026
 - id: pl-islote-dado-pequeno
   name: Islote Dado Pequeño
   kind: Inselchen
@@ -56,6 +71,13 @@ places:
   kind: Kap
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 38.83333
+    lon: 1.4
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (2025), Abschn. 4.6, S. 83: 38°50''N., 1°24''E; Quellenabgleich 05.12.2026'
 - id: pl-punta-rama
   name: Punta Rama
   kind: Kap
@@ -121,6 +143,13 @@ places:
   kind: Kap
   sections:
   - sec-02-03-cala-vadella-und-die-kuestenbuchten
+  position:
+    lat: 38.85
+    lon: 1.25
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (2025), Abschn. 4.7, S. 83: 38°51''N., 1°15''E; Quellenabgleich 05.12.2026'
 - id: pl-monte-llentrisca
   name: Monte Llentrisca
   kind: Berg
@@ -162,12 +191,26 @@ places:
   kind: Kap
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 38.9717
+    lon: 1.2833
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights 2011 Nr. 4796 (ISLA DE IBIZA / Punta Xinxo), Feuerposition; Quellenabgleich 05.12.2026
 - id: pl-cap-nono
   name: Cap Nonó
   kind: Kap
   sections:
   - sec-03-02-ankern-und-aeussere-bucht
   - sec-04-01-ueberblick
+  position:
+    lat: 39.03333
+    lon: 1.3
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (2025), Abschn. 4.9, S. 83: 39°02''N., 1°18''E; Quellenabgleich 05.12.2026'
 - id: pl-punta-galera
   name: Punta Galera
   kind: Kap
@@ -210,11 +253,25 @@ places:
   - sec-04-02-punta-de-la-creu-bis-moscarter
   aliases:
   - Punta Moscarte
+  position:
+    lat: 39.115
+    lon: 1.5317
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights 2011 Nr. 4804 (ISLA DE IBIZA / Punta Moscarte), Feuerposition; Quellenabgleich 05.12.2026
 - id: pl-punta-del-escullet
   name: Punta del Escullet
   kind: Kap
   sections:
   - sec-05-01-ueberblick
+  position:
+    lat: 39.1
+    lon: 1.6
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (2025), Abschn. 4.10, S. 84: 39°06''N., 1°36''E; Quellenabgleich 05.12.2026'
 - id: pl-islas-hormigas
   name: Islas Hormigas
   kind: Inselgruppe
