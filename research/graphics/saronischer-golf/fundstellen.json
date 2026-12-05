@@ -1,0 +1,44 @@
+[
+  {
+    "file": "research/graphics/saronischer-golf/FOTO-piraievs-piraeus-sec-05-01-ueberblick-pub132-pdf204.jpeg",
+    "kind": "FOTO",
+    "caption_original": "Piraievs (Piraeus)",
+    "source": "NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024)",
+    "pdf_page": 204,
+    "printed_page": 209,
+    "book": "buch/revier-rund-um-athen-saronischer-golf",
+    "section_id": "sec-05-01-ueberblick",
+    "sha256": "9544a3d2a249122cb1507f14cc6b1fd19c3a20e29e172739e450d2c6d41db943",
+    "check": "byte-gleich mit dem Bildobjekt der PDF (xref 812)",
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+  },
+  {
+    "file": "research/graphics/saronischer-golf/FOTO-molos-vasileus-yeoryios-sec-05-01-ueberblick-pub132-pdf206.jpeg",
+    "kind": "FOTO",
+    "caption_original": "Molos Vasileus Yeoryios (ight at head of breakwater) [sic, Textebene der PDF]",
+    "source": "NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024)",
+    "pdf_page": 206,
+    "printed_page": 211,
+    "book": "buch/revier-rund-um-athen-saronischer-golf",
+    "section_id": "sec-05-01-ueberblick",
+    "sha256": "fd3beecaa21d6a13eb09670105df1101b4369607e9c8f866a2aa54fe055281af",
+    "check": "byte-gleich mit dem Bildobjekt der PDF (xref 819)",
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+  },
+  {
+    "file": "research/graphics/saronischer-golf/FOTO-chimney-ne-of-akra-themistokleous-sec-05-01-ueberblick-pub132-pdf207.jpeg",
+    "kind": "FOTO",
+    "caption_original": "Chimney NE of Akra Themistokleous",
+    "source": "NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024)",
+    "pdf_page": 207,
+    "printed_page": 212,
+    "book": "buch/revier-rund-um-athen-saronischer-golf",
+    "section_id": "sec-05-01-ueberblick",
+    "sha256": "cb525d9d639c8de78ea96d199a0faa2c8d57f85dfe1510b5ea00a9df1b1a30ad",
+    "check": "byte-gleich mit dem Bildobjekt der PDF (xref 825)",
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+  }
+]
