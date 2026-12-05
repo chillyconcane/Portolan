@@ -1,0 +1,32 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen und in NGA Pub. 132 (2020)
+# mit eigener Koordinate eingeführt werden; Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm).
+# Keine Positionen für Inseln, Buchten, Golfe, Durchfahrten und Regionen. aliases: Namensform der NGA (BGN-Umschrift).
+places:
+- id: pl-paxos-insel
+  name: Paxos
+  kind: Insel
+  aliases:
+  - Nisos Paxoi
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-mongonisi-longos-und-antipaxos
+- id: pl-antipaxos-insel
+  name: Antipaxos
+  kind: Insel
+  aliases:
+  - Nisos Andipaxoi
+  sections:
+  - sec-01-02-mongonisi-longos-und-antipaxos
+- id: pl-preveza
+  name: Preveza
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-strom-und-hafen
+  position:
+    lat: 38.95
+    lon: 20.75
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 8.17, S. 138, PDF-S. 139: Preveza 38°57''N, 20°45''E; Quellenabgleich 05.12.2026'
