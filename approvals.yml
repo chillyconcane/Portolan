@@ -531,3 +531,19 @@ entries:
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
   note: content_sha256=bb4e738668b1b3a1156414318b592b451186f58642af3deec1c8601c76f74e4b
+- kind: image
+  id: img-02-07-rovinj-lageplan
+  action: granted
+  at: '2026-12-05T04:39:42+00:00'
+  by: ploeffler
+  commit: 6f0b21fea94e3410fd65b35b1f67103c9295183d
+  note: Bildfreigabe durch Peter im Projekt-Chat (05.12.2026, Antwort „3x ja“) für
+    die neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=63a73592d4a8f702d836f1c43e156c0d9adb385f6092387bd3533a2c65477792
+- kind: image
+  id: img-02-07-rovinj-ansicht
+  action: granted
+  at: '2026-12-05T04:39:42+00:00'
+  by: ploeffler
+  commit: 6f0b21fea94e3410fd65b35b1f67103c9295183d
+  note: Bildfreigabe durch Peter im Projekt-Chat (05.12.2026, Antwort „3x ja“) für
+    die neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=d6705046212285e6cfdc3e3a8d3872c948ccaed750ffff41c7012f242a632bf9
