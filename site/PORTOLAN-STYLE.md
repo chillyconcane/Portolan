@@ -24,6 +24,38 @@ Die Akzentfarben der Website sind unabhängig von der warmen Ocker-/Graphitpalet
 
 Vereinfachte, geografisch nachvollziehbare OSM-Küsten mit zurückhaltender Schraffur und Papiergrund. Möglichst Insel- und Gebietsnamen direkt ins Bild aufnehmen, etwa fünf Orte markieren. Großer Titel, kleine ungefähre Maßstabsleiste in Seemeilen mit geometrisch passender Länge, Norden oben. Beim Titelblock den gegenüber dem ersten Balearen-Entwurf verdoppelten oberen Abstand übernehmen. Kein Gradnetz. Navigationsausschluss und OSM-Attribution erhalten. Referenz: `assets/balearen-stilstudie.svg`; Stilstudie ist keine neue Bildfreigabe. Umsetzung für alle 21 Bandbilder: Issue #265.
 
+## Ortsskizzen: Lagepläne und Küstenansichten (Entscheidung 5.12.2026)
+
+Gilt für alle selbst gezeichneten Skizzen in den Abschnitten, insbesondere für die SKIZZE-Aufträge aus #265. Bestätigte Referenz: [Rovinj, von See her](assets/skizzen/rovinj-stilreferenz.png), bearbeitbarer Master [`rovinj-stilreferenz.svg`](assets/skizzen/rovinj-stilreferenz.svg). Die Referenz ist eine Stilvorlage, keine Bildfreigabe für den Adria-Band.
+
+Bewusst anders als die warmen, schraffierten Gebietsskizzen: Die Ortsskizzen sollen wie von Hand gezeichnet wirken, nicht wie eine amtliche Karte.
+
+**Grundlage und Inhalt**
+- Rohgrafiken (zum Beispiel aus NGA Pub. 131/132) zeigen nur, was dargestellt werden soll. Neu zeichnen, nichts übernehmen oder abpausen.
+- Lageplan: Küstenlinie aus OSM, Feuer, Molen und Seezeichen aus OpenSeaMap, mit der List of Lights abgleichen. Bei Widerspruch gilt die List of Lights.
+- Küstenansicht: Seitenlage aus OSM über Peilungen, Höhen nur aus belegten Quellen, sonst schematisch und gestrichelt; Überhöhung angeben.
+- Nichts zeigen, was nicht belegt ist. Keine Tiefenangaben, kein Gradnetz.
+
+**Gestaltung**
+
+| Element | Vorgabe |
+| --- | --- |
+| Papier | `#FBF8F1` |
+| Land | flaches warmes Grau `#CFC9C1`, keine Schraffur |
+| Küstenlinie | Tinte `#2E241B`, kräftig (Referenz 1,5 bei 446 Einheiten Bildbreite), leicht unruhige Handlinie mit feinem grauem Begleitstrich |
+| Wasser | frei, keine Farbflächen oder Uferbänder |
+| Leuchtfeuer | einziger Farbakzent: roter Stern `#A3262F`, Kennung kursiv im selben Rot |
+| Peilungen | fein gepunktet, Sepia `#6E5B47` |
+| Rahmen, Nordpfeil, Maßstab | dünn, handgezeichnet; Maßstab als „etwa N Seemeilen“ |
+
+**Schrift**
+- Kursive Serifenschrift (Georgia oder Charter), Graphit-Sepia.
+- Ortsnamen gut lesbar (Referenz 7,8 bei 446 Einheiten Bildbreite), Hauptort deutlich größer und fett.
+- Namen im Wasser mit schmalem Freisteller in Papierfarbe, auf dem Land ohne. Kein Name auf einer Küstenlinie; Namen nicht überlappen lassen.
+- Unter dem Bild: Titel groß, fett und kursiv; darunter kursiv Inhalt und „Skizze, Norden oben, nicht zur Navigation“; darunter Quellenzeile mit „Kartendaten © OpenStreetMap-Mitwirkende (ODbL) · Seezeichen nach OpenSeaMap“.
+
+**Dateien und Freigabe:** je Skizze SVG als Master und PNG als Vorschau, Herkunft und Rohgrafik in den Bildmetadaten. Freigabe je Skizze durch den Benutzer.
+
 ## Website-Skin
 
 `theme.css` nutzt den vorgesehenen projektspezifischen Überschreibungsweg des vorhandenen Templates `templates/site/base.html`, aufbauend auf dem Thema `revier`. Die verwalteten Programmtemplates bleiben unangetastet. Die frühere Musterseite `portolan.html` (21 Bände der entfernten XX-Serien) ist entfallen; die Website entsteht aus `scripts/build_site.py`. Der Filter verwendet das vorhandene `site.js`.
