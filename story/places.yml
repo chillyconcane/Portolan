@@ -1,0 +1,53 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen und in NGA Pub. 132 (2020)
+# mit eigener Koordinate eingeführt werden; Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm).
+# Keine Positionen für Inseln, Buchten, Golfe, Durchfahrten und Regionen. aliases: Namensform der NGA (BGN-Umschrift).
+places:
+- id: pl-navarino-bucht
+  name: Navarino
+  kind: Bucht
+  aliases:
+  - Ormos Navarinou
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-sakouli-kap
+  name: Sakouli
+  kind: Kap
+  aliases:
+  - Akra Sakouli
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 36.81667
+    lon: 21.7
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.7, S. 122, PDF-S. 125: Akra Sakouli 36°49''N, 21°42''E; Quellenabgleich 05.12.2026'
+- id: pl-kalamata
+  name: Kalamata
+  kind: Ort
+  aliases:
+  - Kalamai
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 37.01667
+    lon: 22.11667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.5, S. 122, PDF-S. 125: Kalamai 37°01''N, 22°07''E; Quellenabgleich 05.12.2026'
+- id: pl-kitries-kap
+  name: Kitries
+  kind: Kap
+  aliases:
+  - Akra Kitries
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 36.91667
+    lon: 22.13333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 7.3, S. 121, PDF-S. 124: Akra Kitries 36°55''N, 22°08''E; Quellenabgleich 05.12.2026'
