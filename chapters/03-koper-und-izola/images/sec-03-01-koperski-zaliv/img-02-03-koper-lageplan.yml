@@ -1,15 +1,15 @@
 id: img-02-03-koper-lageplan
 section_id: sec-03-01-koperski-zaliv
 file: img-02-03-koper-lageplan.png
-caption: Koperski zaliv, Koper und Izola (Lageplan, Stand 2026, nicht zur Navigation)
-alt: Lageplan der Bucht von Koper mit Rt Debeli, Koper, Izola, Rt Ronco, Rižana und Monte Sermino
-status: draft
-ai_generated: true
+caption: 'Koperski zaliv mit Koper und Izola: Kaps, Leuchtfeuer und Monte Sermino (Skizze, Norden oben, nicht zur Navigation)'
+alt: Lageplan der Bucht von Koper mit Rt Debeli, Punta Sottile, Muggia, Koper, Izola, Rt Ronco, Rižana und Monte Sermino, Leuchtfeuer als rote Sterne
+status: approved
+ai_generated: false
 source: chat
 original_file: img-02-03-koper-lageplan.png
-original_sha256: a8f4212db99052f4e0bf272cb7782663cc46fd7330656012a412f812c12bb763
-run: run-001
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1860
-height_px: 1614
+original_sha256: 4d746e8f4d7e4cd1d7e1269c7711777214e005b52d70f958fac304812e83807f
+run: run-002
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil neu gezeichnet
+width_px: 1786
+height_px: 1599
 width_pct: 100
