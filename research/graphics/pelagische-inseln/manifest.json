@@ -44,20 +44,18 @@
       "sha256": "ce944c500eea5c7749be0896b3760da384bfda4841b54762d21c85a69f71d10f",
       "rights_status": "vor Veröffentlichung zu prüfen",
       "approved_as_book_image": false
-    },
+    }
+  ],
+  "links_only": [
     {
-      "file": "SKIZZE-pelagische-inseln-zonierung-sec-03-01-ueberblick-amp-2026.pdf",
-      "type": "SKIZZE",
       "place": "Pelagische Inseln (Linosa, Lampedusa, Lampione)",
       "section_id": "sec-03-01-ueberblick",
       "source_title": "Area Marina Protetta Isole Pelagie, Zonazione AMP Isole Pelagie",
       "source_url": "https://www.ampisolepelagie.it/wp-content/uploads/2026/02/Zonazione_AMP_Isole_Pelagie.pdf",
-      "pdf_page": 1,
       "source_caption": "Zonazione AMP Isole Pelagie",
       "sha256": "394a3351e3adc022b951160a1b2b361785db6805a441456026a92f13b5aba128",
-      "rights_status": "offen; Urheber-/Nutzungsrechte vor Veröffentlichung ausdrücklich prüfen",
-      "approved_as_book_image": false,
-      "note": "Amtliches Original-PDF unverändert gesichert; lokale PNG-Prüfansicht ist nicht Teil dieses PRs."
+      "rights_status": "offen; Urheber-/Nutzungsrechte ungeklärt",
+      "note": "Nicht im öffentlichen Repository abgelegt (Rechte ungeklärt); nur Verweis auf das amtliche Original. Prüfsumme der am 05.12.2026 geprüften Fassung."
     }
   ]
 }
