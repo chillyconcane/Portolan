@@ -25,6 +25,6 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Rt Zub (italienisch Dente, 45°18'N, 13°34'E) trägt ein Leuchtfeuer und liegt 4,3 sm NNO von Poreč. Die Küste dazwischen ist unregelmäßig und von Riffen gesäumt, die stellenweise 1,7 sm weit hinausreichen.
+Rt Zub (italienisch Dente, 45°18'N, 13°34'E) trägt ein Leuchtfeuer und liegt 4,3 sm NNO von Poreč. Die Küste dazwischen ist unregelmäßig und von Riffen gesäumt, die stellenweise 1,7 sm weit hinausreichen. [@src-nga-pub131-2025, Abschn. 20.15, S. 471]
 
 ![](bild:img-02-06-rt-zub-lageplan)

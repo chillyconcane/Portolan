@@ -25,4 +25,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die Luka Pula (44°53'N, 13°48'E) ist ein fast ganz von Hügeln umschlossenes Becken und war 2011 vor allem Marinestützpunkt. Sie öffnet sich zwischen Rt Kumpar und Rt Kristo, 0,9 sm N.
+Die Luka Pula (44°53'N, 13°48'E) ist ein fast ganz von Hügeln umschlossenes Becken und war 2011 vor allem Marinestützpunkt. Sie öffnet sich zwischen Rt Kumpar und Rt Kristo, 0,9 sm N. [@src-nga-pub131-2025, Abschn. 20.10, S. 469–470]

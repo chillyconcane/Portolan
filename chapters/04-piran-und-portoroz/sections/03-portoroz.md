@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Portorož (italienisch Portorose) liegt an der Nordostseite der Bucht. Vor dem Ort liegen ein Kai und ein Steg mit 4,9 m Tiefe. Größere Schiffe ankern im äußeren Teil der Bucht etwa 1,3 sm SW von Rt Madona auf 14 m, Schlick und Ton. Im inneren Teil der Bucht ist Ankern verboten; das Gebiet ist in der Seekarte eingetragen (Stand 2011).
+Portorož (italienisch Portorose) liegt an der Nordostseite der Bucht. Vor dem Ort liegen ein Kai und ein Steg mit 4,9 m Tiefe. Größere Schiffe ankern im äußeren Teil der Bucht etwa 1,3 sm SW von Rt Madona auf 14 m, Schlick und Ton. Im inneren Teil der Bucht ist Ankern verboten; das Gebiet ist in der Seekarte eingetragen (Stand 2011). [@src-nga-pub131-2025, Abschn. 20.18, S. 472–473]
 
 **Für Yachten:**
 

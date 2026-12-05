@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Im Hafen gibt es mehrere Ankerplätze auf 11 bis 35 m, Schlick, und mehrere Festmachertonnen im äußeren und inneren Hafen. Nach der Vorlage ist für das Ankern eine Genehmigung der Marinebehörde einzuholen (Stand 2011).
 
-- Im äußeren Teil der Luka Pula ist Ankern verboten; zum Ankerverbot bei den Brijuni siehe 2.8.
+- Im äußeren Teil der Luka Pula ist Ankern verboten; zum Ankerverbot bei den Brijuni siehe 2.8. [@src-nga-pub131-2025, Abschn. 20.10, S. 469–470]
 - Mehrere Seekabel liegen im Hafenbereich.
 - 3 sm SW von Rt Kumpar liegt ein Sperrgebiet, in dem wegen verstreuter Sprengkörper am Grund Ankern und Fischen verboten sind.
 

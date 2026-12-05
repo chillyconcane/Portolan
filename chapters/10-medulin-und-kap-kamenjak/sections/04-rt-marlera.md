@@ -34,7 +34,7 @@ Rt Marlera (44°48'N, 14°00'E) ist der östliche Eckpunkt der Südspitze Istrie
 - Kap Kamenjak ist geschützte Landschaft; zum Archipel von Medulin gehören elf unbewohnte Inseln und Inselchen.
 - Zuständig ist die Hafenbehörde Pula, Tel. +385 52 222 037.
 
-[QUELLE PRÜFEN: Ankerplätze und Bojenfelder bei Premantura und im Schutzgebiet Kamenjak; Untiefen im inneren Medulinski zaljev; Angaben zur Marina Porto Volme]
+[QUELLE PRÜFEN: Ankerplätze und Bojenfelder bei Premantura und im Schutzgebiet Kamenjak; Untiefen im inneren Medulinski zaljev; Angaben zur Marina Porto Volme] [@src-nga-pub131-2025, Abschn. 20.9, S. 469]
 
 ### Für die Recherche verwendete Quellen
 

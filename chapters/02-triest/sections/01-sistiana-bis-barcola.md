@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Sistiana (45°46'N, 13°38'E) liegt am Ende einer Bucht zwischen grün bewachsenen Hügeln und ist an den offenen Kalksteinbrüchen der Umgebung leicht zu erkennen. Vor dem Ort liegt ein kleiner, von zwei Wellenbrechern geschützter Hafen mit 200 m Liegeplätzen und 4 bis 4,9 m Tiefe; er wird von kleinen Fahrzeugen, Sportbooten und Fähren genutzt. Vor dem Hafen liegt ein Wrack auf 9 m Tiefe in 45°46,0'N, 13°37,7'E.
 
-Zwischen Sistiana und Miramare, 5,5 sm SO, ist die Küste hoch und steil. Auffällig sind ein Wasserturm mit zugemauerten fensterartigen Öffnungen an der Kliffkante 1 sm SO von Sistiana und 1 sm weiter das Aquädukt von Aurisina. Südöstlich davon liegt ein kleiner Bootshafen, darüber der Ort Santa Croce di Trieste. Auf Miramare steht das auffällige Schloss.
+Zwischen Sistiana und Miramare, 5,5 sm SO, ist die Küste hoch und steil. Auffällig sind ein Wasserturm mit zugemauerten fensterartigen Öffnungen an der Kliffkante 1 sm SO von Sistiana und 1 sm weiter das Aquädukt von Aurisina. Südöstlich davon liegt ein kleiner Bootshafen, darüber der Ort Santa Croce di Trieste. Auf Miramare steht das auffällige Schloss. [@src-nga-pub131-2025, Abschn. 20.7, S. 468]
 
 - **Valle Grignano:** kleiner Hafen in einer Bucht an der Nordwestseite von Miramare, mit kurzem Wellenbrecher und Mole, 2 bis 6 m tief, vor allem für Sportboote.
 - **Barcola:** kleiner Hafen 2,2 sm SO von Miramare in der nordwestlichen Zufahrt nach Triest, mit Winkelwellenbrecher und Mole, zwei Becken mit 2,5 bis 3,5 m Tiefe, vor allem für Sportboote.

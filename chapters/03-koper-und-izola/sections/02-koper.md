@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Koper (italienisch Capodistria, 45°33'N, 13°44'E) liegt im Nordostteil der Bucht auf leicht ansteigendem Felsgelände, das von See aus wie eine Insel wirkt. An der Westseite der Stadt liegt ein kleiner, von zwei Molen gebildeter Hafen für Fischer und kleine Fahrzeuge. Nördlich der Stadt erstreckt sich entlang des Ostufers der große Handelshafen mit Liegeplätzen für Massengut, Container, Ro-Ro und Tanker.
+Koper (italienisch Capodistria, 45°33'N, 13°44'E) liegt im Nordostteil der Bucht auf leicht ansteigendem Felsgelände, das von See aus wie eine Insel wirkt. An der Westseite der Stadt liegt ein kleiner, von zwei Molen gebildeter Hafen für Fischer und kleine Fahrzeuge. Nördlich der Stadt erstreckt sich entlang des Ostufers der große Handelshafen mit Liegeplätzen für Massengut, Container, Ro-Ro und Tanker. [@src-nga-pub131-2025, Abschn. 20.18, S. 472–473; @src-nga-pub131-2025, Abschn. 20.19, S. 473–474]
 
 - Ankerplatz der Berufsschifffahrt etwa 1,2 sm SSO von Rt Debeli auf 18 m, Schlick.
 - In den Zufahrten sind viele Fischerboote unterwegs.

@@ -25,6 +25,6 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Limski kanal (45°07'N, 13°36'E) öffnet sich zwischen Rt Križ, 2,4 sm NW von Rovinj, und Rt Sjole, 1 sm NNW. Er ist 5 sm lang, mit steilen, 61 bis 152 m hohen, dicht bewachsenen Ufern, und offen gegen Wind und Seegang aus West. Die Tiefe nimmt von 33 m in der Mündung zum Ende hin gleichmäßig ab.
+Der Limski kanal (45°07'N, 13°36'E) öffnet sich zwischen Rt Križ, 2,4 sm NW von Rovinj, und Rt Sjole, 1 sm NNW. Er ist 5 sm lang, mit steilen, 61 bis 152 m hohen, dicht bewachsenen Ufern, und offen gegen Wind und Seegang aus West. Die Tiefe nimmt von 33 m in der Mündung zum Ende hin gleichmäßig ab. [@src-nga-pub131-2025, Abschn. 20.15, S. 471]
 
 Der Kanal ist Naturschutzgebiet und wird nur für Fisch- und Muschelzucht genutzt. Fahren und Ankern sind ohne Genehmigung verboten (Stand 2011). Felsige Untiefen reichen bis 1,3 sm nach SW, W und NW von Rt Sjole und sind mit Tonnen und Baken bezeichnet. Die äußerste, Plićina Mramori, liegt etwa 1,8 sm NW von Rt Sjole und trägt eine befeuerte Bake.

@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die kleine, flache Luka Fažana liegt vor dem Dorf Fažana, 2,3 sm nördlich von Rt Kristo. Die Stadt Vodnjan auf einem 135 m hohen Hügel 3 sm NO ist eine gute Landmarke. Südlich der Hafeneinfahrt säumt ein Riff das Ufer, mit einer Tonne bezeichnet. Rt Mrtulin liegt 1,7 sm NNW von Fažana; ein Riff mit 3,2 m Tiefe reicht von dort 0,5 sm nach Westen und ist ebenfalls mit einer Tonne bezeichnet. Etwa auf halbem Weg zwischen Rt Mrtulin und Rt Barbariga, 3 sm NNW, stehen zwei auffällige Kalköfen.
+Die kleine, flache Luka Fažana liegt vor dem Dorf Fažana, 2,3 sm nördlich von Rt Kristo. Die Stadt Vodnjan auf einem 135 m hohen Hügel 3 sm NO ist eine gute Landmarke. Südlich der Hafeneinfahrt säumt ein Riff das Ufer, mit einer Tonne bezeichnet. Rt Mrtulin liegt 1,7 sm NNW von Fažana; ein Riff mit 3,2 m Tiefe reicht von dort 0,5 sm nach Westen und ist ebenfalls mit einer Tonne bezeichnet. Etwa auf halbem Weg zwischen Rt Mrtulin und Rt Barbariga, 3 sm NNW, stehen zwei auffällige Kalköfen. [@src-nga-pub131-2025, Abschn. 20.12, S. 470]
 
 ### Quellen
 

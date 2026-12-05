@@ -27,4 +27,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Punta Sdobba (45°43'N, 13°33'E) ist eine flache, sandige Landspitze an der Mündung mehrerer Flüsse (Isonzo). Trockenfallende Sandbänke reichen bis etwa 0,7 sm nach Osten, eine Küstenbank unter 5 m bis 0,9 sm; eine befeuerte Bake an ihrer Südostseite bezeichnet sie. Hier ist mit weniger Wasser als in der Karte zu rechnen; die Stelle weiträumig umfahren. Ein mit Pfählen bezeichnetes Fahrwasser für kleine Fahrzeuge führt durch die Untiefen zur Flussmündung.
 
-Der Golfo di Panzano mit flachen Ufern reicht von Punta Sdobba bis Duino, 3,4 sm NO. Duino ist an seinen gelblichen Häusern und der sehr auffälligen Burg zu erkennen. Vor dem Ort liegt ein kleiner, von zwei Molen geschützter Hafen für Fischer und Sportboote.
+Der Golfo di Panzano mit flachen Ufern reicht von Punta Sdobba bis Duino, 3,4 sm NO. Duino ist an seinen gelblichen Häusern und der sehr auffälligen Burg zu erkennen. Vor dem Ort liegt ein kleiner, von zwei Molen geschützter Hafen für Fischer und Sportboote. [@src-nga-pub131-2025, Abschn. 20.5, S. 466–467; @src-nga-pub131-2025, Abschn. 20.6, S. 467–468]

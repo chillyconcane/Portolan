@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Triest (45°39'N, 13°46'E) ist einer der größten Häfen der Adria und hat eine Freihandelszone. Der Hafen gliedert sich von Nord nach Süd in Porto Franco Vecchio, den alten Stadthafen Porto Doganale zwischen Molo IV und Molo Fratelli Bandiera, der von Passagierschiffen, Fischern und Sportbooten genutzt wird, und Porto Franco Nuovo mit den großen Umschlaganlagen bis zur Baia di Muggia. Abgesetzte Wellenbrecher schützen die Hafenteile.
+Triest (45°39'N, 13°46'E) ist einer der größten Häfen der Adria und hat eine Freihandelszone. Der Hafen gliedert sich von Nord nach Süd in Porto Franco Vecchio, den alten Stadthafen Porto Doganale zwischen Molo IV und Molo Fratelli Bandiera, der von Passagierschiffen, Fischern und Sportbooten genutzt wird, und Porto Franco Nuovo mit den großen Umschlaganlagen bis zur Baia di Muggia. Abgesetzte Wellenbrecher schützen die Hafenteile. [@src-nga-pub131-2025, Abschn. 20.21, S. 475–480]
 
 **Ansteuerung:** Dunst verdeckt die Landmarken oft, bis man nahe heran ist; bei klarem Wetter sind die Berge hinter der Küste gut zu sehen, am höchsten der Monte Nanos (1.300 m), 14 sm NO. Auffälligstes Zeichen ist der Faro della Vittoria, ein 68 m hoher Steinturm mit Bronzestatue 0,5 sm nördlich des Hafens, der ein Leuchtfeuer trägt. Weitere Landmarken sind zwei Gruppen von je vier Funkmasten 0,4 sm OSO des Leuchtturms, ein 110 m hoher Fernsehmast auf dem Monte Concanello und auf dem Monte Grisa der pyramidenförmige Tempio Mariano, der im Sommer nachts beleuchtet ist.
 
