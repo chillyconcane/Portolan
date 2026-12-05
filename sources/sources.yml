@@ -27,3 +27,27 @@ references:
   publisher: National Geospatial-Intelligence Agency
   URL: https://msi.nga.mil/Publications/SDEnroute
   note: Nutzer-Originalfassung, Erstellung April 2024; Berichtigungsstand laut Vorwort 6. April 2024. Nicht als heutiger Navigationsstand ausgeben.
+- id: src-caib-posidonia-2026
+  type: webpage
+  title: 'Cuidamos la Posidonia: Normativa de aplicación en los campos de boyas regulados'
+  author:
+  - literal: Govern de les Illes Balears
+  URL: https://www.caib.es/sites/cuidamposidonia/es/normativa_de_aplicacian_en_los_campos_de_boyas_regulados/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Erläuterung des Decreto 25/2018, Abruf 05.12.2026; örtliche Schutzgebietsvorschriften zusätzlich beachten.
+- id: src-portsib-sant-antoni-2026
+  type: webpage
+  title: Port de Sant Antoni de Portmany
+  author:
+  - literal: Ports de les Illes Balears
+  URL: https://www.portsib.es/puerto/port-de-sant-antoni-de-portmany/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Hafenbetreiberseite, Abruf 05.12.2026; Betriebsangaben vor der Anreise erneut prüfen.
