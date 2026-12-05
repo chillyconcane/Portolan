@@ -25,4 +25,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Lastovski kanal (42°50'N, 16°51'E) zwischen Lastovo und Korčula ist frei, breit und tief und setzt den Mljetski kanal nach Westen fort. Gewöhnlich setzt ein Strom nach Westen, der bei Ostwind an der Westeinfahrt Wirbel bildet. Im Winter weht die Bora hier heftig; Segelboote und schwach motorisierte Fahrzeuge suchen nach der Vorlage beim ersten Anzeichen Schutz.
+Der Lastovski kanal (42°50'N, 16°51'E) zwischen Lastovo und Korčula ist frei, breit und tief und setzt den Mljetski kanal nach Westen fort. Gewöhnlich setzt ein Strom nach Westen, der bei Ostwind an der Westeinfahrt Wirbel bildet. Im Winter weht die Bora hier heftig; Segelboote und schwach motorisierte Fahrzeuge suchen nach der Vorlage beim ersten Anzeichen Schutz. [@src-nga-pub132-2020-stand2024, Abschn. 10.9, S. 165]

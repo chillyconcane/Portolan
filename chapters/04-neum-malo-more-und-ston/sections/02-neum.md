@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der schmale Zaliv Klek-Neum (42°56'N, 17°35'E), ein Badegebiet an der Nordostseite des Kanals Malog Stona, öffnet sich zwischen Rt Rep Kleka, 5,3 sm NW von Rt Nedjelja, und Rt Međed, 0,4 sm NW. Die Ufer sind nicht besonders steil, aber dicht von steilen Bergen begleitet.
+Der schmale Zaliv Klek-Neum (42°56'N, 17°35'E), ein Badegebiet an der Nordostseite des Kanals Malog Stona, öffnet sich zwischen Rt Rep Kleka, 5,3 sm NW von Rt Nedjelja, und Rt Međed, 0,4 sm NW. Die Ufer sind nicht besonders steil, aber dicht von steilen Bergen begleitet. [@src-nga-pub132-2020-stand2024, Abschn. 10.19, S. 168–169; @src-nga-pub132-2020-stand2024, Abschn. 10.20, S. 169]
 
 - Rt Rep Kleka ist von einer Bank gesäumt und trägt ein Leuchtfeuer. Hrid Lopata, ein flacher Felsen auf einem Riff 0,6 sm östlich davon, ist zu meiden.
 - Das Dorf Polače mit einem Kai an der Nordseite des Ostteils der Bucht dient der Stadt Neum, 0,5 sm landeinwärts. Klek, 0,8 sm NNE von Rt Rep Kleka, hat zwei auffällige Türme und ein Kreuz.

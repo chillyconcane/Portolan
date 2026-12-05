@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Rt Struga (42°43'N, 16°54'E) ist das Westende eines Vorsprungs am Ostende der Südseite. Am Südende steht ein Leuchtfeuer auf einem auffälligen 23 m hohen Turm. Dicht westlich davon öffnet sich die Skrivena Luka; im Ostteil ankert man auf 50 m, Schlick, bei Südwind ist der Platz aber nicht sicher. Mittelgroße Schiffe ankern auch in der Luka Velji Lago im Nordteil der Westseite auf 51 bis 55 m, Sand.
+Rt Struga (42°43'N, 16°54'E) ist das Westende eines Vorsprungs am Ostende der Südseite. Am Südende steht ein Leuchtfeuer auf einem auffälligen 23 m hohen Turm. Dicht westlich davon öffnet sich die Skrivena Luka; im Ostteil ankert man auf 50 m, Schlick, bei Südwind ist der Platz aber nicht sicher. Mittelgroße Schiffe ankern auch in der Luka Velji Lago im Nordteil der Westseite auf 51 bis 55 m, Sand. [@src-nga-pub132-2020-stand2024, Abschn. 10.7, S. 165]
 
 Innerhalb von 300 m vor der Südwestküste von Lastovo ist die Fahrt verboten (Stand 2011).
 

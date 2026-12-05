@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die Bucht von Ploče (in der Vorlage Luka Kardeljevo, 43°03'N, 17°26'E) liegt im Nordteil des Deltas der Neretva. Die Stadt liegt im Ostteil der Bucht, der Handelshafen an ihrer Ostseite.
+Die Bucht von Ploče (in der Vorlage Luka Kardeljevo, 43°03'N, 17°26'E) liegt im Nordteil des Deltas der Neretva. Die Stadt liegt im Ostteil der Bucht, der Handelshafen an ihrer Ostseite. [@src-nga-pub132-2020-stand2024, Abschn. 10.18, S. 167–168]
 
 - **Ansteuerung:** Das flache, sumpfige Delta ist beidseits von plötzlich ansteigendem Land begrenzt, an dem man Flussmündung und Hafeneinfahrt dicht nördlich erkennt. Rt Višnjica, das Nordeinfahrtskap, ist ein Steilhang mit Leuchtfeuer. Otočić Osinj, buschbewachsen und mit zwei Kegelgipfeln, liegt an der Südostseite der Flussmündung 3 sm SO von Rt Višnjica und hebt sich gut vom Land ab. Befeuerte Tonnen südlich von Rt Višnjica bezeichnen das Fahrwasser; sie sollen bei schwerem Wetter vertreiben.
 - **Fahrwasser:** 1994 auf 10,9 m bei 600 m Breite ausgebaggert, versandet aber. Wer von N oder NW kommt, hält mindestens 1 sm Abstand von Rt Višnjica, bis er in der Achse des Fahrwassers ist; Auslaufende runden das Kap in 0,5 sm Abstand und haben Vorrang. In der Bucht gilt eine Höchstgeschwindigkeit von 6 kn (Stand 2011).
