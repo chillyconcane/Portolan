@@ -431,3 +431,47 @@ references:
       - 12
       - 4
   note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
+- id: src-web-medcruise-volos-2025
+  type: webpage
+  title: Volos Cruise Port Returns to Full Operational Capacity After Extensive Restoration Works
+  author:
+  - literal: MedCruise (nach Mitteilung der Hafengesellschaft Volos)
+  URL: https://www.medcruise.com/news/volos-cruise-port-returns-to-full-operational-capacity-after-extensive-restoration-works
+  accessed: &id_pag
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Gibt die Mitteilung der Hafengesellschaft Volos (Juni 2025) wieder; Inhalt über Suchauszug geprüft, Seite aus der Arbeitsumgebung nicht geöffnet.
+  gw:
+    kind: web
+- id: src-web-visitgreece-pagasitikos-2026
+  type: webpage
+  title: Sailing in the Pagasetic Gulf
+  author:
+  - literal: Griechische Zentrale für Fremdenverkehr (visitgreece.gr)
+  URL: https://www.visitgreece.gr/en/experiences/activities/sport-activities/sailing-in-the-pagasetic-gulf
+  accessed: *id_pag
+  note: Amtliche Tourismusstelle; Inhalt über Suchauszug geprüft, Seite aus der Arbeitsumgebung nicht geöffnet; im Text nicht zitiert.
+  gw:
+    kind: web
+- id: src-web-cruiserswiki-pagasitikos
+  type: webpage
+  title: Pagasitikos Gulf
+  author:
+  - literal: CruisersWiki
+  URL: https://www.cruiserswiki.org/wiki/Orei
+  accessed: *id_pag
+  note: Ergänzend, nur Hinweis; im Text nicht zitiert.
+  gw:
+    kind: web
+- id: src-web-noonsite-volos-docking
+  type: webpage
+  title: Volos – Docking
+  author:
+  - literal: Noonsite
+  URL: https://www.noonsite.com/place/greece/northern-greece/volos/view/docking
+  accessed: *id_pag
+  note: Ergänzend, nur Hinweis; im Text nicht zitiert.
+  gw:
+    kind: web

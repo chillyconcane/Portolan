@@ -1,0 +1,279 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: Orte des Manuskripts; Positionen nur aus dem Quelltext
+# (source: text; Minutenangaben NGA Pub. 132 (2020) ±1 sm, Feuerliste Pub. 113 (2011) ±0,2 sm). Keine Positionen für Inseln, Buchten, Golfe und Meerengen.
+places:
+- id: pl-trikeri-kanal
+  name: Trikeri-Kanal
+  aliases:
+  - Dhiavlos Trikkeri
+  - Dhiavlos Trikeri
+  kind: Meerenge
+  short: Zufahrt zum Pagasitischen Golf zwischen Euböa und der Trikeri-Halbinsel.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-pagasitischer-golf
+  name: Pagasitischer Golf
+  aliases:
+  - Pagasitikos Kolpos
+  kind: Golf
+  short: Großer, fast ringsum von hohem Land umgebener Golf mit Volos am Kopf.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-kap-arapis
+  name: Kap Arapis
+  aliases:
+  - Akra Arapis
+  kind: Kap
+  short: Nördlicher Eingangspunkt des Trikeri-Kanals.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-platanias-chondri-ammos-und-pteleos
+- id: pl-pondikonisi
+  name: Pondikonisi
+  kind: Insel
+  short: Südlicher Eingangspunkt des Trikeri-Kanals vor Euböa.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-levkari
+  name: Untiefe Levkari
+  aliases:
+  - Ifalos Levkari
+  - Ifalos Levtheris
+  kind: Untiefe
+  short: Felsige Untiefe am Südende der Skiathos-Straße, befeuerte Bake.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-kap-kavoulia
+  name: Kap Kavoulia
+  aliases:
+  - Akra Kavoulia
+  - Akra Trikkeri
+  - Kap Trikeri
+  kind: Kap
+  short: Südwestspitze der Trikeri-Halbinsel mit Feuer.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 39.1
+    lon: 23.05
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16528, Lage des Feuers
+- id: pl-volos-strasse
+  name: Volos-Straße
+  aliases:
+  - Dhiavlos Volou
+  kind: Meerenge
+  short: Durchfahrt zwischen Kap Kavoulia und Kap Stavros in den Golf.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-platanias-chondri-ammos-und-pteleos
+- id: pl-palaio-trikeri
+  name: Palaio Trikeri
+  aliases:
+  - Nisis Palaion Trikerion
+  kind: Insel
+  short: 109 m hohe Insel vor dem Nordwestende der Trikeri-Halbinsel, Hotel im früheren Kloster.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-03-01-ueberblick
+- id: pl-ormos-platanias
+  name: Bucht von Platanias
+  aliases:
+  - Ormos Platanias
+  kind: Bucht
+  short: Bucht westlich von Kap Arapis, Schutz bei Nordwind.
+  sections:
+  - sec-01-02-platanias-chondri-ammos-und-pteleos
+- id: pl-chondri-ammos
+  name: Chondri Ammos
+  aliases:
+  - Ormos Khondri Ammos
+  - Andriami
+  kind: Bucht
+  short: Große, meist zu tiefe Bucht mit Nebenbucht an der Nordseite.
+  sections:
+  - sec-01-02-platanias-chondri-ammos-und-pteleos
+- id: pl-ormos-pteleou
+  name: Bucht von Pteleos
+  aliases:
+  - Ormos Pteleou
+  kind: Bucht
+  short: Bucht an der Südwestseite der Volos-Straße, Nordostwind und Dünung ausgesetzt.
+  sections:
+  - sec-01-02-platanias-chondri-ammos-und-pteleos
+- id: pl-pigadi
+  name: Pigadi
+  aliases:
+  - Pigadhi
+  kind: Dorf
+  short: Dorf am Kopf eines Einschnitts an der Nordseite der Bucht von Pteleos.
+  sections:
+  - sec-01-02-platanias-chondri-ammos-und-pteleos
+- id: pl-achillion
+  name: Achillion
+  aliases:
+  - Akhillion
+  - Achilleio
+  kind: Dorf
+  short: Dorf am Südwestende der Bucht von Pteleos.
+  sections:
+  - sec-01-02-platanias-chondri-ammos-und-pteleos
+- id: pl-ormos-amaliapoleos
+  name: Bucht von Amaliapoli
+  aliases:
+  - Ormos Amaliapoleos
+  - Mitzellas
+  kind: Bucht
+  short: Kleine Bucht an der Ostseite der Almyros-Halbinsel.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-amaliapoli
+  name: Amaliapoli
+  aliases:
+  - Amaliapolis
+  kind: Ort
+  short: Ferienort am Kopf der Bucht mit flachem Pier.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-ormos-nies
+  name: Bucht von Nies
+  aliases:
+  - Ormos Nies
+  kind: Bucht
+  short: Vorübergehender Ankerplatz, Nordwind ausgesetzt.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-ormos-almirou
+  name: Bucht von Almyros
+  aliases:
+  - Ormos Almirou
+  kind: Bucht
+  short: Bucht zwischen Kap Almyros und Kap Angistri mit niedrigem, sumpfigem Westufer.
+  sections:
+  - sec-02-02-sourpi-und-das-niedrige-westufer
+- id: pl-nea-anchialos
+  name: Nea Anchialos
+  aliases:
+  - Nea Ankhialos
+  kind: Stadt
+  short: Auffällige Stadt in der Nordwestecke der Almyros-Bucht.
+  sections:
+  - sec-02-02-sourpi-und-das-niedrige-westufer
+- id: pl-kap-angistri
+  name: Kap Angistri
+  aliases:
+  - Akra Angistri
+  - Akra Anistri
+  kind: Kap
+  short: Nordöstlicher Eingangspunkt der Almyros-Bucht und Westpunkt der Volos-Bucht.
+  sections:
+  - sec-02-02-sourpi-und-das-niedrige-westufer
+  - sec-04-01-ueberblick
+- id: pl-ormos-sourpis
+  name: Bucht von Sourpi
+  aliases:
+  - Ormos Sourpis
+  kind: Bucht
+  short: Bucht im Südwestteil der Almyros-Bucht.
+  sections:
+  - sec-02-02-sourpi-und-das-niedrige-westufer
+- id: pl-tsingeli
+  name: Tsingeli
+  kind: Siedlung
+  short: Siedlung an der Südwestseite der Bucht von Sourpi, Haus mit rotem Dach.
+  sections:
+  - sec-02-02-sourpi-und-das-niedrige-westufer
+- id: pl-ormos-vathoudhi
+  name: Vathoudi
+  aliases:
+  - Ormos Vathoudhi
+  kind: Bucht
+  short: Kleine Bucht an der Südostseite des Golfs, von Alatas geschützt.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-alatas
+  name: Alatas
+  aliases:
+  - Nisis Alatas
+  kind: Insel
+  short: Lange, schmale Insel mit verlassenem Kloster.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-milina
+  name: Milina
+  kind: Dorf
+  short: Dorf mit Pier am Nordostufer von Vathoudi.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-ormos-trikkeri
+  name: Bucht von Trikeri
+  aliases:
+  - Ormos Trikkeri
+  kind: Bucht
+  short: Große, meist zu tiefe Bucht an der Nordseite der Trikeri-Halbinsel.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-prasouda
+  name: Prasouda
+  aliases:
+  - Nisis Prasoudha
+  kind: Insel
+  short: 13 m hohes Inselchen mit Untiefen vor dem Ostufer der Bucht von Trikeri.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-ormos-volou
+  name: Bucht von Volos
+  aliases:
+  - Ormos Volou
+  kind: Bucht
+  short: Zufahrt zum Hafen Volos am Kopf des Golfs.
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-agria
+  name: Agria
+  aliases:
+  - Ormos Agrias
+  kind: Ort
+  short: Kleiner Ort mit mehreren Piers an der Ostseite der Volos-Bucht.
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-volos
+  name: Volos
+  kind: Hafen
+  short: Handelshafen am Kopf eines Einschnitts an der Nordwestseite der Volos-Bucht.
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-einfahrt-wetter-und-aeussere-reede
+  - sec-04-03-veraenderte-tiefen-nach-den-unwettern
+  position:
+    lat: 39.36666666666667
+    lon: 22.95
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 16.22, Minutenangabe
+- id: pl-kap-sesklo
+  name: Kap Sesklo
+  aliases:
+  - Akra Sesklo
+  kind: Kap
+  short: Westlicher Eingangspunkt des Hafeneinschnitts von Volos, Feuer 300 m südlich der Spitze.
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-einfahrt-wetter-und-aeussere-reede
+  position:
+    lat: 39.3433
+    lon: 22.9433
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16544, Lage des Feuers
+- id: pl-kap-goritsa
+  name: Kap Goritsa
+  aliases:
+  - Akra Goritsa
+  kind: Kap
+  short: Östlicher Eingangspunkt des Hafeneinschnitts von Volos.
+  sections:
+  - sec-04-01-ueberblick
