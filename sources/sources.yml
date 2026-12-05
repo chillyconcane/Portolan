@@ -386,3 +386,22 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-greekreporter-gyaros-2026
+  type: webpage
+  title: Greece Designates Gyaros as Marine Protected Area
+  author:
+  - literal: Greek Reporter
+  issued:
+    date-parts:
+    - - 2026
+      - 4
+      - 21
+  URL: https://greekreporter.com/2026/04/21/greece-designates-gyaros-marine-protected-area/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Pressebericht über das Präsidialdekret zum Meeresschutzgebiet Gyaros; ergänzende Quelle, amtlicher Text (Regierungsblatt) nicht abgerufen. Nur über Websuche ausgewertet.
+  gw:
+    kind: web

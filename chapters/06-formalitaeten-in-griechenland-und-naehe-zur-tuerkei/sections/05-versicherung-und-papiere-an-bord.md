@@ -23,6 +23,8 @@ Einklarieren, Transitlog, Bootssteuer und was beim Wechsel zwischen griechischen
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (Handprüfung, nicht-optisch, Entwurf):** Keine Angaben aus Pub. 132; „300 BRZ“ ist in Pub. 132 nur für die Berufsschifffahrt belegt. Mindestsummen (Gesetz 4926/2022) nicht gegen den amtlichen Gesetzestext geprüft; offen.
+
 ## Manuskript
 
 Für Yachten in griechischen Gewässern gilt eine Pflicht zur Haftpflichtversicherung mit gesetzlich festgelegten Mindestsummen; die Police ist mitzuführen [@src-web-noonsite-greece]. An Bord gehören außerdem Registrierungsnachweis, Besatzungsliste, Befähigungsnachweis des Skippers sowie TEPAI-Beleg und DEKPA bzw. Transit Log.

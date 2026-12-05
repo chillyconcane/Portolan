@@ -23,6 +23,8 @@ Einklarieren, Transitlog, Bootssteuer und was beim Wechsel zwischen griechischen
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (Handprüfung, nicht-optisch, Entwurf):** Keine Angaben aus Pub. 132. Amtliche Liste der Häfen mit Grenzkontrolle in dieser Sitzung nicht abrufbar; die Hafenangaben beruhen auf Erfahrungsberichten. Offen für #556.
+
 ## Manuskript
 
 Der Dodekanes liegt dicht vor der türkischen Küste; zwischen Kos und Bodrum oder Symi und Datça sind es nur wenige Seemeilen. Die Türkei gehört weder zur EU noch zum Schengen-Raum. Wer aus türkischen Gewässern kommt, reist also aus einem Drittstaat ein und muss einen griechischen Hafen mit Grenzkontrollstelle anlaufen, bevor er andere Häfen oder Ankerbuchten besucht. Nach Erfahrungsberichten kommen dafür in diesem Revier unter anderem Rhodos, Symi, Kos, Kalymnos, Leros (Agia Marina) und Patmos (Skala) in Frage [@src-web-noonsite-greece]. Ein Erfahrungsbericht von 2025 gibt die Einschätzung einer Agentur auf Rhodos wieder, dass das Verfahren in Leros und Kalymnos weniger kompliziert sei [@src-web-noonsite-2025]. In Kos liegen Hafenpolizei mit Passkontrolle, Zoll und Hafenamt am oder nahe dem Fähranleger; man gibt an, mit der eigenen Yacht gekommen zu sein, und bringt zwei Besatzungslisten mit (Stand 2019) [@src-web-noonsite-kos-2019]. Eine aktuelle amtliche Liste der Einreisehäfen mit Grenzkontrolle wurde nicht ermittelt.
