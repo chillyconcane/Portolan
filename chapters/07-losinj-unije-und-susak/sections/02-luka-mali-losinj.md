@@ -25,7 +25,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die Luka Mali Lošinj ist eine große natürliche Bucht an der Westseite der Insel und gilt als einer der besten Ankerplätze der Nordadria. Am Südostende liegt auf einem Hügel der Badeort Mali Lošinj mit einem kleinen Hafen für Küstenschiffe und kleine Fahrzeuge. Mehrere Inselchen in der Zufahrt geben guten Schutz. Der Hafen hört nach der Vorlage UKW-Kanal 9, 10 und 16 ab (Stand 2011).
+Die Luka Mali Lošinj ist eine große natürliche Bucht an der Westseite der Insel und gilt als einer der besten Ankerplätze der Nordadria. Am Südostende liegt auf einem Hügel der Badeort Mali Lošinj mit einem kleinen Hafen für Küstenschiffe und kleine Fahrzeuge. Mehrere Inselchen in der Zufahrt geben guten Schutz. Der Hafen hört nach der Vorlage UKW-Kanal 9, 10 und 16 ab (Stand 2011). [@src-nga-pub132-2020-stand2024, Abschn. 11.40, S. 189–190; @src-nga-pub132-2020-stand2024, Abschn. 11.28, S. 186; @src-nga-pub132-2020-stand2024, Abschn. 11.27, S. 186]
 
 ![](bild:img-03-07-mali-losinj-hafenplan)
 

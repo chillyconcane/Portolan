@@ -25,19 +25,19 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Rt Crna Punta (44°57'N, 14°09'E) ist dunkel, steil und dicht bewaldet und trägt ein Leuchtfeuer. Östlich davon liegt eine Doppelbucht: Die kleinere Uvala Vošćice ist zum Ankern nicht zu empfehlen. In der äußeren Uvala Koromačno ankert man geschützt vor N- und W-Wind auf 44 m, Schlick über Fels; im Nordosteck liegen eine Zementfabrik mit hohem Schornstein und ein Kai für kleine Fahrzeuge.
+Rt Crna Punta (44°57'N, 14°09'E) ist dunkel, steil und dicht bewaldet und trägt ein Leuchtfeuer. Östlich davon liegt eine Doppelbucht: Die kleinere Uvala Vošćice ist zum Ankern nicht zu empfehlen. In der äußeren Uvala Koromačno ankert man geschützt vor N- und W-Wind auf 44 m, Schlick über Fels; im Nordosteck liegen eine Zementfabrik mit hohem Schornstein und ein Kai für kleine Fahrzeuge. [@src-nga-pub132-2020-stand2024, Abschn. 11.44, S. 191]
 
 ![](bild:img-03-01-rabac-abschnittsuebersicht)
 
 Die Učka (Vrh Učka, 45°17'N, 14°12'E), 1.401 m hoch und doppelgipflig mit Fernsehmast, ist von allen Teilen des Kvarner aus weithin sichtbar.
 
-Rt Sveti Andrija (45°04'N, 14°10'E) mit Leuchtfeuer liegt 7 sm nördlich von Rt Crna Punta; nordöstlich davon stehen auffällige Hotels. Südwestlich des Kaps liegt die geschützte **Luka Rabac** mit dem Badeort Rabac an der Nordostseite. Der kleine Hafen hat Kais mit 3 bis 4,5 m Tiefe; mittelgroße Schiffe ankern in der Buchtmitte auf 17 bis 22 m, Schlick. Der Hafen hört nach der Vorlage UKW-Kanal 10 und 16 ab (Stand 2011). In den Kanälen des Kvarner liegen zahlreiche Seekabel.
+Rt Sveti Andrija (45°04'N, 14°10'E) mit Leuchtfeuer liegt 7 sm nördlich von Rt Crna Punta; nordöstlich davon stehen auffällige Hotels. Südwestlich des Kaps liegt die geschützte **Luka Rabac** mit dem Badeort Rabac an der Nordostseite. Der kleine Hafen hat Kais mit 3 bis 4,5 m Tiefe; mittelgroße Schiffe ankern in der Buchtmitte auf 17 bis 22 m, Schlick. Der Hafen hört nach der Vorlage UKW-Kanal 10 und 16 ab (Stand 2011). In den Kanälen des Kvarner liegen zahlreiche Seekabel. [@src-nga-pub132-2020-stand2024, Abschn. 11.38, S. 188–189]
 
 **Für Yachten:**
 
 - Rabac hat keine Marina. Am besten ankert man am Buchtende vor dem Ort außerhalb der Bojen auf 8 bis 12 m, Schlick, guter Halt, oder vor dem Strand 0,5 sm westlich. Die Bucht schützt gegen W und NW; bei starkem Südwind steht schwerer Schwell herein, die Bora fällt in Böen ein. Am Kai gibt es Wasser und Strom. Rabac ist kein Einklarierungshafen.
 - Plomin Luka, 3 sm NO von Rabac, ist eine schmale, etwa 1 sm tiefe Bucht mit großem Kraftwerk am Ende und einem kurzen Kai an der Nordseite.
-- Trget im Raški zaljev hat einen Hafen mit vier Schwimmstegen, rund 260 Plätzen bis 15 m und 40 Bojen. Sonst gibt es in der Bucht weder Tankstelle noch Wasser und Strom; Ankerbuchten sind Uvala Tunarica, Sebešnica und Teplica. Aus der Raša setzt ein Strom nach Süden.
+- Trget im Raški zaljev hat einen Hafen mit vier Schwimmstegen, rund 260 Plätzen bis 15 m und 40 Bojen. Sonst gibt es in der Bucht weder Tankstelle noch Wasser und Strom; Ankerbuchten sind Uvala Tunarica, Sebešnica und Teplica. Aus der Raša setzt ein Strom nach Süden. [@src-nga-pub132-2020-stand2024, Abschn. 11.45, S. 191–192]
 
 [QUELLE PRÜFEN: Küste zwischen Plomin und Brestova]
 

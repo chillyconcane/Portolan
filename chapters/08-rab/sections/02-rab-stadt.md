@@ -29,6 +29,6 @@ Der Badeort Rab (44°45'N, 14°46'E) liegt auf einer kleinen Halbinsel an der We
 
 ![](bild:img-03-08-rab-stadt-hafenplan)
 
-**Für Yachten:** Die ACI Marina Rab liegt im Stadthafen (44°45,4'N, 14°46,0'E): 142 Plätze bis 20 m, bis 5 m, UKW 17, Tel. +385 51 724 023. Eingelaufen wird um das Südende der Halbinsel; ein Wellenbrecher zum Inselchen 500 m SO hält den Süden ab, trotzdem drückt starker Südwind einen gefährlichen Schwell herein. Deshalb ist die Marina nur von Mitte April bis Anfang November offen. Eine zweite ACI-Marina liegt in der Supetarska Draga im Nordwesten. An der Ostseite zum Velebitski kanal gibt es keinen geschützten Hafen.
+**Für Yachten:** Die ACI Marina Rab liegt im Stadthafen (44°45,4'N, 14°46,0'E): 142 Plätze bis 20 m, bis 5 m, UKW 17, Tel. +385 51 724 023. Eingelaufen wird um das Südende der Halbinsel; ein Wellenbrecher zum Inselchen 500 m SO hält den Süden ab, trotzdem drückt starker Südwind einen gefährlichen Schwell herein. Deshalb ist die Marina nur von Mitte April bis Anfang November offen. Eine zweite ACI-Marina liegt in der Supetarska Draga im Nordwesten. An der Ostseite zum Velebitski kanal gibt es keinen geschützten Hafen. [@src-nga-pub132-2020-stand2024, Abschn. 11.26, S. 185; @src-nga-pub132-2020-stand2024, Abschn. 11.31, S. 187]
 
 [QUELLE PRÜFEN: Liegeplätze an der Stadtmole außerhalb der Marina]

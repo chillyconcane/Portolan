@@ -25,10 +25,10 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Rijeka (45°20'N, 14°26'E) liegt am Nordufer des Riječki zaljev und umfasst den Haupthafen Rijeka Luka und östlich davon die Sušačka Luka; ein langer Wellenbrecher schützt die Anlagen. Die Zufahrten sind tief, im Becken 15 bis 30 m. Neben den Liegeplätzen der Berufsschifffahrt gibt es 450 m Kai mit bis zu 6 m Tiefe für Fähren, Fischer und kleine Fahrzeuge.
+Rijeka (45°20'N, 14°26'E) liegt am Nordufer des Riječki zaljev und umfasst den Haupthafen Rijeka Luka und östlich davon die Sušačka Luka; ein langer Wellenbrecher schützt die Anlagen. Die Zufahrten sind tief, im Becken 15 bis 30 m. Neben den Liegeplätzen der Berufsschifffahrt gibt es 450 m Kai mit bis zu 6 m Tiefe für Fähren, Fischer und kleine Fahrzeuge. [@src-nga-pub132-2020-stand2024, Abschn. 11.40, S. 189–190; @src-nga-pub132-2020-stand2024, Abschn. 11.39, S. 189]
 
 ![](bild:img-03-02-rijeka-hafenplan)
 
-- **Landmarken:** Die Stadt mit vielen auffälligen Gebäuden zieht sich am Ufer entlang vor hohem Land. Nördlich des Wellenbrecherkopfs steht ein Leuchtfeuer auf einem 38 m hohen Turm, 0,3 sm OSO davon ein großes Steinkrankenhaus mit rotem Dach. Westlich liegen Raffinerie und Tanklager.
+- **Landmarken:** Die Stadt mit vielen auffälligen Gebäuden zieht sich am Ufer entlang vor hohem Land. Nördlich des Wellenbrecherkopfs steht ein Leuchtfeuer auf einem 38 m hohen Turm, 0,3 sm OSO davon ein großes Steinkrankenhaus mit rotem Dach. Westlich liegen Raffinerie und Tanklager. [@src-nga-pub132-2020-stand2024, Abschn. 9.1, S. 147]
 - **Wind:** Im Winter weht die Bora im Nordteil des Golfs oft mit äußerster Gewalt; die Lage des Hafens an der Nordostseite schützt ihn aber weitgehend. Im Winter ist beim Anlaufen jederzeit mit plötzlich einsetzender Bora zu rechnen. Der feuchte Scirocco herrscht im Frühjahr und Herbst vor, bringt oft lang anhaltenden Regen und Dunst und erzeugt im Westteil des Hafens leichten Seegang.
 - **Ankern:** Ankergebiete der Berufsschifffahrt liegen 2,5 sm SW und SO des Wellenbrecherkopfs auf 47 bis 63 m. Zwischen ihnen ist vor dem Ufer Ankern verboten. In den Zufahrten liegen mehrere Wracks.

@@ -27,9 +27,9 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Das Nordostende von Rab ist eine stark gegliederte, felsige, von Riffen gesäumte Halbinsel. Am Ende einer Bucht an ihrer Nordseite liegt der Badeort Lopar mit einem kleinen Bootshafen.
 
-Rt Glavina, die Südostspitze, liegt an der Westseite des Velebitski kanal, 1 sm vom Festland. Dicht südlich davon liegt eine flache Untiefe mit befeuerter Bake.
+Rt Glavina, die Südostspitze, liegt an der Westseite des Velebitski kanal, 1 sm vom Festland. Dicht südlich davon liegt eine flache Untiefe mit befeuerter Bake. [@src-nga-pub132-2020-stand2024, Abschn. 11.26, S. 185]
 
-Zwischen Rab und Sveti Grgur führt der Rapski kanal (siehe 3.9). Auf Rab ist die Bora an der Nordostseite stark, Flauten sind selten, örtliche umlaufende Winde häufig (siehe 1.2 und 1.3).
+Zwischen Rab und Sveti Grgur führt der Rapski kanal (siehe 3.9). Auf Rab ist die Bora an der Nordostseite stark, Flauten sind selten, örtliche umlaufende Winde häufig (siehe 1.2 und 1.3). [@src-nga-pub132-2020-stand2024, Abschn. 11.32, S. 187]
 
 ### Für die Recherche verwendete Quellen
 
