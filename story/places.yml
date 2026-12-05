@@ -1,0 +1,222 @@
+places:
+- id: pl-golf-von-tarent
+  name: Golf von Tarent
+  kind: Golf
+  short: Meeresgolf zwischen Capo Colonne und Capo Santa Maria di Leuca
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-capo-colonne
+  name: Capo Colonne
+  kind: Kap
+  short: Westliche Begrenzung der Öffnung des Golfs von Tarent
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-capo-santa-maria-di-leuca
+  name: Capo Santa Maria di Leuca
+  kind: Kap
+  short: Östliche Begrenzung der Öffnung des Golfs von Tarent
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-punta-alice
+  name: Punta Alice
+  kind: Kap
+  short: Niedriger Küstenvorsprung an der westlichen Golfküste
+  sections:
+  - sec-01-02-punta-alice-und-die-westliche-golfkueste
+- id: pl-capo-trionto
+  name: Capo Trionto
+  kind: Kap
+  short: Küstenvorsprung nordwestlich von Punta Alice
+  sections:
+  - sec-01-02-punta-alice-und-die-westliche-golfkueste
+- id: pl-rossano
+  name: Rossano
+  kind: Küstenort
+  short: Küstenbereich mit Reeden westlich von Capo Trionto
+  sections:
+  - sec-01-02-punta-alice-und-die-westliche-golfkueste
+- id: pl-san-angelo-di-rossano
+  name: San Angelo di Rossano
+  kind: Küstenort
+  short: Küstenort mit tiefem ufernahem Ankerplatz
+  sections:
+  - sec-01-02-punta-alice-und-die-westliche-golfkueste
+- id: pl-schiavonea
+  name: Schiavonea
+  kind: Küstenort
+  short: Küstenort mit zugewiesenen Ankerplätzen vor der Küste
+  sections:
+  - sec-01-02-punta-alice-und-die-westliche-golfkueste
+- id: pl-corigliano-calabro
+  name: Corigliano
+  kind: Küstenort
+  short: Küstenort mit zugewiesenen Ankerplätzen vor der Küste
+  sections:
+  - sec-01-02-punta-alice-und-die-westliche-golfkueste
+- id: pl-sibari
+  name: Sibari
+  kind: Yachthafen
+  short: Yachtanlage nördlich der Crati-Mündung
+  sections:
+  - sec-01-03-sibari-trebisacce-und-der-nordwestbogen
+- id: pl-fiume-crati
+  name: Crati-Mündung
+  kind: Flussmündung
+  short: Mündung südlich der Yachtanlage Sibari
+  sections:
+  - sec-01-03-sibari-trebisacce-und-der-nordwestbogen
+- id: pl-trebisacce
+  name: Trebisacce
+  kind: Küstenort
+  short: Küstenort mit vorgelagertem Ankergrund
+  sections:
+  - sec-01-03-sibari-trebisacce-und-der-nordwestbogen
+- id: pl-capo-spulico
+  name: Capo Spulico
+  kind: Kap
+  short: Küstenvorsprung mit örtlich geschütztem Platz südlich davon
+  sections:
+  - sec-01-03-sibari-trebisacce-und-der-nordwestbogen
+- id: pl-banco-amendolara
+  name: Amendolara-Bank
+  kind: Bank
+  short: Vorgelagerte Bank bei Capo Spulico
+  sections:
+  - sec-01-03-sibari-trebisacce-und-der-nordwestbogen
+- id: pl-fiume-sinni
+  name: Sinni
+  kind: Flussmündung
+  short: Mündung an der nördlichen Küste des Golfs von Tarent
+  sections:
+  - sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+- id: pl-fiume-agri
+  name: Agri
+  kind: Flussmündung
+  short: Mündung an der nördlichen Küste des Golfs von Tarent
+  sections:
+  - sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+- id: pl-torre-scanzano
+  name: Torre Scanzano
+  kind: Küstenmarke
+  short: Küstenturm mit vorgelagertem Ankerplatz
+  sections:
+  - sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+- id: pl-rocca-imperiale
+  name: Rocca Imperiale
+  kind: Küstenort
+  short: Küstenbereich mit Ankergrund vor dem Ort
+  sections:
+  - sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+- id: pl-torre-lato
+  name: Torre Lato
+  kind: Küstenmarke
+  short: Küstenturm westlich von Tarent
+  sections:
+  - sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+- id: pl-secca-armeleia
+  name: Secca Armeleia
+  kind: Untiefe
+  short: Untiefe östlich von Torre Lato
+  sections:
+  - sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+- id: pl-taranto
+  name: Tarent
+  kind: Hafenstadt
+  short: Hafenstadt am Mar Grande und Mar Piccolo
+  sections:
+  - sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+  - sec-01-05-tarent-mar-grande-und-mar-piccolo
+  - sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
+  - sec-01-07-porto-cesareo-und-gallipoli
+- id: pl-mar-grande
+  name: Mar Grande
+  kind: Hafenbecken
+  short: Äußere Wasserfläche des Hafens von Taranto
+  sections:
+  - sec-01-05-tarent-mar-grande-und-mar-piccolo
+  - sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
+- id: pl-mar-piccolo
+  name: Mar Piccolo
+  kind: Hafenbecken
+  short: Innere Wasserfläche des Hafens von Taranto
+  sections:
+  - sec-01-05-tarent-mar-grande-und-mar-piccolo
+- id: pl-secca-della-sirena
+  name: Secca della Sirena
+  kind: Untiefe
+  short: Untiefe im Mar Grande
+  sections:
+  - sec-01-05-tarent-mar-grande-und-mar-piccolo
+- id: pl-secca-della-tarantola
+  name: Secca della Tarantola
+  kind: Untiefe
+  short: Untiefe im Mar Grande
+  sections:
+  - sec-01-05-tarent-mar-grande-und-mar-piccolo
+- id: pl-porto-cesareo
+  name: Porto Cesareo
+  kind: Hafen
+  short: Kleiner Hafen südöstlich von Taranto
+  sections:
+  - sec-01-07-porto-cesareo-und-gallipoli
+- id: pl-gallipoli
+  name: Gallipoli
+  kind: Hafenstadt
+  short: Hafenstadt an der Ostseite des Golfs von Tarent
+  sections:
+  - sec-01-07-porto-cesareo-und-gallipoli
+- id: pl-sena-del-canneto
+  name: Canneto-Hafen
+  kind: Hafen
+  short: Kleiner Hafen südlich der Brücke bei Gallipoli
+  sections:
+  - sec-01-07-porto-cesareo-und-gallipoli
+- id: pl-secca-del-rafo
+  name: Secca del Rafo
+  kind: Untiefe
+  short: Untiefe nordwestlich des äußeren Molenkopfs von Gallipoli
+  sections:
+  - sec-01-07-porto-cesareo-und-gallipoli
+- id: pl-torre-san-giovanni
+  name: Torre San Giovanni
+  kind: Küstenort
+  short: Küstenbereich bei den Secche d’Ugento
+  sections:
+  - sec-01-08-ugento-und-leuca
+- id: pl-torre-i-pali
+  name: Torre I Pali
+  kind: Küstenort
+  short: Küstenbereich bei den Secche d’Ugento
+  sections:
+  - sec-01-08-ugento-und-leuca
+- id: pl-secche-d-ugento
+  name: Secche d’Ugento
+  kind: Untiefen
+  short: Vorgelagerte Untiefen an der Ostseite des Golfs von Tarent
+  sections:
+  - sec-01-08-ugento-und-leuca
+- id: pl-leuca
+  name: Leuca
+  kind: Küstenort
+  short: Ort nahe dem östlichen Golfabschluss
+  sections:
+  - sec-01-08-ugento-und-leuca
+- id: pl-banco-la-scala
+  name: Banco la Scala
+  kind: Bank
+  short: Bank vor Leuca
+  sections:
+  - sec-01-08-ugento-und-leuca
+
+- id: pl-punta-prosciutto
+  name: Punta Prosciutto
+  kind: Küstenpunkt
+  short: Nördlicher Rand des von der Gemeinde beschriebenen Meeresschutzgebiets Porto Cesareo
+  sections:
+  - sec-01-07-porto-cesareo-und-gallipoli
+- id: pl-torre-inserraglio
+  name: Torre Inserraglio
+  kind: Küstenpunkt
+  short: Südlicher Rand des von der Gemeinde beschriebenen Meeresschutzgebiets Porto Cesareo
+  sections:
+  - sec-01-07-porto-cesareo-und-gallipoli
