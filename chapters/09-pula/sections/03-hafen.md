@@ -23,6 +23,8 @@ Ansteuerung, Hafenbecken, Marinas, Militär- und Werftbereiche, Einklarieren.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.10, S. 469–470. Zahlen, Wind- und Funkangaben: 7 von 7 in der Quelle bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 Ein Wellenbrecher von Rt Kumpar nach NNW verengt die Einfahrt auf etwa 450 m. Die Inselchen Sveta Katarina und Sveti Andrija und die flache Landzunge Sveti Petar mit einem Zementwerk teilen den Hafen in einen äußeren und einen inneren Teil. Die Insel Uljanik teilt den inneren Hafen noch einmal; dort liegen eine Marina, der Marinestützpunkt und mehrere Umschlaganlagen.

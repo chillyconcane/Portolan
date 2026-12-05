@@ -23,6 +23,8 @@ Rt Kamenjak, Bucht von Medulin mit Untiefen, Ankerplätze, Übergang zum Kvarner
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.9, S. 469. Zahlen, Wind- und Funkangaben: 8 von 8 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Rt Kamenjak (44°46'N, 13°55'E) ist die Südspitze Istriens, eine schmale, hügelige, 46 m hohe Landzunge. Sie ist nur bei sehr klarem Wetter auszumachen. Wer von Osten kommt, sieht zuerst die Glockentürme mehrerer Hügeldörfer und den Leuchtturm auf Hrid Porer. Das Dorf Premantura liegt auffällig 2,5 sm nördlich der Spitze. Auf dem Kap stehen nach der Vorlage eine Signalstation und ein Funkfeuer (Stand 2011).

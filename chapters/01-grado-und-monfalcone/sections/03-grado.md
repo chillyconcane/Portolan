@@ -23,6 +23,8 @@ Lagune von Grado, Zufahrten, Isonzo-Mündung, Hafen und Marinas von Monfalcone, 
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.4, S. 466; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 17.12, S. 427–431. Zahlen, Wind- und Funkangaben: 8 von 18 in der Quelle bestätigt; nicht gefunden: 0,9 m, 0,6 m, 3,5 m, 1 bis 3 m, 2 bis 4,5 m, 2 bis 2,5 m; nur in anderem Quellabschnitt: 18 m; 2 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Grado (45°40'N, 13°23'E) liegt als kleine Stadt und Badeort auf einer flachen Insel vor der Lagune. Ein Damm mit Straße verbindet sie mit dem Festland nördlich der Lagune; eine Brücke mit beweglichem Teil verbindet Stadt und Damm.
