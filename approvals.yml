@@ -461,3 +461,10 @@ entries:
   by: ploeffler
   commit: c1a6cf3cd30ff7242100435568fab0f65a450c23
   note: content_sha256=3dfb43294abf6890d3f4027f5184b69dec793bde614558ae718c684b674ce9f0
+- kind: image
+  id: img-05-03-caorle-ansicht
+  action: granted
+  at: '2026-12-05T23:26:40+00:00'
+  by: ploeffler
+  commit: 4918e44958364ca7ea6dd669ab6df5f10f568719
+  note: Bildfreigabe durch Peter im Projekt-Thread (05.12.2026, Antwort „übernehmen“) für die neu gezeichnete Küstenansicht im Ortsskizzen-Stil; png_sha256=8b12efcb657485f1df3d593bd228efa130abbb26270106251e1aef2635019071
