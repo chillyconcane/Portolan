@@ -274,3 +274,7 @@ cover:
   image: cover/front.png
   front: cover/front.png
   image_mode: finished
+
+# Plugins: aus den genutzten Funktionen des Buchs eingeschaltet (python scripts/plugins.py enable-used)
+plugins:
+  erinnerung: {}
