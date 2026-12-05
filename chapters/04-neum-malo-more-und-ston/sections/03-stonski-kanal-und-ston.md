@@ -23,6 +23,8 @@ Zaliv Klek-Neum, Grenzen und Durchfahrt, Malo more, Ston.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.4, S. 10. Zahlen, Wind- und Funkangaben: 7 von 7 in der Quelle bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 Der Stonski kanal (42°47'N, 17°47'E) ist eine tiefe Bucht am Südostende von Pelješac am Nordwestende des Koločepski kanal. Die Ufer steigen beidseits rasch an und schützen gegen NO- und SW-Wind.

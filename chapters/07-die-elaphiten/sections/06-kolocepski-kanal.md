@@ -23,6 +23,8 @@ Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.3, S. 10; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.4, S. 10. Zahlen, Wind- und Funkangaben: 7 von 9 in der Quelle bestätigt; nicht gefunden: 500 BRZ; nur in anderem Quellabschnitt: 20 m. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Der Koločepski kanal (42°42'N, 17°58'E) zieht von Rt Bat nach NW zwischen dem Festland und der Inselkette. Er ist zu jeder Jahreszeit leicht zugänglich und bietet fast auf ganzer Länge guten Ankergrund, weil er gegen NO und SW geschützt ist. Zugänge sind die Velika vrata im Süden, die Lopudska vrata in der Mitte und der Veliki Vratnik im Norden.

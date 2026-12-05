@@ -23,6 +23,8 @@ Polače, Pomena, Okuklje, Saplunara, Mljetski kanal, Nationalpark-Regeln.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.5, S. 10. Zahlen, Wind- und Funkangaben: 5 von 5 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Mljet (42°43'N, 17°40'E) liegt mit seiner Südostspitze Rt Gruj 3,5 sm südlich des Ostendes von Pelješac und reicht 20 sm nach WNW. Die Insel besteht aus einer Kette bewaldeter Hügel mit einer tiefen Senke etwa 6 sm vom Südostende. Die Nordseite ist überwiegend bebaut, die Südküste felsig und kahl. Höchster Punkt ist der Veliki Grad, 514 m, nahe der Mitte.
