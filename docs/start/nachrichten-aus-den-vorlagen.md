@@ -51,6 +51,7 @@ Klicks in den Chat-Vorlagen schicken eine Zeile Text und feste Daten: als Kennze
 | `Sicherung erstellen` | Gesamtsicherung als ZIP (Abschnitt „Gesamtsicherung“, #489) |
 | `Session sichern`, `Chat sichern`, `Chat speichern` | verfügbaren Gesprächsstand dauerhaft sichern (Abschnitt „Session sichern, laden und übernehmen“) |
 | `Session laden` | gesicherten Gesprächsstand lesend wieder aufnehmen |
+| `Serien ohne Rückfrage an`, `Serien ohne Rückfrage aus` | Rückfrage beim Anlegen einer Serie im Chat abschalten bzw. wieder einschalten (#997, Abschnitt „Serien“); dauerhaft über `Profil` (`confirm.series_create`) |
 | `Moduswechsel automatisch an`, `Moduswechsel automatisch aus` | Wechsel zwischen Gespräch und Manuskriptarbeit ohne bzw. mit Nachfrage, im laufenden Chat (Abschnitt „Gespräch und Manuskriptarbeit“); dauerhaft über `Profil` |
 | `Übergabe` | vorbereitete Übergabe in eine andere Umgebung mit geprüftem Arbeitsstand (`scripts/handover.py`, Abschnitt „Gespräch und Manuskriptarbeit“); speichert nichts |
 | `Session übernehmen` | Sicherungs-PR prüfen, Fehler analysieren, technische Reparatur versuchen, erneut prüfen und mergen |
