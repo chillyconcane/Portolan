@@ -1,0 +1,558 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: Orte des Manuskripts; Positionen nur aus dem Quelltext
+# (source: text; Minutenangaben NGA Pub. 132 (2020) ±1 sm, Feuerliste Pub. 113 (2011) ±0,2 sm). Keine Positionen für Inseln, Buchten und Berge.
+places:
+- id: pl-chios
+  name: Chios
+  aliases:
+  - Nisos Khios
+  kind: Insel
+  short: Felsige, gebirgige Insel westlich der Chios-Straße.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-suedkueste-masticho-und-kalamoti
+- id: pl-pelinaion
+  name: Pelinaion
+  aliases:
+  - Profitis Ilias
+  - Pelinaion Oros
+  kind: Berg
+  short: 1.297 m hoher Gipfel nahe dem Nordende von Chios.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-chios-strasse
+  name: Chios-Straße
+  aliases:
+  - Khios Strait
+  - Cesme Bogazi
+  kind: Meerenge
+  short: Meerenge zwischen Chios und dem türkischen Festland.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-04-02-suedkueste-masticho-und-kalamoti
+- id: pl-akra-vamvakas
+  name: Akra Vamvakas
+  aliases: []
+  kind: Kap
+  short: Spitze an der Nordostküste von Chios.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.5667
+    lon: 26.1333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 19.12, S. 282–283 (Minutenangabe)
+- id: pl-glastri
+  name: Glastri
+  aliases:
+  - Nisis Glastri
+  kind: Inselchen
+  short: Felsiges Inselchen mit Riff östlich von Akra Vamvakas.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-ormos-marmaro
+  name: Ormos Marmaro
+  aliases: []
+  kind: Bucht
+  short: Offene Bucht mit Kai, nur im Notfall zum Ankern.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-margarita
+  name: Margarita
+  aliases:
+  - Nisis Margarita
+  - Vrakonisi Margariti
+  kind: Inselchen
+  short: Inselchen mit Feuer vor der Ostspitze von Ormos Marmaro.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.56
+    lon: 26.1167
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19948, S. 340
+- id: pl-kardamyla
+  name: Kardamyla
+  aliases: []
+  kind: Ort
+  short: Ort mit Pier an Ormos Marmaro, Dienststelle der Küstenwache.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.545
+    lon: 26.11
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19950, S. 340
+- id: pl-strovillo
+  name: Strovillo
+  aliases:
+  - Nisis Strovillo
+  - Vrakhonisis Strovilo
+  kind: Inselchen
+  short: Kegelförmiges Inselchen mit Feuer vor der Nordostspitze von Chios.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.555
+    lon: 26.1633
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19946, S. 340
+- id: pl-akra-ayia-paraskevi
+  name: Akra Ayia Paraskevi
+  aliases: []
+  kind: Kap
+  short: Nordostspitze von Chios.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-agios-stefanos-chios
+  name: Agios Stefanos
+  aliases:
+  - Nisis Ayios Stefanos
+  kind: Inselchen
+  short: Niedriges Inselchen vor zwei Einbuchtungen der Ostküste.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-kolokithia-langada
+  name: Bucht Kolokithia bei Langada
+  aliases:
+  - Ormos Kolokithias
+  kind: Bucht
+  short: Bucht an der Ostküste mit Feuer an einer Spitze.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.48
+    lon: 26.1267
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19944, S. 340
+- id: pl-hafen-chios
+  name: Hafen Chios
+  aliases:
+  - Khios
+  - Limin Khiou
+  kind: Hafen
+  short: Durch Wellenbrecher geschützter Hafen vor der Stadt Chios.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.37
+    lon: 26.145
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19938, S. 340
+- id: pl-marina-chios
+  name: Marina Chios
+  aliases:
+  - Khios Marina
+  kind: Marina
+  short: Marina nördlich des Hafens, nur in der Feuerliste 2011.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 38.39
+    lon: 26.14
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19942, S. 340
+- id: pl-akra-ayia-eleni
+  name: Akra Ayia Eleni
+  aliases: []
+  kind: Kap
+  short: Niedrige Spitze 2,5 sm südsüdöstlich von Chios mit Kraftwerk und Öltanks.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-04-02-suedkueste-masticho-und-kalamoti
+  position:
+    lat: 38.3333
+    lon: 26.1667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 19.14, S. 282–283 (Minutenangabe)
+- id: pl-volissos
+  name: Volissos
+  aliases:
+  - Ormos Volissos
+  kind: Hafen
+  short: Kleiner flacher Hafen an der Westküste, Ort mit Burg 1 sm nördlich.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.4667
+    lon: 25.9183
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19911, S. 339
+- id: pl-akra-melanios
+  name: Akra Melanios
+  aliases: []
+  kind: Kap
+  short: Nordwestspitze von Chios mit rundem Turm und Küstenbank.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.55
+    lon: 25.8333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 19.11, S. 282–283 (Minutenangabe)
+- id: pl-akra-anapomera
+  name: Akra Anapomera
+  aliases: []
+  kind: Kap
+  short: Nordspitze von Chios.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.6
+    lon: 26.0
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 19.11, S. 282–283 (Minutenangabe)
+- id: pl-gertis
+  name: Gertis
+  aliases:
+  - Nisis Gertis
+  - Nisis Gevtis
+  kind: Inselchen
+  short: Felsiges Inselchen mit Feuer 1 sm östlich von Akra Anapomera.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-03-01-ueberblick
+  position:
+    lat: 38.6067
+    lon: 26.0267
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19908, S. 339
+- id: pl-akra-mesta
+  name: Akra Mesta
+  aliases: []
+  kind: Kap
+  short: Westende des südlichen Inselteils von Chios.
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.25
+    lon: 25.8667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 19.10, S. 282–283 (Minutenangabe)
+- id: pl-ormos-mesta
+  name: Ormos Mesta
+  aliases:
+  - Mesta
+  - Limenas
+  kind: Bucht
+  short: Bucht mit Kais und Pier an der Westküste; NGA-Länge verdruckt.
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-akra-oura
+  name: Akra Oura
+  aliases: []
+  kind: Kap
+  short: Westliche Einfahrtsspitze von Ormos Mesta mit Feuer und Wachturm.
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 38.3
+    lon: 25.9167
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19916, S. 339
+- id: pl-akra-mastikho
+  name: Akra Mastikho
+  aliases:
+  - Kap Masticho
+  kind: Kap
+  short: Hohe Südspitze von Chios.
+  sections:
+  - sec-04-02-suedkueste-masticho-und-kalamoti
+  position:
+    lat: 38.15
+    lon: 26.0167
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 19.10, S. 282–283 (Minutenangabe)
+- id: pl-venetiko
+  name: Venetiko
+  aliases:
+  - Nisis Venetiko
+  kind: Inselchen
+  short: Kegelförmiges Inselchen mit Feuer 1,2 sm südlich von Akra Mastikho.
+  sections:
+  - sec-04-02-suedkueste-masticho-und-kalamoti
+  position:
+    lat: 38.1267
+    lon: 26.0133
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19924, S. 339
+- id: pl-ormos-kalamotis
+  name: Ormos Kalamotis
+  aliases:
+  - Kalamoti
+  kind: Bucht
+  short: Bucht an der Südostküste mit Ankerplatz im Nordteil.
+  sections:
+  - sec-04-02-suedkueste-masticho-und-kalamoti
+- id: pl-akra-nenita
+  name: Akra Nenita
+  aliases: []
+  kind: Kap
+  short: Weiße Steilklippen mit Turmruine.
+  sections:
+  - sec-04-02-suedkueste-masticho-und-kalamoti
+- id: pl-megalos-limnionas
+  name: Megalos Limnionas
+  aliases: []
+  kind: Bucht
+  short: Große Bucht nördlich von Akra Nenita, Ankerplatz bei starkem Nordwind.
+  sections:
+  - sec-04-02-suedkueste-masticho-und-kalamoti
+- id: pl-vokaria
+  name: Vokaria
+  aliases:
+  - Vokarias
+  kind: Hafen
+  short: Kleiner Hafen an der Südostküste, nur nach Feuerliste 2011.
+  sections:
+  - sec-04-02-suedkueste-masticho-und-kalamoti
+  position:
+    lat: 38.2417
+    lon: 26.1067
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19928, S. 339
+- id: pl-kataraktis
+  name: Kataraktis
+  aliases: []
+  kind: Hafen
+  short: Kleiner Hafen an der Südostküste, nur nach Feuerliste 2011.
+  sections:
+  - sec-04-02-suedkueste-masticho-und-kalamoti
+  position:
+    lat: 38.265
+    lon: 26.1
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19930, S. 339
+- id: pl-agia-ermioni
+  name: Agia Ermioni
+  aliases:
+  - Ayia Ermioni
+  kind: Hafen
+  short: Kleiner Hafen an der Ostküste, nur nach Feuerliste 2011.
+  sections:
+  - sec-04-02-suedkueste-masticho-und-kalamoti
+  position:
+    lat: 38.3
+    lon: 26.15
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19932.1, S. 340
+- id: pl-fener-adasi
+  name: Fener Adasi
+  aliases:
+  - Sungukaya Adasi
+  kind: Inselchen
+  short: Türkisches Inselchen mit Feuer im Südteil der Chios-Straße.
+  sections:
+  - sec-04-02-suedkueste-masticho-und-kalamoti
+  position:
+    lat: 38.2933
+    lon: 26.195
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19984, S. 341
+- id: pl-bogaz-adasi
+  name: Bogaz Adasi
+  aliases: []
+  kind: Inselchen
+  short: Türkisches Inselchen 0,7 sm östlich von Fener Adasi.
+  sections:
+  - sec-04-02-suedkueste-masticho-und-kalamoti
+- id: pl-ak-burun
+  name: Ak Burun
+  aliases: []
+  kind: Kap
+  short: Türkische Südosteinfahrt der Chios-Straße, Wrack 2 sm südsüdöstlich.
+  sections:
+  - sec-04-02-suedkueste-masticho-und-kalamoti
+  position:
+    lat: 38.2667
+    lon: 26.2333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 19.16, S. 282–283 (Minutenangabe)
+- id: pl-oinousses
+  name: Oinousses
+  aliases:
+  - Nisoi Oinousai
+  - Nisis Oinousai
+  - Oinoussa
+  kind: Inselgruppe
+  short: Inselgruppe an der Nordeinfahrt der Chios-Straße.
+  sections:
+  - sec-02-01-ueberblick
+  - sec-01-01-ueberblick
+  - sec-03-01-ueberblick
+- id: pl-pasas
+  name: Pasas
+  aliases:
+  - Nisis Pasha
+  - Nisidha Pasas
+  kind: Insel
+  short: Östliche Insel von Oinousses mit Feuer am Südostende.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-feuer-pasas
+  name: Feuer Pasas
+  aliases: []
+  kind: Feuer
+  short: Feuer am Südostende von Pasas.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.5017
+    lon: 26.295
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19968, S. 340
+- id: pl-vatos
+  name: Vatos
+  aliases:
+  - Nisis Vatos
+  kind: Inselchen
+  short: 43 m hohes Inselchen südlich von Pasas.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-hafen-oinousses
+  name: Hafen Oinousses
+  aliases:
+  - Limin Oinousson
+  - Mandraki
+  - Mandhraki
+  kind: Hafen
+  short: Kleinfahrzeughafen in der Bucht Limin Oinousson am Südufer der Hauptinsel.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.51
+    lon: 26.22
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19956, S. 340
+- id: pl-prasso
+  name: Prasso
+  aliases: []
+  kind: Inselchen
+  short: Inselchen westlich des Hafens mit Sektorenfeuer.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 38.525
+    lon: 26.1833
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19952, S. 340
+- id: pl-spalmatori
+  name: Dhiavlos Spalmatori
+  aliases: []
+  kind: Passage
+  short: Passage zwischen Oinousses und Chios, mindestens 0,9 sm breit.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-egri-liman
+  name: Egri-Liman-Kanal
+  aliases: []
+  kind: Passage
+  short: 3,5 sm breite Passage zwischen Pasas und dem türkischen Festland.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-psara
+  name: Psara
+  aliases:
+  - Nisos Psara
+  kind: Insel
+  short: Kleine Insel mit 531 m hohem Gipfel nahe dem Nordende.
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-antipsara-lageangabe-der-quelle
+- id: pl-akra-ayios-yeoryios-psara
+  name: Akra Ayios Yeoryios
+  aliases:
+  - Akra Ayios Yeoryiou
+  kind: Kap
+  short: Südostspitze von Psara mit Feuer.
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 38.535
+    lon: 25.61
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19900, S. 339
+- id: pl-akra-trifilli
+  name: Akra Trifilli
+  aliases: []
+  kind: Kap
+  short: Südende einer schmalen Halbinsel westlich des Hafens von Psara.
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-hafen-psara
+  name: Hafen Psara
+  aliases:
+  - Limin Psaran
+  - Ormar Psaron
+  kind: Hafen
+  short: Kleinfahrzeughafen am Kopf von Limin Psaran, durch zwei Molen geschützt.
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 38.54
+    lon: 25.5683
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 19904, S. 339
+- id: pl-antipsara
+  name: Antipsara
+  aliases:
+  - Nisis Andipsara
+  kind: Insel
+  short: 150 m hohe Insel westlich von Psara; NGA-Koordinaten widersprüchlich.
+  sections:
+  - sec-05-02-antipsara-lageangabe-der-quelle

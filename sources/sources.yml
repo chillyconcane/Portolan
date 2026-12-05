@@ -431,3 +431,87 @@ references:
       - 12
       - 4
   note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
+- id: src-web-hcg-limenikes-arxes
+  type: webpage
+  title: Ευρετήριο Λιμενικών Αρχών (Verzeichnis der Hafenbehörden)
+  author:
+  - literal: Hellenische Küstenwache (Λιμενικό Σώμα – Ελληνική Ακτοφυλακή)
+  URL: https://www.hcg.gr/el/epikoinwnia/authority_list/
+  accessed: &id951
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026), im Browser direkt gelesen; automatische Abrufe werden gesperrt (403). Kontaktdaten bewusst nicht übernommen.
+  gw:
+    kind: web
+- id: src-web-filotis-gr4130001
+  type: webpage
+  title: 'Natura 2000 GR4130001: Voreia Chios kai Nisoi Oinousses kai Paraktia Thalassia Zoni (Standarddatenbogen)'
+  author:
+  - literal: Biotopdatenbank Filotis, Nationale Technische Universität Athen
+  URL: https://filotis.itia.ntua.gr/biotopes/c/GR4130001/
+  accessed: *id951
+  note: Gibt den amtlichen Natura-2000-Datenbogen wieder (Stand 01.05.2009); am 05.12.2026 direkt gelesen. EEA-Seite nicht erreichbar (503).
+  gw:
+    kind: web
+- id: src-web-filotis-gr4130002
+  type: webpage
+  title: 'Natura 2000 GR4130002: Nisia Antipsara kai Nisides Daskalio, Mastrogiorgi, Prasonisi, Kato Nisi, Mesiako, Koutsoulia (Standarddatenbogen)'
+  author:
+  - literal: Biotopdatenbank Filotis, Nationale Technische Universität Athen
+  URL: https://filotis.itia.ntua.gr/biotopes/c/GR4130002/
+  accessed: *id951
+  note: Gibt den amtlichen Natura-2000-Datenbogen wieder (Stand 01.05.2009); am 05.12.2026 direkt gelesen.
+  gw:
+    kind: web
+- id: src-web-filotis-gr4130003
+  type: webpage
+  title: 'Natura 2000 GR4130003: Voreia Chios (Standarddatenbogen)'
+  author:
+  - literal: Biotopdatenbank Filotis, Nationale Technische Universität Athen
+  URL: https://filotis.itia.ntua.gr/biotopes/c/GR4130003/
+  accessed: *id951
+  note: Gibt den amtlichen Natura-2000-Datenbogen wieder (erfasst 01.07.2009); am 05.12.2026 direkt gelesen.
+  gw:
+    kind: web
+- id: src-web-filotis-gr4130004
+  type: webpage
+  title: 'Natura 2000 GR4130004: Nisida Venetiko (Standarddatenbogen)'
+  author:
+  - literal: Biotopdatenbank Filotis, Nationale Technische Universität Athen
+  URL: https://filotis.itia.ntua.gr/biotopes/c/GR4130004/
+  accessed: *id951
+  note: Gibt den amtlichen Natura-2000-Datenbogen wieder (erfasst 01.10.2009); am 05.12.2026 direkt gelesen.
+  gw:
+    kind: web
+- id: src-web-sailingissues-chios
+  type: webpage
+  title: Chios island – Chios guide to sailing holidays and yacht charters
+  author:
+  - literal: Sailingissues.com
+  URL: https://sailingissues.com/greekislands/chios.html
+  accessed: *id951
+  note: Ergänzende Quelle, nur Hinweis (Quellenabgleich 05.12.2026); am 05.12.2026 direkt gelesen (Chios, Psara, Antipsara, Oinousses).
+  gw:
+    kind: web
+- id: src-web-wikipedia-oinousses
+  type: webpage
+  title: Oinousses
+  author:
+  - literal: Wikipedia
+  URL: https://en.wikipedia.org/wiki/Oinousses
+  accessed: *id951
+  note: Ergänzende Quelle (Quellenabgleich 05.12.2026); am 05.12.2026 direkt gelesen.
+  gw:
+    kind: web
+- id: src-web-wikipedia-psara
+  type: webpage
+  title: Psara
+  author:
+  - literal: Wikipedia
+  URL: https://en.wikipedia.org/wiki/Psara
+  accessed: *id951
+  note: Ergänzende Quelle (Quellenabgleich 05.12.2026); am 05.12.2026 direkt gelesen.
+  gw:
+    kind: web
