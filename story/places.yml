@@ -191,6 +191,7 @@ places:
   kind: Bucht
   short: Große Bucht an der Südseite von Limnos.
   sections:
+  - sec-02-01-ueberblick
   - sec-03-01-ueberblick
   - sec-03-02-ankergrund-sperrraum-und-ostgefahren
 - id: pl-akra-velanidhia
