@@ -2011,6 +2011,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-05T04:37:08Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
@@ -3188,6 +3195,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-05T04:41:07Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
@@ -3479,6 +3493,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-05T04:42:05Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
