@@ -56,6 +56,20 @@ Bewusst anders als die warmen, schraffierten Gebietsskizzen: Die Ortsskizzen sol
 
 **Dateien und Freigabe:** je Skizze SVG als Master und PNG als Vorschau, Herkunft und Rohgrafik in den Bildmetadaten. Freigabe je Skizze durch den Benutzer.
 
+## Fotos in den Abschnitten (Entscheidung 5.12.2026)
+
+Gilt für die FOTO-Aufträge aus #265 und jedes weitere Foto eines echten Orts, Leuchtfeuers oder Hafens. Rangfolge:
+
+1. **Freies Foto suchen:** in allen Quellen aus [`research/quellen/quellen.yml`](../research/quellen/quellen.yml) zum Ort (amtliche Stellen, Tourismusverbände, Nationalparks, Marinas, Revierportale, Presse), dazu Wikimedia Commons, Mapillary und Panoramax. Suche über Name und Koordinaten.
+   - frei (gemeinfrei, CC0, CC BY, CC BY-SA): verwendbar, mit Nachweis
+   - nur mit Erlaubnis (etwa Marina- oder Tourismusfoto): als Kandidat vormerken und eine Anfrage beim Rechteinhaber vorschlagen; verwenden erst nach schriftlicher Zusage
+   - unklar oder verboten: nur als Hinweis notieren, nicht verwenden
+2. **NGA-Foto selbst:** zulässig als US-Regierungswerk, sofern beim Bild kein fremder Bildnachweis steht.
+3. **Eigene Zeichnung oder eigenes Foto:** Zeichnung im Stil der Ortsskizzen, nicht abgepaust.
+4. **Nie:** KI-generierte Fotos echter Objekte; Bilder aus Google Street View oder Google Maps (laut Google-Richtlinien für Druck und Führer ausgeschlossen).
+
+Immer: Die Rohgrafik bleibt als Beleg mit Herkunft erhalten. Das Buchfoto muss dasselbe Objekt zeigen und möglichst aktuell sein; zum Abgleich darf auch Street View dienen. Nachweis je Bild (Urheber, Lizenz, Link). Geprüfte Bildrechte einer Quelle in deren `terms` in `quellen.yml` nachtragen. Freigabe je Bild durch den Benutzer.
+
 ## Website-Skin
 
 `theme.css` nutzt den vorgesehenen projektspezifischen Überschreibungsweg des vorhandenen Templates `templates/site/base.html`, aufbauend auf dem Thema `revier`. Die verwalteten Programmtemplates bleiben unangetastet. Die frühere Musterseite `portolan.html` (21 Bände der entfernten XX-Serien) ist entfallen; die Website entsteht aus `scripts/build_site.py`. Der Filter verwendet das vorhandene `site.js`.
