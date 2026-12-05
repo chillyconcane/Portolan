@@ -403,3 +403,31 @@ references:
       - 12
       - 4
   note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
+- id: src-web-wikipedia-kasos
+  type: webpage
+  title: Kasos
+  author:
+  - literal: Wikipedia
+  URL: https://en.wikipedia.org/wiki/Kasos
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Ergänzende Quelle; nur zum Höhenabgleich des Priona (Recherche-Block 2.1), nicht im Manuskript zitiert.
+  gw:
+    kind: web
+- id: src-web-hcg-limenikes-arxes
+  type: webpage
+  title: 'Λιμενικές Αρχές (Verzeichnis der Hafenbehörden)'
+  author:
+  - literal: Hellenische Küstenwache
+  URL: https://www.hcg.gr/el/epikoinwnia/limenikes-arxes/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Quelle; am 05.12.2026 nur über einen Suchmaschinenauszug gelesen, Seite selbst aus der Arbeitsumgebung nicht erreichbar. Zuständigkeiten in den Recherche-Blöcken, Kontaktdaten nicht übernommen.
+  gw:
+    kind: web
