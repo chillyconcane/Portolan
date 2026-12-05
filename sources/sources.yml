@@ -431,3 +431,171 @@ references:
       - 12
       - 4
   note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
+- id: src-web-olne-kymi
+  type: webpage
+  title: Kimi Branch
+  author:
+  - literal: Οργανισμός Λιμένων Νήσου Ευβοίας (OLNE)
+  URL: https://olne.gr/en/company/olne-offices/kimi-branch
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtlich (Hafengesellschaft). Nur über Suchauszug geprüft; Seite aus der Arbeitsumgebung nicht abrufbar.
+  gw:
+    kind: web
+- id: src-web-parlament-kymi
+  type: webpage
+  title: Dokument 13190860 zum Hafen Kymi
+  author:
+  - literal: Griechisches Parlament
+  URL: https://www.hellenicparliament.gr/UserFiles/c0d5184d-7550-4265-8e0b-078e1bc7375a/13190860.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtlich. Nennt Einstufung als Hafen von übergeordnetem Interesse, Betreiber OLNE und Planungsträger TAIPED (FEK Β' 1776/2023). Nur über Suchauszug geprüft.
+  gw:
+    kind: web
+- id: src-web-ferryhopper-kymi
+  type: webpage
+  title: 'Κύμη: Λιμάνι και ακτοπλοϊκά δρομολόγια'
+  author:
+  - literal: Ferryhopper
+  URL: https://www.ferryhopper.com/el/destinations/kymi
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Ergänzend, Fährlinien. Nur über Suchauszug geprüft.
+  gw:
+    kind: web
+- id: src-web-gtp-kymi
+  type: webpage
+  title: Kymi Port
+  author:
+  - literal: Greek Travel Pages (GTP)
+  URL: https://gtp.gr/KymiPort
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Ergänzend (Hafenstation der Küstenwache). Nur über Suchauszug geprüft.
+  gw:
+    kind: web
+- id: src-web-tovima-mantoudi-2025
+  type: webpage
+  title: Cargo Ship Runs Aground at Mantoudi Port in Evia (September 2025)
+  author:
+  - literal: To Vima
+  URL: https://www.tovima.com/society/cargo-ship-runs-aground-at-mantoudi-port-in-evia/amp/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Ergänzend, Presse. Nur über Suchauszug geprüft.
+  gw:
+    kind: web
+- id: src-web-gtp-mantoudi
+  type: webpage
+  title: Mantoudi Port
+  author:
+  - literal: Greek Travel Pages (GTP)
+  URL: https://gtp.gr/PortPage.asp?id=65140
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Ergänzend (Hafenstation Mantoudi). Nur über Suchauszug geprüft; nur im Recherche-Block.
+  gw:
+    kind: web
+- id: src-web-eea-gr2420009
+  type: webpage
+  title: Nisides Skyrou kai thalassia periochi (GR2420009)
+  author:
+  - literal: Europäische Umweltagentur (EEA), EUNIS
+  URL: https://eunis.eea.europa.eu/sites/GR2420009
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtlich, Natura-2000-Datenbogen. Nur über Suchauszug geprüft.
+  gw:
+    kind: web
+- id: src-web-noonsite-linaria
+  type: webpage
+  title: Linaria Port
+  author:
+  - literal: Noonsite
+  URL: https://www.noonsite.com/?p=73331405
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Ergänzend, Segelplattform; Angaben nicht übernommen, nur im Recherche-Block.
+  gw:
+    kind: web
+- id: src-web-cruiserswiki-skyros-marina
+  type: webpage
+  title: Skyros Marina
+  author:
+  - literal: CruisersWiki
+  URL: https://www.cruiserswiki.org/wiki/Skyros_Marina
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Ergänzend, Segelplattform; Angaben nicht übernommen, nur im Recherche-Block.
+  gw:
+    kind: web
+- id: src-web-govuk-brooke-2015
+  type: webpage
+  title: 'First World War Centenary: Rupert Brooke on Skyros, Greece'
+  author:
+  - literal: GOV.UK
+  URL: https://gov.uk/government/news/first-world-war-centenary-rupert-brooke-on-skyros-greece
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtlich (britische Regierung). Nur über Suchauszug geprüft.
+  gw:
+    kind: web
+- id: src-web-greeka-brooke
+  type: webpage
+  title: Rupert Brooke Grave
+  author:
+  - literal: Greeka
+  URL: https://www.greeka.com/sporades/skyros/skyros-excursions/rupert-brooke-grave.htm
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Ergänzend. Nur über Suchauszug geprüft.
+  gw:
+    kind: web
+- id: src-web-wikipedia-skyros-airport
+  type: webpage
+  title: Skyros Island National Airport
+  author:
+  - literal: Wikipedia
+  URL: https://en.wikipedia.org/wiki/Skyros_Island_National_Airport
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Ergänzend. Nur über Suchauszug geprüft.
+  gw:
+    kind: web
