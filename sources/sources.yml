@@ -505,3 +505,23 @@ references:
   note: Ergänzend, nur Hinweis; im Text nicht zitiert.
   gw:
     kind: web
+- id: src-web-necca-thermaikos
+  type: webpage
+  title: Μονάδα Διαχείρισης Προστατευόμενων Περιοχών Κεντρικής Μακεδονίας (Schutzgebiete Thermaischer Golf)
+  author:
+  - literal: NECCA, Organisation für Natur und Klimawandel
+  URL: https://necca.gov.gr/mdpp/m-d-ethnikon-koroneias-volvis-kerkinis-thermaikou-kai-prostatevomenon-periochon-kentrikis-makedonias/
+  accessed: *id_therm
+  note: Amtliche Schutzgebietsverwaltung; am 05.12.2026 direkt gelesen.
+  gw:
+    kind: web
+- id: src-hnhs-navwarn-1491-2026
+  type: webpage
+  title: '1491/2026 – North Aigaio Sea. Thermaikos Gulf. Light unlit (4.12.2026)'
+  author:
+  - literal: Hellenic Navy Hydrographic Service
+  URL: https://hnhs.gr/en/1491-2026-north-aigaio-sea-thermaikos-gulf-light-unlit/
+  accessed: *id_therm
+  note: Amtliche nautische Warnung; vorübergehend, im Text nicht zitiert.
+  gw:
+    kind: web

@@ -149,6 +149,7 @@ places:
   aliases:
   - Akra Megalo Emvolo
   - Akra Megalo Emvolon
+  - Megalo Karabournou
   kind: Kap
   short: Klippiges, befeuertes Kap mit alter Befestigung.
   sections:
@@ -174,6 +175,7 @@ places:
   aliases:
   - Akra Epanomis
   - Akra Epanomi
+  - Mytikas
   kind: Kap
   short: Sehr niedrige, befeuerte Spitze mit Sandzunge und Wracks.
   sections:
@@ -189,6 +191,7 @@ places:
   name: Tourla
   aliases:
   - Akra Tourla
+  - Tuzla
   kind: Kap
   short: Niedrige Sandnehrung 7,1 sm nordwestlich von Epanomi.
   sections:
@@ -227,3 +230,10 @@ places:
   short: Kleiner Molenhafen nordnordwestlich der Kanaleinfahrt.
   sections:
   - sec-03-02-nea-moudania-und-potidea
+  position:
+    lat: 40.2383
+    lon: 23.28
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: Kopf der östlichen Innenmole, Navwarn 1491/2026 des Hydrographischen Dienstes
