@@ -1,0 +1,16 @@
+[
+  {
+    "file": "research/graphics/mitteldalmatien/FOTO-split-harbor-croatia-sec-02-02-split-pub132-pdf170.jpeg",
+    "kind": "FOTO",
+    "caption_original": "Split Harbor, Croatia",
+    "source": "NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024)",
+    "pdf_page": 170,
+    "printed_page": 172,
+    "book": "buch/test-mitteldalmatien",
+    "section_id": "sec-02-02-split",
+    "sha256": "825ea56964297c1a8fa7ede74516b7c198f0472dc862ec4f45795f47f983def4",
+    "check": "byte-gleich mit dem Bildobjekt der PDF (xref 687)",
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+  }
+]

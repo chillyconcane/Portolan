@@ -23,6 +23,8 @@ Biševo mit der Blauen Grotte, Sveti Andrija, Brusnik, Jabuka, Hridi Lukavci.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.15, S. 10; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.14, S. 10. Zahlen, Wind- und Funkangaben: 2 von 3 in der Quelle bestätigt; nicht gefunden: 4,5 sm. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Biševo (42°58'N, 16°01'E) ist hügelig und bewaldet. Die kleine Insel steigt steil zu ihrem Gipfel von 239 m nahe dem Südostende an. An der Spitze eines kleinen Vorsprungs an der Nordostseite steht ein Leuchtfeuer.

@@ -23,6 +23,8 @@ Brücken und Fahrwasser, Marinas, Trogirski zaliv, Drvenicki kanal.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.28, S. 171. Zahlen, Wind- und Funkangaben: 8 von 12 in der Quelle bestätigt; nur in anderem Quellabschnitt: 0,8 sm, 0,8 sm, 18 m, 0,5 kn. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 - **Veli Drvenik** (43°27'N, 16°10'E), höchster Punkt Brdo Buhaj 181 m im Nordosten, ist im Osten bewaldet, im Süden mit Oliven bebaut; 1 sm westlich des Gipfels steht eine auffällige Kapelle. Am Ende der Luka Drvenik an der Nordwestküste liegt das Dorf Drvenik mit kleinem Hafen; vor der Einfahrt ankert man auf 46 m, Sand und Kies. 1 sm SO der Südwestspitze liegen Orud (29 m) und Mačaknar auf einer Bank.

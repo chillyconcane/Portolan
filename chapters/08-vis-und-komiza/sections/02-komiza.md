@@ -23,6 +23,8 @@ Hafen Vis, Komiža, ehemaliges Militärgebiet, Ankerbuchten der Südküste.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.14, S. 10. Zahlen, Wind- und Funkangaben: 5 von 5 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Der große, tiefe Zaliv Komiža öffnet sich dicht nördlich von Rt Stupišće. Im Nordostteil liegt die Stadt Komiža mit einem kleinen, durch eine Mole geschützten Hafen. Größere Schiffe ankern etwa 0,4 sm südlich oder 0,3 sm westlich des Molenkopfs auf 21 bis 40 m, Schlick und Sand. Vorsicht: Zum Ufer hin nimmt die Tiefe rasch ab. Der Hafen hört nach der Vorlage UKW-Kanal 10 und 16 ab (Stand 2011).
