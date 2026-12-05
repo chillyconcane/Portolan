@@ -431,3 +431,67 @@ references:
       - 12
       - 4
   note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
+- id: src-web-imo-a827
+  type: webpage
+  title: 'Resolution A.827(19) Rev.1: Ships'' routeing (Area to be avoided, North Sporades)'
+  author:
+  - literal: International Maritime Organization (IMO)
+  URL: https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.827(19) Rev.1.pdf
+  accessed: &id005
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026). Abruf über Suchauszug; Dokument aus der Arbeitsumgebung nicht direkt abrufbar. Heutige Gültigkeit nicht bestätigt.
+  gw:
+    kind: web
+- id: src-web-sailingissues-skiathos
+  type: webpage
+  title: Skiathos sailing holidays
+  author:
+  - literal: Sailingissues.com
+  URL: https://sailingissues.com/greekislands/skiathos.html
+  accessed: *id005
+  note: Ergänzende Quelle, nur Hinweis (Quellenabgleich 05.12.2026, Suchauszug).
+  gw:
+    kind: web
+- id: src-web-noonsite-patitiri
+  type: webpage
+  title: Patitiri (Alonnisos)
+  author:
+  - literal: Noonsite
+  URL: https://www.noonsite.com/place/greece/evia-northern-sporades/patitiri-alonnisos/
+  accessed: *id005
+  note: Ergänzende Quelle, nur Hinweis (Quellenabgleich 05.12.2026, Suchauszug).
+  gw:
+    kind: web
+- id: src-web-mysea-patitiri
+  type: webpage
+  title: Patitiri, Alonissos
+  author:
+  - literal: mySea
+  URL: https://my-sea.com/de/poi/griechenland/nordliche-sporaden/alonissos/patitiri/patitiri/a2829f4a-07d2-475e-8642-f72bf79666ed
+  accessed: *id005
+  note: Ergänzende Quelle, nur Hinweis (Quellenabgleich 05.12.2026, Suchauszug).
+  gw:
+    kind: web
+- id: src-web-wikipedia-piperi
+  type: webpage
+  title: Piperi (island)
+  author:
+  - literal: Wikipedia
+  URL: https://en.wikipedia.org/wiki/Piperi_(island)
+  accessed: *id005
+  note: Ergänzende Quelle, nur Hinweis (Quellenabgleich 05.12.2026, Suchauszug).
+  gw:
+    kind: web
+- id: src-web-lonelyplanet-alonnisos-park
+  type: webpage
+  title: National Marine Park of Alonnisos Northern Sporades
+  author:
+  - literal: Lonely Planet
+  URL: https://www.lonelyplanet.com/points-of-interest/national-marine-park-of-alonnisos-northern-sporades/1388865
+  accessed: *id005
+  note: Ergänzende Quelle, nur Hinweis (Quellenabgleich 05.12.2026, Suchauszug).
+  gw:
+    kind: web

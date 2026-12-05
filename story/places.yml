@@ -1,0 +1,478 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: Orte des Manuskripts; Positionen nur aus dem Quelltext
+# (source: text; Minutenangaben NGA Pub. 132 (2020) ±1 sm, Feuerliste Pub. 113 (2011) ±0,2 sm). Keine Positionen für Inseln, Buchten, Golfe und Meerengen.
+places:
+- id: pl-skiathos-insel
+  name: Skiathos
+  aliases:
+  - Nisos Skiathos
+  kind: Insel
+  short: Westliche Insel der Nördlichen Sporaden, gebirgig und bewaldet.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-skiathos-strasse-und-lefteris
+- id: pl-skiathos-hafen
+  name: Skiathos (Stadt und Hafen)
+  aliases:
+  - Ormos Skiathou
+  kind: Hafen
+  short: Kleiner Hafen mit Kais am Nordufer der Bucht von Skiathos.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 39.1617
+    lon: 23.4933
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16505, Lage des Feuers
+- id: pl-akra-kastro
+  name: Akra Kastro
+  kind: Kap
+  short: Nordende von Skiathos, Felsen bis 32 m davor.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-repi
+  name: Repi
+  aliases:
+  - Nisis Repi
+  - Nisis Repion
+  kind: Insel
+  short: Inselchen mit Feuer, äußere Gefahr an der Ostseite der Bucht von Skiathos.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-tsougria
+  name: Tsougria
+  aliases:
+  - Nisis Tsoungria
+  kind: Insel
+  short: 89 m hohe äußere Gefahr in der südlichen Anfahrt nach Skiathos.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-skiathos-strasse
+  name: Skiathos-Straße
+  aliases:
+  - Dhiavlos Skiathou
+  kind: Meerenge
+  short: Durchfahrt zwischen Magnisia und Skiathos, mindestens 18 m im Fahrwasser.
+  sections:
+  - sec-01-02-skiathos-strasse-und-lefteris
+- id: pl-akra-sipias
+  name: Akra Sipias
+  kind: Kap
+  short: Steiles, dunkles Kap mit Feuer am Nordwesteingang der Skiathos-Straße.
+  sections:
+  - sec-01-02-skiathos-strasse-und-lefteris
+  position:
+    lat: 39.1833
+    lon: 23.35
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16520, Lage des Feuers
+- id: pl-akra-arapis
+  name: Akra Arapis
+  kind: Kap
+  short: Südwestlicher Eingangspunkt der Skiathos-Straße.
+  sections:
+  - sec-01-02-skiathos-strasse-und-lefteris
+- id: pl-lefteris
+  name: Lefteris
+  aliases:
+  - Ifalos Levkari
+  - Ifalos Levtheris
+  kind: Untiefe
+  short: Felsuntiefe mit Einzelgefahrenbake am Südende der Skiathos-Straße.
+  sections:
+  - sec-01-02-skiathos-strasse-und-lefteris
+  position:
+    lat: 39.14
+    lon: 23.3433
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16524, Lage des Feuers
+- id: pl-agia-eleni
+  name: Agia Eleni
+  aliases:
+  - Ifalos Ayia Eleni
+  kind: Untiefe
+  short: Untiefe mit 2,5 m vor dem Südwestende von Skiathos.
+  sections:
+  - sec-01-02-skiathos-strasse-und-lefteris
+- id: pl-skopelos-insel
+  name: Skopelos
+  aliases:
+  - Nisos Skopelos
+  kind: Insel
+  short: 680 m hohe, fruchtbare und dicht bewaldete Insel.
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-westkueste-und-inselpassagen
+  - sec-03-01-ueberblick
+- id: pl-skopelos-hafen
+  name: Skopelos (Stadt und Hafen)
+  aliases:
+  - Ormos Skopelou
+  kind: Hafen
+  short: Kleiner Hafen hinter zwei Wellenbrechern in der nach Norden offenen Bucht.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.125
+    lon: 23.735
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16492, Lage des Feuers
+- id: pl-akra-kiourto
+  name: Akra Kiourto
+  kind: Kap
+  short: Ostende von Skopelos.
+  sections:
+  - sec-02-02-westkueste-und-inselpassagen
+  - sec-04-01-ueberblick
+  position:
+    lat: 39.1167
+    lon: 23.8
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 16.12, Minutenangabe
+- id: pl-akra-stafilos
+  name: Akra Stafilos
+  kind: Kap
+  short: Rötliches, auffälliges Kap an der Südküste von Skopelos.
+  sections:
+  - sec-02-02-westkueste-und-inselpassagen
+- id: pl-akra-miti
+  name: Akra Miti
+  kind: Kap
+  short: Südwestende von Skopelos.
+  sections:
+  - sec-02-02-westkueste-und-inselpassagen
+- id: pl-dhasia
+  name: Dhasia
+  aliases:
+  - Nisis Dasa
+  kind: Insel
+  short: 107 m hohes, bewaldetes Inselchen vor der Westküste von Skopelos.
+  sections:
+  - sec-02-02-westkueste-und-inselpassagen
+- id: pl-strongylo
+  name: Strongylo
+  aliases:
+  - Nisis Strongilo
+  kind: Insel
+  short: 38 m hohes Inselchen westsüdwestlich von Dhasia.
+  sections:
+  - sec-02-02-westkueste-und-inselpassagen
+- id: pl-kasidha
+  name: Kasidha
+  aliases:
+  - Vrakhos Kasidha
+  kind: Felsen
+  short: Über Wasser liegender Felsen nordwestlich von Dhasia.
+  sections:
+  - sec-02-02-westkueste-und-inselpassagen
+- id: pl-paximada
+  name: Paximada
+  aliases:
+  - Nisis Paximadha
+  kind: Insel
+  short: Kahles Inselchen mit Unterwasserfelsen, äußere Gefahr vor der Westküste von Skopelos.
+  sections:
+  - sec-02-02-westkueste-und-inselpassagen
+- id: pl-skopelos-strasse
+  name: Skopelos-Straße
+  aliases:
+  - Dhiavlos Skopelou
+  kind: Meerenge
+  short: Empfohlene Durchfahrt zwischen Skiathos und Skopelos.
+  sections:
+  - sec-02-02-westkueste-und-inselpassagen
+- id: pl-akra-gourouni
+  name: Akra Gourouni
+  kind: Kap
+  short: Nordende von Skopelos mit Feuer 0,5 sm westsüdwestlich.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 39.2167
+    lon: 23.6167
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 16.11, Minutenangabe
+- id: pl-loutraki
+  name: Loutraki
+  aliases:
+  - Glossa (Hafen)
+  - Ormos Glossa
+  kind: Hafen
+  short: Kleinfahrzeughafen unterhalb von Glossa.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 39.1633
+    lon: 23.6133
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16484, Lage des Feuers
+- id: pl-glossa
+  name: Glossa
+  kind: Dorf
+  short: Dorf mit auffälliger Kirche auf dem Hügel über Loutraki.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-klima
+  name: Klima
+  kind: Dorf
+  short: Dorf südöstlich von Loutraki.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-neo-klima
+  name: Neo Klima
+  kind: Hafen
+  short: Kleiner Hafen mit zwei Molen an der Westküste von Skopelos.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 39.1367
+    lon: 23.6433
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16486, Lage des Feuers
+- id: pl-alonnisos-strasse
+  name: Alonnisos-Straße
+  aliases:
+  - Dhiavlos Alonnisou
+  - Dhiavlos Iliodhromias
+  kind: Meerenge
+  short: Durchfahrt zwischen Skopelos und Alonnisos mit drei Fahrwassern.
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-agios-georgios
+  name: Agios Georgios
+  aliases:
+  - Nisis Ayios Yeoryios
+  kind: Insel
+  short: Inselchen in der Alonnisos-Straße, von Felsuntiefen gesäumt.
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-mikro
+  name: Mikro
+  aliases:
+  - Nisis Mikro
+  kind: Insel
+  short: Befeuertes Inselchen in der Alonnisos-Straße.
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-alonnisos
+  name: Alonnisos
+  aliases:
+  - Iliodhromia
+  kind: Insel
+  short: Überwiegend kahle, hügelige Insel, Gipfel 476 m.
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-patitiri-und-nationalpark
+  - sec-05-01-ueberblick
+  - sec-06-01-ueberblick
+- id: pl-akra-telion
+  name: Akra Telion
+  kind: Kap
+  short: Südwestende von Alonnisos mit Feuer.
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 39.1417
+    lon: 23.83
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16472, Lage des Feuers
+- id: pl-akra-notos
+  name: Akra Notos
+  kind: Kap
+  short: Südende von Alonnisos.
+  sections:
+  - sec-04-01-ueberblick
+  - sec-05-01-ueberblick
+  - sec-06-01-ueberblick
+- id: pl-akra-kokkinokastro
+  name: Akra Kokkinokastro
+  kind: Kap
+  short: Auffälliges Ende eines tiefroten Vorgebirges an der Südostküste von Alonnisos.
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-patitiri
+  name: Patitiri
+  aliases:
+  - Ormos Patitiri
+  kind: Hafen
+  short: Hauptort und Hafen von Alonnisos.
+  sections:
+  - sec-04-02-patitiri-und-nationalpark
+  position:
+    lat: 39.145
+    lon: 23.8667
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16470, Lage des Feuers
+- id: pl-peristera
+  name: Peristera
+  aliases:
+  - Nisis Peristera
+  kind: Insel
+  short: 260 m hohe, kahle Insel mit Feuer vor der Südostküste von Alonnisos.
+  sections:
+  - sec-05-01-ueberblick
+  - sec-04-02-patitiri-und-nationalpark
+- id: pl-likorema
+  name: Likorema
+  kind: Insel
+  short: Steil abfallendes Inselchen östlich von Peristera.
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-gaidouronisia
+  name: Gaidouronisia
+  aliases:
+  - Gaidhouronisia
+  kind: Inselgruppe
+  short: Zwei niedrige Inselchen mit Untiefen in der südöstlichen Anfahrt.
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-adelfi
+  name: Adelfi
+  aliases:
+  - Nisis Adhelfi
+  kind: Insel
+  short: 178 m hohes Inselchen mit einer Kette von Gefahren nach Nordnordosten.
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-kyra-panagia
+  name: Kyra Panagia
+  aliases:
+  - Nisis Pelagos
+  - Pelagos
+  kind: Insel
+  short: 300 m hohe, sehr gebirgige Insel.
+  sections:
+  - sec-05-02-kyra-panagia-gioura-und-psathoura
+  - sec-05-03-schutzgebiet-und-damaliges-meidegebiet
+  - sec-04-02-patitiri-und-nationalpark
+- id: pl-pelerissa
+  name: Pelerissa
+  aliases:
+  - Nisis Pelerissa
+  kind: Insel
+  short: Befeuertes Inselchen in der Anfahrt zur Bucht Kyra Panagia.
+  sections:
+  - sec-05-02-kyra-panagia-gioura-und-psathoura
+- id: pl-bucht-kyra-panagia
+  name: Bucht Kyra Panagia
+  aliases:
+  - Ormos Kira Panayia
+  kind: Bucht
+  short: Bucht an der Südwestseite von Kyra Panagia, Schutz für kleine Fahrzeuge.
+  sections:
+  - sec-05-02-kyra-panagia-gioura-und-psathoura
+  - sec-05-03-schutzgebiet-und-damaliges-meidegebiet
+- id: pl-planitis
+  name: Planitis
+  aliases:
+  - Limin Planitis
+  kind: Bucht
+  short: Schmale Bucht an der Nordseite von Kyra Panagia.
+  sections:
+  - sec-05-02-kyra-panagia-gioura-und-psathoura
+  - sec-05-03-schutzgebiet-und-damaliges-meidegebiet
+- id: pl-pelagos-strasse
+  name: Pelagos-Straße
+  aliases:
+  - Dhiavlos Pelagonisou
+  kind: Meerenge
+  short: Durchfahrt zwischen Alonnisos und Kyra Panagia.
+  sections:
+  - sec-05-02-kyra-panagia-gioura-und-psathoura
+- id: pl-gioura
+  name: Gioura
+  aliases:
+  - Nisis Yioura
+  kind: Insel
+  short: Fast unzugängliche Insel aus steilen Hügeln.
+  sections:
+  - sec-05-02-kyra-panagia-gioura-und-psathoura
+  - sec-05-03-schutzgebiet-und-damaliges-meidegebiet
+  - sec-04-02-patitiri-und-nationalpark
+- id: pl-prasson
+  name: Prasson
+  aliases:
+  - Nisis Prasson
+  kind: Insel
+  short: 158 m hohes Inselchen südsüdwestlich von Gioura.
+  sections:
+  - sec-05-02-kyra-panagia-gioura-und-psathoura
+- id: pl-gioura-strasse
+  name: Gioura-Straße
+  aliases:
+  - Dhiavlos Yiouron
+  kind: Meerenge
+  short: Durchfahrt zwischen Kyra Panagia und Gioura.
+  sections:
+  - sec-05-02-kyra-panagia-gioura-und-psathoura
+- id: pl-piperi
+  name: Piperi
+  aliases:
+  - Nisos Piperi
+  kind: Insel
+  short: Östliche Insel der Gruppe mit unzugänglichen Steilküsten.
+  sections:
+  - sec-05-02-kyra-panagia-gioura-und-psathoura
+  - sec-05-03-schutzgebiet-und-damaliges-meidegebiet
+  - sec-04-02-patitiri-und-nationalpark
+- id: pl-psathoura
+  name: Psathoura
+  aliases:
+  - Nisos Psathoura
+  kind: Insel
+  short: Niedrige nördliche Insel der Gruppe mit Leuchtturm.
+  sections:
+  - sec-05-02-kyra-panagia-gioura-und-psathoura
+  - sec-05-03-schutzgebiet-und-damaliges-meidegebiet
+  - sec-04-02-patitiri-und-nationalpark
+- id: pl-miga
+  name: Miga
+  aliases:
+  - Nisis Miga
+  kind: Insel
+  short: Inselchen südlich von Psathoura; Durchfahrt unrein.
+  sections:
+  - sec-05-02-kyra-panagia-gioura-und-psathoura
+- id: pl-meidegebiet-sporaden
+  name: IMO-Meidegebiet Nördliche Sporaden
+  kind: Gebiet
+  short: Gebiet um Kyra Panagia, das Tanker und Gefahrgutschiffe meiden sollen.
+  sections:
+  - sec-05-03-schutzgebiet-und-damaliges-meidegebiet
+- id: pl-skantzoura
+  name: Skantzoura
+  aliases:
+  - Nisis Skantzoura
+  kind: Insel
+  short: Größte Insel einer Gruppe niedriger Inselchen ostsüdöstlich von Alonnisos.
+  sections:
+  - sec-06-01-ueberblick
+  - sec-05-03-schutzgebiet-und-damaliges-meidegebiet
+  - sec-04-02-patitiri-und-nationalpark
+- id: pl-korakas
+  name: Korakas
+  aliases:
+  - Vrakhonisis Korakas
+  kind: Insel
+  short: 23 m hohes äußeres Inselchen der Skantzoura-Gruppe mit Untiefe davor.
+  sections:
+  - sec-06-01-ueberblick
