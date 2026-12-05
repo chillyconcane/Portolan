@@ -413,3 +413,50 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-wmo-hnms-griechenland
+  type: report
+  title: 'Greece: National Report on Marine Meteorological Services (JCOMM ETMSS-II, J-TR-38)'
+  author:
+  - literal: Hellenic National Meteorological Service (HNMS)
+  URL: https://old.wmo.int/extranet/pages/prog/amp/mmop/documents/JCOMM-TR/J-TR-38-ETMSS-II_National_Reports/Greece.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtlicher Länderbericht des griechischen Wetterdienstes an die WMO, älteren Datums; nur über Suchauszug gelesen, die Datei selbst war aus der Arbeitsumgebung nicht abrufbar.
+  gw:
+    kind: web
+- id: src-web-sailingissues-sporaden
+  type: webpage
+  title: Northern Sporades sailing
+  author:
+  - literal: Sailingissues.com
+  URL: https://sailingissues.com/greekislands/northern-sporades.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Ergänzende Quelle ohne Datum; Gebühren des Meeresparks nicht amtlich bestätigt. Nur über Suchauszug gelesen.
+  gw:
+    kind: web
+- id: src-web-eu-grenzuebergangsstellen-2025
+  type: legislation
+  title: Update of the list of border crossing points referred to in Article 2(8) of Regulation (EU) 2016/399 (Schengen Borders Code), C/2025/2756
+  author:
+  - literal: Europäische Kommission
+  issued:
+    date-parts:
+    - - 2025
+      - 5
+      - 14
+  URL: https://eur-lex.europa.eu/eli/C/2025/2756/oj/eng
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtsblatt der EU. Nur über Suchauszug gelesen; die Liste der griechischen Seehäfen war darin nicht vollständig.
+  gw:
+    kind: web

@@ -23,6 +23,10 @@ Einreise, Papiere und Gebühren in Griechenland; Seegrenze zur Türkei bei Lesbo
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Abgleich an NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024, SHA-256 aac71644e35d…), Zitate der Ausgabe 2011 gegengelesen (SHA-256 220f991ea578…); NGA-Zitate im Text auf die Ausgabe 2020 mit gedruckter Seite umgestellt. Keine NGA-Stelle. Ergänzt: Eintrittskarte Meerespark (NECCA, amtlich). Übersicht über Hafengebühren weiter offen. Feuerliste nur in der Ausgabe 2011 (Pub. 113) vorhanden. Nicht vollständig geprüft: amtliche griechische Stellen (hcg.gr, aade.gr, hnhs.gr, emy.gr) waren aus der Arbeitsumgebung nicht abrufbar. Keine Freigabe.
+
 ## Manuskript
 
 Neben den Liegegebühren der Häfen und Marinas erheben einige Gemeinden Gebühren für Wasser, Strom oder Müll. Eine aktuelle Übersicht über die Gebühren im Revier wurde nicht ermittelt.
+
+Für die Kernzone A des Meeresnationalparks Alonissos ist eine Eintrittskarte vorgeschrieben (siehe 7.2) [@src-web-necca-alonissos].

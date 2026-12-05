@@ -23,6 +23,8 @@ Vardaris im Thermaischen Golf, Fallböen von Euböa, Südwinde, Gewitter und Win
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Abgleich an NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024, SHA-256 aac71644e35d…), Zitate der Ausgabe 2011 gegengelesen (SHA-256 220f991ea578…); NGA-Zitate im Text auf die Ausgabe 2020 mit gedruckter Seite umgestellt (S. 258 = PDF-S. 245). Bisher ohne Zitat. Verweis auf den Vardaris mit 17.6 belegt. Skriptmeldung „Kalte“ ist ein Lesefehler (kein Ortsname). Feuerliste nur in der Ausgabe 2011 (Pub. 113) vorhanden. Nicht vollständig geprüft: amtliche griechische Stellen (hcg.gr, aade.gr, hnhs.gr, emy.gr) waren aus der Arbeitsumgebung nicht abrufbar. Keine Freigabe.
+
 ## Manuskript
 
-Außerhalb der Meltemi-Zeit ist die Nordägäis ein rauheres Revier als der Süden. Kalte Fallwinde vom Balkan, Tiefs mit Südwind und kurze Wintertage machen die Saison kürzer; im Hochsommer bringen Gewitter über den Bergen gelegentlich unangenehme Überraschungen.
+Außerhalb der Meltemi-Zeit ist die Nordägäis ein rauheres Revier als der Süden. Kalte Fallwinde vom Balkan, Tiefs mit Südwind und kurze Wintertage machen die Saison kürzer; im Hochsommer bringen Gewitter über den Bergen gelegentlich unangenehme Überraschungen. Der bekannteste dieser Winde ist der Vardaris, der im Winter durch das Axios-Tal in den Thermaischen Golf fällt (siehe 3.2). [@src-nga-pub132-2020-stand2024, Abschn. 17.6, S. 258]

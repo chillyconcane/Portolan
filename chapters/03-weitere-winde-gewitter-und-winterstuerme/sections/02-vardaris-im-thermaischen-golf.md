@@ -23,6 +23,10 @@ Vardaris im Thermaischen Golf, Fallböen von Euböa, Südwinde, Gewitter und Win
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Abgleich an NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024, SHA-256 aac71644e35d…), Zitate der Ausgabe 2011 gegengelesen (SHA-256 220f991ea578…); NGA-Zitate im Text auf die Ausgabe 2020 mit gedruckter Seite umgestellt (S. 258 = PDF-S. 245, S. 259 = PDF-S. 246). Zitat „17.5–17.8“ und „17.8“ berichtigt: Vardaris (Vardarac, 1 bis 5 Tage, 6 bis 8 Bft) und 0,6 m Wasserstand stehen in 17.6, S. 258 und 259 (2011: S. 202–203). Eingepflegt: Reede mit gutem Ankergrund, nach Südwest offen (17.6). Feuerliste nur in der Ausgabe 2011 (Pub. 113) vorhanden. Nicht vollständig geprüft: amtliche griechische Stellen (hcg.gr, aade.gr, hnhs.gr, emy.gr) waren aus der Arbeitsumgebung nicht abrufbar. Keine Freigabe.
+
 ## Manuskript
 
-Durch das Tal des Axios (Vardar) bricht vor allem im Winter ein kalter, trockener Nordwestwind in den Thermaischen Golf ein, der Vardaris. Er setzt meist plötzlich ein, hält einen bis fünf Tage an und erreicht gewöhnlich 6 bis 8 Bft. Auf der Reede vor Thessaloniki macht er die See schwierig [@src-nga-pub132-2011, Abs. 17.5–17.8]. Anhaltender Nordwind senkt den Wasserstand im Hafen von Thessaloniki und seiner Zufahrt um bis zu 0,6 m [@src-nga-pub132-2011, Abs. 17.8].
+Durch das Tal des Axios (Vardar) bricht vor allem im Winter ein kalter, trockener Nordwestwind in den Thermaischen Golf ein, der Vardaris. Er setzt meist plötzlich ein, hält einen bis fünf Tage an und erreicht gewöhnlich 6 bis 8 Bft. Auf der Reede vor Thessaloniki macht er die See schwierig. [@src-nga-pub132-2020-stand2024, Abschn. 17.6, S. 258]
+
+Die Reede hat guten Ankergrund, liegt aber nach Südwest offen. Anhaltender Nordwind senkt den Wasserstand im Hafen von Thessaloniki und seiner Zufahrt um bis zu 0,6 m. [@src-nga-pub132-2020-stand2024, Abschn. 17.6, S. 259]

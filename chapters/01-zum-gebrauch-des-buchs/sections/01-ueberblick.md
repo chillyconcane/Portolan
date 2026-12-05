@@ -23,10 +23,14 @@ Aufbau, Reihenfolge der Kapitel, Quellen und Grenzen des Buchs.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Abgleich an NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024, SHA-256 aac71644e35d…), Zitate der Ausgabe 2011 gegengelesen (SHA-256 220f991ea578…); NGA-Zitate im Text auf die Ausgabe 2020 mit gedruckter Seite umgestellt (S. 247 = PDF-S. 236). Bisher ohne NGA-Zitat. Eingepflegt: Zusammensetzung der Nördlichen Sporaden und Meeresschutzgebiet (Abschn. 16.1). Skriptmeldungen „Athen“, „Türkische“, „Efstratios“ sind Schreibvarianten ohne Befund. Amtlich ergänzend: Schutzgebiet nach NECCA (Quellenverzeichnis). Abschnitt ohne veränderliche Angaben. Feuerliste nur in der Ausgabe 2011 (Pub. 113) vorhanden. Nicht vollständig geprüft: amtliche griechische Stellen (hcg.gr, aade.gr, hnhs.gr, emy.gr) waren aus der Arbeitsumgebung nicht abrufbar. Keine Freigabe.
+
 ## Manuskript
 
 Dieser Band beschreibt die nördliche Ägäis von der Ostküste Euböas bis zur Mündung des Evros an der türkischen Grenze und die griechischen Inseln vor der türkischen Küste von Limnos bis Samos. Im Südwesten schließt er an den Band „Rund um Athen“ an, der am Oreoi-Kanal zwischen Euböa und dem Festland endet; im Süden übernimmt der Band „Südägäis“ mit den Kykladen und dem Dodekanes. Die türkische Küste gegenüber Lesbos, Chios und Samos behandelt der Band „Türkische Ägäis“.
 
 Die Kapitel folgen einer Route im Uhrzeigersinn: zuerst die Ostküste Euböas mit Skyros, dann die Nördlichen Sporaden und der Pagasitische Golf, der Thermaische Golf mit Thessaloniki, die drei Finger der Chalkidiki, die thrakische Küste mit Thasos bis Alexandroupolis. Von dort geht es über Samothraki, Limnos und Agios Efstratios nach Süden zu den großen Inseln der Ostägäis: Lesbos, Chios mit Oinousses und Psara, schließlich Samos, Ikaria und Fourni.
 
- Was nur für einen Hafen oder eine Passage gilt, steht im jeweiligen Abschnitt.
+Zu den Nördlichen Sporaden nördlich von Euböa zählt Pub. 132 als Hauptinseln Skyros, Skiathos, Skopelos und Alonissos; die ganze Gruppe liegt in einem Meeresschutzgebiet (siehe 7.2). [@src-nga-pub132-2020-stand2024, Abschn. 16.1, S. 247]
+
+Was nur für einen Hafen oder eine Passage gilt, steht im jeweiligen Abschnitt.

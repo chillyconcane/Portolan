@@ -23,6 +23,8 @@ Vardaris im Thermaischen Golf, Fallböen von Euböa, Südwinde, Gewitter und Win
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Abgleich an NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024, SHA-256 aac71644e35d…), Zitate der Ausgabe 2011 gegengelesen (SHA-256 220f991ea578…); NGA-Zitate im Text auf die Ausgabe 2020 mit gedruckter Seite umgestellt (S. 257 = PDF-S. 244, S. 297 = PDF-S. 279). Bisher ohne Zitat. Eingepflegt: Ausstrom aus dem Thermaischen Golf im März und April (17.2), wechselnde Winde vor Limnos April bis Juni (20.19). Saisonzeiten der Marinas weiter offen. Feuerliste nur in der Ausgabe 2011 (Pub. 113) vorhanden. Nicht vollständig geprüft: amtliche griechische Stellen (hcg.gr, aade.gr, hnhs.gr, emy.gr) waren aus der Arbeitsumgebung nicht abrufbar. Keine Freigabe.
+
 ## Manuskript
 
-Wegen der Winterlagen ist die Segelsaison im Norden kürzer als in der Südägäis. Übliche Saisonzeiten der Marinas und Charterbasen in Chalkidiki, Volos und auf Lesbos sowie Wassertemperaturen im Frühjahr und Herbst wurden nicht ermittelt.
+Wegen der Winterlagen ist die Segelsaison im Norden kürzer als in der Südägäis. Wer früh im Jahr losfährt, findet im März und April einen kräftigen Strom aus dem Thermaischen Golf, vermutlich von Schneeschmelze und Hochwasser der Flüsse [@src-nga-pub132-2020-stand2024, Abschn. 17.2, S. 257]; vor Limnos sind die Winde von April bis Juni wechselhaft [@src-nga-pub132-2020-stand2024, Abschn. 20.19, S. 297]. Übliche Saisonzeiten der Marinas und Charterbasen in Chalkidiki, Volos und auf Lesbos sowie Wassertemperaturen im Frühjahr und Herbst wurden nicht ermittelt.
