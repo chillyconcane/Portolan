@@ -1,0 +1,227 @@
+places:
+- id: pl-isola-delba
+  name: Isola d’Elba
+  aliases: []
+  kind: Insel
+  short: Insel mit den beschriebenen Küstenabschnitten.
+  sections:
+  - sec-02-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-05-01-ueberblick
+- id: pl-portoferraio
+  name: Portoferraio
+  aliases: []
+  kind: Hafenort
+  short: Hafenort an der Nordküste Elbas.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-rada-di-portoferraio
+  name: Rada di Portoferraio
+  aliases: []
+  kind: Bucht/Reede
+  short: Bucht und Außenreede vor Portoferraio.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-punta-falcone
+  name: Punta Falcone
+  aliases: []
+  kind: Kap
+  short: Westlicher Punkt am Eingang der Bucht von Portoferraio.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-punta-falconaia
+  name: Punta Falconaia
+  aliases: []
+  kind: Kap
+  short: Östlicher Punkt am Eingang der Bucht von Portoferraio.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-darsena-di-portoferraio
+  name: Darsena di Portoferraio
+  aliases: []
+  kind: Hafenbecken
+  short: Altes Hafenbecken von Portoferraio.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-forte-falcone
+  name: Forte Falcone
+  aliases: []
+  kind: Fort
+  short: Von See sichtbares Fort bei Portoferraio.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-forte-stella
+  name: Forte Stella
+  aliases: []
+  kind: Fort
+  short: Von See sichtbares Fort bei Portoferraio.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-cavo
+  name: Cavo
+  aliases: []
+  kind: Hafenort
+  short: Ort in einer kleinen Bucht an Elbas Ostküste.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-capo-castello
+  name: Capo Castello
+  aliases: []
+  kind: Kap
+  short: Kap nordwestlich von Cavo.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-capo-vita
+  name: Capo Vita
+  aliases: []
+  kind: Kap
+  short: Kap im nördlichen Bereich Elbas.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-rio-marina
+  name: Rio Marina
+  aliases: []
+  kind: Hafenort
+  short: Geschützter Hafenort unter rötlichen Bergen.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-isolotto-dortano
+  name: Isolotto d’Ortano
+  aliases: []
+  kind: Felseninsel
+  short: Felseninsel südlich von Rio Marina, durch einen Felsrücken mit der Küste verbunden.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-golfo-di-porto-azzurro
+  name: Golfo di Porto Azzurro
+  aliases: []
+  kind: Golf
+  short: Golf zwischen Punta dello Stendardo und Capo Focardo.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-porto-azzurro
+  name: Porto Azzurro
+  aliases: []
+  kind: Hafenort
+  short: Kleiner Hafenort am gleichnamigen Golf.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-punta-dello-stendardo
+  name: Punta dello Stendardo
+  aliases: []
+  kind: Kap
+  short: Punkt am Eingang des Golfo di Porto Azzurro.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-capo-focardo
+  name: Capo Focardo
+  aliases: []
+  kind: Kap
+  short: Kap am Eingang des Golfo di Porto Azzurro.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-golfo-stella
+  name: Golfo Stella
+  aliases: []
+  kind: Golf
+  short: Golf an Elbas Südküste.
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-golfo-della-lacona
+  name: Golfo della Lacona
+  aliases: []
+  kind: Golf
+  short: Geschützter Golf an Elbas Südküste.
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-marina-di-campo
+  name: Marina di Campo
+  aliases: []
+  kind: Hafenort
+  short: Kleiner Hafenort am Golfo di Campo.
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-golfo-di-campo
+  name: Golfo di Campo
+  aliases: []
+  kind: Golf
+  short: Golf an Elbas Südküste bei Marina di Campo.
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-isolotti-gemini
+  name: Isolotti Gemini
+  aliases: []
+  kind: Inseln
+  short: Kleine Inseln vor Elbas Südküste.
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-punta-di-fetovaia
+  name: Punta di Fetovaia
+  aliases: []
+  kind: Kap
+  short: Punkt am Südwestende Elbas.
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-marciana-marina
+  name: Marciana Marina
+  aliases: []
+  kind: Hafenort
+  short: Hafenort an Elbas Nordwestküste.
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-torre-medicea
+  name: Torre Medicea
+  aliases: []
+  kind: Turm
+  short: Turm am Westende von Marciana Marina.
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-golfo-di-procchio
+  name: Golfo di Procchio
+  aliases: []
+  kind: Golf
+  short: Golf östlich von Marciana Marina.
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-golfo-di-viticcio
+  name: Golfo di Viticcio
+  aliases: []
+  kind: Golf
+  short: Kleiner Golf bei Capo d’Enfola.
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-capo-denfola
+  name: Capo d’Enfola
+  aliases: []
+  kind: Kap
+  short: Kap an der Nordküste Elbas.
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-secca-di-santa-lucia
+  name: Secca di Santa Lucia
+  aliases: []
+  kind: Untiefe
+  short: Untiefe östlich von Capo d’Enfola.
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-secca-di-capo-bianco
+  name: Secca di Capo Bianco
+  aliases: []
+  kind: Untiefe
+  short: Felsige Untiefe bei Capo Bianco.
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-scoglietto
+  name: Scoglietto
+  aliases: []
+  kind: Felseninsel
+  short: Felseninsel nordöstlich von Capo Bianco.
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-capo-bianco
+  name: Capo Bianco
+  aliases: []
+  kind: Kap
+  short: Kap an Elbas Nordküste.
+  sections:
+  - sec-05-01-ueberblick
