@@ -12,7 +12,7 @@ Geprüft: alle acht Manuskriptabschnitte dieses Bands gegen NGA, Sailing Directi
 
 ## Quellgrafiken
 
-Sieben Originalgrafiken auf PDF-S. 412–414, 418 und 422 sind mit Ort, Abschnitt, Typ, Bildunterschrift und SHA-256 im lokalen Arbeitsdossier quellen-recherche-20261204/grafiken/adria/tarent-funde.json erfasst. Drei sind Fotos, vier sind Skizzen. Die Grafiken sind noch nicht als Buchbilder freigegeben oder bearbeitet.
+Sieben Originalgrafiken auf PDF-S. 412–414, 418 und 422 sind mit Ort, Abschnitt, Typ, Bildunterschrift und SHA-256 im Buchbranch unter research/graphics/tarent/manifest.json erfasst. Drei sind Fotos, vier sind Skizzen. Die Grafiken sind noch nicht als Buchbilder freigegeben oder bearbeitet.
 
 ## Offene Prüfung
 
