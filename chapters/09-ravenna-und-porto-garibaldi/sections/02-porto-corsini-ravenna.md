@@ -23,6 +23,8 @@ Ravenna mit Marina di Ravenna, Porto Corsini, Porto Garibaldi.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 18.28, S. 449–451. Zahlen, Wind- und Funkangaben: 10 von 13 in der Quelle bestätigt; 3 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Der Porto Corsini (44°30'N, 12°17'E) ist durch den Canale di Ravenna mit der Stadt Ravenna verbunden. Die Außeneinfahrt liegt zwischen zwei Wellenbrechern, die bis 1,5 sm nach Osten reichen. Ein ausgebaggertes, etwa 100 m breites Fahrwasser führt nach WSW zwischen zwei Innenmolen; der Canale Baiona setzt es kurz nach Westen fort, der Canale di Ravenna führt 3 sm nach SW zum neuen Handelshafen Largo San Vitale und weiter zur Darsena di Ravenna.

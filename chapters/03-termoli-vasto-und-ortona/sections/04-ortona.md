@@ -23,6 +23,8 @@ Termoli, Porto di Vasto (Punta Penna), Ortona.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 18.9, S. 439. Zahlen, Wind- und Funkangaben: 1 von 11 in der Quelle bestätigt; nicht gefunden: 7,5 m, 0,5 sm, 24 m, 4,5 sm, 0,7 sm, 12; nur in anderem Quellabschnitt: 3 sm, 1 sm; 1 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Punta di Acquabella (Punta del Moro, 42°20'N, 14°26'E), 1,5 sm OSO von Ortona, ist eine felsige Spitze mit Eisenbahntunnel; darüber San Vito Chietino mit auffälliger Kirche.

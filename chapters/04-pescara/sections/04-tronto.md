@@ -23,6 +23,8 @@ Hafen und Marina Pescara, Silvi, Giulianova, Fiume Tronto.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 18.12, S. 441; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 18.14, S. 441. Zahlen, Wind- und Funkangaben: 8 von 8 in der Quelle bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 Der Tronto (42°54'N, 13°55'E) mündet 8,7 sm NNW von Giulianova, dicht nördlich eines Dorfs mit einer auffälligen, 41 m hohen Kirche. Eine Abwasserleitung führt 2 sm nach ONO, etwa 0,5 sm ONO der Mündung liegt ein Wrack auf 3 m, 3,7 sm SSO eine Fischzucht mit befeuerter Tonne. Colonnella auf einem 303 m hohen Hügel 2,6 sm SW ist auffällig.

@@ -23,6 +23,8 @@ Hafen und Marina Pescara, Silvi, Giulianova, Fiume Tronto.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 18.11, S. 440–441. Zahlen, Wind- und Funkangaben: 12 von 14 in der Quelle bestätigt; nur in anderem Quellabschnitt: 20 sm; 1 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Der kleine Hafen Pescara (42°28'N, 14°13'E) liegt an der Mündung des Pescara, 10,5 sm NW von Ortona, zwischen zwei Molen beiderseits der Flussmündung. Die Ufer dicht innerhalb der Molen sind mit Kais für Fahrzeuge mit wenig Tiefgang befestigt; 300 m Kai mit 5,2 m Tiefe. Über den letzten Abschnitt des Flusses führt eine Fußgänger- und Radbrücke mit 14,5 m lichter Höhe.

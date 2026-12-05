@@ -1,0 +1,334 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen;
+# Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm). Keine Positionen für Inseln, Kanäle, Buchten und Regionen.
+places:
+- id: pl-testa-del-gargano
+  name: Testa del Gargano
+  kind: Kap
+  sections:
+  - sec-01-02-testa-del-gargano-bis-vieste
+  position:
+    lat: 41.83333
+    lon: 16.2
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 18.2, S. 436, PDF-S. 441: 41°50''N, 16°12''E; Quellenabgleich 05.12.2026'
+- id: pl-vieste
+  name: Vieste
+  kind: Ort
+  sections:
+  - sec-01-03-vieste
+  - sec-01-04-peschici-und-rodi-garganico
+  - sec-01-05-monte-d-elio-und-lago-di-lesina
+  position:
+    lat: 41.88333
+    lon: 16.18333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 18.2, S. 436, PDF-S. 441: 41°53''N, 16°11''E; Quellenabgleich 05.12.2026'
+- id: pl-peschici
+  name: Peschici
+  kind: Ort
+  sections:
+  - sec-01-04-peschici-und-rodi-garganico
+  - sec-01-05-monte-d-elio-und-lago-di-lesina
+  position:
+    lat: 41.93333
+    lon: 15.88333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 18.4, S. 437, PDF-S. 442: 41°56''N, 15°53''E; Quellenabgleich 05.12.2026'
+- id: pl-rodi-garganico
+  name: Rodi Garganico
+  kind: Ort
+  sections:
+  - sec-01-04-peschici-und-rodi-garganico
+  - sec-01-05-monte-d-elio-und-lago-di-lesina
+  position:
+    lat: 41.93333
+    lon: 15.88333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 18.4, S. 437, PDF-S. 442: 41°56''N, 15°53''E; Quellenabgleich 05.12.2026'
+- id: pl-isole-tremiti
+  name: Isole Tremiti
+  kind: Inseln
+  sections:
+  - sec-02-01-isole-tremiti
+- id: pl-termoli
+  name: Termoli
+  kind: Ort
+  sections:
+  - sec-03-01-fortore-bis-termoli
+  - sec-03-02-termoli
+  - sec-03-03-vasto-und-punta-della-penna
+  - sec-03-04-ortona
+  position:
+    lat: 42.0
+    lon: 15.0
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 18.6, S. 437, PDF-S. 442: 42°00''N, 15°00''E; Quellenabgleich 05.12.2026'
+- id: pl-torre-petacciato
+  name: Torre Petacciato
+  kind: Turm
+  sections:
+  - sec-03-03-vasto-und-punta-della-penna
+  position:
+    lat: 42.01667
+    lon: 14.88333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 18.7, S. 438, PDF-S. 443: 42°01''N, 14°53''E; Quellenabgleich 05.12.2026'
+- id: pl-vasto
+  name: Vasto
+  kind: Ort
+  sections:
+  - sec-03-03-vasto-und-punta-della-penna
+  - sec-03-04-ortona
+  position:
+    lat: 42.11667
+    lon: 14.71667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 18.7, S. 438, PDF-S. 443: 42°07''N, 14°43''E; Quellenabgleich 05.12.2026'
+- id: pl-punta-della-penna
+  name: Punta della Penna
+  kind: Kap
+  sections:
+  - sec-03-03-vasto-und-punta-della-penna
+  position:
+    lat: 42.16667
+    lon: 14.71667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 18.7, S. 438, PDF-S. 443: 42°10''N, 14°43''E; Quellenabgleich 05.12.2026'
+- id: pl-pescara
+  name: Pescara
+  kind: Ort
+  sections:
+  - sec-04-01-pescara
+  - sec-04-02-silvi-und-torre-di-cerrano
+  - sec-04-04-tronto
+  position:
+    lat: 42.46667
+    lon: 14.21667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 18.11, S. 440, PDF-S. 445: 42°28''N, 14°13''E; Quellenabgleich 05.12.2026'
+- id: pl-silvi
+  name: Silvi
+  kind: Ort
+  sections:
+  - sec-04-02-silvi-und-torre-di-cerrano
+  position:
+    lat: 42.56667
+    lon: 14.1
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 18.12, S. 441, PDF-S. 446: 42°34''N, 14°06''E; Quellenabgleich 05.12.2026'
+- id: pl-giulianova
+  name: Giulianova
+  kind: Ort
+  sections:
+  - sec-04-01-pescara
+  - sec-04-03-giulianova
+  - sec-04-04-tronto
+  position:
+    lat: 42.75
+    lon: 13.96667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 18.13, S. 441, PDF-S. 446: 42°45''N, 13°58''E; Quellenabgleich 05.12.2026'
+- id: pl-san-benedetto-del-tronto
+  name: San Benedetto del Tronto
+  kind: Ort
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-san-benedetto-del-tronto
+  position:
+    lat: 42.95
+    lon: 13.88333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 18.15, S. 441, PDF-S. 446: 42°57''N, 13°53''E; Quellenabgleich 05.12.2026'
+- id: pl-porto-civitanova
+  name: Porto Civitanova
+  kind: Hafen
+  sections:
+  - sec-05-04-civitanova-marche
+  position:
+    lat: 43.31667
+    lon: 13.73333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 18.17, S. 442, PDF-S. 447: 43°19''N, 13°44''E; Quellenabgleich 05.12.2026'
+- id: pl-porto-recanati
+  name: Porto Recanati
+  kind: Hafen
+  sections:
+  - sec-05-05-porto-recanati
+  - sec-06-01-monte-conero-und-numana
+  position:
+    lat: 43.43333
+    lon: 13.66667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 18.17, S. 442, PDF-S. 447: 43°26''N, 13°40''E; Quellenabgleich 05.12.2026'
+- id: pl-promontorio-di-ancona
+  name: Promontorio di Ancona
+  kind: Kap
+  sections:
+  - sec-06-02-porto-nuovo
+  - sec-06-03-porto-di-ancona
+  position:
+    lat: 43.63333
+    lon: 13.51667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 18.18, S. 442, PDF-S. 447: 43°38''N, 13°31''E; Quellenabgleich 05.12.2026'
+- id: pl-falconara-marittima
+  name: Falconara Marittima
+  kind: Ort
+  sections:
+  - sec-06-04-falconara-marittima
+  position:
+    lat: 43.63333
+    lon: 13.4
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 18.20, S. 445, PDF-S. 450: 43°38''N, 13°24''E; Quellenabgleich 05.12.2026'
+- id: pl-senigallia
+  name: Senigallia
+  kind: Ort
+  sections:
+  - sec-07-02-esino-bis-senigallia
+  - sec-07-04-pesaro
+  position:
+    lat: 43.71667
+    lon: 13.21667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 18.21, S. 446, PDF-S. 451: 43°43''N, 13°13''E; Quellenabgleich 05.12.2026'
+- id: pl-fano
+  name: Fano
+  kind: Ort
+  sections:
+  - sec-07-02-esino-bis-senigallia
+  - sec-07-03-fano
+  - sec-07-04-pesaro
+  position:
+    lat: 43.85
+    lon: 13.01667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 18.22, S. 446, PDF-S. 451: 43°51''N, 13°01''E; Quellenabgleich 05.12.2026'
+- id: pl-pesaro
+  name: Pesaro
+  kind: Ort
+  sections:
+  - sec-07-01-ueberblick
+  - sec-07-03-fano
+  - sec-07-04-pesaro
+  - sec-08-01-ueberblick
+  position:
+    lat: 43.91667
+    lon: 12.9
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 18.23, S. 446, PDF-S. 451: 43°55''N, 12°54''E; Quellenabgleich 05.12.2026'
+- id: pl-cattolica
+  name: Cattolica
+  kind: Ort
+  sections:
+  - sec-08-01-ueberblick
+  - sec-08-02-cattolica
+  - sec-08-03-riccione
+  - sec-08-06-cervia
+  position:
+    lat: 43.96667
+    lon: 12.75
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 18.24, S. 447, PDF-S. 452: 43°58''N, 12°45''E; Quellenabgleich 05.12.2026'
+- id: pl-riccione
+  name: Riccione
+  kind: Ort
+  sections:
+  - sec-08-03-riccione
+  - sec-08-06-cervia
+  position:
+    lat: 44.0
+    lon: 12.66667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 18.25, S. 447, PDF-S. 452: 44°00''N, 12°40''E; Quellenabgleich 05.12.2026'
+- id: pl-porto-di-rimini
+  name: Porto di Rimini
+  kind: Hafen
+  sections:
+  - sec-08-04-rimini
+  position:
+    lat: 44.06667
+    lon: 12.58333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 18.25, S. 447, PDF-S. 452: 44°04''N, 12°35''E; Quellenabgleich 05.12.2026'
+- id: pl-bellaria
+  name: Bellaria
+  kind: Ort
+  sections:
+  - sec-08-05-bellaria-und-cesenatico
+  position:
+    lat: 44.15
+    lon: 12.46667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 18.26, S. 447, PDF-S. 452: 44°09''N, 12°28''E; Quellenabgleich 05.12.2026'
+- id: pl-cervia
+  name: Cervia
+  kind: Ort
+  sections:
+  - sec-08-06-cervia
+  - sec-09-01-cervia-bis-porto-corsini
+  position:
+    lat: 44.26667
+    lon: 12.35
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 18.27, S. 447, PDF-S. 452: 44°16''N, 12°21''E; Quellenabgleich 05.12.2026'
+- id: pl-porto-garibaldi
+  name: Porto Garibaldi
+  kind: Hafen
+  sections:
+  - sec-09-03-porto-garibaldi
+  position:
+    lat: 44.68333
+    lon: 12.25
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 18.29, S. 451, PDF-S. 456: 44°41''N, 12°15''E; Quellenabgleich 05.12.2026'

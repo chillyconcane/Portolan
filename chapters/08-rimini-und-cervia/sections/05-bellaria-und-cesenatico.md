@@ -23,6 +23,8 @@ Cattolica, Riccione, Rimini, Bellaria, Cesenatico, Cervia.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 18.26, S. 447. Zahlen, Wind- und Funkangaben: 6 von 6 in der Quelle bestätigt. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 - **Bellaria** (44°09'N, 12°28'E), ein großer Badeort an der Mündung des Uso (des Rubikon), hat einen kleinen, flachen Hafen zwischen zwei kurzen Molen für kleine Fahrzeuge und Yachten. Auffällig sind ein großer zylindrischer Tank von 47 m in der Ortsmitte und ein weißes Hochhaus von 124 m 0,5 sm südlich der Einfahrt. Das Leuchtfeuer soll von Gebäuden verdeckt sein.
