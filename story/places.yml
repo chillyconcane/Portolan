@@ -1,0 +1,361 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: Orte des Manuskripts; Positionen nur aus dem Quelltext
+# (source: text; Minutenangaben NGA Pub. 132 (2020) ±1 sm, Feuerliste Pub. 113 (2011) ±0,2 sm). Keine Positionen für Inseln, Buchten und Berge.
+places:
+- id: pl-samothraki
+  name: Samothraki
+  aliases:
+  - Nisos Samothraki
+  kind: Insel
+  short: Marmorinsel im Nordosten der Ägäis, teilweise bewaldet.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-zourafa-und-entfernungstaeuschung
+- id: pl-oros-fengari
+  name: Oros Fengari
+  aliases:
+  - Fengari
+  kind: Berg
+  short: 1.611 m hoher Gipfel nahe der Inselmitte.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-akra-akrotiri-samothraki
+  name: Akra Akrotiri
+  aliases: []
+  kind: Kap
+  short: Niedriges Westende von Samothraki mit Feuer.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-zourafa-und-entfernungstaeuschung
+  position:
+    lat: 40.475
+    lon: 25.445
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16848, S. 295
+- id: pl-kamariotissa
+  name: Kamariotissa
+  aliases:
+  - Ormos Kamariotissa
+  kind: Hafen
+  short: Kleiner Hafen mit Kais am Südostende der Bucht Ormos Kamariotissa.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.4733
+    lon: 25.4683
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16852, S. 295, Wellenbrecherkopf
+- id: pl-akra-pirgos-samothraki
+  name: Akra Pirgos
+  aliases: []
+  kind: Kap
+  short: Kap mit verfallenem mittelalterlichem Turm, 4,5 sm ostnordöstlich von Akra
+    Akrotiri.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-akra-pirgo-fonia
+  name: Akra Pirgo Fonia
+  aliases: []
+  kind: Kap
+  short: Kap mit Kapelle, 6 sm östlich von Akra Pirgos.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-therma-samothraki
+  name: Therma
+  aliases:
+  - Limenisko Therma
+  kind: Hafen
+  short: Kleiner Hafen an der Nordküste, nur in der Feuerliste 2011.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.505
+    lon: 25.6017
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16846, S. 295, Kopf der Nordmole
+- id: pl-zourafa
+  name: Zourafa
+  aliases: []
+  kind: Gefahr
+  short: Überspülter Felsrücken mit Feuer, 6,3 sm östlich von Samothraki.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-zourafa-und-entfernungstaeuschung
+  position:
+    lat: 40.47
+    lon: 25.8383
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16860, S. 295
+- id: pl-limnos
+  name: Limnos
+  aliases:
+  - Nisos Limnos
+  kind: Insel
+  short: Unregelmäßige Insel mit kahlen Hügeln, durch zwei Buchten fast zweigeteilt.
+  sections:
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-ankergrund-sperrraum-und-ostgefahren
+- id: pl-akra-tigani
+  name: Akra Tigani
+  aliases: []
+  kind: Kap
+  short: Südwestende von Limnos, von Inselchen, Felsen und Untiefe gesäumt.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.8333
+    lon: 25.05
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 20.21, Minutenangabe
+- id: pl-nisidhes-dhiavates
+  name: Nisidhes Dhiavates
+  aliases: []
+  kind: Inselgruppe
+  short: Zwei Inselchen auf einem Riff 1,4 sm nördlich von Akra Tigani.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-historisches-wrack-limnos
+  name: Historisches Wrack vor Akra Tigani
+  aliases: []
+  kind: Wrack
+  short: Schutzzone von 300 m Radius, Ankern und Unterwasseraktivitäten verboten.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.8233
+    lon: 25.0383
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 20.19, Positionsangabe mit Zehntelminuten
+- id: pl-myrina
+  name: Myrina
+  aliases:
+  - Mirina
+  kind: Hafen
+  short: Ort auf dem Hals eines Burgvorgebirges, Hafen in der südlichen Bucht.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.8667
+    lon: 25.05
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16904, S. 297, Burgfeuer
+- id: pl-akra-mourtzeflos
+  name: Akra Mourtzeflos
+  aliases: []
+  kind: Kap
+  short: Nordwestende von Limnos, kegelförmige Halbinsel mit Feuer.
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 39.985
+    lon: 25.0333
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16916, S. 297
+- id: pl-nisis-sideritis
+  name: Nisis Sideritis
+  aliases: []
+  kind: Insel
+  short: 142 m hohes Inselchen 5 sm ostnordöstlich von Akra Mourtzeflos.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-ormos-pournias
+  name: Ormos Pournias
+  aliases:
+  - Ormos Pournais
+  kind: Bucht
+  short: Bucht an der Nordküste mit Ankerplatz am Buchtende.
+  sections:
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+- id: pl-ormos-moudhrou
+  name: Ormos Moudhrou
+  aliases:
+  - Bucht von Moudros
+  - Limenas Moudhrou
+  kind: Bucht
+  short: Große Bucht an der Südseite von Limnos.
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-ankergrund-sperrraum-und-ostgefahren
+- id: pl-akra-velanidhia
+  name: Akra Velanidhia
+  aliases:
+  - Velanidia
+  kind: Kap
+  short: Osteingang der Bucht von Moudros, von einem Riff gesäumt.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-akra-koumbi
+  name: Akra Koumbi
+  aliases:
+  - Koumbi
+  kind: Kap
+  short: Runder, 78 m hoher Kopf am Westeingang der Bucht von Moudros.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-feuer-nisis-koumbi
+  name: Feuer Nisis Koumbi
+  aliases:
+  - Nisis Kombi
+  kind: Leuchtfeuer
+  short: Feuer auf dem Gipfel des Inselchens Koumbi.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 39.7967
+    lon: 25.2333
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16888, S. 296
+- id: pl-moudros
+  name: Moudros
+  aliases:
+  - Moudhros
+  kind: Hafen
+  short: Kleiner Ort mit zweitürmiger Kathedrale am Ostufer des inneren Beckens.
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-ankergrund-sperrraum-und-ostgefahren
+- id: pl-aspros-kavos
+  name: Aspros Kavos
+  aliases: []
+  kind: Leuchtfeuer
+  short: Feuer in der Bucht von Moudros, nur in der Feuerliste 2011.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 39.85
+    lon: 25.2367
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16892, S. 296
+- id: pl-akra-lena
+  name: Akra Lena
+  aliases:
+  - Ormos Kondias
+  kind: Kap
+  short: Feuer an der Bucht Kondias, nur in der Feuerliste 2011.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 39.8467
+    lon: 25.1633
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16900, S. 296
+- id: pl-akra-plaka-limnos
+  name: Akra Plaka
+  aliases: []
+  kind: Kap
+  short: Steiles Nordostkap von Limnos mit Feuer.
+  sections:
+  - sec-03-02-ankergrund-sperrraum-und-ostgefahren
+  position:
+    lat: 40.035
+    lon: 25.4467
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16920, S. 297
+- id: pl-ifaloi-keros
+  name: Ifaloi Keros
+  aliases:
+  - Keros
+  kind: Gefahr
+  short: Ausgedehntes Untiefengebiet 6 bis 10 sm vor der Ostküste, flachste Stelle
+    1,5 m.
+  sections:
+  - sec-03-02-ankergrund-sperrraum-und-ostgefahren
+  position:
+    lat: 39.9333
+    lon: 25.5667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 20.19, Minutenangabe
+- id: pl-akra-ayia-irini
+  name: Akra Ayia Irini
+  aliases: []
+  kind: Kap
+  short: Niedriges Südostende von Limnos.
+  sections:
+  - sec-03-02-ankergrund-sperrraum-und-ostgefahren
+- id: pl-agios-efstratios
+  name: Agios Efstratios
+  aliases:
+  - Nisos Ayios Evstratios
+  kind: Insel
+  short: Kleine Insel, von Felsen und Untiefen gesäumt, bis 298 m hoch.
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-akra-tripiti-agios-efstratios
+  name: Akra Tripiti
+  aliases: []
+  kind: Kap
+  short: Südende von Agios Efstratios mit Feuer.
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 39.4633
+    lon: 24.98
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16928, S. 297
+- id: pl-hafen-agios-efstratios
+  name: Hafen Agios Efstratios
+  aliases:
+  - Ayios Evstratios
+  kind: Hafen
+  short: Kleinfahrzeughafen hinter einem Wellenbrecher an der Nordwestküste.
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 39.54
+    lon: 24.9867
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16925, S. 297, Molenkopf
+- id: pl-agioi-apostoli
+  name: Agioi Apostoli
+  aliases:
+  - Nisis Ayioi Apostoli
+  - Ay. Apostoloi
+  kind: Insel
+  short: Inselchen mit Feuer vor Akra Kalamaki, durch ein Riff verbunden.
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-akra-kalamaki
+  name: Akra Kalamaki
+  aliases: []
+  kind: Kap
+  short: Nordende von Agios Efstratios.
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-akra-thaskoloi
+  name: Akra Thaskoloi
+  aliases: []
+  kind: Kap
+  short: Ostende von Agios Efstratios, mit unreinem Grund und Wrack in der Nähe.
+  sections:
+  - sec-04-01-ueberblick

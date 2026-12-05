@@ -431,3 +431,117 @@ references:
       - 12
       - 4
   note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
+- id: src-web-filotis-gr1110004
+  type: webpage
+  title: 'Natura 2000 GR1110004: Fengari Samothrakis, Anatolikes Akres, Vrachonisida Zourafa kai Thalassia Zoni (Standarddatenbogen)'
+  author:
+  - literal: Biotopdatenbank Filotis, Nationale Technische Universität Athen
+  URL: https://filotis.itia.ntua.gr/biotopes/c/GR1110004/
+  accessed: &id901
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Gibt den amtlichen Natura-2000-Datenbogen wieder (Quellenabgleich 05.12.2026). Abruf über Suchauszug; Seite aus der Arbeitsumgebung nicht direkt abrufbar.
+  gw:
+    kind: web
+- id: src-web-eea-natura-gr4110001
+  type: webpage
+  title: 'Natura 2000 GR4110001: Limnos – Chortarolimni, Limni Alyki kai thalassia periochi'
+  author:
+  - literal: Europäische Umweltagentur (EEA), EUNIS
+  URL: https://eunis.eea.europa.eu/sites/GR4110001
+  accessed: *id901
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026). Abruf über Suchauszug; Seite aus der Arbeitsumgebung nicht direkt abrufbar.
+  gw:
+    kind: web
+- id: src-web-protectedplanet-limnos
+  type: webpage
+  title: 'Protected Area Profile: Limnos, Limnes Chortarolimni kai Alyki, Kolpos Moudrou, Elos Diapori kai Chersonisos Fakos'
+  author:
+  - literal: UNEP-WCMC, Protected Planet
+  URL: https://protectedplanet.net/555539726
+  accessed: *id901
+  note: Ergänzende Quelle (Quellenabgleich 05.12.2026). Abruf über Suchauszug.
+  gw:
+    kind: web
+- id: src-web-eea-natura-gr4110002
+  type: webpage
+  title: 'Natura 2000 GR4110002: Agios Efstratios kai Paraktia Thalassia Zoni'
+  author:
+  - literal: Europäische Umweltagentur (EEA), EUNIS
+  URL: https://eunis.eea.europa.eu/sites/GR4110002
+  accessed: *id901
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026). Abruf über Suchauszug; Seite aus der Arbeitsumgebung nicht direkt abrufbar.
+  gw:
+    kind: web
+- id: src-web-eea-natura-gr4110014
+  type: webpage
+  title: 'Natura 2000 GR4110014: Nisos Agios Efstratios kai Thalassia Zoni'
+  author:
+  - literal: Europäische Umweltagentur (EEA), EUNIS
+  URL: https://eunis.eea.europa.eu/sites/GR4110014
+  accessed: *id901
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026). Abruf über Suchauszug; Seite aus der Arbeitsumgebung nicht direkt abrufbar.
+  gw:
+    kind: web
+- id: src-web-oenet-moudros-2015
+  type: webpage
+  title: 'Απόφαση Φ.514.2/2015, Ειδικός Κανονισμός Λιμένα 20/2015: Απαγόρευση αγκυροβολίας στον κόλπο του Μούδρου στην Λήμνο'
+  author:
+  - literal: Ολομέλεια Ναυτιλίας (oenet.gr), Wiedergabe einer Entscheidung der Hafenbehörde Limnos
+  URL: https://www.oenet.gr/online/dnee/item/32640-apagorefsi-agkirovolias-stion-kolpo-toy-moudrou-stin-limno
+  accessed: *id901
+  note: Nur Titel über Suchauszug gefunden; Wortlaut, Gebietsgrenzen und Fortgeltung amtlich offen (Quellenabgleich 05.12.2026).
+  gw:
+    kind: web
+- id: src-web-wikipedia-zourafa
+  type: webpage
+  title: Zourafa
+  author:
+  - literal: Wikipedia
+  URL: https://en.wikipedia.org/wiki/Zourafa
+  accessed: *id901
+  note: Ergänzende Quelle (Quellenabgleich 05.12.2026). Abruf über Suchauszug.
+  gw:
+    kind: web
+- id: src-web-cruiserswiki-lemnos
+  type: webpage
+  title: Lemnos
+  author:
+  - literal: CruisersWiki
+  URL: https://www.cruiserswiki.org/wiki/Lemnos
+  accessed: *id901
+  note: Nur Hinweis, nicht übernommen (Quellenabgleich 05.12.2026).
+  gw:
+    kind: web
+- id: src-web-cruiserswiki-ai-stratis
+  type: webpage
+  title: Ayios Efstratios
+  author:
+  - literal: CruisersWiki
+  URL: https://www.cruiserswiki.org/wiki/Ai_Stratis
+  accessed: *id901
+  note: Nur Hinweis, nicht übernommen (Quellenabgleich 05.12.2026).
+  gw:
+    kind: web
+- id: src-web-sailingissues-lemnos
+  type: webpage
+  title: Lemnos (Limnos) sailing holidays
+  author:
+  - literal: Sailingissues.com
+  URL: https://sailingissues.com/greekislands/lemnos.html
+  accessed: *id901
+  note: Nur Hinweis, nicht übernommen (Quellenabgleich 05.12.2026).
+  gw:
+    kind: web
+- id: src-web-sailavie-therma
+  type: webpage
+  title: Therma harbor (Samothraki)
+  author:
+  - literal: Sail la Vie
+  URL: https://sail-la-vie.com/destinations/greece/north-east-aegean/samothraki/therma-harbor
+  accessed: *id901
+  note: Nur Hinweis, nicht übernommen (Quellenabgleich 05.12.2026).
+  gw:
+    kind: web

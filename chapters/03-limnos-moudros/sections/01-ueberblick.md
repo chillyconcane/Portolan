@@ -22,6 +22,18 @@ Moudros: großer innerer Ankerraum nach der Originalquelle und den genannten Erg
 
 NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.20.18–20.21,20.28–20.29; gedruckte S.296–299, PDF-S.278–281.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
+**Quellenabgleich 05.12.2026 (von Hand, nicht-optisch, Entwurf):** NGA Pub. 132 (2020), Abschn. 20.19–20.20, gedr. S. 297 (PDF-S. 279), vollständig gelesen und eingepflegt (Lage der Insel, Ormos Moudhrou, Akra Velanidhia, Akra und Nisis Koumbi, Einfahrten, Moudros). Die Skriptbefunde „Ortsbezug offen“ waren Zuordnungsfehler; die Zahlen stehen in 20.20. Ausgabe 2011, Abschn. 20.20, S. 235: gleichlautend bis auf „Limin Moudhrou“ statt „Limenas Moudhrou“. Feuer nur aus List of Lights Pub. 113, Ausgabe 2011, Nr. 16888–16900, S. 296; eine neuere Feuerliste fehlt. Abweichung: Die NGA nennt das Bauwerk auf Nisis Koumbi 7 m hoch, die Feuerliste 2011 13 Fuß (rund 4 m); offen, in #556. Amtlich ergänzend: Natura-2000-Gebiet GR4110001 (EEA; nach Protected Planet mit dem Golf von Moudros). Ergänzend: CruisersWiki „Lemnos“ (Riffe in der Bucht von Moudros). Offen: Abgrenzung des Natura-Gebiets in der Bucht. Webquellen am 05.12.2026 nur über Suchauszüge geprüft; die Seiten selbst waren aus der Arbeitsumgebung nicht abrufbar (Netzsperre), daher nicht vollständig geprüft. Keine Freigabe.
+
 ## Manuskript
 
-Die große Moudros-Bucht schneidet tief in die Südseite Limnos ein. Die Kaps Velanidia und Koumbi sowie die riffverbundene Insel Koumbi begrenzen den Zugang. Drei Fahrwasser führen in den inneren Raum; der mittlere ist laut NGA rund 0,2 sm breit und besitzt 11,3 m geringste Tiefe. Moudros liegt am Ostufer mit einer auffälligen zweiturmigen Kathedrale und kleinem Hafen für Fähren und Fischerei. [@src-nga-pub132-2020-stand2024, Abschn. 20.20, S. 297]
+Limnos liegt im Norden der Ägäis, 16 sm nordnordöstlich von Agios Efstratios. Die unregelmäßig geformte Insel hat schroffe, kahl wirkende Hügel, aber keine großen Höhen. Zwei Buchten, Ormos Moudhrou im Süden und Ormos Pournias im Norden, teilen sie beinahe in zwei Hälften. [@src-nga-pub132-2020-stand2024, Abschn. 20.19, S. 297]
+
+Ormos Moudhrou, die große Bucht von Moudros, öffnet sich zwischen Akra Velanidhia, vor der ein Riff liegt, und dem 3,2 sm westlich gelegenen Akra Koumbi, einem runden, 78 m hohen Kopf. Das 61 m hohe Inselchen Koumbi liegt dicht ostsüdöstlich davor und ist durch ein Riff mit dem Kap verbunden. Auf seinem Gipfel steht laut NGA ein 7 m hohes Bauwerk mit Feuer, nach der Feuerliste in der Ausgabe 2011 Fl.(2)W. 6s, 61 m Feuerhöhe, 10 sm. [@src-nga-pub132-2020-stand2024, Abschn. 20.20, S. 297; @src-nga-pub113-2011, Nr. 16888, S. 296]
+
+Die Bucht bietet großen Schiffen einen hervorragenden Sommerankerplatz auf Schlick und soll auch im Winter sicher sein. In den inneren Teil, Limenas Moudhrou, führen drei Fahrwasser. Das mittlere ist etwa 0,2 sm breit und hat im Fahrwasser mindestens 11,3 m. [@src-nga-pub132-2020-stand2024, Abschn. 20.20, S. 297]
+
+Der kleine Ort Moudros liegt am Ostufer des inneren Beckens; auffällig ist seine Kathedrale mit zwei Türmen. Vor dem Ort liegt ein kleiner Hafen, den vor allem Fischer und Fähren nutzen. [@src-nga-pub132-2020-stand2024, Abschn. 20.20, S. 297]
+
+In der Bucht und westlich davon führt die Feuerliste 2011 zwei weitere Feuer, die die NGA nicht beschreibt: Aspros Kavos, Fl.W. 3s, und Akra Lena an der Bucht Kondias, Fl.W. 3,3s, sichtbar von 040° bis 243°. [@src-nga-pub113-2011, Nr. 16892 und 16900, S. 296]
+
+Die Seen Chortarolimni und Alyki mit dem angrenzenden Meer bilden das Natura-2000-Gebiet GR4110001 von gut 18.300 ha; das Schutzgebietsverzeichnis Protected Planet zählt auch den Golf von Moudros dazu. [@src-web-eea-natura-gr4110001; @src-web-protectedplanet-limnos]
