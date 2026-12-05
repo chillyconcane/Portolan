@@ -35,7 +35,7 @@ Nach der Vorlage melden alle Schiffe, die slowenische Häfen anlaufen, ihre Anku
 - Marina Izola, die größte Marina Sloweniens: rund 700 Plätze bis 30 m, Tiefgang bis 4,5 m, UKW 17; bei starkem Nordwind Schwell an den äußeren Plätzen.
 - Koper VTS überwacht die slowenischen Gewässer: Hörwache UKW 69, Ausweichkanal 72, Sicherheitsmeldungen auf UKW 07.
 - Slowenien verlangt die Registrierung aller Boote über 3 m. In Italien nicht registrierten Sportbooten verweigerte die Hafenbehörde Koper 2026 Einfahrt und Transit.
-- Amtliche slowenische Seekarten: Koprski zaliv 01 (INT 3469), Piranski zaliv 02, Tržaški zaliv 03 und Pristanišče Koper 04; Berichtigungen erscheinen monatlich in den Obvestila za pomorščake der Seefahrtsbehörde.
+- Amtliche slowenische Seekarten: Koprski zaliv 01 (INT 3469), Piranski zaliv 02, Tržaški zaliv 03 und Pristanišče Koper 04; Berichtigungen erscheinen monatlich in den Obvestila za pomorščake der Seefahrtsbehörde. [@src-nga-pub131-2025, Abschn. 20.18, S. 472–473]
 
 [QUELLE PRÜFEN: Einklarieren für Yachten von außerhalb des Schengen-Raums; ob die Voranmeldung nach der Vorlage für Sportboote gilt]
 

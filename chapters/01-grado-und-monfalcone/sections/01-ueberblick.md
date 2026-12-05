@@ -27,4 +27,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Golf von Triest (slowenisch und kroatisch Tržaški zaliv) öffnet sich zwischen Grado und Rt Gornja Savudrija, 11,5 sm SSO. Seine Nordseite ist flach und von Lagunen gesäumt, die Nordostseite hoch und steil, die Südostseite stark gegliedert und von mäßig hohen Hügeln begleitet.
+Der Golf von Triest (slowenisch und kroatisch Tržaški zaliv) öffnet sich zwischen Grado und Rt Gornja Savudrija, 11,5 sm SSO. Seine Nordseite ist flach und von Lagunen gesäumt, die Nordostseite hoch und steil, die Südostseite stark gegliedert und von mäßig hohen Hügeln begleitet. [@src-nga-pub131-2025, Abschn. 20.4, S. 466; @src-nga-pub131-2025, Abschn. 20.17, S. 472]

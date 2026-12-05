@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Piran (italienisch Pirano, 45°32'N, 13°34'E) liegt auf Rt Madona. Vor der Stadt liegt ein kleiner, von zwei Molen geschützter Hafen mit 1,5 bis 5,5 m Tiefe. Von See aus fallen die Ruine einer alten Burg auf den Höhen östlich der Stadt und der hohe Kirchturm am Rand einer hohen Mauer auf.
+Piran (italienisch Pirano, 45°32'N, 13°34'E) liegt auf Rt Madona. Vor der Stadt liegt ein kleiner, von zwei Molen geschützter Hafen mit 1,5 bis 5,5 m Tiefe. Von See aus fallen die Ruine einer alten Burg auf den Höhen östlich der Stadt und der hohe Kirchturm am Rand einer hohen Mauer auf. [@src-nga-pub131-2025, Abschn. 20.18, S. 472–473]
 
 - Von Piran führt eine Abwasserleitung 2 sm nach NW; ihr seeseitiges Ende bezeichnet eine befeuerte Tonne. In ihrer Nähe sind Ankern und Fischen verboten.
 - Etwa 5 sm NNW von Rt Madona liegt ein Wrack auf 11 m.

@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die Brijuni (italienisch Brioni, 44°55'N, 13°45'E) sind eine Inselgruppe aus Marmorgestein, dicht mit Buschwerk und niedrigen Bäumen bewachsen. Der Fažanski kanal trennt sie vom Festland. Zahlreiche Inselchen, Felsen und Riffe reichen bis 1,5 sm nach W und NW der beiden Hauptinseln.
+Die Brijuni (italienisch Brioni, 44°55'N, 13°45'E) sind eine Inselgruppe aus Marmorgestein, dicht mit Buschwerk und niedrigen Bäumen bewachsen. Der Fažanski kanal trennt sie vom Festland. Zahlreiche Inselchen, Felsen und Riffe reichen bis 1,5 sm nach W und NW der beiden Hauptinseln. [@src-nga-pub131-2025, Abschn. 20.11, S. 470; @src-nga-pub131-2025, Abschn. 20.10, S. 469–470]
 
 - **Veli Brijun**, die südliche Insel, ist 58 m hoch und trägt auf dem Gipfel ein auffälliges Fort. Auf Rt Peneda, ihrer Südspitze, steht ein Leuchtfeuer auf einem 15 m hohen Turm.
 - **Mali Brijun**, die nördliche Insel, hat einen auffälligen Steinbruch. Riffe reichen bis 1,3 sm über ihre Nordwestspitze hinaus und sind mit einer befeuerten Bake bezeichnet.

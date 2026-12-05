@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Ein Wellenbrecher von Rt Kumpar nach NNW verengt die Einfahrt auf etwa 450 m. Die Inselchen Sveta Katarina und Sveti Andrija und die flache Landzunge Sveti Petar mit einem Zementwerk teilen den Hafen in einen äußeren und einen inneren Teil. Die Insel Uljanik teilt den inneren Hafen noch einmal; dort liegen eine Marina, der Marinestützpunkt und mehrere Umschlaganlagen.
+Ein Wellenbrecher von Rt Kumpar nach NNW verengt die Einfahrt auf etwa 450 m. Die Inselchen Sveta Katarina und Sveti Andrija und die flache Landzunge Sveti Petar mit einem Zementwerk teilen den Hafen in einen äußeren und einen inneren Teil. Die Insel Uljanik teilt den inneren Hafen noch einmal; dort liegen eine Marina, der Marinestützpunkt und mehrere Umschlaganlagen. [@src-nga-pub131-2025, Abschn. 20.10, S. 469–470]
 
 - Im äußeren Hafen nimmt die Tiefe von 37 m in der Einfahrt auf 22 m südlich von Sveti Andrija ab. Große Schiffe fahren südlich und östlich dieser Insel mit über 18 m Wasser.
 - In der Mitte des inneren Hafens nimmt die Tiefe von 27 auf 9 m ab.

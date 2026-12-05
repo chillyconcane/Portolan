@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Hafen von Monfalcone (45°47'N, 13°33'E) liegt in der Nordwestecke des Golfo di Panzano und ist vor allem Umschlagplatz für Massengut mit großer Werft. Die Stadt liegt 1,5 sm landeinwärts und ist von See aus hinter Werft und Hafenanlagen kaum zu sehen. Das 4,5 km lange und 170 m breite Fahrwasser ist mit befeuerten Tonnen und Baken bezeichnet; eine befeuerte Ansteuerungsbake liegt etwa 1,5 sm SSW der Burg Duino. Im Fahrwasser und im Hafen gilt eine Höchstgeschwindigkeit von 5 kn (Stand 2011).
+Der Hafen von Monfalcone (45°47'N, 13°33'E) liegt in der Nordwestecke des Golfo di Panzano und ist vor allem Umschlagplatz für Massengut mit großer Werft. Die Stadt liegt 1,5 sm landeinwärts und ist von See aus hinter Werft und Hafenanlagen kaum zu sehen. Das 4,5 km lange und 170 m breite Fahrwasser ist mit befeuerten Tonnen und Baken bezeichnet; eine befeuerte Ansteuerungsbake liegt etwa 1,5 sm SSW der Burg Duino. Im Fahrwasser und im Hafen gilt eine Höchstgeschwindigkeit von 5 kn (Stand 2011). [@src-nga-pub131-2025, Abschn. 20.6, S. 467–468; @src-nga-pub131-2025, Abschn. 20.5, S. 466–467]
 
 Zwischen Duino und Triest verläuft eine Wasserleitung am Grund, die 2 m über den Meeresboden aufragt und ein dauerhaftes Hindernis bildet; in ihrer Nähe sind Ankern und Fischen verboten, westlich davon liegt ein Fischereiverbotsgebiet. Eine weitere Leitung führt vom Golfo di Panzano nach SSO.
 
@@ -42,4 +42,4 @@ Zwischen Duino und Triest verläuft eine Wasserleitung am Grund, die 2 m über d
 ### Für die Recherche verwendete Quellen
 
 - NGA, Pub. 131 (2011), 20.3 bis 20.6.
-- Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Grado, Darsena San Marco, Lega Navale Grado, Monfalcone, Marina Hannibal, Darsena Nautec), PredictWind (Porto Vecchio di Grado), Turismo FVG (Marina Lepanto, Marina Hannibal), Region Friaul-Julisch Venetien (Avvisi ai naviganti 2026), Ministero dell'Ambiente (Kontakt Capitaneria Monfalcone).
+- Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Grado, Darsena San Marco, Lega Navale Grado, Monfalcone, Marina Hannibal, Darsena Nautec), PredictWind (Porto Vecchio di Grado), Turismo FVG (Marina Lepanto, Marina Hannibal), Region Friaul-Julisch Venetien (Avvisi ai naviganti 2026), Ministero dell'Ambiente (Kontakt Capitaneria Monfalcone). [@src-nga-pub131-2025, Abschn. 17.12, S. 427–431]

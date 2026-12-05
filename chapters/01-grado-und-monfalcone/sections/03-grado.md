@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Grado (45°40'N, 13°23'E) liegt als kleine Stadt und Badeort auf einer flachen Insel vor der Lagune. Ein Damm mit Straße verbindet sie mit dem Festland nördlich der Lagune; eine Brücke mit beweglichem Teil verbindet Stadt und Damm.
+Grado (45°40'N, 13°23'E) liegt als kleine Stadt und Badeort auf einer flachen Insel vor der Lagune. Ein Damm mit Straße verbindet sie mit dem Festland nördlich der Lagune; eine Brücke mit beweglichem Teil verbindet Stadt und Damm. [@src-nga-pub131-2025, Abschn. 20.4, S. 466]
 
 Ein ausgebaggertes Fahrwasser führt westlich der Stadt zum kleinen Hafen von Grado und in die Kanäle der Lagune. Es ist mit Dalben und Pfählen bezeichnet; eine befeuerte Ansteuerungstonne liegt etwa 2 sm SW der Stadt. Die Mindesttiefe wurde 1988 mit 3 m angegeben; das Fahrwasser versandet, und 1994 hieß es, die Dalben bezeichneten es nicht mehr zuverlässig. Strom aus der Lagune und starker auflandiger Wind verändern die Tiefen.
 
@@ -38,7 +38,7 @@ Ein ausgebaggertes Fahrwasser führt westlich der Stadt zum kleinen Hafen von Gr
 
 **Für Yachten:** Die Ansteuerungstonne liegt knapp 2 sm vor der Küste in 45°40,8'N, 13°22,2'E; von dort führt das mit Pfählen bezeichnete Fahrwasser etwa auf 040° in die Lagune. Es ist auf 3,0 m gebaggert, beiderseits liegen fast 2 sm lange Sandbänke. Nahe Hochwasser und bei ruhigem Wetter einlaufen, nicht bei starkem auflandigem Wind. Hinter der Einfahrt führt der rechte Arm zur Stadt, der linke zur Natissa und zur Marina di Aquileia.
 
-- Porto San Vito: 165 Plätze bis 20 m, 3,5 m.
+- Porto San Vito: 165 Plätze bis 20 m, 3,5 m. [@src-nga-pub131-2025, Abschn. 17.12, S. 427–431]
 - Lega Navale Italiana: 70 Plätze an fünf Stegen östlich von Porto San Vito, 1 bis 3 m.
 - Darsena San Marco an der Einfahrt in den Canale di Belvedere westlich der Straßenbrücke: 70 Plätze bis 20 m, 2 bis 4,5 m; in der Einfahrt starker Strom, besonders bei Ebbe.
 - Stadtbecken (Porto Vecchio): etwa 59 Plätze, wenige für Gäste, 2 bis 2,5 m, UKW 15 und 16.

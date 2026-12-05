@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Fažanski kanal (44°53'N, 13°48'E) liegt zwischen dem Festland und den Brijuni und reicht von Rt Kristo bis Rt Barbariga, 6,4 sm NO. Im südlichen Teil liegen Sveti Jerolim, Kozada und die Untiefe Plićina Kozada mitten im Kanal; der beste Weg führt westlich an allen dreien vorbei. An der engsten Stelle ist das Fahrwasser etwa 300 m breit und mindestens 10,4 m tief. Die Ostseite säumt ein schmales, flaches Riff mit kleinen, flachen Buchten.
+Der Fažanski kanal (44°53'N, 13°48'E) liegt zwischen dem Festland und den Brijuni und reicht von Rt Kristo bis Rt Barbariga, 6,4 sm NO. Im südlichen Teil liegen Sveti Jerolim, Kozada und die Untiefe Plićina Kozada mitten im Kanal; der beste Weg führt westlich an allen dreien vorbei. An der engsten Stelle ist das Fahrwasser etwa 300 m breit und mindestens 10,4 m tief. Die Ostseite säumt ein schmales, flaches Riff mit kleinen, flachen Buchten. [@src-nga-pub131-2025, Abschn. 20.12, S. 470]
 
 - Sveti Jerolim hat zwei Hügel, der höhere im Nordwesten ist 17 m hoch, und einen auffälligen, steilwandigen Steinbruch. Von der Nordwestseite führt ein kurzer Steg ab.
 - Kozada ist 9 m hoch und von einem schmalen Riff umgeben; an ihrer Nordostseite liegt ein kurzer Steg mit 3 m Tiefe.
