@@ -23,6 +23,8 @@ Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 132 von 2011 und wie geprüfte Ang
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (Handprüfung, nicht-optisch, Entwurf):** Keine Quellenangaben aus Pub. 132; Umschriftbeispiele (Mikonos, Thira, Iraklion) entsprechen der Schreibweise der Ausgabe 2020. Keine Änderung.
+
 ## Manuskript
 
 Griechische Ortsnamen erscheinen in einer heute üblichen lateinischen Umschrift. Die US-Seehandbücher verwenden eine ältere Umschrift; weicht sie stark ab, steht sie beim ersten Auftreten in Klammern, etwa Santorini (Thira), Mykonos (Mikonos) oder Heraklion (Iraklion). Eingeführte deutsche Namen wie Kykladen, Dodekanes, Rhodos oder Kreta werden verwendet.

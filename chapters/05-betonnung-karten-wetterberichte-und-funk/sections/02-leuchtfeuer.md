@@ -23,6 +23,8 @@ IALA-Region A, griechische Seekarten, Wetterberichte und Küstenfunk.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (Handprüfung, nicht-optisch, Entwurf):** Kennungen und Tragweiten stammen aus Pub. 113, Ausgabe 2011; eine neuere Feuerliste liegt nicht vor (Lücke). Die vom Skript als „Zahl im Abschnitt, Ortsbezug offen“ gemeldeten Tragweiten sind Fehlzuordnungen an Pub. 131 und keine Befunde. Pub. 132 (2020) nennt für Akra Dhrapanon ein Bauwerk von 10 m (Abschn. 6.32, S. 112; Ausgabe 2011: 7 m), Feuerliste 2011: 10,1 m; im Band nicht verwendet.
+
 ## Manuskript
 
 Für die Ansteuerung des Reviers sind vor allem diese Feuer wichtig (Kennung, Tragweite in Seemeilen, Stand 2011 [@src-nga-pub113-2011]):

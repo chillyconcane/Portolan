@@ -23,9 +23,11 @@ IALA-Region A, griechische Seekarten, Wetterberichte und Küstenfunk.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (Handprüfung, nicht-optisch, Entwurf):** Grundlage: NGA Pub. 132, 16. Aufl. 2020, Stand 6. April 2024 (PDF-Textebene); Zitate von der Ausgabe 2011 auf die Ausgabe 2020 mit Abschnitt und gedruckter Seite umgestellt. Seekabel zwischen den Kykladen bestätigt (Abschn. 14.1, S. 221). Die Ortsnamen der Kartenliste sind Blattnamen des HNHS-Katalogs, keine Befunde. Aktueller Katalog des Hydrographischen Dienstes in dieser Sitzung nicht abrufbar; offen.
+
 ## Manuskript
 
-Maßgeblich sind die Seekarten des griechischen Hydrographischen Dienstes. Pub. 132 verweist bei Kabeltrassen, Sperrflächen und Ankerverboten immer wieder auf die Karte, weil sie dort genauer eingetragen sind, als ein Text sie beschreiben kann. Zwischen den Kykladen liegen zahlreiche Seekabel, deren Trassen der Karte zu entnehmen sind [@src-nga-pub132-2011, Abs. 14.1].
+Maßgeblich sind die Seekarten des griechischen Hydrographischen Dienstes. Pub. 132 verweist bei Kabeltrassen, Sperrflächen und Ankerverboten immer wieder auf die Karte, weil sie dort genauer eingetragen sind, als ein Text sie beschreiben kann. Zwischen den Kykladen liegen zahlreiche Seekabel, deren Trassen der Karte zu entnehmen sind [@src-nga-pub132-2020-stand2024, Abschn. 14.1, S. 221].
 
 Der Katalog des griechischen Hydrographischen Dienstes (Stand 2017) verzeichnet für das Revier unter anderem [@src-web-hnhs-katalog-2017]:
 

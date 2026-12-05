@@ -23,6 +23,8 @@ Einklarieren, Transitlog, Bootssteuer und was beim Wechsel zwischen griechischen
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (Handprüfung, nicht-optisch, Entwurf):** Keine Angaben aus Pub. 132. Websuche 05.12.2026: AADE-Pressemitteilung vom 07.08.2024 (Beschluss 1124/2024) bestätigt das elektronische Transit Log über myAADE und die Gültigkeit nach Flagge, Wohnsitz und Zollstatus; keine Änderung für 2026 gefunden. aade.gr in dieser Sitzung nicht abrufbar.
+
 ## Manuskript
 
 Yachten unter EU-Flagge erhalten bei der ersten Einreise ein griechisches Verkehrsdokument (DEKPA). Yachten unter einer Flagge außerhalb der EU brauchen ein Transit Log, das in jedem angelaufenen Hafen vorzulegen ist [@src-web-noonsite-greece].

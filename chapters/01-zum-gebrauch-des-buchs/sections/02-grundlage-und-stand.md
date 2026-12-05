@@ -23,6 +23,8 @@ Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 132 von 2011 und wie geprüfte Ang
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (Handprüfung, nicht-optisch, Entwurf):** Berichtigungsstand im Preface der Ausgabe 2020 bestätigt: berichtigt bis 27. Juni 2020 (NtM 26/2020), Nachträge bis 6. April 2024 (NtM 14/2024). Bearbeitungsstand im Text auf den Abgleich umgestellt. Lücke: Pub. 113 nur Ausgabe 2011.
+
 ## Manuskript
 
 Für die Kykladen, den Dodekanes und Kreta steht die jüngere Fassung von Pub. 132 zum Abgleich bereit.
@@ -30,7 +32,7 @@ Für die Kykladen, den Dodekanes und Kreta steht die jüngere Fassung von Pub. 1
 Vorliegende Abgleichsausgabe:
 - NGA, Pub. 132, *Sailing Directions (Enroute) Eastern Mediterranean*, 16. Auflage 2020, berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024 [@src-nga-pub132-2020-stand2024, Preface, S. II].
 
-**Bearbeitungsstand:** Die neueren Ausgaben stehen zum Abgleich bereit; die Einzelangaben sind noch nicht vollständig neu geprüft. „Stand 2011“ bezeichnet weiterhin ältere, nicht neu bestätigte Angaben. Das Leuchtfeuerverzeichnis Pub. 113 wird in der Ausgabe 2011 verwendet.
+**Bearbeitungsstand:** Die Angaben aus Pub. 132 in diesem Band sind am 5. Dezember 2026 gegen die Ausgabe 2020 (Stand 2024) abgeglichen und mit Abschnitt und Seite dieser Ausgabe belegt. Wo die Ausgabe 2020 eine Angabe nicht mehr enthält, steht der Beleg der Ausgabe 2011 mit dem Zusatz „Stand 2011“. Das Leuchtfeuerverzeichnis Pub. 113 liegt nur in der Ausgabe 2011 vor; die Kennungen der Feuer sind deshalb nicht neu bestätigt.
 
 **Bisherige Textgrundlage:**
 

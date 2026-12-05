@@ -23,6 +23,8 @@ Scirocco, Südwind- und Sturmlagen im Winterhalbjahr, Fallböen an hohen Inseln.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (Handprüfung, nicht-optisch, Entwurf):** Pub. 132 (2020) enthält für Sektor 6, 14 und 18 keine Angaben zu Gewittern; Aussage „keine Angaben“ bestätigt. Amtliche Klimadaten des griechischen Wetterdienstes (EMY) in dieser Sitzung nicht abrufbar; offen.
+
 ## Manuskript
 
-Pub. 132 enthält für dieses Revier keine Angaben zu Gewittern. Eine Klimaübersicht beschreibt den Sommer auf den Kykladen, im Dodekanes und an den Küsten Kretas als meist sonnig und trocken; fällt doch Niederschlag, dann als Schauer oder Gewitter aus Quellwolken [@src-web-wikipedia-klima-griechenland]. Wie häufig Gewitter und Gewitterböen in diesem Revier sind und in welchen Monaten sie sich häufen, wurde nicht ermittelt. Die Seewetterberichte (siehe 1.5) enthalten Gewitterwarnungen für die einzelnen Seegebiete.
+Pub. 132 enthält für dieses Revier keine Angaben zu Gewittern. Eine Klimaübersicht beschreibt den Sommer auf den Kykladen, im Dodekanes und an den Küsten Kretas als meist sonnig und trocken; fällt doch Niederschlag, dann als Schauer oder Gewitter aus Quellwolken [@src-web-wikipedia-klima-griechenland]. Wie häufig Gewitter und Gewitterböen in diesem Revier sind und in welchen Monaten sie sich häufen, wurde nicht ermittelt. Die Seewetterberichte (siehe 5.4) enthalten Gewitterwarnungen für die einzelnen Seegebiete.

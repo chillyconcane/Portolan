@@ -23,6 +23,8 @@ Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 132 von 2011 und wie geprüfte Ang
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (Handprüfung, nicht-optisch, Entwurf):** Abschnitt ohne Quellenangaben aus Pub. 132; Namensformen (Athen, Fourni, Kastellorizo) sind Umschriftvarianten, keine Fehler. Keine Änderung.
+
 ## Manuskript
 
 Dieser Band beschreibt die südliche Ägäis: die Kykladen, den Dodekanes mit Rhodos, die Inselbrücke Karpathos und Kasos mit dem abgelegenen Kastellorizo und schließlich Kreta. Im Westen schließt er an den Band „Rund um Athen“ an, der bei Kap Sounion und der Kea-Straße endet; im Norden übernimmt der Band „Nordägäis“ mit Ikaria, Fourni und Samos. Die türkische Küste gegenüber dem Dodekanes behandelt der Band „Türkische Ägäis“.
