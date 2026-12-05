@@ -431,3 +431,251 @@ references:
       - 12
       - 4
   note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
+- id: src-web-olk-marinas
+  type: webpage
+  title: Marinas
+  author:
+  - literal: Hafengesellschaft Kavala (Ο.Λ.Κ.)
+  URL: https://www.portkavala.gr/en/marinas-port/
+  accessed: &id003
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026), am 05.12.2026 direkt abgerufen.
+  gw:
+    kind: web
+- id: src-web-olk-dienste
+  type: webpage
+  title: Services
+  author:
+  - literal: Hafengesellschaft Kavala (Ο.Λ.Κ.)
+  URL: https://www.portkavala.gr/en/services/
+  accessed: *id003
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026), am 05.12.2026 direkt abgerufen.
+  gw:
+    kind: web
+- id: src-web-olk-tarif
+  type: webpage
+  title: Regulations – Tariff
+  author:
+  - literal: Hafengesellschaft Kavala (Ο.Λ.Κ.)
+  URL: https://www.portkavala.gr/en/services/regulations-invoices/
+  accessed: *id003
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026), am 05.12.2026 direkt abgerufen.
+  gw:
+    kind: web
+- id: src-web-olk-hafensystem
+  type: webpage
+  title: Port system
+  author:
+  - literal: Hafengesellschaft Kavala (Ο.Λ.Κ.)
+  URL: https://www.portkavala.gr/en/port-system/
+  accessed: *id003
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026), am 05.12.2026 direkt abgerufen.
+  gw:
+    kind: web
+- id: src-web-olk-keramoti
+  type: webpage
+  title: Port of Keramoti
+  author:
+  - literal: Hafengesellschaft Kavala (Ο.Λ.Κ.)
+  URL: https://www.portkavala.gr/en/port-system/port-keramoti/
+  accessed: *id003
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026), am 05.12.2026 direkt abgerufen.
+  gw:
+    kind: web
+- id: src-web-olk-keramoti-baggerung
+  type: webpage
+  title: Εκβάθυνση στο Λιμάνι Κεραμωτής (Ausbaggerung im Hafen Keramoti)
+  author:
+  - literal: Hafengesellschaft Kavala (Ο.Λ.Κ.)
+  URL: https://www.portkavala.gr/ekvathynsi-sto-limani-keramotis/
+  accessed: *id003
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026). Abruf 05.12.2026 über Suchauszug; Seite aus der Arbeitsumgebung nicht direkt abrufbar.
+  gw:
+    kind: web
+- id: src-web-hcg-limenikes-arches
+  type: webpage
+  title: Λιμενικές Αρχές (Verzeichnis der Hafenbehörden)
+  author:
+  - literal: Hellenische Küstenwache
+  URL: https://www.hcg.gr/el/epikoinwnia/limenikes-arxes/
+  accessed: *id003
+  note: Amtliche Quelle; Seite sperrt automatische Abrufe, nur über Suchauszug geprüft (05.12.2026).
+  gw:
+    kind: web
+- id: src-web-ola-kleinboote
+  type: webpage
+  title: Vessels docking special regulation (Sonderregelung Kleinboothafen)
+  author:
+  - literal: Hafengesellschaft Alexandroupolis (ΟΛΑ)
+  URL: https://ola-sa.gr/en/regulations/eidikos-kanonismos-ellimenismoy-mikron-skafon/
+  accessed: *id003
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026), am 05.12.2026 direkt abgerufen. Regelung nach Vorstandsbeschluss 45/05/28.05.2020 (PDF-Anlage).
+  gw:
+    kind: web
+- id: src-web-necca-nestos-vistonida
+  type: webpage
+  title: Management Unit of Nestos Delta, Vistonida, Ismarida and Rhodope National Parks
+  author:
+  - literal: NECCA (Naturschutzbehörde Griechenland)
+  URL: https://necca.gov.gr/en/mdpp/management-unit-of-nestos-delta-vistonida-ismarida-and-rhodope-national-parks/
+  accessed: *id003
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026), am 05.12.2026 direkt abgerufen.
+  gw:
+    kind: web
+- id: src-web-n2k-gr1150010
+  type: webpage
+  title: Natura 2000 Standard Data Form GR1150010
+  author:
+  - literal: Europäische Umweltagentur
+  URL: https://natura2000.eea.europa.eu/natura2000/SDF.aspx?site=GR1150010
+  accessed: *id003
+  note: Amtliche Quelle; Datenbogen am 05.12.2026 nicht erreichbar (503), Angaben über Suchauszug; Gebietskennung durch NECCA bestätigt.
+  gw:
+    kind: web
+- id: src-web-olk-handbuch
+  type: webpage
+  title: Port Handbook „Apostolos Pavlos“ (2018)
+  author:
+  - literal: Hafengesellschaft Kavala (Ο.Λ.Κ.)
+  URL: https://www.portkavala.gr/wp-content/uploads/2018/03/handbook_port-apostolos-pavlos.pdf
+  accessed: &id004
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026), am 05.12.2026 direkt abgerufen.
+  gw:
+    kind: web
+- id: src-web-hnhs-navwarn-1421-2019
+  type: webpage
+  title: 'Hellenic Navwarn 1421/2019: Thrakiko Sea. Unreliable depth fishing shelter of Asprovaltas'
+  author:
+  - literal: Hellenic Navy Hydrographic Service
+  URL: https://hnhs.gr/en/1421-2019-thrakiko-sea-unreliable-depth-fishing-shelter-of-asprovaltas-dangerous-for-navigation/
+  accessed: *id004
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026), am 05.12.2026 direkt abgerufen. Vorübergehende Warnnachricht; vor Gebrauch auf Gültigkeit prüfen.
+  gw:
+    kind: web
+- id: src-web-hnhs-navwarn-1620-2022
+  type: webpage
+  title: 'Hellenic Navwarn 1620/2022: Strimonikos Gulf. Reduced depth of fishing shelter Karyani'
+  author:
+  - literal: Hellenic Navy Hydrographic Service
+  URL: https://hnhs.gr/en/en-1620-2022-thrakiko-sea-strimonikos-gulf-reduced-depth-of-fishing-shelder-karyani/
+  accessed: *id004
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026), am 05.12.2026 direkt abgerufen. Vorübergehende Warnnachricht; vor Gebrauch auf Gültigkeit prüfen.
+  gw:
+    kind: web
+- id: src-web-hnhs-navwarn-1444-2024
+  type: webpage
+  title: 'Hellenic Navwarn 1444/2024: Eleftheron Gulf N. Kavala. Detachment of floating platform'
+  author:
+  - literal: Hellenic Navy Hydrographic Service
+  URL: https://hnhs.gr/en/1444-2024-eleftheron-gulf-n-kavala-detachment-of-floating-platform/
+  accessed: *id004
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026), am 05.12.2026 direkt abgerufen. Vorübergehende Warnnachricht; vor Gebrauch auf Gültigkeit prüfen.
+  gw:
+    kind: web
+- id: src-web-hnhs-navwarn-368-2025
+  type: webpage
+  title: 'Hellenic Navwarn 368/2025: Kavala Eleftheron Gulf. Movement of floating stages'
+  author:
+  - literal: Hellenic Navy Hydrographic Service
+  URL: https://hnhs.gr/en/368-2025-thrakiko-sea-kavala-eleftheron-gulf-movement-of-floating-stages/
+  accessed: *id004
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026), am 05.12.2026 direkt abgerufen. Vorübergehende Warnnachricht; vor Gebrauch auf Gültigkeit prüfen.
+  gw:
+    kind: web
+- id: src-web-hnhs-navwarn-1385-2026
+  type: webpage
+  title: 'Hellenic Navwarn 1385/2026: Thrakiko Sea. Keramoti Point. Light unlit'
+  author:
+  - literal: Hellenic Navy Hydrographic Service
+  URL: https://hnhs.gr/en/1385-2026-thrakiko-sea-keramoti-point-light-unlit/
+  accessed: *id004
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026), am 05.12.2026 direkt abgerufen. Vorübergehende Warnnachricht; vor Gebrauch auf Gültigkeit prüfen.
+  gw:
+    kind: web
+- id: src-web-hnhs-navwarn-186-2022
+  type: webpage
+  title: 'Hellenic Navwarn 186/2022: Keramoti Point. Light not visible in whole section'
+  author:
+  - literal: Hellenic Navy Hydrographic Service
+  URL: https://hnhs.gr/en/en-186-2022-thrakiko-sea-keramoti-point-light-not-visible-in-whole-section/
+  accessed: *id004
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026), am 05.12.2026 direkt abgerufen. Vorübergehende Warnnachricht; vor Gebrauch auf Gültigkeit prüfen.
+  gw:
+    kind: web
+- id: src-web-hnhs-navwarn-366-2026
+  type: webpage
+  title: 'Hellenic Navwarn 366/2026: Thrakiko Sea. Thasos Island. Shallow waters'
+  author:
+  - literal: Hellenic Navy Hydrographic Service
+  URL: https://hnhs.gr/en/366-2026-thrakiko-sea-thasos-island-shallow-waters/
+  accessed: *id004
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026), am 05.12.2026 direkt abgerufen. Vorübergehende Warnnachricht; vor Gebrauch auf Gültigkeit prüfen.
+  gw:
+    kind: web
+- id: src-web-hnhs-navwarn-1227-2022
+  type: webpage
+  title: 'Hellenic Navwarn 1227/2022: North Aegean Sea. Thasos Isl. Sailing boat grounding'
+  author:
+  - literal: Hellenic Navy Hydrographic Service
+  URL: https://hnhs.gr/en/1227-2022-r-aegean-sea-thasos-isl-sailing-boat-grounding/
+  accessed: *id004
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026), am 05.12.2026 direkt abgerufen. Vorübergehende Warnnachricht; vor Gebrauch auf Gültigkeit prüfen.
+  gw:
+    kind: web
+- id: src-web-hnhs-navwarn-1426-2026
+  type: webpage
+  title: 'Hellenic Navwarn 1426/2026: Thrakiko Sea. Kavala Gulf. Installation of sea platform'
+  author:
+  - literal: Hellenic Navy Hydrographic Service
+  URL: https://hnhs.gr/en/1426-2026-thrakiko-sea-kavala-gulf-installation-of-sea-platform/
+  accessed: *id004
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026), am 05.12.2026 direkt abgerufen. Vorübergehende Warnnachricht; vor Gebrauch auf Gültigkeit prüfen.
+  gw:
+    kind: web
+- id: src-web-hnhs-navwarn-318-2023
+  type: webpage
+  title: 'Hellenic Navwarn 318/2023: Thrakiko Sea. Unreliable depth of Fanari port'
+  author:
+  - literal: Hellenic Navy Hydrographic Service
+  URL: https://hnhs.gr/en/en-318-2023-thrakiko-sea-unreliable-depth-of-fanari-port-dangerous-for-navigation/
+  accessed: *id004
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026), am 05.12.2026 direkt abgerufen. Vorübergehende Warnnachricht; vor Gebrauch auf Gültigkeit prüfen.
+  gw:
+    kind: web
+- id: src-web-hnhs-navwarn-1293-2026
+  type: webpage
+  title: 'Hellenic Navwarn 1293/2026: Thrakiko Sea. Alexandroypoli channel. Light unlit'
+  author:
+  - literal: Hellenic Navy Hydrographic Service
+  URL: https://hnhs.gr/en/1293-2026-thrakiko-sea-alexandroypoli-channel-light-unlit/
+  accessed: *id004
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026), am 05.12.2026 direkt abgerufen. Vorübergehende Warnnachricht; vor Gebrauch auf Gültigkeit prüfen.
+  gw:
+    kind: web
+- id: src-web-hnhs-navwarn-1294-2026
+  type: webpage
+  title: 'Hellenic Navwarn 1294/2026: Port of Alexandroypoli. Loss and non-functioning of lighted navigation aids'
+  author:
+  - literal: Hellenic Navy Hydrographic Service
+  URL: https://hnhs.gr/en/1294-2026-thracian-sea-port-of-alexandroypoli-loss-and-non-functioning-of-lighted-navigation-aids/
+  accessed: *id004
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026), am 05.12.2026 direkt abgerufen. Vorübergehende Warnnachricht; vor Gebrauch auf Gültigkeit prüfen.
+  gw:
+    kind: web
+- id: src-web-hnhs-navwarn-938-2026
+  type: webpage
+  title: 'Hellenic Navwarn 938/2026: Thrakiko Sea. Works for establishment of lightbuoys'
+  author:
+  - literal: Hellenic Navy Hydrographic Service
+  URL: https://hnhs.gr/en/938-2026-thrakiko-sea-works-for-establishment-of-lightbuoys/
+  accessed: *id004
+  note: Amtliche Quelle (Quellenabgleich 05.12.2026), am 05.12.2026 direkt abgerufen. Vorübergehende Warnnachricht; vor Gebrauch auf Gültigkeit prüfen.
+  gw:
+    kind: web

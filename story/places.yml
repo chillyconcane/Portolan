@@ -1,0 +1,361 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: Orte des Manuskripts; Positionen nur aus dem Quelltext
+# (source: text; Minutenangaben NGA Pub. 132 (2020) ±1 sm, Feuerliste Pub. 113 (2011) ±0,2 sm). Keine Positionen für Inseln, Buchten, Golfe und Meerengen.
+places:
+- id: pl-strymonischer-golf
+  name: Strymonischer Golf
+  aliases:
+  - Kolpos Orfanou
+  - Strimonikos Kolpos
+  kind: Golf
+  short: Golf zwischen Akra Elevthera und Akra Apollonias.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-kavanas-stavros-und-strymon
+- id: pl-akra-elevthera
+  name: Akra Elevthera
+  aliases:
+  - Elefthera
+  kind: Kap
+  short: Steiles, 182 m hohes Kap am Westeingang des Strymonischen Golfs.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.5333
+    lon: 23.9167
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 17.13, Minutenangabe
+- id: pl-akra-apollonias
+  name: Akra Apollonias
+  aliases:
+  - Apollonia
+  kind: Kap
+  short: Ostkap am Eingang des Strymonischen Golfs, von Untiefen umgeben.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-ormos-marmari
+  name: Bucht Marmari
+  aliases:
+  - Ormos Marmari
+  kind: Bucht
+  short: Kleine Bucht nördlich von Akra Marmari.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-olympiada
+  name: Olympiada
+  aliases:
+  - Olimbias
+  kind: Hafen
+  short: Ort am Kopf einer kleinen Bucht an der Westseite des Golfs.
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 40.5917
+    lon: 23.79
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16710, Lage des Feuers
+- id: pl-nisis-kavanas
+  name: Nisis Kavanas
+  aliases:
+  - Kavanas
+  - Nisis Kavkanas
+  kind: Insel
+  short: 54 m hohes Inselchen mit Feuer vor dem Westufer des Golfs.
+  sections:
+  - sec-01-02-kavanas-stavros-und-strymon
+- id: pl-stavros
+  name: Stavros
+  aliases:
+  - Ormos Stavros
+  kind: Hafen
+  short: Ferienort mit Kleinfahrzeughafen am Südwestrand des Golfkopfs.
+  sections:
+  - sec-01-02-kavanas-stavros-und-strymon
+  position:
+    lat: 40.6683
+    lon: 23.7017
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16716, Lage des Feuers (Molenkopf)
+- id: pl-strymon-muendung
+  name: Strymon-Mündung
+  aliases:
+  - Potamos Strimon
+  - Strymon
+  kind: Flussmündung
+  short: Versandete Mündung im Nordteil des Golfs.
+  sections:
+  - sec-01-02-kavanas-stavros-und-strymon
+  position:
+    lat: 40.7833
+    lon: 23.85
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 17.16, Minutenangabe
+- id: pl-kavala
+  name: Kavala
+  aliases: []
+  kind: Hafen
+  short: Hafenstadt an der Nordwestküste des Golfs von Kavala.
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-wetter-und-vorgelagerte-anlagen
+  position:
+    lat: 40.9333
+    lon: 24.4
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 17.22, Minutenangabe
+- id: pl-golf-von-kavala
+  name: Golf von Kavala
+  aliases:
+  - Kolpos Kavalas
+  kind: Golf
+  short: Golf zwischen Akra Ammodhis und Akra Vrasidhas im Schutz von Thasos.
+  sections:
+  - sec-02-02-wetter-und-vorgelagerte-anlagen
+- id: pl-ormos-elevtheron
+  name: Bucht Eleftheron
+  aliases:
+  - Ormos Elevtheron
+  kind: Bucht
+  short: Schutzbucht bei Südwind im Südwesten des Golfs von Kavala, Nea Peramos am Westufer.
+  sections:
+  - sec-02-02-wetter-und-vorgelagerte-anlagen
+- id: pl-nea-karvali
+  name: Nea Karvali
+  aliases:
+  - Limin Neas Karvalis
+  kind: Hafen
+  short: Kleiner Industriehafen am Kopf des Golfs von Kavala.
+  sections:
+  - sec-02-02-wetter-und-vorgelagerte-anlagen
+  position:
+    lat: 40.95
+    lon: 24.4833
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 17.21, Minutenangabe
+- id: pl-prinos-oelterminal
+  name: Prinos-Ölterminal
+  aliases:
+  - Prinos Oil Terminal
+  kind: Anlage
+  short: Tonnenliegeplatz für Tanker 1,5 sm vor der Küste.
+  sections:
+  - sec-02-02-wetter-und-vorgelagerte-anlagen
+  position:
+    lat: 40.9333
+    lon: 24.5167
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 17.21, Minutenangabe
+- id: pl-thasos-strasse
+  name: Thasos-Straße
+  aliases:
+  - Dhiavlos Thasou
+  kind: Meerenge
+  short: Mindestens 2 sm breite Straße zwischen Thasos und dem Festland.
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-nestos-und-kuestenbaenke
+- id: pl-thasopoula
+  name: Thasopoula
+  aliases:
+  - Nisis Thasopoula
+  kind: Insel
+  short: 112 m hohes Inselchen mit Feuer in der Thasos-Straße.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-akra-ammodhis
+  name: Akra Ammodhis
+  aliases:
+  - Ammodis
+  kind: Kap
+  short: Niedriges Kap mit Feuer am Nordwesteingang der Thasos-Straße.
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-nestos-und-kuestenbaenke
+  - sec-02-02-wetter-und-vorgelagerte-anlagen
+  position:
+    lat: 40.86
+    lon: 24.63
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16760, Lage des Feuers
+- id: pl-keramoti
+  name: Keramoti
+  aliases:
+  - Ormos Keramotis
+  kind: Hafen
+  short: Fährhafen am Ostrand der Bucht von Keramoti.
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 40.8583
+    lon: 24.7033
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16768, Lage des Feuers (Pierkopf)
+- id: pl-akra-nestos
+  name: Akra Nestos
+  aliases: []
+  kind: Kap
+  short: Niedrige Spitze am Nordosteingang der Thasos-Straße nahe der Nestosmündung.
+  sections:
+  - sec-03-02-nestos-und-kuestenbaenke
+  position:
+    lat: 40.85
+    lon: 24.8
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 17.19, Minutenangabe
+- id: pl-thasos
+  name: Thasos
+  aliases:
+  - Nisos Thasos
+  kind: Insel
+  short: Nördlichste Ägäisinsel, durch die Thasos-Straße vom Festland getrennt.
+  sections:
+  - sec-04-01-ueberblick
+  - sec-04-02-limenaria-und-prinos
+- id: pl-akra-pakhis
+  name: Akra Pakhis
+  aliases:
+  - Pachis
+  kind: Kap
+  short: Nordende von Thasos, von einer Untiefenbank begleitet.
+  sections:
+  - sec-04-01-ueberblick
+  - sec-03-01-ueberblick
+  position:
+    lat: 40.8
+    lon: 24.65
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 17.17, Minutenangabe
+- id: pl-limenas
+  name: Thasos (Limenas)
+  aliases:
+  - Thasos-Stadt
+  kind: Hafen
+  short: Inselhauptort im Südostteil der Bucht Panagia.
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 40.7833
+    lon: 24.7117
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16776, Lage des Feuers (Westwellenbrecher)
+- id: pl-akra-boumboras
+  name: Akra Boumboras
+  aliases:
+  - Akra Stavros Babouras
+  kind: Kap
+  short: Südostende von Thasos mit Feuer.
+  sections:
+  - sec-04-02-limenaria-und-prinos
+  position:
+    lat: 40.6
+    lon: 24.7667
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16792, Lage des Feuers
+- id: pl-limenaria
+  name: Limenaria
+  aliases:
+  - Ormos Limenaria
+  kind: Hafen
+  short: Ferienort mit Fischerhafen an der Südwestküste von Thasos.
+  sections:
+  - sec-04-02-limenaria-und-prinos
+  position:
+    lat: 40.625
+    lon: 24.575
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16790, Lage des Feuers (Molenkopf)
+- id: pl-akra-prinos
+  name: Akra Prinos
+  aliases:
+  - Prinos
+  kind: Kap
+  short: Nordwestende von Thasos mit Feuer.
+  sections:
+  - sec-04-02-limenaria-und-prinos
+  position:
+    lat: 40.7633
+    lon: 24.565
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16784, Lage des Feuers
+- id: pl-bucht-vistonia
+  name: Bucht Vistonia
+  aliases:
+  - Ormos Vistonias
+  kind: Bucht
+  short: Bucht zwischen Akra Baloustra und Akra Fanari.
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-akra-fanari
+  name: Akra Fanari
+  aliases:
+  - Fanari
+  kind: Kap
+  short: Östlicher Eingangspunkt der Bucht Vistonia mit Feuer und Hotel.
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 40.9583
+    lon: 25.13
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: List of Lights Pub. 113 (2011), Nr. 16796, Lage des Feuers
+- id: pl-porto-lagos
+  name: Porto Lagos
+  aliases:
+  - Lagos
+  kind: Hafen
+  short: Hafenbecken vor der Lagune Vistonida mit versandendem Zufahrtskanal.
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 41.0
+    lon: 25.1167
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 17.24, Minutenangabe
+- id: pl-alexandroupolis
+  name: Alexandroupolis
+  aliases: []
+  kind: Hafen
+  short: Hafenstadt am Nordostende der Ägäis.
+  sections:
+  - sec-06-01-ueberblick
+  - sec-06-02-reede-und-unsichere-wetterlagen
+  position:
+    lat: 40.8333
+    lon: 25.8833
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: NGA Pub. 132 (2020), Abschn. 17.26, Minutenangabe
