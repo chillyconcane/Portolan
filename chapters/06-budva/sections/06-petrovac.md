@@ -23,6 +23,8 @@ Uvala Jaz, Luka Budva, Sveti Nikola, Sveti Stefan.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.15, S. 153. Zahlen, Wind- und Funkangaben: 10 von 11 in der Quelle bestätigt; nur in anderem Quellabschnitt: 5 m. Keine Freigabe.
+
 ## Manuskript
 
 Rt Crvena Stijena, 323 m hoch, steil und zerklüftet, liegt 2,5 sm NW von Rt Dubovica; dazwischen liegt die kleine Uvala Buljarica. Das Dorf Petrovac, 0,5 sm östlich innerhalb des Kaps, hat einen 50 m langen Steinkai mit 4 m. Hrid Sveta Nedelja, 33 m hoch, mit weißer Kapelle, liegt 0,7 sm SSO des Westendes von Rt Crvena Stijena auf einer Bank unter 9 m; an deren Südende liegt etwa 0,7 sm vor dem Ufer das flache, steile Riff Plić Katić. Bei Petrovac und dicht südlich von Sveti Stefan führen Leitungen etwa 0,7 sm nach SW.

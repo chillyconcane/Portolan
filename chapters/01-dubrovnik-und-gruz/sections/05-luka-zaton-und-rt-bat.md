@@ -23,6 +23,8 @@ Rt Bat, Luka Gruž, Marina in der Rijeka dubrovačka, Altstadthafen, Lokrum.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.31, S. 159–161. Zahlen, Wind- und Funkangaben: 4 von 9 in der Quelle bestätigt; nicht gefunden: 10 bis 50 m; nur in anderem Quellabschnitt: 1 sm, 18 bis 23 m, 19 bis 22 m, 6 m. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Die schmale Luka Zaton (42°41'N, 18°03'E) öffnet sich 0,9 sm NNW von Daksa und reicht 1 sm nach NNW. Die Ufer sind von Felsbänken und Untiefen gesäumt; ein enges Fahrwasser mit 18 bis 23 m führt hinein. Ankern in der Mitte auf 19 bis 22 m, Schlick, offen gegen Südwind. Am Westufer liegt Veliki Zaton mit einem kleinen Bootshafen. Rt Bat (42°41'N, 18°03'E), das Westeinfahrtskap, ist das steile Ende einer bewaldeten Halbinsel mit Leuchtfeuer auf einem 6 m hohen Turm.

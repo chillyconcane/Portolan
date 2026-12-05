@@ -23,6 +23,8 @@ Tivatski zaliv, Marina, Verige-Enge, Flughafenzone.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.22, S. 155. Zahlen, Wind- und Funkangaben: 5 von 5 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Der Tivatski zaliv (42°26'N, 18°40'E), das mittlere Becken der Boka Kotorska, ist an der Südseite steil und felsig; die Nordost- und Nordwestufer vor den Bergen sind flach und bebaut. Am Nordwestufer liegen mehrere kleine Orte, einige mit Stegen für Küstenschiffe.

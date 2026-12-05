@@ -23,6 +23,8 @@ Uvala Jaz, Luka Budva, Sveti Nikola, Sveti Stefan.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.17, S. 153. Zahlen, Wind- und Funkangaben: 5 von 5 in der Quelle bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 Die Luka Budva (42°17'N, 18°50'E) ist ein kleiner Hafen in einer Bucht zwischen dem Festland und zwei Felsriffen, die nach N und NW von der Nordspitze von Sveti Nikola reichen. Der Badeort Budva liegt auf einem kleinen Vorsprung an der Südwestseite der Bucht.

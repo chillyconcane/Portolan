@@ -23,6 +23,8 @@ Tivatski zaliv, Marina, Verige-Enge, Flughafenzone.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.22, S. 155. Keine Freigabe.
+
 ## Manuskript
 
 Die Kumborski tjesnac (in der Vorlage Kumborski Strait), eine tiefe Enge, verbindet den Topaljski zaliv mit dem Tivatski zaliv. In ihr setzt der Strom meist sehr stark nach Westen.

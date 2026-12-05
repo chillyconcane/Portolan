@@ -23,6 +23,8 @@ Rt Oštro, Einklarieren, Herceg Novi, Meljine, Zaliv Traste.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.20, S. 155; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.21, S. 155. Zahlen, Wind- und Funkangaben: 3 von 6 in der Quelle bestätigt; 3 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Der Topaljski zaliv, das westliche Becken, ist 3,5 sm lang und von hohem Land mit vielen Siedlungen umgeben. An seinem Nordufer liegen Herceg Novi, Meljine und Zelenika.

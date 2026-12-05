@@ -23,6 +23,8 @@ Spičanski zaliv, Hafen und Marina Bar, Rt Mendre, Ulcinj.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.15, S. 153. Zahlen, Wind- und Funkangaben: 9 von 9 in der Quelle bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 - **Rt Dubovica**, schlecht ausgeprägt, aber steil, liegt 3 sm NW von Crni Rt; ein auffälliger Hügel von 314 m steht 0,6 sm SO. Der Überwasserfelsen Hrid Mravinjak liegt auf unreinem Grund, der bis etwa 250 m vor das Kap reicht.

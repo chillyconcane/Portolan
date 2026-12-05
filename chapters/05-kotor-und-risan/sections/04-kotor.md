@@ -23,6 +23,8 @@ Kotor mit Hafen und Kreuzfahrtverkehr, Risan, Perast, Fallwinde.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.25, S. 155; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.20, S. 155. Zahlen, Wind- und Funkangaben: 8 von 11 in der Quelle bestätigt; nicht gefunden: 50 m; nur in anderem Quellabschnitt: 5 m, 100 m. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Kotor (42°25'N, 18°46'E), ein kleiner Hafen an der Ostseite des Buchtendes, liegt 15 sm innerhalb der Einfahrt in die Boka Kotorska. Der Hauptkai vor der Stadt ist etwa 360 m lang, mit 5,1 bis 8 m Tiefe. Die alten Mauern um einen Teil der Stadt sind von See aus gut zu sehen, an der Nordseite der Stadt steht ein auffälliger Obelisk nahe dem Ufer.

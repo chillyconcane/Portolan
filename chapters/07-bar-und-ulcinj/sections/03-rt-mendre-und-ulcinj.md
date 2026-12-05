@@ -23,6 +23,8 @@ Spičanski zaliv, Hafen und Marina Bar, Rt Mendre, Ulcinj.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.13, S. 9. Zahlen, Wind- und Funkangaben: 7 von 7 in der Quelle bestätigt. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Rt Mendre (41°57'N, 19°09'E), steil und mit grünem Buschwerk bedeckt, springt 3 sm NW von Ulcinj nach WNW vor und trägt ein Leuchtfeuer auf einem auffälligen 8 m hohen Turm.

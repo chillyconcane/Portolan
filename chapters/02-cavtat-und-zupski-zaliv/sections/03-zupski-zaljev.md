@@ -23,6 +23,8 @@ Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.27, S. 9; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.28, S. 157. Zahlen, Wind- und Funkangaben: 8 von 8 in der Quelle bestätigt. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Der Župski zaljev (42°36'N, 18°12'E) öffnet sich zwischen Rt Sustjepan und Rt Pelegrin, 2,5 sm NW. Seine Ost- und Südostufer sind von Bergen begleitet; am Nordufer mündet ein Fluss durch ein Tal. Die Malaštica, 628 m, 1 sm nördlich der Bucht, hat einen spitzen Gipfel und ist von See aus gut zu sehen; an der Nordwestseite der Bucht steht eine auffällige Kirche.
