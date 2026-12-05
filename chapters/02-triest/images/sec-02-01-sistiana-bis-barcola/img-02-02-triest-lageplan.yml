@@ -1,15 +1,15 @@
 id: img-02-02-triest-lageplan
 section_id: sec-02-01-sistiana-bis-barcola
 file: img-02-02-triest-lageplan.png
-caption: Triest und Golf von Triest, Sistiana bis Punta Sottile (Lageplan, Stand 2026, nicht zur Navigation)
-alt: Lageplan der Küste von Sistiana bis Punta Sottile mit Miramare, Barcola, den Hafenteilen von Triest, Bergen und Leuchtfeuern
+caption: 'Triest und Golf von Triest, Sistiana bis Punta Sottile (Skizze, Norden oben, nicht zur Navigation)'
+alt: Lageplan der Küste von Sistiana bis Punta Sottile mit Miramare, Barcola, den Hafenteilen von Triest, Muggia, Bergen und Leuchtfeuern als rote Sterne
 status: draft
-ai_generated: true
+ai_generated: false
 source: chat
 original_file: img-02-02-triest-lageplan.png
-original_sha256: 2ec42144b778221b45d338e3a6a9eaa4205c3fd23e0cf76baf82319887ee575e
-run: run-001
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1860
-height_px: 2524
+original_sha256: 2e6025c6b3db2c704d8434b1f8d1b31584938135697ba9d8b488f36e116d0f83
+run: run-002
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil neu gezeichnet
+width_px: 1786
+height_px: 2473
 width_pct: 100
