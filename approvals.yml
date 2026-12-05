@@ -1135,3 +1135,19 @@ entries:
   by: ploeffler
   commit: 999217bf833f98d19e742b467724a7975b3ab21d
   note: content_sha256=aae1e7f88cc7acf650ddd5df46b0a88c63657edc85d02f931c350cdb207e6ecc
+- kind: image
+  id: img-02-01-golf-von-triest-uebersicht
+  action: granted
+  at: '2026-12-05T23:19:21+00:00'
+  by: ploeffler
+  commit: 4103aadbbdf94e0539cc5763b6796f50dc711852
+  note: Bildfreigabe durch Peter im Thread (06.12.2026, Antwort „ok übernehmen“) für
+    die neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=76f9184c57d4d56271cd6e75635b4baf487d115c554f44cec221c6ab65895d24
+- kind: image
+  id: img-02-02-triest-lageplan
+  action: granted
+  at: '2026-12-05T23:19:21+00:00'
+  by: ploeffler
+  commit: 4103aadbbdf94e0539cc5763b6796f50dc711852
+  note: Bildfreigabe durch Peter im Thread (06.12.2026, Antwort „ok übernehmen“) für
+    die neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=2e6025c6b3db2c704d8434b1f8d1b31584938135697ba9d8b488f36e116d0f83
