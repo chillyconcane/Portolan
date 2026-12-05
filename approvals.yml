@@ -1195,3 +1195,54 @@ entries:
   by: ploeffler
   commit: d99654bfc0c9ecfb324d78b21ad3cf3c7f3eaf0e
   note: content_sha256=782da89cd67c94ed79a9a240bd597bfb505020060cc427605338489127779105
+- kind: image
+  id: img-02-05-umag-lageplan
+  action: granted
+  at: '2026-12-05T23:20:44+00:00'
+  by: ploeffler
+  commit: 0c4906535c83ce2c89d841c7278f189f90d09e29
+  note: Bildfreigabe durch Peter im Thread (06.12.2026, Antwort „beides ok“) für
+    die neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=e0929b14ccaceff719062acbe72ec8a09dbd0fa6116b816d6f965f73aae507da
+- kind: image
+  id: img-02-06-rt-zub-lageplan
+  action: granted
+  at: '2026-12-05T23:20:44+00:00'
+  by: ploeffler
+  commit: 0c4906535c83ce2c89d841c7278f189f90d09e29
+  note: Bildfreigabe durch Peter im Thread (06.12.2026, Antwort „beides ok“) für
+    die neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=f7238d7932d7969513588d7f271be8ded623d68a5d65c22a81b23d600afe113d
+- kind: writing
+  id: sec-05-04-novigrad
+  action: revoked
+  at: '2026-12-05T23:45:00+00:00'
+  by: ploeffler
+  commit: b9a921f5bd4c3ed414448ec763f304642225eaed
+  note: Abschnitt für den neuen Hafenplan Novigrad (Bildverweis img-02-05-novigrad-hafenplan) wieder geöffnet (Auftrag Peter 06.12.2026); neue Freigabe nur durch Peter.
+- kind: section
+  id: sec-05-04-novigrad
+  action: revoked
+  at: '2026-12-05T23:45:00+00:00'
+  by: ploeffler
+  commit: b9a921f5bd4c3ed414448ec763f304642225eaed
+  note: Abschnitt für den neuen Hafenplan Novigrad (Bildverweis img-02-05-novigrad-hafenplan) wieder geöffnet (Auftrag Peter 06.12.2026); neue Freigabe nur durch Peter.
+- kind: image
+  id: img-02-05-novigrad-hafenplan
+  action: granted
+  at: '2026-12-05T23:28:51+00:00'
+  by: ploeffler
+  commit: 8bbf16eee2eabff58ab97efc46ccdc337c5be4e1
+  note: Bildfreigabe durch Peter (Entscheidungskarte 06.12.2026, „Beides freigeben“); png_sha256=81b4202dea6d081b1747646b467d185bd4abbb2fc9cb2bffb1be0a90920d09fd
+- kind: writing
+  id: sec-05-04-novigrad
+  action: granted
+  at: '2026-12-05T23:28:51+00:00'
+  by: ploeffler
+  commit: 8bbf16eee2eabff58ab97efc46ccdc337c5be4e1
+  note: 'Peter, Entscheidungskarte 06.12.2026: „Beides freigeben“ (Hafenplan Novigrad, nur Bildverweis neu).'
+- kind: section
+  id: sec-05-04-novigrad
+  action: granted
+  at: '2026-12-05T23:28:51+00:00'
+  by: ploeffler
+  commit: 8bbf16eee2eabff58ab97efc46ccdc337c5be4e1
+  note: content_sha256=e2e876fe38ea67e0b53881461c6ff87d72f8bff5ddd2804d463a96aced4b10cf

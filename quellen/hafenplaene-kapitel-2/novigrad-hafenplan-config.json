@@ -1,0 +1,100 @@
+{
+ "title": "Novigrad",
+ "subtitle": "Hafen, Wellenbrecher und Marina Nautica · Skizze, Norden oben, nicht zur Navigation",
+ "frame": [
+  -0.27,
+  0.3,
+  -0.17,
+  0.36
+ ],
+ "scale": 0.1,
+ "scale_text": "etwa 0,1 Seemeilen",
+ "labels": [
+  {
+   "node": 29909359,
+   "t": "Novigrad",
+   "size": 12,
+   "bold": true,
+   "anchor": "middle",
+   "dy": 4
+  },
+  {
+   "x": 0.1,
+   "y": 0.217,
+   "t": "Marina Nautica",
+   "size": 7.2,
+   "anchor": "middle",
+   "halo": true
+  },
+  {
+   "x": 0.012,
+   "y": 0.215,
+   "t": "Wellenbrecher",
+   "size": 6.3,
+   "anchor": "middle",
+   "halo": true,
+   "rot": -87
+  },
+  {
+   "x": -0.205,
+   "y": -0.005,
+   "t": "Wellenbrecher",
+   "size": 6.3,
+   "anchor": "middle",
+   "halo": true,
+   "rot": 66
+  },
+  {
+   "node": 48944273,
+   "t": "Rt Lameja",
+   "anchor": "end",
+   "dx": -6,
+   "dy": -2,
+   "halo": true
+  },
+  {
+   "node": 48944273,
+   "t": "LFl WRG 5s 7m",
+   "anchor": "end",
+   "dx": -6,
+   "dy": 7,
+   "size": 6.3,
+   "red": true,
+   "halo": true
+  },
+  {
+   "node": 54158907,
+   "t": "Fl 3s 7m",
+   "anchor": "end",
+   "dx": -5,
+   "dy": -9,
+   "size": 6.3,
+   "red": true,
+   "halo": true
+  },
+  {
+   "node": 54158915,
+   "t": "F G 5m",
+   "anchor": "end",
+   "dx": -7,
+   "dy": -7,
+   "size": 6.3,
+   "red": true,
+   "halo": true
+  },
+  {
+   "x": -0.02,
+   "y": 0.125,
+   "t": "Luka Novigrad",
+   "anchor": "middle",
+   "halo": true
+  },
+  {
+   "node": 11022783962,
+   "t": "Kirchturm",
+   "dx": 5,
+   "dy": 2.5,
+   "size": 6.3
+  }
+ ]
+}
