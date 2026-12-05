@@ -431,3 +431,97 @@ references:
       - 12
       - 4
   note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
+- id: src-web-hcg-limenikes-arxes
+  type: webpage
+  title: Λιμενικές Αρχές (Hafenbehörden)
+  author:
+  - literal: Hellenic Coast Guard (Λιμενικό Σώμα – Ελληνική Ακτοφυλακή)
+  URL: https://www.hcg.gr/el/epikoinwnia/limenikes-arxes/
+  accessed: &id_samos
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliches Verzeichnis; am 05.12.2026 direkt gelesen (Hafenamt Samos, Pythagorio, Karlovasi, Agios Kirykos, Evdilos, Fourni-Korseon). Kontaktdaten nicht übernommen.
+  gw:
+    kind: web
+- id: src-web-necca-nordostaegaeis
+  type: webpage
+  title: Management Unit of The Northeastern Aegean Protected Areas
+  author:
+  - literal: NECCA, Organisation für Natur und Klimawandel
+  URL: https://necca.gov.gr/en/mdpp/management-unit-of-the-northeastern-aegean-protected-areas/
+  accessed: *id_samos
+  note: Amtliche Schutzgebietsverwaltung (Sitz Mytilini, Außenstelle Samos); Liste der Natura-2000-Gebiete; am 05.12.2026 direkt gelesen.
+  gw:
+    kind: web
+- id: src-hnhs-navwarn-1489-2026
+  type: webpage
+  title: '1489/2026 – Northeastern Aigaio Sea, Ikaria Island light unlit (4.12.2026)'
+  author:
+  - literal: Hellenic Navy Hydrographic Service
+  URL: https://hnhs.gr/en/1489-2026-northeastern-aigaio-sea-ikaria-island-light-unlit/
+  accessed: *id_samos
+  note: Amtliche Navigationswarnung; vorübergehend, nur im Recherche-Block von 4.1.
+  gw:
+    kind: web
+- id: src-web-noonsite-vathi-docking
+  type: webpage
+  title: 'Vathi (Samos): Docking (Stand August 2016)'
+  author:
+  - literal: Noonsite
+  URL: https://www.noonsite.com/place/greece/eastern-sporades/vathi-samos/view/docking
+  accessed: *id_samos
+  note: Ergänzende Quelle, nur als Hinweis; nicht im Text zitiert.
+  gw:
+    kind: web
+- id: src-web-noonsite-pithagorion-docking
+  type: webpage
+  title: 'Pithagorion (Samos): Docking (Stand Juni 2024)'
+  author:
+  - literal: Noonsite
+  URL: https://www.noonsite.com/place/greece/eastern-sporades/pithagorion-samos/view/docking
+  accessed: *id_samos
+  note: Ergänzende Quelle, nur als Hinweis; nicht im Text zitiert.
+  gw:
+    kind: web
+- id: src-web-allovergreece-samos-marina
+  type: webpage
+  title: Samos Marina
+  author:
+  - literal: All Over Greece
+  URL: https://www.allovergreece.com/en/greek-marinas/samos-marina-pythagorion
+  accessed: *id_samos
+  note: Ergänzende Quelle, nur über Suchauszug; nicht im Text zitiert.
+  gw:
+    kind: web
+- id: src-web-saillavie-karlovasi
+  type: webpage
+  title: Karlovasi Harbor
+  author:
+  - literal: Sail la Vie
+  URL: https://sail-la-vie.com/destinations/greece/north-east-aegean/samos/karlovasi-harbor
+  accessed: *id_samos
+  note: Ergänzende Quelle, nur als Hinweis; nicht im Text zitiert.
+  gw:
+    kind: web
+- id: src-web-saillavie-marathokampos
+  type: webpage
+  title: Marathokampos Harbor
+  author:
+  - literal: Sail la Vie
+  URL: https://sail-la-vie.com/destinations/greece/north-east-aegean/samos/marathokampos-harbor
+  accessed: *id_samos
+  note: Ergänzende Quelle, nur als Hinweis; nicht im Text zitiert.
+  gw:
+    kind: web
+- id: src-web-mysea-agios-kirykos
+  type: webpage
+  title: Ayios Kirikos
+  author:
+  - literal: my-sea.com
+  URL: https://my-sea.com/en/poi/grecia/eastern-sporades/nisos-ikaria/agios-kiryikos/ayios-kirikos/5a315db2-e55e-4679-ae34-b818627dda43
+  accessed: *id_samos
+  note: Ergänzende Quelle, nur über Suchauszug; nicht im Text zitiert.
+  gw:
+    kind: web
