@@ -1,12 +1,12 @@
 {
   "format": 1,
   "program": {
-    "version": "1.8.7",
+    "version": "1.8.8",
     "upstream": "ploeffler/GhostWriter:main",
-    "ui_version": "1.8.7",
-    "ui_commit": "b925b9fde11524c096564ba2a7ed22743d6887df",
-    "skills_version": "1.8.7",
-    "last_update": "2026-12-03T16:39:53Z",
+    "ui_version": "1.8.8",
+    "ui_commit": "d85042eeb87c05e11cb2505c22e07d50a5b85bc2",
+    "skills_version": "1.8.8",
+    "last_update": "2026-12-05T04:29:20Z",
     "skipped_workflows": [
       ".github/workflows/site.yml"
     ]
@@ -39,8 +39,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-04T16:52:58+01:00",
-      "last_commit": "Merge pull request #366 from chillyconcane/ghostwriter/buch/adria-web-aus-xx",
+      "updated_at": "2026-12-05T04:29:32Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
       "last_edition": null
     },
@@ -67,8 +67,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-04T16:53:12+01:00",
-      "last_commit": "Merge pull request #368 from chillyconcane/ghostwriter/buch/aegypten-und-levante-web-aus-xx",
+      "updated_at": "2026-12-05T04:29:37Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
       "last_edition": null
     },
@@ -95,8 +95,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-04T16:54:29+01:00",
-      "last_commit": "Merge pull request #379 from chillyconcane/ghostwriter/buch/balearen-web-aus-xx",
+      "updated_at": "2026-12-05T04:29:43Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
       "last_edition": null
     },
@@ -123,8 +123,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-04T16:54:44+01:00",
-      "last_commit": "Merge pull request #381 from chillyconcane/ghostwriter/buch/costa-del-sol-web-aus-xx",
+      "updated_at": "2026-12-05T04:29:49Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
       "last_edition": null
     },
@@ -151,8 +151,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-04T16:54:58+01:00",
-      "last_commit": "Merge pull request #383 from chillyconcane/ghostwriter/buch/cote-d-azur-web-aus-xx",
+      "updated_at": "2026-12-05T04:29:54Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
       "last_edition": null
     },
@@ -179,8 +179,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-04T16:53:18+01:00",
-      "last_commit": "Merge pull request #369 from chillyconcane/ghostwriter/buch/ionisches-meer-web-aus-xx",
+      "updated_at": "2026-12-05T04:30:00Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
       "last_edition": null
     },
@@ -207,8 +207,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-04T16:53:05+01:00",
-      "last_commit": "Merge pull request #367 from chillyconcane/ghostwriter/buch/italiens-ostkueste-web-aus-xx",
+      "updated_at": "2026-12-05T04:30:06Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
       "last_edition": null
     },
@@ -235,8 +235,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-04T16:54:51+01:00",
-      "last_commit": "Merge pull request #382 from chillyconcane/ghostwriter/buch/korsika-web-aus-xx",
+      "updated_at": "2026-12-05T04:30:12Z",
+      "last_commit": "GhostWriter aktualisiert auf 1.8.8 (caa0d77)",
       "editions": [],
       "last_edition": null
     },
@@ -4360,6 +4360,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-05T01:54:24Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -4390,6 +4397,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-05T01:53:35Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -4420,6 +4434,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-05T01:53:43Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -4450,6 +4471,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-05T01:53:52Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -4480,6 +4508,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-05T01:53:46Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -4510,6 +4545,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-05T03:16:56+01:00",
       "last_commit": "Merge #531: Golf von Tarent: Quellenlauf und 36 Orte",
       "editions": [],
@@ -4540,6 +4582,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-05T01:53:53Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -4570,6 +4619,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-05T03:17:20+01:00",
       "last_commit": "Merge #537: Golf von Venedig: Quellgrafiken und Recherche-Zwischenstand",
       "editions": [],
@@ -4600,6 +4656,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-05T01:54:05Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -4630,6 +4693,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-05T01:54:05Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -4660,6 +4730,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-05T01:54:09Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -4690,6 +4767,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-05T01:54:13Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
@@ -4720,6 +4804,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-05T01:54:16Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
