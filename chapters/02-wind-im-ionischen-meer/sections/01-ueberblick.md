@@ -23,6 +23,8 @@ Maistro als Sommerwind, Südwind- und Sturmlagen im Winterhalbjahr, Fallböen an
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 131 (2025) und Pub. 132 (2011) und Pub. 132 (2020), ohne NGA-Zitat: Ortsnamen und Zitat geprüft; keine Zahlenangaben im Abschnitt. Offen: Zitat –: kein Quellenzitat im Manuskript. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
+
 ## Manuskript
 
 Das Ionische Meer gilt als das gutmütigste Segelrevier Griechenlands, und im Sommer stimmt das meistens. Der Ruf verleitet allerdings dazu, die Ausnahmen zu unterschätzen: Fallböen unter hohen Inseln, plötzliche Gewitterböen und ein Winterhalbjahr, das mit dem Sommer wenig gemein hat.

@@ -23,6 +23,8 @@ IALA-Region A, griechische Seekarten, Wetterberichte und Küstenfunk.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 131 (2025) und Pub. 132 (2011) und Pub. 132 (2020), ohne NGA-Zitat: Ortsnamen und Zitat geprüft; keine Zahlenangaben im Abschnitt. Offen: Aigio (Schreibvariante: Quelle „Aigiou“). Nicht automatisch geprüft: @src-web-hnhs-katalog-2017. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
+
 ## Manuskript
 
 Maßgeblich sind die Seekarten des griechischen Hydrographischen Dienstes. Pub. 132 verweist bei Kabeltrassen, Sperrflächen und Ankerverboten immer wieder auf die Karte, weil sie dort genauer eingetragen sind, als ein Text sie beschreiben kann; das gilt auch für dieses Buch.

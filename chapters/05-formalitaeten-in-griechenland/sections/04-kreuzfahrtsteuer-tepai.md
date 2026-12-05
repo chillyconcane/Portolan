@@ -23,6 +23,8 @@ Einklarieren, Transitlog, Bootssteuer, Hafengebühren und Papiere an Bord.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 131 (2025) und Pub. 132 (2011) und Pub. 132 (2020), ohne NGA-Zitat: 6 von 6 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Nicht automatisch geprüft: @src-web-aade-etepai; @src-web-noonsite-greece; @src-web-aade-etepai-faq-2026. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
+
 ## Manuskript
 
 Für private und gewerbliche Sportboote über 7 m Gesamtlänge wird in griechischen Hoheitsgewässern eine Steuer fällig, gleich unter welcher Flagge. Sie wird elektronisch über die Anwendung eTEPAI der griechischen Steuerverwaltung beantragt und bezahlt [@src-web-aade-etepai], und zwar vor der Ankunft in griechischen Gewässern [@src-web-noonsite-greece]. Für private Boote gelten je angefangenem Monat diese Beträge [@src-web-aade-etepai-merkblatt; @src-web-aade-etepai-faq-2026]:

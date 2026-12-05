@@ -23,6 +23,8 @@ Militärische Übungsgebiete, Meeresnationalpark Zakynthos und weitere Schutzzon
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2011), Abschn. 8.28; Abschn. 8.30; Abschn. 8.2; Abschn. 7.14: 2 von 2 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Offen: Sarandë (nicht im zitierten Abschnitt); Traffic (nicht im zitierten Abschnitt); Patras (nicht im zitierten Abschnitt); Ftelia (Schreibvariante: Quelle „Ftelias“). Nicht übernommene Hinweise der Quelle: 11 (Abschn. 7.14; Abschn. 8.2; Abschn. 8.28; Abschn. 8.30). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
+
 ## Manuskript
 
 - **Nordostküste Korfus:** Zwischen der Bucht von Ipsos und Kap Agia Ekaterini an der Nordspitze der Insel liegt ein Gebiet, das ohne Erlaubnis der Marine nicht befahren werden darf [@src-nga-pub132-2011, Abs. 8.28].

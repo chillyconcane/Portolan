@@ -23,6 +23,8 @@ IALA-Region A, griechische Seekarten, Wetterberichte und Küstenfunk.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 131 (2025) und Pub. 132 (2011) und Pub. 132 (2020), ohne NGA-Zitat: 8 von 15 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Offen: 20 sm (Zahl im Abschnitt, Ortsbezug offen); 20 sm (Zahl im Abschnitt, Ortsbezug offen); 24 sm (Zahl im Abschnitt, Ortsbezug offen); 20 sm (Zahl im Abschnitt, Ortsbezug offen); 21 sm (Zahl im Abschnitt, Ortsbezug offen); 19 sm (Zahl im Abschnitt, Ortsbezug offen); 10 sm (Zahl im Abschnitt, Ortsbezug offen); Fl W 10 s (gegen Feuerliste prüfen); Fl(2) W 6 s (gegen Feuerliste prüfen); Fl(3) W 24 s (gegen Feuerliste prüfen); Fl W 10 s (gegen Feuerliste prüfen); LFl(2) W 15 s (gegen Feuerliste prüfen); Fl W 5 s (gegen Feuerliste prüfen); Fl W 10 s (gegen Feuerliste prüfen); Fl(2) W 15 s (gegen Feuerliste prüfen); Fl(3) W 20 s (gegen Feuerliste prüfen); Fl(2) W 20 s (gegen Feuerliste prüfen); Fl(2) W 15 s (gegen Feuerliste prüfen); Fl(2) W 15 s (gegen Feuerliste prüfen); Fl W 10 s (gegen Feuerliste prüfen); Fl(2) W 6 s (gegen Feuerliste prüfen); Fl(2) W 10 s (gegen Feuerliste prüfen); Fl W 6 s (gegen Feuerliste prüfen). Nicht automatisch geprüft: @src-nga-pub113-2011; @src-web-ibiblio-lighthouses-ionian; @src-web-ibiblio-lighthouses-west. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
+
 ## Manuskript
 
 Für die Ansteuerung des Reviers sind vor allem diese Feuer wichtig (Kennung, Tragweite in Seemeilen, Stand 2011 [@src-nga-pub113-2011]):

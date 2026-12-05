@@ -23,6 +23,8 @@ Militärische Übungsgebiete, Meeresnationalpark Zakynthos und weitere Schutzzon
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 131 (2025) und Pub. 132 (2011) und Pub. 132 (2020), ohne NGA-Zitat: Ortsnamen und Zitat geprüft; keine Zahlenangaben im Abschnitt. Offen: Zitat –: kein Quellenzitat im Manuskript. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Handprüfung: Pub. 132 (2020) nennt für alle griechischen Sektoren den Schutz historischer Wracks im Umkreis von 300 m (z. B. Abschn. 8.2, S. 133); im Kapitel Sperr- und Schutzgebiete nicht erwähnt. Für die Redaktion vormerken. Keine Freigabe.
+
 ## Manuskript
 
 Im Ionischen Meer liegen Marineanlagen, Wasserflughäfen und Seekabel dicht an viel besuchten Ankerplätzen, und mit dem Meeresnationalpark von Zakynthos gibt es eines der strengsten Schutzgebiete Griechenlands. Die meisten Sperrflächen sind in den Seekarten eingetragen und dort genauer abgegrenzt, als ein Text es kann. Die folgende Übersicht nennt die wichtigsten Gebiete nach Pub. 132 (Stand 2011) und neueren Quellen; sie ist vor der Reise mit der aktuellen Karte abzugleichen. Ob alle Gebiete in dieser Form fortbestehen, ließ sich aus frei zugänglichen Quellen nicht ermitteln; maßgeblich sind die aktuelle Seekarte und die Nachrichten für Seefahrer.

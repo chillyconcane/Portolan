@@ -23,6 +23,8 @@ Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 132 von 2011 und wie geprüfte Ang
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2011), Abschn. 8.3: 0 von 1 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Offen: Korinth (nicht im zitierten Abschnitt); Directions (nicht im zitierten Abschnitt); Enroute (nicht im zitierten Abschnitt); Eastern (nicht im zitierten Abschnitt); Mediterranean (nicht im zitierten Abschnitt); Notice (nicht im zitierten Abschnitt); Mariners (nicht im zitierten Abschnitt); 6. April (nicht im zitierten Abschnitt gefunden); Directions (nicht im zitierten Abschnitt); Enroute (nicht im zitierten Abschnitt); Eastern (nicht im zitierten Abschnitt); Mediterranean (nicht im zitierten Abschnitt); Tanker (nicht im zitierten Abschnitt); Marinas (nicht im zitierten Abschnitt). Nicht übernommene Hinweise der Quelle: 1 (Abschn. 8.3). Nicht automatisch geprüft: @src-nga-pub132-2020-stand2024 Preface, S. II. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
+
 ## Manuskript
 
 Für die griechische Westküste und den Golf von Korinth ist die jüngere Fassung von Pub. 132 als Abgleichsquelle verfügbar.

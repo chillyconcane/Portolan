@@ -23,6 +23,8 @@ Maistro als Sommerwind, Südwind- und Sturmlagen im Winterhalbjahr, Fallböen an
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2011), Abschn. 8.2; Abschn. 8.6; Abschn. 7.6; Abschn. 7.20: 0 von 2 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Offen: Korinth (nicht im zitierten Abschnitt); Lefkas (nicht im zitierten Abschnitt); Vasiliki (nicht im zitierten Abschnitt); Lefkas (nicht im zitierten Abschnitt); Syvota (nicht im zitierten Abschnitt); Lefkas (nicht im zitierten Abschnitt); Kalamos (nicht im zitierten Abschnitt); Kastos (nicht im zitierten Abschnitt); Kalamos (nicht im zitierten Abschnitt); Kastos (nicht im zitierten Abschnitt); Kalamos (nicht im zitierten Abschnitt); Meganisi (nicht im zitierten Abschnitt); 10 bis 20 kn (nicht in der Quelle gefunden); N (Richtung weicht ab (Quelle: NW, SE)). Nicht übernommene Hinweise der Quelle: 6 (Abschn. 7.20; Abschn. 8.2; Abschn. 8.6). Nicht automatisch geprüft: @src-web-sailingissues-lefkas; @src-web-yachtde-ionisches-meer-2020. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
+
 ## Manuskript
 
 - **Kefalonia, Golf von Argostoli:** Im Winter herrschen Nordost und Südost, im Sommer Nordwest; im Winter fallen häufig schwere Böen von den Bergen [@src-nga-pub132-2011, Abs. 8.2].

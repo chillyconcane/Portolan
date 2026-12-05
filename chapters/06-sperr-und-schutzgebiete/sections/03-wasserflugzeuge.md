@@ -23,6 +23,8 @@ Militärische Übungsgebiete, Meeresnationalpark Zakynthos und weitere Schutzzon
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2011), Abschn. 7.8; Abschn. 7.12; Abschn. 8.22; Abschn. 8.24: Ortsnamen und Zitat geprüft; keine Zahlenangaben im Abschnitt. Nicht übernommene Hinweise der Quelle: 12 (Abschn. 7.8; Abschn. 7.12; Abschn. 8.22; Abschn. 8.24). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
+
 ## Manuskript
 
 An mehreren Orten sind Lande- und Startflächen für Wasserflugzeuge ausgewiesen, so vor der Hafeneinfahrt von Pylos, vor Zakynthos-Stadt, vor Paxos nahe Kap Strepounda und nordöstlich von Kap Kommeno auf Korfu [@src-nga-pub132-2011, Abs. 7.8, 7.12, 8.22 und 8.24]. Welche dieser Flächen heute tatsächlich angeflogen werden, wurde nicht ermittelt. Auf diesen Flächen nicht ankern und bei Flugbetrieb Abstand halten.

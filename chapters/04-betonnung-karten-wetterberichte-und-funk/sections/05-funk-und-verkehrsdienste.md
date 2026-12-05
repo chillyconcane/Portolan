@@ -23,6 +23,8 @@ IALA-Region A, griechische Seekarten, Wetterberichte und Küstenfunk.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2011), Abschn. 8.27; Abschn. 8.29; Abschn. 8.27; Abschn. 7.17; Abschn. 7.20; Abschn. 7.27: 15 von 19 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Offen: Yacht (nicht im zitierten Abschnitt); Antirrio (nicht im zitierten Abschnitt); 40 m (Zahl im Abschnitt, Ortsbezug offen); Name (nicht im zitierten Abschnitt); 20 m (nur in anderem Quellabschnitt); Motor (nicht im zitierten Abschnitt); 6 kn (Zahl im Abschnitt, Ortsbezug offen); Marinas (nicht im zitierten Abschnitt); 45 m (nicht in der Quelle gefunden). Nicht übernommene Hinweise der Quelle: 10 (Abschn. 7.17; Abschn. 7.20; Abschn. 7.27; Abschn. 8.27; Abschn. 8.29). Nicht automatisch geprüft: @src-web-yachtde-golf-korinth-2026; @src-web-cruiserswiki-patraikos; @src-web-allovergreece-vhf. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Handprüfung: „Berufsfahrzeuge über 300 BRZ“ steht als „more than 300 gross tons“ in Pub. 132 (2011) Abschn. 7.17, S. 89, und 8.27, S. 102 (2020: Abschn. 8.27, S. 141); bestätigt. Die 45 m Durchfahrtshöhe stützt sich nur auf die Webquelle, in der NGA nicht genannt. Keine Freigabe.
+
 ## Manuskript
 
 Im Revier arbeiten mehrere Verkehrsdienste (VTS). Teilnahmepflichtig sind jeweils Berufsfahrzeuge über 300 BRZ, Fahrzeuge über 40 m Länge, manövrierbehinderte Fahrzeuge, Gefahrgutschiffe und Schiffe mit mehr als 50 Fahrgästen (Stand 2011). Eine Yacht unter 40 m fällt nicht darunter, hört aber sinnvollerweise mit:

@@ -23,6 +23,8 @@ Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 132 von 2011 und wie geprüfte Ang
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 131 (2025) und Pub. 132 (2011) und Pub. 132 (2020), ohne NGA-Zitat: Ortsnamen und Zitat geprüft; keine Zahlenangaben im Abschnitt. Offen: Zitat –: kein Quellenzitat im Manuskript. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
+
 ## Manuskript
 
 Griechische Ortsnamen erscheinen in einer heute üblichen lateinischen Umschrift. Die US-Seehandbücher verwenden eine ältere Umschrift; weicht sie stark ab, steht sie beim ersten Auftreten in Klammern, etwa Korfu (Kerkira), Lefkas (Levkas) oder Kefalonia (Kefallinia). Eingeführte deutsche Namen wie Korfu, Ithaka oder Peloponnes werden verwendet.

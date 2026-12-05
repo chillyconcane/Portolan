@@ -23,6 +23,8 @@ Einklarieren, Transitlog, Bootssteuer, Hafengebühren und Papiere an Bord.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 131 (2025) und Pub. 132 (2011) und Pub. 132 (2020), ohne NGA-Zitat: 0 von 1 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Offen: 300 BRZ (Zahl im Abschnitt, Ortsbezug offen). Nicht automatisch geprüft: @src-web-noonsite-greece; @src-web-pantaenius-versicherung-2022; @src-web-noonsite-rules-2022; @src-web-sailingissues-formalities. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
+
 ## Manuskript
 
 Für Yachten in griechischen Gewässern gilt eine Pflicht zur Haftpflichtversicherung mit gesetzlich festgelegten Mindestsummen; die Police ist mitzuführen [@src-web-noonsite-greece]. An Bord gehören außerdem Registrierungsnachweis, Besatzungsliste, Befähigungsnachweis des Skippers sowie TEPAI-Beleg und DEKPA bzw. Transit Log.
