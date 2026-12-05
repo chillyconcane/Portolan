@@ -1107,3 +1107,17 @@ entries:
   by: ploeffler
   commit: 56c939e30873af746a74739ce044cd063bb32ce9
   note: content_sha256=513f2e51c68e286a891b2fa92847c2d4bdb5b2c83f1fb09fbee8da734598de10
+- kind: writing
+  id: sec-01-03-grado
+  action: revoked
+  at: '2026-12-05T14:43:39+00:00'
+  by: ploeffler
+  commit: f3d661461a6aa0eaa90e781ae64a37ce75b36a14
+  note: Abschnitt für die Einarbeitung des Stadthafens Porto Mandracchio wieder geöffnet (Auftrag Peter 05.12.2026); neue Freigabe durch Peter (Automerge-Auftrag).
+- kind: section
+  id: sec-01-03-grado
+  action: revoked
+  at: '2026-12-05T14:43:39+00:00'
+  by: ploeffler
+  commit: f3d661461a6aa0eaa90e781ae64a37ce75b36a14
+  note: Abschnitt für die Einarbeitung des Stadthafens Porto Mandracchio wieder geöffnet (Auftrag Peter 05.12.2026); neue Freigabe durch Peter (Automerge-Auftrag).

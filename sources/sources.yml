@@ -115,3 +115,87 @@ references:
   note: Hinweisquelle (Plattform), Stand der Seite 2014; Angaben amtlich gegenprüfen.
   gw:
     kind: web
+- id: src-web-grado-mandracchio
+  type: webpage
+  title: 'Porto Mandracchio'
+  author:
+  - literal: Comune di Grado
+  URL: https://grado.it/en/discover-grado/the-town/porto-mandracchio
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Form des umgekehrten Y, Bau unter österreichischer Verwaltung Anfang des 20. Jahrhunderts; am Abrufdatum nur über den Suchindex gelesen.
+  gw:
+    kind: web
+- id: src-web-grado-wassersport
+  type: webpage
+  title: 'Useful information for yachtsmen / The marinas'
+  author:
+  - literal: Comune di Grado
+  URL: https://grado.it/en/discover-grado/nautical-services-and-marinas/useful-information-for-yachtsmen
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Gastplätze im Mandracchio über die Lega Navale, nicht reservierbar, rot-weiße Bojen; am Abrufdatum nur über den Suchindex gelesen.
+  gw:
+    kind: web
+- id: src-web-turismofvg-lni-grado
+  type: webpage
+  title: 'Lega Navale Italiana Grado'
+  author:
+  - literal: PromoTurismoFVG
+  URL: https://www.turismofvg.it/en/sea/nautical/lega-navale-italiana-grado
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Zufahrt, 2,5 bis 3 m am ersten Pfahl; am Abrufdatum nur über den Suchindex gelesen.
+  gw:
+    kind: web
+- id: src-web-predictwind-lni-grado
+  type: webpage
+  title: 'Lega Navale Italiana – Sezione di Grado'
+  author:
+  - literal: PredictWind
+  URL: https://www.predictwind.com/de/marinas/italy/friuli-venezia-giulia/lega-navale-italiana---sezione-di-grado
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Hinweisquelle (Plattform); Aufteilung West-/Ostseite, Zufahrt etwa 30°.
+  gw:
+    kind: web
+- id: src-web-cruiserswiki-lni-grado
+  type: webpage
+  title: 'Lega Navale, Grado'
+  author:
+  - literal: CruisersWiki
+  URL: https://www.cruiserswiki.org/wiki/Lega_Navale,_Grado
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Hinweisquelle, undatiert; 129 Plätze, 12 Gastplätze, bis 15 m, 59 im Stadtbecken.
+  gw:
+    kind: web
+- id: src-web-ilnordest-dragaggio-grado
+  type: webpage
+  title: 'Al via i lavori di dragaggio nel porto di Grado'
+  author:
+  - literal: Il Nordest
+  URL: https://www.ilnordest.it/economia/al-via-i-lavori-di-dragaggio-nel-porto-di-grado-vqxsj0id
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Erscheinungsjahr über den Suchindex nicht erkennbar.
+  gw:
+    kind: web
