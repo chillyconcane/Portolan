@@ -23,7 +23,7 @@ Stomorska, Maslinica, Šoltanski kanal, Splitska vrata.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.27, S. 171; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.26, S. 171. Zahlen, Wind- und Funkangaben: 7 von 8 in der Quelle bestätigt; nur in anderem Quellabschnitt: 3 sm. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.27, S. 171; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.26, S. 170–171. Zahlen, Wind- und Funkangaben: 7 von 8 in der Quelle bestätigt; nur in anderem Quellabschnitt: 3 sm. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
 ## Manuskript
 

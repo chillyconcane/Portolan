@@ -23,7 +23,7 @@ Biševo mit der Blauen Grotte, Sveti Andrija, Brusnik, Jabuka, Hridi Lukavci.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.12, S. 10. Zahlen, Wind- und Funkangaben: 3 von 6 in der Quelle bestätigt; nur in anderem Quellabschnitt: 1,7 sm, 0,2 sm, 7 m. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.12, S. 166. Zahlen, Wind- und Funkangaben: 3 von 6 in der Quelle bestätigt; nur in anderem Quellabschnitt: 1,7 sm, 0,2 sm, 7 m. Keine Freigabe.
 
 ## Manuskript
 

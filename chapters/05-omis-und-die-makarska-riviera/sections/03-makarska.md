@@ -23,7 +23,7 @@ Omiš und Cetina, Makarska, Gradac, Fallböen unter dem Biokovo.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.23, S. 10; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.1, S. 163. Zahlen, Wind- und Funkangaben: 7 von 10 in der Quelle bestätigt; nicht gefunden: 5 bis 8 m, 90 kn, 26. Januar. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.23, S. 170; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.1, S. 163. Zahlen, Wind- und Funkangaben: 7 von 10 in der Quelle bestätigt; nicht gefunden: 5 bis 8 m, 90 kn, 26. Januar. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
 ## Manuskript
 

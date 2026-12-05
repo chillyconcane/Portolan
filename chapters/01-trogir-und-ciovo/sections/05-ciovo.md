@@ -23,7 +23,7 @@ Brücken und Fahrwasser, Marinas, Trogirski zaliv, Drvenicki kanal.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.32, S. 173; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.31, S. 173; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.30, S. 171. Zahlen, Wind- und Funkangaben: 2 von 8 in der Quelle bestätigt; nicht gefunden: 2,4 bis 2,8 m, 0,6 sm, 6 m; nur in anderem Quellabschnitt: 8 m; 2 ohne klaren Ortsbezug. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.32, S. 173–174; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.31, S. 172–173; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.30, S. 171–172. Zahlen, Wind- und Funkangaben: 2 von 8 in der Quelle bestätigt; nicht gefunden: 2,4 bis 2,8 m, 0,6 sm, 6 m; nur in anderem Quellabschnitt: 8 m; 2 ohne klaren Ortsbezug. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
 ## Manuskript
 
