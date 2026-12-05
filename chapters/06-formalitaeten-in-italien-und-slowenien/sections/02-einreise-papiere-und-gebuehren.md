@@ -23,6 +23,8 @@ Schengen und EU, Bootspapiere, Befähigungsnachweise, Abgaben, Nationalparks und
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.18, S. 472–473. Zahlen, Wind- und Funkangaben: 0 von 4 in der Quelle bestätigt; nicht gefunden: 08, 16; 2 ohne klaren Ortsbezug. Keine Freigabe.
+
 ## Manuskript
 
 Italien und Slowenien gehören zur EU und zum Schengen-Raum. Eine Yacht unter EU-Flagge mit EU-Bürgern an Bord, die aus einem anderen Schengen-Staat kommt, braucht keine Ein- oder Ausklarierung; Zoll- und Grenzkontrollen finden nur fallweise statt (RYA, 2025; noonsite, 2018). Seit Kroatien 2023 dem Schengen-Raum beigetreten ist, gilt das auch für die Fahrt von Kroatien nach Slowenien oder Italien; ältere Angaben, nach denen aus Kroatien in Piran einzuklarieren sei, sind überholt (noonsite, 2025, zu Kroatien). Wer aus einem Drittstaat kommt oder Nicht-EU-Bürger an Bord hat, meldet sich bei der Grenzpolizei.

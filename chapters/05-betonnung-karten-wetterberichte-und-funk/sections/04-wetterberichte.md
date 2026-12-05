@@ -23,6 +23,8 @@ IALA-A-Betonnung, amtliche Seekarten und Hafenhandbücher der Länder, Wetterber
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 16.11, S. 408–516; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.14, S. 152–153; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.31, S. 158–161. Zahlen, Wind- und Funkangaben: 1 von 3 in der Quelle bestätigt; nicht gefunden: 68, 07. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 **Kroatien.** Die drei Küstenfunkstellen senden Wetterberichte mit Sturmwarnungen und Vorhersage auf Englisch und Kroatisch über UKW (Zeiten UTC):

@@ -23,6 +23,8 @@ Einklarierungshäfen, Vignette und Aufenthaltsgebühr, Crewliste, Nationalparks 
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.13, S. 182; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.12, S. 182; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.31, S. 158–161. Zahlen, Wind- und Funkangaben: 0 von 2 in der Quelle bestätigt; nicht gefunden: 500 BRZ, 300 bis 500 m. Keine Freigabe.
+
 ## Manuskript
 
 Die Vorlage nennt einzelne Fahrverbote, etwa für Fahrzeuge über 500 BRZ und mit gefährlichen Stoffen im Koločepski kanal sowie Sperrzonen von 300 bis 500 m vor einzelnen Kaps und Inseln. Sie sind bei den jeweiligen Küstenabschnitten aufgeführt.

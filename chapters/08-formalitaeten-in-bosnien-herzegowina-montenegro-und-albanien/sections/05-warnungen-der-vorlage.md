@@ -23,6 +23,8 @@ Ein- und Ausklarieren, Vignetten und Gebühren, Agenten, Durchfahrt durch Bosnie
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.9, S. 149–150; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 54.13, S. -3–1; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.5, S. 148. Zahlen, Wind- und Funkangaben: 0 von 1 in der Quelle bestätigt; nicht gefunden: 5 bis 30 m. Keine Freigabe.
+
 ## Manuskript
 
 - Für Albanien, Montenegro und die Küste bis Dubrovnik gelten die Seekarten als unzuverlässig (siehe 1.5). Kais und Anleger einzelner Häfen können verfallen oder eingestürzt sein; vor dem Einlaufen ist die Hafenbehörde zu fragen.

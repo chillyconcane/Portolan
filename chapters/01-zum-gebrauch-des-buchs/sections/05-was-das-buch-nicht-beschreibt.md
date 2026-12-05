@@ -23,6 +23,8 @@ Reihenfolge der Kapitel, Einheiten (Seemeilen, Meter, rechtweisende Peilungen), 
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Keine eindeutige Quellzuordnung in Pub. 131/132 gefunden; Abschnitt ist allgemein oder stützt sich auf andere Quellen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Leuchtfeuer und Nebelsignale werden nicht im Einzelnen beschrieben, Sektoren von Leuchtfeuern in der Regel nicht angegeben; maßgeblich ist das Leuchtfeuerverzeichnis. Funknavigationshilfen sind ebenfalls nicht im Einzelnen aufgeführt. Wie in der Vorlage sind äußere Gefahren vollständig beschrieben, gut kartierte innere Gefahren dagegen meist nicht.

@@ -23,6 +23,8 @@ Reihenfolge der Kapitel, Einheiten (Seemeilen, Meter, rechtweisende Peilungen), 
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Keine eindeutige Quellzuordnung in Pub. 131/132 gefunden; Abschnitt ist allgemein oder stützt sich auf andere Quellen. Keine Freigabe.
+
 ## Manuskript
 
 - Peilungen und Kurse sind rechtweisend und in Grad von 000° (Nord) bis 360° im Uhrzeigersinn angegeben. Allgemeine Richtungen stehen als Himmelsrichtung (N, NNO, NO …).

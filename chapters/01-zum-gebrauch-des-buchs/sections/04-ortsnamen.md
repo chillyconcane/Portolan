@@ -23,6 +23,8 @@ Reihenfolge der Kapitel, Einheiten (Seemeilen, Meter, rechtweisende Peilungen), 
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Keine eindeutige Quellzuordnung in Pub. 131/132 gefunden; Abschnitt ist allgemein oder stützt sich auf andere Quellen. Keine Freigabe.
+
 ## Manuskript
 
 Ortsnamen erscheinen in der Schreibweise des jeweiligen Landes, mit den diakritischen Zeichen, die die Vorlage weglässt. Gebräuchliche deutsche oder italienische Namen stehen beim ersten Auftreten in Klammern. Ein Ortsname sagt nichts über die politische Zugehörigkeit eines Gebiets aus.

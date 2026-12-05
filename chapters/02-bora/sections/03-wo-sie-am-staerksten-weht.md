@@ -23,6 +23,8 @@ Entstehung, Vorzeichen, Jahreszeiten und Stärke der Bora, Düsenstrecken an den
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.1, S. 163; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.23, S. 170; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.1, S. 177. Zahlen, Wind- und Funkangaben: 0 von 1 in der Quelle bestätigt; nicht gefunden: 700 m. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Wo das Küstengebirge Einschnitte und Pässe hat, bricht die Bora gebündelt zur Küste durch (Borapforten). Als die drei großen Austrittsstellen gelten Triest, Rijeka und Senj (Wikipedia, 2026). Die bekannteste Pforte liegt über Senj: Durch den rund 700 m hohen Vratnik-Pass zwischen Velebit und Velika Kapela strömt die Kaltluft zur Küste. Weht am Pass starke Bora, weht sie in rund neun von zehn Fällen auch in Senj stark (Večenaj u. a., 2011). Auf See ist die Senjska vrata zwischen Krk und Prvić ein bekannter Boraweg (yacht.de, 2026).

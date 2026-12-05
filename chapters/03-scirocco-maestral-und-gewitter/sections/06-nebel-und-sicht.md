@@ -23,6 +23,8 @@ Scirocco (Jugo) mit Seegang und Wasserstandsanstieg, sommerlicher Maestral als S
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Keine eindeutige Quellzuordnung in Pub. 131/132 gefunden; Abschnitt ist allgemein oder stützt sich auf andere Quellen. Keine Freigabe.
+
 ## Manuskript
 
 Im Süden und in den dalmatinischen Kanälen verschlechtert der Scirocco die Sicht.
