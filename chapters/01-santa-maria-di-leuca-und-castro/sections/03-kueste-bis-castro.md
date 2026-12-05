@@ -23,6 +23,8 @@ Capo Santa Maria di Leuca, Hafen Leuca, Castro, Grotten an der Steilküste.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 17.3, S. 420. Zahlen, Wind- und Funkangaben: 8 von 11 in der Quelle bestätigt; nicht gefunden: 16, 1.000 m, 9,5 sm. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Zwischen Capo Santa Maria di Leuca und Capo d'Otranto besteht die Küste aus einer bebauten, felsigen Hochfläche.

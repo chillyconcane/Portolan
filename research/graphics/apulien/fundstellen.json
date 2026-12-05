@@ -1,0 +1,44 @@
+[
+  {
+    "file": "research/graphics/apulien/SKIZZE-brindisivessel-traffic-service-vts-sec-03-03-porto-di-brindisi-pub131-pdf429.png",
+    "kind": "SKIZZE",
+    "caption_original": "Brindisi—Vessel Traffic Service (VTS)",
+    "source": "NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025)",
+    "pdf_page": 429,
+    "printed_page": 424,
+    "book": "buch/test-apulien",
+    "section_id": "sec-03-03-porto-di-brindisi",
+    "sha256": "dc8d8bac8902fbec7ded785222bbc04e1684e77dfcacdfdbebd016dffa7c65f3",
+    "check": "byte-gleich mit dem Bildobjekt der PDF (xref 3141)",
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+  },
+  {
+    "file": "research/graphics/apulien/SKIZZE-barivessel-traffic-service-vts-sec-05-05-ankern-und-gefahren-pub131-pdf432.png",
+    "kind": "SKIZZE",
+    "caption_original": "Bari—Vessel Traffic Service (VTS)",
+    "source": "NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025)",
+    "pdf_page": 432,
+    "printed_page": 427,
+    "book": "buch/test-apulien",
+    "section_id": "sec-05-05-ankern-und-gefahren",
+    "sha256": "6545ed42c6b123204662320c4170067566f861b05e9f33029cadba3b8715fb09",
+    "check": "byte-gleich mit dem Bildobjekt der PDF (xref 3197)",
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+  },
+  {
+    "file": "research/graphics/apulien/FOTO-approach-to-bari-sec-05-05-ankern-und-gefahren-pub131-pdf434.jpeg",
+    "kind": "FOTO",
+    "caption_original": "Approach to Bari",
+    "source": "NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025)",
+    "pdf_page": 434,
+    "printed_page": 429,
+    "book": "buch/test-apulien",
+    "section_id": "sec-05-05-ankern-und-gefahren",
+    "sha256": "abf691761e40fdd06c01f8eb80422005e118e89840b027938e489d9c6cd2ea6e",
+    "check": "byte-gleich mit dem Bildobjekt der PDF (xref 3204)",
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+  }
+]

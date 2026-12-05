@@ -23,6 +23,8 @@ Hafen Otranto, Baia di Alimini, Verkehr in der Straße von Otranto.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 17.4, S. 420–421. Zahlen, Wind- und Funkangaben: 10 von 11 in der Quelle bestätigt; nicht gefunden: SE (Windrichtung). Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Der kleine Hafen von Otranto (40°09'N, 18°30'E) liegt in einer Bucht zwischen Punta San Nicola, 2,5 sm NW von Capo d'Otranto, und Punta Craul (La Punta), 0,5 sm NW. Ein Wellenbrecher von Punta San Nicola nach NW schließt den Südostteil der Bucht ein. Die Stadt liegt an der Südwestseite.

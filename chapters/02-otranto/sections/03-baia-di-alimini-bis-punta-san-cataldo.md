@@ -23,6 +23,8 @@ Hafen Otranto, Baia di Alimini, Verkehr in der Straße von Otranto.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 17.5, S. 421. Zahlen, Wind- und Funkangaben: 7 von 8 in der Quelle bestätigt; nur in anderem Quellabschnitt: 5 sm. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 - **Baia di Alimini** (40°12'N, 18°28'E), 3 sm nördlich von Otranto: An ihrem Ende führt ein Zugang in eine große Lagune, überspannt von einer auffälligen Steinbrücke mit sieben Bögen. Kleine Fahrzeuge ankern in der Bucht auf 14 bis 18 m. Nördlich davon säumen Sandstrand und Dünen die Küste.

@@ -23,6 +23,8 @@ Molfetta, Trani, Barletta, Margherita di Savoia.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 17.16, S. 432. Zahlen, Wind- und Funkangaben: 7 von 11 in der Quelle bestätigt; nicht gefunden: 2,2 sm; nur in anderem Quellabschnitt: 1,5 sm, 4,2 sm, 20 m. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 Der Porto di Trani (41°17'N, 16°25'E) ist eine natürliche Bucht von etwa 300 m Durchmesser, durch drei Wellenbrecher geschützt, vor allem für Küstenschiffe, Yachten und Fischer, bis 60 m Länge und 4,3 m Tiefgang. Der Hafen versandet. Die Stadt umgibt ihn mit niedrigen, hellen, eng gedrängten Häusern, einer auffälligen Kathedrale mit spitzem Campanile und einer Burg.
