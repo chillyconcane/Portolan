@@ -23,6 +23,8 @@ Porto di Volano, Sacca di Goro, Punta della Maestra, Po di Levante, Porto Caleri
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 19.3, S. 453. Zahlen, Wind- und Funkangaben: 8 von 8 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Die Sacca di Goro (44°50'N, 12°18'E) ist voller Untiefen und nur für kleine Fahrzeuge geeignet. In ihrer Einfahrt, etwa 4 sm SO von Volano, ankert man auf 8 m. Das Dorf Goro liegt 1 sm landeinwärts vom Buchtende, Gorino 1 sm landeinwärts an der Nordostseite mit auffälligem Campanile. Ein Fahrwasser mit zwei befeuerten Baken führt nach Norden nach Goro; Ortskenntnis ratsam. Der Hafen Goro hört nach der Vorlage UKW-Kanal 16 ab (Stand 2011).

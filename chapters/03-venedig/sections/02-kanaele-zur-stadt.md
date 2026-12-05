@@ -23,6 +23,8 @@ Bocche di Lido und Malamocco, MOSE-Sperrwerke, Fahrwasser, Marinas, Liegeplätze
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 19.10, S. 457–462. Zahlen, Wind- und Funkangaben: 1 von 1 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+
 ## Manuskript
 
 - Der **Canale di San Nicolò** führt von der Einfahrt nach SW nach Sant'Elena, dem östlichen Stadtteil. Seine Südostseite bildet San Nicolò di Lido, die Nordwestseite Le Vignole, drei Inseln mit dem sehr auffälligen Forte Sant'Andrea am Südostende.

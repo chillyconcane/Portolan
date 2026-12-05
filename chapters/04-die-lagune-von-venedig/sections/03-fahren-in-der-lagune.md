@@ -23,6 +23,8 @@ Kanäle und Briccole, Geschwindigkeitsgrenzen, Tiefgang, Inseln der Lagune.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Keine eindeutige Quellzuordnung in Pub. 131/132 gefunden; Abschnitt ist allgemein oder stützt sich auf andere Quellen. Keine Freigabe.
+
 ## Manuskript
 
 Die Vorlage beschreibt die Lagune nur über die großen Schifffahrtskanäle.

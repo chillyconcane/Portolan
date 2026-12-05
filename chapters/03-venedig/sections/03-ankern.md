@@ -23,6 +23,8 @@ Bocche di Lido und Malamocco, MOSE-Sperrwerke, Fahrwasser, Marinas, Liegeplätze
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Keine eindeutige Quellzuordnung in Pub. 131/132 gefunden; Abschnitt ist allgemein oder stützt sich auf andere Quellen. Zahlen, Wind- und Funkangaben: 2 von 2 in der Quelle bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 Zwei Ankergebiete liegen östlich der Einfahrt; ankernde Schiffe halten Wache auf UKW-Kanal 13 und 16. Im Hafen ist für große Schiffe kein Platz zum Schwojen.

@@ -23,6 +23,8 @@ Porto di Volano, Sacca di Goro, Punta della Maestra, Po di Levante, Porto Caleri
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 19.4, S. 453–454. Zahlen, Wind- und Funkangaben: 5 von 8 in der Quelle bestätigt; nicht gefunden: 29 m, 15 sm; 1 ohne klaren Ortsbezug. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Der Po (44°55'N, 12°25'E) mündet durch ein weites Delta mit acht Hauptarmen und zahlreichen Mündungen in die nordwestliche Adria. Weil alles Land dazwischen flach und sumpfig ist, lässt sich kaum ein Teil des Deltas sicher erkennen.

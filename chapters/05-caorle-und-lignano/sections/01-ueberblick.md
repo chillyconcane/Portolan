@@ -23,6 +23,8 @@ Piave Vecchia, Caorle, Porto Baseleghe, Lignano, Punta del Tagliamento.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 19.11, S. 463; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 19.7, S. 454–455; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 19.12, S. 463–465. Keine Freigabe.
+
 ## Manuskript
 
 Zwischen dem Sile und der Punta del Tagliamento liegen hinter der Küste zwei Lagunen, die Laguna Veneta und die Laguna di Caorle; Binnenwasserstraßen verbinden sie mit Venedig und anderen Häfen. Von Punta della Maestra bis Punta del Tagliamento bildet die Küste eine große Bucht mit flachem, sandigem, von Sümpfen unterbrochenem Ufer.

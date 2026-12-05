@@ -23,6 +23,8 @@ Kanäle und Briccole, Geschwindigkeitsgrenzen, Tiefgang, Inseln der Lagune.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 19.9, S. 456–457. Zahlen, Wind- und Funkangaben: 15 von 19 in der Quelle bestätigt; nicht gefunden: 250 m; 3 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Der Porto di Malamocco (45°20'N, 12°19'E), 6,3 sm nördlich der Einfahrt von Chioggia, ist einer der wichtigsten Lagunenhäfen und die südliche der beiden Haupteinfahrten nach Venedig. Der Canale San Leonardo, auf 14 m gebaggert, führt 3 sm nach WNW zum Ölterminal San Leonardo und dann nach Norden in den Canale Litoraneo, auf 12 m gebaggert, nach Porto Marghera.

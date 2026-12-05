@@ -23,6 +23,8 @@ Porto di Chioggia, Marinas, Bocca di Chioggia, Fischerei.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 19.8, S. 455–456. Zahlen, Wind- und Funkangaben: 5 von 11 in der Quelle bestätigt; nicht gefunden: 7 kn; 5 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Der Porto di Chioggia (45°14'N, 12°18'E) ist die südliche der drei Einfahrten in die Lagune von Venedig. Er besteht aus dem Avamporto am Treffpunkt von Canale di Caroman und Canale Perognola, von dem aus Wasserwege nach Malamocco und zum Lido führen, und dem Porto Interno, dem Bacino di Vigo nördlich der Stadt hinter einem Wellenbrecher. Westlich liegt der Lido di Sottomarina mit den Murazzi, den Schutzmauern für Stadt und Lagune.

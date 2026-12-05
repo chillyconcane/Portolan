@@ -23,6 +23,8 @@ Bocche di Lido und Malamocco, MOSE-Sperrwerke, Fahrwasser, Marinas, Liegeplätze
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 19.10, S. 457–462; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 19.9, S. 456–457. Zahlen, Wind- und Funkangaben: 13 von 15 in der Quelle bestätigt; 2 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+
 ## Manuskript
 
 Der Porto di Lido (Porto di Venezia, 45°25'N, 12°26'E) ist die nördliche der beiden Haupteinfahrten nach Venedig, 7 sm NNE der Einfahrt von Malamocco, von zwei Wellenbrechern geschützt. Das Zufahrtsfahrwasser ist auf 11 m gebaggert und versandet.
