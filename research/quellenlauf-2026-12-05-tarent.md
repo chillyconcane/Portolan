@@ -8,7 +8,11 @@ Geprüft: alle acht Manuskriptabschnitte dieses Bands gegen NGA, Sailing Directi
 - 1.4: außer Betrieb gesetztes Feuer bei Ginosa, gedruckte S. 408 (PDF-S. 414). Die Formulierung behauptet keine aktuelle Betriebsfähigkeit.
 - 1.5: Passagio Piccolo und Richtfeuer/Gegenrichtfeuer, gedruckte S. 412 (PDF-S. 418). Keine allgemeine Durchfahrtserlaubnis daraus abgeleitet.
 - 1.7: Feuer Capo San Vito als Landmarke, gedruckte S. 416 (PDF-S. 422).
-- Für alle acht Abschnitte: 34 benannte Orte aus dem vorhandenen Manuskript in story/places.yml eingetragen; gleiche Orte in mehreren Abschnitten zusammengeführt. Keine Koordinaten ohne gesondert geprüfte Herkunft.
+- Für alle acht Abschnitte: 36 benannte Orte aus dem vorhandenen Manuskript in story/places.yml eingetragen; gleiche Orte in mehreren Abschnitten zusammengeführt. Keine Koordinaten ohne gesondert geprüfte Herkunft.
+
+## Zusätzliche amtliche Gegenprüfung
+
+- 1.7: Die Gemeinde Porto Cesareo beschreibt die Ausdehnung des Meeresschutzgebiets zwischen Punta Prosciutto und Torre Inserraglio. Abgerufen am 5. Dezember 2026: https://www.comune.portocesareo.le.it/Vivere-il-comune/Luoghi/Area-Marina-Protetta-AMP. Die konkrete Zonierung und Erlaubnis zum Befahren/Ankern werden dadurch nicht pauschal bestätigt.
 
 ## Quellgrafiken
 

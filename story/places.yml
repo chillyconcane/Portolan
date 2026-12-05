@@ -207,3 +207,16 @@ places:
   short: Bank vor Leuca
   sections:
   - sec-01-08-ugento-und-leuca
+
+- id: pl-punta-prosciutto
+  name: Punta Prosciutto
+  kind: Küstenpunkt
+  short: Nördlicher Rand des von der Gemeinde beschriebenen Meeresschutzgebiets Porto Cesareo
+  sections:
+  - sec-01-07-porto-cesareo-und-gallipoli
+- id: pl-torre-inserraglio
+  name: Torre Inserraglio
+  kind: Küstenpunkt
+  short: Südlicher Rand des von der Gemeinde beschriebenen Meeresschutzgebiets Porto Cesareo
+  sections:
+  - sec-01-07-porto-cesareo-und-gallipoli

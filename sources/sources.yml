@@ -519,3 +519,17 @@ references:
       - 12
       - 4
   note: Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung.
+
+- id: src-web-comune-portocesareo-amp-2026
+  type: webpage
+  title: Area Marina Protetta (AMP)
+  author:
+  - literal: Comune di Porto Cesareo
+  URL: https://www.comune.portocesareo.le.it/Vivere-il-comune/Luoghi/Area-Marina-Protetta-AMP
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  gw:
+    kind: web
