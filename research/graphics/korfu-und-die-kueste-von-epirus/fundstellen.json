@@ -1,0 +1,30 @@
+[
+  {
+    "file": "research/graphics/korfu-und-die-kueste-von-epirus/FOTO-akra-sidhero-sec-02-01-ueberblick-pub132-pdf141.jpeg",
+    "kind": "FOTO",
+    "caption_original": "Akra Sidhero",
+    "source": "NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024)",
+    "pdf_page": 141,
+    "printed_page": 140,
+    "book": "buch/revier-ionisches-meer-korfu-und-die-kueste-von-epirus",
+    "section_id": "sec-02-01-ueberblick",
+    "sha256": "019e419c7c6a4cb151f864f713840f9f83c2515e52820aed34f3bdab067cfad2",
+    "check": "byte-gleich mit dem Bildobjekt der PDF (xref 578)",
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+  },
+  {
+    "file": "research/graphics/korfu-und-die-kueste-von-epirus/SKIZZE-nisis-peristerai-light-sec-01-02-noerdliche-enge-und-verkehr-pub132-pdf145.png",
+    "kind": "SKIZZE",
+    "caption_original": "Nisis Peristerai Light",
+    "source": "NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024)",
+    "pdf_page": 145,
+    "printed_page": 144,
+    "book": "buch/revier-ionisches-meer-korfu-und-die-kueste-von-epirus",
+    "section_id": "sec-01-02-noerdliche-enge-und-verkehr",
+    "sha256": "da598f28a4300b07d35104284b1c44ba5d392ef119904824d548a64a1ce6f2a7",
+    "check": "byte-gleich mit dem Bildobjekt der PDF (xref 594)",
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+  }
+]

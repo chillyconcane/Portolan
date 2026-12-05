@@ -1,0 +1,135 @@
+# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen und in NGA Pub. 132 (2020)
+# mit eigener Koordinate eingeführt werden; Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm).
+# Keine Positionen für Inseln, Buchten, Golfe, Durchfahrten und Regionen. aliases: Namensform der NGA (BGN-Umschrift).
+places:
+- id: pl-asprokavos-kap
+  name: Asprokavos
+  kind: Kap
+  aliases:
+  - Akra Asprokavos
+  sections:
+  - sec-01-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  position:
+    lat: 39.36667
+    lon: 20.11667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 8.24, S. 139, PDF-S. 140: Akra Asprokavos 39°22''N, 20°07''E; Quellenabgleich 05.12.2026'
+- id: pl-peristerai-inselchen
+  name: Peristerai
+  kind: Inselchen
+  aliases:
+  - Nisis Peristerai
+  sections:
+  - sec-01-02-noerdliche-enge-und-verkehr
+  position:
+    lat: 39.8
+    lon: 19.96667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 8.31, S. 144, PDF-S. 145: Nisis Peristerai 39°48''N, 19°58''E; Quellenabgleich 05.12.2026'
+- id: pl-sidhero-kap
+  name: Sidhero
+  kind: Kap
+  aliases:
+  - Akra Sidhero
+  sections:
+  - sec-02-01-ueberblick
+  - sec-04-02-kuestenbogen-nach-garitsa
+  position:
+    lat: 39.63333
+    lon: 19.93333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 8.26, S. 140, PDF-S. 141: Akra Sidhero 39°38''N, 19°56''E; Quellenabgleich 05.12.2026'
+- id: pl-vido-inselchen
+  name: Vido
+  kind: Inselchen
+  aliases:
+  - Nisis Vidhon
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-hindernisse-im-hafenbereich
+  position:
+    lat: 39.65
+    lon: 19.91667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 8.26, S. 140, PDF-S. 141: Nisis Vidhon 39°39''N, 19°55''E; Quellenabgleich 05.12.2026'
+- id: pl-gouvia-bucht
+  name: Gouvia
+  kind: Bucht
+  aliases:
+  - Ormos Gouvion
+  sections:
+  - sec-02-03-gouvia-und-ipsos
+- id: pl-ipsos-bucht
+  name: Ipsos
+  kind: Bucht
+  aliases:
+  - Ormos Ipsou
+  sections:
+  - sec-02-03-gouvia-und-ipsos
+- id: pl-arilla-kap
+  name: Arilla
+  kind: Kap
+  aliases:
+  - Akra Arilla
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 39.71667
+    lon: 19.65
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 8.24, S. 139, PDF-S. 140: Akra Arilla 39°43''N, 19°39''E; Quellenabgleich 05.12.2026'
+- id: pl-mathraki-insel
+  name: Mathraki
+  kind: Insel
+  aliases:
+  - Nisos Mathraki
+  sections:
+  - sec-03-02-mathraki-othonoi-und-erikousa
+- id: pl-othonoi-insel
+  name: Othonoi
+  kind: Insel
+  aliases:
+  - Nisos Othonoi
+  sections:
+  - sec-03-02-mathraki-othonoi-und-erikousa
+- id: pl-erikousa-insel
+  name: Erikousa
+  kind: Insel
+  aliases:
+  - Nisos Erikousa
+  sections:
+  - sec-03-02-mathraki-othonoi-und-erikousa
+- id: pl-serpa-riff
+  name: Serpa
+  kind: Riff
+  aliases:
+  - Ifalos Serpa
+  sections:
+  - sec-03-03-nord-und-nordostkueste
+  position:
+    lat: 39.76667
+    lon: 19.96667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 8.28, S. 143, PDF-S. 144: Ifalos Serpa 39°46''N, 19°58''E; Quellenabgleich 05.12.2026'
+- id: pl-syvota-insel
+  name: Syvota
+  kind: Insel
+  aliases:
+  - Nisos Sivota
+  sections:
+  - sec-01-01-ueberblick
+  - sec-05-02-hafenbecken-und-syvota
