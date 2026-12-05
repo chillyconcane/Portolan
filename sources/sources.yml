@@ -403,3 +403,199 @@ references:
       - 12
       - 4
   note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
+- id: src-web-lipsi-gov-port
+  type: webpage
+  title: 'Port (Hafen Lipsi: Bereiche für Fähren, Fischer- und Sportboote, Gewerbe)'
+  author:
+  - literal: Gemeinde Lipsi
+  URL: https://lipsi.gov.gr/en/port
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Seite der Gemeinde; über die Websuche gelesen, Abruf 05.12.2026.
+  gw:
+    kind: web
+- id: src-web-portofkalymnos-pothia
+  type: webpage
+  title: Πόθια – Κεντρικό Λιμάνι Καλύμνου (Hafenkasse Kalymnos)
+  author:
+  - literal: Δημοτικό Λιμενικό Ταμείο Καλύμνου
+  URL: https://www.portofkalymnos.com/en/limania/kentriko-limani-kalumnou-pothia
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Kommunale Hafenkasse; über die Websuche gelesen, Abruf 05.12.2026.
+  gw:
+    kind: web
+- id: src-web-hcg-limenikes-arxes
+  type: webpage
+  title: Λιμενικές Αρχές (Verzeichnis der Hafenbehörden)
+  author:
+  - literal: Hellenic Coast Guard
+  URL: https://www.hcg.gr/el/epikoinwnia/limenikes-arxes/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Quelle; aus der Arbeitsumgebung nicht direkt erreichbar, über die Websuche gelesen. Nur im Recherche-Block verwendet.
+  gw:
+    kind: web
+- id: src-web-hcg-patmos
+  type: webpage
+  title: Πάτμος (Λιμεναρχείο Πάτμου)
+  author:
+  - literal: Hellenic Coast Guard
+  URL: http://old.hcg.gr/node/236
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtliche Altseite der Küstenwache; über die Websuche gelesen. Nur im Recherche-Block verwendet.
+  gw:
+    kind: web
+- id: src-web-cruiserswiki-dodekanes
+  type: webpage
+  title: 'CruisersWiki: Patmos, Lipsi, Leros, Kalymnos, Astypalea'
+  author:
+  - literal: CruisersWiki
+  URL: https://www.cruiserswiki.org/wiki/Leros
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Revierportal, nicht amtlich; nur als Hinweis im Recherche-Block.
+  gw:
+    kind: web
+- id: src-web-ypa-leros
+  type: webpage
+  title: 'Leros Airport'
+  author:
+  - literal: Hellenic Civil Aviation Authority
+  URL: http://www.ypa.gr/en/our-airports/dhmotikos-aerolimenas-leroy-dale
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: 'Amtlich; Lage des Flughafens an der Bucht Partheni. Über die Websuche gelesen, Abruf 05.12.2026.'
+  gw:
+    kind: web
+- id: src-web-moordock-leros-flughafen
+  type: webpage
+  title: 'Restrictions north of Leros municipal airport'
+  author:
+  - literal: Moor & Dock
+  URL: http://moor-dock.com/restrictions-north-of-leros-municipal-airport/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: 'Plattform, berichtet über eine Verfügung der Hafenbehörde Leros (Stand etwa 2024); nicht amtlich, nur Hinweis. Über die Websuche gelesen, Abruf 05.12.2026.'
+  gw:
+    kind: web
+- id: src-web-moordock-lakki-ankerplatz
+  type: webpage
+  title: 'Operating Regulation for the Touristic Anchorage of Lakki Leros'
+  author:
+  - literal: Moor & Dock
+  URL: https://moor-dock.com/operating-regulation-for-the-touristic-anchorage-of-lakki-leros/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: 'Plattform; nur Hinweis. Über die Websuche gelesen, Abruf 05.12.2026.'
+  gw:
+    kind: web
+- id: src-web-lerosnews-schiessuebung-2025
+  type: webpage
+  title: 'Leros Port Authority: Notice of live-fire exercises'
+  author:
+  - literal: Leros News
+  URL: https://lerosnews.gr/leros-news-english-edition/leros-port-authority-notice-live-fire-exercises/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: 'Lokalpresse; einmalige Übung 22.05.2025. Über die Websuche gelesen, Abruf 05.12.2026.'
+  gw:
+    kind: web
+- id: src-web-marinapilot-leros
+  type: webpage
+  title: 'Port Authority Leros'
+  author:
+  - literal: Marina Pilot
+  URL: https://marinapilot.gr/listing/port-authority-leros/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: 'Verzeichnis, nicht amtlich; nur Hinweis. Über die Websuche gelesen, Abruf 05.12.2026.'
+  gw:
+    kind: web
+- id: src-web-ert-lipsi-hafen
+  type: webpage
+  title: 'Εγκαινιάσθηκε το νέο λιμάνι στους Λειψούς'
+  author:
+  - literal: ERT
+  URL: https://www.ertnews.gr/perifereia/egkainiasthike-to-neo-limani-stoys-leipsoys-tha-mporei-na-filoxenisei-toylachiston-80-skafi-anapsychis/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: 'Öffentlich-rechtliche Presse; Kapazitätsangabe nicht übernommen. Über die Websuche gelesen, Abruf 05.12.2026.'
+  gw:
+    kind: web
+- id: src-web-enomothesia-pd-5-2023
+  type: webpage
+  title: 'Προεδρικό Διάταγμα 5/2023 (ΦΕΚ 11/Α/18-1-2023), Λιμενικό Σώμα'
+  author:
+  - literal: e-nomothesia.gr
+  URL: https://www.e-nomothesia.gr/kat-naytilia-nausiploia/limeniko-soma/pd-5-2023.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: 'Gesetzesdatenbank, nicht amtlich; amtlicher Wortlaut im ΦΕΚ. Über die Websuche gelesen, Abruf 05.12.2026.'
+  gw:
+    kind: web
+- id: src-web-sailingissues-astypalea
+  type: webpage
+  title: 'Astypalaia sailing holidays'
+  author:
+  - literal: Sailingissues.com
+  URL: https://sailingissues.com/greekislands/astypalea.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: 'Revierportal; nur Hinweis. Über die Websuche gelesen, Abruf 05.12.2026.'
+  gw:
+    kind: web
+- id: src-web-sailboatliveaboard-agathonisi
+  type: webpage
+  title: 'Agathonisi Greece Sailing Guide'
+  author:
+  - literal: Sailboat Liveaboard
+  URL: https://www.sailboatliveaboard.com/Agathonisi-Greece-sailing-guide.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: 'Revierportal; nur Hinweis. Über die Websuche gelesen, Abruf 05.12.2026.'
+  gw:
+    kind: web
