@@ -1,0 +1,163 @@
+places:
+- id: pl-sizilien
+  name: Sizilien
+  aliases: []
+  kind: Insel
+  short: Insel nördlich der beschriebenen Bänke.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-isola-di-pantelleria
+  name: Isola di Pantelleria
+  aliases: []
+  kind: Insel
+  short: Gebirgige Vulkaninsel in der Straße von Sizilien.
+  sections:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+- id: pl-skerki-bank
+  name: Skerki Bank
+  aliases: []
+  kind: Bank
+  short: Ausgedehnte Untiefenbank in der Straße von Sizilien.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-keith-reef
+  name: Keith Reef
+  aliases: []
+  kind: Riff
+  short: Sehr flache Stelle auf der Skerki Bank.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-adventure-bank
+  name: Adventure Bank
+  aliases: []
+  kind: Bank
+  short: Ausgedehnte Bank südwestlich von Sizilien.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-marsala
+  name: Marsala
+  aliases: []
+  kind: Küstenort
+  short: Ort an der Südwestküste Siziliens.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-talbot-shoal
+  name: Talbot Shoal
+  aliases: []
+  kind: Untiefe
+  short: Untiefe auf der Adventure Bank.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-pantelleria-shoal
+  name: Pantelleria Shoal
+  aliases: []
+  kind: Untiefe
+  short: Untiefe südlich auf der Adventure Bank.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-graham-shoal
+  name: Graham Shoal
+  aliases: []
+  kind: Untiefe
+  short: Untiefe auf dem Rest einer früheren Vulkaninsel.
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-montagna-grande
+  name: Montagna Grande
+  aliases: []
+  kind: Berg
+  short: Höchste Erhebung Pantellerias.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-porto-di-pantelleria
+  name: Porto di Pantelleria
+  aliases: []
+  kind: Hafen
+  short: Kleiner Hafen im Nordwesten der Insel.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-punta-tracino
+  name: Punta Tracino
+  aliases: []
+  kind: Kap
+  short: Küstenpunkt mit beschriebenem Ankerplatz.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-porto-dietro-isola
+  name: Porto Dietro Isola
+  aliases: []
+  kind: Bucht
+  short: Küstenbucht mit beschriebenem Ankerplatz.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-gadir
+  name: Gadir
+  aliases: []
+  kind: Küstenort
+  short: Küstenbereich Pantellerias mit Verbotsfläche.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-punta-bue-marino
+  name: Punta Bue Marino
+  aliases: []
+  kind: Kap
+  short: Küstenpunkt Pantellerias nahe einer Verbotsfläche.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-punta-spadillo
+  name: Punta Spadillo
+  aliases: []
+  kind: Kap
+  short: Küstenpunkt Pantellerias mit Leuchtfeuer.
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-isola-di-linosa
+  name: Isola di Linosa
+  aliases: []
+  kind: Insel
+  short: Vulkaninsel der Pelagischen Inseln.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-punta-calcarella
+  name: Punta Calcarella
+  aliases: []
+  kind: Kap
+  short: Küstenpunkt bei einer Felsstelle östlich Linosas.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-punta-beppe-tuccio
+  name: Punta Beppe Tuccio
+  aliases: []
+  kind: Kap
+  short: Nordöstlicher Küstenpunkt Linosas mit Leuchtfeuer.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-isola-di-lampedusa
+  name: Isola di Lampedusa
+  aliases: []
+  kind: Insel
+  short: Flache, tafelförmige Insel der Pelagischen Inseln.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-lampedusa
+  name: Lampedusa
+  aliases: []
+  kind: Hafenort
+  short: Hafenort an der Südostküste der Insel.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-capo-grecale
+  name: Capo Grecale
+  aliases: []
+  kind: Kap
+  short: Nordöstlicher Küstenpunkt Lampedusas mit Leuchtfeuer.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-isolotto-lampione
+  name: Isolotto Lampione
+  aliases: []
+  kind: Insel
+  short: Kleine flache Insel westlich Lampedusas.
+  sections:
+  - sec-03-01-ueberblick
