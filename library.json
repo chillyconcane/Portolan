@@ -4542,6 +4542,6 @@
   ],
   "secrets": {
     "GEMINI_API_KEY": false,
-    "GHOSTWRITER_UPDATE_TOKEN": false
+    "GHOSTWRITER_UPDATE_TOKEN": true
   }
 }
