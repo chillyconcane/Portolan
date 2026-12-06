@@ -3883,7 +3883,14 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": false,
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-05T17:06:58Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
@@ -3913,7 +3920,14 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": false,
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-05T16:56:56Z",
       "last_commit": "GhostWriter aktualisiert auf 1.8.9 (4c6628d)",
       "editions": [],
