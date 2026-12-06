@@ -6,7 +6,7 @@ befunde:
   art: fakt
   befund: 'Der Eintrag src-usgs-wave-shoaling nennt eine Abschnittsüberschrift als Berichtstitel; die vollständigen bibliografischen Angaben und die genaue Fundstelle sind zu prüfen.'
   richtung: 'Titel und Autorenschaft anhand von USGS Circular 1417 berichtigen und die genaue Fundstelle prüfen oder eine zugängliche Primärquelle verwenden.'
-  status: offen
+  status: erledigt
 - id: b-002
   abschnitt: sec-02-03-maestral
   schweregrad: gering
