@@ -25,9 +25,7 @@ Siehe research/zusammenfuehrung.md.
 
 ## Manuskript
 
-Beide Ausgangsbände behandeln Wasserstand und Strömung in der nördlichen Adria. An der italienischen Küste kommen Windstau und Strömung in Lagunenzufahrten hinzu; an der Ostküste sind lokale Kanal- und Flussströmungen zu berücksichtigen.
-
-Die in den Ausgangstexten genannten Pegelstände und Stromgeschwindigkeiten stammen teilweise aus älteren Vorlagen. Sie werden hier noch nicht als aktuelle Werte übernommen. [QUELLE PRÜFEN: Bezugsniveau, Messzeitraum und aktuelle amtliche Angaben zu Wasserständen und Lagunenzufahrten]
+In der nördlichen Adria beeinflussen Gezeiten und Wetter den Wasserstand. Durch die Lagunenzufahrten strömt mit Flut und Ebbe Wasser ein und aus. Wie stark die Strömung an einer bestimmten Stelle ist, hängt auch von Form und Querschnitt der Zufahrt ab. Die Verhältnisse einer einzelnen Einfahrt lassen sich deshalb nicht auf die gesamte Küste übertragen. [@src-arpa-laguna-grado]
 
 ### Gezeiten und Springtide
 
@@ -38,6 +36,12 @@ Der Wasserstand ändert sich durch die Anziehung von Mond und Sonne. Um Neu- und
 Wind und Luftdruck verändern den Wasserstand zusätzlich zur astronomischen Tide. Ein anhaltender Scirocco drückt Wasser nach Norden; das flache, im Norden geschlossene Becken begünstigt den Stau. Trifft dieser auf einen hohen astronomischen Wasserstand, kann die Hochwassergefahr zunehmen. [@src-venice-meteo-surge; @src-venice-tide]
 
 Nach einer Wetterstörung kann das Wasser im Adriabecken weiter hin und her schwingen. Diese Eigenschwingung heißt **Seiche**. Sie kann sich mit der astronomischen Tide überlagern und auch nach dem Abklingen des Windes hohe Wasserstände mitverursachen. Die Stadt Venedig beschreibt Längs- und Querschwingungen; sie lassen sich nicht pauschal als Bewegung nur zwischen Triest und Venedig darstellen. [@src-venice-seiche]
+
+### Pegelstand und Wassertiefe
+
+Ein Pegelstand ist eine Höhenangabe über einem festgelegten Bezugsniveau. Die Stadt Venedig bezieht ihre Wasserstandsmessungen und Vorhersagen auf das **Zero Mareografico di Punta della Salute (ZMPS) 1897**. Dieses historische Null wurde aus den Messungen von 1885 bis 1909 abgeleitet. Ein gemeldeter Pegelstand ist damit keine Angabe darüber, wie tief ein Kanal oder eine Hafeneinfahrt gerade ist. [@src-venice-height-reference]
+
+Für die verfügbare Wassertiefe müssen Kartentiefe und Wasserstand auf dasselbe Bezugsniveau bezogen werden. Vor einer Tiefenberechnung sind deshalb die Bezugsangaben der verwendeten Seekarte und des örtlichen Pegels beziehungsweise der Gezeitentafel zu prüfen. Einen venezianischen Pegelwert darf man nicht ohne diesen Abgleich zu einer beliebigen Kartentiefe addieren. [@src-venice-height-reference]
 
 ### Lagunenzufahrten bei wechselndem Wasserstand
 
