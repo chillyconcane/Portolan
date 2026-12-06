@@ -114,8 +114,14 @@ structure:
       title: "Bora an beiden Küsten"
       path: chapters/02-wind-und-wetter/sections/01-bora.md
     - id: sec-02-02-weitere-winde-und-gewitter
-      title: "Scirocco, Maestral und Gewitter"
+      title: "Scirocco und Jugo"
       path: chapters/02-wind-und-wetter/sections/02-weitere-winde-und-gewitter.md
+    - id: sec-02-03-maestral
+      title: "Maestral"
+      path: chapters/02-wind-und-wetter/sections/03-maestral.md
+    - id: sec-02-04-gewitter
+      title: "Gewitter"
+      path: chapters/02-wind-und-wetter/sections/04-gewitter.md
   - id: ch-03-stroemung-und-wasserstand
     title: "Strömung und Wasserstand"
     path: chapters/03-stroemung-und-wasserstand
