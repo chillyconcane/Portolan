@@ -23,4 +23,4 @@ Grundlagen nachvollziehbar darstellen und den Quellenstand kennzeichnen.
 
 ## Kapitelzusammenführung
 
-Die Inhalte wurden zusammengeführt und fachlich geprüft. Struktur-, Sprach- und Schlusslektorat wurden durchgeführt; ihre genauen Einzelergebnisse und geprüften Textfassungen sind nicht dokumentiert. Offen ist die Präzisierung des Quellenverweises zur Maslenica-Messung.
+Die Inhalte wurden zusammengeführt und fachlich geprüft. Struktur-, Sprach- und Schlusslektorat wurden durchgeführt; ihre genauen Einzelergebnisse und geprüften Textfassungen sind nicht dokumentiert. Der Quellenverweis zur Maslenica-Messung wurde präzisiert und nachgeprüft.
