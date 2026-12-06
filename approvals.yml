@@ -153,3 +153,10 @@ entries:
   by: chillyconcane
   commit: b7448a778a091e54044e9cc9dcbd7331713d6d0e
   note: 'Vorwort und Inhalt auf ausdrücklichen Auftrag angelegt.'
+- kind: section
+  id: sec-02-02-weitere-winde-und-gewitter
+  action: granted
+  at: '2026-12-06T20:41:30.254Z'
+  by: chillyconcane
+  commit: 0c22a4d51a099b5a3e33c50ff57010a9a2178103
+  note: 'content_sha256=d741295fa65cbe268a712fb69a9527e01ff25c46d03cd60bb7f05e4da3c4cd09'
