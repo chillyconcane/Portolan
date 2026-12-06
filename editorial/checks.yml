@@ -373,3 +373,15 @@ checks:
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
   note: 'Hinweiszahl nach Quellenkorrektur aktualisiert; ursprüngliches Prüfergebnis und Prüfstand beibehalten, keine vollständige Wiederholungsprüfung.'
   notes: 0
+- id: pr-028
+  kind: quality_correction
+  scope:
+  - sec-02-02-weitere-winde-und-gewitter
+  date: '2026-12-06'
+  result: passed
+  commit: '0c22a4d51a099b5a3e33c50ff57010a9a2178103'
+  digests:
+    sec-02-02-weitere-winde-und-gewitter: 'sha256:d741295fa65cbe26'
+  report: editorial/nachpruefung-struktur-und-verweise-2026-12-06.md
+  note: 'Gezielte Prüfung der Querverweise nach Umnummerierung; keine vollständige Wiederholungsprüfung.'
+  notes: 0
