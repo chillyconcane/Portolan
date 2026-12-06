@@ -4017,7 +4017,7 @@
       "chapters_total": 10,
       "chapters_approved": 0,
       "sections_total": 38,
-      "sections_approved": 27,
+      "sections_approved": 16,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -4026,16 +4026,9 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": false,
-      "pending": 1,
-      "open_pulls": {
-        "total": 1,
-        "changes": 1,
-        "chat": 0,
-        "claude": 0,
-        "other": 0
-      },
-      "updated_at": "2026-12-06T09:53:32+01:00",
-      "last_commit": "Merge pull request #908 from chillyconcane/ghostwriter/buch/test-golf-von-triest-slowenien-und-westistrien",
+      "pending": 0,
+      "updated_at": "2026-12-06T09:04:44Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
