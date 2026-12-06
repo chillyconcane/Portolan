@@ -1,5 +1,71 @@
-# Freigabe-Protokoll: jede erteilte oder zurückgenommene Freigabe als eigener
-# Eintrag (START.md, „Freigaben“). Nur anhängen, nie ändern oder löschen.
-#   kind: writing (Schreibfreigabe) | section (Abschnitt) | chapter (Kapitel)
-#   commit: Stand, den der Benutzer bestätigt hat (expected_head_sha)
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-geltungsbereich-und-quellen
+  action: granted
+  at: '2026-12-06T12:21:19.494Z'
+  by: chillyconcane
+  commit: aeb4fed7ffef5e862f5cdb7281f56ef472c80721
+  note: 'Ausdrücklicher Auftrag zur Zusammenfassung der beiden Bände und Quellenrecherche.'
+- kind: writing
+  id: sec-02-01-bora
+  action: granted
+  at: '2026-12-06T12:21:19.494Z'
+  by: chillyconcane
+  commit: aeb4fed7ffef5e862f5cdb7281f56ef472c80721
+  note: 'Ausdrücklicher Auftrag zur Zusammenfassung der beiden Bände und Quellenrecherche.'
+- kind: writing
+  id: sec-02-02-weitere-winde-und-gewitter
+  action: granted
+  at: '2026-12-06T12:21:19.494Z'
+  by: chillyconcane
+  commit: aeb4fed7ffef5e862f5cdb7281f56ef472c80721
+  note: 'Ausdrücklicher Auftrag zur Zusammenfassung der beiden Bände und Quellenrecherche.'
+- kind: writing
+  id: sec-03-01-kuestenstroeme
+  action: granted
+  at: '2026-12-06T12:21:19.494Z'
+  by: chillyconcane
+  commit: aeb4fed7ffef5e862f5cdb7281f56ef472c80721
+  note: 'Ausdrücklicher Auftrag zur Zusammenfassung der beiden Bände und Quellenrecherche.'
+- kind: writing
+  id: sec-03-02-gezeiten-wind-und-einfahrten
+  action: granted
+  at: '2026-12-06T12:21:19.494Z'
+  by: chillyconcane
+  commit: aeb4fed7ffef5e862f5cdb7281f56ef472c80721
+  note: 'Ausdrücklicher Auftrag zur Zusammenfassung der beiden Bände und Quellenrecherche.'
+- kind: writing
+  id: sec-04-01-seekarten-und-seefahrtsnachrichten
+  action: granted
+  at: '2026-12-06T12:21:19.494Z'
+  by: chillyconcane
+  commit: aeb4fed7ffef5e862f5cdb7281f56ef472c80721
+  note: 'Ausdrücklicher Auftrag zur Zusammenfassung der beiden Bände und Quellenrecherche.'
+- kind: writing
+  id: sec-04-02-wetterdienste-und-vts
+  action: granted
+  at: '2026-12-06T12:21:19.494Z'
+  by: chillyconcane
+  commit: aeb4fed7ffef5e862f5cdb7281f56ef472c80721
+  note: 'Ausdrücklicher Auftrag zur Zusammenfassung der beiden Bände und Quellenrecherche.'
+- kind: writing
+  id: sec-05-01-gefahren-und-aktuelle-warnungen
+  action: granted
+  at: '2026-12-06T12:21:19.494Z'
+  by: chillyconcane
+  commit: aeb4fed7ffef5e862f5cdb7281f56ef472c80721
+  note: 'Ausdrücklicher Auftrag zur Zusammenfassung der beiden Bände und Quellenrecherche.'
+- kind: writing
+  id: sec-06-01-laenderbezogener-abgleich
+  action: granted
+  at: '2026-12-06T12:21:19.494Z'
+  by: chillyconcane
+  commit: aeb4fed7ffef5e862f5cdb7281f56ef472c80721
+  note: 'Ausdrücklicher Auftrag zur Zusammenfassung der beiden Bände und Quellenrecherche.'
+- kind: writing
+  id: sec-07-01-angrenzendes-revier
+  action: granted
+  at: '2026-12-06T12:21:19.494Z'
+  by: chillyconcane
+  commit: aeb4fed7ffef5e862f5cdb7281f56ef472c80721
+  note: 'Ausdrücklicher Auftrag zur Zusammenfassung der beiden Bände und Quellenrecherche.'

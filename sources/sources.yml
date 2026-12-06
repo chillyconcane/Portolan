@@ -1,0 +1,99 @@
+references:
+- id: src-nga-pub131-2025
+  type: book
+  title: Sailing Directions (Enroute) Western Mediterranean, Pub. 131
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '19'
+  issued:
+    date-parts:
+    - - 2025
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications/SDEnroute
+  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub132-2020-stand2024
+  type: book
+  title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '16'
+  issued:
+    date-parts:
+    - - 2020
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications/SDEnroute
+  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+
+- id: src-web-dhmz-marine
+  type: webpage
+  title: Marine forecast for small crafts
+  author:
+  - literal: Croatian Meteorological and Hydrological Service (DHMZ)
+  URL: https://meteo.hr/prognoze_e.php?el=jadran_h&param=jadran&section=prognoze_specp
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+- id: src-web-iim-avvisi
+  type: webpage
+  title: Avvisi ai Naviganti
+  author:
+  - literal: Istituto Idrografico della Marina
+  URL: https://www.marina.difesa.it/noi-siamo-la-marina/pilastro-logistico/scientifici/idrografico/Pagine/Avvisi.aspx
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+- id: src-web-hr-nautics
+  type: webpage
+  title: Nautical
+  author:
+  - literal: Government of the Republic of Croatia
+  URL: https://gov.hr/hr/nautika/1558?lang=en
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+- id: src-web-hr-nis
+  type: webpage
+  title: Nautical Information Service
+  author:
+  - literal: Ministry of the Sea, Transport and Infrastructure, Croatia
+  URL: https://mmpi.gov.hr/sea/nautics/nautical-information-service-nis/18290
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+- id: src-web-si-koper-vts
+  type: webpage
+  title: Vessel Traffic Service
+  author:
+  - literal: Slovenian Maritime Administration
+  URL: https://www.gov.si/en/registries/services/koper-vts/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
