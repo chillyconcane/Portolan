@@ -38,3 +38,7 @@ Der Autor hat die Verwendung der hier zugänglichen indexierten Textfassung als 
 ## Abschluss auf Autorenauftrag
 
 Der Autor hat das Layout vorläufig angenommen und anschließend ausdrücklich die Abschlüsse von 1.1, 1.2 und Kapitel 1 beauftragt. Abschnitte mit Fingerabdruck der bestätigten Fassung und Kapitelabschluss protokolliert. Der begrenzte Pub.-140-Abgleich wird dadurch nicht zu einer vollständigen Originalprüfung. Endgültige Layoutkontrolle vor Veröffentlichung bleibt ausstehend. Keine Veröffentlichung und keine Übernahme des Änderungspakets.
+
+## Hinweisstand nach Protokollabgleich
+
+Offene Hinweise dieses Berichts: 1. Die akzeptierte Recherchebasis von Pub. 140 ist kein offener Beschaffungsauftrag. Offen bleibt b-002: endgültiger Probesatz mit den vorgesehenen Schriften und Sichtkontrolle aller Seiten vor Veröffentlichung. Nur Hinweiszahlen nachgeführt, keine neue fachliche Prüfung. Frühere Prüfergebnisse, geprüfte Fassungen und Quellenbegrenzungen bleiben erhalten. Manuskript und Abschlüsse unverändert.

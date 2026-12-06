@@ -732,3 +732,117 @@ checks:
     sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/fakten-und-satzkontrolle-kapitel-1-2026-12-06.md
   notes: 2
+- id: pr-052
+  kind: structure
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: passed
+  time: '23:05'
+  commit: e5c07dffb340bb8d6dcb1f540237e3eef183bf21
+  digests:
+    sec-02-01-bora: sha256:047947ef569643be
+    sec-02-02-weitere-winde-und-gewitter: sha256:a6de7092c45e0820
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
+  report: editorial/kapitel-1-nachpruefung-2026-12-06.md
+  notes: 0
+  note: Hinweiszahl anhand dokumentierter Autorenentscheidungen nachgeführt; keine neue Prüfung. Prüfstand,
+    Fingerabdrücke und Ergebnis unverändert. Befunde erledigt oder Recherchebasis ausdrücklich akzeptiert;
+    Quellenbegrenzungen bleiben dokumentiert. Endgültige Layoutkontrolle separat im Fakten- und Satzkontrollbericht
+    offen.
+- id: pr-053
+  kind: language
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: passed
+  time: '23:05'
+  commit: e5c07dffb340bb8d6dcb1f540237e3eef183bf21
+  digests:
+    sec-02-01-bora: sha256:047947ef569643be
+    sec-02-02-weitere-winde-und-gewitter: sha256:a6de7092c45e0820
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
+  report: editorial/kapitel-1-nachpruefung-2026-12-06.md
+  notes: 0
+  note: Hinweiszahl anhand dokumentierter Autorenentscheidungen nachgeführt; keine neue Prüfung. Prüfstand,
+    Fingerabdrücke und Ergebnis unverändert. Befunde erledigt oder Recherchebasis ausdrücklich akzeptiert;
+    Quellenbegrenzungen bleiben dokumentiert. Endgültige Layoutkontrolle separat im Fakten- und Satzkontrollbericht
+    offen.
+- id: pr-054
+  kind: proofreading
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: passed
+  time: '23:05'
+  commit: e5c07dffb340bb8d6dcb1f540237e3eef183bf21
+  digests:
+    sec-02-01-bora: sha256:047947ef569643be
+    sec-02-02-weitere-winde-und-gewitter: sha256:a6de7092c45e0820
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
+  report: editorial/kapitel-1-nachpruefung-2026-12-06.md
+  notes: 0
+  note: Hinweiszahl anhand dokumentierter Autorenentscheidungen nachgeführt; keine neue Prüfung. Prüfstand,
+    Fingerabdrücke und Ergebnis unverändert. Befunde erledigt oder Recherchebasis ausdrücklich akzeptiert;
+    Quellenbegrenzungen bleiben dokumentiert. Endgültige Layoutkontrolle separat im Fakten- und Satzkontrollbericht
+    offen.
+- id: pr-055
+  kind: quality_correction
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: passed
+  time: '23:05'
+  commit: e5c07dffb340bb8d6dcb1f540237e3eef183bf21
+  digests:
+    sec-02-01-bora: sha256:047947ef569643be
+    sec-02-02-weitere-winde-und-gewitter: sha256:a6de7092c45e0820
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
+  report: editorial/kapitel-1-nachpruefung-2026-12-06.md
+  notes: 0
+  note: Hinweiszahl anhand dokumentierter Autorenentscheidungen nachgeführt; keine neue Prüfung. Prüfstand,
+    Fingerabdrücke und Ergebnis unverändert. Befunde erledigt oder Recherchebasis ausdrücklich akzeptiert;
+    Quellenbegrenzungen bleiben dokumentiert. Endgültige Layoutkontrolle separat im Fakten- und Satzkontrollbericht
+    offen.
+- id: pr-056
+  kind: analysis:nautical
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: passed_with_notes
+  time: '23:05'
+  commit: e5c07dffb340bb8d6dcb1f540237e3eef183bf21
+  digests:
+    sec-02-01-bora: sha256:047947ef569643be
+    sec-02-02-weitere-winde-und-gewitter: sha256:a6de7092c45e0820
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
+  report: editorial/kapitel-1-nachpruefung-2026-12-06.md
+  notes: 0
+  note: Hinweiszahl anhand dokumentierter Autorenentscheidungen nachgeführt; keine neue Prüfung. Prüfstand,
+    Fingerabdrücke und Ergebnis unverändert. Befunde erledigt oder Recherchebasis ausdrücklich akzeptiert;
+    Quellenbegrenzungen bleiben dokumentiert. Endgültige Layoutkontrolle separat im Fakten- und Satzkontrollbericht
+    offen.
+- id: pr-057
+  kind: analysis:fact_check
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: incomplete
+  time: '23:05'
+  commit: 3f986ee75eae25e56b97a5a4433a918b20204b6c
+  digests:
+    sec-02-01-bora: sha256:047947ef569643be
+    sec-02-02-weitere-winde-und-gewitter: sha256:a6de7092c45e0820
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
+  report: editorial/fakten-und-satzkontrolle-kapitel-1-2026-12-06.md
+  notes: 1
+  note: 'Hinweiszahl anhand dokumentierter Autorenentscheidungen nachgeführt; keine neue Prüfung. Prüfstand,
+    Fingerabdrücke und Ergebnis unverändert. Einziger offener Punkt: endgültiger Probesatz mit vorgesehenen
+    Schriften und Sichtkontrolle aller Seiten vor Veröffentlichung. Pub.-140-Recherchebasis akzeptiert;
+    vollständiger Originalabgleich weiterhin nicht nachgewiesen.'
