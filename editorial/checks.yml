@@ -27,3 +27,18 @@ checks:
   report: chapters/02-wind-und-wetter/research/fachabgleich-2026-12-06.md
   note: 'Hinweis ohne Gewähr ergänzt; Funkzeiten und Kanäle vor Veröffentlichung erneut prüfen.'
   notes: 1
+- id: pr-003
+  kind: analysis:fact_check
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: passed_with_notes
+  commit: 'e8f47c85b355c074b94d34a88eedd05eae851437'
+  digests:
+    sec-02-01-bora: 'sha256:d1bb5d3d900b2cd6'
+    sec-02-02-weitere-winde-und-gewitter: 'sha256:c41a3fa35a96ccc5'
+    sec-02-03-maestral: 'sha256:1c872a80370ca9ee'
+    sec-02-04-gewitter: 'sha256:9e404f3b106c604b'
+  report: editorial/faktencheck-kapitel-2-nachpruefung-2026-12-06.md
+  note: 'Nachprüfung der Änderungen; Funkzeiten und Warnangebote vor Veröffentlichung aktualisieren.'
+  notes: 1
