@@ -47,7 +47,7 @@ Ein anhaltender Scirocco drückt Wasser entlang der Adria nach Norden. Das lange
 
 Der Wind ist dabei nicht der einzige Faktor: Auch der Luftdruck und die astronomische Tide beeinflussen den Wasserstand. Fällt ein ausgeprägter meteorologischer Wasseranstieg mit einem hohen astronomischen Wasserstand zusammen, kann die Überflutungsgefahr zunehmen. Windwellen und der Anstieg des mittleren Wasserstands sind verschiedene Wirkungen derselben Wetterlage. [@src-venice-tide; @src-venice-meteo-surge]
 
-Bei Neu- und Vollmond wirken Sonne und Mond so zusammen, dass der Unterschied zwischen Hoch- und Niedrigwasser besonders groß sein kann: Es ist **Springtide**. Trifft ein hoher astronomischer Wasserstand mit Windstau zusammen, steigt die Gefahr hoher Wasserstände. [@src-venice-astronomical-tide; @src-venice-tide]
+Bei Neu- und Vollmond kann ein hoher Wasserstand der **Springtide** mit dem Windstau zusammentreffen. Dann steigt die Gefahr hoher Wasserstände. [@src-venice-astronomical-tide; @src-venice-tide]
 
 Nach einer Wetterstörung kann der Wasserkörper der Adria weiter hin und her schwingen. Diese Eigenschwingung heißt **Seiche**; sie kann sich mit der astronomischen Tide überlagern und auch nach Abklingen des Windes zu hohen Wasserständen beitragen. Wasserstand und Gezeiten werden in Abschnitt 3.2 behandelt. [@src-venice-seiche]
 

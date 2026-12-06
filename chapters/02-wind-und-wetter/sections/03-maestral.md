@@ -40,5 +40,5 @@ An der Küste und zwischen den Inseln wird der örtliche Wind durch den Küstenv
 
 ### Bedeutung für den Törn
 
-Für die Törnplanung ist der Maestral ein willkommener Segelwind. Weht er über längere Zeit über die freie Adria, kann der Wind auf einem langen Anlaufweg, dem Fetch, Seegang aufbauen. Seine Stärke und der Seegang unterscheiden sich je nach Seegebiet und Wetterlage; Inseln und Küstenverlauf beeinflussen den örtlichen Anlaufweg. Auch bei sommerlichem Wetter lohnt sich daher ein Blick auf die Vorhersage – besonders, wenn der Rückweg gegen Wind und Welle führt. [@src-nws-wave-growth]
+Für die Törnplanung ist der Maestral ein willkommener Segelwind. Weht er über längere Zeit über die freie Adria, kann der Wind auf einem langen Anlaufweg, dem Fetch, Seegang aufbauen. Windstärke und Seegang unterscheiden sich je nach Seegebiet und Wetterlage; Inseln und Küstenverlauf beeinflussen den örtlichen Anlaufweg. Auch bei sommerlichem Wetter lohnt sich daher ein Blick auf die Vorhersage – besonders, wenn der Rückweg gegen Wind und Welle führt. [@src-nws-wave-growth]
 
