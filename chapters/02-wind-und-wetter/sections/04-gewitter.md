@@ -45,9 +45,13 @@ Der Wind vor dem Gewitter zeigt deshalb nicht zuverlässig, aus welcher Richtung
 
 ### Welche Richtung ist sicher?
 
-Ein sicherer Hafen oder Schutzplatz ist das erste Ziel – vorausgesetzt, er kann noch erreicht werden, ohne in die Gewitterzelle oder auf eine gefährliche Leeküste zu geraten. Die Zugrichtung und Entwicklung anhand von Vorhersage, Radar und Beobachtung möglichst früh einschätzen. Von einer einzelnen Zelle seitlich auszuweichen kann mehr Abstand zu ihrer erwarteten Bahn schaffen; ob das tatsächlich gelingt, hängt von ihrer Geschwindigkeit und Entwicklung, weiteren Zellen, Küste und Wassertiefe sowie den Möglichkeiten des Schiffs ab. Einen allgemein sicheren Kurs oder eine feste Ausweichseite gibt es nicht. [@src-nws-boating-thunderstorms]
+Ein rechtzeitig erreichbarer Hafen oder ein geeigneter Schutzplatz ist das erste Ziel. Dabei darf der Weg dorthin nicht durch die heranziehende Gewitterzelle oder an eine gefährliche Leeküste führen. [@src-nws-boating-thunderstorms]
 
-Ist kein Schutzplatz rechtzeitig sicher erreichbar, gilt es, ausreichend Seeraum und Abstand zu Gefahrenstellen zu bewahren, Schiff und Besatzung frühzeitig auf Böen vorzubereiten und die Entwicklung weiter zu beobachten. Nicht darauf verlassen, einer schnell ziehenden Gewitterzelle auf geradem Kurs davonfahren zu können.
+Eine schnell ziehende Gewitterzelle ist mit einer Segelyacht kaum oder gar nicht abzuhängen. Ob seitliches Ausweichen aus ihrer Zugbahn noch möglich ist, hängt von Entfernung, Geschwindigkeit, Entwicklung und verfügbarem Seeraum ab. Bilden sich weitere Zellen oder läuft die Böenfront voraus, kann sich die Lage rasch ändern.
+
+Segler müssen die Segelfläche rechtzeitig verkleinern oder die Segel vollständig bergen – bevor die Böen eintreffen. Besatzung und Ausrüstung werden gesichert; ist ein Schutzplatz nicht mehr rechtzeitig erreichbar, braucht das Schiff ausreichend Seeraum und Abstand zu einer möglichen Leeküste.
+
+Auf dem Wasser kann die herannahende Böe als walzenartig wirkender Bereich aus aufgewühltem Wasser und Gischt sichtbar werden.
 
 ### Auf dem Wasser und am Liegeplatz
 
