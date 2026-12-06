@@ -92,3 +92,14 @@ checks:
   date: '2026-12-06'
   result: unknown
   note: 'Schlusslektorat im Gespräch am 06.12.2026 durchgeführt; festgestellte Hinweise wurden anschließend bearbeitet. Das genaue Einzelergebnis, ein Prüfbericht und die geprüfte Textfassung sind nicht dokumentiert. Nachgetragen ohne Fingerabdruck; Aktualität unbekannt.'
+- id: pr-009
+  kind: analysis:fact_check
+  scope:
+  - sec-02-01-bora
+  date: '2026-12-06'
+  result: passed
+  commit: '67b33cd98db007a518ed10669120c1e1f371c3bf'
+  digests:
+    sec-02-01-bora: 'sha256:59bc85a4515f34de'
+  note: 'Gezielte Nachprüfung der Quellenkorrektur: DHMZ-Extremwertseite belegt 248 km/h an der Maslenica-Brücke am 21. Dezember 1998. Der offene Quellenhinweis aus pr-005 ist damit erledigt. Funkzeiten bleiben veränderlich.'
+  notes: 0
