@@ -9,3 +9,5 @@ Stand: 06.12.2026. Abgleich für den Manuskriptentwurf; keine unabhängige fachl
 - NWS, Marine Definitions und Minimum Fetch versus Minimum Duration: Definition des Fetch und Abhängigkeit der Wellenentwicklung von Windgeschwindigkeit, Wirkdauer und Fetch. https://www.weather.gov/okx/marinedef ; https://www.weather.gov/media/wrh/online_publications/TMs/TM-51.pdf
 - Comune di Venezia, Il contributo meteorologico und La marea: Scirocco, Wasserstau, Luftdruck, astronomische Tide und Acqua alta. https://www.comune.venezia.it/it/content/il-contributo-meteorologico ; https://www.comune.venezia.it/it/content/la-marea
 - Offen: unabhängige fachliche Prüfung und ausdrücklicher Abschnittsabschluss; die vorhandene Pub. 131 wurde für diese Fassung nicht erneut in ihrem PDF-Einzeltext geprüft.
+
+- Kroatisches Wörterbuch Mrežnik: Wortbildung jug-o; jug bedeutet Süden. https://rjecnik.hr/mreznik/jugo/

@@ -303,3 +303,18 @@ references:
   note: Einfluss von Windgeschwindigkeit, Dauer und Fetch auf die Wellenentwicklung.
   gw:
     kind: web
+
+- id: src-hr-jugo-name
+  type: webpage
+  title: jugo
+  author:
+  - literal: Institut za hrvatski jezik
+  URL: https://rjecnik.hr/mreznik/jugo/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  note: Kroatisches Wörterbuch; Wortbildung jug-o, jug bedeutet Süden.
+  gw:
+    kind: web
