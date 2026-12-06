@@ -2,11 +2,11 @@
 id: sec-02-02-weitere-winde-und-gewitter
 number: '2.2'
 title: 'Scirocco (Jugo)'
-status: approved
+status: revision
 fact_check: requested
 approvals:
-  writing: true
-  section: true
+  writing: false
+  section: false
 ---
 
 # 2.2 Scirocco (Jugo)

@@ -118,3 +118,24 @@ entries:
   by: chillyconcane
   commit: 89e8a67cf9208d06f23da50b969a0975e5c162db
   note: 'Ausdrücklicher Abschlussauftrag im Chat.'
+- kind: chapter
+  id: ch-02-wind-und-wetter
+  action: revoked
+  at: '2026-12-06T20:28:01.553Z'
+  by: chillyconcane
+  commit: 5cba9ba054a39847bd57136c87a628b59a8254a3
+  note: 'Ausdrücklich bestätigtes Wiederöffnen zur Änderung der Querverweise.'
+- kind: section
+  id: sec-02-02-weitere-winde-und-gewitter
+  action: revoked
+  at: '2026-12-06T20:28:01.553Z'
+  by: chillyconcane
+  commit: 5cba9ba054a39847bd57136c87a628b59a8254a3
+  note: 'Ausdrücklich bestätigtes Wiederöffnen zur Änderung der Querverweise.'
+- kind: writing
+  id: sec-02-02-weitere-winde-und-gewitter
+  action: revoked
+  at: '2026-12-06T20:28:01.553Z'
+  by: chillyconcane
+  commit: 5cba9ba054a39847bd57136c87a628b59a8254a3
+  note: 'Ausdrücklich bestätigtes Wiederöffnen zur Änderung der Querverweise.'

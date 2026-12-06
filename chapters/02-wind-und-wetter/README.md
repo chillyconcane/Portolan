@@ -13,13 +13,13 @@ Grundlagen nachvollziehbar darstellen und den Quellenstand kennzeichnen.
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 2.1 | Bora an beiden Küsten | `approved` |
-| 2.2 | Scirocco (Jugo) | `approved` |
+| 2.2 | Scirocco (Jugo) | `revision` |
 | 2.3 | Maestral | `approved` |
 | 2.4 | Gewitter | `approved` |
 
 ## Kapitelstatus
 
-`approved`
+`in_progress`
 
 ## Kapitelzusammenführung
 
