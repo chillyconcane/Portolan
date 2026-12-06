@@ -5,8 +5,10 @@ befunde:
   art: fakt
   schweregrad: mittel
   befund: Originalabgleich von NGA Pub. 140 insbesondere S. 434–435 weiterhin offen.
-  richtung: Zugängliche Originalausgabe beschaffen und konkrete Aussagen abgleichen.
-  status: offen
+  richtung: 'Autor akzeptiert die dokumentierte Recherchebasis: indexierte Textfassung,
+    vollständiges PDF nicht zugänglich, Auflage/Berichtigungsstand nicht am Original
+    verifiziert. Keine Behauptung einer vollständigen Originalprüfung.'
+  status: entschieden
 - id: b-002
   abschnitt: book
   art: aufbau

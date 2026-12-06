@@ -28,3 +28,8 @@ PDF enthält 29 Seiten im A5-Format einschließlich Titelei, Vorwort und Verzeic
 2. Abschließenden Probesatz mit den vorgesehenen TeX-Gyre-Schriften herstellen und jede Seite kontrollieren. Die Ersatzschriftfassung ist nur diagnostisch.
 
 Fallböenherkunft geklärt; keine automatische Textänderung. Struktur, Sprache und Qualität werden durch diesen Quellen- und Ausgabekontrolllauf nicht neu als vollständig geprüft ausgegeben. Kein neuer Abschluss und keine Veröffentlichung.
+
+
+## Autorenentscheidung zur Recherchebasis von Pub. 140
+
+Der Autor hat die Verwendung der hier zugänglichen indexierten Textfassung als Recherchegrundlage akzeptiert und deren Dokumentation beauftragt. Dieser Quellenstand ist im Quellenbestand festgehalten. Der bisherige Quellenbeschaffungsauftrag ist damit entschieden; er bleibt keine offene Anforderung an den Autor. Das ersetzt keine vollständige Originalprüfung und bestätigt keine unbekannte Auflage oder Modellversion. Historische Prüfergebnisse bleiben erhalten. Die endgültige Satzkontrolle ist weiterhin offen.
