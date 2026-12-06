@@ -579,3 +579,30 @@ references:
       - 6
   gw:
     kind: web
+
+- id: src-nws-storm-lifecycle
+  type: webpage
+  title: 'Weather Spotter’s Field Guide: Thunderstorm Life Cycle'
+  author:
+  - literal: National Weather Service
+  URL: 'https://www.weather.gov/spotterguide/life'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+- id: src-nws-downbursts
+  type: webpage
+  title: 'Downbursts'
+  author:
+  - literal: National Weather Service
+  URL: 'https://www.weather.gov/ohx/downbursts'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web

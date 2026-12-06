@@ -37,6 +37,18 @@ Gewitter können mit Fronten heranziehen oder sich örtlich entwickeln, wenn feu
 
 Hoch aufragende Quellwolken, eine dunkle Wolkenunterseite, fernes Donnergrollen oder Blitze können auf eine Gewitterentwicklung hinweisen. Bei Dunkelheit, schlechter Sicht oder verdecktem Horizont sind solche Zeichen jedoch nicht immer rechtzeitig zu erkennen. Die Wetterlage, Vorhersagen und Warnungen gehören deshalb ebenso zur Beobachtung wie der Blick an den Himmel.
 
+### Die Winde um die Gewitterzelle
+
+In einer Gewitterzelle steigt warme, feuchte Luft auf. Gleichzeitig kann durch Niederschlag abgekühlte Luft nach unten strömen. Trifft diese Fallströmung auf die Wasseroberfläche, breitet sie sich seitlich aus. An ihrer Vorderkante entsteht eine Böenfront, die dem sichtbaren Regen vorauslaufen kann. Mit ihrem Durchzug können Windrichtung und Windstärke plötzlich wechseln. Bei einem örtlich besonders kräftigen Abwind, einem Downburst, können sehr heftige Böen auftreten. [@src-nws-storm-lifecycle; @src-nws-downbursts]
+
+Der Wind vor dem Gewitter zeigt deshalb nicht zuverlässig, aus welcher Richtung die stärkste Böe kommen wird. Auch die Zugrichtung der Zelle und die Ausbreitung der Böenfront sind nicht dasselbe. Mehrere Zellen können sich verbinden oder neu entstehen; eine vermeintlich freie Seite kann sich verändern. [@src-nws-storm-lifecycle]
+
+### Welche Richtung ist sicher?
+
+Ein sicherer Hafen oder Schutzplatz ist das erste Ziel – vorausgesetzt, er kann noch erreicht werden, ohne in die Gewitterzelle oder auf eine gefährliche Leeküste zu geraten. Die Zugrichtung und Entwicklung anhand von Vorhersage, Radar und Beobachtung möglichst früh einschätzen. Von einer einzelnen Zelle seitlich auszuweichen kann mehr Abstand zu ihrer erwarteten Bahn schaffen; ob das tatsächlich gelingt, hängt von ihrer Geschwindigkeit und Entwicklung, weiteren Zellen, Küste und Wassertiefe sowie den Möglichkeiten des Schiffs ab. Einen allgemein sicheren Kurs oder eine feste Ausweichseite gibt es nicht. [@src-nws-boating-thunderstorms]
+
+Ist kein Schutzplatz rechtzeitig sicher erreichbar, gilt es, ausreichend Seeraum und Abstand zu Gefahrenstellen zu bewahren, Schiff und Besatzung frühzeitig auf Böen vorzubereiten und die Entwicklung weiter zu beobachten. Nicht darauf verlassen, einer schnell ziehenden Gewitterzelle auf geradem Kurs davonfahren zu können.
+
 ### Auf dem Wasser und am Liegeplatz
 
 Entscheidend ist, früh zu handeln: Bei entsprechender Vorhersage den Törn anpassen und einen geeigneten Schutzplatz rechtzeitig erreichen. Auf See Segel und Ausrüstung vorbereiten, bevor die Böen einsetzen, die Besatzung sichern und ausreichend Abstand zu Hindernissen und Leeküsten halten. Welche Maßnahme im Einzelfall sicher ist, hängt von Position, Schiff und Wetterentwicklung ab. [@src-nws-boating-thunderstorms]
