@@ -37,6 +37,10 @@ Einschnitte und Pässe im Küstengebirge, durch die sich die Bora zur Küste hin
 
 Die Bora ist an beiden Seiten der Adria zu spüren. Wind und Seegang können sich örtlich deutlich unterscheiden: Bei der Planung einer Querung und der Ansteuerung einer Küste sind deshalb die Bedingungen auf der gesamten Strecke und an der geplanten Einfahrt zu berücksichtigen. [@src-nga-pub132-2026, Abschn. 9.1]
 
+Direkt unter Land bleibt der Anlaufweg für die Wellen kurz; dort kann die See vergleichsweise ruhig aussehen, obwohl heftige Böen über das Wasser fegen. Weiter draußen kann sich mit zunehmendem Anlaufweg mehr Seegang aufbauen. An der italienischen Küste kommt die Bora über das Meer an und ist häufig bereits abgeschwächt – dennoch können dort kräftiger Wind und Seegang die Ansteuerung erschweren.
+
+Trifft eine Fallböe auf das Wasser, kann man ihre Wirkung sehen: Auf der sonst gekräuselten Oberfläche erscheint ein mehrere hundert Meter großer glatter Fleck. An seiner windabgewandten Seite fliegt das Wasser in einem hohen Bogen davon, als käme es aus einer riesigen Sprühflasche.
+
 ### Weiße und schwarze Bora: die Wetterlage
 
 Hinter der Bora steht ein Druckgefälle zwischen dem Hinterland und dem Mittelmeerraum. Luft strömt über die Küstengebirge zur Adria; Gebirge, Pässe und Wellenbewegungen in der Luft beeinflussen dabei Stärke und Verteilung der Böen. [@src-eumetrain-bora; @src-web-dhmz-climate]
