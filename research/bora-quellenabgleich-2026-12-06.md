@@ -12,3 +12,11 @@ Stand: 06.12.2026. Abgleich für den Manuskriptentwurf; keine unabhängige fachl
 - Plovput, Maritime Safety Information und Coast Radio Stations, abgerufen 06.12.2026: Küstenfunkstellen, Inhalt der MSI, UKW-Sendezeiten in UTC, Kanäle und NAVTEX. Sendeplan und Kanäle vor Veröffentlichung erneut prüfen: https://www.plovput.hr/en/radio-service/maritime-safety-information-msi und https://www.plovput.hr/en/radio-service/coast-radio-stations
 
 - Fallbegebenheit Kvarner: persönliche Mitteilung des Benutzers über ein späteres Gespräch mit dem beteiligten Skipper; Zeitpunkt nach Erinnerung Ende der 2000er-Jahre. Einzelheiten sind bislang nicht unabhängig überprüft.
+
+## Genese, Wetterwechsel und Vorzeichen
+
+- EUMeTrain, Bora: Luftströmung über Gebirge, Druckgefälle, zyklonale und antizyklonale Wetterlagen; Wolkenkappe ist häufig, aber nicht universell. https://www.resources.eumetrain.org/satmanu/CMs/Bora/print.htm
+- ARPA FVG, Appunti di meteorologia, d.6–d.7: weiße Bora bei Hochdrucklage und schwarzer Bora bei Tiefdrucklage; schönes Wetter bei weißer Bora möglich. https://www.meteo.fvg.it/pubblicazioni/appunti_meteo_fvg.pdf
+- Slowenische Umweltagentur ARSO, Climate of Slovenia 1971–2000, Regional Winds: Jugo vor Kaltfront eines Mittelmeertiefs, Bora nach Frontdurchgang möglich, plötzlicher Beginn und Böigkeit. Beschreibt keine zwangsläufige Folge nach jedem Jugo. https://meteo.arso.gov.si/uploads/probase/www/climate/text/en/publications/climate_of_slovenia_71_00.pdf
+- Gohm u. a. (2008), On the onset of bora: eine Fallstudie findet mehrere Stunden Unterschied im Beginn starker Winde an benachbarten Stellen. Keine allgemeine Genauigkeitsgarantie der Wettervorhersage. https://elib.dlr.de/53702/
+- Erfahrungsregel aus dem Gespräch: nach Jugo sind rasche Flaute, Temperaturabfall und heftige Böen möglich. Weder diese Sequenz noch ein bestimmtes Zeitfenster oder eine bestimmte Böenstärke sind als zwingend belegt. Keine starren Vorhersagefristen ins Manuskript aufgenommen.

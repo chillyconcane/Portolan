@@ -17,7 +17,7 @@ Die Grundlagen aus den beiden Ausgangsbänden zusammenführen und Quellen kenntl
 
 ## Kurzbeschreibung
 
-[e] Charakter, regionale Wirkung und Törnplanung bei Bora.
+[e] Entstehung, weiße und schwarze Bora, Wetterwechsel, Vorzeichen und Törnplanung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -33,9 +33,23 @@ Kennzeichnend sind die Böen. Wo Berge steil zur Küste abfallen, kann die Bora 
 
 Die Bora ist an beiden Seiten der Adria zu spüren. Wind und Seegang können sich örtlich deutlich unterscheiden: Bei der Planung einer Querung und der Ansteuerung einer Küste sind deshalb die Bedingungen auf der gesamten Strecke und an der geplanten Einfahrt zu berücksichtigen. [@src-nga-pub132-2026, Abschn. 9.1]
 
-### Vorhersage und Törnplanung
+### Weiße und schwarze Bora: die Wetterlage
 
-Wolken über oder hinter den Küstenbergen können auf eine herannahende Bora hinweisen. Sie sind jedoch kein Ersatz für die Wettervorhersage; auch bei klarem Wetter darf starker Wind nicht ausgeschlossen werden. [@src-nga-pub132-2026, Abschn. 9.1; @src-arpa-fvg-meteo, Abschnitt d.6]
+Hinter der Bora steht ein Druckgefälle zwischen dem Hinterland und dem Mittelmeerraum. Luft strömt über die Küstengebirge zur Adria; Gebirge, Pässe und Wellenbewegungen in der Luft beeinflussen dabei Stärke und Verteilung der Böen. [@src-eumetrain-bora; @src-web-dhmz-climate]
+
+Bei der **weißen Bora** liegt typischerweise hoher Luftdruck über Mittel- oder Nordosteuropa. Trockene Luft strömt zur Adria; an der Nordadria kann dabei trotz sonnigen, klaren Wetters heftige, böige Bora wehen. Bei der **schwarzen Bora** ist ein Tief über der Adria oder dem zentralen Mittelmeer an der Wetterlage beteiligt. Sie geht häufig mit Wolken und Niederschlag einher; im Winter kann auch Schnee fallen. Beide Formen können stark sein. [@src-arpa-fvg-meteo, Abschnitte d.6–d.7; @src-eumetrain-bora]
+
+### Vom Jugo zur Bora
+
+„Auf Jugo folgt oft Bora“ ist eine nützliche Merkregel. Bei einer passenden Tiefdruck- und Frontenlage kann vor einer Kaltfront Jugo aus Süd bis Südost wehen; nach dem Durchzug kann kalte Luft aus Nordost einströmen und Bora einsetzen. Der Wechsel ist aber keine feste Abfolge bei jedem Jugo. Während ein Tief weiterzieht, kann an einem Teil der Adria bereits Bora wehen, während anderswo noch Jugo herrscht. [@src-arso-climate; @src-eumetrain-bora]
+
+Für die Besatzung kann der Übergang rasch erfolgen: Der Jugo lässt nach, eine kurze Flaute und ein Temperatursturz können folgen, dann setzen Boraböen ein. Böen können Stärke 8 Beaufort und mehr erreichen; weder die Flaute noch diese Abfolge treten jedoch bei jeder Wetterlage gleich auf. Die Gefahr liegt darin, den Windwechsel erst abzuwarten, statt vorher zu handeln. [@src-arso-climate; @src-nga-pub132-2026, Abschn. 11.37]
+
+### Vorzeichen und Törnplanung
+
+Ein Wetterwechsel hat eine meteorologische Vorgeschichte. Wetterlage, Vorhersage und Warnungen können frühzeitig auf die Entwicklung hinweisen; eine Wolkenwalze oder Wolkenkappe über dem Küstengebirge kann ein weiteres Zeichen sein. Sie entsteht jedoch nicht bei jeder Bora und kann fehlen oder verdeckt sein. Auch klarer Himmel schließt heftige Bora nicht aus. [@src-eumetrain-bora; @src-arpa-fvg-meteo, Abschnitt d.6]
+
+Vorhersagen helfen, ein mögliches Zeitfenster und betroffene Gebiete zu erkennen. Zeitpunkt, Stärke und örtliche Ausprägung lassen sich aber nicht für jede Bucht zuverlässig auf wenige Stunden eingrenzen: Eine Untersuchung nahe Rijeka zeigte, dass starke Bora selbst an nahe gelegenen Stellen mehrere Stunden versetzt einsetzen kann. Deshalb Prognosen regelmäßig aktualisieren und die Wetterentwicklung beobachten. Segelführung, Kurs und Ausweichhafen sind frühzeitig anzupassen; wenn die heftigen Böen bereits einsetzen, kann es für das Bergen der Segel oder die sichere Hafeneinfahrt zu spät sein. [@src-gohm-bora-2008]
 
 Vor dem Auslaufen gehören die aktuelle Gebietsprognose und die Windwarnungen für die gesamte vorgesehene Route zur Vorbereitung. Der kroatische Wetterdienst DHMZ veröffentlicht Seewetterberichte und örtliche Küstenwindwarnungen, in denen auch Böen genannt werden. [@src-web-dhmz-marine]
 

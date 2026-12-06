@@ -170,3 +170,59 @@ references:
       - 6
   gw:
     kind: web
+
+- id: src-eumetrain-bora
+  type: webpage
+  title: Bora
+  author:
+  - literal: EUMeTrain
+  URL: https://www.resources.eumetrain.org/satmanu/CMs/Bora/print.htm
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  note: Entstehung, Wolkenzeichen und synoptische Wetterlagen.
+  gw:
+    kind: web
+- id: src-web-dhmz-climate
+  type: webpage
+  title: Climate of Croatia
+  author:
+  - literal: Croatian Meteorological and Hydrological Service
+  URL: https://meteo.hr/klima_e.php?param=k1&section=klima_hrvatska
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+- id: src-arso-climate
+  type: report
+  title: Climate of Slovenia 1971–2000
+  author:
+  - literal: Slovenian Environment Agency
+  URL: https://meteo.arso.gov.si/uploads/probase/www/climate/text/en/publications/climate_of_slovenia_71_00.pdf
+  note: Regional Winds, Bora und Jugo, S. 16–19.
+  gw:
+    kind: web
+- id: src-gohm-bora-2008
+  type: article-journal
+  title: On the onset of bora and the formation of rotors and jumps near a mountain gap
+  author:
+  - family: Gohm
+    given: Alexander
+  - family: Mayr
+    given: Georg J.
+  - family: Fix
+    given: Andreas
+  - family: Giez
+    given: Andreas
+  issued:
+    date-parts:
+    - - 2008
+  URL: https://elib.dlr.de/53702/
+  DOI: 10.1002/qj.206
+  gw:
+    kind: web
