@@ -693,3 +693,18 @@ references:
   note: 'Abschnitt Waves at the Coast: Shoaling and breaking waves.'
   gw:
     kind: web
+
+- id: src-dhmz-meteorological-extremes
+  type: webpage
+  title: 'Meteorološki ekstremi u Hrvatskoj'
+  author:
+  - literal: Croatian Meteorological and Hydrological Service
+  URL: 'https://meteo.hr/klima.php?param=met_ext&section=klima_podaci'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  note: 'Maximale Windböe: 248 km/h, Maslenica-Brücke, 21. Dezember 1998.'
+  gw:
+    kind: web
