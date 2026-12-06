@@ -473,3 +473,45 @@ references:
       - 6
   gw:
     kind: web
+
+- id: src-nga-pub140-2025
+  type: book
+  title: 'Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas, Pub. 140'
+  author:
+  - literal: 'National Geospatial-Intelligence Agency'
+  URL: 'https://msi.nga.mil/api/publications/download?key=16694492%2FSFH00000%2FPub140bk.pdf'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: book
+
+- id: src-albania-igeo
+  type: webpage
+  title: 'Parashikimi Hidrologjik dhe Meteorologjik'
+  author:
+  - literal: 'Instituti i Gjeoshkencave'
+  URL: 'https://www.geo.edu.al/Monitorim_Parashikim/Parashikimi_Hidrologjik_dhe_Meteorologjik/'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+
+- id: src-dwd-seewetter
+  type: report
+  title: 'Sturmwarnungen und Seewetterberichte'
+  author:
+  - literal: 'Deutscher Wetterdienst'
+  URL: 'https://www.dwd.de/DE/fachnutzer/schifffahrt/service/dauerbrenner_042024_barrierearm.pdf'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
