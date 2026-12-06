@@ -83,3 +83,31 @@ entries:
   by: chillyconcane
   commit: 85b7e34d341816eccfe585f29eb337e153c5402f
   note: 'Schreibfreigabe durch ausdrücklichen Auftrag im Chat.'
+- kind: section
+  id: sec-02-01-bora
+  action: granted
+  at: '2026-12-06T20:14:05.220Z'
+  by: chillyconcane
+  commit: 72d3696898e7d4388076aece1283f6f8995e315f
+  note: 'content_sha256=59bc85a4515f34deb50a018d3f052ecce47be5b051d9606a42814c864f98bc8e; Ausdrücklicher Abschlussauftrag im Chat.'
+- kind: section
+  id: sec-02-02-weitere-winde-und-gewitter
+  action: granted
+  at: '2026-12-06T20:14:05.220Z'
+  by: chillyconcane
+  commit: 72d3696898e7d4388076aece1283f6f8995e315f
+  note: 'content_sha256=225281ba80de41e83adff677e946498f353e39635f2caf2a335d833cda2376cd; Ausdrücklicher Abschlussauftrag im Chat.'
+- kind: section
+  id: sec-02-03-maestral
+  action: granted
+  at: '2026-12-06T20:14:05.220Z'
+  by: chillyconcane
+  commit: 72d3696898e7d4388076aece1283f6f8995e315f
+  note: 'content_sha256=fa4039f294294e78d14c5a07c5cd0763f198a1946fe899590bb7954a95904f1b; Ausdrücklicher Abschlussauftrag im Chat.'
+- kind: section
+  id: sec-02-04-gewitter
+  action: granted
+  at: '2026-12-06T20:14:05.220Z'
+  by: chillyconcane
+  commit: 72d3696898e7d4388076aece1283f6f8995e315f
+  note: 'content_sha256=47d1f6559f987b5a0ad016643117acd422dee5aea4ba75b11c6ae24fa27c7330; Ausdrücklicher Abschlussauftrag im Chat.'
