@@ -53,4 +53,4 @@ Nach einer Wetterstörung kann der Wasserkörper der Adria weiter hin und her sc
 
 ### Wetterwechsel: vom Scirocco zur Bora
 
-Auf Jugo kann bei einer passenden Tiefdruck- und Frontenlage Bora folgen. Der Wechsel ist nicht bei jedem Scirocco zwangsläufig, kann für die Besatzung aber rasch eintreten. Deshalb die Vorhersagen und Warnungen während des Törns weiter verfolgen und einen möglichen Wechsel in die Planung einbeziehen. Die Entstehung der Bora, ihre Vorzeichen und die notwendigen Vorbereitungen sind in **Abschnitt 2.1** beschrieben. [@src-arso-climate; @src-eumetrain-bora]
+Auf Jugo kann bei einer passenden Tiefdruck- und Frontenlage Bora folgen. Der Wechsel ist nicht bei jedem Scirocco zwangsläufig, kann für die Besatzung aber rasch eintreten. Deshalb die Vorhersagen und Warnungen während des Törns weiterverfolgen und einen möglichen Wechsel in die Planung einbeziehen. Die Entstehung der Bora, ihre Vorzeichen und die notwendigen Vorbereitungen sind in **Abschnitt 2.1** beschrieben. [@src-arso-climate; @src-eumetrain-bora]

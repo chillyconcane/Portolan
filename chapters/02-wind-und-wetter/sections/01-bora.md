@@ -33,7 +33,6 @@ Kennzeichnend sind die Böen. Wo Berge steil zur Küste abfallen, kann die Bora 
 
 Wie heftig die Bora werden kann, zeigen gemessene Böenspitzen: An der Wetterstation Split-Marjan wurden im Zeitraum 2005 bis 2024 rund **176 km/h** registriert. Die höchste vom kroatischen Wetterdienst genannte Messung liegt noch deutlich darüber: An der Maslenica-Brücke erreichte eine Böe im Dezember 1998 **248 km/h**. [@src-dhmz-split-extreme; @src-web-dhmz-climate]
 
-
 Die Bora ist an beiden Seiten der Adria zu spüren. Wind und Seegang können sich örtlich deutlich unterscheiden: Bei der Planung einer Querung und der Ansteuerung einer Küste sind deshalb die Bedingungen auf der gesamten Strecke und an der geplanten Einfahrt zu berücksichtigen. [@src-nga-pub132-2026, Abschn. 9.1]
 
 Direkt unter Land bleibt der Anlaufweg für die Wellen kurz; dort kann die See vergleichsweise ruhig aussehen, obwohl heftige Böen über das Wasser fegen. Weiter draußen kann sich mit zunehmendem Anlaufweg mehr Seegang aufbauen. An der italienischen Küste kommt die Bora über das Meer an und ist häufig bereits abgeschwächt – dennoch können dort kräftiger Wind und Seegang die Ansteuerung erschweren.
