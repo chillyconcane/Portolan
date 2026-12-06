@@ -1,4 +1,4 @@
-# Kapitel 6 – Länder und Formalitäten
+# Kapitel 5 – Länder und Formalitäten
 
 ## Kurzbeschreibung
 
@@ -12,7 +12,7 @@ Grundlagen nachvollziehbar darstellen und den Quellenstand kennzeichnen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Einreise, Dokumente und örtliche Regeln | `writing` |
+| 5.1 | Einreise, Dokumente und örtliche Regeln | `writing` |
 
 ## Kapitelstatus
 

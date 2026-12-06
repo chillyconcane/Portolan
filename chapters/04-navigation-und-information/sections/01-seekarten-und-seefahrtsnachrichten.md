@@ -1,6 +1,6 @@
 ---
 id: sec-04-01-seekarten-und-seefahrtsnachrichten
-number: '4.1'
+number: '3.1'
 title: 'Seekarten und Nachrichten für Seefahrer'
 status: writing
 fact_check: requested
@@ -9,7 +9,7 @@ approvals:
   section: false
 ---
 
-# 4.1 Seekarten und Nachrichten für Seefahrer
+# 3.1 Seekarten und Nachrichten für Seefahrer
 
 ## Ziel des Abschnitts
 
@@ -35,4 +35,4 @@ OpenSeaMap verwendet die gemeinschaftlich gepflegte OpenStreetMap-Datenbank und 
 
 ### Küstenfunkstellen
 
-Die kroatischen Küstenfunkstellen Rijeka Radio, Split Radio und Dubrovnik Radio verbreiten über UKW maritime Sicherheitsinformationen auf Kroatisch und Englisch. Dazu gehören Seewetterberichte und nautische Warnungen. Split Radio verbreitet solche Meldungen zusätzlich über NAVTEX. Sendezeiten und UKW-Kanäle veröffentlicht Plovput; die an der eigenen Position empfangbaren Sender und Kanäle sind anhand der aktuellen Unterlagen zu ermitteln. Die Sendezeiten stehen auch in Abschnitt 2.1 und müssen vor Verwendung auf Aktualität geprüft werden. [@src-plovput-msi; @src-plovput-coast-radio]
+Die kroatischen Küstenfunkstellen Rijeka Radio, Split Radio und Dubrovnik Radio verbreiten über UKW maritime Sicherheitsinformationen auf Kroatisch und Englisch. Dazu gehören Seewetterberichte und nautische Warnungen. Split Radio verbreitet solche Meldungen zusätzlich über NAVTEX. Sendezeiten und UKW-Kanäle veröffentlicht Plovput; die an der eigenen Position empfangbaren Sender und Kanäle sind anhand der aktuellen Unterlagen zu ermitteln. Die Sendezeiten stehen auch in Abschnitt 1.1 und müssen vor Verwendung auf Aktualität geprüft werden. [@src-plovput-msi; @src-plovput-coast-radio]

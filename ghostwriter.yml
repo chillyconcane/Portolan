@@ -91,24 +91,26 @@ typesetting:
 structure:
   subsections: true
   retired:
+  - id: sec-01-01-geltungsbereich-und-quellen
+    title: Geltungsbereich und Quellen
+    action: removed
+    archive: archiv/01-gebrauch-und-grundlagen/sections/01-geltungsbereich-und-quellen.md
+    at: '2026-12-06'
   - id: sec-07-01-angrenzendes-revier
     title: Angrenzendes Revier
     action: removed
     archive: archiv/07-golf-von-tarent/01-angrenzendes-revier.md
     at: '2026-12-06'
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
-  - id: ch-01-gebrauch-und-grundlagen
-    title: "Gebrauch und Grundlagen"
-    path: chapters/01-gebrauch-und-grundlagen
-    status: in_progress
-    sections:
-    - id: sec-01-01-geltungsbereich-und-quellen
-      title: "Geltungsbereich und Quellen"
-      path: chapters/01-gebrauch-und-grundlagen/sections/01-geltungsbereich-und-quellen.md
   - id: ch-02-wind-und-wetter
     title: "Wind und Wetter"
     path: chapters/02-wind-und-wetter
-    status: approved
+    status: in_progress
     sections:
     - id: sec-02-01-bora
       title: "Bora an beiden Küsten"

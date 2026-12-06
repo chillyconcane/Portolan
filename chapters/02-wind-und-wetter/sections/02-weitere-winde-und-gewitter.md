@@ -1,15 +1,15 @@
 ---
 id: sec-02-02-weitere-winde-und-gewitter
-number: '2.2'
+number: '1.2'
 title: 'Scirocco (Jugo)'
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
-# 2.2 Scirocco (Jugo)
+# 1.2 Scirocco (Jugo)
 
 ## Ziel des Abschnitts
 
@@ -49,8 +49,8 @@ Der Wind ist dabei nicht der einzige Faktor: Auch der Luftdruck und die astronom
 
 Bei Neu- und Vollmond kann ein hoher Wasserstand der **Springtide** mit dem Windstau zusammentreffen. Dann steigt die Gefahr hoher Wasserstände. [@src-venice-astronomical-tide; @src-venice-tide]
 
-Nach einer Wetterstörung kann der Wasserkörper der Adria weiter hin und her schwingen. Diese Eigenschwingung heißt **Seiche**; sie kann sich mit der astronomischen Tide überlagern und auch nach Abklingen des Windes zu hohen Wasserständen beitragen. Wasserstand und Gezeiten werden in Abschnitt 3.2 behandelt. [@src-venice-seiche]
+Nach einer Wetterstörung kann der Wasserkörper der Adria weiter hin und her schwingen. Diese Eigenschwingung heißt **Seiche**; sie kann sich mit der astronomischen Tide überlagern und auch nach Abklingen des Windes zu hohen Wasserständen beitragen. Wasserstand und Gezeiten werden in Abschnitt 2.2 behandelt. [@src-venice-seiche]
 
 ### Wetterwechsel: vom Scirocco zur Bora
 
-Auf Jugo kann bei einer passenden Tiefdruck- und Frontenlage Bora folgen. Der Wechsel ist nicht bei jedem Scirocco zwangsläufig, kann für die Besatzung aber rasch eintreten. Deshalb die Vorhersagen und Warnungen während des Törns weiterverfolgen und einen möglichen Wechsel in die Planung einbeziehen. Die Entstehung der Bora, ihre Vorzeichen und die notwendigen Vorbereitungen sind in **Abschnitt 2.1** beschrieben. [@src-arso-climate; @src-eumetrain-bora]
+Auf Jugo kann bei einer passenden Tiefdruck- und Frontenlage Bora folgen. Der Wechsel ist nicht bei jedem Scirocco zwangsläufig, kann für die Besatzung aber rasch eintreten. Deshalb die Vorhersagen und Warnungen während des Törns weiterverfolgen und einen möglichen Wechsel in die Planung einbeziehen. Die Entstehung der Bora, ihre Vorzeichen und die notwendigen Vorbereitungen sind in **Abschnitt 1.1** beschrieben. [@src-arso-climate; @src-eumetrain-bora]

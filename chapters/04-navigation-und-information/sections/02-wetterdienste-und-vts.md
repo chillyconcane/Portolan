@@ -1,6 +1,6 @@
 ---
 id: sec-04-02-wetterdienste-und-vts
-number: '4.2'
+number: '3.2'
 title: 'Wetterdienste und Verkehrsdienste'
 status: writing
 fact_check: requested
@@ -9,7 +9,7 @@ approvals:
   section: false
 ---
 
-# 4.2 Wetterdienste und Verkehrsdienste
+# 3.2 Wetterdienste und Verkehrsdienste
 
 ## Ziel des Abschnitts
 

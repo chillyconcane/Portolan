@@ -1,6 +1,6 @@
 ---
 id: sec-02-01-bora
-number: '2.1'
+number: '1.1'
 title: 'Bora an beiden Küsten'
 status: approved
 fact_check: requested
@@ -9,7 +9,7 @@ approvals:
   section: true
 ---
 
-# 2.1 Bora an beiden Küsten
+# 1.1 Bora an beiden Küsten
 
 ## Ziel des Abschnitts
 

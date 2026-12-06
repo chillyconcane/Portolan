@@ -1,4 +1,4 @@
-# Kapitel 4 – Navigation und Information
+# Kapitel 3 – Navigation und Information
 
 ## Kurzbeschreibung
 
@@ -12,9 +12,9 @@ Grundlagen nachvollziehbar darstellen und den Quellenstand kennzeichnen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Seekarten und Nachrichten für Seefahrer | `writing` |
-| 4.2 | Wetterdienste und Verkehrsdienste | `writing` |
-| 4.3 | Offline und Online | `planned` |
+| 3.1 | Seekarten und Nachrichten für Seefahrer | `writing` |
+| 3.2 | Wetterdienste und Verkehrsdienste | `writing` |
+| 3.3 | Offline und Online | `planned` |
 
 ## Kapitelstatus
 

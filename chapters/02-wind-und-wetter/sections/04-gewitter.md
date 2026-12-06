@@ -1,6 +1,6 @@
 ---
 id: sec-02-04-gewitter
-number: '2.4'
+number: '1.4'
 title: 'Gewitter'
 status: approved
 fact_check: requested
@@ -9,7 +9,7 @@ approvals:
   section: true
 ---
 
-# 2.4 Gewitter
+# 1.4 Gewitter
 
 ## Ziel des Abschnitts
 
