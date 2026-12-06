@@ -253,3 +253,53 @@ references:
   note: Fallstudie zu einer Bora mit stärkerem Wind in der Nacht; keine allgemeine Regel für feste Tageszeiten.
   gw:
     kind: web
+
+- id: src-venice-meteo-surge
+  type: webpage
+  title: Il contributo meteorologico
+  author:
+  - literal: Comune di Venezia, Centro Previsioni e Segnalazioni Maree
+  URL: https://www.comune.venezia.it/it/content/il-contributo-meteorologico
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+- id: src-venice-tide
+  type: webpage
+  title: La marea
+  author:
+  - literal: Comune di Venezia, Centro Previsioni e Segnalazioni Maree
+  URL: https://www.comune.venezia.it/it/content/la-marea
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+- id: src-nws-fetch
+  type: webpage
+  title: Marine Definitions
+  author:
+  - literal: National Weather Service
+  URL: https://www.weather.gov/okx/marinedef
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  note: Definition Fetch.
+  gw:
+    kind: web
+- id: src-nws-wave-growth
+  type: report
+  title: Minimum Fetch versus Minimum Duration
+  author:
+  - literal: National Weather Service
+  URL: https://www.weather.gov/media/wrh/online_publications/TMs/TM-51.pdf
+  note: Einfluss von Windgeschwindigkeit, Dauer und Fetch auf die Wellenentwicklung.
+  gw:
+    kind: web
