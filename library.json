@@ -24,9 +24,9 @@
       "current_edition": 0,
       "work_branch": "ghostwriter/buch/das-revier-im-ueberblick",
       "author": "Peter Löffler",
-      "chapters_total": 7,
+      "chapters_total": 6,
       "chapters_approved": 0,
-      "sections_total": 10,
+      "sections_total": 9,
       "sections_approved": 0,
       "cost": {
         "amount": null,
@@ -37,19 +37,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 1,
-      "open_pulls": {
-        "total": 1,
-        "changes": 1,
-        "chat": 0,
-        "claude": 0,
-        "other": 0
-      },
-      "updated_at": "2026-12-06T12:28:08Z",
+      "updated_at": "2026-12-06T12:48:34Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
-      "volume": 14
+      "volume": 1
     },
     {
       "branch": "buch/revier-aegypten-und-levante-aegyptens-nordkueste-sollum-bis-alexandria",
@@ -3884,19 +3877,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 1,
-      "open_pulls": {
-        "total": 1,
-        "changes": 1,
-        "chat": 0,
-        "claude": 0,
-        "other": 0
-      },
-      "updated_at": "2026-12-05T17:06:58Z",
-      "last_commit": "GhostWriter-Plugins aktualisiert",
+      "updated_at": "2026-12-06T13:48:26+01:00",
+      "last_commit": "Adria Ost von der Website ausgeblendet (#915)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
-      "volume": 1
+      "volume": 13
     },
     {
       "branch": "buch/test-adria-west-reviergrundlagen",
@@ -3921,19 +3907,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 1,
-      "open_pulls": {
-        "total": 1,
-        "changes": 1,
-        "chat": 0,
-        "claude": 0,
-        "other": 0
-      },
-      "updated_at": "2026-12-05T16:56:56Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.8.9 (4c6628d)",
+      "updated_at": "2026-12-06T13:48:20+01:00",
+      "last_commit": "Adria West von der Website ausgeblendet (#914)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
-      "volume": 2
+      "volume": 14
     },
     {
       "branch": "buch/test-albanien",
@@ -3963,7 +3942,7 @@
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
-      "volume": 9
+      "volume": 8
     },
     {
       "branch": "buch/test-apulien",
@@ -3993,7 +3972,7 @@
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
-      "volume": 11
+      "volume": 10
     },
     {
       "branch": "buch/test-dubrovnik-und-montenegro",
@@ -4023,7 +4002,7 @@
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
-      "volume": 8
+      "volume": 7
     },
     {
       "branch": "buch/test-golf-von-tarent",
@@ -4053,7 +4032,7 @@
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
-      "volume": 10
+      "volume": 9
     },
     {
       "branch": "buch/test-golf-von-triest-slowenien-und-westistrien",
@@ -4083,7 +4062,7 @@
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
-      "volume": 3
+      "volume": 2
     },
     {
       "branch": "buch/test-golf-von-venedig",
@@ -4113,7 +4092,7 @@
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
-      "volume": 13
+      "volume": 12
     },
     {
       "branch": "buch/test-kvarner",
@@ -4143,7 +4122,7 @@
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
-      "volume": 4
+      "volume": 3
     },
     {
       "branch": "buch/test-mitteldalmatien",
@@ -4173,7 +4152,7 @@
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
-      "volume": 6
+      "volume": 5
     },
     {
       "branch": "buch/test-norddalmatien",
@@ -4203,7 +4182,7 @@
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
-      "volume": 5
+      "volume": 4
     },
     {
       "branch": "buch/test-sueddalmatien",
@@ -4233,7 +4212,7 @@
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
-      "volume": 7
+      "volume": 6
     },
     {
       "branch": "buch/test-vom-gargano-bis-zum-po-delta",
@@ -4263,7 +4242,7 @@
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
-      "volume": 12
+      "volume": 11
     }
   ],
   "sessions": [],
@@ -4275,8 +4254,7 @@
       "kind": "standalone",
       "description": "Revierführer für die Adria in vierzehn Revierbänden, von den Reviergrundlagen Ost und West bis Albanien und zum Golf von Venedig. Löst die frühere Serie XX-Adria ab; die Originalbände sind unter den Tags archiv/adria und archiv/italiens-ostkueste gesichert.",
       "volumes": [
-        "buch/test-adria-ost-reviergrundlagen",
-        "buch/test-adria-west-reviergrundlagen",
+        "buch/das-revier-im-ueberblick",
         "buch/test-golf-von-triest-slowenien-und-westistrien",
         "buch/test-kvarner",
         "buch/test-norddalmatien",
@@ -4288,7 +4266,8 @@
         "buch/test-apulien",
         "buch/test-vom-gargano-bis-zum-po-delta",
         "buch/test-golf-von-venedig",
-        "buch/das-revier-im-ueberblick"
+        "buch/test-adria-ost-reviergrundlagen",
+        "buch/test-adria-west-reviergrundlagen"
       ]
     },
     {
