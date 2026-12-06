@@ -2,11 +2,11 @@
 id: sec-03-04-anlaufen-sloweniens
 number: '3.4'
 title: Anlaufen Sloweniens
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 3.4 Anlaufen Sloweniens
@@ -29,12 +29,18 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Nach der Vorlage melden alle Schiffe, die slowenische Häfen anlaufen, ihre Ankunftszeit und ihren Tiefgang 24 Stunden vorher, Schiffe mit Gefahrgut 48 Stunden vorher über eine Küstenfunkstelle an die slowenische Seefahrtsbehörde. Lotsenpflicht besteht für Fahrzeuge über 500 BRZ (Stand 2011). Für Yachten gelten eigene Regeln (siehe 1.6).
 
-**Für Yachten:**
+### Marinas
 
 - Marina Koper am Rand der Altstadt: rund 75 Plätze bis 18 m, UKW 17. Die Plätze im alten Hafen südwestlich davon sind meist von Einheimischen belegt.
 - Marina Izola, die größte Marina Sloweniens: rund 700 Plätze bis 30 m, Tiefgang bis 4,5 m, UKW 17; bei starkem Nordwind Schwell an den äußeren Plätzen.
+### Funk und Verkehr
+
 - Koper VTS überwacht die slowenischen Gewässer: Hörwache UKW 69, Ausweichkanal 72, Sicherheitsmeldungen auf UKW 07.
+### Registrierung
+
 - Slowenien verlangt die Registrierung aller Boote über 3 m. In Italien nicht registrierten Sportbooten verweigerte die Hafenbehörde Koper 2026 Einfahrt und Transit.
+### Seekarten und Berichtigungen
+
 - Amtliche slowenische Seekarten: Koprski zaliv 01 (INT 3469), Piranski zaliv 02, Tržaški zaliv 03 und Pristanišče Koper 04; Berichtigungen erscheinen monatlich in den Obvestila za pomorščake der Seefahrtsbehörde. [@src-nga-pub131-2025, Abschn. 20.18, S. 472–473]
 
 [QUELLE PRÜFEN: Einklarieren für Yachten von außerhalb des Schengen-Raums; ob die Voranmeldung nach der Vorlage für Sportboote gilt]

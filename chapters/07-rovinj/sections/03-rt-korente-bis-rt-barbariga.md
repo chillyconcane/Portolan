@@ -2,11 +2,11 @@
 id: sec-07-03-rt-korente-bis-rt-barbariga
 number: '7.3'
 title: Rt Korente bis Rt Barbariga
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 7.3 Rt Korente bis Rt Barbariga
@@ -31,7 +31,7 @@ Rt Korente (45°04'N, 13°38'E) liegt südlich von Rovinj, 6,5 sm NW von Rt Barb
 
 ![](bild:img-02-07-rovinj-ansicht)
 
-**Für Yachten:**
+### Für Yachten
 
 - ACI Marina Rovinj am Südostrand des Stadthafens, ganzjährig: UKW 17, Tel. +385 52 813 133; guter Schutz außer bei starkem SW-Wind. Die Zahl der Plätze geben die Quellen sehr unterschiedlich an.
 - Stadthafen (Hafenbehörde Rovinj): UKW 10, Lotse UKW 12; Rovinj ist Einklarierungshafen.

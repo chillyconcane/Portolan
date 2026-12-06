@@ -14,7 +14,7 @@ Rovinj und die vorgelagerten Inseln beschreiben.
 |---|---|---|
 | 7.1 | Limski kanal | `approved` |
 | 7.2 | Luka Rovinj | `revision` |
-| 7.3 | Rt Korente bis Rt Barbariga | `approved` |
+| 7.3 | Rt Korente bis Rt Barbariga | `revision` |
 
 ## Kapitelstatus
 

@@ -2,11 +2,11 @@
 id: sec-04-03-portoroz
 number: '4.3'
 title: Portorož
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 4.3 Portorož
@@ -29,7 +29,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Portorož (italienisch Portorose) liegt an der Nordostseite der Bucht. Vor dem Ort liegen ein Kai und ein Steg mit 4,9 m Tiefe. Größere Schiffe ankern im äußeren Teil der Bucht etwa 1,3 sm SW von Rt Madona auf 14 m, Schlick und Ton. Im inneren Teil der Bucht ist Ankern verboten; das Gebiet ist in der Seekarte eingetragen (Stand 2011). [@src-nga-pub131-2025, Abschn. 20.18, S. 472–473]
 
-**Für Yachten:**
+### Für Yachten
 
 - Marina Portorož am Südende des Ortes, eröffnet 1974: rund 650 Plätze im Wasser bis 30 m, Tiefgang bis 3,5 m, weitere Plätze im Kanal Fazan; UKW 17, Tel. +386 5 676 1100; Einklarierungshafen.
 - Stadthafen Piran: etwa 30 Plätze, 3 m, ohne Reservierung, UKW 16.

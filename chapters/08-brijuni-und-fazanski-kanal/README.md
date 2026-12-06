@@ -15,7 +15,7 @@ Das Fahrwasser vor Pula und den Nationalpark erklären.
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 8.1 | Brijuni | `revision` |
-| 8.2 | Fažanski kanal | `approved` |
+| 8.2 | Fažanski kanal | `revision` |
 | 8.3 | Fažana und Küste bis Rt Barbariga | `approved` |
 
 ## Kapitelstatus

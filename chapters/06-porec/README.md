@@ -14,7 +14,7 @@ Den Hafen Poreč und seine Umgebung beschreiben.
 |---|---|---|
 | 6.1 | Küste von Rt Zub bis Poreč | `approved` |
 | 6.2 | Luka Poreč | `approved` |
-| 6.3 | Küste von Poreč bis zum Limski kanal | `approved` |
+| 6.3 | Küste von Poreč bis zum Limski kanal | `revision` |
 
 ## Kapitelstatus
 
