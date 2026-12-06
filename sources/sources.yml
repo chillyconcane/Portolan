@@ -686,11 +686,21 @@ references:
 
 - id: src-usgs-wave-shoaling
   type: report
-  title: 'Waves at the Coast: Shoaling and Breaking Waves'
+  title: 'Coastal landforms and processes at the Cape Cod National Seashore, Massachusetts—A primer'
   author:
-  - literal: United States Geological Survey
+  - family: Giese
+    given: Graham S.
+  - family: Williams
+    given: S. Jeffress
+  - family: Adams
+    given: Mark
+  issued:
+    date-parts:
+    - - 2015
+  publisher: U.S. Geological Survey
+  DOI: 10.3133/cir1417
   URL: 'https://pubs.usgs.gov/circ/1417/circ1417.pdf'
-  note: 'Abschnitt Waves at the Coast: Shoaling and breaking waves.'
+  note: 'Circular 1417, S. 68, Waves at the Coast: Shoaling and breaking waves; indexierte Textfassung eingesehen.'
   gw:
     kind: web
 
