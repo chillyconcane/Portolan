@@ -361,3 +361,115 @@ references:
   note: Flachwasserbereiche, Kanäle und Tide in der Lagune von Marano und Grado.
   gw:
     kind: web
+
+- id: src-openseamap-faq
+  type: webpage
+  title: 'OpenSeaMap FAQ'
+  author:
+  - literal: 'OpenSeaMap'
+  URL: 'https://openseamap.org/index.php?L=1&id=faq'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+
+- id: src-openseamap-sources
+  type: webpage
+  title: 'Our resources'
+  author:
+  - literal: 'OpenSeaMap'
+  URL: 'https://openseamap.org/en/quellen'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+
+- id: src-openseamap-disclaimer
+  type: webpage
+  title: 'Chart Disclaimer'
+  author:
+  - literal: 'OpenSeaMap'
+  URL: 'https://wiki.openseamap.org/wiki/OpenSeaMap-dev%3AChart-Disclaimer'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+
+- id: src-arso-coast
+  type: webpage
+  title: 'Slovenian coastal region'
+  author:
+  - literal: 'ARSO'
+  URL: 'https://meteo.arso.gov.si/met/en/weather/bulletin/coast/'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+
+- id: src-arso-adria
+  type: webpage
+  title: 'Model Weather Forecasts: Adriatic'
+  author:
+  - literal: 'ARSO'
+  URL: 'https://meteo.arso.gov.si/uploads/probase/www/fproduct/text/en/forecast_adria/index.html'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+
+- id: src-meteoam-meteomar
+  type: webpage
+  title: 'Messaggio METEOMAR'
+  author:
+  - literal: 'Aeronautica Militare'
+  URL: 'https://www-static.meteoam.it/maps/index.html?flyto=40%2C14%2C5&map=meteomar'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+
+- id: src-meteoam-gale
+  type: webpage
+  title: 'Avviso di Burrasca'
+  author:
+  - literal: 'Aeronautica Militare'
+  URL: 'https://www.meteoam.it/it/documentazione-tecnica/avviso-di-burrasca'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+
+- id: src-hnms-marine
+  type: webpage
+  title: 'Marine forecasts'
+  author:
+  - literal: 'Hellenic National Meteorological Service'
+  URL: 'https://emy.gr/en?area=forecast'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
