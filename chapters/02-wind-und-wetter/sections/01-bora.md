@@ -64,7 +64,7 @@ Vor dem Auslaufen gehören die aktuelle Gebietsprognose und die Windwarnungen f�
 
 Die kroatischen Küstenfunkstellen **Rijeka Radio, Split Radio und Dubrovnik Radio** verbreiten über UKW regelmäßig Sicherheitsinformationen auf Kroatisch und Englisch. Dazu gehören Seewetterberichte mit Sturmwarnungen und Vorhersagen sowie nautische Warnnachrichten. Auch unterwegs ist es wichtig, diese Meldungen regelmäßig aufzunehmen: Eine Vorhersage vom Morgen kann durch einen neueren Bericht oder eine Warnung ergänzt werden. [@src-plovput-msi; @src-plovput-coast-radio]
 
-Nach dem veröffentlichten Sendeplan werden die Meldungen zu folgenden Zeiten ausgestrahlt; alle Zeiten sind **UTC**:
+Nach dem veröffentlichten Sendeplan werden die Meldungen zu folgenden Zeiten ausgestrahlt; alle Zeiten sind **UTC**. Die Angaben erfolgen ohne Gewähr; Sendezeiten und Kanäle können sich ändern und sind vor dem Törn anhand der aktuellen Veröffentlichungen von Plovput zu überprüfen:
 
 | Küstenfunkstelle | Sendezeiten UTC |
 | --- | --- |
