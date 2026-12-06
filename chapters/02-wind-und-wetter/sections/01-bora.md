@@ -47,6 +47,8 @@ Hinter der Bora steht ein Druckgefälle zwischen dem Hinterland und dem Mittelme
 
 Bei der **weißen Bora** liegt typischerweise hoher Luftdruck über Mittel- oder Nordosteuropa. Trockene Luft strömt zur Adria; an der Nordadria kann dabei trotz sonnigen, klaren Wetters heftige, böige Bora wehen. Bei der **schwarzen Bora** ist ein Tief über der Adria oder dem zentralen Mittelmeer an der Wetterlage beteiligt. Sie geht häufig mit Wolken und Niederschlag einher; im Winter kann auch Schnee fallen. Beide Formen können stark sein. [@src-arpa-fvg-meteo, Abschnitte d.6–d.7; @src-eumetrain-bora]
 
+Die Stärke der Bora kann sich im Tagesverlauf ändern; sie kann nachts kräftiger und tagsüber schwächer sein. Bezeichnungen wie „Tagbora“ und „Nachtbora“ sollten nicht mit der Einteilung in weiße und schwarze Bora verwechselt werden. Eine feste Ruhezeit ist daraus nicht abzuleiten. [@src-bora-diurnal-study]
+
 ### Vom Jugo zur Bora
 
 „Auf Jugo folgt oft Bora“ ist eine nützliche Merkregel. Bei einer passenden Tiefdruck- und Frontenlage kann vor einer Kaltfront Jugo aus Süd bis Südost wehen; nach dem Durchzug kann kalte Luft aus Nordost einströmen und Bora einsetzen. Der Wechsel ist aber keine feste Abfolge bei jedem Jugo. Während ein Tief weiterzieht, kann an einem Teil der Adria bereits Bora wehen, während anderswo noch Jugo herrscht. [@src-arso-climate; @src-eumetrain-bora]

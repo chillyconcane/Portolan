@@ -26,3 +26,8 @@ Stand: 06.12.2026. Abgleich für den Manuskriptentwurf; keine unabhängige fachl
 - DHMZ, Split-Marjan: stärkste Boraböe 2005–2024 48,9 m/s = 176,0 km/h. https://meteo.hr/objave_najave_natjecaji.php?daj=pr11072025&el=priopcenja&param=objave&section=onn
 - DHMZ, Klima Kroatiens: Maslenica-Brücke, 21.12.1998, Böe 69 m/s = 248 km/h. https://meteo.hr/klima_e.php?param=k1&section=klima_hrvatska
 - Die Angabe über 200 km/h im Raum Split konnte anhand der geprüften Quellen nicht bestätigt werden; Werte sind Böenspitzen, keine mittleren Windgeschwindigkeiten.
+
+## Tagesverlauf
+
+- Fallstudie zur Nordadria: bei einer untersuchten Bora nachts stärkerer und tagsüber schwächerer Wind; daraus ergibt sich kein allgemeingültiger Zeitplan. https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2014JD022626
+- In den geprüften Fachquellen wurden „Tagbora“ und „Nachtbora“ nicht als eindeutig definierte eigenständige meteorologische Boraformen nachgewiesen; dies schließt regionale Verwendung nicht aus.

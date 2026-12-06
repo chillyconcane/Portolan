@@ -241,3 +241,15 @@ references:
   note: Split-Marjan, stärkste Boraböe 2005–2024 48,9 m/s, entspricht 176 km/h.
   gw:
     kind: web
+
+- id: src-bora-diurnal-study
+  type: article-journal
+  title: Impact of mesoscale meteorological processes on anomalous radar propagation conditions over the northern Adriatic area
+  URL: https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2014JD022626
+  DOI: 10.1002/2014JD022626
+  issued:
+    date-parts:
+    - - 2015
+  note: Fallstudie zu einer Bora mit stärkerem Wind in der Nacht; keine allgemeine Regel für feste Tageszeiten.
+  gw:
+    kind: web
