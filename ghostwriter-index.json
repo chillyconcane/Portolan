@@ -20,8 +20,5 @@
 ]},
 {"id":"ch-06-laender-und-formalitaeten","number":6,"title":"Länder und Formalitäten","subtitle":"","path":"chapters/06-laender-und-formalitaeten","status":"in_progress","sections_total":1,"sections_approved":0,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":1,"medizin":0,"recht":0,"kontinuitaet":0},"sections":[
 {"id":"sec-06-01-laenderbezogener-abgleich","number":"6.1","title":"Einreise, Dokumente und örtliche Regeln","path":"chapters/06-laender-und-formalitaeten/sections/01-laenderbezogener-abgleich.md","status":"writing","fact_check":"requested","approvals":{"writing":true,"section":false},"has_goal":true,"has_summary":true,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":1,"medizin":0,"recht":0,"kontinuitaet":0}}
-]},
-{"id":"ch-07-golf-von-tarent","number":7,"title":"Golf von Tarent","subtitle":"","path":"chapters/07-golf-von-tarent","status":"in_progress","sections_total":1,"sections_approved":0,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":1,"medizin":0,"recht":0,"kontinuitaet":0},"sections":[
-{"id":"sec-07-01-angrenzendes-revier","number":"7.1","title":"Angrenzendes Revier","path":"chapters/07-golf-von-tarent/sections/01-angrenzendes-revier.md","status":"writing","fact_check":"requested","approvals":{"writing":true,"section":false},"has_goal":true,"has_summary":true,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":1,"medizin":0,"recht":0,"kontinuitaet":0}}
 ]}
 ]}
