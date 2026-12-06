@@ -42,3 +42,18 @@ checks:
   report: editorial/faktencheck-kapitel-2-nachpruefung-2026-12-06.md
   note: 'Nachprüfung der Änderungen; Funkzeiten und Warnangebote vor Veröffentlichung aktualisieren.'
   notes: 1
+- id: pr-004
+  kind: analysis:fact_check
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: passed_with_notes
+  commit: 'e7327a8ea0eb097881cd531cc69bcd61bfaad8c4'
+  digests:
+    sec-02-01-bora: 'sha256:75470a2333801b5a'
+    sec-02-02-weitere-winde-und-gewitter: 'sha256:c41a3fa35a96ccc5'
+    sec-02-03-maestral: 'sha256:9d690630c402956f'
+    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+  report: editorial/faktencheck-kapitel-2-strukturnachpruefung-2026-12-06.md
+  note: 'Nachprüfung der Strukturänderungen; Funkzeiten und Warnangebote vor Veröffentlichung aktualisieren.'
+  notes: 1
