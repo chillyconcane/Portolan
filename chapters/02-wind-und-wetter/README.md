@@ -23,4 +23,4 @@ Grundlagen nachvollziehbar darstellen und den Quellenstand kennzeichnen.
 
 ## Kapitelzusammenführung
 
-In Arbeit; inhaltlicher Abgleich und Prüfung noch nicht abgeschlossen.
+Die Inhalte wurden zusammengeführt und fachlich geprüft. Struktur-, Sprach- und Schlusslektorat wurden durchgeführt; ihre genauen Einzelergebnisse und geprüften Textfassungen sind nicht dokumentiert. Offen ist die Präzisierung des Quellenverweises zur Maslenica-Messung.
