@@ -2,10 +2,10 @@
 id: sec-02-04-gewitter
 number: '2.4'
 title: 'Gewitter'
-status: planned
+status: writing
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -21,7 +21,7 @@ Arbeitsfassung; Quellenabgleich und Vollständigkeitsprüfung laufen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe research/zusammenfuehrung.md.
+Siehe research/zusammenfuehrung.md und research/sec-02-04-gewitter/run-001.md.
 
 ## Manuskript
 
