@@ -18,3 +18,5 @@ Stand: 06.12.2026. Abgleich für den Manuskriptentwurf; keine unabhängige fachl
 ## Nachprüfung: verfügbare NGA-Ausgabe
 
 Die bisherige Angabe einer direkten Auswertung der Ausgabe 2026 ist ein historischer Recherchevermerk; sie konnte im aktuellen Lauf wegen des nicht abrufbaren Links nicht bestätigt werden. Am 06.12.2026 direkt geprüft wurde die Drive-Kopie der 16. Auflage 2020, laut Vorwort berichtigt bis 06.04.2024 (NtM 14/2024), Kennung `src-nga-pub132-2020-stand2024`. Abschnitt 10.1, gedruckte S. 163 / PDF-S. 161 bestätigt Scirocco in Inselkanälen und Nebel. Der Autor hat die Verwendung dieser nachprüfbaren Ausgabe beauftragt. Die Quellenverweise im abgeschlossenen Manuskript sind noch nicht umgestellt; dazu ist das ausdrückliche Wiederöffnen erforderlich. Keine pauschale Bestätigung aller bisherigen 2026-Belege.
+
+Nach Ausführungsauftrag des Autors: Abschnitt wieder geöffnet und beide NGA-132-Verweise in 1.2 auf die verfügbare Ausgabe umgestellt. Abschnitt 9.1 auf S. 147 bestätigt kräftige südliche Winde/raue See, Abschnitt 10.1 auf S. 163 Scirocco in Inselkanälen und Nebel. Die frühere Ausstehend-Meldung oben ist damit erledigt.

@@ -13,13 +13,13 @@ Die wichtigsten Wind- und Wetterlagen der Adria und ihre Auswirkungen auf Wind, 
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 1.1 | Bora an beiden Küsten | `approved` |
-| 1.2 | Scirocco (Jugo) | `approved` |
+| 1.2 | Scirocco (Jugo) | `revision` |
 | 1.3 | Maestral | `approved` |
 | 1.4 | Gewitter | `approved` |
 
 ## Kapitelstatus
 
-`approved`
+`in_progress`
 
 ## Kapitelzusammenführung
 

@@ -167,3 +167,35 @@ entries:
   by: chillyconcane
   commit: 255cfa0234cbb4202924120c18bd196134e2a615
   note: 'Kapitelabschluss auf ausdrücklichen Auftrag.'
+- kind: section
+  id: sec-02-02-weitere-winde-und-gewitter
+  action: revoked
+  at: '2026-12-06T21:12:23.184086+00:00'
+  by: chillyconcane
+  commit: 4000c8ec298326382133e9138fba2066283a735c
+  note: 'Ausdrücklicher Chat-Auftrag: Abschnitt öffnen und Quellenkorrektur durchführen.
+    Eigentümeridentität über persönliche GitHub-Verbindung bestätigt.'
+- kind: writing
+  id: sec-02-02-weitere-winde-und-gewitter
+  action: revoked
+  at: '2026-12-06T21:12:23.184086+00:00'
+  by: chillyconcane
+  commit: 4000c8ec298326382133e9138fba2066283a735c
+  note: 'Ausdrücklicher Chat-Auftrag: Abschnitt öffnen und Quellenkorrektur durchführen.
+    Eigentümeridentität über persönliche GitHub-Verbindung bestätigt.'
+- kind: chapter
+  id: ch-02-wind-und-wetter
+  action: revoked
+  at: '2026-12-06T21:12:23.184086+00:00'
+  by: chillyconcane
+  commit: 4000c8ec298326382133e9138fba2066283a735c
+  note: 'Ausdrücklicher Chat-Auftrag: Abschnitt öffnen und Quellenkorrektur durchführen.
+    Eigentümeridentität über persönliche GitHub-Verbindung bestätigt.'
+- kind: writing
+  id: sec-02-02-weitere-winde-und-gewitter
+  action: granted
+  at: '2026-12-06T21:12:23.184086+00:00'
+  by: chillyconcane
+  commit: 4000c8ec298326382133e9138fba2066283a735c
+  note: 'Ausdrücklicher Chat-Auftrag: Abschnitt öffnen und Quellenkorrektur durchführen.
+    Eigentümeridentität über persönliche GitHub-Verbindung bestätigt.'

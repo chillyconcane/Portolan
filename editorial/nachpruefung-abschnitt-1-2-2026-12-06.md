@@ -60,3 +60,10 @@ Keine Speicherung oder Änderung von Prüfkennzeichnungen im Repository.
 ## Speicherstand
 
 Bericht und Quellenhinweise werden auf Auftrag des Autors im Änderungspaket gespeichert. Die ursprüngliche Tabelle dokumentiert den ersten Prüfstand; der NGA-Nachtrag präzisiert das Ergebnis. Die Umstellung der Quellenverweise im abgeschlossenen Manuskript ist vorbereitet, bleibt aber bis zum ausdrücklichen Wiederöffnen ausstehend. Die Ausgabe 2026 wird nicht als erneut geprüft behandelt. Die Faktenprüfung wird wegen der noch ausstehenden editionsgenauen Zuordnung und nicht vollständig neu eingesehenen NGA-Belege als unvollständig protokolliert. Die nautische Prüfung gilt mit dem genannten Quellenhinweis. Keine Änderung der Freigaben.
+
+
+## Abschluss der Quellenkorrektur auf Autorenauftrag
+
+Der Autor hat ausdrücklich „abschnitt öffnen, änderungen druchfürhen“ beauftragt. Die persönliche GitHub-Verbindung bestätigte chillyconcane (ID 351102904); Repository-Eigentümer identisch. Abschnitts- und Kapitelabschluss wurden zurückgenommen und Schreiben für die Quellenkorrektur erlaubt. Beide NGA-132-Verweise in 1.2 verwenden nun `src-nga-pub132-2020-stand2024`: S. 147, Abschn. 9.1 sowie S. 163, Abschn. 10.1, am Original aus Drive geprüft. Die Formulierungen des Manuskripts bleiben unverändert.
+
+Vollständigen Abschnitt nach der Quellenkorrektur erneut gelesen: Struktur, Sprache und Schlusskorrektur bestanden. Quellenverweise konsistent; nautische Prüfung bestanden. Faktenprüfung bestanden mit Hinweisen: Die NGA-132-Beleglücke ist geschlossen; keine vollständige Neulektüre der zusätzlich zitierten NGA-Bände 131/140 erfolgt. F1 erledigt, keine offenen Befunde dieses Berichts. Frühere Tabellen/Notizen dokumentieren die Zwischenstände. Abschnitt bleibt zur erneuten ausdrücklichen Abschlussbestätigung offen, Kapitel ebenfalls in Arbeit. Keine automatische neue Freigabe und keine Übernahme.

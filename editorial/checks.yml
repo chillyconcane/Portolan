@@ -446,3 +446,63 @@ checks:
     sec-02-02-weitere-winde-und-gewitter: sha256:d741295fa65cbe26
   report: editorial/nachpruefung-abschnitt-1-2-2026-12-06.md
   notes: 1
+- id: pr-034
+  kind: structure
+  scope:
+  - sec-02-02-weitere-winde-und-gewitter
+  date: '2026-12-06'
+  result: passed
+  time: '21:12'
+  commit: 4000c8ec298326382133e9138fba2066283a735c
+  digests:
+    sec-02-02-weitere-winde-und-gewitter: sha256:a6de7092c45e0820
+  report: editorial/nachpruefung-abschnitt-1-2-2026-12-06.md
+  notes: 0
+- id: pr-035
+  kind: language
+  scope:
+  - sec-02-02-weitere-winde-und-gewitter
+  date: '2026-12-06'
+  result: passed
+  time: '21:12'
+  commit: 4000c8ec298326382133e9138fba2066283a735c
+  digests:
+    sec-02-02-weitere-winde-und-gewitter: sha256:a6de7092c45e0820
+  report: editorial/nachpruefung-abschnitt-1-2-2026-12-06.md
+  notes: 0
+- id: pr-036
+  kind: proofreading
+  scope:
+  - sec-02-02-weitere-winde-und-gewitter
+  date: '2026-12-06'
+  result: passed
+  time: '21:12'
+  commit: 4000c8ec298326382133e9138fba2066283a735c
+  digests:
+    sec-02-02-weitere-winde-und-gewitter: sha256:a6de7092c45e0820
+  report: editorial/nachpruefung-abschnitt-1-2-2026-12-06.md
+  notes: 0
+- id: pr-037
+  kind: analysis:fact_check
+  scope:
+  - sec-02-02-weitere-winde-und-gewitter
+  date: '2026-12-06'
+  result: passed_with_notes
+  time: '21:12'
+  commit: 4000c8ec298326382133e9138fba2066283a735c
+  digests:
+    sec-02-02-weitere-winde-und-gewitter: sha256:a6de7092c45e0820
+  report: editorial/nachpruefung-abschnitt-1-2-2026-12-06.md
+  notes: 0
+- id: pr-038
+  kind: analysis:nautical
+  scope:
+  - sec-02-02-weitere-winde-und-gewitter
+  date: '2026-12-06'
+  result: passed
+  time: '21:12'
+  commit: 4000c8ec298326382133e9138fba2066283a735c
+  digests:
+    sec-02-02-weitere-winde-und-gewitter: sha256:a6de7092c45e0820
+  report: editorial/nachpruefung-abschnitt-1-2-2026-12-06.md
+  notes: 0

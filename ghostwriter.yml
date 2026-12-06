@@ -58,7 +58,7 @@ ai_providers:
 workflow:
   current_phase: "writing"
   current_chapter_id: ch-02-wind-und-wetter
-  current_section_id: sec-02-04-gewitter
+  current_section_id: sec-02-02-weitere-winde-und-gewitter
   require_section_writing_approval: true
   require_section_approval: true
   require_chapter_approval: true
@@ -110,7 +110,7 @@ structure:
   - id: ch-02-wind-und-wetter
     title: "Wind und Wetter"
     path: chapters/02-wind-und-wetter
-    status: approved
+    status: in_progress
     sections:
     - id: sec-02-01-bora
       title: "Bora an beiden Küsten"
