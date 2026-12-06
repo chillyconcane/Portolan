@@ -1,4 +1,5 @@
-# Prüfprotokoll: durchgeführte Prüfungen; kein Abschnittsabschluss.
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
 checks:
 - id: pr-001
   kind: analysis:fact_check
@@ -6,14 +7,14 @@ checks:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: passed_with_notes
-  commit: '3807d7ace90efb2b3a4551fcb8a05c67d58669da'
+  commit: 3807d7ace90efb2b3a4551fcb8a05c67d58669da
   digests:
-    sec-02-01-bora: 'sha256:125066e3b53b6d70'
-    sec-02-02-weitere-winde-und-gewitter: 'sha256:57e25456ae8435e4'
-    sec-02-03-maestral: 'sha256:87ee6bca807fa68d'
-    sec-02-04-gewitter: 'sha256:39dcc3da4ec749f5'
+    sec-02-01-bora: sha256:125066e3b53b6d70
+    sec-02-02-weitere-winde-und-gewitter: sha256:57e25456ae8435e4
+    sec-02-03-maestral: sha256:87ee6bca807fa68d
+    sec-02-04-gewitter: sha256:39dcc3da4ec749f5
   report: chapters/02-wind-und-wetter/research/fachabgleich-2026-12-06.md
-  note: 'Fachlicher Abgleich und nautische Beurteilung gemeinsam mit dem Autor; Funkzeiten und Warnangebote vor Veröffentlichung aktualisieren.'
+  note: Fachlicher Abgleich und nautische Beurteilung gemeinsam mit dem Autor; Funkzeiten und Warnangebote vor Veröffentlichung aktualisieren.
   notes: 1
 - id: pr-002
   kind: analysis:fact_check
@@ -21,11 +22,11 @@ checks:
   - sec-02-01-bora
   date: '2026-12-06'
   result: passed_with_notes
-  commit: '3ac4526f473a582563ce13c782433741e2ca3afe'
+  commit: 3ac4526f473a582563ce13c782433741e2ca3afe
   digests:
-    sec-02-01-bora: 'sha256:bd37b7d1a9201829'
+    sec-02-01-bora: sha256:bd37b7d1a9201829
   report: chapters/02-wind-und-wetter/research/fachabgleich-2026-12-06.md
-  note: 'Hinweis ohne Gewähr ergänzt; Funkzeiten und Kanäle vor Veröffentlichung erneut prüfen.'
+  note: Hinweis ohne Gewähr ergänzt; Funkzeiten und Kanäle vor Veröffentlichung erneut prüfen.
   notes: 1
 - id: pr-003
   kind: analysis:fact_check
@@ -33,14 +34,14 @@ checks:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: passed_with_notes
-  commit: 'e8f47c85b355c074b94d34a88eedd05eae851437'
+  commit: e8f47c85b355c074b94d34a88eedd05eae851437
   digests:
-    sec-02-01-bora: 'sha256:d1bb5d3d900b2cd6'
-    sec-02-02-weitere-winde-und-gewitter: 'sha256:c41a3fa35a96ccc5'
-    sec-02-03-maestral: 'sha256:1c872a80370ca9ee'
-    sec-02-04-gewitter: 'sha256:9e404f3b106c604b'
+    sec-02-01-bora: sha256:d1bb5d3d900b2cd6
+    sec-02-02-weitere-winde-und-gewitter: sha256:c41a3fa35a96ccc5
+    sec-02-03-maestral: sha256:1c872a80370ca9ee
+    sec-02-04-gewitter: sha256:9e404f3b106c604b
   report: editorial/faktencheck-kapitel-2-nachpruefung-2026-12-06.md
-  note: 'Nachprüfung der Änderungen; Funkzeiten und Warnangebote vor Veröffentlichung aktualisieren.'
+  note: Nachprüfung der Änderungen; Funkzeiten und Warnangebote vor Veröffentlichung aktualisieren.
   notes: 1
 - id: pr-004
   kind: analysis:fact_check
@@ -48,14 +49,14 @@ checks:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: passed_with_notes
-  commit: 'e7327a8ea0eb097881cd531cc69bcd61bfaad8c4'
+  commit: e7327a8ea0eb097881cd531cc69bcd61bfaad8c4
   digests:
-    sec-02-01-bora: 'sha256:75470a2333801b5a'
-    sec-02-02-weitere-winde-und-gewitter: 'sha256:c41a3fa35a96ccc5'
-    sec-02-03-maestral: 'sha256:9d690630c402956f'
-    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+    sec-02-01-bora: sha256:75470a2333801b5a
+    sec-02-02-weitere-winde-und-gewitter: sha256:c41a3fa35a96ccc5
+    sec-02-03-maestral: sha256:9d690630c402956f
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/faktencheck-kapitel-2-strukturnachpruefung-2026-12-06.md
-  note: 'Nachprüfung der Strukturänderungen; Funkzeiten und Warnangebote vor Veröffentlichung aktualisieren.'
+  note: Nachprüfung der Strukturänderungen; Funkzeiten und Warnangebote vor Veröffentlichung aktualisieren.
   notes: 1
 - id: pr-005
   kind: analysis:fact_check
@@ -63,12 +64,12 @@ checks:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: passed_with_notes
-  commit: '81a317a97b2a4c6b0365b5a13007bd42e910d5f4'
+  commit: 81a317a97b2a4c6b0365b5a13007bd42e910d5f4
   digests:
-    sec-02-01-bora: 'sha256:329cf071842b4a84'
-    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
-    sec-02-03-maestral: 'sha256:fa4039f294294e78'
-    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+    sec-02-01-bora: sha256:329cf071842b4a84
+    sec-02-02-weitere-winde-und-gewitter: sha256:225281ba80de41e8
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
   note: 'Abschließender Faktencheck durch denselben Assistenten; nautische Beurteilung gemeinsam mit dem Autor. Offen: Quellenverweis zur Maslenica-Messung auf DHMZ-Extremwertseite präzisieren: https://meteo.hr/klima.php?param=met_ext&section=klima_podaci. Pub. 140 nur in indexierter Textfassung eingesehen; Funkzeiten bleiben veränderlich.'
   notes: 1
 - id: pr-006
@@ -77,30 +78,30 @@ checks:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: unknown
-  note: 'Strukturlektorat im Gespräch am 06.12.2026 durchgeführt; festgestellte Hinweise wurden anschließend bearbeitet. Das genaue Einzelergebnis, ein Prüfbericht und die geprüfte Textfassung sind nicht dokumentiert. Nachgetragen ohne Fingerabdruck; Aktualität unbekannt.'
+  note: Strukturlektorat im Gespräch am 06.12.2026 durchgeführt; festgestellte Hinweise wurden anschließend bearbeitet. Das genaue Einzelergebnis, ein Prüfbericht und die geprüfte Textfassung sind nicht dokumentiert. Nachgetragen ohne Fingerabdruck; Aktualität unbekannt.
 - id: pr-007
   kind: language
   scope:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: unknown
-  note: 'Sprachlektorat im Gespräch am 06.12.2026 durchgeführt; festgestellte Hinweise wurden anschließend bearbeitet. Das genaue Einzelergebnis, ein Prüfbericht und die geprüfte Textfassung sind nicht dokumentiert. Nachgetragen ohne Fingerabdruck; Aktualität unbekannt.'
+  note: Sprachlektorat im Gespräch am 06.12.2026 durchgeführt; festgestellte Hinweise wurden anschließend bearbeitet. Das genaue Einzelergebnis, ein Prüfbericht und die geprüfte Textfassung sind nicht dokumentiert. Nachgetragen ohne Fingerabdruck; Aktualität unbekannt.
 - id: pr-008
   kind: proofreading
   scope:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: unknown
-  note: 'Schlusslektorat im Gespräch am 06.12.2026 durchgeführt; festgestellte Hinweise wurden anschließend bearbeitet. Das genaue Einzelergebnis, ein Prüfbericht und die geprüfte Textfassung sind nicht dokumentiert. Nachgetragen ohne Fingerabdruck; Aktualität unbekannt.'
+  note: Schlusslektorat im Gespräch am 06.12.2026 durchgeführt; festgestellte Hinweise wurden anschließend bearbeitet. Das genaue Einzelergebnis, ein Prüfbericht und die geprüfte Textfassung sind nicht dokumentiert. Nachgetragen ohne Fingerabdruck; Aktualität unbekannt.
 - id: pr-009
   kind: analysis:fact_check
   scope:
   - sec-02-01-bora
   date: '2026-12-06'
   result: passed
-  commit: '67b33cd98db007a518ed10669120c1e1f371c3bf'
+  commit: 67b33cd98db007a518ed10669120c1e1f371c3bf
   digests:
-    sec-02-01-bora: 'sha256:59bc85a4515f34de'
+    sec-02-01-bora: sha256:59bc85a4515f34de
   note: 'Gezielte Nachprüfung der Quellenkorrektur: DHMZ-Extremwertseite belegt 248 km/h an der Maslenica-Brücke am 21. Dezember 1998. Der offene Quellenhinweis aus pr-005 ist damit erledigt. Funkzeiten bleiben veränderlich.'
   notes: 0
 - id: pr-010
@@ -109,14 +110,14 @@ checks:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: passed_with_notes
-  commit: 'beeaaa157823ba49001b61727871b9147cbae59e'
+  commit: beeaaa157823ba49001b61727871b9147cbae59e
   digests:
-    sec-02-01-bora: 'sha256:59bc85a4515f34de'
-    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
-    sec-02-03-maestral: 'sha256:fa4039f294294e78'
-    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+    sec-02-01-bora: sha256:59bc85a4515f34de
+    sec-02-02-weitere-winde-und-gewitter: sha256:225281ba80de41e8
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: 'Erneute Prüfung durch denselben Assistenten; Umfang und Grenzen siehe Bericht.'
+  note: Erneute Prüfung durch denselben Assistenten; Umfang und Grenzen siehe Bericht.
   notes: 2
 - id: pr-011
   kind: analysis:nautical
@@ -124,14 +125,14 @@ checks:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: passed_with_notes
-  commit: 'beeaaa157823ba49001b61727871b9147cbae59e'
+  commit: beeaaa157823ba49001b61727871b9147cbae59e
   digests:
-    sec-02-01-bora: 'sha256:59bc85a4515f34de'
-    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
-    sec-02-03-maestral: 'sha256:fa4039f294294e78'
-    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+    sec-02-01-bora: sha256:59bc85a4515f34de
+    sec-02-02-weitere-winde-und-gewitter: sha256:225281ba80de41e8
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: 'Erneute Prüfung durch denselben Assistenten; Umfang und Grenzen siehe Bericht.'
+  note: Erneute Prüfung durch denselben Assistenten; Umfang und Grenzen siehe Bericht.
   notes: 2
 - id: pr-012
   kind: structure
@@ -139,14 +140,14 @@ checks:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: passed
-  commit: 'beeaaa157823ba49001b61727871b9147cbae59e'
+  commit: beeaaa157823ba49001b61727871b9147cbae59e
   digests:
-    sec-02-01-bora: 'sha256:59bc85a4515f34de'
-    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
-    sec-02-03-maestral: 'sha256:fa4039f294294e78'
-    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+    sec-02-01-bora: sha256:59bc85a4515f34de
+    sec-02-02-weitere-winde-und-gewitter: sha256:225281ba80de41e8
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: 'Erneute Prüfung durch denselben Assistenten; Umfang und Grenzen siehe Bericht.'
+  note: Erneute Prüfung durch denselben Assistenten; Umfang und Grenzen siehe Bericht.
   notes: 2
 - id: pr-013
   kind: language
@@ -154,14 +155,14 @@ checks:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: passed
-  commit: 'beeaaa157823ba49001b61727871b9147cbae59e'
+  commit: beeaaa157823ba49001b61727871b9147cbae59e
   digests:
-    sec-02-01-bora: 'sha256:59bc85a4515f34de'
-    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
-    sec-02-03-maestral: 'sha256:fa4039f294294e78'
-    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+    sec-02-01-bora: sha256:59bc85a4515f34de
+    sec-02-02-weitere-winde-und-gewitter: sha256:225281ba80de41e8
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: 'Erneute Prüfung durch denselben Assistenten; Umfang und Grenzen siehe Bericht.'
+  note: Erneute Prüfung durch denselben Assistenten; Umfang und Grenzen siehe Bericht.
   notes: 2
 - id: pr-014
   kind: proofreading
@@ -169,14 +170,14 @@ checks:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: passed
-  commit: 'beeaaa157823ba49001b61727871b9147cbae59e'
+  commit: beeaaa157823ba49001b61727871b9147cbae59e
   digests:
-    sec-02-01-bora: 'sha256:59bc85a4515f34de'
-    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
-    sec-02-03-maestral: 'sha256:fa4039f294294e78'
-    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+    sec-02-01-bora: sha256:59bc85a4515f34de
+    sec-02-02-weitere-winde-und-gewitter: sha256:225281ba80de41e8
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: 'Erneute Prüfung durch denselben Assistenten; Umfang und Grenzen siehe Bericht.'
+  note: Erneute Prüfung durch denselben Assistenten; Umfang und Grenzen siehe Bericht.
   notes: 2
 - id: pr-015
   kind: quality_correction
@@ -184,14 +185,14 @@ checks:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: passed_with_notes
-  commit: 'beeaaa157823ba49001b61727871b9147cbae59e'
+  commit: beeaaa157823ba49001b61727871b9147cbae59e
   digests:
-    sec-02-01-bora: 'sha256:59bc85a4515f34de'
-    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
-    sec-02-03-maestral: 'sha256:fa4039f294294e78'
-    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+    sec-02-01-bora: sha256:59bc85a4515f34de
+    sec-02-02-weitere-winde-und-gewitter: sha256:225281ba80de41e8
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: 'Kapitelinterne Qualität und Konsistenz; Umfang und Grenzen siehe Bericht.'
+  note: Kapitelinterne Qualität und Konsistenz; Umfang und Grenzen siehe Bericht.
   notes: 2
 - id: pr-016
   kind: analysis:fact_check
@@ -199,14 +200,14 @@ checks:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: passed_with_notes
-  commit: 'beeaaa157823ba49001b61727871b9147cbae59e'
+  commit: beeaaa157823ba49001b61727871b9147cbae59e
   digests:
-    sec-02-01-bora: 'sha256:59bc85a4515f34de'
-    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
-    sec-02-03-maestral: 'sha256:fa4039f294294e78'
-    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+    sec-02-01-bora: sha256:59bc85a4515f34de
+    sec-02-02-weitere-winde-und-gewitter: sha256:225281ba80de41e8
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: 'Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine neue Prüfung.'
+  note: Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine neue Prüfung.
   notes: 1
 - id: pr-017
   kind: analysis:nautical
@@ -214,14 +215,14 @@ checks:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: passed_with_notes
-  commit: 'beeaaa157823ba49001b61727871b9147cbae59e'
+  commit: beeaaa157823ba49001b61727871b9147cbae59e
   digests:
-    sec-02-01-bora: 'sha256:59bc85a4515f34de'
-    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
-    sec-02-03-maestral: 'sha256:fa4039f294294e78'
-    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+    sec-02-01-bora: sha256:59bc85a4515f34de
+    sec-02-02-weitere-winde-und-gewitter: sha256:225281ba80de41e8
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: 'Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine neue Prüfung.'
+  note: Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine neue Prüfung.
   notes: 1
 - id: pr-018
   kind: structure
@@ -229,14 +230,14 @@ checks:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: passed
-  commit: 'beeaaa157823ba49001b61727871b9147cbae59e'
+  commit: beeaaa157823ba49001b61727871b9147cbae59e
   digests:
-    sec-02-01-bora: 'sha256:59bc85a4515f34de'
-    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
-    sec-02-03-maestral: 'sha256:fa4039f294294e78'
-    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+    sec-02-01-bora: sha256:59bc85a4515f34de
+    sec-02-02-weitere-winde-und-gewitter: sha256:225281ba80de41e8
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: 'Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine neue Prüfung.'
+  note: Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine neue Prüfung.
   notes: 1
 - id: pr-019
   kind: language
@@ -244,14 +245,14 @@ checks:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: passed
-  commit: 'beeaaa157823ba49001b61727871b9147cbae59e'
+  commit: beeaaa157823ba49001b61727871b9147cbae59e
   digests:
-    sec-02-01-bora: 'sha256:59bc85a4515f34de'
-    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
-    sec-02-03-maestral: 'sha256:fa4039f294294e78'
-    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+    sec-02-01-bora: sha256:59bc85a4515f34de
+    sec-02-02-weitere-winde-und-gewitter: sha256:225281ba80de41e8
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: 'Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine neue Prüfung.'
+  note: Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine neue Prüfung.
   notes: 1
 - id: pr-020
   kind: proofreading
@@ -259,14 +260,14 @@ checks:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: passed
-  commit: 'beeaaa157823ba49001b61727871b9147cbae59e'
+  commit: beeaaa157823ba49001b61727871b9147cbae59e
   digests:
-    sec-02-01-bora: 'sha256:59bc85a4515f34de'
-    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
-    sec-02-03-maestral: 'sha256:fa4039f294294e78'
-    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+    sec-02-01-bora: sha256:59bc85a4515f34de
+    sec-02-02-weitere-winde-und-gewitter: sha256:225281ba80de41e8
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: 'Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine neue Prüfung.'
+  note: Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine neue Prüfung.
   notes: 1
 - id: pr-021
   kind: quality_correction
@@ -274,14 +275,14 @@ checks:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: passed_with_notes
-  commit: 'beeaaa157823ba49001b61727871b9147cbae59e'
+  commit: beeaaa157823ba49001b61727871b9147cbae59e
   digests:
-    sec-02-01-bora: 'sha256:59bc85a4515f34de'
-    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
-    sec-02-03-maestral: 'sha256:fa4039f294294e78'
-    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+    sec-02-01-bora: sha256:59bc85a4515f34de
+    sec-02-02-weitere-winde-und-gewitter: sha256:225281ba80de41e8
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: 'Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine neue Prüfung.'
+  note: Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine neue Prüfung.
   notes: 1
 - id: pr-022
   kind: analysis:fact_check
@@ -289,14 +290,14 @@ checks:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: passed_with_notes
-  commit: 'beeaaa157823ba49001b61727871b9147cbae59e'
+  commit: beeaaa157823ba49001b61727871b9147cbae59e
   digests:
-    sec-02-01-bora: 'sha256:59bc85a4515f34de'
-    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
-    sec-02-03-maestral: 'sha256:fa4039f294294e78'
-    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+    sec-02-01-bora: sha256:59bc85a4515f34de
+    sec-02-02-weitere-winde-und-gewitter: sha256:225281ba80de41e8
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: 'Hinweiszahl nach Quellenkorrektur aktualisiert; ursprüngliches Prüfergebnis und Prüfstand beibehalten, keine vollständige Wiederholungsprüfung.'
+  note: Hinweiszahl nach Quellenkorrektur aktualisiert; ursprüngliches Prüfergebnis und Prüfstand beibehalten, keine vollständige Wiederholungsprüfung.
   notes: 0
 - id: pr-023
   kind: analysis:nautical
@@ -304,14 +305,14 @@ checks:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: passed_with_notes
-  commit: 'beeaaa157823ba49001b61727871b9147cbae59e'
+  commit: beeaaa157823ba49001b61727871b9147cbae59e
   digests:
-    sec-02-01-bora: 'sha256:59bc85a4515f34de'
-    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
-    sec-02-03-maestral: 'sha256:fa4039f294294e78'
-    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+    sec-02-01-bora: sha256:59bc85a4515f34de
+    sec-02-02-weitere-winde-und-gewitter: sha256:225281ba80de41e8
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: 'Hinweiszahl nach Quellenkorrektur aktualisiert; ursprüngliches Prüfergebnis und Prüfstand beibehalten, keine vollständige Wiederholungsprüfung.'
+  note: Hinweiszahl nach Quellenkorrektur aktualisiert; ursprüngliches Prüfergebnis und Prüfstand beibehalten, keine vollständige Wiederholungsprüfung.
   notes: 0
 - id: pr-024
   kind: structure
@@ -319,14 +320,14 @@ checks:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: passed
-  commit: 'beeaaa157823ba49001b61727871b9147cbae59e'
+  commit: beeaaa157823ba49001b61727871b9147cbae59e
   digests:
-    sec-02-01-bora: 'sha256:59bc85a4515f34de'
-    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
-    sec-02-03-maestral: 'sha256:fa4039f294294e78'
-    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+    sec-02-01-bora: sha256:59bc85a4515f34de
+    sec-02-02-weitere-winde-und-gewitter: sha256:225281ba80de41e8
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: 'Hinweiszahl nach Quellenkorrektur aktualisiert; ursprüngliches Prüfergebnis und Prüfstand beibehalten, keine vollständige Wiederholungsprüfung.'
+  note: Hinweiszahl nach Quellenkorrektur aktualisiert; ursprüngliches Prüfergebnis und Prüfstand beibehalten, keine vollständige Wiederholungsprüfung.
   notes: 0
 - id: pr-025
   kind: language
@@ -334,14 +335,14 @@ checks:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: passed
-  commit: 'beeaaa157823ba49001b61727871b9147cbae59e'
+  commit: beeaaa157823ba49001b61727871b9147cbae59e
   digests:
-    sec-02-01-bora: 'sha256:59bc85a4515f34de'
-    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
-    sec-02-03-maestral: 'sha256:fa4039f294294e78'
-    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+    sec-02-01-bora: sha256:59bc85a4515f34de
+    sec-02-02-weitere-winde-und-gewitter: sha256:225281ba80de41e8
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: 'Hinweiszahl nach Quellenkorrektur aktualisiert; ursprüngliches Prüfergebnis und Prüfstand beibehalten, keine vollständige Wiederholungsprüfung.'
+  note: Hinweiszahl nach Quellenkorrektur aktualisiert; ursprüngliches Prüfergebnis und Prüfstand beibehalten, keine vollständige Wiederholungsprüfung.
   notes: 0
 - id: pr-026
   kind: proofreading
@@ -349,14 +350,14 @@ checks:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: passed
-  commit: 'beeaaa157823ba49001b61727871b9147cbae59e'
+  commit: beeaaa157823ba49001b61727871b9147cbae59e
   digests:
-    sec-02-01-bora: 'sha256:59bc85a4515f34de'
-    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
-    sec-02-03-maestral: 'sha256:fa4039f294294e78'
-    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+    sec-02-01-bora: sha256:59bc85a4515f34de
+    sec-02-02-weitere-winde-und-gewitter: sha256:225281ba80de41e8
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: 'Hinweiszahl nach Quellenkorrektur aktualisiert; ursprüngliches Prüfergebnis und Prüfstand beibehalten, keine vollständige Wiederholungsprüfung.'
+  note: Hinweiszahl nach Quellenkorrektur aktualisiert; ursprüngliches Prüfergebnis und Prüfstand beibehalten, keine vollständige Wiederholungsprüfung.
   notes: 0
 - id: pr-027
   kind: quality_correction
@@ -364,14 +365,14 @@ checks:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: passed_with_notes
-  commit: 'beeaaa157823ba49001b61727871b9147cbae59e'
+  commit: beeaaa157823ba49001b61727871b9147cbae59e
   digests:
-    sec-02-01-bora: 'sha256:59bc85a4515f34de'
-    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
-    sec-02-03-maestral: 'sha256:fa4039f294294e78'
-    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+    sec-02-01-bora: sha256:59bc85a4515f34de
+    sec-02-02-weitere-winde-und-gewitter: sha256:225281ba80de41e8
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: 'Hinweiszahl nach Quellenkorrektur aktualisiert; ursprüngliches Prüfergebnis und Prüfstand beibehalten, keine vollständige Wiederholungsprüfung.'
+  note: Hinweiszahl nach Quellenkorrektur aktualisiert; ursprüngliches Prüfergebnis und Prüfstand beibehalten, keine vollständige Wiederholungsprüfung.
   notes: 0
 - id: pr-028
   kind: quality_correction
@@ -379,9 +380,69 @@ checks:
   - sec-02-02-weitere-winde-und-gewitter
   date: '2026-12-06'
   result: passed
-  commit: '0c22a4d51a099b5a3e33c50ff57010a9a2178103'
+  commit: 0c22a4d51a099b5a3e33c50ff57010a9a2178103
   digests:
-    sec-02-02-weitere-winde-und-gewitter: 'sha256:d741295fa65cbe26'
+    sec-02-02-weitere-winde-und-gewitter: sha256:d741295fa65cbe26
   report: editorial/nachpruefung-struktur-und-verweise-2026-12-06.md
-  note: 'Gezielte Prüfung der Querverweise nach Umnummerierung; keine vollständige Wiederholungsprüfung.'
+  note: Gezielte Prüfung der Querverweise nach Umnummerierung; keine vollständige Wiederholungsprüfung.
   notes: 0
+- id: pr-029
+  kind: structure
+  scope:
+  - sec-02-02-weitere-winde-und-gewitter
+  date: '2026-12-06'
+  result: passed
+  time: '21:09'
+  commit: 865f107dfabfae8e228223b12deb433cc4d479dd
+  digests:
+    sec-02-02-weitere-winde-und-gewitter: sha256:d741295fa65cbe26
+  report: editorial/nachpruefung-abschnitt-1-2-2026-12-06.md
+  notes: 1
+- id: pr-030
+  kind: language
+  scope:
+  - sec-02-02-weitere-winde-und-gewitter
+  date: '2026-12-06'
+  result: passed
+  time: '21:09'
+  commit: 865f107dfabfae8e228223b12deb433cc4d479dd
+  digests:
+    sec-02-02-weitere-winde-und-gewitter: sha256:d741295fa65cbe26
+  report: editorial/nachpruefung-abschnitt-1-2-2026-12-06.md
+  notes: 1
+- id: pr-031
+  kind: proofreading
+  scope:
+  - sec-02-02-weitere-winde-und-gewitter
+  date: '2026-12-06'
+  result: passed
+  time: '21:09'
+  commit: 865f107dfabfae8e228223b12deb433cc4d479dd
+  digests:
+    sec-02-02-weitere-winde-und-gewitter: sha256:d741295fa65cbe26
+  report: editorial/nachpruefung-abschnitt-1-2-2026-12-06.md
+  notes: 1
+- id: pr-032
+  kind: analysis:fact_check
+  scope:
+  - sec-02-02-weitere-winde-und-gewitter
+  date: '2026-12-06'
+  result: incomplete
+  time: '21:09'
+  commit: 865f107dfabfae8e228223b12deb433cc4d479dd
+  digests:
+    sec-02-02-weitere-winde-und-gewitter: sha256:d741295fa65cbe26
+  report: editorial/nachpruefung-abschnitt-1-2-2026-12-06.md
+  notes: 1
+- id: pr-033
+  kind: analysis:nautical
+  scope:
+  - sec-02-02-weitere-winde-und-gewitter
+  date: '2026-12-06'
+  result: passed_with_notes
+  time: '21:09'
+  commit: 865f107dfabfae8e228223b12deb433cc4d479dd
+  digests:
+    sec-02-02-weitere-winde-und-gewitter: sha256:d741295fa65cbe26
+  report: editorial/nachpruefung-abschnitt-1-2-2026-12-06.md
+  notes: 1

@@ -27,11 +27,10 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  note: "16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben. Für Abschnitt 1.2 direkt geprüft am 06.12.2026, Abschn. 10.1, gedruckte S. 163 (PDF-S. 161), Wind in Inselkanälen und Nebel. Kopie https://drive.google.com/file/d/1rI0DRl8a02LhfrcMA78Yk2v4Oz_f1vsd/view"
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
-
 - id: src-web-dhmz-marine
   type: webpage
   title: Marine forecast for small crafts
@@ -109,7 +108,7 @@ references:
     - - 2026
   publisher: National Geospatial-Intelligence Agency
   URL: https://msi.nga.mil/api/publications/download?key=16694491%2FSFH00000%2FPub132bk.pdf
-  note: 17. Auflage 2026, berichtigt bis 26. März 2026; Abschnitte 9.1, 11.1 und 11.37.
+  note: 17. Auflage 2026, berichtigt bis 26. März 2026; Abschnitte 9.1, 11.1 und 11.37. Historische Rechercheangabe; Link am 06.12.2026 nicht abrufbar, Ausgabe im aktuellen Lauf nicht verifiziert. Für Nebel in Abschnitt 1.2 wurde Ausgabe 2020 mit Stand 2024 direkt geprüft.
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
