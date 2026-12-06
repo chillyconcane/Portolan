@@ -606,3 +606,32 @@ references:
       - 6
   gw:
     kind: web
+
+- id: src-kvarner-unfall-2004-apa
+  type: webpage
+  title: 'Nach Tod von Steirerin Segelboot vor Italiens Küste gefunden'
+  author:
+  - literal: Austria Presse Agentur / Der Standard
+  issued:
+    date-parts:
+    - - 2004
+      - 9
+      - 29
+  URL: 'https://www.derstandard.at/story/1806458/nach-tod-von-steirerin-segelboot-vor-italiens-kueste-gefunden'
+  note: 'Rettung durch zwei Schiffe und Auffinden der Yacht bei Ravenna; widersprüchliche Schreibweisen des Yacht-Namens.'
+  gw:
+    kind: web
+- id: src-kvarner-unfall-2004-esys
+  type: webpage
+  title: 'Seenotfälle September 2004'
+  author:
+  - literal: Tim Schwabedissen / ESYS
+  issued:
+    date-parts:
+    - - 2004
+      - 9
+      - 28
+  URL: 'https://www.esys.org/news/sos_0409.html'
+  note: 'Ereignis am 24. September und Fund am 27. September; Berichte enthalten widersprüchliche Details.'
+  gw:
+    kind: web
