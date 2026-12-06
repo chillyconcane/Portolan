@@ -174,3 +174,10 @@ public:
   search: true
   feedback: "off"
   theme: revier
+
+sources:
+  enabled: true
+  bibliography:
+    enabled: true
+    scope: cited
+    title: "Für die Recherche verwendete Quellen"
