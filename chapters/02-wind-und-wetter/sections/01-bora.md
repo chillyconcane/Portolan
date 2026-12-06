@@ -2,11 +2,11 @@
 id: sec-02-01-bora
 number: '2.1'
 title: 'Bora an beiden Küsten'
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.1 Bora an beiden Küsten

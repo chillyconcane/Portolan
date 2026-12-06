@@ -12,14 +12,14 @@ Grundlagen nachvollziehbar darstellen und den Quellenstand kennzeichnen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Bora an beiden Küsten | `writing` |
-| 2.2 | Scirocco (Jugo) | `writing` |
-| 2.3 | Maestral | `writing` |
-| 2.4 | Gewitter | `writing` |
+| 2.1 | Bora an beiden Küsten | `approved` |
+| 2.2 | Scirocco (Jugo) | `approved` |
+| 2.3 | Maestral | `approved` |
+| 2.4 | Gewitter | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
