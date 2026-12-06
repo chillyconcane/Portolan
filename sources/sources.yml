@@ -683,3 +683,13 @@ references:
       - 6
   gw:
     kind: web
+
+- id: src-usgs-wave-shoaling
+  type: report
+  title: 'The World’s Beaches: A Global Guide to the Science of the Shoreline'
+  author:
+  - literal: United States Geological Survey
+  URL: 'https://pubs.usgs.gov/circ/1417/circ1417.pdf'
+  note: 'Abschnitt Waves at the Coast: Shoaling and breaking waves.'
+  gw:
+    kind: web
