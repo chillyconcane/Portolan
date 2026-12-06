@@ -1,15 +1,15 @@
 id: img-02-08-brijuni-lageplan
 section_id: sec-08-01-brijuni
 file: img-02-08-brijuni-lageplan.png
-caption: Brijuni und Fažanski kanal (Lageplan, Stand 2026, nicht zur Navigation)
+caption: 'Brijuni und Fažanski kanal: Inseln, Kaps, Leuchtfeuer und Fažana (Skizze, Norden oben, nicht zur Navigation)'
 alt: Lageplan der Brijuni-Inseln und des Fažanski kanal mit Rt Barbariga, Rt Mrtulin, Fažana, Vodnjan, Sveti Jerolim, Kozada und Rt Kristo
-status: draft
-ai_generated: true
+status: approved
+ai_generated: false
 source: chat
 original_file: img-02-08-brijuni-lageplan.png
-original_sha256: 5441a05151a6e9ee6571fef7b099d403c5d4752622d603d26896a398b0549b1a
-run: run-001
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1860
-height_px: 2208
+original_sha256: 17a456af8f22788881de8613e8aba840b20d37be2aa528ecd8e17e454aa59002
+run: run-002
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; Geometrie aus quellen/hafenplaene-kapitel-2/lage-brijuni.svg; im Portolan-Ortsskizzen-Stil neu gezeichnet
+width_px: 1786
+height_px: 2170
 width_pct: 100
