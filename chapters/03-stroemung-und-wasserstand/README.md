@@ -1,4 +1,4 @@
-# Kapitel 3 – Strömung und Wasserstand
+# Kapitel 2 – Strömung und Wasserstand
 
 ## Kurzbeschreibung
 
@@ -12,8 +12,8 @@ Grundlagen nachvollziehbar darstellen und den Quellenstand kennzeichnen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Küstenströme und regionale Unterschiede | `writing` |
-| 3.2 | Gezeiten, Windstau und Einfahrten | `writing` |
+| 2.1 | Küstenströme und regionale Unterschiede | `writing` |
+| 2.2 | Gezeiten, Windstau und Einfahrten | `writing` |
 
 ## Kapitelstatus
 

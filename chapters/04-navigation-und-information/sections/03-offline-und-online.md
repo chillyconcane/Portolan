@@ -9,7 +9,7 @@ approvals:
   section: false
 ---
 
-# 4.3 Offline und Online
+# 3.3 Offline und Online
 
 ## Ziel des Abschnitts
 

@@ -1,4 +1,4 @@
-# Kapitel 5 – Gefahren und Schutzgebiete
+# Kapitel 4 – Gefahren und Schutzgebiete
 
 ## Kurzbeschreibung
 
@@ -12,8 +12,8 @@ Grundlagen nachvollziehbar darstellen und den Quellenstand kennzeichnen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Gefahren und aktuelle Warnungen | `writing` |
-| 5.2 | Schutzgebiete/Verkehrstrennungsgebiete | `planned` |
+| 4.1 | Gefahren und aktuelle Warnungen | `writing` |
+| 4.2 | Schutzgebiete/Verkehrstrennungsgebiete | `planned` |
 
 ## Kapitelstatus
 

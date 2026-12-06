@@ -1,6 +1,6 @@
 ---
 id: sec-05-01-gefahren-und-aktuelle-warnungen
-number: '5.1'
+number: '4.1'
 title: 'Gefahren und aktuelle Warnungen'
 status: writing
 fact_check: requested
@@ -9,7 +9,7 @@ approvals:
   section: false
 ---
 
-# 5.1 Gefahren und aktuelle Warnungen
+# 4.1 Gefahren und aktuelle Warnungen
 
 ## Ziel des Abschnitts
 

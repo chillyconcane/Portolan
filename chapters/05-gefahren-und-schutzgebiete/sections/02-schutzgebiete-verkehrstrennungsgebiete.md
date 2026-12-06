@@ -9,7 +9,7 @@ approvals:
   section: false
 ---
 
-# 5.2 Schutzgebiete/Verkehrstrennungsgebiete
+# 4.2 Schutzgebiete/Verkehrstrennungsgebiete
 
 ## Ziel des Abschnitts
 

@@ -1,6 +1,6 @@
 ---
 id: sec-02-03-maestral
-number: '2.3'
+number: '1.3'
 title: 'Maestral'
 status: approved
 fact_check: requested
@@ -9,7 +9,7 @@ approvals:
   section: true
 ---
 
-# 2.3 Maestral
+# 1.3 Maestral
 
 ## Ziel des Abschnitts
 

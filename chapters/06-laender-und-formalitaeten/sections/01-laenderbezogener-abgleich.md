@@ -1,6 +1,6 @@
 ---
 id: sec-06-01-laenderbezogener-abgleich
-number: '6.1'
+number: '5.1'
 title: 'Einreise, Dokumente und örtliche Regeln'
 status: writing
 fact_check: requested
@@ -9,7 +9,7 @@ approvals:
   section: false
 ---
 
-# 6.1 Einreise, Dokumente und örtliche Regeln
+# 5.1 Einreise, Dokumente und örtliche Regeln
 
 ## Ziel des Abschnitts
 
