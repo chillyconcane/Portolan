@@ -38,4 +38,3 @@ An der Küste und zwischen den Inseln wird der örtliche Wind durch den Küstenv
 
 Für die Törnplanung ist der Maestral ein willkommener Segelwind. Seine Stärke und der Seegang unterscheiden sich jedoch je nach Seegebiet und Wetterlage. Auch bei sommerlichem Wetter lohnt sich daher ein Blick auf die Vorhersage – besonders, wenn der Rückweg gegen Wind und Welle führt.
 
-Im Sommer beschreibt die NGA für die südliche Ostküste den Maestral sowie den Wechsel von Land- und Seebrise. [@src-nga-pub132-2020-stand2024, S. 147, Abschn. 9.1]
