@@ -346,3 +346,18 @@ references:
   note: Längs- und Querschwingungen der Adria nach Wetterstörungen und Überlagerung mit der astronomischen Tide.
   gw:
     kind: web
+
+- id: src-arpa-laguna-grado
+  type: webpage
+  title: 'Il territorio: acque di transizione – il complesso lagunare di Marano e di Grado'
+  author:
+  - literal: ARPA Friuli Venezia Giulia
+  URL: https://arpa.fvg.it/temi/temi/acqua/ultimi-pubblicati/il-territorio-acque-di-transizione-complesso-lagunare-di-marano-e-grado/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  note: Flachwasserbereiche, Kanäle und Tide in der Lagune von Marano und Grado.
+  gw:
+    kind: web
