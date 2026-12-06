@@ -14,7 +14,7 @@ Stand: 06.12.2026. **Arbeitsstand: nicht abgeschlossen.**
 
 ## Noch zu bearbeiten
 
-- Alle 75 Quellabschnitte Absatz für Absatz in die neue Struktur einarbeiten und den Abgleich dokumentieren; Dopplungen zusammenführen, regionale Unterschiede beibehalten.
+- Die 75 Quellabschnitte prüfen und für die Adria relevante Inhalte in die neue Struktur einarbeiten; Dopplungen zusammenführen, regionale Unterschiede beibehalten. Angaben nur zum Golf von Tarent gehören nicht zum Umfang dieses Adria-Bands.
 - PDF-Abgleich mit Fundstelle je Aussage vervollständigen. Aktuelle offizielle Bekanntmachungen, Länderformalitäten und Wetterdienste je Thema einzeln prüfen; nicht bestätigte Details markieren.
 - Quellenverzeichnisse aus beiden Ausgangsbänden auflösen und beibehalten, soweit Text oder Sachverhalt übernommen wird; IDs auf Kollisionen prüfen.
 - Grafiken, Ortsverzeichnis, interne Verweise und Reihenfolge prüfen. Vorhandene Bildfreigaben nicht automatisch auf neue Zuordnungen übertragen.
