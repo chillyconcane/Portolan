@@ -7,7 +7,7 @@ project:
   author: "Peter Löffler"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: "Grundlagen der Adria und des angrenzenden Golfs von Tarent."   # ein Satz
+  description_short: "Grundlagen des Reviers Adria."   # ein Satz
   description: ""          # ausführliche Beschreibung
   target_audience: "Skipper mit Grundkenntnissen der Navigation und Seemannschaft."
   book_type: "Fachbuch"
@@ -90,6 +90,12 @@ typesetting:
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
   subsections: true
+  retired:
+  - id: sec-07-01-angrenzendes-revier
+    title: Angrenzendes Revier
+    action: removed
+    archive: archiv/07-golf-von-tarent/01-angrenzendes-revier.md
+    at: '2026-12-06'
   chapters:
   - id: ch-01-gebrauch-und-grundlagen
     title: "Gebrauch und Grundlagen"
@@ -148,14 +154,6 @@ structure:
     - id: sec-06-01-laenderbezogener-abgleich
       title: "Einreise, Dokumente und örtliche Regeln"
       path: chapters/06-laender-und-formalitaeten/sections/01-laenderbezogener-abgleich.md
-  - id: ch-07-golf-von-tarent
-    title: "Golf von Tarent"
-    path: chapters/07-golf-von-tarent
-    status: in_progress
-    sections:
-    - id: sec-07-01-angrenzendes-revier
-      title: "Angrenzendes Revier"
-      path: chapters/07-golf-von-tarent/sections/01-angrenzendes-revier.md
 
 public:
   site: true
