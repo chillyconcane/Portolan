@@ -111,3 +111,10 @@ entries:
   by: chillyconcane
   commit: 72d3696898e7d4388076aece1283f6f8995e315f
   note: 'content_sha256=47d1f6559f987b5a0ad016643117acd422dee5aea4ba75b11c6ae24fa27c7330; Ausdrücklicher Abschlussauftrag im Chat.'
+- kind: chapter
+  id: ch-02-wind-und-wetter
+  action: granted
+  at: '2026-12-06T20:14:25.137Z'
+  by: chillyconcane
+  commit: 89e8a67cf9208d06f23da50b969a0975e5c162db
+  note: 'Ausdrücklicher Abschlussauftrag im Chat.'
