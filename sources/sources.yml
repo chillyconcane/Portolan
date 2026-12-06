@@ -295,11 +295,11 @@ references:
     kind: web
 - id: src-nws-wave-growth
   type: report
-  title: Minimum Fetch versus Minimum Duration
+  title: Western Region Sea State and Surf Forecaster’s Manual
   author:
   - literal: National Weather Service
   URL: https://www.weather.gov/media/wrh/online_publications/TMs/TM-51.pdf
-  note: Einfluss von Windgeschwindigkeit, Dauer und Fetch auf die Wellenentwicklung.
+  note: ESSA Technical Memorandum WBTM WR 51, Juli 1970; Gordon C. Shields und Gerald B. Burdwell. Abschnitt Minimum Fetch versus Minimum Duration, gedruckte S. 13 (PDF-S. 20), behandelt Windgeschwindigkeit, Dauer und Fetch. Bisheriger Titel war die Abschnittsüberschrift.
   gw:
     kind: web
 
