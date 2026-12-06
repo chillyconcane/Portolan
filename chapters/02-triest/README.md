@@ -16,7 +16,7 @@ Den größten Hafen der Nordadria für Sportboote erschließen.
 |---|---|---|
 | 2.1 | Sistiana bis Barcola | `revision` |
 | 2.2 | Porto di Trieste | `revision` |
-| 2.3 | Baia di Muggia | `approved` |
+| 2.3 | Baia di Muggia | `revision` |
 
 ## Kapitelstatus
 

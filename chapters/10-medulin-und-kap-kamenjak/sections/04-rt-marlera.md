@@ -2,11 +2,11 @@
 id: sec-10-04-rt-marlera
 number: '10.4'
 title: Rt Marlera
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 10.4 Rt Marlera
@@ -29,7 +29,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Rt Marlera (44°48'N, 14°00'E) ist der östliche Eckpunkt der Südspitze Istriens. Das Kap ist 21 m hoch, kahl und steil und ragt 1,7 sm nach SO vor; es trägt ein Leuchtfeuer auf einem 9 m hohen Turm. Hier beginnt der Kvarner (Kapitel 3).
 
-**Für Yachten:**
+### Für Yachten
 
 - ACI Marina Pomer im innersten Nordwestteil der Bucht, etwa 10 km von Pula: rund 290 Plätze, Tiefgang bis 3,5 m, UKW 17. Hinter dem Wellenbrecher liegt man gut, an den Plätzen am Wellenbrecher wird es bei starkem Nordwind unruhig. Zufahrt östlich von Fenera, dann zwischen Ceja und Bodulaš, näher an Ceja, wo es tiefer ist; nachts dem Feuer auf Rt Munat folgen.
 - In Medulin liegt außerdem die Marina Porto Volme.

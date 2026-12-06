@@ -2,11 +2,11 @@
 id: sec-02-03-baia-di-muggia
 number: '2.3'
 title: Baia di Muggia
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 2.3 Baia di Muggia
@@ -29,7 +29,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Die Baia di Muggia schließt südlich an den Hafen an. Sie ist von bebauten Hügeln umgeben; am Südufer liegt das Städtchen Muggia mit seiner Burg. Im Inneren liegt der Ölterminal SIOT der Transalpinen Ölleitung mit zwei Anlegern; im Canale Sud darf jeweils nur ein Schiff fahren, auslaufende Schiffe haben Vorrang (Stand 2011). Westlich der Diga Luigi Rizzo liegt ein Ankergebiet für Tanker, 1 sm westlich der Punta Sottile ein Wasserungsgebiet für Löschflugzeuge. [@src-nga-pub131-2025, Abschn. 20.20, S. 474–475; @src-nga-pub131-2025, Abschn. 20.21, S. 475–480]
 
-**Für Yachten:**
+### Marinas und Hafenbehörde
 
 - Marina San Giusto zwischen den alten Molen im Stadtzentrum: rund 226 Plätze bis 24 m, dazu ein Bereich für große Yachten, 5 bis 17 m, UKW 77, Tel. +39 040 303036. Im Sommer auf die Fähren am nahen Molo Bersaglieri achten.
 - Bacino Sacchetta direkt westlich davon: Stege der Società Triestina della Vela und der Assonautica, 2 bis 14 m, nur nach vorheriger Anfrage.

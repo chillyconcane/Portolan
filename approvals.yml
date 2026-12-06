@@ -1533,3 +1533,267 @@ entries:
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
   note: 'Auf ausdrücklichen Auftrag für Bildverknüpfungen geöffnet.'
+
+- kind: section
+  id: sec-01-06-monfalcone
+  action: revoked
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: writing
+  id: sec-01-06-monfalcone
+  action: revoked
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: writing
+  id: sec-01-06-monfalcone
+  action: granted
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: section
+  id: sec-02-03-baia-di-muggia
+  action: revoked
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: writing
+  id: sec-02-03-baia-di-muggia
+  action: revoked
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: writing
+  id: sec-02-03-baia-di-muggia
+  action: granted
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: section
+  id: sec-03-04-anlaufen-sloweniens
+  action: revoked
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: writing
+  id: sec-03-04-anlaufen-sloweniens
+  action: revoked
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: writing
+  id: sec-03-04-anlaufen-sloweniens
+  action: granted
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: section
+  id: sec-04-03-portoroz
+  action: revoked
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: writing
+  id: sec-04-03-portoroz
+  action: revoked
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: writing
+  id: sec-04-03-portoroz
+  action: granted
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: section
+  id: sec-05-02-umag
+  action: revoked
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: writing
+  id: sec-05-02-umag
+  action: revoked
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: writing
+  id: sec-05-02-umag
+  action: granted
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: section
+  id: sec-05-05-luka-mirna
+  action: revoked
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: writing
+  id: sec-05-05-luka-mirna
+  action: revoked
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: writing
+  id: sec-05-05-luka-mirna
+  action: granted
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: section
+  id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  action: revoked
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: writing
+  id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  action: revoked
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: writing
+  id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  action: granted
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: section
+  id: sec-07-03-rt-korente-bis-rt-barbariga
+  action: revoked
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: writing
+  id: sec-07-03-rt-korente-bis-rt-barbariga
+  action: revoked
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: writing
+  id: sec-07-03-rt-korente-bis-rt-barbariga
+  action: granted
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: section
+  id: sec-08-02-fazanski-kanal
+  action: revoked
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: writing
+  id: sec-08-02-fazanski-kanal
+  action: revoked
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: writing
+  id: sec-08-02-fazanski-kanal
+  action: granted
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: section
+  id: sec-09-04-ankern-und-sperrgebiete
+  action: revoked
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: writing
+  id: sec-09-04-ankern-und-sperrgebiete
+  action: revoked
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: writing
+  id: sec-09-04-ankern-und-sperrgebiete
+  action: granted
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: section
+  id: sec-10-04-rt-marlera
+  action: revoked
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: writing
+  id: sec-10-04-rt-marlera
+  action: revoked
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+
+- kind: writing
+  id: sec-10-04-rt-marlera
+  action: granted
+  at: '2026-12-06T09:01:18.600Z'
+  by: chillyconcane
+  commit: 8634ccd37096280c02292d47b0576defb813efa5
+  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'

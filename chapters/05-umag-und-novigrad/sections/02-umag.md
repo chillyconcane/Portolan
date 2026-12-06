@@ -2,11 +2,11 @@
 id: sec-05-02-umag
 number: '5.2'
 title: Umag
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.2 Umag
@@ -36,6 +36,6 @@ Die Luka Umag (45°26'N, 13°31'E) ist eine kleine Bucht. Die Stadt Umag, ein Ba
 - 0,4 sm südlich des Wellenbrechers geht ein Seekabel an Land.
 - Der Hafen hört nach der Vorlage UKW-Kanal 10 und 16 ab (Stand 2011).
 
-**Für Yachten:**
+### ACI Marina Umag
 
 - ACI Marina Umag im Nordteil des Stadthafens: 515 Liegeplätze und 40 Landplätze, im bezeichneten Fahrwasser 4 m. UKW 17; wer kommt, meldet sich spätestens eine halbe Stunde vor dem Einlaufen auf Kanal 17 oder telefonisch und wartet auf die Zuweisung. [@src-web-aci-umag; @src-web-aci-bedingungen] [QUELLE PRÜFEN: größte Bootslänge, auf der ACI-Seite widersprüchlich]

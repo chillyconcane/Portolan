@@ -2,11 +2,11 @@
 id: sec-05-05-luka-mirna
 number: '5.5'
 title: Luka Mirna
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.5 Luka Mirna
@@ -31,7 +31,7 @@ Die Luka Mirna (italienisch Porto Quieto, 45°18'N, 13°34'E) öffnet sich zwisc
 
 Die Bucht bietet guten Ankergrund, geschützt bei allen Winden außer aus W und SW.
 
-**Für Yachten:**
+### Marinas und Ankerregeln
 
 - ACI Marina Umag im Nordteil des Stadthafens, ganzjährig: rund 475 Plätze im Wasser bis 40 m, Tiefgang bis 5 m, UKW 17. Umag ist Einklarierungshafen. Vor der Einfahrt auf die Untiefe Paklena achten; ihr Leuchtfeuer steht nach OpenSeaMap etwa 0,6 sm NW der Hafeneinfahrt. [@src-nga-pub131-2025, Abschn. 20.17, S. 472; @src-nga-pub131-2025, Abschn. 20.10, S. 469–470]
 - Marina Nautica an der Ostseite der Bucht von Novigrad: rund 365 Plätze bis 40 m, Tiefgang bis 4 m, UKW 17, Tel. +385 52 600 480.

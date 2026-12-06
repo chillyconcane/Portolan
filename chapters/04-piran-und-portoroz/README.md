@@ -14,7 +14,7 @@ Die südliche slowenische Küste beschreiben.
 |---|---|---|
 | 4.1 | Piranski zaliv | `approved` |
 | 4.2 | Piran | `approved` |
-| 4.3 | Portorož | `approved` |
+| 4.3 | Portorož | `revision` |
 
 ## Kapitelstatus
 

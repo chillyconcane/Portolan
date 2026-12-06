@@ -2,11 +2,11 @@
 id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
 number: '6.3'
 title: Küste von Poreč bis zum Limski kanal
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 6.3 Küste von Poreč bis zum Limski kanal
@@ -29,7 +29,9 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Der Limski kanal liegt 6 sm südlich von Poreč. Die Küste dazwischen ist niedriger als weiter südlich und von Inselchen, Felsen und Untiefen gesäumt, die bis 1,5 sm hinausreichen. Wer keine Ortskenntnis hat und nicht einen der kleinen Häfen dieser Küste anläuft, hält hier gut Abstand. [@src-nga-pub131-2025, Abschn. 20.15, S. 471]
 
-**Für Yachten:** Alle Marinas dieser Küste hören UKW 17.
+### Marinas und Hafenbehörde
+
+Alle Marinas dieser Küste hören UKW 17.
 
 - Marina Poreč, wenige Gehminuten von der Altstadt: rund 130 Plätze, in der Saison oft voll; bei starkem Nordwind Schwell.
 - Marina Červar-Porat, etwa 6 km nördlich von Poreč: rund 260 Plätze bis 25 m.
