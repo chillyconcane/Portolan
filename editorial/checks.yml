@@ -57,3 +57,17 @@ checks:
   report: editorial/faktencheck-kapitel-2-strukturnachpruefung-2026-12-06.md
   note: 'Nachprüfung der Strukturänderungen; Funkzeiten und Warnangebote vor Veröffentlichung aktualisieren.'
   notes: 1
+- id: pr-005
+  kind: analysis:fact_check
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: passed_with_notes
+  commit: '81a317a97b2a4c6b0365b5a13007bd42e910d5f4'
+  digests:
+    sec-02-01-bora: 'sha256:329cf071842b4a84'
+    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
+    sec-02-03-maestral: 'sha256:fa4039f294294e78'
+    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+  note: 'Abschließender Faktencheck durch denselben Assistenten; nautische Beurteilung gemeinsam mit dem Autor. Offen: Quellenverweis zur Maslenica-Messung auf DHMZ-Extremwertseite präzisieren: https://meteo.hr/klima.php?param=met_ext&section=klima_podaci. Pub. 140 nur in indexierter Textfassung eingesehen; Funkzeiten bleiben veränderlich.'
+  notes: 1
