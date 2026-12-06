@@ -37,4 +37,4 @@ Der italienische Wetterdienst der Aeronautica Militare veröffentlicht den Seewe
 
 Für den südöstlichen Anschluss gibt der griechische Wetterdienst HNMS Seevorhersagen für den östlichen Mittelmeerraum heraus. Welches Seegebiet die geplante Route abdeckt, ist im jeweiligen Bericht zu prüfen. [@src-hnms-marine]
 
-Für Albanien ist eine geeignete amtliche Seewetterquelle noch zu prüfen. [QUELLE PRÜFEN: amtliche Seewetterberichte Albanien]
+Für Albanien veröffentlicht das Institut für Geowissenschaften IGJEO Wetter- und Gefahreninformationen. Der Deutsche Wetterdienst bietet Seewetterinformationen auch für das Mittelmeer an; das für die jeweilige Route passende Gebiet und die aktuellen Empfangswege sind zu prüfen. Ein eigener amtlicher albanischer Seewetterbericht ist noch nicht ausreichend nachgewiesen. [@src-albania-igeo; @src-dwd-seewetter]
