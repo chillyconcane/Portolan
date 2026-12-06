@@ -97,3 +97,48 @@ references:
       - 6
   gw:
     kind: web
+
+- id: src-nga-pub132-2026
+  type: book
+  title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '17'
+  issued:
+    date-parts:
+    - - 2026
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/api/publications/download?key=16694491%2FSFH00000%2FPub132bk.pdf
+  note: 17. Auflage 2026, berichtigt bis 26. März 2026; Abschnitte 9.1, 11.1 und 11.37.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-arpa-fvg-wind
+  type: report
+  title: 'Schede climatiche: il vento in Friuli Venezia Giulia'
+  author:
+  - literal: ARPA Friuli Venezia Giulia
+  URL: https://www.meteo.fvg.it/clima/clima_fvg/schede/V/CLIMA-FVG-VIAVAS_SCHEDA_V.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  note: Abschnitt Costiera triestina e Carso, Seite 14.
+  gw:
+    kind: web
+
+- id: src-arpa-fvg-meteo
+  type: report
+  title: Appunti di meteorologia
+  author:
+  - literal: ARPA Friuli Venezia Giulia
+  URL: https://www.meteo.fvg.it/pubblicazioni/appunti_meteo_fvg.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  note: Abschnitt d.6, Bora chiara.
+  gw:
+    kind: web
