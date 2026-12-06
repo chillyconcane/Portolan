@@ -1,0 +1,16 @@
+bericht: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-02-weitere-winde-und-gewitter
+  schweregrad: gering
+  art: fakt
+  befund: 'Der Eintrag src-usgs-wave-shoaling nennt eine Abschnittsüberschrift als Berichtstitel; die vollständigen bibliografischen Angaben und die genaue Fundstelle sind zu prüfen.'
+  richtung: 'Titel und Autorenschaft anhand von USGS Circular 1417 berichtigen und die genaue Fundstelle prüfen oder eine zugängliche Primärquelle verwenden.'
+  status: offen
+- id: b-002
+  abschnitt: sec-02-03-maestral
+  schweregrad: gering
+  art: fakt
+  befund: 'Maestral bezeichnet in Fachquellen teils das Zusammenwirken großräumiger Etesien mit der Seebrise; der Autor hat für dieses Buch die großräumige Strömung als Begriffsverwendung festgelegt.'
+  richtung: 'Fachliche Begriffsvielfalt bei der weiteren Quellenarbeit berücksichtigen; eine Textänderung nur nach Autorenentscheidung.'
+  status: offen
