@@ -20,3 +20,9 @@ Stand: 06.12.2026. Abgleich für den Manuskriptentwurf; keine unabhängige fachl
 - Slowenische Umweltagentur ARSO, Climate of Slovenia 1971–2000, Regional Winds: Jugo vor Kaltfront eines Mittelmeertiefs, Bora nach Frontdurchgang möglich, plötzlicher Beginn und Böigkeit. Beschreibt keine zwangsläufige Folge nach jedem Jugo. https://meteo.arso.gov.si/uploads/probase/www/climate/text/en/publications/climate_of_slovenia_71_00.pdf
 - Gohm u. a. (2008), On the onset of bora: eine Fallstudie findet mehrere Stunden Unterschied im Beginn starker Winde an benachbarten Stellen. Keine allgemeine Genauigkeitsgarantie der Wettervorhersage. https://elib.dlr.de/53702/
 - Erfahrungsregel aus dem Gespräch: nach Jugo sind rasche Flaute, Temperaturabfall und heftige Böen möglich. Weder diese Sequenz noch ein bestimmtes Zeitfenster oder eine bestimmte Böenstärke sind als zwingend belegt. Keine starren Vorhersagefristen ins Manuskript aufgenommen.
+
+## Gemessene Böenspitzen
+
+- DHMZ, Split-Marjan: stärkste Boraböe 2005–2024 48,9 m/s = 176,0 km/h. https://meteo.hr/objave_najave_natjecaji.php?daj=pr11072025&el=priopcenja&param=objave&section=onn
+- DHMZ, Klima Kroatiens: Maslenica-Brücke, 21.12.1998, Böe 69 m/s = 248 km/h. https://meteo.hr/klima_e.php?param=k1&section=klima_hrvatska
+- Die Angabe über 200 km/h im Raum Split konnte anhand der geprüften Quellen nicht bestätigt werden; Werte sind Böenspitzen, keine mittleren Windgeschwindigkeiten.

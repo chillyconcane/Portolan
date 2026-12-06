@@ -226,3 +226,18 @@ references:
   DOI: 10.1002/qj.206
   gw:
     kind: web
+
+- id: src-dhmz-split-extreme
+  type: webpage
+  title: Analyse des Unwetters in Split am 8. Juli 2025
+  author:
+  - literal: Croatian Meteorological and Hydrological Service
+  URL: https://meteo.hr/objave_najave_natjecaji.php?daj=pr11072025&el=priopcenja&param=objave&section=onn
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  note: Split-Marjan, stärkste Boraböe 2005–2024 48,9 m/s, entspricht 176 km/h.
+  gw:
+    kind: web
