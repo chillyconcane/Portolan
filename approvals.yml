@@ -246,3 +246,11 @@ entries:
   note: 'Ausdrücklicher Chat-Auftrag: 1.1 und 1.2 schließen, Kapitel 1 schließen.
     Recherchegrenze Pub. 140 akzeptiert; Layout vorläufig angenommen, endgültige Satzkontrolle
     vor Veröffentlichung ausstehend.'
+- kind: image
+  id: img-die-stroemungen-der-adria-schematische-u
+  action: granted
+  at: '2026-12-06T21:52:47.137260+00:00'
+  by: chillyconcane
+  commit: b71cdd783cea1ac6cf55299455f04304b662f324
+  note: 'Ausdrückliche feste Bildübernahme nach Ansicht: nix entworf...fix übernehmen.
+    Natural-Earth-Kartengrundlage akzeptiert; keine Veröffentlichung oder Abschnittsfreigabe.'
