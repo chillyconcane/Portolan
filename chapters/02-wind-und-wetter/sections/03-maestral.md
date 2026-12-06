@@ -30,7 +30,7 @@ Für die Recherche verwendete Quellen:
 
 ## Manuskript
 
-Der Maestral ist eine für den Sommer typische nordwestliche Strömung über der Adria. Sie steht im Zusammenhang mit der sommerlichen Großwetterlage, bei der ein Hochdruckkeil bis nach Südosteuropa reichen kann. Über der Adria sind die großräumigen Druckgegensätze dabei häufig schwach. Wie beständig und wie kräftig der Wind tatsächlich weht, hängt von der jeweiligen Wetterlage und dem Seegebiet ab.
+Der Maestral ist eine für den Sommer typische nordwestliche Strömung über der Adria. Sie steht im Zusammenhang mit der sommerlichen Großwetterlage, bei der ein Hochdruckkeil bis nach Südosteuropa reichen kann. Über der Adria sind die großräumigen Druckgegensätze dabei häufig schwach. Wie beständig und wie kräftig der Wind tatsächlich weht, hängt von der jeweiligen Wetterlage und dem Seegebiet ab. [@src-nga-pub140-2025, Mittelmeer, S. 434]
 
 Örtlich wird auch eine Seebrise aus Nordwest als Maestral bezeichnet. Sie entsteht durch die Erwärmung des Landes und kann die großräumige Strömung verstärken oder überlagern.
 

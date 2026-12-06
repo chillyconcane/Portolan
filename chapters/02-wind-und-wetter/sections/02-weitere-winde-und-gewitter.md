@@ -29,7 +29,9 @@ Siehe research/zusammenfuehrung.md und research/scirocco-quellenabgleich-2026-12
 
 Der Scirocco, an der kroatischen Küste Jugo genannt, weht in der Adria vorwiegend aus Südost. Seine Richtung gab ihm den kroatischen Namen: *jug* bedeutet Süden. [@src-hr-jugo-name] Er gehört zu einer südlichen Luftströmung; die Küstengebirge lenken den Wind in Richtung der länglichen Adria. An der mittleren und südlichen Adria tritt er häufiger und stärker auf als im Norden. [@src-web-dhmz-climate]
 
-Eine mögliche Entstehungslage ist ein Tiefdruckgebiet im Mittelmeerraum: Vor dessen Kaltfront strömt warme Luft aus südlichen Richtungen zur Adria. Auf ihrem Weg über das Mittelmeer nimmt sie Feuchtigkeit auf. Jugo kann dadurch feuchte, trübe Witterung, Regen und eingeschränkte Sicht mit sich bringen. Ist die relative Luftfeuchtigkeit hoch, trocknet Wäsche im Freien schlecht – ein Grund, sie bei solchem Jugo nicht draußen aufzuhängen. [@src-nga-pub140-2025, Mittelmeer, S. 435] Das ist bei der Ansteuerung von Küsten und Häfen zu berücksichtigen. [@src-arso-climate; @src-nga-pub132-2026, Abschn. 9.1]
+Eine mögliche Entstehungslage ist ein Tiefdruckgebiet im Mittelmeerraum: Vor dessen Kaltfront strömt warme Luft aus südlichen Richtungen zur Adria. Auf ihrem Weg über das Mittelmeer nimmt sie Feuchtigkeit auf. Jugo kann dadurch feuchte, trübe Witterung, Regen und eingeschränkte Sicht mit sich bringen. Das ist bei der Ansteuerung von Küsten und Häfen zu berücksichtigen. [@src-nga-pub140-2025, Mittelmeer, S. 435; @src-arso-climate; @src-nga-pub132-2026, Abschn. 9.1]
+
+Die Feuchtigkeit macht sich auch an Land bemerkbar: Ist die relative Luftfeuchtigkeit hoch, trocknet Wäsche im Freien schlecht – ein Grund, sie bei solchem Jugo nicht draußen aufzuhängen.
 
 ### Anlaufweg und Seegang
 

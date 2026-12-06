@@ -51,8 +51,6 @@ Ist kein Schutzplatz rechtzeitig sicher erreichbar, gilt es, ausreichend Seeraum
 
 ### Auf dem Wasser und am Liegeplatz
 
-Entscheidend ist, früh zu handeln: Bei entsprechender Vorhersage den Törn anpassen und einen geeigneten Schutzplatz rechtzeitig erreichen. Auf See Segel und Ausrüstung vorbereiten, bevor die Böen einsetzen, die Besatzung sichern und ausreichend Abstand zu Hindernissen und Leeküsten halten. Welche Maßnahme im Einzelfall sicher ist, hängt von Position, Schiff und Wetterentwicklung ab. [@src-nws-boating-thunderstorms]
-
 Auch eine vertraute Ankerbucht ist nur dann ein geeigneter Schutz, wenn sie bei den möglichen Windrichtungen ausreichend Deckung und Raum nach Lee bietet. Eine Winddrehung kann eine zuvor geschützte Küste zur Leeküste machen. Anker, Kette, Leinen und gegebenenfalls die Boje müssen den zu erwartenden Belastungen standhalten.
 
 Was dabei geschehen kann, zeigte die Nacht zum 19. Juli 2026: Nach Angaben des kroatischen Seeministeriums strandeten bei einem Frontdurchgang mit starken Böen und aufgewühlter See im Gebiet von Unije, Susak und Lošinj zahlreiche Fahrzeuge. Im betroffenen Gebiet wurden laut Behörde keine Verletzten oder Todesopfer festgestellt. [@src-hr-ministry-unije-2026]
