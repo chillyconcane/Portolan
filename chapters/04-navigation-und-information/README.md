@@ -14,6 +14,7 @@ Grundlagen nachvollziehbar darstellen und den Quellenstand kennzeichnen.
 |---|---|---|
 | 4.1 | Seekarten und Nachrichten für Seefahrer | `writing` |
 | 4.2 | Wetterdienste und Verkehrsdienste | `writing` |
+| 4.3 | Offline und Online | `planned` |
 
 ## Kapitelstatus
 

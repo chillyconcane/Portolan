@@ -144,6 +144,9 @@ structure:
     - id: sec-04-02-wetterdienste-und-vts
       title: "Wetterdienste und Verkehrsdienste"
       path: chapters/04-navigation-und-information/sections/02-wetterdienste-und-vts.md
+    - id: sec-04-03-offline-und-online
+      title: "Offline und Online"
+      path: chapters/04-navigation-und-information/sections/03-offline-und-online.md
   - id: ch-05-gefahren-und-schutzgebiete
     title: "Gefahren und Schutzgebiete"
     path: chapters/05-gefahren-und-schutzgebiete
