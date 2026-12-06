@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Arbeitsfassung aus den Grundlagenbänden der Adria.
+Bora, Scirocco/Jugo, Maestral und Gewitter: Entstehung, Auswirkungen und Bedeutung für die Törnplanung.
 
 ## Ziel des Kapitels
 
-Grundlagen nachvollziehbar darstellen und den Quellenstand kennzeichnen.
+Die wichtigsten Wind- und Wetterlagen der Adria und ihre Auswirkungen auf Wind, Seegang und Wasserstand erklären. Skipper sollen Vorzeichen und Wetterberichte einordnen und ihre Törnplanung einschließlich möglicher Ausweichhäfen rechtzeitig anpassen können.
 
 ## Abschnitte
 
