@@ -36,7 +36,14 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": false,
-      "pending": 0,
+      "pending": 3,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-06T20:17:39Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
