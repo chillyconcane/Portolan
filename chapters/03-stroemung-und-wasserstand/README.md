@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Arbeitsfassung aus den Grundlagenbänden der Adria.
+Großräumige Küstenströme der Adria, Gezeiten, Windstau und Seiche sowie die Bedeutung von Wasserstands- und Höhenbezügen für Querungen und Hafeneinfahrten.
 
 ## Ziel des Kapitels
 
