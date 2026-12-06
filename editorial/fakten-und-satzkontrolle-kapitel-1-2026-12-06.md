@@ -33,3 +33,8 @@ Fallböenherkunft geklärt; keine automatische Textänderung. Struktur, Sprache 
 ## Autorenentscheidung zur Recherchebasis von Pub. 140
 
 Der Autor hat die Verwendung der hier zugänglichen indexierten Textfassung als Recherchegrundlage akzeptiert und deren Dokumentation beauftragt. Dieser Quellenstand ist im Quellenbestand festgehalten. Der bisherige Quellenbeschaffungsauftrag ist damit entschieden; er bleibt keine offene Anforderung an den Autor. Das ersetzt keine vollständige Originalprüfung und bestätigt keine unbekannte Auflage oder Modellversion. Historische Prüfergebnisse bleiben erhalten. Die endgültige Satzkontrolle ist weiterhin offen.
+
+
+## Abschluss auf Autorenauftrag
+
+Der Autor hat das Layout vorläufig angenommen und anschließend ausdrücklich die Abschlüsse von 1.1, 1.2 und Kapitel 1 beauftragt. Abschnitte mit Fingerabdruck der bestätigten Fassung und Kapitelabschluss protokolliert. Der begrenzte Pub.-140-Abgleich wird dadurch nicht zu einer vollständigen Originalprüfung. Endgültige Layoutkontrolle vor Veröffentlichung bleibt ausstehend. Keine Veröffentlichung und keine Übernahme des Änderungspakets.

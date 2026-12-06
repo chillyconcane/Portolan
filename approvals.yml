@@ -223,3 +223,26 @@ entries:
   commit: e5c07dffb340bb8d6dcb1f540237e3eef183bf21
   note: 'Ausdrücklicher Auftrag: öffnen, korrigieren, speichern; persönliche Eigentümeridentität
     über GitHub-Verbindung bestätigt.'
+- kind: section
+  id: sec-02-01-bora
+  action: granted
+  at: '2026-12-06T21:45:05.070911+00:00'
+  by: chillyconcane
+  commit: ff73e2a77d0e6db5f7fd2662a47c94677ceee643
+  note: content_sha256=047947ef569643be63bd15570291b07df147c9c68fc5170fe9a5785b2732c556
+- kind: section
+  id: sec-02-02-weitere-winde-und-gewitter
+  action: granted
+  at: '2026-12-06T21:45:05.070911+00:00'
+  by: chillyconcane
+  commit: ff73e2a77d0e6db5f7fd2662a47c94677ceee643
+  note: content_sha256=a6de7092c45e08206f9ebae24d1c3a03604d2dea77ebaab8e8fcaaf6640c5e99
+- kind: chapter
+  id: ch-02-wind-und-wetter
+  action: granted
+  at: '2026-12-06T21:45:05.070911+00:00'
+  by: chillyconcane
+  commit: ff73e2a77d0e6db5f7fd2662a47c94677ceee643
+  note: 'Ausdrücklicher Chat-Auftrag: 1.1 und 1.2 schließen, Kapitel 1 schließen.
+    Recherchegrenze Pub. 140 akzeptiert; Layout vorläufig angenommen, endgültige Satzkontrolle
+    vor Veröffentlichung ausstehend.'
