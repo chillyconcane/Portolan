@@ -2,11 +2,11 @@
 id: sec-10-02-rt-kamenjak
 number: '10.2'
 title: Rt Kamenjak
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 10.2 Rt Kamenjak
@@ -31,3 +31,5 @@ Rt Kamenjak (44°46'N, 13°55'E) ist die Südspitze Istriens, eine schmale, hüg
 
 - **Hrid Porer:** 7 m hoher Felsen nahe dem Ende eines Riffs, das bis 1,3 sm nach SW von der Westseite von Rt Kamenjak reicht. Leuchtfeuer auf einem 31 m hohen Turm, mit Racon.
 - **Plićina Albanež:** Felsuntiefe mit 2,7 m Tiefe, 1,5 sm SSO von Hrid Porer, von Gefahren umgeben, mit Leuchtfeuer auf einem 15 m hohen Turm.
+
+![](bild:img-02-10-rt-kamenjak-lageplan)

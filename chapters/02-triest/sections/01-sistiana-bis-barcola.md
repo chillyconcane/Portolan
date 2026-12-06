@@ -2,11 +2,11 @@
 id: sec-02-01-sistiana-bis-barcola
 number: '2.1'
 title: Sistiana bis Barcola
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 2.1 Sistiana bis Barcola
@@ -35,3 +35,5 @@ Zwischen Sistiana und Miramare, 5,5 sm SO, ist die Küste hoch und steil. Auffä
 - **Barcola:** kleiner Hafen 2,2 sm SO von Miramare in der nordwestlichen Zufahrt nach Triest, mit Winkelwellenbrecher und Mole, zwei Becken mit 2,5 bis 3,5 m Tiefe, vor allem für Sportboote.
 
 Bei 45°44,8'N, 13°37,6'E und 45°42,5'N, 13°40,9'E liegen Wasserungsgebiete für Löschflugzeuge (Stand 2011).
+
+![](bild:img-02-02-triest-lageplan)

@@ -14,10 +14,10 @@ Die Nordwestecke Istriens erschließen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Rt Savudrija | `approved` |
+| 5.1 | Rt Savudrija | `revision` |
 | 5.2 | Umag | `approved` |
 | 5.3 | Luka Dajla | `approved` |
-| 5.4 | Novigrad | `approved` |
+| 5.4 | Novigrad | `revision` |
 | 5.5 | Luka Mirna | `approved` |
 
 ## Kapitelstatus

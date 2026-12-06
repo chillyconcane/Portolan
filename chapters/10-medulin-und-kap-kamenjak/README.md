@@ -15,7 +15,7 @@ Die Südspitze Istriens beschreiben.
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 10.1 | Westküste Istriens im Überblick | `approved` |
-| 10.2 | Rt Kamenjak | `approved` |
+| 10.2 | Rt Kamenjak | `revision` |
 | 10.3 | Medulinski zaljev | `approved` |
 | 10.4 | Rt Marlera | `approved` |
 

@@ -1270,3 +1270,266 @@ entries:
   commit: 29d0f47d1cda3c900c45b81d23324293531991c6
   note: Bildfreigabe durch Peter im Projekt-Thread (06.12.2026, „super“) für die
     nach Norden erweiterte Fassung im Ortsskizzen-Stil; png_sha256=43e2d5649bbca4c68bfe005bb5c8216e6d2bbf567dcc717e61163fdec81fb1de
+- kind: section
+  id: sec-01-01-ueberblick
+  action: revoked
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: revoked
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: section
+  id: sec-02-01-sistiana-bis-barcola
+  action: revoked
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: writing
+  id: sec-02-01-sistiana-bis-barcola
+  action: revoked
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: writing
+  id: sec-02-01-sistiana-bis-barcola
+  action: granted
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: section
+  id: sec-03-01-koperski-zaliv
+  action: revoked
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: writing
+  id: sec-03-01-koperski-zaliv
+  action: revoked
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: writing
+  id: sec-03-01-koperski-zaliv
+  action: granted
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: section
+  id: sec-05-01-rt-savudrija
+  action: revoked
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: writing
+  id: sec-05-01-rt-savudrija
+  action: revoked
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: writing
+  id: sec-05-01-rt-savudrija
+  action: granted
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: section
+  id: sec-01-03-grado
+  action: revoked
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: writing
+  id: sec-01-03-grado
+  action: revoked
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: writing
+  id: sec-01-03-grado
+  action: granted
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: section
+  id: sec-02-02-porto-di-trieste
+  action: revoked
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: writing
+  id: sec-02-02-porto-di-trieste
+  action: revoked
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: writing
+  id: sec-02-02-porto-di-trieste
+  action: granted
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: section
+  id: sec-05-04-novigrad
+  action: revoked
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: writing
+  id: sec-05-04-novigrad
+  action: revoked
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: writing
+  id: sec-05-04-novigrad
+  action: granted
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: section
+  id: sec-07-02-luka-rovinj
+  action: revoked
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: writing
+  id: sec-07-02-luka-rovinj
+  action: revoked
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: writing
+  id: sec-07-02-luka-rovinj
+  action: granted
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: section
+  id: sec-08-01-brijuni
+  action: revoked
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: writing
+  id: sec-08-01-brijuni
+  action: revoked
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: writing
+  id: sec-08-01-brijuni
+  action: granted
+  at: '2026-12-06T08:23:46.253Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
+
+- kind: section
+  id: sec-09-01-ueberblick
+  action: revoked
+  at: '2026-12-06T08:25:31.422Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Bildverknüpfungen geöffnet.'
+
+- kind: writing
+  id: sec-09-01-ueberblick
+  action: revoked
+  at: '2026-12-06T08:25:31.422Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Bildverknüpfungen geöffnet.'
+
+- kind: writing
+  id: sec-09-01-ueberblick
+  action: granted
+  at: '2026-12-06T08:25:31.422Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Bildverknüpfungen geöffnet.'
+
+- kind: section
+  id: sec-10-02-rt-kamenjak
+  action: revoked
+  at: '2026-12-06T08:25:31.422Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Bildverknüpfungen geöffnet.'
+
+- kind: writing
+  id: sec-10-02-rt-kamenjak
+  action: revoked
+  at: '2026-12-06T08:25:31.422Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Bildverknüpfungen geöffnet.'
+
+- kind: writing
+  id: sec-10-02-rt-kamenjak
+  action: granted
+  at: '2026-12-06T08:25:31.422Z'
+  by: chillyconcane
+  commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
+  note: 'Auf ausdrücklichen Auftrag für Bildverknüpfungen geöffnet.'
