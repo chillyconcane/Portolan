@@ -515,3 +515,67 @@ references:
       - 6
   gw:
     kind: web
+
+- id: src-hr-nevera
+  type: webpage
+  title: 'nevera'
+  author:
+  - literal: Hrvatski jezični portal
+  URL: 'https://hjp.znanje.hr/index.php?id=eF1lUBU%3D&show=search_by_id'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+- id: src-istra-thunderstorms-2014
+  type: article-journal
+  title: 'Wind patterns associated with the development of daytime thunderstorms over Istria'
+  author:
+  - literal: Poljak und andere
+  issued:
+    date-parts:
+    - - 2014
+  URL: 'https://angeo.copernicus.org/articles/32/401/2014/'
+  gw:
+    kind: web
+- id: src-nws-boating-thunderstorms
+  type: webpage
+  title: 'Safe Boating and Thunderstorms'
+  author:
+  - literal: National Weather Service
+  URL: 'https://www.weather.gov/safety/safeboating-thunderstorms'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+- id: src-hr-ministry-unije-2026
+  type: webpage
+  title: 'Prolazno nevrijeme uzrokovalo desetke nasukavanja u sjevernom Jadranu'
+  author:
+  - literal: Kroatisches Ministerium für Meer, Verkehr und Infrastruktur
+  issued:
+    date-parts:
+    - - 2026
+      - 7
+      - 19
+  URL: 'https://mmpi.gov.hr/troje-brodolomaca-spaseno-kod-rta-kamenjak-prolazno-nevrijeme-uzrokovalo-desetke-nasukavanja-u-sjevernom-jadranu/25862'
+  gw:
+    kind: web
+- id: src-dhmz-radar
+  type: webpage
+  title: 'Radarska slika'
+  author:
+  - literal: Croatian Meteorological and Hydrological Service
+  URL: 'https://meteo.hr/naslovnica_radarska-slika.php'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
