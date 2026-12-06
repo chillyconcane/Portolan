@@ -110,7 +110,7 @@ structure:
   - id: ch-02-wind-und-wetter
     title: "Wind und Wetter"
     path: chapters/02-wind-und-wetter
-    status: in_progress
+    status: ready_for_approval
     sections:
     - id: sec-02-01-bora
       title: "Bora an beiden Küsten"

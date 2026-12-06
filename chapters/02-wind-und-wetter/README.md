@@ -19,7 +19,7 @@ Die wichtigsten Wind- und Wetterlagen der Adria und ihre Auswirkungen auf Wind, 
 
 ## Kapitelstatus
 
-`in_progress`
+`ready_for_approval`
 
 ## Kapitelzusammenführung
 
