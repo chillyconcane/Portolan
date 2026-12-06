@@ -178,3 +178,18 @@ checks:
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
   note: 'Erneute Prüfung durch denselben Assistenten; Umfang und Grenzen siehe Bericht.'
   notes: 2
+- id: pr-015
+  kind: quality_correction
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: passed_with_notes
+  commit: 'beeaaa157823ba49001b61727871b9147cbae59e'
+  digests:
+    sec-02-01-bora: 'sha256:59bc85a4515f34de'
+    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
+    sec-02-03-maestral: 'sha256:fa4039f294294e78'
+    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+  report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
+  note: 'Kapitelinterne Qualität und Konsistenz; Umfang und Grenzen siehe Bericht.'
+  notes: 2
