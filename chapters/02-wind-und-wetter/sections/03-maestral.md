@@ -2,10 +2,10 @@
 id: sec-02-03-maestral
 number: '2.3'
 title: 'Maestral'
-status: planned
+status: writing
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 

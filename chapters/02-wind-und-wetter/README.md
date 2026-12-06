@@ -14,7 +14,7 @@ Grundlagen nachvollziehbar darstellen und den Quellenstand kennzeichnen.
 |---|---|---|
 | 2.1 | Bora an beiden Küsten | `writing` |
 | 2.2 | Scirocco (Jugo) | `writing` |
-| 2.3 | Maestral | `planned` |
+| 2.3 | Maestral | `writing` |
 | 2.4 | Gewitter | `planned` |
 
 ## Kapitelstatus
