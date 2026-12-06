@@ -1,0 +1,94 @@
+# Prüfprotokoll: durchgeführte Prüfungen; kein Abschnittsabschluss.
+checks:
+- id: pr-001
+  kind: analysis:fact_check
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: passed_with_notes
+  commit: '3807d7ace90efb2b3a4551fcb8a05c67d58669da'
+  digests:
+    sec-02-01-bora: 'sha256:125066e3b53b6d70'
+    sec-02-02-weitere-winde-und-gewitter: 'sha256:57e25456ae8435e4'
+    sec-02-03-maestral: 'sha256:87ee6bca807fa68d'
+    sec-02-04-gewitter: 'sha256:39dcc3da4ec749f5'
+  report: chapters/02-wind-und-wetter/research/fachabgleich-2026-12-06.md
+  note: 'Fachlicher Abgleich und nautische Beurteilung gemeinsam mit dem Autor; Funkzeiten und Warnangebote vor Veröffentlichung aktualisieren.'
+  notes: 1
+- id: pr-002
+  kind: analysis:fact_check
+  scope:
+  - sec-02-01-bora
+  date: '2026-12-06'
+  result: passed_with_notes
+  commit: '3ac4526f473a582563ce13c782433741e2ca3afe'
+  digests:
+    sec-02-01-bora: 'sha256:bd37b7d1a9201829'
+  report: chapters/02-wind-und-wetter/research/fachabgleich-2026-12-06.md
+  note: 'Hinweis ohne Gewähr ergänzt; Funkzeiten und Kanäle vor Veröffentlichung erneut prüfen.'
+  notes: 1
+- id: pr-003
+  kind: analysis:fact_check
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: passed_with_notes
+  commit: 'e8f47c85b355c074b94d34a88eedd05eae851437'
+  digests:
+    sec-02-01-bora: 'sha256:d1bb5d3d900b2cd6'
+    sec-02-02-weitere-winde-und-gewitter: 'sha256:c41a3fa35a96ccc5'
+    sec-02-03-maestral: 'sha256:1c872a80370ca9ee'
+    sec-02-04-gewitter: 'sha256:9e404f3b106c604b'
+  report: editorial/faktencheck-kapitel-2-nachpruefung-2026-12-06.md
+  note: 'Nachprüfung der Änderungen; Funkzeiten und Warnangebote vor Veröffentlichung aktualisieren.'
+  notes: 1
+- id: pr-004
+  kind: analysis:fact_check
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: passed_with_notes
+  commit: 'e7327a8ea0eb097881cd531cc69bcd61bfaad8c4'
+  digests:
+    sec-02-01-bora: 'sha256:75470a2333801b5a'
+    sec-02-02-weitere-winde-und-gewitter: 'sha256:c41a3fa35a96ccc5'
+    sec-02-03-maestral: 'sha256:9d690630c402956f'
+    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+  report: editorial/faktencheck-kapitel-2-strukturnachpruefung-2026-12-06.md
+  note: 'Nachprüfung der Strukturänderungen; Funkzeiten und Warnangebote vor Veröffentlichung aktualisieren.'
+  notes: 1
+- id: pr-005
+  kind: analysis:fact_check
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: passed_with_notes
+  commit: '81a317a97b2a4c6b0365b5a13007bd42e910d5f4'
+  digests:
+    sec-02-01-bora: 'sha256:329cf071842b4a84'
+    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
+    sec-02-03-maestral: 'sha256:fa4039f294294e78'
+    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+  note: 'Abschließender Faktencheck durch denselben Assistenten; nautische Beurteilung gemeinsam mit dem Autor. Offen: Quellenverweis zur Maslenica-Messung auf DHMZ-Extremwertseite präzisieren: https://meteo.hr/klima.php?param=met_ext&section=klima_podaci. Pub. 140 nur in indexierter Textfassung eingesehen; Funkzeiten bleiben veränderlich.'
+  notes: 1
+- id: pr-006
+  kind: structure
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: unknown
+  note: 'Strukturlektorat im Gespräch am 06.12.2026 durchgeführt; festgestellte Hinweise wurden anschließend bearbeitet. Das genaue Einzelergebnis, ein Prüfbericht und die geprüfte Textfassung sind nicht dokumentiert. Nachgetragen ohne Fingerabdruck; Aktualität unbekannt.'
+- id: pr-007
+  kind: language
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: unknown
+  note: 'Sprachlektorat im Gespräch am 06.12.2026 durchgeführt; festgestellte Hinweise wurden anschließend bearbeitet. Das genaue Einzelergebnis, ein Prüfbericht und die geprüfte Textfassung sind nicht dokumentiert. Nachgetragen ohne Fingerabdruck; Aktualität unbekannt.'
+- id: pr-008
+  kind: proofreading
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: unknown
+  note: 'Schlusslektorat im Gespräch am 06.12.2026 durchgeführt; festgestellte Hinweise wurden anschließend bearbeitet. Das genaue Einzelergebnis, ein Prüfbericht und die geprüfte Textfassung sind nicht dokumentiert. Nachgetragen ohne Fingerabdruck; Aktualität unbekannt.'

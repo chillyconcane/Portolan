@@ -69,3 +69,17 @@ entries:
   by: chillyconcane
   commit: aeb4fed7ffef5e862f5cdb7281f56ef472c80721
   note: 'Ausdrücklicher Auftrag zur Zusammenfassung der beiden Bände und Quellenrecherche.'
+- kind: writing
+  id: sec-02-03-maestral
+  action: granted
+  at: '2026-12-06T17:31:06.222Z'
+  by: chillyconcane
+  commit: 0df658f1a7a657db406d83256c527be8c9468e49
+  note: 'Schreibfreigabe durch ausdrücklichen Auftrag im Chat.'
+- kind: writing
+  id: sec-02-04-gewitter
+  action: granted
+  at: '2026-12-06T17:53:46.186Z'
+  by: chillyconcane
+  commit: 85b7e34d341816eccfe585f29eb337e153c5402f
+  note: 'Schreibfreigabe durch ausdrücklichen Auftrag im Chat.'

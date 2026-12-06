@@ -515,3 +515,181 @@ references:
       - 6
   gw:
     kind: web
+
+- id: src-hr-nevera
+  type: webpage
+  title: 'nevera'
+  author:
+  - literal: Hrvatski jezični portal
+  URL: 'https://hjp.znanje.hr/index.php?id=eF1lUBU%3D&show=search_by_id'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+- id: src-istra-thunderstorms-2014
+  type: article-journal
+  title: 'Wind patterns associated with the development of daytime thunderstorms over Istria'
+  author:
+  - literal: Poljak und andere
+  issued:
+    date-parts:
+    - - 2014
+  URL: 'https://angeo.copernicus.org/articles/32/401/2014/'
+  gw:
+    kind: web
+- id: src-nws-boating-thunderstorms
+  type: webpage
+  title: 'Safe Boating and Thunderstorms'
+  author:
+  - literal: National Weather Service
+  URL: 'https://www.weather.gov/safety/safeboating-thunderstorms'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+- id: src-hr-ministry-unije-2026
+  type: webpage
+  title: 'Prolazno nevrijeme uzrokovalo desetke nasukavanja u sjevernom Jadranu'
+  author:
+  - literal: Kroatisches Ministerium für Meer, Verkehr und Infrastruktur
+  issued:
+    date-parts:
+    - - 2026
+      - 7
+      - 19
+  URL: 'https://mmpi.gov.hr/troje-brodolomaca-spaseno-kod-rta-kamenjak-prolazno-nevrijeme-uzrokovalo-desetke-nasukavanja-u-sjevernom-jadranu/25862'
+  gw:
+    kind: web
+- id: src-dhmz-radar
+  type: webpage
+  title: 'Radarska slika'
+  author:
+  - literal: Croatian Meteorological and Hydrological Service
+  URL: 'https://meteo.hr/naslovnica_radarska-slika.php'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+
+- id: src-nws-storm-lifecycle
+  type: webpage
+  title: 'Weather Spotter’s Field Guide: Thunderstorm Life Cycle'
+  author:
+  - literal: National Weather Service
+  URL: 'https://www.weather.gov/spotterguide/life'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+- id: src-nws-downbursts
+  type: webpage
+  title: 'Downbursts'
+  author:
+  - literal: National Weather Service
+  URL: 'https://www.weather.gov/ohx/downbursts'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+
+- id: src-kvarner-unfall-2004-apa
+  type: webpage
+  title: 'Nach Tod von Steirerin Segelboot vor Italiens Küste gefunden'
+  author:
+  - literal: Austria Presse Agentur / Der Standard
+  issued:
+    date-parts:
+    - - 2004
+      - 9
+      - 29
+  URL: 'https://www.derstandard.at/story/1806458/nach-tod-von-steirerin-segelboot-vor-italiens-kueste-gefunden'
+  note: 'Rettung durch zwei Schiffe und Auffinden der Yacht bei Ravenna; widersprüchliche Schreibweisen des Yacht-Namens.'
+  gw:
+    kind: web
+- id: src-kvarner-unfall-2004-esys
+  type: webpage
+  title: 'Seenotfälle September 2004'
+  author:
+  - literal: Tim Schwabedissen / ESYS
+  issued:
+    date-parts:
+    - - 2004
+      - 9
+      - 28
+  URL: 'https://www.esys.org/news/sos_0409.html'
+  note: 'Ereignis am 24. September und Fund am 27. September; Berichte enthalten widersprüchliche Details.'
+  gw:
+    kind: web
+
+- id: src-istria-seabreeze-prtenjak-2010
+  type: article-journal
+  title: 'Characteristics of shallow thermally driven flow in the south-eastern Adriatic'
+  author:
+  - literal: Prtenjak und andere
+  issued:
+    date-parts:
+    - - 2010
+  URL: 'https://angeo.copernicus.org/articles/28/1905/2010/'
+  gw:
+    kind: web
+- id: src-usna-sailing-lightning
+  type: report
+  title: 'Lightning Storm Preparations'
+  author:
+  - literal: United States Naval Academy Sailing
+  URL: 'https://www.usna.edu/Sailing/_files/documents/2020_OSTS/MK_II_Electronics_Lecture_2021%2C_v12.4.pdf'
+  note: 'Abschnitt Lightning Storm Preparations; schiffsspezifische Verfahrensanweisungen.'
+  gw:
+    kind: web
+- id: src-nws-marine-weather-safety
+  type: webpage
+  title: 'Marine Weather Safety Rules'
+  author:
+  - literal: National Weather Service
+  URL: 'https://www.weather.gov/mlb/waterspout_rules'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+
+- id: src-rya-safety-lines
+  type: webpage
+  title: 'Safety Lines: Clipping On'
+  author:
+  - literal: Royal Yachting Association
+  URL: 'https://www.rya.org.uk/water-safety/safety-equipment/safety-lines/'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+
+- id: src-usgs-wave-shoaling
+  type: report
+  title: 'Waves at the Coast: Shoaling and Breaking Waves'
+  author:
+  - literal: United States Geological Survey
+  URL: 'https://pubs.usgs.gov/circ/1417/circ1417.pdf'
+  note: 'Abschnitt Waves at the Coast: Shoaling and breaking waves.'
+  gw:
+    kind: web
