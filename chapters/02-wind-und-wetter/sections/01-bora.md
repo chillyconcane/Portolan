@@ -37,4 +37,18 @@ Die Bora ist an beiden Seiten der Adria zu spüren. Wind und Seegang können sic
 
 Wolken über oder hinter den Küstenbergen können auf eine herannahende Bora hinweisen. Sie sind jedoch kein Ersatz für die Wettervorhersage; auch bei klarem Wetter darf starker Wind nicht ausgeschlossen werden. [@src-nga-pub132-2026, Abschn. 9.1; @src-arpa-fvg-meteo, Abschnitt d.6]
 
-Vor dem Auslaufen gehören die aktuelle Gebietsprognose und die Windwarnungen für die vorgesehene Route zur Vorbereitung. Der kroatische Wetterdienst DHMZ veröffentlicht Seewetterberichte und örtliche Küstenwindwarnungen, in denen auch Böen genannt werden. Bei angekündigter starker Bora sollte ein geeigneter Schutz rechtzeitig erreicht sein; ob ein Hafen oder Ankerplatz tatsächlich Schutz bietet, hängt von seiner Lage und den Bedingungen vor Ort ab. Eine windgeschützte Wasserfläche allein schließt heftige Böen nicht aus. [@src-web-dhmz-marine; @src-nga-pub132-2026, Abschn. 11.37]
+Vor dem Auslaufen gehören die aktuelle Gebietsprognose und die Windwarnungen für die gesamte vorgesehene Route zur Vorbereitung. Der kroatische Wetterdienst DHMZ veröffentlicht Seewetterberichte und örtliche Küstenwindwarnungen, in denen auch Böen genannt werden. [@src-web-dhmz-marine]
+
+Die kroatischen Küstenfunkstellen **Rijeka Radio, Split Radio und Dubrovnik Radio** verbreiten über UKW regelmäßig Sicherheitsinformationen auf Kroatisch und Englisch. Dazu gehören Seewetterberichte mit Sturmwarnungen und Vorhersagen sowie nautische Warnnachrichten. Auch unterwegs ist es wichtig, diese Meldungen regelmäßig aufzunehmen: Eine Vorhersage vom Morgen kann durch einen neueren Bericht oder eine Warnung ergänzt werden. [@src-plovput-msi; @src-plovput-coast-radio]
+
+Nach dem veröffentlichten Sendeplan werden die Meldungen zu folgenden Zeiten ausgestrahlt; alle Zeiten sind **UTC**:
+
+| Küstenfunkstelle | Sendezeiten UTC |
+| --- | --- |
+| Rijeka Radio | 00:30, 05:30, 12:30, 19:30 |
+| Split Radio | 00:45, 05:45, 12:45, 19:45 |
+| Dubrovnik Radio | 01:20, 06:20, 13:20, 20:20 |
+
+Die verwendeten UKW-Kanäle unterscheiden sich je nach Küstenfunkstelle und Senderstandort. Kanal und Sendezeiten vor dem Törn anhand der aktuellen Veröffentlichungen von Plovput und der gültigen nautischen Unterlagen prüfen; Empfang ist von Standort und Funkbedingungen abhängig. Split Radio verbreitet Sicherheitsmeldungen auch über NAVTEX. [@src-plovput-msi]
+
+Der Wetterbericht ist keine bloße Bestätigung des ursprünglichen Plans. Zeichnen sich stärkere Böen oder ungünstige Bedingungen ab, kann es notwendig sein, den Törn kurzfristig zu ändern, abzukürzen oder einen geeigneten Ausweich- beziehungsweise Nothafen anzulaufen. Solche Möglichkeiten sollten schon vor dem Auslaufen anhand der Route und der erwarteten Windrichtung überlegt und unterwegs neu bewertet werden. Ein Hafen oder Ankerplatz muss auch bei der zu erwartenden Wind- und Seegangslage erreichbar und geeignet sein. Eine windgeschützte Wasserfläche allein schließt heftige Böen nicht aus. [@src-nga-pub132-2026, Abschn. 11.37]

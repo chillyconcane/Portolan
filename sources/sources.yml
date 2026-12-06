@@ -142,3 +142,31 @@ references:
   note: Abschnitt d.6, Bora chiara.
   gw:
     kind: web
+
+- id: src-plovput-msi
+  type: webpage
+  title: Maritime Safety Information (MSI)
+  author:
+  - literal: Plovput
+  URL: https://www.plovput.hr/en/radio-service/maritime-safety-information-msi
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  note: UKW-Sendezeiten UTC, Kanäle und NAVTEX; Angaben vor Verwendung aktualisieren.
+  gw:
+    kind: web
+- id: src-plovput-coast-radio
+  type: webpage
+  title: Coast Radio Stations
+  author:
+  - literal: Plovput
+  URL: https://www.plovput.hr/en/radio-service/coast-radio-stations
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
