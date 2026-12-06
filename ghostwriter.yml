@@ -114,7 +114,7 @@ structure:
       title: "Bora an beiden Küsten"
       path: chapters/02-wind-und-wetter/sections/01-bora.md
     - id: sec-02-02-weitere-winde-und-gewitter
-      title: "Scirocco und Jugo"
+      title: "Scirocco (Jugo)"
       path: chapters/02-wind-und-wetter/sections/02-weitere-winde-und-gewitter.md
     - id: sec-02-03-maestral
       title: "Maestral"

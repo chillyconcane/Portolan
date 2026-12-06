@@ -1,7 +1,7 @@
 ---
 id: sec-02-02-weitere-winde-und-gewitter
 number: '2.2'
-title: 'Scirocco und Jugo'
+title: 'Scirocco (Jugo)'
 status: writing
 fact_check: requested
 approvals:
@@ -9,7 +9,7 @@ approvals:
   section: false
 ---
 
-# 2.2 Scirocco und Jugo
+# 2.2 Scirocco (Jugo)
 
 ## Ziel des Abschnitts
 
