@@ -751,3 +751,18 @@ references:
     andere Berichte.
   gw:
     kind: web
+
+- id: src-os-adriatic-dense-water-2023
+  type: article-journal
+  title: Multi-model analysis of the Adriatic dense-water dynamics
+  container-title: Ocean Science
+  volume: '19'
+  DOI: 10.5194/os-19-649-2023
+  URL: https://os.copernicus.org/articles/19/649/2023/
+  issued:
+    date-parts: [[2023]]
+  accessed:
+    date-parts: [[2026, 12, 6]]
+  note: Einschlägige Einleitung zu Eastern und Western Adriatic Current für den Faktenabgleich von Kapitel 2 gelesen; kein Beleg für sämtliche lokalen Stromangaben und keine vollständige methodische Begutachtung.
+  gw:
+    kind: web

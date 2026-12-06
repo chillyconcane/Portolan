@@ -29,13 +29,13 @@ In der nördlichen Adria beeinflussen Gezeiten und Wetter den Wasserstand. Durch
 
 ### Gezeiten und Springtide
 
-Der Wasserstand ändert sich durch die Anziehung von Mond und Sonne. Um Neu- und Vollmond verstärken sich deren Wirkungen; dann kann der Unterschied zwischen Hoch- und Niedrigwasser besonders groß sein. Diese Phase heißt **Springtide**. In der nördlichen Adria wirkt sich der Wasserstandswechsel auch auf die verfügbare Tiefe in Häfen und Zufahrten aus. [@src-venice-astronomical-tide]
+Der Wasserstand ändert sich durch die Anziehung von Mond und Sonne. Um Neu- und Vollmond verstärken sich deren Wirkungen. Gezeiten mit besonders großem Unterschied zwischen Hoch- und Niedrigwasser heißen **Springtiden**. In der nördlichen Adria wirkt sich der Wasserstandswechsel auch auf die verfügbare Tiefe in Häfen und Zufahrten aus. [@src-venice-astronomical-tide]
 
 ### Windstau und Seiche
 
 Wind und Luftdruck verändern den Wasserstand zusätzlich zur astronomischen Tide. Ein anhaltender Scirocco drückt Wasser nach Norden; das flache, im Norden geschlossene Becken begünstigt den Stau. Trifft dieser auf einen hohen astronomischen Wasserstand, kann die Hochwassergefahr zunehmen. [@src-venice-meteo-surge; @src-venice-tide]
 
-Nach einer Wetterstörung kann das Wasser im Adriabecken weiter hin und her schwingen. Diese Eigenschwingung heißt **Seiche**. Sie kann sich mit der astronomischen Tide überlagern und auch nach dem Abklingen des Windes hohe Wasserstände mitverursachen. Die Stadt Venedig beschreibt Längs- und Querschwingungen; sie lassen sich nicht pauschal als Bewegung nur zwischen Triest und Venedig darstellen. [@src-venice-seiche]
+Nach einer Wetterstörung kann das Wasser im Adriabecken weiter hin und her schwingen. Diese Eigenschwingung heißt **Seiche**. Sie kann sich mit der astronomischen Tide überlagern und auch nach dem Abklingen des Windes hohe Wasserstände mitverursachen. Im Adriabecken treten dabei Längs- und Querschwingungen auf. [@src-venice-seiche]
 
 ### Pegelstand und Wassertiefe
 

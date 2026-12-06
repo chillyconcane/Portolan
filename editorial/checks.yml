@@ -14,8 +14,7 @@ checks:
     sec-02-03-maestral: sha256:87ee6bca807fa68d
     sec-02-04-gewitter: sha256:39dcc3da4ec749f5
   report: chapters/02-wind-und-wetter/research/fachabgleich-2026-12-06.md
-  note: Fachlicher Abgleich und nautische Beurteilung gemeinsam mit dem Autor; Funkzeiten
-    und Warnangebote vor Veröffentlichung aktualisieren.
+  note: Fachlicher Abgleich und nautische Beurteilung gemeinsam mit dem Autor; Funkzeiten und Warnangebote vor Veröffentlichung aktualisieren.
   notes: 1
 - id: pr-002
   kind: analysis:fact_check
@@ -27,8 +26,7 @@ checks:
   digests:
     sec-02-01-bora: sha256:bd37b7d1a9201829
   report: chapters/02-wind-und-wetter/research/fachabgleich-2026-12-06.md
-  note: Hinweis ohne Gewähr ergänzt; Funkzeiten und Kanäle vor Veröffentlichung erneut
-    prüfen.
+  note: Hinweis ohne Gewähr ergänzt; Funkzeiten und Kanäle vor Veröffentlichung erneut prüfen.
   notes: 1
 - id: pr-003
   kind: analysis:fact_check
@@ -43,8 +41,7 @@ checks:
     sec-02-03-maestral: sha256:1c872a80370ca9ee
     sec-02-04-gewitter: sha256:9e404f3b106c604b
   report: editorial/faktencheck-kapitel-2-nachpruefung-2026-12-06.md
-  note: Nachprüfung der Änderungen; Funkzeiten und Warnangebote vor Veröffentlichung
-    aktualisieren.
+  note: Nachprüfung der Änderungen; Funkzeiten und Warnangebote vor Veröffentlichung aktualisieren.
   notes: 1
 - id: pr-004
   kind: analysis:fact_check
@@ -59,8 +56,7 @@ checks:
     sec-02-03-maestral: sha256:9d690630c402956f
     sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/faktencheck-kapitel-2-strukturnachpruefung-2026-12-06.md
-  note: Nachprüfung der Strukturänderungen; Funkzeiten und Warnangebote vor Veröffentlichung
-    aktualisieren.
+  note: Nachprüfung der Strukturänderungen; Funkzeiten und Warnangebote vor Veröffentlichung aktualisieren.
   notes: 1
 - id: pr-005
   kind: analysis:fact_check
@@ -74,10 +70,7 @@ checks:
     sec-02-02-weitere-winde-und-gewitter: sha256:225281ba80de41e8
     sec-02-03-maestral: sha256:fa4039f294294e78
     sec-02-04-gewitter: sha256:47d1f6559f987b5a
-  note: 'Abschließender Faktencheck durch denselben Assistenten; nautische Beurteilung
-    gemeinsam mit dem Autor. Offen: Quellenverweis zur Maslenica-Messung auf DHMZ-Extremwertseite
-    präzisieren: https://meteo.hr/klima.php?param=met_ext&section=klima_podaci. Pub.
-    140 nur in indexierter Textfassung eingesehen; Funkzeiten bleiben veränderlich.'
+  note: 'Abschließender Faktencheck durch denselben Assistenten; nautische Beurteilung gemeinsam mit dem Autor. Offen: Quellenverweis zur Maslenica-Messung auf DHMZ-Extremwertseite präzisieren: https://meteo.hr/klima.php?param=met_ext&section=klima_podaci. Pub. 140 nur in indexierter Textfassung eingesehen; Funkzeiten bleiben veränderlich.'
   notes: 1
 - id: pr-006
   kind: structure
@@ -85,30 +78,21 @@ checks:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: unknown
-  note: Strukturlektorat im Gespräch am 06.12.2026 durchgeführt; festgestellte Hinweise
-    wurden anschließend bearbeitet. Das genaue Einzelergebnis, ein Prüfbericht und
-    die geprüfte Textfassung sind nicht dokumentiert. Nachgetragen ohne Fingerabdruck;
-    Aktualität unbekannt.
+  note: Strukturlektorat im Gespräch am 06.12.2026 durchgeführt; festgestellte Hinweise wurden anschließend bearbeitet. Das genaue Einzelergebnis, ein Prüfbericht und die geprüfte Textfassung sind nicht dokumentiert. Nachgetragen ohne Fingerabdruck; Aktualität unbekannt.
 - id: pr-007
   kind: language
   scope:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: unknown
-  note: Sprachlektorat im Gespräch am 06.12.2026 durchgeführt; festgestellte Hinweise
-    wurden anschließend bearbeitet. Das genaue Einzelergebnis, ein Prüfbericht und
-    die geprüfte Textfassung sind nicht dokumentiert. Nachgetragen ohne Fingerabdruck;
-    Aktualität unbekannt.
+  note: Sprachlektorat im Gespräch am 06.12.2026 durchgeführt; festgestellte Hinweise wurden anschließend bearbeitet. Das genaue Einzelergebnis, ein Prüfbericht und die geprüfte Textfassung sind nicht dokumentiert. Nachgetragen ohne Fingerabdruck; Aktualität unbekannt.
 - id: pr-008
   kind: proofreading
   scope:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: unknown
-  note: Schlusslektorat im Gespräch am 06.12.2026 durchgeführt; festgestellte Hinweise
-    wurden anschließend bearbeitet. Das genaue Einzelergebnis, ein Prüfbericht und
-    die geprüfte Textfassung sind nicht dokumentiert. Nachgetragen ohne Fingerabdruck;
-    Aktualität unbekannt.
+  note: Schlusslektorat im Gespräch am 06.12.2026 durchgeführt; festgestellte Hinweise wurden anschließend bearbeitet. Das genaue Einzelergebnis, ein Prüfbericht und die geprüfte Textfassung sind nicht dokumentiert. Nachgetragen ohne Fingerabdruck; Aktualität unbekannt.
 - id: pr-009
   kind: analysis:fact_check
   scope:
@@ -118,9 +102,7 @@ checks:
   commit: 67b33cd98db007a518ed10669120c1e1f371c3bf
   digests:
     sec-02-01-bora: sha256:59bc85a4515f34de
-  note: 'Gezielte Nachprüfung der Quellenkorrektur: DHMZ-Extremwertseite belegt 248
-    km/h an der Maslenica-Brücke am 21. Dezember 1998. Der offene Quellenhinweis aus
-    pr-005 ist damit erledigt. Funkzeiten bleiben veränderlich.'
+  note: 'Gezielte Nachprüfung der Quellenkorrektur: DHMZ-Extremwertseite belegt 248 km/h an der Maslenica-Brücke am 21. Dezember 1998. Der offene Quellenhinweis aus pr-005 ist damit erledigt. Funkzeiten bleiben veränderlich.'
   notes: 0
 - id: pr-010
   kind: analysis:fact_check
@@ -225,8 +207,7 @@ checks:
     sec-02-03-maestral: sha256:fa4039f294294e78
     sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine
-    neue Prüfung.
+  note: Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine neue Prüfung.
   notes: 1
 - id: pr-017
   kind: analysis:nautical
@@ -241,8 +222,7 @@ checks:
     sec-02-03-maestral: sha256:fa4039f294294e78
     sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine
-    neue Prüfung.
+  note: Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine neue Prüfung.
   notes: 1
 - id: pr-018
   kind: structure
@@ -257,8 +237,7 @@ checks:
     sec-02-03-maestral: sha256:fa4039f294294e78
     sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine
-    neue Prüfung.
+  note: Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine neue Prüfung.
   notes: 1
 - id: pr-019
   kind: language
@@ -273,8 +252,7 @@ checks:
     sec-02-03-maestral: sha256:fa4039f294294e78
     sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine
-    neue Prüfung.
+  note: Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine neue Prüfung.
   notes: 1
 - id: pr-020
   kind: proofreading
@@ -289,8 +267,7 @@ checks:
     sec-02-03-maestral: sha256:fa4039f294294e78
     sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine
-    neue Prüfung.
+  note: Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine neue Prüfung.
   notes: 1
 - id: pr-021
   kind: quality_correction
@@ -305,8 +282,7 @@ checks:
     sec-02-03-maestral: sha256:fa4039f294294e78
     sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine
-    neue Prüfung.
+  note: Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine neue Prüfung.
   notes: 1
 - id: pr-022
   kind: analysis:fact_check
@@ -321,8 +297,7 @@ checks:
     sec-02-03-maestral: sha256:fa4039f294294e78
     sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: Hinweiszahl nach Quellenkorrektur aktualisiert; ursprüngliches Prüfergebnis
-    und Prüfstand beibehalten, keine vollständige Wiederholungsprüfung.
+  note: Hinweiszahl nach Quellenkorrektur aktualisiert; ursprüngliches Prüfergebnis und Prüfstand beibehalten, keine vollständige Wiederholungsprüfung.
   notes: 0
 - id: pr-023
   kind: analysis:nautical
@@ -337,8 +312,7 @@ checks:
     sec-02-03-maestral: sha256:fa4039f294294e78
     sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: Hinweiszahl nach Quellenkorrektur aktualisiert; ursprüngliches Prüfergebnis
-    und Prüfstand beibehalten, keine vollständige Wiederholungsprüfung.
+  note: Hinweiszahl nach Quellenkorrektur aktualisiert; ursprüngliches Prüfergebnis und Prüfstand beibehalten, keine vollständige Wiederholungsprüfung.
   notes: 0
 - id: pr-024
   kind: structure
@@ -353,8 +327,7 @@ checks:
     sec-02-03-maestral: sha256:fa4039f294294e78
     sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: Hinweiszahl nach Quellenkorrektur aktualisiert; ursprüngliches Prüfergebnis
-    und Prüfstand beibehalten, keine vollständige Wiederholungsprüfung.
+  note: Hinweiszahl nach Quellenkorrektur aktualisiert; ursprüngliches Prüfergebnis und Prüfstand beibehalten, keine vollständige Wiederholungsprüfung.
   notes: 0
 - id: pr-025
   kind: language
@@ -369,8 +342,7 @@ checks:
     sec-02-03-maestral: sha256:fa4039f294294e78
     sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: Hinweiszahl nach Quellenkorrektur aktualisiert; ursprüngliches Prüfergebnis
-    und Prüfstand beibehalten, keine vollständige Wiederholungsprüfung.
+  note: Hinweiszahl nach Quellenkorrektur aktualisiert; ursprüngliches Prüfergebnis und Prüfstand beibehalten, keine vollständige Wiederholungsprüfung.
   notes: 0
 - id: pr-026
   kind: proofreading
@@ -385,8 +357,7 @@ checks:
     sec-02-03-maestral: sha256:fa4039f294294e78
     sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: Hinweiszahl nach Quellenkorrektur aktualisiert; ursprüngliches Prüfergebnis
-    und Prüfstand beibehalten, keine vollständige Wiederholungsprüfung.
+  note: Hinweiszahl nach Quellenkorrektur aktualisiert; ursprüngliches Prüfergebnis und Prüfstand beibehalten, keine vollständige Wiederholungsprüfung.
   notes: 0
 - id: pr-027
   kind: quality_correction
@@ -401,8 +372,7 @@ checks:
     sec-02-03-maestral: sha256:fa4039f294294e78
     sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
-  note: Hinweiszahl nach Quellenkorrektur aktualisiert; ursprüngliches Prüfergebnis
-    und Prüfstand beibehalten, keine vollständige Wiederholungsprüfung.
+  note: Hinweiszahl nach Quellenkorrektur aktualisiert; ursprüngliches Prüfergebnis und Prüfstand beibehalten, keine vollständige Wiederholungsprüfung.
   notes: 0
 - id: pr-028
   kind: quality_correction
@@ -414,8 +384,7 @@ checks:
   digests:
     sec-02-02-weitere-winde-und-gewitter: sha256:d741295fa65cbe26
   report: editorial/nachpruefung-struktur-und-verweise-2026-12-06.md
-  note: Gezielte Prüfung der Querverweise nach Umnummerierung; keine vollständige
-    Wiederholungsprüfung.
+  note: Gezielte Prüfung der Querverweise nach Umnummerierung; keine vollständige Wiederholungsprüfung.
   notes: 0
 - id: pr-029
   kind: structure
@@ -747,10 +716,7 @@ checks:
     sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-1-nachpruefung-2026-12-06.md
   notes: 0
-  note: Hinweiszahl anhand dokumentierter Autorenentscheidungen nachgeführt; keine neue Prüfung. Prüfstand,
-    Fingerabdrücke und Ergebnis unverändert. Befunde erledigt oder Recherchebasis ausdrücklich akzeptiert;
-    Quellenbegrenzungen bleiben dokumentiert. Endgültige Layoutkontrolle separat im Fakten- und Satzkontrollbericht
-    offen.
+  note: Hinweiszahl anhand dokumentierter Autorenentscheidungen nachgeführt; keine neue Prüfung. Prüfstand, Fingerabdrücke und Ergebnis unverändert. Befunde erledigt oder Recherchebasis ausdrücklich akzeptiert; Quellenbegrenzungen bleiben dokumentiert. Endgültige Layoutkontrolle separat im Fakten- und Satzkontrollbericht offen.
 - id: pr-053
   kind: language
   scope:
@@ -766,10 +732,7 @@ checks:
     sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-1-nachpruefung-2026-12-06.md
   notes: 0
-  note: Hinweiszahl anhand dokumentierter Autorenentscheidungen nachgeführt; keine neue Prüfung. Prüfstand,
-    Fingerabdrücke und Ergebnis unverändert. Befunde erledigt oder Recherchebasis ausdrücklich akzeptiert;
-    Quellenbegrenzungen bleiben dokumentiert. Endgültige Layoutkontrolle separat im Fakten- und Satzkontrollbericht
-    offen.
+  note: Hinweiszahl anhand dokumentierter Autorenentscheidungen nachgeführt; keine neue Prüfung. Prüfstand, Fingerabdrücke und Ergebnis unverändert. Befunde erledigt oder Recherchebasis ausdrücklich akzeptiert; Quellenbegrenzungen bleiben dokumentiert. Endgültige Layoutkontrolle separat im Fakten- und Satzkontrollbericht offen.
 - id: pr-054
   kind: proofreading
   scope:
@@ -785,10 +748,7 @@ checks:
     sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-1-nachpruefung-2026-12-06.md
   notes: 0
-  note: Hinweiszahl anhand dokumentierter Autorenentscheidungen nachgeführt; keine neue Prüfung. Prüfstand,
-    Fingerabdrücke und Ergebnis unverändert. Befunde erledigt oder Recherchebasis ausdrücklich akzeptiert;
-    Quellenbegrenzungen bleiben dokumentiert. Endgültige Layoutkontrolle separat im Fakten- und Satzkontrollbericht
-    offen.
+  note: Hinweiszahl anhand dokumentierter Autorenentscheidungen nachgeführt; keine neue Prüfung. Prüfstand, Fingerabdrücke und Ergebnis unverändert. Befunde erledigt oder Recherchebasis ausdrücklich akzeptiert; Quellenbegrenzungen bleiben dokumentiert. Endgültige Layoutkontrolle separat im Fakten- und Satzkontrollbericht offen.
 - id: pr-055
   kind: quality_correction
   scope:
@@ -804,10 +764,7 @@ checks:
     sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-1-nachpruefung-2026-12-06.md
   notes: 0
-  note: Hinweiszahl anhand dokumentierter Autorenentscheidungen nachgeführt; keine neue Prüfung. Prüfstand,
-    Fingerabdrücke und Ergebnis unverändert. Befunde erledigt oder Recherchebasis ausdrücklich akzeptiert;
-    Quellenbegrenzungen bleiben dokumentiert. Endgültige Layoutkontrolle separat im Fakten- und Satzkontrollbericht
-    offen.
+  note: Hinweiszahl anhand dokumentierter Autorenentscheidungen nachgeführt; keine neue Prüfung. Prüfstand, Fingerabdrücke und Ergebnis unverändert. Befunde erledigt oder Recherchebasis ausdrücklich akzeptiert; Quellenbegrenzungen bleiben dokumentiert. Endgültige Layoutkontrolle separat im Fakten- und Satzkontrollbericht offen.
 - id: pr-056
   kind: analysis:nautical
   scope:
@@ -823,10 +780,7 @@ checks:
     sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-1-nachpruefung-2026-12-06.md
   notes: 0
-  note: Hinweiszahl anhand dokumentierter Autorenentscheidungen nachgeführt; keine neue Prüfung. Prüfstand,
-    Fingerabdrücke und Ergebnis unverändert. Befunde erledigt oder Recherchebasis ausdrücklich akzeptiert;
-    Quellenbegrenzungen bleiben dokumentiert. Endgültige Layoutkontrolle separat im Fakten- und Satzkontrollbericht
-    offen.
+  note: Hinweiszahl anhand dokumentierter Autorenentscheidungen nachgeführt; keine neue Prüfung. Prüfstand, Fingerabdrücke und Ergebnis unverändert. Befunde erledigt oder Recherchebasis ausdrücklich akzeptiert; Quellenbegrenzungen bleiben dokumentiert. Endgültige Layoutkontrolle separat im Fakten- und Satzkontrollbericht offen.
 - id: pr-057
   kind: analysis:fact_check
   scope:
@@ -842,7 +796,60 @@ checks:
     sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/fakten-und-satzkontrolle-kapitel-1-2026-12-06.md
   notes: 1
-  note: 'Hinweiszahl anhand dokumentierter Autorenentscheidungen nachgeführt; keine neue Prüfung. Prüfstand,
-    Fingerabdrücke und Ergebnis unverändert. Einziger offener Punkt: endgültiger Probesatz mit vorgesehenen
-    Schriften und Sichtkontrolle aller Seiten vor Veröffentlichung. Pub.-140-Recherchebasis akzeptiert;
-    vollständiger Originalabgleich weiterhin nicht nachgewiesen.'
+  note: 'Hinweiszahl anhand dokumentierter Autorenentscheidungen nachgeführt; keine neue Prüfung. Prüfstand, Fingerabdrücke und Ergebnis unverändert. Einziger offener Punkt: endgültiger Probesatz mit vorgesehenen Schriften und Sichtkontrolle aller Seiten vor Veröffentlichung. Pub.-140-Recherchebasis akzeptiert; vollständiger Originalabgleich weiterhin nicht nachgewiesen.'
+- id: pr-058
+  kind: structure
+  scope:
+  - ch-03-stroemung-und-wasserstand
+  date: '2026-12-06'
+  result: passed
+  time: '22:46'
+  commit: fbd96db164328e60a4d003f90eae66c0855ae0b1
+  digests:
+    sec-03-01-kuestenstroeme: sha256:07ab563387a83f21
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:880f317862fab1cc
+  report: editorial/kapitel-2-lektorat-2026-12-06.md
+  note: Nachtrag der im Chat durchgeführten Prüfung, kein neuer Prüflauf; Grenzen siehe Bericht.
+  notes: 0
+- id: pr-059
+  kind: language
+  scope:
+  - ch-03-stroemung-und-wasserstand
+  date: '2026-12-06'
+  result: passed
+  time: '22:46'
+  commit: fbd96db164328e60a4d003f90eae66c0855ae0b1
+  digests:
+    sec-03-01-kuestenstroeme: sha256:07ab563387a83f21
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:880f317862fab1cc
+  report: editorial/kapitel-2-lektorat-2026-12-06.md
+  note: Nachtrag der im Chat durchgeführten Prüfung, kein neuer Prüflauf; Grenzen siehe Bericht.
+  notes: 0
+- id: pr-060
+  kind: proofreading
+  scope:
+  - ch-03-stroemung-und-wasserstand
+  date: '2026-12-06'
+  result: passed
+  time: '22:46'
+  commit: fbd96db164328e60a4d003f90eae66c0855ae0b1
+  digests:
+    sec-03-01-kuestenstroeme: sha256:07ab563387a83f21
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:880f317862fab1cc
+  report: editorial/kapitel-2-lektorat-2026-12-06.md
+  note: Nachtrag der im Chat durchgeführten Prüfung, kein neuer Prüflauf; Grenzen siehe Bericht.
+  notes: 0
+- id: pr-061
+  kind: analysis:fact_check
+  scope:
+  - ch-03-stroemung-und-wasserstand
+  date: '2026-12-06'
+  result: incomplete
+  time: '22:46'
+  commit: fbd96db164328e60a4d003f90eae66c0855ae0b1
+  digests:
+    sec-03-01-kuestenstroeme: sha256:07ab563387a83f21
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:880f317862fab1cc
+  report: editorial/kapitel-2-faktenabgleich-2026-12-06.md
+  note: Nachtrag der im Chat durchgeführten Prüfung, kein neuer Prüflauf; Grenzen siehe Bericht.
+  notes: 2
