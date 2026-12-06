@@ -160,3 +160,10 @@ entries:
   by: chillyconcane
   commit: 0c22a4d51a099b5a3e33c50ff57010a9a2178103
   note: 'content_sha256=d741295fa65cbe268a712fb69a9527e01ff25c46d03cd60bb7f05e4da3c4cd09'
+- kind: chapter
+  id: ch-02-wind-und-wetter
+  action: granted
+  at: '2026-12-06T20:44:47.408Z'
+  by: chillyconcane
+  commit: 255cfa0234cbb4202924120c18bd196134e2a615
+  note: 'Kapitelabschluss auf ausdrücklichen Auftrag.'
