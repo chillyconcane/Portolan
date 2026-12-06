@@ -17,7 +17,7 @@ Die Grundlagen aus den beiden Ausgangsbänden zusammenführen und Quellen kenntl
 
 ## Kurzbeschreibung
 
-Arbeitsfassung; Quellenabgleich und Vollständigkeitsprüfung laufen.
+[e] Nevera/Neverin, Gewitterentwicklung, Böen und Schutz von Schiff und Besatzung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
