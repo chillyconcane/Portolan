@@ -13,6 +13,7 @@ Grundlagen nachvollziehbar darstellen und den Quellenstand kennzeichnen.
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 5.1 | Gefahren und aktuelle Warnungen | `writing` |
+| 5.2 | Schutzgebiete/Verkehrstrennungsgebiete | `planned` |
 
 ## Kapitelstatus
 

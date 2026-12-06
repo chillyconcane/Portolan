@@ -155,6 +155,9 @@ structure:
     - id: sec-05-01-gefahren-und-aktuelle-warnungen
       title: "Gefahren und aktuelle Warnungen"
       path: chapters/05-gefahren-und-schutzgebiete/sections/01-gefahren-und-aktuelle-warnungen.md
+    - id: sec-05-02-schutzgebiete-verkehrstrennungsgebiete
+      title: "Schutzgebiete/Verkehrstrennungsgebiete"
+      path: chapters/05-gefahren-und-schutzgebiete/sections/02-schutzgebiete-verkehrstrennungsgebiete.md
   - id: ch-06-laender-und-formalitaeten
     title: "Länder und Formalitäten"
     path: chapters/06-laender-und-formalitaeten
