@@ -77,18 +77,18 @@ checks:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: unknown
-  note: 'Strukturlektorat im Gespräch beauftragt und bearbeitet; Prüfbericht, genaues Ergebnis und geprüfte Textfassung nicht dokumentiert. Nachgetragen ohne Fingerabdruck; Aktualität unbekannt.'
+  note: 'Strukturlektorat im Gespräch am 06.12.2026 durchgeführt; festgestellte Hinweise wurden anschließend bearbeitet. Das genaue Einzelergebnis, ein Prüfbericht und die geprüfte Textfassung sind nicht dokumentiert. Nachgetragen ohne Fingerabdruck; Aktualität unbekannt.'
 - id: pr-007
   kind: language
   scope:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: unknown
-  note: 'Sprachlektorat im Gespräch beauftragt und bearbeitet; Prüfbericht, genaues Ergebnis und geprüfte Textfassung nicht dokumentiert. Nachgetragen ohne Fingerabdruck; Aktualität unbekannt.'
+  note: 'Sprachlektorat im Gespräch am 06.12.2026 durchgeführt; festgestellte Hinweise wurden anschließend bearbeitet. Das genaue Einzelergebnis, ein Prüfbericht und die geprüfte Textfassung sind nicht dokumentiert. Nachgetragen ohne Fingerabdruck; Aktualität unbekannt.'
 - id: pr-008
   kind: proofreading
   scope:
   - ch-02-wind-und-wetter
   date: '2026-12-06'
   result: unknown
-  note: 'Schlusslektorat im Gespräch beauftragt und bearbeitet; Prüfbericht, genaues Ergebnis und geprüfte Textfassung nicht dokumentiert. Nachgetragen ohne Fingerabdruck; Aktualität unbekannt.'
+  note: 'Schlusslektorat im Gespräch am 06.12.2026 durchgeführt; festgestellte Hinweise wurden anschließend bearbeitet. Das genaue Einzelergebnis, ein Prüfbericht und die geprüfte Textfassung sind nicht dokumentiert. Nachgetragen ohne Fingerabdruck; Aktualität unbekannt.'
