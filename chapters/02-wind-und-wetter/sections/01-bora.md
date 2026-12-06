@@ -52,3 +52,9 @@ Nach dem veröffentlichten Sendeplan werden die Meldungen zu folgenden Zeiten au
 Die verwendeten UKW-Kanäle unterscheiden sich je nach Küstenfunkstelle und Senderstandort. Kanal und Sendezeiten vor dem Törn anhand der aktuellen Veröffentlichungen von Plovput und der gültigen nautischen Unterlagen prüfen; Empfang ist von Standort und Funkbedingungen abhängig. Split Radio verbreitet Sicherheitsmeldungen auch über NAVTEX. [@src-plovput-msi]
 
 Der Wetterbericht ist keine bloße Bestätigung des ursprünglichen Plans. Zeichnen sich stärkere Böen oder ungünstige Bedingungen ab, kann es notwendig sein, den Törn kurzfristig zu ändern, abzukürzen oder einen geeigneten Ausweich- beziehungsweise Nothafen anzulaufen. Solche Möglichkeiten sollten schon vor dem Auslaufen anhand der Route und der erwarteten Windrichtung überlegt und unterwegs neu bewertet werden. Ein Hafen oder Ankerplatz muss auch bei der zu erwartenden Wind- und Seegangslage erreichbar und geeignet sein. Eine windgeschützte Wasserfläche allein schließt heftige Böen nicht aus. [@src-nga-pub132-2026, Abschn. 11.37]
+
+### Wenn der Übergabetermin den Törn bestimmt
+
+Ein Skipper wollte seine Charteryacht rechtzeitig zur Übergabe zurückbringen. Obwohl ihm die Wettervorhersage bekannt war, entschied er sich, bei Bora den Kvarner zu queren. Die Bedingungen waren schwer, die gesamte Besatzung wurde seekrank. Schließlich barg ein Frachter die Menschen von Bord; die Yacht wurde aufgegeben. Bei der Bergung kam ein Mensch ums Leben. Zwei Tage später wurde die Yacht in Italien gefunden.
+
+Dieser Vorfall liegt zwar Jahre zurück, er zeigt aber, wie groß der Druck eines festen Rückgabetermins werden kann. Ein solcher Termin ändert weder die Wetterlage noch die Möglichkeiten von Schiff und Besatzung. Ein Törnplan braucht deshalb auch die Möglichkeit, eine Querung abzubrechen, in einen geeigneten Hafen auszuweichen und die Übergabe zu verschieben. Kein Übergabetermin ist wichtiger als ein Menschenleben.

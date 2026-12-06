@@ -10,3 +10,5 @@ Stand: 06.12.2026. Abgleich für den Manuskriptentwurf; keine unabhängige fachl
 - Offen: unabhängige nautisch-meteorologische Prüfung und ausdrücklicher Abschnittsabschluss.
 - ARPA FVG, Appunti di meteorologia, Abschnitt d.6: starke böige Bora bei schönem Wetter möglich. https://www.meteo.fvg.it/pubblicazioni/appunti_meteo_fvg.pdf
 - Plovput, Maritime Safety Information und Coast Radio Stations, abgerufen 06.12.2026: Küstenfunkstellen, Inhalt der MSI, UKW-Sendezeiten in UTC, Kanäle und NAVTEX. Sendeplan und Kanäle vor Veröffentlichung erneut prüfen: https://www.plovput.hr/en/radio-service/maritime-safety-information-msi und https://www.plovput.hr/en/radio-service/coast-radio-stations
+
+- Fallbegebenheit Kvarner: persönliche Mitteilung des Benutzers über ein späteres Gespräch mit dem beteiligten Skipper; Zeitpunkt nach Erinnerung Ende der 2000er-Jahre. Einzelheiten sind bislang nicht unabhängig überprüft.
