@@ -1,0 +1,20 @@
+bericht: editorial/kapitel-2-faktenabgleich-2026-12-06.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-01-kuestenstroeme
+  art: fakt
+  schweregrad: mittel
+  befund: Erneuter editionsgenauer Originalabgleich der lokalen NGA-Stromangaben und
+    der Stromast-Aussage nicht abgeschlossen.
+  richtung: Zugängliche Originalausgaben mit Fundstellen abgleichen; dokumentierte
+    Pub.-140-Rechercheentscheidung beibehalten.
+  status: offen
+- id: b-002
+  abschnitt: sec-03-02-gezeiten-wind-und-einfahrten
+  art: fakt
+  schweregrad: mittel
+  befund: Amtliche Originalbelege zu Höhenbezug, Messzeitraum, Seiche und Lagunengezeiten
+    wegen Schutzseiten bzw. HTTP 503 nicht erneut verifiziert.
+  richtung: Zitierte amtliche Fachtexte nach Wiederherstellung des Zugriffs direkt
+    abgleichen.
+  status: offen
