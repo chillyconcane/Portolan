@@ -29,7 +29,7 @@ Siehe research/zusammenfuehrung.md und research/scirocco-quellenabgleich-2026-12
 
 Der Scirocco, an der kroatischen Küste Jugo genannt, weht in der Adria vorwiegend aus Südost. Seine Richtung gab ihm den kroatischen Namen: *jug* bedeutet Süden. [@src-hr-jugo-name] Er gehört zu einer südlichen Luftströmung; die Küstengebirge lenken den Wind in Richtung der länglichen Adria. An der mittleren und südlichen Adria tritt er häufiger und stärker auf als im Norden. [@src-web-dhmz-climate]
 
-Eine mögliche Entstehungslage ist ein Tiefdruckgebiet im Mittelmeerraum: Vor dessen Kaltfront strömt warme Luft aus südlichen Richtungen zur Adria. Auf ihrem Weg über das Mittelmeer nimmt sie Feuchtigkeit auf. Jugo kann dadurch feuchte, trübe Witterung, Regen und eingeschränkte Sicht mit sich bringen. Das ist bei der Ansteuerung von Küsten und Häfen zu berücksichtigen. [@src-nga-pub140-2025, Mittelmeer, S. 435; @src-nga-pub131-2025, Abschn. 17.12; @src-arso-climate; @src-nga-pub132-2026, Abschn. 9.1]
+Eine mögliche Entstehungslage ist ein Tiefdruckgebiet im Mittelmeerraum: Vor dessen Kaltfront strömt warme Luft aus südlichen Richtungen zur Adria. Auf ihrem Weg über das Mittelmeer nimmt sie Feuchtigkeit auf. Jugo kann dadurch feuchte, trübe Witterung, Regen und eingeschränkte Sicht mit sich bringen. Das ist bei der Ansteuerung von Küsten und Häfen zu berücksichtigen. [@src-nga-pub140-2025, Mittelmeer, S. 435; @src-nga-pub131-2025, Abschn. 17.12; @src-arso-climate; @src-nga-pub132-2020-stand2024, S. 147, Abschn. 9.1]
 
 Die Feuchtigkeit macht sich auch an Land bemerkbar: Ist die relative Luftfeuchtigkeit hoch, trocknet Wäsche im Freien schlecht – ein Grund, sie bei solchem Jugo nicht draußen aufzuhängen.
 
@@ -39,7 +39,7 @@ Weht der Scirocco längere Zeit entlang der Adria, kann der Wind auf einer groß
 
 Läuft der vom Jugo aufgebaute Seegang in flacheres Wasser, verändert sich die Welle: Sie wird langsamer und kürzer, kann dabei höher und steiler werden und schließlich brechen. Besonders vor Untiefen und Hafeneinfahrten kann sich die See dadurch deutlich verschärfen – nicht nur in der flachen Nordadria. [@src-usgs-wave-shoaling]
 
-In Teilen der Ostadria können starke Winde aus südlichen Richtungen und raue See auftreten. In Mitteldalmatien kann der Scirocco kräftig durch die Kanäle zwischen den Inseln wehen und Nebel die Sicht verschlechtern. Die Bedingungen auf der offenen See, in den Kanälen und vor einer Hafeneinfahrt können sich daher deutlich unterscheiden. [@src-nga-pub132-2026, Abschn. 9.1 und 10.1]
+In Teilen der Ostadria können starke Winde aus südlichen Richtungen und raue See auftreten. In Mitteldalmatien kann der Scirocco kräftig durch die Kanäle zwischen den Inseln wehen und Nebel die Sicht verschlechtern. Die Bedingungen auf der offenen See, in den Kanälen und vor einer Hafeneinfahrt können sich daher deutlich unterscheiden. [@src-nga-pub132-2020-stand2024, S. 147 und 163, Abschn. 9.1 und 10.1]
 
 ### Wasserstau und Acqua alta
 

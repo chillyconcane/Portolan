@@ -1,0 +1,11 @@
+bericht: editorial/nachpruefung-abschnitt-1-2-2026-12-06.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-02-weitere-winde-und-gewitter
+  art: fakt
+  schweregrad: mittel
+  befund: Manuskript zitiert Ausgabe 2026, direkt geprüft wurde Ausgabe 2020 mit Berichtigungsstand
+    2024.
+  richtung: Nach ausdrücklichem Wiederöffnen beide NGA-132-Zitate in Abschnitt 1.2
+    auf Ausgabe 2020, Stand 2024 umgestellt; Fundstellen S. 147 und 163 geprüft.
+  status: erledigt

@@ -58,7 +58,7 @@ ai_providers:
 workflow:
   current_phase: "writing"
   current_chapter_id: ch-02-wind-und-wetter
-  current_section_id: sec-02-04-gewitter
+  current_section_id: sec-02-01-bora
   require_section_writing_approval: true
   require_section_approval: true
   require_chapter_approval: true
@@ -174,3 +174,10 @@ public:
   search: true
   feedback: "off"
   theme: revier
+
+sources:
+  enabled: true
+  bibliography:
+    enabled: true
+    scope: cited
+    title: "Für die Recherche verwendete Quellen"

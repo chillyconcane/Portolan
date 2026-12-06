@@ -31,3 +31,24 @@ Stand: 06.12.2026. Abgleich für den Manuskriptentwurf; keine unabhängige fachl
 
 - Fallstudie zur Nordadria: bei einer untersuchten Bora nachts stärkerer und tagsüber schwächerer Wind; daraus ergibt sich kein allgemeingültiger Zeitplan. https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2014JD022626
 - In den geprüften Fachquellen wurden „Tagbora“ und „Nachtbora“ nicht als eindeutig definierte eigenständige meteorologische Boraformen nachgewiesen; dies schließt regionale Verwendung nicht aus.
+
+
+## Nachprüfung und Quellenkorrektur
+
+Ungespeicherter Vorschlag zur Durchsicht, keine Änderung des abgeschlossenen Abschnitts.
+
+- Moralischer Schlusssatz zur Streichung vorbereitet; konkrete Törnempfehlung bleibt erhalten.
+- Alle fünf NGA-2026-Verweise zur Umstellung auf zugängliche Belege vorbereitet. Keine ungeprüfte Übertragung von Abschnittsnummern zwischen Ausgaben.
+- NGA 132, 16. Auflage 2020, berichtigt bis 06.04.2024: S. 147 / 9.1 (Bora-Richtung, Saison, beide Küsten); S. 177 / 11.1 (Böen am Velebitkanal); S. 190 / 11.42 (Bakar, plötzliche Bora und trotz geschütztem Becken gefährliche Hangwinde). PDF-Seiten 145, 174 und 187. Quelle ist die in dieser Unterhaltung gelesene Drive-PDF.
+- Für Sturmstärke Gohm et al. 2008 (DOI 10.1002/qj.206) statt eines unpassenden NGA-Verweises: Autorenabstract bestätigt Bodenwind über 20 m/s sowie mehrere Stunden versetztes Einsetzen nahe Rijeka. https://elib.dlr.de/53702/
+- Redundanten nicht erneut überprüfbaren Pub.-140-Beleg bei weißer/schwarzer Bora zur Entfernung vorbereitet; EUMeTrain als bereits direkt geprüfter Beleg bleibt stehen. https://www.resources.eumetrain.org/satmanu/CMs/Bora/print.htm
+- ARPA FVG, Il vento (2023), S. 14: ENE-Richtung bei Triest und ausgeprägte Böigkeit direkt bestätigt. https://www.meteo.fvg.it/clima/clima_fvg/schede/V/CLIMA-FVG-VIAVAS_SCHEDA_V.pdf
+- Telišman Prtenjak et al. 2015, Abschnitt 3.2: nächtlich stärkere Bora und Abschwächung am Tag in konkreter Fallstudie bestätigt. https://doi.org/10.1002/2014JD022626
+- Unfallbericht APA/Der Standard vom 29.09.2004 und ESYS-Nachricht vom 28.09.2004 erneut eingesehen. Route, zweistufige Rettung, Todesfall und Fund bei Ravenna stützen den sachlichen Bericht; Namen und Einzelheiten unterscheiden sich zwischen Meldungen. Persönliche Auskunft des Skippers bleibt als Autorenerinnerung gekennzeichnet und ist nicht unabhängig bestätigt. https://www.derstandard.at/story/1806458/nach-tod-von-steirerin-segelboot-vor-italiens-kueste-gefunden ; https://www.esys.org/news/sos_0409.html
+
+Grenzen: keine vollständige Neuprüfung aller Quellen des übrigen Kapitels; persönliche Beobachtung der Fallböe nicht unabhängig belegt. F2 nicht pauschal als vollständiger Kapitel-Faktencheck erledigt melden. Im Vorschlag werden allein die zu 1.1 konkret geklärten NGA-Beleglücken und die moralische Schlussformel behandelt. Vor Anwendung ist nach den Repository-Freigaberegeln das ausdrückliche Wiederöffnen erforderlich. Keine Änderungen an Manuskript, Freigaben oder Prüfprotokoll gespeichert.
+
+Ausführung auf ausdrücklichen Auftrag: Abschnitt 1.1 wieder geöffnet; vorbereitete Korrekturen gespeichert. Die Vorbereitungs-/Ausstehendvermerke oben sind für diese Korrekturen erledigt. Keine neue Abschnittsfreigabe.
+
+
+Autorenbestätigung im Chat am 06.12.2026: Die anschauliche Beschreibung des glatten Wasserflecks und des Sprühwassers bei einer Fallböe beruht auf eigener Beobachtung des Autors. Keine unabhängig belegte allgemeine Erkennungsregel.

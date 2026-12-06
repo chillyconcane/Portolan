@@ -1,0 +1,19 @@
+bericht: editorial/fakten-und-satzkontrolle-kapitel-1-2026-12-06.md
+befunde:
+- id: b-001
+  abschnitt: book
+  art: fakt
+  schweregrad: mittel
+  befund: Originalabgleich von NGA Pub. 140 insbesondere S. 434–435 weiterhin offen.
+  richtung: 'Autor akzeptiert die dokumentierte Recherchebasis: indexierte Textfassung,
+    vollständiges PDF nicht zugänglich, Auflage/Berichtigungsstand nicht am Original
+    verifiziert. Keine Behauptung einer vollständigen Originalprüfung.'
+  status: entschieden
+- id: b-002
+  abschnitt: book
+  art: aufbau
+  schweregrad: mittel
+  befund: Probesatz nur mit Ersatzschrift und stichprobenweiser Sichtkontrolle; endgültige
+    Layoutabnahme offen.
+  richtung: Mit vorgesehener Schrift neu setzen und alle Seiten kontrollieren.
+  status: offen
