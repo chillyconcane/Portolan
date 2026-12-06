@@ -1,0 +1,21 @@
+bericht: editorial/kapitel-1-nachpruefung-2026-12-06.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-01-bora
+  schweregrad: wesentlich
+  art: ton
+  befund: Erklärende Moral am Ende der Unfallpassage widerspricht der allgemeinen
+    Qualitätsregel.
+  alt: Kein Übergabetermin ist wichtiger als ein Menschenleben.
+  richtung: Letzten Satz streichen; Unfallpassage und konkrete Törnplanung erhalten.
+    Abschnitt zuvor ausdrücklich wieder öffnen.
+  status: offen
+- id: b-002
+  abschnitt: sec-02-01-bora
+  schweregrad: mittel
+  art: fakt
+  befund: Weiterhin Verweise auf nicht zugängliche NGA-Ausgabe 2026; nicht alle weiteren
+    Originalquellen erneut geprüft.
+  richtung: Verfügbare Originalausgaben und genaue Belegstellen prüfen; bestätigte
+    Belege editionsgenau zuordnen.
+  status: offen
