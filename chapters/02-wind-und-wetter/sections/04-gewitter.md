@@ -49,7 +49,11 @@ Ein rechtzeitig erreichbarer Hafen oder ein geeigneter Schutzplatz ist das erste
 
 Eine schnell ziehende Gewitterzelle ist mit einer Segelyacht kaum oder gar nicht abzuhängen. Ob seitliches Ausweichen aus ihrer Zugbahn noch möglich ist, hängt von Entfernung, Geschwindigkeit, Entwicklung und verfügbarem Seeraum ab. Bilden sich weitere Zellen oder läuft die Böenfront voraus, kann sich die Lage rasch ändern.
 
-Segler müssen die Segelfläche rechtzeitig verkleinern oder die Segel vollständig bergen – bevor die Böen eintreffen. Die Besatzung legt Rettungswesten an und sichert die Ausrüstung. Ist ein Schutzplatz nicht mehr rechtzeitig erreichbar, braucht das Schiff ausreichend Seeraum und Abstand zu einer möglichen Leeküste. [@src-usna-sailing-lightning; @src-nws-marine-weather-safety]
+Segler müssen die Segelfläche rechtzeitig verkleinern oder die Segel vollständig bergen – bevor die Böen eintreffen. Die Besatzung legt Rettungswesten an und sichert die Ausrüstung. An Deck bleiben nur die Personen, die dort für die sichere Führung und notwendigen Manöver gebraucht werden. Sie tragen einen Sicherheitsgurt mit Lifeline und haken sich an einem geeigneten festen Punkt ein. Länge der Lifeline und Anschlagpunkt müssen so gewählt sein, dass ein Sturz über Bord möglichst verhindert wird. [@src-usna-sailing-lightning; @src-nws-marine-weather-safety; @src-rya-safety-lines]
+
+Bei Blitzgefahr Metallteile und elektrische Geräte möglichst nicht berühren – auch nicht unter Deck. Besonders Abstand zu Mast, Wanten und deren Befestigungen halten. Wer nicht an Deck gebraucht wird, bleibt nach Möglichkeit unter Deck. [@src-nws-boating-thunderstorms; @src-usna-sailing-lightning]
+
+Ist ein Schutzplatz nicht mehr rechtzeitig erreichbar, braucht das Schiff ausreichend Seeraum und Abstand zu einer möglichen Leeküste.
 
 Auf dem Wasser kann die herannahende Böe als walzenartig wirkender Bereich aus aufgewühltem Wasser und Gischt sichtbar werden.
 

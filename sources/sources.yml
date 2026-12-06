@@ -669,3 +669,17 @@ references:
       - 6
   gw:
     kind: web
+
+- id: src-rya-safety-lines
+  type: webpage
+  title: 'Safety Lines: Clipping On'
+  author:
+  - literal: Royal Yachting Association
+  URL: 'https://www.rya.org.uk/water-safety/safety-equipment/safety-lines/'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
