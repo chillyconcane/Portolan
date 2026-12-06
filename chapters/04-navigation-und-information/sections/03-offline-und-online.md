@@ -22,7 +22,7 @@ Offen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Werden in separaten Laufdateien dokumentiert.
+Rechercheergebnisse für die spätere Ausarbeitung stehen in research/navigation-wetterdienste-2026-12-06.md. Schreiben ist für diesen Abschnitt noch nicht freigegeben.
 
 ## Manuskript
 

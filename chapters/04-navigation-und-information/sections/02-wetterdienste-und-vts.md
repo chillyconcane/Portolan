@@ -29,4 +29,12 @@ Der kroatische Wetterdienst DHMZ stellt einen Seewetterbericht für Kleinfahrzeu
 
 Die slowenische Seeverwaltung betreibt Koper VTS für slowenische innere und territoriale Gewässer. Das veröffentlichte Merkblatt unterscheidet nach Schiffsgröße und Art, welche Fahrzeuge teilnehmen müssen. Die dort aufgeführten Kanäle und Meldeverfahren sind vor der Fahrt auf Aktualität und Anwendbarkeit zu prüfen. [@src-web-si-koper-vts]
 
-[RECHERCHIERE: Italienische Wetterdientse, für den südosten ggf. griechische]
+### Weitere amtliche Wetterdienste
+
+Für die slowenische Küste veröffentlicht der staatliche Wetterdienst ARSO Küstenprognosen und Modellvorhersagen für die Adria. [@src-arso-coast; @src-arso-adria]
+
+Der italienische Wetterdienst der Aeronautica Militare veröffentlicht den Seewetterbericht METEOMAR für das Mittelmeer. Er enthält Warnungen, eine Übersicht der Wetterlage, Vorhersagen für die Seegebiete und einen Ausblick. Sturmwarnungen werden auch auf Englisch veröffentlicht. [@src-meteoam-meteomar; @src-meteoam-gale]
+
+Für den südöstlichen Anschluss gibt der griechische Wetterdienst HNMS Seevorhersagen für den östlichen Mittelmeerraum heraus. Welches Seegebiet die geplante Route abdeckt, ist im jeweiligen Bericht zu prüfen. [@src-hnms-marine]
+
+Für Albanien ist eine geeignete amtliche Seewetterquelle noch zu prüfen. [QUELLE PRÜFEN: amtliche Seewetterberichte Albanien]
