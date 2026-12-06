@@ -57,8 +57,8 @@ ai_providers:
     require_web_research_for_research_role: true
 workflow:
   current_phase: writing
-  current_chapter_id: ch-01-grado-und-monfalcone
-  current_section_id: sec-01-01-ueberblick
+  current_chapter_id: ch-10-medulin-und-kap-kamenjak
+  current_section_id: sec-10-02-rt-kamenjak
   require_section_writing_approval: true
   require_section_approval: true
   require_chapter_approval: true
@@ -76,6 +76,7 @@ typesetting:
   toc: true
   toc_depth: 1
 structure:
+  subsections: true
   chapters:
   - id: ch-01-grado-und-monfalcone
     title: Grado und Monfalcone
