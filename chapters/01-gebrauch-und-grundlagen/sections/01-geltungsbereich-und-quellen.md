@@ -17,7 +17,7 @@ Die Grundlagen aus den beiden Ausgangsbänden zusammenführen und Quellen kenntl
 
 ## Kurzbeschreibung
 
-Geltungsbereich, Aufbau und Quellen des Adria-Überblicks sowie Hinweise zur Verwendung.
+[e] Geltungsbereich, Aufbau und Quellen des Adria-Überblicks sowie Hinweise zur Verwendung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -33,4 +33,4 @@ Grundlage der Bearbeitung sind die beiden bisherigen Portolan-Überblicksbände 
 
 Für die Planung und Durchführung einer Fahrt sind aktuelle amtliche Seekarten und Leuchtfeuerverzeichnisse ebenso heranzuziehen wie die geltenden Nachrichten für Seefahrer, Wetterwarnungen und örtliche Bestimmungen. Dieses Buch kann sie nicht ersetzen.
 
-Der Band wird noch bearbeitet. Angaben und örtliche Regeln sind vor ihrer Verwendung mit den zuständigen Stellen abzugleichen.
+Angaben und örtliche Regeln sind vor ihrer Verwendung mit den zuständigen Stellen abzugleichen.
