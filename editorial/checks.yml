@@ -193,3 +193,93 @@ checks:
   report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
   note: 'Kapitelinterne Qualität und Konsistenz; Umfang und Grenzen siehe Bericht.'
   notes: 2
+- id: pr-016
+  kind: analysis:fact_check
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: passed_with_notes
+  commit: 'beeaaa157823ba49001b61727871b9147cbae59e'
+  digests:
+    sec-02-01-bora: 'sha256:59bc85a4515f34de'
+    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
+    sec-02-03-maestral: 'sha256:fa4039f294294e78'
+    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+  report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
+  note: 'Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine neue Prüfung.'
+  notes: 1
+- id: pr-017
+  kind: analysis:nautical
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: passed_with_notes
+  commit: 'beeaaa157823ba49001b61727871b9147cbae59e'
+  digests:
+    sec-02-01-bora: 'sha256:59bc85a4515f34de'
+    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
+    sec-02-03-maestral: 'sha256:fa4039f294294e78'
+    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+  report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
+  note: 'Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine neue Prüfung.'
+  notes: 1
+- id: pr-018
+  kind: structure
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: passed
+  commit: 'beeaaa157823ba49001b61727871b9147cbae59e'
+  digests:
+    sec-02-01-bora: 'sha256:59bc85a4515f34de'
+    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
+    sec-02-03-maestral: 'sha256:fa4039f294294e78'
+    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+  report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
+  note: 'Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine neue Prüfung.'
+  notes: 1
+- id: pr-019
+  kind: language
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: passed
+  commit: 'beeaaa157823ba49001b61727871b9147cbae59e'
+  digests:
+    sec-02-01-bora: 'sha256:59bc85a4515f34de'
+    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
+    sec-02-03-maestral: 'sha256:fa4039f294294e78'
+    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+  report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
+  note: 'Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine neue Prüfung.'
+  notes: 1
+- id: pr-020
+  kind: proofreading
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: passed
+  commit: 'beeaaa157823ba49001b61727871b9147cbae59e'
+  digests:
+    sec-02-01-bora: 'sha256:59bc85a4515f34de'
+    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
+    sec-02-03-maestral: 'sha256:fa4039f294294e78'
+    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+  report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
+  note: 'Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine neue Prüfung.'
+  notes: 1
+- id: pr-021
+  kind: quality_correction
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: passed_with_notes
+  commit: 'beeaaa157823ba49001b61727871b9147cbae59e'
+  digests:
+    sec-02-01-bora: 'sha256:59bc85a4515f34de'
+    sec-02-02-weitere-winde-und-gewitter: 'sha256:225281ba80de41e8'
+    sec-02-03-maestral: 'sha256:fa4039f294294e78'
+    sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
+  report: editorial/kapitel-02-erneute-pruefung-2026-12-06.md
+  note: 'Hinweiszahl nach bereits getroffener Maestral-Entscheidung aktualisiert; keine neue Prüfung.'
+  notes: 1
