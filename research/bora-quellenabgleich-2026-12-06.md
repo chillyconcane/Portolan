@@ -49,3 +49,6 @@ Ungespeicherter Vorschlag zur Durchsicht, keine Änderung des abgeschlossenen Ab
 Grenzen: keine vollständige Neuprüfung aller Quellen des übrigen Kapitels; persönliche Beobachtung der Fallböe nicht unabhängig belegt. F2 nicht pauschal als vollständiger Kapitel-Faktencheck erledigt melden. Im Vorschlag werden allein die zu 1.1 konkret geklärten NGA-Beleglücken und die moralische Schlussformel behandelt. Vor Anwendung ist nach den Repository-Freigaberegeln das ausdrückliche Wiederöffnen erforderlich. Keine Änderungen an Manuskript, Freigaben oder Prüfprotokoll gespeichert.
 
 Ausführung auf ausdrücklichen Auftrag: Abschnitt 1.1 wieder geöffnet; vorbereitete Korrekturen gespeichert. Die Vorbereitungs-/Ausstehendvermerke oben sind für diese Korrekturen erledigt. Keine neue Abschnittsfreigabe.
+
+
+Autorenbestätigung im Chat am 06.12.2026: Die anschauliche Beschreibung des glatten Wasserflecks und des Sprühwassers bei einer Fallböe beruht auf eigener Beobachtung des Autors. Keine unabhängig belegte allgemeine Erkennungsregel.
