@@ -17,7 +17,7 @@ Die Grundlagen aus den beiden Ausgangsbänden zusammenführen und Quellen kenntl
 
 ## Kurzbeschreibung
 
-Arbeitsfassung; Quellenabgleich und Vollständigkeitsprüfung laufen.
+[e] Entstehung, weiße und schwarze Bora, Wetterwechsel, Vorzeichen und Törnplanung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,8 +25,60 @@ Siehe research/zusammenfuehrung.md.
 
 ## Manuskript
 
-Die Bora ist ein kalter, trockener Wind aus nördlichen bis nordöstlichen Richtungen. Die NGA beschreibt ihn als besonders kräftig dort, wo Gebirge steil zur Küste abfallen; er ist an beiden Seiten der Adria spürbar und tritt im Sommer seltener und meist schwächer auf. [@src-nga-pub132-2020-stand2024, S. 147, Abschn. 9.1]
+### Der Wind und seine Wirkung
 
-Die Ausgangsbände ergänzen dazu unterschiedliche Küstenperspektiven: An der Ostküste kann das Gelände Böen bündeln; an der italienischen Küste kann sich über die Adria aufgebauter Seegang auf Zufahrten auswirken. Für Otranto beschreibt die NGA eine besonders im Winter kräftige Bora in der Ansteuerung. [@src-nga-pub131-2025, S. 421, Abschn. 17.4]
+Die Bora ist ein kalter, trockener Wind, der in großen Teilen der Adria aus Nord bis Nordost weht. An der Küste von Triest kommt sie häufig aus Ostnordost. Sie tritt besonders in der kühleren Jahreszeit auf; im Sommer ist sie seltener und meist schwächer. Auch dann kann sie für kleine Fahrzeuge gefährlich werden. [@src-nga-pub132-2026, Abschn. 9.1; @src-arpa-fvg-wind, S. 14]
 
-Der kroatische Wetterdienst DHMZ veröffentlicht einen eigenen Seewetterbericht für Kleinfahrzeuge. Vor der Fahrt sind die zum Zeitpunkt gültigen Gebietsprognosen und Warnungen maßgeblich. [@src-web-dhmz-marine]
+Kennzeichnend sind die Böen. Wo Berge steil zur Küste abfallen, kann die Bora besonders heftig werden; Gelände und Einschnitte beeinflussen, wo der Wind durchgreift. Unter dem Velebit können starke Böen die Navigation im Velebitkanal erschweren. Auch bei Triest ist die Bora ausgeprägt böig. Eine Angabe zum mittleren Wind allein beschreibt die Belastung durch die Böen deshalb nicht ausreichend. [@src-nga-pub132-2026, Abschn. 9.1 und 11.1; @src-arpa-fvg-wind, S. 14]
+
+Wie heftig die Bora werden kann, zeigen gemessene Böenspitzen: An der Wetterstation Split-Marjan wurden im Zeitraum 2005 bis 2024 rund **176 km/h** registriert. Die höchste vom kroatischen Wetterdienst genannte Messung liegt noch deutlich darüber: An der Maslenica-Brücke erreichte eine Böe im Dezember 1998 **248 km/h**. [@src-dhmz-split-extreme; @src-web-dhmz-climate]
+
+Einschnitte und Pässe im Küstengebirge, durch die sich die Bora zur Küste hin bündelt, werden auch **Borapforten** genannt. In ihrem Einflussbereich können besonders heftige Böen auftreten; ihre Wirkung ist bei der Routenplanung zu berücksichtigen. [@src-eumetrain-bora; @src-gohm-bora-2008]
+
+Die Bora ist an beiden Seiten der Adria zu spüren. Wind und Seegang können sich örtlich deutlich unterscheiden: Bei der Planung einer Querung und der Ansteuerung einer Küste sind deshalb die Bedingungen auf der gesamten Strecke und an der geplanten Einfahrt zu berücksichtigen. [@src-nga-pub132-2026, Abschn. 9.1]
+
+Direkt unter Land bleibt der Anlaufweg für die Wellen kurz; dort kann die See vergleichsweise ruhig aussehen, obwohl heftige Böen über das Wasser fegen. Weiter draußen kann sich mit zunehmendem Anlaufweg mehr Seegang aufbauen. An der italienischen Küste kommt die Bora über das Meer an und ist häufig bereits abgeschwächt – dennoch können dort kräftiger Wind und Seegang die Ansteuerung erschweren.
+
+Trifft eine Fallböe auf das Wasser, kann man ihre Wirkung sehen: Auf der sonst gekräuselten Oberfläche erscheint ein mehrere hundert Meter großer glatter Fleck. An seiner windabgewandten Seite fliegt das Wasser in einem hohen Bogen davon, als käme es aus einer riesigen Sprühflasche.
+
+### Weiße und schwarze Bora: die Wetterlage
+
+Hinter der Bora steht ein Druckgefälle zwischen dem Hinterland und dem Mittelmeerraum. Luft strömt über die Küstengebirge zur Adria; Gebirge, Pässe und Wellenbewegungen in der Luft beeinflussen dabei Stärke und Verteilung der Böen. [@src-eumetrain-bora; @src-web-dhmz-climate]
+
+Bei der **weißen Bora** liegt typischerweise hoher Luftdruck über Mittel- oder Nordosteuropa. Trockene Luft strömt zur Adria; an der Nordadria kann dabei trotz sonnigen, klaren Wetters heftige, böige Bora wehen. Bei der **schwarzen Bora** ist ein Tief über der Adria oder dem zentralen Mittelmeer an der Wetterlage beteiligt. Sie geht häufig mit Wolken und Niederschlag einher; im Winter kann auch Schnee fallen. Beide Formen können stark sein. [@src-arpa-fvg-meteo, Abschnitte d.6–d.7; @src-eumetrain-bora]
+
+Die Stärke der Bora kann sich im Tagesverlauf ändern; sie kann nachts kräftiger und tagsüber schwächer sein. Bezeichnungen wie „Tagbora“ und „Nachtbora“ sollten nicht mit der Einteilung in weiße und schwarze Bora verwechselt werden. Eine feste Ruhezeit ist daraus nicht abzuleiten. [@src-bora-diurnal-study]
+
+### Vom Jugo zur Bora
+
+„Auf Jugo folgt oft Bora“ ist eine nützliche Merkregel. Bei einer passenden Tiefdruck- und Frontenlage kann vor einer Kaltfront Jugo aus Süd bis Südost wehen; nach dem Durchzug kann kalte Luft aus Nordost einströmen und Bora einsetzen. Der Wechsel ist aber keine feste Abfolge bei jedem Jugo. Während ein Tief weiterzieht, kann an einem Teil der Adria bereits Bora wehen, während anderswo noch Jugo herrscht. [@src-arso-climate; @src-eumetrain-bora]
+
+Für die Besatzung kann der Übergang rasch erfolgen: Der Jugo lässt nach, eine kurze Flaute und ein Temperatursturz können folgen, dann setzen Boraböen ein. Böen können Stärke 8 Beaufort und mehr erreichen; weder die Flaute noch diese Abfolge treten jedoch bei jeder Wetterlage gleich auf. Die Gefahr liegt darin, den Windwechsel erst abzuwarten, statt vorher zu handeln. [@src-arso-climate; @src-nga-pub132-2026, Abschn. 11.37]
+
+### Vorzeichen und Törnplanung
+
+Ein Wetterwechsel hat eine meteorologische Vorgeschichte. Wetterlage, Vorhersage und Warnungen können frühzeitig auf die Entwicklung hinweisen; eine Wolkenwalze oder Wolkenkappe über dem Küstengebirge kann ein weiteres Zeichen sein. Sie entsteht jedoch nicht bei jeder Bora und kann fehlen oder verdeckt sein. Auch klarer Himmel schließt heftige Bora nicht aus. [@src-eumetrain-bora; @src-arpa-fvg-meteo, Abschnitt d.6]
+
+Vorhersagen helfen, ein mögliches Zeitfenster und betroffene Gebiete zu erkennen. Zeitpunkt, Stärke und örtliche Ausprägung lassen sich aber nicht für jede Bucht zuverlässig auf wenige Stunden eingrenzen: Eine Untersuchung nahe Rijeka zeigte, dass starke Bora selbst an nahe gelegenen Stellen mehrere Stunden versetzt einsetzen kann. Deshalb Prognosen regelmäßig aktualisieren und die Wetterentwicklung beobachten. Segelführung, Kurs und Ausweichhafen sind frühzeitig anzupassen; wenn die heftigen Böen bereits einsetzen, kann es für das Bergen der Segel oder die sichere Hafeneinfahrt zu spät sein. [@src-gohm-bora-2008]
+
+Vor dem Auslaufen gehören die aktuelle Gebietsprognose und die Windwarnungen für die gesamte vorgesehene Route zur Vorbereitung. Der kroatische Wetterdienst DHMZ veröffentlicht Seewetterberichte und örtliche Küstenwindwarnungen, in denen auch Böen genannt werden. [@src-web-dhmz-marine]
+
+Die kroatischen Küstenfunkstellen **Rijeka Radio, Split Radio und Dubrovnik Radio** verbreiten über UKW regelmäßig Sicherheitsinformationen auf Kroatisch und Englisch. Dazu gehören Seewetterberichte mit Sturmwarnungen und Vorhersagen sowie nautische Warnnachrichten. Auch unterwegs ist es wichtig, diese Meldungen regelmäßig aufzunehmen: Eine Vorhersage vom Morgen kann durch einen neueren Bericht oder eine Warnung ergänzt werden. [@src-plovput-msi; @src-plovput-coast-radio]
+
+Nach dem veröffentlichten Sendeplan werden die Meldungen zu folgenden Zeiten ausgestrahlt; alle Zeiten sind **UTC**:
+
+| Küstenfunkstelle | Sendezeiten UTC |
+| --- | --- |
+| Rijeka Radio | 00:30, 05:30, 12:30, 19:30 |
+| Split Radio | 00:45, 05:45, 12:45, 19:45 |
+| Dubrovnik Radio | 01:20, 06:20, 13:20, 20:20 |
+
+Die verwendeten UKW-Kanäle unterscheiden sich je nach Küstenfunkstelle und Senderstandort. Kanal und Sendezeiten vor dem Törn anhand der aktuellen Veröffentlichungen von Plovput und der gültigen nautischen Unterlagen prüfen; Empfang ist von Standort und Funkbedingungen abhängig. Split Radio verbreitet Sicherheitsmeldungen auch über NAVTEX. [@src-plovput-msi]
+
+Der Wetterbericht ist keine bloße Bestätigung des ursprünglichen Plans. Zeichnen sich stärkere Böen oder ungünstige Bedingungen ab, kann es notwendig sein, den Törn kurzfristig zu ändern, abzukürzen oder einen geeigneten Ausweich- beziehungsweise Nothafen anzulaufen. Solche Möglichkeiten sollten schon vor dem Auslaufen anhand der Route und der erwarteten Windrichtung überlegt und unterwegs neu bewertet werden. Ein Hafen oder Ankerplatz muss auch bei der zu erwartenden Wind- und Seegangslage erreichbar und geeignet sein. Eine windgeschützte Wasserfläche allein schließt heftige Böen nicht aus. [@src-nga-pub132-2026, Abschn. 11.37]
+
+### Wenn der Übergabetermin den Törn bestimmt
+
+Ein Skipper wollte seine Charteryacht rechtzeitig zur Übergabe zurückbringen. Obwohl ihm die Wettervorhersage bekannt war, entschied er sich, bei Bora den Kvarner zu queren. Die Bedingungen waren schwer, die gesamte Besatzung wurde seekrank. Schließlich barg ein Frachter die Menschen von Bord; die Yacht wurde aufgegeben. Bei der Bergung kam ein Mensch ums Leben. Zwei Tage später wurde die Yacht in Italien gefunden.
+
+Dieser Vorfall liegt zwar Jahre zurück, er zeigt aber, wie groß der Druck eines festen Rückgabetermins werden kann. Der Druck, einen Übergabetermin einzuhalten, ist kein besonderes Problem bei Bora: Er kann bei jeder gefährlichen Wetterlage zu falschen Entscheidungen verleiten. Ein solcher Termin ändert weder die Wetterlage noch die Möglichkeiten von Schiff und Besatzung. Ohne hier jede dramatische Begebenheit aus der Adria erzählen zu wollen: Ein Törnplan braucht immer auch die Möglichkeit, eine Querung abzubrechen, in einen geeigneten Hafen auszuweichen und die Übergabe zu verschieben. Kein Übergabetermin ist wichtiger als ein Menschenleben.

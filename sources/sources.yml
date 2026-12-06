@@ -97,3 +97,267 @@ references:
       - 6
   gw:
     kind: web
+
+- id: src-nga-pub132-2026
+  type: book
+  title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '17'
+  issued:
+    date-parts:
+    - - 2026
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/api/publications/download?key=16694491%2FSFH00000%2FPub132bk.pdf
+  note: 17. Auflage 2026, berichtigt bis 26. März 2026; Abschnitte 9.1, 11.1 und 11.37.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-arpa-fvg-wind
+  type: report
+  title: 'Schede climatiche: il vento in Friuli Venezia Giulia'
+  author:
+  - literal: ARPA Friuli Venezia Giulia
+  URL: https://www.meteo.fvg.it/clima/clima_fvg/schede/V/CLIMA-FVG-VIAVAS_SCHEDA_V.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  note: Abschnitt Costiera triestina e Carso, Seite 14.
+  gw:
+    kind: web
+
+- id: src-arpa-fvg-meteo
+  type: report
+  title: Appunti di meteorologia
+  author:
+  - literal: ARPA Friuli Venezia Giulia
+  URL: https://www.meteo.fvg.it/pubblicazioni/appunti_meteo_fvg.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  note: Abschnitt d.6, Bora chiara.
+  gw:
+    kind: web
+
+- id: src-plovput-msi
+  type: webpage
+  title: Maritime Safety Information (MSI)
+  author:
+  - literal: Plovput
+  URL: https://www.plovput.hr/en/radio-service/maritime-safety-information-msi
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  note: UKW-Sendezeiten UTC, Kanäle und NAVTEX; Angaben vor Verwendung aktualisieren.
+  gw:
+    kind: web
+- id: src-plovput-coast-radio
+  type: webpage
+  title: Coast Radio Stations
+  author:
+  - literal: Plovput
+  URL: https://www.plovput.hr/en/radio-service/coast-radio-stations
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+
+- id: src-eumetrain-bora
+  type: webpage
+  title: Bora
+  author:
+  - literal: EUMeTrain
+  URL: https://www.resources.eumetrain.org/satmanu/CMs/Bora/print.htm
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  note: Entstehung, Wolkenzeichen und synoptische Wetterlagen.
+  gw:
+    kind: web
+- id: src-web-dhmz-climate
+  type: webpage
+  title: Climate of Croatia
+  author:
+  - literal: Croatian Meteorological and Hydrological Service
+  URL: https://meteo.hr/klima_e.php?param=k1&section=klima_hrvatska
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+- id: src-arso-climate
+  type: report
+  title: Climate of Slovenia 1971–2000
+  author:
+  - literal: Slovenian Environment Agency
+  URL: https://meteo.arso.gov.si/uploads/probase/www/climate/text/en/publications/climate_of_slovenia_71_00.pdf
+  note: Regional Winds, Bora und Jugo, S. 16–19.
+  gw:
+    kind: web
+- id: src-gohm-bora-2008
+  type: article-journal
+  title: On the onset of bora and the formation of rotors and jumps near a mountain gap
+  author:
+  - family: Gohm
+    given: Alexander
+  - family: Mayr
+    given: Georg J.
+  - family: Fix
+    given: Andreas
+  - family: Giez
+    given: Andreas
+  issued:
+    date-parts:
+    - - 2008
+  URL: https://elib.dlr.de/53702/
+  DOI: 10.1002/qj.206
+  gw:
+    kind: web
+
+- id: src-dhmz-split-extreme
+  type: webpage
+  title: Analyse des Unwetters in Split am 8. Juli 2025
+  author:
+  - literal: Croatian Meteorological and Hydrological Service
+  URL: https://meteo.hr/objave_najave_natjecaji.php?daj=pr11072025&el=priopcenja&param=objave&section=onn
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  note: Split-Marjan, stärkste Boraböe 2005–2024 48,9 m/s, entspricht 176 km/h.
+  gw:
+    kind: web
+
+- id: src-bora-diurnal-study
+  type: article-journal
+  title: Impact of mesoscale meteorological processes on anomalous radar propagation conditions over the northern Adriatic area
+  URL: https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2014JD022626
+  DOI: 10.1002/2014JD022626
+  issued:
+    date-parts:
+    - - 2015
+  note: Fallstudie zu einer Bora mit stärkerem Wind in der Nacht; keine allgemeine Regel für feste Tageszeiten.
+  gw:
+    kind: web
+
+- id: src-venice-meteo-surge
+  type: webpage
+  title: Il contributo meteorologico
+  author:
+  - literal: Comune di Venezia, Centro Previsioni e Segnalazioni Maree
+  URL: https://www.comune.venezia.it/it/content/il-contributo-meteorologico
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+- id: src-venice-tide
+  type: webpage
+  title: La marea
+  author:
+  - literal: Comune di Venezia, Centro Previsioni e Segnalazioni Maree
+  URL: https://www.comune.venezia.it/it/content/la-marea
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+- id: src-nws-fetch
+  type: webpage
+  title: Marine Definitions
+  author:
+  - literal: National Weather Service
+  URL: https://www.weather.gov/okx/marinedef
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  note: Definition Fetch.
+  gw:
+    kind: web
+- id: src-nws-wave-growth
+  type: report
+  title: Minimum Fetch versus Minimum Duration
+  author:
+  - literal: National Weather Service
+  URL: https://www.weather.gov/media/wrh/online_publications/TMs/TM-51.pdf
+  note: Einfluss von Windgeschwindigkeit, Dauer und Fetch auf die Wellenentwicklung.
+  gw:
+    kind: web
+
+- id: src-hr-jugo-name
+  type: webpage
+  title: jugo
+  author:
+  - literal: Institut za hrvatski jezik
+  URL: https://rjecnik.hr/mreznik/jugo/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  note: Kroatisches Wörterbuch; Wortbildung jug-o, jug bedeutet Süden.
+  gw:
+    kind: web
+
+- id: src-venice-astronomical-tide
+  type: webpage
+  title: La marea astronomica
+  author:
+  - literal: Comune di Venezia, Centro Previsioni e Segnalazioni Maree
+  URL: https://www.comune.venezia.it/it/node/5649
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+- id: src-venice-seiche
+  type: webpage
+  title: Le sesse
+  author:
+  - literal: Comune di Venezia, Centro Previsioni e Segnalazioni Maree
+  URL: https://www.comune.venezia.it/it/content/le-sesse
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  note: Längs- und Querschwingungen der Adria nach Wetterstörungen und Überlagerung mit der astronomischen Tide.
+  gw:
+    kind: web
+
+- id: src-arpa-laguna-grado
+  type: webpage
+  title: 'Il territorio: acque di transizione – il complesso lagunare di Marano e di Grado'
+  author:
+  - literal: ARPA Friuli Venezia Giulia
+  URL: https://arpa.fvg.it/temi/temi/acqua/ultimi-pubblicati/il-territorio-acque-di-transizione-complesso-lagunare-di-marano-e-grado/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  note: Flachwasserbereiche, Kanäle und Tide in der Lagune von Marano und Grado.
+  gw:
+    kind: web
