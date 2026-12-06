@@ -139,3 +139,10 @@ entries:
   by: chillyconcane
   commit: 5cba9ba054a39847bd57136c87a628b59a8254a3
   note: 'Ausdrücklich bestätigtes Wiederöffnen zur Änderung der Querverweise.'
+- kind: writing
+  id: sec-02-02-weitere-winde-und-gewitter
+  action: granted
+  at: '2026-12-06T20:28:15.990Z'
+  by: chillyconcane
+  commit: d4454ae89f4915ee2c122611f8421ef164e36ef9
+  note: 'Schreiben zur ausdrücklich beauftragten Anpassung der Querverweise erlaubt.'
