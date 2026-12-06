@@ -9,13 +9,21 @@ befunde:
   alt: Kein Übergabetermin ist wichtiger als ein Menschenleben.
   richtung: Letzten Satz streichen; Unfallpassage und konkrete Törnplanung erhalten.
     Abschnitt zuvor ausdrücklich wieder öffnen.
-  status: offen
+  status: erledigt
 - id: b-002
   abschnitt: sec-02-01-bora
   schweregrad: mittel
   art: fakt
-  befund: Weiterhin Verweise auf nicht zugängliche NGA-Ausgabe 2026; nicht alle weiteren
-    Originalquellen erneut geprüft.
-  richtung: Verfügbare Originalausgaben und genaue Belegstellen prüfen; bestätigte
-    Belege editionsgenau zuordnen.
+  befund: NGA-2026-Beleglücken in 1.1 und weiterer Prüfbedarf im Kapitel.
+  richtung: Alle NGA-2026-Zitate in 1.1 durch direkt geprüfte Belege ersetzt; übriger
+    Prüfbedarf getrennt als b-003 fortgeführt.
+  status: erledigt
+- id: b-003
+  abschnitt: book
+  schweregrad: mittel
+  art: fakt
+  befund: 'Verbleibender Umfang des Kapitel-Faktenchecks: nicht jede Originalstelle
+    in 1.2–1.4 direkt neu geprüft; Fallböenbeobachtung in 1.1 nicht unabhängig belegt.'
+  richtung: Vor vollständigem positiven Faktenurteil übrige Originalbelege prüfen;
+    persönliche Beobachtungen als solche einordnen.
   status: offen

@@ -199,3 +199,27 @@ entries:
   commit: 4000c8ec298326382133e9138fba2066283a735c
   note: 'Ausdrücklicher Chat-Auftrag: Abschnitt öffnen und Quellenkorrektur durchführen.
     Eigentümeridentität über persönliche GitHub-Verbindung bestätigt.'
+- kind: section
+  id: sec-02-01-bora
+  action: revoked
+  at: '2026-12-06T21:31:31.384544+00:00'
+  by: chillyconcane
+  commit: e5c07dffb340bb8d6dcb1f540237e3eef183bf21
+  note: 'Ausdrücklicher Auftrag: öffnen, korrigieren, speichern; persönliche Eigentümeridentität
+    über GitHub-Verbindung bestätigt.'
+- kind: writing
+  id: sec-02-01-bora
+  action: revoked
+  at: '2026-12-06T21:31:31.384544+00:00'
+  by: chillyconcane
+  commit: e5c07dffb340bb8d6dcb1f540237e3eef183bf21
+  note: 'Ausdrücklicher Auftrag: öffnen, korrigieren, speichern; persönliche Eigentümeridentität
+    über GitHub-Verbindung bestätigt.'
+- kind: writing
+  id: sec-02-01-bora
+  action: granted
+  at: '2026-12-06T21:31:31.384544+00:00'
+  by: chillyconcane
+  commit: e5c07dffb340bb8d6dcb1f540237e3eef183bf21
+  note: 'Ausdrücklicher Auftrag: öffnen, korrigieren, speichern; persönliche Eigentümeridentität
+    über GitHub-Verbindung bestätigt.'

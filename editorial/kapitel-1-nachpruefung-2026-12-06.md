@@ -44,3 +44,10 @@ Ergänzend gelten die in dieser Unterhaltung direkt geprüften Quellen und Grenz
 ## Handlung und Speicherstand
 
 Zuerst F1 nach ausdrücklichem Wiederöffnen von 1.1 behandeln; F2 durch zugängliche Originalausgaben und präzise Fundstellen klären. Der Prüfauftrag selbst ändert keine Manuskripte oder Freigaben. Kapitelweit aktuelle Prüfeinträge mit diesen tatsächlichen Ergebnissen; keine bloße Fortschreibung alter positiver Urteile. Bericht im bestehenden Änderungspaket, keine Codeänderungen, keine Übernahme.
+
+
+## Nachkorrektur Abschnitt 1.1
+
+Auf ausdrücklichen Auftrag wurde 1.1 wieder geöffnet: moralischer Schlusssatz entfernt, alle NGA-2026-Verweise auf direkt geprüfte Belege umgestellt. Ausgabe 2020/Stand 2024: S. 147 (9.1), S. 177 (11.1), S. 190 (11.42). Abschnitt 11.37 wurde nicht ungeprüft zwischen Ausgaben übertragen; Bakar steht in der verfügbaren Ausgabe unter 11.42. Sturmstärke wird ergänzend durch Gohm et al. 2008 gestützt. Redundanter Pub.-140-Beleg bei weißer/schwarzer Bora entfernt; direkt gelesener EUMeTrain-Beleg bleibt.
+
+Alle vier Abschnitte nach der Korrektur im Zusammenhang erneut gelesen; keine weiteren zwingenden Struktur-, Sprach- oder Korrekturfehler festgestellt. Struktur, Sprache, Schlusskorrektur und Qualität nach diesen Kriterien bestanden. F1 und die NGA-Beleglücke von F2 sind erledigt. Der bisher in F2 mitgeführte weitergehende Faktenprüfumfang ist als b-003 ausdrücklich weiter offen; Faktenprüfung bleibt unvollständig. Nautische Bewertung weiterhin mit den dokumentierten Quellen- und Begutachtungsgrenzen. Kein vollständiger Beleg für die visuelle Fallböenbeobachtung hinzugefügt. Abschnitt 1.1 und Kapitel bleiben offen. Frühere Ergebnisse in der Tabelle sind historische Prüfstände.

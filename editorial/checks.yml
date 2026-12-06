@@ -596,3 +596,93 @@ checks:
     sec-02-04-gewitter: sha256:47d1f6559f987b5a
   report: editorial/kapitel-1-nachpruefung-2026-12-06.md
   notes: 2
+- id: pr-045
+  kind: structure
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: passed
+  time: '21:31'
+  commit: e5c07dffb340bb8d6dcb1f540237e3eef183bf21
+  digests:
+    sec-02-01-bora: sha256:047947ef569643be
+    sec-02-02-weitere-winde-und-gewitter: sha256:a6de7092c45e0820
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
+  report: editorial/kapitel-1-nachpruefung-2026-12-06.md
+  notes: 1
+- id: pr-046
+  kind: language
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: passed
+  time: '21:31'
+  commit: e5c07dffb340bb8d6dcb1f540237e3eef183bf21
+  digests:
+    sec-02-01-bora: sha256:047947ef569643be
+    sec-02-02-weitere-winde-und-gewitter: sha256:a6de7092c45e0820
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
+  report: editorial/kapitel-1-nachpruefung-2026-12-06.md
+  notes: 1
+- id: pr-047
+  kind: proofreading
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: passed
+  time: '21:31'
+  commit: e5c07dffb340bb8d6dcb1f540237e3eef183bf21
+  digests:
+    sec-02-01-bora: sha256:047947ef569643be
+    sec-02-02-weitere-winde-und-gewitter: sha256:a6de7092c45e0820
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
+  report: editorial/kapitel-1-nachpruefung-2026-12-06.md
+  notes: 1
+- id: pr-048
+  kind: quality_correction
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: passed
+  time: '21:31'
+  commit: e5c07dffb340bb8d6dcb1f540237e3eef183bf21
+  digests:
+    sec-02-01-bora: sha256:047947ef569643be
+    sec-02-02-weitere-winde-und-gewitter: sha256:a6de7092c45e0820
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
+  report: editorial/kapitel-1-nachpruefung-2026-12-06.md
+  notes: 1
+- id: pr-049
+  kind: analysis:fact_check
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: incomplete
+  time: '21:31'
+  commit: e5c07dffb340bb8d6dcb1f540237e3eef183bf21
+  digests:
+    sec-02-01-bora: sha256:047947ef569643be
+    sec-02-02-weitere-winde-und-gewitter: sha256:a6de7092c45e0820
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
+  report: editorial/kapitel-1-nachpruefung-2026-12-06.md
+  notes: 1
+- id: pr-050
+  kind: analysis:nautical
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: passed_with_notes
+  time: '21:31'
+  commit: e5c07dffb340bb8d6dcb1f540237e3eef183bf21
+  digests:
+    sec-02-01-bora: sha256:047947ef569643be
+    sec-02-02-weitere-winde-und-gewitter: sha256:a6de7092c45e0820
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
+  report: editorial/kapitel-1-nachpruefung-2026-12-06.md
+  notes: 1
