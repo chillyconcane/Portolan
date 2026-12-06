@@ -41,6 +41,8 @@ Hoch aufragende Quellwolken, eine dunkle Wolkenunterseite, fernes Donnergrollen 
 
 In einer Gewitterzelle steigt warme, feuchte Luft auf. Gleichzeitig kann durch Niederschlag abgekühlte Luft nach unten strömen. Trifft diese Fallströmung auf die Wasseroberfläche, breitet sie sich seitlich aus. An ihrer Vorderkante entsteht eine Böenfront, die dem sichtbaren Regen vorauslaufen kann. Mit ihrem Durchzug können Windrichtung und Windstärke plötzlich wechseln. Bei einem örtlich besonders kräftigen Abwind, einem Downburst, können sehr heftige Böen auftreten. [@src-nws-storm-lifecycle; @src-nws-downbursts]
 
+Auf dem Wasser kann die herannahende Böe als walzenartig wirkender Bereich aus aufgewühltem Wasser und Gischt sichtbar werden.
+
 Der Wind vor dem Gewitter zeigt deshalb nicht zuverlässig, aus welcher Richtung die stärkste Böe kommen wird. Auch die Zugrichtung der Zelle und die Ausbreitung der Böenfront sind nicht dasselbe. Mehrere Zellen können sich verbinden oder neu entstehen; eine vermeintlich freie Seite kann sich verändern. [@src-nws-storm-lifecycle]
 
 ### Welche Richtung ist sicher?
@@ -54,8 +56,6 @@ Segler müssen die Segelfläche rechtzeitig verkleinern oder die Segel vollstän
 Bei Blitzgefahr Metallteile und elektrische Geräte möglichst nicht berühren – auch nicht unter Deck. Besonders Abstand zu Mast, Wanten und deren Befestigungen halten. Wer nicht an Deck gebraucht wird, bleibt nach Möglichkeit unter Deck. [@src-nws-boating-thunderstorms; @src-usna-sailing-lightning]
 
 Ist ein Schutzplatz nicht mehr rechtzeitig erreichbar, braucht das Schiff ausreichend Seeraum und Abstand zu einer möglichen Leeküste.
-
-Auf dem Wasser kann die herannahende Böe als walzenartig wirkender Bereich aus aufgewühltem Wasser und Gischt sichtbar werden.
 
 ### Auf dem Wasser und am Liegeplatz
 
