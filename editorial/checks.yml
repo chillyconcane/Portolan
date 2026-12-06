@@ -71,3 +71,24 @@ checks:
     sec-02-04-gewitter: 'sha256:47d1f6559f987b5a'
   note: 'Abschließender Faktencheck durch denselben Assistenten; nautische Beurteilung gemeinsam mit dem Autor. Offen: Quellenverweis zur Maslenica-Messung auf DHMZ-Extremwertseite präzisieren: https://meteo.hr/klima.php?param=met_ext&section=klima_podaci. Pub. 140 nur in indexierter Textfassung eingesehen; Funkzeiten bleiben veränderlich.'
   notes: 1
+- id: pr-006
+  kind: structure
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: unknown
+  note: 'Strukturlektorat im Gespräch beauftragt und bearbeitet; Prüfbericht, genaues Ergebnis und geprüfte Textfassung nicht dokumentiert. Nachgetragen ohne Fingerabdruck; Aktualität unbekannt.'
+- id: pr-007
+  kind: language
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: unknown
+  note: 'Sprachlektorat im Gespräch beauftragt und bearbeitet; Prüfbericht, genaues Ergebnis und geprüfte Textfassung nicht dokumentiert. Nachgetragen ohne Fingerabdruck; Aktualität unbekannt.'
+- id: pr-008
+  kind: proofreading
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: unknown
+  note: 'Schlusslektorat im Gespräch beauftragt und bearbeitet; Prüfbericht, genaues Ergebnis und geprüfte Textfassung nicht dokumentiert. Nachgetragen ohne Fingerabdruck; Aktualität unbekannt.'
