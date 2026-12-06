@@ -17,7 +17,7 @@ Die Grundlagen aus den beiden Ausgangsbänden zusammenführen und Quellen kenntl
 
 ## Kurzbeschreibung
 
-Arbeitsfassung; Quellenabgleich und Vollständigkeitsprüfung laufen.
+[e] Großwetterlage, Maestral und örtliche thermische Winde in der Adria.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -34,7 +34,7 @@ Der Maestral ist eine für den Sommer typische nordwestliche Strömung über der
 
 Örtlich wird auch eine Seebrise aus Nordwest als Maestral bezeichnet. Sie entsteht durch die Erwärmung des Landes und kann die großräumige Strömung verstärken oder überlagern.
 
-An der Küste und zwischen den Inseln wird der örtliche Wind durch den Küstenverlauf, das Gelände und die Kanäle beeinflusst. Dazu kommen die üblichen thermischen Winde, die je nach Tages- und Jahreszeit sowie dem Temperaturunterschied zwischen Land und Meer die Richtung und Stärke des herrschenden Windes verändern können. Die großräumige Strömung kann dabei auch nachts bestehen bleiben.
+An der Küste und zwischen den Inseln wird der örtliche Wind durch den Küstenverlauf, das Gelände und die Kanäle beeinflusst. Dazu kommen die üblichen thermischen Winde, die je nach Tages- und Jahreszeit sowie dem Temperaturunterschied zwischen Land und Meer die Richtung und Stärke des herrschenden Windes verändern können. Die großräumige Strömung kann dabei auch nachts bestehen bleiben. [@src-istria-seabreeze-prtenjak-2010]
 
 Für die Törnplanung ist der Maestral ein willkommener Segelwind. Seine Stärke und der Seegang unterscheiden sich jedoch je nach Seegebiet und Wetterlage. Auch bei sommerlichem Wetter lohnt sich daher ein Blick auf die Vorhersage – besonders, wenn der Rückweg gegen Wind und Welle führt.
 

@@ -635,3 +635,37 @@ references:
   note: 'Ereignis am 24. September und Fund am 27. September; Berichte enthalten widersprüchliche Details.'
   gw:
     kind: web
+
+- id: src-istria-seabreeze-prtenjak-2010
+  type: article-journal
+  title: 'Characteristics of shallow thermally driven flow in the south-eastern Adriatic'
+  author:
+  - literal: Prtenjak und andere
+  issued:
+    date-parts:
+    - - 2010
+  URL: 'https://angeo.copernicus.org/articles/28/1905/2010/'
+  gw:
+    kind: web
+- id: src-usna-sailing-lightning
+  type: report
+  title: 'Lightning Storm Preparations'
+  author:
+  - literal: United States Naval Academy Sailing
+  URL: 'https://www.usna.edu/Sailing/_files/documents/2020_OSTS/MK_II_Electronics_Lecture_2021%2C_v12.4.pdf'
+  note: 'Abschnitt Lightning Storm Preparations; schiffsspezifische Verfahrensanweisungen.'
+  gw:
+    kind: web
+- id: src-nws-marine-weather-safety
+  type: webpage
+  title: 'Marine Weather Safety Rules'
+  author:
+  - literal: National Weather Service
+  URL: 'https://www.weather.gov/mlb/waterspout_rules'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web

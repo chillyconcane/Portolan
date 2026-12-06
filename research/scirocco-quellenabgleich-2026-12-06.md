@@ -8,7 +8,7 @@ Stand: 06.12.2026. Abgleich für den Manuskriptentwurf; keine unabhängige fachl
 - ARSO, Climate of Slovenia, Regional Winds: Jugo vor Kaltfront eines Mittelmeertiefs, Bora nach Frontdurchgang möglich; keine zwangsläufige Folge. https://meteo.arso.gov.si/uploads/probase/www/climate/text/en/publications/climate_of_slovenia_71_00.pdf
 - NWS, Marine Definitions und Minimum Fetch versus Minimum Duration: Definition des Fetch und Abhängigkeit der Wellenentwicklung von Windgeschwindigkeit, Wirkdauer und Fetch. https://www.weather.gov/okx/marinedef ; https://www.weather.gov/media/wrh/online_publications/TMs/TM-51.pdf
 - Comune di Venezia, Il contributo meteorologico und La marea: Scirocco, Wasserstau, Luftdruck, astronomische Tide und Acqua alta. https://www.comune.venezia.it/it/content/il-contributo-meteorologico ; https://www.comune.venezia.it/it/content/la-marea
-- Offen: unabhängige fachliche Prüfung und ausdrücklicher Abschnittsabschluss; die vorhandene Pub. 131 wurde für diese Fassung nicht erneut in ihrem PDF-Einzeltext geprüft.
+- Ergänzung 06.12.2026: Die im Google Drive vorhandene NGA Pub. 131, 19. Auflage 2025, berichtigt bis 5. Juli 2025, wurde direkt abgeglichen. Abschnitt 17.12 (Bari) beschreibt Dunst und Feuchtigkeit bei Scirocco; örtlicher Befund, keine Aussage über jeden Jugo. Der Abschnittsabschluss bleibt gesondert offen.
 
 - Kroatisches Wörterbuch Mrežnik: Wortbildung jug-o; jug bedeutet Süden. https://rjecnik.hr/mreznik/jugo/
 
