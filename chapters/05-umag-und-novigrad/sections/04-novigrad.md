@@ -31,6 +31,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Novigrad (italienisch Cittanova, 45°19'N, 13°34'E) liegt auf der Halbinsel, die Rt Lameja bildet, an der Nordseite der Mündungsbucht der Mirna. Die teilweise ummauerte Stadt mit auffälligem Kirchturm ist vor dem dunklen Mirnatal sehr gut zu sehen. Ein kleiner Hafen mit Wellenbrecher vor der Stadt ist für kleine Fahrzeuge bis 3 m Tiefgang zugänglich. Die kleine Bucht nördlich davon ist voller Untiefen, ebenso die Zufahrt zum Hafen. Bis 8 sm westlich von Novigrad liegen mehrere Wracks. [@src-nga-pub131-2025, Abschn. 20.16, S. 472]
 
+![](bild:img-02-05-novigrad-hafenplan)
+
 **Für Yachten:**
 
 - Marina Nautica vor der Altstadt, keine ACI-Marina: 365 Liegeplätze im Wasser und 50 an Land, Strom und Wasser an allen Plätzen. Die nächste ACI-Marina liegt rund 7 sm nördlich in Umag (5.2). [@src-web-istra-marina-nautica; @src-web-nautica-karriere]

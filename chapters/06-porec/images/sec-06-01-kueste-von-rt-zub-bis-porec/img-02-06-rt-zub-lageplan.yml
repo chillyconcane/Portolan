@@ -1,15 +1,15 @@
 id: img-02-06-rt-zub-lageplan
 section_id: sec-06-01-kueste-von-rt-zub-bis-porec
 file: img-02-06-rt-zub-lageplan.png
-caption: Rt Zub und Luka Mirna (Lageplan, Stand 2026, nicht zur Navigation)
+caption: Rt Zub und Luka Mirna (Skizze, Norden oben, nicht zur Navigation)
 alt: Lageplan der Luka Mirna mit Rt Zub, Rt Lameja, Novigrad und Plićina Val
-status: draft
-ai_generated: true
+status: approved
+ai_generated: false
 source: chat
 original_file: img-02-06-rt-zub-lageplan.png
-original_sha256: c435da65bc685063b8ba90c40f043e4c27dd24864d22fe1fe097771cef279ea1
-run: run-001
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; nach NGA Pub. 131/132 (2011) neu gezeichnet
-width_px: 1860
-height_px: 1968
+original_sha256: f7238d7932d7969513588d7f271be8ded623d68a5d65c22a81b23d600afe113d
+run: run-002
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; nach NGA Pub. 131/132 (2011) neu gezeichnet, im Portolan-Ortsskizzen-Stil
+width_px: 1786
+height_px: 1939
 width_pct: 100
