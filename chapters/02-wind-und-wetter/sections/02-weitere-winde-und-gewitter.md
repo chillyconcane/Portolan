@@ -39,9 +39,13 @@ In Teilen der Ostadria können starke Winde aus südlichen Richtungen und raue S
 
 ### Wasserstau und Acqua alta
 
-Ein anhaltender Scirocco kann Wasser entlang der Adria nach Norden drücken. Das lange, im Norden geschlossene Becken und die dortigen flachen Gewässer begünstigen den Wasserstau. Für Venedig kann dieser Windstau zum **Acqua alta**, dem Hochwasser in der Lagune, beitragen. [@src-venice-meteo-surge]
+Ein anhaltender Scirocco drückt Wasser entlang der Adria nach Norden. Das lange, im Norden geschlossene Becken und die dortigen flachen Gewässer begünstigen den Wasserstau. Für Venedig kann dieser Windstau zum **Acqua alta**, dem Hochwasser in der Lagune, beitragen. [@src-venice-meteo-surge]
 
 Der Wind ist dabei nicht der einzige Faktor: Auch der Luftdruck und die astronomische Tide beeinflussen den Wasserstand. Fällt ein ausgeprägter meteorologischer Wasseranstieg mit einem hohen astronomischen Wasserstand zusammen, kann die Überflutungsgefahr zunehmen. Windwellen und der Anstieg des mittleren Wasserstands sind verschiedene Wirkungen derselben Wetterlage. [@src-venice-tide; @src-venice-meteo-surge]
+
+Bei Neu- und Vollmond wirken Sonne und Mond so zusammen, dass der Unterschied zwischen Hoch- und Niedrigwasser besonders groß sein kann: Es ist **Springtide**. Trifft ein hoher astronomischer Wasserstand mit Windstau zusammen, steigt die Gefahr hoher Wasserstände. [@src-venice-astronomical-tide; @src-venice-tide]
+
+Nach einer Wetterstörung kann der Wasserkörper der Adria weiter hin und her schwingen. Diese Eigenschwingung heißt **Seiche**; sie kann sich mit der astronomischen Tide überlagern und auch nach Abklingen des Windes zu hohen Wasserständen beitragen. Wasserstand und Gezeiten werden in Abschnitt 3.2 behandelt. [@src-venice-seiche]
 
 ### Wetterwechsel: vom Scirocco zur Bora
 

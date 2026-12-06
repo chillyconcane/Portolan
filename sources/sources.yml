@@ -318,3 +318,31 @@ references:
   note: Kroatisches Wörterbuch; Wortbildung jug-o, jug bedeutet Süden.
   gw:
     kind: web
+
+- id: src-venice-astronomical-tide
+  type: webpage
+  title: La marea astronomica
+  author:
+  - literal: Comune di Venezia, Centro Previsioni e Segnalazioni Maree
+  URL: https://www.comune.venezia.it/it/node/5649
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  gw:
+    kind: web
+- id: src-venice-seiche
+  type: webpage
+  title: Le sesse
+  author:
+  - literal: Comune di Venezia, Centro Previsioni e Segnalazioni Maree
+  URL: https://www.comune.venezia.it/it/content/le-sesse
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  note: Längs- und Querschwingungen der Adria nach Wetterstörungen und Überlagerung mit der astronomischen Tide.
+  gw:
+    kind: web

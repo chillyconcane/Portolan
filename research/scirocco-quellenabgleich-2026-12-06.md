@@ -11,3 +11,5 @@ Stand: 06.12.2026. Abgleich für den Manuskriptentwurf; keine unabhängige fachl
 - Offen: unabhängige fachliche Prüfung und ausdrücklicher Abschnittsabschluss; die vorhandene Pub. 131 wurde für diese Fassung nicht erneut in ihrem PDF-Einzeltext geprüft.
 
 - Kroatisches Wörterbuch Mrežnik: Wortbildung jug-o; jug bedeutet Süden. https://rjecnik.hr/mreznik/jugo/
+
+- Comune di Venezia, La marea astronomica: größere astronomische Tidenunterschiede um Neu- und Vollmond; Le sesse: Eigen- und Nachschwingungen des Beckens und mögliche Überlagerung mit astronomischen Hochwassern. Die Längsschwingung betrifft das Adria-Becken; ein ausschließliches Hin- und Herschwingen zwischen Triest und Venedig wird hier nicht behauptet. https://www.comune.venezia.it/it/node/5649 ; https://www.comune.venezia.it/it/content/le-sesse
