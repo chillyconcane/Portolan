@@ -58,7 +58,7 @@ ai_providers:
 workflow:
   current_phase: "writing"
   current_chapter_id: ch-03-stroemung-und-wasserstand
-  current_section_id: sec-03-01-kuestenstroeme
+  current_section_id: sec-03-02-gezeiten-wind-und-einfahrten
   require_section_writing_approval: true
   require_section_approval: true
   require_chapter_approval: true

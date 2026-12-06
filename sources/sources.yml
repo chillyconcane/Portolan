@@ -718,3 +718,36 @@ references:
   note: 'Maximale Windböe: 248 km/h, Maslenica-Brücke, 21. Dezember 1998.'
   gw:
     kind: web
+
+- id: src-venice-height-reference
+  type: webpage
+  title: Riferimenti altimetrici
+  author:
+  - literal: Comune di Venezia, Centro Previsioni e Segnalazioni Maree
+  URL: https://www.comune.venezia.it/it/content/riferimenti-altimetrici
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  note: ZMPS 1897, abgeleitet aus Pegelmessungen 1885–1909; Wasserstandsvorhersagen
+    beziehen sich auf dieses historische Null. Keine Tiefenangabe für eine konkrete
+    Zufahrt.
+  gw:
+    kind: web
+- id: src-venice-gauge-network
+  type: webpage
+  title: Rete telemareografica – dati tempo reale e archivio
+  author:
+  - literal: Comune di Venezia, Centro Previsioni e Segnalazioni Maree
+  URL: https://www.comune.venezia.it/content/dati-dalle-stazioni-rilevamento
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  note: Wasserstände in Metern über dem historischen Bezugsniveau 1897; auf dieser
+    Datenseite Zeitbasis UTC+1 ganzjährig. Kein allgemeingültiger Zeitstandard für
+    andere Berichte.
+  gw:
+    kind: web
