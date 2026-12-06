@@ -17,7 +17,7 @@ Die Grundlagen aus den beiden Ausgangsbänden zusammenführen und Quellen kenntl
 
 ## Kurzbeschreibung
 
-Arbeitsfassung; Quellenabgleich und Vollständigkeitsprüfung laufen.
+Geltungsbereich, Aufbau und Quellen des Adria-Überblicks sowie Hinweise zur Verwendung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,8 +25,12 @@ Siehe research/zusammenfuehrung.md.
 
 ## Manuskript
 
-Dieser Band führt die Grundlagen der östlichen und westlichen Adriaküste zusammen. Er umfasst den Golf von Triest, die Küsten Sloweniens, Kroatiens, Bosnien-Herzegowinas, Montenegros und Albaniens sowie die italienische Adriaküste.
+Dieser Band gibt einen Überblick über die Adria als Segelrevier. Er betrachtet die italienische Adriaküste ebenso wie den Golf von Triest und die gegenüberliegende Küste über Slowenien, Kroatien, Bosnien und Herzegowina und Montenegro bis zur albanischen Adriaküste. Der Golf von Tarent gehört nicht zum behandelten Revier.
 
-Die Ausgangstexte stammen aus den beiden Portolan-Bänden „Adria Ost – Das Revier im Überblick“ und „Adria West – Das Revier im Überblick“. Als Abgleichsgrundlagen liegen die NGA-Publikationen 131 und 132 vor. Ihre Ausgaben haben unterschiedliche Berichtigungsstände; ein vorhandener Text ist durch die bloße Verfügbarkeit einer neueren Ausgabe noch nicht überprüft. [@src-nga-pub131-2025; @src-nga-pub132-2020-stand2024]
+Im Mittelpunkt stehen Grundlagen, die für die Planung einer Fahrt auf beiden Seiten der Adria wichtig sind: Wind und Wetter, Strömungen und Wasserstand, nautische Informationen, Gefahren und Schutzgebiete sowie die unterschiedlichen Rahmenbedingungen in den Anrainerstaaten. Für die einzelnen Küsten und Häfen stehen die regionalen Bände der Reihe zur Verfügung.
 
-Das Buch ersetzt keine aktuellen amtlichen Seekarten, Leuchtfeuerverzeichnisse, Wetterwarnungen oder Bekanntmachungen. Die folgenden Abschnitte sind Entwürfe; Angaben und örtliche Regeln müssen vor ihrer Verwendung mit den zuständigen Stellen abgeglichen werden.
+Grundlage der Bearbeitung sind die beiden bisherigen Portolan-Überblicksbände zur Ost- und Westadria. Zum Quellenabgleich liegen unter anderem die Seehandbücher der US-amerikanischen National Geospatial-Intelligence Agency (NGA) vor: Pub. 131, *Western Mediterranean*, in der 19. Auflage von 2025, und Pub. 132, *Eastern Mediterranean*, in der 16. Auflage von 2020 mit Berichtigungsstand April 2024. Die vorhandenen Ausgaben allein bestätigen noch nicht die Aktualität jeder übernommenen Angabe. [@src-nga-pub131-2025; @src-nga-pub132-2020-stand2024]
+
+Für die Planung und Durchführung einer Fahrt sind aktuelle amtliche Seekarten und Leuchtfeuerverzeichnisse ebenso heranzuziehen wie die geltenden Nachrichten für Seefahrer, Wetterwarnungen und örtliche Bestimmungen. Dieses Buch kann sie nicht ersetzen.
+
+Der Band wird noch bearbeitet. Angaben und örtliche Regeln sind vor ihrer Verwendung mit den zuständigen Stellen abzugleichen.
