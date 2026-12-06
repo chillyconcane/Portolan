@@ -1,0 +1,17 @@
+# Prüfprotokoll: durchgeführte Prüfungen; kein Abschnittsabschluss.
+checks:
+- id: pr-001
+  kind: analysis:fact_check
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-06'
+  result: passed_with_notes
+  commit: '3807d7ace90efb2b3a4551fcb8a05c67d58669da'
+  digests:
+    sec-02-01-bora: 'sha256:125066e3b53b6d70'
+    sec-02-02-weitere-winde-und-gewitter: 'sha256:57e25456ae8435e4'
+    sec-02-03-maestral: 'sha256:87ee6bca807fa68d'
+    sec-02-04-gewitter: 'sha256:39dcc3da4ec749f5'
+  report: chapters/02-wind-und-wetter/research/fachabgleich-2026-12-06.md
+  note: 'Fachlicher Abgleich und nautische Beurteilung gemeinsam mit dem Autor; Funkzeiten und Warnangebote vor Veröffentlichung aktualisieren.'
+  notes: 1
