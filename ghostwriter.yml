@@ -78,6 +78,7 @@ typesetting:
   toc: true
   toc_depth: 1
 structure:
+  subsections: true
   chapters:
   - id: ch-01-golf-von-castellammare-und-san-vito-lo-capo
     title: Golf von Castellammare und San Vito lo Capo
