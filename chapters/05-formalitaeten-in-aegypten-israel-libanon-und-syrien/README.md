@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Einklarieren, Agenten, Visa, Hafenbehörden und Gebühren je Land; Einschränkungen bei der Weiterfahrt zwischen den Ländern.
+Personeneinreise, Yachtabfertigung und Sicherheitsfreigabe in vier Ländern sowie die Vereinbarkeit der Hafenfolge.
 
 ## Ziel des Kapitels
 
-Formalitäten in Ägypten, Israel, Libanon und Syrien so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Staatsangehörigkeit und Dokumente der Crew von Flagge, Nutzung und Abfertigung des Schiffs trennen; belegte Grundlagen und offene amtliche Bestätigungen kenntlich machen.
 
 ## Abschnitte
 
@@ -20,8 +20,8 @@ Formalitäten in Ägypten, Israel, Libanon und Syrien so beschreiben, dass der S
 
 ## Kapitelstatus
 
-`in_progress`
+`review`
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Als Sachkapitel des Überblicksbands überarbeitet. Quellenabgleich und Prüfbericht vom 7. Dezember 2026 liegen vor. Konkrete offene Quellenpunkte siehe Prüfbericht; kein Abschluss ausgewiesen.

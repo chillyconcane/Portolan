@@ -5,7 +5,7 @@ title: Seekarten
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,16 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Die Auswahl und Berichtigung der Karten für die konkrete Reise erklären.
 
 ## Kurzbeschreibung
 
-Betonnungssystem A, Seekarten und Leuchtfeuer nach der List of Lights, Wetterberichte und Küstenfunkstellen der vier Länder.
+Maßstab, Ausgabe- und Berichtigungsstand, Tiefenbezug und besonders veränderliche Küstenbereiche.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 4.3. Prüfbericht: `editorial/kapitel-04-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Pub. 132 verweist für beide Sektoren auf die Seekarten der NGA. Daneben kommen britische Admiralty-Karten und nationale Kartenwerke in Frage. Gerade an der Nilküste weichen Karten und Wirklichkeit voneinander ab, weil sich Mündungen und Barren verlagern; die Vorlage nennt für die Mündung bei Rashīd eine Abweichung von bis zu 2 sm. Ägyptische Seekarten, auch elektronische, gibt der Hydrographische Dienst der ägyptischen Marine heraus. In Israel erstellt der Survey of Israel die Karten; als Kartenherausgeber für die internationale Schifffahrt treten der französische (SHOM) und der britische Hydrographische Dienst (UKHO) auf. Der Libanon hat keine eigene Kartenproduktion, dort ist der SHOM zuständig (IHO-Berichte 2014 und 2015). Für Syrien ist der Herausgeber nicht ermittelt.
+Für die Routenplanung werden Übersichtskarten benötigt, für die Ansteuerung zusätzlich Karten mit geeignetem größerem Maßstab. Der Kartenausschnitt auf einem Bildschirm ersetzt diesen Maßstab nicht: Vergrößern erzeugt keine neue Vermessung. Ausgabe, letzte Berichtigung und die für die konkrete Karte veröffentlichten Nachrichten müssen nachvollziehbar sein.
+
+Besonders kritisch sind das Nildelta, veränderte Hafenbauten und Bereiche mit umfangreicher Offshore-Nutzung. Die bei Rashīd beschriebenen Lageänderungen sind kein pauschaler Korrekturbetrag, der auf eine alte Karte aufgeschlagen werden könnte. In Bayrūt können Tiefen, Fahrwasser und Seezeichen nach der Explosion von 2020 von älteren Kartendarstellungen abweichen. Solche Hinweise verlangen neuere örtliche Informationen, keine eigene Vermutung über die verbliebene Durchfahrt.
+
+Bei einem Wechsel zwischen Kartenwerken sind Lagebezug, Kartennull und Höhenbezug zu vergleichen. Auch gedruckte Positionen haben die Genauigkeitsgrenzen ihrer Erfassung und Rundung. Eine abweichende Umschrift eines Ortsnamens ist dagegen zunächst ein Zuordnungsproblem, kein Lagefehler.
+
+Für die gewählte Route sind die erforderlichen Kartenblätter oder elektronischen Zellen, Lizenzen und der Berichtigungszugang vorab zusammenzustellen. Eine von der primären Navigation unabhängige Rückfallebene muss an Bord tatsächlich nutzbar sein.

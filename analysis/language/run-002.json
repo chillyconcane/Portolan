@@ -1,0 +1,21 @@
+{
+ "kind": "language",
+ "scope": "2",
+ "run": "run-002",
+ "created_at": "2026-12-07T11:03:15+00:00",
+ "result_digest": "9676cabdd7928ea83c2bec723d470d7fd440cc88cd0db0af655fe5dec052d9ad",
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Winter“ 3× innerhalb von 80 Wörtern",
+   "quote": "An der libanesischen Küste nennt die NGA im Winter vorherrschende Winde aus S oder",
+   "where": "2.5"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Sicht“ 3× innerhalb von 80 Wörtern",
+   "quote": "Im Winter kann Regen die Sicht beschränken.",
+   "where": "2.5"
+  }
+ ]
+}

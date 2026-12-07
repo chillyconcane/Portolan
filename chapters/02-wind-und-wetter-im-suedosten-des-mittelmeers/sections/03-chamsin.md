@@ -2,10 +2,10 @@
 id: sec-02-03-chamsin
 number: '2.3'
 title: Chamsin
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,18 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Den Chamsin als Wetterlage mit Sicht- und Windrisiken einordnen.
 
 ## Kurzbeschreibung
 
-Sommerliche Nordwestwinde, Chamsin aus der Wüste, Winterstürme und Gewitter vor der Levanteküste, Sicht bei Staub und Dunst.
+Warmer, trockener Staubwind vor Wüstentiefs; keine belastbare Häufigkeits- oder Sichtweitenzusage für die Küste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 2.3. Prüfbericht: `editorial/kapitel-02-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Im Frühjahr kann an der ägyptischen Küste der Chamsin wehen, meist im April, gelegentlich schon im März oder noch im Mai. Er entsteht vor Tiefdruckgebieten, die an der nordafrikanischen Küste entlang nach Osten ziehen, und kommt als heißer, sehr trockener Wind aus südlichen Richtungen über die Wüste. Er trägt Sand und Staub mit und drückt die Sicht stark herunter. Die Temperatur steigt dabei um mehrere Grad über das Übliche, die Luftfeuchte fällt sehr tief. Ein Chamsin dauert meist nur einige Stunden und tritt selten öfter als einmal in der Woche auf. Zieht danach die Kaltfront des Tiefs durch, dreht der Wind, und es kann Schauer oder Gewitter geben (Wikipedia, Khamsin, gelesen 3.12.2026; El-Ashmawy 2007).
+Chamsin bezeichnet eine heiße, trockene und häufig staubführende Strömung aus südlichen Richtungen. Sie kann Ägypten im Zusammenhang mit ostwärts ziehenden Wüstentiefs erreichen. Im Frühjahr sind solche Lagen besonders zu beachten. Starke südliche bis südwestliche Winde lassen die Temperatur steigen und den Taupunkt sinken. Beim anschließenden Kaltfrontdurchgang können Schauer oder Gewitter auftreten.
 
-Wie oft der Chamsin die Küste selbst erreicht und wie weit die Sicht auf See dabei sinkt, ist nicht ermittelt; die gelesenen Quellen nennen Zahlen nur für Kairo und das Landesinnere.
+Für die Schifffahrt ist neben der Windstärke der Staub entscheidend. Eine Küste, die bei klarer Luft weithin sichtbar wäre, kann im Staub verschwinden. Der Wind vor einer Front und der Wind nach ihrem Durchgang können zudem verschiedene Richtungen und unterschiedliche Anforderungen an den Schutz eines Liegeplatzes haben. Ein Platz im Lee der Küste während der südlichen Strömung ist deshalb nicht ohne Weiteres für die gesamte Wetterlage geschützt.
+
+Häufigkeit und Dauer unterscheiden sich örtlich. Beobachtungen aus dem Landesinneren lassen sich nicht unmittelbar auf die Küste übertragen. Für eine Querung kann weder mit einer festen Höchstdauer noch mit einem Mindestabstand zwischen Ereignissen oder einer gesicherten Sichtweite gerechnet werden.
+
+Für die Entscheidung über das Auslaufen sind die Vorhersage der gesamten Tiefdruckpassage und Staubwarnungen heranzuziehen, einschließlich der erwarteten Winddrehung.

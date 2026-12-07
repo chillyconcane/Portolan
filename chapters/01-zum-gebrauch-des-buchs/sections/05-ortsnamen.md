@@ -2,10 +2,10 @@
 id: sec-01-05-ortsnamen
 number: '1.5'
 title: Ortsnamen
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,16 +13,20 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Orte trotz unterschiedlicher Umschriften eindeutig zuordnen.
 
 ## Kurzbeschreibung
 
-Aufbau des Buchs, Vorlage Pub. 132 (Stand 2011), Umgang mit Quellen und Ständen, Abgrenzung zu den Bänden Lykien und Zypern sowie Tunesien und Libyen.
+Landessprachliche Ortsnamen, gebräuchliche deutsche Bezeichnungen und Namen der englischen Quellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 1.5. Prüfbericht: `editorial/kapitel-01-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Ortsnamen stehen in der Umschrift der jeweiligen Landessprache, also arabisch für Ägypten, den Libanon und Syrien und hebräisch für Israel. Die Vorlage nutzt teils andere, ältere Umschriften (etwa „Bur Sa’id“, „Hefa“, „Tarabulus“); sie werden beim ersten Auftreten zusammen mit dem gebräuchlichen deutschen Namen genannt. Ein Ortsname sagt nichts über die politische Zugehörigkeit eines Gebiets aus.
+Ortsnamen erscheinen möglichst in einer Umschrift der örtlichen Sprache; gebräuchliche deutsche oder internationale Namen stehen beim ersten Auftreten in Klammern. So bezeichnet Al-Iskandariyya Alexandria, Būr Saʿīd Port Said, Rashīd Rosetta, Dumyāṭ Damietta, Ḥefa Haifa, Bayrūt Beirut und Ṭarābulus Tripoli im Libanon. Weitere gebräuchliche Schreibweisen sind „Al Iskandariyah“, „Bur Sa’id“, „Hefa“ und „Tarabulus“.
+
+Eine Umschrift allein reicht nicht immer zur eindeutigen Zuordnung. Beim Vergleich von Handbuch, Karte und Hafenmeldung sind deshalb Land, Küstenabschnitt und Lage mitzuprüfen. Das ist bei gleichnamigen Orten besonders wichtig: Das libanesische Tripoli ist nicht das libysche Tripolis.
+
+Die Leuchtfeuertabelle nennt zusätzlich die Verzeichnisnummer des jeweiligen Feuers. Sie ermöglicht die Zuordnung auch dann, wenn eine Karte eine andere Umschrift benutzt. Die Wahl eines Ortsnamens enthält keine Aussage zur politischen Zugehörigkeit eines umstrittenen Gebiets.

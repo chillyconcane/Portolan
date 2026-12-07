@@ -7,11 +7,11 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 1 des Quellbands buch/aegypten-und-levante.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: Wind, Strom, Navigation, Einreise und Sicherheitslage an Ägyptens Mittelmeerküste und der Levante.
+  description: 'Überblicksband für die Törnplanung zwischen Sallūm und der nördlichen syrischen Küste: jahreszeitliche Windmuster, Strömung und Wasserstand, Seezeichen und nautische Informationen sowie die getrennte Beurteilung von Crew-Einreise, Schiffsabfertigung und Sicherheitslage. Keine Hafen- oder Suezkanalanleitung; zeitabhängige Angaben werden mit Quellenstand und Grenzen ausgewiesen.'
   target_audience: 'Skipper, die einen Törn an der Küste Ägyptens oder der Levante selbst planen und verantworten, etwa auf dem Weg zum Suezkanal oder von Zypern aus. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
-  status: concept
+  status: revision
   current_edition: 0
 ai_settings:
   hallucination_policy: strict
@@ -56,9 +56,9 @@ ai_providers:
     fact_check_independent_of_writing: recommended
     require_web_research_for_research_role: true
 workflow:
-  current_phase: writing
-  current_chapter_id: ch-01-zum-gebrauch-des-buchs
-  current_section_id: sec-01-01-ueberblick
+  current_phase: revision
+  current_chapter_id: ch-06-sicherheitslage-sperr-und-schutzgebiete
+  current_section_id: sec-06-06-schutzgebiete
   require_section_writing_approval: true
   require_section_approval: true
   require_chapter_approval: true
@@ -83,7 +83,7 @@ structure:
   - id: ch-01-zum-gebrauch-des-buchs
     title: Zum Gebrauch des Buchs
     path: chapters/01-zum-gebrauch-des-buchs
-    status: in_progress
+    status: ready_for_approval
     sections:
     - id: sec-01-01-ueberblick
       title: Überblick
@@ -106,7 +106,7 @@ structure:
   - id: ch-02-wind-und-wetter-im-suedosten-des-mittelmeers
     title: Wind und Wetter im Südosten des Mittelmeers
     path: chapters/02-wind-und-wetter-im-suedosten-des-mittelmeers
-    status: in_progress
+    status: ready_for_approval
     sections:
     - id: sec-02-01-ueberblick
       title: Überblick
@@ -129,7 +129,7 @@ structure:
   - id: ch-03-stroemung-und-seegang
     title: Strömung und Seegang
     path: chapters/03-stroemung-und-seegang
-    status: in_progress
+    status: ready_for_approval
     sections:
     - id: sec-03-01-kuestenstrom
       title: Küstenstrom
@@ -146,7 +146,7 @@ structure:
   - id: ch-04-betonnung-karten-wetterberichte-und-funk
     title: Betonnung, Karten, Wetterberichte und Funk
     path: chapters/04-betonnung-karten-wetterberichte-und-funk
-    status: in_progress
+    status: review
     sections:
     - id: sec-04-01-betonnung
       title: Betonnung
@@ -166,7 +166,7 @@ structure:
   - id: ch-05-formalitaeten-in-aegypten-israel-libanon-und-syrien
     title: Formalitäten in Ägypten, Israel, Libanon und Syrien
     path: chapters/05-formalitaeten-in-aegypten-israel-libanon-und-syrien
-    status: in_progress
+    status: review
     sections:
     - id: sec-05-01-ueberblick
       title: Überblick
@@ -186,7 +186,7 @@ structure:
   - id: ch-06-sicherheitslage-sperr-und-schutzgebiete
     title: Sicherheitslage, Sperr- und Schutzgebiete
     path: chapters/06-sicherheitslage-sperr-und-schutzgebiete
-    status: in_progress
+    status: review
     sections:
     - id: sec-06-01-ueberblick
       title: Überblick
@@ -219,9 +219,11 @@ style:
   features:
   - Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten
   - Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend
-  - Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen
   - Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben
   - keine touristischen Werbeformeln, keine Anekdoten
+  - 'Eigenständige Herausgeberstimme: das Revier direkt beschreiben; keine referierende Quellenprosa wie „die Quelle nennt“, „laut Grundlage“ oder „das Handbuch beschreibt“.'
+  - Ein einziges Quellenverzeichnis ganz am Buchende; keine sichtbaren Einzelzitate oder Quellenlisten im Kapiteltext. Abschnittsbezogene Belege bleiben intern in research/ nachvollziehbar.
+  - Zeitabhängige Angaben mit sachlichem Stand und Reichweite formulieren. Unsicherheiten und fehlende Bestätigungen bleiben ausdrücklich erhalten; ihre Dokumentation ersetzt keine Faktenprüfung.
   source: übernommen aus Band 1 (Revier Adria) am 29.11.2026
 ai_disclosure:
   mode: functions
@@ -229,6 +231,9 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+    enabled: true
+    scope: all
+  enabled: true
 cover:
   image: cover/front.png
   front: cover/front.png

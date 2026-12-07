@@ -5,7 +5,7 @@ title: Gaza und Israel
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,27 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Vor Gaza und Israel keine unbestätigten Sicherheitsabstände als sichere Route ausgeben.
 
 ## Kurzbeschreibung
 
-Militärische Sperrgebiete, Seeblockade vor Gaza, Reisewarnungen, Bohrinseln und Gasfelder vor der Küste, Schutzgebiete.
+Blockade- und Sperrgebiete, Offshore-Anlagen, Grenzbereiche und datierte Reisehinweise.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 6.3. Prüfbericht: `editorial/kapitel-06-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Israel und die Palästinensische Autonomiebehörde hatten eine Seezone vereinbart, die 20 sm vor den Gazastreifen reicht. Fremde Schiffe dürfen nach der Vorlage nicht in diese Zone einfahren (Stand 2011). Die israelische Marine setzt die Seeblockade vor Gaza weiter durch. Im Januar 2026 gab sie Warnschüsse auf ein ägyptisches Schiff ab, das vom Sinai kommend in die Gewässer vor Gaza eingelaufen war. Nach Presseberichten gilt die Blockade für die ganze 12-sm-Zone, und Schiffe werden auch weiter draußen abgefangen (The New Arab, 9.1.2026). Die genaue Ausdehnung der Sperrzone ist nicht amtlich ermittelt; die Küste von Gaza ist weiträumig zu umfahren.
+Vor Gaza ist aus älteren Entfernungsangaben keine sichere Durchfahrtslinie abzuleiten. Frühere Seezonengrenzen bestimmen weder die gegenwärtige operative Grenze noch den Abstand, in dem eine Kontrolle stattfinden kann. Eine Fahrt darf deshalb nicht auf die Annahme gestützt werden, knapp außerhalb einer solchen Linie bestehe freie und ungefährdete Passage.
 
-Vor der Westküste Israels liegen mehrere Sperrgebiete, die dauerhaft für die Schifffahrt geschlossen sind; die Vorlage verweist auf die Seekarte. Weitere Einschränkungen nennt sie unter anderem:
+Für den Gazastreifen galt am 7. Dezember 2026 eine deutsche Reisewarnung. Von Reisen in die Umgebung des Gazastreifens und in den Norden Israels nördlich der Straße 85 und deren Verlängerung wurde dringend abgeraten, von Reisen in andere Landesteile abgeraten. Diese Einordnung ist gesondert von nautischen Sperrgrenzen zu lesen.
 
-- um die Tankerliegeplätze vor Ashqelon und Ashdod, die nur mit Erlaubnis befahren werden dürfen;
-- vor Tel Aviv ein Anker- und Fischereiverbot, das bis 10 sm in See reicht, sowie nördlich der Stadt ein Sperrgebiet bis 0,7 sm vor der Küste am Flughafen;
-- in der Umgebung von Har Karmel und in den inneren und äußeren Zufahrten von Ḥefa;
-- vor der Küste zwischen ʿAkko (Akko) und Rosh HaNiqra an der libanesischen Grenze.
+Entlang Israels bestehen weitere beschränkte Seegebiete, unter anderem bei den Offshore-Terminals von Ashqelon und Ashdod, vor Tel Aviv und in den Zufahrten von Ḥefa. Hinzu kommen Beschränkungen bei militärisch genutzten Bereichen und Offshore-Gasanlagen. Eine verkürzte Liste ersetzt weder die amtlich festgelegten Grenzen noch spätere Warnnachrichten.
 
-Etwa 4,8 sm nördlich von Har Karmel liegt in 29 m Tiefe das Wrack des italienischen U-Boots *Scirè*. Es birgt die sterblichen Überreste der Besatzung, ist als Kriegsgrab ausgewiesen und mit einer Leuchttonne bezeichnet. Tauchen und andere Arbeiten unter Wasser sollen dort unterbleiben (Stand 2011).
-
-Nach noonsite sind mehrere Seegebiete vor Israel für Yachten gesperrt; die Marinas halten die Seekarten der Marine bereit. Vor der Nordküste fördern die Gasfelder Tamar und Leviathan; Sicherheitszonen um die Plattformen sind nicht ermittelt. Für den Norden Israels nördlich der Straße 85 rät das Auswärtige Amt dringend von Reisen ab (Stand 3.12.2026).
+Das Wrack des U-Boots *Scirè* vor Ḥefa ist ein Kriegsgrab und kein frei nutzbarer Tauchplatz. Auch historische oder ökologische Gebiete können eigene Beschränkungen haben. Die aktuellen Grenzen von Sicherheitszonen um Plattformen sowie die für eine konkrete Passage geltenden Anweisungen müssen amtlich bestätigt werden. Weder eine Marinakarte noch ein Anruf ohne bestätigte Freigabe hebt eine Sperre auf.

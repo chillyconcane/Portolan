@@ -2,10 +2,10 @@
 id: sec-03-03-das-nildelta
 number: '3.3'
 title: Das Nildelta
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,20 +13,24 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Veränderliche Barren und Erosion am Nildelta für die Navigation einordnen.
 
 ## Kurzbeschreibung
 
-Küstenstrom gegen den Uhrzeigersinn, flache Schwemmfächer vor dem Nildelta, Brandung und Grundsee vor den offenen Küsten.
+Sedimentmangel, wandernde Mündungen, örtliche Untiefen und Grenzen älterer Tiefenangaben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 3.3. Prüfbericht: `editorial/kapitel-03-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Die Küste zwischen den beiden Nilmündungen bei Rashīd (Rosetta) und Dumyāṭ ist in den letzten Jahrzehnten deutlich zurückgewichen. Seit der Assuan-Staudamm die jährliche Nilflut zurückhält, führt der Fluss das ganze Jahr über ungefähr gleich viel Wasser und kaum noch Sediment an die Küste. Die Mündungen selbst sind durch Sandbänke fast verschlossen, die je nach Wasserstand und Wetter wandern. Bei Rashīd führt eine nur etwa 2 m tiefe Rinne über die Barre, deren Lage sich ständig ändert; die Mündung soll bis zu 2 sm südöstlich der Kartenposition liegen. Vor Dumyāṭ reichen Tiefen unter 11 m bis 3,5 sm nach N und 5,5 sm nach NO (Stand 2011).
+Am Nildelta verändern Sedimenttransport und Küstenerosion die Ufer und Mündungsgebiete. Der Assuan-Hochdamm reguliert die jährliche Nilflut. An der Deltaküste bei Rashīd (Rosetta) und Dumyāṭ tritt erhebliche Erosion auf. Daraus folgt nicht, dass die gesamte Deltaküste überall mit derselben Geschwindigkeit zurückweicht.
 
-Wo das Nilwasser ins Meer tritt, ist die Grenze zum klaren Seewasser an der schlammigen Färbung zu erkennen. Sie wurde früher bis höchstens 12 sm vor der Küste beobachtet.
+Vor beiden Mündungen liegen veränderliche Barren. Bei Rashīd bestand eine nur etwa 2 m tiefe Rinne; die Mündung wich zeitweise bis zu 2 sm von ihrer eingezeichneten Lage ab. Vor Dumyāṭ liegen ausgedehnte flache Bereiche. Diese älteren Beobachtungen erklären die Unsicherheit älterer Karten; sie geben keine heute fahrbare Rinne und keine zulässige Ansteuerungsposition an. Die Seezufahrt zum ausgebauten Hafen Damietta ist von der Flussmündung zu unterscheiden.
 
-Die Küste weicht weiter zurück. Am Vorsprung von Rashīd wurden zwei Buhnen gebaut, seither ist die Spitze weitgehend gesichert. An den Flanken hinter den Buhnen trug die See zwischen 2000 und 2015 aber bis zu 31 m Land im Jahr ab, während sich weiter östlich Sand anlagert (Kholeif und Ali, One Ocean Science Congress 2025). Die heutige Lage der Barren vor beiden Mündungen und Zahlen für Dumyāṭ sind nicht ermittelt. Die Rinnen über die Barren verändern sich laufend; ohne Ortskenntnis sind beide Mündungen nicht anzulaufen.
+Nilwasser kann an seiner trüben Färbung vom umgebenden Meerwasser zu unterscheiden sein. Die Trübung wurde früher bis etwa 12 sm vor der Küste beobachtet. Die Farbgrenze ist jedoch keine Tiefenlinie: Weder auf der einen noch auf der anderen Seite lässt sich daraus eine sichere Wassertiefe ableiten.
+
+Küstenschutz kann den Abtrag verlagern: Am Vorsprung von Rosetta stabilisierte sich die Spitze, während an einer benachbarten Flanke für 2000 bis 2015 örtlich bis etwa 31 m jährlicher Rückgang ermittelt wurde. Diese Rückgangsraten beziehen sich auf den damaligen Küstenverlauf und liefern keine heutige Tiefeninformation der Barren.
+
+**Die Nilmündungen sind ohne aktuelle Tiefeninformation und örtliche Führung keine Ausweichhäfen.** Eine auf einer älteren Karte erkennbare Rinne belegt weder ihre heutige Lage noch ihre Befahrbarkeit.

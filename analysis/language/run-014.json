@@ -1,0 +1,27 @@
+{
+ "kind": "language",
+ "scope": "2",
+ "run": "run-014",
+ "created_at": "2026-12-07T15:22:57+00:00",
+ "result_digest": "edc54cb00cd5044bc4835ab3f4bc1d6738ebd202feaf24bb39fc516769d445b4",
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Küste“ 3× innerhalb von 80 Wörtern",
+   "quote": "Eine Küste, die bei klarer Luft weithin sichtbar wäre, kann im Staub verschwinden.",
+   "where": "2.3"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Winter“ 3× innerhalb von 80 Wörtern",
+   "quote": "An der libanesischen Küste herrschen im Winter Winde aus S oder W, im Sommer",
+   "where": "2.5"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Sicht“ 3× innerhalb von 80 Wörtern",
+   "quote": "Im Winter kann Regen die Sicht beschränken.",
+   "where": "2.5"
+  }
+ ]
+}

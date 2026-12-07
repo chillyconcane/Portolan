@@ -1,0 +1,21 @@
+{
+ "kind": "language",
+ "scope": "3",
+ "run": "run-009",
+ "created_at": "2026-12-07T11:09:39+00:00",
+ "result_digest": "6b3471cccd5566158040af8547311f5d40471a1ec0f51a791f8909ed59ce0e79",
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Wasserstand“ 3× innerhalb von 80 Wörtern",
+   "quote": "Wind kann den Wasserstand erheblich verändern.",
+   "where": "3.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Dünung“ 3× innerhalb von 80 Wörtern",
+   "quote": "Im Revier erzeugen auflandige Winde Windsee und können Dünung gegen die Küste laufen lassen.",
+   "where": "3.4"
+  }
+ ]
+}

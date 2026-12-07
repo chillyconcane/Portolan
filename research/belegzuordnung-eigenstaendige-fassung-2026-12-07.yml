@@ -1,0 +1,199 @@
+source_commit: 4e90bdb50a1349aa89acc63fda3324e034ac87c2
+note: Interne Belegzuordnung vor Entfernung der sichtbaren Einzelzitate. Keine Quelle gelöscht; keine neue Faktenbestätigung. Leserfassung mit einem Verzeichnis am Buchende.
+sections:
+- section: sec-01-01-ueberblick
+  number: '1.1'
+  path: chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md
+  citations:
+  - '[@src-nga-pub132-2020-stand2024, Sektoren 2 und 3]'
+- section: sec-01-02-grundlage-und-stand
+  number: '1.2'
+  path: chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md
+  citations:
+  - '[@src-nga-pub132-2020-stand2024, Preface]'
+  - '[@src-nga-pub140-2017-stand2018, Preface; @src-nga-lol113-2025-11, Preface]'
+  - '[@src-aa-eg-2026; @src-aa-il-2026; @src-aa-lb-2026; @src-aa-sy-2026]'
+- section: sec-01-03-abgrenzung
+  number: '1.3'
+  path: chapters/01-zum-gebrauch-des-buchs/sections/03-abgrenzung.md
+  citations:
+  - '[@src-nga-pub132-2020-stand2024, Abs. 2.23–2.24]'
+- section: sec-01-04-einheiten-und-richtungen
+  number: '1.4'
+  path: chapters/01-zum-gebrauch-des-buchs/sections/04-einheiten-und-richtungen.md
+  citations:
+  - '[@src-nga-pub132-2020-stand2024, Preface; @src-nga-lol113-2025-11, Explanatory Notes]'
+- section: sec-01-05-ortsnamen
+  number: '1.5'
+  path: chapters/01-zum-gebrauch-des-buchs/sections/05-ortsnamen.md
+  citations:
+  - '[@src-nga-pub132-2020-stand2024, Sektoren 2 und 3]'
+- section: sec-01-06-was-das-buch-nicht-leistet
+  number: '1.6'
+  path: chapters/01-zum-gebrauch-des-buchs/sections/06-was-das-buch-nicht-leistet.md
+  citations:
+  - '[@src-nga-pub132-2020-stand2024, Preface; @src-nga-lol113-2025-11, Explanatory Notes]'
+  - '[@src-aa-eg-2026; @src-aa-il-2026; @src-aa-lb-2026; @src-aa-sy-2026]'
+- section: sec-02-01-ueberblick
+  number: '2.1'
+  path: chapters/02-wind-und-wetter-im-suedosten-des-mittelmeers/sections/01-ueberblick.md
+  citations:
+  - '[@src-nga-pub132-2020-stand2024, Abs. 2.9, 2.11 und 3.1]'
+- section: sec-02-02-aegyptens-nordkueste
+  number: '2.2'
+  path: chapters/02-wind-und-wetter-im-suedosten-des-mittelmeers/sections/02-aegyptens-nordkueste.md
+  citations:
+  - '[@src-nga-pub132-2020-stand2024, Abs. 2.9]'
+  - '[@src-nga-pub132-2020-stand2024, Abs. 2.11]'
+  - '[@src-nga-pub132-2020-stand2024, Abs. 2.24]'
+- section: sec-02-03-chamsin
+  number: '2.3'
+  path: chapters/02-wind-und-wetter-im-suedosten-des-mittelmeers/sections/03-chamsin.md
+  citations:
+  - '[@src-el-ashmawy-2007]'
+- section: sec-02-04-israel
+  number: '2.4'
+  path: chapters/02-wind-und-wetter-im-suedosten-des-mittelmeers/sections/04-israel.md
+  citations:
+  - '[@src-nga-pub132-2020-stand2024, Abs. 3.10]'
+- section: sec-02-05-libanon
+  number: '2.5'
+  path: chapters/02-wind-und-wetter-im-suedosten-des-mittelmeers/sections/05-libanon.md
+  citations:
+  - '[@src-nga-pub132-2020-stand2024, Abs. 3.1]'
+  - '[@src-nga-pub132-2020-stand2024, Abs. 3.15 und 3.20]'
+- section: sec-02-06-syrien
+  number: '2.6'
+  path: chapters/02-wind-und-wetter-im-suedosten-des-mittelmeers/sections/06-syrien.md
+  citations:
+  - '[@src-nga-pub132-2020-stand2024, Abs. 3.1]'
+  - '[@src-nga-pub132-2020-stand2024, Abs. 3.25]'
+  - '[@src-aa-sy-2026]'
+- section: sec-03-01-kuestenstrom
+  number: '3.1'
+  path: chapters/03-stroemung-und-seegang/sections/01-kuestenstrom.md
+  citations:
+  - '[@src-nga-pub132-2020-stand2024, Abs. 3.1]'
+  - '[@src-nga-pub132-2020-stand2024, Abs. 2.21–2.23, 3.3–3.4, 3.13 und 3.15]'
+- section: sec-03-02-gezeiten-und-wasserstand
+  number: '3.2'
+  path: chapters/03-stroemung-und-seegang/sections/02-gezeiten-und-wasserstand.md
+  citations:
+  - '[@src-nga-pub132-2020-stand2024, Abs. 2.10–2.11 und 2.23]'
+  - '[@src-nga-pub132-2020-stand2024, Abs. 2.11 und 3.4]'
+  - '[@src-nga-pub132-2020-stand2024, Abs. 2.10 und 3.1]'
+- section: sec-03-03-das-nildelta
+  number: '3.3'
+  path: chapters/03-stroemung-und-seegang/sections/03-das-nildelta.md
+  citations:
+  - '[@src-nga-pub132-2020-stand2024, Abs. 2.16–2.17 und 2.20]'
+  - '[@src-nga-pub132-2020-stand2024, Abs. 2.22]'
+  - '[@src-kholeif-ali-2025]'
+- section: sec-03-04-seegang
+  number: '3.4'
+  path: chapters/03-stroemung-und-seegang/sections/04-seegang.md
+  citations:
+  - '[@src-nga-pub132-2020-stand2024, Abs. 2.11, 3.8, 3.15 und 3.25]'
+  - '[@src-nga-pub132-2020-stand2024, Abs. 2.9]'
+  - '[@src-nga-pub132-2020-stand2024, Abs. 2.8]'
+- section: sec-04-01-betonnung
+  number: '4.1'
+  path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md
+  citations:
+  - '[@src-iala-r1001-2023, Abs. 2.1 und Weltkarte der Regionen]'
+  - '[@src-iala-r1001-2023, Abs. 2.2–2.6; @src-nga-pub132-2020-stand2024, Sektoren 2 und 3]'
+  - '[@src-nga-pub132-2020-stand2024, Abs. 3.1]'
+- section: sec-04-02-landfallfeuer
+  number: '4.2'
+  path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-landfallfeuer.md
+  citations:
+  - '[@src-nga-lol113-2025-11, Nr. 20988–21428]'
+  - '[@src-nga-lol113-2025-11, Explanatory Notes]'
+- section: sec-04-03-seekarten
+  number: '4.3'
+  path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/03-seekarten.md
+  citations:
+  - '[@src-nga-pub132-2020-stand2024, Preface und Kartenverweise der Sektoren 2 und 3]'
+  - '[@src-nga-pub132-2020-stand2024, Abs. 2.17 und 3.1]'
+- section: sec-04-04-funk-und-meldungen
+  number: '4.4'
+  path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-funk-und-meldungen.md
+  citations:
+  - '[@src-nga-pub132-2020-stand2024, Regulations und Contact Information der Sektoren 2 und 3]'
+  - '[@src-nga-pub132-2020-stand2024, Abs. 2.1 und 3.1]'
+- section: sec-04-05-wetterberichte
+  number: '4.5'
+  path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/05-wetterberichte.md
+  citations:
+  - '[@src-nga-pub132-2020-stand2024, Preface]'
+- section: sec-05-01-ueberblick
+  number: '5.1'
+  path: chapters/05-formalitaeten-in-aegypten-israel-libanon-und-syrien/sections/01-ueberblick.md
+  citations:
+  - '[@src-aa-eg-2026; @src-aa-il-2026; @src-aa-lb-2026; @src-aa-sy-2026; @src-nga-pub132-2020-stand2024, Abs. 2.1 und 3.1]'
+- section: sec-05-02-aegypten
+  number: '5.2'
+  path: chapters/05-formalitaeten-in-aegypten-israel-libanon-und-syrien/sections/02-aegypten.md
+  citations:
+  - '[@src-nga-pub132-2020-stand2024, Abs. 2.1]'
+  - '[@src-aa-eg-2026, Einreise und Zoll]'
+- section: sec-05-03-israel
+  number: '5.3'
+  path: chapters/05-formalitaeten-in-aegypten-israel-libanon-und-syrien/sections/03-israel.md
+  citations:
+  - '[@src-nga-pub132-2020-stand2024, Abs. 3.1 und 3.9]'
+  - '[@src-aa-il-2026, Einreise und Zoll]'
+- section: sec-05-04-libanon-und-syrien
+  number: '5.4'
+  path: chapters/05-formalitaeten-in-aegypten-israel-libanon-und-syrien/sections/04-libanon-und-syrien.md
+  citations:
+  - '[@src-nga-pub132-2020-stand2024, Abs. 3.1; @src-nga-pub140-2017-stand2018]'
+  - '[@src-aa-lb-2026, Einreise und Zoll]'
+  - '[@src-nga-pub132-2020-stand2024, Abs. 3.1]'
+  - '[@src-aa-sy-2026, Einreise und Zoll; Aktuelles]'
+- section: sec-05-05-weiterfahrt-zwischen-den-laendern
+  number: '5.5'
+  path: chapters/05-formalitaeten-in-aegypten-israel-libanon-und-syrien/sections/05-weiterfahrt-zwischen-den-laendern.md
+  citations:
+  - '[@src-aa-eg-2026; @src-aa-il-2026; @src-aa-lb-2026; @src-aa-sy-2026, jeweils Einreise und Zoll]'
+- section: sec-06-01-ueberblick
+  number: '6.1'
+  path: chapters/06-sicherheitslage-sperr-und-schutzgebiete/sections/01-ueberblick.md
+  citations:
+  - '[@src-aa-eg-2026; @src-aa-il-2026; @src-aa-lb-2026; @src-aa-sy-2026]'
+  - '[@src-nga-pub132-2020-stand2024, Abs. 2.1 und 3.1]'
+- section: sec-06-02-aegypten
+  number: '6.2'
+  path: chapters/06-sicherheitslage-sperr-und-schutzgebiete/sections/02-aegypten.md
+  citations:
+  - '[@src-nga-pub132-2020-stand2024, Abs. 2.1–2.2]'
+  - '[@src-nga-pub132-2020-stand2024, Abs. 2.7, 2.11–2.13 und 2.22]'
+  - '[@src-nga-pub132-2020-stand2024, Abs. 2.1 und 2.9–2.10]'
+  - '[@src-aa-eg-2026, Sicherheit]'
+- section: sec-06-03-gaza-und-israel
+  number: '6.3'
+  path: chapters/06-sicherheitslage-sperr-und-schutzgebiete/sections/03-gaza-und-israel.md
+  citations:
+  - '[@src-nga-pub132-2020-stand2024, Abs. 3.1–3.2]'
+  - '[@src-aa-il-2026, Aktuelles]'
+  - '[@src-nga-pub132-2020-stand2024, Abs. 3.1, 3.3–3.4, 3.6 und 3.9–3.11]'
+  - '[@src-nga-pub132-2020-stand2024, Abs. 3.10]'
+- section: sec-06-04-libanon
+  number: '6.4'
+  path: chapters/06-sicherheitslage-sperr-und-schutzgebiete/sections/04-libanon.md
+  citations:
+  - '[@src-nga-pub132-2020-stand2024, Abs. 3.1]'
+  - '[@src-nga-pub132-2020-stand2024, Abs. 3.13–3.20]'
+  - '[@src-aa-lb-2026, Aktuelles; Sicherheit; Reiseinfos]'
+- section: sec-06-05-syrien
+  number: '6.5'
+  path: chapters/06-sicherheitslage-sperr-und-schutzgebiete/sections/05-syrien.md
+  citations:
+  - '[@src-aa-sy-2026, Aktuelles; Sicherheit; Einreise und Zoll]'
+  - '[@src-nga-pub132-2020-stand2024, Abs. 3.22–3.25]'
+- section: sec-06-06-schutzgebiete
+  number: '6.6'
+  path: chapters/06-sicherheitslage-sperr-und-schutzgebiete/sections/06-schutzgebiete.md
+  citations:
+  - '[@src-ramsar-palm1079; @src-ramsar-tyre980]'
+  - '[@src-nga-pub132-2020-stand2024, Abs. 2.2]'

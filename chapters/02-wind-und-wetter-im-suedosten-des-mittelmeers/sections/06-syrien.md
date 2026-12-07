@@ -2,10 +2,10 @@
 id: sec-02-06-syrien
 number: '2.6'
 title: Syrien
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,25 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Syrische Brisen und mögliche Starkwindrichtungen beschreiben.
 
 ## Kurzbeschreibung
 
-Sommerliche Nordwestwinde, Chamsin aus der Wüste, Winterstürme und Gewitter vor der Levanteküste, Sicht bei Staub und Dunst.
+Sommerlicher Tagesgang sowie winterlicher Seegang und Nordoststürme bei Latakia.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 2.6. Prüfbericht: `editorial/kapitel-02-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Vor Syrien kommt der Wind überwiegend aus W bis SW, im Winter aus wechselnderen Richtungen als im Sommer. Im Juli und August sind See- und Landbrise besonders deutlich: Nach einer windstillen Morgenstunde kommt die Seebrise am Vormittag auf, erreicht um Mittag ihre größte Stärke und geht bis Sonnenuntergang in Flaute über. Die Sicht ist im Allgemeinen gut, stellenweise mit Nebel oder Dunst.
+Vor der syrischen Küste überwiegen westliche bis südwestliche Winde. Im Winter wechseln die Richtungen stärker. See- und Landbrise sind besonders im Juli und August ausgeprägt: Nach morgendlicher Windschwäche setzt häufig am Vormittag die Seebrise ein, verstärkt sich bis um Mittag und lässt gegen Sonnenuntergang nach. Nebel und Dunst kommen örtlich vor.
 
-Vor Al-Lādhiqīya (Latakia) überwiegt Südwestwind, doch sind Stürme aus NO mit bis zu 55 kn beobachtet worden. Von November bis März bringen Winterstürme schwere See und Regen für zwei bis drei Tage; der Hafen kann dann unzugänglich sein (Stand 2011).
+Bei Al-Lādhiqīya (Latakia) herrscht Südwestwind vor; auch Nordoststürme mit Geschwindigkeiten bis 55 kn sind beobachtet worden. Dieser Einzelwert ist keine Obergrenze und kein Beleg dafür, dass ausschließlich westliche Winde gefährlich wären. Während winterlicher Stürme von November bis März können schwere See und Regen zwei bis drei Tage anhalten; der Hafen kann dabei unzugänglich werden.
 
-### Für die Recherche verwendete Quellen
+Eine Planung nach der üblichen Sommerbrise reicht für den Winter nicht aus. Ebenso lässt sich die Wetterbeschreibung eines großen Handelshafens nicht auf die Schutzwirkung eines kleinen Fischerhafens übertragen. Schwell, Wassertiefen und Einfahrtsrichtung müssen am konkreten Ziel beurteilt werden.
 
-- NGA, Pub. 132 (2011), 2.8 El Hamra Oil Terminal, 2.10 Al Iskandariyah, 2.23 Bur Sa’id bis Al’Arish, Winds—Weather und Caution.
-- NGA, Pub. 132 (2011), 3.1 General Remarks, 3.10 Haifa (Hefa), 3.15 Bayrut, 3.19 Tarabulus, 3.24 Al Ladhiqiyah, Winds—Weather.
-- Wikipedia: Khamsin. https://en.wikipedia.org/wiki/Khamsin, abgerufen 3.12.2026.
-- El-Ashmawy, F. M.: Climatology of sandstorms in Egypt. 4th European Conference on Severe Storms, 2007. https://www.essl.org/ECSS/2007/abs/07-Climatology/1177945942el-ashmawy.pdf, abgerufen 3.12.2026.
+Die Angaben beschreiben das Revier, keine gegenwärtige Reisemöglichkeit. Für Syrien galt am 7. Dezember 2026 eine deutsche Reisewarnung. Syrische Häfen sind daher keine verlässlich einplanbaren Etappenziele.

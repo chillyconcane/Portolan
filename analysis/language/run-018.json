@@ -1,0 +1,27 @@
+{
+ "kind": "language",
+ "scope": "6",
+ "run": "run-018",
+ "created_at": "2026-12-07T15:22:59+00:00",
+ "result_digest": "d41afdab3cd5fa4d38703f8815f510034ba6bd5a651f127d31a7ff00f6658009",
+ "items": [
+  {
+   "kind": "same_start",
+   "text": "3 Sätze hintereinander beginnen mit „Für“",
+   "quote": "Für Ägypten bestand eine Teilreisewarnung, unter anderem für den Nordsinai.",
+   "where": "6.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Hafen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Eine vermeintlich ruhige Lage an einem einzelnen Hafen beseitigt diese Einschränkungen nicht.",
+   "where": "6.5"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Nutzungsregeln“ 3× innerhalb von 80 Wörtern",
+   "quote": "Nutzungsregeln",
+   "where": "6.6"
+  }
+ ]
+}

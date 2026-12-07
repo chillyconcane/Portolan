@@ -1,0 +1,51 @@
+{
+ "kind": "language",
+ "scope": "1",
+ "run": "run-001",
+ "created_at": "2026-12-07T11:03:15+00:00",
+ "result_digest": "7fa632670b7f77f41cd2b63dbd1a73881a369d1a94f249e7a94bc0f6832d2c36",
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 54 Wörtern",
+   "quote": "Dieser Band behandelt den Küstenbogen im Südosten des Mittelmeers: von As Sallūm (Sollum) an",
+   "where": "1.1"
+  },
+  {
+   "kind": "same_start",
+   "text": "3 Sätze hintereinander beginnen mit „Die“",
+   "quote": "Die nautische Grundlage bilden die Sektoren 2 und 3 der NGA-Publikation 132.",
+   "where": "1.1"
+  },
+  {
+   "kind": "same_start",
+   "text": "5 Sätze hintereinander beginnen mit „Kapitel“",
+   "quote": "Kapitel 1 erläutert Gebrauch und Quellenstand.",
+   "where": "1.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Kapitel“ 7× innerhalb von 80 Wörtern",
+   "quote": "Die Kapitel sind nach Sachthemen aufgebaut.",
+   "where": "1.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Preface“ 3× innerhalb von 80 Wörtern",
+   "quote": "Preface",
+   "where": "1.2"
+  },
+  {
+   "kind": "same_start",
+   "text": "3 Sätze hintereinander beginnen mit „Die“",
+   "quote": "Die Bezugshöhe für Landhöhen, Feuerhöhen und Durchfahrtshöhen ist deren Legende zu entnehmen; diese Höhen",
+   "where": "1.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„stehen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Winkel werden im Uhrzeigersinn von 000° bis 360° gezählt; allgemeine Richtungen stehen als Himmelsrichtungen.",
+   "where": "1.4"
+  }
+ ]
+}

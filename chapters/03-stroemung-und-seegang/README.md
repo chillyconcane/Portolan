@@ -2,25 +2,25 @@
 
 ## Kurzbeschreibung
 
-Küstenstrom gegen den Uhrzeigersinn, flache Schwemmfächer vor dem Nildelta, Brandung und Grundsee vor den offenen Küsten.
+Windabhängiger Küstenstrom, kleine Gezeiten, wetterbedingter Wasserstand, Nildelta und Schwellbelastung.
 
 ## Ziel des Kapitels
 
-Strömung und Seegang so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Versatz und verfügbare Wassertiefe sachgerecht beurteilen und örtliche Erfahrungswerte gegenüber wechselnden Verhältnissen begrenzen.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Küstenstrom | `revision` |
-| 3.2 | Gezeiten und Wasserstand | `revision` |
-| 3.3 | Das Nildelta | `revision` |
-| 3.4 | Seegang | `revision` |
+| 3.1 | Küstenstrom | `ready_for_approval` |
+| 3.2 | Gezeiten und Wasserstand | `ready_for_approval` |
+| 3.3 | Das Nildelta | `ready_for_approval` |
+| 3.4 | Seegang | `ready_for_approval` |
 
 ## Kapitelstatus
 
-`in_progress`
+`ready_for_approval`
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Als Sachkapitel des Überblicksbands überarbeitet. Quellenabgleich und Prüfbericht vom 7. Dezember 2026 liegen vor. Zur Autorenprüfung vorbereitet; keine Abschnitts- oder Kapitelfreigabe erteilt.

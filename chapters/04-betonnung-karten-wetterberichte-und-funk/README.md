@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Betonnungssystem A, Seekarten und Leuchtfeuer nach der List of Lights, Wetterberichte und Küstenfunkstellen der vier Länder.
+IALA-System A, abgeglichene Landfallfeuer sowie Anforderungen an Karten, Funk und Wetter- und Warninformationen.
 
 ## Ziel des Kapitels
 
-Betonnung, Karten, Wetterberichte und Funk so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Seezeichen und Informationswege richtig verwenden; fehlende aktuelle Nachweise zu Funkverfahren und Warnversorgung vor einem Abschluss klären.
 
 ## Abschnitte
 
@@ -20,8 +20,8 @@ Betonnung, Karten, Wetterberichte und Funk so beschreiben, dass der Skipper den 
 
 ## Kapitelstatus
 
-`in_progress`
+`review`
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Als Sachkapitel des Überblicksbands überarbeitet. Quellenabgleich und Prüfbericht vom 7. Dezember 2026 liegen vor. Konkrete offene Quellenpunkte siehe Prüfbericht; kein Abschluss ausgewiesen.

@@ -5,7 +5,7 @@ title: Betonnung
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,18 +13,20 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Das Betonnungssystem von örtlichen Fahrwasseranordnungen trennen.
 
 ## Kurzbeschreibung
 
-Betonnungssystem A, Seekarten und Leuchtfeuer nach der List of Lights, Wetterberichte und Küstenfunkstellen der vier Länder.
+IALA Region A, maßgebliche Betonnungsrichtung und begrenzte Aussagekraft vorhandener Seezeichen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 4.1. Prüfbericht: `editorial/kapitel-04-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Im ganzen Mittelmeer gilt das Betonnungssystem A der IALA: an Steuerbord grün, an Backbord rot, jeweils von See kommend. Nach der IALA hat sich das System A in Europa, Afrika und am Golf durchgesetzt (IALA R1001, 2022). Eine ausdrückliche Bestätigung für die vier Länder des Reviers ist nicht ermittelt. Für die Seezeichen zuständig sind in Ägypten der Hydrographische Dienst der Marine, in Israel die Schifffahrts- und Hafenverwaltung des Verkehrsministeriums und im Libanon die Generaldirektion für Land- und Seeverkehr (IHO-Berichte 2014 und 2015). Für Syrien ist die Stelle nicht ermittelt.
+Für das Revier ist das System der IALA-Region A zugrunde zu legen. Laterale Zeichen bezeichnen darin bezogen auf die maßgebliche Betonnungsrichtung die Backbordseite rot und die Steuerbordseite grün. Diese Richtung verläuft häufig von See in einen Hafen, kann aber auch von der zuständigen Stelle anders festgelegt sein. Maßgeblich ist die Darstellung in Karte und nautischen Unterlagen. „Grün an Steuerbord“ ist deshalb ohne die zugehörige Fahrtrichtung unvollständig.
 
-Die großen Häfen haben betonnte Ansteuerungen, Ansteuerungssektoren und ausgewiesene Warteankerplätze für die Berufsschifffahrt. Für kleinere Häfen und Fischerhäfen nennt die Vorlage oft nur ein Molenfeuer.
+Die großen Häfen besitzen bezeichnete Zufahrten und Wartegebiete. In kleinen Häfen kann die Befeuerung auf wenige Molenfeuer beschränkt sein. Ein grünes Molenfeuer allein ist kein Nachweis einer durchgehend betonnten oder für den eigenen Tiefgang geeigneten Zufahrt. Kardinalzeichen, Einzelgefahrzeichen und Sonderzeichen sind außerdem nach ihrer jeweiligen Bedeutung zu lesen; ihre Farben lassen sich nicht wie laterale Zeichen als Fahrwasserseiten deuten.
+
+Die Existenz einer Betonnung begründet keine Einlaufberechtigung. Militärische Sperren, vorgeschriebene Ansteuerungswege und eine Freigabe durch Hafen oder Marine sind gesondert zu beachten. Umgekehrt bedeutet das Fehlen eines Zeichens nicht, dass die zugehörige Gefahr oder Beschränkung aufgehoben wäre. In Bayrūt können nach der Explosion von 2020 Seezeichen fehlen oder versetzt liegen und Zufahrten verändert sein; diese Unsicherheit war im April 2024 weiterhin zu berücksichtigen.

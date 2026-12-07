@@ -2,10 +2,10 @@
 id: sec-02-02-aegyptens-nordkueste
 number: '2.2'
 title: Ägyptens Nordküste
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,20 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Die Wetterunterschiede entlang der ägyptischen Nordküste erklären.
 
 ## Kurzbeschreibung
 
-Sommerliche Nordwestwinde, Chamsin aus der Wüste, Winterstürme und Gewitter vor der Levanteküste, Sicht bei Staub und Dunst.
+Wind am Terminal El Ḥamrāʾ, Winterwetter in Alexandria und Nebel vor dem nördlichen Sinai.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 2.2. Prüfbericht: `editorial/kapitel-02-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Westlich von Alexandria kommt der Wind meist aus W, NW oder N. Am Terminal von El Ḥamrāʾ bei El ʿAlamein sind Februar und Juli die windreichsten Monate; außer bei örtlichen Unwettern erreicht der Wind dann etwa 24 kn. Im Mai und Oktober bleibt er meist unter 19 kn. Die Wellen laufen mit dem Wind und überschreiten dort selten 2,4 m (Stand 2011).
+Bei El Ḥamrāʾ westlich von Alexandria herrschen Winde aus W, NW und N vor. Ältere örtliche Erfahrungswerte, Bearbeitungsstand April 2024, liegen für Februar und Juli außerhalb örtlicher Stürme bei bis etwa 24 kn; im Mai und Oktober meist unter 19 kn. Diese Werte sind keine aktuellen Monatsrekorde und keine Obergrenze für einen Törn.
 
-In Alexandria ist der Winter die Zeit der Wolken und des Regens; Schlechtwetter kann den Hafenbetrieb dann zeitweise stilllegen. Der Sommer bringt kaum Niederschlag, hohe Luftfeuchte und Temperaturen zwischen 20 und 30 °C.
+Am selben Terminal bleiben die Wellen unter gewöhnlichen Verhältnissen meist unter 2,4 m. Auch dieser örtliche Erfahrungswert ist weder eine Obergrenze bei Sturm noch auf die gesamte Nordküste übertragbar. Einzelne Wellen können erheblich höher sein.
 
-Zwischen Būr Saʿīd und El ʿArīsh tritt im Februar und März häufig dichter Nebel auf. An dieser sehr niedrigen Küste ist das besonders gefährlich, weil das Land erst spät zu erkennen ist.
+In Alexandria bringt der Winter den überwiegenden Niederschlag; Schlechtwetter kann den Hafenbetrieb unterbrechen. Der Sommer ist regenarm und feuchtwarm. Die sommerlichen Lufttemperaturen liegen häufig zwischen 20 und 30 °C. Starker Westwind kann den Wasserstand im Hafen erhöhen, Nordwind kurze See im Außenhafen aufbauen.
+
+Zwischen Būr Saʿīd und El ʿArīsh kommt im Februar und März Nebel vor. Die niedrige Küste bietet bei schlechter Sicht wenig optische Orientierung. Bei der Ansteuerung sind deshalb der Sichttrend und die tatsächlich verfügbaren Navigationsmittel wichtiger als eine erwartete Sichtweite des Landfalls.

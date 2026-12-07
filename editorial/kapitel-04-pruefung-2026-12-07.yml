@@ -1,0 +1,42 @@
+bericht: editorial/kapitel-04-pruefung-2026-12-07.md
+befunde:
+- id: b-001
+  abschnitt: sec-04-05-wetterberichte
+  art: fakt
+  schweregrad: blockierend
+  befund: Aktueller amtlicher Nachweis der Warn- und Wetterversorgung fehlt.
+  richtung: Nautische Warngebiete/Zuständigkeiten, aktuelle NAVTEX-Stations- und Betriebsdaten sowie nutzbare amtliche Wetterbezugswege für die Route belegen. Ältere Sendepläne nicht als aktuell ausgeben.
+  frage: Welcher aktuelle amtliche Beleg bestätigt diese Angaben für den behandelten Anwendungsfall?
+  varianten:
+  - Aktuelle amtliche Veröffentlichung beschaffen und mit Datum auswerten.
+  - Schriftliche Auskunft der zuständigen Stelle beschaffen und auf Schiff, Crew und Route begrenzen.
+  status: offen
+  quelle: research/abgleich-2026-12-07.md#abschnittsbezogener-abgleich
+- id: b-002
+  abschnitt: sec-04-02-landfallfeuer
+  art: fakt
+  schweregrad: wesentlich
+  befund: 15Feuer vollständig mitLOL113Nov2025 abgeglichen;6Ausfallhinweise aufgenommen, einschließlichHarKarmel.
+  status: erledigt
+  quelle: research/abgleich-2026-12-07.md
+- id: b-003
+  abschnitt: sec-04-02-landfallfeuer
+  art: fakt
+  schweregrad: wesentlich
+  befund: Tragweite als Entfernung statt Lichtstärke erläutert; keine durchgehende Gleichsetzung mitNenntragweite.
+  status: erledigt
+  quelle: research/abgleich-2026-12-07.md
+- id: b-004
+  abschnitt: sec-04-01-betonnung
+  art: fakt
+  schweregrad: wesentlich
+  befund: IALA-Ausgabe aufJuni2023 korrigiert; maßgebliche Betonnungsrichtung erklärt.
+  status: erledigt
+  quelle: research/abgleich-2026-12-07.md
+- id: b-005
+  abschnitt: sec-04-04-funk-und-meldungen
+  art: fakt
+  schweregrad: wesentlich
+  befund: Unbestätigte Kontakte, Marinkanäle und Sendepläne nicht als aktuelleAnleitung ausgegeben. Arbeitsgeschichte und belehrendenApp-Schluss entfernt.
+  status: erledigt
+  quelle: research/abgleich-2026-12-07.md

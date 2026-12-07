@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "21538ab944012176c98af26c1c7c73d408a193e09314a5783b2800657daa25c4",
+ "model": null,
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Winter“ 3× innerhalb von 80 Wörtern",
+   "quote": "An der libanesischen Küste herrschen im Winter Winde aus S oder W, im Sommer",
+   "where": "2.5"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Sicht“ 3× innerhalb von 80 Wörtern",
+   "quote": "Im Winter kann Regen die Sicht beschränken.",
+   "where": "2.5"
+  }
+ ]
+}

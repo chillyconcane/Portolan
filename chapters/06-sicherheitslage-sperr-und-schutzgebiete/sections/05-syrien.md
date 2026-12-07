@@ -5,7 +5,7 @@ title: Syrien
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,18 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Syrien als sicherheitsbedingt nicht verlässlich planbares Yachtziel einordnen.
 
 ## Kurzbeschreibung
 
-Militärische Sperrgebiete, Seeblockade vor Gaza, Reisewarnungen, Bohrinseln und Gasfelder vor der Küste, Schutzgebiete.
+Reisewarnung, eingeschränkte konsularische Hilfe und ältere nautische Gefahrenhinweise.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 6.5. Prüfbericht: `editorial/kapitel-06-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Vor Bāniyās und Ṭarṭūs liegen Ölterminals mit Ankerverbotszonen; vor Bāniyās rät die Vorlage wegen großer Wassertiefen ohnehin davon ab, seewärts der Liegeplätze zu ankern. In den Zufahrten von Ṭarṭūs und Al-Lādhiqīya liegen mehrere, teils gefährliche Wracks (Stand 2011).
+Am 7. Dezember 2026 galt eine deutsche Reisewarnung für ganz Syrien. Die Sicherheitsrisiken sind erheblich; konsularische Hilfe ist nur äußerst eingeschränkt möglich. Bei deutsch-syrischen Doppelstaatern ist diese Unterstützung zusätzlich begrenzt. Eine vermeintlich ruhige Lage an einem einzelnen Hafen beseitigt diese Einschränkungen nicht.
 
-Für Syrien gilt eine Reisewarnung. In Ṭarṭūs liegen seit September 2026 wieder russische Kriegsschiffe; ein Pier bleibt nach einem Abkommen von 2026 der russischen Marine (Enab Baladi, September 2026; Maritime Executive, 15.7.2026). Ob Yachten syrische Häfen heute anlaufen dürfen und welche Sperrgebiete an der Küste gelten, ist nicht ermittelt.
+Bei Ṭarṭūs und Bāniyās liegen Hafen- und Terminalanlagen mit Rohrleitungen und örtlichen Ankerbeschränkungen. In den Zufahrten liegen gefährliche Wracks. Seewärts der Offshore-Liegeplätze von Bāniyās erschweren große Tiefen das Ankern. Winterliche Wetterlagen können den Hafen von Al-Lādhiqīya unzugänglich machen.
+
+Die nautischen Angaben haben den Bearbeitungsstand April 2024. Spätere politische und militärische Veränderungen können die Bedingungen zusätzlich verändert haben. Die Anwesenheit einzelner Schiffe oder die Tätigkeit eines Hafenbetreibers beantwortet weder die Frage nach einer verfügbaren Yacht-Einreiseabfertigung noch nach aktuell befahrbaren Zufahrten.
+
+Vor einer Fahrt wäre eine ausdrückliche amtliche Bestätigung der Anlaufmöglichkeit für die konkrete ausländische Yacht erforderlich. Syrische Häfen sind daher keine verlässlich eingeplanten Versorgungs- oder Ausweichpunkte einer Route.

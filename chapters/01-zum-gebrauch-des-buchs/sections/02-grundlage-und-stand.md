@@ -2,10 +2,10 @@
 id: sec-01-02-grundlage-und-stand
 number: '1.2'
 title: Grundlage und Stand
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,29 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Alter, Geltungsbereich und Grenzen der tatsächlich benutzten Quellen offenlegen.
 
 ## Kurzbeschreibung
 
-Aufbau des Buchs, Vorlage Pub. 132 (Stand 2011), Umgang mit Quellen und Ständen, Abgrenzung zu den Bänden Lykien und Zypern sowie Tunesien und Libyen.
+Nautische Bearbeitungsstände, datierte Einreise- und Sicherheitsangaben sowie Grenzen nicht bestätigter Yachtverfahren.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 1.2. Prüfbericht: `editorial/kapitel-01-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Für den Abgleich der ägyptischen und levantinischen Küste liegt eine jüngere Fassung von Pub. 132 vor.
+Die Beschreibungen von Küste, Wind, Strömung und Wasserstand beruhen auf einem nautischen Bearbeitungsstand bis April 2024. Einzelne örtliche Erfahrungswerte können älter sein. Sie beschreiben typische oder beobachtete Verhältnisse, keine Vorhersage für einen bestimmten Reisetag.
 
-Vorliegende Abgleichsausgabe:
-- NGA, Pub. 132, *Sailing Directions (Enroute) Eastern Mediterranean*, 16. Auflage 2020, berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024 [@src-nga-pub132-2020-stand2024, Preface, S. II].
+Die Landfallfeuer sind auf den Informationsstand vom 15. November 2025 abgeglichen. In der Tabelle stehen deshalb auch Ausfallhinweise dieses Datums. Ein späterer Wiederbetrieb oder ein neuer Ausfall kann erst durch laufende Berichtigungen festgestellt werden.
 
-**Bearbeitungsstand:** Die neueren Ausgaben stehen zum Abgleich bereit; die Einzelangaben sind noch nicht vollständig neu geprüft. „Stand 2011“ bezeichnet weiterhin ältere, nicht neu bestätigte Angaben. Das Leuchtfeuerverzeichnis Pub. 113 wird in der Ausgabe 2011 verwendet.
+Die Angaben zur Personeneinreise und die deutsche Sicherheitseinstufung entsprechen dem Recherchestand vom 7. Dezember 2026. Sie gelten für die ausdrücklich bezeichneten Staatsangehörigkeiten und Anwendungsfälle. Für eine Yacht bleiben Hafenabfertigung, Zoll und Sicherheitsfreigabe gesondert zu klären. Ältere Verfahren der Berufsschifffahrt lassen sich nicht pauschal auf Sportboote übertragen.
 
-**Bisherige Textgrundlage:**
-
-Hauptquelle ist das Seehandbuch Pub. 132 der US-amerikanischen National Geospatial-Intelligence Agency (NGA), *Sailing Directions (Enroute) Eastern Mediterranean*, 13. Auflage 2011, berichtigt bis zum 22. Januar 2011 (Notice to Mariners Nr. 4/2011). Ägypten steht dort in Sektor 2, Israel, der Libanon und Syrien in Sektor 3. Für die Leuchtfeuer dient Pub. 113, *List of Lights, Radio Aids and Fog Signals*, Ausgabe 2011 (Stand 27. August 2011), als Vorlage.
-
-Beide Werke richten sich an die Berufsschifffahrt. Ölterminals, Lotsenpflicht und Meldefristen für Tanker nehmen dort viel Raum ein, Marinas und Ankerbuchten für Yachten kaum. Wo die Vorlage zu Sportbooten schweigt, stützt sich das Buch auf eigene Recherche und sagt das.
-
-Das Revier hat sich seit 2011 stärker verändert als die meisten anderen Gewässer der Reihe. Häfen wurden gebaut oder erweitert, Grenzen und Sperrgebiete verschoben, die Lage in Gaza, im Libanon und in Syrien hat sich mehrfach grundlegend gewandelt. Jede Angabe zu Einreise, Sperrgebieten und Sicherheitslage gilt deshalb erst, wenn sie mit aktueller Quelle und Datum belegt ist. Bis dahin steht im Text der Vermerk „QUELLE PRÜFEN“; Angaben, die nur aus der Vorlage stammen, tragen den Zusatz „Stand 2011“. Was sich bei der Nachrecherche nicht belegen ließ, ist als „nicht ermittelt“ gekennzeichnet, alle übrigen Angaben nennen Quelle und Datum.
+Nicht bestätigte Kontakte, Gebühren und Einlaufmöglichkeiten werden nicht als nutzbares Verfahren dargestellt. Bei einer konkreten Reise sind die aktuellen Anordnungen der zuständigen Stellen maßgeblich. Die für die Recherche verwendeten Veröffentlichungen und ihre jeweiligen Stände stehen gesammelt am Ende des Buchs.

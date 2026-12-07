@@ -1,0 +1,21 @@
+{
+ "kind": "language",
+ "scope": "5",
+ "run": "run-017",
+ "created_at": "2026-12-07T15:22:59+00:00",
+ "result_digest": "f1bceb0a617010b075fac9f8d6a00df34694ecaa694697cf9f4efefd0735c59b",
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Verfahren“ 3× innerhalb von 80 Wörtern",
+   "quote": "Ein Hafenanlauf berührt mehrere voneinander unabhängige Verfahren.",
+   "where": "5.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Monate“ 3× innerhalb von 80 Wörtern",
+   "quote": "Januar 1928 geboren sind, benötigen für Aufenthalte bis höchstens drei Monate grundsätzlich kein Visum,",
+   "where": "5.3"
+  }
+ ]
+}

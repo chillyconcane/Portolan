@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Militärische Sperrgebiete, Seeblockade vor Gaza, Reisewarnungen, Bohrinseln und Gasfelder vor der Küste, Schutzgebiete.
+Datierte Reisehinweise, nautische Sperren, Offshore-Gefahren und ökologische Schutzgebiete.
 
 ## Ziel des Kapitels
 
-Sicherheitslage, Sperr- und Schutzgebiete so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Sicherheitsbedingte Grenzen der Routenplanung erklären und Reiseempfehlung, Befahrensverbot und Schutzgebietsregel auseinanderhalten.
 
 ## Abschnitte
 
@@ -21,8 +21,8 @@ Sicherheitslage, Sperr- und Schutzgebiete so beschreiben, dass der Skipper den A
 
 ## Kapitelstatus
 
-`in_progress`
+`review`
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Als Sachkapitel des Überblicksbands überarbeitet. Quellenabgleich und Prüfbericht vom 7. Dezember 2026 liegen vor. Konkrete offene Quellenpunkte siehe Prüfbericht; kein Abschluss ausgewiesen.

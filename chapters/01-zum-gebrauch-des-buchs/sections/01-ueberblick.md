@@ -2,10 +2,10 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Überblick
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,16 +13,27 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Aufbau und räumlichen Zusammenhang des Überblicksbands erklären.
 
 ## Kurzbeschreibung
 
-Aufbau des Buchs, Vorlage Pub. 132 (Stand 2011), Umgang mit Quellen und Ständen, Abgrenzung zu den Bänden Lykien und Zypern sowie Tunesien und Libyen.
+Küstenbogen von Sallūm bis Raʾs al-Basīṭ und Aufgaben der sechs Sachkapitel.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 1.1. Prüfbericht: `editorial/kapitel-01-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Dieser Band führt an der Südostecke des Mittelmeers entlang. Er beginnt an der libyschen Grenze bei As Sallūm (Sollum), läuft an der ägyptischen Wüstenküste nach Osten bis Alexandria und quert die flache Front des Nildeltas bis Būr Saʿīd (Port Said). Dort wendet er sich nach Norden und folgt der Levanteküste an Gaza vorbei durch Israel und den Libanon bis Raʾs al-Basīṭ an der syrisch-türkischen Grenze. Kapitel 1 sammelt, was für das ganze Revier gilt. Die Kapitel 2 bis 6 folgen der Küste in derselben Richtung wie die Vorlage, also erst von West nach Ost, dann von Süd nach Nord.
+Dieser Band behandelt den Küstenbogen im Südosten des Mittelmeers. Im Westen beginnt er bei As Sallūm (Sollum) an der ägyptisch-libyschen Grenze und folgt Ägyptens Nordküste über Al-Iskandariyya (Alexandria) und das Nildelta bis Būr Saʿīd (Port Said). Von dort reicht er über den nördlichen Sinai und die Küste vor Gaza nach Israel, in den Libanon und bis Raʾs al-Basīṭ im Norden Syriens. Die Gebietsabgrenzung beschreibt einen geographischen Zusammenhang; sie ist keine Empfehlung, diese Küsten in einer durchgehenden Reise zu verbinden.
+
+Die sechs Sachkapitel behandeln:
+
+1. Gebrauch des Buchs und Quellenstand;
+2. Wind und Wetter;
+3. Strömung, Wasserstand und Seegang;
+4. Seezeichen, Karten und nautische Informationen;
+5. Einreise der Crew sowie Zulassung und Abfertigung des Schiffs;
+6. Sicherheitslage, Sperr- und Schutzgebiete.
+
+Der Band dient der Revierwahl und der übergeordneten Törnplanung. Hafenansteuerungen, Liegeplätze und örtliche Versorgungsmöglichkeiten benötigen ergänzende Unterlagen. Vor einer Entscheidung für ein Ziel stehen die aktuelle Sicherheitslage und die rechtliche Möglichkeit des Anlaufens; erst danach folgen Wetterfenster, Reichweite und Hafenwahl.
