@@ -42,6 +42,16 @@ Pub. 140 ergänzt die Enroute-Bände mit allgemeinen und länderbezogenen Planun
 | Reiseportale und Reiseblogs | 9 | secret-adriatic, croatiatraveller |
 | Kartenwerke und Datenbanken | 7 | OpenSeaMap, OpenStreetMap, mySea, Navily, NGA DNC |
 
+## Gemeinsame EU-Rechtsquellen aller betroffenen Serien
+
+Die geprüften EU-Zoll- und Schengen-Rechtsfassungen sowie der Yachtleitfaden der EU-Kommission sind unter eigenen Quellenkennungen in `quellen.yml` zentral erfasst. Die amtliche Gebietstabelle ergänzt die räumliche Abgrenzung.
+
+Die vollständige redaktionelle Zuordnung steht in [`eu-serien.yml`](eu-serien.yml): 16 Serien mit EU-Revieranteilen sowie vier weitere Serien für tatsächlich behandelte EU-An- und Abreisen. Auch bei gemischten Revieren gelten die Quellen nur innerhalb ihres sachlichen und räumlichen Anwendungsbereichs. Zollgebiet, Steuergebiet und Schengen-Raum sind getrennt zu prüfen.
+
+Die gemeinsamen Originale und bekannten Fundstellen wiederverwenden. Vor einer fachlichen Übernahme den Rechtsstand und den konkreten Fall prüfen; örtliche Hafen-, Grenz- und Gebührenverfahren bleiben eigenständige Nachweise. Bei Verwendung die Quelle in das einzige Endverzeichnis des betreffenden Buchs aufnehmen und intern zuordnen.
+
+Dieser Index ist eine redaktionelle Quellenzuordnung. Er bewirkt keine automatische Vererbung in Buchverzeichnisse und keine erneute Faktenprüfung aller Bände. Bisherige Verwendungszahlen bleiben erhalten; für nur zugeordnete Serien werden keine Verwendungen erfunden.
+
 ## Pflege
 
 - Neue Quelle aus einem anderen Revierbuch: Eintrag mit eigener `id` ergänzen und unter `used_in` das Buch nennen, z. B. `revier-ionisches-meer: 4`.

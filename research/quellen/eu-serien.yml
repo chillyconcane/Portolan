@@ -1,0 +1,146 @@
+format: 1
+updated: '2026-12-07'
+purpose: Redaktionelle gemeinsame Quellenzuordnung; keine automatische Quellenvererbung im Buchsatz und keine neue
+  Fakten-/Textfreigabe.
+registry: research/quellen/quellen.yml
+rules:
+- Alle EU-bezogenen Serien greifen auf dieselben Quellenkennungen und gesicherten Originale zurück.
+- Vor Anwendung Rechtsstand und sachlichen/räumlichen Geltungsbereich prüfen. Gemeinsame EU-Regeln ersetzen keine
+  nationalen oder örtlichen Verfahrensnachweise.
+- EU-Mitgliedschaft, Schengen-Raum, EU-Zollgebiet und Umsatzsteuergebiet getrennt beurteilen.
+- Bei konkreter Verwendung Quelle mit Ausgabe/Abrufdatum in sources/sources.yml des betreffenden Buch-Arbeitsstands
+  aufnehmen; interne Aussage-/Fundstellenzuordnung erhalten.
+- Serienzuordnung ist Rechercheverfügbarkeit, keine Behauptung, alle Bände seien bereits neu geprüft oder die Quelle
+  dort verwendet. used_in wird nicht für ungeprüfte Bände erhöht.
+verified_originals:
+- source_id: src-eu-ucc-da-consolidated-20261101
+  sha256: cfe0124d783299031111ce4c7761a1ba22de416fec1a4aa4a0b16a6d67958878
+  origin: 'Balearen-Fachabschluss und EU-Nachtrag Adria #1105'
+- source_id: src-eu-schengen-consolidated-20251012
+  sha256: 9344f352ed015209070f69591141a8fe415cb942c77a424a6c2bba5ce4e8426b
+  origin: 'Balearen-Fachabschluss und EU-Nachtrag Adria #1105'
+series:
+- series_id: ser-revier-adria
+  title: Adria
+  source_ids: &id001
+  - src-eu-ucc-da-consolidated-20261101
+  - src-eu-schengen-consolidated-20251012
+  - src-eu-pleasure-craft-guidance-20260430
+  - src-eu-territorial-scope-20261207
+  relevance: eu_revieranteile
+  scope: EU-Revieranteile Italien, Slowenien und Kroatien sowie Ein-/Ausreisen über EU-/Schengen-Außengrenzen. Nationale
+    Regeln für Montenegro, Albanien und Bosnien und Herzegowina bleiben gesondert.
+- series_id: ser-revier-aegypten-und-levante
+  title: Ägypten und Levante – Revierbände
+  source_ids: *id001
+  relevance: eu_an_und_abreise
+  scope: Für tatsächlich behandelte Ein-/Ausreisen zwischen dem Revier und EU-/Schengen-Gebieten; kein Ersatz des
+    Rechts Ägyptens, Israels, Libanons oder Syriens.
+- series_id: ser-revier-balearen
+  title: Balearen
+  source_ids: *id001
+  relevance: eu_revieranteile
+  scope: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale Hafenverfahren
+    getrennt prüfen.
+- series_id: ser-revier-costa-del-sol
+  title: Costa del Sol
+  source_ids: *id001
+  relevance: eu_revieranteile
+  scope: Spanische EU-Revieranteile und grenzüberschreitende Fahrten; Gibraltar und jeweilige Sonder-/Übergangsregelungen
+    gesondert prüfen.
+- series_id: ser-revier-cote-d-azur
+  title: Côte d'Azur
+  source_ids: *id001
+  relevance: eu_revieranteile
+  scope: Französische Revieranteile; Monaco mit seinem gesonderten territorialen Status und den einschlägigen Sonderregeln
+    prüfen.
+- series_id: ser-revier-ionisches-meer
+  title: Ionisches Meer
+  source_ids: *id001
+  relevance: eu_revieranteile
+  scope: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale Hafenverfahren
+    getrennt prüfen.
+- series_id: ser-revier-korsika
+  title: Korsika
+  source_ids: *id001
+  relevance: eu_revieranteile
+  scope: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale Hafenverfahren
+    getrennt prüfen.
+- series_id: ser-revier-ligurien-und-toskana
+  title: Ligurien und Toskana
+  source_ids: *id001
+  relevance: eu_revieranteile
+  scope: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale Hafenverfahren
+    getrennt prüfen.
+- series_id: ser-revier-lykien-und-zypern
+  title: Lykien und Zypern
+  source_ids: *id001
+  relevance: eu_revieranteile
+  scope: EU-Bezug Zypern sowie Fahrten zu/von EU-Gebieten; türkische Revieranteile und Sondergebiete Zyperns gesondert
+    abgrenzen. EU-Mitgliedschaft begründet nicht automatisch Schengen-Geltung.
+- series_id: ser-revier-marokko-und-algerien
+  title: Marokko und Algerien
+  source_ids: *id001
+  relevance: eu_an_und_abreise
+  scope: Für tatsächlich behandelte EU-An-/Abreisen sowie die Abgrenzung von Ceuta und Melilla. Deren EU-Bezug nicht
+    mit Zugehörigkeit zum EU-Zoll-/Umsatzsteuergebiet gleichsetzen; örtliches marokkanisches/algerisches Recht gesondert.
+- series_id: ser-revier-nordaegaeis
+  title: Nordägäis
+  source_ids: *id001
+  relevance: eu_revieranteile
+  scope: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale Hafenverfahren
+    getrennt prüfen.
+- series_id: ser-revier-provence-und-golfe-du-lion
+  title: Provence und Golfe du Lion
+  source_ids: *id001
+  relevance: eu_revieranteile
+  scope: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale Hafenverfahren
+    getrennt prüfen.
+- series_id: ser-revier-rund-um-athen
+  title: Rund um Athen
+  source_ids: *id001
+  relevance: eu_revieranteile
+  scope: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale Hafenverfahren
+    getrennt prüfen.
+- series_id: ser-revier-sardinien
+  title: Sardinien
+  source_ids: *id001
+  relevance: eu_revieranteile
+  scope: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale Hafenverfahren
+    getrennt prüfen.
+- series_id: ser-revier-sizilien-und-malta
+  title: Sizilien und Malta
+  source_ids: *id001
+  relevance: eu_revieranteile
+  scope: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale Hafenverfahren
+    getrennt prüfen.
+- series_id: ser-revier-spaniens-ostkueste
+  title: Spaniens Ostküste
+  source_ids: *id001
+  relevance: eu_revieranteile
+  scope: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale Hafenverfahren
+    getrennt prüfen.
+- series_id: ser-revier-suedaegaeis
+  title: Südägäis
+  source_ids: *id001
+  relevance: eu_revieranteile
+  scope: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale Hafenverfahren
+    getrennt prüfen.
+- series_id: ser-revier-tuerkische-aegaeis
+  title: Türkische Ägäis
+  source_ids: *id001
+  relevance: eu_an_und_abreise
+  scope: Für tatsächlich behandelte Grenzübertritte zu griechischen/EU-Revieranteilen und EU-An-/Abreisen; keine
+    Anwendung der EU-Yacht-Zollregeln auf die Türkei selbst.
+- series_id: ser-revier-tunesien-und-libyen
+  title: Tunesien und Libyen
+  source_ids: *id001
+  relevance: eu_an_und_abreise
+  scope: Für tatsächlich behandelte Ein-/Ausreisen etwa von/nach Italien oder Malta; keine Anwendung der EU-Yacht-Zollregeln
+    auf Tunesien oder Libyen selbst.
+- series_id: ser-revier-tyrrhenisches-meer
+  title: Tyrrhenisches Meer
+  source_ids: *id001
+  relevance: eu_revieranteile
+  scope: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale Hafenverfahren
+    getrennt prüfen.

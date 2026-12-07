@@ -294,3 +294,68 @@ sources:
   - {id: dissapore, name: "Dissapore", kind: web, category: presse, authority: supplementary, url: https://www.dissapore.com, used_in: {ligurien-und-toskana: 1}}
   - {id: nga-dnc, name: "NGA Digital Nautical Charts 8, 9 und 10", kind: chart, category: seekarte, authority: official, url: https://msi.nga.mil, note: "nur nach Angabe von Pub. 131/132 genannt", used_in: {revier-adria: 1}}
   - {id: us-charts-54xxx, name: "US-Seekarten 54095 bis 54223 (Kartenrahmen in den NGA-Übersichten)", kind: chart, category: seekarte, authority: official, url: https://msi.nga.mil, used_in: {revier-adria: 0}}
+
+  # Serienübergreifende EU-Rechtsquellen, zentral erfasst am 7.12.2026.
+  - id: src-eu-ucc-da-consolidated-20261101
+    name: Delegierte Verordnung (EU) 2015/2446 – konsolidierte Fassung vom 1. November 2026
+    kind: web
+    category: recht
+    authority: official
+    url: https://publications.europa.eu/resource/celex/02015R2446-20261101
+    coverage: 'EU-Zollgebiet: vorübergehende Verwendung von Yachten, Registrierung, Ansässigkeit, zulässige
+      Nutzer, Anmeldung und Fristen'
+    version_date: '2026-11-01'
+    accessed: '2026-12-07'
+    note: 'Amtlicher XHTML-Volltext gelesen: insbesondere Art.81,136,139,141,163,165,212–218. Konsolidierung
+      ist Dokumentationshilfe; authentische Amtsblattfassungen gehen vor. Gilt nicht pauschal in Drittstaaten.
+      Zugehörige Serien und räumliche Grenzen: research/quellen/eu-serien.yml.'
+    book_source_ids:
+    - src-eu-ucc-da-consolidated-20261101
+    used_in: {}
+    series_index: research/quellen/eu-serien.yml
+  - id: src-eu-schengen-consolidated-20251012
+    name: Verordnung (EU) 2016/399, Schengener Grenzkodex – konsolidierte Fassung vom 12. Oktober 2025
+    kind: web
+    category: recht
+    authority: official
+    url: https://publications.europa.eu/resource/celex/02016R0399-20251012
+    coverage: Personengrenzkontrollen bei Sportbootreisen; insbesondere Art.5 und AnhangVI3.2.4–3.2.6
+    version_date: '2025-10-12'
+    accessed: '2026-12-07'
+    note: 'Amtlicher XHTML-Volltext im relevanten Umfang gelesen. Schengen-Geltung getrennt von EU-Mitgliedschaft,
+      Zoll- und Umsatzsteuergebiet prüfen; kein Nachweis örtlicher Abfertigungsstellen oder Verkehrsstunden.
+      Serienzuordnung: research/quellen/eu-serien.yml.'
+    book_source_ids:
+    - src-eu-schengen-consolidated-20251012
+    used_in: {}
+    series_index: research/quellen/eu-serien.yml
+  - id: src-eu-pleasure-craft-guidance-20260430
+    name: Europäische Kommission, TAXUD – Guidance Note for Pleasure Craft, 30 April 2026
+    kind: web
+    category: recht
+    authority: official
+    url: https://taxation-customs.ec.europa.eu/document/download/8c62e3be-807f-4607-bb1e-9ff46db7d97e_en?filename=Guidance_pleasure_craft.pdf
+    coverage: Zollstatus, vorübergehende Verwendung und EU-Yacht-Zollfragen
+    version_date: '2026-04-30'
+    accessed: '2026-12-07'
+    note: 'Titelseite und einschlägige Fragen elektronisch gelesen, insbesondere PDF7,13–15 und Fragen16–21/26.
+      Erläuternder, nicht rechtsverbindlicher Leitfaden; Rechtsakte haben Vorrang. Datum aus Titelseite
+      gesichert. Serienzuordnung: research/quellen/eu-serien.yml.'
+    book_source_ids:
+    - src-eu-pleasure-craft-guidance-20260430
+    - src-ec-pleasure-craft-guidance
+    used_in: {}
+    series_index: research/quellen/eu-serien.yml
+  - id: src-eu-territorial-scope-20261207
+    name: Europäische Kommission, TAXUD – Territorial Scope
+    kind: web
+    category: recht
+    authority: official
+    url: https://taxation-customs.ec.europa.eu/taxation/vat/vat-directive/how-does-vat-work/territorial-scope_en
+    coverage: Räumlicher Anwendungsbereich von EU-Zoll-, Umsatzsteuer- und Verbrauchsteuerregeln einschließlich
+      Sondergebieten
+    accessed: '2026-12-07'
+    note: Amtliche Gebietstabelle gelesen. EU-Gebiet, Zollgebiet und Steuergebiet unterscheiden; konkrete
+      Abweichungen und geltende Rechtsakte je Gebiet prüfen. Kein Schengen-Verzeichnis.
+    used_in: {}
+    series_index: research/quellen/eu-serien.yml
