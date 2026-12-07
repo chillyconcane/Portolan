@@ -1,0 +1,183 @@
+{
+ "kind": "language",
+ "scope": "book",
+ "run": "run-009",
+ "created_at": "2026-12-07T10:15:38+00:00",
+ "result_digest": "a44fcdc1cb52fcce4d70754b9bf1762be919a8ecd1b7df032f7bca4001f10a71",
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Küste“ 3× innerhalb von 80 Wörtern",
+   "quote": "An der Küste von Triest kommt sie häufig aus Ostnordost.",
+   "where": "1.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„besonders“ 3× innerhalb von 80 Wörtern",
+   "quote": "Sie tritt besonders in der kühleren Jahreszeit auf; im Sommer ist sie seltener und",
+   "where": "1.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Wasser“ 3× innerhalb von 80 Wörtern",
+   "quote": "Wasser",
+   "where": "1.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Adria“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Bora ist ein kalter, trockener Wind, der in großen Teilen der Adria aus",
+   "where": "1.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Radio“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die kroatischen Küstenfunkstellen **Rijeka Radio, Split Radio und Dubrovnik Radio** verbreiten über UKW regelmäßig",
+   "where": "1.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Sendezeiten“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Angaben erfolgen ohne Gewähr; Sendezeiten und Kanäle können sich ändern und sind vor",
+   "where": "1.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Später“ 3× innerhalb von 80 Wörtern",
+   "quote": "Später erreichte ein griechisches Schiff die Yacht; bei diesem Rettungsversuch kam eine Frau ums",
+   "where": "1.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Yacht“ 3× innerhalb von 80 Wörtern",
+   "quote": "Später erreichte ein griechisches Schiff die Yacht; bei diesem Rettungsversuch kam eine Frau ums",
+   "where": "1.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Adria“ 4× innerhalb von 80 Wörtern",
+   "quote": "Der Scirocco, an der kroatischen Küste Jugo genannt, weht in der Adria vorwiegend aus",
+   "where": "1.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„südlichen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Er gehört zu einer südlichen Luftströmung; die Küstengebirge lenken den Wind in Richtung der",
+   "where": "1.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„src-nga-pub“ 3× innerhalb von 80 Wörtern",
+   "quote": "src-nga-pub",
+   "where": "1.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Anlaufweg“ 3× innerhalb von 80 Wörtern",
+   "quote": "Anlaufweg und Seegang",
+   "where": "1.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Seegang“ 3× innerhalb von 80 Wörtern",
+   "quote": "Anlaufweg und Seegang",
+   "where": "1.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Wasserstand“ 3× innerhalb von 80 Wörtern",
+   "quote": "Wasserstand",
+   "where": "1.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Stärke“ 3× innerhalb von 80 Wörtern",
+   "quote": "Das ist eine Übersicht; Wind, Zuflüsse und örtliche Bedingungen verändern Stärke und Richtung.",
+   "where": "2.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„src-nga-pub“ 3× innerhalb von 80 Wörtern",
+   "quote": "src-nga-pub",
+   "where": "2.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Gezeiten“ 3× innerhalb von 80 Wörtern",
+   "quote": "In der nördlichen Adria beeinflussen Gezeiten und Wetter den Wasserstand.",
+   "where": "2.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„astronomischen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Wind und Luftdruck verändern den Wasserstand zusätzlich zur astronomischen Tide.",
+   "where": "2.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Pegelstand“ 3× innerhalb von 80 Wörtern",
+   "quote": "Pegelstand und Wassertiefe",
+   "where": "2.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Wasserstand“ 4× innerhalb von 80 Wörtern",
+   "quote": "In der nördlichen Adria beeinflussen Gezeiten und Wetter den Wasserstand.",
+   "where": "2.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Karten“ 3× innerhalb von 80 Wörtern",
+   "quote": "Karten und Berichtigungsstand",
+   "where": "3.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Radio“ 4× innerhalb von 80 Wörtern",
+   "quote": "Die kroatischen Küstenfunkstellen Rijeka Radio, Split Radio und Dubrovnik Radio verbreiten solche Sicherheitsinformationen über",
+   "where": "3.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Warnungen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Vor dem Auslaufen sind der Bericht für das vorgesehene Seegebiet und die zugehörigen Warnungen",
+   "where": "3.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Teilnahme“ 4× innerhalb von 80 Wörtern",
+   "quote": "Das Benutzerhandbuch nennt eine verpflichtende Teilnahme für Schiffe ab 300 BRZ sowie für Fischereifahrzeuge,",
+   "where": "3.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Radio“ 4× innerhalb von 80 Wörtern",
+   "quote": "In Kroatien verbreiten Rijeka Radio, Split Radio und Dubrovnik Radio maritime Sicherheitsinformationen über UKW;",
+   "where": "3.3"
+  },
+  {
+   "kind": "same_start",
+   "text": "3 Sätze hintereinander beginnen mit „Die“",
+   "quote": "Die Anforderungen und die Unterscheidung zwischen Information, Empfehlung und Anweisung sind in Abschnitt 3.2",
+   "where": "4.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Verkehrsrichtung“ 3× innerhalb von 80 Wörtern",
+   "quote": "Wer einen Einbahnweg benutzt, folgt der allgemeinen Verkehrsrichtung und hält sich soweit möglich von",
+   "where": "4.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„möglichst“ 3× innerhalb von 80 Wörtern",
+   "quote": "möglichst",
+   "where": "4.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Einreise“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Einreise der Menschen an Bord und die Anforderungen an das Fahrzeug betreffen unterschiedliche",
+   "where": "5.1"
+  }
+ ]
+}

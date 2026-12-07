@@ -1,0 +1,86 @@
+bericht: editorial/gesamtlektorat-2026-12-07.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-01-bora
+  art: sprache
+  schweregrad: wesentlich
+  befund: Der Schlussabsatz nach dem Unfallbericht erklärt die Lehre mehrfach und
+    enthält eine metatextuelle Vorrede („Ohne hier jede dramatische Begebenheit …“).
+    Das verstößt gegen die Grundregel, erklärende Moral am Absatzende und Vorreden
+    zu vermeiden.
+  richtung: Schluss auf die konkrete Planungsfolge kürzen, ohne Unfallbericht, persönlichen
+    Quellenstatus oder Möglichkeit zum Verschieben der Übergabe zu verändern. Abschnitt
+    1.1 ist abgeschlossen; Korrektur erst nach ausdrücklichem Wiederöffnen.
+  alt: 'Dieser Vorfall liegt zwar Jahre zurück, zeigt aber, wie groß der Druck eines
+    festen Rückgabetermins werden kann. Der Druck, einen Übergabetermin einzuhalten,
+    ist kein besonderes Problem bei Bora: Er kann bei jeder gefährlichen Wetterlage
+    zu falschen Entscheidungen verleiten. Ein solcher Termin ändert weder die Wetterlage
+    noch die Möglichkeiten von Schiff und Besatzung. Ohne hier jede dramatische Begebenheit
+    aus der Adria erzählen zu wollen: Ein Törnplan braucht immer auch die Möglichkeit,
+    eine Querung abzubrechen, in einen geeigneten Hafen auszuweichen und die Übergabe
+    zu verschieben.'
+  neu: Für die Rückfahrt müssen Zeitreserven und geeignete Ausweichhäfen eingeplant
+    werden. Lässt das Wetter eine sichere Querung nicht zu, muss auch die Übergabe
+    verschoben werden können.
+  status: offen
+- id: b-002
+  abschnitt: sec-02-02-weitere-winde-und-gewitter
+  art: aufbau
+  schweregrad: mittel
+  befund: Unter „Wasserstau und Acqua alta“ werden Windstau, astronomische Tide, Springtide
+    und Seiche ausführlich erklärt; 2.2 wiederholt diese Grundlagen nahezu vollständig.
+    Der eigene Springtidenabsatz in 1.2 wiederholt außerdem unmittelbar die zuvor
+    beschriebene Überlagerung mit hohem astronomischem Wasserstand.
+  richtung: In 1.2 die Wirkung des Jugo und die Folge für den Törn erhalten; Definitionen
+    von Springtide/Seiche sowie das allgemeine Zusammenwirken ausführlich in 2.2 bündeln.
+    Bereits vorhandenen Verweis 2.2 nutzen. Abschnitt 1.2 ist abgeschlossen, deshalb
+    keine Änderung ohne Wiederöffnen.
+  status: offen
+- id: b-003
+  abschnitt: sec-04-02-wetterdienste-und-vts
+  art: sprache
+  schweregrad: mittel
+  befund: Die Abkürzung BRZ wird bei ihrer ersten Verwendung ohne Auflösung eingeführt.
+    Für Skipper mit Grundkenntnissen ist die Größenkennzahl dadurch unnötig schwer
+    zugänglich.
+  richtung: Bei der ersten Verwendung ausschreiben; den fachlich geprüften Schwellenwert
+    unverändert lassen.
+  alt: Das Benutzerhandbuch nennt eine verpflichtende Teilnahme für Schiffe ab 300
+    BRZ sowie für Fischereifahrzeuge, Traditionsschiffe und Sportfahrzeuge ab 45 m
+    Länge.
+  neu: Das Benutzerhandbuch nennt eine verpflichtende Teilnahme für Schiffe ab einer
+    Bruttoraumzahl (BRZ) von 300 sowie für Fischereifahrzeuge, Traditionsschiffe und
+    Sportfahrzeuge ab 45 m Länge.
+  status: offen
+- id: b-004
+  abschnitt: sec-06-01-laenderbezogener-abgleich
+  art: sprache
+  schweregrad: mittel
+  befund: '„Ausrüstungsliste“ bezeichnet hier die falsche Kategorie: Die Passage behandelt
+    Personen-/Schiffsdokumente und Verfahren, keine Ausrüstungsgegenstände.'
+  richtung: Bezeichnung dem unmittelbar beschriebenen Inhalt anpassen, keine neue
+    Dokumentenpflicht hinzufügen.
+  alt: Die folgende Übersicht ist eine Arbeitsweise zur Vorbereitung, keine für jedes
+    Land gültige Ausrüstungsliste.
+  neu: Die folgende Übersicht beschreibt die Vorbereitung; sie ist keine für jedes
+    Land gültige Liste der erforderlichen Dokumente und Verfahren.
+  status: offen
+- id: b-005
+  abschnitt: sec-05-02-schutzgebiete-verkehrstrennungsgebiete
+  art: satzbau
+  schweregrad: gering
+  befund: Im letzten Absatz beginnen drei aufeinanderfolgende Sätze mit „Die“. Die
+    Sachinformation ist korrekt; lediglich der Rhythmus wirkt gleichförmig.
+  richtung: Optional zwei Sätze umstellen, ohne die geprüfte Trennung von VTS-Anforderungen,
+    Kollisionsregeln und Schiffsführerverantwortung zu ändern. Keine zwingende sachliche
+    Korrektur.
+  alt: Die Anforderungen und die Unterscheidung zwischen Information, Empfehlung und
+    Anweisung sind in Abschnitt 3.2 erläutert. Die Teilnahme am Verkehrsdienst ersetzt
+    weder die geltenden Ausweichregeln noch die Verantwortung des Schiffsführers.
+    Die für das eigene Fahrzeug einschlägigen Verfahren sind vor dem Einlaufen in
+    das Gebiet zu prüfen.
+  neu: Abschnitt 3.2 erläutert die Anforderungen und die Unterscheidung zwischen Information,
+    Empfehlung und Anweisung. Die Teilnahme am Verkehrsdienst ersetzt weder die geltenden
+    Ausweichregeln noch die Verantwortung des Schiffsführers. Vor dem Einlaufen sind
+    die für das eigene Fahrzeug einschlägigen Verfahren zu prüfen.
+  status: offen

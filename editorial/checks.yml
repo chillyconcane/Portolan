@@ -1437,3 +1437,102 @@ checks:
   report: editorial/kapitel-4-veroeffentlichungspruefung-2026-12-07.md
   note: Gesamtes Kapitel mit Absatz-/Belegmatrix und Rechtsquellenabgleich nach Korrekturschleife geprüft; Grenzen im Bericht.
   notes: 0
+- id: pr-104
+  kind: analysis:language
+  scope:
+  - book
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '10:15'
+  commit: 379a850de918f91f32667eb28a4f329a6f5bc41a
+  digests:
+    sec-02-01-bora: sha256:047947ef569643be
+    sec-02-02-weitere-winde-und-gewitter: sha256:a6de7092c45e0820
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
+    sec-03-01-kuestenstroeme: sha256:07ab563387a83f21
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:880f317862fab1cc
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:3ea9a5ab58187833
+    sec-04-02-wetterdienste-und-vts: sha256:3b5c032ee03ff823
+    sec-04-03-offline-und-online: sha256:fcb3a0460ec9a088
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:395a4094e4ac7302
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:5519311a4042f2b6
+    sec-06-01-laenderbezogener-abgleich: sha256:854344d3eb51f6b8
+    mat-vorwort: sha256:5e6835c4a5a12984
+  report: analysis/language/run-009.md
+  run: run-009
+- id: pr-105
+  kind: structure
+  scope:
+  - book
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '10:16'
+  commit: 379a850de918f91f32667eb28a4f329a6f5bc41a
+  digests:
+    sec-02-01-bora: sha256:047947ef569643be
+    sec-02-02-weitere-winde-und-gewitter: sha256:a6de7092c45e0820
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
+    sec-03-01-kuestenstroeme: sha256:07ab563387a83f21
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:880f317862fab1cc
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:3ea9a5ab58187833
+    sec-04-02-wetterdienste-und-vts: sha256:3b5c032ee03ff823
+    sec-04-03-offline-und-online: sha256:fcb3a0460ec9a088
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:395a4094e4ac7302
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:5519311a4042f2b6
+    sec-06-01-laenderbezogener-abgleich: sha256:854344d3eb51f6b8
+    mat-vorwort: sha256:5e6835c4a5a12984
+  report: editorial/gesamtlektorat-2026-12-07.md
+  note: Gesamtes Buch inklusive Vorwort gelesen; fünf redaktionelle Befunde, davon einer wesentlich. Keine Manuskriptänderungen.
+  notes: 5
+- id: pr-106
+  kind: language
+  scope:
+  - book
+  date: '2026-12-07'
+  result: failed
+  time: '10:16'
+  commit: 379a850de918f91f32667eb28a4f329a6f5bc41a
+  digests:
+    sec-02-01-bora: sha256:047947ef569643be
+    sec-02-02-weitere-winde-und-gewitter: sha256:a6de7092c45e0820
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
+    sec-03-01-kuestenstroeme: sha256:07ab563387a83f21
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:880f317862fab1cc
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:3ea9a5ab58187833
+    sec-04-02-wetterdienste-und-vts: sha256:3b5c032ee03ff823
+    sec-04-03-offline-und-online: sha256:fcb3a0460ec9a088
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:395a4094e4ac7302
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:5519311a4042f2b6
+    sec-06-01-laenderbezogener-abgleich: sha256:854344d3eb51f6b8
+    mat-vorwort: sha256:5e6835c4a5a12984
+  report: editorial/gesamtlektorat-2026-12-07.md
+  note: Gesamtes Buch inklusive Vorwort gelesen; fünf redaktionelle Befunde, davon einer wesentlich. Keine Manuskriptänderungen.
+  notes: 5
+- id: pr-107
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '10:16'
+  commit: 379a850de918f91f32667eb28a4f329a6f5bc41a
+  digests:
+    sec-02-01-bora: sha256:047947ef569643be
+    sec-02-02-weitere-winde-und-gewitter: sha256:a6de7092c45e0820
+    sec-02-03-maestral: sha256:fa4039f294294e78
+    sec-02-04-gewitter: sha256:47d1f6559f987b5a
+    sec-03-01-kuestenstroeme: sha256:07ab563387a83f21
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:880f317862fab1cc
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:3ea9a5ab58187833
+    sec-04-02-wetterdienste-und-vts: sha256:3b5c032ee03ff823
+    sec-04-03-offline-und-online: sha256:fcb3a0460ec9a088
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:395a4094e4ac7302
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:5519311a4042f2b6
+    sec-06-01-laenderbezogener-abgleich: sha256:854344d3eb51f6b8
+    mat-vorwort: sha256:5e6835c4a5a12984
+  report: editorial/gesamtlektorat-2026-12-07.md
+  note: Gesamtes Buch inklusive Vorwort gelesen; fünf redaktionelle Befunde, davon einer wesentlich. Keine Manuskriptänderungen.
+  notes: 5

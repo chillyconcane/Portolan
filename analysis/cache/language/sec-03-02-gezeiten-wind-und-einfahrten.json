@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "fingerprint": "98c63baa270ed49197e166e1f93bf51906c0f7609ebb16ea7e61365ed53a09ad",
+ "model": null,
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Gezeiten“ 3× innerhalb von 80 Wörtern",
+   "quote": "In der nördlichen Adria beeinflussen Gezeiten und Wetter den Wasserstand.",
+   "where": "2.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„astronomischen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Wind und Luftdruck verändern den Wasserstand zusätzlich zur astronomischen Tide.",
+   "where": "2.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Pegelstand“ 3× innerhalb von 80 Wörtern",
+   "quote": "Pegelstand und Wassertiefe",
+   "where": "2.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Wasserstand“ 4× innerhalb von 80 Wörtern",
+   "quote": "In der nördlichen Adria beeinflussen Gezeiten und Wetter den Wasserstand.",
+   "where": "2.2"
+  }
+ ]
+}
