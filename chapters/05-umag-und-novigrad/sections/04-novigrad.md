@@ -21,6 +21,8 @@ Luka Novigrad, Marina Nautica, Zufahrtsuntiefen und Hafenfeuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+Nachprüfung 07.12.2026: `research/restpunkte-umgebung-2026-12-07.md`; aktueller Befundstand `editorial/restpunkte-umgebung-2026-12-07.yml`.
+
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.16, S. 472. Zahlen, Wind- und Funkangaben: 2 von 2 in der Quelle bestätigt. Keine Freigabe.
@@ -38,7 +40,7 @@ Novigrad (italienisch Cittanova, 45°19'N, 13°34'E) liegt auf der Halbinsel, di
 ### Marina Nautica
 
 - Marina Nautica vor der Altstadt, keine ACI-Marina: 365 Liegeplätze im Wasser und 50 an Land, Strom und Wasser an allen Plätzen. Die nächste ACI-Marina liegt rund 7 sm nördlich in Umag (5.2).
-- UKW-Kanal 17 und etwa 4 m Tiefe sind nur sekundär überlieferte Orientierungsangaben; aktuelle Bestätigung durch Betreiber oder Hafenbehörde fehlt.
+- Der Betreiber Marina 21 nennt 365 Wasser- und 50 Landplätze sowie UKW-Kanal 17 (abgerufen 7. Dezember 2026). Der Kanal ist damit unmittelbar beim Betreiber bestätigt. Die etwa 4 m Tiefe bleiben dagegen eine sekundär überlieferte Orientierung; die für das eigene Boot verfügbare Zufahrts- und Liegeplatztiefe ist gesondert zu bestätigen.
 
 ### Luka Novigrad – Feuer
 

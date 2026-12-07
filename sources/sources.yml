@@ -238,3 +238,42 @@ references:
       - 6
   note: 'Gespeicherter Kartenausschnitt vom 06.12.2026, Zuordnung geprüft 07.12.2026.
     Berechneter Übersichtspunkt, keine Einfahrt. Lizenz: https://www.openstreetmap.org/copyright'
+- id: src-marina21-nautica-direct-2026
+  title: Marina Nautica Novigrad – Marina 21
+  URL: https://marina21.com/en/marina-nautica-novigrad/
+  note: 'Direkter Volltext: Überblick365 Wasser/50 Land, Funk17. Dynamische Null-Zähler nicht als Kapazität
+    verwendet; keine Tiefenzusage.'
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-portoroz-berths-direct-2026
+  title: Marina Portorož – Berths
+  URL: https://www.marinap.si/en/berths/
+  note: Sea berths:650 Plätze,6–30m, maximaler Tiefgang3,80m. Kein Mindestwasserstand mit Bezugsniveau
+    oder individueller Liegeplatznachweis.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-portoroz-order-direct-2026
+  title: Marina Portorož – Terms of Service / Pravilnik o redu
+  URL: https://www.marinap.si/en/terms-of-service/
+  note: Marinaordnung3.1 und4.1 Anmeldung/Anweisung. Unklare Einheit2NM in3.2 nicht als sichere Geschwindigkeitsangabe
+    übertragen.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web

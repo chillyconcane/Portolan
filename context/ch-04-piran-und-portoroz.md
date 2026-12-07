@@ -1,6 +1,8 @@
 ---
-source_commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
-source_digest: a7e2565bae4105c79a91528d02891abd43049298a6e91cd016a2c8810f4b2863
+source_commit: c2f4383d75531ff229dc98a7f275396ac0eb4601
+source_digest: df1334a4d871db914deb0e6c86df0a56639a19a66049bf72574551b08b4d1ee7
 ---
 
-Piranski zaliv und der zwischen Slowenien und Kroatien umstrittene Grenzverlauf. Piran, Hafeneinfassung, Landmarken, Abwasserleitung, Wrack und Schutzgebiet am Rt Madona. Portorož, Marina und Stadthafen Piran sowie Grenzen der Ankermöglichkeiten. Redaktionell nach dem regionalen Regelwerk überarbeitet. Fachlicher Küstenabgleich mit Pub. 131 (2025), aktuelle örtliche Bestätigungen nur im dokumentierten Umfang. Offene wesentliche Punkte stehen im Initialisierungsbericht. Keine neue Autorenfreigabe.
+Piranski zaliv, Grenzstreit, Piran/RtMadona/Sečovlje und Ankergrenzen unverändert. Portorož direkt beim Betreiber nachgeprüft:650Wasserplätze,6–30m,max.Tiefgang3,80m statt3,50m; Anmeldung telefonisch/UKW17, Anweisung Personal. Kein Nachweis einer aktuellen freien Liegestelle oder garantierten Zufahrtstiefe. Stadthafen-Piran-Daten und örtliche Schutz-/Grenzregelungen weiter offen.
+
+Aktueller Restpunktbericht: editorial/restpunkte-umgebung-2026-12-07.md. Quellenverzeichnis: 20 Einträge. Keine neue Freigabe.

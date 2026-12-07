@@ -21,6 +21,8 @@ Portorož, Marina und Stadthafen Piran sowie Grenzen der Ankermöglichkeiten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+Nachprüfung 07.12.2026: `research/restpunkte-umgebung-2026-12-07.md`; aktueller Befundstand `editorial/restpunkte-umgebung-2026-12-07.yml`.
+
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.18, S. 472–473. Zahlen, Wind- und Funkangaben: 3 von 6 in der Quelle bestätigt; nicht gefunden: 30 m, 3,5 m, 3 m. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
@@ -33,7 +35,7 @@ Portorož (italienisch Portorose) liegt an der Nordostseite der Bucht. Vor dem O
 
 ### Marina Portorož
 
-- Marina Portorož am Südende des Ortes, eröffnet 1974: rund 650 Plätze im Wasser bis 30 m, Tiefgang bis 3,5 m, weitere Plätze im Kanal Fazan; UKW 17, Tel. +386 5 676 1100; die aktuelle Zulässigkeit einer Grenzabfertigung ist gesondert zu klären.
+- Marina Portorož am Südende des Ortes: Der Betreiber nennt 650 Wasserplätze für Boote von 6 bis 30 m Länge und einen maximalen Tiefgang bis 3,80 m. Die Marinaordnung verlangt vor der Einfahrt Anmeldung beim Personal, telefonisch oder auf UKW-Kanal 17; festgemacht wird nach dessen Anweisung. Diese am 7. Dezember 2026 gelesenen Angaben sind keine individuelle Zusage für Zufahrt oder Liegeplatz. Tel. +386 5 676 1100; die aktuelle Zulässigkeit einer Grenzabfertigung ist gesondert zu klären.
 
 ### Stadthafen Piran
 
@@ -43,4 +45,4 @@ Portorož (italienisch Portorose) liegt an der Nordostseite der Bucht. Vor dem O
 
 - Es gibt keinen verlässlich bei allen Windrichtungen geschützten Ankerplatz. Eine ruhige Wasserfläche nördlich der Marina begründet keine Ankererlaubnis; das kartierte Ankerverbotsgebiet und die Schutzgebiete bei Sečovlje sind zu beachten.
 
-Kapazitäten, Tiefen, Größtmaße und Platzvergabe der Marina Portorož und des Stadthafens Piran sind nicht aktuell beim Betreiber bestätigt. Vor dem Anlaufen einen passenden Platz und den zulässigen Zufahrtsweg klären.
+Die genannten Portorož-Kenndaten sind Betreiberangaben; aktuelle Platzverfügbarkeit und ein zum Boot passender Zufahrtsweg bleiben vor dem Anlaufen zu vereinbaren. Für den Stadthafen Piran sind Kapazität, Tiefe und Platzvergabe weiterhin nicht aktuell bestätigt.
