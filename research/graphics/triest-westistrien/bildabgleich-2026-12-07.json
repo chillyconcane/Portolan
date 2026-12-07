@@ -1,0 +1,463 @@
+{
+  "date": "2026-12-07",
+  "source_commit": "c3c5f47c58b56e530a9a97936eaa631af1f67d7d",
+  "source": "/workspace/portolan-quellenanalyse/NGA/Sailing Directions - Western Mediterranean PUB131 2025.pdf",
+  "source_sha256": "ab23256a81490e9dd4ccd883b829901fb8b06accaf90ab41a142f7a929f9eeaf",
+  "scope": "Pub. 131 (2025), gesamter Sektor 20 einschließlich Übersicht, PDF-Seiten 469–485; vorhandene 12 Abschnittsbilder und alle 38 Manuskriptabschnitte auf Verweise geprüft. Keine Neuprüfung von Bildinhalt, Bildrechten oder alten Bildfreigaben.",
+  "method": "PyMuPDF: Bildobjekte, Texteinbettungen/Beschriftungen, Vektorpfadzahlen; zusätzlich niedrig aufgelöste Seitenübersicht auf weitere Abbildungen gesichtet, keine Detailkontrolle aller Vektorobjekte.",
+  "limitations": [
+    "Die in mehreren Bildcredits genannte Originalausgabe 2011 liegt lokal nicht vor; kein erneuter Vollabgleich dieser Ausgabe.",
+    "Pub. 132, Pub. 140 und Pub. 113 nicht als weitere Bildquellen dieses Laufs geprüft.",
+    "Native Bildmetadaten und Freigaben unverändert; abweichende Ablage-/Abschnittszuordnung separat ausgewiesen."
+  ],
+  "existing_images": [
+    {
+      "image_id": "img-02-01-golf-von-triest-uebersicht",
+      "metadata_path": "chapters/01-grado-und-monfalcone/images/sec-01-01-ueberblick/img-02-01-golf-von-triest-uebersicht.yml",
+      "file": "chapters/01-grado-und-monfalcone/images/sec-01-01-ueberblick/img-02-01-golf-von-triest-uebersicht.png",
+      "sha256": "76f9184c57d4d56271cd6e75635b4baf487d115c554f44cec221c6ab65895d24",
+      "status_as_recorded": "approved",
+      "metadata_section_id": "sec-01-01-ueberblick",
+      "manuscript_references": [
+        {
+          "section_id": "sec-01-01-ueberblick",
+          "path": "chapters/01-grado-und-monfalcone/sections/01-ueberblick.md",
+          "subsection": null
+        }
+      ],
+      "metadata_section_differs_from_use": false,
+      "credit": "Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; nach NGA Pub. 131/132 (2011) neu gezeichnet; im Portolan-Ortsskizzen-Stil neu gezeichnet"
+    },
+    {
+      "image_id": "img-02-02-triest-lageplan",
+      "metadata_path": "chapters/02-triest/images/sec-02-01-sistiana-bis-barcola/img-02-02-triest-lageplan.yml",
+      "file": "chapters/02-triest/images/sec-02-01-sistiana-bis-barcola/img-02-02-triest-lageplan.png",
+      "sha256": "2e6025c6b3db2c704d8434b1f8d1b31584938135697ba9d8b488f36e116d0f83",
+      "status_as_recorded": "approved",
+      "metadata_section_id": "sec-02-01-sistiana-bis-barcola",
+      "manuscript_references": [
+        {
+          "section_id": "sec-02-01-sistiana-bis-barcola",
+          "path": "chapters/02-triest/sections/01-sistiana-bis-barcola.md",
+          "subsection": "Triest – Lageplan"
+        }
+      ],
+      "metadata_section_differs_from_use": false,
+      "credit": "Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil neu gezeichnet"
+    },
+    {
+      "image_id": "img-02-03-koper-lageplan",
+      "metadata_path": "chapters/03-koper-und-izola/images/sec-03-01-koperski-zaliv/img-02-03-koper-lageplan.yml",
+      "file": "chapters/03-koper-und-izola/images/sec-03-01-koperski-zaliv/img-02-03-koper-lageplan.png",
+      "sha256": "4d746e8f4d7e4cd1d7e1269c7711777214e005b52d70f958fac304812e83807f",
+      "status_as_recorded": "approved",
+      "metadata_section_id": "sec-03-01-koperski-zaliv",
+      "manuscript_references": [
+        {
+          "section_id": "sec-03-01-koperski-zaliv",
+          "path": "chapters/03-koper-und-izola/sections/01-koperski-zaliv.md",
+          "subsection": null
+        }
+      ],
+      "metadata_section_differs_from_use": false,
+      "credit": "Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil neu gezeichnet"
+    },
+    {
+      "image_id": "img-02-03-koper-marina",
+      "metadata_path": "chapters/03-koper-und-izola/images/sec-03-02-koper/img-02-03-koper-marina.yml",
+      "file": "chapters/03-koper-und-izola/images/sec-03-02-koper/img-02-03-koper-marina.png",
+      "sha256": "08f2e6c61c8681fdac965b25be1bb62ff95673d4dc4a799bd645ac637432a2b8",
+      "status_as_recorded": "approved",
+      "metadata_section_id": "sec-03-02-koper",
+      "manuscript_references": [
+        {
+          "section_id": "sec-03-02-koper",
+          "path": "chapters/03-koper-und-izola/sections/02-koper.md",
+          "subsection": null
+        }
+      ],
+      "metadata_section_differs_from_use": false,
+      "credit": "Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap (abgerufen 05.12.2026); im Portolan-Ortsskizzen-Stil gezeichnet"
+    },
+    {
+      "image_id": "img-02-05-umag-lageplan",
+      "metadata_path": "chapters/05-umag-und-novigrad/images/sec-05-01-rt-savudrija/img-02-05-umag-lageplan.yml",
+      "file": "chapters/05-umag-und-novigrad/images/sec-05-01-rt-savudrija/img-02-05-umag-lageplan.png",
+      "sha256": "e0929b14ccaceff719062acbe72ec8a09dbd0fa6116b816d6f965f73aae507da",
+      "status_as_recorded": "approved",
+      "metadata_section_id": "sec-05-01-rt-savudrija",
+      "manuscript_references": [
+        {
+          "section_id": "sec-05-01-rt-savudrija",
+          "path": "chapters/05-umag-und-novigrad/sections/01-rt-savudrija.md",
+          "subsection": null
+        }
+      ],
+      "metadata_section_differs_from_use": false,
+      "credit": "Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil neu gezeichnet"
+    },
+    {
+      "image_id": "img-02-05-novigrad-hafenplan",
+      "metadata_path": "chapters/05-umag-und-novigrad/images/sec-05-04-novigrad/img-02-05-novigrad-hafenplan.yml",
+      "file": "chapters/05-umag-und-novigrad/images/sec-05-04-novigrad/img-02-05-novigrad-hafenplan.png",
+      "sha256": "81b4202dea6d081b1747646b467d185bd4abbb2fc9cb2bffb1be0a90920d09fd",
+      "status_as_recorded": "approved",
+      "metadata_section_id": "sec-05-04-novigrad",
+      "manuscript_references": [
+        {
+          "section_id": "sec-05-04-novigrad",
+          "path": "chapters/05-umag-und-novigrad/sections/04-novigrad.md",
+          "subsection": "Luka Novigrad"
+        }
+      ],
+      "metadata_section_differs_from_use": false,
+      "credit": "Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap, abgerufen 06.12.2026; Kennungen nach NGA List of Lights Pub. 113 (2011); im Portolan-Ortsskizzen-Stil gezeichnet"
+    },
+    {
+      "image_id": "img-02-06-rt-zub-lageplan",
+      "metadata_path": "chapters/06-porec/images/sec-06-01-kueste-von-rt-zub-bis-porec/img-02-06-rt-zub-lageplan.yml",
+      "file": "chapters/06-porec/images/sec-06-01-kueste-von-rt-zub-bis-porec/img-02-06-rt-zub-lageplan.png",
+      "sha256": "f7238d7932d7969513588d7f271be8ded623d68a5d65c22a81b23d600afe113d",
+      "status_as_recorded": "approved",
+      "metadata_section_id": "sec-06-01-kueste-von-rt-zub-bis-porec",
+      "manuscript_references": [
+        {
+          "section_id": "sec-06-01-kueste-von-rt-zub-bis-porec",
+          "path": "chapters/06-porec/sections/01-kueste-von-rt-zub-bis-porec.md",
+          "subsection": null
+        }
+      ],
+      "metadata_section_differs_from_use": false,
+      "credit": "Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; nach NGA Pub. 131/132 (2011) neu gezeichnet, im Portolan-Ortsskizzen-Stil"
+    },
+    {
+      "image_id": "img-02-07-rovinj-ansicht",
+      "metadata_path": "chapters/07-rovinj/images/sec-07-01-limski-kanal/img-02-07-rovinj-ansicht.yml",
+      "file": "chapters/07-rovinj/images/sec-07-01-limski-kanal/img-02-07-rovinj-ansicht.png",
+      "sha256": "d6705046212285e6cfdc3e3a8d3872c948ccaed750ffff41c7012f242a632bf9",
+      "status_as_recorded": "approved",
+      "metadata_section_id": "sec-07-01-limski-kanal",
+      "manuscript_references": [
+        {
+          "section_id": "sec-07-03-rt-korente-bis-rt-barbariga",
+          "path": "chapters/07-rovinj/sections/03-rt-korente-bis-rt-barbariga.md",
+          "subsection": "Rovinj – Ansicht"
+        }
+      ],
+      "metadata_section_differs_from_use": true,
+      "credit": "Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; Rohgrafik NGA Pub. 131 (2011), Rovinj – Ansicht; im Portolan-Ortsskizzen-Stil neu gezeichnet"
+    },
+    {
+      "image_id": "img-02-07-rovinj-lageplan",
+      "metadata_path": "chapters/07-rovinj/images/sec-07-01-limski-kanal/img-02-07-rovinj-lageplan.yml",
+      "file": "chapters/07-rovinj/images/sec-07-01-limski-kanal/img-02-07-rovinj-lageplan.png",
+      "sha256": "63a73592d4a8f702d836f1c43e156c0d9adb385f6092387bd3533a2c65477792",
+      "status_as_recorded": "approved",
+      "metadata_section_id": "sec-07-01-limski-kanal",
+      "manuscript_references": [
+        {
+          "section_id": "sec-07-02-luka-rovinj",
+          "path": "chapters/07-rovinj/sections/02-luka-rovinj.md",
+          "subsection": null
+        }
+      ],
+      "metadata_section_differs_from_use": true,
+      "credit": "Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; Rohgrafik NGA Pub. 131 (2011), Rovinj – Ansicht; im Portolan-Ortsskizzen-Stil neu gezeichnet"
+    },
+    {
+      "image_id": "img-02-08-brijuni-lageplan",
+      "metadata_path": "chapters/08-brijuni-und-fazanski-kanal/images/sec-08-01-brijuni/img-02-08-brijuni-lageplan.yml",
+      "file": "chapters/08-brijuni-und-fazanski-kanal/images/sec-08-01-brijuni/img-02-08-brijuni-lageplan.png",
+      "sha256": "17a456af8f22788881de8613e8aba840b20d37be2aa528ecd8e17e454aa59002",
+      "status_as_recorded": "approved",
+      "metadata_section_id": "sec-08-01-brijuni",
+      "manuscript_references": [
+        {
+          "section_id": "sec-08-01-brijuni",
+          "path": "chapters/08-brijuni-und-fazanski-kanal/sections/01-brijuni.md",
+          "subsection": "Brijuni – Übersichtskarte"
+        }
+      ],
+      "metadata_section_differs_from_use": false,
+      "credit": "Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; Geometrie aus quellen/hafenplaene-kapitel-2/lage-brijuni.svg; im Portolan-Ortsskizzen-Stil neu gezeichnet"
+    },
+    {
+      "image_id": "img-02-09-luka-pula-lageplan",
+      "metadata_path": "chapters/09-pula/images/sec-09-01-ueberblick/img-02-09-luka-pula-lageplan.yml",
+      "file": "chapters/09-pula/images/sec-09-01-ueberblick/img-02-09-luka-pula-lageplan.png",
+      "sha256": "3f4c260e1ea48a021561ae1640661ae1d3dafa2374c0430a88af6e028f3b71a9",
+      "status_as_recorded": "approved",
+      "metadata_section_id": "sec-09-01-ueberblick",
+      "manuscript_references": [
+        {
+          "section_id": "sec-09-01-ueberblick",
+          "path": "chapters/09-pula/sections/01-ueberblick.md",
+          "subsection": null
+        }
+      ],
+      "metadata_section_differs_from_use": false,
+      "credit": "Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; Geometrie aus quellen/hafenplaene-kapitel-2/lage-pula.svg; im Portolan-Ortsskizzen-Stil neu gezeichnet"
+    },
+    {
+      "image_id": "img-02-10-rt-kamenjak-lageplan",
+      "metadata_path": "chapters/10-medulin-und-kap-kamenjak/images/sec-10-01-westkueste-istriens-im-ueberblick/img-02-10-rt-kamenjak-lageplan.yml",
+      "file": "chapters/10-medulin-und-kap-kamenjak/images/sec-10-01-westkueste-istriens-im-ueberblick/img-02-10-rt-kamenjak-lageplan.png",
+      "sha256": "43e2d5649bbca4c68bfe005bb5c8216e6d2bbf567dcc717e61163fdec81fb1de",
+      "status_as_recorded": "approved",
+      "metadata_section_id": "sec-10-01-westkueste-istriens-im-ueberblick",
+      "manuscript_references": [
+        {
+          "section_id": "sec-10-02-rt-kamenjak",
+          "path": "chapters/10-medulin-und-kap-kamenjak/sections/02-rt-kamenjak.md",
+          "subsection": null
+        }
+      ],
+      "metadata_section_differs_from_use": true,
+      "credit": "Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; Geometrie aus quellen/hafenplaene-kapitel-2/lage-medulin-2.svg; im Portolan-Ortsskizzen-Stil neu gezeichnet"
+    }
+  ],
+  "pdf_pages": [
+    {
+      "pdf_page": 469,
+      "raster_objects": [
+        {
+          "xref": 3589,
+          "width": 957,
+          "height": 1271,
+          "classification": "illustration",
+          "sha256": "83641550b1c17fc48d74245fea3ae87b50837aaadcd790ebfe2582f5180a1121"
+        }
+      ],
+      "vector_paths": 1
+    },
+    {
+      "pdf_page": 470,
+      "raster_objects": [
+        {
+          "xref": 3592,
+          "width": 550,
+          "height": 365,
+          "classification": "illustration",
+          "sha256": "4c5251d853217903ca99884ee0bb163e0740d426aa8a361947302d1268109f7f"
+        },
+        {
+          "xref": 9005,
+          "width": 1,
+          "height": 1,
+          "classification": "technical_1px_not_illustration",
+          "sha256": "6cbc1a4e4d64c979c9902c0bc85b587287c29647de2786d32911f3c73c1afb17"
+        }
+      ],
+      "vector_paths": 68
+    },
+    {
+      "pdf_page": 471,
+      "raster_objects": [
+        {
+          "xref": 9005,
+          "width": 1,
+          "height": 1,
+          "classification": "technical_1px_not_illustration",
+          "sha256": "6cbc1a4e4d64c979c9902c0bc85b587287c29647de2786d32911f3c73c1afb17"
+        }
+      ],
+      "vector_paths": 199
+    },
+    {
+      "pdf_page": 472,
+      "raster_objects": [],
+      "vector_paths": 271
+    },
+    {
+      "pdf_page": 473,
+      "raster_objects": [
+        {
+          "xref": 3625,
+          "width": 1067,
+          "height": 349,
+          "classification": "illustration",
+          "sha256": "79cd89571d73ef549c4013987271c8c7c8b37cd71ea5b826ff41e335235c7d7d"
+        },
+        {
+          "xref": 9005,
+          "width": 1,
+          "height": 1,
+          "classification": "technical_1px_not_illustration",
+          "sha256": "6cbc1a4e4d64c979c9902c0bc85b587287c29647de2786d32911f3c73c1afb17"
+        }
+      ],
+      "vector_paths": 88
+    },
+    {
+      "pdf_page": 474,
+      "raster_objects": [
+        {
+          "xref": 9005,
+          "width": 1,
+          "height": 1,
+          "classification": "technical_1px_not_illustration",
+          "sha256": "6cbc1a4e4d64c979c9902c0bc85b587287c29647de2786d32911f3c73c1afb17"
+        }
+      ],
+      "vector_paths": 32
+    },
+    {
+      "pdf_page": 475,
+      "raster_objects": [
+        {
+          "xref": 9005,
+          "width": 1,
+          "height": 1,
+          "classification": "technical_1px_not_illustration",
+          "sha256": "6cbc1a4e4d64c979c9902c0bc85b587287c29647de2786d32911f3c73c1afb17"
+        }
+      ],
+      "vector_paths": 134
+    },
+    {
+      "pdf_page": 476,
+      "raster_objects": [
+        {
+          "xref": 3659,
+          "width": 494,
+          "height": 363,
+          "classification": "illustration",
+          "sha256": "4115f1ff29e1a9a2067250311ce9b9818944a88f52b9888fe606c1bca6fcff16"
+        },
+        {
+          "xref": 9005,
+          "width": 1,
+          "height": 1,
+          "classification": "technical_1px_not_illustration",
+          "sha256": "6cbc1a4e4d64c979c9902c0bc85b587287c29647de2786d32911f3c73c1afb17"
+        }
+      ],
+      "vector_paths": 49
+    },
+    {
+      "pdf_page": 477,
+      "raster_objects": [],
+      "vector_paths": 1
+    },
+    {
+      "pdf_page": 478,
+      "raster_objects": [],
+      "vector_paths": 469
+    },
+    {
+      "pdf_page": 479,
+      "raster_objects": [
+        {
+          "xref": 9005,
+          "width": 1,
+          "height": 1,
+          "classification": "technical_1px_not_illustration",
+          "sha256": "6cbc1a4e4d64c979c9902c0bc85b587287c29647de2786d32911f3c73c1afb17"
+        }
+      ],
+      "vector_paths": 139
+    },
+    {
+      "pdf_page": 480,
+      "raster_objects": [],
+      "vector_paths": 321
+    },
+    {
+      "pdf_page": 481,
+      "raster_objects": [],
+      "vector_paths": 548
+    },
+    {
+      "pdf_page": 482,
+      "raster_objects": [
+        {
+          "xref": 9005,
+          "width": 1,
+          "height": 1,
+          "classification": "technical_1px_not_illustration",
+          "sha256": "6cbc1a4e4d64c979c9902c0bc85b587287c29647de2786d32911f3c73c1afb17"
+        }
+      ],
+      "vector_paths": 127
+    },
+    {
+      "pdf_page": 483,
+      "raster_objects": [
+        {
+          "xref": 9005,
+          "width": 1,
+          "height": 1,
+          "classification": "technical_1px_not_illustration",
+          "sha256": "6cbc1a4e4d64c979c9902c0bc85b587287c29647de2786d32911f3c73c1afb17"
+        }
+      ],
+      "vector_paths": 197
+    },
+    {
+      "pdf_page": 484,
+      "raster_objects": [
+        {
+          "xref": 9005,
+          "width": 1,
+          "height": 1,
+          "classification": "technical_1px_not_illustration",
+          "sha256": "6cbc1a4e4d64c979c9902c0bc85b587287c29647de2786d32911f3c73c1afb17"
+        }
+      ],
+      "vector_paths": 292
+    },
+    {
+      "pdf_page": 485,
+      "raster_objects": [],
+      "vector_paths": 1
+    }
+  ],
+  "relevant_source_images": [
+    {
+      "file": "research/graphics/triest-westistrien/SKIZZE-view-in-two-parts-of-the-coast-in-the-vicinity-of-luka-rovin-sec-07-03-rt-korente-bis-rt-barbariga-pub131-pdf473.jpeg",
+      "kind": "SKIZZE",
+      "caption_original": "View, in two parts, of the coast in the vicinity of Luka Rovinj",
+      "source": "NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025)",
+      "pdf_page": 473,
+      "printed_page": 468,
+      "book": "buch/test-golf-von-triest-slowenien-und-westistrien",
+      "section_id": "sec-07-03-rt-korente-bis-rt-barbariga",
+      "sha256": "79cd89571d73ef549c4013987271c8c7c8b37cd71ea5b826ff41e335235c7d7d",
+      "check": "byte-gleich mit dem Bildobjekt der PDF (xref 3625)",
+      "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+      "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen",
+      "chapter_id": "ch-07-rovinj",
+      "subsection": "Rovinj – Ansicht",
+      "derived_image_id": "img-02-07-rovinj-ansicht"
+    },
+    {
+      "file": "research/graphics/triest-westistrien/FOTO-rt-zub-light-sec-06-01-kueste-von-rt-zub-bis-porec-pub131-pdf476.jpeg",
+      "kind": "FOTO",
+      "caption_original": "Rt Zub Light",
+      "source": "NGA Pub. 131, 19. Aufl. 2025",
+      "pdf_page": 476,
+      "printed_page": 471,
+      "book": "buch/test-golf-von-triest-slowenien-und-westistrien",
+      "chapter_id": "ch-06-porec",
+      "section_id": "sec-06-01-kueste-von-rt-zub-bis-porec",
+      "place_id": "pl-rt-zub",
+      "subsection": null,
+      "sha256": "4115f1ff29e1a9a2067250311ce9b9818944a88f52b9888fe606c1bca6fcff16",
+      "check": "byte-gleich mit dem Bildobjekt der PDF (xref 3659)",
+      "status": "Original extrahiert, Bearbeitung und Bildfreigabe offen",
+      "rights": "Rechte vor Verwendung prüfen; Quellenangabe allein ist keine Bildfreigabe"
+    }
+  ],
+  "excluded_source_images": [
+    {
+      "pdf_page": 469,
+      "xref": 3589,
+      "reason": "Sektorkarte, keine einzelne Ortsabbildung; eigene Bandübersicht vorhanden"
+    },
+    {
+      "pdf_page": 470,
+      "xref": 3592,
+      "reason": "Punta del Tagliamento Light gehört zum Nachbarband Golf von Venedig, nicht zum vorliegenden Band"
+    }
+  ]
+}
