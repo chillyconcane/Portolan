@@ -17,6 +17,10 @@ Der Band ist damit redaktionell ausgearbeitet, insgesamt jedoch noch nicht absch
 
 ## Technische Prüfung
 
-Projektstruktur und Schemata validiert; sechs Befunddateien zusätzlich gegen das Findings-Schema geprüft. Alle 32 Abschnitte enthalten auflösbare Quellenkennungen; sieben Kontextzusammenfassungen haben aktuelle Manuskriptprüfsummen. Die redaktionellen Prüfprotokolle tragen die Fingerabdrücke der geprüften Arbeitsfassung, ergänzend zwölf lokale Sprachanalysen vor und nach den Korrekturen.
+Projektstruktur und Schemata validiert; sechs Befunddateien zusätzlich gegen das Findings-Schema geprüft. Für alle 32 Abschnitte sind die auflösbaren Quellenkennungen intern in der Belegzuordnung gesichert; sieben Kontextzusammenfassungen haben aktuelle Manuskriptprüfsummen. Die redaktionellen Prüfprotokolle tragen die Fingerabdrücke der geprüften Arbeitsfassung, ergänzend zwölf lokale Sprachanalysen vor und nach den Korrekturen.
 
 Die Arbeitslesefassung wurde lokal als DOCX und A 5-PDF (36 Seiten) mit Quellenverzeichnis erzeugt. Das ist eine technische Exportprüfung, keine Veröffentlichung oder Druckfreigabe. Die amtlichen Beleglücken bleiben bestehen.
+
+## Eigenständige Herausgeberstimme
+
+Alle32Abschnitte sind nun als eigenständige Revierbeschreibung formuliert. SichtbareEinzelzitate entfallen; die ursprünglichen Belege bleiben in research/belegzuordnung-eigenstaendige-fassung-2026-12-07.yml erhalten. Genau ein Verzeichnis am Buchende enthält die zwölf verwendeten Recherchequellen. Die bisherigen zehn fachlichen Belegpunkte bleiben offen. Nachprüfung und Dokumentkontrolle im Bericht herausgeberstil-2026-12-07.md.

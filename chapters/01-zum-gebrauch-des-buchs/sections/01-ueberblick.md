@@ -25,7 +25,7 @@ Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 1.1. Prüfbericht:
 
 ## Manuskript
 
-Dieser Band behandelt den Küstenbogen im Südosten des Mittelmeers. Im Westen beginnt er bei As Sallūm (Sollum) an der ägyptisch-libyschen Grenze und folgt Ägyptens Nordküste über Al-Iskandariyya (Alexandria) und das Nildelta bis Būr Saʿīd (Port Said). Von dort reicht er über den nördlichen Sinai und die Küste vor Gaza nach Israel, in den Libanon und bis Raʾs al-Basīṭ im Norden Syriens. Die nautische Grundlage bilden die Sektoren 2 und 3 der NGA-Publikation 132. Die Gebietsabgrenzung beschreibt einen geographischen Zusammenhang; sie ist keine Empfehlung, diese Küsten in einer durchgehenden Reise zu verbinden. [@src-nga-pub132-2020-stand2024, Sektoren 2 und 3]
+Dieser Band behandelt den Küstenbogen im Südosten des Mittelmeers. Im Westen beginnt er bei As Sallūm (Sollum) an der ägyptisch-libyschen Grenze und folgt Ägyptens Nordküste über Al-Iskandariyya (Alexandria) und das Nildelta bis Būr Saʿīd (Port Said). Von dort reicht er über den nördlichen Sinai und die Küste vor Gaza nach Israel, in den Libanon und bis Raʾs al-Basīṭ im Norden Syriens. Die Gebietsabgrenzung beschreibt einen geographischen Zusammenhang; sie ist keine Empfehlung, diese Küsten in einer durchgehenden Reise zu verbinden.
 
 Die sechs Sachkapitel behandeln:
 

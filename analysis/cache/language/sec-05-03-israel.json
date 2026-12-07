@@ -1,6 +1,13 @@
 {
  "version": 2,
- "fingerprint": "2ab27acd9f02a7f745d0bc56b8dcc8c631b39014e58beee97b0eeb6428fe6d7f",
+ "fingerprint": "3620b498799ed6a89ef241dd873aaf1be28e2f4b6700bfa41a3be0ad4e1f502b",
  "model": null,
- "items": []
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Monate“ 3× innerhalb von 80 Wörtern",
+   "quote": "Januar 1928 geboren sind, benötigen für Aufenthalte bis höchstens drei Monate grundsätzlich kein Visum,",
+   "where": "5.3"
+  }
+ ]
 }

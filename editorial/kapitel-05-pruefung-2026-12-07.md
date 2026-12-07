@@ -22,7 +22,7 @@ Vollständiges Struktur- und Sprachlektorat sowie Schlusskorrektur durch Codex i
 - Alte Gebührensätze, Chat-/E-Mail-Kontakte, Öffnungszeiten und Suez-Transitanleitung nicht als aktuell fortgeschrieben.
 - Zypern-Zwischenstopp nicht als Bereinigung des Voraufenthalts dargestellt; Ankündigungsschluss in 5.3 entfernt.
 
-Die bibliografischen IDs und Fundstellen stehen im Manuskript; die abschnittsweise Recherchematrix enthält die jeweiligen Grenzen.
+Die bibliografischen IDs und Fundstellen sind intern in der Belegzuordnung gesichert; die abschnittsweise Recherchematrix enthält die jeweiligen Grenzen.
 
 ## Stand nach Korrektur und Nachprüfung
 
@@ -39,3 +39,7 @@ Alle gemeldeten Sprach- und Strukturfehler sind behoben. Die lokale Analyse meld
 ## Abschlussstand
 
 Kapitel bleibt in Prüfung (`review`), Abschnitte offen. Die fehlenden amtlichen Nachweise werden nicht durch allgemeine Vorbehalte oder den Hinweis „ohne Gewähr“ als erledigt behandelt.
+
+## Ergänzung: Herausgeberstimme
+
+Die Leserfassung ist nun eigenständig formuliert; interne Belegzuordnung und einziges Schlussverzeichnis siehe Bericht `herausgeberstil-2026-12-07.md`. Bestehende fachliche Nachweislücken bleiben unverändert. Keine neuen Sachbestätigungen durch die Stilkorrektur.

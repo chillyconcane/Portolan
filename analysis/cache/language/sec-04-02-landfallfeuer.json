@@ -1,11 +1,11 @@
 {
  "version": 2,
- "fingerprint": "cefebb845bac345fea7e0c0fff552caa0bd37c1a7967dbabc85d8f469fbff28b",
+ "fingerprint": "b0284b7c51fafd95314c06a815be2fad00ef884751a672b6cc65b104ce5f1b7a",
  "model": null,
  "items": [
   {
    "kind": "long_sentence",
-   "text": "Satz mit 148 Wörtern",
+   "text": "Satz mit 145 Wörtern",
    "quote": "| Feuer / NGA-Nr. | Position N / E | Kennung; Periode | Tragweite",
    "where": "4.2"
   },

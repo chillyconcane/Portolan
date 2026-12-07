@@ -23,7 +23,7 @@ Vollständiges Struktur- und Sprachlektorat sowie Schlusskorrektur durch Codex i
 - Unbelegte Marine-/Betreiberberichte und Zukunftsaussagen nicht als Anlauf- oder Sicherheitsnachweis verwendet.
 - Palm Islands und Tyre durch amtliche Ramsar-Gebietsseiten belegt; Schutzstatus nicht mit Yacht-Nutzungserlaubnis gleichgesetzt.
 
-Die bibliografischen IDs und Fundstellen stehen im Manuskript; die abschnittsweise Recherchematrix enthält die jeweiligen Grenzen.
+Die bibliografischen IDs und Fundstellen sind intern in der Belegzuordnung gesichert; die abschnittsweise Recherchematrix enthält die jeweiligen Grenzen.
 
 ## Stand nach Korrektur und Nachprüfung
 
@@ -41,3 +41,7 @@ Die fehlende syrische Yachtzulassung aus 6.5 wird unter 5.4 geführt.
 ## Abschlussstand
 
 Kapitel bleibt in Prüfung (`review`), Abschnitte offen. Die fehlenden amtlichen Nachweise werden nicht durch allgemeine Vorbehalte oder den Hinweis „ohne Gewähr“ als erledigt behandelt.
+
+## Ergänzung: Herausgeberstimme
+
+Die Leserfassung ist nun eigenständig formuliert; interne Belegzuordnung und einziges Schlussverzeichnis siehe Bericht `herausgeberstil-2026-12-07.md`. Bestehende fachliche Nachweislücken bleiben unverändert. Keine neuen Sachbestätigungen durch die Stilkorrektur.

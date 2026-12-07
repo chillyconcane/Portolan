@@ -20,7 +20,7 @@ Vollständiges Struktur- und Sprachlektorat sowie Schlusskorrektur durch Codex i
 - Themenaufbau und Abgrenzung statt falscher Küstenkapitelverweise; Quellenstände und nautische Begriffe vereinheitlicht.
 - Satzbau und Ortsnamen-Zuordnung geklärt; keine unbegründete Namensverwechslung behauptet.
 
-Die bibliografischen IDs und Fundstellen stehen im Manuskript; die abschnittsweise Recherchematrix enthält die jeweiligen Grenzen.
+Die bibliografischen IDs und Fundstellen sind intern in der Belegzuordnung gesichert; die abschnittsweise Recherchematrix enthält die jeweiligen Grenzen.
 
 ## Stand nach Korrektur und Nachprüfung
 
@@ -33,3 +33,7 @@ Keine offenen Befunde innerhalb des ausgewiesenen sachlichen Umfangs und der dok
 ## Abschlussstand
 
 Zur Autorenprüfung vorbereitet (`ready_for_approval`). Alle Abschnitte bleiben ohne Autorenabschluss; es wurde weder ein Kapitel geschlossen noch eine Übernahme oder Veröffentlichung vorgenommen.
+
+## Ergänzung: Herausgeberstimme
+
+Die Leserfassung ist nun eigenständig formuliert; interne Belegzuordnung und einziges Schlussverzeichnis siehe Bericht `herausgeberstil-2026-12-07.md`. Bestehende fachliche Nachweislücken bleiben unverändert. Keine neuen Sachbestätigungen durch die Stilkorrektur.

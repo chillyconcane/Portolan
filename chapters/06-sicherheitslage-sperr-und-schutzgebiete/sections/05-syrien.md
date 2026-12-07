@@ -25,10 +25,10 @@ Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 6.5. Prüfbericht:
 
 ## Manuskript
 
-Beim Abruf am 7. Dezember 2026 bestand eine Reisewarnung für ganz Syrien. Das Auswärtige Amt beschrieb erhebliche Sicherheitsrisiken und nur äußerst eingeschränkte konsularische Hilfe. Für deutsch-syrische Doppelstaater weist es auf zusätzliche Grenzen konsularischer Unterstützung hin. Eine vermeintlich ruhige Lage an einem einzelnen Hafen beseitigt diese Einschränkungen nicht. [@src-aa-sy-2026, Aktuelles; Sicherheit; Einreise und Zoll]
+Am 7. Dezember 2026 galt eine deutsche Reisewarnung für ganz Syrien. Die Sicherheitsrisiken sind erheblich; konsularische Hilfe ist nur äußerst eingeschränkt möglich. Bei deutsch-syrischen Doppelstaatern ist diese Unterstützung zusätzlich begrenzt. Eine vermeintlich ruhige Lage an einem einzelnen Hafen beseitigt diese Einschränkungen nicht.
 
-Die nautischen Beschreibungen der NGA bleiben als Hintergrund nützlich: Bei Ṭarṭūs und Bāniyās liegen Hafen- und Terminalanlagen mit Rohrleitungen und örtlichen Ankerbeschränkungen. In den Zufahrten sind gefährliche Wracks beschrieben. Vor Bāniyās warnt das Handbuch zusätzlich vor zum Ankern ungeeigneten großen Tiefen seewärts der Offshore-Liegeplätze. Für Al-Lādhiqīya sind winterliche Wetterlagen genannt, die den Hafen unzugänglich machen können. [@src-nga-pub132-2020-stand2024, Abs. 3.22–3.25]
+Bei Ṭarṭūs und Bāniyās liegen Hafen- und Terminalanlagen mit Rohrleitungen und örtlichen Ankerbeschränkungen. In den Zufahrten liegen gefährliche Wracks. Seewärts der Offshore-Liegeplätze von Bāniyās erschweren große Tiefen das Ankern. Winterliche Wetterlagen können den Hafen von Al-Lādhiqīya unzugänglich machen.
 
-Diese bis April 2024 berichtigten Angaben sind kein Nachweis des aktuellen Zustands nach weiteren politischen und militärischen Veränderungen. Die Anwesenheit einzelner Schiffe oder die Tätigkeit eines Hafenbetreibers beantwortet weder die Frage nach einer verfügbaren Yacht-Einreiseabfertigung noch nach aktuell befahrbaren Zufahrten.
+Die nautischen Angaben haben den Bearbeitungsstand April 2024. Spätere politische und militärische Veränderungen können die Bedingungen zusätzlich verändert haben. Die Anwesenheit einzelner Schiffe oder die Tätigkeit eines Hafenbetreibers beantwortet weder die Frage nach einer verfügbaren Yacht-Einreiseabfertigung noch nach aktuell befahrbaren Zufahrten.
 
-Eine praktisch nutzbare, amtlich bestätigte Anlaufmöglichkeit für ausländische Yachten ist im vorliegenden Abgleich nicht belegt. Syrische Häfen sind daher keine verlässlich eingeplanten Versorgungs- oder Ausweichpunkte einer Route.
+Vor einer Fahrt wäre eine ausdrückliche amtliche Bestätigung der Anlaufmöglichkeit für die konkrete ausländische Yacht erforderlich. Syrische Häfen sind daher keine verlässlich eingeplanten Versorgungs- oder Ausweichpunkte einer Route.

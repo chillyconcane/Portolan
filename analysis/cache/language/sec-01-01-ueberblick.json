@@ -1,13 +1,6 @@
 {
  "version": 2,
- "fingerprint": "4c6b2c70e5f805df1d35e0e91a43c8ab49414b76b170e0ebaa9ce96f10787d03",
+ "fingerprint": "5dbd98c20f604dbe7643b5ee661f13f6c8f4390d152de7321d26c1ca7685d7cb",
  "model": null,
- "items": [
-  {
-   "kind": "same_start",
-   "text": "3 Sätze hintereinander beginnen mit „Die“",
-   "quote": "Die nautische Grundlage bilden die Sektoren 2 und 3 der NGA-Publikation 132.",
-   "where": "1.1"
-  }
- ]
+ "items": []
 }

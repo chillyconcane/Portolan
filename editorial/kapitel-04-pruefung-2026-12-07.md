@@ -22,7 +22,7 @@ Vollständiges Struktur- und Sprachlektorat sowie Schlusskorrektur durch Codex i
 - IALA-Ausgabe auf Juni 2023 korrigiert; maßgebliche Betonnungsrichtung erklärt.
 - Unbestätigte Kontakte, Kanalangaben für Marinas und Sendepläne nicht als aktuelle Anleitung ausgegeben. Arbeitsgeschichte und belehrenden App-Schluss entfernt.
 
-Die bibliografischen IDs und Fundstellen stehen im Manuskript; die abschnittsweise Recherchematrix enthält die jeweiligen Grenzen.
+Die bibliografischen IDs und Fundstellen sind intern in der Belegzuordnung gesichert; die abschnittsweise Recherchematrix enthält die jeweiligen Grenzen.
 
 ## Stand nach Korrektur und Nachprüfung
 
@@ -37,3 +37,7 @@ Die Yachtmeldefrage aus 4.4 wird unter 5.3 geführt, damit derselbe Sachverhalt 
 ## Abschlussstand
 
 Kapitel bleibt in Prüfung (`review`), Abschnitte offen. Die fehlenden amtlichen Nachweise werden nicht durch allgemeine Vorbehalte oder den Hinweis „ohne Gewähr“ als erledigt behandelt.
+
+## Ergänzung: Herausgeberstimme
+
+Die Leserfassung ist nun eigenständig formuliert; interne Belegzuordnung und einziges Schlussverzeichnis siehe Bericht `herausgeberstil-2026-12-07.md`. Bestehende fachliche Nachweislücken bleiben unverändert. Keine neuen Sachbestätigungen durch die Stilkorrektur.

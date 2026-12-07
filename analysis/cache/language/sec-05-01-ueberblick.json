@@ -1,6 +1,13 @@
 {
  "version": 2,
- "fingerprint": "69bc68482646a817e23913ecf58258bba76382100708159c12a9501ebd9ecbe2",
+ "fingerprint": "d5b8b1316b5e9bacf16b3e5938126ff2893ac8d5c3f32bc97905bb44ac7907ae",
  "model": null,
- "items": []
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Verfahren“ 3× innerhalb von 80 Wörtern",
+   "quote": "Ein Hafenanlauf berührt mehrere voneinander unabhängige Verfahren.",
+   "where": "5.1"
+  }
+ ]
 }

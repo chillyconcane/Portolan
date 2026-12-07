@@ -1,13 +1,6 @@
 {
  "version": 2,
- "fingerprint": "72f14a848c571522afdf6b656aebeb2345a919961b955699c72302770146503e",
+ "fingerprint": "e1f20c160d086b8076403c7e2cf966088bf4fc775596691a687dc208c6316cac",
  "model": null,
- "items": [
-  {
-   "kind": "repetition",
-   "text": "„Preface“ 3× innerhalb von 80 Wörtern",
-   "quote": "Preface",
-   "where": "1.2"
-  }
- ]
+ "items": []
 }

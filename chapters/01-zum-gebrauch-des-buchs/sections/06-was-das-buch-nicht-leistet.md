@@ -25,10 +25,10 @@ Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 1.6. Prüfbericht:
 
 ## Manuskript
 
-Dieses Buch beschreibt Bedingungen, unter denen ein Törn geplant werden kann. Es ersetzt keine berichtigte Seekarte, keine laufenden Nachrichten für Seefahrer und keine nautische Warnnachricht. Die Landfallfeuer in Abschnitt 4.2 sind eine Auswahl; Sektoren, Nahbereichsfeuer und weitere Einzelheiten müssen dem maßgeblichen Leuchtfeuerverzeichnis entnommen werden. Auch dessen Eintrag ist kein Nachweis, dass ein Feuer beim Anlaufen tatsächlich brennt. [@src-nga-pub132-2020-stand2024, Preface; @src-nga-lol113-2025-11, Explanatory Notes]
+Dieses Buch beschreibt Bedingungen, unter denen ein Törn geplant werden kann. Es ersetzt keine berichtigte Seekarte, keine laufenden Nachrichten für Seefahrer und keine nautische Warnnachricht. Die Landfallfeuer in Abschnitt 4.2 sind eine Auswahl. Für eine Ansteuerung sind zusätzlich Sektoren, Nahbereichsfeuer und aktuelle Betriebs- und Ausfallmeldungen erforderlich.
 
 Eine erreichbare Marina ist noch kein zugelassener Grenzübergang. Eine Liegeplatzzusage ersetzt weder die Einreisemöglichkeit der Crew noch eine behördliche Erlaubnis zur Einfahrt. Umgekehrt besagt eine allgemeine Visaregel nichts darüber, ob ein Hafen für ausländische Yachten geöffnet ist. Die Unterschiede werden in Kapitel 5 behandelt.
 
-Vor der Festlegung einer Route gehören die Reise- und Sicherheitshinweise des eigenen Außenministeriums, Versicherungsbedingungen und die Möglichkeit einer Umkehr zur Planung. Die hier ausgewerteten deutschen Reisehinweise sind als solche gekennzeichnet; sie dürfen nicht als Prüfung der österreichischen oder schweizerischen Hinweise verstanden werden. [@src-aa-eg-2026; @src-aa-il-2026; @src-aa-lb-2026; @src-aa-sy-2026]
+Vor der Festlegung einer Route gehören die Reise- und Sicherheitshinweise des eigenen Außenministeriums, Versicherungsbedingungen und die Möglichkeit einer Umkehr zur Planung. Die Sicherheitseinstufung im Buch bezieht sich auf Deutschland. Für österreichische und schweizerische Staatsangehörige sind die Empfehlungen des jeweiligen Außenministeriums zusätzlich zu prüfen.
 
 Alle Angaben ohne Gewähr. Maßgeblich sind die aktuellen amtlichen Unterlagen und die Anordnungen der zuständigen Stellen. Die Verantwortung für die Schiffsführung bleibt beim Skipper.

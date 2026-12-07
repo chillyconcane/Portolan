@@ -25,9 +25,9 @@ Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 4.2. Prüfbericht:
 
 ## Manuskript
 
-Die folgende Auswahl ordnet wichtige Küstenfeuer von Westen nach Osten und anschließend nach Norden. Sie wurde mit NGA Pub. 113, Ausgabe November 2025, Informationsstand 15. November 2025, abgeglichen. Die Nummer ermöglicht das Auffinden im Verzeichnis. Die Positionen sind gerundet und keine Ansteuerungswegpunkte. [@src-nga-lol113-2025-11, Nr. 20988–21428]
+Die folgende Auswahl ordnet wichtige Küstenfeuer von Westen nach Osten und anschließend nach Norden. Die Angaben haben den Stand vom 15. November 2025. Die Nummer erleichtert die eindeutige Zuordnung des jeweiligen Feuers. Die Positionen sind gerundet und keine Ansteuerungswegpunkte.
 
-| Feuer / NGA-Nr. | Position N / E | Kennung; Periode | Tragweite laut Verzeichnis | Hinweis der Ausgabe 2025 |
+| Feuer / NGA-Nr. | Position N / E | Kennung; Periode | Tragweite | Betriebsstand November 2025 |
 |---|---|---|---|---|
 | As Sallūm, Pierkopf / 21428 | 31° 33,6′ N / 25° 09,9′ E | Fl(2) W; 20 s | 12 sm | zeitweilig gelöscht |
 | Raʾs ash-Shaqīq / 21418 | 30° 57,2′ N / 28° 49,7′ E | Fl(3) W; 15 s | 20 sm | — |
@@ -45,6 +45,6 @@ Die folgende Auswahl ordnet wichtige Küstenfeuer von Westen nach Osten und ansc
 | Bāniyās / 21032 | 35° 08,8′ N / 35° 55,3′ E | Fl(3) WR; 17 s | W 16 sm; R 12 sm | zeitweilig gelöscht; Sektoren beachten |
 | Raʾs al-Basīṭ / 20988 | 35° 51,1′ N / 35° 48,3′ E | Fl W; 4 s | 14 sm | — |
 
-**„Zeitweilig gelöscht“ ist eine ausdrückliche Ausfallmeldung der Quelle.** Auch ein Strich in der letzten Spalte bestätigt keinen Betrieb im Dezember 2026. Vor dem Anlaufen sind Berichtigungen und örtliche Ausfallmeldungen einzubeziehen. Bei Bāniyās und Har Karmel sind die vollständigen Sichtsektoren im Verzeichnis zu lesen.
+**„Zeitweilig gelöscht“ kennzeichnet einen gemeldeten Ausfall, Stand November 2025.** Auch ein Strich in der letzten Spalte bestätigt keinen Betrieb im Dezember 2026. Vor dem Anlaufen sind Berichtigungen und örtliche Ausfallmeldungen einzubeziehen. Bei Bāniyās und Har Karmel sind die vollständigen Sichtsektoren im Verzeichnis zu lesen.
 
-Die angegebenen Tragweiten sind Werte des Verzeichnisses für klare Sicht. Die tatsächliche Sichtbarkeit hängt außerdem von Wetter, Augenhöhe, Feuerhöhe und Abschattung ab. Ein nicht gesichtetes Feuer darf deshalb nicht als Beweis für eine falsche Position behandelt werden. Pub. 113 enthält ferner Racons und andere Hilfen; aus einem älteren Eintrag lässt sich deren gegenwärtige Betriebsbereitschaft ebenso wenig ableiten. [@src-nga-lol113-2025-11, Explanatory Notes]
+Die Tragweiten gelten für klare Sicht. Die tatsächliche Sichtbarkeit hängt außerdem von Wetter, Augenhöhe, Feuerhöhe und Abschattung ab. Ein nicht gesichtetes Feuer darf deshalb nicht als Beweis für eine falsche Position behandelt werden. Auch bei Racons und anderen Navigationshilfen ist die tatsächliche Betriebsbereitschaft vor der Benutzung zu prüfen.

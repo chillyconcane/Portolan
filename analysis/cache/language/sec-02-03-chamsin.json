@@ -1,6 +1,13 @@
 {
  "version": 2,
- "fingerprint": "a3b19670c8068a5210a6645e5a7e59beaa1f840c9da74bf622938051a9a72d92",
+ "fingerprint": "8934c96716df61bebba46bb3c342dca637cc8e7f89ea0cf022cc57a76394af46",
  "model": null,
- "items": []
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Küste“ 3× innerhalb von 80 Wörtern",
+   "quote": "Eine Küste, die bei klarer Luft weithin sichtbar wäre, kann im Staub verschwinden.",
+   "where": "2.3"
+  }
+ ]
 }

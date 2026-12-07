@@ -25,10 +25,10 @@ Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 2.2. Prüfbericht:
 
 ## Manuskript
 
-Westlich von Alexandria nennt die NGA für El Ḥamrāʾ vorherrschende Winde aus W, NW und N. Für Februar und Juli beschreibt das Handbuch Windgeschwindigkeiten bis etwa 24 kn außerhalb örtlicher Stürme; für Mai und Oktober werden meist weniger als 19 kn angegeben. Diese älteren örtlichen Beschreibungen stehen noch in der bis April 2024 berichtigten Ausgabe. Sie sind keine heute gemessenen Monatsrekorde und keine Obergrenze für einen Törn. [@src-nga-pub132-2020-stand2024, Abs. 2.9]
+Bei El Ḥamrāʾ westlich von Alexandria herrschen Winde aus W, NW und N vor. Ältere örtliche Erfahrungswerte, Bearbeitungsstand April 2024, liegen für Februar und Juli außerhalb örtlicher Stürme bei bis etwa 24 kn; im Mai und Oktober meist unter 19 kn. Diese Werte sind keine aktuellen Monatsrekorde und keine Obergrenze für einen Törn.
 
-Am selben Terminal werden Wellenhöhen von gewöhnlich nicht mehr als 2,4 m genannt. Die Aussage gilt für den beschriebenen Ort und typische Verhältnisse, nicht für die gesamte Nordküste oder für Sturm. Sie gibt auch nicht an, welche einzelne Welle eine Yacht treffen kann.
+Am selben Terminal bleiben die Wellen unter gewöhnlichen Verhältnissen meist unter 2,4 m. Auch dieser örtliche Erfahrungswert ist weder eine Obergrenze bei Sturm noch auf die gesamte Nordküste übertragbar. Einzelne Wellen können erheblich höher sein.
 
-In Alexandria bringt der Winter den überwiegenden Niederschlag; Schlechtwetter kann den Hafenbetrieb unterbrechen. Der Sommer ist regenarm und feuchtwarm. Das Handbuch nennt sommerliche Lufttemperaturen zwischen 20 und 30 °C. Starker Westwind kann den Wasserstand im Hafen erhöhen, Nordwind kurze See im Außenhafen aufbauen. [@src-nga-pub132-2020-stand2024, Abs. 2.11]
+In Alexandria bringt der Winter den überwiegenden Niederschlag; Schlechtwetter kann den Hafenbetrieb unterbrechen. Der Sommer ist regenarm und feuchtwarm. Die sommerlichen Lufttemperaturen liegen häufig zwischen 20 und 30 °C. Starker Westwind kann den Wasserstand im Hafen erhöhen, Nordwind kurze See im Außenhafen aufbauen.
 
-Zwischen Būr Saʿīd und El ʿArīsh weist die NGA auf Nebel im Februar und März hin. Die niedrige Küste bietet bei schlechter Sicht wenig optische Orientierung. Bei der Ansteuerung sind deshalb der Sichttrend und die tatsächlich verfügbaren Navigationsmittel wichtiger als eine erwartete Sichtweite des Landfalls. [@src-nga-pub132-2020-stand2024, Abs. 2.24]
+Zwischen Būr Saʿīd und El ʿArīsh kommt im Februar und März Nebel vor. Die niedrige Küste bietet bei schlechter Sicht wenig optische Orientierung. Bei der Ansteuerung sind deshalb der Sichttrend und die tatsächlich verfügbaren Navigationsmittel wichtiger als eine erwartete Sichtweite des Landfalls.

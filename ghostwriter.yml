@@ -219,9 +219,11 @@ style:
   features:
   - Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten
   - Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend
-  - Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen
   - Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben
   - keine touristischen Werbeformeln, keine Anekdoten
+  - 'Eigenständige Herausgeberstimme: das Revier direkt beschreiben; keine referierende Quellenprosa wie „die Quelle nennt“, „laut Grundlage“ oder „das Handbuch beschreibt“.'
+  - Ein einziges Quellenverzeichnis ganz am Buchende; keine sichtbaren Einzelzitate oder Quellenlisten im Kapiteltext. Abschnittsbezogene Belege bleiben intern in research/ nachvollziehbar.
+  - Zeitabhängige Angaben mit sachlichem Stand und Reichweite formulieren. Unsicherheiten und fehlende Bestätigungen bleiben ausdrücklich erhalten; ihre Dokumentation ersetzt keine Faktenprüfung.
   source: übernommen aus Band 1 (Revier Adria) am 29.11.2026
 ai_disclosure:
   mode: functions
@@ -229,6 +231,9 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+    enabled: true
+    scope: all
+  enabled: true
 cover:
   image: cover/front.png
   front: cover/front.png

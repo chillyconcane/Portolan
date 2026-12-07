@@ -1,13 +1,6 @@
 {
  "version": 2,
- "fingerprint": "873887afc49c25d2e6401f0c2c99ae318cb32265b132ddd7808b07235f244cbc",
+ "fingerprint": "afae791f4cd17412726453fc1d2c5c5f745449453ca7329ce7324b14d931cc2d",
  "model": null,
- "items": [
-  {
-   "kind": "repetition",
-   "text": "„Reisen“ 3× innerhalb von 80 Wörtern",
-   "quote": "Dezember 2026 warnte das Auswärtige Amt vor Reisen in den Gazastreifen.",
-   "where": "6.3"
-  }
- ]
+ "items": []
 }

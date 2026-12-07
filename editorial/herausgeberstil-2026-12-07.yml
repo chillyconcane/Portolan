@@ -1,0 +1,16 @@
+bericht: editorial/herausgeberstil-2026-12-07.md
+befunde:
+- id: b-001
+  abschnitt: book
+  art: ton
+  schweregrad: wesentlich
+  befund: Wiederkehrende referierende Quellenprosa ersetzt durch eigenständige Revierbeschreibung;
+    Stand und Unsicherheit erhalten.
+  status: erledigt
+- id: b-002
+  abschnitt: book
+  art: aufbau
+  schweregrad: wesentlich
+  befund: Einzelzitate intern gesichert und ein einziges erzeugtes Quellenverzeichnis
+    am Buchende eingerichtet.
+  status: erledigt

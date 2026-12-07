@@ -21,7 +21,7 @@ Vollständiges Struktur- und Sprachlektorat sowie Schlusskorrektur durch Codex i
 - Küstenstrom, Barren und Deltaerosion belegt und örtlich begrenzt;31 m/Jahr nicht als heutige Barrenvermessung ausgegeben.
 - Brandung am Cape Carmel auf 3.8 bezogen; Grammatik in 3.3 berichtigt.
 
-Die bibliografischen IDs und Fundstellen stehen im Manuskript; die abschnittsweise Recherchematrix enthält die jeweiligen Grenzen.
+Die bibliografischen IDs und Fundstellen sind intern in der Belegzuordnung gesichert; die abschnittsweise Recherchematrix enthält die jeweiligen Grenzen.
 
 ## Stand nach Korrektur und Nachprüfung
 
@@ -34,3 +34,7 @@ Keine offenen Befunde innerhalb des ausgewiesenen sachlichen Umfangs und der dok
 ## Abschlussstand
 
 Zur Autorenprüfung vorbereitet (`ready_for_approval`). Alle Abschnitte bleiben ohne Autorenabschluss; es wurde weder ein Kapitel geschlossen noch eine Übernahme oder Veröffentlichung vorgenommen.
+
+## Ergänzung: Herausgeberstimme
+
+Die Leserfassung ist nun eigenständig formuliert; interne Belegzuordnung und einziges Schlussverzeichnis siehe Bericht `herausgeberstil-2026-12-07.md`. Bestehende fachliche Nachweislücken bleiben unverändert. Keine neuen Sachbestätigungen durch die Stilkorrektur.

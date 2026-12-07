@@ -25,7 +25,7 @@ Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 2.1. Prüfbericht:
 
 ## Manuskript
 
-An der ägyptischen Nordküste überwiegen westliche bis nördliche Windrichtungen. An der Levanteküste sind westliche bis südwestliche Winde häufig; im Winter ist die Richtung wechselhafter. See- und Landbrisen prägen besonders im Sommer den Tagesgang. Die allgemeinen Beschreibungen der NGA unterscheiden einen überwiegend trockenen Sommer von einem niederschlagsreicheren Winter mit Stürmen und Unterbrechungen des Hafenbetriebs. [@src-nga-pub132-2020-stand2024, Abs. 2.9, 2.11 und 3.1]
+An der ägyptischen Nordküste überwiegen westliche bis nördliche Windrichtungen. An der Levanteküste sind westliche bis südwestliche Winde häufig; im Winter ist die Richtung wechselhafter. See- und Landbrisen prägen besonders im Sommer den Tagesgang. Der Sommer ist überwiegend trocken. Im niederschlagsreicheren Winter treten Stürme auf, die den Hafenbetrieb zeitweise unterbrechen können.
 
 Eine Brise ist ein örtliches Windsystem. Sie kann eine großräumige Strömung verstärken oder abschwächen; bei einer kräftigen Wetterlage muss der übliche Tagesgang nicht eintreten. Eine morgendliche Flaute beweist deshalb weder einen ruhigen Nachmittag noch ein sicheres Einlaufen am Abend. Staub, Dunst und Nebel können auch in der trockenen Jahreszeit die Sicht mindern.
 

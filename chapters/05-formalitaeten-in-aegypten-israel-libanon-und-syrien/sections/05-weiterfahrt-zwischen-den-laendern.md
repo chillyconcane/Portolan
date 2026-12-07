@@ -25,9 +25,9 @@ Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 5.5. Prüfbericht:
 
 ## Manuskript
 
-Eine Hafenfolge ist für jedes Land einzeln zu prüfen. Dazu gehören die vorher besuchten Länder, die Herkunft des Schiffs, Staatsangehörigkeiten und gegebenenfalls Doppelstaatsangehörigkeiten der Crew sowie der beabsichtigte nächste Hafen. Die Einreisehinweise der vier Länder enthalten unterschiedliche Voraussetzungen; eine allgemeine Erlaubnis zur Verbindung aller Küsten des Reviers lässt sich daraus nicht ableiten. [@src-aa-eg-2026; @src-aa-il-2026; @src-aa-lb-2026; @src-aa-sy-2026, jeweils Einreise und Zoll]
+Eine Hafenfolge ist für jedes Land einzeln zu prüfen. Dazu gehören die vorher besuchten Länder, die Herkunft des Schiffs, Staatsangehörigkeiten und gegebenenfalls Doppelstaatsangehörigkeiten der Crew sowie der beabsichtigte nächste Hafen. Die vier Länder haben unterschiedliche Einreisevoraussetzungen. Eine zulässige Einreise in ein Land berechtigt nicht automatisch zur Weiterfahrt in das nächste.
 
-Besonders kritisch sind Verbindungen zwischen Israel einerseits und dem Libanon oder Syrien andererseits. Ein Zwischenstopp auf Zypern beseitigt weder den tatsächlichen Voraufenthalt noch mögliche Beschränkungen für Schiff und Crew. Auch ein fehlender Passstempel beweist nicht, dass ein Aufenthalt rechtlich ohne Bedeutung wäre. Der aktuelle amtliche Abgleich der konkreten Weiterreiseregeln ist noch offen.
+Besonders kritisch sind Verbindungen zwischen Israel einerseits und dem Libanon oder Syrien andererseits. Ein Zwischenstopp auf Zypern beseitigt weder den tatsächlichen Voraufenthalt noch mögliche Beschränkungen für Schiff und Crew. Auch ein fehlender Passstempel beweist nicht, dass ein Aufenthalt rechtlich ohne Bedeutung wäre. Die Zulässigkeit der konkreten Hafenfolge ist vor der Reise für Schiff und Crew amtlich bestätigen zu lassen.
 
 Vor dem Auslaufen müssen Ausklarierung, nächster zugelassener Einreisehafen und die dort verlangten Vorabmeldungen zusammenpassen. Eine verspätete Ankunft kann andere Auswirkungen haben als eine geänderte Route; beides ist mit der jeweils zuständigen Stelle zu klären. Falls das nächste Ziel nicht mehr anlaufbar ist, muss ein rechtlich und nautisch erreichbarer Ausweichhafen bestehen.
 
