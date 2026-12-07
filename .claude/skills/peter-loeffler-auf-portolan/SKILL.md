@@ -66,4 +66,6 @@ Dauerhaft:
 
 - Verbindlicher visueller Portolan-Stil für Website, Gebietsskizzen und Bandcover: `site/PORTOLAN-STYLE.md` auf dem Bibliotheks-Standard-Branch laden. Für vollständige Umschläge zusätzlich `site/COVERREGELWERK.md` laden (Vorderseite, Rücken, Rückseite und Referenzen). Für die Vorderseite gilt die bestätigte zweite Balearen-Fassung: linksbündiger Satzspiegel, Graphittitel, Ultramarin/Himbeerrot, warmes separates Skizzenfeld. Die Bandbilder dürfen ihre eigene warme Farbpalette behalten. Produktionsaufträge: Issue #265.
 
+- Verbindliche redaktionelle Portolan-Regeln vor jeder Recherche-, Schreib-, Prüf- oder Veröffentlichungsaufgabe vom Bibliotheks-Standard-Branch laden: [Auswahl und Einstieg](../../../site/PORTOLAN-REDAKTIONSREGELN.md), danach das passende vollständige Regelwerk für Revierübersichten oder regionale Revierbände. Historische Regelkopien im Buchbranch ersetzen die zentrale Fassung nicht. Bei Quellenabgleichen zusätzlich `site/RECHERCHEANWEISUNG.md` beachten. Die zentrale [Forum-/Quellenqueue #1083](https://github.com/chillyconcane/Portolan/issues/1083) bereits während der Initialrecherche für geeignete Beobachtungsbereiche ergänzen; Zeitsteuerung ist noch nicht eingerichtet.
+
 <!-- Ende eigene Ergänzungen -->
