@@ -2524,3 +2524,26 @@ checks:
     sec-06-01-laenderbezogener-abgleich: sha256:0222a56d660a3703
   report: editorial/adria-eu-nachtrag-2026-12-07.md
   note: Gezielter EU-Nachtrag mit vorhandenen Originalbelegen; Abschnitt vollständig manuell gelesen. Sechs nationale Gruppen weiter teilweise offen.
+- id: pr-176
+  kind: analysis:fact_check
+  scope:
+  - sec-06-01-laenderbezogener-abgleich
+  date: '2026-12-07'
+  result: incomplete
+  commit: 97181aef36bfcbde2583f1ebab3cba85327fa4ae
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:4253ceb076179ce0
+  report: editorial/adria-nationaler-nachabgleich-2026-12-07.md
+  note: Erneuter gezielter nationaler Abgleich; Abschnitt vollständig manuell gelesen und angrenzenden VTS-Text abgeglichen. Sechs Gruppen weiter teilweise offen.
+  notes: 6
+- id: pr-177
+  kind: proofreading
+  scope:
+  - sec-06-01-laenderbezogener-abgleich
+  date: '2026-12-07'
+  result: passed
+  commit: 97181aef36bfcbde2583f1ebab3cba85327fa4ae
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:4253ceb076179ce0
+  report: editorial/adria-nationaler-nachabgleich-2026-12-07.md
+  note: Erneuter gezielter nationaler Abgleich; Abschnitt vollständig manuell gelesen und angrenzenden VTS-Text abgeglichen. Sechs Gruppen weiter teilweise offen.

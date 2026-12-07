@@ -947,9 +947,9 @@ references:
     - - 2026
       - 12
       - 7
-  note: Direkt gelesene Dienstbeschreibung der Seeverwaltung. Keine allgemeine Meldepflicht
-    jeder privaten Sportyacht aus der Portalbeschreibung abgeleitet. SHA-256 der übertragenen
-    Antwort 090d9104d6c01236d8e84c9a90327e2ea1535a515184f3253ac45d66c3cd6a35.
+  note: 'Dienstbeschreibung zuletzt geändert27.11.2026, vollständig erneut gelesen07.12.2026: NEO laufend,
+    Zugang registrierte Benutzer; neue Produktionsumgebung Q1/2027. Keine allgemeine Yacht-Meldepflicht
+    aus dem Portal abgeleitet.'
   gw:
     kind: web
 - id: src-eu-temp-admission-2015
@@ -1136,3 +1136,187 @@ references:
       - 7
   gw:
     kind: web
+- id: src-si-vts-manual-20251130
+  type: report
+  title: Koper VTS User’s Manual
+  author:
+  - literal: Slovenian Maritime Administration
+  URL: https://www.gov.si/assets/organi-v-sestavi/URSP/Dokumenti/VTS/Koper-VTS-Users-Manual.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: 'Änderungsliste S.3: Initial version30.11.2025; S.6 Teilnahmegrenzen und Ausnahmen, Kapitel6 Melde-/Arbeitskanäle.
+    Ergänzt bereits vorhandene Aussage in Abschnitt3.2.'
+  issued:
+    date-parts:
+    - - 2025
+      - 11
+      - 30
+- id: src-si-monitoring-npb3-20260101
+  type: legislation
+  title: Uredba o nadzoru pomorskega prometa, neuradno prečiščeno besedilo3
+  author:
+  - literal: Republika Slovenija, PISRS
+  URL: https://pisrs.si/api/datoteke/integracije/440145960
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Dokumentationsfassung mit Anwendung01.01.2026, Änderungen bis104/2025; Art.2 und4 sowie8a–8c gelesen.
+    Größen-/Fahrzeugausnahme kein pauschaler Freibrief für sämtliche Hafenformalitäten.
+  issued:
+    date-parts:
+    - - 2026
+      - 1
+      - 1
+  gw:
+    kind: norm
+    license: Nur bibliografischer Verweis auf amtliches Original; kein Gesetzesvolltext im Repository.
+    attribution: Republika Slovenija, PISRS, Uredba o nadzoru pomorskega prometa, neuradno prečiščeno
+      besedilo3
+    version_date: '2026-01-01'
+- id: src-me-customs-regulation-104-2025
+  type: legislation
+  title: Uredba o bližem načinu sprovođenja carinskih postupaka i carinskih formalnosti, Stand104/2025
+  author:
+  - literal: Crna Gora
+  URL: https://wapi.gov.me/download/ff59c00b-a78f-4435-9816-361dd89b51b3?version=1.0
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Amtlicher Download nennt26/2023,97/2023,104/2025. Art.491–498 gelesen; Registrierung/Ansässigkeit/Ermächtigung
+    und18Monate für private See-/Binnenfahrzeuge. Keine heutige vollständige Yachtbesuchsrechtskonsolidierung.
+  gw:
+    kind: norm
+    license: Nur bibliografischer Verweis auf amtliches Original; kein Gesetzesvolltext im Repository.
+    attribution: Crna Gora, Uredba o bližem načinu sprovođenja carinskih postupaka i carinskih formalnosti,
+      Stand104/2025
+- id: src-ba-transport-2024-neum
+  type: report
+  title: Saobraćaj2024 / Transport2024 – Tabelle26, Grenzpersonenverkehr2023
+  author:
+  - literal: Agencija za statistiku Bosne i Hercegovine
+  URL: https://bhas.gov.ba/data/Publikacije/Bilteni/2025/TRA_00_2024_TB_1_BS.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: 'Tabelle26, gedruckte S.49 / PDF-S.50: Pgp Neum za pomorski promet, Berichtsjahr2023. Belegt damalige
+    Personenbewegungen, nicht heutige Yachtabfertigung. Datenstand nicht mit Publikationsjahr verwechseln.'
+  issued:
+    date-parts:
+    - - 2025
+- id: src-hr-foreign-yachts-97-2013
+  type: legislation
+  title: Uredba o uvjetima za dolazak i boravak stranih jahti i brodica, NN97/2013
+  author:
+  - literal: Republika Hrvatska, Narodne novine
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2013_07_97_2189.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Art.3–9 gelesen, besonders Originalunterlagen und Nutzungsbevollmächtigung Art.6–7; zusammen mit
+    Änderung50/2017. Grenzkontrollsätze der alten Fassung nicht pauschal auf Schengen-Binnenfahrten übertragen.
+  issued:
+    date-parts:
+    - - 2013
+      - 7
+      - 26
+  gw:
+    kind: norm
+    license: Nur bibliografischer Verweis auf amtliches Original; kein Gesetzesvolltext im Repository.
+    attribution: Republika Hrvatska, Narodne novine, Uredba o uvjetima za dolazak i boravak stranih jahti
+      i brodica, NN97/2013
+    version_date: '2013-07-26'
+- id: src-hr-foreign-yachts-50-2017
+  type: legislation
+  title: Uredba o izmjenama Uredbe o uvjetima za dolazak i boravak stranih jahti, NN50/2017
+  author:
+  - literal: Republika Hrvatska, Narodne novine
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2017_05_50_1139.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Vollständig gelesen; private unentgeltliche Nutzung, Gebührenverweis und Streichung der pauschalen
+    Arbeitnehmergruppe beim Eigentum juristischer Personen.
+  issued:
+    date-parts:
+    - - 2017
+      - 5
+      - 26
+  gw:
+    kind: norm
+    license: Nur bibliografischer Verweis auf amtliches Original; kein Gesetzesvolltext im Repository.
+    attribution: Republika Hrvatska, Narodne novine, Uredba o izmjenama Uredbe o uvjetima za dolazak i
+      boravak stranih jahti, NN50/2017
+    version_date: '2017-05-26'
+- id: src-hr-border-amendment-1-2023
+  type: legislation
+  title: Uredba o izmjenama Uredbe o graničnim prijelazima, NN1/2023
+  author:
+  - literal: Republika Hrvatska, Narodne novine
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2023_01_1_3.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Art.4 nennt sechs ständige maritime Personengrenzübergänge; Art.5 streicht saisonale Grenzübergänge.
+    Keine vollständige Gesamtliste aller Seegrenzstellen oder Betriebszeiten daraus abgeleitet.
+  issued:
+    date-parts:
+    - - 2023
+      - 1
+      - 2
+  gw:
+    kind: norm
+    license: Nur bibliografischer Verweis auf amtliches Original; kein Gesetzesvolltext im Repository.
+    attribution: Republika Hrvatska, Narodne novine, Uredba o izmjenama Uredbe o graničnim prijelazima,
+      NN1/2023
+    version_date: '2023-01-02'
+- id: src-hr-border-amendment-118-2026
+  type: legislation
+  title: Uredba o izmjenama Uredbe o graničnim prijelazima, NN118/2026
+  author:
+  - literal: Republika Hrvatska, Narodne novine
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2026_10_118_1405.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: 'Vollständig gelesen: Änderungen landseitiger Grenzübergänge; keine neue maritime Saisonliste.'
+  issued:
+    date-parts:
+    - - 2026
+      - 10
+      - 16
+  gw:
+    kind: norm
+    license: Nur bibliografischer Verweis auf amtliches Original; kein Gesetzesvolltext im Repository.
+    attribution: Republika Hrvatska, Narodne novine, Uredba o izmjenama Uredbe o graničnim prijelazima,
+      NN118/2026
+    version_date: '2026-10-16'
+- id: src-hr-nautical-tourist-tax-faq
+  type: webpage
+  title: Tourist tax for boaters – Frequently Asked Questions
+  author:
+  - literal: Croatian National Tourist Board
+  URL: https://nautika.evisitor.hr/faq/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: 'Vollständige offizielle FAQ gelesen: Bootslänge7m, Abrechnung nach Länge oder Personen/Übernachtungen,
+    Befreiungen und getrennte Sicherheitsgebühr. Keine ungeprüfte feste Gebührentabelle im Manuskript.'
