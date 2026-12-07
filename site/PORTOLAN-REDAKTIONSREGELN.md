@@ -25,7 +25,7 @@ Historische Kopien in einzelnen Buchbranches ersetzen die aktuelle zentrale Fass
 
 ## E-Mail-Versand für Portolan
 
-- Für sämtliche ausgehenden E-Mails zu Portolan immer `portolan.loepew@gmail.com` als Absender verwenden, auch für Antworten und Weiterleitungen.
+- Für sämtliche ausgehenden E-Mails zu Portolan immer `portolan+loepew@gmail.com` als Absender verwenden, auch für Antworten und Weiterleitungen.
 - Vor dem Versand prüfen, dass genau diese Adresse als verbundenes Konto oder bestätigte Absenderadresse verfügbar ist, und sie ausdrücklich als Absender setzen. Fehlt sie, nicht mit einer anderen Adresse senden; die fehlende Verbindung melden.
 - Diese Absenderregel ersetzt keinen erforderlichen ausdrücklichen Versandauftrag.
 
