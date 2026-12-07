@@ -54,6 +54,10 @@ Sobald ein neuer Beleg, eine Korrektur oder eine erkannte Lücke mindestens zwei
 
 Bei EU-bezogenen Formalitäten die zentralen Quellen in `research/quellen/quellen.yml` und deren Serienzuordnung in `research/quellen/eu-serien.yml` laden. Bereits gesicherte Originale und Fundstellen serienübergreifend wiederverwenden; Rechtsstand sowie sachlichen und räumlichen Anwendungsbereich prüfen. EU-Mitgliedschaft, Schengen-Raum, Zollgebiet und Steuergebiet unterscheiden. Nationale und örtliche Verfahren benötigen weiterhin ihre eigenen Nachweise. Die bloße Zuordnung ist keine neue Prüfung oder Freigabe eines Bandes.
 
+## Aktuelle bandübergreifende Nachprüfungen
+
+Bei jeder Buchaufgabe die [Nachprüfübersicht](../research/nachpruefungen.md) und die Einträge für den jeweiligen Buchbranch im [Nachprüfregister](../research/nachpruefungen.yml) mitladen. Der Status je Band unterscheidet bestätigte Abgleiche, offene Prüfungen und noch ausstehende lokale Vormerkungen.
+
 ## Zentrale Queues
 
 | Aufgabe | Dauerhafter Einstieg |

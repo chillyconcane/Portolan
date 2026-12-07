@@ -1,0 +1,2454 @@
+format: 1
+stand: '2026-12-07'
+zweck: Zentrale redaktionelle Nachprüfaufträge mit Status je Band; keine automatische Textänderung, Übernahme
+  oder Veröffentlichung.
+regeln: site/PORTOLAN-REDAKTIONSREGELN.md#bandübergreifenden-nachprüfbedarf-auslösen
+lesbare_uebersicht: research/nachpruefungen.md
+statuslegende:
+  pruefung_offen: Betroffenheit/Abgleich am tatsächlichen Buchstand noch ausstehend.
+  teilweise_geprueft: Teilbelege geprüft, präzise Restfrage weiter offen.
+  geprueft_keine_aenderung_noetig: Tatsächlicher Abgleich mit Datum/Commit/Beleg abgeschlossen, keine
+    Änderung erforderlich.
+  aenderung_gespeichert: Änderungspaket vorhanden, noch nicht übernommen.
+  aenderung_uebernommen: Belegte Änderung im Buchbranch; verbleibende Fachlücken gesondert beachten.
+hinweise:
+- Die heutigen3EU-,2Funk- und1teilweisen Gibraltar-Abgleiche wurden anhand der tatsächlich übernommenen
+  Berichte/Befunddateien bestätigt.
+- Übrige Einträge sind Prüfkandidaten anhand der aktuellen Bibliothek und Serienzuordnung, keine neu festgestellten
+  Fehler.
+- Neue lokale Verweise auf die zentralen Kennungen sind noch nicht in Buchbranches gespeichert und je
+  Eintrag als offen ausgewiesen. Beim Wiedereinstieg abarbeiten; keine stillschweigende Erledigung.
+- Keine Hintergrundautomation eingerichtet. Keine neuen Behördennachrichten.
+auftraege:
+- id: np-20261207-eu-grundlagen
+  datum: '2026-12-07'
+  thema: Gemeinsame EU-Zoll- und Schengen-Grundlagen
+  ausloeser: Am heutigen Tag bei mehreren Grundlagenbänden festgestellte Lücken der gemeinsamen EU-Rechtsbelege;
+    Originale anschließend bandübergreifend wiederverwendet.
+  herkunftsbaende:
+  - buch/das-revier-im-ueberblick
+  - buch/revier-balearen-grundlagen
+  - buch/revier-costa-del-sol-grundlagen
+  quellen:
+  - src-eu-ucc-da-consolidated-20261101
+  - src-eu-schengen-consolidated-20251012
+  - src-eu-pleasure-craft-guidance-20260430
+  - src-eu-territorial-scope-20261207
+  fundstellen:
+  - UZK-DA Art.136/139/141/163/165 und212–218
+  - Schengener Grenzkodex Art.5 und AnhangVI3.2.4–3.2.6
+  geltungsbereich: Nur tatsächlich behandelte EU-/Schengen-Bezüge. EU-, Schengen-, Zoll- und Steuergebiet
+    unterscheiden; keine Anwendung der EU-Yachtregeln auf Drittstaaten selbst.
+  serienzuordnung: research/quellen/eu-serien.yml
+  abgrenzung: Erledigte gemeinsame Grundlagen erledigen keine offenen nationalen Hafen-/Grenz-/Gebührenverfahren.
+    Bei Regionalbänden kann ein Verweis auf den Grundlagenband genügen; keine Pflicht, allgemeine Formalitäten
+    überall zu wiederholen.
+  baende:
+  - buchbranch: buch/das-revier-im-ueberblick
+    titel: Das Revier im Überblick
+    serie: ser-revier-adria
+    betroffenheit: bestaetigt
+    pruefstatus: aenderung_uebernommen
+    restfrage: Gemeinsame EU-Grundlagen eingearbeitet und übernommen; nationale/lokale Restfragen bleiben
+      in der verlinkten Befundliste offen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Bericht und Befundliste existieren im übernommenen Buchstand; neue zentrale Kennung bei
+        nächster Buchbearbeitung ergänzen.
+    pruefdatum: '2026-12-07'
+    gepruefter_commit: dad2b3e63cea3cd791790f2b9e55681622722704
+    aenderungspaket: https://github.com/chillyconcane/Portolan/pull/1105
+    bericht: editorial/adria-eu-nachtrag-2026-12-07.md
+    befundliste: editorial/adria-restpunkte-2026-12-07.yml
+    abschnitt: sec-06-01-laenderbezogener-abgleich
+    fachstatus: im_ausgewiesenen_umfang_geprueft
+    geltungsbereich: EU-Revieranteile Italien, Slowenien und Kroatien sowie Ein-/Ausreisen über EU-/Schengen-Außengrenzen.
+      Nationale Regeln für Montenegro, Albanien und Bosnien und Herzegowina bleiben gesondert.
+  - buchbranch: buch/revier-aegypten-und-levante-aegyptens-nordkueste-sollum-bis-alexandria
+    titel: Ägyptens Nordküste – Sollum bis Alexandria
+    serie: ser-revier-aegypten-und-levante
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Für tatsächlich behandelte Ein-/Ausreisen zwischen dem Revier und EU-/Schengen-Gebieten;
+      kein Ersatz des Rechts Ägyptens, Israels, Libanons oder Syriens.
+  - buchbranch: buch/revier-aegypten-und-levante-grundlagen
+    titel: Ägypten und Levante – Reviergrundlagen
+    serie: ser-revier-aegypten-und-levante
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Für tatsächlich behandelte Ein-/Ausreisen zwischen dem Revier und EU-/Schengen-Gebieten;
+      kein Ersatz des Rechts Ägyptens, Israels, Libanons oder Syriens.
+  - buchbranch: buch/revier-aegypten-und-levante-israel-und-die-kueste-vor-gaza
+    titel: Israel und die Küste vor Gaza
+    serie: ser-revier-aegypten-und-levante
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Für tatsächlich behandelte Ein-/Ausreisen zwischen dem Revier und EU-/Schengen-Gebieten;
+      kein Ersatz des Rechts Ägyptens, Israels, Libanons oder Syriens.
+  - buchbranch: buch/revier-aegypten-und-levante-libanon
+    titel: Libanon
+    serie: ser-revier-aegypten-und-levante
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Für tatsächlich behandelte Ein-/Ausreisen zwischen dem Revier und EU-/Schengen-Gebieten;
+      kein Ersatz des Rechts Ägyptens, Israels, Libanons oder Syriens.
+  - buchbranch: buch/revier-aegypten-und-levante-nildelta-und-port-said
+    titel: Nildelta und Port Said
+    serie: ser-revier-aegypten-und-levante
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Für tatsächlich behandelte Ein-/Ausreisen zwischen dem Revier und EU-/Schengen-Gebieten;
+      kein Ersatz des Rechts Ägyptens, Israels, Libanons oder Syriens.
+  - buchbranch: buch/revier-aegypten-und-levante-syrien
+    titel: Syrien
+    serie: ser-revier-aegypten-und-levante
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Für tatsächlich behandelte Ein-/Ausreisen zwischen dem Revier und EU-/Schengen-Gebieten;
+      kein Ersatz des Rechts Ägyptens, Israels, Libanons oder Syriens.
+  - buchbranch: buch/revier-balearen-formentera
+    titel: Formentera
+    serie: ser-revier-balearen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-balearen-grundlagen
+    titel: Balearen – Reviergrundlagen
+    serie: ser-revier-balearen
+    betroffenheit: bestaetigt
+    pruefstatus: aenderung_uebernommen
+    restfrage: Gemeinsame EU-Grundlagen eingearbeitet und übernommen; nationale/lokale Restfragen bleiben
+      in der verlinkten Befundliste offen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Bericht und Befundliste existieren im übernommenen Buchstand; neue zentrale Kennung bei
+        nächster Buchbearbeitung ergänzen.
+    pruefdatum: '2026-12-07'
+    gepruefter_commit: f34e5aefaf0d823efa1511925386ba6b48b71d9e
+    aenderungspaket: https://github.com/chillyconcane/Portolan/pull/1087
+    bericht: editorial/balearen-fachabschluss-2026-12-07.md
+    befundliste: editorial/restpunkte-umgebung-2026-12-07.yml
+    abschnitt: sec-05-03-steuern-und-abgaben
+    fachstatus: im_ausgewiesenen_umfang_geprueft
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-balearen-ibiza
+    titel: Ibiza
+    serie: ser-revier-balearen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-balearen-mallorca-bucht-von-palma-und-westkueste
+    titel: Mallorca – Bucht von Palma und Westküste
+    serie: ser-revier-balearen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-balearen-mallorca-nordkueste
+    titel: Mallorca – Nordküste
+    serie: ser-revier-balearen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-balearen-mallorca-ost-und-suedkueste-und-cabrera
+    titel: Mallorca – Ost- und Südküste und Cabrera
+    serie: ser-revier-balearen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-balearen-menorca
+    titel: Menorca
+    serie: ser-revier-balearen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-costa-del-sol-cabo-de-gata-bis-cabo-de-palos
+    titel: Cabo de Gata bis Cabo de Palos
+    serie: ser-revier-costa-del-sol
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Spanische EU-Revieranteile und grenzüberschreitende Fahrten; Gibraltar und jeweilige
+      Sonder-/Übergangsregelungen gesondert prüfen.
+  - buchbranch: buch/revier-costa-del-sol-costa-del-sol
+    titel: Costa del Sol
+    serie: ser-revier-costa-del-sol
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Spanische EU-Revieranteile und grenzüberschreitende Fahrten; Gibraltar und jeweilige
+      Sonder-/Übergangsregelungen gesondert prüfen.
+  - buchbranch: buch/revier-costa-del-sol-costa-tropical-und-almeria
+    titel: Costa Tropical und Almería
+    serie: ser-revier-costa-del-sol
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Spanische EU-Revieranteile und grenzüberschreitende Fahrten; Gibraltar und jeweilige
+      Sonder-/Übergangsregelungen gesondert prüfen.
+  - buchbranch: buch/revier-costa-del-sol-grundlagen
+    titel: Costa del Sol – Reviergrundlagen
+    serie: ser-revier-costa-del-sol
+    betroffenheit: bestaetigt
+    pruefstatus: aenderung_uebernommen
+    restfrage: Gemeinsame EU-Grundlagen eingearbeitet und übernommen; nationale/lokale Restfragen bleiben
+      in der verlinkten Befundliste offen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Bericht und Befundliste existieren im übernommenen Buchstand; neue zentrale Kennung bei
+        nächster Buchbearbeitung ergänzen.
+    pruefdatum: '2026-12-07'
+    gepruefter_commit: cdf1a5dfff97b11295ad419ef9a488cbed9a651e
+    aenderungspaket: https://github.com/chillyconcane/Portolan/pull/1088
+    bericht: editorial/costa-quellenabgleich-2026-12-07.md
+    befundliste: editorial/restpunkte-umgebung-2026-12-07.yml
+    abschnitt: sec-05-01-spanien
+    fachstatus: im_ausgewiesenen_umfang_geprueft
+    geltungsbereich: Spanische EU-Revieranteile und grenzüberschreitende Fahrten; Gibraltar und jeweilige
+      Sonder-/Übergangsregelungen gesondert prüfen.
+  - buchbranch: buch/revier-costa-del-sol-strasse-von-gibraltar-nordseite
+    titel: Straße von Gibraltar – Nordseite
+    serie: ser-revier-costa-del-sol
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Spanische EU-Revieranteile und grenzüberschreitende Fahrten; Gibraltar und jeweilige
+      Sonder-/Übergangsregelungen gesondert prüfen.
+  - buchbranch: buch/revier-cote-d-azur-antibes-nizza-monaco-und-menton
+    titel: Antibes, Nizza, Monaco und Menton
+    serie: ser-revier-cote-d-azur
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Französische Revieranteile; Monaco mit seinem gesonderten territorialen Status und
+      den einschlägigen Sonderregeln prüfen.
+  - buchbranch: buch/revier-cote-d-azur-das-esterel-und-cannes
+    titel: Das Estérel und Cannes
+    serie: ser-revier-cote-d-azur
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Französische Revieranteile; Monaco mit seinem gesonderten territorialen Status und
+      den einschlägigen Sonderregeln prüfen.
+  - buchbranch: buch/revier-cote-d-azur-die-kueste-der-maures-und-der-golf-von-saint-tropez
+    titel: Die Küste der Maures und der Golf von Saint-Tropez
+    serie: ser-revier-cote-d-azur
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Französische Revieranteile; Monaco mit seinem gesonderten territorialen Status und
+      den einschlägigen Sonderregeln prüfen.
+  - buchbranch: buch/revier-cote-d-azur-grundlagen
+    titel: Côte d'Azur – Reviergrundlagen
+    serie: ser-revier-cote-d-azur
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Französische Revieranteile; Monaco mit seinem gesonderten territorialen Status und
+      den einschlägigen Sonderregeln prüfen.
+  - buchbranch: buch/revier-cote-d-azur-toulon-und-die-iles-dhyeres
+    titel: Toulon und die Îles d’Hyères
+    serie: ser-revier-cote-d-azur
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Französische Revieranteile; Monaco mit seinem gesonderten territorialen Status und
+      den einschlägigen Sonderregeln prüfen.
+  - buchbranch: buch/revier-ionisches-meer-golf-von-patras
+    titel: Golf von Patras
+    serie: ser-revier-ionisches-meer
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-ionisches-meer-grundlagen
+    titel: Ionisches Meer – Reviergrundlagen
+    serie: ser-revier-ionisches-meer
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-ionisches-meer-kanal-von-korinth-und-golf-von-korinth
+    titel: Kanal von Korinth und Golf von Korinth
+    serie: ser-revier-ionisches-meer
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-ionisches-meer-kefalonia-und-ithaka
+    titel: Kefalonia und Ithaka
+    serie: ser-revier-ionisches-meer
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-ionisches-meer-korfu-und-die-kueste-von-epirus
+    titel: Korfu und die Küste von Epirus
+    serie: ser-revier-ionisches-meer
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-ionisches-meer-lefkas-und-das-binnenmeer
+    titel: Lefkas und das Binnenmeer
+    serie: ser-revier-ionisches-meer
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-ionisches-meer-messenien-und-die-mani
+    titel: Messenien und die Mani
+    serie: ser-revier-ionisches-meer
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-ionisches-meer-paxos-preveza-und-der-amvrakische-golf
+    titel: Paxos, Preveza und der Amvrakische Golf
+    serie: ser-revier-ionisches-meer
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-ionisches-meer-zakynthos-und-die-westkueste-der-peloponnes
+    titel: Zakynthos und die Westküste der Peloponnes
+    serie: ser-revier-ionisches-meer
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-korsika-bonifacio-und-die-strasse-von-bonifacio
+    titel: Bonifacio und die Straße von Bonifacio
+    serie: ser-revier-korsika
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-korsika-cap-corse-und-bastia
+    titel: Cap Corse und Bastia
+    serie: ser-revier-korsika
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-korsika-die-nordwestkueste-und-die-balagne
+    titel: Die Nordwestküste und die Balagne
+    serie: ser-revier-korsika
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-korsika-die-ostkueste
+    titel: Die Ostküste
+    serie: ser-revier-korsika
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-korsika-die-suedwestkueste
+    titel: Die Südwestküste
+    serie: ser-revier-korsika
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-korsika-grundlagen
+    titel: Korsika – Reviergrundlagen
+    serie: ser-revier-korsika
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-ligurien-und-toskana-elba
+    titel: Elba
+    serie: ser-revier-ligurien-und-toskana
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-ligurien-und-toskana-genua-und-riviera-di-levante
+    titel: Genua und Riviera di Levante
+    serie: ser-revier-ligurien-und-toskana
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-ligurien-und-toskana-golf-von-la-spezia-und-versilia
+    titel: Golf von La Spezia und Versilia
+    serie: ser-revier-ligurien-und-toskana
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-ligurien-und-toskana-grundlagen
+    titel: Ligurien und Toskana – Reviergrundlagen
+    serie: ser-revier-ligurien-und-toskana
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-ligurien-und-toskana-maremma-und-monte-argentario
+    titel: Maremma und Monte Argentario
+    serie: ser-revier-ligurien-und-toskana
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-ligurien-und-toskana-riviera-di-ponente-ventimiglia-bis-savona
+    titel: Riviera di Ponente – Ventimiglia bis Savona
+    serie: ser-revier-ligurien-und-toskana
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-ligurien-und-toskana-toskanische-kueste-pisa-bis-piombino
+    titel: Toskanische Küste – Pisa bis Piombino
+    serie: ser-revier-ligurien-und-toskana
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-ligurien-und-toskana-toskanischer-archipel
+    titel: Toskanischer Archipel
+    serie: ser-revier-ligurien-und-toskana
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-lykien-und-zypern-grundlagen
+    titel: Lykien und Zypern – Reviergrundlagen
+    serie: ser-revier-lykien-und-zypern
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Bezug Zypern sowie Fahrten zu/von EU-Gebieten; türkische Revieranteile und Sondergebiete
+      Zyperns gesondert abgrenzen. EU-Mitgliedschaft begründet nicht automatisch Schengen-Geltung.
+  - buchbranch: buch/revier-marokko-und-algerien-grundlagen
+    titel: Marokko und Algerien – Reviergrundlagen
+    serie: ser-revier-marokko-und-algerien
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Für tatsächlich behandelte EU-An-/Abreisen sowie die Abgrenzung von Ceuta und Melilla.
+      Deren EU-Bezug nicht mit Zugehörigkeit zum EU-Zoll-/Umsatzsteuergebiet gleichsetzen; örtliches marokkanisches/algerisches
+      Recht gesondert.
+  - buchbranch: buch/revier-marokko-und-algerien-marokkanische-mittelmeerkueste
+    titel: Marokkanische Mittelmeerküste
+    serie: ser-revier-marokko-und-algerien
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Für tatsächlich behandelte EU-An-/Abreisen sowie die Abgrenzung von Ceuta und Melilla.
+      Deren EU-Bezug nicht mit Zugehörigkeit zum EU-Zoll-/Umsatzsteuergebiet gleichsetzen; örtliches marokkanisches/algerisches
+      Recht gesondert.
+  - buchbranch: buch/revier-marokko-und-algerien-ostalgerien
+    titel: Ostalgerien
+    serie: ser-revier-marokko-und-algerien
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Für tatsächlich behandelte EU-An-/Abreisen sowie die Abgrenzung von Ceuta und Melilla.
+      Deren EU-Bezug nicht mit Zugehörigkeit zum EU-Zoll-/Umsatzsteuergebiet gleichsetzen; örtliches marokkanisches/algerisches
+      Recht gesondert.
+  - buchbranch: buch/revier-marokko-und-algerien-strasse-von-gibraltar-suedseite
+    titel: Straße von Gibraltar, Südseite
+    serie: ser-revier-marokko-und-algerien
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Für tatsächlich behandelte EU-An-/Abreisen sowie die Abgrenzung von Ceuta und Melilla.
+      Deren EU-Bezug nicht mit Zugehörigkeit zum EU-Zoll-/Umsatzsteuergebiet gleichsetzen; örtliches marokkanisches/algerisches
+      Recht gesondert.
+  - buchbranch: buch/revier-marokko-und-algerien-von-tenes-bis-algier
+    titel: Von Ténès bis Algier
+    serie: ser-revier-marokko-und-algerien
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Für tatsächlich behandelte EU-An-/Abreisen sowie die Abgrenzung von Ceuta und Melilla.
+      Deren EU-Bezug nicht mit Zugehörigkeit zum EU-Zoll-/Umsatzsteuergebiet gleichsetzen; örtliches marokkanisches/algerisches
+      Recht gesondert.
+  - buchbranch: buch/revier-marokko-und-algerien-westalgerien
+    titel: Westalgerien
+    serie: ser-revier-marokko-und-algerien
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Für tatsächlich behandelte EU-An-/Abreisen sowie die Abgrenzung von Ceuta und Melilla.
+      Deren EU-Bezug nicht mit Zugehörigkeit zum EU-Zoll-/Umsatzsteuergebiet gleichsetzen; örtliches marokkanisches/algerisches
+      Recht gesondert.
+  - buchbranch: buch/revier-nordaegaeis-chalkidiki
+    titel: Chalkidiki
+    serie: ser-revier-nordaegaeis
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-nordaegaeis-chios-oinousses-und-psara
+    titel: Chios, Oinousses und Psara
+    serie: ser-revier-nordaegaeis
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-nordaegaeis-grundlagen
+    titel: Nordägäis – Reviergrundlagen
+    serie: ser-revier-nordaegaeis
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-nordaegaeis-lesbos
+    titel: Lesbos
+    serie: ser-revier-nordaegaeis
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-nordaegaeis-noerdliche-sporaden
+    titel: Nördliche Sporaden
+    serie: ser-revier-nordaegaeis
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-nordaegaeis-ostkueste-euboeas-und-skyros
+    titel: Ostküste Euböas und Skyros
+    serie: ser-revier-nordaegaeis
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-nordaegaeis-pagasitischer-golf
+    titel: Pagasitischer Golf
+    serie: ser-revier-nordaegaeis
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-nordaegaeis-samos-ikaria-und-fourni
+    titel: Samos, Ikaria und Fourni
+    serie: ser-revier-nordaegaeis
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-nordaegaeis-samothraki-limnos-und-agios-efstratios
+    titel: Samothraki, Limnos und Agios Efstratios
+    serie: ser-revier-nordaegaeis
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-nordaegaeis-thermaischer-golf-und-thessaloniki
+    titel: Thermaischer Golf und Thessaloniki
+    serie: ser-revier-nordaegaeis
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-nordaegaeis-thrakische-kueste-und-thasos
+    titel: Thrakische Küste und Thasos
+    serie: ser-revier-nordaegaeis
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-provence-und-golfe-du-lion-camargue-golfe-de-fos-und-cote-bleue
+    titel: Camargue, Golfe de Fos und Côte Bleue
+    serie: ser-revier-provence-und-golfe-du-lion
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-provence-und-golfe-du-lion-cote-vermeille-und-roussillon
+    titel: Côte Vermeille und Roussillon
+    serie: ser-revier-provence-und-golfe-du-lion
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-provence-und-golfe-du-lion-die-kueste-des-languedoc
+    titel: Die Küste des Languedoc
+    serie: ser-revier-provence-und-golfe-du-lion
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-provence-und-golfe-du-lion-grundlagen
+    titel: Provence und Golfe du Lion – Reviergrundlagen
+    serie: ser-revier-provence-und-golfe-du-lion
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-provence-und-golfe-du-lion-marseille-und-die-calanques
+    titel: Marseille und die Calanques
+    serie: ser-revier-provence-und-golfe-du-lion
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-provence-und-golfe-du-lion-von-la-ciotat-bis-cap-sicie
+    titel: Von La Ciotat bis Cap Sicié
+    serie: ser-revier-provence-und-golfe-du-lion
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-rund-um-athen-argolischer-golf
+    titel: Argolischer Golf
+    serie: ser-revier-rund-um-athen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-rund-um-athen-attika-und-der-petalische-golf
+    titel: Attika und der Petalische Golf
+    serie: ser-revier-rund-um-athen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-rund-um-athen-grundlagen
+    titel: Rund um Athen – Reviergrundlagen
+    serie: ser-revier-rund-um-athen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-rund-um-athen-lakonien-kythira-und-monemvasia
+    titel: Lakonien, Kythira und Monemvasia
+    serie: ser-revier-rund-um-athen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-rund-um-athen-noerdlicher-euboeischer-golf-und-malischer-golf
+    titel: Nördlicher Euböischer Golf und Malischer Golf
+    serie: ser-revier-rund-um-athen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-rund-um-athen-saronischer-golf
+    titel: Saronischer Golf
+    serie: ser-revier-rund-um-athen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-rund-um-athen-suedlicher-euboeischer-golf-und-euripos
+    titel: Südlicher Euböischer Golf und Euripos
+    serie: ser-revier-rund-um-athen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-sardinien-asinara-und-nordkueste
+    titel: Asinara und Nordküste
+    serie: ser-revier-sardinien
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-sardinien-costa-smeralda-und-gallura
+    titel: Costa Smeralda und Gallura
+    serie: ser-revier-sardinien
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-sardinien-golf-von-cagliari-und-suedkueste
+    titel: Golf von Cagliari und Südküste
+    serie: ser-revier-sardinien
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-sardinien-grundlagen
+    titel: Sardinien – Reviergrundlagen
+    serie: ser-revier-sardinien
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-sardinien-ostkueste-golf-von-orosei-bis-capo-carbonara
+    titel: Ostküste – Golf von Orosei bis Capo Carbonara
+    serie: ser-revier-sardinien
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-sardinien-sant-antioco-und-san-pietro
+    titel: Sant'Antioco und San Pietro
+    serie: ser-revier-sardinien
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-sardinien-strasse-von-bonifacio-und-la-maddalena
+    titel: Straße von Bonifacio und La Maddalena
+    serie: ser-revier-sardinien
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-sardinien-westkueste-oristano-bis-capo-caccia
+    titel: Westküste – Oristano bis Capo Caccia
+    serie: ser-revier-sardinien
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-sizilien-und-malta-grundlagen
+    titel: Sizilien und Malta – Reviergrundlagen
+    serie: ser-revier-sizilien-und-malta
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-sizilien-und-malta-liparische-inseln
+    titel: Liparische Inseln
+    serie: ser-revier-sizilien-und-malta
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-sizilien-und-malta-malta
+    titel: Malta
+    serie: ser-revier-sizilien-und-malta
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-sizilien-und-malta-nordkueste-cefalu-bis-palermo
+    titel: Nordküste – Cefalù bis Palermo
+    serie: ser-revier-sizilien-und-malta
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-sizilien-und-malta-ostkueste-siracusa-bis-taormina
+    titel: Ostküste – Siracusa bis Taormina
+    serie: ser-revier-sizilien-und-malta
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-sizilien-und-malta-pantelleria-und-die-pelagischen-inseln
+    titel: Pantelleria und die Pelagischen Inseln
+    serie: ser-revier-sizilien-und-malta
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-sizilien-und-malta-strasse-von-messina-und-nordostkueste
+    titel: Straße von Messina und Nordostküste
+    serie: ser-revier-sizilien-und-malta
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-sizilien-und-malta-suedkueste-mazara-del-vallo-bis-capo-passero
+    titel: Südküste – Mazara del Vallo bis Capo Passero
+    serie: ser-revier-sizilien-und-malta
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-sizilien-und-malta-trapani-und-die-aegadischen-inseln
+    titel: Trapani und die Ägadischen Inseln
+    serie: ser-revier-sizilien-und-malta
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-spaniens-ostkueste-cabo-de-palos-bis-alicante
+    titel: Cabo de Palos bis Alicante
+    serie: ser-revier-spaniens-ostkueste
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-spaniens-ostkueste-costa-blanca
+    titel: Costa Blanca
+    serie: ser-revier-spaniens-ostkueste
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-spaniens-ostkueste-costa-brava
+    titel: Costa Brava
+    serie: ser-revier-spaniens-ostkueste
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-spaniens-ostkueste-costa-daurada-und-barcelona
+    titel: Costa Daurada und Barcelona
+    serie: ser-revier-spaniens-ostkueste
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-spaniens-ostkueste-costa-del-azahar-und-ebrodelta
+    titel: Costa del Azahar und Ebrodelta
+    serie: ser-revier-spaniens-ostkueste
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-spaniens-ostkueste-golf-von-valencia
+    titel: Golf von Valencia
+    serie: ser-revier-spaniens-ostkueste
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-spaniens-ostkueste-grundlagen
+    titel: Spaniens Ostküste – Reviergrundlagen
+    serie: ser-revier-spaniens-ostkueste
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-suedaegaeis-grundlagen
+    titel: Südägäis – Reviergrundlagen
+    serie: ser-revier-suedaegaeis
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-suedaegaeis-karpathos-kasos-und-kastellorizo
+    titel: Karpathos, Kasos und Kastellorizo
+    serie: ser-revier-suedaegaeis
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-suedaegaeis-kreta-nordkueste
+    titel: 'Kreta: Nordküste'
+    serie: ser-revier-suedaegaeis
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-suedaegaeis-kreta-west-und-suedkueste
+    titel: 'Kreta: West- und Südküste'
+    serie: ser-revier-suedaegaeis
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-suedaegaeis-mittlere-kykladen
+    titel: Mittlere Kykladen
+    serie: ser-revier-suedaegaeis
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-suedaegaeis-noerdliche-kykladen
+    titel: Nördliche Kykladen
+    serie: ser-revier-suedaegaeis
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-suedaegaeis-noerdlicher-dodekanes
+    titel: Nördlicher Dodekanes
+    serie: ser-revier-suedaegaeis
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-suedaegaeis-rhodos
+    titel: Rhodos
+    serie: ser-revier-suedaegaeis
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-suedaegaeis-suedkykladen
+    titel: Südkykladen
+    serie: ser-revier-suedaegaeis
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-suedaegaeis-suedlicher-dodekanes
+    titel: Südlicher Dodekanes
+    serie: ser-revier-suedaegaeis
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-suedaegaeis-westkykladen
+    titel: Westkykladen
+    serie: ser-revier-suedaegaeis
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-tuerkische-aegaeis-grundlagen
+    titel: Türkische Ägäis – Reviergrundlagen
+    serie: ser-revier-tuerkische-aegaeis
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Für tatsächlich behandelte Grenzübertritte zu griechischen/EU-Revieranteilen und
+      EU-An-/Abreisen; keine Anwendung der EU-Yacht-Zollregeln auf die Türkei selbst.
+  - buchbranch: buch/revier-tunesien-und-libyen-cap-bon-und-golf-von-hammamet
+    titel: Cap Bon und Golf von Hammamet
+    serie: ser-revier-tunesien-und-libyen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Für tatsächlich behandelte Ein-/Ausreisen etwa von/nach Italien oder Malta; keine
+      Anwendung der EU-Yacht-Zollregeln auf Tunesien oder Libyen selbst.
+  - buchbranch: buch/revier-tunesien-und-libyen-golf-von-gabes
+    titel: Golf von Gabès
+    serie: ser-revier-tunesien-und-libyen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Für tatsächlich behandelte Ein-/Ausreisen etwa von/nach Italien oder Malta; keine
+      Anwendung der EU-Yacht-Zollregeln auf Tunesien oder Libyen selbst.
+  - buchbranch: buch/revier-tunesien-und-libyen-grosse-syrte
+    titel: Große Syrte
+    serie: ser-revier-tunesien-und-libyen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Für tatsächlich behandelte Ein-/Ausreisen etwa von/nach Italien oder Malta; keine
+      Anwendung der EU-Yacht-Zollregeln auf Tunesien oder Libyen selbst.
+  - buchbranch: buch/revier-tunesien-und-libyen-grundlagen
+    titel: Tunesien und Libyen – Reviergrundlagen
+    serie: ser-revier-tunesien-und-libyen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Für tatsächlich behandelte Ein-/Ausreisen etwa von/nach Italien oder Malta; keine
+      Anwendung der EU-Yacht-Zollregeln auf Tunesien oder Libyen selbst.
+  - buchbranch: buch/revier-tunesien-und-libyen-kyrenaika
+    titel: Kyrenaika
+    serie: ser-revier-tunesien-und-libyen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Für tatsächlich behandelte Ein-/Ausreisen etwa von/nach Italien oder Malta; keine
+      Anwendung der EU-Yacht-Zollregeln auf Tunesien oder Libyen selbst.
+  - buchbranch: buch/revier-tunesien-und-libyen-tripolitanien
+    titel: Tripolitanien
+    serie: ser-revier-tunesien-und-libyen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Für tatsächlich behandelte Ein-/Ausreisen etwa von/nach Italien oder Malta; keine
+      Anwendung der EU-Yacht-Zollregeln auf Tunesien oder Libyen selbst.
+  - buchbranch: buch/revier-tunesien-und-libyen-tunesische-nordkueste
+    titel: Tunesische Nordküste
+    serie: ser-revier-tunesien-und-libyen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: Für tatsächlich behandelte Ein-/Ausreisen etwa von/nach Italien oder Malta; keine
+      Anwendung der EU-Yacht-Zollregeln auf Tunesien oder Libyen selbst.
+  - buchbranch: buch/revier-tyrrhenisches-meer-amalfikueste-und-cilento
+    titel: Amalfiküste und Cilento
+    serie: ser-revier-tyrrhenisches-meer
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-tyrrhenisches-meer-circeo-gaeta-und-die-pontinischen-inseln
+    titel: Circeo, Gaeta und die Pontinischen Inseln
+    serie: ser-revier-tyrrhenisches-meer
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-tyrrhenisches-meer-golf-von-neapel
+    titel: Golf von Neapel
+    serie: ser-revier-tyrrhenisches-meer
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-tyrrhenisches-meer-golf-von-policastro-und-kalabrien
+    titel: Golf von Policastro und Kalabrien
+    serie: ser-revier-tyrrhenisches-meer
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-tyrrhenisches-meer-grundlagen
+    titel: Tyrrhenisches Meer – Reviergrundlagen
+    serie: ser-revier-tyrrhenisches-meer
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-tyrrhenisches-meer-kalabrische-seite-der-strasse-von-messina
+    titel: Kalabrische Seite der Straße von Messina
+    serie: ser-revier-tyrrhenisches-meer
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/revier-tyrrhenisches-meer-latium-civitavecchia-bis-anzio
+    titel: Latium – Civitavecchia bis Anzio
+    serie: ser-revier-tyrrhenisches-meer
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
+      Hafenverfahren getrennt prüfen.
+  - buchbranch: buch/test-adria-ost-reviergrundlagen
+    titel: Adria Ost – Das Revier im Überblick
+    serie: ser-revier-adria
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile Italien, Slowenien und Kroatien sowie Ein-/Ausreisen über EU-/Schengen-Außengrenzen.
+      Nationale Regeln für Montenegro, Albanien und Bosnien und Herzegowina bleiben gesondert.
+  - buchbranch: buch/test-adria-west-reviergrundlagen
+    titel: Adria West – Das Revier im Überblick
+    serie: ser-revier-adria
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile Italien, Slowenien und Kroatien sowie Ein-/Ausreisen über EU-/Schengen-Außengrenzen.
+      Nationale Regeln für Montenegro, Albanien und Bosnien und Herzegowina bleiben gesondert.
+  - buchbranch: buch/test-albanien
+    titel: Albanien
+    serie: ser-revier-adria
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile Italien, Slowenien und Kroatien sowie Ein-/Ausreisen über EU-/Schengen-Außengrenzen.
+      Nationale Regeln für Montenegro, Albanien und Bosnien und Herzegowina bleiben gesondert.
+  - buchbranch: buch/test-apulien
+    titel: Apulien
+    serie: ser-revier-adria
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile Italien, Slowenien und Kroatien sowie Ein-/Ausreisen über EU-/Schengen-Außengrenzen.
+      Nationale Regeln für Montenegro, Albanien und Bosnien und Herzegowina bleiben gesondert.
+  - buchbranch: buch/test-dubrovnik-und-montenegro
+    titel: Dubrovnik und Montenegro
+    serie: ser-revier-adria
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile Italien, Slowenien und Kroatien sowie Ein-/Ausreisen über EU-/Schengen-Außengrenzen.
+      Nationale Regeln für Montenegro, Albanien und Bosnien und Herzegowina bleiben gesondert.
+  - buchbranch: buch/test-golf-von-tarent
+    titel: Golf von Tarent
+    serie: ser-revier-adria
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile Italien, Slowenien und Kroatien sowie Ein-/Ausreisen über EU-/Schengen-Außengrenzen.
+      Nationale Regeln für Montenegro, Albanien und Bosnien und Herzegowina bleiben gesondert.
+  - buchbranch: buch/test-golf-von-triest-slowenien-und-westistrien
+    titel: Golf von Triest, Slowenien und Westistrien
+    serie: ser-revier-adria
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile Italien, Slowenien und Kroatien sowie Ein-/Ausreisen über EU-/Schengen-Außengrenzen.
+      Nationale Regeln für Montenegro, Albanien und Bosnien und Herzegowina bleiben gesondert.
+  - buchbranch: buch/test-golf-von-venedig
+    titel: Golf von Venedig
+    serie: ser-revier-adria
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile Italien, Slowenien und Kroatien sowie Ein-/Ausreisen über EU-/Schengen-Außengrenzen.
+      Nationale Regeln für Montenegro, Albanien und Bosnien und Herzegowina bleiben gesondert.
+  - buchbranch: buch/test-kvarner
+    titel: Kvarner
+    serie: ser-revier-adria
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile Italien, Slowenien und Kroatien sowie Ein-/Ausreisen über EU-/Schengen-Außengrenzen.
+      Nationale Regeln für Montenegro, Albanien und Bosnien und Herzegowina bleiben gesondert.
+  - buchbranch: buch/test-mitteldalmatien
+    titel: Mitteldalmatien
+    serie: ser-revier-adria
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile Italien, Slowenien und Kroatien sowie Ein-/Ausreisen über EU-/Schengen-Außengrenzen.
+      Nationale Regeln für Montenegro, Albanien und Bosnien und Herzegowina bleiben gesondert.
+  - buchbranch: buch/test-norddalmatien
+    titel: Norddalmatien
+    serie: ser-revier-adria
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile Italien, Slowenien und Kroatien sowie Ein-/Ausreisen über EU-/Schengen-Außengrenzen.
+      Nationale Regeln für Montenegro, Albanien und Bosnien und Herzegowina bleiben gesondert.
+  - buchbranch: buch/test-sueddalmatien
+    titel: Süddalmatien
+    serie: ser-revier-adria
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile Italien, Slowenien und Kroatien sowie Ein-/Ausreisen über EU-/Schengen-Außengrenzen.
+      Nationale Regeln für Montenegro, Albanien und Bosnien und Herzegowina bleiben gesondert.
+  - buchbranch: buch/test-vom-gargano-bis-zum-po-delta
+    titel: Vom Gargano bis zum Po-Delta
+    serie: ser-revier-adria
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
+      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+    geltungsbereich: EU-Revieranteile Italien, Slowenien und Kroatien sowie Ein-/Ausreisen über EU-/Schengen-Außengrenzen.
+      Nationale Regeln für Montenegro, Albanien und Bosnien und Herzegowina bleiben gesondert.
+- id: np-20261207-spanien-wetterfunk
+  datum: '2026-12-07'
+  thema: Spanischer Wetterfunk und NAVTEX
+  ausloeser: Amtliche veröffentlichte Funkpläne bei Balearen und Costa del Sol ausgewertet; frühere pauschale
+    Beleglücken dort eingegrenzt beziehungsweise erledigt.
+  herkunftsbaende:
+  - buch/revier-balearen-grundlagen
+  - buch/revier-costa-del-sol-grundlagen
+  quellen:
+  - src-sasemar-navtex-web-20261207
+  - src-sasemar-tiempo-web-20261207
+  fundstellen:
+  - 'Salvamento: Navtex y avisos a navegantes – Stations-/Sprach-/Frequenz-/Kennungs- und Zeittabelle'
+  - 'Salvamento: El tiempo – UKW-Küstenfunk-Tabelle'
+  geltungsbereich: Spanische Revieranteile der drei Serien; Stationen und Vorhersagegebiete nach Route
+    auswählen. Veröffentlichte undatierte Pläne mit Abrufdatum07.12.2026, kein Live-Betriebsnachweis.
+    Küstenfunk und CCS/VTS getrennt.
+  abgrenzung: Kein neuer vollständiger SAR-Netzabgleich; keine pauschale Übertragung von Tarifa-Kanälen
+    auf das gesamte spanische Revier.
+  baende:
+  - buchbranch: buch/revier-balearen-formentera
+    titel: Formentera
+    serie: ser-revier-balearen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Prüfen, ob Funkkennungen, Frequenzen, Kanäle, Sendezeiten oder entsprechende Grundlagenverweise
+      fehlen beziehungsweise veraltet sind; nur die für das Revier zuständigen Stationen übernehmen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-balearen-grundlagen
+    titel: Balearen – Reviergrundlagen
+    serie: ser-revier-balearen
+    betroffenheit: bestaetigt
+    pruefstatus: aenderung_uebernommen
+    restfrage: Veröffentlichte Wetterfunk-/NAVTEX-Pläne im dargestellten Buchumfang eingearbeitet und
+      übernommen; keine Behauptung vollständiger SAR-Prüfung.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Bericht und Befundliste existieren im übernommenen Buchstand; neue zentrale Kennung bei
+        nächster Buchbearbeitung ergänzen.
+    pruefdatum: '2026-12-07'
+    gepruefter_commit: f34e5aefaf0d823efa1511925386ba6b48b71d9e
+    aenderungspaket: https://github.com/chillyconcane/Portolan/pull/1087
+    bericht: editorial/balearen-fachabschluss-2026-12-07.md
+    befundliste: editorial/restpunkte-umgebung-2026-12-07.yml
+    abschnitt: sec-04-04-wetterberichte
+    fachstatus: im_ausgewiesenen_umfang_geprueft
+  - buchbranch: buch/revier-balearen-ibiza
+    titel: Ibiza
+    serie: ser-revier-balearen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Prüfen, ob Funkkennungen, Frequenzen, Kanäle, Sendezeiten oder entsprechende Grundlagenverweise
+      fehlen beziehungsweise veraltet sind; nur die für das Revier zuständigen Stationen übernehmen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-balearen-mallorca-bucht-von-palma-und-westkueste
+    titel: Mallorca – Bucht von Palma und Westküste
+    serie: ser-revier-balearen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Prüfen, ob Funkkennungen, Frequenzen, Kanäle, Sendezeiten oder entsprechende Grundlagenverweise
+      fehlen beziehungsweise veraltet sind; nur die für das Revier zuständigen Stationen übernehmen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-balearen-mallorca-nordkueste
+    titel: Mallorca – Nordküste
+    serie: ser-revier-balearen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Prüfen, ob Funkkennungen, Frequenzen, Kanäle, Sendezeiten oder entsprechende Grundlagenverweise
+      fehlen beziehungsweise veraltet sind; nur die für das Revier zuständigen Stationen übernehmen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-balearen-mallorca-ost-und-suedkueste-und-cabrera
+    titel: Mallorca – Ost- und Südküste und Cabrera
+    serie: ser-revier-balearen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Prüfen, ob Funkkennungen, Frequenzen, Kanäle, Sendezeiten oder entsprechende Grundlagenverweise
+      fehlen beziehungsweise veraltet sind; nur die für das Revier zuständigen Stationen übernehmen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-balearen-menorca
+    titel: Menorca
+    serie: ser-revier-balearen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Prüfen, ob Funkkennungen, Frequenzen, Kanäle, Sendezeiten oder entsprechende Grundlagenverweise
+      fehlen beziehungsweise veraltet sind; nur die für das Revier zuständigen Stationen übernehmen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-costa-del-sol-cabo-de-gata-bis-cabo-de-palos
+    titel: Cabo de Gata bis Cabo de Palos
+    serie: ser-revier-costa-del-sol
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Prüfen, ob Funkkennungen, Frequenzen, Kanäle, Sendezeiten oder entsprechende Grundlagenverweise
+      fehlen beziehungsweise veraltet sind; nur die für das Revier zuständigen Stationen übernehmen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-costa-del-sol-costa-del-sol
+    titel: Costa del Sol
+    serie: ser-revier-costa-del-sol
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Prüfen, ob Funkkennungen, Frequenzen, Kanäle, Sendezeiten oder entsprechende Grundlagenverweise
+      fehlen beziehungsweise veraltet sind; nur die für das Revier zuständigen Stationen übernehmen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-costa-del-sol-costa-tropical-und-almeria
+    titel: Costa Tropical und Almería
+    serie: ser-revier-costa-del-sol
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Prüfen, ob Funkkennungen, Frequenzen, Kanäle, Sendezeiten oder entsprechende Grundlagenverweise
+      fehlen beziehungsweise veraltet sind; nur die für das Revier zuständigen Stationen übernehmen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-costa-del-sol-grundlagen
+    titel: Costa del Sol – Reviergrundlagen
+    serie: ser-revier-costa-del-sol
+    betroffenheit: bestaetigt
+    pruefstatus: aenderung_uebernommen
+    restfrage: Veröffentlichte Wetterfunk-/NAVTEX-Pläne im dargestellten Buchumfang eingearbeitet und
+      übernommen; keine Behauptung vollständiger SAR-Prüfung.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Bericht und Befundliste existieren im übernommenen Buchstand; neue zentrale Kennung bei
+        nächster Buchbearbeitung ergänzen.
+    pruefdatum: '2026-12-07'
+    gepruefter_commit: cdf1a5dfff97b11295ad419ef9a488cbed9a651e
+    aenderungspaket: https://github.com/chillyconcane/Portolan/pull/1088
+    bericht: editorial/costa-quellenabgleich-2026-12-07.md
+    befundliste: editorial/restpunkte-umgebung-2026-12-07.yml
+    abschnitt: sec-04-05-seekarten-wetterberichte-und-seenotrettung
+    fachstatus: im_ausgewiesenen_umfang_geprueft
+  - buchbranch: buch/revier-costa-del-sol-strasse-von-gibraltar-nordseite
+    titel: Straße von Gibraltar – Nordseite
+    serie: ser-revier-costa-del-sol
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Prüfen, ob Funkkennungen, Frequenzen, Kanäle, Sendezeiten oder entsprechende Grundlagenverweise
+      fehlen beziehungsweise veraltet sind; nur die für das Revier zuständigen Stationen übernehmen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-spaniens-ostkueste-cabo-de-palos-bis-alicante
+    titel: Cabo de Palos bis Alicante
+    serie: ser-revier-spaniens-ostkueste
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Prüfen, ob Funkkennungen, Frequenzen, Kanäle, Sendezeiten oder entsprechende Grundlagenverweise
+      fehlen beziehungsweise veraltet sind; nur die für das Revier zuständigen Stationen übernehmen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-spaniens-ostkueste-costa-blanca
+    titel: Costa Blanca
+    serie: ser-revier-spaniens-ostkueste
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Prüfen, ob Funkkennungen, Frequenzen, Kanäle, Sendezeiten oder entsprechende Grundlagenverweise
+      fehlen beziehungsweise veraltet sind; nur die für das Revier zuständigen Stationen übernehmen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-spaniens-ostkueste-costa-brava
+    titel: Costa Brava
+    serie: ser-revier-spaniens-ostkueste
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Prüfen, ob Funkkennungen, Frequenzen, Kanäle, Sendezeiten oder entsprechende Grundlagenverweise
+      fehlen beziehungsweise veraltet sind; nur die für das Revier zuständigen Stationen übernehmen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-spaniens-ostkueste-costa-daurada-und-barcelona
+    titel: Costa Daurada und Barcelona
+    serie: ser-revier-spaniens-ostkueste
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Prüfen, ob Funkkennungen, Frequenzen, Kanäle, Sendezeiten oder entsprechende Grundlagenverweise
+      fehlen beziehungsweise veraltet sind; nur die für das Revier zuständigen Stationen übernehmen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-spaniens-ostkueste-costa-del-azahar-und-ebrodelta
+    titel: Costa del Azahar und Ebrodelta
+    serie: ser-revier-spaniens-ostkueste
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Prüfen, ob Funkkennungen, Frequenzen, Kanäle, Sendezeiten oder entsprechende Grundlagenverweise
+      fehlen beziehungsweise veraltet sind; nur die für das Revier zuständigen Stationen übernehmen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-spaniens-ostkueste-golf-von-valencia
+    titel: Golf von Valencia
+    serie: ser-revier-spaniens-ostkueste
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Prüfen, ob Funkkennungen, Frequenzen, Kanäle, Sendezeiten oder entsprechende Grundlagenverweise
+      fehlen beziehungsweise veraltet sind; nur die für das Revier zuständigen Stationen übernehmen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-spaniens-ostkueste-grundlagen
+    titel: Spaniens Ostküste – Reviergrundlagen
+    serie: ser-revier-spaniens-ostkueste
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Prüfen, ob Funkkennungen, Frequenzen, Kanäle, Sendezeiten oder entsprechende Grundlagenverweise
+      fehlen beziehungsweise veraltet sind; nur die für das Revier zuständigen Stationen übernehmen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+- id: np-20261207-gibraltar-phasen
+  datum: '2026-12-07'
+  thema: 'Gibraltar: Abkommens- und Zollphasen für Yachtfahrten'
+  ausloeser: 'Neue amtliche Belege im Costa-del-Sol-Abgleich: vorläufige Abkommensanwendung seit15.07.2026;
+    endgültige Zollphase und vollständiges Privatyachtverfahren nicht abschließend belegt.'
+  herkunftsbaende:
+  - buch/revier-costa-del-sol-grundlagen
+  quellen:
+  - src-gibraltar-provisional-20261001
+  - src-gibraltar-customs-start-20260904
+  - src-aeat-gibraltar-transition2026
+  fundstellen:
+  - 'Regierungsmitteilung01.10.2026: vorläufige Anwendung'
+  - 'Regierungsmitteilung04.09.2026: Beginn neues Zoll-/Steuerregime'
+  - 'AEAT Cuestiones generales, Seitenstand22.07.2026: Übergang/endgültige Phase und separate Yacht-FAQ'
+  geltungsbereich: Bände mit möglichen Aussagen zu Gibraltar, Spanien-Gibraltar-Grenzübertritten oder
+    Abfahrt/Weiterreise über Gibraltar. Zunächst Kandidaten der spanischen Serien sowie Marokko/Algerien;
+    keine abschließende Volltextsuche sämtlicher141Bände behauptet. Weitere Treffer später ergänzen.
+  abgrenzung: Vorläufige Anwendung nicht mit endgültiger Zollphase gleichsetzen; Handelswarenregeln und
+    Landgrenzverfahren nicht pauschal auf private Yachten übertragen.
+  baende:
+  - buchbranch: buch/revier-balearen-formentera
+    titel: Formentera
+    serie: ser-revier-balearen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Zuerst tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als
+      geprüft – nicht betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-balearen-grundlagen
+    titel: Balearen – Reviergrundlagen
+    serie: ser-revier-balearen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Zuerst tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als
+      geprüft – nicht betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-balearen-ibiza
+    titel: Ibiza
+    serie: ser-revier-balearen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Zuerst tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als
+      geprüft – nicht betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-balearen-mallorca-bucht-von-palma-und-westkueste
+    titel: Mallorca – Bucht von Palma und Westküste
+    serie: ser-revier-balearen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Zuerst tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als
+      geprüft – nicht betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-balearen-mallorca-nordkueste
+    titel: Mallorca – Nordküste
+    serie: ser-revier-balearen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Zuerst tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als
+      geprüft – nicht betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-balearen-mallorca-ost-und-suedkueste-und-cabrera
+    titel: Mallorca – Ost- und Südküste und Cabrera
+    serie: ser-revier-balearen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Zuerst tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als
+      geprüft – nicht betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-balearen-menorca
+    titel: Menorca
+    serie: ser-revier-balearen
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Zuerst tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als
+      geprüft – nicht betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-costa-del-sol-cabo-de-gata-bis-cabo-de-palos
+    titel: Cabo de Gata bis Cabo de Palos
+    serie: ser-revier-costa-del-sol
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Zuerst tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als
+      geprüft – nicht betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-costa-del-sol-costa-del-sol
+    titel: Costa del Sol
+    serie: ser-revier-costa-del-sol
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Zuerst tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als
+      geprüft – nicht betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-costa-del-sol-costa-tropical-und-almeria
+    titel: Costa Tropical und Almería
+    serie: ser-revier-costa-del-sol
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Zuerst tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als
+      geprüft – nicht betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-costa-del-sol-grundlagen
+    titel: Costa del Sol – Reviergrundlagen
+    serie: ser-revier-costa-del-sol
+    betroffenheit: bestaetigt
+    pruefstatus: teilweise_geprueft
+    restfrage: Entscheidung über endgültige Zollphase sowie vollständigen heutigen Privatyacht-Personen-/Zollablauf
+      einschließlich Weiterreise nach Spanien bestätigen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Bericht und Befundliste existieren im übernommenen Buchstand; neue zentrale Kennung bei
+        nächster Buchbearbeitung ergänzen.
+    pruefdatum: '2026-12-07'
+    gepruefter_commit: cdf1a5dfff97b11295ad419ef9a488cbed9a651e
+    aenderungspaket: https://github.com/chillyconcane/Portolan/pull/1088
+    bericht: editorial/costa-quellenabgleich-2026-12-07.md
+    befundliste: editorial/restpunkte-umgebung-2026-12-07.yml
+    abschnitt: sec-05-02-gibraltar
+    fachstatus: offen
+    aenderungsstatus: aenderung_uebernommen
+    befund_id: b-005
+  - buchbranch: buch/revier-costa-del-sol-strasse-von-gibraltar-nordseite
+    titel: Straße von Gibraltar – Nordseite
+    serie: ser-revier-costa-del-sol
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Zuerst tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als
+      geprüft – nicht betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-marokko-und-algerien-grundlagen
+    titel: Marokko und Algerien – Reviergrundlagen
+    serie: ser-revier-marokko-und-algerien
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Zuerst tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als
+      geprüft – nicht betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-marokko-und-algerien-marokkanische-mittelmeerkueste
+    titel: Marokkanische Mittelmeerküste
+    serie: ser-revier-marokko-und-algerien
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Zuerst tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als
+      geprüft – nicht betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-marokko-und-algerien-ostalgerien
+    titel: Ostalgerien
+    serie: ser-revier-marokko-und-algerien
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Zuerst tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als
+      geprüft – nicht betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-marokko-und-algerien-strasse-von-gibraltar-suedseite
+    titel: Straße von Gibraltar, Südseite
+    serie: ser-revier-marokko-und-algerien
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Zuerst tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als
+      geprüft – nicht betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-marokko-und-algerien-von-tenes-bis-algier
+    titel: Von Ténès bis Algier
+    serie: ser-revier-marokko-und-algerien
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Zuerst tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als
+      geprüft – nicht betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-marokko-und-algerien-westalgerien
+    titel: Westalgerien
+    serie: ser-revier-marokko-und-algerien
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Zuerst tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als
+      geprüft – nicht betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-spaniens-ostkueste-cabo-de-palos-bis-alicante
+    titel: Cabo de Palos bis Alicante
+    serie: ser-revier-spaniens-ostkueste
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Zuerst tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als
+      geprüft – nicht betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-spaniens-ostkueste-costa-blanca
+    titel: Costa Blanca
+    serie: ser-revier-spaniens-ostkueste
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Zuerst tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als
+      geprüft – nicht betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-spaniens-ostkueste-costa-brava
+    titel: Costa Brava
+    serie: ser-revier-spaniens-ostkueste
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Zuerst tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als
+      geprüft – nicht betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-spaniens-ostkueste-costa-daurada-und-barcelona
+    titel: Costa Daurada und Barcelona
+    serie: ser-revier-spaniens-ostkueste
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Zuerst tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als
+      geprüft – nicht betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-spaniens-ostkueste-costa-del-azahar-und-ebrodelta
+    titel: Costa del Azahar und Ebrodelta
+    serie: ser-revier-spaniens-ostkueste
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Zuerst tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als
+      geprüft – nicht betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-spaniens-ostkueste-golf-von-valencia
+    titel: Golf von Valencia
+    serie: ser-revier-spaniens-ostkueste
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Zuerst tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als
+      geprüft – nicht betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
+  - buchbranch: buch/revier-spaniens-ostkueste-grundlagen
+    titel: Spaniens Ostküste – Reviergrundlagen
+    serie: ser-revier-spaniens-ostkueste
+    betroffenheit: zu_pruefen
+    pruefstatus: pruefung_offen
+    restfrage: Zuerst tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als
+      geprüft – nicht betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen.
+    lokale_vormerkung:
+      status: offen
+      hinweis: Zentraler Prüfauftrag vorhanden; noch kein neuer Eintrag mit dieser zentralen Kennung in
+        der Buch-Befundliste gespeichert.
