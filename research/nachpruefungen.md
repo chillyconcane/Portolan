@@ -200,3 +200,5 @@ Gezielter Erstabgleich Spaniens Ostküste: [1247](https://github.com/chillyconca
 Norddalmatien, erster tatsächlicher Einstieg: [#1248](https://github.com/chillyconcane/Portolan/pull/1248). EU-bezogene Hafenangaben am Original bestätigt; örtliche Prüfung weiterhin offen. 40 Abschnitte Bestandsaufnahme, gezielte Korrekturen nur7.1, Ortsplan mit72Kandidaten; noch keine vollständige Ortsgliederung oder neue Koordinatenbestätigung.
 
 Fortschreibung 8. Dezember 2026: Norddalmatien [#1248](https://github.com/chillyconcane/Portolan/pull/1248), Ortsgliederung aller zehn Kapitel umgesetzt;135Orte/150genaue Zuordnungen.46Textpositionen (keine neue Bestätigung),89Positionslücken offen. Örtliche Grenz-/Abfertigungsprüfung bleibt offen.
+
+Übernahme am 8. Dezember 2026: Norddalmatien [#1248](https://github.com/chillyconcane/Portolan/pull/1248), Buchcommit `ceb84932e5b1d1ef4a602fe127e7b4d80b88c1bd`. Ortsgliederung übernommen;89Positionslücken und die örtliche Grenz-/Abfertigungsprüfung bleiben offen.

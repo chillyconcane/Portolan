@@ -2981,9 +2981,8 @@ auftraege:
     serie: ser-revier-adria
     betroffenheit: bestaetigt
     pruefstatus: teilweise_geprueft
-    restfrage: 'Ortsgliederung aller zehn Kapitel umgesetzt und in #1248 gespeichert;89Positionslücken sowie örtliche
-      Grenz-/Abfertigungsprüfung weiterhin offen. Hafenangaben jetzt über Orts-/Unterabschnittszuordnung auffindbar.
-      Keine vollständige EU-/Grenzprüfung.'
+    restfrage: 'Ortsgliederung aller zehn Kapitel mit #1248 in den Buchbranch übernommen;89Positionslücken sowie
+      örtliche Grenz-/Abfertigungsprüfung weiterhin offen. Keine vollständige EU-/Grenzprüfung oder Veröffentlichungsfreigabe.'
     lokale_vormerkung:
       status: uebernommen
       datum: '2026-12-07'
@@ -3013,6 +3012,11 @@ auftraege:
       textpositionen: 46
       positionsluecken: 89
       positionsbestaetigung: keine neue Bestätigung
+      uebernahme: uebernommen
+      merge_commit: ceb84932e5b1d1ef4a602fe127e7b4d80b88c1bd
+      uebernahmedatum: '2026-12-08'
+    aenderungsstatus: aenderung_uebernommen
+    merge_commit: ceb84932e5b1d1ef4a602fe127e7b4d80b88c1bd
   - buchbranch: buch/test-sueddalmatien
     titel: Süddalmatien
     serie: ser-revier-adria
