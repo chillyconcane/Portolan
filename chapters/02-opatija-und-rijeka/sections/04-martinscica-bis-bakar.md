@@ -2,22 +2,22 @@
 id: sec-02-04-martinscica-bis-bakar
 number: '2.4'
 title: Martinšćica bis Bakar
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 2.4 Martinšćica bis Bakar
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Werft Martinšćica, Industriehafen Bakar und Urinj; Boraexposition und Abgrenzung von Yachtliegeplätzen.
 
 ## Kurzbeschreibung
 
-Opatija-Riviera, Rijeka als Handelshafen, Marinas, Ölterminal Omišalj und Industriebereiche.
+Werft Martinšćica, Industriehafen Bakar und Urinj; Boraexposition und Abgrenzung von Yachtliegeplätzen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,6 +27,10 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-- **Martinšćica** (45°19'N, 14°29'E), 1,5 sm SO von Rijeka, ist eine Werft in einer natürlichen Bucht.
-- **Bakar** (45°18'N, 14°32'E): Der große, fast geschlossene Bakarski zaljev öffnet sich 6 sm OSO von Rijeka und dient als Massengut- und Ölhafen. Die Ufer steigen ringsum steil an; Untiefen vor den Einfahrtskaps sind mit befeuerten Tonnen bezeichnet. Die Bora fällt hier mit großer Gewalt ein und kann die Einfahrt unpassierbar machen; sie setzt plötzlich ein, hält oft zwei bis drei Tage an und hört ebenso plötzlich auf. Der Scirocco weht entlang der Buchtachse und erzeugt mitunter überflutenden Seegang. Im Nordwestteil der Bucht ankert man geschützt auf 24 bis 29 m, Schlick. [@src-nga-pub132-2020-stand2024, Abschn. 11.41, S. 190; @src-nga-pub132-2020-stand2024, Abschn. 11.40, S. 189–190]
+### Martinšćica
+
+Martinšćica (45°19'N, 14°29'E), 1,5 sm SO von Rijeka, ist eine Werft in einer natürlichen Bucht.
+### Bakar
+
+Bakar (45°18'N, 14°32'E): Der große, fast geschlossene Bakarski zaljev öffnet sich 6 sm OSO von Rijeka und dient als Massengut- und Ölhafen. Die Ufer steigen ringsum steil an; Untiefen vor den Einfahrtskaps sind mit befeuerten Tonnen bezeichnet. Die Bora fällt hier mit großer Gewalt ein und kann die Einfahrt unpassierbar machen; sie setzt plötzlich ein, hält oft zwei bis drei Tage an und hört ebenso plötzlich auf. Der Scirocco weht entlang der Buchtachse und erzeugt mitunter überflutenden Seegang. Im Nordwestteil sind Ankerlagen auf 24 bis 29 m, Schlick, beschrieben. Sie sind Teil eines Industriehafens, keine pauschal freigegebenen Yacht-Ausweichplätze.
 - Bei Rt Škrkovac, 4,2 sm SO von Rijeka, liegt der Ölterminal Urinj.

@@ -1,0 +1,585 @@
+sections:
+- number: '1.1'
+  section_id: sec-01-01-ueberblick
+  path: chapters/01-ostkueste-istriens-rabac-und-plomin/sections/01-ueberblick.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: cef8d45310e99a51b69e9e062a9718da0b2f61e9f40619f4128caf36c8997677
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.38'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '1.2'
+  section_id: sec-01-02-rt-marlera-bis-luka-krnica
+  path: chapters/01-ostkueste-istriens-rabac-und-plomin/sections/02-rt-marlera-bis-luka-krnica.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: a0b1fb1e86aac76f60329ed8c0cc57ab0031d09224454ab29221ce7fa83978b0
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.46'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '1.3'
+  section_id: sec-01-03-raski-zaljev
+  path: chapters/01-ostkueste-istriens-rabac-und-plomin/sections/03-raski-zaljev.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 11a82604c7bd660e8e95dbb4c320ab3b6240754280f47d0cc407238b6216ea9f
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.45'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '1.4'
+  section_id: sec-01-04-rt-crna-punta-bis-rabac
+  path: chapters/01-ostkueste-istriens-rabac-und-plomin/sections/04-rt-crna-punta-bis-rabac.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 8d21f1dae6cd69aac00b4b49672d2f82a9f8d0c68bd43c98086b3021e35a1633
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.38'
+  - '11.45'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '2.1'
+  section_id: sec-02-01-rijecki-zaljev-und-seine-zufahrten
+  path: chapters/02-opatija-und-rijeka/sections/01-rijecki-zaljev-und-seine-zufahrten.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 8f5a052e466cb7bc168c2634d48954ce7eabed73a53ee7eef783473d337bd3d0
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.15'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '2.2'
+  section_id: sec-02-02-vela-vrata
+  path: chapters/02-opatija-und-rijeka/sections/02-vela-vrata.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 88eb745ae081f3de48a34dfb967d655f0c48a2f63ad30586a2a8729e95cadb61
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.1'
+  - '11.39'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '2.3'
+  section_id: sec-02-03-rijeka
+  path: chapters/02-opatija-und-rijeka/sections/03-rijeka.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: b8f6d44a05b260c371f3c4c9a335d3ceac03a9425c1a2ba266c88ecc6f318bcb
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.40'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '2.4'
+  section_id: sec-02-04-martinscica-bis-bakar
+  path: chapters/02-opatija-und-rijeka/sections/04-martinscica-bis-bakar.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 59399a50835380c50689bbaeb167d1f8b87bba4982c46451e798f2dca34c6d6b
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.41'
+  - '11.42'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '2.5'
+  section_id: sec-02-05-riviera-von-opatija
+  path: chapters/02-opatija-und-rijeka/sections/05-riviera-von-opatija.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: ce638f2ea8586396ba53f50eafcb2fdb5374246a9defce46154cd945328b6e33
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.40'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '3.1'
+  section_id: sec-03-01-ueberblick
+  path: chapters/03-krk-der-norden/sections/01-ueberblick.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 6dc09e027c5916ecc96b61af633c139a075d9231f36f9f6c18c35f88401cc08b
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.30'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '3.2'
+  section_id: sec-03-02-omisaljski-zaljev
+  path: chapters/03-krk-der-norden/sections/02-omisaljski-zaljev.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: fe5b279cc1ef60296dce180ca02b41b596fed25ab541d4cced61500cdc53553d
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.43'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '3.3'
+  section_id: sec-03-03-rt-zaglav-und-uvala-sapan
+  path: chapters/03-krk-der-norden/sections/03-rt-zaglav-und-uvala-sapan.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 861026c7e064c57cbefca078d3ac76392ffb4e3a377b41d1cf4ff73815b5940b
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.44'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '3.4'
+  section_id: sec-03-04-tihi-kanal
+  path: chapters/03-krk-der-norden/sections/04-tihi-kanal.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 631d797b80ac2ab232817e6bbd53c46a1a684917ce117767691fe7e8eca89626
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.34'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '3.5'
+  section_id: sec-03-05-malinska-njivice-und-omisalj
+  path: chapters/03-krk-der-norden/sections/05-malinska-njivice-und-omisalj.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: de2e684a171289d64c026e42b0d76d6ce6eb6c8335f2092b6350655aa1c92501
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.30'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '4.1'
+  section_id: sec-04-01-krk-stadt-und-krcki-zaljev
+  path: chapters/04-krk-der-sueden/sections/01-krk-stadt-und-krcki-zaljev.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 02406d6e0076770a2c122e908c5823f84cbbb3b84cec46ce6e68b95007028a89
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.31'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '4.2'
+  section_id: sec-04-02-puntarska-draga
+  path: chapters/04-krk-der-sueden/sections/02-puntarska-draga.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: e4e7057b38d8acb19fc57c68cc1432f316369def4693e0d276610e27ee3b2601
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.31'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '4.3'
+  section_id: sec-04-03-baska
+  path: chapters/04-krk-der-sueden/sections/03-baska.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 6cce73c666d1963f951c8766075ec18db60565bd3c71c2cd51799b6b76440069
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.31'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '4.4'
+  section_id: sec-04-04-srednja-vrata-und-plavnik
+  path: chapters/04-krk-der-sueden/sections/04-srednja-vrata-und-plavnik.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 6fb5d8ae92d8e4285fe818f21503384f6feb889e8e6157e0411f8df7e33d30f8
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.30'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '4.5'
+  section_id: sec-04-05-senjska-vrata
+  path: chapters/04-krk-der-sueden/sections/05-senjska-vrata.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: fa4828739d62f83d7d3c914dc877241595f6797c978bdaf5fa9155b1fa686d0f
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.32'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '5.1'
+  section_id: sec-05-01-vinodolski-kanal
+  path: chapters/05-vinodolski-kanal/sections/01-vinodolski-kanal.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 4d043274f0d130123c15d3f620a4a86084dce0dfb526f8819f0766a9d71994cf
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.34'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '5.2'
+  section_id: sec-05-02-novi-vinodolski
+  path: chapters/05-vinodolski-kanal/sections/02-novi-vinodolski.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: e8dfaa47355c070e661629686b22b727dbfbca633f1edf03bdf527afc49649fa
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.33'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '5.3'
+  section_id: sec-05-03-tihi-kanal
+  path: chapters/05-vinodolski-kanal/sections/03-tihi-kanal.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 881d57831d3d498f215824de7962586d6809205aea94da4e48fdbefaee5f2fa3
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.34'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '6.1'
+  section_id: sec-06-01-ueberblick
+  path: chapters/06-cres/sections/01-ueberblick.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 9c913ab078cdf32df96e39fb4e74a71037cbe8af2e1875241c26c2445006cecb
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.29'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '6.2'
+  section_id: sec-06-02-cres-stadt
+  path: chapters/06-cres/sections/02-cres-stadt.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 6fc0e6eb3347c7ca422f09d40d0793db4e42a768f481df008ec508dc6e79d36e
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.30'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '6.3'
+  section_id: sec-06-03-westkueste-im-kvarner
+  path: chapters/06-cres/sections/03-westkueste-im-kvarner.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 115187e677cff969e41d64dea9c00af284325e756090e8a73d8daec709eb1904
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.37'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '6.4'
+  section_id: sec-06-04-ostkueste-im-kvarneric
+  path: chapters/06-cres/sections/04-ostkueste-im-kvarneric.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: f835abd9e0f40e6724f0d172e7df082cef489162de755602df2f02b085332556
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.27'
+  - '11.30'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '7.1'
+  section_id: sec-07-01-losinj
+  path: chapters/07-losinj-unije-und-susak/sections/01-losinj.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 098a2f359911f117c3c9ca141709ed8685e1ce2091f0c2231b6a7b14ded274a4
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.27'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '7.2'
+  section_id: sec-07-02-luka-mali-losinj
+  path: chapters/07-losinj-unije-und-susak/sections/02-luka-mali-losinj.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 077ca8d0cc15bf88052f9abc16c0f28a83f98e00a6e632fd1d3305c21f8c08f7
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.28'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '7.3'
+  section_id: sec-07-03-losinjski-kanal-und-osor
+  path: chapters/07-losinj-unije-und-susak/sections/03-losinjski-kanal-und-osor.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 5ef253a7d8f92a6f22fd9ad6801ef9f10a1d4480e7257c01f8e245d259cfb370
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.29'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '7.4'
+  section_id: sec-07-04-unije-und-srakane
+  path: chapters/07-losinj-unije-und-susak/sections/04-unije-und-srakane.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 9019c5c5c3a1aaa2dd8547c4fbc51f10a74190a201ca917210adc533627910ce
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.35'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '7.5'
+  section_id: sec-07-05-unijski-kanal
+  path: chapters/07-losinj-unije-und-susak/sections/05-unijski-kanal.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 71d45bc792cd9663dff2f48235c5474555ff6665ef4de89de97e49135f32bfb9
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.36'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '7.6'
+  section_id: sec-07-06-susak-und-galiola
+  path: chapters/07-losinj-unije-und-susak/sections/06-susak-und-galiola.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: d9d50f67c391a7a42e2867159aa4f99a857f6027169e7e61c24667341434a0d3
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.35'
+  - '11.36'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '8.1'
+  section_id: sec-08-01-ueberblick
+  path: chapters/08-rab/sections/01-ueberblick.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: d0614cb990c4e7b4d2d78563dab2c6046cd2c7ebe60a4cb79c41749d475ead06
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.26'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '8.2'
+  section_id: sec-08-02-rab-stadt
+  path: chapters/08-rab/sections/02-rab-stadt.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 1b69344777fb04bfdd826119d560da80929874a1fad4412a5153cfe311694b7b
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.26'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '8.3'
+  section_id: sec-08-03-dolin-und-barbatski-kanal
+  path: chapters/08-rab/sections/03-dolin-und-barbatski-kanal.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 7c5a1a96c44669a29330a91469e7584d7da6d39a52bd4ce499cb8abd8802a962
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.26'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '8.4'
+  section_id: sec-08-04-westspitze-und-supetarska-draga
+  path: chapters/08-rab/sections/04-westspitze-und-supetarska-draga.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 9a33ba53a7fc6d11cab1d96e9e4602f5a5f1f3301a94bb2849b383c20f3535e3
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.26'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '8.5'
+  section_id: sec-08-05-lopar-und-suedostspitze
+  path: chapters/08-rab/sections/05-lopar-und-suedostspitze.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 501ae254c9dbcfbb011c0b2edb06d06996199e05d4f3a848faabcab0af0f91a7
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.1'
+  - '11.26'
+  - '11.32'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '9.1'
+  section_id: sec-09-01-noerdlicher-velebitski-kanal
+  path: chapters/09-senj-und-der-noerdliche-velebitkanal/sections/01-noerdlicher-velebitski-kanal.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 6750cc33dc89d7bee90cdc1d28df93c003ee790761f7620255dc14ccf5db22a6
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.1'
+  - '11.15'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '9.2'
+  section_id: sec-09-02-jablanac
+  path: chapters/09-senj-und-der-noerdliche-velebitkanal/sections/02-jablanac.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 3f14f9617207f73c07a790b8477295788d7eefcc43d4604f05fec8556ecbf91c
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.32'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '9.3'
+  section_id: sec-09-03-goli-sveti-grgur-und-rapski-kanal
+  path: chapters/09-senj-und-der-noerdliche-velebitkanal/sections/03-goli-sveti-grgur-und-rapski-kanal.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 4fe6305d58473d32c47c9f8e3e75492976800ed32360373987c393113da7e4af
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.32'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '9.4'
+  section_id: sec-09-04-prvic-und-senjska-vrata
+  path: chapters/09-senj-und-der-noerdliche-velebitkanal/sections/04-prvic-und-senjska-vrata.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 6003a27536b56b0e9198500d4cda41a7dd8b0e44963463257667a1ff0230882f
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.32'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+- number: '9.5'
+  section_id: sec-09-05-senj
+  path: chapters/09-senj-und-der-noerdliche-velebitkanal/sections/05-senj.md
+  read_complete: true
+  structure_reviewed: true
+  language_reviewed: true
+  proofread: true
+  manuscript_sha256: 6d38027a82030e900bb950ae24cc6cfef3c3a5db07f6014b22de9f60784df54e
+  coastal_source: src-nga-pub132-2020-stand2024
+  source_sections:
+  - '11.33'
+  scope: Einschlägige Küstenbeschreibungen, Landmarken, Beschreibungswerte und Warnungen;
+    kein pauschaler heutiger Betriebs- oder Rechtsnachweis.
+additional_checks:
+- scope: 2.5/6.2/8.2/8.4
+  sources:
+  - ACI Opatija
+  - ACI Cres
+  - ACI Rab
+  - ACI Supetarska Draga
+  checked: '2026-12-07'
+  scope_detail: Betrieb, Plätze, Maximallängen, Ankunftshinweise und Funk; keine Tiefen
+    aus einer fremden Anlage übertragen.
+- scope: 7.2/7.3
+  sources:
+  - ŽLU Mali Lošinj, Mostovi i dizalice
+  - ŽLU Mali Lošinj, Luka Osor
+  checked: '2026-12-07'
+  scope_detail: Brückenzeiten Privlaka/Osor und Vorrang; Widerspruch Osor 3/3,5 m
+    erhalten.
+- scope: '4.2'
+  sources:
+  - Marina Punat Startseite
+  - Transit berths
+  - FAQ gezielt Ankunft/Funk
+  checked: '2026-12-07'
+  scope_detail: Marinalage, Kontakt, Funk, Transitplatzleistungen; keine bestätigte
+    aktuelle Zugangstiefe.
+- scope: '7.6'
+  source: Pub. 113 November 2025, Nr. 12116/E2744, PDF 217
+  checked: '2026-12-07'
+  scope_detail: Galiola Fl.W 5s, 12sm, Feuerhöhe21m, Bauwerk59ft≈18m, RaconK. Kein
+    heutiger Betriebsnachweis.

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "losinj-bridges",
+    "url": "https://www.luckauprava-losinj.hr/mostovi-i-dizalice/",
+    "final_url": "https://www.luckauprava-losinj.hr/mostovi-i-dizalice/",
+    "status": 200,
+    "characters": 3191,
+    "sha256": "59b8f3ffdc270fdfdb0195ae74b6975e88baf09660a17635025068dabd684e9e",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "losinj-osor",
+    "url": "https://www.luckauprava-losinj.hr/luka-osor/",
+    "final_url": "https://www.luckauprava-losinj.hr/luka-osor/",
+    "status": 200,
+    "characters": 2681,
+    "sha256": "3388536eda092dae51354babc17a79878045f7bf4781590bb9bbcba85885f34b",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "punat-faq",
+    "url": "https://www.marina-punat.hr/frequently-asked-questions/474",
+    "final_url": "https://www.marina-punat.hr/frequently-asked-questions/474",
+    "status": 200,
+    "characters": 31323,
+    "sha256": "0158d2f296675d0671b28d63636c36796332de764251af835a560c9eb7a237e7",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "punat-transit",
+    "url": "https://www.marina-punat.hr/berths-for-vessels/transit-berths/366",
+    "final_url": "https://www.marina-punat.hr/berths-for-vessels/transit-berths/366",
+    "status": 200,
+    "characters": 4705,
+    "sha256": "36fb326081ef6e9adc04b2d186a88e576bc0fa0761f97d09d21f0fcaffffcc58",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "punat-regulations",
+    "url": "https://www.marina-punat.hr/order-regulations-and-terms/495",
+    "final_url": "https://www.marina-punat.hr/order-regulations-and-terms/495",
+    "status": 200,
+    "characters": 2182,
+    "sha256": "6f8de0ca506ab157222aa8f4c87bbbcee2e208489fa3a03bca497aaa56be1f9c",
+    "date": "2026-12-07"
+  }
+]

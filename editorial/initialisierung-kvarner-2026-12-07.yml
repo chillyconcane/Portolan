@@ -1,0 +1,84 @@
+bericht: editorial/initialisierung-kvarner-2026-12-07.md
+befunde:
+- id: b-001
+  abschnitt: sec-05-03-tihi-kanal
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Aktuelle Verkehrs-/Durchfahrtsregeln: Heutige Yacht-Handhabung des Vela-Vrata-Verkehrssystems,
+    Rijeka VTS und der Genehmigung/Vorrangregeln im Tihi kanal sowie belastbarer aktueller
+    Höhenbezug der Krk-Brücke sind nicht vollständig direkt amtlich bestätigt. Angaben
+    aus April 2024 sind im Text eingegrenzt.'
+  richtung: Fehlende zuständige Bestätigung beziehungsweise Bild-/Satzarbeit durchführen
+    und Bericht nachführen; keine Freigabe erfinden.
+  status: offen
+- id: b-002
+  abschnitt: sec-07-03-losinjski-kanal-und-osor
+  art: fakt
+  schweregrad: blockierend
+  befund: 'Osor: verbindliche verfügbare Tiefe: Zwei direkt gelesene Seiten derselben
+    Hafenverwaltung nennen etwa 3 beziehungsweise 3,5 m. Aktueller verbindlicher Tiefen-
+    und Bezugsstand fehlt. Zeiten 09/17 Uhr und Vorrang für Fahrzeuge aus Süden sind
+    dagegen direkt bestätigt.'
+  richtung: Fehlende zuständige Bestätigung beziehungsweise Bild-/Satzarbeit durchführen
+    und Bericht nachführen; keine Freigabe erfinden.
+  status: offen
+- id: b-003
+  abschnitt: sec-03-05-malinska-njivice-und-omisalj
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Örtliche Betriebs-/Liegeplatzangaben: Nicht alle Kapazitäten, Maximallängen,
+    Tiefen, Funkkanäle und Gastplätze kleiner Häfen/Marinas sind aktuell beim Betreiber
+    bestätigt; betrifft unter anderem Rabac/Trget, Admiral, Malinska/Njivice/Omišalj,
+    Novi/Crikvenica/Selce und die Marinas in Mali Lošinj. Supetarska-Betreiberseite
+    nennt widersprüchlich 274/344 Plätze. Vier ACI-Anlagen und Punat im dokumentierten
+    Umfang abgeglichen.'
+  richtung: Fehlende zuständige Bestätigung beziehungsweise Bild-/Satzarbeit durchführen
+    und Bericht nachführen; keine Freigabe erfinden.
+  status: offen
+- id: b-004
+  abschnitt: sec-01-03-raski-zaljev
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Örtliche Anker-/Hafennutzungsregeln: Heutige Ankerverbote, Konzessionen,
+    Bojenfelder und Yacht-Nutzbarkeit beschriebener Reeden in Raša/Rabac, Rijeka/Bakar
+    sowie Inselbuchten und dem Unijski kanal sind nicht flächendeckend amtlich bestätigt.
+    Pauschale Ankerfreigaben und die Empfehlung Bakar als allgemeinen Yacht-Ausweichplatz
+    zu verwenden sind entfernt.'
+  richtung: Fehlende zuständige Bestätigung beziehungsweise Bild-/Satzarbeit durchführen
+    und Bericht nachführen; keine Freigabe erfinden.
+  status: offen
+- id: b-005
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Yachtformalitäten und Grenzabfertigung: Aktuelle Ankunfts-/Meldepflichten
+    der konkreten Yacht und zulässige Grenzabfertigungsstellen im Revier brauchen
+    verbindliche Primärbelege. Schengen, Crewstatus und Registrierung/Zollstatus des
+    Schiffs sind getrennt; frühere pauschale Einklarierungshafen-Zusagen nicht als
+    aktuell bestätigt übernommen.'
+  richtung: Fehlende zuständige Bestätigung beziehungsweise Bild-/Satzarbeit durchführen
+    und Bericht nachführen; keine Freigabe erfinden.
+  status: offen
+- id: b-006
+  abschnitt: book
+  art: buchweit
+  schweregrad: wesentlich
+  befund: 'Bildgestaltung und Bildfreigaben: Alle 16 vorhandenen Zeichnungen stehen
+    auf draft und zeigen noch den alten technischen Stil. Orts-/Abschnittszuordnung
+    und Einbindung sind korrigiert, aber Umstellung gemäß vorhandener Queue #265,
+    fachliche/visuelle Abnahme und ausdrückliche Bildfreigaben fehlen. Eine Layout-Kontaktbogensichtung
+    ersetzt diese Schritte nicht.'
+  richtung: Fehlende zuständige Bestätigung beziehungsweise Bild-/Satzarbeit durchführen
+    und Bericht nachführen; keine Freigabe erfinden.
+  status: offen
+- id: b-007
+  abschnitt: book
+  art: buchweit
+  schweregrad: wesentlich
+  befund: 'Endgültiger Satz und Drucklayout: Regulärer PDF-Satz mit den vorgesehenen
+    TeX-Gyre-Schriften ist in dieser Umgebung nicht verfügbar. DOCX und PDF-Lesefassung
+    mit Ersatzschrift dienen der Prüfung; endgültiger Satz und vollständige Druckkontrolle
+    stehen aus.'
+  richtung: Fehlende zuständige Bestätigung beziehungsweise Bild-/Satzarbeit durchführen
+    und Bericht nachführen; keine Freigabe erfinden.
+  status: offen

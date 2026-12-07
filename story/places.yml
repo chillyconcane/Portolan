@@ -1,5 +1,3 @@
-# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen;
-# Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm). Keine Positionen für Inseln, Kanäle, Buchten und Regionen.
 places:
 - id: pl-luka-budava
   name: Luka Budava
@@ -12,7 +10,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.46, S. 192, PDF-S. 189: 44°53''N, 14°00''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.46, S. 192, PDF-S.
+      189: 44°53''N, 14°00''E; Quellenabgleich 05.12.2026'
 - id: pl-rt-marlera
   name: Rt Marlera
   kind: Kap
@@ -25,7 +24,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.46, S. 192, PDF-S. 189: 44°48''N, 14°00''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.46, S. 192, PDF-S.
+      189: 44°48''N, 14°00''E; Quellenabgleich 05.12.2026'
 - id: pl-vrh-ucka
   name: Vrh Učka
   kind: Berg
@@ -37,7 +37,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.38, S. 188, PDF-S. 185: 45°17''N, 14°12''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.38, S. 188, PDF-S.
+      185: 45°17''N, 14°12''E; Quellenabgleich 05.12.2026'
 - id: pl-rt-sveti-andrija
   name: Rt Sveti Andrija
   kind: Kap
@@ -49,7 +50,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.38, S. 188, PDF-S. 185: 45°04''N, 14°10''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.38, S. 188, PDF-S.
+      185: 45°04''N, 14°10''E; Quellenabgleich 05.12.2026'
 - id: pl-kvarner
   name: Kvarner
   kind: Ort
@@ -67,7 +69,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.15, S. 183, PDF-S. 180: 44°50''N, 14°10''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.15, S. 183, PDF-S.
+      180: 44°50''N, 14°10''E; Quellenabgleich 05.12.2026'
 - id: pl-kvarneric
   name: Kvarnerić
   kind: Ort
@@ -84,11 +87,13 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.15, S. 183, PDF-S. 180: 44°49''N, 14°33''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.15, S. 183, PDF-S.
+      180: 44°49''N, 14°33''E; Quellenabgleich 05.12.2026'
 - id: pl-velebitski-kanal
   name: Velebitski kanal
   kind: Kanal
   sections:
+  - sec-01-01-ueberblick
   - sec-02-01-rijecki-zaljev-und-seine-zufahrten
   - sec-05-01-vinodolski-kanal
   - sec-08-02-rab-stadt
@@ -96,7 +101,15 @@ places:
   - sec-09-01-noerdlicher-velebitski-kanal
   - sec-09-02-jablanac
   - sec-09-04-prvic-und-senjska-vrata
-  - sec-09-05-senj
+  position:
+    lat: 45.0
+    lon: 14.83333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 2.1: Velebitski kanal (45°00''N, 14°50''E);
+      Übersichtspunkt, kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts
+      im Initialisierungsbericht.'
 - id: pl-rt-prestenice
   name: Rt Prestenice
   kind: Kap
@@ -108,7 +121,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.39, S. 189, PDF-S. 186: 45°07''N, 14°17''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.39, S. 189, PDF-S.
+      186: 45°07''N, 14°17''E; Quellenabgleich 05.12.2026'
 - id: pl-bascanska-draga
   name: Baščanska draga
   kind: Ort
@@ -120,7 +134,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.31, S. 187, PDF-S. 184: 44°58''N, 14°45''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.31, S. 187, PDF-S.
+      184: 44°58''N, 14°45''E; Quellenabgleich 05.12.2026'
 - id: pl-srednja-vrata
   name: Srednja vrata
   kind: Ort
@@ -133,7 +148,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.30, S. 186, PDF-S. 183: 45°00''N, 14°29''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.30, S. 186, PDF-S.
+      183: 45°00''N, 14°29''E; Quellenabgleich 05.12.2026'
 - id: pl-rt-silo
   name: Rt Šilo
   kind: Kap
@@ -145,7 +161,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.34, S. 187, PDF-S. 184: 45°09''N, 14°40''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.34, S. 187, PDF-S.
+      184: 45°09''N, 14°40''E; Quellenabgleich 05.12.2026'
 - id: pl-tihi-kanal
   name: Tihi kanal
   kind: Kanal
@@ -155,6 +172,15 @@ places:
   - sec-03-04-tihi-kanal
   - sec-05-01-vinodolski-kanal
   - sec-05-03-tihi-kanal
+  position:
+    lat: 45.21667
+    lon: 14.61667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 5.3: Tihi kanal (45°13''N, 14°37''E);
+      Übersichtspunkt, kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts
+      im Initialisierungsbericht.'
 - id: pl-novi-vinodolski
   name: Novi Vinodolski
   kind: Ort
@@ -168,7 +194,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.33, S. 187, PDF-S. 184: 45°08''N, 14°47''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.33, S. 187, PDF-S.
+      184: 45°08''N, 14°47''E; Quellenabgleich 05.12.2026'
 - id: pl-rt-pernat
   name: Rt Pernat
   kind: Kap
@@ -180,7 +207,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.37, S. 188, PDF-S. 185: 44°57''N, 14°19''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.37, S. 188, PDF-S.
+      185: 44°57''N, 14°19''E; Quellenabgleich 05.12.2026'
 - id: pl-otocic-trstenik
   name: Otočić Trstenik
   kind: Inselchen
@@ -192,11 +220,13 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.30, S. 186, PDF-S. 183: 44°40''N, 14°35''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.30, S. 186, PDF-S.
+      183: 44°40''N, 14°35''E; Quellenabgleich 05.12.2026'
 - id: pl-rab
   name: Rab
   kind: Ort
   sections:
+  - sec-01-01-ueberblick
   - sec-08-01-ueberblick
   - sec-08-02-rab-stadt
   - sec-08-03-dolin-und-barbatski-kanal
@@ -209,7 +239,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.26, S. 185, PDF-S. 182: 44°45''N, 14°46''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.26, S. 185, PDF-S.
+      182: 44°45''N, 14°46''E; Quellenabgleich 05.12.2026'
 - id: pl-otocic-zecevo
   name: Otočić Zečevo
   kind: Inselchen
@@ -221,4 +252,824 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.33, S. 187, PDF-S. 184: 45°00''N, 14°50''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.33, S. 187, PDF-S.
+      184: 45°00''N, 14°50''E; Quellenabgleich 05.12.2026'
+- id: pl-luka-vinjole
+  name: Luka Vinjole
+  kind: Bucht
+  sections:
+  - sec-01-02-rt-marlera-bis-luka-krnica
+  short: Im Revierband als Bucht behandelt.
+- id: pl-luka-krnica
+  name: Luka Krnica
+  kind: Bucht
+  sections:
+  - sec-01-02-rt-marlera-bis-luka-krnica
+  short: Im Revierband als Bucht behandelt.
+  position:
+    lat: 44.95
+    lon: 14.05
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 1.2: Luka Krnica (44°57''N, 14°03''E);
+      Übersichtspunkt, kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts
+      im Initialisierungsbericht.'
+- id: pl-raski-zaljev
+  name: Raški zaljev
+  kind: Bucht
+  sections:
+  - sec-01-02-rt-marlera-bis-luka-krnica
+  - sec-01-03-raski-zaljev
+  - sec-01-04-rt-crna-punta-bis-rabac
+  short: Im Revierband als Bucht behandelt.
+  aliases:
+  - Zaliv Raša
+  position:
+    lat: 44.98333
+    lon: 14.08333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 1.3: Raški zaljev (44°59''N, 14°05''E);
+      Übersichtspunkt, kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts
+      im Initialisierungsbericht.'
+- id: pl-trget
+  name: Trget
+  kind: Hafen
+  sections:
+  - sec-01-03-raski-zaljev
+  - sec-01-04-rt-crna-punta-bis-rabac
+  short: Im Revierband als Hafen behandelt.
+- id: pl-brsica
+  name: Bršica
+  kind: Hafen
+  sections:
+  - sec-01-03-raski-zaljev
+  short: Im Revierband als Hafen behandelt.
+- id: pl-rt-crna-punta
+  name: Rt Crna Punta
+  kind: Kap
+  sections:
+  - sec-01-03-raski-zaljev
+  - sec-01-04-rt-crna-punta-bis-rabac
+  short: Im Revierband als Kap behandelt.
+  position:
+    lat: 44.95
+    lon: 14.15
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 1.4: Rt Crna Punta (44°57''N, 14°09''E);
+      Übersichtspunkt, kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts
+      im Initialisierungsbericht.'
+- id: pl-uvala-voscice
+  name: Uvala Vošćice
+  kind: Bucht
+  sections:
+  - sec-01-04-rt-crna-punta-bis-rabac
+  short: Im Revierband als Bucht behandelt.
+- id: pl-uvala-koromacno
+  name: Uvala Koromačno
+  kind: Bucht
+  sections:
+  - sec-01-04-rt-crna-punta-bis-rabac
+  short: Im Revierband als Bucht behandelt.
+- id: pl-luka-rabac
+  name: Luka Rabac
+  kind: Hafen
+  sections:
+  - sec-01-04-rt-crna-punta-bis-rabac
+  short: Im Revierband als Hafen behandelt.
+  aliases:
+  - Rabac
+- id: pl-plomin-luka
+  name: Plomin Luka
+  kind: Hafen
+  sections:
+  - sec-01-04-rt-crna-punta-bis-rabac
+  short: Im Revierband als Hafen behandelt.
+- id: pl-uvala-tunarica
+  name: Uvala Tunarica
+  kind: Bucht
+  sections:
+  - sec-01-04-rt-crna-punta-bis-rabac
+  short: Im Revierband als Bucht behandelt.
+- id: pl-sebesnica
+  name: Sebešnica
+  kind: Bucht
+  sections:
+  - sec-01-04-rt-crna-punta-bis-rabac
+  short: Im Revierband als Bucht behandelt.
+- id: pl-teplica
+  name: Teplica
+  kind: Bucht
+  sections:
+  - sec-01-04-rt-crna-punta-bis-rabac
+  short: Im Revierband als Bucht behandelt.
+- id: pl-rijecki-zaljev
+  name: Riječki zaljev
+  kind: Seegebiet
+  sections:
+  - sec-01-01-ueberblick
+  - sec-02-01-rijecki-zaljev-und-seine-zufahrten
+  - sec-02-02-vela-vrata
+  - sec-02-03-rijeka
+  - sec-04-04-srednja-vrata-und-plavnik
+  - sec-05-03-tihi-kanal
+  - sec-09-01-noerdlicher-velebitski-kanal
+  short: Im Revierband als Seegebiet behandelt.
+  position:
+    lat: 45.25
+    lon: 14.41667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 2.1: Riječki zaljev (45°15''N, 14°25''E);
+      Übersichtspunkt, kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts
+      im Initialisierungsbericht.'
+- id: pl-vela-vrata
+  name: Vela Vrata
+  kind: Durchfahrt
+  sections:
+  - sec-02-01-rijecki-zaljev-und-seine-zufahrten
+  - sec-02-02-vela-vrata
+  short: Im Revierband als Durchfahrt behandelt.
+  aliases:
+  - Kanal Vela Vrata
+  position:
+    lat: 45.13333
+    lon: 14.25
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 2.2: Vela Vrata (45°08''N, 14°15''E);
+      Übersichtspunkt, kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts
+      im Initialisierungsbericht.'
+- id: pl-rt-brestova
+  name: Rt Brestova
+  kind: Kap
+  sections:
+  - sec-02-02-vela-vrata
+  short: Im Revierband als Kap behandelt.
+- id: pl-rijeka
+  name: Rijeka
+  kind: Hafenstadt
+  sections:
+  - sec-02-03-rijeka
+  - sec-02-04-martinscica-bis-bakar
+  - sec-02-05-riviera-von-opatija
+  - sec-03-02-omisaljski-zaljev
+  - sec-05-03-tihi-kanal
+  short: Im Revierband als Hafenstadt behandelt.
+  position:
+    lat: 45.33333
+    lon: 14.43333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 2.3: Rijeka (45°20''N, 14°26''E); Übersichtspunkt,
+      kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts im Initialisierungsbericht.'
+- id: pl-martinscica-festland-bei-rijeka
+  name: Martinšćica (Festland bei Rijeka)
+  kind: Werft
+  sections:
+  - sec-02-04-martinscica-bis-bakar
+  short: Im Revierband als Werft behandelt.
+  aliases:
+  - Martinšćica
+  position:
+    lat: 45.31667
+    lon: 14.48333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 2.4: Martinšćica (45°19''N, 14°29''E);
+      Übersichtspunkt, kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts
+      im Initialisierungsbericht.'
+- id: pl-bakar
+  name: Bakar
+  kind: Hafen
+  sections:
+  - sec-02-04-martinscica-bis-bakar
+  - sec-05-03-tihi-kanal
+  short: Im Revierband als Hafen behandelt.
+  position:
+    lat: 45.3
+    lon: 14.53333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 2.4: Bakar (45°18''N, 14°32''E); Übersichtspunkt,
+      kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts im Initialisierungsbericht.'
+- id: pl-urinj
+  name: Urinj
+  kind: Terminal
+  sections:
+  - sec-02-04-martinscica-bis-bakar
+  short: Im Revierband als Terminal behandelt.
+- id: pl-aci-marina-opatija
+  name: ACI Marina Opatija
+  kind: Marina
+  sections:
+  - sec-02-05-riviera-von-opatija
+  short: Im Revierband als Marina behandelt.
+- id: pl-icici
+  name: Ičići
+  kind: Hafenort
+  sections:
+  - sec-02-05-riviera-von-opatija
+  short: Im Revierband als Hafenort behandelt.
+- id: pl-marina-admiral
+  name: Marina Admiral
+  kind: Marina
+  sections:
+  - sec-02-05-riviera-von-opatija
+  short: Im Revierband als Marina behandelt.
+- id: pl-opatija
+  name: Opatija
+  kind: Hafenort
+  sections:
+  - sec-02-05-riviera-von-opatija
+  short: Im Revierband als Hafenort behandelt.
+- id: pl-krk-insel
+  name: Krk (Insel)
+  kind: Insel
+  sections:
+  - sec-03-01-ueberblick
+  short: Im Revierband als Insel behandelt.
+  aliases:
+  - Krk
+  position:
+    lat: 45.08333
+    lon: 14.58333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 3.1: Krk (45°05''N, 14°35''E); Übersichtspunkt,
+      kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts im Initialisierungsbericht.'
+- id: pl-omisaljski-zaljev
+  name: Omišaljski zaljev
+  kind: Bucht
+  sections:
+  - sec-03-02-omisaljski-zaljev
+  - sec-03-03-rt-zaglav-und-uvala-sapan
+  short: Im Revierband als Bucht behandelt.
+- id: pl-omisalj
+  name: Omišalj
+  kind: Hafenort
+  sections:
+  - sec-03-02-omisaljski-zaljev
+  - sec-03-05-malinska-njivice-und-omisalj
+  short: Im Revierband als Hafenort behandelt.
+  position:
+    lat: 45.21
+    lon: 14.55
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 3.5: Omišalj (45°12,6''N, 14°33,0''E);
+      Übersichtspunkt, kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts
+      im Initialisierungsbericht.'
+- id: pl-rt-zaglav
+  name: Rt Zaglav
+  kind: Kap
+  sections:
+  - sec-03-03-rt-zaglav-und-uvala-sapan
+  short: Im Revierband als Kap behandelt.
+- id: pl-uvala-sapan
+  name: Uvala Sapan
+  kind: Bucht
+  sections:
+  - sec-03-03-rt-zaglav-und-uvala-sapan
+  short: Im Revierband als Bucht behandelt.
+  aliases:
+  - Uvala Sepen
+- id: pl-malinska
+  name: Malinska
+  kind: Hafen
+  sections:
+  - sec-03-05-malinska-njivice-und-omisalj
+  short: Im Revierband als Hafen behandelt.
+- id: pl-njivice
+  name: Njivice
+  kind: Hafen
+  sections:
+  - sec-03-05-malinska-njivice-und-omisalj
+  short: Im Revierband als Hafen behandelt.
+  position:
+    lat: 45.165
+    lon: 14.54
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 3.5: Njivice (45°09,9''N, 14°32,4''E);
+      Übersichtspunkt, kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts
+      im Initialisierungsbericht.'
+- id: pl-krk-stadt
+  name: Krk (Stadt)
+  kind: Hafenstadt
+  sections:
+  - sec-04-01-krk-stadt-und-krcki-zaljev
+  short: Im Revierband als Hafenstadt behandelt.
+  aliases:
+  - Krk
+  position:
+    lat: 45.01667
+    lon: 14.56667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 4.1: Krk (45°01''N, 14°34''E); Übersichtspunkt,
+      kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts im Initialisierungsbericht.'
+- id: pl-puntarska-draga
+  name: Puntarska draga
+  kind: Bucht
+  sections:
+  - sec-04-02-puntarska-draga
+  short: Im Revierband als Bucht behandelt.
+- id: pl-marina-punat
+  name: Marina Punat
+  kind: Marina
+  sections:
+  - sec-04-02-puntarska-draga
+  short: Im Revierband als Marina behandelt.
+  position:
+    lat: 45.02166666666667
+    lon: 14.626666666666667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'Betreiber Marina Punat, Start-/Transitseite abgerufen 07.12.2026: 45°01,3
+      N, 14°37,6 E; Marina-Übersichtspunkt, keine Einfahrtsposition.'
+- id: pl-kosljun
+  name: Košljun
+  kind: Insel
+  sections:
+  - sec-04-02-puntarska-draga
+  short: Im Revierband als Insel behandelt.
+- id: pl-baska
+  name: Baška
+  kind: Hafenort
+  sections:
+  - sec-04-03-baska
+  short: Im Revierband als Hafenort behandelt.
+- id: pl-plavnik
+  name: Plavnik
+  kind: Insel
+  sections:
+  - sec-04-04-srednja-vrata-und-plavnik
+  short: Im Revierband als Insel behandelt.
+  position:
+    lat: 44.96667
+    lon: 14.53333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 4.4: Plavnik (44°58''N, 14°32''E); Übersichtspunkt,
+      kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts im Initialisierungsbericht.'
+- id: pl-kanal-krusija
+  name: Kanal Krušija
+  kind: Kanal
+  sections:
+  - sec-04-04-srednja-vrata-und-plavnik
+  short: Im Revierband als Kanal behandelt.
+- id: pl-senjska-vrata
+  name: Senjska vrata
+  kind: Durchfahrt
+  sections:
+  - sec-09-04-prvic-und-senjska-vrata
+  short: Im Revierband als Durchfahrt behandelt.
+- id: pl-vinodolski-kanal
+  name: Vinodolski kanal
+  kind: Kanal
+  sections:
+  - sec-02-01-rijecki-zaljev-und-seine-zufahrten
+  - sec-05-01-vinodolski-kanal
+  - sec-05-03-tihi-kanal
+  short: Im Revierband als Kanal behandelt.
+  position:
+    lat: 45.18333
+    lon: 14.66667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 5.1: Vinodolski kanal (45°11''N, 14°40''E);
+      Übersichtspunkt, kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts
+      im Initialisierungsbericht.'
+- id: pl-zaliv-soline
+  name: Zaliv Soline
+  kind: Bucht
+  sections:
+  - sec-05-01-vinodolski-kanal
+  short: Im Revierband als Bucht behandelt.
+- id: pl-sveti-marko
+  name: Sveti Marko
+  kind: Insel
+  sections:
+  - sec-05-03-tihi-kanal
+  short: Im Revierband als Insel behandelt.
+- id: pl-kraljevica
+  name: Kraljevica
+  kind: Hafenort
+  sections:
+  - sec-05-03-tihi-kanal
+  short: Im Revierband als Hafenort behandelt.
+- id: pl-crikvenica
+  name: Crikvenica
+  kind: Hafen
+  sections:
+  - sec-05-03-tihi-kanal
+  short: Im Revierband als Hafen behandelt.
+- id: pl-selce
+  name: Selce
+  kind: Hafen
+  sections:
+  - sec-05-03-tihi-kanal
+  short: Im Revierband als Hafen behandelt.
+- id: pl-marina-novi-vinodolski
+  name: Marina Novi Vinodolski
+  kind: Marina
+  sections:
+  - sec-05-03-tihi-kanal
+  short: Im Revierband als Marina behandelt.
+- id: pl-cres-insel
+  name: Cres (Insel)
+  kind: Insel
+  sections:
+  - sec-06-01-ueberblick
+  short: Im Revierband als Insel behandelt.
+  aliases:
+  - Cres
+  position:
+    lat: 44.86667
+    lon: 14.35
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 6.1: Cres (44°52''N, 14°21''E); Übersichtspunkt,
+      kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts im Initialisierungsbericht.'
+- id: pl-cres-stadt
+  name: Cres (Stadt)
+  kind: Hafenstadt
+  sections:
+  - sec-06-02-cres-stadt
+  short: Im Revierband als Hafenstadt behandelt.
+  aliases:
+  - Cres
+  position:
+    lat: 44.96667
+    lon: 14.4
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 6.2: Cres (44°58''N, 14°24''E); Übersichtspunkt,
+      kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts im Initialisierungsbericht.'
+- id: pl-aci-marina-cres
+  name: ACI Marina Cres
+  kind: Marina
+  sections:
+  - sec-06-02-cres-stadt
+  short: Im Revierband als Marina behandelt.
+- id: pl-hrid-zaglav
+  name: Hrid Zaglav
+  kind: Felsen
+  sections:
+  - sec-06-03-westkueste-im-kvarner
+  short: Im Revierband als Felsen behandelt.
+- id: pl-otocic-zeca
+  name: Otočić Zeča
+  kind: Insel
+  sections:
+  - sec-06-03-westkueste-im-kvarner
+  short: Im Revierband als Insel behandelt.
+  position:
+    lat: 44.76667
+    lon: 14.31667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 6.3: Otočić Zeča (44°46''N, 14°19''E);
+      Übersichtspunkt, kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts
+      im Initialisierungsbericht.'
+- id: pl-oruda
+  name: Oruda
+  kind: Inselgruppe
+  sections:
+  - sec-06-04-ostkueste-im-kvarneric
+  short: Im Revierband als Inselgruppe behandelt.
+  position:
+    lat: 44.55
+    lon: 14.58333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 6.4: Oruda (44°33''N, 14°35''E); Übersichtspunkt,
+      kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts im Initialisierungsbericht.'
+- id: pl-hrid-bik
+  name: Hrid Bik
+  kind: Felsen
+  sections:
+  - sec-06-04-ostkueste-im-kvarneric
+  short: Im Revierband als Felsen behandelt.
+- id: pl-valun
+  name: Valun
+  kind: Hafenort
+  sections:
+  - sec-06-03-westkueste-im-kvarner
+  short: Im Revierband als Hafenort behandelt.
+- id: pl-martinscica-cres
+  name: Martinšćica (Cres)
+  kind: Bucht und Hafen
+  sections:
+  - sec-06-03-westkueste-im-kvarner
+  short: Im Revierband als Bucht und Hafen behandelt.
+  aliases:
+  - Martinšćica
+- id: pl-losinj
+  name: Lošinj
+  kind: Insel
+  sections:
+  - sec-01-01-ueberblick
+  - sec-07-01-losinj
+  - sec-07-02-luka-mali-losinj
+  - sec-07-03-losinjski-kanal-und-osor
+  - sec-07-05-unijski-kanal
+  short: Im Revierband als Insel behandelt.
+  position:
+    lat: 44.66667
+    lon: 14.36667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 7.1: Lošinj (44°40''N, 14°22''E); Übersichtspunkt,
+      kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts im Initialisierungsbericht.'
+- id: pl-luka-mali-losinj
+  name: Luka Mali Lošinj
+  kind: Hafenbucht
+  sections:
+  - sec-07-02-luka-mali-losinj
+  short: Im Revierband als Hafenbucht behandelt.
+  aliases:
+  - Mali Lošinj
+- id: pl-mali-losinj-marina
+  name: Mali Lošinj Marina
+  kind: Marina
+  sections:
+  - sec-07-02-luka-mali-losinj
+  short: Im Revierband als Marina behandelt.
+- id: pl-marina-losinj
+  name: Marina Lošinj
+  kind: Marina
+  sections:
+  - sec-07-02-luka-mali-losinj
+  short: Im Revierband als Marina behandelt.
+- id: pl-yacht-club-marina
+  name: Yacht Club Marina
+  kind: Marina
+  sections:
+  - sec-07-02-luka-mali-losinj
+  short: Im Revierband als Marina behandelt.
+- id: pl-privlaka
+  name: Privlaka
+  kind: Brückendurchfahrt
+  sections:
+  - sec-07-02-luka-mali-losinj
+  short: Im Revierband als Brückendurchfahrt behandelt.
+- id: pl-losinjski-kanal
+  name: Lošinjski kanal
+  kind: Kanal
+  sections:
+  - sec-07-03-losinjski-kanal-und-osor
+  short: Im Revierband als Kanal behandelt.
+  position:
+    lat: 44.5
+    lon: 14.56667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 7.3: Lošinjski kanal (44°30''N, 14°34''E);
+      Übersichtspunkt, kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts
+      im Initialisierungsbericht.'
+- id: pl-osorski-tjesnac
+  name: Osorski tjesnac
+  kind: Durchfahrt
+  sections:
+  - sec-07-03-losinjski-kanal-und-osor
+  short: Im Revierband als Durchfahrt behandelt.
+- id: pl-osor
+  name: Osor
+  kind: Hafen und Brückendurchfahrt
+  sections:
+  - sec-07-03-losinjski-kanal-und-osor
+  short: Im Revierband als Hafen und Brückendurchfahrt behandelt.
+- id: pl-unije
+  name: Unije
+  kind: Insel und Hafenort
+  sections:
+  - sec-07-04-unije-und-srakane
+  - sec-07-05-unijski-kanal
+  - sec-07-06-susak-und-galiola
+  short: Im Revierband als Insel und Hafenort behandelt.
+  position:
+    lat: 44.63333
+    lon: 14.25
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 7.4: Unije (44°38''N, 14°15''E); Übersichtspunkt,
+      kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts im Initialisierungsbericht.'
+- id: pl-srakane
+  name: Srakane
+  kind: Inselgruppe
+  sections:
+  - sec-07-04-unije-und-srakane
+  - sec-07-05-unijski-kanal
+  short: Im Revierband als Inselgruppe behandelt.
+- id: pl-unijski-kanal
+  name: Unijski kanal
+  kind: Kanal
+  sections:
+  - sec-07-05-unijski-kanal
+  short: Im Revierband als Kanal behandelt.
+  position:
+    lat: 44.61667
+    lon: 14.33333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 7.5: Unijski kanal (44°37''N, 14°20''E);
+      Übersichtspunkt, kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts
+      im Initialisierungsbericht.'
+- id: pl-susak
+  name: Susak
+  kind: Insel und Hafenort
+  sections:
+  - sec-07-04-unije-und-srakane
+  - sec-07-06-susak-und-galiola
+  short: Im Revierband als Insel und Hafenort behandelt.
+  position:
+    lat: 44.51667
+    lon: 14.3
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 7.6: Susak (44°31''N, 14°18''E); Übersichtspunkt,
+      kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts im Initialisierungsbericht.'
+- id: pl-hrid-galiola
+  name: Hrid Galiola
+  kind: Felsen und Leuchtfeuer
+  sections:
+  - sec-07-06-susak-und-galiola
+  short: Im Revierband als Felsen und Leuchtfeuer behandelt.
+  position:
+    lat: 44.73333
+    lon: 14.18333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 7.6: Hrid Galiola (44°44''N, 14°11''E);
+      Übersichtspunkt, kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts
+      im Initialisierungsbericht.'
+- id: pl-rab-insel
+  name: Rab (Insel)
+  kind: Insel
+  sections:
+  - sec-08-01-ueberblick
+  short: Im Revierband als Insel behandelt.
+  aliases:
+  - Rab
+- id: pl-aci-marina-rab
+  name: ACI Marina Rab
+  kind: Marina
+  sections:
+  - sec-08-02-rab-stadt
+  short: Im Revierband als Marina behandelt.
+- id: pl-dolin
+  name: Dolin
+  kind: Insel
+  sections:
+  - sec-08-02-rab-stadt
+  - sec-08-03-dolin-und-barbatski-kanal
+  short: Im Revierband als Insel behandelt.
+- id: pl-barbatski-kanal
+  name: Barbatski kanal
+  kind: Kanal
+  sections:
+  - sec-08-03-dolin-und-barbatski-kanal
+  short: Im Revierband als Kanal behandelt.
+- id: pl-rt-kalifront
+  name: Rt Kalifront
+  kind: Kap
+  sections:
+  - sec-08-04-westspitze-und-supetarska-draga
+  short: Im Revierband als Kap behandelt.
+- id: pl-supetarska-draga
+  name: Supetarska draga
+  kind: Bucht
+  sections:
+  - sec-08-02-rab-stadt
+  - sec-08-04-westspitze-und-supetarska-draga
+  short: Im Revierband als Bucht behandelt.
+- id: pl-aci-marina-supetarska-draga
+  name: ACI Marina Supetarska Draga
+  kind: Marina
+  sections:
+  - sec-08-04-westspitze-und-supetarska-draga
+  short: Im Revierband als Marina behandelt.
+- id: pl-lopar
+  name: Lopar
+  kind: Hafenort
+  sections:
+  - sec-08-05-lopar-und-suedostspitze
+  short: Im Revierband als Hafenort behandelt.
+- id: pl-rt-glavina
+  name: Rt Glavina
+  kind: Kap
+  sections:
+  - sec-08-05-lopar-und-suedostspitze
+  short: Im Revierband als Kap behandelt.
+- id: pl-jablanac
+  name: Jablanac
+  kind: Hafen
+  sections:
+  - sec-06-01-ueberblick
+  - sec-09-02-jablanac
+  - sec-09-03-goli-sveti-grgur-und-rapski-kanal
+  short: Im Revierband als Hafen behandelt.
+  position:
+    lat: 44.7
+    lon: 14.9
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 9.2: Jablanac (44°42''N, 14°54''E);
+      Übersichtspunkt, kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts
+      im Initialisierungsbericht.'
+- id: pl-goli
+  name: Goli
+  kind: Insel
+  sections:
+  - sec-09-03-goli-sveti-grgur-und-rapski-kanal
+  short: Im Revierband als Insel behandelt.
+  position:
+    lat: 44.83333
+    lon: 14.81667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 9.3: Goli (44°50''N, 14°49''E); Übersichtspunkt,
+      kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts im Initialisierungsbericht.'
+- id: pl-sveti-grgur
+  name: Sveti Grgur
+  kind: Insel
+  sections:
+  - sec-08-05-lopar-und-suedostspitze
+  - sec-09-03-goli-sveti-grgur-und-rapski-kanal
+  short: Im Revierband als Insel behandelt.
+  position:
+    lat: 44.86667
+    lon: 14.76667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 9.3: Sveti Grgur (44°52''N, 14°46''E);
+      Übersichtspunkt, kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts
+      im Initialisierungsbericht.'
+- id: pl-rapski-kanal
+  name: Rapski kanal
+  kind: Kanal
+  sections:
+  - sec-08-05-lopar-und-suedostspitze
+  - sec-09-03-goli-sveti-grgur-und-rapski-kanal
+  short: Im Revierband als Kanal behandelt.
+- id: pl-prvic
+  name: Prvić
+  kind: Insel
+  sections:
+  - sec-04-05-senjska-vrata
+  - sec-09-04-prvic-und-senjska-vrata
+  short: Im Revierband als Insel behandelt.
+  position:
+    lat: 44.91667
+    lon: 14.78333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 9.4: Prvić (44°55''N, 14°47''E); Übersichtspunkt,
+      kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts im Initialisierungsbericht.'
+- id: pl-senj
+  name: Senj
+  kind: Hafenstadt
+  sections:
+  - sec-05-02-novi-vinodolski
+  - sec-09-05-senj
+  short: Im Revierband als Hafenstadt behandelt.
+  position:
+    lat: 44.98333
+    lon: 14.9
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Explizite Ortsangabe im Manuskript 9.5: Senj (44°59''N, 14°54''E); Übersichtspunkt,
+      kein bestätigter Navigationswegpunkt. Herkunft des Lesetexts im Initialisierungsbericht.'

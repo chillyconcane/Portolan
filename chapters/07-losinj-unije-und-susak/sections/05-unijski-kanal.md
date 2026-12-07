@@ -2,22 +2,22 @@
 id: sec-07-05-unijski-kanal
 number: '7.5'
 title: Unijski kanal
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 7.5 Unijski kanal
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Unijski kanal, Wind- und Strömungseinflüsse sowie Grenzen der Ankernutzung.
 
 ## Kurzbeschreibung
 
-Mali Lošinj, Veli Lošinj, Lošinjski kanal, Unije und Susak, Ankerplätze.
+Unijski kanal, Wind- und Strömungseinflüsse sowie Grenzen der Ankernutzung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,4 +27,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Unijski kanal (44°37'N, 14°20'E) führt zwischen Unije und den Srakane im Westen und Lošinj im Osten. Er ist teilweise von Land umschlossen und gibt vielen Fahrzeugen guten Schutz; Fischer nutzen ihn als Zuflucht. Geankert werden kann fast überall, je nach Tiefgang und gewünschtem Schutz, dicht unter Lošinj ist der Grund aber felsig. Die Ströme sind Gezeitenströme und werden vom Wind beeinflusst; der Flutstrom soll zeitweise 2,5 kn erreichen. [@src-nga-pub132-2020-stand2024, Abschn. 11.35, S. 188]
+Der Unijski kanal (44°37'N, 14°20'E) führt zwischen Unije und den Srakane im Westen und Lošinj im Osten. Er ist teilweise von Land umschlossen und gibt vielen Fahrzeugen guten Schutz; Fischer nutzen ihn als Zuflucht. Geeignete Ankerlagen hängen von Tiefgang, Wind und zulässiger Nutzung ab; dicht unter Lošinj ist der Grund aber felsig. Die Ströme sind Gezeitenströme und werden vom Wind beeinflusst; der Flutstrom soll zeitweise 2,5 kn erreichen.

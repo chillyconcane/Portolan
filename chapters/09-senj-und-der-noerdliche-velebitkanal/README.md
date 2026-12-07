@@ -2,21 +2,21 @@
 
 ## Kurzbeschreibung
 
-Senj, Jablanac, nördlicher Velebitkanal, Sturmwarnungen und Schutzhäfen.
+Nördlicher Velebitski kanal, schwere Bora und Grenzen einer Passageplanung. Jablanac, enger Küstenkanal, Landmarke und Boragefahr. Goli, Sveti Grgur und die engen Passagen des Rapski kanal. Prvić und Senjska vrata zwischen Krk und dem nördlichen Velebitski kanal. Senj, Hafen, Boraexposition, Festung Nehaj und Otočić Zečevo.
 
 ## Ziel des Kapitels
 
-Den bora-anfälligsten Abschnitt des Reviers beschreiben.
+Nördlicher Velebitski kanal, schwere Bora und Grenzen einer Passageplanung. Jablanac, enger Küstenkanal, Landmarke und Boragefahr. Goli, Sveti Grgur und die engen Passagen des Rapski kanal. Prvić und Senjska vrata zwischen Krk und dem nördlichen Velebitski kanal. Senj, Hafen, Boraexposition, Festung Nehaj und Otočić Zečevo.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 9.1 | Nördlicher Velebitski kanal | `approved` |
-| 9.2 | Jablanac | `approved` |
-| 9.3 | Goli, Sveti Grgur und Rapski kanal | `approved` |
-| 9.4 | Prvić und Senjska vrata | `approved` |
-| 9.5 | Senj | `approved` |
+| 9.1 | Nördlicher Velebitski kanal | `revision` |
+| 9.2 | Jablanac | `revision` |
+| 9.3 | Goli, Sveti Grgur und Rapski kanal | `revision` |
+| 9.4 | Prvić und Senjska vrata | `revision` |
+| 9.5 | Senj | `revision` |
 
 ## Kapitelstatus
 
@@ -24,4 +24,4 @@ Den bora-anfälligsten Abschnitt des Reviers beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach regionalem Regelwerk überarbeitet; fachliche Restpunkte und Bild-/Satzaufgaben im Initialisierungsbericht. Keine neue Autorenfreigabe.

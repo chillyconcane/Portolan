@@ -2,22 +2,22 @@
 id: sec-08-02-rab-stadt
 number: '8.2'
 title: Rab-Stadt
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 8.2 Rab-Stadt
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Rab-Stadt und ACI Marina Rab; ganzjähriger Betrieb, Jugo-Gefahr und Einfahrtsgeschwindigkeit.
 
 ## Kurzbeschreibung
 
-Hafen Rab, Buchten der Westseite, Kvarnerić, Bora an der Ostseite.
+Rab-Stadt und ACI Marina Rab; ganzjähriger Betrieb, Jugo-Gefahr und Einfahrtsgeschwindigkeit.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,10 +27,10 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Badeort Rab (44°45'N, 14°46'E) liegt auf einer kleinen Halbinsel an der Westseite der Insel. Vor der Stadt liegt ein kleiner, von Wellenbrechern geschützter Kaihafen. Die Zufahrt führt zwischen der Nordwestspitze von Dolin und der Südostspitze einer Landzunge 0,8 sm NW. Die Kais haben 3 bis 5,4 m Tiefe und werden vor allem von kleinen Fahrzeugen, Küstenschiffen, Fähren und Sportbooten genutzt. Größere Schiffe ankern auf der geschützten Reede auf 16 bis 20 m, weicher Schlick. Der Hafen hört nach der Vorlage UKW-Kanal 10 und 16 ab (Stand 2011).
+Der Badeort Rab (44°45'N, 14°46'E) liegt auf einer kleinen Halbinsel an der Westseite der Insel. Vor der Stadt liegt ein kleiner, von Wellenbrechern geschützter Kaihafen. Die Zufahrt führt zwischen der Nordwestspitze von Dolin und der Südostspitze einer Landzunge 0,8 sm NW. Die Kais haben 3 bis 5,4 m Tiefe und werden vor allem von kleinen Fahrzeugen, Küstenschiffen, Fähren und Sportbooten genutzt. Größere Schiffe ankern auf der geschützten Reede auf 16 bis 20 m, weicher Schlick. Der Hafen hört UKW-Kanal 10 und 16 ab (Beschreibungsstand April 2024).
 
 ![](bild:img-03-08-rab-stadt-hafenplan)
 
-**Für Yachten:** Die ACI Marina Rab liegt im Stadthafen (44°45,4'N, 14°46,0'E): 142 Plätze bis 20 m, bis 5 m, UKW 17, Tel. +385 51 724 023. Eingelaufen wird um das Südende der Halbinsel; ein Wellenbrecher zum Inselchen 500 m SO hält den Süden ab, trotzdem drückt starker Südwind einen gefährlichen Schwell herein. Deshalb ist die Marina nur von Mitte April bis Anfang November offen. Eine zweite ACI-Marina liegt in der Supetarska Draga im Nordwesten. An der Ostseite zum Velebitski kanal gibt es keinen geschützten Hafen. [@src-nga-pub132-2020-stand2024, Abschn. 11.26, S. 185; @src-nga-pub132-2020-stand2024, Abschn. 11.31, S. 187]
+### ACI Marina Rab
 
-[QUELLE PRÜFEN: Liegeplätze an der Stadtmole außerhalb der Marina]
+Die ACI Marina Rab liegt im Stadthafen (Übersichtslage 44°45,4'N, 14°46,0'E): 142 Wasserplätze, für Tageslieger bis 20 m Länge, ganzjährig geöffnet, UKW 17, Tel. +385 98 399 482 (Betreiberabruf Dezember 2026). Die früher genannte Tiefe von 5 m ist nicht neu bestätigt. Eingelaufen wird um das Südende der Halbinsel; ein Wellenbrecher zum Inselchen 500 m SO hält den Süden ab, trotzdem drückt starker Südwind einen gefährlichen Schwell herein. Im Einfahrtskanal gilt für alle Fahrzeuge 3 kn. Bei starkem Jugo wird vom Liegen im Stadthafen abgeraten; die ganzjährige Öffnung ist keine Wettergarantie. Eine zweite ACI-Marina liegt in der Supetarska Draga im Nordwesten. An der Ostseite zum Velebitski kanal gibt es keinen geschützten Hafen.

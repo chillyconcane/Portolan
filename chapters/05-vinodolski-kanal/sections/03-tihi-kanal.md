@@ -2,22 +2,22 @@
 id: sec-05-03-tihi-kanal
 number: '5.3'
 title: Tihi kanal
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.3 Tihi kanal
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Tihi kanal und Krk-Brücke; Strömung, Bora, Betriebsgrenzen sowie Kraljevica, Crikvenica und Selce.
 
 ## Kurzbeschreibung
 
-Kraljevica, Crikvenica, Novi Vinodolski, Strömung und Bora im Kanal.
+Tihi kanal und Krk-Brücke; Strömung, Bora, Betriebsgrenzen sowie Kraljevica, Crikvenica und Selce.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,25 +27,29 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Tihi kanal (45°13'N, 14°37'E) verbindet auf 3 sm das Nordwestende des Vinodolski kanal mit dem Riječki zaljev. Er ist tief und gewunden und führt zwischen dem Festland und der Nordostspitze von Krk hindurch. Das kahle, helle Inselchen Sveti Marko liegt dicht vor der Nordspitze von Krk und teilt das nördliche Fahrwasser. [@src-nga-pub132-2020-stand2024, Abschn. 11.34, S. 187–188; @src-nga-pub132-2020-stand2024, Abschn. 11.33, S. 187]
+Der Tihi kanal (45°13'N, 14°37'E) verbindet auf 3 sm das Nordwestende des Vinodolski kanal mit dem Riječki zaljev. Er ist tief und gewunden und führt zwischen dem Festland und der Nordostspitze von Krk hindurch. Das kahle, helle Inselchen Sveti Marko liegt dicht vor der Nordspitze von Krk und teilt das nördliche Fahrwasser.
 
 - Die Hauptdurchfahrt führt nordöstlich von Sveti Marko und ist 0,2 sm breit; bei Sturm kann der Strom dort 3 kn erreichen. Die Durchfahrt südwestlich der Insel eignet sich nur für kleine Fahrzeuge.
 - Am Südende von Sveti Marko überspannt die Krk-Brücke beide Durchfahrten, mit 50 m lichter Höhe über der westlichen und 60 m unter dem Mittelbogen über der östlichen.
-- Südwärts fahrende Schiffe haben in der Regel Vorrang. Nach der Vorlage ist für die Durchfahrt eine Genehmigung der Hafenbehörde Rijeka einzuholen (Stand 2011).
+- Südwärts fahrende Schiffe haben in der Regel Vorrang. ist für die Durchfahrt eine Genehmigung der Hafenbehörde Rijeka einzuholen (Beschreibungsstand April 2024).
 - Bei starkem, anhaltendem Scirocco kann der Strom im Tihi kanal und an seinem Ausgang 3 kn erreichen.
-- Im Tihi kanal und seiner Umgebung erreicht die Bora Orkanstärke (siehe 1.2).
+- Im Tihi kanal und seiner Umgebung kann die Bora Orkanstärke erreichen; die Wettergrundlagen stehen im Überblicksband der Serie.
 
-**Für Yachten:**
+### Kraljevica
 
-- Kraljevica hat keine Marina; die Bucht ist zum Ankern zu klein, nur nahe der Einfahrt ist es tief und schlecht geschützt. Bei ruhigem Wetter ankert man besser in Bakar. [@src-nga-pub132-2020-stand2024, Abschn. 11.40, S. 189–190]
-- Crikvenica: Ein grüner Feuerturm steht am Ende des Wellenbrechers, in der Einfahrt 5 m, an den Kais 3 m. Gäste liegen im Haupthafen am Wellenbrecher hinter den Fähr- und Ausflugsbooten an Muringleinen; der kleine Hafen im SO ist voll mit einheimischen Booten. Geschützt außer bei Wind aus NW bis SW.
-- Selce hat Gastplätze mit 3 bis 4 m; die inneren Becken gehören den Einheimischen.
-- Die Marina Novi Vinodolski hat rund 200 Plätze bis 18 m, Tiefgang bis 2,9 m.
-- Der Tihi kanal ist 3,5 sm lang und führt unter der Krk-Brücke durch.
+Kraljevica bietet keinen hier bestätigten allgemeinen Yacht-Ausweichplatz. Bakar ist ein Industriehafen; eine dort beschriebene Ankerlage darf nicht ohne Erlaubnis als Ersatz empfohlen werden.
+### Crikvenica
 
-[QUELLE PRÜFEN: ob für den Tihi kanal eine Genehmigungspflicht gilt; Durchfahrtshöhe der Krk-Brücke]
+Crikvenica: Ein grüner Feuerturm steht am Ende des Wellenbrechers, in der Einfahrt 5 m, an den Kais 3 m. Gäste liegen im Haupthafen am Wellenbrecher hinter den Fähr- und Ausflugsbooten an Muringleinen; der kleine Hafen im SO ist voll mit einheimischen Booten. Geschützt außer bei Wind aus NW bis SW.
+### Selce
 
-### Für die Recherche verwendete Quellen
+Selce hat Gastplätze mit 3 bis 4 m; die inneren Becken gehören den Einheimischen.
+### Marina Novi Vinodolski
 
-- NGA, Pub. 132 (2011), Sektor 11, allgemeine Hinweise; 11.33 und 11.34.
-- Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Kraljevica, Crikvenica), croatiacharter, Croatia Cruising Companion, ADAC Skipper-Portal.
+Die Marina Novi Vinodolski hat rund 200 Plätze bis 18 m, Tiefgang bis 2,9 m.
+
+### Tihi kanal – Stand und örtliche Bestätigungen
+
+Die Beschreibungslänge des Tihi kanal beträgt etwa 3 sm. Für Durchfahrt, Vorrang, Brückenhöhe und eine gegebenenfalls nötige Genehmigung ist die aktuelle amtliche Regelung maßgeblich; die angegebenen Höhen 50/60 m sind ältere Beschreibungswerte mit hier nicht abschließend gesichertem aktuellem Höhenbezug.
+
+Gastplätze, Tiefen und Arbeitskanäle in Crikvenica, Selce und Novi Vinodolski sind nicht aktuell bei allen Betreibern bestätigt. Eine Wassertiefe am Kai beschreibt nicht zwingend die geringste Tiefe der gesamten Zufahrt.

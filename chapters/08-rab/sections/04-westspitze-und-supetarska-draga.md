@@ -2,22 +2,22 @@
 id: sec-08-04-westspitze-und-supetarska-draga
 number: '8.4'
 title: Westspitze und Supetarska draga
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 8.4 Westspitze und Supetarska draga
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Rt Kalifront, Supetarska draga und ACI Marina mit widersprüchlicher Platzzahl.
 
 ## Kurzbeschreibung
 
-Hafen Rab, Buchten der Westseite, Kvarnerić, Bora an der Ostseite.
+Rt Kalifront, Supetarska draga und ACI Marina mit widersprüchlicher Platzzahl.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,4 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Rt Kalifront, die Westspitze von Rab, ist eine breite, flache, bewaldete Landspitze mit Leuchtfeuer. Zwischen ihr und Rt Sorinj, 2,7 sm NNE, liegt eine große Einbuchtung mit zwei Buchten. Die nordöstliche, die **Supetarska draga**, bietet guten Ankergrund, geschützt bei allen Winden außer aus NW, auf 20 bis 30 m, weicher Schlick, etwa 1 sm vor dem Buchtende. [@src-nga-pub132-2020-stand2024, Abschn. 11.26, S. 185]
+Rt Kalifront, die Westspitze von Rab, ist eine breite, flache, bewaldete Landspitze mit Leuchtfeuer. Zwischen ihr und Rt Sorinj, 2,7 sm NNE, liegt eine große Einbuchtung mit zwei Buchten. Die nordöstliche, die **Supetarska draga**, bietet guten Ankergrund, geschützt bei allen Winden außer aus NW, auf 20 bis 30 m, weicher Schlick, etwa 1 sm vor dem Buchtende.
+
+### ACI Marina Supetarska Draga
+
+Die Marina liegt am Ende der Bucht und ist ganzjährig geöffnet. Für Tages- und Jahreslieger sind bis 18 m Länge angegeben; UKW 17, Tel. +385 98 398 841 (Betreiberabruf Dezember 2026). Die Betreiberseite nennt widersprüchlich 274 beziehungsweise 344 Wasserplätze; eine eindeutige aktuelle Platzzahl wird hier deshalb nicht zugesichert. Die verfügbaren Tiefen und der konkrete Platz sind vor der Ankunft zu bestätigen.

@@ -1,0 +1,584 @@
+note: Native Orte verweisen auf Abschnitte; zusätzliche Zuordnung zu Unterabschnitten
+  in dieser Begleitdatei.
+links:
+- place_id: pl-kvarner
+  section_id: sec-01-01-ueberblick
+  section_path: chapters/01-ostkueste-istriens-rabac-und-plomin/sections/01-ueberblick.md
+  heading: Kvarner
+  heading_ordinal: 3
+- place_id: pl-luka-budava
+  section_id: sec-01-02-rt-marlera-bis-luka-krnica
+  section_path: chapters/01-ostkueste-istriens-rabac-und-plomin/sections/02-rt-marlera-bis-luka-krnica.md
+  heading: Luka Budava
+  heading_ordinal: 1
+- place_id: pl-luka-vinjole
+  section_id: sec-01-02-rt-marlera-bis-luka-krnica
+  section_path: chapters/01-ostkueste-istriens-rabac-und-plomin/sections/02-rt-marlera-bis-luka-krnica.md
+  heading: Luka Vinjole
+  heading_ordinal: 2
+- place_id: pl-luka-krnica
+  section_id: sec-01-02-rt-marlera-bis-luka-krnica
+  section_path: chapters/01-ostkueste-istriens-rabac-und-plomin/sections/02-rt-marlera-bis-luka-krnica.md
+  heading: Luka Krnica
+  heading_ordinal: 3
+- place_id: pl-luka-rabac
+  section_id: sec-01-04-rt-crna-punta-bis-rabac
+  section_path: chapters/01-ostkueste-istriens-rabac-und-plomin/sections/04-rt-crna-punta-bis-rabac.md
+  heading: Rabac – Liegen und Ankern
+  heading_ordinal: 1
+- place_id: pl-plomin-luka
+  section_id: sec-01-04-rt-crna-punta-bis-rabac
+  section_path: chapters/01-ostkueste-istriens-rabac-und-plomin/sections/04-rt-crna-punta-bis-rabac.md
+  heading: Plomin Luka
+  heading_ordinal: 2
+- place_id: pl-trget
+  section_id: sec-01-04-rt-crna-punta-bis-rabac
+  section_path: chapters/01-ostkueste-istriens-rabac-und-plomin/sections/04-rt-crna-punta-bis-rabac.md
+  heading: Trget
+  heading_ordinal: 3
+- place_id: pl-kvarner
+  section_id: sec-02-01-rijecki-zaljev-und-seine-zufahrten
+  section_path: chapters/02-opatija-und-rijeka/sections/01-rijecki-zaljev-und-seine-zufahrten.md
+  heading: Kvarner
+  heading_ordinal: 1
+- place_id: pl-kvarneric
+  section_id: sec-02-01-rijecki-zaljev-und-seine-zufahrten
+  section_path: chapters/02-opatija-und-rijeka/sections/01-rijecki-zaljev-und-seine-zufahrten.md
+  heading: Kvarnerić
+  heading_ordinal: 2
+- place_id: pl-velebitski-kanal
+  section_id: sec-02-01-rijecki-zaljev-und-seine-zufahrten
+  section_path: chapters/02-opatija-und-rijeka/sections/01-rijecki-zaljev-und-seine-zufahrten.md
+  heading: Velebitski kanal
+  heading_ordinal: 3
+- place_id: pl-martinscica-festland-bei-rijeka
+  section_id: sec-02-04-martinscica-bis-bakar
+  section_path: chapters/02-opatija-und-rijeka/sections/04-martinscica-bis-bakar.md
+  heading: Martinšćica
+  heading_ordinal: 1
+- place_id: pl-bakar
+  section_id: sec-02-04-martinscica-bis-bakar
+  section_path: chapters/02-opatija-und-rijeka/sections/04-martinscica-bis-bakar.md
+  heading: Bakar
+  heading_ordinal: 2
+- place_id: pl-aci-marina-opatija
+  section_id: sec-02-05-riviera-von-opatija
+  section_path: chapters/02-opatija-und-rijeka/sections/05-riviera-von-opatija.md
+  heading: ACI Marina Opatija
+  heading_ordinal: 1
+- place_id: pl-opatija
+  section_id: sec-02-05-riviera-von-opatija
+  section_path: chapters/02-opatija-und-rijeka/sections/05-riviera-von-opatija.md
+  heading: ACI Marina Opatija
+  heading_ordinal: 1
+- place_id: pl-marina-admiral
+  section_id: sec-02-05-riviera-von-opatija
+  section_path: chapters/02-opatija-und-rijeka/sections/05-riviera-von-opatija.md
+  heading: Marina Admiral
+  heading_ordinal: 2
+- place_id: pl-malinska
+  section_id: sec-03-05-malinska-njivice-und-omisalj
+  section_path: chapters/03-krk-der-norden/sections/05-malinska-njivice-und-omisalj.md
+  heading: Malinska
+  heading_ordinal: 1
+- place_id: pl-njivice
+  section_id: sec-03-05-malinska-njivice-und-omisalj
+  section_path: chapters/03-krk-der-norden/sections/05-malinska-njivice-und-omisalj.md
+  heading: Njivice
+  heading_ordinal: 2
+- place_id: pl-omisalj
+  section_id: sec-03-05-malinska-njivice-und-omisalj
+  section_path: chapters/03-krk-der-norden/sections/05-malinska-njivice-und-omisalj.md
+  heading: Omišalj
+  heading_ordinal: 3
+- place_id: pl-marina-punat
+  section_id: sec-04-02-puntarska-draga
+  section_path: chapters/04-krk-der-sueden/sections/02-puntarska-draga.md
+  heading: Marina Punat
+  heading_ordinal: 1
+- place_id: pl-kanal-krusija
+  section_id: sec-04-04-srednja-vrata-und-plavnik
+  section_path: chapters/04-krk-der-sueden/sections/04-srednja-vrata-und-plavnik.md
+  heading: Kanal Krušija
+  heading_ordinal: 1
+- place_id: pl-plavnik
+  section_id: sec-04-04-srednja-vrata-und-plavnik
+  section_path: chapters/04-krk-der-sueden/sections/04-srednja-vrata-und-plavnik.md
+  heading: Östlich von Plavnik
+  heading_ordinal: 2
+- place_id: pl-rt-silo
+  section_id: sec-05-01-vinodolski-kanal
+  section_path: chapters/05-vinodolski-kanal/sections/01-vinodolski-kanal.md
+  heading: Rt Šilo
+  heading_ordinal: 1
+- place_id: pl-zaliv-soline
+  section_id: sec-05-01-vinodolski-kanal
+  section_path: chapters/05-vinodolski-kanal/sections/01-vinodolski-kanal.md
+  heading: Zaliv Soline
+  heading_ordinal: 2
+- place_id: pl-kraljevica
+  section_id: sec-05-03-tihi-kanal
+  section_path: chapters/05-vinodolski-kanal/sections/03-tihi-kanal.md
+  heading: Kraljevica
+  heading_ordinal: 1
+- place_id: pl-crikvenica
+  section_id: sec-05-03-tihi-kanal
+  section_path: chapters/05-vinodolski-kanal/sections/03-tihi-kanal.md
+  heading: Crikvenica
+  heading_ordinal: 2
+- place_id: pl-selce
+  section_id: sec-05-03-tihi-kanal
+  section_path: chapters/05-vinodolski-kanal/sections/03-tihi-kanal.md
+  heading: Selce
+  heading_ordinal: 3
+- place_id: pl-novi-vinodolski
+  section_id: sec-05-03-tihi-kanal
+  section_path: chapters/05-vinodolski-kanal/sections/03-tihi-kanal.md
+  heading: Marina Novi Vinodolski
+  heading_ordinal: 4
+- place_id: pl-marina-novi-vinodolski
+  section_id: sec-05-03-tihi-kanal
+  section_path: chapters/05-vinodolski-kanal/sections/03-tihi-kanal.md
+  heading: Marina Novi Vinodolski
+  heading_ordinal: 4
+- place_id: pl-tihi-kanal
+  section_id: sec-05-03-tihi-kanal
+  section_path: chapters/05-vinodolski-kanal/sections/03-tihi-kanal.md
+  heading: Tihi kanal – Stand und örtliche Bestätigungen
+  heading_ordinal: 5
+- place_id: pl-cres-insel
+  section_id: sec-06-01-ueberblick
+  section_path: chapters/06-cres/sections/01-ueberblick.md
+  heading: 'Abschnittsübersicht Cres: Stadt Cres bis Zeča'
+  heading_ordinal: 1
+- place_id: pl-cres-stadt
+  section_id: sec-06-02-cres-stadt
+  section_path: chapters/06-cres/sections/02-cres-stadt.md
+  heading: ACI Marina Cres und Stadthafen
+  heading_ordinal: 1
+- place_id: pl-aci-marina-cres
+  section_id: sec-06-02-cres-stadt
+  section_path: chapters/06-cres/sections/02-cres-stadt.md
+  heading: ACI Marina Cres und Stadthafen
+  heading_ordinal: 1
+- place_id: pl-rt-pernat
+  section_id: sec-06-03-westkueste-im-kvarner
+  section_path: chapters/06-cres/sections/03-westkueste-im-kvarner.md
+  heading: Rt Pernat
+  heading_ordinal: 1
+- place_id: pl-hrid-zaglav
+  section_id: sec-06-03-westkueste-im-kvarner
+  section_path: chapters/06-cres/sections/03-westkueste-im-kvarner.md
+  heading: Hrid Zaglav
+  heading_ordinal: 2
+- place_id: pl-otocic-zeca
+  section_id: sec-06-03-westkueste-im-kvarner
+  section_path: chapters/06-cres/sections/03-westkueste-im-kvarner.md
+  heading: Otočić Zeča
+  heading_ordinal: 3
+- place_id: pl-valun
+  section_id: sec-06-03-westkueste-im-kvarner
+  section_path: chapters/06-cres/sections/03-westkueste-im-kvarner.md
+  heading: Valun
+  heading_ordinal: 4
+- place_id: pl-martinscica-cres
+  section_id: sec-06-03-westkueste-im-kvarner
+  section_path: chapters/06-cres/sections/03-westkueste-im-kvarner.md
+  heading: Martinšćica
+  heading_ordinal: 5
+- place_id: pl-otocic-trstenik
+  section_id: sec-06-04-ostkueste-im-kvarneric
+  section_path: chapters/06-cres/sections/04-ostkueste-im-kvarneric.md
+  heading: Otočić Trstenik
+  heading_ordinal: 1
+- place_id: pl-oruda
+  section_id: sec-06-04-ostkueste-im-kvarneric
+  section_path: chapters/06-cres/sections/04-ostkueste-im-kvarneric.md
+  heading: Oruda-Gruppe
+  heading_ordinal: 2
+- place_id: pl-losinj
+  section_id: sec-07-01-losinj
+  section_path: chapters/07-losinj-unije-und-susak/sections/01-losinj.md
+  heading: Abschnittsübersicht Lošinj, Unije und Susak
+  heading_ordinal: 1
+- place_id: pl-losinj
+  section_id: sec-07-02-luka-mali-losinj
+  section_path: chapters/07-losinj-unije-und-susak/sections/02-luka-mali-losinj.md
+  heading: Mali Lošinj – Marinas und Stadtliegeplätze
+  heading_ordinal: 1
+- place_id: pl-luka-mali-losinj
+  section_id: sec-07-02-luka-mali-losinj
+  section_path: chapters/07-losinj-unije-und-susak/sections/02-luka-mali-losinj.md
+  heading: Mali Lošinj – Marinas und Stadtliegeplätze
+  heading_ordinal: 1
+- place_id: pl-losinj
+  section_id: sec-07-02-luka-mali-losinj
+  section_path: chapters/07-losinj-unije-und-susak/sections/02-luka-mali-losinj.md
+  heading: Mali Lošinj Marina
+  heading_ordinal: 2
+- place_id: pl-luka-mali-losinj
+  section_id: sec-07-02-luka-mali-losinj
+  section_path: chapters/07-losinj-unije-und-susak/sections/02-luka-mali-losinj.md
+  heading: Mali Lošinj Marina
+  heading_ordinal: 2
+- place_id: pl-mali-losinj-marina
+  section_id: sec-07-02-luka-mali-losinj
+  section_path: chapters/07-losinj-unije-und-susak/sections/02-luka-mali-losinj.md
+  heading: Mali Lošinj Marina
+  heading_ordinal: 2
+- place_id: pl-losinj
+  section_id: sec-07-02-luka-mali-losinj
+  section_path: chapters/07-losinj-unije-und-susak/sections/02-luka-mali-losinj.md
+  heading: Marina Lošinj
+  heading_ordinal: 3
+- place_id: pl-marina-losinj
+  section_id: sec-07-02-luka-mali-losinj
+  section_path: chapters/07-losinj-unije-und-susak/sections/02-luka-mali-losinj.md
+  heading: Marina Lošinj
+  heading_ordinal: 3
+- place_id: pl-yacht-club-marina
+  section_id: sec-07-02-luka-mali-losinj
+  section_path: chapters/07-losinj-unije-und-susak/sections/02-luka-mali-losinj.md
+  heading: Yacht Club Marina
+  heading_ordinal: 4
+- place_id: pl-privlaka
+  section_id: sec-07-02-luka-mali-losinj
+  section_path: chapters/07-losinj-unije-und-susak/sections/02-luka-mali-losinj.md
+  heading: Privlaka
+  heading_ordinal: 5
+- place_id: pl-osor
+  section_id: sec-07-03-losinjski-kanal-und-osor
+  section_path: chapters/07-losinj-unije-und-susak/sections/03-losinjski-kanal-und-osor.md
+  heading: Osor – Brücke und Liegeplätze
+  heading_ordinal: 1
+- place_id: pl-susak
+  section_id: sec-07-06-susak-und-galiola
+  section_path: chapters/07-losinj-unije-und-susak/sections/06-susak-und-galiola.md
+  heading: Susak
+  heading_ordinal: 1
+- place_id: pl-hrid-galiola
+  section_id: sec-07-06-susak-und-galiola
+  section_path: chapters/07-losinj-unije-und-susak/sections/06-susak-und-galiola.md
+  heading: Hrid Galiola
+  heading_ordinal: 2
+- place_id: pl-hrid-galiola
+  section_id: sec-07-06-susak-und-galiola
+  section_path: chapters/07-losinj-unije-und-susak/sections/06-susak-und-galiola.md
+  heading: Hrid Galiola – Lageplan
+  heading_ordinal: 3
+- place_id: pl-rab
+  section_id: sec-08-01-ueberblick
+  section_path: chapters/08-rab/sections/01-ueberblick.md
+  heading: 'Abschnittsübersicht Rab: Stadt Rab, Lopar und Kalifront'
+  heading_ordinal: 1
+- place_id: pl-rab-insel
+  section_id: sec-08-01-ueberblick
+  section_path: chapters/08-rab/sections/01-ueberblick.md
+  heading: 'Abschnittsübersicht Rab: Stadt Rab, Lopar und Kalifront'
+  heading_ordinal: 1
+- place_id: pl-rab
+  section_id: sec-08-02-rab-stadt
+  section_path: chapters/08-rab/sections/02-rab-stadt.md
+  heading: ACI Marina Rab
+  heading_ordinal: 1
+- place_id: pl-aci-marina-rab
+  section_id: sec-08-02-rab-stadt
+  section_path: chapters/08-rab/sections/02-rab-stadt.md
+  heading: ACI Marina Rab
+  heading_ordinal: 1
+- place_id: pl-supetarska-draga
+  section_id: sec-08-04-westspitze-und-supetarska-draga
+  section_path: chapters/08-rab/sections/04-westspitze-und-supetarska-draga.md
+  heading: ACI Marina Supetarska Draga
+  heading_ordinal: 1
+- place_id: pl-aci-marina-supetarska-draga
+  section_id: sec-08-04-westspitze-und-supetarska-draga
+  section_path: chapters/08-rab/sections/04-westspitze-und-supetarska-draga.md
+  heading: ACI Marina Supetarska Draga
+  heading_ordinal: 1
+- place_id: pl-goli
+  section_id: sec-09-03-goli-sveti-grgur-und-rapski-kanal
+  section_path: chapters/09-senj-und-der-noerdliche-velebitkanal/sections/03-goli-sveti-grgur-und-rapski-kanal.md
+  heading: Goli
+  heading_ordinal: 1
+- place_id: pl-sveti-grgur
+  section_id: sec-09-03-goli-sveti-grgur-und-rapski-kanal
+  section_path: chapters/09-senj-und-der-noerdliche-velebitkanal/sections/03-goli-sveti-grgur-und-rapski-kanal.md
+  heading: Sveti Grgur
+  heading_ordinal: 2
+- place_id: pl-rapski-kanal
+  section_id: sec-09-03-goli-sveti-grgur-und-rapski-kanal
+  section_path: chapters/09-senj-und-der-noerdliche-velebitkanal/sections/03-goli-sveti-grgur-und-rapski-kanal.md
+  heading: Rapski kanal
+  heading_ordinal: 3
+missing_positions:
+- place_id: pl-luka-vinjole
+  name: Luka Vinjole
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-trget
+  name: Trget
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-brsica
+  name: Bršica
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-uvala-voscice
+  name: Uvala Vošćice
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-uvala-koromacno
+  name: Uvala Koromačno
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-luka-rabac
+  name: Luka Rabac
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-plomin-luka
+  name: Plomin Luka
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-uvala-tunarica
+  name: Uvala Tunarica
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-sebesnica
+  name: Sebešnica
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-teplica
+  name: Teplica
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-rt-brestova
+  name: Rt Brestova
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-urinj
+  name: Urinj
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-aci-marina-opatija
+  name: ACI Marina Opatija
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-icici
+  name: Ičići
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-marina-admiral
+  name: Marina Admiral
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-opatija
+  name: Opatija
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-omisaljski-zaljev
+  name: Omišaljski zaljev
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-rt-zaglav
+  name: Rt Zaglav
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-uvala-sapan
+  name: Uvala Sapan
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-malinska
+  name: Malinska
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-puntarska-draga
+  name: Puntarska draga
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-kosljun
+  name: Košljun
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-baska
+  name: Baška
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-kanal-krusija
+  name: Kanal Krušija
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-senjska-vrata
+  name: Senjska vrata
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-zaliv-soline
+  name: Zaliv Soline
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-sveti-marko
+  name: Sveti Marko
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-kraljevica
+  name: Kraljevica
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-crikvenica
+  name: Crikvenica
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-selce
+  name: Selce
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-marina-novi-vinodolski
+  name: Marina Novi Vinodolski
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-aci-marina-cres
+  name: ACI Marina Cres
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-hrid-zaglav
+  name: Hrid Zaglav
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-hrid-bik
+  name: Hrid Bik
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-valun
+  name: Valun
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-martinscica-cres
+  name: Martinšćica (Cres)
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-luka-mali-losinj
+  name: Luka Mali Lošinj
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-mali-losinj-marina
+  name: Mali Lošinj Marina
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-marina-losinj
+  name: Marina Lošinj
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-yacht-club-marina
+  name: Yacht Club Marina
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-privlaka
+  name: Privlaka
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-osorski-tjesnac
+  name: Osorski tjesnac
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-osor
+  name: Osor
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-srakane
+  name: Srakane
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-rab-insel
+  name: Rab (Insel)
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-aci-marina-rab
+  name: ACI Marina Rab
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-dolin
+  name: Dolin
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-barbatski-kanal
+  name: Barbatski kanal
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-rt-kalifront
+  name: Rt Kalifront
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-supetarska-draga
+  name: Supetarska draga
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-aci-marina-supetarska-draga
+  name: ACI Marina Supetarska Draga
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-lopar
+  name: Lopar
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-rt-glavina
+  name: Rt Glavina
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.
+- place_id: pl-rapski-kanal
+  name: Rapski kanal
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Position aus den geprüften Text-/Betreiberangaben
+    übernommen; keine Nachbarposition erfunden.

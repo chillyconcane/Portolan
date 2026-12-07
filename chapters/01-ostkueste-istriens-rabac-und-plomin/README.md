@@ -2,20 +2,20 @@
 
 ## Kurzbeschreibung
 
-Rt Marlera bis Plomin, Kanal Vela Vrata, Rabac und die Buchten der Ostküste.
+Küstenform Ostistriens, Gebrauch und begrenzter Redaktionsstand des Bands sowie Trennung von Personen- und Schiffsformalitäten. Buchten Budava, Vinjole und Krnica mit Zufahrtsgefahren und überlieferten Ankerlagen. Raški zaljev, Trget und Bršica; Aquakultur, Leitungen, Missweisungsstörungen und Nutzungsgrenzen. Crna Punta, Koromačno, Rabac und Plomin mit Windexposition, Liege- und Ankerangaben.
 
 ## Ziel des Kapitels
 
-Die istrische Kvarnerküste beschreiben.
+Küstenform Ostistriens, Gebrauch und begrenzter Redaktionsstand des Bands sowie Trennung von Personen- und Schiffsformalitäten. Buchten Budava, Vinjole und Krnica mit Zufahrtsgefahren und überlieferten Ankerlagen. Raški zaljev, Trget und Bršica; Aquakultur, Leitungen, Missweisungsstörungen und Nutzungsgrenzen. Crna Punta, Koromačno, Rabac und Plomin mit Windexposition, Liege- und Ankerangaben.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `approved` |
-| 1.2 | Rt Marlera bis Luka Krnica | `approved` |
-| 1.3 | Raški zaljev | `approved` |
-| 1.4 | Rt Crna Punta bis Rabac | `approved` |
+| 1.1 | Überblick | `revision` |
+| 1.2 | Rt Marlera bis Luka Krnica | `revision` |
+| 1.3 | Raški zaljev | `revision` |
+| 1.4 | Rt Crna Punta bis Rabac | `revision` |
 
 ## Kapitelstatus
 
@@ -23,4 +23,4 @@ Die istrische Kvarnerküste beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach regionalem Regelwerk überarbeitet; fachliche Restpunkte und Bild-/Satzaufgaben im Initialisierungsbericht. Keine neue Autorenfreigabe.

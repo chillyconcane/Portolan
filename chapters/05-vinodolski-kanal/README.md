@@ -2,19 +2,19 @@
 
 ## Kurzbeschreibung
 
-Kraljevica, Crikvenica, Novi Vinodolski, Strömung und Bora im Kanal.
+Vinodolski kanal, Rt Šilo, Plić Konjska und Zaliv Soline. Novi Vinodolski, kleiner Hafen, Landmarken und überlieferte Tiefen. Tihi kanal und Krk-Brücke; Strömung, Bora, Betriebsgrenzen sowie Kraljevica, Crikvenica und Selce.
 
 ## Ziel des Kapitels
 
-Das Fahrwasser zwischen Krk und Festland beschreiben.
+Vinodolski kanal, Rt Šilo, Plić Konjska und Zaliv Soline. Novi Vinodolski, kleiner Hafen, Landmarken und überlieferte Tiefen. Tihi kanal und Krk-Brücke; Strömung, Bora, Betriebsgrenzen sowie Kraljevica, Crikvenica und Selce.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Vinodolski kanal | `approved` |
-| 5.2 | Novi Vinodolski | `approved` |
-| 5.3 | Tihi kanal | `approved` |
+| 5.1 | Vinodolski kanal | `revision` |
+| 5.2 | Novi Vinodolski | `revision` |
+| 5.3 | Tihi kanal | `revision` |
 
 ## Kapitelstatus
 
@@ -22,4 +22,4 @@ Das Fahrwasser zwischen Krk und Festland beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach regionalem Regelwerk überarbeitet; fachliche Restpunkte und Bild-/Satzaufgaben im Initialisierungsbericht. Keine neue Autorenfreigabe.

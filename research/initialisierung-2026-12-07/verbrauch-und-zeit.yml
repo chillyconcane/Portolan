@@ -1,0 +1,27 @@
+enabled: true
+scope: Adria Band 3 Kvarner, aktueller Überarbeitungsauftrag
+timezone_display: Europe/Vienna
+runs:
+- started_at: '2026-12-07T17:44:40Z'
+  review_completed_at: '2026-12-07T17:59:29Z'
+  elapsed_seconds: 889
+  elapsed_display: 14 Minuten 49 Sekunden
+  measurement: elapsed_wall_clock
+  includes: Umgebung, Auswahl, Klon, Lesen, Bearbeiten, Recherche-/Werkzeugwartezeiten
+    und Abschlussprüfung.
+  excludes: Nachfolgendes Commit/Push/PR-Anlegen und abschließende Chat-Antwort.
+  status: completed_with_open_findings
+  sections_processed: 42
+  chapters_processed: 9
+  source_http_requests_in_saved_logs: 18
+  additional_link_discovery_http_requests: 3
+  external_paid_ai_api_calls_triggered: 0
+  chat_input_tokens: null
+  chat_output_tokens: null
+  chat_cost_amount: null
+  chat_usage_status: unavailable
+  note: 'Keine Telemetrieschnittstelle liefert Token und Kosten dieses Chats. Keine
+    erfundenen Nullwerte oder Kostenschätzungen. Native API-Protokolle vorher/nachher:
+    jeweils 0 erfasste Aufrufe; dies ist keine Aussage über Kostenfreiheit des Chats.'
+  native_cost_before: kosten-vorher.json
+  native_cost_after: kosten-nachher.json

@@ -2,22 +2,22 @@
 id: sec-01-03-raski-zaljev
 number: '1.3'
 title: Raški zaljev
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 1.3 Raški zaljev
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Raški zaljev, Trget und Bršica; Aquakultur, Leitungen, Missweisungsstörungen und Nutzungsgrenzen.
 
 ## Kurzbeschreibung
 
-Rt Marlera bis Plomin, Kanal Vela Vrata, Rabac und die Buchten der Ostküste.
+Raški zaljev, Trget und Bršica; Aquakultur, Leitungen, Missweisungsstörungen und Nutzungsgrenzen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Raški zaljev (44°59'N, 14°05'E) öffnet sich zwischen Rt Ubac mit Leuchtfeuer, 3,5 sm WSW von Rt Crna Punta, und Rt Mulac, 0,5 sm WSW. Die unregelmäßige, schmale und tiefe Bucht reicht etwa 6 sm nach Norden. Geankert werden kann fast überall; am besten liegt man in den geschützten Buchten der Ostseite. Etwa 0,2 sm südlich des Dorfs Trget, 4,7 sm nördlich von Rt Ubac, ankert man auf 16 m, Schlick und Kies. Am Buchtende liegt Bršica (Raša) mit kleiner Kohlenverladung. [@src-nga-pub132-2020-stand2024, Abschn. 11.45, S. 191–192]
+Der Raški zaljev (44°59'N, 14°05'E) öffnet sich zwischen Rt Ubac mit Leuchtfeuer, 3,5 sm WSW von Rt Crna Punta, und Rt Mulac, 0,5 sm WSW. Die unregelmäßige, schmale und tiefe Bucht reicht etwa 6 sm nach Norden. Geschütztere Ankerlagen sind an der Ostseite beschrieben. Ob eine konkrete Position heute nutzbar ist, hängt auch von Hafenbetrieb, Muschelzuchten, Leitungen, Konzessionen und örtlichen Verboten ab; eine allgemeine Ankererlaubnis besteht damit nicht. Etwa 0,2 sm südlich des Dorfs Trget, 4,7 sm nördlich von Rt Ubac, ankert man auf 16 m, Schlick und Kies. Am Buchtende liegt Bršica (Raša) mit kleiner Kohlenverladung.
 
 - In der Bucht sind örtliche Missweisungsstörungen gemeldet.
 - Entlang der Ufer liegen unbezeichnete Muschelzuchten.

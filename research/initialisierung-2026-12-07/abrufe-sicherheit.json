@@ -1,0 +1,20 @@
+[
+  {
+    "id": "mmpi-safety",
+    "url": "https://mmpi.gov.hr/sea/safety-of-navigation/8484",
+    "final_url": "https://mmpi.gov.hr/sea/safety-of-navigation/8484",
+    "status": 200,
+    "characters": 924,
+    "sha256": "dd8ff1e3d8186e29caaa690d73afd85921dcc88b110f930a8102df523529ceef",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "mmpi-nis",
+    "url": "https://mmpi.gov.hr/sea/nautics/nautical-information-service-nis/18290",
+    "final_url": "https://mmpi.gov.hr/sea/nautics/nautical-information-service-nis/18290",
+    "status": 200,
+    "characters": 7373,
+    "sha256": "6f7ae97faef477de60b9309eb0c17069cab23692475980bd9f69e1ab2ee11d82",
+    "date": "2026-12-07"
+  }
+]

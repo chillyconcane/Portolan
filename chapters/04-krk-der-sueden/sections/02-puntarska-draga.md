@@ -2,22 +2,22 @@
 id: sec-04-02-puntarska-draga
 number: '4.2'
 title: Puntarska draga
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 4.2 Puntarska draga
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Puntarska draga, enger Zugang, Marina Punat und Košljun.
 
 ## Kurzbeschreibung
 
-Krk-Stadt, Punat und die Bucht von Puntarska draga, Baška, Bora-Lage an der Ostseite.
+Puntarska draga, enger Zugang, Marina Punat und Košljun.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,8 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die Puntarska draga am Ende des Krčki zaljev ist ein fast geschlossenes, sandiges Becken. Der Zugang ist eng und flach, mit Tonnen und befeuerten Baken bezeichnet, und nur für kleine Fahrzeuge geeignet. [@src-nga-pub132-2020-stand2024, Abschn. 11.31, S. 187]
+Die Puntarska draga am Ende des Krčki zaljev ist ein fast geschlossenes, sandiges Becken. Der Zugang ist eng und flach, mit Tonnen und befeuerten Baken bezeichnet, und nur für kleine Fahrzeuge geeignet.
 
-**Für Yachten:** Die Marina Punat gehört zu den größten der Adria: rund 800 Plätze bis 45 m, Tiefgang bis 3 m, UKW 17, Tel. +385 51 654 111. Sie liegt bei allen Winden ausgezeichnet geschützt und hat Gastplätze; zum Tanken nach Krk-Stadt. Mitten in der Bucht liegt Košljun mit einem Franziskanerkloster aus dem 12. Jahrhundert, nur mit dem Boot erreichbar.
+### Marina Punat
 
-[QUELLE PRÜFEN: Tiefen im Zugang zur Puntarska draga nach heutiger Karte]
+Die Marina Punat bietet Liegeplätze in der Bucht. Der Betreiber ist unter Tel. +385 51 654 111 erreichbar und nennt als Übersichtslage 45°01,3'N, 14°37,6'E (Abruf Dezember 2026). Ältere Angaben zu 800 Plätzen, 45 m Maximallänge und 3 m Tiefgang sind nicht als aktuelle Liegeplatzzusage bestätigt. Vor der Einfahrt sind verfügbare Tiefe, Bootsmaße und Platzzuweisung zu klären. UKW 17 dient der Ankunft und Einweisung; Strom und Wasser sowie Festmachhilfe sind für Transitplätze angegeben (Betreiberabruf Dezember 2026). Die geschlossene Bucht ist keine Garantie gegen Windfolgen. Mitten in der Bucht liegt Košljun mit einem Franziskanerkloster aus dem 12. Jahrhundert, nur mit dem Boot erreichbar.

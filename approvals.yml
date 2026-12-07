@@ -5,7 +5,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-01-01-ueberblick
   action: granted
@@ -19,7 +20,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-01-02-rt-marlera-bis-luka-krnica
   action: granted
@@ -33,7 +35,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-01-03-raski-zaljev
   action: granted
@@ -47,7 +50,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-01-04-rt-crna-punta-bis-rabac
   action: granted
@@ -61,7 +65,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-02-01-rijecki-zaljev-und-seine-zufahrten
   action: granted
@@ -75,7 +80,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-02-02-vela-vrata
   action: granted
@@ -89,7 +95,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-02-03-rijeka
   action: granted
@@ -103,7 +110,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-02-04-martinscica-bis-bakar
   action: granted
@@ -117,7 +125,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-02-05-riviera-von-opatija
   action: granted
@@ -131,7 +140,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-03-01-ueberblick
   action: granted
@@ -145,7 +155,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-03-02-omisaljski-zaljev
   action: granted
@@ -159,7 +170,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-03-03-rt-zaglav-und-uvala-sapan
   action: granted
@@ -173,7 +185,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-03-04-tihi-kanal
   action: granted
@@ -187,7 +200,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-03-05-malinska-njivice-und-omisalj
   action: granted
@@ -201,7 +215,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-04-01-krk-stadt-und-krcki-zaljev
   action: granted
@@ -215,7 +230,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-04-02-puntarska-draga
   action: granted
@@ -229,7 +245,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-04-03-baska
   action: granted
@@ -243,7 +260,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-04-04-srednja-vrata-und-plavnik
   action: granted
@@ -257,7 +275,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-04-05-senjska-vrata
   action: granted
@@ -271,7 +290,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-05-01-vinodolski-kanal
   action: granted
@@ -285,7 +305,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-05-02-novi-vinodolski
   action: granted
@@ -299,7 +320,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-05-03-tihi-kanal
   action: granted
@@ -313,7 +335,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-06-01-ueberblick
   action: granted
@@ -327,7 +350,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-06-02-cres-stadt
   action: granted
@@ -341,7 +365,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-06-03-westkueste-im-kvarner
   action: granted
@@ -355,7 +380,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-06-04-ostkueste-im-kvarneric
   action: granted
@@ -369,7 +395,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-07-01-losinj
   action: granted
@@ -383,7 +410,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-07-02-luka-mali-losinj
   action: granted
@@ -397,7 +425,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-07-03-losinjski-kanal-und-osor
   action: granted
@@ -411,7 +440,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-07-04-unije-und-srakane
   action: granted
@@ -425,7 +455,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-07-05-unijski-kanal
   action: granted
@@ -439,7 +470,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-07-06-susak-und-galiola
   action: granted
@@ -453,7 +485,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-08-01-ueberblick
   action: granted
@@ -467,7 +500,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-08-02-rab-stadt
   action: granted
@@ -481,7 +515,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-08-03-dolin-und-barbatski-kanal
   action: granted
@@ -495,7 +530,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-08-04-westspitze-und-supetarska-draga
   action: granted
@@ -509,7 +545,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-08-05-lopar-und-suedostspitze
   action: granted
@@ -523,7 +560,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-09-01-noerdlicher-velebitski-kanal
   action: granted
@@ -537,7 +575,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-09-02-jablanac
   action: granted
@@ -551,7 +590,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-09-03-goli-sveti-grgur-und-rapski-kanal
   action: granted
@@ -565,7 +605,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-09-04-prvic-und-senjska-vrata
   action: granted
@@ -579,7 +620,8 @@ entries:
   at: '2026-12-04T15:16:22+00:00'
   by: ploeffler
   commit: d62132685e84acf739f820265831c6c659da28e7
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-09-05-senj
   action: granted
@@ -593,7 +635,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-01-01-ueberblick
   action: granted
@@ -607,7 +650,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-01-02-rt-marlera-bis-luka-krnica
   action: granted
@@ -621,7 +665,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-01-03-raski-zaljev
   action: granted
@@ -635,7 +680,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-01-04-rt-crna-punta-bis-rabac
   action: granted
@@ -649,7 +695,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-02-01-rijecki-zaljev-und-seine-zufahrten
   action: granted
@@ -663,7 +710,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-02-02-vela-vrata
   action: granted
@@ -677,7 +725,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-02-03-rijeka
   action: granted
@@ -691,7 +740,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-02-04-martinscica-bis-bakar
   action: granted
@@ -705,7 +755,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-02-05-riviera-von-opatija
   action: granted
@@ -719,7 +770,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-03-02-omisaljski-zaljev
   action: granted
@@ -733,7 +785,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-03-03-rt-zaglav-und-uvala-sapan
   action: granted
@@ -747,7 +800,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-04-02-puntarska-draga
   action: granted
@@ -761,7 +815,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-04-03-baska
   action: granted
@@ -775,7 +830,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-04-04-srednja-vrata-und-plavnik
   action: granted
@@ -789,7 +845,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-05-01-vinodolski-kanal
   action: granted
@@ -803,7 +860,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-05-02-novi-vinodolski
   action: granted
@@ -817,7 +875,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-05-03-tihi-kanal
   action: granted
@@ -831,7 +890,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-06-01-ueberblick
   action: granted
@@ -845,7 +905,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-06-02-cres-stadt
   action: granted
@@ -859,7 +920,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-06-03-westkueste-im-kvarner
   action: granted
@@ -873,7 +935,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-06-04-ostkueste-im-kvarneric
   action: granted
@@ -887,7 +950,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-07-02-luka-mali-losinj
   action: granted
@@ -901,7 +965,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-07-03-losinjski-kanal-und-osor
   action: granted
@@ -915,7 +980,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-07-04-unije-und-srakane
   action: granted
@@ -929,7 +995,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-07-05-unijski-kanal
   action: granted
@@ -943,7 +1010,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-07-06-susak-und-galiola
   action: granted
@@ -957,7 +1025,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-08-02-rab-stadt
   action: granted
@@ -971,7 +1040,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-08-03-dolin-und-barbatski-kanal
   action: granted
@@ -985,7 +1055,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-08-04-westspitze-und-supetarska-draga
   action: granted
@@ -999,7 +1070,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-08-05-lopar-und-suedostspitze
   action: granted
@@ -1013,7 +1085,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-09-01-noerdlicher-velebitski-kanal
   action: granted
@@ -1027,7 +1100,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-09-02-jablanac
   action: granted
@@ -1041,7 +1115,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-09-03-goli-sveti-grgur-und-rapski-kanal
   action: granted
@@ -1055,7 +1130,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-09-04-prvic-und-senjska-vrata
   action: granted
@@ -1069,7 +1145,8 @@ entries:
   at: '2026-12-05T04:43:53+00:00'
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-09-05-senj
   action: granted
@@ -1077,3 +1154,1011 @@ entries:
   by: ploeffler
   commit: ebaf61cd49c8221beb4be76a51c1755b12efebce
   note: content_sha256=67fac1cba2c7516dcc43b02075fcd1c7cbbead2edce68e30633a5f6786adc225
+- kind: section
+  id: sec-01-01-ueberblick
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-01-02-rt-marlera-bis-luka-krnica
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-01-02-rt-marlera-bis-luka-krnica
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-01-02-rt-marlera-bis-luka-krnica
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-01-03-raski-zaljev
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-01-03-raski-zaljev
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-01-03-raski-zaljev
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-01-04-rt-crna-punta-bis-rabac
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-01-04-rt-crna-punta-bis-rabac
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-01-04-rt-crna-punta-bis-rabac
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-02-01-rijecki-zaljev-und-seine-zufahrten
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-02-01-rijecki-zaljev-und-seine-zufahrten
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-02-01-rijecki-zaljev-und-seine-zufahrten
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-02-02-vela-vrata
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-02-02-vela-vrata
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-02-02-vela-vrata
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-02-03-rijeka
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-02-03-rijeka
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-02-03-rijeka
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-02-04-martinscica-bis-bakar
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-02-04-martinscica-bis-bakar
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-02-04-martinscica-bis-bakar
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-02-05-riviera-von-opatija
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-02-05-riviera-von-opatija
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-02-05-riviera-von-opatija
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-03-01-ueberblick
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-03-02-omisaljski-zaljev
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-03-02-omisaljski-zaljev
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-03-02-omisaljski-zaljev
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-03-03-rt-zaglav-und-uvala-sapan
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-03-03-rt-zaglav-und-uvala-sapan
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-03-03-rt-zaglav-und-uvala-sapan
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-03-04-tihi-kanal
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-03-04-tihi-kanal
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-03-04-tihi-kanal
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-03-05-malinska-njivice-und-omisalj
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-03-05-malinska-njivice-und-omisalj
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-03-05-malinska-njivice-und-omisalj
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-04-01-krk-stadt-und-krcki-zaljev
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-04-01-krk-stadt-und-krcki-zaljev
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-04-01-krk-stadt-und-krcki-zaljev
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-04-02-puntarska-draga
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-04-02-puntarska-draga
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-04-02-puntarska-draga
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-04-03-baska
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-04-03-baska
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-04-03-baska
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-04-04-srednja-vrata-und-plavnik
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-04-04-srednja-vrata-und-plavnik
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-04-04-srednja-vrata-und-plavnik
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-04-05-senjska-vrata
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-04-05-senjska-vrata
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-04-05-senjska-vrata
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-05-01-vinodolski-kanal
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-05-01-vinodolski-kanal
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-05-01-vinodolski-kanal
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-05-02-novi-vinodolski
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-05-02-novi-vinodolski
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-05-02-novi-vinodolski
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-05-03-tihi-kanal
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-05-03-tihi-kanal
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-05-03-tihi-kanal
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-06-01-ueberblick
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-06-01-ueberblick
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-06-01-ueberblick
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-06-02-cres-stadt
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-06-02-cres-stadt
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-06-02-cres-stadt
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-06-03-westkueste-im-kvarner
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-06-03-westkueste-im-kvarner
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-06-03-westkueste-im-kvarner
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-06-04-ostkueste-im-kvarneric
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-06-04-ostkueste-im-kvarneric
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-06-04-ostkueste-im-kvarneric
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-07-01-losinj
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-07-01-losinj
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-07-01-losinj
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-07-02-luka-mali-losinj
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-07-02-luka-mali-losinj
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-07-02-luka-mali-losinj
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-07-03-losinjski-kanal-und-osor
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-07-03-losinjski-kanal-und-osor
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-07-03-losinjski-kanal-und-osor
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-07-04-unije-und-srakane
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-07-04-unije-und-srakane
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-07-04-unije-und-srakane
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-07-05-unijski-kanal
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-07-05-unijski-kanal
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-07-05-unijski-kanal
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-07-06-susak-und-galiola
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-07-06-susak-und-galiola
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-07-06-susak-und-galiola
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-08-01-ueberblick
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-08-01-ueberblick
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-08-01-ueberblick
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-08-02-rab-stadt
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-08-02-rab-stadt
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-08-02-rab-stadt
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-08-03-dolin-und-barbatski-kanal
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-08-03-dolin-und-barbatski-kanal
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-08-03-dolin-und-barbatski-kanal
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-08-04-westspitze-und-supetarska-draga
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-08-04-westspitze-und-supetarska-draga
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-08-04-westspitze-und-supetarska-draga
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-08-05-lopar-und-suedostspitze
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-08-05-lopar-und-suedostspitze
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-08-05-lopar-und-suedostspitze
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-09-01-noerdlicher-velebitski-kanal
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-09-01-noerdlicher-velebitski-kanal
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-09-01-noerdlicher-velebitski-kanal
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-09-02-jablanac
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-09-02-jablanac
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-09-02-jablanac
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-09-03-goli-sveti-grgur-und-rapski-kanal
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-09-03-goli-sveti-grgur-und-rapski-kanal
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-09-03-goli-sveti-grgur-und-rapski-kanal
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-09-04-prvic-und-senjska-vrata
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-09-04-prvic-und-senjska-vrata
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-09-04-prvic-und-senjska-vrata
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
+- kind: section
+  id: sec-09-05-senj
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-09-05-senj
+  action: revoked
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: Für den beauftragten Veröffentlichungsabgleich nach regionalem Regelwerk wieder
+    geöffnet.
+- kind: writing
+  id: sec-09-05-senj
+  action: granted
+  at: '2026-12-07T17:49:48.137125+00:00'
+  by: chat
+  commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
+  note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
+    regionaler Revierbände.'
