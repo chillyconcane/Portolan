@@ -33,6 +33,9 @@ Für alle Serien gilt die [zentrale Initialisierungsfolge](PORTOLAN-REDAKTIONSRE
 
 ### Ortsbezogene Untergliederung und Ortsregister
 
+Für Punktzweck, getrennte Ansteuerungsbezüge, ausreichende praktische Positionsabdeckung und den verbindlichen Vorworthinweis gelten zusätzlich die [zentralen Positionsregeln](PORTOLAN-REDAKTIONSREGELN.md#positionsangaben-punktzweck-und-verbindlicher-hinweis-im-vorwort).
+
+
 - Längere Abschnitte mit mehreren behandelten Häfen, Buchten, Marinas oder Ankerplätzen nach deren Namen in eigene Unterabschnitte gliedern. Feingliederung tatsächlich verwenden, nicht nur aktivieren. Einzelorte ohne eigenständige weitere Inhalte nicht künstlich unterteilen.
 - Eigenständig behandelte Locations als Buch-Orte mit stabiler ID, eindeutigem Namen, gegebenenfalls Aliasnamen und Ortstyp erfassen. Stadt, Marina, Hafenbecken und Ankerplatz nicht allein wegen ähnlicher Namen gleichsetzen. Bloße beiläufige Ortsnennungen erfordern keinen eigenen Unterabschnitt.
 - Buch-Orte mit den zugehörigen Abschnitten und den konkreten Unterabschnitten nachvollziehbar verknüpfen. Soweit das native Datenmodell nur Abschnitts-IDs unterstützt, die genauere Zuordnung ergänzend maschinenlesbar mit Orts-ID, Abschnitts-ID, Dateipfad und eindeutig auffindbarer Überschrift festhalten. Diese Begleitdatei nicht als native Unterabschnittsfunktion ausgeben.

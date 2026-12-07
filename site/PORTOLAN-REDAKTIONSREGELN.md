@@ -25,6 +25,18 @@ Historische Kopien in einzelnen Buchbranches ersetzen die aktuelle zentrale Fass
 
 Diese Reihenfolge gilt für die Initialisierung sämtlicher Serien. Eine vollständige Faktenprüfung vor dem Aufteilen ist kein obligatorischer Vorlauf. Wird bereits bei der Sichtung ein wesentlicher Fehler erkannt, ihn sofort dokumentieren und keine ungesicherte Handlungsanweisung daraus übernehmen. Vorhandene Freigaben und ausdrückliche Schreib-/Wiederöffnungsfreigaben gelten unabhängig von dieser Arbeitsfolge weiter. Nachträgliche Strukturänderungen nur im nötigen Umfang vornehmen und ihre Zuordnungen nachführen; bereits nachgewiesene Prüfungen unveränderter Aussagen nicht pauschal wiederholen.
 
+
+## Positionsangaben: Punktzweck und verbindlicher Hinweis im Vorwort
+
+- In jedem Revierbuch im Vorwort knapp erläutern, dass Positionsangaben unterschiedliche Bezugspunkte bezeichnen können: Hafen-/Marinastandort, Einfahrtsfeuer, Ansteuerungstonne, Kap oder anderer benannter Punkt. Die Zahl der Nachkommastellen belegt keine entsprechende tatsächliche Genauigkeit. Quellenstand, geodätischer Bezug und Punktzweck bleiben zu prüfen; veröffentlichte Koordinaten sind keine automatisch sicheren Passierpunkte und keine vollständige Ansteuerungsanweisung. Auf aktuelle Seekarten, nautische Berichtigungen und örtliche Verhältnisse verweisen.
+- Dieser Hinweis ist verbindlich, ersetzt aber keine konkrete Quellenprüfung, korrekte Ortszuordnung oder erkennbare Kennzeichnung des jeweiligen Punktzwecks. Vorwort und dessen Freigaben nach dem regulären Buchverfahren führen.
+- Fehlt die Marina-Mittelpunktkoordinate, kann eine geeignete, eindeutig zugeordnete und belegte Ansteuerungsangabe den praktischen Positionsbedarf ausreichend abdecken. Den Mittelpunkt dann als optional führen, nicht pauschal als zwingende offene Lücke zählen. Der konkrete Bezug muss die beabsichtigte Verwendung tragen; nicht jede beiläufig genannte Landmarke genügt.
+- Standortposition und Ansteuerungsbezug strukturiert getrennt erhalten. Koordinaten eines Feuers, einer Tonne oder eines Kaps nicht als Marina-Mittelpunkt speichern; ein festes Hindernis ist kein zu überfahrender Zielpunkt. Ursprungsangabe, Quelle, Abruf-/Ausgabestand, Umrechnung, Genauigkeitsgrenzen und fehlendes Datumssystem dokumentieren. Ungeklärte widersprechende Angaben nicht mitteln oder ungeprüft auswählen.
+
+Bestätigter Ausgangstext für das Vorwort:
+
+> Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+
 ## Wesentliche gemeinsame Vorgaben
 
 - Eigenständige Herausgebersprache und genau ein gemeinsames Quellenverzeichnis am Buchende; Aussagen/Fundstellen intern nachvollziehbar belegen.
