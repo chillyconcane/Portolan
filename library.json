@@ -96,16 +96,9 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": false,
-      "pending": 1,
-      "open_pulls": {
-        "total": 1,
-        "changes": 1,
-        "chat": 0,
-        "claude": 0,
-        "other": 0
-      },
-      "updated_at": "2026-12-07T18:34:23Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "pending": 0,
+      "updated_at": "2026-12-07T22:46:24+01:00",
+      "last_commit": "GhostWriter: Änderungen übernommen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-aegypten-und-levante",
@@ -270,7 +263,7 @@
       "status": "ready",
       "current_edition": 0,
       "work_branch": "ghostwriter/buch/revier-balearen-grundlagen",
-      "author": "",
+      "author": "Peter Löffler",
       "chapters_total": 6,
       "chapters_approved": 0,
       "sections_total": 28,
@@ -283,15 +276,8 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": false,
-      "pending": 3,
-      "open_pulls": {
-        "total": 1,
-        "changes": 1,
-        "chat": 0,
-        "claude": 0,
-        "other": 0
-      },
-      "updated_at": "2026-12-07T18:34:41Z",
+      "pending": 0,
+      "updated_at": "2026-12-07T21:46:11Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -560,16 +546,9 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": false,
-      "pending": 2,
-      "open_pulls": {
-        "total": 1,
-        "changes": 1,
-        "chat": 0,
-        "claude": 0,
-        "other": 0
-      },
-      "updated_at": "2026-12-07T18:34:41Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "pending": 0,
+      "updated_at": "2026-12-07T22:46:07+01:00",
+      "last_commit": "GhostWriter: Änderungen übernommen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-costa-del-sol",
@@ -4266,21 +4245,7 @@
       "volume": 11
     }
   ],
-  "sessions": [
-    {
-      "session": "portolan-redaktion-2026-12-07",
-      "branch": "ghostwriter/chat/portolan-redaktion-2026-12-07",
-      "base": "main",
-      "project": "Portolan – bibliotheksweite Redaktion, Revierregelwerk und Buchinitialisierung",
-      "book_branch": "main",
-      "saved_at": "2026-12-07T18:41:22Z",
-      "origin": {
-        "client": "Codex"
-      },
-      "status": "open",
-      "pr": "https://github.com/chillyconcane/Portolan/pull/1085"
-    }
-  ],
+  "sessions": [],
   "series": [
     {
       "id": "ser-revier-adria",
