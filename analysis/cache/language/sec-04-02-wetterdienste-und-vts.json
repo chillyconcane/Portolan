@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "89708e075e71341e2e7169738517c3b8767a9b6126694f7872052f5bed12d77b",
+ "model": null,
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Warnungen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Vor dem Auslaufen sind der Bericht für das vorgesehene Seegebiet und die zugehörigen Warnungen",
+   "where": "3.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Teilnahme“ 4× innerhalb von 80 Wörtern",
+   "quote": "Das Benutzerhandbuch nennt eine verpflichtende Teilnahme für Schiffe ab einer Bruttoraumzahl (BRZ) von 300",
+   "where": "3.2"
+  }
+ ]
+}

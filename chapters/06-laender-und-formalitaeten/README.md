@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Arbeitsfassung aus den Grundlagenbänden der Adria.
+Schengen-Raum und Außengrenzen, Staatsangehörigkeit und Aufenthaltsstatus der Crew sowie getrennte Schiffs-, Zulassungs- und Zollfragen.
 
 ## Ziel des Kapitels
 
-Grundlagen nachvollziehbar darstellen und den Quellenstand kennzeichnen.
+Gemeinsame Schengen-Einreiseregeln nach Fahrtverlauf und persönlichem Crewstatus anwenden und von Flagge, Zulassung, Zollstatus und örtlichen Schiffsverfahren unterscheiden.
 
 ## Abschnitte
 
@@ -20,4 +20,4 @@ Grundlagen nachvollziehbar darstellen und den Quellenstand kennzeichnen.
 
 ## Kapitelzusammenführung
 
-In Arbeit; inhaltlicher Abgleich und Prüfung noch nicht abgeschlossen.
+Schengen-Systematik am 07.12.2026 vereinheitlicht und redaktionell geprüft. Vollständiger heutiger Rechts-/Länder-/Verfahrensabgleich weiterhin offen; keine formalen Abschlüsse.

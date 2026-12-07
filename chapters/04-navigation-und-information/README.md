@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Arbeitsfassung aus den Grundlagenbänden der Adria.
+Karten und Berichtigungen, Wetter- und Verkehrsdienste sowie nutzbare Informationswege mit und ohne Internet.
 
 ## Ziel des Kapitels
 
-Grundlagen nachvollziehbar darstellen und den Quellenstand kennzeichnen.
+Für die Route geeignete Informationsquellen finden, Zuständigkeit und Aktualität beurteilen und unterschiedliche Verbreitungswege unterscheiden.
 
 ## Abschnitte
 
@@ -14,7 +14,7 @@ Grundlagen nachvollziehbar darstellen und den Quellenstand kennzeichnen.
 |---|---|---|
 | 3.1 | Seekarten und Nachrichten für Seefahrer | `writing` |
 | 3.2 | Wetterdienste und Verkehrsdienste | `writing` |
-| 3.3 | Offline und Online | `planned` |
+| 3.3 | Offline und Online | `writing` |
 
 ## Kapitelstatus
 
@@ -22,4 +22,4 @@ Grundlagen nachvollziehbar darstellen und den Quellenstand kennzeichnen.
 
 ## Kapitelzusammenführung
 
-In Arbeit; inhaltlicher Abgleich und Prüfung noch nicht abgeschlossen.
+Vollständiger Aussagenabgleich, Lektorat und Schlusskorrektur am 07.12.2026 bestanden; keine offenen Manuskriptbefunde. Redaktionell zur Autorenabnahme bereit. Abschnitts-/Kapitelabschluss und Übernahme stehen gesondert aus. Keine Drucklayoutprüfung.

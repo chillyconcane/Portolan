@@ -1,0 +1,22 @@
+bericht: editorial/kapitel-4-bearbeitung-2026-12-07.md
+befunde:
+- id: b-001
+  abschnitt: sec-05-02-schutzgebiete-verkehrstrennungsgebiete
+  art: aufbau
+  schweregrad: blockierend
+  befund: 4.2 „Schutzgebiete/Verkehrstrennungsgebiete“ fehlt als Manuskript; keine
+    Schreibfreigabe vorhanden.
+  richtung: Schreibfreigabe im aktualisierten Arbeitsstand vorhanden; Manuskript ausgearbeitet
+    und Kapitel vollständig nachgeprüft.
+  status: erledigt
+- id: b-002
+  abschnitt: book
+  art: fakt
+  schweregrad: mittel
+  befund: Kein vollständiger aktueller Schutzgebiets-/Verkehrsregelabgleich und kein
+    vollständiger Primär-/Zweitquellenabgleich. Öffentlich abrufbare HHI-Internetmeldungen
+    sind nach Herausgeberhinweis kein Ersatz amtlicher Produkte und des Küstenfunkempfangs.
+  richtung: Vorhandene Kapitel-4-Aussagen am 7.12.2026 vollständig abgeglichen und
+    erforderliche Korrekturen umgesetzt; NN 40/2026 und amtliche KVR-Archivfassung
+    einbezogen. Siehe kapitel-4-veroeffentlichungspruefung-2026-12-07.md.
+  status: erledigt

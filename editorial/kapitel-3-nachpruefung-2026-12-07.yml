@@ -1,0 +1,12 @@
+bericht: editorial/kapitel-3-nachpruefung-2026-12-07.md
+befunde:
+- id: b-001
+  abschnitt: book
+  art: fakt
+  schweregrad: mittel
+  befund: Vollständiger Original-/Rechtsquellen- und Zweitquellenabgleich des Kapitels
+    bleibt unvollständig.
+  richtung: Für die vorhandenen Kapitel-3-Aussagen am 7.12.2026 vollständig abgeglichen
+    und erforderliche Korrekturen umgesetzt; siehe kapitel-3-veroeffentlichungspruefung-2026-12-07.md.
+    Keine rückwirkende Änderung des damaligen Prüfergebnisses.
+  status: erledigt

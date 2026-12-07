@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "1b38011025fc7e5267d59518c7c3f58827f8e2ecd7eb4fe067d8939d22354942",
+ "model": null,
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Karten“ 3× innerhalb von 80 Wörtern",
+   "quote": "Karten und Berichtigungsstand",
+   "where": "3.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Radio“ 4× innerhalb von 80 Wörtern",
+   "quote": "Die kroatischen Küstenfunkstellen Rijeka Radio, Split Radio und Dubrovnik Radio verbreiten solche Sicherheitsinformationen über",
+   "where": "3.1"
+  }
+ ]
+}

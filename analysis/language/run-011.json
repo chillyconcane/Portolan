@@ -1,0 +1,21 @@
+{
+ "kind": "language",
+ "scope": "4",
+ "run": "run-011",
+ "created_at": "2026-12-07T10:19:51+00:00",
+ "result_digest": "d2bbb0dfb85885d3084109d48e2cd2a21177e714b849f134cd644e4fbff0c54b",
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Verkehrsrichtung“ 3× innerhalb von 80 Wörtern",
+   "quote": "Wer einen Einbahnweg benutzt, folgt der allgemeinen Verkehrsrichtung und hält sich soweit möglich von",
+   "where": "4.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„möglichst“ 3× innerhalb von 80 Wörtern",
+   "quote": "möglichst",
+   "where": "4.2"
+  }
+ ]
+}

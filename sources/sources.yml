@@ -766,3 +766,364 @@ references:
   note: Einschlägige Einleitung zu Eastern und Western Adriatic Current für den Faktenabgleich von Kapitel 2 gelesen; kein Beleg für sämtliche lokalen Stromangaben und keine vollständige methodische Begutachtung.
   gw:
     kind: web
+
+- id: src-iim-catalogue
+  type: webpage
+  title: 'Istituto Idrografico della Marina: Karten und nautische Veröffentlichungen'
+  URL: https://www.istitutoidrografico.it/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Am 07.12.2026 direkt gelesen; Prüfumfang und Grenzen im Quellenabgleich Kapitel
+    3–5 dokumentiert.
+  gw:
+    kind: web
+
+- id: src-hhi-ntm
+  type: webpage
+  title: Notices to Mariners
+  URL: https://www.hhi.hr/en/e-services/notice-to-mariners
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Am 07.12.2026 direkt gelesen; Prüfumfang und Grenzen im Quellenabgleich Kapitel
+    3–5 dokumentiert.
+  gw:
+    kind: web
+
+- id: src-hhi-rnw
+  type: webpage
+  title: Radio Navigational Warnings
+  URL: https://www.hhi.hr/en/e-services/radio-navigational-warnings
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Am 07.12.2026 direkt gelesen; Prüfumfang und Grenzen im Quellenabgleich Kapitel
+    3–5 dokumentiert.
+  gw:
+    kind: web
+
+- id: src-koper-vts-manual
+  type: webpage
+  title: Koper VTS User’s Manual
+  URL: https://www.gov.si/assets/organi-v-sestavi/URSP/Dokumenti/VTS/Koper-VTS-Users-Manual.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Am 07.12.2026 direkt gelesen; Prüfumfang und Grenzen im Quellenabgleich Kapitel
+    3–5 dokumentiert.
+  gw:
+    kind: web
+
+- id: src-si-entry
+  type: webpage
+  title: Entry and residence
+  URL: https://www.gov.si/en/topics/entry-and-residence/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Am 07.12.2026 direkt gelesen; Prüfumfang und Grenzen im Quellenabgleich Kapitel
+    3–5 dokumentiert.
+  gw:
+    kind: web
+
+- id: src-si-maritime
+  type: webpage
+  title: Slovenian Maritime Administration
+  URL: https://www.gov.si/en/state-administration/bodies-within-ministries/slovenian-maritime-administration/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Am 07.12.2026 direkt gelesen; Prüfumfang und Grenzen im Quellenabgleich Kapitel
+    3–5 dokumentiert.
+  gw:
+    kind: web
+
+- id: src-hr-nautics-guidance
+  type: webpage
+  title: 'Nautics: Informationen und anerkannte Befähigungsnachweise'
+  URL: https://mmpi.gov.hr/sea/nautics/nautics/8462
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Am 07.12.2026 direkt gelesen; Prüfumfang und Grenzen im Quellenabgleich Kapitel
+    3–5 dokumentiert.
+  gw:
+    kind: web
+
+- id: src-me-yachts
+  type: webpage
+  title: Department for Yacht Technical Inspections and Yacht Registry
+  URL: https://www.gov.me/en/article/division-for-technical-survey-and-registration-of-yachts
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Am 07.12.2026 direkt gelesen; Prüfumfang und Grenzen im Quellenabgleich Kapitel
+    3–5 dokumentiert.
+  gw:
+    kind: web
+
+- id: src-me-reporting
+  type: webpage
+  title: Vessel Reporting and Technical Maintenance Sector
+  URL: https://www.gov.me/en/article/vessel-pre-arrival-information-and-technical-maintence-sector
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Am 07.12.2026 direkt gelesen; Prüfumfang und Grenzen im Quellenabgleich Kapitel
+    3–5 dokumentiert.
+  gw:
+    kind: web
+
+- id: src-noonsite-italy
+  type: webpage
+  title: 'Italy: Informationen für Segler'
+  URL: https://www.noonsite.com/place/italy/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Am 07.12.2026 direkt gelesen; Prüfumfang und Grenzen im Quellenabgleich Kapitel
+    3–5 dokumentiert.
+  gw:
+    kind: web
+
+- id: src-aa-bih
+  type: webpage
+  title: 'Bosnien und Herzegowina: Reise- und Sicherheitshinweise'
+  URL: https://www.auswaertiges-amt.de/de/reiseundsicherheit/bosnienundherzegowinasicherheit-207694
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Am 07.12.2026 direkt gelesen; Prüfumfang und Grenzen im Quellenabgleich Kapitel
+    3–5 dokumentiert.
+  gw:
+    kind: web
+
+- id: src-telascica-rules
+  type: webpage
+  title: Pravila ponašanja u parku
+  URL: https://pp-telascica.hr/pravila-ponasanja-u-parku/
+  author:
+  - literal: Javna ustanova Park prirode Telašćica
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Verhaltensregeln direkt gelesen. Keine unveränderte Gültigkeit für andere
+    Schutzgebiete oder künftige Besuche abgeleitet.
+  gw:
+    kind: web
+
+- id: src-hr-navigation-rules-2025
+  type: webpage
+  title: Pravilnik o sigurnosti pomorske plovidbe, NN 52/2025
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2025_03_52_685.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Artikel 13 zur Verkehrstrennung direkt gelesen. Grundfassung 2025, keine vollständige
+    rechtliche Konsolidierung aller späteren Änderungen.
+  gw:
+    kind: web
+
+- id: src-imo-vts-1158
+  type: report
+  title: Guidelines for Vessel Traffic Services, Resolution A.1158(32)
+  author:
+  - literal: International Maritime Organization
+  issued:
+    date-parts:
+    - - 2021
+      - 12
+      - 15
+  URL: https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.1158(32).pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: "Original-PDF direkt gelesen, insbesondere Anhang Ziff. 2, 3, 6 und 7; allgemeine Leitlinie, kein Ersatz nationaler Teilnahmevorschriften. SHA-256 2673206c70059692fc2f34cb1f529b28e24f063ea2ebca99a52ae222c255c3e4."
+  gw:
+    kind: web
+
+- id: src-hr-navigation-amendment-2026
+  type: legislation
+  title: Änderung der kroatischen Verordnung zur Sicherheit der Seeschifffahrt, NN 40/2026-495
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2026_04_40_495.html
+  issued:
+    date-parts:
+    - - 2026
+      - 4
+      - 17
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: "Änderungstext direkt gelesen: Art. 13 der Grundverordnung bleibt unverändert; Änderung von Art. 53 Abs. 7 und Gebietsregeln beachtet. Keine vollständige Rechtsberatung. SHA-256 411f3179d68449f611bf42916d6ea8bde39b3b1f99538fa72c1798bc4ed4715d."
+  gw:
+    kind: web
+
+- id: src-elwis-kvr10
+  type: webpage
+  title: KVR Regel 10 – Verkehrstrennungsgebiete
+  author:
+  - literal: Wasserstraßen- und Schifffahrtsverwaltung des Bundes
+  URL: https://web.archive.org/web/20230130202054id_/https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/KVR/Teil-B/Abschnitt-I/Regel-10/Regel-10-node.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: "Archivierte Behördenfassung vom 30.1.2023, Seitenstand 1.6.1983; insbesondere Kielrichtung beim Queren und Begriff Einbahnweg direkt gelesen. Gegenabgleich mit kroatischem Art. 13 (NN 52/2025 und Änderung NN 40/2026); keine behauptete Live-Abfrage der heutigen ELWIS-Seite. SHA-256 41378e664a4200cab3293e584847319096e76b3f156e0ba89897d5afec1d81b3."
+  gw:
+    kind: web
+
+- id: src-eu-travel-citizens-2025
+  type: webpage
+  title: Travel documents for EU nationals
+  URL: https://web.archive.org/web/20251229105359id_/https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Archivfassung vom 29.12.2025; Seitenprüfung laut Herausgeber 3.7.2025. Amtliche
+    Reiseinformation, keine heutige Live-Abfrage. Übertragene Antwort gzip-dekomprimiert
+    und Fachtext gelesen. SHA-256 der übertragenen Antwort 402df2e7caba57315f9bab26ef76b038719bec4ae114bbbe6163bdf125df5727.
+  gw:
+    kind: web
+
+- id: src-eu-travel-non-eu-2025
+  type: webpage
+  title: Travel documents for non-EU nationals
+  URL: https://web.archive.org/web/20251229094135id_/https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_en.htm
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Archivfassung vom 29.12.2025; Seitenprüfung laut Herausgeber 10.6.2025. Schengen-Länder
+    und gewöhnliche Kurzaufenthalte; keine vollständige Einreiseauskunft für Nicht-Schengen-Staaten.
+    Übertragene Antwort gzip-dekomprimiert und Fachtext gelesen. SHA-256 der übertragenen
+    Antwort f382a9be5e9cc429ffbef262f9d9c28045e3eb8f0e13cfd9c445286a0887b192.
+  gw:
+    kind: web
+
+- id: src-schengen-code-2024
+  type: legislation
+  title: Schengen Borders Code, Regulation (EU) 2016/399, consolidated 10 July 2024
+  URL: https://web.archive.org/web/20251010100029id_/https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0399-20240710
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Konsolidierung 10.7.2024, archiviert 10.10.2025. Art. 2, 3, 6 und Anhang VI
+    3.2.4–3.2.6 direkt gelesen. Keine bestätigte vollständige Rechtskonsolidierung
+    bis Dezember 2026. Übertragene Antwort gzip-dekomprimiert und Fachtext gelesen.
+    SHA-256 der übertragenen Antwort c5069674f66d1a4efc0cdcb4fd548851d1e7a96803cabc74e6138acf348d8b9c.
+  gw:
+    kind: web
+
+- id: src-ucc-2013
+  type: legislation
+  title: Union Customs Code, Regulation (EU) No 952/2013
+  URL: https://web.archive.org/web/20260123162621id_/https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0952
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Ursprüngliche Fassung 2013, archiviert 23.1.2026. Nur Art. 5 Nr. 22–24 und
+    Art. 250 zur begrifflichen Trennung ausgewertet; keine heutige Gebiets-/Fristenliste
+    oder vollständige Yacht-Zollanleitung daraus abgeleitet. Übertragene Antwort gzip-dekomprimiert
+    und Fachtext gelesen. SHA-256 der übertragenen Antwort 58c68a002dd7ebfcccd6d51f87e72a6a9b973b6e5a91eaf3646975d881a72f76.
+  gw:
+    kind: web
+
+- id: src-hr-recognised-certificates-2026
+  type: webpage
+  title: Recognised certificates for operating Croatian flag boats and yachts
+  URL: https://mmpi.gov.hr/UserDocsImages/dokumenti/MORE/More%205_26/TABLICE%20MoU%20HR-EN%2021-5_26/TBL-%20MoU%20ENG%2021-5_26.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Auf der Ministeriumsseite aktuell verlinkte Liste, Dateistand 21.5.2026. Kopf/Geltungsbereich
+    und Unterschiede der Berechtigungen geprüft; keine Vollprüfung sämtlicher Länderzeilen.
+    SHA-256 der übertragenen Antwort a8c32a77dc5f2ffefac493b4dbf06b21e2ee69fc9062b8d5a4a97e2df3b226e8.
+  gw:
+    kind: web
+
+- id: src-hr-enautika-renewal-2024
+  type: webpage
+  title: Buy vignette online – Annual Renewal
+  URL: https://mmpi.gov.hr/UserDocsImages/dokumenti/MORE/More%207_24/eNautikaENG%2019-7_24.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Ministeriums-PDF im Verzeichnis Juli 2024, weiterhin auf der Nautikseite verlinkt;
+    erste Seite per OCR gelesen. Keine Bestätigung sämtlicher heutigen Funktionen
+    oder eines Erstanlaufverfahrens. SHA-256 der übertragenen Antwort 2f96d57da0f5fd1cbdc6b3963dce024017f2dad3a446af297e5837826e1b3e94.
+  gw:
+    kind: web
+
+- id: src-si-mnsw
+  type: webpage
+  title: Maritime National Single Window
+  URL: https://www.gov.si/en/registries/services/mnsw/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Direkt gelesene Dienstbeschreibung der Seeverwaltung. Keine allgemeine Meldepflicht
+    jeder privaten Sportyacht aus der Portalbeschreibung abgeleitet. SHA-256 der übertragenen
+    Antwort 090d9104d6c01236d8e84c9a90327e2ea1535a515184f3253ac45d66c3cd6a35.
+  gw:
+    kind: web
+
+- id: src-eu-temp-admission-2015
+  type: legislation
+  title: Delegated Regulation (EU) 2015/2446 – Temporary admission of means of transport
+  URL: https://web.archive.org/web/20240411230330id_/https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32015R2446
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Originalfassung 2015, Archivabruf 11.4.2024. Art. 212, 214–216 als Grundlage
+    der Unterscheidung Registrierung/Ansässigkeit/Nutzung gelesen; keine vollständige
+    Rechtskonsolidierung Dezember 2026 oder allgemeine Frist daraus behauptet. SHA-256
+    der übertragenen Antwort be17452ea529ae5a9803418d4097f3427eb473f37abb7356b8492711f3537f6d.
+  gw:
+    kind: web

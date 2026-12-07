@@ -2,18 +2,18 @@
 
 ## Kurzbeschreibung
 
-Arbeitsfassung aus den Grundlagenbänden der Adria.
+Gefahren und aktuelle Warnungen, Ankerverbote, Schutzgebietsauflagen und Verkehrstrennung auf die Törnplanung beziehen.
 
 ## Ziel des Kapitels
 
-Grundlagen nachvollziehbar darstellen und den Quellenstand kennzeichnen.
+Gefahrenlagen und örtliche Einschränkungen anhand aktueller Veröffentlichungen beurteilen.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 4.1 | Gefahren und aktuelle Warnungen | `writing` |
-| 4.2 | Schutzgebiete/Verkehrstrennungsgebiete | `planned` |
+| 4.2 | Schutzgebiete/Verkehrstrennungsgebiete | `writing` |
 
 ## Kapitelstatus
 
@@ -21,4 +21,4 @@ Grundlagen nachvollziehbar darstellen und den Quellenstand kennzeichnen.
 
 ## Kapitelzusammenführung
 
-In Arbeit; inhaltlicher Abgleich und Prüfung noch nicht abgeschlossen.
+Vollständiger Aussagenabgleich, Lektorat und Schlusskorrektur am 07.12.2026 bestanden; keine offenen Manuskriptbefunde. Zur Autorenabnahme bereit. Keine formalen Abschlüsse, Übernahme oder Drucklayoutprüfung.

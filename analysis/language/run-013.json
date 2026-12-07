@@ -1,0 +1,39 @@
+{
+ "kind": "language",
+ "scope": "5",
+ "run": "run-013",
+ "created_at": "2026-12-07T10:28:33+00:00",
+ "result_digest": "2cd08a09143bac4d4405a34e57e04ec7cf6ce0f770d670e775b7bc75c4e26589",
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "| Personengruppe | Für die Törnvorbereitung zu prüfen | |---|---| | EU-Bürger | Gültiger",
+   "where": "5.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 75 Wörtern",
+   "quote": "| Fahrt und Besatzung | Personen | Schiff | |---|---|---| | Italien–Slowenien–Kroatien ohne Drittlandsanlauf",
+   "where": "5.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Kroatien“ 3× innerhalb von 80 Wörtern",
+   "quote": "Italien, Slowenien und Kroatien gehören zum Schengen-Raum.",
+   "where": "5.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„prüfen“ 3× innerhalb von 80 Wörtern",
+   "quote": "prüfen",
+   "where": "5.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Verfahren“ 3× innerhalb von 80 Wörtern",
+   "quote": "Verfahren",
+   "where": "5.1"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+bericht: editorial/kapitel-4-nachpruefung-2026-12-07.md
+befunde:
+- id: b-001
+  abschnitt: book
+  art: fakt
+  schweregrad: mittel
+  befund: Vollständiger Original-/Rechtsquellen- und Zweitquellenabgleich des Kapitels
+    bleibt unvollständig.
+  richtung: Vorhandene Kapitel-4-Aussagen am 7.12.2026 vollständig abgeglichen und
+    erforderliche Korrekturen umgesetzt; NN 40/2026 und amtliche KVR-Archivfassung
+    einbezogen. Siehe kapitel-4-veroeffentlichungspruefung-2026-12-07.md.
+  status: erledigt

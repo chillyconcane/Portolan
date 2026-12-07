@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "779d3868d8670fd9d0b31decab4d27e0981b7ffe1db8f251be28c9a7e0326e94",
+ "model": null,
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Verkehrsrichtung“ 3× innerhalb von 80 Wörtern",
+   "quote": "Wer einen Einbahnweg benutzt, folgt der allgemeinen Verkehrsrichtung und hält sich soweit möglich von",
+   "where": "4.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„möglichst“ 3× innerhalb von 80 Wörtern",
+   "quote": "möglichst",
+   "where": "4.2"
+  }
+ ]
+}
