@@ -2,22 +2,22 @@
 id: sec-03-03-izola
 number: '3.3'
 title: Izola
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 3.3 Izola
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Lage und Nutzung des kleinen Hafens von Izola.
 
 ## Kurzbeschreibung
 
-Grenzübergang auf See, Handelshafen und Marina Koper, Izola, Einklarieren in Slowenien.
+Lage und Nutzung des kleinen Hafens von Izola.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

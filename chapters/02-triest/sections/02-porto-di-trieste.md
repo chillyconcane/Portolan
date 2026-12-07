@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Triester Hafenteile, Verkehrswege, Landmarken, Bora, Wasserstandsänderungen und Hindernisse.
 
 ## Kurzbeschreibung
 
-Ansteuerung, Sistiana, Häfen und Marinas der Stadt, Verkehrstrennung und Berufsschifffahrt, Bora-Lage.
+Triester Hafenteile, Verkehrswege, Landmarken, Bora, Wasserstandsänderungen und Hindernisse.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Triest (45°39'N, 13°46'E) ist einer der größten Häfen der Adria und hat eine Freihandelszone. Der Hafen gliedert sich von Nord nach Süd in Porto Franco Vecchio, den alten Stadthafen Porto Doganale zwischen Molo IV und Molo Fratelli Bandiera, der von Passagierschiffen, Fischern und Sportbooten genutzt wird, und Porto Franco Nuovo mit den großen Umschlaganlagen bis zur Baia di Muggia. Abgesetzte Wellenbrecher schützen die Hafenteile. [@src-nga-pub131-2025, Abschn. 20.21, S. 475–480]
+Triest (45°39'N, 13°46'E) ist einer der größten Häfen der Adria und hat eine Freihandelszone. Der Hafen gliedert sich von Nord nach Süd in Porto Franco Vecchio, den alten Stadthafen Porto Doganale zwischen Molo IV und Molo Fratelli Bandiera, der von Passagierschiffen, Fischern und Sportbooten genutzt wird, und Porto Franco Nuovo mit den großen Umschlaganlagen bis zur Baia di Muggia. Abgesetzte Wellenbrecher schützen die Hafenteile.
 
 ### Ansteuerung
 
@@ -35,12 +35,16 @@ Dunst verdeckt die Landmarken oft, bis man nahe heran ist; bei klarem Wetter sin
 
 ### Fahrwasser
 
-Die Berufsschifffahrt läuft über den Canale Nord ein, Tanker über den Canale Sud zur Baia di Muggia. Den Canale Nord darf man nach der Vorlage nur mit Lotse an Bord oder nach Rücksprache mit der Lotsenstation queren (Stand 2011). Der Hafen arbeitet auf UKW-Kanal 14 (Lotsen) und 16 (Operations Center). In den Zufahrten sind häufig viele Fischerboote unterwegs.
+Die Berufsschifffahrt läuft über den Canale Nord ein, Tanker über den Canale Sud zur Baia di Muggia. Für das Queren des Canale Nord ist eine vorherige Abstimmung mit der Lotsenstation beschrieben; alternativ muss ein Lotse an Bord sein (2025). Die konkrete Freigabe für eine Yacht ist vor Ort einzuholen. Der Hafen arbeitet auf UKW-Kanal 14 (Lotsen) und 16 (Operations Center). In den Zufahrten sind häufig viele Fischerboote unterwegs.
+
+### Triest VTS
+
+Für Triest VTS ist die Teilnahme ab 300 BRZ oder 45 m Schiffslänge vorgeschrieben (Beschreibungsstand 2025). Meldungen laufen auf UKW-Kanal 11. Die Lotsenstation auf Kanal 14 und das Operations Center auf Kanal 16 erfüllen andere Aufgaben; die Kanäle sind nicht austauschbar. Die aktuelle örtliche Anweisung für die konkrete Yacht bleibt gesondert zu klären.
 
 ### Wind und Wasserstand
 
-Im Winter und Spätherbst weht die Bora im Golf von Triest am stärksten in der Nähe des Hafens. Sie kann den Wasserstand um 1,2 bis 1,5 m absenken. Der Tidenhub beträgt etwa 0,6 m bei Springzeit und 0,5 m bei Nippzeit. Der Strom in der Hafeneinfahrt ist meist unbedeutend und erreicht selten 1 kn.
+Im Winter und Spätherbst weht die Bora im Golf von Triest am stärksten in der Nähe des Hafens. Sie kann den Wasserstand um 1,2 bis 1,5 m absenken. Für Hochwasser sind etwa 0,6 m bei Springzeit und 0,5 m bei Nippzeit angegeben; diese Werte dürfen ohne gesicherten Bezugsstand nicht als Tidenhub oder verfügbare Wassertiefe verwendet werden. Der Strom in der Hafeneinfahrt ist meist unbedeutend und erreicht selten 1 kn.
 
 ### Hindernisse
 
-Die Wasserleitung am Grund zwischen Triest und Duino (siehe 2.1) und eine Abwasserleitung, die 2,5 sm nach WNW aus dem Hafen führt; in ihrer Nähe sind Ankern und Fischen verboten. 1,2 sm SW des Faro della Vittoria liegt ein ehemaliges Versenkungsgebiet für Munition, 0,5 sm NW des nördlichen Wellenbrechers ein Wrack auf 16 m.
+Zwischen Triest und Duino liegt eine Wasserleitung am Grund (1.6). Eine Abwasserleitung führt 2,5 sm nach WNW aus dem Hafen; in ihrer Nähe sind Ankern und Fischen verboten. 1,2 sm SW des Faro della Vittoria liegt ein ehemaliges Versenkungsgebiet für Munition, 0,5 sm NW des nördlichen Wellenbrechers ein Wrack auf 19,5 m (Beschreibungsstand 2025).

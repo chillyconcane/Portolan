@@ -1,0 +1,131 @@
+[
+  {
+    "id": "aci-umag",
+    "url": "https://aci-marinas.com/marina/aci-umag/",
+    "error": "The read operation timed out",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "aci-rovinj",
+    "url": "https://aci-marinas.com/marina/aci-rovinj/",
+    "error": "The read operation timed out",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "aci-pula",
+    "url": "https://aci-marinas.com/marina/aci-pula/",
+    "error": "The read operation timed out",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "aci-pomer",
+    "url": "https://aci-marinas.com/marina/aci-pomer/",
+    "error": "The read operation timed out",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "brijuni-nautical",
+    "url": "https://www.np-brijuni.hr/en/plan-your-visit/nautical-tourism",
+    "final_url": "https://np-brijuni.hr/en/plan-your-visit/nautical-tourism",
+    "status": 404,
+    "characters": 1587,
+    "sha256": "5f4363017b336a4ac6273a01a6282aeb425775454ea599d99e692b49c596d1b9",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "govsi-maritime",
+    "url": "https://www.gov.si/en/state-authorities/bodies-within-ministries/slovenian-maritime-administration/",
+    "final_url": "https://www.gov.si/en/state-administration/bodies-within-ministries/slovenian-maritime-administration/",
+    "status": 200,
+    "characters": 4473,
+    "sha256": "f6d69d9ffa7b1a4465df02ca82327f43ae1a981f2ba1e4c7ded382f62bdede58",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "govsi-vts",
+    "url": "https://www.gov.si/en/topics/vessel-traffic-service/",
+    "final_url": "https://www.gov.si/en/topics/vessel-traffic-service/",
+    "status": 404,
+    "characters": 199,
+    "sha256": "0d9adf2170300683b9c8c2358fed5828e428b83bccc30046aa0a4297e9a39413",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "nautica",
+    "url": "https://nauticahotels.com/marina/",
+    "final_url": "https://nauticahotels.com/marina/",
+    "status": 404,
+    "characters": 539,
+    "sha256": "0e3101eb5fb4aebd20c8a05968485877e7d9ec944544834e8b551673138fe378",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "portoroz",
+    "url": "https://www.marinap.si/en/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "izola",
+    "url": "https://www.marinaizola.com/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "monfalcone",
+    "url": "https://www.marinamonfalcone.com/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "sanrocco",
+    "url": "https://www.d-marin.com/en/marinas/porto-san-rocco/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "san-giusto",
+    "url": "https://www.marinasangiusto.it/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "veruda",
+    "url": "https://www.marina-veruda.hr/en/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "polesana",
+    "url": "https://www.marinapolesana.com/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "grado",
+    "url": "https://grado.it/en/discover-grado/nautical-services-and-marinas/useful-information-for-yachtsmen",
+    "final_url": "https://grado.it/en/discover-grado/nautical-services-and-marinas/useful-information-for-yachtsmen",
+    "status": 200,
+    "characters": 1405,
+    "sha256": "94cc137483b5291f3766def1a416762f2d2241425112a927c7e34c7a262ce22a",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "hhi",
+    "url": "https://www.hhi.hr/en/",
+    "final_url": "https://www.hhi.hr/en/",
+    "status": 200,
+    "characters": 2560,
+    "sha256": "46da64e02e4555863276d03874391c21df433f82f6e212223cce77b2f0b98683",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "mmpi-navigation",
+    "url": "https://mmpi.gov.hr/sea/nautics/8462",
+    "final_url": "https://mmpi.gov.hr/sea/nautics/8462",
+    "status": 200,
+    "characters": 2427,
+    "sha256": "7092ee20c255e7d9016ecfe800bfa4e323b8ddbf8f00eb9514872ea685de8339",
+    "date": "2026-12-07"
+  }
+]

@@ -2,22 +2,22 @@
 id: sec-10-01-westkueste-istriens-im-ueberblick
 number: '10.1'
 title: Westküste Istriens im Überblick
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 10.1 Westküste Istriens im Überblick
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Küstenform, Landschaft und vorgelagerte Gefahren Westistriens.
 
 ## Kurzbeschreibung
 
-Rt Kamenjak, Bucht von Medulin mit Untiefen, Ankerplätze, Übergang zum Kvarner bei Rt Marlera.
+Küstenform, Landschaft und vorgelagerte Gefahren Westistriens.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

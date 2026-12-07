@@ -2,22 +2,22 @@
 id: sec-05-03-luka-dajla
 number: '5.3'
 title: Luka Dajla
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.3 Luka Dajla
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Luka Dajla, Riff, kleiner Steg und Ankerlage beim Kloster.
 
 ## Kurzbeschreibung
 
-Rt Savudrija, Umag als Einklarierungshafen, Novigrad und Mirna-Mündung, Untiefen vor der Küste.
+Luka Dajla, Riff, kleiner Steg und Ankerlage beim Kloster.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,4 +27,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Rt Dajla (45°21'N, 13°32'E) liegt 2 sm NNW von Novigrad; die Küste dazwischen ist flach und frei von Gefahren. Die kleine Luka Dajla zwischen Rt Dajla und Rt Komun eignet sich für kleine Fahrzeuge. Nahe dem südlichen Einfahrtskap steht ein auffälliges Kloster. Ein Riff reicht etwa 0,3 sm nach NW von Rt Dajla; eine Tonne bezeichnet sein Ende. Am Nordostufer liegt ein kleiner Steg mit 3,9 m Tiefe am Kopf. Ortskundige kleine Fahrzeuge ankern dicht nördlich des Klosters auf 6 bis 8 m. [@src-nga-pub131-2025, Abschn. 20.17, S. 472]
+Rt Dajla (45°21'N, 13°32'E) liegt 2 sm NNW von Novigrad; die Küste dazwischen ist flach und frei von Gefahren. Die kleine Luka Dajla zwischen Rt Dajla und Rt Komun eignet sich für kleine Fahrzeuge. Nahe dem südlichen Einfahrtskap steht ein auffälliges Kloster. Ein Riff reicht etwa 0,3 sm nach NW von Rt Dajla; eine Tonne bezeichnet sein Ende. Am Nordostufer liegt ein kleiner Steg mit 3,9 m Tiefe am Kopf. Ortskundige kleine Fahrzeuge ankern dicht nördlich des Klosters auf 6 bis 8 m.

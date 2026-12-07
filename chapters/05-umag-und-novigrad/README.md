@@ -2,13 +2,11 @@
 
 ## Kurzbeschreibung
 
-Rt Savudrija, Umag als Einklarierungshafen, Novigrad und Mirna-Mündung, Untiefen vor der Küste.
+Rt Savudrija, Leuchtturm, Wracks und vorgelagerte Gefahren bis Umag. Luka Umag, Paklena-Untiefe und Ankunft in der ACI Marina Umag. Luka Dajla, Riff, kleiner Steg und Ankerlage beim Kloster. Luka Novigrad, Marina Nautica, Zufahrtsuntiefen und Hafenfeuer. Luka Mirna, Ufer, Plićina Val, Windoffenheit und ungeklärte örtliche Ankerregeln.
 
 ## Ziel des Kapitels
 
-![](bild:img-02-05-umag-lageplan)
-
-Die Nordwestecke Istriens erschließen.
+Rt Savudrija, Leuchtturm, Wracks und vorgelagerte Gefahren bis Umag. Luka Umag, Paklena-Untiefe und Ankunft in der ACI Marina Umag. Luka Dajla, Riff, kleiner Steg und Ankerlage beim Kloster. Luka Novigrad, Marina Nautica, Zufahrtsuntiefen und Hafenfeuer. Luka Mirna, Ufer, Plićina Val, Windoffenheit und ungeklärte örtliche Ankerregeln.
 
 ## Abschnitte
 
@@ -16,7 +14,7 @@ Die Nordwestecke Istriens erschließen.
 |---|---|---|
 | 5.1 | Rt Savudrija | `revision` |
 | 5.2 | Umag | `revision` |
-| 5.3 | Luka Dajla | `approved` |
+| 5.3 | Luka Dajla | `revision` |
 | 5.4 | Novigrad | `revision` |
 | 5.5 | Luka Mirna | `revision` |
 
@@ -26,4 +24,4 @@ Die Nordwestecke Istriens erschließen.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

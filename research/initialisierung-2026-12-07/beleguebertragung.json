@@ -1,0 +1,449 @@
+{
+  "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+  "sections": [
+    {
+      "section_id": "sec-01-01-ueberblick",
+      "path": "chapters/01-grado-und-monfalcone/sections/01-ueberblick.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.4, S. 466; @src-nga-pub131-2025, Abschn. 20.17, S. 472]"
+      ],
+      "open_markers": [],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-01-02-porto-buso",
+      "path": "chapters/01-grado-und-monfalcone/sections/02-porto-buso.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.3, S. 465–516]"
+      ],
+      "open_markers": [],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-01-03-grado",
+      "path": "chapters/01-grado-und-monfalcone/sections/03-grado.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.4, S. 466]",
+        "[@src-nga-pub131-2025, Abschn. 17.12, S. 427–431]",
+        "[@src-web-grado-mandracchio; @src-web-grado-wassersport]",
+        "[@src-web-cruiserswiki-lni-grado]",
+        "[@src-web-predictwind-lni-grado]",
+        "[@src-web-turismofvg-lni-grado; @src-web-predictwind-lni-grado]",
+        "[@src-web-ilnordest-dragaggio-grado]",
+        "[@src-nga-pub113-2011, Nr. 11608–11628, S. 202]"
+      ],
+      "open_markers": [
+        "[QUELLE PRÜFEN: Platzzahl und Tiefen undatiert, bei der Lega Navale bestätigen]",
+        "[QUELLE PRÜFEN: Aufteilung nur aus Hinweisquelle]",
+        "[QUELLE PRÜFEN: Jahr und Stand der Baggerarbeiten]",
+        "[QUELLE PRÜFEN: Tiefe der Einfahrt nach den Baggerarbeiten 2026]"
+      ],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-01-04-kueste-von-grado-bis-punta-sdobba",
+      "path": "chapters/01-grado-und-monfalcone/sections/04-kueste-von-grado-bis-punta-sdobba.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.4, S. 466]"
+      ],
+      "open_markers": [],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-01-05-punta-sdobba-und-golfo-di-panzano",
+      "path": "chapters/01-grado-und-monfalcone/sections/05-punta-sdobba-und-golfo-di-panzano.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.5, S. 466–467; @src-nga-pub131-2025, Abschn. 20.6, S. 467–468]"
+      ],
+      "open_markers": [],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-01-06-monfalcone",
+      "path": "chapters/01-grado-und-monfalcone/sections/06-monfalcone.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.6, S. 467–468; @src-nga-pub131-2025, Abschn. 20.5, S. 466–467]",
+        "[@src-nga-pub131-2025, Abschn. 17.12, S. 427–431]"
+      ],
+      "open_markers": [
+        "[QUELLE PRÜFEN: Einklarieren in Monfalcone heute]"
+      ],
+      "former_source_list": [
+        "\n- NGA, Pub. 131 (2011), 20.3 bis 20.6.\n- Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Grado, Darsena San Marco, Lega Navale Grado, Monfalcone, Marina Hannibal, Darsena Nautec), PredictWind (Porto Vecchio di Grado), Turismo FVG (Marina Lepanto, Marina Hannibal), Region Friaul-Julisch Venetien (Avvisi ai naviganti 2026), Ministero dell'Ambiente (Kontakt Capitaneria Monfalcone). [@src-nga-pub131-2025, Abschn. 17.12, S. 427–431]"
+      ]
+    },
+    {
+      "section_id": "sec-02-01-sistiana-bis-barcola",
+      "path": "chapters/02-triest/sections/01-sistiana-bis-barcola.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.7, S. 468]"
+      ],
+      "open_markers": [],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-02-02-porto-di-trieste",
+      "path": "chapters/02-triest/sections/02-porto-di-trieste.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.21, S. 475–480]"
+      ],
+      "open_markers": [],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-02-03-baia-di-muggia",
+      "path": "chapters/02-triest/sections/03-baia-di-muggia.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.20, S. 474–475; @src-nga-pub131-2025, Abschn. 20.21, S. 475–480]"
+      ],
+      "open_markers": [
+        "[QUELLE PRÜFEN: Regeln für Sportboote im Hafengebiet von Triest; Liegeplätze im Ortshafen von Muggia]"
+      ],
+      "former_source_list": [
+        "\n- NGA, Pub. 131 (2011), 20.7, 20.24 und 20.25.\n- Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Marina San Giusto, Trieste, Porto San Rocco), ADAC Skipper-Portal, Yachtdigest, sea-seek, noonsite, Turismo FVG, Porto San Rocco, Yacht.de (14.10.2026)."
+      ]
+    },
+    {
+      "section_id": "sec-03-01-koperski-zaliv",
+      "path": "chapters/03-koper-und-izola/sections/01-koperski-zaliv.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.18, S. 472–473]"
+      ],
+      "open_markers": [],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-03-02-koper",
+      "path": "chapters/03-koper-und-izola/sections/02-koper.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.18, S. 472–473; @src-nga-pub131-2025, Abschn. 20.19, S. 473–474]"
+      ],
+      "open_markers": [],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-03-03-izola",
+      "path": "chapters/03-koper-und-izola/sections/03-izola.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [],
+      "open_markers": [],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-03-04-anlaufen-sloweniens",
+      "path": "chapters/03-koper-und-izola/sections/04-anlaufen-sloweniens.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.18, S. 472–473]"
+      ],
+      "open_markers": [
+        "[QUELLE PRÜFEN: Einklarieren für Yachten von außerhalb des Schengen-Raums; ob die Voranmeldung nach der Vorlage für Sportboote gilt]"
+      ],
+      "former_source_list": [
+        "\n- NGA, Pub. 131 (2011), 20.22 und 20.23.\n- Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Koper, Marina Izola), noonsite, dockwalk, Republik Slowenien (Koper VTS, Obvestila za pomorščake 2026), adriaports (2026)."
+      ]
+    },
+    {
+      "section_id": "sec-04-01-piranski-zaliv",
+      "path": "chapters/04-piran-und-portoroz/sections/01-piranski-zaliv.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.18, S. 472–473]"
+      ],
+      "open_markers": [
+        "[QUELLE PRÜFEN: Handhabung der Grenze für Sportboote heute]"
+      ],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-04-02-piran",
+      "path": "chapters/04-piran-und-portoroz/sections/02-piran.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.18, S. 472–473]"
+      ],
+      "open_markers": [],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-04-03-portoroz",
+      "path": "chapters/04-piran-und-portoroz/sections/03-portoroz.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.18, S. 472–473]"
+      ],
+      "open_markers": [
+        "[QUELLE PRÜFEN: Ankerverbotsgebiet nach heutiger Karte (Piranski zaliv 02); Salinen von Sečovlje und Naturpark]"
+      ],
+      "former_source_list": [
+        "\n- NGA, Pub. 131 (2011), 20.21.\n- Recherche 27.11.2026 (Lauf run-001): Republik Slowenien (Arbitration), STA, The Slovenia Times, CruisersWiki (Marina Portoroz, Portoroz), PredictWind, noonsite, Figaro Nautisme."
+      ]
+    },
+    {
+      "section_id": "sec-05-01-rt-savudrija",
+      "path": "chapters/05-umag-und-novigrad/sections/01-rt-savudrija.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.17, S. 472]"
+      ],
+      "open_markers": [],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-05-02-umag",
+      "path": "chapters/05-umag-und-novigrad/sections/02-umag.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.17, S. 472]",
+        "[@src-web-aci-umag; @src-web-aci-bedingungen]"
+      ],
+      "open_markers": [
+        "[QUELLE PRÜFEN: größte Bootslänge, auf der ACI-Seite widersprüchlich]"
+      ],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-05-03-luka-dajla",
+      "path": "chapters/05-umag-und-novigrad/sections/03-luka-dajla.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.17, S. 472]"
+      ],
+      "open_markers": [],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-05-04-novigrad",
+      "path": "chapters/05-umag-und-novigrad/sections/04-novigrad.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.16, S. 472]",
+        "[@src-web-istra-marina-nautica; @src-web-nautica-karriere]",
+        "[@src-web-noonsite-marina-nautica]",
+        "[@src-nga-pub113-2011, Nr. 11892–11900, S. 206]"
+      ],
+      "open_markers": [
+        "[QUELLE PRÜFEN: UKW-Kanal, Tiefen und größte Bootslänge bei der Marina oder der Hafenbehörde bestätigen]"
+      ],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-05-05-luka-mirna",
+      "path": "chapters/05-umag-und-novigrad/sections/05-luka-mirna.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.16, S. 472]",
+        "[@src-nga-pub131-2025, Abschn. 20.17, S. 472; @src-nga-pub131-2025, Abschn. 20.10, S. 469–470]"
+      ],
+      "open_markers": [
+        "[QUELLE PRÜFEN: Liegeplätze und örtliche Ankerregeln in der Luka Mirna]"
+      ],
+      "former_source_list": [
+        "\n- NGA, Pub. 131 (2011), 20.17 bis 20.20.\n- Recherche 27.11.2026 (Lauf run-001): istra.hr, Total Croatia Sailing, CruisersWiki, ADAC Skipper-Portal, sea-seek, OpenSeaMap."
+      ]
+    },
+    {
+      "section_id": "sec-06-01-kueste-von-rt-zub-bis-porec",
+      "path": "chapters/06-porec/sections/01-kueste-von-rt-zub-bis-porec.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.15, S. 471]"
+      ],
+      "open_markers": [],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-06-02-luka-porec",
+      "path": "chapters/06-porec/sections/02-luka-porec.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.15, S. 471]"
+      ],
+      "open_markers": [],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-06-03-kueste-von-porec-bis-zum-limski-kanal",
+      "path": "chapters/06-porec/sections/03-kueste-von-porec-bis-zum-limski-kanal.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.15, S. 471]"
+      ],
+      "open_markers": [
+        "[QUELLE PRÜFEN: Ankerplätze und Bojenfelder zwischen Poreč und Limski kanal]"
+      ],
+      "former_source_list": [
+        "\n- NGA, Pub. 131 (2011), 20.15 und 20.16.\n- Recherche 27.11.2026 (Lauf run-001): PredictWind, CruisersWiki (Marina Funtana, Marina Vrsar), ADAC Skipper-Portal."
+      ]
+    },
+    {
+      "section_id": "sec-07-01-limski-kanal",
+      "path": "chapters/07-rovinj/sections/01-limski-kanal.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.15, S. 471]"
+      ],
+      "open_markers": [],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-07-02-luka-rovinj",
+      "path": "chapters/07-rovinj/sections/02-luka-rovinj.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.14, S. 471]"
+      ],
+      "open_markers": [],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-07-03-rt-korente-bis-rt-barbariga",
+      "path": "chapters/07-rovinj/sections/03-rt-korente-bis-rt-barbariga.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.13, S. 470–471; @src-nga-pub131-2025, Abschn. 20.9, S. 469]"
+      ],
+      "open_markers": [
+        "[QUELLE PRÜFEN: Name der Untiefe; Porer heißt das Leuchtfeuer vor Rt Kamenjak, siehe 2.10]",
+        "[QUELLE PRÜFEN: Bojenfelder bei den Inseln vor Rovinj; ob im Schutzgebiet Limski kanal weitere Einschränkungen gelten, etwa fürs Ankern]"
+      ],
+      "former_source_list": [
+        "\n- NGA, Pub. 131 (2011), 20.13 bis 20.15.\n- Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Rovinj, Marina Rovinj), PredictWind, croatia-yachting-charter, Istria Tourist Board (Merkblatt Sicherheit der Navigation), HHI (Adriatic sea pilot, Nachträge 2026)."
+      ]
+    },
+    {
+      "section_id": "sec-08-01-brijuni",
+      "path": "chapters/08-brijuni-und-fazanski-kanal/sections/01-brijuni.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.11, S. 470; @src-nga-pub131-2025, Abschn. 20.10, S. 469–470]"
+      ],
+      "open_markers": [
+        "[QUELLE PRÜFEN: Preise und Ankerzone nach der Preisliste des laufenden Jahres]"
+      ],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-08-02-fazanski-kanal",
+      "path": "chapters/08-brijuni-und-fazanski-kanal/sections/02-fazanski-kanal.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.12, S. 470]"
+      ],
+      "open_markers": [
+        "[QUELLE PRÜFEN: Durchfahrtsregeln im Fažanski kanal nach heutiger Seekarte und Hafenordnung]"
+      ],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-08-03-fazana-und-kueste-bis-rt-barbariga",
+      "path": "chapters/08-brijuni-und-fazanski-kanal/sections/03-fazana-und-kueste-bis-rt-barbariga.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.12, S. 470]"
+      ],
+      "open_markers": [],
+      "former_source_list": [
+        "\n- NGA, Pub. 131 (2011), 20.10 bis 20.12.\n- Recherche 27.11.2026 (Lauf run-001): Nationalpark Brijuni (Nautik, Preislisten), Parkovi Hrvatske (2024), CruisersWiki, Total Croatia News."
+      ]
+    },
+    {
+      "section_id": "sec-09-01-ueberblick",
+      "path": "chapters/09-pula/sections/01-ueberblick.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.10, S. 469–470]"
+      ],
+      "open_markers": [],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-09-02-ansteuerung",
+      "path": "chapters/09-pula/sections/02-ansteuerung.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.10, S. 469–470]",
+        "[@src-nga-pub131-2025, Abschn. 20.9, S. 469]"
+      ],
+      "open_markers": [],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-09-03-hafen",
+      "path": "chapters/09-pula/sections/03-hafen.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.10, S. 469–470]"
+      ],
+      "open_markers": [],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-09-04-ankern-und-sperrgebiete",
+      "path": "chapters/09-pula/sections/04-ankern-und-sperrgebiete.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.10, S. 469–470]"
+      ],
+      "open_markers": [
+        "[QUELLE PRÜFEN: heutige Nutzung des früheren Marinegeländes und der Werft Uljanik; ob die Ankergenehmigung der Marinebehörde noch nötig ist]"
+      ],
+      "former_source_list": [
+        "\n- NGA, Pub. 131 (2011), 20.9 und 20.10.\n- Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Pula, Marina Veruda), visitpula, dockwalk, PredictWind, noonsite, ADAC Skipper-Portal."
+      ]
+    },
+    {
+      "section_id": "sec-10-01-westkueste-istriens-im-ueberblick",
+      "path": "chapters/10-medulin-und-kap-kamenjak/sections/01-westkueste-istriens-im-ueberblick.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [],
+      "open_markers": [],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-10-02-rt-kamenjak",
+      "path": "chapters/10-medulin-und-kap-kamenjak/sections/02-rt-kamenjak.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.9, S. 469]"
+      ],
+      "open_markers": [],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-10-03-medulinski-zaljev",
+      "path": "chapters/10-medulin-und-kap-kamenjak/sections/03-medulinski-zaljev.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.9, S. 469]"
+      ],
+      "open_markers": [],
+      "former_source_list": []
+    },
+    {
+      "section_id": "sec-10-04-rt-marlera",
+      "path": "chapters/10-medulin-und-kap-kamenjak/sections/04-rt-marlera.md",
+      "source_commit": "74bf4528a78d2fe7035e00cdfede9e43b815291b",
+      "citations": [
+        "[@src-nga-pub131-2025, Abschn. 20.9, S. 469]"
+      ],
+      "open_markers": [
+        "[QUELLE PRÜFEN: Ankerplätze und Bojenfelder bei Premantura und im Schutzgebiet Kamenjak; Untiefen im inneren Medulinski zaljev; Angaben zur Marina Porto Volme]"
+      ],
+      "former_source_list": [
+        "\n- NGA, Pub. 131 (2011), 20.8 und 20.9.\n- Recherche 27.11.2026 (Lauf run-001): ADAC Skipper-Portal, CruisersWiki (Marina Pomer), istra.hr, kroati.de."
+      ]
+    }
+  ]
+}

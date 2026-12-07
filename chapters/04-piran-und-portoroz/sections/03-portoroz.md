@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Portorož, Marina und Stadthafen Piran sowie Grenzen der Ankermöglichkeiten.
 
 ## Kurzbeschreibung
 
-Kap Madona, Hafen Piran, Marina Portorož, Bucht von Piran und Grenze zu Kroatien, Salinen von Sečovlje.
+Portorož, Marina und Stadthafen Piran sowie Grenzen der Ankermöglichkeiten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,17 +27,20 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Portorož (italienisch Portorose) liegt an der Nordostseite der Bucht. Vor dem Ort liegen ein Kai und ein Steg mit 4,9 m Tiefe. Größere Schiffe ankern im äußeren Teil der Bucht etwa 1,3 sm SW von Rt Madona auf 14 m, Schlick und Ton. Im inneren Teil der Bucht ist Ankern verboten; das Gebiet ist in der Seekarte eingetragen (Stand 2011). [@src-nga-pub131-2025, Abschn. 20.18, S. 472–473]
+### Portorož
 
-### Für Yachten
+Portorož (italienisch Portorose) liegt an der Nordostseite der Bucht. Vor dem Ort liegen ein Kai und ein Steg mit 4,9 m Tiefe. Größere Schiffe ankern im äußeren Teil der Bucht etwa 1,3 sm SW von Rt Madona auf 14 m, Schlick und Ton. Im inneren Teil der Bucht ist Ankern verboten; das Gebiet ist in der Seekarte eingetragen (Stand 2025).
 
-- Marina Portorož am Südende des Ortes, eröffnet 1974: rund 650 Plätze im Wasser bis 30 m, Tiefgang bis 3,5 m, weitere Plätze im Kanal Fazan; UKW 17, Tel. +386 5 676 1100; Einklarierungshafen.
+### Marina Portorož
+
+- Marina Portorož am Südende des Ortes, eröffnet 1974: rund 650 Plätze im Wasser bis 30 m, Tiefgang bis 3,5 m, weitere Plätze im Kanal Fazan; UKW 17, Tel. +386 5 676 1100; die aktuelle Zulässigkeit einer Grenzabfertigung ist gesondert zu klären.
+
+### Stadthafen Piran
+
 - Stadthafen Piran: etwa 30 Plätze, 3 m, ohne Reservierung, UKW 16.
-- Gut geschützte Ankerplätze gibt es hier nicht; bei ruhigem Wetter kann man in der Bucht nördlich der Marina ankern.
 
-[QUELLE PRÜFEN: Ankerverbotsgebiet nach heutiger Karte (Piranski zaliv 02); Salinen von Sečovlje und Naturpark]
+### Piranski zaliv – Ankern
 
-### Für die Recherche verwendete Quellen
+- Es gibt keinen verlässlich bei allen Windrichtungen geschützten Ankerplatz. Eine ruhige Wasserfläche nördlich der Marina begründet keine Ankererlaubnis; das kartierte Ankerverbotsgebiet und die Schutzgebiete bei Sečovlje sind zu beachten.
 
-- NGA, Pub. 131 (2011), 20.21.
-- Recherche 27.11.2026 (Lauf run-001): Republik Slowenien (Arbitration), STA, The Slovenia Times, CruisersWiki (Marina Portoroz, Portoroz), PredictWind, noonsite, Figaro Nautisme.
+Kapazitäten, Tiefen, Größtmaße und Platzvergabe der Marina Portorož und des Stadthafens Piran sind nicht aktuell beim Betreiber bestätigt. Vor dem Anlaufen einen passenden Platz und den zulässigen Zufahrtsweg klären.

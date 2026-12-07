@@ -2,18 +2,18 @@
 
 ## Kurzbeschreibung
 
-Kap Madona, Hafen Piran, Marina Portorož, Bucht von Piran und Grenze zu Kroatien, Salinen von Sečovlje.
+Piranski zaliv und der zwischen Slowenien und Kroatien umstrittene Grenzverlauf. Piran, Hafeneinfassung, Landmarken, Abwasserleitung, Wrack und Schutzgebiet am Rt Madona. Portorož, Marina und Stadthafen Piran sowie Grenzen der Ankermöglichkeiten.
 
 ## Ziel des Kapitels
 
-Die südliche slowenische Küste beschreiben.
+Piranski zaliv und der zwischen Slowenien und Kroatien umstrittene Grenzverlauf. Piran, Hafeneinfassung, Landmarken, Abwasserleitung, Wrack und Schutzgebiet am Rt Madona. Portorož, Marina und Stadthafen Piran sowie Grenzen der Ankermöglichkeiten.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Piranski zaliv | `approved` |
-| 4.2 | Piran | `approved` |
+| 4.1 | Piranski zaliv | `revision` |
+| 4.2 | Piran | `revision` |
 | 4.3 | Portorož | `revision` |
 
 ## Kapitelstatus
@@ -22,4 +22,4 @@ Die südliche slowenische Küste beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

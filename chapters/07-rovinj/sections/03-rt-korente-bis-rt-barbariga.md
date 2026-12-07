@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Küste von Rt Korente bis Rt Barbariga, Untiefe Plićina Porer, Rovinj-Marina und örtliche Nutzungsgrenzen.
 
 ## Kurzbeschreibung
 
-Ansteuerung, Hafen und Marina, Inselgruppe vor Rovinj, Ankerplätze und Verbotszonen.
+Küste von Rt Korente bis Rt Barbariga, Untiefe Plićina Porer, Rovinj-Marina und örtliche Nutzungsgrenzen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,20 +27,25 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Rt Korente (45°04'N, 13°38'E) liegt südlich von Rovinj, 6,5 sm NW von Rt Barbariga. Die Küste bis Rt Barbariga ist von Inselchen, Felsen und Unterwassergefahren gesäumt. Die äußere Gefahr, Plićina Porer, liegt etwa 2 sm vor der Küste und hat 8,1 m Mindesttiefe. [QUELLE PRÜFEN: Name der Untiefe; Porer heißt das Leuchtfeuer vor Rt Kamenjak, siehe 2.10] Von Rt Korente reicht eine Kette von Inselchen und Felsen 1,5 sm nach SSW. An ihrem Südwestende liegt der 9 m hohe Felsen Hrid Sveti Ivan na Pučini mit einem Leuchtfeuer auf einem 15 m hohen Turm. Etwa 2 sm NW davon soll ein gefährliches Wrack liegen. [@src-nga-pub131-2025, Abschn. 20.13, S. 470–471; @src-nga-pub131-2025, Abschn. 20.9, S. 469]
+### Küste von Rt Korente bis Rt Barbariga
+
+Rt Korente (45°04'N, 13°38'E) liegt südlich von Rovinj, 6,5 sm NW von Rt Barbariga. Die Küste bis Rt Barbariga ist von Inselchen, Felsen und Unterwassergefahren gesäumt. Die äußere Gefahr, Plićina Porer, liegt etwa 2 sm vor der Küste und hat 8,1 m Mindesttiefe. Von Rt Korente reicht eine Kette von Inselchen und Felsen 1,5 sm nach SSW. An ihrem Südwestende liegt der 9 m hohe Felsen Hrid Sveti Ivan na Pučini mit einem Leuchtfeuer auf einem 15 m hohen Turm. Etwa 2 sm NW davon soll ein gefährliches Wrack liegen.
+
+### Rovinj – Ansicht
 
 ![](bild:img-02-07-rovinj-ansicht)
 
-### Für Yachten
+### ACI Marina Rovinj
 
-- ACI Marina Rovinj am Südostrand des Stadthafens, ganzjährig: UKW 17, Tel. +385 52 813 133; guter Schutz außer bei starkem SW-Wind. Die Zahl der Plätze geben die Quellen sehr unterschiedlich an.
+- ACI Marina Rovinj am Südostrand des Stadthafens, ganzjährig: UKW 17, Tel. +385 52 813 133; guter Schutz außer bei starkem SW-Wind. Eine belastbare aktuelle Platzzahl ist nicht bestätigt.
+
+### Stadthafen Rovinj
+
 - Stadthafen (Hafenbehörde Rovinj): UKW 10, Lotse UKW 12; Rovinj ist Einklarierungshafen.
-- In der Bucht von Rovinj ist Ankern außer im Notfall verboten.
-- Den Limski kanal dürfen Sportboote nach heutigen Quellen befahren, Gleitfahrt ist dort verboten.
+- Für die Bucht von Rovinj liegt eine Angabe zu einem Ankerverbot außer im Notfall vor. Ihr genauer heutiger Geltungsbereich ist gegenüber den beschriebenen Reeden in 7.2 nicht geklärt; diese werden deshalb nicht als frei nutzbar empfohlen.
 
-[QUELLE PRÜFEN: Bojenfelder bei den Inseln vor Rovinj; ob im Schutzgebiet Limski kanal weitere Einschränkungen gelten, etwa fürs Ankern]
+### Limski kanal
 
-### Für die Recherche verwendete Quellen
+- Eine allgemeine Befahrungserlaubnis für Sportboote ist nicht hinreichend belegt. Für den Limski kanal gelten die in 7.1 beschriebenen Prüfgrenzen; eine Geschwindigkeitsbeschränkung allein belegt keine Einfahrerlaubnis.
 
-- NGA, Pub. 131 (2011), 20.13 bis 20.15.
-- Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Rovinj, Marina Rovinj), PredictWind, croatia-yachting-charter, Istria Tourist Board (Merkblatt Sicherheit der Navigation), HHI (Adriatic sea pilot, Nachträge 2026).
+Plićina Porer vor der Küste südlich von Rovinj und der Leuchtfeuerfelsen Hrid Porer vor Rt Kamenjak (10.2) sind unterschiedliche Objekte. Für Bojenfelder und den aktuellen räumlichen Geltungsbereich von Ankerverboten fehlt eine abschließende amtliche Bestätigung.

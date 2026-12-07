@@ -1,0 +1,487 @@
+date: '2026-12-07'
+source_commit: 193dc109707d77128e435e837fca4e7c496336dd
+scope: 64 ursprünglich fehlende Positionen im Istrien-Band, nicht die 54 im Kvarner-Band
+results:
+- place_id: pl-golf-von-triest
+  name: Golf von Triest
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-porto-nogaro
+  name: Porto Nogaro
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-porto-san-vito
+  name: Porto San Vito
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-lega-navale-italiana-grado
+  name: Lega Navale Italiana (Grado)
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-darsena-san-marco
+  name: Darsena San Marco
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-porto-mandracchio
+  name: Porto Mandracchio
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-marina-di-aquileia
+  name: Marina di Aquileia
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-golfo-di-panzano
+  name: Golfo di Panzano
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-duino
+  name: Duino
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-marina-hannibal
+  name: Marina Hannibal
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-marina-lepanto
+  name: Marina Lepanto
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-darsena-nautec
+  name: Darsena Nautec
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-miramare
+  name: Miramare
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-valle-grignano
+  name: Valle Grignano
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-barcola
+  name: Barcola
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-porto-franco-vecchio
+  name: Porto Franco Vecchio
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-porto-doganale
+  name: Porto Doganale
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-porto-franco-nuovo
+  name: Porto Franco Nuovo
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-baia-di-muggia
+  name: Baia di Muggia
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-muggia
+  name: Muggia
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-marina-san-giusto
+  name: Marina San Giusto
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-bacino-sacchetta
+  name: Bacino Sacchetta
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-porto-san-rocco
+  name: Porto San Rocco
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-marina-koper
+  name: Marina Koper
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-marina-izola
+  name: Marina Izola
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-stadthafen-piran
+  name: Stadthafen Piran
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-portoroz
+  name: Portorož
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-marina-portoroz
+  name: Marina Portorož
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-aci-marina-umag
+  name: ACI Marina Umag
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-luka-dajla
+  name: Luka Dajla
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-marina-nautica
+  name: Marina Nautica
+  status: matched_cached_osm
+  osm_type: way
+  osm_id: 733182286
+  url: https://www.openstreetmap.org/way/733182286
+  osm_tags_used_for_identity:
+    name: Marina Nautica
+    leisure: marina
+    seamark:type: harbour
+    seamark:harbour:category: marina
+  cache_file: quellen/hafenplaene-kapitel-2/osm-novigrad-20261206.json
+  cache_sha256: 28253ba0b3456718a6ef197748e7a423a0157a456705b80f8a7215cc1725d525
+  retrieved_on: '2026-12-06'
+  reviewed_on: '2026-12-07'
+  coordinate_purpose: marina_overview
+  coordinate_method: bounding_box_center
+  geometry_bounds:
+    south: 45.318554
+    west: 13.560527
+    north: 45.322277
+    east: 13.564517
+  position:
+    lat: 45.3204155
+    lon: 13.562522
+    source: estimate
+    note: 'Marina-Übersichtspunkt aus der Ausdehnung des eindeutig zugeordneten OSM-Ways
+      733182286 (leisure=marina, name=Marina Nautica, Novigrad). Mittelpunkt des Begrenzungsrechtecks,
+      keine Einfahrt oder Navigationsposition; Genauigkeit unbekannt. Gespeicherter
+      OSM-Abruf 06.12.2026, Zuordnung 07.12.2026. © OpenStreetMap-Mitwirkende, ODbL
+      1.0; https://www.openstreetmap.org/way/733182286 ; Lizenz: https://www.openstreetmap.org/copyright'
+  accuracy_status: unknown
+  review_status: name_type_location_matched_no_author_confirmation
+  navigation_use: false
+  license: ODbL-1.0
+  attribution: © OpenStreetMap-Mitwirkende
+- place_id: pl-marina-porec
+  name: Marina Poreč
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-marina-cervar-porat
+  name: Marina Červar-Porat
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-marina-parentium
+  name: Marina Parentium
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-zelena-laguna
+  name: Zelena laguna
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-marina-funtana
+  name: Marina Funtana
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-marina-vrsar
+  name: Marina Vrsar
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-vrsar
+  name: Vrsar
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-uvala-busoja
+  name: Uvala Busoja
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-aci-marina-rovinj
+  name: ACI Marina Rovinj
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-stadthafen-rovinj
+  name: Stadthafen Rovinj
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-sveta-katarina
+  name: Sveta Katarina
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-banjole
+  name: Banjole
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-rt-barbariga
+  name: Rt Barbariga
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-veli-brijun
+  name: Veli Brijun
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-mali-brijun
+  name: Mali Brijun
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-hafen-von-veli-brijun
+  name: Hafen von Veli Brijun
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-uvala-sv-nikola
+  name: Uvala Sv. Nikola
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-sveti-jerolim
+  name: Sveti Jerolim
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-kozada
+  name: Kozada
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-luka-fazana
+  name: Luka Fažana
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-aci-marina-pula
+  name: ACI Marina Pula
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-marina-polesana
+  name: Marina Polesana
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-marina-veruda
+  name: Marina Veruda
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-bucht-veruda
+  name: Bucht Veruda
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-uvala-kanalic
+  name: Uvala Kanalić
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-hrid-porer
+  name: Hrid Porer
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-plicina-albanez
+  name: Plićina Albanež
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-medulinski-zaljev
+  name: Medulinski zaljev
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-fenera
+  name: Fenera
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-ankerplatz-bei-fenera
+  name: Ankerplatz bei Fenera
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-aci-marina-pomer
+  name: ACI Marina Pomer
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-marina-porto-volme
+  name: Marina Porto Volme
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+- place_id: pl-medulin
+  name: Medulin
+  status: online_check_incomplete
+  reason: 'Live-Datenzugriff nicht gelungen: öffentliche Overpass-Dienste ausgelastet/fehlerhaft;
+    direkte API-/Geocodinghosts Tunnel-403. Kein negatives Suchergebnis und keine
+    Aussage, dass OSM keinen passenden Ort enthält.'
+  position: null
+totals:
+  targeted: 64
+  matched_from_existing_osm_cache: 1
+  incomplete: 63
+  book_positions_before: 26
+  book_positions_after: 27

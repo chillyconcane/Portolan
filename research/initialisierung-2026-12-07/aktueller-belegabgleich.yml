@@ -1,0 +1,399 @@
+sections:
+- number: '1.1'
+  section_id: sec-01-01-ueberblick
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.4'
+  - '20.17'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '1.2'
+  section_id: sec-01-02-porto-buso
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.3'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '1.3'
+  section_id: sec-01-03-grado
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.4'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '1.4'
+  section_id: sec-01-04-kueste-von-grado-bis-punta-sdobba
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.4'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '1.5'
+  section_id: sec-01-05-punta-sdobba-und-golfo-di-panzano
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.5'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '1.6'
+  section_id: sec-01-06-monfalcone
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.6'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '2.1'
+  section_id: sec-02-01-sistiana-bis-barcola
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.7'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '2.2'
+  section_id: sec-02-02-porto-di-trieste
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.21'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '2.3'
+  section_id: sec-02-03-baia-di-muggia
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.20'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '3.1'
+  section_id: sec-03-01-koperski-zaliv
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.18'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '3.2'
+  section_id: sec-03-02-koper
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.19'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '3.3'
+  section_id: sec-03-03-izola
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.18'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '3.4'
+  section_id: sec-03-04-anlaufen-sloweniens
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.18'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '4.1'
+  section_id: sec-04-01-piranski-zaliv
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.18'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '4.2'
+  section_id: sec-04-02-piran
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.18'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '4.3'
+  section_id: sec-04-03-portoroz
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.18'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '5.1'
+  section_id: sec-05-01-rt-savudrija
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.17'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '5.2'
+  section_id: sec-05-02-umag
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.17'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '5.3'
+  section_id: sec-05-03-luka-dajla
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.17'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '5.4'
+  section_id: sec-05-04-novigrad
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.16'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '5.5'
+  section_id: sec-05-05-luka-mirna
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.16'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '6.1'
+  section_id: sec-06-01-kueste-von-rt-zub-bis-porec
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.15'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '6.2'
+  section_id: sec-06-02-luka-porec
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.15'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '6.3'
+  section_id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.15'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '7.1'
+  section_id: sec-07-01-limski-kanal
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.15'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '7.2'
+  section_id: sec-07-02-luka-rovinj
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.14'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '7.3'
+  section_id: sec-07-03-rt-korente-bis-rt-barbariga
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.13'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '8.1'
+  section_id: sec-08-01-brijuni
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.11'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '8.2'
+  section_id: sec-08-02-fazanski-kanal
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.12'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '8.3'
+  section_id: sec-08-03-fazana-und-kueste-bis-rt-barbariga
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.12'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '9.1'
+  section_id: sec-09-01-ueberblick
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.10'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '9.2'
+  section_id: sec-09-02-ansteuerung
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.9'
+  - '20.10'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '9.3'
+  section_id: sec-09-03-hafen
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.10'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '9.4'
+  section_id: sec-09-04-ankern-und-sperrgebiete
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.10'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '10.1'
+  section_id: sec-10-01-westkueste-istriens-im-ueberblick
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.8'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '10.2'
+  section_id: sec-10-02-rt-kamenjak
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.9'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '10.3'
+  section_id: sec-10-03-medulinski-zaljev
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.9'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+- number: '10.4'
+  section_id: sec-10-04-rt-marlera
+  source_id: src-nga-pub131-2025
+  sections:
+  - '20.8'
+  - '20.9'
+  checked: '2026-12-07'
+  scope: Küstenform, Landmarken, Beschreibungswerte und Warnungen im vollständig gelesenen
+    Sektor 20; keine heutige Betriebs-, Tiefen- oder Rechtsbestätigung.
+  excluded: Marina-Betriebsangaben und aktuelle örtliche Verfahren werden dadurch
+    nicht bestätigt.
+additional:
+- section_id: sec-01-03-grado
+  source: src-nga-pub113-2025
+  pdf_page: 209
+  numbers: 11608–11628
+  corrections: L.Fl statt Fl; Positionen 13°20,9 E und 13°22,0 E
+- section_id: sec-05-04-novigrad
+  source: src-nga-pub113-2025
+  pdf_page: 213
+  numbers: 11892–11900
+  corrections: Fl statt L.Fl
+- section_id: sec-08-01-brijuni
+  source: src-web-brijuni-nautics-2026
+  corrections: Hafenverwaltung Pula, Gebühren getrennt prüfen, UKW 9, Mali-Brijun-Erlaubnis
+    nicht ableitbar

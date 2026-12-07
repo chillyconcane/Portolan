@@ -1,0 +1,461 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - ch-01-grado-und-monfalcone
+  date: '2026-12-07'
+  result: passed
+  time: '17:00'
+  commit: 091362998eb514b895ba25c849a5104da1cd53d4
+  digests:
+    sec-01-01-ueberblick: sha256:b3df61334f626a74
+    sec-01-02-porto-buso: sha256:4c3d1a5bd64bc9cd
+    sec-01-03-grado: sha256:038d92540b378600
+    sec-01-04-kueste-von-grado-bis-punta-sdobba: sha256:c5bdbd99bc2fd3b4
+    sec-01-05-punta-sdobba-und-golfo-di-panzano: sha256:015c4a260112ecac
+    sec-01-06-monfalcone: sha256:2b1d7134a9cf307e
+  report: editorial/ortsbezogene-untergliederung-2026-12-07.md
+  note: Nur ortsbezogene Untergliederung geprüft; Sachtextvergleich gegen Sicherung ohne Abweichung. Keine neue Fakten- oder Sprachprüfung.
+  notes: 0
+- id: pr-002
+  kind: structure
+  scope:
+  - ch-02-triest
+  date: '2026-12-07'
+  result: passed
+  time: '17:00'
+  commit: 091362998eb514b895ba25c849a5104da1cd53d4
+  digests:
+    sec-02-01-sistiana-bis-barcola: sha256:98ddf57b97f9ca1f
+    sec-02-02-porto-di-trieste: sha256:7256f4975dc728e2
+    sec-02-03-baia-di-muggia: sha256:c310d8b6e63a6afe
+  report: editorial/ortsbezogene-untergliederung-2026-12-07.md
+  note: Nur ortsbezogene Untergliederung geprüft; Sachtextvergleich gegen Sicherung ohne Abweichung. Keine neue Fakten- oder Sprachprüfung.
+  notes: 0
+- id: pr-003
+  kind: structure
+  scope:
+  - ch-03-koper-und-izola
+  date: '2026-12-07'
+  result: passed
+  time: '17:00'
+  commit: 091362998eb514b895ba25c849a5104da1cd53d4
+  digests:
+    sec-03-01-koperski-zaliv: sha256:e0a521db51dc8205
+    sec-03-02-koper: sha256:782da89cd67c94ed
+    sec-03-03-izola: sha256:601765bb8f7440f6
+    sec-03-04-anlaufen-sloweniens: sha256:d8d93637c2f8f75f
+  report: editorial/ortsbezogene-untergliederung-2026-12-07.md
+  note: Nur ortsbezogene Untergliederung geprüft; Sachtextvergleich gegen Sicherung ohne Abweichung. Keine neue Fakten- oder Sprachprüfung.
+  notes: 0
+- id: pr-004
+  kind: structure
+  scope:
+  - ch-04-piran-und-portoroz
+  date: '2026-12-07'
+  result: passed
+  time: '17:00'
+  commit: 091362998eb514b895ba25c849a5104da1cd53d4
+  digests:
+    sec-04-01-piranski-zaliv: sha256:6d081953e3c03837
+    sec-04-02-piran: sha256:c88efc1d04d7fd58
+    sec-04-03-portoroz: sha256:d442f4cae3cdeb76
+  report: editorial/ortsbezogene-untergliederung-2026-12-07.md
+  note: Nur ortsbezogene Untergliederung geprüft; Sachtextvergleich gegen Sicherung ohne Abweichung. Keine neue Fakten- oder Sprachprüfung.
+  notes: 0
+- id: pr-005
+  kind: structure
+  scope:
+  - ch-05-umag-und-novigrad
+  date: '2026-12-07'
+  result: passed
+  time: '17:00'
+  commit: 091362998eb514b895ba25c849a5104da1cd53d4
+  digests:
+    sec-05-01-rt-savudrija: sha256:e8d99fb1b5ab0908
+    sec-05-02-umag: sha256:f13dc1f842b2f9b7
+    sec-05-03-luka-dajla: sha256:321b019bb051a4a9
+    sec-05-04-novigrad: sha256:f38492a0efdb97f6
+    sec-05-05-luka-mirna: sha256:5f2b5854d697037d
+  report: editorial/ortsbezogene-untergliederung-2026-12-07.md
+  note: Nur ortsbezogene Untergliederung geprüft; Sachtextvergleich gegen Sicherung ohne Abweichung. Keine neue Fakten- oder Sprachprüfung.
+  notes: 0
+- id: pr-006
+  kind: structure
+  scope:
+  - ch-06-porec
+  date: '2026-12-07'
+  result: passed
+  time: '17:00'
+  commit: 091362998eb514b895ba25c849a5104da1cd53d4
+  digests:
+    sec-06-01-kueste-von-rt-zub-bis-porec: sha256:2e4122fd87a206cb
+    sec-06-02-luka-porec: sha256:bedb8e96979e444f
+    sec-06-03-kueste-von-porec-bis-zum-limski-kanal: sha256:08147afccac9c103
+  report: editorial/ortsbezogene-untergliederung-2026-12-07.md
+  note: Nur ortsbezogene Untergliederung geprüft; Sachtextvergleich gegen Sicherung ohne Abweichung. Keine neue Fakten- oder Sprachprüfung.
+  notes: 0
+- id: pr-007
+  kind: structure
+  scope:
+  - ch-07-rovinj
+  date: '2026-12-07'
+  result: passed
+  time: '17:00'
+  commit: 091362998eb514b895ba25c849a5104da1cd53d4
+  digests:
+    sec-07-01-limski-kanal: sha256:49cc6d8315cbb0d6
+    sec-07-02-luka-rovinj: sha256:801f4f336a086745
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:f3b3e02a6abc9ce9
+  report: editorial/ortsbezogene-untergliederung-2026-12-07.md
+  note: Nur ortsbezogene Untergliederung geprüft; Sachtextvergleich gegen Sicherung ohne Abweichung. Keine neue Fakten- oder Sprachprüfung.
+  notes: 0
+- id: pr-008
+  kind: structure
+  scope:
+  - ch-08-brijuni-und-fazanski-kanal
+  date: '2026-12-07'
+  result: passed
+  time: '17:00'
+  commit: 091362998eb514b895ba25c849a5104da1cd53d4
+  digests:
+    sec-08-01-brijuni: sha256:78f927011c5ef759
+    sec-08-02-fazanski-kanal: sha256:0c6e5034b97351e7
+    sec-08-03-fazana-und-kueste-bis-rt-barbariga: sha256:011aa6eb99999a53
+  report: editorial/ortsbezogene-untergliederung-2026-12-07.md
+  note: Nur ortsbezogene Untergliederung geprüft; Sachtextvergleich gegen Sicherung ohne Abweichung. Keine neue Fakten- oder Sprachprüfung.
+  notes: 0
+- id: pr-009
+  kind: structure
+  scope:
+  - ch-09-pula
+  date: '2026-12-07'
+  result: passed
+  time: '17:00'
+  commit: 091362998eb514b895ba25c849a5104da1cd53d4
+  digests:
+    sec-09-01-ueberblick: sha256:50ea2f1b9c5d6e9b
+    sec-09-02-ansteuerung: sha256:386e9f096b23231f
+    sec-09-03-hafen: sha256:c43ca989c645315c
+    sec-09-04-ankern-und-sperrgebiete: sha256:883ada63cb01baf2
+  report: editorial/ortsbezogene-untergliederung-2026-12-07.md
+  note: Nur ortsbezogene Untergliederung geprüft; Sachtextvergleich gegen Sicherung ohne Abweichung. Keine neue Fakten- oder Sprachprüfung.
+  notes: 0
+- id: pr-010
+  kind: structure
+  scope:
+  - ch-10-medulin-und-kap-kamenjak
+  date: '2026-12-07'
+  result: passed
+  time: '17:00'
+  commit: 091362998eb514b895ba25c849a5104da1cd53d4
+  digests:
+    sec-10-01-westkueste-istriens-im-ueberblick: sha256:2eb55f5e58c8004e
+    sec-10-02-rt-kamenjak: sha256:d56e2e0abbf1909f
+    sec-10-03-medulinski-zaljev: sha256:a625cd6fe423c700
+    sec-10-04-rt-marlera: sha256:99313685e5ebc863
+  report: editorial/ortsbezogene-untergliederung-2026-12-07.md
+  note: Nur ortsbezogene Untergliederung geprüft; Sachtextvergleich gegen Sicherung ohne Abweichung. Keine neue Fakten- oder Sprachprüfung.
+  notes: 0
+- id: pr-011
+  kind: story_memory
+  scope:
+  - book
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '17:27'
+  commit: c3c5f47c58b56e530a9a97936eaa631af1f67d7d
+  digests:
+    sec-01-01-ueberblick: sha256:b3df61334f626a74
+    sec-01-02-porto-buso: sha256:4c3d1a5bd64bc9cd
+    sec-01-03-grado: sha256:038d92540b378600
+    sec-01-04-kueste-von-grado-bis-punta-sdobba: sha256:c5bdbd99bc2fd3b4
+    sec-01-05-punta-sdobba-und-golfo-di-panzano: sha256:015c4a260112ecac
+    sec-01-06-monfalcone: sha256:2b1d7134a9cf307e
+    sec-02-01-sistiana-bis-barcola: sha256:98ddf57b97f9ca1f
+    sec-02-02-porto-di-trieste: sha256:7256f4975dc728e2
+    sec-02-03-baia-di-muggia: sha256:c310d8b6e63a6afe
+    sec-03-01-koperski-zaliv: sha256:e0a521db51dc8205
+    sec-03-02-koper: sha256:782da89cd67c94ed
+    sec-03-03-izola: sha256:601765bb8f7440f6
+    sec-03-04-anlaufen-sloweniens: sha256:d8d93637c2f8f75f
+    sec-04-01-piranski-zaliv: sha256:6d081953e3c03837
+    sec-04-02-piran: sha256:c88efc1d04d7fd58
+    sec-04-03-portoroz: sha256:d442f4cae3cdeb76
+    sec-05-01-rt-savudrija: sha256:e8d99fb1b5ab0908
+    sec-05-02-umag: sha256:f13dc1f842b2f9b7
+    sec-05-03-luka-dajla: sha256:321b019bb051a4a9
+    sec-05-04-novigrad: sha256:f38492a0efdb97f6
+    sec-05-05-luka-mirna: sha256:5f2b5854d697037d
+    sec-06-01-kueste-von-rt-zub-bis-porec: sha256:2e4122fd87a206cb
+    sec-06-02-luka-porec: sha256:bedb8e96979e444f
+    sec-06-03-kueste-von-porec-bis-zum-limski-kanal: sha256:08147afccac9c103
+    sec-07-01-limski-kanal: sha256:49cc6d8315cbb0d6
+    sec-07-02-luka-rovinj: sha256:801f4f336a086745
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:f3b3e02a6abc9ce9
+    sec-08-01-brijuni: sha256:78f927011c5ef759
+    sec-08-02-fazanski-kanal: sha256:0c6e5034b97351e7
+    sec-08-03-fazana-und-kueste-bis-rt-barbariga: sha256:011aa6eb99999a53
+    sec-09-01-ueberblick: sha256:50ea2f1b9c5d6e9b
+    sec-09-02-ansteuerung: sha256:386e9f096b23231f
+    sec-09-03-hafen: sha256:c43ca989c645315c
+    sec-09-04-ankern-und-sperrgebiete: sha256:883ada63cb01baf2
+    sec-10-01-westkueste-istriens-im-ueberblick: sha256:2eb55f5e58c8004e
+    sec-10-02-rt-kamenjak: sha256:d56e2e0abbf1909f
+    sec-10-03-medulinski-zaljev: sha256:a625cd6fe423c700
+    sec-10-04-rt-marlera: sha256:99313685e5ebc863
+  report: editorial/bildabgleich-istrien-2026-12-07.md
+  note: Begrenzter Bildquellen-/Verweisabgleich Pub. 131 (2025), PDF 469–485, und zwölf bestehende Abschnittsbilder; keine nautische Faktenprüfung oder Bildfreigabe.
+  notes: 3
+- id: pr-012
+  kind: structure
+  scope:
+  - book
+  date: '2026-12-07'
+  result: passed
+  time: '17:40'
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  digests:
+    sec-01-01-ueberblick: sha256:bc09599502906c5d
+    sec-01-02-porto-buso: sha256:c765674753fded58
+    sec-01-03-grado: sha256:23d5a5188f88dde6
+    sec-01-04-kueste-von-grado-bis-punta-sdobba: sha256:c9e008c76baa6204
+    sec-01-05-punta-sdobba-und-golfo-di-panzano: sha256:e9001cccd2eaeda0
+    sec-01-06-monfalcone: sha256:0a6654fe66753c6d
+    sec-02-01-sistiana-bis-barcola: sha256:4d69157c5d5cbb90
+    sec-02-02-porto-di-trieste: sha256:d93574bee267e92d
+    sec-02-03-baia-di-muggia: sha256:d3cea3d3b6c329bb
+    sec-03-01-koperski-zaliv: sha256:7366a9695bcb7d9b
+    sec-03-02-koper: sha256:2f2a6ae5601ebdf9
+    sec-03-03-izola: sha256:601765bb8f7440f6
+    sec-03-04-anlaufen-sloweniens: sha256:e883a1b6b714ae39
+    sec-04-01-piranski-zaliv: sha256:52da8c251e5f55b8
+    sec-04-02-piran: sha256:048bba29f31c4f31
+    sec-04-03-portoroz: sha256:33941f639cc66275
+    sec-05-01-rt-savudrija: sha256:c986b65514962b49
+    sec-05-02-umag: sha256:db962f64abe30fd5
+    sec-05-03-luka-dajla: sha256:763883f3fbcc4977
+    sec-05-04-novigrad: sha256:379437bf3b5329f2
+    sec-05-05-luka-mirna: sha256:6c758b66e82304c9
+    sec-06-01-kueste-von-rt-zub-bis-porec: sha256:f1f27bc28503d67e
+    sec-06-02-luka-porec: sha256:5b9f00d50d94a04f
+    sec-06-03-kueste-von-porec-bis-zum-limski-kanal: sha256:2f4466bab2c011d7
+    sec-07-01-limski-kanal: sha256:4137a9a6b2d3b24b
+    sec-07-02-luka-rovinj: sha256:4f98048f97b1dc98
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:5635a66c91ed68d9
+    sec-08-01-brijuni: sha256:7083059386e3a2e7
+    sec-08-02-fazanski-kanal: sha256:a31e26cf16b8d9aa
+    sec-08-03-fazana-und-kueste-bis-rt-barbariga: sha256:17f17a3fa8e5af40
+    sec-09-01-ueberblick: sha256:8c6332a2d1492e4d
+    sec-09-02-ansteuerung: sha256:7721747545bba53c
+    sec-09-03-hafen: sha256:24ee1454dc74c156
+    sec-09-04-ankern-und-sperrgebiete: sha256:df9dc55d03fe2084
+    sec-10-01-westkueste-istriens-im-ueberblick: sha256:2eb55f5e58c8004e
+    sec-10-02-rt-kamenjak: sha256:0ba3b4c1401bd395
+    sec-10-03-medulinski-zaljev: sha256:a0402eae60214245
+    sec-10-04-rt-marlera: sha256:ef607be13a6a832a
+  report: editorial/initialisierung-istrien-2026-12-07.md
+  note: '38 vollständige Abschnitte: Gliederung, Verweise, Orts-/Bildzuordnung; keine fachliche Abschlussfreigabe.'
+  notes: 0
+- id: pr-013
+  kind: language
+  scope:
+  - book
+  date: '2026-12-07'
+  result: passed
+  time: '17:40'
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  digests:
+    sec-01-01-ueberblick: sha256:bc09599502906c5d
+    sec-01-02-porto-buso: sha256:c765674753fded58
+    sec-01-03-grado: sha256:23d5a5188f88dde6
+    sec-01-04-kueste-von-grado-bis-punta-sdobba: sha256:c9e008c76baa6204
+    sec-01-05-punta-sdobba-und-golfo-di-panzano: sha256:e9001cccd2eaeda0
+    sec-01-06-monfalcone: sha256:0a6654fe66753c6d
+    sec-02-01-sistiana-bis-barcola: sha256:4d69157c5d5cbb90
+    sec-02-02-porto-di-trieste: sha256:d93574bee267e92d
+    sec-02-03-baia-di-muggia: sha256:d3cea3d3b6c329bb
+    sec-03-01-koperski-zaliv: sha256:7366a9695bcb7d9b
+    sec-03-02-koper: sha256:2f2a6ae5601ebdf9
+    sec-03-03-izola: sha256:601765bb8f7440f6
+    sec-03-04-anlaufen-sloweniens: sha256:e883a1b6b714ae39
+    sec-04-01-piranski-zaliv: sha256:52da8c251e5f55b8
+    sec-04-02-piran: sha256:048bba29f31c4f31
+    sec-04-03-portoroz: sha256:33941f639cc66275
+    sec-05-01-rt-savudrija: sha256:c986b65514962b49
+    sec-05-02-umag: sha256:db962f64abe30fd5
+    sec-05-03-luka-dajla: sha256:763883f3fbcc4977
+    sec-05-04-novigrad: sha256:379437bf3b5329f2
+    sec-05-05-luka-mirna: sha256:6c758b66e82304c9
+    sec-06-01-kueste-von-rt-zub-bis-porec: sha256:f1f27bc28503d67e
+    sec-06-02-luka-porec: sha256:5b9f00d50d94a04f
+    sec-06-03-kueste-von-porec-bis-zum-limski-kanal: sha256:2f4466bab2c011d7
+    sec-07-01-limski-kanal: sha256:4137a9a6b2d3b24b
+    sec-07-02-luka-rovinj: sha256:4f98048f97b1dc98
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:5635a66c91ed68d9
+    sec-08-01-brijuni: sha256:7083059386e3a2e7
+    sec-08-02-fazanski-kanal: sha256:a31e26cf16b8d9aa
+    sec-08-03-fazana-und-kueste-bis-rt-barbariga: sha256:17f17a3fa8e5af40
+    sec-09-01-ueberblick: sha256:8c6332a2d1492e4d
+    sec-09-02-ansteuerung: sha256:7721747545bba53c
+    sec-09-03-hafen: sha256:24ee1454dc74c156
+    sec-09-04-ankern-und-sperrgebiete: sha256:df9dc55d03fe2084
+    sec-10-01-westkueste-istriens-im-ueberblick: sha256:2eb55f5e58c8004e
+    sec-10-02-rt-kamenjak: sha256:0ba3b4c1401bd395
+    sec-10-03-medulinski-zaljev: sha256:a0402eae60214245
+    sec-10-04-rt-marlera: sha256:ef607be13a6a832a
+  report: editorial/initialisierung-istrien-2026-12-07.md
+  note: Herausgeberstimme und vollständiger Lesetext geprüft; fachliche Lücken getrennt dokumentiert.
+  notes: 0
+- id: pr-014
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-07'
+  result: passed
+  time: '17:40'
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  digests:
+    sec-01-01-ueberblick: sha256:bc09599502906c5d
+    sec-01-02-porto-buso: sha256:c765674753fded58
+    sec-01-03-grado: sha256:23d5a5188f88dde6
+    sec-01-04-kueste-von-grado-bis-punta-sdobba: sha256:c9e008c76baa6204
+    sec-01-05-punta-sdobba-und-golfo-di-panzano: sha256:e9001cccd2eaeda0
+    sec-01-06-monfalcone: sha256:0a6654fe66753c6d
+    sec-02-01-sistiana-bis-barcola: sha256:4d69157c5d5cbb90
+    sec-02-02-porto-di-trieste: sha256:d93574bee267e92d
+    sec-02-03-baia-di-muggia: sha256:d3cea3d3b6c329bb
+    sec-03-01-koperski-zaliv: sha256:7366a9695bcb7d9b
+    sec-03-02-koper: sha256:2f2a6ae5601ebdf9
+    sec-03-03-izola: sha256:601765bb8f7440f6
+    sec-03-04-anlaufen-sloweniens: sha256:e883a1b6b714ae39
+    sec-04-01-piranski-zaliv: sha256:52da8c251e5f55b8
+    sec-04-02-piran: sha256:048bba29f31c4f31
+    sec-04-03-portoroz: sha256:33941f639cc66275
+    sec-05-01-rt-savudrija: sha256:c986b65514962b49
+    sec-05-02-umag: sha256:db962f64abe30fd5
+    sec-05-03-luka-dajla: sha256:763883f3fbcc4977
+    sec-05-04-novigrad: sha256:379437bf3b5329f2
+    sec-05-05-luka-mirna: sha256:6c758b66e82304c9
+    sec-06-01-kueste-von-rt-zub-bis-porec: sha256:f1f27bc28503d67e
+    sec-06-02-luka-porec: sha256:5b9f00d50d94a04f
+    sec-06-03-kueste-von-porec-bis-zum-limski-kanal: sha256:2f4466bab2c011d7
+    sec-07-01-limski-kanal: sha256:4137a9a6b2d3b24b
+    sec-07-02-luka-rovinj: sha256:4f98048f97b1dc98
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:5635a66c91ed68d9
+    sec-08-01-brijuni: sha256:7083059386e3a2e7
+    sec-08-02-fazanski-kanal: sha256:a31e26cf16b8d9aa
+    sec-08-03-fazana-und-kueste-bis-rt-barbariga: sha256:17f17a3fa8e5af40
+    sec-09-01-ueberblick: sha256:8c6332a2d1492e4d
+    sec-09-02-ansteuerung: sha256:7721747545bba53c
+    sec-09-03-hafen: sha256:24ee1454dc74c156
+    sec-09-04-ankern-und-sperrgebiete: sha256:df9dc55d03fe2084
+    sec-10-01-westkueste-istriens-im-ueberblick: sha256:2eb55f5e58c8004e
+    sec-10-02-rt-kamenjak: sha256:0ba3b4c1401bd395
+    sec-10-03-medulinski-zaljev: sha256:a0402eae60214245
+    sec-10-04-rt-marlera: sha256:ef607be13a6a832a
+  report: editorial/initialisierung-istrien-2026-12-07.md
+  note: Schlusskorrektur des Lesetexts; kein endgültiger Drucksatzabzug.
+  notes: 0
+- id: pr-015
+  kind: story_memory
+  scope:
+  - book
+  date: '2026-12-07'
+  result: incomplete
+  time: '17:40'
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  digests:
+    sec-01-01-ueberblick: sha256:bc09599502906c5d
+    sec-01-02-porto-buso: sha256:c765674753fded58
+    sec-01-03-grado: sha256:23d5a5188f88dde6
+    sec-01-04-kueste-von-grado-bis-punta-sdobba: sha256:c9e008c76baa6204
+    sec-01-05-punta-sdobba-und-golfo-di-panzano: sha256:e9001cccd2eaeda0
+    sec-01-06-monfalcone: sha256:0a6654fe66753c6d
+    sec-02-01-sistiana-bis-barcola: sha256:4d69157c5d5cbb90
+    sec-02-02-porto-di-trieste: sha256:d93574bee267e92d
+    sec-02-03-baia-di-muggia: sha256:d3cea3d3b6c329bb
+    sec-03-01-koperski-zaliv: sha256:7366a9695bcb7d9b
+    sec-03-02-koper: sha256:2f2a6ae5601ebdf9
+    sec-03-03-izola: sha256:601765bb8f7440f6
+    sec-03-04-anlaufen-sloweniens: sha256:e883a1b6b714ae39
+    sec-04-01-piranski-zaliv: sha256:52da8c251e5f55b8
+    sec-04-02-piran: sha256:048bba29f31c4f31
+    sec-04-03-portoroz: sha256:33941f639cc66275
+    sec-05-01-rt-savudrija: sha256:c986b65514962b49
+    sec-05-02-umag: sha256:db962f64abe30fd5
+    sec-05-03-luka-dajla: sha256:763883f3fbcc4977
+    sec-05-04-novigrad: sha256:379437bf3b5329f2
+    sec-05-05-luka-mirna: sha256:6c758b66e82304c9
+    sec-06-01-kueste-von-rt-zub-bis-porec: sha256:f1f27bc28503d67e
+    sec-06-02-luka-porec: sha256:5b9f00d50d94a04f
+    sec-06-03-kueste-von-porec-bis-zum-limski-kanal: sha256:2f4466bab2c011d7
+    sec-07-01-limski-kanal: sha256:4137a9a6b2d3b24b
+    sec-07-02-luka-rovinj: sha256:4f98048f97b1dc98
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:5635a66c91ed68d9
+    sec-08-01-brijuni: sha256:7083059386e3a2e7
+    sec-08-02-fazanski-kanal: sha256:a31e26cf16b8d9aa
+    sec-08-03-fazana-und-kueste-bis-rt-barbariga: sha256:17f17a3fa8e5af40
+    sec-09-01-ueberblick: sha256:8c6332a2d1492e4d
+    sec-09-02-ansteuerung: sha256:7721747545bba53c
+    sec-09-03-hafen: sha256:24ee1454dc74c156
+    sec-09-04-ankern-und-sperrgebiete: sha256:df9dc55d03fe2084
+    sec-10-01-westkueste-istriens-im-ueberblick: sha256:2eb55f5e58c8004e
+    sec-10-02-rt-kamenjak: sha256:0ba3b4c1401bd395
+    sec-10-03-medulinski-zaljev: sha256:a0402eae60214245
+    sec-10-04-rt-marlera: sha256:ef607be13a6a832a
+  report: editorial/initialisierung-istrien-2026-12-07.md
+  note: Neun wesentliche fachliche Gruppen und eine endgültige Satz-/Layoutaufgabe offen. Belegter Quellenumfang im Bericht; keine Veröffentlichungsreife.
+  notes: 10
+- id: pr-016
+  kind: analysis:places
+  scope:
+  - book
+  date: '2026-12-07'
+  result: incomplete
+  time: '18:10'
+  commit: 193dc109707d77128e435e837fca4e7c496336dd
+  digests:
+    sec-01-01-ueberblick: sha256:bc09599502906c5d
+    sec-01-02-porto-buso: sha256:c765674753fded58
+    sec-01-03-grado: sha256:23d5a5188f88dde6
+    sec-01-04-kueste-von-grado-bis-punta-sdobba: sha256:c9e008c76baa6204
+    sec-01-05-punta-sdobba-und-golfo-di-panzano: sha256:e9001cccd2eaeda0
+    sec-01-06-monfalcone: sha256:0a6654fe66753c6d
+    sec-02-01-sistiana-bis-barcola: sha256:4d69157c5d5cbb90
+    sec-02-02-porto-di-trieste: sha256:d93574bee267e92d
+    sec-02-03-baia-di-muggia: sha256:d3cea3d3b6c329bb
+    sec-03-01-koperski-zaliv: sha256:7366a9695bcb7d9b
+    sec-03-02-koper: sha256:2f2a6ae5601ebdf9
+    sec-03-03-izola: sha256:601765bb8f7440f6
+    sec-03-04-anlaufen-sloweniens: sha256:e883a1b6b714ae39
+    sec-04-01-piranski-zaliv: sha256:52da8c251e5f55b8
+    sec-04-02-piran: sha256:048bba29f31c4f31
+    sec-04-03-portoroz: sha256:33941f639cc66275
+    sec-05-01-rt-savudrija: sha256:c986b65514962b49
+    sec-05-02-umag: sha256:db962f64abe30fd5
+    sec-05-03-luka-dajla: sha256:763883f3fbcc4977
+    sec-05-04-novigrad: sha256:379437bf3b5329f2
+    sec-05-05-luka-mirna: sha256:6c758b66e82304c9
+    sec-06-01-kueste-von-rt-zub-bis-porec: sha256:f1f27bc28503d67e
+    sec-06-02-luka-porec: sha256:5b9f00d50d94a04f
+    sec-06-03-kueste-von-porec-bis-zum-limski-kanal: sha256:2f4466bab2c011d7
+    sec-07-01-limski-kanal: sha256:4137a9a6b2d3b24b
+    sec-07-02-luka-rovinj: sha256:4f98048f97b1dc98
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:5635a66c91ed68d9
+    sec-08-01-brijuni: sha256:7083059386e3a2e7
+    sec-08-02-fazanski-kanal: sha256:a31e26cf16b8d9aa
+    sec-08-03-fazana-und-kueste-bis-rt-barbariga: sha256:17f17a3fa8e5af40
+    sec-09-01-ueberblick: sha256:8c6332a2d1492e4d
+    sec-09-02-ansteuerung: sha256:7721747545bba53c
+    sec-09-03-hafen: sha256:24ee1454dc74c156
+    sec-09-04-ankern-und-sperrgebiete: sha256:df9dc55d03fe2084
+    sec-10-01-westkueste-istriens-im-ueberblick: sha256:2eb55f5e58c8004e
+    sec-10-02-rt-kamenjak: sha256:0ba3b4c1401bd395
+    sec-10-03-medulinski-zaljev: sha256:a0402eae60214245
+    sec-10-04-rt-marlera: sha256:ef607be13a6a832a
+  report: editorial/osm-positionsabgleich-istrien-2026-12-07.md
+  note: 'OSM-Zuordnung der 64 Positionslücken: ein eindeutig passender gespeicherter OSM-Treffer, 63 Live-Abgleiche wegen Zugriffs-/Betriebsfehlern unvollständig. Lokaler Geometrieabgleich, kein kostenpflichtiger KI-Hintergrundlauf; übrige Faktenprüfung nicht ersetzt.'
+  notes: 63

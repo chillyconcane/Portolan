@@ -5,7 +5,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-01-01-ueberblick
   action: granted
@@ -19,7 +20,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-01-02-porto-buso
   action: granted
@@ -33,7 +35,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-01-03-grado
   action: granted
@@ -47,7 +50,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-01-04-kueste-von-grado-bis-punta-sdobba
   action: granted
@@ -61,7 +65,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-01-05-punta-sdobba-und-golfo-di-panzano
   action: granted
@@ -75,7 +80,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-01-06-monfalcone
   action: granted
@@ -89,7 +95,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-02-01-sistiana-bis-barcola
   action: granted
@@ -103,7 +110,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-02-02-porto-di-trieste
   action: granted
@@ -117,7 +125,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-02-03-baia-di-muggia
   action: granted
@@ -131,7 +140,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-03-01-koperski-zaliv
   action: granted
@@ -145,7 +155,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-03-02-koper
   action: granted
@@ -159,7 +170,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-03-03-izola
   action: granted
@@ -173,7 +185,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-03-04-anlaufen-sloweniens
   action: granted
@@ -187,7 +200,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-04-01-piranski-zaliv
   action: granted
@@ -201,7 +215,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-04-02-piran
   action: granted
@@ -215,7 +230,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-04-03-portoroz
   action: granted
@@ -229,7 +245,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-05-01-rt-savudrija
   action: granted
@@ -243,7 +260,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-05-02-umag
   action: granted
@@ -257,7 +275,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-05-03-luka-dajla
   action: granted
@@ -271,7 +290,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-05-04-novigrad
   action: granted
@@ -285,7 +305,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-05-05-luka-mirna
   action: granted
@@ -299,7 +320,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-06-01-kueste-von-rt-zub-bis-porec
   action: granted
@@ -313,7 +335,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-06-02-luka-porec
   action: granted
@@ -327,7 +350,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
   action: granted
@@ -341,7 +365,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-07-01-limski-kanal
   action: granted
@@ -355,7 +380,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-07-02-luka-rovinj
   action: granted
@@ -369,7 +395,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-07-03-rt-korente-bis-rt-barbariga
   action: granted
@@ -383,7 +410,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-08-01-brijuni
   action: granted
@@ -397,7 +425,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-08-02-fazanski-kanal
   action: granted
@@ -411,7 +440,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-08-03-fazana-und-kueste-bis-rt-barbariga
   action: granted
@@ -425,7 +455,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-09-01-ueberblick
   action: granted
@@ -439,7 +470,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-09-02-ansteuerung
   action: granted
@@ -453,7 +485,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-09-03-hafen
   action: granted
@@ -467,7 +500,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-09-04-ankern-und-sperrgebiete
   action: granted
@@ -481,7 +515,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-10-01-westkueste-istriens-im-ueberblick
   action: granted
@@ -495,7 +530,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-10-02-rt-kamenjak
   action: granted
@@ -509,7 +545,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-10-03-medulinski-zaljev
   action: granted
@@ -523,7 +560,8 @@ entries:
   at: '2026-12-04T15:16:20+00:00'
   by: ploeffler
   commit: ee692e5c0e627df08093fdb0a5a16db6b98ca6ab
-  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen; vorhandenen Text nicht verändern.'
+  note: 'Ausdrücklicher Nutzerauftrag: alle Abschnitte der Testserie abschließen;
+    vorhandenen Text nicht verändern.'
 - kind: section
   id: sec-10-04-rt-marlera
   action: granted
@@ -553,7 +591,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-01-01-ueberblick
   action: granted
@@ -567,7 +606,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-01-02-porto-buso
   action: granted
@@ -581,7 +621,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-01-03-grado
   action: granted
@@ -595,7 +636,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-01-04-kueste-von-grado-bis-punta-sdobba
   action: granted
@@ -609,7 +651,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-01-05-punta-sdobba-und-golfo-di-panzano
   action: granted
@@ -623,7 +666,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-01-06-monfalcone
   action: granted
@@ -637,7 +681,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-02-01-sistiana-bis-barcola
   action: granted
@@ -651,7 +696,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-02-02-porto-di-trieste
   action: granted
@@ -665,7 +711,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-02-03-baia-di-muggia
   action: granted
@@ -679,7 +726,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-03-01-koperski-zaliv
   action: granted
@@ -693,7 +741,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-03-02-koper
   action: granted
@@ -707,7 +756,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-03-04-anlaufen-sloweniens
   action: granted
@@ -721,7 +771,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-04-01-piranski-zaliv
   action: granted
@@ -735,7 +786,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-04-02-piran
   action: granted
@@ -749,7 +801,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-04-03-portoroz
   action: granted
@@ -763,7 +816,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-05-01-rt-savudrija
   action: granted
@@ -777,7 +831,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-05-02-umag
   action: granted
@@ -791,7 +846,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-05-03-luka-dajla
   action: granted
@@ -805,7 +861,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-05-04-novigrad
   action: granted
@@ -819,7 +876,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-05-05-luka-mirna
   action: granted
@@ -833,7 +891,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-06-01-kueste-von-rt-zub-bis-porec
   action: granted
@@ -847,7 +906,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-06-02-luka-porec
   action: granted
@@ -861,7 +921,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
   action: granted
@@ -875,7 +936,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-07-01-limski-kanal
   action: granted
@@ -889,7 +951,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-07-02-luka-rovinj
   action: granted
@@ -903,7 +966,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-07-03-rt-korente-bis-rt-barbariga
   action: granted
@@ -917,7 +981,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-08-01-brijuni
   action: granted
@@ -931,7 +996,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-08-02-fazanski-kanal
   action: granted
@@ -945,7 +1011,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-08-03-fazana-und-kueste-bis-rt-barbariga
   action: granted
@@ -959,7 +1026,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-09-01-ueberblick
   action: granted
@@ -973,7 +1041,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-09-02-ansteuerung
   action: granted
@@ -987,7 +1056,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-09-03-hafen
   action: granted
@@ -1001,7 +1071,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-09-04-ankern-und-sperrgebiete
   action: granted
@@ -1015,7 +1086,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-10-02-rt-kamenjak
   action: granted
@@ -1029,7 +1101,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-10-03-medulinski-zaljev
   action: granted
@@ -1043,7 +1116,8 @@ entries:
   at: '2026-12-05T04:43:52+00:00'
   by: ploeffler
   commit: c0f4fb858e2adafb1d6a94cb6f46f7f37dd6e59e
-  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026, „3x ja“) eingefügt; sonst kein Textwechsel.
+  note: Quellenangaben nach Peters Bestätigung der Quellzuordnung (Projekt-Chat 05.12.2026,
+    „3x ja“) eingefügt; sonst kein Textwechsel.
 - kind: section
   id: sec-10-04-rt-marlera
   action: granted
@@ -1057,35 +1131,40 @@ entries:
   at: '2026-12-05T14:40:00+00:00'
   by: ploeffler
   commit: 006b845b6dc25590a2e7b18e966bd677cf1aba0a
-  note: Abschnitt für Marina-Recherche wieder geöffnet (Auftrag Peter 05.12.2026, ACI Marina Novigrad); neue Freigabe nur durch Peter.
+  note: Abschnitt für Marina-Recherche wieder geöffnet (Auftrag Peter 05.12.2026,
+    ACI Marina Novigrad); neue Freigabe nur durch Peter.
 - kind: section
   id: sec-05-02-umag
   action: revoked
   at: '2026-12-05T14:40:00+00:00'
   by: ploeffler
   commit: 006b845b6dc25590a2e7b18e966bd677cf1aba0a
-  note: Abschnitt für Marina-Recherche wieder geöffnet (Auftrag Peter 05.12.2026, ACI Marina Novigrad); neue Freigabe nur durch Peter.
+  note: Abschnitt für Marina-Recherche wieder geöffnet (Auftrag Peter 05.12.2026,
+    ACI Marina Novigrad); neue Freigabe nur durch Peter.
 - kind: writing
   id: sec-05-04-novigrad
   action: revoked
   at: '2026-12-05T14:40:00+00:00'
   by: ploeffler
   commit: 006b845b6dc25590a2e7b18e966bd677cf1aba0a
-  note: Abschnitt für Marina-Recherche wieder geöffnet (Auftrag Peter 05.12.2026, ACI Marina Novigrad); neue Freigabe nur durch Peter.
+  note: Abschnitt für Marina-Recherche wieder geöffnet (Auftrag Peter 05.12.2026,
+    ACI Marina Novigrad); neue Freigabe nur durch Peter.
 - kind: section
   id: sec-05-04-novigrad
   action: revoked
   at: '2026-12-05T14:40:00+00:00'
   by: ploeffler
   commit: 006b845b6dc25590a2e7b18e966bd677cf1aba0a
-  note: Abschnitt für Marina-Recherche wieder geöffnet (Auftrag Peter 05.12.2026, ACI Marina Novigrad); neue Freigabe nur durch Peter.
+  note: Abschnitt für Marina-Recherche wieder geöffnet (Auftrag Peter 05.12.2026,
+    ACI Marina Novigrad); neue Freigabe nur durch Peter.
 - kind: writing
   id: sec-05-02-umag
   action: granted
   at: '2026-12-05T14:23:02+00:00'
   by: ploeffler
   commit: 56c939e30873af746a74739ce044cd063bb32ce9
-  note: 'Peter, Entscheidungskarte 05.12.2026: „Beide freigeben“ (Marina-Ergänzung PR #614).'
+  note: 'Peter, Entscheidungskarte 05.12.2026: „Beide freigeben“ (Marina-Ergänzung
+    PR #614).'
 - kind: section
   id: sec-05-02-umag
   action: granted
@@ -1099,7 +1178,8 @@ entries:
   at: '2026-12-05T14:23:02+00:00'
   by: ploeffler
   commit: 56c939e30873af746a74739ce044cd063bb32ce9
-  note: 'Peter, Entscheidungskarte 05.12.2026: „Beide freigeben“ (Marina-Ergänzung PR #614).'
+  note: 'Peter, Entscheidungskarte 05.12.2026: „Beide freigeben“ (Marina-Ergänzung
+    PR #614).'
 - kind: section
   id: sec-05-04-novigrad
   action: granted
@@ -1113,21 +1193,24 @@ entries:
   at: '2026-12-05T14:43:39+00:00'
   by: ploeffler
   commit: f3d661461a6aa0eaa90e781ae64a37ce75b36a14
-  note: Abschnitt für die Einarbeitung des Stadthafens Porto Mandracchio wieder geöffnet (Auftrag Peter 05.12.2026); neue Freigabe durch Peter (Automerge-Auftrag).
+  note: Abschnitt für die Einarbeitung des Stadthafens Porto Mandracchio wieder geöffnet
+    (Auftrag Peter 05.12.2026); neue Freigabe durch Peter (Automerge-Auftrag).
 - kind: section
   id: sec-01-03-grado
   action: revoked
   at: '2026-12-05T14:43:39+00:00'
   by: ploeffler
   commit: f3d661461a6aa0eaa90e781ae64a37ce75b36a14
-  note: Abschnitt für die Einarbeitung des Stadthafens Porto Mandracchio wieder geöffnet (Auftrag Peter 05.12.2026); neue Freigabe durch Peter (Automerge-Auftrag).
+  note: Abschnitt für die Einarbeitung des Stadthafens Porto Mandracchio wieder geöffnet
+    (Auftrag Peter 05.12.2026); neue Freigabe durch Peter (Automerge-Auftrag).
 - kind: writing
   id: sec-01-03-grado
   action: granted
   at: '2026-12-05T14:45:01+00:00'
   by: ploeffler
   commit: 999217bf833f98d19e742b467724a7975b3ab21d
-  note: 'Peter, Auftrag 05.12.2026: „Öffnen erlaubt, automerge“ (Stadthafen Porto Mandracchio, PR #616).'
+  note: 'Peter, Auftrag 05.12.2026: „Öffnen erlaubt, automerge“ (Stadthafen Porto
+    Mandracchio, PR #616).'
 - kind: section
   id: sec-01-03-grado
   action: granted
@@ -1141,7 +1224,8 @@ entries:
   at: '2026-12-05T23:26:12+00:00'
   by: ploeffler
   commit: 7cfa4b761bc1782e2ea56ab0a4bbc8351571e13a
-  note: 'Peter, Auftrag 05.12.2026: „ok, einbinden, danach übernehmen“ und „2“ (Rovinj-Küstenansicht in 7.3, PR #900).'
+  note: 'Peter, Auftrag 05.12.2026: „ok, einbinden, danach übernehmen“ und „2“ (Rovinj-Küstenansicht
+    in 7.3, PR #900).'
 - kind: section
   id: sec-07-03-rt-korente-bis-rt-barbariga
   action: granted
@@ -1179,15 +1263,16 @@ entries:
   at: '2026-12-05T23:28:06+00:00'
   by: ploeffler
   commit: f427ab01fee40c5bbf2b50cb5a71e49daa68e9d8
-  note: Bildfreigabe durch Peter im Thread (06.12.2026, Antwort „super“) für
-    den Detailplan Marina und Stadthafen Koper; png_sha256=08f2e6c61c8681fdac965b25be1bb62ff95673d4dc4a799bd645ac637432a2b8
+  note: Bildfreigabe durch Peter im Thread (06.12.2026, Antwort „super“) für den Detailplan
+    Marina und Stadthafen Koper; png_sha256=08f2e6c61c8681fdac965b25be1bb62ff95673d4dc4a799bd645ac637432a2b8
 - kind: section
   id: sec-03-02-koper
   action: revoked
   at: '2026-12-05T23:33:57+00:00'
   by: ploeffler
   commit: d99654bfc0c9ecfb324d78b21ad3cf3c7f3eaf0e
-  note: Detailplan img-02-03-koper-marina nach Peters Okay im Thread (06.12.2026, „hinein“) eingebunden; sonst kein Textwechsel.
+  note: Detailplan img-02-03-koper-marina nach Peters Okay im Thread (06.12.2026,
+    „hinein“) eingebunden; sonst kein Textwechsel.
 - kind: section
   id: sec-03-02-koper
   action: granted
@@ -1201,44 +1286,48 @@ entries:
   at: '2026-12-05T23:20:44+00:00'
   by: ploeffler
   commit: 0c4906535c83ce2c89d841c7278f189f90d09e29
-  note: Bildfreigabe durch Peter im Thread (06.12.2026, Antwort „beides ok“) für
-    die neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=e0929b14ccaceff719062acbe72ec8a09dbd0fa6116b816d6f965f73aae507da
+  note: Bildfreigabe durch Peter im Thread (06.12.2026, Antwort „beides ok“) für die
+    neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=e0929b14ccaceff719062acbe72ec8a09dbd0fa6116b816d6f965f73aae507da
 - kind: image
   id: img-02-06-rt-zub-lageplan
   action: granted
   at: '2026-12-05T23:20:44+00:00'
   by: ploeffler
   commit: 0c4906535c83ce2c89d841c7278f189f90d09e29
-  note: Bildfreigabe durch Peter im Thread (06.12.2026, Antwort „beides ok“) für
-    die neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=f7238d7932d7969513588d7f271be8ded623d68a5d65c22a81b23d600afe113d
+  note: Bildfreigabe durch Peter im Thread (06.12.2026, Antwort „beides ok“) für die
+    neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=f7238d7932d7969513588d7f271be8ded623d68a5d65c22a81b23d600afe113d
 - kind: writing
   id: sec-05-04-novigrad
   action: revoked
   at: '2026-12-05T23:45:00+00:00'
   by: ploeffler
   commit: b9a921f5bd4c3ed414448ec763f304642225eaed
-  note: Abschnitt für den neuen Hafenplan Novigrad (Bildverweis img-02-05-novigrad-hafenplan) wieder geöffnet (Auftrag Peter 06.12.2026); neue Freigabe nur durch Peter.
+  note: Abschnitt für den neuen Hafenplan Novigrad (Bildverweis img-02-05-novigrad-hafenplan)
+    wieder geöffnet (Auftrag Peter 06.12.2026); neue Freigabe nur durch Peter.
 - kind: section
   id: sec-05-04-novigrad
   action: revoked
   at: '2026-12-05T23:45:00+00:00'
   by: ploeffler
   commit: b9a921f5bd4c3ed414448ec763f304642225eaed
-  note: Abschnitt für den neuen Hafenplan Novigrad (Bildverweis img-02-05-novigrad-hafenplan) wieder geöffnet (Auftrag Peter 06.12.2026); neue Freigabe nur durch Peter.
+  note: Abschnitt für den neuen Hafenplan Novigrad (Bildverweis img-02-05-novigrad-hafenplan)
+    wieder geöffnet (Auftrag Peter 06.12.2026); neue Freigabe nur durch Peter.
 - kind: image
   id: img-02-05-novigrad-hafenplan
   action: granted
   at: '2026-12-05T23:28:51+00:00'
   by: ploeffler
   commit: 8bbf16eee2eabff58ab97efc46ccdc337c5be4e1
-  note: Bildfreigabe durch Peter (Entscheidungskarte 06.12.2026, „Beides freigeben“); png_sha256=81b4202dea6d081b1747646b467d185bd4abbb2fc9cb2bffb1be0a90920d09fd
+  note: Bildfreigabe durch Peter (Entscheidungskarte 06.12.2026, „Beides freigeben“);
+    png_sha256=81b4202dea6d081b1747646b467d185bd4abbb2fc9cb2bffb1be0a90920d09fd
 - kind: writing
   id: sec-05-04-novigrad
   action: granted
   at: '2026-12-05T23:28:51+00:00'
   by: ploeffler
   commit: 8bbf16eee2eabff58ab97efc46ccdc337c5be4e1
-  note: 'Peter, Entscheidungskarte 06.12.2026: „Beides freigeben“ (Hafenplan Novigrad, nur Bildverweis neu).'
+  note: 'Peter, Entscheidungskarte 06.12.2026: „Beides freigeben“ (Hafenplan Novigrad,
+    nur Bildverweis neu).'
 - kind: section
   id: sec-05-04-novigrad
   action: granted
@@ -1252,548 +1341,867 @@ entries:
   at: '2026-12-05T23:23:46+00:00'
   by: ploeffler
   commit: d57730f05d07b568bd67bef75e66e025cab51446
-  note: Bildfreigabe durch Peter im Projekt-Thread (06.12.2026, „pula und briuni ok“) für
-    die neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=17a456af8f22788881de8613e8aba840b20d37be2aa528ecd8e17e454aa59002
+  note: Bildfreigabe durch Peter im Projekt-Thread (06.12.2026, „pula und briuni ok“)
+    für die neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=17a456af8f22788881de8613e8aba840b20d37be2aa528ecd8e17e454aa59002
 - kind: image
   id: img-02-09-luka-pula-lageplan
   action: granted
   at: '2026-12-05T23:23:46+00:00'
   by: ploeffler
   commit: d57730f05d07b568bd67bef75e66e025cab51446
-  note: Bildfreigabe durch Peter im Projekt-Thread (06.12.2026, „pula und briuni ok“) für
-    die neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=3f4c260e1ea48a021561ae1640661ae1d3dafa2374c0430a88af6e028f3b71a9
+  note: Bildfreigabe durch Peter im Projekt-Thread (06.12.2026, „pula und briuni ok“)
+    für die neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=3f4c260e1ea48a021561ae1640661ae1d3dafa2374c0430a88af6e028f3b71a9
 - kind: image
   id: img-02-10-rt-kamenjak-lageplan
   action: granted
   at: '2026-12-05T23:40:06+00:00'
   by: ploeffler
   commit: 29d0f47d1cda3c900c45b81d23324293531991c6
-  note: Bildfreigabe durch Peter im Projekt-Thread (06.12.2026, „super“) für die
-    nach Norden erweiterte Fassung im Ortsskizzen-Stil; png_sha256=43e2d5649bbca4c68bfe005bb5c8216e6d2bbf567dcc717e61163fdec81fb1de
+  note: Bildfreigabe durch Peter im Projekt-Thread (06.12.2026, „super“) für die nach
+    Norden erweiterte Fassung im Ortsskizzen-Stil; png_sha256=43e2d5649bbca4c68bfe005bb5c8216e6d2bbf567dcc717e61163fdec81fb1de
 - kind: section
   id: sec-01-01-ueberblick
   action: revoked
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: writing
   id: sec-01-01-ueberblick
   action: revoked
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: writing
   id: sec-01-01-ueberblick
   action: granted
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: section
   id: sec-02-01-sistiana-bis-barcola
   action: revoked
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: writing
   id: sec-02-01-sistiana-bis-barcola
   action: revoked
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: writing
   id: sec-02-01-sistiana-bis-barcola
   action: granted
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: section
   id: sec-03-01-koperski-zaliv
   action: revoked
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: writing
   id: sec-03-01-koperski-zaliv
   action: revoked
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: writing
   id: sec-03-01-koperski-zaliv
   action: granted
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: section
   id: sec-05-01-rt-savudrija
   action: revoked
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: writing
   id: sec-05-01-rt-savudrija
   action: revoked
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: writing
   id: sec-05-01-rt-savudrija
   action: granted
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: section
   id: sec-01-03-grado
   action: revoked
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: writing
   id: sec-01-03-grado
   action: revoked
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: writing
   id: sec-01-03-grado
   action: granted
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: section
   id: sec-02-02-porto-di-trieste
   action: revoked
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: writing
   id: sec-02-02-porto-di-trieste
   action: revoked
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: writing
   id: sec-02-02-porto-di-trieste
   action: granted
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: section
   id: sec-05-04-novigrad
   action: revoked
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: writing
   id: sec-05-04-novigrad
   action: revoked
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: writing
   id: sec-05-04-novigrad
   action: granted
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: section
   id: sec-07-02-luka-rovinj
   action: revoked
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: writing
   id: sec-07-02-luka-rovinj
   action: revoked
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: writing
   id: sec-07-02-luka-rovinj
   action: granted
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: section
   id: sec-08-01-brijuni
   action: revoked
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: writing
   id: sec-08-01-brijuni
   action: revoked
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: writing
   id: sec-08-01-brijuni
   action: granted
   at: '2026-12-06T08:23:46.253Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Untergliederung und Bildverknüpfungen geöffnet.
 - kind: section
   id: sec-09-01-ueberblick
   action: revoked
   at: '2026-12-06T08:25:31.422Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Bildverknüpfungen geöffnet.
 - kind: writing
   id: sec-09-01-ueberblick
   action: revoked
   at: '2026-12-06T08:25:31.422Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Bildverknüpfungen geöffnet.
 - kind: writing
   id: sec-09-01-ueberblick
   action: granted
   at: '2026-12-06T08:25:31.422Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Bildverknüpfungen geöffnet.
 - kind: section
   id: sec-10-02-rt-kamenjak
   action: revoked
   at: '2026-12-06T08:25:31.422Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Bildverknüpfungen geöffnet.
 - kind: writing
   id: sec-10-02-rt-kamenjak
   action: revoked
   at: '2026-12-06T08:25:31.422Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Bildverknüpfungen geöffnet.
 - kind: writing
   id: sec-10-02-rt-kamenjak
   action: granted
   at: '2026-12-06T08:25:31.422Z'
   by: chillyconcane
   commit: f27ca5d61940a22173dbb539b8cd74176b51fabf
-  note: 'Auf ausdrücklichen Auftrag für Bildverknüpfungen geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für Bildverknüpfungen geöffnet.
 - kind: section
   id: sec-01-06-monfalcone
   action: revoked
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: writing
   id: sec-01-06-monfalcone
   action: revoked
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: writing
   id: sec-01-06-monfalcone
   action: granted
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: section
   id: sec-02-03-baia-di-muggia
   action: revoked
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: writing
   id: sec-02-03-baia-di-muggia
   action: revoked
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: writing
   id: sec-02-03-baia-di-muggia
   action: granted
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: section
   id: sec-03-04-anlaufen-sloweniens
   action: revoked
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: writing
   id: sec-03-04-anlaufen-sloweniens
   action: revoked
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: writing
   id: sec-03-04-anlaufen-sloweniens
   action: granted
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: section
   id: sec-04-03-portoroz
   action: revoked
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: writing
   id: sec-04-03-portoroz
   action: revoked
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: writing
   id: sec-04-03-portoroz
   action: granted
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: section
   id: sec-05-02-umag
   action: revoked
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: writing
   id: sec-05-02-umag
   action: revoked
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: writing
   id: sec-05-02-umag
   action: granted
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: section
   id: sec-05-05-luka-mirna
   action: revoked
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: writing
   id: sec-05-05-luka-mirna
   action: revoked
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: writing
   id: sec-05-05-luka-mirna
   action: granted
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: section
   id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
   action: revoked
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: writing
   id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
   action: revoked
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: writing
   id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
   action: granted
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: section
   id: sec-07-03-rt-korente-bis-rt-barbariga
   action: revoked
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: writing
   id: sec-07-03-rt-korente-bis-rt-barbariga
   action: revoked
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: writing
   id: sec-07-03-rt-korente-bis-rt-barbariga
   action: granted
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: section
   id: sec-08-02-fazanski-kanal
   action: revoked
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: writing
   id: sec-08-02-fazanski-kanal
   action: revoked
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: writing
   id: sec-08-02-fazanski-kanal
   action: granted
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: section
   id: sec-09-04-ankern-und-sperrgebiete
   action: revoked
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: writing
   id: sec-09-04-ankern-und-sperrgebiete
   action: revoked
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: writing
   id: sec-09-04-ankern-und-sperrgebiete
   action: granted
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: section
   id: sec-10-04-rt-marlera
   action: revoked
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: writing
   id: sec-10-04-rt-marlera
   action: revoked
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
-
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
 - kind: writing
   id: sec-10-04-rt-marlera
   action: granted
   at: '2026-12-06T09:01:18.600Z'
   by: chillyconcane
   commit: 8634ccd37096280c02292d47b0576defb813efa5
-  note: 'Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.'
+  note: Auf ausdrücklichen Auftrag für die Untergliederung geöffnet.
+- kind: section
+  id: sec-01-05-punta-sdobba-und-golfo-di-panzano
+  action: revoked
+  at: '2026-12-07T16:58:05.403801+00:00'
+  by: chat
+  commit: 091362998eb514b895ba25c849a5104da1cd53d4
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung wieder geöffnet;
+    keine Sachtextänderung oder neue Abschlussfreigabe.
+- kind: writing
+  id: sec-01-05-punta-sdobba-und-golfo-di-panzano
+  action: revoked
+  at: '2026-12-07T16:58:05.403801+00:00'
+  by: chat
+  commit: 091362998eb514b895ba25c849a5104da1cd53d4
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung wieder geöffnet;
+    keine Sachtextänderung oder neue Abschlussfreigabe.
+- kind: writing
+  id: sec-01-05-punta-sdobba-und-golfo-di-panzano
+  action: granted
+  at: '2026-12-07T16:58:05.403801+00:00'
+  by: chat
+  commit: 091362998eb514b895ba25c849a5104da1cd53d4
+  note: 'Auftrag: Abschnitte anhand der benannten Häfen, Buchten und Ankerplätze in
+    Unterabschnitte gliedern.'
+- kind: section
+  id: sec-10-03-medulinski-zaljev
+  action: revoked
+  at: '2026-12-07T16:58:05.403801+00:00'
+  by: chat
+  commit: 091362998eb514b895ba25c849a5104da1cd53d4
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung wieder geöffnet;
+    keine Sachtextänderung oder neue Abschlussfreigabe.
+- kind: writing
+  id: sec-10-03-medulinski-zaljev
+  action: revoked
+  at: '2026-12-07T16:58:05.403801+00:00'
+  by: chat
+  commit: 091362998eb514b895ba25c849a5104da1cd53d4
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung wieder geöffnet;
+    keine Sachtextänderung oder neue Abschlussfreigabe.
+- kind: writing
+  id: sec-10-03-medulinski-zaljev
+  action: granted
+  at: '2026-12-07T16:58:05.403801+00:00'
+  by: chat
+  commit: 091362998eb514b895ba25c849a5104da1cd53d4
+  note: 'Auftrag: Abschnitte anhand der benannten Häfen, Buchten und Ankerplätze in
+    Unterabschnitte gliedern.'
+- kind: section
+  id: sec-01-02-porto-buso
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-01-02-porto-buso
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-01-02-porto-buso
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
+- kind: section
+  id: sec-01-04-kueste-von-grado-bis-punta-sdobba
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-01-04-kueste-von-grado-bis-punta-sdobba
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-01-04-kueste-von-grado-bis-punta-sdobba
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
+- kind: section
+  id: sec-03-02-koper
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-03-02-koper
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-03-02-koper
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
+- kind: section
+  id: sec-03-03-izola
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-03-03-izola
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-03-03-izola
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
+- kind: section
+  id: sec-04-01-piranski-zaliv
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-04-01-piranski-zaliv
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-04-01-piranski-zaliv
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
+- kind: section
+  id: sec-04-02-piran
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-04-02-piran
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-04-02-piran
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
+- kind: section
+  id: sec-05-03-luka-dajla
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-05-03-luka-dajla
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-05-03-luka-dajla
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
+- kind: section
+  id: sec-06-01-kueste-von-rt-zub-bis-porec
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-06-01-kueste-von-rt-zub-bis-porec
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-06-01-kueste-von-rt-zub-bis-porec
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
+- kind: section
+  id: sec-06-02-luka-porec
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-06-02-luka-porec
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-06-02-luka-porec
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
+- kind: section
+  id: sec-07-01-limski-kanal
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-07-01-limski-kanal
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-07-01-limski-kanal
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
+- kind: section
+  id: sec-08-03-fazana-und-kueste-bis-rt-barbariga
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-08-03-fazana-und-kueste-bis-rt-barbariga
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-08-03-fazana-und-kueste-bis-rt-barbariga
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
+- kind: section
+  id: sec-09-02-ansteuerung
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-09-02-ansteuerung
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-09-02-ansteuerung
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
+- kind: section
+  id: sec-09-03-hafen
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-09-03-hafen
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-09-03-hafen
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
+- kind: section
+  id: sec-10-01-westkueste-istriens-im-ueberblick
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-10-01-westkueste-istriens-im-ueberblick
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-10-01-westkueste-istriens-im-ueberblick
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
