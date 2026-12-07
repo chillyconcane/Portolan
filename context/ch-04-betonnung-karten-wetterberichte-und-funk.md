@@ -1,8 +1,8 @@
 ---
-source_commit: 2ae1905ec2cc32b839a1249b0b5aa81eda18da87
-source_digest: 5034c024cb787b43e83094baf5e0969d9026e882de0f42278110c31f2a250b0f
+source_commit: 350d8b63405000eeccda76bf993ea9ecd31d03fd
+source_digest: 7920bb4304bc874b884d0dccc306ddd799200eb4b142c6a5c600b32b44bb3023
 ---
 
-IALA-Region A, Seezeichen und datierte Quellenstände; AEMET-Küsten-/Hochseeprodukte passend zur Route. Zehn Feuer zuvor mit November-2025-Liste abgeglichen, keine Betriebszusage. Notruf 16, DSC70 digital; amtlich bereitgestellter Sicherheitsleitfaden ergänzt CCS Palma und trennt Arbeitskanal vom ersten Notruf. Aktueller vollständiger Wetterfunk-/NAVTEX-Sendeplan weiter offen; keine Sendezeiten aus Suchindex übernommen.
+Betonnung, Feuer und Kartenstände unverändert. Abschnitt 4.4: direkt gelesener amtlicher NAVTEX-Plan Valencia/Cabo la Nao: 518 kHz X, 07:50/19:50 UTC; 490 kHz M, 10:00/22:00 UTC. Warnnachrichtensendeplätze getrennt. Küstenfunk Menorca/Palma/Ibiza um 04:10/13:03/18:10 UTC auf Kanal 4/7/3 nach Ankündigung auf 16. CCS Palma mit Arbeitskanal 10 ist ein anderer Dienst. Undatierte Veröffentlichung mit Abrufdatum, keine Zusage störungsfreien Betriebs. Bisheriger Planbelegpunkt im Buchumfang erledigt.
 
-Aktueller Restpunktbericht: editorial/restpunkte-umgebung-2026-12-07.md. Quellenverzeichnis: 34 Einträge. Keine neue Freigabe.
+Aktueller Bericht: editorial/balearen-fachabschluss-2026-12-07.md

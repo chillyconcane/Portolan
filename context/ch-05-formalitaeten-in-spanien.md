@@ -1,8 +1,8 @@
 ---
-source_commit: 2ae1905ec2cc32b839a1249b0b5aa81eda18da87
-source_digest: 90ee2a52dd0557077c4550bb8139138fbe6bc26a0aa8560b0a2edc5b25f73625
+source_commit: 350d8b63405000eeccda76bf993ea9ecd31d03fd
+source_digest: b0bf2a34937253b708eeced76a9a19782eb16b9f439fb77cc415974ace3ad1d9
 ---
 
-Crew-Einreise/Schengen-Route, Flagge, Befähigung, Zoll und steuerliche Ansässigkeit gesondert. Versicherung, IEDMT-Tatbestände/Tarifgruppen und Anker-/Bojenregeln unverändert. Amtliches Verzeichnis Oktober 2026 nennt Eivissa, Maó und Palma als Seegrenzstellen, konkrete Yachtabfertigung weiter offen. AEAT-Anmeldeformen und reguläre 18-Monats-Frist unter Voraussetzungen ergänzt, Sonderfälle/Konsolidierung offen. Charterkapitel vollständig auf Dekret44/2025 umgestellt: einjährige Erklärung je Fahrzeug, elektronischer Weg, andere Erlaubnisse gesondert; alte Zweijahresgrundlage ersetzt.
+Crew, Schiff, Zoll, Steuer und Charter getrennt. Abschnitt 5.1: Schengener Sonderregeln nun konsolidiert belegt; Ausnahmehafen, Personenliste, Schiffsangaben und Kopien ergänzt, örtlicher Meldeweg und Öffnungszeiten weiter offen. Abschnitt 5.3: aktuelle UZK-DA-Konsolidierung 01.11.2026, Regelvoraussetzungen, schriftlich ermächtigter Drittbenutzer, begrenzte Ausnahmen für EU-Ansässige, 18 Monate und Mietsonderfristen; AEAT/TAXUD gegengeprüft. Zollbefund im privaten Grundlagenumfang erledigt. Charter nach Dekret 44/2025 unverändert erledigt.
 
-Aktueller Restpunktbericht: editorial/restpunkte-umgebung-2026-12-07.md. Quellenverzeichnis: 34 Einträge. Keine neue Freigabe.
+Aktueller Bericht: editorial/balearen-fachabschluss-2026-12-07.md

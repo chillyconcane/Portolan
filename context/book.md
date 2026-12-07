@@ -1,8 +1,8 @@
 ---
-source_commit: 2ae1905ec2cc32b839a1249b0b5aa81eda18da87
-source_digest: b9d068ea4e03afaeb0b004c1cfc98549eefffb572d37a7dbba1e8b6e491f4bd5
+source_commit: 350d8b63405000eeccda76bf993ea9ecd31d03fd
+source_digest: cffc3cac8c54528c5eb4d149e24fc9f55c7501295e55f1b8ba24c2c2c7400b6d
 ---
 
-Überblick über Wetter, Wasser, nautische Informationen, Formalitäten und Schutzgebiete der Balearen; Hafenansteuerungen bleiben den Regionalbänden vorbehalten. Crew/Route, Flagge, Zollstatus, Ansässigkeit und gewerbliche Nutzung getrennt. Nachprüfung: Charter jetzt nach Dekret 44/2025 mit einjähriger Erklärung und elektronischem Verfahren; diese Befundgruppe im Überblicksumfang erledigt. Seegrenzstellen, SAR-Verzeichnis und Zollgrundlagen präzisiert. Drei Gruppen weiterhin teilweise offen: Wetterfunk/NAVTEX-Gesamtplan, konkreter Yacht-Außengrenzablauf und Zoll-Sonderfälle/Konsolidierung. Übrige Kapitel nicht neu fachlich geprüft.
+Balearen-Reviergrundlagen: Wetter, Wasser, nautische Informationen, Formalitäten und Schutzgebiete. Zwei weitere Fachgruppen im dargestellten Überblicksumfang geschlossen: veröffentlichte NAVTEX-/Küstenfunkpläne direkt gelesen, Zollbedingungen und Benutzerausnahmen am UZK-DA-Stand 01.11.2026 nachgeführt. Charter war bereits erledigt. Ein fachlicher Blocker bleibt: örtlicher Privatyacht-Meldeweg, Verkehrsstunden und Abfertigung in den Seegrenzhäfen. Autor Peter Löffler ergänzt. Keine Freigabe, Übernahme, Veröffentlichung oder neue Satz-/Druckkontrolle.
 
-Aktueller Restpunktbericht: editorial/restpunkte-umgebung-2026-12-07.md. Quellenverzeichnis: 34 Einträge. Keine neue Freigabe.
+Aktueller Bericht: editorial/balearen-fachabschluss-2026-12-07.md

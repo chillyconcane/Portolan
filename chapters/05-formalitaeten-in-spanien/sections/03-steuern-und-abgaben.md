@@ -17,9 +17,11 @@ Zulassungssteuer, persönliche Ansässigkeit, Zoll und Hafengebühren auseinande
 
 ## Kurzbeschreibung
 
-IEDMT mit Tatbestand und Befreiungen statt pauschaler Steuerpflicht für jede ausländische Yacht.
+IEDMT, Ansässigkeit, vorübergehende Verwendung mit Nutzer-Ausnahmen und Fristen sowie getrennte Hafenabgaben.
 
 ## Recherche- und Brainstorming-Ergebnisse
+
+Nachprüfung 07.12.2026: `editorial/balearen-fachabschluss-2026-12-07.md`; interne Aussagezuordnung in `research/balearen-fachabschluss-2026-12-07.yml`.
 
 Nachprüfung 07.12.2026: `research/restpunkte-umgebung-2026-12-07.md`; aktueller Befundstand `editorial/restpunkte-umgebung-2026-12-07.yml`.
 
@@ -33,6 +35,12 @@ Für gewöhnliche Freizeitboote gilt in der staatlichen Tarifgruppe 5 ein Satz v
 
 Die oft genannte Grenze von mehr als 183 Tagen im Kalenderjahr ist nur eines der gesetzlichen Kriterien für die persönliche steuerliche Ansässigkeit. Auch der Schwerpunkt wirtschaftlicher Interessen kann maßgeblich sein. Wiederholte Besuche desselben Hafens begründen für sich allein keine im Gesetz genannte automatische Wohnsitzfiktion.
 
-Bei einer Nicht-Unionsyacht ist die vorübergehende Verwendung getrennt zu prüfen. Zu unterscheiden sind Registrierung, Ansässigkeit des Halters und des Nutzers sowie mögliche Ausnahmen. Für private Seefahrzeuge beträgt die reguläre Erledigungsfrist der vorübergehenden Verwendung 18 Monate, sofern deren Voraussetzungen erfüllt sind. Registrierung und Ansässigkeit außerhalb des EU-Zollgebiets sind grundsätzlich maßgeblich; Ausnahmen für dort ansässige Nutzer bedürfen gesonderter Prüfung. Die spanische Zollbehörde beschreibt unter anderem die mündliche Anmeldung mit Anhang 71-01 und die Anmeldung durch schlüssiges Handeln. Bei erheblichem Nichterfüllungsrisiko kann die Zollstelle eine normale Anmeldung und Sicherheit verlangen. Das ist keine allgemeine Abgabenbefreiung jedes Gastboots; Sonderfälle und heutige Gesamtkonsolidierung bleiben gesondert zu prüfen.
+Für eine Nicht-Unionsyacht kommt bei geplanter Wiederausfuhr die vorübergehende Verwendung in Betracht. Die vollständige Einfuhrabgabenbefreiung setzt im Regelfall voraus, dass das Fahrzeug außerhalb des EU-Zollgebiets auf eine dort ansässige Person registriert ist und von einer außerhalb dieses Gebiets ansässigen Person benutzt wird. Bei nicht registrierten Fahrzeugen ist entsprechend das Eigentum maßgeblich. Eine weitere außerhalb des Zollgebiets ansässige Person benötigt für die private Benutzung die schriftliche Ermächtigung des Bewilligungsinhabers. Flagge, Zollstatus und Ansässigkeit sind unterschiedliche Merkmale; eine ausländische Flagge allein belegt keine Befreiung.
+
+Für Nutzer mit gewöhnlichem Wohnsitz im EU-Zollgebiet gelten begrenzte Ausnahmen. Dazu zählt die gelegentliche private Verwendung auf Wunsch des Zulassungsinhabers, während dieser selbst im Zollgebiet anwesend ist. Eine schriftliche Miete zur Rückkehr an den eigenen Wohnsitz oder zum Verlassen des Zollgebiets ist gesondert geregelt; das Fahrzeug muss dann binnen drei Wochen nach Vertragsschluss zurückgegeben beziehungsweise wiederausgeführt werden. Die Arbeitnehmerregel setzt einen außerhalb des Zollgebiets ansässigen Arbeitgeber voraus und erlaubt private Nutzung nur im gesetzlich begrenzten Arbeitszusammenhang; der Arbeitsvertrag ist auf Verlangen vorzulegen. Sie begründet keine allgemeine Urlaubs- oder Charterberechtigung. Weitere Sonderfälle betreffen insbesondere Notlagen, die Wiederausfuhr durch gewerbliche Vermieter und vorläufige Registrierung zur Wiederausfuhr. Sie sind vor Nutzung mit dem Zoll abzugleichen.
+
+Für privat genutzte See- und Binnenschiffe beträgt die reguläre Erledigungsfrist 18 Monate ab Überführung in das Verfahren. Ein Wechsel zwischen EU-Mitgliedstaaten setzt diese Frist nicht neu in Gang. Eine Abwesenheit des Eigners oder die bloße Nichtbenutzung verlängert sie nicht automatisch. Eine Verlängerung kommt bei außergewöhnlichen Umständen auf begründeten Antrag in Betracht. Vor längerem Zurücklassen der Yacht sind die zollrechtliche Verantwortlichkeit und gegebenenfalls eine Übertragung von Rechten und Pflichten mit der zuständigen Zollstelle zu klären.
+
+Die Anmeldung kann unter den gesetzlichen Voraussetzungen durch schlüssiges Handeln oder mündlich erfolgen. Für die mündliche Anmeldung ist das Begleitdokument nach Anhang 71-01 vorzulegen. Die spanische Zollbehörde beschreibt beide Wege grundsätzlich ohne Sicherheitsleistung; bei erheblichem Nichterfüllungsrisiko kann sie eine normale Anmeldung und Sicherheit verlangen. Eine zulässige vereinfachte Zollanmeldung ersetzt weder Personenkontrolle noch Hafenanmeldung. Die Regeln gelten für das EU-Zollgebiet insgesamt und sind keine pauschale Abgabenbefreiung für jede Yacht oder jeden Nutzer.
 
 Hafenentgelte und gesetzliche Abgaben sind im Angebot gesondert zu prüfen. Die spanische Hafengesetzgebung kennt unter anderem T-0 für Navigationshilfen und T-5 für Sport- und Freizeitboote. Ob diese Positionen in einem Marinaangebot bereits enthalten sind, ergibt sich nicht pauschal aus dem Gesetz.

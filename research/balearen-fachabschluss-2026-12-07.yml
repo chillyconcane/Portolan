@@ -1,0 +1,21 @@
+datum: '2026-12-07'
+ausgangscommit: 350d8b63405000eeccda76bf993ea9ecd31d03fd
+belege:
+- abschnitt: sec-04-04-wetterberichte
+  quellen:
+  - src-sasemar-navtex-web-20261207
+  - src-sasemar-tiempo-web-20261207
+  aussagen: NAVTEX-Tabelle und Küstenfunkzeilen Menorca/Palma/Ibiza; Zeiten UTC; Warn-/Wetterspalten
+    getrennt.
+- abschnitt: sec-05-01-einreise-und-papiere
+  quellen:
+  - src-eu-schengen-consolidated-20251012
+  fundstelle: Art.5 und AnhangVI3.2.4–3.2.6
+  grenze: Örtliche Betriebs-/Meldeanweisung bleibt offen.
+- abschnitt: sec-05-03-steuern-und-abgaben
+  quellen:
+  - src-eu-ucc-da-consolidated-20261101
+  - src-eu-pleasure-craft-guidance-20260430
+  - src-aeat-temp-transport-2026
+  fundstelle: UZK-DAArt.81,136,139,141,163,165,212–218; TAXUDPDF7,13–15,Fragen16–21/26;
+    AEATAbsätzeAnmeldeformen/Sicherheit.
