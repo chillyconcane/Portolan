@@ -62,4 +62,35 @@ befunde:
     abgleichen. Neue allgemeine MAPA-Gebietsseiten schließen diese Lücke nicht.
   status: offen
   quelle: editorial/costa-quellenabgleich-2026-12-07.md
+- id: b-007
+  abschnitt: sec-05-01-spanien
+  art: fakt
+  schweregrad: gering
+  befund: '[np-20261207-eu-grundlagen] Gemeinsame EU-Zoll- und Schengen-Grundlagen: Gemeinsame EU-Grundlagen
+    eingearbeitet und übernommen; nationale/lokale Restfragen bleiben in der verlinkten Befundliste offen.'
+  richtung: Zentralen Auftrag np-20261207-eu-grundlagen laden; Ergebnis je Band mit geprüftem Commit,
+    Datum und Belegen fortschreiben. Keine automatische Textänderung oder Übernahme.
+  status: erledigt
+  quelle: editorial/banduebergreifende-nachpruefungen.md; zentrale Kennung np-20261207-eu-grundlagen
+- id: b-008
+  abschnitt: sec-04-05-seekarten-wetterberichte-und-seenotrettung
+  art: fakt
+  schweregrad: gering
+  befund: '[np-20261207-spanien-wetterfunk] Spanischer Wetterfunk und NAVTEX: Veröffentlichte Wetterfunk-/NAVTEX-Pläne
+    im dargestellten Buchumfang eingearbeitet und übernommen; keine Behauptung vollständiger SAR-Prüfung.'
+  richtung: Zentralen Auftrag np-20261207-spanien-wetterfunk laden; Ergebnis je Band mit geprüftem Commit,
+    Datum und Belegen fortschreiben. Keine automatische Textänderung oder Übernahme.
+  status: erledigt
+  quelle: editorial/banduebergreifende-nachpruefungen.md; zentrale Kennung np-20261207-spanien-wetterfunk
+- id: b-009
+  abschnitt: sec-05-02-gibraltar
+  art: fakt
+  schweregrad: wesentlich
+  befund: '[np-20261207-gibraltar-phasen] Gibraltar: Abkommens- und Zollphasen für Yachtfahrten: Entscheidung
+    über endgültige Zollphase sowie vollständigen heutigen Privatyacht-Personen-/Zollablauf einschließlich
+    Weiterreise nach Spanien bestätigen.'
+  richtung: Zentralen Auftrag np-20261207-gibraltar-phasen laden; Ergebnis je Band mit geprüftem Commit,
+    Datum und Belegen fortschreiben. Keine automatische Textänderung oder Übernahme.
+  status: offen
+  quelle: editorial/banduebergreifende-nachpruefungen.md; zentrale Kennung np-20261207-gibraltar-phasen
 bericht: editorial/costa-quellenabgleich-2026-12-07.md
