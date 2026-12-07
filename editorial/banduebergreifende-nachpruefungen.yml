@@ -4,11 +4,9 @@ befunde:
   abschnitt: book
   art: fakt
   schweregrad: wesentlich
-  befund: '[np-20261207-eu-grundlagen] Gemeinsame EU-Zoll- und Schengen-Grundlagen: Betroffenheit und
-    vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen; nur bei tatsächlichem EU-Bezug
-    fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke. Prüfkandidat; Betroffenheit
-    und Änderungsbedarf sind noch nicht am Buchtext festgestellt.'
-  richtung: Zentralen Auftrag np-20261207-eu-grundlagen laden; Ergebnis je Band mit geprüftem Commit,
-    Datum und Belegen fortschreiben. Keine automatische Textänderung oder Übernahme.
+  befund: '[np-20261207-eu-grundlagen] Betroffenheit am Original bestätigt: Einklarierungshafen-Aussagen in 4.2,
+    6.4 und 10.4. Aktuelle örtliche Abfertigung, Saison und Verknüpfung zum allgemeinen Band bleiben offen.'
+  richtung: Siehe initialisierung-2026-12-07.yml#b-010. Keine allgemeine Formalitätenverdopplung im Regionalband;
+    örtliche Hafenfunktion und Verweis zur zentralen Matrix prüfen.
   status: offen
   quelle: editorial/banduebergreifende-nachpruefungen.md; zentrale Kennung np-20261207-eu-grundlagen

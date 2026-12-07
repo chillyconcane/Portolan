@@ -11,7 +11,8 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Bereitgestellte Abgleichsfassung, keine
+    pauschale Neubestätigung vorhandener Angaben.
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
@@ -27,7 +28,35 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024.
+    Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale
+    Neubestätigung vorhandener Angaben.
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-aci-zut-abruf20261207
+  type: webpage
+  title: ACI marina Žut
+  author:
+  - literal: Adriatic Croatia International Club
+  URL: https://aci-marinas.com/marina/aci-zut/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Abgerufen am 7. Dezember 2026; Lage außerhalb des Nationalparks, vorübergehende Steg-/Restaurantschließung.
+    Kein Nachweis eines freien Liegeplatzes.
+- id: src-kornati-preise2026
+  type: report
+  title: Kornati National Park – Ticket prices and fees for year 2026
+  author:
+  - literal: Javna ustanova Nacionalni park Kornati
+  URL: https://www.np-kornati.hr/images/uvodne/cjenik_2026_en_novi.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: 'Elektronisch ausgewertete Preistabelle: Längenklassen, Saisonspalten, Tages- und Kombikarten. Dateifassung
+    mit 10.09.2026; keine Bestätigung für 2027.'

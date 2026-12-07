@@ -1105,3 +1105,27 @@ entries:
   by: ploeffler
   commit: 68708bcf9539595d057b99db2050f7200b2c642b
   note: content_sha256=6413b2f7bc83019e8760a32dc23ee4ad81e1fc4680f69a1501b9b53a601c5f3a
+- kind: section
+  id: sec-07-01-ueberblick
+  action: revoked
+  at: '2026-12-07T23:53:39+01:00'
+  by: chillyconcane
+  commit: 81bfeeb3da260c2152259a84eb195951579006a3
+  note: 'Ausdrückliche Chatbestätigung: 7.1 wieder öffnen und Schreiben erlauben;
+    Kornaten-Abgleich, keine neue Abschnittsfreigabe.'
+- kind: writing
+  id: sec-07-01-ueberblick
+  action: revoked
+  at: '2026-12-07T23:53:39+01:00'
+  by: chillyconcane
+  commit: 81bfeeb3da260c2152259a84eb195951579006a3
+  note: 'Ausdrückliche Chatbestätigung: 7.1 wieder öffnen und Schreiben erlauben;
+    Kornaten-Abgleich, keine neue Abschnittsfreigabe.'
+- kind: writing
+  id: sec-07-01-ueberblick
+  action: granted
+  at: '2026-12-07T23:53:39+01:00'
+  by: chillyconcane
+  commit: 81bfeeb3da260c2152259a84eb195951579006a3
+  note: 'Ausdrückliche Chatbestätigung: 7.1 wieder öffnen und Schreiben erlauben;
+    Kornaten-Abgleich, keine neue Abschnittsfreigabe.'

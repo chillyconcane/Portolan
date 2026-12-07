@@ -1,0 +1,169 @@
+bericht: editorial/initialisierung-2026-12-07.md
+befunde:
+- id: b-001
+  abschnitt: sec-07-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: ACI Žut im Ausgangstext fälschlich innerhalb des Nationalparks; Betreiber nennt Lage außerhalb und vorübergehende
+    Steg-/Restaurantschließung.
+  richtung: Lage berichtigt und datierten Betriebshinweis ergänzt.
+  status: erledigt
+  quelle: src-aci-zut-abruf20261207
+- id: b-002
+  abschnitt: sec-07-01-ueberblick
+  art: kontinuitaet
+  schweregrad: mittel
+  befund: Telašćica-Verweis 4.6 ist im aktuellen Band falsch.
+  richtung: Auf Abschnitt 6.4 berichtigt.
+  status: erledigt
+  quelle: editorial/initialisierung-2026-12-07.md
+- id: b-003
+  abschnitt: sec-07-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Gerundete Preis-Längengrenzen überschneiden sich bei 11 m; Verkaufsweg und Restaurantbojen waren zu pauschal.
+  richtung: Gebührenklassen präzisiert; unbelegten ausschließlichen Verkaufsweg und pauschale Restaurantbojen-Zusage
+    entfernt.
+  status: erledigt
+  quelle: src-kornati-preise2026
+- id: b-004
+  abschnitt: book
+  art: buchweit
+  schweregrad: wesentlich
+  befund: In den 39 unveränderten Abschnitten stehen weiterhin sichtbare Quellenmarker und neun Abschnittsquellenlisten
+    statt eines einzigen Endverzeichnisses.
+  richtung: Bei Freigabe zur Überarbeitung interne Belegzuordnung sichern und genau ein gemeinsames Endverzeichnis
+    herstellen.
+  status: offen
+  quelle: editorial/initialisierung-2026-12-07.md
+- id: b-005
+  abschnitt: book
+  art: aufbau
+  schweregrad: mittel
+  befund: Buchprofil, Abschnittsziele und Kapitelzusammenführungen enthalten weiterhin Versuchs-/Extraktionsbeschreibungen.
+  richtung: Eigenständiges Buchkonzept und konkrete Beschreibungen im autorisierten Umfang ausarbeiten.
+  status: offen
+  quelle: editorial/initialisierung-2026-12-07.md
+- id: b-006
+  abschnitt: sec-01-05-ostseite-und-bora
+  art: wiederholung
+  schweregrad: mittel
+  befund: Doppelte Yacht-Ergänzungen mit unterschiedlichen Šimuni-Platzzahlen und pauschaler Schutz-/Brückenpassagezusage.
+  richtung: Betreiberangaben und Höhenbezug prüfen; Dopplungen zusammenführen, keine pauschale Durchfahrtszusage.
+  status: offen
+  quelle: editorial/initialisierung-2026-12-07.md
+- id: b-007
+  abschnitt: sec-02-04-novsko-zdrilo
+  art: fakt
+  schweregrad: blockierend
+  befund: Brückenhöhen 77 m, 65 m und 55 m sowie Verbotsstand 1994/1995 und aktuelle Passageempfehlung sind nicht
+    konsistent belegt.
+  richtung: Aktuelle amtliche Brücken-/Durchfahrtsdaten, Höhenbezug und geltende Beschränkungen beschaffen; nicht
+    aus fehlendem Fund auf Aufhebung schließen.
+  status: offen
+  quelle: editorial/initialisierung-2026-12-07.md
+- id: b-008
+  abschnitt: sec-08-03-pirovacki-zaljev
+  art: fakt
+  schweregrad: blockierend
+  befund: Tisno-Öffnungszeiten widersprechen sich (17/18 Uhr; Saison/Winter); Durchfahrtstiefe nur als unbelegte
+    Ergänzung.
+  richtung: Aktuelle Betreiber-/Hafenanordnung nach Saison, Datum und Ortszeit prüfen.
+  status: offen
+  quelle: editorial/initialisierung-2026-12-07.md
+- id: b-009
+  abschnitt: sec-09-02-kanal-sveti-ante
+  art: fakt
+  schweregrad: wesentlich
+  befund: Verkehrsregeln, 50-BRZ-Schwelle, Funkkanäle und Ankerausschluss mit Altstand 2011; alter Verweis 1.4.
+  richtung: Geltende Hafen-/VTS-Anordnung und örtlichen Anwendungsbereich prüfen; Verweis berichtigen.
+  status: offen
+  quelle: editorial/initialisierung-2026-12-07.md
+- id: b-010
+  abschnitt: book
+  art: fakt
+  schweregrad: wesentlich
+  befund: '[np-20261207-eu-grundlagen] Einklarierungshafen-Aussagen in 4.2 (Zadar), 6.4 (Sali/Božava) und 10.4 (Primošten)
+    ohne hinreichenden heutigen Abfertigungs-/Saisonnachweis.'
+  richtung: Grenzübergangsstatus, Ein-/Ausreise, Yachtzuständigkeit und tatsächliche Abfertigungsstelle prüfen;
+    mit zentraler Matrix/Port-of-Entry-Liste verknüpfen.
+  status: offen
+  quelle: editorial/initialisierung-2026-12-07.md
+- id: b-011
+  abschnitt: sec-06-04-telascica
+  art: fakt
+  schweregrad: wesentlich
+  befund: Parkgebühren, Bojennutzung, Geschwindigkeitslinie und Öffnungs-/Gültigkeitsregeln noch nicht aktuell am
+    Original abgeglichen.
+  richtung: Parkverwaltung und geltende Nutzungs-/Preisunterlagen prüfen; Dubletten zusammenführen.
+  status: offen
+  quelle: editorial/initialisierung-2026-12-07.md
+- id: b-012
+  abschnitt: sec-07-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Nationalparkgrenzen, zulässige Ankerbereiche, Inselzählung, Großschiffsregeln und übrige nautische Angaben
+    in 7.1 nicht vollständig aktuell bestätigt.
+  richtung: Amtliche Park-/Verkehrsunterlagen und Ausgangsquelle gezielt abgleichen; Gebührenabgleich allein erledigt
+    diese Punkte nicht.
+  status: offen
+  quelle: editorial/initialisierung-2026-12-07.md
+- id: b-013
+  abschnitt: sec-09-04-krka
+  art: fakt
+  schweregrad: wesentlich
+  befund: Krka enthält doppelte Yachtabsätze sowie ungeprüfte Brückenhöhen, 5-kn-Regel und Eintritts-/Bootstransferpreise
+    für 2027.
+  richtung: Amtliche Fahrwasser-/Parkunterlagen und tatsächliche Preisveröffentlichung prüfen; keine Gleichsetzung
+    Personenticket/Privatbootgenehmigung.
+  status: offen
+  quelle: editorial/initialisierung-2026-12-07.md
+- id: b-014
+  abschnitt: sec-10-04-blitvenica
+  art: kontinuitaet
+  schweregrad: wesentlich
+  befund: Autofähren-Primošten-Aussage in 10.3 und gegenteilige Ergänzung in 10.4; Einklarierungsstatus und Marinaleistungen
+    nicht aktuell bestätigt.
+  richtung: Hafenfunktion am Betreiber-/Behördenstand klären; Yachtangaben zum jeweiligen Ort verschieben.
+  status: offen
+  quelle: editorial/initialisierung-2026-12-07.md
+- id: b-015
+  abschnitt: book
+  art: aufbau
+  schweregrad: wesentlich
+  befund: 23 vorhandene Buch-Orte decken die zahlreichen eigenständig behandelten Häfen/Marinas nicht vollständig
+    ab; konkrete Unterabschnittszuordnung fehlt.
+  richtung: Bestehende IDs erhalten; Ortsabdeckung, Unterüberschriften, Positionen und offene Positionslücken systematisch
+    ergänzen. Kein OSM-Lauf in der Initialisierung.
+  status: offen
+  quelle: editorial/initialisierung-2026-12-07.md
+- id: b-016
+  abschnitt: book
+  art: fakt
+  schweregrad: wesentlich
+  befund: Seezeichen, Funk, Tiefen, Strömungen, Lieferleistungen und Kontakte im restlichen Band nicht flächendeckend
+    aktuell geprüft.
+  richtung: Je Abschnitt Ausgangsquelle sowie amtliche und ergänzende Quelle abgleichen; Pub.113 November2025 tatsächlich
+    auswerten.
+  status: offen
+  quelle: editorial/initialisierung-2026-12-07.md
+- id: b-017
+  abschnitt: book
+  art: kontinuitaet
+  schweregrad: mittel
+  befund: 'Alte Verweise: Biograd→Dalmacija 4.4 (gemeint aktueller 4.2); 1.3/1.4 verweisen bei Krka/SvetiAnte/Movar
+    auf andere heutige Themen.'
+  richtung: Ziele am aktuellen allgemeinen Band und regionalen Aufbau bestimmen; eindeutige Band-/Kapitelverweise
+    setzen.
+  status: offen
+  quelle: editorial/initialisierung-2026-12-07.md
+- id: b-018
+  abschnitt: book
+  art: buchweit
+  schweregrad: wesentlich
+  befund: 15 Bildmetadaten vorhanden; Bildbezüge, Ausgangsbilder, Rechte und elektronische Originalbildprüfung noch
+    offen.
+  richtung: Vorhandene Aufträge/Metadaten und NGA-Bildobjekte gezielt prüfen; keine optische oder Druckkontrolle
+    behaupten.
+  status: offen
+  quelle: editorial/initialisierung-2026-12-07.md
