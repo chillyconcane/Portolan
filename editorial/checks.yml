@@ -1368,3 +1368,72 @@ checks:
   report: editorial/kapitel-3-veroeffentlichungspruefung-2026-12-07.md
   note: Gesamtes Kapitel nach Korrekturschleife geprüft; vollständige Absatz-/Belegmatrix, Grenzen im Bericht.
   notes: 0
+- id: pr-099
+  kind: analysis:language
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '10:11'
+  commit: 3963b68f0c8ea5ff544aa231e03386601849064e
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:395a4094e4ac7302
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:5519311a4042f2b6
+  report: analysis/language/run-008.md
+  run: run-008
+- id: pr-100
+  kind: structure
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '10:12'
+  commit: 3963b68f0c8ea5ff544aa231e03386601849064e
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:395a4094e4ac7302
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:5519311a4042f2b6
+  report: editorial/kapitel-4-veroeffentlichungspruefung-2026-12-07.md
+  note: Gesamtes Kapitel mit Absatz-/Belegmatrix und Rechtsquellenabgleich nach Korrekturschleife geprüft; Grenzen im Bericht.
+  notes: 0
+- id: pr-101
+  kind: language
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '10:12'
+  commit: 3963b68f0c8ea5ff544aa231e03386601849064e
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:395a4094e4ac7302
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:5519311a4042f2b6
+  report: editorial/kapitel-4-veroeffentlichungspruefung-2026-12-07.md
+  note: Gesamtes Kapitel mit Absatz-/Belegmatrix und Rechtsquellenabgleich nach Korrekturschleife geprüft; Grenzen im Bericht.
+  notes: 0
+- id: pr-102
+  kind: proofreading
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '10:12'
+  commit: 3963b68f0c8ea5ff544aa231e03386601849064e
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:395a4094e4ac7302
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:5519311a4042f2b6
+  report: editorial/kapitel-4-veroeffentlichungspruefung-2026-12-07.md
+  note: Gesamtes Kapitel mit Absatz-/Belegmatrix und Rechtsquellenabgleich nach Korrekturschleife geprüft; Grenzen im Bericht.
+  notes: 0
+- id: pr-103
+  kind: analysis:fact_check
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '10:12'
+  commit: 3963b68f0c8ea5ff544aa231e03386601849064e
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:395a4094e4ac7302
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:5519311a4042f2b6
+  report: editorial/kapitel-4-veroeffentlichungspruefung-2026-12-07.md
+  note: Gesamtes Kapitel mit Absatz-/Belegmatrix und Rechtsquellenabgleich nach Korrekturschleife geprüft; Grenzen im Bericht.
+  notes: 0

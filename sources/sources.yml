@@ -970,3 +970,36 @@ references:
   note: "Original-PDF direkt gelesen, insbesondere Anhang Ziff. 2, 3, 6 und 7; allgemeine Leitlinie, kein Ersatz nationaler Teilnahmevorschriften. SHA-256 2673206c70059692fc2f34cb1f529b28e24f063ea2ebca99a52ae222c255c3e4."
   gw:
     kind: web
+
+- id: src-hr-navigation-amendment-2026
+  type: legislation
+  title: Änderung der kroatischen Verordnung zur Sicherheit der Seeschifffahrt, NN 40/2026-495
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2026_04_40_495.html
+  issued:
+    date-parts:
+    - - 2026
+      - 4
+      - 17
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: "Änderungstext direkt gelesen: Art. 13 der Grundverordnung bleibt unverändert; Änderung von Art. 53 Abs. 7 und Gebietsregeln beachtet. Keine vollständige Rechtsberatung. SHA-256 411f3179d68449f611bf42916d6ea8bde39b3b1f99538fa72c1798bc4ed4715d."
+  gw:
+    kind: web
+
+- id: src-elwis-kvr10
+  type: webpage
+  title: KVR Regel 10 – Verkehrstrennungsgebiete
+  author:
+  - literal: Wasserstraßen- und Schifffahrtsverwaltung des Bundes
+  URL: https://web.archive.org/web/20230130202054id_/https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/KVR/Teil-B/Abschnitt-I/Regel-10/Regel-10-node.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: "Archivierte Behördenfassung vom 30.1.2023, Seitenstand 1.6.1983; insbesondere Kielrichtung beim Queren und Begriff Einbahnweg direkt gelesen. Gegenabgleich mit kroatischem Art. 13 (NN 52/2025 und Änderung NN 40/2026); keine behauptete Live-Abfrage der heutigen ELWIS-Seite. SHA-256 41378e664a4200cab3293e584847319096e76b3f156e0ba89897d5afec1d81b3."
+  gw:
+    kind: web

@@ -117,3 +117,8 @@ Die früher genannten Schreib- und Berechtigungshindernisse für 3.3/4.2 sind in
 ## Kapitel 3: abschließender Aussagenabgleich
 
 Die vormals offene Quellenabdeckung von Kapitel 3 wurde inzwischen für alle aktuellen Manuskriptaussagen geprüft und erforderliche Korrekturen umgesetzt. Siehe research/kapitel-3-aussagenabgleich-2026-12-07.md und editorial/kapitel-3-veroeffentlichungspruefung-2026-12-07.md. Keine offenen Manuskriptbefunde in Kapitel 3. Aussagen zu fehlenden NGA-PDFs und offenem Kapitel-3-Abgleich oben beschreiben den historischen Stand. Die offenen Fragen von Kapitel 4 und 5 bleiben bestehen.
+
+
+## Kapitel 4: abschließender Aussagenabgleich
+
+Frühere offene Quellenabdeckung für die aktuelle Kapitel-4-Fassung erledigt. Grundfassung NN 52/2025 gegen NN 40/2026 und deutsche Behörden-Archivfassung der KVR-Regel 10 abgeglichen; alle 15 Manuskriptabsätze geprüft. Aktuell: research/kapitel-4-aussagenabgleich-2026-12-07.md und editorial/kapitel-4-veroeffentlichungspruefung-2026-12-07.md. Frühere Ergebnisse bleiben historisch; Kapitel 5 weiterhin offen.

@@ -7,3 +7,8 @@ Aufbau: bestanden. Sprache: bestanden. Schlusskorrektur: bestanden. Keine noch o
 Faktenabgleich: unvollständig. Keine vollständige Original-/Rechtsquellen- und Zweitquellenprüfung des gesamten Kapitels. Tatsächlich gelesene Quellen, Änderungen, Berechtigungsprüfung, lokale Analysen und Grenzen sind vollständig in research/kapitel-3-4-ergaenzung-2026-12-07.md und im vorausgehenden Quellenabgleich dokumentiert. Keine Aussage über die heutige Befahrbarkeit eines konkreten Hafens oder die rechtsverbindliche Konsolidierung aller Vorschriften.
 
 Ein offener Befund: vollständiger fachlicher Quellenabgleich. Keine Abschlüsse, keine Übernahme.
+
+
+## Fortschreibung nach vollständigem Aussagenabgleich
+
+Der offene fachliche Befund ist für die aktuelle Kapitel-4-Fassung erledigt. Alle 15 Manuskriptabsätze abgeglichen, Korrekturen umgesetzt. Aktueller Bericht: kapitel-4-veroeffentlichungspruefung-2026-12-07.md. Oben bleibt der historische Prüfstand erhalten.

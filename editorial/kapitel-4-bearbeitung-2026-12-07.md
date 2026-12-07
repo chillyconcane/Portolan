@@ -27,3 +27,8 @@ Offene Befunde: 2. Keine Abschlüsse, keine Übernahme, keine Veröffentlichung.
 ## Fortschreibung nach Schreibfreigabe
 
 Das fehlende Manuskript 4.2 wurde nach erteilter Schreibfreigabe ergänzt; b-001 erledigt. Frühere unvollständige Prüfergebnisse bleiben historische Stände. Aktueller Bericht: kapitel-4-nachpruefung-2026-12-07.md. Offener Befund dieses Ausgangsberichts: 1 (fachliche Quellenabdeckung).
+
+
+## Fortschreibung nach vollständigem Aussagenabgleich
+
+Der offene fachliche Befund ist für die aktuelle Kapitel-4-Fassung erledigt. Alle 15 Manuskriptabsätze abgeglichen, Korrekturen umgesetzt. Aktueller Bericht: kapitel-4-veroeffentlichungspruefung-2026-12-07.md. Oben bleibt der historische Prüfstand erhalten.
