@@ -459,3 +459,49 @@ checks:
   report: editorial/osm-positionsabgleich-istrien-2026-12-07.md
   note: 'OSM-Zuordnung der 64 Positionslücken: ein eindeutig passender gespeicherter OSM-Treffer, 63 Live-Abgleiche wegen Zugriffs-/Betriebsfehlern unvollständig. Lokaler Geometrieabgleich, kein kostenpflichtiger KI-Hintergrundlauf; übrige Faktenprüfung nicht ersetzt.'
   notes: 63
+- id: pr-017
+  kind: analysis:fact_check
+  scope:
+  - sec-05-04-novigrad
+  date: '2026-12-07'
+  result: incomplete
+  commit: c2f4383d75531ff229dc98a7f275396ac0eb4601
+  digests:
+    sec-05-04-novigrad: sha256:a45fdb7e6e91814d
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Gezielter Nachabgleich; verbleibende Buch-Befundgruppen nicht als vollständig geprüft ausgegeben.
+  notes: 10
+- id: pr-018
+  kind: proofreading
+  scope:
+  - sec-05-04-novigrad
+  date: '2026-12-07'
+  result: passed
+  commit: c2f4383d75531ff229dc98a7f275396ac0eb4601
+  digests:
+    sec-05-04-novigrad: sha256:a45fdb7e6e91814d
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.
+- id: pr-019
+  kind: analysis:fact_check
+  scope:
+  - sec-04-03-portoroz
+  date: '2026-12-07'
+  result: incomplete
+  commit: c2f4383d75531ff229dc98a7f275396ac0eb4601
+  digests:
+    sec-04-03-portoroz: sha256:7458ffdeb074b4dc
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Gezielter Nachabgleich; verbleibende Buch-Befundgruppen nicht als vollständig geprüft ausgegeben.
+  notes: 10
+- id: pr-020
+  kind: proofreading
+  scope:
+  - sec-04-03-portoroz
+  date: '2026-12-07'
+  result: passed
+  commit: c2f4383d75531ff229dc98a7f275396ac0eb4601
+  digests:
+    sec-04-03-portoroz: sha256:7458ffdeb074b4dc
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.
