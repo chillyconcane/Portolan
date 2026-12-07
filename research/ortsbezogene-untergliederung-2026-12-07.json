@@ -1,0 +1,254 @@
+{
+  "source_commit": "091362998eb514b895ba25c849a5104da1cd53d4",
+  "changes": [
+    {
+      "section": "1.3",
+      "id": "sec-01-03-grado",
+      "path": "chapters/01-grado-und-monfalcone/sections/03-grado.md",
+      "reopened": false,
+      "headings": [
+        "Grado",
+        "Porto San Vito",
+        "Lega Navale Italiana",
+        "Darsena San Marco",
+        "Porto Mandracchio – Kurzüberblick",
+        "Marina di Aquileia",
+        "Porto Mandracchio",
+        "Grado – Feuer"
+      ],
+      "unchanged_prose_sha256": "c4521d2d18dfb4c5ed1faddb6018efd83297a4f9e478ff7484d39caa0ab8d587"
+    },
+    {
+      "section": "1.5",
+      "id": "sec-01-05-punta-sdobba-und-golfo-di-panzano",
+      "path": "chapters/01-grado-und-monfalcone/sections/05-punta-sdobba-und-golfo-di-panzano.md",
+      "reopened": true,
+      "headings": [
+        "Punta Sdobba",
+        "Golfo di Panzano",
+        "Duino"
+      ],
+      "unchanged_prose_sha256": "8e33194eb05a9346196542003a331fb24596faecb7852b931be933aa11da11fa"
+    },
+    {
+      "section": "1.6",
+      "id": "sec-01-06-monfalcone",
+      "path": "chapters/01-grado-und-monfalcone/sections/06-monfalcone.md",
+      "reopened": false,
+      "headings": [
+        "Monfalcone",
+        "Marina Hannibal (Marina Monfalcone)",
+        "Marina Lepanto und Darsena Nautec",
+        "Monfalcone – Hafenbehörde",
+        "Für die Recherche verwendete Quellen"
+      ],
+      "unchanged_prose_sha256": "272c6a2d97b3e70de14f480fafc1cda14fb8317f6e3fd294949e0cacaafaf9df"
+    },
+    {
+      "section": "2.1",
+      "id": "sec-02-01-sistiana-bis-barcola",
+      "path": "chapters/02-triest/sections/01-sistiana-bis-barcola.md",
+      "reopened": false,
+      "headings": [
+        "Sistiana",
+        "Küste bis Miramare",
+        "Valle Grignano",
+        "Barcola",
+        "Wasserungsgebiete",
+        "Triest – Lageplan"
+      ],
+      "unchanged_prose_sha256": "5e50d05828c898ff9ee5d87207346ba52b52406172cf8802919785e7118cb72f"
+    },
+    {
+      "section": "2.3",
+      "id": "sec-02-03-baia-di-muggia",
+      "path": "chapters/02-triest/sections/03-baia-di-muggia.md",
+      "reopened": false,
+      "headings": [
+        "Baia di Muggia",
+        "Marina San Giusto",
+        "Bacino Sacchetta",
+        "Porto San Rocco",
+        "Triest – Hafenbehörde",
+        "Für die Recherche verwendete Quellen"
+      ],
+      "unchanged_prose_sha256": "6d2ede5773767d7c52e6f4b77bf1e5eabebe3a2c5e893d7397db6c8ebd64cb9f"
+    },
+    {
+      "section": "3.4",
+      "id": "sec-03-04-anlaufen-sloweniens",
+      "path": "chapters/03-koper-und-izola/sections/04-anlaufen-sloweniens.md",
+      "reopened": false,
+      "headings": [
+        "Anlaufen Sloweniens",
+        "Marina Koper",
+        "Marina Izola",
+        "Slowenien – Funk und Verkehr",
+        "Slowenien – Registrierung",
+        "Slowenien – Seekarten und Berichtigungen",
+        "Für die Recherche verwendete Quellen"
+      ],
+      "unchanged_prose_sha256": "13a4d4fd7c7a06902e8694d23bf733f5c9f4156d1cf881983a3ef893ab241cf1"
+    },
+    {
+      "section": "4.3",
+      "id": "sec-04-03-portoroz",
+      "path": "chapters/04-piran-und-portoroz/sections/03-portoroz.md",
+      "reopened": false,
+      "headings": [
+        "Portorož",
+        "Marina Portorož",
+        "Stadthafen Piran",
+        "Piranski zaliv – Ankern",
+        "Für die Recherche verwendete Quellen"
+      ],
+      "unchanged_prose_sha256": "32ffea535aead30c8243cac654102f1a61200077c15e1bb6ebc473b7ac004958"
+    },
+    {
+      "section": "5.2",
+      "id": "sec-05-02-umag",
+      "path": "chapters/05-umag-und-novigrad/sections/02-umag.md",
+      "reopened": false,
+      "headings": [
+        "Luka Umag",
+        "ACI Marina Umag"
+      ],
+      "unchanged_prose_sha256": "35744ce76bdf43bced755e3c6de0ee1a15e76b9dbf505c4cf55773551d9ba924"
+    },
+    {
+      "section": "5.4",
+      "id": "sec-05-04-novigrad",
+      "path": "chapters/05-umag-und-novigrad/sections/04-novigrad.md",
+      "reopened": false,
+      "headings": [
+        "Luka Novigrad",
+        "Marina Nautica",
+        "Luka Novigrad – Feuer"
+      ],
+      "unchanged_prose_sha256": "fa24f1162c4f5c67b079e88284c223c8e613b8d23f7ebc13649662e9f2c6fba6"
+    },
+    {
+      "section": "5.5",
+      "id": "sec-05-05-luka-mirna",
+      "path": "chapters/05-umag-und-novigrad/sections/05-luka-mirna.md",
+      "reopened": false,
+      "headings": [
+        "Luka Mirna",
+        "ACI Marina Umag",
+        "Marina Nautica (Novigrad)",
+        "Luka Mirna – Ankerregeln",
+        "Quellen"
+      ],
+      "unchanged_prose_sha256": "37b527a8c18cd79ca1a43e0774683165c20eff0fa6d1ed875077ffc8ab4031cc"
+    },
+    {
+      "section": "6.3",
+      "id": "sec-06-03-kueste-von-porec-bis-zum-limski-kanal",
+      "path": "chapters/06-porec/sections/03-kueste-von-porec-bis-zum-limski-kanal.md",
+      "reopened": false,
+      "headings": [
+        "Küste zwischen Poreč und Limski kanal",
+        "Marinas – Funk",
+        "Marina Poreč",
+        "Marina Červar-Porat",
+        "Marina Parentium",
+        "Marina Funtana",
+        "Marina Vrsar",
+        "Poreč – Hafenbehörde und Ankerregeln",
+        "Für die Recherche verwendete Quellen"
+      ],
+      "unchanged_prose_sha256": "6edb25087d2258c36eeed0729d0148dce3e9516f393a90421513729dc71f6142"
+    },
+    {
+      "section": "7.3",
+      "id": "sec-07-03-rt-korente-bis-rt-barbariga",
+      "path": "chapters/07-rovinj/sections/03-rt-korente-bis-rt-barbariga.md",
+      "reopened": false,
+      "headings": [
+        "Küste von Rt Korente bis Rt Barbariga",
+        "Rovinj – Ansicht",
+        "ACI Marina Rovinj",
+        "Stadthafen Rovinj",
+        "Limski kanal",
+        "Rovinj und Limski kanal – offene Prüfpunkte",
+        "Für die Recherche verwendete Quellen"
+      ],
+      "unchanged_prose_sha256": "0a88aa5960d3d58e66a902fa2416b02fcc33736ac44b67f501341720d569433d"
+    },
+    {
+      "section": "8.1",
+      "id": "sec-08-01-brijuni",
+      "path": "chapters/08-brijuni-und-fazanski-kanal/sections/01-brijuni.md",
+      "reopened": false,
+      "headings": [
+        "Brijuni – Überblick",
+        "Veli Brijun",
+        "Mali Brijun",
+        "Brijuni – Übersichtskarte",
+        "Brijuni – Sperrgebiet und Ankern",
+        "Hafen von Veli Brijun",
+        "Uvala Sv. Nikola (Mali Brijun)",
+        "Nationalpark Brijuni – offene Prüfpunkte"
+      ],
+      "unchanged_prose_sha256": "3cf32b3e0cf961198edd8a647bfd3369b64de2dc550faff645c4044924066a2b"
+    },
+    {
+      "section": "8.2",
+      "id": "sec-08-02-fazanski-kanal",
+      "path": "chapters/08-brijuni-und-fazanski-kanal/sections/02-fazanski-kanal.md",
+      "reopened": false,
+      "headings": [
+        "Fažanski kanal",
+        "Sveti Jerolim",
+        "Kozada",
+        "Fažanski kanal – Durchfahrt und Sperrgebiete",
+        "Fažanski kanal – Angaben des Nationalparks"
+      ],
+      "unchanged_prose_sha256": "6c3b6aeb12901a2b4f18bb7accbb06187f1495f2f4b983eb3049d4aa85d528da"
+    },
+    {
+      "section": "9.4",
+      "id": "sec-09-04-ankern-und-sperrgebiete",
+      "path": "chapters/09-pula/sections/04-ankern-und-sperrgebiete.md",
+      "reopened": false,
+      "headings": [
+        "Luka Pula – Ankern",
+        "Luka Pula – Hafenbehörde",
+        "ACI Marina Pula",
+        "Marina Polesana",
+        "Marina Veruda",
+        "Uvala Kanalić",
+        "Luka Pula – Einfahrt und Ankern",
+        "Quellen"
+      ],
+      "unchanged_prose_sha256": "c1c77b6a50ce9e8581995feb79216c7c451e44b0e5537e721f19dfe395db1a00"
+    },
+    {
+      "section": "10.3",
+      "id": "sec-10-03-medulinski-zaljev",
+      "path": "chapters/10-medulin-und-kap-kamenjak/sections/03-medulinski-zaljev.md",
+      "reopened": true,
+      "headings": [
+        "Medulinski zaljev",
+        "Ankerplatz bei Fenera"
+      ],
+      "unchanged_prose_sha256": "e0443d4ca55603e8c31c38b5728c285cd9eff2107e9ae4f0cd60c330ad653a39"
+    },
+    {
+      "section": "10.4",
+      "id": "sec-10-04-rt-marlera",
+      "path": "chapters/10-medulin-und-kap-kamenjak/sections/04-rt-marlera.md",
+      "reopened": false,
+      "headings": [
+        "Rt Marlera",
+        "ACI Marina Pomer",
+        "Marina Porto Volme",
+        "Kap Kamenjak und Archipel von Medulin",
+        "Medulin – Hafenbehörde und Prüfpunkte",
+        "Für die Recherche verwendete Quellen"
+      ],
+      "unchanged_prose_sha256": "975a19e09e1bd84569d671f19935ef0d79614c12c5fd50dcf504d8b8e33d1ea6"
+    }
+  ],
+  "content_comparison": "Alle38Abschnitte ohne Überschriften und mit normalisierten Leerzeichen identisch zum gesicherten Commit."
+}

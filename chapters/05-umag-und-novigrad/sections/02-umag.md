@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
+### Luka Umag
+
 Die Luka Umag (45°26'N, 13°31'E) ist eine kleine Bucht. Die Stadt Umag, ein Badeort, liegt auf dem südlichen Einfahrtskap. Ein gebogener Wellenbrecher führt von der Stadt nach NW und bildet einen kleinen Hafen mit 4 m Tiefe. Die Bucht eignet sich für kleine Fahrzeuge mit wenig Tiefgang. [@src-nga-pub131-2025, Abschn. 20.17, S. 472]
 
 - Ankern westlich des Kirchturms der Stadt auf 18 m, Schlick; kleine Fahrzeuge ankern in der Mitte des Hafens.

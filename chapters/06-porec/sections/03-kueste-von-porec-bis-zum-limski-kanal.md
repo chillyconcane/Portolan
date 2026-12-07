@@ -27,17 +27,35 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
+### Küste zwischen Poreč und Limski kanal
+
 Der Limski kanal liegt 6 sm südlich von Poreč. Die Küste dazwischen ist niedriger als weiter südlich und von Inselchen, Felsen und Untiefen gesäumt, die bis 1,5 sm hinausreichen. Wer keine Ortskenntnis hat und nicht einen der kleinen Häfen dieser Küste anläuft, hält hier gut Abstand. [@src-nga-pub131-2025, Abschn. 20.15, S. 471]
 
-### Marinas und Hafenbehörde
+### Marinas – Funk
 
 Alle Marinas dieser Küste hören UKW 17.
 
+### Marina Poreč
+
 - Marina Poreč, wenige Gehminuten von der Altstadt: rund 130 Plätze, in der Saison oft voll; bei starkem Nordwind Schwell.
+
+### Marina Červar-Porat
+
 - Marina Červar-Porat, etwa 6 km nördlich von Poreč: rund 260 Plätze bis 25 m.
+
+### Marina Parentium
+
 - Marina Parentium in der Zelena laguna, etwa 5 km südlich: rund 180 Plätze bis 20 m.
+
+### Marina Funtana
+
 - Marina Funtana, 4 sm südlich von Poreč: rund 180 bis 200 Plätze bis 20 m, 1,5 bis 4,5 m. In den Zufahrten von N und S liegen bis 0,5 sm vor der Küste viele Felsinselchen und Untiefen.
+
+### Marina Vrsar
+
 - Marina Vrsar im Hafen von Vrsar: rund 220 Plätze bis 50 m, bis 12 m tief.
+
+### Poreč – Hafenbehörde und Ankerregeln
 
 Die Hafenbehörde Poreč verwaltet die Häfen Poreč, Vrsar, Funtana und Červar Porat sowie den Ankerplatz für Kreuzfahrtschiffe und die Uvala Busoja.
 

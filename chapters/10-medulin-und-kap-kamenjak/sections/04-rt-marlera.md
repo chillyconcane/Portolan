@@ -27,13 +27,24 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
+### Rt Marlera
+
 Rt Marlera (44°48'N, 14°00'E) ist der östliche Eckpunkt der Südspitze Istriens. Das Kap ist 21 m hoch, kahl und steil und ragt 1,7 sm nach SO vor; es trägt ein Leuchtfeuer auf einem 9 m hohen Turm. Hier beginnt der Kvarner (Kapitel 3).
 
-### Für Yachten
+### ACI Marina Pomer
 
 - ACI Marina Pomer im innersten Nordwestteil der Bucht, etwa 10 km von Pula: rund 290 Plätze, Tiefgang bis 3,5 m, UKW 17. Hinter dem Wellenbrecher liegt man gut, an den Plätzen am Wellenbrecher wird es bei starkem Nordwind unruhig. Zufahrt östlich von Fenera, dann zwischen Ceja und Bodulaš, näher an Ceja, wo es tiefer ist; nachts dem Feuer auf Rt Munat folgen.
+
+### Marina Porto Volme
+
 - In Medulin liegt außerdem die Marina Porto Volme.
+
+### Kap Kamenjak und Archipel von Medulin
+
 - Kap Kamenjak ist geschützte Landschaft; zum Archipel von Medulin gehören elf unbewohnte Inseln und Inselchen.
+
+### Medulin – Hafenbehörde und Prüfpunkte
+
 - Zuständig ist die Hafenbehörde Pula, Tel. +385 52 222 037.
 
 [QUELLE PRÜFEN: Ankerplätze und Bojenfelder bei Premantura und im Schutzgebiet Kamenjak; Untiefen im inneren Medulinski zaljev; Angaben zur Marina Porto Volme] [@src-nga-pub131-2025, Abschn. 20.9, S. 469]

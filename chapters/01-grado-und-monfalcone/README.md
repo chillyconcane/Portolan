@@ -16,7 +16,7 @@ Den westlichen Golf von Triest beschreiben.
 | 1.2 | Porto Buso | `approved` |
 | 1.3 | Grado | `revision` |
 | 1.4 | Küste von Grado bis Punta Sdobba | `approved` |
-| 1.5 | Punta Sdobba und Golfo di Panzano | `approved` |
+| 1.5 | Punta Sdobba und Golfo di Panzano | `revision` |
 | 1.6 | Monfalcone | `revision` |
 
 ## Kapitelstatus
