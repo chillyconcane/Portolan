@@ -32,3 +32,9 @@ Die Bestandsaufnahme ist begonnen und dokumentiert. Sie ersetzt keine vollständ
 ## Grenzen
 
 Keine Manuskriptkorrektur, keine neue Fachfreigabe und kein Veröffentlichungsstand aus dieser Bestandsaufnahme ableiten. Bestehende Schreibgenehmigungen beachten. Gemeinsame Quellen ersetzen keine örtlichen Hafen-/Grenz-/Schutzgebietsbelege. Der Credit-Hinweis begrenzt den begonnenen Umfang; ein technischer Credit-Zähler ist hier nicht verfügbar. Keine zusätzliche kostenpflichtige Analyse oder breite neue Recherche gestartet. Satz und Druckkontrolle bleiben zurückgestellt.
+
+## Fortsetzung: gezielter Grundlagenabgleich
+
+Vier Abschnitte (4.4, 4.5, 5.1 und 5.3) überarbeitet und als [1247](https://github.com/chillyconcane/Portolan/pull/1247) gespeichert, noch nicht übernommen. 16 Quellenregistereinträge. Schreibgenehmigung für diese vier Abschnitte ausdrücklich erteilt und protokolliert. Gemeinsame EU-/Spanien-Belege wiederverwendet; kein neuer breiter Recherchelauf.
+
+Offen bleiben Gibraltar-Yachtverfahren, örtliche Grenzabfertigung, vollständiger SAR-Plan und die übrige Erstprüfung. Die ursprüngliche Bestandsaufnahme oben bleibt als Ausgangsstand erhalten; ihre Aussage „keine Manuskriptkorrektur“ bezieht sich auf den damaligen Vorbereitungsstand. Jetzt liegen gezielte Textkorrekturen im verlinkten Buchpaket vor. Keine Veröffentlichungs- oder Druckfreigabe.

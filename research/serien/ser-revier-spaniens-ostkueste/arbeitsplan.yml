@@ -3,10 +3,11 @@ serie: ser-revier-spaniens-ostkueste
 stand: '2026-12-07'
 auftrag: Nach Übernahme der141Vormerkungspakete den optimierten Ablauf beginnen; verbleibenden Credit-Rahmen
   berücksichtigen.
-status: bestandsaufnahme_abgeschlossen_gemeinsame_belege_zugeordnet
-umfang_dieses_starts: Struktur/Quellenregister aller7Bände und vier einschlägige Originalabschnitte des
+status: grundlagen_gezielt_in_vier_abschnitten_bearbeitet_gespeichert
+umfang_dieses_starts: 'Struktur/Quellenregister aller7Bände und vier einschlägige Originalabschnitte des
   Grundlagenbands gelesen; Pilotstruktur und vorhandene Ortsablage geprüft. Keine neue Gesamtprüfung der81Abschnitte,
-  keine Manuskriptänderung.
+  keine Manuskriptänderung. Fortsetzung: vier gemeinsame Grundlagenabschnitte gezielt überarbeitet und
+  nach bestätigter Schreibgenehmigung gespeichert; keine vollständige Erstprüfung des Bands.'
 bibliothek: library.json
 regeln: site/PORTOLAN-REDAKTIONSREGELN.md
 bestand:
@@ -432,19 +433,19 @@ erste_fachliche_ansatzpunkte:
 - abschnitt: sec-05-01-einreise-und-papiere
   ergebnis: Pauschale Befreiung von Ein-/Ausklarierung an EU-Flagge gebunden; gemeinsame Schengen-/Personen-/Schiffssystematik
     nachführen. Gibraltar-Bezug vorhanden, aktuellen Phasenauftrag berücksichtigen.
-  status: gezielter_erstbefund_gesichert_keine_korrektur_gespeichert
+  status: gezielte_korrektur_gespeichert
 - abschnitt: sec-05-03-steuern-und-abgaben
   ergebnis: Pauschale Ansässigkeits-/IEDMT- und Hafenabgabenangaben; mit bereits gesicherten nationalen
     Belegen abgleichen.
-  status: gezielte_erstpruefung_ausstehend
+  status: gezielte_korrektur_gespeichert
 - abschnitt: sec-04-04-wetterberichte
   ergebnis: Alte und unterschiedliche Küstenfunk-/CCS-Zeiten vorhanden; veröffentlichte Salvamento-Pläne
     auswerten, Dienste und Zeiten trennen.
-  status: gezielte_erstpruefung_ausstehend
+  status: gezielte_korrektur_gespeichert
 - abschnitt: sec-04-05-funk-und-seenotrettung
   ergebnis: Zusätzliche sichtbare Abschnittsquellenliste und historische2011-Quellangaben vorhanden; Quellenverzeichnis
     und aktualisierte Belegführung im Grundlagenlauf ordnen.
-  status: redaktioneller_erstbefund_gesichert_keine_korrektur_gespeichert
+  status: gezielte_korrektur_gespeichert
 arbeitsfolge:
 - schritt: 1
   aufgabe: Bestand und gemeinsame Belege
@@ -453,7 +454,7 @@ arbeitsfolge:
   buchbranch: buch/revier-spaniens-ostkueste-grundlagen
   aufgabe: Zuerst gemeinsame Formalitäten und Funk fachlich bearbeiten; danach vollständige Grundlagenprüfung.
     Schreibgenehmigungen gemäß Buchworkflow beachten.
-  status: ausstehend
+  status: vier_abschnitte_gezielt_bearbeitet_gesamtpruefung_ausstehend
 - schritt: 3
   buchbranch: buch/revier-spaniens-ostkueste-cabo-de-palos-bis-alicante
   aufgabe: Pilot:10Abschnitte,5Kapitel,4Quellenregistereinträge. Schutzgebiete, Hafenfunktionen, Ansteuerung,
@@ -469,3 +470,17 @@ ressourcen:
 - Kein Satzlauf und keine Druckkontrolle.
 - Der genannte Credit-Rest ist kein technisch auslesbares oder garantiert eingehaltenes Kostenlimit; Arbeitsumfang
   bewusst begrenzt.
+fortschritt:
+  datum: '2026-12-07'
+  commit: 08aed179a0a2f3531ca006ef2758f3bc503e40e8
+  aenderungspaket: https://github.com/chillyconcane/Portolan/pull/1247
+  gepruefte_abschnitte:
+  - sec-04-04-wetterberichte
+  - sec-04-05-funk-und-seenotrettung
+  - sec-05-01-einreise-und-papiere
+  - sec-05-03-steuern-und-abgaben
+  quellenregister_aktueller_arbeitsstand: 16
+  ergebnis: Zwei gemeinsame Gruppen im ausgewiesenen Umfang bearbeitet; vier dokumentierte Restbefunde
+    offen. Keine vollständige Inventur aller noch möglichen Bandmängel.
+  uebernahme: ausstehend
+  bericht: editorial/gemeinsame-grundlagen-2026-12-07.md

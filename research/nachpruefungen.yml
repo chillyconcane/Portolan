@@ -12,8 +12,9 @@ statuslegende:
   aenderung_gespeichert: Änderungspaket vorhanden, noch nicht übernommen.
   aenderung_uebernommen: Belegte Änderung im Buchbranch; verbleibende Fachlücken gesondert beachten.
 hinweise:
-- Die heutigen3EU-,2Funk- und1teilweisen Gibraltar-Abgleiche wurden anhand der tatsächlich übernommenen
-  Berichte/Befunddateien bestätigt.
+- Übernommene Abgleiche für Adria/Balearen/Costa sowie der gezielte gespeicherte Erstabgleich für Spaniens
+  Ostküste sind anhand ihrer jeweiligen Berichte und Commits nachgewiesen. Gemeinsamer Themenumfang ersetzt
+  keine vollständige nationale oder örtliche Prüfung.
 - Übrige Einträge sind Prüfkandidaten anhand der aktuellen Bibliothek und Serienzuordnung, keine neu festgestellten
   Fehler.
 - Alle185lokalen Verweise sind in141Buchbranches übernommen. Die fachlichen Prüfstatus bleiben unverändert;
@@ -2195,10 +2196,10 @@ auftraege:
   - buchbranch: buch/revier-spaniens-ostkueste-grundlagen
     titel: Spaniens Ostküste – Reviergrundlagen
     serie: ser-revier-spaniens-ostkueste
-    betroffenheit: zu_pruefen
-    pruefstatus: pruefung_offen
-    restfrage: Betroffenheit und vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen;
-      nur bei tatsächlichem EU-Bezug fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke.
+    betroffenheit: bestaetigt
+    pruefstatus: aenderung_gespeichert
+    restfrage: Gemeinsame EU-Zoll-/Schengen-Grundlagen in5.1/5.3 überarbeitet und gespeichert; örtliche
+      Yachtabfertigung gesondert offen. Übernahme des Buchpakets steht aus.
     lokale_vormerkung:
       status: uebernommen
       datum: '2026-12-07'
@@ -2213,6 +2214,13 @@ auftraege:
       merge_commit: 43932c10f7592f238f1c2c57332b46cc1f68d28f
     geltungsbereich: EU-Revieranteile der Serie; konkrete Zoll-, Steuer- und Schengen-Grenzen sowie nationale
       Hafenverfahren getrennt prüfen.
+    pruefdatum: '2026-12-07'
+    gepruefter_commit: 08aed179a0a2f3531ca006ef2758f3bc503e40e8
+    aenderungspaket: https://github.com/chillyconcane/Portolan/pull/1247
+    bericht: editorial/gemeinsame-grundlagen-2026-12-07.md
+    befundliste: editorial/banduebergreifende-nachpruefungen.yml
+    fachstatus: gemeinsame_grundlagen_im_ausgewiesenen_umfang_geprueft
+    abschnitt: sec-05-01-einreise-und-papiere
   - buchbranch: buch/revier-suedaegaeis-grundlagen
     titel: Südägäis – Reviergrundlagen
     serie: ser-revier-suedaegaeis
@@ -3411,10 +3419,10 @@ auftraege:
   - buchbranch: buch/revier-spaniens-ostkueste-grundlagen
     titel: Spaniens Ostküste – Reviergrundlagen
     serie: ser-revier-spaniens-ostkueste
-    betroffenheit: zu_pruefen
-    pruefstatus: pruefung_offen
-    restfrage: Prüfen, ob Funkkennungen, Frequenzen, Kanäle, Sendezeiten oder entsprechende Grundlagenverweise
-      fehlen beziehungsweise veraltet sind; nur die für das Revier zuständigen Stationen übernehmen.
+    betroffenheit: bestaetigt
+    pruefstatus: aenderung_gespeichert
+    restfrage: Veröffentlichte NAVTEX-/UKW-Küstenfunkpläne der Ostküste eingearbeitet und gespeichert.
+      Vollständiger SAR-Plan gesondert offen. Buchpaket noch nicht übernommen.
     lokale_vormerkung:
       status: uebernommen
       datum: '2026-12-07'
@@ -3427,6 +3435,13 @@ auftraege:
       hinweis: Lokaler Verweis in den Buchbranch übernommen; fachlicher Prüfstatus unverändert. Kein neuer
         Fachabgleich durch die reine Vormerkung.
       merge_commit: 43932c10f7592f238f1c2c57332b46cc1f68d28f
+    pruefdatum: '2026-12-07'
+    gepruefter_commit: 08aed179a0a2f3531ca006ef2758f3bc503e40e8
+    aenderungspaket: https://github.com/chillyconcane/Portolan/pull/1247
+    bericht: editorial/gemeinsame-grundlagen-2026-12-07.md
+    befundliste: editorial/banduebergreifende-nachpruefungen.yml
+    fachstatus: veroeffentlichter_plan_im_ausgewiesenen_umfang_geprueft
+    abschnitt: sec-04-04-wetterberichte
 - id: np-20261207-gibraltar-phasen
   datum: '2026-12-07'
   thema: 'Gibraltar: Abkommens- und Zollphasen für Yachtfahrten'
@@ -3916,10 +3931,10 @@ auftraege:
   - buchbranch: buch/revier-spaniens-ostkueste-grundlagen
     titel: Spaniens Ostküste – Reviergrundlagen
     serie: ser-revier-spaniens-ostkueste
-    betroffenheit: zu_pruefen
-    pruefstatus: pruefung_offen
-    restfrage: Zuerst tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als
-      geprüft – nicht betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen.
+    betroffenheit: bestaetigt
+    pruefstatus: teilweise_geprueft
+    restfrage: Gibraltar-Bezug am Original bestätigt und Phasenhinweis gespeichert. Endgültige Zollphase
+      und vollständiger heutiger Privatyacht-Personen-/Zollablauf bleiben offen.
     lokale_vormerkung:
       status: uebernommen
       datum: '2026-12-07'
@@ -3932,3 +3947,11 @@ auftraege:
       hinweis: Lokaler Verweis in den Buchbranch übernommen; fachlicher Prüfstatus unverändert. Kein neuer
         Fachabgleich durch die reine Vormerkung.
       merge_commit: 43932c10f7592f238f1c2c57332b46cc1f68d28f
+    pruefdatum: '2026-12-07'
+    gepruefter_commit: 08aed179a0a2f3531ca006ef2758f3bc503e40e8
+    aenderungspaket: https://github.com/chillyconcane/Portolan/pull/1247
+    bericht: editorial/gemeinsame-grundlagen-2026-12-07.md
+    befundliste: editorial/banduebergreifende-nachpruefungen.yml
+    aenderungsstatus: aenderung_gespeichert
+    fachstatus: offen
+    abschnitt: sec-05-01-einreise-und-papiere

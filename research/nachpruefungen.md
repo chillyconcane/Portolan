@@ -4,11 +4,11 @@ Stand: 7. Dezember 2026. Aktueller maschinenlesbarer Stand: [nachpruefungen.yml]
 
 Diese Liste unterscheidet belegte Buchänderungen von bloßen Prüfkandidaten. Eine Vormerkung bedeutet nicht, dass im Band bereits eine Lücke festgestellt wurde.
 
-| Gemeinsamer Befund | Zugeordnete Bände | Übernommene Abgleiche | Noch zu prüfen |
-|---|---:|---:|---:|
-| Gemeinsame EU-Zoll- und Schengen-Grundlagen | 141 | 3 | 138 |
-| Spanischer Wetterfunk und NAVTEX | 19 | 2 | 17 |
-| Gibraltar: Abkommens- und Zollphasen für Yachtfahrten | 25 | 0 | 24 + 1 teilweise geprüft |
+| Gemeinsamer Befund | Bände | Übernommen | Änderung gespeichert | Prüfung offen / teilweise |
+|---|---:|---:|---:|---:|
+| Gemeinsame EU-Zoll- und Schengen-Grundlagen | 141 | 3 | 1 | 137 |
+| Spanischer Wetterfunk und NAVTEX | 19 | 2 | 1 | 16 |
+| Gibraltar: Abkommens- und Zollphasen für Yachtfahrten | 25 | 0 | 0 | 23 / 2 teilweise |
 
 ## Bereits belegte Ergebnisse
 
@@ -152,7 +152,7 @@ Alle **185 lokalen Verweise in 141 Bänden** sind gespeichert und mit ihrem Buch
 | [Costa Daurada und Barcelona](https://github.com/chillyconcane/Portolan/tree/buch/revier-spaniens-ostkueste-costa-daurada-und-barcelona) | offen | offen | offen | [#1204](https://github.com/chillyconcane/Portolan/pull/1204) – übernommen |
 | [Costa del Azahar und Ebrodelta](https://github.com/chillyconcane/Portolan/tree/buch/revier-spaniens-ostkueste-costa-del-azahar-und-ebrodelta) | offen | offen | offen | [#1205](https://github.com/chillyconcane/Portolan/pull/1205) – übernommen |
 | [Golf von Valencia](https://github.com/chillyconcane/Portolan/tree/buch/revier-spaniens-ostkueste-golf-von-valencia) | offen | offen | offen | [#1206](https://github.com/chillyconcane/Portolan/pull/1206) – übernommen |
-| [Spaniens Ostküste – Reviergrundlagen](https://github.com/chillyconcane/Portolan/tree/buch/revier-spaniens-ostkueste-grundlagen) | offen | offen | offen | [#1207](https://github.com/chillyconcane/Portolan/pull/1207) – übernommen |
+| [Spaniens Ostküste – Reviergrundlagen](https://github.com/chillyconcane/Portolan/tree/buch/revier-spaniens-ostkueste-grundlagen) | gespeichert | gespeichert | teilweise geprüft |[#1207](https://github.com/chillyconcane/Portolan/pull/1207) – übernommen; Fachabgleich [#1247](https://github.com/chillyconcane/Portolan/pull/1247) gespeichert |
 | [Südägäis – Reviergrundlagen](https://github.com/chillyconcane/Portolan/tree/buch/revier-suedaegaeis-grundlagen) | offen | – | – | [#1208](https://github.com/chillyconcane/Portolan/pull/1208) – übernommen |
 | [Karpathos, Kasos und Kastellorizo](https://github.com/chillyconcane/Portolan/tree/buch/revier-suedaegaeis-karpathos-kasos-und-kastellorizo) | offen | – | – | [#1209](https://github.com/chillyconcane/Portolan/pull/1209) – übernommen |
 | [Kreta: Nordküste](https://github.com/chillyconcane/Portolan/tree/buch/revier-suedaegaeis-kreta-nordkueste) | offen | – | – | [#1210](https://github.com/chillyconcane/Portolan/pull/1210) – übernommen |
@@ -194,3 +194,5 @@ Alle **185 lokalen Verweise in 141 Bänden** sind gespeichert und mit ihrem Buch
 | [Vom Gargano bis zum Po-Delta](https://github.com/chillyconcane/Portolan/tree/buch/test-vom-gargano-bis-zum-po-delta) | offen | – | – | [#1246](https://github.com/chillyconcane/Portolan/pull/1246) – übernommen |
 
 Keine vollständige heutige Fachprüfung aller aufgeführten Bände erfolgt. Kein selbstständiger Hintergrundlauf eingerichtet.
+
+Gezielter Erstabgleich Spaniens Ostküste: [1247](https://github.com/chillyconcane/Portolan/pull/1247), vier Abschnitte überarbeitet; übrige Erstprüfung bleibt offen.
