@@ -2,22 +2,22 @@
 id: sec-07-04-unije-und-srakane
 number: '7.4'
 title: Unije und Srakane
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 7.4 Unije und Srakane
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Unije und Srakane mit Landmarken, Riffen und überlieferter Ankerlage.
 
 ## Kurzbeschreibung
 
-Mali Lošinj, Veli Lošinj, Lošinjski kanal, Unije und Susak, Ankerplätze.
+Unije und Srakane mit Landmarken, Riffen und überlieferter Ankerlage.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,6 +27,6 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Unije (44°38'N, 14°15'E) ist eine lange, unregelmäßig geformte Insel mit teils bewaldeten Hügeln, höchster Punkt 132 m im Südosten. Ihr Südwestkap Rt Vnetak liegt 7 sm NNW von Susak. Ein Riff mit Bake reicht 0,3 sm südlich von Rt Arbit, der Südspitze; Rt Lokunji, die Nordspitze, trägt ein Leuchtfeuer. Das Dorf Unije mit auffälliger Kirche liegt am Ende einer kleinen Bucht in der Mitte der Westseite, mit einem kleinen Hafen für die Fähren. In der Bucht ankert man etwa 0,6 sm vor dem Ufer auf 20 bis 25 m, Schlick; Ortskenntnis ist ratsam. [@src-nga-pub132-2020-stand2024, Abschn. 11.35, S. 188]
+Unije (44°38'N, 14°15'E) ist eine lange, unregelmäßig geformte Insel mit teils bewaldeten Hügeln, höchster Punkt 132 m im Südosten. Ihr Südwestkap Rt Vnetak liegt 7 sm NNW von Susak. Ein Riff mit Bake reicht 0,3 sm südlich von Rt Arbit, der Südspitze; Rt Lokunji, die Nordspitze, trägt ein Leuchtfeuer. Das Dorf Unije mit auffälliger Kirche liegt am Ende einer kleinen Bucht in der Mitte der Westseite, mit einem kleinen Hafen für die Fähren. In der Bucht ankert man etwa 0,6 sm vor dem Ufer auf 20 bis 25 m, Schlick; Ortskenntnis ist ratsam.
 
 Die Otočići Srakane, zwei schmale, teils bewaldete und steile Inselchen, reichen bis 3,7 sm SO der Südostspitze von Unije. Auf dem Felsen Hrid Silo dicht SO des südöstlichen steht ein Leuchtfeuer auf einem 10 m hohen Turm.

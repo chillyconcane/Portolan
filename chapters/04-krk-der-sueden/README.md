@@ -2,21 +2,21 @@
 
 ## Kurzbeschreibung
 
-Krk-Stadt, Punat und die Bucht von Puntarska draga, Baška, Bora-Lage an der Ostseite.
+Krk-Stadt, Hafen, Tiefen und beschriebene Reede. Puntarska draga, enger Zugang, Marina Punat und Košljun. Baščanska draga, Baška, Reede und Offenheit gegen Südost. Srednja vrata, Plavnik, Kanal Krušija und Untiefen östlich der Insel. Verweis auf Senjska vrata zwischen Krk und Prvić in Abschnitt 9.4.
 
 ## Ziel des Kapitels
 
-Die Südhälfte von Krk beschreiben.
+Krk-Stadt, Hafen, Tiefen und beschriebene Reede. Puntarska draga, enger Zugang, Marina Punat und Košljun. Baščanska draga, Baška, Reede und Offenheit gegen Südost. Srednja vrata, Plavnik, Kanal Krušija und Untiefen östlich der Insel. Verweis auf Senjska vrata zwischen Krk und Prvić in Abschnitt 9.4.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Krk-Stadt und Krčki zaljev | `approved` |
-| 4.2 | Puntarska draga | `approved` |
-| 4.3 | Baška | `approved` |
-| 4.4 | Srednja vrata und Plavnik | `approved` |
-| 4.5 | Senjska vrata | `approved` |
+| 4.1 | Krk-Stadt und Krčki zaljev | `revision` |
+| 4.2 | Puntarska draga | `revision` |
+| 4.3 | Baška | `revision` |
+| 4.4 | Srednja vrata und Plavnik | `revision` |
+| 4.5 | Senjska vrata | `revision` |
 
 ## Kapitelstatus
 
@@ -24,4 +24,4 @@ Die Südhälfte von Krk beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach regionalem Regelwerk überarbeitet; fachliche Restpunkte und Bild-/Satzaufgaben im Initialisierungsbericht. Keine neue Autorenfreigabe.

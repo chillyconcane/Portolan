@@ -1,20 +1,4 @@
 references:
-- id: src-nga-pub131-2025
-  type: book
-  title: Sailing Directions (Enroute) Western Mediterranean, Pub. 131
-  author:
-  - literal: National Geospatial-Intelligence Agency
-  edition: '19'
-  issued:
-    date-parts:
-    - - 2025
-  publisher: National Geospatial-Intelligence Agency
-  publisher-place: Springfield, Virginia
-  URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
-  gw:
-    kind: book
-    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
 - id: src-nga-pub132-2020-stand2024
   type: book
   title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
@@ -27,7 +11,138 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich
+    Notice to Mariners 14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand
+    ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener
+    Angaben.
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-aci-opatija-2026
+  type: webpage
+  title: ACI marina Opatija
+  author:
+  - literal: ACI d.d.
+  URL: https://aci-marinas.com/marina/aci-opatija/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich
+    dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
+- id: src-web-aci-cres-2026
+  type: webpage
+  title: ACI marina Cres
+  author:
+  - literal: ACI d.d.
+  URL: https://aci-marinas.com/marina/aci-cres/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich
+    dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
+- id: src-web-aci-rab-2026
+  type: webpage
+  title: ACI marina Rab
+  author:
+  - literal: ACI d.d.
+  URL: https://aci-marinas.com/marina/aci-rab/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich
+    dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
+- id: src-web-aci-supetarska-2026
+  type: webpage
+  title: ACI marina Supetarska Draga
+  author:
+  - literal: ACI d.d.
+  URL: https://aci-marinas.com/marina/aci-supetarska-draga/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich
+    dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
+- id: src-web-punat-2026
+  type: webpage
+  title: Marina Punat
+  author:
+  - literal: Marina Punat d.o.o.
+  URL: https://www.marina-punat.hr/en
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich
+    dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
+- id: src-web-punat-faq-2026
+  type: webpage
+  title: Frequently asked questions
+  author:
+  - literal: Marina Punat d.o.o.
+  URL: https://www.marina-punat.hr/frequently-asked-questions/474
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich
+    dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
+- id: src-web-punat-transit-2026
+  type: webpage
+  title: Transit berths
+  author:
+  - literal: Marina Punat d.o.o.
+  URL: https://www.marina-punat.hr/berths-for-vessels/transit-berths/366
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich
+    dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
+- id: src-web-losinj-bridges-2026
+  type: webpage
+  title: Mostovi i dizalice
+  author:
+  - literal: Županijska lučka uprava Mali Lošinj
+  URL: https://www.luckauprava-losinj.hr/mostovi-i-dizalice/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich
+    dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
+- id: src-web-losinj-osor-2026
+  type: webpage
+  title: Luka Osor
+  author:
+  - literal: Županijska lučka uprava Mali Lošinj
+  URL: https://www.luckauprava-losinj.hr/luka-osor/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Direkter elektronischer Abruf; gelesener fachlicher Umfang im internen Abgleich
+    dokumentiert. Kein pauschaler Aktualitätsnachweis sämtlicher Seiteninhalte.
+- id: src-nga-pub113-2025
+  type: book
+  title: List of Lights, Radio Aids and Fog Signals, Pub. 113 (Ausgabe November 2025)
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+      - 11
+  note: 'Gezielter Abgleich Hrid Galiola Nr. 12116/E2744, PDF-Seite 217: Kennung,
+    Tragweite, Feuer-/Bauwerkshöhe, Racon. Kein heutiger Betriebsnachweis.'

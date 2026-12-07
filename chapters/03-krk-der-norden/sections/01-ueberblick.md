@@ -2,22 +2,22 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Überblick
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 3.1 Überblick
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Insel Krk, Küstenform, Gipfel, Festlandbrücke und Flughafen.
 
 ## Kurzbeschreibung
 
-Brücke zum Festland, Omišalj, Malinska, Njivice, Buchten an der Westseite.
+Insel Krk, Küstenform, Gipfel, Festlandbrücke und Flughafen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,4 +27,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Krk (45°05'N, 14°35'E) ist eine große Insel am Nordostende des Kvarnerić. Ihr höchster Punkt, 569 m, liegt im Südosten. Mehrere große Buchten schneiden in die Küsten und bieten guten Schutz. Eine Straßenbrücke verbindet die Nordspitze mit dem Festland; 1,7 sm SSO der Nordspitze liegt auf einer Hochfläche der Flughafen.
+Krk (45°05'N, 14°35'E) ist eine große Insel am Nordostende des Kvarnerić. Ihr höchster Punkt, 569 m, liegt im Südosten. Mehrere große Buchten schneiden in die Küsten. Ihr Schutz hängt von der jeweiligen Windrichtung ab. Eine Straßenbrücke verbindet die Nordspitze mit dem Festland; 1,7 sm SSO der Nordspitze liegt auf einer Hochfläche der Flughafen.

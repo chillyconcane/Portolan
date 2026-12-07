@@ -1,0 +1,92 @@
+[
+  {
+    "id": "aci-opatija",
+    "url": "https://aci-marinas.com/marina/aci-opatija/",
+    "final_url": "https://aci-marinas.com/marina/aci-opatija/",
+    "status": 200,
+    "characters": 6652,
+    "sha256": "75c464cc6d507b49255bd98cbecb6a4f3166faf92e5e4f4eaa9f61e2d83c2e4e",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "aci-cres",
+    "url": "https://aci-marinas.com/marina/aci-cres/",
+    "final_url": "https://aci-marinas.com/marina/aci-cres/",
+    "status": 200,
+    "characters": 7529,
+    "sha256": "80aa2de63c4c0696767e9ce5e8c2b253cf600518d46c25d59b8500d00b0b525e",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "aci-rab",
+    "url": "https://aci-marinas.com/marina/aci-rab/",
+    "final_url": "https://aci-marinas.com/marina/aci-rab/",
+    "status": 200,
+    "characters": 7419,
+    "sha256": "5956f62a61d47eb324557361c47c8662d4131727e922903f7ef33ecd17efabf2",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "aci-supetarska",
+    "url": "https://aci-marinas.com/marina/aci-supetarska-draga/",
+    "final_url": "https://aci-marinas.com/marina/aci-supetarska-draga/",
+    "status": 200,
+    "characters": 7296,
+    "sha256": "eb30e6c7a0c3a3acbb12fa7c185d4307835796127b859f609baebb9e6dc81c39",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "punat",
+    "url": "https://www.marina-punat.hr/en",
+    "final_url": "https://www.marina-punat.hr/en",
+    "status": 200,
+    "characters": 6059,
+    "sha256": "b807daf2733f3a8498bbfc9050eeaa7a62501818861cccf21e58a2fe539e2b7f",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "rijeka-port",
+    "url": "https://www.portauthority.hr/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "losinj-port",
+    "url": "https://www.luckauprava-losinj.hr/",
+    "final_url": "https://www.luckauprava-losinj.hr/",
+    "status": 200,
+    "characters": 3152,
+    "sha256": "9fccf5cbe7206585887f5377cf9f265f58b539312ecf05875969f1019ed2584f",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "krk-port",
+    "url": "https://www.luckauprava-krk.hr/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "hhi-warnings",
+    "url": "https://www.hhi.hr/en/e-services/radio-navigational-warnings",
+    "final_url": "https://www.hhi.hr/en/e-services/radio-navigational-warnings",
+    "status": 200,
+    "characters": 3090,
+    "sha256": "75c08bb8e4a92c4be5db15c5dc5e09be584840dcf5d52746e89a8087fd58ee76",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "mmpi-nautics",
+    "url": "https://mmpi.gov.hr/sea/nautics/8462",
+    "final_url": "https://mmpi.gov.hr/sea/nautics/8462",
+    "status": 200,
+    "characters": 2427,
+    "sha256": "7092ee20c255e7d9016ecfe800bfa4e323b8ddbf8f00eb9514872ea685de8339",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "aci-gitone",
+    "url": "https://aci-gitone.hr/en/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "date": "2026-12-07"
+  }
+]

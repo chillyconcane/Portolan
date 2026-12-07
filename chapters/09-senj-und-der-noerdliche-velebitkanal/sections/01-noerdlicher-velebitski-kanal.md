@@ -2,22 +2,22 @@
 id: sec-09-01-noerdlicher-velebitski-kanal
 number: '9.1'
 title: Nördlicher Velebitski kanal
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 9.1 Nördlicher Velebitski kanal
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Nördlicher Velebitski kanal, schwere Bora und Grenzen einer Passageplanung.
 
 ## Kurzbeschreibung
 
-Senj, Jablanac, nördlicher Velebitkanal, Sturmwarnungen und Schutzhäfen.
+Nördlicher Velebitski kanal, schwere Bora und Grenzen einer Passageplanung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,6 +27,10 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Velebitski kanal (45°00'N, 14°50'E) ist der östliche der drei Zugänge zum Riječki zaljev, lang und schmal und dicht unter dem Festland, von dem Kvarnerić durch mehrere große Inseln getrennt. An beiden Ufern seines Nordteils gibt es zahlreiche Ankerplätze für kleine Fahrzeuge. Weil große Schiffe dort wenig Schutz finden, meiden sie diesen Teil im Spätherbst und Winter. [@src-nga-pub132-2020-stand2024, Abschn. 11.40, S. 189–190; @src-nga-pub132-2020-stand2024, Abschn. 11.15, S. 183; @src-nga-pub132-2020-stand2024, Abschn. 11.1, S. 177]
+Der Velebitski kanal (45°00'N, 14°50'E) ist der östliche der drei Zugänge zum Riječki zaljev, lang und schmal und dicht unter dem Festland, von dem Kvarnerić durch mehrere große Inseln getrennt. An beiden Ufern seines Nordteils gibt es zahlreiche Ankerplätze für kleine Fahrzeuge. Weil große Schiffe dort wenig Schutz finden, meiden sie diesen Teil im Spätherbst und Winter.
 
-Die hohe Nordostküste erzeugt heftige Boraböen, die die Navigation gefährlich machen, zumal es nur wenige brauchbare Ankerplätze gibt. Kleine Fahrzeuge halten sich nach der Vorlage dicht unter der Nordostküste, um schnell in einer Bucht Schutz zu finden, und sind im Winter nachts nicht unterwegs (siehe 1.2).
+Die hohe Nordostküste erzeugt heftige Boraböen, die die Navigation gefährlich machen, zumal es nur wenige brauchbare Ankerplätze gibt. Dicht unter der Leeküste können heftige Fallböen einsetzen; Küstennähe ist keine allgemeine Sicherheitsstrategie. Bei angekündigter Bora keine Passage ohne belastbare Wetterbeurteilung und tatsächlich nutzbaren Zufluchtsort planen. Nachtfahrten im Winter erhöhen die Schwierigkeiten zusätzlich.
+
+### Abschnittsübersicht Senj bis Jablanac
+
+![](bild:img-03-09-senj-abschnittsuebersicht)

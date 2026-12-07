@@ -11,6 +11,8 @@
     "sha256": "3357a50f607d9b52aa14256f279ae99726d01e238484e9d2854a19b70d96d434",
     "check": "byte-gleich mit dem Bildobjekt der PDF (xref 739)",
     "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
-    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen",
+    "subsection": "Hrid Galiola",
+    "related_image_id": "img-03-07-hrid-galiola-lageplan"
   }
 ]

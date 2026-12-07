@@ -1,0 +1,29 @@
+{
+  "month": null,
+  "by_status": {
+    "actual": {
+      "count": 0,
+      "amounts": {}
+    },
+    "estimated": {
+      "count": 0,
+      "amounts": {}
+    },
+    "manually_entered": {
+      "count": 0,
+      "amounts": {}
+    },
+    "unavailable": {
+      "count": 0,
+      "amounts": {}
+    },
+    "free": {
+      "count": 0,
+      "amounts": {}
+    }
+  },
+  "known_total": {},
+  "complete": true,
+  "calls": 0,
+  "unconverted": 0
+}

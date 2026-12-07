@@ -2,22 +2,22 @@
 id: sec-03-05-malinska-njivice-und-omisalj
 number: '3.5'
 title: Malinska, Njivice und Omišalj
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 3.5 Malinska, Njivice und Omišalj
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Malinska, Njivice und Omišalj mit offenen Gastplatz- und Betriebsangaben.
 
 ## Kurzbeschreibung
 
-Brücke zum Festland, Omišalj, Malinska, Njivice, Buchten an der Westseite.
+Malinska, Njivice und Omišalj mit offenen Gastplatz- und Betriebsangaben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,14 +27,17 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-- Malinska an der Nordwestküste, auf See etwa 18 sm NW von Krk-Stadt: rund 150 Plätze bis 25 m. Eine rote Tonne bezeichnet das Ende des Wellenbrechers; von W kommend den kleinen Hafen 1 sm SW nicht für Malinska halten. Kein Einklarierungshafen.
-- Njivice (45°09,9'N, 14°32,4'E) und Omišalj (45°12,6'N, 14°33,0'E) haben Häfen der Hafenbehörde der Gespanschaft auf Krk; Omišalj mit etwa 200 Plätzen.
+### Malinska
+
+Malinska an der Nordwestküste, auf See etwa 18 sm NW von Krk-Stadt: rund 150 Plätze bis 25 m. Eine rote Tonne bezeichnet das Ende des Wellenbrechers; von W kommend den kleinen Hafen 1 sm SW nicht für Malinska halten. Kein Einklarierungshafen.
+### Njivice
+
+Njivice (45°09,9'N, 14°32,4'E) hat einen Hafen unter der Hafenverwaltung auf Krk.
+
+### Omišalj
+
+Omišalj (45°12,6'N, 14°33,0'E) hat ebenfalls einen solchen Hafen; die ältere Kapazitätsangabe beträgt etwa 200 Plätze.
 
 ![](bild:img-03-03-omisalj-abschnittsuebersicht)
 
-[QUELLE PRÜFEN: weitere Buchten der Nordwestküste und Gastplätze in Njivice]
-
-### Quellen
-
-- NGA, Pub. 132 (2011), 11.29 (Otok Krk), 11.43 und 11.44.
-- Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Malinska), croatiayachts, ADAC Skipper-Portal, Tourismusverband Omišalj–Njivice.
+Die genannten Kapazitäten und Gastliegemöglichkeiten sind frühere Orientierungsangaben. Ob und wo eine Yacht in Malinska, Njivice oder Omišalj anlegen darf, ist bei der jeweiligen Hafenverwaltung zu bestätigen. Eine Ansteuerungstonne oder ein freier Kai belegt keinen verfügbaren Gastplatz.

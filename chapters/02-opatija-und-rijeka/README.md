@@ -2,21 +2,21 @@
 
 ## Kurzbeschreibung
 
-Opatija-Riviera, Rijeka als Handelshafen, Marinas, Ölterminal Omišalj und Industriebereiche.
+Die drei Zugänge zum Riječki zaljev: Kvarner, Kvarnerić und Velebitski kanal. Vela Vrata, Landmarken, Strömung und überlieferte Verkehrsführung. Rijeka und Sušak, Bora, bezeichnete Ankergebiete sowie VTS- und Lotsenfunk. Werft Martinšćica, Industriehafen Bakar und Urinj; Boraexposition und Abgrenzung von Yachtliegeplätzen. ACI Marina Opatija und Marina Admiral; aktualisierte Betreiberangaben und örtliche Zuständigkeit.
 
 ## Ziel des Kapitels
 
-Den inneren Kvarner mit seinen Häfen erschließen.
+Die drei Zugänge zum Riječki zaljev: Kvarner, Kvarnerić und Velebitski kanal. Vela Vrata, Landmarken, Strömung und überlieferte Verkehrsführung. Rijeka und Sušak, Bora, bezeichnete Ankergebiete sowie VTS- und Lotsenfunk. Werft Martinšćica, Industriehafen Bakar und Urinj; Boraexposition und Abgrenzung von Yachtliegeplätzen. ACI Marina Opatija und Marina Admiral; aktualisierte Betreiberangaben und örtliche Zuständigkeit.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Riječki zaljev und seine Zufahrten | `approved` |
-| 2.2 | Vela Vrata | `approved` |
-| 2.3 | Rijeka | `approved` |
-| 2.4 | Martinšćica bis Bakar | `approved` |
-| 2.5 | Riviera von Opatija | `approved` |
+| 2.1 | Riječki zaljev und seine Zufahrten | `revision` |
+| 2.2 | Vela Vrata | `revision` |
+| 2.3 | Rijeka | `revision` |
+| 2.4 | Martinšćica bis Bakar | `revision` |
+| 2.5 | Riviera von Opatija | `revision` |
 
 ## Kapitelstatus
 
@@ -24,4 +24,4 @@ Den inneren Kvarner mit seinen Häfen erschließen.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach regionalem Regelwerk überarbeitet; fachliche Restpunkte und Bild-/Satzaufgaben im Initialisierungsbericht. Keine neue Autorenfreigabe.

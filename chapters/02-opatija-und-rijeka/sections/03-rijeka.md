@@ -2,22 +2,22 @@
 id: sec-02-03-rijeka
 number: '2.3'
 title: Rijeka
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 2.3 Rijeka
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Rijeka und Sušak, Bora, bezeichnete Ankergebiete sowie VTS- und Lotsenfunk.
 
 ## Kurzbeschreibung
 
-Opatija-Riviera, Rijeka als Handelshafen, Marinas, Ölterminal Omišalj und Industriebereiche.
+Rijeka und Sušak, Bora, bezeichnete Ankergebiete sowie VTS- und Lotsenfunk.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,10 +27,20 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Rijeka (45°20'N, 14°26'E) liegt am Nordufer des Riječki zaljev und umfasst den Haupthafen Rijeka Luka und östlich davon die Sušačka Luka; ein langer Wellenbrecher schützt die Anlagen. Die Zufahrten sind tief, im Becken 15 bis 30 m. Neben den Liegeplätzen der Berufsschifffahrt gibt es 450 m Kai mit bis zu 6 m Tiefe für Fähren, Fischer und kleine Fahrzeuge. [@src-nga-pub132-2020-stand2024, Abschn. 11.40, S. 189–190; @src-nga-pub132-2020-stand2024, Abschn. 11.39, S. 189]
+Rijeka (45°20'N, 14°26'E) liegt am Nordufer des Riječki zaljev und umfasst den Haupthafen Rijeka Luka und östlich davon die Sušačka Luka; ein langer Wellenbrecher schützt die Anlagen. Die Zufahrten sind tief, im Becken 15 bis 30 m. Neben den Liegeplätzen der Berufsschifffahrt gibt es 450 m Kai mit bis zu 6 m Tiefe für Fähren, Fischer und kleine Fahrzeuge.
 
 ![](bild:img-03-02-rijeka-hafenplan)
 
-- **Landmarken:** Die Stadt mit vielen auffälligen Gebäuden zieht sich am Ufer entlang vor hohem Land. Nördlich des Wellenbrecherkopfs steht ein Leuchtfeuer auf einem 38 m hohen Turm, 0,3 sm OSO davon ein großes Steinkrankenhaus mit rotem Dach. Westlich liegen Raffinerie und Tanklager. [@src-nga-pub132-2020-stand2024, Abschn. 9.1, S. 147]
-- **Wind:** Im Winter weht die Bora im Nordteil des Golfs oft mit äußerster Gewalt; die Lage des Hafens an der Nordostseite schützt ihn aber weitgehend. Im Winter ist beim Anlaufen jederzeit mit plötzlich einsetzender Bora zu rechnen. Der feuchte Scirocco herrscht im Frühjahr und Herbst vor, bringt oft lang anhaltenden Regen und Dunst und erzeugt im Westteil des Hafens leichten Seegang.
-- **Ankern:** Ankergebiete der Berufsschifffahrt liegen 2,5 sm SW und SO des Wellenbrecherkopfs auf 47 bis 63 m. Zwischen ihnen ist vor dem Ufer Ankern verboten. In den Zufahrten liegen mehrere Wracks.
+### Landmarken
+
+Die Stadt mit vielen auffälligen Gebäuden zieht sich am Ufer entlang vor hohem Land. Nördlich des Wellenbrecherkopfs steht ein Leuchtfeuer auf einem 38 m hohen Turm, 0,3 sm OSO davon ein großes Steinkrankenhaus mit rotem Dach. Westlich liegen Raffinerie und Tanklager.
+### Wind
+
+Im Winter weht die Bora im Nordteil des Golfs oft mit äußerster Gewalt; die Lage des Hafens an der Nordostseite schützt ihn aber weitgehend. Im Winter ist beim Anlaufen jederzeit mit plötzlich einsetzender Bora zu rechnen. Der feuchte Scirocco herrscht im Frühjahr und Herbst vor, bringt oft lang anhaltenden Regen und Dunst und erzeugt im Westteil des Hafens leichten Seegang.
+### Ankern
+
+Vier bezeichnete Ankergebiete A bis D liegen etwa 1,5 sm vor dem Hafen. A und B sind auch für Yachten beschrieben, C und D für Schiffe mit gefährlicher oder umweltgefährdender Ladung. Zwischen den bezeichneten Gebieten besteht ein Ankerverbot (Beschreibungsstand April 2024). Die heutige Zuweisung ist mit der Hafenbehörde zu klären; bei starkem Südwind kann die Reede unhaltbar werden. In den Zufahrten liegen mehrere Wracks.
+
+### Verkehrsüberwachung und Lotsen
+
+Der Rijeka-VTS-Bereich umfasst Zufahrts- und Manövriersektoren. Für den Verkehrssektor sind UKW 14 und 62, für den Manövriersektor UKW 9 und für die Lotsen UKW 12 verzeichnet (Beschreibungsstand April 2024). Diese Aufgaben und Kanäle sind nicht austauschbar. Die aktuelle Teilnahme- und Meldepflicht der konkreten Yacht sowie die örtliche Anweisung sind vor der Ankunft anhand amtlicher Angaben zu klären.

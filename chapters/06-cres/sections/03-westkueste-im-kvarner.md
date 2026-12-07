@@ -2,22 +2,22 @@
 id: sec-06-03-westkueste-im-kvarner
 number: '6.3'
 title: Westküste im Kvarner
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 6.3 Westküste im Kvarner
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Westküste Cres mit Pernat, Zaglav, Zeča und den Häfen Valun und Martinšćica.
 
 ## Kurzbeschreibung
 
-Hafen Cres, Ankerbuchten der West- und Ostküste, Osor und die Drehbrücke nach Lošinj.
+Westküste Cres mit Pernat, Zaglav, Zeča und den Häfen Valun und Martinšćica.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,6 +27,19 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-- **Rt Pernat** (44°57'N, 14°19'E) ist ein auffälliges, steiles Kap an der Westküste. Der Brdo Helm, 482 m, erhebt sich 5,5 sm SSO und ist gut zu sehen. [@src-nga-pub132-2020-stand2024, Abschn. 11.37, S. 188]
-- **Hrid Zaglav**, ein Felsen mit Leuchtfeuer auf einer Untiefe etwa 0,6 sm vor der Küste, liegt 2 sm SSW von Rt Pernat.
-- **Otočić Zeča** (44°46'N, 14°19'E), ein helles Inselchen 1,5 sm vor der Westküste und 10 sm südlich von Rt Pernat, ist 65 m hoch. Auf dem Gipfel nahe dem Südende steht eine Pyramide mit Kugel und Stange, an der Südwestseite ein Leuchtfeuer auf einem 8 m hohen Turm.
+### Rt Pernat
+
+Rt Pernat (44°57'N, 14°19'E) ist ein auffälliges, steiles Kap an der Westküste. Der Brdo Helm, 482 m, erhebt sich 5,5 sm SSO und ist gut zu sehen.
+### Hrid Zaglav
+
+Hrid Zaglav, ein Felsen mit Leuchtfeuer auf einer Untiefe etwa 0,6 sm vor der Küste, liegt 2 sm SSW von Rt Pernat.
+### Otočić Zeča
+
+Otočić Zeča (44°46'N, 14°19'E), ein helles Inselchen 1,5 sm vor der Westküste und 10 sm südlich von Rt Pernat, ist 65 m hoch. Auf dem Gipfel nahe dem Südende steht eine Pyramide mit Kugel und Stange, an der Südwestseite ein Leuchtfeuer auf einem 8 m hohen Turm.
+
+### Valun
+
+Valun auf der Westseite der Bucht: Kai südlich des kurzen Wellenbrechers mit 2 bis 3 m und Muringen für etwa ein Dutzend Yachten. Bei Bora nicht geeignet.
+### Martinšćica
+
+Martinšćica an der Südwestküste: Der Hafen hat höchstens 2,5 m und ist meist mit Fischerbooten belegt; Yachten ankern in der Bucht.
