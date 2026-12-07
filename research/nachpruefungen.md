@@ -6,7 +6,7 @@ Diese Liste unterscheidet belegte Buchänderungen von bloßen Prüfkandidaten. E
 
 | Gemeinsamer Befund | Bände | Übernommen | Änderung gespeichert | Prüfung offen / teilweise |
 |---|---:|---:|---:|---:|
-| Gemeinsame EU-Zoll- und Schengen-Grundlagen | 141 | 3 | 1 | 137 |
+| Gemeinsame EU-Zoll- und Schengen-Grundlagen | 141 | 3 | 1 | 136 / 1 teilweise |
 | Spanischer Wetterfunk und NAVTEX | 19 | 2 | 1 | 16 |
 | Gibraltar: Abkommens- und Zollphasen für Yachtfahrten | 25 | 0 | 0 | 23 / 2 teilweise |
 
@@ -189,10 +189,12 @@ Alle **185 lokalen Verweise in 141 Bänden** sind gespeichert und mit ihrem Buch
 | [Golf von Venedig](https://github.com/chillyconcane/Portolan/tree/buch/test-golf-von-venedig) | offen | – | – | [#1241](https://github.com/chillyconcane/Portolan/pull/1241) – übernommen |
 | [Kvarner](https://github.com/chillyconcane/Portolan/tree/buch/test-kvarner) | offen | – | – | [#1242](https://github.com/chillyconcane/Portolan/pull/1242) – übernommen |
 | [Mitteldalmatien](https://github.com/chillyconcane/Portolan/tree/buch/test-mitteldalmatien) | offen | – | – | [#1243](https://github.com/chillyconcane/Portolan/pull/1243) – übernommen |
-| [Norddalmatien](https://github.com/chillyconcane/Portolan/tree/buch/test-norddalmatien) | offen | – | – | [#1244](https://github.com/chillyconcane/Portolan/pull/1244) – übernommen |
+| [Norddalmatien](https://github.com/chillyconcane/Portolan/tree/buch/test-norddalmatien) | teilweise geprüft | – | – |[#1244](https://github.com/chillyconcane/Portolan/pull/1244) – übernommen; tatsächlicher Einstieg [#1248](https://github.com/chillyconcane/Portolan/pull/1248), örtlicher Abgleich offen |
 | [Süddalmatien](https://github.com/chillyconcane/Portolan/tree/buch/test-sueddalmatien) | offen | – | – | [#1245](https://github.com/chillyconcane/Portolan/pull/1245) – übernommen |
 | [Vom Gargano bis zum Po-Delta](https://github.com/chillyconcane/Portolan/tree/buch/test-vom-gargano-bis-zum-po-delta) | offen | – | – | [#1246](https://github.com/chillyconcane/Portolan/pull/1246) – übernommen |
 
 Keine vollständige heutige Fachprüfung aller aufgeführten Bände erfolgt. Kein selbstständiger Hintergrundlauf eingerichtet.
 
 Gezielter Erstabgleich Spaniens Ostküste: [1247](https://github.com/chillyconcane/Portolan/pull/1247), vier Abschnitte überarbeitet; übrige Erstprüfung bleibt offen.
+
+Norddalmatien, erster tatsächlicher Einstieg: [#1248](https://github.com/chillyconcane/Portolan/pull/1248). EU-bezogene Hafenangaben am Original bestätigt; örtliche Prüfung weiterhin offen. 40 Abschnitte Bestandsaufnahme, gezielte Korrekturen nur7.1, Ortsplan mit72Kandidaten; noch keine vollständige Ortsgliederung oder neue Koordinatenbestätigung.
