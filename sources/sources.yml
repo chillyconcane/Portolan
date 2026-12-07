@@ -404,3 +404,194 @@ references:
   note: Personeneinreiseinformation für deutsche Staatsangehörige; keine Yacht-Zollfreigabe.
   gw:
     kind: web
+- id: src-aeat-temp-transport-2026
+  title: Importaciones temporales de bienes de viajeros – Medios de transporte
+  URL: https://sede.agenciatributaria.gob.es/Sede/viajeros-trabajadores-desplazados-fronterizos/viajeros/importaciones-temporales-bienes-viajeros/medios-transporte.html
+  note: Aktuelle Fachseite, kein ausgewiesenes Fassungsdatum. Anmeldeformen und mögliche Sicherheiten;
+    Frist gegen EU-Kommissionsleitfaden und AEAT NI GA 17/2022 geprüft.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-mir-border-oct2026
+  title: Legislación básica del Ministerio del Interior – Aktualisierung Oktober 2026
+  URL: https://www.interior.gob.es/opencms/pdf/archivos-y-documentacion/documentacion-y-publicaciones/publicaciones-descargables/normativa/2026_Legislacion_basica_MIR_act-6_202610.pdf
+  note: 'Tabelle Puestos Fronterizos: Bahía de Algeciras, La Línea de la Concepción, Málaga, Motril und
+    Almería. Im vorherigen Abgleich gelesener Web-Volltext; lokaler Download HTTP403. Kein lokaler Yacht-Betriebsablauf
+    daraus abgeleitet. Falschen Balearen-Vermerk im Quellenregister berichtigt.'
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-sasemar-safety-guide
+  title: Guía de Seguridad Náutica – amtlich bereitgestellter Leitfaden
+  URL: https://www.salvamentomaritimo.es/statics/multimedia/documents/2025/10/08/Guia_Seguridad_N_utica_%28alta_RES%29_compressed.pdf
+  note: 'Im vorherigen Abgleich gelesenes Verzeichnis Centros de coordinación, CCS Tarifa, PDF-S. 4: Kanal
+    16/10 und MMSI 002240994. Ablage 2025, fachliches Gesamtfassungsdatum nicht sicher belegt. Kein neuer
+    SAR-Vollabgleich.'
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-aeat-gibraltar-transition2026
+  title: Acuerdo de Gibraltar – Cuestiones generales und Yacht-FAQ
+  URL: https://sede.agenciatributaria.gob.es/Sede/aduanas/acuerdo-gibraltar/cuestiones-generales.html
+  note: 'Aktuelle Behördenauslegung mit bedingter Übergangsphase. Yachtfrage zusätzlich https://sede.agenciatributaria.gob.es/Sede/aduanas/acuerdo-gibraltar/detalles-acuerdo/movimiento-mercancias-periodo-transitorio/otras-faq-sobre-acuerdo-gibraltar.html?faqId=b4a21ad7957af910VgnVCM100000dc381e0aRCRD
+    ; keine Bestätigung konkreter Betriebsphase durch Abrufdatum. Hauptseite erneut vollständig abgerufen:
+    Seitenstand 22.07.2026. Vorläufige Abkommensanwendung seit 15.07.2026 durch gesonderte spätere Regierungsmitteilung
+    belegt, endgültige Zollphase dadurch nicht bewiesen.'
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-junta-maro-authorisation2026
+  title: Preguntas frecuentes sobre Espacios protegidos – Maro-Cerro Gordo
+  URL: https://www.juntadeandalucia.es/medioambiente/portal/servicios/servicio-informacion-atencion-ciudadania/preguntas-frecuentes/espacios-protegidos
+  note: Abschnitt Genehmigung Sporttauchen/Ankern, Zuständigkeit Málaga/Granada und abgegrenzte Ankerzonen.
+    Kein aktuelles vollständiges Zonenkataster.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-eu-ucc-da-consolidated-20261101
+  title: Delegierte Verordnung (EU) 2015/2446 – konsolidierte Fassung vom 1. November 2026
+  URL: https://publications.europa.eu/resource/celex/02015R2446-20261101
+  note: Amtlicher Publikationsdienst, englischer XHTML-Volltext. Art. 81, 136, 139, 141, 163, 165, 212–218
+    elektronisch gelesen. Konsolidierung ist Dokumentationshilfe; authentische Änderungsrechtsakte gehen
+    vor.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-eu-pleasure-craft-guidance-20260430
+  title: Guidance Note for Pleasure Craft – 30 April 2026
+  URL: https://taxation-customs.ec.europa.eu/document/download/8c62e3be-807f-4607-bb1e-9ff46db7d97e_en?filename=Guidance_pleasure_craft.pdf
+  note: EU-Kommission TAXUD, PDF-Seiten 7 und 13–15; Fragen 16–21 und 26. Erläuternder, nicht rechtsverbindlicher
+    Leitfaden; gegen UZK-DA-Konsolidierung gegengeprüft.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-eu-schengen-consolidated-20251012
+  title: Schengener Grenzkodex – konsolidierte Fassung vom 12. Oktober 2025
+  URL: https://publications.europa.eu/resource/celex/02016R0399-20251012
+  note: Amtlicher XHTML-Volltext; Art. 5 und Anhang VI Nr. 3.2.4–3.2.6. Kein Nachweis örtlicher balearischer
+    Öffnungszeiten oder elektronischer Yacht-Meldewege.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-sasemar-navtex-web-20261207
+  title: NAVTEX y avisos a navegantes – veröffentlichter Stationsplan
+  URL: https://www.salvamentomaritimo.es/mejora-tu-seguridad/control-y-servicios-en-la-mar/navtex-y-avisos-a-navegantes
+  note: Vollständige amtliche Webseite am 07.12.2026 gelesen; Tarifa und Valencia/Cabo la Nao, Sprach-/Frequenz-/Kennungs-,
+    Wetter- und Warnungstabellen. Kein fachliches Ausgabedatum ausgewiesen.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-sasemar-tiempo-web-20261207
+  title: El tiempo – Küstenfunk- und NAVTEX-Sendepläne
+  URL: https://www.salvamentomaritimo.es/mejora-tu-seguridad/navegacion-de-recreo/antes-de-zarpar/el-tiempo
+  note: 'Vollständige amtliche Webseite am 07.12.2026 gelesen; UKW-Tabelle: Huelva/Cádiz/Tarifa/Málaga
+    und Cabo de Gata/Melilla/Cartagena/Cabo la Nao, Zeiten, Arbeitskanäle und Ankündigung auf 16. Kein
+    fachliches Ausgabedatum ausgewiesen; CCS sind andere Stellen.'
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-imo-gibrep-msc300-87
+  type: report
+  title: 'Resolution MSC.300(87): GIBREP amendments'
+  author:
+  - literal: International Maritime Organization
+  URL: https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.300%2887%29.pdf
+  issued:
+    date-parts:
+    - - 2010
+      - 5
+      - 17
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: 'Vollständiges Original-PDF gelesen: Anhang Ziffern 1–5, Meldekategorien, Gebiet, Eintritt/Abfahrt/Änderungen,
+    Inhalt und Kanäle. Wirksam 01.12.2010; kein Beweis der Vollständigkeit heutiger VTS-Regeln.'
+- id: src-gibraltar-provisional-20261001
+  type: webpage
+  title: Ministry for Transport represents Gibraltar at Connecting Europe Days 2026 – 732/2026
+  author:
+  - literal: HM Government of Gibraltar
+  URL: https://www.gibraltar.gov.gi/press-releases/ministry-for-transport-represents-gibraltar-at-connecting-europe-days-2026-7322026-12404
+  issued:
+    date-parts:
+    - - 2026
+      - 10
+      - 1
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: 'Vollständiger Mitteilungstext gelesen: vorläufige Anwendung seit 15.07.2026. Kein vollständiger
+    Yacht-Grenzablauf.'
+- id: src-gibraltar-customs-start-20260904
+  type: webpage
+  title: 'Transitional Arrangements: Refunds for Goods Dispatched Before 15 July 2026'
+  author:
+  - literal: HM Government of Gibraltar
+  URL: https://www.gibraltar.gov.gi/press-releases/transitional-arrangements-refunds-for-goods-dispatched-before-15-july-2026-12311
+  issued:
+    date-parts:
+    - - 2026
+      - 9
+      - 4
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: 'Mitteilung vollständig gelesen: Beginn des neuen Zoll-/Steuerregimes 15.07.2026, Art.269(1) und
+    Waren-Rückerstattungsverfahren. Keine pauschale Übertragung auf die vorübergehende Verwendung von
+    Yachten.'

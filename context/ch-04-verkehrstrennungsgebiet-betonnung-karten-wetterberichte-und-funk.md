@@ -1,8 +1,8 @@
 ---
-source_commit: c40a888713898856cc292df63f10c8d0dd603f38
-source_digest: 038f67d8e67510b1e2f2f07045e9a00c79e174a96d101d3e2d4806cb61c4f18f
+source_commit: b4b1c8be05f379e599de0bd54dcb21bb794b4950
+source_digest: 85b8eef9ed3928a7b227ccce03a8c2c6ffe4d6ccf6eb4118907c8a534340794b
 ---
 
-Verkehrstrennung mit Kielrichtung beim Queren und Behinderungsverbot; GIBREP-Fahrzeuggruppen und Grenzlängengrade, Kanäle2025 nicht als heutiger Vollplan. GibraltarVTS von Hafen-/Personeneinreise getrennt. PortRules6.August2026 mit direktem Marinaanlauf und elektronischer Erklärung;5kn nur abgegrenzte Bereiche. IALARegionA, saisonale Almadrabas. Acht Feuer November2025, EuropaPoint18sm, keine Betriebszusage. Zwei offene Fachgruppen: aktueller vollständiger VTS-/Meldeplan und Funk-/SAR-Betriebsplan.
+4.1 IMO-Original MSC.300(87) gelesen; Meldekategorien präzisiert, Abfahrts-/Änderungsmeldungen, Meldeinhalt und Zusatzkanäle ergänzt. Heutiger vollständiger Yacht-GIBREP/VTS-Abgleich bleibt offen. 4.5 veröffentlichte NAVTEX-Pläne Tarifa G/T und Valencia X/M nach Sprache/Frequenz/Zeiten sowie UKW-Küstenfunk entlang der Route ergänzt. Küstenfunk Tarifa83 ist nicht CCS Tarifa10. Undatierte Webseiten, gelesen07.12.2026; kein Live-Betriebsnachweis. Wetterplanbefund im Buchumfang erledigt, kein neuer SAR-Vollabgleich.
 
-Sachliche eigenständige Herausgebersprache im Präsens, keine Einzelzitate. Interne Belege in research/belegzuordnung-2026-12-07.yml; einziges Endverzeichnis mit23 Recherchequellen. Keine Autorenfreigabe, Übernahme oder Veröffentlichung.
+Aktueller Bericht: editorial/costa-quellenabgleich-2026-12-07.md

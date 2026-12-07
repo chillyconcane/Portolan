@@ -1,8 +1,8 @@
 ---
-source_commit: c40a888713898856cc292df63f10c8d0dd603f38
-source_digest: 668330220a63281bf6a7daac5d0bb6365560d5bf8858cbb109d0dd61fa54457a
+source_commit: 4098fdbcc4a34a9faa7e5fab03ee9a9c03088c2d
+source_digest: 7e024e9cf4c800f14cb37e36bb03c894fc0fa81eee7eb9363948a456d242b292
 ---
 
-Orca-Interaktionen statt unterstelltem Angriffswillen; amtliche Empfehlungen1.April2026 mit besonderer VorsichtApril–Oktober, bei Interaktion sicher Richtungflacher/Küste, Besatzungschützen, keine schädigendenAbwehrmittel, Kanal16melden. SaisonalesWalbeobachtungsverbot im bezeichneten GebietMärz–August getrennt vom allgemeinenBefahren. AlboránMeeresreserve1650ha von größerer ovalerFischereireservegetrennt;CaboGata undMaroCerroGordo. Ein offener Fachpunkt: vollständige aktuelleYacht-Nutzungsregeln. MilitärischeSperren,Wracks,Kabel undSchwojraum ohneunbestätigteheutigeGrenzen.
+Orca-Vorsichtshinweise April2026 und Walbeobachtungsregeln bleiben von allgemeinem Befahren getrennt. Alborán-Meeresreserve und Fischereischutzgebiet, Cabo de Gata und Maro-Cerro Gordo mit verschiedenen Zuständigkeiten. Neu: Genehmigung/Zuständigkeit für Ankern und Tauchen in Maro-Cerro Gordo; konkrete Zonen und vollständiger Abgleich aller Schutzgebiete offen. Militärische Sperren, Wracks, Leitungen und Schwojraum ohne unbestätigte aktuelle Grenzen.
 
-Sachliche eigenständige Herausgebersprache im Präsens, keine Einzelzitate. Interne Belege in research/belegzuordnung-2026-12-07.yml; einziges Endverzeichnis mit23 Recherchequellen. Keine Autorenfreigabe, Übernahme oder Veröffentlichung.
+Aktueller Restpunktbericht: editorial/restpunkte-umgebung-2026-12-07.md. Quellenverzeichnis: 28 Einträge. Keine neue Freigabe.

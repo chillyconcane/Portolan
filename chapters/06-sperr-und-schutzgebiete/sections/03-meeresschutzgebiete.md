@@ -21,6 +21,8 @@ Meeresreserve, Fischereischutzgebiet und Naturpark getrennt; Yacht-Nutzungsregel
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+Nachprüfung 07.12.2026: `research/restpunkte-umgebung-2026-12-07.md`; aktueller Befundstand `editorial/restpunkte-umgebung-2026-12-07.yml`.
+
 Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/kapitel-06-pruefung-2026-12-07.md.
 
 ## Manuskript
@@ -29,6 +31,6 @@ Meeresschutzgebiete, Fischereischutzgebiete und Naturparke können unterschiedli
 
 Bei der Isla de Alborán umfasst die Meeresreserve etwa 1.650 ha. Sie reicht bis eine Seemeile um die Insel und schließt außerdem einen Kreis von einer halben Seemeile um die Untiefe Piedra Escuela ein. Innerhalb bestehen streng geschützte Teilbereiche. Die größere Fischereischutzzone ist ein gesondertes Gebiet mit eigener Abgrenzung (amtlicher Informationsstand abgerufen am 7. Dezember 2026).
 
-Bei Cabo de Gata-Níjar bestehen Meeresreserve und Naturpark mit unterschiedlichen Zuständigkeiten und Zonierungen. Eine Fischerei- oder Tauchregel für eine Teilzone erlaubt keine allgemeine Aussage über die Nutzung der gesamten Küste. Entsprechendes gilt für den Meeresteil von Maro-Cerro Gordo.
+Bei Cabo de Gata-Níjar bestehen Meeresreserve und Naturpark mit unterschiedlichen Zuständigkeiten und Zonierungen. Eine Fischerei- oder Tauchregel für eine Teilzone erlaubt keine allgemeine Aussage über die Nutzung der gesamten Küste. Für den Meeresteil von Maro-Cerro Gordo nennt die zuständige andalusische Verwaltung eine Genehmigungspflicht für Sporttauchen und Ankern. Zuständig sind je nach Teilgebiet die territorialen Stellen in Málaga für Nerja beziehungsweise Granada für Almuñécar. Ankern ist auf die dafür ausgewiesenen Zonen beschränkt; eine beliebige Sandfläche genügt nicht. Die konkrete Lage und aktuelle Nutzbarkeit dieser Zonen sind vorab zu bestätigen.
 
 **Aktuelle Anker-, Befahrens- und gegebenenfalls Landgangsregeln für den gewählten Platz müssen vor dem Anlaufen bestätigt sein.** Für die genannten Schutzgebiete liegt hier noch keine vollständige Yacht-Nutzungsprüfung sämtlicher Zonen vor. Aus einer hellen Sandfläche oder der Anwesenheit anderer Boote darf deshalb keine Erlaubnis abgeleitet werden. Auch Kette und Schwojkreis dürfen empfindliche Meereslebensräume nicht beeinträchtigen.

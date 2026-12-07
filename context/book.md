@@ -1,8 +1,8 @@
 ---
-source_commit: c40a888713898856cc292df63f10c8d0dd603f38
-source_digest: 85e7b4caba7cc97538921e4f890692ccab90d989b1a8caffe5ed219f2dc3f927
+source_commit: b4b1c8be05f379e599de0bd54dcb21bb794b4950
+source_digest: dc925e187f8cf4449b90a45ff6a12734729c1d455c185f6341c9016c3f46e0e0
 ---
 
-Überblicksband der spanischen Südküste und Nordseite der Straße von Gibraltar. Thematische Grundlagen statt örtlicher Hafenansteuerungen; sechs Kapitel über Gebrauch, Wetter, Strom/Wasserstand, Verkehrsführung/Informationen, Formalitäten und Schutz-/Sperrgebiete. Alle28Abschnitte eigenständig nach dem gemeinsamen Regelwerk überarbeitet.23Recherchequellen, interne Belegzuordnung und einzigesEndverzeichnis.22Abschnitte zurAutorenprüfung, sechs inRevision. Sechs offene Fachgruppen inKapitel4–6: heutigerVTS-/Meldeplan, Funk-/SAR-Plan, spanischeSeegrenzabfertigung, konkreteZollanwendung, grenzüberschreitenderGibraltarSpanienAblauf, Schutzgebiets-Yachtregeln. Keine Autorenabschlüsse, Übernahme oder Veröffentlichung.
+Costa del Sol – Reviergrundlagen zwischen Cabo Trafalgar und Cabo de Palos. Quellenabgleich 07.12.2026: vier Abschnitte 4.1/4.5/5.1/5.2 ergänzt. Zwei von sechs Gruppen im dargestellten Umfang erledigt: veröffentlichte Wetterfunkpläne und gemeinsame EU-Zollbedingungen. Vier offen: heutiger GIBREP/VTS-Vollplan, örtliche spanische Yacht-Grenzabfertigung, Gibraltar-Yachtverfahren/endgültige Zollphase, Schutzgebietszonen. Keine Veröffentlichung, Übernahme oder neue Satz-/Druckkontrolle.
 
-Korrekturen: Tidenhub vonHöhen getrennt; EuropaPoint18sm; PortRulesAugust2026 statt2025;Orca-VorsichtApril–Oktober2026;Crew/Flagge/Ansässigkeit/Zoll getrennt;keine pauschaleAnkererlaubnisaufSand.
+Aktueller Bericht: editorial/costa-quellenabgleich-2026-12-07.md
