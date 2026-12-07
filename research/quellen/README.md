@@ -8,17 +8,30 @@ Die Erstfassung stammt aus der Quellenauswertung des Buchs „Adria“ (Stand 29
 
 | Stufe | `authority` | Bedeutung |
 |---|---|---|
-| Hauptquellen | `primary` | NGA Pub. 131, Pub. 132 und die List of Lights (PDFs im Google Drive unter Privat/Segeln). Grundlage für Recherche und Einarbeitung ins Buch. |
+| Hauptquellen | `primary` | NGA Pub. 131, Pub. 132, Pub. 140 und die List of Lights (PDFs im Google Drive unter Privat/Segeln). Grundlage für Recherche und Einarbeitung ins Buch. |
 | Amtliche Stellen | `official` | Behörden, Hydrographie, Schutzgebiete, Tourismusverbände. Für aktuelle Regeln, Gebühren und Schutzzonen vorrangig. |
 | Ergänzend | `supplementary` | Revierportale, Datenbanken, Charter, Presse, Reiseseiten. Zum Abgleich und für Hinweise; nicht amtlich, nicht zur Navigation. |
 
-Die Hauptquellen sind von 2011. Angaben, die sich ändern (Liegeplätze, Gebühren, Vorschriften, Kontakte), werden mit einer amtlichen oder ergänzenden Quelle neueren Datums abgeglichen. Bei Widerspruch zu Leuchtfeuern und Seezeichen gilt die List of Lights.
+Für neue Recherche sind die neueren vorhandenen Fassungen zu verwenden:
+
+| Werk | Vorhandene Ausgabe und Stand | Quellenkennung |
+|---|---|---|
+| Pub. 131 | 19. Auflage 2025, berichtigt bis 5.7.2025 | `nga-pub-131-2025` |
+| Pub. 132 | 16. Auflage 2020, berichtigt bis 6.4.2024 | `nga-pub-132-2020` |
+| Pub. 140 | 16. Auflage 2017, berichtigt bis 1.9.2018 | `nga-pub-140-2017` |
+| Pub. 113 / List of Lights | November 2025, Informationsstand 15.11.2025 | `list-of-lights-2025` |
+
+Die PDFs liegen im Google Drive unter Privat/Segeln; die Ablage von Pub. 140 und der List of Lights wurde vom Benutzer am 7.12.2026 bestätigt. Dateinamen und öffentliche Archivquellen stehen in `quellen.yml`. Die älteren Einträge von 2011 bleiben als historische Belegstände erhalten. Ihre Verwendungszahlen werden nicht auf neue Ausgaben übertragen; eine Quellenaktualisierung ist keine erneute Faktenprüfung der Bücher.
+
+Pub. 140 ergänzt die Enroute-Bände mit allgemeinen und länderbezogenen Planungsinformationen. Sein Berichtigungsstand 2018 belegt keine heutigen Vorschriften. Die List of Lights wird laut NGA monatlich aktualisiert; November 2025 ist der hier geprüfte verfügbare Stand, keine bestätigte Ausgabe 2026.
+
+ Angaben, die sich ändern (Liegeplätze, Gebühren, Vorschriften, Kontakte), werden mit einer amtlichen oder ergänzenden Quelle neueren Datums abgeglichen. Für Leuchtfeuer und Seezeichen die neuere vorhandene List of Lights heranziehen und mit aktuellen amtlichen Berichtigungen und Warnnachrichten abgleichen.
 
 ## Übersicht
 
 | Bereich | Quellen | Beispiele |
 |---|--:|---|
-| Gedruckte Quellen und PDF-Werke | 6 | NGA Pub. 131 und 132, List of Lights, HHI Adriatic Sea Pilot, Imray Adriatic Pilot |
+| Gedruckte Quellen und PDF-Werke | 10 | NGA Pub. 131, 132 und 140, List of Lights (einschließlich historischer Ausgaben), HHI Adriatic Sea Pilot, Imray Adriatic Pilot |
 | Behörden und amtliche Stellen | 18 | Narodne novine, gov.si, Plovput, DHMZ, MMPI, Seeverwaltungen Montenegro und Albanien |
 | National- und Naturparks | 9 | Telašćica, Brijuni, Mljet, Kornati, Krka, Tremiti |
 | Tourismusverbände | 9 | Istrien, HTZ, Turismo FVG, Dubrovnik |

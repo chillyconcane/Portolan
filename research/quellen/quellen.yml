@@ -5,6 +5,7 @@
 # und zu Tunesien und Libyen sowie Marokko und Algerien, Kapitel 1 (Stand 3.12.2026),
 # und zu den vier Bänden Italien und Malta, Kapitel 1 (Stand 3.12.2026);
 # Pub. 132, Ausgabe 2020, und Pub. 131, Ausgabe 2025, ergänzt am 3.12.2026.
+# Pub. 140 (2017, Stand 1.9.2018) und List of Lights (November 2025) ergänzt am 7.12.2026.
 #
 # authority:
 #   primary        Hauptquelle für Recherche und Einarbeitung ins Buch
@@ -67,7 +68,30 @@ sources:
     location: "Google Drive, Privat/Segeln: list_of_lights.pdf"
     url: https://msi.nga.mil/Publications/NGALOL
     terms: "US-Regierungswerk, gemeinfrei; Ausgabe 2011, geprüft am PDF (2.12.2026); vor Übernahme auf Aktualität prüfen"
+    note: "Historischer Belegstand. Für neue Recherche list-of-lights-2025 verwenden; frühere Verwendungen sind damit nicht erneut geprüft."
     used_in: {revier-adria: 0, tunesien-und-libyen: 2, marokko-und-algerien: 2, sizilien-und-malta: 2, tyrrhenisches-meer: 2, sardinien: 2, ligurien-und-toskana: 2}
+  - id: list-of-lights-2025
+    name: "NGA Pub. 113, List of Lights, Radio Aids and Fog Signals, November 2025"
+    kind: print
+    category: leuchtfeuerverzeichnis
+    authority: primary
+    location: "Google Drive, Privat/Segeln: List of Lights - PUB113 November 2025.pdf"
+    url: https://web.archive.org/web/20251211090419id_/https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA/LoL/NGA_LoL_Pub113.pdf&type=view
+    coverage: Westküsten Europas und Afrikas, Mittelmeer einschließlich Adria, Schwarzes Meer und Asowsches Meer
+    terms: "US-Regierungswerk, gemeinfrei; Ausgabe November 2025, Informationsstand 15.11.2025 laut Vorwort; am PDF geprüft am 7.12.2026 (475 Seiten)."
+    note: "Nachfolger des hier vorhandenen Stands 2011; für neue Recherche vorziehen. NGA aktualisiert monatlich; keine bestätigte Ausgabe 2026. Ablage in Google Drive vom Benutzer am 7.12.2026 bestätigt, nicht über Drive-Zugriff geprüft. Aktuelle Quelle: https://msi.nga.mil/Publications/NGALOL"
+    used_in: {}
+  - id: nga-pub-140-2017
+    name: "NGA Pub. 140, Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas, 16. Aufl. 2017"
+    kind: print
+    category: seehandbuch
+    authority: primary
+    location: "Google Drive, Privat/Segeln: Sailing Directions - Planning Guide North Atlantic Ocean and Adjacent Seas PUB140 2017.pdf"
+    url: https://web.archive.org/web/20181016024428id_/https://msi.nga.mil/MSISiteContent/StaticFiles/NAV_PUBS/SD/Pub140/Pub140bk.pdf
+    coverage: Nordatlantik und angrenzende Meere einschließlich Mittelmeer; allgemeine und länderbezogene Planungsinformationen als Ergänzung zu den Enroute-Bänden
+    terms: "US-Regierungswerk, gemeinfrei; berichtigt bis 1.9.2018 (NtM 35/2018), geprüft am PDF am 7.12.2026 (746 Seiten)."
+    note: "Keine aktuelle Rechts- oder Verfahrensauskunft: veränderliche Angaben mit heutigen zuständigen Stellen abgleichen. Neuere frei verfügbare Ausgabe nicht bestätigt. Ablage in Google Drive vom Benutzer am 7.12.2026 bestätigt, nicht über Drive-Zugriff geprüft."
+    used_in: {}
   - id: hhi-adriatic-sea-pilot
     name: "HHI (Hydrographisches Institut Kroatien), Adriatic Sea Pilot, Nachträge"
     kind: print
