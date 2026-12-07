@@ -64,3 +64,7 @@ Die 64 fehlenden Ortspositionen werden separat geführt; sie sind keine 64 zusä
 - Lesefassungen außerhalb des Buchbranches unter `/tmp/istrien-prueffassung/` (DOCX) und `/tmp/istrien-lesefassung.pdf` (Ersatzschrift). DOCX elektronisch auf genau ein Quellenverzeichnis, keine sichtbaren Prüf-/Zitiermarker und vorhandene Bilder geprüft.
 
 Ergebnisstufen: Struktur/Sprachlektorat/Schlusskorrektur im ausgewiesenen redaktionellen Umfang bestanden; fachlicher Abschluss unvollständig. Technischer Erfolg ist keine Autorenfreigabe oder Veröffentlichung. Keine Codeänderungen.
+
+## Nachtrag: OSM-Positionsabgleich
+
+Eine der 64 bisherigen Positionslücken über den vorhandenen OSM-Export vom 06.12.2026 ergänzt: Marina Nautica in Novigrad, ausschließlich Übersichtspunkt. Aktuell 27 Positionen und 63 weiterhin offene Live-Abgleiche; 17 Recherchequellen einschließlich OSM-Attribution. Einzelheiten und Zugriffshürden: editorial/osm-positionsabgleich-istrien-2026-12-07.md. Die übrigen fachlichen und Satzhemmnisse bleiben unverändert.

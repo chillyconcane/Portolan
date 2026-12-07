@@ -1,0 +1,21 @@
+date: '2026-12-07'
+attempts:
+- host: overpass-api.de
+  result: HTTP 502, ausdrücklich ausgelastete Worker/Warteschlange
+  domain_block_not_established: true
+- host: overpass.kumi.systems
+  result: Nach Korrektur eines anfänglichen QL-Syntaxfehlers keine auswertbare JSON-Antwort
+  domain_block_not_established: true
+- host: overpass.private.coffee
+  result: 'HTTP 200 mit OSM3S-Laufzeitfehler: Datenbank-Unix-Socket fehlt; kein JSON-Datensatz'
+  domain_block_not_established: true
+- host: nominatim.openstreetmap.org
+  result: 'Tunnel connection failed: 403 Forbidden'
+- host: api.openstreetmap.org
+  result: 'Tunnel connection failed: 403 Forbidden'
+- host: overpass.nchc.org.tw
+  result: 'Tunnel connection failed: 403 Forbidden'
+- host: photon.komoot.io
+  result: 'Tunnel connection failed: 403 Forbidden'
+note: Tunnel-403 ohne Richtlinienabgleich keine abschließende Ursache. Kein Google-Dienst
+  verwendet; kein Google-Schlüssel nötig oder gelesen.

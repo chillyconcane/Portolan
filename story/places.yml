@@ -548,6 +548,15 @@ places:
   aliases:
   - Marina Nautica (Novigrad)
   short: Im Band als Marina im Abschnitt 5.4 behandelt.
+  position:
+    lat: 45.3204155
+    lon: 13.562522
+    source: estimate
+    note: 'Marina-Übersichtspunkt aus der Ausdehnung des eindeutig zugeordneten OSM-Ways
+      733182286 (leisure=marina, name=Marina Nautica, Novigrad). Mittelpunkt des Begrenzungsrechtecks,
+      keine Einfahrt oder Navigationsposition; Genauigkeit unbekannt. Gespeicherter
+      OSM-Abruf 06.12.2026, Zuordnung 07.12.2026. © OpenStreetMap-Mitwirkende, ODbL
+      1.0; https://www.openstreetmap.org/way/733182286 ; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-rt-zub
   name: Rt Zub
   kind: Kap

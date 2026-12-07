@@ -409,3 +409,53 @@ checks:
   report: editorial/initialisierung-istrien-2026-12-07.md
   note: Neun wesentliche fachliche Gruppen und eine endgültige Satz-/Layoutaufgabe offen. Belegter Quellenumfang im Bericht; keine Veröffentlichungsreife.
   notes: 10
+- id: pr-016
+  kind: analysis:places
+  scope:
+  - book
+  date: '2026-12-07'
+  result: incomplete
+  time: '18:10'
+  commit: 193dc109707d77128e435e837fca4e7c496336dd
+  digests:
+    sec-01-01-ueberblick: sha256:bc09599502906c5d
+    sec-01-02-porto-buso: sha256:c765674753fded58
+    sec-01-03-grado: sha256:23d5a5188f88dde6
+    sec-01-04-kueste-von-grado-bis-punta-sdobba: sha256:c9e008c76baa6204
+    sec-01-05-punta-sdobba-und-golfo-di-panzano: sha256:e9001cccd2eaeda0
+    sec-01-06-monfalcone: sha256:0a6654fe66753c6d
+    sec-02-01-sistiana-bis-barcola: sha256:4d69157c5d5cbb90
+    sec-02-02-porto-di-trieste: sha256:d93574bee267e92d
+    sec-02-03-baia-di-muggia: sha256:d3cea3d3b6c329bb
+    sec-03-01-koperski-zaliv: sha256:7366a9695bcb7d9b
+    sec-03-02-koper: sha256:2f2a6ae5601ebdf9
+    sec-03-03-izola: sha256:601765bb8f7440f6
+    sec-03-04-anlaufen-sloweniens: sha256:e883a1b6b714ae39
+    sec-04-01-piranski-zaliv: sha256:52da8c251e5f55b8
+    sec-04-02-piran: sha256:048bba29f31c4f31
+    sec-04-03-portoroz: sha256:33941f639cc66275
+    sec-05-01-rt-savudrija: sha256:c986b65514962b49
+    sec-05-02-umag: sha256:db962f64abe30fd5
+    sec-05-03-luka-dajla: sha256:763883f3fbcc4977
+    sec-05-04-novigrad: sha256:379437bf3b5329f2
+    sec-05-05-luka-mirna: sha256:6c758b66e82304c9
+    sec-06-01-kueste-von-rt-zub-bis-porec: sha256:f1f27bc28503d67e
+    sec-06-02-luka-porec: sha256:5b9f00d50d94a04f
+    sec-06-03-kueste-von-porec-bis-zum-limski-kanal: sha256:2f4466bab2c011d7
+    sec-07-01-limski-kanal: sha256:4137a9a6b2d3b24b
+    sec-07-02-luka-rovinj: sha256:4f98048f97b1dc98
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:5635a66c91ed68d9
+    sec-08-01-brijuni: sha256:7083059386e3a2e7
+    sec-08-02-fazanski-kanal: sha256:a31e26cf16b8d9aa
+    sec-08-03-fazana-und-kueste-bis-rt-barbariga: sha256:17f17a3fa8e5af40
+    sec-09-01-ueberblick: sha256:8c6332a2d1492e4d
+    sec-09-02-ansteuerung: sha256:7721747545bba53c
+    sec-09-03-hafen: sha256:24ee1454dc74c156
+    sec-09-04-ankern-und-sperrgebiete: sha256:df9dc55d03fe2084
+    sec-10-01-westkueste-istriens-im-ueberblick: sha256:2eb55f5e58c8004e
+    sec-10-02-rt-kamenjak: sha256:0ba3b4c1401bd395
+    sec-10-03-medulinski-zaljev: sha256:a0402eae60214245
+    sec-10-04-rt-marlera: sha256:ef607be13a6a832a
+  report: editorial/osm-positionsabgleich-istrien-2026-12-07.md
+  note: 'OSM-Zuordnung der 64 Positionslücken: ein eindeutig passender gespeicherter OSM-Treffer, 63 Live-Abgleiche wegen Zugriffs-/Betriebsfehlern unvollständig. Lokaler Geometrieabgleich, kein kostenpflichtiger KI-Hintergrundlauf; übrige Faktenprüfung nicht ersetzt.'
+  notes: 63

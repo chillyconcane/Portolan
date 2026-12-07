@@ -225,3 +225,16 @@ references:
       - 7
   note: Geltungsbereich, Teilnahmeschwellen, Meldung eine Stunde vorher, Hörwache
     und Funkkanäle direkt gelesen.
+- id: src-osm-marina-nautica-2026
+  type: dataset
+  title: 'OpenStreetMap: Marina Nautica, Novigrad (Daten unter ODbL 1.0)'
+  author:
+  - literal: © OpenStreetMap-Mitwirkende
+  URL: https://www.openstreetmap.org/way/733182286
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 6
+  note: 'Gespeicherter Kartenausschnitt vom 06.12.2026, Zuordnung geprüft 07.12.2026.
+    Berechneter Übersichtspunkt, keine Einfahrt. Lizenz: https://www.openstreetmap.org/copyright'

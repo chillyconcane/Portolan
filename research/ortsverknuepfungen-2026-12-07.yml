@@ -972,11 +972,6 @@ missing_positions:
   status: missing
   reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
     Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
-- place_id: pl-marina-nautica
-  name: Marina Nautica
-  status: missing
-  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
-    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
 - place_id: pl-marina-porec
   name: Marina Poreč
   status: missing
@@ -1143,3 +1138,8 @@ missing_positions:
   reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
     Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
 updated: '2026-12-07'
+supplemental_position_reviews:
+- place_id: pl-marina-nautica
+  source: research/osm-koordinaten-2026-12-07/zuordnungen.yml
+  reviewed_on: '2026-12-07'
+  status: OSM-Übersichtspunkt, source estimate, keine Autorenbestätigung
