@@ -21,3 +21,8 @@ Vorhandenes Manuskript 5.1 vollständig überarbeitet und linear geprüft. Sämt
 - b-001: Amtlich konsolidierte Besuchs-/Einreise-/Zoll-/Schiffsanforderungen aller sechs Länder für konkrete Anwendungsfälle nicht vollständig nachgewiesen; keine vollständige Faktenprüfung.
 
 Offene Befunde: 1. Keine Abschlüsse, keine Übernahme, keine Veröffentlichung. Kapitel insgesamt nicht übernahmereif.
+
+
+## Fortschreibung der Schengen-Systematik
+
+Kapitel inzwischen nach Fahrtverlauf/Schengen-Raum, individuellem Crewstatus und getrennten Schiffs-/Zollfragen überarbeitet. Aktuelle Prüfung: kapitel-5-schengen-nachpruefung-2026-12-07.md. Keine neue pauschale Faktenfreigabe.

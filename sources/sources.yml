@@ -1003,3 +1003,66 @@ references:
   note: "Archivierte Behördenfassung vom 30.1.2023, Seitenstand 1.6.1983; insbesondere Kielrichtung beim Queren und Begriff Einbahnweg direkt gelesen. Gegenabgleich mit kroatischem Art. 13 (NN 52/2025 und Änderung NN 40/2026); keine behauptete Live-Abfrage der heutigen ELWIS-Seite. SHA-256 41378e664a4200cab3293e584847319096e76b3f156e0ba89897d5afec1d81b3."
   gw:
     kind: web
+
+- id: src-eu-travel-citizens-2025
+  type: webpage
+  title: Travel documents for EU nationals
+  URL: https://web.archive.org/web/20251229105359id_/https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Archivfassung vom 29.12.2025; Seitenprüfung laut Herausgeber 3.7.2025. Amtliche
+    Reiseinformation, keine heutige Live-Abfrage. Übertragene Antwort gzip-dekomprimiert
+    und Fachtext gelesen. SHA-256 der übertragenen Antwort 402df2e7caba57315f9bab26ef76b038719bec4ae114bbbe6163bdf125df5727.
+  gw:
+    kind: web
+
+- id: src-eu-travel-non-eu-2025
+  type: webpage
+  title: Travel documents for non-EU nationals
+  URL: https://web.archive.org/web/20251229094135id_/https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_en.htm
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Archivfassung vom 29.12.2025; Seitenprüfung laut Herausgeber 10.6.2025. Schengen-Länder
+    und gewöhnliche Kurzaufenthalte; keine vollständige Einreiseauskunft für Nicht-Schengen-Staaten.
+    Übertragene Antwort gzip-dekomprimiert und Fachtext gelesen. SHA-256 der übertragenen
+    Antwort f382a9be5e9cc429ffbef262f9d9c28045e3eb8f0e13cfd9c445286a0887b192.
+  gw:
+    kind: web
+
+- id: src-schengen-code-2024
+  type: legislation
+  title: Schengen Borders Code, Regulation (EU) 2016/399, consolidated 10 July 2024
+  URL: https://web.archive.org/web/20251010100029id_/https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0399-20240710
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Konsolidierung 10.7.2024, archiviert 10.10.2025. Art. 2, 3, 6 und Anhang VI
+    3.2.4–3.2.6 direkt gelesen. Keine bestätigte vollständige Rechtskonsolidierung
+    bis Dezember 2026. Übertragene Antwort gzip-dekomprimiert und Fachtext gelesen.
+    SHA-256 der übertragenen Antwort c5069674f66d1a4efc0cdcb4fd548851d1e7a96803cabc74e6138acf348d8b9c.
+  gw:
+    kind: web
+
+- id: src-ucc-2013
+  type: legislation
+  title: Union Customs Code, Regulation (EU) No 952/2013
+  URL: https://web.archive.org/web/20260123162621id_/https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0952
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Ursprüngliche Fassung 2013, archiviert 23.1.2026. Nur Art. 5 Nr. 22–24 und
+    Art. 250 zur begrifflichen Trennung ausgewertet; keine heutige Gebiets-/Fristenliste
+    oder vollständige Yacht-Zollanleitung daraus abgeleitet. Übertragene Antwort gzip-dekomprimiert
+    und Fachtext gelesen. SHA-256 der übertragenen Antwort 58c68a002dd7ebfcccd6d51f87e72a6a9b973b6e5a91eaf3646975d881a72f76.
+  gw:
+    kind: web

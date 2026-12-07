@@ -13,31 +13,63 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Einreise, Schiffsunterlagen und örtliche Anforderungen getrennt und passend zur Route vorbereiten.
+Schengen-Fahrtverlauf, Einreisestatus der Crew sowie Registrierung und Zollstatus des Schiffs getrennt und passend zur Route vorbereiten.
 
 ## Kurzbeschreibung
 
-Vorbereitungscheck für Personen, Schiff und Hafenverfahren; Zuständigkeiten und Grenzen der bisher geprüften Länderinformationen.
+Schengen-Raum und Außengrenzen, Staatsangehörigkeit und Aufenthaltsrecht der Crew; getrennte Prüfung von Flagge, Schiffszulassung, Zollstatus und örtlichen Verfahren.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Abgleich vom 07.12.2026: research/kapitel-3-5-quellenabgleich-2026-12-07.md. Quellenstände und offene Nachweise dort dokumentiert.
+Schengen-Systematik überarbeitet am 07.12.2026; Belege und Grenzen: research/kapitel-5-schengen-2026-12-07.md. Aktuelle Prüfung: editorial/kapitel-5-schengen-nachpruefung-2026-12-07.md.
 
 ## Manuskript
 
-### Personen, Schiff und Route getrennt prüfen
+### Schengen-Raum und Fahrtverlauf
 
-Für einen grenzüberschreitenden Törn reicht die Frage nach der Flagge des Schiffs allein nicht aus. Die Einreise der Menschen an Bord und die Anforderungen an das Fahrzeug betreffen unterschiedliche Unterlagen und Verfahren. Die slowenische Regierung unterscheidet bei der Einreise beispielsweise nach Staatsangehörigkeit und Aufenthaltsrecht; ihre Informationen behandeln auch vorübergehende Kontrollen an inneren Schengen-Grenzen. Aus der Zugehörigkeit eines Landes zum Schengen-Raum darf deshalb nicht ohne Prüfung auf den Wegfall sämtlicher Kontrollen oder Schiffsformalitäten geschlossen werden. [@src-si-entry]
+Italien, Slowenien und Kroatien gehören zum Schengen-Raum. Bosnien und Herzegowina, Montenegro und Albanien gehören nicht dazu. Für die Einreise der Personen an Bord sind deshalb zuerst die tatsächlich angelaufenen Länder und anschließend Staatsangehörigkeit, Aufenthaltsrecht und Reisedokumente jedes Crewmitglieds zu prüfen. Die Flagge der Yacht beantwortet diese Fragen nicht. [@src-eu-travel-non-eu-2025; @src-si-entry]
 
-Zur Vorbereitung gehört eine Liste aller Personen mit den für ihre Einreise erforderlichen gültigen Dokumenten. Davon getrennt werden Registrierung und Eigentums- oder Nutzungsnachweis des Schiffs, Versicherungsunterlagen sowie die für Schiffsführung und Funkbetrieb einschlägigen Nachweise geprüft. Welche Dokumente tatsächlich verlangt werden, ist vor der Reise für das konkrete Schiff und den vorgesehenen Fahrtverlauf mit den zuständigen Stellen abzugleichen. Die folgende Übersicht beschreibt die Vorbereitung; sie ist keine für jedes Land gültige Liste der erforderlichen Dokumente und Verfahren.
+Für private Sportbootfahrten zwischen Häfen der Schengen-Staaten enthält der Schengener Grenzkodex eine besondere Erleichterung: Personen an Bord werden im dort geregelten Regelfall nicht an der Grenze kontrolliert; auch ein Hafen, der keine Grenzübergangsstelle ist, kann angelaufen werden. Kontrollen bleiben nach einer Risikobewertung möglich. Diese Regel ist keine allgemeine Befreiung von Hafen-, Zoll- oder sonstigen Meldepflichten. Vor der Abfahrt sind außerdem vorübergehend wiedereingeführte Grenzkontrollen zu prüfen. [@src-schengen-code-2024, Anhang VI Ziff. 3.2.4; @src-eu-travel-citizens-2025]
+
+Eine Fahrt zwischen Kroatien und Italien ohne Anlauf eines Drittlands ist deshalb anders vorzubereiten als die Einreise von Montenegro nach Kroatien. Im zweiten Fall wird eine Schengen-Außengrenze überschritten. Der vorgesehene Grenzhafen und das Einreiseverfahren sind vorab mit den zuständigen Stellen zu klären. Der Grenzkodex sieht Ausnahmen für das Anlaufen eines anderen Hafens vor, verlangt dafür aber die Einschaltung der Hafen- und Grenzbehörden; ein beliebiger Marinaplatz darf nicht als reguläre Grenzabfertigung vorausgesetzt werden. [@src-schengen-code-2024, Anhang VI Ziff. 3.2.5–3.2.6]
+
+### Staatsangehörigkeit und Aufenthaltsrecht der Crew
+
+Bei gemischten Besatzungen wird jede Person einzeln betrachtet. Ein gemeinsamer Crewlisten-Eintrag, die Staatsangehörigkeit des Skippers oder die Registrierung der Yacht überträgt keine Einreiserechte auf die übrige Besatzung.
+
+| Personengruppe | Für die Törnvorbereitung zu prüfen |
+|---|---|
+| EU-Bürger | Gültiger Reisepass oder Personalausweis; die Freizügigkeit ist von den Regeln für touristische Kurzaufenthalte sonstiger Drittstaatsangehöriger zu unterscheiden. |
+| Weitere Freizügigkeitsberechtigte und ihre Familienangehörigen | Ob entsprechende Rechte aus Abkommen oder dem Familienangehörigenstatus bestehen und welche Dokumente sie belegen. Ein Drittstaatspass allein schließt solche Rechte nicht aus. |
+| Sonstige Drittstaatsangehörige | Reisepass, gegebenenfalls Visum sowie die übrigen Einreisevoraussetzungen; vorhandene Aufenthaltstitel oder Visa sind mit ihrem Geltungsbereich und ihrer Gültigkeit zu berücksichtigen. |
+
+Die Unterscheidung folgt dem Schengener Grenzkodex und den amtlichen Einreiseinformationen. Sie gilt für die Personen unabhängig davon, ob die Yacht in einem EU-Staat oder einem Drittstaat registriert ist. Die Darstellung betrifft private Sportbootreisen; besondere Regeln für berufliche Besatzungen werden nicht daraus abgeleitet. [@src-schengen-code-2024, Art. 2 Nr. 5–6 und Art. 3; @src-eu-travel-citizens-2025; @src-si-entry]
+
+Für die gewöhnlichen Kurzaufenthalte sonstiger Drittstaatsangehöriger gilt grundsätzlich die Grenze von 90 Tagen innerhalb eines Zeitraums von 180 Tagen im gesamten Schengen-Raum. Ein Wechsel von Italien nach Slowenien oder Kroatien beginnt diese Zählung nicht neu. Auch ein kurzer Ausflug nach Montenegro setzt sie nicht zurück. Ein Visum kann den tatsächlich erlaubten Aufenthalt weiter begrenzen. Für längere Aufenthalte, Aufenthaltstitel und Freizügigkeitsrechte gelten die jeweils einschlägigen Regeln; die 90/180-Regel darf deshalb nicht unterschiedslos auf die gesamte Crew angewendet werden. [@src-schengen-code-2024, Art. 6; @src-eu-travel-non-eu-2025; @src-si-entry]
+
+Visa und Aufenthaltstitel sind auch im Hinblick auf die Rückkehr zu prüfen. Die Berechtigung für einen Aufenthalt im Schengen-Raum belegt nicht automatisch die Einreiseberechtigung für Montenegro, Albanien oder Bosnien und Herzegowina. Deren Regeln sind für die betreffende Staatsangehörigkeit gesondert abzugleichen. [@src-eu-travel-non-eu-2025]
+
+### Flagge, Schiffszulassung und Zollstatus
+
+Die Schiffsunterlagen werden getrennt von den Personendokumenten vorbereitet. Dazu gehören die Registrierung und das Recht zur Flaggenführung, Eigentums- oder Nutzungsnachweis, Versicherungsunterlagen sowie die für Schiffsführung und Funkbetrieb einschlägigen Nachweise. Ob die Zulassung und die Nachweise für den geplanten Einsatz ausreichen, ist für das konkrete Schiff und seine private oder gewerbliche Nutzung zu prüfen. Eine EU-Registrierung macht ein drittstaatsangehöriges Crewmitglied nicht zum EU-Bürger; ein EU-Pass ersetzt umgekehrt keine erforderliche Schiffszulassung. [@src-hr-nautics-guidance; @src-web-hr-nautics]
+
+Auch der Zollstatus des Schiffs ist eine eigene Frage. Der Unionszollkodex unterscheidet Unionswaren und Nicht-Unionswaren; diese Einteilung ist keine Einteilung nach der Staatsangehörigkeit der Crew. Registrierung und Flagge allein sind daher kein ausreichender Nachweis, welches Zollverfahren für die Yacht gilt. Vor einer Ein- oder Wiedereinreise sind der Zollstatus und die gegebenenfalls erforderlichen Nachweise oder Verfahren mit der zuständigen Zollbehörde zu klären. Eine vorübergehende Verwendung ist ein eigenes Zollverfahren und folgt nicht automatisch aus dem persönlichen Schengen-Aufenthaltsrecht. [@src-ucc-2013, Art. 5 Nr. 22–24 und Art. 250]
+
+Für die Vorbereitung ergeben sich daraus getrennte Fragen:
+
+| Fahrt und Besatzung | Personen | Schiff |
+|---|---|---|
+| Italien–Slowenien–Kroatien ohne Drittlandsanlauf | Schengen-Regeln, individueller Aufenthaltsstatus und mögliche Kontrollen prüfen. | Registrierung, Nutzungsberechtigung und örtliche Schiffs-/Hafenverfahren prüfen. |
+| Montenegro–Kroatien mit EU-Besatzung | Schengen-Außengrenze und Grenzabfertigung trotz Freizügigkeitsrecht beachten. | Schiffs- und Zollverfahren unabhängig von den EU-Pässen klären. |
+| Kroatien–Italien mit Drittstaatsangehörigen an Bord | Aufenthaltsberechtigung und verbleibende Kurzaufenthaltstage je Person prüfen; die EU-Flagge wäre dafür keine Befreiung. | Aus dem Aufenthaltsstatus der Crew folgt keine Aussage über Zulassung oder Zollstatus der Yacht. |
+
+Eine Crewliste hält die Personen und ihre Dokumente zusammen; die Schiffsmappe enthält die getrennten Fahrzeug- und Nutzungsnachweise. Die folgende Übersicht beschreibt die Vorbereitung und ersetzt keine für jeden Einzelfall geprüfte Liste der erforderlichen Dokumente und Verfahren.
 
 ### Die Anlaufstelle vor der Abfahrt klären
 
 Vor einer Landesgrenze muss feststehen, wo und wie erforderliche Ankunfts- und Abfahrtsmeldungen erfolgen. Dazu gehören die zuständige Stelle, der geeignete Anlaufhafen, Erreichbarkeit und gegebenenfalls verlangte Vorabmeldungen. Ein gebuchter Marinaplatz beantwortet diese Fragen nicht automatisch. Bei einer geänderten Route sind auch die Formalitäten neu zu prüfen.
 
-Für Italien ist neben den allgemeinen Einreise- und Zollfragen die zuständige Capitaneria di porto einzubeziehen. Der Seglerdienst Noonsite kann bei der Suche nach Anlaufstellen und besonderen Fallgestaltungen helfen. Leserberichte dort sind jedoch Erfahrungen einzelner Reisen; sie belegen weder ein allgemein gültiges Verfahren noch dessen unveränderte Fortgeltung. [@src-noonsite-italy]
-
-Für Slowenien sind die Informationen der Regierung zur Einreise und die Angebote der Seeverwaltung getrennt heranzuziehen. Das Koper-VTS-Handbuch behandelt Verkehrs- und Meldeverfahren im VTS-Gebiet; es ist kein Ersatz für die Einreisebestimmungen aller Personen an Bord. [@src-si-entry; @src-si-maritime; @src-koper-vts-manual]
+Für Italien, Slowenien und Kroatien bilden die oben beschriebenen Schengen-Regeln die gemeinsame Grundlage der Personeneinreise. Die zuständigen Hafen- und Seebehörden bleiben für örtliche Verfahren gesondert einzubeziehen, in Italien etwa die Capitaneria di porto. Das Koper-VTS-Handbuch behandelt Verkehrs- und Meldeverfahren im VTS-Gebiet; es ersetzt keine persönlichen Einreisevoraussetzungen. Ergänzende Seglerdienste wie Noonsite können Anlaufstellen nennen, ihre Leserberichte belegen aber kein allgemein gültiges Verfahren. [@src-si-entry; @src-si-maritime; @src-koper-vts-manual; @src-noonsite-italy]
 
 ### Kroatische Unterlagen und Verfahren
 

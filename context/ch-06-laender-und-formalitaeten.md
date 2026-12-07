@@ -1,8 +1,6 @@
 ---
-source_commit: e5c841fd1c51a01096524c68e21f4271cbd0b1c6
-source_digest: 6d22df742f63b537dd771134da39afbfc15a3a10611a0849bed2dc258790605f
+source_commit: 1a987422c7f40878b4c410bd69a4aaefb6bfb4a3
+source_digest: 954488a360735a2282078cef0e80c45baf3255e710622d0c516126b860442958
 ---
 
-5.1 trennt Personen-Einreise, Schiffsunterlagen und örtliche Ankunftsverfahren. Zuständigkeiten und Grenzen für Italien, Slowenien, Kroatien und Montenegro beschrieben; Bosnien und Herzegowina und Albanien benötigen konkrete Hafen-/Grenzabklärung. Keine allgemeingültige Dokumentenliste, keine Befreiung aus Schengen oder Onlinezahlung abgeleitet. Sprachnachprüfung durchgeführt, vollständiger länder-/fallbezogener Behördenabgleich weiterhin offen.
-
-Lektoratskorrektur 07.12.2026 umgesetzt und vollständiges Kapitel erneut nachgelesen. Keine offenen redaktionellen Befunde; fachliche Grenzen siehe aktuellen Kapitelbericht.
+Kapitel 5 nach Schengen-Systematik vereinheitlicht: Italien/Slowenien/Kroatien gemeinsam; Bosnien und Herzegowina, Montenegro und Albanien außerhalb. Private Sportbootregel Anhang VI 3.2.4–3.2.6 vom Grenzkodex, Kontrollerleichterung nicht mit allgemeiner Befreiung von Zoll/Hafenpflichten gleichgesetzt. EU-/weitere Freizügigkeitsberechtigte und sonstige Drittstaatsangehörige getrennt; 90/180 für gewöhnliche Kurzaufenthalte, kein Reset durch Länderwechsel/kurzen Drittlandsbesuch. Flagge/Registrierung, private oder gewerbliche Nutzung, Schiffsunterlagen und Zollstatus separat; Tabellen mit Planungsfällen. Belegte amtliche Inhalte teilweise archiviert, Quellenstand explizit. Aufbau, Sprache und Schlusskorrektur bestanden. Aktueller konsolidierter Rechtsstand und nationale Schiffs-/Zoll-/Hafenverfahren weiterhin nicht vollständig geprüft. Keine formalen Abschlüsse oder Veröffentlichung.

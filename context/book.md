@@ -1,6 +1,6 @@
 ---
-source_commit: 6cf0e0a8a19fe84dae0408e71bb5f94425cf74a2
-source_digest: 89391a42159acee407b70bf9ea23318e8872c61faeecfe66e8a52d810a590c7f
+source_commit: 1a987422c7f40878b4c410bd69a4aaefb6bfb4a3
+source_digest: b2d69404c56d49ea0c786f7c7354766e1fe4b2310870d2f8c23788dabae268cf
 ---
 
 # Das Revier im Überblick
@@ -11,8 +11,10 @@ Kapitel 3 vollständig geprüft und korrigiert, keine offenen Manuskriptbefunde.
 
 Kapitel 4 vollständig geprüft und korrigiert; keine offenen Manuskriptbefunde. 4.1 behandelt aktuelle Warnungen, Sperrflächen, Ankern und freie Kabel-/Leitungsbereiche beim Schwojen. 4.2 unterscheidet Schutzgebietsregeln und Verkehrslenkung, Telašćica als einzelnes Beispiel; Verkehrstrennung mit Einbahnweg, normalen Ein-/Ausfahrten an Enden, Kielrichtung beim Queren, Behinderungsverbot, Vorsicht/Ankern nahe Enden. Art. 13 NN 52/2025 mit Änderung NN 40/2026 und archivierter amtlicher deutscher KVR-Regel 10 abgeglichen. VTS-Verweis mit Kapitel 3 abgestimmt. Alle 15 Manuskriptabsätze belegt bzw. als Empfehlungen eingeordnet. Struktur, Sprache, Schlusskorrektur und Faktenabgleich bestanden. Zur Autorenabnahme bereit; keine formalen Abschlüsse, Drucklayoutprüfung, Übernahme oder Veröffentlichung.
 
-5.1 trennt Personen-Einreise, Schiffsunterlagen und örtliche Ankunftsverfahren. Zuständigkeiten und Grenzen für Italien, Slowenien, Kroatien und Montenegro beschrieben; Bosnien und Herzegowina und Albanien benötigen konkrete Hafen-/Grenzabklärung. Keine allgemeingültige Dokumentenliste, keine Befreiung aus Schengen oder Onlinezahlung abgeleitet. Sprachnachprüfung durchgeführt, vollständiger länder-/fallbezogener Behördenabgleich weiterhin offen.
+Kapitel 5 nach Schengen-Systematik vereinheitlicht: Italien/Slowenien/Kroatien gemeinsam; Bosnien und Herzegowina, Montenegro und Albanien außerhalb. Private Sportbootregel Anhang VI 3.2.4–3.2.6 vom Grenzkodex, Kontrollerleichterung nicht mit allgemeiner Befreiung von Zoll/Hafenpflichten gleichgesetzt. EU-/weitere Freizügigkeitsberechtigte und sonstige Drittstaatsangehörige getrennt; 90/180 für gewöhnliche Kurzaufenthalte, kein Reset durch Länderwechsel/kurzen Drittlandsbesuch. Flagge/Registrierung, private oder gewerbliche Nutzung, Schiffsunterlagen und Zollstatus separat; Tabellen mit Planungsfällen. Belegte amtliche Inhalte teilweise archiviert, Quellenstand explizit. Aufbau, Sprache und Schlusskorrektur bestanden. Aktueller konsolidierter Rechtsstand und nationale Schiffs-/Zoll-/Hafenverfahren weiterhin nicht vollständig geprüft. Keine formalen Abschlüsse oder Veröffentlichung.
 
 Übergreifend sachlicher Fachbuchstil, keine zeitlosen Navigationszusagen aus Tagesmeldungen oder historischen Quellen. Freigaben bleiben getrennt von redaktionellen Prüfungen. Keine neue Veröffentlichung oder Auflage.
 
 Gesamtlektorat mit Korrekturfortschreibung 07.12.2026: b-003/b-004/b-005 in Kapitel 3–5 umgesetzt; alle drei Kapitel vollständig nachgeprüft, keine offenen redaktionellen Befunde dort. Zwei mittlere Vorschläge in Kapitel 1 bleiben offen (Schlussabsatz 1.1 straffen, Dopplungen 1.2/2.2 bündeln). Die frühere wesentliche Einstufung von 1.1 war zu streng und wurde berichtigt; Inhalt richtig, kein Sachfehler. Gesamtlektorat nun mit Hinweisen. Kapitel 5 behält die getrennte fachliche Quellenlücke. Keine Kapitel-1/2-Manuskriptänderungen, formalen Abschlüsse oder Veröffentlichung.
+
+Die frühere Fehlereinstufung von „Ausrüstungsliste“ wurde als redaktionelle Präzisierung berichtigt; Fachausdruck korrekt, keine negative Auswirkung auf das Sprachurteil.

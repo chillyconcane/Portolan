@@ -55,16 +55,17 @@ befunde:
 - id: b-004
   abschnitt: sec-06-01-laenderbezogener-abgleich
   art: sprache
-  schweregrad: mittel
-  befund: '„Ausrüstungsliste“ bezeichnet hier die falsche Kategorie: Die Passage behandelt
-    Personen-/Schiffsdokumente und Verfahren, keine Ausrüstungsgegenstände.'
-  richtung: Im Auftrag zur Korrektur von Kapitel 3–5 am 07.12.2026 umgesetzt und im
-    vollständigen Kapitelzusammenhang nachgeprüft.
+  schweregrad: gering
+  befund: „Ausrüstungsliste“ ist ein korrekter Fachausdruck. Die abweichende Dokumenten-/Verfahrensbezeichnung
+    in dieser Passage ist eine redaktionelle Präzisierung, keine notwendige Sprachfehlerkorrektur.
+  richtung: Fehlereinstufung nach Rückmeldung berichtigt; präzisierter Wortlaut bleibt
+    als redaktionelle Entscheidung erhalten. Keine Änderung des positiven Sprachurteils
+    oder Erledigung fachlicher Beleglücken.
   alt: Die folgende Übersicht ist eine Arbeitsweise zur Vorbereitung, keine für jedes
     Land gültige Ausrüstungsliste.
   neu: Die folgende Übersicht beschreibt die Vorbereitung; sie ist keine für jedes
     Land gültige Liste der erforderlichen Dokumente und Verfahren.
-  status: erledigt
+  status: entschieden
 - id: b-005
   abschnitt: sec-05-02-schutzgebiete-verkehrstrennungsgebiete
   art: satzbau

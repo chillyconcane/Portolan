@@ -11,3 +11,8 @@ Kapitelstruktur und fachliche Vollständigkeit weiterhin unvollständig: Länder
 Offene Befunde: 1 (fachlich).
 
 Keine Drucklayoutprüfung, formalen Abschlüsse, Übernahme oder Veröffentlichung.
+
+
+## Fortschreibung der Schengen-Systematik
+
+Kapitel inzwischen nach Fahrtverlauf/Schengen-Raum, individuellem Crewstatus und getrennten Schiffs-/Zollfragen überarbeitet. Aktuelle Prüfung: kapitel-5-schengen-nachpruefung-2026-12-07.md. Keine neue pauschale Faktenfreigabe.

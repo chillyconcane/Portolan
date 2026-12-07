@@ -1844,3 +1844,67 @@ checks:
   report: editorial/kapitel-3-lektoratskorrektur-2026-12-07.md
   note: Erstnennung auf Benutzerwunsch BRZ (Bruttoraumzahl); gesamten Abschnitt nachgelesen, fachliche Bedeutung unverändert.
   notes: 0
+- id: pr-128
+  kind: analysis:language
+  scope:
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '10:28'
+  commit: 1a987422c7f40878b4c410bd69a4aaefb6bfb4a3
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:2de1d1ad38a38c3c
+  report: analysis/language/run-013.md
+  run: run-013
+- id: pr-129
+  kind: structure
+  scope:
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-07'
+  result: passed
+  time: '10:30'
+  commit: 1a987422c7f40878b4c410bd69a4aaefb6bfb4a3
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:2de1d1ad38a38c3c
+  report: editorial/kapitel-5-schengen-nachpruefung-2026-12-07.md
+  note: Schengen-Systematik umgesetzt, gesamtes Kapitel geprüft; fachliche Restlücke konkretisiert, Quellenstand siehe Bericht.
+  notes: 1
+- id: pr-130
+  kind: language
+  scope:
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-07'
+  result: passed
+  time: '10:30'
+  commit: 1a987422c7f40878b4c410bd69a4aaefb6bfb4a3
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:2de1d1ad38a38c3c
+  report: editorial/kapitel-5-schengen-nachpruefung-2026-12-07.md
+  note: Schengen-Systematik umgesetzt, gesamtes Kapitel geprüft; fachliche Restlücke konkretisiert, Quellenstand siehe Bericht.
+  notes: 1
+- id: pr-131
+  kind: proofreading
+  scope:
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-07'
+  result: passed
+  time: '10:30'
+  commit: 1a987422c7f40878b4c410bd69a4aaefb6bfb4a3
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:2de1d1ad38a38c3c
+  report: editorial/kapitel-5-schengen-nachpruefung-2026-12-07.md
+  note: Schengen-Systematik umgesetzt, gesamtes Kapitel geprüft; fachliche Restlücke konkretisiert, Quellenstand siehe Bericht.
+  notes: 1
+- id: pr-132
+  kind: analysis:fact_check
+  scope:
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-07'
+  result: incomplete
+  time: '10:30'
+  commit: 1a987422c7f40878b4c410bd69a4aaefb6bfb4a3
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:2de1d1ad38a38c3c
+  report: editorial/kapitel-5-schengen-nachpruefung-2026-12-07.md
+  note: Schengen-Systematik umgesetzt, gesamtes Kapitel geprüft; fachliche Restlücke konkretisiert, Quellenstand siehe Bericht.
+  notes: 1

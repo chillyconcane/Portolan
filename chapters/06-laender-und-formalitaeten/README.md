@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Vorbereitungsrahmen für Personen, Schiff und Ankunftsverfahren; länder- und fallbezogener Behördenabgleich noch offen.
+Schengen-Raum und Außengrenzen, Staatsangehörigkeit und Aufenthaltsstatus der Crew sowie getrennte Schiffs-, Zulassungs- und Zollfragen.
 
 ## Ziel des Kapitels
 
-Einreise-, Schiffs- und Hafenanforderungen getrennt prüfen und passende Zuständigkeiten für die Route ermitteln.
+Gemeinsame Schengen-Einreiseregeln nach Fahrtverlauf und persönlichem Crewstatus anwenden und von Flagge, Zulassung, Zollstatus und örtlichen Schiffsverfahren unterscheiden.
 
 ## Abschnitte
 
@@ -20,4 +20,4 @@ Einreise-, Schiffs- und Hafenanforderungen getrennt prüfen und passende Zustän
 
 ## Kapitelzusammenführung
 
-In Arbeit; inhaltlicher Abgleich und Prüfung noch nicht abgeschlossen.
+Schengen-Systematik am 07.12.2026 vereinheitlicht und redaktionell geprüft. Vollständiger heutiger Rechts-/Länder-/Verfahrensabgleich weiterhin offen; keine formalen Abschlüsse.

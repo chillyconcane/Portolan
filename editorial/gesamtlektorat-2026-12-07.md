@@ -98,3 +98,8 @@ Ohne Rückfrage umgesetzt: keine Manuskriptänderungen (Lektoratsauftrag). Gespe
 Die Einstufung von b-001 als wesentlich war zu streng und wurde im Gespräch ausdrücklich berichtigt: inhaltlich richtig, Straffungsvorschlag mittleren Grades, kein Sachfehler und kein alleiniger Veröffentlichungsblocker. Der ursprüngliche Bericht oben bleibt als historisches Urteil erhalten; sein negatives Sprachurteil aus diesem Grund ist überholt. Abschnitt 1.1 wurde nicht geändert.
 
 Im anschließenden Auftrag für Kapitel 3–5 wurden b-003, b-004 und b-005 umgesetzt. Zwei redaktionelle Vorschläge bleiben offen, beide mittleren Grades in Kapitel 1: b-001 und b-002. Kapitel 5 hat weiterhin die getrennte fachliche Beleglücke. Aktuelle Kapitel-Nachprüfungen: kapitel-3-lektoratskorrektur-2026-12-07.md, kapitel-4-lektoratskorrektur-2026-12-07.md und kapitel-5-lektoratskorrektur-2026-12-07.md. Keine rückwirkende Textfreigabe.
+
+
+## Berichtigung zur Bezeichnung Ausrüstungsliste
+
+b-004 war als Sprachfehler zu streng bewertet: Ausrüstungsliste ist ein korrekter Fachausdruck. Die Dokumenten-/Verfahrensbezeichnung ist eine redaktionelle Präzisierung. Kein negativer Einfluss auf das Sprachprüfergebnis; die fachliche Kapitel-5-Lücke bleibt getrennt. Die historische Beschreibung der Korrektur oben wird dadurch eingeordnet.
