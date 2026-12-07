@@ -2,10 +2,10 @@
 id: sec-03-01-stroemung
 number: '3.1'
 title: Strömung
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,20 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Regionale Strömungsmuster von örtlichen Versetzungen trennen.
 
 ## Kurzbeschreibung
 
-Schwache Oberflächenströme, Seegang in den Kanälen zwischen den Inseln und bei Nordlagen.
+Festlandströmung und windabhängiger Strom vor Maó ohne unbelegte allgemeine Geschwindigkeitswerte.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 3.1, und den Prüfbericht `editorial/kapitel-03-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Die Oberflächenströme um die Balearen sind schwach und wechseln mit dem Wind. Nach der Vorlage teilt sich der Strom, der vor Cabo de Palos nach NO setzt, zwischen diesem Kap und dem Cabo de San Antonio: Ein Zweig läuft nach OSO südlich an den Balearen vorbei, der andere nach NO in den Golf von Valencia (Stand 2011).
+Die Strömung im westlichen Mittelmeer lässt sich für eine Yacht nicht allein aus einer großräumigen Umlaufrichtung berechnen. An der spanischen Festlandküste verzweigt sich der Strom zwischen Cabo de Palos und Cabo de San Antonio. Daraus lässt sich kein fester Stromvektor für eine beliebige Querung zu den Balearen ableiten.
 
-Geschwindigkeiten für die Strömung zwischen Festland und Inseln und in den Kanälen zwischen den Inseln nennt die Vorlage nicht; auch in aktuellen Quellen wurden sie nicht ermittelt.
+Örtliche Stromgeschwindigkeiten an Festlandabschnitten sind an ihre Windlage und Lage gebunden; sie lassen sich nicht auf alle Inselkanäle übertragen. Für eine allgemeine Vorausberechnung der Passage werden hier keine einheitlichen Werte angegeben. Ein beobachteter Versatz muss unterwegs mit der Entwicklung von Wind und Seegang verglichen werden.
 
-Vor der Hafeneinfahrt von Maó erzeugen Winde aus N und NO starke, nach SW setzende Ströme. Sie halten fast immer an; nur bei Südwestwind dreht der Strom (Stand 2011).
+Vor Maó sind örtliche Querströmungen zu beachten: Vor der Einfahrt erzeugen Winde aus N und NO einen nach SW setzenden Strom; bei SW-Wind kann sich die Richtung umkehren. Ein belastbarer Geschwindigkeitswert wird hier nicht angegeben. Die Wirkung ist bei der Ansteuerung zusätzlich zur Dünung zu beurteilen.
+
+Ein Strom längs der Küste und ein Versatz quer zur Einfahrt haben unterschiedliche Folgen. Entscheidend ist, ob der tatsächlich beobachtete Kurs über Grund mit der geplanten Annäherung vereinbar bleibt. Ein allgemeines Urteil „schwacher Strom“ ersetzt diese Prüfung im Nahbereich nicht.

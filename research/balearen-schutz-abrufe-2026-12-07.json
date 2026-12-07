@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-07",
+  "requests": [
+    {
+      "id": "posidonia",
+      "url": "https://www.caib.es/sites/cuidamposidonia/es/decree_posidonia/",
+      "status": 200,
+      "final_url": "https://www.caib.es/eboibfront/es/2018/10851/611989/decreto-25-2018-de-27-de-julio-sobre-la-conservaci",
+      "bytes": 128838,
+      "sha256": "986de8fc5eed84c25e9aa330ab5f302605fe1a35d7c04fdcd1be1dfdce3d006a",
+      "text_chars": 59742,
+      "content_result": "content read"
+    },
+    {
+      "id": "boyas",
+      "url": "https://www.caib.es/sites/cuidamposidonia/es/normativa_de_aplicacian_en_los_campos_de_boyas_regulados/",
+      "status": 200,
+      "final_url": "https://www.caib.es/sites/cuidamposidonia/es/normativa_de_aplicacian_en_los_campos_de_boyas_regulados/",
+      "bytes": 26116,
+      "sha256": "984ad8720c1087a70d18b72a9dd23bdbb495f265bef5e2de7defc40c525455db",
+      "text_chars": 4226,
+      "content_result": "content read"
+    },
+    {
+      "id": "cabrera",
+      "url": "https://www.caib.es/sites/espaisnaturalsprotegits/es/10_at_navegar_fondear_o_bucear_pnmta_cabrera_/",
+      "status": 200,
+      "final_url": "https://www.caib.es/sites/espaisnaturalsprotegits/es/10_at_navegar_fondear_o_bucear_pnmta_cabrera_/",
+      "bytes": 41516,
+      "sha256": "47e089ad798c078b1dbf982e3ae6f7136deeaedfd99b261cc072deec7a4b389b",
+      "text_chars": 3311,
+      "content_result": "content read"
+    },
+    {
+      "id": "reservas",
+      "url": "https://www.caib.es/sites/reservesmarines/es/las_reservas_marinas_en_las_illes_balears-850/",
+      "status": 200,
+      "final_url": "https://www.caib.es/sites/reservesmarines/es/las_reservas_marinas_en_las_illes_balears-850/",
+      "bytes": 54013,
+      "sha256": "8bec6d50c09065e3767c342ed1045174298c2c2d8e7063b3e39875776ac97b25",
+      "text_chars": 3674,
+      "content_result": "content read"
+    },
+    {
+      "id": "fondeos",
+      "url": "https://fondeos.caib.es/",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "content_result": "not read"
+    },
+    {
+      "id": "atlas",
+      "url": "https://ideib.caib.es/posidonia/",
+      "status": 200,
+      "final_url": "https://ideib.caib.es/posidonia/",
+      "bytes": 3990,
+      "sha256": "9a8269486f276be0fec27162a706c43a838277f2efa69900247bac0fed6fba4c",
+      "text_chars": 315,
+      "content_result": "HTTP200 only: unsupported-browser/JavaScript shell, no map verified"
+    },
+    {
+      "id": "reserva-boyas",
+      "url": "https://www.caib.es/sites/cuidamposidonia/es/reserva_de_boyas/",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "content_result": "not read",
+      "observed_redirect": {
+        "status": 302,
+        "url": "https://reservas.portsib.es/boyaswebpublico/cambioidioma.do?idiomalink=ct&def=/login.do?metodo=entrada",
+        "blocked_host": "reservas.portsib.es"
+      }
+    },
+    {
+      "id": "app-info",
+      "url": "https://www.caib.es/sites/cuidamposidonia/es/aplicacian_web_de_ayuda_al_fondeo_proteccian_posidonia/",
+      "status": 200,
+      "final_url": "https://ideib.caib.es/posidonia/",
+      "bytes": 3990,
+      "sha256": "9a8269486f276be0fec27162a706c43a838277f2efa69900247bac0fed6fba4c",
+      "text_chars": 315,
+      "content_result": "HTTP200 only: unsupported-browser/JavaScript shell, no map verified"
+    },
+    {
+      "id": "cabrera-reservas",
+      "url": "https://intranet.caib.es/rescabfront/?lang=es",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "content_result": "not read"
+    },
+    {
+      "id": "cabrera-main",
+      "url": "https://www.caib.es/sites/espaisnaturalsprotegits/es/parque_nacional_maritimoterrestre_del_archipielago_de_cabrera/",
+      "status": 200,
+      "final_url": "https://www.caib.es/sites/espaisnaturalsprotegits/es/parque_nacional_maritimoterrestre_del_archipielago_de_cabrera/",
+      "bytes": 81777,
+      "sha256": "085bce2a7763317bb4aac4ef115aafeaa459261f997dcc61e4b43f133df9f069",
+      "text_chars": 22680,
+      "content_result": "content read"
+    },
+    {
+      "id": "reservas-general",
+      "url": "https://www.caib.es/sites/reservesmarines/es/normativa_general_en_las_reservas_marinas/",
+      "status": 200,
+      "final_url": "https://www.caib.es/sites/reservesmarines/es/normativa_general_en_las_reservas_marinas/",
+      "bytes": 59018,
+      "sha256": "36c199055e2249699611e07744a344e953d547ce830d6b6cdf6ed2cc60a03867",
+      "text_chars": 6150,
+      "content_result": "content read"
+    },
+    {
+      "id": "reservas-autoriz",
+      "url": "https://www.caib.es/sites/reservesmarines/es/autorizaciones_en_las_reservas_marinas/",
+      "status": 200,
+      "final_url": "https://www.caib.es/sites/reservesmarines/es/autorizaciones_en_las_reservas_marinas/",
+      "bytes": 53540,
+      "sha256": "ba20d30535521f4ad6adf87883659e4c12c6c073e907908bcdde02a6193edda8",
+      "text_chars": 2320,
+      "content_result": "content read"
+    },
+    {
+      "id": "atlas-external",
+      "url": "https://atlasposidonia.com/",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "content_result": "not read"
+    },
+    {
+      "id": "boyas-portal",
+      "url": "https://reservas.portsib.es/boyaswebpublico/cambioidioma.do?idiomalink=ct&def=/login.do?metodo=entrada",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "content_result": "not read"
+    },
+    {
+      "id": "cabrera-reservas-public",
+      "url": "https://www.caib.es/rescabfront/inicioform?tiporeserva=amarre&lang=can",
+      "error": "HTTP Error 404: Not Found",
+      "content_result": "not read"
+    },
+    {
+      "id": "cabrera-reservas-alias",
+      "url": "https://reservacabrera.caib.es/",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "content_result": "not read"
+    },
+    {
+      "id": "reserves-2025",
+      "url": "https://www.caib.es/eboibfront/pdf/es/2025/86/1195239",
+      "status": 200,
+      "final_url": "https://www.caib.es/eboibfront/pdf/es/2025/86/1195239",
+      "bytes": 416614,
+      "sha256": "07f796192e09443a5cd4281707cd7387ce3c1f7dd71b296805216560341eeacd",
+      "text_chars": 64608,
+      "content_result": "content read"
+    },
+    {
+      "id": "reserves-2015",
+      "url": "https://www.caib.es/eboibfront/eli/es-ib/d/2015/05/22/41/dof/spa/pdf",
+      "status": 200,
+      "final_url": "https://www.caib.es/eboibfront/eli/es-ib/d/2015/05/22/41/dof/spa/pdf",
+      "bytes": 227278,
+      "sha256": "59b2d9b7dad6777a210d5be96e184583231cbb94c08a32a88ffaf069383bb452",
+      "text_chars": 58911,
+      "content_result": "content read"
+    },
+    {
+      "id": "reserves-2026",
+      "url": "https://www.caib.es/eboibfront/pdf/es/2026/126/1229944",
+      "status": 200,
+      "final_url": "https://www.caib.es/eboibfront/pdf/es/2026/126/1229944",
+      "bytes": 421467,
+      "sha256": "54d77556660ba8855d8180cbb8d10652138334527d8ceaa5efe606abbc75cf18",
+      "text_chars": 100873,
+      "content_result": "content read"
+    }
+  ]
+}

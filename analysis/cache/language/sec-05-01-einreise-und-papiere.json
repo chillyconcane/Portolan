@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "44ab0806eec73e7762ee33ead71a333c06be2acf4f04fa08b16b71c898d7985c",
+ "model": null,
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Ankunft“ 3× innerhalb von 80 Wörtern",
+   "quote": "Für Sportboote zwischen Häfen im Schengen-Gebiet und bei Ankunft aus einem Drittland gelten besondere",
+   "where": "5.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Flagge“ 3× innerhalb von 80 Wörtern",
+   "quote": "Für Personenkontrollen ist insbesondere die Ankunftsroute maßgeblich; die Flagge allein entscheidet weder über Schengen-Kontrollen",
+   "where": "5.1"
+  }
+ ]
+}

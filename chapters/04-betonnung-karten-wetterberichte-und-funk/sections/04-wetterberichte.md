@@ -5,7 +5,7 @@ title: Wetterberichte
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,23 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Aktuelle AEMET-Produkte von älteren Funkplänen unterscheiden.
 
 ## Kurzbeschreibung
 
-IALA-Region A, spanische Seekarten, Wetterberichte, Küstenfunkstellen und Salvamento Marítimo.
+Küstenbericht, Hochseebereich, Wind- und Seegangskarten sowie noch zu bestätigende Funkverbreitung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 4.4, und den Prüfbericht `editorial/kapitel-04-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Seewetterberichte für die Küsten- und Seegebiete gibt die staatliche Wetterbehörde AEMET heraus. Sie sind im Internet abrufbar und werden über die Küstenfunkstellen und die Rettungsleitstellen auf UKW gesendet; die Sendungen werden auf Kanal 16 angekündigt. Den Küstenbericht für die Balearen bis 20 sm vor der Küste erstellt das AEMET-Büro in Palma, zweimal am Tag zu 12 und 20 Uhr Ortszeit.
+Die AEMET bietet unter ihrer amtlichen Seewetterseite getrennte Produkte für Küste und hohe See an. Für die Inselküsten ist „Costa de Illes Balears“ auswählbar, für eine längere Überfahrt zusätzlich das passende Mittelmeergebiet unter „Alta Mar“. Das Angebot umfasst Textvorhersagen, Warnungen und Karten zu Wind und Seegang (Stand 7. Dezember 2026). Ausgabezeit und Gültigkeit sind am jeweiligen Produkt zu lesen.
 
-Nach den Angaben der AEMET senden auf UKW:
+Ein Küstenbericht deckt nicht die gesamte Querung vom Festland ab. Umgekehrt beschreibt ein Hochseeprodukt nicht jede lokale Böe oder Brandung vor einer kleinen Einfahrt. Für die Fahrtentscheidung sind die Produkte daher passend zum jeweiligen Routenabschnitt zusammenzustellen.
 
-- die Rettungsleitstelle Palma auf Kanal 10 um 0735, 1035, 1535 und 2035 UTC,
-- die Küstenfunkstellen Palma (Kanal 20), Ibiza (Kanal 3) und Menorca (Kanal 85) um 0910, 1410 und 2110 UTC.
+Die hier verfügbaren Grundlagen zu Küstengebieten und Funkverbreitung umfassen einen Stand vom Juni 2016 sowie eine undatierte Übersicht. Ein aktueller amtlicher Nachweis der Sendezeiten und des Betriebszustands der NAVTEX-Stationen steht noch aus.
 
-Navtex für die Balearen kommt von der Station Cabo de la Nao auf dem Festland: Kennung X auf 518 kHz in Englisch, Kennung M auf 490 kHz in Spanisch. Die Reichweite liegt bei etwa 400 sm. Die Sendezeiten weichen zwischen den Verzeichnissen ab und sind vor dem Törn zu prüfen. Telefonisch gibt es den Seewetterbericht für die Balearen unter 807 170 370 (kostenpflichtig).
+Aktuelle Stationskennungen, Frequenzen, Arbeitskanäle und Sendezeiten sind vor der Reise im maßgeblichen Funkverzeichnis zu prüfen. NAVTEX-Reichweiten sind keine Empfangszusage; ausbleibende Meldungen beweisen nicht das Fehlen einer Warnung. Für einen Ausfall der Internetverbindung muss ein tatsächlich nutzbarer weiterer Zugang vorgesehen sein.

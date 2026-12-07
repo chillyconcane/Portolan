@@ -2,10 +2,10 @@
 id: sec-03-02-gezeiten-und-wasserstand
 number: '3.2'
 title: Gezeiten und Wasserstand
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,20 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Gezeiten und meteorologische Wasserstandsänderungen auseinanderhalten.
 
 ## Kurzbeschreibung
 
-Schwache Oberflächenströme, Seegang in den Kanälen zwischen den Inseln und bei Nordlagen.
+Kartennull, örtliche Bezugshöhen und die besondere Gefahr der Rissaga in Ciutadella.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 3.2, und den Prüfbericht `editorial/kapitel-03-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Einen nennenswerten Tidenhub gibt es auf den Balearen nicht. Den Wasserstand verändern Wind und Luftdruck stärker als die Gezeit; in Maó ist das nach der Vorlage deutlich spürbar.
+Die astronomischen Gezeiten sind auf den Balearen klein, aber für eine geringe Tiefenreserve relevant. In Palma liegt das höchste astronomische Hochwasser (HAT) bei 0,4 m und das niedrigste astronomische Niedrigwasser (LAT) bei 0,0 m über Kartennull. Das sind Bezugshöhen und Extremwerte der astronomischen Gezeit, keine Vorhersage der heutigen Wassertiefe.
 
-In den langen, schmalen Häfen an der Westküste Menorcas, vor allem in Ciutadella, treten Seiches auf, die dort Rissaga heißen. Ausgelöst werden sie von Luftdruckwellen, die sich über dem Meer aufschaukeln und im Hafenbecken in Resonanz geraten; in Ciutadella dauert eine Schwingung rund zehneinhalb Minuten. Rissagas kommen mehrmals im Jahr vor, die meisten zwischen dem späten Frühjahr und dem Frühsommer. Gewöhnlich hebt und senkt sich der Wasserspiegel um etwa einen Meter. Am 15. Juni 2006 erreichte die Schwankung in Ciutadella vier bis fünf Meter: Das Becken lief erst leer und dann wieder voll, rund 100 Boote wurden beschädigt, 35 sanken. Am 24. August 2026 wurden dort 1,44 m gemessen.
+Wind und Luftdruck können den Wasserstand zusätzlich verändern. Bei der Tiefenplanung müssen Kartentiefe und Wasserstand auf dasselbe Nullniveau bezogen werden. Zur Kartentiefe wird die erwartete Höhe des Wassers über Kartennull addiert; Tiefgang und erforderliche Reserve sind anschließend zu berücksichtigen. Eine meteorologische Absenkung kann die Reserve trotz kleiner Gezeit aufzehren.
 
-Der staatliche Wetterdienst sagt Rissagas auf den Balearen seit 1984 voraus, meist einen bis zwei Tage im Voraus; heute gibt AEMET die Warnungen heraus, angegeben wird die erwartete Schwankung in Zentimetern. Wer bei Warnung in Ciutadella liegt, verstärkt die Festmacher oder verlegt das Boot.
+Eine besondere Gefahr sind kurzperiodische Wasserstandsschwingungen in Ciutadella auf Menorca, dort Rissaga genannt. Atmosphärische Druckstörungen können eine Bewegung des Wassers anregen, die im Hafen verstärkt wird. Beim Ereignis vom 15. Juni 2006 werden die Schwankungen auf 4 bis 5 m geschätzt; als Auslöser wird ein ungewöhnlicher Drucksprung an einer Gewitterlinie angenommen. Dieser Extremfall ist keine gewöhnliche tägliche Schwankung und keine Obergrenze künftiger Ereignisse.
+
+**Eine Rissaga-Warnung betrifft auch bei schwachem örtlichem Wind die Sicherheit im Hafen.** Starke Strömung sowie rasches Fallen und Steigen des Wassers können Festmacher und Boote belasten. Etwaiges Verlegen ist rechtzeitig mit Hafenbetreiber und Warnlage abzustimmen; während des stärksten Ereignisses ist ein Auslaufen nicht pauschal die sichere Alternative.

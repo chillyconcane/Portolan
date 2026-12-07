@@ -2,10 +2,10 @@
 id: sec-01-04-ortsnamen
 number: '1.4'
 title: Ortsnamen
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,16 +13,20 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Orte trotz katalanischer und spanischer Namensformen eindeutig zuordnen.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Amtssprachen, gebräuchliche Ortsnamen und abweichende Bezeichnungen in nautischen Quellen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 1.4, und den Prüfbericht `editorial/kapitel-01-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Auf den Balearen sind Katalanisch und Spanisch Amtssprachen. Amtlich gelten heute meist die katalanischen Namen (Maó, Eivissa, Ciutadella, Port d'Andratx); die Vorlage verwendet die spanischen Formen (Mahón, Ibiza, Ciudadela, Puerto de Andraitx). Das Buch nennt den katalanischen Namen und beim ersten Auftreten die spanische oder deutsche Form in Klammern. Die Seekarten des spanischen Hydrographischen Instituts schreiben nicht immer gleich; im Zweifel gilt die Schreibweise der benutzten Karte.
+Katalanisch und Spanisch sind auf den Balearen Amtssprachen. Katalanisch ist die eigene Sprache der Inseln; beide Sprachen haben amtlichen Status.
+
+Das Buch verwendet nach Möglichkeit die örtliche katalanische Namensform. Beim ersten Auftreten steht eine gebräuchliche spanische oder deutsche Bezeichnung in Klammern, etwa Eivissa (Ibiza) und Maó (Mahón). Abweichende Namensformen wie „Puerto de Mahon“ und „Cabo Dartuch“ sind nach Lage und Küstenabschnitt Maó beziehungsweise dem Cap d’Artrutx zuzuordnen.
+
+Gleiche Namen können eine Insel, einen Ort oder einen Hafen bezeichnen. Bei einem Funkanruf oder einer Reservierung muss deshalb der tatsächlich gemeinte Hafen feststehen. Eine Leuchtfeuernummer erleichtert die Zuordnung unabhängig von der Umschrift. Für die Navigation sind außerdem die in der benutzten Karte verzeichneten Positionen und Zeichen maßgeblich; ein abweichender Ortsname allein ist kein Lagefehler.

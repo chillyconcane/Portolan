@@ -2,10 +2,10 @@
 id: sec-05-04-ankern-und-bojenfelder
 number: '5.4'
 title: Ankern und Bojenfelder
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,16 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Eine Ankerentscheidung mit Schutzregeln und zulässiger Abwasserentsorgung verbinden.
 
 ## Kurzbeschreibung
 
-Papiere, Befähigungsnachweise, Steuern und Abgaben, Ankern und Bojenfelder der Balearenregierung.
+Posidonia, regulierte Bojen, Cabrera und differenzierte spanische Einleitungsregeln.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 5.4, und den Prüfbericht `editorial/kapitel-05-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Die Regierung der Balearen hat das Ankern auf Seegraswiesen (Posidonia oceanica) verboten (Decreto 25/2018). In vielen Buchten liegen im Sommer regulierte Bojenfelder, die vorab reserviert werden. Im Nationalpark Cabrera ist für Befahren und Festmachen eine Genehmigung nötig, die online beantragt wird. Einzelheiten stehen in Abschnitt 1.6 und in den Hafenkapiteln.
+Eine geeignete Wassertiefe und Windabdeckung begründen keine Ankererlaubnis. Auf Posidonia-Beständen ist das Ankern grundsätzlich verboten; auch die Kette darf benachbarte Bestände nicht beeinträchtigen. Für regulierte Felder gelten zusätzlich die jeweiligen Gebietsregeln. In Cabrera ist der eigene Anker im gesamten Park verboten; Navigationsgenehmigung und Bojenreservierung sind unterschiedliche Verfahren. Die Einzelheiten stehen in Kapitel 6.
+
+Abwasserregeln sind ebenfalls zu beachten. Das RD 339/2021 gilt unter anderem für spanisch registrierte Boote, gewerblich eingesetzte Freizeitboote unabhängig von der Flagge und bestimmte privat genutzte Boote spanischer Residenten. Für diese Fälle unterscheidet Artikel 23 zwischen unbehandeltem, zerkleinertem und desinfiziertem sowie durch eine geeignete Anlage behandeltem Abwasser. Eine pauschale Aussage „innerhalb von 12 sm verboten, außerhalb stets erlaubt“ bildet die Vorschrift nicht ab.
+
+Die dortige Ausnahme für unbehandeltes Abwasser setzt mehr als 12 sm Abstand von der rechtlich bestimmten Basislinie voraus, diejenige für zerkleinertes und desinfiziertes Abwasser mehr als 3 sm und ein vorschriftsmäßiges System. Gespeichertes Abwasser darf nicht schlagartig abgelassen werden; die Vorschrift nennt eine maßvolle Abgabe unterwegs bei mindestens 4 kn. Weitere Bedingungen und strengere Schutzgebiets- oder Hafenregeln bleiben zu beachten. Ein bloßer Abstand von der Küste ersetzt diese Prüfung nicht.
+
+Für einen Hafen- oder Buchtenaufenthalt sind nutzbare Entsorgungsmöglichkeiten einzuplanen. Der Einbau eines Fäkalientanks allein sagt nichts darüber aus, wann und wo sein Inhalt abgegeben werden darf.

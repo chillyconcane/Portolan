@@ -2,25 +2,25 @@
 
 ## Kurzbeschreibung
 
-Tramontana und Mistral-Ausläufer, Levante, Seewinde im Sommer, Gewitter im Spätsommer und Herbst.
+Sommerliche Brisen, winterliche Windlagen, örtliche Unterschiede und Gewittergefahren.
 
 ## Ziel des Kapitels
 
-Wind und Wetter auf den Balearen so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Örtliche Windbeschreibungen richtig einordnen und für Küstenfahrt, Überfahrt und Hafenwahl nutzen.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Sommer | `revision` |
-| 2.2 | Winter | `revision` |
-| 2.3 | Örtliche Besonderheiten | `revision` |
-| 2.4 | Gewitter und Herbst | `revision` |
+| 2.1 | Sommer | `ready_for_approval` |
+| 2.2 | Winter | `ready_for_approval` |
+| 2.3 | Örtliche Besonderheiten | `ready_for_approval` |
+| 2.4 | Gewitter und Herbst | `ready_for_approval` |
 
 ## Kapitelstatus
 
-`in_progress`
+`ready_for_approval`
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Vollständiges Sachkapitel des Überblicksbands, überarbeitet und geprüft am 7. Dezember 2026. Zur Autorenprüfung vorbereitet; keine Autorenfreigabe erteilt.

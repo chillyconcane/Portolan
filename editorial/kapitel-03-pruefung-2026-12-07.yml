@@ -1,0 +1,23 @@
+bericht: editorial/kapitel-03-pruefung-2026-12-07.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-01-stroemung
+  art: fakt
+  schweregrad: wesentlich
+  befund: Festlandströmung nicht auf beliebige Inselkanäle übertragen; Maó-Strom mitNGA4.35 belegt.
+  status: erledigt
+  quelle: research/balearen-abgleich-2026-12-07.md
+- id: b-002
+  abschnitt: sec-03-02-gezeiten-und-wasserstand
+  art: fakt
+  schweregrad: wesentlich
+  befund: Kleine Gezeiten nicht verharmlost; HAT/LAT überKartennull von Tidenhub getrennt. Rissaga2006 als Schätzung, nicht Pegelmessung; unbestätigten2026-Einzelwert entfernt.
+  status: erledigt
+  quelle: research/balearen-abgleich-2026-12-07.md
+- id: b-003
+  abschnitt: sec-03-03-seegang
+  art: fakt
+  schweregrad: wesentlich
+  befund: Lee und Bojenplatz nicht als Schwell- oder Sturmschutzgarantie dargestellt.
+  status: erledigt
+  quelle: research/balearen-abgleich-2026-12-07.md

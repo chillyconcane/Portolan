@@ -2,10 +2,10 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Überblick
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,18 +13,29 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Aufbau und räumlichen Umfang des Überblicksbands erklären.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Die Balearen als zusammenhängendes Revier und die Aufgaben der sechs Sachkapitel.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 1.1, und den Prüfbericht `editorial/kapitel-01-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Das Buch beschreibt die Balearen in der Reihenfolge, die auch die Vorlage wählt: von Südwest nach Nordost. Es beginnt mit Formentera, geht über Ibiza nach Mallorca und endet auf Menorca. Mallorca ist auf drei Kapitel verteilt: die Bucht von Palma mit der Westküste, die Nordküste mit den Buchten von Pollença und Alcúdia, die Ost- und Südküste mit Cabrera. Kapitel 1 fasst zusammen, was für alle Inseln gilt; die Kapitel 2 bis 7 beschreiben die Häfen und Ankerplätze.
+Die Balearen bilden ein Inselrevier zwischen der spanischen Festlandküste und dem offenen westlichen Mittelmeer. Zu den hier behandelten Inselgruppen gehören die Pityusen mit Eivissa (Ibiza) und Formentera sowie Mallorca, Menorca und der Archipel von Cabrera. Dieser Überblicksband ordnet die gemeinsamen Bedingungen; die örtlichen Hafen- und Küstenbeschreibungen stehen in den weiteren Bänden der Serie.
 
-Die spanische Festlandküste ist nicht Teil dieses Bands. Sie steht in den Bänden Spaniens Ostküste (Cabo de Palos bis zur französischen Grenze) und Costa del Sol (Straße von Gibraltar bis Cabo de Palos).
+Die sechs Sachkapitel behandeln:
+
+1. Gebrauch des Buchs und Quellenstand;
+2. Wind und Wetter;
+3. Strömung, Wasserstand und Seegang;
+4. Seezeichen, Karten, Wetterinformationen und Funk;
+5. Einreise, Schiffspapiere und weitere Formalitäten;
+6. Ankerregeln, Schutzgebiete und örtliche Beschränkungen.
+
+Die Serie umfasst sieben Bände. Nach den Reviergrundlagen folgen Formentera, Ibiza, drei Mallorca-Bände und Menorca. Cabrera gehört zum Band über Mallorcas Ost- und Südküste. Die spanische Festlandküste behandeln die Serien „Spaniens Ostküste“ und „Costa del Sol“.
+
+Für die Planung einer Überfahrt gehören Abfahrtsküste und Zielinsel zusammen. Ein geschützter Abfahrtshafen sagt wenig über die Bedingungen auf der offenen Strecke oder vor der Zieleinfahrt aus. Die Auswahl eines Ankerplatzes richtet sich außerdem nach dessen rechtlicher Nutzbarkeit; eine passende Wassertiefe und Windabdeckung allein erlauben das Ankern nicht.

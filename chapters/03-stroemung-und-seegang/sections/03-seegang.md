@@ -2,10 +2,10 @@
 id: sec-03-03-seegang
 number: '3.3'
 title: Seegang
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,25 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Windsee und Dünung bei Küstenfahrt und Hafenwahl gemeinsam beurteilen.
 
 ## Kurzbeschreibung
 
-Schwache Oberflächenströme, Seegang in den Kanälen zwischen den Inseln und bei Nordlagen.
+Exposition der Inseln, Seegang im Menorcakanal und Brandung bei Los Trocados.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 3.3, und den Prüfbericht `editorial/kapitel-03-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Die Inseln sind an ihren Nordseiten meist steil und felsig, an den Südseiten flacher und zugänglicher. Bei Nordlagen steht an den Nordküsten schwere See, während die Südküsten Schutz bieten; bei Südlagen kehrt sich das um. In den Kanälen zwischen den Inseln wird der Seegang schnell kurz und steil, besonders im Kanal von Menorca bei Nordwind.
+Die Schutzwirkung einer Insel hängt von der anlaufenden See ab. Bei nördlichen Lagen können südliche Küstenabschnitte im Lee liegen; bei südlichem Wind und Schwell kehren sich die Verhältnisse um. Dünung aus einem entfernten Windfeld kann dabei aus einer anderen Richtung kommen als der örtliche Wind.
 
-Auf den offenen Reeden von Pollença und Alcúdia läuft bei Sturm aus NO und O schwere See mit Dünung ein. Bei Los Trocados, der schmalen Sandzunge zwischen Formentera und Espalmador, bricht die See bei schlechtem Wetter quer über die Landzunge.
+Im Kanal zwischen Mallorca und Menorca kann Nordwind grobe See aufbauen. Die Passage ist deshalb nicht allein nach der Windstärke in einem geschützten Ausgangshafen zu beurteilen. Auf den offenen Reeden von Pollença und Alcúdia können Stürme aus NO und O schwere See mit Dünung aufbauen. Ein bereits abgeflauter Wind garantiert keine beruhigte Einfahrt.
 
-### Quellen
+Bei Los Trocados an der schmalen Verbindung zwischen Formentera und s’Espalmador kann die See über die niedrige Landzunge brechen. Die Nähe von Land oder flachem Sand bedeutet dort keinen sicheren Schutz. Solche örtlichen Beispiele sind Gefahrenhinweise, keine Empfehlungen für eine Passage bei Schlechtwetter.
 
-- NGA, Pub. 131 (2011), 3.1, Tides—Currents (Sektor 3); 4.1, Winds—Weather; 4.2 (Los Trocados); Puerto de Mahón, Tides—Currents (Sektor 4).
-- Jansa, Monserrat, Gomis: The rissaga of 15 June 2006 in Ciutadella (Menorca), a meteorological tsunami. Advances in Geosciences 12, 2007, S. 1–4: https://adgeo.copernicus.org/articles/12/1/2007/
-- Yacht, Mini-Tsunamis: Why harbours are suddenly flooded, 28.8.2026: https://www.yacht.de/en/sailing-knowledge/meteorology/mini-tsunamis-why-harbours-are-suddenly-flooded/
-- mallorcadiario, AEMET-Warnung vor Rissaga bis 80 cm: https://www.mallorcadiario.com/la-aemet-avisa-del-peligro-de-rissaga-de-hasta-80-centimetros-para-el-jueves
+Für eine Hafen- oder Buchtenentscheidung sind Einfahrtsrichtung, Wassertiefe und mögliche Schwellwirkung im Liegebereich gemeinsam zu betrachten. Das gilt auch für Bojenplätze: Eine zugelassene und reservierte Boje hebt die wetterbedingte Begrenzung des Platzes nicht auf.

@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "dafedb6cb4da7a27e38886721fa0bad2b49420c85d320d9be3689446eaa9bd5e",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Dezember 2026): Mallorca: Dragonera–Sant Elm und Cap Enderrocat–Cap Blanc–Cala Blava; Eivissa und Formentera, Naturpark",
+   "where": "6.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Bojen“ 3× innerhalb von 80 Wörtern",
+   "quote": "In den ausgewiesenen Bojenpflichtbereichen ist an den eingerichteten Bojen festzumachen; ein eigener Anker darf",
+   "where": "6.2"
+  }
+ ]
+}

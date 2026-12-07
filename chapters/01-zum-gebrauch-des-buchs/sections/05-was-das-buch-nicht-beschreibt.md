@@ -2,10 +2,10 @@
 id: sec-01-05-was-das-buch-nicht-beschreibt
 number: '1.5'
 title: Was das Buch nicht beschreibt
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,16 +13,20 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Den Inhalt gegenüber örtlichen Hafen- und Spezialführern abgrenzen.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Gemeinsame Revierbedingungen statt vollständiger Hafenansteuerungen und Gefahrenerfassung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 1.5, und den Prüfbericht `editorial/kapitel-01-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Leuchtfeuer und Funknavigationshilfen werden nur genannt, soweit sie für die Ansteuerung wichtig sind; Kennungen, Sektoren und Reichweiten im Einzelnen gehören ins aktuelle Leuchtfeuerverzeichnis. Gefahren vor der Küste sind vollständig beschrieben, gut kartierte Gefahren in Häfen und Buchten meist nicht.
+Dieser Band beschreibt gemeinsame Bedingungen des Reviers. Er enthält keine vollständige Folge von Hafenansteuerungen, Liegeplätzen und Versorgungsmöglichkeiten. Hinweise auf einzelne Buchten oder Kaps erklären beispielsweise Windabdeckung, Brandung oder Strömung; sie sind keine ausgearbeitete Route dorthin.
+
+Die Leuchtfeuer in Abschnitt 4.2 sind eine Auswahl wichtiger Küstenfeuer. Sektoren, Nahbereichsfeuer, weitere Seezeichen und Berichtigungen müssen dem vollständigen maßgeblichen Verzeichnis entnommen werden. Ebenso stellt die Auswahl von Gefahren im Text kein vollständiges Verzeichnis aller Untiefen und Hindernisse dar. Seehandbuch, Seekarten und weitere erforderliche nautische Unterlagen sind gemeinsam zu verwenden.
+
+Für kleine Calas bleiben insbesondere Zufahrt, Wassertiefen, Schwojraum und die Regeln für den konkreten Liegeplatz zu prüfen. Aus dem Fehlen eines Verbots im Überblickstext lässt sich keine örtliche Erlaubnis ableiten. Nationalpark, Meeresschutzgebiet und reguliertes Bojenfeld können jeweils unterschiedliche Beschränkungen haben; ihre Bedeutung für die allgemeine Törnplanung wird in den Kapiteln 5 und 6 behandelt.

@@ -2,10 +2,10 @@
 id: sec-02-02-winter
 number: '2.2'
 title: Winter
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,18 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Winterliche Windlagen und die Exposition der Inselküsten erklären.
 
 ## Kurzbeschreibung
 
-Tramontana und Mistral-Ausläufer, Levante, Seewinde im Sommer, Gewitter im Spätsommer und Herbst.
+Nordlagen, Tramuntana und Mistral sowie Störungen aus südlichen Richtungen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 2.2, und den Prüfbericht `editorial/kapitel-02-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Im Winterhalbjahr bringen Nordlagen das schlechteste Wetter. Die Tramontana weht aus N bis NO von den Pyrenäen und dem Golfe du Lion herüber; der Mistral aus dem Rhonetal kommt auf den Inseln als Nordwest- bis Nordwind an. Menorca liegt am nächsten an seinem Ursprung und bekommt ihn am stärksten ab. Wie oft und mit welcher Stärke er dort weht, wurde in den amtlichen Quellen nicht ermittelt. Gelegentlich stürmt es auch aus S und SW.
+Im Winterhalbjahr sind kräftige nördliche Windlagen besonders zu beachten. Auf den Balearen weht im Winter Nordwind; gelegentlich treten Stürme aus S und SW auf. In Palma kommen winterliche Winde aus NO und NW vor, darunter sehr heftige nordwestliche Böen. Die übliche Häufigkeit einer Richtung ist keine Obergrenze für Stärke oder Dauer eines einzelnen Ereignisses.
 
-Bei starkem auflandigem Wind bleibt man mit Abstand vor der Nordwestküste Mallorcas: Die Steilküste der Serra de Tramuntana bietet auf langer Strecke keinen Schutz. Die Buchten von Pollença und Alcúdia sind bei Sturm aus NO und O offen; auf den Reeden steht dann schwere See mit Dünung. Im Kanal zwischen Mallorca und Menorca baut Nordwind eine grobe See auf.
+Die Namen Tramuntana und Mistral bezeichnen regionale Windsysteme beziehungsweise deren Einfluss auf das Revier. Sie ersetzen keine örtliche Wind- und Seegangsvorhersage. Insbesondere darf aus einer allgemeinen Nordlage nicht auf dieselbe Richtung und Stärke an jeder Inselküste geschlossen werden.
+
+An Mallorcas steiler Nordwestküste fehlen auf längeren Strecken geschützte Zufluchten. In den Buchten von Pollença und Alcúdia kann bei Sturm aus NO und O schwere See mit Dünung stehen. Im Kanal zwischen Mallorca und Menorca baut Nordwind grobe See auf. Diese Belastungen sind im Seehandbuch ausdrücklich beschrieben.
+
+Ein Wechsel auf die südliche Inselseite ist keine pauschale Lösung für jede Wetterentwicklung: Südliche Störungen können die Schutzverhältnisse umkehren. Bei der Hafenwahl ist deshalb die erwartete Winddrehung während des gesamten Aufenthalts einzubeziehen, ebenso die Möglichkeit, einen anderen Hafen rechtzeitig zu erreichen.

@@ -1,0 +1,65 @@
+bericht: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+befunde:
+- id: b-001
+  abschnitt: sec-04-04-wetterberichte
+  art: fakt
+  schweregrad: blockierend
+  befund: Aktueller amtlicher Funkverbreitungs- und SAR-Betriebsplan nicht bestätigt.
+  richtung: AEMET-Webprodukte sind gelesen. UKW-Sendepläne/NAVTEX-Kennungen und aktuelle
+    Salvamento-Zuständigkeiten müssen vor Ausgabe einer verlässlichen Funkplanung
+    amtlich bestätigt werden. Gemeinsamer Befund zu4.5; Salvamento und IHM derzeit
+    blockiert.
+  frage: Welcher aktuelle amtliche Beleg bestätigt den konkreten Anwendungsfall?
+  varianten:
+  - Amtlichen Fachtext und dessen aktuellen Änderungsstand beschaffen.
+  - Schriftliche Auskunft der zuständigen Stelle für den konkreten Anlauf beziehungsweise
+    Betrieb einholen.
+  status: offen
+  quelle: research/regelwerk-nachrecherche-2026-12-07.md
+- id: b-002
+  abschnitt: sec-05-01-einreise-und-papiere
+  art: fakt
+  schweregrad: blockierend
+  befund: Aktueller maritimer Außengrenz-Anlauf auf den Balearen nicht vollständig
+    bestätigt.
+  richtung: Schengener Grundfassung und heutige deutsche Personeneinreisehinweise
+    gelesen. Aktuelle konsolidierte Spezialregel und zuständiger Seegrenzhafen/Meldeverfahren
+    für Ankunft aus Drittland fehlen; Flagge ist kein Ersatzkriterium.
+  frage: Welcher aktuelle amtliche Beleg bestätigt den konkreten Anwendungsfall?
+  varianten:
+  - Amtlichen Fachtext und dessen aktuellen Änderungsstand beschaffen.
+  - Schriftliche Auskunft der zuständigen Stelle für den konkreten Anlauf beziehungsweise
+    Betrieb einholen.
+  status: offen
+  quelle: research/regelwerk-nachrecherche-2026-12-07.md
+- id: b-003
+  abschnitt: sec-05-03-steuern-und-abgaben
+  art: fakt
+  schweregrad: blockierend
+  befund: Aktueller konkreter Zollabgleich zur vorübergehenden Verwendung einer Nicht-Unionsyacht
+    offen.
+  richtung: NGA/Flagge/Personenrecht ersetzen keinen Zollnachweis. Original-VO2015/2446
+    verfügbar, konsolidierte Fassung leer(HTTP202), AEAT-Fachzugang gesperrt. Aktuelle
+    Bedingungen, zulässige Nutzer und Frist bestätigen.
+  frage: Welcher aktuelle amtliche Beleg bestätigt den konkreten Anwendungsfall?
+  varianten:
+  - Amtlichen Fachtext und dessen aktuellen Änderungsstand beschaffen.
+  - Schriftliche Auskunft der zuständigen Stelle für den konkreten Anlauf beziehungsweise
+    Betrieb einholen.
+  status: offen
+  quelle: research/regelwerk-nachrecherche-2026-12-07.md
+- id: b-004
+  abschnitt: sec-05-05-charter
+  art: fakt
+  schweregrad: blockierend
+  befund: Aktueller balearischer Charter-Verfahrens- und Änderungsabgleich offen.
+  richtung: Amtliches Dekret21/2017 vollständig gelesen. Heute zuständige Verfahrensseite,
+    etwaige Änderungen und aktueller Antragsweg nicht vollständig abrufbar; ursprünglichen
+    Zweijahresrhythmus nicht als neu bestätigten aktuellen Ablauf ausgeben.
+  frage: Welcher aktuelle amtliche Beleg bestätigt den konkreten Anwendungsfall?
+  varianten:
+  - Amtlichen Fachtext und dessen aktuellen Änderungsstand beschaffen.
+  - Schriftliche Auskunft der zuständigen Stelle für den konkreten Anlauf beziehungsweise
+    Betrieb einholen.
+  status: offen
+  quelle: research/regelwerk-nachrecherche-2026-12-07.md

@@ -1,0 +1,7 @@
+# Nachrecherche nach dem Revierübersichten-Regelwerk
+
+7. Dezember 2026. Ausgangsstand ee4ee9cbbc754e7b4f1abad830dccd15a0099b5b. Die vorhandenen vollständigen Rechercheberichte und offenen vier Befundgruppen wurden nachgelesen; zusätzliche gezielte Abrufe sind in zugriff-regelwerk-2026-12-07.json protokolliert.
+
+Salvamento-Startseite liefert nun HTTP 503 statt eines verwertbaren Betriebsplans. AEAT-Zollportal und Informations-/Assistenzseite sind erreichbar; ihre Navigationslinks verweisen auf allgemeine Zollaufgaben sowie Hochgeschwindigkeitsboote, nicht auf den benötigten nachgewiesenen Yachtfall. Kein konkretes Verfahren aus der bloßen Erreichbarkeit abgeleitet. Die Charter-Originalnorm von 2017 ist weiterhin erreichbar, die bisherige aktuelle CAIB-Fachseite liefert HTTP 500 und der bisherige Verfahrenslink HTTP 404. Der geprüfte Innenministeriums-Pfad zu Grenzübergängen liefert Tunnel403; er wurde nicht gelesen. Das ist keine neue amtliche Bestätigung der heutigen Außengrenz-Ankunft.
+
+Die vier offenen Nachweise bleiben bestehen: Funk/SAR-Betriebsplan, konkrete maritime Außengrenz-Ankunft, heutige Zollanwendung und aktuelles balearisches Charterverfahren. Keine Quellenlücke mit einer erfundenen Aussage oder einer angenommenen Freigabe geschlossen. Die früheren Domainmeldungen bleiben historisch; die jetzt beobachteten HTTP-Antworten sind von einer weiterhin fehlenden Hostfreigabe zu unterscheiden.

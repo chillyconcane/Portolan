@@ -1,0 +1,15 @@
+{
+ "kind": "language",
+ "scope": "2",
+ "run": "run-002",
+ "created_at": "2026-12-07T15:01:10+00:00",
+ "result_digest": "e0977106b641525aa8daaffaf285a3fe76266da568ca6e8e2ac268a7a71279f7",
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Einfahrt“ 4× innerhalb von 80 Wörtern",
+   "quote": "Ein ruhiger Hafen am Morgen und Schwell vor dessen Einfahrt sind daher keine widersprüchlichen",
+   "where": "2.3"
+  }
+ ]
+}

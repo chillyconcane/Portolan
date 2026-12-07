@@ -2,10 +2,10 @@
 id: sec-02-03-oertliche-besonderheiten
 number: '2.3'
 title: Örtliche Besonderheiten
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,20 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Die örtliche Veränderlichkeit von Wind, Strom und Sicht verdeutlichen.
 
 ## Kurzbeschreibung
 
-Tramontana und Mistral-Ausläufer, Levante, Seewinde im Sommer, Gewitter im Spätsommer und Herbst.
+Cap d’Artrutx, Palma und Maó als Beispiele für unterschiedliche Bedingungen auf engem Raum.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 2.3, und den Prüfbericht `editorial/kapitel-02-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Die vorherrschenden Winde unterscheiden sich zwischen West- und Ostseite der Inselgruppe. Am Cap d'Artrutx (Cabo Dartuch), der Südwestspitze Menorcas, weht es oft zu beiden Seiten des Kaps aus verschiedenen Richtungen.
+An einem Kap können verschiedene Seiten der Küste gleichzeitig unterschiedliche Windrichtungen aufweisen. Das gilt auch für das Cap d’Artrutx an Menorcas Südwestspitze. Der Wind im Lee einer Insel ist deshalb nicht ohne Weiteres auf die anschließende freie Strecke übertragbar.
 
-Für Palma nennt die Vorlage im Winter Wind aus NO und NW, gelegentlich mit sehr heftigen Böen aus NW. Wind aus S und SW wirft im Winter eine erhebliche See auf, Südwind allerdings seltener und kürzer. Die Dünung läuft dem Wind oft voraus.
+Vor Palma kann im Winter neben nordöstlichen und nordwestlichen Winden auch S- und SW-Wind Seegang verursachen. Dünung kann eine Wetteränderung anzeigen, bevor der örtliche Wind deutlich auffrischt. Im geschützten Hafenbecken können daher ruhige Verhältnisse herrschen, während draußen bereits Dünung steht.
 
-Vor Maó bringt der im Winter vorherrschende, im Sommer seltenere Nordwind häufig starke Dünung vor die Einfahrt. Bei Wind aus SO bis SW kann die Sicht so schlecht werden, dass das Land ganz verschwindet.
+Vor Maó ist winterlicher Nordwind häufig mit starker Dünung vor der Einfahrt verbunden. Bei südöstlichen bis südwestlichen Winden kann die Sicht erheblich eingeschränkt sein. Die gleiche Einfahrt kann somit je nach Lage durch Seegang oder schlechte Sicht erschwert werden. Die von N- und NO-Wind erzeugte Querströmung wird in Abschnitt 3.1 behandelt.
+
+Für die Annäherung an einen Hafen sind die Bedingungen vor der Einfahrt gesondert zu beurteilen. Eine Beobachtung aus dem geschützten Innenbecken beschreibt nicht zwangsläufig die vorgelagerte See.

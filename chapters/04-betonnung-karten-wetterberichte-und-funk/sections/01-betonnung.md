@@ -2,10 +2,10 @@
 id: sec-04-01-betonnung
 number: '4.1'
 title: Betonnung
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,16 +13,20 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Laterale Seezeichen, Kardinalzeichen und Badezonen korrekt unterscheiden.
 
 ## Kurzbeschreibung
 
-IALA-Region A, spanische Seekarten, Wetterberichte, Küstenfunkstellen und Salvamento Marítimo.
+IALA Region A und die unterschiedlichen spanischen Regeln für betonnte und unbetonnte Badebereiche.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 4.1, und den Prüfbericht `editorial/kapitel-04-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Spanien gehört zur IALA-Region A: An Steuerbord der Einfahrt von See her liegen grüne Zeichen, an Backbord rote. Kardinalzeichen markieren Einzelgefahren wie die Untiefe bei der Illa Mitjana vor Dragonera (West-Kardinaltonne, Stand 2011). Im Sommer begrenzen gelbe Kugeltonnen die Badezonen vor den Stränden. Zum Strand führen betonnte Kanäle von 25 bis 50 m Breite: an der Einfahrt eine grüne Spitztonne an Steuerbord und eine rote Stumpftonne an Backbord, an den Seiten kleinere gelbe Kugeln. Wo keine Tonnen liegen, zählt nach dem spanischen Küstenreglement ein Streifen von 200 m vor Stränden und 50 m vor der übrigen Küste als Badezone. Sportboote haben dort nichts zu suchen; wer an Land will, fährt langsam und auf kürzestem Weg senkrecht zur Küste. Die Capitanía Marítima Málaga setzt dafür 3 kn fest. Die Bekanntmachung der für die Balearen zuständigen Capitanía Marítima wurde nicht ermittelt; sie kann abweichen.
+Spanien gehört zur IALA-Region A. Laterale Zeichen bezeichnen darin bezogen auf die maßgebliche Betonnungsrichtung die Backbordseite rot und die Steuerbordseite grün. Häufig verläuft diese Richtung von See in einen Hafen; maßgeblich bleibt die Festlegung in den nautischen Unterlagen. Kardinalzeichen geben dagegen die sichere Seite eines Zeichens nach der Himmelsrichtung an. Vor der Illa Mitjana bei Dragonera liegt beispielsweise ein West-Kardinalzeichen (Stand November 2025).
+
+Für Badebereiche unterscheidet das spanische Küstenreglement zwei Fälle. In ordnungsgemäß betonnten Badezonen ist Sport- und Freizeitschifffahrt verboten; Start und Landung erfolgen durch die dafür bezeichneten Kanäle. Wo die Badezone nicht betonnt ist, umfasst sie grundsätzlich 200 m vor Stränden und 50 m vor der übrigen Küste. In diesen Streifen gilt nach der nationalen Vorschrift höchstens 3 kn sowie besondere Vorsicht gegenüber Badenden. Das ist kein gleichlautendes allgemeines Befahrensverbot für beide Fälle.
+
+Örtliche Anordnungen können zusätzliche Beschränkungen festlegen. Eine Lücke in der Betonnung erlaubt nicht, quer durch eine ausgewiesene Badezone zu fahren. Ebenso wenig begründet ein Strandkanal einen Anspruch auf Landgang oder einen Liegeplatz. Seine tatsächliche Bezeichnung und Nutzbarkeit sind vor Ort zu prüfen.
