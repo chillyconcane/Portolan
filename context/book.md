@@ -1,0 +1,6 @@
+---
+source_commit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+source_digest: 38a055ee2e80e0212588d92bf282b75122aa85a46102b55220f21a20dc70762b
+---
+
+Norddalmatien, Adria Band4, von Pag über Zadar und die Außeninseln bis Šibenik und Primošten/Rogoznica. Zehn Kapitel,40Abschnitte. Ortsgliederung in allen Kapiteln durchgegangen;30Abschnitte neu gegliedert, kurze Einzelorts-/Übersichtsabschnitte ohne künstliche Unterteilung belassen.135Buch-Orte mit150genauen Abschnitts-/Überschriftenbezügen, alle23alten IDs erhalten.13bestehende Positionen unverändert und33weitere explizite Buchtextpositionen übernommen;89objektspezifische Positionslücken. Keine neue amtliche Positionsbestätigung, keine Einfahrtswegpunkte aus Insel-/Stadtpunkten, kein OSM-Lauf. Bestehende Quellenmarker und nautische Zahlen erhalten; nach Ortsgliederung folgt gezielte Fachprüfung. Fachliche Restbefunde einschließlich Brücken, Häfen, Parkregeln und Grenzabfertigung bleiben offen. Historischer Erstbericht mit18Befundgruppen; Strukturteil von b015 nun umgesetzt, Positionsbeschaffung weiter offen. Keine neue Abschnittsfreigabe und keine Druckkontrolle. Bericht editorial/ortsgliederung-2026-12-08.md; präzise Zuordnungen research/ortsunterabschnitte.yml.

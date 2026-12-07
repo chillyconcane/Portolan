@@ -12,9 +12,9 @@ Zadar als Hafen und Ausgangspunkt beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Zadarski kanal und Ansteuerung | `approved` |
-| 4.2 | Zadar | `approved` |
-| 4.3 | Küste nördlich von Zadar | `approved` |
+| 4.1 | Zadarski kanal und Ansteuerung | `revision` |
+| 4.2 | Zadar | `revision` |
+| 4.3 | Küste nördlich von Zadar | `revision` |
 
 ## Kapitelstatus
 

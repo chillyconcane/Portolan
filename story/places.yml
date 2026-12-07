@@ -1,16 +1,34 @@
-# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen;
-# Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm). Keine Positionen für Inseln, Kanäle, Buchten und Regionen.
+# Ortsregister: vorhandene IDs und Positionen erhalten; Ortsgliederung 8. Dezember 2026.
+# Neue Textpositionen sind Übersichtspunkte, keine geprüften Einfahrts- oder Ankerwegpunkte.
 places:
 - id: pl-paski-kanal
   name: Paški kanal
   kind: Kanal
   sections:
   - sec-01-04-rt-lun-und-paski-kanal
+  position:
+    lat: 44.71667
+    lon: 14.75
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/01-pag/sections/04-rt-lun-und-paski-kanal.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Paški kanal (44°43''N, 14°45''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
 - id: pl-ninsko-ljubacki-kanal
   name: Ninsko-Ljubački kanal
   kind: Kanal
   sections:
   - sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal
+  position:
+    lat: 44.3
+    lon: 15.25
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/02-ljubacka-vrata-und-ninsko-ljubacki-kanal.md,
+      Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c: Ninsko-Ljubački kanal (44°18''N, 15°15''E). Übersichtspunkt
+      des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
 - id: pl-ljubacka-vrata
   name: Ljubačka vrata
   kind: Ort
@@ -24,7 +42,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.17, S. 183, PDF-S. 180: 44°19''N, 15°16''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.17, S. 183, PDF-S. 180: 44°19''N, 15°16''E; Quellenabgleich
+      05.12.2026'
 - id: pl-novigradsko-more
   name: Novigradsko more
   kind: Ort
@@ -37,7 +56,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.19, S. 184, PDF-S. 181: 44°12''N, 15°32''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.19, S. 184, PDF-S. 181: 44°12''N, 15°32''E; Quellenabgleich
+      05.12.2026'
 - id: pl-hrid-grujica
   name: Hrid Grujica
   kind: Felsen
@@ -49,18 +69,37 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.23, S. 184, PDF-S. 181: 44°25''N, 14°34''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.23, S. 184, PDF-S. 181: 44°25''N, 14°34''E; Quellenabgleich
+      05.12.2026'
 - id: pl-silbanski-kanal
   name: Silbanski kanal
   kind: Kanal
   sections:
   - sec-03-03-silba-und-olib
+  position:
+    lat: 44.36667
+    lon: 14.63333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Silbanski kanal (44°22''N, 14°38''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt;
+      Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
 - id: pl-prolaz-maknare
   name: Prolaz Maknare
   kind: Durchfahrt
   sections:
   - sec-03-06-molat
   - sec-06-03-prolaz-maknare
+  position:
+    lat: 44.2
+    lon: 14.93333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/06-dugi-otok-und-telascica/sections/03-prolaz-maknare.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Prolaz Maknare (44°12''N, 14°56''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt;
+      Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
 - id: pl-pasmanski-kanal
   name: Pašmanski kanal
   kind: Kanal
@@ -70,6 +109,15 @@ places:
   - sec-05-02-pasmanski-kanal
   - sec-05-03-biograd
   - sec-08-02-vrgadski-kanal
+  position:
+    lat: 43.93333
+    lon: 15.41667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/05-ugljan-und-pasman/sections/02-pasmanski-kanal.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Pašmanski kanal (43°56''N, 15°25''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt;
+      Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
 - id: pl-otocic-ostarije
   name: Otočić Ostarije
   kind: Inselchen
@@ -81,7 +129,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.8, S. 180, PDF-S. 177: 43°55''N, 15°28''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.8, S. 180, PDF-S. 177: 43°55''N, 15°28''E; Quellenabgleich
+      05.12.2026'
 - id: pl-rivanjski-kanal
   name: Rivanjski kanal
   kind: Kanal
@@ -92,6 +141,15 @@ places:
   kind: Kanal
   sections:
   - sec-08-01-zirjanski-kanal
+  position:
+    lat: 43.66667
+    lon: 15.68333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/08-murter-und-vodice/sections/01-zirjanski-kanal.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Žirjanski kanal (43°40''N, 15°41''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt;
+      Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
 - id: pl-otocic-hrbosnjak
   name: Otočić Hrbošnjak
   kind: Inselchen
@@ -103,7 +161,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.7, S. 179, PDF-S. 176: 43°39''N, 15°44''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.7, S. 179, PDF-S. 176: 43°39''N, 15°44''E; Quellenabgleich
+      05.12.2026'
 - id: pl-plicina-cavlin
   name: Plićina Čavlin
   kind: Untiefe
@@ -115,12 +174,22 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.7, S. 179, PDF-S. 176: 43°44''N, 15°33''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.7, S. 179, PDF-S. 176: 43°44''N, 15°33''E; Quellenabgleich
+      05.12.2026'
 - id: pl-vrgadski-kanal
   name: Vrgadski kanal
   kind: Kanal
   sections:
   - sec-08-02-vrgadski-kanal
+  position:
+    lat: 43.83333
+    lon: 15.55
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/08-murter-und-vodice/sections/02-vrgadski-kanal.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Vrgadski kanal (43°50''N, 15°33''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt;
+      Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
 - id: pl-otocic-prisnjak
   name: Otočić Prišnjak
   kind: Inselchen
@@ -132,18 +201,37 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.8, S. 180, PDF-S. 177: 43°50''N, 15°34''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.8, S. 180, PDF-S. 177: 43°50''N, 15°34''E; Quellenabgleich
+      05.12.2026'
 - id: pl-sibenski-kanal
   name: Šibenski kanal
   kind: Kanal
   sections:
   - sec-09-01-zufahrten-nach-sibenik
   - sec-09-03-sibenik
+  position:
+    lat: 43.66667
+    lon: 15.86667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/09-sibenik-und-krka/sections/01-zufahrten-nach-sibenik.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Šibenski kanal (43°40''N, 15°52''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt;
+      Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
 - id: pl-zlarinski-kanal
   name: Zlarinski kanal
   kind: Kanal
   sections:
   - sec-09-01-zufahrten-nach-sibenik
+  position:
+    lat: 43.68333
+    lon: 15.81667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/09-sibenik-und-krka/sections/01-zufahrten-nach-sibenik.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Zlarinski kanal (43°41''N, 15°49''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt;
+      Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
 - id: pl-rt-movar
   name: Rt Movar
   kind: Kap
@@ -156,7 +244,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.2, S. 177, PDF-S. 174: 43°30''N, 15°57''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.2, S. 177, PDF-S. 174: 43°30''N, 15°57''E; Quellenabgleich
+      05.12.2026'
 - id: pl-hrid-mulo
   name: Hrid Mulo
   kind: Felsen
@@ -168,7 +257,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.2, S. 177, PDF-S. 174: 43°31''N, 15°55''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.2, S. 177, PDF-S. 174: 43°31''N, 15°55''E; Quellenabgleich
+      05.12.2026'
 - id: pl-luka-rogoznica
   name: Luka Rogoznica
   kind: Hafen
@@ -180,7 +270,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.3, S. 177, PDF-S. 174: 43°31''N, 15°58''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.3, S. 177, PDF-S. 174: 43°31''N, 15°58''E; Quellenabgleich
+      05.12.2026'
 - id: pl-rt-kremik
   name: Rt Kremik
   kind: Kap
@@ -192,7 +283,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.4, S. 178, PDF-S. 175: 43°35''N, 15°56''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.4, S. 178, PDF-S. 175: 43°35''N, 15°56''E; Quellenabgleich
+      05.12.2026'
 - id: pl-otocic-lukomjak
   name: Otočić Lukomjak
   kind: Inselchen
@@ -204,7 +296,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.4, S. 178, PDF-S. 175: 43°35''N, 15°52''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.4, S. 178, PDF-S. 175: 43°35''N, 15°52''E; Quellenabgleich
+      05.12.2026'
 - id: pl-otocic-blitvenica
   name: Otočić Blitvenica
   kind: Inselchen
@@ -216,4 +309,782 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.7, S. 179, PDF-S. 176: 43°37''N, 15°35''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 11.7, S. 179, PDF-S. 176: 43°37''N, 15°35''E; Quellenabgleich
+      05.12.2026'
+- id: pl-pag
+  name: Pag
+  kind: Insel
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 44.41667
+    lon: 15.06667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/01-pag/sections/01-ueberblick.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Pag (44°25''N, 15°04''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
+- id: pl-paski-zaljev
+  name: Paški zaljev
+  kind: Bucht
+  sections:
+  - sec-01-02-paski-zaljev-und-pag-stadt
+  position:
+    lat: 44.46667
+    lon: 15.01667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/01-pag/sections/02-paski-zaljev-und-pag-stadt.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Paški zaljev (44°28''N, 15°01''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
+- id: pl-pag-stadt
+  name: Pag-Stadt
+  kind: Ort
+  sections:
+  - sec-01-02-paski-zaljev-und-pag-stadt
+- id: pl-rt-deda
+  name: Rt Deda
+  kind: Kap
+  sections:
+  - sec-01-03-stara-novalja
+  position:
+    lat: 44.61667
+    lon: 14.86667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/01-pag/sections/03-stara-novalja.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Rt Deda (44°37''N, 14°52''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
+- id: pl-stara-novalja
+  name: Stara Novalja
+  kind: Ort
+  sections:
+  - sec-01-03-stara-novalja
+- id: pl-rt-lun
+  name: Rt Lun
+  kind: Kap
+  sections:
+  - sec-01-04-rt-lun-und-paski-kanal
+  position:
+    lat: 44.7
+    lon: 14.73333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/01-pag/sections/04-rt-lun-und-paski-kanal.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Rt Lun (44°42''N, 14°44''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
+- id: pl-dolfin
+  name: Dolfin
+  kind: Insel
+  sections:
+  - sec-01-04-rt-lun-und-paski-kanal
+  position:
+    lat: 44.68333
+    lon: 14.68333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/01-pag/sections/04-rt-lun-und-paski-kanal.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Dolfin (44°41''N, 14°41''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
+- id: pl-velebitski-kanal
+  name: Velebitski kanal
+  kind: Kanal
+  sections:
+  - sec-01-05-ostseite-und-bora
+  - sec-02-01-suedlicher-velebitski-kanal
+- id: pl-aci-marina-simuni
+  name: ACI Marina Šimuni
+  kind: Marina
+  sections:
+  - sec-01-05-ostseite-und-bora
+- id: pl-novalja
+  name: Novalja
+  kind: Ort
+  sections:
+  - sec-01-05-ostseite-und-bora
+- id: pl-otocici-razanci
+  name: Otočići Ražanci
+  kind: Inselchen
+  sections:
+  - sec-02-01-suedlicher-velebitski-kanal
+- id: pl-kanal-nove-povljane
+  name: Kanal Nove Povljane
+  kind: Ort
+  sections:
+  - sec-02-03-kanal-nove-povljane
+  position:
+    lat: 44.31667
+    lon: 15.08333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/03-kanal-nove-povljane.md,
+      Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c: Kanal Nove Povljane (44°19''N, 15°05''E). Übersichtspunkt
+      des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
+- id: pl-novsko-zdrilo
+  name: Novsko ždrilo
+  kind: Durchfahrt
+  sections:
+  - sec-02-04-novsko-zdrilo
+- id: pl-maslenica
+  name: Maslenica
+  kind: Ort
+  sections:
+  - sec-02-04-novsko-zdrilo
+- id: pl-luka-novigrad
+  name: Luka Novigrad
+  kind: Hafen
+  sections:
+  - sec-02-05-novigradsko-more-und-karinsko-more
+- id: pl-karinsko-zdrilo
+  name: Karinsko ždrilo
+  kind: Durchfahrt
+  sections:
+  - sec-02-05-novigradsko-more-und-karinsko-more
+- id: pl-karinsko-more
+  name: Karinsko more
+  kind: Meeresbucht
+  sections:
+  - sec-02-05-novigradsko-more-und-karinsko-more
+- id: pl-zrmanja
+  name: Zrmanja
+  kind: Fluss
+  sections:
+  - sec-02-05-novigradsko-more-und-karinsko-more
+- id: pl-obrovac
+  name: Obrovac
+  kind: Ort
+  sections:
+  - sec-02-05-novigradsko-more-und-karinsko-more
+- id: pl-kvarnericka-vrata
+  name: Kvarnerićka vrata
+  kind: Durchfahrt
+  sections:
+  - sec-03-02-kvarnericka-vrata
+  position:
+    lat: 44.43333
+    lon: 14.56667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/03-olib-silba-premuda-und-molat/sections/02-kvarnericka-vrata.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Kvarnerićka vrata (44°26''N, 14°34''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt;
+      Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
+- id: pl-silba
+  name: Silba
+  kind: Insel
+  sections:
+  - sec-03-03-silba-und-olib
+  position:
+    lat: 44.38333
+    lon: 14.7
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Silba (44°23''N, 14°42''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
+- id: pl-olib
+  name: Olib
+  kind: Insel
+  sections:
+  - sec-03-03-silba-und-olib
+  position:
+    lat: 44.38333
+    lon: 14.78333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Olib (44°23''N, 14°47''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
+- id: pl-planik
+  name: Planik
+  kind: Insel
+  sections:
+  - sec-03-03-silba-und-olib
+- id: pl-olipski-kanal
+  name: Olipski kanal
+  kind: Kanal
+  sections:
+  - sec-03-03-silba-und-olib
+  position:
+    lat: 44.36667
+    lon: 14.73333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Olipski kanal (44°22''N, 14°44''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt;
+      Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
+- id: pl-silba-osthafen
+  name: Silba – Osthafen
+  kind: Ort
+  sections:
+  - sec-03-03-silba-und-olib
+- id: pl-zalic
+  name: Žalić
+  kind: Ort
+  sections:
+  - sec-03-03-silba-und-olib
+- id: pl-uvala-sv-ante-auf-silba
+  name: Uvala Sv. Ante auf Silba
+  kind: Bucht
+  sections:
+  - sec-03-03-silba-und-olib
+- id: pl-olib-hafen
+  name: Olib – Hafen
+  kind: Hafen
+  sections:
+  - sec-03-03-silba-und-olib
+- id: pl-premuda
+  name: Premuda
+  kind: Insel
+  sections:
+  - sec-03-04-premuda-und-skarda
+  position:
+    lat: 44.33333
+    lon: 14.61667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/03-olib-silba-premuda-und-molat/sections/04-premuda-und-skarda.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Premuda (44°20''N, 14°37''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
+- id: pl-skarda
+  name: Škarda
+  kind: Insel
+  sections:
+  - sec-03-04-premuda-und-skarda
+- id: pl-premudska-vrata
+  name: Premudska vrata
+  kind: Durchfahrt
+  sections:
+  - sec-03-04-premuda-und-skarda
+- id: pl-luka-krijal
+  name: Luka Krijal
+  kind: Hafen
+  sections:
+  - sec-03-04-premuda-und-skarda
+- id: pl-ist
+  name: Ist
+  kind: Insel
+  sections:
+  - sec-03-05-ist
+  position:
+    lat: 44.26667
+    lon: 14.75
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/03-olib-silba-premuda-und-molat/sections/05-ist.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Ist (44°16''N, 14°45''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
+- id: pl-ist-hafen
+  name: Ist – Hafen
+  kind: Hafen
+  sections:
+  - sec-03-05-ist
+- id: pl-prolaz-zapuntel
+  name: Prolaz Zapuntel
+  kind: Durchfahrt
+  sections:
+  - sec-03-05-ist
+- id: pl-molat
+  name: Molat
+  kind: Insel
+  sections:
+  - sec-03-06-molat
+  position:
+    lat: 44.23333
+    lon: 14.85
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/03-olib-silba-premuda-und-molat/sections/06-molat.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Molat (44°14''N, 14°51''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
+- id: pl-rt-bonaster
+  name: Rt Bonaster
+  kind: Kap
+  sections:
+  - sec-03-06-molat
+- id: pl-brguljski-zaljev
+  name: Brguljski zaljev
+  kind: Bucht
+  sections:
+  - sec-03-06-molat
+- id: pl-uvala-lucina-auf-molat
+  name: Uvala Lucina auf Molat
+  kind: Bucht
+  sections:
+  - sec-03-06-molat
+- id: pl-uvala-vrulje-auf-molat
+  name: Uvala Vrulje auf Molat
+  kind: Bucht
+  sections:
+  - sec-03-06-molat
+- id: pl-luka-jazi
+  name: Luka Jazi
+  kind: Hafen
+  sections:
+  - sec-03-06-molat
+- id: pl-uvala-zapuntel
+  name: Uvala Zapuntel
+  kind: Bucht
+  sections:
+  - sec-03-06-molat
+- id: pl-zadarski-kanal
+  name: Zadarski kanal
+  kind: Kanal
+  sections:
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+- id: pl-rt-skala
+  name: Rt Skala
+  kind: Kap
+  sections:
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  position:
+    lat: 44.2
+    lon: 15.15
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/04-zadar/sections/01-zadarski-kanal-und-ansteuerung.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Rt Skala (44°12''N, 15°09''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
+- id: pl-rt-radman
+  name: Rt Radman
+  kind: Kap
+  sections:
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+- id: pl-otocic-osljak
+  name: Otočić Ošljak
+  kind: Inselchen
+  sections:
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+- id: pl-bokanjac
+  name: Bokanjac
+  kind: Ort
+  sections:
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+- id: pl-zadar
+  name: Zadar
+  kind: Ort
+  sections:
+  - sec-04-02-zadar
+  position:
+    lat: 44.11667
+    lon: 15.21667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/04-zadar/sections/02-zadar.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Zadar (44°07''N, 15°13''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
+- id: pl-luka-zadar
+  name: Luka Zadar
+  kind: Hafen
+  sections:
+  - sec-04-02-zadar
+- id: pl-marina-zadar
+  name: Marina Zadar
+  kind: Marina
+  sections:
+  - sec-04-02-zadar
+- id: pl-marina-vitrenjak
+  name: Marina Vitrenjak
+  kind: Marina
+  sections:
+  - sec-04-02-zadar
+- id: pl-marina-borik
+  name: Marina Borik
+  kind: Marina
+  sections:
+  - sec-04-02-zadar
+- id: pl-marina-dalmacija
+  name: Marina Dalmacija
+  kind: Marina
+  sections:
+  - sec-04-02-zadar
+- id: pl-luka-gazenica
+  name: Luka Gaženica
+  kind: Hafen
+  sections:
+  - sec-04-02-zadar
+- id: pl-sidriste-zaton
+  name: Sidrište Zaton
+  kind: Bucht
+  sections:
+  - sec-04-03-kueste-noerdlich-von-zadar
+- id: pl-vir
+  name: Vir
+  kind: Insel
+  sections:
+  - sec-04-03-kueste-noerdlich-von-zadar
+  position:
+    lat: 44.3
+    lon: 15.06667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/04-zadar/sections/03-kueste-noerdlich-von-zadar.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Vir (44°18''N, 15°04''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
+- id: pl-privlacki-zaton
+  name: Privlački zaton
+  kind: Bucht
+  sections:
+  - sec-04-03-kueste-noerdlich-von-zadar
+- id: pl-privlacki-gaz
+  name: Privlački gaz
+  kind: Durchfahrt
+  sections:
+  - sec-04-03-kueste-noerdlich-von-zadar
+- id: pl-ugljan
+  name: Ugljan
+  kind: Insel
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-pasman
+  name: Pašman
+  kind: Insel
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-biograd
+  name: Biograd
+  kind: Ort
+  sections:
+  - sec-05-03-biograd
+- id: pl-marina-kornati
+  name: Marina Kornati
+  kind: Marina
+  sections:
+  - sec-05-03-biograd
+- id: pl-marina-sangulin
+  name: Marina Šangulin
+  kind: Marina
+  sections:
+  - sec-05-03-biograd
+- id: pl-tkon
+  name: Tkon
+  kind: Ort
+  sections:
+  - sec-05-03-biograd
+- id: pl-prolaz-zdrelac
+  name: Prolaz Ždrelac
+  kind: Durchfahrt
+  sections:
+  - sec-05-04-prolaz-zdrelac
+- id: pl-otocici-tri-sestrice
+  name: Otočići Tri Sestrice
+  kind: Inselchen
+  sections:
+  - sec-05-05-rivanjski-kanal
+- id: pl-plicina-sajda
+  name: Plićina Sajda
+  kind: Untiefe
+  sections:
+  - sec-05-05-rivanjski-kanal
+- id: pl-dugi-otok
+  name: Dugi otok
+  kind: Insel
+  sections:
+  - sec-06-01-dugi-otok
+  position:
+    lat: 43.98333
+    lon: 15.06667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/06-dugi-otok-und-telascica/sections/01-dugi-otok.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Dugi otok (43°59''N, 15°04''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
+- id: pl-rt-veli-rat
+  name: Rt Veli Rat
+  kind: Kap
+  sections:
+  - sec-06-01-dugi-otok
+  position:
+    lat: 44.15
+    lon: 14.81667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/06-dugi-otok-und-telascica/sections/01-dugi-otok.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Rt Veli Rat (44°09''N, 14°49''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
+- id: pl-srednji-kanal
+  name: Srednji kanal
+  kind: Kanal
+  sections:
+  - sec-06-02-srednji-kanal
+  position:
+    lat: 44.0
+    lon: 15.21667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/06-dugi-otok-und-telascica/sections/02-srednji-kanal.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Srednji kanal (44°00''N, 15°13''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt;
+      Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
+- id: pl-otocic-kosara
+  name: Otočić Košara
+  kind: Inselchen
+  sections:
+  - sec-06-02-srednji-kanal
+  position:
+    lat: 43.88333
+    lon: 15.4
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/06-dugi-otok-und-telascica/sections/02-srednji-kanal.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Otočić Košara (43°53''N, 15°24''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt;
+      Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
+- id: pl-hrid-galijolica
+  name: Hrid Galijolica
+  kind: Felsen
+  sections:
+  - sec-06-02-srednji-kanal
+- id: pl-otocic-golac
+  name: Otočić Golac
+  kind: Inselchen
+  sections:
+  - sec-06-03-prolaz-maknare
+- id: pl-velo-zaplo
+  name: Velo Zaplo
+  kind: Durchfahrt
+  sections:
+  - sec-06-03-prolaz-maknare
+- id: pl-luka-telascica
+  name: Luka Telašćica
+  kind: Hafen
+  sections:
+  - sec-06-04-telascica
+  position:
+    lat: 43.88333
+    lon: 15.16667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/06-dugi-otok-und-telascica/sections/04-telascica.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Luka Telašćica (43°53''N, 15°10''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt;
+      Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
+- id: pl-sali
+  name: Sali
+  kind: Ort
+  sections:
+  - sec-06-04-telascica
+- id: pl-zaglav
+  name: Zaglav
+  kind: Ort
+  sections:
+  - sec-06-04-telascica
+- id: pl-uvala-triluke
+  name: Uvala Triluke
+  kind: Bucht
+  sections:
+  - sec-06-04-telascica
+- id: pl-bozava
+  name: Božava
+  kind: Ort
+  sections:
+  - sec-06-04-telascica
+- id: pl-brbinj
+  name: Brbinj
+  kind: Ort
+  sections:
+  - sec-06-04-telascica
+- id: pl-uvala-lucina-bei-brbinj
+  name: Uvala Lučina bei Brbinj
+  kind: Bucht
+  sections:
+  - sec-06-04-telascica
+- id: pl-marina-veli-rat
+  name: Marina Veli Rat
+  kind: Marina
+  sections:
+  - sec-06-04-telascica
+- id: pl-kornat
+  name: Kornat
+  kind: Insel
+  sections:
+  - sec-07-01-ueberblick
+- id: pl-prolaz-proversa
+  name: Prolaz Proversa
+  kind: Durchfahrt
+  sections:
+  - sec-07-01-ueberblick
+- id: pl-nationalpark-kornati
+  name: Nationalpark Kornati
+  kind: Ort
+  sections:
+  - sec-07-01-ueberblick
+- id: pl-aci-marina-piskera
+  name: ACI Marina Piškera
+  kind: Marina
+  sections:
+  - sec-07-01-ueberblick
+- id: pl-aci-marina-zut
+  name: ACI Marina Žut
+  kind: Marina
+  sections:
+  - sec-07-01-ueberblick
+- id: pl-pirovacki-zaljev
+  name: Pirovački zaljev
+  kind: Bucht
+  sections:
+  - sec-08-03-pirovacki-zaljev
+  position:
+    lat: 43.83333
+    lon: 15.61667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/08-murter-und-vodice/sections/03-pirovacki-zaljev.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Pirovački zaljev (43°50''N, 15°37''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt;
+      Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
+- id: pl-pirovac
+  name: Pirovac
+  kind: Ort
+  sections:
+  - sec-08-03-pirovacki-zaljev
+- id: pl-tisno
+  name: Tisno
+  kind: Ort
+  sections:
+  - sec-08-03-pirovacki-zaljev
+- id: pl-aci-marina-jezera
+  name: ACI Marina Jezera
+  kind: Marina
+  sections:
+  - sec-08-03-pirovacki-zaljev
+- id: pl-vodice
+  name: Vodice
+  kind: Ort
+  sections:
+  - sec-08-03-pirovacki-zaljev
+- id: pl-sibenska-vrata
+  name: Šibenska vrata
+  kind: Durchfahrt
+  sections:
+  - sec-09-01-zufahrten-nach-sibenik
+- id: pl-kanal-sveti-ante
+  name: Kanal Sveti Ante
+  kind: Ort
+  sections:
+  - sec-09-02-kanal-sveti-ante
+- id: pl-rt-jadrija
+  name: Rt Jadrija
+  kind: Kap
+  sections:
+  - sec-09-02-kanal-sveti-ante
+- id: pl-sveti-nikola
+  name: Sveti Nikola
+  kind: Ort
+  sections:
+  - sec-09-02-kanal-sveti-ante
+- id: pl-hrid-rocni
+  name: Hrid Ročni
+  kind: Felsen
+  sections:
+  - sec-09-02-kanal-sveti-ante
+- id: pl-sibenik
+  name: Šibenik
+  kind: Ort
+  sections:
+  - sec-09-03-sibenik
+  position:
+    lat: 43.73333
+    lon: 15.88333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/09-sibenik-und-krka/sections/03-sibenik.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Šibenik (43°44''N, 15°53''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
+- id: pl-luka-sibenik
+  name: Luka Šibenik
+  kind: Hafen
+  sections:
+  - sec-09-03-sibenik
+- id: pl-d-marin-mandalina
+  name: D-Marin Mandalina
+  kind: Marina
+  sections:
+  - sec-09-03-sibenik
+- id: pl-krka
+  name: Krka
+  kind: Fluss
+  sections:
+  - sec-09-04-krka
+- id: pl-prokljansko-jezero
+  name: Prokljansko jezero
+  kind: See
+  sections:
+  - sec-09-04-krka
+- id: pl-aci-marina-skradin
+  name: ACI Marina Skradin
+  kind: Marina
+  sections:
+  - sec-09-04-krka
+- id: pl-plic-veli-brak
+  name: Plić Veli Brak
+  kind: Untiefe
+  sections:
+  - sec-10-01-rt-movar-und-hrid-mulo
+- id: pl-svilan
+  name: Svilan
+  kind: Insel
+  sections:
+  - sec-10-01-rt-movar-und-hrid-mulo
+- id: pl-smokvica-vela
+  name: Smokvica Vela
+  kind: Insel
+  sections:
+  - sec-10-01-rt-movar-und-hrid-mulo
+- id: pl-rt-konj
+  name: Rt Konj
+  kind: Kap
+  sections:
+  - sec-10-01-rt-movar-und-hrid-mulo
+- id: pl-marina-frapa
+  name: Marina Frapa
+  kind: Marina
+  sections:
+  - sec-10-02-luka-rogoznica
+- id: pl-luka-peles
+  name: Luka Peleš
+  kind: Hafen
+  sections:
+  - sec-10-03-primosten
+- id: pl-luka-primosten
+  name: Luka Primošten
+  kind: Hafen
+  sections:
+  - sec-10-03-primosten
+- id: pl-marina-kremik
+  name: Marina Kremik
+  kind: Marina
+  sections:
+  - sec-10-03-primosten
+- id: pl-rt-podvara
+  name: Rt Podvara
+  kind: Kap
+  sections:
+  - sec-05-03-biograd
+  position:
+    lat: 44.05
+    lon: 15.3
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Übernommen aus chapters/05-ugljan-und-pasman/sections/03-biograd.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
+      Rt Podvara (44°03''N, 15°18''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'

@@ -12,11 +12,11 @@ Die Zufahrt ins Hinterland beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Südlicher Velebitski kanal | `approved` |
-| 2.2 | Ljubačka vrata und Ninsko-Ljubački kanal | `approved` |
+| 2.1 | Südlicher Velebitski kanal | `revision` |
+| 2.2 | Ljubačka vrata und Ninsko-Ljubački kanal | `revision` |
 | 2.3 | Kanal Nove Povljane | `approved` |
-| 2.4 | Novsko ždrilo | `approved` |
-| 2.5 | Novigradsko more und Karinsko more | `approved` |
+| 2.4 | Novsko ždrilo | `revision` |
+| 2.5 | Novigradsko more und Karinsko more | `revision` |
 
 ## Kapitelstatus
 

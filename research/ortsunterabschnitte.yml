@@ -1,0 +1,2425 @@
+datum: '2026-12-08'
+quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift
+  und Pfad sind die genaue Fundstelle. Kurze Einzelorte bleiben ohne künstliche Untergliederung auf Abschnittsebene.'
+zuordnungen:
+- orts_id: pl-pag
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-pag/sections/01-ueberblick.md
+  ueberschrift: 1.1 Überblick
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-paski-zaljev
+  abschnitt: sec-01-02-paski-zaljev-und-pag-stadt
+  pfad: chapters/01-pag/sections/02-paski-zaljev-und-pag-stadt.md
+  ueberschrift: Paški zaljev
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pag-stadt
+  abschnitt: sec-01-02-paski-zaljev-und-pag-stadt
+  pfad: chapters/01-pag/sections/02-paski-zaljev-und-pag-stadt.md
+  ueberschrift: Pag-Stadt
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rt-deda
+  abschnitt: sec-01-03-stara-novalja
+  pfad: chapters/01-pag/sections/03-stara-novalja.md
+  ueberschrift: Rt Deda
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-stara-novalja
+  abschnitt: sec-01-03-stara-novalja
+  pfad: chapters/01-pag/sections/03-stara-novalja.md
+  ueberschrift: Stara Novalja
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rt-lun
+  abschnitt: sec-01-04-rt-lun-und-paski-kanal
+  pfad: chapters/01-pag/sections/04-rt-lun-und-paski-kanal.md
+  ueberschrift: Rt Lun
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-dolfin
+  abschnitt: sec-01-04-rt-lun-und-paski-kanal
+  pfad: chapters/01-pag/sections/04-rt-lun-und-paski-kanal.md
+  ueberschrift: Dolfin
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-paski-kanal
+  abschnitt: sec-01-04-rt-lun-und-paski-kanal
+  pfad: chapters/01-pag/sections/04-rt-lun-und-paski-kanal.md
+  ueberschrift: Paški kanal
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-velebitski-kanal
+  abschnitt: sec-01-05-ostseite-und-bora
+  pfad: chapters/01-pag/sections/05-ostseite-und-bora.md
+  ueberschrift: Velebitski kanal und Bora
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-aci-marina-simuni
+  abschnitt: sec-01-05-ostseite-und-bora
+  pfad: chapters/01-pag/sections/05-ostseite-und-bora.md
+  ueberschrift: ACI Marina Šimuni
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-novalja
+  abschnitt: sec-01-05-ostseite-und-bora
+  pfad: chapters/01-pag/sections/05-ostseite-und-bora.md
+  ueberschrift: Novalja
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-velebitski-kanal
+  abschnitt: sec-02-01-suedlicher-velebitski-kanal
+  pfad: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/01-suedlicher-velebitski-kanal.md
+  ueberschrift: 2.1 Südlicher Velebitski kanal
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-otocici-razanci
+  abschnitt: sec-02-01-suedlicher-velebitski-kanal
+  pfad: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/01-suedlicher-velebitski-kanal.md
+  ueberschrift: Otočići Ražanci
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ljubacka-vrata
+  abschnitt: sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal
+  pfad: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/02-ljubacka-vrata-und-ninsko-ljubacki-kanal.md
+  ueberschrift: Ljubačka vrata
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ninsko-ljubacki-kanal
+  abschnitt: sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal
+  pfad: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/02-ljubacka-vrata-und-ninsko-ljubacki-kanal.md
+  ueberschrift: Ninsko-Ljubački kanal
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kanal-nove-povljane
+  abschnitt: sec-02-03-kanal-nove-povljane
+  pfad: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/03-kanal-nove-povljane.md
+  ueberschrift: 2.3 Kanal Nove Povljane
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-novsko-zdrilo
+  abschnitt: sec-02-04-novsko-zdrilo
+  pfad: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/04-novsko-zdrilo.md
+  ueberschrift: Novsko ždrilo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-maslenica
+  abschnitt: sec-02-04-novsko-zdrilo
+  pfad: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/04-novsko-zdrilo.md
+  ueberschrift: Maslenica und Brücken
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-novigradsko-more
+  abschnitt: sec-02-05-novigradsko-more-und-karinsko-more
+  pfad: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/05-novigradsko-more-und-karinsko-more.md
+  ueberschrift: Novigradsko more
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-luka-novigrad
+  abschnitt: sec-02-05-novigradsko-more-und-karinsko-more
+  pfad: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/05-novigradsko-more-und-karinsko-more.md
+  ueberschrift: Luka Novigrad
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-karinsko-zdrilo
+  abschnitt: sec-02-05-novigradsko-more-und-karinsko-more
+  pfad: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/05-novigradsko-more-und-karinsko-more.md
+  ueberschrift: Karinsko ždrilo und Karinsko more
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-karinsko-more
+  abschnitt: sec-02-05-novigradsko-more-und-karinsko-more
+  pfad: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/05-novigradsko-more-und-karinsko-more.md
+  ueberschrift: Karinsko ždrilo und Karinsko more
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-zrmanja
+  abschnitt: sec-02-05-novigradsko-more-und-karinsko-more
+  pfad: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/05-novigradsko-more-und-karinsko-more.md
+  ueberschrift: Zrmanja und Obrovac
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-obrovac
+  abschnitt: sec-02-05-novigradsko-more-und-karinsko-more
+  pfad: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/05-novigradsko-more-und-karinsko-more.md
+  ueberschrift: Zrmanja und Obrovac
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kvarnericka-vrata
+  abschnitt: sec-03-02-kvarnericka-vrata
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/02-kvarnericka-vrata.md
+  ueberschrift: 3.2 Kvarnerićka vrata
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-hrid-grujica
+  abschnitt: sec-03-02-kvarnericka-vrata
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/02-kvarnericka-vrata.md
+  ueberschrift: 3.2 Kvarnerićka vrata
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-silba
+  abschnitt: sec-03-03-silba-und-olib
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md
+  ueberschrift: Silba
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-olib
+  abschnitt: sec-03-03-silba-und-olib
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md
+  ueberschrift: Olib
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-planik
+  abschnitt: sec-03-03-silba-und-olib
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md
+  ueberschrift: Planik
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-olipski-kanal
+  abschnitt: sec-03-03-silba-und-olib
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md
+  ueberschrift: Olipski kanal
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-silbanski-kanal
+  abschnitt: sec-03-03-silba-und-olib
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md
+  ueberschrift: Silbanski kanal
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-silba-osthafen
+  abschnitt: sec-03-03-silba-und-olib
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md
+  ueberschrift: Silba – Osthafen, Žalić und Sv. Ante
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-zalic
+  abschnitt: sec-03-03-silba-und-olib
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md
+  ueberschrift: Silba – Osthafen, Žalić und Sv. Ante
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-uvala-sv-ante-auf-silba
+  abschnitt: sec-03-03-silba-und-olib
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md
+  ueberschrift: Silba – Osthafen, Žalić und Sv. Ante
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-olib-hafen
+  abschnitt: sec-03-03-silba-und-olib
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md
+  ueberschrift: Olib – Hafen
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-premuda
+  abschnitt: sec-03-04-premuda-und-skarda
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/04-premuda-und-skarda.md
+  ueberschrift: Premuda
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-skarda
+  abschnitt: sec-03-04-premuda-und-skarda
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/04-premuda-und-skarda.md
+  ueberschrift: Škarda
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-premudska-vrata
+  abschnitt: sec-03-04-premuda-und-skarda
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/04-premuda-und-skarda.md
+  ueberschrift: Premudska vrata
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-luka-krijal
+  abschnitt: sec-03-04-premuda-und-skarda
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/04-premuda-und-skarda.md
+  ueberschrift: Luka Krijal
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ist
+  abschnitt: sec-03-05-ist
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/05-ist.md
+  ueberschrift: 3.5 Ist
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-ist-hafen
+  abschnitt: sec-03-05-ist
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/05-ist.md
+  ueberschrift: Ist – Hafen und Prolaz Zapuntel
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-prolaz-zapuntel
+  abschnitt: sec-03-05-ist
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/05-ist.md
+  ueberschrift: Ist – Hafen und Prolaz Zapuntel
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-molat
+  abschnitt: sec-03-06-molat
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/06-molat.md
+  ueberschrift: 3.6 Molat
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-rt-bonaster
+  abschnitt: sec-03-06-molat
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/06-molat.md
+  ueberschrift: 3.6 Molat
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-brguljski-zaljev
+  abschnitt: sec-03-06-molat
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/06-molat.md
+  ueberschrift: Brguljski zaljev
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-uvala-lucina-auf-molat
+  abschnitt: sec-03-06-molat
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/06-molat.md
+  ueberschrift: Uvala Lucina und Buchten von Molat
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-uvala-vrulje-auf-molat
+  abschnitt: sec-03-06-molat
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/06-molat.md
+  ueberschrift: Uvala Lucina und Buchten von Molat
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-luka-jazi
+  abschnitt: sec-03-06-molat
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/06-molat.md
+  ueberschrift: Uvala Lucina und Buchten von Molat
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-uvala-zapuntel
+  abschnitt: sec-03-06-molat
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/06-molat.md
+  ueberschrift: Uvala Lucina und Buchten von Molat
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-zadarski-kanal
+  abschnitt: sec-04-01-zadarski-kanal-und-ansteuerung
+  pfad: chapters/04-zadar/sections/01-zadarski-kanal-und-ansteuerung.md
+  ueberschrift: 4.1 Zadarski kanal und Ansteuerung
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-rt-skala
+  abschnitt: sec-04-01-zadarski-kanal-und-ansteuerung
+  pfad: chapters/04-zadar/sections/01-zadarski-kanal-und-ansteuerung.md
+  ueberschrift: 4.1 Zadarski kanal und Ansteuerung
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-rt-radman
+  abschnitt: sec-04-01-zadarski-kanal-und-ansteuerung
+  pfad: chapters/04-zadar/sections/01-zadarski-kanal-und-ansteuerung.md
+  ueberschrift: 4.1 Zadarski kanal und Ansteuerung
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-otocic-osljak
+  abschnitt: sec-04-01-zadarski-kanal-und-ansteuerung
+  pfad: chapters/04-zadar/sections/01-zadarski-kanal-und-ansteuerung.md
+  ueberschrift: 4.1 Zadarski kanal und Ansteuerung
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-bokanjac
+  abschnitt: sec-04-01-zadarski-kanal-und-ansteuerung
+  pfad: chapters/04-zadar/sections/01-zadarski-kanal-und-ansteuerung.md
+  ueberschrift: 4.1 Zadarski kanal und Ansteuerung
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-zadarski-kanal
+  abschnitt: sec-04-01-zadarski-kanal-und-ansteuerung
+  pfad: chapters/04-zadar/sections/01-zadarski-kanal-und-ansteuerung.md
+  ueberschrift: Zadarski kanal – Landmarken
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-zadar
+  abschnitt: sec-04-02-zadar
+  pfad: chapters/04-zadar/sections/02-zadar.md
+  ueberschrift: Zadar – Stadthafen
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-luka-zadar
+  abschnitt: sec-04-02-zadar
+  pfad: chapters/04-zadar/sections/02-zadar.md
+  ueberschrift: Zadar – Stadthafen
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marina-zadar
+  abschnitt: sec-04-02-zadar
+  pfad: chapters/04-zadar/sections/02-zadar.md
+  ueberschrift: Marina Zadar
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marina-vitrenjak
+  abschnitt: sec-04-02-zadar
+  pfad: chapters/04-zadar/sections/02-zadar.md
+  ueberschrift: Marina Vitrenjak
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marina-borik
+  abschnitt: sec-04-02-zadar
+  pfad: chapters/04-zadar/sections/02-zadar.md
+  ueberschrift: Marina Borik
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marina-dalmacija
+  abschnitt: sec-04-02-zadar
+  pfad: chapters/04-zadar/sections/02-zadar.md
+  ueberschrift: Marina Dalmacija
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-luka-gazenica
+  abschnitt: sec-04-02-zadar
+  pfad: chapters/04-zadar/sections/02-zadar.md
+  ueberschrift: Zadar – Gaženica und Personenverkehr
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sidriste-zaton
+  abschnitt: sec-04-03-kueste-noerdlich-von-zadar
+  pfad: chapters/04-zadar/sections/03-kueste-noerdlich-von-zadar.md
+  ueberschrift: Sidrište Zaton
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-vir
+  abschnitt: sec-04-03-kueste-noerdlich-von-zadar
+  pfad: chapters/04-zadar/sections/03-kueste-noerdlich-von-zadar.md
+  ueberschrift: Vir
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-privlacki-zaton
+  abschnitt: sec-04-03-kueste-noerdlich-von-zadar
+  pfad: chapters/04-zadar/sections/03-kueste-noerdlich-von-zadar.md
+  ueberschrift: Privlački zaton
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-privlacki-gaz
+  abschnitt: sec-04-03-kueste-noerdlich-von-zadar
+  pfad: chapters/04-zadar/sections/03-kueste-noerdlich-von-zadar.md
+  ueberschrift: Privlački gaz
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ugljan
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-ugljan-und-pasman/sections/01-ueberblick.md
+  ueberschrift: 5.1 Überblick
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-pasman
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-ugljan-und-pasman/sections/01-ueberblick.md
+  ueberschrift: 5.1 Überblick
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-pasmanski-kanal
+  abschnitt: sec-05-02-pasmanski-kanal
+  pfad: chapters/05-ugljan-und-pasman/sections/02-pasmanski-kanal.md
+  ueberschrift: 5.2 Pašmanski kanal
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-otocic-ostarije
+  abschnitt: sec-05-02-pasmanski-kanal
+  pfad: chapters/05-ugljan-und-pasman/sections/02-pasmanski-kanal.md
+  ueberschrift: Otočić Ostarije
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-biograd
+  abschnitt: sec-05-03-biograd
+  pfad: chapters/05-ugljan-und-pasman/sections/03-biograd.md
+  ueberschrift: Biograd
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marina-kornati
+  abschnitt: sec-05-03-biograd
+  pfad: chapters/05-ugljan-und-pasman/sections/03-biograd.md
+  ueberschrift: Marina Kornati und Marina Šangulin
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marina-sangulin
+  abschnitt: sec-05-03-biograd
+  pfad: chapters/05-ugljan-und-pasman/sections/03-biograd.md
+  ueberschrift: Marina Kornati und Marina Šangulin
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-tkon
+  abschnitt: sec-05-03-biograd
+  pfad: chapters/05-ugljan-und-pasman/sections/03-biograd.md
+  ueberschrift: Tkon
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-prolaz-zdrelac
+  abschnitt: sec-05-04-prolaz-zdrelac
+  pfad: chapters/05-ugljan-und-pasman/sections/04-prolaz-zdrelac.md
+  ueberschrift: 5.4 Prolaz Ždrelac
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-rivanjski-kanal
+  abschnitt: sec-05-05-rivanjski-kanal
+  pfad: chapters/05-ugljan-und-pasman/sections/05-rivanjski-kanal.md
+  ueberschrift: 5.5 Rivanjski kanal
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-otocici-tri-sestrice
+  abschnitt: sec-05-05-rivanjski-kanal
+  pfad: chapters/05-ugljan-und-pasman/sections/05-rivanjski-kanal.md
+  ueberschrift: 5.5 Rivanjski kanal
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-plicina-sajda
+  abschnitt: sec-05-05-rivanjski-kanal
+  pfad: chapters/05-ugljan-und-pasman/sections/05-rivanjski-kanal.md
+  ueberschrift: 5.5 Rivanjski kanal
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-dugi-otok
+  abschnitt: sec-06-01-dugi-otok
+  pfad: chapters/06-dugi-otok-und-telascica/sections/01-dugi-otok.md
+  ueberschrift: 6.1 Dugi otok
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-rt-veli-rat
+  abschnitt: sec-06-01-dugi-otok
+  pfad: chapters/06-dugi-otok-und-telascica/sections/01-dugi-otok.md
+  ueberschrift: Rt Veli Rat
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-srednji-kanal
+  abschnitt: sec-06-02-srednji-kanal
+  pfad: chapters/06-dugi-otok-und-telascica/sections/02-srednji-kanal.md
+  ueberschrift: 6.2 Srednji kanal
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-otocic-kosara
+  abschnitt: sec-06-02-srednji-kanal
+  pfad: chapters/06-dugi-otok-und-telascica/sections/02-srednji-kanal.md
+  ueberschrift: 6.2 Srednji kanal
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-hrid-galijolica
+  abschnitt: sec-06-02-srednji-kanal
+  pfad: chapters/06-dugi-otok-und-telascica/sections/02-srednji-kanal.md
+  ueberschrift: 6.2 Srednji kanal
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-prolaz-maknare
+  abschnitt: sec-06-03-prolaz-maknare
+  pfad: chapters/06-dugi-otok-und-telascica/sections/03-prolaz-maknare.md
+  ueberschrift: 6.3 Prolaz Maknare
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-otocic-golac
+  abschnitt: sec-06-03-prolaz-maknare
+  pfad: chapters/06-dugi-otok-und-telascica/sections/03-prolaz-maknare.md
+  ueberschrift: 6.3 Prolaz Maknare
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-velo-zaplo
+  abschnitt: sec-06-03-prolaz-maknare
+  pfad: chapters/06-dugi-otok-und-telascica/sections/03-prolaz-maknare.md
+  ueberschrift: 6.3 Prolaz Maknare
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-luka-telascica
+  abschnitt: sec-06-04-telascica
+  pfad: chapters/06-dugi-otok-und-telascica/sections/04-telascica.md
+  ueberschrift: Luka Telašćica und Naturpark
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sali
+  abschnitt: sec-06-04-telascica
+  pfad: chapters/06-dugi-otok-und-telascica/sections/04-telascica.md
+  ueberschrift: Sali
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-zaglav
+  abschnitt: sec-06-04-telascica
+  pfad: chapters/06-dugi-otok-und-telascica/sections/04-telascica.md
+  ueberschrift: Zaglav – Uvala Triluke
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-uvala-triluke
+  abschnitt: sec-06-04-telascica
+  pfad: chapters/06-dugi-otok-und-telascica/sections/04-telascica.md
+  ueberschrift: Zaglav – Uvala Triluke
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bozava
+  abschnitt: sec-06-04-telascica
+  pfad: chapters/06-dugi-otok-und-telascica/sections/04-telascica.md
+  ueberschrift: Božava
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-brbinj
+  abschnitt: sec-06-04-telascica
+  pfad: chapters/06-dugi-otok-und-telascica/sections/04-telascica.md
+  ueberschrift: Brbinj und Uvala Lučina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-uvala-lucina-bei-brbinj
+  abschnitt: sec-06-04-telascica
+  pfad: chapters/06-dugi-otok-und-telascica/sections/04-telascica.md
+  ueberschrift: Brbinj und Uvala Lučina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marina-veli-rat
+  abschnitt: sec-06-04-telascica
+  pfad: chapters/06-dugi-otok-und-telascica/sections/04-telascica.md
+  ueberschrift: Marina Veli Rat
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sali
+  abschnitt: sec-06-04-telascica
+  pfad: chapters/06-dugi-otok-und-telascica/sections/04-telascica.md
+  ueberschrift: Sali und Božava – Grenzabfertigung
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bozava
+  abschnitt: sec-06-04-telascica
+  pfad: chapters/06-dugi-otok-und-telascica/sections/04-telascica.md
+  ueberschrift: Sali und Božava – Grenzabfertigung
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kornat
+  abschnitt: sec-07-01-ueberblick
+  pfad: chapters/07-kornaten/sections/01-ueberblick.md
+  ueberschrift: Kornat und Prolaz Proversa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-prolaz-proversa
+  abschnitt: sec-07-01-ueberblick
+  pfad: chapters/07-kornaten/sections/01-ueberblick.md
+  ueberschrift: Kornat und Prolaz Proversa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-nationalpark-kornati
+  abschnitt: sec-07-01-ueberblick
+  pfad: chapters/07-kornaten/sections/01-ueberblick.md
+  ueberschrift: Nationalpark Kornati und ACI Marina Piškera
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-aci-marina-piskera
+  abschnitt: sec-07-01-ueberblick
+  pfad: chapters/07-kornaten/sections/01-ueberblick.md
+  ueberschrift: Nationalpark Kornati und ACI Marina Piškera
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-aci-marina-zut
+  abschnitt: sec-07-01-ueberblick
+  pfad: chapters/07-kornaten/sections/01-ueberblick.md
+  ueberschrift: ACI Marina Žut
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-zirjanski-kanal
+  abschnitt: sec-08-01-zirjanski-kanal
+  pfad: chapters/08-murter-und-vodice/sections/01-zirjanski-kanal.md
+  ueberschrift: 8.1 Žirjanski kanal
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-otocic-hrbosnjak
+  abschnitt: sec-08-01-zirjanski-kanal
+  pfad: chapters/08-murter-und-vodice/sections/01-zirjanski-kanal.md
+  ueberschrift: Otočić Hrbošnjak
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-plicina-cavlin
+  abschnitt: sec-08-01-zirjanski-kanal
+  pfad: chapters/08-murter-und-vodice/sections/01-zirjanski-kanal.md
+  ueberschrift: Plićina Čavlin
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-vrgadski-kanal
+  abschnitt: sec-08-02-vrgadski-kanal
+  pfad: chapters/08-murter-und-vodice/sections/02-vrgadski-kanal.md
+  ueberschrift: 8.2 Vrgadski kanal
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-otocic-prisnjak
+  abschnitt: sec-08-02-vrgadski-kanal
+  pfad: chapters/08-murter-und-vodice/sections/02-vrgadski-kanal.md
+  ueberschrift: Otočić Prišnjak und Fahrwasser
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-pirovacki-zaljev
+  abschnitt: sec-08-03-pirovacki-zaljev
+  pfad: chapters/08-murter-und-vodice/sections/03-pirovacki-zaljev.md
+  ueberschrift: 8.3 Pirovački zaljev
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-pirovac
+  abschnitt: sec-08-03-pirovacki-zaljev
+  pfad: chapters/08-murter-und-vodice/sections/03-pirovacki-zaljev.md
+  ueberschrift: 8.3 Pirovački zaljev
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-tisno
+  abschnitt: sec-08-03-pirovacki-zaljev
+  pfad: chapters/08-murter-und-vodice/sections/03-pirovacki-zaljev.md
+  ueberschrift: Tisno – Brücke und Liegeplätze
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-aci-marina-jezera
+  abschnitt: sec-08-03-pirovacki-zaljev
+  pfad: chapters/08-murter-und-vodice/sections/03-pirovacki-zaljev.md
+  ueberschrift: ACI Marina Jezera
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-vodice
+  abschnitt: sec-08-03-pirovacki-zaljev
+  pfad: chapters/08-murter-und-vodice/sections/03-pirovacki-zaljev.md
+  ueberschrift: Vodice – Einfahrt
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sibenski-kanal
+  abschnitt: sec-09-01-zufahrten-nach-sibenik
+  pfad: chapters/09-sibenik-und-krka/sections/01-zufahrten-nach-sibenik.md
+  ueberschrift: Šibenski kanal
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-zlarinski-kanal
+  abschnitt: sec-09-01-zufahrten-nach-sibenik
+  pfad: chapters/09-sibenik-und-krka/sections/01-zufahrten-nach-sibenik.md
+  ueberschrift: Zlarinski kanal
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sibenska-vrata
+  abschnitt: sec-09-01-zufahrten-nach-sibenik
+  pfad: chapters/09-sibenik-und-krka/sections/01-zufahrten-nach-sibenik.md
+  ueberschrift: Šibenska vrata
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kanal-sveti-ante
+  abschnitt: sec-09-02-kanal-sveti-ante
+  pfad: chapters/09-sibenik-und-krka/sections/02-kanal-sveti-ante.md
+  ueberschrift: 9.2 Kanal Sveti Ante
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-rt-jadrija
+  abschnitt: sec-09-02-kanal-sveti-ante
+  pfad: chapters/09-sibenik-und-krka/sections/02-kanal-sveti-ante.md
+  ueberschrift: 9.2 Kanal Sveti Ante
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-sveti-nikola
+  abschnitt: sec-09-02-kanal-sveti-ante
+  pfad: chapters/09-sibenik-und-krka/sections/02-kanal-sveti-ante.md
+  ueberschrift: 9.2 Kanal Sveti Ante
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-hrid-rocni
+  abschnitt: sec-09-02-kanal-sveti-ante
+  pfad: chapters/09-sibenik-und-krka/sections/02-kanal-sveti-ante.md
+  ueberschrift: 9.2 Kanal Sveti Ante
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-sibenik
+  abschnitt: sec-09-03-sibenik
+  pfad: chapters/09-sibenik-und-krka/sections/03-sibenik.md
+  ueberschrift: 9.3 Šibenik
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-luka-sibenik
+  abschnitt: sec-09-03-sibenik
+  pfad: chapters/09-sibenik-und-krka/sections/03-sibenik.md
+  ueberschrift: 9.3 Šibenik
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-d-marin-mandalina
+  abschnitt: sec-09-03-sibenik
+  pfad: chapters/09-sibenik-und-krka/sections/03-sibenik.md
+  ueberschrift: D-Marin Mandalina und weitere Marinas
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-krka
+  abschnitt: sec-09-04-krka
+  pfad: chapters/09-sibenik-und-krka/sections/04-krka.md
+  ueberschrift: 9.4 Krka
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-prokljansko-jezero
+  abschnitt: sec-09-04-krka
+  pfad: chapters/09-sibenik-und-krka/sections/04-krka.md
+  ueberschrift: Prokljansko jezero
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-aci-marina-skradin
+  abschnitt: sec-09-04-krka
+  pfad: chapters/09-sibenik-und-krka/sections/04-krka.md
+  ueberschrift: ACI Marina Skradin
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rt-movar
+  abschnitt: sec-10-01-rt-movar-und-hrid-mulo
+  pfad: chapters/10-primosten-und-rogoznica/sections/01-rt-movar-und-hrid-mulo.md
+  ueberschrift: 10.1 Rt Movar und Hrid Mulo
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-hrid-mulo
+  abschnitt: sec-10-01-rt-movar-und-hrid-mulo
+  pfad: chapters/10-primosten-und-rogoznica/sections/01-rt-movar-und-hrid-mulo.md
+  ueberschrift: Hrid Mulo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-plic-veli-brak
+  abschnitt: sec-10-01-rt-movar-und-hrid-mulo
+  pfad: chapters/10-primosten-und-rogoznica/sections/01-rt-movar-und-hrid-mulo.md
+  ueberschrift: Plić Veli Brak
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-svilan
+  abschnitt: sec-10-01-rt-movar-und-hrid-mulo
+  pfad: chapters/10-primosten-und-rogoznica/sections/01-rt-movar-und-hrid-mulo.md
+  ueberschrift: Svilan
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-smokvica-vela
+  abschnitt: sec-10-01-rt-movar-und-hrid-mulo
+  pfad: chapters/10-primosten-und-rogoznica/sections/01-rt-movar-und-hrid-mulo.md
+  ueberschrift: Smokvica Vela
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rt-konj
+  abschnitt: sec-10-01-rt-movar-und-hrid-mulo
+  pfad: chapters/10-primosten-und-rogoznica/sections/01-rt-movar-und-hrid-mulo.md
+  ueberschrift: Rt Konj
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-luka-rogoznica
+  abschnitt: sec-10-02-luka-rogoznica
+  pfad: chapters/10-primosten-und-rogoznica/sections/02-luka-rogoznica.md
+  ueberschrift: 10.2 Luka Rogoznica
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-marina-frapa
+  abschnitt: sec-10-02-luka-rogoznica
+  pfad: chapters/10-primosten-und-rogoznica/sections/02-luka-rogoznica.md
+  ueberschrift: Marina Frapa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rt-kremik
+  abschnitt: sec-10-03-primosten
+  pfad: chapters/10-primosten-und-rogoznica/sections/03-primosten.md
+  ueberschrift: 10.3 Primošten
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-luka-peles
+  abschnitt: sec-10-03-primosten
+  pfad: chapters/10-primosten-und-rogoznica/sections/03-primosten.md
+  ueberschrift: Luka Peleš
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-luka-primosten
+  abschnitt: sec-10-03-primosten
+  pfad: chapters/10-primosten-und-rogoznica/sections/03-primosten.md
+  ueberschrift: Luka Primošten
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-otocic-lukomjak
+  abschnitt: sec-10-03-primosten
+  pfad: chapters/10-primosten-und-rogoznica/sections/03-primosten.md
+  ueberschrift: Otočić Lukomjak
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marina-kremik
+  abschnitt: sec-10-03-primosten
+  pfad: chapters/10-primosten-und-rogoznica/sections/03-primosten.md
+  ueberschrift: Marina Kremik
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-luka-primosten
+  abschnitt: sec-10-03-primosten
+  pfad: chapters/10-primosten-und-rogoznica/sections/03-primosten.md
+  ueberschrift: Primošten – Yachtverkehr
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-otocic-blitvenica
+  abschnitt: sec-10-04-blitvenica
+  pfad: chapters/10-primosten-und-rogoznica/sections/04-blitvenica.md
+  ueberschrift: 10.4 Blitvenica
+  ebene: 1
+  bezug: ausgearbeitet
+- orts_id: pl-ljubacka-vrata
+  abschnitt: sec-01-02-paski-zaljev-und-pag-stadt
+  pfad: chapters/01-pag/sections/02-paski-zaljev-und-pag-stadt.md
+  ueberschrift: Paški zaljev
+  ebene: 3
+  bezug: bestehender Abschnittsbezug; teilweise beiläufige Erwähnung
+- orts_id: pl-ljubacka-vrata
+  abschnitt: sec-02-01-suedlicher-velebitski-kanal
+  pfad: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/01-suedlicher-velebitski-kanal.md
+  ueberschrift: Otočići Ražanci
+  ebene: 3
+  bezug: bestehender Abschnittsbezug; teilweise beiläufige Erwähnung
+- orts_id: pl-novigradsko-more
+  abschnitt: sec-02-04-novsko-zdrilo
+  pfad: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/04-novsko-zdrilo.md
+  ueberschrift: Maslenica und Brücken
+  ebene: 3
+  bezug: bestehender Abschnittsbezug; teilweise beiläufige Erwähnung
+- orts_id: pl-prolaz-maknare
+  abschnitt: sec-03-06-molat
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/06-molat.md
+  ueberschrift: 3.6 Molat
+  ebene: 1
+  bezug: bestehender Abschnittsbezug; teilweise beiläufige Erwähnung
+- orts_id: pl-pasmanski-kanal
+  abschnitt: sec-04-01-zadarski-kanal-und-ansteuerung
+  pfad: chapters/04-zadar/sections/01-zadarski-kanal-und-ansteuerung.md
+  ueberschrift: 4.1 Zadarski kanal und Ansteuerung
+  ebene: 1
+  bezug: bestehender Abschnittsbezug; teilweise beiläufige Erwähnung
+- orts_id: pl-pasmanski-kanal
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-ugljan-und-pasman/sections/01-ueberblick.md
+  ueberschrift: 5.1 Überblick
+  ebene: 1
+  bezug: bestehender Abschnittsbezug; teilweise beiläufige Erwähnung
+- orts_id: pl-pasmanski-kanal
+  abschnitt: sec-05-03-biograd
+  pfad: chapters/05-ugljan-und-pasman/sections/03-biograd.md
+  ueberschrift: Biograd
+  ebene: 3
+  bezug: bestehender Abschnittsbezug; teilweise beiläufige Erwähnung
+- orts_id: pl-pasmanski-kanal
+  abschnitt: sec-08-02-vrgadski-kanal
+  pfad: chapters/08-murter-und-vodice/sections/02-vrgadski-kanal.md
+  ueberschrift: 8.2 Vrgadski kanal
+  ebene: 1
+  bezug: bestehender Abschnittsbezug; teilweise beiläufige Erwähnung
+- orts_id: pl-sibenski-kanal
+  abschnitt: sec-09-03-sibenik
+  pfad: chapters/09-sibenik-und-krka/sections/03-sibenik.md
+  ueberschrift: 9.3 Šibenik
+  ebene: 1
+  bezug: bestehender Abschnittsbezug; teilweise beiläufige Erwähnung
+- orts_id: pl-rt-movar
+  abschnitt: sec-10-03-primosten
+  pfad: chapters/10-primosten-und-rogoznica/sections/03-primosten.md
+  ueberschrift: 10.3 Primošten
+  ebene: 1
+  bezug: bestehender Abschnittsbezug; teilweise beiläufige Erwähnung
+- orts_id: pl-rt-podvara
+  abschnitt: sec-05-03-biograd
+  pfad: chapters/05-ugljan-und-pasman/sections/03-biograd.md
+  ueberschrift: Biograd
+  ebene: 3
+  bezug: Objekt mit übernommener Textposition
+verschiebungen:
+- aus: sec-03-06-molat
+  nach: sec-03-03-silba-und-olib
+  ueberschrift: Silba – Osthafen, Žalić und Sv. Ante
+- aus: sec-03-06-molat
+  nach: sec-03-03-silba-und-olib
+  ueberschrift: Olib – Hafen
+- aus: sec-03-06-molat
+  nach: sec-03-04-premuda-und-skarda
+  ueberschrift: Luka Krijal
+- aus: sec-03-06-molat
+  nach: sec-03-05-ist
+  ueberschrift: Ist – Hafen und Prolaz Zapuntel
+- aus: sec-09-04-krka
+  nach: sec-09-03-sibenik
+  ueberschrift: D-Marin Mandalina und weitere Marinas
+- aus: sec-10-04-blitvenica
+  nach: sec-10-03-primosten
+  ueberschrift: Marina Kremik
+- aus: sec-10-04-blitvenica
+  nach: sec-10-03-primosten
+  ueberschrift: Primošten – Yachtverkehr
+- aus: sec-10-04-blitvenica
+  nach: sec-10-02-luka-rogoznica
+  ueberschrift: Marina Frapa
+positionsnachweise:
+- orts_id: pl-pag
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/01-pag/sections/01-ueberblick.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Pag (44°25'N, 15°04'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-paski-zaljev
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/01-pag/sections/02-paski-zaljev-und-pag-stadt.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Paški zaljev (44°28'N, 15°01'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-rt-deda
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/01-pag/sections/03-stara-novalja.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Rt Deda (44°37'N, 14°52'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-rt-lun
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/01-pag/sections/04-rt-lun-und-paski-kanal.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Rt Lun (44°42'N, 14°44'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-dolfin
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/01-pag/sections/04-rt-lun-und-paski-kanal.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Dolfin (44°41'N, 14°41'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-paski-kanal
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/01-pag/sections/04-rt-lun-und-paski-kanal.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Paški kanal (44°43'N, 14°45'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-ljubacka-vrata
+  status: vorhandene_position_unveraendert
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/02-ljubacka-vrata-und-ninsko-ljubacki-kanal.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Ljubačka vrata (44°19'N, 15°16'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-ninsko-ljubacki-kanal
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/02-ljubacka-vrata-und-ninsko-ljubacki-kanal.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Ninsko-Ljubački kanal (44°18'N, 15°15'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-kanal-nove-povljane
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/03-kanal-nove-povljane.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Kanal Nove Povljane (44°19'N, 15°05'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-novigradsko-more
+  status: vorhandene_position_unveraendert
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/05-novigradsko-more-und-karinsko-more.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Novigradsko more (44°12'N, 15°32'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-kvarnericka-vrata
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/03-olib-silba-premuda-und-molat/sections/02-kvarnericka-vrata.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Kvarnerićka vrata (44°26'N, 14°34'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-hrid-grujica
+  status: vorhandene_position_unveraendert
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/03-olib-silba-premuda-und-molat/sections/02-kvarnericka-vrata.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Hrid Grujica (44°25'N, 14°34'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-silba
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Silba (44°23'N, 14°42'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-olib
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Olib (44°23'N, 14°47'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-olipski-kanal
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Olipski kanal (44°22'N, 14°44'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-silbanski-kanal
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Silbanski kanal (44°22'N, 14°38'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-premuda
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/03-olib-silba-premuda-und-molat/sections/04-premuda-und-skarda.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Premuda (44°20'N, 14°37'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-ist
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/03-olib-silba-premuda-und-molat/sections/05-ist.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Ist (44°16'N, 14°45'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-molat
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/03-olib-silba-premuda-und-molat/sections/06-molat.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Molat (44°14'N, 14°51'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-rt-skala
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/04-zadar/sections/01-zadarski-kanal-und-ansteuerung.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Rt Skala (44°12'N, 15°09'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-zadar
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/04-zadar/sections/02-zadar.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Zadar (44°07'N, 15°13'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-vir
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/04-zadar/sections/03-kueste-noerdlich-von-zadar.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Vir (44°18'N, 15°04'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-pasmanski-kanal
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/05-ugljan-und-pasman/sections/02-pasmanski-kanal.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Pašmanski kanal (43°56'N, 15°25'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-otocic-ostarije
+  status: vorhandene_position_unveraendert
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/05-ugljan-und-pasman/sections/02-pasmanski-kanal.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Otočić Ostarije (43°55'N, 15°28'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-rt-podvara
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/05-ugljan-und-pasman/sections/03-biograd.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Rt Podvara (44°03'N, 15°18'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-dugi-otok
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/06-dugi-otok-und-telascica/sections/01-dugi-otok.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Dugi otok (43°59'N, 15°04'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-rt-veli-rat
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/06-dugi-otok-und-telascica/sections/01-dugi-otok.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Rt Veli Rat (44°09'N, 14°49'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-srednji-kanal
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/06-dugi-otok-und-telascica/sections/02-srednji-kanal.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Srednji kanal (44°00'N, 15°13'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-otocic-kosara
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/06-dugi-otok-und-telascica/sections/02-srednji-kanal.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Otočić Košara (43°53'N, 15°24'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-prolaz-maknare
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/06-dugi-otok-und-telascica/sections/03-prolaz-maknare.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Prolaz Maknare (44°12'N, 14°56'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-luka-telascica
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/06-dugi-otok-und-telascica/sections/04-telascica.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Luka Telašćica (43°53'N, 15°10'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-zirjanski-kanal
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/08-murter-und-vodice/sections/01-zirjanski-kanal.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Žirjanski kanal (43°40'N, 15°41'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-otocic-hrbosnjak
+  status: vorhandene_position_unveraendert
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/08-murter-und-vodice/sections/01-zirjanski-kanal.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Otočić Hrbošnjak (43°39'N, 15°44'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-plicina-cavlin
+  status: vorhandene_position_unveraendert
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/08-murter-und-vodice/sections/01-zirjanski-kanal.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Plićina Čavlin (43°44'N, 15°33'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-vrgadski-kanal
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/08-murter-und-vodice/sections/02-vrgadski-kanal.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Vrgadski kanal (43°50'N, 15°33'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-otocic-prisnjak
+  status: vorhandene_position_unveraendert
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/08-murter-und-vodice/sections/02-vrgadski-kanal.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Otočić Prišnjak (43°50'N, 15°34'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-pirovacki-zaljev
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/08-murter-und-vodice/sections/03-pirovacki-zaljev.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Pirovački zaljev (43°50'N, 15°37'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-sibenski-kanal
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/09-sibenik-und-krka/sections/01-zufahrten-nach-sibenik.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Šibenski kanal (43°40'N, 15°52'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-zlarinski-kanal
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/09-sibenik-und-krka/sections/01-zufahrten-nach-sibenik.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Zlarinski kanal (43°41'N, 15°49'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-sibenik
+  status: aus_buchtext_uebernommen_nicht_bestaetigt
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/09-sibenik-und-krka/sections/03-sibenik.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Šibenik (43°44'N, 15°53'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-rt-movar
+  status: vorhandene_position_unveraendert
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/10-primosten-und-rogoznica/sections/01-rt-movar-und-hrid-mulo.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Rt Movar (43°30'N, 15°57'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-hrid-mulo
+  status: vorhandene_position_unveraendert
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/10-primosten-und-rogoznica/sections/01-rt-movar-und-hrid-mulo.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Hrid Mulo (43°31'N, 15°55'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-luka-rogoznica
+  status: vorhandene_position_unveraendert
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/10-primosten-und-rogoznica/sections/02-luka-rogoznica.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Luka Rogoznica (43°31'N, 15°58'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-rt-kremik
+  status: vorhandene_position_unveraendert
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/10-primosten-und-rogoznica/sections/03-primosten.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Rt Kremik (43°35'N, 15°56'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-otocic-lukomjak
+  status: vorhandene_position_unveraendert
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/10-primosten-und-rogoznica/sections/03-primosten.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Otočić Lukomjak (43°35'N, 15°52'E)
+  ursprungsquelle_neu_geprueft: false
+- orts_id: pl-otocic-blitvenica
+  status: vorhandene_position_unveraendert
+  punktzweck: Übersichtspunkt des benannten Objekts; kein Navigationswegpunkt
+  quelle: chapters/10-primosten-und-rogoznica/sections/04-blitvenica.md
+  quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  wortlaut: Otočić Blitvenica (43°37'N, 15°35'E)
+  ursprungsquelle_neu_geprueft: false
+positionsluecken:
+- orts_id: pl-rivanjski-kanal
+  name: Rivanjski kanal
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-05-05-rivanjski-kanal
+- orts_id: pl-pag-stadt
+  name: Pag-Stadt
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-01-02-paski-zaljev-und-pag-stadt
+- orts_id: pl-stara-novalja
+  name: Stara Novalja
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-01-03-stara-novalja
+- orts_id: pl-velebitski-kanal
+  name: Velebitski kanal
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-01-05-ostseite-und-bora
+  - sec-02-01-suedlicher-velebitski-kanal
+- orts_id: pl-aci-marina-simuni
+  name: ACI Marina Šimuni
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-01-05-ostseite-und-bora
+- orts_id: pl-novalja
+  name: Novalja
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-01-05-ostseite-und-bora
+- orts_id: pl-otocici-razanci
+  name: Otočići Ražanci
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-02-01-suedlicher-velebitski-kanal
+- orts_id: pl-novsko-zdrilo
+  name: Novsko ždrilo
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-02-04-novsko-zdrilo
+- orts_id: pl-maslenica
+  name: Maslenica
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-02-04-novsko-zdrilo
+- orts_id: pl-luka-novigrad
+  name: Luka Novigrad
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-02-05-novigradsko-more-und-karinsko-more
+- orts_id: pl-karinsko-zdrilo
+  name: Karinsko ždrilo
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-02-05-novigradsko-more-und-karinsko-more
+- orts_id: pl-karinsko-more
+  name: Karinsko more
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-02-05-novigradsko-more-und-karinsko-more
+- orts_id: pl-zrmanja
+  name: Zrmanja
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-02-05-novigradsko-more-und-karinsko-more
+- orts_id: pl-obrovac
+  name: Obrovac
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-02-05-novigradsko-more-und-karinsko-more
+- orts_id: pl-planik
+  name: Planik
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-03-03-silba-und-olib
+- orts_id: pl-silba-osthafen
+  name: Silba – Osthafen
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-03-03-silba-und-olib
+- orts_id: pl-zalic
+  name: Žalić
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-03-03-silba-und-olib
+- orts_id: pl-uvala-sv-ante-auf-silba
+  name: Uvala Sv. Ante auf Silba
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-03-03-silba-und-olib
+- orts_id: pl-olib-hafen
+  name: Olib – Hafen
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-03-03-silba-und-olib
+- orts_id: pl-skarda
+  name: Škarda
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-03-04-premuda-und-skarda
+- orts_id: pl-premudska-vrata
+  name: Premudska vrata
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-03-04-premuda-und-skarda
+- orts_id: pl-luka-krijal
+  name: Luka Krijal
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-03-04-premuda-und-skarda
+- orts_id: pl-ist-hafen
+  name: Ist – Hafen
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-03-05-ist
+- orts_id: pl-prolaz-zapuntel
+  name: Prolaz Zapuntel
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-03-05-ist
+- orts_id: pl-rt-bonaster
+  name: Rt Bonaster
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-03-06-molat
+- orts_id: pl-brguljski-zaljev
+  name: Brguljski zaljev
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-03-06-molat
+- orts_id: pl-uvala-lucina-auf-molat
+  name: Uvala Lucina auf Molat
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-03-06-molat
+- orts_id: pl-uvala-vrulje-auf-molat
+  name: Uvala Vrulje auf Molat
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-03-06-molat
+- orts_id: pl-luka-jazi
+  name: Luka Jazi
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-03-06-molat
+- orts_id: pl-uvala-zapuntel
+  name: Uvala Zapuntel
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-03-06-molat
+- orts_id: pl-zadarski-kanal
+  name: Zadarski kanal
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+- orts_id: pl-rt-radman
+  name: Rt Radman
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+- orts_id: pl-otocic-osljak
+  name: Otočić Ošljak
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+- orts_id: pl-bokanjac
+  name: Bokanjac
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+- orts_id: pl-luka-zadar
+  name: Luka Zadar
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-04-02-zadar
+- orts_id: pl-marina-zadar
+  name: Marina Zadar
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-04-02-zadar
+- orts_id: pl-marina-vitrenjak
+  name: Marina Vitrenjak
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-04-02-zadar
+- orts_id: pl-marina-borik
+  name: Marina Borik
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-04-02-zadar
+- orts_id: pl-marina-dalmacija
+  name: Marina Dalmacija
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-04-02-zadar
+- orts_id: pl-luka-gazenica
+  name: Luka Gaženica
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-04-02-zadar
+- orts_id: pl-sidriste-zaton
+  name: Sidrište Zaton
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-04-03-kueste-noerdlich-von-zadar
+- orts_id: pl-privlacki-zaton
+  name: Privlački zaton
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-04-03-kueste-noerdlich-von-zadar
+- orts_id: pl-privlacki-gaz
+  name: Privlački gaz
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-04-03-kueste-noerdlich-von-zadar
+- orts_id: pl-ugljan
+  name: Ugljan
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-05-01-ueberblick
+- orts_id: pl-pasman
+  name: Pašman
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-05-01-ueberblick
+- orts_id: pl-biograd
+  name: Biograd
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-05-03-biograd
+- orts_id: pl-marina-kornati
+  name: Marina Kornati
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-05-03-biograd
+- orts_id: pl-marina-sangulin
+  name: Marina Šangulin
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-05-03-biograd
+- orts_id: pl-tkon
+  name: Tkon
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-05-03-biograd
+- orts_id: pl-prolaz-zdrelac
+  name: Prolaz Ždrelac
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-05-04-prolaz-zdrelac
+- orts_id: pl-otocici-tri-sestrice
+  name: Otočići Tri Sestrice
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-05-05-rivanjski-kanal
+- orts_id: pl-plicina-sajda
+  name: Plićina Sajda
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-05-05-rivanjski-kanal
+- orts_id: pl-hrid-galijolica
+  name: Hrid Galijolica
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-06-02-srednji-kanal
+- orts_id: pl-otocic-golac
+  name: Otočić Golac
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-06-03-prolaz-maknare
+- orts_id: pl-velo-zaplo
+  name: Velo Zaplo
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-06-03-prolaz-maknare
+- orts_id: pl-sali
+  name: Sali
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-06-04-telascica
+- orts_id: pl-zaglav
+  name: Zaglav
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-06-04-telascica
+- orts_id: pl-uvala-triluke
+  name: Uvala Triluke
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-06-04-telascica
+- orts_id: pl-bozava
+  name: Božava
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-06-04-telascica
+- orts_id: pl-brbinj
+  name: Brbinj
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-06-04-telascica
+- orts_id: pl-uvala-lucina-bei-brbinj
+  name: Uvala Lučina bei Brbinj
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-06-04-telascica
+- orts_id: pl-marina-veli-rat
+  name: Marina Veli Rat
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-06-04-telascica
+- orts_id: pl-kornat
+  name: Kornat
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-07-01-ueberblick
+- orts_id: pl-prolaz-proversa
+  name: Prolaz Proversa
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-07-01-ueberblick
+- orts_id: pl-nationalpark-kornati
+  name: Nationalpark Kornati
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-07-01-ueberblick
+- orts_id: pl-aci-marina-piskera
+  name: ACI Marina Piškera
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-07-01-ueberblick
+- orts_id: pl-aci-marina-zut
+  name: ACI Marina Žut
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-07-01-ueberblick
+- orts_id: pl-pirovac
+  name: Pirovac
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-08-03-pirovacki-zaljev
+- orts_id: pl-tisno
+  name: Tisno
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-08-03-pirovacki-zaljev
+- orts_id: pl-aci-marina-jezera
+  name: ACI Marina Jezera
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-08-03-pirovacki-zaljev
+- orts_id: pl-vodice
+  name: Vodice
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-08-03-pirovacki-zaljev
+- orts_id: pl-sibenska-vrata
+  name: Šibenska vrata
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-09-01-zufahrten-nach-sibenik
+- orts_id: pl-kanal-sveti-ante
+  name: Kanal Sveti Ante
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-09-02-kanal-sveti-ante
+- orts_id: pl-rt-jadrija
+  name: Rt Jadrija
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-09-02-kanal-sveti-ante
+- orts_id: pl-sveti-nikola
+  name: Sveti Nikola
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-09-02-kanal-sveti-ante
+- orts_id: pl-hrid-rocni
+  name: Hrid Ročni
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-09-02-kanal-sveti-ante
+- orts_id: pl-luka-sibenik
+  name: Luka Šibenik
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-09-03-sibenik
+- orts_id: pl-d-marin-mandalina
+  name: D-Marin Mandalina
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-09-03-sibenik
+- orts_id: pl-krka
+  name: Krka
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-09-04-krka
+- orts_id: pl-prokljansko-jezero
+  name: Prokljansko jezero
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-09-04-krka
+- orts_id: pl-aci-marina-skradin
+  name: ACI Marina Skradin
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-09-04-krka
+- orts_id: pl-plic-veli-brak
+  name: Plić Veli Brak
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-10-01-rt-movar-und-hrid-mulo
+- orts_id: pl-svilan
+  name: Svilan
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-10-01-rt-movar-und-hrid-mulo
+- orts_id: pl-smokvica-vela
+  name: Smokvica Vela
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-10-01-rt-movar-und-hrid-mulo
+- orts_id: pl-rt-konj
+  name: Rt Konj
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-10-01-rt-movar-und-hrid-mulo
+- orts_id: pl-marina-frapa
+  name: Marina Frapa
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-10-02-luka-rogoznica
+- orts_id: pl-luka-peles
+  name: Luka Peleš
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-10-03-primosten
+- orts_id: pl-luka-primosten
+  name: Luka Primošten
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-10-03-primosten
+- orts_id: pl-marina-kremik
+  name: Marina Kremik
+  status: offen
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
+    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  abschnitte:
+  - sec-10-03-primosten
+kandidatenpruefung:
+- name: Pag-Stadt
+  urspruenglicher_abschnitt: sec-01-02-paski-zaljev-und-pag-stadt
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-pag-stadt
+    abschnitt: sec-01-02-paski-zaljev-und-pag-stadt
+    ueberschrift: Pag-Stadt
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Stara Novalja
+  urspruenglicher_abschnitt: sec-01-03-stara-novalja
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-stara-novalja
+    abschnitt: sec-01-03-stara-novalja
+    ueberschrift: Stara Novalja
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: ACI Marina Šimuni
+  urspruenglicher_abschnitt: sec-01-05-ostseite-und-bora
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-aci-marina-simuni
+    abschnitt: sec-01-05-ostseite-und-bora
+    ueberschrift: ACI Marina Šimuni
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Novalja
+  urspruenglicher_abschnitt: sec-01-05-ostseite-und-bora
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-novalja
+    abschnitt: sec-01-05-ostseite-und-bora
+    ueberschrift: Novalja
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Zubovići
+  urspruenglicher_abschnitt: sec-01-05-ostseite-und-bora
+  status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
+  zuordnungen: []
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
+    bleiben gesonderte Facharbeit.
+- name: Caska
+  urspruenglicher_abschnitt: sec-01-05-ostseite-und-bora
+  status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
+  zuordnungen: []
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
+    bleiben gesonderte Facharbeit.
+- name: Povljana
+  urspruenglicher_abschnitt: sec-01-05-ostseite-und-bora
+  status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
+  zuordnungen: []
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
+    bleiben gesonderte Facharbeit.
+- name: Košljun
+  urspruenglicher_abschnitt: sec-01-05-ostseite-und-bora
+  status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
+  zuordnungen: []
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
+    bleiben gesonderte Facharbeit.
+- name: Jakišnica
+  urspruenglicher_abschnitt: sec-01-05-ostseite-und-bora
+  status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
+  zuordnungen: []
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
+    bleiben gesonderte Facharbeit.
+- name: Tovarnele
+  urspruenglicher_abschnitt: sec-01-05-ostseite-und-bora
+  status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
+  zuordnungen: []
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
+    bleiben gesonderte Facharbeit.
+- name: Mandre
+  urspruenglicher_abschnitt: sec-01-05-ostseite-und-bora
+  status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
+  zuordnungen: []
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
+    bleiben gesonderte Facharbeit.
+- name: Maslenica
+  urspruenglicher_abschnitt: sec-02-04-novsko-zdrilo
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-maslenica
+    abschnitt: sec-02-04-novsko-zdrilo
+    ueberschrift: Maslenica und Brücken
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Novigrad
+  urspruenglicher_abschnitt: sec-02-05-novigradsko-more-und-karinsko-more
+  status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
+  zuordnungen: []
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
+    bleiben gesonderte Facharbeit.
+- name: Obrovac
+  urspruenglicher_abschnitt: sec-02-05-novigradsko-more-und-karinsko-more
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-obrovac
+    abschnitt: sec-02-05-novigradsko-more-und-karinsko-more
+    ueberschrift: Zrmanja und Obrovac
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Silba
+  urspruenglicher_abschnitt: sec-03-03-silba-und-olib
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-silba
+    abschnitt: sec-03-03-silba-und-olib
+    ueberschrift: Silba
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Olib
+  urspruenglicher_abschnitt: sec-03-03-silba-und-olib
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-olib
+    abschnitt: sec-03-03-silba-und-olib
+    ueberschrift: Olib
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Ist
+  urspruenglicher_abschnitt: sec-03-05-ist
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-ist
+    abschnitt: sec-03-05-ist
+    ueberschrift: 3.5 Ist
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Luka Krijal
+  urspruenglicher_abschnitt: sec-03-06-molat
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-luka-krijal
+    abschnitt: sec-03-04-premuda-und-skarda
+    ueberschrift: Luka Krijal
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Žalić
+  urspruenglicher_abschnitt: sec-03-06-molat
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-zalic
+    abschnitt: sec-03-03-silba-und-olib
+    ueberschrift: Silba – Osthafen, Žalić und Sv. Ante
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Sv. Ante
+  urspruenglicher_abschnitt: sec-03-06-molat
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-uvala-sv-ante-auf-silba
+    abschnitt: sec-03-03-silba-und-olib
+    ueberschrift: Silba – Osthafen, Žalić und Sv. Ante
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Uvala Lucina
+  urspruenglicher_abschnitt: sec-03-06-molat
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-uvala-lucina-auf-molat
+    abschnitt: sec-03-06-molat
+    ueberschrift: Uvala Lucina und Buchten von Molat
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Uvala Vrulje
+  urspruenglicher_abschnitt: sec-03-06-molat
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-uvala-vrulje-auf-molat
+    abschnitt: sec-03-06-molat
+    ueberschrift: Uvala Lucina und Buchten von Molat
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Luka Jazi
+  urspruenglicher_abschnitt: sec-03-06-molat
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-luka-jazi
+    abschnitt: sec-03-06-molat
+    ueberschrift: Uvala Lucina und Buchten von Molat
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Uvala Zapuntel
+  urspruenglicher_abschnitt: sec-03-06-molat
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-uvala-zapuntel
+    abschnitt: sec-03-06-molat
+    ueberschrift: Uvala Lucina und Buchten von Molat
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Brguljski zaljev
+  urspruenglicher_abschnitt: sec-03-06-molat
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-brguljski-zaljev
+    abschnitt: sec-03-06-molat
+    ueberschrift: Brguljski zaljev
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Zadar
+  urspruenglicher_abschnitt: sec-04-02-zadar
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-zadar
+    abschnitt: sec-04-02-zadar
+    ueberschrift: Zadar – Stadthafen
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Luka Gaženica
+  urspruenglicher_abschnitt: sec-04-02-zadar
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-luka-gazenica
+    abschnitt: sec-04-02-zadar
+    ueberschrift: Zadar – Gaženica und Personenverkehr
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Marina Zadar
+  urspruenglicher_abschnitt: sec-04-02-zadar
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-marina-zadar
+    abschnitt: sec-04-02-zadar
+    ueberschrift: Marina Zadar
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Marina Vitrenjak
+  urspruenglicher_abschnitt: sec-04-02-zadar
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-marina-vitrenjak
+    abschnitt: sec-04-02-zadar
+    ueberschrift: Marina Vitrenjak
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Marina Borik
+  urspruenglicher_abschnitt: sec-04-02-zadar
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-marina-borik
+    abschnitt: sec-04-02-zadar
+    ueberschrift: Marina Borik
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Marina Dalmacija
+  urspruenglicher_abschnitt: sec-04-02-zadar
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-marina-dalmacija
+    abschnitt: sec-04-02-zadar
+    ueberschrift: Marina Dalmacija
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Sidrište Zaton
+  urspruenglicher_abschnitt: sec-04-03-kueste-noerdlich-von-zadar
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-sidriste-zaton
+    abschnitt: sec-04-03-kueste-noerdlich-von-zadar
+    ueberschrift: Sidrište Zaton
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Privlački zaton
+  urspruenglicher_abschnitt: sec-04-03-kueste-noerdlich-von-zadar
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-privlacki-zaton
+    abschnitt: sec-04-03-kueste-noerdlich-von-zadar
+    ueberschrift: Privlački zaton
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Privlački gaz
+  urspruenglicher_abschnitt: sec-04-03-kueste-noerdlich-von-zadar
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-privlacki-gaz
+    abschnitt: sec-04-03-kueste-noerdlich-von-zadar
+    ueberschrift: Privlački gaz
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Biograd
+  urspruenglicher_abschnitt: sec-05-03-biograd
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-biograd
+    abschnitt: sec-05-03-biograd
+    ueberschrift: Biograd
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Marina Kornati
+  urspruenglicher_abschnitt: sec-05-03-biograd
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-marina-kornati
+    abschnitt: sec-05-03-biograd
+    ueberschrift: Marina Kornati und Marina Šangulin
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Marina Šangulin
+  urspruenglicher_abschnitt: sec-05-03-biograd
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-marina-sangulin
+    abschnitt: sec-05-03-biograd
+    ueberschrift: Marina Kornati und Marina Šangulin
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Marina Preko
+  urspruenglicher_abschnitt: sec-05-03-biograd
+  status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
+  zuordnungen: []
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
+    bleiben gesonderte Facharbeit.
+- name: Olive Island Marina
+  urspruenglicher_abschnitt: sec-05-03-biograd
+  status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
+  zuordnungen: []
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
+    bleiben gesonderte Facharbeit.
+- name: Marina Veli Iž
+  urspruenglicher_abschnitt: sec-05-03-biograd
+  status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
+  zuordnungen: []
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
+    bleiben gesonderte Facharbeit.
+- name: Tkon
+  urspruenglicher_abschnitt: sec-05-03-biograd
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-tkon
+    abschnitt: sec-05-03-biograd
+    ueberschrift: Tkon
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Kukljica
+  urspruenglicher_abschnitt: sec-05-03-biograd
+  status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
+  zuordnungen: []
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
+    bleiben gesonderte Facharbeit.
+- name: Prolaz Ždrelac
+  urspruenglicher_abschnitt: sec-05-04-prolaz-zdrelac
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-prolaz-zdrelac
+    abschnitt: sec-05-04-prolaz-zdrelac
+    ueberschrift: 5.4 Prolaz Ždrelac
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Luka Telašćica
+  urspruenglicher_abschnitt: sec-06-04-telascica
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-luka-telascica
+    abschnitt: sec-06-04-telascica
+    ueberschrift: Luka Telašćica und Naturpark
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Sali
+  urspruenglicher_abschnitt: sec-06-04-telascica
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-sali
+    abschnitt: sec-06-04-telascica
+    ueberschrift: Sali
+  - orts_id: pl-sali
+    abschnitt: sec-06-04-telascica
+    ueberschrift: Sali und Božava – Grenzabfertigung
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Zaglav
+  urspruenglicher_abschnitt: sec-06-04-telascica
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-zaglav
+    abschnitt: sec-06-04-telascica
+    ueberschrift: Zaglav – Uvala Triluke
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Božava
+  urspruenglicher_abschnitt: sec-06-04-telascica
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-bozava
+    abschnitt: sec-06-04-telascica
+    ueberschrift: Božava
+  - orts_id: pl-bozava
+    abschnitt: sec-06-04-telascica
+    ueberschrift: Sali und Božava – Grenzabfertigung
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Brbinj
+  urspruenglicher_abschnitt: sec-06-04-telascica
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-brbinj
+    abschnitt: sec-06-04-telascica
+    ueberschrift: Brbinj und Uvala Lučina
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Uvala Lučina
+  urspruenglicher_abschnitt: sec-06-04-telascica
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-uvala-lucina-bei-brbinj
+    abschnitt: sec-06-04-telascica
+    ueberschrift: Brbinj und Uvala Lučina
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Marina Veli Rat
+  urspruenglicher_abschnitt: sec-06-04-telascica
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-marina-veli-rat
+    abschnitt: sec-06-04-telascica
+    ueberschrift: Marina Veli Rat
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: ACI Marina Žut
+  urspruenglicher_abschnitt: sec-07-01-ueberblick
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-aci-marina-zut
+    abschnitt: sec-07-01-ueberblick
+    ueberschrift: ACI Marina Žut
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: ACI Marina Piškera
+  urspruenglicher_abschnitt: sec-07-01-ueberblick
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-aci-marina-piskera
+    abschnitt: sec-07-01-ueberblick
+    ueberschrift: Nationalpark Kornati und ACI Marina Piškera
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Pirovac
+  urspruenglicher_abschnitt: sec-08-03-pirovacki-zaljev
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-pirovac
+    abschnitt: sec-08-03-pirovacki-zaljev
+    ueberschrift: 8.3 Pirovački zaljev
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Tisno
+  urspruenglicher_abschnitt: sec-08-03-pirovacki-zaljev
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-tisno
+    abschnitt: sec-08-03-pirovacki-zaljev
+    ueberschrift: Tisno – Brücke und Liegeplätze
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: ACI Marina Jezera
+  urspruenglicher_abschnitt: sec-08-03-pirovacki-zaljev
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-aci-marina-jezera
+    abschnitt: sec-08-03-pirovacki-zaljev
+    ueberschrift: ACI Marina Jezera
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Marina Hramina
+  urspruenglicher_abschnitt: sec-08-03-pirovacki-zaljev
+  status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
+  zuordnungen: []
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
+    bleiben gesonderte Facharbeit.
+- name: Marina Betina
+  urspruenglicher_abschnitt: sec-08-03-pirovacki-zaljev
+  status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
+  zuordnungen: []
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
+    bleiben gesonderte Facharbeit.
+- name: Marina Pirovac
+  urspruenglicher_abschnitt: sec-08-03-pirovacki-zaljev
+  status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
+  zuordnungen: []
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
+    bleiben gesonderte Facharbeit.
+- name: Tribunj
+  urspruenglicher_abschnitt: sec-08-03-pirovacki-zaljev
+  status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
+  zuordnungen: []
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
+    bleiben gesonderte Facharbeit.
+- name: ACI Marina Vodice
+  urspruenglicher_abschnitt: sec-08-03-pirovacki-zaljev
+  status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
+  zuordnungen: []
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
+    bleiben gesonderte Facharbeit.
+- name: Kanal Sveti Ante
+  urspruenglicher_abschnitt: sec-09-02-kanal-sveti-ante
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-kanal-sveti-ante
+    abschnitt: sec-09-02-kanal-sveti-ante
+    ueberschrift: 9.2 Kanal Sveti Ante
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Šibenik
+  urspruenglicher_abschnitt: sec-09-03-sibenik
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-sibenik
+    abschnitt: sec-09-03-sibenik
+    ueberschrift: 9.3 Šibenik
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: ACI Marina Skradin
+  urspruenglicher_abschnitt: sec-09-04-krka
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-aci-marina-skradin
+    abschnitt: sec-09-04-krka
+    ueberschrift: ACI Marina Skradin
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: D-Marin Mandalina
+  urspruenglicher_abschnitt: sec-09-04-krka
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-d-marin-mandalina
+    abschnitt: sec-09-03-sibenik
+    ueberschrift: D-Marin Mandalina und weitere Marinas
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Marina Solaris
+  urspruenglicher_abschnitt: sec-09-04-krka
+  status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
+  zuordnungen: []
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
+    bleiben gesonderte Facharbeit.
+- name: Marina Zaton
+  urspruenglicher_abschnitt: sec-09-04-krka
+  status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
+  zuordnungen: []
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
+    bleiben gesonderte Facharbeit.
+- name: Skradin
+  urspruenglicher_abschnitt: sec-09-04-krka
+  status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
+  zuordnungen: []
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
+    bleiben gesonderte Facharbeit.
+- name: Luka Rogoznica
+  urspruenglicher_abschnitt: sec-10-02-luka-rogoznica
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-luka-rogoznica
+    abschnitt: sec-10-02-luka-rogoznica
+    ueberschrift: 10.2 Luka Rogoznica
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Luka Primošten
+  urspruenglicher_abschnitt: sec-10-03-primosten
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-luka-primosten
+    abschnitt: sec-10-03-primosten
+    ueberschrift: Luka Primošten
+  - orts_id: pl-luka-primosten
+    abschnitt: sec-10-03-primosten
+    ueberschrift: Primošten – Yachtverkehr
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Luka Peleš
+  urspruenglicher_abschnitt: sec-10-03-primosten
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-luka-peles
+    abschnitt: sec-10-03-primosten
+    ueberschrift: Luka Peleš
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Marina Kremik
+  urspruenglicher_abschnitt: sec-10-04-blitvenica
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-marina-kremik
+    abschnitt: sec-10-03-primosten
+    ueberschrift: Marina Kremik
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.
+- name: Marina Frapa
+  urspruenglicher_abschnitt: sec-10-04-blitvenica
+  status: zugeordnet
+  zuordnungen:
+  - orts_id: pl-marina-frapa
+    abschnitt: sec-10-02-luka-rogoznica
+    ueberschrift: Marina Frapa
+  hinweis: Konkrete Zuordnung am bearbeiteten Original; keine neue nautische Bestätigung.

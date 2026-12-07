@@ -23,3 +23,7 @@ Abgrenzung: Erledigte gemeinsame Grundlagen erledigen keine offenen nationalen H
 ## Speicherung und Prüfung
 
 Befunddatei gegen `schemas/findings.schema.json` geprüft. Vorbestehende Befunde bleiben erhalten; neue Kennungen kollisionsfrei vergeben. Ausschließlich redaktionelle Vormerkungen und Verweise ergänzt. Keine Manuskript-, Quellen-, Freigabe- oder Kontextänderung und keine neue Satz-/Druckkontrolle.
+
+## Tatsächlicher Einstieg am 7. Dezember 2026
+
+Ausgangscommit `81bfeeb3da260c2152259a84eb195951579006a3`: alle 40 registrierten Abschnitte für die Bestandsaufnahme gelesen. Betroffenheit anhand der Einklarierungshafen-Aussagen in 4.2, 6.4 und 10.4 bestätigt; örtliche Prüfung offen. Bericht: [Initialisierung](initialisierung-2026-12-07.md), Befund b-010. Kein abgeschlossener EU-/Grenzabgleich.

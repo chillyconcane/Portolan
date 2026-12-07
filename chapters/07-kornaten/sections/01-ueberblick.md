@@ -2,22 +2,23 @@
 id: sec-07-01-ueberblick
 number: '7.1'
 title: Überblick
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 7.1 Überblick
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Kornatenarchipel, Nationalpark und örtliche Nutzungsgrenzen unterscheiden.
 
 ## Kurzbeschreibung
 
-Regeln und Gebühren des Nationalparks, Ankerbuchten, Konobas mit Bojen, Untiefen.
+
+Ortsgliederung: Kornat und Prolaz Proversa; Nationalpark Kornati und ACI Marina Piškera; ACI Marina Žut.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,25 +28,26 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Kornat liegt mit mehreren auffälligen Gipfeln südöstlich von Dugi otok. Der enge Prolaz Proversa trennt beide Inseln; Inselchen und Untiefen versperren ihn teilweise, er eignet sich nur für kleine Fahrzeuge. Südwestlich von Kornat liegen zahlreiche Inseln und Inselchen. Nach der Vorlage sind sie und die Durchfahrten zwischen ihnen nur für ortskundige kleine Fahrzeuge und Küstenschiffe von Bedeutung (Stand 2011). [@src-nga-pub132-2020-stand2024, Abschn. 11.12, S. 182]
+### Kornat und Prolaz Proversa
+
+Kornat liegt mit mehreren auffälligen Gipfeln südöstlich von Dugi otok. Der enge Prolaz Proversa trennt beide Inseln; Inselchen und Untiefen versperren ihn teilweise, er eignet sich nur für kleine Fahrzeuge. Südwestlich von Kornat liegen zahlreiche Inseln und Inselchen. Nach der Vorlage sind sie und die Durchfahrten zwischen ihnen nur für ortskundige kleine Fahrzeuge und Küstenschiffe von Bedeutung (Stand 2011).
 
 ![](bild:img-04-07-kornat-abschnittsuebersicht)
 
-In den Kanälen zwischen Kornat und Dugi otok im Westen und Pašman und Ugljan im Osten gilt ein Sperrgebiet für Fahrzeuge über 500 BRZ, für Fahrzeuge mit gefährlichen Stoffen und für nicht gasfreie Fahrzeuge. Es reicht von Žirje im Süden bis Molat im Norden und ist in der Seekarte eingetragen. Ölbeladene Schiffe dürfen es ausnahmsweise mit Lotse vom 1. Oktober bis 31. März befahren. [@src-nga-pub132-2020-stand2024, Abschn. 11.11, S. 181–182]
+In den Kanälen zwischen Kornat und Dugi otok im Westen und Pašman und Ugljan im Osten gilt ein Sperrgebiet für Fahrzeuge über 500 BRZ, für Fahrzeuge mit gefährlichen Stoffen und für nicht gasfreie Fahrzeuge. Es reicht von Žirje im Süden bis Molat im Norden und ist in der Seekarte eingetragen. Ölbeladene Schiffe dürfen es ausnahmsweise mit Lotse vom 1. Oktober bis 31. März befahren.
 
-Der Küstenstrom läuft mit 0,4 bis 0,5 kn etwa 9 sm vor Dugi otok und Kornat nach NW (siehe 1.4).
+Der Küstenstrom läuft mit 0,4 bis 0,5 kn etwa 9 sm vor Dugi otok und Kornat nach NW.
 
-**Für Yachten:** Der Nationalpark umfasst 89 Inseln, Inselchen und Riffe. Wer innerhalb der Grenze fährt, braucht eine Karte; ihr Preis richtet sich nach Bootslänge und Saison, und im Park selbst kostet sie etwa doppelt so viel wie im Voraus. Zu kaufen ist sie online, beim Parkbüro in Murter, in Marinas, bei Charterfirmen und Agenturen zwischen Zadar und Primošten. Die Karte gilt für die Bojen in den ausgewiesenen Buchten; an den Bojen der Konobas liegt man meist frei, wenn man dort isst. Im Park liegen die Marinas ACI Žut und ACI Piškera. Für Telašćica (4.6) braucht man eine eigene Karte, es gibt aber eine kombinierte.
+### Nationalpark Kornati und ACI Marina Piškera
 
-Ankern und Festmachen ist nur in den ausgewiesenen Buchten und an den Muringen der Konobas erlaubt.
+Der Nationalpark umfasst 89 Inseln, Inselchen und Riffe. Wer innerhalb der Grenze fährt, braucht eine Karte; ihr Preis richtet sich nach Bootslänge und Saison, und im Park selbst kostet sie etwa doppelt so viel wie im Voraus. Zu kaufen ist sie online, beim Parkbüro in Murter, in Marinas, bei Charterfirmen und Agenturen zwischen Zadar und Primošten. Die Karte gilt für die Bojen in den ausgewiesenen Buchten; die Nutzung von Restaurantbojen und ihre Kosten sind gesondert mit dem Betreiber zu klären. Die ACI Marina Piškera liegt innerhalb des Nationalparks, die ACI Marina Žut außerhalb seiner Grenzen. Für Telašćica (Abschnitt 6.4) ist eine eigene oder eine für beide Parks gültige Kombikarte erforderlich.
 
-Die Preise für 2027 waren im November 2026 noch nicht veröffentlicht. 2026 kostete die Tageskarte für ein Boot von 7 bis 11 m im Voraus 30 € in der Nebensaison und 65 € von Juni bis September, im Park 65 bzw. 130 €; für 11 bis 18 m waren es 50 bzw. 95 €, im Park 95 bzw. 190 €. Karten gibt es für einen, drei und fünf Tage; die Kombikarte mit Telašćica nur über das Portal mySea.
+Die örtlichen Anker- und Festmachbeschränkungen bleiben unabhängig vom Kartenkauf zu beachten. Die zulässigen Bereiche sind noch anhand der aktuellen amtlichen Parkunterlagen abzugleichen.
+
+Die amtliche Preisliste für 2026 nennt folgende Tagespreise; damit sind keine Preise für 2027 bestätigt. 2026 kostete die Tageskarte für ein Boot von 7,00 bis 10,99 m im Voraus 30 € in der Nebensaison und 65 € von Juni bis September, im Park 65 bzw. 130 €; für 11,00 bis 17,99 m waren es 50 bzw. 95 €, im Park 95 bzw. 190 €. Karten gibt es für einen, drei und fünf Tage; eine gemeinsame Dreitageskarte gilt für Kornati und Telašćica.
 
 [QUELLE PRÜFEN: Parkgrenzen und Ankerverbotszonen nach der Parkkarte; Preisliste 2027 nach Veröffentlichung]
 
-### Für die Recherche verwendete Quellen
+### ACI Marina Žut
 
-- NGA, Pub. 132 (2011), 11.1, 11.11 und 11.12.
-- Recherche 27.11.2026 (Lauf run-001): noforeignland, yachting.com, my-sea, In Your Pocket, bookiscout, HTZ (2023).
-- Recherche 27.11.2026 (Lauf run-002)
-- Recherche 27.11.2026 (Lauf run-003, Preislisten)
+Die Marina liegt im Kornatenarchipel außerhalb des Nationalparks. Am 7. Dezember 2026 meldete der Betreiber die Stege und das Restaurant bis auf Weiteres als vorübergehend geschlossen; das Ankerfeld und andere Einrichtungen seien weiter in Betrieb. Dieser Hinweis bestätigt keine Verfügbarkeit eines konkreten Liegeplatzes.

@@ -1,0 +1,563 @@
+datum: '2026-12-07'
+ausgangscommit: 81bfeeb3da260c2152259a84eb195951579006a3
+buchbranch: buch/test-norddalmatien
+serie: ser-revier-adria
+band: 4
+nachbarn:
+  nord: buch/test-kvarner
+  sued: buch/test-mitteldalmatien
+  allgemeiner_band: buch/das-revier-im-ueberblick
+umfang: 40 Abschnitte Bestand gelesen; gezielter Fachabgleich und Textkorrektur ausschließlich 7.1, keine vollständige
+  Initialisierung
+abschnitte:
+- id: sec-01-01-ueberblick
+  kapitel: Pag
+  titel: Überblick
+  pfad: chapters/01-pag/sections/01-ueberblick.md
+  sha256_ausgang: e7a821443fefac7d9c16509e43add0de4e4ae4161181514f53cba5ec8b75709d
+  woerter_manuskript: 74
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-01-02-paski-zaljev-und-pag-stadt
+  kapitel: Pag
+  titel: Paški zaljev und Pag-Stadt
+  pfad: chapters/01-pag/sections/02-paski-zaljev-und-pag-stadt.md
+  sha256_ausgang: 15ff3b74cd618408a22e44a1c2d6d8045f34ef44beb45fda965258e9e461478b
+  woerter_manuskript: 192
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-01-03-stara-novalja
+  kapitel: Pag
+  titel: Stara Novalja
+  pfad: chapters/01-pag/sections/03-stara-novalja.md
+  sha256_ausgang: fd11183bcaf654cf0fe33f73fe39c2a31e9bb4d8551cf1050822f7e92bcff6eb
+  woerter_manuskript: 80
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-01-04-rt-lun-und-paski-kanal
+  kapitel: Pag
+  titel: Rt Lun und Paški kanal
+  pfad: chapters/01-pag/sections/04-rt-lun-und-paski-kanal.md
+  sha256_ausgang: 35659a6d829d2fc386549cb411a43d8659b1bf6824d3fef42132c10e16d2805d
+  woerter_manuskript: 121
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-01-05-ostseite-und-bora
+  kapitel: Pag
+  titel: Ostseite und Bora
+  pfad: chapters/01-pag/sections/05-ostseite-und-bora.md
+  sha256_ausgang: b98c3a2b90d3b77af01fa27e3785d5c1114bfe8a273e13a3166f2d4ea3f60a0b
+  woerter_manuskript: 272
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 0
+  pruefplatzhalter: 1
+  quellenlisten_im_abschnitt: true
+- id: sec-02-01-suedlicher-velebitski-kanal
+  kapitel: Südlicher Velebitkanal und Novigradsko more
+  titel: Südlicher Velebitski kanal
+  pfad: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/01-suedlicher-velebitski-kanal.md
+  sha256_ausgang: 2d0064150921e88ff664164a148bf5e1f3f05bca0c32b9039662dbb7e19d8407
+  woerter_manuskript: 118
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal
+  kapitel: Südlicher Velebitkanal und Novigradsko more
+  titel: Ljubačka vrata und Ninsko-Ljubački kanal
+  pfad: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/02-ljubacka-vrata-und-ninsko-ljubacki-kanal.md
+  sha256_ausgang: d06c3e69b867bf2ed9050d80289120f7ad2ff38b2ae63a5791d9c9b382fb5c85
+  woerter_manuskript: 151
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-02-03-kanal-nove-povljane
+  kapitel: Südlicher Velebitkanal und Novigradsko more
+  titel: Kanal Nove Povljane
+  pfad: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/03-kanal-nove-povljane.md
+  sha256_ausgang: bb61ab2d35d6ae6a1fdc740a49499729f39d1ed3dd81c48cdfd97bcee5bfc118
+  woerter_manuskript: 48
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-02-04-novsko-zdrilo
+  kapitel: Südlicher Velebitkanal und Novigradsko more
+  titel: Novsko ždrilo
+  pfad: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/04-novsko-zdrilo.md
+  sha256_ausgang: 94baae9da9c1b026c48c98ae51b00a936a579060b2c610bab21bd75efa78192f
+  woerter_manuskript: 187
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 1
+  quellenlisten_im_abschnitt: false
+- id: sec-02-05-novigradsko-more-und-karinsko-more
+  kapitel: Südlicher Velebitkanal und Novigradsko more
+  titel: Novigradsko more und Karinsko more
+  pfad: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/05-novigradsko-more-und-karinsko-more.md
+  sha256_ausgang: 76d5826cec9e74db0a093842b407acc36df1a731c0dda0beee0ce48273bad007
+  woerter_manuskript: 179
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 1
+  quellenlisten_im_abschnitt: true
+- id: sec-03-01-ueberblick
+  kapitel: Olib, Silba, Premuda und Molat
+  titel: Überblick
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/01-ueberblick.md
+  sha256_ausgang: 503f245ea75bc4b7f6f8f5f2a7b56fed9a5f2b040c48bd87dd84ac736b0183a1
+  woerter_manuskript: 37
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-03-02-kvarnericka-vrata
+  kapitel: Olib, Silba, Premuda und Molat
+  titel: Kvarnerićka vrata
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/02-kvarnericka-vrata.md
+  sha256_ausgang: 6c4e56597b17153e03d0ddef47812ae4d72e6a84fc0d970febbf186319c512aa
+  woerter_manuskript: 137
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-03-03-silba-und-olib
+  kapitel: Olib, Silba, Premuda und Molat
+  titel: Silba und Olib
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md
+  sha256_ausgang: 944f5b0d4e6299e3b959df98430b9fc521ed7e01a891a11565ba532b5c026fb9
+  woerter_manuskript: 216
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-03-04-premuda-und-skarda
+  kapitel: Olib, Silba, Premuda und Molat
+  titel: Premuda und Škarda
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/04-premuda-und-skarda.md
+  sha256_ausgang: 8b7416f508c4d4fd0f9f90701a37e2c533917c97c83bad94e59916b217722a79
+  woerter_manuskript: 122
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-03-05-ist
+  kapitel: Olib, Silba, Premuda und Molat
+  titel: Ist
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/05-ist.md
+  sha256_ausgang: 23056afd161923f01e22b6ce75f34a26ec85114ef8792ea462ae61f091786e24
+  woerter_manuskript: 87
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-03-06-molat
+  kapitel: Olib, Silba, Premuda und Molat
+  titel: Molat
+  pfad: chapters/03-olib-silba-premuda-und-molat/sections/06-molat.md
+  sha256_ausgang: 0badb0165e1b8262b07ab9a1f124f56008587d7ae6f4946bd5904bdd3da9e48d
+  woerter_manuskript: 366
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 2
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: true
+- id: sec-04-01-zadarski-kanal-und-ansteuerung
+  kapitel: Zadar
+  titel: Zadarski kanal und Ansteuerung
+  pfad: chapters/04-zadar/sections/01-zadarski-kanal-und-ansteuerung.md
+  sha256_ausgang: 783f1b78152f62208f733f91294905681ed6a5c534ea13d51f1b356166382ed5
+  woerter_manuskript: 128
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-04-02-zadar
+  kapitel: Zadar
+  titel: Zadar
+  pfad: chapters/04-zadar/sections/02-zadar.md
+  sha256_ausgang: ef11b805e21b62a660beaa040edc3255c393f3d1e6cf82a428a935dee6bee2be
+  woerter_manuskript: 294
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-04-03-kueste-noerdlich-von-zadar
+  kapitel: Zadar
+  titel: Küste nördlich von Zadar
+  pfad: chapters/04-zadar/sections/03-kueste-noerdlich-von-zadar.md
+  sha256_ausgang: 80433c8f6050010fddd8ffe27b20258032008b7eaead92e36efe1923ecbe9f56
+  woerter_manuskript: 169
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: true
+- id: sec-05-01-ueberblick
+  kapitel: Ugljan und Pašman
+  titel: Überblick
+  pfad: chapters/05-ugljan-und-pasman/sections/01-ueberblick.md
+  sha256_ausgang: 9d9747bb1e36d98ecfcb7cb8701e0d9ae9fc4f0cef97655e2e6fd988d4ac33e8
+  woerter_manuskript: 39
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-05-02-pasmanski-kanal
+  kapitel: Ugljan und Pašman
+  titel: Pašmanski kanal
+  pfad: chapters/05-ugljan-und-pasman/sections/02-pasmanski-kanal.md
+  sha256_ausgang: 1a2b7fcc12da88d22d53dd716791883338613eeacc2e7f0ff692d4d676f2924c
+  woerter_manuskript: 154
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-05-03-biograd
+  kapitel: Ugljan und Pašman
+  titel: Biograd
+  pfad: chapters/05-ugljan-und-pasman/sections/03-biograd.md
+  sha256_ausgang: 6e2e85af0a4c9767be27ea069fda6c038bcd518b1d496c51094762593f3a768d
+  woerter_manuskript: 241
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 2
+  pruefplatzhalter: 1
+  quellenlisten_im_abschnitt: false
+- id: sec-05-04-prolaz-zdrelac
+  kapitel: Ugljan und Pašman
+  titel: Prolaz Ždrelac
+  pfad: chapters/05-ugljan-und-pasman/sections/04-prolaz-zdrelac.md
+  sha256_ausgang: dc5c3ce39215c38d3613da9f848b8372feeb1fe95fccdcc48928ddc49b878e14
+  woerter_manuskript: 73
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-05-05-rivanjski-kanal
+  kapitel: Ugljan und Pašman
+  titel: Rivanjski kanal
+  pfad: chapters/05-ugljan-und-pasman/sections/05-rivanjski-kanal.md
+  sha256_ausgang: fc12bb9e6cb085a687cb6f24735854cc7196c821f4db424c9771f31ef9fa71b1
+  woerter_manuskript: 135
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: true
+- id: sec-06-01-dugi-otok
+  kapitel: Dugi otok und Telašćica
+  titel: Dugi otok
+  pfad: chapters/06-dugi-otok-und-telascica/sections/01-dugi-otok.md
+  sha256_ausgang: 818d719b93b77e4616b00ebb69b9e5825e929aa31cc21cf46b82ef2c284b000c
+  woerter_manuskript: 97
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-06-02-srednji-kanal
+  kapitel: Dugi otok und Telašćica
+  titel: Srednji kanal
+  pfad: chapters/06-dugi-otok-und-telascica/sections/02-srednji-kanal.md
+  sha256_ausgang: 5169f1103a4c30f2baa0a3ec38a709f5a6260f543bc0a83027bab4c0aeb3c9b1
+  woerter_manuskript: 101
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-06-03-prolaz-maknare
+  kapitel: Dugi otok und Telašćica
+  titel: Prolaz Maknare
+  pfad: chapters/06-dugi-otok-und-telascica/sections/03-prolaz-maknare.md
+  sha256_ausgang: 643dfa217630f0d82640494e09f0140467f37db68ee77ec04f688cdb37025ea0
+  woerter_manuskript: 206
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-06-04-telascica
+  kapitel: Dugi otok und Telašćica
+  titel: Telašćica
+  pfad: chapters/06-dugi-otok-und-telascica/sections/04-telascica.md
+  sha256_ausgang: 44f2c304e4d1be9d31b0ee5accead3f364745417fadaf4f068b6206c2988d9e3
+  woerter_manuskript: 494
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 2
+  pruefplatzhalter: 1
+  quellenlisten_im_abschnitt: true
+- id: sec-07-01-ueberblick
+  kapitel: Kornaten
+  titel: Überblick
+  pfad: chapters/07-kornaten/sections/01-ueberblick.md
+  sha256_ausgang: 0ef445b1844f64cf211ec0a5bca7892b0afdf08ca618fadae04dcf2788c06e27
+  woerter_manuskript: 404
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 2
+  pruefplatzhalter: 1
+  quellenlisten_im_abschnitt: true
+- id: sec-08-01-zirjanski-kanal
+  kapitel: Murter und Vodice
+  titel: Žirjanski kanal
+  pfad: chapters/08-murter-und-vodice/sections/01-zirjanski-kanal.md
+  sha256_ausgang: 98aefe2b641250d3e0db64be55ccf49864d83eefea327b540f529d305df904e0
+  woerter_manuskript: 89
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-08-02-vrgadski-kanal
+  kapitel: Murter und Vodice
+  titel: Vrgadski kanal
+  pfad: chapters/08-murter-und-vodice/sections/02-vrgadski-kanal.md
+  sha256_ausgang: 2c744061637e9a7ac9eaacd8a62930b6e95e92d55f73065dbb2766ed775503a2
+  woerter_manuskript: 117
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-08-03-pirovacki-zaljev
+  kapitel: Murter und Vodice
+  titel: Pirovački zaljev
+  pfad: chapters/08-murter-und-vodice/sections/03-pirovacki-zaljev.md
+  sha256_ausgang: 6e9e830302a4a1b97e24d24ae4f4368d5d4a8c88c5c9d39992656ad481833638
+  woerter_manuskript: 335
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 2
+  pruefplatzhalter: 1
+  quellenlisten_im_abschnitt: true
+- id: sec-09-01-zufahrten-nach-sibenik
+  kapitel: Šibenik und Krka
+  titel: Zufahrten nach Šibenik
+  pfad: chapters/09-sibenik-und-krka/sections/01-zufahrten-nach-sibenik.md
+  sha256_ausgang: 998b34c3fb7eca19b6a5dd353581908b2549e18b13dc7eba5e9d9be4a0abfe41
+  woerter_manuskript: 157
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-09-02-kanal-sveti-ante
+  kapitel: Šibenik und Krka
+  titel: Kanal Sveti Ante
+  pfad: chapters/09-sibenik-und-krka/sections/02-kanal-sveti-ante.md
+  sha256_ausgang: b8db3aabedc61da4c2d972e35306b6d1df0dc33f0a4a7e1687c6e25121744cf7
+  woerter_manuskript: 176
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-09-03-sibenik
+  kapitel: Šibenik und Krka
+  titel: Šibenik
+  pfad: chapters/09-sibenik-und-krka/sections/03-sibenik.md
+  sha256_ausgang: 9d5ea907d5768c6a8d9af189a4b129e6ed55f40c1cce9e0e2ceff8f97f521669
+  woerter_manuskript: 86
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-09-04-krka
+  kapitel: Šibenik und Krka
+  titel: Krka
+  pfad: chapters/09-sibenik-und-krka/sections/04-krka.md
+  sha256_ausgang: 5a2497cc85c7403c26ccb2d4e26781dfc8d43a4a623d65ba4ce729b27f1e69d1
+  woerter_manuskript: 303
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: true
+- id: sec-10-01-rt-movar-und-hrid-mulo
+  kapitel: Primošten und Rogoznica
+  titel: Rt Movar und Hrid Mulo
+  pfad: chapters/10-primosten-und-rogoznica/sections/01-rt-movar-und-hrid-mulo.md
+  sha256_ausgang: 4b5b45c49955823f8048cd80be9c032fe0692c93f18c882905f7f7661c8a08db
+  woerter_manuskript: 163
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-10-02-luka-rogoznica
+  kapitel: Primošten und Rogoznica
+  titel: Luka Rogoznica
+  pfad: chapters/10-primosten-und-rogoznica/sections/02-luka-rogoznica.md
+  sha256_ausgang: 1a04aa598e6e14efd9b77a3fce0a1308df5a49fe19727198adf0b50b956a6b57
+  woerter_manuskript: 113
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-10-03-primosten
+  kapitel: Primošten und Rogoznica
+  titel: Primošten
+  pfad: chapters/10-primosten-und-rogoznica/sections/03-primosten.md
+  sha256_ausgang: f620a672b7ce410b8506a938b25557cee02572fa1cfa2bff70b0ac1f48536e11
+  woerter_manuskript: 169
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 1
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: false
+- id: sec-10-04-blitvenica
+  kapitel: Primošten und Rogoznica
+  titel: Blitvenica
+  pfad: chapters/10-primosten-und-rogoznica/sections/04-blitvenica.md
+  sha256_ausgang: 82412c7c50b5ebc7c7bf5d6714fd16af9d4ba56d17d8be2e1e37f6c7fdbec57d
+  woerter_manuskript: 209
+  freigaben_ausgang:
+    writing: true
+    section: true
+  leseumfang: Original gelesen; redaktionelle Bestandsaufnahme, kein vollständiger aktueller Faktenabgleich
+  sichtbare_quellenmarker: 2
+  pruefplatzhalter: 0
+  quellenlisten_im_abschnitt: true
+quellenabrufe:
+- id: aci-zut
+  url: https://aci-marinas.com/marina/aci-zut/
+  sha256: 69fb1a12044718faa73205c132d3f9623072efff10933ce78e0ed38cbfdacca7
+  datei: aci-zut.html
+  http: 200
+  gesichert_lokal: work/norddalmatien-belege-20261207/aci-zut.html
+- id: kornati-preise2026
+  url: https://www.np-kornati.hr/images/uvodne/cjenik_2026_en_novi.pdf
+  sha256: b25aee227531051db01518e2df10c01d4fb25a6c413a1139b0c85eebcc103f3a
+  datei: kornati-preise2026.pdf
+  http: 200
+  gesichert_lokal: work/norddalmatien-belege-20261207/kornati-preise2026.pdf
+belegzuordnung:
+- abschnitt: sec-07-01-ueberblick
+  quelle: src-aci-zut-abruf20261207
+  gegenstand: Lage außerhalb des Nationalparks; vorübergehende Steg-/Restaurantschließung, Ankerfeld weiter gemeldet;
+    nur relevanter Betreibertext gelesen.
+- abschnitt: sec-07-01-ueberblick
+  quelle: src-kornati-preise2026
+  gegenstand: 'PDF-Textebene, erste Tabelle: Tagespreise 7,00–10,99 / 11,00–17,99 m, Saisonspalten, Kombikarten.
+    Keine optische Tabellenprüfung und kein Preisstand 2027.'
+alte_belege_7_1:
+  nga: 'Pub.132, 16.Auflage2020, Stand2024: übernommene Fundstellen11.11/11.12; hier nicht vollständig neu abgeglichen'
+  sonstige: Alte Recherchelauf-Verweise run001–003 bleiben historisch; keine pauschale Aktualitätsbestätigung.
+naechste_arbeitsfolge:
+- Maslenica-/Tisno-/Sveti-Ante-Verfahrensfragen amtlich klären
+- Port-of-Entry-Aussagen und allgemeine Matrix abgleichen
+- Kapitelweise 3–5 Abschnitte ausarbeiten; erforderliche Freigaben bündeln
+- Ortsgliederung, Quellenendverzeichnis und Querverweise herstellen
+- Vollständigen Quellen-, Bilder- und Regelwerksabgleich abschließen
