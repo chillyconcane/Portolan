@@ -18,3 +18,8 @@ Sieben zusätzlich fehlende exakte Domainfreigaben sind nach Abgleich der wirksa
 Projekt- und Befundschemata sowie Quellenkennungen validiert; gesetzliche Pesetenbeträge am festen Eurokurs nachgerechnet. Arbeitslesefassung mit Quellenverzeichnis als DOCX und A5-PDF mit32Seiten erfolgreich erzeugt. Das ist eine Exportprüfung, keine Veröffentlichung oder Druckfreigabe.
 
 Schreibgenehmigung für alle Teile protokolliert; alle28Abschnitte waren bereits offen. Keine Autorenabschlüsse und keine Übernahme. Das Änderungspaket ist als Initialisierungs-PR mit offenem Prüfbedarf vorzusehen.
+
+
+## Fortschreibung: gemeinsames Revierregelwerk
+
+28 Abschnitte erneut nach dem Regelwerk überarbeitet und redaktionell geprüft. 61 Zitiergruppen intern erhalten, einziges Endverzeichnis mit 29 Quellen, keine sichtbaren Einzelzitate. Schriftliche Quellenreferate entfernt, Sachstände und Grenzen erhalten. Vier fachliche Abschlusshemmnisse unverändert; erneute Abrufe liefern keine ausreichenden aktuellen Verfahrensnachweise. Aktueller Bericht: editorial/regelwerk-abschlusspruefung-2026-12-07.md. Keine Freigabe, Übernahme oder Veröffentlichung.

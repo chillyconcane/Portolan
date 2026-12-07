@@ -34,3 +34,8 @@ Alle Abschnitte vollständig redaktionell geprüft: Aufbau, Kapitelbezüge, Spra
 Geänderte Sätze mit den Nachbarabsätzen und die kapitelweiten Zusammenhänge erneut geprüft. Keine reinen Ankündigungsschlüsse, unbelegten Verfahrensgarantien oder redaktionellen Bearbeitungsverläufe im Manuskript. Präzise Fachwörter werden nicht allein zur Vermeidung mechanischer Wiederholungswarnungen ersetzt.
 
 Kapitel bleibt in Prüfung; offene Quellenpunkte verhindern seine Abnahmevorbereitung. Bereits belegte Unterabschnitte sind gesondert zur Autorenprüfung markiert.
+
+
+## Fortschreibung nach gemeinsamem Revierregelwerk
+
+Eigenständige Herausgebersprache und interne Belegführung mit einzigem Endverzeichnis umgesetzt; vollständige redaktionelle Nachprüfung in editorial/regelwerk-abschlusspruefung-2026-12-07.md. Keine neue pauschale Faktenbestätigung; vier fachliche Befundgruppen bleiben offen. Frühere sichtbare Quellenmarker sind nun intern zugeordnet.

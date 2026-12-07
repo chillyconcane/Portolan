@@ -25,9 +25,9 @@ Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 6.3, und den Prüfbe
 
 ## Manuskript
 
-Im Nationalpark des Archipels von Cabrera ist das Ausbringen eines eigenen Ankers im gesamten Park verboten. Für Navigation, Festmachen und Tauchen sind die jeweils vorgesehenen Genehmigungen erforderlich. Die Navigationsgenehmigung gilt nach der am 7. Dezember 2026 gelesenen Verfahrensseite zwölf Monate; sie reserviert keine Übernachtungsboje. [@src-caib-cabrera-parque; @src-caib-cabrera-permisos]
+Im Nationalpark des Archipels von Cabrera ist das Ausbringen eines eigenen Ankers im gesamten Park verboten. Für Navigation, Festmachen und Tauchen sind die jeweils vorgesehenen Genehmigungen erforderlich. Die Navigationsgenehmigung gilt zwölf Monate (Stand 7. Dezember 2026); sie reserviert keine Übernachtungsboje.
 
-Für reservierte Übernachtungsbojen veröffentlicht die Verwaltung folgende Größenklassen und Tagestarife:
+Für reservierte Übernachtungsbojen gelten folgende Größenklassen und Tagestarife (Stand 7. Dezember 2026):
 
 | Boje | Bootslänge | 1. Oktober–30. April | 1. Mai–30. September |
 |---|---|---:|---:|
@@ -36,6 +36,6 @@ Für reservierte Übernachtungsbojen veröffentlicht die Verwaltung folgende Gr�
 | orange | über 15 bis 20 m | 35,00 € | 90,00 € |
 | rot | über 20 bis 35 m | 105,00 € | 275,00 € |
 
-Bei Buchung einer größeren Boje gilt deren Tarif. Für Boote über 35 m ist eine besonders begründete Ausnahme erforderlich. Die Verfahrensseite nennt für das reservierbare Angebot höchstens 50 Boote am Tag, im Juli und August höchstens zwei Nächte, sonst sieben. Der Buchungszeitraum beginnt um 18 Uhr am ersten und endet um 17 Uhr am letzten reservierten Tag. Das sind veröffentlichte Angaben des Abrufstands, keine Zusage freier Plätze oder unveränderter künftiger Gebühren. [@src-caib-cabrera-permisos]
+Bei Buchung einer größeren Boje gilt deren Tarif. Für Boote über 35 m ist eine besonders begründete Ausnahme erforderlich. Das reservierbare Angebot ist auf höchstens 50 Boote am Tag begrenzt; im Juli und August sind höchstens zwei Nächte, sonst sieben vorgesehen. Der Buchungszeitraum beginnt um 18 Uhr am ersten und endet um 17 Uhr am letzten reservierten Tag. Verfügbarkeit, Aufenthaltsbedingungen und Tarife sind vor der Buchung erneut zu prüfen.
 
-Für Boote bis 15 m mit Navigationserlaubnis gibt es daneben Tagesbojen bei Es Burrí, Sa Coveta Roja und im Port. Die Parkseite beschreibt deren kostenlose Nutzung ohne Vorreservierung von einer Stunde nach Sonnenaufgang bis einer Stunde vor Sonnenuntergang. Tages- und Übernachtungsangebot dürfen nicht gleichgesetzt werden; aus einer freien Tagesboje folgt keine Berechtigung zur Übernachtung. [@src-caib-cabrera-parque, Tagesbojen und FAQ]
+Für Boote bis 15 m mit Navigationserlaubnis gibt es daneben Tagesbojen bei Es Burrí, Sa Coveta Roja und im Port. Sie sind von einer Stunde nach Sonnenaufgang bis einer Stunde vor Sonnenuntergang kostenlos ohne Vorreservierung nutzbar. Tages- und Übernachtungsangebot dürfen nicht gleichgesetzt werden; aus einer freien Tagesboje folgt keine Berechtigung zur Übernachtung.

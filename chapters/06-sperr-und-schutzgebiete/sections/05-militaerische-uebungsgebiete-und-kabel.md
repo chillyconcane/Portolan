@@ -25,9 +25,9 @@ Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 6.5, und den Prüfbe
 
 ## Manuskript
 
-Die NGA weist für die Umgebung der Balearen auf zahlreiche Seekabel und U-Boot-Übungen hin. Kabeltrassen sind in den nautischen Karten verzeichnet; das Handbuch nennt an dieser Stelle keine vollständige Liste aktueller Übungszeiten und Sperrgebietsgrenzen. [@src-nga-pub131-2025, Abs. 4.1, Caution]
+In der Umgebung der Balearen verlaufen zahlreiche Seekabel; außerdem finden U-Boot-Übungen statt. Kabeltrassen sind in den nautischen Karten verzeichnet. Aktuelle Übungszeiten und Sperrgebietsgrenzen sind anhand der laufenden Warnnachrichten zu prüfen.
 
-Eine kartierte Leitung und ein ausdrücklich ausgewiesenes Anker- oder Fischereiverbotsgebiet sind unterschiedliche Informationen. Aus dem allgemeinen Hinweis des Seehandbuchs lässt sich kein universelles rechtliches Ankerverbot über jeder Trasse ableiten. Vor einer Ankerwahl sind jedoch sowohl die Leitung als auch die örtlich geltenden Verbote zu beachten. Das Ankergeschirr darf keine Infrastruktur gefährden.
+Eine kartierte Leitung und ein ausdrücklich ausgewiesenes Anker- oder Fischereiverbotsgebiet sind unterschiedliche Informationen. Die kartierte Trasse allein begründet kein universelles rechtliches Ankerverbot. Vor einer Ankerwahl sind jedoch sowohl die Leitung als auch die örtlich geltenden Verbote zu beachten. Das Ankergeschirr darf keine Infrastruktur gefährden.
 
 Für Übungen und kurzfristige Sperren sind die laufenden nautischen Warnnachrichten maßgeblich. Eine ältere Karte oder eine frühere ungehinderte Passage beweist nicht, dass die Strecke am geplanten Tag freigegeben ist. Umgekehrt definiert die allgemeine Aussage „U-Boot-Übungsgebiet“ keinen beliebigen Abstand, außerhalb dessen jede Fahrt als sicher gelten könnte.
 

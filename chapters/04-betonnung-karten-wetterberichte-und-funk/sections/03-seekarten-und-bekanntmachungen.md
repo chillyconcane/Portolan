@@ -25,7 +25,7 @@ Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 4.3, und den Prüfbe
 
 ## Manuskript
 
-Das Instituto Hidrográfico de la Marina (IHM) gibt spanische nautische Unterlagen und die *Avisos a los Navegantes* heraus. Für die Reise werden eine Übersicht der Passage und ausreichend große Maßstäbe für Zufahrten und Ausweichplätze benötigt. Die NGA beschreibt ihre Seehandbücher als Ergänzung zu geeigneten Karten, nicht als deren Ersatz. [@src-nga-pub131-2025, Preface]
+Das Instituto Hidrográfico de la Marina (IHM) gibt spanische nautische Unterlagen und die *Avisos a los Navegantes* heraus. Für die Reise werden eine Übersicht der Passage und ausreichend große Maßstäbe für Zufahrten und Ausweichplätze benötigt. Seehandbücher ergänzen geeignete Seekarten und ersetzen sie nicht.
 
 Bei jeder Karte sind Ausgabe, Berichtigungsstand und Bezugssystem zu prüfen. Ein älterer Plan einer Cala wird durch Vergrößern nicht zu einer neueren Vermessung. Private Hafenpläne können örtliche Einzelheiten erläutern; sie ersetzen weder amtliche Berichtigungen noch eine aktuelle Information über veränderte Tiefen oder Anlagen.
 

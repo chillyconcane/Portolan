@@ -32,3 +32,8 @@ Keine offenen Befunde im ausgewiesenen Umfang. Ein gelesener Quellenstand ist ke
 Geänderte Sätze mit den Nachbarabsätzen und die kapitelweiten Zusammenhänge erneut geprüft. Keine reinen Ankündigungsschlüsse, unbelegten Verfahrensgarantien oder redaktionellen Bearbeitungsverläufe im Manuskript. Präzise Fachwörter werden nicht allein zur Vermeidung mechanischer Wiederholungswarnungen ersetzt.
 
 Kapitel und Abschnitte zur Autorenprüfung vorbereitet. Keine Autorenfreigabe und keine Veröffentlichung vorgenommen.
+
+
+## Fortschreibung nach gemeinsamem Revierregelwerk
+
+Eigenständige Herausgebersprache und interne Belegführung mit einzigem Endverzeichnis umgesetzt; vollständige redaktionelle Nachprüfung in editorial/regelwerk-abschlusspruefung-2026-12-07.md. Keine neue pauschale Faktenbestätigung; vier fachliche Befundgruppen bleiben offen. Frühere sichtbare Quellenmarker sind nun intern zugeordnet.

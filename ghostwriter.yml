@@ -7,9 +7,17 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Reviergrundlagen der Balearen: Wetter, Strom, Navigation, spanische Formalitäten und Schutzgebiete.'
-  description: Überblicksband für die Törnplanung auf den Balearen und die Überfahrt vom Festland. Behandelt regionale Windmuster, Wasserstand und Rissaga, Seezeichen und nautische Informationen sowie Personeneinreise, Schiff, Versicherung, Steuern, Charter und balearische Ankerregeln. Örtliche Hafenansteuerungen stehen in den weiteren Bänden der Serie.
-  target_audience: 'Skipper, die einen Törn auf den Balearen selbst planen und verantworten, auch mit Überfahrt vom spanischen Festland. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
+  description_short: 'Reviergrundlagen der Balearen: Wetter, Strom, Navigation, spanische
+    Formalitäten und Schutzgebiete.'
+  description: Überblicksband für die Törnplanung auf den Balearen und die Überfahrt
+    vom Festland. Behandelt regionale Windmuster, Wasserstand und Rissaga, Seezeichen
+    und nautische Informationen sowie Personeneinreise, Schiff, Versicherung, Steuern,
+    Charter und balearische Ankerregeln. Örtliche Hafenansteuerungen stehen in den
+    weiteren Bänden der Serie.
+  target_audience: 'Skipper, die einen Törn auf den Balearen selbst planen und verantworten,
+    auch mit Überfahrt vom spanischen Festland. Vorausgesetzt wird das Wissen eines
+    Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden
+    nicht erklärt.'
   book_type: Fachbuch
   status: revision
   current_edition: 0
@@ -199,17 +207,27 @@ public:
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
-  address: keine direkte Leseransprache als Grundform; Handlungsempfehlungen knapp im Imperativ oder unpersönlich
-  register: neutrales Standarddeutsch für Leser in Deutschland, Österreich und der Schweiz; seemännische Fachsprache auf dem Niveau eines Segelscheins
+  address: keine direkte Leseransprache als Grundform; Handlungsempfehlungen knapp
+    im Imperativ oder unpersönlich
+  register: neutrales Standarddeutsch für Leser in Deutschland, Österreich und der
+    Schweiz; seemännische Fachsprache auf dem Niveau eines Segelscheins
   tone:
   - sachlich
   - knapp und nüchtern, wie ein Hafenhandbuch
   features:
-  - Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten
-  - Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend
-  - Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen
+  - Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme
+    in Klammern beim ersten Auftreten
+  - Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen,
+    Tiefen und Höhen in Metern, Peilungen rechtweisend
   - Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben
   - keine touristischen Werbeformeln, keine Anekdoten
+  - Eigenständige Herausgebersprache statt referierender Quellenprosa.
+  - Genau ein Quellenverzeichnis am Buchende; keine sichtbaren Einzelzitate oder Zitierfußnoten.
+    Interne Belegzuordnung in research/.
+  - Zeitstände, Unsicherheiten und fehlende amtliche Bestätigungen bleiben ausdrücklich
+    erhalten.
+  - 'Keine belehrenden Schlussabsätze oder leeren Zusammenfassungen. Gemeinsames Regelwerk:
+    research/portolan-revieruebersichten-regeln.md.'
   source: übernommen aus Band 1 (Revier Adria) am 29.11.2026
 ai_disclosure:
   mode: functions
@@ -217,6 +235,9 @@ ai_disclosure:
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
+    enabled: true
+    scope: all
+  enabled: true
 cover:
   image: cover/front.png
   front: cover/front.png

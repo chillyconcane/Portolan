@@ -25,7 +25,7 @@ Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 1.1, und den Prüfbe
 
 ## Manuskript
 
-Die Balearen bilden ein Inselrevier zwischen der spanischen Festlandküste und dem offenen westlichen Mittelmeer. Zu den hier behandelten Inselgruppen gehören die Pityusen mit Eivissa (Ibiza) und Formentera sowie Mallorca, Menorca und der Archipel von Cabrera. Die nautische Grundlage beschreibt sie in dieser Richtung von Südwest nach Nordost. Dieser Überblicksband ordnet die gemeinsamen Bedingungen; die örtlichen Hafen- und Küstenbeschreibungen stehen in den weiteren Bänden der Serie. [@src-nga-pub131-2025, Sektor 4]
+Die Balearen bilden ein Inselrevier zwischen der spanischen Festlandküste und dem offenen westlichen Mittelmeer. Zu den hier behandelten Inselgruppen gehören die Pityusen mit Eivissa (Ibiza) und Formentera sowie Mallorca, Menorca und der Archipel von Cabrera. Dieser Überblicksband ordnet die gemeinsamen Bedingungen; die örtlichen Hafen- und Küstenbeschreibungen stehen in den weiteren Bänden der Serie.
 
 Die sechs Sachkapitel behandeln:
 

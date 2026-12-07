@@ -25,7 +25,7 @@ Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 1.6, und den Prüfbe
 
 ## Manuskript
 
-Das Buch ersetzt weder berichtigte Seekarten noch Leuchtfeuerverzeichnisse, Hafenhandbücher und laufende Nachrichten für Seefahrer. Ein gedruckter Quellenstand kann neuere Änderungen bei Seezeichen, Sperren oder Hafenanlagen nicht vorwegnehmen. Die NGA weist im Vorwort auf ergänzende Berichtigungen und nautische Veröffentlichungen hin. [@src-nga-pub131-2025, Preface]
+Das Buch ersetzt weder berichtigte Seekarten noch Leuchtfeuerverzeichnisse, Hafenhandbücher und laufende Nachrichten für Seefahrer. Ein gedruckter Quellenstand kann neuere Änderungen bei Seezeichen, Sperren oder Hafenanlagen nicht vorwegnehmen.
 
 Vor einer konkreten Fahrt sind die Unterlagen für die Route zusammenzustellen. Dazu gehören die aktuelle Wetter- und Seegangsvorhersage, amtliche Warnnachrichten sowie die örtlichen Anordnungen für Ziel und Ausweichplatz. Elektronische Karten benötigen ebenso einen nachvollziehbaren Berichtigungsstand wie Papierkarten. Eine Bildschirmvergrößerung verbessert nicht die zugrunde liegende Vermessung.
 

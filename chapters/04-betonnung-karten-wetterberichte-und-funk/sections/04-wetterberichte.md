@@ -25,10 +25,10 @@ Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 4.4, und den Prüfbe
 
 ## Manuskript
 
-Die AEMET bietet unter ihrer amtlichen Seewetterseite getrennte Produkte für Küste und hohe See an. Für die Inselküsten ist „Costa de Illes Balears“ auswählbar, für eine längere Überfahrt zusätzlich das passende Mittelmeergebiet unter „Alta Mar“. Die am 7. Dezember 2026 gelesenen Seiten zeigen Textvorhersagen, Warnungen und Karten zu Wind und Seegang. Ausgabezeit und Gültigkeit sind am jeweiligen Produkt zu lesen. [@src-aemet-balears-marine]
+Die AEMET bietet unter ihrer amtlichen Seewetterseite getrennte Produkte für Küste und hohe See an. Für die Inselküsten ist „Costa de Illes Balears“ auswählbar, für eine längere Überfahrt zusätzlich das passende Mittelmeergebiet unter „Alta Mar“. Das Angebot umfasst Textvorhersagen, Warnungen und Karten zu Wind und Seegang (Stand 7. Dezember 2026). Ausgabezeit und Gültigkeit sind am jeweiligen Produkt zu lesen.
 
 Ein Küstenbericht deckt nicht die gesamte Querung vom Festland ab. Umgekehrt beschreibt ein Hochseeprodukt nicht jede lokale Böe oder Brandung vor einer kleinen Einfahrt. Für die Fahrtentscheidung sind die Produkte daher passend zum jeweiligen Routenabschnitt zusammenzustellen.
 
-Die weiterhin von AEMET verlinkte *Guía de meteorología marítima* stammt vom Juni 2016. Eine weitere AEMET-Broschüre nennt Küstengebiete bis 20 sm und Funkpläne, ihr Veröffentlichungsdatum ist jedoch nicht ermittelt. Beide Dokumente erklären Informationswege, bestätigen aber keine heutigen Sendezeiten oder den Betriebszustand einer NAVTEX-Station. [@src-aemet-guia-maritima; @src-aemet-zonas-costeras]
+Die hier verfügbaren Grundlagen zu Küstengebieten und Funkverbreitung umfassen einen Stand vom Juni 2016 sowie eine undatierte Übersicht. Ein aktueller amtlicher Nachweis der Sendezeiten und des Betriebszustands der NAVTEX-Stationen steht noch aus.
 
 Aktuelle Stationskennungen, Frequenzen, Arbeitskanäle und Sendezeiten sind vor der Reise im maßgeblichen Funkverzeichnis zu prüfen. NAVTEX-Reichweiten sind keine Empfangszusage; ausbleibende Meldungen beweisen nicht das Fehlen einer Warnung. Für einen Ausfall der Internetverbindung muss ein tatsächlich nutzbarer weiterer Zugang vorgesehen sein.

@@ -25,10 +25,10 @@ Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 2.1, und den Prüfbe
 
 ## Manuskript
 
-Im Sommer prägen Land- und Seewind häufig den Tagesgang. In der Bucht von Palma wird die Seebrise als Embat bezeichnet. Das Handbuch beschreibt für Palma sommerliche Winde vorwiegend aus NO und SW; diese Angabe umfasst unterschiedliche Tageszeiten und Wetterlagen und ist keine feste Windrichtung für die gesamte Insel. [@src-nga-pub131-2025, Abs. 4.1 und 4.17]
+Im Sommer prägen Land- und Seewind häufig den Tagesgang. In der Bucht von Palma wird die Seebrise als Embat bezeichnet. In Palma weht der Wind im Sommer vorwiegend aus NO und SW. Richtung und Stärke unterscheiden sich nach Tageszeit und Wetterlage; daraus folgt keine feste Windrichtung für die gesamte Insel.
 
 Die Seebrise kann nach einer windschwachen Nacht im Tagesverlauf zunehmen und später wieder abflauen. Der tatsächliche Verlauf hängt auch von der großräumigen Strömung ab. Ein Tiefdruckgebiet, eine Front oder ein kräftiger regionaler Wind kann die übliche Brise überlagern. Aus einer morgendlichen Flaute ergibt sich daher kein verlässlich ruhiges Zeitfenster bis zum Abend.
 
 Für die Planung ist die Orientierung der jeweiligen Küste entscheidend. Ein örtlicher Seewind kann eine tagsüber gut nutzbare Segelstrecke schaffen, zugleich aber den offenen Ankerplatz auflandig belasten. Nachlassender Wind beseitigt bereits vorhandenen Schwell nicht sofort. Bei einer Überfahrt vom Festland müssen deshalb Abfahrtsgebiet, freie See und Zielküste getrennt in der Vorhersage betrachtet werden.
 
-AEMET stellt für die Balearen Küsten- und Seewetterinformationen bereit. Maßgeblich sind deren Ausgabe- und Gültigkeitszeiten sowie die Warnungen, nicht allein die Jahreszeit. [@src-aemet-balears-marine]
+AEMET stellt für die Balearen Küsten- und Seewetterinformationen bereit. Maßgeblich sind deren Ausgabe- und Gültigkeitszeiten sowie die Warnungen, nicht allein die Jahreszeit.

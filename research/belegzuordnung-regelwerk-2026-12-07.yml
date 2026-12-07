@@ -1,0 +1,437 @@
+source_commit: ee4ee9cbbc754e7b4f1abad830dccd15a0099b5b
+belege:
+- path: chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md
+  aussage: Die Balearen bilden ein Inselrevier zwischen der spanischen Festlandküste
+    und dem offenen westlichen Mittelmeer. Zu den hier behandelten Inselgruppen gehören
+    die Pityusen mit Eivissa (Ibiza) und Formentera sowie Mallorca, Menorca und der
+    Archipel von Cabrera. Die nautische Grundlage beschreibt sie in dieser Richtung
+    von Südwest nach Nordost. Dieser Überblicksband ordnet die gemeinsamen Bedingungen;
+    die örtlichen Hafen- und Küstenbeschreibungen stehen in den weiteren Bänden der
+    Serie.
+  beleg: '[@src-nga-pub131-2025, Sektor 4]'
+- path: chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md
+  aussage: Die nautischen Beschreibungen wurden mit *Sailing Directions (Enroute)
+    Western Mediterranean*, Pub. 131 der National Geospatial-Intelligence Agency (NGA),
+    19. Auflage 2025, abgeglichen. Die vorliegende Fassung ist laut Vorwort bis 5.
+    Juli 2025 berichtigt. Für die Balearen ist Sektor 4 maßgeblich; die Hinweise zur
+    Festlandströmung in Sektor 3 betreffen dagegen die dort beschriebenen Küstenabschnitte.
+  beleg: '[@src-nga-pub131-2025, Preface und Sektoren 3–4]'
+- path: chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md
+  aussage: Für die Leuchtfeuer dient Pub. 113, *List of Lights, Radio Aids and Fog
+    Signals*, Ausgabe November 2025, Informationsstand 15. November 2025. Die Übersicht
+    in Abschnitt 4.2 wurde anhand dieser Ausgabe neu geprüft. Angaben zu Betonnung,
+    Wetter, spanischen Vorschriften und balearischen Schutzgebieten werden durch die
+    jeweils genannten amtlichen Quellen ergänzt.
+  beleg: '[@src-nga-lol113-2025-11, Preface]'
+- path: chapters/01-zum-gebrauch-des-buchs/sections/03-einheiten-und-richtungen.md
+  aussage: 'Peilungen und Kurse sind rechtweisend. Winkel werden im Uhrzeigersinn
+    von 000° bis 360° gezählt; allgemeine Richtungen erscheinen als Himmelsrichtungen.
+    Windrichtungen bezeichnen die Herkunft des Winds, Stromrichtungen die Richtung
+    des Versatzes: Nordwind kommt aus Norden, Nordstrom setzt nach Norden.'
+  beleg: '[@src-nga-pub131-2025, Preface]'
+- path: chapters/01-zum-gebrauch-des-buchs/sections/03-einheiten-und-richtungen.md
+  aussage: Tiefen beziehen sich auf das Kartennull der jeweils benutzten Karte. Für
+    Landhöhen, Feuerhöhen und Durchfahrtshöhen gilt die dazu angegebene Bezugshöhe;
+    sie ist der Kartenlegende beziehungsweise dem Verzeichnis zu entnehmen. Eine Feuerhöhe
+    über Wasser ist von der Höhe des Bauwerks zu unterscheiden.
+  beleg: '[@src-nga-pub131-2025, Preface; @src-nga-lol113-2025-11, Explanatory Notes]'
+- path: chapters/01-zum-gebrauch-des-buchs/sections/04-ortsnamen.md
+  aussage: Katalanisch und Spanisch sind auf den Balearen Amtssprachen. Das Autonomiestatut
+    bezeichnet Katalanisch als die eigene Sprache der Inseln und stellt beide Sprachen
+    amtlich nebeneinander.
+  beleg: '[@src-boe-estatut-balears-2007, Art. 4]'
+- path: chapters/01-zum-gebrauch-des-buchs/sections/04-ortsnamen.md
+  aussage: Das Buch verwendet nach Möglichkeit die örtliche katalanische Namensform.
+    Beim ersten Auftreten steht eine gebräuchliche spanische oder deutsche Bezeichnung
+    in Klammern, etwa Eivissa (Ibiza) und Maó (Mahón). In englischsprachigen Handbüchern
+    können weitere Umschriften vorkommen; die NGA verwendet unter anderem „Puerto
+    de Mahon“ und „Cabo Dartuch“. Diese Formen sind beim Quellenvergleich nach Lage
+    und Küstenabschnitt zuzuordnen.
+  beleg: '[@src-nga-pub131-2025, Sektor 4]'
+- path: chapters/01-zum-gebrauch-des-buchs/sections/05-was-das-buch-nicht-beschreibt.md
+  aussage: Die Leuchtfeuer in Abschnitt 4.2 sind eine Auswahl wichtiger Küstenfeuer.
+    Sektoren, Nahbereichsfeuer, weitere Seezeichen und Berichtigungen müssen dem vollständigen
+    maßgeblichen Verzeichnis entnommen werden. Ebenso stellt die Auswahl von Gefahren
+    im Text kein vollständiges Verzeichnis aller Untiefen und Hindernisse dar. Die
+    NGA verlangt ausdrücklich die gemeinsame Verwendung von Seehandbuch und geeigneten
+    nautischen Unterlagen.
+  beleg: '[@src-nga-pub131-2025, Preface; @src-nga-lol113-2025-11, Explanatory Notes]'
+- path: chapters/01-zum-gebrauch-des-buchs/sections/06-nicht-zur-navigation.md
+  aussage: Das Buch ersetzt weder berichtigte Seekarten noch Leuchtfeuerverzeichnisse,
+    Hafenhandbücher und laufende Nachrichten für Seefahrer. Ein gedruckter Quellenstand
+    kann neuere Änderungen bei Seezeichen, Sperren oder Hafenanlagen nicht vorwegnehmen.
+    Die NGA weist im Vorwort auf ergänzende Berichtigungen und nautische Veröffentlichungen
+    hin.
+  beleg: '[@src-nga-pub131-2025, Preface]'
+- path: chapters/02-wind-und-wetter-auf-den-balearen/sections/01-sommer.md
+  aussage: Im Sommer prägen Land- und Seewind häufig den Tagesgang. In der Bucht von
+    Palma wird die Seebrise als Embat bezeichnet. Das Handbuch beschreibt für Palma
+    sommerliche Winde vorwiegend aus NO und SW; diese Angabe umfasst unterschiedliche
+    Tageszeiten und Wetterlagen und ist keine feste Windrichtung für die gesamte Insel.
+  beleg: '[@src-nga-pub131-2025, Abs. 4.1 und 4.17]'
+- path: chapters/02-wind-und-wetter-auf-den-balearen/sections/01-sommer.md
+  aussage: AEMET stellt für die Balearen Küsten- und Seewetterinformationen bereit.
+    Maßgeblich sind deren Ausgabe- und Gültigkeitszeiten sowie die Warnungen, nicht
+    allein die Jahreszeit.
+  beleg: '[@src-aemet-balears-marine]'
+- path: chapters/02-wind-und-wetter-auf-den-balearen/sections/02-winter.md
+  aussage: Im Winterhalbjahr sind kräftige nördliche Windlagen besonders zu beachten.
+    Das Handbuch nennt für die Balearen Nordwind sowie gelegentliche Stürme aus S
+    und SW. Für Palma werden winterliche Winde aus NO und NW beschrieben, darunter
+    sehr heftige nordwestliche Böen. Die übliche Häufigkeit einer Richtung ist keine
+    Obergrenze für Stärke oder Dauer eines einzelnen Ereignisses.
+  beleg: '[@src-nga-pub131-2025, Abs. 4.1 und 4.17]'
+- path: chapters/02-wind-und-wetter-auf-den-balearen/sections/02-winter.md
+  aussage: An Mallorcas steiler Nordwestküste fehlen auf längeren Strecken geschützte
+    Zufluchten. In den Buchten von Pollença und Alcúdia kann bei Sturm aus NO und
+    O schwere See mit Dünung stehen. Im Kanal zwischen Mallorca und Menorca baut Nordwind
+    grobe See auf. Diese Belastungen sind im Seehandbuch ausdrücklich beschrieben.
+  beleg: '[@src-nga-pub131-2025, Abs. 4.1]'
+- path: chapters/02-wind-und-wetter-auf-den-balearen/sections/03-oertliche-besonderheiten.md
+  aussage: An einem Kap können verschiedene Seiten der Küste gleichzeitig unterschiedliche
+    Windrichtungen aufweisen. Für das Cap d’Artrutx an Menorcas Südwestspitze nennt
+    die NGA diesen Gegensatz ausdrücklich. Der Wind im Lee einer Insel ist deshalb
+    nicht ohne Weiteres auf die anschließende freie Strecke übertragbar.
+  beleg: '[@src-nga-pub131-2025, Abs. 4.1]'
+- path: chapters/02-wind-und-wetter-auf-den-balearen/sections/03-oertliche-besonderheiten.md
+  aussage: Für Palma beschreibt das Handbuch im Winter neben nordöstlichen und nordwestlichen
+    Winden auch See bei S- und SW-Wind. Dünung kann eine Wetteränderung anzeigen,
+    bevor der örtliche Wind deutlich auffrischt. Im geschützten Hafenbecken können
+    daher ruhige Verhältnisse herrschen, während draußen bereits Dünung steht.
+  beleg: '[@src-nga-pub131-2025, Abs. 4.17]'
+- path: chapters/02-wind-und-wetter-auf-den-balearen/sections/03-oertliche-besonderheiten.md
+  aussage: Vor Maó ist winterlicher Nordwind häufig mit starker Dünung vor der Einfahrt
+    verbunden. Bei südöstlichen bis südwestlichen Winden beschreibt die Quelle erhebliche
+    Sichtminderung. Die gleiche Einfahrt kann somit je nach Lage durch Seegang oder
+    schlechte Sicht erschwert werden. Die von N- und NO-Wind erzeugte Querströmung
+    wird in Abschnitt 3.1 behandelt.
+  beleg: '[@src-nga-pub131-2025, Abs. 4.35]'
+- path: chapters/02-wind-und-wetter-auf-den-balearen/sections/04-gewitter-und-herbst.md
+  aussage: Auch in der üblichen Sommerreisezeit können Gewitter eine Fahrt oder einen
+    Ankerplatz rasch verändern. Starke Böen, Winddrehungen und heftiger Niederschlag
+    sind getrennt von der großräumig vorhergesagten mittleren Windstärke zu berücksichtigen.
+    Die Seewetterunterlagen der AEMET behandeln Gewitter und starke Niederschläge
+    als für die Schifffahrt relevante Gefahren.
+  beleg: '[@src-aemet-guia-maritima]'
+- path: chapters/02-wind-und-wetter-auf-den-balearen/sections/04-gewitter-und-herbst.md
+  aussage: Der in spanischen Wetterberichten verwendete Begriff DANA ist für sich
+    allein keine Wind- oder Seegangsvorhersage eines bestimmten Hafens. Für die Törnplanung
+    sind räumliche Abdeckung, erwartete Auswirkungen und Gültigkeitszeitraum der Warnung
+    maßgeblich. Eine allgemeine Meldung über die Wetterlage ist von einer örtlichen
+    Warnung für die Balearen zu unterscheiden.
+  beleg: '[@src-aemet-balears-marine]'
+- path: chapters/03-stroemung-und-seegang/sections/01-stroemung.md
+  aussage: Die Strömung im westlichen Mittelmeer lässt sich für eine Yacht nicht allein
+    aus einer großräumigen Umlaufrichtung berechnen. Die NGA beschreibt an der spanischen
+    Festlandküste eine Verzweigung des Stroms zwischen Cabo de Palos und Cabo de San
+    Antonio. Diese Küstenbeschreibung liefert keinen festen Stromvektor für eine beliebige
+    Querung zu den Balearen.
+  beleg: '[@src-nga-pub131-2025, Abs. 3.1]'
+- path: chapters/03-stroemung-und-seegang/sections/01-stroemung.md
+  aussage: 'Ein wichtiger örtlicher Hinweis betrifft Maó: Vor der Einfahrt erzeugen
+    Winde aus N und NO einen nach SW setzenden Strom; bei SW-Wind kann sich die Richtung
+    umkehren. Das Handbuch nennt dafür keinen belastbaren Geschwindigkeitswert. Die
+    Wirkung ist bei der Ansteuerung zusätzlich zur Dünung zu beurteilen.'
+  beleg: '[@src-nga-pub131-2025, Abs. 4.35]'
+- path: chapters/03-stroemung-und-seegang/sections/02-gezeiten-und-wasserstand.md
+  aussage: Die astronomischen Gezeiten sind auf den Balearen klein, aber für eine
+    geringe Tiefenreserve relevant. Für Palma nennt die NGA beispielsweise das höchste
+    astronomische Hochwasser (HAT) mit 0,4 m und das niedrigste astronomische Niedrigwasser
+    (LAT) mit 0,0 m über Kartennull. Das sind Bezugshöhen und Extremwerte der astronomischen
+    Gezeit, keine Vorhersage der heutigen Wassertiefe.
+  beleg: '[@src-nga-pub131-2025, Abs. 4.17]'
+- path: chapters/03-stroemung-und-seegang/sections/02-gezeiten-und-wasserstand.md
+  aussage: Eine besondere Gefahr sind kurzperiodische Wasserstandsschwingungen in
+    Ciutadella auf Menorca, dort Rissaga genannt. Atmosphärische Druckstörungen können
+    eine Bewegung des Wassers anregen, die im Hafen verstärkt wird. Die Untersuchung
+    des Ereignisses vom 15. Juni 2006 schätzt die Schwankungen auf 4 bis 5 m und einen
+    Zusammenhang mit einem ungewöhnlichen Drucksprung an einer Gewitterlinie. Dieser
+    Extremfall ist keine gewöhnliche tägliche Schwankung und keine Obergrenze künftiger
+    Ereignisse.
+  beleg: '[@src-jansa-monserrat-gomis-2007]'
+- path: chapters/03-stroemung-und-seegang/sections/03-seegang.md
+  aussage: Für den Kanal zwischen Mallorca und Menorca beschreibt das Handbuch bei
+    Nordwind grobe See. Die Passage ist deshalb nicht allein nach der Windstärke in
+    einem geschützten Ausgangshafen zu beurteilen. Auf den offenen Reeden von Pollença
+    und Alcúdia können Stürme aus NO und O schwere See mit Dünung aufbauen. Ein bereits
+    abgeflauter Wind garantiert keine beruhigte Einfahrt.
+  beleg: '[@src-nga-pub131-2025, Abs. 4.1]'
+- path: chapters/03-stroemung-und-seegang/sections/03-seegang.md
+  aussage: Bei Los Trocados an der schmalen Verbindung zwischen Formentera und s’Espalmador
+    weist die NGA auf über die niedrige Landzunge brechende See hin. Die Nähe von
+    Land oder flachem Sand bedeutet dort keinen sicheren Schutz. Solche örtlichen
+    Beispiele sind Gefahrenhinweise, keine Empfehlungen für eine Passage bei Schlechtwetter.
+  beleg: '[@src-nga-pub131-2025, Abs. 4.2]'
+- path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md
+  aussage: Spanien gehört zur IALA-Region A. Laterale Zeichen bezeichnen darin bezogen
+    auf die maßgebliche Betonnungsrichtung die Backbordseite rot und die Steuerbordseite
+    grün. Häufig verläuft diese Richtung von See in einen Hafen; maßgeblich bleibt
+    die Festlegung in den nautischen Unterlagen. Kardinalzeichen geben dagegen die
+    sichere Seite eines Zeichens nach der Himmelsrichtung an. Vor der Illa Mitjana
+    bei Dragonera führt Pub. 113 beispielsweise ein West-Kardinalzeichen.
+  beleg: '[@src-iala-r1001-2023, Abs. 2.1–2.2; @src-nga-lol113-2025-11, Nr. 5030]'
+- path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md
+  aussage: Für Badebereiche unterscheidet das spanische Küstenreglement zwei Fälle.
+    In ordnungsgemäß betonnten Badezonen ist Sport- und Freizeitschifffahrt verboten;
+    Start und Landung erfolgen durch die dafür bezeichneten Kanäle. Wo die Badezone
+    nicht betonnt ist, umfasst sie grundsätzlich 200 m vor Stränden und 50 m vor der
+    übrigen Küste. In diesen Streifen gilt nach der nationalen Vorschrift höchstens
+    3 kn sowie besondere Vorsicht gegenüber Badenden. Das ist kein gleichlautendes
+    allgemeines Befahrensverbot für beide Fälle.
+  beleg: '[@src-boe-costas-2014, Art. 73]'
+- path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-wichtige-leuchtfeuer.md
+  aussage: Die Auswahl wurde mit NGA Pub. 113, Ausgabe November 2025, Informationsstand
+    15. November 2025, abgeglichen. Die Nummern ermöglichen das Auffinden im vollständigen
+    Verzeichnis. Positionen sind gerundet und keine Ansteuerungswegpunkte. Feuerhöhen
+    sind die metrischen Höhen der Quelle, nicht die Bauwerkshöhen.
+  beleg: '[@src-nga-lol113-2025-11, Nr. 4748–5236]'
+- path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-wichtige-leuchtfeuer.md
+  aussage: Die angegebenen Tragweiten gelten nach den Erläuterungen des Verzeichnisses
+    für klare Sicht. Tatsächliche Sichtbarkeit hängt auch von Wetter, Augenhöhe und
+    Abschattung ab. Bei diesen zehn Einträgen wurde keine Ausfallnotiz gefunden. Das
+    ist kein Nachweis ihres Betriebs am Reisetag; laufende Berichtigungen bleiben
+    erforderlich.
+  beleg: '[@src-nga-lol113-2025-11, Explanatory Notes und genannte Einträge]'
+- path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/03-seekarten-und-bekanntmachungen.md
+  aussage: Das Instituto Hidrográfico de la Marina (IHM) gibt spanische nautische
+    Unterlagen und die *Avisos a los Navegantes* heraus. Für die Reise werden eine
+    Übersicht der Passage und ausreichend große Maßstäbe für Zufahrten und Ausweichplätze
+    benötigt. Die NGA beschreibt ihre Seehandbücher als Ergänzung zu geeigneten Karten,
+    nicht als deren Ersatz.
+  beleg: '[@src-nga-pub131-2025, Preface]'
+- path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-wetterberichte.md
+  aussage: Die AEMET bietet unter ihrer amtlichen Seewetterseite getrennte Produkte
+    für Küste und hohe See an. Für die Inselküsten ist „Costa de Illes Balears“ auswählbar,
+    für eine längere Überfahrt zusätzlich das passende Mittelmeergebiet unter „Alta
+    Mar“. Die am 7. Dezember 2026 gelesenen Seiten zeigen Textvorhersagen, Warnungen
+    und Karten zu Wind und Seegang. Ausgabezeit und Gültigkeit sind am jeweiligen
+    Produkt zu lesen.
+  beleg: '[@src-aemet-balears-marine]'
+- path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-wetterberichte.md
+  aussage: Die weiterhin von AEMET verlinkte *Guía de meteorología marítima* stammt
+    vom Juni 2016. Eine weitere AEMET-Broschüre nennt Küstengebiete bis 20 sm und
+    Funkpläne, ihr Veröffentlichungsdatum ist jedoch nicht ermittelt. Beide Dokumente
+    erklären Informationswege, bestätigen aber keine heutigen Sendezeiten oder den
+    Betriebszustand einer NAVTEX-Station.
+  beleg: '[@src-aemet-guia-maritima; @src-aemet-zonas-costeras]'
+- path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/05-funk-und-seenotrettung.md
+  aussage: Salvamento Marítimo ist die spanische staatliche Seenotrettung. Die Hafenbehörde
+    der Balearen nennt in ihrer Sicherheitsbroschüre für die Pityusen vom August 2022
+    die Notrufnummern 900 202 202 und 112 sowie UKW- und DSC-Verbindungen. Diese veröffentlichte
+    amtliche Quelle belegt die Angaben ihres Stands; sie ist kein vollständiges aktuelles
+    Verzeichnis aller Rettungszentren und Arbeitskanäle.
+  beleg: '[@src-apb-navegacion-2022, Contactos de emergencia]'
+- path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/05-funk-und-seenotrettung.md
+  aussage: Für den Not- und Anrufsprechfunk dient UKW-Kanal 16. DSC-Kanal 70 ist der
+    digitale Alarmkanal und kein Sprechfunkkanal. Ein nachfolgender Arbeitskanal wird
+    nach Anweisung benutzt. Weitere in einem örtlichen Plan genannte Kanäle sind daher
+    nicht als beliebige Alternativen für den ersten Notruf zu lesen.
+  beleg: '[@src-apb-navegacion-2022]'
+- path: chapters/05-formalitaeten-in-spanien/sections/01-einreise-und-papiere.md
+  aussage: Die Einreise der Crew und die Abfertigung des Schiffs sind verschiedene
+    Verfahren. Für Personenkontrollen ist insbesondere die Ankunftsroute maßgeblich;
+    die Flagge allein entscheidet weder über Schengen-Kontrollen noch über den Zollstatus
+    einer Yacht. Staatsangehörigkeit, Aufenthaltsrecht und Reisedokumente sind für
+    jede Person gesondert zu prüfen. Die deutschen Länderhinweise beschreiben die
+    Einreise deutscher Staatsangehöriger, nicht die Zulassung eines Boots.
+  beleg: '[@src-aa-spanien-2026]'
+- path: chapters/05-formalitaeten-in-spanien/sections/01-einreise-und-papiere.md
+  aussage: Die amtlich vorliegende Grundfassung des Schengener Grenzkodex enthält
+    besondere Regeln für Sportboote zwischen Häfen im Schengen-Gebiet und bei Ankunft
+    aus einem Drittland. Auch dort sind risikobezogene Kontrollen möglich. Eine Ausnahme
+    für die genehmigte Ankunft in einem anderen Hafen ist keine freie Wahl eines beliebigen
+    Landungsplatzes. Vor einer Ankunft über eine Außengrenze müssen zugelassener Grenzhafen
+    und Meldeverfahren bestätigt sein; eine aktuelle amtliche Liste für den konkreten
+    balearischen Anlauf liegt diesem Abgleich nicht zugrunde.
+  beleg: '[@src-eu-schengen-2016-boe, Anhang VI Nr. 3.2.4–3.2.6]'
+- path: chapters/05-formalitaeten-in-spanien/sections/01-einreise-und-papiere.md
+  aussage: 'Für Befähigungsnachweise unterscheidet Spanien nach dem RD 875/2014: Bei
+    ausländischer Flagge hängen die Anforderungen auch davon ab, ob Staatsangehörigkeit
+    des Skippers und Flagge übereinstimmen beziehungsweise wo der Skipper wohnt. Für
+    spanische Flagge gilt ein eigenes Anerkennungsverfahren für ausländische Titel.
+    Ein ICC oder ein beliebiger Heimatschein ist daher nicht pauschal für jede Charterkonstellation
+    ausreichend.'
+  beleg: '[@src-boe-rd875-2014, zusätzliche Bestimmungen 4 und 5, Anhang IX]'
+- path: chapters/05-formalitaeten-in-spanien/sections/02-versicherung.md
+  aussage: Das spanische RD 607/1999 erfasst Sport- und Freizeitboote mit Motor, einschließlich
+    Wassermotorrädern, sowie motorlose Boote mit mehr als 6 m Länge. Für ausländische
+    Boote verlangt es entsprechenden Haftpflichtschutz beim Befahren spanischer Hoheits-
+    und innerer Meeresgewässer in Verbindung mit der Ein- oder Ausfahrt eines spanischen
+    Hafens. Es genügt nicht, allein aus der ausländischen Flagge auf eine Befreiung
+    zu schließen.
+  beleg: '[@src-boe-rd607-1999, Art. 2–4]'
+- path: chapters/05-formalitaeten-in-spanien/sections/02-versicherung.md
+  aussage: Die Eurobeträge sind Umrechnungen, keine anderslautenden neuen gesetzlichen
+    Grenzen. Für die Versicherungssumme sind die gesetzlich erfassten Risiken und
+    Ausschlüsse gemeinsam zu lesen; Haftpflichtschutz ist nicht mit Kasko oder vollständiger
+    Deckung aller Personen an Bord gleichzusetzen.
+  beleg: '[@src-boe-rd607-1999, Art. 6–8; @src-eu-euro-2866-1998]'
+- path: chapters/05-formalitaeten-in-spanien/sections/02-versicherung.md
+  aussage: Der Nachweis über den laufenden Versicherungszeitraum muss nach Artikel
+    12 an Bord sein und unter anderem Versicherer, Boot, Beginn und Ende des Schutzes
+    sowie die Pflichtdeckung erkennen lassen. Die Police ist außerdem auf Fahrtgebiet,
+    geplante Nutzung und besondere Tätigkeiten zu prüfen. Regatten benötigen nach
+    der Vorschrift besonderen Schutz.
+  beleg: '[@src-boe-rd607-1999, Art. 3 und 12]'
+- path: chapters/05-formalitaeten-in-spanien/sections/03-steuern-und-abgaben.md
+  aussage: Die spanische Zulassungssteuer IEDMT ist nicht mit Umsatzsteuer, Zoll oder
+    einer Liegegebühr gleichzusetzen. Das Gesetz 38/1992 erfasst unter anderem die
+    erstmalige endgültige Registrierung von Freizeitbooten über 8 m sowie bestimmte
+    Nutzungen in Spanien ohne erforderliche spanische Registrierung. Bei der Nutzung
+    durch Personen mit Wohnsitz oder Unternehmen mit Niederlassung in Spanien sind
+    die besonderen Tatbestände und Ausnahmen zu prüfen. Eine Gastflagge beantwortet
+    diese Fragen nicht.
+  beleg: '[@src-boe-ley38-1992, Art. 65–66]'
+- path: chapters/05-formalitaeten-in-spanien/sections/03-steuern-und-abgaben.md
+  aussage: Für gewöhnliche Freizeitboote nennt die staatliche Tarifgruppe 5 einen
+    Satz von 12 %. Die balearische Erhöhung auf 16 % betrifft dagegen Tarifgruppe
+    4, darunter Wassermotorräder; sie darf nicht auf alle Yachten übertragen werden.
+    Ob und auf welcher Bemessungsgrundlage tatsächlich Steuer entsteht, hängt vom
+    jeweiligen Tatbestand und möglichen Befreiungen ab.
+  beleg: '[@src-boe-ley38-1992, Art. 69–70; @src-boe-balear-tax-2014, Art. 74]'
+- path: chapters/05-formalitaeten-in-spanien/sections/03-steuern-und-abgaben.md
+  aussage: Die oft genannte Grenze von mehr als 183 Tagen im Kalenderjahr ist nur
+    eines der gesetzlichen Kriterien für die persönliche steuerliche Ansässigkeit.
+    Auch der Schwerpunkt wirtschaftlicher Interessen kann maßgeblich sein. Wiederholte
+    Besuche desselben Hafens begründen für sich allein keine im Gesetz genannte automatische
+    Wohnsitzfiktion.
+  beleg: '[@src-boe-ley35-2006, Art. 9]'
+- path: chapters/05-formalitaeten-in-spanien/sections/03-steuern-und-abgaben.md
+  aussage: Bei einer Nicht-Unionsyacht ist die vorübergehende Verwendung getrennt
+    zu prüfen. Die amtlich gelesene Grundfassung der EU-Zollvorschrift unterscheidet
+    Registrierung, Ansässigkeit des Halters und des Nutzers sowie Ausnahmen. Daraus
+    wird hier keine pauschale aktuelle Verwendungsfrist oder Befreiung für jedes Gastboot
+    abgeleitet; der konkrete Zollfall benötigt einen aktuellen Nachweis.
+  beleg: '[@src-eu-ucc-da-2015-boe, Art. 212–217]'
+- path: chapters/05-formalitaeten-in-spanien/sections/03-steuern-und-abgaben.md
+  aussage: Hafenentgelte und gesetzliche Abgaben sind im Angebot gesondert zu prüfen.
+    Die spanische Hafengesetzgebung kennt unter anderem T-0 für Navigationshilfen
+    und T-5 für Sport- und Freizeitboote. Ob diese Positionen in einem Marinaangebot
+    bereits enthalten sind, ergibt sich nicht pauschal aus dem Gesetz.
+  beleg: '[@src-boe-puertos-2011]'
+- path: chapters/05-formalitaeten-in-spanien/sections/04-ankern-und-bojenfelder.md
+  aussage: Eine geeignete Wassertiefe und Windabdeckung begründen keine Ankererlaubnis.
+    Auf Posidonia-Beständen ist das Ankern grundsätzlich verboten; auch die Kette
+    darf benachbarte Bestände nicht beeinträchtigen. Für regulierte Felder gelten
+    zusätzlich die jeweiligen Gebietsregeln. In Cabrera ist der eigene Anker im gesamten
+    Park verboten; Navigationsgenehmigung und Bojenreservierung sind unterschiedliche
+    Verfahren. Die Einzelheiten stehen in Kapitel 6.
+  beleg: '[@src-caib-posidonia-2018, Art. 7–8; @src-caib-boyas-normas; @src-caib-cabrera-parque]'
+- path: chapters/05-formalitaeten-in-spanien/sections/04-ankern-und-bojenfelder.md
+  aussage: Abwasserregeln sind ebenfalls zu beachten. Das RD 339/2021 gilt unter anderem
+    für spanisch registrierte Boote, gewerblich eingesetzte Freizeitboote unabhängig
+    von der Flagge und bestimmte privat genutzte Boote spanischer Residenten. Für
+    diese Fälle unterscheidet Artikel 23 zwischen unbehandeltem, zerkleinertem und
+    desinfiziertem sowie durch eine geeignete Anlage behandeltem Abwasser. Eine pauschale
+    Aussage „innerhalb von 12 sm verboten, außerhalb stets erlaubt“ bildet die Vorschrift
+    nicht ab.
+  beleg: '[@src-boe-rd339-2021, Art. 2 und 23]'
+- path: chapters/05-formalitaeten-in-spanien/sections/04-ankern-und-bojenfelder.md
+  aussage: Die dortige Ausnahme für unbehandeltes Abwasser setzt mehr als 12 sm Abstand
+    von der rechtlich bestimmten Basislinie voraus, diejenige für zerkleinertes und
+    desinfiziertes Abwasser mehr als 3 sm und ein vorschriftsmäßiges System. Gespeichertes
+    Abwasser darf nicht schlagartig abgelassen werden; die Vorschrift nennt eine maßvolle
+    Abgabe unterwegs bei mindestens 4 kn. Weitere Bedingungen und strengere Schutzgebiets-
+    oder Hafenregeln bleiben zu beachten. Ein bloßer Abstand von der Küste ersetzt
+    diese Prüfung nicht.
+  beleg: '[@src-boe-rd339-2021, Art. 23]'
+- path: chapters/05-formalitaeten-in-spanien/sections/05-charter.md
+  aussage: Die Vermietung einer Yacht ist eine gewerbliche Nutzung mit eigenen Voraussetzungen.
+    Das balearische Dekret 21/2017 unterscheidet Charter mit und ohne Besatzung. Es
+    enthält Anforderungen an die zulässigen Schiffe und verlangt vor Beginn der Tätigkeit
+    für jedes Boot eine *declaración responsable*, eine verantwortliche Erklärung
+    über die Erfüllung der Voraussetzungen. Das ist weder eine private Liegeplatzmeldung
+    noch eine bloße Umschreibung des Eigentums.
+  beleg: '[@src-caib-charter-2017, Art. 3–5]'
+- path: chapters/05-formalitaeten-in-spanien/sections/05-charter.md
+  aussage: Die gelesene Originalveröffentlichung sieht einen zweijährigen Erneuerungsrhythmus
+    vor. Eine Berechtigung aus einer anderen spanischen autonomen Gemeinschaft erlaubt
+    danach nicht automatisch den Charterbetrieb auf den Balearen; eine von dort ausgehende
+    Fahrt mit Anlauf ist davon zu unterscheiden. Die aktuelle Verfahrensseite und
+    eine etwaige spätere Änderung dieser Abläufe konnten im vorliegenden Abgleich
+    nicht vollständig bestätigt werden.
+  beleg: '[@src-caib-charter-2017, Art. 6]'
+- path: chapters/05-formalitaeten-in-spanien/sections/05-charter.md
+  aussage: Bei Charter ohne Besatzung muss der Vermieter die ausreichende Befähigung
+    des Charterers prüfen. Bei spanischer Flagge sind die spanischen Regeln zur Anerkennung
+    ausländischer Titel maßgeblich. Eine Steuerbefreiung für ausschließlich gewerbliche
+    Vermietung ersetzt weder dieses Verfahren noch die übrigen Betriebsanforderungen.
+    Umgekehrt folgt aus einer gewerblichen Anmeldung nicht automatisch die Befreiung
+    von der Zulassungssteuer.
+  beleg: '[@src-caib-charter-2017, Art. 4; @src-boe-rd875-2014; @src-boe-ley38-1992,
+    Art. 66]'
+- path: chapters/06-sperr-und-schutzgebiete/sections/01-seegraswiesen.md
+  aussage: Das balearische Dekret 25/2018 verbietet grundsätzlich das Ankern auf *Posidonia
+    oceanica*. Liegen Bestände in der Nähe, dürfen auch Kette und andere Teile des
+    Ankergeschirrs sie nicht beeinträchtigen. Ein Anker auf einer kleinen Sandstelle
+    genügt daher nicht, wenn die Kette beim Schwojen durch Seegras gezogen wird.
+  beleg: '[@src-caib-posidonia-2018, Art. 7]'
+- path: chapters/06-sperr-und-schutzgebiete/sections/01-seegraswiesen.md
+  aussage: Die Vorschrift erlaubt entsprechend genehmigte Systeme mit geringer Bodenwirkung.
+    Sie sieht außerdem projektseitig bestimmte Sandbereiche innerhalb regulierter
+    Felder vor. Daraus folgt weder ein freies Recht zum Auslegen einer eigenen Boje
+    noch die allgemeine Erlaubnis, zwischen vorhandenen Bojen zu ankern. Strengere
+    Regeln des jeweiligen Gebiets bleiben maßgeblich.
+  beleg: '[@src-caib-posidonia-2018, Art. 7–8; @src-caib-boyas-normas]'
+- path: chapters/06-sperr-und-schutzgebiete/sections/02-bojenfelder.md
+  aussage: '- Mallorca: Dragonera–Sant Elm und Cap Enderrocat–Cap Blanc–Cala Blava;
+
+    - Eivissa und Formentera, Naturpark Ses Salines: Es Caló de s’Oli, Badia de s’Alga/s’Espalmador
+    und Platja de ses Salines;
+
+    - Menorca: Badia de Fornells und S’Albufera des Grau mit Illa d’en Colom–Cala
+    Tamarells.'
+  beleg: '[@src-caib-boyas-normas]'
+- path: chapters/06-sperr-und-schutzgebiete/sections/02-bojenfelder.md
+  aussage: Die CAIB-Fachseite führt zur Buchung im PortsIB-System. Saison, Tarife,
+    zulässige Bootslängen und Belegungszeiten müssen beim jeweiligen Feld geprüft
+    werden. Der Abbau saisonaler Bojen ist kein Nachweis dafür, dass ein gebietsbezogenes
+    Ankerverbot aufgehoben wäre. Eine entfernte oder nicht verfügbare Boje schafft
+    auch keinen zusätzlichen erlaubten Platz.
+  beleg: '[@src-caib-boyas-normas; @src-caib-posidonia-2018, Art. 7]'
+- path: chapters/06-sperr-und-schutzgebiete/sections/03-nationalpark-cabrera.md
+  aussage: Im Nationalpark des Archipels von Cabrera ist das Ausbringen eines eigenen
+    Ankers im gesamten Park verboten. Für Navigation, Festmachen und Tauchen sind
+    die jeweils vorgesehenen Genehmigungen erforderlich. Die Navigationsgenehmigung
+    gilt nach der am 7. Dezember 2026 gelesenen Verfahrensseite zwölf Monate; sie
+    reserviert keine Übernachtungsboje.
+  beleg: '[@src-caib-cabrera-parque; @src-caib-cabrera-permisos]'
+- path: chapters/06-sperr-und-schutzgebiete/sections/03-nationalpark-cabrera.md
+  aussage: Bei Buchung einer größeren Boje gilt deren Tarif. Für Boote über 35 m ist
+    eine besonders begründete Ausnahme erforderlich. Die Verfahrensseite nennt für
+    das reservierbare Angebot höchstens 50 Boote am Tag, im Juli und August höchstens
+    zwei Nächte, sonst sieben. Der Buchungszeitraum beginnt um 18 Uhr am ersten und
+    endet um 17 Uhr am letzten reservierten Tag. Das sind veröffentlichte Angaben
+    des Abrufstands, keine Zusage freier Plätze oder unveränderter künftiger Gebühren.
+  beleg: '[@src-caib-cabrera-permisos]'
+- path: chapters/06-sperr-und-schutzgebiete/sections/03-nationalpark-cabrera.md
+  aussage: Für Boote bis 15 m mit Navigationserlaubnis gibt es daneben Tagesbojen
+    bei Es Burrí, Sa Coveta Roja und im Port. Die Parkseite beschreibt deren kostenlose
+    Nutzung ohne Vorreservierung von einer Stunde nach Sonnenaufgang bis einer Stunde
+    vor Sonnenuntergang. Tages- und Übernachtungsangebot dürfen nicht gleichgesetzt
+    werden; aus einer freien Tagesboje folgt keine Berechtigung zur Übernachtung.
+  beleg: '[@src-caib-cabrera-parque, Tagesbojen und FAQ]'
+- path: chapters/06-sperr-und-schutzgebiete/sections/04-meeresschutzgebiete.md
+  aussage: Staatliche Reservate sind von dieser Zählung zu unterscheiden.
+  beleg: '[@src-caib-reservas-panorama]'
+- path: chapters/06-sperr-und-schutzgebiete/sections/04-meeresschutzgebiete.md
+  aussage: Ponent de Mallorca wurde 2025 unter Einbeziehung von El Toro, Malgrats
+    und El Sec neu geregelt. Frühere Teilgebiete dürfen deshalb nicht zusätzlich als
+    selbständige aktuelle Reservate gezählt werden. Das Dekret enthält unterschiedliche
+    Schutz- und Nutzungszonen; eine örtliche Transitregel darf nicht auf alle Reservate
+    übertragen werden.
+  beleg: '[@src-caib-ponent-2025]'
+- path: chapters/06-sperr-und-schutzgebiete/sections/04-meeresschutzgebiete.md
+  aussage: Ein Meeresschutzgebiet ist weder automatisch vollständig für die Schifffahrt
+    geschlossen noch überall frei nutzbar. Es können Fischereibeschränkungen, besonders
+    geschützte Teilflächen, Ankerregeln und Tauchgenehmigungen nebeneinander bestehen.
+    Die amtliche Genehmigungsseite nennt ausdrücklich Gerätetauchen mit autonomem
+    Atemgerät; diese Anforderung darf nicht ohne weiteren Beleg mit einem pauschalen
+    Genehmigungserfordernis für jedes Schnorcheln gleichgesetzt werden.
+  beleg: '[@src-caib-reservas-autorizaciones]'
+- path: chapters/06-sperr-und-schutzgebiete/sections/05-militaerische-uebungsgebiete-und-kabel.md
+  aussage: Die NGA weist für die Umgebung der Balearen auf zahlreiche Seekabel und
+    U-Boot-Übungen hin. Kabeltrassen sind in den nautischen Karten verzeichnet; das
+    Handbuch nennt an dieser Stelle keine vollständige Liste aktueller Übungszeiten
+    und Sperrgebietsgrenzen.
+  beleg: '[@src-nga-pub131-2025, Abs. 4.1, Caution]'

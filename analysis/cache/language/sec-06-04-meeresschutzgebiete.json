@@ -1,14 +1,8 @@
 {
  "version": 2,
- "fingerprint": "148028018a40226497d7e0f09cc28d14916edcaeda77345780f393bb7ce3de80",
+ "fingerprint": "4a46e2ba210ecbd451cceb9424200fe612e027d221ee5e7063494c775a5a128c",
  "model": null,
  "items": [
-  {
-   "kind": "long_sentence",
-   "text": "Satz mit 47 Wörtern",
-   "quote": "Dezember 2026 gelesene balearische Übersicht nennt zwölf autonome Meeresschutzgebiete: Mallorca: Badia de Palma, Migjorn,",
-   "where": "6.4"
-  },
   {
    "kind": "repetition",
    "text": "„Reservate“ 3× innerhalb von 80 Wörtern",

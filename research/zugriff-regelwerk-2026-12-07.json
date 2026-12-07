@@ -1,0 +1,40 @@
+[
+  {
+    "id": "sar",
+    "url": "https://www.salvamentomaritimo.es/",
+    "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+    "id": "charter",
+    "url": "https://www.caib.es/eboibfront/eli/es-ib/d/2017/05/05/21/dof/spa/html",
+    "status": 200,
+    "bytes": 83256
+  },
+  {
+    "id": "aeat",
+    "url": "https://sede.agenciatributaria.gob.es/Sede/aduanas.html",
+    "status": 200,
+    "bytes": 9731
+  },
+  {
+    "id": "border",
+    "url": "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/extranjeria/regimen-general/puestos-fronterizos/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "aeat-info",
+    "url": "https://sede.agenciatributaria.gob.es/Sede/aduanas/informacion-asistencia.html",
+    "status": 200,
+    "bytes": 8493
+  },
+  {
+    "id": "charter-actual",
+    "url": "https://www.caib.es/sites/activitatsnautiques/es/lloguer_demarcacions/",
+    "error": "HTTP Error 500: Internal Server Error"
+  },
+  {
+    "id": "charter-tramite",
+    "url": "https://www.caib.es/seucaib/es/200/personas/tramites/tramite/1027136",
+    "error": "HTTP Error 404: Not Found"
+  }
+]

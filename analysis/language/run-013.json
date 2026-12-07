@@ -1,0 +1,99 @@
+{
+ "kind": "language",
+ "scope": "book",
+ "run": "run-013",
+ "created_at": "2026-12-07T15:43:14+00:00",
+ "result_digest": "99d5560521bde7a2679036c394cf7765dfd736a09c49c42f903e6d95d31ba6f1",
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Dünung“ 3× innerhalb von 80 Wörtern",
+   "quote": "Dünung kann eine Wetteränderung anzeigen, bevor der örtliche Wind deutlich auffrischt.",
+   "where": "2.3"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Einfahrt“ 3× innerhalb von 80 Wörtern",
+   "quote": "Vor Maó ist winterlicher Nordwind häufig mit starker Dünung vor der Einfahrt verbunden.",
+   "where": "2.3"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Fahrt“ 3× innerhalb von 80 Wörtern",
+   "quote": "Auch in der üblichen Sommerreisezeit können Gewitter eine Fahrt oder einen Ankerplatz rasch verändern.",
+   "where": "2.4"
+  },
+  {
+   "kind": "same_start",
+   "text": "3 Sätze hintereinander beginnen mit „Ein“",
+   "quote": "Ein beobachteter Versatz muss unterwegs mit der Entwicklung von Wind und Seegang verglichen werden.",
+   "where": "3.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Strom“ 3× innerhalb von 80 Wörtern",
+   "quote": "An der spanischen Festlandküste verzweigt sich der Strom zwischen Cabo de Palos und Cabo",
+   "where": "3.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 108 Wörtern",
+   "quote": "| Feuer / NGA-Nr. | Position N / E | Kennung; Periode | Feuerhöhe",
+   "where": "4.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Ankunft“ 3× innerhalb von 80 Wörtern",
+   "quote": "Für Sportboote zwischen Häfen im Schengen-Gebiet und bei Ankunft aus einem Drittland gelten besondere",
+   "where": "5.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Flagge“ 3× innerhalb von 80 Wörtern",
+   "quote": "Für Personenkontrollen ist insbesondere die Ankunftsroute maßgeblich; die Flagge allein entscheidet weder über Schengen-Kontrollen",
+   "where": "5.1"
+  },
+  {
+   "kind": "same_start",
+   "text": "3 Sätze hintereinander beginnen mit „Peseten“",
+   "quote": "Peseten | 120.202,42 € | | Personenschäden je Ereignis insgesamt | 40 Mio.",
+   "where": "5.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Peseten“ 4× innerhalb von 80 Wörtern",
+   "quote": "Die gesetzlich in Peseten formulierten Grenzen entsprechen zum amtlichen festen Euro-Umrechnungskurs:",
+   "where": "5.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Abwasser“ 4× innerhalb von 80 Wörtern",
+   "quote": "Abwasser",
+   "where": "5.4"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 45 Wörtern",
+   "quote": "Dezember 2026): Mallorca: Dragonera–Sant Elm und Cap Enderrocat–Cap Blanc–Cala Blava; Eivissa und Formentera, Naturpark",
+   "where": "6.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Bojen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Für die auf der Fachseite erläuterten Bojenpflichtbereiche bestimmen die jeweiligen Schutzgebietspläne, dass an den",
+   "where": "6.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Boote“ 3× innerhalb von 80 Wörtern",
+   "quote": "Für Boote über 35 m ist eine besonders begründete Ausnahme erforderlich.",
+   "where": "6.3"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Reservate“ 3× innerhalb von 80 Wörtern",
+   "quote": "Staatliche Reservate sind von dieser Zählung zu unterscheiden.",
+   "where": "6.4"
+  }
+ ]
+}
