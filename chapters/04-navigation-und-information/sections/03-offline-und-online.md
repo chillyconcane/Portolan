@@ -22,7 +22,7 @@ Offen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Rechercheergebnisse für die spätere Ausarbeitung stehen in research/navigation-wetterdienste-2026-12-06.md. Schreiben ist für diesen Abschnitt noch nicht freigegeben.
+Recherche und Gliederungsvorschlag vom 07.12.2026: research/kapitel-3-5-quellenabgleich-2026-12-07.md. Keine Schreibfreigabe; kein Manuskript erstellt.
 
 ## Manuskript
 

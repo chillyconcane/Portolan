@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Arbeitsfassung aus den Grundlagenbänden der Adria.
+Gefahren und kurzfristige Warnnachrichten auf Route und Ankerplatz beziehen; Schutz- und Verkehrstrennungsgebiete noch auszuarbeiten.
 
 ## Ziel des Kapitels
 
-Grundlagen nachvollziehbar darstellen und den Quellenstand kennzeichnen.
+Gefahrenlagen und örtliche Einschränkungen anhand aktueller Veröffentlichungen beurteilen.
 
 ## Abschnitte
 

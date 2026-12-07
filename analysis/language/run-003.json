@@ -1,0 +1,15 @@
+{
+ "kind": "language",
+ "scope": "5",
+ "run": "run-003",
+ "created_at": "2026-12-07T09:15:57+00:00",
+ "result_digest": "3d15e31c62121ec8bb85573d84c8ddd985c4225f633d8fb557b7abcbf169a682",
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Einreise“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Einreise der Menschen an Bord und die Anforderungen an das Fahrzeug betreffen unterschiedliche",
+   "where": "5.1"
+  }
+ ]
+}

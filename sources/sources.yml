@@ -766,3 +766,157 @@ references:
   note: Einschlägige Einleitung zu Eastern und Western Adriatic Current für den Faktenabgleich von Kapitel 2 gelesen; kein Beleg für sämtliche lokalen Stromangaben und keine vollständige methodische Begutachtung.
   gw:
     kind: web
+
+- id: src-iim-catalogue
+  type: webpage
+  title: 'Istituto Idrografico della Marina: Karten und nautische Veröffentlichungen'
+  URL: https://www.istitutoidrografico.it/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Am 07.12.2026 direkt gelesen; Prüfumfang und Grenzen im Quellenabgleich Kapitel
+    3–5 dokumentiert.
+  gw:
+    kind: web
+
+- id: src-hhi-ntm
+  type: webpage
+  title: Notices to Mariners
+  URL: https://www.hhi.hr/en/e-services/notice-to-mariners
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Am 07.12.2026 direkt gelesen; Prüfumfang und Grenzen im Quellenabgleich Kapitel
+    3–5 dokumentiert.
+  gw:
+    kind: web
+
+- id: src-hhi-rnw
+  type: webpage
+  title: Radio Navigational Warnings
+  URL: https://www.hhi.hr/en/e-services/radio-navigational-warnings
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Am 07.12.2026 direkt gelesen; Prüfumfang und Grenzen im Quellenabgleich Kapitel
+    3–5 dokumentiert.
+  gw:
+    kind: web
+
+- id: src-koper-vts-manual
+  type: webpage
+  title: Koper VTS User’s Manual
+  URL: https://www.gov.si/assets/organi-v-sestavi/URSP/Dokumenti/VTS/Koper-VTS-Users-Manual.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Am 07.12.2026 direkt gelesen; Prüfumfang und Grenzen im Quellenabgleich Kapitel
+    3–5 dokumentiert.
+  gw:
+    kind: web
+
+- id: src-si-entry
+  type: webpage
+  title: Entry and residence
+  URL: https://www.gov.si/en/topics/entry-and-residence/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Am 07.12.2026 direkt gelesen; Prüfumfang und Grenzen im Quellenabgleich Kapitel
+    3–5 dokumentiert.
+  gw:
+    kind: web
+
+- id: src-si-maritime
+  type: webpage
+  title: Slovenian Maritime Administration
+  URL: https://www.gov.si/en/state-administration/bodies-within-ministries/slovenian-maritime-administration/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Am 07.12.2026 direkt gelesen; Prüfumfang und Grenzen im Quellenabgleich Kapitel
+    3–5 dokumentiert.
+  gw:
+    kind: web
+
+- id: src-hr-nautics-guidance
+  type: webpage
+  title: 'Nautics: Informationen und anerkannte Befähigungsnachweise'
+  URL: https://mmpi.gov.hr/sea/nautics/nautics/8462
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Am 07.12.2026 direkt gelesen; Prüfumfang und Grenzen im Quellenabgleich Kapitel
+    3–5 dokumentiert.
+  gw:
+    kind: web
+
+- id: src-me-yachts
+  type: webpage
+  title: Department for Yacht Technical Inspections and Yacht Registry
+  URL: https://www.gov.me/en/article/division-for-technical-survey-and-registration-of-yachts
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Am 07.12.2026 direkt gelesen; Prüfumfang und Grenzen im Quellenabgleich Kapitel
+    3–5 dokumentiert.
+  gw:
+    kind: web
+
+- id: src-me-reporting
+  type: webpage
+  title: Vessel Reporting and Technical Maintenance Sector
+  URL: https://www.gov.me/en/article/vessel-pre-arrival-information-and-technical-maintence-sector
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Am 07.12.2026 direkt gelesen; Prüfumfang und Grenzen im Quellenabgleich Kapitel
+    3–5 dokumentiert.
+  gw:
+    kind: web
+
+- id: src-noonsite-italy
+  type: webpage
+  title: 'Italy: Informationen für Segler'
+  URL: https://www.noonsite.com/place/italy/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Am 07.12.2026 direkt gelesen; Prüfumfang und Grenzen im Quellenabgleich Kapitel
+    3–5 dokumentiert.
+  gw:
+    kind: web
+
+- id: src-aa-bih
+  type: webpage
+  title: 'Bosnien und Herzegowina: Reise- und Sicherheitshinweise'
+  URL: https://www.auswaertiges-amt.de/de/reiseundsicherheit/bosnienundherzegowinasicherheit-207694
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Am 07.12.2026 direkt gelesen; Prüfumfang und Grenzen im Quellenabgleich Kapitel
+    3–5 dokumentiert.
+  gw:
+    kind: web

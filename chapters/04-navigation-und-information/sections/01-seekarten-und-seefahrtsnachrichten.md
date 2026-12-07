@@ -13,26 +13,32 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Die Grundlagen aus den beiden Ausgangsbänden zusammenführen und Quellen kenntlich machen.
+Für Route und Ansteuerung geeignete Karten und Veröffentlichungen auswählen und deren Berichtigungsstand kontrollieren.
 
 ## Kurzbeschreibung
 
-Arbeitsfassung; Quellenabgleich und Vollständigkeitsprüfung laufen.
+Amtliche Karten, Berichtigungen, kurzfristige Warnungen und ergänzende Gemeinschaftskarten richtig einordnen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe research/zusammenfuehrung.md.
+Abgleich vom 07.12.2026: research/kapitel-3-5-quellenabgleich-2026-12-07.md. Quellenstände und offene Nachweise dort dokumentiert.
 
 ## Manuskript
 
-Für die Törnplanung werden aktuelle amtliche Seekarten und die zugehörigen Berichtigungen benötigt. Die italienische Marine veröffentlicht die „Avvisi ai Naviganti“ als Sammlung von Nachrichten für Seefahrer. [@src-web-iim-avvisi]
+### Karten und Berichtigungsstand
 
-Die bereitgestellte NGA-Ausgabe 132 weist für den beschriebenen Bereich von Albanien bis zur südlichen kroatischen Küste auf mögliche Unzuverlässigkeiten von Küstenlinien und Tiefenangaben hin. Diese Aussage gehört zu ihrer Ausgabe und ihrem Berichtigungsstand; sie ersetzt keine Prüfung des aktuellen Kartenstands und der örtlichen Veröffentlichungen. [@src-nga-pub132-2020-stand2024, S. 147, Abschn. 9.1]
+Für die Törnplanung werden geeignete amtliche Seekarten und die zugehörigen nautischen Veröffentlichungen benötigt. Das italienische Istituto Idrografico della Marina führt Karten, Portolani, Leuchtfeuerverzeichnisse und Funkveröffentlichungen in seinem Angebot. Die „Avvisi ai Naviganti“ dienen dazu, Karten und Veröffentlichungen auf dem Laufenden zu halten. Ein älteres Seehandbuch kann die Vorbereitung unterstützen; es ersetzt keine Berichtigung des verwendeten Kartenbestands. [@src-iim-catalogue]
 
-### OpenSeaMap
+Für die geplante Route gehören nicht nur die Karte der offenen See, sondern auch die erforderlichen Küsten- und Hafenkarten zur Vorbereitung. Vor der Abfahrt sind Ausgabe und Berichtigungsstand zu kontrollieren. Bei elektronischen Karten ist zu prüfen, welcher Datenstand tatsächlich auf dem Gerät vorhanden ist; eine installierte Anwendung allein sagt darüber nichts aus.
 
-OpenSeaMap verwendet die gemeinschaftlich gepflegte OpenStreetMap-Datenbank und zeigt unter anderem Seezeichen und Hafeninformationen. Die verfügbaren Daten sind nicht überall gleichermaßen vollständig oder aktuell; Tiefendaten stammen je nach Gebiet aus unterschiedlichen Quellen, darunter auch gesammelte Messdaten. OpenSeaMap eignet sich als Übersicht und Ergänzung zur Törnvorbereitung, ersetzt aber keine aktuellen amtlichen Seekarten und deren Berichtigungen. [@src-openseamap-faq; @src-openseamap-sources; @src-openseamap-disclaimer]
+Der kroatische hydrographische Dienst HHI veröffentlicht die „Notices to Mariners“ monatlich zur Fortführung seiner Karten und nautischen Veröffentlichungen. Er unterscheidet dabei ausdrücklich zwischen dem Internetangebot und der amtlichen Papierausgabe: Die Informationen des Webdienstes werden von ihm nicht als amtliche Ausgabe eingestuft. Für einen geforderten amtlichen Nachweis muss deshalb das dafür vorgesehene Produkt verwendet werden. [@src-hhi-ntm]
 
-### Küstenfunkstellen
+### Kurzfristige Warnungen
 
-Die kroatischen Küstenfunkstellen Rijeka Radio, Split Radio und Dubrovnik Radio verbreiten über UKW maritime Sicherheitsinformationen auf Kroatisch und Englisch. Dazu gehören Seewetterberichte und nautische Warnungen. Split Radio verbreitet solche Meldungen zusätzlich über NAVTEX. Sendezeiten und UKW-Kanäle veröffentlicht Plovput; die an der eigenen Position empfangbaren Sender und Kanäle sind anhand der aktuellen Unterlagen zu ermitteln. Die Sendezeiten stehen auch in Abschnitt 1.1 und müssen vor Verwendung auf Aktualität geprüft werden. [@src-plovput-msi; @src-plovput-coast-radio]
+Eine berichtigte Karte enthält nicht automatisch jede gerade bekannt gewordene Gefahr. Ausgefallene Feuer, vertriebene Tonnen, Wracks oder Arbeiten im Fahrwasser können zunächst über nautische Warnnachrichten bekannt gemacht werden. Die kroatischen Küstenfunkstellen Rijeka Radio, Split Radio und Dubrovnik Radio verbreiten solche Sicherheitsinformationen über UKW; Split Radio sendet zusätzlich NAVTEX. Sendezeiten und Kanäle stehen bei Plovput. Die Wetter-Sendezeiten sind auch in Abschnitt 1.1 genannt und vor Verwendung auf Aktualität zu prüfen. [@src-plovput-msi; @src-plovput-coast-radio]
+
+Die HHI-Webübersicht der Funkwarnungen ist eine zusätzliche Informationsquelle für die Vorbereitung. Sie ersetzt nach dem ausdrücklichen Hinweis des Herausgebers nicht das Verfolgen der Warnnachrichten über Küstenfunk. Eine gespeicherte Liste ist nur ein Stand zu ihrem Abrufzeitpunkt. [@src-hhi-rnw]
+
+### OpenSeaMap als Ergänzung
+
+OpenSeaMap kann bei der Vorbereitung einen zusätzlichen Überblick geben. Das Projekt selbst beschreibt seine Karte als Ergänzung und weist darauf hin, dass sie amtliche Seekarten nicht ersetzen kann. Daraus folgt für die Ansteuerung: Ein Karteneintrag aus einem Gemeinschaftsprojekt ist kein Nachweis einer freien, ausreichend tiefen Zufahrt. Fehlt ein Hindernis in einer ergänzenden Karte, ist damit seine Abwesenheit nicht belegt. [@src-openseamap-disclaimer]

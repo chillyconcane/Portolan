@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Arbeitsfassung aus den Grundlagenbänden der Adria.
+Vorbereitungsrahmen für Personen, Schiff und Ankunftsverfahren; länder- und fallbezogener Behördenabgleich noch offen.
 
 ## Ziel des Kapitels
 
-Grundlagen nachvollziehbar darstellen und den Quellenstand kennzeichnen.
+Einreise-, Schiffs- und Hafenanforderungen getrennt prüfen und passende Zuständigkeiten für die Route ermitteln.
 
 ## Abschnitte
 

@@ -21,7 +21,7 @@ Offen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Werden in separaten Laufdateien dokumentiert.
+Recherche und Gliederungsvorschlag vom 07.12.2026: research/kapitel-3-5-quellenabgleich-2026-12-07.md. Keine Schreibfreigabe; kein Manuskript erstellt.
 
 ## Manuskript
 

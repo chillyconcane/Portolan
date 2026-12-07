@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Arbeitsfassung aus den Grundlagenbänden der Adria.
+Karten, Berichtigungen, Wetterwarnungen und Verkehrsdienste für die Törnvorbereitung einordnen; Offline/Online-Abschnitt noch auszuarbeiten.
 
 ## Ziel des Kapitels
 
-Grundlagen nachvollziehbar darstellen und den Quellenstand kennzeichnen.
+Für die Route geeignete Informationsquellen finden, Zuständigkeit und Aktualität beurteilen und unterschiedliche Verbreitungswege unterscheiden.
 
 ## Abschnitte
 

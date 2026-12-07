@@ -1,0 +1,19 @@
+bericht: editorial/kapitel-3-bearbeitung-2026-12-07.md
+befunde:
+- id: b-001
+  abschnitt: sec-04-03-offline-und-online
+  art: aufbau
+  schweregrad: blockierend
+  befund: 3.3 „Offline und Online“ fehlt als Manuskript; keine Schreibfreigabe vorhanden.
+  richtung: Schreibfreigabe durch berechtigtes persönliches Konto erforderlich; Recherche
+    und Gliederungsvorschlag liegen vor.
+  status: offen
+- id: b-002
+  abschnitt: book
+  art: fakt
+  schweregrad: mittel
+  befund: Quellenabdeckung nach Bibliotheksvorgabe nicht vollständig; die unzugänglichen
+    NGA-/Wetter-/Gemeinschaftsdatenbelege nicht als neu verifiziert ausgegeben.
+  richtung: Verbleibende Original-/Behördenbelege zugänglich machen und fallbezogen
+    abgleichen; keine unbestätigten Details ergänzen.
+  status: offen

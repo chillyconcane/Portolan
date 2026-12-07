@@ -853,3 +853,288 @@ checks:
   report: editorial/kapitel-2-faktenabgleich-2026-12-06.md
   note: Nachtrag der im Chat durchgeführten Prüfung, kein neuer Prüflauf; Grenzen siehe Bericht.
   notes: 2
+- id: pr-062
+  kind: analysis:language
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: 09:15
+  commit: 5b006458c36551dd69297ff5f156f07fcbc97831
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:a792012ba6fd98cb
+    sec-04-02-wetterdienste-und-vts: sha256:62622508d546f07f
+    sec-04-03-offline-und-online: sha256:96b743716743d3cd
+  report: analysis/language/run-001.md
+  run: run-001
+- id: pr-063
+  kind: analysis:language
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: 09:15
+  commit: 5b006458c36551dd69297ff5f156f07fcbc97831
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:8e69df4677b0ba05
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:96b743716743d3cd
+  report: analysis/language/run-002.md
+  run: run-002
+- id: pr-064
+  kind: analysis:language
+  scope:
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: 09:15
+  commit: 5b006458c36551dd69297ff5f156f07fcbc97831
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:854344d3eb51f6b8
+  report: analysis/language/run-003.md
+  run: run-003
+- id: pr-065
+  kind: structure
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-07'
+  result: incomplete
+  time: 09:17
+  commit: 5b006458c36551dd69297ff5f156f07fcbc97831
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:a792012ba6fd98cb
+    sec-04-02-wetterdienste-und-vts: sha256:62622508d546f07f
+    sec-04-03-offline-und-online: sha256:96b743716743d3cd
+  report: editorial/kapitel-3-bearbeitung-2026-12-07.md
+  note: Überarbeitete Arbeitsfassung geprüft; vollständigen Umfang und Grenzen im Bericht beachten.
+  notes: 2
+- id: pr-066
+  kind: language
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-07'
+  result: incomplete
+  time: 09:17
+  commit: 5b006458c36551dd69297ff5f156f07fcbc97831
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:a792012ba6fd98cb
+    sec-04-02-wetterdienste-und-vts: sha256:62622508d546f07f
+    sec-04-03-offline-und-online: sha256:96b743716743d3cd
+  report: editorial/kapitel-3-bearbeitung-2026-12-07.md
+  note: Überarbeitete Arbeitsfassung geprüft; vollständigen Umfang und Grenzen im Bericht beachten.
+  notes: 2
+- id: pr-067
+  kind: proofreading
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-07'
+  result: incomplete
+  time: 09:17
+  commit: 5b006458c36551dd69297ff5f156f07fcbc97831
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:a792012ba6fd98cb
+    sec-04-02-wetterdienste-und-vts: sha256:62622508d546f07f
+    sec-04-03-offline-und-online: sha256:96b743716743d3cd
+  report: editorial/kapitel-3-bearbeitung-2026-12-07.md
+  note: Überarbeitete Arbeitsfassung geprüft; vollständigen Umfang und Grenzen im Bericht beachten.
+  notes: 2
+- id: pr-068
+  kind: analysis:fact_check
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-07'
+  result: incomplete
+  time: 09:17
+  commit: 5b006458c36551dd69297ff5f156f07fcbc97831
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:a792012ba6fd98cb
+    sec-04-02-wetterdienste-und-vts: sha256:62622508d546f07f
+    sec-04-03-offline-und-online: sha256:96b743716743d3cd
+  report: editorial/kapitel-3-bearbeitung-2026-12-07.md
+  note: Überarbeitete Arbeitsfassung geprüft; vollständigen Umfang und Grenzen im Bericht beachten.
+  notes: 2
+- id: pr-069
+  kind: language
+  scope:
+  - sec-04-01-seekarten-und-seefahrtsnachrichten
+  date: '2026-12-07'
+  result: passed
+  time: 09:17
+  commit: 5b006458c36551dd69297ff5f156f07fcbc97831
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:a792012ba6fd98cb
+  report: editorial/kapitel-3-bearbeitung-2026-12-07.md
+  note: Nur das vollständig gelesene vorhandene Abschnittsmanuskript; fehlende Teile des Kapitels nicht geprüft.
+  notes: 2
+- id: pr-070
+  kind: proofreading
+  scope:
+  - sec-04-01-seekarten-und-seefahrtsnachrichten
+  date: '2026-12-07'
+  result: passed
+  time: 09:17
+  commit: 5b006458c36551dd69297ff5f156f07fcbc97831
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:a792012ba6fd98cb
+  report: editorial/kapitel-3-bearbeitung-2026-12-07.md
+  note: Nur das vollständig gelesene vorhandene Abschnittsmanuskript; fehlende Teile des Kapitels nicht geprüft.
+  notes: 2
+- id: pr-071
+  kind: language
+  scope:
+  - sec-04-02-wetterdienste-und-vts
+  date: '2026-12-07'
+  result: passed
+  time: 09:17
+  commit: 5b006458c36551dd69297ff5f156f07fcbc97831
+  digests:
+    sec-04-02-wetterdienste-und-vts: sha256:62622508d546f07f
+  report: editorial/kapitel-3-bearbeitung-2026-12-07.md
+  note: Nur das vollständig gelesene vorhandene Abschnittsmanuskript; fehlende Teile des Kapitels nicht geprüft.
+  notes: 2
+- id: pr-072
+  kind: proofreading
+  scope:
+  - sec-04-02-wetterdienste-und-vts
+  date: '2026-12-07'
+  result: passed
+  time: 09:17
+  commit: 5b006458c36551dd69297ff5f156f07fcbc97831
+  digests:
+    sec-04-02-wetterdienste-und-vts: sha256:62622508d546f07f
+  report: editorial/kapitel-3-bearbeitung-2026-12-07.md
+  note: Nur das vollständig gelesene vorhandene Abschnittsmanuskript; fehlende Teile des Kapitels nicht geprüft.
+  notes: 2
+- id: pr-073
+  kind: structure
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-07'
+  result: incomplete
+  time: 09:17
+  commit: 5b006458c36551dd69297ff5f156f07fcbc97831
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:8e69df4677b0ba05
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:96b743716743d3cd
+  report: editorial/kapitel-4-bearbeitung-2026-12-07.md
+  note: Überarbeitete Arbeitsfassung geprüft; vollständigen Umfang und Grenzen im Bericht beachten.
+  notes: 2
+- id: pr-074
+  kind: language
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-07'
+  result: incomplete
+  time: 09:17
+  commit: 5b006458c36551dd69297ff5f156f07fcbc97831
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:8e69df4677b0ba05
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:96b743716743d3cd
+  report: editorial/kapitel-4-bearbeitung-2026-12-07.md
+  note: Überarbeitete Arbeitsfassung geprüft; vollständigen Umfang und Grenzen im Bericht beachten.
+  notes: 2
+- id: pr-075
+  kind: proofreading
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-07'
+  result: incomplete
+  time: 09:17
+  commit: 5b006458c36551dd69297ff5f156f07fcbc97831
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:8e69df4677b0ba05
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:96b743716743d3cd
+  report: editorial/kapitel-4-bearbeitung-2026-12-07.md
+  note: Überarbeitete Arbeitsfassung geprüft; vollständigen Umfang und Grenzen im Bericht beachten.
+  notes: 2
+- id: pr-076
+  kind: analysis:fact_check
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-07'
+  result: incomplete
+  time: 09:17
+  commit: 5b006458c36551dd69297ff5f156f07fcbc97831
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:8e69df4677b0ba05
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:96b743716743d3cd
+  report: editorial/kapitel-4-bearbeitung-2026-12-07.md
+  note: Überarbeitete Arbeitsfassung geprüft; vollständigen Umfang und Grenzen im Bericht beachten.
+  notes: 2
+- id: pr-077
+  kind: language
+  scope:
+  - sec-05-01-gefahren-und-aktuelle-warnungen
+  date: '2026-12-07'
+  result: passed
+  time: 09:17
+  commit: 5b006458c36551dd69297ff5f156f07fcbc97831
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:8e69df4677b0ba05
+  report: editorial/kapitel-4-bearbeitung-2026-12-07.md
+  note: Nur das vollständig gelesene vorhandene Abschnittsmanuskript; fehlende Teile des Kapitels nicht geprüft.
+  notes: 2
+- id: pr-078
+  kind: proofreading
+  scope:
+  - sec-05-01-gefahren-und-aktuelle-warnungen
+  date: '2026-12-07'
+  result: passed
+  time: 09:17
+  commit: 5b006458c36551dd69297ff5f156f07fcbc97831
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:8e69df4677b0ba05
+  report: editorial/kapitel-4-bearbeitung-2026-12-07.md
+  note: Nur das vollständig gelesene vorhandene Abschnittsmanuskript; fehlende Teile des Kapitels nicht geprüft.
+  notes: 2
+- id: pr-079
+  kind: structure
+  scope:
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-07'
+  result: incomplete
+  time: 09:17
+  commit: 5b006458c36551dd69297ff5f156f07fcbc97831
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:854344d3eb51f6b8
+  report: editorial/kapitel-5-bearbeitung-2026-12-07.md
+  note: Überarbeitete Arbeitsfassung geprüft; vollständigen Umfang und Grenzen im Bericht beachten.
+  notes: 1
+- id: pr-080
+  kind: language
+  scope:
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-07'
+  result: passed
+  time: 09:17
+  commit: 5b006458c36551dd69297ff5f156f07fcbc97831
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:854344d3eb51f6b8
+  report: editorial/kapitel-5-bearbeitung-2026-12-07.md
+  note: Überarbeitete Arbeitsfassung geprüft; vollständigen Umfang und Grenzen im Bericht beachten.
+  notes: 1
+- id: pr-081
+  kind: proofreading
+  scope:
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-07'
+  result: passed
+  time: 09:17
+  commit: 5b006458c36551dd69297ff5f156f07fcbc97831
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:854344d3eb51f6b8
+  report: editorial/kapitel-5-bearbeitung-2026-12-07.md
+  note: Überarbeitete Arbeitsfassung geprüft; vollständigen Umfang und Grenzen im Bericht beachten.
+  notes: 1
+- id: pr-082
+  kind: analysis:fact_check
+  scope:
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-07'
+  result: incomplete
+  time: 09:17
+  commit: 5b006458c36551dd69297ff5f156f07fcbc97831
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:854344d3eb51f6b8
+  report: editorial/kapitel-5-bearbeitung-2026-12-07.md
+  note: Überarbeitete Arbeitsfassung geprüft; vollständigen Umfang und Grenzen im Bericht beachten.
+  notes: 1
