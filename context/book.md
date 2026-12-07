@@ -1,6 +1,8 @@
 ---
-source_commit: 091362998eb514b895ba25c849a5104da1cd53d4
+source_commit: cafe8d987c42f5bfa01d387cd731914681f98ffe
 source_digest: f6c16737d6a1757c4771d9ff4835ccbeb3e6bd473aacf94935300cee64274d12
 ---
 
 AdriaBand2: GolfvonTriest, SlowenienundWestistrien, zehnKapitel und38Abschnitte vonGrado/Monfalcone bisMedulin/Kamenjak. NachgesichertemAusgangsstand17Abschnitte nachbenanntenHäfen, BuchtenundAnkerplätzen inUnterabschnittegegliedert. BestehenderSachtext, Reihenfolge, Zahlen, Quellen-/Prüfmarker undBildverweise sinderhalten. OrtsbezogeneÜberschriftenaufEbene3, ThemenbeiBedarfEbene4; gemeinsameRegionalhinweise separat. EinzelorteohnezusätzlichebehandelteLocation nichtkünstlich unterteilt. Abschnitte1.5und10.3 fürdieseÄnderungwiedergeöffnet, nichtneuabgeschlossen.14andereabgeschlosseneAbschnitte unverändert. BestehendealteAngabenundWidersprüchefachlichnichtneugeprüft;keinevollständigeInitialisierungoderVeröffentlichungsprüfung.
+
+Ortsregister am 07.12.2026 nachgezogen: 90 Orte mit Abschnittsbezügen, 26 mit strukturierten Koordinaten aus vorhandenen Textangaben, 64 ohne eigene Position. Zehn bisherige Positionen unverändert erhalten. Zusätzliche 102 Zuordnungen zu Unterabschnittsüberschriften und vollständige Positionslückenliste in research/ortsverknuepfungen-2026-12-07.yml. Native Ortsverknüpfungen bleiben auf Abschnittsebene. Keine neue externe Positionsbestätigung und keine Manuskriptänderung.

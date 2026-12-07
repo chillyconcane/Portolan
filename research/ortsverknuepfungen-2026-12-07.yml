@@ -1,0 +1,1162 @@
+source_commit: cafe8d987c42f5bfa01d387cd731914681f98ffe
+note: Ergänzende maschinenlesbare Zuordnung; native Buch-Orte verweisen weiterhin
+  auf Abschnitts-IDs. Keine Änderung der Programmschemata.
+links:
+- place_id: pl-grado
+  section_id: sec-01-03-grado
+  section_path: chapters/01-grado-und-monfalcone/sections/03-grado.md
+  heading: Grado
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-porto-san-vito
+  section_id: sec-01-03-grado
+  section_path: chapters/01-grado-und-monfalcone/sections/03-grado.md
+  heading: Porto San Vito
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-lega-navale-italiana-grado
+  section_id: sec-01-03-grado
+  section_path: chapters/01-grado-und-monfalcone/sections/03-grado.md
+  heading: Lega Navale Italiana
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-darsena-san-marco
+  section_id: sec-01-03-grado
+  section_path: chapters/01-grado-und-monfalcone/sections/03-grado.md
+  heading: Darsena San Marco
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-porto-mandracchio
+  section_id: sec-01-03-grado
+  section_path: chapters/01-grado-und-monfalcone/sections/03-grado.md
+  heading: Porto Mandracchio – Kurzüberblick
+  heading_ordinal: 5
+  match: heading
+- place_id: pl-marina-di-aquileia
+  section_id: sec-01-03-grado
+  section_path: chapters/01-grado-und-monfalcone/sections/03-grado.md
+  heading: Marina di Aquileia
+  heading_ordinal: 6
+  match: heading
+- place_id: pl-porto-mandracchio
+  section_id: sec-01-03-grado
+  section_path: chapters/01-grado-und-monfalcone/sections/03-grado.md
+  heading: Porto Mandracchio
+  heading_ordinal: 7
+  match: heading
+- place_id: pl-grado
+  section_id: sec-01-03-grado
+  section_path: chapters/01-grado-und-monfalcone/sections/03-grado.md
+  heading: Grado – Feuer
+  heading_ordinal: 8
+  match: heading
+- place_id: pl-punta-sdobba
+  section_id: sec-01-05-punta-sdobba-und-golfo-di-panzano
+  section_path: chapters/01-grado-und-monfalcone/sections/05-punta-sdobba-und-golfo-di-panzano.md
+  heading: Punta Sdobba
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-golfo-di-panzano
+  section_id: sec-01-05-punta-sdobba-und-golfo-di-panzano
+  section_path: chapters/01-grado-und-monfalcone/sections/05-punta-sdobba-und-golfo-di-panzano.md
+  heading: Golfo di Panzano
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-duino
+  section_id: sec-01-05-punta-sdobba-und-golfo-di-panzano
+  section_path: chapters/01-grado-und-monfalcone/sections/05-punta-sdobba-und-golfo-di-panzano.md
+  heading: Duino
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-monfalcone
+  section_id: sec-01-06-monfalcone
+  section_path: chapters/01-grado-und-monfalcone/sections/06-monfalcone.md
+  heading: Monfalcone
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-monfalcone
+  section_id: sec-01-06-monfalcone
+  section_path: chapters/01-grado-und-monfalcone/sections/06-monfalcone.md
+  heading: Marina Hannibal (Marina Monfalcone)
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-marina-hannibal
+  section_id: sec-01-06-monfalcone
+  section_path: chapters/01-grado-und-monfalcone/sections/06-monfalcone.md
+  heading: Marina Hannibal (Marina Monfalcone)
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-marina-lepanto
+  section_id: sec-01-06-monfalcone
+  section_path: chapters/01-grado-und-monfalcone/sections/06-monfalcone.md
+  heading: Marina Lepanto und Darsena Nautec
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-darsena-nautec
+  section_id: sec-01-06-monfalcone
+  section_path: chapters/01-grado-und-monfalcone/sections/06-monfalcone.md
+  heading: Marina Lepanto und Darsena Nautec
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-monfalcone
+  section_id: sec-01-06-monfalcone
+  section_path: chapters/01-grado-und-monfalcone/sections/06-monfalcone.md
+  heading: Monfalcone – Hafenbehörde
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-sistiana
+  section_id: sec-02-01-sistiana-bis-barcola
+  section_path: chapters/02-triest/sections/01-sistiana-bis-barcola.md
+  heading: Sistiana
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-miramare
+  section_id: sec-02-01-sistiana-bis-barcola
+  section_path: chapters/02-triest/sections/01-sistiana-bis-barcola.md
+  heading: Küste bis Miramare
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-valle-grignano
+  section_id: sec-02-01-sistiana-bis-barcola
+  section_path: chapters/02-triest/sections/01-sistiana-bis-barcola.md
+  heading: Valle Grignano
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-barcola
+  section_id: sec-02-01-sistiana-bis-barcola
+  section_path: chapters/02-triest/sections/01-sistiana-bis-barcola.md
+  heading: Barcola
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-triest
+  section_id: sec-02-01-sistiana-bis-barcola
+  section_path: chapters/02-triest/sections/01-sistiana-bis-barcola.md
+  heading: Triest – Lageplan
+  heading_ordinal: 6
+  match: heading
+- place_id: pl-baia-di-muggia
+  section_id: sec-02-03-baia-di-muggia
+  section_path: chapters/02-triest/sections/03-baia-di-muggia.md
+  heading: Baia di Muggia
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-muggia
+  section_id: sec-02-03-baia-di-muggia
+  section_path: chapters/02-triest/sections/03-baia-di-muggia.md
+  heading: Baia di Muggia
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-marina-san-giusto
+  section_id: sec-02-03-baia-di-muggia
+  section_path: chapters/02-triest/sections/03-baia-di-muggia.md
+  heading: Marina San Giusto
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-bacino-sacchetta
+  section_id: sec-02-03-baia-di-muggia
+  section_path: chapters/02-triest/sections/03-baia-di-muggia.md
+  heading: Bacino Sacchetta
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-porto-san-rocco
+  section_id: sec-02-03-baia-di-muggia
+  section_path: chapters/02-triest/sections/03-baia-di-muggia.md
+  heading: Porto San Rocco
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-triest
+  section_id: sec-02-03-baia-di-muggia
+  section_path: chapters/02-triest/sections/03-baia-di-muggia.md
+  heading: Triest – Hafenbehörde
+  heading_ordinal: 5
+  match: heading
+- place_id: pl-koper
+  section_id: sec-03-04-anlaufen-sloweniens
+  section_path: chapters/03-koper-und-izola/sections/04-anlaufen-sloweniens.md
+  heading: Marina Koper
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-marina-koper
+  section_id: sec-03-04-anlaufen-sloweniens
+  section_path: chapters/03-koper-und-izola/sections/04-anlaufen-sloweniens.md
+  heading: Marina Koper
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-izola
+  section_id: sec-03-04-anlaufen-sloweniens
+  section_path: chapters/03-koper-und-izola/sections/04-anlaufen-sloweniens.md
+  heading: Marina Izola
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-marina-izola
+  section_id: sec-03-04-anlaufen-sloweniens
+  section_path: chapters/03-koper-und-izola/sections/04-anlaufen-sloweniens.md
+  heading: Marina Izola
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-portoroz
+  section_id: sec-04-03-portoroz
+  section_path: chapters/04-piran-und-portoroz/sections/03-portoroz.md
+  heading: Portorož
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-portoroz
+  section_id: sec-04-03-portoroz
+  section_path: chapters/04-piran-und-portoroz/sections/03-portoroz.md
+  heading: Marina Portorož
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-marina-portoroz
+  section_id: sec-04-03-portoroz
+  section_path: chapters/04-piran-und-portoroz/sections/03-portoroz.md
+  heading: Marina Portorož
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-piran
+  section_id: sec-04-03-portoroz
+  section_path: chapters/04-piran-und-portoroz/sections/03-portoroz.md
+  heading: Stadthafen Piran
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-stadthafen-piran
+  section_id: sec-04-03-portoroz
+  section_path: chapters/04-piran-und-portoroz/sections/03-portoroz.md
+  heading: Stadthafen Piran
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-piranski-zaliv
+  section_id: sec-04-03-portoroz
+  section_path: chapters/04-piran-und-portoroz/sections/03-portoroz.md
+  heading: Piranski zaliv – Ankern
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-luka-umag
+  section_id: sec-05-02-umag
+  section_path: chapters/05-umag-und-novigrad/sections/02-umag.md
+  heading: Luka Umag
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-luka-umag
+  section_id: sec-05-02-umag
+  section_path: chapters/05-umag-und-novigrad/sections/02-umag.md
+  heading: ACI Marina Umag
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-aci-marina-umag
+  section_id: sec-05-02-umag
+  section_path: chapters/05-umag-und-novigrad/sections/02-umag.md
+  heading: ACI Marina Umag
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-luka-novigrad
+  section_id: sec-05-04-novigrad
+  section_path: chapters/05-umag-und-novigrad/sections/04-novigrad.md
+  heading: Luka Novigrad
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-marina-nautica
+  section_id: sec-05-04-novigrad
+  section_path: chapters/05-umag-und-novigrad/sections/04-novigrad.md
+  heading: Marina Nautica
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-luka-novigrad
+  section_id: sec-05-04-novigrad
+  section_path: chapters/05-umag-und-novigrad/sections/04-novigrad.md
+  heading: Luka Novigrad – Feuer
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-luka-mirna
+  section_id: sec-05-05-luka-mirna
+  section_path: chapters/05-umag-und-novigrad/sections/05-luka-mirna.md
+  heading: Luka Mirna
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-luka-umag
+  section_id: sec-05-05-luka-mirna
+  section_path: chapters/05-umag-und-novigrad/sections/05-luka-mirna.md
+  heading: ACI Marina Umag
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-aci-marina-umag
+  section_id: sec-05-05-luka-mirna
+  section_path: chapters/05-umag-und-novigrad/sections/05-luka-mirna.md
+  heading: ACI Marina Umag
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-luka-novigrad
+  section_id: sec-05-05-luka-mirna
+  section_path: chapters/05-umag-und-novigrad/sections/05-luka-mirna.md
+  heading: Marina Nautica (Novigrad)
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-marina-nautica
+  section_id: sec-05-05-luka-mirna
+  section_path: chapters/05-umag-und-novigrad/sections/05-luka-mirna.md
+  heading: Marina Nautica (Novigrad)
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-luka-mirna
+  section_id: sec-05-05-luka-mirna
+  section_path: chapters/05-umag-und-novigrad/sections/05-luka-mirna.md
+  heading: Luka Mirna – Ankerregeln
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-luka-porec
+  section_id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  section_path: chapters/06-porec/sections/03-kueste-von-porec-bis-zum-limski-kanal.md
+  heading: Küste zwischen Poreč und Limski kanal
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-limski-kanal
+  section_id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  section_path: chapters/06-porec/sections/03-kueste-von-porec-bis-zum-limski-kanal.md
+  heading: Küste zwischen Poreč und Limski kanal
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-luka-porec
+  section_id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  section_path: chapters/06-porec/sections/03-kueste-von-porec-bis-zum-limski-kanal.md
+  heading: Marina Poreč
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-marina-porec
+  section_id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  section_path: chapters/06-porec/sections/03-kueste-von-porec-bis-zum-limski-kanal.md
+  heading: Marina Poreč
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-marina-cervar-porat
+  section_id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  section_path: chapters/06-porec/sections/03-kueste-von-porec-bis-zum-limski-kanal.md
+  heading: Marina Červar-Porat
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-marina-parentium
+  section_id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  section_path: chapters/06-porec/sections/03-kueste-von-porec-bis-zum-limski-kanal.md
+  heading: Marina Parentium
+  heading_ordinal: 5
+  match: heading
+- place_id: pl-marina-funtana
+  section_id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  section_path: chapters/06-porec/sections/03-kueste-von-porec-bis-zum-limski-kanal.md
+  heading: Marina Funtana
+  heading_ordinal: 6
+  match: heading
+- place_id: pl-marina-vrsar
+  section_id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  section_path: chapters/06-porec/sections/03-kueste-von-porec-bis-zum-limski-kanal.md
+  heading: Marina Vrsar
+  heading_ordinal: 7
+  match: heading
+- place_id: pl-vrsar
+  section_id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  section_path: chapters/06-porec/sections/03-kueste-von-porec-bis-zum-limski-kanal.md
+  heading: Marina Vrsar
+  heading_ordinal: 7
+  match: heading
+- place_id: pl-luka-porec
+  section_id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  section_path: chapters/06-porec/sections/03-kueste-von-porec-bis-zum-limski-kanal.md
+  heading: Poreč – Hafenbehörde und Ankerregeln
+  heading_ordinal: 8
+  match: heading
+- place_id: pl-rt-korente
+  section_id: sec-07-03-rt-korente-bis-rt-barbariga
+  section_path: chapters/07-rovinj/sections/03-rt-korente-bis-rt-barbariga.md
+  heading: Küste von Rt Korente bis Rt Barbariga
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-rt-barbariga
+  section_id: sec-07-03-rt-korente-bis-rt-barbariga
+  section_path: chapters/07-rovinj/sections/03-rt-korente-bis-rt-barbariga.md
+  heading: Küste von Rt Korente bis Rt Barbariga
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-rovinj
+  section_id: sec-07-03-rt-korente-bis-rt-barbariga
+  section_path: chapters/07-rovinj/sections/03-rt-korente-bis-rt-barbariga.md
+  heading: Rovinj – Ansicht
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-rovinj
+  section_id: sec-07-03-rt-korente-bis-rt-barbariga
+  section_path: chapters/07-rovinj/sections/03-rt-korente-bis-rt-barbariga.md
+  heading: ACI Marina Rovinj
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-aci-marina-rovinj
+  section_id: sec-07-03-rt-korente-bis-rt-barbariga
+  section_path: chapters/07-rovinj/sections/03-rt-korente-bis-rt-barbariga.md
+  heading: ACI Marina Rovinj
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-rovinj
+  section_id: sec-07-03-rt-korente-bis-rt-barbariga
+  section_path: chapters/07-rovinj/sections/03-rt-korente-bis-rt-barbariga.md
+  heading: Stadthafen Rovinj
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-stadthafen-rovinj
+  section_id: sec-07-03-rt-korente-bis-rt-barbariga
+  section_path: chapters/07-rovinj/sections/03-rt-korente-bis-rt-barbariga.md
+  heading: Stadthafen Rovinj
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-limski-kanal
+  section_id: sec-07-03-rt-korente-bis-rt-barbariga
+  section_path: chapters/07-rovinj/sections/03-rt-korente-bis-rt-barbariga.md
+  heading: Limski kanal
+  heading_ordinal: 5
+  match: heading
+- place_id: pl-limski-kanal
+  section_id: sec-07-03-rt-korente-bis-rt-barbariga
+  section_path: chapters/07-rovinj/sections/03-rt-korente-bis-rt-barbariga.md
+  heading: Rovinj und Limski kanal – offene Prüfpunkte
+  heading_ordinal: 6
+  match: heading
+- place_id: pl-rovinj
+  section_id: sec-07-03-rt-korente-bis-rt-barbariga
+  section_path: chapters/07-rovinj/sections/03-rt-korente-bis-rt-barbariga.md
+  heading: Rovinj und Limski kanal – offene Prüfpunkte
+  heading_ordinal: 6
+  match: heading
+- place_id: pl-brijuni
+  section_id: sec-08-01-brijuni
+  section_path: chapters/08-brijuni-und-fazanski-kanal/sections/01-brijuni.md
+  heading: Brijuni – Überblick
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-veli-brijun
+  section_id: sec-08-01-brijuni
+  section_path: chapters/08-brijuni-und-fazanski-kanal/sections/01-brijuni.md
+  heading: Veli Brijun
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-mali-brijun
+  section_id: sec-08-01-brijuni
+  section_path: chapters/08-brijuni-und-fazanski-kanal/sections/01-brijuni.md
+  heading: Mali Brijun
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-brijuni
+  section_id: sec-08-01-brijuni
+  section_path: chapters/08-brijuni-und-fazanski-kanal/sections/01-brijuni.md
+  heading: Brijuni – Übersichtskarte
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-brijuni
+  section_id: sec-08-01-brijuni
+  section_path: chapters/08-brijuni-und-fazanski-kanal/sections/01-brijuni.md
+  heading: Brijuni – Sperrgebiet und Ankern
+  heading_ordinal: 5
+  match: heading
+- place_id: pl-veli-brijun
+  section_id: sec-08-01-brijuni
+  section_path: chapters/08-brijuni-und-fazanski-kanal/sections/01-brijuni.md
+  heading: Hafen von Veli Brijun
+  heading_ordinal: 6
+  match: heading
+- place_id: pl-hafen-von-veli-brijun
+  section_id: sec-08-01-brijuni
+  section_path: chapters/08-brijuni-und-fazanski-kanal/sections/01-brijuni.md
+  heading: Hafen von Veli Brijun
+  heading_ordinal: 6
+  match: heading
+- place_id: pl-uvala-sv-nikola
+  section_id: sec-08-01-brijuni
+  section_path: chapters/08-brijuni-und-fazanski-kanal/sections/01-brijuni.md
+  heading: Uvala Sv. Nikola (Mali Brijun)
+  heading_ordinal: 7
+  match: heading
+- place_id: pl-mali-brijun
+  section_id: sec-08-01-brijuni
+  section_path: chapters/08-brijuni-und-fazanski-kanal/sections/01-brijuni.md
+  heading: Uvala Sv. Nikola (Mali Brijun)
+  heading_ordinal: 7
+  match: heading
+- place_id: pl-brijuni
+  section_id: sec-08-01-brijuni
+  section_path: chapters/08-brijuni-und-fazanski-kanal/sections/01-brijuni.md
+  heading: Nationalpark Brijuni – offene Prüfpunkte
+  heading_ordinal: 8
+  match: heading
+- place_id: pl-fazanski-kanal
+  section_id: sec-08-02-fazanski-kanal
+  section_path: chapters/08-brijuni-und-fazanski-kanal/sections/02-fazanski-kanal.md
+  heading: Fažanski kanal
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-sveti-jerolim
+  section_id: sec-08-02-fazanski-kanal
+  section_path: chapters/08-brijuni-und-fazanski-kanal/sections/02-fazanski-kanal.md
+  heading: Sveti Jerolim
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-kozada
+  section_id: sec-08-02-fazanski-kanal
+  section_path: chapters/08-brijuni-und-fazanski-kanal/sections/02-fazanski-kanal.md
+  heading: Kozada
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-fazanski-kanal
+  section_id: sec-08-02-fazanski-kanal
+  section_path: chapters/08-brijuni-und-fazanski-kanal/sections/02-fazanski-kanal.md
+  heading: Fažanski kanal – Durchfahrt und Sperrgebiete
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-fazanski-kanal
+  section_id: sec-08-02-fazanski-kanal
+  section_path: chapters/08-brijuni-und-fazanski-kanal/sections/02-fazanski-kanal.md
+  heading: Fažanski kanal – Angaben des Nationalparks
+  heading_ordinal: 5
+  match: heading
+- place_id: pl-luka-pula
+  section_id: sec-09-04-ankern-und-sperrgebiete
+  section_path: chapters/09-pula/sections/04-ankern-und-sperrgebiete.md
+  heading: Luka Pula – Ankern
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-luka-pula
+  section_id: sec-09-04-ankern-und-sperrgebiete
+  section_path: chapters/09-pula/sections/04-ankern-und-sperrgebiete.md
+  heading: Luka Pula – Hafenbehörde
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-luka-pula
+  section_id: sec-09-04-ankern-und-sperrgebiete
+  section_path: chapters/09-pula/sections/04-ankern-und-sperrgebiete.md
+  heading: ACI Marina Pula
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-aci-marina-pula
+  section_id: sec-09-04-ankern-und-sperrgebiete
+  section_path: chapters/09-pula/sections/04-ankern-und-sperrgebiete.md
+  heading: ACI Marina Pula
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-marina-polesana
+  section_id: sec-09-04-ankern-und-sperrgebiete
+  section_path: chapters/09-pula/sections/04-ankern-und-sperrgebiete.md
+  heading: Marina Polesana
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-marina-veruda
+  section_id: sec-09-04-ankern-und-sperrgebiete
+  section_path: chapters/09-pula/sections/04-ankern-und-sperrgebiete.md
+  heading: Marina Veruda
+  heading_ordinal: 5
+  match: heading
+- place_id: pl-uvala-kanalic
+  section_id: sec-09-04-ankern-und-sperrgebiete
+  section_path: chapters/09-pula/sections/04-ankern-und-sperrgebiete.md
+  heading: Uvala Kanalić
+  heading_ordinal: 6
+  match: heading
+- place_id: pl-luka-pula
+  section_id: sec-09-04-ankern-und-sperrgebiete
+  section_path: chapters/09-pula/sections/04-ankern-und-sperrgebiete.md
+  heading: Luka Pula – Einfahrt und Ankern
+  heading_ordinal: 7
+  match: heading
+- place_id: pl-medulinski-zaljev
+  section_id: sec-10-03-medulinski-zaljev
+  section_path: chapters/10-medulin-und-kap-kamenjak/sections/03-medulinski-zaljev.md
+  heading: Medulinski zaljev
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-fenera
+  section_id: sec-10-03-medulinski-zaljev
+  section_path: chapters/10-medulin-und-kap-kamenjak/sections/03-medulinski-zaljev.md
+  heading: Ankerplatz bei Fenera
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-ankerplatz-bei-fenera
+  section_id: sec-10-03-medulinski-zaljev
+  section_path: chapters/10-medulin-und-kap-kamenjak/sections/03-medulinski-zaljev.md
+  heading: Ankerplatz bei Fenera
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-rt-marlera
+  section_id: sec-10-04-rt-marlera
+  section_path: chapters/10-medulin-und-kap-kamenjak/sections/04-rt-marlera.md
+  heading: Rt Marlera
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-aci-marina-pomer
+  section_id: sec-10-04-rt-marlera
+  section_path: chapters/10-medulin-und-kap-kamenjak/sections/04-rt-marlera.md
+  heading: ACI Marina Pomer
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-marina-porto-volme
+  section_id: sec-10-04-rt-marlera
+  section_path: chapters/10-medulin-und-kap-kamenjak/sections/04-rt-marlera.md
+  heading: Marina Porto Volme
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-rt-kamenjak
+  section_id: sec-10-04-rt-marlera
+  section_path: chapters/10-medulin-und-kap-kamenjak/sections/04-rt-marlera.md
+  heading: Kap Kamenjak und Archipel von Medulin
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-medulin
+  section_id: sec-10-04-rt-marlera
+  section_path: chapters/10-medulin-und-kap-kamenjak/sections/04-rt-marlera.md
+  heading: Kap Kamenjak und Archipel von Medulin
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-medulin
+  section_id: sec-10-04-rt-marlera
+  section_path: chapters/10-medulin-und-kap-kamenjak/sections/04-rt-marlera.md
+  heading: Medulin – Hafenbehörde und Prüfpunkte
+  heading_ordinal: 5
+  match: heading
+position_evidence:
+- place_id: pl-monfalcone
+  section_id: sec-01-06-monfalcone
+  section_path: chapters/01-grado-und-monfalcone/sections/06-monfalcone.md
+  quote: Monfalcone (45°47'N, 13°33'E)
+  origin: manuscript
+  new_position:
+    lat: 45.78333
+    lon: 13.55
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 1.6: Monfalcone (45°47''N, 13°33''E).
+      Auf ganze Bogenminuten gerundeter Übersichtspunkt; keine neue externe Positionsbestätigung
+      und kein Ansteuerungswegpunkt.'
+- place_id: pl-triest
+  section_id: sec-02-02-porto-di-trieste
+  section_path: chapters/02-triest/sections/02-porto-di-trieste.md
+  quote: Triest (45°39'N, 13°46'E)
+  origin: manuscript
+  new_position:
+    lat: 45.65
+    lon: 13.76667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 2.2: Triest (45°39''N, 13°46''E). Auf
+      ganze Bogenminuten gerundeter Übersichtspunkt; keine neue externe Positionsbestätigung
+      und kein Ansteuerungswegpunkt.'
+- place_id: pl-koperski-zaliv
+  section_id: sec-03-01-koperski-zaliv
+  section_path: chapters/03-koper-und-izola/sections/01-koperski-zaliv.md
+  quote: Koperski zaliv (italienisch Baia di Capodistria, 45°33'N, 13°40'E)
+  origin: manuscript
+  new_position:
+    lat: 45.55
+    lon: 13.66667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 3.1: Koperski zaliv (italienisch Baia
+      di Capodistria, 45°33''N, 13°40''E). Auf ganze Bogenminuten gerundeter Übersichtspunkt;
+      keine neue externe Positionsbestätigung und kein Ansteuerungswegpunkt.'
+- place_id: pl-koper
+  section_id: sec-03-02-koper
+  section_path: chapters/03-koper-und-izola/sections/02-koper.md
+  quote: Koper (italienisch Capodistria, 45°33'N, 13°44'E)
+  origin: manuscript
+  new_position:
+    lat: 45.55
+    lon: 13.73333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 3.2: Koper (italienisch Capodistria,
+      45°33''N, 13°44''E). Auf ganze Bogenminuten gerundeter Übersichtspunkt; keine
+      neue externe Positionsbestätigung und kein Ansteuerungswegpunkt.'
+- place_id: pl-piranski-zaliv
+  section_id: sec-04-01-piranski-zaliv
+  section_path: chapters/04-piran-und-portoroz/sections/01-piranski-zaliv.md
+  quote: Piranski zaliv (italienisch Baia di Pirano, 45°30'N, 13°34'E)
+  origin: manuscript
+  new_position:
+    lat: 45.5
+    lon: 13.56667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 4.1: Piranski zaliv (italienisch Baia
+      di Pirano, 45°30''N, 13°34''E). Auf ganze Bogenminuten gerundeter Übersichtspunkt;
+      keine neue externe Positionsbestätigung und kein Ansteuerungswegpunkt.'
+- place_id: pl-piran
+  section_id: sec-04-02-piran
+  section_path: chapters/04-piran-und-portoroz/sections/02-piran.md
+  quote: Piran (italienisch Pirano, 45°32'N, 13°34'E)
+  origin: manuscript
+  new_position:
+    lat: 45.53333
+    lon: 13.56667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 4.2: Piran (italienisch Pirano, 45°32''N,
+      13°34''E). Auf ganze Bogenminuten gerundeter Übersichtspunkt; keine neue externe
+      Positionsbestätigung und kein Ansteuerungswegpunkt.'
+- place_id: pl-rt-gornja-savudrija
+  section_id: sec-05-01-rt-savudrija
+  section_path: chapters/05-umag-und-novigrad/sections/01-rt-savudrija.md
+  quote: Rt Gornja Savudrija (italienisch Capo Salvore, 45°30'N, 13°30'E)
+  origin: manuscript
+  new_position:
+    lat: 45.5
+    lon: 13.5
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 5.1: Rt Gornja Savudrija (italienisch
+      Capo Salvore, 45°30''N, 13°30''E). Auf ganze Bogenminuten gerundeter Übersichtspunkt;
+      keine neue externe Positionsbestätigung und kein Ansteuerungswegpunkt.'
+- place_id: pl-luka-novigrad
+  section_id: sec-05-04-novigrad
+  section_path: chapters/05-umag-und-novigrad/sections/04-novigrad.md
+  quote: Novigrad (italienisch Cittanova, 45°19'N, 13°34'E)
+  origin: manuscript
+  new_position:
+    lat: 45.31667
+    lon: 13.56667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 5.4: Novigrad (italienisch Cittanova,
+      45°19''N, 13°34''E). Auf ganze Bogenminuten gerundeter Übersichtspunkt; keine
+      neue externe Positionsbestätigung und kein Ansteuerungswegpunkt.'
+- place_id: pl-rt-zub
+  section_id: sec-06-01-kueste-von-rt-zub-bis-porec
+  section_path: chapters/06-porec/sections/01-kueste-von-rt-zub-bis-porec.md
+  quote: Rt Zub (italienisch Dente, 45°18'N, 13°34'E)
+  origin: manuscript
+  new_position:
+    lat: 45.3
+    lon: 13.56667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 6.1: Rt Zub (italienisch Dente, 45°18''N,
+      13°34''E). Auf ganze Bogenminuten gerundeter Übersichtspunkt; keine neue externe
+      Positionsbestätigung und kein Ansteuerungswegpunkt.'
+- place_id: pl-limski-kanal
+  section_id: sec-07-01-limski-kanal
+  section_path: chapters/07-rovinj/sections/01-limski-kanal.md
+  quote: Limski kanal (45°07'N, 13°36'E)
+  origin: manuscript
+  new_position:
+    lat: 45.11667
+    lon: 13.6
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 7.1: Limski kanal (45°07''N, 13°36''E).
+      Auf ganze Bogenminuten gerundeter Übersichtspunkt; keine neue externe Positionsbestätigung
+      und kein Ansteuerungswegpunkt.'
+- place_id: pl-rovinj
+  section_id: sec-07-02-luka-rovinj
+  section_path: chapters/07-rovinj/sections/02-luka-rovinj.md
+  quote: Rovinj (italienisch Rovigno, 45°05'N, 13°38'E)
+  origin: manuscript
+  new_position:
+    lat: 45.08333
+    lon: 13.63333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 7.2: Rovinj (italienisch Rovigno, 45°05''N,
+      13°38''E). Auf ganze Bogenminuten gerundeter Übersichtspunkt; keine neue externe
+      Positionsbestätigung und kein Ansteuerungswegpunkt.'
+- place_id: pl-rt-korente
+  section_id: sec-07-03-rt-korente-bis-rt-barbariga
+  section_path: chapters/07-rovinj/sections/03-rt-korente-bis-rt-barbariga.md
+  quote: Rt Korente (45°04'N, 13°38'E)
+  origin: manuscript
+  new_position:
+    lat: 45.06667
+    lon: 13.63333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 7.3: Rt Korente (45°04''N, 13°38''E).
+      Auf ganze Bogenminuten gerundeter Übersichtspunkt; keine neue externe Positionsbestätigung
+      und kein Ansteuerungswegpunkt.'
+- place_id: pl-brijuni
+  section_id: sec-08-01-brijuni
+  section_path: chapters/08-brijuni-und-fazanski-kanal/sections/01-brijuni.md
+  quote: Brijuni (italienisch Brioni, 44°55'N, 13°45'E)
+  origin: manuscript
+  new_position:
+    lat: 44.91667
+    lon: 13.75
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 8.1: Brijuni (italienisch Brioni, 44°55''N,
+      13°45''E). Auf ganze Bogenminuten gerundeter Übersichtspunkt; keine neue externe
+      Positionsbestätigung und kein Ansteuerungswegpunkt.'
+- place_id: pl-fazanski-kanal
+  section_id: sec-08-02-fazanski-kanal
+  section_path: chapters/08-brijuni-und-fazanski-kanal/sections/02-fazanski-kanal.md
+  quote: Fažanski kanal (44°53'N, 13°48'E)
+  origin: manuscript
+  new_position:
+    lat: 44.88333
+    lon: 13.8
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 8.2: Fažanski kanal (44°53''N, 13°48''E).
+      Auf ganze Bogenminuten gerundeter Übersichtspunkt; keine neue externe Positionsbestätigung
+      und kein Ansteuerungswegpunkt.'
+- place_id: pl-luka-pula
+  section_id: sec-09-01-ueberblick
+  section_path: chapters/09-pula/sections/01-ueberblick.md
+  quote: Luka Pula (44°53'N, 13°48'E)
+  origin: manuscript
+  new_position:
+    lat: 44.88333
+    lon: 13.8
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 9.1: Luka Pula (44°53''N, 13°48''E).
+      Auf ganze Bogenminuten gerundeter Übersichtspunkt; keine neue externe Positionsbestätigung
+      und kein Ansteuerungswegpunkt.'
+- place_id: pl-rt-marlera
+  section_id: sec-10-04-rt-marlera
+  section_path: chapters/10-medulin-und-kap-kamenjak/sections/04-rt-marlera.md
+  quote: Rt Marlera (44°48'N, 14°00'E)
+  origin: manuscript
+  new_position:
+    lat: 44.8
+    lon: 14.0
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 10.4: Rt Marlera (44°48''N, 14°00''E).
+      Auf ganze Bogenminuten gerundeter Übersichtspunkt; keine neue externe Positionsbestätigung
+      und kein Ansteuerungswegpunkt.'
+missing_positions:
+- place_id: pl-golf-von-triest
+  name: Golf von Triest
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-porto-nogaro
+  name: Porto Nogaro
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-porto-san-vito
+  name: Porto San Vito
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-lega-navale-italiana-grado
+  name: Lega Navale Italiana (Grado)
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-darsena-san-marco
+  name: Darsena San Marco
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-porto-mandracchio
+  name: Porto Mandracchio
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-marina-di-aquileia
+  name: Marina di Aquileia
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-golfo-di-panzano
+  name: Golfo di Panzano
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-duino
+  name: Duino
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-marina-hannibal
+  name: Marina Hannibal
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-marina-lepanto
+  name: Marina Lepanto
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-darsena-nautec
+  name: Darsena Nautec
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-miramare
+  name: Miramare
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-valle-grignano
+  name: Valle Grignano
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-barcola
+  name: Barcola
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-porto-franco-vecchio
+  name: Porto Franco Vecchio
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-porto-doganale
+  name: Porto Doganale
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-porto-franco-nuovo
+  name: Porto Franco Nuovo
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-baia-di-muggia
+  name: Baia di Muggia
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-muggia
+  name: Muggia
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-marina-san-giusto
+  name: Marina San Giusto
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-bacino-sacchetta
+  name: Bacino Sacchetta
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-porto-san-rocco
+  name: Porto San Rocco
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-marina-koper
+  name: Marina Koper
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-marina-izola
+  name: Marina Izola
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-stadthafen-piran
+  name: Stadthafen Piran
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-portoroz
+  name: Portorož
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-marina-portoroz
+  name: Marina Portorož
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-aci-marina-umag
+  name: ACI Marina Umag
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-luka-dajla
+  name: Luka Dajla
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-marina-nautica
+  name: Marina Nautica
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-marina-porec
+  name: Marina Poreč
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-marina-cervar-porat
+  name: Marina Červar-Porat
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-marina-parentium
+  name: Marina Parentium
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-zelena-laguna
+  name: Zelena laguna
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-marina-funtana
+  name: Marina Funtana
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-marina-vrsar
+  name: Marina Vrsar
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-vrsar
+  name: Vrsar
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-uvala-busoja
+  name: Uvala Busoja
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-aci-marina-rovinj
+  name: ACI Marina Rovinj
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-stadthafen-rovinj
+  name: Stadthafen Rovinj
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-sveta-katarina
+  name: Sveta Katarina
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-banjole
+  name: Banjole
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-rt-barbariga
+  name: Rt Barbariga
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-veli-brijun
+  name: Veli Brijun
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-mali-brijun
+  name: Mali Brijun
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-hafen-von-veli-brijun
+  name: Hafen von Veli Brijun
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-uvala-sv-nikola
+  name: Uvala Sv. Nikola
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-sveti-jerolim
+  name: Sveti Jerolim
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-kozada
+  name: Kozada
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-luka-fazana
+  name: Luka Fažana
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-aci-marina-pula
+  name: ACI Marina Pula
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-marina-polesana
+  name: Marina Polesana
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-marina-veruda
+  name: Marina Veruda
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-bucht-veruda
+  name: Bucht Veruda
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-uvala-kanalic
+  name: Uvala Kanalić
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-hrid-porer
+  name: Hrid Porer
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-plicina-albanez
+  name: Plićina Albanež
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-medulinski-zaljev
+  name: Medulinski zaljev
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-fenera
+  name: Fenera
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-ankerplatz-bei-fenera
+  name: Ankerplatz bei Fenera
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-aci-marina-pomer
+  name: ACI Marina Pomer
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-marina-porto-volme
+  name: Marina Porto Volme
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.
+- place_id: pl-medulin
+  name: Medulin
+  status: missing
+  reason: Keine eindeutig zugehörige eigene Koordinate im vorhandenen Manuskript.
+    Keine Stadt-, Hafenzufahrts- oder Nachbarposition ersatzweise verwendet.

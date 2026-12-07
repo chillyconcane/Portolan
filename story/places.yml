@@ -1,5 +1,3 @@
-# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen;
-# Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm). Keine Positionen für Inseln, Kanäle, Buchten und Regionen.
 places:
 - id: pl-grado
   name: Grado
@@ -15,7 +13,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 20.4, S. 466, PDF-S. 471: 45°40''N, 13°23''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 20.4, S. 466, PDF-S. 471: 45°40''N,
+      13°23''E; Quellenabgleich 05.12.2026'
 - id: pl-porto-buso
   name: Porto Buso
   kind: Hafen
@@ -27,7 +26,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 20.3, S. 465, PDF-S. 470: 45°43''N, 13°15''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 20.3, S. 465, PDF-S. 470: 45°43''N,
+      13°15''E; Quellenabgleich 05.12.2026'
 - id: pl-punta-sdobba
   name: Punta Sdobba
   kind: Kap
@@ -40,7 +40,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 20.5, S. 466, PDF-S. 471: 45°43''N, 13°33''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 20.5, S. 466, PDF-S. 471: 45°43''N,
+      13°33''E; Quellenabgleich 05.12.2026'
 - id: pl-sistiana
   name: Sistiana
   kind: Ort
@@ -52,7 +53,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 20.7, S. 468, PDF-S. 473: 45°46''N, 13°38''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 20.7, S. 468, PDF-S. 473: 45°46''N,
+      13°38''E; Quellenabgleich 05.12.2026'
 - id: pl-izola
   name: Izola
   kind: Ort
@@ -65,19 +67,28 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 20.18, S. 473, PDF-S. 478: 45°32''N, 13°39''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 20.18, S. 473, PDF-S. 478: 45°32''N,
+      13°39''E; Quellenabgleich 05.12.2026'
+  aliases:
+  - Isola
 - id: pl-luka-umag
   name: Luka Umag
   kind: Hafen
   sections:
   - sec-05-02-umag
+  - sec-05-01-rt-savudrija
+  - sec-05-04-novigrad
+  - sec-05-05-luka-mirna
   position:
     lat: 45.43333
     lon: 13.51667
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 20.17, S. 472, PDF-S. 477: 45°26''N, 13°31''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 20.17, S. 472, PDF-S. 477: 45°26''N,
+      13°31''E; Quellenabgleich 05.12.2026'
+  aliases:
+  - Umag
 - id: pl-rt-dajla
   name: Rt Dajla
   kind: Kap
@@ -89,7 +100,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 20.17, S. 472, PDF-S. 477: 45°21''N, 13°32''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 20.17, S. 472, PDF-S. 477: 45°21''N,
+      13°32''E; Quellenabgleich 05.12.2026'
 - id: pl-luka-mirna
   name: Luka Mirna
   kind: Hafen
@@ -101,19 +113,27 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 20.16, S. 472, PDF-S. 477: 45°18''N, 13°34''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 20.16, S. 472, PDF-S. 477: 45°18''N,
+      13°34''E; Quellenabgleich 05.12.2026'
+  aliases:
+  - Porto Quieto
 - id: pl-luka-porec
   name: Luka Poreč
   kind: Hafen
   sections:
   - sec-06-02-luka-porec
+  - sec-06-01-kueste-von-rt-zub-bis-porec
+  - sec-06-03-kueste-von-porec-bis-zum-limski-kanal
   position:
     lat: 45.23333
     lon: 13.58333
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 20.15, S. 471, PDF-S. 476: 45°14''N, 13°35''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 20.15, S. 471, PDF-S. 476: 45°14''N,
+      13°35''E; Quellenabgleich 05.12.2026'
+  aliases:
+  - Poreč
 - id: pl-limski-kanal
   name: Limski kanal
   kind: Kanal
@@ -121,6 +141,15 @@ places:
   - sec-06-03-kueste-von-porec-bis-zum-limski-kanal
   - sec-07-01-limski-kanal
   - sec-07-03-rt-korente-bis-rt-barbariga
+  position:
+    lat: 45.11667
+    lon: 13.6
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 7.1: Limski kanal (45°07''N, 13°36''E).
+      Auf ganze Bogenminuten gerundeter Übersichtspunkt; keine neue externe Positionsbestätigung
+      und kein Ansteuerungswegpunkt.'
 - id: pl-rt-kamenjak
   name: Rt Kamenjak
   kind: Kap
@@ -129,16 +158,711 @@ places:
   - sec-09-02-ansteuerung
   - sec-10-02-rt-kamenjak
   - sec-10-03-medulinski-zaljev
+  - sec-10-04-rt-marlera
   position:
     lat: 44.76667
     lon: 13.91667
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 20.9, S. 469, PDF-S. 474: 44°46''N, 13°55''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 20.9, S. 469, PDF-S. 474: 44°46''N,
+      13°55''E; Quellenabgleich 05.12.2026'
+  aliases:
+  - Kap Kamenjak
 - id: pl-fazanski-kanal
   name: Fažanski kanal
   kind: Kanal
   sections:
   - sec-08-01-brijuni
   - sec-08-02-fazanski-kanal
+  position:
+    lat: 44.88333
+    lon: 13.8
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 8.2: Fažanski kanal (44°53''N, 13°48''E).
+      Auf ganze Bogenminuten gerundeter Übersichtspunkt; keine neue externe Positionsbestätigung
+      und kein Ansteuerungswegpunkt.'
+- id: pl-golf-von-triest
+  name: Golf von Triest
+  kind: Bucht
+  sections:
+  - sec-01-01-ueberblick
+  - sec-02-02-porto-di-trieste
+  - sec-03-02-koper
+  - sec-03-04-anlaufen-sloweniens
+  aliases:
+  - Tržaški zaliv
+  short: Im Band als Bucht im Abschnitt 1.1 behandelt.
+- id: pl-porto-nogaro
+  name: Porto Nogaro
+  kind: Hafen
+  sections:
+  - sec-01-02-porto-buso
+  short: Im Band als Hafen im Abschnitt 1.2 behandelt.
+- id: pl-porto-san-vito
+  name: Porto San Vito
+  kind: Liegeplatzanlage
+  sections:
+  - sec-01-03-grado
+  short: Im Band als Liegeplatzanlage im Abschnitt 1.3 behandelt.
+- id: pl-lega-navale-italiana-grado
+  name: Lega Navale Italiana (Grado)
+  kind: Liegeplatzanlage
+  sections:
+  - sec-01-03-grado
+  aliases:
+  - Lega Navale Italiana
+  short: Im Band als Liegeplatzanlage im Abschnitt 1.3 behandelt.
+- id: pl-darsena-san-marco
+  name: Darsena San Marco
+  kind: Marina
+  sections:
+  - sec-01-03-grado
+  - sec-01-06-monfalcone
+  short: Im Band als Marina im Abschnitt 1.3 behandelt.
+- id: pl-porto-mandracchio
+  name: Porto Mandracchio
+  kind: Hafen
+  sections:
+  - sec-01-03-grado
+  - sec-01-06-monfalcone
+  aliases:
+  - Porto Vecchio di Grado
+  short: Im Band als Hafen im Abschnitt 1.3 behandelt.
+- id: pl-marina-di-aquileia
+  name: Marina di Aquileia
+  kind: Marina
+  sections:
+  - sec-01-03-grado
+  short: Im Band als Marina im Abschnitt 1.3 behandelt.
+- id: pl-golfo-di-panzano
+  name: Golfo di Panzano
+  kind: Bucht
+  sections:
+  - sec-01-05-punta-sdobba-und-golfo-di-panzano
+  - sec-01-06-monfalcone
+  short: Im Band als Bucht im Abschnitt 1.5 behandelt.
+- id: pl-duino
+  name: Duino
+  kind: Ort und Hafen
+  sections:
+  - sec-01-05-punta-sdobba-und-golfo-di-panzano
+  - sec-01-06-monfalcone
+  - sec-02-02-porto-di-trieste
+  short: Im Band als Ort und Hafen im Abschnitt 1.5 behandelt.
+- id: pl-monfalcone
+  name: Monfalcone
+  kind: Ort und Hafen
+  sections:
+  - sec-01-06-monfalcone
+  position:
+    lat: 45.78333
+    lon: 13.55
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 1.6: Monfalcone (45°47''N, 13°33''E).
+      Auf ganze Bogenminuten gerundeter Übersichtspunkt; keine neue externe Positionsbestätigung
+      und kein Ansteuerungswegpunkt.'
+  short: Im Band als Ort und Hafen im Abschnitt 1.6 behandelt.
+- id: pl-marina-hannibal
+  name: Marina Hannibal
+  kind: Marina
+  sections:
+  - sec-01-06-monfalcone
+  aliases:
+  - Marina Monfalcone
+  short: Im Band als Marina im Abschnitt 1.6 behandelt.
+- id: pl-marina-lepanto
+  name: Marina Lepanto
+  kind: Marina
+  sections:
+  - sec-01-06-monfalcone
+  short: Im Band als Marina im Abschnitt 1.6 behandelt.
+- id: pl-darsena-nautec
+  name: Darsena Nautec
+  kind: Marina
+  sections:
+  - sec-01-06-monfalcone
+  short: Im Band als Marina im Abschnitt 1.6 behandelt.
+- id: pl-miramare
+  name: Miramare
+  kind: Küstenpunkt
+  sections:
+  - sec-02-01-sistiana-bis-barcola
+  short: Im Band als Küstenpunkt im Abschnitt 2.1 behandelt.
+- id: pl-valle-grignano
+  name: Valle Grignano
+  kind: Hafen
+  sections:
+  - sec-02-01-sistiana-bis-barcola
+  short: Im Band als Hafen im Abschnitt 2.1 behandelt.
+- id: pl-barcola
+  name: Barcola
+  kind: Hafen
+  sections:
+  - sec-02-01-sistiana-bis-barcola
+  short: Im Band als Hafen im Abschnitt 2.1 behandelt.
+- id: pl-triest
+  name: Triest
+  kind: Ort und Hafen
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-06-monfalcone
+  - sec-02-01-sistiana-bis-barcola
+  - sec-02-02-porto-di-trieste
+  - sec-02-03-baia-di-muggia
+  - sec-03-02-koper
+  - sec-10-01-westkueste-istriens-im-ueberblick
+  aliases:
+  - Trieste
+  position:
+    lat: 45.65
+    lon: 13.76667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 2.2: Triest (45°39''N, 13°46''E). Auf
+      ganze Bogenminuten gerundeter Übersichtspunkt; keine neue externe Positionsbestätigung
+      und kein Ansteuerungswegpunkt.'
+  short: Im Band als Ort und Hafen im Abschnitt 1.1 behandelt.
+- id: pl-porto-franco-vecchio
+  name: Porto Franco Vecchio
+  kind: Hafenteil
+  sections:
+  - sec-02-02-porto-di-trieste
+  short: Im Band als Hafenteil im Abschnitt 2.2 behandelt.
+- id: pl-porto-doganale
+  name: Porto Doganale
+  kind: Hafenteil
+  sections:
+  - sec-02-02-porto-di-trieste
+  short: Im Band als Hafenteil im Abschnitt 2.2 behandelt.
+- id: pl-porto-franco-nuovo
+  name: Porto Franco Nuovo
+  kind: Hafenteil
+  sections:
+  - sec-02-02-porto-di-trieste
+  short: Im Band als Hafenteil im Abschnitt 2.2 behandelt.
+- id: pl-baia-di-muggia
+  name: Baia di Muggia
+  kind: Bucht
+  sections:
+  - sec-02-02-porto-di-trieste
+  - sec-02-03-baia-di-muggia
+  short: Im Band als Bucht im Abschnitt 2.2 behandelt.
+- id: pl-muggia
+  name: Muggia
+  kind: Ort und Hafen
+  sections:
+  - sec-01-04-kueste-von-grado-bis-punta-sdobba
+  - sec-02-02-porto-di-trieste
+  - sec-02-03-baia-di-muggia
+  short: Im Band als Ort und Hafen im Abschnitt 1.4 behandelt.
+- id: pl-marina-san-giusto
+  name: Marina San Giusto
+  kind: Marina
+  sections:
+  - sec-02-03-baia-di-muggia
+  short: Im Band als Marina im Abschnitt 2.3 behandelt.
+- id: pl-bacino-sacchetta
+  name: Bacino Sacchetta
+  kind: Hafenbecken
+  sections:
+  - sec-02-03-baia-di-muggia
+  short: Im Band als Hafenbecken im Abschnitt 2.3 behandelt.
+- id: pl-porto-san-rocco
+  name: Porto San Rocco
+  kind: Marina
+  sections:
+  - sec-02-03-baia-di-muggia
+  short: Im Band als Marina im Abschnitt 2.3 behandelt.
+- id: pl-koperski-zaliv
+  name: Koperski zaliv
+  kind: Bucht
+  sections:
+  - sec-03-01-koperski-zaliv
+  aliases:
+  - Baia di Capodistria
+  position:
+    lat: 45.55
+    lon: 13.66667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 3.1: Koperski zaliv (italienisch Baia
+      di Capodistria, 45°33''N, 13°40''E). Auf ganze Bogenminuten gerundeter Übersichtspunkt;
+      keine neue externe Positionsbestätigung und kein Ansteuerungswegpunkt.'
+  short: Im Band als Bucht im Abschnitt 3.1 behandelt.
+- id: pl-koper
+  name: Koper
+  kind: Ort und Hafen
+  sections:
+  - sec-03-01-koperski-zaliv
+  - sec-03-02-koper
+  - sec-03-04-anlaufen-sloweniens
+  - sec-05-01-rt-savudrija
+  aliases:
+  - Capodistria
+  position:
+    lat: 45.55
+    lon: 13.73333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 3.2: Koper (italienisch Capodistria,
+      45°33''N, 13°44''E). Auf ganze Bogenminuten gerundeter Übersichtspunkt; keine
+      neue externe Positionsbestätigung und kein Ansteuerungswegpunkt.'
+  short: Im Band als Ort und Hafen im Abschnitt 3.1 behandelt.
+- id: pl-marina-koper
+  name: Marina Koper
+  kind: Marina
+  sections:
+  - sec-03-04-anlaufen-sloweniens
+  short: Im Band als Marina im Abschnitt 3.4 behandelt.
+- id: pl-marina-izola
+  name: Marina Izola
+  kind: Marina
+  sections:
+  - sec-03-04-anlaufen-sloweniens
+  short: Im Band als Marina im Abschnitt 3.4 behandelt.
+- id: pl-piranski-zaliv
+  name: Piranski zaliv
+  kind: Bucht
+  sections:
+  - sec-03-04-anlaufen-sloweniens
+  - sec-04-01-piranski-zaliv
+  - sec-04-03-portoroz
+  aliases:
+  - Baia di Pirano
+  position:
+    lat: 45.5
+    lon: 13.56667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 4.1: Piranski zaliv (italienisch Baia
+      di Pirano, 45°30''N, 13°34''E). Auf ganze Bogenminuten gerundeter Übersichtspunkt;
+      keine neue externe Positionsbestätigung und kein Ansteuerungswegpunkt.'
+  short: Im Band als Bucht im Abschnitt 3.4 behandelt.
+- id: pl-piran
+  name: Piran
+  kind: Ort
+  sections:
+  - sec-04-01-piranski-zaliv
+  - sec-04-02-piran
+  - sec-04-03-portoroz
+  aliases:
+  - Pirano
+  position:
+    lat: 45.53333
+    lon: 13.56667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 4.2: Piran (italienisch Pirano, 45°32''N,
+      13°34''E). Auf ganze Bogenminuten gerundeter Übersichtspunkt; keine neue externe
+      Positionsbestätigung und kein Ansteuerungswegpunkt.'
+  short: Im Band als Ort im Abschnitt 4.1 behandelt.
+- id: pl-stadthafen-piran
+  name: Stadthafen Piran
+  kind: Hafen
+  sections:
+  - sec-04-03-portoroz
+  short: Im Band als Hafen im Abschnitt 4.3 behandelt.
+- id: pl-portoroz
+  name: Portorož
+  kind: Ort und Hafen
+  sections:
+  - sec-04-03-portoroz
+  aliases:
+  - Portorose
+  short: Im Band als Ort und Hafen im Abschnitt 4.3 behandelt.
+- id: pl-marina-portoroz
+  name: Marina Portorož
+  kind: Marina
+  sections:
+  - sec-04-03-portoroz
+  short: Im Band als Marina im Abschnitt 4.3 behandelt.
+- id: pl-rt-gornja-savudrija
+  name: Rt Gornja Savudrija
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  - sec-04-01-piranski-zaliv
+  - sec-05-01-rt-savudrija
+  aliases:
+  - Rt Savudrija
+  - Capo Salvore
+  position:
+    lat: 45.5
+    lon: 13.5
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 5.1: Rt Gornja Savudrija (italienisch
+      Capo Salvore, 45°30''N, 13°30''E). Auf ganze Bogenminuten gerundeter Übersichtspunkt;
+      keine neue externe Positionsbestätigung und kein Ansteuerungswegpunkt.'
+  short: Im Band als Kap im Abschnitt 1.1 behandelt.
+- id: pl-aci-marina-umag
+  name: ACI Marina Umag
+  kind: Marina
+  sections:
+  - sec-05-02-umag
+  - sec-05-05-luka-mirna
+  short: Im Band als Marina im Abschnitt 5.2 behandelt.
+- id: pl-luka-dajla
+  name: Luka Dajla
+  kind: Bucht und Ankerplatz
+  sections:
+  - sec-05-03-luka-dajla
+  short: Im Band als Bucht und Ankerplatz im Abschnitt 5.3 behandelt.
+- id: pl-luka-novigrad
+  name: Luka Novigrad
+  kind: Hafen
+  sections:
+  - sec-05-03-luka-dajla
+  - sec-05-04-novigrad
+  - sec-05-05-luka-mirna
+  aliases:
+  - Novigrad
+  - Cittanova
+  position:
+    lat: 45.31667
+    lon: 13.56667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 5.4: Novigrad (italienisch Cittanova,
+      45°19''N, 13°34''E). Auf ganze Bogenminuten gerundeter Übersichtspunkt; keine
+      neue externe Positionsbestätigung und kein Ansteuerungswegpunkt.'
+  short: Im Band als Hafen im Abschnitt 5.3 behandelt.
+- id: pl-marina-nautica
+  name: Marina Nautica
+  kind: Marina
+  sections:
+  - sec-05-04-novigrad
+  - sec-05-05-luka-mirna
+  aliases:
+  - Marina Nautica (Novigrad)
+  short: Im Band als Marina im Abschnitt 5.4 behandelt.
+- id: pl-rt-zub
+  name: Rt Zub
+  kind: Kap
+  sections:
+  - sec-05-05-luka-mirna
+  - sec-06-01-kueste-von-rt-zub-bis-porec
+  aliases:
+  - Dente
+  position:
+    lat: 45.3
+    lon: 13.56667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 6.1: Rt Zub (italienisch Dente, 45°18''N,
+      13°34''E). Auf ganze Bogenminuten gerundeter Übersichtspunkt; keine neue externe
+      Positionsbestätigung und kein Ansteuerungswegpunkt.'
+  short: Im Band als Kap im Abschnitt 5.5 behandelt.
+- id: pl-marina-porec
+  name: Marina Poreč
+  kind: Marina
+  sections:
+  - sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  short: Im Band als Marina im Abschnitt 6.3 behandelt.
+- id: pl-marina-cervar-porat
+  name: Marina Červar-Porat
+  kind: Marina
+  sections:
+  - sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  aliases:
+  - Červar Porat
+  short: Im Band als Marina im Abschnitt 6.3 behandelt.
+- id: pl-marina-parentium
+  name: Marina Parentium
+  kind: Marina
+  sections:
+  - sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  short: Im Band als Marina im Abschnitt 6.3 behandelt.
+- id: pl-zelena-laguna
+  name: Zelena laguna
+  kind: Bucht
+  sections:
+  - sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  short: Im Band als Bucht im Abschnitt 6.3 behandelt.
+- id: pl-marina-funtana
+  name: Marina Funtana
+  kind: Marina
+  sections:
+  - sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  short: Im Band als Marina im Abschnitt 6.3 behandelt.
+- id: pl-marina-vrsar
+  name: Marina Vrsar
+  kind: Marina
+  sections:
+  - sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  short: Im Band als Marina im Abschnitt 6.3 behandelt.
+- id: pl-vrsar
+  name: Vrsar
+  kind: Ort und Hafen
+  sections:
+  - sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  short: Im Band als Ort und Hafen im Abschnitt 6.3 behandelt.
+- id: pl-uvala-busoja
+  name: Uvala Busoja
+  kind: Bucht
+  sections:
+  - sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  short: Im Band als Bucht im Abschnitt 6.3 behandelt.
+- id: pl-rovinj
+  name: Rovinj
+  kind: Ort und Hafen
+  sections:
+  - sec-07-01-limski-kanal
+  - sec-07-02-luka-rovinj
+  - sec-07-03-rt-korente-bis-rt-barbariga
+  aliases:
+  - Rovigno
+  position:
+    lat: 45.08333
+    lon: 13.63333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 7.2: Rovinj (italienisch Rovigno, 45°05''N,
+      13°38''E). Auf ganze Bogenminuten gerundeter Übersichtspunkt; keine neue externe
+      Positionsbestätigung und kein Ansteuerungswegpunkt.'
+  short: Im Band als Ort und Hafen im Abschnitt 7.1 behandelt.
+- id: pl-aci-marina-rovinj
+  name: ACI Marina Rovinj
+  kind: Marina
+  sections:
+  - sec-07-03-rt-korente-bis-rt-barbariga
+  short: Im Band als Marina im Abschnitt 7.3 behandelt.
+- id: pl-stadthafen-rovinj
+  name: Stadthafen Rovinj
+  kind: Hafen
+  sections:
+  - sec-07-03-rt-korente-bis-rt-barbariga
+  short: Im Band als Hafen im Abschnitt 7.3 behandelt.
+- id: pl-sveta-katarina
+  name: Sveta Katarina
+  kind: Insel
+  sections:
+  - sec-07-02-luka-rovinj
+  - sec-09-03-hafen
+  short: Im Band als Insel im Abschnitt 7.2 behandelt.
+- id: pl-banjole
+  name: Banjole
+  kind: Insel
+  sections:
+  - sec-07-02-luka-rovinj
+  short: Im Band als Insel im Abschnitt 7.2 behandelt.
+- id: pl-rt-korente
+  name: Rt Korente
+  kind: Kap
+  sections:
+  - sec-07-02-luka-rovinj
+  - sec-07-03-rt-korente-bis-rt-barbariga
+  position:
+    lat: 45.06667
+    lon: 13.63333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 7.3: Rt Korente (45°04''N, 13°38''E).
+      Auf ganze Bogenminuten gerundeter Übersichtspunkt; keine neue externe Positionsbestätigung
+      und kein Ansteuerungswegpunkt.'
+  short: Im Band als Kap im Abschnitt 7.2 behandelt.
+- id: pl-rt-barbariga
+  name: Rt Barbariga
+  kind: Kap
+  sections:
+  - sec-07-03-rt-korente-bis-rt-barbariga
+  - sec-08-02-fazanski-kanal
+  - sec-08-03-fazana-und-kueste-bis-rt-barbariga
+  short: Im Band als Kap im Abschnitt 7.3 behandelt.
+- id: pl-brijuni
+  name: Brijuni
+  kind: Inselgruppe
+  sections:
+  - sec-08-01-brijuni
+  - sec-08-02-fazanski-kanal
+  - sec-08-03-fazana-und-kueste-bis-rt-barbariga
+  - sec-09-04-ankern-und-sperrgebiete
+  aliases:
+  - Brioni
+  position:
+    lat: 44.91667
+    lon: 13.75
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 8.1: Brijuni (italienisch Brioni, 44°55''N,
+      13°45''E). Auf ganze Bogenminuten gerundeter Übersichtspunkt; keine neue externe
+      Positionsbestätigung und kein Ansteuerungswegpunkt.'
+  short: Im Band als Inselgruppe im Abschnitt 8.1 behandelt.
+- id: pl-veli-brijun
+  name: Veli Brijun
+  kind: Insel
+  sections:
+  - sec-08-01-brijuni
+  short: Im Band als Insel im Abschnitt 8.1 behandelt.
+- id: pl-mali-brijun
+  name: Mali Brijun
+  kind: Insel
+  sections:
+  - sec-08-01-brijuni
+  short: Im Band als Insel im Abschnitt 8.1 behandelt.
+- id: pl-hafen-von-veli-brijun
+  name: Hafen von Veli Brijun
+  kind: Hafen
+  sections:
+  - sec-08-01-brijuni
+  short: Im Band als Hafen im Abschnitt 8.1 behandelt.
+- id: pl-uvala-sv-nikola
+  name: Uvala Sv. Nikola
+  kind: Bucht und Anlegestelle
+  sections:
+  - sec-08-01-brijuni
+  short: Im Band als Bucht und Anlegestelle im Abschnitt 8.1 behandelt.
+- id: pl-sveti-jerolim
+  name: Sveti Jerolim
+  kind: Insel und Anlegestelle
+  sections:
+  - sec-08-02-fazanski-kanal
+  short: Im Band als Insel und Anlegestelle im Abschnitt 8.2 behandelt.
+- id: pl-kozada
+  name: Kozada
+  kind: Insel und Anlegestelle
+  sections:
+  - sec-08-02-fazanski-kanal
+  short: Im Band als Insel und Anlegestelle im Abschnitt 8.2 behandelt.
+- id: pl-luka-fazana
+  name: Luka Fažana
+  kind: Hafen
+  sections:
+  - sec-08-03-fazana-und-kueste-bis-rt-barbariga
+  aliases:
+  - Fažana
+  short: Im Band als Hafen im Abschnitt 8.3 behandelt.
+- id: pl-luka-pula
+  name: Luka Pula
+  kind: Hafen
+  sections:
+  - sec-09-01-ueberblick
+  - sec-09-02-ansteuerung
+  - sec-09-04-ankern-und-sperrgebiete
+  - sec-10-04-rt-marlera
+  aliases:
+  - Pula
+  position:
+    lat: 44.88333
+    lon: 13.8
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 9.1: Luka Pula (44°53''N, 13°48''E).
+      Auf ganze Bogenminuten gerundeter Übersichtspunkt; keine neue externe Positionsbestätigung
+      und kein Ansteuerungswegpunkt.'
+  short: Im Band als Hafen im Abschnitt 9.1 behandelt.
+- id: pl-aci-marina-pula
+  name: ACI Marina Pula
+  kind: Marina
+  sections:
+  - sec-09-04-ankern-und-sperrgebiete
+  short: Im Band als Marina im Abschnitt 9.4 behandelt.
+- id: pl-marina-polesana
+  name: Marina Polesana
+  kind: Marina
+  sections:
+  - sec-09-04-ankern-und-sperrgebiete
+  short: Im Band als Marina im Abschnitt 9.4 behandelt.
+- id: pl-marina-veruda
+  name: Marina Veruda
+  kind: Marina
+  sections:
+  - sec-09-04-ankern-und-sperrgebiete
+  short: Im Band als Marina im Abschnitt 9.4 behandelt.
+- id: pl-bucht-veruda
+  name: Bucht Veruda
+  kind: Bucht
+  sections:
+  - sec-09-04-ankern-und-sperrgebiete
+  short: Im Band als Bucht im Abschnitt 9.4 behandelt.
+- id: pl-uvala-kanalic
+  name: Uvala Kanalić
+  kind: Bucht und Ankerplatz
+  sections:
+  - sec-09-04-ankern-und-sperrgebiete
+  short: Im Band als Bucht und Ankerplatz im Abschnitt 9.4 behandelt.
+- id: pl-hrid-porer
+  name: Hrid Porer
+  kind: Felsen und Leuchtfeuer
+  sections:
+  - sec-10-02-rt-kamenjak
+  short: Im Band als Felsen und Leuchtfeuer im Abschnitt 10.2 behandelt.
+- id: pl-plicina-albanez
+  name: Plićina Albanež
+  kind: Untiefe
+  sections:
+  - sec-10-02-rt-kamenjak
+  short: Im Band als Untiefe im Abschnitt 10.2 behandelt.
+- id: pl-medulinski-zaljev
+  name: Medulinski zaljev
+  kind: Bucht
+  sections:
+  - sec-10-03-medulinski-zaljev
+  - sec-10-04-rt-marlera
+  short: Im Band als Bucht im Abschnitt 10.3 behandelt.
+- id: pl-fenera
+  name: Fenera
+  kind: Insel
+  sections:
+  - sec-10-03-medulinski-zaljev
+  - sec-10-04-rt-marlera
+  aliases:
+  - Finera
+  short: Im Band als Insel im Abschnitt 10.3 behandelt.
+- id: pl-ankerplatz-bei-fenera
+  name: Ankerplatz bei Fenera
+  kind: Ankerplatz
+  sections:
+  - sec-10-03-medulinski-zaljev
+  short: Im Band als Ankerplatz im Abschnitt 10.3 behandelt.
+- id: pl-rt-marlera
+  name: Rt Marlera
+  kind: Kap
+  sections:
+  - sec-10-03-medulinski-zaljev
+  - sec-10-04-rt-marlera
+  position:
+    lat: 44.8
+    lon: 14.0
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'Im bestehenden Manuskript Abschnitt 10.4: Rt Marlera (44°48''N, 14°00''E).
+      Auf ganze Bogenminuten gerundeter Übersichtspunkt; keine neue externe Positionsbestätigung
+      und kein Ansteuerungswegpunkt.'
+  short: Im Band als Kap im Abschnitt 10.3 behandelt.
+- id: pl-aci-marina-pomer
+  name: ACI Marina Pomer
+  kind: Marina
+  sections:
+  - sec-10-04-rt-marlera
+  short: Im Band als Marina im Abschnitt 10.4 behandelt.
+- id: pl-marina-porto-volme
+  name: Marina Porto Volme
+  kind: Marina
+  sections:
+  - sec-10-04-rt-marlera
+  short: Im Band als Marina im Abschnitt 10.4 behandelt.
+- id: pl-medulin
+  name: Medulin
+  kind: Ort
+  sections:
+  - sec-10-04-rt-marlera
+  short: Im Band als Ort im Abschnitt 10.4 behandelt.
