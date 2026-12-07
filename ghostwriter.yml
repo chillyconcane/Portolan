@@ -59,7 +59,7 @@ updates:
 changes:
   auto_merge: false
 typesetting:
-  page_size: a5
+  page_size: a4
   font: serif
   font_size: 11
   title_page: true
