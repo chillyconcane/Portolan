@@ -2981,9 +2981,9 @@ auftraege:
     serie: ser-revier-adria
     betroffenheit: bestaetigt
     pruefstatus: teilweise_geprueft
-    restfrage: 'Tatsächliche örtliche Aussagen in4.2/6.4/10.4 identifiziert: Zadar, Sali/Božava, Primošten. Grenzübergangsstatus,
-      Saison, Abfertigungsstelle und Verbindung zur allgemeinen Matrix bleiben offen. Erstinventur aller40Abschnitte;
-      keine vollständige EU-/Grenzprüfung.'
+    restfrage: 'Ortsgliederung aller zehn Kapitel umgesetzt und in #1248 gespeichert;89Positionslücken sowie örtliche
+      Grenz-/Abfertigungsprüfung weiterhin offen. Hafenangaben jetzt über Orts-/Unterabschnittszuordnung auffindbar.
+      Keine vollständige EU-/Grenzprüfung.'
     lokale_vormerkung:
       status: uebernommen
       datum: '2026-12-07'
@@ -2999,11 +2999,20 @@ auftraege:
     geltungsbereich: EU-Revieranteile Italien, Slowenien und Kroatien sowie Ein-/Ausreisen über EU-/Schengen-Außengrenzen.
       Nationale Regeln für Montenegro, Albanien und Bosnien und Herzegowina bleiben gesondert.
     fachstatus: offen
-    pruefdatum: '2026-12-07'
-    gepruefter_commit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+    pruefdatum: '2026-12-08'
+    gepruefter_commit: a4bb18445b547deb7c3749bbbbda035f12fa4458
     aenderungspaket: https://github.com/chillyconcane/Portolan/pull/1248
     bericht: editorial/initialisierung-2026-12-07.md
     befundliste: editorial/initialisierung-2026-12-07.yml
+    ortsgliederung:
+      status: umgesetzt
+      datum: '2026-12-08'
+      bericht: editorial/ortsgliederung-2026-12-08.md
+      buch_orte: 135
+      genaue_zuordnungen: 150
+      textpositionen: 46
+      positionsluecken: 89
+      positionsbestaetigung: keine neue Bestätigung
   - buchbranch: buch/test-sueddalmatien
     titel: Süddalmatien
     serie: ser-revier-adria
