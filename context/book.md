@@ -1,8 +1,8 @@
 ---
-source_commit: 4098fdbcc4a34a9faa7e5fab03ee9a9c03088c2d
-source_digest: d04987ce38205238d3b15f7f161cc291b0cb91a4257c4784e4ef95cec539e999
+source_commit: b4b1c8be05f379e599de0bd54dcb21bb794b4950
+source_digest: dc925e187f8cf4449b90a45ff6a12734729c1d455c185f6341c9016c3f46e0e0
 ---
 
-Überblick Cabo Trafalgar bis Cabo de Palos mit Wetter, Strom/Wasserstand, nautischen Informationen, Formalitäten und Schutzgebieten; keine Hafenansteuerungsanleitung. Nachprüfung ergänzt Seegrenzstellen, AEAT-Zollgrundlagen, bedingte Gibraltar-Übergangsregel, SAR-Verzeichnis und Genehmigung Maro-Cerro Gordo. Sechs Fachgruppen weiter teilweise offen; keine neue vollständige VTS-/NAVTEX- oder Schutzgebietsprüfung. Crew, Flagge, Ansässigkeit, Zoll und Betriebsphase bleiben getrennt. Bestehende nautische Quellenstände unverändert.
+Costa del Sol – Reviergrundlagen zwischen Cabo Trafalgar und Cabo de Palos. Quellenabgleich 07.12.2026: vier Abschnitte 4.1/4.5/5.1/5.2 ergänzt. Zwei von sechs Gruppen im dargestellten Umfang erledigt: veröffentlichte Wetterfunkpläne und gemeinsame EU-Zollbedingungen. Vier offen: heutiger GIBREP/VTS-Vollplan, örtliche spanische Yacht-Grenzabfertigung, Gibraltar-Yachtverfahren/endgültige Zollphase, Schutzgebietszonen. Keine Veröffentlichung, Übernahme oder neue Satz-/Druckkontrolle.
 
-Aktueller Restpunktbericht: editorial/restpunkte-umgebung-2026-12-07.md. Quellenverzeichnis: 28 Einträge. Keine neue Freigabe.
+Aktueller Bericht: editorial/costa-quellenabgleich-2026-12-07.md

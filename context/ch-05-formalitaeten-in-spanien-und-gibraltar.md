@@ -1,8 +1,8 @@
 ---
-source_commit: 4098fdbcc4a34a9faa7e5fab03ee9a9c03088c2d
-source_digest: ee09d36faec5208829cb81803167b67d89a8a310e9915f483528c4035327e2f1
+source_commit: b4b1c8be05f379e599de0bd54dcb21bb794b4950
+source_digest: 0ef927dd96fa2ae2de7f3691da15166652353f1547d2e02b5a144010d173b0d2
 ---
 
-Personenrechte und Route getrennt von Yachtflagge, Befähigung, Ansässigkeit, Zoll und IEDMT. Amtliche Seegrenzstellenliste Oktober2026 ergänzt ohne Garantie privater Yacht-Abfertigung am konkreten Liegeplatz. AEAT-Anmeldeformen und reguläre Zollfrist eingegrenzt. Gibraltar-Marina/ASYCUDA-Verfahren getrennt von Abkommensphase; amtliche Yacht-Zollauslegung ausdrücklich an Übergangsphase gebunden. Kein automatischer heutiger grenzenloser Verkehr behauptet. Drei Gruppen weiterhin teilweise offen.
+5.1 konsolidierter Schengener Grenzkodex12.10.2025 und UZK-DA01.11.2026 aus bei Balearen gelesenen Originalen wiederverwendet. Ausnahmehafenunterlagen sowie Zollvoraussetzungen, Nutzer-Ausnahmen und Fristen ergänzt. EU-Zollgruppe im privaten Grundlagenumfang erledigt; örtliche Yacht-Grenzmeldewege und Verkehrsstunden weiter offen. 5.2 vorläufige Abkommensanwendung Gibraltar seit15.07.2026 amtlich bestätigt; endgültige Zollphase und konkreter Yacht-Personen-/Zollablauf weiter offen. Keine pauschale Fristneustart-Zusage. Drei alte Gruppen, davon nun zwei teilweise offen.
 
-Aktueller Restpunktbericht: editorial/restpunkte-umgebung-2026-12-07.md. Quellenverzeichnis: 28 Einträge. Keine neue Freigabe.
+Aktueller Bericht: editorial/costa-quellenabgleich-2026-12-07.md

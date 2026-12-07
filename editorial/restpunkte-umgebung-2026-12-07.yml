@@ -3,70 +3,63 @@ befunde:
   abschnitt: sec-04-01-verkehrstrennungsgebiet-und-meldesystem
   art: fakt
   schweregrad: blockierend
-  befund: 'Fortführung k4-b-001: Vollständiger heutiger yachtbezogener GIBREP-/VTS-Meldeplan
-    weiterhin offen; allgemeine GPA-Seiten und SAR-Plan2024 bestätigen keine vollständige
-    heutige Fahrzeugausnahme.'
-  richtung: NGA2025 und aktuelle allgemeine GPA-Seite sind gelesen. Heute gültigen
-    fahrzeugbezogenen Meldeplan bei den zuständigen Verkehrsdiensten bestätigen; gemeinsamer
-    Hinweis für4.2.
+  befund: GIBREP-Teil durch amtliche IMO-Resolution MSC.300(87) unmittelbar belegt und ergänzt. Vollständige
+    heutige yachtbezogene GIBREP-/Gibraltar-VTS-Anwendbarkeit und Hörwache weiter offen.
+  richtung: Heutige Änderungsstände und getrennten Gibraltar-VTS-Meldeplan bestätigen. Die gelesene IMO-Regel
+    von 2010 ist kein aktueller vollständiger Betriebsplan.
   status: offen
-  quelle: research/quellenabgleich-2026-12-07.md
+  quelle: editorial/costa-quellenabgleich-2026-12-07.md
 - id: b-002
   abschnitt: sec-04-05-seekarten-wetterberichte-und-seenotrettung
   art: fakt
   schweregrad: blockierend
-  befund: 'Fortführung k4-b-002: CCS-Tarifa-Verzeichnis präzisiert; aktueller vollständiger
-    Wetterfunk-/NAVTEX-Betriebsplan bleibt offen.'
-  richtung: Aktuelle Stationskennungen, Frequenzen, Arbeitskanäle, Sendezeiten und
-    Zuständigkeiten beschaffen; Salvamento-Seite liefert503, AEMET-Guide2016 ist kein
-    Betriebsnachweis.
-  status: offen
-  quelle: research/quellenabgleich-2026-12-07.md
+  befund: 'Veröffentlichter Wetterfunk-/NAVTEX-Plan im dargestellten Reviergrundlagenumfang belegt und
+    eingearbeitet: Tarifa und Valencia/Cabo la Nao sowie relevante UKW-Küstenfunkstellen.'
+  richtung: Erledigt im Buchumfang. Undatierte amtliche Webseiten, vollständig gelesen am 07.12.2026;
+    Abrufdatum und fachliches Ausgabedatum getrennt, kein Live-Betriebsnachweis. Kein neuer vollständiger
+    SAR-Netzabgleich.
+  status: erledigt
+  quelle: editorial/costa-quellenabgleich-2026-12-07.md
 - id: b-003
   abschnitt: sec-05-01-spanien
   art: fakt
   schweregrad: blockierend
-  befund: 'Fortführung k5-b-001: Seegrenzstellen im amtlichen Verzeichnis Oktober2026
-    belegt; konkreter privater Yacht-Anmeldeweg, Öffnungszeiten und konsolidierte
-    Spezialregeln weiterhin offen.'
-  richtung: Aktuelle konsolidierte Spezialregeln und geeignete See-Abfertigungsstellen
-    zwischen Gibraltar und Cabo de Palos bestätigen; EU-Flagge ersetzt den Personenabgleich
-    nicht.
+  befund: Konsolidierter Schengener Grenzkodex 12.10.2025 belegt, Ausnahmehafen-/Listen-/Kopienregeln
+    ergänzt. Spanische Grenzstellen belegt; konkrete örtliche Privatyacht-Meldewege und Verkehrsstunden
+    weiter offen.
+  richtung: Örtliche Einreichungskanäle, Abfertigungsstellen und Verkehrsstunden einschließlich Ankunft
+    außerhalb dieser Zeiten bestätigen. EU-Flagge ersetzt den Personenabgleich nicht.
   status: offen
-  quelle: research/quellenabgleich-2026-12-07.md
+  quelle: editorial/costa-quellenabgleich-2026-12-07.md
 - id: b-004
   abschnitt: sec-05-01-spanien
   art: fakt
   schweregrad: blockierend
-  befund: 'Fortführung k5-b-002: AEAT-Anmeldeformen und reguläre Yachtfrist eingegrenzt;
-    vollständige aktuelle Konsolidierung/nutzerbezogene Sonderfälle weiterhin offen.'
-  richtung: Aktuelle konsolidierte EU-Zollregeln und konkrete Anwendung nach Ansässigkeit,
-    Registrierung, Nutzer und Fahrtverlauf bestätigen; alte Grundfassung ist kein
-    vollständiger heutiger Nachweis.
-  status: offen
-  quelle: research/quellenabgleich-2026-12-07.md
+  befund: Aktuelle UZK-DA-Konsolidierung 01.11.2026 mit Registrierung, Ansässigkeit, Drittbenutzer, begrenzten
+    EU-Nutzer-Ausnahmen und Fristen eingearbeitet; AEAT/TAXUD gegengeprüft.
+  richtung: Erledigt im dargestellten privaten Grundlagenumfang. Konkrete Sonderfälle, nationale Steuern
+    und Gibraltar-Zollphase bleiben getrennte Fragen.
+  status: erledigt
+  quelle: editorial/costa-quellenabgleich-2026-12-07.md
 - id: b-005
   abschnitt: sec-05-02-gibraltar
   art: fakt
   schweregrad: blockierend
-  befund: 'Fortführung k5-b-003: Amtliche phasenbezogene Yacht-Zollauslegung verfügbar;
-    tatsächlich geltende Betriebsphase und vollständiger Personen-/Zollablauf nicht
-    abschließend belegt.'
-  richtung: Aktuelle amtliche Einreise-/Zollbedingungen für die konkrete Yacht und
-    Crew bestätigen. Die gelesenen Hafen-/ASYCUDA-Verfahren allein beantworten die
-    Abkommensfrage nicht.
+  befund: Vorläufige Abkommensanwendung seit 15.07.2026 durch amtliche Mitteilung 01.10.2026 bestätigt;
+    Beginn des neuen Zoll-/Steuerregimes zusätzlich amtlich belegt. Vollständiger heutiger Privatyacht-Personen-/Zollablauf
+    und endgültige Zollphase weiter offen.
+  richtung: Entscheidung über endgültige Zollphase und konkrete Yachtabfertigung samt Rückkehr nach Spanien
+    bestätigen. Vorläufige Anwendung nicht mit endgültiger Zollphase gleichsetzen.
   status: offen
-  quelle: research/quellenabgleich-2026-12-07.md
+  quelle: editorial/costa-quellenabgleich-2026-12-07.md
 - id: b-006
   abschnitt: sec-06-03-meeresschutzgebiete
   art: fakt
   schweregrad: blockierend
-  befund: 'Fortführung k6-b-001: Maro-Cerro-Gordo-Genehmigung und Zuständigkeit belegt;
-    vollständige aktuelle Zonen-/Yachtnutzungsprüfung einschließlich Alborán und Cabo
-    de Gata weiterhin offen.'
-  richtung: Gebietspläne sowie Befahrens-, Anker-, Landgangs- und gegebenenfalls Tauchregeln
-    bei der jeweiligen zuständigen Verwaltung vollständig abgleichen; kein pauschales
-    Ankern auf Sand erlauben.
+  befund: Maro-Cerro-Gordo-Teilbeleg vorhanden. Vollständige aktuelle Zonen-/Yachtnutzungsprüfung einschließlich
+    Alborán und Cabo de Gata weiterhin offen.
+  richtung: Gebietspläne sowie Befahrens-, Anker-, Landgangs- und gegebenenfalls Tauchregeln vollständig
+    abgleichen. Neue allgemeine MAPA-Gebietsseiten schließen diese Lücke nicht.
   status: offen
-  quelle: research/quellenabgleich-2026-12-07.md
-bericht: editorial/restpunkte-umgebung-2026-12-07.md
+  quelle: editorial/costa-quellenabgleich-2026-12-07.md
+bericht: editorial/costa-quellenabgleich-2026-12-07.md

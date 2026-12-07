@@ -1,0 +1,50 @@
+datum: '2026-12-07'
+ausgangscommit: b4b1c8be05f379e599de0bd54dcb21bb794b4950
+belege:
+- quelle: src-eu-ucc-da-consolidated-20261101
+  fundstelle: Art.136/139/141/163/165 und 212–218; Abschnitt5.1
+  herkunft: Bei Balearen gesicherter und vollständig gelesener Originalbeleg, wiederverwendet
+  sha256_original: cfe0124d783299031111ce4c7761a1ba22de416fec1a4aa4a0b16a6d67958878
+- quelle: src-eu-schengen-consolidated-20251012
+  fundstelle: Art.5 und Anhang VI3.2.4–3.2.6; Abschnitt5.1
+  herkunft: Bei Balearen gesicherter und vollständig gelesener Originalbeleg, wiederverwendet
+  sha256_original: 9344f352ed015209070f69591141a8fe415cb942c77a424a6c2bba5ce4e8426b
+- quelle: src-eu-pleasure-craft-guidance-20260430
+  fundstelle: Titelseite,7,13–15; Fragen16–21/26; Abschnitt5.1
+  herkunft: Bei Balearen gesicherter und vollständig gelesener Originalbeleg, wiederverwendet
+  sha256_original: beb51794793a5289507d4913a8db9c745198c3709eac5e045a88b19b5295b5f6
+- quelle: src-sasemar-navtex-web-20261207
+  fundstelle: Tarifa und Valencia/Cabo la Nao, sämtliche relevanten Tabellen; Abschnitt4.5
+  herkunft: Bei Balearen gesicherter und vollständig gelesener Originalbeleg, wiederverwendet
+  sha256_original: 7b51b752a854893b496688b5358b90b937adeb611b45f7e3e34ece581524139c
+- quelle: src-sasemar-tiempo-web-20261207
+  fundstelle: UKW-Küstenfunk-Tabelle, relevante Stationen; Abschnitt4.5
+  herkunft: Bei Balearen gesicherter und vollständig gelesener Originalbeleg, wiederverwendet
+  sha256_original: 6aa9e57fd2020fbfa3945557f2ff208987034e2d4d818da04ad7c10e7c5d93cd
+- quelle: src-imo-gibrep-msc300-87
+  url: https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.300%2887%29.pdf
+  fundstelle: Anhang1–5; Abschnitt4.1
+  sha256_original: 5b010206164be8eb6bb31d39e8b90973476f68be5a35eb9c94b410cc78ec75ef
+- quelle: src-gibraltar-port-rules-2026
+  url: https://www.gibraltarlaws.gov.gi/uploads/legislations/port/1960.08.11/1960.08.11(06-08-26).pdf
+  fundstelle: 7A/7B/16A; unveränderte Yacht-Hafenpflichten in5.2 erneut gelesen
+  sha256_original: 0cf932f705297c5e3e94e2f543d8e14f893bf8b52ab2c8a5bbfd9ed5f10191ce
+- quelle: src-gibraltar-provisional-20261001
+  url: https://www.gibraltar.gov.gi/press-releases/ministry-for-transport-represents-gibraltar-at-connecting-europe-days-2026-7322026-12404
+  fundstelle: Mitteilung01.10.2026; Abschnitt5.2
+  sha256_original: e95a8d393a3a1d1eabfd8bd4adba4367d7bef81b71e7d4082c83a9b9c11fe58d
+- quelle: src-gibraltar-customs-start-20260904
+  url: https://www.gibraltar.gov.gi/press-releases/transitional-arrangements-refunds-for-goods-dispatched-before-15-july-2026-12311
+  fundstelle: Ziffer1 und Art2691; Abschnitt5.2
+  sha256_original: 4f5306c2f27a450604b47521b3ed689b02e879d8d3df19ee9f5e1f9ed5273f81
+- quelle: src-aeat-gibraltar-transition2026
+  url: https://sede.agenciatributaria.gob.es/Sede/aduanas/acuerdo-gibraltar/cuestiones-generales.html
+  fundstelle: Übergangsphase/endgültige Phase; Seite22.07.2026; Abschnitt5.2
+  sha256_original: 785a172f4804a6ca219ee661020a2e0542aa5cbf52b70812666dc1d0effa86c7
+grenzen:
+- GPA-VTS-Direktabruf HTTP403; keine neue vollständige VTS-Bestätigung.
+- MAPA-Gebietsseiten Alborán/Cabo de Gata und Junta-FAQ erneut abrufbar; kein vollständiger aktueller
+  Zonen-/Nutzungsabgleich abgeschlossen.
+- Keine Behördenanfrage versandt. Keine neue Gesamtprüfung unveränderter Kapitel.
+- Salvamento-Originale stammen aus verifiziertem HTTPS-Abruf mit vervollständigter Zwischenkette; keine
+  TLS-Prüfung abgeschaltet.

@@ -1,8 +1,8 @@
 ---
-source_commit: 4098fdbcc4a34a9faa7e5fab03ee9a9c03088c2d
-source_digest: 256e42ce59f144ff4f5b5e05aed81b36a55cae06ff824d84ebe91818bc2bba21
+source_commit: b4b1c8be05f379e599de0bd54dcb21bb794b4950
+source_digest: 85b8eef9ed3928a7b227ccce03a8c2c6ffe4d6ccf6eb4118907c8a534340794b
 ---
 
-Verkehrstrennung, GIBREP-Fahrzeuggruppen und Hörwache von Hafen-/Personeneinreise getrennt. PortRules2026 bleiben Grundlage, vollständiger heutiger yachtbezogener VTS-Meldeplan unbestätigt. IALA, saisonale Almadrabas und acht zuvor abgeglichene Feuer unverändert. CCS-Tarifa-Daten anhand Sicherheitsleitfaden ergänzt, aber dessen Liste kein vollständiger heutiger Wetterfunk-/NAVTEX-Betriebsplan.
+4.1 IMO-Original MSC.300(87) gelesen; Meldekategorien präzisiert, Abfahrts-/Änderungsmeldungen, Meldeinhalt und Zusatzkanäle ergänzt. Heutiger vollständiger Yacht-GIBREP/VTS-Abgleich bleibt offen. 4.5 veröffentlichte NAVTEX-Pläne Tarifa G/T und Valencia X/M nach Sprache/Frequenz/Zeiten sowie UKW-Küstenfunk entlang der Route ergänzt. Küstenfunk Tarifa83 ist nicht CCS Tarifa10. Undatierte Webseiten, gelesen07.12.2026; kein Live-Betriebsnachweis. Wetterplanbefund im Buchumfang erledigt, kein neuer SAR-Vollabgleich.
 
-Aktueller Restpunktbericht: editorial/restpunkte-umgebung-2026-12-07.md. Quellenverzeichnis: 28 Einträge. Keine neue Freigabe.
+Aktueller Bericht: editorial/costa-quellenabgleich-2026-12-07.md

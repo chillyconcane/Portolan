@@ -810,3 +810,86 @@ checks:
     sec-06-03-meeresschutzgebiete: sha256:c055f39b502c1160
   report: editorial/restpunkte-umgebung-2026-12-07.md
   note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.
+- id: pr-048
+  kind: proofreading
+  scope:
+  - sec-04-05-seekarten-wetterberichte-und-seenotrettung
+  date: '2026-12-07'
+  result: passed
+  commit: b4b1c8be05f379e599de0bd54dcb21bb794b4950
+  digests:
+    sec-04-05-seekarten-wetterberichte-und-seenotrettung: sha256:1654e0d414609f03
+  report: editorial/costa-quellenabgleich-2026-12-07.md
+  note: Geänderten Abschnitt vollständig manuell gelesen; Fachbegriffe, Zeiten, Fristen, Benutzergruppen und angrenzende Aussagen abgeglichen. Keine automatische Grammatikprüfung.
+- id: pr-049
+  kind: proofreading
+  scope:
+  - sec-05-01-spanien
+  date: '2026-12-07'
+  result: passed
+  commit: b4b1c8be05f379e599de0bd54dcb21bb794b4950
+  digests:
+    sec-05-01-spanien: sha256:f4cc09618bf9a2e6
+  report: editorial/costa-quellenabgleich-2026-12-07.md
+  note: Geänderten Abschnitt vollständig manuell gelesen; Fachbegriffe, Zeiten, Fristen, Benutzergruppen und angrenzende Aussagen abgeglichen. Keine automatische Grammatikprüfung.
+- id: pr-050
+  kind: proofreading
+  scope:
+  - sec-05-02-gibraltar
+  date: '2026-12-07'
+  result: passed
+  commit: b4b1c8be05f379e599de0bd54dcb21bb794b4950
+  digests:
+    sec-05-02-gibraltar: sha256:e7e5065fa8abe2eb
+  report: editorial/costa-quellenabgleich-2026-12-07.md
+  note: Geänderten Abschnitt vollständig manuell gelesen; Fachbegriffe, Zeiten, Fristen, Benutzergruppen und angrenzende Aussagen abgeglichen. Keine automatische Grammatikprüfung.
+- id: pr-051
+  kind: proofreading
+  scope:
+  - sec-04-01-verkehrstrennungsgebiet-und-meldesystem
+  date: '2026-12-07'
+  result: passed
+  commit: b4b1c8be05f379e599de0bd54dcb21bb794b4950
+  digests:
+    sec-04-01-verkehrstrennungsgebiet-und-meldesystem: sha256:76014515003c5e86
+  report: editorial/costa-quellenabgleich-2026-12-07.md
+  note: Geänderten Abschnitt vollständig manuell gelesen; Fachbegriffe, Zeiten, Fristen, Benutzergruppen und angrenzende Aussagen abgeglichen. Keine automatische Grammatikprüfung.
+- id: pr-052
+  kind: analysis:fact_check
+  scope:
+  - book
+  date: '2026-12-07'
+  result: incomplete
+  commit: b4b1c8be05f379e599de0bd54dcb21bb794b4950
+  digests:
+    sec-01-01-ueberblick: sha256:f5241d37a17e0a31
+    sec-01-02-grundlage-und-stand: sha256:070b8447dd4224f1
+    sec-01-03-einheiten-und-richtungen: sha256:a943c9aa74576237
+    sec-01-04-ortsnamen: sha256:2c88d3030c3ccf6c
+    sec-01-05-was-das-buch-nicht-beschreibt: sha256:976a9a65c2d69d5c
+    sec-01-06-nicht-zur-navigation: sha256:870144a57a9bad68
+    sec-02-01-levante-und-poniente: sha256:bbed764d4ad4d5e3
+    sec-02-02-gibraltar: sha256:39b5d3b49a42751c
+    sec-02-03-costa-del-sol-und-alboranmeer: sha256:430986a54a45ad94
+    sec-02-04-sicht: sha256:28786c7ae62be574
+    sec-03-01-stroemung-in-der-meerenge: sha256:de482290f08cf2dc
+    sec-03-02-stromkabbelungen: sha256:a29f0acacf32bdd5
+    sec-03-03-gezeiten: sha256:247d4a82ec4700d0
+    sec-03-04-stroeme-vor-gibraltar: sha256:61e6a0ab08b31439
+    sec-03-05-seegang: sha256:739f922db32be018
+    sec-04-01-verkehrstrennungsgebiet-und-meldesystem: sha256:76014515003c5e86
+    sec-04-02-gibraltar-vts: sha256:fee04b0c4af184cc
+    sec-04-03-betonnung-und-thunfischnetze: sha256:ca7d4eb438fd4487
+    sec-04-04-wichtige-leuchtfeuer: sha256:6e44d8bcf2f064a4
+    sec-04-05-seekarten-wetterberichte-und-seenotrettung: sha256:1654e0d414609f03
+    sec-05-01-spanien: sha256:f4cc09618bf9a2e6
+    sec-05-02-gibraltar: sha256:e7e5065fa8abe2eb
+    sec-05-03-meldepflicht-der-berufsschifffahrt: sha256:dd73cd4a294e75cd
+    sec-06-01-orcas-in-der-meerenge: sha256:34a3c20fd529001a
+    sec-06-02-wale: sha256:de27701323aa4a58
+    sec-06-03-meeresschutzgebiete: sha256:c055f39b502c1160
+    sec-06-04-militaerische-gebiete-und-sperrgebiete: sha256:3cd55016914ebf6d
+    sec-06-05-wracks-leitungen-und-kabel: sha256:5e440094729e1d31
+  report: editorial/costa-quellenabgleich-2026-12-07.md
+  note: 'Gezielter Quellenabgleich: zwei von sechs Gruppen im dargestellten Grundlagenumfang erledigt; vier teilweise offen. Keine neue Gesamtprüfung unveränderter Kapitel.'
+  notes: 4
