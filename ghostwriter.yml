@@ -67,6 +67,7 @@ typesetting:
   toc: true
   toc_depth: 1
 structure:
+  subsections: true
   chapters:
   - id: ch-01-santa-maria-di-leuca-und-castro
     title: Santa Maria di Leuca und Castro
