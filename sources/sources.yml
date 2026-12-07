@@ -171,3 +171,41 @@ references:
       - 7
   URL: https://rsis.ramsar.org/ris/980
   note: Gebietsseite gelesen am 7. Dezember 2026; ausgewiesene letzte Veröffentlichung 15. September 2011; Ramsar-Ausweisung 16. April 1999. Schutzgebietsbeleg, keine aktuelle örtliche Anker- oder Befahrenserlaubnis.
+- id: src-israel-notice-037-2026-original
+  title: Mitteilung an Schiffsführer 037/2026 – Ein-/Ausreise und Meldeverfahren
+  URL: https://www.gov.il/BlobFolder/reports/037-2026/he/%D7%94%D7%95%D7%93%D7%A2%D7%94%20%D7%9C%D7%9E%D7%A9%D7%99%D7%98%D7%99%D7%9D%200372026%20-%20%D7%94%D7%95%D7%93%D7%A2%D7%94%20%D7%97%D7%A9%D7%95%D7%91%D7%94%20%D7%9C%D7%9E%D7%A9%D7%99%D7%98%D7%99%D7%9D%20%D7%94%D7%A0%D7%97%D7%99%D7%95%D7%AA%20%D7%9B%D7%A0%D7%99%D7%A1%D7%94%20%D7%95%D7%99%D7%A6%D7%99%D7%90%D7%94%20%D7%9E%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%95%D7%A0%D7%94%D7%9C%D7%99%20%D7%93%D7%99%D7%95%D7%95%D7%97%20%28%D7%A2%D7%93%D7%9B%D7%95%D7%9F%29.pdf
+  note: Shipping and Ports Administration, 28.02.2026, beide Seiten im Web-Volltext gelesen; keine vollständige
+    Folgeanordnungsprüfung.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-cyprus-dom-issued-forecasts
+  title: Department of Meteorology Cyprus – Issued Forecasts
+  URL: https://www.dom.org.cy/FORECAST/index.html
+  note: Ausgabezeiten des NAVTEX-Wetterprodukts; keine tatsächlichen Funksendezeiten daraus abgeleitet.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-wmo-wwmiws-metarea-iii
+  title: WMO-IMO WWMIWS – METAREA III
+  URL: https://wwmiws.wmo.int/index.php/metareas/display/3
+  note: Produktverzeichnis und Verfügbarkeitshinweis gelesen; keine Wetterlage vom Abrufdatum ins Buch
+    übertragen.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web

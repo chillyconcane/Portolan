@@ -21,6 +21,8 @@ UKW-Verkehr, ältere Handbuchkanäle und vor Abfahrt zu bestätigende Meldedaten
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+Nachprüfung 07.12.2026: `research/restpunkte-umgebung-2026-12-07.md`; aktueller Befundstand `editorial/restpunkte-umgebung-2026-12-07.yml`.
+
 Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 4.4. Prüfbericht: `editorial/kapitel-04-pruefung-2026-12-07.md`.
 
 ## Manuskript
@@ -31,4 +33,4 @@ Als Orientierung mit Stand April 2024 ist vor ägyptischen Hafenanläufen ein An
 
 Zur Vorbereitung gehören Rufname und Identifikationsdaten des Schiffs, Flagge, Länge, Tiefgang, Personenzahl, letzter und nächster Hafen sowie die voraussichtliche Ankunftszeit (ETA) mit Zeitzone. Welche Daten in welcher Form verlangt werden, muss die zuständige Stelle bestätigen. Bei einer geänderten ETA ist auch die notwendige Aktualisierung der Anmeldung zu klären.
 
-Für Israel sind der aktuelle Ablauf der Yachtanmeldung sowie die zugehörigen E-Mail-Adressen, Telefonnummern und Fristen vor einer Reise bei der zuständigen Stelle zu bestätigen. Entsprechendes gilt für ältere UKW-Kanalangaben für Marinas aus Seglerberichten.
+Für Israel verlangt die Mitteilung 037/2026 durchgehende Hörbereitschaft auf Kanal 16 und die Befolgung der Marineanweisungen. Das datierte Meldeverfahren und seine Nachprüfung stehen in Abschnitt 5.3. Heutige Kontakte, Folgemeldungen und örtliche Arbeitskanäle sind vor der Abfahrt gesondert zu bestätigen.
