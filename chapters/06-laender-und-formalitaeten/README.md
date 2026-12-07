@@ -21,3 +21,5 @@ Gemeinsame Schengen-Einreiseregeln nach Fahrtverlauf und persönlichem Crewstatu
 ## Kapitelzusammenführung
 
 Schengen-Systematik am 07.12.2026 vereinheitlicht und redaktionell geprüft. Nachprüfung der Restpunkte in dieser Umgebung am 07.12.2026: fünf Gruppen mit neuen Originalbelegen eingegrenzt, sechs Gruppen weiterhin teilweise offen. Aktueller Bericht: editorial/adria-restpunkte-2026-12-07.md. Keine formalen Abschlüsse.
+
+EU-Nachtrag 07.12.2026: Die gemeinsame Rechtskonsolidierung ist mit den bereits bei den Balearen gelesenen Originalen belegt. Sechs nationale Gruppen bleiben teilweise offen; die EU-Volltextlücke gehört nicht mehr dazu. Aktueller Bericht: editorial/adria-eu-nachtrag-2026-12-07.md.

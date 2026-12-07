@@ -1,0 +1,80 @@
+datum: '2026-12-07'
+ausgangscommit: 97181aef36bfcbde2583f1ebab3cba85327fa4ae
+abschnitt: sec-06-01-laenderbezogener-abgleich
+belege:
+- quelle: src-si-vts-manual-20251130
+  url: https://www.gov.si/assets/organi-v-sestavi/URSP/Dokumenti/VTS/Koper-VTS-Users-Manual.pdf
+  fundstelle: 'Änderungsliste S.3: Initial version30.11.2025; S.6 Teilnahmegrenzen und Ausnahmen, Kapitel6
+    Melde-/Arbeitskanäle. Ergänzt bereits vorhandene Aussage in Abschnitt3.2.'
+  sha256_original: 0102f22b36958b5e7bc504eed5fe4a625938888dde9fbc8b5efeb6a60ed5528e
+- quelle: src-si-monitoring-npb3-20260101
+  url: https://pisrs.si/api/datoteke/integracije/440145960
+  fundstelle: Dokumentationsfassung mit Anwendung01.01.2026, Änderungen bis104/2025; Art.2 und4 sowie8a–8c
+    gelesen. Größen-/Fahrzeugausnahme kein pauschaler Freibrief für sämtliche Hafenformalitäten.
+  sha256_original: 4f18165345ca9bb5772fa48febd2d684906053426cb62b85967cdbec6520f6c7
+- quelle: src-me-customs-regulation-104-2025
+  url: https://wapi.gov.me/download/ff59c00b-a78f-4435-9816-361dd89b51b3?version=1.0
+  fundstelle: Amtlicher Download nennt26/2023,97/2023,104/2025. Art.491–498 gelesen; Registrierung/Ansässigkeit/Ermächtigung
+    und18Monate für private See-/Binnenfahrzeuge. Keine heutige vollständige Yachtbesuchsrechtskonsolidierung.
+  sha256_original: 976f445bdc3301dd01cdd95e06729430f7bca619f4901fc3fc9c5ad5533126ec
+- quelle: src-ba-transport-2024-neum
+  url: https://bhas.gov.ba/data/Publikacije/Bilteni/2025/TRA_00_2024_TB_1_BS.pdf
+  fundstelle: 'Tabelle26, gedruckte S.49 / PDF-S.50: Pgp Neum za pomorski promet, Berichtsjahr2023. Belegt
+    damalige Personenbewegungen, nicht heutige Yachtabfertigung. Datenstand nicht mit Publikationsjahr
+    verwechseln.'
+  sha256_original: b9fc7048a43ba72bb2c656024b3ac63f4b70b13daabe8af78672058a8d98a4f5
+- quelle: src-hr-foreign-yachts-97-2013
+  url: https://narodne-novine.nn.hr/clanci/sluzbeni/2013_07_97_2189.html
+  fundstelle: Art.3–9 gelesen, besonders Originalunterlagen und Nutzungsbevollmächtigung Art.6–7; zusammen
+    mit Änderung50/2017. Grenzkontrollsätze der alten Fassung nicht pauschal auf Schengen-Binnenfahrten
+    übertragen.
+  sha256_original: 92f2c8302e7b76e40a0a3336d6b65e05fd57ac1c144d3c1ebccf301f06ee038c
+- quelle: src-hr-foreign-yachts-50-2017
+  url: https://narodne-novine.nn.hr/clanci/sluzbeni/2017_05_50_1139.html
+  fundstelle: Vollständig gelesen; private unentgeltliche Nutzung, Gebührenverweis und Streichung der
+    pauschalen Arbeitnehmergruppe beim Eigentum juristischer Personen.
+  sha256_original: e695ce59124556deb405688c289957257bec970d2516ba7888874b395c760654
+- quelle: src-hr-border-amendment-1-2023
+  url: https://narodne-novine.nn.hr/clanci/sluzbeni/2023_01_1_3.html
+  fundstelle: Art.4 nennt sechs ständige maritime Personengrenzübergänge; Art.5 streicht saisonale Grenzübergänge.
+    Keine vollständige Gesamtliste aller Seegrenzstellen oder Betriebszeiten daraus abgeleitet.
+  sha256_original: 583cff043fea01579caf3182bfa486843550b2ff99392913496c05f9c63c6d51
+- quelle: src-hr-border-amendment-118-2026
+  url: https://narodne-novine.nn.hr/clanci/sluzbeni/2026_10_118_1405.html
+  fundstelle: 'Vollständig gelesen: Änderungen landseitiger Grenzübergänge; keine neue maritime Saisonliste.'
+  sha256_original: 0f1bd1c3c2003deff556b99299ae542139ee2773c1951f9067d199381f0809f9
+- quelle: src-hr-nautical-tourist-tax-faq
+  url: https://nautika.evisitor.hr/faq/
+  fundstelle: 'Vollständige offizielle FAQ gelesen: Bootslänge7m, Abrechnung nach Länge oder Personen/Übernachtungen,
+    Befreiungen und getrennte Sicherheitsgebühr. Keine ungeprüfte feste Gebührentabelle im Manuskript.'
+  sha256_original: e0284d5fc1f2825b05c27c2912e6ea5f58e4947e46737d5ea910c791caa21097
+- quelle: src-si-mnsw
+  url: https://www.gov.si/en/registries/services/mnsw/
+  fundstelle: 'Dienstbeschreibung zuletzt geändert27.11.2026, vollständig erneut gelesen07.12.2026: NEO
+    laufend, Zugang registrierte Benutzer; neue Produktionsumgebung Q1/2027. Keine allgemeine Yacht-Meldepflicht
+    aus dem Portal abgeleitet.'
+  sha256_original: 090d9104d6c01236d8e84c9a90327e2ea1535a515184f3253ac45d66c3cd6a35
+zusaetzliche_recherche:
+- land: Italien
+  url: https://www.marina.difesa.it/noi-siamo-la-marina/pilastro-logistico/scientifici/idrografico/Documents/idrografico/2024/AVVISI/02_24.pdf
+  fundstelle: 'Avviso2.41,24.01.2024,gedruckteS.32/PDF32, Trieste Normativa: PMIS-Ausnahme nicht kommerzieller
+    Sportfahrzeuge'
+  zugriff: Web-Volltext; lokaler Download Verbindung beendet. Nur historischer örtlicher Teilbeleg, keine
+    neue allgemeine Ausnahme im Lesetext.
+- land: Albanien
+  url: https://dpdetare.gov.al/regjistri-i-kerkesave-dhe-pergjigjeve-2026/
+  sha256_original: c92bd8a3034edc4ca2f879e9ceeba4154db27bae198630ccba922657408344c5
+  ergebnis: Register erneut geprüft, keine vollständige praktische Yachtabfertigung daraus ableitbar.
+nicht_uebernommen:
+- Tourismusverband Split-Dalmatien mischt Schengen-Hinweise mit überholter saisonaler Grenzhafenliste;
+  Originalnorm geht vor.
+- Kroatische Zollanweisung2/25 heruntergeladen, aber kein auswertbarer Text. Keine neue inhaltliche Aussage
+  daraus.
+- Slowenische PISRS-HTML-Anwendung enthält nur JavaScript-Hülle; tatsächlicher Rechtsvolltext über amtlichen
+  PDF-Endpunkt gelesen.
+- Bosnische Verkehrsstatistik2024 enthält Tabelle26 für2023; kein heutiger Öffnungszeiten- oder Yachtverfahrensnachweis.
+- Keine TLS-Prüfung abgeschaltet; fehlerhafte Abrufe nicht als gelesener Volltext gezählt.
+grenzen:
+- Keine Behördennachricht versandt.
+- Sechs nationale Sammelgruppen bleiben teilweise offen.
+- Keine neue Gesamtprüfung der übrigen Kapitel; Satz-/Druckkontrolle zurückgestellt.
