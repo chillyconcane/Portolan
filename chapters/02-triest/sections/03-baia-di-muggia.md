@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Baia di Muggia, Tankerverkehr und die Liegeplatzanlagen San Giusto, Sacchetta und Porto San Rocco.
 
 ## Kurzbeschreibung
 
-Ansteuerung, Sistiana, Häfen und Marinas der Stadt, Verkehrstrennung und Berufsschifffahrt, Bora-Lage.
+Baia di Muggia, Tankerverkehr und die Liegeplatzanlagen San Giusto, Sacchetta und Porto San Rocco.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,7 +29,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Baia di Muggia
 
-Die Baia di Muggia schließt südlich an den Hafen an. Sie ist von bebauten Hügeln umgeben; am Südufer liegt das Städtchen Muggia mit seiner Burg. Im Inneren liegt der Ölterminal SIOT der Transalpinen Ölleitung mit zwei Anlegern; im Canale Sud darf jeweils nur ein Schiff fahren, auslaufende Schiffe haben Vorrang (Stand 2011). Westlich der Diga Luigi Rizzo liegt ein Ankergebiet für Tanker, 1 sm westlich der Punta Sottile ein Wasserungsgebiet für Löschflugzeuge. [@src-nga-pub131-2025, Abschn. 20.20, S. 474–475; @src-nga-pub131-2025, Abschn. 20.21, S. 475–480]
+Die Baia di Muggia schließt südlich an den Hafen an. Sie ist von bebauten Hügeln umgeben; am Südufer liegt das Städtchen Muggia mit seiner Burg. Im Inneren liegt der Ölterminal SIOT der Transalpinen Ölleitung mit zwei Anlegern; im Canale Sud darf jeweils nur ein Schiff fahren, auslaufende Schiffe haben Vorrang (Stand 2025). Westlich der Diga Luigi Rizzo liegt ein Ankergebiet für Tanker, 1 sm westlich der Punta Sottile ein Wasserungsgebiet für Löschflugzeuge.
 
 ### Marina San Giusto
 
@@ -41,15 +41,10 @@ Die Baia di Muggia schließt südlich an den Hafen an. Sie ist von bebauten Hüg
 
 ### Porto San Rocco
 
-- Porto San Rocco bei Muggia, 0,5 sm westlich des Ortshafens: 546 Plätze bis 60 m, 4 bis 17 m, UKW 74, Tel. +39 040 273090; die 50 m breite Einfahrt ist rot und grün befeuert. Betreiber seit 2026 D-Marin.
+- Porto San Rocco bei Muggia, 0,5 sm westlich des Ortshafens: 546 Plätze bis 60 m, 4 bis 17 m, UKW 74, Tel. +39 040 273090; die 50 m breite Einfahrt ist rot und grün befeuert. Die aktuelle Betreiberzuordnung ist nicht unabhängig bestätigt.
 
 ### Triest – Hafenbehörde
 
 - Capitaneria di porto Trieste: Tel. +39 040 676611.
 
-[QUELLE PRÜFEN: Regeln für Sportboote im Hafengebiet von Triest; Liegeplätze im Ortshafen von Muggia]
-
-### Für die Recherche verwendete Quellen
-
-- NGA, Pub. 131 (2011), 20.7, 20.24 und 20.25.
-- Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Marina San Giusto, Trieste, Porto San Rocco), ADAC Skipper-Portal, Yachtdigest, sea-seek, noonsite, Turismo FVG, Porto San Rocco, Yacht.de (14.10.2026).
+Die hier genannten Kapazitäten, Maximallängen, Tiefen und Marina-Funkkanäle sind nicht in diesem Lauf beim Betreiber bestätigt. Vor einer Ankunft sind Eignung des Liegeplatzes und geltende Verkehrsanweisungen zu klären. Der Tankerankerplatz ist kein ausgewiesener Yachtankerplatz.

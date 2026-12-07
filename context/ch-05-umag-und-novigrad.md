@@ -1,8 +1,6 @@
 ---
-source_commit: 091362998eb514b895ba25c849a5104da1cd53d4
-source_digest: a20e115d385f50e05893a541ef55bf4b2ef425421840c2876ec3acf4be6f9ca5
+source_commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+source_digest: b3814c85116ca5915199682b3a88c1f3728e8c12c1df663d5e4f36a528989e1e
 ---
 
-RtSavudrija, LukaUmag mit eigenerACIMarina, LukaDajla, Novigrad mit separat benannter MarinaNautica und LukaMirna. ImMirna-Abschnitt enthaltene zusätzliche Beschreibungen vonACIMarinaUmag undMarinaNautica sind nun benannt, ohne sie räumlich nachMirna zuverlegen oder doppelte abweichende Daten zuharmonisieren. Bestehende widersprüchlicheLiegeplatzzahlen bleiben fachlich ungeprüft.
-
-Bearbeitungsumfang7.Dezember2026: ortsbezogene Unterüberschriften, keine Sachtextänderung. AlteAngaben, Quellenmarker und offenePrüfpunkte unverändert; keine neue Fakten-/Sprachfreigabe. Bericht: editorial/ortsbezogene-untergliederung-2026-12-07.md.
+Rt Savudrija, Leuchtturm, Wracks und vorgelagerte Gefahren bis Umag. Luka Umag, Paklena-Untiefe und Ankunft in der ACI Marina Umag. Luka Dajla, Riff, kleiner Steg und Ankerlage beim Kloster. Luka Novigrad, Marina Nautica, Zufahrtsuntiefen und Hafenfeuer. Luka Mirna, Ufer, Plićina Val, Windoffenheit und ungeklärte örtliche Ankerregeln. Redaktionell nach dem regionalen Regelwerk überarbeitet. Fachlicher Küstenabgleich mit Pub. 131 (2025), aktuelle örtliche Bestätigungen nur im dokumentierten Umfang. Offene wesentliche Punkte stehen im Initialisierungsbericht. Keine neue Autorenfreigabe.

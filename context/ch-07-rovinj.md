@@ -1,8 +1,6 @@
 ---
-source_commit: 091362998eb514b895ba25c849a5104da1cd53d4
-source_digest: e23585ba8e41031aa9809e8e2a2c482c8f3106288d52361cc3139ccee734487f
+source_commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+source_digest: c3116e772208b52aa503aa16b3e44241cbbec68cf0c1346a310abaa7f0f67704
 ---
 
-Limski kanal mit bestehenden gegensätzlichen Aussagen zurNutzung; LukaRovinj mit Inseln, Landmarken, Tiefen undAnkern; KüsteRtKorente bisBarbariga. ImletztenAbschnitt ACIMarinaRovinj, StadthafenRovinj undLimski kanal separat. Die bestehende ungeklärteUntiefenbenennung und Nutzungswidersprüche bleiben fachlich offen.
-
-Bearbeitungsumfang7.Dezember2026: ortsbezogene Unterüberschriften, keine Sachtextänderung. AlteAngaben, Quellenmarker und offenePrüfpunkte unverändert; keine neue Fakten-/Sprachfreigabe. Bericht: editorial/ortsbezogene-untergliederung-2026-12-07.md.
+Limski kanal, Exposition, Zufahrtsgefahren und klärungsbedürftige Schutzgebietsregeln. Rovinj, vorgelagerte Inseln, Landmarken, Tiefen und historisch beschriebene Ankerlagen. Küste von Rt Korente bis Rt Barbariga, Untiefe Plićina Porer, Rovinj-Marina und örtliche Nutzungsgrenzen. Redaktionell nach dem regionalen Regelwerk überarbeitet. Fachlicher Küstenabgleich mit Pub. 131 (2025), aktuelle örtliche Bestätigungen nur im dokumentierten Umfang. Offene wesentliche Punkte stehen im Initialisierungsbericht. Keine neue Autorenfreigabe.

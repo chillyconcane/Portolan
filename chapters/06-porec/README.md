@@ -2,18 +2,18 @@
 
 ## Kurzbeschreibung
 
-Ansteuerung zwischen den vorgelagerten Inseln, Stadthafen und Marina, Ankerplätze, Vrsar und Limski kanal als Übergang.
+Rt Zub und die vorgelagerten Riffe zwischen dem Kap und Poreč. Luka Poreč, Sveti Nikola und Hrid Barbaran; Tiefen, Reede und Funk. Küstengefahren und Marinas von Červar-Porat bis Vrsar; örtliche Zuständigkeit und Ankerplätze.
 
 ## Ziel des Kapitels
 
-Den Hafen Poreč und seine Umgebung beschreiben.
+Rt Zub und die vorgelagerten Riffe zwischen dem Kap und Poreč. Luka Poreč, Sveti Nikola und Hrid Barbaran; Tiefen, Reede und Funk. Küstengefahren und Marinas von Červar-Porat bis Vrsar; örtliche Zuständigkeit und Ankerplätze.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Küste von Rt Zub bis Poreč | `approved` |
-| 6.2 | Luka Poreč | `approved` |
+| 6.1 | Küste von Rt Zub bis Poreč | `revision` |
+| 6.2 | Luka Poreč | `revision` |
 | 6.3 | Küste von Poreč bis zum Limski kanal | `revision` |
 
 ## Kapitelstatus
@@ -22,4 +22,4 @@ Den Hafen Poreč und seine Umgebung beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

@@ -1,8 +1,6 @@
 ---
-source_commit: 091362998eb514b895ba25c849a5104da1cd53d4
-source_digest: c5fc7284d12c6e1bae0dc39f80aaf46fd751e916819d68ea0b7bbffd76c829cc
+source_commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+source_digest: 97564eb9a35f2c5cbf65b98275d134bab3c85aed870baa7fa8b54f34d2e5d90e
 ---
 
-Brijuni-Gruppe, VeliBrijun, MaliBrijun und zugehörigeÜbersichtskarte alsbenannteEinheiten. Sperr-/Ankerhinweise, HafenvonVeliBrijun und UvalaSvNikola aufMaliBrijun separat. Fažanski kanal mit SvetiJerolim undKozada sowie gemeinsamenDurchfahrts- undParkhinweisen; Fažana/KüsteBarbariga. Vorhandene widersprüchlichehistorische undneuereDurchfahrtsangaben unverändert.
-
-Bearbeitungsumfang7.Dezember2026: ortsbezogene Unterüberschriften, keine Sachtextänderung. AlteAngaben, Quellenmarker und offenePrüfpunkte unverändert; keine neue Fakten-/Sprachfreigabe. Bericht: editorial/ortsbezogene-untergliederung-2026-12-07.md.
+Brijuni, Hauptinseln, Nationalparkzugang und Anlegestellen Veli Brijun und Sv. Nikola. Fažanski kanal, Sveti Jerolim und Kozada; Fahrwasser, Leitungen und ungeklärte Durchfahrtsregeln. Fažana und die flache Küste bis Rt Barbariga mit vorgelagerten Riffen. Redaktionell nach dem regionalen Regelwerk überarbeitet. Fachlicher Küstenabgleich mit Pub. 131 (2025), aktuelle örtliche Bestätigungen nur im dokumentierten Umfang. Offene wesentliche Punkte stehen im Initialisierungsbericht. Keine neue Autorenfreigabe.

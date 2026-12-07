@@ -2,21 +2,19 @@
 
 ## Kurzbeschreibung
 
-Ansteuerung, Hafenbecken, Marinas, Militär- und Werftbereiche, Einklarieren.
+Lage der Luka Pula und ihre Einfahrt zwischen Rt Kumpar und Rt Kristo. Landmarken der Hafenzufahrt Pula und die Küste von Rt Kamenjak bis Rt Verudica. Äußerer und innerer Hafen Pula, Inseln, Tiefen und gewerbliche Hafenanlagen. Ankern, Hafenzugang, Marinas in Pula und Veruda sowie Grenzen der Ankerangaben für Kanalić.
 
 ## Ziel des Kapitels
 
-![](bild:img-02-09-luka-pula-lageplan)
-
-Pula als Hafen und Werftstadt beschreiben.
+Lage der Luka Pula und ihre Einfahrt zwischen Rt Kumpar und Rt Kristo. Landmarken der Hafenzufahrt Pula und die Küste von Rt Kamenjak bis Rt Verudica. Äußerer und innerer Hafen Pula, Inseln, Tiefen und gewerbliche Hafenanlagen. Ankern, Hafenzugang, Marinas in Pula und Veruda sowie Grenzen der Ankerangaben für Kanalić.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 9.1 | Überblick | `revision` |
-| 9.2 | Ansteuerung | `approved` |
-| 9.3 | Hafen | `approved` |
+| 9.2 | Ansteuerung | `revision` |
+| 9.3 | Hafen | `revision` |
 | 9.4 | Ankern und Sperrgebiete | `revision` |
 
 ## Kapitelstatus
@@ -25,4 +23,4 @@ Pula als Hafen und Werftstadt beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

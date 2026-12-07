@@ -1,8 +1,6 @@
 ---
-source_commit: 091362998eb514b895ba25c849a5104da1cd53d4
-source_digest: 6485f105a4136717687f8cd7017722951bb7397cc3b1274b3e9dbecb6adb7bc9
+source_commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+source_digest: a053cc24a4e2c0989b89997a1fd85a086fdcd1abcc4ebf6909257e9b502c9a96
 ---
 
-Westistrienüberblick, RtKamenjak mitPorer/Albanež, Medulinskizaljev undRtMarlera. AnkerplatzbeiFenera jetzt eigeneEinheit. ImletztenAbschnitt ACIMarinaPomer, MarinaPortoVolme, Kamenjak/Archipel undHafenbehörde getrennt. DieVerweise aufNachbarbände undoffeneUntiefen-/Schutzgebietsfragen wurden nicht sachlich bearbeitet.
-
-Bearbeitungsumfang7.Dezember2026: ortsbezogene Unterüberschriften, keine Sachtextänderung. AlteAngaben, Quellenmarker und offenePrüfpunkte unverändert; keine neue Fakten-/Sprachfreigabe. Bericht: editorial/ortsbezogene-untergliederung-2026-12-07.md.
+Küstenform, Landschaft und vorgelagerte Gefahren Westistriens. Rt Kamenjak, Hrid Porer und Plićina Albanež als Landmarken und Gefahrenstellen. Medulinski zaljev, vorgelagerte Inseln und die überlieferte Ankerlage bei Fenera. Rt Marlera, Übergang zum Kvarner, Marina Pomer, Porto Volme und Schutzlandschaft Kamenjak. Redaktionell nach dem regionalen Regelwerk überarbeitet. Fachlicher Küstenabgleich mit Pub. 131 (2025), aktuelle örtliche Bestätigungen nur im dokumentierten Umfang. Offene wesentliche Punkte stehen im Initialisierungsbericht. Keine neue Autorenfreigabe.

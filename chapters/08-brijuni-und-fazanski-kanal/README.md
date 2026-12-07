@@ -2,13 +2,11 @@
 
 ## Kurzbeschreibung
 
-Brionische Inseln als Nationalpark mit Sonderregeln, Fažanski kanal, Fažana.
+Brijuni, Hauptinseln, Nationalparkzugang und Anlegestellen Veli Brijun und Sv. Nikola. Fažanski kanal, Sveti Jerolim und Kozada; Fahrwasser, Leitungen und ungeklärte Durchfahrtsregeln. Fažana und die flache Küste bis Rt Barbariga mit vorgelagerten Riffen.
 
 ## Ziel des Kapitels
 
-![](bild:img-02-08-brijuni-lageplan)
-
-Das Fahrwasser vor Pula und den Nationalpark erklären.
+Brijuni, Hauptinseln, Nationalparkzugang und Anlegestellen Veli Brijun und Sv. Nikola. Fažanski kanal, Sveti Jerolim und Kozada; Fahrwasser, Leitungen und ungeklärte Durchfahrtsregeln. Fažana und die flache Küste bis Rt Barbariga mit vorgelagerten Riffen.
 
 ## Abschnitte
 
@@ -16,7 +14,7 @@ Das Fahrwasser vor Pula und den Nationalpark erklären.
 |---|---|---|
 | 8.1 | Brijuni | `revision` |
 | 8.2 | Fažanski kanal | `revision` |
-| 8.3 | Fažana und Küste bis Rt Barbariga | `approved` |
+| 8.3 | Fažana und Küste bis Rt Barbariga | `revision` |
 
 ## Kapitelstatus
 
@@ -24,4 +22,4 @@ Das Fahrwasser vor Pula und den Nationalpark erklären.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

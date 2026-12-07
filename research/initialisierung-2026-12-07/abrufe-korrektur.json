@@ -1,0 +1,20 @@
+[
+  {
+    "id": "govsi-koper-vts",
+    "url": "https://www.gov.si/en/registries/services/koper-vts/",
+    "final_url": "https://www.gov.si/en/registries/services/koper-vts/",
+    "status": 200,
+    "characters": 2910,
+    "sha256": "a5bdecec35897e436c7c01e86b8df8527cf9120881b95cd82b25407d61719b01",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "brijuni-final",
+    "url": "https://np-brijuni.hr/en/nautics",
+    "final_url": "https://np-brijuni.hr/en/nautics",
+    "status": 200,
+    "characters": 4189,
+    "sha256": "4511bdd4a103a9cf484fec594d6519d4a149725df506b557c7e991c3b1eafdd7",
+    "date": "2026-12-07"
+  }
+]

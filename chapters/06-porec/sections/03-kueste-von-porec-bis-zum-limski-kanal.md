@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Küstengefahren und Marinas von Červar-Porat bis Vrsar; örtliche Zuständigkeit und Ankerplätze.
 
 ## Kurzbeschreibung
 
-Ansteuerung zwischen den vorgelagerten Inseln, Stadthafen und Marina, Ankerplätze, Vrsar und Limski kanal als Übergang.
+Küstengefahren und Marinas von Červar-Porat bis Vrsar; örtliche Zuständigkeit und Ankerplätze.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,11 +29,11 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Küste zwischen Poreč und Limski kanal
 
-Der Limski kanal liegt 6 sm südlich von Poreč. Die Küste dazwischen ist niedriger als weiter südlich und von Inselchen, Felsen und Untiefen gesäumt, die bis 1,5 sm hinausreichen. Wer keine Ortskenntnis hat und nicht einen der kleinen Häfen dieser Küste anläuft, hält hier gut Abstand. [@src-nga-pub131-2025, Abschn. 20.15, S. 471]
+Der Limski kanal liegt 6 sm südlich von Poreč. Die Küste dazwischen ist niedriger als weiter südlich und von Inselchen, Felsen und Untiefen gesäumt, die bis 1,5 sm hinausreichen. Wer keine Ortskenntnis hat und nicht einen der kleinen Häfen dieser Küste anläuft, hält hier gut Abstand.
 
 ### Marinas – Funk
 
-Alle Marinas dieser Küste hören UKW 17.
+UKW-Kanal 17 ist für mehrere Anlagen überliefert. Eine für sämtliche Marinas geltende, aktuelle Arbeitskanalzuweisung ist damit nicht belegt; den Ankunftskanal beim jeweiligen Betreiber bestätigen.
 
 ### Marina Poreč
 
@@ -59,9 +59,4 @@ Alle Marinas dieser Küste hören UKW 17.
 
 Die Hafenbehörde Poreč verwaltet die Häfen Poreč, Vrsar, Funtana und Červar Porat sowie den Ankerplatz für Kreuzfahrtschiffe und die Uvala Busoja.
 
-[QUELLE PRÜFEN: Ankerplätze und Bojenfelder zwischen Poreč und Limski kanal]
-
-### Für die Recherche verwendete Quellen
-
-- NGA, Pub. 131 (2011), 20.15 und 20.16.
-- Recherche 27.11.2026 (Lauf run-001): PredictWind, CruisersWiki (Marina Funtana, Marina Vrsar), ADAC Skipper-Portal.
+Die Kapazitäten, Bootslängen und Tiefen der genannten Marinas sind ältere Orientierungsangaben. Verfügbare Tiefe, Platzvergabe, Ankerplätze und Bojenfelder konnten nicht bei allen zuständigen Betreibern beziehungsweise Hafenbehörden aktuell bestätigt werden.

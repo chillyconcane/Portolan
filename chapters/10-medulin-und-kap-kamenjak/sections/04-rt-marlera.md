@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Rt Marlera, Übergang zum Kvarner, Marina Pomer, Porto Volme und Schutzlandschaft Kamenjak.
 
 ## Kurzbeschreibung
 
-Rt Kamenjak, Bucht von Medulin mit Untiefen, Ankerplätze, Übergang zum Kvarner bei Rt Marlera.
+Rt Marlera, Übergang zum Kvarner, Marina Pomer, Porto Volme und Schutzlandschaft Kamenjak.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,15 +29,15 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Rt Marlera
 
-Rt Marlera (44°48'N, 14°00'E) ist der östliche Eckpunkt der Südspitze Istriens. Das Kap ist 21 m hoch, kahl und steil und ragt 1,7 sm nach SO vor; es trägt ein Leuchtfeuer auf einem 9 m hohen Turm. Hier beginnt der Kvarner (Kapitel 3).
+Rt Marlera (44°48'N, 14°00'E) ist der östliche Eckpunkt der Südspitze Istriens. Das Kap ist 21 m hoch, kahl und steil und ragt 1,7 sm nach SO vor; es trägt ein Leuchtfeuer auf einem 9 m hohen Turm. Hier beginnt der Kvarner; die Fortsetzung steht im entsprechenden Nachbarband der Serie Adria.
 
 ### ACI Marina Pomer
 
-- ACI Marina Pomer im innersten Nordwestteil der Bucht, etwa 10 km von Pula: rund 290 Plätze, Tiefgang bis 3,5 m, UKW 17. Hinter dem Wellenbrecher liegt man gut, an den Plätzen am Wellenbrecher wird es bei starkem Nordwind unruhig. Zufahrt östlich von Fenera, dann zwischen Ceja und Bodulaš, näher an Ceja, wo es tiefer ist; nachts dem Feuer auf Rt Munat folgen.
+- ACI Marina Pomer im innersten Nordwestteil der Bucht, etwa 10 km von Pula: rund 290 Plätze, Tiefgang bis 3,5 m, UKW 17. Hinter dem Wellenbrecher liegt man gut, an den Plätzen am Wellenbrecher wird es bei starkem Nordwind unruhig. Die überlieferte Zufahrt führt östlich von Fenera und zwischen Ceja und Bodulaš. Die Anweisung, sich näher an Ceja zu halten oder nachts nur einem Feuer zu folgen, reicht ohne aktuelle Karte und gesicherte Tiefen nicht als Ansteuerungsanleitung aus.
 
 ### Marina Porto Volme
 
-- In Medulin liegt außerdem die Marina Porto Volme.
+- Marina Porto Volme liegt im Gebiet Banjole/Volme an der Bucht Soline und ist vom inneren Medulinski zaljev beziehungsweise der Marina Pomer zu unterscheiden. Die genaue Zufahrt und Betriebsdaten sind nicht aktuell bestätigt.
 
 ### Kap Kamenjak und Archipel von Medulin
 
@@ -47,9 +47,4 @@ Rt Marlera (44°48'N, 14°00'E) ist der östliche Eckpunkt der Südspitze Istrie
 
 - Zuständig ist die Hafenbehörde Pula, Tel. +385 52 222 037.
 
-[QUELLE PRÜFEN: Ankerplätze und Bojenfelder bei Premantura und im Schutzgebiet Kamenjak; Untiefen im inneren Medulinski zaljev; Angaben zur Marina Porto Volme] [@src-nga-pub131-2025, Abschn. 20.9, S. 469]
-
-### Für die Recherche verwendete Quellen
-
-- NGA, Pub. 131 (2011), 20.8 und 20.9.
-- Recherche 27.11.2026 (Lauf run-001): ADAC Skipper-Portal, CruisersWiki (Marina Pomer), istra.hr, kroati.de.
+Die Kapazität und verfügbare Tiefe der Marina Pomer sowie Anker- und Bojenregelungen im Gebiet Kamenjak sind vor der Fahrt zu bestätigen. Die Landschaftsschutzbezeichnung allein beschreibt keine räumlich vollständige Ankerregel.

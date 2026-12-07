@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Reviergrenzen, Gebrauch des Bands, Positions- und Tiefenbezüge sowie Umfang und Grenzen des fachlichen Abgleichs.
 
 ## Kurzbeschreibung
 
-Lagune von Grado, Zufahrten, Isonzo-Mündung, Hafen und Marinas von Monfalcone, Untiefen und Fischfarmen.
+Reviergrenzen, Gebrauch des Bands, Positions- und Tiefenbezüge sowie Umfang und Grenzen des fachlichen Abgleichs.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,6 +27,14 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Golf von Triest (slowenisch und kroatisch Tržaški zaliv) öffnet sich zwischen Grado und Rt Gornja Savudrija, 11,5 sm SSO. Seine Nordseite ist flach und von Lagunen gesäumt, die Nordostseite hoch und steil, die Südostseite stark gegliedert und von mäßig hohen Hügeln begleitet. [@src-nga-pub131-2025, Abschn. 20.4, S. 466; @src-nga-pub131-2025, Abschn. 20.17, S. 472]
+Der Golf von Triest (slowenisch und kroatisch Tržaški zaliv) öffnet sich zwischen Grado und Rt Gornja Savudrija, 11,5 sm SSO. Seine Nordseite ist flach und von Lagunen gesäumt, die Nordostseite hoch und steil, die Südostseite stark gegliedert und von mäßig hohen Hügeln begleitet.
 
 ![](bild:img-02-01-golf-von-triest-uebersicht)
+
+### Gebrauch und Redaktionsstand
+
+Dieser Band behandelt die Küste von Grado über Triest und Slowenien bis Rt Marlera. Er beschreibt ausgewählte Häfen, Marinas, Buchten und Küstengefahren; er ist kein vollständiges Liegeplatzverzeichnis. Die allgemeinen Grundlagen zu Wetter, Wasserstand, Funk und Einreise stehen im Überblicksband der Serie Adria.
+
+Redaktioneller Abgleich: Dezember 2026. Die Küstenbeschreibungen wurden mit einer Ausgabe von 2025 abgeglichen, die bis zum 5. Juli 2025 berichtigt ist; die hier aufgeführten Feuer mit dem Verzeichnis vom November 2025. Ein durchgehend bis Dezember 2026 berichtigter nautischer Datenstand ist nicht nachgewiesen. Abweichende ältere oder ungeklärte Angaben sind beim jeweiligen Inhalt gekennzeichnet.
+
+Positionen in diesem Band sind Übersichtspunkte in WGS84, keine geprüften Ansteuerungswegpunkte. Tiefen sind übernommene Karten- oder Beschreibungswerte und keine Zusicherung der heute verfügbaren Wassertiefe. Soweit bei einer Einzelangabe kein belastbarer Höhen- oder Tiefenbezug vorliegt, ist sie nicht für eine abschließende Tiefgangs- oder Durchfahrtentscheidung geeignet. Aktuelle amtliche Karten, Berichtigungen, Navigationswarnungen und örtliche Anweisungen bleiben für die Fahrt erforderlich. Skizzen dienen der Orientierung und sind nicht zur Navigation bestimmt.

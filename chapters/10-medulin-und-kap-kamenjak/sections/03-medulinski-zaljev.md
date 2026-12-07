@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Medulinski zaljev, vorgelagerte Inseln und die überlieferte Ankerlage bei Fenera.
 
 ## Kurzbeschreibung
 
-Rt Kamenjak, Bucht von Medulin mit Untiefen, Ankerplätze, Übergang zum Kvarner bei Rt Marlera.
+Medulinski zaljev, vorgelagerte Inseln und die überlieferte Ankerlage bei Fenera.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,8 +29,10 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Medulinski zaljev
 
-Der Medulinski zaljev öffnet sich zwischen Rt Marlera und Rt Kamenjak. Rt Kašteja, das Ende einer flachen Halbinsel, die von der Nordostseite nach Süden vorspringt, teilt ihn in eine innere und eine äußere Bucht. In der äußeren Bucht liegen mehrere Inselchen und Felsen; das äußerste, Fenera (in der Vorlage Finera), trägt eine Bake.
+Der Medulinski zaljev öffnet sich zwischen Rt Marlera und Rt Kamenjak. Rt Kašteja, das Ende einer flachen Halbinsel, die von der Nordostseite nach Süden vorspringt, teilt ihn in eine innere und eine äußere Bucht. In der äußeren Bucht liegen mehrere Inselchen und Felsen; das äußerste, Fenera (auch Finera), trägt eine Bake.
 
 ### Ankerplatz bei Fenera
 
-Ortskundige kleine Fahrzeuge ankern etwa 0,2 sm NNW davon auf 16 m, Schlick. [@src-nga-pub131-2025, Abschn. 20.9, S. 469]
+Ortskundige kleine Fahrzeuge ankern etwa 0,2 sm NNW davon auf 16 m, Schlick.
+
+Die Beschreibung der Ankerlage belegt weder eine heutige Erlaubnis noch freie Schwojfläche. Schutzgebiets- und Konzessionsgrenzen sowie Unterwasserhindernisse sind vor dem Ankern anhand aktueller örtlicher Angaben zu klären.

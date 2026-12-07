@@ -1,8 +1,6 @@
 ---
-source_commit: 091362998eb514b895ba25c849a5104da1cd53d4
-source_digest: 2df126e91ef7a337448c0bfcbd6854803b74826b7e4260ff96fbefbd2bb67f17
+source_commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+source_digest: 4f34010caf450b66eb1d21f65647d99e1d22d4737fc276d93164b15d83a74d38
 ---
 
-LukaPula mitÜberblick, Ansteuerung, Hafenbeschreibung, Ankern undSperren. ImletztenAbschnitt ACIMarinaPula, MarinaPolesana, MarinaVeruda undUvalaKanalić getrennt benannt; Hafenbehörde sowieallgemeineEinfahrt-/Ankerhinweise wiederaufPula bezogen. AlteMarinegenehmigung undheutigeNutzung bleiben offeneQuellenfragen.
-
-Bearbeitungsumfang7.Dezember2026: ortsbezogene Unterüberschriften, keine Sachtextänderung. AlteAngaben, Quellenmarker und offenePrüfpunkte unverändert; keine neue Fakten-/Sprachfreigabe. Bericht: editorial/ortsbezogene-untergliederung-2026-12-07.md.
+Lage der Luka Pula und ihre Einfahrt zwischen Rt Kumpar und Rt Kristo. Landmarken der Hafenzufahrt Pula und die Küste von Rt Kamenjak bis Rt Verudica. Äußerer und innerer Hafen Pula, Inseln, Tiefen und gewerbliche Hafenanlagen. Ankern, Hafenzugang, Marinas in Pula und Veruda sowie Grenzen der Ankerangaben für Kanalić. Redaktionell nach dem regionalen Regelwerk überarbeitet. Fachlicher Küstenabgleich mit Pub. 131 (2025), aktuelle örtliche Bestätigungen nur im dokumentierten Umfang. Offene wesentliche Punkte stehen im Initialisierungsbericht. Keine neue Autorenfreigabe.

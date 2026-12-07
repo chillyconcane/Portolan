@@ -2,21 +2,19 @@
 
 ## Kurzbeschreibung
 
-Grenzübergang auf See, Handelshafen und Marina Koper, Izola, Einklarieren in Slowenien.
+Form und Landmarken des Koperski zaliv, Mündung der Rižana und Untiefe vor Rt Debeli. Koper, Stadt- und Handelshafen, Ankerreeden der Berufsschifffahrt und Fischereihindernisse. Lage und Nutzung des kleinen Hafens von Izola. Ankunft in Slowenien, Trennung von Personen- und Schiffsformalitäten, VTS, Marinas und amtliche Karten.
 
 ## Ziel des Kapitels
 
-![](bild:img-02-03-koper-lageplan)
-
-Die nördliche slowenische Küste beschreiben.
+Form und Landmarken des Koperski zaliv, Mündung der Rižana und Untiefe vor Rt Debeli. Koper, Stadt- und Handelshafen, Ankerreeden der Berufsschifffahrt und Fischereihindernisse. Lage und Nutzung des kleinen Hafens von Izola. Ankunft in Slowenien, Trennung von Personen- und Schiffsformalitäten, VTS, Marinas und amtliche Karten.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 3.1 | Koperski zaliv | `revision` |
-| 3.2 | Koper | `approved` |
-| 3.3 | Izola | `approved` |
+| 3.2 | Koper | `revision` |
+| 3.3 | Izola | `revision` |
 | 3.4 | Anlaufen Sloweniens | `revision` |
 
 ## Kapitelstatus
@@ -25,4 +23,4 @@ Die nördliche slowenische Küste beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

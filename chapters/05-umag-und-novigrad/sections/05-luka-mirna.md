@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Luka Mirna, Ufer, Plićina Val, Windoffenheit und ungeklärte örtliche Ankerregeln.
 
 ## Kurzbeschreibung
 
-Rt Savudrija, Umag als Einklarierungshafen, Novigrad und Mirna-Mündung, Untiefen vor der Küste.
+Luka Mirna, Ufer, Plićina Val, Windoffenheit und ungeklärte örtliche Ankerregeln.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,25 +29,18 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Luka Mirna
 
-Die Luka Mirna (italienisch Porto Quieto, 45°18'N, 13°34'E) öffnet sich zwischen Rt Zub und Rt Lameja, 1,2 sm NNW. In ihren Nordostteil mündet die Mirna durch ein deutliches Tal. Das Südufer besteht aus Hügeln und Klippen; das Nordufer fällt sanft ab, an seinem Ostende mit steilen rötlichen Klippen. Am Nordufer steht der auffällige Schornstein einer Ziegelei. Die Tiefe nimmt von 20 m in der Einfahrt zum Buchtende gleichmäßig ab. Die Untiefe Plićina Val, 0,5 sm WSW von Rt Lameja, ist die äußere Gefahr an der Nordseite der Einfahrt und mit einer Tonne bezeichnet. [@src-nga-pub131-2025, Abschn. 20.16, S. 472]
+Die Luka Mirna (italienisch Porto Quieto, 45°18'N, 13°34'E) öffnet sich zwischen Rt Zub und Rt Lameja, 1,2 sm NNW. In ihren Nordostteil mündet die Mirna durch ein deutliches Tal. Das Südufer besteht aus Hügeln und Klippen; das Nordufer fällt sanft ab, an seinem Ostende mit steilen rötlichen Klippen. Am Nordufer steht der auffällige Schornstein einer Ziegelei. Die Tiefe nimmt von 20 m in der Einfahrt zum Buchtende gleichmäßig ab. Die Untiefe Plićina Val, 0,5 sm WSW von Rt Lameja, ist die äußere Gefahr an der Nordseite der Einfahrt und mit einer Tonne bezeichnet.
 
 Die Bucht bietet guten Ankergrund, geschützt bei allen Winden außer aus W und SW.
 
 ### ACI Marina Umag
 
-- ACI Marina Umag im Nordteil des Stadthafens, ganzjährig: rund 475 Plätze im Wasser bis 40 m, Tiefgang bis 5 m, UKW 17. Umag ist Einklarierungshafen. Vor der Einfahrt auf die Untiefe Paklena achten; ihr Leuchtfeuer steht nach OpenSeaMap etwa 0,6 sm NW der Hafeneinfahrt. [@src-nga-pub131-2025, Abschn. 20.17, S. 472; @src-nga-pub131-2025, Abschn. 20.10, S. 469–470]
+Die ACI Marina Umag liegt nördlich dieser Bucht; Ankunft und Liegeplätze stehen in Abschnitt 5.2.
 
 ### Marina Nautica (Novigrad)
 
-- Marina Nautica an der Ostseite der Bucht von Novigrad: rund 365 Plätze bis 40 m, Tiefgang bis 4 m, UKW 17, Tel. +385 52 600 480.
+Marina Nautica liegt bei Novigrad; ihre Angaben stehen in Abschnitt 5.4.
 
 ### Luka Mirna – Ankerregeln
 
-- Für das Ankern gelten die kroatischen Abstandsregeln (siehe 1.7).
-
-[QUELLE PRÜFEN: Liegeplätze und örtliche Ankerregeln in der Luka Mirna]
-
-### Quellen
-
-- NGA, Pub. 131 (2011), 20.17 bis 20.20.
-- Recherche 27.11.2026 (Lauf run-001): istra.hr, Total Croatia Sailing, CruisersWiki, ADAC Skipper-Portal, sea-seek, OpenSeaMap.
+- Die Bucht ist gegen W und SW offen. Örtliche Ankerverbote, Konzessionsflächen, Leitungen und Abstandsvorgaben sind vor dem Ankern gesondert zu klären. Die vorhandene Beschreibung des Haltegrunds belegt keine heutige Ankererlaubnis.

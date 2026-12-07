@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Luka Umag, Paklena-Untiefe und Ankunft in der ACI Marina Umag.
 
 ## Kurzbeschreibung
 
-Rt Savudrija, Umag als Einklarierungshafen, Novigrad und Mirna-Mündung, Untiefen vor der Küste.
+Luka Umag, Paklena-Untiefe und Ankunft in der ACI Marina Umag.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -31,13 +31,15 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Luka Umag
 
-Die Luka Umag (45°26'N, 13°31'E) ist eine kleine Bucht. Die Stadt Umag, ein Badeort, liegt auf dem südlichen Einfahrtskap. Ein gebogener Wellenbrecher führt von der Stadt nach NW und bildet einen kleinen Hafen mit 4 m Tiefe. Die Bucht eignet sich für kleine Fahrzeuge mit wenig Tiefgang. [@src-nga-pub131-2025, Abschn. 20.17, S. 472]
+Die Luka Umag (45°26'N, 13°31'E) ist eine kleine Bucht. Die Stadt Umag, ein Badeort, liegt auf dem südlichen Einfahrtskap. Ein gebogener Wellenbrecher führt von der Stadt nach NW und bildet einen kleinen Hafen mit 4 m Tiefe. Die Bucht eignet sich für kleine Fahrzeuge mit wenig Tiefgang.
 
 - Ankern westlich des Kirchturms der Stadt auf 18 m, Schlick; kleine Fahrzeuge ankern in der Mitte des Hafens.
 - Wer von Norden kommt, muss die Paklena-Untiefe meiden.
 - 0,4 sm südlich des Wellenbrechers geht ein Seekabel an Land.
-- Der Hafen hört nach der Vorlage UKW-Kanal 10 und 16 ab (Stand 2011).
+- Der Hafen ist auf UKW-Kanal 10 und 16 verzeichnet (2025); den Marina-Arbeitskanal davon unterscheiden.
 
 ### ACI Marina Umag
 
-- ACI Marina Umag im Nordteil des Stadthafens: 515 Liegeplätze und 40 Landplätze, im bezeichneten Fahrwasser 4 m. UKW 17; wer kommt, meldet sich spätestens eine halbe Stunde vor dem Einlaufen auf Kanal 17 oder telefonisch und wartet auf die Zuweisung. [@src-web-aci-umag; @src-web-aci-bedingungen] [QUELLE PRÜFEN: größte Bootslänge, auf der ACI-Seite widersprüchlich]
+- ACI Marina Umag im Nordteil des Stadthafens: 515 Liegeplätze und 40 Landplätze, im bezeichneten Fahrwasser 4 m. UKW 17; wer kommt, meldet sich spätestens eine halbe Stunde vor dem Einlaufen auf Kanal 17 oder telefonisch und wartet auf die Zuweisung.
+
+Die Betreiberangabe von 515 Wasser- und 40 Landplätzen sowie die Ankunftsbedingungen stammen aus einer früheren Recherche; sie konnten aktuell nicht erneut abgerufen werden. Größte Bootslänge und verfügbare Tiefe vor der Buchung bestätigen lassen.

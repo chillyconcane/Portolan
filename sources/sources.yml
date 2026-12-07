@@ -11,43 +11,14 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Bereitgestellte
+    Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
-- id: src-nga-pub132-2020-stand2024
-  type: book
-  title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
-  author:
-  - literal: National Geospatial-Intelligence Agency
-  edition: '16'
-  issued:
-    date-parts:
-    - - 2020
-  publisher: National Geospatial-Intelligence Agency
-  publisher-place: Springfield, Virginia
-  URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
-  gw:
-    kind: book
-    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
-- id: src-nga-pub113-2011
-  type: book
-  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea, Black Sea and Azovskoye More'
-  author:
-  - literal: National Geospatial-Intelligence Agency
-  issued:
-    date-parts:
-    - - 2011
-  publisher: National Geospatial-Intelligence Agency
-  publisher-place: Bethesda, MD
-  note: Nur die Ausgabe 2011 vorhanden; aktuelle Kennungen offen.
-  gw:
-    kind: book
-    license: gemeinfrei (17 U.S.C. § 105)
 - id: src-web-aci-umag
   type: webpage
-  title: 'ACI marina Umag'
+  title: ACI marina Umag
   author:
   - literal: Adriatic Croatia International Club
   URL: https://aci-marinas.com/marina/aci-umag/
@@ -61,7 +32,7 @@ references:
     kind: web
 - id: src-web-aci-bedingungen
   type: webpage
-  title: 'General Terms and Conditions for Online Daily Berth Bookings at ACI Marinas'
+  title: General Terms and Conditions for Online Daily Berth Bookings at ACI Marinas
   author:
   - literal: Adriatic Croatia International Club
   URL: https://aci-marinas.com/general-conditions/
@@ -75,7 +46,7 @@ references:
     kind: web
 - id: src-web-istra-marina-nautica
   type: webpage
-  title: 'Marina Nautica'
+  title: Marina Nautica
   author:
   - literal: Tourismusverband Istrien (istra.hr)
   URL: https://www.istra.hr/en/experience/sun-and-sea/nautics/3777
@@ -84,12 +55,13 @@ references:
     - - 2026
       - 12
       - 5
-  note: Offizielles Tourismusportal der Gespanschaft Istrien; am Abrufdatum nur über den Suchindex gelesen.
+  note: Offizielles Tourismusportal der Gespanschaft Istrien; am Abrufdatum nur über
+    den Suchindex gelesen.
   gw:
     kind: web
 - id: src-web-nautica-karriere
   type: webpage
-  title: 'Career – Hotel Nautica'
+  title: Career – Hotel Nautica
   author:
   - literal: Nautica Hotels (Betreiber der Marina)
   URL: https://nauticahotels.com/career/
@@ -98,12 +70,13 @@ references:
     - - 2026
       - 12
       - 5
-  note: Betreiberseite mit Kenndaten der Marina; am Abrufdatum nur über den Suchindex gelesen.
+  note: Betreiberseite mit Kenndaten der Marina; am Abrufdatum nur über den Suchindex
+    gelesen.
   gw:
     kind: web
 - id: src-web-noonsite-marina-nautica
   type: webpage
-  title: 'Marina Nautica Novigrad'
+  title: Marina Nautica Novigrad
   author:
   - literal: Noonsite
   URL: https://www.noonsite.com/?p=30111
@@ -117,7 +90,7 @@ references:
     kind: web
 - id: src-web-grado-mandracchio
   type: webpage
-  title: 'Porto Mandracchio'
+  title: Porto Mandracchio
   author:
   - literal: Comune di Grado
   URL: https://grado.it/en/discover-grado/the-town/porto-mandracchio
@@ -126,12 +99,13 @@ references:
     - - 2026
       - 12
       - 5
-  note: Form des umgekehrten Y, Bau unter österreichischer Verwaltung Anfang des 20. Jahrhunderts; am Abrufdatum nur über den Suchindex gelesen.
+  note: Form des umgekehrten Y, Bau unter österreichischer Verwaltung Anfang des 20.
+    Jahrhunderts; am Abrufdatum nur über den Suchindex gelesen.
   gw:
     kind: web
 - id: src-web-grado-wassersport
   type: webpage
-  title: 'Useful information for yachtsmen / The marinas'
+  title: Useful information for yachtsmen / The marinas
   author:
   - literal: Comune di Grado
   URL: https://grado.it/en/discover-grado/nautical-services-and-marinas/useful-information-for-yachtsmen
@@ -140,12 +114,13 @@ references:
     - - 2026
       - 12
       - 5
-  note: Gastplätze im Mandracchio über die Lega Navale, nicht reservierbar, rot-weiße Bojen; am Abrufdatum nur über den Suchindex gelesen.
+  note: Gastplätze im Mandracchio über die Lega Navale, nicht reservierbar, rot-weiße
+    Bojen; am Abrufdatum nur über den Suchindex gelesen.
   gw:
     kind: web
 - id: src-web-turismofvg-lni-grado
   type: webpage
-  title: 'Lega Navale Italiana Grado'
+  title: Lega Navale Italiana Grado
   author:
   - literal: PromoTurismoFVG
   URL: https://www.turismofvg.it/en/sea/nautical/lega-navale-italiana-grado
@@ -154,12 +129,13 @@ references:
     - - 2026
       - 12
       - 5
-  note: Zufahrt, 2,5 bis 3 m am ersten Pfahl; am Abrufdatum nur über den Suchindex gelesen.
+  note: Zufahrt, 2,5 bis 3 m am ersten Pfahl; am Abrufdatum nur über den Suchindex
+    gelesen.
   gw:
     kind: web
 - id: src-web-predictwind-lni-grado
   type: webpage
-  title: 'Lega Navale Italiana – Sezione di Grado'
+  title: Lega Navale Italiana – Sezione di Grado
   author:
   - literal: PredictWind
   URL: https://www.predictwind.com/de/marinas/italy/friuli-venezia-giulia/lega-navale-italiana---sezione-di-grado
@@ -173,7 +149,7 @@ references:
     kind: web
 - id: src-web-cruiserswiki-lni-grado
   type: webpage
-  title: 'Lega Navale, Grado'
+  title: Lega Navale, Grado
   author:
   - literal: CruisersWiki
   URL: https://www.cruiserswiki.org/wiki/Lega_Navale,_Grado
@@ -187,7 +163,7 @@ references:
     kind: web
 - id: src-web-ilnordest-dragaggio-grado
   type: webpage
-  title: 'Al via i lavori di dragaggio nel porto di Grado'
+  title: Al via i lavori di dragaggio nel porto di Grado
   author:
   - literal: Il Nordest
   URL: https://www.ilnordest.it/economia/al-via-i-lavori-di-dragaggio-nel-porto-di-grado-vqxsj0id
@@ -199,3 +175,53 @@ references:
   note: Erscheinungsjahr über den Suchindex nicht erkennbar.
   gw:
     kind: web
+- id: src-nga-pub113-2025
+  type: book
+  title: List of Lights, Radio Aids and Fog Signals, Pub. 113 (Ausgabe November 2025)
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+      - 11
+  note: November 2025; Grado Nr. 11608–11628 und Novigrad Nr. 11892–11900 gezielt
+    abgeglichen. Kein Berichtigungsnachweis bis Dezember 2026.
+- id: src-web-brijuni-nautics-2026
+  type: webpage
+  title: Nautical tourism in Brijuni National Park
+  author:
+  - literal: Public Institution Brijuni National Park
+  URL: https://np-brijuni.hr/en/nautics
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Zugangsregel, Zuständigkeit Hafenbehörde Pula, UKW 9, Gebührenabgrenzung und
+    Bootslänge bis 55 m gelesen; Preisliste selbst noch nicht vollständig geprüft.
+- id: src-web-govsi-maritime-2026
+  type: webpage
+  title: Slovenian Maritime Administration
+  author:
+  - literal: Republik Slowenien
+  URL: https://www.gov.si/en/state-administration/bodies-within-ministries/slovenian-maritime-administration/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Zuständigkeit und Hinweis auf Koper VTS/Maritime National Single Window; bestätigt
+    keine pauschalen Yacht-Voranmeldefristen oder Registrierungsregeln.
+- id: src-web-koper-vts-2026
+  type: webpage
+  title: Vessel Traffic Service – Koper VTS
+  author:
+  - literal: Slovenian Maritime Administration
+  URL: https://www.gov.si/en/registries/services/koper-vts/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Geltungsbereich, Teilnahmeschwellen, Meldung eine Stunde vorher, Hörwache
+    und Funkkanäle direkt gelesen.

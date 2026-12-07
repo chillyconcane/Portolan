@@ -1,8 +1,6 @@
 ---
-source_commit: 091362998eb514b895ba25c849a5104da1cd53d4
-source_digest: a04a157093be2deb33f2f7db4b209062892783509bcfca2ddfb3d30bd991e37d
+source_commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+source_digest: 55047842afa82e760880a48c126cb9168d157a9e024a66093e89da2785bdd191
 ---
 
-Sistiana, Küste bisMiramare, ValleGrignano undBarcola; PortoTrieste mit Fahrwassern, Bora/Wasserstand und Hindernissen; BaiaMuggia mit örtlichen Anlagen. MarinaSanGiusto, BacinoSacchetta undPortoSanRocco jetzt getrennt benannt, Hafenbehörde separat. Triest-Lageplan eigeneEinheit. Keine sachliche Neubestätigung der alten Hafenverfahren.
-
-Bearbeitungsumfang7.Dezember2026: ortsbezogene Unterüberschriften, keine Sachtextänderung. AlteAngaben, Quellenmarker und offenePrüfpunkte unverändert; keine neue Fakten-/Sprachfreigabe. Bericht: editorial/ortsbezogene-untergliederung-2026-12-07.md.
+Sistiana, Miramare, Grignano und Barcola; Küstenmerkmale, Wrack und Wasserungsgebiete. Triester Hafenteile, Verkehrswege, Landmarken, Bora, Wasserstandsänderungen und Hindernisse. Baia di Muggia, Tankerverkehr und die Liegeplatzanlagen San Giusto, Sacchetta und Porto San Rocco. Redaktionell nach dem regionalen Regelwerk überarbeitet. Fachlicher Küstenabgleich mit Pub. 131 (2025), aktuelle örtliche Bestätigungen nur im dokumentierten Umfang. Offene wesentliche Punkte stehen im Initialisierungsbericht. Keine neue Autorenfreigabe.

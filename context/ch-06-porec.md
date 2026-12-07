@@ -1,8 +1,6 @@
 ---
-source_commit: 091362998eb514b895ba25c849a5104da1cd53d4
-source_digest: 62a0dd52e843f5997794b82669b09dae2f3df4612b8314d6a365ecae52d08b63
+source_commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+source_digest: b9d311259e6f57fe55ae27c272de8aed65aecf48873ee9b78b26e0274bb9acf9
 ---
 
-KüsteRtZub bisPoreč undLukaPoreč; Küste bisLimski kanal mit fünf Marinas. MarinaPoreč, Červar-Porat, Parentium, Funtana undVrsar jeweils eigener Unterabschnitt. GemeinsamerFunkhinweis und Hafenbehörde/Ankerregeln alsübergreifendeEinheiten. OffeneBojen-/Ankerplatzfragen bleiben.
-
-Bearbeitungsumfang7.Dezember2026: ortsbezogene Unterüberschriften, keine Sachtextänderung. AlteAngaben, Quellenmarker und offenePrüfpunkte unverändert; keine neue Fakten-/Sprachfreigabe. Bericht: editorial/ortsbezogene-untergliederung-2026-12-07.md.
+Rt Zub und die vorgelagerten Riffe zwischen dem Kap und Poreč. Luka Poreč, Sveti Nikola und Hrid Barbaran; Tiefen, Reede und Funk. Küstengefahren und Marinas von Červar-Porat bis Vrsar; örtliche Zuständigkeit und Ankerplätze. Redaktionell nach dem regionalen Regelwerk überarbeitet. Fachlicher Küstenabgleich mit Pub. 131 (2025), aktuelle örtliche Bestätigungen nur im dokumentierten Umfang. Offene wesentliche Punkte stehen im Initialisierungsbericht. Keine neue Autorenfreigabe.

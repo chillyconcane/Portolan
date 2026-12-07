@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Punta Sdobba, Sandbänke, Golfo di Panzano und der kleine Hafen von Duino.
 
 ## Kurzbeschreibung
 
-Lagune von Grado, Zufahrten, Isonzo-Mündung, Hafen und Marinas von Monfalcone, Untiefen und Fischfarmen.
+Punta Sdobba, Sandbänke, Golfo di Panzano und der kleine Hafen von Duino.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -37,4 +37,4 @@ Der Golfo di Panzano mit flachen Ufern reicht von Punta Sdobba bis Duino, 3,4 sm
 
 ### Duino
 
-Duino ist an seinen gelblichen Häusern und der sehr auffälligen Burg zu erkennen. Vor dem Ort liegt ein kleiner, von zwei Molen geschützter Hafen für Fischer und Sportboote. [@src-nga-pub131-2025, Abschn. 20.5, S. 466–467; @src-nga-pub131-2025, Abschn. 20.6, S. 467–468]
+Duino ist an seinen gelblichen Häusern und der sehr auffälligen Burg zu erkennen. Vor dem Ort liegt ein kleiner, von zwei Molen geschützter Hafen für Fischer und Sportboote.

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Luka Novigrad, Marina Nautica, Zufahrtsuntiefen und Hafenfeuer.
 
 ## Kurzbeschreibung
 
-Rt Savudrija, Umag als Einklarierungshafen, Novigrad und Mirna-Mündung, Untiefen vor der Küste.
+Luka Novigrad, Marina Nautica, Zufahrtsuntiefen und Hafenfeuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -31,15 +31,15 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Luka Novigrad
 
-Novigrad (italienisch Cittanova, 45°19'N, 13°34'E) liegt auf der Halbinsel, die Rt Lameja bildet, an der Nordseite der Mündungsbucht der Mirna. Die teilweise ummauerte Stadt mit auffälligem Kirchturm ist vor dem dunklen Mirnatal sehr gut zu sehen. Ein kleiner Hafen mit Wellenbrecher vor der Stadt ist für kleine Fahrzeuge bis 3 m Tiefgang zugänglich. Die kleine Bucht nördlich davon ist voller Untiefen, ebenso die Zufahrt zum Hafen. Bis 8 sm westlich von Novigrad liegen mehrere Wracks. [@src-nga-pub131-2025, Abschn. 20.16, S. 472]
+Novigrad (italienisch Cittanova, 45°19'N, 13°34'E) liegt auf der Halbinsel, die Rt Lameja bildet, an der Nordseite der Mündungsbucht der Mirna. Die teilweise ummauerte Stadt mit auffälligem Kirchturm ist vor dem dunklen Mirnatal sehr gut zu sehen. Ein kleiner Hafen mit Wellenbrecher vor der Stadt ist für kleine Fahrzeuge bis 3 m Tiefgang zugänglich. Die kleine Bucht nördlich davon ist voller Untiefen, ebenso die Zufahrt zum Hafen. Bis 8 sm westlich von Novigrad liegen mehrere Wracks.
 
 ![](bild:img-02-05-novigrad-hafenplan)
 
 ### Marina Nautica
 
-- Marina Nautica vor der Altstadt, keine ACI-Marina: 365 Liegeplätze im Wasser und 50 an Land, Strom und Wasser an allen Plätzen. Die nächste ACI-Marina liegt rund 7 sm nördlich in Umag (5.2). [@src-web-istra-marina-nautica; @src-web-nautica-karriere]
-- Funkkanal und Tiefen der Marina stehen bisher nur in Hafenführern der Nutzer (UKW 17, um 4 m). [@src-web-noonsite-marina-nautica] [QUELLE PRÜFEN: UKW-Kanal, Tiefen und größte Bootslänge bei der Marina oder der Hafenbehörde bestätigen]
+- Marina Nautica vor der Altstadt, keine ACI-Marina: 365 Liegeplätze im Wasser und 50 an Land, Strom und Wasser an allen Plätzen. Die nächste ACI-Marina liegt rund 7 sm nördlich in Umag (5.2).
+- UKW-Kanal 17 und etwa 4 m Tiefe sind nur sekundär überlieferte Orientierungsangaben; aktuelle Bestätigung durch Betreiber oder Hafenbehörde fehlt.
 
 ### Luka Novigrad – Feuer
 
-- Wellenbrecherkopf Luka Novigrad: L.Fl.WRG 5 s, 7 m, Tragweite W 8 sm, R 5 sm, G 6 sm, weißer achteckiger Turm. Molenkopf: Fl.W 3 s, 7 m, 3 sm. Mole des Bootshafens: F.G, 5 m, 3 sm (Stand 2011). [@src-nga-pub113-2011, Nr. 11892–11900, S. 206]
+- Wellenbrecherkopf Luka Novigrad: Fl.WRG 5 s, 7 m, Tragweite W 8 sm, R 5 sm, G 6 sm, weißer achteckiger Turm. Molenkopf: Fl.W 3 s, 7 m, 3 sm. Mole des Bootshafens: F.G, 5 m, 3 sm (November 2025).

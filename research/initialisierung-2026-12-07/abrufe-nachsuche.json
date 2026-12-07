@@ -1,0 +1,53 @@
+[
+  {
+    "id": "brijuni-home",
+    "url": "https://www.np-brijuni.hr/en",
+    "final_url": "https://np-brijuni.hr/en",
+    "status": 200,
+    "characters": 3507,
+    "sha256": "4fa294bceaf60cb945af6740d58beb8b26863fa07d003a1b35f53f196335f36c",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "brijuni-nautika",
+    "url": "https://www.np-brijuni.hr/en/plan-your-visit/nautics",
+    "final_url": "https://np-brijuni.hr/en/nautics",
+    "status": 200,
+    "characters": 4189,
+    "sha256": "49c8a9263b3ca6303624652eb9948c6c8f9e356c5bcc580aed83564aeedcc36e",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "govsi-vts-current",
+    "url": "https://www.gov.si/en/topics/vessel-traffic-service-vts/",
+    "final_url": "https://www.gov.si/en/topics/vessel-traffic-service-vts/",
+    "status": 404,
+    "characters": 199,
+    "sha256": "0d9adf2170300683b9c8c2358fed5828e428b83bccc30046aa0a4297e9a39413",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "marina21",
+    "url": "https://marina21.com/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "hhi-warnings",
+    "url": "https://www.hhi.hr/en/e-services/radio-navigational-warnings",
+    "final_url": "https://www.hhi.hr/en/e-services/radio-navigational-warnings",
+    "status": 200,
+    "characters": 3090,
+    "sha256": "2aa68ad2dc38f20a8f654e30701dac7dccd58584b10fe8c484d7e3cedfb1c228",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "turismo-grado",
+    "url": "https://www.turismofvg.it/en/sea/nautical/lega-navale-italiana-grado",
+    "final_url": "https://www.turismofvg.it/en/sea/nautical/lega-navale-italiana-grado",
+    "status": 503,
+    "characters": 91,
+    "sha256": "2f85832e31ca57711e6107af6b142363351ae516adb71c69afc643fac26be7f6",
+    "date": "2026-12-07"
+  }
+]

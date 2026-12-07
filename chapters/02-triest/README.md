@@ -2,13 +2,11 @@
 
 ## Kurzbeschreibung
 
-Ansteuerung, Sistiana, Häfen und Marinas der Stadt, Verkehrstrennung und Berufsschifffahrt, Bora-Lage.
+Sistiana, Miramare, Grignano und Barcola; Küstenmerkmale, Wrack und Wasserungsgebiete. Triester Hafenteile, Verkehrswege, Landmarken, Bora, Wasserstandsänderungen und Hindernisse. Baia di Muggia, Tankerverkehr und die Liegeplatzanlagen San Giusto, Sacchetta und Porto San Rocco.
 
 ## Ziel des Kapitels
 
-![](bild:img-02-02-triest-lageplan)
-
-Den größten Hafen der Nordadria für Sportboote erschließen.
+Sistiana, Miramare, Grignano und Barcola; Küstenmerkmale, Wrack und Wasserungsgebiete. Triester Hafenteile, Verkehrswege, Landmarken, Bora, Wasserstandsänderungen und Hindernisse. Baia di Muggia, Tankerverkehr und die Liegeplatzanlagen San Giusto, Sacchetta und Porto San Rocco.
 
 ## Abschnitte
 
@@ -24,4 +22,4 @@ Den größten Hafen der Nordadria für Sportboote erschließen.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

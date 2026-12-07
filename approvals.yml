@@ -1869,3 +1869,339 @@ entries:
   commit: 091362998eb514b895ba25c849a5104da1cd53d4
   note: 'Auftrag: Abschnitte anhand der benannten Häfen, Buchten und Ankerplätze in
     Unterabschnitte gliedern.'
+- kind: section
+  id: sec-01-02-porto-buso
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-01-02-porto-buso
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-01-02-porto-buso
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
+- kind: section
+  id: sec-01-04-kueste-von-grado-bis-punta-sdobba
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-01-04-kueste-von-grado-bis-punta-sdobba
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-01-04-kueste-von-grado-bis-punta-sdobba
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
+- kind: section
+  id: sec-03-02-koper
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-03-02-koper
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-03-02-koper
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
+- kind: section
+  id: sec-03-03-izola
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-03-03-izola
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-03-03-izola
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
+- kind: section
+  id: sec-04-01-piranski-zaliv
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-04-01-piranski-zaliv
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-04-01-piranski-zaliv
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
+- kind: section
+  id: sec-04-02-piran
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-04-02-piran
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-04-02-piran
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
+- kind: section
+  id: sec-05-03-luka-dajla
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-05-03-luka-dajla
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-05-03-luka-dajla
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
+- kind: section
+  id: sec-06-01-kueste-von-rt-zub-bis-porec
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-06-01-kueste-von-rt-zub-bis-porec
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-06-01-kueste-von-rt-zub-bis-porec
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
+- kind: section
+  id: sec-06-02-luka-porec
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-06-02-luka-porec
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-06-02-luka-porec
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
+- kind: section
+  id: sec-07-01-limski-kanal
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-07-01-limski-kanal
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-07-01-limski-kanal
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
+- kind: section
+  id: sec-08-03-fazana-und-kueste-bis-rt-barbariga
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-08-03-fazana-und-kueste-bis-rt-barbariga
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-08-03-fazana-und-kueste-bis-rt-barbariga
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
+- kind: section
+  id: sec-09-02-ansteuerung
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-09-02-ansteuerung
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-09-02-ansteuerung
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
+- kind: section
+  id: sec-09-03-hafen
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-09-03-hafen
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-09-03-hafen
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'
+- kind: section
+  id: sec-10-01-westkueste-istriens-im-ueberblick
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-10-01-westkueste-istriens-im-ueberblick
+  action: revoked
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: Für die beauftragte Überarbeitung nach den Regeln regionaler Revierbände wieder
+    geöffnet.
+- kind: writing
+  id: sec-10-01-westkueste-istriens-im-ueberblick
+  action: granted
+  at: '2026-12-07T17:34:19.117318+00:00'
+  by: chat
+  commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+  note: 'Nutzerauftrag: nach den Regeln für regionale Revierbände auf Veröffentlichungsstand
+    bringen.'

@@ -4,14 +4,19 @@ project:
   title_short: Golf von Triest, Slowenien und Westistrien
   working_title: Golf von Triest, Slowenien und Westistrien
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 2 des Quellbands buch/adria.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
-  target_audience: 'Skipper, die einen Törn an der Ostküste der Adria selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
+  description_short: 'Revierband der Serie Adria: Golf von Triest, Slowenien und Westistrien.'
+  description: Ausgewählte Küstenabschnitte, Häfen, Marinas und Ankerlagen von Grado
+    über Triest und Slowenien bis Rt Marlera. Eigenständige Revierbeschreibung mit
+    Ortsgliederung, Skizzen und interner Belegführung; aktuelle örtliche Verfahren
+    und variable Angaben mit ausgewiesenen Prüfgrenzen.
+  target_audience: 'Skipper, die einen Törn an der Ostküste der Adria selbst planen
+    und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe
+    der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
-  status: concept
+  status: draft
   current_edition: 0
 ai_settings:
   hallucination_policy: strict
@@ -245,17 +250,24 @@ structure:
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
-  address: keine direkte Leseransprache als Grundform; Handlungsempfehlungen knapp im Imperativ oder unpersönlich
-  register: neutrales Standarddeutsch für Leser in Deutschland, Österreich und der Schweiz; seemännische Fachsprache auf dem Niveau eines Segelscheins
+  address: keine direkte Leseransprache als Grundform; Handlungsempfehlungen knapp
+    im Imperativ oder unpersönlich
+  register: neutrales Standarddeutsch für Leser in Deutschland, Österreich und der
+    Schweiz; seemännische Fachsprache auf dem Niveau eines Segelscheins
   tone:
   - sachlich
   - knapp und nüchtern, wie ein Hafenhandbuch
   features:
-  - Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten
-  - Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend
-  - Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen
+  - Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme
+    in Klammern beim ersten Auftreten
+  - Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen,
+    Tiefen und Höhen in Metern, Peilungen rechtweisend
   - Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben
   - keine touristischen Werbeformeln, keine Anekdoten
+  - Eigenständige Herausgebersprache; genau ein Quellenverzeichnis am Buchende, interne
+    Belegführung in research/.
+  - 'Gemeinsame Regeln: research/portolan-regionale-revierbaende-regeln.md. Redaktionsstand
+    nur im belegten fachlichen Umfang ausweisen.'
   source: festgelegt im Einstiegsdialog am 26.11.2026
 ai_disclosure:
   mode: functions
@@ -263,13 +275,14 @@ ai_disclosure:
 public:
   show: true
 sources:
+  enabled: true
   bibliography:
+    enabled: true
+    scope: all
     title: Für die Recherche verwendete Quellen
 cover:
   image: cover/front.png
   front: cover/front.png
   image_mode: finished
-
-# Plugins: aus den genutzten Funktionen des Buchs eingeschaltet (python scripts/plugins.py enable-used)
 plugins:
   erinnerung: {}

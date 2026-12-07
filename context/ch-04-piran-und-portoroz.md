@@ -1,8 +1,6 @@
 ---
-source_commit: 091362998eb514b895ba25c849a5104da1cd53d4
-source_digest: d74458c9b7bc3d318db10b595e70c6c0ada99f629b47cd3208bb403298597733
+source_commit: 74bf4528a78d2fe7035e00cdfede9e43b815291b
+source_digest: a7e2565bae4105c79a91528d02891abd43049298a6e91cd016a2c8810f4b2863
 ---
 
-Piranski zaliv mit ungeklärter aktueller Handhabung der Grenze; Piran mit Hindernissen und Schutzgebiet; Portorož mit MarinaPortorož und abgesetztem StadthafenPiran. Ankerhinweise derBucht ausdrücklich separat. Keine Änderung der bisherigen Grenz- oder Schutzgebietsbehauptungen.
-
-Bearbeitungsumfang7.Dezember2026: ortsbezogene Unterüberschriften, keine Sachtextänderung. AlteAngaben, Quellenmarker und offenePrüfpunkte unverändert; keine neue Fakten-/Sprachfreigabe. Bericht: editorial/ortsbezogene-untergliederung-2026-12-07.md.
+Piranski zaliv und der zwischen Slowenien und Kroatien umstrittene Grenzverlauf. Piran, Hafeneinfassung, Landmarken, Abwasserleitung, Wrack und Schutzgebiet am Rt Madona. Portorož, Marina und Stadthafen Piran sowie Grenzen der Ankermöglichkeiten. Redaktionell nach dem regionalen Regelwerk überarbeitet. Fachlicher Küstenabgleich mit Pub. 131 (2025), aktuelle örtliche Bestätigungen nur im dokumentierten Umfang. Offene wesentliche Punkte stehen im Initialisierungsbericht. Keine neue Autorenfreigabe.
