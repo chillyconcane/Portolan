@@ -3032,6 +3032,16 @@ auftraege:
       uebernahme: uebernommen
       merge_commit: 633a5e06e154f5e85bbbe8a0241c13d51aaf29a0
       uebernahmedatum: '2026-12-08'
+    kartenabgleich:
+      datum: '2026-12-08'
+      status: aenderung_gespeichert
+      commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
+      aenderungspaket: https://github.com/chillyconcane/Portolan/pull/1250
+      bericht: editorial/kartenabgleich-2026-12-08.md
+      marina_faelle: 6
+      borik_vorfeldpunkt: Auf Nutzerwunsch weiter seewärts aus der Kartenansicht abgeleitet; nautische Prüfung offen
+      offene_notwendige_positionszuordnungen: 81
+      uebernahme: ausstehend
   - buchbranch: buch/test-sueddalmatien
     titel: Süddalmatien
     serie: ser-revier-adria
