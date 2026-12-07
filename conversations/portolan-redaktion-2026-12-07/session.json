@@ -1,0 +1,16 @@
+{
+  "base": "main",
+  "context": {
+    "book_branch": "main",
+    "project": "Portolan – bibliotheksweite Redaktion, Revierregelwerk und Buchinitialisierung"
+  },
+  "format_version": 1,
+  "last_saved": {
+    "at": "2026-12-07T18:41:22Z",
+    "origin": {
+      "client": "Codex"
+    }
+  },
+  "session": "portolan-redaktion-2026-12-07",
+  "source_commit": "abe70edf9c83b5063923953636ec74e0f057f561"
+}
