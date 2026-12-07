@@ -57,7 +57,7 @@ Dauerhaft:
 
 - Ansichten mit `scripts/render_view.py` immer mit `--repo chillyconcane/Portolan` erzeugen. Immer die erweiterte Darstellung zeigen, Ausgaben vollständig und ungekürzt, mit Widgets wenn der Client sie kann, sonst als Text oder native Chat-Elemente. Nichts vortäuschen.
 - Entscheidungen einzeln vorlegen, nie als Liste. Nach der Antwort mit `hinweise.py decide` speichern.
-- Quellen im Google Drive unter Privat/Segeln: „Sailing Directions - Eastern Mediterranean PUB132.pdf“, „Sailing Directions - Western Mediterranean PUB131.pdf“ und „list_of_lights.pdf“. Sie dienen zum Recherchieren und Einarbeiten, sind aber eine Quelle unter mehreren, nicht die einzige. Immer Quelle und Stand nennen.
+- Quellen im Google Drive unter Privat/Segeln: NGA Pub. 131, Pub. 132, Pub. 140 und List of Lights. Maßgeblich für Dateinamen, Ausgaben, Berichtigungsstände und die Auswahl der neueren vorhandenen Fassung ist `research/quellen/quellen.yml` auf dem Bibliotheks-Standard-Branch, erläutert in `research/quellen/README.md`. Historische Einträge nicht als heutige Ausgabe behandeln. Sie dienen zum Recherchieren und Einarbeiten ins Buch und sind eine Quelle unter mehreren. Immer Quelle und Stand nennen.
 - Das Repo bleibt öffentlich: keine Secrets, keine privaten Daten und keine Manuskripttexte in Issues oder Commit-Nachrichten.
 - Programmfehler und Wünsche ungefragt als Issue im Hauptrepo `ploeffler/GhostWriter` melden (Ablauf in `START.md`, „Programmfehler melden“); Portolan als Bibliothek nennen, Nummer und Link angeben.
 - Fachanleitungen (Lektorat, Buchgedächtnis, Material, Gegenlesen, Figurenbild, Anekdoten) bei Bedarf aus `.claude/skills/` bzw. `docs/` lesen.
