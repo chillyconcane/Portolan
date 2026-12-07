@@ -192,3 +192,14 @@ references:
       - 8
   note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder
     Aktualitätsbestätigung.
+- id: src-googlemaps-norddalmatien-20261208
+  type: webpage
+  title: Google Maps – gezielter Ortsabgleich Norddalmatien
+  URL: https://www.google.com/maps
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Sechs sichtbare Marina-Ortseinträge und ein eigener Borik-Vorfeldpunkt als Kartenkandidaten dokumentiert;
+    genaue Links und Prüfgrenzen in research/kartenabgleich-2026-12-08.yml. Keine nautische Bestätigung.

@@ -1,0 +1,106 @@
+date: '2026-12-08'
+observations:
+- name: D-Marin Borik Marina
+  url: https://www.google.com/maps/place/D-Marin+Borik+Marina/@44.1289934,15.2111313,17z/data=!3m1!4b1!4m6!3m5!1s0x4761f0a96e013a8f:0xa5495690c008c802!8m2!3d44.1289934!4d15.2111313!16s%2Fg%2F1tlbhbvh
+  purpose: Kartenmarker landseitig am südöstlichen Rand des Marinabeckens; kein Einfahrtswaypoint
+  identity: Name, Hafenlage, Adresse und verlinkte Betreiberwebsite stimmen überein
+  orts_id: pl-marina-borik
+  kartenmarker:
+    lat: 44.1289934
+    lon: 15.2111313
+    herkunft: Koordinate des benannten Google-Ortseintrags aus dessen sichtbarer URL, nicht der @-Kartenausschnittmittelpunkt
+    punktzweck: Kartenmarker landseitig am südöstlichen Rand des Marinabeckens; kein Einfahrtswaypoint
+    status: Kartenkandidat, keine nautische Bestätigung
+  pruefweg: Google Maps im Browser, sichtbarer Ortseintrag, Name/Adresse/Websitehinweis; keine versteckten Anwendungsdaten
+    oder Massenauslesung
+- name: D-Marin Dalmacija Marina
+  url: https://www.google.com/maps/place/D-Marin+Dalmacija+Marina/@44.0539294,15.3045475,17z/data=!3m1!4b1!4m6!3m5!1s0x4761e49175180c35:0x477e94171fc92ac5!8m2!3d44.0539294!4d15.3071224!16s%2Fg%2F11c1p19nxr
+  identity: Name, Adresse Dr. Franje Tuđmana24 und Betreiberwebsite stimmen überein
+  purpose: Kartenmarker landseitig am Straßen-/Gebäudebereich östlich des Marinabeckens; kein Einfahrtswaypoint
+  orts_id: pl-marina-dalmacija
+  kartenmarker:
+    lat: 44.0539294
+    lon: 15.3071224
+    herkunft: Koordinate des benannten Google-Ortseintrags aus dessen sichtbarer URL, nicht der @-Kartenausschnittmittelpunkt
+    punktzweck: Kartenmarker landseitig am Straßen-/Gebäudebereich östlich des Marinabeckens; kein Einfahrtswaypoint
+    status: Kartenkandidat, keine nautische Bestätigung
+  pruefweg: Google Maps im Browser, sichtbarer Ortseintrag, Name/Adresse/Websitehinweis; keine versteckten Anwendungsdaten
+    oder Massenauslesung
+- name: D-Marin Mandalina Marina
+  url: https://www.google.com/maps/place/D-Marin+Mandalina+Marina/@43.7197058,15.8982639,17z/data=!3m1!4b1!4m6!3m5!1s0x133525935da70b41:0x9dd2f272d6431d75!8m2!3d43.7197058!4d15.9008388!16s%2Fg%2F11bwh5txjd
+  identity: Name, Adresse Obala Jerka Šižgorića1 und Betreiberwebsite stimmen überein
+  purpose: Google-Ortsmarker; genaue Bezugsstelle nicht bestätigt, kein Einfahrtswaypoint
+  orts_id: pl-d-marin-mandalina
+  kartenmarker:
+    lat: 43.7197058
+    lon: 15.9008388
+    herkunft: Koordinate des benannten Google-Ortseintrags aus dessen sichtbarer URL, nicht der @-Kartenausschnittmittelpunkt
+    punktzweck: Google-Ortsmarker; genaue Bezugsstelle nicht bestätigt, kein Einfahrtswaypoint
+    status: Kartenkandidat, keine nautische Bestätigung
+  pruefweg: Google Maps im Browser, sichtbarer Ortseintrag, Name/Adresse/Websitehinweis; keine versteckten Anwendungsdaten
+    oder Massenauslesung
+- name: Marina Vitrenjak
+  url: https://www.google.com/maps/place/Marina+Vitrenjak/@44.1270304,15.2136491,17z/data=!3m1!4b1!4m6!3m5!1s0x4761fb9aee76b943:0xaadb1edc323d0aee!8m2!3d44.1270304!4d15.216224!16s%2Fg%2F11vfbk2qt9
+  identity: Name und Adresse Obala kneza Trpimira47 gelesen; keine Betreiberwebsite im sichtbaren Eintrag
+  purpose: Ortsmarker-Kandidat, Betreiberidentität zusätzlich prüfen
+  orts_id: pl-marina-vitrenjak
+  kartenmarker:
+    lat: 44.1270304
+    lon: 15.216224
+    herkunft: Koordinate des benannten Google-Ortseintrags aus dessen sichtbarer URL, nicht der @-Kartenausschnittmittelpunkt
+    punktzweck: Ortsmarker-Kandidat, Betreiberidentität zusätzlich prüfen
+    status: Kartenkandidat, keine nautische Bestätigung
+  pruefweg: Google Maps im Browser, sichtbarer Ortseintrag, Name/Adresse/Websitehinweis; keine versteckten Anwendungsdaten
+    oder Massenauslesung
+- name: Marina Zadar
+  url: https://www.google.com/maps/place/Marina+Zadar/@44.1193844,15.2248636,17z/data=!4m10!1m2!2m1!1sMarina+Zadar+Tankerkomerc!3m6!1s0x4761fa7167d4163f:0xe04a76b894eb40dd!8m2!3d44.1190005!4d15.2278746!15sChlNYXJpbmEgWmFkYXIgVGFua2Vya29tZXJjWhsiGW1hcmluYSB6YWRhciB0YW5rZXJrb21lcmOSAQZtYXJpbmGaASRDaGREU1VoTk1HOW5TMFZKUTBGblNVTktiR1I2U25SUlJSQULgAQD6AQQIABBI!16s%2Fg%2F11dzw7n_mc
+  identity: Marina an Ul. Ivana Meštrovića3 mit Link marina-zadar.hr; getrennt vom Geschäftszentrum Tankerkomerc
+    d.d.
+  purpose: Google-Ortsmarker, kein Einfahrtswaypoint
+  orts_id: pl-marina-zadar
+  kartenmarker:
+    lat: 44.1190005
+    lon: 15.2278746
+    herkunft: Koordinate des benannten Google-Ortseintrags aus dessen sichtbarer URL, nicht der @-Kartenausschnittmittelpunkt
+    punktzweck: Google-Ortsmarker, kein Einfahrtswaypoint
+    status: Kartenkandidat, keine nautische Bestätigung
+  pruefweg: Google Maps im Browser, sichtbarer Ortseintrag, Name/Adresse/Websitehinweis; keine versteckten Anwendungsdaten
+    oder Massenauslesung
+- name: Marina Kremik d.o.o.
+  url: https://www.google.com/maps/place/Marina+Kremik+d.o.o./@43.5718869,15.9381658,17z/data=!3m1!4b1!4m6!3m5!1s0x1335191b257a763b:0x858d0d2db0d296cf!8m2!3d43.5718869!4d15.9407407!16s%2Fg%2F11g0hkt246
+  identity: Name, Primošten und Betreiberwebsite marina-kremik.com stimmen überein
+  purpose: Google-Ortsmarker, genaue Bezugsstelle nicht bestätigt; kein Einfahrtswaypoint
+  orts_id: pl-marina-kremik
+  kartenmarker:
+    lat: 43.5718869
+    lon: 15.9407407
+    herkunft: Koordinate des benannten Google-Ortseintrags aus dessen sichtbarer URL, nicht der @-Kartenausschnittmittelpunkt
+    punktzweck: Google-Ortsmarker, genaue Bezugsstelle nicht bestätigt; kein Einfahrtswaypoint
+    status: Kartenkandidat, keine nautische Bestätigung
+  pruefweg: Google Maps im Browser, sichtbarer Ortseintrag, Name/Adresse/Websitehinweis; keine versteckten Anwendungsdaten
+    oder Massenauslesung
+borik_point:
+  lat: 44.128897
+  lon: 15.208782
+  purpose: Auf Nutzerwunsch seewärts vor der erkennbaren Molenöffnung gewählter Vorfeldpunkt
+  source: Google-Maps-Ansicht der Marina Borik; eigener Punkt im sichtbaren Wasserbereich auf ausdrücklichen Nutzerwunsch
+    weiter seewärts gesetzt
+  status: aus_Kartenansicht_abgeleitet_nicht_nautisch_geprueft
+  fehlt_noch: Abgleich mit nautischen Unterlagen auf Tiefe, Hindernisse, zulässige Ansteuerung und Aktualität
+  id: an-borik-vorfeld-kartenkandidat
+  orts_id: pl-marina-borik
+  herkunft: estimate
+  navigation_bestaetigt: false
+  originale_marker_unveraendert: true
+  lokaler_bildbeleg:
+    datei: outputs/borik-vorfeldpunkt-20261208.jpg
+    sha256: 1fe5791c2d12d49ab181ed72910769388cda66260a2f4feed1c2603f61ff795c
+    im_repo_veroeffentlicht: false
+ausgangscommit: 154f843893c28b4ef777188f23ccc959dbc0680c
+umfang: Gezielter erster Kartenabgleich von sechs offenen Marina-Fällen; kein Abgleich aller81Positionslücken.
+nautische_freigabe: false
+manuskriptveraenderung: keine
+positionsluecken_vorher: 81
+positionsluecken_nachher: 81
+hinweis: Kartenmarker und der visuell gewählte Vorfeldpunkt sind Kandidaten. Keine ungeprüfte Übernahme als nautischer
+  Wegpunkt und keine willkürliche Auswahl zwischen Betreiberpositionen.

@@ -2429,3 +2429,11 @@ positionsfortschreibung:
   native_orte_ohne_eigene_position: 85
   massstab: 'Ausdrückliche Nutzervorgabe: Bei fehlender Marina-Koordinate reicht eine geeignete eindeutig zugeordnete
     Ansteuerungsangabe meist aus. Punktzweck bleibt getrennt; keine automatische Bestätigung.'
+kartenabgleich:
+  datum: '2026-12-08'
+  bericht: editorial/kartenabgleich-2026-12-08.md
+  metadaten: research/kartenabgleich-2026-12-08.yml
+  gepruefte_marina_eintraege: 6
+  neue_fachlich_erledigte_luecken: 0
+  offene_notwendige_positionszuordnungen: 81
+  borik_vorfeldpunkt: aus Kartenansicht abgeleiteter Kandidat; nautische Prüfung offen
