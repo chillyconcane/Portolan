@@ -15,6 +15,16 @@ Die aktuelle Fassung vom Bibliotheks-Standard-Branch `main` lesen, auch wenn am 
 
 Historische Kopien in einzelnen Buchbranches ersetzen die aktuelle zentrale Fassung nicht. Projekt- und revierbezogene Vorgaben ergänzen sie; Abweichungen ausdrücklich dokumentieren. Explizite Nutzeraufträge und bereits erteilte Autorisierungen bleiben maßgeblich. Eine redaktionelle Regel ist keine Autorenfreigabe, Übernahme oder Veröffentlichung.
 
+
+## Verbindliche Reihenfolge beim Initialisieren aller Serien
+
+1. **Kurz sichten:** Reviergrenzen, Buchtyp, aktuellen Stand, vorhandene Freigaben, Quellen, Dubletten und Ortsidentitäten klären. Diese Bestandsaufnahme ist noch keine vollständige Faktenprüfung.
+2. **Zuerst gliedern und zuordnen:** Regionale Bände vor der ausführlichen Fachprüfung nach tatsächlich behandelten Orten untergliedern; stabile Orts-IDs, Abschnitts-/Unterabschnittsbezüge und interne Belegziele anlegen. Vorhandene Positionen und Quellen erhalten, eindeutig zugeordnete Ausgangspositionen mit Herkunft und Prüfstatus übernehmen und Positionslücken ausdrücklich erfassen. Bloße Ortsnennungen und kurze Einzelorte nicht mit leeren oder künstlichen Unterabschnitten ausbauen. Überblicks- und Grundlagenbände behalten ihre Sachgliederung; dort zunächst eindeutige Sachabschnitte und Belegziele herstellen.
+3. **Danach fachlich prüfen und ausarbeiten:** Aussagen an den nun stabil zugeordneten Orten beziehungsweise Sachabschnitten mit Ausgangsquellen, zuständigen aktuellen Primärquellen und ergänzenden Quellen abgleichen. Fehlende Positionsbelege dabei gezielt beschaffen. Die Gliederung und Übernahme alter Textpositionen gelten nicht als neue Fach- oder Positionsbestätigung. Gemeinsame Landes-/Themenbelege vor der örtlichen Detailprüfung wiederverwenden und ihre Anwendbarkeit prüfen.
+4. **Zum Schluss zusammenhängend prüfen:** Abschnitt, Kapitel und Buch auf Konsistenz, Querverweise, Orts-/Positionszuordnung, Quellen, Bilder und Sprache prüfen; notwendige technische Prüfungen abschließen. Satz-/Druckkontrolle bleibt eine gesonderte Aufgabe.
+
+Diese Reihenfolge gilt für die Initialisierung sämtlicher Serien. Eine vollständige Faktenprüfung vor dem Aufteilen ist kein obligatorischer Vorlauf. Wird bereits bei der Sichtung ein wesentlicher Fehler erkannt, ihn sofort dokumentieren und keine ungesicherte Handlungsanweisung daraus übernehmen. Vorhandene Freigaben und ausdrückliche Schreib-/Wiederöffnungsfreigaben gelten unabhängig von dieser Arbeitsfolge weiter. Nachträgliche Strukturänderungen nur im nötigen Umfang vornehmen und ihre Zuordnungen nachführen; bereits nachgewiesene Prüfungen unveränderter Aussagen nicht pauschal wiederholen.
+
 ## Wesentliche gemeinsame Vorgaben
 
 - Eigenständige Herausgebersprache und genau ein gemeinsames Quellenverzeichnis am Buchende; Aussagen/Fundstellen intern nachvollziehbar belegen.

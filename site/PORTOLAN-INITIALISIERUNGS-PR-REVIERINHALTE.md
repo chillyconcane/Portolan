@@ -10,6 +10,10 @@ Die gemeinsamen Vorgaben zu Herausgeberstimme, nautischen Konventionen, Recherch
 
 Die folgenden Vorgaben zur Ortsgliederung und zum Ortsregister gelten dauerhaft für neue regionale Revierbände und für die Überarbeitung vorhandener Bände, auch außerhalb eines Initialisierungs-PRs.
 
+## Verbindliche Arbeitsfolge
+
+Für alle Serien gilt die [zentrale Initialisierungsfolge](PORTOLAN-REDAKTIONSREGELN.md#verbindliche-reihenfolge-beim-initialisieren-aller-serien): kurze Bestands- und Identitätssichtung, dann Ortsgliederung mit stabilen Orts-/Unterabschnittszuordnungen und ausgewiesenen Positionslücken, danach ausführlicher fachlicher Abgleich und Ausarbeitung, abschließend Konsistenz- und Schlussprüfung. Die nachfolgenden Abschnitte beschreiben Anforderungen, keine davon abweichende zeitliche Reihenfolge.
+
 ## 2. Ausgangsstand aufnehmen
 
 - Serie, Bandnummer, Titel und Reviergrenzen anhand der aktuellen Bibliothek bestimmen; Nachbarbände und Überblicksband zuordnen.
