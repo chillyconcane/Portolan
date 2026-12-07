@@ -14,7 +14,7 @@ Für die Route geeignete Informationsquellen finden, Zuständigkeit und Aktualit
 |---|---|---|
 | 3.1 | Seekarten und Nachrichten für Seefahrer | `writing` |
 | 3.2 | Wetterdienste und Verkehrsdienste | `writing` |
-| 3.3 | Offline und Online | `planned` |
+| 3.3 | Offline und Online | `writing` |
 
 ## Kapitelstatus
 

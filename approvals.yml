@@ -254,3 +254,17 @@ entries:
   commit: b71cdd783cea1ac6cf55299455f04304b662f324
   note: 'Ausdrückliche feste Bildübernahme nach Ansicht: nix entworf...fix übernehmen.
     Natural-Earth-Kartengrundlage akzeptiert; keine Veröffentlichung oder Abschnittsfreigabe.'
+- kind: writing
+  id: sec-04-03-offline-und-online
+  action: granted
+  at: '2026-12-07T09:26:47.957906+00:00'
+  by: chillyconcane
+  commit: 09198722ec5c41b5443b1041d0f8c47e4000058f
+  note: Schreiben in allen Abschnitten der Kapitel 3–5 ausdrücklich im Chat erlaubt.
+- kind: writing
+  id: sec-05-02-schutzgebiete-verkehrstrennungsgebiete
+  action: granted
+  at: '2026-12-07T09:26:47.957906+00:00'
+  by: chillyconcane
+  commit: 09198722ec5c41b5443b1041d0f8c47e4000058f
+  note: Schreiben in allen Abschnitten der Kapitel 3–5 ausdrücklich im Chat erlaubt.

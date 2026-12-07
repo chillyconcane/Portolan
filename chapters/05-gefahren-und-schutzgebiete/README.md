@@ -13,7 +13,7 @@ Gefahrenlagen und örtliche Einschränkungen anhand aktueller Veröffentlichunge
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 4.1 | Gefahren und aktuelle Warnungen | `writing` |
-| 4.2 | Schutzgebiete/Verkehrstrennungsgebiete | `planned` |
+| 4.2 | Schutzgebiete/Verkehrstrennungsgebiete | `writing` |
 
 ## Kapitelstatus
 

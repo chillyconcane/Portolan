@@ -2,10 +2,10 @@
 id: sec-04-03-offline-und-online
 number: "3.3"
 title: "Offline und Online"
-status: planned
+status: writing
 fact_check: requested   # disabled | optional | requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
