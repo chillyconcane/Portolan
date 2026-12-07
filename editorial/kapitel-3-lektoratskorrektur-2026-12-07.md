@@ -11,3 +11,7 @@ Fachlicher Änderungsabgleich: keine neuen Tatsachen, Zahlen oder Regeln ergänz
 Offene Befunde: 0.
 
 Keine Drucklayoutprüfung, formalen Abschlüsse, Übernahme oder Veröffentlichung.
+
+## Präzisierung der ersten BRZ-Nennung
+
+Auf Benutzerwunsch lautet die erste Nennung in 3.2 nun „300 BRZ (Bruttoraumzahl)“. Gesamten Abschnitt nachgelesen; nur Reihenfolge von Abkürzung und Erklärung verändert, Schwellenwert und fachliche Bedeutung unverändert. Sprache und Schlusskorrektur bestanden, keine neuen Befunde.

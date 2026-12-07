@@ -1818,3 +1818,29 @@ checks:
   report: editorial/gesamtlektorat-2026-12-07.md
   note: 'Fortschreibung des vollständig gelesenen Gesamtstands: Kapitel 3–5 korrigiert; Kapitel 1/2 unverändert. b-001 nach Rückmeldung mittlerer Straffungsvorschlag, kein wesentlicher Befund. Zwei Vorschläge in Kapitel 1 offen.'
   notes: 2
+- id: pr-126
+  kind: language
+  scope:
+  - sec-04-02-wetterdienste-und-vts
+  date: '2026-12-07'
+  result: passed
+  time: '10:21'
+  commit: 6cf0e0a8a19fe84dae0408e71bb5f94425cf74a2
+  digests:
+    sec-04-02-wetterdienste-und-vts: sha256:e1b670039809f479
+  report: editorial/kapitel-3-lektoratskorrektur-2026-12-07.md
+  note: Erstnennung auf Benutzerwunsch BRZ (Bruttoraumzahl); gesamten Abschnitt nachgelesen, fachliche Bedeutung unverändert.
+  notes: 0
+- id: pr-127
+  kind: proofreading
+  scope:
+  - sec-04-02-wetterdienste-und-vts
+  date: '2026-12-07'
+  result: passed
+  time: '10:21'
+  commit: 6cf0e0a8a19fe84dae0408e71bb5f94425cf74a2
+  digests:
+    sec-04-02-wetterdienste-und-vts: sha256:e1b670039809f479
+  report: editorial/kapitel-3-lektoratskorrektur-2026-12-07.md
+  note: Erstnennung auf Benutzerwunsch BRZ (Bruttoraumzahl); gesamten Abschnitt nachgelesen, fachliche Bedeutung unverändert.
+  notes: 0

@@ -1,6 +1,6 @@
 ---
-source_commit: e5c841fd1c51a01096524c68e21f4271cbd0b1c6
-source_digest: 60cd10228fe5af352d09b0a2d9bdf6019f7167b6fb4a3e8ffb10fd5a41d78ab7
+source_commit: 6cf0e0a8a19fe84dae0408e71bb5f94425cf74a2
+source_digest: 89391a42159acee407b70bf9ea23318e8872c61faeecfe66e8a52d810a590c7f
 ---
 
 # Das Revier im Überblick
