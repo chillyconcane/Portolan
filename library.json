@@ -103,7 +103,7 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": false,
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -290,7 +290,7 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": false,
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -567,7 +567,14 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": false,
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-07T10:03:39+01:00",
       "last_commit": "Merge pull request #949 from chillyconcane/ghostwriter/buch/revier-costa-del-sol-grundlagen",
       "editions": [],
