@@ -1,0 +1,14 @@
+bericht: editorial/banduebergreifende-nachpruefungen.md
+befunde:
+- id: b-001
+  abschnitt: book
+  art: fakt
+  schweregrad: wesentlich
+  befund: '[np-20261207-eu-grundlagen] Gemeinsame EU-Zoll- und Schengen-Grundlagen: Betroffenheit und
+    vorhandene Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen; nur bei tatsächlichem EU-Bezug
+    fachlich abgleichen. Eine Serienzuordnung allein beweist keine Lücke. Prüfkandidat; Betroffenheit
+    und Änderungsbedarf sind noch nicht am Buchtext festgestellt.'
+  richtung: Zentralen Auftrag np-20261207-eu-grundlagen laden; Ergebnis je Band mit geprüftem Commit,
+    Datum und Belegen fortschreiben. Keine automatische Textänderung oder Übernahme.
+  status: offen
+  quelle: editorial/banduebergreifende-nachpruefungen.md; zentrale Kennung np-20261207-eu-grundlagen
