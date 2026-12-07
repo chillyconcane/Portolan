@@ -1,0 +1,21 @@
+{
+ "kind": "language",
+ "scope": "4",
+ "run": "run-005",
+ "created_at": "2026-12-07T09:34:05+00:00",
+ "result_digest": "9a631abc8b592c0f3dc4bca2ab15b169224a8dfeae0d1d57a9d7b0645f9916c5",
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Verkehrsrichtung“ 3× innerhalb von 80 Wörtern",
+   "quote": "Wer eine Einbahnverkehrszone benutzt, folgt der allgemeinen Verkehrsrichtung und hält sich soweit möglich von",
+   "where": "4.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„möglichst“ 3× innerhalb von 80 Wörtern",
+   "quote": "Beim seitlichen Ein- oder Auslaufen ist ein möglichst kleiner Winkel zur Verkehrsrichtung vorgesehen.",
+   "where": "4.2"
+  }
+ ]
+}

@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Karten, Berichtigungen, Wetterwarnungen und Verkehrsdienste für die Törnvorbereitung einordnen; Offline/Online-Abschnitt noch auszuarbeiten.
+Karten und Berichtigungen, Wetter- und Verkehrsdienste sowie nutzbare Informationswege mit und ohne Internet.
 
 ## Ziel des Kapitels
 

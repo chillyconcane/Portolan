@@ -1138,3 +1138,159 @@ checks:
   report: editorial/kapitel-5-bearbeitung-2026-12-07.md
   note: Überarbeitete Arbeitsfassung geprüft; vollständigen Umfang und Grenzen im Bericht beachten.
   notes: 1
+- id: pr-083
+  kind: analysis:language
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: 09:34
+  commit: 861b0fc227281a1298c2053c36a70c29b3a08bbc
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:a792012ba6fd98cb
+    sec-04-02-wetterdienste-und-vts: sha256:62622508d546f07f
+    sec-04-03-offline-und-online: sha256:ac61b2f6429ed6f7
+  report: analysis/language/run-004.md
+  run: run-004
+- id: pr-084
+  kind: analysis:language
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: 09:34
+  commit: 861b0fc227281a1298c2053c36a70c29b3a08bbc
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:8e69df4677b0ba05
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:6bbeba6f5fc7e486
+  report: analysis/language/run-005.md
+  run: run-005
+- id: pr-085
+  kind: analysis:language
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: 09:35
+  commit: 861b0fc227281a1298c2053c36a70c29b3a08bbc
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:8e69df4677b0ba05
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:ddf032e4e14b0844
+  report: analysis/language/run-006.md
+  run: run-006
+- id: pr-086
+  kind: structure
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-07'
+  result: passed
+  time: 09:35
+  commit: 861b0fc227281a1298c2053c36a70c29b3a08bbc
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:a792012ba6fd98cb
+    sec-04-02-wetterdienste-und-vts: sha256:62622508d546f07f
+    sec-04-03-offline-und-online: sha256:ac61b2f6429ed6f7
+  report: editorial/kapitel-3-nachpruefung-2026-12-07.md
+  note: Vollständiges Kapitel nach Ergänzung geprüft; fachliche Grenzen siehe Bericht.
+  notes: 1
+- id: pr-087
+  kind: language
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-07'
+  result: passed
+  time: 09:35
+  commit: 861b0fc227281a1298c2053c36a70c29b3a08bbc
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:a792012ba6fd98cb
+    sec-04-02-wetterdienste-und-vts: sha256:62622508d546f07f
+    sec-04-03-offline-und-online: sha256:ac61b2f6429ed6f7
+  report: editorial/kapitel-3-nachpruefung-2026-12-07.md
+  note: Vollständiges Kapitel nach Ergänzung geprüft; fachliche Grenzen siehe Bericht.
+  notes: 1
+- id: pr-088
+  kind: proofreading
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-07'
+  result: passed
+  time: 09:35
+  commit: 861b0fc227281a1298c2053c36a70c29b3a08bbc
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:a792012ba6fd98cb
+    sec-04-02-wetterdienste-und-vts: sha256:62622508d546f07f
+    sec-04-03-offline-und-online: sha256:ac61b2f6429ed6f7
+  report: editorial/kapitel-3-nachpruefung-2026-12-07.md
+  note: Vollständiges Kapitel nach Ergänzung geprüft; fachliche Grenzen siehe Bericht.
+  notes: 1
+- id: pr-089
+  kind: analysis:fact_check
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-07'
+  result: incomplete
+  time: 09:35
+  commit: 861b0fc227281a1298c2053c36a70c29b3a08bbc
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:a792012ba6fd98cb
+    sec-04-02-wetterdienste-und-vts: sha256:62622508d546f07f
+    sec-04-03-offline-und-online: sha256:ac61b2f6429ed6f7
+  report: editorial/kapitel-3-nachpruefung-2026-12-07.md
+  note: Vollständiges Kapitel nach Ergänzung geprüft; fachliche Grenzen siehe Bericht.
+  notes: 1
+- id: pr-090
+  kind: structure
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: 09:35
+  commit: 861b0fc227281a1298c2053c36a70c29b3a08bbc
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:8e69df4677b0ba05
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:ddf032e4e14b0844
+  report: editorial/kapitel-4-nachpruefung-2026-12-07.md
+  note: Vollständiges Kapitel nach Ergänzung geprüft; fachliche Grenzen siehe Bericht.
+  notes: 1
+- id: pr-091
+  kind: language
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: 09:35
+  commit: 861b0fc227281a1298c2053c36a70c29b3a08bbc
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:8e69df4677b0ba05
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:ddf032e4e14b0844
+  report: editorial/kapitel-4-nachpruefung-2026-12-07.md
+  note: Vollständiges Kapitel nach Ergänzung geprüft; fachliche Grenzen siehe Bericht.
+  notes: 1
+- id: pr-092
+  kind: proofreading
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: 09:35
+  commit: 861b0fc227281a1298c2053c36a70c29b3a08bbc
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:8e69df4677b0ba05
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:ddf032e4e14b0844
+  report: editorial/kapitel-4-nachpruefung-2026-12-07.md
+  note: Vollständiges Kapitel nach Ergänzung geprüft; fachliche Grenzen siehe Bericht.
+  notes: 1
+- id: pr-093
+  kind: analysis:fact_check
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-07'
+  result: incomplete
+  time: 09:35
+  commit: 861b0fc227281a1298c2053c36a70c29b3a08bbc
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:8e69df4677b0ba05
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:ddf032e4e14b0844
+  report: editorial/kapitel-4-nachpruefung-2026-12-07.md
+  note: Vollständiges Kapitel nach Ergänzung geprüft; fachliche Grenzen siehe Bericht.
+  notes: 1

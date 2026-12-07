@@ -107,3 +107,8 @@ Die folgende Liste dokumentiert HTTP-Ergebnis, Weiterleitungen, Umfang und SHA-2
 - koper-manual: https://www.gov.si/assets/organi-v-sestavi/URSP/Dokumenti/VTS/Koper-VTS-Users-Manual.pdf — HTTP 200; 74779 Textzeichen; SHA-256 0102f22b36958b5e7bc504eed5fe4a625938888dde9fbc8b5efeb6a60ed5528e
 - me-yachts: https://www.gov.me/en/article/division-for-technical-survey-and-registration-of-yachts — HTTP 200; 3487 Textzeichen; SHA-256 dca8572b85aad0affb8111365ec69af10de9f4281c46e3bd4aef1ac514217d47
 - me-reporting: https://www.gov.me/en/article/vessel-pre-arrival-information-and-technical-maintence-sector — HTTP 200; 2482 Textzeichen; SHA-256 aad7f408c99f8d0480f7e86e247a9b6f150154f6b79da5595481221cebddb7bd
+
+
+## Fortschreibung nach Schreibfreigabe
+
+Die früher genannten Schreib- und Berechtigungshindernisse für 3.3/4.2 sind inzwischen erledigt; beide Manuskripte wurden ergänzt. Aktueller Berechtigungsnachweis, Quellenabgleich und Prüfstand: research/kapitel-3-4-ergaenzung-2026-12-07.md. Die oben beschriebenen fehlenden Manuskripte sind der historische Ausgangsstand. Fachliche Beleglücken, insbesondere die länderbezogenen Verfahren in Kapitel 5, bleiben davon getrennt.

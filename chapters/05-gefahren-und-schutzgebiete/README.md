@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Gefahren und kurzfristige Warnnachrichten auf Route und Ankerplatz beziehen; Schutz- und Verkehrstrennungsgebiete noch auszuarbeiten.
+Gefahren und aktuelle Warnungen, Ankerverbote, Schutzgebietsauflagen und Verkehrstrennung auf die Törnplanung beziehen.
 
 ## Ziel des Kapitels
 

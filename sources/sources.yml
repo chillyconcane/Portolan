@@ -920,3 +920,33 @@ references:
     3–5 dokumentiert.
   gw:
     kind: web
+
+- id: src-telascica-rules
+  type: webpage
+  title: Pravila ponašanja u parku
+  URL: https://pp-telascica.hr/pravila-ponasanja-u-parku/
+  author:
+  - literal: Javna ustanova Park prirode Telašćica
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Verhaltensregeln direkt gelesen. Keine unveränderte Gültigkeit für andere
+    Schutzgebiete oder künftige Besuche abgeleitet.
+  gw:
+    kind: web
+
+- id: src-hr-navigation-rules-2025
+  type: webpage
+  title: Pravilnik o sigurnosti pomorske plovidbe, NN 52/2025
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2025_03_52_685.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Artikel 13 zur Verkehrstrennung direkt gelesen. Grundfassung 2025, keine vollständige
+    rechtliche Konsolidierung aller späteren Änderungen.
+  gw:
+    kind: web

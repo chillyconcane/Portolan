@@ -1,6 +1,6 @@
 ---
-source_commit: 5b006458c36551dd69297ff5f156f07fcbc97831
-source_digest: 47a2e6df5d2ca67cbe6408ee2564c3b395f0c669a85fae3153154988725b634d
+source_commit: 861b0fc227281a1298c2053c36a70c29b3a08bbc
+source_digest: ff27ddb61de0a6bc34a967d1b933de6efe2de47560e9797ef66b66d19ebf2416
 ---
 
-3.1 trennt Karten/Veröffentlichungen, Berichtigungsstand und kurzfristige Warnungen. HHI unterscheidet Webinformation und amtliche Papierausgabe; Funkwarnungs-Webübersicht ersetzt Küstenfunk nicht. OpenSeaMap bleibt Ergänzung. 3.2 behandelt DHMZ, ARSO, italienische Sturmwarnungen, nIS und Koper VTS; keine generelle Meldepflicht für jede Sportyacht. 3.3 bleibt leer und schreibgesperrt. Kapitel und Faktenabgleich unvollständig.
+Kapitel vollständig als Arbeitsfassung. 3.1 trennt Karten, Berichtigungen und Warnnachrichten; Online-HHI-Dienste ersetzen amtliche Ausgaben bzw. Küstenfunk nicht. 3.2 behandelt Wetterdienste, nIS und VTS; keine generelle Meldepflicht für jede Sportyacht. 3.3 erklärt Offline-Unterlagen, Küstenfunk/NAVTEX, Ausgabe/Gültigkeit, Hinweise vor Ort und Online-Aktualisierung. Schreibfreigabe vorhanden. Aufbau, Sprache und Schlusskorrektur nach Ergänzung bestanden; vollständiger externer Quellenabgleich offen.
