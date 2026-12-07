@@ -4084,7 +4084,7 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": false,
-      "pending": 1,
+      "pending": 4,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -4151,7 +4151,14 @@
       "data_version": 1,
       "migration_pending": false,
       "auto_merge": false,
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-07T10:07:42+01:00",
       "last_commit": "Merge pull request #1067 from chillyconcane/ghostwriter/buch/test-kvarner",
       "editions": [],
