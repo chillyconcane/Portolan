@@ -404,3 +404,68 @@ references:
   note: Personeneinreiseinformation für deutsche Staatsangehörige; keine Yacht-Zollfreigabe.
   gw:
     kind: web
+- id: src-aeat-temp-transport-2026
+  title: Importaciones temporales de bienes de viajeros – Medios de transporte
+  URL: https://sede.agenciatributaria.gob.es/Sede/viajeros-trabajadores-desplazados-fronterizos/viajeros/importaciones-temporales-bienes-viajeros/medios-transporte.html
+  note: Aktuelle Fachseite, kein ausgewiesenes Fassungsdatum. Anmeldeformen und mögliche Sicherheiten;
+    Frist gegen EU-Kommissionsleitfaden und AEAT NI GA 17/2022 geprüft.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-mir-border-oct2026
+  title: Legislación básica del Ministerio del Interior – Aktualisierung Oktober 2026
+  URL: https://www.interior.gob.es/opencms/pdf/archivos-y-documentacion/documentacion-y-publicaciones/publicaciones-descargables/normativa/2026_Legislacion_basica_MIR_act-6_202610.pdf
+  note: 'Tabelle Puestos Fronterizos: Häfen Eivissa, Maó, Palma. Web-Volltext gelesen; lokaler Download
+    HTTP403. Kein lokaler Yacht-Betriebsablauf daraus abgeleitet.'
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-sasemar-safety-guide
+  title: Guía de Seguridad Náutica – amtlich bereitgestellter Leitfaden
+  URL: https://www.salvamentomaritimo.es/statics/multimedia/documents/2025/10/08/Guia_Seguridad_N_utica_%28alta_RES%29_compressed.pdf
+  note: Verzeichnis Centros de coordinación, CCS Palma, PDF-S. 4. Ablage 2025, fachliches Gesamtfassungsdatum
+    nicht sicher belegt. Web-Volltext gelesen; lokaler Download TLS-Zertifikatsfehler.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-aeat-gibraltar-transition2026
+  title: Acuerdo de Gibraltar – Cuestiones generales und Yacht-FAQ
+  URL: https://sede.agenciatributaria.gob.es/Sede/aduanas/acuerdo-gibraltar/cuestiones-generales.html
+  note: Aktuelle Behördenauslegung mit bedingter Übergangsphase. Yachtfrage zusätzlich https://sede.agenciatributaria.gob.es/Sede/aduanas/acuerdo-gibraltar/detalles-acuerdo/movimiento-mercancias-periodo-transitorio/otras-faq-sobre-acuerdo-gibraltar.html?faqId=b4a21ad7957af910VgnVCM100000dc381e0aRCRD
+    ; keine Bestätigung konkreter Betriebsphase durch Abrufdatum.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-junta-maro-authorisation2026
+  title: Preguntas frecuentes sobre Espacios protegidos – Maro-Cerro Gordo
+  URL: https://www.juntadeandalucia.es/medioambiente/portal/servicios/servicio-informacion-atencion-ciudadania/preguntas-frecuentes/espacios-protegidos
+  note: Abschnitt Genehmigung Sporttauchen/Ankern, Zuständigkeit Málaga/Granada und abgegrenzte Ankerzonen.
+    Kein aktuelles vollständiges Zonenkataster.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web

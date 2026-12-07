@@ -718,3 +718,95 @@ checks:
     sec-06-05-wracks-leitungen-und-kabel: sha256:5e440094729e1d31
   report: analysis/language/run-003.md
   run: run-003
+- id: pr-040
+  kind: analysis:fact_check
+  scope:
+  - sec-05-01-spanien
+  date: '2026-12-07'
+  result: incomplete
+  commit: 4098fdbcc4a34a9faa7e5fab03ee9a9c03088c2d
+  digests:
+    sec-05-01-spanien: sha256:902665da9707d634
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Gezielter Nachabgleich; verbleibende Buch-Befundgruppen nicht als vollständig geprüft ausgegeben.
+  notes: 6
+- id: pr-041
+  kind: proofreading
+  scope:
+  - sec-05-01-spanien
+  date: '2026-12-07'
+  result: passed
+  commit: 4098fdbcc4a34a9faa7e5fab03ee9a9c03088c2d
+  digests:
+    sec-05-01-spanien: sha256:902665da9707d634
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.
+- id: pr-042
+  kind: analysis:fact_check
+  scope:
+  - sec-05-02-gibraltar
+  date: '2026-12-07'
+  result: incomplete
+  commit: 4098fdbcc4a34a9faa7e5fab03ee9a9c03088c2d
+  digests:
+    sec-05-02-gibraltar: sha256:a8c9c87cb8424967
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Gezielter Nachabgleich; verbleibende Buch-Befundgruppen nicht als vollständig geprüft ausgegeben.
+  notes: 6
+- id: pr-043
+  kind: proofreading
+  scope:
+  - sec-05-02-gibraltar
+  date: '2026-12-07'
+  result: passed
+  commit: 4098fdbcc4a34a9faa7e5fab03ee9a9c03088c2d
+  digests:
+    sec-05-02-gibraltar: sha256:a8c9c87cb8424967
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.
+- id: pr-044
+  kind: analysis:fact_check
+  scope:
+  - sec-04-05-seekarten-wetterberichte-und-seenotrettung
+  date: '2026-12-07'
+  result: incomplete
+  commit: 4098fdbcc4a34a9faa7e5fab03ee9a9c03088c2d
+  digests:
+    sec-04-05-seekarten-wetterberichte-und-seenotrettung: sha256:0c31709fe566249b
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Gezielter Nachabgleich; verbleibende Buch-Befundgruppen nicht als vollständig geprüft ausgegeben.
+  notes: 6
+- id: pr-045
+  kind: proofreading
+  scope:
+  - sec-04-05-seekarten-wetterberichte-und-seenotrettung
+  date: '2026-12-07'
+  result: passed
+  commit: 4098fdbcc4a34a9faa7e5fab03ee9a9c03088c2d
+  digests:
+    sec-04-05-seekarten-wetterberichte-und-seenotrettung: sha256:0c31709fe566249b
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.
+- id: pr-046
+  kind: analysis:fact_check
+  scope:
+  - sec-06-03-meeresschutzgebiete
+  date: '2026-12-07'
+  result: incomplete
+  commit: 4098fdbcc4a34a9faa7e5fab03ee9a9c03088c2d
+  digests:
+    sec-06-03-meeresschutzgebiete: sha256:c055f39b502c1160
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Gezielter Nachabgleich; verbleibende Buch-Befundgruppen nicht als vollständig geprüft ausgegeben.
+  notes: 6
+- id: pr-047
+  kind: proofreading
+  scope:
+  - sec-06-03-meeresschutzgebiete
+  date: '2026-12-07'
+  result: passed
+  commit: 4098fdbcc4a34a9faa7e5fab03ee9a9c03088c2d
+  digests:
+    sec-06-03-meeresschutzgebiete: sha256:c055f39b502c1160
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.

@@ -1,8 +1,8 @@
 ---
-source_commit: c40a888713898856cc292df63f10c8d0dd603f38
-source_digest: 78fd55a685bfe111dc7239a3826143d2adc9e9a7c144c797d4d82a0d0e8a920a
+source_commit: 4098fdbcc4a34a9faa7e5fab03ee9a9c03088c2d
+source_digest: ee09d36faec5208829cb81803167b67d89a8a310e9915f483528c4035327e2f1
 ---
 
-Personeneinreise nach Staatsangehörigkeit/Status/Route getrennt von Yachtflagge, Registrierung, Nutzeransässigkeit und Zoll. Befähigung für spanische/ausländische Flagge differenziert, Haftpflicht und Nachweise. IEDMT nicht pauschal12%Marktwert,183Tage nur einAnsässigkeitskriterium. Abwasseranwendungsbereich beachten. GibraltarGPA-Marina-/ASYCUDA-Weg und PortRules2026 direkt gelesen. Drei offene Fachgruppen: spanische Seegrenzabfertigung, heutige Zollanwendung und aktueller grenzüberschreitender Personen-/Zollablauf GibraltarSpanien.
+Personenrechte und Route getrennt von Yachtflagge, Befähigung, Ansässigkeit, Zoll und IEDMT. Amtliche Seegrenzstellenliste Oktober2026 ergänzt ohne Garantie privater Yacht-Abfertigung am konkreten Liegeplatz. AEAT-Anmeldeformen und reguläre Zollfrist eingegrenzt. Gibraltar-Marina/ASYCUDA-Verfahren getrennt von Abkommensphase; amtliche Yacht-Zollauslegung ausdrücklich an Übergangsphase gebunden. Kein automatischer heutiger grenzenloser Verkehr behauptet. Drei Gruppen weiterhin teilweise offen.
 
-Sachliche eigenständige Herausgebersprache im Präsens, keine Einzelzitate. Interne Belege in research/belegzuordnung-2026-12-07.yml; einziges Endverzeichnis mit23 Recherchequellen. Keine Autorenfreigabe, Übernahme oder Veröffentlichung.
+Aktueller Restpunktbericht: editorial/restpunkte-umgebung-2026-12-07.md. Quellenverzeichnis: 28 Einträge. Keine neue Freigabe.

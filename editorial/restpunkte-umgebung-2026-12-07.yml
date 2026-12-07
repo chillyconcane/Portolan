@@ -1,0 +1,72 @@
+befunde:
+- id: b-001
+  abschnitt: sec-04-01-verkehrstrennungsgebiet-und-meldesystem
+  art: fakt
+  schweregrad: blockierend
+  befund: 'Fortführung k4-b-001: Vollständiger heutiger yachtbezogener GIBREP-/VTS-Meldeplan
+    weiterhin offen; allgemeine GPA-Seiten und SAR-Plan2024 bestätigen keine vollständige
+    heutige Fahrzeugausnahme.'
+  richtung: NGA2025 und aktuelle allgemeine GPA-Seite sind gelesen. Heute gültigen
+    fahrzeugbezogenen Meldeplan bei den zuständigen Verkehrsdiensten bestätigen; gemeinsamer
+    Hinweis für4.2.
+  status: offen
+  quelle: research/quellenabgleich-2026-12-07.md
+- id: b-002
+  abschnitt: sec-04-05-seekarten-wetterberichte-und-seenotrettung
+  art: fakt
+  schweregrad: blockierend
+  befund: 'Fortführung k4-b-002: CCS-Tarifa-Verzeichnis präzisiert; aktueller vollständiger
+    Wetterfunk-/NAVTEX-Betriebsplan bleibt offen.'
+  richtung: Aktuelle Stationskennungen, Frequenzen, Arbeitskanäle, Sendezeiten und
+    Zuständigkeiten beschaffen; Salvamento-Seite liefert503, AEMET-Guide2016 ist kein
+    Betriebsnachweis.
+  status: offen
+  quelle: research/quellenabgleich-2026-12-07.md
+- id: b-003
+  abschnitt: sec-05-01-spanien
+  art: fakt
+  schweregrad: blockierend
+  befund: 'Fortführung k5-b-001: Seegrenzstellen im amtlichen Verzeichnis Oktober2026
+    belegt; konkreter privater Yacht-Anmeldeweg, Öffnungszeiten und konsolidierte
+    Spezialregeln weiterhin offen.'
+  richtung: Aktuelle konsolidierte Spezialregeln und geeignete See-Abfertigungsstellen
+    zwischen Gibraltar und Cabo de Palos bestätigen; EU-Flagge ersetzt den Personenabgleich
+    nicht.
+  status: offen
+  quelle: research/quellenabgleich-2026-12-07.md
+- id: b-004
+  abschnitt: sec-05-01-spanien
+  art: fakt
+  schweregrad: blockierend
+  befund: 'Fortführung k5-b-002: AEAT-Anmeldeformen und reguläre Yachtfrist eingegrenzt;
+    vollständige aktuelle Konsolidierung/nutzerbezogene Sonderfälle weiterhin offen.'
+  richtung: Aktuelle konsolidierte EU-Zollregeln und konkrete Anwendung nach Ansässigkeit,
+    Registrierung, Nutzer und Fahrtverlauf bestätigen; alte Grundfassung ist kein
+    vollständiger heutiger Nachweis.
+  status: offen
+  quelle: research/quellenabgleich-2026-12-07.md
+- id: b-005
+  abschnitt: sec-05-02-gibraltar
+  art: fakt
+  schweregrad: blockierend
+  befund: 'Fortführung k5-b-003: Amtliche phasenbezogene Yacht-Zollauslegung verfügbar;
+    tatsächlich geltende Betriebsphase und vollständiger Personen-/Zollablauf nicht
+    abschließend belegt.'
+  richtung: Aktuelle amtliche Einreise-/Zollbedingungen für die konkrete Yacht und
+    Crew bestätigen. Die gelesenen Hafen-/ASYCUDA-Verfahren allein beantworten die
+    Abkommensfrage nicht.
+  status: offen
+  quelle: research/quellenabgleich-2026-12-07.md
+- id: b-006
+  abschnitt: sec-06-03-meeresschutzgebiete
+  art: fakt
+  schweregrad: blockierend
+  befund: 'Fortführung k6-b-001: Maro-Cerro-Gordo-Genehmigung und Zuständigkeit belegt;
+    vollständige aktuelle Zonen-/Yachtnutzungsprüfung einschließlich Alborán und Cabo
+    de Gata weiterhin offen.'
+  richtung: Gebietspläne sowie Befahrens-, Anker-, Landgangs- und gegebenenfalls Tauchregeln
+    bei der jeweiligen zuständigen Verwaltung vollständig abgleichen; kein pauschales
+    Ankern auf Sand erlauben.
+  status: offen
+  quelle: research/quellenabgleich-2026-12-07.md
+bericht: editorial/restpunkte-umgebung-2026-12-07.md
