@@ -1,6 +1,6 @@
 {
  "version": 2,
- "fingerprint": "3094b75369c62bae549413a1eda0591c973100f4bc2896ee8c95b9d4eb0252e3",
+ "fingerprint": "0dfc596b5e52336ea553b9481024cd9f1587c65177336d1b65f7f923d2f90a1d",
  "model": null,
  "items": [
   {
@@ -17,12 +17,6 @@
   },
   {
    "kind": "repetition",
-   "text": "„src-nga-pub“ 3× innerhalb von 80 Wörtern",
-   "quote": "src-nga-pub",
-   "where": "1.2"
-  },
-  {
-   "kind": "repetition",
    "text": "„Anlaufweg“ 3× innerhalb von 80 Wörtern",
    "quote": "Anlaufweg und Seegang",
    "where": "1.2"
@@ -31,12 +25,6 @@
    "kind": "repetition",
    "text": "„Seegang“ 3× innerhalb von 80 Wörtern",
    "quote": "Anlaufweg und Seegang",
-   "where": "1.2"
-  },
-  {
-   "kind": "repetition",
-   "text": "„Wasserstand“ 3× innerhalb von 80 Wörtern",
-   "quote": "Wasserstand",
    "where": "1.2"
   }
  ]

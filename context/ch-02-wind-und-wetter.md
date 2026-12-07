@@ -1,12 +1,8 @@
 ---
-source_commit: e5c07dffb340bb8d6dcb1f540237e3eef183bf21
-source_digest: 2df4fbc00c4b92473614fa27181ca059fc4cc04cefa68289f9fc1679ed7f851d
+source_commit: 6108340c9fb334477e7da547a04634830a5fc073
+source_digest: f7c9a3b870f5d0d7282b6c68b25171af4e0762f9d0d001f39cc33dbfbcba48a9
 ---
 
-# Wind und Wetter
+Bora als böiger kalter Fallwind mit Gebirgseinfluss; weiße und schwarze Bora, mögliche Windwechsel und Vorzeichen. Vorhersagen, rechtzeitige Anpassung und Ausweichhäfen; veränderlicher Plovput-Sendeplan mit Prüfdatum. Persönliche Unfallgeschichte, belehrender Schluss und unbestätigte Fallböenbeobachtung entfernt. Jugo mit Fetch und Seegang, Windstau knapp mit Verweis auf 2.2. Maestral als sommerlicher NW-Schönwetterwind mit örtlicher thermischer Überlagerung. Gewitter mit Böenfront, rechtzeitiger Segelanpassung, Rettungswesten/Lifelines und Blitzschutz. Keine feste Wetterfolge oder sichere Fluchtrichtung behauptet. Kapitel und vier Abschnitte wieder geöffnet; keine erneute Freigabe.
 
-Bora: kalte böige N-/NE-Strömung, Gebirgseinfluss und Borapforten; weiße und schwarze Bora, lageabhängiger Tagesgang, möglicher Übergang von Jugo. Frühzeitige Segelanpassung, aktuelle Vorhersagen und erreichbare Ausweichhäfen stehen im Mittelpunkt. Unfallpassage trennt veröffentlichte Ereignisse 2004 von persönlicher Auskunft an den Autor. Moralischer Schlusssatz entfernt; NGA-Belege verwenden Ausgabe 2020/Stand 2024 mit editionsgenauen Stellen.
-
-Jugo: südöstlicher Wind, Fetch und Seegang, Wellenumformung in flachem Wasser; Wasserstau, Springtide und Seiche getrennt erklärt. Verweis zu Wasserständen in 2.2. Maestral: großräumige sommerliche NW-Strömung mit örtlicher thermischer Überlagerung; Bezeichnung nicht überall einheitlich. Gewitter: lokale oder frontale Entwicklung, Böenfront, unvorhersehbare Windwechsel, rechtzeitige Schutzsuche und Seeraum, frühzeitiges Bergen/Reffen, Rettungswesten/Lifelines und Blitzschutz.
-
-Ton sachlich, praktische Hinweise für Skipper. Keine festen Wetterfolgen oder sicheren Fluchtrichtungen versprochen. Offen bleibt die umfassende Prüfung sämtlicher Originalbelege sowie die unabhängige Einordnung der Fallböenbeobachtung. Funkzeiten sind veränderlich.
+Sachliche Herausgebersprache im Präsens, keine sichtbaren Einzelzitate. Genau ein Endverzeichnis mit 70 Recherchequellen; Belege intern in research/belegzuordnung-regelwerk-2026-12-07.yml. Pub. 140 editionsgenau Ausgabe 2017/Stand 2018, keine heutige Rechtsbestätigung. Sechs nationale Beleggruppen offen. Aktuelle redaktionelle Nachprüfung: editorial/regelwerk-abschlusspruefung-2026-12-07.md. Keine Übernahme oder Veröffentlichung.

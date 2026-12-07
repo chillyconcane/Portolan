@@ -11,7 +11,8 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Bereitgestellte
+    Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
@@ -27,7 +28,11 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: "16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben. Für Abschnitt 1.2 direkt geprüft am 06.12.2026, Abschn. 10.1, gedruckte S. 163 (PDF-S. 161), Wind in Inselkanälen und Nebel. Kopie https://drive.google.com/file/d/1rI0DRl8a02LhfrcMA78Yk2v4Oz_f1vsd/view"
+  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich
+    Notice to Mariners 14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand
+    ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener
+    Angaben. Für Abschnitt 1.2 direkt geprüft am 06.12.2026, Abschn. 10.1, gedruckte
+    S. 163 (PDF-S. 161), Wind in Inselkanälen und Nebel. Kopie https://drive.google.com/file/d/1rI0DRl8a02LhfrcMA78Yk2v4Oz_f1vsd/view
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
@@ -37,19 +42,6 @@ references:
   author:
   - literal: Croatian Meteorological and Hydrological Service (DHMZ)
   URL: https://meteo.hr/prognoze_e.php?el=jadran_h&param=jadran&section=prognoze_specp
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 6
-  gw:
-    kind: web
-- id: src-web-iim-avvisi
-  type: webpage
-  title: Avvisi ai Naviganti
-  author:
-  - literal: Istituto Idrografico della Marina
-  URL: https://www.marina.difesa.it/noi-siamo-la-marina/pilastro-logistico/scientifici/idrografico/Pagine/Avvisi.aspx
   accessed:
     date-parts:
     - - 2026
@@ -96,22 +88,6 @@ references:
       - 6
   gw:
     kind: web
-
-- id: src-nga-pub132-2026
-  type: book
-  title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
-  author:
-  - literal: National Geospatial-Intelligence Agency
-  edition: '17'
-  issued:
-    date-parts:
-    - - 2026
-  publisher: National Geospatial-Intelligence Agency
-  URL: https://msi.nga.mil/api/publications/download?key=16694491%2FSFH00000%2FPub132bk.pdf
-  note: 17. Auflage 2026, berichtigt bis 26. März 2026; Abschnitte 9.1, 11.1 und 11.37. Historische Rechercheangabe; Link am 06.12.2026 nicht abrufbar, Ausgabe im aktuellen Lauf nicht verifiziert. Für Nebel in Abschnitt 1.2 wurde Ausgabe 2020 mit Stand 2024 direkt geprüft.
-  gw:
-    kind: book
-    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
 - id: src-arpa-fvg-wind
   type: report
   title: 'Schede climatiche: il vento in Friuli Venezia Giulia'
@@ -126,7 +102,6 @@ references:
   note: Abschnitt Costiera triestina e Carso, Seite 14.
   gw:
     kind: web
-
 - id: src-arpa-fvg-meteo
   type: report
   title: Appunti di meteorologia
@@ -141,7 +116,6 @@ references:
   note: Abschnitt d.6, Bora chiara.
   gw:
     kind: web
-
 - id: src-plovput-msi
   type: webpage
   title: Maritime Safety Information (MSI)
@@ -169,7 +143,6 @@ references:
       - 6
   gw:
     kind: web
-
 - id: src-eumetrain-bora
   type: webpage
   title: Bora
@@ -208,7 +181,8 @@ references:
     kind: web
 - id: src-gohm-bora-2008
   type: article-journal
-  title: On the onset of bora and the formation of rotors and jumps near a mountain gap
+  title: On the onset of bora and the formation of rotors and jumps near a mountain
+    gap
   author:
   - family: Gohm
     given: Alexander
@@ -225,7 +199,6 @@ references:
   DOI: 10.1002/qj.206
   gw:
     kind: web
-
 - id: src-dhmz-split-extreme
   type: webpage
   title: Analyse des Unwetters in Split am 8. Juli 2025
@@ -240,19 +213,19 @@ references:
   note: Split-Marjan, stärkste Boraböe 2005–2024 48,9 m/s, entspricht 176 km/h.
   gw:
     kind: web
-
 - id: src-bora-diurnal-study
   type: article-journal
-  title: Impact of mesoscale meteorological processes on anomalous radar propagation conditions over the northern Adriatic area
+  title: Impact of mesoscale meteorological processes on anomalous radar propagation
+    conditions over the northern Adriatic area
   URL: https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2014JD022626
   DOI: 10.1002/2014JD022626
   issued:
     date-parts:
     - - 2015
-  note: Fallstudie zu einer Bora mit stärkerem Wind in der Nacht; keine allgemeine Regel für feste Tageszeiten.
+  note: Fallstudie zu einer Bora mit stärkerem Wind in der Nacht; keine allgemeine
+    Regel für feste Tageszeiten.
   gw:
     kind: web
-
 - id: src-venice-meteo-surge
   type: webpage
   title: Il contributo meteorologico
@@ -299,10 +272,12 @@ references:
   author:
   - literal: National Weather Service
   URL: https://www.weather.gov/media/wrh/online_publications/TMs/TM-51.pdf
-  note: ESSA Technical Memorandum WBTM WR 51, Juli 1970; Gordon C. Shields und Gerald B. Burdwell. Abschnitt Minimum Fetch versus Minimum Duration, gedruckte S. 13 (PDF-S. 20), behandelt Windgeschwindigkeit, Dauer und Fetch. Bisheriger Titel war die Abschnittsüberschrift.
+  note: ESSA Technical Memorandum WBTM WR 51, Juli 1970; Gordon C. Shields und Gerald
+    B. Burdwell. Abschnitt Minimum Fetch versus Minimum Duration, gedruckte S. 13
+    (PDF-S. 20), behandelt Windgeschwindigkeit, Dauer und Fetch. Bisheriger Titel
+    war die Abschnittsüberschrift.
   gw:
     kind: web
-
 - id: src-hr-jugo-name
   type: webpage
   title: jugo
@@ -317,7 +292,6 @@ references:
   note: Kroatisches Wörterbuch; Wortbildung jug-o, jug bedeutet Süden.
   gw:
     kind: web
-
 - id: src-venice-astronomical-tide
   type: webpage
   title: La marea astronomica
@@ -342,13 +316,14 @@ references:
     - - 2026
       - 12
       - 6
-  note: Längs- und Querschwingungen der Adria nach Wetterstörungen und Überlagerung mit der astronomischen Tide.
+  note: Längs- und Querschwingungen der Adria nach Wetterstörungen und Überlagerung
+    mit der astronomischen Tide.
   gw:
     kind: web
-
 - id: src-arpa-laguna-grado
   type: webpage
-  title: 'Il territorio: acque di transizione – il complesso lagunare di Marano e di Grado'
+  title: 'Il territorio: acque di transizione – il complesso lagunare di Marano e
+    di Grado'
   author:
   - literal: ARPA Friuli Venezia Giulia
   URL: https://arpa.fvg.it/temi/temi/acqua/ultimi-pubblicati/il-territorio-acque-di-transizione-complesso-lagunare-di-marano-e-grado/
@@ -360,41 +335,12 @@ references:
   note: Flachwasserbereiche, Kanäle und Tide in der Lagune von Marano und Grado.
   gw:
     kind: web
-
-- id: src-openseamap-faq
-  type: webpage
-  title: 'OpenSeaMap FAQ'
-  author:
-  - literal: 'OpenSeaMap'
-  URL: 'https://openseamap.org/index.php?L=1&id=faq'
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 6
-  gw:
-    kind: web
-
-- id: src-openseamap-sources
-  type: webpage
-  title: 'Our resources'
-  author:
-  - literal: 'OpenSeaMap'
-  URL: 'https://openseamap.org/en/quellen'
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 6
-  gw:
-    kind: web
-
 - id: src-openseamap-disclaimer
   type: webpage
-  title: 'Chart Disclaimer'
+  title: Chart Disclaimer
   author:
-  - literal: 'OpenSeaMap'
-  URL: 'https://wiki.openseamap.org/wiki/OpenSeaMap-dev%3AChart-Disclaimer'
+  - literal: OpenSeaMap
+  URL: https://wiki.openseamap.org/wiki/OpenSeaMap-dev%3AChart-Disclaimer
   accessed:
     date-parts:
     - - 2026
@@ -402,13 +348,12 @@ references:
       - 6
   gw:
     kind: web
-
 - id: src-arso-coast
   type: webpage
-  title: 'Slovenian coastal region'
+  title: Slovenian coastal region
   author:
-  - literal: 'ARSO'
-  URL: 'https://meteo.arso.gov.si/met/en/weather/bulletin/coast/'
+  - literal: ARSO
+  URL: https://meteo.arso.gov.si/met/en/weather/bulletin/coast/
   accessed:
     date-parts:
     - - 2026
@@ -416,13 +361,12 @@ references:
       - 6
   gw:
     kind: web
-
 - id: src-arso-adria
   type: webpage
   title: 'Model Weather Forecasts: Adriatic'
   author:
-  - literal: 'ARSO'
-  URL: 'https://meteo.arso.gov.si/uploads/probase/www/fproduct/text/en/forecast_adria/index.html'
+  - literal: ARSO
+  URL: https://meteo.arso.gov.si/uploads/probase/www/fproduct/text/en/forecast_adria/index.html
   accessed:
     date-parts:
     - - 2026
@@ -430,27 +374,12 @@ references:
       - 6
   gw:
     kind: web
-
-- id: src-meteoam-meteomar
-  type: webpage
-  title: 'Messaggio METEOMAR'
-  author:
-  - literal: 'Aeronautica Militare'
-  URL: 'https://www-static.meteoam.it/maps/index.html?flyto=40%2C14%2C5&map=meteomar'
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 6
-  gw:
-    kind: web
-
 - id: src-meteoam-gale
   type: webpage
-  title: 'Avviso di Burrasca'
+  title: Avviso di Burrasca
   author:
-  - literal: 'Aeronautica Militare'
-  URL: 'https://www.meteoam.it/it/documentazione-tecnica/avviso-di-burrasca'
+  - literal: Aeronautica Militare
+  URL: https://www.meteoam.it/it/documentazione-tecnica/avviso-di-burrasca
   accessed:
     date-parts:
     - - 2026
@@ -458,70 +387,31 @@ references:
       - 6
   gw:
     kind: web
-
-- id: src-hnms-marine
-  type: webpage
-  title: 'Marine forecasts'
-  author:
-  - literal: 'Hellenic National Meteorological Service'
-  URL: 'https://emy.gr/en?area=forecast'
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 6
-  gw:
-    kind: web
-
-- id: src-nga-pub140-2025
+- id: src-nga-pub140-2017-stand2018
   type: book
-  title: 'Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas, Pub. 140'
+  title: Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas,
+    Pub. 140
   author:
-  - literal: 'National Geospatial-Intelligence Agency'
-  URL: 'https://msi.nga.mil/api/publications/download?key=16694492%2FSFH00000%2FPub140bk.pdf'
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2017
   accessed:
     date-parts:
     - - 2026
       - 12
-      - 6
-  note: "Für die Recherche wurde die im Chat zugängliche indexierte Textfassung verwendet (Abruf 6. Dezember 2026). Das vollständige PDF war nicht abrufbar; Auflage und Berichtigungsstand wurden nicht am Original geprüft. Die interne Kennung mit 2025 ist kein Nachweis einer verifizierten Ausgabe."
-  gw:
-    kind: book
-
-- id: src-albania-igeo
-  type: webpage
-  title: 'Parashikimi Hidrologjik dhe Meteorologjik'
-  author:
-  - literal: 'Instituti i Gjeoshkencave'
-  URL: 'https://www.geo.edu.al/Monitorim_Parashikim/Parashikimi_Hidrologjik_dhe_Meteorologjik/'
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 6
-  gw:
-    kind: web
-
-- id: src-dwd-seewetter
-  type: report
-  title: 'Sturmwarnungen und Seewetterberichte'
-  author:
-  - literal: 'Deutscher Wetterdienst'
-  URL: 'https://www.dwd.de/DE/fachnutzer/schifffahrt/service/dauerbrenner_042024_barrierearm.pdf'
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 6
-  gw:
-    kind: web
-
+      - 7
+  URL: https://web.archive.org/web/20181016024428id_/https://msi.nga.mil/MSISiteContent/StaticFiles/NAV_PUBS/SD/Pub140/Pub140bk.pdf
+  note: '16. Auflage 2017, berichtigt bis 1. September 2018. Originalabgleich am 7.
+    Dezember 2026: Mittelmeer S. 426–429 zu Maestro, Scirocco, Gewittern und Adriaströmung.
+    Historische nautische Grundlage, keine Bestätigung der Rechtslage 2026.'
+  edition: '16'
 - id: src-hr-nevera
   type: webpage
-  title: 'nevera'
+  title: nevera
   author:
   - literal: Hrvatski jezični portal
-  URL: 'https://hjp.znanje.hr/index.php?id=eF1lUBU%3D&show=search_by_id'
+  URL: https://hjp.znanje.hr/index.php?id=eF1lUBU%3D&show=search_by_id
   accessed:
     date-parts:
     - - 2026
@@ -531,21 +421,22 @@ references:
     kind: web
 - id: src-istra-thunderstorms-2014
   type: article-journal
-  title: 'Wind patterns associated with the development of daytime thunderstorms over Istria'
+  title: Wind patterns associated with the development of daytime thunderstorms over
+    Istria
   author:
   - literal: Poljak und andere
   issued:
     date-parts:
     - - 2014
-  URL: 'https://angeo.copernicus.org/articles/32/401/2014/'
+  URL: https://angeo.copernicus.org/articles/32/401/2014/
   gw:
     kind: web
 - id: src-nws-boating-thunderstorms
   type: webpage
-  title: 'Safe Boating and Thunderstorms'
+  title: Safe Boating and Thunderstorms
   author:
   - literal: National Weather Service
-  URL: 'https://www.weather.gov/safety/safeboating-thunderstorms'
+  URL: https://www.weather.gov/safety/safeboating-thunderstorms
   accessed:
     date-parts:
     - - 2026
@@ -555,7 +446,7 @@ references:
     kind: web
 - id: src-hr-ministry-unije-2026
   type: webpage
-  title: 'Prolazno nevrijeme uzrokovalo desetke nasukavanja u sjevernom Jadranu'
+  title: Prolazno nevrijeme uzrokovalo desetke nasukavanja u sjevernom Jadranu
   author:
   - literal: Kroatisches Ministerium für Meer, Verkehr und Infrastruktur
   issued:
@@ -563,15 +454,15 @@ references:
     - - 2026
       - 7
       - 19
-  URL: 'https://mmpi.gov.hr/troje-brodolomaca-spaseno-kod-rta-kamenjak-prolazno-nevrijeme-uzrokovalo-desetke-nasukavanja-u-sjevernom-jadranu/25862'
+  URL: https://mmpi.gov.hr/troje-brodolomaca-spaseno-kod-rta-kamenjak-prolazno-nevrijeme-uzrokovalo-desetke-nasukavanja-u-sjevernom-jadranu/25862
   gw:
     kind: web
 - id: src-dhmz-radar
   type: webpage
-  title: 'Radarska slika'
+  title: Radarska slika
   author:
   - literal: Croatian Meteorological and Hydrological Service
-  URL: 'https://meteo.hr/naslovnica_radarska-slika.php'
+  URL: https://meteo.hr/naslovnica_radarska-slika.php
   accessed:
     date-parts:
     - - 2026
@@ -579,13 +470,12 @@ references:
       - 6
   gw:
     kind: web
-
 - id: src-nws-storm-lifecycle
   type: webpage
   title: 'Weather Spotter’s Field Guide: Thunderstorm Life Cycle'
   author:
   - literal: National Weather Service
-  URL: 'https://www.weather.gov/spotterguide/life'
+  URL: https://www.weather.gov/spotterguide/life
   accessed:
     date-parts:
     - - 2026
@@ -595,10 +485,10 @@ references:
     kind: web
 - id: src-nws-downbursts
   type: webpage
-  title: 'Downbursts'
+  title: Downbursts
   author:
   - literal: National Weather Service
-  URL: 'https://www.weather.gov/ohx/downbursts'
+  URL: https://www.weather.gov/ohx/downbursts
   accessed:
     date-parts:
     - - 2026
@@ -606,10 +496,9 @@ references:
       - 6
   gw:
     kind: web
-
 - id: src-kvarner-unfall-2004-apa
   type: webpage
-  title: 'Nach Tod von Steirerin Segelboot vor Italiens Küste gefunden'
+  title: Nach Tod von Steirerin Segelboot vor Italiens Küste gefunden
   author:
   - literal: Austria Presse Agentur / Der Standard
   issued:
@@ -617,13 +506,14 @@ references:
     - - 2004
       - 9
       - 29
-  URL: 'https://www.derstandard.at/story/1806458/nach-tod-von-steirerin-segelboot-vor-italiens-kueste-gefunden'
-  note: 'Rettung durch zwei Schiffe und Auffinden der Yacht bei Ravenna; widersprüchliche Schreibweisen des Yacht-Namens.'
+  URL: https://www.derstandard.at/story/1806458/nach-tod-von-steirerin-segelboot-vor-italiens-kueste-gefunden
+  note: Rettung durch zwei Schiffe und Auffinden der Yacht bei Ravenna; widersprüchliche
+    Schreibweisen des Yacht-Namens.
   gw:
     kind: web
 - id: src-kvarner-unfall-2004-esys
   type: webpage
-  title: 'Seenotfälle September 2004'
+  title: Seenotfälle September 2004
   author:
   - literal: Tim Schwabedissen / ESYS
   issued:
@@ -631,37 +521,37 @@ references:
     - - 2004
       - 9
       - 28
-  URL: 'https://www.esys.org/news/sos_0409.html'
-  note: 'Ereignis am 24. September und Fund am 27. September; Berichte enthalten widersprüchliche Details.'
+  URL: https://www.esys.org/news/sos_0409.html
+  note: Ereignis am 24. September und Fund am 27. September; Berichte enthalten widersprüchliche
+    Details.
   gw:
     kind: web
-
 - id: src-istria-seabreeze-prtenjak-2010
   type: article-journal
-  title: 'Characteristics of shallow thermally driven flow in the south-eastern Adriatic'
+  title: Characteristics of shallow thermally driven flow in the south-eastern Adriatic
   author:
   - literal: Prtenjak und andere
   issued:
     date-parts:
     - - 2010
-  URL: 'https://angeo.copernicus.org/articles/28/1905/2010/'
+  URL: https://angeo.copernicus.org/articles/28/1905/2010/
   gw:
     kind: web
 - id: src-usna-sailing-lightning
   type: report
-  title: 'Lightning Storm Preparations'
+  title: Lightning Storm Preparations
   author:
   - literal: United States Naval Academy Sailing
-  URL: 'https://www.usna.edu/Sailing/_files/documents/2020_OSTS/MK_II_Electronics_Lecture_2021%2C_v12.4.pdf'
-  note: 'Abschnitt Lightning Storm Preparations; schiffsspezifische Verfahrensanweisungen.'
+  URL: https://www.usna.edu/Sailing/_files/documents/2020_OSTS/MK_II_Electronics_Lecture_2021%2C_v12.4.pdf
+  note: Abschnitt Lightning Storm Preparations; schiffsspezifische Verfahrensanweisungen.
   gw:
     kind: web
 - id: src-nws-marine-weather-safety
   type: webpage
-  title: 'Marine Weather Safety Rules'
+  title: Marine Weather Safety Rules
   author:
   - literal: National Weather Service
-  URL: 'https://www.weather.gov/mlb/waterspout_rules'
+  URL: https://www.weather.gov/mlb/waterspout_rules
   accessed:
     date-parts:
     - - 2026
@@ -669,13 +559,12 @@ references:
       - 6
   gw:
     kind: web
-
 - id: src-rya-safety-lines
   type: webpage
   title: 'Safety Lines: Clipping On'
   author:
   - literal: Royal Yachting Association
-  URL: 'https://www.rya.org.uk/water-safety/safety-equipment/safety-lines/'
+  URL: https://www.rya.org.uk/water-safety/safety-equipment/safety-lines/
   accessed:
     date-parts:
     - - 2026
@@ -683,10 +572,10 @@ references:
       - 6
   gw:
     kind: web
-
 - id: src-usgs-wave-shoaling
   type: report
-  title: 'Coastal landforms and processes at the Cape Cod National Seashore, Massachusetts—A primer'
+  title: Coastal landforms and processes at the Cape Cod National Seashore, Massachusetts—A
+    primer
   author:
   - family: Giese
     given: Graham S.
@@ -699,17 +588,17 @@ references:
     - - 2015
   publisher: U.S. Geological Survey
   DOI: 10.3133/cir1417
-  URL: 'https://pubs.usgs.gov/circ/1417/circ1417.pdf'
-  note: 'Circular 1417, S. 68, Waves at the Coast: Shoaling and breaking waves; indexierte Textfassung eingesehen.'
+  URL: https://pubs.usgs.gov/circ/1417/circ1417.pdf
+  note: 'Circular 1417, S. 68, Waves at the Coast: Shoaling and breaking waves; indexierte
+    Textfassung eingesehen.'
   gw:
     kind: web
-
 - id: src-dhmz-meteorological-extremes
   type: webpage
-  title: 'Meteorološki ekstremi u Hrvatskoj'
+  title: Meteorološki ekstremi u Hrvatskoj
   author:
   - literal: Croatian Meteorological and Hydrological Service
-  URL: 'https://meteo.hr/klima.php?param=met_ext&section=klima_podaci'
+  URL: https://meteo.hr/klima.php?param=met_ext&section=klima_podaci
   accessed:
     date-parts:
     - - 2026
@@ -718,7 +607,6 @@ references:
   note: 'Maximale Windböe: 248 km/h, Maslenica-Brücke, 21. Dezember 1998.'
   gw:
     kind: web
-
 - id: src-venice-height-reference
   type: webpage
   title: Riferimenti altimetrici
@@ -735,38 +623,6 @@ references:
     Zufahrt.
   gw:
     kind: web
-- id: src-venice-gauge-network
-  type: webpage
-  title: Rete telemareografica – dati tempo reale e archivio
-  author:
-  - literal: Comune di Venezia, Centro Previsioni e Segnalazioni Maree
-  URL: https://www.comune.venezia.it/content/dati-dalle-stazioni-rilevamento
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 6
-  note: Wasserstände in Metern über dem historischen Bezugsniveau 1897; auf dieser
-    Datenseite Zeitbasis UTC+1 ganzjährig. Kein allgemeingültiger Zeitstandard für
-    andere Berichte.
-  gw:
-    kind: web
-
-- id: src-os-adriatic-dense-water-2023
-  type: article-journal
-  title: Multi-model analysis of the Adriatic dense-water dynamics
-  container-title: Ocean Science
-  volume: '19'
-  DOI: 10.5194/os-19-649-2023
-  URL: https://os.copernicus.org/articles/19/649/2023/
-  issued:
-    date-parts: [[2023]]
-  accessed:
-    date-parts: [[2026, 12, 6]]
-  note: Einschlägige Einleitung zu Eastern und Western Adriatic Current für den Faktenabgleich von Kapitel 2 gelesen; kein Beleg für sämtliche lokalen Stromangaben und keine vollständige methodische Begutachtung.
-  gw:
-    kind: web
-
 - id: src-iim-catalogue
   type: webpage
   title: 'Istituto Idrografico della Marina: Karten und nautische Veröffentlichungen'
@@ -780,7 +636,6 @@ references:
     3–5 dokumentiert.
   gw:
     kind: web
-
 - id: src-hhi-ntm
   type: webpage
   title: Notices to Mariners
@@ -794,7 +649,6 @@ references:
     3–5 dokumentiert.
   gw:
     kind: web
-
 - id: src-hhi-rnw
   type: webpage
   title: Radio Navigational Warnings
@@ -808,7 +662,6 @@ references:
     3–5 dokumentiert.
   gw:
     kind: web
-
 - id: src-koper-vts-manual
   type: webpage
   title: Koper VTS User’s Manual
@@ -822,7 +675,6 @@ references:
     3–5 dokumentiert.
   gw:
     kind: web
-
 - id: src-si-entry
   type: webpage
   title: Entry and residence
@@ -836,7 +688,6 @@ references:
     3–5 dokumentiert.
   gw:
     kind: web
-
 - id: src-si-maritime
   type: webpage
   title: Slovenian Maritime Administration
@@ -850,7 +701,6 @@ references:
     3–5 dokumentiert.
   gw:
     kind: web
-
 - id: src-hr-nautics-guidance
   type: webpage
   title: 'Nautics: Informationen und anerkannte Befähigungsnachweise'
@@ -864,7 +714,6 @@ references:
     3–5 dokumentiert.
   gw:
     kind: web
-
 - id: src-me-yachts
   type: webpage
   title: Department for Yacht Technical Inspections and Yacht Registry
@@ -878,7 +727,6 @@ references:
     3–5 dokumentiert.
   gw:
     kind: web
-
 - id: src-me-reporting
   type: webpage
   title: Vessel Reporting and Technical Maintenance Sector
@@ -892,7 +740,6 @@ references:
     3–5 dokumentiert.
   gw:
     kind: web
-
 - id: src-noonsite-italy
   type: webpage
   title: 'Italy: Informationen für Segler'
@@ -906,7 +753,6 @@ references:
     3–5 dokumentiert.
   gw:
     kind: web
-
 - id: src-aa-bih
   type: webpage
   title: 'Bosnien und Herzegowina: Reise- und Sicherheitshinweise'
@@ -920,7 +766,6 @@ references:
     3–5 dokumentiert.
   gw:
     kind: web
-
 - id: src-telascica-rules
   type: webpage
   title: Pravila ponašanja u parku
@@ -936,7 +781,6 @@ references:
     Schutzgebiete oder künftige Besuche abgeleitet.
   gw:
     kind: web
-
 - id: src-hr-navigation-rules-2025
   type: webpage
   title: Pravilnik o sigurnosti pomorske plovidbe, NN 52/2025
@@ -950,7 +794,6 @@ references:
     rechtliche Konsolidierung aller späteren Änderungen.
   gw:
     kind: web
-
 - id: src-imo-vts-1158
   type: report
   title: Guidelines for Vessel Traffic Services, Resolution A.1158(32)
@@ -967,13 +810,14 @@ references:
     - - 2026
       - 12
       - 7
-  note: "Original-PDF direkt gelesen, insbesondere Anhang Ziff. 2, 3, 6 und 7; allgemeine Leitlinie, kein Ersatz nationaler Teilnahmevorschriften. SHA-256 2673206c70059692fc2f34cb1f529b28e24f063ea2ebca99a52ae222c255c3e4."
+  note: Original-PDF direkt gelesen, insbesondere Anhang Ziff. 2, 3, 6 und 7; allgemeine
+    Leitlinie, kein Ersatz nationaler Teilnahmevorschriften. SHA-256 2673206c70059692fc2f34cb1f529b28e24f063ea2ebca99a52ae222c255c3e4.
   gw:
     kind: web
-
 - id: src-hr-navigation-amendment-2026
   type: legislation
-  title: Änderung der kroatischen Verordnung zur Sicherheit der Seeschifffahrt, NN 40/2026-495
+  title: Änderung der kroatischen Verordnung zur Sicherheit der Seeschifffahrt, NN
+    40/2026-495
   URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2026_04_40_495.html
   issued:
     date-parts:
@@ -985,10 +829,11 @@ references:
     - - 2026
       - 12
       - 7
-  note: "Änderungstext direkt gelesen: Art. 13 der Grundverordnung bleibt unverändert; Änderung von Art. 53 Abs. 7 und Gebietsregeln beachtet. Keine vollständige Rechtsberatung. SHA-256 411f3179d68449f611bf42916d6ea8bde39b3b1f99538fa72c1798bc4ed4715d."
+  note: 'Änderungstext direkt gelesen: Art. 13 der Grundverordnung bleibt unverändert;
+    Änderung von Art. 53 Abs. 7 und Gebietsregeln beachtet. Keine vollständige Rechtsberatung.
+    SHA-256 411f3179d68449f611bf42916d6ea8bde39b3b1f99538fa72c1798bc4ed4715d.'
   gw:
     kind: web
-
 - id: src-elwis-kvr10
   type: webpage
   title: KVR Regel 10 – Verkehrstrennungsgebiete
@@ -1000,10 +845,12 @@ references:
     - - 2026
       - 12
       - 7
-  note: "Archivierte Behördenfassung vom 30.1.2023, Seitenstand 1.6.1983; insbesondere Kielrichtung beim Queren und Begriff Einbahnweg direkt gelesen. Gegenabgleich mit kroatischem Art. 13 (NN 52/2025 und Änderung NN 40/2026); keine behauptete Live-Abfrage der heutigen ELWIS-Seite. SHA-256 41378e664a4200cab3293e584847319096e76b3f156e0ba89897d5afec1d81b3."
+  note: Archivierte Behördenfassung vom 30.1.2023, Seitenstand 1.6.1983; insbesondere
+    Kielrichtung beim Queren und Begriff Einbahnweg direkt gelesen. Gegenabgleich
+    mit kroatischem Art. 13 (NN 52/2025 und Änderung NN 40/2026); keine behauptete
+    Live-Abfrage der heutigen ELWIS-Seite. SHA-256 41378e664a4200cab3293e584847319096e76b3f156e0ba89897d5afec1d81b3.
   gw:
     kind: web
-
 - id: src-eu-travel-citizens-2025
   type: webpage
   title: Travel documents for EU nationals
@@ -1018,7 +865,6 @@ references:
     und Fachtext gelesen. SHA-256 der übertragenen Antwort 402df2e7caba57315f9bab26ef76b038719bec4ae114bbbe6163bdf125df5727.
   gw:
     kind: web
-
 - id: src-eu-travel-non-eu-2025
   type: webpage
   title: Travel documents for non-EU nationals
@@ -1034,7 +880,6 @@ references:
     Antwort f382a9be5e9cc429ffbef262f9d9c28045e3eb8f0e13cfd9c445286a0887b192.
   gw:
     kind: web
-
 - id: src-schengen-code-2024
   type: legislation
   title: Schengen Borders Code, Regulation (EU) 2016/399, consolidated 10 July 2024
@@ -1050,7 +895,6 @@ references:
     SHA-256 der übertragenen Antwort c5069674f66d1a4efc0cdcb4fd548851d1e7a96803cabc74e6138acf348d8b9c.
   gw:
     kind: web
-
 - id: src-ucc-2013
   type: legislation
   title: Union Customs Code, Regulation (EU) No 952/2013
@@ -1066,7 +910,6 @@ references:
     und Fachtext gelesen. SHA-256 der übertragenen Antwort 58c68a002dd7ebfcccd6d51f87e72a6a9b973b6e5a91eaf3646975d881a72f76.
   gw:
     kind: web
-
 - id: src-hr-recognised-certificates-2026
   type: webpage
   title: Recognised certificates for operating Croatian flag boats and yachts
@@ -1081,7 +924,6 @@ references:
     SHA-256 der übertragenen Antwort a8c32a77dc5f2ffefac493b4dbf06b21e2ee69fc9062b8d5a4a97e2df3b226e8.
   gw:
     kind: web
-
 - id: src-hr-enautika-renewal-2024
   type: webpage
   title: Buy vignette online – Annual Renewal
@@ -1096,7 +938,6 @@ references:
     oder eines Erstanlaufverfahrens. SHA-256 der übertragenen Antwort 2f96d57da0f5fd1cbdc6b3963dce024017f2dad3a446af297e5837826e1b3e94.
   gw:
     kind: web
-
 - id: src-si-mnsw
   type: webpage
   title: Maritime National Single Window
@@ -1111,7 +952,6 @@ references:
     Antwort 090d9104d6c01236d8e84c9a90327e2ea1535a515184f3253ac45d66c3cd6a35.
   gw:
     kind: web
-
 - id: src-eu-temp-admission-2015
   type: legislation
   title: Delegated Regulation (EU) 2015/2446 – Temporary admission of means of transport
@@ -1127,3 +967,23 @@ references:
     der übertragenen Antwort be17452ea529ae5a9803418d4097f3427eb473f37abb7356b8492711f3537f6d.
   gw:
     kind: web
+- id: src-me-yacht-law-stand2016
+  type: legislation
+  title: Law on Yachts, Official Gazette of Montenegro 46/07, 73/10, 40/11, 42/15,
+    16/16
+  URL: https://wapi.gov.me/download/29ed32a7-20a3-49bc-8a30-3e0bf377302f?version=1.0
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Behördlich bereitgestellter englischer Volltext; Art. 2 sowie 20–23 am 7.
+    Dezember 2026 gelesen. Historischer Änderungsstand 2016, keine Bestätigung heutiger
+    Konsolidierung oder aktueller Gebühren. Keine neuen Besuchsverfahren im Manuskript
+    daraus abgeleitet.
+  gw:
+    kind: norm
+    license: Nur bibliografischer Verweis auf den amtlichen Download; kein Gesetzesvolltext
+      im Repository.
+    attribution: Montenegro, behördlich bereitgestelltes Law on Yachts, Änderungsstand
+      16/16.

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "fingerprint": "7e438056cb83d6a73ade3ffa4f8ade358994bf18a24d9d3a0f308a83e642e1da",
+ "fingerprint": "b1b2e3bcc88054408b224b760d3d975fdd8cf4195c2c55e06c3a70bb2b01d93f",
  "model": null,
  "items": [
   {
@@ -13,12 +13,6 @@
    "kind": "repetition",
    "text": "„besonders“ 3× innerhalb von 80 Wörtern",
    "quote": "Sie tritt besonders in der kühleren Jahreszeit auf; im Sommer ist sie seltener und",
-   "where": "1.1"
-  },
-  {
-   "kind": "repetition",
-   "text": "„Wasser“ 3× innerhalb von 80 Wörtern",
-   "quote": "Wasser",
    "where": "1.1"
   },
   {
@@ -37,18 +31,6 @@
    "kind": "repetition",
    "text": "„Sendezeiten“ 3× innerhalb von 80 Wörtern",
    "quote": "Die Angaben erfolgen ohne Gewähr; Sendezeiten und Kanäle können sich ändern und sind vor",
-   "where": "1.1"
-  },
-  {
-   "kind": "repetition",
-   "text": "„Später“ 3× innerhalb von 80 Wörtern",
-   "quote": "Später erreichte ein griechisches Schiff die Yacht; bei diesem Rettungsversuch kam eine Frau ums",
-   "where": "1.1"
-  },
-  {
-   "kind": "repetition",
-   "text": "„Yacht“ 3× innerhalb von 80 Wörtern",
-   "quote": "Später erreichte ein griechisches Schiff die Yacht; bei diesem Rettungsversuch kam eine Frau ums",
    "where": "1.1"
   }
  ]

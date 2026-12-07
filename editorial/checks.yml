@@ -1998,3 +1998,483 @@ checks:
   report: editorial/kapitel-5-nationaler-abgleich-2026-12-07.md
   note: Autorenhinweis Angaben ohne Gewähr ergänzt; gesamtes Kapitel nachgelesen. Sechs fachliche Befunde bleiben offen.
   notes: 6
+- id: pr-140
+  kind: analysis:language
+  scope:
+  - book
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '15:37'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-02-01-bora: sha256:7e07e2e061f8eb4b
+    sec-02-02-weitere-winde-und-gewitter: sha256:79c9dd074094f2f1
+    sec-02-03-maestral: sha256:aa2e9a437e525303
+    sec-02-04-gewitter: sha256:b79efd13e10f937f
+    sec-03-01-kuestenstroeme: sha256:411e5bd3f5c38a6c
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:b9e4daede55c1246
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:d8496c1842081564
+    sec-04-02-wetterdienste-und-vts: sha256:f7b458701311c8a9
+    sec-04-03-offline-und-online: sha256:2ecaea606432dd24
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:fa485b3d3a5ad16a
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:d71fd77757fe834e
+    sec-06-01-laenderbezogener-abgleich: sha256:c7e56acb4216779f
+    mat-vorwort: sha256:362ada2d9260acb9
+  report: analysis/language/run-015.md
+  run: run-015
+- id: pr-141
+  kind: analysis:language
+  scope:
+  - book
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '15:38'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-02-01-bora: sha256:4b2a88daa1de04e6
+    sec-02-02-weitere-winde-und-gewitter: sha256:79c9dd074094f2f1
+    sec-02-03-maestral: sha256:aa2e9a437e525303
+    sec-02-04-gewitter: sha256:b79efd13e10f937f
+    sec-03-01-kuestenstroeme: sha256:e06a7c60f62f51b3
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:b9e4daede55c1246
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:d8496c1842081564
+    sec-04-02-wetterdienste-und-vts: sha256:f7b458701311c8a9
+    sec-04-03-offline-und-online: sha256:2ecaea606432dd24
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:fa485b3d3a5ad16a
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:d71fd77757fe834e
+    sec-06-01-laenderbezogener-abgleich: sha256:4e86fe411bd6e262
+    mat-vorwort: sha256:362ada2d9260acb9
+  report: analysis/language/run-016.md
+  run: run-016
+- id: pr-142
+  kind: structure
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-07'
+  result: passed
+  time: '15:39'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-02-01-bora: sha256:4b2a88daa1de04e6
+    sec-02-02-weitere-winde-und-gewitter: sha256:79c9dd074094f2f1
+    sec-02-03-maestral: sha256:aa2e9a437e525303
+    sec-02-04-gewitter: sha256:b79efd13e10f937f
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach dem Revierübersichten-Regelwerk; keine neue pauschale Faktenbestätigung.
+  notes: 0
+- id: pr-143
+  kind: language
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-07'
+  result: passed
+  time: '15:39'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-02-01-bora: sha256:4b2a88daa1de04e6
+    sec-02-02-weitere-winde-und-gewitter: sha256:79c9dd074094f2f1
+    sec-02-03-maestral: sha256:aa2e9a437e525303
+    sec-02-04-gewitter: sha256:b79efd13e10f937f
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach dem Revierübersichten-Regelwerk; keine neue pauschale Faktenbestätigung.
+  notes: 0
+- id: pr-144
+  kind: proofreading
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-07'
+  result: passed
+  time: '15:39'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-02-01-bora: sha256:4b2a88daa1de04e6
+    sec-02-02-weitere-winde-und-gewitter: sha256:79c9dd074094f2f1
+    sec-02-03-maestral: sha256:aa2e9a437e525303
+    sec-02-04-gewitter: sha256:b79efd13e10f937f
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach dem Revierübersichten-Regelwerk; keine neue pauschale Faktenbestätigung.
+  notes: 0
+- id: pr-145
+  kind: story_memory
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-07'
+  result: passed
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-02-01-bora: sha256:4b2a88daa1de04e6
+    sec-02-02-weitere-winde-und-gewitter: sha256:79c9dd074094f2f1
+    sec-02-03-maestral: sha256:aa2e9a437e525303
+    sec-02-04-gewitter: sha256:b79efd13e10f937f
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach dem Revierübersichten-Regelwerk; keine neue pauschale Faktenbestätigung.
+  notes: 0
+- id: pr-146
+  kind: quality_correction
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-07'
+  result: passed
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-02-01-bora: sha256:4b2a88daa1de04e6
+    sec-02-02-weitere-winde-und-gewitter: sha256:79c9dd074094f2f1
+    sec-02-03-maestral: sha256:aa2e9a437e525303
+    sec-02-04-gewitter: sha256:b79efd13e10f937f
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach dem Revierübersichten-Regelwerk; keine neue pauschale Faktenbestätigung.
+  notes: 0
+- id: pr-147
+  kind: analysis:fact_check
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-02-01-bora: sha256:4b2a88daa1de04e6
+    sec-02-02-weitere-winde-und-gewitter: sha256:79c9dd074094f2f1
+    sec-02-03-maestral: sha256:aa2e9a437e525303
+    sec-02-04-gewitter: sha256:b79efd13e10f937f
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Pub.140 gezielt gegen Original geprüft; übrige frühere Aussagenabgleiche berücksichtigt, kein neuer vollständiger externer Faktencheck. Länderabgleich mit sechs offenen Beleggruppen.
+  notes: 0
+- id: pr-148
+  kind: structure
+  scope:
+  - ch-03-stroemung-und-wasserstand
+  date: '2026-12-07'
+  result: passed
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-03-01-kuestenstroeme: sha256:e06a7c60f62f51b3
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:b9e4daede55c1246
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach dem Revierübersichten-Regelwerk; keine neue pauschale Faktenbestätigung.
+  notes: 0
+- id: pr-149
+  kind: language
+  scope:
+  - ch-03-stroemung-und-wasserstand
+  date: '2026-12-07'
+  result: passed
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-03-01-kuestenstroeme: sha256:e06a7c60f62f51b3
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:b9e4daede55c1246
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach dem Revierübersichten-Regelwerk; keine neue pauschale Faktenbestätigung.
+  notes: 0
+- id: pr-150
+  kind: proofreading
+  scope:
+  - ch-03-stroemung-und-wasserstand
+  date: '2026-12-07'
+  result: passed
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-03-01-kuestenstroeme: sha256:e06a7c60f62f51b3
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:b9e4daede55c1246
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach dem Revierübersichten-Regelwerk; keine neue pauschale Faktenbestätigung.
+  notes: 0
+- id: pr-151
+  kind: story_memory
+  scope:
+  - ch-03-stroemung-und-wasserstand
+  date: '2026-12-07'
+  result: passed
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-03-01-kuestenstroeme: sha256:e06a7c60f62f51b3
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:b9e4daede55c1246
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach dem Revierübersichten-Regelwerk; keine neue pauschale Faktenbestätigung.
+  notes: 0
+- id: pr-152
+  kind: quality_correction
+  scope:
+  - ch-03-stroemung-und-wasserstand
+  date: '2026-12-07'
+  result: passed
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-03-01-kuestenstroeme: sha256:e06a7c60f62f51b3
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:b9e4daede55c1246
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach dem Revierübersichten-Regelwerk; keine neue pauschale Faktenbestätigung.
+  notes: 0
+- id: pr-153
+  kind: analysis:fact_check
+  scope:
+  - ch-03-stroemung-und-wasserstand
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-03-01-kuestenstroeme: sha256:e06a7c60f62f51b3
+    sec-03-02-gezeiten-wind-und-einfahrten: sha256:b9e4daede55c1246
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Pub.140 gezielt gegen Original geprüft; übrige frühere Aussagenabgleiche berücksichtigt, kein neuer vollständiger externer Faktencheck. Länderabgleich mit sechs offenen Beleggruppen.
+  notes: 0
+- id: pr-154
+  kind: structure
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-07'
+  result: passed
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:d8496c1842081564
+    sec-04-02-wetterdienste-und-vts: sha256:f7b458701311c8a9
+    sec-04-03-offline-und-online: sha256:2ecaea606432dd24
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach dem Revierübersichten-Regelwerk; keine neue pauschale Faktenbestätigung.
+  notes: 0
+- id: pr-155
+  kind: language
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-07'
+  result: passed
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:d8496c1842081564
+    sec-04-02-wetterdienste-und-vts: sha256:f7b458701311c8a9
+    sec-04-03-offline-und-online: sha256:2ecaea606432dd24
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach dem Revierübersichten-Regelwerk; keine neue pauschale Faktenbestätigung.
+  notes: 0
+- id: pr-156
+  kind: proofreading
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-07'
+  result: passed
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:d8496c1842081564
+    sec-04-02-wetterdienste-und-vts: sha256:f7b458701311c8a9
+    sec-04-03-offline-und-online: sha256:2ecaea606432dd24
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach dem Revierübersichten-Regelwerk; keine neue pauschale Faktenbestätigung.
+  notes: 0
+- id: pr-157
+  kind: story_memory
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-07'
+  result: passed
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:d8496c1842081564
+    sec-04-02-wetterdienste-und-vts: sha256:f7b458701311c8a9
+    sec-04-03-offline-und-online: sha256:2ecaea606432dd24
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach dem Revierübersichten-Regelwerk; keine neue pauschale Faktenbestätigung.
+  notes: 0
+- id: pr-158
+  kind: quality_correction
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-07'
+  result: passed
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:d8496c1842081564
+    sec-04-02-wetterdienste-und-vts: sha256:f7b458701311c8a9
+    sec-04-03-offline-und-online: sha256:2ecaea606432dd24
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach dem Revierübersichten-Regelwerk; keine neue pauschale Faktenbestätigung.
+  notes: 0
+- id: pr-159
+  kind: analysis:fact_check
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-07'
+  result: passed
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:d8496c1842081564
+    sec-04-02-wetterdienste-und-vts: sha256:f7b458701311c8a9
+    sec-04-03-offline-und-online: sha256:2ecaea606432dd24
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Pub.140 gezielt gegen Original geprüft; übrige frühere Aussagenabgleiche berücksichtigt, kein neuer vollständiger externer Faktencheck. Länderabgleich mit sechs offenen Beleggruppen.
+  notes: 0
+- id: pr-160
+  kind: structure
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:fa485b3d3a5ad16a
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:d71fd77757fe834e
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach dem Revierübersichten-Regelwerk; keine neue pauschale Faktenbestätigung.
+  notes: 0
+- id: pr-161
+  kind: language
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:fa485b3d3a5ad16a
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:d71fd77757fe834e
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach dem Revierübersichten-Regelwerk; keine neue pauschale Faktenbestätigung.
+  notes: 0
+- id: pr-162
+  kind: proofreading
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:fa485b3d3a5ad16a
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:d71fd77757fe834e
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach dem Revierübersichten-Regelwerk; keine neue pauschale Faktenbestätigung.
+  notes: 0
+- id: pr-163
+  kind: story_memory
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:fa485b3d3a5ad16a
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:d71fd77757fe834e
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach dem Revierübersichten-Regelwerk; keine neue pauschale Faktenbestätigung.
+  notes: 0
+- id: pr-164
+  kind: quality_correction
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:fa485b3d3a5ad16a
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:d71fd77757fe834e
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach dem Revierübersichten-Regelwerk; keine neue pauschale Faktenbestätigung.
+  notes: 0
+- id: pr-165
+  kind: analysis:fact_check
+  scope:
+  - ch-05-gefahren-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-05-01-gefahren-und-aktuelle-warnungen: sha256:fa485b3d3a5ad16a
+    sec-05-02-schutzgebiete-verkehrstrennungsgebiete: sha256:d71fd77757fe834e
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Pub.140 gezielt gegen Original geprüft; übrige frühere Aussagenabgleiche berücksichtigt, kein neuer vollständiger externer Faktencheck. Länderabgleich mit sechs offenen Beleggruppen.
+  notes: 0
+- id: pr-166
+  kind: structure
+  scope:
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-07'
+  result: passed
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:4e86fe411bd6e262
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach dem Revierübersichten-Regelwerk; keine neue pauschale Faktenbestätigung.
+  notes: 0
+- id: pr-167
+  kind: language
+  scope:
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-07'
+  result: passed
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:4e86fe411bd6e262
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach dem Revierübersichten-Regelwerk; keine neue pauschale Faktenbestätigung.
+  notes: 0
+- id: pr-168
+  kind: proofreading
+  scope:
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-07'
+  result: passed
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:4e86fe411bd6e262
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach dem Revierübersichten-Regelwerk; keine neue pauschale Faktenbestätigung.
+  notes: 0
+- id: pr-169
+  kind: story_memory
+  scope:
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-07'
+  result: passed
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:4e86fe411bd6e262
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach dem Revierübersichten-Regelwerk; keine neue pauschale Faktenbestätigung.
+  notes: 0
+- id: pr-170
+  kind: quality_correction
+  scope:
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-07'
+  result: passed
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:4e86fe411bd6e262
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach dem Revierübersichten-Regelwerk; keine neue pauschale Faktenbestätigung.
+  notes: 0
+- id: pr-171
+  kind: analysis:fact_check
+  scope:
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-07'
+  result: incomplete
+  time: '15:40'
+  commit: 6108340c9fb334477e7da547a04634830a5fc073
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:4e86fe411bd6e262
+  report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+  note: Pub.140 gezielt gegen Original geprüft; übrige frühere Aussagenabgleiche berücksichtigt, kein neuer vollständiger externer Faktencheck. Länderabgleich mit sechs offenen Beleggruppen.
+  notes: 6

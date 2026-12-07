@@ -1,0 +1,43 @@
+[
+  {
+    "id": "me-law",
+    "url": "https://wapi.gov.me/download/29ed32a7-20a3-49bc-8a30-3e0bf377302f?version=1.0",
+    "status": 200,
+    "bytes": 399016,
+    "type": "application/pdf"
+  },
+  {
+    "id": "al",
+    "url": "https://dpdetare.gov.al/legjislacion-kombetar/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "ba",
+    "url": "https://www.granpol.gov.ba/",
+    "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+    "id": "hr",
+    "url": "https://carina.gov.hr/",
+    "status": 200,
+    "bytes": 20357,
+    "type": "text/html; charset=utf-8"
+  },
+  {
+    "id": "it",
+    "url": "https://www.adm.gov.it/portale/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "si",
+    "url": "https://www.fu.gov.si/en/customs/areas_of_work/means_of_transport/",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "id": "eu",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02015R2446-20251101",
+    "status": 202,
+    "bytes": 0,
+    "type": "text/html; charset=UTF-8"
+  }
+]

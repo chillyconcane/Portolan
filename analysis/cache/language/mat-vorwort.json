@@ -1,6 +1,19 @@
 {
  "version": 2,
- "fingerprint": "48f82e260d45ac6ad1cc4a44b68e1d503f4963b297352fea5afb67de806c2960",
+ "fingerprint": "919bf146cd4acdb0ab65f3e079db357cc81441379cd8219d9ba842f68a970085",
  "model": null,
- "items": []
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„stehen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Im Mittelpunkt stehen Grundlagen, die für die Planung einer Fahrt auf beiden Seiten der",
+   "where": "Vorwort"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Grundlagen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Im Mittelpunkt stehen Grundlagen, die für die Planung einer Fahrt auf beiden Seiten der",
+   "where": "Vorwort"
+  }
+ ]
 }

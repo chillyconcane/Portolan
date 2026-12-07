@@ -1,6 +1,6 @@
 {
  "version": 2,
- "fingerprint": "89708e075e71341e2e7169738517c3b8767a9b6126694f7872052f5bed12d77b",
+ "fingerprint": "1d45600ee46ec8a0b16adc688d148605c5803d0459edabbc03dab63c03aa0296",
  "model": null,
  "items": [
   {
@@ -12,7 +12,7 @@
   {
    "kind": "repetition",
    "text": "„Teilnahme“ 4× innerhalb von 80 Wörtern",
-   "quote": "Das Benutzerhandbuch nennt eine verpflichtende Teilnahme für Schiffe ab einer Bruttoraumzahl (BRZ) von 300",
+   "quote": "Verpflichtend ist die Teilnahme für Schiffe ab 300 BRZ (Bruttoraumzahl) sowie für Fischereifahrzeuge, Traditionsschiffe",
    "where": "3.2"
   }
  ]

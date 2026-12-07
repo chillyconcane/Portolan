@@ -1,6 +1,6 @@
 {
  "version": 2,
- "fingerprint": "c842b8b720a1f9762028b19f552ba05bf9a5869ba8a3f799e63afd358257aa89",
+ "fingerprint": "aac30849308678c31b46472633f414c62b6d61114046bd73d5081d53fda852f6",
  "model": null,
  "items": [
   {
@@ -31,6 +31,12 @@
    "kind": "repetition",
    "text": "„prüfen“ 3× innerhalb von 80 Wörtern",
    "quote": "prüfen",
+   "where": "5.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Verfahren“ 3× innerhalb von 80 Wörtern",
+   "quote": "Verfahren",
    "where": "5.1"
   },
   {

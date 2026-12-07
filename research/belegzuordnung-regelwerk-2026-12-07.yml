@@ -1,0 +1,731 @@
+source_commit: 6108340c9fb334477e7da547a04634830a5fc073
+note: Originalbelege vor Überarbeitung; entfernte Aussagen bleiben historisch nachverfolgbar.
+  Pub140-Alteinträge siehe ergänzenden Originalabgleich.
+belege:
+- path: chapters/02-wind-und-wetter/sections/01-bora.md
+  aussage: Die Bora ist ein kalter, trockener Wind, der in großen Teilen der Adria
+    aus Nord bis Nordost weht. An der Küste von Triest kommt sie häufig aus Ostnordost.
+    Sie tritt besonders in der kühleren Jahreszeit auf; im Sommer ist sie seltener
+    und meist schwächer. Auch dann kann sie für kleine Fahrzeuge gefährlich werden.
+  beleg: '[@src-nga-pub132-2020-stand2024, S. 147, Abschn. 9.1; @src-arpa-fvg-wind,
+    S. 14]'
+- path: chapters/02-wind-und-wetter/sections/01-bora.md
+  aussage: Kennzeichnend sind die Böen. Wo Berge steil zur Küste abfallen, kann die
+    Bora besonders heftig werden. Einschnitte und Pässe im Küstengebirge, durch die
+    sich der Wind zur Küste hin bündelt, werden **Borapforten** genannt. In ihrem
+    Einflussbereich können besonders heftige Böen auftreten; ihre Wirkung ist bei
+    der Routenplanung zu berücksichtigen. Unter dem Velebit können starke Böen die
+    Navigation im Velebitkanal erschweren. Auch bei Triest ist die Bora ausgeprägt
+    böig. Eine Angabe zum mittleren Wind allein beschreibt die Belastung durch die
+    Böen deshalb nicht ausreichend.
+  beleg: '[@src-nga-pub132-2020-stand2024, S. 147 und 177, Abschn. 9.1 und 11.1; @src-arpa-fvg-wind,
+    S. 14; @src-eumetrain-bora; @src-gohm-bora-2008]'
+- path: chapters/02-wind-und-wetter/sections/01-bora.md
+  aussage: 'Wie heftig die Bora werden kann, zeigen gemessene Böenspitzen: An der
+    Wetterstation Split-Marjan wurden im Zeitraum 2005 bis 2024 rund **176 km/h**
+    registriert. Die höchste vom kroatischen Wetterdienst genannte Messung liegt noch
+    deutlich darüber: An der Maslenica-Brücke erreichte eine Böe im Dezember 1998
+    **248 km/h**.'
+  beleg: '[@src-dhmz-split-extreme; @src-dhmz-meteorological-extremes]'
+- path: chapters/02-wind-und-wetter/sections/01-bora.md
+  aussage: 'Die Bora ist an beiden Seiten der Adria zu spüren. Wind und Seegang können
+    sich örtlich deutlich unterscheiden: Bei der Planung einer Querung und der Ansteuerung
+    einer Küste sind deshalb die Bedingungen auf der gesamten Strecke und an der geplanten
+    Einfahrt zu berücksichtigen.'
+  beleg: '[@src-nga-pub132-2020-stand2024, S. 147, Abschn. 9.1]'
+- path: chapters/02-wind-und-wetter/sections/01-bora.md
+  aussage: Hinter der Bora steht ein Druckgefälle zwischen dem Hinterland und dem
+    Mittelmeerraum. Luft strömt über die Küstengebirge zur Adria; Gebirge, Pässe und
+    Wellenbewegungen in der Luft beeinflussen dabei Stärke und Verteilung der Böen.
+  beleg: '[@src-eumetrain-bora; @src-web-dhmz-climate]'
+- path: chapters/02-wind-und-wetter/sections/01-bora.md
+  aussage: Bei der **weißen Bora**, der antizyklonalen Bora, liegt typischerweise
+    hoher Luftdruck über Mittel- oder Nordosteuropa. Trockene Luft strömt zur Adria;
+    an der Nordadria kann dabei trotz sonnigen, klaren Wetters heftige, böige Bora
+    wehen. Bei der **schwarzen Bora**, der zyklonalen Bora, ist ein Tief über der
+    Adria oder dem zentralen Mittelmeer an der Wetterlage beteiligt. Sie geht häufig
+    mit Wolken und Niederschlag einher; im Winter kann auch Schnee fallen. Beide Formen
+    können stark sein.
+  beleg: '[@src-arpa-fvg-meteo, Abschnitte d.6–d.7; @src-eumetrain-bora]'
+- path: chapters/02-wind-und-wetter/sections/01-bora.md
+  aussage: Die Bora kann nachts zunehmen. Die Abkühlung über Land verändert die Schichtung
+    der Luft und kann die Fallströmung begünstigen. Wie stark dieser Tagesgang ausfällt,
+    hängt von der Wetterlage und den örtlichen Verhältnissen ab. Bezeichnungen wie
+    „Tagbora“ und „Nachtbora“ sollten nicht mit der Einteilung in weiße und schwarze
+    Bora verwechselt werden. Eine feste Ruhezeit ist daraus nicht abzuleiten.
+  beleg: '[@src-bora-diurnal-study]'
+- path: chapters/02-wind-und-wetter/sections/01-bora.md
+  aussage: „Auf Jugo folgt oft Bora“ ist eine nützliche Merkregel. Bei einer passenden
+    Tiefdruck- und Frontenlage kann vor einer Kaltfront Jugo aus Süd bis Südost wehen;
+    nach dem Durchzug kann kalte Luft aus Nordost einströmen und Bora einsetzen. Der
+    Wechsel ist aber keine feste Abfolge bei jedem Jugo. Während ein Tief weiterzieht,
+    kann an einem Teil der Adria bereits Bora wehen, während anderswo noch Jugo herrscht.
+  beleg: '[@src-arso-climate; @src-eumetrain-bora]'
+- path: chapters/02-wind-und-wetter/sections/01-bora.md
+  aussage: 'Für die Besatzung kann der Übergang rasch erfolgen: Der Jugo lässt nach,
+    eine kurze Flaute und ein Temperatursturz können folgen, dann setzen Boraböen
+    ein. Böen können Stärke 8 Beaufort und mehr erreichen; weder die Flaute noch diese
+    Abfolge treten jedoch bei jeder Wetterlage gleich auf. Die Gefahr liegt darin,
+    den Windwechsel erst abzuwarten, statt vorher zu handeln.'
+  beleg: '[@src-arso-climate; @src-gohm-bora-2008]'
+- path: chapters/02-wind-und-wetter/sections/01-bora.md
+  aussage: Ein Wetterwechsel hat eine meteorologische Vorgeschichte. Wetterlage, Vorhersage
+    und Warnungen können frühzeitig auf die Entwicklung hinweisen; eine Wolkenwalze
+    oder Wolkenkappe über dem Küstengebirge kann ein weiteres Zeichen sein. Sie entsteht
+    jedoch nicht bei jeder Bora und kann fehlen oder verdeckt sein. Auch klarer Himmel
+    schließt heftige Bora nicht aus.
+  beleg: '[@src-eumetrain-bora; @src-arpa-fvg-meteo, Abschnitt d.6]'
+- path: chapters/02-wind-und-wetter/sections/01-bora.md
+  aussage: 'Vorhersagen helfen, ein mögliches Zeitfenster und betroffene Gebiete zu
+    erkennen. Zeitpunkt, Stärke und örtliche Ausprägung lassen sich aber nicht für
+    jede Bucht zuverlässig auf wenige Stunden eingrenzen: Eine Untersuchung nahe Rijeka
+    zeigte, dass starke Bora selbst an nahe gelegenen Stellen mehrere Stunden versetzt
+    einsetzen kann. Deshalb Prognosen regelmäßig aktualisieren und die Wetterentwicklung
+    beobachten. Segelführung, Kurs und Ausweichhafen sind frühzeitig anzupassen; wenn
+    die heftigen Böen bereits einsetzen, kann es für das Bergen der Segel oder die
+    sichere Hafeneinfahrt zu spät sein.'
+  beleg: '[@src-gohm-bora-2008]'
+- path: chapters/02-wind-und-wetter/sections/01-bora.md
+  aussage: Vor dem Auslaufen gehören die aktuelle Gebietsprognose und die Windwarnungen
+    für die gesamte vorgesehene Route zur Vorbereitung. Der kroatische Wetterdienst
+    DHMZ veröffentlicht Seewetterberichte und örtliche Küstenwindwarnungen, in denen
+    auch Böen genannt werden.
+  beleg: '[@src-web-dhmz-marine]'
+- path: chapters/02-wind-und-wetter/sections/01-bora.md
+  aussage: 'Die kroatischen Küstenfunkstellen **Rijeka Radio, Split Radio und Dubrovnik
+    Radio** verbreiten über UKW regelmäßig Sicherheitsinformationen auf Kroatisch
+    und Englisch. Dazu gehören Seewetterberichte mit Sturmwarnungen und Vorhersagen
+    sowie nautische Warnnachrichten. Auch unterwegs ist es wichtig, diese Meldungen
+    regelmäßig aufzunehmen: Eine Vorhersage vom Morgen kann durch einen neueren Bericht
+    oder eine Warnung ergänzt werden.'
+  beleg: '[@src-plovput-msi; @src-plovput-coast-radio]'
+- path: chapters/02-wind-und-wetter/sections/01-bora.md
+  aussage: Die verwendeten UKW-Kanäle unterscheiden sich je nach Küstenfunkstelle
+    und Senderstandort; der Empfang hängt von Standort und Funkbedingungen ab. Schon
+    bei der Törnplanung sollten die für die Route geeigneten Kanäle und Sendezeiten
+    bekannt sein. Unterwegs den Seewetterbericht regelmäßig aufnehmen und mit dem
+    bisherigen Plan abgleichen. Split Radio verbreitet Sicherheitsmeldungen auch über
+    NAVTEX.
+  beleg: '[@src-plovput-msi]'
+- path: chapters/02-wind-und-wetter/sections/01-bora.md
+  aussage: Der Wetterbericht ist keine bloße Bestätigung des ursprünglichen Plans.
+    Zeichnen sich stärkere Böen oder ungünstige Bedingungen ab, kann es notwendig
+    sein, den Törn kurzfristig zu ändern, abzukürzen oder einen geeigneten Ausweich-
+    beziehungsweise Nothafen anzulaufen. Solche Möglichkeiten sollten schon vor dem
+    Auslaufen anhand der Route und der erwarteten Windrichtung überlegt und unterwegs
+    neu bewertet werden. Ein Hafen oder Ankerplatz muss auch bei der zu erwartenden
+    Wind- und Seegangslage erreichbar und geeignet sein. Eine windgeschützte Wasserfläche
+    allein schließt heftige Böen nicht aus.
+  beleg: '[@src-nga-pub132-2020-stand2024, S. 190, Abschn. 11.42]'
+- path: chapters/02-wind-und-wetter/sections/01-bora.md
+  aussage: Am 24. September 2004 geriet eine Segelyacht auf dem Weg von Mali Lošinj
+    Richtung Pula im Kvarner in einen schweren Sturm. Ein kroatisches Schiff nahm
+    zunächst zwei Besatzungsmitglieder auf. Später erreichte ein griechisches Schiff
+    die Yacht; bei diesem Rettungsversuch kam eine Frau ums Leben. Die übrigen Personen
+    wurden gerettet. Drei Tage später wurde die aufgegebene Yacht nahe Ravenna an
+    der italienischen Küste gefunden.
+  beleg: '[@src-kvarner-unfall-2004-apa; @src-kvarner-unfall-2004-esys]'
+- path: chapters/02-wind-und-wetter/sections/02-weitere-winde-und-gewitter.md
+  aussage: 'Der Scirocco, an der kroatischen Küste Jugo genannt, weht in der Adria
+    vorwiegend aus Südost. Seine Richtung gab ihm den kroatischen Namen: *jug* bedeutet
+    Süden.'
+  beleg: '[@src-hr-jugo-name]'
+- path: chapters/02-wind-und-wetter/sections/02-weitere-winde-und-gewitter.md
+  aussage: 'Der Scirocco, an der kroatischen Küste Jugo genannt, weht in der Adria
+    vorwiegend aus Südost. Seine Richtung gab ihm den kroatischen Namen: *jug* bedeutet
+    Süden. [@src-hr-jugo-name] Er gehört zu einer südlichen Luftströmung; die Küstengebirge
+    lenken den Wind in Richtung der länglichen Adria. An der mittleren und südlichen
+    Adria tritt er häufiger und stärker auf als im Norden.'
+  beleg: '[@src-web-dhmz-climate]'
+- path: chapters/02-wind-und-wetter/sections/02-weitere-winde-und-gewitter.md
+  aussage: 'Eine mögliche Entstehungslage ist ein Tiefdruckgebiet im Mittelmeerraum:
+    Vor dessen Kaltfront strömt warme Luft aus südlichen Richtungen zur Adria. Auf
+    ihrem Weg über das Mittelmeer nimmt sie Feuchtigkeit auf. Jugo kann dadurch feuchte,
+    trübe Witterung, Regen und eingeschränkte Sicht mit sich bringen. Das ist bei
+    der Ansteuerung von Küsten und Häfen zu berücksichtigen.'
+  beleg: '[@src-nga-pub140-2025, Mittelmeer, S. 435; @src-nga-pub131-2025, Abschn.
+    17.12; @src-arso-climate; @src-nga-pub132-2020-stand2024, S. 147, Abschn. 9.1]'
+- path: chapters/02-wind-und-wetter/sections/02-weitere-winde-und-gewitter.md
+  aussage: Weht der Scirocco längere Zeit entlang der Adria, kann der Wind auf einer
+    großen Wasserfläche Wellen aufbauen. Dieser **Anlaufweg**, auch *Fetch* genannt,
+    reicht bei einer entsprechenden Windlage weit entlang des Beckens. Wie hoch die
+    Wellen werden, hängt neben dem Anlaufweg unter anderem von Windstärke und Dauer
+    ab; die örtliche Küstenform und bereits vorhandener Seegang beeinflussen die Bedingungen
+    zusätzlich.
+  beleg: '[@src-nws-fetch; @src-nws-wave-growth]'
+- path: chapters/02-wind-und-wetter/sections/02-weitere-winde-und-gewitter.md
+  aussage: 'Läuft der vom Jugo aufgebaute Seegang in flacheres Wasser, verändert sich
+    die Welle: Sie wird langsamer und kürzer, kann dabei höher und steiler werden
+    und schließlich brechen. Besonders vor Untiefen und Hafeneinfahrten kann sich
+    die See dadurch deutlich verschärfen – nicht nur in der flachen Nordadria.'
+  beleg: '[@src-usgs-wave-shoaling]'
+- path: chapters/02-wind-und-wetter/sections/02-weitere-winde-und-gewitter.md
+  aussage: In Teilen der Ostadria können starke Winde aus südlichen Richtungen und
+    raue See auftreten. In Mitteldalmatien kann der Scirocco kräftig durch die Kanäle
+    zwischen den Inseln wehen und Nebel die Sicht verschlechtern. Die Bedingungen
+    auf der offenen See, in den Kanälen und vor einer Hafeneinfahrt können sich daher
+    deutlich unterscheiden.
+  beleg: '[@src-nga-pub132-2020-stand2024, S. 147 und 163, Abschn. 9.1 und 10.1]'
+- path: chapters/02-wind-und-wetter/sections/02-weitere-winde-und-gewitter.md
+  aussage: Ein anhaltender Scirocco drückt Wasser entlang der Adria nach Norden. Das
+    lange, im Norden geschlossene Becken und die dortigen flachen Gewässer begünstigen
+    den Wasserstau. Für Venedig kann dieser Windstau zum **Acqua alta**, dem Hochwasser
+    in der Lagune, beitragen.
+  beleg: '[@src-venice-meteo-surge]'
+- path: chapters/02-wind-und-wetter/sections/02-weitere-winde-und-gewitter.md
+  aussage: 'Der Wind ist dabei nicht der einzige Faktor: Auch der Luftdruck und die
+    astronomische Tide beeinflussen den Wasserstand. Fällt ein ausgeprägter meteorologischer
+    Wasseranstieg mit einem hohen astronomischen Wasserstand zusammen, kann die Überflutungsgefahr
+    zunehmen. Windwellen und der Anstieg des mittleren Wasserstands sind verschiedene
+    Wirkungen derselben Wetterlage.'
+  beleg: '[@src-venice-tide; @src-venice-meteo-surge]'
+- path: chapters/02-wind-und-wetter/sections/02-weitere-winde-und-gewitter.md
+  aussage: Bei Neu- und Vollmond kann ein hoher Wasserstand der **Springtide** mit
+    dem Windstau zusammentreffen. Dann steigt die Gefahr hoher Wasserstände.
+  beleg: '[@src-venice-astronomical-tide; @src-venice-tide]'
+- path: chapters/02-wind-und-wetter/sections/02-weitere-winde-und-gewitter.md
+  aussage: Nach einer Wetterstörung kann der Wasserkörper der Adria weiter hin und
+    her schwingen. Diese Eigenschwingung heißt **Seiche**; sie kann sich mit der astronomischen
+    Tide überlagern und auch nach Abklingen des Windes zu hohen Wasserständen beitragen.
+    Wasserstand und Gezeiten werden in Abschnitt 2.2 behandelt.
+  beleg: '[@src-venice-seiche]'
+- path: chapters/02-wind-und-wetter/sections/02-weitere-winde-und-gewitter.md
+  aussage: Auf Jugo kann bei einer passenden Tiefdruck- und Frontenlage Bora folgen.
+    Der Wechsel ist nicht bei jedem Scirocco zwangsläufig, kann für die Besatzung
+    aber rasch eintreten. Deshalb die Vorhersagen und Warnungen während des Törns
+    weiterverfolgen und einen möglichen Wechsel in die Planung einbeziehen. Die Entstehung
+    der Bora, ihre Vorzeichen und die notwendigen Vorbereitungen sind in **Abschnitt
+    1.1** beschrieben.
+  beleg: '[@src-arso-climate; @src-eumetrain-bora]'
+- path: chapters/02-wind-und-wetter/sections/03-maestral.md
+  aussage: Der Maestral ist eine für den Sommer typische nordwestliche Strömung über
+    der Adria. Sie steht im Zusammenhang mit der sommerlichen Großwetterlage, bei
+    der ein Hochdruckkeil bis nach Südosteuropa reichen kann. Über der Adria sind
+    die großräumigen Druckgegensätze dabei häufig schwach. Wie beständig und wie kräftig
+    der Wind tatsächlich weht, hängt von der jeweiligen Wetterlage und dem Seegebiet
+    ab.
+  beleg: '[@src-nga-pub140-2025, Mittelmeer, S. 434]'
+- path: chapters/02-wind-und-wetter/sections/03-maestral.md
+  aussage: An der Küste und zwischen den Inseln wird der örtliche Wind durch den Küstenverlauf,
+    das Gelände und die Kanäle beeinflusst. Dazu kommen die üblichen thermischen Winde,
+    die je nach Tages- und Jahreszeit sowie dem Temperaturunterschied zwischen Land
+    und Meer die Richtung und Stärke des herrschenden Windes verändern können. Die
+    großräumige Strömung kann dabei auch nachts bestehen bleiben.
+  beleg: '[@src-istria-seabreeze-prtenjak-2010]'
+- path: chapters/02-wind-und-wetter/sections/03-maestral.md
+  aussage: Für die Törnplanung ist der Maestral ein willkommener Segelwind. Weht er
+    über längere Zeit über die freie Adria, kann der Wind auf einem langen Anlaufweg,
+    dem Fetch, Seegang aufbauen. Windstärke und Seegang unterscheiden sich je nach
+    Seegebiet und Wetterlage; Inseln und Küstenverlauf beeinflussen den örtlichen
+    Anlaufweg. Auch bei sommerlichem Wetter lohnt sich daher ein Blick auf die Vorhersage
+    – besonders, wenn der Rückweg gegen Wind und Welle führt.
+  beleg: '[@src-nws-wave-growth]'
+- path: chapters/02-wind-und-wetter/sections/04-gewitter.md
+  aussage: Gewitter können in der Adria rasch aufziehen und die Bedingungen innerhalb
+    kurzer Zeit grundlegend verändern. Für plötzlich einsetzende Unwetter wird an
+    der Küste auch die Bezeichnung **Nevera/Neverin** verwendet. Starke, wechselnde
+    Böen, Blitzschlag, Starkregen und Hagel können die Besatzung gleichzeitig fordern;
+    der Regen kann die Sicht stark einschränken. Auch Wasserhosen sind möglich.
+  beleg: '[@src-hr-nevera; @src-nws-boating-thunderstorms]'
+- path: chapters/02-wind-und-wetter/sections/04-gewitter.md
+  aussage: In der Nordadria sind Gewitter besonders im Sommer häufig; in der südlichen
+    Adria nennt die NGA den Herbst als wichtige Gewitterzeit. Unwetter sind damit
+    weder auf den Hochsommer noch auf eine bestimmte Tageszeit beschränkt.
+  beleg: '[@src-nga-pub140-2025, Mittelmeer, S. 436]'
+- path: chapters/02-wind-und-wetter/sections/04-gewitter.md
+  aussage: Gewitter können mit Fronten heranziehen oder sich örtlich entwickeln, wenn
+    feuchte Luft aufsteigt und die Atmosphäre ausreichend instabil ist. An Küsten
+    und über Inseln können örtliche Winde und Gelände die Entstehung und den weiteren
+    Verlauf beeinflussen. Manche Unwetter ziehen aus westlichen Richtungen über die
+    Adria; andere entstehen vor Ort oder bewegen sich anders. Aus der bisherigen Windrichtung
+    allein lässt sich ihr Weg nicht zuverlässig ableiten.
+  beleg: '[@src-istra-thunderstorms-2014; @src-arpa-fvg-wind, S. 16]'
+- path: chapters/02-wind-und-wetter/sections/04-gewitter.md
+  aussage: In einer Gewitterzelle steigt warme, feuchte Luft auf. Gleichzeitig kann
+    durch Niederschlag abgekühlte Luft nach unten strömen. Trifft diese Fallströmung
+    auf die Wasseroberfläche, breitet sie sich seitlich aus. An ihrer Vorderkante
+    entsteht eine Böenfront, die dem sichtbaren Regen vorauslaufen kann. Mit ihrem
+    Durchzug können Windrichtung und Windstärke plötzlich wechseln. Bei einem örtlich
+    besonders kräftigen Abwind, einem Downburst, können sehr heftige Böen auftreten.
+  beleg: '[@src-nws-storm-lifecycle; @src-nws-downbursts]'
+- path: chapters/02-wind-und-wetter/sections/04-gewitter.md
+  aussage: Der Wind vor dem Gewitter zeigt deshalb nicht zuverlässig, aus welcher
+    Richtung die stärkste Böe kommen wird. Auch die Zugrichtung der Zelle und die
+    Ausbreitung der Böenfront sind nicht dasselbe. Mehrere Zellen können sich verbinden
+    oder neu entstehen; eine vermeintlich freie Seite kann sich verändern.
+  beleg: '[@src-nws-storm-lifecycle]'
+- path: chapters/02-wind-und-wetter/sections/04-gewitter.md
+  aussage: Ein rechtzeitig erreichbarer Hafen oder ein geeigneter Schutzplatz ist
+    das erste Ziel. Dabei darf der Weg dorthin nicht durch die heranziehende Gewitterzelle
+    oder an eine gefährliche Leeküste führen.
+  beleg: '[@src-nws-boating-thunderstorms]'
+- path: chapters/02-wind-und-wetter/sections/04-gewitter.md
+  aussage: Segler müssen die Segelfläche rechtzeitig verkleinern oder die Segel vollständig
+    bergen – bevor die Böen eintreffen. Die Besatzung legt Rettungswesten an und sichert
+    die Ausrüstung. An Deck bleiben nur die Personen, die dort für die sichere Führung
+    und notwendigen Manöver gebraucht werden. Sie tragen einen Sicherheitsgurt mit
+    Lifeline und haken sich an einem geeigneten festen Punkt ein. Länge der Lifeline
+    und Anschlagpunkt müssen so gewählt sein, dass ein Sturz über Bord möglichst verhindert
+    wird.
+  beleg: '[@src-usna-sailing-lightning; @src-nws-marine-weather-safety; @src-rya-safety-lines]'
+- path: chapters/02-wind-und-wetter/sections/04-gewitter.md
+  aussage: Bei Blitzgefahr Metallteile und elektrische Geräte möglichst nicht berühren
+    – auch nicht unter Deck. Besonders Abstand zu Mast, Wanten und deren Befestigungen
+    halten. Wer nicht an Deck gebraucht wird, bleibt nach Möglichkeit unter Deck.
+  beleg: '[@src-nws-boating-thunderstorms; @src-usna-sailing-lightning]'
+- path: chapters/02-wind-und-wetter/sections/04-gewitter.md
+  aussage: 'Was dabei geschehen kann, zeigte die Nacht zum 19. Juli 2026: Nach Angaben
+    des kroatischen Seeministeriums strandeten bei einem Frontdurchgang mit starken
+    Böen und aufgewühlter See im Gebiet von Unije, Susak und Lošinj zahlreiche Fahrzeuge.
+    Im betroffenen Gebiet wurden laut Behörde keine Verletzten oder Todesopfer festgestellt.'
+  beleg: '[@src-hr-ministry-unije-2026]'
+- path: chapters/02-wind-und-wetter/sections/04-gewitter.md
+  aussage: 'Der Seewetterbericht, aktuelle Warnungen und die weitere Wetterentwicklung
+    gehören zur Törnplanung. Die kroatischen Küstenfunkstellen verbreiten Wetterberichte
+    und Sturmwarnungen über UKW; ergänzend können Radar- und Blitzinformationen helfen,
+    die Entwicklung zu verfolgen. Karten und Funkberichte ersetzen nicht die eigene
+    Beobachtung: Gewitter können sich verändern oder neu bilden. Schutz und Ausweichmöglichkeiten
+    müssen feststehen, bevor die Böen eintreffen.'
+  beleg: '[@src-plovput-msi; @src-dhmz-radar]'
+- path: chapters/03-stroemung-und-wasserstand/sections/01-kuestenstroeme.md
+  aussage: Für die albanische Küste beschreibt die NGA einen nordwestwärts setzenden
+    Küstenstrom, der bei Kep i Gjuhëzës nach Norden dreht; Stärke und Verlauf sind
+    windabhängig. Für Otranto beschreibt sie einen im Allgemeinen südwärts setzenden
+    Küstenstrom. Zahlen aus einzelnen Messungen oder Hafenbeschreibungen dürfen nicht
+    auf das gesamte Revier übertragen werden.
+  beleg: '[@src-nga-pub132-2020-stand2024, S. 147, Abschn. 9.2; @src-nga-pub131-2025,
+    S. 421, Abschn. 17.4]'
+- path: chapters/03-stroemung-und-wasserstand/sections/01-kuestenstroeme.md
+  aussage: Die gegenläufigen Küstenströme sind ein großräumiges Bild, keine Zusage
+    für einen einzelnen Törn. Ihre Stärke und Ausdehnung ändern sich; die NGA weist
+    darauf hin, dass je nach Bedingungen einer der beiden Stromäste fehlen kann. Auf
+    einer Querung lässt sich deshalb nicht voraussetzen, dass sich die Versetzung
+    durch Strömung ausgleicht. Kurs und Position sind unterwegs zu kontrollieren und
+    die tatsächliche Abdrift bei der Navigation zu berücksichtigen.
+  beleg: '[@src-nga-pub140-2025]'
+- path: chapters/03-stroemung-und-wasserstand/sections/02-gezeiten-wind-und-einfahrten.md
+  aussage: In der nördlichen Adria beeinflussen Gezeiten und Wetter den Wasserstand.
+    Durch die Lagunenzufahrten strömt mit Flut und Ebbe Wasser ein und aus. Wie stark
+    die Strömung an einer bestimmten Stelle ist, hängt auch von Form und Querschnitt
+    der Zufahrt ab. Die Verhältnisse einer einzelnen Einfahrt lassen sich deshalb
+    nicht auf die gesamte Küste übertragen.
+  beleg: '[@src-arpa-laguna-grado]'
+- path: chapters/03-stroemung-und-wasserstand/sections/02-gezeiten-wind-und-einfahrten.md
+  aussage: Der Wasserstand ändert sich durch die Anziehung von Mond und Sonne. Um
+    Neu- und Vollmond verstärken sich deren Wirkungen. Gezeiten mit besonders großem
+    Unterschied zwischen Hoch- und Niedrigwasser heißen **Springtiden**. In der nördlichen
+    Adria wirkt sich der Wasserstandswechsel auch auf die verfügbare Tiefe in Häfen
+    und Zufahrten aus.
+  beleg: '[@src-venice-astronomical-tide]'
+- path: chapters/03-stroemung-und-wasserstand/sections/02-gezeiten-wind-und-einfahrten.md
+  aussage: Wind und Luftdruck verändern den Wasserstand zusätzlich zur astronomischen
+    Tide. Ein anhaltender Scirocco drückt Wasser nach Norden; das flache, im Norden
+    geschlossene Becken begünstigt den Stau. Trifft dieser auf einen hohen astronomischen
+    Wasserstand, kann die Hochwassergefahr zunehmen.
+  beleg: '[@src-venice-meteo-surge; @src-venice-tide]'
+- path: chapters/03-stroemung-und-wasserstand/sections/02-gezeiten-wind-und-einfahrten.md
+  aussage: Nach einer Wetterstörung kann das Wasser im Adriabecken weiter hin und
+    her schwingen. Diese Eigenschwingung heißt **Seiche**. Sie kann sich mit der astronomischen
+    Tide überlagern und auch nach dem Abklingen des Windes hohe Wasserstände mitverursachen.
+    Im Adriabecken treten dabei Längs- und Querschwingungen auf.
+  beleg: '[@src-venice-seiche]'
+- path: chapters/03-stroemung-und-wasserstand/sections/02-gezeiten-wind-und-einfahrten.md
+  aussage: Ein Pegelstand ist eine Höhenangabe über einem festgelegten Bezugsniveau.
+    Die Stadt Venedig bezieht ihre Wasserstandsmessungen und Vorhersagen auf das **Zero
+    Mareografico di Punta della Salute (ZMPS) 1897**. Dieses historische Null wurde
+    aus den Messungen von 1885 bis 1909 abgeleitet. Ein gemeldeter Pegelstand ist
+    damit keine Angabe darüber, wie tief ein Kanal oder eine Hafeneinfahrt gerade
+    ist.
+  beleg: '[@src-venice-height-reference]'
+- path: chapters/03-stroemung-und-wasserstand/sections/02-gezeiten-wind-und-einfahrten.md
+  aussage: Für die verfügbare Wassertiefe müssen Kartentiefe und Wasserstand auf dasselbe
+    Bezugsniveau bezogen werden. Vor einer Tiefenberechnung sind deshalb die Bezugsangaben
+    der verwendeten Seekarte und des örtlichen Pegels beziehungsweise der Gezeitentafel
+    zu prüfen. Einen venezianischen Pegelwert darf man nicht ohne diesen Abgleich
+    zu einer beliebigen Kartentiefe addieren.
+  beleg: '[@src-venice-height-reference]'
+- path: chapters/03-stroemung-und-wasserstand/sections/02-gezeiten-wind-und-einfahrten.md
+  aussage: Wer bei außergewöhnlich hohem Wasserstand in einen flachen Hafen oder durch
+    einen Lagunenkanal einläuft, darf die bei der Einfahrt vorhandene Tiefe nicht
+    für die spätere Ausfahrt voraussetzen. Fällt der Wasserstand, kann der Weg für
+    das eigene Schiff vorübergehend zu flach werden. Deshalb gehören die voraussichtlichen
+    Wasserstände für Ein- und Ausfahrt ebenso zur Planung wie der Tiefgang und eine
+    ausreichende Reserve unter dem Kiel.
+  beleg: '[@src-arpa-laguna-grado]'
+- path: chapters/04-navigation-und-information/sections/01-seekarten-und-seefahrtsnachrichten.md
+  aussage: Für die Törnplanung werden geeignete amtliche Seekarten und die zugehörigen
+    nautischen Veröffentlichungen benötigt. Das italienische Istituto Idrografico
+    della Marina führt Karten, Portolani, Leuchtfeuerverzeichnisse und Funkveröffentlichungen
+    in seinem Angebot. Die „Avvisi ai Naviganti“ dienen dazu, Karten und Veröffentlichungen
+    auf dem Laufenden zu halten. Ein Seehandbuch ergänzt die Seekarte um Informationen,
+    die sich dort nicht darstellen lassen; es ersetzt keine Berichtigung des verwendeten
+    Kartenbestands.
+  beleg: '[@src-iim-catalogue; @src-nga-pub131-2025, Vorwort, S. II; @src-nga-pub132-2020-stand2024,
+    Vorwort, S. II]'
+- path: chapters/04-navigation-und-information/sections/01-seekarten-und-seefahrtsnachrichten.md
+  aussage: 'Der kroatische hydrographische Dienst HHI veröffentlicht die „Notices
+    to Mariners“ monatlich zur Fortführung seiner Karten und nautischen Veröffentlichungen.
+    Er unterscheidet dabei ausdrücklich zwischen dem Internetangebot und der amtlichen
+    Papierausgabe: Die Informationen des Webdienstes gelten laut HHI nicht als amtliche
+    Information. Die amtlichen Papierausgaben sind über seine autorisierten Händler
+    erhältlich.'
+  beleg: '[@src-hhi-ntm]'
+- path: chapters/04-navigation-und-information/sections/01-seekarten-und-seefahrtsnachrichten.md
+  aussage: Eine berichtigte Karte enthält nicht automatisch jede gerade bekannt gewordene
+    Gefahr. Ausgefallene Feuer, vertriebene Tonnen, Wracks oder Arbeiten im Fahrwasser
+    können zunächst über nautische Warnnachrichten bekannt gemacht werden. Die kroatischen
+    Küstenfunkstellen Rijeka Radio, Split Radio und Dubrovnik Radio verbreiten solche
+    Sicherheitsinformationen über UKW; Split Radio sendet zusätzlich NAVTEX. Sendezeiten
+    und Kanäle stehen bei Plovput. Die Wetter-Sendezeiten sind auch in Abschnitt 1.1
+    genannt und vor Verwendung auf Aktualität zu prüfen.
+  beleg: '[@src-plovput-msi; @src-plovput-coast-radio]'
+- path: chapters/04-navigation-und-information/sections/01-seekarten-und-seefahrtsnachrichten.md
+  aussage: Die HHI-Webübersicht der Funkwarnungen ist eine zusätzliche Informationsquelle
+    für die Vorbereitung. Sie ersetzt nach dem ausdrücklichen Hinweis des Herausgebers
+    nicht das Verfolgen der Warnnachrichten über Küstenfunk. Eine gespeicherte Liste
+    ist nur ein Stand zu ihrem Abrufzeitpunkt.
+  beleg: '[@src-hhi-rnw]'
+- path: chapters/04-navigation-und-information/sections/01-seekarten-und-seefahrtsnachrichten.md
+  aussage: 'OpenSeaMap kann bei der Vorbereitung einen zusätzlichen Überblick geben.
+    Das Projekt selbst beschreibt seine Karte als Ergänzung und weist darauf hin,
+    dass sie amtliche Seekarten nicht ersetzen kann. Daraus folgt für die Ansteuerung:
+    Ein Karteneintrag aus einem Gemeinschaftsprojekt ist kein Nachweis einer freien,
+    ausreichend tiefen Zufahrt. Fehlt ein Hindernis in einer ergänzenden Karte, ist
+    damit seine Abwesenheit nicht belegt.'
+  beleg: '[@src-openseamap-disclaimer]'
+- path: chapters/04-navigation-und-information/sections/02-wetterdienste-und-vts.md
+  aussage: Vor dem Auslaufen sind der Bericht für das vorgesehene Seegebiet und die
+    zugehörigen Warnungen zu lesen. Ausgabezeit, Vorhersagezeitraum und Gebietsgrenzen
+    sind zu prüfen; bei Warnungen ist zusätzlich zu beachten, ob ein Endzeitpunkt
+    genannt wird oder sie bis zur Aufhebung gelten. Ein Bericht für die gesamte Adria
+    beschreibt nicht die Verhältnisse jeder einzelnen Einfahrt. Während des Törns
+    muss die Besatzung neuere Berichte aufnehmen und Änderungen mit der Route und
+    den Ausweichmöglichkeiten abgleichen.
+  beleg: '[@src-web-dhmz-marine; @src-plovput-msi]'
+- path: chapters/04-navigation-und-information/sections/02-wetterdienste-und-vts.md
+  aussage: Der kroatische Wetterdienst DHMZ veröffentlicht einen Seewetterbericht
+    für Kleinfahrzeuge mit Warnungen, Wetterlage und Vorhersage. Plovput verbreitet
+    über die Küstenfunkstellen Wetterberichte einschließlich Sturmwarnungen auf Kroatisch
+    und Englisch. Die erreichbaren Sender und Kanäle sind schon vor dem Auslaufen
+    anhand des vorgesehenen Seegebiets zu bestimmen.
+  beleg: '[@src-web-dhmz-marine; @src-plovput-msi]'
+- path: chapters/04-navigation-und-information/sections/02-wetterdienste-und-vts.md
+  aussage: Für die slowenische Küste stellt ARSO eine eigene Küstenseite bereit. Daneben
+    gibt es Modellvorhersagen für die Adria. Modellkarten und Warnberichte sind unterschiedliche
+    Produkte; bei einer Kartenanzeige müssen auch Vorhersagezeit und dargestellte
+    Größe bekannt sein.
+  beleg: '[@src-arso-coast; @src-arso-adria]'
+- path: chapters/04-navigation-und-information/sections/02-wetterdienste-und-vts.md
+  aussage: Für die italienischen Küsten veröffentlicht die Aeronautica Militare „Avvisi
+    di Burrasca“ auf Italienisch und Englisch. Diese Warnungen unterscheiden Seegebiete
+    und betroffene Küstenabschnitte. Sie gehören zum Abgleich einer Route entlang
+    der italienischen Küste ebenso wie die übrigen Seewetterinformationen des Dienstes.
+  beleg: '[@src-meteoam-gale]'
+- path: chapters/04-navigation-und-information/sections/02-wetterdienste-und-vts.md
+  aussage: Die kroatische Anwendung „Nautical Information Service“ bündelt nach Angaben
+    des Seeministeriums Wetterinformationen, Navigationsregeln, Kontakte sowie Angaben
+    zu Häfen und Ankerplätzen. Das Ministerium beschreibt auch die Verwendung zuvor
+    geladener Inhalte ohne Internetverbindung. Vor der Reise muss auf dem eigenen
+    Gerät geprüft werden, welche Inhalte tatsächlich gespeichert sind. Eine offline
+    sichtbare Vorhersage wird ohne neue Daten nicht aktueller.
+  beleg: '[@src-web-hr-nis]'
+- path: chapters/04-navigation-und-information/sections/02-wetterdienste-und-vts.md
+  aussage: Wetterdienste beschreiben die Wetterentwicklung; ein Vessel Traffic Service
+    unterstützt die Sicherheit und Organisation des Schiffsverkehrs in seinem Zuständigkeitsgebiet.
+    Koper VTS betreut die slowenischen inneren Gewässer und das slowenische Küstenmeer.
+    Das Benutzerhandbuch nennt eine verpflichtende Teilnahme für Schiffe ab 300 BRZ
+    (Bruttoraumzahl) sowie für Fischereifahrzeuge, Traditionsschiffe und Sportfahrzeuge
+    ab 45 m Länge. Es nimmt Kriegsschiffe, staatliche Fahrzeuge und Fahrzeuge unterhalb
+    dieser Grenzen von der verpflichtenden Teilnahme aus und empfiehlt ihnen die freiwillige
+    Teilnahme. Vor dem Anlaufen sind die für das eigene Fahrzeug geltenden Teilnahme-
+    und Meldeanforderungen im aktuellen Handbuch zu prüfen. Aus der Ausnahme von der
+    VTS-Teilnahme folgt keine Befreiung von anderen Hafen- oder Verkehrsregeln.
+  beleg: '[@src-web-si-koper-vts; @src-koper-vts-manual]'
+- path: chapters/04-navigation-und-information/sections/02-wetterdienste-und-vts.md
+  aussage: Ein Verkehrsdienst übernimmt die Schiffsführung nicht. Die Verantwortung
+    für die sichere Navigation bleibt nach dem ausdrücklichen Hinweis von Koper VTS
+    beim Schiffsführer. Diese Verantwortung macht VTS-Anweisungen nicht unverbindlich.
+    Nach den IMO-Leitlinien sollen teilnehmende Schiffe Anforderungen und Anweisungen
+    des Dienstes befolgen, sofern keine entgegenstehenden Gründe der Sicherheit oder
+    des Meeresumweltschutzes vorliegen. Informationen, Empfehlungen und Warnungen
+    sind bei der Schiffsführung zu berücksichtigen. Wer von einer Anweisung abweicht,
+    muss damit rechnen, sein Handeln gegenüber dem Dienst erläutern zu müssen.
+  beleg: '[@src-web-si-koper-vts; @src-imo-vts-1158, Anhang, Ziff. 6.1–6.3 und 7.1]'
+- path: chapters/04-navigation-und-information/sections/03-offline-und-online.md
+  aussage: Die kroatische nIS-Anwendung wird vom Seeministerium auch für die Verwendung
+    zuvor geladener Inhalte ohne Internetverbindung beschrieben. Welche Inhalte auf
+    dem eigenen Gerät vorhanden sind und welche Funktionen eine Verbindung benötigen,
+    muss vor dem Törn geprüft werden. Der Abruf einer Wettervorhersage vor der Abfahrt
+    ist kein Nachweis, dass sie unterwegs weiter aktualisiert wird.
+  beleg: '[@src-web-hr-nis]'
+- path: chapters/04-navigation-und-information/sections/03-offline-und-online.md
+  aussage: Küstenfunk und NAVTEX sind von einer Internetverbindung unabhängige Empfangswege.
+    In Kroatien verbreiten Rijeka Radio, Split Radio und Dubrovnik Radio maritime
+    Sicherheitsinformationen über UKW; Split Radio sendet außerdem NAVTEX. Welcher
+    Sender empfangen werden kann, hängt von Position, Empfangsbedingungen und der
+    vorhandenen Ausrüstung ab. Kanäle und Sendezeiten der für die Route geeigneten
+    Sender sind schon bei der Vorbereitung zu ermitteln.
+  beleg: '[@src-plovput-msi; @src-plovput-coast-radio]'
+- path: chapters/04-navigation-und-information/sections/03-offline-und-online.md
+  aussage: 'Bei einem gespeicherten Wetterbericht müssen Ausgabezeit und Vorhersagezeitraum
+    auch offline erkennbar bleiben. Für nautische Warnungen ist zu prüfen, ob sie
+    befristet sind oder bis zur Aufhebung gelten. Eine Meldung wird nicht allein dadurch
+    ungültig, dass sie nicht mehr gesendet wird: Plovput weist darauf hin, dass nach
+    Veröffentlichung in den Nachrichten für Seefahrer die Funkausstrahlung nach sechs
+    Wochen entfallen kann. Neuere Warnungen können eine frühere Vorhersage ergänzen
+    oder die Planung verändern. Die Internetübersicht des HHI ist nach dem Hinweis
+    des Herausgebers kein Ersatz für das Verfolgen der Funkwarnungen.'
+  beleg: '[@src-hhi-rnw; @src-plovput-msi]'
+- path: chapters/04-navigation-und-information/sections/03-offline-und-online.md
+  aussage: Mit Verbindung lassen sich die vorgesehenen Quellen erneut abrufen. Für
+    den Abgleich kommen beispielsweise der DHMZ-Seewetterbericht, die ARSO-Küstenseite
+    und die italienischen Sturmwarnungen infrage. Zuständiges Gebiet, Ausgabezeit
+    und Gültigkeit müssen zur geplanten Strecke passen. Eine lange Liste gespeicherter
+    Links nützt wenig, wenn der Inhalt unterwegs nicht geladen werden kann oder das
+    falsche Gebiet beschreibt.
+  beleg: '[@src-web-dhmz-marine; @src-arso-coast; @src-meteoam-gale]'
+- path: chapters/05-gefahren-und-schutzgebiete/sections/01-gefahren-und-aktuelle-warnungen.md
+  aussage: 'Flachstellen, Hindernisse und Einschränkungen sind anhand der für die
+    Route geeigneten Karten und nautischen Veröffentlichungen zu beurteilen. Hinzu
+    kommen Gefahren, die sich kurzfristig ändern: Ein Feuer kann ausfallen, eine Tonne
+    vertrieben werden oder eine Arbeitsstelle ein Fahrwasser einschränken. Plovput
+    nennt solche Veränderungen ausdrücklich als Gegenstand nautischer Warnnachrichten.
+    Sie sind zusätzlich zum Berichtigungsstand der Karte zu verfolgen. Die Bezugsquellen
+    sind in Abschnitt 3.1 beschrieben.'
+  beleg: '[@src-plovput-msi]'
+- path: chapters/05-gefahren-und-schutzgebiete/sections/01-gefahren-und-aktuelle-warnungen.md
+  aussage: Der Standort einer Gefahr ist nur ein Teil der Meldung. Ebenso wichtig
+    sind Art, Ausdehnung und gegebenenfalls Dauer der Einschränkung. Bei der Vorbereitung
+    sind betroffene Wegstrecken und Ausweichmöglichkeiten zu markieren. Enthält eine
+    Warnung eine Sperrfläche, genügt es nicht, nur ihren Mittelpunkt als Wegpunkt
+    zu speichern.
+  beleg: '[@src-hhi-rnw]'
+- path: chapters/05-gefahren-und-schutzgebiete/sections/01-gefahren-und-aktuelle-warnungen.md
+  aussage: Die kroatischen Sicherheitsmeldungen werden über Küstenfunk verbreitet.
+    Die HHI-Webübersicht kann den Abruf vor dem Auslaufen unterstützen; der Herausgeber
+    weist jedoch darauf hin, dass sie den Empfang der Funkwarnungen nicht ersetzt.
+    Meldungen sind auf ihren räumlichen Bezug und ihren Gültigkeitsstand zu prüfen.
+    Eine alte Warnung darf weder ungeprüft als aufgehoben noch ohne weiteres als weiterhin
+    gültig behandelt werden.
+  beleg: '[@src-hhi-rnw; @src-plovput-msi]'
+- path: chapters/05-gefahren-und-schutzgebiete/sections/01-gefahren-und-aktuelle-warnungen.md
+  aussage: Das kroatische Regierungsportal verweist auf Ankerverbote in entsprechend
+    bezeichneten Karten und Veröffentlichungen des HHI. Für den gewählten Ankerplatz
+    sind deshalb nicht nur Wassertiefe und Schutz, sondern auch ausgewiesene Verbote
+    und die Zuständigkeit vor Ort zu prüfen. Die kroatische Sicherheitsverordnung
+    untersagt außerdem Ankern in behördlich gesperrten Bereichen. Kabel und Leitungen
+    sind auch im gesamten Schwojbereich freizuhalten. Der Schiffsführer bleibt für
+    die Sicherheit des Fahrzeugs verantwortlich und muss die Anweisungen der zuständigen
+    Hafenbehörde beachten.
+  beleg: '[@src-web-hr-nautics; @src-hr-navigation-rules-2025, Art. 53 Abs. 1–6 und
+    9]'
+- path: chapters/05-gefahren-und-schutzgebiete/sections/01-gefahren-und-aktuelle-warnungen.md
+  aussage: Arbeitsstellen, Tauchereinsätze und Veranstaltungen können vorübergehende
+    Einschränkungen verursachen. Die HHI-Warnungen nennen dafür die betroffenen Bereiche
+    und gegebenenfalls Zeiträume oder Sperrradien. Für den Törn zählt die dann gültige
+    Meldung; aus einer früheren Warnung lässt sich keine dauerhaft freie oder gesperrte
+    Fläche ableiten.
+  beleg: '[@src-hhi-rnw]'
+- path: chapters/05-gefahren-und-schutzgebiete/sections/02-schutzgebiete-verkehrstrennungsgebiete.md
+  aussage: Die Verwaltung des Naturparks Telašćica nennt in ihren Verhaltensregeln
+    unter anderem Geschwindigkeitsbeschränkungen, die Erlaubnispflicht für Gerätetauchen
+    an bestimmten Stellen sowie Verbote für das Sammeln von Meeresorganismen und für
+    Unterwasserjagd mit Harpune. Das Beispiel zeigt, weshalb eine Eintrittskarte nicht
+    als Erlaubnis für jede Tätigkeit verstanden werden darf. Die jeweils geltenden
+    Bedingungen sind vor dem Besuch bei der Parkverwaltung abzugleichen. Die Regeln
+    dieses einen Parks gelten nicht automatisch für andere Gebiete.
+  beleg: '[@src-telascica-rules]'
+- path: chapters/05-gefahren-und-schutzgebiete/sections/02-schutzgebiete-verkehrstrennungsgebiete.md
+  aussage: Auch innerhalb eines zulässigen Ankergebiets sind Sicherheit und örtliche
+    Anordnungen zu beachten. Das kroatische Regierungsportal verweist auf kartierte
+    Ankerverbote und die Anweisungen der zuständigen Hafenbehörde. Ob eine Stelle
+    landschaftlich geschützt erscheint oder bereits von anderen Yachten genutzt wird,
+    ersetzt diesen Abgleich nicht.
+  beleg: '[@src-web-hr-nautics]'
+- path: chapters/05-gefahren-und-schutzgebiete/sections/02-schutzgebiete-verkehrstrennungsgebiete.md
+  aussage: 'Die kroatische Verordnung zur Sicherheit der Seeschifffahrt beschreibt
+    in Artikel 13 die Regeln für Verkehrstrennungsgebiete. Die Änderung NN 40/2026
+    lässt diesen Artikel unverändert. Wer einen Einbahnweg benutzt, folgt der allgemeinen
+    Verkehrsrichtung und hält sich soweit möglich von Trennlinie und Trennzone frei.
+    Das Ein- und Auslaufen erfolgt normalerweise an den Enden des Einbahnwegs; beim
+    seitlichen Ein- oder Auslaufen ist ein möglichst kleiner Winkel zur Verkehrsrichtung
+    vorgesehen. Davon zu unterscheiden ist das Queren: Es soll möglichst vermieden
+    und, wenn erforderlich, mit der Kielrichtung möglichst rechtwinklig zur allgemeinen
+    Verkehrsrichtung durchgeführt werden.'
+  beleg: '[@src-hr-navigation-rules-2025, Art. 13 Abs. 1–2; @src-hr-navigation-amendment-2026;
+    @src-elwis-kvr10, Buchst. b–c]'
+- path: chapters/05-gefahren-und-schutzgebiete/sections/02-schutzgebiete-verkehrstrennungsgebiete.md
+  aussage: Derselbe Artikel bestimmt, dass Fahrzeuge unter 20 Metern Länge und Segelfahrzeuge
+    die sichere Durchfahrt eines Maschinenfahrzeugs auf dem Einbahnweg nicht behindern
+    dürfen. Aus dem Segeln allein lässt sich hier daher kein Anspruch ableiten, vor
+    dem Verkehr auf dem Einbahnweg passieren zu können. Die Vorschrift hebt die übrigen
+    Ausweichregeln nicht auf.
+  beleg: '[@src-hr-navigation-rules-2025, Art. 13 Abs. 10 und 13]'
+- path: chapters/05-gefahren-und-schutzgebiete/sections/02-schutzgebiete-verkehrstrennungsgebiete.md
+  aussage: Für die Planung müssen Lage und Verlauf des konkreten Verkehrstrennungsgebiets
+    aus den aktuellen Unterlagen bekannt sein. Das gilt auch für angrenzende Bereiche
+    und die Enden der Verkehrswege. Dort verlangt Artikel 13 besondere Vorsicht. Ankern
+    innerhalb des Verkehrstrennungsgebiets und nahe seinen Enden ist soweit praktisch
+    möglich zu vermeiden. Eine scheinbar freie Fläche ist daher nicht ohne Weiteres
+    ein geeigneter Warte- oder Ankerplatz.
+  beleg: '[@src-hr-navigation-rules-2025, Art. 13 Abs. 6–8]'
+- path: chapters/05-gefahren-und-schutzgebiete/sections/02-schutzgebiete-verkehrstrennungsgebiete.md
+  aussage: In einem VTS-Gebiet kommen gegebenenfalls Teilnahme- und Meldeverfahren
+    hinzu. Koper VTS unterscheidet dafür definierte Schiffsgruppen und Größen. Abschnitt
+    3.2 erläutert die Anforderungen und die Unterscheidung zwischen Information, Empfehlung
+    und Anweisung. Die Teilnahme am Verkehrsdienst ersetzt weder die geltenden Ausweichregeln
+    noch die Verantwortung des Schiffsführers. Vor dem Einlaufen sind die für das
+    eigene Fahrzeug einschlägigen Verfahren zu prüfen.
+  beleg: '[@src-web-si-koper-vts; @src-koper-vts-manual]'
+- path: chapters/06-laender-und-formalitaeten/sections/01-laenderbezogener-abgleich.md
+  aussage: Italien, Slowenien und Kroatien gehören zum Schengen-Raum. Bosnien und
+    Herzegowina, Montenegro und Albanien gehören nicht dazu. Für die Einreise der
+    Personen an Bord sind deshalb zuerst die tatsächlich angelaufenen Länder und anschließend
+    Staatsangehörigkeit, Aufenthaltsrecht und Reisedokumente jedes Crewmitglieds zu
+    prüfen. Die Flagge der Yacht beantwortet diese Fragen nicht.
+  beleg: '[@src-eu-travel-non-eu-2025; @src-si-entry]'
+- path: chapters/06-laender-und-formalitaeten/sections/01-laenderbezogener-abgleich.md
+  aussage: 'Für private Sportbootfahrten zwischen Häfen der Schengen-Staaten enthält
+    der Schengener Grenzkodex eine besondere Erleichterung: Personen an Bord werden
+    im dort geregelten Regelfall nicht an der Grenze kontrolliert; auch ein Hafen,
+    der keine Grenzübergangsstelle ist, kann angelaufen werden. Kontrollen bleiben
+    nach einer Risikobewertung möglich. Diese Regel ist keine allgemeine Befreiung
+    von Hafen-, Zoll- oder sonstigen Meldepflichten. Vor der Abfahrt sind außerdem
+    vorübergehend wiedereingeführte Grenzkontrollen zu prüfen.'
+  beleg: '[@src-schengen-code-2024, Anhang VI Ziff. 3.2.4; @src-eu-travel-citizens-2025]'
+- path: chapters/06-laender-und-formalitaeten/sections/01-laenderbezogener-abgleich.md
+  aussage: Eine Fahrt zwischen Kroatien und Italien ohne Anlauf eines Drittlands ist
+    deshalb anders vorzubereiten als die Einreise von Montenegro nach Kroatien. Im
+    zweiten Fall wird eine Schengen-Außengrenze überschritten. Der vorgesehene Grenzhafen
+    und das Einreiseverfahren sind vorab mit den zuständigen Stellen zu klären. Der
+    Grenzkodex sieht Ausnahmen für das Anlaufen eines anderen Hafens vor, verlangt
+    dafür aber die Einschaltung der Hafen- und Grenzbehörden; ein beliebiger Marinaplatz
+    darf nicht als reguläre Grenzabfertigung vorausgesetzt werden.
+  beleg: '[@src-schengen-code-2024, Anhang VI Ziff. 3.2.5–3.2.6]'
+- path: chapters/06-laender-und-formalitaeten/sections/01-laenderbezogener-abgleich.md
+  aussage: Die Unterscheidung folgt dem Schengener Grenzkodex und den amtlichen Einreiseinformationen.
+    Sie gilt für die Personen unabhängig davon, ob die Yacht in einem EU-Staat oder
+    einem Drittstaat registriert ist. Die Darstellung betrifft private Sportbootreisen;
+    besondere Regeln für berufliche Besatzungen werden nicht daraus abgeleitet.
+  beleg: '[@src-schengen-code-2024, Art. 2 Nr. 5–6 und Art. 3; @src-eu-travel-citizens-2025;
+    @src-si-entry]'
+- path: chapters/06-laender-und-formalitaeten/sections/01-laenderbezogener-abgleich.md
+  aussage: Für die gewöhnlichen Kurzaufenthalte sonstiger Drittstaatsangehöriger gilt
+    grundsätzlich die Grenze von 90 Tagen innerhalb eines Zeitraums von 180 Tagen
+    im gesamten Schengen-Raum. Ein Wechsel von Italien nach Slowenien oder Kroatien
+    beginnt diese Zählung nicht neu. Auch ein kurzer Ausflug nach Montenegro setzt
+    sie nicht zurück. Ein Visum kann den tatsächlich erlaubten Aufenthalt weiter begrenzen.
+    Für längere Aufenthalte, Aufenthaltstitel und Freizügigkeitsrechte gelten die
+    jeweils einschlägigen Regeln; die 90/180-Regel darf deshalb nicht unterschiedslos
+    auf die gesamte Crew angewendet werden.
+  beleg: '[@src-schengen-code-2024, Art. 6; @src-eu-travel-non-eu-2025; @src-si-entry]'
+- path: chapters/06-laender-und-formalitaeten/sections/01-laenderbezogener-abgleich.md
+  aussage: Visa und Aufenthaltstitel sind auch im Hinblick auf die Rückkehr zu prüfen.
+    Die Berechtigung für einen Aufenthalt im Schengen-Raum belegt nicht automatisch
+    die Einreiseberechtigung für Montenegro, Albanien oder Bosnien und Herzegowina.
+    Deren Regeln sind für die betreffende Staatsangehörigkeit gesondert abzugleichen.
+  beleg: '[@src-eu-travel-non-eu-2025]'
+- path: chapters/06-laender-und-formalitaeten/sections/01-laenderbezogener-abgleich.md
+  aussage: Die Schiffsunterlagen werden getrennt von den Personendokumenten vorbereitet.
+    Dazu gehören die Registrierung und das Recht zur Flaggenführung, Eigentums- oder
+    Nutzungsnachweis, Versicherungsunterlagen sowie die für Schiffsführung und Funkbetrieb
+    einschlägigen Nachweise. Ob die Zulassung und die Nachweise für den geplanten
+    Einsatz ausreichen, ist für das konkrete Schiff und seine private oder gewerbliche
+    Nutzung zu prüfen. Eine EU-Registrierung macht ein drittstaatsangehöriges Crewmitglied
+    nicht zum EU-Bürger; ein EU-Pass ersetzt umgekehrt keine erforderliche Schiffszulassung.
+  beleg: '[@src-hr-nautics-guidance; @src-web-hr-nautics]'
+- path: chapters/06-laender-und-formalitaeten/sections/01-laenderbezogener-abgleich.md
+  aussage: Auch der Zollstatus des Schiffs ist eine eigene Frage. Der Unionszollkodex
+    unterscheidet Unionswaren und Nicht-Unionswaren; diese Einteilung ist keine Einteilung
+    nach der Staatsangehörigkeit der Crew. Registrierung und Flagge allein sind daher
+    kein ausreichender Nachweis, welches Zollverfahren für die Yacht gilt. Vor einer
+    Ein- oder Wiedereinreise sind der Zollstatus und die gegebenenfalls erforderlichen
+    Nachweise oder Verfahren mit der zuständigen Zollbehörde zu klären. Eine vorübergehende
+    Verwendung ist ein eigenes Zollverfahren und folgt nicht automatisch aus dem persönlichen
+    Schengen-Aufenthaltsrecht.
+  beleg: '[@src-ucc-2013, Art. 5 Nr. 22–24 und Art. 250]'
+- path: chapters/06-laender-und-formalitaeten/sections/01-laenderbezogener-abgleich.md
+  aussage: Bei der vorübergehenden Verwendung einer außerhalb des EU-Zollgebiets registrierten
+    Yacht ist außerdem die Ansässigkeit zu prüfen. Die zugrunde liegende EU-Regelung
+    unterscheidet den Ort der Registrierung, die Ansässigkeit des Registrierungshalters
+    und die des Nutzers; für Personen mit gewöhnlichem Wohnsitz im EU-Zollgebiet bestehen
+    besondere Voraussetzungen und Ausnahmen. Ein EU-Bürger mit Wohnsitz außerhalb
+    des Zollgebiets und ein Drittstaatsangehöriger mit Wohnsitz innerhalb können deshalb
+    zollrechtlich unterschiedlich zu beurteilen sein. Aus dem Pass oder der Flagge
+    allein lässt sich keine Berechtigung zur abgabenfreien Nutzung ableiten. Vor der
+    Übernahme oder Nutzung einer solchen Yacht sind der konkrete Fall und der aktuelle
+    Rechtsstand mit der Zollbehörde zu klären.
+  beleg: '[@src-eu-temp-admission-2015, Art. 212 und 214–216]'
+- path: chapters/06-laender-und-formalitaeten/sections/01-laenderbezogener-abgleich.md
+  aussage: Für Italien, Slowenien und Kroatien bilden die oben beschriebenen Schengen-Regeln
+    die gemeinsame Grundlage der Personeneinreise. Die zuständigen Hafen- und Seebehörden
+    bleiben für örtliche Verfahren gesondert einzubeziehen, in Italien etwa die Capitaneria
+    di porto. Das Koper-VTS-Handbuch behandelt Verkehrs- und Meldeverfahren im VTS-Gebiet;
+    es ersetzt keine persönlichen Einreisevoraussetzungen. Sloweniens Seeverwaltung
+    beschreibt daneben das Maritime National Single Window als Portal für Schiffsankunfts-
+    und Abfahrtsdaten. Aus dieser allgemeinen Dienstbeschreibung folgt noch keine
+    Meldepflicht jeder privaten Yacht; Anwendungsbereich und eigener Meldeweg sind
+    gesondert zu klären. Ergänzende Seglerdienste wie Noonsite können Anlaufstellen
+    nennen, ihre Leserberichte belegen aber kein allgemein gültiges Verfahren.
+  beleg: '[@src-si-entry; @src-si-maritime; @src-koper-vts-manual; @src-noonsite-italy;
+    @src-si-mnsw]'
+- path: chapters/06-laender-und-formalitaeten/sections/01-laenderbezogener-abgleich.md
+  aussage: Die auf der Ministeriumsseite verlinkte Liste anerkannter Befähigungsnachweise
+    unterscheidet Aussteller, Nachweis und erlaubten Einsatz. Ihr ausdrücklicher Anwendungsbereich
+    ist das Führen kroatisch beflaggter Boote und Yachten. Sie ist daher für eine
+    kroatische Charteryacht anders einzuordnen als für ein fremd beflaggtes eigenes
+    Schiff. Nicht die Staatsangehörigkeit der Crew allein, sondern der konkrete Nachweis,
+    die Flagge und der erlaubte Nutzungsumfang sind abzugleichen. Die hier geprüfte
+    Liste trägt im Dateinamen den Stand 21. Mai 2026.
+  beleg: '[@src-hr-recognised-certificates-2026]'
+- path: chapters/06-laender-und-formalitaeten/sections/01-laenderbezogener-abgleich.md
+  aussage: 'Für fremd beflaggte Boote und Yachten nennt das kroatische Seeministerium
+    eine eigene Vorgabe: Wer das Fahrzeug führt, muss einen dafür berechtigenden Befähigungsnachweis
+    besitzen. Verlangt das Recht des Flaggenstaats keinen solchen Nachweis, verweist
+    das Ministerium auf einen nach kroatischen Vorschriften ausgestellten Nachweis.
+    Diese Frage ist von der persönlichen Einreiseberechtigung des Skippers und der
+    übrigen Crew zu trennen.'
+  beleg: '[@src-hr-nautics-guidance]'
+- path: chapters/06-laender-und-formalitaeten/sections/01-laenderbezogener-abgleich.md
+  aussage: Für eNautika veröffentlicht das Ministerium eine Anleitung zum jährlichen
+    Verlängern der Vignette. Sie beschreibt auch einen Anmeldeweg für EU-Bürger ohne
+    Wohnsitz in Kroatien. Die Zugangsmöglichkeit zu diesem Dienst ist keine Einreiseerlaubnis
+    und belegt nicht, dass bei einem erstmaligen oder anders gelagerten Anlauf sämtliche
+    Meldungen online erledigt werden können. Anwendbares Verfahren und gegebenenfalls
+    weitere Meldungen sind vor dem Törn zu prüfen.
+  beleg: '[@src-hr-enautika-renewal-2024]'
+- path: chapters/06-laender-und-formalitaeten/sections/01-laenderbezogener-abgleich.md
+  aussage: Für Montenegro führt die Maritime Safety Administration eigene Bereiche
+    für Yachtregistrierung und Schiffsmeldungen. Die Unterlagen zur Eintragung in
+    das montenegrinische Yachtregister betreffen die Registrierung dort; sie dürfen
+    nicht ohne Prüfung als Einreisepapiere für jede besuchende ausländische Yacht
+    behandelt werden. Das für den Besuch geltende Verfahren ist mit den zuständigen
+    Stellen abzugleichen.
+  beleg: '[@src-me-yachts; @src-me-reporting]'
+- path: chapters/06-laender-und-formalitaeten/sections/01-laenderbezogener-abgleich.md
+  aussage: Für Bosnien und Herzegowina bietet das Auswärtige Amt allgemeine Einreisehinweise
+    für deutsche Staatsangehörige. Es verweist für verbindliche und weitergehende
+    Auskünfte an die Vertretungen des Ziellands. Diese Hinweise ersetzen keinen Nachweis
+    über das Einklarieren einer Yacht. Für einen geplanten Anlauf in Bosnien und Herzegowina
+    oder Albanien müssen daher die zuständigen Hafen- und Grenzstellen sowie das tatsächlich
+    anwendbare Verfahren vor der Reise feststehen. Eine im Nachbarland erledigte Anmeldung
+    darf dafür nicht als ausreichender Nachweis angenommen werden.
+  beleg: '[@src-aa-bih]'
+- path: matter/vorwort.md
+  aussage: Grundlage der Bearbeitung sind die beiden bisherigen Portolan-Überblicksbände
+    zur Ost- und Westadria. Zum Quellenabgleich dienen unter anderem Seehandbücher
+    der US-amerikanischen National Geospatial-Intelligence Agency (NGA) sowie weitere
+    Quellen. Die verwendeten Ausgaben und ihre Berichtigungsstände sind im Quellenverzeichnis
+    aufgeführt. Die vorhandenen Ausgaben allein bestätigen noch nicht die Aktualität
+    jeder übernommenen Angabe.
+  beleg: '[@src-nga-pub131-2025; @src-nga-pub132-2020-stand2024]'
+originalabgleich:
+  alt: src-nga-pub140-2025
+  neu: src-nga-pub140-2017-stand2018
+  fundstellen:
+    '1.2': S. 426–427, Scirocco
+    '1.3': S. 426, Maestro; unbelegter Hochdruckkeil entfernt
+    '1.4': S. 428, Gewitterhäufigkeit
+    '2.1': S. 429, Adriaströmung
+  historie: Originalkennungen oben bleiben unverändert; die aktuellen Wetter-/Strömungsaussagen
+    sind gegen das lesbare Original nachgeprüft.
