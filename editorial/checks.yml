@@ -1567,3 +1567,95 @@ checks:
     sec-06-05-militaerische-uebungsgebiete-und-kabel: sha256:4134d36e11f54389
   report: analysis/language/run-014.md
   run: run-014
+- id: pr-093
+  kind: analysis:fact_check
+  scope:
+  - sec-05-05-charter
+  date: '2026-12-07'
+  result: incomplete
+  commit: 2ae1905ec2cc32b839a1249b0b5aa81eda18da87
+  digests:
+    sec-05-05-charter: sha256:8a893b88ec8bb7d9
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Gezielter Nachabgleich; verbleibende Buch-Befundgruppen nicht als vollständig geprüft ausgegeben.
+  notes: 3
+- id: pr-094
+  kind: proofreading
+  scope:
+  - sec-05-05-charter
+  date: '2026-12-07'
+  result: passed
+  commit: 2ae1905ec2cc32b839a1249b0b5aa81eda18da87
+  digests:
+    sec-05-05-charter: sha256:8a893b88ec8bb7d9
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.
+- id: pr-095
+  kind: analysis:fact_check
+  scope:
+  - sec-05-03-steuern-und-abgaben
+  date: '2026-12-07'
+  result: incomplete
+  commit: 2ae1905ec2cc32b839a1249b0b5aa81eda18da87
+  digests:
+    sec-05-03-steuern-und-abgaben: sha256:593df715d2bc778e
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Gezielter Nachabgleich; verbleibende Buch-Befundgruppen nicht als vollständig geprüft ausgegeben.
+  notes: 3
+- id: pr-096
+  kind: proofreading
+  scope:
+  - sec-05-03-steuern-und-abgaben
+  date: '2026-12-07'
+  result: passed
+  commit: 2ae1905ec2cc32b839a1249b0b5aa81eda18da87
+  digests:
+    sec-05-03-steuern-und-abgaben: sha256:593df715d2bc778e
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.
+- id: pr-097
+  kind: analysis:fact_check
+  scope:
+  - sec-05-01-einreise-und-papiere
+  date: '2026-12-07'
+  result: incomplete
+  commit: 2ae1905ec2cc32b839a1249b0b5aa81eda18da87
+  digests:
+    sec-05-01-einreise-und-papiere: sha256:cf539a4d80d3a605
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Gezielter Nachabgleich; verbleibende Buch-Befundgruppen nicht als vollständig geprüft ausgegeben.
+  notes: 3
+- id: pr-098
+  kind: proofreading
+  scope:
+  - sec-05-01-einreise-und-papiere
+  date: '2026-12-07'
+  result: passed
+  commit: 2ae1905ec2cc32b839a1249b0b5aa81eda18da87
+  digests:
+    sec-05-01-einreise-und-papiere: sha256:cf539a4d80d3a605
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.
+- id: pr-099
+  kind: analysis:fact_check
+  scope:
+  - sec-04-05-funk-und-seenotrettung
+  date: '2026-12-07'
+  result: incomplete
+  commit: 2ae1905ec2cc32b839a1249b0b5aa81eda18da87
+  digests:
+    sec-04-05-funk-und-seenotrettung: sha256:59b6537101c22874
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Gezielter Nachabgleich; verbleibende Buch-Befundgruppen nicht als vollständig geprüft ausgegeben.
+  notes: 3
+- id: pr-100
+  kind: proofreading
+  scope:
+  - sec-04-05-funk-und-seenotrettung
+  date: '2026-12-07'
+  result: passed
+  commit: 2ae1905ec2cc32b839a1249b0b5aa81eda18da87
+  digests:
+    sec-04-05-funk-und-seenotrettung: sha256:59b6537101c22874
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.

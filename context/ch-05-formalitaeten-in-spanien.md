@@ -1,11 +1,8 @@
 ---
-source_commit: ee4ee9cbbc754e7b4f1abad830dccd15a0099b5b
-source_digest: 86480ec47e9dab50746719b318dee9b07386b0706eb3b051d29f7e255134403f
+source_commit: 2ae1905ec2cc32b839a1249b0b5aa81eda18da87
+source_digest: 90ee2a52dd0557077c4550bb8139138fbe6bc26a0aa8560b0a2edc5b25f73625
 ---
 
-Trennt Staatsangehörigkeit/Ankunftsroutevon Flagge,Ansässigkeit,Nutzungund Zollstatus. RD 875 zusätzliche Bestimmungen 4/5 für Befähigungsnachweiseabhängigvon Flagge,Nationalität,Wohnsitz;keinpauschales ICC. RD 607 Pflichtschutzfür Motorbooteundmotorlos>6 m,auch Auslandsbooteim Zusammenhangspanischer Hafenanläufe;Mindestbeträge Art 8 mit Festkurs 166.386 Ptas/Euroumgerechnet,Nachweis Art 12 an Bord. IEDMTLey 38>8 m/Tatbestände/Befreiungen;gewöhnliche Yachten Tarifgruppe 5 mit 12%,balearische 16%nur Gruppe 4;183 Tageistnurein Ansässigkeitskriterium. RD 339 Art 2/23 Abwasser Anwendungsbereichmit 3/12 smund Abgaberategetrennt. Charteroriginal 21/2017 mit/ohne Crew,Erklärungje Boot. Drei offene Nachweise:5.1 heutige Außengrenz-Ankunft/Seehafenverfahren,5.3 aktuelle Zollanwendung,5.5 Charteränderungs-/Verfahrensstand.5.2 und 5.4 abnahmevorbereitet;Kapitelbleibtin Prüfung.
+Crew-Einreise/Schengen-Route, Flagge, Befähigung, Zoll und steuerliche Ansässigkeit gesondert. Versicherung, IEDMT-Tatbestände/Tarifgruppen und Anker-/Bojenregeln unverändert. Amtliches Verzeichnis Oktober 2026 nennt Eivissa, Maó und Palma als Seegrenzstellen, konkrete Yachtabfertigung weiter offen. AEAT-Anmeldeformen und reguläre 18-Monats-Frist unter Voraussetzungen ergänzt, Sonderfälle/Konsolidierung offen. Charterkapitel vollständig auf Dekret44/2025 umgestellt: einjährige Erklärung je Fahrzeug, elektronischer Weg, andere Erlaubnisse gesondert; alte Zweijahresgrundlage ersetzt.
 
-Stil: sachliches Präsens, nautische Fachsprache, keine Ich-Perspektive. Genaue offene und erledigte Befunde in den Prüfberichten vom 7. Dezember 2026.
-
-
-Fortschreibung 7. Dezember 2026: eigenständige Herausgebersprache; keine sichtbaren Einzelzitate. 61 ursprüngliche Zitiergruppen intern in research/belegzuordnung-regelwerk-2026-12-07.yml, ein Endverzeichnis mit 29 Quellen. Sachstände und vier offene Beleggruppen erhalten. AEAT-Übersicht nun erreichbar, aber kein neuer Yacht-Zollnachweis; SAR503, aktuelle Charterpfade500/404, Grenzübergangspfad gesperrt. Aktueller redaktioneller Bericht: editorial/regelwerk-abschlusspruefung-2026-12-07.md. Keine formalen Abschlüsse, Übernahme oder Veröffentlichung.
+Aktueller Restpunktbericht: editorial/restpunkte-umgebung-2026-12-07.md. Quellenverzeichnis: 34 Einträge. Keine neue Freigabe.

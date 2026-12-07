@@ -493,3 +493,68 @@ references:
       - 12
       - 7
   note: Genehmigungspflicht ausdrücklich für Gerätetauchen mit autonomem Atemgerät; keine pauschale Gleichsetzung mit Schnorcheln.
+- id: src-caib-charter-44-2025
+  title: Decreto 44/2025, de 1 de agosto – alquiler de embarcaciones y buques de recreo
+  URL: https://caib.es/eboibfront/pdf/es/2025/102/1197496
+  note: BOIB 102, 02.08.2025; Art. 4–6 und Aufhebungsvorschrift. Elektronisch am Volltext gelesen, keine
+    Einreichung ausgeführt.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-caib-charter-procedure-2026
+  title: Declaración responsable para el alquiler de embarcaciones – SIA 216232
+  URL: https://www.caib.es/seucaib/es/tramites/tramite/2917764
+  note: Aktuelles CAIB-Verfahrensportal; Jahresgültigkeit/Telematik und zuständige Generaldirektion. Redaktioneller
+    Jahreszahlfehler 44/2015 im Anforderungstext nicht als Normdatum übernommen.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-aeat-temp-transport-2026
+  title: Importaciones temporales de bienes de viajeros – Medios de transporte
+  URL: https://sede.agenciatributaria.gob.es/Sede/viajeros-trabajadores-desplazados-fronterizos/viajeros/importaciones-temporales-bienes-viajeros/medios-transporte.html
+  note: Aktuelle Fachseite, kein ausgewiesenes Fassungsdatum. Anmeldeformen und mögliche Sicherheiten;
+    Frist gegen EU-Kommissionsleitfaden und AEAT NI GA 17/2022 geprüft.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-mir-border-oct2026
+  title: Legislación básica del Ministerio del Interior – Aktualisierung Oktober 2026
+  URL: https://www.interior.gob.es/opencms/pdf/archivos-y-documentacion/documentacion-y-publicaciones/publicaciones-descargables/normativa/2026_Legislacion_basica_MIR_act-6_202610.pdf
+  note: 'Tabelle Puestos Fronterizos: Häfen Eivissa, Maó, Palma. Web-Volltext gelesen; lokaler Download
+    HTTP403. Kein lokaler Yacht-Betriebsablauf daraus abgeleitet.'
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-sasemar-safety-guide
+  title: Guía de Seguridad Náutica – amtlich bereitgestellter Leitfaden
+  URL: https://www.salvamentomaritimo.es/statics/multimedia/documents/2025/10/08/Guia_Seguridad_N_utica_%28alta_RES%29_compressed.pdf
+  note: Verzeichnis Centros de coordinación, CCS Palma, PDF-S. 4. Ablage 2025, fachliches Gesamtfassungsdatum
+    nicht sicher belegt. Web-Volltext gelesen; lokaler Download TLS-Zertifikatsfehler.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web

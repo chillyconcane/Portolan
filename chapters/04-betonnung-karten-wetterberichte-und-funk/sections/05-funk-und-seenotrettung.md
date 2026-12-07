@@ -21,11 +21,13 @@ Salvamento Marítimo, UKW-Kanal 16, DSC 70 und datierte amtliche Notrufangaben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+Nachprüfung 07.12.2026: `research/restpunkte-umgebung-2026-12-07.md`; aktueller Befundstand `editorial/restpunkte-umgebung-2026-12-07.yml`.
+
 Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 4.5, und den Prüfbericht `editorial/kapitel-04-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Salvamento Marítimo ist die spanische staatliche Seenotrettung. Für die Pityusen sind die Notrufnummern 900 202 202 und 112 sowie UKW- und DSC-Verbindungen mit Stand August 2022 dokumentiert; ein vollständiges aktuelles Verzeichnis aller Rettungszentren und Arbeitskanäle liegt diesen Angaben nicht zugrunde.
+Salvamento Marítimo ist die spanische staatliche Seenotrettung. Der am 7. Dezember 2026 gelesene amtlich bereitgestellte Sicherheitsleitfaden nennt 900 202 202 und 112 sowie UKW-Kanal 16 für Notrufe. Er führt das Rettungszentrum CCS Palma mit den Kanälen 16 und 10 sowie MMSI 002241005 auf. Kanal 10 ist ein dort genannter Arbeitskanal, kein Ersatz für den ersten Notruf. Das Verzeichnis bestätigt keinen vollständigen heutigen Wetterfunk-Sendeplan; sein Ablagepfad von 2025 ist kein Nachweis eines einheitlichen fachlichen Aktualisierungsdatums.
 
 Für den Not- und Anrufsprechfunk dient UKW-Kanal 16. DSC-Kanal 70 ist der digitale Alarmkanal und kein Sprechfunkkanal. Ein nachfolgender Arbeitskanal wird nach Anweisung benutzt. Weitere in einem örtlichen Plan genannte Kanäle sind daher nicht als beliebige Alternativen für den ersten Notruf zu lesen.
 
