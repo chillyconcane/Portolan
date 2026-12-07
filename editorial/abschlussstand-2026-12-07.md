@@ -24,3 +24,8 @@ Die Arbeitslesefassung wurde lokal als DOCX und A 5-PDF (36 Seiten) mit Quellenv
 ## Eigenständige Herausgeberstimme
 
 Alle32Abschnitte sind nun als eigenständige Revierbeschreibung formuliert. SichtbareEinzelzitate entfallen; die ursprünglichen Belege bleiben in research/belegzuordnung-eigenstaendige-fassung-2026-12-07.yml erhalten. Genau ein Verzeichnis am Buchende enthält die zwölf verwendeten Recherchequellen. Die bisherigen zehn fachlichen Belegpunkte bleiben offen. Nachprüfung und Dokumentkontrolle im Bericht herausgeberstil-2026-12-07.md.
+
+
+## Vollständige Regelwerksprüfung und erledigte Hinweise
+
+Alle 32 Abschnitte vollständig gegen das gemeinsame Revierregelwerk geprüft. Die drei geringen Hinweise zu 5.3, 4.3 und der Kurzbeschreibung von 1.2 sind behoben; Nachprüfung in editorial/regelwerk-hinweise-erledigt-2026-12-07.md. Keine offenen redaktionellen Hinweise dieser Runde. Zehn fachliche Belegpunkte bleiben offen; keine neue Autorenfreigabe, Übernahme oder Veröffentlichung.

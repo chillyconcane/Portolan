@@ -1,0 +1,20 @@
+bericht: editorial/regelwerk-hinweise-erledigt-2026-12-07.md
+befunde:
+- id: b-001
+  abschnitt: sec-05-03-israel
+  art: sprache
+  schweregrad: gering
+  befund: Doppelte Vorbereitungshinweise gebündelt.
+  status: erledigt
+- id: b-002
+  abschnitt: sec-04-03-seekarten
+  art: sprache
+  schweregrad: gering
+  befund: Wortwiederholung entfernt.
+  status: erledigt
+- id: b-003
+  abschnitt: sec-01-02-grundlage-und-stand
+  art: aufbau
+  schweregrad: gering
+  befund: Kurzbeschreibung nachgezogen.
+  status: erledigt

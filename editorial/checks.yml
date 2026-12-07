@@ -1855,3 +1855,159 @@ checks:
   report: editorial/kapitel-06-pruefung-2026-12-07.md
   note: Bedeutungserhalt gegen vorhandene Belege geprüft; kein neuer Behördenabgleich. Offene Nachweise unverändert.
   notes: 4
+- id: pr-109
+  kind: structure
+  scope:
+  - sec-01-02-grundlage-und-stand
+  date: '2026-12-07'
+  result: passed
+  time: '16:18'
+  commit: 91f442f5c26579dd0a8b200e93a7054559466ab0
+  digests:
+    sec-01-02-grundlage-und-stand: sha256:f1eceb7b122119a1
+  report: editorial/regelwerk-hinweise-erledigt-2026-12-07.md
+  note: Drei redaktionelle Regelwerkshinweise erledigt; betroffene Abschnitte vollständig nachgeprüft, zehn fachliche Punkte unverändert offen.
+  notes: 0
+- id: pr-110
+  kind: language
+  scope:
+  - sec-01-02-grundlage-und-stand
+  date: '2026-12-07'
+  result: passed
+  time: '16:18'
+  commit: 91f442f5c26579dd0a8b200e93a7054559466ab0
+  digests:
+    sec-01-02-grundlage-und-stand: sha256:f1eceb7b122119a1
+  report: editorial/regelwerk-hinweise-erledigt-2026-12-07.md
+  note: Drei redaktionelle Regelwerkshinweise erledigt; betroffene Abschnitte vollständig nachgeprüft, zehn fachliche Punkte unverändert offen.
+  notes: 0
+- id: pr-111
+  kind: proofreading
+  scope:
+  - sec-01-02-grundlage-und-stand
+  date: '2026-12-07'
+  result: passed
+  time: '16:18'
+  commit: 91f442f5c26579dd0a8b200e93a7054559466ab0
+  digests:
+    sec-01-02-grundlage-und-stand: sha256:f1eceb7b122119a1
+  report: editorial/regelwerk-hinweise-erledigt-2026-12-07.md
+  note: Drei redaktionelle Regelwerkshinweise erledigt; betroffene Abschnitte vollständig nachgeprüft, zehn fachliche Punkte unverändert offen.
+  notes: 0
+- id: pr-112
+  kind: quality_correction
+  scope:
+  - sec-01-02-grundlage-und-stand
+  date: '2026-12-07'
+  result: passed
+  time: '16:19'
+  commit: 91f442f5c26579dd0a8b200e93a7054559466ab0
+  digests:
+    sec-01-02-grundlage-und-stand: sha256:f1eceb7b122119a1
+  report: editorial/regelwerk-hinweise-erledigt-2026-12-07.md
+  note: Drei redaktionelle Regelwerkshinweise erledigt; betroffene Abschnitte vollständig nachgeprüft, zehn fachliche Punkte unverändert offen.
+  notes: 0
+- id: pr-113
+  kind: structure
+  scope:
+  - sec-04-03-seekarten
+  date: '2026-12-07'
+  result: passed
+  time: '16:19'
+  commit: 91f442f5c26579dd0a8b200e93a7054559466ab0
+  digests:
+    sec-04-03-seekarten: sha256:e1d4f9ab01f98814
+  report: editorial/regelwerk-hinweise-erledigt-2026-12-07.md
+  note: Drei redaktionelle Regelwerkshinweise erledigt; betroffene Abschnitte vollständig nachgeprüft, zehn fachliche Punkte unverändert offen.
+  notes: 0
+- id: pr-114
+  kind: language
+  scope:
+  - sec-04-03-seekarten
+  date: '2026-12-07'
+  result: passed
+  time: '16:19'
+  commit: 91f442f5c26579dd0a8b200e93a7054559466ab0
+  digests:
+    sec-04-03-seekarten: sha256:e1d4f9ab01f98814
+  report: editorial/regelwerk-hinweise-erledigt-2026-12-07.md
+  note: Drei redaktionelle Regelwerkshinweise erledigt; betroffene Abschnitte vollständig nachgeprüft, zehn fachliche Punkte unverändert offen.
+  notes: 0
+- id: pr-115
+  kind: proofreading
+  scope:
+  - sec-04-03-seekarten
+  date: '2026-12-07'
+  result: passed
+  time: '16:19'
+  commit: 91f442f5c26579dd0a8b200e93a7054559466ab0
+  digests:
+    sec-04-03-seekarten: sha256:e1d4f9ab01f98814
+  report: editorial/regelwerk-hinweise-erledigt-2026-12-07.md
+  note: Drei redaktionelle Regelwerkshinweise erledigt; betroffene Abschnitte vollständig nachgeprüft, zehn fachliche Punkte unverändert offen.
+  notes: 0
+- id: pr-116
+  kind: quality_correction
+  scope:
+  - sec-04-03-seekarten
+  date: '2026-12-07'
+  result: passed
+  time: '16:19'
+  commit: 91f442f5c26579dd0a8b200e93a7054559466ab0
+  digests:
+    sec-04-03-seekarten: sha256:e1d4f9ab01f98814
+  report: editorial/regelwerk-hinweise-erledigt-2026-12-07.md
+  note: Drei redaktionelle Regelwerkshinweise erledigt; betroffene Abschnitte vollständig nachgeprüft, zehn fachliche Punkte unverändert offen.
+  notes: 0
+- id: pr-117
+  kind: structure
+  scope:
+  - sec-05-03-israel
+  date: '2026-12-07'
+  result: passed
+  time: '16:19'
+  commit: 91f442f5c26579dd0a8b200e93a7054559466ab0
+  digests:
+    sec-05-03-israel: sha256:97271f01f5a0a4ff
+  report: editorial/regelwerk-hinweise-erledigt-2026-12-07.md
+  note: Drei redaktionelle Regelwerkshinweise erledigt; betroffene Abschnitte vollständig nachgeprüft, zehn fachliche Punkte unverändert offen.
+  notes: 0
+- id: pr-118
+  kind: language
+  scope:
+  - sec-05-03-israel
+  date: '2026-12-07'
+  result: passed
+  time: '16:19'
+  commit: 91f442f5c26579dd0a8b200e93a7054559466ab0
+  digests:
+    sec-05-03-israel: sha256:97271f01f5a0a4ff
+  report: editorial/regelwerk-hinweise-erledigt-2026-12-07.md
+  note: Drei redaktionelle Regelwerkshinweise erledigt; betroffene Abschnitte vollständig nachgeprüft, zehn fachliche Punkte unverändert offen.
+  notes: 0
+- id: pr-119
+  kind: proofreading
+  scope:
+  - sec-05-03-israel
+  date: '2026-12-07'
+  result: passed
+  time: '16:19'
+  commit: 91f442f5c26579dd0a8b200e93a7054559466ab0
+  digests:
+    sec-05-03-israel: sha256:97271f01f5a0a4ff
+  report: editorial/regelwerk-hinweise-erledigt-2026-12-07.md
+  note: Drei redaktionelle Regelwerkshinweise erledigt; betroffene Abschnitte vollständig nachgeprüft, zehn fachliche Punkte unverändert offen.
+  notes: 0
+- id: pr-120
+  kind: quality_correction
+  scope:
+  - sec-05-03-israel
+  date: '2026-12-07'
+  result: passed
+  time: '16:19'
+  commit: 91f442f5c26579dd0a8b200e93a7054559466ab0
+  digests:
+    sec-05-03-israel: sha256:97271f01f5a0a4ff
+  report: editorial/regelwerk-hinweise-erledigt-2026-12-07.md
+  note: Drei redaktionelle Regelwerkshinweise erledigt; betroffene Abschnitte vollständig nachgeprüft, zehn fachliche Punkte unverändert offen.
+  notes: 0

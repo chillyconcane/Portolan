@@ -31,4 +31,4 @@ Besonders kritisch sind das Nildelta, veränderte Hafenbauten und Bereiche mit u
 
 Bei einem Wechsel zwischen Kartenwerken sind Lagebezug, Kartennull und Höhenbezug zu vergleichen. Auch gedruckte Positionen haben die Genauigkeitsgrenzen ihrer Erfassung und Rundung. Eine abweichende Umschrift eines Ortsnamens ist dagegen zunächst ein Zuordnungsproblem, kein Lagefehler.
 
-Die Kartenversorgung ist für die konkrete Reise zusammenzustellen. Erforderliche Blätter oder elektronische Zellen, Lizenzen und Berichtigungszugang sind für die gewählte Route vorab zusammenzustellen; eine von der primären Navigation unabhängige Rückfallebene muss an Bord tatsächlich nutzbar sein.
+Für die gewählte Route sind die erforderlichen Kartenblätter oder elektronischen Zellen, Lizenzen und der Berichtigungszugang vorab zusammenzustellen. Eine von der primären Navigation unabhängige Rückfallebene muss an Bord tatsächlich nutzbar sein.

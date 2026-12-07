@@ -17,7 +17,7 @@ Alter, Geltungsbereich und Grenzen der tatsächlich benutzten Quellen offenlegen
 
 ## Kurzbeschreibung
 
-Pub. 132 mit Berichtigungsstand April 2024, Pub. 140 von 2017, List of Lights November 2025 und datierte Behördenauskünfte.
+Nautische Bearbeitungsstände, datierte Einreise- und Sicherheitsangaben sowie Grenzen nicht bestätigter Yachtverfahren.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
