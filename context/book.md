@@ -1,8 +1,6 @@
 ---
-source_commit: 6108340c9fb334477e7da547a04634830a5fc073
-source_digest: 39487c18c27b2077289a7516e9d7b0cd17caa488250ea01a4d1fc6196fbbce04
+source_commit: 98a0a73729b5bf99a04d5cc59099d514dc50f76f
+source_digest: 980e77bc6cb98ca457ba6e91feec7cda5166f76949b1dbbbd9c91c61bd40b080
 ---
 
-Grundlagenband für die gesamte Adria einschließlich beider Küsten; regionale Hafenansteuerungen bleiben den Küstenbänden vorbehalten. Kapitel 1: Wind und Wetter; Kapitel 2: Strömung und Wasserstand; Kapitel 3: Navigationsinformationen und Dienste; Kapitel 4: Gefahren, Schutzgebiete und Verkehrstrennung; Kapitel 5: Personen-, Schiffs- und Zollformalitäten getrennt. Kapitel 1–4 zur Autorenprüfung vorbereitet, Kapitel 5 mit sechs fachlichen Abschlusshemmnissen. Kein neuer formaler Abschluss und keine Veröffentlichung.
-
-Sachliche Herausgebersprache im Präsens, keine sichtbaren Einzelzitate. Genau ein Endverzeichnis mit 70 Recherchequellen; Belege intern in research/belegzuordnung-regelwerk-2026-12-07.yml. Pub. 140 editionsgenau Ausgabe 2017/Stand 2018, keine heutige Rechtsbestätigung. Sechs nationale Beleggruppen offen. Aktuelle redaktionelle Nachprüfung: editorial/regelwerk-abschlusspruefung-2026-12-07.md. Keine Übernahme oder Veröffentlichung.
+Grundlagenband der gesamten Adria mit fünf Themenkapiteln: Wetter, Strömung/Wasserstand, nautische Informationen, Gefahren/Schutz und Formalitäten. Regionale Hafenansteuerungen bleiben den Küstenbänden vorbehalten. Kapitel 1–4 zur Autorenprüfung vorbereitet; Kapitel 5 mit sechs teilweise offenen Fachgruppen. Neue amtliche Nachweise zu EU-/Italien-Zoll, Italien-Befähigung, Kroatien-Erstmeldung sowie Montenegro, Albanien und Bosnien eingearbeitet. Slowenien weiterhin ohne vollständige Sportboot-Meldeklärung. Sachliches Präsens, Personen- und Schiffsvorschriften getrennt, genau ein Endverzeichnis mit 78 Recherchequellen. Pub. 140 Ausgabe 2017/Stand 2018 bleibt historische nautische Grundlage. Aktueller Restpunktbericht editorial/adria-restpunkte-2026-12-07.md; keine neue Freigabe oder Veröffentlichung.
