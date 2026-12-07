@@ -21,7 +21,7 @@ Schengen und Crewstatus getrennt von Flagge, Schiffszulassung, Ansässigkeit und
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Schengen-Systematik überarbeitet am 07.12.2026; Belege und Grenzen: research/kapitel-5-schengen-2026-12-07.md. Nationaler Ergänzungsabgleich: research/kapitel-5-nationaler-abgleich-2026-12-07.md. Aktuelle Prüfung: editorial/kapitel-5-nationaler-abgleich-2026-12-07.md.
+Schengen-Systematik überarbeitet am 07.12.2026; Belege und Grenzen: research/kapitel-5-schengen-2026-12-07.md. Nationaler Ergänzungsabgleich: research/kapitel-5-nationaler-abgleich-2026-12-07.md. Aktuelle Nachprüfung in dieser Umgebung: research/adria-restpunkte-2026-12-07.md und editorial/adria-restpunkte-2026-12-07.md. Frühere Prüfungen bleiben historische Nachweise.
 
 ## Manuskript
 
@@ -59,6 +59,10 @@ Auch der Zollstatus des Schiffs ist eine eigene Frage. Der Unionszollkodex unter
 
 Bei der vorübergehenden Verwendung einer außerhalb des EU-Zollgebiets registrierten Yacht ist außerdem die Ansässigkeit zu prüfen. Maßgeblich sind der Ort der Registrierung, die Ansässigkeit des Registrierungshalters und die des Nutzers; für Personen mit gewöhnlichem Wohnsitz im EU-Zollgebiet bestehen besondere Voraussetzungen und Ausnahmen. Ein EU-Bürger mit Wohnsitz außerhalb des Zollgebiets und ein Drittstaatsangehöriger mit Wohnsitz innerhalb können deshalb zollrechtlich unterschiedlich zu beurteilen sein. Aus dem Pass oder der Flagge allein lässt sich keine Berechtigung zur abgabenfreien Nutzung ableiten. Vor der Übernahme oder Nutzung einer solchen Yacht sind der konkrete Fall und der aktuelle Rechtsstand mit der Zollbehörde zu klären.
 
+Für privat genutzte Nicht-Unionsyachten beträgt die reguläre Erledigungsfrist der vorübergehenden Verwendung 18 Monate. Voraussetzung sind grundsätzlich die Registrierung außerhalb des EU-Zollgebiets auf eine dort ansässige Person und die Nutzung durch eine außerhalb ansässige Person; Ausnahmen sind gesondert zu prüfen. Die Frist gilt für das Zollverfahren im gesamten EU-Zollgebiet, nicht neu je Anrainerstaat. Ein längeres Liegen ohne Nutzung verlängert sie nicht automatisch.
+
+In Italien kann die Überführung in dieses Verfahren grundsätzlich durch den Grenzübertritt erfolgen. Die Voraussetzungen müssen dennoch erfüllt und der Einreisezeitpunkt nachweisbar sein. Eine mündliche Anmeldung mit dem vorgesehenen Belegformular kann den Zeitpunkt dokumentieren; alternativ lässt sich eine Ankunftsbestätigung bei der Capitaneria di porto einholen. Ein- und Ausreisen sowie Belege deshalb aufbewahren. Diese Zollvereinfachung ersetzt weder eine erforderliche Personengrenzkontrolle noch örtliche Hafenmeldungen. Fachlich abgeglichen anhand der italienischen Zollanweisung vom 15. Mai 2026; Sonderfälle wie gewerbliche Nutzung oder Reparaturverfahren sind hier nicht vollständig behandelt.
+
 Für die Vorbereitung ergeben sich daraus getrennte Fragen:
 
 | Fahrt und Besatzung | Personen | Schiff |
@@ -75,23 +79,38 @@ Vor einer Landesgrenze muss feststehen, wo und wie erforderliche Ankunfts- und A
 
 Für Italien, Slowenien und Kroatien bilden die oben beschriebenen Schengen-Regeln die gemeinsame Grundlage der Personeneinreise. Die zuständigen Hafen- und Seebehörden bleiben für örtliche Verfahren gesondert einzubeziehen, in Italien etwa die Capitaneria di porto. Verkehrs- und Meldeverfahren im Koper-VTS-Gebiet sind von der Personeneinreise getrennt. Für Schiffsankunfts- und Abfahrtsdaten besteht außerdem das slowenische Maritime National Single Window. Ob eine private Yacht darunter fällt und welchen Meldeweg sie nutzen muss, ist vorab mit der Seeverwaltung zu klären. Ergänzende Seglerdienste wie Noonsite können Anlaufstellen nennen, ihre Leserberichte belegen aber kein allgemein gültiges Verfahren.
 
+### Italienische Befähigungsregeln
+
+Für ausländische Staatsangehörige und im Ausland ansässige Italiener richtet sich die Führerscheinpflicht beim Führen einer in einem ausländischen Register eingetragenen Yacht nach dem Flaggenrecht. Bei italienischer Flagge gelten eigene Anerkennungsbedingungen: Die unentgeltliche Führung ist innerhalb der anerkannten Berechtigung möglich; das Original des Befähigungsdokuments gehört an Bord. Für EU-Bürger und dort ansässige Italiener, deren einschlägiges Heimat-, Wohnsitz- oder Flaggenrecht keinen Befähigungsnachweis vorsieht, ist die dafür vorgesehene behördliche Erklärung im Original mitzuführen. Für in Italien ansässige italienische Staatsangehörige gilt dagegen die italienische Führerscheinregel unabhängig von der Flagge. Soweit ausländischer Wohnsitz maßgeblich ist, muss er mit den vorgesehenen Originalunterlagen belegt werden. Rechtsgrundlage dieser Unterscheidung ist die Neufassung von 2024; daraus folgt keine Befreiung von örtlichen Ankunfts- oder Abfahrtsmeldungen.
+
 ### Kroatische Unterlagen und Verfahren
 
 Für das Führen kroatisch beflaggter Boote und Yachten ist bei ausländischen Befähigungsnachweisen der jeweils anerkannte Einsatzumfang maßgeblich. Die Anerkennung für eine kroatische Charteryacht ist deshalb getrennt von den Anforderungen an ein fremd beflaggtes eigenes Schiff zu prüfen. Nicht die Staatsangehörigkeit der Crew allein, sondern der konkrete Nachweis, die Flagge und der erlaubte Nutzungsumfang sind abzugleichen. Stand der zugrunde gelegten Anerkennungsliste: 21. Mai 2026.
 
 Für fremd beflaggte Boote und Yachten gilt eine eigene Vorgabe: Wer das Fahrzeug führt, muss einen dafür berechtigenden Befähigungsnachweis besitzen. Verlangt das Recht des Flaggenstaats keinen solchen Nachweis, ist nach der kroatischen Vorgabe ein nach kroatischen Vorschriften ausgestellter Nachweis erforderlich. Diese Frage ist von der persönlichen Einreiseberechtigung des Skippers und der übrigen Crew zu trennen.
 
-Die Vignette lässt sich über eNautika jährlich verlängern. Dafür besteht auch ein Anmeldeweg für EU-Bürger ohne Wohnsitz in Kroatien. Die Zugangsmöglichkeit zu diesem Dienst ist keine Einreiseerlaubnis und belegt nicht, dass bei einem erstmaligen oder anders gelagerten Anlauf sämtliche Meldungen online erledigt werden können. Anwendbares Verfahren und gegebenenfalls weitere Meldungen sind vor dem Törn zu prüfen.
+Bei der ersten Ankunft eines fremden Fahrzeugs sowie bei Änderungen seiner Daten wird die Bestätigung über die entrichtete Sicherheitsgebühr persönlich bei einer Lučka kapetanija oder ihrer Außenstelle beantragt und bezahlt. Die jährliche Folgemeldung lässt sich über eNautika erledigen; auch EU-Bürger ohne kroatischen Wohnsitz haben einen Anmeldeweg. Diese Schiffsmeldung und Gebührenbestätigung ersetzen keine gegebenenfalls erforderliche Grenz- oder Zollabfertigung. Maßgeblich für den Erstanlauf ist daher auch, ob die Yacht unmittelbar aus einem Schengen-Staat oder aus einem Drittland kommt.
 
 Online erledigte Zahlungen und Bestätigungen sollten so aufbewahrt werden, dass sie bei einer Kontrolle verfügbar sind. Der Abruf einer Informationsseite oder die Installation einer Anwendung ersetzt keine vorgeschriebene Meldung.
 
-### Weiterfahrt nach Süden
+### Montenegro
 
-In Montenegro sind Yachtregistrierung und Schiffsmeldungen getrennte Verfahren. Die Unterlagen zur Eintragung in das montenegrinische Yachtregister betreffen die Registrierung dort; sie dürfen nicht ohne Prüfung als Einreisepapiere für jede besuchende ausländische Yacht behandelt werden. Das für den Besuch geltende Verfahren ist mit den zuständigen Stellen abzugleichen.
+Yachtregistrierung und Besuch einer ausländisch registrierten Yacht sind getrennte Verfahren. Das behördlich bereitgestellte Yachtgesetz sieht für die Einreise den direkten Weg zu einem für internationalen Verkehr geöffneten Einreisehafen vor. Dort erfolgen Grenzkontrolle, Vignettenverfahren und Bestätigung der Crew- und Passagierliste. Zu den Nachweisen gehören Registrierung, einschlägige Befähigung, Haftpflichtversicherung, Eigentum oder Nutzungsbevollmächtigung sowie Gebührennachweise. Das ist keine Aufforderung zur Eintragung jeder Besuchsyacht in das montenegrinische Register.
 
-Allgemeine Personeneinreisehinweise für Bosnien und Herzegowina ersetzen keinen Nachweis über das Einklarieren einer Yacht. Für einen geplanten Anlauf in Bosnien und Herzegowina oder Albanien müssen daher die zuständigen Hafen- und Grenzstellen sowie das tatsächlich anwendbare Verfahren vor der Reise feststehen. Eine im Nachbarland erledigte Anmeldung darf dafür nicht als ausreichender Nachweis angenommen werden.
+Die Gesetzesfassung reicht bis 2016; ein amtliches Reformpapier von 2026 beschreibt Vignette und Personenmeldung weiterhin als bestehende Verfahren. Das ersetzt keine vollständige heutige Konsolidierung. Vor dem Anlauf bleiben der tatsächlich geöffnete Abfertigungshafen, der geltende Dokumentenumfang und das gesonderte Zollverfahren zu bestätigen. Eine Vignette ist keine zollrechtliche Aufenthaltsbewilligung.
 
+### Albanien
+
+Für vom Gesetz Nr. 127/2020 erfasste touristische und Freizeitschiffe besteht eine eigene Regel für ausländische Registrierung: Bei Ankunft im Hafen ist im besonderen elektronischen Meldesystem auch die vorgesehene Aufenthaltsdauer anzugeben. Eine beabsichtigte Aufenthaltsdauer von mehr als 18 Monaten löst nach diesem Gesetz eine Registrierungspflicht aus. Daraus folgt weder eine zollfreie Besuchsfrist von 18 Monaten noch ein entsprechendes Aufenthaltsrecht der Crew.
+
+Der Geltungsbereich ist begrenzt: Er erfasst die dort bezeichneten Fahrzeuge mit höchstens zwölf Passagieren ohne Crew, mehr als 30 kW Motorleistung und weniger als 500 GT. Diese Regel darf nicht ungeprüft auf jede kleine Segelyacht übertragen werden. Der heute tatsächlich nutzbare Meldeweg, Grenzabfertigung und Zollverfahren sind vor der Reise mit Hafen- und Grenzbehörden zu bestätigen; die gesetzliche Nennung eines elektronischen Systems belegt keinen erfolgreichen Onlinezugang.
+
+### Bosnien und Herzegowina
+
+Das Grenzkontrollgesetz von 2025 verlangt für das Kreuzen und Anhalten ausländischer Sport- und Freizeitfahrzeuge eine Genehmigung der nächstgelegenen Hafenkapitänsstelle im Einvernehmen mit der örtlichen Grenzpolizei und der Zollbehörde UIO. Dafür müssen die Crew die Einreisebedingungen und das Fahrzeug die Dokumentenanforderungen erfüllen. Im internationalen Verkehr ist für die Grenzkontrolle ein Hafen mit maritimem oder Flussgrenzübergang anzulaufen; die Crew- und Passagierliste ist grundsätzlich vorzulegen.
+
+Damit ist die gesetzliche Grundlage belegt, aber noch keine heute betriebsbereite maritime Abfertigungsstelle in Neum bestätigt. Eine ältere Behördenmitteilung über das Fehlen eines Seegrenzübergangs ist kein heutiger Betriebsnachweis. Ein geplanter Yachtbesuch erfordert deshalb vorab die ausdrückliche Klärung des zulässigen Einreisewegs und der ausführenden Stellen. Die Existenz einer Grenzpolizeieinheit in Neum allein genügt dafür nicht.
 
 ### Grenzen der Länderangaben
 
-Für Italien, Slowenien und Kroatien sind die fallbezogenen Schiffs-, Hafen- und Zollverfahren hier nicht vollständig nachgewiesen. In Montenegro fehlen die Bestätigung des heutigen konsolidierten Rechtsstands und die aktuellen Abfertigungsbedingungen. In Albanien sowie Bosnien und Herzegowina sind das zulässige Yacht-Einreiseverfahren und die geeigneten Abfertigungsstellen noch nicht abschließend belegt. Die vorstehenden Grundlagen sind deshalb keine vollständige Einklarierungsanleitung.
+Der Nachabgleich vom 7. Dezember 2026 belegt zusätzliche Zoll- und Besuchsgrundlagen. Offen bleiben die vollständige aktuelle EU-Rechtskonsolidierung und kroatische Drittlands-Erstanlauf-/Gebührendetails, italienische örtliche Hafenverfahren, slowenische Sportboot-Meldepflichten, Montenegros heutige Konsolidierung und Zollabfertigung, Albaniens praktische Hafen-/Grenz-/Zollabwicklung sowie die tatsächlich zulässige maritime Abfertigungsstelle für Bosnien und Herzegowina. Die vorstehenden Grundlagen sind deshalb keine vollständige Einklarierungsanleitung.

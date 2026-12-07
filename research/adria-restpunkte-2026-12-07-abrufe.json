@@ -1,0 +1,44 @@
+[
+  {
+    "id": "al127",
+    "url": "https://dpdetare.gov.al/wp-content/uploads/2026/11/Ligji-Nr.127-2020.pdf",
+    "status": 200,
+    "bytes": 119052,
+    "sha256": "3cd6cd9de219026a9d5356c217b7f876cbdd17891961aecd8d7bd2b25702b37b",
+    "pdf": true
+  },
+  {
+    "id": "ba2025",
+    "url": "https://www.granpol.gov.ba/data/akt/oglasi/pdf/Zakon%20o%20granicnoj%20kontroli%20BHS.pdf",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+  },
+  {
+    "id": "siport",
+    "url": "https://pisrs.si/api/datoteke/integracije/352448134",
+    "error": "HTTP Error 407: Proxy Authentication Required"
+  },
+  {
+    "id": "me2026",
+    "url": "https://wapi.gov.me/download/edd8a68d-1dfc-4912-93c0-8db865f918fe?version=1.0",
+    "status": 200,
+    "bytes": 1619871,
+    "sha256": "e79068e62ba24f7c11bebc0a225d0ac1c0fb8e9b8c1d3666d14ca6fb0dec45c8",
+    "pdf": true
+  },
+  {
+    "id": "it2026",
+    "url": "https://www.adm.gov.it/portale/documents/20182/240887468/279668-15052026%2B%2BCircolare%2B11-26%2B%2Bdogane%2Bagg.pdf/4161b694-f259-db1d-c2be-5362ceaf1584?t=1779109455999&version=1.0",
+    "status": 200,
+    "bytes": 223491,
+    "sha256": "302e3ad082175ccbf06c81df4c0c75c1c202dee0c4cadc30a196e436db61315a",
+    "pdf": true
+  },
+  {
+    "id": "melaw",
+    "url": "https://wapi.gov.me/download-preview/29ed32a7-20a3-49bc-8a30-3e0bf377302f?version=1.0",
+    "status": 200,
+    "bytes": 399016,
+    "sha256": "07e0110c57af4ecd2cc1fdcebaee51132a296f2e9df467737f20a1f0e0c96fa8",
+    "pdf": true
+  }
+]

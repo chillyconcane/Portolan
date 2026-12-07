@@ -1,8 +1,6 @@
 ---
-source_commit: 6108340c9fb334477e7da547a04634830a5fc073
-source_digest: 9c62118f95ac3ac2b6a0dde3d12b4dc51c8b85c44310b14bf342c6eb760c34c1
+source_commit: 98a0a73729b5bf99a04d5cc59099d514dc50f76f
+source_digest: c2dfea058d3dc8372431d9c1cda8f907e5159106dd02d8bae28fcb7a867a2d7a
 ---
 
-Italien, Slowenien und Kroatien im Schengen-Raum; Bosnien und Herzegowina, Montenegro und Albanien außerhalb. Personenrechte je Crewmitglied; Freizügigkeit und 90/180-Regel differenziert, keine Übertragung aus Yachtflagge. Registrierung, private/gewerbliche Nutzung, Ansässigkeit und Zollstatus gesondert. Kroatische Anerkennungsliste für kroatische Flagge getrennt von Befähigung für fremde Flaggen; eNautika nur belegter jährlicher Verlängerungsfall. Nationale Schiffs-/Hafen-/Zollverfahren für sechs Länder nicht vollständig bestätigt. Montenegro-Gesetz historischer Stand nun lesbar, heutige Konsolidierung bleibt offen. Manuskript benennt die Grenzen ausdrücklich; Angaben ohne Gewähr ersetzt keine Belegprüfung.
-
-Sachliche Herausgebersprache im Präsens, keine sichtbaren Einzelzitate. Genau ein Endverzeichnis mit 70 Recherchequellen; Belege intern in research/belegzuordnung-regelwerk-2026-12-07.yml. Pub. 140 editionsgenau Ausgabe 2017/Stand 2018, keine heutige Rechtsbestätigung. Sechs nationale Beleggruppen offen. Aktuelle redaktionelle Nachprüfung: editorial/regelwerk-abschlusspruefung-2026-12-07.md. Keine Übernahme oder Veröffentlichung.
+Personeneinreise und Schengen-Fahrtverlauf je Crewmitglied; Flagge, Befähigung, Registrierung, Ansässigkeit und Zollstatus gesondert. Reguläre EU-Privatyacht-Zollfrist unter den genannten Voraussetzungen; italienische Ankunftsbelege und Befähigungsfälle nach 2024-Neufassung. Kroatische erste Schiffsmeldung/Datenänderung persönlich, jährliche Folge online. Montenegro-Besuchsgrundlagen mit ausdrücklich begrenzter Konsolidierung; Albanien-Geltungsbereich und Auslandsregistrierungsschwelle von Zollfrist getrennt. Bosnien-Genehmigung und Behördenzuständigkeit aus 2025 belegt, konkrete Seegrenzstelle unbestätigt. Sechs Befundgruppen weiter teilweise offen, fünf durch neue Belege eingegrenzt; Slowenien nicht abschließend klärbar. Vollständige Einklarierungsanleitung und heutige Gesamtrechtsbestätigung bleiben ausständig. Aktueller Bericht editorial/adria-restpunkte-2026-12-07.md. Keine Freigabe.

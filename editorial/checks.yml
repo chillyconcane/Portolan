@@ -2478,3 +2478,26 @@ checks:
   report: editorial/regelwerk-abschlusspruefung-2026-12-07.md
   note: Pub.140 gezielt gegen Original geprüft; übrige frühere Aussagenabgleiche berücksichtigt, kein neuer vollständiger externer Faktencheck. Länderabgleich mit sechs offenen Beleggruppen.
   notes: 6
+- id: pr-172
+  kind: analysis:fact_check
+  scope:
+  - sec-06-01-laenderbezogener-abgleich
+  date: '2026-12-07'
+  result: incomplete
+  commit: 98a0a73729b5bf99a04d5cc59099d514dc50f76f
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:0ffb5d1884625aee
+  report: editorial/adria-restpunkte-2026-12-07.md
+  note: Gezielter Nachabgleich der Restpunkte aus 1072/1079; fünf Gruppen eingegrenzt, sechs teilweise offen. Neue Quellen und aktualisierte Textfassung geprüft.
+  notes: 6
+- id: pr-173
+  kind: proofreading
+  scope:
+  - sec-06-01-laenderbezogener-abgleich
+  date: '2026-12-07'
+  result: passed
+  commit: 98a0a73729b5bf99a04d5cc59099d514dc50f76f
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:0ffb5d1884625aee
+  report: editorial/adria-restpunkte-2026-12-07.md
+  note: Manuelle vollständige Lektüre von Abschnitt 5.1; keine automatische Grammatikprüfung.

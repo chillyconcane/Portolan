@@ -987,3 +987,124 @@ references:
       im Repository.
     attribution: Montenegro, behördlich bereitgestelltes Law on Yachts, Änderungsstand
       16/16.
+- id: src-ec-pleasure-craft-guidance
+  type: webpage
+  title: Guidance on pleasure craft – Fragen 16–21
+  author:
+  - literal: Europäische Kommission, TAXUD
+  URL: https://taxation-customs.ec.europa.eu/document/download/8c62e3be-807f-4607-bb1e-9ff46db7d97e_en?filename=Guidance_pleasure_craft.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: S. 13–14; amtliche Auslegungshilfe, kein Ersatz der Rechtsakte. Ausgabe im gelesenen
+    Ausschnitt nicht sicher datiert.
+  gw:
+    kind: web
+- id: src-adm-circolare-11-2026
+  type: webpage
+  title: Circolare 11/2026 – Modalità di applicazione del regime di ammissione temporanea
+  author:
+  - literal: Agenzia delle Dogane e dei Monopoli
+  URL: https://www.adm.gov.it/portale/documents/20182/240887468/279668-15052026%2B%2BCircolare%2B11-26%2B%2Bdogane%2Bagg.pdf/4161b694-f259-db1d-c2be-5362ceaf1584?t=1779109455999&version=1.0
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: 15.05.2026; Abschnitt 1, S. 1–3; Privatnutzung. Sonderfälle nicht vollständig im Buch
+    behandelt.
+  gw:
+    kind: web
+- id: src-hr-customs-pleasure
+  type: webpage
+  title: Plovila za razonodu
+  author:
+  - literal: Carinska uprava Republike Hrvatske
+  URL: https://carina.gov.hr/propisi-i-sporazumi/carinsko-postupanje/fizicke-osobe-2715/vozila-i-plovila/plovila-za-razonodu/2774
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Aktuelle Fachseite gelesen; kein ausgewiesenes Fassungsdatum. Grundvoraussetzungen der
+    vorübergehenden Verwendung.
+  gw:
+    kind: web
+- id: src-hr-customs-yacht-period
+  type: webpage
+  title: Koliko dugo jahta može ostati u EU?
+  author:
+  - literal: Carinska uprava Republike Hrvatske
+  URL: https://carina.gov.hr/pristup-informacijama/propisi-i-sporazumi/carinsko-postupanje/najcesca-pitanja-i-odgovori-3529/cesta-pitanja-u-robnom-prometu/koliko-dugo-jahta-moze-ostati-u-eu/19343
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Reguläre Erledigungsfrist nach Art. 217(e); kein allgemeiner zehnjähriger Yachtaufenthalt
+    aus Obergrenze abgeleitet.
+  gw:
+    kind: web
+- id: src-it-dm133-2024
+  type: webpage
+  title: Decreto 17 settembre 2024, n. 133, Art. 35
+  author:
+  - literal: Repubblica Italiana, Gazzetta Ufficiale
+  URL: https://www.gazzettaufficiale.it/eli/gu/2024/09/21/222/so/35/sg/pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: GU 222, SO 35/L, 21.09.2024, gedruckte S. 12 / PDF-S. 16; ersetzt Art. 34 DM 146/2008.
+    Keine Vollprüfung aller späteren Änderungen behauptet.
+  gw:
+    kind: web
+- id: src-me-yacht-reform-2026
+  type: webpage
+  title: Amtliches Reformpapier zum Yachtgesetz
+  author:
+  - literal: Ministarstvo pomorstva, Crna Gora
+  URL: https://wapi.gov.me/download/edd8a68d-1dfc-4912-93c0-8db865f918fe?version=1.0
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: 2026; S. 1, Problembeschreibung zu bestehender Rechtslage. Reformvorschläge sind kein
+    geltendes neues Gesetz.
+  gw:
+    kind: web
+- id: src-al-law127-2020
+  type: webpage
+  title: Ligj Nr. 127/2020 – Mjetet lundruese turistike dhe të argëtimit
+  author:
+  - literal: Republika e Shqipërisë, Drejtoria e Përgjithshme Detare
+  URL: https://dpdetare.gov.al/wp-content/uploads/2026/11/Ligji-Nr.127-2020.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Art. 2, 5, 6 und 11, PDF-S. 1, 3 und 5. Behördlich bereitgestellter Gesetzestext; keine
+    vollständige heutige Konsolidierung oder Systemfunktionsprüfung.
+  gw:
+    kind: web
+- id: src-ba-border-law-2025
+  type: webpage
+  title: Zakon o graničnoj kontroli, Službeni glasnik BiH 7/2025
+  author:
+  - literal: Bosna i Hercegovina, Granična policija
+  URL: https://www.granpol.gov.ba/data/akt/oglasi/pdf/Zakon%20o%20granicnoj%20kontroli%20BHS.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: 14.02.2025; Art. 23–24, bosnische Fassung gedruckte S. 5 / PDF-S. 5; kroatische Fassung
+    gedruckte S. 20–21. Über Web-Lesewerkzeug, lokaler TLS-Abruf gescheitert. Keine konkrete
+    heutige Seegrenzstelle daraus abgeleitet.
+  gw:
+    kind: web
