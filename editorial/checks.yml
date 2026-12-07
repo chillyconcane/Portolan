@@ -2011,3 +2011,72 @@ checks:
   report: editorial/regelwerk-hinweise-erledigt-2026-12-07.md
   note: Drei redaktionelle Regelwerkshinweise erledigt; betroffene Abschnitte vollständig nachgeprüft, zehn fachliche Punkte unverändert offen.
   notes: 0
+- id: pr-121
+  kind: analysis:fact_check
+  scope:
+  - sec-05-03-israel
+  date: '2026-12-07'
+  result: incomplete
+  commit: 2f117084d5c904f550f7b853d4c4876ab201b350
+  digests:
+    sec-05-03-israel: sha256:910f317e8172d12d
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Gezielter Nachabgleich; verbleibende Buch-Befundgruppen nicht als vollständig geprüft ausgegeben.
+  notes: 10
+- id: pr-122
+  kind: proofreading
+  scope:
+  - sec-05-03-israel
+  date: '2026-12-07'
+  result: passed
+  commit: 2f117084d5c904f550f7b853d4c4876ab201b350
+  digests:
+    sec-05-03-israel: sha256:910f317e8172d12d
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.
+- id: pr-123
+  kind: analysis:fact_check
+  scope:
+  - sec-04-05-wetterberichte
+  date: '2026-12-07'
+  result: incomplete
+  commit: 2f117084d5c904f550f7b853d4c4876ab201b350
+  digests:
+    sec-04-05-wetterberichte: sha256:7dee7c74fdc51cb2
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Gezielter Nachabgleich; verbleibende Buch-Befundgruppen nicht als vollständig geprüft ausgegeben.
+  notes: 10
+- id: pr-124
+  kind: proofreading
+  scope:
+  - sec-04-05-wetterberichte
+  date: '2026-12-07'
+  result: passed
+  commit: 2f117084d5c904f550f7b853d4c4876ab201b350
+  digests:
+    sec-04-05-wetterberichte: sha256:7dee7c74fdc51cb2
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.
+- id: pr-125
+  kind: analysis:fact_check
+  scope:
+  - sec-04-04-funk-und-meldungen
+  date: '2026-12-07'
+  result: incomplete
+  commit: 2f117084d5c904f550f7b853d4c4876ab201b350
+  digests:
+    sec-04-04-funk-und-meldungen: sha256:d2a4f0482f2bfd68
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Gezielter Nachabgleich; verbleibende Buch-Befundgruppen nicht als vollständig geprüft ausgegeben.
+  notes: 10
+- id: pr-126
+  kind: proofreading
+  scope:
+  - sec-04-04-funk-und-meldungen
+  date: '2026-12-07'
+  result: passed
+  commit: 2f117084d5c904f550f7b853d4c4876ab201b350
+  digests:
+    sec-04-04-funk-und-meldungen: sha256:d2a4f0482f2bfd68
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.

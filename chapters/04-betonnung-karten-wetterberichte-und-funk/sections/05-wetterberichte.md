@@ -21,6 +21,8 @@ Ausgabe- und Gültigkeitszeiten, NAVTEX-Empfang und eine vor der Reise zu prüfe
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+Nachprüfung 07.12.2026: `research/restpunkte-umgebung-2026-12-07.md`; aktueller Befundstand `editorial/restpunkte-umgebung-2026-12-07.yml`.
+
 Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 4.5. Prüfbericht: `editorial/kapitel-04-pruefung-2026-12-07.md`.
 
 ## Manuskript
@@ -33,4 +35,6 @@ NAVTEX kann ein Teil dieser Versorgung sein. Ob eine Station empfangen wird, hä
 
 Für die Empfangsplanung im Bereich Zypern, Haifa, Alexandria und Al-Lādhiqīya sind die aktuell sendenden Stationen und deren Betriebsdaten festzustellen. Mit festen Sendezeiten oder einer bestimmten Empfangsabdeckung kann ohne diese Bestätigung nicht geplant werden. Vor einer Reise muss eine tatsächlich verfügbare Versorgung mit Wetter- und Warninformationen feststehen, einschließlich eines zweiten Zugangs, falls die erste Verbindung ausfällt.
 
-Bei jeder Meldung sind Ausgabezeit, Gültigkeitszeitraum und Zeitzone zu beachten.
+Ein amtlicher Internetzugang ist das Vorhersageportal des zyprischen Wetterdienstes. Es nennt für sein NAVTEX-Wetterprodukt die Ausgabezeiten 05:00 und 16:00 UTC. Das sind Veröffentlichungszeiten des Produkts, keine bestätigten Funksendeplätze. Das WMO-IMO-Portal WWMIWS führt unter METAREA III Vorhersagen und Warnungen für das östliche Mittelmeer sowie das zyprische NAVTEX-Produkt. Die dortige Bereitstellung kann verzögert oder unterbrochen sein; maßgeblich bleibt der nationale Dienst.
+
+Bei jeder Meldung sind Ausgabezeit, Gültigkeitszeitraum und Zeitzone zu beachten. Die erreichbaren Internetprodukte ersetzen weder einen vollständigen aktuellen Funkbetriebsplan noch den Empfangstest an Bord.
