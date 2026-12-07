@@ -18,7 +18,7 @@ Für die Route geeignete Informationsquellen finden, Zuständigkeit und Aktualit
 
 ## Kapitelstatus
 
-`in_progress`
+`ready_for_approval`
 
 ## Kapitelzusammenführung
 

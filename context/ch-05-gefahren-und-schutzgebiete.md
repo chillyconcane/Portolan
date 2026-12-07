@@ -1,8 +1,8 @@
 ---
-source_commit: e5c841fd1c51a01096524c68e21f4271cbd0b1c6
-source_digest: a8f239e913ba368c53d1f68444404a2ebeaad674cd7125e47e58a2ff1e1d0264
+source_commit: 6108340c9fb334477e7da547a04634830a5fc073
+source_digest: 0c617f8538eeef9a3ea1bf2e2da503ba337c03fb17bed770cd1a3b54969a740f
 ---
 
-Kapitel 4 vollständig geprüft und korrigiert; keine offenen Manuskriptbefunde. 4.1 behandelt aktuelle Warnungen, Sperrflächen, Ankern und freie Kabel-/Leitungsbereiche beim Schwojen. 4.2 unterscheidet Schutzgebietsregeln und Verkehrslenkung, Telašćica als einzelnes Beispiel; Verkehrstrennung mit Einbahnweg, normalen Ein-/Ausfahrten an Enden, Kielrichtung beim Queren, Behinderungsverbot, Vorsicht/Ankern nahe Enden. Art. 13 NN 52/2025 mit Änderung NN 40/2026 und archivierter amtlicher deutscher KVR-Regel 10 abgeglichen. VTS-Verweis mit Kapitel 3 abgestimmt. Alle 15 Manuskriptabsätze belegt bzw. als Empfehlungen eingeordnet. Struktur, Sprache, Schlusskorrektur und Faktenabgleich bestanden. Zur Autorenabnahme bereit; keine formalen Abschlüsse, Drucklayoutprüfung, Übernahme oder Veröffentlichung.
+Aktuelle Gefahren, räumliche Ausdehnung und Gültigkeit von Warnungen; Ankern mit Kabel-/Leitungsfreiheit im Schwojkreis und örtlichen Anordnungen. Schutzgebiete von Verkehrstrennungsgebieten unterschieden. Telašćica bleibt revierbezogenes Beispiel ohne Übertragung auf andere Gebiete. Einbahnweg, Enden, seitliche Ein-/Ausfahrt und Kielrichtung beim Queren getrennt; Behinderungsverbot für kleine und Segelfahrzeuge. VTS-Verweis auf 3.2. Frühere Rechts-/Aussagenabgleiche intern erhalten; keine neuen Tageswarnungen behauptet.
 
-Lektoratskorrektur 07.12.2026 umgesetzt und vollständiges Kapitel erneut nachgelesen. Keine offenen redaktionellen Befunde; fachliche Grenzen siehe aktuellen Kapitelbericht.
+Sachliche Herausgebersprache im Präsens, keine sichtbaren Einzelzitate. Genau ein Endverzeichnis mit 70 Recherchequellen; Belege intern in research/belegzuordnung-regelwerk-2026-12-07.yml. Pub. 140 editionsgenau Ausgabe 2017/Stand 2018, keine heutige Rechtsbestätigung. Sechs nationale Beleggruppen offen. Aktuelle redaktionelle Nachprüfung: editorial/regelwerk-abschlusspruefung-2026-12-07.md. Keine Übernahme oder Veröffentlichung.

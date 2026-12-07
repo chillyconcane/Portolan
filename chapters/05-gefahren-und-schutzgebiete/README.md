@@ -17,7 +17,7 @@ Gefahrenlagen und örtliche Einschränkungen anhand aktueller Veröffentlichunge
 
 ## Kapitelstatus
 
-`in_progress`
+`ready_for_approval`
 
 ## Kapitelzusammenführung
 

@@ -1,0 +1,50 @@
+bericht: editorial/regelwerk-abschlusspruefung-2026-12-07.md
+befunde:
+- id: b-001
+  abschnitt: sec-06-01-laenderbezogener-abgleich
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'EU/Kroatien: aktueller Zoll- und Erstanlaufabgleich noch nicht vollständig
+    amtlich nachgewiesen.'
+  richtung: Aktuelle zuständige Originalbelege beschaffen und fallbezogen abgleichen.
+  status: offen
+- id: b-002
+  abschnitt: sec-06-01-laenderbezogener-abgleich
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Italien: Anwendbarkeit auf fremde private Yachten und Zoll-/Hafenverfahren
+    noch nicht vollständig amtlich nachgewiesen.'
+  richtung: Aktuelle zuständige Originalbelege beschaffen und fallbezogen abgleichen.
+  status: offen
+- id: b-003
+  abschnitt: sec-06-01-laenderbezogener-abgleich
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Slowenien: private Yacht-Meldepflichten noch nicht vollständig amtlich
+    nachgewiesen.'
+  richtung: Aktuelle zuständige Originalbelege beschaffen und fallbezogen abgleichen.
+  status: offen
+- id: b-004
+  abschnitt: sec-06-01-laenderbezogener-abgleich
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Montenegro: aktueller konsolidierter Besuchs-/Hafen-/Zollstand noch nicht
+    vollständig amtlich nachgewiesen.'
+  richtung: Aktuelle zuständige Originalbelege beschaffen und fallbezogen abgleichen.
+  status: offen
+- id: b-005
+  abschnitt: sec-06-01-laenderbezogener-abgleich
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Albanien: aktuelle Besuchs-/Hafen-/Zollverfahren noch nicht vollständig
+    amtlich nachgewiesen.'
+  richtung: Aktuelle zuständige Originalbelege beschaffen und fallbezogen abgleichen.
+  status: offen
+- id: b-006
+  abschnitt: sec-06-01-laenderbezogener-abgleich
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Bosnien und Herzegowina: maritimer Ein-/Ausreiseweg und Abfertigungsstelle
+    noch nicht vollständig amtlich nachgewiesen.'
+  richtung: Aktuelle zuständige Originalbelege beschaffen und fallbezogen abgleichen.
+  status: offen

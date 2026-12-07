@@ -20,7 +20,7 @@ Dieser Band gibt einen Überblick über die Adria als Segelrevier. Er betrachtet
 
 Im Mittelpunkt stehen Grundlagen, die für die Planung einer Fahrt auf beiden Seiten der Adria wichtig sind: Wind und Wetter, Strömungen und Wasserstand, nautische Informationen, Gefahren und Schutzgebiete sowie die unterschiedlichen Rahmenbedingungen in den Anrainerstaaten. Für die einzelnen Küsten und Häfen stehen die regionalen Bände der Reihe zur Verfügung.
 
-Grundlage der Bearbeitung sind die beiden bisherigen Portolan-Überblicksbände zur Ost- und Westadria. Zum Quellenabgleich dienen unter anderem Seehandbücher der US-amerikanischen National Geospatial-Intelligence Agency (NGA) sowie weitere Quellen. Die verwendeten Ausgaben und ihre Berichtigungsstände sind im Quellenverzeichnis aufgeführt. Die vorhandenen Ausgaben allein bestätigen noch nicht die Aktualität jeder übernommenen Angabe. [@src-nga-pub131-2025; @src-nga-pub132-2020-stand2024]
+Die nautischen Grundlagen beruhen auf Veröffentlichungen unterschiedlicher Ausgabestände. Der Planungsstand dieses Bands ist der 7. Dezember 2026; historische Grundlagen sind keine laufende Bestätigung heutiger Bedingungen. Verwendete Ausgaben und Berichtigungsstände stehen im gemeinsamen Quellenverzeichnis am Buchende.
 
 Für die Planung und Durchführung einer Fahrt sind aktuelle amtliche Seekarten und Leuchtfeuerverzeichnisse ebenso heranzuziehen wie die geltenden Nachrichten für Seefahrer, Wetterwarnungen und örtliche Bestimmungen. Dieses Buch kann sie nicht ersetzen.
 

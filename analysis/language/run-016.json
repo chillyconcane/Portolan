@@ -1,0 +1,189 @@
+{
+ "kind": "language",
+ "scope": "book",
+ "run": "run-016",
+ "created_at": "2026-12-07T15:38:53+00:00",
+ "result_digest": "ed5b2072e44132a39db3fdd5f96fd28989f3103ae1d5d7956210aaa1ba889f81",
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„stehen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Im Mittelpunkt stehen Grundlagen, die für die Planung einer Fahrt auf beiden Seiten der",
+   "where": "Vorwort"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Grundlagen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Im Mittelpunkt stehen Grundlagen, die für die Planung einer Fahrt auf beiden Seiten der",
+   "where": "Vorwort"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Küste“ 3× innerhalb von 80 Wörtern",
+   "quote": "An der Küste von Triest kommt sie häufig aus Ostnordost.",
+   "where": "1.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„besonders“ 3× innerhalb von 80 Wörtern",
+   "quote": "Sie tritt besonders in der kühleren Jahreszeit auf; im Sommer ist sie seltener und",
+   "where": "1.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Adria“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Bora ist ein kalter, trockener Wind, der in großen Teilen der Adria aus",
+   "where": "1.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Radio“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die kroatischen Küstenfunkstellen **Rijeka Radio, Split Radio und Dubrovnik Radio** verbreiten über UKW regelmäßig",
+   "where": "1.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Sendezeiten“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Angaben erfolgen ohne Gewähr; Sendezeiten und Kanäle können sich ändern und sind vor",
+   "where": "1.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Adria“ 4× innerhalb von 80 Wörtern",
+   "quote": "Der Scirocco, an der kroatischen Küste Jugo genannt, weht in der Adria vorwiegend aus",
+   "where": "1.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„südlichen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Er gehört zu einer südlichen Luftströmung; die Küstengebirge lenken den Wind in Richtung der",
+   "where": "1.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Anlaufweg“ 3× innerhalb von 80 Wörtern",
+   "quote": "Anlaufweg und Seegang",
+   "where": "1.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Seegang“ 3× innerhalb von 80 Wörtern",
+   "quote": "Anlaufweg und Seegang",
+   "where": "1.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Stärke“ 3× innerhalb von 80 Wörtern",
+   "quote": "Das ist eine Übersicht; Wind, Zuflüsse und örtliche Bedingungen verändern Stärke und Richtung.",
+   "where": "2.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Gezeiten“ 3× innerhalb von 80 Wörtern",
+   "quote": "In der nördlichen Adria beeinflussen Gezeiten und Wetter den Wasserstand.",
+   "where": "2.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„astronomischen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Wind und Luftdruck verändern den Wasserstand zusätzlich zur astronomischen Tide.",
+   "where": "2.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Pegelstand“ 3× innerhalb von 80 Wörtern",
+   "quote": "Pegelstand und Wassertiefe",
+   "where": "2.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Wasserstand“ 4× innerhalb von 80 Wörtern",
+   "quote": "In der nördlichen Adria beeinflussen Gezeiten und Wetter den Wasserstand.",
+   "where": "2.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Karten“ 3× innerhalb von 80 Wörtern",
+   "quote": "Karten und Berichtigungsstand",
+   "where": "3.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Radio“ 4× innerhalb von 80 Wörtern",
+   "quote": "Die kroatischen Küstenfunkstellen Rijeka Radio, Split Radio und Dubrovnik Radio verbreiten solche Sicherheitsinformationen über",
+   "where": "3.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Warnungen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Vor dem Auslaufen sind der Bericht für das vorgesehene Seegebiet und die zugehörigen Warnungen",
+   "where": "3.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Teilnahme“ 4× innerhalb von 80 Wörtern",
+   "quote": "Verpflichtend ist die Teilnahme für Schiffe ab 300 BRZ (Bruttoraumzahl) sowie für Fischereifahrzeuge, Traditionsschiffe",
+   "where": "3.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Radio“ 4× innerhalb von 80 Wörtern",
+   "quote": "In Kroatien verbreiten Rijeka Radio, Split Radio und Dubrovnik Radio maritime Sicherheitsinformationen über UKW;",
+   "where": "3.3"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Verkehrsrichtung“ 3× innerhalb von 80 Wörtern",
+   "quote": "Dezember 2026: Wer einen Einbahnweg benutzt, folgt der allgemeinen Verkehrsrichtung und hält sich soweit",
+   "where": "4.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„möglichst“ 3× innerhalb von 80 Wörtern",
+   "quote": "möglichst",
+   "where": "4.2"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 43 Wörtern",
+   "quote": "| Personengruppe | Für die Törnvorbereitung zu prüfen | |---|---| | EU-Bürger | Gültiger",
+   "where": "5.1"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 75 Wörtern",
+   "quote": "| Fahrt und Besatzung | Personen | Schiff | |---|---|---| | Italien–Slowenien–Kroatien ohne Drittlandsanlauf",
+   "where": "5.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Wohnsitz“ 3× innerhalb von 80 Wörtern",
+   "quote": "Wohnsitz",
+   "where": "5.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Kroatien“ 3× innerhalb von 80 Wörtern",
+   "quote": "Italien, Slowenien und Kroatien gehören zum Schengen-Raum.",
+   "where": "5.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„prüfen“ 3× innerhalb von 80 Wörtern",
+   "quote": "prüfen",
+   "where": "5.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Verfahren“ 3× innerhalb von 80 Wörtern",
+   "quote": "Verfahren",
+   "where": "5.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Nachweis“ 3× innerhalb von 80 Wörtern",
+   "quote": "Registrierung und Flagge allein sind daher kein ausreichender Nachweis, welches Zollverfahren für die Yacht",
+   "where": "5.1"
+  }
+ ]
+}

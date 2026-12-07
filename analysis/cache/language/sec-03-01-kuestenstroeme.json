@@ -1,18 +1,12 @@
 {
  "version": 2,
- "fingerprint": "4fb72647685ca5c1e1a650d8fb0bede44edecdf27b289497ac7cb7b14d5d76c8",
+ "fingerprint": "91ad0a3caa88ce30fd67d55b3b94264e90c9e105e99bc497225cef10c3991ffd",
  "model": null,
  "items": [
   {
    "kind": "repetition",
    "text": "„Stärke“ 3× innerhalb von 80 Wörtern",
    "quote": "Das ist eine Übersicht; Wind, Zuflüsse und örtliche Bedingungen verändern Stärke und Richtung.",
-   "where": "2.1"
-  },
-  {
-   "kind": "repetition",
-   "text": "„src-nga-pub“ 3× innerhalb von 80 Wörtern",
-   "quote": "src-nga-pub",
    "where": "2.1"
   }
  ]

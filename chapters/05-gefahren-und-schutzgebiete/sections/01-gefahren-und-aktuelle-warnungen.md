@@ -17,7 +17,7 @@ Gefahren aus Karten, Berichtigungen und aktuellen Warnungen auf die geplante Rou
 
 ## Kurzbeschreibung
 
-Dauerhafte und kurzfristige Gefahren, Ankerverbote und der Umgang mit aktuellen nautischen Warnnachrichten.
+Aktuelle Gefahren, Gültigkeit von Warnungen, Ankerverbote und vorübergehende Einschränkungen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,24 +25,26 @@ Vollständiger Aussagenabgleich und Korrekturschleife am 07.12.2026: research/ka
 
 ## Manuskript
 
+Stand der beschriebenen Regeln: 7. Dezember 2026.
+
 ### Kartenbild und aktuelle Lage
 
-Flachstellen, Hindernisse und Einschränkungen sind anhand der für die Route geeigneten Karten und nautischen Veröffentlichungen zu beurteilen. Hinzu kommen Gefahren, die sich kurzfristig ändern: Ein Feuer kann ausfallen, eine Tonne vertrieben werden oder eine Arbeitsstelle ein Fahrwasser einschränken. Plovput nennt solche Veränderungen ausdrücklich als Gegenstand nautischer Warnnachrichten. Sie sind zusätzlich zum Berichtigungsstand der Karte zu verfolgen. Die Bezugsquellen sind in Abschnitt 3.1 beschrieben. [@src-plovput-msi]
+Flachstellen, Hindernisse und Einschränkungen sind anhand der für die Route geeigneten Karten und nautischen Veröffentlichungen zu beurteilen. Hinzu kommen Gefahren, die sich kurzfristig ändern: Ein Feuer kann ausfallen, eine Tonne vertrieben werden oder eine Arbeitsstelle ein Fahrwasser einschränken. Solche Veränderungen sind Gegenstand nautischer Warnnachrichten. Sie sind zusätzlich zum Berichtigungsstand der Karte zu verfolgen. Die Bezugsquellen sind in Abschnitt 3.1 beschrieben.
 
-Der Standort einer Gefahr ist nur ein Teil der Meldung. Ebenso wichtig sind Art, Ausdehnung und gegebenenfalls Dauer der Einschränkung. Bei der Vorbereitung sind betroffene Wegstrecken und Ausweichmöglichkeiten zu markieren. Enthält eine Warnung eine Sperrfläche, genügt es nicht, nur ihren Mittelpunkt als Wegpunkt zu speichern. [@src-hhi-rnw]
+Der Standort einer Gefahr ist nur ein Teil der Meldung. Ebenso wichtig sind Art, Ausdehnung und gegebenenfalls Dauer der Einschränkung. Bei der Vorbereitung sind betroffene Wegstrecken und Ausweichmöglichkeiten zu markieren. Enthält eine Warnung eine Sperrfläche, genügt es nicht, nur ihren Mittelpunkt als Wegpunkt zu speichern.
 
 ### Warnnachrichten unterwegs
 
-Die kroatischen Sicherheitsmeldungen werden über Küstenfunk verbreitet. Die HHI-Webübersicht kann den Abruf vor dem Auslaufen unterstützen; der Herausgeber weist jedoch darauf hin, dass sie den Empfang der Funkwarnungen nicht ersetzt. Meldungen sind auf ihren räumlichen Bezug und ihren Gültigkeitsstand zu prüfen. Eine alte Warnung darf weder ungeprüft als aufgehoben noch ohne weiteres als weiterhin gültig behandelt werden. [@src-hhi-rnw; @src-plovput-msi]
+Die kroatischen Sicherheitsmeldungen werden über Küstenfunk verbreitet. Die HHI-Webübersicht kann den Abruf vor dem Auslaufen unterstützen; sie ersetzt den Empfang der Funkwarnungen nicht. Meldungen sind auf ihren räumlichen Bezug und ihren Gültigkeitsstand zu prüfen. Eine alte Warnung darf weder ungeprüft als aufgehoben noch ohne weiteres als weiterhin gültig behandelt werden.
 
 Bei unklaren oder widersprüchlichen Angaben sind die Verhältnisse vor der Ansteuerung bei der zuständigen Stelle zu klären. Eine Kursänderung oder ein anderer Liegeplatz ist einer Annahme über eine angeblich freie Durchfahrt vorzuziehen. Die bloße Anwesenheit anderer Boote bestätigt weder ausreichende Tiefe für das eigene Schiff noch die Zulässigkeit der Passage.
 
 ### Ankern und örtliche Einschränkungen
 
-Das kroatische Regierungsportal verweist auf Ankerverbote in entsprechend bezeichneten Karten und Veröffentlichungen des HHI. Für den gewählten Ankerplatz sind deshalb nicht nur Wassertiefe und Schutz, sondern auch ausgewiesene Verbote und die Zuständigkeit vor Ort zu prüfen. Die kroatische Sicherheitsverordnung untersagt außerdem Ankern in behördlich gesperrten Bereichen. Kabel und Leitungen sind auch im gesamten Schwojbereich freizuhalten. Der Schiffsführer bleibt für die Sicherheit des Fahrzeugs verantwortlich und muss die Anweisungen der zuständigen Hafenbehörde beachten. [@src-web-hr-nautics; @src-hr-navigation-rules-2025, Art. 53 Abs. 1–6 und 9]
+Ankerverbote sind in den dafür vorgesehenen Karten und Veröffentlichungen des HHI verzeichnet. Für den gewählten Ankerplatz sind deshalb nicht nur Wassertiefe und Schutz, sondern auch ausgewiesene Verbote und die Zuständigkeit vor Ort zu prüfen. Die kroatische Sicherheitsverordnung untersagt außerdem Ankern in behördlich gesperrten Bereichen. Kabel und Leitungen sind auch im gesamten Schwojbereich freizuhalten. Der Schiffsführer bleibt für die Sicherheit des Fahrzeugs verantwortlich und muss die Anweisungen der zuständigen Hafenbehörde beachten.
 
 Vor dem Fallenlassen des Ankers ist der gesamte benötigte Raum zu betrachten: die Lage des Schiffs, der Schwojkreis, der Verlauf der Kette und der Abstand zu Nachbarliegern. Ein freier Platz auf dem Wasser ist keine Zusage, dass der Grund dort zum Ankern freigegeben ist. Schutzgebietsregeln und Verkehrsanordnungen sind zusätzlich zu berücksichtigen.
 
 ### Veränderungen durch Arbeiten und Veranstaltungen
 
-Arbeitsstellen, Tauchereinsätze und Veranstaltungen können vorübergehende Einschränkungen verursachen. Die HHI-Warnungen nennen dafür die betroffenen Bereiche und gegebenenfalls Zeiträume oder Sperrradien. Für den Törn zählt die dann gültige Meldung; aus einer früheren Warnung lässt sich keine dauerhaft freie oder gesperrte Fläche ableiten. [@src-hhi-rnw]
+Arbeitsstellen, Tauchereinsätze und Veranstaltungen können vorübergehende Einschränkungen verursachen. Zu beachten sind die in der jeweiligen Warnung festgelegten Bereiche, Zeiträume und Sperrradien. Für den Törn zählt die dann gültige Meldung; aus einer früheren Warnung lässt sich keine dauerhaft freie oder gesperrte Fläche ableiten.
