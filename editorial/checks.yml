@@ -1,3 +1,5 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
 checks:
 - id: pr-001
   kind: analysis:fact_check
@@ -50,3 +52,54 @@ checks:
   report: editorial/initialisierung-2026-12-07.md
   note: 40 Abschnitte Bestandsaufnahme; gezielter Fachabgleich nur 7.1; Initialisierung unvollständig.
   notes: 15
+- id: pr-002
+  kind: structure
+  scope:
+  - book
+  date: '2026-12-08'
+  result: passed_with_notes
+  commit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
+  digests:
+    sec-01-01-ueberblick: sha256:6e73d7061109a8d1
+    sec-01-02-paski-zaljev-und-pag-stadt: sha256:e9f6894f02b315d0
+    sec-01-03-stara-novalja: sha256:8db9f8ea1a812ade
+    sec-01-04-rt-lun-und-paski-kanal: sha256:2c50893541691945
+    sec-01-05-ostseite-und-bora: sha256:7f439d5c3f125af7
+    sec-02-01-suedlicher-velebitski-kanal: sha256:be4c6a2ee47757a6
+    sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal: sha256:36eb8c3716d32be9
+    sec-02-03-kanal-nove-povljane: sha256:f63fa78f2f85bc50
+    sec-02-04-novsko-zdrilo: sha256:d0293db318840d9d
+    sec-02-05-novigradsko-more-und-karinsko-more: sha256:a868c6c3451ef07f
+    sec-03-01-ueberblick: sha256:09d7396f14e952a7
+    sec-03-02-kvarnericka-vrata: sha256:3bbbfa250e04c4f4
+    sec-03-03-silba-und-olib: sha256:ab7e9ce526910d0d
+    sec-03-04-premuda-und-skarda: sha256:69b6e98a8382c5e8
+    sec-03-05-ist: sha256:907fc92ac7dad462
+    sec-03-06-molat: sha256:ce284253f353a93e
+    sec-04-01-zadarski-kanal-und-ansteuerung: sha256:04a03c1a102b2c8b
+    sec-04-02-zadar: sha256:dab814d29cf09943
+    sec-04-03-kueste-noerdlich-von-zadar: sha256:eff7d076826ee63c
+    sec-05-01-ueberblick: sha256:87f4a91d971e9c15
+    sec-05-02-pasmanski-kanal: sha256:ed57a949254f827c
+    sec-05-03-biograd: sha256:dbf3002cfe47476b
+    sec-05-04-prolaz-zdrelac: sha256:2efec5fd5636051f
+    sec-05-05-rivanjski-kanal: sha256:5af64b4e85337d55
+    sec-06-01-dugi-otok: sha256:a6cb0548d090ea77
+    sec-06-02-srednji-kanal: sha256:37aa5169c926f64d
+    sec-06-03-prolaz-maknare: sha256:ea10706065ea74fd
+    sec-06-04-telascica: sha256:afdeaf416477d7dc
+    sec-07-01-ueberblick: sha256:85c0f415721084a3
+    sec-08-01-zirjanski-kanal: sha256:18362dfa5e3c3724
+    sec-08-02-vrgadski-kanal: sha256:d99323c2fa5bf969
+    sec-08-03-pirovacki-zaljev: sha256:3099fc4791bf44d9
+    sec-09-01-zufahrten-nach-sibenik: sha256:20da82144f311be2
+    sec-09-02-kanal-sveti-ante: sha256:65c4749f532081bb
+    sec-09-03-sibenik: sha256:e4660db1077ca501
+    sec-09-04-krka: sha256:3188d35b7814ccce
+    sec-10-01-rt-movar-und-hrid-mulo: sha256:3c0bc992dc5ba45e
+    sec-10-02-luka-rogoznica: sha256:2faf3bb7cae32422
+    sec-10-03-primosten: sha256:257d95e5da333ade
+    sec-10-04-blitvenica: sha256:0431cf4f5c26f7a0
+  report: editorial/ortsgliederung-2026-12-08.md
+  note: Ortsgliederung/150Fundstellen/ID-Erhalt geprüft;89Positionslücken offen, kein nautischer Faktenabgleich.
+  notes: 89

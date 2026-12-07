@@ -2,11 +2,11 @@
 id: sec-05-02-pasmanski-kanal
 number: '5.2'
 title: Pašmanski kanal
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.2 Pašmanski kanal
@@ -17,7 +17,8 @@ Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
 
 ## Kurzbeschreibung
 
-Preko, Kukljica, Pašmanski kanal mit Brücke und Tiefgangsgrenzen, Tkon.
+
+Ortsgliederung: Otočić Ostarije.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -33,5 +34,7 @@ Der Pašmanski kanal (43°56'N, 15°25'E) ist der übliche Weg mittelgroßer Sch
 - **Westdurchfahrt**, mindestens 7,8 m, meist für den Verkehr nach Süden. Untiefen bei Babac engen sie auf etwa 250 m ein; empfohlen ist höchstens 6,4 m Tiefgang.
 
 Der Grund besteht fast überall aus Sand und Muscheln. Das Wasser ist meist klar und lässt flache Stellen manchmal seichter erscheinen, als sie sind. In mehreren Dörfern an den Ufern stehen auffällige Glockentürme.
+
+### Otočić Ostarije
 
 Otočić Ostarije (43°55'N, 15°28'E) liegt dicht vor dem Festland; eine 7 m hohe befeuerte Bake steht im Flachwasser dicht SW davon.

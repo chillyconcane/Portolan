@@ -1,6 +1,6 @@
 datum: '2026-12-07'
 ausgangscommit: 81bfeeb3da260c2152259a84eb195951579006a3
-status: erster_ortsplan_keine_abgeschlossene_untergliederung
+status: ortsgliederung_umgesetzt_positionsbeschaffung_offen
 umfang: Erste explizite Lückenliste der behandelten Hafen-/Marina-/Buchtobjekte, keine bestätigte vollständige Ortsinventur.
   Technische Zwischenüberschriften in7.1 sind keine Ortsregisterpflege.
 vorhandene_orte_unveraendert:
@@ -1037,3 +1037,14 @@ pruefregeln:
 - Koordinaten ausschließlich aus geeigneten konkreten Belegen in WGS84-Dezimalgrad übernehmen; Punktzweck und Prüfstatus
   nennen. Fehlendes bleibt offen.
 - OSM-Ergänzung erst im Korrekturlauf.
+fortschreibung:
+  datum: '2026-12-08'
+  gegliederte_kapitel: 10
+  bearbeitete_abschnitte: 30
+  buch_orte: 135
+  ortszuordnungen: 150
+  textpositionen_neu_uebernommen: 33
+  positionsluecken: 89
+  begleitzuordnung: research/ortsunterabschnitte.yml
+  hinweis: 72 historische Kandidaten geprüft; bloße Erwähnungen nicht zu Leerabschnitten ausgebaut. Keine neue amtliche
+    Positionsbestätigung und kein OSM-Lauf.

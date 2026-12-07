@@ -51,3 +51,7 @@ Gesamtstand: **Initialisierung in Arbeit**. Die verbliebenen nautischen Angaben 
 ## Ortsgliederung: ausdrücklich noch offen
 
 [Ortsplan](ortsplan-2026-12-07.md) mit 72 Objekt-/Abschnittskandidaten erstellt. Die 23 bisherigen Orte bleiben unverändert. Keine vollständige Ortsuntergliederung und keine neue Koordinatenbestätigung; fachliche Identität und Abschnittszuordnung zuerst prüfen.
+
+## Fortschreibung am 8. Dezember 2026
+
+Ortsgliederung nach ausdrücklicher Freigabe kapitelweit umgesetzt: [Bericht](ortsgliederung-2026-12-08.md). Der obige Startstand „nur7.1/39unverändert“ ist historisch; nun30Abschnitte neu gegliedert. Ortsstruktur erledigt, gezielte Positionsbeschaffung und übrige Fachprüfung weiterhin offen.

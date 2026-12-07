@@ -2,11 +2,11 @@
 id: sec-09-04-krka
 number: '9.4'
 title: Krka
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 9.4 Krka
@@ -17,7 +17,8 @@ Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
 
 ## Kurzbeschreibung
 
-Kanal Sv. Ante, Stadt Šibenik, Skradin, Nationalpark Krka, Sibenski kanal.
+
+Ortsgliederung: Prokljansko jezero; ACI Marina Skradin.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,16 +30,19 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Das Wasser der Krka fließt im Nordostteil in das Becken und erzeugt den ständigen Strom zum Kanal Sveti Ante (siehe 1.4). [@src-nga-pub132-2020-stand2024, Abschn. 11.6, S. 178–179; @src-nga-pub132-2020-stand2024, Abschn. 11.5, S. 178]
 
-**Für Yachten:**
-
 - Auf der Krka gilt Rechtsfahrgebot. Die Šibenski most (D8) hat 27 m lichte Höhe, die Autobahnbrücke (A1) 56 m. Hinter Skradin endet die Fahrt an einer Straßenbrücke mit weniger als 10 m.
-- Im Prokljansko jezero liegen im N und NO zwei Untiefen, die in den gängigen Karten schlecht verzeichnet sind.
-- Die **ACI Marina Skradin** in der Uvala Rokovača, 8 sm flussaufwärts von Šibenik und 2 sm unterhalb des Skradinski buk, hat rund 150 bis 180 Plätze, bis 7 m, Muringe, UKW 17. Sie schützt bei allen Winden, nur starker Jugo macht kleine Wellen.
-- In Šibenik liegt die **D-Marin Mandalina**, ausgelegt auch für Superyachten; dazu kommen die Marinas Solaris und Zaton.
 
 **Für Yachten:** Die Krka ist bis Skradin befahrbar, im Fahrwasser rund 7 m tief. Auf dem Fluss fährt man rechts und höchstens 5 kn. Die Autobahnbrücke vor Skradin hat 56 m Durchfahrtshöhe; eine Straßenbrücke kurz hinter Skradin mit unter 10 m beendet die Fahrt. Die Parkkarte schließt das Boot von Skradin zum Skradinski buk ein.
 
 Die Preisliste des Nationalparks für 2027 kennt keine Gebühr für private Boote; bezahlt wird der Eintritt je Person. Erwachsene zahlen 2027 von Jänner bis März sowie im November und Dezember 7 €, im April, Mai und Oktober 20 € und von Juni bis September 40 € (ab 15 Uhr 30 €). Das Boot zum Skradinski buk fährt vom 1. April bis 31. Oktober.
+
+### Prokljansko jezero
+
+Im Prokljansko jezero liegen im N und NO zwei Untiefen, die in den gängigen Karten schlecht verzeichnet sind.
+
+### ACI Marina Skradin
+
+Die **ACI Marina Skradin** in der Uvala Rokovača, 8 sm flussaufwärts von Šibenik und 2 sm unterhalb des Skradinski buk, hat rund 150 bis 180 Plätze, bis 7 m, Muringe, UKW 17. Sie schützt bei allen Winden, nur starker Jugo macht kleine Wellen.
 
 ### Für die Recherche verwendete Quellen
 

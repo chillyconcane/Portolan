@@ -12,10 +12,10 @@ Den Übergang nach Mitteldalmatien beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 10.1 | Rt Movar und Hrid Mulo | `approved` |
-| 10.2 | Luka Rogoznica | `approved` |
-| 10.3 | Primošten | `approved` |
-| 10.4 | Blitvenica | `approved` |
+| 10.1 | Rt Movar und Hrid Mulo | `revision` |
+| 10.2 | Luka Rogoznica | `revision` |
+| 10.3 | Primošten | `revision` |
+| 10.4 | Blitvenica | `revision` |
 
 ## Kapitelstatus
 

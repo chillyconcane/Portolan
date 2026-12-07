@@ -2,11 +2,11 @@
 id: sec-08-03-pirovacki-zaljev
 number: '8.3'
 title: Pirovački zaljev
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 8.3 Pirovački zaljev
@@ -17,7 +17,8 @@ Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
 
 ## Kurzbeschreibung
 
-Murter, Jezera, Tisno mit Brücke, Vodice, Vrgadski kanal.
+
+Ortsgliederung: Tisno – Brücke und Liegeplätze; ACI Marina Jezera; Weitere Marinas auf Murter und am Festland; Vodice – Einfahrt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -33,16 +34,25 @@ Der Pirovački zaljev (43°50'N, 15°37'E) ist eine fast geschlossene Bucht zwis
 - Das Dorf Pirovac am Nordostufer hat einen kleinen Hafen.
 - Große Schiffe ankern außerhalb, etwa 0,7 sm nördlich von Artica auf 30 m, Schlick.
 
-**Für Yachten:**
+[QUELLE PRÜFEN: Öffnungszeiten der Brücke Tisno im laufenden Jahr]
 
-- Die Klappbrücke von **Tisno** verbindet Murter mit dem Festland. Sie öffnet zweimal am Tag, morgens um 9 Uhr und am Abend, jeweils für 20 bis 30 Minuten; die Abendzeit geben die Quellen mit 17 bzw. 18 Uhr an. Am Steg SO der Brücke liegt man an Muringen auf 0,5 bis 3 m. [@src-nga-pub132-2020-stand2024, Abschn. 11.6, S. 178–179]
-- **ACI Marina Jezera** an der Südostküste von Murter, gut 1 sm südlich der Brücke: rund 225 Plätze bis 20 m, bis 3 m, UKW 17, Tel. +385 22 439 295. Das Inselchen Školjić hält den Ostwind ab.
-- Weitere Marinas sind Hramina und Betina auf Murter, Pirovac, Tribunj und ACI Vodice.
-- In der Einfahrt von **Vodice** liegt eine Untiefe, die man nur an Steuerbord runden kann; nachts bezeichnet sie der Dunkelsektor des Hafenfeuers.
+### Tisno – Brücke und Liegeplätze
+
+Die Klappbrücke von **Tisno** verbindet Murter mit dem Festland. Sie öffnet zweimal am Tag, morgens um 9 Uhr und am Abend, jeweils für 20 bis 30 Minuten; die Abendzeit geben die Quellen mit 17 bzw. 18 Uhr an. Am Steg SO der Brücke liegt man an Muringen auf 0,5 bis 3 m. [@src-nga-pub132-2020-stand2024, Abschn. 11.6, S. 178–179]
 
 **Für Yachten:** Die Klappbrücke von Tisno öffnet in der Saison zuletzt täglich um 9 und um 18 Uhr für je 20 Minuten; außerhalb der Saison nach älteren Angaben nur montags und freitags um 9 Uhr. Unter der Brücke ist es 2,4 m tief. Die Zeiten haben sich in den letzten Jahren mehrmals geändert.
 
-[QUELLE PRÜFEN: Öffnungszeiten der Brücke Tisno im laufenden Jahr]
+### ACI Marina Jezera
+
+**ACI Marina Jezera** an der Südostküste von Murter, gut 1 sm südlich der Brücke: rund 225 Plätze bis 20 m, bis 3 m, UKW 17, Tel. +385 22 439 295. Das Inselchen Školjić hält den Ostwind ab.
+
+### Weitere Marinas auf Murter und am Festland
+
+Weitere Marinas sind Hramina und Betina auf Murter, Pirovac, Tribunj und ACI Vodice.
+
+### Vodice – Einfahrt
+
+In der Einfahrt von **Vodice** liegt eine Untiefe, die man nur an Steuerbord runden kann; nachts bezeichnet sie der Dunkelsektor des Hafenfeuers.
 
 ### Für die Recherche verwendete Quellen
 

@@ -2,11 +2,11 @@
 id: sec-10-02-luka-rogoznica
 number: '10.2'
 title: Luka Rogoznica
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 10.2 Luka Rogoznica
@@ -17,7 +17,8 @@ Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
 
 ## Kurzbeschreibung
 
-Primošten, Luka Rogoznica als Schutzhafen, Rt Movar, Rt Kremik, Blitvenica.
+
+Ortsgliederung: Marina Frapa.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -34,3 +35,7 @@ Die Luka Rogoznica (43°31'N, 15°58'E) ist eine von Land umschlossene Bucht zwi
 - Größere Schiffe ankern im Ostteil etwa 0,3 sm östlich des Orts auf 25 bis 30 m, Schlick und Seegras.
 - In der Einfahrt und im Westteil der Bucht ist Ankern verboten.
 - Der Hafen hört nach der Vorlage UKW-Kanal 10 und 16 ab (Stand 2011).
+
+### Marina Frapa
+
+Die **Marina Frapa** liegt in der Bucht Soline gegenüber dem Ort Rogoznica: 462 Plätze an zehn Stegen, auch für Yachten über 40 m, UKW 11 und 17, Tel. +385 22 559 900, mit Tankstelle. Bojen liegen hinter dem zehnten Steg an der Einfahrt.

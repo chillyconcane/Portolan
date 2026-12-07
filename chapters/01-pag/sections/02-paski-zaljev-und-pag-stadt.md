@@ -2,11 +2,11 @@
 id: sec-01-02-paski-zaljev-und-pag-stadt
 number: '1.2'
 title: Paški zaljev und Pag-Stadt
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 1.2 Paški zaljev und Pag-Stadt
@@ -17,7 +17,8 @@ Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
 
 ## Kurzbeschreibung
 
-Hafen Pag, Novalja, Paška vrata, Bora an der Nordostseite.
+
+Ortsgliederung: Paški zaljev; Pag-Stadt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,7 +28,12 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
+### Paški zaljev
+
 Der Paški zaljev (44°28'N, 15°01'E) an der Ostseite der Insel ist eine große Bucht mit gutem Schutz. Die Einfahrt liegt 11,5 sm NW der Ostausfahrt der Ljubačka vrata, dicht südlich von Rt Kristofor. Das steile Kap trägt ein Leuchtfeuer; flache Felsen reichen 0,4 sm südlich davon. Im Fahrwasser der Einfahrt ist es 20 bis 57 m tief, an seiner Ostseite westlich von Rt Kristofor liegt eine Untiefe mit 10,4 m. [@src-nga-pub132-2020-stand2024, Abschn. 11.20, S. 184]
+
+
+### Pag-Stadt
 
 ![](bild:img-04-01-pag-stadt-abschnittsuebersicht)
 

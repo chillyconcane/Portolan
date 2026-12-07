@@ -131,10 +131,10 @@ befunde:
   abschnitt: book
   art: aufbau
   schweregrad: wesentlich
-  befund: 23 vorhandene Buch-Orte decken die zahlreichen eigenständig behandelten Häfen/Marinas nicht vollständig
-    ab; konkrete Unterabschnittszuordnung fehlt.
-  richtung: Bestehende IDs erhalten; Ortsabdeckung, Unterüberschriften, Positionen und offene Positionslücken systematisch
-    ergänzen. Kein OSM-Lauf in der Initialisierung.
+  befund: 'Ortsgliederung am 8. Dezember 2026 in allen zehn Kapiteln umgesetzt: 135 Orte und150genaue Überschriftenzuordnungen.
+    89objektspezifische Positionslücken bleiben offen;33weitere Buchtextpositionen übernommen, nicht neu bestätigt.'
+  richtung: 'Strukturteil erledigt. Fehlende Positionsbelege gezielt beschaffen; vorhandene Textpositionen fachlich
+    gegenprüfen. Bericht: editorial/ortsgliederung-2026-12-08.md.'
   status: offen
   quelle: editorial/initialisierung-2026-12-07.md
 - id: b-016

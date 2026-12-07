@@ -2,11 +2,11 @@
 id: sec-10-04-blitvenica
 number: '10.4'
 title: Blitvenica
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 10.4 Blitvenica
@@ -28,14 +28,6 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 ## Manuskript
 
 Otočić Blitvenica (43°37'N, 15°35'E) ist das südwestliche, äußerste Glied der Inseln, Felsen und Riffe vor dem Festland in der Zufahrt nach Šibenik und trägt ein Leuchtfeuer auf einem auffälligen 21 m hohen Turm. [@src-nga-pub132-2020-stand2024, Abschn. 11.6, S. 178–179; @src-nga-pub132-2020-stand2024, Abschn. 11.7, S. 179]
-
-**Für Yachten:**
-
-- Die große Marina in der Luka Peleš ist die **Marina Kremik**: 393 Plätze bis 25 m, UKW 17, Tel. +385 22 570 068, mit Tankstelle. [@src-nga-pub132-2020-stand2024, Abschn. 11.4, S. 178]
-- **Primošten** ist von April bis Oktober Einklarierungshafen. Bei starkem Südwest meidet man den Hafen und geht nach Kremik.
-- Die **Marina Frapa** liegt in der Bucht Soline gegenüber dem Ort Rogoznica: 462 Plätze an zehn Stegen, auch für Yachten über 40 m, UKW 11 und 17, Tel. +385 22 559 900, mit Tankstelle. Bojen liegen hinter dem zehnten Steg an der Einfahrt.
-
-**Für Yachten:** Primošten hat keinen Fährhafen für Autos, nur kleine Passagierboote legen hier an. Fähren nach Italien fahren ab Split und Zadar. Bei starkem Südwest liegt man in der Marina Kremik, 2 sm SSO, besser (393 Plätze, UKW 17).
 
 ### Quellen
 

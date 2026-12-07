@@ -17,7 +17,8 @@ Kornatenarchipel, Nationalpark und örtliche Nutzungsgrenzen unterscheiden.
 
 ## Kurzbeschreibung
 
-Kornatenarchipel, Nationalpark, Gebühren nach Bootslänge und Abgrenzung der Marina Žut.
+
+Ortsgliederung: Kornat und Prolaz Proversa; Nationalpark Kornati und ACI Marina Piškera; ACI Marina Žut.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,7 +28,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-### Revier und Verkehr
+### Kornat und Prolaz Proversa
 
 Kornat liegt mit mehreren auffälligen Gipfeln südöstlich von Dugi otok. Der enge Prolaz Proversa trennt beide Inseln; Inselchen und Untiefen versperren ihn teilweise, er eignet sich nur für kleine Fahrzeuge. Südwestlich von Kornat liegen zahlreiche Inseln und Inselchen. Nach der Vorlage sind sie und die Durchfahrten zwischen ihnen nur für ortskundige kleine Fahrzeuge und Küstenschiffe von Bedeutung (Stand 2011).
 
@@ -37,7 +38,7 @@ In den Kanälen zwischen Kornat und Dugi otok im Westen und Pašman und Ugljan i
 
 Der Küstenstrom läuft mit 0,4 bis 0,5 kn etwa 9 sm vor Dugi otok und Kornat nach NW.
 
-### Nationalpark und Gebühren
+### Nationalpark Kornati und ACI Marina Piškera
 
 Der Nationalpark umfasst 89 Inseln, Inselchen und Riffe. Wer innerhalb der Grenze fährt, braucht eine Karte; ihr Preis richtet sich nach Bootslänge und Saison, und im Park selbst kostet sie etwa doppelt so viel wie im Voraus. Zu kaufen ist sie online, beim Parkbüro in Murter, in Marinas, bei Charterfirmen und Agenturen zwischen Zadar und Primošten. Die Karte gilt für die Bojen in den ausgewiesenen Buchten; die Nutzung von Restaurantbojen und ihre Kosten sind gesondert mit dem Betreiber zu klären. Die ACI Marina Piškera liegt innerhalb des Nationalparks, die ACI Marina Žut außerhalb seiner Grenzen. Für Telašćica (Abschnitt 6.4) ist eine eigene oder eine für beide Parks gültige Kombikarte erforderlich.
 
