@@ -76,6 +76,7 @@ typesetting:
   toc: true
   toc_depth: 1
 structure:
+  subsections: true
   chapters:
   - id: ch-01-ostkueste-istriens-rabac-und-plomin
     title: 'Ostküste Istriens: Rabac und Plomin'
