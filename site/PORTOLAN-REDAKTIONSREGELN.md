@@ -23,6 +23,12 @@ Historische Kopien in einzelnen Buchbranches ersetzen die aktuelle zentrale Fass
 - Ausgangsdaten elektronisch auf relevante Quellbilder prüfen; Originale und Herkunft erhalten, Dateinamen und Metadaten eindeutig zuordnen und bestehende Bildaufträge abgleichen.
 - Interessante Forenbereiche bereits während der Initialrecherche vormerken, auch ohne einen verwendeten Einzelbeitrag. Konkrete Funde dokumentieren, am Buchstand vergleichen und fachlich gegenprüfen; Buchübernahme bleibt ein eigener Freigabeschritt.
 
+## E-Mail-Versand für Portolan
+
+- Für sämtliche ausgehenden E-Mails zu Portolan immer `portolan.loepew@gmail.com` als Absender verwenden, auch für Antworten und Weiterleitungen.
+- Vor dem Versand prüfen, dass genau diese Adresse als verbundenes Konto oder bestätigte Absenderadresse verfügbar ist, und sie ausdrücklich als Absender setzen. Fehlt sie, nicht mit einer anderen Adresse senden; die fehlende Verbindung melden.
+- Diese Absenderregel ersetzt keinen erforderlichen ausdrücklichen Versandauftrag.
+
 ## Zentrale Queues
 
 | Aufgabe | Dauerhafter Einstieg |
