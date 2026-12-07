@@ -11,3 +11,8 @@ Struktur: bestanden für die neu festgelegte Darstellung als Schengen-orientiert
 Faktenprüfung des vollständigen Kapitels: weiterhin unvollständig. Ein fortgeführter Befund zum aktuellen konsolidierten Rechtsstand sowie nationalen Schiffs-, Zoll- und Hafenverfahren bleibt offen. Die gezielt gewünschte Systematik ist umgesetzt und anhand der dokumentierten Quellen geprüft; der Befund bezeichnet keine festgestellte falsche Einreisevorschrift im Manuskript.
 
 Offene Befunde: 1 (fachlich). Keine formalen Abschlüsse, Übernahme oder Veröffentlichung.
+
+
+## Fortschreibung des nationalen Abgleichs
+
+Aktuell: kapitel-5-nationaler-abgleich-2026-12-07.md. Der frühere pauschale Restbefund ist nun in sechs konkrete Verfahrens-/Quellenlücken gegliedert; keine sechs neu festgestellten Sachfehler. Bestätigte Präzisierungen eingearbeitet, Gesamtprüfung weiterhin unvollständig.

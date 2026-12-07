@@ -21,7 +21,7 @@ Schengen-Raum und Außengrenzen, Staatsangehörigkeit und Aufenthaltsrecht der C
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Schengen-Systematik überarbeitet am 07.12.2026; Belege und Grenzen: research/kapitel-5-schengen-2026-12-07.md. Aktuelle Prüfung: editorial/kapitel-5-schengen-nachpruefung-2026-12-07.md.
+Schengen-Systematik überarbeitet am 07.12.2026; Belege und Grenzen: research/kapitel-5-schengen-2026-12-07.md. Nationaler Ergänzungsabgleich: research/kapitel-5-nationaler-abgleich-2026-12-07.md. Aktuelle Prüfung: editorial/kapitel-5-nationaler-abgleich-2026-12-07.md.
 
 ## Manuskript
 
@@ -55,6 +55,8 @@ Die Schiffsunterlagen werden getrennt von den Personendokumenten vorbereitet. Da
 
 Auch der Zollstatus des Schiffs ist eine eigene Frage. Der Unionszollkodex unterscheidet Unionswaren und Nicht-Unionswaren; diese Einteilung ist keine Einteilung nach der Staatsangehörigkeit der Crew. Registrierung und Flagge allein sind daher kein ausreichender Nachweis, welches Zollverfahren für die Yacht gilt. Vor einer Ein- oder Wiedereinreise sind der Zollstatus und die gegebenenfalls erforderlichen Nachweise oder Verfahren mit der zuständigen Zollbehörde zu klären. Eine vorübergehende Verwendung ist ein eigenes Zollverfahren und folgt nicht automatisch aus dem persönlichen Schengen-Aufenthaltsrecht. [@src-ucc-2013, Art. 5 Nr. 22–24 und Art. 250]
 
+Bei der vorübergehenden Verwendung einer außerhalb des EU-Zollgebiets registrierten Yacht ist außerdem die Ansässigkeit zu prüfen. Die zugrunde liegende EU-Regelung unterscheidet den Ort der Registrierung, die Ansässigkeit des Registrierungshalters und die des Nutzers; für Personen mit gewöhnlichem Wohnsitz im EU-Zollgebiet bestehen besondere Voraussetzungen und Ausnahmen. Ein EU-Bürger mit Wohnsitz außerhalb des Zollgebiets und ein Drittstaatsangehöriger mit Wohnsitz innerhalb können deshalb zollrechtlich unterschiedlich zu beurteilen sein. Aus dem Pass oder der Flagge allein lässt sich keine Berechtigung zur abgabenfreien Nutzung ableiten. Vor der Übernahme oder Nutzung einer solchen Yacht sind der konkrete Fall und der aktuelle Rechtsstand mit der Zollbehörde zu klären. [@src-eu-temp-admission-2015, Art. 212 und 214–216]
+
 Für die Vorbereitung ergeben sich daraus getrennte Fragen:
 
 | Fahrt und Besatzung | Personen | Schiff |
@@ -69,11 +71,15 @@ Eine Crewliste hält die Personen und ihre Dokumente zusammen; die Schiffsmappe 
 
 Vor einer Landesgrenze muss feststehen, wo und wie erforderliche Ankunfts- und Abfahrtsmeldungen erfolgen. Dazu gehören die zuständige Stelle, der geeignete Anlaufhafen, Erreichbarkeit und gegebenenfalls verlangte Vorabmeldungen. Ein gebuchter Marinaplatz beantwortet diese Fragen nicht automatisch. Bei einer geänderten Route sind auch die Formalitäten neu zu prüfen.
 
-Für Italien, Slowenien und Kroatien bilden die oben beschriebenen Schengen-Regeln die gemeinsame Grundlage der Personeneinreise. Die zuständigen Hafen- und Seebehörden bleiben für örtliche Verfahren gesondert einzubeziehen, in Italien etwa die Capitaneria di porto. Das Koper-VTS-Handbuch behandelt Verkehrs- und Meldeverfahren im VTS-Gebiet; es ersetzt keine persönlichen Einreisevoraussetzungen. Ergänzende Seglerdienste wie Noonsite können Anlaufstellen nennen, ihre Leserberichte belegen aber kein allgemein gültiges Verfahren. [@src-si-entry; @src-si-maritime; @src-koper-vts-manual; @src-noonsite-italy]
+Für Italien, Slowenien und Kroatien bilden die oben beschriebenen Schengen-Regeln die gemeinsame Grundlage der Personeneinreise. Die zuständigen Hafen- und Seebehörden bleiben für örtliche Verfahren gesondert einzubeziehen, in Italien etwa die Capitaneria di porto. Das Koper-VTS-Handbuch behandelt Verkehrs- und Meldeverfahren im VTS-Gebiet; es ersetzt keine persönlichen Einreisevoraussetzungen. Sloweniens Seeverwaltung beschreibt daneben das Maritime National Single Window als Portal für Schiffsankunfts- und Abfahrtsdaten. Aus dieser allgemeinen Dienstbeschreibung folgt noch keine Meldepflicht jeder privaten Yacht; Anwendungsbereich und eigener Meldeweg sind gesondert zu klären. Ergänzende Seglerdienste wie Noonsite können Anlaufstellen nennen, ihre Leserberichte belegen aber kein allgemein gültiges Verfahren. [@src-si-entry; @src-si-maritime; @src-koper-vts-manual; @src-noonsite-italy; @src-si-mnsw]
 
 ### Kroatische Unterlagen und Verfahren
 
-Das kroatische Seeministerium veröffentlicht nautische Informationen und eine Liste anerkannter Befähigungsnachweise. Vor dem Törn muss geprüft werden, ob die vorhandenen Nachweise für das eigene Fahrzeug und dessen Nutzung ausreichen. Das Regierungsportal beschreibt außerdem e-Nautika als Dienst für die Meldung einer erneuten Ankunft eines ausländischen Fahrzeugs und für die Bescheinigung über bestimmte Gebühren. Daraus ergibt sich keine Befreiung von anderen Anforderungen an Personen oder Schiff. [@src-hr-nautics-guidance; @src-web-hr-nautics]
+Die auf der Ministeriumsseite verlinkte Liste anerkannter Befähigungsnachweise unterscheidet Aussteller, Nachweis und erlaubten Einsatz. Ihr ausdrücklicher Anwendungsbereich ist das Führen kroatisch beflaggter Boote und Yachten. Sie ist daher für eine kroatische Charteryacht anders einzuordnen als für ein fremd beflaggtes eigenes Schiff. Nicht die Staatsangehörigkeit der Crew allein, sondern der konkrete Nachweis, die Flagge und der erlaubte Nutzungsumfang sind abzugleichen. Die hier geprüfte Liste trägt im Dateinamen den Stand 21. Mai 2026. [@src-hr-recognised-certificates-2026]
+
+Für fremd beflaggte Boote und Yachten nennt das kroatische Seeministerium eine eigene Vorgabe: Wer das Fahrzeug führt, muss einen dafür berechtigenden Befähigungsnachweis besitzen. Verlangt das Recht des Flaggenstaats keinen solchen Nachweis, verweist das Ministerium auf einen nach kroatischen Vorschriften ausgestellten Nachweis. Diese Frage ist von der persönlichen Einreiseberechtigung des Skippers und der übrigen Crew zu trennen. [@src-hr-nautics-guidance]
+
+Für eNautika veröffentlicht das Ministerium eine Anleitung zum jährlichen Verlängern der Vignette. Sie beschreibt auch einen Anmeldeweg für EU-Bürger ohne Wohnsitz in Kroatien. Die Zugangsmöglichkeit zu diesem Dienst ist keine Einreiseerlaubnis und belegt nicht, dass bei einem erstmaligen oder anders gelagerten Anlauf sämtliche Meldungen online erledigt werden können. Anwendbares Verfahren und gegebenenfalls weitere Meldungen sind vor dem Törn zu prüfen. [@src-hr-enautika-renewal-2024]
 
 Online erledigte Zahlungen und Bestätigungen sollten so aufbewahrt werden, dass sie bei einer Kontrolle verfügbar sind. Der Abruf einer Informationsseite oder die Installation einer Anwendung ersetzt keine vorgeschriebene Meldung.
 

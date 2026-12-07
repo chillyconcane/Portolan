@@ -1,6 +1,6 @@
 ---
-source_commit: 1a987422c7f40878b4c410bd69a4aaefb6bfb4a3
-source_digest: b2d69404c56d49ea0c786f7c7354766e1fe4b2310870d2f8c23788dabae268cf
+source_commit: 0d58162921bd92a8dddbc10b621486bd515f7d8e
+source_digest: d32be23cd51c09c77142d942f04699cfe8c129ba17008c50af9ecc6d750cdec0
 ---
 
 # Das Revier im Überblick
@@ -18,3 +18,5 @@ Kapitel 5 nach Schengen-Systematik vereinheitlicht: Italien/Slowenien/Kroatien g
 Gesamtlektorat mit Korrekturfortschreibung 07.12.2026: b-003/b-004/b-005 in Kapitel 3–5 umgesetzt; alle drei Kapitel vollständig nachgeprüft, keine offenen redaktionellen Befunde dort. Zwei mittlere Vorschläge in Kapitel 1 bleiben offen (Schlussabsatz 1.1 straffen, Dopplungen 1.2/2.2 bündeln). Die frühere wesentliche Einstufung von 1.1 war zu streng und wurde berichtigt; Inhalt richtig, kein Sachfehler. Gesamtlektorat nun mit Hinweisen. Kapitel 5 behält die getrennte fachliche Quellenlücke. Keine Kapitel-1/2-Manuskriptänderungen, formalen Abschlüsse oder Veröffentlichung.
 
 Die frühere Fehlereinstufung von „Ausrüstungsliste“ wurde als redaktionelle Präzisierung berichtigt; Fachausdruck korrekt, keine negative Auswirkung auf das Sprachurteil.
+
+Nationaler Kapitel-5-Abgleich ergänzt: sechs konkrete fachliche Restpunkte statt eines pauschalen Befunds, keine sechs neuen Sachfehler. Bestätigte Unterscheidungen zu kroatischen Befähigungen/Flagge, eNautika-Jahresverlängerung und Zoll-Ansässigkeit eingearbeitet; Gesamtprüfung weiterhin nicht vollständig möglich. Aktueller Bericht editorial/kapitel-5-nationaler-abgleich-2026-12-07.md.

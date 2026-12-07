@@ -1,6 +1,6 @@
 {
  "version": 2,
- "fingerprint": "50c187e3f9a19d568dfa7c81d40c8e2b1764a06b58d4c3cc4ee483906f96f6e5",
+ "fingerprint": "c842b8b720a1f9762028b19f552ba05bf9a5869ba8a3f799e63afd358257aa89",
  "model": null,
  "items": [
   {
@@ -17,6 +17,12 @@
   },
   {
    "kind": "repetition",
+   "text": "„Wohnsitz“ 3× innerhalb von 80 Wörtern",
+   "quote": "Wohnsitz",
+   "where": "5.1"
+  },
+  {
+   "kind": "repetition",
    "text": "„Kroatien“ 3× innerhalb von 80 Wörtern",
    "quote": "Italien, Slowenien und Kroatien gehören zum Schengen-Raum.",
    "where": "5.1"
@@ -29,8 +35,8 @@
   },
   {
    "kind": "repetition",
-   "text": "„Verfahren“ 3× innerhalb von 80 Wörtern",
-   "quote": "Verfahren",
+   "text": "„Nachweis“ 3× innerhalb von 80 Wörtern",
+   "quote": "Registrierung und Flagge allein sind daher kein ausreichender Nachweis, welches Zollverfahren für die Yacht",
    "where": "5.1"
   }
  ]

@@ -1908,3 +1908,67 @@ checks:
   report: editorial/kapitel-5-schengen-nachpruefung-2026-12-07.md
   note: Schengen-Systematik umgesetzt, gesamtes Kapitel geprüft; fachliche Restlücke konkretisiert, Quellenstand siehe Bericht.
   notes: 1
+- id: pr-133
+  kind: analysis:language
+  scope:
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '10:37'
+  commit: 0d58162921bd92a8dddbc10b621486bd515f7d8e
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:f80499b905e382e8
+  report: analysis/language/run-014.md
+  run: run-014
+- id: pr-134
+  kind: structure
+  scope:
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-07'
+  result: passed
+  time: '10:38'
+  commit: 0d58162921bd92a8dddbc10b621486bd515f7d8e
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:f80499b905e382e8
+  report: editorial/kapitel-5-nationaler-abgleich-2026-12-07.md
+  note: Nationaler Abgleich tatsächlich durchgeführt; sechs konkretisierte fachliche Restlücken statt pauschaler Vollprüfung. Gesamtes Kapitel redaktionell nachgeprüft.
+  notes: 6
+- id: pr-135
+  kind: language
+  scope:
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-07'
+  result: passed
+  time: '10:38'
+  commit: 0d58162921bd92a8dddbc10b621486bd515f7d8e
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:f80499b905e382e8
+  report: editorial/kapitel-5-nationaler-abgleich-2026-12-07.md
+  note: Nationaler Abgleich tatsächlich durchgeführt; sechs konkretisierte fachliche Restlücken statt pauschaler Vollprüfung. Gesamtes Kapitel redaktionell nachgeprüft.
+  notes: 6
+- id: pr-136
+  kind: proofreading
+  scope:
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-07'
+  result: passed
+  time: '10:38'
+  commit: 0d58162921bd92a8dddbc10b621486bd515f7d8e
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:f80499b905e382e8
+  report: editorial/kapitel-5-nationaler-abgleich-2026-12-07.md
+  note: Nationaler Abgleich tatsächlich durchgeführt; sechs konkretisierte fachliche Restlücken statt pauschaler Vollprüfung. Gesamtes Kapitel redaktionell nachgeprüft.
+  notes: 6
+- id: pr-137
+  kind: analysis:fact_check
+  scope:
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-07'
+  result: incomplete
+  time: '10:38'
+  commit: 0d58162921bd92a8dddbc10b621486bd515f7d8e
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:f80499b905e382e8
+  report: editorial/kapitel-5-nationaler-abgleich-2026-12-07.md
+  note: Nationaler Abgleich tatsächlich durchgeführt; sechs konkretisierte fachliche Restlücken statt pauschaler Vollprüfung. Gesamtes Kapitel redaktionell nachgeprüft.
+  notes: 6

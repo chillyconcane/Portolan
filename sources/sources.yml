@@ -1066,3 +1066,64 @@ references:
     und Fachtext gelesen. SHA-256 der übertragenen Antwort 58c68a002dd7ebfcccd6d51f87e72a6a9b973b6e5a91eaf3646975d881a72f76.
   gw:
     kind: web
+
+- id: src-hr-recognised-certificates-2026
+  type: webpage
+  title: Recognised certificates for operating Croatian flag boats and yachts
+  URL: https://mmpi.gov.hr/UserDocsImages/dokumenti/MORE/More%205_26/TABLICE%20MoU%20HR-EN%2021-5_26/TBL-%20MoU%20ENG%2021-5_26.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Auf der Ministeriumsseite aktuell verlinkte Liste, Dateistand 21.5.2026. Kopf/Geltungsbereich
+    und Unterschiede der Berechtigungen geprüft; keine Vollprüfung sämtlicher Länderzeilen.
+    SHA-256 der übertragenen Antwort a8c32a77dc5f2ffefac493b4dbf06b21e2ee69fc9062b8d5a4a97e2df3b226e8.
+  gw:
+    kind: web
+
+- id: src-hr-enautika-renewal-2024
+  type: webpage
+  title: Buy vignette online – Annual Renewal
+  URL: https://mmpi.gov.hr/UserDocsImages/dokumenti/MORE/More%207_24/eNautikaENG%2019-7_24.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Ministeriums-PDF im Verzeichnis Juli 2024, weiterhin auf der Nautikseite verlinkt;
+    erste Seite per OCR gelesen. Keine Bestätigung sämtlicher heutigen Funktionen
+    oder eines Erstanlaufverfahrens. SHA-256 der übertragenen Antwort 2f96d57da0f5fd1cbdc6b3963dce024017f2dad3a446af297e5837826e1b3e94.
+  gw:
+    kind: web
+
+- id: src-si-mnsw
+  type: webpage
+  title: Maritime National Single Window
+  URL: https://www.gov.si/en/registries/services/mnsw/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Direkt gelesene Dienstbeschreibung der Seeverwaltung. Keine allgemeine Meldepflicht
+    jeder privaten Sportyacht aus der Portalbeschreibung abgeleitet. SHA-256 der übertragenen
+    Antwort 090d9104d6c01236d8e84c9a90327e2ea1535a515184f3253ac45d66c3cd6a35.
+  gw:
+    kind: web
+
+- id: src-eu-temp-admission-2015
+  type: legislation
+  title: Delegated Regulation (EU) 2015/2446 – Temporary admission of means of transport
+  URL: https://web.archive.org/web/20240411230330id_/https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32015R2446
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Originalfassung 2015, Archivabruf 11.4.2024. Art. 212, 214–216 als Grundlage
+    der Unterscheidung Registrierung/Ansässigkeit/Nutzung gelesen; keine vollständige
+    Rechtskonsolidierung Dezember 2026 oder allgemeine Frist daraus behauptet. SHA-256
+    der übertragenen Antwort be17452ea529ae5a9803418d4097f3427eb473f37abb7356b8492711f3537f6d.
+  gw:
+    kind: web

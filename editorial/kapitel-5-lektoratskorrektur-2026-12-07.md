@@ -16,3 +16,8 @@ Keine Drucklayoutprüfung, formalen Abschlüsse, Übernahme oder Veröffentlichu
 ## Fortschreibung der Schengen-Systematik
 
 Kapitel inzwischen nach Fahrtverlauf/Schengen-Raum, individuellem Crewstatus und getrennten Schiffs-/Zollfragen überarbeitet. Aktuelle Prüfung: kapitel-5-schengen-nachpruefung-2026-12-07.md. Keine neue pauschale Faktenfreigabe.
+
+
+## Fortschreibung des nationalen Abgleichs
+
+Aktuell: kapitel-5-nationaler-abgleich-2026-12-07.md. Der frühere pauschale Restbefund ist nun in sechs konkrete Verfahrens-/Quellenlücken gegliedert; keine sechs neu festgestellten Sachfehler. Bestätigte Präzisierungen eingearbeitet, Gesamtprüfung weiterhin unvollständig.
