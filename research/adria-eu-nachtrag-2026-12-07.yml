@@ -1,0 +1,19 @@
+datum: '2026-12-07'
+ausgangscommit: ca00a778bce34a8e12bd975c4000ee8412f4d820
+abschnitt: sec-06-01-laenderbezogener-abgleich
+belege:
+- quelle: src-eu-ucc-da-consolidated-20261101
+  fundstelle: Art. 136,139,141,163,165 und 212–218
+  sha256_original: cfe0124d783299031111ce4c7761a1ba22de416fec1a4aa4a0b16a6d67958878
+  aussagen: EU-Zollbedingungen/Nutzer und Schengen-Verfahren in Abschnitt5.1; örtliche
+    nationale Verfahren gesondert.
+- quelle: src-eu-schengen-consolidated-20251012
+  fundstelle: Art.5 und Anhang VI3.2.4–3.2.6
+  sha256_original: 9344f352ed015209070f69591141a8fe415cb942c77a424a6c2bba5ce4e8426b
+  aussagen: EU-Zollbedingungen/Nutzer und Schengen-Verfahren in Abschnitt5.1; örtliche
+    nationale Verfahren gesondert.
+- quelle: src-ec-pleasure-craft-guidance
+  fundstelle: PDF1,7,13–15; Fragen16–21/26
+  sha256_original: beb51794793a5289507d4913a8db9c745198c3709eac5e045a88b19b5295b5f6
+  aussagen: EU-Zollbedingungen/Nutzer und Schengen-Verfahren in Abschnitt5.1; örtliche
+    nationale Verfahren gesondert.

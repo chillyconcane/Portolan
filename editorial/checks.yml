@@ -2501,3 +2501,26 @@ checks:
     sec-06-01-laenderbezogener-abgleich: sha256:0ffb5d1884625aee
   report: editorial/adria-restpunkte-2026-12-07.md
   note: Manuelle vollständige Lektüre von Abschnitt 5.1; keine automatische Grammatikprüfung.
+- id: pr-174
+  kind: analysis:fact_check
+  scope:
+  - sec-06-01-laenderbezogener-abgleich
+  date: '2026-12-07'
+  result: incomplete
+  commit: ca00a778bce34a8e12bd975c4000ee8412f4d820
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:0222a56d660a3703
+  report: editorial/adria-eu-nachtrag-2026-12-07.md
+  note: Gezielter EU-Nachtrag mit vorhandenen Originalbelegen; Abschnitt vollständig manuell gelesen. Sechs nationale Gruppen weiter teilweise offen.
+  notes: 6
+- id: pr-175
+  kind: proofreading
+  scope:
+  - sec-06-01-laenderbezogener-abgleich
+  date: '2026-12-07'
+  result: passed
+  commit: ca00a778bce34a8e12bd975c4000ee8412f4d820
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:0222a56d660a3703
+  report: editorial/adria-eu-nachtrag-2026-12-07.md
+  note: Gezielter EU-Nachtrag mit vorhandenen Originalbelegen; Abschnitt vollständig manuell gelesen. Sechs nationale Gruppen weiter teilweise offen.

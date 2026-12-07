@@ -998,8 +998,9 @@ references:
     - - 2026
       - 12
       - 7
-  note: S. 13–14; amtliche Auslegungshilfe, kein Ersatz der Rechtsakte. Ausgabe im gelesenen
-    Ausschnitt nicht sicher datiert.
+  note: EU-Kommission TAXUD, datiert 30. April 2026. PDF-Seite 1 zur Ausgabe sowie
+    Seiten 7 und 13–15, Fragen 16–21 und 26 gelesen. Amtliche Auslegungshilfe, kein
+    Ersatz der Rechtsakte; gegen UZK-DA-Konsolidierung 01.11.2026 abgeglichen.
   gw:
     kind: web
 - id: src-adm-circolare-11-2026
@@ -1106,5 +1107,32 @@ references:
   note: 14.02.2025; Art. 23–24, bosnische Fassung gedruckte S. 5 / PDF-S. 5; kroatische Fassung
     gedruckte S. 20–21. Über Web-Lesewerkzeug, lokaler TLS-Abruf gescheitert. Keine konkrete
     heutige Seegrenzstelle daraus abgeleitet.
+  gw:
+    kind: web
+- id: src-eu-ucc-da-consolidated-20261101
+  title: Delegierte Verordnung (EU) 2015/2446 – konsolidierte Fassung vom 1. November 2026
+  URL: https://publications.europa.eu/resource/celex/02015R2446-20261101
+  note: Amtlicher Publikationsdienst, englischer XHTML-Volltext. Art. 81, 136, 139, 141, 163, 165, 212–218
+    elektronisch gelesen. Konsolidierung ist Dokumentationshilfe; authentische Änderungsrechtsakte gehen
+    vor.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-eu-schengen-consolidated-20251012
+  title: Schengener Grenzkodex – konsolidierte Fassung vom 12. Oktober 2025
+  URL: https://publications.europa.eu/resource/celex/02016R0399-20251012
+  note: Amtlicher XHTML-Volltext; Art. 5 und Anhang VI Nr. 3.2.4–3.2.6. Kein Nachweis örtlicher balearischer
+    Öffnungszeiten oder elektronischer Yacht-Meldewege.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
   gw:
     kind: web
