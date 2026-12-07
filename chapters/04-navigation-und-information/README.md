@@ -22,4 +22,4 @@ Für die Route geeignete Informationsquellen finden, Zuständigkeit und Aktualit
 
 ## Kapitelzusammenführung
 
-In Arbeit; inhaltlicher Abgleich und Prüfung noch nicht abgeschlossen.
+Vollständiger Aussagenabgleich, Lektorat und Schlusskorrektur am 07.12.2026 bestanden; keine offenen Manuskriptbefunde. Redaktionell zur Autorenabnahme bereit. Abschnitts-/Kapitelabschluss und Übernahme stehen gesondert aus. Keine Drucklayoutprüfung.

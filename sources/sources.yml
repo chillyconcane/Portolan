@@ -950,3 +950,23 @@ references:
     rechtliche Konsolidierung aller späteren Änderungen.
   gw:
     kind: web
+
+- id: src-imo-vts-1158
+  type: report
+  title: Guidelines for Vessel Traffic Services, Resolution A.1158(32)
+  author:
+  - literal: International Maritime Organization
+  issued:
+    date-parts:
+    - - 2021
+      - 12
+      - 15
+  URL: https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.1158(32).pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: "Original-PDF direkt gelesen, insbesondere Anhang Ziff. 2, 3, 6 und 7; allgemeine Leitlinie, kein Ersatz nationaler Teilnahmevorschriften. SHA-256 2673206c70059692fc2f34cb1f529b28e24f063ea2ebca99a52ae222c255c3e4."
+  gw:
+    kind: web

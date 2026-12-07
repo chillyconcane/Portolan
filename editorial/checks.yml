@@ -1294,3 +1294,77 @@ checks:
   report: editorial/kapitel-4-nachpruefung-2026-12-07.md
   note: Vollständiges Kapitel nach Ergänzung geprüft; fachliche Grenzen siehe Bericht.
   notes: 1
+- id: pr-094
+  kind: analysis:language
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '10:05'
+  commit: 835a80aaa35beb48f3ce8f855f2feb87f82e1bd3
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:3ea9a5ab58187833
+    sec-04-02-wetterdienste-und-vts: sha256:3b5c032ee03ff823
+    sec-04-03-offline-und-online: sha256:fcb3a0460ec9a088
+  report: analysis/language/run-007.md
+  run: run-007
+- id: pr-095
+  kind: structure
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-07'
+  result: passed
+  time: '10:06'
+  commit: 835a80aaa35beb48f3ce8f855f2feb87f82e1bd3
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:3ea9a5ab58187833
+    sec-04-02-wetterdienste-und-vts: sha256:3b5c032ee03ff823
+    sec-04-03-offline-und-online: sha256:fcb3a0460ec9a088
+  report: editorial/kapitel-3-veroeffentlichungspruefung-2026-12-07.md
+  note: Gesamtes Kapitel nach Korrekturschleife geprüft; vollständige Absatz-/Belegmatrix, Grenzen im Bericht.
+  notes: 0
+- id: pr-096
+  kind: language
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-07'
+  result: passed
+  time: '10:06'
+  commit: 835a80aaa35beb48f3ce8f855f2feb87f82e1bd3
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:3ea9a5ab58187833
+    sec-04-02-wetterdienste-und-vts: sha256:3b5c032ee03ff823
+    sec-04-03-offline-und-online: sha256:fcb3a0460ec9a088
+  report: editorial/kapitel-3-veroeffentlichungspruefung-2026-12-07.md
+  note: Gesamtes Kapitel nach Korrekturschleife geprüft; vollständige Absatz-/Belegmatrix, Grenzen im Bericht.
+  notes: 0
+- id: pr-097
+  kind: proofreading
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-07'
+  result: passed
+  time: '10:06'
+  commit: 835a80aaa35beb48f3ce8f855f2feb87f82e1bd3
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:3ea9a5ab58187833
+    sec-04-02-wetterdienste-und-vts: sha256:3b5c032ee03ff823
+    sec-04-03-offline-und-online: sha256:fcb3a0460ec9a088
+  report: editorial/kapitel-3-veroeffentlichungspruefung-2026-12-07.md
+  note: Gesamtes Kapitel nach Korrekturschleife geprüft; vollständige Absatz-/Belegmatrix, Grenzen im Bericht.
+  notes: 0
+- id: pr-098
+  kind: analysis:fact_check
+  scope:
+  - ch-04-navigation-und-information
+  date: '2026-12-07'
+  result: passed
+  time: '10:06'
+  commit: 835a80aaa35beb48f3ce8f855f2feb87f82e1bd3
+  digests:
+    sec-04-01-seekarten-und-seefahrtsnachrichten: sha256:3ea9a5ab58187833
+    sec-04-02-wetterdienste-und-vts: sha256:3b5c032ee03ff823
+    sec-04-03-offline-und-online: sha256:fcb3a0460ec9a088
+  report: editorial/kapitel-3-veroeffentlichungspruefung-2026-12-07.md
+  note: Gesamtes Kapitel nach Korrekturschleife geprüft; vollständige Absatz-/Belegmatrix, Grenzen im Bericht.
+  notes: 0

@@ -27,3 +27,8 @@ Offene Befunde: 2. Keine Abschlüsse, keine Übernahme, keine Veröffentlichung.
 ## Fortschreibung nach Schreibfreigabe
 
 Das fehlende Manuskript 3.3 wurde nach erteilter Schreibfreigabe ergänzt; b-001 erledigt. Frühere unvollständige Prüfergebnisse bleiben historische Stände. Aktueller Bericht: kapitel-3-nachpruefung-2026-12-07.md. Offener Befund dieses Ausgangsberichts: 1 (fachliche Quellenabdeckung).
+
+
+## Fortschreibung nach vollständigem Aussagenabgleich
+
+Der offene fachliche Befund ist für die aktuelle Kapitel-3-Fassung erledigt. Alle 21 Manuskriptabsätze wurden belegt bzw. als Empfehlungen eingeordnet und erforderliche Korrekturen umgesetzt. Aktueller Bericht: kapitel-3-veroeffentlichungspruefung-2026-12-07.md. Das obige Ergebnis bleibt der historische Prüfstand.

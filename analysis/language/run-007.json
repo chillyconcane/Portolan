@@ -1,0 +1,39 @@
+{
+ "kind": "language",
+ "scope": "3",
+ "run": "run-007",
+ "created_at": "2026-12-07T10:05:11+00:00",
+ "result_digest": "e57e0516059ea2230d17f7ecdd4d1a83c539131fb0e817506528dc4da385ee53",
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Karten“ 3× innerhalb von 80 Wörtern",
+   "quote": "Karten und Berichtigungsstand",
+   "where": "3.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Radio“ 4× innerhalb von 80 Wörtern",
+   "quote": "Die kroatischen Küstenfunkstellen Rijeka Radio, Split Radio und Dubrovnik Radio verbreiten solche Sicherheitsinformationen über",
+   "where": "3.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Warnungen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Vor dem Auslaufen sind der Bericht für das vorgesehene Seegebiet und die zugehörigen Warnungen",
+   "where": "3.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Teilnahme“ 4× innerhalb von 80 Wörtern",
+   "quote": "Das Benutzerhandbuch nennt eine verpflichtende Teilnahme für Schiffe ab 300 BRZ sowie für Fischereifahrzeuge,",
+   "where": "3.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Radio“ 4× innerhalb von 80 Wörtern",
+   "quote": "In Kroatien verbreiten Rijeka Radio, Split Radio und Dubrovnik Radio maritime Sicherheitsinformationen über UKW;",
+   "where": "3.3"
+  }
+ ]
+}

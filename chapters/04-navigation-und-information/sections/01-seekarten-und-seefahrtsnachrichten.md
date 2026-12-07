@@ -21,17 +21,17 @@ Amtliche Karten, Berichtigungen, kurzfristige Warnungen und ergänzende Gemeinsc
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Abgleich vom 07.12.2026: research/kapitel-3-5-quellenabgleich-2026-12-07.md. Quellenstände und offene Nachweise dort dokumentiert.
+Vollständiger Aussagenabgleich und Korrekturschleife am 07.12.2026: research/kapitel-3-aussagenabgleich-2026-12-07.md. Redaktioneller Abschlussbericht: editorial/kapitel-3-veroeffentlichungspruefung-2026-12-07.md.
 
 ## Manuskript
 
 ### Karten und Berichtigungsstand
 
-Für die Törnplanung werden geeignete amtliche Seekarten und die zugehörigen nautischen Veröffentlichungen benötigt. Das italienische Istituto Idrografico della Marina führt Karten, Portolani, Leuchtfeuerverzeichnisse und Funkveröffentlichungen in seinem Angebot. Die „Avvisi ai Naviganti“ dienen dazu, Karten und Veröffentlichungen auf dem Laufenden zu halten. Ein älteres Seehandbuch kann die Vorbereitung unterstützen; es ersetzt keine Berichtigung des verwendeten Kartenbestands. [@src-iim-catalogue]
+Für die Törnplanung werden geeignete amtliche Seekarten und die zugehörigen nautischen Veröffentlichungen benötigt. Das italienische Istituto Idrografico della Marina führt Karten, Portolani, Leuchtfeuerverzeichnisse und Funkveröffentlichungen in seinem Angebot. Die „Avvisi ai Naviganti“ dienen dazu, Karten und Veröffentlichungen auf dem Laufenden zu halten. Ein Seehandbuch ergänzt die Seekarte um Informationen, die sich dort nicht darstellen lassen; es ersetzt keine Berichtigung des verwendeten Kartenbestands. [@src-iim-catalogue; @src-nga-pub131-2025, Vorwort, S. II; @src-nga-pub132-2020-stand2024, Vorwort, S. II]
 
 Für die geplante Route gehören nicht nur die Karte der offenen See, sondern auch die erforderlichen Küsten- und Hafenkarten zur Vorbereitung. Vor der Abfahrt sind Ausgabe und Berichtigungsstand zu kontrollieren. Bei elektronischen Karten ist zu prüfen, welcher Datenstand tatsächlich auf dem Gerät vorhanden ist; eine installierte Anwendung allein sagt darüber nichts aus.
 
-Der kroatische hydrographische Dienst HHI veröffentlicht die „Notices to Mariners“ monatlich zur Fortführung seiner Karten und nautischen Veröffentlichungen. Er unterscheidet dabei ausdrücklich zwischen dem Internetangebot und der amtlichen Papierausgabe: Die Informationen des Webdienstes werden von ihm nicht als amtliche Ausgabe eingestuft. Für einen geforderten amtlichen Nachweis muss deshalb das dafür vorgesehene Produkt verwendet werden. [@src-hhi-ntm]
+Der kroatische hydrographische Dienst HHI veröffentlicht die „Notices to Mariners“ monatlich zur Fortführung seiner Karten und nautischen Veröffentlichungen. Er unterscheidet dabei ausdrücklich zwischen dem Internetangebot und der amtlichen Papierausgabe: Die Informationen des Webdienstes gelten laut HHI nicht als amtliche Information. Die amtlichen Papierausgaben sind über seine autorisierten Händler erhältlich. [@src-hhi-ntm]
 
 ### Kurzfristige Warnungen
 

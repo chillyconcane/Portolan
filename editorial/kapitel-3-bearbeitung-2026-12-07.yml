@@ -14,6 +14,7 @@ befunde:
   schweregrad: mittel
   befund: Quellenabdeckung nach Bibliotheksvorgabe nicht vollständig; die unzugänglichen
     NGA-/Wetter-/Gemeinschaftsdatenbelege nicht als neu verifiziert ausgegeben.
-  richtung: Verbleibende Original-/Behördenbelege zugänglich machen und fallbezogen
-    abgleichen; keine unbestätigten Details ergänzen.
-  status: offen
+  richtung: Für die vorhandenen Kapitel-3-Aussagen am 7.12.2026 vollständig abgeglichen
+    und erforderliche Korrekturen umgesetzt; siehe kapitel-3-veroeffentlichungspruefung-2026-12-07.md.
+    Keine rückwirkende Änderung des damaligen Prüfergebnisses.
+  status: erledigt

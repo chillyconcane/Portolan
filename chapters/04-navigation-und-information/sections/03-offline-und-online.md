@@ -21,7 +21,7 @@ Offline-Unterlagen, Küstenfunk und ergänzende Hinweise vor Ort; Online-Aktuali
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Recherche und Ausarbeitung nach bestätigter Schreibfreigabe am 07.12.2026; siehe research/kapitel-3-4-ergaenzung-2026-12-07.md.
+Vollständiger Aussagenabgleich und Korrekturschleife am 07.12.2026: research/kapitel-3-aussagenabgleich-2026-12-07.md. Redaktioneller Abschlussbericht: editorial/kapitel-3-veroeffentlichungspruefung-2026-12-07.md.
 
 ## Manuskript
 
@@ -33,9 +33,9 @@ Die kroatische nIS-Anwendung wird vom Seeministerium auch für die Verwendung zu
 
 ### Meldungen ohne Internet
 
-Küstenfunk und NAVTEX sind von einer Internetverbindung unabhängige Empfangswege. In Kroatien verbreiten Rijeka Radio, Split Radio und Dubrovnik Radio maritime Sicherheitsinformationen über UKW; Split Radio sendet außerdem NAVTEX. Welcher Sender empfangen werden kann, hängt von Position, Empfangsbedingungen und der vorhandenen Ausrüstung ab. Kanäle, Sendezeiten und die für die Route passenden Meldungen sind schon bei der Vorbereitung festzulegen. [@src-plovput-msi; @src-plovput-coast-radio]
+Küstenfunk und NAVTEX sind von einer Internetverbindung unabhängige Empfangswege. In Kroatien verbreiten Rijeka Radio, Split Radio und Dubrovnik Radio maritime Sicherheitsinformationen über UKW; Split Radio sendet außerdem NAVTEX. Welcher Sender empfangen werden kann, hängt von Position, Empfangsbedingungen und der vorhandenen Ausrüstung ab. Kanäle und Sendezeiten der für die Route geeigneten Sender sind schon bei der Vorbereitung zu ermitteln. [@src-plovput-msi; @src-plovput-coast-radio]
 
-Ein gespeicherter Bericht hat eine Ausgabezeit und einen Gültigkeitszeitraum. Diese Angaben müssen auch in einer Offline-Fassung erkennbar bleiben. Neuere Warnungen können eine frühere Vorhersage ergänzen oder die Planung verändern. Die Internetübersicht des HHI ist nach dem Hinweis des Herausgebers kein Ersatz für das Verfolgen der Funkwarnungen. [@src-hhi-rnw; @src-plovput-msi]
+Bei einem gespeicherten Wetterbericht müssen Ausgabezeit und Vorhersagezeitraum auch offline erkennbar bleiben. Für nautische Warnungen ist zu prüfen, ob sie befristet sind oder bis zur Aufhebung gelten. Eine Meldung wird nicht allein dadurch ungültig, dass sie nicht mehr gesendet wird: Plovput weist darauf hin, dass nach Veröffentlichung in den Nachrichten für Seefahrer die Funkausstrahlung nach sechs Wochen entfallen kann. Neuere Warnungen können eine frühere Vorhersage ergänzen oder die Planung verändern. Die Internetübersicht des HHI ist nach dem Hinweis des Herausgebers kein Ersatz für das Verfolgen der Funkwarnungen. [@src-hhi-rnw; @src-plovput-msi]
 
 ### Hinweise im Hafen
 

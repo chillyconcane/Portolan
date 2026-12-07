@@ -112,3 +112,8 @@ Die folgende Liste dokumentiert HTTP-Ergebnis, Weiterleitungen, Umfang und SHA-2
 ## Fortschreibung nach Schreibfreigabe
 
 Die früher genannten Schreib- und Berechtigungshindernisse für 3.3/4.2 sind inzwischen erledigt; beide Manuskripte wurden ergänzt. Aktueller Berechtigungsnachweis, Quellenabgleich und Prüfstand: research/kapitel-3-4-ergaenzung-2026-12-07.md. Die oben beschriebenen fehlenden Manuskripte sind der historische Ausgangsstand. Fachliche Beleglücken, insbesondere die länderbezogenen Verfahren in Kapitel 5, bleiben davon getrennt.
+
+
+## Kapitel 3: abschließender Aussagenabgleich
+
+Die vormals offene Quellenabdeckung von Kapitel 3 wurde inzwischen für alle aktuellen Manuskriptaussagen geprüft und erforderliche Korrekturen umgesetzt. Siehe research/kapitel-3-aussagenabgleich-2026-12-07.md und editorial/kapitel-3-veroeffentlichungspruefung-2026-12-07.md. Keine offenen Manuskriptbefunde in Kapitel 3. Aussagen zu fehlenden NGA-PDFs und offenem Kapitel-3-Abgleich oben beschreiben den historischen Stand. Die offenen Fragen von Kapitel 4 und 5 bleiben bestehen.

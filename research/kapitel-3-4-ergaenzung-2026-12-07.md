@@ -30,3 +30,8 @@ Kapitel 3 mit allen drei Abschnitten sowie Kapitel 4 mit beiden Abschnitten voll
 Lokale Sprachanalyse Kapitel 3: run-004, drei vollständig erfasste Blöcke (zwei unverändert aus passendem Cache), feste Namen mit „Radio“ und Fachwort „Karten“ als Wiederholungshinweise. Kapitel 4: run-006 nach letzter Präzisierung, zwei Blöcke; erforderliche Fachbegriffe und Qualifikationen der Verkehrsregel als Wiederholungen markiert. Nicht durch ungenaue Synonyme oder entfallende Rechtsqualifikationen ersetzt. Kein LanguageTool-Server und keine automatische Grammatikprüfung.
 
 Kapitel 3 und 4: Aufbau, Sprache und Schlusskorrektur bestanden. Faktenabgleich weiterhin unvollständig, weil nicht sämtliche Original-/Rechtsquellen und die vollständige Bibliotheks-Quellenabdeckung nachgewiesen sind. Das frühere Manuskript-/Schreibfreigabe-Hindernis ist erledigt. Kapitel 5 unverändert mit offenem länderbezogenem Behördenabgleich. Keine automatische Übernahmereife, kein Abschluss und keine Veröffentlichung.
+
+
+## Kapitel 3: abschließender Aussagenabgleich
+
+Die vormals offene Quellenabdeckung von Kapitel 3 wurde inzwischen für alle aktuellen Manuskriptaussagen geprüft und erforderliche Korrekturen umgesetzt. Siehe research/kapitel-3-aussagenabgleich-2026-12-07.md und editorial/kapitel-3-veroeffentlichungspruefung-2026-12-07.md. Keine offenen Manuskriptbefunde in Kapitel 3. Aussagen zu fehlenden NGA-PDFs und offenem Kapitel-3-Abgleich oben beschreiben den historischen Stand. Die offenen Fragen von Kapitel 4 und 5 bleiben bestehen.

@@ -21,13 +21,13 @@ Amtliche Wetterangebote für Kroatien, Slowenien und Italien sowie Küstenfunk, 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Abgleich vom 07.12.2026: research/kapitel-3-5-quellenabgleich-2026-12-07.md. Quellenstände und offene Nachweise dort dokumentiert.
+Vollständiger Aussagenabgleich und Korrekturschleife am 07.12.2026: research/kapitel-3-aussagenabgleich-2026-12-07.md. Redaktioneller Abschlussbericht: editorial/kapitel-3-veroeffentlichungspruefung-2026-12-07.md.
 
 ## Manuskript
 
 ### Wetterbericht und Warnung
 
-Vor dem Auslaufen sind der Bericht für das vorgesehene Seegebiet und die zugehörigen Warnungen zu lesen. Ausgabezeit, Gültigkeitszeitraum und Gebietsgrenzen gehören zur Information. Ein Bericht für die gesamte Adria beschreibt nicht die Verhältnisse jeder einzelnen Einfahrt. Während des Törns muss die Besatzung neuere Berichte aufnehmen und Änderungen mit der Route und den Ausweichmöglichkeiten abgleichen.
+Vor dem Auslaufen sind der Bericht für das vorgesehene Seegebiet und die zugehörigen Warnungen zu lesen. Ausgabezeit, Vorhersagezeitraum und Gebietsgrenzen sind zu prüfen; bei Warnungen ist zusätzlich zu beachten, ob ein Endzeitpunkt genannt wird oder sie bis zur Aufhebung gelten. Ein Bericht für die gesamte Adria beschreibt nicht die Verhältnisse jeder einzelnen Einfahrt. Während des Törns muss die Besatzung neuere Berichte aufnehmen und Änderungen mit der Route und den Ausweichmöglichkeiten abgleichen. [@src-web-dhmz-marine; @src-plovput-msi]
 
 Der kroatische Wetterdienst DHMZ veröffentlicht einen Seewetterbericht für Kleinfahrzeuge mit Warnungen, Wetterlage und Vorhersage. Plovput verbreitet über die Küstenfunkstellen Wetterberichte einschließlich Sturmwarnungen auf Kroatisch und Englisch. Die erreichbaren Sender und Kanäle sind schon vor dem Auslaufen anhand des vorgesehenen Seegebiets zu bestimmen. [@src-web-dhmz-marine; @src-plovput-msi]
 
@@ -45,6 +45,6 @@ Die kroatische Anwendung „Nautical Information Service“ bündelt nach Angabe
 
 ### Verkehrsdienste
 
-Wetterdienste beschreiben die Wetterentwicklung; ein Vessel Traffic Service unterstützt die Sicherheit und Organisation des Schiffsverkehrs in seinem Zuständigkeitsgebiet. Koper VTS betreut die slowenischen inneren Gewässer und das slowenische Küstenmeer. Die veröffentlichten Teilnahme- und Meldeanforderungen unterscheiden Schiffsgruppen und Größen. Die Anforderungen für das eigene Fahrzeug sind im aktuellen Benutzerhandbuch zu prüfen; sie gelten nicht allein deshalb für jede Yacht, weil diese das Gebiet befährt. [@src-web-si-koper-vts; @src-koper-vts-manual]
+Wetterdienste beschreiben die Wetterentwicklung; ein Vessel Traffic Service unterstützt die Sicherheit und Organisation des Schiffsverkehrs in seinem Zuständigkeitsgebiet. Koper VTS betreut die slowenischen inneren Gewässer und das slowenische Küstenmeer. Das Benutzerhandbuch nennt eine verpflichtende Teilnahme für Schiffe ab 300 BRZ sowie für Fischereifahrzeuge, Traditionsschiffe und Sportfahrzeuge ab 45 m Länge. Es nimmt Kriegsschiffe, staatliche Fahrzeuge und Fahrzeuge unterhalb dieser Grenzen von der verpflichtenden Teilnahme aus und empfiehlt ihnen die freiwillige Teilnahme. Vor dem Anlaufen sind die für das eigene Fahrzeug geltenden Teilnahme- und Meldeanforderungen im aktuellen Handbuch zu prüfen. Aus der Ausnahme von der VTS-Teilnahme folgt keine Befreiung von anderen Hafen- oder Verkehrsregeln. [@src-web-si-koper-vts; @src-koper-vts-manual]
 
-Ein Verkehrsdienst übernimmt die Schiffsführung nicht. Die Verantwortung für die sichere Navigation bleibt nach dem ausdrücklichen Hinweis von Koper VTS beim Schiffsführer. Informationen oder Anweisungen müssen deshalb mit der eigenen Position, den örtlichen Verhältnissen und den Möglichkeiten des Schiffs in Verbindung gebracht werden. [@src-web-si-koper-vts]
+Ein Verkehrsdienst übernimmt die Schiffsführung nicht. Die Verantwortung für die sichere Navigation bleibt nach dem ausdrücklichen Hinweis von Koper VTS beim Schiffsführer. Diese Verantwortung macht VTS-Anweisungen nicht unverbindlich. Nach den IMO-Leitlinien sollen teilnehmende Schiffe Anforderungen und Anweisungen des Dienstes befolgen, sofern keine entgegenstehenden Gründe der Sicherheit oder des Meeresumweltschutzes vorliegen. Informationen, Empfehlungen und Warnungen sind bei der Schiffsführung zu berücksichtigen. Wer von einer Anweisung abweicht, muss damit rechnen, sein Handeln gegenüber dem Dienst erläutern zu müssen. [@src-web-si-koper-vts; @src-imo-vts-1158, Anhang, Ziff. 6.1–6.3 und 7.1]
