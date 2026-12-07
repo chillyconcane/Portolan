@@ -1,14 +1,8 @@
 {
  "version": 2,
- "fingerprint": "c4d7073cf0a458f20f870c18fef9fc8b0cfef8461065dd59e374e02a004fb8a4",
+ "fingerprint": "779d3868d8670fd9d0b31decab4d27e0981b7ffe1db8f251be28c9a7e0326e94",
  "model": null,
  "items": [
-  {
-   "kind": "same_start",
-   "text": "3 Sätze hintereinander beginnen mit „Die“",
-   "quote": "Die Anforderungen und die Unterscheidung zwischen Information, Empfehlung und Anweisung sind in Abschnitt 3.2",
-   "where": "4.2"
-  },
   {
    "kind": "repetition",
    "text": "„Verkehrsrichtung“ 3× innerhalb von 80 Wörtern",

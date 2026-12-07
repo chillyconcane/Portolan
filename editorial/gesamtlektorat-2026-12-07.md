@@ -91,3 +91,10 @@ Ohne Rückfrage umgesetzt: keine Manuskriptänderungen (Lektoratsauftrag). Gespe
 - chapters/05-gefahren-und-schutzgebiete/sections/02-schutzgebiete-verkehrstrennungsgebiete.md
 - chapters/06-laender-und-formalitaeten/sections/01-laenderbezogener-abgleich.md
 - matter/vorwort.md
+
+
+## Fortschreibung nach Rückmeldung und Korrekturauftrag
+
+Die Einstufung von b-001 als wesentlich war zu streng und wurde im Gespräch ausdrücklich berichtigt: inhaltlich richtig, Straffungsvorschlag mittleren Grades, kein Sachfehler und kein alleiniger Veröffentlichungsblocker. Der ursprüngliche Bericht oben bleibt als historisches Urteil erhalten; sein negatives Sprachurteil aus diesem Grund ist überholt. Abschnitt 1.1 wurde nicht geändert.
+
+Im anschließenden Auftrag für Kapitel 3–5 wurden b-003, b-004 und b-005 umgesetzt. Zwei redaktionelle Vorschläge bleiben offen, beide mittleren Grades in Kapitel 1: b-001 und b-002. Kapitel 5 hat weiterhin die getrennte fachliche Beleglücke. Aktuelle Kapitel-Nachprüfungen: kapitel-3-lektoratskorrektur-2026-12-07.md, kapitel-4-lektoratskorrektur-2026-12-07.md und kapitel-5-lektoratskorrektur-2026-12-07.md. Keine rückwirkende Textfreigabe.

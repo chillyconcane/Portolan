@@ -1,6 +1,6 @@
 ---
-source_commit: 3963b68f0c8ea5ff544aa231e03386601849064e
-source_digest: 8524d37e06db3b321f96db428f836d981e5d5435c3a20311343a619e29806250
+source_commit: e5c841fd1c51a01096524c68e21f4271cbd0b1c6
+source_digest: 60cd10228fe5af352d09b0a2d9bdf6019f7167b6fb4a3e8ffb10fd5a41d78ab7
 ---
 
 # Das Revier im Überblick
@@ -15,4 +15,4 @@ Kapitel 4 vollständig geprüft und korrigiert; keine offenen Manuskriptbefunde.
 
 Übergreifend sachlicher Fachbuchstil, keine zeitlosen Navigationszusagen aus Tagesmeldungen oder historischen Quellen. Freigaben bleiben getrennt von redaktionellen Prüfungen. Keine neue Veröffentlichung oder Auflage.
 
-Gesamtlektorat 07.12.2026 (editorial/gesamtlektorat-2026-12-07.md): alle zwölf Abschnittsmanuskripte und Vorwort gelesen. Fünf offene redaktionelle Befunde, davon ein wesentlicher Schluss-/Metatextbefund in abgeschlossenem 1.1; Dopplungen 1.2/2.2, BRZ-Auflösung 3.2, Dokumenten-/Verfahrensbezeichnung 5.1 und optionale Satzanfänge 4.2. Struktur und Schlusskorrektur mit Hinweisen; Sprache wegen des wesentlichen Befunds nicht bestanden. Keine Manuskripte oder Freigaben verändert. Kapitel 5 fachlich weiterhin offen. Gesamtbuch noch nicht veröffentlichungsreif.
+Gesamtlektorat mit Korrekturfortschreibung 07.12.2026: b-003/b-004/b-005 in Kapitel 3–5 umgesetzt; alle drei Kapitel vollständig nachgeprüft, keine offenen redaktionellen Befunde dort. Zwei mittlere Vorschläge in Kapitel 1 bleiben offen (Schlussabsatz 1.1 straffen, Dopplungen 1.2/2.2 bündeln). Die frühere wesentliche Einstufung von 1.1 war zu streng und wurde berichtigt; Inhalt richtig, kein Sachfehler. Gesamtlektorat nun mit Hinweisen. Kapitel 5 behält die getrennte fachliche Quellenlücke. Keine Kapitel-1/2-Manuskriptänderungen, formalen Abschlüsse oder Veröffentlichung.

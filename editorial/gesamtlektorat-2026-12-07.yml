@@ -3,14 +3,14 @@ befunde:
 - id: b-001
   abschnitt: sec-02-01-bora
   art: sprache
-  schweregrad: wesentlich
-  befund: Der Schlussabsatz nach dem Unfallbericht erklärt die Lehre mehrfach und
-    enthält eine metatextuelle Vorrede („Ohne hier jede dramatische Begebenheit …“).
-    Das verstößt gegen die Grundregel, erklärende Moral am Absatzende und Vorreden
-    zu vermeiden.
-  richtung: Schluss auf die konkrete Planungsfolge kürzen, ohne Unfallbericht, persönlichen
-    Quellenstatus oder Möglichkeit zum Verschieben der Übergabe zu verändern. Abschnitt
-    1.1 ist abgeschlossen; Korrektur erst nach ausdrücklichem Wiederöffnen.
+  schweregrad: mittel
+  befund: Der Schlussabsatz nach dem Unfallbericht wiederholt dessen Planungsfolge
+    und enthält einen metatextuellen Einschub. Inhaltlich richtig; optionale Straffung,
+    kein Sachfehler und kein wesentlicher Veröffentlichungsblocker allein aus dieser
+    Formulierung.
+  richtung: Nach Neubewertung im Gespräch nur Straffungsvorschlag. Unfallbericht und
+    persönliche Einordnung können bleiben. Keine Änderung des abgeschlossenen Abschnitts
+    1.1 im Auftrag zu Kapitel 3–5.
   alt: 'Dieser Vorfall liegt zwar Jahre zurück, zeigt aber, wie groß der Druck eines
     festen Rückgabetermins werden kann. Der Druck, einen Übergabetermin einzuhalten,
     ist kein besonderes Problem bei Bora: Er kann bei jeder gefährlichen Wetterlage
@@ -43,37 +43,36 @@ befunde:
   befund: Die Abkürzung BRZ wird bei ihrer ersten Verwendung ohne Auflösung eingeführt.
     Für Skipper mit Grundkenntnissen ist die Größenkennzahl dadurch unnötig schwer
     zugänglich.
-  richtung: Bei der ersten Verwendung ausschreiben; den fachlich geprüften Schwellenwert
-    unverändert lassen.
+  richtung: Im Auftrag zur Korrektur von Kapitel 3–5 am 07.12.2026 umgesetzt und im
+    vollständigen Kapitelzusammenhang nachgeprüft.
   alt: Das Benutzerhandbuch nennt eine verpflichtende Teilnahme für Schiffe ab 300
     BRZ sowie für Fischereifahrzeuge, Traditionsschiffe und Sportfahrzeuge ab 45 m
     Länge.
   neu: Das Benutzerhandbuch nennt eine verpflichtende Teilnahme für Schiffe ab einer
     Bruttoraumzahl (BRZ) von 300 sowie für Fischereifahrzeuge, Traditionsschiffe und
     Sportfahrzeuge ab 45 m Länge.
-  status: offen
+  status: erledigt
 - id: b-004
   abschnitt: sec-06-01-laenderbezogener-abgleich
   art: sprache
   schweregrad: mittel
   befund: '„Ausrüstungsliste“ bezeichnet hier die falsche Kategorie: Die Passage behandelt
     Personen-/Schiffsdokumente und Verfahren, keine Ausrüstungsgegenstände.'
-  richtung: Bezeichnung dem unmittelbar beschriebenen Inhalt anpassen, keine neue
-    Dokumentenpflicht hinzufügen.
+  richtung: Im Auftrag zur Korrektur von Kapitel 3–5 am 07.12.2026 umgesetzt und im
+    vollständigen Kapitelzusammenhang nachgeprüft.
   alt: Die folgende Übersicht ist eine Arbeitsweise zur Vorbereitung, keine für jedes
     Land gültige Ausrüstungsliste.
   neu: Die folgende Übersicht beschreibt die Vorbereitung; sie ist keine für jedes
     Land gültige Liste der erforderlichen Dokumente und Verfahren.
-  status: offen
+  status: erledigt
 - id: b-005
   abschnitt: sec-05-02-schutzgebiete-verkehrstrennungsgebiete
   art: satzbau
   schweregrad: gering
   befund: Im letzten Absatz beginnen drei aufeinanderfolgende Sätze mit „Die“. Die
     Sachinformation ist korrekt; lediglich der Rhythmus wirkt gleichförmig.
-  richtung: Optional zwei Sätze umstellen, ohne die geprüfte Trennung von VTS-Anforderungen,
-    Kollisionsregeln und Schiffsführerverantwortung zu ändern. Keine zwingende sachliche
-    Korrektur.
+  richtung: Im Auftrag zur Korrektur von Kapitel 3–5 am 07.12.2026 umgesetzt und im
+    vollständigen Kapitelzusammenhang nachgeprüft.
   alt: Die Anforderungen und die Unterscheidung zwischen Information, Empfehlung und
     Anweisung sind in Abschnitt 3.2 erläutert. Die Teilnahme am Verkehrsdienst ersetzt
     weder die geltenden Ausweichregeln noch die Verantwortung des Schiffsführers.
@@ -83,4 +82,4 @@ befunde:
     Empfehlung und Anweisung. Die Teilnahme am Verkehrsdienst ersetzt weder die geltenden
     Ausweichregeln noch die Verantwortung des Schiffsführers. Vor dem Einlaufen sind
     die für das eigene Fahrzeug einschlägigen Verfahren zu prüfen.
-  status: offen
+  status: erledigt
