@@ -21,6 +21,8 @@ Tihi kanal und Krk-Brücke; Strömung, Bora, Betriebsgrenzen sowie Kraljevica, C
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+Nachprüfung 07.12.2026: `research/restpunkte-umgebung-2026-12-07.md`; aktueller Befundstand `editorial/restpunkte-umgebung-2026-12-07.yml`.
+
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.34, S. 187–188; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.40, S. 189–190; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.33, S. 187. Zahlen, Wind- und Funkangaben: 7 von 12 in der Quelle bestätigt; nicht gefunden: 3 bis 4 m, 18 m, 2,9 m, 3,5 sm; nur in anderem Quellabschnitt: 3 m. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
@@ -31,7 +33,7 @@ Der Tihi kanal (45°13'N, 14°37'E) verbindet auf 3 sm das Nordwestende des Vino
 
 - Die Hauptdurchfahrt führt nordöstlich von Sveti Marko und ist 0,2 sm breit; bei Sturm kann der Strom dort 3 kn erreichen. Die Durchfahrt südwestlich der Insel eignet sich nur für kleine Fahrzeuge.
 - Am Südende von Sveti Marko überspannt die Krk-Brücke beide Durchfahrten, mit 50 m lichter Höhe über der westlichen und 60 m unter dem Mittelbogen über der östlichen.
-- Südwärts fahrende Schiffe haben in der Regel Vorrang. ist für die Durchfahrt eine Genehmigung der Hafenbehörde Rijeka einzuholen (Beschreibungsstand April 2024).
+- Die kroatische Verordnung von 2025 verlangt für Schiffe ab 500 BRZ und Yachten ab 1.000 BRZ im Tihi kanal einen Küstenlotsen. Daraus folgt keine pauschale Lotsenpflicht jeder kleinen Yacht. Die ältere allgemeine Genehmigungs- und Südvorrangangabe wird hier nicht als aktuelle Vorschrift fortgeführt; örtliche Anordnungen sind vor der Passage zu klären.
 - Bei starkem, anhaltendem Scirocco kann der Strom im Tihi kanal und an seinem Ausgang 3 kn erreichen.
 - Im Tihi kanal und seiner Umgebung kann die Bora Orkanstärke erreichen; die Wettergrundlagen stehen im Überblicksband der Serie.
 

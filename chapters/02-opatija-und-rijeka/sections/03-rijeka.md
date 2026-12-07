@@ -21,6 +21,8 @@ Rijeka und Sušak, Bora, bezeichnete Ankergebiete sowie VTS- und Lotsenfunk.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+Nachprüfung 07.12.2026: `research/restpunkte-umgebung-2026-12-07.md`; aktueller Befundstand `editorial/restpunkte-umgebung-2026-12-07.yml`.
+
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.40, S. 189–190; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.39, S. 189; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.1, S. 147. Zahlen, Wind- und Funkangaben: 3 von 7 in der Quelle bestätigt; nicht gefunden: 2,5 sm, 47 bis 63 m; 2 ohne klaren Ortsbezug. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
@@ -43,4 +45,4 @@ Vier bezeichnete Ankergebiete A bis D liegen etwa 1,5 sm vor dem Hafen. A und B 
 
 ### Verkehrsüberwachung und Lotsen
 
-Der Rijeka-VTS-Bereich umfasst Zufahrts- und Manövriersektoren. Für den Verkehrssektor sind UKW 14 und 62, für den Manövriersektor UKW 9 und für die Lotsen UKW 12 verzeichnet (Beschreibungsstand April 2024). Diese Aufgaben und Kanäle sind nicht austauschbar. Die aktuelle Teilnahme- und Meldepflicht der konkreten Yacht sowie die örtliche Anweisung sind vor der Ankunft anhand amtlicher Angaben zu klären.
+Für den VTS-Verkehrssektor Rijeka nennt die kroatische Verordnung UKW 14; Kanal 62 ist ein sekundärer Kanal auf Anforderung des VTS. Der Manövriersektor Rijeka arbeitet auf Kanal 9. Diese Zuordnung ist mit der Verordnung von 2025 und ihrer Änderung von April 2026 abgeglichen. Der früher genannte Lotsenkanal 12 ist damit nicht neu bestätigt; ihn und die für die konkrete Yacht geltenden Meldepflichten vor der Ankunft gesondert klären. Die heutige räumliche Sektorabgrenzung ist der 2026 ersetzten Anlage zu entnehmen.
