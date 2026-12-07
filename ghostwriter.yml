@@ -78,6 +78,7 @@ typesetting:
   toc: true
   toc_depth: 1
 structure:
+  subsections: true
   chapters:
   - id: ch-01-cavalaire-und-die-baie-de-cavalaire
     title: Cavalaire und die Baie de Cavalaire
