@@ -63,3 +63,13 @@ befunde:
   richtung: Nur die verbleibenden Teilfragen gezielt amtlich nachweisen; Belegzuordnung im Forschungsbericht.
   status: offen
   quelle: editorial/adria-nationaler-nachabgleich-2026-12-07.md
+- id: b-007
+  abschnitt: sec-06-01-laenderbezogener-abgleich
+  art: fakt
+  schweregrad: gering
+  befund: '[np-20261207-eu-grundlagen] Gemeinsame EU-Zoll- und Schengen-Grundlagen: Gemeinsame EU-Grundlagen
+    eingearbeitet und übernommen; nationale/lokale Restfragen bleiben in der verlinkten Befundliste offen.'
+  richtung: Zentralen Auftrag np-20261207-eu-grundlagen laden; Ergebnis je Band mit geprüftem Commit,
+    Datum und Belegen fortschreiben. Keine automatische Textänderung oder Übernahme.
+  status: erledigt
+  quelle: editorial/banduebergreifende-nachpruefungen.md; zentrale Kennung np-20261207-eu-grundlagen
