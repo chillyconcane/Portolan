@@ -45,6 +45,8 @@ Der mittlere Velebitski kanal zwischen dem Festland und der Ostseite von Pag hat
 
 ACI Marina Šimuni im Nordarm einer schmalen Bucht am Kanal Maun: rund 200 Plätze bis 25 m, bis 5 m, Muringe, UKW 17, Tel. +385 23 697 457. Man liegt dort sehr gut, nur starker Südwest schickt etwas Schwell herein. Getankt wird in Novalja, etwa 7 sm entfernt.
 
+Ansteuerungsbezug: Das Feuer an der südlichen Einfahrtsspitze liegt auf 44°27,8′ N, 14°57,5′ E. Die Position bezeichnet das Feuer, nicht einen frei passierbaren Waypoint.
+
 ### Novalja
 
 Novalja liegt am Ende einer nach NW offenen Bucht, 8 sm NNW von Šimuni; vor den Kaps beiderseits der Einfahrt ist es flach.

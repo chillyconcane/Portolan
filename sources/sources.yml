@@ -60,3 +60,135 @@ references:
       - 7
   note: 'Elektronisch ausgewertete Preistabelle: Längenklassen, Saisonspalten, Tages- und Kombikarten. Dateifassung
     mit 10.09.2026; keine Bestätigung für 2027.'
+- id: src-positionen-aci-simuni-20261208
+  type: webpage
+  title: ACI Marina Šimuni – Approach
+  URL: https://aci-marinas.com/marina/aci-simuni/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder
+    Aktualitätsbestätigung.
+- id: src-positionen-aci-jezera-20261208
+  type: webpage
+  title: ACI Marina Jezera – Approach
+  URL: https://aci-marinas.com/marina/aci-jezera/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder
+    Aktualitätsbestätigung.
+- id: src-positionen-aci-piskera-20261208
+  type: webpage
+  title: ACI Marina Piškera – Approach
+  URL: https://aci-marinas.com/marina/aci-piskera/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder
+    Aktualitätsbestätigung.
+- id: src-positionen-aci-skradin-20261208
+  type: webpage
+  title: ACI Marina Skradin – Approach
+  URL: https://aci-marinas.com/marina/aci-skradin/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder
+    Aktualitätsbestätigung.
+- id: src-positionen-frapa-20261208
+  type: webpage
+  title: Marina Frapa Rogoznica – How to reach us
+  URL: https://www.marinafrapa.hr/en/rogoznica/how-to-reach-us
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder
+    Aktualitätsbestätigung.
+- id: src-positionen-veli-rat-20261208
+  type: webpage
+  title: Marina Veli Rat – About and Location
+  URL: https://www.baotic-yachting.com/en/marinas/marina-veli-rat-dugi-otok
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder
+    Aktualitätsbestätigung.
+- id: src-positionen-veli-rat-location-20261208
+  type: webpage
+  title: Marina Veli Rat – Location
+  URL: https://www.baotic-yachting.com/en/marinas/marina-veli-rat-dugi-otok/location
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder
+    Aktualitätsbestätigung.
+- id: src-positionen-dmarin-borik-20261208
+  type: webpage
+  title: dmarin-borik – Positionsabgleich
+  URL: https://www.d-marin.com/en/marinas/borik/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder
+    Aktualitätsbestätigung.
+- id: src-positionen-dmarin-dalmacija-20261208
+  type: webpage
+  title: dmarin-dalmacija – Positionsabgleich
+  URL: https://www.d-marin.com/en/marinas/dalmacija/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder
+    Aktualitätsbestätigung.
+- id: src-positionen-dmarin-mandalina-20261208
+  type: webpage
+  title: dmarin-mandalina – Positionsabgleich
+  URL: https://www.d-marin.com/en/marinas/mandalina/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder
+    Aktualitätsbestätigung.
+- id: src-positionen-kremik-20261208
+  type: webpage
+  title: kremik – Positionsabgleich
+  URL: https://marina-kremik.com/contact-location/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder
+    Aktualitätsbestätigung.
+- id: src-positionen-kornati-faq-20261208
+  type: webpage
+  title: kornati-faq – Positionsabgleich
+  URL: https://ilirijabiograd.com/en/frequently-asked-questions
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Gezielter elektronischer Positions-/Punktzweckabgleich; keine vollständige Betriebs-, Ansteuerungs- oder
+    Aktualitätsbestätigung.

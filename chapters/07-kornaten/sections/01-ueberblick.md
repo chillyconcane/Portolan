@@ -48,6 +48,10 @@ Die amtliche Preisliste für 2026 nennt folgende Tagespreise; damit sind keine P
 
 [QUELLE PRÜFEN: Parkgrenzen und Ankerverbotszonen nach der Parkkarte; Preisliste 2027 nach Veröffentlichung]
 
+Ansteuerungsbezüge für Piškera sind das Südkap von Panitula Vela auf 43°45,4′ N, 15°21,2′ E und das Südkap von Veseljuh auf 43°45,8′ N, 15°22,4′ E. Beide Positionen bezeichnen Landmarken, keine frei passierbaren Waypoints.
+
 ### ACI Marina Žut
 
 Die Marina liegt im Kornatenarchipel außerhalb des Nationalparks. Am 7. Dezember 2026 meldete der Betreiber die Stege und das Restaurant bis auf Weiteres als vorübergehend geschlossen; das Ankerfeld und andere Einrichtungen seien weiter in Betrieb. Dieser Hinweis bestätigt keine Verfügbarkeit eines konkreten Liegeplatzes.
+
+Ansteuerungsbezug: Das Nordkap von Maslinjak vor der Žut-Bucht liegt auf 43°53,2′ N, 15°18,8′ E. Die Position bezeichnet das Kap, nicht den Mittelpunkt der Marina.

@@ -1,0 +1,297 @@
+datum: '2026-12-08'
+quellcommit: 5a2e8de5b9b5933765a21cbb1e99d84f6aebfe33
+punkte:
+- id: an-simuni-einfahrtsfeuer
+  marina_orts_id: pl-aci-marina-simuni
+  abschnitt: sec-01-05-ostseite-und-bora
+  name: Feuer an der südlichen Einfahrtsspitze
+  punktzweck: Ansteuerungsbezug / Landmarke, nicht Marina-Mittelpunkt und kein freier Passierpunkt
+  position:
+    lat: 44.46333333
+    lon: 14.95833333
+  originalangabe: 44°27,8′ N, 14°57,5′ E
+  quelle: https://aci-marinas.com/marina/aci-simuni/
+  fundstelle: Approach
+  abrufdatum: '2026-12-08'
+  quellendatum: nicht angegeben
+  geodaetisches_datum: in der Quelle nicht angegeben
+  status: veroeffentlichte_betreiberangabe_uebernommen
+  betriebszustand_neu_bestaetigt: false
+  belegdatei: aci-simuni.html
+  hinweis: Koordinate einer festen Landmarke/eines Feuers; kein Kurs- oder Überfahrtsziel. Gegen aktuelle nautische
+    Unterlagen abzugleichen.
+  quellen_id: src-positionen-aci-simuni-20261208
+- id: an-jezera-maslinjak
+  marina_orts_id: pl-aci-marina-jezera
+  abschnitt: sec-08-03-pirovacki-zaljev
+  name: Orientierungsfeuer auf Maslinjak
+  punktzweck: Ansteuerungsbezug / Landmarke, nicht Marina-Mittelpunkt und kein freier Passierpunkt
+  position:
+    lat: 43.76833333
+    lon: 15.68333333
+  originalangabe: 43°46,1′ N, 15°41,0′ E
+  quelle: https://aci-marinas.com/marina/aci-jezera/
+  fundstelle: Approach
+  abrufdatum: '2026-12-08'
+  quellendatum: nicht angegeben
+  geodaetisches_datum: in der Quelle nicht angegeben
+  status: veroeffentlichte_betreiberangabe_uebernommen
+  betriebszustand_neu_bestaetigt: false
+  belegdatei: aci-jezera.html
+  hinweis: Koordinate einer festen Landmarke/eines Feuers; kein Kurs- oder Überfahrtsziel. Gegen aktuelle nautische
+    Unterlagen abzugleichen.
+  quellen_id: src-positionen-aci-jezera-20261208
+- id: an-piskera-panitula
+  marina_orts_id: pl-aci-marina-piskera
+  abschnitt: sec-07-01-ueberblick
+  name: Südkap von Panitula Vela
+  punktzweck: Ansteuerungsbezug / Landmarke, nicht Marina-Mittelpunkt und kein freier Passierpunkt
+  position:
+    lat: 43.75666667
+    lon: 15.35333333
+  originalangabe: 43°45,4′ N, 15°21,2′ E
+  quelle: https://aci-marinas.com/marina/aci-piskera/
+  fundstelle: Approach
+  abrufdatum: '2026-12-08'
+  quellendatum: nicht angegeben
+  geodaetisches_datum: in der Quelle nicht angegeben
+  status: veroeffentlichte_betreiberangabe_uebernommen
+  betriebszustand_neu_bestaetigt: false
+  belegdatei: aci-piskera.html
+  hinweis: Koordinate einer festen Landmarke/eines Feuers; kein Kurs- oder Überfahrtsziel. Gegen aktuelle nautische
+    Unterlagen abzugleichen.
+  quellen_id: src-positionen-aci-piskera-20261208
+- id: an-piskera-veseljuh
+  marina_orts_id: pl-aci-marina-piskera
+  abschnitt: sec-07-01-ueberblick
+  name: Südkap von Veseljuh
+  punktzweck: Ansteuerungsbezug / Landmarke, nicht Marina-Mittelpunkt und kein freier Passierpunkt
+  position:
+    lat: 43.76333333
+    lon: 15.37333333
+  originalangabe: 43°45,8′ N, 15°22,4′ E
+  quelle: https://aci-marinas.com/marina/aci-piskera/
+  fundstelle: Approach
+  abrufdatum: '2026-12-08'
+  quellendatum: nicht angegeben
+  geodaetisches_datum: in der Quelle nicht angegeben
+  status: veroeffentlichte_betreiberangabe_uebernommen
+  betriebszustand_neu_bestaetigt: false
+  belegdatei: aci-piskera.html
+  hinweis: Koordinate einer festen Landmarke/eines Feuers; kein Kurs- oder Überfahrtsziel. Gegen aktuelle nautische
+    Unterlagen abzugleichen.
+  quellen_id: src-positionen-aci-piskera-20261208
+- id: an-zut-maslinjak
+  marina_orts_id: pl-aci-marina-zut
+  abschnitt: sec-07-01-ueberblick
+  name: Nordkap von Maslinjak vor der Žut-Bucht
+  punktzweck: Ansteuerungsbezug / Landmarke, nicht Marina-Mittelpunkt und kein freier Passierpunkt
+  position:
+    lat: 43.88666667
+    lon: 15.31333333
+  originalangabe: 43°53,2′ N, 15°18,8′ E
+  quelle: https://aci-marinas.com/marina/aci-zut/
+  fundstelle: Approach
+  abrufdatum: '2026-12-08'
+  quellendatum: nicht angegeben
+  geodaetisches_datum: in der Quelle nicht angegeben
+  status: veroeffentlichte_betreiberangabe_uebernommen
+  betriebszustand_neu_bestaetigt: false
+  belegdatei: aci-zut.html
+  hinweis: Koordinate einer festen Landmarke/eines Feuers; kein Kurs- oder Überfahrtsziel. Gegen aktuelle nautische
+    Unterlagen abzugleichen.
+  quellen_id: src-aci-zut-abruf20261207
+standortpositionen:
+- orts_id: pl-rivanjski-kanal
+  status: textposition_zugeordnet
+  punktzweck: Übersichtspunkt des Kanals
+  originalangabe: 44°10'N, 15°00'E
+  quelle: Buchtext am Ausgangscommit 5a2e8de5b9b5933765a21cbb1e99d84f6aebfe33
+  datum: '2026-12-08'
+  abschnitt: sec-05-05-rivanjski-kanal
+- orts_id: pl-novsko-zdrilo
+  status: textposition_zugeordnet
+  punktzweck: Übersichtspunkt der Durchfahrt
+  originalangabe: 44°15'N, 15°31'E
+  quelle: Buchtext am Ausgangscommit 5a2e8de5b9b5933765a21cbb1e99d84f6aebfe33
+  datum: '2026-12-08'
+  abschnitt: sec-02-04-novsko-zdrilo
+- orts_id: pl-marina-frapa
+  status: textposition_zugeordnet
+  punktzweck: Vom Betreiber veröffentlichter Marina-Standort; kein gesondert ausgewiesener Einfahrtswaypoint
+  originalangabe: N43° 31.8′ E15° 57.8′
+  quelle: https://www.marinafrapa.hr/en/rogoznica/how-to-reach-us
+  datum: '2026-12-08'
+  abschnitt: sec-10-02-luka-rogoznica
+- orts_id: pl-marina-veli-rat
+  status: textposition_zugeordnet
+  punktzweck: Detaillierter Standort-/Kontaktpunkt im Abschnitt Location; kein Einfahrtswaypoint
+  originalangabe: N44°08′36.2″ / E14°50′53.1″
+  quelle: https://www.baotic-yachting.com/en/marinas/marina-veli-rat-dugi-otok
+  datum: '2026-12-08'
+  abschnitt: sec-06-04-telascica
+widersprueche:
+- orts_id: pl-marina-borik
+  quelle: src-positionen-dmarin-borik-20261208
+  angaben:
+  - 44°7′47″ N, 15°12′36″ E
+  - 44°07′54″ N, 15°12′36″ E
+  status: offen
+  grund: Unterschiedliche Positionen desselben Marina-Auftritts; Bezug nicht hinreichend erklärt. Keine Auswahl
+    oder Mittelung.
+- orts_id: pl-marina-dalmacija
+  quelle: src-positionen-dmarin-dalmacija-20261208
+  angaben:
+  - 44°3′14″ N, 15°18′1″ E
+  - 44°3′10″ N, 15°18′4″ E
+  status: offen
+  grund: Unterschiedliche Positionen desselben Marina-Auftritts; Bezug nicht hinreichend erklärt. Keine Auswahl
+    oder Mittelung.
+- orts_id: pl-d-marin-mandalina
+  quelle: src-positionen-dmarin-mandalina-20261208
+  angaben:
+  - 43°43′8″ N, 15°53′59″ E
+  - 43°43′0″ N, 15°54′3″ E
+  status: offen
+  grund: Unterschiedliche Positionen desselben Marina-Auftritts; Bezug nicht hinreichend erklärt. Keine Auswahl
+    oder Mittelung.
+belegindex:
+- id: aci-jezera
+  url: https://aci-marinas.com/marina/aci-jezera/
+  end_url: https://aci-marinas.com/marina/aci-jezera/
+  http: 200
+  sha256: 5418e4aeffadcc94c1b47eea6042e343055fea584875a8e5d402b424a5e26b7e
+  datei: aci-jezera.html
+  koordinatenfundstellen:
+  - 3M) can also be used for orientation. The exact position of the lighthouse is 43°46.1’ N 15°41.0’ E. Between
+    Maslinjak and Školjić lies the island of Hrbošnjak, which can be rounded
+  - nerHTML = Math.round((temperature - 32) * (5 / 9)) + '<span class="degree-symb">°C</span>';
+  - 'n: '' + Math.round((temperatureMin - 32) * (5 / 9)) + ''<span class="degree-symb">°C</span>'';'
+  - 'x: '' + Math.round((temperatureMax - 32) * (5 / 9)) + ''<span class="degree-symb">°C</span>'';'
+  - p">${Math.round((day.temperatureMin - 32) * (5 / 9))} <span class="degree-symb">°C</span></div>
+  - p">${Math.round((day.temperatureMax - 32) * (5 / 9))} <span class="degree-symb">°C</span></div>
+- id: aci-skradin
+  url: https://aci-marinas.com/marina/aci-skradin/
+  end_url: https://aci-marinas.com/marina/aci-skradin/
+  http: 200
+  sha256: 830b0e9159e954357b9320c1ebc174d0983bbf4a7443d61e8970ae35ed403884
+  datei: aci-skradin.html
+  koordinatenfundstellen:
+  - nerHTML = Math.round((temperature - 32) * (5 / 9)) + '<span class="degree-symb">°C</span>';
+  - 'n: '' + Math.round((temperatureMin - 32) * (5 / 9)) + ''<span class="degree-symb">°C</span>'';'
+  - 'x: '' + Math.round((temperatureMax - 32) * (5 / 9)) + ''<span class="degree-symb">°C</span>'';'
+  - p">${Math.round((day.temperatureMin - 32) * (5 / 9))} <span class="degree-symb">°C</span></div>
+  - p">${Math.round((day.temperatureMax - 32) * (5 / 9))} <span class="degree-symb">°C</span></div>
+- id: aci-simuni
+  url: https://aci-marinas.com/marina/aci-simuni/
+  end_url: https://aci-marinas.com/marina/aci-simuni/
+  http: 200
+  sha256: 525c434e13234e8e5f7ad18ad6b77f0a4a25eb52f87541bfeaf2f83c5796f99c
+  datei: aci-simuni.html
+  koordinatenfundstellen:
+  - ' tip of the entrance (Fl G 3s 7m 3M). The exact position of the lighthouse is 44°27.8’ N 14°57.5’ E. After
+    passing the lighthouse, keep to the middle of the channel until the marina'
+  - nerHTML = Math.round((temperature - 32) * (5 / 9)) + '<span class="degree-symb">°C</span>';
+  - 'n: '' + Math.round((temperatureMin - 32) * (5 / 9)) + ''<span class="degree-symb">°C</span>'';'
+  - 'x: '' + Math.round((temperatureMax - 32) * (5 / 9)) + ''<span class="degree-symb">°C</span>'';'
+  - p">${Math.round((day.temperatureMin - 32) * (5 / 9))} <span class="degree-symb">°C</span></div>
+  - p">${Math.round((day.temperatureMax - 32) * (5 / 9))} <span class="degree-symb">°C</span></div>
+- id: aci-piskera
+  url: https://aci-marinas.com/marina/aci-piskera/
+  end_url: https://aci-marinas.com/marina/aci-piskera/
+  http: 200
+  sha256: 452a836761accd3b9e3bf86649d7c2a85a2f68345280721acb667f0eef51cd8e
+  datei: aci-piskera.html
+  koordinatenfundstellen:
+  - d dangerous due to numerous reefs. The southern cape of Panitula Vela Island (43°45.4’ N 15°21.2’ E) can be
+    used as a landmark. When approaching ACI Marina Piškera from Cape Opat th
+  - 'e route is somewhat easier. The southern cape of the islet of Veseljuh (43° 45.8’ N 15°22.4’ E) can be used
+    as a landmark, and behind it is the channel between the islands of '
+  - nerHTML = Math.round((temperature - 32) * (5 / 9)) + '<span class="degree-symb">°C</span>';
+  - 'n: '' + Math.round((temperatureMin - 32) * (5 / 9)) + ''<span class="degree-symb">°C</span>'';'
+  - 'x: '' + Math.round((temperatureMax - 32) * (5 / 9)) + ''<span class="degree-symb">°C</span>'';'
+  - p">${Math.round((day.temperatureMin - 32) * (5 / 9))} <span class="degree-symb">°C</span></div>
+  - p">${Math.round((day.temperatureMax - 32) * (5 / 9))} <span class="degree-symb">°C</span></div>
+- id: aci-zut
+  url: https://aci-marinas.com/marina/aci-zut/
+  end_url: https://aci-marinas.com/marina/aci-zut/
+  http: 200
+  sha256: 69fb1a12044718faa73205c132d3f9623072efff10933ce78e0ed38cbfdacca7
+  datei: aci-zut.html
+  koordinatenfundstellen:
+  - ition of the northern cape of Maslinjak, which you can use for navigation, is 43°53.2’ N 15°18.8’ E.</p>
+  - nerHTML = Math.round((temperature - 32) * (5 / 9)) + '<span class="degree-symb">°C</span>';
+  - 'n: '' + Math.round((temperatureMin - 32) * (5 / 9)) + ''<span class="degree-symb">°C</span>'';'
+  - 'x: '' + Math.round((temperatureMax - 32) * (5 / 9)) + ''<span class="degree-symb">°C</span>'';'
+  - p">${Math.round((day.temperatureMin - 32) * (5 / 9))} <span class="degree-symb">°C</span></div>
+  - p">${Math.round((day.temperatureMax - 32) * (5 / 9))} <span class="degree-symb">°C</span></div>
+- id: frapa
+  url: https://www.marinafrapa.hr/en/rogoznica/how-to-reach-us
+  end_url: https://www.marinafrapa.hr/en/rogoznica/how-to-reach-us
+  http: 200
+  sha256: 2340d7f67257563afe3041f3486d4257fce222a14de5a6ecf34918e409169580
+  datei: frapa.html
+  koordinatenfundstellen:
+  - .5323498!3e0' target='_blank' title='Get Directions'>Get Directions <br /><p>N43° 31.8’ E15° 57.8’</p></a></div>"],
+  - .6574643!3e0' target='_blank' title='Get Directions'>Get Directions <br /><p>N42° 39.5’ E18° 4.9’</p></a></div>"]
+  - in the Adriatic and a popular destination for boaters. It is located at <strong>coordinates <a href="https://maps.app.goo.gl/CmRX9i6oL2D5xUE29"
+    target="_blank" rel="noopener">N43&deg; 31.8' E
+  - "     <span class=\"icon icon-compass\"></span>N43° 31.8’ E15° 57.8’\r"
+- id: kremik
+  url: https://marina-kremik.com/contact-location/
+  end_url: https://marina-kremik.com/contact-location/
+  http: 200
+  sha256: 4bcec95efba7487c6f03c81b3cb2456af9023004c0cb5c1b60d6bd4aa5d6ac4f
+  datei: kremik.html
+  koordinatenfundstellen:
+  - 'n><span class="lws-text" style="vertical-align: baseline;">&nbsp;&nbsp;1.9&nbsp;°C</span></span></li>'
+- id: dmarin-borik
+  url: https://www.d-marin.com/en/marinas/borik/
+  datei: dmarin-borik.html
+  sha256: 0a41d0728d74502eb5562dcbc7eeb9b4ea3272a55c93c9a21297a4bad7aa217c
+  ergebnis: HTML elektronisch gelesen
+- id: dmarin-dalmacija
+  url: https://www.d-marin.com/en/marinas/dalmacija/
+  datei: dmarin-dalmacija.html
+  sha256: 07839e8b1f958c183a9e1db05159e4b9cb3573cf83361ad675089105cef8ebd2
+  ergebnis: HTML elektronisch gelesen
+- id: dmarin-mandalina
+  url: https://www.d-marin.com/en/marinas/mandalina/
+  datei: dmarin-mandalina.html
+  sha256: e3864cd01c47c8b21a4c331aad10f4bc7b656702207546e7c6e76036d0ba0e69
+  ergebnis: HTML elektronisch gelesen
+- id: veli-rat
+  url: https://www.baotic-yachting.com/en/marinas/marina-veli-rat-dugi-otok
+  datei: veli-rat.html
+  sha256: 3c0f95a01500c657dad67823ddce140c1ff624b8075e38a670a93feef156f4af
+  ergebnis: HTML elektronisch gelesen
+- id: veli-rat-location
+  url: https://www.baotic-yachting.com/en/marinas/marina-veli-rat-dugi-otok/location
+  datei: veli-rat-location.html
+  sha256: 0e6d72b97cdc43112de24a377722d0444cd10b55dc62bbd3eaea2c7c1d9fa48e
+  ergebnis: HTML elektronisch gelesen
+- id: kornati-faq
+  url: https://ilirijabiograd.com/en/frequently-asked-questions
+  datei: kornati-faq.html
+  sha256: 573566a6b87ba5de1e5129e2ca7bdb971ee472bff1c712a1b1bc18062eaf70f5
+  ergebnis: HTML elektronisch gelesen
+- id: kornati-broschuere
+  url: https://ilirijabiograd.com/media/document/252/sailing-center-marina-kornati.pdf
+  ergebnis: Abruf nach mehrminütigem Warten abgebrochen, kein vollständiger Beleg gesichert; Suchtreffer nicht als
+    vollständiger Quellenabgleich verwendet.
+- id: marina-zadar
+  url: https://www.marinazadar.com/
+  ergebnis: Abruf ohne auswertbaren Inhalt; keine Aussage über fehlende Koordinaten auf der tatsächlichen Website.
+grenzen:
+- Kein geodätisches Datum in den übernommenen Betreibertexten genannt; geografische Dezimalgrad für interne Zuordnung,
+  keine Vermessungsbestätigung.
+- Koordinaten von Feuern/Kaps sind keine Passierpunkte; kein heutiger Feuerbetriebszustand bestätigt.
+- 'Veli Rat: genauer Punkt aus dem Abschnitt Location; grobe separate Minutenangabe wird als grobe Regionalangabe
+  dokumentiert und nicht als Einfahrt interpretiert.'
+- Kornati-FAQ nennt eine Tankstellenposition; nicht als Marina-Position übernommen. Kornati-Broschüre nicht vollständig
+  gesichert.
+- 'Kremik: nur Karteniframe und Landanreise im gelesenen Text, keine eindeutig bezeichnete nautische Textposition
+  übernommen.'
+- 'Marina Zadar: kein lesbarer Inhalt; kein Nullbefund über die tatsächliche Website.'
+- 'ACI Skradin: Ansteuerungsbeschreibung, aber keine exakte Textkoordinate im gelesenen Abschnitt; Lücke bleibt
+  offen.'
