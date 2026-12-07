@@ -2981,8 +2981,9 @@ auftraege:
     serie: ser-revier-adria
     betroffenheit: bestaetigt
     pruefstatus: teilweise_geprueft
-    restfrage: 'Ortsgliederung aller zehn Kapitel mit #1248 in den Buchbranch übernommen;89Positionslücken sowie
-      örtliche Grenz-/Abfertigungsprüfung weiterhin offen. Keine vollständige EU-/Grenzprüfung oder Veröffentlichungsfreigabe.'
+    restfrage: 'Ortsgliederung mit #1248 übernommen. Positionsfortschreibung und Vorwort in #1249 gespeichert, noch
+      nicht übernommen:81notwendige Zuordnungen und3ungeklärte Betreiberpositionspaare offen. Örtliche Grenz-/Abfertigungsprüfung
+      weiterhin offen.'
     lokale_vormerkung:
       status: uebernommen
       datum: '2026-12-07'
@@ -3017,6 +3018,18 @@ auftraege:
       uebernahmedatum: '2026-12-08'
     aenderungsstatus: aenderung_uebernommen
     merge_commit: ceb84932e5b1d1ef4a602fe127e7b4d80b88c1bd
+    positionsrecherche:
+      datum: '2026-12-08'
+      status: aenderung_gespeichert
+      commit: 9a4ca220e4b704f0cec76a201f0379fd903dcbc7
+      aenderungspaket: https://github.com/chillyconcane/Portolan/pull/1249
+      bericht: editorial/positionsrecherche-2026-12-08.md
+      eigene_textpositionen: 50
+      durch_ansteuerungsbezug_abgedeckte_marinas: 4
+      offene_notwendige_positionszuordnungen: 81
+      ungeklaerte_betreiberpositionspaare: 3
+      vorworthinweis: angelegt, Schreiben ausdrücklich erlaubt; kein neuer Abschluss
+      uebernahme: ausstehend
   - buchbranch: buch/test-sueddalmatien
     titel: Süddalmatien
     serie: ser-revier-adria

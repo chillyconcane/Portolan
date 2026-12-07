@@ -202,3 +202,5 @@ Norddalmatien, erster tatsächlicher Einstieg: [#1248](https://github.com/chilly
 Fortschreibung 8. Dezember 2026: Norddalmatien [#1248](https://github.com/chillyconcane/Portolan/pull/1248), Ortsgliederung aller zehn Kapitel umgesetzt;135Orte/150genaue Zuordnungen.46Textpositionen (keine neue Bestätigung),89Positionslücken offen. Örtliche Grenz-/Abfertigungsprüfung bleibt offen.
 
 Übernahme am 8. Dezember 2026: Norddalmatien [#1248](https://github.com/chillyconcane/Portolan/pull/1248), Buchcommit `ceb84932e5b1d1ef4a602fe127e7b4d80b88c1bd`. Ortsgliederung übernommen;89Positionslücken und die örtliche Grenz-/Abfertigungsprüfung bleiben offen.
+
+Positionsfortschreibung Norddalmatien: [#1249](https://github.com/chillyconcane/Portolan/pull/1249) gespeichert, noch nicht übernommen. Vier direkte Zuordnungen und vier Marinas durch fünf gesonderte Ansteuerungsbezüge abgedeckt;81notwendige Positionszuordnungen und3Betreiberpositionspaare offen. Bestätigter Vorworthinweis im Paket enthalten.
