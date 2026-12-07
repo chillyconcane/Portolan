@@ -1567,3 +1567,178 @@ checks:
     sec-06-05-militaerische-uebungsgebiete-und-kabel: sha256:4134d36e11f54389
   report: analysis/language/run-014.md
   run: run-014
+- id: pr-093
+  kind: analysis:fact_check
+  scope:
+  - sec-05-05-charter
+  date: '2026-12-07'
+  result: incomplete
+  commit: 2ae1905ec2cc32b839a1249b0b5aa81eda18da87
+  digests:
+    sec-05-05-charter: sha256:8a893b88ec8bb7d9
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Gezielter Nachabgleich; verbleibende Buch-Befundgruppen nicht als vollständig geprüft ausgegeben.
+  notes: 3
+- id: pr-094
+  kind: proofreading
+  scope:
+  - sec-05-05-charter
+  date: '2026-12-07'
+  result: passed
+  commit: 2ae1905ec2cc32b839a1249b0b5aa81eda18da87
+  digests:
+    sec-05-05-charter: sha256:8a893b88ec8bb7d9
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.
+- id: pr-095
+  kind: analysis:fact_check
+  scope:
+  - sec-05-03-steuern-und-abgaben
+  date: '2026-12-07'
+  result: incomplete
+  commit: 2ae1905ec2cc32b839a1249b0b5aa81eda18da87
+  digests:
+    sec-05-03-steuern-und-abgaben: sha256:593df715d2bc778e
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Gezielter Nachabgleich; verbleibende Buch-Befundgruppen nicht als vollständig geprüft ausgegeben.
+  notes: 3
+- id: pr-096
+  kind: proofreading
+  scope:
+  - sec-05-03-steuern-und-abgaben
+  date: '2026-12-07'
+  result: passed
+  commit: 2ae1905ec2cc32b839a1249b0b5aa81eda18da87
+  digests:
+    sec-05-03-steuern-und-abgaben: sha256:593df715d2bc778e
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.
+- id: pr-097
+  kind: analysis:fact_check
+  scope:
+  - sec-05-01-einreise-und-papiere
+  date: '2026-12-07'
+  result: incomplete
+  commit: 2ae1905ec2cc32b839a1249b0b5aa81eda18da87
+  digests:
+    sec-05-01-einreise-und-papiere: sha256:cf539a4d80d3a605
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Gezielter Nachabgleich; verbleibende Buch-Befundgruppen nicht als vollständig geprüft ausgegeben.
+  notes: 3
+- id: pr-098
+  kind: proofreading
+  scope:
+  - sec-05-01-einreise-und-papiere
+  date: '2026-12-07'
+  result: passed
+  commit: 2ae1905ec2cc32b839a1249b0b5aa81eda18da87
+  digests:
+    sec-05-01-einreise-und-papiere: sha256:cf539a4d80d3a605
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.
+- id: pr-099
+  kind: analysis:fact_check
+  scope:
+  - sec-04-05-funk-und-seenotrettung
+  date: '2026-12-07'
+  result: incomplete
+  commit: 2ae1905ec2cc32b839a1249b0b5aa81eda18da87
+  digests:
+    sec-04-05-funk-und-seenotrettung: sha256:59b6537101c22874
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Gezielter Nachabgleich; verbleibende Buch-Befundgruppen nicht als vollständig geprüft ausgegeben.
+  notes: 3
+- id: pr-100
+  kind: proofreading
+  scope:
+  - sec-04-05-funk-und-seenotrettung
+  date: '2026-12-07'
+  result: passed
+  commit: 2ae1905ec2cc32b839a1249b0b5aa81eda18da87
+  digests:
+    sec-04-05-funk-und-seenotrettung: sha256:59b6537101c22874
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.
+- id: pr-101
+  kind: proofreading
+  scope:
+  - sec-04-04-wetterberichte
+  date: '2026-12-07'
+  result: passed
+  commit: 350d8b63405000eeccda76bf993ea9ecd31d03fd
+  digests:
+    sec-04-04-wetterberichte: sha256:d0712335c7d0cd43
+  report: editorial/balearen-fachabschluss-2026-12-07.md
+  note: Geänderten Abschnitt vollständig manuell gelesen; Fachbegriffe, Zeiten, Fristen und benachbarte Aussagen abgeglichen. Keine automatische Grammatikprüfung.
+- id: pr-102
+  kind: proofreading
+  scope:
+  - sec-04-05-funk-und-seenotrettung
+  date: '2026-12-07'
+  result: passed
+  commit: 350d8b63405000eeccda76bf993ea9ecd31d03fd
+  digests:
+    sec-04-05-funk-und-seenotrettung: sha256:1ed25589eb0a30aa
+  report: editorial/balearen-fachabschluss-2026-12-07.md
+  note: Geänderten Abschnitt vollständig manuell gelesen; Fachbegriffe, Zeiten, Fristen und benachbarte Aussagen abgeglichen. Keine automatische Grammatikprüfung.
+- id: pr-103
+  kind: proofreading
+  scope:
+  - sec-05-01-einreise-und-papiere
+  date: '2026-12-07'
+  result: passed
+  commit: 350d8b63405000eeccda76bf993ea9ecd31d03fd
+  digests:
+    sec-05-01-einreise-und-papiere: sha256:2e5152dbbdc0c2b4
+  report: editorial/balearen-fachabschluss-2026-12-07.md
+  note: Geänderten Abschnitt vollständig manuell gelesen; Fachbegriffe, Zeiten, Fristen und benachbarte Aussagen abgeglichen. Keine automatische Grammatikprüfung.
+- id: pr-104
+  kind: proofreading
+  scope:
+  - sec-05-03-steuern-und-abgaben
+  date: '2026-12-07'
+  result: passed
+  commit: 350d8b63405000eeccda76bf993ea9ecd31d03fd
+  digests:
+    sec-05-03-steuern-und-abgaben: sha256:59b38f5462855803
+  report: editorial/balearen-fachabschluss-2026-12-07.md
+  note: Geänderten Abschnitt vollständig manuell gelesen; Fachbegriffe, Zeiten, Fristen und benachbarte Aussagen abgeglichen. Keine automatische Grammatikprüfung.
+- id: pr-105
+  kind: analysis:fact_check
+  scope:
+  - book
+  date: '2026-12-07'
+  result: incomplete
+  commit: 350d8b63405000eeccda76bf993ea9ecd31d03fd
+  digests:
+    sec-01-01-ueberblick: sha256:8766495752f00b11
+    sec-01-02-grundlage-und-stand: sha256:8af9b28a30b9db93
+    sec-01-03-einheiten-und-richtungen: sha256:e2bfeb2b564d6bf2
+    sec-01-04-ortsnamen: sha256:ac249b7d0fe071f1
+    sec-01-05-was-das-buch-nicht-beschreibt: sha256:2748210245fdc453
+    sec-01-06-nicht-zur-navigation: sha256:6ece3a997987b048
+    sec-02-01-sommer: sha256:5cbf35cf719c846f
+    sec-02-02-winter: sha256:f6855bcda0a5bc6b
+    sec-02-03-oertliche-besonderheiten: sha256:96478524ab8ae308
+    sec-02-04-gewitter-und-herbst: sha256:3528d4eff29ca9d3
+    sec-03-01-stroemung: sha256:a131d9dc55c04783
+    sec-03-02-gezeiten-und-wasserstand: sha256:6da8dedb2e68bd37
+    sec-03-03-seegang: sha256:db70931762649156
+    sec-04-01-betonnung: sha256:e6c21a098df8d354
+    sec-04-02-wichtige-leuchtfeuer: sha256:2af0c5e55c5a7f57
+    sec-04-03-seekarten-und-bekanntmachungen: sha256:67708778e08990e3
+    sec-04-04-wetterberichte: sha256:d0712335c7d0cd43
+    sec-04-05-funk-und-seenotrettung: sha256:1ed25589eb0a30aa
+    sec-05-01-einreise-und-papiere: sha256:2e5152dbbdc0c2b4
+    sec-05-02-versicherung: sha256:a9ca14d0f35be268
+    sec-05-03-steuern-und-abgaben: sha256:59b38f5462855803
+    sec-05-04-ankern-und-bojenfelder: sha256:9c017262c6096a04
+    sec-05-05-charter: sha256:8a893b88ec8bb7d9
+    sec-06-01-seegraswiesen: sha256:804e926a917096c8
+    sec-06-02-bojenfelder: sha256:3bd4dd0319831b82
+    sec-06-03-nationalpark-cabrera: sha256:f6b8f69f5199045a
+    sec-06-04-meeresschutzgebiete: sha256:64cb9a5e7da5123e
+    sec-06-05-militaerische-uebungsgebiete-und-kabel: sha256:4134d36e11f54389
+  report: editorial/balearen-fachabschluss-2026-12-07.md
+  note: 'Gezielte Restpunktprüfung: Wetterfunk und vorübergehende Verwendung im dargestellten Grundlagenumfang erledigt. Ein fachlicher Blocker bleibt: örtlicher Seegrenz-Anmeldeweg. Keine neue Gesamtprüfung aller übrigen Fachkapitel.'
+  notes: 1

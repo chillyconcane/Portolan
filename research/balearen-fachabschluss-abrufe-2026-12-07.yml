@@ -1,0 +1,32 @@
+abrufe:
+- datei_lokal: navtex.html
+  sha256: 7b51b752a854893b496688b5358b90b937adeb611b45f7e3e34ece581524139c
+  bytes: 33409
+- datei_lokal: tiempo.html
+  sha256: 6aa9e57fd2020fbfa3945557f2ff208987034e2d4d818da04ad7c10e7c5d93cd
+  bytes: 420892
+- datei_lokal: cellar-xml.html
+  sha256: cfe0124d783299031111ce4c7761a1ba22de416fec1a4aa4a0b16a6d67958878
+  bytes: 32487976
+- datei_lokal: schengen-cellar.html
+  sha256: 9344f352ed015209070f69591141a8fe415cb942c77a424a6c2bba5ce4e8426b
+  bytes: 5551907
+- datei_lokal: eu-yacht.pdf
+  sha256: beb51794793a5289507d4913a8db9c745198c3709eac5e045a88b19b5295b5f6
+  bytes: 375698
+- datei_lokal: guide-aemet.pdf
+  sha256: 70accd665e9b39a2b883b392e69e0035eac09651df3525372ccb1c05cd69e548
+  bytes: 1236619
+- datei_lokal: salvamento.pdf
+  sha256: 049f8aad19f0addc2052d24e25c789ce57ead4a8375392ca1864677b19e0f25a
+  bytes: 15076439
+hinweise:
+- 'Salvamento: öffentliche Zwischenkette YE2 / Root YE bis zur vorhandenen ISRG Root
+  X2 verifiziert. Wiederholter Abruf mit aktiver vollständiger Ketten-/Hostnamenprüfung
+  und deaktiviertem PARTIAL_CHAIN. Keine TLS-Prüfung abgeschaltet.'
+- EUR-Lex lieferte leerHTTP202; amtlicher Publikationsdienst lieferte die Konsolidierungen
+  als vollständiges XHTML.
+- AEMET-Leitfaden als historische Gegenprobe gelesen; widersprüchliche ältere Tabellen
+  nicht als heutigen Plan verwendet.
+- Ministeriums-PDF2024 geladen, aber ohne extrahierbare Textebene; daraus kein neuer
+  Planbeleg behauptet.

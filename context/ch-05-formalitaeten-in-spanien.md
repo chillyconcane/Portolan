@@ -1,11 +1,8 @@
 ---
-source_commit: ee4ee9cbbc754e7b4f1abad830dccd15a0099b5b
-source_digest: 86480ec47e9dab50746719b318dee9b07386b0706eb3b051d29f7e255134403f
+source_commit: 350d8b63405000eeccda76bf993ea9ecd31d03fd
+source_digest: b0bf2a34937253b708eeced76a9a19782eb16b9f439fb77cc415974ace3ad1d9
 ---
 
-Trennt Staatsangehörigkeit/Ankunftsroutevon Flagge,Ansässigkeit,Nutzungund Zollstatus. RD 875 zusätzliche Bestimmungen 4/5 für Befähigungsnachweiseabhängigvon Flagge,Nationalität,Wohnsitz;keinpauschales ICC. RD 607 Pflichtschutzfür Motorbooteundmotorlos>6 m,auch Auslandsbooteim Zusammenhangspanischer Hafenanläufe;Mindestbeträge Art 8 mit Festkurs 166.386 Ptas/Euroumgerechnet,Nachweis Art 12 an Bord. IEDMTLey 38>8 m/Tatbestände/Befreiungen;gewöhnliche Yachten Tarifgruppe 5 mit 12%,balearische 16%nur Gruppe 4;183 Tageistnurein Ansässigkeitskriterium. RD 339 Art 2/23 Abwasser Anwendungsbereichmit 3/12 smund Abgaberategetrennt. Charteroriginal 21/2017 mit/ohne Crew,Erklärungje Boot. Drei offene Nachweise:5.1 heutige Außengrenz-Ankunft/Seehafenverfahren,5.3 aktuelle Zollanwendung,5.5 Charteränderungs-/Verfahrensstand.5.2 und 5.4 abnahmevorbereitet;Kapitelbleibtin Prüfung.
+Crew, Schiff, Zoll, Steuer und Charter getrennt. Abschnitt 5.1: Schengener Sonderregeln nun konsolidiert belegt; Ausnahmehafen, Personenliste, Schiffsangaben und Kopien ergänzt, örtlicher Meldeweg und Öffnungszeiten weiter offen. Abschnitt 5.3: aktuelle UZK-DA-Konsolidierung 01.11.2026, Regelvoraussetzungen, schriftlich ermächtigter Drittbenutzer, begrenzte Ausnahmen für EU-Ansässige, 18 Monate und Mietsonderfristen; AEAT/TAXUD gegengeprüft. Zollbefund im privaten Grundlagenumfang erledigt. Charter nach Dekret 44/2025 unverändert erledigt.
 
-Stil: sachliches Präsens, nautische Fachsprache, keine Ich-Perspektive. Genaue offene und erledigte Befunde in den Prüfberichten vom 7. Dezember 2026.
-
-
-Fortschreibung 7. Dezember 2026: eigenständige Herausgebersprache; keine sichtbaren Einzelzitate. 61 ursprüngliche Zitiergruppen intern in research/belegzuordnung-regelwerk-2026-12-07.yml, ein Endverzeichnis mit 29 Quellen. Sachstände und vier offene Beleggruppen erhalten. AEAT-Übersicht nun erreichbar, aber kein neuer Yacht-Zollnachweis; SAR503, aktuelle Charterpfade500/404, Grenzübergangspfad gesperrt. Aktueller redaktioneller Bericht: editorial/regelwerk-abschlusspruefung-2026-12-07.md. Keine formalen Abschlüsse, Übernahme oder Veröffentlichung.
+Aktueller Bericht: editorial/balearen-fachabschluss-2026-12-07.md

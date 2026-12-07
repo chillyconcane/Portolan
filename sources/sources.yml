@@ -493,3 +493,135 @@ references:
       - 12
       - 7
   note: Genehmigungspflicht ausdrücklich für Gerätetauchen mit autonomem Atemgerät; keine pauschale Gleichsetzung mit Schnorcheln.
+- id: src-caib-charter-44-2025
+  title: Decreto 44/2025, de 1 de agosto – alquiler de embarcaciones y buques de recreo
+  URL: https://caib.es/eboibfront/pdf/es/2025/102/1197496
+  note: BOIB 102, 02.08.2025; Art. 4–6 und Aufhebungsvorschrift. Elektronisch am Volltext gelesen, keine
+    Einreichung ausgeführt.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-caib-charter-procedure-2026
+  title: Declaración responsable para el alquiler de embarcaciones – SIA 216232
+  URL: https://www.caib.es/seucaib/es/tramites/tramite/2917764
+  note: Aktuelles CAIB-Verfahrensportal; Jahresgültigkeit/Telematik und zuständige Generaldirektion. Redaktioneller
+    Jahreszahlfehler 44/2015 im Anforderungstext nicht als Normdatum übernommen.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-aeat-temp-transport-2026
+  title: Importaciones temporales de bienes de viajeros – Medios de transporte
+  URL: https://sede.agenciatributaria.gob.es/Sede/viajeros-trabajadores-desplazados-fronterizos/viajeros/importaciones-temporales-bienes-viajeros/medios-transporte.html
+  note: Aktuelle Fachseite, kein ausgewiesenes Fassungsdatum. Anmeldeformen und mögliche Sicherheiten;
+    Frist gegen EU-Kommissionsleitfaden und AEAT NI GA 17/2022 geprüft.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-mir-border-oct2026
+  title: Legislación básica del Ministerio del Interior – Aktualisierung Oktober 2026
+  URL: https://www.interior.gob.es/opencms/pdf/archivos-y-documentacion/documentacion-y-publicaciones/publicaciones-descargables/normativa/2026_Legislacion_basica_MIR_act-6_202610.pdf
+  note: 'Tabelle Puestos Fronterizos: Häfen Eivissa, Maó, Palma. Web-Volltext gelesen; lokaler Download
+    HTTP403. Kein lokaler Yacht-Betriebsablauf daraus abgeleitet.'
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-sasemar-safety-guide
+  title: Guía de Seguridad Náutica – amtlich bereitgestellter Leitfaden
+  URL: https://www.salvamentomaritimo.es/statics/multimedia/documents/2025/10/08/Guia_Seguridad_N_utica_%28alta_RES%29_compressed.pdf
+  note: Verzeichnis Centros de coordinación, CCS Palma, PDF-S. 4. Ablage 2025, fachliches Gesamtfassungsdatum
+    nicht sicher belegt. Web-Volltext gelesen; lokaler Download TLS-Zertifikatsfehler.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-eu-ucc-da-consolidated-20261101
+  title: Delegierte Verordnung (EU) 2015/2446 – konsolidierte Fassung vom 1. November 2026
+  URL: https://publications.europa.eu/resource/celex/02015R2446-20261101
+  note: Amtlicher Publikationsdienst, englischer XHTML-Volltext. Art. 81, 136, 139, 141, 163, 165, 212–218
+    elektronisch gelesen. Konsolidierung ist Dokumentationshilfe; authentische Änderungsrechtsakte gehen
+    vor.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-eu-pleasure-craft-guidance-20260430
+  title: Guidance Note for Pleasure Craft – 30 April 2026
+  URL: https://taxation-customs.ec.europa.eu/document/download/8c62e3be-807f-4607-bb1e-9ff46db7d97e_en?filename=Guidance_pleasure_craft.pdf
+  note: EU-Kommission TAXUD, PDF-Seiten 7 und 13–15; Fragen 16–21 und 26. Erläuternder, nicht rechtsverbindlicher
+    Leitfaden; gegen UZK-DA-Konsolidierung gegengeprüft.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-eu-schengen-consolidated-20251012
+  title: Schengener Grenzkodex – konsolidierte Fassung vom 12. Oktober 2025
+  URL: https://publications.europa.eu/resource/celex/02016R0399-20251012
+  note: Amtlicher XHTML-Volltext; Art. 5 und Anhang VI Nr. 3.2.4–3.2.6. Kein Nachweis örtlicher balearischer
+    Öffnungszeiten oder elektronischer Yacht-Meldewege.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-sasemar-navtex-web-20261207
+  title: NAVTEX y avisos a navegantes – veröffentlichter Stationsplan
+  URL: https://www.salvamentomaritimo.es/mejora-tu-seguridad/control-y-servicios-en-la-mar/navtex-y-avisos-a-navegantes
+  note: 'Undatierte amtliche Fachseite am 7. Dezember 2026 direkt vollständig gelesen. Tabelle Valencia/Cabo
+    la Nao: 490 kHz M, 518 kHz X; Wetterzeiten getrennt von Warnnachrichtensendeplätzen. Kein tagesaktueller
+    Ausfallnachweis.'
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-sasemar-tiempo-web-20261207
+  title: El tiempo – Küstenfunk- und NAVTEX-Sendepläne
+  URL: https://www.salvamentomaritimo.es/mejora-tu-seguridad/navegacion-de-recreo/antes-de-zarpar/el-tiempo
+  note: Undatierte amtliche Fachseite direkt gelesen; Küstenfunkzeilen Menorca/Palma/Ibiza und NAVTEX-Tabelle.
+    UKW-Küstenfunkstellen nicht mit CCS Palma gleichgesetzt; keine widersprüchlichen MF-Warnzeiten übernommen.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web

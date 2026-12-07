@@ -1,0 +1,61 @@
+bericht: editorial/balearen-fachabschluss-2026-12-07.md
+befunde:
+- id: b-001
+  abschnitt: sec-04-04-wetterberichte
+  art: fakt
+  schweregrad: blockierend
+  befund: Veröffentlichte NAVTEX-Kennungen/Frequenzen/Seewetterzeiten sowie Küstenfunk-Sendezeiten und
+    Arbeitskanäle Menorca/Palma/Ibiza direkt am amtlichen Volltext bestätigt und in 4.4 getrennt dargestellt.
+    Keine Zusage störungsfreien Betriebs am Reisetag.
+  richtung: Vor Reise betriebliche Änderungen prüfen; veröffentlichte Planprüfung für den beschriebenen
+    Überblicksumfang abgeschlossen.
+  frage: Welcher aktuelle amtliche Beleg bestätigt den konkreten Anwendungsfall?
+  varianten:
+  - Amtlichen Fachtext und dessen aktuellen Änderungsstand beschaffen.
+  - Schriftliche Auskunft der zuständigen Stelle für den konkreten Anlauf beziehungsweise Betrieb einholen.
+  status: erledigt
+  quelle: editorial/balearen-fachabschluss-2026-12-07.md
+- id: b-002
+  abschnitt: sec-05-01-einreise-und-papiere
+  art: fakt
+  schweregrad: blockierend
+  befund: Konsolidierter Schengener Grenzkodex, Art.5 und Anhang VI3.2.4–3.2.6, vollständig im relevanten
+    Umfang gelesen; Personenliste, Schiffsunterlagen und Ausnahmehafenverfahren ergänzt. Örtliche Yacht-Meldewege/Verkehrsstunden
+    und Abfertigungsstellen in Palma/Eivissa/Maó weiterhin nicht vollständig bestätigt.
+  richtung: Aktuelle schriftliche Verfahrensanweisung der zuständigen spanischen Grenzbehörde für Privatyachten
+    beschaffen; nicht aus allgemeinem Kontaktverzeichnis ableiten.
+  frage: Welcher aktuelle amtliche Beleg bestätigt den konkreten Anwendungsfall?
+  varianten:
+  - Amtlichen Fachtext und dessen aktuellen Änderungsstand beschaffen.
+  - Schriftliche Auskunft der zuständigen Stelle für den konkreten Anlauf beziehungsweise Betrieb einholen.
+  status: offen
+  quelle: editorial/balearen-fachabschluss-2026-12-07.md
+- id: b-003
+  abschnitt: sec-05-03-steuern-und-abgaben
+  art: fakt
+  schweregrad: blockierend
+  befund: UZK-DA-Konsolidierung01.11.2026 Art.212–218 einschließlich Nutzer-Ausnahmen und Anmeldebestimmungen
+    direkt gelesen; Bedingungen,18-Monats-Frist und begrenzte Ausnahmen in5.3 ergänzt und mit AEAT sowie
+    TAXUD-Leitfaden30.04.2026 gegengeprüft.
+  richtung: Individuelle Zollbewilligung bleibt Einzelfall; fachliche Lücke des beschriebenen Grundlagenumfangs
+    erledigt.
+  frage: Welcher aktuelle amtliche Beleg bestätigt den konkreten Anwendungsfall?
+  varianten:
+  - Amtlichen Fachtext und dessen aktuellen Änderungsstand beschaffen.
+  - Schriftliche Auskunft der zuständigen Stelle für den konkreten Anlauf beziehungsweise Betrieb einholen.
+  status: erledigt
+  quelle: editorial/balearen-fachabschluss-2026-12-07.md
+- id: b-004
+  abschnitt: sec-05-05-charter
+  art: fakt
+  schweregrad: blockierend
+  befund: 'Charter-Verfahrenslücke im dargestellten Überblicksumfang behoben: neue Norm 44/2025 und aktuelles
+    SIA-Portal gelesen, aufgehobene 21/2017-Grundlage und Zweijahresangabe ersetzt.'
+  richtung: Vor individueller gewerblicher Nutzung konkrete Fahrzeug-/Flaggen-/Zulassungsvoraussetzungen
+    nach aktueller Norm prüfen.
+  frage: Welcher aktuelle amtliche Beleg bestätigt den konkreten Anwendungsfall?
+  varianten:
+  - Amtlichen Fachtext und dessen aktuellen Änderungsstand beschaffen.
+  - Schriftliche Auskunft der zuständigen Stelle für den konkreten Anlauf beziehungsweise Betrieb einholen.
+  status: erledigt
+  quelle: research/restpunkte-umgebung-2026-12-07.md

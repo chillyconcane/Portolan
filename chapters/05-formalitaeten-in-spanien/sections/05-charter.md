@@ -21,14 +21,16 @@ Balearische Anmeldung, technische Zulässigkeit und Anerkennung der Befähigung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+Nachprüfung 07.12.2026: `research/restpunkte-umgebung-2026-12-07.md`; aktueller Befundstand `editorial/restpunkte-umgebung-2026-12-07.yml`.
+
 Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 5.5, und den Prüfbericht `editorial/kapitel-05-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Die Vermietung einer Yacht ist eine gewerbliche Nutzung mit eigenen Voraussetzungen. Das balearische Dekret 21/2017 unterscheidet Charter mit und ohne Besatzung. Es enthält Anforderungen an die zulässigen Schiffe und verlangt vor Beginn der Tätigkeit für jedes Boot eine *declaración responsable*, eine verantwortliche Erklärung über die Erfüllung der Voraussetzungen. Das ist weder eine private Liegeplatzmeldung noch eine bloße Umschreibung des Eigentums.
+Die gewerbliche Vermietung einer Yacht unterliegt auf den Balearen dem Dekret 44/2025. Es ersetzt das Dekret 21/2017 und unterscheidet weiterhin Vermietung mit und ohne Besatzung. Vor Tätigkeitsbeginn ist für jedes Fahrzeug eine elektronische declaración responsable einzureichen, die Erklärung über die Erfüllung der Voraussetzungen, zusammen mit dem Gebührennachweis.
 
-Im Regelungsstand von 2017 ist ein zweijähriger Erneuerungsrhythmus vorgesehen. Eine Berechtigung aus einer anderen spanischen autonomen Gemeinschaft erlaubt danach nicht automatisch den Charterbetrieb auf den Balearen; eine von dort ausgehende Fahrt mit Anlauf ist davon zu unterscheiden. Eine aktuelle Bestätigung des heutigen Verfahrens und etwaiger späterer Änderungen liegt hier nicht vor.
+Die Erklärung gilt ein Jahr ab Einreichung. Sie ersetzt weder erforderliche Liegeplatz-, Bojen- oder Ein- und Ausschiffungsberechtigungen noch sonstige vorgeschriebene Genehmigungen. Änderungen der erklärten Daten und der Voraussetzungen sind mitzuteilen. Die Berechtigung einer anderen autonomen Gemeinschaft erlaubt keinen örtlichen Charterbetrieb auf den Balearen; eine von dort ausgehende Reise mit Rückkehr dorthin ist gesondert geregelt.
 
-Bei Charter ohne Besatzung muss der Vermieter die ausreichende Befähigung des Charterers prüfen. Bei spanischer Flagge sind die spanischen Regeln zur Anerkennung ausländischer Titel maßgeblich. Eine Steuerbefreiung für ausschließlich gewerbliche Vermietung ersetzt weder dieses Verfahren noch die übrigen Betriebsanforderungen. Umgekehrt folgt aus einer gewerblichen Anmeldung nicht automatisch die Befreiung von der Zulassungssteuer.
+Ohne Besatzung muss der Charterer seine ausreichende nautische Befähigung nachweisen; andernfalls darf der Vermieter den Vertrag nicht schließen. Bei Charter mit Besatzung gelten die einschlägigen beruflichen Befähigungsanforderungen. Der Vermieter muss außerdem die Zulässigkeit des Fahrzeugs und die vorgeschriebenen Unterlagen sicherstellen.
 
-Vor Vertragsabschluss sind Boot, Flagge, erlaubte Nutzungsart, Versicherungsumfang und Befähigung zusammen abzugleichen. Die private Mitnahme von Gästen und eine entgeltliche Vermietung dürfen nicht gleichbehandelt werden.
+Boot, Flagge, erlaubte Nutzungsart, Versicherung, Steuern und Befähigung sind vor Vertragsabschluss getrennt abzugleichen. Die gewerbliche Anmeldung begründet keine automatische Steuerbefreiung. Maßgeblicher abgeglichener Regelungsstand: Dekret vom 1. August 2025 und amtliches Verfahrensportal, gelesen am 7. Dezember 2026.
