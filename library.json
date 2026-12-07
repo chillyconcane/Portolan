@@ -4245,7 +4245,21 @@
       "volume": 11
     }
   ],
-  "sessions": [],
+  "sessions": [
+    {
+      "session": "portolan-redaktion-2026-12-07",
+      "branch": "ghostwriter/chat/portolan-redaktion-2026-12-07",
+      "base": "main",
+      "project": "Portolan – bibliotheksweite Redaktion, Revierregelwerk und Buchinitialisierung",
+      "book_branch": "main",
+      "saved_at": "2026-12-07T18:41:22Z",
+      "origin": {
+        "client": "Codex"
+      },
+      "status": "open",
+      "pr": "https://github.com/chillyconcane/Portolan/pull/1085"
+    }
+  ],
   "series": [
     {
       "id": "ser-revier-adria",
