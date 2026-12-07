@@ -146,3 +146,43 @@ references:
       - 11
   note: 'Gezielter Abgleich Hrid Galiola Nr. 12116/E2744, PDF-Seite 217: Kennung,
     Tragweite, Feuer-/Bauwerkshöhe, Racon. Kein heutiger Betriebsnachweis.'
+- id: src-hr-safety-navigation-52-2025
+  title: Pravilnik o sigurnosti pomorske plovidbe – NN52/2025
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2025_03_52_685.html
+  note: Amtlicher Originaltext, gezielt Art.59/60,102,105–110,143/144 gelesen; alte Naredba9/2007 einschließlich
+    Änderungen aufgehoben. Kein vollständiger Rechts-/Gebietsabgleich.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-hr-safety-amendment-40-2026
+  title: Änderung der Sicherheits-/VTS-Verordnung – NN40/2026
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2026_04_40_495.html
+  note: Änderungsartikel1–14 elektronisch gelesen. Art.59/60 und102 nicht geändert; Anlage4 ersetzt. Grafische
+    neue Sektorgrenzen nicht vollständig optisch geprüft.
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web
+- id: src-govhr-nautika-arrival-2026
+  title: Nautika – e-Nautika, kroatisches Behördenportal
+  URL: https://gov.hr/hr/nautika/1558?lang=sl
+  note: 'Kroatischer Text vollständig relevante Fachabschnitte gelesen: erster Anlauf/Datenänderung persönlich,
+    Wiederankunft elektronisch. Kein aktuelles Grenzstellenverzeichnis. Redaktionelle Überschrift des
+    Portalentwurfs nicht ins Buch übernommen.'
+  type: webpage
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  gw:
+    kind: web

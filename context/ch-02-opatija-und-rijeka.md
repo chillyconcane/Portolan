@@ -1,6 +1,8 @@
 ---
-source_commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
-source_digest: 8d9f3a0c1d27eeb4caf4673564492e64421e49521885f6cdbb7cc476cd6307e2
+source_commit: bb6bcf5d6ef94c264fde81a78130b8504601f398
+source_digest: 640ece9387b09fc479145b50f9804cbca9c55244f1e0a6a01decf54cb6526396
 ---
 
-Die drei Zugänge zum Riječki zaljev: Kvarner, Kvarnerić und Velebitski kanal. Vela Vrata, Landmarken, Strömung und überlieferte Verkehrsführung. Rijeka und Sušak, Bora, bezeichnete Ankergebiete sowie VTS- und Lotsenfunk. Werft Martinšćica, Industriehafen Bakar und Urinj; Boraexposition und Abgrenzung von Yachtliegeplätzen. ACI Marina Opatija und Marina Admiral; aktualisierte Betreiberangaben und örtliche Zuständigkeit. Vollständig redaktionell überarbeitet. Gezielter Küstenabgleich Pub. 132 (2020, berichtigt 06.04.2024); aktuelle Primärquellen nur im ausgewiesenen Umfang. Keine neue Autorenfreigabe. Restpunkte: editorial/initialisierung-kvarner-2026-12-07.md.
+RiječkiZaljev,Zugänge,VelaVrata,Rijeka/Bakar sowie Marinas. NN52/2025 mit40/2026: VelaVrata ab20m östlicher Verkehrsweg einlaufend,westlicher auslaufend. VTS14,62sekundär aufAnforderung,Manöver9; Lotsen12nicht neu bestätigt. Konkrete Yacht-Melderegeln und2026Sektorgrenzen nicht vollständig geprüft. Übrige Küsten-/Ankerwerte unverändert.
+
+Aktueller Restpunktbericht: editorial/restpunkte-umgebung-2026-12-07.md. Quellenverzeichnis: 14 Einträge. Keine neue Freigabe.

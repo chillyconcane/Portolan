@@ -217,3 +217,95 @@ checks:
   report: editorial/initialisierung-kvarner-2026-12-07.md
   note: Fünf wesentliche fachliche Gruppen sowie Bildgestaltung/Freigaben und Satz offen. Keine Veröffentlichungsreife.
   notes: 7
+- id: pr-005
+  kind: analysis:fact_check
+  scope:
+  - sec-02-02-vela-vrata
+  date: '2026-12-07'
+  result: incomplete
+  commit: bb6bcf5d6ef94c264fde81a78130b8504601f398
+  digests:
+    sec-02-02-vela-vrata: sha256:2e5011bb8f98eddf
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Gezielter Nachabgleich; verbleibende Buch-Befundgruppen nicht als vollständig geprüft ausgegeben.
+  notes: 7
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-02-02-vela-vrata
+  date: '2026-12-07'
+  result: passed
+  commit: bb6bcf5d6ef94c264fde81a78130b8504601f398
+  digests:
+    sec-02-02-vela-vrata: sha256:2e5011bb8f98eddf
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.
+- id: pr-007
+  kind: analysis:fact_check
+  scope:
+  - sec-05-03-tihi-kanal
+  date: '2026-12-07'
+  result: incomplete
+  commit: bb6bcf5d6ef94c264fde81a78130b8504601f398
+  digests:
+    sec-05-03-tihi-kanal: sha256:cf2ea22b51a1901e
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Gezielter Nachabgleich; verbleibende Buch-Befundgruppen nicht als vollständig geprüft ausgegeben.
+  notes: 7
+- id: pr-008
+  kind: proofreading
+  scope:
+  - sec-05-03-tihi-kanal
+  date: '2026-12-07'
+  result: passed
+  commit: bb6bcf5d6ef94c264fde81a78130b8504601f398
+  digests:
+    sec-05-03-tihi-kanal: sha256:cf2ea22b51a1901e
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.
+- id: pr-009
+  kind: analysis:fact_check
+  scope:
+  - sec-02-03-rijeka
+  date: '2026-12-07'
+  result: incomplete
+  commit: bb6bcf5d6ef94c264fde81a78130b8504601f398
+  digests:
+    sec-02-03-rijeka: sha256:6a03d0d91f18c8bc
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Gezielter Nachabgleich; verbleibende Buch-Befundgruppen nicht als vollständig geprüft ausgegeben.
+  notes: 7
+- id: pr-010
+  kind: proofreading
+  scope:
+  - sec-02-03-rijeka
+  date: '2026-12-07'
+  result: passed
+  commit: bb6bcf5d6ef94c264fde81a78130b8504601f398
+  digests:
+    sec-02-03-rijeka: sha256:6a03d0d91f18c8bc
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.
+- id: pr-011
+  kind: analysis:fact_check
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-07'
+  result: incomplete
+  commit: bb6bcf5d6ef94c264fde81a78130b8504601f398
+  digests:
+    sec-01-01-ueberblick: sha256:edb7d752b59c2759
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Gezielter Nachabgleich; verbleibende Buch-Befundgruppen nicht als vollständig geprüft ausgegeben.
+  notes: 7
+- id: pr-012
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-07'
+  result: passed
+  commit: bb6bcf5d6ef94c264fde81a78130b8504601f398
+  digests:
+    sec-01-01-ueberblick: sha256:edb7d752b59c2759
+  report: editorial/restpunkte-umgebung-2026-12-07.md
+  note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.

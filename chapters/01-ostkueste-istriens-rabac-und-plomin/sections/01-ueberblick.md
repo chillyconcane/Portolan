@@ -21,6 +21,8 @@ Küstenform Ostistriens, Gebrauch und begrenzter Redaktionsstand des Bands sowie
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+Nachprüfung 07.12.2026: `research/restpunkte-umgebung-2026-12-07.md`; aktueller Befundstand `editorial/restpunkte-umgebung-2026-12-07.yml`.
+
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.38, S. 188–189. Keine Freigabe.
@@ -40,6 +42,8 @@ Positionsangaben sind Übersichtspunkte in WGS84, keine geprüften Ansteuerungsw
 ### Personen, Schiff und Ankunft
 
 Kroatien gehört zum Schengen-Raum. Bei Ankunft von außerhalb dieses Raums sind zulässiger Grenzübertritt und Personenkontrolle gesondert zu klären. Staatsangehörigkeit und Aufenthaltsrecht gelten je Crewmitglied; Flagge, Registrierung, Nutzung und Zollstatus des Schiffs sind getrennt zu prüfen. Eine Liegeplatzzusage ersetzt keine erforderliche Schiffs-, Grenz- oder Zollabfertigung. Angaben ohne Gewähr.
+
+Das kroatische Behördenportal beschreibt für den ersten Anlauf eines ausländischen Boots sowie bei Änderungen der Schiffsdaten den persönlichen Bezug und die Zahlung des Sicherheitsgebührennachweises bei einer Hafenmeisterei oder Außenstelle. Für Wiederankünfte steht e-Nautika zur Verfügung; das Portal nennt dafür Nutzer aus EU und EWR. Diese Gebühren-/Ankunftsmeldung ersetzt keine erforderliche Grenz- oder Zollabfertigung. Welche Grenzstelle eine konkrete Seeankunft abfertigt, bleibt gesondert zu bestätigen (Portalabgleich 7. Dezember 2026).
 
 ### Kvarner
 

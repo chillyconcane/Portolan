@@ -1,6 +1,8 @@
 ---
-source_commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
-source_digest: 2e45d63cf42d64a3f59a78095eb76596deacd4ec6a546466f965fd92ff7956e9
+source_commit: bb6bcf5d6ef94c264fde81a78130b8504601f398
+source_digest: 52d11aca21120cbd8c5bfe7c4487037424a4fd9acf4a121d677229c1d64b437f
 ---
 
-Küstenform Ostistriens, Gebrauch und begrenzter Redaktionsstand des Bands sowie Trennung von Personen- und Schiffsformalitäten. Buchten Budava, Vinjole und Krnica mit Zufahrtsgefahren und überlieferten Ankerlagen. Raški zaljev, Trget und Bršica; Aquakultur, Leitungen, Missweisungsstörungen und Nutzungsgrenzen. Crna Punta, Koromačno, Rabac und Plomin mit Windexposition, Liege- und Ankerangaben. Vollständig redaktionell überarbeitet. Gezielter Küstenabgleich Pub. 132 (2020, berichtigt 06.04.2024); aktuelle Primärquellen nur im ausgewiesenen Umfang. Keine neue Autorenfreigabe. Restpunkte: editorial/initialisierung-kvarner-2026-12-07.md.
+Ostistrien,Budava,Vinjole,Krnica,Raša,Trget,Bršica,Rabac,Plomin mit bisherigen Beschreibungen und Nutzungsgrenzen. Vorne neu: amtliches e-Nautika-Verfahren, erster Anlauf/Datenänderung persönlich,Sicherheitsgebühr bei Hafenmeisterei; Wiederankunft elektronisch. Keine Ersetzung von Grenz-/Zollabfertigung oder Bestätigung konkreter Grenzstelle. Übrige Küste nicht neu fachlich geprüft.
+
+Aktueller Restpunktbericht: editorial/restpunkte-umgebung-2026-12-07.md. Quellenverzeichnis: 14 Einträge. Keine neue Freigabe.
