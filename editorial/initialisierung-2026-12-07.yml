@@ -131,10 +131,10 @@ befunde:
   abschnitt: book
   art: aufbau
   schweregrad: wesentlich
-  befund: 'Ortsgliederung am 8. Dezember 2026 in allen zehn Kapiteln umgesetzt: 135 Orte und150genaue Überschriftenzuordnungen.
-    89objektspezifische Positionslücken bleiben offen;33weitere Buchtextpositionen übernommen, nicht neu bestätigt.'
-  richtung: 'Strukturteil erledigt. Fehlende Positionsbelege gezielt beschaffen; vorhandene Textpositionen fachlich
-    gegenprüfen. Bericht: editorial/ortsgliederung-2026-12-08.md.'
+  befund: Ortsgliederung umgesetzt. Positionsfortschreibung:50eigene Textpositionen,4weitere Marinas ausreichend
+    durch getrennte Ansteuerungsbezüge abgedeckt;81notwendige Positionszuordnungen offen. Drei Betreiberwidersprüche
+    in eigener Befundliste.
+  richtung: Verbleibende81Zuordnungen und drei Betreiberwidersprüche gezielt prüfen. Bericht editorial/positionsrecherche-2026-12-08.md.
   status: offen
   quelle: editorial/initialisierung-2026-12-07.md
 - id: b-016

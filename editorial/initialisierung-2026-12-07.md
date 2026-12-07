@@ -55,3 +55,7 @@ Gesamtstand: **Initialisierung in Arbeit**. Die verbliebenen nautischen Angaben 
 ## Fortschreibung am 8. Dezember 2026
 
 Ortsgliederung nach ausdrücklicher Freigabe kapitelweit umgesetzt: [Bericht](ortsgliederung-2026-12-08.md). Der obige Startstand „nur7.1/39unverändert“ ist historisch; nun30Abschnitte neu gegliedert. Ortsstruktur erledigt, gezielte Positionsbeschaffung und übrige Fachprüfung weiterhin offen.
+
+## Weitere Fortschreibung: Betreiberpositionen
+
+[Positionsrecherche](positionsrecherche-2026-12-08.md):4direkte Zuordnungen und4Marinas mit gesonderten Ansteuerungsbezügen;81notwendige Positionszuordnungen weiterhin offen. Historische89er-Liste entsprechend fortgeschrieben. Drei Betreiberwidersprüche bleiben offen.

@@ -36,3 +36,7 @@ Neue Freigabeprotokolle für betroffene abgeschlossene Abschnitte: wieder geöff
 ## Weiterer Ablauf
 
 Für weitere unberührte Bände: kurze Bestands- und Identitätssichtung → Ortsgliederung und stabile Zuordnung → fachlicher Abgleich je Ort → Konsistenz- und Schlussprüfung. So müssen Belegzuordnungen und Verweise nach einer vollständigen Prüfung nicht erneut aufgeteilt werden. Dieser Hinweis dokumentiert die Arbeitsentscheidung, erteilt keine Freigabe für andere Bände.
+
+## Weitere Fortschreibung: Betreiberpositionen
+
+[Positionsrecherche](positionsrecherche-2026-12-08.md):4direkte Zuordnungen und4Marinas mit gesonderten Ansteuerungsbezügen;81notwendige Positionszuordnungen weiterhin offen. Historische89er-Liste entsprechend fortgeschrieben. Drei Betreiberwidersprüche bleiben offen.

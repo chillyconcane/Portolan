@@ -66,6 +66,8 @@ Die Preise für 2027 waren im November 2026 noch nicht veröffentlicht. 2026 kos
 
 Die **Marina Veli Rat** an der Nordwestküste liegt sehr geschützt.
 
+Standort-/Kontaktpunkt: 44°08′36,2″ N, 14°50′53,1″ E. Die Position ist nicht als Einfahrtswaypoint ausgewiesen.
+
 ### Sali und Božava – Grenzabfertigung
 
 **Sali** und **Božava** sind im Sommer Einklarierungshäfen, ganzjährig ist es Zadar.

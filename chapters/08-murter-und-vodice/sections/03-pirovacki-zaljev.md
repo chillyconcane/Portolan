@@ -46,6 +46,8 @@ Die Klappbrücke von **Tisno** verbindet Murter mit dem Festland. Sie öffnet zw
 
 **ACI Marina Jezera** an der Südostküste von Murter, gut 1 sm südlich der Brücke: rund 225 Plätze bis 20 m, bis 3 m, UKW 17, Tel. +385 22 439 295. Das Inselchen Školjić hält den Ostwind ab.
 
+Ansteuerungsbezug: Das Orientierungsfeuer auf Maslinjak liegt auf 43°46,1′ N, 15°41,0′ E. Es ist vom Feuer am Wellenbrecher der Marina zu unterscheiden.
+
 ### Weitere Marinas auf Murter und am Festland
 
 Weitere Marinas sind Hramina und Betina auf Murter, Pirovac, Tribunj und ACI Vodice.

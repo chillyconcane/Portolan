@@ -39,3 +39,5 @@ Die Luka Rogoznica (43°31'N, 15°58'E) ist eine von Land umschlossene Bucht zwi
 ### Marina Frapa
 
 Die **Marina Frapa** liegt in der Bucht Soline gegenüber dem Ort Rogoznica: 462 Plätze an zehn Stegen, auch für Yachten über 40 m, UKW 11 und 17, Tel. +385 22 559 900, mit Tankstelle. Bojen liegen hinter dem zehnten Steg an der Einfahrt.
+
+Marina-Standort: 43°31,8′ N, 15°57,8′ E. Die Standortangabe ist kein gesondert ausgewiesener Einfahrtswaypoint.

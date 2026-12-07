@@ -1,0 +1,26 @@
+bericht: editorial/positionsrecherche-2026-12-08.md
+befunde:
+- id: b-001
+  abschnitt: sec-04-02-zadar
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Unterschiedliche Betreiberpositionen: 44°7′47″ N, 15°12′36″ E; 44°07′54″ N, 15°12′36″ E'
+  richtung: Punktzweck/Bezugsstelle klären; nicht mitteln oder als Einfahrt ausgeben.
+  status: offen
+  quelle: src-positionen-dmarin-borik-20261208
+- id: b-002
+  abschnitt: sec-04-02-zadar
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Unterschiedliche Betreiberpositionen: 44°3′14″ N, 15°18′1″ E; 44°3′10″ N, 15°18′4″ E'
+  richtung: Punktzweck/Bezugsstelle klären; nicht mitteln oder als Einfahrt ausgeben.
+  status: offen
+  quelle: src-positionen-dmarin-dalmacija-20261208
+- id: b-003
+  abschnitt: sec-09-03-sibenik
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Unterschiedliche Betreiberpositionen: 43°43′8″ N, 15°53′59″ E; 43°43′0″ N, 15°54′3″ E'
+  richtung: Punktzweck/Bezugsstelle klären; nicht mitteln oder als Einfahrt ausgeben.
+  status: offen
+  quelle: src-positionen-dmarin-mandalina-20261208

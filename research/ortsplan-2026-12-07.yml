@@ -1048,3 +1048,9 @@ fortschreibung:
   begleitzuordnung: research/ortsunterabschnitte.yml
   hinweis: 72 historische Kandidaten geprüft; bloße Erwähnungen nicht zu Leerabschnitten ausgebaut. Keine neue amtliche
     Positionsbestätigung und kein OSM-Lauf.
+  positionsrecherche:
+    datum: '2026-12-08'
+    bericht: editorial/positionsrecherche-2026-12-08.md
+    direkte_luecken_geschlossen: 4
+    marinas_mit_ausreichendem_ansteuerungsbezug: 4
+    offene_pflichtluecken: 81
