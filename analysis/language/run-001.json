@@ -1,0 +1,45 @@
+{
+ "kind": "language",
+ "scope": "book",
+ "run": "run-001",
+ "created_at": "2026-12-07T16:32:51+00:00",
+ "result_digest": "e2aa30afe4af208bb34b63a1c9790c1ae4f3b5acc9e066bc85a65ab27debcd6f",
+ "items": [
+  {
+   "kind": "same_start",
+   "text": "3 Sätze hintereinander beginnen mit „Die“",
+   "quote": "Die Isla de Alborán wird als vorgelagertes Gebiet berücksichtigt.",
+   "where": "1.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Vorhersage“ 3× innerhalb von 80 Wörtern",
+   "quote": "Ein fester Zuschlag von zwei oder drei Beaufortstufen auf jede Vorhersage ist keine belastbare",
+   "where": "2.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Wasserstand“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Tabelle beschreibt mittlere Bezugsverhältnisse, nicht den Wasserstand des heutigen Hochwassers.",
+   "where": "3.3"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Fahrzeuge“ 3× innerhalb von 80 Wörtern",
+   "quote": "Kleine Fahrzeuge und Segelfahrzeuge dürfen die sichere Durchfahrt eines Maschinenfahrzeugs auf dem Einbahnweg nicht",
+   "where": "4.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Marina“ 3× innerhalb von 80 Wörtern",
+   "quote": "August 2026, läuft eine Yacht zunächst direkt eine kommerzielle Marina an, sofern der Hafenkapitän",
+   "where": "4.2"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 92 Wörtern",
+   "quote": "| Feuer / NGA-Nr. | Position N / W | Kennung; Periode | Feuerhöhe",
+   "where": "4.4"
+  }
+ ]
+}

@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Papiere und Abgaben in Spanien, Ein- und Ausklarieren in Gibraltar außerhalb von EU und Schengen.
+Getrennte Personeneinreise, Schiffsunterlagen, Hafen- und Zollverfahren in Spanien und Gibraltar.
 
 ## Ziel des Kapitels
 
-Formalitäten in Spanien und Gibraltar so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Getrennte Personeneinreise, Schiffsunterlagen, Hafen- und Zollverfahren in Spanien und Gibraltar. Aussagen mit intern nachvollziehbaren Quellen, sachlichem Stand und erkennbaren Grenzen vermitteln.
 
 ## Abschnitte
 
@@ -14,12 +14,12 @@ Formalitäten in Spanien und Gibraltar so beschreiben, dass der Skipper den Absc
 |---|---|---|
 | 5.1 | Spanien | `revision` |
 | 5.2 | Gibraltar | `revision` |
-| 5.3 | Meldepflicht der Berufsschifffahrt | `revision` |
+| 5.3 | Meldepflicht der Berufsschifffahrt | `ready_for_approval` |
 
 ## Kapitelstatus
 
-`in_progress`
+`review`
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Eigenständige Fassung nach dem gemeinsamen Revierregelwerk. Prüfung und offene fachliche Nachweise im Kapitelbericht vom 7. Dezember 2026. Keine Autorenfreigabe oder Veröffentlichung.

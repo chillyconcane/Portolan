@@ -5,7 +5,7 @@ title: Meeresschutzgebiete
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,20 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Meeresreserve, Fischereischutzgebiet und Naturpark getrennt; Yacht-Nutzungsregeln noch zu bestätigen.
 
 ## Kurzbeschreibung
 
-Militärische Gebiete bei Gibraltar und Cartagena, Schutzgebiete am Cabo de Gata und um Alborán.
+Meeresreserve, Fischereischutzgebiet und Naturpark getrennt; Yacht-Nutzungsregeln noch zu bestätigen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/kapitel-06-pruefung-2026-12-07.md.
 
 ## Manuskript
 
-- **Isla de Alborán:** Um die Insel liegt ein kreisförmiges Fischereischutzgebiet mit 12 sm Radius, in 1 sm Abstand von der Küste zusätzlich ein Meeresschutzgebiet. Auf der Insel ist eine kleine militärische Besatzung stationiert; Anlanden ist nicht erlaubt. Die staatliche Reserva marina besteht seit 1997 mit 1.650 ha; die Kernzone reicht 0,5 sm um die Insel und die Untiefe Piedra Escuela, geangelt werden darf nur mit der Schleppangel. Befahrens- und Ankerregeln für Yachten wurden nicht ermittelt.
-- **Cabo de Gata:** Der Naturpark Cabo de Gata-Níjar schließt einen Meeresstreifen mit Schutzzonen ein; die staatliche Reserva marina umfasst seit 1995 rund 4.650 ha. Tauchen ist außerhalb der Kernzonen mit Genehmigung erlaubt. Anker- und Befahrensregeln für Yachten wurden nicht ermittelt.
-- Die Steilküste von Maro-Cerro Gordo östlich von Nerja ist Naturgebiet mit Meeresteil; Regeln für Yachten wurden nicht ermittelt.
+Meeresschutzgebiete, Fischereischutzgebiete und Naturparke können unterschiedliche Grenzen und Nutzungsregeln haben. Eine Erlaubnis zum Befahren gestattet nicht automatisch Ankern, Tauchen, Fischen oder Landgang. Eine geschützte Fläche ist umgekehrt nicht allein wegen ihrer Bezeichnung vollständig für die Schifffahrt gesperrt.
 
-Auch hier stehen Seegraswiesen aus Posidonia oceanica unter Schutz; geankert wird auf Sand.
+Bei der Isla de Alborán umfasst die Meeresreserve etwa 1.650 ha. Sie reicht bis eine Seemeile um die Insel und schließt außerdem einen Kreis von einer halben Seemeile um die Untiefe Piedra Escuela ein. Innerhalb bestehen streng geschützte Teilbereiche. Die größere Fischereischutzzone ist ein gesondertes Gebiet mit eigener Abgrenzung (amtlicher Informationsstand abgerufen am 7. Dezember 2026).
+
+Bei Cabo de Gata-Níjar bestehen Meeresreserve und Naturpark mit unterschiedlichen Zuständigkeiten und Zonierungen. Eine Fischerei- oder Tauchregel für eine Teilzone erlaubt keine allgemeine Aussage über die Nutzung der gesamten Küste. Entsprechendes gilt für den Meeresteil von Maro-Cerro Gordo.
+
+**Aktuelle Anker-, Befahrens- und gegebenenfalls Landgangsregeln für den gewählten Platz müssen vor dem Anlaufen bestätigt sein.** Für die genannten Schutzgebiete liegt hier noch keine vollständige Yacht-Nutzungsprüfung sämtlicher Zonen vor. Aus einer hellen Sandfläche oder der Anwesenheit anderer Boote darf deshalb keine Erlaubnis abgeleitet werden. Auch Kette und Schwojkreis dürfen empfindliche Meereslebensräume nicht beeinträchtigen.

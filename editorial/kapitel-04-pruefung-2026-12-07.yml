@@ -1,0 +1,23 @@
+bericht: editorial/kapitel-04-pruefung-2026-12-07.md
+befunde:
+- id: b-001
+  abschnitt: sec-04-01-verkehrstrennungsgebiet-und-meldesystem
+  art: fakt
+  schweregrad: blockierend
+  befund: Aktueller vollständiger yachtbezogener GIBREP-/Gibraltar-VTS-Melde- und
+    Hörwacheplan nicht bestätigt.
+  richtung: NGA2025 und aktuelle allgemeine GPA-Seite sind gelesen. Heute gültigen
+    fahrzeugbezogenen Meldeplan bei den zuständigen Verkehrsdiensten bestätigen; gemeinsamer
+    Hinweis für4.2.
+  status: offen
+  quelle: research/quellenabgleich-2026-12-07.md
+- id: b-002
+  abschnitt: sec-04-05-seekarten-wetterberichte-und-seenotrettung
+  art: fakt
+  schweregrad: blockierend
+  befund: Aktueller vollständiger amtlicher Funk-/NAVTEX-/SAR-Betriebsplan nicht bestätigt.
+  richtung: Aktuelle Stationskennungen, Frequenzen, Arbeitskanäle, Sendezeiten und
+    Zuständigkeiten beschaffen; Salvamento-Seite liefert503, AEMET-Guide2016 ist kein
+    Betriebsnachweis.
+  status: offen
+  quelle: research/quellenabgleich-2026-12-07.md

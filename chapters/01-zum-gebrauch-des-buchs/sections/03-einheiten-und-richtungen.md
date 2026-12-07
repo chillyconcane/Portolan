@@ -2,10 +2,10 @@
 id: sec-01-03-einheiten-und-richtungen
 number: '1.3'
 title: Einheiten und Richtungen
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,20 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Rechtweisende Richtungen, Windherkunft und Stromversatz, Einheiten, Höhen- und Zeitbezüge.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Rechtweisende Richtungen, Windherkunft und Stromversatz, Einheiten, Höhen- und Zeitbezüge.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/kapitel-01-pruefung-2026-12-07.md.
 
 ## Manuskript
 
-- Peilungen und Kurse sind rechtweisend, in Grad von 000° bis 360° im Uhrzeigersinn. Grobe Richtungen erscheinen als Himmelsrichtung (N, NO, SW …).
-- Bei Wind zählt die Richtung, aus der er kommt, bei Strom die Richtung, in die er setzt.
-- Entfernungen stehen in Seemeilen, kurze Strecken in Metern oder Kabellängen.
-- Tiefen beziehen sich auf das Kartennull, Höhen auf die Bezugshöhe der Seekarte, beide in Metern. Gezeitenangaben beziehen sich auf die Hochwasserzeit von Gibraltar.
-- Positionen stehen als Breite und Länge in Grad und Minuten.
+Peilungen und Kurse sind rechtweisend. Winkel werden im Uhrzeigersinn von 000° bis 360° gezählt; allgemeine Richtungen erscheinen als Himmelsrichtungen. Windrichtungen bezeichnen die Herkunft, Stromrichtungen den Versatz: Ostwind kommt aus Osten, Oststrom setzt nach Osten.
+
+Entfernungen stehen in Seemeilen (sm), kurze Strecken in Metern. Eine Seemeile entspricht 1.852 m, eine Kabellänge einem Zehntel davon. Geschwindigkeiten stehen in Knoten (kn), Tiefen und Höhen in Metern. Positionen bestehen aus Breite und Länge in Grad und Minuten; die gerundeten Leuchtfeuerpositionen sind Zuordnungshilfen und keine Ansteuerungswegpunkte.
+
+Kartentiefe und Wasserstand müssen vor einer Tiefenberechnung auf dasselbe Bezugsniveau bezogen werden. Höhen eines Feuers und seines Bauwerks sind verschiedene Angaben. Hochwasserhöhe und Tidenhub dürfen ebenfalls nicht gleichgesetzt werden; Abschnitt 3.3 erklärt die Unterschiede.
+
+Zeitbezüge auf Hochwasser Gibraltar gelten nur bei den ausdrücklich damit beschriebenen Stromverhältnissen. Sie sind keine allgemeine Zeitregel für das gesamte Revier. Bei Funk- und Wetterangaben sind Zeitzone, Ausgabezeit und Gültigkeit gesondert zu lesen; UTC ist nicht ohne Umrechnung mit spanischer Ortszeit gleichzusetzen.

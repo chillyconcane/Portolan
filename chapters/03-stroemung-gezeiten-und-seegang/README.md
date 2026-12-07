@@ -2,26 +2,26 @@
 
 ## Kurzbeschreibung
 
-Einstrom aus dem Atlantik, Gezeitenströme unter Land, Kabbelungen bei Tarifa und vor den Kaps.
+Veränderlicher Strom, Kabbelungen, getrennte Gezeitenhöhen und Tidenhübe sowie Seegang.
 
 ## Ziel des Kapitels
 
-Strömung, Gezeiten und Seegang so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Veränderlicher Strom, Kabbelungen, getrennte Gezeitenhöhen und Tidenhübe sowie Seegang. Aussagen mit intern nachvollziehbaren Quellen, sachlichem Stand und erkennbaren Grenzen vermitteln.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Strömung in der Meerenge | `revision` |
-| 3.2 | Stromkabbelungen | `revision` |
-| 3.3 | Gezeiten | `revision` |
-| 3.4 | Ströme vor Gibraltar | `revision` |
-| 3.5 | Seegang | `revision` |
+| 3.1 | Strömung in der Meerenge | `ready_for_approval` |
+| 3.2 | Stromkabbelungen | `ready_for_approval` |
+| 3.3 | Gezeiten | `ready_for_approval` |
+| 3.4 | Ströme vor Gibraltar | `ready_for_approval` |
+| 3.5 | Seegang | `ready_for_approval` |
 
 ## Kapitelstatus
 
-`in_progress`
+`ready_for_approval`
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Eigenständige Fassung nach dem gemeinsamen Revierregelwerk. Prüfung und offene fachliche Nachweise im Kapitelbericht vom 7. Dezember 2026. Keine Autorenfreigabe oder Veröffentlichung.

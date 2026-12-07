@@ -2,10 +2,10 @@
 id: sec-01-05-was-das-buch-nicht-beschreibt
 number: '1.5'
 title: Was das Buch nicht beschreibt
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,16 +13,20 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Revierweite Grundlagen gegenüber regionalen Hafenansteuerungen und vollständigen Verzeichnissen abgrenzen.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Revierweite Grundlagen gegenüber regionalen Hafenansteuerungen und vollständigen Verzeichnissen abgrenzen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/kapitel-01-pruefung-2026-12-07.md.
 
 ## Manuskript
 
-Leuchtfeuer und Funknavigationshilfen werden nur genannt, soweit sie für die Ansteuerung wichtig sind; Kennungen, Sektoren und Reichweiten im Einzelnen gehören ins aktuelle Leuchtfeuerverzeichnis. Häfen und Anlagen der Großschifffahrt in der Bucht von Algeciras erscheinen nur, soweit sie Yachten betreffen.
+Der Band erklärt revierweite Bedingungen und ausgewählte örtliche Gefahren. Er enthält keine vollständige Liste von Häfen, Liegeplätzen, Untiefen und Versorgungsmöglichkeiten. Eine Bucht oder ein Kap wird als Beispiel für Wind, Strom oder Exposition behandelt, nicht als ausgearbeitete Ansteuerung.
+
+Die acht Küstenfeuer in Abschnitt 4.4 sind eine Auswahl. Vollständige Sektoren, Nahbereichsfeuer, weitere Seezeichen und laufende Berichtigungen sind für die konkrete Route zusätzlich erforderlich. Die Angaben zum Schiffsverkehr ersetzen weder die aktuelle Karte noch ein vorgeschriebenes Meldeverfahren.
+
+Industrielle Anlagen in der Bucht von Algeciras und die militärisch genutzten Teile von Gibraltar oder Cartagena werden nur soweit behandelt, wie sie die übergeordnete Yachtplanung beeinflussen. Eine beschriebene Zufahrt ist keine Einlaufberechtigung.

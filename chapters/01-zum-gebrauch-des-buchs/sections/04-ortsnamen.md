@@ -2,10 +2,10 @@
 id: sec-01-04-ortsnamen
 number: '1.4'
 title: Ortsnamen
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,16 +13,20 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Örtliche spanische und englische Namen sowie eindeutige Zuordnung von Hafen und Küstenpunkt.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Örtliche spanische und englische Namen sowie eindeutige Zuordnung von Hafen und Küstenpunkt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/kapitel-01-pruefung-2026-12-07.md.
 
 ## Manuskript
 
-Ortsnamen stehen in der spanischen Schreibweise mit den Akzenten, die die Vorlage weglässt (Málaga, Almería, Águilas). In Gibraltar gelten die englischen Namen (Europa Point). Gebräuchliche deutsche Namen stehen beim ersten Auftreten in Klammern. Ein Ortsname sagt nichts über die politische Zugehörigkeit eines Gebiets aus.
+Ortsnamen stehen in der örtlichen Schreibweise mit Akzenten, etwa Málaga, Almería und Águilas. Für Gibraltar werden die gebräuchlichen englischen Ortsnamen verwendet, etwa Europa Point. Spanische und englische Bezeichnungen derselben Bucht können nebeneinander auftreten; Land, Hafen und Lage sind beim Vergleich nautischer Unterlagen mitzuprüfen.
+
+Eine Insel, ein Kap und der benachbarte Hafen können ähnliche Namen tragen. Bei Funkmeldungen und Reservierungen muss deshalb der tatsächlich gemeinte Ort eindeutig sein. In der Leuchtfeuerübersicht erleichtern die Verzeichnisnummern die Zuordnung unabhängig von abweichenden Schreibweisen.
+
+Die Namenswahl enthält keine Aussage zur politischen Zugehörigkeit eines umstrittenen Gebiets. Für eine Fahrt zählen die einschlägigen Verkehrsregeln und die Anordnungen der zuständigen Stellen.

@@ -5,7 +5,7 @@ title: Verkehrstrennungsgebiet und Meldesystem
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,20 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Verkehrstrennung, GIBREP-Fahrzeuggruppen und zu bestätigende aktuelle Meldeanforderungen.
 
 ## Kurzbeschreibung
 
-Verkehrstrennungsgebiet und Meldepflichten bei Tarifa Traffic, IALA-Region A, Seekarten, Wetterberichte, Küstenfunkstellen.
+Verkehrstrennung, GIBREP-Fahrzeuggruppen und zu bestätigende aktuelle Meldeanforderungen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/kapitel-04-pruefung-2026-12-07.md.
 
 ## Manuskript
 
-In der engen Meerenge und ihrer westlichen Zufahrt besteht ein von der IMO angenommenes Verkehrstrennungsgebiet mit Küstenverkehrszonen. Das Meldesystem zwischen 5°15' W und 5°58' W ist für die Berufsschifffahrt ab 300 BRZ, für Fahrzeuge mit gefährlicher Ladung und für Schleppverbände vorgeschrieben, nicht für Sportboote. Westwärts fahrende Schiffe melden sich beim Überqueren von 5°15' W bei Tarifa Traffic auf UKW-Kanal 10, ostwärts fahrende bei 5°58' W bei Tanger Traffic auf Kanal 69 (Stand 2011). Rund 300 Handelsschiffe am Tag fahren durch die Meerenge. Yachten bleiben außerhalb der Verkehrswege, halten sich auf der spanischen Seite in der Küstenverkehrszone und queren das Verkehrstrennungsgebiet, wenn nötig, rechtwinklig. Ob die Kanäle des Meldesystems noch gelten und welche Hörwache Sportbooten heute empfohlen wird, wurde in amtlichen Quellen nicht ermittelt.
+In der Meerenge und ihrer westlichen Zufahrt besteht ein Verkehrstrennungsgebiet mit Küstenverkehrszonen. Lage, Enden und Querungsstellen sind aus der aktuellen Karte zu bestimmen. Kleine Fahrzeuge und Segelfahrzeuge dürfen die sichere Durchfahrt eines Maschinenfahrzeugs auf dem Einbahnweg nicht behindern. Beim erforderlichen Queren soll die Kielrichtung möglichst rechtwinklig zur allgemeinen Verkehrsrichtung liegen; die übrigen Ausweichregeln bleiben bestehen.
 
-Tarifa Traffic ist Teil des Rettungszentrums MRCC Tarifa, das auch die Seenotrettung koordiniert. Die Station sendet regelmäßig Warnungen, Verkehrs- und Wetterinformationen auf Englisch und bei Bedarf auf Spanisch.
+Das Meldesystem GIBREP erfasst im nautischen Stand Juli 2025 unter anderem Schiffe ab 300 BRZ (Bruttoraumzahl), Fahrzeuge mit gefährlicher oder möglicherweise umweltschädlicher Ladung sowie Schlepp- und Schubverbände. Auch bestimmte Fahrzeuge unter 300 BRZ werden bei Fischerei oder einer Notlage im Verkehrsweg beziehungsweise in der Trennzone erfasst. Eine pauschale Ausnahme für jedes als Sportboot bezeichnete Fahrzeug ist daraus nicht abzuleiten.
 
-In der Meerenge herrscht dichter Verkehr, darunter Fähren und Schnellfähren zwischen Tarifa, der Bucht von Algeciras, Ceuta, Tanger und Tanger-Méditerranée. Die Vorlage meldet in den Zufahrten örtliche magnetische Missweisungen.
+Das beschriebene Meldegebiet liegt zwischen 5° 15,0′ W und 5° 58,0′ W. Westwärts fahrende meldepflichtige Schiffe wenden sich am östlichen Eintritt an Tarifa Traffic, ostwärts fahrende am westlichen Eintritt an Tanger Traffic. Die zugehörigen Kanäle sind mit Stand Juli 2025 UKW 10 beziehungsweise 69. Vor einer Fahrt müssen die heutige Anwendbarkeit, Hörwache und gegebenenfalls verlangte Meldung für das eigene Fahrzeug amtlich bestätigt werden.
+
+Fähren und Schnellfähren kreuzen die Längswege. Für eine Yacht sind deshalb auch die Küstenverkehrszone und eine Strecke außerhalb des Einbahnwegs keine verkehrsfreien Räume. Eine Bestätigung über Funk ersetzt keine eigene Ausguck- und Kollisionsverhütungspflicht.

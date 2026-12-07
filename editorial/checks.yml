@@ -1,0 +1,720 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: analysis:language
+  scope:
+  - book
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '16:32'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-01-01-ueberblick: sha256:7c772dc1e54c17de
+    sec-01-02-grundlage-und-stand: sha256:070b8447dd4224f1
+    sec-01-03-einheiten-und-richtungen: sha256:a943c9aa74576237
+    sec-01-04-ortsnamen: sha256:2c88d3030c3ccf6c
+    sec-01-05-was-das-buch-nicht-beschreibt: sha256:976a9a65c2d69d5c
+    sec-01-06-nicht-zur-navigation: sha256:870144a57a9bad68
+    sec-02-01-levante-und-poniente: sha256:bbed764d4ad4d5e3
+    sec-02-02-gibraltar: sha256:39b5d3b49a42751c
+    sec-02-03-costa-del-sol-und-alboranmeer: sha256:430986a54a45ad94
+    sec-02-04-sicht: sha256:28786c7ae62be574
+    sec-03-01-stroemung-in-der-meerenge: sha256:de482290f08cf2dc
+    sec-03-02-stromkabbelungen: sha256:a29f0acacf32bdd5
+    sec-03-03-gezeiten: sha256:247d4a82ec4700d0
+    sec-03-04-stroeme-vor-gibraltar: sha256:61e6a0ab08b31439
+    sec-03-05-seegang: sha256:739f922db32be018
+    sec-04-01-verkehrstrennungsgebiet-und-meldesystem: sha256:56d23e93477af182
+    sec-04-02-gibraltar-vts: sha256:903816c6a9e53f65
+    sec-04-03-betonnung-und-thunfischnetze: sha256:4276950db318b4ff
+    sec-04-04-wichtige-leuchtfeuer: sha256:6e44d8bcf2f064a4
+    sec-04-05-seekarten-wetterberichte-und-seenotrettung: sha256:d8770dd991db3a5c
+    sec-05-01-spanien: sha256:8be726277c37295f
+    sec-05-02-gibraltar: sha256:fd33bed7b3993ef8
+    sec-05-03-meldepflicht-der-berufsschifffahrt: sha256:dd73cd4a294e75cd
+    sec-06-01-orcas-in-der-meerenge: sha256:34a3c20fd529001a
+    sec-06-02-wale: sha256:8d3f102b97e52fab
+    sec-06-03-meeresschutzgebiete: sha256:a9f0f0221e8e361d
+    sec-06-04-militaerische-gebiete-und-sperrgebiete: sha256:3cd55016914ebf6d
+    sec-06-05-wracks-leitungen-und-kabel: sha256:5e440094729e1d31
+  report: analysis/language/run-001.md
+  run: run-001
+- id: pr-002
+  kind: analysis:language
+  scope:
+  - book
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '16:33'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-01-01-ueberblick: sha256:f5241d37a17e0a31
+    sec-01-02-grundlage-und-stand: sha256:070b8447dd4224f1
+    sec-01-03-einheiten-und-richtungen: sha256:a943c9aa74576237
+    sec-01-04-ortsnamen: sha256:2c88d3030c3ccf6c
+    sec-01-05-was-das-buch-nicht-beschreibt: sha256:976a9a65c2d69d5c
+    sec-01-06-nicht-zur-navigation: sha256:870144a57a9bad68
+    sec-02-01-levante-und-poniente: sha256:bbed764d4ad4d5e3
+    sec-02-02-gibraltar: sha256:39b5d3b49a42751c
+    sec-02-03-costa-del-sol-und-alboranmeer: sha256:430986a54a45ad94
+    sec-02-04-sicht: sha256:28786c7ae62be574
+    sec-03-01-stroemung-in-der-meerenge: sha256:de482290f08cf2dc
+    sec-03-02-stromkabbelungen: sha256:a29f0acacf32bdd5
+    sec-03-03-gezeiten: sha256:247d4a82ec4700d0
+    sec-03-04-stroeme-vor-gibraltar: sha256:61e6a0ab08b31439
+    sec-03-05-seegang: sha256:739f922db32be018
+    sec-04-01-verkehrstrennungsgebiet-und-meldesystem: sha256:56d23e93477af182
+    sec-04-02-gibraltar-vts: sha256:903816c6a9e53f65
+    sec-04-03-betonnung-und-thunfischnetze: sha256:4276950db318b4ff
+    sec-04-04-wichtige-leuchtfeuer: sha256:6e44d8bcf2f064a4
+    sec-04-05-seekarten-wetterberichte-und-seenotrettung: sha256:d8770dd991db3a5c
+    sec-05-01-spanien: sha256:99d07640a8b383c1
+    sec-05-02-gibraltar: sha256:fd33bed7b3993ef8
+    sec-05-03-meldepflicht-der-berufsschifffahrt: sha256:dd73cd4a294e75cd
+    sec-06-01-orcas-in-der-meerenge: sha256:34a3c20fd529001a
+    sec-06-02-wale: sha256:8d3f102b97e52fab
+    sec-06-03-meeresschutzgebiete: sha256:a9f0f0221e8e361d
+    sec-06-04-militaerische-gebiete-und-sperrgebiete: sha256:3cd55016914ebf6d
+    sec-06-05-wracks-leitungen-und-kabel: sha256:5e440094729e1d31
+  report: analysis/language/run-002.md
+  run: run-002
+- id: pr-003
+  kind: structure
+  scope:
+  - ch-01-zum-gebrauch-des-buchs
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-01-01-ueberblick: sha256:f5241d37a17e0a31
+    sec-01-02-grundlage-und-stand: sha256:070b8447dd4224f1
+    sec-01-03-einheiten-und-richtungen: sha256:a943c9aa74576237
+    sec-01-04-ortsnamen: sha256:2c88d3030c3ccf6c
+    sec-01-05-was-das-buch-nicht-beschreibt: sha256:976a9a65c2d69d5c
+    sec-01-06-nicht-zur-navigation: sha256:870144a57a9bad68
+  report: editorial/kapitel-01-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-004
+  kind: language
+  scope:
+  - ch-01-zum-gebrauch-des-buchs
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-01-01-ueberblick: sha256:f5241d37a17e0a31
+    sec-01-02-grundlage-und-stand: sha256:070b8447dd4224f1
+    sec-01-03-einheiten-und-richtungen: sha256:a943c9aa74576237
+    sec-01-04-ortsnamen: sha256:2c88d3030c3ccf6c
+    sec-01-05-was-das-buch-nicht-beschreibt: sha256:976a9a65c2d69d5c
+    sec-01-06-nicht-zur-navigation: sha256:870144a57a9bad68
+  report: editorial/kapitel-01-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-005
+  kind: proofreading
+  scope:
+  - ch-01-zum-gebrauch-des-buchs
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-01-01-ueberblick: sha256:f5241d37a17e0a31
+    sec-01-02-grundlage-und-stand: sha256:070b8447dd4224f1
+    sec-01-03-einheiten-und-richtungen: sha256:a943c9aa74576237
+    sec-01-04-ortsnamen: sha256:2c88d3030c3ccf6c
+    sec-01-05-was-das-buch-nicht-beschreibt: sha256:976a9a65c2d69d5c
+    sec-01-06-nicht-zur-navigation: sha256:870144a57a9bad68
+  report: editorial/kapitel-01-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-006
+  kind: story_memory
+  scope:
+  - ch-01-zum-gebrauch-des-buchs
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-01-01-ueberblick: sha256:f5241d37a17e0a31
+    sec-01-02-grundlage-und-stand: sha256:070b8447dd4224f1
+    sec-01-03-einheiten-und-richtungen: sha256:a943c9aa74576237
+    sec-01-04-ortsnamen: sha256:2c88d3030c3ccf6c
+    sec-01-05-was-das-buch-nicht-beschreibt: sha256:976a9a65c2d69d5c
+    sec-01-06-nicht-zur-navigation: sha256:870144a57a9bad68
+  report: editorial/kapitel-01-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-007
+  kind: quality_correction
+  scope:
+  - ch-01-zum-gebrauch-des-buchs
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-01-01-ueberblick: sha256:f5241d37a17e0a31
+    sec-01-02-grundlage-und-stand: sha256:070b8447dd4224f1
+    sec-01-03-einheiten-und-richtungen: sha256:a943c9aa74576237
+    sec-01-04-ortsnamen: sha256:2c88d3030c3ccf6c
+    sec-01-05-was-das-buch-nicht-beschreibt: sha256:976a9a65c2d69d5c
+    sec-01-06-nicht-zur-navigation: sha256:870144a57a9bad68
+  report: editorial/kapitel-01-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-008
+  kind: analysis:fact_check
+  scope:
+  - ch-01-zum-gebrauch-des-buchs
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-01-01-ueberblick: sha256:f5241d37a17e0a31
+    sec-01-02-grundlage-und-stand: sha256:070b8447dd4224f1
+    sec-01-03-einheiten-und-richtungen: sha256:a943c9aa74576237
+    sec-01-04-ortsnamen: sha256:2c88d3030c3ccf6c
+    sec-01-05-was-das-buch-nicht-beschreibt: sha256:976a9a65c2d69d5c
+    sec-01-06-nicht-zur-navigation: sha256:870144a57a9bad68
+  report: editorial/kapitel-01-pruefung-2026-12-07.md
+  note: Original-/Fachbelege nach ausgewiesenem Umfang tatsächlich gelesen; sechs aktuelle amtliche Beleggruppen offen. Keine vollständige heutige Behördenfreigabe.
+  notes: 0
+- id: pr-009
+  kind: structure
+  scope:
+  - ch-02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-02-01-levante-und-poniente: sha256:bbed764d4ad4d5e3
+    sec-02-02-gibraltar: sha256:39b5d3b49a42751c
+    sec-02-03-costa-del-sol-und-alboranmeer: sha256:430986a54a45ad94
+    sec-02-04-sicht: sha256:28786c7ae62be574
+  report: editorial/kapitel-02-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-010
+  kind: language
+  scope:
+  - ch-02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-02-01-levante-und-poniente: sha256:bbed764d4ad4d5e3
+    sec-02-02-gibraltar: sha256:39b5d3b49a42751c
+    sec-02-03-costa-del-sol-und-alboranmeer: sha256:430986a54a45ad94
+    sec-02-04-sicht: sha256:28786c7ae62be574
+  report: editorial/kapitel-02-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-011
+  kind: proofreading
+  scope:
+  - ch-02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-02-01-levante-und-poniente: sha256:bbed764d4ad4d5e3
+    sec-02-02-gibraltar: sha256:39b5d3b49a42751c
+    sec-02-03-costa-del-sol-und-alboranmeer: sha256:430986a54a45ad94
+    sec-02-04-sicht: sha256:28786c7ae62be574
+  report: editorial/kapitel-02-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-012
+  kind: story_memory
+  scope:
+  - ch-02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-02-01-levante-und-poniente: sha256:bbed764d4ad4d5e3
+    sec-02-02-gibraltar: sha256:39b5d3b49a42751c
+    sec-02-03-costa-del-sol-und-alboranmeer: sha256:430986a54a45ad94
+    sec-02-04-sicht: sha256:28786c7ae62be574
+  report: editorial/kapitel-02-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-013
+  kind: quality_correction
+  scope:
+  - ch-02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-02-01-levante-und-poniente: sha256:bbed764d4ad4d5e3
+    sec-02-02-gibraltar: sha256:39b5d3b49a42751c
+    sec-02-03-costa-del-sol-und-alboranmeer: sha256:430986a54a45ad94
+    sec-02-04-sicht: sha256:28786c7ae62be574
+  report: editorial/kapitel-02-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-014
+  kind: analysis:fact_check
+  scope:
+  - ch-02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-02-01-levante-und-poniente: sha256:bbed764d4ad4d5e3
+    sec-02-02-gibraltar: sha256:39b5d3b49a42751c
+    sec-02-03-costa-del-sol-und-alboranmeer: sha256:430986a54a45ad94
+    sec-02-04-sicht: sha256:28786c7ae62be574
+  report: editorial/kapitel-02-pruefung-2026-12-07.md
+  note: Original-/Fachbelege nach ausgewiesenem Umfang tatsächlich gelesen; sechs aktuelle amtliche Beleggruppen offen. Keine vollständige heutige Behördenfreigabe.
+  notes: 0
+- id: pr-015
+  kind: structure
+  scope:
+  - ch-03-stroemung-gezeiten-und-seegang
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-03-01-stroemung-in-der-meerenge: sha256:de482290f08cf2dc
+    sec-03-02-stromkabbelungen: sha256:a29f0acacf32bdd5
+    sec-03-03-gezeiten: sha256:247d4a82ec4700d0
+    sec-03-04-stroeme-vor-gibraltar: sha256:61e6a0ab08b31439
+    sec-03-05-seegang: sha256:739f922db32be018
+  report: editorial/kapitel-03-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-016
+  kind: language
+  scope:
+  - ch-03-stroemung-gezeiten-und-seegang
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-03-01-stroemung-in-der-meerenge: sha256:de482290f08cf2dc
+    sec-03-02-stromkabbelungen: sha256:a29f0acacf32bdd5
+    sec-03-03-gezeiten: sha256:247d4a82ec4700d0
+    sec-03-04-stroeme-vor-gibraltar: sha256:61e6a0ab08b31439
+    sec-03-05-seegang: sha256:739f922db32be018
+  report: editorial/kapitel-03-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-017
+  kind: proofreading
+  scope:
+  - ch-03-stroemung-gezeiten-und-seegang
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-03-01-stroemung-in-der-meerenge: sha256:de482290f08cf2dc
+    sec-03-02-stromkabbelungen: sha256:a29f0acacf32bdd5
+    sec-03-03-gezeiten: sha256:247d4a82ec4700d0
+    sec-03-04-stroeme-vor-gibraltar: sha256:61e6a0ab08b31439
+    sec-03-05-seegang: sha256:739f922db32be018
+  report: editorial/kapitel-03-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-018
+  kind: story_memory
+  scope:
+  - ch-03-stroemung-gezeiten-und-seegang
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-03-01-stroemung-in-der-meerenge: sha256:de482290f08cf2dc
+    sec-03-02-stromkabbelungen: sha256:a29f0acacf32bdd5
+    sec-03-03-gezeiten: sha256:247d4a82ec4700d0
+    sec-03-04-stroeme-vor-gibraltar: sha256:61e6a0ab08b31439
+    sec-03-05-seegang: sha256:739f922db32be018
+  report: editorial/kapitel-03-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-019
+  kind: quality_correction
+  scope:
+  - ch-03-stroemung-gezeiten-und-seegang
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-03-01-stroemung-in-der-meerenge: sha256:de482290f08cf2dc
+    sec-03-02-stromkabbelungen: sha256:a29f0acacf32bdd5
+    sec-03-03-gezeiten: sha256:247d4a82ec4700d0
+    sec-03-04-stroeme-vor-gibraltar: sha256:61e6a0ab08b31439
+    sec-03-05-seegang: sha256:739f922db32be018
+  report: editorial/kapitel-03-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-020
+  kind: analysis:fact_check
+  scope:
+  - ch-03-stroemung-gezeiten-und-seegang
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-03-01-stroemung-in-der-meerenge: sha256:de482290f08cf2dc
+    sec-03-02-stromkabbelungen: sha256:a29f0acacf32bdd5
+    sec-03-03-gezeiten: sha256:247d4a82ec4700d0
+    sec-03-04-stroeme-vor-gibraltar: sha256:61e6a0ab08b31439
+    sec-03-05-seegang: sha256:739f922db32be018
+  report: editorial/kapitel-03-pruefung-2026-12-07.md
+  note: Original-/Fachbelege nach ausgewiesenem Umfang tatsächlich gelesen; sechs aktuelle amtliche Beleggruppen offen. Keine vollständige heutige Behördenfreigabe.
+  notes: 0
+- id: pr-021
+  kind: structure
+  scope:
+  - ch-04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-04-01-verkehrstrennungsgebiet-und-meldesystem: sha256:56d23e93477af182
+    sec-04-02-gibraltar-vts: sha256:fee04b0c4af184cc
+    sec-04-03-betonnung-und-thunfischnetze: sha256:ca7d4eb438fd4487
+    sec-04-04-wichtige-leuchtfeuer: sha256:6e44d8bcf2f064a4
+    sec-04-05-seekarten-wetterberichte-und-seenotrettung: sha256:408547dc8dbc1bfe
+  report: editorial/kapitel-04-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-022
+  kind: language
+  scope:
+  - ch-04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-04-01-verkehrstrennungsgebiet-und-meldesystem: sha256:56d23e93477af182
+    sec-04-02-gibraltar-vts: sha256:fee04b0c4af184cc
+    sec-04-03-betonnung-und-thunfischnetze: sha256:ca7d4eb438fd4487
+    sec-04-04-wichtige-leuchtfeuer: sha256:6e44d8bcf2f064a4
+    sec-04-05-seekarten-wetterberichte-und-seenotrettung: sha256:408547dc8dbc1bfe
+  report: editorial/kapitel-04-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-023
+  kind: proofreading
+  scope:
+  - ch-04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-04-01-verkehrstrennungsgebiet-und-meldesystem: sha256:56d23e93477af182
+    sec-04-02-gibraltar-vts: sha256:fee04b0c4af184cc
+    sec-04-03-betonnung-und-thunfischnetze: sha256:ca7d4eb438fd4487
+    sec-04-04-wichtige-leuchtfeuer: sha256:6e44d8bcf2f064a4
+    sec-04-05-seekarten-wetterberichte-und-seenotrettung: sha256:408547dc8dbc1bfe
+  report: editorial/kapitel-04-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-024
+  kind: story_memory
+  scope:
+  - ch-04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-04-01-verkehrstrennungsgebiet-und-meldesystem: sha256:56d23e93477af182
+    sec-04-02-gibraltar-vts: sha256:fee04b0c4af184cc
+    sec-04-03-betonnung-und-thunfischnetze: sha256:ca7d4eb438fd4487
+    sec-04-04-wichtige-leuchtfeuer: sha256:6e44d8bcf2f064a4
+    sec-04-05-seekarten-wetterberichte-und-seenotrettung: sha256:408547dc8dbc1bfe
+  report: editorial/kapitel-04-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-025
+  kind: quality_correction
+  scope:
+  - ch-04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-04-01-verkehrstrennungsgebiet-und-meldesystem: sha256:56d23e93477af182
+    sec-04-02-gibraltar-vts: sha256:fee04b0c4af184cc
+    sec-04-03-betonnung-und-thunfischnetze: sha256:ca7d4eb438fd4487
+    sec-04-04-wichtige-leuchtfeuer: sha256:6e44d8bcf2f064a4
+    sec-04-05-seekarten-wetterberichte-und-seenotrettung: sha256:408547dc8dbc1bfe
+  report: editorial/kapitel-04-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-026
+  kind: analysis:fact_check
+  scope:
+  - ch-04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk
+  date: '2026-12-07'
+  result: incomplete
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-04-01-verkehrstrennungsgebiet-und-meldesystem: sha256:56d23e93477af182
+    sec-04-02-gibraltar-vts: sha256:fee04b0c4af184cc
+    sec-04-03-betonnung-und-thunfischnetze: sha256:ca7d4eb438fd4487
+    sec-04-04-wichtige-leuchtfeuer: sha256:6e44d8bcf2f064a4
+    sec-04-05-seekarten-wetterberichte-und-seenotrettung: sha256:408547dc8dbc1bfe
+  report: editorial/kapitel-04-pruefung-2026-12-07.md
+  note: Original-/Fachbelege nach ausgewiesenem Umfang tatsächlich gelesen; sechs aktuelle amtliche Beleggruppen offen. Keine vollständige heutige Behördenfreigabe.
+  notes: 2
+- id: pr-027
+  kind: structure
+  scope:
+  - ch-05-formalitaeten-in-spanien-und-gibraltar
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-05-01-spanien: sha256:48f8bcc77a8f287d
+    sec-05-02-gibraltar: sha256:0cff2e8ca078496e
+    sec-05-03-meldepflicht-der-berufsschifffahrt: sha256:dd73cd4a294e75cd
+  report: editorial/kapitel-05-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-028
+  kind: language
+  scope:
+  - ch-05-formalitaeten-in-spanien-und-gibraltar
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-05-01-spanien: sha256:48f8bcc77a8f287d
+    sec-05-02-gibraltar: sha256:0cff2e8ca078496e
+    sec-05-03-meldepflicht-der-berufsschifffahrt: sha256:dd73cd4a294e75cd
+  report: editorial/kapitel-05-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-029
+  kind: proofreading
+  scope:
+  - ch-05-formalitaeten-in-spanien-und-gibraltar
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-05-01-spanien: sha256:48f8bcc77a8f287d
+    sec-05-02-gibraltar: sha256:0cff2e8ca078496e
+    sec-05-03-meldepflicht-der-berufsschifffahrt: sha256:dd73cd4a294e75cd
+  report: editorial/kapitel-05-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-030
+  kind: story_memory
+  scope:
+  - ch-05-formalitaeten-in-spanien-und-gibraltar
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-05-01-spanien: sha256:48f8bcc77a8f287d
+    sec-05-02-gibraltar: sha256:0cff2e8ca078496e
+    sec-05-03-meldepflicht-der-berufsschifffahrt: sha256:dd73cd4a294e75cd
+  report: editorial/kapitel-05-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-031
+  kind: quality_correction
+  scope:
+  - ch-05-formalitaeten-in-spanien-und-gibraltar
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-05-01-spanien: sha256:48f8bcc77a8f287d
+    sec-05-02-gibraltar: sha256:0cff2e8ca078496e
+    sec-05-03-meldepflicht-der-berufsschifffahrt: sha256:dd73cd4a294e75cd
+  report: editorial/kapitel-05-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-032
+  kind: analysis:fact_check
+  scope:
+  - ch-05-formalitaeten-in-spanien-und-gibraltar
+  date: '2026-12-07'
+  result: incomplete
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-05-01-spanien: sha256:48f8bcc77a8f287d
+    sec-05-02-gibraltar: sha256:0cff2e8ca078496e
+    sec-05-03-meldepflicht-der-berufsschifffahrt: sha256:dd73cd4a294e75cd
+  report: editorial/kapitel-05-pruefung-2026-12-07.md
+  note: Original-/Fachbelege nach ausgewiesenem Umfang tatsächlich gelesen; sechs aktuelle amtliche Beleggruppen offen. Keine vollständige heutige Behördenfreigabe.
+  notes: 3
+- id: pr-033
+  kind: structure
+  scope:
+  - ch-06-sperr-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-06-01-orcas-in-der-meerenge: sha256:34a3c20fd529001a
+    sec-06-02-wale: sha256:de27701323aa4a58
+    sec-06-03-meeresschutzgebiete: sha256:b8f7162c31f13be5
+    sec-06-04-militaerische-gebiete-und-sperrgebiete: sha256:3cd55016914ebf6d
+    sec-06-05-wracks-leitungen-und-kabel: sha256:5e440094729e1d31
+  report: editorial/kapitel-06-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-034
+  kind: language
+  scope:
+  - ch-06-sperr-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-06-01-orcas-in-der-meerenge: sha256:34a3c20fd529001a
+    sec-06-02-wale: sha256:de27701323aa4a58
+    sec-06-03-meeresschutzgebiete: sha256:b8f7162c31f13be5
+    sec-06-04-militaerische-gebiete-und-sperrgebiete: sha256:3cd55016914ebf6d
+    sec-06-05-wracks-leitungen-und-kabel: sha256:5e440094729e1d31
+  report: editorial/kapitel-06-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-035
+  kind: proofreading
+  scope:
+  - ch-06-sperr-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-06-01-orcas-in-der-meerenge: sha256:34a3c20fd529001a
+    sec-06-02-wale: sha256:de27701323aa4a58
+    sec-06-03-meeresschutzgebiete: sha256:b8f7162c31f13be5
+    sec-06-04-militaerische-gebiete-und-sperrgebiete: sha256:3cd55016914ebf6d
+    sec-06-05-wracks-leitungen-und-kabel: sha256:5e440094729e1d31
+  report: editorial/kapitel-06-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-036
+  kind: story_memory
+  scope:
+  - ch-06-sperr-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-06-01-orcas-in-der-meerenge: sha256:34a3c20fd529001a
+    sec-06-02-wale: sha256:de27701323aa4a58
+    sec-06-03-meeresschutzgebiete: sha256:b8f7162c31f13be5
+    sec-06-04-militaerische-gebiete-und-sperrgebiete: sha256:3cd55016914ebf6d
+    sec-06-05-wracks-leitungen-und-kabel: sha256:5e440094729e1d31
+  report: editorial/kapitel-06-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-037
+  kind: quality_correction
+  scope:
+  - ch-06-sperr-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-06-01-orcas-in-der-meerenge: sha256:34a3c20fd529001a
+    sec-06-02-wale: sha256:de27701323aa4a58
+    sec-06-03-meeresschutzgebiete: sha256:b8f7162c31f13be5
+    sec-06-04-militaerische-gebiete-und-sperrgebiete: sha256:3cd55016914ebf6d
+    sec-06-05-wracks-leitungen-und-kabel: sha256:5e440094729e1d31
+  report: editorial/kapitel-06-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung nach gemeinsamem Revierregelwerk; Belege intern, einziges Endverzeichnis.
+  notes: 0
+- id: pr-038
+  kind: analysis:fact_check
+  scope:
+  - ch-06-sperr-und-schutzgebiete
+  date: '2026-12-07'
+  result: incomplete
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-06-01-orcas-in-der-meerenge: sha256:34a3c20fd529001a
+    sec-06-02-wale: sha256:de27701323aa4a58
+    sec-06-03-meeresschutzgebiete: sha256:b8f7162c31f13be5
+    sec-06-04-militaerische-gebiete-und-sperrgebiete: sha256:3cd55016914ebf6d
+    sec-06-05-wracks-leitungen-und-kabel: sha256:5e440094729e1d31
+  report: editorial/kapitel-06-pruefung-2026-12-07.md
+  note: Original-/Fachbelege nach ausgewiesenem Umfang tatsächlich gelesen; sechs aktuelle amtliche Beleggruppen offen. Keine vollständige heutige Behördenfreigabe.
+  notes: 1
+- id: pr-039
+  kind: analysis:language
+  scope:
+  - book
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '16:36'
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  digests:
+    sec-01-01-ueberblick: sha256:f5241d37a17e0a31
+    sec-01-02-grundlage-und-stand: sha256:070b8447dd4224f1
+    sec-01-03-einheiten-und-richtungen: sha256:a943c9aa74576237
+    sec-01-04-ortsnamen: sha256:2c88d3030c3ccf6c
+    sec-01-05-was-das-buch-nicht-beschreibt: sha256:976a9a65c2d69d5c
+    sec-01-06-nicht-zur-navigation: sha256:870144a57a9bad68
+    sec-02-01-levante-und-poniente: sha256:bbed764d4ad4d5e3
+    sec-02-02-gibraltar: sha256:39b5d3b49a42751c
+    sec-02-03-costa-del-sol-und-alboranmeer: sha256:430986a54a45ad94
+    sec-02-04-sicht: sha256:28786c7ae62be574
+    sec-03-01-stroemung-in-der-meerenge: sha256:de482290f08cf2dc
+    sec-03-02-stromkabbelungen: sha256:a29f0acacf32bdd5
+    sec-03-03-gezeiten: sha256:247d4a82ec4700d0
+    sec-03-04-stroeme-vor-gibraltar: sha256:61e6a0ab08b31439
+    sec-03-05-seegang: sha256:739f922db32be018
+    sec-04-01-verkehrstrennungsgebiet-und-meldesystem: sha256:56d23e93477af182
+    sec-04-02-gibraltar-vts: sha256:fee04b0c4af184cc
+    sec-04-03-betonnung-und-thunfischnetze: sha256:ca7d4eb438fd4487
+    sec-04-04-wichtige-leuchtfeuer: sha256:6e44d8bcf2f064a4
+    sec-04-05-seekarten-wetterberichte-und-seenotrettung: sha256:408547dc8dbc1bfe
+    sec-05-01-spanien: sha256:48f8bcc77a8f287d
+    sec-05-02-gibraltar: sha256:0cff2e8ca078496e
+    sec-05-03-meldepflicht-der-berufsschifffahrt: sha256:dd73cd4a294e75cd
+    sec-06-01-orcas-in-der-meerenge: sha256:34a3c20fd529001a
+    sec-06-02-wale: sha256:de27701323aa4a58
+    sec-06-03-meeresschutzgebiete: sha256:b8f7162c31f13be5
+    sec-06-04-militaerische-gebiete-und-sperrgebiete: sha256:3cd55016914ebf6d
+    sec-06-05-wracks-leitungen-und-kabel: sha256:5e440094729e1d31
+  report: analysis/language/run-003.md
+  run: run-003

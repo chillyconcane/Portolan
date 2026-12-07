@@ -11,7 +11,396 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  note: 19. Auflage 2025; berichtigt bis 5. Juli 2025. Sektoren 1 und 2 gezielt zu
+    Strom, Wetter, Verkehrsführung und Gefahren gelesen; Gezeitenhöhen Gibraltar zusätzlich
+    optisch am Original kontrolliert. Keine laufende Berichtigung.
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-lol113-2025-11
+  type: book
+  title: List of Lights, Radio Aids and Fog Signals, Pub. 113, November 2025
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  URL: https://web.archive.org/web/20251211090419id_/https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA/LoL/NGA_LoL_Pub113.pdf&type=view
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Informationsstand laut Vorwort 15. November 2025; vollständige Einträge 4748–5236
+    abgeglichen. Kein Betriebsnachweis für den Reisetag.
+  issued:
+    date-parts:
+    - - 2025
+  gw:
+    kind: book
+    license: US-Regierungswerk; laut Titelblatt keine Copyright-Beanspruchung.
+- id: src-boe-rd875-2014
+  type: legislation
+  title: 'Real Decreto 875/2014: titulaciones náuticas para el gobierno de las embarcaciones
+    de recreo'
+  author:
+  - literal: Boletín Oficial del Estado
+  URL: https://www.boe.es/eli/es/rd/2014/10/10/875/con
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Konsolidierte BOE-Fassung, letzte ausgewiesene Aktualisierung 30. Dezember
+    2025; zusätzliche Bestimmungen 4/5 und Anhang IX.
+  issued:
+    date-parts:
+    - - 2014
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige
+      Paraphrase, keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: 'Boletín Oficial del Estado – Real Decreto 875/2014: titulaciones
+      náuticas para el gobierno de las embarcaciones de recreo; https://www.boe.es/eli/es/rd/2014/10/10/875/con'
+    version_date: '2025-12-30'
+- id: src-boe-rd607-1999
+  type: legislation
+  title: 'Real Decreto 607/1999: seguro de responsabilidad civil de suscripción obligatoria
+    para embarcaciones de recreo o deportivas'
+  author:
+  - literal: Boletín Oficial del Estado
+  URL: https://www.boe.es/eli/es/rd/1999/04/16/607/con
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: BOE-Konsolidierung ohne neuere ausgewiesene Änderung; Art. 2–4, 6–8, 12. Beträge
+    in Art. 8 lauten weiterhin auf Peseten.
+  issued:
+    date-parts:
+    - - 1999
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige
+      Paraphrase, keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: 'Boletín Oficial del Estado – Real Decreto 607/1999: seguro de responsabilidad
+      civil de suscripción obligatoria para embarcaciones de recreo o deportivas;
+      https://www.boe.es/eli/es/rd/1999/04/16/607/con'
+    version_date: '1999-04-30'
+- id: src-boe-rd339-2021
+  type: legislation
+  title: 'Real Decreto 339/2021: equipo de seguridad y de prevención de la contaminación
+    de las embarcaciones de recreo'
+  author:
+  - literal: Boletín Oficial del Estado
+  URL: https://www.boe.es/eli/es/rd/2021/05/18/339/con
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Konsolidiert, letzte ausgewiesene Aktualisierung 20. Juli 2022. Anwendungsbereich
+    Art. 2, Abwasser Art. 23.
+  issued:
+    date-parts:
+    - - 2021
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige
+      Paraphrase, keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: 'Boletín Oficial del Estado – Real Decreto 339/2021: equipo de seguridad
+      y de prevención de la contaminación de las embarcaciones de recreo; https://www.boe.es/eli/es/rd/2021/05/18/339/con'
+    version_date: '2022-07-20'
+- id: src-boe-ley38-1992
+  type: legislation
+  title: Ley 38/1992, de Impuestos Especiales
+  author:
+  - literal: Boletín Oficial del Estado
+  URL: https://www.boe.es/eli/es/l/1992/12/28/38/con
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Konsolidierte Fassung mit letzter ausgewiesener Aktualisierung 30. September
+    2026; besonders Art. 65–66 und 69–70.
+  issued:
+    date-parts:
+    - - 1992
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige
+      Paraphrase, keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: Boletín Oficial del Estado – Ley 38/1992, de Impuestos Especiales;
+      https://www.boe.es/eli/es/l/1992/12/28/38/con
+    version_date: '2026-09-30'
+- id: src-boe-ley35-2006
+  type: legislation
+  title: Ley 35/2006, del Impuesto sobre la Renta de las Personas Físicas
+  author:
+  - literal: Boletín Oficial del Estado
+  URL: https://www.boe.es/eli/es/l/2006/11/28/35/con
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Konsolidierte Fassung, letzte ausgewiesene Aktualisierung 25. November 2026;
+    Art. 9 zur steuerlichen Ansässigkeit.
+  issued:
+    date-parts:
+    - - 2006
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige
+      Paraphrase, keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: Boletín Oficial del Estado – Ley 35/2006, del Impuesto sobre la Renta
+      de las Personas Físicas; https://www.boe.es/eli/es/l/2006/11/28/35/con
+    version_date: '2026-11-25'
+- id: src-boe-puertos-2011
+  type: legislation
+  title: 'Real Decreto Legislativo 2/2011: Ley de Puertos del Estado y de la Marina
+    Mercante'
+  author:
+  - literal: Boletín Oficial del Estado
+  URL: https://www.boe.es/eli/es/rdlg/2011/09/05/2/con
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Konsolidierte BOE-Fassung inhaltlich gelesen; gesetzliche Abgaben T-0 und
+    T-5, keine behauptete Einbeziehung in jedes Marinaangebot.
+  issued:
+    date-parts:
+    - - 2011
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige
+      Paraphrase, keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: 'Boletín Oficial del Estado – Real Decreto Legislativo 2/2011: Ley
+      de Puertos del Estado y de la Marina Mercante; https://www.boe.es/eli/es/rdlg/2011/09/05/2/con'
+    version_date: '2026-11-21'
+- id: src-eu-schengen-2016-boe
+  type: legislation
+  title: 'Reglamento (UE) 2016/399: Código de fronteras Schengen'
+  author:
+  - literal: Europäische Union / Boletín Oficial del Estado
+  URL: https://www.boe.es/doue/2016/077/L00001-00052.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Amtliche Grundfassung vollständig verfügbar, Anhang VI Nr. 3.2.4–3.2.6. Aktuelle
+    konsolidierte EUR-Lex-Fassung lieferte HTTP 202 mit leerem Inhalt; keine heutige
+    Gesamtkonsolidierung behauptet.
+  issued:
+    date-parts:
+    - - 2016
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige
+      Paraphrase, keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: 'Europäische Union / Boletín Oficial del Estado – Reglamento (UE)
+      2016/399: Código de fronteras Schengen; https://www.boe.es/doue/2016/077/L00001-00052.pdf'
+    version_date: '2016-03-23'
+- id: src-eu-ucc-da-2015-boe
+  type: legislation
+  title: 'Reglamento Delegado (UE) 2015/2446: desarrollo del Código Aduanero de la
+    Unión'
+  author:
+  - literal: Europäische Union / Boletín Oficial del Estado
+  URL: https://www.boe.es/doue/2015/343/L00001-00557.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Grundfassung, Art. 212–217. Konsolidierter heutiger EUR-Lex-Text nicht inhaltlich
+    abrufbar; keine aktuelle Frist oder pauschale Befreiung aus alter Fassung abgeleitet.
+  issued:
+    date-parts:
+    - - 2015
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige
+      Paraphrase, keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: 'Europäische Union / Boletín Oficial del Estado – Reglamento Delegado
+      (UE) 2015/2446: desarrollo del Código Aduanero de la Unión; https://www.boe.es/doue/2015/343/L00001-00557.pdf'
+    version_date: '2015-12-29'
+- id: src-aemet-guia-maritima
+  type: report
+  title: Guía de meteorología marítima
+  author:
+  - literal: Agencia Estatal de Meteorología
+  URL: https://www.aemet.es/documentos/es/conocermas/maritima/guiamaritima.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Juni 2016, weiterhin amtlich verlinkt; kein aktueller Funkbetriebsplan.
+  issued:
+    date-parts:
+    - - 2016
+- id: src-iala-r1001-2023
+  type: report
+  title: R1001 The IALA Maritime Buoyage System
+  author:
+  - literal: International Association of Marine Aids to Navigation and Lighthouse
+      Authorities
+  URL: https://www.iala.int/product/r1001/?download=true
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Edition 2.0, Juni 2023; Abschnitte 2.1–2.2 und Regionskarte.
+  issued:
+    date-parts:
+    - - 2023
+  edition: '2.0'
+- id: src-elwis-kvr10
+  type: webpage
+  title: KVR Regel 10 – Verkehrstrennungsgebiete
+  author:
+  - literal: Wasserstraßen- und Schifffahrtsverwaltung des Bundes
+  URL: https://web.archive.org/web/20230130202054id_/https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/KVR/Teil-B/Abschnitt-I/Regel-10/Regel-10-node.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Archivierte Behördenfassung vom 30.1.2023, Seitenstand 1.6.1983; insbesondere
+    Kielrichtung beim Queren und Begriff Einbahnweg direkt gelesen. Gegenabgleich
+    mit kroatischem Art. 13 (NN 52/2025 und Änderung NN 40/2026); keine behauptete
+    Live-Abfrage der heutigen ELWIS-Seite. SHA-256 41378e664a4200cab3293e584847319096e76b3f156e0ba89897d5afec1d81b3.
+  gw:
+    kind: web
+- id: src-gibraltar-port-rules-2026
+  type: webpage
+  title: Port Rules, Fassung 6. August 2026
+  URL: https://www.gibraltarlaws.gov.gi/uploads/legislations/port/1960.08.11/1960.08.11(06-08-26).pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Regeln 7A, 7B, 12, 12A und 16A gelesen. Ältere Fassung August 2025 ausdrücklich
+    als veraltet erkannt.
+  gw:
+    kind: web
+- id: src-gibraltar-clearance
+  type: webpage
+  title: Gibraltar Port Authority – Clearance Formalities
+  URL: https://www.gibraltarport.com/yachting/clearance-formalities
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Abfertigung durch Hafenbehörde, HM Customs und Einreisebehörde; Marina-/ASYCUDA-Weg
+    gelesen, keine Anmeldung ausgelöst.
+  gw:
+    kind: web
+- id: src-gibraltar-vts
+  type: webpage
+  title: Gibraltar Port Authority – Vessel Traffic Services
+  URL: https://www.gibraltarport.com/port-information/vessel-traffic-services
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Allgemeine VTS-Aufgaben und Voranmeldung gelesen; keine vollständige heutige
+    yachtbezogene Meldeordnung daraus abgeleitet.
+  gw:
+    kind: web
+- id: src-gibraltar-customs
+  type: webpage
+  title: Government of Gibraltar – HM Customs
+  URL: https://www.gibraltar.gov.gi/public-services/hm-customs
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Allgemeine Zollinformation gelesen; kein pauschaler Yacht-Einfuhrsatz und
+    keine vollständige Abkommensumsetzung bestätigt.
+  gw:
+    kind: web
+- id: src-miteco-orcas-2026
+  type: webpage
+  title: 'Orca-Interaktionen: amtliche Empfehlungen vom 1. April 2026'
+  URL: https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/marzo/-disminuyen-en-espana-las-interacciones-con-orcas--excepto-en-el.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Seite datiert 1. April 2026 trotz URL-Pfad marzo. Besondere Vorsicht April
+    bis Oktober; Verhalten, Schutzmaßnahmen und Kanal16-Meldung gelesen.
+  gw:
+    kind: web
+- id: src-miteco-orcas-2024
+  type: webpage
+  title: 'MITECO/MITMA: Empfehlungen bei Orca-Interaktionen, 14. Mai 2024'
+  URL: https://www.miteco.gob.es/es/prensa/ultimas-noticias/2024/mayo/miteco-y-mitma-ofrecen-recomendaciones-a-los-navegantes-en-caso-.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Verhalten und rechtlicher Schutz; saisonales Walbeobachtungsverbot im bezeichneten
+    kritischen Gebiet gelesen.
+  gw:
+    kind: web
+- id: src-mapa-alboran
+  type: webpage
+  title: Reserva marina de Alborán – Características
+  URL: https://www.mapa.gob.es/es/pesca/temas/proteccion-recursos-pesqueros/reservas-marinas-de-espana/isla-de-alboran/caracteristicas
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: 1.650 ha; getrennte Meeresreserve und ovale Fischereireserve, zwei streng
+    geschützte Teilbereiche. Keine vollständige Yacht-Nutzungsprüfung.
+  gw:
+    kind: web
+- id: src-mapa-gata
+  type: webpage
+  title: Reserva marina Cabo de Gata-Níjar – Características
+  URL: https://www.mapa.gob.es/es/pesca/temas/proteccion-recursos-pesqueros/reservas-marinas-de-espana/cabo-de-gata-nijar/caracteristicas
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Zonierung gelesen; Koordinaten nicht ungeprüft als Navigationswegpunkte übernommen.
+    Befahrens-/Ankerverfahren weiter offen.
+  gw:
+    kind: web
+- id: src-aemet-marine
+  type: webpage
+  title: AEMET – Predicción marítima
+  URL: https://www.aemet.es/es/eltiempo/prediccion/maritima
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Küsten-/Hochseeproduktzugang gelesen, kein vollständiger aktueller Funkbetriebsplan.
+  gw:
+    kind: web
+- id: src-aa-spanien-2026
+  type: webpage
+  title: 'Spanien: Reise- und Sicherheitshinweise'
+  URL: https://www.auswaertiges-amt.de/de/reiseundsicherheit/spaniensicherheit-210534
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Personeneinreiseinformation für deutsche Staatsangehörige; keine Yacht-Zollfreigabe.
+  gw:
+    kind: web

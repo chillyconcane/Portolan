@@ -2,10 +2,10 @@
 id: sec-03-04-stroeme-vor-gibraltar
 number: '3.4'
 title: Ströme vor Gibraltar
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,16 +13,20 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Querströmung und Wirbel in den Hafenzufahrten von Gibraltar.
 
 ## Kurzbeschreibung
 
-Einstrom aus dem Atlantik, Gezeitenströme unter Land, Kabbelungen bei Tarifa und vor den Kaps.
+Querströmung und Wirbel in den Hafenzufahrten von Gibraltar.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/kapitel-03-pruefung-2026-12-07.md.
 
 ## Manuskript
 
-Vor dem Hafen von Gibraltar setzt der Strom nach N oder S und läuft durch die Einfahrten in den Hafen hinein und wieder hinaus. In den Einfahrten kann er ein Fahrzeug quer versetzen, besonders wenn es schräg einläuft; Wirbel an den Molenköpfen verstärken das. Wie der Strom läuft, zeigt die Lage der Schiffe vor Anker.
+Vor Gibraltar setzt der Strom je nach Phase nach Norden oder Süden und durchströmt die Hafeneinfahrten. Die Anströmung kann gegenüber der Einfahrtsrichtung schräg oder quer verlaufen. Wirbel an Molenköpfen verändern die örtliche Wirkung zusätzlich.
+
+Beim Anlaufen zählt deshalb der beobachtete Versatz vor der tatsächlich benutzten Einfahrt. Eine Fahrt über Grund entlang der geplanten Linie beweist nicht, dass die Bugrichtung ebenfalls parallel dazu liegt. Das Manöver muss mit ausreichendem Raum und der verfügbaren Steuerwirkung geplant werden.
+
+Die Ausrichtung frei ankernder Schiffe kann einen Hinweis auf die Strömung liefern. Wind, Festmacher und örtliche Wirbel können diesen Eindruck jedoch beeinflussen. Die Beobachtung ersetzt weder die eigene Positions- und Geschwindigkeitskontrolle noch eine erforderliche Einlaufanweisung.

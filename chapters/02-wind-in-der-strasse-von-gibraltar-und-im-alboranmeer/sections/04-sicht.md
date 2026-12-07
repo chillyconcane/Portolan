@@ -2,10 +2,10 @@
 id: sec-02-04-sicht
 number: '2.4'
 title: Sicht
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,23 +13,20 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Sichtgrenzen, Leuchtfeuererkennung und Orientierung bei dichtem Verkehr.
 
 ## Kurzbeschreibung
 
-Levante und Poniente, Düseneffekt in der Meerenge, Seewinde an der Costa del Sol.
+Sichtgrenzen, Leuchtfeuererkennung und Orientierung bei dichtem Verkehr.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/kapitel-02-pruefung-2026-12-07.md.
 
 ## Manuskript
 
-Die Ebene von Campo de Dalías (Llanos de Almería) geht in den Horizont über und hat hohes Land im Rücken; ihre Entfernung lässt sich nach der Vorlage schlecht schätzen. Bei Levante bildet sich in der Meerenge zuweilen Dunst oder Nebel; wie häufig, wurde nicht ermittelt.
+Dunst, Nebel, Niederschlag und Gegenlicht können die optische Orientierung einschränken. Flache Küsten vor hohem Hinterland sind besonders schwer einzuschätzen; die Entfernung zu Land darf nicht allein aus dem Eindruck vom Cockpit abgeleitet werden.
 
-### Quellen
+Eine erwartete Leuchtfeuertragweite ist keine zugesagte Sichtweite. Das nicht erkannte Feuer kann durch Wetter, Abschattung oder einen Ausfall erklärt sein; daraus folgt nicht unmittelbar, dass das Schiff an einer anderen Position steht. Position und Fahrtverlauf sind mit geeigneten unabhängigen Mitteln abzugleichen.
 
-- NGA, Pub. 131 (2011), Gibraltar, Winds—Weather; Tanger, Winds—Weather (Sektor 1); 2.1 (Campo de Dalías); Málaga, Winds—Weather; 2.36 (Cabo del Agua) (Sektor 2).
-- AEMET, Guía de meteorología marítima (Juni 2016): https://web2.aemet.es/documentos/es/conocermas/maritima/guiamaritima.pdf (ohne Windstatistik für Meerenge und Alboránmeer).
-- Noforeignland, Transiting the Straits of Gibraltar, 17.4.2025: https://blog.noforeignland.com/transiting-the-straits-of-gibraltar/
-- CruisersWiki, Tarifa (geprüft 14.4.2010): https://www.cruiserswiki.org/wiki/Tarifa
+Bei eingeschränkter Sicht kommen in der Meerenge dichter Verkehr, Fähren und örtliche Strömung hinzu. Geschwindigkeit, Ausguck und verfügbare Ausweichmöglichkeiten müssen zur tatsächlichen Lage passen. Eine Wettervorhersage vom Morgen ersetzt die weitere Beobachtung nicht.
