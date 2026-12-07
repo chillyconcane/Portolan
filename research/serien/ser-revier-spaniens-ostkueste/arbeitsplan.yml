@@ -1,0 +1,471 @@
+format: 1
+serie: ser-revier-spaniens-ostkueste
+stand: '2026-12-07'
+auftrag: Nach Übernahme der141Vormerkungspakete den optimierten Ablauf beginnen; verbleibenden Credit-Rahmen
+  berücksichtigen.
+status: bestandsaufnahme_abgeschlossen_gemeinsame_belege_zugeordnet
+umfang_dieses_starts: Struktur/Quellenregister aller7Bände und vier einschlägige Originalabschnitte des
+  Grundlagenbands gelesen; Pilotstruktur und vorhandene Ortsablage geprüft. Keine neue Gesamtprüfung der81Abschnitte,
+  keine Manuskriptänderung.
+bibliothek: library.json
+regeln: site/PORTOLAN-REDAKTIONSREGELN.md
+bestand:
+- buchbranch: buch/revier-spaniens-ostkueste-cabo-de-palos-bis-alicante
+  titel: Cabo de Palos bis Alicante
+  ausgangscommit: 0d6bd9548b9242d321a53e9614e26a7db0a1a63e
+  kapitel: 5
+  abschnitte: 10
+  quellen: 4
+  struktur:
+  - kapitel: Cabo de Palos und Islas Hormigas
+    abschnitte:
+    - id: sec-01-01-ueberblick
+      titel: Cap de Palos und die vorgelagerten Hormigas
+      pfad: chapters/01-cabo-de-palos-und-islas-hormigas/sections/01-ueberblick.md
+    - id: sec-01-02-getrennte-schutzgebietsregelungen
+      titel: Getrennte Schutzgebietsregelungen
+      pfad: chapters/01-cabo-de-palos-und-islas-hormigas/sections/02-getrennte-schutzgebietsregelungen.md
+  - kapitel: Mar Menor und San Pedro del Pinatar
+    abschnitte:
+    - id: sec-02-01-ueberblick
+      titel: La Manga, Estacio und Mar Menor
+      pfad: chapters/02-mar-menor-und-san-pedro-del-pinatar/sections/01-ueberblick.md
+    - id: sec-02-02-san-pedro-del-pinatar
+      titel: San Pedro del Pinatar
+      pfad: chapters/02-mar-menor-und-san-pedro-del-pinatar/sections/02-san-pedro-del-pinatar.md
+  - kapitel: Torrevieja
+    abschnitte:
+    - id: sec-03-01-ueberblick
+      titel: Torrevieja und die Hafenfunktionen
+      pfad: chapters/03-torrevieja/sections/01-ueberblick.md
+    - id: sec-03-02-cervera-und-guardamar
+      titel: Cervera und Guardamar
+      pfad: chapters/03-torrevieja/sections/02-cervera-und-guardamar.md
+  - kapitel: Santa Pola und Tabarca
+    abschnitte:
+    - id: sec-04-01-ueberblick
+      titel: Santa Pola
+      pfad: chapters/04-santa-pola-und-tabarca/sections/01-ueberblick.md
+    - id: sec-04-02-tabarca-und-der-freu
+      titel: Tabarca und der Freu
+      pfad: chapters/04-santa-pola-und-tabarca/sections/02-tabarca-und-der-freu.md
+  - kapitel: Alicante
+    abschnitte:
+    - id: sec-05-01-ueberblick
+      titel: 'Alicante: Bucht und Landmarken'
+      pfad: chapters/05-alicante/sections/01-ueberblick.md
+    - id: sec-05-02-reede-und-winterlicher-wind
+      titel: Reede und winterlicher Wind
+      pfad: chapters/05-alicante/sections/02-reede-und-winterlicher-wind.md
+  quellenregister_ids:
+  - src-nga-pub131-2025
+  - src-nga-pub132-2020-stand2024
+  - src-carm-palos-west
+  - src-tabarca-west
+- buchbranch: buch/revier-spaniens-ostkueste-costa-blanca
+  titel: Costa Blanca
+  ausgangscommit: d5ebbde4d548301b3cb9751853c28c64db2dfbf1
+  kapitel: 4
+  abschnitte: 8
+  quellen: 2
+  struktur:
+  - kapitel: Villajoyosa und Benidorm
+    abschnitte:
+    - id: sec-01-01-ueberblick
+      titel: La Vila Joiosa und Benidorm
+      pfad: chapters/01-villajoyosa-und-benidorm/sections/01-ueberblick.md
+    - id: sec-01-02-insel-untiefe-und-serra-gelada
+      titel: Insel, Untiefe und Serra Gelada
+      pfad: chapters/01-villajoyosa-und-benidorm/sections/02-insel-untiefe-und-serra-gelada.md
+  - kapitel: Altea und Calp
+    abschnitte:
+    - id: sec-02-01-ueberblick
+      titel: Altea und das nördliche Ufer
+      pfad: chapters/02-altea-und-calp/sections/01-ueberblick.md
+    - id: sec-02-02-calp-und-ifac
+      titel: Calp und Ifac
+      pfad: chapters/02-altea-und-calp/sections/02-calp-und-ifac.md
+  - kapitel: Cabo de la Nao und Jávea
+    abschnitte:
+    - id: sec-03-01-ueberblick
+      titel: Moraira und Cap de la Nau
+      pfad: chapters/03-cabo-de-la-nao-und-javea/sections/01-ueberblick.md
+    - id: sec-03-02-xabia-und-sant-antoni
+      titel: Xàbia und Sant Antoni
+      pfad: chapters/03-cabo-de-la-nao-und-javea/sections/02-xabia-und-sant-antoni.md
+  - kapitel: Dénia
+    abschnitte:
+    - id: sec-04-01-ueberblick
+      titel: Dénia und die Einfahrt
+      pfad: chapters/04-denia/sections/01-ueberblick.md
+    - id: sec-04-02-aeussere-reede-und-algar-de-lalmadrava
+      titel: Äußere Reede und Algar de l’Almadrava
+      pfad: chapters/04-denia/sections/02-aeussere-reede-und-algar-de-lalmadrava.md
+  quellenregister_ids:
+  - src-nga-pub131-2025
+  - src-nga-pub132-2020-stand2024
+- buchbranch: buch/revier-spaniens-ostkueste-costa-brava
+  titel: Costa Brava
+  ausgangscommit: 7c4a7a5300b2665dc61be1dd0e898c86d227f7b3
+  kapitel: 5
+  abschnitte: 10
+  quellen: 4
+  struktur:
+  - kapitel: Blanes und Tossa de Mar
+    abschnitte:
+    - id: sec-01-01-ueberblick
+      titel: Blanes und Tordera
+      pfad: chapters/01-blanes-und-tossa-de-mar/sections/01-ueberblick.md
+    - id: sec-01-02-lloret-und-tossa
+      titel: Lloret und Tossa
+      pfad: chapters/01-blanes-und-tossa-de-mar/sections/02-lloret-und-tossa.md
+  - kapitel: Sant Feliu de Guíxols und Palamós
+    abschnitte:
+    - id: sec-02-01-ueberblick
+      titel: Sant Feliu de Guíxols und Sant Pol
+      pfad: chapters/02-sant-feliu-de-guixols-und-palamos/sections/01-ueberblick.md
+    - id: sec-02-02-palamos
+      titel: Palamós
+      pfad: chapters/02-sant-feliu-de-guixols-und-palamos/sections/02-palamos.md
+  - kapitel: Cap de Begur und L'Estartit
+    abschnitte:
+    - id: sec-03-01-ueberblick
+      titel: Begur und die felsige Außenküste
+      pfad: chapters/03-cap-de-begur-und-l-estartit/sections/01-ueberblick.md
+    - id: sec-03-02-lestartit-und-die-medes
+      titel: L’Estartit und die Medes
+      pfad: chapters/03-cap-de-begur-und-l-estartit/sections/02-lestartit-und-die-medes.md
+  - kapitel: Der Golf von Roses
+    abschnitte:
+    - id: sec-04-01-ueberblick
+      titel: Golf von Roses und Montgrí-Küste
+      pfad: chapters/04-der-golf-von-roses/sections/01-ueberblick.md
+    - id: sec-04-02-roses-hafen-und-reede
+      titel: 'Roses: Hafen und Reede'
+      pfad: chapters/04-der-golf-von-roses/sections/02-roses-hafen-und-reede.md
+  - kapitel: Cadaqués, Cap de Creus und Portbou
+    abschnitte:
+    - id: sec-05-01-ueberblick
+      titel: Cadaqués und Cap de Creus
+      pfad: chapters/05-cadaques-cap-de-creus-und-portbou/sections/01-ueberblick.md
+    - id: sec-05-02-selva-llanca-colera-und-portbou
+      titel: Selva, Llançà, Colera und Portbou
+      pfad: chapters/05-cadaques-cap-de-creus-und-portbou/sections/02-selva-llanca-colera-und-portbou.md
+  quellenregister_ids:
+  - src-nga-pub131-2025
+  - src-nga-pub132-2020-stand2024
+  - src-medes-west
+  - src-creus-west
+- buchbranch: buch/revier-spaniens-ostkueste-costa-daurada-und-barcelona
+  titel: Costa Daurada und Barcelona
+  ausgangscommit: 086a3d4ac5a67ef0bd08060dbf75e2219c20329a
+  kapitel: 4
+  abschnitte: 8
+  quellen: 2
+  struktur:
+  - kapitel: Tarragona
+    abschnitte:
+    - id: sec-01-01-ueberblick
+      titel: 'Tarragona: Hafen und Witterung'
+      pfad: chapters/01-tarragona/sections/01-ueberblick.md
+    - id: sec-01-02-molen-wirbel-und-reedezuweisung
+      titel: Molen, Wirbel und Reedezuweisung
+      pfad: chapters/01-tarragona/sections/02-molen-wirbel-und-reedezuweisung.md
+  - kapitel: Vilanova i la Geltrú und Sitges
+    abschnitte:
+    - id: sec-02-01-ueberblick
+      titel: Vilanova i la Geltrú
+      pfad: chapters/02-vilanova-i-la-geltru-und-sitges/sections/01-ueberblick.md
+    - id: sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
+      titel: Sitges, Garraf und die Küste zum Llobregat
+      pfad: chapters/02-vilanova-i-la-geltru-und-sitges/sections/02-sitges-garraf-und-die-kueste-zum-llobregat.md
+  - kapitel: Barcelona
+    abschnitte:
+    - id: sec-03-01-ueberblick
+      titel: 'Barcelona: Hafen und Großlandmarken'
+      pfad: chapters/03-barcelona/sections/01-ueberblick.md
+    - id: sec-03-02-wind-wasserstand-und-ansteuerungsverkehr
+      titel: Wind, Wasserstand und Ansteuerungsverkehr
+      pfad: chapters/03-barcelona/sections/02-wind-wasserstand-und-ansteuerungsverkehr.md
+  - kapitel: Der Maresme von El Masnou bis Arenys de Mar
+    abschnitte:
+    - id: sec-04-01-ueberblick
+      titel: El Masnou bis Mataró
+      pfad: chapters/04-der-maresme-von-el-masnou-bis-arenys-de-mar/sections/01-ueberblick.md
+    - id: sec-04-02-el-balis-caldetes-und-arenys
+      titel: El Balís, Caldetes und Arenys
+      pfad: chapters/04-der-maresme-von-el-masnou-bis-arenys-de-mar/sections/02-el-balis-caldetes-und-arenys.md
+  quellenregister_ids:
+  - src-nga-pub131-2025
+  - src-nga-pub132-2020-stand2024
+- buchbranch: buch/revier-spaniens-ostkueste-costa-del-azahar-und-ebrodelta
+  titel: Costa del Azahar und Ebrodelta
+  ausgangscommit: ede9dc465e13579e7df92f944f98af4ed25e6564
+  kapitel: 4
+  abschnitte: 7
+  quellen: 2
+  struktur:
+  - kapitel: Oropesa und Benicàssim
+    abschnitte:
+    - id: sec-01-01-ueberblick
+      titel: Benicàssim und Orpesa
+      pfad: chapters/01-oropesa-und-benicassim/sections/01-ueberblick.md
+  - kapitel: Peníscola und Vinaròs
+    abschnitte:
+    - id: sec-02-01-ueberblick
+      titel: Peníscola und Benicarló
+      pfad: chapters/02-peniscola-und-vinaros/sections/01-ueberblick.md
+    - id: sec-02-02-vinaros
+      titel: Vinaròs
+      pfad: chapters/02-peniscola-und-vinaros/sections/02-vinaros.md
+  - kapitel: Ebrodelta und Sant Carles de la Ràpita
+    abschnitte:
+    - id: sec-03-01-ueberblick
+      titel: Delta und Els Alfacs
+      pfad: chapters/03-ebrodelta-und-sant-carles-de-la-rapita/sections/01-ueberblick.md
+    - id: sec-03-02-la-rapita-und-die-aeussere-deltakueste
+      titel: La Ràpita und die äußere Deltaküste
+      pfad: chapters/03-ebrodelta-und-sant-carles-de-la-rapita/sections/02-la-rapita-und-die-aeussere-deltakueste.md
+  - kapitel: Von L'Ampolla bis Cap de Salou
+    abschnitte:
+    - id: sec-04-01-ueberblick
+      titel: L’Ampolla und der nördliche Deltaraum
+      pfad: chapters/04-von-l-ampolla-bis-cap-de-salou/sections/01-ueberblick.md
+    - id: sec-04-02-sant-jordi-bis-salou
+      titel: Sant Jordi bis Salou
+      pfad: chapters/04-von-l-ampolla-bis-cap-de-salou/sections/02-sant-jordi-bis-salou.md
+  quellenregister_ids:
+  - src-nga-pub131-2025
+  - src-nga-pub132-2020-stand2024
+- buchbranch: buch/revier-spaniens-ostkueste-golf-von-valencia
+  titel: Golf von Valencia
+  ausgangscommit: f9147cca0c5744b5a93bcf012d91bea5f7bf20dd
+  kapitel: 6
+  abschnitte: 12
+  quellen: 2
+  struktur:
+  - kapitel: Oliva und Gandia
+    abschnitte:
+    - id: sec-01-01-ueberblick
+      titel: Oliva und die niedrige Küste
+      pfad: chapters/01-oliva-und-gandia/sections/01-ueberblick.md
+    - id: sec-01-02-gandia
+      titel: Gandia
+      pfad: chapters/01-oliva-und-gandia/sections/02-gandia.md
+  - kapitel: Cullera
+    abschnitte:
+    - id: sec-02-01-ueberblick
+      titel: Cullera und die Júcar-Mündung
+      pfad: chapters/02-cullera/sections/01-ueberblick.md
+    - id: sec-02-02-bis-zur-albufera
+      titel: Bis zur Albufera
+      pfad: chapters/02-cullera/sections/02-bis-zur-albufera.md
+  - kapitel: Valencia
+    abschnitte:
+    - id: sec-03-01-ueberblick
+      titel: 'València: Hafen und getrennte Sportbootzugänge'
+      pfad: chapters/03-valencia/sections/01-ueberblick.md
+    - id: sec-03-02-niedrige-kueste-und-stromversatz
+      titel: Niedrige Küste und Stromversatz
+      pfad: chapters/03-valencia/sections/02-niedrige-kueste-und-stromversatz.md
+  - kapitel: Sagunto
+    abschnitte:
+    - id: sec-04-01-ueberblick
+      titel: Sagunt und seine Reeden
+      pfad: chapters/04-sagunto/sections/01-ueberblick.md
+    - id: sec-04-02-cap-canet-und-la-llosa
+      titel: Cap Canet und La Llosa
+      pfad: chapters/04-sagunto/sections/02-cap-canet-und-la-llosa.md
+  - kapitel: Burriana und Castellón
+    abschnitte:
+    - id: sec-05-01-ueberblick
+      titel: Borriana
+      pfad: chapters/05-burriana-und-castellon/sections/01-ueberblick.md
+    - id: sec-05-02-castello-und-offshore-terminal
+      titel: Castelló und Offshore-Terminal
+      pfad: chapters/05-burriana-und-castellon/sections/02-castello-und-offshore-terminal.md
+  - kapitel: Islas Columbretes
+    abschnitte:
+    - id: sec-06-01-ueberblick
+      titel: Vulkanische Inselgruppen
+      pfad: chapters/06-islas-columbretes/sections/01-ueberblick.md
+    - id: sec-06-02-schwere-see-und-schutzstatus
+      titel: Schwere See und Schutzstatus
+      pfad: chapters/06-islas-columbretes/sections/02-schwere-see-und-schutzstatus.md
+  quellenregister_ids:
+  - src-nga-pub131-2025
+  - src-nga-pub132-2020-stand2024
+- buchbranch: buch/revier-spaniens-ostkueste-grundlagen
+  titel: Spaniens Ostküste – Reviergrundlagen
+  ausgangscommit: 8fbe2cd87be8635a5a4b6c0b70ec8167914331cf
+  kapitel: 6
+  abschnitte: 26
+  quellen: 1
+  struktur:
+  - kapitel: Zum Gebrauch des Buchs
+    abschnitte:
+    - id: sec-01-01-ueberblick
+      titel: Überblick
+      pfad: chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md
+    - id: sec-01-02-grundlage-und-stand
+      titel: Grundlage und Stand
+      pfad: chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md
+    - id: sec-01-03-einheiten-und-richtungen
+      titel: Einheiten und Richtungen
+      pfad: chapters/01-zum-gebrauch-des-buchs/sections/03-einheiten-und-richtungen.md
+    - id: sec-01-04-ortsnamen
+      titel: Ortsnamen
+      pfad: chapters/01-zum-gebrauch-des-buchs/sections/04-ortsnamen.md
+    - id: sec-01-05-was-das-buch-nicht-beschreibt
+      titel: Was das Buch nicht beschreibt
+      pfad: chapters/01-zum-gebrauch-des-buchs/sections/05-was-das-buch-nicht-beschreibt.md
+    - id: sec-01-06-nicht-zur-navigation
+      titel: Nicht zur Navigation
+      pfad: chapters/01-zum-gebrauch-des-buchs/sections/06-nicht-zur-navigation.md
+  - kapitel: Wind und Wetter an der Ostküste
+    abschnitte:
+    - id: sec-02-01-wind-ueber-das-jahr
+      titel: Wind über das Jahr
+      pfad: chapters/02-wind-und-wetter-an-der-ostkueste/sections/01-wind-ueber-das-jahr.md
+    - id: sec-02-02-levante
+      titel: Levante
+      pfad: chapters/02-wind-und-wetter-an-der-ostkueste/sections/02-levante.md
+    - id: sec-02-03-tramontana-und-mistral
+      titel: Tramontana und Mistral
+      pfad: chapters/02-wind-und-wetter-an-der-ostkueste/sections/03-tramontana-und-mistral.md
+    - id: sec-02-04-wetterumschwuenge-und-unwetter
+      titel: Wetterumschwünge und Unwetter
+      pfad: chapters/02-wind-und-wetter-an-der-ostkueste/sections/04-wetterumschwuenge-und-unwetter.md
+  - kapitel: Strömung und Seegang
+    abschnitte:
+    - id: sec-03-01-stroemung
+      titel: Strömung
+      pfad: chapters/03-stroemung-und-seegang/sections/01-stroemung.md
+    - id: sec-03-02-gezeiten-und-wasserstand
+      titel: Gezeiten und Wasserstand
+      pfad: chapters/03-stroemung-und-seegang/sections/02-gezeiten-und-wasserstand.md
+    - id: sec-03-03-seegang
+      titel: Seegang
+      pfad: chapters/03-stroemung-und-seegang/sections/03-seegang.md
+    - id: sec-03-04-ebrodelta
+      titel: Ebrodelta
+      pfad: chapters/03-stroemung-und-seegang/sections/04-ebrodelta.md
+  - kapitel: Betonnung, Karten, Wetterberichte und Funk
+    abschnitte:
+    - id: sec-04-01-betonnung
+      titel: Betonnung
+      pfad: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md
+    - id: sec-04-02-wichtige-leuchtfeuer
+      titel: Wichtige Leuchtfeuer
+      pfad: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-wichtige-leuchtfeuer.md
+    - id: sec-04-03-seekarten-und-bekanntmachungen
+      titel: Seekarten und Bekanntmachungen
+      pfad: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/03-seekarten-und-bekanntmachungen.md
+    - id: sec-04-04-wetterberichte
+      titel: Wetterberichte
+      pfad: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-wetterberichte.md
+    - id: sec-04-05-funk-und-seenotrettung
+      titel: Funk und Seenotrettung
+      pfad: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/05-funk-und-seenotrettung.md
+  - kapitel: Formalitäten in Spanien
+    abschnitte:
+    - id: sec-05-01-einreise-und-papiere
+      titel: Einreise und Papiere
+      pfad: chapters/05-formalitaeten-in-spanien/sections/01-einreise-und-papiere.md
+    - id: sec-05-02-versicherung
+      titel: Versicherung
+      pfad: chapters/05-formalitaeten-in-spanien/sections/02-versicherung.md
+    - id: sec-05-03-steuern-und-abgaben
+      titel: Steuern und Abgaben
+      pfad: chapters/05-formalitaeten-in-spanien/sections/03-steuern-und-abgaben.md
+    - id: sec-05-04-haefen-und-liegeplaetze
+      titel: Häfen und Liegeplätze
+      pfad: chapters/05-formalitaeten-in-spanien/sections/04-haefen-und-liegeplaetze.md
+  - kapitel: Sperr- und Schutzgebiete
+    abschnitte:
+    - id: sec-06-01-meeresschutzgebiete
+      titel: Meeresschutzgebiete
+      pfad: chapters/06-sperr-und-schutzgebiete/sections/01-meeresschutzgebiete.md
+    - id: sec-06-02-seegras
+      titel: Seegras
+      pfad: chapters/06-sperr-und-schutzgebiete/sections/02-seegras.md
+    - id: sec-06-03-sperrgebiete
+      titel: Sperrgebiete
+      pfad: chapters/06-sperr-und-schutzgebiete/sections/03-sperrgebiete.md
+  quellenregister_ids:
+  - src-nga-pub131-2025
+gemeinsame_belegpakete:
+- id: eu-zoll-schengen
+  status: originale_bereits_gesichert_anwendung_ausstehend
+  quellen:
+  - src-eu-ucc-da-consolidated-20261101
+  - src-eu-schengen-consolidated-20251012
+  - src-eu-pleasure-craft-guidance-20260430
+  nachpruefauftrag: np-20261207-eu-grundlagen
+  herkunft: Übernommene Abgleiche Balearen1087, Costa del Sol1088, Adria1105. Zentralregister research/quellen/quellen.yml
+    und research/quellen/eu-serien.yml.
+  zielabschnitte:
+  - sec-05-01-einreise-und-papiere
+  - sec-05-03-steuern-und-abgaben
+  grenze: Keine automatische Übernahme spanischer örtlicher Grenzstellen oder anderer nationaler Sonderfälle.
+- id: spanien-wetterfunk
+  status: originale_bereits_gesichert_anwendung_ausstehend
+  quellen:
+  - src-sasemar-navtex-web-20261207
+  - src-sasemar-tiempo-web-20261207
+  nachpruefauftrag: np-20261207-spanien-wetterfunk
+  herkunft: Übernommene veröffentlichte Pläne im Balearen-/Costa-Abgleich.
+  zielabschnitte:
+  - sec-04-04-wetterberichte
+  - sec-04-05-funk-und-seenotrettung
+  grenze: Route und Vorhersagegebiete der Ostküste prüfen, CCS/Küstenfunk/VTS trennen. Kein neuer SAR-Vollnachweis.
+- id: spanien-nationale-formalitaeten
+  status: wiederverwendbare_belege_vorhanden_aktuelle_anwendbarkeit_pruefen
+  quellenregister_herkunft: sources/sources.yml der übernommenen Balearen-/Costa-Grundlagen
+  themen:
+  - Befähigungsnachweise nach RD875/2014
+  - Versicherung
+  - IEDMT, Ansässigkeit und getrennte Hafenabgaben
+  - Grenzstellen und örtliche private Yachtabfertigung
+  grenze: Rechtstext, nationale Umsetzung und örtliche Durchführung getrennt belegen.
+erste_fachliche_ansatzpunkte:
+- abschnitt: sec-05-01-einreise-und-papiere
+  ergebnis: Pauschale Befreiung von Ein-/Ausklarierung an EU-Flagge gebunden; gemeinsame Schengen-/Personen-/Schiffssystematik
+    nachführen. Gibraltar-Bezug vorhanden, aktuellen Phasenauftrag berücksichtigen.
+  status: gezielter_erstbefund_gesichert_keine_korrektur_gespeichert
+- abschnitt: sec-05-03-steuern-und-abgaben
+  ergebnis: Pauschale Ansässigkeits-/IEDMT- und Hafenabgabenangaben; mit bereits gesicherten nationalen
+    Belegen abgleichen.
+  status: gezielte_erstpruefung_ausstehend
+- abschnitt: sec-04-04-wetterberichte
+  ergebnis: Alte und unterschiedliche Küstenfunk-/CCS-Zeiten vorhanden; veröffentlichte Salvamento-Pläne
+    auswerten, Dienste und Zeiten trennen.
+  status: gezielte_erstpruefung_ausstehend
+- abschnitt: sec-04-05-funk-und-seenotrettung
+  ergebnis: Zusätzliche sichtbare Abschnittsquellenliste und historische2011-Quellangaben vorhanden; Quellenverzeichnis
+    und aktualisierte Belegführung im Grundlagenlauf ordnen.
+  status: redaktioneller_erstbefund_gesichert_keine_korrektur_gespeichert
+arbeitsfolge:
+- schritt: 1
+  aufgabe: Bestand und gemeinsame Belege
+  status: begonnen_und_dokumentiert
+- schritt: 2
+  buchbranch: buch/revier-spaniens-ostkueste-grundlagen
+  aufgabe: Zuerst gemeinsame Formalitäten und Funk fachlich bearbeiten; danach vollständige Grundlagenprüfung.
+    Schreibgenehmigungen gemäß Buchworkflow beachten.
+  status: ausstehend
+- schritt: 3
+  buchbranch: buch/revier-spaniens-ostkueste-cabo-de-palos-bis-alicante
+  aufgabe: Pilot:10Abschnitte,5Kapitel,4Quellenregistereinträge. Schutzgebiete, Hafenfunktionen, Ansteuerung,
+    Ortsgliederung, Positions-/Bildnachweise gegenprüfen. Im gelesenen Stand kein story/places.yml; erforderliche
+    Ortsablage im Pilotlauf ermitteln/ergänzen.
+  status: pilot_ausgewaehlt_noch_nicht_fachlich_durchgeprueft
+- schritt: 4
+  aufgabe: Übrige5Regionalbände in einer Welle3und einer Welle2bearbeiten; Lehren des Piloten zuvor übernehmen.
+  status: ausstehend
+ressourcen:
+- Vorhandene Originalbelege und Auswertungen wiederverwenden.
+- In diesem Start keine neue breit angelegte Webrecherche, kostenpflichtige KI-Analyse oder externe Behördenanfrage.
+- Kein Satzlauf und keine Druckkontrolle.
+- Der genannte Credit-Rest ist kein technisch auslesbares oder garantiert eingehaltenes Kostenlimit; Arbeitsumfang
+  bewusst begrenzt.
