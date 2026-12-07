@@ -1,1 +1,197 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-01-02-grundlage-und-stand
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-01-03-einheiten-und-richtungen
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-01-04-ortsnamen
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-01-05-was-das-buch-nicht-beschreibt
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-01-06-nicht-zur-navigation
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-02-01-sommer
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-02-02-winter
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-02-03-oertliche-besonderheiten
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-02-04-gewitter-und-herbst
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-03-01-stroemung
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-03-02-gezeiten-und-wasserstand
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-03-03-seegang
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-04-01-betonnung
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-04-02-wichtige-leuchtfeuer
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-04-03-seekarten-und-bekanntmachungen
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-04-04-wetterberichte
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-04-05-funk-und-seenotrettung
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-05-01-einreise-und-papiere
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-05-02-versicherung
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-05-03-steuern-und-abgaben
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-05-04-ankern-und-bojenfelder
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-05-05-charter
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-06-01-seegraswiesen
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-06-02-bojenfelder
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-06-03-nationalpark-cabrera
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-06-04-meeresschutzgebiete
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'
+- kind: writing
+  id: sec-06-05-militaerische-uebungsgebiete-und-kabel
+  action: granted
+  at: '2026-12-07T11:27:52.140134+00:00'
+  by: ploeffler
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  note: 'Ausdrückliche Schreibgenehmigung im Chat für alle Teile des Bands; keine geschlossenen Teile vorgefunden. Eigentümerdelegation verifiziert: PR1074, Review6218839645.'

@@ -1,0 +1,39 @@
+{
+ "kind": "language",
+ "scope": "6",
+ "run": "run-012",
+ "created_at": "2026-12-07T15:06:38+00:00",
+ "result_digest": "b9469a734d9698e511cc0ea823b563817d1c6f60399a5490365dd48f5a974fe3",
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Die amtliche Cuidam-Posidonia-Normenseite benennt regulierte Gebiete an folgenden Küstenabschnitten: Mallorca: Dragonera–Sant Elm und Cap",
+   "where": "6.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Bojen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Für die auf der Fachseite erläuterten Bojenpflichtbereiche bestimmen die jeweiligen Schutzgebietspläne, dass an den",
+   "where": "6.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Boote“ 3× innerhalb von 80 Wörtern",
+   "quote": "Für Boote über 35 m ist eine besonders begründete Ausnahme erforderlich.",
+   "where": "6.3"
+  },
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 47 Wörtern",
+   "quote": "Dezember 2026 gelesene balearische Übersicht nennt zwölf autonome Meeresschutzgebiete: Mallorca: Badia de Palma, Migjorn,",
+   "where": "6.4"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Reservate“ 3× innerhalb von 80 Wörtern",
+   "quote": "Staatliche Reservate sind von dieser Zählung zu unterscheiden.",
+   "where": "6.4"
+  }
+ ]
+}

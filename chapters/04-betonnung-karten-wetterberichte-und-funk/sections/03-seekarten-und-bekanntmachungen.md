@@ -2,10 +2,10 @@
 id: sec-04-03-seekarten-und-bekanntmachungen
 number: '4.3'
 title: Seekarten und Bekanntmachungen
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,16 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Kartenmaßstab und laufende Berichtigung für die konkrete Route zusammenstellen.
 
 ## Kurzbeschreibung
 
-IALA-Region A, spanische Seekarten, Wetterberichte, Küstenfunkstellen und Salvamento Marítimo.
+Amtliche spanische Seekarten, Nachrichten für Seefahrer und Grenzen von Detailplänen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 4.3, und den Prüfbericht `editorial/kapitel-04-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Amtliche Seekarten und die Avisos a los Navegantes (Nachrichten für Seefahrer) gibt das Instituto Hidrográfico de la Marina in Cádiz heraus. Die Vorlage verweist außerdem auf die US-Seekarten der NGA. Viele kleine Calas sind auf den amtlichen Karten nur im Übersichtsmaßstab erfasst; Detailpläne finden sich in Hafenhandbüchern. Papierkarten des IHM gibt es bei zugelassenen Verkaufsstellen, deren Liste im Kartenkatalog steht; nach dem Katalog von 2023 kostet ein Blatt meist 25,53 €. Einen eigenen Onlineverkauf nennt der Katalog nicht. Elektronische Karten (ENC) für ECDIS vertreibt das IHM über das internationale Zentrum IC-ENC.
+Das Instituto Hidrográfico de la Marina (IHM) gibt spanische nautische Unterlagen und die *Avisos a los Navegantes* heraus. Für die Reise werden eine Übersicht der Passage und ausreichend große Maßstäbe für Zufahrten und Ausweichplätze benötigt. Die NGA beschreibt ihre Seehandbücher als Ergänzung zu geeigneten Karten, nicht als deren Ersatz. [@src-nga-pub131-2025, Preface]
+
+Bei jeder Karte sind Ausgabe, Berichtigungsstand und Bezugssystem zu prüfen. Ein älterer Plan einer Cala wird durch Vergrößern nicht zu einer neueren Vermessung. Private Hafenpläne können örtliche Einzelheiten erläutern; sie ersetzen weder amtliche Berichtigungen noch eine aktuelle Information über veränderte Tiefen oder Anlagen.
+
+*Avisos* zur Kartenberichtigung und kurzfristige nautische Warnnachrichten erfüllen unterschiedliche Aufgaben. Eine fertig berichtigte Karte enthält nicht automatisch jede später verbreitete Übungs- oder Sperrmeldung. Vor Abfahrt muss deshalb auch der Zugang zu den laufenden Informationen für die Route feststehen.
+
+Kartenpreise und Vertriebswege ändern sich. Ein alter Katalogpreis wird hier nicht als heutiger Einzelblattpreis angegeben. Bei elektronischen Karten sind Produkt, Lizenz, Abdeckung und tatsächlich verfügbarer Berichtigungszugang zusammen zu prüfen; der Name einer App allein beschreibt diese Eigenschaften nicht.

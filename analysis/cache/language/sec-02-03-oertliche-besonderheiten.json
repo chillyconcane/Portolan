@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "ac653d31c79a904f92317486a09691ea75b5daeb21ed57d20c67d54215758945",
+ "model": null,
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Dünung“ 3× innerhalb von 80 Wörtern",
+   "quote": "Dünung kann eine Wetteränderung anzeigen, bevor der örtliche Wind deutlich auffrischt.",
+   "where": "2.3"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Einfahrt“ 3× innerhalb von 80 Wörtern",
+   "quote": "Vor Maó ist winterlicher Nordwind häufig mit starker Dünung vor der Einfahrt verbunden.",
+   "where": "2.3"
+  }
+ ]
+}

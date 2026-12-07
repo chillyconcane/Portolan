@@ -2,10 +2,10 @@
 id: sec-06-05-militaerische-uebungsgebiete-und-kabel
 number: '6.5'
 title: Militärische Übungsgebiete und Kabel
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,23 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Kartierte Leitungen und aktuelle Übungsbeschränkungen getrennt beachten.
 
 ## Kurzbeschreibung
 
-Seegraswiesen (Posidonia) und Ankerverbote, Nationalpark Cabrera, Meeresschutzgebiete.
+Seekabel, U-Boot-Übungen und die Bedeutung laufender Warnnachrichten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 6.5, und den Prüfbericht `editorial/kapitel-06-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Um die Balearen üben häufig U-Boote. Zahlreiche Seekabel laufen zwischen den Inseln und zum Festland; über Kabeltrassen ist das Ankern verboten. Die Lage steht in der Seekarte.
+Die NGA weist für die Umgebung der Balearen auf zahlreiche Seekabel und U-Boot-Übungen hin. Kabeltrassen sind in den nautischen Karten verzeichnet; das Handbuch nennt an dieser Stelle keine vollständige Liste aktueller Übungszeiten und Sperrgebietsgrenzen. [@src-nga-pub131-2025, Abs. 4.1, Caution]
 
-### Für die Recherche verwendete Quellen
+Eine kartierte Leitung und ein ausdrücklich ausgewiesenes Anker- oder Fischereiverbotsgebiet sind unterschiedliche Informationen. Aus dem allgemeinen Hinweis des Seehandbuchs lässt sich kein universelles rechtliches Ankerverbot über jeder Trasse ableiten. Vor einer Ankerwahl sind jedoch sowohl die Leitung als auch die örtlich geltenden Verbote zu beachten. Das Ankergeschirr darf keine Infrastruktur gefährden.
 
-- NGA, Pub. 131 (2011), 4.1, Caution.
-- Govern de les Illes Balears, Cuidam Posidonia, Decreto 25/2018 und Normativa de los campos de boyas regulados (Seitenstand 28.10.2026): https://www.caib.es/sites/cuidamposidonia/es/decree_posidonia/ und https://www.caib.es/sites/cuidamposidonia/es/normativa_de_aplicacian_en_los_campos_de_boyas_regulados/; Karte: https://ideib.caib.es/posidonia/
-- Govern de les Illes Balears, Navegar, fondear o bucear en el Parque Nacional de Cabrera (gelesen 3.12.2026): https://www.caib.es/sites/espaisnaturalsprotegits/es/10_at_navegar_fondear_o_bucear_pnmta_cabrera_/
-- Govern de les Illes Balears, Las reservas marinas en las Illes Balears (gelesen 3.12.2026): https://www.caib.es/sites/reservesmarines/es/las_reservas_marinas_en_las_illes_balears-850/
+Für Übungen und kurzfristige Sperren sind die laufenden nautischen Warnnachrichten maßgeblich. Eine ältere Karte oder eine frühere ungehinderte Passage beweist nicht, dass die Strecke am geplanten Tag freigegeben ist. Umgekehrt definiert die allgemeine Aussage „U-Boot-Übungsgebiet“ keinen beliebigen Abstand, außerhalb dessen jede Fahrt als sicher gelten könnte.
+
+Bei einer behördlichen Aufforderung auf See müssen Ort, Zeitpunkt und betroffener Bereich eindeutig zugeordnet werden. Die Route ist so zu planen, dass eine tatsächlich gesperrte Fläche umgangen werden kann, ohne dadurch in ein anderes beschränktes Gebiet oder eine ungeeignete Küstenannäherung zu geraten.

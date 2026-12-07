@@ -1,0 +1,23 @@
+bericht: editorial/kapitel-02-pruefung-2026-12-07.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-01-sommer
+  art: fakt
+  schweregrad: wesentlich
+  befund: Brise als örtliches Muster begrenzt, keine Garantie für ganze Inselgruppe.
+  status: erledigt
+  quelle: research/balearen-abgleich-2026-12-07.md
+- id: b-002
+  abschnitt: sec-02-02-winter
+  art: fakt
+  schweregrad: wesentlich
+  befund: Unbelegte Rangfolge Menorcas bei Winterstürmen entfernt; NGA-Windrichtungen und Exposition abgeglichen.
+  status: erledigt
+  quelle: research/balearen-abgleich-2026-12-07.md
+- id: b-003
+  abschnitt: sec-02-04-gewitter-und-herbst
+  art: fakt
+  schweregrad: wesentlich
+  befund: Unbelegte Gewitterhäufigkeit und zwingende DANA-Folgen nicht fortgeschrieben.
+  status: erledigt
+  quelle: research/balearen-abgleich-2026-12-07.md

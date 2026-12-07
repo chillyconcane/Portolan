@@ -5,7 +5,7 @@ title: Einreise und Papiere
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,18 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Personeneinreise, Schiffszollstatus und Befähigung getrennt prüfen.
 
 ## Kurzbeschreibung
 
-Papiere, Befähigungsnachweise, Steuern und Abgaben, Ankern und Bojenfelder der Balearenregierung.
+Schengen-Ankunftsroute, Unterlagen an Bord und unterschiedliche Regeln für spanische und ausländische Flaggen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 5.1, und den Prüfbericht `editorial/kapitel-05-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Für Yachten unter der Flagge eines EU-Staats, die aus einem anderen Schengen-Staat kommen, gibt es bei der Ankunft auf den Balearen keine Ein- oder Ausklarierung. An Bord gehören die Schiffspapiere (Registrierung oder Flaggenzertifikat), der Nachweis der Haftpflichtversicherung, die Funklizenz und die Ausweise der Besatzung. Der Skipper braucht den Befähigungsnachweis, den der Flaggenstaat für Größe und Fahrtgebiet verlangt; unter Umständen ist es der Schein seines Wohnsitz- oder Heimatlands. Spanien hat die UNECE-Resolution 40 nicht übernommen, die britische RYA empfiehlt trotzdem, das Internationale Zertifikat (ICC) mitzuführen. Welche ausländischen Scheine für spanisch geflaggte Boote gelten, auch für Charteryachten ohne Skipper, regelt Anhang IX des Real Decreto 875/2014 in der Fassung von 2021. Die Behörden können die Scheine an Bord kontrollieren.
+Die Einreise der Crew und die Abfertigung des Schiffs sind verschiedene Verfahren. Für Personenkontrollen ist insbesondere die Ankunftsroute maßgeblich; die Flagge allein entscheidet weder über Schengen-Kontrollen noch über den Zollstatus einer Yacht. Staatsangehörigkeit, Aufenthaltsrecht und Reisedokumente sind für jede Person gesondert zu prüfen. Die deutschen Länderhinweise beschreiben die Einreise deutscher Staatsangehöriger, nicht die Zulassung eines Boots. [@src-aa-spanien-2026]
 
-Yachten aus Nicht-EU-Staaten oder aus Gibraltar klarieren im ersten spanischen Hafen ein, in dem Zoll und Grenzpolizei vertreten sind. Eine amtliche Liste dieser Häfen auf den Balearen wurde nicht ermittelt.
+Die amtlich vorliegende Grundfassung des Schengener Grenzkodex enthält besondere Regeln für Sportboote zwischen Häfen im Schengen-Gebiet und bei Ankunft aus einem Drittland. Auch dort sind risikobezogene Kontrollen möglich. Eine Ausnahme für die genehmigte Ankunft in einem anderen Hafen ist keine freie Wahl eines beliebigen Landungsplatzes. Vor einer Ankunft über eine Außengrenze müssen zugelassener Grenzhafen und Meldeverfahren bestätigt sein; eine aktuelle amtliche Liste für den konkreten balearischen Anlauf liegt diesem Abgleich nicht zugrunde. [@src-eu-schengen-2016-boe, Anhang VI Nr. 3.2.4–3.2.6]
+
+Zu den Reiseunterlagen gehören gültige Personaldokumente, Schiffspapiere, Versicherungsnachweis und die für die Funkausrüstung erforderlichen Dokumente. Bei fremdem Eigentum muss die Nutzungsberechtigung nachvollziehbar sein. Steuer- und Zollnachweise sind gesondert vorzubereiten.
+
+Für Befähigungsnachweise unterscheidet Spanien nach dem RD 875/2014: Bei ausländischer Flagge hängen die Anforderungen auch davon ab, ob Staatsangehörigkeit des Skippers und Flagge übereinstimmen beziehungsweise wo der Skipper wohnt. Für spanische Flagge gilt ein eigenes Anerkennungsverfahren für ausländische Titel. Ein ICC oder ein beliebiger Heimatschein ist daher nicht pauschal für jede Charterkonstellation ausreichend. [@src-boe-rd875-2014, zusätzliche Bestimmungen 4 und 5, Anhang IX]

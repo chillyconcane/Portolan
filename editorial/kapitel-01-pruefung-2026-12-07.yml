@@ -1,0 +1,23 @@
+bericht: editorial/kapitel-01-pruefung-2026-12-07.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Falsche Hafen-Kapitelstruktur durch tatsächlichen Aufbau der sechs Sachkapitel ersetzt.
+  status: erledigt
+  quelle: research/balearen-abgleich-2026-12-07.md
+- id: b-002
+  abschnitt: sec-01-02-grundlage-und-stand
+  art: fakt
+  schweregrad: wesentlich
+  befund: NGA2025/LOL2025, Abrufdatum und Berichtigungsstand getrennt; Einheiten und Sprachbezeichnungen belegt.
+  status: erledigt
+  quelle: research/balearen-abgleich-2026-12-07.md
+- id: b-003
+  abschnitt: sec-01-05-was-das-buch-nicht-beschreibt
+  art: fakt
+  schweregrad: wesentlich
+  befund: Unzutreffende Vollständigkeitszusage für Küstengefahren entfernt.
+  status: erledigt
+  quelle: research/balearen-abgleich-2026-12-07.md

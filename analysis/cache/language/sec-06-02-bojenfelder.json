@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "982d0e7aefed7fc9fc57725443b56d21c67f80d4bb05a5bf04b4a0fb10a1ca30",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 53 Wörtern",
+   "quote": "Die amtliche Cuidam-Posidonia-Normenseite benennt regulierte Gebiete an folgenden Küstenabschnitten: Mallorca: Dragonera–Sant Elm und Cap",
+   "where": "6.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Bojen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Für die auf der Fachseite erläuterten Bojenpflichtbereiche bestimmen die jeweiligen Schutzgebietspläne, dass an den",
+   "where": "6.2"
+  }
+ ]
+}

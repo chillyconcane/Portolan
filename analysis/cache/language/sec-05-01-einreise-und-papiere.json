@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "e897cc227a4199438147d270cb6037990d3c807f036fd6c10aad8898505dff9b",
+ "model": null,
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Ankunft“ 3× innerhalb von 80 Wörtern",
+   "quote": "Ankunft",
+   "where": "5.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Flagge“ 3× innerhalb von 80 Wörtern",
+   "quote": "Für Personenkontrollen ist insbesondere die Ankunftsroute maßgeblich; die Flagge allein entscheidet weder über Schengen-Kontrollen",
+   "where": "5.1"
+  }
+ ]
+}

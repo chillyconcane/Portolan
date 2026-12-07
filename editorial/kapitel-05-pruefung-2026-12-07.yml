@@ -1,0 +1,73 @@
+bericht: editorial/kapitel-05-pruefung-2026-12-07.md
+befunde:
+- id: b-001
+  abschnitt: sec-05-01-einreise-und-papiere
+  art: fakt
+  schweregrad: blockierend
+  befund: Aktueller maritimer Außengrenz-Anlauf auf den Balearen nicht vollständig bestätigt.
+  richtung: Schengener Grundfassung und heutige deutsche Personeneinreisehinweise gelesen. Aktuelle konsolidierte Spezialregel und zuständiger Seegrenzhafen/Meldeverfahren für Ankunft aus Drittland fehlen; Flagge ist kein Ersatzkriterium.
+  frage: Welcher aktuelle amtliche Beleg bestätigt den konkreten Anwendungsfall?
+  varianten:
+  - Amtlichen Fachtext und dessen aktuellen Änderungsstand beschaffen.
+  - Schriftliche Auskunft der zuständigen Stelle für den konkreten Anlauf beziehungsweise Betrieb einholen.
+  status: offen
+  quelle: research/balearen-abgleich-2026-12-07.md
+- id: b-002
+  abschnitt: sec-05-03-steuern-und-abgaben
+  art: fakt
+  schweregrad: blockierend
+  befund: Aktueller konkreter Zollabgleich zur vorübergehenden Verwendung einer Nicht-Unionsyacht offen.
+  richtung: NGA/Flagge/Personenrecht ersetzen keinen Zollnachweis. Original-VO2015/2446 verfügbar, konsolidierte Fassung leer(HTTP202), AEAT-Fachzugang gesperrt. Aktuelle Bedingungen, zulässige Nutzer und Frist bestätigen.
+  frage: Welcher aktuelle amtliche Beleg bestätigt den konkreten Anwendungsfall?
+  varianten:
+  - Amtlichen Fachtext und dessen aktuellen Änderungsstand beschaffen.
+  - Schriftliche Auskunft der zuständigen Stelle für den konkreten Anlauf beziehungsweise Betrieb einholen.
+  status: offen
+  quelle: research/balearen-abgleich-2026-12-07.md
+- id: b-003
+  abschnitt: sec-05-05-charter
+  art: fakt
+  schweregrad: blockierend
+  befund: Aktueller balearischer Charter-Verfahrens- und Änderungsabgleich offen.
+  richtung: Amtliches Dekret21/2017 vollständig gelesen. Heute zuständige Verfahrensseite, etwaige Änderungen und aktueller Antragsweg nicht vollständig abrufbar; ursprünglichen Zweijahresrhythmus nicht als neu bestätigten aktuellen Ablauf ausgeben.
+  frage: Welcher aktuelle amtliche Beleg bestätigt den konkreten Anwendungsfall?
+  varianten:
+  - Amtlichen Fachtext und dessen aktuellen Änderungsstand beschaffen.
+  - Schriftliche Auskunft der zuständigen Stelle für den konkreten Anlauf beziehungsweise Betrieb einholen.
+  status: offen
+  quelle: research/balearen-abgleich-2026-12-07.md
+- id: b-004
+  abschnitt: sec-05-01-einreise-und-papiere
+  art: fakt
+  schweregrad: wesentlich
+  befund: Staatsangehörigkeit/Ankunftsroute, Flagge, Ansässigkeit und Zollstatus getrennt; RD875Anerkennung differenziert.
+  status: erledigt
+  quelle: research/balearen-abgleich-2026-12-07.md
+- id: b-005
+  abschnitt: sec-05-02-versicherung
+  art: fakt
+  schweregrad: wesentlich
+  befund: Pflichtversicherung nachRD607Art2–4 eingegrenzt; Mindestbeträge anArt8 und festemEurokurs belegt, NachweisArt12.
+  status: erledigt
+  quelle: research/balearen-abgleich-2026-12-07.md
+- id: b-006
+  abschnitt: sec-05-03-steuern-und-abgaben
+  art: fakt
+  schweregrad: wesentlich
+  befund: IEDMTTatbestand>8m, Befreiungen undTarifgruppe differenziert; balearische16% nicht auf gewöhnlicheYachten übertragen.183Tage nur einAnsässigkeitskriterium.
+  status: erledigt
+  quelle: research/balearen-abgleich-2026-12-07.md
+- id: b-007
+  abschnitt: sec-05-04-ankern-und-bojenfelder
+  art: fakt
+  schweregrad: wesentlich
+  befund: Abwasserregeln nachRD339Anwendungsbereich und3/12sm, Behandlung undAbgaberate differenziert; falsche Rückverweisung korrigiert.
+  status: erledigt
+  quelle: research/balearen-abgleich-2026-12-07.md
+- id: b-008
+  abschnitt: sec-05-05-charter
+  art: fakt
+  schweregrad: wesentlich
+  befund: Gelesene balearischeCharterGrundnorm mit/ohneCrew, ErklärungjeBoot und Anerkennung ausländischerTitel erläutert; keine unbestätigte heutigeGesamtfreigabe.
+  status: erledigt
+  quelle: research/balearen-abgleich-2026-12-07.md

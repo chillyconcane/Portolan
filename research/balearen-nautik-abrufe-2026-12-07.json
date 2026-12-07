@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-07",
+  "requests": [
+    {
+      "id": "aemet-guia-entry",
+      "url": "https://www.aemet.es/es/conocermas/maritima/detalles/guiamaritima",
+      "status": 200,
+      "final_url": "https://www.aemet.es/es/conocermas/maritima/detalles/guiamaritima",
+      "bytes": 37393,
+      "sha256": "b3eaa0936886378539e187302653e871c3a33ad96bb29f6c61ee34a0dcc9dcc9",
+      "text_chars": 3800,
+      "content_result": "content read"
+    },
+    {
+      "id": "rissaga-warning",
+      "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&l=bal",
+      "error": "HTTP Error 500: Internal Server Error",
+      "content_result": "HTTP500; not a domain-grant finding"
+    },
+    {
+      "id": "costas-reglamento",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-10345",
+      "status": 200,
+      "final_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-10345",
+      "bytes": 810128,
+      "sha256": "bb58cdcf5123ad380fa1d351eb9990d2f0718a4d8c0cbee69f7bda6557dc658d",
+      "text_chars": 457959,
+      "content_result": "content read"
+    },
+    {
+      "id": "aemet-dana",
+      "url": "https://www.aemet.es/es/conocermas/borrascas/2026-2027",
+      "status": 200,
+      "final_url": "https://www.aemet.es/es/conocermas/borrascas/2026-2027",
+      "bytes": 46239,
+      "sha256": "d0e234377612c0c1c1033ca6988cb47b71ed997cdd8d331d2d982fdb46abf455",
+      "text_chars": 4805,
+      "content_result": "content read"
+    },
+    {
+      "id": "aemet-guia-current",
+      "url": "https://www.aemet.es/documentos/es/conocermas/maritima/guiamaritima.pdf",
+      "status": 200,
+      "final_url": "https://www.aemet.es/documentos/es/conocermas/maritima/guiamaritima.pdf",
+      "bytes": 1131343,
+      "sha256": "45befd8ae47e71e59d87e05f2abb52a1e1fbf12a729f9dfa2a0711baa2bc9510",
+      "text_chars": 36469,
+      "content_result": "content read"
+    },
+    {
+      "id": "aemet-marine",
+      "url": "https://www.aemet.es/es/eltiempo/prediccion/maritima",
+      "status": 200,
+      "final_url": "https://www.aemet.es/es/eltiempo/prediccion/maritima",
+      "bytes": 410555,
+      "sha256": "3333e2a66d9ae65e94b8904e4968e851966e27815adec5aa80a8c2a3403a2573",
+      "text_chars": 5701,
+      "content_result": "content read"
+    },
+    {
+      "id": "aemet-coast",
+      "url": "https://www.aemet.es/documentos/es/divulgacion/maritima/informacion_para_zonas_costeras.pdf",
+      "status": 200,
+      "final_url": "https://www.aemet.es/documentos/es/divulgacion/maritima/informacion_para_zonas_costeras.pdf",
+      "bytes": 71598,
+      "sha256": "074fc0d9f2225857592a89c6e9499ed5fe34a076c5529815c3ed62835534ce56",
+      "text_chars": 5204,
+      "content_result": "content read"
+    },
+    {
+      "id": "aemet-guide",
+      "url": "https://web2.aemet.es/documentos/es/conocermas/maritima/guiamaritima.pdf",
+      "error": "HTTP Error 503: Service Unavailable",
+      "content_result": "not read"
+    },
+    {
+      "id": "rissaga-paper",
+      "url": "https://adgeo.copernicus.org/articles/12/1/2007/",
+      "status": 200,
+      "final_url": "https://adgeo.copernicus.org/articles/12/1/2007/",
+      "bytes": 111144,
+      "sha256": "a5cf00f64fceaad11adc569450e9d9b12dc83096d85ec9531857bd383a94c750",
+      "text_chars": 1644,
+      "content_result": "content read"
+    },
+    {
+      "id": "salvamento",
+      "url": "https://www.salvamentomaritimo.es/",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "content_result": "Tunnel403; check effective allowlist"
+    },
+    {
+      "id": "salvamento-emergency",
+      "url": "https://www.salvamentomaritimo.es/que-hacemos/seguridad-nautica/que-hacer-en-una-emergencia",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "content_result": "Tunnel403; check effective allowlist"
+    },
+    {
+      "id": "beach-buoys",
+      "url": "https://www.puertos.es/es-es/BibliotecaV2/playas.pdf",
+      "error": "HTTP Error 404: Not Found",
+      "content_result": "not read"
+    },
+    {
+      "id": "ihm",
+      "url": "https://armada.defensa.gob.es/ihm/",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "content_result": "Tunnel403; check effective allowlist"
+    },
+    {
+      "id": "ihm-catalog",
+      "url": "https://publicaciones.defensa.gob.es/media/downloadable/files/links/c/a/cat_logo_cartas_nauticas__2023.pdf",
+      "error": "HTTP Error 503: Service Unavailable",
+      "content_result": "not read"
+    },
+    {
+      "id": "ports-guide",
+      "url": "https://www.portsdebalears.com/sites/default/files/NAVEGACION%20SEGURA%20Y%20SOSTENIBLE%20AGOSTO%202022.pdf",
+      "status": 200,
+      "final_url": "https://www.portsdebalears.com/sites/default/files/NAVEGACION%20SEGURA%20Y%20SOSTENIBLE%20AGOSTO%202022.pdf",
+      "bytes": 2019410,
+      "sha256": "3a842f3b365fccf2c165587ee9ed1304eabb513f35003096b771a01f4600e4bd",
+      "text_chars": 16271,
+      "content_result": "content read"
+    },
+    {
+      "id": "aemet-balears",
+      "url": "https://www.aemet.es/es/eltiempo/prediccion/maritima?opc1=0&opc3=0&area=bal1",
+      "status": 200,
+      "final_url": "https://www.aemet.es/es/eltiempo/prediccion/maritima?opc1=0&opc3=0&area=bal1",
+      "bytes": 94001,
+      "sha256": "3fb9a03570d4d009134bb3d1c49a7b229bb99f20b23711acc06e4d8f8831cec6",
+      "text_chars": 5527,
+      "content_result": "content read"
+    },
+    {
+      "id": "aemet-mediterranean",
+      "url": "https://www.aemet.es/es/eltiempo/prediccion/maritima?opc1=1&area=med1",
+      "status": 200,
+      "final_url": "https://www.aemet.es/es/eltiempo/prediccion/maritima?opc1=1&area=med1",
+      "bytes": 73967,
+      "sha256": "36e65b3dcf006a6c2c5e3a06ac1ab67e1ad9d125f3a9cfdcda0abd258d21f6ad",
+      "text_chars": 5402,
+      "content_result": "content read"
+    },
+    {
+      "id": "rissaga-pdf",
+      "url": "https://adgeo.copernicus.org/articles/12/1/2007/adgeo-12-1-2007.pdf",
+      "status": 200,
+      "final_url": "https://adgeo.copernicus.org/articles/12/1/2007/adgeo-12-1-2007.pdf",
+      "bytes": 1710480,
+      "sha256": "4a4c6ea8faad26369dfba4b809a1e02e2066d874b813072596f53e9d4c7d5276",
+      "text_chars": 20239,
+      "content_result": "content read"
+    },
+    {
+      "id": "aemet-marine-info",
+      "url": "https://www.aemet.es/es/conocermas/maritima",
+      "status": 200,
+      "final_url": "https://www.aemet.es/es/conocermas/maritima",
+      "bytes": 36967,
+      "sha256": "f5bb682f5ed295ccfadea81c17debce239dc66699db2c61728161e37b5320a62",
+      "text_chars": 3618,
+      "content_result": "content read"
+    }
+  ],
+  "local_primary_pdfs": [
+    {
+      "id": "nga131-2025",
+      "sha256": "ab23256a81490e9dd4ccd883b829901fb8b06accaf90ab41a142f7a929f9eeaf",
+      "usage": "Full local PDF text checked at cited sections"
+    },
+    {
+      "id": "lol113-2025-11",
+      "sha256": "90816c796bb586f973bca13367fdca62ed430e30583a15f0b269df264cffe217",
+      "usage": "Full local PDF text checked at cited sections"
+    },
+    {
+      "id": "iala-r1001-2023",
+      "sha256": "2e085b09d226747ed50162a7977674979f95a3bd4f502a696161d9901db1b115",
+      "usage": "Full local PDF text checked at cited sections"
+    }
+  ]
+}

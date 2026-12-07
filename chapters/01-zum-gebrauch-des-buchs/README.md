@@ -2,27 +2,27 @@
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Gebrauch, Gebiet, Quellenstände und nautische Konventionen des Überblicksbands.
 
 ## Ziel des Kapitels
 
-Zum Gebrauch des Buchs so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Die gemeinsame Revierplanung von örtlichen Hafenansteuerungen und jeweils aktuellen Anordnungen abgrenzen.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
-| 1.2 | Grundlage und Stand | `revision` |
-| 1.3 | Einheiten und Richtungen | `revision` |
-| 1.4 | Ortsnamen | `revision` |
-| 1.5 | Was das Buch nicht beschreibt | `revision` |
-| 1.6 | Nicht zur Navigation | `revision` |
+| 1.1 | Überblick | `ready_for_approval` |
+| 1.2 | Grundlage und Stand | `ready_for_approval` |
+| 1.3 | Einheiten und Richtungen | `ready_for_approval` |
+| 1.4 | Ortsnamen | `ready_for_approval` |
+| 1.5 | Was das Buch nicht beschreibt | `ready_for_approval` |
+| 1.6 | Nicht zur Navigation | `ready_for_approval` |
 
 ## Kapitelstatus
 
-`in_progress`
+`ready_for_approval`
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Vollständiges Sachkapitel des Überblicksbands, überarbeitet und geprüft am 7. Dezember 2026. Zur Autorenprüfung vorbereitet; keine Autorenfreigabe erteilt.

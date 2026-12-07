@@ -2,10 +2,10 @@
 id: sec-02-04-gewitter-und-herbst
 number: '2.4'
 title: Gewitter und Herbst
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,21 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Gewitter und herbstliche Störungen ohne unbelegte Häufigkeitsangaben einordnen.
 
 ## Kurzbeschreibung
 
-Tramontana und Mistral-Ausläufer, Levante, Seewinde im Sommer, Gewitter im Spätsommer und Herbst.
+Böen, Starkregen und Winddrehungen; Warnungen und Vorhersage bleiben wichtiger als Wetterbezeichnungen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 2.4, und den Prüfbericht `editorial/kapitel-02-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Im Spätsommer und Herbst entladen sich über dem noch warmen Meer häufig Gewitter mit kurzen, heftigen Böen und Starkregen. Kaltlufttropfen in der Höhe (in Spanien DANA oder Gota fría genannt) können über mehrere Tage Unwetter bringen. Eine Statistik, wie oft solche Lagen die Inseln treffen, wurde nicht ermittelt; die Seewetterhandbücher der AEMET behandeln das Thema nicht.
+Auch in der üblichen Sommerreisezeit können Gewitter eine Fahrt oder einen Ankerplatz rasch verändern. Starke Böen, Winddrehungen und heftiger Niederschlag sind getrennt von der großräumig vorhergesagten mittleren Windstärke zu berücksichtigen. Die Seewetterunterlagen der AEMET behandeln Gewitter und starke Niederschläge als für die Schifffahrt relevante Gefahren. [@src-aemet-guia-maritima]
 
-### Quellen
+Im Spätsommer und Herbst darf die Wärme des Meers nicht als Zeichen einer durchgehend ruhigen Wetterlage verstanden werden. Für die Entscheidung über das Auslaufen zählen die konkreten Warnungen und die Entwicklung während der geplanten Fahrt. Eine feste Zahl von Gewittertagen oder eine verlässliche Häufigkeit mehrtägiger Unwetter wird hier nicht angegeben.
 
-- NGA, Pub. 131 (2011), 4.1, Winds—Weather; Bucht von Palma und Puerto de Mahón, Winds—Weather (Sektor 4).
-- AEMET, Guía de meteorología marítima (Juni 2016): https://web2.aemet.es/documentos/es/conocermas/maritima/guiamaritima.pdf (enthält keine Angaben zu Embat, Mistral auf Menorca oder DANA-Lagen).
+Der in spanischen Wetterberichten verwendete Begriff DANA ist für sich allein keine Wind- oder Seegangsvorhersage eines bestimmten Hafens. Für die Törnplanung sind räumliche Abdeckung, erwartete Auswirkungen und Gültigkeitszeitraum der Warnung maßgeblich. Eine allgemeine Meldung über die Wetterlage ist von einer örtlichen Warnung für die Balearen zu unterscheiden. [@src-aemet-balears-marine]
+
+Bei einem längeren Aufenthalt vor Anker gehören mögliche Böenrichtungen und der verfügbare Schwojraum zur Platzwahl. Eine Bucht, die nur gegen die vorherrschende Brise schützt, muss für eine Gewitterpassage nicht geeignet sein.

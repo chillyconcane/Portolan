@@ -4,14 +4,492 @@ references:
   title: Sailing Directions (Enroute) Western Mediterranean, Pub. 131
   author:
   - literal: National Geospatial-Intelligence Agency
-  edition: '19'
+  URL: https://web.archive.org/web/20251127093424id_/https://msi.nga.mil/api/publications/download?type=view&key=16694491/SFH00000/Pub131bk.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: 19. Auflage, berichtigt bis 5. Juli 2025. Vollständiges PDF für Sektoren 3–4 ausgewertet; keine laufende Berichtigung.
   issued:
     date-parts:
     - - 2025
-  publisher: National Geospatial-Intelligence Agency
-  publisher-place: Springfield, Virginia
-  URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  edition: '19'
   gw:
     kind: book
-    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+    license: US-Regierungswerk; laut Titelblatt keine Copyright-Beanspruchung.
+- id: src-nga-lol113-2025-11
+  type: book
+  title: List of Lights, Radio Aids and Fog Signals, Pub. 113, November 2025
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  URL: https://web.archive.org/web/20251211090419id_/https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA/LoL/NGA_LoL_Pub113.pdf&type=view
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Informationsstand laut Vorwort 15. November 2025; vollständige Einträge 4748–5236 abgeglichen. Kein Betriebsnachweis für den Reisetag.
+  issued:
+    date-parts:
+    - - 2025
+  gw:
+    kind: book
+    license: US-Regierungswerk; laut Titelblatt keine Copyright-Beanspruchung.
+- id: src-iala-r1001-2023
+  type: report
+  title: R1001 The IALA Maritime Buoyage System
+  author:
+  - literal: International Association of Marine Aids to Navigation and Lighthouse Authorities
+  URL: https://www.iala.int/product/r1001/?download=true
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Edition 2.0, Juni 2023; Abschnitte 2.1–2.2 und Regionskarte.
+  issued:
+    date-parts:
+    - - 2023
+  edition: '2.0'
+- id: src-boe-estatut-balears-2007
+  type: legislation
+  title: Ley Orgánica 1/2007, reforma del Estatuto de Autonomía de las Illes Balears
+  author:
+  - literal: Boletín Oficial del Estado
+  URL: https://www.boe.es/buscar/act.php?id=BOE-A-2007-4233
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: 'Art. 4: katalanische und kastilische Amtssprache. Konsolidierte BOE-Fassung inhaltlich gelesen.'
+  issued:
+    date-parts:
+    - - 2007
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige Paraphrase, keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: Boletín Oficial del Estado – Ley Orgánica 1/2007, reforma del Estatuto de Autonomía de las Illes Balears; https://www.boe.es/buscar/act.php?id=BOE-A-2007-4233
+    version_date: '2022-12-28'
+- id: src-aemet-balears-marine
+  type: webpage
+  title: 'Predicción marítima: Costa de Illes Balears y alta mar'
+  author:
+  - literal: Agencia Estatal de Meteorología
+  URL: https://www.aemet.es/es/eltiempo/prediccion/maritima?opc1=0&opc3=0&area=bal1
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: 'Dynamische amtliche Seite, inhaltlich gelesen am 7. Dezember 2026. Übergeordnete Auswahl: https://www.aemet.es/es/eltiempo/prediccion/maritima ; Hochsee Mittelmeer: ?opc1=1&area=med1. Abruf ist kein Veröffentlichungsdatum.'
+- id: src-aemet-guia-maritima
+  type: report
+  title: Guía de meteorología marítima
+  author:
+  - literal: Agencia Estatal de Meteorología
+  URL: https://www.aemet.es/documentos/es/conocermas/maritima/guiamaritima.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Juni 2016, weiterhin amtlich verlinkt; kein aktueller Funkbetriebsplan.
+  issued:
+    date-parts:
+    - - 2016
+- id: src-aemet-zonas-costeras
+  type: report
+  title: Información para zonas costeras
+  author:
+  - literal: Agencia Estatal de Meteorología
+  URL: https://www.aemet.es/documentos/es/divulgacion/maritima/informacion_para_zonas_costeras.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Vollständiges PDF gelesen; kein Veröffentlichungsdatum ermittelt. Historische/unbestimmt datierte Funkpläne nicht als heutige Betriebsdaten bestätigt.
+- id: src-jansa-monserrat-gomis-2007
+  type: article-journal
+  title: The rissaga of 15 June 2006 in Ciutadella (Menorca), a meteorological tsunami
+  author:
+  - literal: A. Jansa, S. Monserrat und D. Gomis
+  URL: https://adgeo.copernicus.org/articles/12/1/2007/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Advances in Geosciences 12, 1–4, DOI 10.5194/adgeo-12-1-2007; PDF vollständig gelesen. Fallhöhe geschätzt, keine Pegelmessung und keine heutige Vorhersage.
+  issued:
+    date-parts:
+    - - 2007
+- id: src-boe-costas-2014
+  type: legislation
+  title: 'Real Decreto 876/2014: Reglamento General de Costas'
+  author:
+  - literal: Boletín Oficial del Estado
+  URL: https://www.boe.es/buscar/act.php?id=BOE-A-2014-10345#a73
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: 'Konsolidierte Fassung, Art. 73: betonnte Badezonen gegenüber unbetonnten Küstenstreifen.'
+  issued:
+    date-parts:
+    - - 2014
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige Paraphrase, keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: 'Boletín Oficial del Estado – Real Decreto 876/2014: Reglamento General de Costas; https://www.boe.es/buscar/act.php?id=BOE-A-2014-10345#a73'
+    version_date: '2024-04-20'
+- id: src-apb-navegacion-2022
+  type: report
+  title: Navegación segura y sostenible – Pitiusas
+  author:
+  - literal: Autoritat Portuària de Balears
+  URL: https://www.portsdebalears.com/sites/default/files/NAVEGACION%20SEGURA%20Y%20SOSTENIBLE%20AGOSTO%202022.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: August 2022, Contactos de emergencia. Datierte amtliche Quelle, kein vollständiger Betriebsplan 2026.
+  issued:
+    date-parts:
+    - - 2022
+- id: src-aa-spanien-2026
+  type: webpage
+  title: 'Spanien: Reise- und Sicherheitshinweise'
+  author:
+  - literal: Auswärtiges Amt
+  URL: https://www.auswaertiges-amt.de/de/reiseundsicherheit/spaniensicherheit-210534
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Dynamische Länderhinweise, inhaltlich gelesen 7. Dezember 2026; Personeneinreise deutscher Staatsangehöriger, keine Yachtzulassung.
+- id: src-eu-schengen-2016-boe
+  type: legislation
+  title: 'Reglamento (UE) 2016/399: Código de fronteras Schengen'
+  author:
+  - literal: Europäische Union / Boletín Oficial del Estado
+  URL: https://www.boe.es/doue/2016/077/L00001-00052.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Amtliche Grundfassung vollständig verfügbar, Anhang VI Nr. 3.2.4–3.2.6. Aktuelle konsolidierte EUR-Lex-Fassung lieferte HTTP 202 mit leerem Inhalt; keine heutige Gesamtkonsolidierung behauptet.
+  issued:
+    date-parts:
+    - - 2016
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige Paraphrase, keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: 'Europäische Union / Boletín Oficial del Estado – Reglamento (UE) 2016/399: Código de fronteras Schengen; https://www.boe.es/doue/2016/077/L00001-00052.pdf'
+    version_date: '2016-03-23'
+- id: src-boe-rd875-2014
+  type: legislation
+  title: 'Real Decreto 875/2014: titulaciones náuticas para el gobierno de las embarcaciones de recreo'
+  author:
+  - literal: Boletín Oficial del Estado
+  URL: https://www.boe.es/eli/es/rd/2014/10/10/875/con
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Konsolidierte BOE-Fassung, letzte ausgewiesene Aktualisierung 30. Dezember 2025; zusätzliche Bestimmungen 4/5 und Anhang IX.
+  issued:
+    date-parts:
+    - - 2014
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige Paraphrase, keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: 'Boletín Oficial del Estado – Real Decreto 875/2014: titulaciones náuticas para el gobierno de las embarcaciones de recreo; https://www.boe.es/eli/es/rd/2014/10/10/875/con'
+    version_date: '2025-12-30'
+- id: src-boe-rd607-1999
+  type: legislation
+  title: 'Real Decreto 607/1999: seguro de responsabilidad civil de suscripción obligatoria para embarcaciones de recreo o deportivas'
+  author:
+  - literal: Boletín Oficial del Estado
+  URL: https://www.boe.es/eli/es/rd/1999/04/16/607/con
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: BOE-Konsolidierung ohne neuere ausgewiesene Änderung; Art. 2–4, 6–8, 12. Beträge in Art. 8 lauten weiterhin auf Peseten.
+  issued:
+    date-parts:
+    - - 1999
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige Paraphrase, keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: 'Boletín Oficial del Estado – Real Decreto 607/1999: seguro de responsabilidad civil de suscripción obligatoria para embarcaciones de recreo o deportivas; https://www.boe.es/eli/es/rd/1999/04/16/607/con'
+    version_date: '1999-04-30'
+- id: src-eu-euro-2866-1998
+  type: legislation
+  title: 'Reglamento (CE) 2866/98: tipos de conversión entre el euro y las monedas de los Estados miembros'
+  author:
+  - literal: Rat der Europäischen Union / Boletín Oficial del Estado
+  URL: https://www.boe.es/doue/1998/359/L00001-00002.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: 'Fester Kurs: 1 Euro = 166,386 spanische Peseten. Euroangaben zur Pflichtdeckung sind auf Cent gerundete Umrechnungen.'
+  issued:
+    date-parts:
+    - - 1998
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige Paraphrase, keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: 'Rat der Europäischen Union / Boletín Oficial del Estado – Reglamento (CE) 2866/98: tipos de conversión entre el euro y las monedas de los Estados miembros; https://www.boe.es/doue/1998/359/L00001-00002.pdf'
+    version_date: '1998-12-31'
+- id: src-boe-ley38-1992
+  type: legislation
+  title: Ley 38/1992, de Impuestos Especiales
+  author:
+  - literal: Boletín Oficial del Estado
+  URL: https://www.boe.es/eli/es/l/1992/12/28/38/con
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Konsolidierte Fassung mit letzter ausgewiesener Aktualisierung 30. September 2026; besonders Art. 65–66 und 69–70.
+  issued:
+    date-parts:
+    - - 1992
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige Paraphrase, keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: Boletín Oficial del Estado – Ley 38/1992, de Impuestos Especiales; https://www.boe.es/eli/es/l/1992/12/28/38/con
+    version_date: '2026-09-30'
+- id: src-boe-balear-tax-2014
+  type: legislation
+  title: 'Decreto Legislativo 1/2014: disposiciones legales de la Comunidad Autónoma de las Illes Balears en materia de tributos cedidos por el Estado'
+  author:
+  - literal: Boletín Oficial del Estado / Illes Balears
+  URL: https://www.boe.es/eli/es-ib/dlg/2014/06/06/1/con
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Konsolidierte Fassung mit letzter ausgewiesener Aktualisierung 13. Juni 2026; Art. 74 betrifft Tarifgruppe 4, nicht pauschal alle Yachten.
+  issued:
+    date-parts:
+    - - 2014
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige Paraphrase, keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: 'Boletín Oficial del Estado / Illes Balears – Decreto Legislativo 1/2014: disposiciones legales de la Comunidad Autónoma de las Illes Balears en materia de tributos cedidos por el Estado; https://www.boe.es/eli/es-ib/dlg/2014/06/06/1/con'
+    version_date: '2026-06-13'
+- id: src-boe-ley35-2006
+  type: legislation
+  title: Ley 35/2006, del Impuesto sobre la Renta de las Personas Físicas
+  author:
+  - literal: Boletín Oficial del Estado
+  URL: https://www.boe.es/eli/es/l/2006/11/28/35/con
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Konsolidierte Fassung, letzte ausgewiesene Aktualisierung 25. November 2026; Art. 9 zur steuerlichen Ansässigkeit.
+  issued:
+    date-parts:
+    - - 2006
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige Paraphrase, keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: Boletín Oficial del Estado – Ley 35/2006, del Impuesto sobre la Renta de las Personas Físicas; https://www.boe.es/eli/es/l/2006/11/28/35/con
+    version_date: '2026-11-25'
+- id: src-eu-ucc-da-2015-boe
+  type: legislation
+  title: 'Reglamento Delegado (UE) 2015/2446: desarrollo del Código Aduanero de la Unión'
+  author:
+  - literal: Europäische Union / Boletín Oficial del Estado
+  URL: https://www.boe.es/doue/2015/343/L00001-00557.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Grundfassung, Art. 212–217. Konsolidierter heutiger EUR-Lex-Text nicht inhaltlich abrufbar; keine aktuelle Frist oder pauschale Befreiung aus alter Fassung abgeleitet.
+  issued:
+    date-parts:
+    - - 2015
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige Paraphrase, keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: 'Europäische Union / Boletín Oficial del Estado – Reglamento Delegado (UE) 2015/2446: desarrollo del Código Aduanero de la Unión; https://www.boe.es/doue/2015/343/L00001-00557.pdf'
+    version_date: '2015-12-29'
+- id: src-boe-puertos-2011
+  type: legislation
+  title: 'Real Decreto Legislativo 2/2011: Ley de Puertos del Estado y de la Marina Mercante'
+  author:
+  - literal: Boletín Oficial del Estado
+  URL: https://www.boe.es/eli/es/rdlg/2011/09/05/2/con
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Konsolidierte BOE-Fassung inhaltlich gelesen; gesetzliche Abgaben T-0 und T-5, keine behauptete Einbeziehung in jedes Marinaangebot.
+  issued:
+    date-parts:
+    - - 2011
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige Paraphrase, keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: 'Boletín Oficial del Estado – Real Decreto Legislativo 2/2011: Ley de Puertos del Estado y de la Marina Mercante; https://www.boe.es/eli/es/rdlg/2011/09/05/2/con'
+    version_date: '2026-11-21'
+- id: src-boe-rd339-2021
+  type: legislation
+  title: 'Real Decreto 339/2021: equipo de seguridad y de prevención de la contaminación de las embarcaciones de recreo'
+  author:
+  - literal: Boletín Oficial del Estado
+  URL: https://www.boe.es/eli/es/rd/2021/05/18/339/con
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Konsolidiert, letzte ausgewiesene Aktualisierung 20. Juli 2022. Anwendungsbereich Art. 2, Abwasser Art. 23.
+  issued:
+    date-parts:
+    - - 2021
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige Paraphrase, keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: 'Boletín Oficial del Estado – Real Decreto 339/2021: equipo de seguridad y de prevención de la contaminación de las embarcaciones de recreo; https://www.boe.es/eli/es/rd/2021/05/18/339/con'
+    version_date: '2022-07-20'
+- id: src-caib-charter-2017
+  type: legislation
+  title: 'Decreto 21/2017: actividad de alquiler de embarcaciones y buques de recreo'
+  author:
+  - literal: Govern de les Illes Balears / BOIB
+  URL: https://www.caib.es/eboibfront/eli/es-ib/d/2017/05/05/21/dof/spa/html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Amtliche Originalveröffentlichung mit Art. 3–6 gelesen. Aktuelle Verfahrensseite und Änderungsabgleich nicht vollständig zugänglich; kein aktueller vollständiger Antragsweg bestätigt.
+  issued:
+    date-parts:
+    - - 2017
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige Paraphrase, keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: 'Govern de les Illes Balears / BOIB – Decreto 21/2017: actividad de alquiler de embarcaciones y buques de recreo; https://www.caib.es/eboibfront/eli/es-ib/d/2017/05/05/21/dof/spa/html'
+    version_date: '2017-05-06'
+- id: src-caib-posidonia-2018
+  type: legislation
+  title: 'Decret 25/2018: conservación de la Posidonia oceanica en las Illes Balears'
+  author:
+  - literal: Govern de les Illes Balears
+  URL: https://www.caib.es/eboibfront/es/2018/10851/611989/decreto-25-2018-de-27-de-julio-sobre-la-conservaci
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Art. 7–8; Originalveröffentlichung weiterhin auf amtlicher Fachseite verlinkt.
+  issued:
+    date-parts:
+    - - 2018
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige Paraphrase, keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: 'Govern de les Illes Balears – Decret 25/2018: conservación de la Posidonia oceanica en las Illes Balears; https://www.caib.es/eboibfront/es/2018/10851/611989/decreto-25-2018-de-27-de-julio-sobre-la-conservaci'
+    version_date: '2018-07-28'
+- id: src-caib-boyas-normas
+  type: webpage
+  title: Normativa de aplicación en los campos de boyas regulados
+  author:
+  - literal: Govern de les Illes Balears
+  URL: https://www.caib.es/sites/cuidamposidonia/es/normativa_de_aplicacian_en_los_campos_de_boyas_regulados/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Gebietsbezogene Bojenregeln; verlinkter PortsIB-Buchungshost blockiert, keine aktuelle Saison-/Tarifprüfung des Portals.
+- id: src-caib-cabrera-permisos
+  type: webpage
+  title: Navegar, fondear o bucear en el Parque Nacional de Cabrera
+  author:
+  - literal: Govern de les Illes Balears
+  URL: https://www.caib.es/sites/espaisnaturalsprotegits/es/10_at_navegar_fondear_o_bucear_pnmta_cabrera_/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Genehmigungen und veröffentlichte Gebühren/Belegungsregeln inhaltlich gelesen 7. Dezember 2026; keine Reservierung ausgelöst.
+- id: src-caib-cabrera-parque
+  type: webpage
+  title: Parque Nacional Marítimo-terrestre del Archipiélago de Cabrera
+  author:
+  - literal: Govern de les Illes Balears
+  URL: https://www.caib.es/sites/espaisnaturalsprotegits/es/parque_nacional_maritimoterrestre_del_archipielago_de_cabrera/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Ankerverbot im ganzen Park, Tagesbojen und FAQ inhaltlich gelesen.
+- id: src-caib-reservas-panorama
+  type: webpage
+  title: Las reservas marinas en las Illes Balears
+  author:
+  - literal: Govern de les Illes Balears
+  URL: https://www.caib.es/sites/reservesmarines/es/las_reservas_marinas_en_las_illes_balears-850/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: 'Aktuell gelesene amtliche Übersicht: zwölf autonome Reservate; staatliche Gebiete gesondert.'
+- id: src-caib-ponent-2025
+  type: legislation
+  title: 'Decret 26/2025: Reserva Marina de Ponent de Mallorca'
+  author:
+  - literal: Govern de les Illes Balears
+  URL: https://www.caib.es/eboibfront/pdf/es/2025/86/1195239
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: BOIB 86 vom 5. Juli 2025; neue Gebietsregel einschließlich El Toro, Malgrats und El Sec.
+  issued:
+    date-parts:
+    - - 2025
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige Paraphrase, keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: 'Govern de les Illes Balears – Decret 26/2025: Reserva Marina de Ponent de Mallorca; https://www.caib.es/eboibfront/pdf/es/2025/86/1195239'
+    version_date: '2025-07-05'
+- id: src-caib-reservas-autorizaciones
+  type: webpage
+  title: Autorizaciones en las reservas marinas
+  author:
+  - literal: Govern de les Illes Balears
+  URL: https://www.caib.es/sites/reservesmarines/es/autorizaciones_en_las_reservas_marinas/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: Genehmigungspflicht ausdrücklich für Gerätetauchen mit autonomem Atemgerät; keine pauschale Gleichsetzung mit Schnorcheln.

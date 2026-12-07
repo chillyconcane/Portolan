@@ -1,0 +1,39 @@
+{
+ "kind": "language",
+ "scope": "5",
+ "run": "run-005",
+ "created_at": "2026-12-07T15:01:11+00:00",
+ "result_digest": "f0fc8462911b8320b2185388b83c082aae80ebddb3e1b95c5d73faccbb3e97ae",
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Ankunft“ 3× innerhalb von 80 Wörtern",
+   "quote": "Ankunft",
+   "where": "5.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Flagge“ 3× innerhalb von 80 Wörtern",
+   "quote": "Für Personenkontrollen ist insbesondere die Ankunftsroute maßgeblich; die Flagge allein entscheidet weder über Schengen-Kontrollen",
+   "where": "5.1"
+  },
+  {
+   "kind": "same_start",
+   "text": "3 Sätze hintereinander beginnen mit „Peseten“",
+   "quote": "Peseten | 120.202,42 € | | Personenschäden je Ereignis insgesamt | 40 Mio.",
+   "where": "5.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Peseten“ 4× innerhalb von 80 Wörtern",
+   "quote": "Die weiterhin in Peseten formulierten Grenzen entsprechen zum amtlichen festen Euro-Umrechnungskurs:",
+   "where": "5.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Abwasser“ 4× innerhalb von 80 Wörtern",
+   "quote": "Abwasser",
+   "where": "5.4"
+  }
+ ]
+}

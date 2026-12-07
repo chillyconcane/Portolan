@@ -1,0 +1,32 @@
+# Kapitel 2: Wind und Wetter auf den Balearen – Prüfung 7. Dezember 2026
+
+Ausgangscommit `27e831af52363f2aff32232aac12d2a1d410fd92`. Gegenstand ist die darauf aufbauende vollständige überarbeitete Arbeitsfassung aller 4 Abschnitte. Aktuelle Textfingerabdrücke stehen in `editorial/checks.yml`; der Commit bezeichnet den Ausgangsstand vor der gemeinsamen Speicherung.
+
+## Verfahren
+
+Alle Abschnitte vollständig redaktionell geprüft: Aufbau, Kapitelbezüge, Sprache, Fachbegriffe, Schlusskorrektur und Kontinuität. Lokale Sprachanalyse ergänzend verwendet; Tabellen, Zitatbestandteile und notwendige Fachwortwiederholungen einzeln bewertet. Kein Language Tool-Server verfügbar; Rechtschreibung/Grammatik manuell geprüft. Nautik- und Schutzrecherche in Hintergrundthreads; der Formalitäten-Thread wurde nach Nutzungslimit anhand seiner gespeicherten Primärtexte im Hauptthread fortgeführt. Keine nicht durchgeführte unabhängige Schlussprüfung behauptet.
+
+## Ergebnis
+
+| Prüfart | Ergebnis | Offene Textbefunde |
+|---|---|---:|
+| Struktur / Querverweise | bestanden | 0 |
+| Sprache / Fachsprache / KI-Muster | bestanden | 0 |
+| Schlusskorrektur / Kontinuität | bestanden | 0 |
+| Faktenabgleich | bestanden für die ausgewiesenen Quellenstände | 0 |
+
+## Umgesetzt
+
+- 2.1: Brise als örtliches Muster begrenzt, keine Garantie für ganze Inselgruppe.
+- 2.2: Unbelegte Rangfolge Menorcas bei Winterstürmen entfernt; NGA-Windrichtungen und Exposition abgeglichen.
+- 2.4: Unbelegte Gewitterhäufigkeit und zwingende DANA-Folgen nicht fortgeschrieben.
+
+## Offene Nachweise
+
+Keine offenen Befunde im ausgewiesenen Umfang. Ein gelesener Quellenstand ist keine laufende Betriebs-, Buchungs- oder Wetterzusage.
+
+## Nachprüfung und Stand
+
+Geänderte Sätze mit den Nachbarabsätzen und die kapitelweiten Zusammenhänge erneut geprüft. Keine reinen Ankündigungsschlüsse, unbelegten Verfahrensgarantien oder redaktionellen Bearbeitungsverläufe im Manuskript. Präzise Fachwörter werden nicht allein zur Vermeidung mechanischer Wiederholungswarnungen ersetzt.
+
+Kapitel und Abschnitte zur Autorenprüfung vorbereitet. Keine Autorenfreigabe und keine Veröffentlichung vorgenommen.

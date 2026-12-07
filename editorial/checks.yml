@@ -1,0 +1,891 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: analysis:language
+  scope:
+  - ch-01-zum-gebrauch-des-buchs
+  date: '2026-12-07'
+  result: passed
+  time: '15:01'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-01-01-ueberblick: sha256:a4c096f59b36d021
+    sec-01-02-grundlage-und-stand: sha256:1204b68031321127
+    sec-01-03-einheiten-und-richtungen: sha256:3f6190f76d635a4d
+    sec-01-04-ortsnamen: sha256:942ab330b5c428e3
+    sec-01-05-was-das-buch-nicht-beschreibt: sha256:1573b8adcf8356f6
+    sec-01-06-nicht-zur-navigation: sha256:f58563230d7ab55d
+  report: analysis/language/run-001.md
+  run: run-001
+- id: pr-002
+  kind: analysis:language
+  scope:
+  - ch-02-wind-und-wetter-auf-den-balearen
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '15:01'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-02-01-sommer: sha256:c8e624e719c9eddc
+    sec-02-02-winter: sha256:ba0c889f494bc11a
+    sec-02-03-oertliche-besonderheiten: sha256:b23e79b866f621c0
+    sec-02-04-gewitter-und-herbst: sha256:be71a19382b6856b
+  report: analysis/language/run-002.md
+  run: run-002
+- id: pr-003
+  kind: analysis:language
+  scope:
+  - ch-03-stroemung-und-seegang
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '15:01'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-03-01-stroemung: sha256:2865ab567732a375
+    sec-03-02-gezeiten-und-wasserstand: sha256:912a2e670f96941e
+    sec-03-03-seegang: sha256:97f1b21dc51a7107
+  report: analysis/language/run-003.md
+  run: run-003
+- id: pr-004
+  kind: analysis:language
+  scope:
+  - ch-04-betonnung-karten-wetterberichte-und-funk
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '15:01'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-04-01-betonnung: sha256:b4033a9ed90db3be
+    sec-04-02-wichtige-leuchtfeuer: sha256:8e49479ccbc99206
+    sec-04-03-seekarten-und-bekanntmachungen: sha256:466bb1ef86adabbb
+    sec-04-04-wetterberichte: sha256:411c55cad1a4187c
+    sec-04-05-funk-und-seenotrettung: sha256:527398e07c118bad
+  report: analysis/language/run-004.md
+  run: run-004
+- id: pr-005
+  kind: analysis:language
+  scope:
+  - ch-05-formalitaeten-in-spanien
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '15:01'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-05-01-einreise-und-papiere: sha256:9e50cd16d28e45b4
+    sec-05-02-versicherung: sha256:b708f4c8144b824e
+    sec-05-03-steuern-und-abgaben: sha256:23841cd64ab74242
+    sec-05-04-ankern-und-bojenfelder: sha256:f85f650f09bed509
+    sec-05-05-charter: sha256:64bb3f636f4784c6
+  report: analysis/language/run-005.md
+  run: run-005
+- id: pr-006
+  kind: analysis:language
+  scope:
+  - ch-06-sperr-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '15:01'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-06-01-seegraswiesen: sha256:3307457d451e53ca
+    sec-06-02-bojenfelder: sha256:4ad5db8d1cf444fa
+    sec-06-03-nationalpark-cabrera: sha256:5479fc61a7871537
+    sec-06-04-meeresschutzgebiete: sha256:7914750300cda963
+    sec-06-05-militaerische-uebungsgebiete-und-kabel: sha256:88aefebc9167da49
+  report: analysis/language/run-006.md
+  run: run-006
+- id: pr-007
+  kind: analysis:language
+  scope:
+  - ch-01-zum-gebrauch-des-buchs
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-01-01-ueberblick: sha256:a4c096f59b36d021
+    sec-01-02-grundlage-und-stand: sha256:1204b68031321127
+    sec-01-03-einheiten-und-richtungen: sha256:3f6190f76d635a4d
+    sec-01-04-ortsnamen: sha256:942ab330b5c428e3
+    sec-01-05-was-das-buch-nicht-beschreibt: sha256:1573b8adcf8356f6
+    sec-01-06-nicht-zur-navigation: sha256:f58563230d7ab55d
+  report: analysis/language/run-007.md
+  run: run-007
+- id: pr-008
+  kind: analysis:language
+  scope:
+  - ch-02-wind-und-wetter-auf-den-balearen
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-02-01-sommer: sha256:c8e624e719c9eddc
+    sec-02-02-winter: sha256:ba0c889f494bc11a
+    sec-02-03-oertliche-besonderheiten: sha256:4d0930a14eff6560
+    sec-02-04-gewitter-und-herbst: sha256:be71a19382b6856b
+  report: analysis/language/run-008.md
+  run: run-008
+- id: pr-009
+  kind: analysis:language
+  scope:
+  - ch-03-stroemung-und-seegang
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-03-01-stroemung: sha256:2865ab567732a375
+    sec-03-02-gezeiten-und-wasserstand: sha256:912a2e670f96941e
+    sec-03-03-seegang: sha256:97f1b21dc51a7107
+  report: analysis/language/run-009.md
+  run: run-009
+- id: pr-010
+  kind: analysis:language
+  scope:
+  - ch-04-betonnung-karten-wetterberichte-und-funk
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-04-01-betonnung: sha256:b4033a9ed90db3be
+    sec-04-02-wichtige-leuchtfeuer: sha256:8e49479ccbc99206
+    sec-04-03-seekarten-und-bekanntmachungen: sha256:466bb1ef86adabbb
+    sec-04-04-wetterberichte: sha256:411c55cad1a4187c
+    sec-04-05-funk-und-seenotrettung: sha256:527398e07c118bad
+  report: analysis/language/run-010.md
+  run: run-010
+- id: pr-011
+  kind: analysis:language
+  scope:
+  - ch-05-formalitaeten-in-spanien
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-05-01-einreise-und-papiere: sha256:9e50cd16d28e45b4
+    sec-05-02-versicherung: sha256:b708f4c8144b824e
+    sec-05-03-steuern-und-abgaben: sha256:23841cd64ab74242
+    sec-05-04-ankern-und-bojenfelder: sha256:5f4718b3fc7a6362
+    sec-05-05-charter: sha256:64bb3f636f4784c6
+  report: analysis/language/run-011.md
+  run: run-011
+- id: pr-012
+  kind: analysis:language
+  scope:
+  - ch-06-sperr-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-06-01-seegraswiesen: sha256:3307457d451e53ca
+    sec-06-02-bojenfelder: sha256:4ad5db8d1cf444fa
+    sec-06-03-nationalpark-cabrera: sha256:5479fc61a7871537
+    sec-06-04-meeresschutzgebiete: sha256:9a170253760ee86f
+    sec-06-05-militaerische-uebungsgebiete-und-kabel: sha256:88aefebc9167da49
+  report: analysis/language/run-012.md
+  run: run-012
+- id: pr-013
+  kind: structure
+  scope:
+  - ch-01-zum-gebrauch-des-buchs
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-01-01-ueberblick: sha256:a4c096f59b36d021
+    sec-01-02-grundlage-und-stand: sha256:1204b68031321127
+    sec-01-03-einheiten-und-richtungen: sha256:3f6190f76d635a4d
+    sec-01-04-ortsnamen: sha256:942ab330b5c428e3
+    sec-01-05-was-das-buch-nicht-beschreibt: sha256:1573b8adcf8356f6
+    sec-01-06-nicht-zur-navigation: sha256:f58563230d7ab55d
+  report: editorial/kapitel-01-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-014
+  kind: language
+  scope:
+  - ch-01-zum-gebrauch-des-buchs
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-01-01-ueberblick: sha256:a4c096f59b36d021
+    sec-01-02-grundlage-und-stand: sha256:1204b68031321127
+    sec-01-03-einheiten-und-richtungen: sha256:3f6190f76d635a4d
+    sec-01-04-ortsnamen: sha256:942ab330b5c428e3
+    sec-01-05-was-das-buch-nicht-beschreibt: sha256:1573b8adcf8356f6
+    sec-01-06-nicht-zur-navigation: sha256:f58563230d7ab55d
+  report: editorial/kapitel-01-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-015
+  kind: proofreading
+  scope:
+  - ch-01-zum-gebrauch-des-buchs
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-01-01-ueberblick: sha256:a4c096f59b36d021
+    sec-01-02-grundlage-und-stand: sha256:1204b68031321127
+    sec-01-03-einheiten-und-richtungen: sha256:3f6190f76d635a4d
+    sec-01-04-ortsnamen: sha256:942ab330b5c428e3
+    sec-01-05-was-das-buch-nicht-beschreibt: sha256:1573b8adcf8356f6
+    sec-01-06-nicht-zur-navigation: sha256:f58563230d7ab55d
+  report: editorial/kapitel-01-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-016
+  kind: story_memory
+  scope:
+  - ch-01-zum-gebrauch-des-buchs
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-01-01-ueberblick: sha256:a4c096f59b36d021
+    sec-01-02-grundlage-und-stand: sha256:1204b68031321127
+    sec-01-03-einheiten-und-richtungen: sha256:3f6190f76d635a4d
+    sec-01-04-ortsnamen: sha256:942ab330b5c428e3
+    sec-01-05-was-das-buch-nicht-beschreibt: sha256:1573b8adcf8356f6
+    sec-01-06-nicht-zur-navigation: sha256:f58563230d7ab55d
+  report: editorial/kapitel-01-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-017
+  kind: quality_correction
+  scope:
+  - ch-01-zum-gebrauch-des-buchs
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-01-01-ueberblick: sha256:a4c096f59b36d021
+    sec-01-02-grundlage-und-stand: sha256:1204b68031321127
+    sec-01-03-einheiten-und-richtungen: sha256:3f6190f76d635a4d
+    sec-01-04-ortsnamen: sha256:942ab330b5c428e3
+    sec-01-05-was-das-buch-nicht-beschreibt: sha256:1573b8adcf8356f6
+    sec-01-06-nicht-zur-navigation: sha256:f58563230d7ab55d
+  report: editorial/kapitel-01-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-018
+  kind: analysis:language
+  scope:
+  - ch-01-zum-gebrauch-des-buchs
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-01-01-ueberblick: sha256:a4c096f59b36d021
+    sec-01-02-grundlage-und-stand: sha256:1204b68031321127
+    sec-01-03-einheiten-und-richtungen: sha256:3f6190f76d635a4d
+    sec-01-04-ortsnamen: sha256:942ab330b5c428e3
+    sec-01-05-was-das-buch-nicht-beschreibt: sha256:1573b8adcf8356f6
+    sec-01-06-nicht-zur-navigation: sha256:f58563230d7ab55d
+  report: editorial/kapitel-01-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-019
+  kind: analysis:fact_check
+  scope:
+  - ch-01-zum-gebrauch-des-buchs
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-01-01-ueberblick: sha256:a4c096f59b36d021
+    sec-01-02-grundlage-und-stand: sha256:1204b68031321127
+    sec-01-03-einheiten-und-richtungen: sha256:3f6190f76d635a4d
+    sec-01-04-ortsnamen: sha256:942ab330b5c428e3
+    sec-01-05-was-das-buch-nicht-beschreibt: sha256:1573b8adcf8356f6
+    sec-01-06-nicht-zur-navigation: sha256:f58563230d7ab55d
+  report: editorial/kapitel-01-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-020
+  kind: structure
+  scope:
+  - ch-02-wind-und-wetter-auf-den-balearen
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-02-01-sommer: sha256:c8e624e719c9eddc
+    sec-02-02-winter: sha256:ba0c889f494bc11a
+    sec-02-03-oertliche-besonderheiten: sha256:4d0930a14eff6560
+    sec-02-04-gewitter-und-herbst: sha256:be71a19382b6856b
+  report: editorial/kapitel-02-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-021
+  kind: language
+  scope:
+  - ch-02-wind-und-wetter-auf-den-balearen
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-02-01-sommer: sha256:c8e624e719c9eddc
+    sec-02-02-winter: sha256:ba0c889f494bc11a
+    sec-02-03-oertliche-besonderheiten: sha256:4d0930a14eff6560
+    sec-02-04-gewitter-und-herbst: sha256:be71a19382b6856b
+  report: editorial/kapitel-02-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-022
+  kind: proofreading
+  scope:
+  - ch-02-wind-und-wetter-auf-den-balearen
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-02-01-sommer: sha256:c8e624e719c9eddc
+    sec-02-02-winter: sha256:ba0c889f494bc11a
+    sec-02-03-oertliche-besonderheiten: sha256:4d0930a14eff6560
+    sec-02-04-gewitter-und-herbst: sha256:be71a19382b6856b
+  report: editorial/kapitel-02-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-023
+  kind: story_memory
+  scope:
+  - ch-02-wind-und-wetter-auf-den-balearen
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-02-01-sommer: sha256:c8e624e719c9eddc
+    sec-02-02-winter: sha256:ba0c889f494bc11a
+    sec-02-03-oertliche-besonderheiten: sha256:4d0930a14eff6560
+    sec-02-04-gewitter-und-herbst: sha256:be71a19382b6856b
+  report: editorial/kapitel-02-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-024
+  kind: quality_correction
+  scope:
+  - ch-02-wind-und-wetter-auf-den-balearen
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-02-01-sommer: sha256:c8e624e719c9eddc
+    sec-02-02-winter: sha256:ba0c889f494bc11a
+    sec-02-03-oertliche-besonderheiten: sha256:4d0930a14eff6560
+    sec-02-04-gewitter-und-herbst: sha256:be71a19382b6856b
+  report: editorial/kapitel-02-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-025
+  kind: analysis:language
+  scope:
+  - ch-02-wind-und-wetter-auf-den-balearen
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-02-01-sommer: sha256:c8e624e719c9eddc
+    sec-02-02-winter: sha256:ba0c889f494bc11a
+    sec-02-03-oertliche-besonderheiten: sha256:4d0930a14eff6560
+    sec-02-04-gewitter-und-herbst: sha256:be71a19382b6856b
+  report: editorial/kapitel-02-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-026
+  kind: analysis:fact_check
+  scope:
+  - ch-02-wind-und-wetter-auf-den-balearen
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-02-01-sommer: sha256:c8e624e719c9eddc
+    sec-02-02-winter: sha256:ba0c889f494bc11a
+    sec-02-03-oertliche-besonderheiten: sha256:4d0930a14eff6560
+    sec-02-04-gewitter-und-herbst: sha256:be71a19382b6856b
+  report: editorial/kapitel-02-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-027
+  kind: structure
+  scope:
+  - ch-03-stroemung-und-seegang
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-03-01-stroemung: sha256:2865ab567732a375
+    sec-03-02-gezeiten-und-wasserstand: sha256:912a2e670f96941e
+    sec-03-03-seegang: sha256:97f1b21dc51a7107
+  report: editorial/kapitel-03-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-028
+  kind: language
+  scope:
+  - ch-03-stroemung-und-seegang
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-03-01-stroemung: sha256:2865ab567732a375
+    sec-03-02-gezeiten-und-wasserstand: sha256:912a2e670f96941e
+    sec-03-03-seegang: sha256:97f1b21dc51a7107
+  report: editorial/kapitel-03-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-029
+  kind: proofreading
+  scope:
+  - ch-03-stroemung-und-seegang
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-03-01-stroemung: sha256:2865ab567732a375
+    sec-03-02-gezeiten-und-wasserstand: sha256:912a2e670f96941e
+    sec-03-03-seegang: sha256:97f1b21dc51a7107
+  report: editorial/kapitel-03-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-030
+  kind: story_memory
+  scope:
+  - ch-03-stroemung-und-seegang
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-03-01-stroemung: sha256:2865ab567732a375
+    sec-03-02-gezeiten-und-wasserstand: sha256:912a2e670f96941e
+    sec-03-03-seegang: sha256:97f1b21dc51a7107
+  report: editorial/kapitel-03-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-031
+  kind: quality_correction
+  scope:
+  - ch-03-stroemung-und-seegang
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-03-01-stroemung: sha256:2865ab567732a375
+    sec-03-02-gezeiten-und-wasserstand: sha256:912a2e670f96941e
+    sec-03-03-seegang: sha256:97f1b21dc51a7107
+  report: editorial/kapitel-03-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-032
+  kind: analysis:language
+  scope:
+  - ch-03-stroemung-und-seegang
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-03-01-stroemung: sha256:2865ab567732a375
+    sec-03-02-gezeiten-und-wasserstand: sha256:912a2e670f96941e
+    sec-03-03-seegang: sha256:97f1b21dc51a7107
+  report: editorial/kapitel-03-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-033
+  kind: analysis:fact_check
+  scope:
+  - ch-03-stroemung-und-seegang
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-03-01-stroemung: sha256:2865ab567732a375
+    sec-03-02-gezeiten-und-wasserstand: sha256:912a2e670f96941e
+    sec-03-03-seegang: sha256:97f1b21dc51a7107
+  report: editorial/kapitel-03-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-034
+  kind: structure
+  scope:
+  - ch-04-betonnung-karten-wetterberichte-und-funk
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-04-01-betonnung: sha256:b4033a9ed90db3be
+    sec-04-02-wichtige-leuchtfeuer: sha256:8e49479ccbc99206
+    sec-04-03-seekarten-und-bekanntmachungen: sha256:466bb1ef86adabbb
+    sec-04-04-wetterberichte: sha256:411c55cad1a4187c
+    sec-04-05-funk-und-seenotrettung: sha256:527398e07c118bad
+  report: editorial/kapitel-04-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 1
+- id: pr-035
+  kind: language
+  scope:
+  - ch-04-betonnung-karten-wetterberichte-und-funk
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-04-01-betonnung: sha256:b4033a9ed90db3be
+    sec-04-02-wichtige-leuchtfeuer: sha256:8e49479ccbc99206
+    sec-04-03-seekarten-und-bekanntmachungen: sha256:466bb1ef86adabbb
+    sec-04-04-wetterberichte: sha256:411c55cad1a4187c
+    sec-04-05-funk-und-seenotrettung: sha256:527398e07c118bad
+  report: editorial/kapitel-04-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 1
+- id: pr-036
+  kind: proofreading
+  scope:
+  - ch-04-betonnung-karten-wetterberichte-und-funk
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-04-01-betonnung: sha256:b4033a9ed90db3be
+    sec-04-02-wichtige-leuchtfeuer: sha256:8e49479ccbc99206
+    sec-04-03-seekarten-und-bekanntmachungen: sha256:466bb1ef86adabbb
+    sec-04-04-wetterberichte: sha256:411c55cad1a4187c
+    sec-04-05-funk-und-seenotrettung: sha256:527398e07c118bad
+  report: editorial/kapitel-04-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 1
+- id: pr-037
+  kind: story_memory
+  scope:
+  - ch-04-betonnung-karten-wetterberichte-und-funk
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-04-01-betonnung: sha256:b4033a9ed90db3be
+    sec-04-02-wichtige-leuchtfeuer: sha256:8e49479ccbc99206
+    sec-04-03-seekarten-und-bekanntmachungen: sha256:466bb1ef86adabbb
+    sec-04-04-wetterberichte: sha256:411c55cad1a4187c
+    sec-04-05-funk-und-seenotrettung: sha256:527398e07c118bad
+  report: editorial/kapitel-04-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 1
+- id: pr-038
+  kind: quality_correction
+  scope:
+  - ch-04-betonnung-karten-wetterberichte-und-funk
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-04-01-betonnung: sha256:b4033a9ed90db3be
+    sec-04-02-wichtige-leuchtfeuer: sha256:8e49479ccbc99206
+    sec-04-03-seekarten-und-bekanntmachungen: sha256:466bb1ef86adabbb
+    sec-04-04-wetterberichte: sha256:411c55cad1a4187c
+    sec-04-05-funk-und-seenotrettung: sha256:527398e07c118bad
+  report: editorial/kapitel-04-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 1
+- id: pr-039
+  kind: analysis:language
+  scope:
+  - ch-04-betonnung-karten-wetterberichte-und-funk
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-04-01-betonnung: sha256:b4033a9ed90db3be
+    sec-04-02-wichtige-leuchtfeuer: sha256:8e49479ccbc99206
+    sec-04-03-seekarten-und-bekanntmachungen: sha256:466bb1ef86adabbb
+    sec-04-04-wetterberichte: sha256:411c55cad1a4187c
+    sec-04-05-funk-und-seenotrettung: sha256:527398e07c118bad
+  report: editorial/kapitel-04-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 1
+- id: pr-040
+  kind: analysis:fact_check
+  scope:
+  - ch-04-betonnung-karten-wetterberichte-und-funk
+  date: '2026-12-07'
+  result: incomplete
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-04-01-betonnung: sha256:b4033a9ed90db3be
+    sec-04-02-wichtige-leuchtfeuer: sha256:8e49479ccbc99206
+    sec-04-03-seekarten-und-bekanntmachungen: sha256:466bb1ef86adabbb
+    sec-04-04-wetterberichte: sha256:411c55cad1a4187c
+    sec-04-05-funk-und-seenotrettung: sha256:527398e07c118bad
+  report: editorial/kapitel-04-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 1
+- id: pr-041
+  kind: structure
+  scope:
+  - ch-05-formalitaeten-in-spanien
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-05-01-einreise-und-papiere: sha256:9e50cd16d28e45b4
+    sec-05-02-versicherung: sha256:b708f4c8144b824e
+    sec-05-03-steuern-und-abgaben: sha256:23841cd64ab74242
+    sec-05-04-ankern-und-bojenfelder: sha256:5f4718b3fc7a6362
+    sec-05-05-charter: sha256:64bb3f636f4784c6
+  report: editorial/kapitel-05-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 3
+- id: pr-042
+  kind: language
+  scope:
+  - ch-05-formalitaeten-in-spanien
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-05-01-einreise-und-papiere: sha256:9e50cd16d28e45b4
+    sec-05-02-versicherung: sha256:b708f4c8144b824e
+    sec-05-03-steuern-und-abgaben: sha256:23841cd64ab74242
+    sec-05-04-ankern-und-bojenfelder: sha256:5f4718b3fc7a6362
+    sec-05-05-charter: sha256:64bb3f636f4784c6
+  report: editorial/kapitel-05-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 3
+- id: pr-043
+  kind: proofreading
+  scope:
+  - ch-05-formalitaeten-in-spanien
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-05-01-einreise-und-papiere: sha256:9e50cd16d28e45b4
+    sec-05-02-versicherung: sha256:b708f4c8144b824e
+    sec-05-03-steuern-und-abgaben: sha256:23841cd64ab74242
+    sec-05-04-ankern-und-bojenfelder: sha256:5f4718b3fc7a6362
+    sec-05-05-charter: sha256:64bb3f636f4784c6
+  report: editorial/kapitel-05-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 3
+- id: pr-044
+  kind: story_memory
+  scope:
+  - ch-05-formalitaeten-in-spanien
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-05-01-einreise-und-papiere: sha256:9e50cd16d28e45b4
+    sec-05-02-versicherung: sha256:b708f4c8144b824e
+    sec-05-03-steuern-und-abgaben: sha256:23841cd64ab74242
+    sec-05-04-ankern-und-bojenfelder: sha256:5f4718b3fc7a6362
+    sec-05-05-charter: sha256:64bb3f636f4784c6
+  report: editorial/kapitel-05-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 3
+- id: pr-045
+  kind: quality_correction
+  scope:
+  - ch-05-formalitaeten-in-spanien
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-05-01-einreise-und-papiere: sha256:9e50cd16d28e45b4
+    sec-05-02-versicherung: sha256:b708f4c8144b824e
+    sec-05-03-steuern-und-abgaben: sha256:23841cd64ab74242
+    sec-05-04-ankern-und-bojenfelder: sha256:5f4718b3fc7a6362
+    sec-05-05-charter: sha256:64bb3f636f4784c6
+  report: editorial/kapitel-05-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 3
+- id: pr-046
+  kind: analysis:language
+  scope:
+  - ch-05-formalitaeten-in-spanien
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-05-01-einreise-und-papiere: sha256:9e50cd16d28e45b4
+    sec-05-02-versicherung: sha256:b708f4c8144b824e
+    sec-05-03-steuern-und-abgaben: sha256:23841cd64ab74242
+    sec-05-04-ankern-und-bojenfelder: sha256:5f4718b3fc7a6362
+    sec-05-05-charter: sha256:64bb3f636f4784c6
+  report: editorial/kapitel-05-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 3
+- id: pr-047
+  kind: analysis:fact_check
+  scope:
+  - ch-05-formalitaeten-in-spanien
+  date: '2026-12-07'
+  result: incomplete
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-05-01-einreise-und-papiere: sha256:9e50cd16d28e45b4
+    sec-05-02-versicherung: sha256:b708f4c8144b824e
+    sec-05-03-steuern-und-abgaben: sha256:23841cd64ab74242
+    sec-05-04-ankern-und-bojenfelder: sha256:5f4718b3fc7a6362
+    sec-05-05-charter: sha256:64bb3f636f4784c6
+  report: editorial/kapitel-05-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 3
+- id: pr-048
+  kind: structure
+  scope:
+  - ch-06-sperr-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-06-01-seegraswiesen: sha256:3307457d451e53ca
+    sec-06-02-bojenfelder: sha256:4ad5db8d1cf444fa
+    sec-06-03-nationalpark-cabrera: sha256:5479fc61a7871537
+    sec-06-04-meeresschutzgebiete: sha256:9a170253760ee86f
+    sec-06-05-militaerische-uebungsgebiete-und-kabel: sha256:88aefebc9167da49
+  report: editorial/kapitel-06-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-049
+  kind: language
+  scope:
+  - ch-06-sperr-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-06-01-seegraswiesen: sha256:3307457d451e53ca
+    sec-06-02-bojenfelder: sha256:4ad5db8d1cf444fa
+    sec-06-03-nationalpark-cabrera: sha256:5479fc61a7871537
+    sec-06-04-meeresschutzgebiete: sha256:9a170253760ee86f
+    sec-06-05-militaerische-uebungsgebiete-und-kabel: sha256:88aefebc9167da49
+  report: editorial/kapitel-06-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-050
+  kind: proofreading
+  scope:
+  - ch-06-sperr-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-06-01-seegraswiesen: sha256:3307457d451e53ca
+    sec-06-02-bojenfelder: sha256:4ad5db8d1cf444fa
+    sec-06-03-nationalpark-cabrera: sha256:5479fc61a7871537
+    sec-06-04-meeresschutzgebiete: sha256:9a170253760ee86f
+    sec-06-05-militaerische-uebungsgebiete-und-kabel: sha256:88aefebc9167da49
+  report: editorial/kapitel-06-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-051
+  kind: story_memory
+  scope:
+  - ch-06-sperr-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-06-01-seegraswiesen: sha256:3307457d451e53ca
+    sec-06-02-bojenfelder: sha256:4ad5db8d1cf444fa
+    sec-06-03-nationalpark-cabrera: sha256:5479fc61a7871537
+    sec-06-04-meeresschutzgebiete: sha256:9a170253760ee86f
+    sec-06-05-militaerische-uebungsgebiete-und-kabel: sha256:88aefebc9167da49
+  report: editorial/kapitel-06-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-052
+  kind: quality_correction
+  scope:
+  - ch-06-sperr-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-06-01-seegraswiesen: sha256:3307457d451e53ca
+    sec-06-02-bojenfelder: sha256:4ad5db8d1cf444fa
+    sec-06-03-nationalpark-cabrera: sha256:5479fc61a7871537
+    sec-06-04-meeresschutzgebiete: sha256:9a170253760ee86f
+    sec-06-05-militaerische-uebungsgebiete-und-kabel: sha256:88aefebc9167da49
+  report: editorial/kapitel-06-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-053
+  kind: analysis:language
+  scope:
+  - ch-06-sperr-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-06-01-seegraswiesen: sha256:3307457d451e53ca
+    sec-06-02-bojenfelder: sha256:4ad5db8d1cf444fa
+    sec-06-03-nationalpark-cabrera: sha256:5479fc61a7871537
+    sec-06-04-meeresschutzgebiete: sha256:9a170253760ee86f
+    sec-06-05-militaerische-uebungsgebiete-und-kabel: sha256:88aefebc9167da49
+  report: editorial/kapitel-06-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0
+- id: pr-054
+  kind: analysis:fact_check
+  scope:
+  - ch-06-sperr-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '15:06'
+  commit: 27e831af52363f2aff32232aac12d2a1d410fd92
+  digests:
+    sec-06-01-seegraswiesen: sha256:3307457d451e53ca
+    sec-06-02-bojenfelder: sha256:4ad5db8d1cf444fa
+    sec-06-03-nationalpark-cabrera: sha256:5479fc61a7871537
+    sec-06-04-meeresschutzgebiete: sha256:9a170253760ee86f
+    sec-06-05-militaerische-uebungsgebiete-und-kabel: sha256:88aefebc9167da49
+  report: editorial/kapitel-06-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung; notes zählt alle offenen Belegpunkte desselben Berichts, keine mehrfachen Dubletten. Kein Autorenabschluss.
+  notes: 0

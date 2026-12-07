@@ -2,10 +2,10 @@
 id: sec-06-04-meeresschutzgebiete
 number: '6.4'
 title: Meeresschutzgebiete
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,33 +13,28 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Meeresschutzgebiete nach Zuständigkeit und Zonierung einordnen.
 
 ## Kurzbeschreibung
 
-Seegraswiesen (Posidonia) und Ankerverbote, Nationalpark Cabrera, Meeresschutzgebiete.
+Zwölf autonome Reservate, weitere staatliche Gebiete und unterschiedliche Nutzungsregeln.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Siehe `research/balearen-abgleich-2026-12-07.md`, Abschnitt 6.4, und den Prüfbericht `editorial/kapitel-06-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Die Balearenregierung hat zwölf Meeresschutzgebiete (Reserves marines) eingerichtet, in denen Fischen eingeschränkt oder verboten ist und teils besondere Regeln für Ankern und Tauchen gelten (Stand 2026, in Klammern das Gründungsjahr):
+Die am 7. Dezember 2026 gelesene balearische Übersicht nennt zwölf autonome Meeresschutzgebiete:
 
-- Badia de Palma (1982)
-- Nord de Menorca (1999)
-- Freus d'Eivissa i Formentera (1999)
-- Migjorn de Mallorca (2002)
-- Llevant de Mallorca (2007), angrenzend an das staatliche Reservat Cala Rajada
-- Sa Dragonera (2016)
-- Punta de sa Creu, Formentera (2018)
-- Costa nord-est d'Eivissa–Tagomago (2018)
-- Illa de l'Aire (2019)
-- Ses Bledes (2023)
-- Es Vedrà–Vedranell (2023)
-- Ponent de Mallorca mit Illa del Toro, Illes Malgrats und El Sec (2025)
+- Mallorca: Badia de Palma, Migjorn, Llevant, Sa Dragonera und Ponent;
+- Menorca: Nord de Menorca und Illa de l’Aire;
+- Eivissa und Formentera: Freus d’Eivissa i Formentera, Punta de sa Creu, Costa nord-est d’Eivissa–Tagomago, Ses Bledes und Es Vedrà–Vedranell.
 
-Die Regeln legt jedes Reservat selbst fest; Grenzen und Zonen zeigen die Pläne auf der Seite der Reserves marines. Zum Tauchen ist eine Genehmigung nötig.
+ Staatliche Reservate sind von dieser Zählung zu unterscheiden. [@src-caib-reservas-panorama]
 
-Der Naturpark Ses Salines umfasst die Salinen im Süden von Ibiza, den Norden von Formentera und das Meer dazwischen mit den Inseln der Freus.
+Ponent de Mallorca wurde 2025 unter Einbeziehung von El Toro, Malgrats und El Sec neu geregelt. Frühere Teilgebiete dürfen deshalb nicht zusätzlich als selbständige aktuelle Reservate gezählt werden. Das Dekret enthält unterschiedliche Schutz- und Nutzungszonen; eine örtliche Transitregel darf nicht auf alle Reservate übertragen werden. [@src-caib-ponent-2025]
+
+Ein Meeresschutzgebiet ist weder automatisch vollständig für die Schifffahrt geschlossen noch überall frei nutzbar. Es können Fischereibeschränkungen, besonders geschützte Teilflächen, Ankerregeln und Tauchgenehmigungen nebeneinander bestehen. Die amtliche Genehmigungsseite nennt ausdrücklich Gerätetauchen mit autonomem Atemgerät; diese Anforderung darf nicht ohne weiteren Beleg mit einem pauschalen Genehmigungserfordernis für jedes Schnorcheln gleichgesetzt werden. [@src-caib-reservas-autorizaciones]
+
+Vor der Nutzung sind der aktuelle Gebietsplan und die zur beabsichtigten Tätigkeit gehörenden Regeln zusammen zu lesen. Der Naturpark Ses Salines, die Meeresreservate und die Posidonia-Regeln können sich räumlich überlagern und haben unterschiedliche Aufgaben.

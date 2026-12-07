@@ -2,26 +2,26 @@
 
 ## Kurzbeschreibung
 
-Seegraswiesen (Posidonia) und Ankerverbote, Nationalpark Cabrera, Meeresschutzgebiete.
+Posidonia, regulierte Bojen, Nationalpark Cabrera, marine Reservate sowie Kabel und Übungen.
 
 ## Ziel des Kapitels
 
-Sperr- und Schutzgebiete so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Zulässige Nutzung und geeigneten Liegeplatz anhand des konkreten Gebietsregimes auseinanderhalten.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Seegraswiesen | `revision` |
-| 6.2 | Bojenfelder | `revision` |
-| 6.3 | Nationalpark Cabrera | `revision` |
-| 6.4 | Meeresschutzgebiete | `revision` |
-| 6.5 | Militärische Übungsgebiete und Kabel | `revision` |
+| 6.1 | Seegraswiesen | `ready_for_approval` |
+| 6.2 | Bojenfelder | `ready_for_approval` |
+| 6.3 | Nationalpark Cabrera | `ready_for_approval` |
+| 6.4 | Meeresschutzgebiete | `ready_for_approval` |
+| 6.5 | Militärische Übungsgebiete und Kabel | `ready_for_approval` |
 
 ## Kapitelstatus
 
-`in_progress`
+`ready_for_approval`
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Vollständiges Sachkapitel des Überblicksbands, überarbeitet und geprüft am 7. Dezember 2026. Zur Autorenprüfung vorbereitet; keine Autorenfreigabe erteilt.

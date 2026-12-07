@@ -1,0 +1,349 @@
+{
+  "date": "2026-12-07",
+  "requests": [
+    {
+      "id": "rd339",
+      "url": "https://www.boe.es/eli/es/rd/2021/05/18/339/con",
+      "status": 200,
+      "final_url": "https://www.boe.es/eli/es/rd/2021/05/18/339/con",
+      "bytes": 137824,
+      "sha256": "665ee79d03e3f72b6e3158093f5e2b991088fd2da9011f35f7cb114fa34835f9",
+      "text_chars": 66893,
+      "content_result": "content read"
+    },
+    {
+      "id": "puertos",
+      "url": "https://www.boe.es/eli/es/rdlg/2011/09/05/2/con",
+      "status": 200,
+      "final_url": "https://www.boe.es/eli/es/rdlg/2011/09/05/2/con",
+      "bytes": 1725429,
+      "sha256": "d4e06d2244805e59f1a2f1f6fc943d041cdcd91aacdc28c4ca0ac9de0047164d",
+      "text_chars": 898613,
+      "content_result": "content read"
+    },
+    {
+      "id": "balear-tax",
+      "url": "https://www.boe.es/eli/es-ib/dlg/2014/06/06/1/con",
+      "status": 200,
+      "final_url": "https://www.boe.es/eli/es-ib/dlg/2014/06/06/1/con",
+      "bytes": 488601,
+      "sha256": "a56ac9c2a884ca637738b2d7d041eac7a92a48e391385b19dad0d5cb85a87dad",
+      "text_chars": 246273,
+      "content_result": "content read"
+    },
+    {
+      "id": "charter-decreto-pdf",
+      "url": "https://www.caib.es/eboibfront/eli/es-ib/d/2017/05/05/21/dof/spa/pdf",
+      "status": 200,
+      "final_url": "https://www.caib.es/eboibfront/eli/es-ib/d/2017/05/05/21/dof/spa/pdf",
+      "bytes": 191406,
+      "sha256": "47eff711d0e68515d04ef49f90f6ce6abfd7fadf0ab9a8a8557449379fa70006",
+      "text_chars": 47075,
+      "content_result": "content read"
+    },
+    {
+      "id": "charter-decreto-html",
+      "url": "https://www.caib.es/eboibfront/eli/es-ib/d/2017/05/05/21/dof/spa/html",
+      "status": 200,
+      "final_url": "https://www.caib.es/eboibfront/eli/es-ib/d/2017/05/05/21/dof/spa/html",
+      "bytes": 83256,
+      "sha256": "7d2c230ae9fe9486694d2e23ab22bd586c439d9a7ae14f035e67ed8c31379ef3",
+      "text_chars": 24309,
+      "content_result": "content read"
+    },
+    {
+      "id": "charter-decreto-master",
+      "url": "https://www.caib.es/eboibfront/eli/es-ib/d/2017/05/05/21",
+      "status": 200,
+      "final_url": "https://www.caib.es/eboibfront/eli/es-ib/d/2017/05/05/21",
+      "bytes": 82987,
+      "sha256": "796ddeb0595a1c4b4bdddd393466686710cd628cdd5532309ba639ef9f26af7d",
+      "text_chars": 23811,
+      "content_result": "content read"
+    },
+    {
+      "id": "charter-decreto-con",
+      "url": "https://www.caib.es/eboibfront/eli/es-ib/d/2017/05/05/21/con/spa/html",
+      "error": "HTTP Error 404: Not Found",
+      "content_result": "not read"
+    },
+    {
+      "id": "schengen-html",
+      "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0399-20240710",
+      "status": 202,
+      "final_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0399-20240710",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text_chars": 0,
+      "content_result": "not read"
+    },
+    {
+      "id": "customs-html",
+      "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02015R2446-20250314",
+      "status": 202,
+      "final_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02015R2446-20250314",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text_chars": 0,
+      "content_result": "not read"
+    },
+    {
+      "id": "ucc-da",
+      "url": "https://www.boe.es/doue/2015/343/L00001-00557.pdf",
+      "status": 200,
+      "final_url": "https://www.boe.es/doue/2015/343/L00001-00557.pdf",
+      "bytes": 9948792,
+      "sha256": "6081daa49b1314dffb967322550ae340b3a6784363797fa34ecef17ee59c71e5",
+      "text_chars": 2069404,
+      "content_result": "content read"
+    },
+    {
+      "id": "caib-transport",
+      "url": "https://www.caib.es/sites/transportmaritim/es/inicio/",
+      "error": "HTTP Error 404: Not Found",
+      "content_result": "not read"
+    },
+    {
+      "id": "caib-decreto-eli",
+      "url": "https://www.caib.es/eli/es-ib/d/2017/05/05/21/",
+      "error": "HTTP Error 404: Not Found",
+      "content_result": "not read"
+    },
+    {
+      "id": "rd607",
+      "url": "https://www.boe.es/eli/es/rd/1999/04/16/607/con",
+      "status": 200,
+      "final_url": "https://www.boe.es/eli/es/rd/1999/04/16/607/con",
+      "bytes": 53390,
+      "sha256": "7d9099085504ea306c072b69c8aad088cbf574bbdca8698e0a53c5d348e79c52",
+      "text_chars": 18024,
+      "content_result": "content read"
+    },
+    {
+      "id": "rd875",
+      "url": "https://www.boe.es/eli/es/rd/2014/10/10/875/con",
+      "status": 200,
+      "final_url": "https://www.boe.es/eli/es/rd/2014/10/10/875/con",
+      "bytes": 583171,
+      "sha256": "6843b6ac97e8bcd112f8cd68161a4ae90884bc2e087229a77ee46e11e890af66",
+      "text_chars": 345056,
+      "content_result": "content read"
+    },
+    {
+      "id": "ley38",
+      "url": "https://www.boe.es/eli/es/l/1992/12/28/38/con",
+      "status": 200,
+      "final_url": "https://www.boe.es/eli/es/l/1992/12/28/38/con",
+      "bytes": 861131,
+      "sha256": "a01bd39dc6119381f8476a63416df602ef901668e1c910cf3ceac204fbeb6d91",
+      "text_chars": 289047,
+      "content_result": "content read"
+    },
+    {
+      "id": "ley35",
+      "url": "https://www.boe.es/eli/es/l/2006/11/28/35/con",
+      "status": 200,
+      "final_url": "https://www.boe.es/eli/es/l/2006/11/28/35/con",
+      "bytes": 1529472,
+      "sha256": "0ea214b39dede12bcffacfd2522a4d248b6af2b3f501bc5a897a3cf844d49c76",
+      "text_chars": 761612,
+      "content_result": "content read"
+    },
+    {
+      "id": "eu-schengen",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "content_result": "not read"
+    },
+    {
+      "id": "aeat-recreo",
+      "url": "https://sede.agenciatributaria.gob.es/Sede/aduanas/particulares/navegacion-recreo.html",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "content_result": "not read"
+    },
+    {
+      "id": "caib-charter",
+      "url": "https://www.caib.es/eli/es-ib/d/2017/05/05/21/",
+      "error": "HTTP Error 404: Not Found",
+      "content_result": "not read"
+    },
+    {
+      "id": "boib54",
+      "url": "https://www.caib.es/eboibfront/es/2017/10650/seccion-i-disposiciones-generales/471",
+      "status": 200,
+      "final_url": "https://www.caib.es/eboibfront/es/2017/10650/seccion-i-disposiciones-generales/471",
+      "bytes": 37430,
+      "sha256": "661846f1b42bfd2905a115a1e3ba09a03e9a46ffade54237b8d2c8bc9a455b43",
+      "text_chars": 4374,
+      "content_result": "landing/metadata page; no substantive rule extracted"
+    },
+    {
+      "id": "caib-charter-service",
+      "url": "https://www.caib.es/seucaib/es/200/personas/tramites/tramite/1027136",
+      "error": "HTTP Error 404: Not Found",
+      "content_result": "not read"
+    },
+    {
+      "id": "schengen-2024",
+      "url": "https://www.boe.es/doue/2024/1717/L00001-00028.pdf",
+      "error": "HTTP Error 404: Not Found",
+      "content_result": "not read"
+    },
+    {
+      "id": "customs-current",
+      "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02015R2446-20250314",
+      "status": 202,
+      "final_url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02015R2446-20250314",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text_chars": 0,
+      "content_result": "not read"
+    },
+    {
+      "id": "aa-spain",
+      "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/spaniensicherheit-210534",
+      "status": 200,
+      "final_url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/spaniensicherheit-210534",
+      "bytes": 138054,
+      "sha256": "9010a32280716cec4e69db6b7c69ed040dd6cabd2b43562e19cedbf7d73b2183",
+      "text_chars": 30026,
+      "content_result": "content read"
+    },
+    {
+      "id": "taxud-ta",
+      "url": "https://taxation-customs.ec.europa.eu/customs-4/customs-procedures-import-and-export/what-importation/temporary-admission_en",
+      "error": "HTTP Error 404: Not Found",
+      "content_result": "not read"
+    },
+    {
+      "id": "caib-charter-root2",
+      "url": "https://www.caib.es/sites/activitatsnautiques/es/",
+      "error": "HTTP Error 500: Internal Server Error",
+      "content_result": "not read"
+    },
+    {
+      "id": "schengen-pdf-current",
+      "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX:02016R0399-20240710",
+      "status": 202,
+      "final_url": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX:02016R0399-20240710",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text_chars": 0,
+      "content_result": "not read"
+    },
+    {
+      "id": "customs-pdf-current",
+      "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX:02015R2446-20250314",
+      "status": 202,
+      "final_url": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX:02015R2446-20250314",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text_chars": 0,
+      "content_result": "not read"
+    },
+    {
+      "id": "schengen-eli",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/399/2024-07-10/spa",
+      "status": 202,
+      "final_url": "https://eur-lex.europa.eu/eli/reg/2016/399/2024-07-10/spa",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text_chars": 0,
+      "content_result": "not read"
+    },
+    {
+      "id": "charter-service-current",
+      "url": "https://www.caib.es/sites/activitatsnautiques/es/lloguer_demarcacions/",
+      "error": "HTTP Error 500: Internal Server Error",
+      "content_result": "not read"
+    },
+    {
+      "id": "boib-disposiciones",
+      "url": "https://www.caib.es/eboibfront/es/2017/10651/seccion-i-disposiciones-generales/471",
+      "status": 200,
+      "final_url": "https://www.caib.es/eboibfront/es/2017/10651/seccion-i-disposiciones-generales/471",
+      "bytes": 22768,
+      "sha256": "1c2f9bcdca69adfd477465b8757a00a2123f5c295e375e7dbbc5f0553935b0ba",
+      "text_chars": 1555,
+      "content_result": "landing/metadata page; no substantive rule extracted"
+    },
+    {
+      "id": "euro-conversion",
+      "url": "https://www.boe.es/doue/1998/359/L00001-00002.pdf",
+      "status": 200,
+      "final_url": "https://www.boe.es/doue/1998/359/L00001-00002.pdf",
+      "bytes": 32189,
+      "sha256": "2d18fdcb9e906b67ff2bf1603d86f7401b5ddf7497c4d9ddcc5dac2c47a58037",
+      "text_chars": 6630,
+      "content_result": "content read"
+    },
+    {
+      "id": "schengen-consolidated",
+      "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02016R0399-20240710",
+      "status": 202,
+      "final_url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02016R0399-20240710",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text_chars": 0,
+      "content_result": "not read"
+    },
+    {
+      "id": "caib-charter-site",
+      "url": "https://www.caib.es/sites/activitatsnautiques/es/charter_nautico/",
+      "error": "HTTP Error 500: Internal Server Error",
+      "content_result": "not read"
+    },
+    {
+      "id": "boe-sumario",
+      "url": "https://www.boe.es/datosabiertos/api/doue/sumario/20240620",
+      "error": "HTTP Error 404: Not Found",
+      "content_result": "not read"
+    },
+    {
+      "id": "euro",
+      "url": "https://www.boe.es/eli/es/l/1998/12/17/46/con",
+      "status": 200,
+      "final_url": "https://www.boe.es/eli/es/l/1998/12/17/46/con",
+      "bytes": 156184,
+      "sha256": "16084938b7588248ddfab487aa0f95f46fee03dceacc4821af65ed307b0fcb71",
+      "text_chars": 78890,
+      "content_result": "content read"
+    },
+    {
+      "id": "eu-schengen-boe",
+      "url": "https://www.boe.es/doue/2016/077/L00001-00052.pdf",
+      "status": 200,
+      "final_url": "https://www.boe.es/doue/2016/077/L00001-00052.pdf",
+      "bytes": 4942033,
+      "sha256": "16e9efc766a15f52200d73580b7d53984d98b2bf666665403a734666dbe77fea",
+      "text_chars": 196421,
+      "content_result": "content read"
+    },
+    {
+      "id": "caib-charter-root",
+      "url": "https://www.caib.es/sites/transportmaritim/es/arrendamiento_de_embarcaciones_de_recreo/",
+      "error": "HTTP Error 404: Not Found",
+      "content_result": "not read"
+    },
+    {
+      "id": "caib-decreto",
+      "url": "https://www.caib.es/eboibfront/es/2017/10652/594091/decreto-21-2017-de-5-de-mayo-por-el-que-se-regula-",
+      "status": 200,
+      "final_url": "https://www.caib.es/eboibfront/es/2017/10652/594091/decreto-21-2017-de-5-de-mayo-por-el-que-se-regula-",
+      "bytes": 30665,
+      "sha256": "5a314efc569659dc6d635149b42a49d0b934ce5fadd6389a6c36e0ea7995ded7",
+      "text_chars": 1964,
+      "content_result": "landing/metadata page; no substantive rule extracted"
+    },
+    {
+      "id": "statut",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-4233",
+      "status": 200,
+      "final_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-4233",
+      "bytes": 295578,
+      "sha256": "32a5824cf040740c26ce44d85d7ebef0df42b655daed2c57608395c123c44b91",
+      "text_chars": 164220,
+      "content_result": "content read"
+    }
+  ]
+}

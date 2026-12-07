@@ -2,24 +2,24 @@
 
 ## Kurzbeschreibung
 
-Schwache Oberflächenströme, Seegang in den Kanälen zwischen den Inseln und bei Nordlagen.
+Strömungsmuster, Wasserstandsbezug, Rissaga in Ciutadella und Exposition der Inselküsten.
 
 ## Ziel des Kapitels
 
-Strömung und Seegang so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Versatz, Tiefenreserve und Seegang ohne pauschale Revierzusagen beurteilen.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Strömung | `revision` |
-| 3.2 | Gezeiten und Wasserstand | `revision` |
-| 3.3 | Seegang | `revision` |
+| 3.1 | Strömung | `ready_for_approval` |
+| 3.2 | Gezeiten und Wasserstand | `ready_for_approval` |
+| 3.3 | Seegang | `ready_for_approval` |
 
 ## Kapitelstatus
 
-`in_progress`
+`ready_for_approval`
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Vollständiges Sachkapitel des Überblicksbands, überarbeitet und geprüft am 7. Dezember 2026. Zur Autorenprüfung vorbereitet; keine Autorenfreigabe erteilt.

@@ -1,0 +1,15 @@
+{
+ "kind": "language",
+ "scope": "3",
+ "run": "run-003",
+ "created_at": "2026-12-07T15:01:10+00:00",
+ "result_digest": "9428a0a12fcd17357c8e5f4085d0ba0363c4489947f5ca4595f941f4a17af227",
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Strom“ 3× innerhalb von 80 Wörtern",
+   "quote": "Strom",
+   "where": "3.1"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+bericht: editorial/kapitel-06-pruefung-2026-12-07.md
+befunde:
+- id: b-001
+  abschnitt: sec-06-01-seegraswiesen
+  art: fakt
+  schweregrad: wesentlich
+  befund: Anker undKette aufPosidonia geschützt; Sandfläche nicht als pauschaleErlaubnis dargestellt.
+  status: erledigt
+  quelle: research/balearen-abgleich-2026-12-07.md
+- id: b-002
+  abschnitt: sec-06-02-bojenfelder
+  art: fakt
+  schweregrad: wesentlich
+  befund: GebietsspezifischeBojenpflicht vonDecretAusnahmen und tatsächlicherVerfügbarkeit getrennt; PortsIBZielhost nachgewiesen.
+  status: erledigt
+  quelle: research/balearen-abgleich-2026-12-07.md
+- id: b-003
+  abschnitt: sec-06-03-nationalpark-cabrera
+  art: fakt
+  schweregrad: wesentlich
+  befund: Ankerverbot im gesamtenCabreraPark amtlich bestätigt; Tagesbojen undÜbernachtung, veröffentlichteTarife undBuchungszeitraum korrekt getrennt.
+  status: erledigt
+  quelle: research/balearen-abgleich-2026-12-07.md
+- id: b-004
+  abschnitt: sec-06-04-meeresschutzgebiete
+  art: fakt
+  schweregrad: wesentlich
+  befund: Zwölf autonomeReservate vonstaatlichen unterschieden; Ponent2025undGerätetauchen präzisiert.
+  status: erledigt
+  quelle: research/balearen-abgleich-2026-12-07.md
+- id: b-005
+  abschnitt: sec-06-05-militaerische-uebungsgebiete-und-kabel
+  art: fakt
+  schweregrad: wesentlich
+  befund: Kabelhinweis nicht als universellesRechtsverbot jederTrasse ausgegeben.
+  status: erledigt
+  quelle: research/balearen-abgleich-2026-12-07.md
