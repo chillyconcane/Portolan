@@ -2,10 +2,10 @@
 id: sec-06-04-militaerische-gebiete-und-sperrgebiete
 number: '6.4'
 title: Militärische Gebiete und Sperrgebiete
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,19 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Militärische Nutzung, zeitweilige Sperren und Grenzen historischer Gefahrenangaben.
 
 ## Kurzbeschreibung
 
-Militärische Gebiete bei Gibraltar und Cartagena, Schutzgebiete am Cabo de Gata und um Alborán.
+Militärische Nutzung, zeitweilige Sperren und Grenzen historischer Gefahrenangaben.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/kapitel-06-pruefung-2026-12-07.md.
 
 ## Manuskript
 
-- Die Vorlage nennt Gebiete, in denen Munition versenkt wurde: 2,7 sm südöstlich von Europa Point und 8 sm südlich von Cartagena.
-- Östlich der Meerenge üben häufig U-Boote.
-- Cartagena ist Marinestützpunkt; für Teile des Hafens und der Zufahrt gelten Beschränkungen.
-- In der Bucht von Gibraltar liegen Ankerverbotsgebiete über Kabeln und vor den Ölterminals.
+In der Meerenge und im Alboránmeer bestehen militärisch genutzte Gebiete, Übungsräume und weitere zeitweilige Beschränkungen. Cartagena ist ein Marinestandort; militärische Hafenbereiche sind von frei nutzbaren Sporthafenanlagen zu unterscheiden.
+
+Ältere Hinweise auf versenkte Munition südöstlich von Europa Point und südlich von Cartagena sind Gefahrenhinweise, keine heutigen Sperrgebietskoordinaten. Ein Abstand von einem historischen Mittelpunkt definiert weder die aktuelle Grenze noch eine sicher befahrbare Außenseite. Die geltenden Bereiche und Zeiten sind aus Karte, Warnnachrichten und behördlichen Anordnungen zu entnehmen.
+
+Bei U-Boot-Übungen oder einer zeitweiligen Sperre muss die betroffene Fläche nach Lage, Ausdehnung und Gültigkeit eindeutig erfasst werden. Die Route ist so zu ändern, dass dadurch keine neue Gefährdung an Bänken, Netzen oder Verkehrswegen entsteht. Eine frühere ungehinderte Passage beweist keine heutige Freigabe.
+
+Sperrfläche, Ankerverbot und empfohlener Abstand sind verschiedene Angaben. Eine erlaubte Durchfahrt schließt ein Ankerverbot nicht aus; eine über Funk erhaltene allgemeine Auskunft ersetzt keine erforderliche Genehmigung.

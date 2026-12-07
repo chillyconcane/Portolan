@@ -2,10 +2,10 @@
 id: sec-06-01-orcas-in-der-meerenge
 number: '6.1'
 title: Orcas in der Meerenge
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,25 +13,24 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Amtliche Orca-Empfehlungen mit besonderer Vorsicht April bis Oktober, Stand April 2026.
 
 ## Kurzbeschreibung
 
-Militärische Gebiete bei Gibraltar und Cartagena, Schutzgebiete am Cabo de Gata und um Alborán.
+Amtliche Orca-Empfehlungen mit besonderer Vorsicht April bis Oktober, Stand April 2026.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/kapitel-06-pruefung-2026-12-07.md.
 
 ## Manuskript
 
-Seit 2020 greifen Orcas einer kleinen Population vor der Iberischen Halbinsel vor allem Segelyachten an. Sie stoßen gegen das Ruder und beschädigen es; einige Yachten sind gesunken. Schwerpunkte sind die Straße von Gibraltar und der Golf von Cádiz, vor allem im Frühjahr und Sommer, wenn die Orcas den Thunfischen folgen. Die spanischen Ministerien für Umwelt und Verkehr geben Empfehlungen heraus, wie man sich bei einer Begegnung verhält und wo das Risiko gerade hoch ist. Nach dem Stand vom Frühjahr 2026 ist im Golf von Cádiz und in der Meerenge von April bis August besondere Vorsicht geboten; 2025 ging die Zahl der Begegnungen dort deutlich zurück. Die Population gilt in Spanien als gefährdet und steht unter Schutz.
+Seit 2020 kommt es vor der Iberischen Halbinsel zu Interaktionen zwischen Orcas und Fahrzeugen, besonders Segelyachten. Kontakte am Ruder können Schäden und einen Verlust der Steuerfähigkeit verursachen. Die Bezeichnung als Interaktion trifft keine Aussage darüber, dass ein einzelner Kontakt für die Besatzung ungefährlich wäre.
 
-Die Empfehlungen des Umweltministeriums (MITECO) lauten:
+Für den Golf von Cádiz und die Straße von Gibraltar sind die amtlich kartierten Hochrisikobereiche bei der Routenwahl zu meiden. Mit Informationsstand vom 1. April 2026 gilt besondere Vorsicht von April bis Oktober; die Empfehlungen sind grundsätzlich ganzjährig zu beachten. Ein Rückgang der gemeldeten Kontakte im Vorjahr ist keine Entwarnung für den eigenen Törn.
 
-- Die auf den Karten des Ministeriums ausgewiesenen Risikozonen meiden und so nah unter Land fahren, wie es sicher ist.
-- Kommt es zur Begegnung, nicht stoppen, sondern unter Motor oder Segel auf flacheres Wasser zur Küste hin laufen.
-- Die Besatzung von der Bordwand fernhalten; keine Mittel zur Abschreckung einsetzen.
-- Die Begegnung der nächsten Leitstelle von Salvamento Marítimo auf Kanal 16 oder dem Arbeitskanal melden und das Formular des Ministeriums ausfüllen; Fotos gehen an orcas@sasemar.es.
+**Bei einer Interaktion nicht anhalten, sondern in Richtung Küste beziehungsweise weniger tiefen Wassers weiterfahren, soweit dies sicher möglich ist.** Bankgebiete, Brandung, Netze, Verkehr und Tiefgang begrenzen die nutzbare Strecke. Die Empfehlung ist kein Auftrag, in jede beliebige flache Zone auszuweichen.
 
-Die Risikozonen sind Empfehlungen, keine Verbote. 2021 hatte die Capitanía Marítima Cádiz zwischen Kap Trafalgar und Barbate vorübergehend ein Fahrverbot für Segelboote bis 15 m erlassen; es wurde im Herbst 2021 aufgehoben. Im Gebiet Barbate, Conil und Banco Majuán ist Walbeobachtung vom 1. März bis 31. August verboten (Orden APM/427/2017).
+Die Besatzung hält sich von den Bordseiten fern und bleibt möglichst geschützt vor plötzlichen Bewegungen und losen Teilen. Abschreckungsmittel, die die Tiere verletzen, stören oder belästigen, sind verboten. Beobachtung oder Interaktion ist der nächsten Seenotrettungsleitstelle über UKW-Kanal 16 zu melden. Dabei sind Position, Zeitpunkt, Schiffsdaten, Verlauf und mögliche Schäden wesentlich. Fotos dürfen nur aufgenommen werden, wenn dies kein zusätzliches Risiko schafft.
+
+Eine empfohlene Risikovermeidung ist von einem behördlichen Fahrverbot zu unterscheiden. Karten und mögliche zeitweilige Anordnungen sind vor der Passage neu zu prüfen. Das saisonale Verbot der Walbeobachtung in bestimmten kritischen Gebieten wird in Abschnitt 6.2 behandelt.

@@ -2,10 +2,10 @@
 id: sec-03-03-gezeiten
 number: '3.3'
 title: Gezeiten
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,16 +13,28 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Hochwasserhöhen, Niedrigwasserhöhen und daraus berechnete mittlere Tidenhübe.
 
 ## Kurzbeschreibung
 
-Einstrom aus dem Atlantik, Gezeitenströme unter Land, Kabbelungen bei Tarifa und vor den Kaps.
+Hochwasserhöhen, Niedrigwasserhöhen und daraus berechnete mittlere Tidenhübe.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/kapitel-03-pruefung-2026-12-07.md.
 
 ## Manuskript
 
-Der Tidenhub nimmt von W nach O ab. Die Vorlage nennt für Springzeit und Nippzeit: Tarifa 1,4 m und 1,0 m, Algeciras 1,1 m und 0,9 m, Gibraltar 1,0 m und 0,7 m, Málaga 0,7 m und 0,5 m, Almería 0,5 m und 0,4 m. In Cartagena ist die Gezeit im Hafen meist vernachlässigbar; Südwind hebt den Wasserstand dort um bis zu 0,5 m, Nordwind senkt ihn um denselben Betrag (alle Angaben Stand 2011).
+Gezeitenhöhen sind Angaben über einem Bezugsniveau. Der Tidenhub ist dagegen der Unterschied zwischen Hoch- und Niedrigwasser. Eine Hochwasserhöhe darf nicht als vollständiger Hub ausgegeben werden.
+
+Beispiele aus dem nautischen Bearbeitungsstand Juli 2025; alle Höhen über örtlichem Kartennull:
+
+| Ort | Mittleres Springhochwasser (MHWS) | Mittleres Springniedrigwasser (MLWS) | Daraus berechneter mittlerer Springtidenhub |
+|---|---:|---:|---:|
+| Algeciras | 1,1 m | 0,3 m | 0,8 m |
+| Gibraltar | 1,0 m | 0,1 m | 0,9 m |
+| Málaga | 0,4 m | 0,2 m | 0,2 m |
+
+Die Tabelle beschreibt mittlere Bezugsverhältnisse, nicht den Wasserstand des heutigen Hochwassers. Wind und Luftdruck können den tatsächlichen Wasserstand zusätzlich verändern. Bei geringer Tiefenreserve ist auch eine kleine Gezeit erheblich.
+
+Für die verfügbare Tiefe müssen Kartentiefe und erwarteter Wasserstand denselben Bezug haben. Tiefgang, Reserve unter dem Kiel, Wellenbewegung und örtliche Tiefenänderungen sind gesondert einzubeziehen. Hochwasserzeit Gibraltar, örtliche Hochwasserzeit und Zeitpunkt des Stromkenterns dürfen nicht ohne den jeweils passenden Ortsbezug gleichgesetzt werden.

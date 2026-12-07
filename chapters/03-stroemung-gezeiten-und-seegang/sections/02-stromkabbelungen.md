@@ -2,10 +2,10 @@
 id: sec-03-02-stromkabbelungen
 number: '3.2'
 title: Stromkabbelungen
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,16 +13,20 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Riza del Cabo, Bajo de los Cabezos und Wind-gegen-Strom-Belastung.
 
 ## Kurzbeschreibung
 
-Einstrom aus dem Atlantik, Gezeitenströme unter Land, Kabbelungen bei Tarifa und vor den Kaps.
+Riza del Cabo, Bajo de los Cabezos und Wind-gegen-Strom-Belastung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/kapitel-03-pruefung-2026-12-07.md.
 
 ## Manuskript
 
-Über tiefem Wasser in der Meerenge, vor fast allen Kaps und über den Bänken bilden sich Kabbelungen, in den Buchten dazwischen Neerströme. Am heftigsten ist nach der Vorlage die Riza del Cabo, die von Cabo Trafalgar 1,8 sm nach SW bis zur Bank Bajo Aceitera reicht. Sie steht bei jedem Gezeitenstand, bei Springzeit stärker; bei schwerem Wetter und starkem Strom reicht sie bis zum Banco del Hoyo. Über dem Bajo de los Cabezos (36°01' N, 5°42' W) entsteht bei stärkstem Strom eine heftige Kabbelung, die bei schwerem Wetter die ganze Meerenge überspannen kann. Kleinere Kabbelungen treten vor Isla de Tarifa, Punta de Cala Arenas und Europa Point auf.
+Kabbelungen entstehen in der Meerenge auch über tiefem Wasser, besonders vor vorspringenden Küstenpunkten und über Bänken. In benachbarten Buchten können Neerströme auftreten. Eine ruhige Wasserfläche im Lee ist deshalb nicht mit gleichmäßigem Strom im nächsten Küstenabschnitt gleichzusetzen.
+
+Die Riza del Cabo reicht von Cabo Trafalgar nach Südwesten zum etwa 1,8 sm entfernten Bajo Aceitera. Sie tritt bei unterschiedlichen Gezeitenständen auf und ist bei Springtide kräftiger. Bei schwerem Wetter und starkem Strom kann sie sich bis Banco del Hoyo ausdehnen. Über und bei Bajo de los Cabezos bilden sich ebenfalls heftige Kabbelungen, die bei schwerem Wetter weit in die Meerenge reichen können. Kleinere treten vor Tarifa, Punta de Cala Arenas und Europa Point auf (Bearbeitungsstand Juli 2025).
+
+**Wind gegen Strom verschärft die Belastung durch kurze, steile See.** Das Umfahren eines auffälligen Schaumfelds allein garantiert keine sichere Passage; die Ausdehnung kann mit Wind und Tide wechseln. Abstände und Kurs sind anhand der aktuellen Karte und der tatsächlichen Bedingungen zu wählen.

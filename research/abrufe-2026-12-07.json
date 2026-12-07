@@ -1,0 +1,135 @@
+[
+  {
+    "id": "orcas",
+    "url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2024/mayo/miteco-y-mitma-ofrecen-recomendaciones-a-los-navegantes-en-caso-.html",
+    "status": 200,
+    "bytes": 65602,
+    "text_chars": 11668,
+    "sha256": "71f0376868e37fc362d8aaa07a02f8cca7384b62e5485b2d99ddcaec5b07ed86"
+  },
+  {
+    "id": "orcas2026",
+    "url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/marzo/-disminuyen-en-espana-las-interacciones-con-orcas--excepto-en-el.html",
+    "status": 200,
+    "bytes": 69493,
+    "text_chars": 10471,
+    "sha256": "158849f7dce8dc164863afc1181b2e5e4287e232a57d247b1cf80ec4ec13fbee"
+  },
+  {
+    "id": "port-rules",
+    "url": "https://www.gibraltarlaws.gov.gi/legislations/port-rules-1012",
+    "status": 200,
+    "bytes": 188486,
+    "text_chars": 9075,
+    "sha256": "27c0443a2c395bc8986b864d4be8a82f45be85a091b3cd8bca7b92652ce4bcef"
+  },
+  {
+    "id": "gib-maritime",
+    "url": "https://www.gibraltar.gov.gi/maritime",
+    "status": 200,
+    "bytes": 76465,
+    "text_chars": 14042,
+    "sha256": "d67dd25b873ab3aa0b8b2d5773966cc1b0a417f0468b5e27b4af91dda6db7405"
+  },
+  {
+    "id": "gib-vts",
+    "url": "https://www.gibraltarport.com/",
+    "status": 200,
+    "bytes": 52205,
+    "text_chars": 4154,
+    "sha256": "fec9bb5c618c05fdd6688b665caab3ae423456f54cb923abf5aac4f89e341551"
+  },
+  {
+    "id": "sar",
+    "url": "https://www.salvamentomaritimo.es/",
+    "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+    "id": "mapa",
+    "url": "https://www.mapa.gob.es/es/pesca/temas/proteccion-recursos-pesqueros/reservas-marinas-de-espana/",
+    "status": 200,
+    "bytes": 37371,
+    "text_chars": 6904,
+    "sha256": "3272228b1ca61e69b31692f2086f4929c00f33e56777f674908d1678ff0b7f8d"
+  },
+  {
+    "id": "aemet",
+    "url": "https://www.aemet.es/es/eltiempo/prediccion/maritima",
+    "status": 200,
+    "bytes": 410554,
+    "text_chars": 5594,
+    "sha256": "7ab9f37463e342c6f37653b112c36323db22650b83cd37fc85cf0ed030e270b6"
+  },
+  {
+    "id": "spanien-aa",
+    "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/spaniensicherheit-210534",
+    "status": 200,
+    "bytes": 138054,
+    "text_chars": 33292,
+    "sha256": "9010a32280716cec4e69db6b7c69ed040dd6cabd2b43562e19cedbf7d73b2183"
+  },
+  {
+    "id": "gib-border",
+    "url": "https://www.gibraltar.gov.gi/press-releases",
+    "status": 200,
+    "bytes": 87719,
+    "text_chars": 9411,
+    "sha256": "cc52d764fd5353dbcb9eccd91b961572c1a1b25148215c4f0dd25972094ed388"
+  },
+  {
+    "id": "gib-vts-details",
+    "url": "https://www.gibraltarport.com/port-information/vessel-traffic-services",
+    "status": 200,
+    "bytes": 39350,
+    "text_chars": 4806,
+    "sha256": "fe47b59d3606f70cafda9faefff919d6d97658343f52f50aaaba104589539ac9"
+  },
+  {
+    "id": "gib-handbook",
+    "url": "https://www.gibraltarport.com/port-information/port-handbook",
+    "status": 200,
+    "bytes": 35851,
+    "text_chars": 2371,
+    "sha256": "36eb3e030ca1d0795301617b5790bf6721f71e87027bb277a0ef383e97b05b1e"
+  },
+  {
+    "id": "gib-clearance",
+    "url": "https://www.gibraltarport.com/yachting/clearance-formalities",
+    "status": 200,
+    "bytes": 36888,
+    "sha256": "a3dcb7cf2e475ed7ab427813b78dc2c10ecac64da369e1c6093c96d6f67bc82c",
+    "result": "Fachinhalt gelesen"
+  },
+  {
+    "id": "gib-customs",
+    "url": "https://www.gibraltar.gov.gi/public-services/hm-customs",
+    "status": 200,
+    "bytes": 76379,
+    "sha256": "bf358cd9dd5e54d930f8566856640c4e826539a0bd3112a4b5dd827f823d830a",
+    "result": "Fachinhalt gelesen"
+  },
+  {
+    "id": "gata",
+    "url": "https://www.mapa.gob.es/es/pesca/temas/proteccion-recursos-pesqueros/reservas-marinas-de-espana/cabo-de-gata-nijar/caracteristicas",
+    "status": 200,
+    "bytes": 43970,
+    "sha256": "e1110795712f0a91a9ce272c543625424a1d59de6e21f15e12344e5b85021b1a",
+    "result": "Fachinhalt gelesen"
+  },
+  {
+    "id": "alboran",
+    "url": "https://www.mapa.gob.es/es/pesca/temas/proteccion-recursos-pesqueros/reservas-marinas-de-espana/isla-de-alboran/caracteristicas",
+    "status": 200,
+    "bytes": 46411,
+    "sha256": "274cd9d730ca299711b4048d269faf4e86e7eee9a396491f54f8b69ce4ead021",
+    "result": "Fachinhalt gelesen"
+  },
+  {
+    "id": "gib-rules-current",
+    "url": "https://www.gibraltarlaws.gov.gi/uploads/legislations/port/1960.08.11/1960.08.11(06-08-26).pdf",
+    "status": 200,
+    "bytes": 492502,
+    "sha256": "0cf932f705297c5e3e94e2f543d8e14f893bf8b52ab2c8a5bbfd9ed5f10191ce",
+    "result": "Regeln7A/7B/12/12A/16A gelesen; Fassung2026, nicht veraltete2025"
+  }
+]

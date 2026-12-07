@@ -2,10 +2,10 @@
 id: sec-03-01-stroemung-in-der-meerenge
 number: '3.1'
 title: Strömung in der Meerenge
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,20 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Gezeitenabhängiger Strom ohne pauschale Küstenroute oder feste Versatzgarantie.
 
 ## Kurzbeschreibung
 
-Einstrom aus dem Atlantik, Gezeitenströme unter Land, Kabbelungen bei Tarifa und vor den Kaps.
+Gezeitenabhängiger Strom ohne pauschale Küstenroute oder feste Versatzgarantie.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/kapitel-03-pruefung-2026-12-07.md.
 
 ## Manuskript
 
-Durch die Straße von Gibraltar strömt an der Oberfläche Atlantikwasser ins Mittelmeer; in der Tiefe fließt salzreicheres Mittelmeerwasser zurück. Dieser Einstrom wird vom Gezeitenstrom überlagert. Fahrtensegler rechnen mit einem ostsetzenden Oberflächenstrom von etwa 2 bis 3 kn; ein amtlicher Mittelwert wurde nicht ermittelt.
+Durch die Straße von Gibraltar erfolgt ein Austausch zwischen Atlantik und Mittelmeer. Der oberflächennahe Einstrom wird durch Gezeitenstrom, Wind und die örtliche Küstenform verändert. Ein überall gleichmäßig ostsetzender Strom von 2 bis 3 kn ist deshalb keine geeignete Grundlage für die Passageplanung.
 
-Nach der Vorlage beginnt der nach O setzende Strom in der Mitte der Meerenge etwa zur Hochwasserzeit von Gibraltar, der nach W setzende etwa sechs Stunden später. Je näher man an die Küsten kommt, desto früher kentert der Strom. Im westlichen Teil erreicht er in der Mitte 1 kn südlich von Cabo Trafalgar und 1,7 kn südlich von Punta Camarinal. Im engen östlichen Teil zwischen Isla de Tarifa und Europa Point läuft er in der Mitte mit bis zu 2 kn in beide Richtungen, unter Land mit bis zu 3 kn. In der Mitte folgt er der Achse der Meerenge, nahe der Küste dem Verlauf des Ufers (Stand 2011).
+Als Orientierung mit Bearbeitungsstand Juli 2025 beginnt in der Mitte der Meerenge der Oststrom etwa bei Hochwasser Gibraltar, der Weststrom rund sechs Stunden später. Gegen die Küsten hin kann das Kentern früher erfolgen. Diese Zuordnung ersetzt keine aktuelle örtliche Stromvorhersage.
 
-Eine Yacht, die nach W will, wartet deshalb den westsetzenden Strom ab und hält sich auf der spanischen Seite nahe der Küste, wo er früher einsetzt. Seglerberichte rechnen die Zeiten nach Hochwasser Gibraltar: Wer nach O will, soll bei Stillwasser vor Tarifa stehen, etwa zur Hochwasserzeit Gibraltar; westwärts startet man meist von Gibraltar oder La Línea, 15 bis 17 sm vor Tarifa. Ein aktueller amtlicher Stromatlas für die Meerenge wurde nicht ermittelt; die Gezeitenzeiten für Gibraltar stehen in den Gezeitentafeln.
+Die örtlichen Erfahrungswerte unterscheiden sich: Südlich von Cabo Trafalgar erreicht der Strom im mittleren westlichen Teil etwa 1 kn, südlich von Punta Camarinal etwa 1,7 kn. Im engeren östlichen Teil sind in der Mitte bis 2 kn in beiden Richtungen, küstennah bis 3 kn beschrieben. Das sind keine garantierten Höchstwerte und keine Zusage eines bestimmten Versatzes.
+
+**Eine pauschale Empfehlung, wegen eines Gegenstroms dicht unter Land zu fahren, ist ungeeignet.** Bänke, Netze, Kabbelungen, Küstenverkehr und mögliche Sperren begrenzen die nutzbare Strecke. Das Zeitfenster ist mit geeigneten aktuellen Strom- und Gezeitenunterlagen für die gewählte Route zu bestimmen; die beobachtete Fahrt über Grund bleibt unterwegs zu kontrollieren.

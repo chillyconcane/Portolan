@@ -2,10 +2,10 @@
 id: sec-01-06-nicht-zur-navigation
 number: '1.6'
 title: Nicht zur Navigation
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,21 +13,20 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Aktuelle Unterlagen und die fortlaufende Beurteilung von Wetter und Route.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Aktuelle Unterlagen und die fortlaufende Beurteilung von Wetter und Route.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/kapitel-01-pruefung-2026-12-07.md.
 
 ## Manuskript
 
-Das Buch ersetzt weder amtliche Seekarten noch Leuchtfeuerverzeichnisse, Hafenhandbücher oder Nachrichten für Seefahrer. Vor jedem Törn sind die aktuellen amtlichen Unterlagen und die Bekanntmachungen der Hafenbehörden einzusehen. Die Verantwortung für Schiff und Besatzung trägt der Skipper.
+Dieses Buch ersetzt weder berichtigte Seekarten und Leuchtfeuerverzeichnisse noch laufende nautische Warnnachrichten und örtliche Hafenanordnungen. Vor dem Auslaufen sind die Unterlagen für die Route und erreichbare Ausweichmöglichkeiten zusammenzustellen. Auch elektronische Karten benötigen einen nachvollziehbaren Daten- und Berichtigungsstand.
 
-### Für die Recherche verwendete Quellen
+Zum Wetterfenster gehören Wind, Böen, Seegang und Sicht über die ganze geplante Strecke. Eine ruhige Ausgangs-Marina bestätigt weder günstige Bedingungen vor Tarifa noch eine befahrbare Zieleinfahrt. Änderungen sind während des Törns weiterzuverfolgen.
 
-- NGA, Pub. 131, Sailing Directions (Enroute) Western Mediterranean, 15. Aufl. 2011, Preface, Sektor 1, Plan, und Sektor 2, Plan.
-- NGA, Pub. 113, List of Lights, Radio Aids and Fog Signals, 2011.
+Alle Angaben ohne Gewähr. Maßgeblich sind die aktuellen amtlichen Unterlagen und die Anordnungen der zuständigen Stellen. Die Verantwortung für Schiff und Besatzung bleibt beim Skipper.

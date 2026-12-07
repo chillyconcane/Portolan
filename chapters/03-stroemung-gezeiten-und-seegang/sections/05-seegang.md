@@ -2,10 +2,10 @@
 id: sec-03-05-seegang
 number: '3.5'
 title: Seegang
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,21 +13,20 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Steile See und Brandung über Bänken sowie Dünung vor Hafeneinfahrten.
 
 ## Kurzbeschreibung
 
-Einstrom aus dem Atlantik, Gezeitenströme unter Land, Kabbelungen bei Tarifa und vor den Kaps.
+Steile See und Brandung über Bänken sowie Dünung vor Hafeneinfahrten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/kapitel-03-pruefung-2026-12-07.md.
 
 ## Manuskript
 
-Wind gegen Strom erzeugt in der Meerenge eine kurze, steile See, besonders in den Kabbelungsgebieten. Weststurm und Oststurm stehen dann gegen den jeweils kenternden Gezeitenstrom. Über den Bänken Bajeta de Fuera und Los Cabezos südsüdöstlich von Punta Paloma bricht die See nach der Vorlage bei Südweststurm schwer; das Gebiet ist weiträumig zu meiden.
+In der Meerenge erzeugt Wind gegen Strom kurze, steile See. Welche Richtung gerade besonders ungünstig ist, hängt von der jeweiligen Stromphase ab; Ost- und Westwind können beide gegen einen Teil des Gezeitenstroms stehen.
 
-### Quellen
+Über den Bänken südöstlich von Punta Paloma, darunter Bajeta de Fuera und Los Cabezos, kann bei starkem Südwestwind schwere Brandung auftreten. Bänke und Kaps sind anhand der aktuellen Karte mit ausreichendem Abstand zu passieren. Eine scheinbar kurze Abkürzung kann die Yacht in den stärksten Bereich von Strom und Seegang führen.
 
-- NGA, Pub. 131 (2011), 1.1, Tides—Currents; Küstenbeschreibung Cabo Trafalgar bis Punta Paloma (Bajeta de Fuera, Los Cabezos); Tarifa, Algeciras und Gibraltar, Tides—Currents (Sektor 1); Málaga, Almería und Cartagena, Tides—Currents (Sektor 2).
-- Noforeignland, Transiting the Straits of Gibraltar, 17.4.2025: https://blog.noforeignland.com/transiting-the-straits-of-gibraltar/
+Östlich der Meerenge bleiben örtlich auflandiger Wind und Dünung für Hafen und Ankerplatz entscheidend. Ein abnehmender Wind baut vorhandenen Schwell nicht sofort ab. Bei der Auswahl eines Ausweichhafens gehören die Bedingungen vor der Einfahrt und im Liegebereich gemeinsam zur Beurteilung.

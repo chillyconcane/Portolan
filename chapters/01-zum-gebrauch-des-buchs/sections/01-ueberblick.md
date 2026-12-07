@@ -2,10 +2,10 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Überblick
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,18 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Küstenbogen von Cabo Trafalgar bis Cabo de Palos und Aufgaben der sechs Sachkapitel.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Küstenbogen von Cabo Trafalgar bis Cabo de Palos und Aufgaben der sechs Sachkapitel.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/kapitel-01-pruefung-2026-12-07.md.
 
 ## Manuskript
 
-Das Buch beschreibt die spanische Südküste und die Nordseite der Straße von Gibraltar. Es folgt der Vorlage von West nach Ost: Von Cabo Trafalgar führt es durch die Meerenge über Barbate und Tarifa in die Bucht von Algeciras und nach Gibraltar, dann an der Costa del Sol entlang nach Málaga, weiter über die Küste der Provinz Granada nach Almería und um Cabo de Gata bis Cartagena und Cabo de Palos. Kapitel 1 fasst zusammen, was für das ganze Revier gilt; die Kapitel 2 bis 5 beschreiben die Häfen und Ankerplätze.
+Dieser Band behandelt die spanische Südküste von Cabo Trafalgar über die Nordseite der Straße von Gibraltar und die Costa del Sol bis Cabo de Palos. Zum Revier gehören Gibraltar, die Küste bei Málaga, die Costa Tropical, Almería und Cabo de Gata sowie Cartagena. Als vorgelagertes Gebiet wird die Isla de Alborán berücksichtigt.
 
-Die marokkanische Seite der Meerenge mit Tanger und Ceuta steht im Band Marokko und Algerien, die Küste nördlich von Cabo de Palos im Band Spaniens Ostküste.
+Die sechs Sachkapitel behandeln Gebrauch und Abgrenzung, Wind, Strömung und Wasserstand, Verkehrsführung und nautische Informationen, Formalitäten sowie Sperr- und Schutzgebiete. Die örtlichen Hafen- und Küstenbeschreibungen stehen in den vier weiteren Bänden dieser Serie. Der Grundlagenband enthält keine geschlossene Folge von Hafenansteuerungen.
+
+Die südliche Seite der Meerenge mit Tanger und Ceuta gehört zur Serie Marokko und Algerien; nördlich von Cabo de Palos schließt Spaniens Ostküste an. Ceuta liegt geographisch an der afrikanischen Küste, gehört politisch jedoch zu Spanien.
+
+Für eine Passage durch die Meerenge sind Wetter, Strom und Verkehr gemeinsam zu beurteilen. Ein erreichbarer Hafen ist nur dann ein Ausweichziel, wenn auch Einfahrt, Liegeplatz und erforderliche Abfertigung für die konkrete Yacht verfügbar sind.

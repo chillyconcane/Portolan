@@ -2,10 +2,10 @@
 id: sec-05-03-meldepflicht-der-berufsschifffahrt
 number: '5.3'
 title: Meldepflicht der Berufsschifffahrt
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,25 +13,20 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Verkehrs-, Hafen-, Grenz- und Zollmeldungen nach ihrem jeweiligen Zweck unterscheiden.
 
 ## Kurzbeschreibung
 
-Papiere und Abgaben in Spanien, Ein- und Ausklarieren in Gibraltar außerhalb von EU und Schengen.
+Verkehrs-, Hafen-, Grenz- und Zollmeldungen nach ihrem jeweiligen Zweck unterscheiden.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/kapitel-05-pruefung-2026-12-07.md.
 
 ## Manuskript
 
-Die Meldepflichten des Paris MoU, die die Vorlage für Sektor 1 und 2 nennt, betreffen die Berufsschifffahrt, nicht Sportboote.
+Meldepflichten sind nach Zweck und Anwendungsbereich zu unterscheiden. Eine Meldung an einen Verkehrsdienst, eine Hafenankunftsmeldung, Grenzkontrolle, Zollanmeldung und ein berufsschifffahrtsbezogenes Kontrollsystem sind nicht dasselbe Verfahren.
 
-### Quellen
+Aus der Größe einer Yacht allein folgt keine allgemeine Befreiung. Umgekehrt darf eine Formulierung für Handelsschiffe nicht ohne Prüfung zu einer zusätzlichen Yachtpflicht erklärt werden. Für GIBREP sind die Fahrzeuggruppen in Abschnitt 4.1, für Gibraltar die Hafen- und Yachtverfahren in den Abschnitten 4.2 und 5.2 maßgeblich.
 
-- NGA, Pub. 131 (2011), 1.1, Regulations; Gibraltar, Regulations (Sektor 1); 2.1, Regulations (Sektor 2).
-- Government of Gibraltar, Maritime: https://www.gibraltar.gov.gi/maritime
-- noonsite, Gibraltar: https://www.noonsite.com/place/gibraltar/
-- RYA, Country specific advice: Spain, Stand 13.8.2026: https://www.rya.org.uk/boating-abroad/country-specific-advice/spain/
-- Gibraltar, Port Rules 1960 in der Fassung bis 2025, r. 7A, 7B, 16A: https://www.gibraltarlaws.gov.gi/legislations/port-rules-1012
-- noonsite, Spanish Taxes applied to Foreign Registered Boats: https://www.noonsite.com/report/spanish-taxes-applied-to-foreign-registered-boats/
+Für die Vorbereitung sind Zuständigkeit, Empfänger, Frist und die verlangten Daten jeder tatsächlich einschlägigen Meldung festzuhalten. Eine erfolgreiche Übermittlung bestätigt zunächst den Eingang; eine Genehmigung oder Einlaufanweisung muss gesondert erkennbar sein.

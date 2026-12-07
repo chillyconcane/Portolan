@@ -2,25 +2,25 @@
 
 ## Kurzbeschreibung
 
-Levante und Poniente, Düseneffekt in der Meerenge, Seewinde an der Costa del Sol.
+Levante, Poniente, örtliche Böen, Seegang und Sicht als Grundlage der Wetterfensterwahl.
 
 ## Ziel des Kapitels
 
-Wind in der Straße von Gibraltar und im Alboránmeer so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Levante, Poniente, örtliche Böen, Seegang und Sicht als Grundlage der Wetterfensterwahl. Aussagen mit intern nachvollziehbaren Quellen, sachlichem Stand und erkennbaren Grenzen vermitteln.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Levante und Poniente | `revision` |
-| 2.2 | Gibraltar | `revision` |
-| 2.3 | Costa del Sol und Alboránmeer | `revision` |
-| 2.4 | Sicht | `revision` |
+| 2.1 | Levante und Poniente | `ready_for_approval` |
+| 2.2 | Gibraltar | `ready_for_approval` |
+| 2.3 | Costa del Sol und Alboránmeer | `ready_for_approval` |
+| 2.4 | Sicht | `ready_for_approval` |
 
 ## Kapitelstatus
 
-`in_progress`
+`ready_for_approval`
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Eigenständige Fassung nach dem gemeinsamen Revierregelwerk. Prüfung und offene fachliche Nachweise im Kapitelbericht vom 7. Dezember 2026. Keine Autorenfreigabe oder Veröffentlichung.

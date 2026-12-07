@@ -1,0 +1,35 @@
+bericht: editorial/kapitel-05-pruefung-2026-12-07.md
+befunde:
+- id: b-001
+  abschnitt: sec-05-01-spanien
+  art: fakt
+  schweregrad: blockierend
+  befund: Aktuelle maritime Grenzabfertigung für den konkreten Anlauf an Spaniens
+    Südküste nicht vollständig bestätigt.
+  richtung: Aktuelle konsolidierte Spezialregeln und geeignete See-Abfertigungsstellen
+    zwischen Gibraltar und Cabo de Palos bestätigen; EU-Flagge ersetzt den Personenabgleich
+    nicht.
+  status: offen
+  quelle: research/quellenabgleich-2026-12-07.md
+- id: b-002
+  abschnitt: sec-05-01-spanien
+  art: fakt
+  schweregrad: blockierend
+  befund: Heutige fallbezogene Zollanwendung bei einer Nicht-Unionsyacht nicht vollständig
+    bestätigt.
+  richtung: Aktuelle konsolidierte EU-Zollregeln und konkrete Anwendung nach Ansässigkeit,
+    Registrierung, Nutzer und Fahrtverlauf bestätigen; alte Grundfassung ist kein
+    vollständiger heutiger Nachweis.
+  status: offen
+  quelle: research/quellenabgleich-2026-12-07.md
+- id: b-003
+  abschnitt: sec-05-02-gibraltar
+  art: fakt
+  schweregrad: blockierend
+  befund: Heutiger grenzüberschreitender Personen-/Zollablauf einschließlich Abkommensumsetzung
+    Gibraltar/Spanien nicht abschließend bestätigt.
+  richtung: Aktuelle amtliche Einreise-/Zollbedingungen für die konkrete Yacht und
+    Crew bestätigen. Die gelesenen Hafen-/ASYCUDA-Verfahren allein beantworten die
+    Abkommensfrage nicht.
+  status: offen
+  quelle: research/quellenabgleich-2026-12-07.md

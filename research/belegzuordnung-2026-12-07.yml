@@ -1,0 +1,176 @@
+source_commit: c40a888713898856cc292df63f10c8d0dd603f38
+abschnitte:
+  sec-01-01-ueberblick:
+    path: chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md
+    belege:
+    - src-nga-pub131-2025 Preface; Sektoren 1/2 Plan
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-01-02-grundlage-und-stand:
+    path: chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md
+    belege:
+    - src-nga-pub131-2025 Preface; Sektoren 1/2 Plan
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-01-03-einheiten-und-richtungen:
+    path: chapters/01-zum-gebrauch-des-buchs/sections/03-einheiten-und-richtungen.md
+    belege:
+    - src-nga-pub131-2025 Preface; Sektoren 1/2 Plan
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-01-04-ortsnamen:
+    path: chapters/01-zum-gebrauch-des-buchs/sections/04-ortsnamen.md
+    belege:
+    - src-nga-pub131-2025 Preface; Sektoren 1/2 Plan
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-01-05-was-das-buch-nicht-beschreibt:
+    path: chapters/01-zum-gebrauch-des-buchs/sections/05-was-das-buch-nicht-beschreibt.md
+    belege:
+    - src-nga-pub131-2025 Preface; Sektoren 1/2 Plan
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-01-06-nicht-zur-navigation:
+    path: chapters/01-zum-gebrauch-des-buchs/sections/06-nicht-zur-navigation.md
+    belege:
+    - src-nga-pub131-2025 Preface; Sektoren 1/2 Plan
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-02-01-levante-und-poniente:
+    path: chapters/02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer/sections/01-levante-und-poniente.md
+    belege:
+    - src-nga-pub131-2025 Abs. 1.13 Winds—Weather; Sektor 2 Málaga; src-aemet-guia-maritima
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-02-02-gibraltar:
+    path: chapters/02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer/sections/02-gibraltar.md
+    belege:
+    - src-nga-pub131-2025 Abs. 1.13 Winds—Weather; Sektor 2 Málaga; src-aemet-guia-maritima
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-02-03-costa-del-sol-und-alboranmeer:
+    path: chapters/02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer/sections/03-costa-del-sol-und-alboranmeer.md
+    belege:
+    - src-nga-pub131-2025 Abs. 1.13 Winds—Weather; Sektor 2 Málaga; src-aemet-guia-maritima
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-02-04-sicht:
+    path: chapters/02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer/sections/04-sicht.md
+    belege:
+    - src-nga-pub131-2025 Abs. 1.13 Winds—Weather; Sektor 2 Málaga; src-aemet-guia-maritima
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-03-01-stroemung-in-der-meerenge:
+    path: chapters/03-stroemung-gezeiten-und-seegang/sections/01-stroemung-in-der-meerenge.md
+    belege:
+    - src-nga-pub131-2025 Abs. 1.1 Tides—Currents; 1.13; Tidal Ranges Algeciras/Gibraltar/Málaga
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-03-02-stromkabbelungen:
+    path: chapters/03-stroemung-gezeiten-und-seegang/sections/02-stromkabbelungen.md
+    belege:
+    - src-nga-pub131-2025 Abs. 1.1 Tides—Currents; 1.13; Tidal Ranges Algeciras/Gibraltar/Málaga
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-03-03-gezeiten:
+    path: chapters/03-stroemung-gezeiten-und-seegang/sections/03-gezeiten.md
+    belege:
+    - src-nga-pub131-2025 Abs. 1.1 Tides—Currents; 1.13; Tidal Ranges Algeciras/Gibraltar/Málaga
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-03-04-stroeme-vor-gibraltar:
+    path: chapters/03-stroemung-gezeiten-und-seegang/sections/04-stroeme-vor-gibraltar.md
+    belege:
+    - src-nga-pub131-2025 Abs. 1.1 Tides—Currents; 1.13; Tidal Ranges Algeciras/Gibraltar/Málaga
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-03-05-seegang:
+    path: chapters/03-stroemung-gezeiten-und-seegang/sections/05-seegang.md
+    belege:
+    - src-nga-pub131-2025 Abs. 1.1 Tides—Currents; 1.13; Tidal Ranges Algeciras/Gibraltar/Málaga
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-04-01-verkehrstrennungsgebiet-und-meldesystem:
+    path: chapters/04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk/sections/01-verkehrstrennungsgebiet-und-meldesystem.md
+    belege:
+    - src-nga-pub131-2025 Abs. 1.1 Traffic Control; src-elwis-kvr10 Regel10 b/c/i/j
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-04-02-gibraltar-vts:
+    path: chapters/04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk/sections/02-gibraltar-vts.md
+    belege:
+    - src-nga-pub131-2025 Gibraltar VTS; src-gibraltar-port-rules-2026 Regeln7A/7B/12/12A/16A;
+      src-gibraltar-vts
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-04-03-betonnung-und-thunfischnetze:
+    path: chapters/04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk/sections/03-betonnung-und-thunfischnetze.md
+    belege:
+    - src-iala-r1001-2023 Abs.2; src-nga-pub131-2025 Abs.1.1 Fischereianlagen/Caution
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-04-04-wichtige-leuchtfeuer:
+    path: chapters/04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk/sections/04-wichtige-leuchtfeuer.md
+    belege:
+    - src-nga-lol113-2025-11 Nummern4080/4116/4128/4220/4420/4492/22780/4600
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-04-05-seekarten-wetterberichte-und-seenotrettung:
+    path: chapters/04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk/sections/05-seekarten-wetterberichte-und-seenotrettung.md
+    belege:
+    - src-aemet-marine; src-aemet-guia-maritima; src-miteco-orcas-2026 Kanal16; src-nga-pub131-2025
+      Preface
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-05-01-spanien:
+    path: chapters/05-formalitaeten-in-spanien-und-gibraltar/sections/01-spanien.md
+    belege:
+    - src-aa-spanien-2026; src-eu-schengen-2016-boe AnhangVI3.2.4–3.2.6; src-boe-rd875-2014
+      zusätzlicheBestimmungen4/5; src-boe-rd607-1999 Art2–4/12; src-eu-ucc-da-2015-boe
+      Art212–217; src-boe-ley38-1992 Art65/66; src-boe-ley35-2006 Art9; src-boe-puertos-2011;
+      src-boe-rd339-2021 Art2/23
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-05-02-gibraltar:
+    path: chapters/05-formalitaeten-in-spanien-und-gibraltar/sections/02-gibraltar.md
+    belege:
+    - src-gibraltar-port-rules-2026 Regeln7A/7B/16A; src-gibraltar-clearance; src-gibraltar-customs
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-05-03-meldepflicht-der-berufsschifffahrt:
+    path: chapters/05-formalitaeten-in-spanien-und-gibraltar/sections/03-meldepflicht-der-berufsschifffahrt.md
+    belege:
+    - src-nga-pub131-2025 Abs.1.1; src-gibraltar-port-rules-2026 Regeln7A/7B/16A
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-06-01-orcas-in-der-meerenge:
+    path: chapters/06-sperr-und-schutzgebiete/sections/01-orcas-in-der-meerenge.md
+    belege:
+    - src-miteco-orcas-2026 Empfehlungen; src-miteco-orcas-2024
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-06-02-wale:
+    path: chapters/06-sperr-und-schutzgebiete/sections/02-wale.md
+    belege:
+    - src-miteco-orcas-2024 Schutzvorschriften und Walbeobachtung; src-miteco-orcas-2026
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-06-03-meeresschutzgebiete:
+    path: chapters/06-sperr-und-schutzgebiete/sections/03-meeresschutzgebiete.md
+    belege:
+    - src-mapa-alboran; src-mapa-gata; src-nga-pub131-2025 Sektor2 Schutzgebiete,
+      Ergänzungsbedarf Maro-CerroGordo
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-06-04-militaerische-gebiete-und-sperrgebiete:
+    path: chapters/06-sperr-und-schutzgebiete/sections/04-militaerische-gebiete-und-sperrgebiete.md
+    belege:
+    - src-nga-pub131-2025 Abs.1.1 Caution; Sektor2 Caution und Cartagena
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.
+  sec-06-05-wracks-leitungen-und-kabel:
+    path: chapters/06-sperr-und-schutzgebiete/sections/05-wracks-leitungen-und-kabel.md
+    belege:
+    - src-nga-pub131-2025 Abs.1.1 Caution; Sektor2 Caution und Cartagena
+    hinweis: Empfehlungen und logische Schlussfolgerungen bleiben vom behaupteten
+      Quelleninhalt getrennt; offene aktuelle Verfahren siehe Prüfbericht.

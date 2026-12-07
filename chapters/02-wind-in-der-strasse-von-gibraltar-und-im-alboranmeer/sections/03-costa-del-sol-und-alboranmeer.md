@@ -2,10 +2,10 @@
 id: sec-02-03-costa-del-sol-und-alboranmeer
 number: '2.3'
 title: Costa del Sol und Alboránmeer
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,18 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Örtliche Wind- und Schwellbedingungen östlich der Meerenge sowie Gewitterlagen.
 
 ## Kurzbeschreibung
 
-Levante und Poniente, Düseneffekt in der Meerenge, Seewinde an der Costa del Sol.
+Örtliche Wind- und Schwellbedingungen östlich der Meerenge sowie Gewitterlagen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/kapitel-02-pruefung-2026-12-07.md.
 
 ## Manuskript
 
-Östlich von Gibraltar schwächt sich der Düseneffekt ab. Im Sommer bestimmt an der Costa del Sol der Tagesgang von Land- und Seewind das Wetter; der Seewind kommt meist aus SO bis S. Levante und Poniente reichen aber weit ins Alboránmeer hinein; eine Windverteilung für das Alboránmeer wurde nicht ermittelt. In Málaga erzeugt Wind aus SO nach der Vorlage zuweilen schweren Schwell im Vorhafen.
+Östlich der Meerenge verändern Küstenform, Gelände und örtliche Brisen die Windverhältnisse. Die Bedingungen vor der Costa del Sol und im Alboránmeer lassen sich deshalb nicht aus einem einzigen Windwert für Tarifa ableiten. Für eine längere Etappe müssen Küsten- und Hochseevorhersage zur Route passen.
 
-Am Cabo del Agua östlich von Cartagena fallen nach der Vorlage bei starkem Ostwind heftige Böen vom Kap herab; es ist dann vorsichtig anzusteuern. Zwischen Almería und Cabo de Palos ist das Klima trockener; im Herbst können dort Kaltlufttropfen (DANA) Gewitter mit Starkregen bringen. Eine Statistik dazu wurde nicht ermittelt.
+Vor Málaga kann Südostwind schweren Schwell im Vorhafen erzeugen. Das geschützte Hafenbecken gibt dann keinen verlässlichen Eindruck von der Einfahrt. Auch nach abflauendem örtlichem Wind kann Dünung fortbestehen.
+
+Im Herbst können Gewitter und Starkregen die Sicht sowie die Sicherheit von Fahrt und Liegeplatz beeinträchtigen. Die Bezeichnung DANA beschreibt eine Wetterlage, aber keine feste Windstärke oder örtliche Gewitterwahrscheinlichkeit. Für die Fahrtentscheidung zählen die aktuellen Warnungen, ihre räumliche Abdeckung und der Zeitraum bis zur sicheren Ankunft.
+
+Vor Kaps und an steilen Küsten sind örtliche Böen gesondert zu berücksichtigen. Aus einer geschützten Abfahrtsbucht folgt kein dauerhaft ruhiges Zeitfenster für die nächste Küstenstrecke.

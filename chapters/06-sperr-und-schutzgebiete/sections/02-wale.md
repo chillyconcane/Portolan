@@ -2,10 +2,10 @@
 id: sec-06-02-wale
 number: '6.2'
 title: Wale
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,16 +13,20 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Meeressäugerschutz und örtlich saisonal verbotene Walbeobachtung.
 
 ## Kurzbeschreibung
 
-Militärische Gebiete bei Gibraltar und Cartagena, Schutzgebiete am Cabo de Gata und um Alborán.
+Meeressäugerschutz und örtlich saisonal verbotene Walbeobachtung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/kapitel-06-pruefung-2026-12-07.md.
 
 ## Manuskript
 
-Zwischen April und August halten sich in der Meerenge Wale auf. Die Vorlage empfiehlt in diesen Monaten, nicht schneller als 13 kn zu fahren und gut Ausguck zu halten.
+Die Meerenge ist Lebensraum und Durchzugsgebiet für Wale und andere Meeressäuger. Wachsamkeit und eine angepasste Geschwindigkeit sind unabhängig davon erforderlich, ob für ein bestimmtes Gebiet eine zusätzliche Geschwindigkeitsregel gilt. Ein nicht gesichtetes Tier ist kein Nachweis einer freien Fahrspur.
+
+Das aktive Annähern und Beobachten ist von einer unerwarteten Begegnung während der Passage zu unterscheiden. Für das kritische Gebiet Ensenada de Barbate, Conil und Banco Majuán ist Walbeobachtung vom 1. März bis 31. August untersagt; das betrifft gewerbliche, private und wissenschaftliche Beobachtung im geregelten Bereich. Diese zeitliche Regel ist keine Schließung der gesamten Meerenge.
+
+Geschwindigkeitsvorgaben sind nach ihrem jeweiligen Gebiet und Anwendungsbereich zu prüfen; der Schutz der Tiere bleibt zusätzlich zu beachten. Bei Orca-Interaktionen gelten zusätzlich die in Abschnitt 6.1 beschriebenen Hinweise.

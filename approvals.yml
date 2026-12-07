@@ -1,1 +1,225 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-01-02-grundlage-und-stand
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-01-03-einheiten-und-richtungen
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-01-04-ortsnamen
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-01-05-was-das-buch-nicht-beschreibt
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-01-06-nicht-zur-navigation
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-02-01-levante-und-poniente
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-02-02-gibraltar
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-02-03-costa-del-sol-und-alboranmeer
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-02-04-sicht
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-03-01-stroemung-in-der-meerenge
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-03-02-stromkabbelungen
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-03-03-gezeiten
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-03-04-stroeme-vor-gibraltar
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-03-05-seegang
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-04-01-verkehrstrennungsgebiet-und-meldesystem
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-04-02-gibraltar-vts
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-04-03-betonnung-und-thunfischnetze
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-04-04-wichtige-leuchtfeuer
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-04-05-seekarten-wetterberichte-und-seenotrettung
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-05-01-spanien
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-05-02-gibraltar
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-05-03-meldepflicht-der-berufsschifffahrt
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-06-01-orcas-in-der-meerenge
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-06-02-wale
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-06-03-meeresschutzgebiete
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-06-04-militaerische-gebiete-und-sperrgebiete
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.
+- kind: writing
+  id: sec-06-05-wracks-leitungen-und-kabel
+  action: granted
+  at: '2026-12-07T16:32:27.023912+00:00'
+  by: chat
+  commit: c40a888713898856cc292df63f10c8d0dd603f38
+  note: Fortsetzung der autorisierten Ausarbeitung von Band 1 nach dem gemeinsamen
+    Revierübersichten-Regelwerk; keine Abschlussfreigabe.

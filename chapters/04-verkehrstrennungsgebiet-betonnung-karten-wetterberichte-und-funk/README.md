@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Verkehrstrennungsgebiet und Meldepflichten bei Tarifa Traffic, IALA-Region A, Seekarten, Wetterberichte, Küstenfunkstellen.
+Verkehrstrennung, fahrzeugbezogene Meldungen, Betonnung, acht Küstenfeuer und nautische Informationsversorgung.
 
 ## Ziel des Kapitels
 
-Verkehrstrennungsgebiet, Betonnung, Karten, Wetterberichte und Funk so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Verkehrstrennung, fahrzeugbezogene Meldungen, Betonnung, acht Küstenfeuer und nautische Informationsversorgung. Aussagen mit intern nachvollziehbaren Quellen, sachlichem Stand und erkennbaren Grenzen vermitteln.
 
 ## Abschnitte
 
@@ -14,14 +14,14 @@ Verkehrstrennungsgebiet, Betonnung, Karten, Wetterberichte und Funk so beschreib
 |---|---|---|
 | 4.1 | Verkehrstrennungsgebiet und Meldesystem | `revision` |
 | 4.2 | Gibraltar VTS | `revision` |
-| 4.3 | Betonnung und Thunfischnetze | `revision` |
-| 4.4 | Wichtige Leuchtfeuer | `revision` |
+| 4.3 | Betonnung und Thunfischnetze | `ready_for_approval` |
+| 4.4 | Wichtige Leuchtfeuer | `ready_for_approval` |
 | 4.5 | Seekarten, Wetterberichte und Seenotrettung | `revision` |
 
 ## Kapitelstatus
 
-`in_progress`
+`review`
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Eigenständige Fassung nach dem gemeinsamen Revierregelwerk. Prüfung und offene fachliche Nachweise im Kapitelbericht vom 7. Dezember 2026. Keine Autorenfreigabe oder Veröffentlichung.

@@ -1,0 +1,512 @@
+source_commit: c40a888713898856cc292df63f10c8d0dd603f38
+sections:
+- id: sec-01-01-ueberblick
+  path: chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md
+  original: 'Das Buch beschreibt die spanische Südküste und die Nordseite der Straße
+    von Gibraltar. Es folgt der Vorlage von West nach Ost: Von Cabo Trafalgar führt
+    es durch die Meerenge über Barbate und Tarifa in die Bucht von Algeciras und nach
+    Gibraltar, dann an der Costa del Sol entlang nach Málaga, weiter über die Küste
+    der Provinz Granada nach Almería und um Cabo de Gata bis Cartagena und Cabo de
+    Palos. Kapitel 1 fasst zusammen, was für das ganze Revier gilt; die Kapitel 2
+    bis 5 beschreiben die Häfen und Ankerplätze.
+
+
+    Die marokkanische Seite der Meerenge mit Tanger und Ceuta steht im Band Marokko
+    und Algerien, die Küste nördlich von Cabo de Palos im Band Spaniens Ostküste.'
+- id: sec-01-02-grundlage-und-stand
+  path: chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md
+  original: 'Für die Straße von Gibraltar und die spanische Südküste ist eine jüngere
+    Ausgabe von Pub. 131 verfügbar.
+
+
+    Vorliegende Abgleichsausgabe:
+
+    - NGA, Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage
+    2025, berichtigt bis 5. Juli 2025 [@src-nga-pub131-2025, Preface, S. II].
+
+
+    **Bearbeitungsstand:** Die neueren Ausgaben stehen zum Abgleich bereit; die Einzelangaben
+    sind noch nicht vollständig neu geprüft. „Stand 2011“ bezeichnet weiterhin ältere,
+    nicht neu bestätigte Angaben. Das Leuchtfeuerverzeichnis Pub. 113 wird in der
+    Ausgabe 2011 verwendet.
+
+
+    **Bisherige Textgrundlage:**
+
+
+    Ausgangspunkt ist das US-amerikanische Seehandbuch Pub. 131, *Sailing Directions
+    (Enroute) Western Mediterranean*, 15. Auflage 2011, herausgegeben von der National
+    Geospatial-Intelligence Agency (NGA); die Meerenge steht dort in Sektor 1, die
+    Küste von Gibraltar bis Cabo de Palos in Sektor 2. Für Leuchtfeuer dient das Leuchtfeuerverzeichnis
+    Pub. 113 derselben Behörde, Ausgabe 2011. Beide Werke sind für die Berufsschifffahrt
+    geschrieben. Die Sporthäfen der Costa del Sol erwähnen sie kaum; was dazu im Buch
+    steht, beruht auf weiterer Recherche, die im jeweiligen Abschnitt belegt ist.
+
+
+    Verkehrsregeln, Funkkanäle und Häfen haben sich seit 2011 geändert, und seit 2020
+    kommt es in der Meerenge zu Begegnungen mit Orcas, die die Vorlage nicht kennt.
+    Solche Angaben werden nachrecherchiert und mit Quelle und Stand belegt. Was allein
+    aus der Vorlage kommt und noch nicht bestätigt ist, trägt den Vermerk „Stand 2011“.
+    Ließ sich eine Angabe bei der Nachrecherche im Dezember 2026 weder in amtlichen
+    noch in anderen aktuellen Quellen belegen, steht im Text „nicht ermittelt“.'
+- id: sec-01-03-einheiten-und-richtungen
+  path: chapters/01-zum-gebrauch-des-buchs/sections/03-einheiten-und-richtungen.md
+  original: '- Peilungen und Kurse sind rechtweisend, in Grad von 000° bis 360° im
+    Uhrzeigersinn. Grobe Richtungen erscheinen als Himmelsrichtung (N, NO, SW …).
+
+    - Bei Wind zählt die Richtung, aus der er kommt, bei Strom die Richtung, in die
+    er setzt.
+
+    - Entfernungen stehen in Seemeilen, kurze Strecken in Metern oder Kabellängen.
+
+    - Tiefen beziehen sich auf das Kartennull, Höhen auf die Bezugshöhe der Seekarte,
+    beide in Metern. Gezeitenangaben beziehen sich auf die Hochwasserzeit von Gibraltar.
+
+    - Positionen stehen als Breite und Länge in Grad und Minuten.'
+- id: sec-01-04-ortsnamen
+  path: chapters/01-zum-gebrauch-des-buchs/sections/04-ortsnamen.md
+  original: Ortsnamen stehen in der spanischen Schreibweise mit den Akzenten, die
+    die Vorlage weglässt (Málaga, Almería, Águilas). In Gibraltar gelten die englischen
+    Namen (Europa Point). Gebräuchliche deutsche Namen stehen beim ersten Auftreten
+    in Klammern. Ein Ortsname sagt nichts über die politische Zugehörigkeit eines
+    Gebiets aus.
+- id: sec-01-05-was-das-buch-nicht-beschreibt
+  path: chapters/01-zum-gebrauch-des-buchs/sections/05-was-das-buch-nicht-beschreibt.md
+  original: Leuchtfeuer und Funknavigationshilfen werden nur genannt, soweit sie für
+    die Ansteuerung wichtig sind; Kennungen, Sektoren und Reichweiten im Einzelnen
+    gehören ins aktuelle Leuchtfeuerverzeichnis. Häfen und Anlagen der Großschifffahrt
+    in der Bucht von Algeciras erscheinen nur, soweit sie Yachten betreffen.
+- id: sec-01-06-nicht-zur-navigation
+  path: chapters/01-zum-gebrauch-des-buchs/sections/06-nicht-zur-navigation.md
+  original: 'Das Buch ersetzt weder amtliche Seekarten noch Leuchtfeuerverzeichnisse,
+    Hafenhandbücher oder Nachrichten für Seefahrer. Vor jedem Törn sind die aktuellen
+    amtlichen Unterlagen und die Bekanntmachungen der Hafenbehörden einzusehen. Die
+    Verantwortung für Schiff und Besatzung trägt der Skipper.
+
+
+    ### Für die Recherche verwendete Quellen
+
+
+    - NGA, Pub. 131, Sailing Directions (Enroute) Western Mediterranean, 15. Aufl.
+    2011, Preface, Sektor 1, Plan, und Sektor 2, Plan.
+
+    - NGA, Pub. 113, List of Lights, Radio Aids and Fog Signals, 2011.'
+- id: sec-02-01-levante-und-poniente
+  path: chapters/02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer/sections/01-levante-und-poniente.md
+  original: 'In der Straße von Gibraltar gibt es im Wesentlichen zwei Winde: den Levante
+    aus O und den Poniente aus W. Die Gebirge zu beiden Seiten lenken jeden Wind in
+    die Achse der Meerenge, die wie eine Düse wirkt. Zwischen Tarifa und Gibraltar
+    weht es deshalb oft deutlich stärker als vor der offenen Küste östlich oder westlich
+    davon. Erfahrene Fahrtensegler rechnen an der Punta de Tarifa mit zwei bis drei
+    Beaufortstufen mehr, als die Vorhersage nennt. Der Levante herrscht von Mai bis
+    September vor, der Poniente häufiger von Oktober bis April. Beide wehen meist
+    mit 4 bis 5 Bft; der Levante kann aber 8 bis 9 Bft erreichen, der Poniente im
+    Winter und Frühjahr Sturmstärke. Diese Angaben stammen aus Seglerberichten; eine
+    amtliche Windstatistik der AEMET für die Meerenge wurde nicht ermittelt.
+
+
+    Der Levante bringt über dem Felsen von Gibraltar oft eine Wolkenfahne, die auf
+    seiner Westseite hängen bleibt. Hinter dem Felsen entstehen dann Fallböen und
+    Wirbel. Auf der marokkanischen Seite beobachtet die Vorlage von Mai bis Oktober
+    vorherrschend Wind aus O bis NO, oft sehr kräftig, von Oktober bis Mai eher aus
+    W bis SW.'
+- id: sec-02-02-gibraltar
+  path: chapters/02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer/sections/02-gibraltar.md
+  original: Für Gibraltar beschreibt die Vorlage bei Westwind heftige Böen beim Durchzug
+    von Kaltfronten, danach oft starke Gewitterschauer. Bei kräftiger westlicher Strömung
+    fallen östlich des Felsens starke Abwinde. Auf dem Windmill Hill im Süden des
+    Felsens wurden bei Weststurm Böen über 70 kn gemessen, bei Oststurm 60 kn (Stand
+    2011).
+- id: sec-02-03-costa-del-sol-und-alboranmeer
+  path: chapters/02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer/sections/03-costa-del-sol-und-alboranmeer.md
+  original: 'Östlich von Gibraltar schwächt sich der Düseneffekt ab. Im Sommer bestimmt
+    an der Costa del Sol der Tagesgang von Land- und Seewind das Wetter; der Seewind
+    kommt meist aus SO bis S. Levante und Poniente reichen aber weit ins Alboránmeer
+    hinein; eine Windverteilung für das Alboránmeer wurde nicht ermittelt. In Málaga
+    erzeugt Wind aus SO nach der Vorlage zuweilen schweren Schwell im Vorhafen.
+
+
+    Am Cabo del Agua östlich von Cartagena fallen nach der Vorlage bei starkem Ostwind
+    heftige Böen vom Kap herab; es ist dann vorsichtig anzusteuern. Zwischen Almería
+    und Cabo de Palos ist das Klima trockener; im Herbst können dort Kaltlufttropfen
+    (DANA) Gewitter mit Starkregen bringen. Eine Statistik dazu wurde nicht ermittelt.'
+- id: sec-02-04-sicht
+  path: chapters/02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer/sections/04-sicht.md
+  original: 'Die Ebene von Campo de Dalías (Llanos de Almería) geht in den Horizont
+    über und hat hohes Land im Rücken; ihre Entfernung lässt sich nach der Vorlage
+    schlecht schätzen. Bei Levante bildet sich in der Meerenge zuweilen Dunst oder
+    Nebel; wie häufig, wurde nicht ermittelt.
+
+
+    ### Quellen
+
+
+    - NGA, Pub. 131 (2011), Gibraltar, Winds—Weather; Tanger, Winds—Weather (Sektor
+    1); 2.1 (Campo de Dalías); Málaga, Winds—Weather; 2.36 (Cabo del Agua) (Sektor
+    2).
+
+    - AEMET, Guía de meteorología marítima (Juni 2016): https://web2.aemet.es/documentos/es/conocermas/maritima/guiamaritima.pdf
+    (ohne Windstatistik für Meerenge und Alboránmeer).
+
+    - Noforeignland, Transiting the Straits of Gibraltar, 17.4.2025: https://blog.noforeignland.com/transiting-the-straits-of-gibraltar/
+
+    - CruisersWiki, Tarifa (geprüft 14.4.2010): https://www.cruiserswiki.org/wiki/Tarifa'
+- id: sec-03-01-stroemung-in-der-meerenge
+  path: chapters/03-stroemung-gezeiten-und-seegang/sections/01-stroemung-in-der-meerenge.md
+  original: 'Durch die Straße von Gibraltar strömt an der Oberfläche Atlantikwasser
+    ins Mittelmeer; in der Tiefe fließt salzreicheres Mittelmeerwasser zurück. Dieser
+    Einstrom wird vom Gezeitenstrom überlagert. Fahrtensegler rechnen mit einem ostsetzenden
+    Oberflächenstrom von etwa 2 bis 3 kn; ein amtlicher Mittelwert wurde nicht ermittelt.
+
+
+    Nach der Vorlage beginnt der nach O setzende Strom in der Mitte der Meerenge etwa
+    zur Hochwasserzeit von Gibraltar, der nach W setzende etwa sechs Stunden später.
+    Je näher man an die Küsten kommt, desto früher kentert der Strom. Im westlichen
+    Teil erreicht er in der Mitte 1 kn südlich von Cabo Trafalgar und 1,7 kn südlich
+    von Punta Camarinal. Im engen östlichen Teil zwischen Isla de Tarifa und Europa
+    Point läuft er in der Mitte mit bis zu 2 kn in beide Richtungen, unter Land mit
+    bis zu 3 kn. In der Mitte folgt er der Achse der Meerenge, nahe der Küste dem
+    Verlauf des Ufers (Stand 2011).
+
+
+    Eine Yacht, die nach W will, wartet deshalb den westsetzenden Strom ab und hält
+    sich auf der spanischen Seite nahe der Küste, wo er früher einsetzt. Seglerberichte
+    rechnen die Zeiten nach Hochwasser Gibraltar: Wer nach O will, soll bei Stillwasser
+    vor Tarifa stehen, etwa zur Hochwasserzeit Gibraltar; westwärts startet man meist
+    von Gibraltar oder La Línea, 15 bis 17 sm vor Tarifa. Ein aktueller amtlicher
+    Stromatlas für die Meerenge wurde nicht ermittelt; die Gezeitenzeiten für Gibraltar
+    stehen in den Gezeitentafeln.'
+- id: sec-03-02-stromkabbelungen
+  path: chapters/03-stroemung-gezeiten-und-seegang/sections/02-stromkabbelungen.md
+  original: Über tiefem Wasser in der Meerenge, vor fast allen Kaps und über den Bänken
+    bilden sich Kabbelungen, in den Buchten dazwischen Neerströme. Am heftigsten ist
+    nach der Vorlage die Riza del Cabo, die von Cabo Trafalgar 1,8 sm nach SW bis
+    zur Bank Bajo Aceitera reicht. Sie steht bei jedem Gezeitenstand, bei Springzeit
+    stärker; bei schwerem Wetter und starkem Strom reicht sie bis zum Banco del Hoyo.
+    Über dem Bajo de los Cabezos (36°01' N, 5°42' W) entsteht bei stärkstem Strom
+    eine heftige Kabbelung, die bei schwerem Wetter die ganze Meerenge überspannen
+    kann. Kleinere Kabbelungen treten vor Isla de Tarifa, Punta de Cala Arenas und
+    Europa Point auf.
+- id: sec-03-03-gezeiten
+  path: chapters/03-stroemung-gezeiten-und-seegang/sections/03-gezeiten.md
+  original: 'Der Tidenhub nimmt von W nach O ab. Die Vorlage nennt für Springzeit
+    und Nippzeit: Tarifa 1,4 m und 1,0 m, Algeciras 1,1 m und 0,9 m, Gibraltar 1,0
+    m und 0,7 m, Málaga 0,7 m und 0,5 m, Almería 0,5 m und 0,4 m. In Cartagena ist
+    die Gezeit im Hafen meist vernachlässigbar; Südwind hebt den Wasserstand dort
+    um bis zu 0,5 m, Nordwind senkt ihn um denselben Betrag (alle Angaben Stand 2011).'
+- id: sec-03-04-stroeme-vor-gibraltar
+  path: chapters/03-stroemung-gezeiten-und-seegang/sections/04-stroeme-vor-gibraltar.md
+  original: Vor dem Hafen von Gibraltar setzt der Strom nach N oder S und läuft durch
+    die Einfahrten in den Hafen hinein und wieder hinaus. In den Einfahrten kann er
+    ein Fahrzeug quer versetzen, besonders wenn es schräg einläuft; Wirbel an den
+    Molenköpfen verstärken das. Wie der Strom läuft, zeigt die Lage der Schiffe vor
+    Anker.
+- id: sec-03-05-seegang
+  path: chapters/03-stroemung-gezeiten-und-seegang/sections/05-seegang.md
+  original: 'Wind gegen Strom erzeugt in der Meerenge eine kurze, steile See, besonders
+    in den Kabbelungsgebieten. Weststurm und Oststurm stehen dann gegen den jeweils
+    kenternden Gezeitenstrom. Über den Bänken Bajeta de Fuera und Los Cabezos südsüdöstlich
+    von Punta Paloma bricht die See nach der Vorlage bei Südweststurm schwer; das
+    Gebiet ist weiträumig zu meiden.
+
+
+    ### Quellen
+
+
+    - NGA, Pub. 131 (2011), 1.1, Tides—Currents; Küstenbeschreibung Cabo Trafalgar
+    bis Punta Paloma (Bajeta de Fuera, Los Cabezos); Tarifa, Algeciras und Gibraltar,
+    Tides—Currents (Sektor 1); Málaga, Almería und Cartagena, Tides—Currents (Sektor
+    2).
+
+    - Noforeignland, Transiting the Straits of Gibraltar, 17.4.2025: https://blog.noforeignland.com/transiting-the-straits-of-gibraltar/'
+- id: sec-04-01-verkehrstrennungsgebiet-und-meldesystem
+  path: chapters/04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk/sections/01-verkehrstrennungsgebiet-und-meldesystem.md
+  original: 'In der engen Meerenge und ihrer westlichen Zufahrt besteht ein von der
+    IMO angenommenes Verkehrstrennungsgebiet mit Küstenverkehrszonen. Das Meldesystem
+    zwischen 5°15'' W und 5°58'' W ist für die Berufsschifffahrt ab 300 BRZ, für Fahrzeuge
+    mit gefährlicher Ladung und für Schleppverbände vorgeschrieben, nicht für Sportboote.
+    Westwärts fahrende Schiffe melden sich beim Überqueren von 5°15'' W bei Tarifa
+    Traffic auf UKW-Kanal 10, ostwärts fahrende bei 5°58'' W bei Tanger Traffic auf
+    Kanal 69 (Stand 2011). Rund 300 Handelsschiffe am Tag fahren durch die Meerenge.
+    Yachten bleiben außerhalb der Verkehrswege, halten sich auf der spanischen Seite
+    in der Küstenverkehrszone und queren das Verkehrstrennungsgebiet, wenn nötig,
+    rechtwinklig. Ob die Kanäle des Meldesystems noch gelten und welche Hörwache Sportbooten
+    heute empfohlen wird, wurde in amtlichen Quellen nicht ermittelt.
+
+
+    Tarifa Traffic ist Teil des Rettungszentrums MRCC Tarifa, das auch die Seenotrettung
+    koordiniert. Die Station sendet regelmäßig Warnungen, Verkehrs- und Wetterinformationen
+    auf Englisch und bei Bedarf auf Spanisch.
+
+
+    In der Meerenge herrscht dichter Verkehr, darunter Fähren und Schnellfähren zwischen
+    Tarifa, der Bucht von Algeciras, Ceuta, Tanger und Tanger-Méditerranée. Die Vorlage
+    meldet in den Zufahrten örtliche magnetische Missweisungen.'
+- id: sec-04-02-gibraltar-vts
+  path: chapters/04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk/sections/02-gibraltar-vts.md
+  original: Gibraltar VTS überwacht die Zufahrten. Nach der Vorlage müssen alle Fahrzeuge
+    über 8 m Länge teilnehmen und innerhalb von 5 sm um das Feuer Europa Point auf
+    UKW-Kanal 12 hörbereit sein; Gibraltar VTS ist auf den Kanälen 12 und 16 erreichbar.
+    In die Admiralty Waters, den Marinehafen, darf ein Fahrzeug nur mit Erlaubnis
+    des Hafenkapitäns einlaufen. Die aktuellen Port Rules von Gibraltar (Stand der
+    Änderungen August 2025) enthalten keine eigene Hörwacht- oder Meldepflicht für
+    Yachten bei Gibraltar VTS; ob die Regel von 2011 noch gilt, wurde nicht ermittelt.
+    Sie verlangen aber, dass jede Yacht zuerst direkt eine Marina anläuft und die
+    Besatzungs- und Vorratserklärung elektronisch abgibt. In Hafennähe gilt höchstens
+    5 kn, außerdem innerhalb von 100 m vor der Küste und in der Nähe ankernder Boote.
+    Ankern im Fahrwasser ist nur mit Zustimmung des Hafenkapitäns erlaubt. Die Marinas
+    hören nach älteren Angaben auf Kanal 71.
+- id: sec-04-03-betonnung-und-thunfischnetze
+  path: chapters/04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk/sections/03-betonnung-und-thunfischnetze.md
+  original: 'Spanien und Gibraltar gehören zur IALA-Region A. Zu bestimmten Jahreszeiten
+    stehen vor den Küsten der Meerenge Thunfischnetze (Almadrabas), die bis zu 7 sm
+    weit in See reichen können. Unter spanischer Aufsicht kennzeichnet man sie nach
+    der Vorlage so: am Tag mit einer weißen Flagge mit schwarzem „A“ auf einem Boot
+    oder einer Tonne an der Mitte und am äußeren Ende; in der Nacht am äußeren Ende
+    mit einem roten über einem weißen Licht, in der Mitte mit zwei weißen Lichtern
+    übereinander, jeweils etwa 2 sm sichtbar (Stand 2011).'
+- id: sec-04-04-wichtige-leuchtfeuer
+  path: chapters/04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk/sections/04-wichtige-leuchtfeuer.md
+  original: 'Alle Angaben stammen aus Pub. 113 (Stand 2011) und sind vor Gebrauch
+    mit dem aktuellen Leuchtfeuerverzeichnis abzugleichen.
+
+
+    | Feuer | Kennung | Feuerhöhe | Tragweite |
+
+    |---|---|---|---|
+
+    | Cabo Trafalgar | Fl(2+1) W 15 s | 51 m | 22 sm |
+
+    | Tarifa | Fl(3) WR 10 s | 41 m | W 26, R 18 sm |
+
+    | Punta Carnero | Fl(4) WR 20 s | 42 m | W 16, R 13 sm |
+
+    | Europa Point | Iso W 10 s | 49 m | 19 sm |
+
+    | Cabo Sacratif | Fl(2) W 10 s | 98 m | 25 sm |
+
+    | Cabo de Gata | Fl WR 4 s | 55 m | W 24, R 20 sm |
+
+    | Isla de Alborán | Fl(4) W 20 s | 40 m | 10 sm |
+
+    | Cabo de Palos | Fl(2) W 10 s | 81 m | 23 sm |'
+- id: sec-04-05-seekarten-wetterberichte-und-seenotrettung
+  path: chapters/04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk/sections/05-seekarten-wetterberichte-und-seenotrettung.md
+  original: 'Amtliche Seekarten und die Avisos a los Navegantes gibt das Instituto
+    Hidrográfico de la Marina in Cádiz heraus, für Gibraltar das britische Hydrographic
+    Office. Seewetterberichte der AEMET werden über die Leitstellen von Salvamento
+    Marítimo auf UKW gesendet und auf Kanal 16 angekündigt; Nach der AEMET senden
+    auf UKW (Zeiten in UTC):
+
+
+    - Tarifa auf Kanal 10, 67 und 73 zu jeder geraden Stunde um 15 nach,
+
+    - Algeciras auf Kanal 74 um 0315, 0515, 0715, 1115, 1515, 1915 und 2315,
+
+    - Almería auf Kanal 10, 67 und 73 zu jeder ungeraden Stunde um 15 nach,
+
+    - Cartagena sendet keine Wetterberichte.
+
+
+    Die Küstenfunkstellen der Gruppe Málaga senden um 0833, 1133 und 2003 UTC. Navtex
+    kommt für die Meerenge aus Tarifa (Kennung G auf 518 kHz in Englisch, Kennung
+    T auf 490 kHz in Spanisch), für den Osten des Reviers aus Cabo de la Nao (X und
+    M). Die Sendezeiten weichen zwischen den Verzeichnissen ab und sind vor dem Törn
+    zu prüfen.
+
+
+    Für Notfälle auf See ist Salvamento Marítimo zuständig, mit Leitstellen in Tarifa,
+    Algeciras, Almería und Cartagena; diese vier nennt auch die AEMET. Notruf auf
+    UKW-Kanal 16 und DSC-Kanal 70, telefonisch über 900 202 202 (Salvamento Marítimo)
+    oder 112.
+
+
+    ### Für die Recherche verwendete Quellen
+
+
+    - NGA, Pub. 131 (2011), 1.1, Traffic Control und Caution; Gibraltar, Regulations
+    und Vessel Traffic Service (Sektor 1).
+
+    - NGA, Pub. 113, List of Lights (2011), Nr. 4080, 4116, 4128, 4220, 4420, 4492,
+    22780, 4600.
+
+    - AEMET, Información para zonas costeras: https://www.aemet.es/documentos/es/divulgacion/maritima/informacion_para_zonas_costeras.pdf
+
+    - Government of Gibraltar, Maritime: https://www.gibraltar.gov.gi/maritime
+
+    - Gibraltar, Port Rules 1960 in der Fassung bis 2025, r. 5, 7B, 12, 12A, 16A:
+    https://www.gibraltarlaws.gov.gi/legislations/port-rules-1012
+
+    - CruisersWiki, Gibraltar (Marinas, Kanal 71, 2008)
+
+    - Noforeignland, Transiting the Straits of Gibraltar, 17.4.2025: https://blog.noforeignland.com/transiting-the-straits-of-gibraltar/
+
+    - Wikipedia, List of Navtex stations: https://en.wikipedia.org/wiki/List_of_Navtex_stations;
+    mailasail, Navtex-Sendepläne (Stand April 2022): https://weather.mailasail.com/Franks-Weather/European-And-Mediterranean-Navtex-Schedules'
+- id: sec-05-01-spanien
+  path: chapters/05-formalitaeten-in-spanien-und-gibraltar/sections/01-spanien.md
+  original: 'Für Yachten unter der Flagge eines EU-Staats, die aus einem anderen Schengen-Staat
+    kommen, gibt es in Spanien keine Ein- oder Ausklarierung. An Bord gehören die
+    Schiffspapiere, der Nachweis der Haftpflichtversicherung, die in Spanien vorgeschrieben
+    ist, die Funklizenz und die Ausweise der Besatzung. Der Skipper braucht den Befähigungsnachweis,
+    den der Flaggenstaat für Größe und Fahrtgebiet verlangt; unter Umständen ist es
+    der Schein seines Wohnsitz- oder Heimatlands. Spanien hat die UNECE-Resolution
+    40 nicht übernommen, die britische RYA empfiehlt trotzdem das Internationale Zertifikat
+    (ICC). Welche ausländischen Scheine für spanisch geflaggte Boote gelten, auch
+    für Charteryachten ohne Skipper, regelt Anhang IX des Real Decreto 875/2014 in
+    der Fassung von 2021. Den Versicherungsnachweis führt man am besten mit spanischer
+    Übersetzung mit.
+
+
+    Wer in Spanien seinen Wohnsitz hat und ein ausländisch registriertes Boot dort
+    nutzt, kann zur spanischen Zulassungssteuer herangezogen werden; für Gäste ohne
+    Wohnsitz fällt sie normalerweise nicht an. Die Steuer (IEDMT) beträgt in der Regel
+    12 % des Marktwerts; als ansässig gilt, wer mehr als 183 Tage im Jahr in Spanien
+    verbringt. In den Liegegebühren sind meist die staatlichen Abgaben T-0 (für Seezeichen)
+    und T-5 (für Sportboote) enthalten. Ungeklärtes Abwasser darf innerhalb von 12
+    sm vor der Küste nicht eingeleitet werden, in Häfen, Schutzgebieten und Buchten
+    überhaupt nicht.
+
+
+    Yachten von außerhalb der EU und aus Gibraltar klarieren im ersten spanischen
+    Hafen mit Zoll und Grenzpolizei ein. Eine amtliche Liste dieser Häfen zwischen
+    Gibraltar und Cartagena wurde nicht ermittelt.'
+- id: sec-05-02-gibraltar
+  path: chapters/05-formalitaeten-in-spanien-und-gibraltar/sections/02-gibraltar.md
+  original: 'Gibraltar ist ein britisches Überseegebiet und gehört nicht zur EU-Zollunion.
+    Wer aus Spanien kommt, klariert dort ein und bei der Weiterfahrt nach Spanien
+    wieder aus. Jede Yacht läuft zuerst direkt eine der Marinas an und klariert dort
+    ein; am Zufahrtsweg zu den Marinas liegt an Steuerbord ein Meldesteg. Vorab gibt
+    man online eine Ankunftsmeldung für den Zoll ab und reicht die Besatzungs- und
+    Vorratserklärung elektronisch beim Hafenkapitän ein; eine Crewliste mit Namen,
+    Staatsangehörigkeit und Passnummern hält man bereit. Gebühren für das Einklarieren
+    werden nach noonsite nicht erhoben. Yachten auf der Durchreise zahlen keinen Einfuhrzoll;
+    wer sein Boot dauerhaft in Gibraltar stationiert, zahlt 12 %. Ob und wie sich
+    Zoll- und Grenzkontrollen durch ein Abkommen zwischen EU und Vereinigtem Königreich
+    über Gibraltar ändern, wurde nicht ermittelt. Treibstoff und Waren sind in Gibraltar
+    steuerlich günstiger; für die Einfuhr nach Spanien gelten die Freimengen der EU.
+
+
+    Spanien erkennt die Hoheitsgewässer um Gibraltar in der von Großbritannien beanspruchten
+    Ausdehnung nicht an. In der Bucht begegnen sich deshalb Boote der spanischen Guardia
+    Civil und der Polizei von Gibraltar. Für eine Yacht hat das meist keine Folgen;
+    Kontrollen durch beide Seiten sind aber möglich. Eine aktuelle amtliche Darstellung
+    der Lage wurde nicht ermittelt.'
+- id: sec-05-03-meldepflicht-der-berufsschifffahrt
+  path: chapters/05-formalitaeten-in-spanien-und-gibraltar/sections/03-meldepflicht-der-berufsschifffahrt.md
+  original: 'Die Meldepflichten des Paris MoU, die die Vorlage für Sektor 1 und 2
+    nennt, betreffen die Berufsschifffahrt, nicht Sportboote.
+
+
+    ### Quellen
+
+
+    - NGA, Pub. 131 (2011), 1.1, Regulations; Gibraltar, Regulations (Sektor 1); 2.1,
+    Regulations (Sektor 2).
+
+    - Government of Gibraltar, Maritime: https://www.gibraltar.gov.gi/maritime
+
+    - noonsite, Gibraltar: https://www.noonsite.com/place/gibraltar/
+
+    - RYA, Country specific advice: Spain, Stand 13.8.2026: https://www.rya.org.uk/boating-abroad/country-specific-advice/spain/
+
+    - Gibraltar, Port Rules 1960 in der Fassung bis 2025, r. 7A, 7B, 16A: https://www.gibraltarlaws.gov.gi/legislations/port-rules-1012
+
+    - noonsite, Spanish Taxes applied to Foreign Registered Boats: https://www.noonsite.com/report/spanish-taxes-applied-to-foreign-registered-boats/'
+- id: sec-06-01-orcas-in-der-meerenge
+  path: chapters/06-sperr-und-schutzgebiete/sections/01-orcas-in-der-meerenge.md
+  original: 'Seit 2020 greifen Orcas einer kleinen Population vor der Iberischen Halbinsel
+    vor allem Segelyachten an. Sie stoßen gegen das Ruder und beschädigen es; einige
+    Yachten sind gesunken. Schwerpunkte sind die Straße von Gibraltar und der Golf
+    von Cádiz, vor allem im Frühjahr und Sommer, wenn die Orcas den Thunfischen folgen.
+    Die spanischen Ministerien für Umwelt und Verkehr geben Empfehlungen heraus, wie
+    man sich bei einer Begegnung verhält und wo das Risiko gerade hoch ist. Nach dem
+    Stand vom Frühjahr 2026 ist im Golf von Cádiz und in der Meerenge von April bis
+    August besondere Vorsicht geboten; 2025 ging die Zahl der Begegnungen dort deutlich
+    zurück. Die Population gilt in Spanien als gefährdet und steht unter Schutz.
+
+
+    Die Empfehlungen des Umweltministeriums (MITECO) lauten:
+
+
+    - Die auf den Karten des Ministeriums ausgewiesenen Risikozonen meiden und so
+    nah unter Land fahren, wie es sicher ist.
+
+    - Kommt es zur Begegnung, nicht stoppen, sondern unter Motor oder Segel auf flacheres
+    Wasser zur Küste hin laufen.
+
+    - Die Besatzung von der Bordwand fernhalten; keine Mittel zur Abschreckung einsetzen.
+
+    - Die Begegnung der nächsten Leitstelle von Salvamento Marítimo auf Kanal 16 oder
+    dem Arbeitskanal melden und das Formular des Ministeriums ausfüllen; Fotos gehen
+    an orcas@sasemar.es.
+
+
+    Die Risikozonen sind Empfehlungen, keine Verbote. 2021 hatte die Capitanía Marítima
+    Cádiz zwischen Kap Trafalgar und Barbate vorübergehend ein Fahrverbot für Segelboote
+    bis 15 m erlassen; es wurde im Herbst 2021 aufgehoben. Im Gebiet Barbate, Conil
+    und Banco Majuán ist Walbeobachtung vom 1. März bis 31. August verboten (Orden
+    APM/427/2017).'
+- id: sec-06-02-wale
+  path: chapters/06-sperr-und-schutzgebiete/sections/02-wale.md
+  original: Zwischen April und August halten sich in der Meerenge Wale auf. Die Vorlage
+    empfiehlt in diesen Monaten, nicht schneller als 13 kn zu fahren und gut Ausguck
+    zu halten.
+- id: sec-06-03-meeresschutzgebiete
+  path: chapters/06-sperr-und-schutzgebiete/sections/03-meeresschutzgebiete.md
+  original: '- **Isla de Alborán:** Um die Insel liegt ein kreisförmiges Fischereischutzgebiet
+    mit 12 sm Radius, in 1 sm Abstand von der Küste zusätzlich ein Meeresschutzgebiet.
+    Auf der Insel ist eine kleine militärische Besatzung stationiert; Anlanden ist
+    nicht erlaubt. Die staatliche Reserva marina besteht seit 1997 mit 1.650 ha; die
+    Kernzone reicht 0,5 sm um die Insel und die Untiefe Piedra Escuela, geangelt werden
+    darf nur mit der Schleppangel. Befahrens- und Ankerregeln für Yachten wurden nicht
+    ermittelt.
+
+    - **Cabo de Gata:** Der Naturpark Cabo de Gata-Níjar schließt einen Meeresstreifen
+    mit Schutzzonen ein; die staatliche Reserva marina umfasst seit 1995 rund 4.650
+    ha. Tauchen ist außerhalb der Kernzonen mit Genehmigung erlaubt. Anker- und Befahrensregeln
+    für Yachten wurden nicht ermittelt.
+
+    - Die Steilküste von Maro-Cerro Gordo östlich von Nerja ist Naturgebiet mit Meeresteil;
+    Regeln für Yachten wurden nicht ermittelt.
+
+
+    Auch hier stehen Seegraswiesen aus Posidonia oceanica unter Schutz; geankert wird
+    auf Sand.'
+- id: sec-06-04-militaerische-gebiete-und-sperrgebiete
+  path: chapters/06-sperr-und-schutzgebiete/sections/04-militaerische-gebiete-und-sperrgebiete.md
+  original: '- Die Vorlage nennt Gebiete, in denen Munition versenkt wurde: 2,7 sm
+    südöstlich von Europa Point und 8 sm südlich von Cartagena.
+
+    - Östlich der Meerenge üben häufig U-Boote.
+
+    - Cartagena ist Marinestützpunkt; für Teile des Hafens und der Zufahrt gelten
+    Beschränkungen.
+
+    - In der Bucht von Gibraltar liegen Ankerverbotsgebiete über Kabeln und vor den
+    Ölterminals.'
+- id: sec-06-05-wracks-leitungen-und-kabel
+  path: chapters/06-sperr-und-schutzgebiete/sections/05-wracks-leitungen-und-kabel.md
+  original: 'Bis 2 sm vor der Küste liegen zahlreiche gefährliche Wracks; Abwasserleitungen
+    reichen bis 0,8 sm in See. Durch die Meerenge und das Alboránmeer verlaufen viele
+    Seekabel. Ihre Lage steht in der Seekarte.
+
+
+    ### Quellen
+
+
+    - NGA, Pub. 131 (2011), 1.1, Caution (Wale, Thunfischnetze, Kabel); 2.1 und 2.2
+    (Wracks, Leitungen, Munition, Alborán) (Sektoren 1 und 2).
+
+    - MITECO, Población de orcas del Estrecho de Gibraltar y Golfo de Cádiz: https://www.miteco.gob.es/eu/biodiversidad/temas/biodiversidad-marina/habitats-especies-marinos/especies-marinas/bm_hayem_em_orcas.html
+
+    - MITECO, Pressemitteilung März 2026 zu den Interaktionen mit Orcas: https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/marzo/-disminuyen-en-espana-las-interacciones-con-orcas--excepto-en-el.html
+
+    - MITECO und MITMA, Empfehlungen an Segler bei Begegnung mit Orcas, 14.5.2024:
+    https://www.miteco.gob.es/es/prensa/ultimas-noticias/2024/mayo/miteco-y-mitma-ofrecen-recomendaciones-a-los-navegantes-en-caso-.html
+
+    - noonsite, Exclusion Zone between Cabo de Trafalgar and Punta Paloma (August
+    2021, mit Nachträgen bis Oktober 2021): https://www.noonsite.com/?p=1090455
+
+    - MAPA, Reservas marinas de España (Alborán, Cabo de Gata-Níjar), Stand 3.6.2025:
+    https://www.mapa.gob.es/es/pesca/temas/proteccion-recursos-pesqueros/reservas-marinas-de-espana/'

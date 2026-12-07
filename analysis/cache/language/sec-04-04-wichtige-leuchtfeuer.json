@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "fingerprint": "c41a899eb256aa303824cdd5abf7e9a35c80aab429bb294b7488cbe57fdd9ac6",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 92 Wörtern",
+   "quote": "| Feuer / NGA-Nr. | Position N / W | Kennung; Periode | Feuerhöhe",
+   "where": "4.4"
+  }
+ ]
+}
