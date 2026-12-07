@@ -72,6 +72,20 @@ Stand: 7. Dezember 2026. Gemeinsame redaktionelle Vorgabe für die Überblicks- 
 
 ## 7. Einreise, Schiff und Sicherheitslage
 
+
+### Leitgedanke der Einreiseübersicht: zwei praktische Hafenfragen
+
+Die Einreiseübersicht beantwortet für jede direkte Fahrt vom Abfahrtsland ins Ankunftsland zuerst genau zwei Fragen:
+
+1. Muss vor der Ausreise ein Port of Entry zum Ausklarieren angelaufen werden?
+2. Muss bei der Einreise ein Port of Entry zum Einklarieren angelaufen werden?
+
+- Die Hauptmatrix nennt je Länderpaar beide Antworten getrennt: **Ja**, **Nein** oder eine konkret benannte **Bedingung**. Ungeklärte Antworten stehen ausdrücklich als **noch zu prüfen** darin.
+- Flagge, Registrierung, Zollstatus, Staatsangehörigkeit und Aufenthaltsstatus erscheinen nur als Zusatzbedingungen, soweit sie eine dieser beiden Antworten verändern. Andere Melde-, Zoll- und Hafenpflichten werden ergänzend erläutert; aus „kein Port of Entry erforderlich“ folgt nicht „keine Formalitäten“.
+- Jede direkte länderübergreifende Etappe ist ein eigener Matrixfall. Ein weiterer Länderanlauf beginnt einen neuen Fall; Zwischenstopps sind keine zusätzliche Dimension der Hauptmatrix.
+- Eine allgemeine Pflicht „immer von Port of Entry zu Port of Entry“ wird nicht vorausgesetzt. Erforderliche Abfertigungshäfen und etwaige Vorschriften zur direkten Fahrt werden für den jeweiligen Fall belegt. Innerhalb Schengens besteht für Sportboote grundsätzlich keine solche allgemeine Hafenpflicht aus dem Schengener Grenzkodex (Anhang VI Nummer 3.2.4); besondere Kontrollen und andere Verpflichtungen bleiben gesondert zu prüfen.
+
+
 - Einreise und Aufenthalt der Personen getrennt von Zulassung, Zollstatus, Einfuhr und Abfertigung des Schiffs behandeln.
 - Staatsangehörigkeit und gegebenenfalls Aufenthaltsstatus der Crew sowie Flagge, Registrierung und Zollstatus des Schiffs nur dort unterscheiden, wo sie für die konkrete Regel relevant sind.
 - Schengen-Zugehörigkeit, EU-Mitgliedschaft und Zollgebiet nicht gleichsetzen. Die Einordnung länderübergreifend konsistent prüfen.
