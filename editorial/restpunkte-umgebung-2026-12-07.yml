@@ -59,3 +59,35 @@ befunde:
   - Schriftliche Auskunft der zuständigen Stelle für den konkreten Anlauf beziehungsweise Betrieb einholen.
   status: erledigt
   quelle: research/restpunkte-umgebung-2026-12-07.md
+- id: b-005
+  abschnitt: sec-05-03-steuern-und-abgaben
+  art: fakt
+  schweregrad: gering
+  befund: '[np-20261207-eu-grundlagen] Gemeinsame EU-Zoll- und Schengen-Grundlagen: Gemeinsame EU-Grundlagen
+    eingearbeitet und übernommen; nationale/lokale Restfragen bleiben in der verlinkten Befundliste offen.'
+  richtung: Zentralen Auftrag np-20261207-eu-grundlagen laden; Ergebnis je Band mit geprüftem Commit,
+    Datum und Belegen fortschreiben. Keine automatische Textänderung oder Übernahme.
+  status: erledigt
+  quelle: editorial/banduebergreifende-nachpruefungen.md; zentrale Kennung np-20261207-eu-grundlagen
+- id: b-006
+  abschnitt: sec-04-04-wetterberichte
+  art: fakt
+  schweregrad: gering
+  befund: '[np-20261207-spanien-wetterfunk] Spanischer Wetterfunk und NAVTEX: Veröffentlichte Wetterfunk-/NAVTEX-Pläne
+    im dargestellten Buchumfang eingearbeitet und übernommen; keine Behauptung vollständiger SAR-Prüfung.'
+  richtung: Zentralen Auftrag np-20261207-spanien-wetterfunk laden; Ergebnis je Band mit geprüftem Commit,
+    Datum und Belegen fortschreiben. Keine automatische Textänderung oder Übernahme.
+  status: erledigt
+  quelle: editorial/banduebergreifende-nachpruefungen.md; zentrale Kennung np-20261207-spanien-wetterfunk
+- id: b-007
+  abschnitt: book
+  art: fakt
+  schweregrad: wesentlich
+  befund: '[np-20261207-gibraltar-phasen] Gibraltar: Abkommens- und Zollphasen für Yachtfahrten: Zuerst
+    tatsächliche Gibraltar-/Transit-/EU-Grenzaussagen suchen. Ohne solche Aussagen als geprüft – nicht
+    betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen. Prüfkandidat; Betroffenheit
+    und Änderungsbedarf sind noch nicht am Buchtext festgestellt.'
+  richtung: Zentralen Auftrag np-20261207-gibraltar-phasen laden; Ergebnis je Band mit geprüftem Commit,
+    Datum und Belegen fortschreiben. Keine automatische Textänderung oder Übernahme.
+  status: offen
+  quelle: editorial/banduebergreifende-nachpruefungen.md; zentrale Kennung np-20261207-gibraltar-phasen
