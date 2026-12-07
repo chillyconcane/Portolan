@@ -1,6 +1,6 @@
 ---
-source_commit: 0d58162921bd92a8dddbc10b621486bd515f7d8e
-source_digest: d32be23cd51c09c77142d942f04699cfe8c129ba17008c50af9ecc6d750cdec0
+source_commit: efeefebef740414d2530502c6b2479fbf80d9dac
+source_digest: 52370a447a04d2cc410f6db7f7b11484230c0abb501314fe9112476034b0f15a
 ---
 
 # Das Revier im Überblick
@@ -20,3 +20,5 @@ Gesamtlektorat mit Korrekturfortschreibung 07.12.2026: b-003/b-004/b-005 in Kapi
 Die frühere Fehlereinstufung von „Ausrüstungsliste“ wurde als redaktionelle Präzisierung berichtigt; Fachausdruck korrekt, keine negative Auswirkung auf das Sprachurteil.
 
 Nationaler Kapitel-5-Abgleich ergänzt: sechs konkrete fachliche Restpunkte statt eines pauschalen Befunds, keine sechs neuen Sachfehler. Bestätigte Unterscheidungen zu kroatischen Befähigungen/Flagge, eNautika-Jahresverlängerung und Zoll-Ansässigkeit eingearbeitet; Gesamtprüfung weiterhin nicht vollständig möglich. Aktueller Bericht editorial/kapitel-5-nationaler-abgleich-2026-12-07.md.
+
+Kapitel 5 beginnt auf Autorenwunsch mit „Angaben ohne Gewähr“ und Hinweis auf Änderungen sowie Behördenprüfung vor der Reise; offene fachliche Befunde bleiben bestehen.

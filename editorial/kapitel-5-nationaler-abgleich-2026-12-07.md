@@ -16,3 +16,7 @@ Faktenabgleich: nicht vollständig prüfbar. Der bisher pauschale Restbefund ist
 - b-006: Bosnien und Herzegowina: zulässiges maritimes Ein-/Ausreiseverfahren und Abfertigungsstelle für fremde private Yacht nicht belegt.
 
 Offene fachliche Befunde: 6. Offene zwingende redaktionelle Befunde: 0. Kapitel insgesamt noch nicht vollständig zur Übernahme fachlich geprüft. Keine Abschlüsse, Übernahme oder Veröffentlichung.
+
+## Ergänzung auf Autorenwunsch
+
+Am Kapitelanfang „Angaben ohne Gewähr“ mit Hinweis auf mögliche Änderungen und die Prüfung bei zuständigen Behörden ergänzt. Gesamtes Kapitel einschließlich des neuen Hinweises nachgelesen; Sprache und Schlusskorrektur bestanden. Der Hinweis verändert keine Sachangabe und erledigt keine der sechs offenen fachlichen Beleglücken.

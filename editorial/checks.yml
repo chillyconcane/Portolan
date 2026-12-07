@@ -1972,3 +1972,29 @@ checks:
   report: editorial/kapitel-5-nationaler-abgleich-2026-12-07.md
   note: Nationaler Abgleich tatsächlich durchgeführt; sechs konkretisierte fachliche Restlücken statt pauschaler Vollprüfung. Gesamtes Kapitel redaktionell nachgeprüft.
   notes: 6
+- id: pr-138
+  kind: language
+  scope:
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-07'
+  result: passed
+  time: '10:42'
+  commit: efeefebef740414d2530502c6b2479fbf80d9dac
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:eb44242851d884a2
+  report: editorial/kapitel-5-nationaler-abgleich-2026-12-07.md
+  note: Autorenhinweis Angaben ohne Gewähr ergänzt; gesamtes Kapitel nachgelesen. Sechs fachliche Befunde bleiben offen.
+  notes: 6
+- id: pr-139
+  kind: proofreading
+  scope:
+  - ch-06-laender-und-formalitaeten
+  date: '2026-12-07'
+  result: passed
+  time: '10:42'
+  commit: efeefebef740414d2530502c6b2479fbf80d9dac
+  digests:
+    sec-06-01-laenderbezogener-abgleich: sha256:eb44242851d884a2
+  report: editorial/kapitel-5-nationaler-abgleich-2026-12-07.md
+  note: Autorenhinweis Angaben ohne Gewähr ergänzt; gesamtes Kapitel nachgelesen. Sechs fachliche Befunde bleiben offen.
+  notes: 6

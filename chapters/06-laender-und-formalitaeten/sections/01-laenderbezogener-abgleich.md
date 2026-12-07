@@ -25,6 +25,8 @@ Schengen-Systematik überarbeitet am 07.12.2026; Belege und Grenzen: research/ka
 
 ## Manuskript
 
+**Angaben ohne Gewähr.** Einreise-, Schiffs-, Zoll- und Hafenbestimmungen können sich ändern. Vor der Reise sind die für Crew, Schiff und Route geltenden Anforderungen bei den zuständigen Behörden zu prüfen.
+
 ### Schengen-Raum und Fahrtverlauf
 
 Italien, Slowenien und Kroatien gehören zum Schengen-Raum. Bosnien und Herzegowina, Montenegro und Albanien gehören nicht dazu. Für die Einreise der Personen an Bord sind deshalb zuerst die tatsächlich angelaufenen Länder und anschließend Staatsangehörigkeit, Aufenthaltsrecht und Reisedokumente jedes Crewmitglieds zu prüfen. Die Flagge der Yacht beantwortet diese Fragen nicht. [@src-eu-travel-non-eu-2025; @src-si-entry]
