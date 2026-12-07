@@ -1,0 +1,85 @@
+bericht: editorial/kapitel-06-pruefung-2026-12-07.md
+befunde:
+- id: b-001
+  abschnitt: sec-06-02-aegypten
+  art: fakt
+  schweregrad: blockierend
+  befund: 'Ägypten/Nordsinai: Aktuelle seewärtige Grenzen und Anordnungen nicht amtlich belegt.'
+  richtung: Aktuelle Warnnachrichten und die für die geplante Passage geltenden Sperrgebietsgrenzen beschaffen. Landseitige Reisewarnung und Handbuchabstände liefern diese Geometrie nicht.
+  frage: Welcher aktuelle amtliche Beleg bestätigt diese Angaben für den behandelten Anwendungsfall?
+  varianten:
+  - Aktuelle amtliche Veröffentlichung beschaffen und mit Datum auswerten.
+  - Schriftliche Auskunft der zuständigen Stelle beschaffen und auf Schiff, Crew und Route begrenzen.
+  status: offen
+  quelle: research/abgleich-2026-12-07.md#abschnittsbezogener-abgleich
+- id: b-002
+  abschnitt: sec-06-03-gaza-und-israel
+  art: fakt
+  schweregrad: blockierend
+  befund: 'Gaza/Israel: Aktuelle operative Sperr- und Offshore-Sicherheitszonen nicht amtlich vollständig belegt.'
+  richtung: Aktuelle Warnungen und behördliche Passageanweisungen einschließlich Plattformzonen prüfen; keine sichere12/20smGrenze aus älteren Angaben ableiten.
+  frage: Welcher aktuelle amtliche Beleg bestätigt diese Angaben für den behandelten Anwendungsfall?
+  varianten:
+  - Aktuelle amtliche Veröffentlichung beschaffen und mit Datum auswerten.
+  - Schriftliche Auskunft der zuständigen Stelle beschaffen und auf Schiff, Crew und Route begrenzen.
+  status: offen
+  quelle: research/abgleich-2026-12-07.md#abschnittsbezogener-abgleich
+- id: b-003
+  abschnitt: sec-06-04-libanon
+  art: fakt
+  schweregrad: blockierend
+  befund: 'Libanon: Heutiger Betriebs- und Zufahrtszustand möglicher Häfen nicht belastbar bestätigt.'
+  richtung: Aktuelle behördliche Hafeninformationen und Zufahrts-/Sperrhinweise belegen, besonders Bayrūt; Warnung von2024 ist keine Zustandsmeldung2026.
+  frage: Welcher aktuelle amtliche Beleg bestätigt diese Angaben für den behandelten Anwendungsfall?
+  varianten:
+  - Aktuelle amtliche Veröffentlichung beschaffen und mit Datum auswerten.
+  - Schriftliche Auskunft der zuständigen Stelle beschaffen und auf Schiff, Crew und Route begrenzen.
+  status: offen
+  quelle: research/abgleich-2026-12-07.md#abschnittsbezogener-abgleich
+- id: b-004
+  abschnitt: sec-06-06-schutzgebiete
+  art: fakt
+  schweregrad: blockierend
+  befund: 'Schutzgebiete: Aktuelle Grenzen und Yacht-Nutzungsregeln nicht vollständig amtlich belegt.'
+  richtung: Sallūm und RoshHaNiqra mit aktuellen Gebietsunterlagen bestätigen; für diese sowie PalmIslands/Tyre konkrete Befahrens-, Anker- und Landgangsregeln beschaffen. Ramsar-Ausweisung allein genügt nicht.
+  frage: Welcher aktuelle amtliche Beleg bestätigt diese Angaben für den behandelten Anwendungsfall?
+  varianten:
+  - Aktuelle amtliche Veröffentlichung beschaffen und mit Datum auswerten.
+  - Schriftliche Auskunft der zuständigen Stelle beschaffen und auf Schiff, Crew und Route begrenzen.
+  status: offen
+  quelle: research/abgleich-2026-12-07.md#abschnittsbezogener-abgleich
+- id: b-005
+  abschnitt: sec-06-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Datierte AA-Sicherheitshinweise gegen tatsächlichenAbruf abgeglichen; keine pauschaleDACH-Gleichsetzung.
+  status: erledigt
+  quelle: research/abgleich-2026-12-07.md
+- id: b-006
+  abschnitt: sec-06-03-gaza-und-israel
+  art: fakt
+  schweregrad: wesentlich
+  befund: LandseitigeWarnung von nautischerSperrgrenze getrennt; keine sichere12/20smLinie behauptet.
+  status: erledigt
+  quelle: research/abgleich-2026-12-07.md
+- id: b-007
+  abschnitt: sec-06-03-gaza-und-israel
+  art: fakt
+  schweregrad: wesentlich
+  befund: Scirè-Beleg auf3.10 korrigiert.
+  status: erledigt
+  quelle: research/abgleich-2026-12-07.md
+- id: b-008
+  abschnitt: sec-06-05-syrien
+  art: fakt
+  schweregrad: wesentlich
+  befund: Unbelegte Marine-/Betreiberberichte und Zukunftsaussagen nicht als Anlauf- oderSicherheitsnachweis verwendet.
+  status: erledigt
+  quelle: research/abgleich-2026-12-07.md
+- id: b-009
+  abschnitt: sec-06-06-schutzgebiete
+  art: fakt
+  schweregrad: wesentlich
+  befund: PalmIslands undTyre durch amtlicheRamsar-Gebietsseiten belegt; Schutzstatus nicht mit Yacht-Nutzungserlaubnis gleichgesetzt.
+  status: erledigt
+  quelle: research/abgleich-2026-12-07.md

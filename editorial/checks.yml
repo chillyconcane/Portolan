@@ -1,0 +1,1031 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: analysis:language
+  scope:
+  - ch-01-zum-gebrauch-des-buchs
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '11:03'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-01-01-ueberblick: sha256:2391ada0ea3bbdf7
+    sec-01-02-grundlage-und-stand: sha256:1ea9cf431fb5c57d
+    sec-01-03-abgrenzung: sha256:62dc9f674c12c5f4
+    sec-01-04-einheiten-und-richtungen: sha256:07268bbcdd44dc59
+    sec-01-05-ortsnamen: sha256:046403f3cf51c5a3
+    sec-01-06-was-das-buch-nicht-leistet: sha256:7255f5f3fb3bf293
+  report: analysis/language/run-001.md
+  run: run-001
+- id: pr-002
+  kind: analysis:language
+  scope:
+  - ch-02-wind-und-wetter-im-suedosten-des-mittelmeers
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '11:03'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-02-01-ueberblick: sha256:a6cc77b9a8df30eb
+    sec-02-02-aegyptens-nordkueste: sha256:bda01c4e44c09359
+    sec-02-03-chamsin: sha256:219f2a88efb9f3ab
+    sec-02-04-israel: sha256:2c1cbfa9d209158b
+    sec-02-05-libanon: sha256:2965464a10a57b39
+    sec-02-06-syrien: sha256:5c86c8702a697010
+  report: analysis/language/run-002.md
+  run: run-002
+- id: pr-003
+  kind: analysis:language
+  scope:
+  - ch-03-stroemung-und-seegang
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '11:03'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-03-01-kuestenstrom: sha256:2b5f6502d535cae2
+    sec-03-02-gezeiten-und-wasserstand: sha256:3fbf8e6d8bad68df
+    sec-03-03-das-nildelta: sha256:6bc65989f0f10a34
+    sec-03-04-seegang: sha256:97ccb42ba2673bbc
+  report: analysis/language/run-003.md
+  run: run-003
+- id: pr-004
+  kind: analysis:language
+  scope:
+  - ch-04-betonnung-karten-wetterberichte-und-funk
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '11:03'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-04-01-betonnung: sha256:ce8235589f6c0308
+    sec-04-02-landfallfeuer: sha256:56b6896cb57c0a1e
+    sec-04-03-seekarten: sha256:86500e4f25c434bd
+    sec-04-04-funk-und-meldungen: sha256:880f58ffb021f404
+    sec-04-05-wetterberichte: sha256:17e4cc6d4b93fd3c
+  report: analysis/language/run-004.md
+  run: run-004
+- id: pr-005
+  kind: analysis:language
+  scope:
+  - ch-05-formalitaeten-in-aegypten-israel-libanon-und-syrien
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '11:03'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-05-01-ueberblick: sha256:f533bf2e0777d391
+    sec-05-02-aegypten: sha256:b7bb1ebe342debe9
+    sec-05-03-israel: sha256:0189091847aabfeb
+    sec-05-04-libanon-und-syrien: sha256:2b36ddcc4c4042c4
+    sec-05-05-weiterfahrt-zwischen-den-laendern: sha256:e2bd25bd966c126a
+  report: analysis/language/run-005.md
+  run: run-005
+- id: pr-006
+  kind: analysis:language
+  scope:
+  - ch-06-sicherheitslage-sperr-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '11:03'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-06-01-ueberblick: sha256:1180e2c9ef8cdde9
+    sec-06-02-aegypten: sha256:b1c1f706e7718b68
+    sec-06-03-gaza-und-israel: sha256:0b0ab970eafc81a5
+    sec-06-04-libanon: sha256:e753fa7af3f27c8f
+    sec-06-05-syrien: sha256:ccfc156e93db086f
+    sec-06-06-schutzgebiete: sha256:60d0bc1042af5b9f
+  report: analysis/language/run-006.md
+  run: run-006
+- id: pr-007
+  kind: analysis:language
+  scope:
+  - ch-01-zum-gebrauch-des-buchs
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '11:09'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-01-01-ueberblick: sha256:011482d8165403c1
+    sec-01-02-grundlage-und-stand: sha256:1ea9cf431fb5c57d
+    sec-01-03-abgrenzung: sha256:62dc9f674c12c5f4
+    sec-01-04-einheiten-und-richtungen: sha256:cdec32d91c7146eb
+    sec-01-05-ortsnamen: sha256:0db64ddf103d953c
+    sec-01-06-was-das-buch-nicht-leistet: sha256:7255f5f3fb3bf293
+  report: analysis/language/run-007.md
+  run: run-007
+- id: pr-008
+  kind: analysis:language
+  scope:
+  - ch-02-wind-und-wetter-im-suedosten-des-mittelmeers
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '11:09'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-02-01-ueberblick: sha256:a6cc77b9a8df30eb
+    sec-02-02-aegyptens-nordkueste: sha256:edf2e1fb26432043
+    sec-02-03-chamsin: sha256:219f2a88efb9f3ab
+    sec-02-04-israel: sha256:fdfafb375f8b6281
+    sec-02-05-libanon: sha256:15c3d693491ca9e7
+    sec-02-06-syrien: sha256:5c86c8702a697010
+  report: analysis/language/run-008.md
+  run: run-008
+- id: pr-009
+  kind: analysis:language
+  scope:
+  - ch-03-stroemung-und-seegang
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '11:09'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-03-01-kuestenstrom: sha256:2b5f6502d535cae2
+    sec-03-02-gezeiten-und-wasserstand: sha256:88a431531dd5362c
+    sec-03-03-das-nildelta: sha256:0970603a713e109e
+    sec-03-04-seegang: sha256:50357215ac8fdf82
+  report: analysis/language/run-009.md
+  run: run-009
+- id: pr-010
+  kind: analysis:language
+  scope:
+  - ch-04-betonnung-karten-wetterberichte-und-funk
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '11:09'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-04-01-betonnung: sha256:ce8235589f6c0308
+    sec-04-02-landfallfeuer: sha256:957eedd6486ac867
+    sec-04-03-seekarten: sha256:8bd6623e77bcffa9
+    sec-04-04-funk-und-meldungen: sha256:04e6175ba1d49f04
+    sec-04-05-wetterberichte: sha256:d8202d26b2353ba8
+  report: analysis/language/run-010.md
+  run: run-010
+- id: pr-011
+  kind: analysis:language
+  scope:
+  - ch-05-formalitaeten-in-aegypten-israel-libanon-und-syrien
+  date: '2026-12-07'
+  result: passed
+  time: '11:09'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-05-01-ueberblick: sha256:f533bf2e0777d391
+    sec-05-02-aegypten: sha256:92ca120952beafaa
+    sec-05-03-israel: sha256:97d1a46ea4d90573
+    sec-05-04-libanon-und-syrien: sha256:b6b88fac0ec96f1f
+    sec-05-05-weiterfahrt-zwischen-den-laendern: sha256:06fcda5170cc806f
+  report: analysis/language/run-011.md
+  run: run-011
+- id: pr-012
+  kind: analysis:language
+  scope:
+  - ch-06-sicherheitslage-sperr-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed_with_notes
+  time: '11:09'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-06-01-ueberblick: sha256:1180e2c9ef8cdde9
+    sec-06-02-aegypten: sha256:b1c1f706e7718b68
+    sec-06-03-gaza-und-israel: sha256:3ea2c4aa4e1c25d1
+    sec-06-04-libanon: sha256:e753fa7af3f27c8f
+    sec-06-05-syrien: sha256:b536b91430babcfb
+    sec-06-06-schutzgebiete: sha256:bf488313d7ff2bdc
+  report: analysis/language/run-012.md
+  run: run-012
+- id: pr-013
+  kind: structure
+  scope:
+  - ch-01-zum-gebrauch-des-buchs
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-01-01-ueberblick: sha256:011482d8165403c1
+    sec-01-02-grundlage-und-stand: sha256:1ea9cf431fb5c57d
+    sec-01-03-abgrenzung: sha256:62dc9f674c12c5f4
+    sec-01-04-einheiten-und-richtungen: sha256:cdec32d91c7146eb
+    sec-01-05-ortsnamen: sha256:0db64ddf103d953c
+    sec-01-06-was-das-buch-nicht-leistet: sha256:7255f5f3fb3bf293
+  report: editorial/kapitel-01-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-014
+  kind: language
+  scope:
+  - ch-01-zum-gebrauch-des-buchs
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-01-01-ueberblick: sha256:011482d8165403c1
+    sec-01-02-grundlage-und-stand: sha256:1ea9cf431fb5c57d
+    sec-01-03-abgrenzung: sha256:62dc9f674c12c5f4
+    sec-01-04-einheiten-und-richtungen: sha256:cdec32d91c7146eb
+    sec-01-05-ortsnamen: sha256:0db64ddf103d953c
+    sec-01-06-was-das-buch-nicht-leistet: sha256:7255f5f3fb3bf293
+  report: editorial/kapitel-01-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-015
+  kind: proofreading
+  scope:
+  - ch-01-zum-gebrauch-des-buchs
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-01-01-ueberblick: sha256:011482d8165403c1
+    sec-01-02-grundlage-und-stand: sha256:1ea9cf431fb5c57d
+    sec-01-03-abgrenzung: sha256:62dc9f674c12c5f4
+    sec-01-04-einheiten-und-richtungen: sha256:cdec32d91c7146eb
+    sec-01-05-ortsnamen: sha256:0db64ddf103d953c
+    sec-01-06-was-das-buch-nicht-leistet: sha256:7255f5f3fb3bf293
+  report: editorial/kapitel-01-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-016
+  kind: story_memory
+  scope:
+  - ch-01-zum-gebrauch-des-buchs
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-01-01-ueberblick: sha256:011482d8165403c1
+    sec-01-02-grundlage-und-stand: sha256:1ea9cf431fb5c57d
+    sec-01-03-abgrenzung: sha256:62dc9f674c12c5f4
+    sec-01-04-einheiten-und-richtungen: sha256:cdec32d91c7146eb
+    sec-01-05-ortsnamen: sha256:0db64ddf103d953c
+    sec-01-06-was-das-buch-nicht-leistet: sha256:7255f5f3fb3bf293
+  report: editorial/kapitel-01-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-017
+  kind: analysis:fact_check
+  scope:
+  - ch-01-zum-gebrauch-des-buchs
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-01-01-ueberblick: sha256:011482d8165403c1
+    sec-01-02-grundlage-und-stand: sha256:1ea9cf431fb5c57d
+    sec-01-03-abgrenzung: sha256:62dc9f674c12c5f4
+    sec-01-04-einheiten-und-richtungen: sha256:cdec32d91c7146eb
+    sec-01-05-ortsnamen: sha256:0db64ddf103d953c
+    sec-01-06-was-das-buch-nicht-leistet: sha256:7255f5f3fb3bf293
+  report: editorial/kapitel-01-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-018
+  kind: quality_correction
+  scope:
+  - ch-01-zum-gebrauch-des-buchs
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-01-01-ueberblick: sha256:011482d8165403c1
+    sec-01-02-grundlage-und-stand: sha256:1ea9cf431fb5c57d
+    sec-01-03-abgrenzung: sha256:62dc9f674c12c5f4
+    sec-01-04-einheiten-und-richtungen: sha256:cdec32d91c7146eb
+    sec-01-05-ortsnamen: sha256:0db64ddf103d953c
+    sec-01-06-was-das-buch-nicht-leistet: sha256:7255f5f3fb3bf293
+  report: editorial/kapitel-01-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-019
+  kind: analysis:language
+  scope:
+  - ch-01-zum-gebrauch-des-buchs
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-01-01-ueberblick: sha256:011482d8165403c1
+    sec-01-02-grundlage-und-stand: sha256:1ea9cf431fb5c57d
+    sec-01-03-abgrenzung: sha256:62dc9f674c12c5f4
+    sec-01-04-einheiten-und-richtungen: sha256:cdec32d91c7146eb
+    sec-01-05-ortsnamen: sha256:0db64ddf103d953c
+    sec-01-06-was-das-buch-nicht-leistet: sha256:7255f5f3fb3bf293
+  report: editorial/kapitel-01-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-020
+  kind: structure
+  scope:
+  - ch-02-wind-und-wetter-im-suedosten-des-mittelmeers
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-02-01-ueberblick: sha256:a6cc77b9a8df30eb
+    sec-02-02-aegyptens-nordkueste: sha256:edf2e1fb26432043
+    sec-02-03-chamsin: sha256:219f2a88efb9f3ab
+    sec-02-04-israel: sha256:fdfafb375f8b6281
+    sec-02-05-libanon: sha256:15c3d693491ca9e7
+    sec-02-06-syrien: sha256:5c86c8702a697010
+  report: editorial/kapitel-02-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-021
+  kind: language
+  scope:
+  - ch-02-wind-und-wetter-im-suedosten-des-mittelmeers
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-02-01-ueberblick: sha256:a6cc77b9a8df30eb
+    sec-02-02-aegyptens-nordkueste: sha256:edf2e1fb26432043
+    sec-02-03-chamsin: sha256:219f2a88efb9f3ab
+    sec-02-04-israel: sha256:fdfafb375f8b6281
+    sec-02-05-libanon: sha256:15c3d693491ca9e7
+    sec-02-06-syrien: sha256:5c86c8702a697010
+  report: editorial/kapitel-02-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-022
+  kind: proofreading
+  scope:
+  - ch-02-wind-und-wetter-im-suedosten-des-mittelmeers
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-02-01-ueberblick: sha256:a6cc77b9a8df30eb
+    sec-02-02-aegyptens-nordkueste: sha256:edf2e1fb26432043
+    sec-02-03-chamsin: sha256:219f2a88efb9f3ab
+    sec-02-04-israel: sha256:fdfafb375f8b6281
+    sec-02-05-libanon: sha256:15c3d693491ca9e7
+    sec-02-06-syrien: sha256:5c86c8702a697010
+  report: editorial/kapitel-02-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-023
+  kind: story_memory
+  scope:
+  - ch-02-wind-und-wetter-im-suedosten-des-mittelmeers
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-02-01-ueberblick: sha256:a6cc77b9a8df30eb
+    sec-02-02-aegyptens-nordkueste: sha256:edf2e1fb26432043
+    sec-02-03-chamsin: sha256:219f2a88efb9f3ab
+    sec-02-04-israel: sha256:fdfafb375f8b6281
+    sec-02-05-libanon: sha256:15c3d693491ca9e7
+    sec-02-06-syrien: sha256:5c86c8702a697010
+  report: editorial/kapitel-02-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-024
+  kind: analysis:fact_check
+  scope:
+  - ch-02-wind-und-wetter-im-suedosten-des-mittelmeers
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-02-01-ueberblick: sha256:a6cc77b9a8df30eb
+    sec-02-02-aegyptens-nordkueste: sha256:edf2e1fb26432043
+    sec-02-03-chamsin: sha256:219f2a88efb9f3ab
+    sec-02-04-israel: sha256:fdfafb375f8b6281
+    sec-02-05-libanon: sha256:15c3d693491ca9e7
+    sec-02-06-syrien: sha256:5c86c8702a697010
+  report: editorial/kapitel-02-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-025
+  kind: quality_correction
+  scope:
+  - ch-02-wind-und-wetter-im-suedosten-des-mittelmeers
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-02-01-ueberblick: sha256:a6cc77b9a8df30eb
+    sec-02-02-aegyptens-nordkueste: sha256:edf2e1fb26432043
+    sec-02-03-chamsin: sha256:219f2a88efb9f3ab
+    sec-02-04-israel: sha256:fdfafb375f8b6281
+    sec-02-05-libanon: sha256:15c3d693491ca9e7
+    sec-02-06-syrien: sha256:5c86c8702a697010
+  report: editorial/kapitel-02-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-026
+  kind: analysis:language
+  scope:
+  - ch-02-wind-und-wetter-im-suedosten-des-mittelmeers
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-02-01-ueberblick: sha256:a6cc77b9a8df30eb
+    sec-02-02-aegyptens-nordkueste: sha256:edf2e1fb26432043
+    sec-02-03-chamsin: sha256:219f2a88efb9f3ab
+    sec-02-04-israel: sha256:fdfafb375f8b6281
+    sec-02-05-libanon: sha256:15c3d693491ca9e7
+    sec-02-06-syrien: sha256:5c86c8702a697010
+  report: editorial/kapitel-02-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-027
+  kind: structure
+  scope:
+  - ch-03-stroemung-und-seegang
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-03-01-kuestenstrom: sha256:2b5f6502d535cae2
+    sec-03-02-gezeiten-und-wasserstand: sha256:88a431531dd5362c
+    sec-03-03-das-nildelta: sha256:0970603a713e109e
+    sec-03-04-seegang: sha256:50357215ac8fdf82
+  report: editorial/kapitel-03-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-028
+  kind: language
+  scope:
+  - ch-03-stroemung-und-seegang
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-03-01-kuestenstrom: sha256:2b5f6502d535cae2
+    sec-03-02-gezeiten-und-wasserstand: sha256:88a431531dd5362c
+    sec-03-03-das-nildelta: sha256:0970603a713e109e
+    sec-03-04-seegang: sha256:50357215ac8fdf82
+  report: editorial/kapitel-03-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-029
+  kind: proofreading
+  scope:
+  - ch-03-stroemung-und-seegang
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-03-01-kuestenstrom: sha256:2b5f6502d535cae2
+    sec-03-02-gezeiten-und-wasserstand: sha256:88a431531dd5362c
+    sec-03-03-das-nildelta: sha256:0970603a713e109e
+    sec-03-04-seegang: sha256:50357215ac8fdf82
+  report: editorial/kapitel-03-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-030
+  kind: story_memory
+  scope:
+  - ch-03-stroemung-und-seegang
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-03-01-kuestenstrom: sha256:2b5f6502d535cae2
+    sec-03-02-gezeiten-und-wasserstand: sha256:88a431531dd5362c
+    sec-03-03-das-nildelta: sha256:0970603a713e109e
+    sec-03-04-seegang: sha256:50357215ac8fdf82
+  report: editorial/kapitel-03-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-031
+  kind: analysis:fact_check
+  scope:
+  - ch-03-stroemung-und-seegang
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-03-01-kuestenstrom: sha256:2b5f6502d535cae2
+    sec-03-02-gezeiten-und-wasserstand: sha256:88a431531dd5362c
+    sec-03-03-das-nildelta: sha256:0970603a713e109e
+    sec-03-04-seegang: sha256:50357215ac8fdf82
+  report: editorial/kapitel-03-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-032
+  kind: quality_correction
+  scope:
+  - ch-03-stroemung-und-seegang
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-03-01-kuestenstrom: sha256:2b5f6502d535cae2
+    sec-03-02-gezeiten-und-wasserstand: sha256:88a431531dd5362c
+    sec-03-03-das-nildelta: sha256:0970603a713e109e
+    sec-03-04-seegang: sha256:50357215ac8fdf82
+  report: editorial/kapitel-03-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-033
+  kind: analysis:language
+  scope:
+  - ch-03-stroemung-und-seegang
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-03-01-kuestenstrom: sha256:2b5f6502d535cae2
+    sec-03-02-gezeiten-und-wasserstand: sha256:88a431531dd5362c
+    sec-03-03-das-nildelta: sha256:0970603a713e109e
+    sec-03-04-seegang: sha256:50357215ac8fdf82
+  report: editorial/kapitel-03-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-034
+  kind: structure
+  scope:
+  - ch-04-betonnung-karten-wetterberichte-und-funk
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-04-01-betonnung: sha256:ce8235589f6c0308
+    sec-04-02-landfallfeuer: sha256:957eedd6486ac867
+    sec-04-03-seekarten: sha256:8bd6623e77bcffa9
+    sec-04-04-funk-und-meldungen: sha256:04e6175ba1d49f04
+    sec-04-05-wetterberichte: sha256:d8202d26b2353ba8
+  report: editorial/kapitel-04-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-035
+  kind: language
+  scope:
+  - ch-04-betonnung-karten-wetterberichte-und-funk
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-04-01-betonnung: sha256:ce8235589f6c0308
+    sec-04-02-landfallfeuer: sha256:957eedd6486ac867
+    sec-04-03-seekarten: sha256:8bd6623e77bcffa9
+    sec-04-04-funk-und-meldungen: sha256:04e6175ba1d49f04
+    sec-04-05-wetterberichte: sha256:d8202d26b2353ba8
+  report: editorial/kapitel-04-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-036
+  kind: proofreading
+  scope:
+  - ch-04-betonnung-karten-wetterberichte-und-funk
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-04-01-betonnung: sha256:ce8235589f6c0308
+    sec-04-02-landfallfeuer: sha256:957eedd6486ac867
+    sec-04-03-seekarten: sha256:8bd6623e77bcffa9
+    sec-04-04-funk-und-meldungen: sha256:04e6175ba1d49f04
+    sec-04-05-wetterberichte: sha256:d8202d26b2353ba8
+  report: editorial/kapitel-04-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-037
+  kind: story_memory
+  scope:
+  - ch-04-betonnung-karten-wetterberichte-und-funk
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-04-01-betonnung: sha256:ce8235589f6c0308
+    sec-04-02-landfallfeuer: sha256:957eedd6486ac867
+    sec-04-03-seekarten: sha256:8bd6623e77bcffa9
+    sec-04-04-funk-und-meldungen: sha256:04e6175ba1d49f04
+    sec-04-05-wetterberichte: sha256:d8202d26b2353ba8
+  report: editorial/kapitel-04-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-038
+  kind: analysis:fact_check
+  scope:
+  - ch-04-betonnung-karten-wetterberichte-und-funk
+  date: '2026-12-07'
+  result: incomplete
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-04-01-betonnung: sha256:ce8235589f6c0308
+    sec-04-02-landfallfeuer: sha256:957eedd6486ac867
+    sec-04-03-seekarten: sha256:8bd6623e77bcffa9
+    sec-04-04-funk-und-meldungen: sha256:04e6175ba1d49f04
+    sec-04-05-wetterberichte: sha256:d8202d26b2353ba8
+  report: editorial/kapitel-04-pruefung-2026-12-07.md
+  note: Aktuelle amtliche Beleglücken; Stand und Textfingerabdruck im Bericht.
+  notes: 1
+- id: pr-039
+  kind: quality_correction
+  scope:
+  - ch-04-betonnung-karten-wetterberichte-und-funk
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-04-01-betonnung: sha256:ce8235589f6c0308
+    sec-04-02-landfallfeuer: sha256:957eedd6486ac867
+    sec-04-03-seekarten: sha256:8bd6623e77bcffa9
+    sec-04-04-funk-und-meldungen: sha256:04e6175ba1d49f04
+    sec-04-05-wetterberichte: sha256:d8202d26b2353ba8
+  report: editorial/kapitel-04-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-040
+  kind: analysis:language
+  scope:
+  - ch-04-betonnung-karten-wetterberichte-und-funk
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-04-01-betonnung: sha256:ce8235589f6c0308
+    sec-04-02-landfallfeuer: sha256:957eedd6486ac867
+    sec-04-03-seekarten: sha256:8bd6623e77bcffa9
+    sec-04-04-funk-und-meldungen: sha256:04e6175ba1d49f04
+    sec-04-05-wetterberichte: sha256:d8202d26b2353ba8
+  report: editorial/kapitel-04-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-041
+  kind: structure
+  scope:
+  - ch-05-formalitaeten-in-aegypten-israel-libanon-und-syrien
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-05-01-ueberblick: sha256:f533bf2e0777d391
+    sec-05-02-aegypten: sha256:92ca120952beafaa
+    sec-05-03-israel: sha256:97d1a46ea4d90573
+    sec-05-04-libanon-und-syrien: sha256:b6b88fac0ec96f1f
+    sec-05-05-weiterfahrt-zwischen-den-laendern: sha256:06fcda5170cc806f
+  report: editorial/kapitel-05-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-042
+  kind: language
+  scope:
+  - ch-05-formalitaeten-in-aegypten-israel-libanon-und-syrien
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-05-01-ueberblick: sha256:f533bf2e0777d391
+    sec-05-02-aegypten: sha256:92ca120952beafaa
+    sec-05-03-israel: sha256:97d1a46ea4d90573
+    sec-05-04-libanon-und-syrien: sha256:b6b88fac0ec96f1f
+    sec-05-05-weiterfahrt-zwischen-den-laendern: sha256:06fcda5170cc806f
+  report: editorial/kapitel-05-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-043
+  kind: proofreading
+  scope:
+  - ch-05-formalitaeten-in-aegypten-israel-libanon-und-syrien
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-05-01-ueberblick: sha256:f533bf2e0777d391
+    sec-05-02-aegypten: sha256:92ca120952beafaa
+    sec-05-03-israel: sha256:97d1a46ea4d90573
+    sec-05-04-libanon-und-syrien: sha256:b6b88fac0ec96f1f
+    sec-05-05-weiterfahrt-zwischen-den-laendern: sha256:06fcda5170cc806f
+  report: editorial/kapitel-05-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-044
+  kind: story_memory
+  scope:
+  - ch-05-formalitaeten-in-aegypten-israel-libanon-und-syrien
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-05-01-ueberblick: sha256:f533bf2e0777d391
+    sec-05-02-aegypten: sha256:92ca120952beafaa
+    sec-05-03-israel: sha256:97d1a46ea4d90573
+    sec-05-04-libanon-und-syrien: sha256:b6b88fac0ec96f1f
+    sec-05-05-weiterfahrt-zwischen-den-laendern: sha256:06fcda5170cc806f
+  report: editorial/kapitel-05-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-045
+  kind: analysis:fact_check
+  scope:
+  - ch-05-formalitaeten-in-aegypten-israel-libanon-und-syrien
+  date: '2026-12-07'
+  result: incomplete
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-05-01-ueberblick: sha256:f533bf2e0777d391
+    sec-05-02-aegypten: sha256:92ca120952beafaa
+    sec-05-03-israel: sha256:97d1a46ea4d90573
+    sec-05-04-libanon-und-syrien: sha256:b6b88fac0ec96f1f
+    sec-05-05-weiterfahrt-zwischen-den-laendern: sha256:06fcda5170cc806f
+  report: editorial/kapitel-05-pruefung-2026-12-07.md
+  note: Aktuelle amtliche Beleglücken; Stand und Textfingerabdruck im Bericht.
+  notes: 5
+- id: pr-046
+  kind: quality_correction
+  scope:
+  - ch-05-formalitaeten-in-aegypten-israel-libanon-und-syrien
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-05-01-ueberblick: sha256:f533bf2e0777d391
+    sec-05-02-aegypten: sha256:92ca120952beafaa
+    sec-05-03-israel: sha256:97d1a46ea4d90573
+    sec-05-04-libanon-und-syrien: sha256:b6b88fac0ec96f1f
+    sec-05-05-weiterfahrt-zwischen-den-laendern: sha256:06fcda5170cc806f
+  report: editorial/kapitel-05-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-047
+  kind: analysis:language
+  scope:
+  - ch-05-formalitaeten-in-aegypten-israel-libanon-und-syrien
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-05-01-ueberblick: sha256:f533bf2e0777d391
+    sec-05-02-aegypten: sha256:92ca120952beafaa
+    sec-05-03-israel: sha256:97d1a46ea4d90573
+    sec-05-04-libanon-und-syrien: sha256:b6b88fac0ec96f1f
+    sec-05-05-weiterfahrt-zwischen-den-laendern: sha256:06fcda5170cc806f
+  report: editorial/kapitel-05-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-048
+  kind: structure
+  scope:
+  - ch-06-sicherheitslage-sperr-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-06-01-ueberblick: sha256:1180e2c9ef8cdde9
+    sec-06-02-aegypten: sha256:b1c1f706e7718b68
+    sec-06-03-gaza-und-israel: sha256:3ea2c4aa4e1c25d1
+    sec-06-04-libanon: sha256:e753fa7af3f27c8f
+    sec-06-05-syrien: sha256:b536b91430babcfb
+    sec-06-06-schutzgebiete: sha256:bf488313d7ff2bdc
+  report: editorial/kapitel-06-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-049
+  kind: language
+  scope:
+  - ch-06-sicherheitslage-sperr-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-06-01-ueberblick: sha256:1180e2c9ef8cdde9
+    sec-06-02-aegypten: sha256:b1c1f706e7718b68
+    sec-06-03-gaza-und-israel: sha256:3ea2c4aa4e1c25d1
+    sec-06-04-libanon: sha256:e753fa7af3f27c8f
+    sec-06-05-syrien: sha256:b536b91430babcfb
+    sec-06-06-schutzgebiete: sha256:bf488313d7ff2bdc
+  report: editorial/kapitel-06-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-050
+  kind: proofreading
+  scope:
+  - ch-06-sicherheitslage-sperr-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-06-01-ueberblick: sha256:1180e2c9ef8cdde9
+    sec-06-02-aegypten: sha256:b1c1f706e7718b68
+    sec-06-03-gaza-und-israel: sha256:3ea2c4aa4e1c25d1
+    sec-06-04-libanon: sha256:e753fa7af3f27c8f
+    sec-06-05-syrien: sha256:b536b91430babcfb
+    sec-06-06-schutzgebiete: sha256:bf488313d7ff2bdc
+  report: editorial/kapitel-06-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-051
+  kind: story_memory
+  scope:
+  - ch-06-sicherheitslage-sperr-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-06-01-ueberblick: sha256:1180e2c9ef8cdde9
+    sec-06-02-aegypten: sha256:b1c1f706e7718b68
+    sec-06-03-gaza-und-israel: sha256:3ea2c4aa4e1c25d1
+    sec-06-04-libanon: sha256:e753fa7af3f27c8f
+    sec-06-05-syrien: sha256:b536b91430babcfb
+    sec-06-06-schutzgebiete: sha256:bf488313d7ff2bdc
+  report: editorial/kapitel-06-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-052
+  kind: analysis:fact_check
+  scope:
+  - ch-06-sicherheitslage-sperr-und-schutzgebiete
+  date: '2026-12-07'
+  result: incomplete
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-06-01-ueberblick: sha256:1180e2c9ef8cdde9
+    sec-06-02-aegypten: sha256:b1c1f706e7718b68
+    sec-06-03-gaza-und-israel: sha256:3ea2c4aa4e1c25d1
+    sec-06-04-libanon: sha256:e753fa7af3f27c8f
+    sec-06-05-syrien: sha256:b536b91430babcfb
+    sec-06-06-schutzgebiete: sha256:bf488313d7ff2bdc
+  report: editorial/kapitel-06-pruefung-2026-12-07.md
+  note: Aktuelle amtliche Beleglücken; Stand und Textfingerabdruck im Bericht.
+  notes: 4
+- id: pr-053
+  kind: quality_correction
+  scope:
+  - ch-06-sicherheitslage-sperr-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-06-01-ueberblick: sha256:1180e2c9ef8cdde9
+    sec-06-02-aegypten: sha256:b1c1f706e7718b68
+    sec-06-03-gaza-und-israel: sha256:3ea2c4aa4e1c25d1
+    sec-06-04-libanon: sha256:e753fa7af3f27c8f
+    sec-06-05-syrien: sha256:b536b91430babcfb
+    sec-06-06-schutzgebiete: sha256:bf488313d7ff2bdc
+  report: editorial/kapitel-06-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-054
+  kind: analysis:language
+  scope:
+  - ch-06-sicherheitslage-sperr-und-schutzgebiete
+  date: '2026-12-07'
+  result: passed
+  time: '11:12'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-06-01-ueberblick: sha256:1180e2c9ef8cdde9
+    sec-06-02-aegypten: sha256:b1c1f706e7718b68
+    sec-06-03-gaza-und-israel: sha256:3ea2c4aa4e1c25d1
+    sec-06-04-libanon: sha256:e753fa7af3f27c8f
+    sec-06-05-syrien: sha256:b536b91430babcfb
+    sec-06-06-schutzgebiete: sha256:bf488313d7ff2bdc
+  report: editorial/kapitel-06-pruefung-2026-12-07.md
+  note: Vollständige redaktionelle Nachprüfung der Arbeitsfassung; lokale Heuristikhinweise bewertet. Kein Autorenabschluss.
+  notes: 0
+- id: pr-055
+  kind: analysis:fact_check
+  scope:
+  - ch-01-zum-gebrauch-des-buchs
+  date: '2026-12-07'
+  result: passed
+  time: '11:13'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-01-01-ueberblick: sha256:011482d8165403c1
+    sec-01-02-grundlage-und-stand: sha256:1ea9cf431fb5c57d
+    sec-01-03-abgrenzung: sha256:62dc9f674c12c5f4
+    sec-01-04-einheiten-und-richtungen: sha256:cdec32d91c7146eb
+    sec-01-05-ortsnamen: sha256:0db64ddf103d953c
+    sec-01-06-was-das-buch-nicht-leistet: sha256:7255f5f3fb3bf293
+  report: editorial/kapitel-01-pruefung-2026-12-07.md
+  note: Abschließender Gesamtstand des Prüfberichts; offene Belegpunkte nach gemeinsamer redaktioneller Nachprüfung unverändert.
+  notes: 0
+- id: pr-056
+  kind: analysis:fact_check
+  scope:
+  - ch-02-wind-und-wetter-im-suedosten-des-mittelmeers
+  date: '2026-12-07'
+  result: passed
+  time: '11:13'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-02-01-ueberblick: sha256:a6cc77b9a8df30eb
+    sec-02-02-aegyptens-nordkueste: sha256:edf2e1fb26432043
+    sec-02-03-chamsin: sha256:219f2a88efb9f3ab
+    sec-02-04-israel: sha256:fdfafb375f8b6281
+    sec-02-05-libanon: sha256:15c3d693491ca9e7
+    sec-02-06-syrien: sha256:5c86c8702a697010
+  report: editorial/kapitel-02-pruefung-2026-12-07.md
+  note: Abschließender Gesamtstand des Prüfberichts; offene Belegpunkte nach gemeinsamer redaktioneller Nachprüfung unverändert.
+  notes: 0
+- id: pr-057
+  kind: analysis:fact_check
+  scope:
+  - ch-03-stroemung-und-seegang
+  date: '2026-12-07'
+  result: passed
+  time: '11:13'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-03-01-kuestenstrom: sha256:2b5f6502d535cae2
+    sec-03-02-gezeiten-und-wasserstand: sha256:88a431531dd5362c
+    sec-03-03-das-nildelta: sha256:0970603a713e109e
+    sec-03-04-seegang: sha256:50357215ac8fdf82
+  report: editorial/kapitel-03-pruefung-2026-12-07.md
+  note: Abschließender Gesamtstand des Prüfberichts; offene Belegpunkte nach gemeinsamer redaktioneller Nachprüfung unverändert.
+  notes: 0
+- id: pr-058
+  kind: analysis:fact_check
+  scope:
+  - ch-04-betonnung-karten-wetterberichte-und-funk
+  date: '2026-12-07'
+  result: incomplete
+  time: '11:13'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-04-01-betonnung: sha256:ce8235589f6c0308
+    sec-04-02-landfallfeuer: sha256:957eedd6486ac867
+    sec-04-03-seekarten: sha256:8bd6623e77bcffa9
+    sec-04-04-funk-und-meldungen: sha256:04e6175ba1d49f04
+    sec-04-05-wetterberichte: sha256:d8202d26b2353ba8
+  report: editorial/kapitel-04-pruefung-2026-12-07.md
+  note: Abschließender Gesamtstand des Prüfberichts; offene Belegpunkte nach gemeinsamer redaktioneller Nachprüfung unverändert.
+  notes: 1
+- id: pr-059
+  kind: analysis:fact_check
+  scope:
+  - ch-05-formalitaeten-in-aegypten-israel-libanon-und-syrien
+  date: '2026-12-07'
+  result: incomplete
+  time: '11:13'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-05-01-ueberblick: sha256:f533bf2e0777d391
+    sec-05-02-aegypten: sha256:92ca120952beafaa
+    sec-05-03-israel: sha256:97d1a46ea4d90573
+    sec-05-04-libanon-und-syrien: sha256:b6b88fac0ec96f1f
+    sec-05-05-weiterfahrt-zwischen-den-laendern: sha256:06fcda5170cc806f
+  report: editorial/kapitel-05-pruefung-2026-12-07.md
+  note: Abschließender Gesamtstand des Prüfberichts; offene Belegpunkte nach gemeinsamer redaktioneller Nachprüfung unverändert.
+  notes: 5
+- id: pr-060
+  kind: analysis:fact_check
+  scope:
+  - ch-06-sicherheitslage-sperr-und-schutzgebiete
+  date: '2026-12-07'
+  result: incomplete
+  time: '11:13'
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  digests:
+    sec-06-01-ueberblick: sha256:1180e2c9ef8cdde9
+    sec-06-02-aegypten: sha256:b1c1f706e7718b68
+    sec-06-03-gaza-und-israel: sha256:3ea2c4aa4e1c25d1
+    sec-06-04-libanon: sha256:e753fa7af3f27c8f
+    sec-06-05-syrien: sha256:b536b91430babcfb
+    sec-06-06-schutzgebiete: sha256:bf488313d7ff2bdc
+  report: editorial/kapitel-06-pruefung-2026-12-07.md
+  note: Abschließender Gesamtstand des Prüfberichts; offene Belegpunkte nach gemeinsamer redaktioneller Nachprüfung unverändert.
+  notes: 4

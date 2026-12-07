@@ -2,27 +2,27 @@
 
 ## Kurzbeschreibung
 
-Sommerliche Nordwestwinde, Chamsin aus der Wüste, Winterstürme und Gewitter vor der Levanteküste, Sicht bei Staub und Dunst.
+Regionale Windmuster, sommerliche Brisen, Chamsin und winterliche Störungen von Ägypten bis Syrien.
 
 ## Ziel des Kapitels
 
-Wind und Wetter im Südosten des Mittelmeers so beschreiben, dass der Skipper den Abschnitt der Route selbst planen kann.
+Klimatologische Ortsbeschreibungen von aktuellen Wetterfenstern unterscheiden und ihre Folgen für Küstenfahrt und Hafenwahl erklären.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `revision` |
-| 2.2 | Ägyptens Nordküste | `revision` |
-| 2.3 | Chamsin | `revision` |
-| 2.4 | Israel | `revision` |
-| 2.5 | Libanon | `revision` |
-| 2.6 | Syrien | `revision` |
+| 2.1 | Überblick | `ready_for_approval` |
+| 2.2 | Ägyptens Nordküste | `ready_for_approval` |
+| 2.3 | Chamsin | `ready_for_approval` |
+| 2.4 | Israel | `ready_for_approval` |
+| 2.5 | Libanon | `ready_for_approval` |
+| 2.6 | Syrien | `ready_for_approval` |
 
 ## Kapitelstatus
 
-`in_progress`
+`ready_for_approval`
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Als Sachkapitel des Überblicksbands überarbeitet. Quellenabgleich und Prüfbericht vom 7. Dezember 2026 liegen vor. Zur Autorenprüfung vorbereitet; keine Abschnitts- oder Kapitelfreigabe erteilt.

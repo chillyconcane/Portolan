@@ -1,0 +1,21 @@
+{
+ "kind": "language",
+ "scope": "1",
+ "run": "run-007",
+ "created_at": "2026-12-07T11:09:38+00:00",
+ "result_digest": "aec5a96636ee073be105fda6444d2fba98ec517ad73185a9a552236c68eedff2",
+ "items": [
+  {
+   "kind": "same_start",
+   "text": "3 Sätze hintereinander beginnen mit „Die“",
+   "quote": "Die nautische Grundlage bilden die Sektoren 2 und 3 der NGA-Publikation 132.",
+   "where": "1.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Preface“ 3× innerhalb von 80 Wörtern",
+   "quote": "Preface",
+   "where": "1.2"
+  }
+ ]
+}

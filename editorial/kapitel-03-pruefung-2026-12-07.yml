@@ -1,0 +1,23 @@
+bericht: editorial/kapitel-03-pruefung-2026-12-07.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-02-gezeiten-und-wasserstand
+  art: fakt
+  schweregrad: wesentlich
+  befund: Höhen über Kartennull nicht als Tidenhub behandelt; Latakia-Zahl wegen unklaren Begriffs nicht als Hub übernommen.
+  status: erledigt
+  quelle: research/abgleich-2026-12-07.md
+- id: b-002
+  abschnitt: sec-03-03-das-nildelta
+  art: fakt
+  schweregrad: wesentlich
+  befund: Küstenstrom, Barren und Deltaerosion belegt und örtlich begrenzt;31m/Jahr nicht als heutigeBarrenvermessung ausgegeben.
+  status: erledigt
+  quelle: research/abgleich-2026-12-07.md
+- id: b-003
+  abschnitt: sec-03-04-seegang
+  art: fakt
+  schweregrad: wesentlich
+  befund: Brandung am CapeCarmel auf3.8 bezogen; Grammatik in3.3 berichtigt.
+  status: erledigt
+  quelle: research/abgleich-2026-12-07.md

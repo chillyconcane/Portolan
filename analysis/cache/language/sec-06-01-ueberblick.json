@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "fingerprint": "f3d8fd1f22613ea21371cae204118834097e55a5864b59a5bb778d84bce7d86e",
+ "model": null,
+ "items": [
+  {
+   "kind": "same_start",
+   "text": "3 Sätze hintereinander beginnen mit „Für“",
+   "quote": "Für Ägypten bestand eine Teilreisewarnung, unter anderem für den Nordsinai.",
+   "where": "6.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Reisen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Dezember 2026 warnte das Auswärtige Amt vor Reisen nach Syrien und in den Gazastreifen.",
+   "where": "6.1"
+  }
+ ]
+}

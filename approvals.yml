@@ -1,1 +1,289 @@
-entries: []
+entries:
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-01-02-grundlage-und-stand
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-01-03-abgrenzung
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-01-04-einheiten-und-richtungen
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-01-05-ortsnamen
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-01-06-was-das-buch-nicht-leistet
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-02-02-aegyptens-nordkueste
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-02-03-chamsin
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-02-04-israel
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-02-05-libanon
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-02-06-syrien
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-03-01-kuestenstrom
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-03-02-gezeiten-und-wasserstand
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-03-03-das-nildelta
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-03-04-seegang
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-04-01-betonnung
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-04-02-landfallfeuer
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-04-03-seekarten
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-04-04-funk-und-meldungen
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-04-05-wetterberichte
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-05-01-ueberblick
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-05-02-aegypten
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-05-03-israel
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-05-04-libanon-und-syrien
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-05-05-weiterfahrt-zwischen-den-laendern
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-06-01-ueberblick
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-06-02-aegypten
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-06-03-gaza-und-israel
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-06-04-libanon
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-06-05-syrien
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'
+- kind: writing
+  id: sec-06-06-schutzgebiete
+  action: granted
+  at: '2026-12-07T10:49:18.518835+00:00'
+  by: ploeffler
+  commit: 5d2556a4dddac0d55647a4309880549c351d5749
+  note: 'Ausdrückliche Schreibgenehmigung im Chat zur Ausarbeitung und Vorbereitung
+    auf den Abschluss des gesamten Bands. Eigentümerdelegation verifiziert: PR 1074,
+    Review 6218839276.'

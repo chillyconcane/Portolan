@@ -2,10 +2,10 @@
 id: sec-01-02-grundlage-und-stand
 number: '1.2'
 title: Grundlage und Stand
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,29 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Alter, Geltungsbereich und Grenzen der tatsächlich benutzten Quellen offenlegen.
 
 ## Kurzbeschreibung
 
-Aufbau des Buchs, Vorlage Pub. 132 (Stand 2011), Umgang mit Quellen und Ständen, Abgrenzung zu den Bänden Lykien und Zypern sowie Tunesien und Libyen.
+Pub. 132 mit Berichtigungsstand April 2024, Pub. 140 von 2017, List of Lights November 2025 und datierte Behördenauskünfte.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 1.2. Prüfbericht: `editorial/kapitel-01-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Für den Abgleich der ägyptischen und levantinischen Küste liegt eine jüngere Fassung von Pub. 132 vor.
+Die nautischen Beschreibungen wurden mit *Sailing Directions (Enroute) Eastern Mediterranean*, Pub. 132 der National Geospatial-Intelligence Agency (NGA), 16. Auflage 2020, abgeglichen. Die vorliegende PDF-Fassung ist laut Vorwort bis zum 6. April 2024 einschließlich Notice to Mariners 14/2024 berichtigt. Der Auflagentitel „2020“ und der Berichtigungsstand „2024“ bezeichnen verschiedene Dinge. [@src-nga-pub132-2020-stand2024, Preface]
 
-Vorliegende Abgleichsausgabe:
-- NGA, Pub. 132, *Sailing Directions (Enroute) Eastern Mediterranean*, 16. Auflage 2020, berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024 [@src-nga-pub132-2020-stand2024, Preface, S. II].
+Für die übergeordnete Planung liegt außerdem Pub. 140, *Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas*, 16. Auflage 2017, berichtigt bis 1. September 2018, vor. Diese Ausgabe belegt ältere Zusammenhänge und Verfahren; sie bestätigt keine Einreisevorschrift für 2026. Die Landfallfeuer in Abschnitt 4.2 wurden mit Pub. 113, *List of Lights, Radio Aids and Fog Signals*, Ausgabe November 2025, Informationsstand 15. November 2025, abgeglichen. [@src-nga-pub140-2017-stand2018, Preface; @src-nga-lol113-2025-11, Preface]
 
-**Bearbeitungsstand:** Die neueren Ausgaben stehen zum Abgleich bereit; die Einzelangaben sind noch nicht vollständig neu geprüft. „Stand 2011“ bezeichnet weiterhin ältere, nicht neu bestätigte Angaben. Das Leuchtfeuerverzeichnis Pub. 113 wird in der Ausgabe 2011 verwendet.
+Die ursprüngliche Textgrundlage von 2011 bleibt Teil der Entstehungsgeschichte. Wo ein alter Einzelwert in der jüngeren Handbuchfassung bestätigt ist, nennt der Beleg diese Fassung. Unbestätigte Gebühren, Kontakte und Verfahrensangaben werden nicht als geltende Vorschrift ausgegeben. Die Reise- und Sicherheitshinweise des Auswärtigen Amts wurden am 7. Dezember 2026 gelesen; sie betreffen deutsche Staatsangehörige und ersetzen keine nationale Hafenanweisung. [@src-aa-eg-2026; @src-aa-il-2026; @src-aa-lb-2026; @src-aa-sy-2026]
 
-**Bisherige Textgrundlage:**
-
-Hauptquelle ist das Seehandbuch Pub. 132 der US-amerikanischen National Geospatial-Intelligence Agency (NGA), *Sailing Directions (Enroute) Eastern Mediterranean*, 13. Auflage 2011, berichtigt bis zum 22. Januar 2011 (Notice to Mariners Nr. 4/2011). Ägypten steht dort in Sektor 2, Israel, der Libanon und Syrien in Sektor 3. Für die Leuchtfeuer dient Pub. 113, *List of Lights, Radio Aids and Fog Signals*, Ausgabe 2011 (Stand 27. August 2011), als Vorlage.
-
-Beide Werke richten sich an die Berufsschifffahrt. Ölterminals, Lotsenpflicht und Meldefristen für Tanker nehmen dort viel Raum ein, Marinas und Ankerbuchten für Yachten kaum. Wo die Vorlage zu Sportbooten schweigt, stützt sich das Buch auf eigene Recherche und sagt das.
-
-Das Revier hat sich seit 2011 stärker verändert als die meisten anderen Gewässer der Reihe. Häfen wurden gebaut oder erweitert, Grenzen und Sperrgebiete verschoben, die Lage in Gaza, im Libanon und in Syrien hat sich mehrfach grundlegend gewandelt. Jede Angabe zu Einreise, Sperrgebieten und Sicherheitslage gilt deshalb erst, wenn sie mit aktueller Quelle und Datum belegt ist. Bis dahin steht im Text der Vermerk „QUELLE PRÜFEN“; Angaben, die nur aus der Vorlage stammen, tragen den Zusatz „Stand 2011“. Was sich bei der Nachrecherche nicht belegen ließ, ist als „nicht ermittelt“ gekennzeichnet, alle übrigen Angaben nennen Quelle und Datum.
+Ein Datum an einer Quelle beschreibt ihren Informationsstand oder den Abruf, keine Zusicherung fortdauernder Gültigkeit. Laufende Nachrichten für Seefahrer, nautische Warnnachrichten und örtliche Anordnungen können jede ältere Beschreibung überholen.

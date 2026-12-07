@@ -5,7 +5,7 @@ title: Syrien
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,18 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Syrien als sicherheitsbedingt nicht verlässlich planbares Yachtziel einordnen.
 
 ## Kurzbeschreibung
 
-Militärische Sperrgebiete, Seeblockade vor Gaza, Reisewarnungen, Bohrinseln und Gasfelder vor der Küste, Schutzgebiete.
+Reisewarnung, eingeschränkte konsularische Hilfe und ältere nautische Gefahrenhinweise.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 6.5. Prüfbericht: `editorial/kapitel-06-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Vor Bāniyās und Ṭarṭūs liegen Ölterminals mit Ankerverbotszonen; vor Bāniyās rät die Vorlage wegen großer Wassertiefen ohnehin davon ab, seewärts der Liegeplätze zu ankern. In den Zufahrten von Ṭarṭūs und Al-Lādhiqīya liegen mehrere, teils gefährliche Wracks (Stand 2011).
+Beim Abruf am 7. Dezember 2026 bestand eine Reisewarnung für ganz Syrien. Das Auswärtige Amt beschrieb erhebliche Sicherheitsrisiken und nur äußerst eingeschränkte konsularische Hilfe. Für deutsch-syrische Doppelstaater weist es auf zusätzliche Grenzen konsularischer Unterstützung hin. Eine vermeintlich ruhige Lage an einem einzelnen Hafen beseitigt diese Einschränkungen nicht. [@src-aa-sy-2026, Aktuelles; Sicherheit; Einreise und Zoll]
 
-Für Syrien gilt eine Reisewarnung. In Ṭarṭūs liegen seit September 2026 wieder russische Kriegsschiffe; ein Pier bleibt nach einem Abkommen von 2026 der russischen Marine (Enab Baladi, September 2026; Maritime Executive, 15.7.2026). Ob Yachten syrische Häfen heute anlaufen dürfen und welche Sperrgebiete an der Küste gelten, ist nicht ermittelt.
+Die nautischen Beschreibungen der NGA bleiben als Hintergrund nützlich: Bei Ṭarṭūs und Bāniyās liegen Hafen- und Terminalanlagen mit Rohrleitungen und örtlichen Ankerbeschränkungen. In den Zufahrten sind gefährliche Wracks beschrieben. Vor Bāniyās warnt das Handbuch zusätzlich vor zum Ankern ungeeigneten großen Tiefen seewärts der Offshore-Liegeplätze. Für Al-Lādhiqīya sind winterliche Wetterlagen genannt, die den Hafen unzugänglich machen können. [@src-nga-pub132-2020-stand2024, Abs. 3.22–3.25]
+
+Diese bis April 2024 berichtigten Angaben sind kein Nachweis des aktuellen Zustands nach weiteren politischen und militärischen Veränderungen. Die Anwesenheit einzelner Schiffe oder die Tätigkeit eines Hafenbetreibers beantwortet weder die Frage nach einer verfügbaren Yacht-Einreiseabfertigung noch nach aktuell befahrbaren Zufahrten.
+
+Eine praktisch nutzbare, amtlich bestätigte Anlaufmöglichkeit für ausländische Yachten ist im vorliegenden Abgleich nicht belegt. Syrische Häfen sind daher keine verlässlich eingeplanten Versorgungs- oder Ausweichpunkte einer Route.

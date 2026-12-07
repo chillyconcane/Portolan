@@ -2,10 +2,10 @@
 id: sec-03-04-seegang
 number: '3.4'
 title: Seegang
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,24 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Windsee, Dünung und Brandung bei der Hafenwahl zusammenführen.
 
 ## Kurzbeschreibung
 
-Küstenstrom gegen den Uhrzeigersinn, flache Schwemmfächer vor dem Nildelta, Brandung und Grundsee vor den offenen Küsten.
+Auflandige Belastung, nachlaufender Schwell und die begrenzte Übertragbarkeit örtlicher Wellenbeobachtungen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 3.4. Prüfbericht: `editorial/kapitel-03-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Der Seegang folgt im Revier fast immer dem Wind. Westlich von Alexandria übersteigen die Wellen am Terminal von El Ḥamrāʾ selten 2,4 m. Frischer Nordwind baut im Außenhafen von Alexandria eine kurze See auf; starker Nordwestwind versetzt quer über die Hafeneinfahrt nach N. Vor Ḥefa brechen die Seen bei schlechtem Wetter überall dort, wo das Wasser weniger als 5 m tief ist. Winterliche Starkwinde auf die Küste bringen in Bayrūt und Al-Lādhiqīya schweren Schwell bis in die Häfen.
+Im Revier erzeugen auflandige Winde Windsee und können Dünung gegen die Küste laufen lassen. Dünung kann jedoch aus einem entfernten Windfeld stammen oder nach dem Abflauen des örtlichen Winds fortbestehen. Für die Hafenwahl sind deshalb Wind und Dünung getrennt zu beurteilen.
 
-Die niedrige Küste zwischen Būr Saʿīd und El ʿArīsh ist von Untiefen gesäumt und sollte weiträumig umfahren werden. Westlich von Alexandria reichen Riffe und Bänke im Khalīj al-ʿArab bis 5 sm vor die Küste; die Vorlage rät der Berufsschifffahrt, dort außerhalb der 50-m-Linie zu bleiben.
+Die NGA beschreibt mehrere typische Belastungen: kurze See bei Nordwind im Außenhafen von Alexandria, schweren Winterschwell bis in die Hafenbecken von Bayrūt und zeitweise unzugängliche Verhältnisse bei Al-Lādhiqīya. Für die Riffe nordwestlich und nördlich von Cape Carmel bei Ḥefa beschreibt die NGA schwere Brandung über Tiefen unter 5 m bereits bei mäßigem Wetter. Diese örtliche Beobachtung definiert keine Tiefengrenze, außerhalb derer Seen nicht brechen könnten. [@src-nga-pub132-2020-stand2024, Abs. 2.11, 3.8, 3.15 und 3.25]
 
-### Quellen
+Auch die für El Ḥamrāʾ genannten gewöhnlichen Wellenhöhen bis 2,4 m taugen nicht als Belastungsgrenze für die ganze Küste. Die Frage ist, welcher Seegang die konkrete Einfahrt und den Liegeplatz erreicht. Ein Molenbecken kann hinter einer schwierigen Einfahrt liegen; ein sicher erreichbares Becken kann wiederum unter starkem Schwell leiden. [@src-nga-pub132-2020-stand2024, Abs. 2.9]
 
-- NGA, Pub. 132 (2011), 2.7 Khalij al’Arab, 2.8 El Hamra, 2.9 Sidi Kerir, 2.10 Al Iskandariyah, 2.15 River Nile, 2.16 Masabb Rashid, 2.19 Masabb Dumyat, 2.21 Bight of Diba, 2.22 Bur Sa’id, 2.23 Bur Sa’id bis Al’Arish.
-- NGA, Pub. 132 (2011), 3.1 General Remarks, 3.2 Tall Rafah, 3.3 Ashkelon, 3.4 Ashdod, 3.10 Haifa, 3.13 Sidon, 3.15 Bayrut, 3.19 Tarabulus, 3.24 Al Ladhiqiyah, Tides—Currents.
-- Kholeif, S.; Ali, E.: Erosion am Vorsprung von Rosetta (Abstract OOS2025-239), One Ocean Science Congress, 25.3.2025. https://meetingorganizer.copernicus.org/OOS2025/OOS2025-239.html, abgerufen 3.12.2026.
+Vor der niedrigen Deltaküste kommen wandernde Barren hinzu. Westlich von Alexandria reichen im Khalīj al-ʿArab Riffe und Bänke weit seewärts. Die Empfehlung der NGA an die Berufsschifffahrt, dort außerhalb der 50-m-Linie zu bleiben, ist als Hinweis auf diese ausgedehnten Gefahren zu lesen. Sie ersetzt weder die für eine Yacht passende Route noch eine behördlich vorgeschriebene Küstenroute. [@src-nga-pub132-2020-stand2024, Abs. 2.8]

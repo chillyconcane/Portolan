@@ -5,7 +5,7 @@ title: Weiterfahrt zwischen den Ländern
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,26 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Die gesamte Hafenfolge auf rechtliche und praktische Vereinbarkeit prüfen.
 
 ## Kurzbeschreibung
 
-Einklarieren, Agenten, Visa, Hafenbehörden und Gebühren je Land; Einschränkungen bei der Weiterfahrt zwischen den Ländern.
+Voraufenthalte, nächster Hafen, Ausklarierung und Grenzen eines Zwischenstopps in einem Drittland.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 5.5. Prüfbericht: `editorial/kapitel-05-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Zwischen Israel einerseits und dem Libanon und Syrien andererseits bestehen keine normalen Beziehungen, und die Seegrenzen werden militärisch überwacht. Für Yachten ist die direkte Fahrt zwischen Israel und dem Libanon in beiden Richtungen ausgeschlossen; auch nach einem libanesischen Hafen darf der nächste Hafen nicht in Israel liegen (noonsite). Wer beide Länder besuchen will, fährt über Zypern.
+Eine Hafenfolge ist für jedes Land einzeln zu prüfen. Dazu gehören die vorher besuchten Länder, die Herkunft des Schiffs, Staatsangehörigkeiten und gegebenenfalls Doppelstaatsangehörigkeiten der Crew sowie der beabsichtigte nächste Hafen. Die Einreisehinweise der vier Länder enthalten unterschiedliche Voraussetzungen; eine allgemeine Erlaubnis zur Verbindung aller Küsten des Reviers lässt sich daraus nicht ableiten. [@src-aa-eg-2026; @src-aa-il-2026; @src-aa-lb-2026; @src-aa-sy-2026, jeweils Einreise und Zoll]
 
-Israel stempelt keine Pässe mehr, sondern gibt eine Einreisekarte aus, die beim Pass bleibt (noonsite, Stand 2021). Für Syrien galt 2008, dass ein früherer Aufenthalt in Israel die Einreise verhindert, ob mit oder ohne Stempel. Ob diese Regel heute noch gilt, ist nicht ermittelt, und eine amtliche Bestätigung der Weiterreiseregeln liegt für keines der Länder vor.
+Besonders kritisch sind Verbindungen zwischen Israel einerseits und dem Libanon oder Syrien andererseits. Ein Zwischenstopp auf Zypern beseitigt weder den tatsächlichen Voraufenthalt noch mögliche Beschränkungen für Schiff und Crew. Auch ein fehlender Passstempel beweist nicht, dass ein Aufenthalt rechtlich ohne Bedeutung wäre. Der aktuelle amtliche Abgleich der konkreten Weiterreiseregeln ist noch offen.
 
-### Quellen
+Vor dem Auslaufen müssen Ausklarierung, nächster zugelassener Einreisehafen und die dort verlangten Vorabmeldungen zusammenpassen. Eine verspätete Ankunft kann andere Auswirkungen haben als eine geänderte Route; beides ist mit der jeweils zuständigen Stelle zu klären. Falls das nächste Ziel nicht mehr anlaufbar ist, muss ein rechtlich und nautisch erreichbarer Ausweichhafen bestehen.
 
-- NGA, Pub. 132 (2011), 2.1 Regulations (Ägypten); 3.1 Regulations (Israel, Libanon, Syrien); 3.9 Mifraz Haifa, 3.13 Sidon, 3.15 Bayrut, 3.19 Tarabulus, 3.21 Tartus, 3.22 Baniyas, Regulations und Caution.
-- Verkehrsministerium Israel: Mitteilung an Bootsfahrer 037/2026, Ein- und Ausreise aus Israel (28.2.2026, aktualisiert). https://www.gov.il, abgerufen 3.12.2026.
-- noonsite: Egypt, Formalities (Stand 2021/2022) und Port Said, Clearance (Juli 2025); Israel, Formalities und Immigration (2021); Lebanon, Beirut Clearance (2023), Restrictions (2010), General Info und Security (2023/2025); Syria, Formalities (2018) und „How to visit Syria by boat“ (2008/2019). https://www.noonsite.com, abgerufen 3.12.2026.
-- CruisersWiki: Israel. https://www.cruiserswiki.org/wiki/Israel, abgerufen 3.12.2026.
-- Maritime Executive: Syrians outline future Russian port presence in Tartus (15.7.2026). https://maritime-executive.com, abgerufen 3.12.2026.
+Für eine belastbare Vorbereitung sind Antworten zu Datum, Schiff und Crew schriftlich festzuhalten. Die Bestätigung einer Marina reicht nur für deren eigenen Zuständigkeitsbereich. Widersprechen sich Hafen, Agent und Grenzbehörde, darf daraus nicht durch Auswahl der bequemsten Auskunft eine vermeintliche Freigabe entstehen.

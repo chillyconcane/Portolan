@@ -1,0 +1,27 @@
+{
+ "kind": "language",
+ "scope": "4",
+ "run": "run-010",
+ "created_at": "2026-12-07T11:09:39+00:00",
+ "result_digest": "3392ffc7dd80e3a7755592f5627ff664a8cc37c43f237eb30c92487fa78d9221",
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 148 Wörtern",
+   "quote": "| Feuer / NGA-Nr. | Position N / E | Kennung; Periode | Tragweite",
+   "where": "4.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„zeitweilig“ 4× innerhalb von 80 Wörtern",
+   "quote": "zeitweilig",
+   "where": "4.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„gelöscht“ 4× innerhalb von 80 Wörtern",
+   "quote": "gelöscht",
+   "where": "4.2"
+  }
+ ]
+}

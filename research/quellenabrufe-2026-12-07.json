@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-07",
+  "requests": [
+    {
+      "id": "iala-pdf",
+      "url": "https://www.iala.int/product/r1001/?download=true",
+      "status": 200,
+      "final_url": "https://www.iala.int/product/r1001/?download=true",
+      "bytes": 1836975,
+      "sha256": "2e085b09d226747ed50162a7977674979f95a3bd4f502a696161d9901db1b115",
+      "text_chars": 77083,
+      "content_result": "content read"
+    },
+    {
+      "id": "aa-eg",
+      "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/aegyptensicherheit-212622",
+      "status": 200,
+      "final_url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/aegyptensicherheit-212622",
+      "bytes": 162999,
+      "sha256": "fdcfc74986b4fc3b32d3d3dbf5b7de68f80a1831938d62f32db17725ef6818b5",
+      "text_chars": 50338,
+      "content_result": "content read"
+    },
+    {
+      "id": "aa-il",
+      "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/israelsicherheit-203814",
+      "status": 200,
+      "final_url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/israelsicherheit-203814",
+      "bytes": 163443,
+      "sha256": "804915ee8fe0f493941d444bb76af54750289fd2663bc5c5eabaa83867f7baf4",
+      "text_chars": 47296,
+      "content_result": "content read"
+    },
+    {
+      "id": "aa-lb",
+      "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/libanonsicherheit-204048",
+      "status": 200,
+      "final_url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/libanonsicherheit-204048",
+      "bytes": 153609,
+      "sha256": "43d09099b7f3e5bf5dbad848d4546b2df337437e82599eec64a60c8c7521bbaf",
+      "text_chars": 44861,
+      "content_result": "content read"
+    },
+    {
+      "id": "aa-sy",
+      "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/syriensicherheit-204278",
+      "status": 200,
+      "final_url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/syriensicherheit-204278",
+      "bytes": 138784,
+      "sha256": "1109934f03c9c151af6dd87d9b1de513fdf70736e02ce7098a3af33fe8deaaa6",
+      "text_chars": 32453,
+      "content_result": "content read"
+    },
+    {
+      "id": "khamsin",
+      "url": "https://www.essl.org/ECSS/2007/abs/07-Climatology/1177945942el-ashmawy.pdf",
+      "status": 200,
+      "final_url": "https://www.essl.org/ECSS/2007/abs/07-Climatology/1177945942el-ashmawy.pdf",
+      "bytes": 146210,
+      "sha256": "de89bb47097b13c5f72be76883ff024dde80af37c979c5bfcb3de89d877e5bc2",
+      "text_chars": 11086,
+      "content_result": "content read"
+    },
+    {
+      "id": "delta-erosion",
+      "url": "https://meetingorganizer.copernicus.org/OOS2025/OOS2025-239.html",
+      "status": 200,
+      "final_url": "https://meetingorganizer.copernicus.org/OOS2025/OOS2025-239.html",
+      "bytes": 142218,
+      "sha256": "dae62755e1c5dc8d5e4f04d073fc3b68b7c9c3be491c68f0f502baf950721b66",
+      "text_chars": 3966,
+      "content_result": "content read"
+    },
+    {
+      "id": "cyprus-marine",
+      "url": "https://www.dom.org.cy/FORECAST/sea_state.html",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "content_result": "not read"
+    },
+    {
+      "id": "eams",
+      "url": "https://www.eams.gov.eg/",
+      "status": 200,
+      "final_url": "https://www.eams.gov.eg/",
+      "bytes": 14357,
+      "sha256": "66e8671c71070d71568d7e2b9b692e241ccb6e52ed90616b85482c192e022037",
+      "text_chars": 39,
+      "content_result": "shell only: application title; no navigational warning or yacht procedure"
+    },
+    {
+      "id": "il-maritime",
+      "url": "https://www.gov.il/en/departments/israel_shipping_authority/govil-landing-page",
+      "error": "HTTP Error 403: Forbidden",
+      "content_result": "not read"
+    },
+    {
+      "id": "il-yacht-arrival",
+      "url": "https://www.gov.il/en/service/entry_to_israel_with_a_yacht",
+      "error": "HTTP Error 403: Forbidden",
+      "content_result": "not read"
+    },
+    {
+      "id": "iala",
+      "url": "https://www.iala.int/product/maritime-buoyage-system/",
+      "error": "HTTP Error 404: Not Found",
+      "content_result": "not read"
+    },
+    {
+      "id": "rac-spa",
+      "url": "https://www.rac-spa.org/spami",
+      "error": "HTTP Error 404: Not Found",
+      "content_result": "not read"
+    },
+    {
+      "id": "iho-navarea",
+      "url": "https://iho.int/en/wwnws",
+      "status": 200,
+      "final_url": "https://iho.int/en/wwnws",
+      "bytes": 1323,
+      "sha256": "d27b15d5e79c7fc940c6d8df63e9ccdd4949eae1d9db415355e60ab2c4073b1b",
+      "text_chars": 240,
+      "content_result": "blocked: JavaScript/cookie challenge; no report content"
+    },
+    {
+      "id": "egypt-visa",
+      "url": "https://visa2egypt.gov.eg/eVisa/Home",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "content_result": "not read"
+    },
+    {
+      "id": "il-eta",
+      "url": "https://israel-entry.piba.gov.il/",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "content_result": "not read"
+    },
+    {
+      "id": "rac-root",
+      "url": "https://www.rac-spa.org/",
+      "status": 200,
+      "final_url": "https://www.rac-spa.org/",
+      "bytes": 4189,
+      "sha256": "3d6cf2fed05ee1b6a66e0f56a038096722b6c3bd96e271c323ad7470c89765f5",
+      "text_chars": 197,
+      "content_result": "relocation notice only; new host blocked"
+    },
+    {
+      "id": "spami",
+      "url": "https://www.rac-spa.org/spami_list",
+      "error": "HTTP Error 404: Not Found",
+      "content_result": "not read"
+    },
+    {
+      "id": "iala-r1001",
+      "url": "https://www.iala.int/product/r1001/",
+      "status": 200,
+      "final_url": "https://www.iala.int/product/r1001/",
+      "bytes": 157120,
+      "sha256": "9a89fd0035a45b276a550c30aa190073635fd188c7298d3d89505655d9683cb6",
+      "text_chars": 1625,
+      "content_result": "content read"
+    },
+    {
+      "id": "iho-2024",
+      "url": "https://iho.int/uploads/user/Inter-Regional%20Coordination/WWNWS/WWNWS16/WWNWS16_3_2_1_III_Self_Assessment.pdf",
+      "status": 200,
+      "final_url": "https://iho.int/uploads/user/Inter-Regional%20Coordination/WWNWS/WWNWS16/WWNWS16_3_2_1_III_Self_Assessment.pdf",
+      "bytes": 1323,
+      "sha256": "d27b15d5e79c7fc940c6d8df63e9ccdd4949eae1d9db415355e60ab2c4073b1b",
+      "text_chars": 240,
+      "content_result": "blocked: JavaScript/cookie challenge; no report content"
+    },
+    {
+      "id": "eams-en",
+      "url": "https://www.eams.gov.eg/en",
+      "error": "HTTP Error 404: Not Found",
+      "content_result": "not read"
+    },
+    {
+      "id": "il-notices",
+      "url": "https://www.gov.il/he/departments/dynamiccollectors/notices-to-mariners",
+      "error": "HTTP Error 403: Forbidden",
+      "content_result": "not read"
+    },
+    {
+      "id": "lb-security",
+      "url": "https://www.general-security.gov.lb/en/posts/38",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "content_result": "not read"
+    },
+    {
+      "id": "spa-new",
+      "url": "https://www.spa-rac.org/",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "content_result": "not read"
+    },
+    {
+      "id": "ramsar-palm",
+      "url": "https://rsis.ramsar.org/ris/1079",
+      "status": 200,
+      "final_url": "https://rsis.ramsar.org/ris/1079",
+      "bytes": 15277,
+      "sha256": "db4083d0db7c0525b2c7e6c20e5a878b6adc052b530113ac195a3532e3d561c2",
+      "text_chars": 2597,
+      "content_result": "content read"
+    },
+    {
+      "id": "ramsar-tyre",
+      "url": "https://rsis.ramsar.org/ris/980",
+      "status": 200,
+      "final_url": "https://rsis.ramsar.org/ris/980",
+      "bytes": 14947,
+      "sha256": "70893016bccab51391b132646f441c2f4892cd85dcd0acb43518c81d3c5b5fa5",
+      "text_chars": 1910,
+      "content_result": "content read"
+    },
+    {
+      "id": "wmo-iii",
+      "url": "https://wwmiws.wmo.int/index.php/metareas/display/3",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "content_result": "not read"
+    },
+    {
+      "id": "austria-eg",
+      "url": "https://www.bmeia.gv.at/reise-services/reiseinformation/land/aegypten",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "content_result": "not read"
+    },
+    {
+      "id": "schweiz-eg",
+      "url": "https://www.eda.admin.ch/eda/de/home/vertretungen-und-reisehinweise/aegypten/reisehinweise-fueraegypten.html",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "content_result": "not read"
+    },
+    {
+      "id": "search-il",
+      "url": "https://www.google.com/search?q=site%3Agov.il+%22037%2F2026%22",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "content_result": "not read"
+    },
+    {
+      "id": "search-eg",
+      "url": "https://www.google.com/search?q=site%3Aeams.gov.eg+yacht+2026",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "content_result": "not read"
+    },
+    {
+      "id": "itu-navtex",
+      "url": "https://www.itu.int/en/ITU-R/terrestrial/mars/Pages/NAVTEX.aspx",
+      "error": "HTTP Error 404: Not Found",
+      "content_result": "not read"
+    },
+    {
+      "id": "armada-navarea",
+      "url": "https://armada.defensa.gob.es/ihm/Aplicaciones/Navareas/Index_Navareas_xml_en.html",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "content_result": "not read"
+    }
+  ]
+}

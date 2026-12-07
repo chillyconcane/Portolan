@@ -1,0 +1,16 @@
+bericht: editorial/kapitel-01-pruefung-2026-12-07.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: aufbau
+  schweregrad: wesentlich
+  befund: Themenaufbau und Abgrenzung statt falscher Küstenkapitelverweise; Quellenstände und nautische Begriffe vereinheitlicht.
+  status: erledigt
+  quelle: research/abgleich-2026-12-07.md
+- id: b-002
+  abschnitt: sec-01-05-ortsnamen
+  art: aufbau
+  schweregrad: wesentlich
+  befund: Satzbau und Ortsnamen-Zuordnung geklärt; keine unbegründete Namensverwechslung behauptet.
+  status: erledigt
+  quelle: research/abgleich-2026-12-07.md

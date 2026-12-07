@@ -2,10 +2,10 @@
 id: sec-02-04-israel
 number: '2.4'
 title: Israel
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,16 +13,20 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Die Haifa-Beschreibung örtlich und zeitlich begrenzen.
 
 ## Kurzbeschreibung
 
-Sommerliche Nordwestwinde, Chamsin aus der Wüste, Winterstürme und Gewitter vor der Levanteküste, Sicht bei Staub und Dunst.
+Brisen, winterliche Südweststürme und morgendliche Sichtminderung an Israels Küste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 2.4. Prüfbericht: `editorial/kapitel-02-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Vor Ḥefa (Haifa) ist das Wetter den größten Teil des Jahres ruhig. Im Winter können Südweststürme die Einfahrt erschweren. Im Frühjahr und Herbst bilden sich am frühen Morgen zeitweise Hochnebel und Nebel, die sich nach Sonnenaufgang rasch auflösen. Die Seebrise setzt das ganze Jahr über gegen 10 Uhr ein, ist zwischen 13 und 14 Uhr am kräftigsten und schläft nach 16 Uhr schnell ein (Stand 2011).
+Für die Bucht von Ḥefa (Haifa) beschreibt die NGA häufig ruhiges Wetter, aber auch winterliche Südweststürme, die das Einlaufen erschweren können. Im Frühjahr und Herbst kommen frühmorgendlicher Hochnebel und Nebel vor. Die dort beschriebene Auflösung nach Sonnenaufgang ist ein typischer Verlauf, keine zugesicherte Uhrzeit für freie Sicht. [@src-nga-pub132-2020-stand2024, Abs. 3.10]
+
+Der im Handbuch genannte Tagesgang der Seebrise beginnt ungefähr am Vormittag, erreicht seine größte Stärke am frühen Nachmittag und lässt später nach. Die älteren Uhrzeiten um 10 Uhr, 13 bis 14 Uhr und nach 16 Uhr dienen der Einordnung dieses örtlichen Musters. Sie ersetzen keine aktuelle Vorhersage und gelten nicht für jeden Hafen an der israelischen Küste.
+
+Bei westlichen Winden ist die Küste großenteils auflandig belastet. Für die Ansteuerung sind Windsee, Dünung und die Wassertiefe vor der jeweiligen Einfahrt gemeinsam zu betrachten. Selbst nach nachlassendem Wind kann der Seegang den Zugang weiter erschweren; eine abflauende Brise ist kein Nachweis für eine befahrbare Einfahrt.

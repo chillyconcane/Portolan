@@ -2,10 +2,10 @@
 id: sec-02-05-libanon
 number: '2.5'
 title: Libanon
-status: revision
+status: ready_for_approval
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,20 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Brisen und winterliche Schwellbelastung im Libanon darstellen.
 
 ## Kurzbeschreibung
 
-Sommerliche Nordwestwinde, Chamsin aus der Wüste, Winterstürme und Gewitter vor der Levanteküste, Sicht bei Staub und Dunst.
+Windrichtungen, Sicht und wetterbedingte Betriebsunterbrechungen in Beirut und Tripoli.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 2.5. Prüfbericht: `editorial/kapitel-02-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Vor der libanesischen Küste herrschen im Winter Winde aus S oder W, im Sommer aus W oder SW. Im Sommer setzt die Seebrise meist gegen 10 Uhr ein, manchmal schon um 6 Uhr; sie nimmt bis zum Nachmittag zu und flaut nach Sonnenuntergang fast ganz ab. Die schwächere Landbrise folgt gegen 20 Uhr und hält bis Sonnenaufgang. Stürme sind im Winter häufiger.
+An der libanesischen Küste nennt die NGA im Winter vorherrschende Winde aus S oder W, im Sommer aus W oder SW. Die sommerliche Seebrise beginnt häufig am Vormittag und nimmt bis zum Nachmittag zu. Nach Sonnenuntergang kann sie stark abflauen; die Landbrise ist gewöhnlich schwächer. Stürme treten im Winter häufiger auf. [@src-nga-pub132-2020-stand2024, Abs. 3.1]
 
-Die Sicht ist meist gut. Im Sommer liegt oft Dunst über dem Wasser, morgens gelegentlich Nebel; im Winter schränkt vor allem Regen die Sicht ein.
+Dunst ist im Sommer verbreitet, frühmorgens ist örtlicher Nebel möglich. Im Winter kann Regen die Sicht beschränken. Die freie Sicht von einem höher gelegenen Standort an Land lässt sich nicht unmittelbar auf die Sicht aus dem Cockpit übertragen.
 
-In Bayrūt (Beirut) bauen kräftige auflandige Winterwinde mit Regen einen schweren Schwell im Vorhafen auf, der sich bis in die inneren Becken fortsetzt; der Hafenbetrieb ruht dann oft zwei bis drei Tage. Auf der Reede von Ṭarābulus (Tripoli) stehen die Arbeiten von Dezember bis März wegen Nordstürmen insgesamt bis zu 20 Tage still. In der Regenzeit im Januar und Februar kann es dort bis zu elf Tage mit Unterbrechungen regnen (Stand 2011).
+Für Bayrūt (Beirut) beschreibt das Handbuch bei kräftigem auflandigem Winterwind schweren Schwell im Vorhafen und starke Wasserbewegung bis in die inneren Becken. Betriebsunterbrechungen von zwei bis drei Tagen sind als beobachtete Folge genannt. Für die Reede von Ṭarābulus (Tripoli) wird ebenfalls auf winterliche Unterbrechungen durch Nordstürme hingewiesen. Solche Angaben belegen die Exposition; aus ihnen folgt keine verlässliche Zahl nutzbarer Hafentage. [@src-nga-pub132-2020-stand2024, Abs. 3.15 und 3.20]
+
+Ein äußerlich geschützter Liegeplatz kann durch Schwell dennoch unbrauchbar werden. Bei der Hafenwahl sind deshalb die Öffnung der Einfahrt und die örtlich bekannte Schwellbelastung zu prüfen, zusätzlich zur aktuellen Betriebs- und Sicherheitslage.

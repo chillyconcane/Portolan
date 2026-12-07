@@ -5,7 +5,7 @@ title: Libanon
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,18 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Libanesische Sicherheitslage und nautische Schäden zusammen betrachten.
 
 ## Kurzbeschreibung
 
-Militärische Sperrgebiete, Seeblockade vor Gaza, Reisewarnungen, Bohrinseln und Gasfelder vor der Küste, Schutzgebiete.
+Teilreisewarnung, mögliche Versorgungsstörungen und unbestätigter Hafenbetriebszustand.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 6.4. Prüfbericht: `editorial/kapitel-06-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Die Vorlage nennt für den Libanon vor allem Ankerverbote wegen Seekabeln vor Bayrūt, ein Sperrgebiet um die Tankerliegeplätze vor Ṭarābulus und Wracks in den Zufahrten mehrerer Häfen. Vor Bayrūt ist Raʾs Bayrūt wegen eines felsigen Küstenschelfs in großem Abstand zu runden (Stand 2011).
+Die NGA warnt für Bayrūt vor Folgen der Explosion vom August 2020: Hafenbereiche können gesperrt oder geschlossen sein, Seezeichen fehlen oder versetzt liegen, Tiefen und Fahrwasser von der Karte abweichen. Der Hinweis steht in der bis April 2024 berichtigten Ausgabe. Er bestätigt weder, dass ein bestimmter Hafenbereich heute geschlossen ist, noch dass andere Bereiche vollständig wiederhergestellt sind. [@src-nga-pub132-2020-stand2024, Abs. 3.1]
 
-Der Süden des Libanons ist weiter Kampfgebiet; Israel fliegt dort Luftangriffe, im Juni 2026 traf einer auch die südlichen Vororte von Bayrūt (Auswärtiges Amt, Stand 19.11.2026). Die UN-Friedenstruppe UNIFIL beendet ihren Einsatz am 31. Dezember 2026 und zieht binnen eines Jahres ab (Times of Israel, 28.8.2025). Was dann aus ihrer Marineeinheit vor der Küste wird, ist nicht ermittelt, ebenso Sperrgebiete an der Seegrenze zu Israel und der Zustand des Hafens von Bayrūt.
+Daneben nennt das Handbuch Kabel, Rohrleitungen, Wracks und Ankerbeschränkungen in den Zufahrten. Die Ankerverbote bei Terminals oder Leitungen dürfen nicht zu einem unbestätigten Verbot entlang der gesamten Küste verallgemeinert werden. Ebenso wenig darf eine in der Karte unbeschränkte Fläche allein deshalb als geeigneter Warteplatz gelten. [@src-nga-pub132-2020-stand2024, Abs. 3.13–3.20]
+
+Beim Abruf am 7. Dezember 2026 warnte das Auswärtige Amt unter anderem vor Reisen in den Süden südlich der Küstenortschaft Jiyeh, in weitere benannte Landesteile und in die südlichen Vororte Beiruts. Von Reisen in andere Landesteile wurde dringend abgeraten. Die Hinweise nennen zudem Störungen der Versorgung und Kommunikation sowie Gefahren durch nicht entschärfte Kampfmittel. Das betrifft auch die Verlässlichkeit einer landseitigen Versorgung oder einer geplanten Ausreise. [@src-aa-lb-2026, Aktuelles; Sicherheit; Reiseinfos]
+
+Aus der Anwesenheit internationaler Marinekräfte folgt keine Zusicherung einer sicheren Yachtpassage. Vor jeder konkreten Planung müssten Hafenbetrieb, Abfertigung und Sicherheitsanordnungen neu bestätigt werden; eine belastbare aktuelle Gesamtbestätigung liegt diesem Band nicht zugrunde.

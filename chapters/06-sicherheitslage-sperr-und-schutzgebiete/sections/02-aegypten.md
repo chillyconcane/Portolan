@@ -5,7 +5,7 @@ title: Ägypten
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,27 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Ägyptische Beschränkungen als örtlich zu verifizierende Gefahren einordnen.
 
 ## Kurzbeschreibung
 
-Militärische Sperrgebiete, Seeblockade vor Gaza, Reisewarnungen, Bohrinseln und Gasfelder vor der Küste, Schutzgebiete.
+Sallūm, militärisch genutzte Küstenbereiche, Offshore-Anlagen und Nordsinai.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 6.2. Prüfbericht: `editorial/kapitel-06-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-- Sperr- und Gefahrengebiete können bis 25 sm vor die ägyptische Küste reichen; die aktuelle Ausdehnung erfährt man über den Agenten.
-- Die Bucht von As Sallūm hat Ägypten 1974 für die Schifffahrt geschlossen, bis auf Weiteres.
-- Raʾs al-Ḥikma ist von einem Sperrgebiet umgeben.
-- Nordwestlich von Alexandria reicht ein Sperrgebiet bis 5 sm vor den Hafen; weitere Ankerverbotszonen liegen in den Zufahrten.
-- Der kleine Hafen von Abū Qīr dient überwiegend dem Militär.
-- Vor dem Durchlass zum Manzala-See reicht ein Sperrgebiet bis 1,5 sm vor die Küste; davor erstreckt sich in der Bucht von Diba ein Anker- und Fischereiverbot.
-- Um die Ölterminals von Sīdī Kirīr und El Ḥamrāʾ liegen Ankerverbotszonen; unterseeische Rohrleitungen führen von den Tankerliegeplätzen an Land.
-- Vor der Mündung bei Rashīd ist im Sommer mit einer großen Sardinenflotte zu rechnen.
+Die bis April 2024 berichtigte NGA-Ausgabe führt weiterhin die 1974 verfügte Schließung der Bucht von As Sallūm bis auf Weiteres an. Daneben beschreibt sie Sperr- und Gefahrengebiete vor der Küste und vorgeschriebene Ansteuerungssektoren. Diese Handbuchangaben sind ein Grund für eine ausdrückliche Prüfung vor dem Anlaufen, kein aktueller vollständiger Sperrgebietsplan. [@src-nga-pub132-2020-stand2024, Abs. 2.1–2.2]
 
-(Alle Angaben Stand 2011.)
+Besondere Aufmerksamkeit verlangen Raʾs al-Ḥikma, die Zufahrten von Alexandria und der Bereich Abū Qīr. Vor dem Manzala-See und in der Bucht von Diba nennt die NGA weitere Beschränkungen. Maßgeblich sind die Grenzen und der Zweck der jeweiligen Zone: Ein Ankerverbot ist nicht mit einem Befahrensverbot gleichzusetzen; eine Durchfahrtserlaubnis erlaubt nicht automatisch das Ankern. [@src-nga-pub132-2020-stand2024, Abs. 2.7, 2.11–2.13 und 2.22]
 
-Für den Nordsinai besteht eine Reisewarnung. Militärgebiete sind für Yachten grundsätzlich gesperrt, und an Land darf man außerhalb der offiziellen Häfen nur mit Genehmigung (noonsite). Die ägyptische Seesicherheitsbehörde EAMS veröffentlicht Nachrichten für Seefahrer auch für das Mittelmeer. Konkrete Sperrgebiete vor dem Nordsinai sind nicht ermittelt.
+Öl- und Gasförderung bringt Plattformen, Unterwasserleitungen, Bohrlochköpfe und Versorgungsverkehr mit sich. Die NGA warnt ausdrücklich auch vor nicht vollständig kartierten Anlagen vor der ägyptischen Küste. Die Terminals El Ḥamrāʾ und Sīdī Kirīr sind keine frei verfügbaren Schutzplätze für Sportboote. [@src-nga-pub132-2020-stand2024, Abs. 2.1 und 2.9–2.10]
+
+Für den Nordsinai bestand beim Abruf der deutschen Hinweise am 7. Dezember 2026 eine Reisewarnung. Deren landseitige Gebietsbezeichnung definiert keine seewärtige Sperrgrenze. Aktuelle nautische Warnungen und behördliche Anweisungen müssen daher zusätzlich vorliegen. Eine abschließende aktuelle Liste der dortigen Seegebietsgrenzen ist im vorliegenden Abgleich nicht belegt. [@src-aa-eg-2026, Sicherheit]

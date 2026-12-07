@@ -10,8 +10,164 @@ references:
     - - 2020
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
-  URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  URL: https://web.archive.org/web/20240405043412id_/https://msi.nga.mil/api/publications/download?key=16694491/SFH00000/Pub132bk.pdf
+  note: 16. Auflage 2020; berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024. Vollständige PDF am 7. Dezember 2026 für Sektoren 2 und 3 ausgewertet. Archivfassung; keine laufende Berichtigung und keine pauschale Bestätigung gegenwärtiger Hafenverfahren.
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub140-2017-stand2018
+  type: book
+  title: Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas, Pub. 140
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2017
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  URL: https://web.archive.org/web/20181016024428id_/https://msi.nga.mil/MSISiteContent/StaticFiles/NAV_PUBS/SD/Pub140/Pub140bk.pdf
+  note: 16. Auflage; berichtigt bis 1. September 2018. Historische Planungsquelle, keine Bestätigung der Rechtslage 2026.
+  edition: '16'
+- id: src-nga-lol113-2025-11
+  type: book
+  title: List of Lights, Radio Aids and Fog Signals, Pub. 113, November 2025
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  URL: https://web.archive.org/web/20251211090419id_/https://msi.nga.mil/api/publications/download?key=16694312/SFH00000/NIMA/LoL/NGA_LoL_Pub113.pdf&type=view
+  note: Ausgabe November 2025; Informationsstand laut Preface 15. November 2025. Vollständige PDF geprüft; Abschnitt 4.2 verwendet die Einträge 20988 bis 21428. Ausfallmeldungen beachten; kein Betriebsnachweis für Dezember 2026.
+- id: src-iala-r1001-2023
+  type: report
+  title: 'R1001: The IALA Maritime Buoyage System (MBS)'
+  author:
+  - literal: International Association of Marine Aids to Navigation and Lighthouse Authorities
+  issued:
+    date-parts:
+    - - 2023
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  URL: https://www.iala.int/product/r1001/?download=true
+  note: 'PDF-Titelblatt: Edition 2.0, June 2023; nicht Juni 2022. Abschnitte 2.1–2.6 und Regionskarte.'
+  edition: '2.0'
+- id: src-aa-eg-2026
+  type: webpage
+  title: 'Ägypten: Reise- und Sicherheitshinweise'
+  author:
+  - literal: Auswärtiges Amt
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  URL: https://www.auswaertiges-amt.de/de/reiseundsicherheit/aegyptensicherheit-212622
+  note: Dynamische amtliche Hinweise, inhaltlich gelesen am 7. Dezember 2026. Beleg für den gelesenen Stand und deutsche Staatsangehörige; keine maritime Einlaufgenehmigung. Abruf ist kein Veröffentlichungsdatum.
+- id: src-aa-il-2026
+  type: webpage
+  title: 'Israel und Palästinensische Gebiete: Reise- und Sicherheitshinweise'
+  author:
+  - literal: Auswärtiges Amt
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  URL: https://www.auswaertiges-amt.de/de/reiseundsicherheit/israelsicherheit-203814
+  note: Dynamische amtliche Hinweise, inhaltlich gelesen am 7. Dezember 2026. Beleg für den gelesenen Stand und deutsche Staatsangehörige; keine maritime Einlaufgenehmigung. Abruf ist kein Veröffentlichungsdatum.
+- id: src-aa-lb-2026
+  type: webpage
+  title: 'Libanon: Reise- und Sicherheitshinweise'
+  author:
+  - literal: Auswärtiges Amt
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  URL: https://www.auswaertiges-amt.de/de/reiseundsicherheit/libanonsicherheit-204048
+  note: Dynamische amtliche Hinweise, inhaltlich gelesen am 7. Dezember 2026. Beleg für den gelesenen Stand und deutsche Staatsangehörige; keine maritime Einlaufgenehmigung. Abruf ist kein Veröffentlichungsdatum.
+- id: src-aa-sy-2026
+  type: webpage
+  title: 'Syrien: Reise- und Sicherheitshinweise'
+  author:
+  - literal: Auswärtiges Amt
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  URL: https://www.auswaertiges-amt.de/de/reiseundsicherheit/syriensicherheit-204278
+  note: Dynamische amtliche Hinweise, inhaltlich gelesen am 7. Dezember 2026. Beleg für den gelesenen Stand und deutsche Staatsangehörige; keine maritime Einlaufgenehmigung. Abruf ist kein Veröffentlichungsdatum.
+- id: src-el-ashmawy-2007
+  type: paper-conference
+  title: Characteristics sever storm over Egypt
+  author:
+  - family: El-Ashmawy
+    given: Fathi Mohamed
+  issued:
+    date-parts:
+    - - 2007
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  URL: https://www.essl.org/ECSS/2007/abs/07-Climatology/1177945942el-ashmawy.pdf
+  note: 4th European Conference on Severe Storms, Trieste, 10.–14. September 2007. Titel nach PDF-Titelkopf. Ortsbezogene Häufigkeiten aus dem Landesinneren sind nicht auf Sichtweiten und Häufigkeiten auf See übertragbar.
+- id: src-kholeif-ali-2025
+  type: paper-conference
+  title: 'Coastal protection structures and their impact on coastal processes: a Case Study contributing to the assessment of Climate change mitigation measures'
+  author:
+  - literal: Suzan Kholeif und Walaa Ali
+  issued:
+    date-parts:
+    - - 2025
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  URL: https://meetingorganizer.copernicus.org/OOS2025/OOS2025-239.html
+  note: Kongressabstract OOS2025-239, aktualisiert 26. März 2025, DOI 10.5194/oos2025-239. Beobachtungszeitraum der genannten Erosionsrate 2000–2015; keine Vermessung einer heute befahrbaren Mündungsrinne.
+- id: src-ramsar-palm1079
+  type: webpage
+  title: Palm Islands Nature Reserve
+  author:
+  - literal: Ramsar Sites Information Service
+  issued:
+    date-parts:
+    - - 2011
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  URL: https://rsis.ramsar.org/ris/1079
+  note: Gebietsseite gelesen am 7. Dezember 2026; ausgewiesene letzte Veröffentlichung 15. September 2011; Ramsar-Ausweisung 3. August 2001. Schutzgebietsbeleg, keine aktuelle örtliche Anker- oder Befahrenserlaubnis.
+- id: src-ramsar-tyre980
+  type: webpage
+  title: Tyre Beach
+  author:
+  - literal: Ramsar Sites Information Service
+  issued:
+    date-parts:
+    - - 2011
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  URL: https://rsis.ramsar.org/ris/980
+  note: Gebietsseite gelesen am 7. Dezember 2026; ausgewiesene letzte Veröffentlichung 15. September 2011; Ramsar-Ausweisung 16. April 1999. Schutzgebietsbeleg, keine aktuelle örtliche Anker- oder Befahrenserlaubnis.

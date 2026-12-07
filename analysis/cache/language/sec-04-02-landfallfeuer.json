@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "fingerprint": "cefebb845bac345fea7e0c0fff552caa0bd37c1a7967dbabc85d8f469fbff28b",
+ "model": null,
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 148 Wörtern",
+   "quote": "| Feuer / NGA-Nr. | Position N / E | Kennung; Periode | Tragweite",
+   "where": "4.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„zeitweilig“ 4× innerhalb von 80 Wörtern",
+   "quote": "zeitweilig",
+   "where": "4.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„gelöscht“ 4× innerhalb von 80 Wörtern",
+   "quote": "gelöscht",
+   "where": "4.2"
+  }
+ ]
+}

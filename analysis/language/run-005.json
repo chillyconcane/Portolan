@@ -1,0 +1,15 @@
+{
+ "kind": "language",
+ "scope": "5",
+ "run": "run-005",
+ "created_at": "2026-12-07T11:03:16+00:00",
+ "result_digest": "af89d2ab72a42401915e918069224ddfa920a0a4265f51646596f0be8c513967",
+ "items": [
+  {
+   "kind": "repetition",
+   "text": "„Gebühren“ 3× innerhalb von 80 Wörtern",
+   "quote": "Ältere Berichte über zeitweise nicht erhältliche Küstenfahrerlaubnisse sowie stark wechselnde Gebühren in Būr Saʿīd",
+   "where": "5.2"
+  }
+ ]
+}

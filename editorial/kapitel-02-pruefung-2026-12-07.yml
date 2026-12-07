@@ -1,0 +1,23 @@
+bericht: editorial/kapitel-02-pruefung-2026-12-07.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: Alle regionalen Wetterabschnitte mit NGA2024 abgeglichen; pauschale Sommer- und Brisenzusagen begrenzt.
+  status: erledigt
+  quelle: research/abgleich-2026-12-07.md
+- id: b-002
+  abschnitt: sec-02-03-chamsin
+  art: fakt
+  schweregrad: wesentlich
+  befund: Kairo-Häufigkeiten nicht auf die Küste übertragen; Temperaturangabe korrekt als Lufttemperatur behandelt.
+  status: erledigt
+  quelle: research/abgleich-2026-12-07.md
+- id: b-003
+  abschnitt: sec-02-04-israel
+  art: fakt
+  schweregrad: wesentlich
+  befund: Ankündigenden Abschluss in2.4 und unnötigen Fahrplanvergleich in2.5 entfernt.
+  status: erledigt
+  quelle: research/abgleich-2026-12-07.md

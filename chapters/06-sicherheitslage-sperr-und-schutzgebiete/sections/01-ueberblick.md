@@ -5,7 +5,7 @@ title: Überblick
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -13,18 +13,22 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Reisewarnung, nautische Sperre und betriebliche Hafenöffnung unterscheiden.
 
 ## Kurzbeschreibung
 
-Militärische Sperrgebiete, Seeblockade vor Gaza, Reisewarnungen, Bohrinseln und Gasfelder vor der Küste, Schutzgebiete.
+Datierte Sicherheitsbewertung und die Grenzen aus ihr abgeleiteter Routenentscheidungen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 6.1. Prüfbericht: `editorial/kapitel-06-pruefung-2026-12-07.md`.
 
 ## Manuskript
 
-Kein anderes Revier der Reihe ist so stark von Sperrgebieten und politischer Lage geprägt. Die Vorlage von 2011 verzeichnet zahlreiche dauerhaft oder zeitweise gesperrte Seegebiete; seither sind Kriege, Grenzkonflikte und neue Gasfelder vor der Küste hinzugekommen. Die folgenden Angaben zeigen, wo die Vorlage Einschränkungen nennt. Ob sie heute noch gelten, wie weit sie reichen und welche neu hinzugekommen sind, ist vor jedem Törn bei den Behörden, in den Nachrichten für Seefahrer und in den Reisehinweisen des eigenen Außenministeriums zu prüfen.
+Die Sicherheitslage kann die nautische Erreichbarkeit eines Ziels bedeutungslos machen. Eine ruhige See, ein freier Liegeplatz oder eine genehmigte Einreise schließen Gefahren durch Kampfhandlungen, Terrorismus oder kurzfristige Sperren nicht aus. Umgekehrt ersetzt eine Reiseempfehlung keine nautische Anordnung. Für die Planung sind deshalb drei Fragen getrennt zu beantworten: Ist die Reise vertretbar, darf das Seegebiet befahren werden und nimmt der Hafen das Schiff tatsächlich an?
 
-Das Auswärtige Amt warnte am 3.12.2026 vor Reisen nach Syrien, in den Gazastreifen, ins Westjordanland und in den Nordsinai. Für Ägypten und den Libanon galten Teilreisewarnungen; im Libanon betrifft sie den Süden ab Jiyeh, die Bekaa-Ebene, das Grenzgebiet zu Syrien und Teile von Bayrūt, für den Rest des Landes rät das Amt dringend von Reisen ab. In Israel rät es dringend von Reisen in den Norden und in die Umgebung des Gazastreifens ab, für das übrige Land allgemein. Wo eine Reisewarnung gilt, kann das Amt in der Regel keine konsularische Hilfe leisten (Auswärtiges Amt, Sicherheitshinweise Libanon, Stand 19.11.2026; Israel und Palästinensische Gebiete, Stand 3.12.2026). Die Hinweise Österreichs und der Schweiz sind nicht geprüft.
+Beim Abruf am 7. Dezember 2026 warnte das Auswärtige Amt vor Reisen nach Syrien und in den Gazastreifen. Für Ägypten bestand eine Teilreisewarnung, unter anderem für den Nordsinai. Für den Libanon galten eine Teilreisewarnung und ein dringendes Abraten von Reisen in die übrigen Landesteile. Für Israel wurde von Reisen abgeraten, für die Umgebung des Gazastreifens und den Norden nördlich der Straße 85 samt deren Verlängerung dringend. Die genauen räumlichen Abgrenzungen und Ausnahmen stehen in den jeweiligen Länderhinweisen. [@src-aa-eg-2026; @src-aa-il-2026; @src-aa-lb-2026; @src-aa-sy-2026]
+
+Diese Angaben dokumentieren den Abruf, keine fortdauernde Lage. Die Hinweise gelten dem deutschen konsularischen Blickwinkel. Österreichische und schweizerische Einstufungen wurden für diesen Band nicht bestätigt und können anders ausfallen.
+
+Die nautischen Handbücher verzeichnen daneben dauerhafte und zeitweilige Beschränkungen. Deren ältere Umrisse sind kein Nachweis einer heutigen Freigrenze. Eine Entfernungsangabe wie „bis 25 sm“ darf insbesondere nicht als Zusage verstanden werden, weiter draußen gebe es keine Sperren. [@src-nga-pub132-2020-stand2024, Abs. 2.1 und 3.1]
