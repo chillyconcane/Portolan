@@ -25,6 +25,21 @@ references:
   gw:
     kind: book
     license: gemeinfrei (17 U.S.C. § 105)
+- id: src-nga-pub113-2025
+  type: book
+  title: List of Lights, Radio Aids and Fog Signals, Pub. 113 (Ausgabe November 2025)
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+      - 11
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Bethesda, MD
+  note: Informationsstand 15.11.2025; Abgleich 08.12.2026
+  gw:
+    kind: book
+    license: gemeinfrei (17 U.S.C. § 105)
 - id: src-web-aade-etepai
   type: webpage
   title: 'eTEPAI: Fee for Leisure Ships'
@@ -493,5 +508,19 @@ references:
   URL: https://www.lonelyplanet.com/points-of-interest/national-marine-park-of-alonnisos-northern-sporades/1388865
   accessed: *id005
   note: Ergänzende Quelle, nur Hinweis (Quellenabgleich 05.12.2026, Suchauszug).
+  gw:
+    kind: web
+- id: src-web-necca-alonissos-tickets
+  type: webpage
+  title: Tickets for National Marine Park of Alonissos
+  author:
+  - literal: NECCA
+  URL: https://alonissos-tickets.necca.gov.gr/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Amtliches Ticketportal der Schutzgebietsverwaltung; Preis für die Kategorie „Visitor“ ohne Ermäßigung am 08.12.2026 im Browser gelesen.
   gw:
     kind: web
