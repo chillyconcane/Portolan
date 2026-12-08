@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Text nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst, Ortsgliederung beibehalten. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 10.1 und 10.12–10.34, PDF-S. 161–175, elektronisch gelesen). Feuer nur gegen Pub. 113, Ausgabe 2011, verglichen; die Ausgabe November 2025 war aus der Arbeitsumgebung nicht lesbar. Angaben zu Marinas, Kanälen, Telefonnummern und Preisen aus der Recherche vom 27.11.2026 (Revierportale) übernommen, nicht beim Betreiber bestätigt; Betreiber- und Behördenseiten waren aus der Arbeitsumgebung nicht abrufbar. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-mitteldalmatien-2026-12-08.yml. Keine Freigabe.
 
+**Nachkorrektur 08.12.2026:** Lotsenpflicht nach Pub. 132, 10.31, „over 500 gross tons“: als Bruttoraumzahl wiedergegeben, nicht BRT.
+
 ## Manuskript
 
 ### Hafen Split
@@ -53,7 +55,7 @@ Bei gutem Wetter ankern kleinere Fahrzeuge ohne Gefahrgut etwa 0,5 sm SSO der Ei
 
 #### Verkehrsdienst, Lotsen und Einklarieren
 
-Split ist Einklarierungshafen. Für Schiffe über 500 BRT (Bruttoregistertonnen) und für Schiffe mit gefährlicher Ladung besteht Lotsenpflicht; die Lotsen sind über UKW-Kanal 12 erreichbar. Der kroatische Verkehrsdienst (VTS) ist für die Berufsschifffahrt verbindlich: VTS Split auf UKW-Kanal 12 für das Gebiet der Zufahrten, Split Traffic auf Kanal 9 und 62 im Kaštelanski zaljev und vor dem Südhafen; die Hafenaufsicht (Port Control) arbeitet auf Kanal 9 (Stand 2024). Welche Meldungen für Sportboote gelten, ist hier nicht belegt.
+Split ist Einklarierungshafen. Für Schiffe über 500 BRZ (Bruttoraumzahl) und für Schiffe mit gefährlicher Ladung besteht Lotsenpflicht; die Lotsen sind über UKW-Kanal 12 erreichbar. Der kroatische Verkehrsdienst (VTS) ist für die Berufsschifffahrt verbindlich: VTS Split auf UKW-Kanal 12 für das Gebiet der Zufahrten, Split Traffic auf Kanal 9 und 62 im Kaštelanski zaljev und vor dem Südhafen; die Hafenaufsicht (Port Control) arbeitet auf Kanal 9 (Stand 2024). Welche Meldungen für Sportboote gelten, ist hier nicht belegt.
 
 ![](bild:img-05-02-split-hafenplan)
 
