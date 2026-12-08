@@ -2246,3 +2246,10 @@ entries:
   by: chillyconcane
   commit: 32b561263347e84515fa688c72e26417d1da2185
   note: content_sha256=4c18e1b9144fad02625bae9e03ef2cd64699d4bfefc771803ab3a474bd78ce01
+- kind: section
+  id: sec-09-04-krka
+  action: granted
+  at: '2026-12-08T14:52:27+00:00'
+  by: chillyconcane
+  commit: 42b0eb2611eb2703e11537b7e3ad913c2dbf1f9e
+  note: content_sha256=ca5ce2e31e6056069e7b1ba69f52d52d9ee60c088f527df26ca506cb6e96b953

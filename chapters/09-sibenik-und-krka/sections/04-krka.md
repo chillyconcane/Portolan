@@ -2,11 +2,11 @@
 id: sec-09-04-krka
 number: '9.4'
 title: Krka
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 9.4 Krka
@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Fortschreibung 08.12.2026 (Verordnung Stand 2026):** Verkehrsregeln mit dem amtlichen Text der Verordnung NN 52/2025 und ihrer einzigen Änderung NN 40/2026 (in Kraft seit 25.04.2026, beide aus den Narodne novine gelesen) abgeglichen; NN 53/2026 und 75/2026 ändern sie nach der Fundstellenliste des Ministeriums nicht. Fahrregeln nach dem 2026 eingefügten Art. 66a: 8 kn statt der 5 kn aus Revierquellen; Ausweichpflicht der brodice (bis 15 m Rumpflänge nach Art. 5 Pomorski zakonik in der Fassung NN 17/2019), Überholen, Ankerverbot, Lotsenpflicht. Brückenhöhe der Šibenski most weiterhin nicht amtlich bestätigt. Keine Freigabe.
 
+**Brücken 08.12.2026:** Šibenski most nach de.wikipedia (Šibenik-Brücke, Structurae; Stützweite 246,4 m, Pfeilverhältnis 1/8, „Höhe 30,8 m“ = Pfeilhöhe des Bogens, keine lichte Höhe) und einer von Peter gelieferten Suchzusammenfassung (my-sea, yachtforum.at, CruisersWiki; von hier nicht abrufbar). Lichte Höhe 27 m weiter nur nach Revierquellen; A1-Brücke 65 m (Wikipedia) gegen 56 m (CruisersWiki laut Suchzusammenfassung). Keine Freigabe.
+
 ## Manuskript
 
 Das Wasser der Krka fließt im Nordostteil in das Becken von Šibenik und erzeugt den ständigen Strom zum Kanal Sveti Ante (9.2).
@@ -48,7 +50,7 @@ Von der Linie Feuer Rt Martinska–Uvala Crnica bis zum Hafen Skradin gilt nach 
 
 #### Brücken
 
-Die Šibenski most (D8) hat nach Revierquellen 27 m lichte Höhe, die Autobahnbrücke der A1 vor Skradin nach Brückenverzeichnissen 65 m. Kurz hinter Skradin beendet eine Straßenbrücke mit weniger als 10 m die Fahrt. Die Höhen sind nicht amtlich bestätigt; vor der Fahrt die Seekarte prüfen.
+Die Šibenski most (D8) überspannt die Krka mit einem Bogen; die Fahrbahn liegt oben auf. Revierquellen nennen 27 m lichte Höhe, unter dem Scheitel des Bogens ist sie am größten. Die oft genannten 30,8 m sind die Höhe des Bogens selbst, keine Durchfahrtshöhe. Die Autobahnbrücke der A1 vor Skradin hat nach Brückenverzeichnissen 65 m, nach Revierquellen 56 m; für Yachten ist sie keine Grenze. Kurz hinter Skradin beendet eine Straßenbrücke mit weniger als 10 m die Fahrt. Die Höhen sind nicht amtlich bestätigt; vor der Fahrt die Seekarte prüfen.
 
 #### Nationalpark
 

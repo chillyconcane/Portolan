@@ -106,8 +106,10 @@ befunde:
   richtung: 'Amtliche Fahrwasserregel und Brückendaten beschaffen. Stand 08.12.2026 (Vervollständigung): A1-Krka-Brücke auf
     65 m berichtigt. Offen: 5 kn nur nach Revierquellen, lichte Höhe der Šibenski most (27 m) unbestätigt. Stand 08.12.2026
     (Verordnung 2026): 5 kn durch 8 kn nach Art. 66a ersetzt. Offen bleibt nur die lichte Höhe der Šibenski most (27 m nach
-    Revierquellen; Wikipedia nennt 30,8 m Bauhöhe ohne Bezug); hhi.hr und Kartendienste sind aus der Arbeitsumgebung gesperrt.'
-  status: offen
+    Revierquellen; Wikipedia nennt 30,8 m Bauhöhe ohne Bezug); hhi.hr und Kartendienste sind aus der Arbeitsumgebung gesperrt.
+    Stand 08.12.2026 (Entscheidung Peter): 30,8 m als Pfeilhöhe des Bogens eingeordnet; 27 m bleiben als nicht amtliche Revierangabe
+    mit Hinweis auf die Seekarte im Text; 9.4 so abgeschlossen.'
+  status: erledigt
   quelle: editorial/initialisierung-norddalmatien-2026-12-08.md
 - id: b-011
   abschnitt: sec-10-03-primosten
