@@ -65,3 +65,9 @@ Siehe `initialisierung-dubrovnik-und-montenegro-2026-12-08.yml`. Wesentlich: b-0
 Alle 29 Abschnitte vollständig gelesen und neu gefasst. `scripts/validate_project.py` bestanden (ein Hinweis: Fassungsdatum des Yachtgesetzes fehlt). KI-Muster-Liste (`templates/qa/ki-muster.yml` über `analyze.check_ai_patterns`) ohne Treffer. `scripts/assemble.py manuscript` erzeugt das Manuskript ohne Quellen- oder Prüfmarker. Querverweise geprüft (1.1, 1.5, 2.1, 3.1, 7.4, Grundlagenband, Band „Süddalmatien“, Band „Albanien“).
 
 Alle 29 abgeschlossenen Abschnitte für den Auftrag wieder geöffnet und Schreiben erlaubt (`approvals.yml`, `by: chat`); keine neue Abschlussfreigabe. Satz und Drucklayout nicht geprüft. Technischer Erfolg ist keine Autorenfreigabe oder Veröffentlichung. Keine Codeänderungen.
+
+## Nachrecherche 08.12.2026 (nach Übernahme von PR #1281)
+
+Auf Peters Hinweis zwei Verzeichnisse geprüft: harbourmaps.com zeigt Karten nur mit Benutzerkonto (nicht angelegt, nicht genutzt). boatzip.com führt für Montenegro nur die Lazure Marina, deren Kontaktdaten der Betreiberseite widersprechen, und für Dubrovnik nur die ACI Marina; als Quelle nicht übernommen. Stattdessen Betreiberseiten gelesen: Marina Frapa Dubrovnik (b-001 erledigt, 1.3 nachgeführt) und Lazure Marina (Teil von b-009 erledigt, 3.3 nachgeführt, Ort im Register ergänzt). Die Seite marina-bar.me ist eine geparkte Domain; Marina Bar nach dem Verzeichnis mySea als Verzeichnisangabe in 7.2 ergänzt. Marina Budva nach dem Verzeichnis mySea als Verzeichnisangabe in 6.4 ergänzt; Bestätigung beim Betreiber offen. Keine Freigabe. Keine Codeänderungen.
+
+Die mySea-Angaben zu Marina Budva und Marina Bar stehen nach Autorenentscheidung von Peter (08.12.2026) als Verzeichnisangaben im Text, obwohl die Nutzungsbedingungen von mySea eine Veröffentlichung nur mit schriftlicher Erlaubnis zulassen (#1083, fq-007). Befund b-009 bleibt bis zur Betreiberbestätigung offen.

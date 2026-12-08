@@ -1,4 +1,4 @@
-# Ortsregister (#124). Neu aufgebaut bei der ortsbezogenen Untergliederung am 08.12.2026 (vorher 21 Orte aus dem Quellenabgleich 05.12.2026, alle IDs erhalten).
+# Ortsregister (#124). Neu aufgebaut bei der ortsbezogenen Untergliederung am 08.12.2026 (vorher 21 Orte aus dem Quellenabgleich 05.12.2026, alle IDs erhalten; Lazure Marina ergänzt bei der Nachrecherche 08.12.2026).
 # Positionen nur aus Quell- oder Manuskripttext (source: text, Minutenangaben ±1 sm, Zehntelminuten ±0,2 sm); Lücken in research/ortsverknuepfungen-2026-12-08.yml.
 places:
 - id: pl-dubrovnik
@@ -331,6 +331,18 @@ places:
     source: text
     note: Manuskripttext 42°27'N, 18°34'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
       08.12.2026
+- id: pl-lazure-marina
+  name: Lazure Marina
+  kind: Marina
+  sections:
+  - sec-03-03-topaljski-zaliv
+  position:
+    lat: 42.45333
+    lon: 18.56
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: Betreiberangabe lazure.me (42°27,207'N, 18°33,604'E), im Text gerundet; am 08.12.2026 gelesen. Kein Navigationswegpunkt.
 - id: pl-zelenika
   name: Zelenika
   kind: Ort

@@ -310,6 +310,10 @@ links:
   heading: Meljine
   heading_ordinal: 2
   match: heading
+- place_id: pl-lazure-marina
+  section_id: sec-03-03-topaljski-zaliv
+  section_path: chapters/03-herceg-novi/sections/03-topaljski-zaliv.md
+  match: section
 - place_id: pl-zelenika
   section_id: sec-03-01-boka-kotorska
   section_path: chapters/03-herceg-novi/sections/01-boka-kotorska.md
