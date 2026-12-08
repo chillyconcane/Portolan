@@ -1,0 +1,73 @@
+datum: '2026-12-08'
+quelle: NGA Pub. 113, List of Lights, November 2025 (bereitgestellte PDF, SHA-256 beginnt mit 90816c796bb5),
+  Nr. 13328–13708
+vergleich: NGA Pub. 113, Ausgabe 2011
+note: Elektronischer Textabgleich. Die Längen liegen 2025 durchgehend etwa 0,2 bis 0,4 Minuten westlicher
+  als 2011 (Bezugssystem); im Lesetext stehen keine Feuerpositionen aus 2011 außer Stipanska, die 2025
+  bestätigt ist. Fehlende Reichweiten in der maschinellen Auswertung sind Lesefehler der Tabelle, keine
+  Änderungen. Nr. 13433 (Wellenbrecher 43°31,7'N, 16°18,1'E) liegt bei Divulje und ersetzt vermutlich
+  Nr. 13432; Kennungsänderungen bei Zenta, Rt Čiovo und Omiš betreffen keine Kennung im Lesetext.
+kennung_geaendert:
+- nr: 13426
+  name: Zenta, E. mole, head
+  kennung_2011: Fl.W. period 3s
+  kennung_2025: Fl.(2)G. period 4.5s
+- nr: 13427
+  name: Rt Ciova
+  kennung_2011: Fl.(2)W. period 6s
+  kennung_2025: Fl.(3)W. period 8s
+- nr: 13492
+  name: Mole, head
+  kennung_2011: Fl.W.G. period 3s
+  kennung_2025: Fl.G. period 3s
+nur_2011:
+- nr: 13380
+  name: Rt Okruk
+  kennung_2011: Fl.G. period 3s
+- nr: 13396
+  name: Rt Cubrijan, Trogirski Kanal,
+  kennung_2011: Fl.G. period 2s
+- nr: 13432
+  name: Divulje, mole, head
+  kennung_2011: Fl.G. period 5s
+- nr: 13484
+  name: Krilo, W. mole, head
+  kennung_2011: Fl.G.R. period 3s
+- nr: 13486
+  name: Dugi Rat
+  kennung_2011: Fl.(2)G. period 5s
+- nr: 13640
+  name: Mole
+  kennung_2011: F.G.
+neu_2025:
+- nr: 13333
+  name: Hrid Razanjski Skoljic, N
+  kennung: Q.(9)W. period 15s
+  lage: 43° 30.9´ N, 15° 58.3´ E
+- nr: 13334
+  name: Cape Kopara
+  kennung: Fl.(2)R. period 5s
+  lage: 43° 31.2´ N, 15° 58.3´ E
+- nr: 13425
+  name: Pomorac
+  kennung: Fl.(2)W. period 20s
+  lage: 43° 30.1´ N, 16° 26.6´ E
+- nr: 13463
+  name: Rt Grmovac
+  kennung: Fl.(2)W. period 5s
+  lage: 43° 32.3´ N, 16° 26.4´ E
+- nr: 13466
+  name: Kastilac
+  kennung: F.G.
+  lage: 43° 32.9´ N, 16° 23.7´ E
+- nr: 13480
+  name: Stobrec Bay, W. side
+  kennung: Fl.(3)R. period 8s
+  lage: 43° 30.0´ N, 16° 31.6´ E
+lesetext:
+- '1.1 Redaktionsstand: Abgleich mit Ausgabe November 2025'
+- '1.4 Rt Čubrijan: Feuer 2025 nicht enthalten, Führungsangabe entfernt'
+- '2.3 Hridi Galija: Fl.R.G. 2025 bestätigt; Widerspruch zu Revierportalen bleibt'
+- '3.1 Stipanska: Position 2025 bestätigt'
+- übrige Turmhöhen (Rt Livka, Pokonji Dol, Rt Sućuraj, Rt Stončica) 2025 bestätigt; Jelsa rotes Feuer
+  (Südmole) und Rt Križ vorhanden

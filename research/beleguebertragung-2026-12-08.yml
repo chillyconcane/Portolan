@@ -1,0 +1,184 @@
+datum: '2026-12-08'
+ausgangscommit: 4fa8037
+note: 'Quellenmarker, die bis zur Überarbeitung im Lesetext standen (Quellenabgleich 05.12.2026, Zitate #579). Interner
+  Übertragungsnachweis; die Zuordnung ist ein Vorschlag über gemeinsame Ortsnamen und keine neue Prüfung. Die Überarbeitung
+  08.12.2026 hat die betroffenen Aussagen an NGA Pub. 132 (2020, berichtigt 2024), Abschn. 10.1 und 10.12–10.34
+  gelesen.'
+abschnitte:
+- section_id: sec-01-01-rt-ploca-bis-stari-trogir
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.34, S. 174–175]'
+- section_id: sec-01-02-drvenik-und-drvenicki-kanal
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.28, S. 171]'
+- section_id: sec-01-03-trogirski-zaljev
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.33, S. 174; @src-nga-pub132-2020-stand2024, Abschn. 10.32, S. 173–174;
+    @src-nga-pub132-2020-stand2024, Abschn. 10.31, S. 172–173]'
+- section_id: sec-01-04-trogir-und-trogirski-kanal
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.32, S. 173–174; @src-nga-pub132-2020-stand2024, Abschn. 10.31,
+    S. 172–173; @src-nga-pub132-2020-stand2024, Abschn. 10.30, S. 171–172]'
+- section_id: sec-01-05-ciovo
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.32, S. 173–174; @src-nga-pub132-2020-stand2024, Abschn. 10.31,
+    S. 172–173; @src-nga-pub132-2020-stand2024, Abschn. 10.30, S. 171–172]'
+- section_id: sec-02-01-splitski-kanal-und-plic-macina
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.31, S. 172–173]'
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.30, S. 171–172]'
+- section_id: sec-02-02-split
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.31, S. 172–173; @src-nga-pub132-2020-stand2024, Abschn. 10.30,
+    S. 171–172]'
+- section_id: sec-02-03-kastelanski-zaljev
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.31, S. 172–173]'
+- section_id: sec-03-01-ueberblick
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.27, S. 171; @src-nga-pub132-2020-stand2024, Abschn. 10.26, S. 170–171]'
+- section_id: sec-03-02-splitska-vrata
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.27, S. 171; @src-nga-pub132-2020-stand2024, Abschn. 10.31, S. 172–173]'
+- section_id: sec-03-03-soltanski-kanal
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.28, S. 171; @src-nga-pub132-2020-stand2024, Abschn. 10.30, S. 171–172]'
+- section_id: sec-04-01-ueberblick
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.26, S. 170–171]'
+- section_id: sec-04-02-suedkueste-bol
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.26, S. 170–171]'
+- section_id: sec-04-03-ostende-sumartin-und-povlja
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.26, S. 170–171]'
+- section_id: sec-04-04-nordkueste-pucisca-supetar-sutivan
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.26, S. 170–171]'
+- section_id: sec-04-05-westende-milna
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.26, S. 170–171]'
+- section_id: sec-04-06-bracki-kanal
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.1, S. 163; @src-nga-pub132-2020-stand2024, Abschn. 10.23, S. 170]'
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.26, S. 170–171]'
+- section_id: sec-05-01-dugi-rat-und-omis
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.24, S. 170; @src-nga-pub132-2020-stand2024, Abschn. 11.10, S. 180–181]'
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.23, S. 170]'
+- section_id: sec-05-02-uvala-vrulja
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.23, S. 170; @src-nga-pub132-2020-stand2024, Abschn. 10.1, S. 163]'
+- section_id: sec-05-03-makarska
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.23, S. 170; @src-nga-pub132-2020-stand2024, Abschn. 10.1, S. 163]'
+- section_id: sec-05-04-makarska-riviera-bis-gradac
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.23, S. 170]'
+- section_id: sec-06-01-hvar
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.22, S. 169; @src-nga-pub132-2020-stand2024, Abschn. 10.21, S. 169;
+    @src-nga-pub132-2020-stand2024, Abschn. 10.20, S. 169]'
+- section_id: sec-06-02-pakleni-otoci
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.21, S. 169]'
+- section_id: sec-06-03-pakleni-kanal
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.21, S. 169; @src-nga-pub132-2020-stand2024, Abschn. 10.1, S. 163]'
+- section_id: sec-06-04-luka-hvar
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.21, S. 169]'
+- section_id: sec-07-01-starigradski-zaljev
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.22, S. 169]'
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.22, S. 169]'
+- section_id: sec-07-02-hvarski-kanal
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.22, S. 169; @src-nga-pub132-2020-stand2024, Abschn. 10.23, S. 170]'
+- section_id: sec-07-03-vrboska-und-jelsa
+  markers: []
+- section_id: sec-07-03-sucuraj
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.21, S. 169; @src-nga-pub132-2020-stand2024, Abschn. 10.1, S. 163]'
+- section_id: sec-08-01-ueberblick
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.14, S. 166]'
+- section_id: sec-08-02-komiza
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.14, S. 166]'
+- section_id: sec-08-03-viska-luka
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.14, S. 166]'
+- section_id: sec-08-04-verbote
+  markers: []
+- section_id: sec-09-01-bisevo
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.15, S. 166]'
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.14, S. 166]'
+- section_id: sec-09-02-sveti-andrija-und-brusnik
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.12, S. 166]'
+- section_id: sec-09-03-jabuka
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 10.12, S. 166]'
+pruefmarker:
+- section_id: sec-01-04-trogir-und-trogirski-kanal
+  marker: Durchfahrtshöhe der neuen Čiovo-Brücke
+- section_id: sec-02-02-split
+  marker: Regeln für Sportboote im Hafengebiet von Split
+- section_id: sec-03-01-ueberblick
+  marker: Lage von Otočić Stipanska nach heutiger Karte; die Vorlage nennt dieselbe Koordinate wie für Rt Ražanj
+- section_id: sec-04-04-nordkueste-pucisca-supetar-sutivan
+  marker: Liegeplätze in Supetar und Pučišća
+- section_id: sec-05-01-dugi-rat-und-omis
+  marker: Lage von Dugi Rat nach heutiger Karte (hier aus „2,3 sm W von Omiš“ berechnet)
+- section_id: sec-05-04-makarska-riviera-bis-gradac
+  marker: Häfen Tučepi, Podgora, Igrane und Drvenik im Einzelnen
+- section_id: sec-06-02-pakleni-otoci
+  marker: Bojenfelder in den Pakleni otoci und ihre Gebühren
+- section_id: sec-07-03-sucuraj
+  marker: Sućuraj und Ankerbuchten der Südküste von Hvar
+- section_id: sec-08-04-verbote
+  marker: ob ein Fahrverbot vor den Küsten von Vis noch gilt; Ankerbuchten der Südküste
+quellenlisten_bis_2026_12_08:
+- section_id: sec-01-05-ciovo
+  liste: '- NGA, Pub. 132 (2011), 10.28 bis 10.30 und 10.32 bis 10.34.
+
+    - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (ACI Marina Trogir, Čiovo, Marina Baotić), chartercroatia,
+    PredictWind, croatia-yachting-charter.'
+- section_id: sec-02-03-kastelanski-zaljev
+  liste: '- NGA, Pub. 132 (2011), 10.30 bis 10.32.
+
+    - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Split, Marina Split, Marina Kaštela), noonsite.'
+- section_id: sec-03-03-soltanski-kanal
+  liste: '- NGA, Pub. 132 (2011), 10.27 bis 10.29.
+
+    - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Šolta, Maslinica, Stomorska), total-croatia-sailing, onboardonline,
+    yachtscroatia, yacht.de.'
+- section_id: sec-04-06-bracki-kanal
+  liste: '- NGA, Pub. 132 (2011), 10.1, 10.23 und 10.26.
+
+    - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Milna), ADAC Skipper-Portal, PredictWind, sailingclick,
+    yachtscroatia, Total Croatia News.'
+- section_id: sec-05-04-makarska-riviera-bis-gradac
+  liste: '- NGA, Pub. 132 (2011), 10.1 und 10.23 bis 10.25.
+
+    - Recherche 27.11.2026 (Lauf run-001): my-sea, CruisersWiki (Makarska, Baška Voda), ADAC Skipper-Portal, SeaHelp,
+    MeteoAlarm.'
+- section_id: sec-06-04-luka-hvar
+  liste: '- NGA, Pub. 132 (2011), 10.21 und 10.22.
+
+    - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Hvar), noonsite, PredictWind.'
+- section_id: sec-07-03-sucuraj
+  liste: '- NGA, Pub. 132 (2011), 10.21 und 10.22.
+
+    - Recherche 27.11.2026 (Lauf run-001): noonsite, croatiacharter, total-croatia-sailing, sea-seek, onboardonline.'
+- section_id: sec-08-04-verbote
+  liste: '- NGA, Pub. 132 (2011), 10.14.
+
+    - Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Vis, Vis Town, Komiža), noonsite, TZ Komiža, eNavtika,
+    noforeignland.'
+- section_id: sec-09-03-jabuka
+  liste: '- NGA, Pub. 132 (2011), 10.12, 10.13 und 10.15.
+
+    - Recherche 27.11.2026 (Lauf run-001): TZ Komiža, Total Croatia News, croatiatraveller, kimkim, loudavymkrokem.'

@@ -12,10 +12,10 @@ Den Westen von Hvar beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Hvar | `approved` |
-| 6.2 | Pakleni otoci | `approved` |
-| 6.3 | Pakleni kanal | `approved` |
-| 6.4 | Luka Hvar | `approved` |
+| 6.1 | Hvar | `revision` |
+| 6.2 | Pakleni otoci | `revision` |
+| 6.3 | Pakleni kanal | `revision` |
+| 6.4 | Luka Hvar | `revision` |
 
 ## Kapitelstatus
 
@@ -23,4 +23,4 @@ Den Westen von Hvar beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

@@ -1,0 +1,130 @@
+bericht: editorial/initialisierung-mitteldalmatien-2026-12-08.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-04-trogir-und-trogirski-kanal
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Trogir: Durchfahrtshöhe der neuen Čiovo-Brücke und Brückenöffnungen; im Text 2,4 bis 2,8 m
+    als nicht amtlich bestätigt begrenzt.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-002
+  abschnitt: sec-02-02-split
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Split: Regeln und Meldewege für Sportboote im Hafengebiet und im VTS-Bereich; für Berufsschifffahrt
+    nach Pub. 132 (Stand 2024) belegt, für Yachten nicht.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-003
+  abschnitt: sec-01-03-trogirski-zaljev
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Marinas: variable Betriebsdaten (Platzzahl, Bootslänge, Tiefe, UKW-Kanal, Telefon) der ACI-,
+    Baotić-, Kaštela-, Zenta-, Milna-, Makarska-, Palmižana-, Vrboska- und Komiža-Anlagen beim Betreiber
+    bestätigen; Betreiberseiten aus dieser Umgebung nicht erreichbar.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-004
+  abschnitt: sec-02-03-kastelanski-zaljev
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Kaštela: Bezeichnung der Untiefe Galija widersprüchlich (gelbe Leuchttonne nach Portalen, Fl.R.G
+    auf Hridi Galija nach Feuerverzeichnis 2011 und November 2025); im Text auf die aktuelle Seekarte
+    verwiesen.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-005
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Stipanska: Seehandbuch nennt die Position von Rt Ražanj; Lesetext und Register nutzen die Feuerposition
+    2011; heutige Karte bestätigen.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-006
+  abschnitt: sec-04-04-nordkueste-pucisca-supetar-sutivan
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Brač Nordküste: Gastliegeplätze und Tiefen in Supetar und Pučišća aktuell bestätigen.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-007
+  abschnitt: sec-05-01-dugi-rat-und-omis
+  art: fakt
+  schweregrad: gering
+  befund: 'Dugi Rat: Positionsangabe der Quelle fehlerhaft; Registerpunkt nur abgeleitet (2,3 sm W von
+    Omiš).'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-008
+  abschnitt: sec-05-04-makarska-riviera-bis-gradac
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Makarska-Riviera: Liegemöglichkeiten in Tučepi, Podgora, Igrane und Drvenik aktuell bestätigen.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-009
+  abschnitt: sec-06-02-pakleni-otoci
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Pakleni otoci: Bojenfelder, Ankerzonen und Gebühren der Saison 2026/27 bestätigen.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-010
+  abschnitt: sec-07-03-sucuraj
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Sućuraj und Hvar-Südküste: Hafen und Ankerbuchten sind im Seehandbuch nicht beschrieben; im
+    Text als nicht beschrieben ausgewiesen, Ortsangaben fehlen.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-011
+  abschnitt: sec-08-04-verbote
+  art: fakt
+  schweregrad: blockierend
+  befund: 'Vis: heutige Sperr- und Verbotsgebiete (ehemaliges Militärgebiet) und Ankerbuchten der Südküste
+    amtlich bestätigen.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-012
+  abschnitt: sec-09-01-bisevo
+  art: fakt
+  schweregrad: gering
+  befund: 'Biševo: Eintritts- und Bootsregelung der Modra špilja nicht bestätigt; Biševski kanal-Position
+    der Quelle (42°00'') fehlerhaft und nicht übernommen.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-013
+  abschnitt: sec-01-01-rt-ploca-bis-stari-trogir
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Feuer nur mit dem Feuerverzeichnis 2011 abgeglichen; die Ausgabe November 2025 (16 MB) war
+    in dieser Umgebung nicht lesbar. Kennungen und Positionen gegen die aktuelle Ausgabe abgleichen. Erledigt
+    08.12.2026: Abgleich mit Ausgabe November 2025, research/feuerabgleich-2026-12-08.yml.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: erledigt
+- id: b-014
+  abschnitt: sec-01-01-rt-ploca-bis-stari-trogir
+  art: fakt
+  schweregrad: gering
+  befund: 'Ortsregister: 56 Orte ohne belastbare Position (research/ortsverknuepfungen-2026-12-08.yml);
+    keine Nachbarposition als Ersatz eingetragen.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-015
+  abschnitt: book
+  art: buchweit
+  schweregrad: wesentlich
+  befund: 'Abschnittsbilder: vier Entwürfe im alten technischen Kartenstil (Übersicht, Split, Luka Hvar,
+    Komiža), Status draft. Umstellung auf den Ortsskizzen-Stil über Queue #265; OSM-Abruf aus dieser Umgebung
+    gesperrt.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-016
+  abschnitt: book
+  art: buchweit
+  schweregrad: wesentlich
+  befund: Endgültiger Satz und Drucklayout nicht geprüft.
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen

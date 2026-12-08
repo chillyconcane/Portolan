@@ -12,10 +12,10 @@ Die Insel Vis beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 8.1 | Überblick | `approved` |
-| 8.2 | Komiža | `approved` |
-| 8.3 | Viška luka | `approved` |
-| 8.4 | Verbote | `approved` |
+| 8.1 | Überblick | `revision` |
+| 8.2 | Komiža | `revision` |
+| 8.3 | Viška luka | `revision` |
+| 8.4 | Verbote | `revision` |
 
 ## Kapitelstatus
 
@@ -23,4 +23,4 @@ Die Insel Vis beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

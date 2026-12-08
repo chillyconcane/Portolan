@@ -1,0 +1,683 @@
+source_commit: fb90acac9772f388534e40b3adb6645779c92995
+note: Ergänzende maschinenlesbare Zuordnung von Buch-Orten zu Unterabschnitten (### im Manuskript); native
+  Buch-Orte verweisen weiterhin auf Abschnitts-IDs. Keine Änderung der Programmschemata.
+links:
+- place_id: pl-rt-ploca
+  section_id: sec-01-01-rt-ploca-bis-stari-trogir
+  section_path: chapters/01-trogir-und-ciovo/sections/01-rt-ploca-bis-stari-trogir.md
+  heading: Rt Ploča
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-rt-movar
+  section_id: sec-01-01-rt-ploca-bis-stari-trogir
+  section_path: chapters/01-trogir-und-ciovo/sections/01-rt-ploca-bis-stari-trogir.md
+  match: section
+- place_id: pl-otocic-arkandel
+  section_id: sec-01-01-rt-ploca-bis-stari-trogir
+  section_path: chapters/01-trogir-und-ciovo/sections/01-rt-ploca-bis-stari-trogir.md
+  heading: Arkanđel, Muljica und Uvala Stari Trogir
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-otocic-muljica
+  section_id: sec-01-01-rt-ploca-bis-stari-trogir
+  section_path: chapters/01-trogir-und-ciovo/sections/01-rt-ploca-bis-stari-trogir.md
+  heading: Arkanđel, Muljica und Uvala Stari Trogir
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-uvala-stari-trogir
+  section_id: sec-01-01-rt-ploca-bis-stari-trogir
+  section_path: chapters/01-trogir-und-ciovo/sections/01-rt-ploca-bis-stari-trogir.md
+  heading: Arkanđel, Muljica und Uvala Stari Trogir
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-veli-drvenik
+  section_id: sec-01-02-drvenik-und-drvenicki-kanal
+  section_path: chapters/01-trogir-und-ciovo/sections/02-drvenik-und-drvenicki-kanal.md
+  heading: Veli Drvenik
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-veli-drvenik
+  section_id: sec-03-03-soltanski-kanal
+  section_path: chapters/03-solta/sections/03-soltanski-kanal.md
+  match: section
+- place_id: pl-luka-drvenik
+  section_id: sec-01-02-drvenik-und-drvenicki-kanal
+  section_path: chapters/01-trogir-und-ciovo/sections/02-drvenik-und-drvenicki-kanal.md
+  heading: Veli Drvenik
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-mali-drvenik
+  section_id: sec-01-02-drvenik-und-drvenicki-kanal
+  section_path: chapters/01-trogir-und-ciovo/sections/02-drvenik-und-drvenicki-kanal.md
+  heading: Mali Drvenik
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-uvala-vela-rina
+  section_id: sec-01-02-drvenik-und-drvenicki-kanal
+  section_path: chapters/01-trogir-und-ciovo/sections/02-drvenik-und-drvenicki-kanal.md
+  heading: Mali Drvenik
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-otocic-murvica
+  section_id: sec-01-02-drvenik-und-drvenicki-kanal
+  section_path: chapters/01-trogir-und-ciovo/sections/02-drvenik-und-drvenicki-kanal.md
+  heading: Mali Drvenik
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-drvenicka-vrata
+  section_id: sec-01-02-drvenik-und-drvenicki-kanal
+  section_path: chapters/01-trogir-und-ciovo/sections/02-drvenik-und-drvenicki-kanal.md
+  heading: Drvenička vrata
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-drvenicki-kanal
+  section_id: sec-01-02-drvenik-und-drvenicki-kanal
+  section_path: chapters/01-trogir-und-ciovo/sections/02-drvenik-und-drvenicki-kanal.md
+  heading: Drvenički kanal
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-trogirski-zaljev
+  section_id: sec-01-03-trogirski-zaljev
+  section_path: chapters/01-trogir-und-ciovo/sections/03-trogirski-zaljev.md
+  match: section
+- place_id: pl-zaliv-marina
+  section_id: sec-01-03-trogirski-zaljev
+  section_path: chapters/01-trogir-und-ciovo/sections/03-trogirski-zaljev.md
+  heading: Zaliv Marina
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-zaliv-saldun
+  section_id: sec-01-03-trogirski-zaljev
+  section_path: chapters/01-trogir-und-ciovo/sections/03-trogirski-zaljev.md
+  heading: Zaliv Saldun
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-trogirski-kanal
+  section_id: sec-01-04-trogir-und-trogirski-kanal
+  section_path: chapters/01-trogir-und-ciovo/sections/04-trogir-und-trogirski-kanal.md
+  heading: Trogirski kanal und Brücken
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-trogir
+  section_id: sec-01-04-trogir-und-trogirski-kanal
+  section_path: chapters/01-trogir-und-ciovo/sections/04-trogir-und-trogirski-kanal.md
+  heading: Trogir
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-aci-marina-trogir
+  section_id: sec-01-04-trogir-und-trogirski-kanal
+  section_path: chapters/01-trogir-und-ciovo/sections/04-trogir-und-trogirski-kanal.md
+  heading: ACI Marina Trogir und SCT Marina
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-sct-marina-trogir
+  section_id: sec-01-04-trogir-und-trogirski-kanal
+  section_path: chapters/01-trogir-und-ciovo/sections/04-trogir-und-trogirski-kanal.md
+  heading: ACI Marina Trogir und SCT Marina
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-marina-baotic
+  section_id: sec-01-04-trogir-und-trogirski-kanal
+  section_path: chapters/01-trogir-und-ciovo/sections/04-trogir-und-trogirski-kanal.md
+  heading: Marina Baotić (Seget Donji)
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-divulje
+  section_id: sec-01-04-trogir-und-trogirski-kanal
+  section_path: chapters/01-trogir-und-ciovo/sections/04-trogir-und-trogirski-kanal.md
+  heading: Divulje
+  heading_ordinal: 5
+  match: heading
+- place_id: pl-ciovo
+  section_id: sec-01-05-ciovo
+  section_path: chapters/01-trogir-und-ciovo/sections/05-ciovo.md
+  match: section
+- place_id: pl-ciovo
+  section_id: sec-01-04-trogir-und-trogirski-kanal
+  section_path: chapters/01-trogir-und-ciovo/sections/04-trogir-und-trogirski-kanal.md
+  heading: Trogirski kanal und Brücken
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-splitski-kanal
+  section_id: sec-02-01-splitski-kanal-und-plic-macina
+  section_path: chapters/02-kastela-und-split/sections/01-splitski-kanal-und-plic-macina.md
+  heading: Splitski kanal
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-plic-macina
+  section_id: sec-02-01-splitski-kanal-und-plic-macina
+  section_path: chapters/02-kastela-und-split/sections/01-splitski-kanal-und-plic-macina.md
+  heading: Plić Mačina
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-split
+  section_id: sec-02-02-split
+  section_path: chapters/02-kastela-und-split/sections/02-split.md
+  heading: Hafen Split
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-aci-marina-split
+  section_id: sec-02-02-split
+  section_path: chapters/02-kastela-und-split/sections/02-split.md
+  heading: ACI Marina Split
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-marina-zenta
+  section_id: sec-02-02-split
+  section_path: chapters/02-kastela-und-split/sections/02-split.md
+  heading: Stadtkai, Marina Zenta, Spinut und Poljud
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-luka-spinut
+  section_id: sec-02-02-split
+  section_path: chapters/02-kastela-und-split/sections/02-split.md
+  heading: Stadtkai, Marina Zenta, Spinut und Poljud
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-luka-poljud
+  section_id: sec-02-02-split
+  section_path: chapters/02-kastela-und-split/sections/02-split.md
+  heading: Stadtkai, Marina Zenta, Spinut und Poljud
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-kastelanski-zaljev
+  section_id: sec-02-03-kastelanski-zaljev
+  section_path: chapters/02-kastela-und-split/sections/03-kastelanski-zaljev.md
+  match: section
+- place_id: pl-marina-kastela
+  section_id: sec-02-03-kastelanski-zaljev
+  section_path: chapters/02-kastela-und-split/sections/03-kastelanski-zaljev.md
+  heading: Marina Kaštela (Kaštel Gomilica)
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-solta
+  section_id: sec-03-01-ueberblick
+  section_path: chapters/03-solta/sections/01-ueberblick.md
+  match: section
+- place_id: pl-otocic-stipanska
+  section_id: sec-03-01-ueberblick
+  section_path: chapters/03-solta/sections/01-ueberblick.md
+  match: section
+- place_id: pl-otocic-stipanska
+  section_id: sec-03-03-soltanski-kanal
+  section_path: chapters/03-solta/sections/03-soltanski-kanal.md
+  match: section
+- place_id: pl-maslinica
+  section_id: sec-03-01-ueberblick
+  section_path: chapters/03-solta/sections/01-ueberblick.md
+  heading: Maslinica
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-rogac
+  section_id: sec-03-01-ueberblick
+  section_path: chapters/03-solta/sections/01-ueberblick.md
+  heading: Rogač
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-necujam
+  section_id: sec-03-01-ueberblick
+  section_path: chapters/03-solta/sections/01-ueberblick.md
+  heading: Nečujam
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-stomorska
+  section_id: sec-03-01-ueberblick
+  section_path: chapters/03-solta/sections/01-ueberblick.md
+  heading: Stomorska
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-splitska-vrata
+  section_id: sec-03-02-splitska-vrata
+  section_path: chapters/03-solta/sections/02-splitska-vrata.md
+  match: section
+- place_id: pl-soltanski-kanal
+  section_id: sec-03-03-soltanski-kanal
+  section_path: chapters/03-solta/sections/03-soltanski-kanal.md
+  match: section
+- place_id: pl-brac
+  section_id: sec-04-01-ueberblick
+  section_path: chapters/04-brac/sections/01-ueberblick.md
+  match: section
+- place_id: pl-rt-lascatna
+  section_id: sec-04-01-ueberblick
+  section_path: chapters/04-brac/sections/01-ueberblick.md
+  match: section
+- place_id: pl-rt-razanj
+  section_id: sec-04-01-ueberblick
+  section_path: chapters/04-brac/sections/01-ueberblick.md
+  match: section
+- place_id: pl-rt-razanj
+  section_id: sec-03-01-ueberblick
+  section_path: chapters/03-solta/sections/01-ueberblick.md
+  match: section
+- place_id: pl-bol
+  section_id: sec-04-02-suedkueste-bol
+  section_path: chapters/04-brac/sections/02-suedkueste-bol.md
+  match: section
+- place_id: pl-sumartin
+  section_id: sec-04-03-ostende-sumartin-und-povlja
+  section_path: chapters/04-brac/sections/03-ostende-sumartin-und-povlja.md
+  heading: Sumartin
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-povlja
+  section_id: sec-04-03-ostende-sumartin-und-povlja
+  section_path: chapters/04-brac/sections/03-ostende-sumartin-und-povlja.md
+  heading: Povlja
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-pucisca
+  section_id: sec-04-04-nordkueste-pucisca-supetar-sutivan
+  section_path: chapters/04-brac/sections/04-nordkueste-pucisca-supetar-sutivan.md
+  heading: Pučišća
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-supetar
+  section_id: sec-04-04-nordkueste-pucisca-supetar-sutivan
+  section_path: chapters/04-brac/sections/04-nordkueste-pucisca-supetar-sutivan.md
+  heading: Supetar
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-sutivan
+  section_id: sec-04-04-nordkueste-pucisca-supetar-sutivan
+  section_path: chapters/04-brac/sections/04-nordkueste-pucisca-supetar-sutivan.md
+  heading: Sutivan
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-luka-milna
+  section_id: sec-04-05-westende-milna
+  section_path: chapters/04-brac/sections/05-westende-milna.md
+  heading: Luka Milna
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-aci-marina-milna
+  section_id: sec-04-05-westende-milna
+  section_path: chapters/04-brac/sections/05-westende-milna.md
+  heading: Marinas und Stadtkai
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-marina-vlaska
+  section_id: sec-04-05-westende-milna
+  section_path: chapters/04-brac/sections/05-westende-milna.md
+  heading: Marinas und Stadtkai
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-bracki-kanal
+  section_id: sec-04-06-bracki-kanal
+  section_path: chapters/04-brac/sections/06-bracki-kanal.md
+  match: section
+- place_id: pl-dugi-rat
+  section_id: sec-05-01-dugi-rat-und-omis
+  section_path: chapters/05-omis-und-die-makarska-riviera/sections/01-dugi-rat-und-omis.md
+  heading: Dugi Rat
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-omis
+  section_id: sec-05-01-dugi-rat-und-omis
+  section_path: chapters/05-omis-und-die-makarska-riviera/sections/01-dugi-rat-und-omis.md
+  heading: Omiš
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-ravnice
+  section_id: sec-05-01-dugi-rat-und-omis
+  section_path: chapters/05-omis-und-die-makarska-riviera/sections/01-dugi-rat-und-omis.md
+  heading: Omiš
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-uvala-vrulja
+  section_id: sec-05-02-uvala-vrulja
+  section_path: chapters/05-omis-und-die-makarska-riviera/sections/02-uvala-vrulja.md
+  match: section
+- place_id: pl-uvala-vrulja
+  section_id: sec-04-06-bracki-kanal
+  section_path: chapters/04-brac/sections/06-bracki-kanal.md
+  match: section
+- place_id: pl-luka-makarska
+  section_id: sec-05-03-makarska
+  section_path: chapters/05-omis-und-die-makarska-riviera/sections/03-makarska.md
+  heading: Luka Makarska
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-baska-voda
+  section_id: sec-05-04-makarska-riviera-bis-gradac
+  section_path: chapters/05-omis-und-die-makarska-riviera/sections/04-makarska-riviera-bis-gradac.md
+  heading: Baška Voda
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-marina-ramova
+  section_id: sec-05-04-makarska-riviera-bis-gradac
+  section_path: chapters/05-omis-und-die-makarska-riviera/sections/04-makarska-riviera-bis-gradac.md
+  heading: Marina Ramova (Krvavica)
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-rt-podkapec
+  section_id: sec-05-04-makarska-riviera-bis-gradac
+  section_path: chapters/05-omis-und-die-makarska-riviera/sections/04-makarska-riviera-bis-gradac.md
+  heading: Rt Podkapec
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-gradac
+  section_id: sec-05-04-makarska-riviera-bis-gradac
+  section_path: chapters/05-omis-und-die-makarska-riviera/sections/04-makarska-riviera-bis-gradac.md
+  heading: Gradac
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-hvar-insel
+  section_id: sec-06-01-hvar
+  section_path: chapters/06-hvar-stadt-und-pakleni-otoci/sections/01-hvar.md
+  match: section
+- place_id: pl-rt-pelegrin
+  section_id: sec-06-01-hvar
+  section_path: chapters/06-hvar-stadt-und-pakleni-otoci/sections/01-hvar.md
+  match: section
+- place_id: pl-pakleni-otoci
+  section_id: sec-06-02-pakleni-otoci
+  section_path: chapters/06-hvar-stadt-und-pakleni-otoci/sections/02-pakleni-otoci.md
+  match: section
+- place_id: pl-sveti-klement
+  section_id: sec-06-02-pakleni-otoci
+  section_path: chapters/06-hvar-stadt-und-pakleni-otoci/sections/02-pakleni-otoci.md
+  heading: Sveti Klement und ACI Marina Palmižana
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-aci-marina-palmizana
+  section_id: sec-06-02-pakleni-otoci
+  section_path: chapters/06-hvar-stadt-und-pakleni-otoci/sections/02-pakleni-otoci.md
+  heading: Sveti Klement und ACI Marina Palmižana
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-pakleni-kanal
+  section_id: sec-06-03-pakleni-kanal
+  section_path: chapters/06-hvar-stadt-und-pakleni-otoci/sections/03-pakleni-kanal.md
+  match: section
+- place_id: pl-otocic-pokonji-dol
+  section_id: sec-06-03-pakleni-kanal
+  section_path: chapters/06-hvar-stadt-und-pakleni-otoci/sections/03-pakleni-kanal.md
+  match: section
+- place_id: pl-luka-hvar
+  section_id: sec-06-04-luka-hvar
+  section_path: chapters/06-hvar-stadt-und-pakleni-otoci/sections/04-luka-hvar.md
+  heading: Ansteuerung und Hafen
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-luka-hvar
+  section_id: sec-06-04-luka-hvar
+  section_path: chapters/06-hvar-stadt-und-pakleni-otoci/sections/04-luka-hvar.md
+  heading: Liegen in Hvar
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-borovac
+  section_id: sec-06-04-luka-hvar
+  section_path: chapters/06-hvar-stadt-und-pakleni-otoci/sections/04-luka-hvar.md
+  heading: Liegen in Hvar
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-starigradski-zaljev
+  section_id: sec-07-01-starigradski-zaljev
+  section_path: chapters/07-stari-grad-und-jelsa/sections/01-starigradski-zaljev.md
+  match: section
+- place_id: pl-stari-grad
+  section_id: sec-07-01-starigradski-zaljev
+  section_path: chapters/07-stari-grad-und-jelsa/sections/01-starigradski-zaljev.md
+  heading: Stari Grad
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-hvarski-kanal
+  section_id: sec-07-02-hvarski-kanal
+  section_path: chapters/07-stari-grad-und-jelsa/sections/02-hvarski-kanal.md
+  match: section
+- place_id: pl-vrboska
+  section_id: sec-07-03-vrboska-und-jelsa
+  section_path: chapters/07-stari-grad-und-jelsa/sections/03-vrboska-und-jelsa.md
+  heading: Vrboska
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-jelsa
+  section_id: sec-07-03-vrboska-und-jelsa
+  section_path: chapters/07-stari-grad-und-jelsa/sections/03-vrboska-und-jelsa.md
+  heading: Jelsa
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-rt-sucuraj
+  section_id: sec-07-03-sucuraj
+  section_path: chapters/07-stari-grad-und-jelsa/sections/03-sucuraj.md
+  match: section
+- place_id: pl-vis-insel
+  section_id: sec-08-01-ueberblick
+  section_path: chapters/08-vis-und-komiza/sections/01-ueberblick.md
+  match: section
+- place_id: pl-vis-insel
+  section_id: sec-08-04-verbote
+  section_path: chapters/08-vis-und-komiza/sections/04-verbote.md
+  match: section
+- place_id: pl-rt-stoncica
+  section_id: sec-08-01-ueberblick
+  section_path: chapters/08-vis-und-komiza/sections/01-ueberblick.md
+  match: section
+- place_id: pl-rt-stupisce
+  section_id: sec-08-01-ueberblick
+  section_path: chapters/08-vis-und-komiza/sections/01-ueberblick.md
+  match: section
+- place_id: pl-komiza
+  section_id: sec-08-02-komiza
+  section_path: chapters/08-vis-und-komiza/sections/02-komiza.md
+  match: section
+- place_id: pl-viska-luka
+  section_id: sec-08-03-viska-luka
+  section_path: chapters/08-vis-und-komiza/sections/03-viska-luka.md
+  match: section
+- place_id: pl-vis-stadt
+  section_id: sec-08-03-viska-luka
+  section_path: chapters/08-vis-und-komiza/sections/03-viska-luka.md
+  heading: Vis-Stadt
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-bisevo
+  section_id: sec-09-01-bisevo
+  section_path: chapters/09-bisevo-und-die-ausseninseln/sections/01-bisevo.md
+  match: section
+- place_id: pl-bisevski-kanal
+  section_id: sec-09-01-bisevo
+  section_path: chapters/09-bisevo-und-die-ausseninseln/sections/01-bisevo.md
+  heading: Biševski kanal
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-modra-spilja
+  section_id: sec-09-01-bisevo
+  section_path: chapters/09-bisevo-und-die-ausseninseln/sections/01-bisevo.md
+  heading: Modra špilja
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-mezuporat
+  section_id: sec-09-01-bisevo
+  section_path: chapters/09-bisevo-und-die-ausseninseln/sections/01-bisevo.md
+  heading: Modra špilja
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-sveti-andrija
+  section_id: sec-09-02-sveti-andrija-und-brusnik
+  section_path: chapters/09-bisevo-und-die-ausseninseln/sections/02-sveti-andrija-und-brusnik.md
+  heading: Sveti Andrija
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-otocic-brusnik
+  section_id: sec-09-02-sveti-andrija-und-brusnik
+  section_path: chapters/09-bisevo-und-die-ausseninseln/sections/02-sveti-andrija-und-brusnik.md
+  heading: Brusnik
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-otocic-jabuka
+  section_id: sec-09-03-jabuka
+  section_path: chapters/09-bisevo-und-die-ausseninseln/sections/03-jabuka.md
+  match: section
+position_gaps:
+- place_id: pl-otocic-muljica
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-uvala-stari-trogir
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-luka-drvenik
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-uvala-vela-rina
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-drvenicka-vrata
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-zaliv-marina
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-zaliv-saldun
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-trogir
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-aci-marina-trogir
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-sct-marina-trogir
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-marina-baotic
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-divulje
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-splitski-kanal
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-aci-marina-split
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-marina-zenta
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-luka-spinut
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-luka-poljud
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-kastelanski-zaljev
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-marina-kastela
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-otocic-stipanska
+  reason: Die bisher gespeicherte Position 43°19'N, 16°24'E ist die Koordinate von Rt Ražanj (Vorlage
+    nennt für beide dieselbe Koordinate, Prüfmarker in 3.1). Entfernt; eigene Position offen.
+- place_id: pl-maslinica
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-rogac
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-necujam
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-stomorska
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-rt-lascatna
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-bol
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-sumartin
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-povlja
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-pucisca
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-supetar
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-sutivan
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-luka-milna
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-aci-marina-milna
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-marina-vlaska
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-bracki-kanal
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-dugi-rat
+  reason: Nur hergeleitete Position; Quellbeleg oder Kartenabgleich offen.
+- place_id: pl-ravnice
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-uvala-vrulja
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-baska-voda
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-marina-ramova
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-sveti-klement
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-aci-marina-palmizana
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-pakleni-kanal
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-borovac
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-stari-grad
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-hvarski-kanal
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-vrboska
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-jelsa
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-rt-stoncica
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-rt-stupisce
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-komiza
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-viska-luka
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-vis-stadt
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-bisevski-kanal
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-modra-spilja
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-mezuporat
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).
+- place_id: pl-otocic-brusnik
+  reason: Keine Position im Manuskript oder in der Vorlage; im Korrekturlauf belegen (amtliche Quelle
+    oder OSM).

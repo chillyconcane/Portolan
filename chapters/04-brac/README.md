@@ -12,12 +12,12 @@ Die Insel Brač beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Überblick | `approved` |
-| 4.2 | Südküste: Bol | `approved` |
-| 4.3 | Ostende: Sumartin und Povlja | `approved` |
-| 4.4 | Nordküste: Pučišća, Supetar, Sutivan | `approved` |
-| 4.5 | Westende: Milna | `approved` |
-| 4.6 | Brački kanal | `approved` |
+| 4.1 | Überblick | `revision` |
+| 4.2 | Südküste: Bol | `revision` |
+| 4.3 | Ostende: Sumartin und Povlja | `revision` |
+| 4.4 | Nordküste: Pučišća, Supetar, Sutivan | `revision` |
+| 4.5 | Westende: Milna | `revision` |
+| 4.6 | Brački kanal | `revision` |
 
 ## Kapitelstatus
 
@@ -25,4 +25,4 @@ Die Insel Brač beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

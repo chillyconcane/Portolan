@@ -12,9 +12,9 @@ Die abgelegenen Inseln Mitteldalmatiens beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 9.1 | Biševo | `approved` |
-| 9.2 | Sveti Andrija und Brusnik | `approved` |
-| 9.3 | Jabuka | `approved` |
+| 9.1 | Biševo | `revision` |
+| 9.2 | Sveti Andrija und Brusnik | `revision` |
+| 9.3 | Jabuka | `revision` |
 
 ## Kapitelstatus
 
@@ -22,4 +22,4 @@ Die abgelegenen Inseln Mitteldalmatiens beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

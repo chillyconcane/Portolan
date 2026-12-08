@@ -12,9 +12,10 @@ Den Norden und Osten von Hvar beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 7.1 | Starigradski zaljev | `approved` |
-| 7.2 | Hvarski kanal | `approved` |
-| 7.3 | Sućuraj | `approved` |
+| 7.1 | Starigradski zaljev | `revision` |
+| 7.2 | Hvarski kanal | `revision` |
+| 7.3 | Vrboska und Jelsa | `writing` |
+| 7.4 | Sućuraj | `revision` |
 
 ## Kapitelstatus
 
@@ -22,4 +23,4 @@ Den Norden und Osten von Hvar beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

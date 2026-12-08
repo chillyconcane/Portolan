@@ -12,9 +12,9 @@ Die Insel Šolta beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `approved` |
-| 3.2 | Splitska vrata | `approved` |
-| 3.3 | Šoltanski kanal | `approved` |
+| 3.1 | Überblick | `revision` |
+| 3.2 | Splitska vrata | `revision` |
+| 3.3 | Šoltanski kanal | `revision` |
 
 ## Kapitelstatus
 
@@ -22,4 +22,4 @@ Die Insel Šolta beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.
