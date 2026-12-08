@@ -1644,7 +1644,9 @@
       "updated_at": "2026-12-08T22:38:56Z",
       "last_commit": "Band Marmarameer – Reviergrundlagen: Bandprofil und Planung",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-revier-marmarameer",
+      "volume": 1
     },
     {
       "branch": "buch/revier-marmarameer-istanbul-bosporus-und-prinzeninseln",
@@ -1672,7 +1674,9 @@
       "updated_at": "2026-12-08T22:39:07Z",
       "last_commit": "Band Istanbul, Bosporus und Prinzeninseln: Bandprofil und Planung",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-revier-marmarameer",
+      "volume": 4
     },
     {
       "branch": "buch/revier-marmarameer-oestliches-marmarameer",
@@ -1700,7 +1704,9 @@
       "updated_at": "2026-12-08T22:39:10Z",
       "last_commit": "Band Östliches Marmarameer: Bandprofil und Planung",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-revier-marmarameer",
+      "volume": 5
     },
     {
       "branch": "buch/revier-marmarameer-suedkueste-und-marmara-inseln",
@@ -1728,7 +1734,9 @@
       "updated_at": "2026-12-08T22:38:59Z",
       "last_commit": "Band Südküste und Marmara-Inseln: Bandprofil und Planung",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-revier-marmarameer",
+      "volume": 2
     },
     {
       "branch": "buch/revier-marmarameer-thrakische-kueste",
@@ -1756,7 +1764,9 @@
       "updated_at": "2026-12-08T22:39:03Z",
       "last_commit": "Band Thrakische Küste: Bandprofil und Planung",
       "editions": [],
-      "last_edition": null
+      "last_edition": null,
+      "series": "ser-revier-marmarameer",
+      "volume": 3
     },
     {
       "branch": "buch/revier-marokko-und-algerien-grundlagen",
@@ -4906,6 +4916,20 @@
         "buch/revier-lykien-und-zypern-finike-bis-antalya",
         "buch/revier-lykien-und-zypern-alanya-bis-iskenderun",
         "buch/revier-lykien-und-zypern-zypern"
+      ]
+    },
+    {
+      "id": "ser-revier-marmarameer",
+      "title": "Marmarameer",
+      "subtitle": "",
+      "kind": "standalone",
+      "description": "Revierbände für das Marmarameer zwischen Dardanellen und Bosporus.",
+      "volumes": [
+        "buch/revier-marmarameer-grundlagen",
+        "buch/revier-marmarameer-suedkueste-und-marmara-inseln",
+        "buch/revier-marmarameer-thrakische-kueste",
+        "buch/revier-marmarameer-istanbul-bosporus-und-prinzeninseln",
+        "buch/revier-marmarameer-oestliches-marmarameer"
       ]
     },
     {
