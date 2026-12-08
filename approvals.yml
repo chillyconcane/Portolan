@@ -769,3 +769,661 @@ entries:
   by: ploeffler
   commit: 91af51a71a286e47a96b2cc923809cb3cb51dea6
   note: content_sha256=1d84def1e2f34c6a11727a646bd9ed1cf02763cba3d161af7ea62978e959a3ec
+- kind: section
+  action: revoked
+  id: sec-01-01-bojana
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-01-01-bojana
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-01-01-bojana
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-01-02-hrid-deran-und-die-kueste-bis-ulcinj
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-01-02-hrid-deran-und-die-kueste-bis-ulcinj
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-01-02-hrid-deran-und-die-kueste-bis-ulcinj
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-01-03-kuestenstrom
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-01-03-kuestenstrom
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-01-03-kuestenstrom
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-02-01-drin-bucht
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-02-01-drin-bucht
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-02-01-drin-bucht
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-02-02-kep-i-shengjinit
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-02-02-kep-i-shengjinit
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-02-02-kep-i-shengjinit
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-02-03-shengjin
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-02-03-shengjin
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-02-03-shengjin
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-03-01-kep-i-rodonit
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-03-01-kep-i-rodonit
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-03-01-kep-i-rodonit
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-03-02-gji-i-lalzit
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-03-02-gji-i-lalzit
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-03-02-gji-i-lalzit
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-03-03-kep-i-palit
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-03-03-kep-i-palit
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-03-03-kep-i-palit
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-03-04-kueste-bis-durres
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-03-04-kueste-bis-durres
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-03-04-kueste-bis-durres
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-04-01-gji-i-durresit
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-04-01-gji-i-durresit
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-04-01-gji-i-durresit
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-04-02-durres
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-04-02-durres
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-04-02-durres
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-04-03-warnungen-der-vorlage
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-04-03-warnungen-der-vorlage
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-04-03-warnungen-der-vorlage
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-05-01-ueberblick
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-05-01-ueberblick
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-05-01-ueberblick
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-05-02-vjosa
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-05-02-vjosa
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-05-02-vjosa
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-05-03-kep-i-semanit
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-05-03-kep-i-semanit
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-05-03-kep-i-semanit
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-05-04-seman-und-shkumbin
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-05-04-seman-und-shkumbin
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-05-04-seman-und-shkumbin
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-05-05-kep-i-lagit
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-05-05-kep-i-lagit
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-05-05-kep-i-lagit
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-06-01-gjiri-i-vlores
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-06-01-gjiri-i-vlores
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-06-01-gjiri-i-vlores
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-06-02-vlore
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-06-02-vlore
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-06-02-vlore
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-06-03-warnungen-der-vorlage
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-06-03-warnungen-der-vorlage
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-06-03-warnungen-der-vorlage
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-07-01-karaburun
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-07-01-karaburun
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-07-01-karaburun
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-07-02-sazan
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-07-02-sazan
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-07-02-sazan
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-08-01-ueberblick
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-08-01-ueberblick
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-08-01-ueberblick
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-08-02-porto-palermo
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-08-02-porto-palermo
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-08-02-porto-palermo
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-08-03-gryk-e-spiles
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-08-03-gryk-e-spiles
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-08-03-gryk-e-spiles
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-08-04-rruge-e-bardhe
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-08-04-rruge-e-bardhe
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-08-04-rruge-e-bardhe
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-08-05-strom
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-08-05-strom
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-08-05-strom
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-09-01-ueberblick
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-09-01-ueberblick
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-09-01-ueberblick
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-09-02-kep-i-kefali
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-09-02-kep-i-kefali
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-09-02-kep-i-kefali
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-09-03-gji-i-sarandes
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-09-03-gji-i-sarandes
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-09-03-gji-i-sarandes
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen.'
+- kind: writing
+  action: granted
+  id: sec-09-04-ksamil-und-butrint
+  at: '2026-12-08T09:59:41.506129+00:00'
+  by: chat
+  commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+  note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen; neuer Abschnitt nach Gliederungsvorschlag.'

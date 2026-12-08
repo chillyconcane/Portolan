@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Orikum, Palermo, Himarë, Porto Palermo, Kep i Kefali.
+Porto Palermo, Himarë und Gryk e Spiles, Rrugë e Bardhë, Strom an der Riviera.
 
 ## Ziel des Kapitels
 
@@ -12,11 +12,11 @@ Die Küste zwischen Karaburun und Sarandë beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 8.1 | Überblick | `approved` |
-| 8.2 | Porto Palermo | `approved` |
-| 8.3 | Gryk e Spiles | `approved` |
-| 8.4 | Rrugë e Bardhë | `approved` |
-| 8.5 | Strom | `approved` |
+| 8.1 | Überblick | `revision` |
+| 8.2 | Porto Palermo | `revision` |
+| 8.3 | Himarë und Gryk e Spiles | `revision` |
+| 8.4 | Rrugë e Bardhë | `revision` |
+| 8.5 | Strom | `revision` |
 
 ## Kapitelstatus
 
@@ -24,4 +24,4 @@ Die Küste zwischen Karaburun und Sarandë beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

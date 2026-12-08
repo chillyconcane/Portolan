@@ -1,0 +1,1057 @@
+source_commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+note: Ergänzende maschinenlesbare Zuordnung von Buch-Orten zu Unterabschnitten (### im Manuskript); native Buch-Orte
+  verweisen weiterhin auf Abschnitts-IDs. Keine Änderung der Programmschemata. OSM-Abgleich der Lücken erst im Korrekturlauf.
+links:
+- place_id: pl-bojana
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Gebrauch und Redaktionsstand
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-bojana
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Einreise und Zuständigkeiten
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-bojana
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Bojana (Lumi i Bunës)
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-bojana
+  section_id: sec-01-02-hrid-deran-und-die-kueste-bis-ulcinj
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/02-hrid-deran-und-die-kueste-bis-ulcinj.md
+  heading: Hrid Deran
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-hrid-deran
+  section_id: sec-01-02-hrid-deran-und-die-kueste-bis-ulcinj
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/02-hrid-deran-und-die-kueste-bis-ulcinj.md
+  heading: Hrid Deran
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-hrid-deran
+  section_id: sec-01-02-hrid-deran-und-die-kueste-bis-ulcinj
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/02-hrid-deran-und-die-kueste-bis-ulcinj.md
+  heading: Landmarken von Norden
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-ulcinj
+  section_id: sec-01-02-hrid-deran-und-die-kueste-bis-ulcinj
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/02-hrid-deran-und-die-kueste-bis-ulcinj.md
+  heading: Hrid Deran
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-ulcinj
+  section_id: sec-01-02-hrid-deran-und-die-kueste-bis-ulcinj
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/02-hrid-deran-und-die-kueste-bis-ulcinj.md
+  heading: Landmarken von Norden
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-pellg-i-drinit
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Bojana (Lumi i Bunës)
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-pellg-i-drinit
+  section_id: sec-02-01-drin-bucht
+  section_path: chapters/02-shengjin-und-die-drin-bucht/sections/01-drin-bucht.md
+  heading: Pellg i Drinit
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-kep-i-shengjinit
+  section_id: sec-02-02-kep-i-shengjinit
+  section_path: chapters/02-shengjin-und-die-drin-bucht/sections/02-kep-i-shengjinit.md
+  match: section
+- place_id: pl-kep-i-shengjinit
+  section_id: sec-02-03-shengjin
+  section_path: chapters/02-shengjin-und-die-drin-bucht/sections/03-shengjin.md
+  heading: Ansteuerung und Fahrwasser
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-kep-i-shengjinit
+  section_id: sec-02-03-shengjin
+  section_path: chapters/02-shengjin-und-die-drin-bucht/sections/03-shengjin.md
+  heading: Ankerplatz
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-shengjin
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Einreise und Zuständigkeiten
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-shengjin
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Bojana (Lumi i Bunës)
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-shengjin
+  section_id: sec-01-03-kuestenstrom
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/03-kuestenstrom.md
+  match: section
+- place_id: pl-shengjin
+  section_id: sec-02-02-kep-i-shengjinit
+  section_path: chapters/02-shengjin-und-die-drin-bucht/sections/02-kep-i-shengjinit.md
+  match: section
+- place_id: pl-shengjin
+  section_id: sec-02-03-shengjin
+  section_path: chapters/02-shengjin-und-die-drin-bucht/sections/03-shengjin.md
+  heading: Ansteuerung und Fahrwasser
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-shengjin
+  section_id: sec-02-03-shengjin
+  section_path: chapters/02-shengjin-und-die-drin-bucht/sections/03-shengjin.md
+  heading: Hafen
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-shengjin
+  section_id: sec-02-03-shengjin
+  section_path: chapters/02-shengjin-und-die-drin-bucht/sections/03-shengjin.md
+  heading: Einklarieren und Lotsen
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-shengjin
+  section_id: sec-02-03-shengjin
+  section_path: chapters/02-shengjin-und-die-drin-bucht/sections/03-shengjin.md
+  heading: Ankerplatz
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-shengjin
+  section_id: sec-03-01-kep-i-rodonit
+  section_path: chapters/03-kap-rodon-und-die-bucht-von-lalzi/sections/01-kep-i-rodonit.md
+  match: section
+- place_id: pl-kep-i-rodonit
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Einreise und Zuständigkeiten
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-kep-i-rodonit
+  section_id: sec-02-01-drin-bucht
+  section_path: chapters/02-shengjin-und-die-drin-bucht/sections/01-drin-bucht.md
+  heading: Pellg i Drinit
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-kep-i-rodonit
+  section_id: sec-02-02-kep-i-shengjinit
+  section_path: chapters/02-shengjin-und-die-drin-bucht/sections/02-kep-i-shengjinit.md
+  match: section
+- place_id: pl-kep-i-rodonit
+  section_id: sec-03-01-kep-i-rodonit
+  section_path: chapters/03-kap-rodon-und-die-bucht-von-lalzi/sections/01-kep-i-rodonit.md
+  match: section
+- place_id: pl-kep-i-rodonit
+  section_id: sec-03-02-gji-i-lalzit
+  section_path: chapters/03-kap-rodon-und-die-bucht-von-lalzi/sections/02-gji-i-lalzit.md
+  match: section
+- place_id: pl-kep-i-rodonit
+  section_id: sec-03-04-kueste-bis-durres
+  section_path: chapters/03-kap-rodon-und-die-bucht-von-lalzi/sections/04-kueste-bis-durres.md
+  match: section
+- place_id: pl-kep-i-rodonit
+  section_id: sec-06-01-gjiri-i-vlores
+  section_path: chapters/06-vlore/sections/01-gjiri-i-vlores.md
+  heading: Kep i Treporteve
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-gji-i-lalzit
+  section_id: sec-03-02-gji-i-lalzit
+  section_path: chapters/03-kap-rodon-und-die-bucht-von-lalzi/sections/02-gji-i-lalzit.md
+  match: section
+- place_id: pl-kep-i-palit
+  section_id: sec-03-02-gji-i-lalzit
+  section_path: chapters/03-kap-rodon-und-die-bucht-von-lalzi/sections/02-gji-i-lalzit.md
+  match: section
+- place_id: pl-kep-i-palit
+  section_id: sec-03-03-kep-i-palit
+  section_path: chapters/03-kap-rodon-und-die-bucht-von-lalzi/sections/03-kep-i-palit.md
+  match: section
+- place_id: pl-porto-romano
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Einreise und Zuständigkeiten
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-porto-romano
+  section_id: sec-03-04-kueste-bis-durres
+  section_path: chapters/03-kap-rodon-und-die-bucht-von-lalzi/sections/04-kueste-bis-durres.md
+  heading: Porto Romano
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-porto-romano
+  section_id: sec-04-02-durres
+  section_path: chapters/04-durres/sections/02-durres.md
+  heading: Yachten
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-gji-i-durresit
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Seekarten und Kampfmittel
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-gji-i-durresit
+  section_id: sec-03-04-kueste-bis-durres
+  section_path: chapters/03-kap-rodon-und-die-bucht-von-lalzi/sections/04-kueste-bis-durres.md
+  match: section
+- place_id: pl-gji-i-durresit
+  section_id: sec-04-01-gji-i-durresit
+  section_path: chapters/04-durres/sections/01-gji-i-durresit.md
+  heading: Die Bucht
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-gji-i-durresit
+  section_id: sec-05-01-ueberblick
+  section_path: chapters/05-von-durres-bis-zur-vjosa/sections/01-ueberblick.md
+  match: section
+- place_id: pl-gji-i-durresit
+  section_id: sec-05-05-kep-i-lagit
+  section_path: chapters/05-von-durres-bis-zur-vjosa/sections/05-kep-i-lagit.md
+  match: section
+- place_id: pl-kep-i-durresit
+  section_id: sec-04-01-gji-i-durresit
+  section_path: chapters/04-durres/sections/01-gji-i-durresit.md
+  heading: Die Bucht
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-kep-i-durresit
+  section_id: sec-04-01-gji-i-durresit
+  section_path: chapters/04-durres/sections/01-gji-i-durresit.md
+  heading: Kep i Durrësit
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-kep-i-durresit
+  section_id: sec-04-02-durres
+  section_path: chapters/04-durres/sections/02-durres.md
+  heading: Ansteuerung
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-kep-i-durresit
+  section_id: sec-04-02-durres
+  section_path: chapters/04-durres/sections/02-durres.md
+  heading: Reede
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-kep-i-durresit
+  section_id: sec-04-03-warnungen-der-vorlage
+  section_path: chapters/04-durres/sections/03-warnungen-der-vorlage.md
+  match: section
+- place_id: pl-durres
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Einreise und Zuständigkeiten
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-durres
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Seekarten und Kampfmittel
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-durres
+  section_id: sec-01-03-kuestenstrom
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/03-kuestenstrom.md
+  match: section
+- place_id: pl-durres
+  section_id: sec-03-01-kep-i-rodonit
+  section_path: chapters/03-kap-rodon-und-die-bucht-von-lalzi/sections/01-kep-i-rodonit.md
+  match: section
+- place_id: pl-durres
+  section_id: sec-03-04-kueste-bis-durres
+  section_path: chapters/03-kap-rodon-und-die-bucht-von-lalzi/sections/04-kueste-bis-durres.md
+  match: section
+- place_id: pl-durres
+  section_id: sec-03-04-kueste-bis-durres
+  section_path: chapters/03-kap-rodon-und-die-bucht-von-lalzi/sections/04-kueste-bis-durres.md
+  heading: Porto Romano
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-durres
+  section_id: sec-04-01-gji-i-durresit
+  section_path: chapters/04-durres/sections/01-gji-i-durresit.md
+  heading: Die Bucht
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-durres
+  section_id: sec-04-01-gji-i-durresit
+  section_path: chapters/04-durres/sections/01-gji-i-durresit.md
+  heading: Kep i Durrësit
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-durres
+  section_id: sec-04-02-durres
+  section_path: chapters/04-durres/sections/02-durres.md
+  heading: Ansteuerung
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-durres
+  section_id: sec-04-02-durres
+  section_path: chapters/04-durres/sections/02-durres.md
+  heading: Yachten
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-durres
+  section_id: sec-04-02-durres
+  section_path: chapters/04-durres/sections/02-durres.md
+  heading: Reede
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-durres
+  section_id: sec-04-03-warnungen-der-vorlage
+  section_path: chapters/04-durres/sections/03-warnungen-der-vorlage.md
+  match: section
+- place_id: pl-durres
+  section_id: sec-05-01-ueberblick
+  section_path: chapters/05-von-durres-bis-zur-vjosa/sections/01-ueberblick.md
+  match: section
+- place_id: pl-durres
+  section_id: sec-05-04-seman-und-shkumbin
+  section_path: chapters/05-von-durres-bis-zur-vjosa/sections/04-seman-und-shkumbin.md
+  match: section
+- place_id: pl-durres
+  section_id: sec-05-05-kep-i-lagit
+  section_path: chapters/05-von-durres-bis-zur-vjosa/sections/05-kep-i-lagit.md
+  match: section
+- place_id: pl-kep-i-lagit
+  section_id: sec-04-01-gji-i-durresit
+  section_path: chapters/04-durres/sections/01-gji-i-durresit.md
+  heading: Die Bucht
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-kep-i-lagit
+  section_id: sec-05-01-ueberblick
+  section_path: chapters/05-von-durres-bis-zur-vjosa/sections/01-ueberblick.md
+  match: section
+- place_id: pl-kep-i-lagit
+  section_id: sec-05-05-kep-i-lagit
+  section_path: chapters/05-von-durres-bis-zur-vjosa/sections/05-kep-i-lagit.md
+  match: section
+- place_id: pl-shkumbin
+  section_id: sec-05-01-ueberblick
+  section_path: chapters/05-von-durres-bis-zur-vjosa/sections/01-ueberblick.md
+  match: section
+- place_id: pl-shkumbin
+  section_id: sec-05-04-seman-und-shkumbin
+  section_path: chapters/05-von-durres-bis-zur-vjosa/sections/04-seman-und-shkumbin.md
+  match: section
+- place_id: pl-seman
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Einreise und Zuständigkeiten
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-seman
+  section_id: sec-05-01-ueberblick
+  section_path: chapters/05-von-durres-bis-zur-vjosa/sections/01-ueberblick.md
+  match: section
+- place_id: pl-seman
+  section_id: sec-05-03-kep-i-semanit
+  section_path: chapters/05-von-durres-bis-zur-vjosa/sections/03-kep-i-semanit.md
+  match: section
+- place_id: pl-seman
+  section_id: sec-05-04-seman-und-shkumbin
+  section_path: chapters/05-von-durres-bis-zur-vjosa/sections/04-seman-und-shkumbin.md
+  match: section
+- place_id: pl-karavasta
+  section_id: sec-05-04-seman-und-shkumbin
+  section_path: chapters/05-von-durres-bis-zur-vjosa/sections/04-seman-und-shkumbin.md
+  match: section
+- place_id: pl-kep-i-semanit
+  section_id: sec-05-01-ueberblick
+  section_path: chapters/05-von-durres-bis-zur-vjosa/sections/01-ueberblick.md
+  match: section
+- place_id: pl-kep-i-semanit
+  section_id: sec-05-03-kep-i-semanit
+  section_path: chapters/05-von-durres-bis-zur-vjosa/sections/03-kep-i-semanit.md
+  match: section
+- place_id: pl-kep-i-semanit
+  section_id: sec-05-04-seman-und-shkumbin
+  section_path: chapters/05-von-durres-bis-zur-vjosa/sections/04-seman-und-shkumbin.md
+  match: section
+- place_id: pl-lumi-i-vjoses
+  section_id: sec-05-01-ueberblick
+  section_path: chapters/05-von-durres-bis-zur-vjosa/sections/01-ueberblick.md
+  match: section
+- place_id: pl-lumi-i-vjoses
+  section_id: sec-05-02-vjosa
+  section_path: chapters/05-von-durres-bis-zur-vjosa/sections/02-vjosa.md
+  match: section
+- place_id: pl-gjiri-i-vlores
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Seekarten und Kampfmittel
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-gjiri-i-vlores
+  section_id: sec-05-01-ueberblick
+  section_path: chapters/05-von-durres-bis-zur-vjosa/sections/01-ueberblick.md
+  match: section
+- place_id: pl-gjiri-i-vlores
+  section_id: sec-06-01-gjiri-i-vlores
+  section_path: chapters/06-vlore/sections/01-gjiri-i-vlores.md
+  heading: Die Bucht
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-gjiri-i-vlores
+  section_id: sec-06-03-warnungen-der-vorlage
+  section_path: chapters/06-vlore/sections/03-warnungen-der-vorlage.md
+  heading: Marina Orikum
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-gjiri-i-vlores
+  section_id: sec-07-01-karaburun
+  section_path: chapters/07-sazan-und-karaburun/sections/01-karaburun.md
+  heading: Kep i Gjuhëzës und Kep i Karlovecit
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-kep-i-treporteve
+  section_id: sec-05-01-ueberblick
+  section_path: chapters/05-von-durres-bis-zur-vjosa/sections/01-ueberblick.md
+  match: section
+- place_id: pl-kep-i-treporteve
+  section_id: sec-05-02-vjosa
+  section_path: chapters/05-von-durres-bis-zur-vjosa/sections/02-vjosa.md
+  match: section
+- place_id: pl-kep-i-treporteve
+  section_id: sec-05-03-kep-i-semanit
+  section_path: chapters/05-von-durres-bis-zur-vjosa/sections/03-kep-i-semanit.md
+  match: section
+- place_id: pl-kep-i-treporteve
+  section_id: sec-06-01-gjiri-i-vlores
+  section_path: chapters/06-vlore/sections/01-gjiri-i-vlores.md
+  heading: Die Bucht
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-kep-i-treporteve
+  section_id: sec-06-01-gjiri-i-vlores
+  section_path: chapters/06-vlore/sections/01-gjiri-i-vlores.md
+  heading: Kep i Treporteve
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-vlore
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Einreise und Zuständigkeiten
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-vlore
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Seekarten und Kampfmittel
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-vlore
+  section_id: sec-05-01-ueberblick
+  section_path: chapters/05-von-durres-bis-zur-vjosa/sections/01-ueberblick.md
+  match: section
+- place_id: pl-vlore
+  section_id: sec-05-04-seman-und-shkumbin
+  section_path: chapters/05-von-durres-bis-zur-vjosa/sections/04-seman-und-shkumbin.md
+  match: section
+- place_id: pl-vlore
+  section_id: sec-06-01-gjiri-i-vlores
+  section_path: chapters/06-vlore/sections/01-gjiri-i-vlores.md
+  heading: Die Bucht
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-vlore
+  section_id: sec-06-01-gjiri-i-vlores
+  section_path: chapters/06-vlore/sections/01-gjiri-i-vlores.md
+  heading: Kep i Treporteve
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-vlore
+  section_id: sec-06-02-vlore
+  section_path: chapters/06-vlore/sections/02-vlore.md
+  heading: Hafen
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-vlore
+  section_id: sec-06-02-vlore
+  section_path: chapters/06-vlore/sections/02-vlore.md
+  heading: Behörden, Lotsen und Einklarieren
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-vlore
+  section_id: sec-06-02-vlore
+  section_path: chapters/06-vlore/sections/02-vlore.md
+  heading: Marina Vlorë
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-vlore
+  section_id: sec-06-02-vlore
+  section_path: chapters/06-vlore/sections/02-vlore.md
+  heading: Reede
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-vlore
+  section_id: sec-06-03-warnungen-der-vorlage
+  section_path: chapters/06-vlore/sections/03-warnungen-der-vorlage.md
+  heading: Marina Orikum
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-vlore
+  section_id: sec-07-01-karaburun
+  section_path: chapters/07-sazan-und-karaburun/sections/01-karaburun.md
+  heading: Kep i Gjuhëzës und Kep i Karlovecit
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-vlore
+  section_id: sec-08-01-ueberblick
+  section_path: chapters/08-die-albanische-riviera/sections/01-ueberblick.md
+  match: section
+- place_id: pl-vlore
+  section_id: sec-08-03-gryk-e-spiles
+  section_path: chapters/08-die-albanische-riviera/sections/03-gryk-e-spiles.md
+  heading: Hafen Himarë
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-marina-vlore
+  section_id: sec-06-02-vlore
+  section_path: chapters/06-vlore/sections/02-vlore.md
+  heading: Marina Vlorë
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-orikum
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Einreise und Zuständigkeiten
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-orikum
+  section_id: sec-06-03-warnungen-der-vorlage
+  section_path: chapters/06-vlore/sections/03-warnungen-der-vorlage.md
+  heading: Marina Orikum
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-kep-i-pasha-liman
+  section_id: sec-06-03-warnungen-der-vorlage
+  section_path: chapters/06-vlore/sections/03-warnungen-der-vorlage.md
+  heading: Sperrgebiet und Ankerverbot
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-gjiri-i-dukatit
+  section_id: sec-06-03-warnungen-der-vorlage
+  section_path: chapters/06-vlore/sections/03-warnungen-der-vorlage.md
+  heading: Sperrgebiet und Ankerverbot
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-karaburun
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Gebrauch und Redaktionsstand
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-karaburun
+  section_id: sec-06-01-gjiri-i-vlores
+  section_path: chapters/06-vlore/sections/01-gjiri-i-vlores.md
+  heading: Die Bucht
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-karaburun
+  section_id: sec-06-01-gjiri-i-vlores
+  section_path: chapters/06-vlore/sections/01-gjiri-i-vlores.md
+  heading: Ansteuerung
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-karaburun
+  section_id: sec-07-01-karaburun
+  section_path: chapters/07-sazan-und-karaburun/sections/01-karaburun.md
+  heading: Kep i Gjuhëzës und Kep i Karlovecit
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-karaburun
+  section_id: sec-07-01-karaburun
+  section_path: chapters/07-sazan-und-karaburun/sections/01-karaburun.md
+  heading: Meeresnationalpark Karaburun-Sazan
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-karaburun
+  section_id: sec-07-02-sazan
+  section_path: chapters/07-sazan-und-karaburun/sections/02-sazan.md
+  heading: Sperrgebiet
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-kep-i-gjuhezes
+  section_id: sec-06-01-gjiri-i-vlores
+  section_path: chapters/06-vlore/sections/01-gjiri-i-vlores.md
+  heading: Die Bucht
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-kep-i-gjuhezes
+  section_id: sec-07-01-karaburun
+  section_path: chapters/07-sazan-und-karaburun/sections/01-karaburun.md
+  heading: Kep i Gjuhëzës und Kep i Karlovecit
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-kep-i-gjuhezes
+  section_id: sec-07-01-karaburun
+  section_path: chapters/07-sazan-und-karaburun/sections/01-karaburun.md
+  heading: Meeresnationalpark Karaburun-Sazan
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-kep-i-gjuhezes
+  section_id: sec-07-01-karaburun
+  section_path: chapters/07-sazan-und-karaburun/sections/01-karaburun.md
+  heading: Strom
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-kep-i-gjuhezes
+  section_id: sec-08-01-ueberblick
+  section_path: chapters/08-die-albanische-riviera/sections/01-ueberblick.md
+  match: section
+- place_id: pl-kep-i-gjuhezes
+  section_id: sec-08-05-strom
+  section_path: chapters/08-die-albanische-riviera/sections/05-strom.md
+  match: section
+- place_id: pl-kep-i-karlovecit
+  section_id: sec-06-01-gjiri-i-vlores
+  section_path: chapters/06-vlore/sections/01-gjiri-i-vlores.md
+  heading: Die Bucht
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-kep-i-karlovecit
+  section_id: sec-06-01-gjiri-i-vlores
+  section_path: chapters/06-vlore/sections/01-gjiri-i-vlores.md
+  heading: Ansteuerung
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-kep-i-karlovecit
+  section_id: sec-07-01-karaburun
+  section_path: chapters/07-sazan-und-karaburun/sections/01-karaburun.md
+  heading: Kep i Gjuhëzës und Kep i Karlovecit
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-kep-i-karlovecit
+  section_id: sec-07-01-karaburun
+  section_path: chapters/07-sazan-und-karaburun/sections/01-karaburun.md
+  heading: Meeresnationalpark Karaburun-Sazan
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-kep-i-karlovecit
+  section_id: sec-07-02-sazan
+  section_path: chapters/07-sazan-und-karaburun/sections/02-sazan.md
+  heading: Die Insel
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-kepi-i-shen-vasilit
+  section_id: sec-07-01-karaburun
+  section_path: chapters/07-sazan-und-karaburun/sections/01-karaburun.md
+  heading: Kep i Gjuhëzës und Kep i Karlovecit
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-kepi-i-shen-vasilit
+  section_id: sec-07-01-karaburun
+  section_path: chapters/07-sazan-und-karaburun/sections/01-karaburun.md
+  heading: Meeresnationalpark Karaburun-Sazan
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-ishulli-i-sazanit
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Gebrauch und Redaktionsstand
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-ishulli-i-sazanit
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Seekarten und Kampfmittel
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-ishulli-i-sazanit
+  section_id: sec-06-01-gjiri-i-vlores
+  section_path: chapters/06-vlore/sections/01-gjiri-i-vlores.md
+  heading: Ansteuerung
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-ishulli-i-sazanit
+  section_id: sec-07-01-karaburun
+  section_path: chapters/07-sazan-und-karaburun/sections/01-karaburun.md
+  heading: Meeresnationalpark Karaburun-Sazan
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-ishulli-i-sazanit
+  section_id: sec-07-01-karaburun
+  section_path: chapters/07-sazan-und-karaburun/sections/01-karaburun.md
+  heading: Strom
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-ishulli-i-sazanit
+  section_id: sec-07-02-sazan
+  section_path: chapters/07-sazan-und-karaburun/sections/02-sazan.md
+  heading: Die Insel
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-ishulli-i-sazanit
+  section_id: sec-07-02-sazan
+  section_path: chapters/07-sazan-und-karaburun/sections/02-sazan.md
+  heading: Porto San Nicolo
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-ishulli-i-sazanit
+  section_id: sec-07-02-sazan
+  section_path: chapters/07-sazan-und-karaburun/sections/02-sazan.md
+  heading: Sperrgebiet
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-porto-san-nicolo
+  section_id: sec-07-02-sazan
+  section_path: chapters/07-sazan-und-karaburun/sections/02-sazan.md
+  heading: Die Insel
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-porto-san-nicolo
+  section_id: sec-07-02-sazan
+  section_path: chapters/07-sazan-und-karaburun/sections/02-sazan.md
+  heading: Porto San Nicolo
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-porto-san-nicolo
+  section_id: sec-07-02-sazan
+  section_path: chapters/07-sazan-und-karaburun/sections/02-sazan.md
+  heading: Sperrgebiet
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-porte-e-palermos
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Einreise und Zuständigkeiten
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-porte-e-palermos
+  section_id: sec-08-01-ueberblick
+  section_path: chapters/08-die-albanische-riviera/sections/01-ueberblick.md
+  match: section
+- place_id: pl-porte-e-palermos
+  section_id: sec-08-02-porto-palermo
+  section_path: chapters/08-die-albanische-riviera/sections/02-porto-palermo.md
+  match: section
+- place_id: pl-porte-e-palermos
+  section_id: sec-08-03-gryk-e-spiles
+  section_path: chapters/08-die-albanische-riviera/sections/03-gryk-e-spiles.md
+  heading: Gryk e Spiles
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-porte-e-palermos
+  section_id: sec-08-04-rruge-e-bardhe
+  section_path: chapters/08-die-albanische-riviera/sections/04-rruge-e-bardhe.md
+  match: section
+- place_id: pl-gryk-e-spiles
+  section_id: sec-08-01-ueberblick
+  section_path: chapters/08-die-albanische-riviera/sections/01-ueberblick.md
+  match: section
+- place_id: pl-gryk-e-spiles
+  section_id: sec-08-03-gryk-e-spiles
+  section_path: chapters/08-die-albanische-riviera/sections/03-gryk-e-spiles.md
+  heading: Gryk e Spiles
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-gryk-e-spiles
+  section_id: sec-08-03-gryk-e-spiles
+  section_path: chapters/08-die-albanische-riviera/sections/03-gryk-e-spiles.md
+  heading: Hafen Himarë
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-himare
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Einreise und Zuständigkeiten
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-himare
+  section_id: sec-08-01-ueberblick
+  section_path: chapters/08-die-albanische-riviera/sections/01-ueberblick.md
+  match: section
+- place_id: pl-himare
+  section_id: sec-08-03-gryk-e-spiles
+  section_path: chapters/08-die-albanische-riviera/sections/03-gryk-e-spiles.md
+  heading: Hafen Himarë
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-rruge-e-bardhe
+  section_id: sec-08-01-ueberblick
+  section_path: chapters/08-die-albanische-riviera/sections/01-ueberblick.md
+  match: section
+- place_id: pl-rruge-e-bardhe
+  section_id: sec-08-04-rruge-e-bardhe
+  section_path: chapters/08-die-albanische-riviera/sections/04-rruge-e-bardhe.md
+  match: section
+- place_id: pl-kep-i-kefali
+  section_id: sec-08-01-ueberblick
+  section_path: chapters/08-die-albanische-riviera/sections/01-ueberblick.md
+  match: section
+- place_id: pl-kep-i-kefali
+  section_id: sec-09-01-ueberblick
+  section_path: chapters/09-sarande/sections/01-ueberblick.md
+  heading: Straße von Korfu
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-kep-i-kefali
+  section_id: sec-09-02-kep-i-kefali
+  section_path: chapters/09-sarande/sections/02-kep-i-kefali.md
+  match: section
+- place_id: pl-sarande
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Gebrauch und Redaktionsstand
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-sarande
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Einreise und Zuständigkeiten
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-sarande
+  section_id: sec-07-01-karaburun
+  section_path: chapters/07-sazan-und-karaburun/sections/01-karaburun.md
+  heading: Meeresnationalpark Karaburun-Sazan
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-sarande
+  section_id: sec-08-01-ueberblick
+  section_path: chapters/08-die-albanische-riviera/sections/01-ueberblick.md
+  match: section
+- place_id: pl-sarande
+  section_id: sec-09-01-ueberblick
+  section_path: chapters/09-sarande/sections/01-ueberblick.md
+  heading: Straße von Korfu
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-sarande
+  section_id: sec-09-02-kep-i-kefali
+  section_path: chapters/09-sarande/sections/02-kep-i-kefali.md
+  match: section
+- place_id: pl-sarande
+  section_id: sec-09-03-gji-i-sarandes
+  section_path: chapters/09-sarande/sections/03-gji-i-sarandes.md
+  heading: Gji i Sarandës
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-sarande
+  section_id: sec-09-03-gji-i-sarandes
+  section_path: chapters/09-sarande/sections/03-gji-i-sarandes.md
+  heading: Hafen
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-sarande
+  section_id: sec-09-03-gji-i-sarandes
+  section_path: chapters/09-sarande/sections/03-gji-i-sarandes.md
+  heading: Einklarieren, Agenten und Lotsen
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-sarande
+  section_id: sec-09-04-ksamil-und-butrint
+  section_path: chapters/09-sarande/sections/04-ksamil-und-butrint.md
+  heading: Gji i Butrintit
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-gji-i-sarandes
+  section_id: sec-09-02-kep-i-kefali
+  section_path: chapters/09-sarande/sections/02-kep-i-kefali.md
+  match: section
+- place_id: pl-gji-i-sarandes
+  section_id: sec-09-03-gji-i-sarandes
+  section_path: chapters/09-sarande/sections/03-gji-i-sarandes.md
+  heading: Gji i Sarandës
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-nisis-peristerai
+  section_id: sec-09-01-ueberblick
+  section_path: chapters/09-sarande/sections/01-ueberblick.md
+  heading: Gefahren
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-kep-i-shkalles
+  section_id: sec-09-01-ueberblick
+  section_path: chapters/09-sarande/sections/01-ueberblick.md
+  heading: Straße von Korfu
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-kep-i-shkalles
+  section_id: sec-09-01-ueberblick
+  section_path: chapters/09-sarande/sections/01-ueberblick.md
+  heading: Gefahren
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-kep-i-shkalles
+  section_id: sec-09-03-gji-i-sarandes
+  section_path: chapters/09-sarande/sections/03-gji-i-sarandes.md
+  heading: Gji i Sarandës
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-kep-i-shkalles
+  section_id: sec-09-04-ksamil-und-butrint
+  section_path: chapters/09-sarande/sections/04-ksamil-und-butrint.md
+  heading: Kep i Shkallës und die Inseln von Ksamil
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-ishujt-e-ksamilit
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Gebrauch und Redaktionsstand
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-ishujt-e-ksamilit
+  section_id: sec-09-04-ksamil-und-butrint
+  section_path: chapters/09-sarande/sections/04-ksamil-und-butrint.md
+  heading: Kep i Shkallës und die Inseln von Ksamil
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-ishujt-e-ksamilit
+  section_id: sec-09-04-ksamil-und-butrint
+  section_path: chapters/09-sarande/sections/04-ksamil-und-butrint.md
+  heading: Nationalpark Butrint
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-gji-i-butrintit
+  section_id: sec-09-04-ksamil-und-butrint
+  section_path: chapters/09-sarande/sections/04-ksamil-und-butrint.md
+  heading: Gji i Butrintit
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-kep-i-stilo
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Einreise und Zuständigkeiten
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-kep-i-stilo
+  section_id: sec-09-01-ueberblick
+  section_path: chapters/09-sarande/sections/01-ueberblick.md
+  heading: Straße von Korfu
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-kep-i-stilo
+  section_id: sec-09-04-ksamil-und-butrint
+  section_path: chapters/09-sarande/sections/04-ksamil-und-butrint.md
+  heading: Kep i Shkallës und die Inseln von Ksamil
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-kep-i-stilo
+  section_id: sec-09-04-ksamil-und-butrint
+  section_path: chapters/09-sarande/sections/04-ksamil-und-butrint.md
+  heading: Kep i Stilo und die Grenze
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-kep-i-stilo
+  section_id: sec-09-04-ksamil-und-butrint
+  section_path: chapters/09-sarande/sections/04-ksamil-und-butrint.md
+  heading: Nationalpark Butrint
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-butrint
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Gebrauch und Redaktionsstand
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-butrint
+  section_id: sec-01-01-bojana
+  section_path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
+  heading: Einreise und Zuständigkeiten
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-butrint
+  section_id: sec-09-04-ksamil-und-butrint
+  section_path: chapters/09-sarande/sections/04-ksamil-und-butrint.md
+  heading: Kep i Shkallës und die Inseln von Ksamil
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-butrint
+  section_id: sec-09-04-ksamil-und-butrint
+  section_path: chapters/09-sarande/sections/04-ksamil-und-butrint.md
+  heading: Gji i Butrintit
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-butrint
+  section_id: sec-09-04-ksamil-und-butrint
+  section_path: chapters/09-sarande/sections/04-ksamil-und-butrint.md
+  heading: Nationalpark Butrint
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-strasse-von-korfu
+  section_id: sec-08-01-ueberblick
+  section_path: chapters/08-die-albanische-riviera/sections/01-ueberblick.md
+  match: section
+- place_id: pl-strasse-von-korfu
+  section_id: sec-08-05-strom
+  section_path: chapters/08-die-albanische-riviera/sections/05-strom.md
+  match: section
+- place_id: pl-strasse-von-korfu
+  section_id: sec-09-01-ueberblick
+  section_path: chapters/09-sarande/sections/01-ueberblick.md
+  heading: Straße von Korfu
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-strasse-von-korfu
+  section_id: sec-09-02-kep-i-kefali
+  section_path: chapters/09-sarande/sections/02-kep-i-kefali.md
+  match: section
+- place_id: pl-strasse-von-korfu
+  section_id: sec-09-04-ksamil-und-butrint
+  section_path: chapters/09-sarande/sections/04-ksamil-und-butrint.md
+  heading: Kep i Shkallës und die Inseln von Ksamil
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-strasse-von-korfu
+  section_id: sec-09-04-ksamil-und-butrint
+  section_path: chapters/09-sarande/sections/04-ksamil-und-butrint.md
+  heading: Gji i Butrintit
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-strasse-von-korfu
+  section_id: sec-09-04-ksamil-und-butrint
+  section_path: chapters/09-sarande/sections/04-ksamil-und-butrint.md
+  heading: Nationalpark Butrint
+  heading_ordinal: 4
+  match: heading
+position_gaps:
+- place_id: pl-bojana
+  reason: Die Mündungsposition in Pub. 132 (Abschn. 9.12) ist identisch mit Kep i Rodonit und offensichtlich fehlerhaft;
+    nicht übernommen. Grenzmündung im Korrekturlauf belegen.
+- place_id: pl-hrid-deran
+  reason: Nur relative Lage im Text (5 sm WNW der Südostmündung der Bojana); Bezugspunkt selbst ohne Position.
+- place_id: pl-kep-i-shengjinit
+  reason: Im Text nur das Feuer Mali Renzit auf dem Rücken über dem Kap; Feuerposition ist nicht die Kapposition.
+- place_id: pl-gji-i-lalzit
+  reason: Keine Position in Quelle oder Manuskript; nur Lage zwischen Kep i Palit und Kep i Rodonit.
+- place_id: pl-porto-romano
+  reason: Keine Position, Zufahrt oder Seezeichen in den ausgewerteten Quellen; Hafen im Ausbau.
+- place_id: pl-shkumbin
+  reason: Mündung nur relativ zu Kep i Semanit angegeben; Mündungen verlagern sich.
+- place_id: pl-seman
+  reason: Mündung nur relativ zu Kep i Semanit angegeben; Abstand 9 sm N geographisch zweifelhaft (Befund).
+- place_id: pl-karavasta
+  reason: Im Text nur die Position des Feuers Karavasta zwischen den Mündungen; keine Position der Lagune.
+- place_id: pl-marina-vlore
+  reason: Im Bau (Eröffnung laut Betreiber Sommer 2028); keine Position veröffentlicht.
+- place_id: pl-orikum
+  reason: Betreiber veröffentlicht keine Position; Stadtposition nicht als Marinaposition verwenden.
+- place_id: pl-gjiri-i-dukatit
+  reason: Keine Position der Bucht; nur Feuer Kep i Pasha Liman.
+- place_id: pl-karaburun
+  reason: Halbinsel; kein einzelner Bezugspunkt in den Quellen.
+- place_id: pl-gryk-e-spiles
+  reason: Keine Position in den Quellen; nur 2,5 sm NW von Porto Palermo.
+- place_id: pl-himare
+  reason: Keine Position des Hafens in den ausgewerteten Quellen; Zuordnung zur Gryk e Spiles nach Name und Lage
+    (Befund).
+- place_id: pl-rruge-e-bardhe
+  reason: Nur 11,5 sm NW von Porto Palermo; keine eigene Position.
+- place_id: pl-sarande
+  reason: Keine Hafenposition; das Feuer Nr. 14374 („SE. side“) ist dem Hafen nicht eindeutig zugeordnet (Befund).
+- place_id: pl-kep-i-shkalles
+  reason: Nur relativ (4 sm NNW von Kep i Stilo); keine Ableitung ohne Prüfung.
+- place_id: pl-ishujt-e-ksamilit
+  reason: Zuordnung der Inselgruppe im Seehandbuch zu den Inseln von Ksamil nur nach Lage (Befund); keine Position.
+- place_id: pl-butrint
+  reason: Schutzgebiet; kein einzelner Bezugspunkt.
+- place_id: pl-strasse-von-korfu
+  reason: Meerenge; kein einzelner Bezugspunkt.

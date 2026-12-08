@@ -2,22 +2,22 @@
 id: sec-03-01-kep-i-rodonit
 number: '3.1'
 title: Kep i Rodonit
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 3.1 Kep i Rodonit
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Kep i Rodonit als Grenze zwischen Drin-Bucht und Lalzi-Bucht.
 
 ## Kurzbeschreibung
 
-Kep i Rodonit, Gji i Lalzit, Ankerplätze, Kep i Palit.
+Kap mit Feuer, vorgelagerte Bank, Mindestabstand.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,6 +25,12 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Keine eindeutige Quellzuordnung in Pub. 131/132 gefunden; Abschnitt ist allgemein oder stützt sich auf andere Quellen. Zahlen, Wind- und Funkangaben: 2 von 2 in der Quelle bestätigt. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
+**Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 8.27–8.32 und 9.1–9.13, PDF-S. 143–152, elektronisch gelesen) und mit NGA Pub. 113, Ausgabe November 2025, Nr. 14272–14374. Behörden- und Betreiberseiten am 08.12.2026 im Browser gelesen (research/abrufe-2026-12-08.yml). Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-albanien-2026-12-08.yml. Keine Freigabe.
+
+**Feuerabgleich 08.12.2026:** Feuer Kep i Rodonit (14296) gegen Pub. 113, November 2025.
+
 ## Manuskript
 
-Kep i Rodonit (41°35'N, 19°27'E) ist ein schmaler, auffälliger, 30 m hoher Rücken, das kühne, steile Ende eines bewaldeten Vorgebirges. Das Kap trägt ein Leuchtfeuer und ist von einer Bank mit ungleichmäßigen Tiefen gesäumt; mindestens 3 sm Abstand halten.
+Kep i Rodonit (41°35'N, 19°27'E) ist ein schmaler, auffälliger Rücken, das steile Ende eines bewaldeten Vorgebirges. Das Feuer auf einer weißen, rot gebänderten Säule zeigt Fl(2)W 10s in 44 m Höhe, 9 sm Tragweite. Vor dem Kap liegt eine Bank mit ungleichmäßigen Tiefen; mindestens 3 sm Abstand halten.
+
+Kep i Rodonit trennt die Zuständigkeiten der Hafenkapitanate Shëngjin und Durrës (siehe 1.1).

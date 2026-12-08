@@ -2,19 +2,20 @@
 
 ## Kurzbeschreibung
 
-Gji i Sarandës, Hafen, Lotsenpflicht laut Vorlage, Nähe zu Korfu.
+Straße von Korfu, Kep i Kefali, Sarandë mit Hafen und Einklarieren, Ksamil und Butrint bis zur Grenze zu Griechenland.
 
 ## Ziel des Kapitels
 
-Sarandë als südlichsten Hafen beschreiben.
+Sarandë und die Küste bis zur Grenze zu Griechenland beschreiben.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 9.1 | Überblick | `approved` |
-| 9.2 | Kep i Kefali | `approved` |
-| 9.3 | Gji i Sarandës | `approved` |
+| 9.1 | Straße von Korfu und Ansteuerung | `revision` |
+| 9.2 | Kep i Kefali | `revision` |
+| 9.3 | Sarandë und Gji i Sarandës | `revision` |
+| 9.4 | Ksamil und Butrint | `writing` |
 
 ## Kapitelstatus
 
@@ -22,4 +23,4 @@ Sarandë als südlichsten Hafen beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

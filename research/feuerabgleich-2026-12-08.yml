@@ -1,0 +1,193 @@
+datum: '2026-12-08'
+quelle: NGA Pub. 113, List of Lights, November 2025 (bereitgestellte PDF, SHA-256 beginnt mit 90816c796bb5), Nr.
+  14272–14374
+vergleich: NGA Pub. 113, Ausgabe 2011 (list_of_lights.pdf, SHA-256 beginnt mit bc271ea1b007, ausgewertet über die
+  maschinenlesbare Extraktion des Quellenabgleichs)
+note: Elektronischer Textabgleich; Höhen im Verzeichnis in Fuß, im Lesetext in Metern umgerechnet. Im Lesetext stehen
+  ausschließlich Kennungen, Höhen und Tragweiten nach der Ausgabe November 2025. Nr. 14324 (Vjosë) ist 2025 noch
+  verzeichnet, aber als „Reported removed (2023)“ gekennzeichnet. Abweichungen 2011/2025 bei Kennung, Höhe oder
+  Lage betreffen vor allem Shëngjin (Nr. 14280–14284, neue Molenfeuer), Kep i Palit (Sektor entfallen), Karavasta,
+  die Molen von Porto San Nicolo, Kepi i Jugor, Kep i Gallovecit, Kepi i Kalasë, Grames und Sarandë (Nr. 14374).
+  Die Feuerhöhe von Kep i Lagit springt von 43 ft (2011) auf 233 ft (2025); im Lesetext steht die Angabe 2025 (71
+  m), Widerspruch zur Bauwerksangabe des Seehandbuchs als Befund geführt.
+kennung_geaendert:
+- nr: 14282
+  name: Mali Renzit
+  kennung_2011: Fl.(2)W. period 8s
+  kennung_2025: Fl.W. period 5s
+- nr: 14284
+  name: Kepi i Shengjinit, E
+  kennung_2011: Fl.R. period 6s
+  kennung_2025: Fl.G. period 5s
+- nr: 14300
+  name: Kep i Palit
+  kennung_2011: Fl.W.R. period 10s
+  kennung_2025: Fl.W. period 10s
+- nr: 14322
+  name: Karavastase
+  kennung_2011: Fl.W. period 8s
+  kennung_2025: Fl.W. period 3s
+- nr: 14332
+  name: Shen Nokole, N. mole
+  kennung_2011: Fl.G. period 3s
+  kennung_2025: Fl.G. period 4s
+- nr: 14336
+  name: S. mole
+  kennung_2011: Fl.R. period 3s
+  kennung_2025: Fl.R. period 4s
+- nr: 14337
+  name: Kepi I Jugor
+  kennung_2011: Fl.W. period 6s
+  kennung_2025: Fl.R. period 3s
+- nr: 14340
+  name: Kep i Gallovecit, entrance,
+  kennung_2011: Fl.W. period 5s
+  kennung_2025: Fl.G. period 3s
+- nr: 14351
+  name: Kepi i Kalase
+  kennung_2011: Fl.W. period 10s
+  kennung_2025: L.Fl.W. period 10s
+- nr: 14364
+  name: Grames
+  kennung_2011: Fl.W. period 8s
+  kennung_2025: Fl.W. period 6s
+- nr: 14374
+  name: SE. side
+  kennung_2011: Fl.W. period 9s
+  kennung_2025: Fl.(4)W. period 12s
+hoehe_geaendert:
+- nr: 14276
+  name: Ulcinj, on old fort
+  hoehe_ft_2011: 88
+  hoehe_ft_2025: 89
+- nr: 14280
+  name: Kepi i Shengjinit, S
+  hoehe_ft_2011: 79
+  hoehe_ft_2025: 36
+- nr: 14282
+  name: Mali Renzit
+  hoehe_ft_2011: 157
+  hoehe_ft_2025: 105
+- nr: 14284
+  name: Kepi i Shengjinit, E
+  hoehe_ft_2011: 39
+  hoehe_ft_2025: 20
+- nr: 14292
+  name: Talej
+  hoehe_ft_2011: 49
+  hoehe_ft_2025: 33
+- nr: 14296
+  name: Kep i Rodonit
+  hoehe_ft_2011: 131
+  hoehe_ft_2025: 144
+- nr: 14300
+  name: Kep i Palit
+  hoehe_ft_2011: 105
+  hoehe_ft_2025: 112
+- nr: 14310
+  name: E
+  hoehe_ft_2011: 39
+  hoehe_ft_2025: 23
+- nr: 14312
+  name: S. mole, head
+  hoehe_ft_2011: 30
+  hoehe_ft_2025: 26
+- nr: 14316
+  name: E. breakwater, head
+  hoehe_ft_2011: 31
+  hoehe_ft_2025: 26
+- nr: 14320
+  name: Kep i Lagit
+  hoehe_ft_2011: 43
+  hoehe_ft_2025: 233
+- nr: 14322
+  name: Karavastase
+  hoehe_ft_2011: 62
+  hoehe_ft_2025: 52
+- nr: 14332
+  name: Shen Nokole, N. mole
+  hoehe_ft_2011: 26
+  hoehe_ft_2025: 33
+- nr: 14337
+  name: Kepi I Jugor
+  hoehe_ft_2011: 59
+  hoehe_ft_2025: 105
+- nr: 14338
+  name: Kepi Gjuhezes
+  hoehe_ft_2011: 190
+  hoehe_ft_2025: 144
+- nr: 14340
+  name: Kep i Gallovecit, entrance,
+  hoehe_ft_2011: 59
+  hoehe_ft_2025: 46
+- nr: 14352
+  name: Shen Vasilit
+  hoehe_ft_2011: 246
+  hoehe_ft_2025: 180
+- nr: 14364
+  name: Grames
+  hoehe_ft_2011: 171
+  hoehe_ft_2025: 167
+- nr: 14368
+  name: Kep i Palermos
+  hoehe_ft_2011: 371
+  hoehe_ft_2025: 374
+- nr: 14372
+  name: Kep i Qefalit
+  hoehe_ft_2011: 469
+  hoehe_ft_2025: 509
+- nr: 14374
+  name: SE. side
+  hoehe_ft_2011: 56
+  hoehe_ft_2025: 121
+position_geaendert:
+- nr: 14280
+  name: Kepi i Shengjinit, S
+  lage_2011: 41° 48.7' N 19° 35.1' E
+  lage_2025: 41° 48.4´ N, 19° 35.2´ E
+- nr: 14282
+  name: Mali Renzit
+  lage_2011: 41° 49.2' N 19° 34.3' E
+  lage_2025: 41° 49.2´ N, 19° 34.0´ E
+- nr: 14284
+  name: Kepi i Shengjinit, E
+  lage_2011: 41° 48.9' N 19° 35.3' E
+  lage_2025: 41° 48.5´ N, 19° 35.3´ E
+- nr: 14304
+  name: Kepi i Durresit
+  lage_2011: 41° 18.9' N 19° 26.4' E
+  lage_2025: 41° 18.9´ N, 19° 26.1´ E
+- nr: 14332
+  name: Shen Nokole, N. mole
+  lage_2011: 40° 30.1' N 19° 17.4' E
+  lage_2025: 40° 30.2´ N, 19° 17.1´ E
+- nr: 14336
+  name: S. mole
+  lage_2011: 40° 30.1' N 19° 17.4' E
+  lage_2025: 40° 30.1´ N, 19° 17.1´ E
+- nr: 14340
+  name: Kep i Gallovecit, entrance,
+  lage_2011: 40° 26.2' N 19° 19.5' E
+  lage_2025: 40° 26.3´ N, 19° 19.2´ E
+- nr: 14348
+  name: Vlore, mole, head
+  lage_2011: 40° 27.0' N 19° 28.8' E
+  lage_2025: 40° 26.9´ N, 19° 29.1´ E
+- nr: 14352
+  name: Shen Vasilit
+  lage_2011: 40° 23.0' N 19° 24.0' E
+  lage_2025: 40° 22.6´ N, 19° 24.3´ E
+- nr: 14368
+  name: Kep i Palermos
+  lage_2011: 40° 02.8' N 19° 47.5' E
+  lage_2025: 40° 02.9´ N, 19° 47.8´ E
+- nr: 14374
+  name: SE. side
+  lage_2011: 39° 50.9' N 20° 01.4' E
+  lage_2025: 39° 50.7´ N, 20° 01.3´ E
+entfernt_gemeldet:
+- nr: 14324
+  name: Vijose, at entrance
+  vermerk: Reported removed (2023)
+nur_2011: []
+neu_2025: []

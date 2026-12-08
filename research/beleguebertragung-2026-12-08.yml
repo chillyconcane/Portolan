@@ -1,0 +1,186 @@
+datum: '2026-12-08'
+ausgangscommit: 4d5123c
+note: Quellenmarker, Prüfmarker und Abschnitts-Quellenlisten, die bis zur Überarbeitung im Lesetext standen (Quellenabgleich
+  05.12.2026). Interner Übertragungsnachweis; die Zuordnung ist ein Vorschlag über gemeinsame Ortsnamen. Die Überarbeitung
+  08.12.2026 hat die Aussagen an NGA Pub. 132 (2020, berichtigt 2024), Abschn. 8.27–8.32 und 9.1–9.13, und an Pub.
+  113 (November 2025) gelesen; Behörden- und Betreiberbelege in research/abrufe-2026-12-08.yml. Abschnitts-Quellenlisten
+  nannten Pub. 132 (2011); diese Ausgabe ist nicht mehr Grundlage des Lesetexts.
+abschnitte:
+- section_id: sec-01-01-bojana
+  alter_titel: Bojana
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.12, S. 151–152]'
+  - '[QUELLE PRÜFEN: Position der Bojana-Mündung; die Vorlage nennt dieselbe wie für Kep i Rodonit]'
+  pruefmarker_status: teilweise
+  pruefmarker_verbleib: Position nicht übernommen (Quellfehler), als Positionslücke geführt; Befund b-010.
+- section_id: sec-01-02-hrid-deran-und-die-kueste-bis-ulcinj
+  alter_titel: Hrid Deran und die Küste bis Ulcinj
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.12, S. 151–152]'
+- section_id: sec-01-03-kuestenstrom
+  alter_titel: Küstenstrom
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.12, S. 151–152]'
+  - '[QUELLE PRÜFEN: Grenzübergang auf See zwischen Montenegro und Albanien, Velipojë, Befahrbarkeit der Bojana
+    für Sportboote]'
+  - NGA, Pub. 132 (2011), 9.10 (Strom) und 9.12.
+  pruefmarker_status: teilweise
+  pruefmarker_verbleib: Grenze und Bojana in 1.1 beschrieben; Befahrbarkeit für Sportboote und Seegrenzübergang
+    offen (b-010).
+- section_id: sec-02-01-drin-bucht
+  alter_titel: Drin-Bucht
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.10, S. 150–151; @src-nga-pub132-2020-stand2024, Abschn. 9.6, S.
+    149; @src-nga-pub132-2020-stand2024, Abschn. 9.1, S. 147]'
+- section_id: sec-02-02-kep-i-shengjinit
+  alter_titel: Kep i Shëngjinit
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.10, S. 150–151]'
+- section_id: sec-02-03-shengjin
+  alter_titel: Shëngjin
+  markers:
+  - '[QUELLE PRÜFEN: Shëngjin als Einklarierungshafen für Yachten, Liegeplätze, Lezhë]'
+  - NGA, Pub. 132 (2011), 9.1, 9.10 und 9.11.
+  pruefmarker_status: teilweise
+  pruefmarker_verbleib: Einklarierungshafen nach Hafenhandbüchern und Seglerberichten, Kapitanat und Hafengesellschaft
+    belegt; Yachtliegeplätze offen (b-003).
+- section_id: sec-03-01-kep-i-rodonit
+  alter_titel: Kep i Rodonit
+  markers: []
+- section_id: sec-03-02-gji-i-lalzit
+  alter_titel: Gji i Lalzit
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.10, S. 150–151]'
+- section_id: sec-03-03-kep-i-palit
+  alter_titel: Kep i Palit
+  markers: []
+- section_id: sec-03-04-kueste-bis-durres
+  alter_titel: Küste bis Durrës
+  markers:
+  - '[QUELLE PRÜFEN: Ankerplätze und Strände in der Bucht von Lalzi, heutige Bebauung und Marinas]'
+  - NGA, Pub. 132 (2011), 9.6 und 9.10.
+  pruefmarker_status: teilweise
+  pruefmarker_verbleib: Porto Romano nach Hafenbehörde ergänzt; Ankerplätze und Bebauung der Lalzi-Bucht nicht belegt,
+    im Text nicht behauptet.
+- section_id: sec-04-01-gji-i-durresit
+  alter_titel: Gji i Durrësit
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.8, S. 149]'
+- section_id: sec-04-02-durres
+  alter_titel: Durrës
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.9, S. 149–150]'
+- section_id: sec-04-03-warnungen-der-vorlage
+  alter_titel: Warnungen der Vorlage
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.9, S. 149–150]'
+  - '[QUELLE PRÜFEN: Marina und Liegeplätze für Yachten in Durrës, Einklarieren, heutiger Stand der Warnungen zu
+    Minen und Seezeichen]'
+  - NGA, Pub. 132 (2011), 9.8 und 9.9.
+  pruefmarker_status: teilweise
+  pruefmarker_verbleib: Warnungen an Pub. 132 (Stand 2024) geprüft; Yachtliegeplätze Durrës offen (b-002).
+- section_id: sec-05-01-ueberblick
+  alter_titel: Überblick
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.6, S. 149; @src-nga-pub132-2020-stand2024, Abschn. 9.7, S. 149]'
+- section_id: sec-05-02-vjosa
+  alter_titel: Vjosa
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.7, S. 149]'
+- section_id: sec-05-03-kep-i-semanit
+  alter_titel: Kep i Semanit
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.7, S. 149]'
+- section_id: sec-05-04-seman-und-shkumbin
+  alter_titel: Seman und Shkumbin
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.7, S. 149]'
+- section_id: sec-05-05-kep-i-lagit
+  alter_titel: Kep i Lagit
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.7, S. 149; @src-nga-pub132-2020-stand2024, Abschn. 9.8, S. 149;
+    @src-nga-pub132-2020-stand2024, Abschn. 9.6, S. 149]'
+  - '[QUELLE PRÜFEN: Lagune von Karavasta und Schutzgebiete an der Küste, heutiger Stand der Seevermessung, Ankerplätze
+    für Yachten]'
+  - NGA, Pub. 132 (2011), 9.6 und 9.7.
+  pruefmarker_status: teilweise
+  pruefmarker_verbleib: Schutzgebiete Vjosë-Nartë und Karavasta benannt, Regeln offen (b-009); Vermessungshinweis
+    nach Pub. 132.
+- section_id: sec-06-01-gjiri-i-vlores
+  alter_titel: Gjiri i Vlorës
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.4, S. 148; @src-nga-pub132-2020-stand2024, Abschn. 9.6, S. 149;
+    @src-nga-pub132-2020-stand2024, Abschn. 9.5, S. 148]'
+- section_id: sec-06-02-vlore
+  alter_titel: Vlorë
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.5, S. 148]'
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.3, S. 148; @src-nga-pub132-2020-stand2024, Abschn. 9.2, S. 147–148]'
+- section_id: sec-06-03-warnungen-der-vorlage
+  alter_titel: Warnungen der Vorlage
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.5, S. 148]'
+  - '[QUELLE PRÜFEN: Marina Vlorë und Orikum, Einklarieren in Vlorë, heutiger Stand der Sperrgebiete und Minenwarnung]'
+  - NGA, Pub. 132 (2011), 9.4 bis 9.6.
+  pruefmarker_status: teilweise
+  pruefmarker_verbleib: Marina Orikum und Marina Vlorë nach Betreiberseiten; Sperrgebiet und Ankerverbot nach Pub.
+    132; Betriebsdaten Orikum offen (b-001).
+- section_id: sec-07-01-karaburun
+  alter_titel: Karaburun
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.2, S. 147–148; @src-nga-pub132-2020-stand2024, Abschn. 9.5, S. 148;
+    @src-nga-pub132-2020-stand2024, Abschn. 9.4, S. 148]'
+- section_id: sec-07-02-sazan
+  alter_titel: Sazan
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.3, S. 148; @src-nga-pub132-2020-stand2024, Abschn. 9.2, S. 147–148;
+    @src-nga-pub132-2020-stand2024, Abschn. 9.5, S. 148]'
+  - '[QUELLE PRÜFEN: Nationalpark und Meeresschutzgebiet Karaburun–Sazan, Regeln und Ankerbuchten; heutiger Status
+    von Sazan und des Sperrgebiets]'
+  - NGA, Pub. 132 (2011), 9.2 bis 9.4.
+  pruefmarker_status: teilweise
+  pruefmarker_verbleib: Schutzstatus nach AKZM, Bojen nach Umweltministerium; Regeln für Sportboote offen (b-008).
+- section_id: sec-08-01-ueberblick
+  alter_titel: Überblick
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.2, S. 147–148]'
+- section_id: sec-08-02-porto-palermo
+  alter_titel: Porto Palermo
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.2, S. 147–148]'
+- section_id: sec-08-03-gryk-e-spiles
+  alter_titel: Gryk e Spiles
+  markers: []
+- section_id: sec-08-04-rruge-e-bardhe
+  alter_titel: Rrugë e Bardhë
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.2, S. 147–148]'
+- section_id: sec-08-05-strom
+  alter_titel: Strom
+  markers:
+  - '[QUELLE PRÜFEN: Himarë, Orikum, Dhërmi und die Häfen und Ankerbuchten der Riviera; die Vorlage beschreibt diese
+    Orte nicht]'
+  - NGA, Pub. 132 (2011), 9.2.
+  pruefmarker_status: teilweise
+  pruefmarker_verbleib: Himarë in 8.3, Orikum in 6.3 behandelt; Dhërmi und weitere Riviera-Buchten nicht beschrieben
+    (b-004).
+- section_id: sec-09-01-ueberblick
+  alter_titel: Überblick
+  markers: []
+- section_id: sec-09-02-kep-i-kefali
+  alter_titel: Kep i Kefali
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 8.32, S. 144–145; @src-nga-pub132-2020-stand2024, Abschn. 9.2, S.
+    147–148]'
+- section_id: sec-09-03-gji-i-sarandes
+  alter_titel: Gji i Sarandës
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 8.32, S. 144–145]'
+  - '[QUELLE PRÜFEN: Sarandë als Einklarierungshafen für Yachten, Liegeplätze, Nähe zu Korfu und Ausklarieren nach
+    Griechenland]'
+  - NGA, Pub. 132 (2011), 8.32 und 9.2.
+  pruefmarker_status: teilweise
+  pruefmarker_verbleib: Einklarieren, Tarife, Agenturen belegt; Ausklarieren nach Griechenland über Grundlagenband;
+    Liegeplätze für Yachten offen.
+- section_id: sec-09-04-ksamil-und-butrint
+  markers: []

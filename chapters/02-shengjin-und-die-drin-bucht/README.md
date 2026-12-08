@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Shëngjin als Einklarierungshafen, Drin-Bucht, Lezhë.
+Drin-Bucht, Kep i Shëngjinit und der Hafen Shëngjin mit Zufahrt, Feuern, Einklarieren und Ankerplatz.
 
 ## Ziel des Kapitels
 
@@ -12,9 +12,9 @@ Den nördlichen Hafen Albaniens beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Drin-Bucht | `approved` |
-| 2.2 | Kep i Shëngjinit | `approved` |
-| 2.3 | Shëngjin | `approved` |
+| 2.1 | Drin-Bucht | `revision` |
+| 2.2 | Kep i Shëngjinit | `revision` |
+| 2.3 | Shëngjin | `revision` |
 
 ## Kapitelstatus
 
@@ -22,4 +22,4 @@ Den nördlichen Hafen Albaniens beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

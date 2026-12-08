@@ -1,20 +1,5 @@
+# Quellenverzeichnis des Bands (CSL-YAML). Überarbeitet 08.12.2026: Pub. 131 entfernt (deckt das Revier nicht ab), Feuerverzeichnis, Gesetz und Behörden-/Betreiberseiten ergänzt.
 references:
-- id: src-nga-pub131-2025
-  type: book
-  title: Sailing Directions (Enroute) Western Mediterranean, Pub. 131
-  author:
-  - literal: National Geospatial-Intelligence Agency
-  edition: '19'
-  issued:
-    date-parts:
-    - - 2025
-  publisher: National Geospatial-Intelligence Agency
-  publisher-place: Springfield, Virginia
-  URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
-  gw:
-    kind: book
-    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
 - id: src-nga-pub132-2020-stand2024
   type: book
   title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
@@ -27,7 +12,215 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024.
+    Für diesen Band Abschn. 8.27–8.32 und 9.1–9.13 (PDF-S. 143–152) am 8. Dezember 2026 elektronisch gelesen (Textebene,
+    SHA-256 beginnt mit aac71644e35d).
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub113-2025-11
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean
+    Sea, Black Sea and Azovskoye More'
+  author: &id001
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+      - 11
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/Publications/NGALOL
+  note: Ausgabe November 2025; Feuer Nr. 14272 bis 14374 am 8. Dezember 2026 elektronisch abgeglichen (SHA-256 beginnt
+    mit 90816c796bb5).
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub113-2011
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean
+    Sea, Black Sea and Azovskoye More'
+  author: *id001
+  issued:
+    date-parts:
+    - - 2011
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Bethesda, Maryland
+  URL: https://msi.nga.mil/Publications/NGALOL
+  note: Ausgabe 2011; nur als Vergleichsstand zur Ausgabe November 2025 (Feuer Nr. 14272 bis 14374), keine Angabe
+    im Lesetext.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-law-al-127-2020
+  type: legislation
+  title: Ligj Nr. 127/2020 „Për regjistrimin, mënyrën e përdorimit dhe kontrollin e mjeteve lundruese turistike
+    dhe të argëtimit“
+  authority: Kuvendi i Republikës së Shqipërisë
+  issued:
+    date-parts:
+    - - 2020
+      - 10
+      - 15
+  URL: https://qbz.gov.al/eli/ligj/2020/10/15/127
+  note: Fletorja Zyrtare Nr. 197/2020, akt https://qbz.gov.al/akt/60253. Art. 1–2 (Geltungsbereich) und Art. 11
+    (Meldung bei Ankunft, Registrierung nach 18 Monaten) aus der Nachlese amtlicher Quellen vom 08.12.2026 im Grundlagenband
+    übernommen (Volltext dort gelesen); in diesem Band nicht erneut gelesen.
+  gw:
+    kind: norm
+    eli: https://qbz.gov.al/eli/ligj/2020/10/15/127
+    license: Amtliches Werk der Republik Albanien
+    attribution: 'Quelle: Qendra e Botimeve Zyrtare (QBZ)'
+    show_url: true
+    snapshot: sha256:3cd6cd9de219026a9d5356c217b7f876cbdd17891961aecd8d7bd2b25702b37b
+    origin:
+      book: buch/das-revier-im-ueberblick
+      ref: research/browser-nachlese-amtliche-quellen-2026-12-08.md
+    version_date: '2020-10-15'
+- id: src-web-dpdetare-kapitenerite
+  type: webpage
+  title: Kapiteneritë e Porteve dhe Kontrolli Shtetëror Portual
+  author:
+  - literal: Drejtoria e Përgjithshme Detare
+  URL: https://dpdetare.gov.al/kapitenerite-e-porteve-dhe-kontrolli-shteteror-portual/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Albanische Seeverwaltung; Zuständigkeitsbereiche der Hafenkapitanate Shëngjin, Durrës, Vlorë und Sarandë
+    mit Unterseiten je Kapitanat.
+  gw:
+    kind: web
+- id: src-web-sarandaport
+  type: webpage
+  title: 'Porti Detar Sarandë: Tarifat portuale, Operatorët portualë, Kontakt'
+  author:
+  - literal: Porti Detar Sarandë
+  URL: https://sarandaport.al/sherbimet-portuale/tarifat-portuale/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Hafentarife nach Beschluss Nr. 12 vom 06.09.2023 und Anordnung Nr. 142 vom 29.12.2023; Liste der zugelassenen
+    Hafenagenturen (https://sarandaport.al/sherbimet-portuale/operatoret-portuale/).
+  gw:
+    kind: web
+- id: src-web-portishengjin
+  type: webpage
+  title: Porti Detar Shëngjin
+  author:
+  - literal: Porti Detar Shëngjin
+  URL: https://portishengjin.al
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Hafengesellschaft; Kontakt und Bürozeiten gelesen, Tarif-PDF 2022 nicht ausgewertet.
+  gw:
+    kind: web
+- id: src-web-durresport
+  type: webpage
+  title: Autoriteti Portual Durrës
+  author:
+  - literal: Autoriteti Portual Durrës
+  URL: https://www.durresport.al
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Hafenbehörde Durrës; Meldung zum Memorandum vom 10.08.2022 über „Durres Yachts and Marina“ und die Verlagerung
+    des Güterumschlags nach Porto Romano.
+  gw:
+    kind: web
+- id: src-web-marinaorikum
+  type: webpage
+  title: Marina Orikum
+  author:
+  - literal: Marina Orikum
+  URL: https://marinaorikum.com
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Betreiberseite; Platzzahl, Leistungen und Kontakt. Keine Tiefen, kein UKW-Kanal und keine Position veröffentlicht.
+  gw:
+    kind: web
+- id: src-web-dmarin-vlora
+  type: webpage
+  title: D-Marin Vlora
+  author:
+  - literal: D-Marin
+  URL: https://www.d-marin.com/en/marinas/vlora
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Betreiberseite der im Bau befindlichen Marina Vlorë („coming soon“, Sommer 2028).
+  gw:
+    kind: web
+- id: src-web-akzm
+  type: webpage
+  title: 'Agjencia Kombëtare e Zonave të Mbrojtura: Parku Kombëtar Detar Karaburun-Sazan, Parku Kombëtar Butrint,
+    Parku Kombëtar Divjakë-Karavasta, Peizazhi i Mbrojtur Vjosë-Nartë'
+  author:
+  - literal: Agjencia Kombëtare e Zonave të Mbrojtura
+  URL: https://akzm.net/parku-kombetar-detar-karaburun-sazan/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Nationale Agentur für Schutzgebiete; Schutzstatus, Fläche, Ministerratsbeschluss Nr. 59 vom 26.01.2022.
+    Weitere Seiten: /parku-kombetar-butrint/, /parku-kombetar-divjake-karavasta/ (ohne Text), /peisazh-natyror-i-menaxhuar-vjose-narte/.'
+  gw:
+    kind: web
+- id: src-web-mjedisi-bova
+  type: webpage
+  title: 'Instalohen 5 bova ankoruese në parkun detar Karaburun-Sazan; Klosi: 50 bova për ankorimin e mjeteve lundruese
+    në Rivierën Shqiptare'
+  author:
+  - literal: Ministria e Mjedisit
+  URL: https://mjedisi.gov.al/newsroom/instalohen-5-bova-ankoruese-ne-parkun-detar-karaburun-sazan/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Undatierte Ministeriumsmeldungen zu Festmachebojen; zweite Meldung: https://mjedisi.gov.al/newsroom/klosi-50-bova-per-ankorimin-e-mjeteve-lundruese-ne-rivieren-shqiptare/.'
+  gw:
+    kind: web
+- id: src-web-rya-albania
+  type: webpage
+  title: Albania | Country specific advice
+  author:
+  - literal: Royal Yachting Association
+  URL: https://www.rya.org.uk/boating-abroad/country-specific-advice/albania/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Ergänzende, nicht amtliche Länderinformation mit Mitgliederberichten, Seite laut Grundlagenband aktualisiert
+    am 23.10.2025 (Einklarierungshäfen nach Hafenhandbüchern, Agent, Unterlagen, Treibstoff, Sarandë 2019).
+  gw:
+    kind: web
+- id: src-web-visitsaranda-himara
+  type: webpage
+  title: Port of Himara
+  author:
+  - literal: Visit Saranda
+  URL: https://www.visitsaranda.net/business/port-of-himara/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Regionales Reiseportal; Lage des Hafens am Nordende des Strands von Spile, Zollstelle, sommerliche Fähre
+    nach Korfu. Nicht amtlich.
+  gw:
+    kind: web

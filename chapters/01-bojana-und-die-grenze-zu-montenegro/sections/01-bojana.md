@@ -1,23 +1,23 @@
 ---
 id: sec-01-01-bojana
 number: '1.1'
-title: Bojana
-status: approved
+title: Gebrauch, Einreise und Bojana
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
-# 1.1 Bojana
+# 1.1 Gebrauch, Einreise und Bojana
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Gebrauch und Redaktionsstand des Bands, Einreise nach Albanien, Seekarten und Kampfmittel; die Bojana als Grenzfluss zu Montenegro.
 
 ## Kurzbeschreibung
 
-Bojana-Mündung als Grenzfluss, Velipojë, Untiefen vor der Mündung.
+Hinweise zum Gebrauch, Einklarierungshäfen und Hafenkapitanate, Meldung nach Gesetz 127/2020, Seekarten und Kampfmittel, Bojana-Mündung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,10 +25,45 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.12, S. 151–152. Zahlen, Wind- und Funkangaben: 4 von 4 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
 
+**Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 8.27–8.32 und 9.1–9.13, PDF-S. 143–152, elektronisch gelesen) und mit NGA Pub. 113, Ausgabe November 2025, Nr. 14272–14374. Behörden- und Betreiberseiten am 08.12.2026 im Browser gelesen (research/abrufe-2026-12-08.yml). Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-albanien-2026-12-08.yml. Keine Freigabe.
+
 ## Manuskript
 
-Die Bojana (albanisch Lumi i Bunës, 41°35'N, 19°27'E nach der Vorlage) mündet 10 sm WNW von Shëngjin in die Drin-Bucht. Die Mündung teilt sich in zwei Arme, deren Tiefen stark und häufig wechseln, je nach Jahreszeit und Wind zwischen 1,5 und 30 m. Etwa 15 sm flussaufwärts hat der Fluss 4 m Wasser; ihn befahren kleine Fahrzeuge und Lastkähne. [@src-nga-pub132-2020-stand2024, Abschn. 9.12, S. 151–152]
+### Gebrauch und Redaktionsstand
 
-Die Grenze zwischen Montenegro und Albanien folgt dem untersten Abschnitt der Bojana und ihrem östlichen Mündungsarm.
+Dieser Band behandelt die albanische Küste von der Mündung der Bojana an der Grenze zu Montenegro bis Ksamil und Butrint an der Grenze zu Griechenland, mit der Insel Sazan und der Halbinsel Karaburun. Er beschreibt ausgewählte Kaps, Buchten, Häfen und Ankerplätze; ein vollständiges Liegeplatzverzeichnis ist er nicht. Wetter, Strom, Funk, Seekarten und die allgemeinen Formalitäten stehen im Grundlagenband der Serie, „Adria Ost – Das Revier im Überblick“, für Albanien in Kapitel 8.
 
-[QUELLE PRÜFEN: Position der Bojana-Mündung; die Vorlage nennt dieselbe wie für Kep i Rodonit]
+Redaktionsstand: Dezember 2026. Die Küstenbeschreibungen sind mit einem Seehandbuch abgeglichen, das bis April 2024 berichtigt ist, die Feuer mit dem Feuerverzeichnis von November 2025. Zuständigkeiten der Hafenkapitanate, Hafengebühren in Sarandë und die Angaben zu den Marinas stammen von Behörden- und Betreiberseiten, abgerufen im Dezember 2026. Abweichende oder ungeklärte Angaben sind beim jeweiligen Ort genannt.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort. Skizzen dienen der Orientierung und sind nicht zur Navigation bestimmt.
+
+### Einreise und Zuständigkeiten
+
+Einklarierungshäfen für Yachten sind Shëngjin, Durrës, Vlorë, Sarandë und, nur im Sommer, Himarë. Diese Liste stammt aus Hafenhandbüchern und Seglerberichten; eine amtliche Liste lag nicht vor. Die Formalitäten bei Hafenpolizei und Hafenkapitanat erledigt in der Praxis ein Hafenagent, beim Einlaufen wie beim Auslaufen. Beim Einlaufen die Flagge Q und die Gastlandflagge setzen. Verlangt werden Pässe, Registrierung und Versicherungsnachweis der Yacht, ein Funkzeugnis und eine Crewliste mit Name, Staatsangehörigkeit, Passnummer und Funktion an Bord. Je nach Hafen fallen eine Navigationsgebühr nach Tonnage und eine Leuchtfeuerabgabe an. Ein Seglerbericht von 2019 nennt für das Einklarieren über einen Agenten in Sarandë etwa 50 €; ein heutiger Betrag ist nicht belegt.
+
+Ausländische Fahrzeuge brauchen vor der Einfahrt in albanische Hoheitsgewässer eine Genehmigung der zuständigen Behörden. Wie diese Regel heute auf Sportboote angewandt wird, ist nicht amtlich belegt; den Agenten deshalb schon vor dem Einlaufen beauftragen.
+
+Fahrzeuge, die unter das albanische Gesetz über touristische und Freizeitfahrzeuge fallen und nicht in Albanien registriert sind, melden bei der Ankunft im Hafen in einem elektronischen System unter anderem die geplante Aufenthaltsdauer in albanischen Gewässern. Wer länger als 18 Monate bleibt, muss das Fahrzeug in Albanien registrieren (Gesetz Nr. 127/2020, Art. 11). Das Gesetz gilt für Fahrzeuge, die eine Klassifikationsgesellschaft als touristisch oder Freizeitfahrzeug einstuft, mit höchstens 12 Passagieren ohne Besatzung, mehr als 30 kW Motorleistung und unter 500 BRZ (Bruttoraumzahl). Wie das Meldesystem praktisch genutzt wird, ist nicht geklärt.
+
+Albanien gehört weder zur Europäischen Union noch zum Schengen-Raum. Wer aus Griechenland, Italien oder Kroatien kommt oder dorthin weiterfährt, überquert eine Schengen-Außengrenze und die Zollgrenze der EU und klariert auf beiden Seiten aus und ein (siehe Grundlagenband, Kapitel 8). Alle Angaben zu Formalitäten ohne Gewähr; maßgeblich ist die Auskunft der zuständigen Stellen.
+
+Zuständig sind vier Hafenkapitanate der albanischen Seeverwaltung (Drejtoria e Përgjithshme Detare):
+
+- **Shëngjin:** von der Bojana bis Kep i Rodonit.
+- **Durrës:** von Kep i Rodonit bis zur Semanmündung, mit Porto Romano.
+- **Vlorë:** von der Semanmündung bis zum Feuer von Porto Palermo, mit Himarë.
+- **Sarandë:** vom Feuer von Porto Palermo bis Kep i Stilo, mit dem Kanal zum Butrint-See.
+
+Nach Seglerberichten gibt es an der Küste keine Tankstellen für Yachten; Diesel kommt per Tankwagen und ist vorzubestellen. Die Marina Orikum nennt Unterstützung beim Tanken (siehe 6.3).
+
+### Seekarten und Kampfmittel
+
+Tiefen und Küstenlinie der Seekarten gelten für die ganze albanische Küste als nicht verlässlich. Anleger und Kais einzelner Häfen können verfallen oder eingestürzt sein; vor dem Einlaufen die Hafenbehörde fragen. Zwischen dem Gjiri i Vlorës und dem Gji i Durrësit beruht die Vermessung auf alten Aufnahmen (siehe 5.1).
+
+Die Küste wurde nach einer Meldung von 1995 von Minen geräumt und gilt seither für die Fahrt an der Oberfläche als sicher. Beim Ankern, Fischen und bei Arbeiten am Meeresgrund besteht weiter Gefahr; die empfohlenen Ansteuerungswege benutzen. Für die Zufahrten nach Durrës und in den Gjiri i Vlorës gelten eigene Warnungen (siehe 4.3 und 6.1), zu Munitionsresten um Sazan siehe 7.2. Außerhalb von Häfen und üblichen Ankerplätzen nicht ankern.
+
+### Bojana (Lumi i Bunës)
+
+Die Bojana mündet 10 sm WNW von Shëngjin in die Drin-Bucht. Ihre Mündung teilt sich in zwei Arme. Deren Tiefen wechseln stark und häufig, je nach Jahreszeit und Wind zwischen 1,5 und 30 m. Etwa 15 sm flussaufwärts hat der Fluss noch 4 m Wasser; ihn befahren kleine Fahrzeuge und Lastkähne. Die Grenze zwischen Montenegro und Albanien folgt dem untersten Flusslauf und dem östlichen Mündungsarm.
+
+Ob und unter welchen Bedingungen Sportboote die Grenzmündung befahren dürfen, ist nicht belegt. Die Mündung und die Flussdeltas der Drin-Bucht nicht dicht anlaufen (siehe 2.1).

@@ -1,6 +1,19 @@
-# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen;
-# Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm). Keine Positionen für Inseln, Kanäle, Buchten und Regionen.
+# Ortsregister (#124). Neu aufgebaut bei der ortsbezogenen Untergliederung am 08.12.2026 (vorher 15 Orte aus dem Quellenabgleich 05.12.2026).
+# Positionen nur aus Quelltext (source: text; Minutenangaben ±1 sm, Feuerpositionen aus Pub. 113 ±0,5 sm mit Punktzweck); Lücken in research/ortsverknuepfungen-2026-12-08.yml.
 places:
+- id: pl-bojana
+  name: Bojana
+  kind: Fluss
+  aliases:
+  - Lumi i Bunës
+  sections:
+  - sec-01-01-bojana
+  - sec-01-02-hrid-deran-und-die-kueste-bis-ulcinj
+- id: pl-hrid-deran
+  name: Hrid Deran
+  kind: Felsen
+  sections:
+  - sec-01-02-hrid-deran-und-die-kueste-bis-ulcinj
 - id: pl-ulcinj
   name: Ulcinj
   kind: Ort
@@ -12,7 +25,48 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.12, S. 152, PDF-S. 152: 41°55''N, 19°12''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.12, S. 152, PDF-S. 152: 41°55''N, 19°12''E; Quellenabgleich
+      05.12.2026'
+- id: pl-pellg-i-drinit
+  name: Pellg i Drinit
+  kind: Bucht
+  aliases:
+  - Drin-Bucht
+  sections:
+  - sec-01-01-bojana
+  - sec-02-01-drin-bucht
+  position:
+    lat: 41.71667
+    lon: 19.48333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 06.04.2024) PDF-S. 151: 41°43''N, 19°29''E; Übersichtspunkt der Bucht'
+- id: pl-kep-i-shengjinit
+  name: Kep i Shëngjinit
+  kind: Kap
+  sections:
+  - sec-02-02-kep-i-shengjinit
+  - sec-02-03-shengjin
+- id: pl-shengjin
+  name: Shëngjin
+  kind: Hafen
+  aliases:
+  - Porti i Shëngjinit
+  sections:
+  - sec-01-01-bojana
+  - sec-01-03-kuestenstrom
+  - sec-02-02-kep-i-shengjinit
+  - sec-02-03-shengjin
+  - sec-03-01-kep-i-rodonit
+  position:
+    lat: 41.81667
+    lon: 19.6
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 06.04.2024) Abschn. 9.11, PDF-S. 151: 41°49''N, 19°36''E; Übersichtspunkt
+      Stadt und Hafen, kein Einfahrts- oder Liegeplatzpunkt'
 - id: pl-kep-i-rodonit
   name: Kep i Rodonit
   kind: Kap
@@ -30,12 +84,15 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.10, S. 151, PDF-S. 151: 41°35''N, 19°27''E; Quellenabgleich 05.12.2026'
-- id: pl-pellg-i-drinit
-  name: Pellg i Drinit
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.10, S. 151, PDF-S. 151: 41°35''N, 19°27''E; Quellenabgleich
+      05.12.2026'
+- id: pl-gji-i-lalzit
+  name: Gji i Lalzit
   kind: Bucht
+  aliases:
+  - Bucht von Lalzi
   sections:
-  - sec-02-01-drin-bucht
+  - sec-03-02-gji-i-lalzit
 - id: pl-kep-i-palit
   name: Kep i Palit
   kind: Kap
@@ -48,17 +105,171 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.10, S. 150, PDF-S. 150: 41°25''N, 19°23''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.10, S. 150, PDF-S. 150: 41°25''N, 19°23''E; Quellenabgleich
+      05.12.2026'
+- id: pl-porto-romano
+  name: Porto Romano
+  kind: Hafen
+  sections:
+  - sec-01-01-bojana
+  - sec-03-04-kueste-bis-durres
+  - sec-04-02-durres
 - id: pl-gji-i-durresit
   name: Gji i Durrësit
   kind: Bucht
+  aliases:
+  - Bucht von Durrës
+  sections:
+  - sec-01-01-bojana
+  - sec-03-04-kueste-bis-durres
+  - sec-04-01-gji-i-durresit
+  - sec-05-01-ueberblick
+  - sec-05-05-kep-i-lagit
+  position:
+    lat: 41.25
+    lon: 19.48333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 06.04.2024) Abschn. 9.8, PDF-S. 149: 41°15''N, 19°29''E; Übersichtspunkt
+      der Bucht'
+- id: pl-kep-i-durresit
+  name: Kep i Durrësit
+  kind: Kap
+  aliases:
+  - Kepi i Durrësit
+  sections:
+  - sec-04-01-gji-i-durresit
+  - sec-04-02-durres
+  - sec-04-03-warnungen-der-vorlage
+  position:
+    lat: 41.315
+    lon: 19.435
+    accuracy: 0.5
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (Ausgabe November 2025) Nr. 14304: 41°18,9''N, 19°26,1''E; Punkt: Feuer auf dem Kap, nicht
+      Kapspitze'
+- id: pl-durres
+  name: Durrës
+  kind: Hafen
+  aliases:
+  - Porti i Durrësit
+  sections:
+  - sec-01-01-bojana
+  - sec-01-03-kuestenstrom
+  - sec-03-01-kep-i-rodonit
+  - sec-03-04-kueste-bis-durres
+  - sec-04-01-gji-i-durresit
+  - sec-04-02-durres
+  - sec-04-03-warnungen-der-vorlage
+  - sec-05-01-ueberblick
+  - sec-05-04-seman-und-shkumbin
+  - sec-05-05-kep-i-lagit
+  position:
+    lat: 41.31667
+    lon: 19.45
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 06.04.2024) PDF-S. 149: 41°19''N, 19°27''E; Übersichtspunkt Hafen;
+      Leitfeuer Nr. 14310 und Lotsenversetzpunkt getrennt im Text'
+- id: pl-kep-i-lagit
+  name: Kep i Lagit
+  kind: Kap
+  aliases:
+  - Kep i Turres
   sections:
   - sec-04-01-gji-i-durresit
   - sec-05-01-ueberblick
   - sec-05-05-kep-i-lagit
+  position:
+    lat: 41.15
+    lon: 19.43333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 06.04.2024) PDF-S. 149: 41°09''N, 19°26''E'
+- id: pl-shkumbin
+  name: Shkumbin
+  kind: Fluss
+  aliases:
+  - Gryka e Shkumbinit
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-04-seman-und-shkumbin
+- id: pl-seman
+  name: Seman
+  kind: Fluss
+  aliases:
+  - Gryka e Semanit
+  sections:
+  - sec-01-01-bojana
+  - sec-05-01-ueberblick
+  - sec-05-03-kep-i-semanit
+  - sec-05-04-seman-und-shkumbin
+- id: pl-karavasta
+  name: Karavasta
+  kind: Lagune
+  aliases:
+  - Divjakë-Karavasta
+  sections:
+  - sec-05-04-seman-und-shkumbin
+- id: pl-kep-i-semanit
+  name: Kep i Semanit
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-03-kep-i-semanit
+  - sec-05-04-seman-und-shkumbin
+  position:
+    lat: 40.8
+    lon: 19.36667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.7, S. 149, PDF-S. 149: 40°48''N, 19°22''E; Quellenabgleich
+      05.12.2026'
+- id: pl-lumi-i-vjoses
+  name: Lumi i Vjosës
+  kind: Fluss
+  aliases:
+  - Vjosa
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-vjosa
+  position:
+    lat: 40.66667
+    lon: 19.31667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 06.04.2024) Abschn. 9.7, PDF-S. 149: 40°40''N, 19°19''E; Mündung,
+      veränderlich'
+- id: pl-gjiri-i-vlores
+  name: Gjiri i Vlorës
+  kind: Bucht
+  aliases:
+  - Bucht von Valona
+  sections:
+  - sec-01-01-bojana
+  - sec-05-01-ueberblick
+  - sec-06-01-gjiri-i-vlores
+  - sec-06-03-warnungen-der-vorlage
+  - sec-07-01-karaburun
+  position:
+    lat: 40.4
+    lon: 19.43333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 06.04.2024) Abschn. 9.4, PDF-S. 148: 40°24''N, 19°26''E; Übersichtspunkt
+      der Bucht'
 - id: pl-kep-i-treporteve
   name: Kep i Treporteve
   kind: Kap
+  aliases:
+  - Kep i Trelimes
   sections:
   - sec-05-01-ueberblick
   - sec-05-02-vjosa
@@ -70,46 +281,98 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.6, S. 149, PDF-S. 149: 40°30''N, 19°25''E; Quellenabgleich 05.12.2026'
-- id: pl-lumi-i-vjoses
-  name: Lumi i Vjosës
-  kind: Fluss
-  sections:
-  - sec-05-02-vjosa
-- id: pl-kep-i-semanit
-  name: Kep i Semanit
-  kind: Kap
-  sections:
-  - sec-05-03-kep-i-semanit
-  - sec-05-04-seman-und-shkumbin
-  position:
-    lat: 40.8
-    lon: 19.36667
-    accuracy: 1
-    accuracy_unit: sm
-    source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.7, S. 149, PDF-S. 149: 40°48''N, 19°22''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.6, S. 149, PDF-S. 149: 40°30''N, 19°25''E; Quellenabgleich
+      05.12.2026'
 - id: pl-vlore
   name: Vlorë
-  kind: Ort
+  kind: Hafen
+  aliases:
+  - Valona
   sections:
+  - sec-01-01-bojana
+  - sec-05-01-ueberblick
+  - sec-05-04-seman-und-shkumbin
   - sec-06-01-gjiri-i-vlores
   - sec-06-02-vlore
   - sec-06-03-warnungen-der-vorlage
   - sec-07-01-karaburun
+  - sec-08-01-ueberblick
+  - sec-08-03-gryk-e-spiles
   position:
     lat: 40.46667
     lon: 19.5
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.5, S. 148, PDF-S. 148: 40°28''N, 19°30''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.5, S. 148, PDF-S. 148: 40°28''N, 19°30''E; Quellenabgleich
+      05.12.2026'
+- id: pl-marina-vlore
+  name: Marina Vlorë
+  kind: Marina
+  sections:
+  - sec-06-02-vlore
+- id: pl-orikum
+  name: Marina Orikum
+  kind: Marina
+  aliases:
+  - Orikum
+  sections:
+  - sec-01-01-bojana
+  - sec-06-03-warnungen-der-vorlage
+- id: pl-kep-i-pasha-liman
+  name: Kep i Pasha Liman
+  kind: Kap
+  sections:
+  - sec-06-03-warnungen-der-vorlage
+  position:
+    lat: 40.32833
+    lon: 19.42
+    accuracy: 0.5
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113 (Ausgabe November 2025) Nr. 14360: 40°19,7''N, 19°25,2''E; Punkt: Feuer auf dem Kap'
+- id: pl-gjiri-i-dukatit
+  name: Gjiri i Dukatit
+  kind: Bucht
+  aliases:
+  - Gji Dukatit
+  sections:
+  - sec-06-03-warnungen-der-vorlage
+- id: pl-karaburun
+  name: Karaburun
+  kind: Halbinsel
+  aliases:
+  - Gadishulli i Karaburunit
+  sections:
+  - sec-01-01-bojana
+  - sec-06-01-gjiri-i-vlores
+  - sec-07-01-karaburun
+  - sec-07-02-sazan
+- id: pl-kep-i-gjuhezes
+  name: Kep i Gjuhëzës
+  kind: Kap
+  aliases:
+  - Kepi Gjuhëzës
+  sections:
+  - sec-06-01-gjiri-i-vlores
+  - sec-07-01-karaburun
+  - sec-08-01-ueberblick
+  - sec-08-05-strom
+  position:
+    lat: 40.41667
+    lon: 19.3
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.2, S. 148, PDF-S. 148: 40°25''N, 19°18''E; Quellenabgleich
+      05.12.2026'
 - id: pl-kep-i-karlovecit
   name: Kep i Karlovecit
   kind: Kap
+  aliases:
+  - Kep i Gallovecit
   sections:
   - sec-06-01-gjiri-i-vlores
-  - sec-06-02-vlore
   - sec-07-01-karaburun
   - sec-07-02-sazan
   position:
@@ -118,26 +381,38 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.2, S. 148, PDF-S. 148: 40°26''N, 19°20''E; Quellenabgleich 05.12.2026'
-- id: pl-kep-i-gjuhezes
-  name: Kep i Gjuhëzës
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.2, S. 148, PDF-S. 148: 40°26''N, 19°20''E; Quellenabgleich
+      05.12.2026'
+- id: pl-kepi-i-shen-vasilit
+  name: Kepi i Shën Vasilit
   kind: Kap
   sections:
-  - sec-06-01-gjiri-i-vlores
   - sec-07-01-karaburun
-  - sec-08-01-ueberblick
   position:
-    lat: 40.41667
-    lon: 19.3
-    accuracy: 1
+    lat: 40.37667
+    lon: 19.405
+    accuracy: 0.5
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.2, S. 148, PDF-S. 148: 40°25''N, 19°18''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 113 (Ausgabe November 2025) Nr. 14352: 40°22,6''N, 19°24,3''E; Punkt: Feuer auf dem Kap'
 - id: pl-ishulli-i-sazanit
   name: Ishulli i Sazanit
   kind: Insel
+  aliases:
+  - Sazan
   sections:
+  - sec-01-01-bojana
+  - sec-06-01-gjiri-i-vlores
+  - sec-07-01-karaburun
   - sec-07-02-sazan
+  position:
+    lat: 40.5
+    lon: 19.28333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 06.04.2024) Abschn. 9.3, PDF-S. 148: 40°30''N, 19°17''E; Übersichtspunkt
+      der Insel (gleiche Angabe wie für Porto San Nicolo)'
 - id: pl-porto-san-nicolo
   name: Porto San Nicolo
   kind: Hafen
@@ -149,22 +424,168 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.3, S. 148, PDF-S. 148: 40°30''N, 19°17''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.3, S. 148, PDF-S. 148: 40°30''N, 19°17''E; Quellenabgleich
+      05.12.2026'
 - id: pl-porte-e-palermos
-  name: Portë e Palermos
-  kind: Ort
+  name: Porto Palermo
+  kind: Bucht
+  aliases:
+  - Portë e Palermos
   sections:
+  - sec-01-01-bojana
+  - sec-08-01-ueberblick
   - sec-08-02-porto-palermo
+  - sec-08-03-gryk-e-spiles
+  - sec-08-04-rruge-e-bardhe
   position:
     lat: 40.05
     lon: 19.78333
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.2, S. 147, PDF-S. 147: 40°03''N, 19°47''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.2, S. 147, PDF-S. 147: 40°03''N, 19°47''E; Quellenabgleich
+      05.12.2026'
+- id: pl-gryk-e-spiles
+  name: Gryk e Spiles
+  kind: Bucht
+  aliases:
+  - Spile
+  sections:
+  - sec-08-01-ueberblick
+  - sec-08-03-gryk-e-spiles
+- id: pl-himare
+  name: Himarë
+  kind: Hafen
+  aliases:
+  - Himara
+  sections:
+  - sec-01-01-bojana
+  - sec-08-01-ueberblick
+  - sec-08-03-gryk-e-spiles
+- id: pl-rruge-e-bardhe
+  name: Rrugë e Bardhë
+  kind: Landmarke
+  sections:
+  - sec-08-01-ueberblick
+  - sec-08-04-rruge-e-bardhe
+- id: pl-kep-i-kefali
+  name: Kep i Kefali
+  kind: Kap
+  aliases:
+  - Kepi i Qefalit
+  sections:
+  - sec-08-01-ueberblick
+  - sec-09-01-ueberblick
+  - sec-09-02-kep-i-kefali
+  position:
+    lat: 39.91667
+    lon: 19.91667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 06.04.2024) Abschn. 8.32, PDF-S. 145: 39°55''N, 19°55''E'
+- id: pl-sarande
+  name: Sarandë
+  kind: Hafen
+  aliases:
+  - Porti i Sarandës
+  sections:
+  - sec-01-01-bojana
+  - sec-07-01-karaburun
+  - sec-08-01-ueberblick
+  - sec-09-01-ueberblick
+  - sec-09-02-kep-i-kefali
+  - sec-09-03-gji-i-sarandes
+  - sec-09-04-ksamil-und-butrint
 - id: pl-gji-i-sarandes
   name: Gji i Sarandës
   kind: Bucht
   sections:
   - sec-09-02-kep-i-kefali
   - sec-09-03-gji-i-sarandes
+  position:
+    lat: 39.85
+    lon: 20.0
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 06.04.2024) Abschn. 8.32, PDF-S. 145: 39°51''N, 20°00''E; Übersichtspunkt
+      der Bucht'
+- id: pl-nisis-peristerai
+  name: Nisis Peristerai
+  kind: Insel
+  sections:
+  - sec-09-01-ueberblick
+  position:
+    lat: 39.8
+    lon: 19.96667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 06.04.2024) PDF-S. 145: 39°48''N, 19°58''E; griechische Insel an
+      der Westseite der Straße'
+- id: pl-kep-i-shkalles
+  name: Kep i Shkallës
+  kind: Kap
+  aliases:
+  - Kep i Skales
+  sections:
+  - sec-09-01-ueberblick
+  - sec-09-03-gji-i-sarandes
+  - sec-09-04-ksamil-und-butrint
+- id: pl-ishujt-e-ksamilit
+  name: Inseln von Ksamil
+  kind: Inselgruppe
+  aliases:
+  - Ksamil
+  sections:
+  - sec-01-01-bojana
+  - sec-09-04-ksamil-und-butrint
+- id: pl-gji-i-butrintit
+  name: Gji i Butrintit
+  kind: Bucht
+  sections:
+  - sec-09-04-ksamil-und-butrint
+  position:
+    lat: 39.73333
+    lon: 19.98333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 06.04.2024) Abschn. 8.31, PDF-S. 145: 39°44''N, 19°59''E; Übersichtspunkt
+      der Bucht'
+- id: pl-kep-i-stilo
+  name: Kep i Stilo
+  kind: Kap
+  aliases:
+  - Kep i Stilit
+  sections:
+  - sec-01-01-bojana
+  - sec-09-01-ueberblick
+  - sec-09-04-ksamil-und-butrint
+  position:
+    lat: 39.68333
+    lon: 19.98333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 06.04.2024) Abschn. 8.30, PDF-S. 145: 39°41''N, 19°59''E'
+- id: pl-butrint
+  name: Butrint
+  kind: Nationalpark
+  aliases:
+  - Nationalpark Butrint
+  sections:
+  - sec-01-01-bojana
+  - sec-09-04-ksamil-und-butrint
+- id: pl-strasse-von-korfu
+  name: Straße von Korfu
+  kind: Meerenge
+  aliases:
+  - Kerkira Channel
+  sections:
+  - sec-08-01-ueberblick
+  - sec-08-05-strom
+  - sec-09-01-ueberblick
+  - sec-09-02-kep-i-kefali
+  - sec-09-04-ksamil-und-butrint
