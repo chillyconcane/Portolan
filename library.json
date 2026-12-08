@@ -4269,6 +4269,17 @@
   "sessions": [],
   "series": [
     {
+      "id": "ser-archiv",
+      "title": "Archiv",
+      "subtitle": "",
+      "kind": "standalone",
+      "description": "Ablage für ausgelagerte Bände, die nicht mehr zu einer laufenden Revierserie gehören, aber erhalten bleiben.",
+      "volumes": [
+        "buch/test-adria-ost-reviergrundlagen",
+        "buch/test-adria-west-reviergrundlagen"
+      ]
+    },
+    {
       "id": "ser-revier-adria",
       "title": "Adria",
       "subtitle": "",
@@ -4585,17 +4596,6 @@
         "buch/revier-tyrrhenisches-meer-amalfikueste-und-cilento",
         "buch/revier-tyrrhenisches-meer-golf-von-policastro-und-kalabrien",
         "buch/revier-tyrrhenisches-meer-kalabrische-seite-der-strasse-von-messina"
-      ]
-    },
-    {
-      "id": "ser-archiv",
-      "title": "Archiv",
-      "subtitle": "",
-      "kind": "standalone",
-      "description": "Ablage für ausgelagerte Bände, die nicht mehr zu einer laufenden Revierserie gehören, aber erhalten bleiben.",
-      "volumes": [
-        "buch/test-adria-ost-reviergrundlagen",
-        "buch/test-adria-west-reviergrundlagen"
       ]
     }
   ],
