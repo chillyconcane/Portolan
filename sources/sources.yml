@@ -179,3 +179,31 @@ references:
   note: Nautikportal; Vis. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
   gw:
     kind: web
+- id: src-web-croatia-yachting-charter-trogir
+  type: webpage
+  title: Marina Trogir ACI
+  author:
+  - literal: Croatia Yachting Charter
+  URL: https://www.croatia-yachting-charter.com/de/destinationen/split-umgebung/trogir/marina-trogir-aci
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Charterportal; Brücken von Trogir und Čiovo. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
+  gw:
+    kind: web
+- id: src-web-wikipedia-ciovo
+  type: webpage
+  title: Čiovo
+  author:
+  - literal: Wikipedia
+  URL: https://de.wikipedia.org/wiki/%C4%8Ciovo
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Allgemeine Angaben zur Insel und zur Brücke von 2018; nicht zur Navigation.
+  gw:
+    kind: web

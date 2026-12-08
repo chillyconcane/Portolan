@@ -31,13 +31,15 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachkorrektur 08.12.2026 (Brücke):** Durchfahrt unter der alten Brücke nach Revierkenntnis des Autors (Peter Löffler, 08.12.2026) nur für Beiboote; die unbestätigten Höhenangaben 2,4–2,8 m entfernt. Durchfahrtshöhe der neuen Čiovo-Brücke weiter offen.
 
+**Nachtrag 08.12.2026 (Brücken):** Vom Autor zugelieferte Portalrecherche: alte Brücke ca. 2,40–2,80 m je nach Wasserstand und Quelle, nur kleine Boote; neue Brücke (2018) mit hebbaren Segmenten bis 25 m, Regelung über Signallampen. Belege: croatia-yachting-charter.com (Marina Trogir ACI), angelina.hr (Trogir Marina), sailcity.com (ACI Marina Trogir), de.wikipedia.org (Čiovo), mapy.com/OSM-Objekt 1015401500, boote-forum.de. Nicht amtlich bestätigt; Öffnungszeiten und Anmeldeweg offen.
+
 ## Manuskript
 
 ### Trogirski kanal und Brücken
 
 Der Trogirski kanal (43°31'N, 16°15'E) am Westende des Kaštelanski zaljev trennt das Festland von Čiovo und führt in den Trogirski zaljev. Er ist eng, mit Tonnen bezeichnet und führt durch Schlickflächen mit mindestens 4,1 m. Der Strom setzt meist nach Westen; zeitweise wurden 3 kn gemeldet.
 
-Zwischen der Altstadt von Trogir und Čiovo überspannt eine Brücke den Kanal. Sie war als Drehbrücke gebaut, öffnet heute aber nicht mehr. Unter ihr passen nur Beiboote durch. Im Bereich der Brücke sind Ankern und Anhalten verboten. Seit 2018 verbindet eine zweite Brücke etwa 0,6 sm östlich Čiovo direkt mit dem Festland; ihre Durchfahrtshöhe ist hier nicht belegt.
+Zwischen der Altstadt von Trogir und Čiovo überspannt eine Brücke den Kanal. Sie war als Drehbrücke gebaut, öffnet heute aber nicht mehr. Revierportale nennen je nach Wasserstand rund 2,4 bis 2,8 m Durchfahrtshöhe; dazu kommen geringe Wassertiefe und Strom. Praktisch passen nur Beiboote und kleine offene Boote durch. Im Bereich der Brücke sind Ankern und Anhalten verboten. Seit 2018 verbindet eine zweite Brücke etwa 0,6 sm östlich Čiovo direkt mit dem Festland. Nach Revierportalen hat sie ein hebbares Mittelteil mit bis zu 25 m Durchfahrtshöhe, die Durchfahrt wird über Signallichter geregelt. Amtliche Angaben zu Öffnungszeiten und Anmeldung liegen nicht vor; vor der Durchfahrt bei der Hafenbehörde Trogir oder der ACI Marina erfragen.
 
 Höhere Yachten laufen Trogir deshalb von Westen an: durch den Trogirski zaljev zwischen Čiovo und dem Felsen Čelice hindurch. Ein Feuer auf Rt Čubrijan an der Südseite der Kanaleinfahrt führt das Feuerverzeichnis von November 2025 nicht mehr auf.
 
