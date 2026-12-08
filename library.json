@@ -4188,7 +4188,7 @@
       "chapters_total": 10,
       "chapters_approved": 0,
       "sections_total": 40,
-      "sections_approved": 29,
+      "sections_approved": 30,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -4205,7 +4205,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-08T14:46:56Z",
+      "updated_at": "2026-12-08T14:54:03Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
