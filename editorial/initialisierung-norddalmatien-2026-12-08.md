@@ -32,7 +32,8 @@ Ergebnisstufe: **Entwurf zur Durchsicht.** Alle 40 Abschnitte stehen auf `revisi
 | Querverweise (x.y) | 20 Verweise, alle Ziele vorhanden und inhaltlich passend |
 | Reste von `[@` oder `QUELLE PRÜFEN` im Manuskript | keine |
 | Manuskript zusammensetzen | gelingt, rund 9.800 Wörter |
-| Druck- und Satzkontrolle | nicht durchgeführt |
+| DOCX-Probedruck | ein Quellenverzeichnis am Ende („Für die Recherche verwendete Quellen“), keine sichtbaren Marker; einige Einträge aus dem Positionsabgleich ohne Urheber und mit Arbeitstitel |
+| Satzkontrolle | nicht durchgeführt |
 
 ## Offen – braucht Peter oder weitere Quellen
 

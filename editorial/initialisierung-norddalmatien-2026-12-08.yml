@@ -137,3 +137,12 @@ befunde:
   richtung: Nach dem Abschließen der Abschnitte Probedruck erzeugen.
   status: offen
   quelle: editorial/initialisierung-norddalmatien-2026-12-08.md
+- id: b-017
+  abschnitt: book
+  art: aufbau
+  schweregrad: gering
+  befund: Im Quellenverzeichnis stehen Einträge aus dem Positionsabgleich ohne Urheber oder mit Arbeitstiteln (z. B. „dmarin-borik
+    – Positionsabgleich“).
+  richtung: Titel und Urheber dieser Einträge in sources/sources.yml lesbar fassen oder sie zu einem Betreibereintrag zusammenlegen.
+  status: offen
+  quelle: editorial/initialisierung-norddalmatien-2026-12-08.md

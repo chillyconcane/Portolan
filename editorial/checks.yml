@@ -257,5 +257,5 @@ checks:
     sec-10-04-blitvenica: sha256:abd899e9df65f333
     mat-vorwort: sha256:e0414c4c6fb51e00
   report: editorial/initialisierung-norddalmatien-2026-12-08.md
-  note: 'Initialisierung: Struktur, KI-Muster (0), Sprachprüfung, Querverweise und Belegübertragung geprüft; 16 Befunde, davon 15 fachlich offen; keine Satzkontrolle.'
-  notes: 16
+  note: 'Initialisierung: Struktur, KI-Muster (0), Sprachprüfung, Querverweise und Belegübertragung geprüft; 17 Befunde offen; DOCX-Probedruck mit einem Endverzeichnis; keine Satzkontrolle.'
+  notes: 17
