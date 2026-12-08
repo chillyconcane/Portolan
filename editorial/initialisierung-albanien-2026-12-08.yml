@@ -10,6 +10,8 @@ befunde:
     Verzeichnisse als Quelle und verweist für Platz und Tiefe auf den Betreiber. Offen: Tiefen in Einfahrt und Becken; keine
     Quelle nennt sie.'
   richtung: Tiefen beim Betreiber erfragen oder aus aktueller Seekarte belegen; Position im Korrekturlauf mit OSM abgleichen.
+    Anfrage am 08.12.2026 verschickt (Marina Orikum, Hafenkapitanat Vlorë, Agent Sarandë, Nationale Agentur für Schutzgebiete);
+    Antwort ausstehend.
   status: offen
 - id: b-002
   abschnitt: sec-04-02-durres
@@ -26,6 +28,8 @@ befunde:
     eingearbeitet. Shëngjin weiter ohne Angabe; amtliche Bestätigung fehlt. Herabgestuft auf mittel, weil die Lücke jetzt
     durch mehrere unabhängige Berichte gefüllt und im Text als solche gekennzeichnet ist.'
   richtung: Liegeplätze Shëngjin und aktuelle Lage in Durrës, Vlorë, Sarandë beim Agenten oder Hafenkapitanat bestätigen lassen.
+    Anfrage am 08.12.2026 verschickt (Marina Orikum, Hafenkapitanat Vlorë, Agent Sarandë, Nationale Agentur für Schutzgebiete);
+    Antwort ausstehend.
   status: offen
 - id: b-003
   abschnitt: sec-02-03-shengjin
@@ -45,7 +49,8 @@ befunde:
     (Auswahlband). Nachrecherche 08.12.2026: Keine amtliche oder Betreiberquelle zu Hafendaten Himarë gefunden. Revierquellen
     08.12.2026 (Hinweis von Peter): Revierinformation DSV (März 2026) und ADAC Skipper nennen Himarë nicht als Einklarierungshafen;
     im Text in 1.1 vermerkt. Hafendaten weiter offen.'
-  richtung: Hafenkapitanat Vlorë oder Agenten befragen; aktuelle Seekarte für Tiefen.
+  richtung: Hafenkapitanat Vlorë oder Agenten befragen; aktuelle Seekarte für Tiefen. Anfrage am 08.12.2026 verschickt (Marina
+    Orikum, Hafenkapitanat Vlorë, Agent Sarandë, Nationale Agentur für Schutzgebiete); Antwort ausstehend.
   status: offen
 - id: b-005
   abschnitt: sec-01-01-bojana
@@ -73,7 +78,8 @@ befunde:
   befund: 'Kosten: Agentenkosten nur als Seglerbericht 2019 (etwa 50 € Sarandë); Höhe von Navigationsgebühr und Leuchtfeuerabgabe
     nicht belegt. Revierquellen 08.12.2026 (Hinweis von Peter): DSV (März 2026) nennt 50–100 € für den Agenten; in 1.1 ergänzt.
     Amtliche Gebühren weiter nicht belegt.'
-  richtung: Aktuelle Tarife der Kapitanate oder Agenturen lesen.
+  richtung: Aktuelle Tarife der Kapitanate oder Agenturen lesen. Anfrage am 08.12.2026 verschickt (Marina Orikum, Hafenkapitanat
+    Vlorë, Agent Sarandë, Nationale Agentur für Schutzgebiete); Antwort ausstehend.
   status: offen
 - id: b-008
   abschnitt: sec-07-01-karaburun
@@ -88,7 +94,8 @@ befunde:
     Munition in Stollen; keine Regeln für Befahren oder Ankern. Widerspruch zu Sazan: DSV (März 2026) kein Ankern und kein
     Landgang, Blauwasser (2025) Tagesbesuch erlaubt, nur Westteil des Hafens gesperrt; in 7.2 beide genannt, Erlaubnispflicht
     bleibt. Lage der Kernzone weiter offen.'
-  richtung: Schutzgebietsverwaltung Vlorë oder AKZM nach Zonenkarte fragen; Verwaltungsplan auswerten.
+  richtung: Schutzgebietsverwaltung Vlorë oder AKZM nach Zonenkarte fragen; Verwaltungsplan auswerten. Anfrage am 08.12.2026
+    verschickt (Marina Orikum, Hafenkapitanat Vlorë, Agent Sarandë, Nationale Agentur für Schutzgebiete); Antwort ausstehend.
   status: offen
 - id: b-009
   abschnitt: sec-05-04-seman-und-shkumbin
@@ -99,7 +106,8 @@ befunde:
     Bauarbeiten seit April 2026 (EuroNatur), Stacheldraht am Strand von Zvërnec (AFP, 03.06.2026) in 5.2 ergänzt; Butrint:
     Kanal etwa 2 m, Stromleitung (Blauwasser 2025), Ankern vor der Mündung etwa 5 m (noforeignland) in 9.4 ergänzt. Fahrzeugregeln
     der Schutzgebiete weiter offen.'
-  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen. Anfrage am 08.12.2026
+    verschickt (Marina Orikum, Hafenkapitanat Vlorë, Agent Sarandë, Nationale Agentur für Schutzgebiete); Antwort ausstehend.
   status: offen
 - id: b-010
   abschnitt: sec-01-01-bojana
@@ -229,7 +237,8 @@ befunde:
     Beiboot erreichbar. Im Text als Bericht gekennzeichnet mit Rat, vor dem Ankern nachzufragen. Fischfarmen (Blauwasser)
     in 1.1, 6.3, 9.4 vermerkt. Betrifft 1.1, 3.3, 6.3, 7.2, 8.2.'
   richtung: Grenzen der Sperrgebiete aus aktueller Seekarte oder Nachrichten für Seefahrer belegen; Hafenkapitanate Durrës
-    und Sarandë fragen.
+    und Sarandë fragen. Anfrage am 08.12.2026 verschickt (Marina Orikum, Hafenkapitanat Vlorë, Agent Sarandë, Nationale Agentur
+    für Schutzgebiete); Antwort ausstehend.
   status: offen
 - id: b-025
   abschnitt: sec-02-03-shengjin

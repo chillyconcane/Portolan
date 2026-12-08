@@ -84,6 +84,10 @@ Peter hat am 08.12.2026 eine Zusammenstellung mit Revierquellen geschickt. Im Br
 - Nicht gelesen: yachting-pages, emysmarine, sailscanner.ai, albania-destination.com (Zusammenstellung ohne Zusatznutzen gegenüber den gelesenen Quellen); tagesschau.de nur in Peters Zusammenstellung, Fakten aus Euronews und AFP belegt.
 - Abweichungen in Peters Zusammenstellung: Durrës UKW 16/17 entspricht dem Buch (Hafen 15/16, Lotsen 11/13/17 nach Pub. 132); „Ankern nördlich von Vlorë weitgehend eingeschränkt“ nur als Seglerbericht übernommen; Kernzonen-Sperrung für Höhlen und Angelverbot im ganzen Park nur aus Wikipedia, nicht übernommen.
 
+## Anfragen vor Ort
+
+Auf Peters Entscheidung vom 08.12.2026 Anfragen auf Albanisch an Marina Orikum, das Hafenkapitanat Vlorë, einen Agenten in Sarandë und die Nationale Agentur für Schutzgebiete verschickt (von Peter). Sie betreffen b-001, b-002, b-004, b-007, b-008, b-009 und b-024. Antworten ausstehend.
+
 ## Ausgeführte Prüfungen
 
 - Struktur, Sprache und Schlusskorrektur je Abschnitt; Querverweise (alle Ziele vorhanden und inhaltlich passend), KI-Muster-Liste ohne Treffer, keine Reste von Quellen- oder Prüfmarkern im Lesetext.
