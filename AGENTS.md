@@ -41,11 +41,3 @@ Prüfen, Bauen, Hochladen, Mergen und Veröffentlichen bleiben getrennt. Ein Upl
 ---
 
 <p align="right"><sub>Entwickelt mit Unterstützung von Claude (Anthropic) · <a href="https://claude.ai">claude.ai</a><br>Entwickelt mit Unterstützung von Codex (OpenAI)</sub>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg"><img src="assets/logo.svg" alt="GhostWriter" height="22" align="absmiddle"></picture></p>
-
-<!-- ghostwriter-plugins: Anfang (erzeugt mit python scripts/plugins.py wrappers, nicht von Hand ändern) -->
-## Eingeschaltete Plugins
-
-Vor einer Aufgabe, die zu einem dieser Plugins passt, dessen Hülle vollständig lesen. Plugins lockern keine Kernregeln: Freigaben nur mit ausdrücklicher Bestätigung, Prüfung und Qualitätssicherung wie im Kern, kein ganzes Buch im Chat, Budget und Kosten bleiben beim Kern. Im Zweifel gilt `START.md`.
-
-- **Erinnerung** 0.2.0: `.claude/skills/plugin-erinnerung/SKILL.md`; Befehle: Anekdote erfassen (AN), Anekdoten (AN), Material einbringen (ME)
-<!-- ghostwriter-plugins: Ende -->
