@@ -468,3 +468,17 @@ entries:
   by: ploeffler
   commit: 4918e44958364ca7ea6dd669ab6df5f10f568719
   note: Bildfreigabe durch Peter im Projekt-Thread (05.12.2026, Antwort „übernehmen“) für die neu gezeichnete Küstenansicht im Ortsskizzen-Stil; png_sha256=8b12efcb657485f1df3d593bd228efa130abbb26270106251e1aef2635019071
+- kind: section
+  action: revoked
+  id: sec-01-04-po-di-levante-bis-brenta
+  at: '2026-12-08T10:24:15.240897+00:00'
+  by: chat
+  commit: 2b64f4d7f0e294a864af0db5840be2e77bdaab3b
+  note: 'Für die ausdrücklich beauftragte Einarbeitung der Nachrecherche vom 08.12.2026 wieder geöffnet (Peter, Projekt-Thread 08.12.2026: „Einarbeiten“); keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-02-01-porto-di-chioggia
+  at: '2026-12-08T10:24:15.243774+00:00'
+  by: chat
+  commit: 2b64f4d7f0e294a864af0db5840be2e77bdaab3b
+  note: 'Für die ausdrücklich beauftragte Einarbeitung der Nachrecherche vom 08.12.2026 wieder geöffnet (Peter, Projekt-Thread 08.12.2026: „Einarbeiten“); keine neue Abschlussfreigabe.'

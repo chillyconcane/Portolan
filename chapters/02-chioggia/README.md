@@ -12,7 +12,7 @@ Chioggia als südliches Tor der Lagune beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Porto di Chioggia | `approved` |
+| 2.1 | Porto di Chioggia | `revision` |
 | 2.2 | Zufahrten zur Lagune | `approved` |
 
 ## Kapitelstatus

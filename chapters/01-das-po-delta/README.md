@@ -15,7 +15,7 @@ Das Po-Delta und seine Zufahrten beschreiben.
 | 1.1 | Porto di Volano | `approved` |
 | 1.2 | Sacca di Goro | `approved` |
 | 1.3 | Das Delta | `approved` |
-| 1.4 | Po di Levante bis Brenta | `approved` |
+| 1.4 | Po di Levante bis Brenta | `revision` |
 
 ## Kapitelstatus
 
