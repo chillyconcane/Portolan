@@ -530,3 +530,22 @@ references:
   note: Ergänzende Quelle (Quellenabgleich 05.12.2026); am 05.12.2026 direkt gelesen.
   gw:
     kind: web
+- id: src-web-eu-grenzuebergangsstellen-2025
+  type: legislation
+  title: Update of the list of border crossing points referred to in Article 2(8) of Regulation (EU) 2016/399 (Schengen Borders Code), C/2025/2756
+  author:
+  - literal: Europäische Kommission
+  issued:
+    date-parts:
+    - - 2025
+      - 5
+      - 14
+  URL: https://eur-lex.europa.eu/eli/C/2025/2756/oj/eng
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtsblatt der EU. Volltext am 08.12.2026 im Browser gelesen (griechische Seegrenzübergänge vollständig).
+  gw:
+    kind: web
