@@ -1,0 +1,48 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Bänke in der Straße von Sizilien: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 14.1, S. 345
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub131-2025
+  claim: 'Pantelleria: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 14.2, S. 345
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Pantelleria: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10500, 10480, 10484, 10492, 10496
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub131-2025
+  claim: 'Lampedusa, Linosa und Lampione: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 14.4, S. 346
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Lampedusa, Linosa und Lampione: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10468, 10472, 10476, 10444, 10464, 10460, 10448, 10456, 10452
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0006
+  src: src-decree-amp-pelagie-regolamento
+  claim: 'Lampedusa, Linosa und Lampione: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0007
+  src: src-amp-pelagie-norme
+  claim: 'Lampedusa, Linosa und Lampione: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick

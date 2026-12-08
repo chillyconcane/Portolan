@@ -39,3 +39,35 @@ references:
       - 12
       - 4
   note: Abgerufen 04.12.2026; dynamische amtliche Information, keine nautische Einlaufgenehmigung.
+- id: src-nga-pub113-2025-11
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea, Black Sea and Azovskoye More'
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+      - 11
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/Publications/NGALOL
+  note: Ausgabe November 2025; elektronisch ausgewertet, Abgleich je Band in research/feuerabgleich-<datum>.yml.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-decree-amp-pelagie-regolamento
+  type: legislation
+  title: Decreto 4 febbraio 2008, Approvazione del regolamento di disciplina dell'area marina protetta «Isole Pelagie» (GU n. 129 del 4.6.2008)
+  author:
+  - literal: Ministero dell'ambiente e della tutela del territorio e del mare
+  URL: https://www.mase.gov.it/sites/default/files/dm_04_02_2008_amp_pelagie.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Regolamento der AMP Isole Pelagie; Fassung der Gazzetta Ufficiale (Druck 29.05.2014). Spätere Änderungen und Verfügungen der Verwaltung (Gemeinde Lampedusa e Linosa) nicht geprüft.
+  gw:
+    kind: decree
+    license: Amtliches Werk (Gesetzes- und Verordnungstext), nach Art. 5 Legge 633/1941 nicht urheberrechtlich geschützt
+    attribution: Ministero dell'ambiente e della tutela del territorio e del mare, Gazzetta Ufficiale n. 129 del 4.6.2008
+    version_date: '2008-02-04'

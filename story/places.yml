@@ -14,6 +14,14 @@ places:
   sections:
   - sec-01-01-ueberblick
   - sec-02-01-ueberblick
+  position:
+    lat: 36.8
+    lon: 12.0
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 14.2, S. 345, PDF-S. 351: 36°48''N., 12°00''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-skerki-bank
   name: Skerki Bank
   aliases: []
@@ -21,6 +29,14 @@ places:
   short: Ausgedehnte Untiefenbank in der Straße von Sizilien.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 37.83333
+    lon: 10.91667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 14.1, S. 345, PDF-S. 351: 37°50''N., 10°55''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-keith-reef
   name: Keith Reef
   aliases: []
@@ -35,6 +51,14 @@ places:
   short: Ausgedehnte Bank südwestlich von Sizilien.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 37.5
+    lon: 12.0
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 14.36, S. 368, PDF-S. 374: 37°30''N., 12°00''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-marsala
   name: Marsala
   aliases: []
@@ -49,6 +73,14 @@ places:
   short: Untiefe auf der Adventure Bank.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 37.5
+    lon: 11.68333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 14.36, S. 368, PDF-S. 374: 37°30''N., 11°41''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-pantelleria-shoal
   name: Pantelleria Shoal
   aliases: []
@@ -56,6 +88,14 @@ places:
   short: Untiefe südlich auf der Adventure Bank.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 37.16667
+    lon: 12.11667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 14.36, S. 368, PDF-S. 374: 37°10''N., 12°07''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-graham-shoal
   name: Graham Shoal
   aliases: []
@@ -63,6 +103,14 @@ places:
   short: Untiefe auf dem Rest einer früheren Vulkaninsel.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 37.16667
+    lon: 12.71667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 14.37, S. 368, PDF-S. 374: 37°10''N., 12°43''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-montagna-grande
   name: Montagna Grande
   aliases: []
@@ -77,6 +125,14 @@ places:
   short: Kleiner Hafen im Nordwesten der Insel.
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 36.83333
+    lon: 11.93333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 14.2, S. 345, PDF-S. 351: 36°50''N., 11°56''E. Punktzweck: Hafen; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-punta-tracino
   name: Punta Tracino
   aliases: []
@@ -112,6 +168,14 @@ places:
   short: Küstenpunkt Pantellerias mit Leuchtfeuer.
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 36.8
+    lon: 12.0
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 14.3, S. 345, PDF-S. 351: 36°48''N., 12°00''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-isola-di-linosa
   name: Isola di Linosa
   aliases: []
@@ -119,6 +183,14 @@ places:
   short: Vulkaninsel der Pelagischen Inseln.
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 35.86667
+    lon: 12.86667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 14.4, S. 346, PDF-S. 352: 35°52''N., 12°52''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-punta-calcarella
   name: Punta Calcarella
   aliases: []
@@ -140,6 +212,14 @@ places:
   short: Flache, tafelförmige Insel der Pelagischen Inseln.
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 35.5
+    lon: 12.6
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 14.5, S. 346, PDF-S. 352: 35°30''N., 12°36''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-lampedusa
   name: Lampedusa
   aliases: []
@@ -147,6 +227,14 @@ places:
   short: Hafenort an der Südostküste der Insel.
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 35.5
+    lon: 12.6
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 14.6, S. 346, PDF-S. 352: 35°30''N., 12°36''E. Punktzweck: Hafenort; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-capo-grecale
   name: Capo Grecale
   aliases: []
@@ -161,3 +249,16 @@ places:
   short: Kleine flache Insel westlich Lampedusas.
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 35.55
+    lon: 12.31667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 14.5, S. 346, PDF-S. 352: 35°33''N., 12°19''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
+- id: pl-porto-di-scauri
+  name: Porto di Scauri
+  kind: Hafen
+  sections:
+  - sec-02-01-ueberblick

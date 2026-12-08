@@ -1,0 +1,78 @@
+datum: '2026-12-08'
+quellcommit: 873b7658dea4e680217846ac53335ccd3d27b5bf
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-skerki-bank
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-die-strasse-von-sizilien/sections/01-ueberblick.md
+  ueberschrift: Skerki Bank
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-adventure-bank
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-die-strasse-von-sizilien/sections/01-ueberblick.md
+  ueberschrift: Adventure Bank
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-graham-shoal
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-die-strasse-von-sizilien/sections/01-ueberblick.md
+  ueberschrift: Graham Shoal und Terrible Bank
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-di-pantelleria
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-pantelleria/sections/01-ueberblick.md
+  ueberschrift: Porto di Pantelleria
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-bue-marino
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-pantelleria/sections/01-ueberblick.md
+  ueberschrift: Punta Bue Marino und Ancoraggio di Campobello
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-spadillo
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-pantelleria/sections/01-ueberblick.md
+  ueberschrift: Punta Spadillo und Gadir
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-tracino
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-pantelleria/sections/01-ueberblick.md
+  ueberschrift: Punta Tracino
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-dietro-isola
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-pantelleria/sections/01-ueberblick.md
+  ueberschrift: Punta Limarsi und Porto Dietro Isola
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-di-scauri
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-pantelleria/sections/01-ueberblick.md
+  ueberschrift: Scauri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-isola-di-linosa
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-lampedusa-und-linosa/sections/01-ueberblick.md
+  ueberschrift: Linosa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-isolotto-lampione
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-lampedusa-und-linosa/sections/01-ueberblick.md
+  ueberschrift: Isolotto Lampione
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-isola-di-lampedusa
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-lampedusa-und-linosa/sections/01-ueberblick.md
+  ueberschrift: Lampedusa
+  ebene: 3
+  bezug: ausgearbeitet
