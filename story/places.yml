@@ -186,7 +186,7 @@ places:
 - id: pl-taranto
   name: Tarent
   kind: Hafenstadt
-  short: Hafenstadt am Mare Grande und Mar Piccolo
+  short: Hafenstadt am Mare Grande und Mare Piccolo
   sections:
   - sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
   - sec-01-05-tarent-mar-grande-und-mar-piccolo
@@ -200,7 +200,7 @@ places:
   - sec-01-05-tarent-mar-grande-und-mar-piccolo
   - sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
 - id: pl-mar-piccolo
-  name: Mar Piccolo
+  name: Mare Piccolo
   kind: Hafenbecken
   short: Innere Wasserfläche des Hafens von Taranto
   sections:
