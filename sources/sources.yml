@@ -269,3 +269,17 @@ references:
   note: Revierportal mit Nutzerbeiträgen (Forenquelle); nur über den Suchindex gelesen. Nicht zur Navigation.
   gw:
     kind: web
+- id: src-web-portsplit-technical
+  type: webpage
+  title: Technical information; Location and approach to the port
+  author:
+  - literal: Lučka uprava Split (Port of Split Authority)
+  URL: https://portsplit.hr/en/technical-information
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Amtliche Seite der Hafenverwaltung Split; am 8. Dezember 2026 im Browser direkt gelesen.
+  gw:
+    kind: web
