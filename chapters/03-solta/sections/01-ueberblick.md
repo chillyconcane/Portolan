@@ -27,11 +27,13 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Text nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst, Ortsgliederung beibehalten. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 10.1 und 10.12–10.34, PDF-S. 161–175, elektronisch gelesen). Feuer nur gegen Pub. 113, Ausgabe 2011, verglichen; die Ausgabe November 2025 war aus der Arbeitsumgebung nicht lesbar. Angaben zu Marinas, Kanälen, Telefonnummern und Preisen aus der Recherche vom 27.11.2026 (Revierportale) übernommen, nicht beim Betreiber bestätigt; Betreiber- und Behördenseiten waren aus der Arbeitsumgebung nicht abrufbar. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-mitteldalmatien-2026-12-08.yml. Keine Freigabe.
 
+**Feuerabgleich 08.12.2026:** Otočić Stipanska nach NGA Pub. 113, November 2025, Nr. 13509: 43°24,4'N, 16°10,1'E, Fl.(2)G. 5 s.
+
 ## Manuskript
 
 Šolta (43°22'N, 16°20'E) liegt mit ihrer Südostspitze Rt Livka 0,8 sm NW von Rt Ražanj, der Südwestspitze von Brač. Auf Rt Livka steht ein Leuchtfeuer auf einem 10 m hohen Turm. Von Süden ist die Insel an einer flachen, bebauten Ebene in ihrer Mitte leicht zu erkennen. Die Südküste fällt steil ab; die Nordküste ist von mehreren Buchten eingeschnitten und stellenweise von Untiefen gesäumt. Höchster Punkt ist die Vela Straža, 235 m, 2,3 sm NW von Rt Livka. In den kleinen Buchten der Nordküste liegen mehrere kleine Häfen für Kleinfahrzeuge und Fähren.
 
-Otočić Stipanska, 67 m hoch und mit dichtem dunkelgrünem Buschwerk bedeckt, liegt 1,4 sm westlich des Westendes von Šolta und ist die äußerste Insel einer Gruppe vor der Westseite. Bei Tag hebt sie sich durch ihren Bewuchs von den übrigen Inselchen ab. Das Seehandbuch nennt für Stipanska dieselbe Position wie für Rt Ražanj; das Feuer auf Stipanska steht nach dem Feuerverzeichnis 2011 in 43°24,4'N, 16°10,1'E.
+Otočić Stipanska, 67 m hoch und mit dichtem dunkelgrünem Buschwerk bedeckt, liegt 1,4 sm westlich des Westendes von Šolta und ist die äußerste Insel einer Gruppe vor der Westseite. Bei Tag hebt sie sich durch ihren Bewuchs von den übrigen Inselchen ab. Das Seehandbuch nennt für Stipanska dieselbe Position wie für Rt Ražanj; das Feuer auf Stipanska steht nach dem Feuerverzeichnis von November 2025 in 43°24,4'N, 16°10,1'E.
 
 ### Maslinica
 

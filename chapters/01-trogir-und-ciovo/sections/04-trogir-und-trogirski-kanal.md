@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Text nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst, Ortsgliederung beibehalten. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 10.1 und 10.12–10.34, PDF-S. 161–175, elektronisch gelesen). Feuer nur gegen Pub. 113, Ausgabe 2011, verglichen; die Ausgabe November 2025 war aus der Arbeitsumgebung nicht lesbar. Angaben zu Marinas, Kanälen, Telefonnummern und Preisen aus der Recherche vom 27.11.2026 (Revierportale) übernommen, nicht beim Betreiber bestätigt; Betreiber- und Behördenseiten waren aus der Arbeitsumgebung nicht abrufbar. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-mitteldalmatien-2026-12-08.yml. Keine Freigabe.
 
+**Feuerabgleich 08.12.2026:** Feuer Rt Čubrijan (2011 Nr. 13396) in NGA Pub. 113, November 2025, nicht mehr enthalten; Führungsangabe entfernt.
+
 ## Manuskript
 
 ### Trogirski kanal und Brücken
@@ -35,7 +37,7 @@ Der Trogirski kanal (43°31'N, 16°15'E) am Westende des Kaštelanski zaljev tre
 
 Zwischen der Altstadt von Trogir und Čiovo überspannt eine Brücke den Kanal. Sie war als Drehbrücke gebaut, öffnet heute aber nicht mehr. Für die Durchfahrt darunter werden 2,4 m bis 2,8 m Höhe angegeben; die Angaben weichen voneinander ab und sind nicht amtlich bestätigt. Im Bereich der Brücke sind Ankern und Anhalten verboten. Seit 2018 verbindet eine zweite Brücke etwa 0,6 sm östlich Čiovo direkt mit dem Festland; ihre Durchfahrtshöhe ist hier nicht belegt.
 
-Höhere Yachten laufen Trogir deshalb von Westen an: durch den Trogirski zaljev zwischen Čiovo und dem Felsen Čelice hindurch, geführt vom grünen Feuer auf Rt Čubrijan an der Südseite der Kanaleinfahrt.
+Höhere Yachten laufen Trogir deshalb von Westen an: durch den Trogirski zaljev zwischen Čiovo und dem Felsen Čelice hindurch. Ein Feuer auf Rt Čubrijan an der Südseite der Kanaleinfahrt führt das Feuerverzeichnis von November 2025 nicht mehr auf.
 
 ### Trogir
 

@@ -30,7 +30,8 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: 'Kaštela: Bezeichnung der Untiefe Galija widersprüchlich (gelbe Leuchttonne nach Portalen, Fl.R.G
-    auf Hridi Galija nach Feuerverzeichnis 2011); im Text auf die aktuelle Seekarte verwiesen.'
+    auf Hridi Galija nach Feuerverzeichnis 2011 und November 2025); im Text auf die aktuelle Seekarte
+    verwiesen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
 - id: b-005
@@ -98,10 +99,11 @@ befunde:
   abschnitt: sec-01-01-rt-ploca-bis-stari-trogir
   art: fakt
   schweregrad: wesentlich
-  befund: Feuer nur mit dem Feuerverzeichnis 2011 abgeglichen; die Ausgabe November 2025 (16 MB) war in
-    dieser Umgebung nicht lesbar. Kennungen und Positionen gegen die aktuelle Ausgabe abgleichen.
+  befund: 'Feuer nur mit dem Feuerverzeichnis 2011 abgeglichen; die Ausgabe November 2025 (16 MB) war
+    in dieser Umgebung nicht lesbar. Kennungen und Positionen gegen die aktuelle Ausgabe abgleichen. Erledigt
+    08.12.2026: Abgleich mit Ausgabe November 2025, research/feuerabgleich-2026-12-08.yml.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-  status: offen
+  status: erledigt
 - id: b-014
   abschnitt: sec-01-01-rt-ploca-bis-stari-trogir
   art: fakt

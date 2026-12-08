@@ -27,10 +27,12 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Text nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst, Ortsgliederung beibehalten. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 10.1 und 10.12–10.34, PDF-S. 161–175, elektronisch gelesen). Feuer nur gegen Pub. 113, Ausgabe 2011, verglichen; die Ausgabe November 2025 war aus der Arbeitsumgebung nicht lesbar. Angaben zu Marinas, Kanälen, Telefonnummern und Preisen aus der Recherche vom 27.11.2026 (Revierportale) übernommen, nicht beim Betreiber bestätigt; Betreiber- und Behördenseiten waren aus der Arbeitsumgebung nicht abrufbar. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-mitteldalmatien-2026-12-08.yml. Keine Freigabe.
 
+**Feuerabgleich 08.12.2026:** Hridi Galija nach NGA Pub. 113, November 2025, Nr. 13448: Fl.R.G., 3 s.
+
 ## Manuskript
 
 Der Westteil des Kaštelanski zaljev ist am Nordufer dicht besiedelt; vor mehreren Badeorten liegen kleine Häfen für Sportboote. Unter der Nordküste mit hohem Land dahinter kann fast überall geankert werden. In den Zufahrten zum Nordhafen von Split liegen mehrere Felsen und Untiefen mit Leuchtfeuern und Tonnen. Für den ganzen Kaštelanski zaljev besteht Lotsenpflicht; Lotsen stellt Split (Stand 2024). Für die Fahrt mit Yachten gelten die Hinweise zum Hafen Split (siehe 2.2).
 
 ### Marina Kaštela (Kaštel Gomilica)
 
-Die Marina Kaštela in Kaštel Gomilica hat 420 Plätze bis 25 m Länge, Wassertiefe bis 8 m, UKW-Kanal 17, Tel. +385 21 204 010. In der Ansteuerung liegt die Untiefe Galija; sie bleibt an Steuerbord. Über ihre Bezeichnung weichen die Angaben ab (gelbe Leuchttonne nach Revierportalen, Feuer Fl.R.G auf Hridi Galija nach dem Feuerverzeichnis 2011); maßgeblich ist die aktuelle Seekarte.
+Die Marina Kaštela in Kaštel Gomilica hat 420 Plätze bis 25 m Länge, Wassertiefe bis 8 m, UKW-Kanal 17, Tel. +385 21 204 010. In der Ansteuerung liegt die Untiefe Galija; sie bleibt an Steuerbord. Über ihre Bezeichnung weichen die Angaben ab (gelbe Leuchttonne nach Revierportalen, Feuer Fl.R.G auf Hridi Galija nach dem Feuerverzeichnis von November 2025); maßgeblich ist die aktuelle Seekarte.
