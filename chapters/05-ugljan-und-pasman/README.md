@@ -13,9 +13,9 @@ Die Inselkette vor Zadar beschreiben.
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 5.1 | Überblick | `approved` |
-| 5.2 | Pašmanski kanal | `revision` |
+| 5.2 | Pašmanski kanal | `approved` |
 | 5.3 | Biograd und Tkon | `revision` |
-| 5.4 | Prolaz Ždrelac | `revision` |
+| 5.4 | Prolaz Ždrelac | `approved` |
 | 5.5 | Rivanjski kanal | `approved` |
 
 ## Kapitelstatus

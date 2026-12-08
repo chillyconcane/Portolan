@@ -588,6 +588,14 @@ places:
   kind: Ort
   sections:
   - sec-03-03-silba-und-olib
+  position:
+    lat: 44.375
+    lon: 14.70167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: Lage des Feuers nach NGA Pub. 113, November 2025, Nr. 12804 (Silbinski Kanal, breakwater, head, Fl R 2s); Namens-
+      und Kennungsbezug zum Buchtext eindeutig. Wellenbrecherkopf, kein Liegeplatz.
 - id: pl-zalic
   name: Žalić
   kind: Ort
@@ -686,6 +694,14 @@ places:
   kind: Hafen
   sections:
   - sec-03-05-ist
+  position:
+    lat: 44.27
+    lon: 14.76667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: Lage des Feuers nach NGA Pub. 113, November 2025, Nr. 12828 (Uvala Siroka, mole, head, Fl G 3s, unter Otok Ist);
+      Namens- und Kennungsbezug zum Buchtext eindeutig. Molenkopf.
 - id: pl-prolaz-zapuntel
   name: Prolaz Zapuntel
   kind: Durchfahrt
@@ -796,6 +812,17 @@ places:
   kind: Ort
   sections:
   - sec-04-01-zadarski-kanal-und-ansteuerung
+  position:
+    lat: 44.13435
+    lon: 15.24129
+    accuracy: 0.5
+    accuracy_unit: sm
+    source: derived
+    note: 'Aus dem Buchtext hergeleitet: „1,5 sm NO von Zadar“ (4.1). Hügel, kein Seezeichen.'
+    derived:
+      from: pl-zadar
+      bearing: 45
+      distance: 1.5
 - id: pl-zadar
   name: Zadar
   kind: Ort
@@ -839,21 +866,59 @@ places:
   kind: Marina
   sections:
   - sec-04-02-zadar
+  position:
+    lat: 44.13
+    lon: 15.21
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: 'Entscheidung Peter 08.12.2026: gerundete Betreiberposition übernehmen. Betreiberauftritt D-Marin nennt 44°7′47″N
+      und 44°07′54″N bei 15°12′36″E; gerundet auf 44°07,8''N, 15°12,6''E. Marinastandort, kein Ansteuerungspunkt.'
 - id: pl-marina-dalmacija
   name: Marina Dalmacija
   kind: Marina
   sections:
   - sec-04-02-zadar
+  position:
+    lat: 44.05333
+    lon: 15.3
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: 'Entscheidung Peter 08.12.2026: gerundete Betreiberposition übernehmen. Betreiberauftritt D-Marin nennt 44°3′14″N,
+      15°18′1″E und 44°3′10″N, 15°18′4″E; gerundet auf 44°03,2''N, 15°18,0''E. Marinastandort, kein Ansteuerungspunkt.'
 - id: pl-luka-gazenica
   name: Luka Gaženica
   kind: Hafen
   sections:
   - sec-04-02-zadar
+  position:
+    lat: 44.08721
+    lon: 15.25771
+    accuracy: 0.5
+    accuracy_unit: sm
+    source: derived
+    note: 'Aus dem Buchtext hergeleitet: „2,5 sm SO der Stadt“ (4.2).'
+    derived:
+      from: pl-zadar
+      bearing: 135
+      distance: 2.5
 - id: pl-sidriste-zaton
   name: Sidrište Zaton
   kind: Bucht
   sections:
   - sec-04-03-kueste-noerdlich-von-zadar
+  position:
+    lat: 44.23465
+    lon: 15.12998
+    accuracy: 1
+    accuracy_unit: sm
+    source: derived
+    note: 'Aus dem Buchtext hergeleitet: Bucht „zwischen Rt Skala und Rt Artić, 4,5 sm NNW“ (4.3); Mitte der Strecke.'
+    derived:
+      from: pl-rt-skala
+      bearing: 337.5
+      distance: 2.25
 - id: pl-vir
   name: Vir
   kind: Insel
@@ -873,6 +938,18 @@ places:
   kind: Bucht
   sections:
   - sec-04-03-kueste-noerdlich-von-zadar
+  position:
+    lat: 44.28114
+    lon: 15.09357
+    accuracy: 1
+    accuracy_unit: sm
+    source: derived
+    note: 'Aus dem Buchtext hergeleitet: „zwischen Rt Artić und Rt Kozjak, 2 sm NW“ (4.3), Rt Artić „4,5 sm NNW“ von Rt Skala;
+      Mitte der Strecke Artić–Kozjak.'
+    derived:
+      from: pl-rt-skala
+      bearing: 333.5
+      distance: 5.44
 - id: pl-privlacki-gaz
   name: Privlački gaz
   kind: Durchfahrt
@@ -1020,6 +1097,14 @@ places:
   kind: Felsen
   sections:
   - sec-06-02-srednji-kanal
+  position:
+    lat: 43.87667
+    lon: 15.37
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: Lage des Feuers nach NGA Pub. 113, November 2025, Nr. 12944 (Hrid Galigolica, Fl(2)R 10s); Kennung wie im Buchtext.
+      Der Text nennt 1,5 sm SW von Otočić Košara; die Feuerposition liegt rund 0,7 sm davon entfernt.
 - id: pl-otocic-golac
   name: Otočić Golac
   kind: Inselchen
@@ -1058,16 +1143,47 @@ places:
   kind: Ort
   sections:
   - sec-06-04-telascica
+  position:
+    lat: 43.93583
+    lon: 15.16833
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Lage des Feuers nach NGA Pub. 113, November 2025, Nr. 12897 (Harbor, E. head, Fl G 3s) und 12902 (S. breakwater,
+      head, Fl R 3s), gemittelt. Die Namenszeile des Hafens fehlt in der Textebene; Zuordnung über die im Buch genannten Kennungen
+      Fl G 3s und Fl R 3s und die Lage am Südostende von Dugi otok.
 - id: pl-zaglav
   name: Zaglav
   kind: Ort
   sections:
   - sec-06-04-telascica
+  position:
+    lat: 43.94762
+    lon: 15.15196
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: derived
+    note: 'Aus dem Buchtext hergeleitet: „1 sm NW von Sali“ (6.4); Bezugspunkt Sali nach dem Feuerverzeichnis.'
+    derived:
+      from: pl-sali
+      bearing: 315
+      distance: 1
 - id: pl-uvala-triluke
   name: Uvala Triluke
   kind: Bucht
   sections:
   - sec-06-04-telascica
+  position:
+    lat: 43.94762
+    lon: 15.15196
+    accuracy: 0.5
+    accuracy_unit: sm
+    source: derived
+    note: 'Aus dem Buchtext hergeleitet: Zaglav liegt in der Uvala Triluke, „1 sm NW von Sali“ (6.4).'
+    derived:
+      from: pl-sali
+      bearing: 315
+      distance: 1
 - id: pl-bozava
   name: Božava
   kind: Ort
@@ -1254,6 +1370,14 @@ places:
   kind: Ort
   sections:
   - sec-09-02-kanal-sveti-ante
+  position:
+    lat: 43.72167
+    lon: 15.855
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: Lage des Feuers nach NGA Pub. 113, November 2025, Nr. 13192 (Fort Sv. Nikola, NW. side, Fl G); Feuer an der Festung,
+      nicht deren Mitte.
 - id: pl-hrid-rocni
   name: Hrid Ročni
   kind: Felsen
@@ -1301,6 +1425,14 @@ places:
   kind: Marina
   sections:
   - sec-09-03-sibenik
+  position:
+    lat: 43.71833
+    lon: 15.9
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: 'Entscheidung Peter 08.12.2026: gerundete Betreiberposition übernehmen. Betreiberauftritt D-Marin nennt 43°43′8″N,
+      15°53′59″E und 43°43′0″N, 15°54′3″E; gerundet auf 43°43,1''N, 15°54,0''E. Marinastandort, kein Ansteuerungspunkt.'
 - id: pl-krka
   name: Krka
   kind: Fluss
@@ -1321,6 +1453,17 @@ places:
   kind: Untiefe
   sections:
   - sec-10-01-rt-movar-und-hrid-mulo
+  position:
+    lat: 43.53207
+    lon: 15.90787
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: derived
+    note: 'Aus dem Buchtext hergeleitet: „etwa 1 sm NNW von Hrid Mulo“ (10.1). Lage der Tonne nach Seekarte prüfen.'
+    derived:
+      from: pl-hrid-mulo
+      bearing: 337.5
+      distance: 1
 - id: pl-svilan
   name: Svilan
   kind: Insel
@@ -1336,6 +1479,17 @@ places:
   kind: Kap
   sections:
   - sec-10-01-rt-movar-und-hrid-mulo
+  position:
+    lat: 43.51
+    lon: 15.95
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: derived
+    note: 'Aus dem Buchtext hergeleitet: „0,6 sm nördlich von Rt Movar“ (10.1).'
+    derived:
+      from: pl-rt-movar
+      bearing: 0
+      distance: 0.6
 - id: pl-marina-frapa
   name: Marina Frapa
   kind: Marina
@@ -1354,6 +1508,17 @@ places:
   kind: Hafen
   sections:
   - sec-10-03-primosten
+  position:
+    lat: 43.56666
+    lon: 15.93333
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: derived
+    note: 'Aus dem Buchtext hergeleitet: „öffnet sich 1 sm südlich von Rt Kremik“ (10.3). Buchteinfahrt.'
+    derived:
+      from: pl-rt-kremik
+      bearing: 180
+      distance: 1
 - id: pl-luka-primosten
   name: Luka Primošten
   kind: Hafen

@@ -2211,3 +2211,38 @@ entries:
   by: chillyconcane
   commit: 3eba226ca6d6892254ed41edf2ab551bedded9c7
   note: content_sha256=92f9e578ad2bc25e10be3afe4aa8c9c686732ffc2dcf8b45cdbb40e1a873cc44
+- kind: section
+  id: sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal
+  action: granted
+  at: '2026-12-08T14:45:36+00:00'
+  by: chillyconcane
+  commit: 32b561263347e84515fa688c72e26417d1da2185
+  note: content_sha256=357c0e5f14d1430bd5533f47283660adbbd73f496281e885a64ebdde7acdf4ce
+- kind: section
+  id: sec-02-04-novsko-zdrilo
+  action: granted
+  at: '2026-12-08T14:45:36+00:00'
+  by: chillyconcane
+  commit: 32b561263347e84515fa688c72e26417d1da2185
+  note: content_sha256=075ad3d67dfb636711fbb478ea8b36d5873c39a1f1fd81e0feb49af8ceccce0d
+- kind: section
+  id: sec-05-02-pasmanski-kanal
+  action: granted
+  at: '2026-12-08T14:45:36+00:00'
+  by: chillyconcane
+  commit: 32b561263347e84515fa688c72e26417d1da2185
+  note: content_sha256=160f0268d72ad3c9deb19e3e21dcbc0c8f6d9c94b2c48c23f42003327eafb82e
+- kind: section
+  id: sec-05-04-prolaz-zdrelac
+  action: granted
+  at: '2026-12-08T14:45:36+00:00'
+  by: chillyconcane
+  commit: 32b561263347e84515fa688c72e26417d1da2185
+  note: content_sha256=a69f437f91a5c7fd06513fee68f3384eec74bc68f90fa684dbbed5407960bfca
+- kind: section
+  id: sec-06-03-prolaz-maknare
+  action: granted
+  at: '2026-12-08T14:45:36+00:00'
+  by: chillyconcane
+  commit: 32b561263347e84515fa688c72e26417d1da2185
+  note: content_sha256=4c18e1b9144fad02625bae9e03ef2cd64699d4bfefc771803ab3a474bd78ce01

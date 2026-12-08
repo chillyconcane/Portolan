@@ -234,15 +234,65 @@ references:
     - - 2026
       - 12
       - 8
-  note: In Kraft seit 29.03.2025. Art. 50, 53, 57, 61–65 und 70 am 08.12.2026 im Browser gelesen (Bericht nachrecherche-adria-ost-nord).
-    Änderungen NN 40/2026, 53/2026 und 75/2026 nicht ausgewertet. Art. zum Kanal Sv. Ante (Genehmigung der Signalstation Jadrija
-    ab 20 m Länge und für Schleppverbände, Fischereiverbot) am 08.12.2026 über Suchergebnisse ausgewertet.
+  note: In Kraft seit 29.03.2025. Vollständiger amtlicher Text am 08.12.2026 aus den Narodne novine gelesen; ausgewertet Art. 50,
+    53, 57, 61–66 und 70. Einzige Änderung NN 40/2026 (src-hr-pravilnik-nn40-2026); NN 53/2026 und 75/2026 ändern die Verordnung
+    nach der Fundstellenliste des Ministeriums (NN 52/25, 40/26) nicht.
   gw:
     kind: norm
     version_date: '2025-03-29'
     license: Amtliches Werk; Gesetze und Verordnungen sind nach kroatischem Urheberrecht nicht geschützt
     attribution: Narodne novine 52/2025, Pravilnik o sigurnosti pomorske plovidbe u unutarnjim morskim vodama i teritorijalnom
       moru Republike Hrvatske
+- id: src-hr-pravilnik-nn40-2026
+  type: legislation
+  title: Pravilnik o izmjenama i dopunama Pravilnika o sigurnosti pomorske plovidbe u unutarnjim morskim vodama i teritorijalnom
+    moru Republike Hrvatske te načinu i uvjetima obavljanja nadzora i upravljanja pomorskim prometom
+  author:
+  - literal: Ministarstvo mora, prometa i infrastrukture
+  issued:
+    date-parts:
+    - - 2026
+      - 4
+      - 17
+  container-title: Narodne novine 40/2026
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2026_04_40_495.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Veröffentlicht 17.04.2026, in Kraft am achten Tag nach der Veröffentlichung (25.04.2026). Ändert u. a. Art. 53 Abs. 7, Art. 63
+    (Murtersko more, Žirjanski und Vrgadski kanal), Art. 64 (Pašmanski tjesnac), Art. 66 (Kanal Sv. Ante, Segelverbot, Hafenlotsen)
+    und fügt Art. 66a (Krka-Mündung) ein. Amtlicher Text am 08.12.2026 gelesen.
+  gw:
+    kind: norm
+    version_date: '2026-04-25'
+    license: Amtliches Werk; Gesetze und Verordnungen sind nach kroatischem Urheberrecht nicht geschützt
+    attribution: Narodne novine 40/2026, Pravilnik o izmjenama i dopunama Pravilnika o sigurnosti pomorske plovidbe
+- id: src-hr-pomorski-zakonik-nn17-2019
+  type: legislation
+  title: Zakon o izmjenama i dopunama Pomorskog zakonika
+  author:
+  - literal: Hrvatski sabor
+  issued:
+    date-parts:
+    - - 2019
+      - 2
+      - 20
+  container-title: Narodne novine 17/2019
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/2019_02_17_360.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Begriffsbestimmungen in Art. 5 Pomorski zakonik in dieser Fassung; brodica bis einschließlich 15 m Rumpflänge, jahta über 15 m.
+    Amtlicher Text am 08.12.2026 gelesen.
+  gw:
+    kind: norm
+    version_date: '2019-02-20'
+    license: Amtliches Werk; Gesetze und Verordnungen sind nach kroatischem Urheberrecht nicht geschützt
+    attribution: Narodne novine 17/2019, Zakon o izmjenama i dopunama Pomorskog zakonika
 - id: src-web-cruiserswiki
   type: webpage
   title: CruisersWiki

@@ -2,11 +2,11 @@
 id: sec-02-04-novsko-zdrilo
 number: '2.4'
 title: Novsko ždrilo
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.4 Novsko ždrilo
@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Initialisierung, Entwurf):** Text eigenständig neu gefasst und nach Orten (###) und Themen (####) gegliedert. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Sektor 11, PDF-S. 174–182) und NGA Pub. 113, November 2025 (Feuer Nr. 12600–13340, PDF-Textebene). Verkehrsregeln nach dem Bericht nachrecherche-adria-ost-nord vom 08.12.2026 (Pravilnik NN 52/2025, im Browser gelesen); Änderungen NN 40/2026, 53/2026 und 75/2026 nicht ausgewertet. Marinadaten aus Revierportalen (Recherche 27.11.2026) und Websuche vom 08.12.2026, nicht beim Betreiber bestätigt. Belegzuordnung in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-norddalmatien-2026-12-08.yml. Keine Freigabe.
 
+**Fortschreibung 08.12.2026 (Verordnung Stand 2026):** Verkehrsregeln mit dem amtlichen Text der Verordnung NN 52/2025 und ihrer einzigen Änderung NN 40/2026 (in Kraft seit 25.04.2026, beide aus den Narodne novine gelesen) abgeglichen; NN 53/2026 und 75/2026 ändern sie nach der Fundstellenliste des Ministeriums nicht. Die Verordnung enthält keinen Artikel zum Novsko ždrilo; 8 kn jetzt nach der allgemeinen Regel für enge Kanäle statt nach dem Pomorski leksikon; das Begegnungs- und Überholverbot ist nur in Revierquellen belegt und so gekennzeichnet. Keine Freigabe.
+
 ## Manuskript
 
 ### Novsko ždrilo
@@ -35,7 +37,7 @@ Das Novsko ždrilo (Maslenički kanal, 44°15'N, 15°31'E) öffnet sich im Norde
 
 Ausländische Fahrzeuge über 500 BRZ brauchen einen Lotsen aus Zadar. Er kommt nach Voranmeldung nur bei Tag und vor der Einfahrt an Bord.
 
-Im Kanal gelten nach dem kroatischen Seefahrtslexikon höchstens 8 kn. Nach Revierquellen ist Begegnen und Überholen in der Durchfahrt verboten.
+Die kroatische Verordnung über die Sicherheit der Seeschifffahrt (2025, geändert 2026) enthält für das Novsko ždrilo keine eigenen Bestimmungen; wie in allen engen Kanälen gilt höchstens 8 kn. Revierquellen nennen außerdem ein Verbot, in der Durchfahrt zu begegnen oder zu überholen; in der Verordnung steht es nicht.
 
 ### Maslenica und Brücken
 
