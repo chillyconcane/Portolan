@@ -39,6 +39,8 @@ Fahrverbote, die nur im Seehandbuch verzeichnet sind und für die hier keine gel
 
 Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort. Skizzen dienen der Orientierung und sind nicht zur Navigation bestimmt.
 
+![](bild:img-06-01-sueddalmatien-uebersicht)
+
 ### Korčula
 
 Korčula (42°57'N, 17°00'E) liegt an der Nordseite des Lastovski kanal. Eine bewaldete Bergkette zieht über die ganze Länge der Insel. Höchster Punkt ist das Brdo Klupa, 568 m, 9 sm westlich von Rt Ražnjić; das Brdo Kom, 510 m, steht 6,5 sm weiter westlich und ist an seinem Doppelgipfel zu erkennen.

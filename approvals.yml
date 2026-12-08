@@ -1287,3 +1287,31 @@ entries:
   by: chillyconcane
   commit: 1f2ad7f63af1ac293ec0660ecf36d7d554ae9d55
   note: content_sha256=ca3d79bc2a365417cbf900c51eb7ffff3aaa55278b9f35d67e26fe44bf366cd4
+- kind: image
+  id: img-06-01-sueddalmatien-uebersicht
+  action: granted
+  at: '2026-12-08T19:45:00+00:00'
+  by: ploeffler
+  commit: 31bb4d8afb01715c4ed59f856dc58bdc4f82c0e1
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, „alle Bilder freigeben“, Merge bei grünem validate) für die neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=bd72dc3c1191ca7728ed8cc437d426d8d59ed69491eb424886d3bbcd88be48be
+- kind: image
+  id: img-06-02-korcula-hafenplan
+  action: granted
+  at: '2026-12-08T19:45:00+00:00'
+  by: ploeffler
+  commit: 31bb4d8afb01715c4ed59f856dc58bdc4f82c0e1
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, „alle Bilder freigeben“, Merge bei grünem validate) für die neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=a4e0d536f42a905417905410ff92305c7980b8c374c30b5b96aa4521f9a89efe
+- kind: image
+  id: img-06-05-luka-velji-lago-hafenplan
+  action: granted
+  at: '2026-12-08T19:45:00+00:00'
+  by: ploeffler
+  commit: 31bb4d8afb01715c4ed59f856dc58bdc4f82c0e1
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, „alle Bilder freigeben“, Merge bei grünem validate) für die neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=db90afdde78b993361b27d54a09c5bd5c451cb2cc99a5d8d14f056b50f83aaa0
+- kind: image
+  id: img-06-06-polace-hafenplan
+  action: granted
+  at: '2026-12-08T19:45:00+00:00'
+  by: ploeffler
+  commit: 31bb4d8afb01715c4ed59f856dc58bdc4f82c0e1
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, „alle Bilder freigeben“, Merge bei grünem validate) für die neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=fc06f50b152db387997351bab78f2d6236727627616732d06ec280f02b27124d
