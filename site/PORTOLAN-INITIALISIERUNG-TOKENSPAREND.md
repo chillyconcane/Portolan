@@ -1,6 +1,6 @@
-# Portolan – Bände token-sparend initialisieren (Vorschlag)
+# Portolan – Bände token-sparend initialisieren
 
-Stand: 8. Dezember 2026. **Vorschlag zur Ansicht, nicht beschlossen.** Ändert keine der geltenden Regeln in [Initialisierungs-PR](PORTOLAN-INITIALISIERUNGS-PR-REVIERINHALTE.md), [Redaktionsregeln](PORTOLAN-REDAKTIONSREGELN.md) und [Rechercheanweisung](RECHERCHEANWEISUNG.md); er verteilt nur die Arbeit anders auf Skript, Sonnet und Opus.
+Stand: 8. Dezember 2026. Werkzeuge umgesetzt, noch nicht an einer vollständigen Initialisierung erprobt. Ändert keine der geltenden Regeln in [Initialisierungs-PR](PORTOLAN-INITIALISIERUNGS-PR-REVIERINHALTE.md), [Redaktionsregeln](PORTOLAN-REDAKTIONSREGELN.md) und [Rechercheanweisung](RECHERCHEANWEISUNG.md); er verteilt nur die Arbeit anders auf Skript, Sonnet und Opus.
 
 Grundlage: Band 4 Norddalmatien (PRs #1248, #1272, #1287, #1289, #1291, INITIAL-Issue #1307) und die Quellenabgleichs-Werkzeuge in den Projektdateien (`quellenabgleich-test/werkzeuge/`, `quellenabgleich-adria/`).
 
@@ -8,7 +8,7 @@ Grundlage: Band 4 Norddalmatien (PRs #1248, #1272, #1287, #1289, #1291, INITIAL-
 
 1. **Bandauszüge statt ganzer Quellen und Sammelberichte.** Ein Skript schneidet aus den bereits extrahierten Quellen (`pub131.json`, `pub132.json`, `pub113.json`) je Abschnitt eine kleine Datei zurecht: zugeordnete Quellabsätze mit Seite, Feuer mit Kennung und Position, Koordinaten, Warnhinweise, Bildfunde. Ablage nur im **Projektordner** (`/mnt/project-files/bandauszuege/<band>/`), nicht im öffentlichen Repo; die Original-PDFs bleiben im Drive. Ein Text-Thread liest dann 3–8 KB je Abschnitt statt rund 325 KB Abgleichsbericht pro Band.
 2. **Strukturdaten schreibt ein Skript, nicht das Modell.** Bei #1272 waren über 80 % der neuen Zeilen YAML (Feuerabgleich 2.431 Zeilen, Ortsunterabschnitte 453, Freigaben 378, Ortsregister 346). Soweit das Modell solche Zeilen selbst schreibt, sind es Ausgabe-Token, und die sind die teuersten. Ortsunterabschnitte, Feuerabgleich, Positionsübernahme, Freigaben öffnen/schließen und Quellenverzeichnis-Einträge lassen sich aus Überschriften, Auszügen und kurzen Entscheidungslisten erzeugen.
-3. **Kleine Threads mit Kurzregel und fester Leseliste.** Jeder Thread startet heute mit rund 35.000 Token Anleitungen (CLAUDE.md, START.md, AGENTS.md, Skill, Qualitätssicherung, drei Regelwerke) und wächst dann über viele Stunden. Besser: ein Thread je Aufgabentyp und Kapitel, Einstieg über den INITIAL-Issue des Bandes und eine zweiseitige Kurzfassung der Regeln; die vollen Regelwerke nur bei Zweifelsfällen nachschlagen. Opus nur für Buchtext.
+3. **Kleine Threads mit Kurzregel und fester Leseliste.** Jeder Thread startet heute mit rund 35.000 Token Anleitungen (CLAUDE.md, START.md, AGENTS.md, Skill, Qualitätssicherung, drei Regelwerke) und wächst dann über viele Stunden. Besser: ein Thread je Aufgabentyp und Kapitel, Einstieg über den INITIAL-Issue des Bandes und die [Kurzregel](PORTOLAN-KURZREGEL-INITIALISIERUNG.md); die vollen Regelwerke nur bei Zweifelsfällen nachschlagen. Opus nur für Buchtext.
 
 ## Wo die Token heute anfallen (Schätzung Band 4)
 
@@ -31,15 +31,15 @@ Die größten Hebel sind also: Berichte und Strukturdateien nicht mehr vollstän
 
 | Nr. | Schritt | Wer | Liest | Ergebnis |
 |---|---|---|---|---|
-| 0 | Quellen einmal extrahieren (je Quellausgabe, nicht je Band) | Skript | PDFs aus dem Drive | `pub131.json`, `pub132.json`, `pub113.json` im Projektordner (gibt es schon unter `quellenabgleich-rund-um-athen/quellen/`; an einen festen Ort `quellen-extrakt/` legen) |
-| 1 | Bandauszug erzeugen | Skript (fehlt: `bandauszug.py`) | Extrakte, Abschnittsliste des Bandes, `zuordnung-<band>.json` | `/mnt/project-files/bandauszuege/<band>/<abschnitt>.md` und `feuer.yml`, `positionen.yml`, `bilder.yml` |
+| 0 | Quellen einmal extrahieren (je Quellausgabe, nicht je Band) | Skript | PDFs aus dem Drive | `quellen-extrakt/` im Projektordner |
+| 1 | Bandauszug erzeugen | Skript `bandauszug.py` | Extrakte, Abschnitte und Ortsregister des Bandes | `/mnt/project-files/bandauszuege/<band>/abschnitte/*.md`, `index.md`, `feuer.yml`, `positionen.yml`, `bilder.yml` |
 | 2 | Sichtung | Sonnet, kurzer Thread | INITIAL-Issue, `BUCHSTATUS.md`, Kurzregel, Auszugsübersicht | Abschnittsliste mit Ortskandidaten; offene Punkte in den INITIAL-Issue |
-| 3 | Ortsgliederung | Sonnet schlägt Orte und Überschriften vor; Skript (fehlt: `ortsgliederung.py`) schreibt `places.yml`, `ortsunterabschnitte.yml` und Positionsübernahme aus `positionen.yml` | Auszüge, Abschnittsköpfe | PR „Ortsgliederung“ |
+| 3 | Ortsgliederung | Skript `ortsgliederung.py vorschlag`; Sonnet prüft die kurze Vorschlagsliste; `ortsgliederung.py anwenden` schreibt `places.yml`, `ortsunterabschnitte.yml` und Positionen | Auszüge, Abschnittsköpfe | PR „Ortsgliederung“ |
 | 4 | Freigaben öffnen | Skript bzw. vorhandener Freigabe-Workflow (`approval.yml`), mit Peters Freigabe | Abschnittsliste | Schreibfreigaben erneuert |
-| 5 | Feuer, Positionen, Quellenverzeichnis | Skript (fehlt: `feuerabgleich.py` aus `abgleich.py` herauslösen; `quellen_eintrag.py`) | `feuer.yml`, `positionen.yml` | `research/feuerabgleich-*.yml`, `sources/sources.yml`; nur Abweichungen als Liste für Sonnet |
+| 5 | Feuer, Positionen, Quellenverzeichnis | Skripte `feuerabgleich.py`, `quellen_eintrag.py` | `feuer.yml`, `positionen.yml` | `research/feuerabgleich-*.yml`, `sources/sources.yml`; nur `feuer-pruefliste.md` für das Modell |
 | 6 | Buchtext je Kapitel | **Opus**, ein Thread je 1–2 Kapitel | Kurzregel, Stimme, Abschnittstext, Auszug dieses Abschnitts, Abweichungsliste | Überarbeitete Abschnitte und kurze Entscheidungsliste (Beleg-IDs je Aussage) |
 | 7 | Amtliche Zweitquellen | Sonnet, ein Thread je Land/Thema für alle Bände | Liste gesperrter Hosts, Themenliste | Ein gemeinsamer Belegsatz (z. B. Verordnung NN 52/2025), den alle Kapitel-Threads nur verlinken |
-| 8 | Mechanische Prüfungen | Skript (vorhanden: `validate_project.py`, KI-Muster, Querverweise, `positions.py`; fehlt: ein Sammelaufruf `initialisierung_pruefen.py`) | Branch | Ein Prüfbericht, den der Schluss-Thread nur liest |
+| 8 | Mechanische Prüfungen | Skript `initialisierung_pruefen.py` | Branch | Ein Prüfbericht, den der Schluss-Thread nur liest |
 | 9 | Schlussprüfung | Sonnet; Opus nur für beanstandete Abschnitte | Prüfbericht, Diff, INITIAL-Issue | Ein Initialisierungs-PR, INITIAL-Issue nachgezogen |
 | 10 | Bilder | eigener Thread je Revier (wie bisher in `grafikauftraege/`) | `bilder.yml`, Queue #265 | Skizzen nach Stilvorlage |
 
@@ -47,29 +47,31 @@ OSM-Positionsabgleich bleibt nach den geltenden Regeln im Korrekturlauf; er ist 
 
 ## Regeln für die Threads
 
-- **Einstieg:** INITIAL-Issue des Bandes + Kurzregel + die im Issue verlinkten Dateien. Nicht das ganze Manuskript, nicht `approvals.yml`, nicht die Sammelberichte.
+- **Einstieg:** INITIAL-Issue des Bandes + [Kurzregel](PORTOLAN-KURZREGEL-INITIALISIERUNG.md) + die im Issue verlinkten Dateien. Nicht das ganze Manuskript, nicht `approvals.yml`, nicht die Sammelberichte.
 - **Lesen nur nach Bedarf:** einzelne Abschnitte und Auszüge; Strukturdateien nur über Skriptausgaben (z. B. „Orte ohne Position in Kapitel 6“).
 - **Schreiben:** Das Modell schreibt Manuskripttext und kurze Entscheidungslisten. YAML, Freigaben, Quellenverzeichnis und Zählungen erzeugt das Skript.
 - **Ein Thread, ein Schritt:** nach Abschluss Stand in den INITIAL-Issue, dann neuer Thread. Lange Threads vermeiden, weil jede Runde den gesamten Verlauf erneut verarbeitet.
-- **Gesperrte Hosts:** eine Liste im Projektordner (`notizen/gesperrte-hosts.md`) führen; nicht erneut abrufen, sondern die Lücke direkt als offen vermerken oder über das Gerät des Benutzers abrufen lassen.
+- **Gesperrte Hosts:** vor dem Abruf `notizen/gesperrte-hosts.md` im Projektordner ansehen; gesperrte Seiten nicht erneut abrufen, sondern die Lücke direkt als offen vermerken oder über das Gerät des Benutzers abrufen lassen.
 - **Keine doppelten Prüfungen:** Was `validate` auf GitHub prüft, nicht zusätzlich lokal wiederholen; was ein Skript prüft, nicht noch einmal vom Modell lesen lassen.
 - **Modell:** Opus für Buchtext und für Abwägungen bei widersprüchlichen Quellen; Sonnet für alles andere.
 
-## Was fehlt
+## Bausteine
 
-| Baustein | Art | Aufwand |
+Werkzeuge und Startnachrichten für die Threads: `initialisierung/LIESMICH.md` im Projektordner. Die Skripte liegen dort, nicht im Buch-Repository; Quellauszüge und Extrakte kommen nicht ins öffentliche Repository.
+
+| Baustein | Ort | Stand |
 |---|---|---|
-| Kurzregel (zwei Seiten aus den drei Regelwerken) | Text, `site/` | klein |
-| Fester Ablageort `quellen-extrakt/` im Projektordner mit den drei JSON-Dateien und Ausgabestand | Kopie vorhandener Dateien | klein |
-| `bandauszug.py`: Abschnitt → Quellabsätze, Feuer, Positionen, Bilder | Skript, baut auf `abgleich.py`, `zuordnung.py` auf | mittel |
-| `ortsgliederung.py`: Überschriften `###`/`####` → `places.yml`, `ortsunterabschnitte.yml` | Skript | mittel |
-| `feuerabgleich.py`: Feuer-Teil aus `abgleich.py` als eigene Ausgabe im Buchformat | Skript | klein bis mittel |
-| `quellen_eintrag.py`: Quellen aus kurzer Liste ins `sources.yml` | Skript | klein |
-| `initialisierung_pruefen.py`: vorhandene Prüfungen in einem Aufruf, ein Bericht | Skript | klein |
-| Liste gesperrter Hosts | Text im Projektordner | klein |
-| Eintrag „Leseliste“ im INITIAL-Issue-Generator | Workflow-Ergänzung | klein |
+| Kurzregel | [site/PORTOLAN-KURZREGEL-INITIALISIERUNG.md](PORTOLAN-KURZREGEL-INITIALISIERUNG.md) | vorhanden |
+| Quellextrakte | Projektordner `quellen-extrakt/` (mit `STAND.md`) | vorhanden |
+| `bandauszug.py` | Projektordner `initialisierung/werkzeuge/` | vorhanden; Auszüge für Golf von Tarent, Apulien, Golf von Venedig erzeugt |
+| `ortsgliederung.py` (vorschlag, anwenden) | ebenda | vorhanden |
+| `feuerabgleich.py` | ebenda | vorhanden |
+| `quellen_eintrag.py` mit `standardquellen.yml` | ebenda | vorhanden; neue Einträge über `scripts/sources.py add` |
+| `initialisierung_pruefen.py` | ebenda | vorhanden; nutzt `validate_project.py`, `sources.py check`, `positions.py`, `place_refs.py`, KI-Muster der Analyse |
+| Liste gesperrter Seiten | Projektordner `notizen/gesperrte-hosts.md` | vorhanden, Stand 08.12.2026 |
+| Leseliste im INITIAL-Issue | Workflow der INITIAL-Issues | offen |
 
-Die Skripte gehören in den Projektordner (wie die bisherigen Quellenabgleichs-Werkzeuge), nicht ins Buch-Repository. Allgemein nützliche Teile wie die Ortsgliederung wären als Wunsch im Hauptrepository GhostWriter zu melden.
+Allgemein nützliche Teile wie die Ortsgliederung wären als Wunsch im Hauptrepository GhostWriter zu melden.
 
 ## Erwartete Ersparnis
 
