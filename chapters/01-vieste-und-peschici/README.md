@@ -14,7 +14,7 @@ Die Nordküste des Gargano beschreiben.
 |---|---|---|
 | 1.1 | Überblick | `approved` |
 | 1.2 | Testa del Gargano bis Vieste | `approved` |
-| 1.3 | Vieste | `approved` |
+| 1.3 | Vieste | `revision` |
 | 1.4 | Peschici und Rodi Garganico | `approved` |
 | 1.5 | Monte d'Elio und Lago di Lesina | `approved` |
 

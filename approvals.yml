@@ -1049,3 +1049,17 @@ entries:
   by: ploeffler
   commit: 601fbe7d96adb143c6f52ea9b90a05a5fe2a6629
   note: content_sha256=295c1cebdce45e27394b5a4b278576d8aeeb61f60554b0599ff90c849eef6ad7
+- kind: section
+  action: revoked
+  id: sec-01-03-vieste
+  at: '2026-12-08T10:24:15.248304+00:00'
+  by: chat
+  commit: 03d35ab0cb373e1f3af34a98f54b2896334c1fe9
+  note: 'Für die ausdrücklich beauftragte Einarbeitung der Nachrecherche vom 08.12.2026 wieder geöffnet (Peter, Projekt-Thread 08.12.2026: „Einarbeiten“); keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-03-04-ortona
+  at: '2026-12-08T10:24:15.251153+00:00'
+  by: chat
+  commit: 03d35ab0cb373e1f3af34a98f54b2896334c1fe9
+  note: 'Für die ausdrücklich beauftragte Einarbeitung der Nachrecherche vom 08.12.2026 wieder geöffnet (Peter, Projekt-Thread 08.12.2026: „Einarbeiten“); keine neue Abschlussfreigabe.'
