@@ -1,0 +1,90 @@
+{
+ "view": [
+  15.403,
+  43.912,
+  15.458,
+  43.95
+ ],
+ "title": "Biograd und Tkon",
+ "line2": "Marinas Kornati und Šangulin, Stadthafen Biograd, Fährhafen Tkon auf Pašman · Skizze, Norden oben, nicht zur Navigation",
+ "no_buoys": true,
+ "labels": [
+  [
+   "Biograd",
+   15.448,
+   43.9375,
+   "start",
+   "main"
+  ],
+  [
+   "Pašman",
+   15.408,
+   43.918,
+   "start",
+   "main"
+  ],
+  [
+   "Tkon",
+   15.419,
+   43.92,
+   "end",
+   "name"
+  ],
+  [
+   "Fl(2)R 5s",
+   15.42,
+   43.925,
+   "start",
+   "light"
+  ],
+  [
+   "Fähre Tkon–Biograd",
+   15.43,
+   43.928,
+   "middle",
+   "small"
+  ],
+  [
+   "Pašmanski kanal",
+   15.425,
+   43.945,
+   "middle",
+   "sea"
+  ],
+  [
+   "Marina Kornati",
+   15.439,
+   43.9438,
+   "end",
+   "small"
+  ],
+  [
+   "Marina Šangulin",
+   15.44,
+   43.9355,
+   "end",
+   "small"
+  ],
+  [
+   "Fl(2)G 4s",
+   15.4385,
+   43.938,
+   "end",
+   "light"
+  ],
+  [
+   "Sv. Katarina",
+   15.428,
+   43.9325,
+   "end",
+   "small"
+  ],
+  [
+   "Planac",
+   15.4265,
+   43.9395,
+   "middle",
+   "small"
+  ]
+ ]
+}

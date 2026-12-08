@@ -1,0 +1,70 @@
+{
+ "view": [
+  15.118,
+  43.855,
+  15.24,
+  43.962
+ ],
+ "title": "Telašćica, Sali und Zaglav",
+ "line2": "Bucht im Naturpark Telašćica mit Einfahrt von SO, Häfen Sali und Zaglav · Skizze, Norden oben, nicht zur Navigation",
+ "no_buoys": true,
+ "simplify": 0.25,
+ "labels": [
+  [
+   "Dugi otok",
+   15.13,
+   43.935,
+   "middle",
+   "main"
+  ],
+  [
+   "Sali",
+   15.172,
+   43.9385,
+   "start",
+   "name"
+  ],
+  [
+   "Zaglav",
+   15.1424,
+   43.952,
+   "end",
+   "name"
+  ],
+  [
+   "Telašćica",
+   15.18,
+   43.895,
+   "middle",
+   "sea"
+  ],
+  [
+   "Naturpark",
+   15.18,
+   43.8915,
+   "middle",
+   "small"
+  ],
+  [
+   "Rt Vidilica",
+   15.1896,
+   43.8646,
+   "end",
+   "small"
+  ],
+  [
+   "Einfahrt",
+   15.2075,
+   43.874,
+   "middle",
+   "small"
+  ],
+  [
+   "Srednji kanal",
+   15.2198,
+   43.9473,
+   "middle",
+   "sea"
+  ]
+ ]
+}

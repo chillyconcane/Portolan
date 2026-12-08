@@ -1,0 +1,61 @@
+{
+ "view": [
+  15.235,
+  44.004,
+  15.27,
+  44.027
+ ],
+ "title": "Prolaz Ždrelac",
+ "line2": "Durchfahrt zwischen Ugljan und Pašman mit Straßenbrücke · Skizze, Norden oben, nicht zur Navigation",
+ "labels": [
+  [
+   "Ugljan",
+   15.2445,
+   44.0235,
+   "middle",
+   "main"
+  ],
+  [
+   "Pašman",
+   15.262,
+   44.007,
+   "middle",
+   "main"
+  ],
+  [
+   "Prolaz Ždrelac",
+   15.2527,
+   44.016,
+   "start",
+   "name"
+  ],
+  [
+   "Straßenbrücke",
+   15.2523,
+   44.014,
+   "start",
+   "small"
+  ],
+  [
+   "Srednji kanal",
+   15.2468,
+   44.0065,
+   "middle",
+   "sea"
+  ],
+  [
+   "Pašmanski kanal",
+   15.2655,
+   44.0225,
+   "middle",
+   "sea"
+  ],
+  [
+   "Karantunić",
+   15.2392,
+   44.0062,
+   "middle",
+   "small"
+  ]
+ ]
+}
