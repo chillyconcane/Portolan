@@ -1,21 +1,109 @@
-# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen;
-# Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm). Keine Positionen für Inseln, Kanäle, Buchten und Regionen.
+# Ortsregister (#124). Neu aufgebaut bei der ortsbezogenen Untergliederung am 08.12.2026 (vorher 16 Orte aus dem Quellenabgleich 05.12.2026, alle IDs erhalten).
+# Positionen nur aus Quell- oder Manuskripttext (source: text, Minutenangaben ±1 sm); Lücken in research/ortsverknuepfungen-2026-12-08.yml.
 places:
+- id: pl-korcula-insel
+  name: Korčula
+  kind: Insel
+  sections:
+  - sec-01-01-ueberblick
+  - sec-05-04-lastovski-kanal
+  position:
+    lat: 42.95
+    lon: 17.0
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°57'N, 17°00'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
+- id: pl-rt-raznjic
+  name: Rt Ražnjić
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  - sec-02-02-peljeski-kanal
+- id: pl-rt-velo-dance
+  name: Rt Velo Dance
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  - sec-01-02-vela-luka
 - id: pl-otocic-proizd
   name: Otočić Proizd
   kind: Inselchen
+  aliases:
+  - Proizd
   sections:
   - sec-01-01-ueberblick
+  - sec-01-02-vela-luka
   position:
     lat: 42.98333
     lon: 16.61667
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.10, S. 165, PDF-S. 163: 42°59''N, 16°37''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.10, S. 165, PDF-S. 163: 42°59''N, 16°37''E; Quellenabgleich
+      05.12.2026'
+- id: pl-zaliv-vela-luka
+  name: Zaliv Vela Luka
+  kind: Bucht
+  sections:
+  - sec-01-02-vela-luka
+- id: pl-vela-luka
+  name: Vela Luka
+  kind: Hafen
+  aliases:
+  - Marina Korkyra
+  sections:
+  - sec-01-02-vela-luka
+- id: pl-korculanski-kanal
+  name: Korčulanski kanal
+  kind: Kanal
+  sections:
+  - sec-01-03-korculanski-kanal
+  - sec-03-01-neretvanski-kanal
+  position:
+    lat: 43.05
+    lon: 16.58333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 43°03'N, 16°35'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
+- id: pl-hridi-lukavci
+  name: Hridi Lukavci
+  kind: Felsen
+  aliases:
+  - Lukavci
+  sections:
+  - sec-01-03-korculanski-kanal
+  position:
+    lat: 43.08333
+    lon: 16.58333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 43°05'N, 16°35'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
+- id: pl-scedro
+  name: Šćedro
+  kind: Insel
+  aliases:
+  - Otok Šćedro
+  sections:
+  - sec-01-03-korculanski-kanal
+  position:
+    lat: 43.08333
+    lon: 16.7
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 43°05'N, 16°42'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
 - id: pl-otocic-plocica
   name: Otočić Pločica
   kind: Inselchen
+  aliases:
+  - Pločica
   sections:
   - sec-01-03-korculanski-kanal
   position:
@@ -24,32 +112,103 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.17, S. 166, PDF-S. 164: 43°02''N, 16°49''E; Quellenabgleich 05.12.2026'
-- id: pl-neretvanski-kanal
-  name: Neretvanski kanal
-  kind: Kanal
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.17, S. 166, PDF-S. 164: 43°02''N, 16°49''E; Quellenabgleich
+      05.12.2026'
+- id: pl-korcula-stadt
+  name: Korčula (Stadt)
+  kind: Hafen
+  aliases:
+  - Korčula-Stadt
   sections:
-  - sec-01-03-korculanski-kanal
-  - sec-03-01-neretvanski-kanal
-  - sec-04-01-malo-more-und-kanal-malog-stona
-- id: pl-kolocepski-kanal
-  name: Koločepski kanal
-  kind: Kanal
+  - sec-01-04-korcula-stadt-und-lumbarda
+- id: pl-aci-marina-korcula
+  name: ACI Marina Korčula
+  kind: Marina
+  sections:
+  - sec-01-04-korcula-stadt-und-lumbarda
+- id: pl-uvala-luka-korcula
+  name: Uvala Luka (Korčula)
+  kind: Ankerplatz
+  sections:
+  - sec-01-04-korcula-stadt-und-lumbarda
+- id: pl-marina-lumbarda
+  name: Marina Lumbarda
+  kind: Marina
+  aliases:
+  - Uvala Prvi Žal
+  - Lumbarda
+  sections:
+  - sec-01-04-korcula-stadt-und-lumbarda
+- id: pl-peljesac
+  name: Pelješac
+  kind: Halbinsel
+  aliases:
+  - Poluotok Pelješac
   sections:
   - sec-02-01-ueberblick
-  - sec-04-03-stonski-kanal-und-ston
-  - sec-07-01-ueberblick
-  - sec-07-06-kolocepski-kanal
-- id: pl-mljetski-kanal
-  name: Mljetski kanal
+  position:
+    lat: 42.88333
+    lon: 17.55
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°53'N, 17°33'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
+- id: pl-rt-loviste
+  name: Rt Lovište
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  - sec-03-01-neretvanski-kanal
+  position:
+    lat: 43.05
+    lon: 17.0
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 43°03'N, 17°00'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
+- id: pl-loviste
+  name: Lovište
+  kind: Hafen
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-trpanj
+  name: Trpanj
+  kind: Hafen
+  sections:
+  - sec-02-01-ueberblick
+  - sec-03-01-neretvanski-kanal
+- id: pl-peljeski-kanal
+  name: Pelješki kanal
   kind: Kanal
   sections:
-  - sec-02-03-suedwestkueste-am-mljetski-kanal
-  - sec-05-04-lastovski-kanal
-  - sec-06-02-mljetski-kanal
+  - sec-02-02-peljeski-kanal
+  position:
+    lat: 42.96667
+    lon: 17.16667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°58'N, 17°10'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
+- id: pl-otocici-sestrice
+  name: Otočići Sestrice
+  kind: Inselchen
+  aliases:
+  - Sestrice
+  sections:
+  - sec-02-02-peljeski-kanal
+- id: pl-orebic
+  name: Orebić
+  kind: Hafen
+  sections:
+  - sec-02-02-peljeski-kanal
 - id: pl-otocic-lirica
   name: Otočić Lirica
   kind: Inselchen
+  aliases:
+  - Lirica
   sections:
   - sec-02-03-suedwestkueste-am-mljetski-kanal
   position:
@@ -58,12 +217,128 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.6, S. 164, PDF-S. 162: 42°53''N, 17°26''E; Quellenabgleich 05.12.2026'
-- id: pl-kanal-malog-stona
-  name: Kanal Malog Stona
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.6, S. 164, PDF-S. 162: 42°53''N, 17°26''E; Quellenabgleich
+      05.12.2026'
+- id: pl-zaton-zuljana
+  name: Zaton Žuljana
+  kind: Bucht
+  aliases:
+  - Žuljana
+  sections:
+  - sec-02-03-suedwestkueste-am-mljetski-kanal
+- id: pl-luka-trstenik
+  name: Luka Trstenik
+  kind: Hafen
+  aliases:
+  - Trstenik
+  sections:
+  - sec-02-03-suedwestkueste-am-mljetski-kanal
+- id: pl-mljetski-kanal
+  name: Mljetski kanal
+  kind: Kanal
+  sections:
+  - sec-06-02-mljetski-kanal
+  - sec-02-03-suedwestkueste-am-mljetski-kanal
+  - sec-05-04-lastovski-kanal
+  position:
+    lat: 42.78333
+    lon: 17.58333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°47'N, 17°35'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
+- id: pl-neretvanski-kanal
+  name: Neretvanski kanal
+  kind: Kanal
+  sections:
+  - sec-03-01-neretvanski-kanal
+  - sec-01-03-korculanski-kanal
+  - sec-04-01-malo-more-und-kanal-malog-stona
+  position:
+    lat: 43.08333
+    lon: 17.08333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 43°05'N, 17°05'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
+- id: pl-ploce
+  name: Ploče
+  kind: Hafen
+  aliases:
+  - Kardeljevo
+  - Luka Kardeljevo
+  sections:
+  - sec-03-02-ploce
+  - sec-03-01-neretvanski-kanal
+  - sec-03-03-neretva
+  position:
+    lat: 43.05
+    lon: 17.43333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 43°03'N, 17°26'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
+- id: pl-rt-visnjica
+  name: Rt Višnjica
+  kind: Kap
+  sections:
+  - sec-03-02-ploce
+- id: pl-otocic-osinj
+  name: Otočić Osinj
+  kind: Inselchen
+  sections:
+  - sec-03-02-ploce
+- id: pl-neretva
+  name: Neretva
+  kind: Fluss
+  aliases:
+  - Rijeka Neretva
+  sections:
+  - sec-03-03-neretva
+- id: pl-metkovic
+  name: Metković
+  kind: Hafen
+  sections:
+  - sec-03-03-neretva
+- id: pl-malo-more
+  name: Malo more
   kind: Kanal
   sections:
   - sec-04-01-malo-more-und-kanal-malog-stona
+  position:
+    lat: 42.96667
+    lon: 17.46667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°58'N, 17°28'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
+- id: pl-peljesac-bruecke
+  name: Pelješac-Brücke
+  kind: Brücke
+  aliases:
+  - Pelješki most
+  sections:
+  - sec-04-01-malo-more-und-kanal-malog-stona
+- id: pl-kanal-malog-stona
+  name: Kanal Malog Stona
+  kind: Kanal
+  aliases:
+  - Zaliv Malog Stona
+  sections:
+  - sec-04-01-malo-more-und-kanal-malog-stona
+  - sec-04-02-neum
+  position:
+    lat: 42.91667
+    lon: 17.58333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°55'N, 17°35'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
 - id: pl-rt-nedjelja
   name: Rt Nedjelja
   kind: Kap
@@ -76,12 +351,114 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.19, S. 169, PDF-S. 167: 42°53''N, 17°39''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.19, S. 169, PDF-S. 167: 42°53''N, 17°39''E; Quellenabgleich
+      05.12.2026'
+- id: pl-rt-celjen
+  name: Rt Čeljen (Freileitung)
+  kind: Hindernis
+  aliases:
+  - Rt Čeljen
+  sections:
+  - sec-04-01-malo-more-und-kanal-malog-stona
+  position:
+    lat: 42.87
+    lon: 17.68
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°52,2'N, 17°40,8'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
+- id: pl-zaliv-klek-neum
+  name: Zaliv Klek-Neum
+  kind: Bucht
+  aliases:
+  - Klek
+  - Neum Bay
+  sections:
+  - sec-04-02-neum
+  position:
+    lat: 42.93333
+    lon: 17.58333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°56'N, 17°35'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
+- id: pl-rt-rep-kleka
+  name: Rt Rep Kleka
+  kind: Kap
+  sections:
+  - sec-04-02-neum
+- id: pl-hrid-lopata
+  name: Hrid Lopata
+  kind: Felsen
+  sections:
+  - sec-04-02-neum
+- id: pl-neum
+  name: Neum
+  kind: Hafen
+  aliases:
+  - Polače (Neum)
+  sections:
+  - sec-04-02-neum
 - id: pl-stonski-kanal
   name: Stonski kanal
-  kind: Kanal
+  kind: Bucht
   sections:
   - sec-04-03-stonski-kanal-und-ston
+  position:
+    lat: 42.78333
+    lon: 17.78333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°47'N, 17°47'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
+- id: pl-broce
+  name: Broce
+  kind: Hafen
+  sections:
+  - sec-04-03-stonski-kanal-und-ston
+- id: pl-ston
+  name: Ston
+  kind: Hafen
+  sections:
+  - sec-04-03-stonski-kanal-und-ston
+- id: pl-bruecke-ston
+  name: Brücke vor Ston
+  kind: Brücke
+  sections:
+  - sec-04-03-stonski-kanal-und-ston
+  position:
+    lat: 42.825
+    lon: 17.70833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°49,5'N, 17°42,5'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
+- id: pl-lastovo-insel
+  name: Lastovo
+  kind: Insel
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-03-gefahren-um-lastovo
+  - sec-05-04-lastovski-kanal
+  position:
+    lat: 42.75
+    lon: 16.86667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°45'N, 16°52'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
+- id: pl-naturpark-lastovo
+  name: Naturpark Lastovsko otočje
+  kind: Schutzgebiet
+  aliases:
+  - Park prirode Lastovsko otočje
+  sections:
+  - sec-05-01-ueberblick
 - id: pl-rt-struga
   name: Rt Struga
   kind: Kap
@@ -93,10 +470,42 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.7, S. 165, PDF-S. 163: 42°43''N, 16°54''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.7, S. 165, PDF-S. 163: 42°43''N, 16°54''E; Quellenabgleich
+      05.12.2026'
+- id: pl-skrivena-luka
+  name: Skrivena Luka
+  kind: Bucht
+  sections:
+  - sec-05-02-skrivena-luka-und-velji-lago
+- id: pl-luka-velji-lago
+  name: Luka Velji Lago
+  kind: Bucht
+  aliases:
+  - Velji Lago
+  sections:
+  - sec-05-02-skrivena-luka-und-velji-lago
+- id: pl-ubli
+  name: Ubli
+  kind: Hafen
+  aliases:
+  - Sv. Petar
+  sections:
+  - sec-05-02-skrivena-luka-und-velji-lago
+- id: pl-pasadur
+  name: Pasadur
+  kind: Bojenfeld
+  sections:
+  - sec-05-02-skrivena-luka-und-velji-lago
+- id: pl-zaklopatica
+  name: Zaklopatica
+  kind: Bucht
+  sections:
+  - sec-05-02-skrivena-luka-und-velji-lago
 - id: pl-otocic-glavat
   name: Otočić Glavat
   kind: Inselchen
+  aliases:
+  - Glavat
   sections:
   - sec-05-03-gefahren-um-lastovo
   position:
@@ -105,10 +514,13 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.8, S. 165, PDF-S. 163: 42°46''N, 17°09''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.8, S. 165, PDF-S. 163: 42°46''N, 17°09''E; Quellenabgleich
+      05.12.2026'
 - id: pl-otocic-tajan-velji
   name: Otočić Tajan Velji
   kind: Inselchen
+  aliases:
+  - Tajan Velji
   sections:
   - sec-05-03-gefahren-um-lastovo
   position:
@@ -117,10 +529,13 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.8, S. 165, PDF-S. 163: 42°49''N, 16°59''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.8, S. 165, PDF-S. 163: 42°49''N, 16°59''E; Quellenabgleich
+      05.12.2026'
 - id: pl-otocic-bijelac
   name: Otočić Bijelac
   kind: Inselchen
+  aliases:
+  - Bijelac
   sections:
   - sec-05-03-gefahren-um-lastovo
   position:
@@ -129,7 +544,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.8, S. 165, PDF-S. 163: 42°46''N, 16°45''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.8, S. 165, PDF-S. 163: 42°46''N, 16°45''E; Quellenabgleich
+      05.12.2026'
 - id: pl-hrid-pod-mrcaru
   name: Hrid Pod Mrčaru
   kind: Felsen
@@ -141,16 +557,263 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.8, S. 165, PDF-S. 163: 42°47''N, 16°47''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.8, S. 165, PDF-S. 163: 42°47''N, 16°47''E; Quellenabgleich
+      05.12.2026'
 - id: pl-lastovski-kanal
   name: Lastovski kanal
   kind: Kanal
   sections:
-  - sec-01-01-ueberblick
   - sec-05-04-lastovski-kanal
+  - sec-01-01-ueberblick
+  position:
+    lat: 42.83333
+    lon: 16.85
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°50'N, 16°51'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
+- id: pl-susac
+  name: Sušac
+  kind: Insel
+  aliases:
+  - Otok Sušac
+  sections:
+  - sec-05-05-susac-und-palagruza
+  position:
+    lat: 42.76667
+    lon: 16.51667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°46'N, 16°31'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
+- id: pl-palagruza
+  name: Palagruža
+  kind: Insel
+  aliases:
+  - Otok Palagruža
+  sections:
+  - sec-05-05-susac-und-palagruza
+  position:
+    lat: 42.4
+    lon: 16.26667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°24'N, 16°16'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
+- id: pl-otocic-galijula
+  name: Otočić Galijula
+  kind: Inselchen
+  aliases:
+  - Galijula
+  sections:
+  - sec-05-05-susac-und-palagruza
+- id: pl-mljet-insel
+  name: Mljet
+  kind: Insel
+  sections:
+  - sec-06-01-ueberblick
+  position:
+    lat: 42.71667
+    lon: 17.66667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°43'N, 17°40'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
+- id: pl-rt-gruj
+  name: Rt Gruj
+  kind: Kap
+  sections:
+  - sec-06-01-ueberblick
+- id: pl-np-mljet
+  name: Nationalpark Mljet
+  kind: Schutzgebiet
+  aliases:
+  - Nacionalni park Mljet
+  sections:
+  - sec-06-01-ueberblick
+- id: pl-pomena
+  name: Pomena
+  kind: Hafen
+  sections:
+  - sec-06-01-ueberblick
+- id: pl-polace-mljet
+  name: Polače (Mljet)
+  kind: Bucht
+  aliases:
+  - Polače
+  sections:
+  - sec-06-02-mljetski-kanal
+- id: pl-sobra
+  name: Sobra
+  kind: Hafen
+  aliases:
+  - Sovra
+  sections:
+  - sec-06-02-mljetski-kanal
+- id: pl-okuklje
+  name: Okuklje
+  kind: Bucht
+  sections:
+  - sec-06-02-mljetski-kanal
+- id: pl-elaphiten
+  name: Elaphiten
+  kind: Inselgruppe
+  aliases:
+  - Elafiti
+  sections:
+  - sec-07-01-ueberblick
+- id: pl-kolocep
+  name: Koločep
+  kind: Insel
+  aliases:
+  - Otok Koločep
+  sections:
+  - sec-07-02-kolocep-und-kolocepska-vrata
+  position:
+    lat: 42.66667
+    lon: 18.01667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°40'N, 18°01'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
+- id: pl-kolocepska-vrata
+  name: Koločepska vrata
+  kind: Durchfahrt
+  sections:
+  - sec-07-02-kolocep-und-kolocepska-vrata
+- id: pl-lopud
+  name: Lopud
+  kind: Insel
+  aliases:
+  - Otok Lopud
+  sections:
+  - sec-07-03-lopud
+  position:
+    lat: 42.68333
+    lon: 17.95
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°41'N, 17°57'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
+- id: pl-uvala-lopud
+  name: Uvala Lopud
+  kind: Hafen
+  aliases:
+  - Lopud (Dorf)
+  sections:
+  - sec-07-03-lopud
+- id: pl-lopudska-vrata
+  name: Lopudska vrata
+  kind: Durchfahrt
+  sections:
+  - sec-07-03-lopud
+  - sec-07-06-kolocepski-kanal
+- id: pl-sipan
+  name: Šipan
+  kind: Insel
+  aliases:
+  - Otok Šipan
+  sections:
+  - sec-07-04-sipan
+  position:
+    lat: 42.73333
+    lon: 17.88333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°44'N, 17°53'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
+- id: pl-prolaz-harpoti
+  name: Prolaz Harpoti
+  kind: Durchfahrt
+  sections:
+  - sec-07-04-sipan
+- id: pl-sipanska-luka
+  name: Šipanska Luka
+  kind: Hafen
+  sections:
+  - sec-07-04-sipan
+- id: pl-sudurad
+  name: Suđurađ
+  kind: Hafen
+  sections:
+  - sec-07-04-sipan
+- id: pl-sveti-andrija-elaphiten
+  name: Sveti Andrija (Elaphiten)
+  kind: Inselchen
+  aliases:
+  - Otočić Sveti Andrija
+  sections:
+  - sec-07-05-sveti-andrija-jakljan-und-olipa
+  position:
+    lat: 42.65
+    lon: 17.95
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°39'N, 17°57'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
+- id: pl-jakljan
+  name: Jakljan
+  kind: Insel
+  sections:
+  - sec-07-05-sveti-andrija-jakljan-und-olipa
+  - sec-07-04-sipan
+  position:
+    lat: 42.75
+    lon: 17.8
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°45'N, 17°48'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
+- id: pl-olipa
+  name: Olipa
+  kind: Insel
+  sections:
+  - sec-07-05-sveti-andrija-jakljan-und-olipa
+  - sec-02-01-ueberblick
+  position:
+    lat: 42.76667
+    lon: 17.78333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°46'N, 17°47'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
+- id: pl-veliki-vratnik
+  name: Veliki Vratnik
+  kind: Durchfahrt
+  sections:
+  - sec-07-05-sveti-andrija-jakljan-und-olipa
+  - sec-07-06-kolocepski-kanal
+- id: pl-kolocepski-kanal
+  name: Koločepski kanal
+  kind: Kanal
+  sections:
+  - sec-07-06-kolocepski-kanal
+  - sec-07-01-ueberblick
+  - sec-04-03-stonski-kanal-und-ston
+  - sec-02-01-ueberblick
+  position:
+    lat: 42.7
+    lon: 17.96667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°42'N, 17°58'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      Initialisierung 08.12.2026, nicht neu vermessen.
 - id: pl-luka-slano
   name: Luka Slano
-  kind: Hafen
+  kind: Bucht
+  aliases:
+  - Slano
   sections:
   - sec-07-06-kolocepski-kanal
   position:
@@ -159,4 +822,12 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.4, S. 164, PDF-S. 162: 42°47''N, 17°53''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.4, S. 164, PDF-S. 162: 42°47''N, 17°53''E; Quellenabgleich
+      05.12.2026'
+- id: pl-aci-marina-slano
+  name: ACI Marina Slano
+  kind: Marina
+  aliases:
+  - ACI Marina Veljko Barbieri Slano
+  sections:
+  - sec-07-06-kolocepski-kanal

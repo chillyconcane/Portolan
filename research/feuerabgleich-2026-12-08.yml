@@ -1,0 +1,278 @@
+datum: '2026-12-08'
+quelle: NGA Pub. 113, Ausgabe November 2025 (lokale PDF, Textebene mit pdftotext -layout elektronisch gelesen)
+umfang: Nr. 11052 und 13704–14036 (Süddalmatien bis Koločep); Höhenangaben in ft und m nach der Liste, Bauwerkshöhen
+  in ft umgerechnet.
+hinweis: Kennungen stehen nicht im Lesetext (Serienkonvention wie Mitteldalmatien). Feuerhöhe und Bauwerkshöhe getrennt.
+  Längen weichen gegenüber den Minutenangaben des Seehandbuchs teils um wenige Zehntelminuten ab; Positionen im
+  Text bleiben Übersichtsangaben.
+feuer:
+- nr: 11052
+  name: Otok Palagruža
+  abschnitt: '5.5'
+  pub113_2025: Fl.W 17,5 s, 110 m, 26 sm; Turm 72 ft (22 m)
+  ergebnis: Turm 22 m und Feuerhöhe 110 m im Text; stimmt mit Pub. 131 (2025) überein.
+  status: neu im Text
+- nr: 13708
+  name: Hridi Lukavci
+  abschnitt: '1.3'
+  pub113_2025: Fl.R 3 s, 14 m, 5 sm; Turm 26 ft (8 m)
+  ergebnis: 8 m Turm bestätigt.
+  status: bestätigt
+- nr: 13712
+  name: Otok Šćedro
+  abschnitt: '1.3'
+  pub113_2025: Fl.WR 6 s, 21 m; Turm 26 ft (8 m); R 087°–094,5° über Hridi Lukavci
+  ergebnis: 8 m Turm bestätigt; roter Sektor über Lukavci ergänzt.
+  status: ergänzt
+- nr: 13720
+  name: Otočić Pločica
+  abschnitt: '1.3'
+  pub113_2025: Fl(3)W 12 s, 25 m, 10 sm; Turm mit Wohngebäude 43 ft (13 m)
+  ergebnis: 'Bisher „25 m hoher Turm“ (Pub. 132): 25 m ist die Feuerhöhe; Text berichtigt.'
+  status: berichtigt
+- nr: 13732
+  name: Rt Višnjica, Südseite
+  abschnitt: '3.2'
+  pub113_2025: Fl(2)W 5 s, 13 m, 7 sm
+  ergebnis: Feuer bestätigt; Kennung nicht im Text.
+  status: bestätigt
+- nr: 13792
+  name: Rt Rep Kleka
+  abschnitt: '4.2'
+  pub113_2025: Fl.W 3 s, 8 m, 5 sm
+  ergebnis: Feuer bestätigt.
+  status: bestätigt
+- nr: 13796
+  name: Hrid Lopata
+  abschnitt: '4.2'
+  pub113_2025: Fl.G 3 s, 6 m, 4 sm
+  ergebnis: Grünes Feuer ergänzt.
+  status: ergänzt
+- nr: 13800
+  name: Luka Neum
+  abschnitt: '4.2'
+  pub113_2025: Fl.R 3 s, 6 m, 4 sm
+  ergebnis: Rotes Feuer ergänzt.
+  status: ergänzt
+- nr: 13812
+  name: Trpanj, Ostwellenbrecher
+  abschnitt: '2.1'
+  pub113_2025: Fl.R 3 s, 5 m, 4 sm
+  ergebnis: Rotes Feuer ergänzt.
+  status: ergänzt
+- nr: 13820
+  name: Rt Lovište
+  abschnitt: '2.1'
+  pub113_2025: Fl(3)W 10 s, 10 m, 10 sm; Turm 30 ft (9 m)
+  ergebnis: 9 m Turm bestätigt.
+  status: bestätigt
+- nr: 13824
+  name: Uvala Luka (Lovište)
+  abschnitt: '2.1'
+  pub113_2025: Fl.R 3 s, 9 m, 3 sm
+  ergebnis: Rotes Feuer an der Einfahrt ergänzt.
+  status: ergänzt
+- nr: 13828
+  name: Rt Osičac
+  abschnitt: '2.1'
+  pub113_2025: Fl.W 3 s, 9 m, 8 sm
+  ergebnis: Feuer ergänzt.
+  status: ergänzt
+- nr: 13840
+  name: Luka Korčula, Molenkopf
+  abschnitt: '1.4'
+  pub113_2025: Fl.R 2 s, 7 m, 4 sm
+  ergebnis: Rotes Feuer ergänzt.
+  status: ergänzt
+- nr: 13856
+  name: Luka Orebić, Molenkopf
+  abschnitt: '2.2'
+  pub113_2025: Fl.G 3 s, 8 m, 3 sm
+  ergebnis: Grünes Feuer ergänzt.
+  status: ergänzt
+- nr: 13864
+  name: Otočići Sestrice, NW-Inselchen
+  abschnitt: '2.2'
+  pub113_2025: Fl(4)W 15 s, 18 m, 11 sm; Turm mit Wohngebäude 43 ft (13 m)
+  ergebnis: Pub. 132 nennt 12 m; Text auf „etwa 13 m“ nach Pub. 113 (2025) gesetzt.
+  status: berichtigt
+- nr: 13872
+  name: Rt Ražnjić
+  abschnitt: '1.1'
+  pub113_2025: Fl.W 6 s, 13 m, 9 sm; weißer viereckiger Turm 26 ft
+  ergebnis: Feuer bestätigt; Turmform ergänzt.
+  status: ergänzt
+- nr: 13884
+  name: Rt Velo Dance
+  abschnitt: '1.1'
+  pub113_2025: Fl(3)W 10 s, 12 m, 11 sm
+  ergebnis: Feuer bestätigt.
+  status: bestätigt
+- nr: 13896
+  name: Vela Luka, Pier Westkopf
+  abschnitt: '1.2'
+  pub113_2025: Fl.G 3 s, 6 m, 2 sm
+  ergebnis: Grünes Feuer ergänzt.
+  status: ergänzt
+- nr: 13900
+  name: Otočić Proizd
+  abschnitt: '1.1'
+  pub113_2025: Fl.W 3 s, 11 m, 11 sm; Turm 26 ft (8 m)
+  ergebnis: 8 m Turm (Pub. 132) bestätigt.
+  status: bestätigt
+- nr: 13904
+  name: Otok Sušac, Rt Triščavac
+  abschnitt: '5.5'
+  pub113_2025: Fl(2)W 15 s, 94 m, 24 sm; Turm mit Wohngebäude 56 ft (17 m)
+  ergebnis: Pub. 132 nennt 20 m Bauwerk; Text nennt nur Feuerhöhe 94 m.
+  status: berichtigt
+- nr: 13908
+  name: Skrivena Luka, Rt Stražica
+  abschnitt: '5.2'
+  pub113_2025: Fl.R 3 s, 8 m, 3 sm
+  ergebnis: Rotes Feuer an der Einfahrt ergänzt.
+  status: ergänzt
+- nr: 13912
+  name: Rt Struga
+  abschnitt: '5.2'
+  pub113_2025: Fl.W 10 s, 104 m, 27 sm; Turm mit Wohngebäude 66 ft (20 m)
+  ergebnis: Bisheriges „23 m hoher Turm“ nicht belegt; Text nennt Feuerhöhe 104 m.
+  status: berichtigt
+- nr: 13920
+  name: Luka Velji Lago, Otočić Prežba
+  abschnitt: '5.2'
+  pub113_2025: Fl.WR 5 s, 18 m; Sektoren
+  ergebnis: Sektorenfeuer ergänzt.
+  status: ergänzt
+- nr: 13932
+  name: Ubli (Sv. Petar)
+  abschnitt: '5.2'
+  pub113_2025: Fl.R 2 s, 8 m, 2 sm
+  ergebnis: Rotes Feuer ergänzt.
+  status: ergänzt
+- nr: 13936
+  name: Hrid Pod Mrčaru
+  abschnitt: '5.3'
+  pub113_2025: Fl(2)W 6 s, 23 m, 9 sm
+  ergebnis: Feuer bestätigt.
+  status: bestätigt
+- nr: 13940
+  name: Otočić Tajan Velji
+  abschnitt: '5.3'
+  pub113_2025: Fl.W 5 s, 20 m, 8 sm
+  ergebnis: Feuer bestätigt.
+  status: bestätigt
+- nr: 13944
+  name: Otočić Glavat
+  abschnitt: '5.3'
+  pub113_2025: Fl(5)W 30 s, 45 m, 12 sm; Turm mit Wohngebäude 62 ft (19 m)
+  ergebnis: Pub. 132 nennt 5 m Bauwerk; widersprüchlich, im Text keine Höhe.
+  status: widerspruch_ohne_textangabe
+- nr: 13948
+  name: Luka Polače, Hrid Kula
+  abschnitt: '6.2'
+  pub113_2025: Fl.W 2 s, 11 m, 6 sm
+  ergebnis: Feuer ergänzt.
+  status: ergänzt
+- nr: 13952
+  name: Luka Sobra, Rt Pusti
+  abschnitt: '6.2'
+  pub113_2025: Fl.W 3 s, 14 m, 7 sm; Fl.R 3 s am Fähranleger
+  ergebnis: Feuer ergänzt.
+  status: ergänzt
+- nr: 13956
+  name: Luka Okuklje, Rt Stoba
+  abschnitt: '6.2'
+  pub113_2025: Fl(2)W 5 s, 10 m, 6 sm
+  ergebnis: Feuer ergänzt.
+  status: ergänzt
+- nr: 13968
+  name: Trstenik, Molenkopf
+  abschnitt: '2.3'
+  pub113_2025: Fl.R 3 s, 6 m, 3 sm
+  ergebnis: Rotes Feuer ergänzt.
+  status: ergänzt
+- nr: 13975
+  name: Žuljana, Molenkopf
+  abschnitt: '2.3'
+  pub113_2025: Fl.G 3 s, 6 m, 4 sm
+  ergebnis: Grünes Feuer ergänzt.
+  status: ergänzt
+- nr: 13980
+  name: Otočić Lirica
+  abschnitt: '2.3'
+  pub113_2025: LFl.W 10 s, 34 m, 9 sm; Turm 45 ft (14 m)
+  ergebnis: 14 m Turm bestätigt.
+  status: bestätigt
+- nr: 13984
+  name: Otočić Olipa
+  abschnitt: '7.5'
+  pub113_2025: Fl(3)W 10 s, 31 m, 10 sm; Turm 36 ft (11 m)
+  ergebnis: 11 m Turm bestätigt.
+  status: bestätigt
+- nr: 13990
+  name: Rt Grbljava
+  abschnitt: '4.3'
+  pub113_2025: Fl.W 3 s, 11 m, 7 sm
+  ergebnis: Feuer ergänzt.
+  status: ergänzt
+- nr: 13992
+  name: Broce, Molenkopf
+  abschnitt: '4.3'
+  pub113_2025: Fl.R 3 s, 6 m, 4 sm; Fahrwasser nach Ston mit Baken und Tonnen befeuert
+  ergebnis: Rotes Feuer und befeuerte Tonnen ergänzt.
+  status: ergänzt
+- nr: 13996
+  name: Ston, Molenkopf
+  abschnitt: '4.3'
+  pub113_2025: Fl.R 3 s, 6 m, 2 sm
+  ergebnis: Feuer bestätigt (nicht im Text).
+  status: bestätigt
+- nr: 14004
+  name: Slano, Rt Donji
+  abschnitt: '7.6'
+  pub113_2025: Fl.R 3 s, 16 m, 4 sm
+  ergebnis: Feuer ergänzt.
+  status: ergänzt
+- nr: 14008
+  name: Slano, Kai
+  abschnitt: '7.6'
+  pub113_2025: Fl.G 5 s, 7 m, 3 sm
+  ergebnis: Grünes Feuer ergänzt.
+  status: ergänzt
+- nr: 14016
+  name: Šipan, Rt Tiha
+  abschnitt: '7.4'
+  pub113_2025: Fl(2)W 8 s, 14 m, 9 sm
+  ergebnis: Feuer bestätigt.
+  status: bestätigt
+- nr: 14020
+  name: Šipan, Luka, Molenkopf
+  abschnitt: '7.4'
+  pub113_2025: Fl.R 5 s, 7 m, 3 sm
+  ergebnis: Rotes Feuer Šipanska Luka ergänzt (Zuordnung nach Lage 42°43,7'N, 17°51,6'E).
+  status: ergänzt
+- nr: 14024
+  name: Otočić Sveti Andrija
+  abschnitt: '7.5'
+  pub113_2025: Fl.W 15 s, 69 m, 24 sm; Turm mit Wohngebäude 56 ft (17 m)
+  ergebnis: 17 m bestätigt.
+  status: bestätigt
+- nr: 14028
+  name: Otok Lopud, Molenkopf
+  abschnitt: '7.3'
+  pub113_2025: Fl.R 3 s, 7 m, 3 sm
+  ergebnis: Rotes Feuer ergänzt.
+  status: ergänzt
+- nr: 14030
+  name: Suđurađ, Südmole
+  abschnitt: '7.4'
+  pub113_2025: Fl(2)WR 5 s, 7 m; R 235°–275°
+  ergebnis: Sektorenfeuer ergänzt.
+  status: ergänzt
+- nr: 14032
+  name: Koločep, Rt Gornji
+  abschnitt: '7.2'
+  pub113_2025: Fl(2)W 8 s, 18 m, 4 sm
+  ergebnis: Feuer bestätigt.
+  status: bestätigt

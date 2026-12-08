@@ -2,22 +2,22 @@
 id: sec-05-05-susac-und-palagruza
 number: '5.5'
 title: Sušac und Palagruža
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.5 Sušac und Palagruža
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Die Außeninseln Sušac und Palagruža.
 
 ## Kurzbeschreibung
 
-Ubli, Lastovo, Skrivena Luka, Naturpark, Glavat, Sušac.
+Sušac mit Leuchtturm; Palagruža mit Nebeninseln, Fahrverbot, Schutzgebiet und Verkehrstrennungsgebiet.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,22 +25,21 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.9, S. 165; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.7, S. 165. Zahlen, Wind- und Funkangaben: 4 von 5 in der Quelle bestätigt; nur in anderem Quellabschnitt: 300-m. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
+**Überarbeitung 08.12.2026 (Entwurf):** Ortsgliederung und eigenständige Neufassung nach dem Regelwerk für regionale Revierbände. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 9.31 und 10.1–10.20, PDF-S. 155–168, elektronisch gelesen), Palagruža mit NGA Pub. 131, 19. Aufl. 2025, Abschn. 18.3; Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11052 und 13704–14036 (elektronisch). Betreiberdaten ACI Korčula und Slano nach der Nachrecherche vom 08.12.2026 (aci-marinas.com, #556); übrige Marina-, Park- und Gebührenangaben aus der Recherche vom 27.11.2026 (Revierportale), nicht beim Betreiber bestätigt. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-sueddalmatien-2026-12-08.yml. Keine Freigabe.
+
 ## Manuskript
 
-Sušac (42°46'N, 16°31'E) steigt im Südwesten auf 82 m, im Nordosten auf 239 m an und wirkt von weitem wie zwei Inselchen. Die Seiten sind teils bewaldet, klippig und steil. Auf Rt Triščavac, der Südwestspitze, steht ein Leuchtfeuer auf einem auffälligen 20 m hohen Turm. [@src-nga-pub132-2020-stand2024, Abschn. 10.9, S. 165]
+### Sušac
 
-Palagruža (42°24'N, 16°16'E), eine kroatische Insel 24 sm SSW von Sušac, ist in 10.2 beschrieben.
+Sušac (42°46'N, 16°31'E) steigt im Südwesten auf 82 m und im Nordosten auf 239 m an und wirkt von weitem wie zwei Inselchen. Die Seiten sind teils bewaldet, klippig und steil. Auf Rt Triščavac, der Südwestspitze, steht ein auffälliger Leuchtturm mit Wohngebäude; das Feuer hat 94 m Feuerhöhe.
 
-**Für Yachten:** Lastovo und die umliegenden Inseln sind seit 2006 Naturpark. Parkaufseher kassieren den Eintritt und kontrollieren; die Liegegebühr ist darin nicht enthalten und wird vor Ort bezahlt.
+### Palagruža
 
-- Haupthafen ist die **Luka Velji Lago** mit dem Yachtkai in Ubli, wo auch Fähre und Hafenbehörde sind. [@src-nga-pub132-2020-stand2024, Abschn. 10.7, S. 165]
-- **Zaklopatica** im Norden: 15 Bojen oder Plätze vor den Restaurants, bei allen Winden geschützt.
-- **Pasadur**: 15 Bojen, Ankern verboten.
-- **Skrivena Luka** im Süden: Bojen und Steg am Restaurant.
+Palagruža (42°24'N, 16°16'E), eine kroatische Insel 24 sm SSW von Sušac, liegt fast in der Mitte der Adria. Die Insel ist hoch und felsig und steigt nahe ihrem Westende auf 103 m an. Bis 0,2 sm westlich des Westendes liegen zum Teil spitze Überwasserfelsen. An der Südwestküste steht ein 22 m hoher Leuchtturm mit 110 m Feuerhöhe, dicht östlich davon ein zweites Feuer.
 
-[QUELLE PRÜFEN: Preise des laufenden Jahres; ob das 300-m-Fahrverbot vor der Südwestküste noch gilt]
+- Palagruža Mali, 51 m hoch, hängt über flachen Grund mit dem Südostende der Insel zusammen und ist von Felsen und Untiefen umgeben.
+- Otočić Galijula, 8 m hoch, liegt 3 sm OSO von Palagruža; Riffe reichen bis etwa 0,5 sm vor das Inselchen.
+- Palagruža mit Galijula ist nach kroatischem Recht Meeresschutzgebiet. Das Seehandbuch verzeichnet innerhalb von 300 m um die Insel ein Fahrverbot (Stand 2025).
+- Etwa in der Mitte zwischen der italienischen Insel Pianosa und Palagruža liegt ein Verkehrstrennungsgebiet. Es ist nicht von der IMO angenommen; nach Angabe der nationalen Behörden ist es für ausländische Kriegsschiffe, Tanker, nukleargetriebene Schiffe und Schiffe mit nuklearen oder gefährlichen Stoffen verbindlich.
 
-### Für die Recherche verwendete Quellen
-
-- NGA, Pub. 132 (2011), 10.7 bis 10.9.
-- Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Lastovo), Naturpark Lastovo, yachtscroatia, eNavtika, navily.
+Ein Hafen für Yachten ist auf Palagruža nicht beschrieben.

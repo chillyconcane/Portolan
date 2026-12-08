@@ -2,19 +2,19 @@
 
 ## Kurzbeschreibung
 
-Zaliv Klek-Neum, Grenzen und Durchfahrt, Malo more, Ston.
+Malo more, Pelješac-Brücke, Kanal Malog Stona, Zaliv Klek-Neum mit Neum und Staatsgrenze, Stonski kanal mit Broce und Ston.
 
 ## Ziel des Kapitels
 
-Die bosnische Küste und die Bucht von Ston beschreiben.
+Die Gewässer zwischen Pelješac und dem Festland mit Neum und Ston beschreiben.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 4.1 | Malo more und Kanal Malog Stona | `approved` |
-| 4.2 | Neum | `approved` |
-| 4.3 | Stonski kanal und Ston | `approved` |
+| 4.2 | Neum | `revision` |
+| 4.3 | Stonski kanal und Ston | `revision` |
 
 ## Kapitelstatus
 
@@ -22,4 +22,4 @@ Die bosnische Küste und die Bucht von Ston beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach Orten gegliedert und nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

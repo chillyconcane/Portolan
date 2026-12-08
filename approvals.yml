@@ -699,3 +699,591 @@ entries:
   by: ploeffler
   commit: 75c33d7649b38bbba26321b18f8667e6605ca5a4
   note: content_sha256=72bf16d6890e745ed692b3f6a31fb1d3c8e5937942f8e245a487f34e34e0148f
+- kind: section
+  action: revoked
+  id: sec-01-01-ueberblick
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-01-01-ueberblick
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-01-01-ueberblick
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: 'Auftrag (Peter, 08.12.2026): Band Süddalmatien wie Golf von Triest und Mitteldalmatien in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-01-02-vela-luka
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-01-02-vela-luka
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-01-02-vela-luka
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: 'Auftrag (Peter, 08.12.2026): Band Süddalmatien wie Golf von Triest und Mitteldalmatien in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-01-03-korculanski-kanal
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-01-03-korculanski-kanal
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-01-03-korculanski-kanal
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: 'Auftrag (Peter, 08.12.2026): Band Süddalmatien wie Golf von Triest und Mitteldalmatien in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: writing
+  action: granted
+  id: sec-01-04-korcula-stadt-und-lumbarda
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: 'Auftrag (Peter, 08.12.2026): Band Süddalmatien wie Golf von Triest und Mitteldalmatien in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-02-01-ueberblick
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-02-01-ueberblick
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-02-01-ueberblick
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: 'Auftrag (Peter, 08.12.2026): Band Süddalmatien wie Golf von Triest und Mitteldalmatien in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-02-02-peljeski-kanal
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-02-02-peljeski-kanal
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-02-02-peljeski-kanal
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: 'Auftrag (Peter, 08.12.2026): Band Süddalmatien wie Golf von Triest und Mitteldalmatien in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-02-03-suedwestkueste-am-mljetski-kanal
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-02-03-suedwestkueste-am-mljetski-kanal
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-02-03-suedwestkueste-am-mljetski-kanal
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: 'Auftrag (Peter, 08.12.2026): Band Süddalmatien wie Golf von Triest und Mitteldalmatien in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-03-01-neretvanski-kanal
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-03-01-neretvanski-kanal
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-03-01-neretvanski-kanal
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: 'Auftrag (Peter, 08.12.2026): Band Süddalmatien wie Golf von Triest und Mitteldalmatien in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-03-02-ploce
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-03-02-ploce
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-03-02-ploce
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: 'Auftrag (Peter, 08.12.2026): Band Süddalmatien wie Golf von Triest und Mitteldalmatien in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-03-03-neretva
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-03-03-neretva
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-03-03-neretva
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: 'Auftrag (Peter, 08.12.2026): Band Süddalmatien wie Golf von Triest und Mitteldalmatien in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-04-01-malo-more-und-kanal-malog-stona
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-04-01-malo-more-und-kanal-malog-stona
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-04-01-malo-more-und-kanal-malog-stona
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: 'Auftrag (Peter, 08.12.2026): Band Süddalmatien wie Golf von Triest und Mitteldalmatien in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-04-02-neum
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-04-02-neum
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-04-02-neum
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: 'Auftrag (Peter, 08.12.2026): Band Süddalmatien wie Golf von Triest und Mitteldalmatien in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-04-03-stonski-kanal-und-ston
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-04-03-stonski-kanal-und-ston
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-04-03-stonski-kanal-und-ston
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: 'Auftrag (Peter, 08.12.2026): Band Süddalmatien wie Golf von Triest und Mitteldalmatien in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-05-01-ueberblick
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-05-01-ueberblick
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-05-01-ueberblick
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: 'Auftrag (Peter, 08.12.2026): Band Süddalmatien wie Golf von Triest und Mitteldalmatien in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-05-02-skrivena-luka-und-velji-lago
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-05-02-skrivena-luka-und-velji-lago
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-05-02-skrivena-luka-und-velji-lago
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: 'Auftrag (Peter, 08.12.2026): Band Süddalmatien wie Golf von Triest und Mitteldalmatien in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-05-03-gefahren-um-lastovo
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-05-03-gefahren-um-lastovo
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-05-03-gefahren-um-lastovo
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: 'Auftrag (Peter, 08.12.2026): Band Süddalmatien wie Golf von Triest und Mitteldalmatien in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-05-04-lastovski-kanal
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-05-04-lastovski-kanal
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-05-04-lastovski-kanal
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: 'Auftrag (Peter, 08.12.2026): Band Süddalmatien wie Golf von Triest und Mitteldalmatien in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-05-05-susac-und-palagruza
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-05-05-susac-und-palagruza
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-05-05-susac-und-palagruza
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: 'Auftrag (Peter, 08.12.2026): Band Süddalmatien wie Golf von Triest und Mitteldalmatien in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-06-01-ueberblick
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-06-01-ueberblick
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-06-01-ueberblick
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: 'Auftrag (Peter, 08.12.2026): Band Süddalmatien wie Golf von Triest und Mitteldalmatien in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-06-02-mljetski-kanal
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-06-02-mljetski-kanal
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-06-02-mljetski-kanal
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: 'Auftrag (Peter, 08.12.2026): Band Süddalmatien wie Golf von Triest und Mitteldalmatien in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-07-01-ueberblick
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-07-01-ueberblick
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-07-01-ueberblick
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: 'Auftrag (Peter, 08.12.2026): Band Süddalmatien wie Golf von Triest und Mitteldalmatien in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-07-02-kolocep-und-kolocepska-vrata
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-07-02-kolocep-und-kolocepska-vrata
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-07-02-kolocep-und-kolocepska-vrata
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: 'Auftrag (Peter, 08.12.2026): Band Süddalmatien wie Golf von Triest und Mitteldalmatien in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-07-03-lopud
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-07-03-lopud
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-07-03-lopud
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: 'Auftrag (Peter, 08.12.2026): Band Süddalmatien wie Golf von Triest und Mitteldalmatien in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-07-04-sipan
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-07-04-sipan
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-07-04-sipan
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: 'Auftrag (Peter, 08.12.2026): Band Süddalmatien wie Golf von Triest und Mitteldalmatien in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-07-05-sveti-andrija-jakljan-und-olipa
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-07-05-sveti-andrija-jakljan-und-olipa
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-07-05-sveti-andrija-jakljan-und-olipa
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: 'Auftrag (Peter, 08.12.2026): Band Süddalmatien wie Golf von Triest und Mitteldalmatien in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-07-06-kolocepski-kanal
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-07-06-kolocepski-kanal
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-07-06-kolocepski-kanal
+  at: '2026-12-08T09:07:12.740677+00:00'
+  by: chat
+  commit: f5bae204cb45eb303b0dbf0fb211bb2828ece9ec
+  note: 'Auftrag (Peter, 08.12.2026): Band Süddalmatien wie Golf von Triest und Mitteldalmatien in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: section
+  action: granted
+  id: sec-01-03-korculanski-kanal
+  at: '2026-12-08T09:47:11+00:00'
+  by: chillyconcane
+  commit: 1f2ad7f63af1ac293ec0660ecf36d7d554ae9d55
+  note: content_sha256=304fe3b8b3c2a7a940482c8b4d228ab0883bcc6e1235a01f9ca1e43eef2ed101
+- kind: section
+  action: granted
+  id: sec-02-03-suedwestkueste-am-mljetski-kanal
+  at: '2026-12-08T09:47:11+00:00'
+  by: chillyconcane
+  commit: 1f2ad7f63af1ac293ec0660ecf36d7d554ae9d55
+  note: content_sha256=18f3222a53b1a6892cd0f943d5d1ced1105f8a645dfc102ea9bc1b0107ca61aa
+- kind: section
+  action: granted
+  id: sec-03-01-neretvanski-kanal
+  at: '2026-12-08T09:47:11+00:00'
+  by: chillyconcane
+  commit: 1f2ad7f63af1ac293ec0660ecf36d7d554ae9d55
+  note: content_sha256=47a275ce24ef5af07a6d80cc79198106756012bf748591249df0149bd8fbd8ca
+- kind: section
+  action: granted
+  id: sec-04-01-malo-more-und-kanal-malog-stona
+  at: '2026-12-08T09:47:11+00:00'
+  by: chillyconcane
+  commit: 1f2ad7f63af1ac293ec0660ecf36d7d554ae9d55
+  note: content_sha256=40ddd8f226398c9f5a2ac97f7cab2d27cf8c8c47ea72a98c0f35c4d16b95ef56
+- kind: section
+  action: granted
+  id: sec-05-04-lastovski-kanal
+  at: '2026-12-08T09:47:11+00:00'
+  by: chillyconcane
+  commit: 1f2ad7f63af1ac293ec0660ecf36d7d554ae9d55
+  note: content_sha256=91d7253b23fa02411484760749d73a5f82e135b819a9b21995971a718ffce7fb
+- kind: section
+  action: granted
+  id: sec-07-01-ueberblick
+  at: '2026-12-08T09:47:11+00:00'
+  by: chillyconcane
+  commit: 1f2ad7f63af1ac293ec0660ecf36d7d554ae9d55
+  note: content_sha256=0874ab8d6201900639d9dbef78f03a40d1d8024074cad180c42b6e8333929352
+- kind: section
+  action: granted
+  id: sec-07-05-sveti-andrija-jakljan-und-olipa
+  at: '2026-12-08T09:47:11+00:00'
+  by: chillyconcane
+  commit: 1f2ad7f63af1ac293ec0660ecf36d7d554ae9d55
+  note: content_sha256=e829d2f484c00d14bd2d4494ba6fb3635aa6ba41d52ac95afb83f2d110fa66b7
+- kind: section
+  action: granted
+  id: sec-07-06-kolocepski-kanal
+  at: '2026-12-08T09:47:11+00:00'
+  by: chillyconcane
+  commit: 1f2ad7f63af1ac293ec0660ecf36d7d554ae9d55
+  note: content_sha256=ca3d79bc2a365417cbf900c51eb7ffff3aaa55278b9f35d67e26fe44bf366cd4
