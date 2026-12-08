@@ -29,13 +29,15 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Feuerabgleich 08.12.2026:** Feuer Rt Čubrijan (2011 Nr. 13396) in NGA Pub. 113, November 2025, nicht mehr enthalten; Führungsangabe entfernt.
 
+**Nachkorrektur 08.12.2026 (Brücke):** Durchfahrt unter der alten Brücke nach Revierkenntnis des Autors (Peter Löffler, 08.12.2026) nur für Beiboote; die unbestätigten Höhenangaben 2,4–2,8 m entfernt. Durchfahrtshöhe der neuen Čiovo-Brücke weiter offen.
+
 ## Manuskript
 
 ### Trogirski kanal und Brücken
 
 Der Trogirski kanal (43°31'N, 16°15'E) am Westende des Kaštelanski zaljev trennt das Festland von Čiovo und führt in den Trogirski zaljev. Er ist eng, mit Tonnen bezeichnet und führt durch Schlickflächen mit mindestens 4,1 m. Der Strom setzt meist nach Westen; zeitweise wurden 3 kn gemeldet.
 
-Zwischen der Altstadt von Trogir und Čiovo überspannt eine Brücke den Kanal. Sie war als Drehbrücke gebaut, öffnet heute aber nicht mehr. Für die Durchfahrt darunter werden 2,4 m bis 2,8 m Höhe angegeben; die Angaben weichen voneinander ab und sind nicht amtlich bestätigt. Im Bereich der Brücke sind Ankern und Anhalten verboten. Seit 2018 verbindet eine zweite Brücke etwa 0,6 sm östlich Čiovo direkt mit dem Festland; ihre Durchfahrtshöhe ist hier nicht belegt.
+Zwischen der Altstadt von Trogir und Čiovo überspannt eine Brücke den Kanal. Sie war als Drehbrücke gebaut, öffnet heute aber nicht mehr. Unter ihr passen nur Beiboote durch. Im Bereich der Brücke sind Ankern und Anhalten verboten. Seit 2018 verbindet eine zweite Brücke etwa 0,6 sm östlich Čiovo direkt mit dem Festland; ihre Durchfahrtshöhe ist hier nicht belegt.
 
 Höhere Yachten laufen Trogir deshalb von Westen an: durch den Trogirski zaljev zwischen Čiovo und dem Felsen Čelice hindurch. Ein Feuer auf Rt Čubrijan an der Südseite der Kanaleinfahrt führt das Feuerverzeichnis von November 2025 nicht mehr auf.
 
