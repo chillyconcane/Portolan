@@ -14,17 +14,31 @@
     "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
   },
   {
-    "file": "research/graphics/dubrovnik-montenegro/FOTO-dubrovnik-old-city-from-se-sec-01-01-ansteuerung-von-dubrovnik-pub132-pdf157.jpeg",
+    "file": "research/graphics/dubrovnik-montenegro/FOTO-dubrovnik-old-city-from-se-sec-01-04-stara-luka-pub132-pdf157.jpeg",
     "kind": "FOTO",
     "caption_original": "Dubrovnik (Old City) from SE",
     "source": "NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024)",
     "pdf_page": 157,
     "printed_page": 157,
     "book": "buch/test-dubrovnik-und-montenegro",
-    "section_id": "sec-01-01-ansteuerung-von-dubrovnik",
+    "section_id": "sec-01-04-stara-luka",
     "sha256": "aaa1848612166d5c60e9be2d33717d4ab5246066c65b581f830d7be061dafa31",
     "check": "byte-gleich mit dem Bildobjekt der PDF (xref 640)",
     "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
     "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+  },
+  {
+    "book": "buch/test-dubrovnik-und-montenegro",
+    "caption_original": "Brdo Srd from SE",
+    "check": "byte-gleich mit dem Bildobjekt der PDF (xref 639)",
+    "file": "research/graphics/dubrovnik-montenegro/FOTO-brdo-srd-from-se-sec-01-04-stara-luka-pub132-pdf157.jpeg",
+    "kind": "FOTO",
+    "pdf_page": 157,
+    "printed_page": 157,
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen",
+    "section_id": "sec-01-04-stara-luka",
+    "sha256": "0eeed74e7005d5905a36dac24b59c39b75a39f9253c2596e800f442c381bd804",
+    "source": "NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024)",
+    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben"
   }
 ]

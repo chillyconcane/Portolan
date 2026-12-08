@@ -2,22 +2,22 @@
 id: sec-05-04-kotor
 number: '5.4'
 title: Kotor
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.4 Kotor
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Kotor als Hafen, Einreisehafen und Liegeplatz für Yachten.
 
 ## Kurzbeschreibung
 
-Kotor mit Hafen und Kreuzfahrtverkehr, Risan, Perast, Fallwinde.
+Kotor mit Kai, Ankerplätzen und Funk; Warnung von 1999; Einklarieren und Yachtliegeplätze.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,18 +25,19 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.25, S. 155–156; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.20, S. 154–155. Zahlen, Wind- und Funkangaben: 8 von 11 in der Quelle bestätigt; nicht gefunden: 50 m; nur in anderem Quellabschnitt: 5 m, 100 m. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
 
+**Überarbeitung 08.12.2026 (Entwurf):** Ortsgliederung und eigenständige Neufassung nach dem Regelwerk für regionale Revierbände. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 9.1, 9.12–9.31 und 10.2, PDF-S. 146–161, elektronisch gelesen); Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 14032–14276 (elektronisch). Kroatische Vorschriften und Berichtigungen nach HHI, Peljar za male brodove, II. dio, Pregled ispravaka bis OZP 3/2026 (am 08.12.2026 von hhi.hr geladen und gelesen). ACI Marina Dubrovnik (aci-marinas.com), Porto Montenegro, Portonovi und luckekapetanije.me am 08.12.2026 im Browser gelesen; Yachtgesetz Montenegro nach PR #1257; Einreisehäfen nach noonsite (28.03.2025, Nachrecherche #556). Übrige Marina-, Gebühren- und Verfahrensangaben aus der Recherche vom 27.11.2026 (Revierportale), nicht beim Betreiber bestätigt. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-dubrovnik-und-montenegro-2026-12-08.yml. Keine Freigabe.
+
 ## Manuskript
 
-Kotor (42°25'N, 18°46'E), ein kleiner Hafen an der Ostseite des Buchtendes, liegt 15 sm innerhalb der Einfahrt in die Boka Kotorska. Der Hauptkai vor der Stadt ist etwa 360 m lang, mit 5,1 bis 8 m Tiefe. Die alten Mauern um einen Teil der Stadt sind von See aus gut zu sehen, an der Nordseite der Stadt steht ein auffälliger Obelisk nahe dem Ufer. [@src-nga-pub132-2020-stand2024, Abschn. 9.25, S. 155–156; @src-nga-pub132-2020-stand2024, Abschn. 9.20, S. 154–155]
+### Hafen Kotor
 
-- Ankern etwa 0,3 sm NW des Kaikopfs auf 16 bis 18 m, Schlick; große Schiffe etwa 1 sm NW von Sveti Stasije auf 31 m, Schlick.
-- Lotsen nach der Vorlage über UKW-Kanal 16 (Stand 2011).
+Kotor (42°25'N, 18°46'E) ist ein kleiner Hafen an der Ostseite des Buchtendes, 15 sm innerhalb der Einfahrt in die Boka Kotorska. Der Hauptkai vor der Stadt ist etwa 360 m lang und hat 5,1 bis 8 m Wassertiefe. Die alten Mauern um einen Teil der Stadt sind von See gut zu sehen. An der Nordseite der Stadt steht nahe dem Ufer ein auffälliger Obelisk, der ein rotes Feuer trägt.
 
-Die Vorlage enthält noch eine Meldung aus dem Kriegsjahr 1999, wonach der Kotorski zaliv bis auf einen bewachten Marinebereich vermint und jeder Schiffsverkehr verboten sei.
+- **Ankern:** etwa 0,3 sm NW des Kaikopfs auf 16 bis 18 m, Schlick; große Schiffe etwa 1 sm NW von Sveti Stasije auf 31 m, Schlick.
+- **Funk:** Das Hafenamt Kotor hört UKW 12 und 16, die Lotsen (Kotor Pilot) UKW 16. Für Schiffe über 500 BRZ besteht Lotsenpflicht.
 
-**Für Yachten:** Heute laufen Schiffe jeder Größe bis zu großen Kreuzfahrtschiffen Kotor an; die Warnung von 1999 ist damit überholt. Kotor ist Einklarierungshafen; dazu macht man am Zolldock fest. Der innere Hafen wird als Marina betrieben: Muringe, Wasser und Strom für 50 bis 60 Yachten bis 50 m auf 5 m. Die Yachtplätze sieht man oft erst, wenn man das Kreuzfahrtschiff am Außenkai gerundet hat; als Landmarke dient ein Denkmal im Park 100 m NNO.
+Das Seehandbuch führt noch eine Warnung aus dem Kriegsjahr 1999. Danach ist der Kotorski zaliv bis auf einen bewachten Marinebereich vermint und jeder Schiffsverkehr verboten (Berichtigungsstand 2024). Heute laufen auch große Kreuzfahrtschiffe Kotor an (Stand November 2026). Eine amtliche Aufhebung der Warnung ist hier nicht belegt.
 
-### Für die Recherche verwendete Quellen
+### Einklarieren und Liegen
 
-- NGA, Pub. 132 (2011), 9.23 bis 9.25.
-- Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Kotor), noonsite, Montenegro Yachting Guide, yachting.com.
+Kotor ist Einreisehafen; zum Einklarieren macht man am Zollkai fest. Der innere Hafen wird als Marina betrieben, mit Muringen, Wasser und Strom für 50 bis 60 Yachten bis 50 m auf etwa 5 m Wassertiefe. Die Yachtplätze sieht man oft erst, wenn man das Kreuzfahrtschiff am Außenkai gerundet hat. Als Landmarke dient ein Denkmal im Park 100 m NNO.

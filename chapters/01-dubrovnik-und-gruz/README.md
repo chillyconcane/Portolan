@@ -2,21 +2,21 @@
 
 ## Kurzbeschreibung
 
-Rt Bat, Luka Gruž, Marina in der Rijeka dubrovačka, Altstadthafen, Lokrum.
+Lokrum, Rt Petka und Daksa in der Ansteuerung; Velika und Mala vrata; Luka Gruž, Rijeka dubrovačka mit ACI Marina; Stara luka; Rt Bat und Luka Zaton.
 
 ## Ziel des Kapitels
 
-Dubrovnik für Sportboote erschließen.
+Dubrovnik mit seinen Zufahrten, Häfen und Liegeplätzen beschreiben.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Ansteuerung von Dubrovnik | `approved` |
-| 1.2 | Einfahrt | `approved` |
-| 1.3 | Luka Gruž und Rijeka dubrovačka | `approved` |
-| 1.4 | Stara luka | `approved` |
-| 1.5 | Luka Zaton und Rt Bat | `approved` |
+| 1.1 | Gebrauch und Ansteuerung von Dubrovnik | `revision` |
+| 1.2 | Einfahrt | `revision` |
+| 1.3 | Luka Gruž und Rijeka dubrovačka | `revision` |
+| 1.4 | Stara luka und Altstadt | `revision` |
+| 1.5 | Rt Bat und Luka Zaton | `revision` |
 
 ## Kapitelstatus
 
@@ -24,4 +24,4 @@ Dubrovnik für Sportboote erschließen.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach Orten gegliedert und nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

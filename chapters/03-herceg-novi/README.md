@@ -2,19 +2,19 @@
 
 ## Kurzbeschreibung
 
-Rt Oštro, Einklarieren, Herceg Novi, Meljine, Zaliv Traste.
+Boka Kotorska mit Verkehrsdienst und Einreise nach Montenegro; Einfahrt zwischen Rt Oštro und Rt Mirište; Topaljski zaliv mit Herceg Novi, Meljine, Zelenika und Portonovi.
 
 ## Ziel des Kapitels
 
-Die Einfahrt in die Boka Kotorska beschreiben.
+Die Einfahrt in die Boka Kotorska und die Einreise nach Montenegro beschreiben.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Boka Kotorska | `approved` |
-| 3.2 | Einfahrt | `approved` |
-| 3.3 | Topaljski zaliv | `approved` |
+| 3.1 | Boka Kotorska und Einreise nach Montenegro | `revision` |
+| 3.2 | Einfahrt in die Boka Kotorska | `revision` |
+| 3.3 | Topaljski zaliv | `revision` |
 
 ## Kapitelstatus
 
@@ -22,4 +22,4 @@ Die Einfahrt in die Boka Kotorska beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach Orten gegliedert und nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

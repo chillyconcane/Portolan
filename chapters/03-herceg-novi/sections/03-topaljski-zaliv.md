@@ -2,22 +2,22 @@
 id: sec-03-03-topaljski-zaliv
 number: '3.3'
 title: Topaljski zaliv
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 3.3 Topaljski zaliv
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Das westliche Becken der Boka Kotorska mit Herceg Novi, Meljine, Zelenika und Portonovi.
 
 ## Kurzbeschreibung
 
-Rt Oštro, Einklarieren, Herceg Novi, Meljine, Zaliv Traste.
+Herceg Novi, Meljine, Zelenika (Einreisehafen) und Marina Portonovi.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,24 +25,26 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.20, S. 154–155; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.21, S. 155. Zahlen, Wind- und Funkangaben: 3 von 6 in der Quelle bestätigt; 3 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
+**Überarbeitung 08.12.2026 (Entwurf):** Ortsgliederung und eigenständige Neufassung nach dem Regelwerk für regionale Revierbände. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 9.1, 9.12–9.31 und 10.2, PDF-S. 146–161, elektronisch gelesen); Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 14032–14276 (elektronisch). Kroatische Vorschriften und Berichtigungen nach HHI, Peljar za male brodove, II. dio, Pregled ispravaka bis OZP 3/2026 (am 08.12.2026 von hhi.hr geladen und gelesen). ACI Marina Dubrovnik (aci-marinas.com), Porto Montenegro, Portonovi und luckekapetanije.me am 08.12.2026 im Browser gelesen; Yachtgesetz Montenegro nach PR #1257; Einreisehäfen nach noonsite (28.03.2025, Nachrecherche #556). Übrige Marina-, Gebühren- und Verfahrensangaben aus der Recherche vom 27.11.2026 (Revierportale), nicht beim Betreiber bestätigt. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-dubrovnik-und-montenegro-2026-12-08.yml. Keine Freigabe.
+
 ## Manuskript
 
-Der Topaljski zaliv, das westliche Becken, ist 3,5 sm lang und von hohem Land mit vielen Siedlungen umgeben. An seinem Nordufer liegen Herceg Novi, Meljine und Zelenika. [@src-nga-pub132-2020-stand2024, Abschn. 9.20, S. 154–155; @src-nga-pub132-2020-stand2024, Abschn. 9.21, S. 155]
+Der Topaljski zaliv, das westliche Becken der Boka Kotorska, ist 3,5 sm lang und von hohem Land mit vielen Siedlungen umgeben. An seinem Nordufer liegen die Häfen von Herceg Novi, Meljine und Zelenika.
 
-- **Herceg Novi** (42°27'N, 18°32'E): kleiner Hafen mit Wellenbrecher an der Südseite und kleinem Steg an der Westseite. Die Stadt nordöstlich davon hebt sich gut vor den terrassierten Hängen ab; im Ostteil stehen ein auffälliger Glockenturm und 0,3 sm ONO ein Kloster. In der Hafeneinfahrt sind 6 bis 8 m; der innere Hafen dient kleinen Fahrzeugen. Der dunkle, zackige Felsen Greben Karatoč dicht SO des Wellenbrechers ist zu meiden.
-- **Meljine** (42°27'N, 18°34'E): kleiner Hafen am Ende einer Bucht, aus zwei Stegen hinter einem kurzen Wellenbrecher, 1 bis 4 m tief, für kleine Fahrzeuge. Nahe dem Westeinfahrtskap stehen ein auffälliges Marinekrankenhaus und ein Kloster, am Nordostufer ein großes Hotel. Der Überwasserfelsen Greben Savina liegt dicht vor dem Ufer südlich des Krankenhauses.
-- **Zelenika** (42°27'N, 18°35'E) am Ostufer der Uvala Meljine ist Sitz der Lotsenstation. Nach der Vorlage wurde der Hafen durch ein Erdbeben beschädigt und war für die Handelsschifffahrt geschlossen; der Wiederaufbau lief (Stand 2011).
+### Herceg Novi
 
-Die Lotsen sind nach der Vorlage über UKW-Kanal 16 erreichbar (Stand 2011).
+Herceg Novi (42°27'N, 18°32'E) ist ein kleiner Hafen mit einem Wellenbrecher an der Südseite und einem kleinen Steg an der Westseite. Die Stadt nordöstlich davon hebt sich gut vor den terrassierten Hängen ab; im Ostteil stehen ein auffälliger Glockenturm und 0,3 sm ONO davon ein Kloster. In der Hafeneinfahrt ist es 6 bis 8 m tief. Die äußeren 120 m des Kais an der Südseite haben 4,9 bis 8,8 m Wassertiefe und nehmen mittelgroße Schiffe und Küstenschiffe auf; der innere Hafen dient kleinen Fahrzeugen. Der Molenkopf trägt auf einem steinernen Obelisken ein grünes Feuer. Der dunkle, zackige Felsen Greben Karatoč dicht SO des Wellenbrechers ist zu meiden. Für Yachten gibt es Muringe mit Wasser und Strom.
 
-**Für Yachten:** Montenegro gehört weder zur EU noch zum Schengen-Raum. Mit gesetzter Q-Flagge läuft man sofort den nächsten Einklarierungshafen an, ruft vorher die Hafenbehörde auf UKW 16 und ankert nicht, bevor man einklariert hat. Für die Fahrt in montenegrinischen Gewässern kauft man eine Vignette für eine Woche bis ein Jahr.
+### Meljine
 
-- **Einklarierungshäfen** im Norden sind Zelenika, Porto Montenegro (Tivat) und Kotor, dazu die Marina Portonovi mit Einklarierung vor Ort; die Listen der Quellen weichen voneinander ab.
-- **Zelenika**, 1,5 sm östlich von Herceg Novi, ist der erste Einklarierungshafen von Norden. Der Hafen ist wenig sicher; nach dem Einklarieren fährt man weiter. Die nächste Marina ist die Lazure Marina, UKW 87.
-- **Herceg Novi** hat Muringe mit Wasser und Strom.
-- Steuerfreien Diesel gibt es in Porto Montenegro, Portonovi und der Marina Bar.
+Meljine (42°27'N, 18°34'E) ist ein kleiner Hafen am Ende einer Bucht, aus zwei Stegen hinter einem kurzen Wellenbrecher, 1 bis 4 m tief, für kleine Fahrzeuge. Nahe dem Westkap der Bucht stehen ein auffälliges Marinekrankenhaus und ein Kloster, am Nordostufer ein großes Hotel und 0,5 sm ONO davon auf einem Hügel eine Kirche. Der Felsen Greben Savina liegt dicht vor dem Ufer südlich des Krankenhauses. In Meljine liegt die Lazure Marina.
 
-### Für die Recherche verwendete Quellen
+### Zelenika
 
-- NGA, Pub. 132 (2011), 9.20 und 9.21.
-- Recherche 27.11.2026 (Lauf run-001): noonsite (Montenegro, Herceg Novi), yacht.de, CruisersWiki (Zelenika).
+Zelenika (42°27'N, 18°35'E) liegt am Ostufer der Uvala Meljine, 1,5 sm östlich von Herceg Novi. Hier sitzt die Lotsenstation der Boka Kotorska. Die NW-Ecke des Kais trägt ein rotes Feuer. Nach dem Seehandbuch ist der Hafen durch ein Erdbeben beschädigt, für die Handelsschifffahrt geschlossen und im Wiederaufbau (Berichtigungsstand 2024).
+
+Zelenika ist der erste Einreisehafen von Norden. Der Hafen bietet wenig Schutz; nach dem Einklarieren fährt man weiter.
+
+### Portonovi
+
+Die Marina Portonovi liegt im Ostteil des Topaljski zaliv bei Kumbor, vor dem Kumborski tjesnac. Nach Betreiberangabe hat sie 238 Liegeplätze für Yachten bis 140 m, eine Tankstelle und einen Grenzübergang mit Abfertigung rund um die Uhr (Stand Dezember 2026).

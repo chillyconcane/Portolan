@@ -1,0 +1,173 @@
+bericht: editorial/initialisierung-dubrovnik-und-montenegro-2026-12-08.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-03-luka-gruz-und-rijeka-dubrovacka
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Marina Frapa Dubrovnik (Lapad-Seite in Gruž): Existenz, Betreiber, rund 220 Plätze und 10–50 m nur aus Revierportalen
+    vom 27.11.2026; Betreiberseite nicht gelesen.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-03-luka-gruz-und-rijeka-dubrovacka
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Gruž: Grenzübergang und ganzjährige Abfertigung rund um die Uhr nur nach Revierportalen; amtlich nicht bestätigt
+    (MUP/Lučka kapetanija Dubrovnik). Lotsen: HHI-Berichtigung 46-8/21 nennt für kroatische Lotsengesellschaften UKW 8, Pub.
+    132 (2024) für Dubrovnik UKW 12; im Lesetext kein Lotsenkanal genannt, bei Ergänzung HHI folgen.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-02-cavtat
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Cavtat: Ständiger Grenzübergang für den internationalen Personenverkehr nach HHI-Berichtigung 22-3/23 bzw. 18-1/23
+    bestätigt. Öffnungszeiten der Abfertigung für Yachten und Saison nur nach Revierportalen; Grenzpolizei bzw. Lučka kapetanija
+    lesen. Löst den alten Prüfmarker aus 2.3 teilweise.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-004
+  abschnitt: sec-01-02-einfahrt
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Mala vrata: Längenbeschränkung 20 m nach HHI-Berichtigung 24-3/25 (Pravilnik o sigurnosti pomorske plovidbe, Glava
+    II) bestätigt. Die Sperre für alle Fahrzeuge 1.4.–1.10. steht nur in Pub. 132 („it is reported“); im HHI-Berichtigungsverzeichnis
+    bis OZP 3/2026 nicht enthalten. Im Text als nicht belegt gekennzeichnet. Bandübergreifend wie Süddalmatien b-002 und Mitteldalmatien
+    b-011 (Eintrag für research/nachpruefungen.yml auf main ergänzen).'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-005
+  abschnitt: sec-01-01-ansteuerung-von-dubrovnik
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Lokrum: Landgang ab 9.15 Uhr, Festmacheverbot und die Gebühr von 4 €/m vor der Altstadt (1.4) nur nach Revierportalen;
+    bei Lučka kapetanija Dubrovnik bzw. Lokrum-Verwaltung bestätigen. Rohrleitungsarbeiten im Lokrumski prolaz sind eine vorübergehende
+    Bekanntmachung (22(T)-1/25); vor Veröffentlichung auf Fortbestand prüfen.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-006
+  abschnitt: sec-02-03-zupski-zaljev
+  art: fakt
+  schweregrad: gering
+  befund: 'HHI-Berichtigung 30-12/24: befeuerte Wellenmessboje etwa 0,8 sm E von „otočić Sv. Andrija“ unter „Obala kopna od
+    luke Dubrovnik do rta Sustjepan“, Fahrverbot 200 m um die Boje. Lage des genannten Inselchens nicht zugeordnet; nicht
+    in den Text übernommen. Seekarte/HHI prüfen und gegebenenfalls in 1.1 oder 2.3 ergänzen.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-007
+  abschnitt: sec-03-01-boka-kotorska
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Montenegro: amtliche Liste der Einreisehäfen fehlt (Odluka o određivanju luka prema vrsti 2019 auf luckekapetanije.me
+    nicht gelesen). Budva (Mai–Oktober, 8–22 Uhr) und Ulcinj nur nach Revierportalen; Porto Montenegro und Portonovi nach
+    Betreiberangabe.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-008
+  abschnitt: sec-03-01-boka-kotorska
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'VTS Montenegro: Teilnahmepflicht laut Pub. 132 für ≥300 BRZ, ≥50 m und „vessels navigating internationally“; ob
+    Yachten bei der Einreise rufen müssen, amtlich klären. Vignettenbeträge 2026 nicht gelesen. Unterlagenliste nach Yachtgesetz
+    Änderungsstand 2016; heutige Konsolidierung offen (wie Grundlagenband).'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-009
+  abschnitt: sec-03-03-topaljski-zaliv
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Marina-Betriebsdaten nur aus Revierportalen: Lazure Marina (Meljine), Marina Bar (rund 600 Plätze, steuerfreier
+    Diesel), Marina Budva/Dukley (Betreiberseite dukleymarina.com leitet auf eine fremde Seite um; Betreiber unklar), Liegeplätze
+    in Kotor. Porto Montenegro: UKW-Kanal nicht gefunden. Betroffen auch 3.1, 4.3, 5.4, 6.4, 7.2.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-010
+  abschnitt: sec-04-02-tivatski-zaliv
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Tivatski zaliv: Marinestützpunkt, Ankerverbotsgebiete, Torpedoschießbahn und Baugebiet Denovići nur nach Pub. 132
+    (Stand 2015); heutige Geltung und Rechtsgrundlage offen. Alter Prüfmarker aus 4.3.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-011
+  abschnitt: sec-05-04-kotor
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Kotor: Warnung von 1999 (Kampfmittel) steht weiter in Pub. 132 (2024); keine amtliche Aufhebung gefunden. Höchstgeschwindigkeit
+    12 kn im Kotorski zaliv (5.3) nur nach Pub. 132; montenegrinische Rechtsgrundlage offen.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-012
+  abschnitt: sec-05-02-morinjski-zaliv-und-risan
+  art: fakt
+  schweregrad: gering
+  befund: Liegeplätze für Yachten in Perast und Risan nicht belegt (alter Prüfmarker). Perast selbst nicht beschrieben, obwohl
+    Pub. 113 Nr. 14196 ein Feuer am Kai führt; Aufnahme prüfen.
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-013
+  abschnitt: sec-04-04-verige
+  art: aufbau
+  schweregrad: gering
+  befund: Fähre Kamenari–Lepetane quert die Verige; im Text nicht beschrieben (Pub. 113 Nr. 14172 Feuer Kamenari). Aufnahme
+    als Verkehrshinweis prüfen.
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-014
+  abschnitt: sec-03-02-einfahrt
+  art: fakt
+  schweregrad: gering
+  befund: 'Mamula: Pub. 132 nennt die Lage „1 mile NE of Rt Mirište“, die Feuerposition (Pub. 113 Nr. 14104, 42°23,8''N, 18°33,5''E)
+    passt dazu nicht genau; Lage von Rt Mirište nach Seekarte/OSM klären, Text verwendet nur die Feuerposition.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-015
+  abschnitt: sec-01-02-einfahrt
+  art: fakt
+  schweregrad: gering
+  befund: 'Rt Kantafig: Pub. 113 (2025) Nr. 14052 Fl.W 2 s, 7 m, 5 sm, weißer Turm 5 m; ACI-Seite nennt ein rot-grünes Feuer
+    (Fl R G 2 s 8 m 4 M). Im Text Pub. 113 gefolgt; Abweichung klären.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-016
+  abschnitt: sec-06-06-petrovac
+  art: fakt
+  schweregrad: gering
+  befund: Feuer Katići (Pub. 113 Nr. 14251) seit 2013 vorübergehend gelöscht; Text sagt das. Aktuellen Stand prüfen. Ankerregeln
+    vor Sveti Stefan (alter Prüfmarker) offen.
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-017
+  abschnitt: sec-07-04-ulcinj
+  art: fakt
+  schweregrad: gering
+  befund: 'Ulcinj: Ein- oder Ausklarierungshafen und Liegeplätze im Hafen nicht belegt (alter Prüfmarker). Bojana: keine Position
+    aus Pub. 132 übernehmen (Mündungsposition identisch mit Kep i Rodonit, Hinweis Band „Albanien“, PR #1275, b-010); Seegrenzübergang
+    Bojana für Sportboote offen (dort ebenfalls Befund).'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-018
+  abschnitt: sec-01-01-ansteuerung-von-dubrovnik
+  art: buchweit
+  schweregrad: gering
+  befund: 'Ortsregister: 40 von 76 Orten ohne Position (Lücken mit Grund in research/ortsverknuepfungen-2026-12-08.yml); OSM-Abgleich
+    im Korrekturlauf. Hridi Grebeni berichtigt (vorher 42°35''N, 18°13''E aus Tippfehler in Pub. 132, Abschn. 9.28).'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-019
+  abschnitt: sec-01-04-stara-luka
+  art: buchweit
+  schweregrad: gering
+  befund: 'Bildqueue #265: Einträge img-07-01/02/06/07 nennen veraltete Abschnitts-IDs; Hafenpläne Cavtat, Budva und Bar zu
+    2.2, 6.4 und 7.2 verschoben, Übersicht bleibt in 1.1. Neue Quellbilder Pub. 132, PDF-S. 157: „Dubrovnik (Old City) from
+    SE“ und „Brdo Srd from SE“ zu 1.4. Alle Bilder Entwurf, keine Freigabe.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-020
+  abschnitt: sec-01-02-einfahrt
+  art: buchweit
+  schweregrad: gering
+  befund: 'Sperren nur aus Pub. 132 (bandübergreifend, Register research/nachpruefungen.yml auf main): Mala vrata 1.4.–1.10.
+    (1.2), Ankerverbot östlich Volujica–Rotac (7.2), Tivatski zaliv (4.2). Eintrag ergänzen.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen

@@ -1,0 +1,130 @@
+datum: '2026-12-08'
+ausgangscommit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+note: 'Quellenmarker, Abschnitts-Quellenlisten und Prüfmarker, die bis zur Überarbeitung im Lesetext standen (Quellenabgleich
+  05.12.2026; Recherche 27.11.2026, Lauf run-001). Interner Übertragungsnachweis; die Marker-Zuordnung war ein Vorschlag über
+  gemeinsame Ortsnamen. Die Überarbeitung 08.12.2026 hat die betroffenen Aussagen an NGA Pub. 132 (2020, berichtigt bis 06.04.2024),
+  Abschn. 9.1, 9.12–9.31 und 10.2, an NGA Pub. 113 (November 2025) und am HHI-Berichtigungsverzeichnis OZP 3/2026 gelesen.
+  Verbleib der Prüfmarker: editorial/initialisierung-dubrovnik-und-montenegro-2026-12-08.yml.'
+abschnitte:
+- section_id: sec-01-01-ansteuerung-von-dubrovnik
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.28, S. 156–158; @src-nga-pub132-2020-stand2024, Abschn. 9.31, S. 158–161]'
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.29, S. 158]'
+- section_id: sec-01-02-einfahrt
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.31, S. 158–161]'
+- section_id: sec-01-03-luka-gruz-und-rijeka-dubrovacka
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.31, S. 158–161]'
+- section_id: sec-01-04-stara-luka
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.31, S. 158–161; @src-nga-pub132-2020-stand2024, Abschn. 9.28, S. 156–158]'
+- section_id: sec-01-05-luka-zaton-und-rt-bat
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.31, S. 158–161]'
+  pruefmarker:
+  - '[QUELLE PRÜFEN: heutige Sperrzeiten der Mala vrata]'
+  abschnittsquellenliste:
+  - NGA, Pub. 132 (2011), 9.28 bis 9.31 und 10.2.
+  - 'Recherche 27.11.2026 (Lauf run-001): noonsite (Dubrovnik), CruisersWiki (Dubrovnik, Marina Dubrovnik), TZ Dubrovnik.'
+- section_id: sec-02-01-molunat
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.26, S. 156]'
+- section_id: sec-02-02-cavtat
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.26, S. 156]'
+- section_id: sec-02-03-zupski-zaljev
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.27, S. 156; @src-nga-pub132-2020-stand2024, Abschn. 9.28, S. 156–158]'
+  pruefmarker:
+  - '[QUELLE PRÜFEN: Öffnungszeiten der Grenzstelle Cavtat im laufenden Jahr]'
+  abschnittsquellenliste:
+  - NGA, Pub. 132 (2011), 9.26, 9.27 und 9.30.
+  - 'Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Cavtat), noonsite, TZ Dubrovnik.'
+- section_id: sec-03-01-boka-kotorska
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.20, S. 154–155]'
+- section_id: sec-03-02-einfahrt
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.20, S. 154–155]'
+- section_id: sec-03-03-topaljski-zaliv
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.20, S. 154–155; @src-nga-pub132-2020-stand2024, Abschn. 9.21, S. 155]'
+  abschnittsquellenliste:
+  - NGA, Pub. 132 (2011), 9.20 und 9.21.
+  - 'Recherche 27.11.2026 (Lauf run-001): noonsite (Montenegro, Herceg Novi), yacht.de, CruisersWiki (Zelenika).'
+- section_id: sec-04-01-kumborski-tjesnac
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.22, S. 155]'
+- section_id: sec-04-02-tivatski-zaliv
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.22, S. 155]'
+- section_id: sec-04-03-tivat
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.23, S. 155]'
+  pruefmarker:
+  - '[QUELLE PRÜFEN: ob Torpedobahn und Ankerverbote im Tivatski zaliv noch bestehen]'
+- section_id: sec-04-04-verige
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.23, S. 155; @src-nga-pub132-2020-stand2024, Abschn. 9.20, S. 154–155]'
+  abschnittsquellenliste:
+  - NGA, Pub. 132 (2011), 9.20, 9.22 und 9.23.
+  - 'Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Porto Montenegro), noonsite, yacht.de.'
+- section_id: sec-05-01-sveti-ore-und-gospa-od-skrpjela
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.23, S. 155]'
+- section_id: sec-05-02-morinjski-zaliv-und-risan
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.24, S. 155]'
+  pruefmarker:
+  - '[QUELLE PRÜFEN: Liegeplätze für Yachten in Perast und Risan]'
+- section_id: sec-05-03-kotorski-zaliv
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.25, S. 155–156]'
+- section_id: sec-05-04-kotor
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.25, S. 155–156; @src-nga-pub132-2020-stand2024, Abschn. 9.20, S. 154–155]'
+  abschnittsquellenliste:
+  - NGA, Pub. 132 (2011), 9.23 bis 9.25.
+  - 'Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Kotor), noonsite, Montenegro Yachting Guide, yachting.com.'
+- section_id: sec-06-01-zaliv-traste
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.19, S. 154]'
+- section_id: sec-06-02-rt-platamuni
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.18, S. 154]'
+- section_id: sec-06-03-uvala-jaz-und-uvala-trsteno
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.18, S. 154]'
+- section_id: sec-06-04-budva
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.17, S. 153–154]'
+- section_id: sec-06-05-sveti-nikola-und-sveti-stefan
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.16, S. 153]'
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.15, S. 153]'
+- section_id: sec-06-06-petrovac
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.15, S. 153]'
+  pruefmarker:
+  - '[QUELLE PRÜFEN: Ankerregeln vor Sveti Stefan; heutige Zuverlässigkeit der Seekarten vor Montenegro]'
+  abschnittsquellenliste:
+  - NGA, Pub. 132 (2011), 9.13 und 9.16 bis 9.19.
+  - 'Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Budva, Budva Marina), noonsite, ADAC Skipper-Portal.'
+- section_id: sec-07-01-kueste-noerdlich-von-bar
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.15, S. 153]'
+- section_id: sec-07-02-barski-zaliv-und-bar
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.14, S. 152–153]'
+- section_id: sec-07-03-rt-mendre-und-ulcinj
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.13, S. 152]'
+- section_id: sec-07-04-ulcinj
+  markers:
+  - '[@src-nga-pub132-2020-stand2024, Abschn. 9.12, S. 151–152]'
+  pruefmarker:
+  - '[QUELLE PRÜFEN: ob Ulcinj Ein- oder Ausklarierungshafen ist; Liegeplätze im Hafen Ulcinj]'
+  abschnittsquellenliste:
+  - NGA, Pub. 132 (2011), 9.12 bis 9.15.
+  - 'Recherche 27.11.2026 (Lauf run-001): noonsite (Bar, Montenegro), CruisersWiki (Bar), Yacht Agent Montenegro.'

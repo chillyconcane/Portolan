@@ -1,0 +1,247 @@
+datum: '2026-12-08'
+quelle: NGA Pub. 113, Ausgabe November 2025 (lokale PDF, Textebene mit pdftotext -layout elektronisch gelesen)
+umfang: Nr. 14032–14276 (Rt Bat bis Ulcinj); Höhenangaben nach der Liste, Bauwerkshöhen in ft und m.
+hinweis: Kennungen stehen nicht im Lesetext (Serienkonvention wie Mitteldalmatien und Süddalmatien), nur Farbe und Bauwerk.
+  Feuerhöhe und Bauwerkshöhe getrennt. Positionen im Text bleiben Übersichtsangaben. Kennungen hier verkürzt ohne Wiederkehr.
+feuer:
+- nr: 14036
+  name: Rt Bat
+  abschnitt: '1.5'
+  pub113_2025: Fl.R; Bauwerk 6 m
+  ergebnis: Rotes Feuer auf 6 m hohem Turm bestätigt.
+  status: bestätigt
+- nr: 14040
+  name: Hridi Grebeni
+  abschnitt: '1.1'
+  pub113_2025: Fl(3)W, Feuerhöhe 27 m; Turm mit Wohnhaus 43 ft (13 m); AIS
+  ergebnis: 13 m Turm bestätigt; AIS ergänzt. Position 42°39,1'N, 18°02,9'E berichtigt das Ortsregister.
+  status: berichtigt
+- nr: 14042
+  name: Hrid Seka velika
+  abschnitt: '1.1'
+  pub113_2025: westliches Kardinalzeichen, befeuert
+  ergebnis: Im Text ergänzt.
+  status: ergänzt
+- nr: 14044
+  name: Otočić Daksa
+  abschnitt: '1.1'
+  pub113_2025: Fl.W; Turm 4 m
+  ergebnis: Bestätigt.
+  status: bestätigt
+- nr: 14048
+  name: Mokošica
+  abschnitt: '1.3'
+  pub113_2025: Fl.R
+  ergebnis: Rotes Feuer bei Mokošica bestätigt.
+  status: bestätigt
+- nr: 14050–14051
+  name: Brücke Rijeka dubrovačka
+  abschnitt: '1.3'
+  pub113_2025: Feuer an beiden Brückenköpfen und in der Mitte
+  ergebnis: Bestätigt; Durchfahrtshöhe 49 m nach Pub. 132 und ACI.
+  status: bestätigt
+- nr: 14052
+  name: Rt Kantafig
+  abschnitt: '1.2'
+  pub113_2025: Fl.W 2 s, Feuerhöhe 23 ft (7 m), 5 sm; weißer Turm 16 ft (5 m)
+  ergebnis: 'Abweichung: ACI-Seite nennt ein rot-grünes Feuer (Fl R G 2 s 8 m 4 M). Im Text weißes Feuer auf 5 m hohem Turm
+    nach Pub. 113; Befund b-015.'
+  status: abweichung
+- nr: 14056
+  name: Gat Petka (Gruž)
+  abschnitt: '1.3'
+  pub113_2025: Fl(2)R; roter Turm 23 ft (7 m)
+  ergebnis: Nicht im Lesetext.
+  status: nicht im Text
+- nr: 14060
+  name: Dubrovnik, Stara luka, Molenkopf
+  abschnitt: '1.4'
+  pub113_2025: Fl.R
+  ergebnis: Rotes Feuer bestätigt.
+  status: bestätigt
+- nr: 14068
+  name: Srebreno
+  abschnitt: '2.3'
+  pub113_2025: Fl.R
+  ergebnis: 'Bestätigt. Mlini: neues Feuer auf grüner Säule nach HHI-Berichtigung 23-6/23; in Pub. 113 nicht geprüft.'
+  status: bestätigt
+- nr: 14076
+  name: Plat
+  abschnitt: '2.3'
+  pub113_2025: Fl.G
+  ergebnis: Bestätigt.
+  status: bestätigt
+- nr: 14084
+  name: Einzelgefahrenzeichen S von Rt Sveti Roko
+  abschnitt: '2.2'
+  pub113_2025: befeuertes Einzelgefahrenzeichen, etwa 366 m S
+  ergebnis: Im Text „etwa 370 m südlich“.
+  status: bestätigt
+- nr: 14088
+  name: Cavtat, Hafenfeuer
+  abschnitt: '2.2'
+  pub113_2025: Sektorenfeuer W/R/G
+  ergebnis: Bestätigt; Turmfarben der Kaifeuer nach HHI-Berichtigung 24-1/24 ergänzt.
+  status: ergänzt
+- nr: 14092
+  name: Luka Mali Molunat
+  abschnitt: '2.1'
+  pub113_2025: Fl.W
+  ergebnis: Bestätigt.
+  status: bestätigt
+- nr: 14096
+  name: Ostrvo Molunat
+  abschnitt: '2.1'
+  pub113_2025: Fl(3)W
+  ergebnis: Weißes Feuer bestätigt.
+  status: bestätigt
+- nr: 14100
+  name: Ostri Rt (Rt Oštro)
+  abschnitt: '3.2'
+  pub113_2025: Fl(2)W, Feuerhöhe 73 m; AIS
+  ergebnis: Bestätigt.
+  status: bestätigt
+- nr: 14104
+  name: Mamula
+  abschnitt: '3.2'
+  pub113_2025: Fl.W
+  ergebnis: Bestätigt.
+  status: bestätigt
+- nr: 14112
+  name: Herceg Novi
+  abschnitt: '3.3'
+  pub113_2025: Fl(2)G auf Obelisk
+  ergebnis: Bestätigt.
+  status: bestätigt
+- nr: 14116
+  name: Zelenika
+  abschnitt: '3.3'
+  pub113_2025: Fl.R
+  ergebnis: Bestätigt.
+  status: bestätigt
+- nr: 14124
+  name: Denovići, Wellenbrecher
+  abschnitt: '4.2'
+  pub113_2025: Fl.R; Dreibein 7 ft (2 m)
+  ergebnis: Feuer nicht im Lesetext; Denovići nur als Baugebiet (Pub. 132, Stand 2015) genannt.
+  status: nicht im Text
+- nr: 14140
+  name: Plićina Tunja (Ježičac)
+  abschnitt: '4.2'
+  pub113_2025: Sektorenfeuer; roter Sektor über Otok und Stradioti
+  ergebnis: Roter Sektor ergänzt.
+  status: ergänzt
+- nr: 14142
+  name: Plićina Kalimanj
+  abschnitt: '4.3'
+  pub113_2025: Fl.R; Turm 16 ft (5 m)
+  ergebnis: Bestätigt.
+  status: bestätigt
+- nr: 14152
+  name: Stanišić, Mole
+  abschnitt: '4.3'
+  pub113_2025: Fl(2)R
+  ergebnis: Rotes Feuer am Molenkopf bestätigt.
+  status: bestätigt
+- nr: 14156
+  name: Rt Seljanovo
+  abschnitt: '4.3'
+  pub113_2025: Fl.R
+  ergebnis: Rotes Feuer bestätigt.
+  status: bestätigt
+- nr: 14164–14168
+  name: Verige, Südeinfahrt
+  abschnitt: '4.4'
+  pub113_2025: rotes und grünes Feuer
+  ergebnis: Bestätigt.
+  status: bestätigt
+- nr: 14172
+  name: Kamenari, Molenkopf
+  abschnitt: '4.4'
+  pub113_2025: F.R
+  ergebnis: Nicht im Lesetext; Fähre Kamenari–Lepetane nicht beschrieben (Befund b-013).
+  status: nicht im Text
+- nr: 14180
+  name: Rt Turski
+  abschnitt: '4.4'
+  pub113_2025: Fl(2)W
+  ergebnis: Weißes Feuer bestätigt.
+  status: bestätigt
+- nr: 14196
+  name: Perast, Kai
+  abschnitt: '5.1'
+  pub113_2025: Fl(3)R
+  ergebnis: Nicht im Lesetext; Perast nicht beschrieben (Befund b-012).
+  status: nicht im Text
+- nr: 14200
+  name: Risan
+  abschnitt: '5.2'
+  pub113_2025: Fl(3)G
+  ergebnis: Bestätigt.
+  status: bestätigt
+- nr: 14224
+  name: Kotor
+  abschnitt: '5.4'
+  pub113_2025: Fl.R auf Obelisk
+  ergebnis: Bestätigt.
+  status: bestätigt
+- nr: 14236
+  name: Rt Trašte
+  abschnitt: '6.1'
+  pub113_2025: Fl.W
+  ergebnis: Bestätigt.
+  status: bestätigt
+- nr: 14240
+  name: Rt Platamuni
+  abschnitt: '6.2'
+  pub113_2025: Fl.W; Bauwerk 10 m
+  ergebnis: 10 m Turm bestätigt.
+  status: bestätigt
+- nr: 14244
+  name: Sveti Nikola
+  abschnitt: '6.5'
+  pub113_2025: Fl(3)W
+  ergebnis: Bestätigt.
+  status: bestätigt
+- nr: 14248
+  name: Budva
+  abschnitt: '6.4'
+  pub113_2025: Fl.R
+  ergebnis: Bestätigt.
+  status: bestätigt
+- nr: 14251
+  name: Katići
+  abschnitt: '6.6'
+  pub113_2025: Fl.R; „Temporarily extinguished (2013)“
+  ergebnis: Im Text als seit 2013 vorübergehend gelöscht gemeldet.
+  status: berichtigt
+- nr: 14256
+  name: Crni Rt
+  abschnitt: '7.1'
+  pub113_2025: Fl.W, Feuerhöhe 142 m, 25 sm
+  ergebnis: Bestätigt.
+  status: bestätigt
+- nr: 14260
+  name: Rt Volujica (Volovica)
+  abschnitt: '7.2'
+  pub113_2025: Fl(2)W
+  ergebnis: Bestätigt.
+  status: bestätigt
+- nr: 14268–14269
+  name: Bar, Wellenbrecher und Nordmole
+  abschnitt: '7.2'
+  pub113_2025: Fl.G (W-Wellenbrecher), Fl(2)R (Nordmole)
+  ergebnis: Bestätigt.
+  status: bestätigt
+- nr: 14272
+  name: Rt Mendre
+  abschnitt: '7.3'
+  pub113_2025: Fl(3)W; Bauwerk 8 m
+  ergebnis: 8 m Turm bestätigt.
+  status: bestätigt
+- nr: 14276
+  name: Ulcinj
+  abschnitt: '7.4'
+  pub113_2025: Fl.W auf der alten Festung
+  ergebnis: Bestätigt.
+  status: bestätigt

@@ -11,7 +11,8 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Für diesen Band nicht inhaltlich herangezogen; das
+    Revier liegt in Pub. 132.
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
@@ -27,7 +28,156 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  note: 16. Auflage 2020; PDF laut Titelseite berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024. Abschn.
+    9.1, 9.12–9.31 und 10.2 (PDF-S. 146–161) am 8. Dezember 2026 elektronisch gelesen.
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub113-2025-11
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea,
+    Black Sea and Azovskoye More'
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+      - 11
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/Publications/NGALOL
+  note: Ausgabe November 2025; Feuer Nr. 14032 bis 14276 am 8. Dezember 2026 elektronisch abgeglichen.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-hhi-peljar-ii-ispravci-2026
+  type: report
+  title: 'Peljar za male brodove, II. dio: Sedmovraće – Rt Oštra (2020), Pregled ispravaka zaključno s OZP-om 3/2026'
+  author:
+  - literal: Hrvatski hidrografski institut
+  issued:
+    date-parts:
+    - - 2026
+      - 4
+  publisher: Hrvatski hidrografski institut
+  publisher-place: Split
+  URL: https://www.hhi.hr
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Amtliches Berichtigungsverzeichnis zum Küstenhandbuch für kleine Fahrzeuge (Stand OZP 3/2026, Ausgabe April 2026)
+    am 08.12.2026 von hhi.hr geladen und gelesen: Mala vrata (Längenbeschränkung 20 m nach Pravilnik, Glava II), Grenzübergang
+    Cavtat, Rijeka dubrovačka (Wrack Batahovina), Lokrum, Mlini, Cavtat, ODAS-Boje bei Molunat, Lotsenkanal. Das Küstenhandbuch
+    selbst (2020) lag nicht vor.'
+  gw:
+    kind: book
+    license: Nur bibliografischer Verweis; kein Text im Repository.
+- id: src-web-aci-dubrovnik
+  type: webpage
+  title: ACI Marina Dubrovnik
+  author:
+  - literal: ACI d.d.
+  URL: https://www.aci-marinas.com/marina/aci-dubrovnik/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Betreiberseite: Plätze, Bootslängen, UKW-Kanal, Telefon, Öffnungszeit, Hafenamt Dubrovnik, Zufahrt. Am 08.12.2026
+    im Browser gelesen.'
+  gw:
+    kind: web
+- id: src-web-luckekapetanije-me
+  type: webpage
+  title: 'Lučke kapetanije Crne Gore: Vinjete za jahte'
+  author:
+  - literal: Lučke kapetanije Crne Gore
+  URL: https://luckekapetanije.me
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Mitteilung vom 17.03.2025 zur digitalen Vignette (Antrag und Zahlung online über is.luckekapetanije.me, Abholung bei
+    der Hafenbehörde). Am 08.12.2026 im Browser gelesen; Beträge 2026 nicht gelesen.
+  gw:
+    kind: web
+- id: src-web-porto-montenegro
+  type: webpage
+  title: Porto Montenegro Marina
+  author:
+  - literal: Porto Montenegro
+  URL: https://www.portomontenegro.com
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Betreiberseite: Liegeplätze, Bootslängen, Einreisehafen mit Zoll und Grenzpolizei, steuerfreie Tankstelle, Telefon.
+    Am 08.12.2026 im Browser gelesen; UKW-Kanal dort nicht gefunden.'
+  gw:
+    kind: web
+- id: src-web-portonovi
+  type: webpage
+  title: Portonovi Marina
+  author:
+  - literal: Portonovi
+  URL: https://www.portonovi.com/en/marina
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Betreiberseite: Liegeplätze, Bootslängen, Tankstelle, Grenzübergang mit Abfertigung rund um die Uhr. Am 08.12.2026
+    im Browser gelesen.'
+  gw:
+    kind: web
+- id: src-me-yacht-law-stand2016
+  type: legislation
+  title: Law on Yachts, Official Gazette of Montenegro 46/07, 73/10, 40/11, 42/15, 16/16
+  author:
+  - literal: Crna Gora
+  URL: https://wapi.gov.me/download/29ed32a7-20a3-49bc-8a30-3e0bf377302f?version=1.0
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: 'Behördlich bereitgestellter englischer Volltext, gelesen für den Grundlagenband (PR #1257); Änderungsstand 2016,
+    keine Bestätigung heutiger Konsolidierung oder aktueller Gebühren.'
+  gw:
+    kind: norm
+    license: Nur bibliografischer Verweis auf den amtlichen Download; kein Gesetzesvolltext im Repository.
+    attribution: Montenegro, behördlich bereitgestelltes Law on Yachts, Änderungsstand 16/16.
+- id: src-web-noonsite
+  type: webpage
+  title: noonsite
+  author:
+  - literal: noonsite
+  URL: https://www.noonsite.com
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: 'Revier- und Einklarierungsportal; Montenegro (Einreisehäfen, Stand 28.03.2025, Nachrecherche #556), Kroatien (Cavtat,
+    Gruž). Ergänzende, nicht amtliche Quelle; nicht zur Navigation.'
+  gw:
+    kind: web
+- id: src-web-revierportale-2026-11
+  type: webpage
+  title: Revierportale (Recherche vom 27.11.2026, Lauf run-001)
+  author:
+  - literal: verschiedene
+  URL: https://www.cruiserswiki.org
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: CruisersWiki, TZ Dubrovnik, yacht.de, Montenegro Yachting Guide, yachting.com, ADAC Skipper-Portal und Yacht Agent
+    Montenegro zu Dubrovnik, Cavtat, Herceg Novi, Zelenika, Porto Montenegro, Kotor, Budva und Bar; Einzelnachweise in research/beleguebertragung-2026-12-08.yml.
+    Ergänzende, nicht amtliche Quellen; nicht zur Navigation.
+  gw:
+    kind: web

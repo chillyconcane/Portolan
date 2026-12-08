@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Tivatski zaliv, Marina, Verige-Enge, Flughafenzone.
+Kumborski tjesnac, Tivatski zaliv mit Inseln und Sperrgebieten, Tivat mit Porto Montenegro, Verige.
 
 ## Ziel des Kapitels
 
@@ -12,10 +12,10 @@ Tivat und seine Bucht beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Kumborski tjesnac | `approved` |
-| 4.2 | Tivatski zaliv | `approved` |
-| 4.3 | Tivat | `approved` |
-| 4.4 | Verige | `approved` |
+| 4.1 | Kumborski tjesnac | `revision` |
+| 4.2 | Tivatski zaliv | `revision` |
+| 4.3 | Tivat und Porto Montenegro | `revision` |
+| 4.4 | Verige | `revision` |
 
 ## Kapitelstatus
 
@@ -23,4 +23,4 @@ Tivat und seine Bucht beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach Orten gegliedert und nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.
