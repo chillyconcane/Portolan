@@ -12,9 +12,9 @@ Venedig für Sportboote erschließen.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Porto di Lido | `approved` |
-| 3.2 | Kanäle zur Stadt | `approved` |
-| 3.3 | Ankern | `approved` |
+| 3.1 | Porto di Lido | `revision` |
+| 3.2 | Kanäle zur Stadt | `revision` |
+| 3.3 | Ankern | `revision` |
 
 ## Kapitelstatus
 

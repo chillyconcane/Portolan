@@ -27,14 +27,28 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachrecherche 08.12.2026:** Die 7 kn stehen in Pub. 131 (2025) nicht bei Chioggia (19.8, S. 455–456), nur bei Grado; der Satz aus den Bauarbeiten 2008 ist gestrichen. Lotsen und Funk nach 19.8, S. 456 neu gefasst. Feuer Forte San Felice nach Pub. 113 (Nov. 2025), Nr. 11452: L.Fl.(2)W. 10s, 20 m, 15 sm. Bericht: `research/nachrecherche-adria-west-2026-12-08.md` (#1256).
 
+**Initialisierung 08.12.2026:** Abschnitt nach Themen am Ort gegliedert und neu gefasst. Belege: Pub. 131 (2025) Abschn. 19.8, S. 455–456; Feuer Pub. 113 (Nov. 2025) Nr. 11452 (L.Fl.(2)W. 10s, 20 m, 15 sm), 11460, 11464. Der Satz zu den Bauarbeiten 2008 und der QUELLE-PRÜFEN-Vermerk sind entfernt; Sportboothäfen, MOSE und Hafenregeln als Befund (Nachlauf). Marker entfernt. Keine Freigabe.
+
 ## Manuskript
 
-Der Porto di Chioggia (45°14'N, 12°18'E) ist die südliche der drei Einfahrten in die Lagune von Venedig. Er besteht aus dem Avamporto am Treffpunkt von Canale di Caroman und Canale Perognola, von dem aus Wasserwege nach Malamocco und zum Lido führen, und dem Porto Interno, dem Bacino di Vigo nördlich der Stadt hinter einem Wellenbrecher. Westlich liegt der Lido di Sottomarina mit den Murazzi, den Schutzmauern für Stadt und Lagune. [@src-nga-pub131-2025, Abschn. 19.8, S. 455–456]
+Porto di Chioggia (45°14'N, 12°18'E) ist die südliche der drei Einfahrten in die Lagune von Venedig. Der Hafen besteht aus dem Avamporto, wo Canale di Caroman und Canale Perognola zusammentreffen und Wasserwege nordwärts nach Malamocco und zum Lido abgehen, und dem Porto Interno: dem Bacino di Vigo nördlich der Stadt hinter einem Wellenbrecher. Westlich liegt der Lido di Sottomarina mit den Murazzi, den Schutzmauern für Stadt und Lagune.
 
-- **Ansteuerung:** Zuerst sieht man meist den auffälligen Campanile von Pellestrina, 2 sm nördlich der Einfahrt, und den hohen rötlichen Campanile der Kathedrale am Südende von Chioggia. Aus der Nähe sind zwei auffällige Forts an den inneren Enden der Wellenbrecher zu sehen; das südliche trägt ein Leuchtfeuer. Befeuerte Baken und Tonnen bezeichnen das Fahrwasser. In der Einfahrt sind 8,4 m.
-- **Wind:** Im Winter sind NO-Winde häufig und halten manchmal über eine Woche an. Südostwind bringt meist Regen und ist im Herbst am häufigsten. Im Winter ist Nebel häufig, oft nach schwachem W- oder SW-Wind.
-- **Wasserstand und Strom:** Der Tidenhub ist normal 0,3 bis 0,7 m, bei starkem Südostwind steigt das Wasser um bis zu 1,2 m. Die höchsten Hochwasser treten von Oktober bis Dezember auf, die niedrigsten Niedrigwasser im Januar und Februar. Die Ströme sind stark und hängen von Regen, Abfluss und Wind ab; bei starkem NO- oder SO-Wind erreichen sie zwischen den Wellenbrechern 4 kn (siehe 1.3).
-- **Bauwerke:** 2008 liefen in der Einfahrt Arbeiten zur Regelung des Gezeitenstroms, vor der Küste wurden künstliche Riffe mit befeuerten Tonnen angelegt. [QUELLE PRÜFEN: heutiger Zustand der Anlagen und geltendes Tempolimit nach dem Hafenregelwerk der Capitaneria di porto Chioggia, Ord. 20/2011 mit Änderungen]
-- **Gefahren:** Vor den Wellenbrecherköpfen liegen Unterwasserfelsen. In den Hafenfahrwassern liegen Seekabel, an Land mit Tafeln bezeichnet; dort ist Ankern verboten. Bei 45°11,1'N, 12°27,6'E liegt ein Wrack auf 17 m.
-- **Ankern:** kleine Fahrzeuge bei 45°14'N, 12°23'E, frei von den betonnten Muschelbänken.
-- **Lotsen und Funk:** Lotsenpflicht für Fahrzeuge über 500 BRZ. Lotsen und Schlepper über UKW-Kanal 14, die Lotsen auch auf 16. [@src-nga-pub131-2025, Abschn. 19.8, S. 456]
+#### Ansteuerung
+
+Von See sieht man meist zuerst den Campanile von Pellestrina, 2 sm nördlich der Einfahrt, und den hohen rötlichen Campanile der Kathedrale am Südende von Chioggia. Näher heran werden die beiden Forts an den inneren Enden der Wellenbrecher deutlich. Das südliche, Forte San Felice, trägt das Hauptfeuer: L Fl(2) W 10s, Feuerhöhe 20 m, Tragweite 15 sm (Stand 2025). Die Köpfe der Wellenbrecher zeigen Fl G 3s (Nord) und Fl(2) R 10s (Süd), jeweils 11 m (Stand 2025). Befeuerte Baken und Leuchttonnen bezeichnen das Fahrwasser; in der Einfahrt sind 8,4 m. Vor den Wellenbrecherköpfen liegen Unterwasserfelsen.
+
+Bei 45°11,1'N, 12°27,6'E liegt ein Wrack mit 17 m Wassertiefe darüber.
+
+#### Wind, Wasserstand und Strom
+
+Im Winter weht häufig Nordost, manchmal länger als eine Woche. Südost bringt meist Regen und ist im Herbst am häufigsten. Nebel tritt vor allem im Winter auf, oft nach schwachem West- oder Südwestwind.
+
+Der Tidenhub beträgt gewöhnlich 0,3 bis 0,7 m. Bei starkem Südost kann das Wasser bis 1,2 m höher stehen. Die höchsten Wasserstände bringen Oktober bis Dezember, die niedrigsten Januar und Februar. Der Strom ist kräftig und hängt vor allem von Regen, Abfluss und Wind ab; bei starkem Nordost oder Südost erreicht er zwischen den Wellenbrechern bis 4 kn.
+
+#### Ankern und Hafenbetrieb
+
+Kleinere Fahrzeuge ankern um 45°14'N, 12°23'E, frei von den betonnten Muschelbänken. Etwa 1 sm südöstlich der Einfahrt liegt auf 12 bis 15 m eine Umschlagreede unter Aufsicht des Hafenamts, 6,5 sm südöstlich ein ausgewiesenes Ankergebiet für die Großschifffahrt. In den Hafenfahrwassern liegen Seekabel, an Land mit Tafeln bezeichnet; dort ist Ankern verboten.
+
+Chioggia ist auch Frachthafen mit Kais von 4,7 bis 6,3 m Wassertiefe und einem Fluss-See-Terminal bei Val da Rio. Für Fahrzeuge über 500 BRZ besteht Lotsenpflicht; die Lotsen steigen etwa 1,5 sm östlich der Einfahrt über. Lotsen und Schlepper arbeiten auf UKW-Kanal 14, die Lotsen auch auf 16 (Stand 2025).
+
+Für Sportboothäfen in Chioggia und Sottomarina, Liegeplätze und Versorgung liegen für diesen Stand keine belegten Angaben vor; ebenso wenig für die geltenden Geschwindigkeitsregeln im Hafen.

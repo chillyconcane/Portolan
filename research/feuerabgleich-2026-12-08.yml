@@ -1,0 +1,372 @@
+date: '2026-12-08'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 27
+  uebereinstimmend: 0
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 11
+  nur_name: 16
+befunde:
+- id: fa-01
+  ort: PORTO GARIBALDI / Punta della Maestra
+  nr: '11436'
+  abschnitt: sec-01-03-das-delta
+  liste:
+    kennung: Fl.(3)W. 20s
+    position: 44°58,1′N 12°31,8′E
+    feuerhoehe_m: 47
+    bauwerkshoehe_m: 45.1
+    tragweite_sm: 25
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 45 m; Liste: Feuerhöhe 47 m, Bauwerk 45.1 m'
+- id: fa-02
+  ort: PORTO GARIBALDI / Punta della Maestra
+  nr: '11436'
+  abschnitt: sec-01-04-po-di-levante-bis-brenta
+  liste:
+    kennung: Fl.(3)W. 20s
+    position: 44°58,1′N 12°31,8′E
+    feuerhoehe_m: 47
+    bauwerkshoehe_m: 45.1
+    tragweite_sm: 25
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-03
+  ort: PORTO GARIBALDI / Punta della Maestra
+  nr: '11436'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 20s
+    position: 44°58,1′N 12°31,8′E
+    feuerhoehe_m: 47
+    bauwerkshoehe_m: 45.1
+    tragweite_sm: 25
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-04
+  ort: PORTO GARIBALDI / Beacon, 2.5 miles ESE of Punta della Maestra
+  nr: '11438'
+  abschnitt: sec-01-03-das-delta
+  liste:
+    kennung: Q.(3)W. 10s
+    position: 44°57,8′N 12°35,2′E
+    feuerhoehe_m: 4
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 45 m; Liste: Feuerhöhe 4 m, Bauwerk ? m'
+- id: fa-05
+  ort: PORTO GARIBALDI / Beacon, 2.5 miles ESE of Punta della Maestra
+  nr: '11438'
+  abschnitt: sec-01-04-po-di-levante-bis-brenta
+  liste:
+    kennung: Q.(3)W. 10s
+    position: 44°57,8′N 12°35,2′E
+    feuerhoehe_m: 4
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-06
+  ort: PORTO GARIBALDI / Beacon, 2.5 miles ESE of Punta della Maestra
+  nr: '11438'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Q.(3)W. 10s
+    position: 44°57,8′N 12°35,2′E
+    feuerhoehe_m: 4
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-07
+  ort: PORTO GARIBALDI / Porto Levante, NW. of entrance range
+  nr: '11448'
+  abschnitt: sec-01-04-po-di-levante-bis-brenta
+  liste:
+    kennung: L.Fl.W. 6s
+    position: 45°04,1′N 12°20,7′E
+    feuerhoehe_m: 55
+    bauwerkshoehe_m: 52.1
+    tragweite_sm: 15
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 2.000 m; Liste: Feuerhöhe 55 m, Bauwerk 52.1 m'
+- id: fa-08
+  ort: PORTO GARIBALDI / E. of Porto Levante
+  nr: '11449'
+  abschnitt: sec-01-04-po-di-levante-bis-brenta
+  liste:
+    kennung: Iso.Y. 2s
+    position: 45°04,6′N 12°23,4′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 2.000 m; Liste: Feuerhöhe 5 m, Bauwerk ? m'
+- id: fa-09
+  ort: CHIOGGIA / Canale San Domenico
+  nr: '11476'
+  abschnitt: sec-02-01-porto-di-chioggia
+  liste:
+    kennung: F.R.
+    position: 45°13,4′N 12°17,1′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-10
+  ort: Malamocco Approach Beacon
+  nr: '11484'
+  abschnitt: sec-02-01-porto-di-chioggia
+  liste:
+    kennung: Fl.W. 10s
+    position: 45°19,4′N 12°23,1′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-11
+  ort: Malamocco Approach Beacon
+  nr: '11484'
+  abschnitt: sec-02-02-zufahrten-zur-lagune
+  liste:
+    kennung: Fl.W. 10s
+    position: 45°19,4′N 12°23,1′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-12
+  ort: Malamocco Approach Beacon
+  nr: '11484'
+  abschnitt: sec-04-01-laguna-veneta
+  liste:
+    kennung: Fl.W. 10s
+    position: 45°19,4′N 12°23,1′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-13
+  ort: PORTO DI LIDO / Isola de Murano, rear, 3,164 meters 300° 40′ from front
+  nr: '11528'
+  abschnitt: sec-04-03-fahren-in-der-lagune
+  liste:
+    kennung: Oc.W. 6s
+    position: 45°27,2′N 12°21,3′E
+    feuerhoehe_m: 37
+    bauwerkshoehe_m: 35.1
+    tragweite_sm: 17
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-14
+  ort: Porto di Piave Vecchia
+  nr: '11556'
+  abschnitt: sec-05-02-piave-vecchia-und-cortellazzo
+  liste:
+    kennung: Fl.(4)W. 24s
+    position: 45°28,7′N 12°35,0′E
+    feuerhoehe_m: 45
+    bauwerkshoehe_m: 47.9
+    tragweite_sm: 18
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 2,5, 48 m; Liste: Feuerhöhe 45 m, Bauwerk 47.9 m'
+- id: fa-15
+  ort: Porto di Piave Vecchia
+  nr: '11556'
+  abschnitt: sec-05-03-caorle
+  liste:
+    kennung: Fl.(4)W. 24s
+    position: 45°28,7′N 12°35,0′E
+    feuerhoehe_m: 45
+    bauwerkshoehe_m: 47.9
+    tragweite_sm: 18
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 12 m; Liste: Feuerhöhe 45 m, Bauwerk 47.9 m'
+- id: fa-16
+  ort: Porto di Cortellazzo, Fiume Piave, W. side
+  nr: '11558'
+  abschnitt: sec-05-02-piave-vecchia-und-cortellazzo
+  liste:
+    kennung: Fl.R. 3s
+    position: 45°31,8′N 12°43,4′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 4
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 2,5, 48 m; Liste: Feuerhöhe 7 m, Bauwerk 4.9 m'
+- id: fa-17
+  ort: Porto di Cortellazzo, Fiume Piave, W. side
+  nr: '11558'
+  abschnitt: sec-05-03-caorle
+  liste:
+    kennung: Fl.R. 3s
+    position: 45°31,8′N 12°43,4′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 12 m; Liste: Feuerhöhe 7 m, Bauwerk 4.9 m'
+- id: fa-18
+  ort: Porto di Santa Margherita, W. jetty, head
+  nr: '11560'
+  abschnitt: sec-05-03-caorle
+  liste:
+    kennung: Fl.R. 3s
+    position: 45°35,1′N 12°52,0′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 2 m; Liste: Feuerhöhe None m, Bauwerk 6.1 m'
+- id: fa-19
+  ort: Caorle, church of Madonna degli Angeli
+  nr: '11568'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 45°36,0′N 12°53,7′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 14
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-20
+  ort: Caorle, church of Madonna degli Angeli
+  nr: '11568'
+  abschnitt: sec-05-03-caorle
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 45°36,0′N 12°53,7′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 14
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 12, 2 m; Liste: Feuerhöhe 12 m, Bauwerk 9.1 m'
+- id: fa-21
+  ort: Caorle, church of Madonna degli Angeli
+  nr: '11568'
+  abschnitt: sec-05-04-falconera-und-baseleghe
+  liste:
+    kennung: Fl.(2)W. 6s
+    position: 45°36,0′N 12°53,7′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: 14
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-22
+  ort: Punta Tagliamento
+  nr: '11572'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 10s
+    position: 45°38,2′N 13°05,9′E
+    feuerhoehe_m: 22
+    bauwerkshoehe_m: 21.0
+    tragweite_sm: 15
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-23
+  ort: Punta Tagliamento
+  nr: '11572'
+  abschnitt: sec-05-04-falconera-und-baseleghe
+  liste:
+    kennung: Fl.(3)W. 10s
+    position: 45°38,2′N 13°05,9′E
+    feuerhoehe_m: 22
+    bauwerkshoehe_m: 21.0
+    tragweite_sm: 15
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-24
+  ort: Punta Tagliamento
+  nr: '11572'
+  abschnitt: sec-05-05-lignano
+  liste:
+    kennung: Fl.(3)W. 10s
+    position: 45°38,2′N 13°05,9′E
+    feuerhoehe_m: 22
+    bauwerkshoehe_m: 21.0
+    tragweite_sm: 15
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 21 m; Liste: Feuerhöhe 22 m, Bauwerk 21.0 m'
+- id: fa-25
+  ort: Lignano Sabbiadoro, approach
+  nr: '11574'
+  abschnitt: sec-05-05-lignano
+  liste:
+    kennung: Fl.W. 2s
+    position: 45°39,7′N 13°09,7′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-26
+  ort: Porto Lignano, pier, head
+  nr: '11576'
+  abschnitt: sec-05-05-lignano
+  liste:
+    kennung: Fl.R. 2s
+    position: 45°41,8′N 13°09,2′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 8
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-27
+  ort: PORTO DI LIDO / Lignano Sabbiadoro, port
+  nr: '11584'
+  abschnitt: sec-05-05-lignano
+  liste:
+    kennung: Fl.(2)R. 8s
+    position: 45°42,2′N 13°08,9′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null

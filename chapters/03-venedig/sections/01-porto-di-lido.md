@@ -2,11 +2,11 @@
 id: sec-03-01-porto-di-lido
 number: '3.1'
 title: Porto di Lido
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 3.1 Porto di Lido
@@ -25,12 +25,30 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 19.10, S. 457–462; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 19.9, S. 456–457. Zahlen, Wind- und Funkangaben: 13 von 15 in der Quelle bestätigt; 2 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
+**Initialisierung 08.12.2026:** Abschnitt nach Themen am Ort gegliedert und neu gefasst. Belege: Pub. 131 (2025) Abschn. 19.10, S. 457–462; Feuer Pub. 113 (Nov. 2025) Nr. 11516 (L.Fl.(2)W. 12s, 26 m, 15 sm, Bauwerk 25 m), 11520, 11524, 11528. Der Bandauszug ordnete dem Abschnitt kein Feuer zu; Nummern aus der Gesamtliste nachgeschlagen. Satz zu den Bauarbeiten 2008/2010 gestrichen; MOSE und Sportbootregeln als Befund (Nachlauf). Marker entfernt. Keine Freigabe.
+
 ## Manuskript
 
-Der Porto di Lido (Porto di Venezia, 45°25'N, 12°26'E) ist die nördliche der beiden Haupteinfahrten nach Venedig, 7 sm NNE der Einfahrt von Malamocco, von zwei Wellenbrechern geschützt. Das Zufahrtsfahrwasser ist auf 11 m gebaggert und versandet. [@src-nga-pub131-2025, Abschn. 19.9, S. 456–457]
+Porto di Lido (45°25'N, 12°26'E), auch Porto di Venezia genannt, ist die nördliche der beiden Haupteinfahrten nach Venedig. Sie liegt 7 sm nordnordöstlich der Einfahrt von Malamocco zwischen zwei Wellenbrechern. Das Zufahrtsfahrwasser ist auf 11 m gebaggert, versandet aber; in den Zufahrten und in Venedig selbst wurden deutlich geringere Tiefen als in der Karte gemeldet. Aktuelle Tiefen gibt die Hafenbehörde.
 
-- **Landmarken:** Die Stadt, 3,5 sm westlich der Einfahrt, ist meist verdeckt; über sie ragt der große Glockenturm von San Marco mit grünlicher Spitze. Auffällig ist auch das große Hotel Excelsior mit zwei Kuppeln am Strand 2 sm SSW. Auf dem Kopf des Nordwellenbrechers steht ein Leuchtfeuer auf einer schwarz-weiß karierten Pagode mit zwei Balkonen, 25 m hoch, mit Racon. Ein Leuchtfeuer auf einem 35 m hohen Turm 3,8 sm NW bildet mit einem weiteren eine Richtfeuerlinie. Auf der Nordspitze von San Nicolò di Lido steht eine stillgelegte Signalstation. Eine befeuerte Ansteuerungstonne liegt etwa 2,3 sm SO des Nordwellenbrechers.
-- **Strom und Wasserstand:** Die Gezeitenströme sind wechselhaft und erreichen zeitweise 3 kn. Starker Südostwind zur Springzeit verursacht gelegentlich außergewöhnliches Hochwasser, das die Kais überflutet (siehe 1.3).
-- **Regeln (Stand 2011):** wie für Malamocco (siehe 5.4). Venice Harbor Control (Venice Pilot) hört UKW-Kanal 12, die Lotsen arbeiten auf UKW-Kanal 13. Schiffe mit brennbarer oder gefährlicher Ladung nach Marghera laufen über Malamocco ein. [@src-nga-pub131-2025, Abschn. 19.10, S. 457–462]
-- **Gefahren:** Eine Leitung führt von einem Punkt 3 sm ONO der Einfahrt 2,2 sm nach Süden; ihr Ende bezeichnet eine befeuerte Tonne, dort Ankerverbot. Dicht östlich der befeuerten Bake 0,7 sm NW des Südwestwellenbrecherkopfs liegt ein gefährliches Wrack. In Porto di Lido, Canale di San Nicolò und Canale di Treporti liegen Baustellen mit Tonnen, Baken und Pfählen. Viele Fähren fahren im Hafen und in den Kanälen.
-- **Bauarbeiten:** Wie in Chioggia und Malamocco liefen 2008 Arbeiten zur Regelung des Gezeitenstroms, 2010 dazu der Bau eines neuen Außendamms vor der Bocca di Lido.
+#### Ansteuerung
+
+Die Stadt, 3,5 sm westlich der Einfahrt, ist von See meist verdeckt. Über sie ragt der große Glockenturm von San Marco mit grünlicher Spitze, eine gute Landmarke. Auffällig ist auch das Hotel Excelsior mit zwei Kuppeln am Strand, 2 sm südsüdwestlich der Einfahrt. Auf der Nordspitze von San Nicolò di Lido steht eine stillgelegte Signalstation.
+
+Auf dem Kopf des Nordwellenbrechers steht eine schwarz-weiß karierte Pagode mit zwei Balkonen, 25 m hoch, mit Racon. Ihr Feuer zeigt L Fl(2) W 12s, Feuerhöhe 26 m, Tragweite 15 sm; der Kopf des Südwellenbrechers Fl(2) R 8s (Stand 2025). Rund 2,3 sm südöstlich des Nordwellenbrechers liegt eine Ansteuerungstonne; Leuchttonnen bezeichnen das Fahrwasser. Eine Richtfeuerlinie führt in den Kanal: das Oberfeuer auf einem 35 m hohen Turm auf Murano, 3,8 sm nordwestlich der Einfahrt, zeigt Oc W 6s, Feuerhöhe 37 m, Tragweite 17 sm; das Unterfeuer steht an der inneren Kanalbiegung (Stand 2025).
+
+#### Strom und Wasserstand
+
+Der Gezeitenstrom ist wechselhaft und erreicht zeitweise 3 kn. Starker Südost bei Springtide kann ein außergewöhnliches Hochwasser auslösen, das die Kais überflutet. Die Stadt Venedig veröffentlicht eine Wasserstandsvorhersage für 36 Stunden.
+
+#### Regeln und Funk
+
+Es gelten dieselben Einlaufregeln wie für Malamocco (Abschnitt 4.2): Innerhalb von 2 sm vor der Einfahrt weichen alle anderen Fahrzeuge den ein- und auslaufenden Schiffen aus, und im Einfahrtskanal wird nicht überholt. Schiffe nach Venedig laufen meist über den Lido ein, Schiffe nach Porto Marghera über Malamocco. Für Fahrzeuge über 500 BRZ besteht Lotsenpflicht. Venice Harbor Control (Rufname „Venice Pilot“) hört UKW-Kanal 12 ab (Stand 2025).
+
+#### Gefahren
+
+- Eine Unterwasserleitung führt von einem Punkt 3 sm ostnordöstlich der Einfahrt 2,2 sm nach Süden. Ihr Ende bezeichnet eine Leuchttonne; in ihrer Nähe ist Ankern verboten.
+- Dicht nordöstlich der befeuerten Bake etwa 0,8 sm nordwestlich des Südwellenbrecherkopfs liegt ein Wrack mit 13,7 m Wassertiefe, etwa 0,6 sm nordwestlich des Kopfs ein weiteres mit 10,1 m.
+- Im Hafen und in den Kanälen fahren viele Fähren.
+
+Für den Betrieb des Sperrwerks MOSE in der Einfahrt und die Regeln für Sportboote liegen für diesen Stand keine belegten Angaben vor.

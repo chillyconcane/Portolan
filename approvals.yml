@@ -482,3 +482,108 @@ entries:
   by: chat
   commit: 2b64f4d7f0e294a864af0db5840be2e77bdaab3b
   note: 'Für die ausdrücklich beauftragte Einarbeitung der Nachrecherche vom 08.12.2026 wieder geöffnet (Peter, Projekt-Thread 08.12.2026: „Einarbeiten“); keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-01-01-porto-di-volano
+  at: '2026-12-08T21:06:06.961975+00:00'
+  by: chat
+  commit: df8e963e0710b1de5f4391bd589213ab8ae1753d
+  note: 'Für die Initialisierung (INITIAL-Issue #1315, Auftrag Peter im Projekt-Thread 08.12.2026) wieder geöffnet; keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-01-02-sacca-di-goro
+  at: '2026-12-08T21:06:06.961975+00:00'
+  by: chat
+  commit: df8e963e0710b1de5f4391bd589213ab8ae1753d
+  note: 'Für die Initialisierung (INITIAL-Issue #1315, Auftrag Peter im Projekt-Thread 08.12.2026) wieder geöffnet; keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-01-03-das-delta
+  at: '2026-12-08T21:06:06.961975+00:00'
+  by: chat
+  commit: df8e963e0710b1de5f4391bd589213ab8ae1753d
+  note: 'Für die Initialisierung (INITIAL-Issue #1315, Auftrag Peter im Projekt-Thread 08.12.2026) wieder geöffnet; keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-02-02-zufahrten-zur-lagune
+  at: '2026-12-08T21:06:06.961975+00:00'
+  by: chat
+  commit: df8e963e0710b1de5f4391bd589213ab8ae1753d
+  note: 'Für die Initialisierung (INITIAL-Issue #1315, Auftrag Peter im Projekt-Thread 08.12.2026) wieder geöffnet; keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-03-01-porto-di-lido
+  at: '2026-12-08T21:06:06.961975+00:00'
+  by: chat
+  commit: df8e963e0710b1de5f4391bd589213ab8ae1753d
+  note: 'Für die Initialisierung (INITIAL-Issue #1315, Auftrag Peter im Projekt-Thread 08.12.2026) wieder geöffnet; keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-03-02-kanaele-zur-stadt
+  at: '2026-12-08T21:06:06.961975+00:00'
+  by: chat
+  commit: df8e963e0710b1de5f4391bd589213ab8ae1753d
+  note: 'Für die Initialisierung (INITIAL-Issue #1315, Auftrag Peter im Projekt-Thread 08.12.2026) wieder geöffnet; keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-03-03-ankern
+  at: '2026-12-08T21:06:06.961975+00:00'
+  by: chat
+  commit: df8e963e0710b1de5f4391bd589213ab8ae1753d
+  note: 'Für die Initialisierung (INITIAL-Issue #1315, Auftrag Peter im Projekt-Thread 08.12.2026) wieder geöffnet; keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-04-01-laguna-veneta
+  at: '2026-12-08T21:06:06.961975+00:00'
+  by: chat
+  commit: df8e963e0710b1de5f4391bd589213ab8ae1753d
+  note: 'Für die Initialisierung (INITIAL-Issue #1315, Auftrag Peter im Projekt-Thread 08.12.2026) wieder geöffnet; keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-04-02-porto-di-malamocco
+  at: '2026-12-08T21:06:06.961975+00:00'
+  by: chat
+  commit: df8e963e0710b1de5f4391bd589213ab8ae1753d
+  note: 'Für die Initialisierung (INITIAL-Issue #1315, Auftrag Peter im Projekt-Thread 08.12.2026) wieder geöffnet; keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-04-03-fahren-in-der-lagune
+  at: '2026-12-08T21:06:06.961975+00:00'
+  by: chat
+  commit: df8e963e0710b1de5f4391bd589213ab8ae1753d
+  note: 'Für die Initialisierung (INITIAL-Issue #1315, Auftrag Peter im Projekt-Thread 08.12.2026) wieder geöffnet; keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-05-01-ueberblick
+  at: '2026-12-08T21:06:06.961975+00:00'
+  by: chat
+  commit: df8e963e0710b1de5f4391bd589213ab8ae1753d
+  note: 'Für die Initialisierung (INITIAL-Issue #1315, Auftrag Peter im Projekt-Thread 08.12.2026) wieder geöffnet; keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-05-02-piave-vecchia-und-cortellazzo
+  at: '2026-12-08T21:06:06.961975+00:00'
+  by: chat
+  commit: df8e963e0710b1de5f4391bd589213ab8ae1753d
+  note: 'Für die Initialisierung (INITIAL-Issue #1315, Auftrag Peter im Projekt-Thread 08.12.2026) wieder geöffnet; keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-05-03-caorle
+  at: '2026-12-08T21:06:06.961975+00:00'
+  by: chat
+  commit: df8e963e0710b1de5f4391bd589213ab8ae1753d
+  note: 'Für die Initialisierung (INITIAL-Issue #1315, Auftrag Peter im Projekt-Thread 08.12.2026) wieder geöffnet; keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-05-04-falconera-und-baseleghe
+  at: '2026-12-08T21:06:06.961975+00:00'
+  by: chat
+  commit: df8e963e0710b1de5f4391bd589213ab8ae1753d
+  note: 'Für die Initialisierung (INITIAL-Issue #1315, Auftrag Peter im Projekt-Thread 08.12.2026) wieder geöffnet; keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-05-05-lignano
+  at: '2026-12-08T21:06:06.961975+00:00'
+  by: chat
+  commit: df8e963e0710b1de5f4391bd589213ab8ae1753d
+  note: 'Für die Initialisierung (INITIAL-Issue #1315, Auftrag Peter im Projekt-Thread 08.12.2026) wieder geöffnet; keine neue Abschlussfreigabe.'

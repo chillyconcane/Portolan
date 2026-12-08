@@ -1,0 +1,96 @@
+datum: '2026-12-08'
+quellcommit: df8e963e0710b1de5f4391bd589213ab8ae1753d
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-punta-della-maestra
+  abschnitt: sec-01-03-das-delta
+  pfad: chapters/01-das-po-delta/sections/03-das-delta.md
+  ueberschrift: Punta della Maestra
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-po-di-levante
+  abschnitt: sec-01-04-po-di-levante-bis-brenta
+  pfad: chapters/01-das-po-delta/sections/04-po-di-levante-bis-brenta.md
+  ueberschrift: Po di Levante
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-lng-terminal-adriatic-lng
+  abschnitt: sec-01-04-po-di-levante-bis-brenta
+  pfad: chapters/01-das-po-delta/sections/04-po-di-levante-bis-brenta.md
+  ueberschrift: LNG-Terminal Adriatic LNG
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-caleri
+  abschnitt: sec-01-04-po-di-levante-bis-brenta
+  pfad: chapters/01-das-po-delta/sections/04-po-di-levante-bis-brenta.md
+  ueberschrift: Porto Caleri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-adige-und-brenta
+  abschnitt: sec-01-04-po-di-levante-bis-brenta
+  pfad: chapters/01-das-po-delta/sections/04-po-di-levante-bis-brenta.md
+  ueberschrift: Adige und Brenta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-canale-di-san-nicolo
+  abschnitt: sec-03-02-kanaele-zur-stadt
+  pfad: chapters/03-venedig/sections/02-kanaele-zur-stadt.md
+  ueberschrift: Canale di San Nicolò
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-canale-delle-navi
+  abschnitt: sec-03-02-kanaele-zur-stadt
+  pfad: chapters/03-venedig/sections/02-kanaele-zur-stadt.md
+  ueberschrift: Canale delle Navi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-canale-di-san-marco-und-canale-della-giudecca
+  abschnitt: sec-03-02-kanaele-zur-stadt
+  pfad: chapters/03-venedig/sections/02-kanaele-zur-stadt.md
+  ueberschrift: Canale di San Marco und Canale della Giudecca
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-canale-orfano
+  abschnitt: sec-03-02-kanaele-zur-stadt
+  pfad: chapters/03-venedig/sections/02-kanaele-zur-stadt.md
+  ueberschrift: Canale Orfano
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-di-piave-vecchia
+  abschnitt: sec-05-02-piave-vecchia-und-cortellazzo
+  pfad: chapters/05-caorle-und-lignano/sections/02-piave-vecchia-und-cortellazzo.md
+  ueberschrift: Porto di Piave Vecchia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-di-cortellazzo
+  abschnitt: sec-05-02-piave-vecchia-und-cortellazzo
+  pfad: chapters/05-caorle-und-lignano/sections/02-piave-vecchia-und-cortellazzo.md
+  ueberschrift: Porto di Cortellazzo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-di-falconera
+  abschnitt: sec-05-04-falconera-und-baseleghe
+  pfad: chapters/05-caorle-und-lignano/sections/04-falconera-und-baseleghe.md
+  ueberschrift: Porto di Falconera
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-di-baseleghe
+  abschnitt: sec-05-04-falconera-und-baseleghe
+  pfad: chapters/05-caorle-und-lignano/sections/04-falconera-und-baseleghe.md
+  ueberschrift: Porto di Baseleghe
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-del-tagliamento
+  abschnitt: sec-05-05-lignano
+  pfad: chapters/05-caorle-und-lignano/sections/05-lignano.md
+  ueberschrift: Punta del Tagliamento
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-lignano
+  abschnitt: sec-05-05-lignano
+  pfad: chapters/05-caorle-und-lignano/sections/05-lignano.md
+  ueberschrift: Porto Lignano
+  ebene: 3
+  bezug: ausgearbeitet

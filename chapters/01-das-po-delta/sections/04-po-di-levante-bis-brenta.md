@@ -27,18 +27,32 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachrecherche 08.12.2026:** UKW 14 für Porto Levante in Pub. 131 (2025), 19.5, S. 454 bestätigt. LNG-Terminal nach der Ordinanz 44/2024 der Capitaneria di porto Chioggia (Art. 1 bis 3): Position 45°05,30'N, 12°35,10'E, ATBA 1,5 sm mit Ankerverbot, Erlaubnispflicht ab 200 BRZ, Sicherheitszone 2.000 m für alle gesperrt; Hauptbefeuerung vier weiße und zwei rote Lichter (Pub. 131 nennt noch vier weiße). Feuer Albarella nach Pub. 113 (Nov. 2025), Nr. 11448: L.Fl.W. 6s, 55 m, 15 sm. Bericht: `research/nachrecherche-adria-west-2026-12-08.md` (#1256).
 
+**Initialisierung 08.12.2026:** Abschnitt nach Orten gegliedert und neu gefasst. Belege: Pub. 131 (2025) Abschn. 19.5 und 19.6, S. 454; Ordinanza 44/2024 Capitaneria di porto Chioggia, Art. 1 bis 3 (LNG-Terminal); Feuer Pub. 113 (Nov. 2025) Nr. 11448. Porto Caleri: Pub. 131 nennt 45°12'N, 12°20'E, die Lagebeschreibung (1,5 sm NW von Porto Levante, 4,2 sm südlich der Etschmündung) deutet auf rund 45°06'N; Befund, Position im Ortsregister unverändert. Marker, QUELLE-PRÜFEN-Vermerk und Quellenliste entfernt; offene Punkte (Marinas im Delta) als Befund. Keine Freigabe.
+
 ## Manuskript
 
-- **Po di Levante** (45°03'N, 12°22'E), 9 sm NW von Punta della Maestra, nur für kleine Fahrzeuge befahrbar, durch eine enge Mündung mit Tonnen, die den Fahrwasseränderungen folgend verlegt werden. 1 sm südlich liegt der kleine Ort Porto Levante mit Campanile. Ein Leuchtfeuer steht auf einem auffälligen Wasserturm mit zwei runden Plattformen, 52 m hoch, auf der Isola Albarella. Der Hafen hört UKW-Kanal 14 ab. [@src-nga-pub131-2025, Abschn. 19.5, S. 454]
-- **LNG-Terminal:** etwa 9 sm vor der Küste bei 45°05,3'N, 12°35,1'E, eine feste Plattform mit Racon (Morsebuchstabe U), vier weißen und zwei roten Hauptlichtern. Um sie liegt ein zu meidendes Gebiet mit 1,5 sm Radius und Ankerverbot; Fahrzeuge ab 200 BRZ brauchen für die Einfahrt eine Erlaubnis der Capitaneria di porto Chioggia. Die innere Sicherheitszone mit 2.000 m Radius ist für alle gesperrt: Durchfahren, Ankern, Warten, Fischen und Tauchen sind dort verboten. [@src-gc-chioggia-ord-44-2024, Art. 1 bis 3]
-- Etwa 5 sm NO der Mündung des Po di Levante liegt ein Sperrgebiet mit befeuerter Tonne; eine Leitung mit befeuerter Bake am Ende führt 1 sm nach NO.
-- **Porto Caleri** (45°12'N, 12°20'E), 1,5 sm NW von Porto Levante, über eine kleine Lagunenöffnung zu erreichen, ist an einem auffälligen Wäldchen zu erkennen; 2,5 sm nördlich ein auffälliger Tank.
-- **Adige und Brenta:** Porto Fossone an der Mündung der Etsch, 4,2 sm nördlich von Porto Caleri, und Porto di Brondolo an der Mündung der Brenta, 1,3 sm weiter, sind nur für kleine Fahrzeuge; flache Untiefen versperren die Mündungen. Bis Chioggia folgen Dünen aus feinem Sand. [@src-nga-pub131-2025, Abschn. 19.6, S. 454]
+Zwischen Punta della Maestra und Porto Caleri hat die Küste kaum Landmarken. Nordwärts bis Punta del Tagliamento bildet sie einen weiten Bogen aus niedrigem Sandstrand, den Sümpfe und Lagunen unterbrechen. Bei 45°09,4'N, 12°34,5'E liegt ein Wrack.
 
-Bei 45°09,4'N, 12°34,5'E liegt ein Wrack.
+### Po di Levante
 
-[QUELLE PRÜFEN: Häfen und Marinas im Po-Delta (Goro, Porto Levante, Albarella, Rosolina), Befahrbarkeit der Po-Arme, heutige Regeln am LNG-Terminal]
+Der Po di Levante (45°03'N, 12°22'E) mündet 9 sm nordwestlich von Punta della Maestra durch eine enge Öffnung und ist nur für kleine Fahrzeuge befahrbar. Tonnen bezeichnen die Einfahrt; sie werden verlegt, wenn sich das Fahrwasser ändert. Der kleine Ort Porto Levante mit niedrigen, verwitterten Häusern und Campanile liegt neben einem Sumpf 1 sm südlich der Mündung. Der Hafen hört UKW-Kanal 14 ab (Stand 2025).
 
-### Quellen
+Das Feuer steht 0,7 sm westlich der Mündung auf der Isola Albarella, auf einem auffälligen Wasserturm von 52 m mit zwei runden Plattformen: L Fl W 6s, Feuerhöhe 55 m, Tragweite 15 sm (Stand 2025).
 
-- NGA, Pub. 131 (2011), 19.1 bis 19.6.
+Rund 2,3 sm östlich der Einfahrt liegt auf 11 m eine Umschlagreede, auf der Frachter in Leichter löschen; sie untersteht dem Hafenamt Chioggia. Von einem Punkt 0,5 sm südöstlich der Einfahrt führt eine Unterwasserleitung 1 sm nach Nordost; ihr seeseitiges Ende trägt eine befeuerte Bake. Etwa 5 sm nordöstlich der Einfahrt liegt ein Sperrgebiet, das eine Leuchttonne bezeichnet; seine Grenzen zeigt die Seekarte.
+
+Für Liegeplätze und Versorgung in Porto Levante und auf Albarella liegen für diesen Stand keine belegten Angaben vor.
+
+### LNG-Terminal Adriatic LNG
+
+Rund 9 sm vor der Küste auf Höhe von Porto Levante steht das Flüssiggasterminal Adriatic LNG (45°05,3'N, 12°35,1'E), ein fester Betonbau von etwa 180 × 90 m in Ost-West-Richtung. Es trägt ein Racon und vier weiße sowie zwei rote Hauptlichter (Stand 2024).
+
+Um das Terminal liegt ein Gebiet mit 1,5 sm Radius, das zu meiden ist und in dem Ankern verboten ist. Fahrzeuge ab 200 BRZ (Bruttoraumzahl) brauchen für die Einfahrt die Erlaubnis des Hafenamts Chioggia. Innerhalb davon liegt eine Sicherheitszone mit 2.000 m Radius, in der Durchfahren, Ankern, Warten, Fischen und Tauchen für alle verboten sind (Stand Juli 2024).
+
+### Porto Caleri
+
+Porto Caleri liegt 1,5 sm nordwestlich von Porto Levante an einer kleinen Lagunenöffnung. Ein auffälliges Wäldchen dicht nordwestlich davon kennzeichnet die Stelle; 2,5 sm nördlich steht ein gut sichtbarer Tank. Die genaue Position von Porto Caleri ist für diesen Stand nicht geklärt.
+
+### Adige und Brenta
+
+Porto Fossone an der Mündung der Etsch (Adige) liegt 4,2 sm nördlich von Porto Caleri, Porto di Brondolo an der Mündung der Brenta 1,3 sm weiter nördlich. Flache Barren versperren beide Mündungen; sie eignen sich nur für kleine Fahrzeuge. Von der Brenta bis Porto di Chioggia besteht die Küste aus Dünen feinen Sandes.

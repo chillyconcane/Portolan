@@ -2,11 +2,11 @@
 id: sec-03-03-ankern
 number: '3.3'
 title: Ankern
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 3.3 Ankern
@@ -25,12 +25,10 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Keine eindeutige Quellzuordnung in Pub. 131/132 gefunden; Abschnitt ist allgemein oder stützt sich auf andere Quellen. Zahlen, Wind- und Funkangaben: 2 von 2 in der Quelle bestätigt. Keine Freigabe.
 
+**Initialisierung 08.12.2026:** Abschnitt neu gefasst. Belege: Pub. 131 (2025) Abschn. 19.10, S. 462. Die Zuordnung des Bandauszugs (Capri, Abschn. 13.38–13.40) ist ein Fehltreffer über den Namen Certosa. QUELLE-PRÜFEN-Vermerk und Quellenliste entfernt; Liegeplätze für Yachten als Befund (Nachlauf). Keine Freigabe.
+
 ## Manuskript
 
-Zwei Ankergebiete liegen östlich der Einfahrt; ankernde Schiffe halten Wache auf UKW-Kanal 13 und 16. Im Hafen ist für große Schiffe kein Platz zum Schwojen.
+Östlich der Einfahrt von Lido liegen zwei Ankergebiete für die Berufsschifffahrt, deren Grenzen die Seekarte zeigt: LSC, etwa 2 sm östlich des Nordwellenbrecherkopfs, für Frachter unter 5.000 BRZ, und dicht östlich davon LBC für größere Frachter. Ankernde Schiffe halten Hörwache auf UKW-Kanal 13 und 16 und lassen das AIS eingeschaltet (Stand 2025). Im Hafen selbst reicht der Raum nicht zum Schwojen großer Schiffe.
 
-[QUELLE PRÜFEN: Marinas und Liegeplätze für Yachten in Venedig (Sant'Elena, Lido, Certosa), Fahrregeln, Geschwindigkeiten und Sperrzonen für Sportboote in den Kanälen, heutiger Betrieb des Sperrwerks MOSE an der Bocca di Lido]
-
-### Quellen
-
-- NGA, Pub. 131 (2011), 19.10.
+Ankerplätze und Liegeplätze für Yachten in Venedig (Sant'Elena, Lido, Certosa) sowie die örtlichen Ankerverbote liegen für diesen Stand nicht belegt vor.

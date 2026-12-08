@@ -1,11 +1,17 @@
-# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen;
-# Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm). Keine Positionen für Inseln, Kanäle, Buchten und Regionen.
 places:
 - id: pl-sacca-di-goro
   name: Sacca di Goro
   kind: Lagune
   sections:
   - sec-01-02-sacca-di-goro
+  position:
+    lat: 44.83333
+    lon: 12.3
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 19.3, S. 453, PDF-S. 458: 44°50''N., 12°18''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-punta-della-maestra
   name: Punta della Maestra
   kind: Kap
@@ -39,6 +45,14 @@ places:
   sections:
   - sec-04-01-laguna-veneta
   - sec-05-01-ueberblick
+  position:
+    lat: 45.33333
+    lon: 12.33333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 19.7, S. 454, PDF-S. 459: 45°20''N., 12°20''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-punta-del-tagliamento
   name: Punta del Tagliamento
   kind: Kap
@@ -89,3 +103,69 @@ places:
     accuracy_unit: sm
     source: text
     note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 20.2, S. 465, PDF-S. 470: 45°42''N, 13°09''E; Quellenabgleich 05.12.2026'
+- id: pl-po-di-levante
+  name: Po di Levante
+  kind: Ort
+  sections:
+  - sec-01-04-po-di-levante-bis-brenta
+  position:
+    lat: 45.05
+    lon: 12.36667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 19.5, S. 454, PDF-S. 459: 45°03''N., 12°22''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
+- id: pl-lng-terminal-adriatic-lng
+  name: LNG-Terminal Adriatic LNG
+  kind: Ort
+  sections:
+  - sec-01-04-po-di-levante-bis-brenta
+  position:
+    lat: 45.09167
+    lon: 12.585
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 19.5, S. 454, PDF-S. 459: 45°05.5''N, 12°35.1''E. Punktzweck: Übersichtspunkt; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-08.'
+- id: pl-adige-und-brenta
+  name: Adige und Brenta
+  kind: Ort
+  sections:
+  - sec-01-04-po-di-levante-bis-brenta
+- id: pl-canale-di-san-nicolo
+  name: Canale di San Nicolò
+  kind: Passage
+  sections:
+  - sec-03-02-kanaele-zur-stadt
+- id: pl-canale-delle-navi
+  name: Canale delle Navi
+  kind: Passage
+  sections:
+  - sec-03-02-kanaele-zur-stadt
+- id: pl-canale-di-san-marco-und-canale-della-giudecca
+  name: Canale di San Marco und Canale della Giudecca
+  kind: Passage
+  sections:
+  - sec-03-02-kanaele-zur-stadt
+- id: pl-canale-orfano
+  name: Canale Orfano
+  kind: Passage
+  sections:
+  - sec-03-02-kanaele-zur-stadt
+- id: pl-porto-di-cortellazzo
+  name: Porto di Cortellazzo
+  kind: Hafen
+  sections:
+  - sec-05-02-piave-vecchia-und-cortellazzo
+- id: pl-porto-di-falconera
+  name: Porto di Falconera
+  kind: Hafen
+  sections:
+  - sec-05-04-falconera-und-baseleghe
+- id: pl-porto-di-baseleghe
+  name: Porto di Baseleghe
+  kind: Hafen
+  sections:
+  - sec-05-04-falconera-und-baseleghe
