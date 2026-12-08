@@ -104,6 +104,23 @@ references:
       - 3
   gw:
     kind: web
+- id: src-web-aade-transit-log-handbuch-2025
+  type: report
+  title: Οδηγίες για τη χρήση της εφαρμογής Transit Log από τους εξωτερικούς χρήστες
+  author:
+  - literal: Ανεξάρτητη Αρχή Δημοσίων Εσόδων (AADE)
+  issued:
+    date-parts:
+    - - 2025
+      - 12
+      - 23
+  URL: https://www.aade.gr/sites/default/files/2025-12/manual_TRANSIT_LOG_ex_xristes.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 9
+  note: Amtliches Benutzerhandbuch, Abschn. 7.5–7.8 (S. 34–38). Am 09.12.2026 im Browser gelesen (aus der Cloud gesperrt). Gegenprüfung zum Forenhinweis fq-002 (YBW, Thread 559342, Beitrag 8850652, cegri, 04.11.2026).
 - id: src-web-aade-transit-log
   type: webpage
   title: Transit Log
