@@ -2647,3 +2647,28 @@ fortschreibung_2026_12_08_positionen_peter:
   - pl-tisno
   - pl-aci-marina-skradin
   - pl-marina-kremik
+fortschreibung_2026_12_08_kartenabgleich_abend:
+  datum: '2026-12-08'
+  anlass: Peter hat die gesperrten Kartendienste für die Umgebung freigegeben (08.12.2026, 15:55).
+  verfahren: Google Maps (Ortseinträge) und Wikidata (Koordinaten); OpenStreetMap/Nominatim und Overpass antworteten nicht.
+    Werte als source estimate mit Quelle und Genauigkeit; keine Ersatzposition aus Nachbarorten.
+  eingetragen:
+  - pl-obrovac
+  - pl-tisno
+  - pl-brguljski-zaljev
+  - pl-uvala-zapuntel
+  - pl-uvala-lucina-auf-molat
+  - pl-luka-jazi
+  - pl-uvala-vrulje-auf-molat
+  - pl-marina-zadar
+  - pl-marina-vitrenjak
+  - pl-marina-kornati
+  - pl-marina-sangulin
+  - pl-marina-kremik
+  - pl-aci-marina-skradin
+  gebiete_ohne_punktposition:
+  - pl-planik
+  begruendung_gebiete: Planik ist eine Insel; nach Peters Entscheidung keine Punktposition für Inseln.
+  weiter_offen:
+  - pl-uvala-sv-ante-auf-silba
+  grund_offen: Bucht bei Google Maps und Wikidata nicht als eigener Eintrag geführt; nur die Kirche Sv. Ante ist verzeichnet.
