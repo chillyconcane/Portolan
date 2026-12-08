@@ -4,14 +4,17 @@ project:
   title_short: Dubrovnik und Montenegro
   working_title: Dubrovnik und Montenegro
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 7 des Quellbands buch/adria.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: 'Revierband der Serie Adria: Dubrovnik und Montenegro.'
+  description: Dubrovnik mit Gruž, Rijeka dubrovačka und Zaton, Cavtat und Molunat, die Boka Kotorska mit Herceg
+    Novi, Tivat, Kotor und Risan und die montenegrinische Küste über Budva und Bar bis Ulcinj. Eigenständige
+    Revierbeschreibung mit Ortsgliederung, Skizzen und interner Belegführung; aktuelle örtliche Verfahren und
+    variable Angaben mit ausgewiesenen Prüfgrenzen.
   target_audience: 'Skipper, die einen Törn an der Ostküste der Adria selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
-  status: concept
+  status: draft
   current_edition: 0
 ai_settings:
   hallucination_policy: strict
@@ -84,7 +87,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ansteuerung-von-dubrovnik
-      title: Ansteuerung von Dubrovnik
+      title: Gebrauch und Ansteuerung von Dubrovnik
       path: chapters/01-dubrovnik-und-gruz/sections/01-ansteuerung-von-dubrovnik.md
     - id: sec-01-02-einfahrt
       title: Einfahrt
@@ -93,10 +96,10 @@ structure:
       title: Luka Gruž und Rijeka dubrovačka
       path: chapters/01-dubrovnik-und-gruz/sections/03-luka-gruz-und-rijeka-dubrovacka.md
     - id: sec-01-04-stara-luka
-      title: Stara luka
+      title: Stara luka und Altstadt
       path: chapters/01-dubrovnik-und-gruz/sections/04-stara-luka.md
     - id: sec-01-05-luka-zaton-und-rt-bat
-      title: Luka Zaton und Rt Bat
+      title: Rt Bat und Luka Zaton
       path: chapters/01-dubrovnik-und-gruz/sections/05-luka-zaton-und-rt-bat.md
   - id: ch-02-cavtat-und-zupski-zaliv
     title: Cavtat und Župski zaliv
@@ -118,10 +121,10 @@ structure:
     status: in_progress
     sections:
     - id: sec-03-01-boka-kotorska
-      title: Boka Kotorska
+      title: Boka Kotorska und Einreise nach Montenegro
       path: chapters/03-herceg-novi/sections/01-boka-kotorska.md
     - id: sec-03-02-einfahrt
-      title: Einfahrt
+      title: Einfahrt in die Boka Kotorska
       path: chapters/03-herceg-novi/sections/02-einfahrt.md
     - id: sec-03-03-topaljski-zaliv
       title: Topaljski zaliv
@@ -138,7 +141,7 @@ structure:
       title: Tivatski zaliv
       path: chapters/04-tivat/sections/02-tivatski-zaliv.md
     - id: sec-04-03-tivat
-      title: Tivat
+      title: Tivat und Porto Montenegro
       path: chapters/04-tivat/sections/03-tivat.md
     - id: sec-04-04-verige
       title: Verige
@@ -181,7 +184,7 @@ structure:
       title: Sveti Nikola und Sveti Stefan
       path: chapters/06-budva/sections/05-sveti-nikola-und-sveti-stefan.md
     - id: sec-06-06-petrovac
-      title: Petrovac
+      title: Petrovac und Rt Crvena Stijena
       path: chapters/06-budva/sections/06-petrovac.md
   - id: ch-07-bar-und-ulcinj
     title: Bar und Ulcinj
@@ -195,10 +198,10 @@ structure:
       title: Barski zaliv und Bar
       path: chapters/07-bar-und-ulcinj/sections/02-barski-zaliv-und-bar.md
     - id: sec-07-03-rt-mendre-und-ulcinj
-      title: Rt Mendre und Ulcinj
+      title: Rt Mendre
       path: chapters/07-bar-und-ulcinj/sections/03-rt-mendre-und-ulcinj.md
     - id: sec-07-04-ulcinj
-      title: Ulcinj
+      title: Ulcinj und die Grenze zu Albanien
       path: chapters/07-bar-und-ulcinj/sections/04-ulcinj.md
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
@@ -211,9 +214,10 @@ style:
   features:
   - Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten
   - Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend
-  - Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen
   - Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben
   - keine touristischen Werbeformeln, keine Anekdoten
+  - Eigenständige Herausgebersprache; genau ein Quellenverzeichnis am Buchende, interne Belegführung in research/.
+  - 'Gemeinsame Regeln: site/PORTOLAN-REDAKTIONSREGELN.md. Redaktionsstand nur im belegten fachlichen Umfang ausweisen.'
   source: festgelegt im Einstiegsdialog am 26.11.2026
 ai_disclosure:
   mode: functions
@@ -221,7 +225,10 @@ ai_disclosure:
 public:
   show: true
 sources:
+  enabled: true
   bibliography:
+    enabled: true
+    scope: all
     title: Für die Recherche verwendete Quellen
 cover:
   image: cover/front.png

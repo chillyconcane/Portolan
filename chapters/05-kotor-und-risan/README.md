@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Kotor mit Hafen und Kreuzfahrtverkehr, Risan, Perast, Fallwinde.
+Sveti Đorđe und Gospa od Škrpjela, Morinjski zaliv und Risan, Kotorski zaliv, Kotor mit Hafen und Kreuzfahrtverkehr.
 
 ## Ziel des Kapitels
 
@@ -12,10 +12,10 @@ Den inneren Teil der Boka Kotorska beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Sveti Đorđe und Gospa od Škrpjela | `approved` |
-| 5.2 | Morinjski zaliv und Risan | `approved` |
-| 5.3 | Kotorski zaliv | `approved` |
-| 5.4 | Kotor | `approved` |
+| 5.1 | Sveti Đorđe und Gospa od Škrpjela | `revision` |
+| 5.2 | Morinjski zaliv und Risan | `revision` |
+| 5.3 | Kotorski zaliv | `revision` |
+| 5.4 | Kotor | `revision` |
 
 ## Kapitelstatus
 
@@ -23,4 +23,4 @@ Den inneren Teil der Boka Kotorska beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach Orten gegliedert und nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

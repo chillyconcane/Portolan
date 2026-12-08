@@ -1,6 +1,29 @@
-# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen;
-# Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm). Keine Positionen für Inseln, Kanäle, Buchten und Regionen.
+# Ortsregister (#124). Neu aufgebaut bei der ortsbezogenen Untergliederung am 08.12.2026 (vorher 21 Orte aus dem Quellenabgleich 05.12.2026, alle IDs erhalten).
+# Positionen nur aus Quell- oder Manuskripttext (source: text, Minutenangaben ±1 sm, Zehntelminuten ±0,2 sm); Lücken in research/ortsverknuepfungen-2026-12-08.yml.
 places:
+- id: pl-dubrovnik
+  name: Dubrovnik
+  kind: Ort
+  sections:
+  - sec-01-01-ansteuerung-von-dubrovnik
+  - sec-01-02-einfahrt
+  - sec-01-03-luka-gruz-und-rijeka-dubrovacka
+  - sec-01-04-stara-luka
+- id: pl-lokrum
+  name: Lokrum
+  kind: Insel
+  sections:
+  - sec-01-01-ansteuerung-von-dubrovnik
+  - sec-01-03-luka-gruz-und-rijeka-dubrovacka
+  - sec-01-04-stara-luka
+  position:
+    lat: 42.63333
+    lon: 18.11667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°38'N, 18°07'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
 - id: pl-rt-petka
   name: Rt Petka
   kind: Kap
@@ -12,21 +35,35 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.28, S. 157, PDF-S. 157: 42°39''N, 18°03''E; Quellenabgleich 05.12.2026'
+    note: Manuskripttext 42°39'N, 18°03'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
 - id: pl-hridi-grebeni
   name: Hridi Grebeni
   kind: Felsen
   sections:
   - sec-01-01-ansteuerung-von-dubrovnik
   - sec-01-02-einfahrt
-  - sec-02-03-zupski-zaljev
   position:
-    lat: 42.58333
-    lon: 18.21667
-    accuracy: 1
+    lat: 42.65167
+    lon: 18.04833
+    accuracy: 0.2
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.28, S. 158, PDF-S. 158: 42°35''N, 18°13''E; Quellenabgleich 05.12.2026'
+    note: Feuer auf dem westlichen Felsen nach NGA Pub. 113 (Nov. 2025) Nr. 14040, 42°39,1'N, 18°02,9'E; berichtigt am 08.12.2026
+      (vorher 42°35'N, 18°13'E aus einem Tippfehler in Pub. 132, Abschn. 9.28; dort 0,2–0,6 sm W von Rt Petka). Kein Navigationswegpunkt.
+- id: pl-hrid-seka-velika
+  name: Hrid Seka velika
+  kind: Klippe
+  sections:
+  - sec-01-01-ansteuerung-von-dubrovnik
+  position:
+    lat: 42.65167
+    lon: 18.05833
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°39,1'N, 18°03,5'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
 - id: pl-uvala-sumartin
   name: Uvala Šumartin
   kind: Bucht
@@ -38,7 +75,103 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.29, S. 158, PDF-S. 158: 42°39''N, 18°03''E; Quellenabgleich 05.12.2026'
+    note: Manuskripttext 42°39'N, 18°03'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
+- id: pl-otocic-daksa
+  name: Otočić Daksa
+  kind: Insel
+  sections:
+  - sec-01-01-ansteuerung-von-dubrovnik
+  - sec-01-02-einfahrt
+  - sec-01-05-luka-zaton-und-rt-bat
+  position:
+    lat: 42.66667
+    lon: 18.06667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°40'N, 18°04'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
+- id: pl-velika-vrata
+  name: Velika vrata
+  kind: Durchfahrt
+  sections:
+  - sec-01-02-einfahrt
+- id: pl-mala-vrata
+  name: Mala vrata
+  kind: Durchfahrt
+  sections:
+  - sec-01-02-einfahrt
+- id: pl-rt-kantafig
+  name: Rt Kantafig
+  kind: Kap
+  sections:
+  - sec-01-02-einfahrt
+  - sec-01-03-luka-gruz-und-rijeka-dubrovacka
+- id: pl-luka-gruz
+  name: Luka Gruž
+  kind: Hafen
+  sections:
+  - sec-01-01-ansteuerung-von-dubrovnik
+  - sec-01-02-einfahrt
+  - sec-01-03-luka-gruz-und-rijeka-dubrovacka
+  - sec-03-01-boka-kotorska
+  position:
+    lat: 42.66667
+    lon: 18.08333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°40'N, 18°05'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
+- id: pl-rijeka-dubrovacka
+  name: Rijeka dubrovačka
+  kind: Bucht
+  sections:
+  - sec-01-01-ansteuerung-von-dubrovnik
+  - sec-01-02-einfahrt
+  - sec-01-03-luka-gruz-und-rijeka-dubrovacka
+- id: pl-aci-marina-dubrovnik
+  name: ACI Marina Dubrovnik
+  kind: Marina
+  sections:
+  - sec-01-01-ansteuerung-von-dubrovnik
+  - sec-01-03-luka-gruz-und-rijeka-dubrovacka
+- id: pl-stara-luka
+  name: Stara luka
+  kind: Hafen
+  sections:
+  - sec-01-03-luka-gruz-und-rijeka-dubrovacka
+  - sec-01-04-stara-luka
+  position:
+    lat: 42.64
+    lon: 18.11333
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°38,4'N, 18°06,8'E; zugleich Position des Feuers auf dem Objekt nach NGA Pub. 113 (Nov. 2025).
+      Objektbezug, kein Navigationswegpunkt; 08.12.2026
+- id: pl-rt-bat
+  name: Rt Bat
+  kind: Kap
+  sections:
+  - sec-01-01-ansteuerung-von-dubrovnik
+  - sec-01-05-luka-zaton-und-rt-bat
+  position:
+    lat: 42.68333
+    lon: 18.05
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°41'N, 18°03'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
+- id: pl-luka-zaton
+  name: Luka Zaton
+  kind: Bucht
+  sections:
+  - sec-01-01-ansteuerung-von-dubrovnik
+  - sec-01-03-luka-gruz-und-rijeka-dubrovacka
+  - sec-01-05-luka-zaton-und-rt-bat
 - id: pl-rt-jubuka
   name: Rt Jubuka
   kind: Kap
@@ -50,7 +183,23 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.26, S. 156, PDF-S. 156: 42°27''N, 18°25''E; Quellenabgleich 05.12.2026'
+    note: Manuskripttext 42°27'N, 18°25'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
+- id: pl-ostrvo-molunat
+  name: Ostrvo Molunat
+  kind: Insel
+  sections:
+  - sec-02-01-molunat
+- id: pl-luka-mali-molunat
+  name: Luka Mali Molunat
+  kind: Bucht
+  sections:
+  - sec-02-01-molunat
+- id: pl-luka-veliki-molunat
+  name: Luka Veliki Molunat
+  kind: Bucht
+  sections:
+  - sec-02-01-molunat
 - id: pl-rt-sustjepan
   name: Rt Sustjepan
   kind: Kap
@@ -63,14 +212,112 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.26, S. 156, PDF-S. 156: 42°35''N, 18°13''E; Quellenabgleich 05.12.2026'
+    note: Manuskripttext 42°35'N, 18°13'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
+- id: pl-cavtat
+  name: Cavtat
+  kind: Ort
+  sections:
+  - sec-01-01-ansteuerung-von-dubrovnik
+  - sec-02-02-cavtat
+  - sec-03-01-boka-kotorska
+- id: pl-cavtatski-grebeni
+  name: Cavtatski grebeni
+  kind: Inselgruppe
+  sections:
+  - sec-02-02-cavtat
+  position:
+    lat: 42.56667
+    lon: 18.2
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°34'N, 18°12'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
+- id: pl-zupski-zaljev
+  name: Župski zaljev
+  kind: Bucht
+  sections:
+  - sec-02-03-zupski-zaljev
+  position:
+    lat: 42.6
+    lon: 18.2
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°36'N, 18°12'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
+- id: pl-otok-supetar
+  name: Otok Supetar
+  kind: Insel
+  sections:
+  - sec-02-03-zupski-zaljev
+- id: pl-rt-ostro
+  name: Rt Oštro
+  kind: Kap
+  sections:
+  - sec-01-01-ansteuerung-von-dubrovnik
+  - sec-02-01-molunat
+  - sec-03-01-boka-kotorska
+  - sec-03-02-einfahrt
+  position:
+    lat: 42.4
+    lon: 18.53333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°24'N, 18°32'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
+- id: pl-mamula
+  name: Mamula
+  kind: Insel
+  sections:
+  - sec-03-02-einfahrt
+  position:
+    lat: 42.39667
+    lon: 18.55833
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°23,8'N, 18°33,5'E; zugleich Position des Feuers auf dem Objekt nach NGA Pub. 113 (Nov. 2025).
+      Objektbezug, kein Navigationswegpunkt; 08.12.2026
+- id: pl-rt-miriste
+  name: Rt Mirište
+  kind: Kap
+  sections:
+  - sec-03-02-einfahrt
 - id: pl-boka-kotorska
   name: Boka Kotorska
   kind: Golf
   sections:
+  - sec-01-01-ansteuerung-von-dubrovnik
   - sec-03-01-boka-kotorska
+  - sec-03-02-einfahrt
+  - sec-03-03-topaljski-zaliv
   - sec-04-02-tivatski-zaliv
   - sec-05-04-kotor
+  position:
+    lat: 42.38333
+    lon: 18.53333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°23'N, 18°32'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
+- id: pl-herceg-novi
+  name: Herceg Novi
+  kind: Ort
+  sections:
+  - sec-01-01-ansteuerung-von-dubrovnik
+  - sec-03-03-topaljski-zaliv
+  position:
+    lat: 42.45
+    lon: 18.53333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°27'N, 18°32'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
 - id: pl-meljine
   name: Meljine
   kind: Ort
@@ -82,11 +329,13 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.21, S. 155, PDF-S. 155: 42°27''N, 18°34''E; Quellenabgleich 05.12.2026'
+    note: Manuskripttext 42°27'N, 18°34'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
 - id: pl-zelenika
   name: Zelenika
   kind: Ort
   sections:
+  - sec-03-01-boka-kotorska
   - sec-03-03-topaljski-zaliv
   position:
     lat: 42.45
@@ -94,20 +343,58 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.21, S. 155, PDF-S. 155: 42°27''N, 18°35''E; Quellenabgleich 05.12.2026'
+    note: Manuskripttext 42°27'N, 18°35'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
+- id: pl-portonovi
+  name: Portonovi
+  kind: Marina
+  sections:
+  - sec-01-01-ansteuerung-von-dubrovnik
+  - sec-03-01-boka-kotorska
+  - sec-03-03-topaljski-zaliv
+- id: pl-kumborski-tjesnac
+  name: Kumborski tjesnac
+  kind: Durchfahrt
+  sections:
+  - sec-03-03-topaljski-zaliv
+  - sec-04-01-kumborski-tjesnac
 - id: pl-tivatski-zaliv
   name: Tivatski zaliv
   kind: Bucht
   sections:
+  - sec-03-01-boka-kotorska
   - sec-04-01-kumborski-tjesnac
   - sec-04-02-tivatski-zaliv
   - sec-04-03-tivat
   - sec-04-04-verige
+  position:
+    lat: 42.43333
+    lon: 18.66667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°26'N, 18°40'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
+- id: pl-stradioti
+  name: Stradioti
+  kind: Insel
+  sections:
+  - sec-04-02-tivatski-zaliv
+- id: pl-plicina-jezicac
+  name: Plićina Ježičac
+  kind: Untiefe
+  sections:
+  - sec-04-02-tivatski-zaliv
+- id: pl-uvala-kukuljina
+  name: Uvala Kukuljina
+  kind: Bucht
+  sections:
+  - sec-04-02-tivatski-zaliv
 - id: pl-tivat
   name: Tivat
   kind: Ort
   sections:
-  - sec-03-03-topaljski-zaliv
+  - sec-03-01-boka-kotorska
   - sec-04-03-tivat
   position:
     lat: 42.43333
@@ -115,11 +402,56 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.23, S. 155, PDF-S. 155: 42°26''N, 18°42''E; Quellenabgleich 05.12.2026'
+    note: Manuskripttext 42°26'N, 18°42'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
+- id: pl-porto-montenegro
+  name: Porto Montenegro
+  kind: Marina
+  sections:
+  - sec-01-01-ansteuerung-von-dubrovnik
+  - sec-03-01-boka-kotorska
+  - sec-04-03-tivat
+- id: pl-plicina-kalimanj
+  name: Plićina Kalimanj
+  kind: Untiefe
+  sections:
+  - sec-04-03-tivat
+  position:
+    lat: 42.425
+    lon: 18.7
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°25,5'N, 18°42,0'E; zugleich Position des Feuers auf dem Objekt nach NGA Pub. 113 (Nov. 2025).
+      Objektbezug, kein Navigationswegpunkt; 08.12.2026
+- id: pl-verige
+  name: Verige
+  kind: Durchfahrt
+  sections:
+  - sec-04-04-verige
+  - sec-05-01-sveti-ore-und-gospa-od-skrpjela
+- id: pl-sveti-dorde
+  name: Sveti Đorđe
+  kind: Insel
+  sections:
+  - sec-05-01-sveti-ore-und-gospa-od-skrpjela
+- id: pl-gospa-od-skrpjela
+  name: Gospa od Škrpjela
+  kind: Insel
+  sections:
+  - sec-05-01-sveti-ore-und-gospa-od-skrpjela
+- id: pl-morinjski-zaliv
+  name: Morinjski zaliv
+  kind: Bucht
+  sections:
+  - sec-03-01-boka-kotorska
+  - sec-04-04-verige
+  - sec-05-02-morinjski-zaliv-und-risan
 - id: pl-risan
   name: Risan
   kind: Ort
   sections:
+  - sec-01-01-ansteuerung-von-dubrovnik
   - sec-05-02-morinjski-zaliv-und-risan
   position:
     lat: 42.51667
@@ -127,12 +459,22 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.24, S. 155, PDF-S. 155: 42°31''N, 18°42''E; Quellenabgleich 05.12.2026'
+    note: Manuskripttext 42°31'N, 18°42'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
+- id: pl-kotorski-zaliv
+  name: Kotorski zaliv
+  kind: Bucht
+  sections:
+  - sec-03-01-boka-kotorska
+  - sec-04-04-verige
+  - sec-05-03-kotorski-zaliv
+  - sec-05-04-kotor
 - id: pl-kotor
   name: Kotor
   kind: Ort
   sections:
-  - sec-03-03-topaljski-zaliv
+  - sec-01-01-ansteuerung-von-dubrovnik
+  - sec-03-01-boka-kotorska
   - sec-05-03-kotorski-zaliv
   - sec-05-04-kotor
   position:
@@ -141,12 +483,34 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.25, S. 155, PDF-S. 155: 42°25''N, 18°46''E; Quellenabgleich 05.12.2026'
+    note: Manuskripttext 42°25'N, 18°46'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
 - id: pl-zaliv-traste
   name: Zaliv Trašte
   kind: Bucht
   sections:
   - sec-06-01-zaliv-traste
+  position:
+    lat: 42.36667
+    lon: 18.68333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°22'N, 18°41'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
+- id: pl-rt-platamuni
+  name: Rt Platamuni
+  kind: Kap
+  sections:
+  - sec-06-02-rt-platamuni
+  position:
+    lat: 42.26667
+    lon: 18.78333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°16'N, 18°47'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
 - id: pl-uvala-jaz
   name: Uvala Jaz
   kind: Bucht
@@ -159,7 +523,13 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.18, S. 154, PDF-S. 154: 42°17''N, 18°49''E; Quellenabgleich 05.12.2026'
+    note: Manuskripttext 42°17'N, 18°49'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
+- id: pl-uvala-trsteno
+  name: Uvala Trsteno
+  kind: Bucht
+  sections:
+  - sec-06-03-uvala-jaz-und-uvala-trsteno
 - id: pl-luka-budva
   name: Luka Budva
   kind: Hafen
@@ -171,7 +541,27 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.17, S. 153, PDF-S. 153: 42°17''N, 18°50''E; Quellenabgleich 05.12.2026'
+    note: Manuskripttext 42°17'N, 18°50'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
+- id: pl-marina-budva
+  name: Marina Budva
+  kind: Marina
+  sections:
+  - sec-06-04-budva
+- id: pl-sveti-nikola
+  name: Sveti Nikola
+  kind: Insel
+  sections:
+  - sec-06-04-budva
+  - sec-06-05-sveti-nikola-und-sveti-stefan
+  position:
+    lat: 42.26667
+    lon: 18.85
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°16'N, 18°51'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
 - id: pl-uvala-mala-luka
   name: Uvala Mala Luka
   kind: Bucht
@@ -183,11 +573,44 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.16, S. 153, PDF-S. 153: 42°16''N, 18°52''E; Quellenabgleich 05.12.2026'
-- id: pl-spicanski-zaliv
-  name: Spičanski zaliv
+    note: Manuskripttext 42°16'N, 18°52'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
+- id: pl-uvala-zavala
+  name: Uvala Zavala
   kind: Bucht
   sections:
+  - sec-06-05-sveti-nikola-und-sveti-stefan
+- id: pl-sveti-stefan
+  name: Sveti Stefan
+  kind: Ort
+  sections:
+  - sec-06-05-sveti-nikola-und-sveti-stefan
+- id: pl-rt-crvena-stijena
+  name: Rt Crvena Stijena
+  kind: Kap
+  sections:
+  - sec-06-05-sveti-nikola-und-sveti-stefan
+  - sec-06-06-petrovac
+- id: pl-petrovac
+  name: Petrovac
+  kind: Ort
+  sections:
+  - sec-06-06-petrovac
+- id: pl-hrid-sveta-nedjelja
+  name: Hrid Sveta Nedjelja
+  kind: Felsen
+  sections:
+  - sec-06-06-petrovac
+- id: pl-plic-katic
+  name: Plić Katić
+  kind: Untiefe
+  sections:
+  - sec-06-06-petrovac
+- id: pl-rt-dubovica
+  name: Rt Dubovica
+  kind: Kap
+  sections:
+  - sec-06-06-petrovac
   - sec-07-01-kueste-noerdlich-von-bar
 - id: pl-crni-rt
   name: Crni Rt
@@ -201,20 +624,21 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.15, S. 153, PDF-S. 153: 42°08''N, 19°01''E; Quellenabgleich 05.12.2026'
-- id: pl-rt-mendre
-  name: Rt Mendre
-  kind: Kap
+    note: Manuskripttext 42°08'N, 19°01'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
+- id: pl-spicanski-zaliv
+  name: Spičanski zaliv
+  kind: Bucht
   sections:
-  - sec-07-03-rt-mendre-und-ulcinj
-  - sec-07-04-ulcinj
+  - sec-07-01-kueste-noerdlich-von-bar
   position:
-    lat: 41.95
-    lon: 19.15
+    lat: 42.13333
+    lon: 19.05
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.13, S. 152, PDF-S. 152: 41°57''N, 19°09''E; Quellenabgleich 05.12.2026'
+    note: Manuskripttext 42°08'N, 19°03'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
 - id: pl-rt-volujica
   name: Rt Volujica
   kind: Kap
@@ -228,11 +652,62 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.13, S. 152, PDF-S. 152: 42°05''N, 19°04''E; Quellenabgleich 05.12.2026'
+    note: Manuskripttext 42°05'N, 19°04'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
+- id: pl-barski-zaliv
+  name: Barski zaliv
+  kind: Bucht
+  sections:
+  - sec-07-01-kueste-noerdlich-von-bar
+  - sec-07-02-barski-zaliv-und-bar
+- id: pl-hafen-bar
+  name: Hafen Bar
+  kind: Hafen
+  sections:
+  - sec-07-02-barski-zaliv-und-bar
+  position:
+    lat: 42.08333
+    lon: 19.08333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°05'N, 19°05'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
+- id: pl-marina-bar
+  name: Marina Bar
+  kind: Marina
+  sections:
+  - sec-03-01-boka-kotorska
+  - sec-07-02-barski-zaliv-und-bar
+- id: pl-rt-mendre
+  name: Rt Mendre
+  kind: Kap
+  sections:
+  - sec-07-03-rt-mendre-und-ulcinj
+  - sec-07-04-ulcinj
+  position:
+    lat: 41.95
+    lon: 19.15
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 41°57'N, 19°09'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
+- id: pl-uvala-valdanos
+  name: Uvala Valdanos
+  kind: Bucht
+  sections:
+  - sec-07-03-rt-mendre-und-ulcinj
+- id: pl-otocic-stari-ulcinj
+  name: Otočić Stari Ulcinj
+  kind: Insel
+  sections:
+  - sec-07-03-rt-mendre-und-ulcinj
 - id: pl-ulcinj
   name: Ulcinj
   kind: Ort
   sections:
+  - sec-01-01-ansteuerung-von-dubrovnik
   - sec-07-03-rt-mendre-und-ulcinj
   - sec-07-04-ulcinj
   position:
@@ -241,4 +716,21 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 9.12, S. 152, PDF-S. 152: 41°55''N, 19°12''E; Quellenabgleich 05.12.2026'
+    note: Manuskripttext 41°55'N, 19°12'E nach NGA Pub. 132 (2020, Stand 2024), Übersichtspunkt, kein Navigationswegpunkt;
+      08.12.2026
+- id: pl-rt-deran
+  name: Rt Deran
+  kind: Kap
+  sections:
+  - sec-07-04-ulcinj
+- id: pl-hrid-deran
+  name: Hrid Deran
+  kind: Felsen
+  sections:
+  - sec-07-04-ulcinj
+- id: pl-bojana
+  name: Bojana
+  kind: Fluss
+  sections:
+  - sec-01-01-ansteuerung-von-dubrovnik
+  - sec-07-04-ulcinj

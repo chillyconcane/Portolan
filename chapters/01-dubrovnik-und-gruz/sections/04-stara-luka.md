@@ -1,23 +1,23 @@
 ---
 id: sec-01-04-stara-luka
 number: '1.4'
-title: Stara luka
-status: approved
+title: Stara luka und Altstadt
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
-# 1.4 Stara luka
+# 1.4 Stara luka und Altstadt
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Den Altstadthafen von Dubrovnik und das Ankern vor der Altstadt.
 
 ## Kurzbeschreibung
 
-Rt Bat, Luka Gruž, Marina in der Rijeka dubrovačka, Altstadthafen, Lokrum.
+Altstadt, Stara luka (für Yachten gesperrt) und Ankerplatz vor der Altstadt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,6 +25,14 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.31, S. 158–161; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.28, S. 156–158. Keine Freigabe.
 
+**Überarbeitung 08.12.2026 (Entwurf):** Ortsgliederung und eigenständige Neufassung nach dem Regelwerk für regionale Revierbände. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 9.1, 9.12–9.31 und 10.2, PDF-S. 146–161, elektronisch gelesen); Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 14032–14276 (elektronisch). Kroatische Vorschriften und Berichtigungen nach HHI, Peljar za male brodove, II. dio, Pregled ispravaka bis OZP 3/2026 (am 08.12.2026 von hhi.hr geladen und gelesen). ACI Marina Dubrovnik (aci-marinas.com), Porto Montenegro, Portonovi und luckekapetanije.me am 08.12.2026 im Browser gelesen; Yachtgesetz Montenegro nach PR #1257; Einreisehäfen nach noonsite (28.03.2025, Nachrecherche #556). Übrige Marina-, Gebühren- und Verfahrensangaben aus der Recherche vom 27.11.2026 (Revierportale), nicht beim Betreiber bestätigt. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-dubrovnik-und-montenegro-2026-12-08.yml. Keine Freigabe.
+
 ## Manuskript
 
-Dubrovnik (42°40'N, 18°05'E) liegt am Festland nördlich von Lokrum. Die Stara luka, der alte Hafen, liegt an der Südostseite der ummauerten Altstadt, ist durch Wellenbrecher geschützt und wird von kleinen Fahrzeugen genutzt. [@src-nga-pub132-2020-stand2024, Abschn. 9.31, S. 158–161; @src-nga-pub132-2020-stand2024, Abschn. 9.28, S. 156–158]
+### Stara luka
+
+Die ummauerte Altstadt von Dubrovnik liegt am Festland nördlich von Lokrum. Ihr alter Hafen, die Stara luka, liegt an der Südostseite der Mauern. Er ist durch Wellenbrecher geschützt und dient kleinen Fahrzeugen. Der Molenkopf (42°38,4'N, 18°06,8'E) trägt ein rotes Feuer. Yachten dürfen nicht in die Stara luka einlaufen (Stand November 2026).
+
+### Ankern vor der Altstadt
+
+Vor der Altstadt kann geankert werden. Die Hafenbehörde erhebt dafür eine Gebühr von 4 € je Meter Bootslänge (Stand November 2026, bei der Hafenbehörde zu bestätigen). Der Ankerplatz liegt im Manövriersektor von Dubrovnik Traffic, UKW 9.

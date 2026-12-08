@@ -1,0 +1,820 @@
+source_commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+datum: '2026-12-08'
+note: 'Ergänzende maschinenlesbare Zuordnung von Buch-Orten zu Unterabschnitten (### und #### im Manuskript); native Buch-Orte
+  verweisen weiterhin auf Abschnitts-IDs. Positionslücken mit Begründung; Feuerpositionen sind nur Ansteuerungsbezüge und
+  werden nicht als Standort gespeichert. OSM-Abgleich erst im Korrekturlauf. Keine Änderung der Programmschemata.'
+links:
+- place_id: pl-dubrovnik
+  section_id: sec-01-01-ansteuerung-von-dubrovnik
+  section_path: chapters/01-dubrovnik-und-gruz/sections/01-ansteuerung-von-dubrovnik.md
+  match: section
+- place_id: pl-dubrovnik
+  section_id: sec-01-02-einfahrt
+  section_path: chapters/01-dubrovnik-und-gruz/sections/02-einfahrt.md
+  match: section
+- place_id: pl-dubrovnik
+  section_id: sec-01-03-luka-gruz-und-rijeka-dubrovacka
+  section_path: chapters/01-dubrovnik-und-gruz/sections/03-luka-gruz-und-rijeka-dubrovacka.md
+  heading: ACI Marina Dubrovnik
+  heading_ordinal: 6
+  match: heading
+- place_id: pl-dubrovnik
+  section_id: sec-01-04-stara-luka
+  section_path: chapters/01-dubrovnik-und-gruz/sections/04-stara-luka.md
+  match: section
+- place_id: pl-lokrum
+  section_id: sec-01-01-ansteuerung-von-dubrovnik
+  section_path: chapters/01-dubrovnik-und-gruz/sections/01-ansteuerung-von-dubrovnik.md
+  heading: Lokrum
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-lokrum
+  section_id: sec-01-03-luka-gruz-und-rijeka-dubrovacka
+  section_path: chapters/01-dubrovnik-und-gruz/sections/03-luka-gruz-und-rijeka-dubrovacka.md
+  match: section
+- place_id: pl-lokrum
+  section_id: sec-01-04-stara-luka
+  section_path: chapters/01-dubrovnik-und-gruz/sections/04-stara-luka.md
+  match: section
+- place_id: pl-rt-petka
+  section_id: sec-01-01-ansteuerung-von-dubrovnik
+  section_path: chapters/01-dubrovnik-und-gruz/sections/01-ansteuerung-von-dubrovnik.md
+  heading: Rt Petka und Hridi Grebeni
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-hridi-grebeni
+  section_id: sec-01-01-ansteuerung-von-dubrovnik
+  section_path: chapters/01-dubrovnik-und-gruz/sections/01-ansteuerung-von-dubrovnik.md
+  heading: Rt Petka und Hridi Grebeni
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-hridi-grebeni
+  section_id: sec-01-02-einfahrt
+  section_path: chapters/01-dubrovnik-und-gruz/sections/02-einfahrt.md
+  match: section
+- place_id: pl-hrid-seka-velika
+  section_id: sec-01-01-ansteuerung-von-dubrovnik
+  section_path: chapters/01-dubrovnik-und-gruz/sections/01-ansteuerung-von-dubrovnik.md
+  match: section
+- place_id: pl-uvala-sumartin
+  section_id: sec-01-01-ansteuerung-von-dubrovnik
+  section_path: chapters/01-dubrovnik-und-gruz/sections/01-ansteuerung-von-dubrovnik.md
+  heading: Uvala Šumartin
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-otocic-daksa
+  section_id: sec-01-01-ansteuerung-von-dubrovnik
+  section_path: chapters/01-dubrovnik-und-gruz/sections/01-ansteuerung-von-dubrovnik.md
+  heading: Otočić Daksa
+  heading_ordinal: 5
+  match: heading
+- place_id: pl-otocic-daksa
+  section_id: sec-01-02-einfahrt
+  section_path: chapters/01-dubrovnik-und-gruz/sections/02-einfahrt.md
+  match: section
+- place_id: pl-otocic-daksa
+  section_id: sec-01-05-luka-zaton-und-rt-bat
+  section_path: chapters/01-dubrovnik-und-gruz/sections/05-luka-zaton-und-rt-bat.md
+  match: section
+- place_id: pl-velika-vrata
+  section_id: sec-01-02-einfahrt
+  section_path: chapters/01-dubrovnik-und-gruz/sections/02-einfahrt.md
+  heading: Velika vrata
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-mala-vrata
+  section_id: sec-01-02-einfahrt
+  section_path: chapters/01-dubrovnik-und-gruz/sections/02-einfahrt.md
+  heading: Mala vrata
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-rt-kantafig
+  section_id: sec-01-02-einfahrt
+  section_path: chapters/01-dubrovnik-und-gruz/sections/02-einfahrt.md
+  heading: Rt Kantafig
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-rt-kantafig
+  section_id: sec-01-03-luka-gruz-und-rijeka-dubrovacka
+  section_path: chapters/01-dubrovnik-und-gruz/sections/03-luka-gruz-und-rijeka-dubrovacka.md
+  match: section
+- place_id: pl-luka-gruz
+  section_id: sec-01-01-ansteuerung-von-dubrovnik
+  section_path: chapters/01-dubrovnik-und-gruz/sections/01-ansteuerung-von-dubrovnik.md
+  match: section
+- place_id: pl-luka-gruz
+  section_id: sec-01-02-einfahrt
+  section_path: chapters/01-dubrovnik-und-gruz/sections/02-einfahrt.md
+  match: section
+- place_id: pl-luka-gruz
+  section_id: sec-01-03-luka-gruz-und-rijeka-dubrovacka
+  section_path: chapters/01-dubrovnik-und-gruz/sections/03-luka-gruz-und-rijeka-dubrovacka.md
+  heading: Luka Gruž
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-luka-gruz
+  section_id: sec-03-01-boka-kotorska
+  section_path: chapters/03-herceg-novi/sections/01-boka-kotorska.md
+  match: section
+- place_id: pl-rijeka-dubrovacka
+  section_id: sec-01-01-ansteuerung-von-dubrovnik
+  section_path: chapters/01-dubrovnik-und-gruz/sections/01-ansteuerung-von-dubrovnik.md
+  match: section
+- place_id: pl-rijeka-dubrovacka
+  section_id: sec-01-02-einfahrt
+  section_path: chapters/01-dubrovnik-und-gruz/sections/02-einfahrt.md
+  match: section
+- place_id: pl-rijeka-dubrovacka
+  section_id: sec-01-03-luka-gruz-und-rijeka-dubrovacka
+  section_path: chapters/01-dubrovnik-und-gruz/sections/03-luka-gruz-und-rijeka-dubrovacka.md
+  heading: Rijeka dubrovačka
+  heading_ordinal: 5
+  match: heading
+- place_id: pl-aci-marina-dubrovnik
+  section_id: sec-01-01-ansteuerung-von-dubrovnik
+  section_path: chapters/01-dubrovnik-und-gruz/sections/01-ansteuerung-von-dubrovnik.md
+  match: section
+- place_id: pl-aci-marina-dubrovnik
+  section_id: sec-01-03-luka-gruz-und-rijeka-dubrovacka
+  section_path: chapters/01-dubrovnik-und-gruz/sections/03-luka-gruz-und-rijeka-dubrovacka.md
+  heading: ACI Marina Dubrovnik
+  heading_ordinal: 6
+  match: heading
+- place_id: pl-stara-luka
+  section_id: sec-01-03-luka-gruz-und-rijeka-dubrovacka
+  section_path: chapters/01-dubrovnik-und-gruz/sections/03-luka-gruz-und-rijeka-dubrovacka.md
+  match: section
+- place_id: pl-stara-luka
+  section_id: sec-01-04-stara-luka
+  section_path: chapters/01-dubrovnik-und-gruz/sections/04-stara-luka.md
+  heading: Stara luka
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-rt-bat
+  section_id: sec-01-01-ansteuerung-von-dubrovnik
+  section_path: chapters/01-dubrovnik-und-gruz/sections/01-ansteuerung-von-dubrovnik.md
+  match: section
+- place_id: pl-rt-bat
+  section_id: sec-01-05-luka-zaton-und-rt-bat
+  section_path: chapters/01-dubrovnik-und-gruz/sections/05-luka-zaton-und-rt-bat.md
+  heading: Rt Bat
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-luka-zaton
+  section_id: sec-01-01-ansteuerung-von-dubrovnik
+  section_path: chapters/01-dubrovnik-und-gruz/sections/01-ansteuerung-von-dubrovnik.md
+  match: section
+- place_id: pl-luka-zaton
+  section_id: sec-01-03-luka-gruz-und-rijeka-dubrovacka
+  section_path: chapters/01-dubrovnik-und-gruz/sections/03-luka-gruz-und-rijeka-dubrovacka.md
+  match: section
+- place_id: pl-luka-zaton
+  section_id: sec-01-05-luka-zaton-und-rt-bat
+  section_path: chapters/01-dubrovnik-und-gruz/sections/05-luka-zaton-und-rt-bat.md
+  heading: Luka Zaton
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-rt-jubuka
+  section_id: sec-02-01-molunat
+  section_path: chapters/02-cavtat-und-zupski-zaliv/sections/01-molunat.md
+  heading: Rt Jubuka und Ostrvo Molunat
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-ostrvo-molunat
+  section_id: sec-02-01-molunat
+  section_path: chapters/02-cavtat-und-zupski-zaliv/sections/01-molunat.md
+  heading: Rt Jubuka und Ostrvo Molunat
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-luka-mali-molunat
+  section_id: sec-02-01-molunat
+  section_path: chapters/02-cavtat-und-zupski-zaliv/sections/01-molunat.md
+  heading: Luka Mali Molunat
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-luka-veliki-molunat
+  section_id: sec-02-01-molunat
+  section_path: chapters/02-cavtat-und-zupski-zaliv/sections/01-molunat.md
+  heading: Luka Veliki Molunat
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-rt-sustjepan
+  section_id: sec-02-02-cavtat
+  section_path: chapters/02-cavtat-und-zupski-zaliv/sections/02-cavtat.md
+  match: section
+- place_id: pl-rt-sustjepan
+  section_id: sec-02-03-zupski-zaljev
+  section_path: chapters/02-cavtat-und-zupski-zaliv/sections/03-zupski-zaljev.md
+  match: section
+- place_id: pl-cavtat
+  section_id: sec-01-01-ansteuerung-von-dubrovnik
+  section_path: chapters/01-dubrovnik-und-gruz/sections/01-ansteuerung-von-dubrovnik.md
+  match: section
+- place_id: pl-cavtat
+  section_id: sec-02-02-cavtat
+  section_path: chapters/02-cavtat-und-zupski-zaliv/sections/02-cavtat.md
+  heading: Cavtatska luka
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-cavtat
+  section_id: sec-03-01-boka-kotorska
+  section_path: chapters/03-herceg-novi/sections/01-boka-kotorska.md
+  match: section
+- place_id: pl-cavtatski-grebeni
+  section_id: sec-02-02-cavtat
+  section_path: chapters/02-cavtat-und-zupski-zaliv/sections/02-cavtat.md
+  heading: Cavtatski grebeni
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-zupski-zaljev
+  section_id: sec-02-03-zupski-zaljev
+  section_path: chapters/02-cavtat-und-zupski-zaliv/sections/03-zupski-zaljev.md
+  heading: Župski zaljev
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-otok-supetar
+  section_id: sec-02-03-zupski-zaljev
+  section_path: chapters/02-cavtat-und-zupski-zaliv/sections/03-zupski-zaljev.md
+  heading: Otok Supetar und Hrid Superka
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-rt-ostro
+  section_id: sec-01-01-ansteuerung-von-dubrovnik
+  section_path: chapters/01-dubrovnik-und-gruz/sections/01-ansteuerung-von-dubrovnik.md
+  match: section
+- place_id: pl-rt-ostro
+  section_id: sec-02-01-molunat
+  section_path: chapters/02-cavtat-und-zupski-zaliv/sections/01-molunat.md
+  match: section
+- place_id: pl-rt-ostro
+  section_id: sec-03-01-boka-kotorska
+  section_path: chapters/03-herceg-novi/sections/01-boka-kotorska.md
+  match: section
+- place_id: pl-rt-ostro
+  section_id: sec-03-02-einfahrt
+  section_path: chapters/03-herceg-novi/sections/02-einfahrt.md
+  heading: Rt Oštro
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-mamula
+  section_id: sec-03-02-einfahrt
+  section_path: chapters/03-herceg-novi/sections/02-einfahrt.md
+  heading: Rt Mirište und Mamula
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-rt-miriste
+  section_id: sec-03-02-einfahrt
+  section_path: chapters/03-herceg-novi/sections/02-einfahrt.md
+  heading: Rt Mirište und Mamula
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-boka-kotorska
+  section_id: sec-01-01-ansteuerung-von-dubrovnik
+  section_path: chapters/01-dubrovnik-und-gruz/sections/01-ansteuerung-von-dubrovnik.md
+  match: section
+- place_id: pl-boka-kotorska
+  section_id: sec-03-01-boka-kotorska
+  section_path: chapters/03-herceg-novi/sections/01-boka-kotorska.md
+  heading: Boka Kotorska
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-boka-kotorska
+  section_id: sec-03-02-einfahrt
+  section_path: chapters/03-herceg-novi/sections/02-einfahrt.md
+  match: section
+- place_id: pl-boka-kotorska
+  section_id: sec-03-03-topaljski-zaliv
+  section_path: chapters/03-herceg-novi/sections/03-topaljski-zaliv.md
+  match: section
+- place_id: pl-boka-kotorska
+  section_id: sec-04-02-tivatski-zaliv
+  section_path: chapters/04-tivat/sections/02-tivatski-zaliv.md
+  match: section
+- place_id: pl-boka-kotorska
+  section_id: sec-05-04-kotor
+  section_path: chapters/05-kotor-und-risan/sections/04-kotor.md
+  match: section
+- place_id: pl-herceg-novi
+  section_id: sec-01-01-ansteuerung-von-dubrovnik
+  section_path: chapters/01-dubrovnik-und-gruz/sections/01-ansteuerung-von-dubrovnik.md
+  match: section
+- place_id: pl-herceg-novi
+  section_id: sec-03-03-topaljski-zaliv
+  section_path: chapters/03-herceg-novi/sections/03-topaljski-zaliv.md
+  heading: Herceg Novi
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-meljine
+  section_id: sec-03-03-topaljski-zaliv
+  section_path: chapters/03-herceg-novi/sections/03-topaljski-zaliv.md
+  heading: Meljine
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-zelenika
+  section_id: sec-03-01-boka-kotorska
+  section_path: chapters/03-herceg-novi/sections/01-boka-kotorska.md
+  match: section
+- place_id: pl-zelenika
+  section_id: sec-03-03-topaljski-zaliv
+  section_path: chapters/03-herceg-novi/sections/03-topaljski-zaliv.md
+  heading: Zelenika
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-portonovi
+  section_id: sec-01-01-ansteuerung-von-dubrovnik
+  section_path: chapters/01-dubrovnik-und-gruz/sections/01-ansteuerung-von-dubrovnik.md
+  match: section
+- place_id: pl-portonovi
+  section_id: sec-03-01-boka-kotorska
+  section_path: chapters/03-herceg-novi/sections/01-boka-kotorska.md
+  match: section
+- place_id: pl-portonovi
+  section_id: sec-03-03-topaljski-zaliv
+  section_path: chapters/03-herceg-novi/sections/03-topaljski-zaliv.md
+  heading: Portonovi
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-kumborski-tjesnac
+  section_id: sec-03-03-topaljski-zaliv
+  section_path: chapters/03-herceg-novi/sections/03-topaljski-zaliv.md
+  match: section
+- place_id: pl-kumborski-tjesnac
+  section_id: sec-04-01-kumborski-tjesnac
+  section_path: chapters/04-tivat/sections/01-kumborski-tjesnac.md
+  match: section
+- place_id: pl-tivatski-zaliv
+  section_id: sec-03-01-boka-kotorska
+  section_path: chapters/03-herceg-novi/sections/01-boka-kotorska.md
+  match: section
+- place_id: pl-tivatski-zaliv
+  section_id: sec-04-01-kumborski-tjesnac
+  section_path: chapters/04-tivat/sections/01-kumborski-tjesnac.md
+  match: section
+- place_id: pl-tivatski-zaliv
+  section_id: sec-04-02-tivatski-zaliv
+  section_path: chapters/04-tivat/sections/02-tivatski-zaliv.md
+  match: section
+- place_id: pl-tivatski-zaliv
+  section_id: sec-04-03-tivat
+  section_path: chapters/04-tivat/sections/03-tivat.md
+  match: section
+- place_id: pl-tivatski-zaliv
+  section_id: sec-04-04-verige
+  section_path: chapters/04-tivat/sections/04-verige.md
+  match: section
+- place_id: pl-stradioti
+  section_id: sec-04-02-tivatski-zaliv
+  section_path: chapters/04-tivat/sections/02-tivatski-zaliv.md
+  heading: Stradioti, Otok und Plićina Ježičac
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-plicina-jezicac
+  section_id: sec-04-02-tivatski-zaliv
+  section_path: chapters/04-tivat/sections/02-tivatski-zaliv.md
+  heading: Stradioti, Otok und Plićina Ježičac
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-uvala-kukuljina
+  section_id: sec-04-02-tivatski-zaliv
+  section_path: chapters/04-tivat/sections/02-tivatski-zaliv.md
+  heading: Uvala Kukuljina
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-tivat
+  section_id: sec-03-01-boka-kotorska
+  section_path: chapters/03-herceg-novi/sections/01-boka-kotorska.md
+  match: section
+- place_id: pl-tivat
+  section_id: sec-04-03-tivat
+  section_path: chapters/04-tivat/sections/03-tivat.md
+  heading: Tivat
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-porto-montenegro
+  section_id: sec-01-01-ansteuerung-von-dubrovnik
+  section_path: chapters/01-dubrovnik-und-gruz/sections/01-ansteuerung-von-dubrovnik.md
+  match: section
+- place_id: pl-porto-montenegro
+  section_id: sec-03-01-boka-kotorska
+  section_path: chapters/03-herceg-novi/sections/01-boka-kotorska.md
+  match: section
+- place_id: pl-porto-montenegro
+  section_id: sec-04-03-tivat
+  section_path: chapters/04-tivat/sections/03-tivat.md
+  heading: Porto Montenegro
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-plicina-kalimanj
+  section_id: sec-04-03-tivat
+  section_path: chapters/04-tivat/sections/03-tivat.md
+  match: section
+- place_id: pl-verige
+  section_id: sec-04-04-verige
+  section_path: chapters/04-tivat/sections/04-verige.md
+  match: section
+- place_id: pl-verige
+  section_id: sec-05-01-sveti-ore-und-gospa-od-skrpjela
+  section_path: chapters/05-kotor-und-risan/sections/01-sveti-ore-und-gospa-od-skrpjela.md
+  match: section
+- place_id: pl-sveti-dorde
+  section_id: sec-05-01-sveti-ore-und-gospa-od-skrpjela
+  section_path: chapters/05-kotor-und-risan/sections/01-sveti-ore-und-gospa-od-skrpjela.md
+  match: section
+- place_id: pl-gospa-od-skrpjela
+  section_id: sec-05-01-sveti-ore-und-gospa-od-skrpjela
+  section_path: chapters/05-kotor-und-risan/sections/01-sveti-ore-und-gospa-od-skrpjela.md
+  match: section
+- place_id: pl-morinjski-zaliv
+  section_id: sec-03-01-boka-kotorska
+  section_path: chapters/03-herceg-novi/sections/01-boka-kotorska.md
+  match: section
+- place_id: pl-morinjski-zaliv
+  section_id: sec-04-04-verige
+  section_path: chapters/04-tivat/sections/04-verige.md
+  match: section
+- place_id: pl-morinjski-zaliv
+  section_id: sec-05-02-morinjski-zaliv-und-risan
+  section_path: chapters/05-kotor-und-risan/sections/02-morinjski-zaliv-und-risan.md
+  heading: Morinjski zaliv
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-risan
+  section_id: sec-01-01-ansteuerung-von-dubrovnik
+  section_path: chapters/01-dubrovnik-und-gruz/sections/01-ansteuerung-von-dubrovnik.md
+  match: section
+- place_id: pl-risan
+  section_id: sec-05-02-morinjski-zaliv-und-risan
+  section_path: chapters/05-kotor-und-risan/sections/02-morinjski-zaliv-und-risan.md
+  heading: Risan
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-kotorski-zaliv
+  section_id: sec-03-01-boka-kotorska
+  section_path: chapters/03-herceg-novi/sections/01-boka-kotorska.md
+  match: section
+- place_id: pl-kotorski-zaliv
+  section_id: sec-04-04-verige
+  section_path: chapters/04-tivat/sections/04-verige.md
+  match: section
+- place_id: pl-kotorski-zaliv
+  section_id: sec-05-03-kotorski-zaliv
+  section_path: chapters/05-kotor-und-risan/sections/03-kotorski-zaliv.md
+  match: section
+- place_id: pl-kotorski-zaliv
+  section_id: sec-05-04-kotor
+  section_path: chapters/05-kotor-und-risan/sections/04-kotor.md
+  match: section
+- place_id: pl-kotor
+  section_id: sec-01-01-ansteuerung-von-dubrovnik
+  section_path: chapters/01-dubrovnik-und-gruz/sections/01-ansteuerung-von-dubrovnik.md
+  match: section
+- place_id: pl-kotor
+  section_id: sec-03-01-boka-kotorska
+  section_path: chapters/03-herceg-novi/sections/01-boka-kotorska.md
+  heading: Boka Kotorska
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-kotor
+  section_id: sec-05-03-kotorski-zaliv
+  section_path: chapters/05-kotor-und-risan/sections/03-kotorski-zaliv.md
+  match: section
+- place_id: pl-kotor
+  section_id: sec-05-04-kotor
+  section_path: chapters/05-kotor-und-risan/sections/04-kotor.md
+  heading: Hafen Kotor
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-zaliv-traste
+  section_id: sec-06-01-zaliv-traste
+  section_path: chapters/06-budva/sections/01-zaliv-traste.md
+  match: section
+- place_id: pl-rt-platamuni
+  section_id: sec-06-02-rt-platamuni
+  section_path: chapters/06-budva/sections/02-rt-platamuni.md
+  match: section
+- place_id: pl-uvala-jaz
+  section_id: sec-06-03-uvala-jaz-und-uvala-trsteno
+  section_path: chapters/06-budva/sections/03-uvala-jaz-und-uvala-trsteno.md
+  match: section
+- place_id: pl-uvala-jaz
+  section_id: sec-06-04-budva
+  section_path: chapters/06-budva/sections/04-budva.md
+  match: section
+- place_id: pl-uvala-trsteno
+  section_id: sec-06-03-uvala-jaz-und-uvala-trsteno
+  section_path: chapters/06-budva/sections/03-uvala-jaz-und-uvala-trsteno.md
+  match: section
+- place_id: pl-luka-budva
+  section_id: sec-06-04-budva
+  section_path: chapters/06-budva/sections/04-budva.md
+  heading: Luka Budva
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-marina-budva
+  section_id: sec-06-04-budva
+  section_path: chapters/06-budva/sections/04-budva.md
+  heading: Marina Budva
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-sveti-nikola
+  section_id: sec-06-04-budva
+  section_path: chapters/06-budva/sections/04-budva.md
+  match: section
+- place_id: pl-sveti-nikola
+  section_id: sec-06-05-sveti-nikola-und-sveti-stefan
+  section_path: chapters/06-budva/sections/05-sveti-nikola-und-sveti-stefan.md
+  heading: Sveti Nikola
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-uvala-mala-luka
+  section_id: sec-06-05-sveti-nikola-und-sveti-stefan
+  section_path: chapters/06-budva/sections/05-sveti-nikola-und-sveti-stefan.md
+  heading: Uvala Mala Luka
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-uvala-zavala
+  section_id: sec-06-05-sveti-nikola-und-sveti-stefan
+  section_path: chapters/06-budva/sections/05-sveti-nikola-und-sveti-stefan.md
+  heading: Uvala Zavala
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-sveti-stefan
+  section_id: sec-06-05-sveti-nikola-und-sveti-stefan
+  section_path: chapters/06-budva/sections/05-sveti-nikola-und-sveti-stefan.md
+  heading: Sveti Stefan
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-rt-crvena-stijena
+  section_id: sec-06-05-sveti-nikola-und-sveti-stefan
+  section_path: chapters/06-budva/sections/05-sveti-nikola-und-sveti-stefan.md
+  match: section
+- place_id: pl-rt-crvena-stijena
+  section_id: sec-06-06-petrovac
+  section_path: chapters/06-budva/sections/06-petrovac.md
+  heading: Rt Crvena Stijena und Petrovac
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-petrovac
+  section_id: sec-06-06-petrovac
+  section_path: chapters/06-budva/sections/06-petrovac.md
+  heading: Rt Crvena Stijena und Petrovac
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-hrid-sveta-nedjelja
+  section_id: sec-06-06-petrovac
+  section_path: chapters/06-budva/sections/06-petrovac.md
+  heading: Hrid Sveta Nedjelja und Plić Katić
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-plic-katic
+  section_id: sec-06-06-petrovac
+  section_path: chapters/06-budva/sections/06-petrovac.md
+  heading: Hrid Sveta Nedjelja und Plić Katić
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-rt-dubovica
+  section_id: sec-06-06-petrovac
+  section_path: chapters/06-budva/sections/06-petrovac.md
+  match: section
+- place_id: pl-rt-dubovica
+  section_id: sec-07-01-kueste-noerdlich-von-bar
+  section_path: chapters/07-bar-und-ulcinj/sections/01-kueste-noerdlich-von-bar.md
+  heading: Rt Dubovica
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-crni-rt
+  section_id: sec-07-01-kueste-noerdlich-von-bar
+  section_path: chapters/07-bar-und-ulcinj/sections/01-kueste-noerdlich-von-bar.md
+  heading: Crni Rt
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-crni-rt
+  section_id: sec-07-02-barski-zaliv-und-bar
+  section_path: chapters/07-bar-und-ulcinj/sections/02-barski-zaliv-und-bar.md
+  match: section
+- place_id: pl-spicanski-zaliv
+  section_id: sec-07-01-kueste-noerdlich-von-bar
+  section_path: chapters/07-bar-und-ulcinj/sections/01-kueste-noerdlich-von-bar.md
+  heading: Spičanski zaliv
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-rt-volujica
+  section_id: sec-07-01-kueste-noerdlich-von-bar
+  section_path: chapters/07-bar-und-ulcinj/sections/01-kueste-noerdlich-von-bar.md
+  match: section
+- place_id: pl-rt-volujica
+  section_id: sec-07-02-barski-zaliv-und-bar
+  section_path: chapters/07-bar-und-ulcinj/sections/02-barski-zaliv-und-bar.md
+  match: section
+- place_id: pl-rt-volujica
+  section_id: sec-07-03-rt-mendre-und-ulcinj
+  section_path: chapters/07-bar-und-ulcinj/sections/03-rt-mendre-und-ulcinj.md
+  match: section
+- place_id: pl-barski-zaliv
+  section_id: sec-07-01-kueste-noerdlich-von-bar
+  section_path: chapters/07-bar-und-ulcinj/sections/01-kueste-noerdlich-von-bar.md
+  match: section
+- place_id: pl-barski-zaliv
+  section_id: sec-07-02-barski-zaliv-und-bar
+  section_path: chapters/07-bar-und-ulcinj/sections/02-barski-zaliv-und-bar.md
+  heading: Barski zaliv
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-hafen-bar
+  section_id: sec-07-02-barski-zaliv-und-bar
+  section_path: chapters/07-bar-und-ulcinj/sections/02-barski-zaliv-und-bar.md
+  heading: Hafen Bar
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-marina-bar
+  section_id: sec-03-01-boka-kotorska
+  section_path: chapters/03-herceg-novi/sections/01-boka-kotorska.md
+  match: section
+- place_id: pl-marina-bar
+  section_id: sec-07-02-barski-zaliv-und-bar
+  section_path: chapters/07-bar-und-ulcinj/sections/02-barski-zaliv-und-bar.md
+  heading: Einklarieren und Marina Bar
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-rt-mendre
+  section_id: sec-07-03-rt-mendre-und-ulcinj
+  section_path: chapters/07-bar-und-ulcinj/sections/03-rt-mendre-und-ulcinj.md
+  heading: Rt Mendre
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-rt-mendre
+  section_id: sec-07-04-ulcinj
+  section_path: chapters/07-bar-und-ulcinj/sections/04-ulcinj.md
+  match: section
+- place_id: pl-uvala-valdanos
+  section_id: sec-07-03-rt-mendre-und-ulcinj
+  section_path: chapters/07-bar-und-ulcinj/sections/03-rt-mendre-und-ulcinj.md
+  heading: Uvala Valdanos
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-otocic-stari-ulcinj
+  section_id: sec-07-03-rt-mendre-und-ulcinj
+  section_path: chapters/07-bar-und-ulcinj/sections/03-rt-mendre-und-ulcinj.md
+  heading: Otočić Stari Ulcinj
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-ulcinj
+  section_id: sec-01-01-ansteuerung-von-dubrovnik
+  section_path: chapters/01-dubrovnik-und-gruz/sections/01-ansteuerung-von-dubrovnik.md
+  match: section
+- place_id: pl-ulcinj
+  section_id: sec-07-03-rt-mendre-und-ulcinj
+  section_path: chapters/07-bar-und-ulcinj/sections/03-rt-mendre-und-ulcinj.md
+  heading: Otočić Stari Ulcinj
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-ulcinj
+  section_id: sec-07-04-ulcinj
+  section_path: chapters/07-bar-und-ulcinj/sections/04-ulcinj.md
+  heading: Ulcinj
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-rt-deran
+  section_id: sec-07-04-ulcinj
+  section_path: chapters/07-bar-und-ulcinj/sections/04-ulcinj.md
+  heading: Rt Deran, Hrid Deran und die Bojana
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-hrid-deran
+  section_id: sec-07-04-ulcinj
+  section_path: chapters/07-bar-und-ulcinj/sections/04-ulcinj.md
+  heading: Rt Deran, Hrid Deran und die Bojana
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-bojana
+  section_id: sec-01-01-ansteuerung-von-dubrovnik
+  section_path: chapters/01-dubrovnik-und-gruz/sections/01-ansteuerung-von-dubrovnik.md
+  match: section
+- place_id: pl-bojana
+  section_id: sec-07-04-ulcinj
+  section_path: chapters/07-bar-und-ulcinj/sections/04-ulcinj.md
+  heading: Rt Deran, Hrid Deran und die Bojana
+  heading_ordinal: 2
+  match: heading
+positionsluecken:
+- place_id: pl-dubrovnik
+  name: Dubrovnik
+  grund: Stadt mit mehreren Häfen; Bezug über Luka Gruž und Stara luka.
+- place_id: pl-velika-vrata
+  name: Velika vrata
+  grund: Durchfahrt westlich von Hridi Grebeni; Lage nur relativ beschrieben.
+- place_id: pl-mala-vrata
+  name: Mala vrata
+  grund: Durchfahrt zwischen Daksa und Lapad; Lage nur relativ beschrieben.
+- place_id: pl-rt-kantafig
+  name: Rt Kantafig
+  grund: Feuer Pub. 113 (2025) Nr. 14052; Kapposition im Korrekturlauf aus Seekarte/OSM.
+- place_id: pl-rijeka-dubrovacka
+  name: Rijeka dubrovačka
+  grund: Langgestreckte Bucht; Bezug über Rt Kantafig.
+- place_id: pl-aci-marina-dubrovnik
+  name: ACI Marina Dubrovnik
+  grund: Betreiber nennt Adresse (Komolac), keine Koordinate; im Korrekturlauf aus OSM.
+- place_id: pl-luka-zaton
+  name: Luka Zaton
+  grund: Bucht 0,9 sm NNW von Daksa; Lage nur relativ beschrieben.
+- place_id: pl-ostrvo-molunat
+  name: Ostrvo Molunat
+  grund: Feuer Pub. 113 (2025) Nr. 14096; Inselposition im Korrekturlauf.
+- place_id: pl-luka-mali-molunat
+  name: Luka Mali Molunat
+  grund: Im Text nur Feuerposition 42°27,0'N, 18°26,3'E (kein Standort).
+- place_id: pl-luka-veliki-molunat
+  name: Luka Veliki Molunat
+  grund: Lage nur relativ beschrieben.
+- place_id: pl-cavtat
+  name: Cavtat
+  grund: Im Text nur Feuerposition 42°35,1'N, 18°12,7'E (kein Standort).
+- place_id: pl-otok-supetar
+  name: Otok Supetar
+  grund: 0,7 sm NNW von Rt Sustjepan; Lage nur relativ beschrieben.
+- place_id: pl-rt-miriste
+  name: Rt Mirište
+  grund: Lage im Seehandbuch widersprüchlich (Befund); Korrekturlauf.
+- place_id: pl-portonovi
+  name: Portonovi
+  grund: Betreiber nennt Adresse (Herceg Novi), keine Koordinate; im Korrekturlauf aus OSM.
+- place_id: pl-kumborski-tjesnac
+  name: Kumborski tjesnac
+  grund: Enge zwischen Topaljski und Tivatski zaliv; Lage nur relativ beschrieben.
+- place_id: pl-stradioti
+  name: Stradioti
+  grund: Lage nur relativ beschrieben.
+- place_id: pl-plicina-jezicac
+  name: Plićina Ježičac
+  grund: Im Text Feuerposition 42°25,0'N, 18°40,7'E (Feuerbezug, kein Standort).
+- place_id: pl-uvala-kukuljina
+  name: Uvala Kukuljina
+  grund: Lage nur relativ beschrieben.
+- place_id: pl-porto-montenegro
+  name: Porto Montenegro
+  grund: Betreiber nennt keine Koordinate; im Korrekturlauf aus OSM.
+- place_id: pl-verige
+  name: Verige
+  grund: Enge Durchfahrt 1,3 sm nach NNE; Lage nur relativ beschrieben.
+- place_id: pl-sveti-dorde
+  name: Sveti Đorđe
+  grund: 0,5 sm N des Nordausgangs der Verige; Lage nur relativ beschrieben.
+- place_id: pl-gospa-od-skrpjela
+  name: Gospa od Škrpjela
+  grund: Wie Sveti Đorđe.
+- place_id: pl-morinjski-zaliv
+  name: Morinjski zaliv
+  grund: Lage nur relativ beschrieben.
+- place_id: pl-kotorski-zaliv
+  name: Kotorski zaliv
+  grund: Lage nur relativ beschrieben.
+- place_id: pl-uvala-trsteno
+  name: Uvala Trsteno
+  grund: 1 sm westlich der Uvala Jaz; Lage nur relativ beschrieben.
+- place_id: pl-marina-budva
+  name: Marina Budva
+  grund: Betreiberdaten offen (Befund); im Korrekturlauf aus OSM.
+- place_id: pl-uvala-zavala
+  name: Uvala Zavala
+  grund: Lage nur relativ beschrieben.
+- place_id: pl-sveti-stefan
+  name: Sveti Stefan
+  grund: Lage nur relativ beschrieben.
+- place_id: pl-rt-crvena-stijena
+  name: Rt Crvena Stijena
+  grund: Lage nur relativ beschrieben.
+- place_id: pl-petrovac
+  name: Petrovac
+  grund: Lage nur relativ beschrieben.
+- place_id: pl-hrid-sveta-nedjelja
+  name: Hrid Sveta Nedjelja
+  grund: Lage nur relativ beschrieben.
+- place_id: pl-plic-katic
+  name: Plić Katić
+  grund: Im Text Feuerposition 42°11,7'N, 18°56,2'E (Feuerbezug, kein Standort).
+- place_id: pl-rt-dubovica
+  name: Rt Dubovica
+  grund: Lage nur relativ beschrieben.
+- place_id: pl-barski-zaliv
+  name: Barski zaliv
+  grund: Bezug über Rt Volujica und Hafen Bar.
+- place_id: pl-marina-bar
+  name: Marina Bar
+  grund: Betreiberdaten offen (Befund); im Korrekturlauf aus OSM.
+- place_id: pl-uvala-valdanos
+  name: Uvala Valdanos
+  grund: Lage nur relativ beschrieben.
+- place_id: pl-otocic-stari-ulcinj
+  name: Otočić Stari Ulcinj
+  grund: Lage nur relativ beschrieben.
+- place_id: pl-rt-deran
+  name: Rt Deran
+  grund: Lage nur relativ beschrieben.
+- place_id: pl-hrid-deran
+  name: Hrid Deran
+  grund: 1 sm vor der Küste, 5 sm WNW der Bojana-Südostmündung; Lage nur relativ beschrieben.
+- place_id: pl-bojana
+  name: Bojana
+  grund: 'Keine Position aus Pub. 132 übernehmen: dort ist die Mündungsposition mit der von Kep i Rodonit identisch (Quellfehler,
+    Hinweis aus Band „Albanien“, PR #1275, b-010). Position aus aktueller Seekarte oder OSM.'

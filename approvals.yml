@@ -811,3 +811,612 @@ entries:
   by: ploeffler
   commit: 5c4c9ab4b7b2c3f592647b644f5dccae111d1667
   note: content_sha256=92ecf77b48b5ebd917f7738643b420ff6d92de5e0e9a16aad1924fb4e37ec11d
+- kind: section
+  action: revoked
+  id: sec-01-01-ansteuerung-von-dubrovnik
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-01-01-ansteuerung-von-dubrovnik
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-01-01-ansteuerung-von-dubrovnik
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-01-02-einfahrt
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-01-02-einfahrt
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-01-02-einfahrt
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-01-03-luka-gruz-und-rijeka-dubrovacka
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-01-03-luka-gruz-und-rijeka-dubrovacka
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-01-03-luka-gruz-und-rijeka-dubrovacka
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-01-04-stara-luka
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-01-04-stara-luka
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-01-04-stara-luka
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-01-05-luka-zaton-und-rt-bat
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-01-05-luka-zaton-und-rt-bat
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-01-05-luka-zaton-und-rt-bat
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-02-01-molunat
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-02-01-molunat
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-02-01-molunat
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-02-02-cavtat
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-02-02-cavtat
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-02-02-cavtat
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-02-03-zupski-zaljev
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-02-03-zupski-zaljev
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-02-03-zupski-zaljev
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-03-01-boka-kotorska
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-03-01-boka-kotorska
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-03-01-boka-kotorska
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-03-02-einfahrt
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-03-02-einfahrt
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-03-02-einfahrt
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-03-03-topaljski-zaliv
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-03-03-topaljski-zaliv
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-03-03-topaljski-zaliv
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-04-01-kumborski-tjesnac
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-04-01-kumborski-tjesnac
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-04-01-kumborski-tjesnac
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-04-02-tivatski-zaliv
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-04-02-tivatski-zaliv
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-04-02-tivatski-zaliv
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-04-03-tivat
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-04-03-tivat
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-04-03-tivat
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-04-04-verige
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-04-04-verige
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-04-04-verige
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-05-01-sveti-ore-und-gospa-od-skrpjela
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-05-01-sveti-ore-und-gospa-od-skrpjela
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-05-01-sveti-ore-und-gospa-od-skrpjela
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-05-02-morinjski-zaliv-und-risan
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-05-02-morinjski-zaliv-und-risan
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-05-02-morinjski-zaliv-und-risan
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-05-03-kotorski-zaliv
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-05-03-kotorski-zaliv
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-05-03-kotorski-zaliv
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-05-04-kotor
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-05-04-kotor
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-05-04-kotor
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-06-01-zaliv-traste
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-06-01-zaliv-traste
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-06-01-zaliv-traste
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-06-02-rt-platamuni
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-06-02-rt-platamuni
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-06-02-rt-platamuni
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-06-03-uvala-jaz-und-uvala-trsteno
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-06-03-uvala-jaz-und-uvala-trsteno
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-06-03-uvala-jaz-und-uvala-trsteno
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-06-04-budva
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-06-04-budva
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-06-04-budva
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-06-05-sveti-nikola-und-sveti-stefan
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-06-05-sveti-nikola-und-sveti-stefan
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-06-05-sveti-nikola-und-sveti-stefan
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-06-06-petrovac
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-06-06-petrovac
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-06-06-petrovac
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-07-01-kueste-noerdlich-von-bar
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-07-01-kueste-noerdlich-von-bar
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-07-01-kueste-noerdlich-von-bar
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-07-02-barski-zaliv-und-bar
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-07-02-barski-zaliv-und-bar
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-07-02-barski-zaliv-und-bar
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-07-03-rt-mendre-und-ulcinj
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-07-03-rt-mendre-und-ulcinj
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-07-03-rt-mendre-und-ulcinj
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
+- kind: section
+  action: revoked
+  id: sec-07-04-ulcinj
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-07-04-ulcinj
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-07-04-ulcinj
+  at: '2026-12-08T10:20:33.715864+00:00'
+  by: chat
+  commit: 6dae29c4561282141c7a849b46dc1cc01e841fd0
+  note: 'Auftrag (Peter, 08.12.2026): Band Dubrovnik und Montenegro initialisieren und zur Veröffentlichung fertigmachen.'
