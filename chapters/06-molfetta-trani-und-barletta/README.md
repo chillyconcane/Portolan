@@ -15,8 +15,8 @@ Die Häfen nordwestlich von Bari beschreiben.
 | 6.1 | Santo Spirito und Giovinazzo | `approved` |
 | 6.2 | Molfetta | `approved` |
 | 6.3 | Bisceglie | `approved` |
-| 6.4 | Trani | `approved` |
-| 6.5 | Barletta | `approved` |
+| 6.4 | Trani | `revision` |
+| 6.5 | Barletta | `revision` |
 
 ## Kapitelstatus
 
