@@ -1427,3 +1427,66 @@ entries:
   by: chat
   commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
   note: 'Auftrag (Peter, 08.12.2026): Band Albanien initialisieren und veröffentlichungsfertig machen; neuer Abschnitt nach Gliederungsvorschlag.'
+- kind: image
+  id: img-08-02-shengjin-hafenplan
+  action: granted
+  at: '2026-12-08T19:34:57+00:00'
+  by: ploeffler
+  commit: f6654451114fb87008c499dd4e39471814f4c2a4
+  note: Bildfreigabe durch Peter im Projekt-Thread (08.12.2026, Entscheidungskarte „Alle 9 freigeben“) für diese Fassung (Ortsskizze im Ortsskizzen-Stil); sha256=281b2870b736900346c19dab6582a5a90a45d32e601f54cb5ab67d19546308a4
+- kind: image
+  id: img-08-04-durres-hafenplan
+  action: granted
+  at: '2026-12-08T19:34:57+00:00'
+  by: ploeffler
+  commit: f6654451114fb87008c499dd4e39471814f4c2a4
+  note: Bildfreigabe durch Peter im Projekt-Thread (08.12.2026, Entscheidungskarte „Alle 9 freigeben“) für diese Fassung (Ortsskizze im Ortsskizzen-Stil); sha256=6feef5e528670b83f0f42aff729b55d3f856d598c4c018ef250b25fefef53fbd
+- kind: image
+  id: img-08-06-gjiri-i-vlores-uebersicht
+  action: granted
+  at: '2026-12-08T19:34:57+00:00'
+  by: ploeffler
+  commit: f6654451114fb87008c499dd4e39471814f4c2a4
+  note: Bildfreigabe durch Peter im Projekt-Thread (08.12.2026, Entscheidungskarte „Alle 9 freigeben“) für diese Fassung (Ortsskizze im Ortsskizzen-Stil); sha256=f1ec10ee71b5badef7ec78b694d35c0e8f94283b35805648ddfa1e3db8441027
+- kind: image
+  id: img-08-07-karaburun-sazan-uebersicht
+  action: granted
+  at: '2026-12-08T19:34:57+00:00'
+  by: ploeffler
+  commit: f6654451114fb87008c499dd4e39471814f4c2a4
+  note: Bildfreigabe durch Peter im Projekt-Thread (08.12.2026, Entscheidungskarte „Alle 9 freigeben“) für diese Fassung (Ortsskizze im Ortsskizzen-Stil); sha256=14ffec59094e5375f2a04ba44d910bd71da118e82bf8a838afe0ed4b1f3560d6
+- kind: image
+  id: img-08-08-porto-palermo-hafenplan
+  action: granted
+  at: '2026-12-08T19:34:57+00:00'
+  by: ploeffler
+  commit: f6654451114fb87008c499dd4e39471814f4c2a4
+  note: Bildfreigabe durch Peter im Projekt-Thread (08.12.2026, Entscheidungskarte „Alle 9 freigeben“) für diese Fassung (Ortsskizze im Ortsskizzen-Stil); sha256=6aade3f4a2fe47a2290655f9364cdf855f5b8c1f249e92a6c61a0995b3e09cf4
+- kind: image
+  id: img-08-09-sarande-hafenplan
+  action: granted
+  at: '2026-12-08T19:34:57+00:00'
+  by: ploeffler
+  commit: f6654451114fb87008c499dd4e39471814f4c2a4
+  note: Bildfreigabe durch Peter im Projekt-Thread (08.12.2026, Entscheidungskarte „Alle 9 freigeben“) für diese Fassung (Ortsskizze im Ortsskizzen-Stil); sha256=9bb9133d64bf7578b72e08e06c3c0fea372d5f5a4a9ba736a463fb0c26dc483f
+- kind: image
+  id: img-08-09-ksamil-butrint-uebersicht
+  action: granted
+  at: '2026-12-08T19:34:57+00:00'
+  by: ploeffler
+  commit: f6654451114fb87008c499dd4e39471814f4c2a4
+  note: Bildfreigabe durch Peter im Projekt-Thread (08.12.2026, Entscheidungskarte „Alle 9 freigeben“) für diese Fassung (Ortsskizze im Ortsskizzen-Stil); sha256=1d39fd70a9c08c3a76f7b247ae4752768d03c80e6104e618c19b1e7cae1c810e
+- kind: image
+  id: img-08-09-nisis-peristerai-foto
+  action: granted
+  at: '2026-12-08T19:34:57+00:00'
+  by: ploeffler
+  commit: f6654451114fb87008c499dd4e39471814f4c2a4
+  note: Bildfreigabe durch Peter im Projekt-Thread (08.12.2026, Entscheidungskarte „Alle 9 freigeben“) für diese Fassung (freies Commons-Foto, CC BY-SA 3.0); sha256=c677d0ea54693fa209d4a971b3ae187934f04d1cebeb447f053fca13d746159b
+- kind: image
+  id: img-08-09-kerkira-vts-karte
+  action: granted
+  at: '2026-12-08T19:34:57+00:00'
+  by: ploeffler
+  commit: f6654451114fb87008c499dd4e39471814f4c2a4
+  note: Bildfreigabe durch Peter im Projekt-Thread (08.12.2026, Entscheidungskarte „Alle 9 freigeben“) für diese Fassung (NGA-Grafik, gemeinfrei); sha256=bf2a826c1c1ab2b9a67ec139be0ecfa6d1f5bb44ffea910dc028b9fb885f86f2

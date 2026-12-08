@@ -1,0 +1,24 @@
+id: img-08-07-karaburun-sazan-uebersicht
+section_id: sec-07-01-karaburun
+file: img-08-07-karaburun-sazan-uebersicht.png
+caption: Karaburun und Sazan mit dem Meeresnationalpark (Ortsskizze, Stand 2026, nicht zur Navigation)
+alt: Übersichtsskizze der Halbinsel Karaburun und der Insel Sazan mit Leuchtfeuern und der gestrichelten
+  Grenze des Meeresnationalparks Karaburun-Sazan nach OpenStreetMap
+status: approved
+ai_generated: false
+source: chat
+places:
+- pl-karaburun
+- pl-ishulli-i-sazanit
+- pl-kep-i-gjuhezes
+- pl-kep-i-karlovecit
+- pl-kepi-i-shen-vasilit
+- pl-porto-san-nicolo
+original_file: img-08-07-karaburun-sazan-uebersicht.png
+original_sha256: 14ffec59094e5375f2a04ba44d910bd71da118e82bf8a838afe0ed4b1f3560d6
+run: run-001
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil
+  neu gezeichnet; Grenze des Meeresnationalparks nach OSM-Relation 7712363
+width_px: 1784
+height_px: 2400
+width_pct: 100

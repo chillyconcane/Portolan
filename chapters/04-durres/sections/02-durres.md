@@ -37,6 +37,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Der Hafen von Durrës (41°19'N, 19°27'E) liegt dicht östlich von Kep i Durrësit hinter Wellenbrechern. Er ist der größte Hafen Albaniens und Handelszentrum für Tirana. Auffällig sind die Königsvilla, ein weißes Schloss dicht NO des Kaps über der Westseite der Stadt, und mehrere Schornsteine nördlich des Hafens.
 
+![](bild:img-08-04-durres-hafenplan)
+
 Die Durrës-Bank und die Talbot-Untiefe mit weniger als 4 m reichen bis etwa 2 sm südlich des Kaps. Schiffe laufen auf einem empfohlenen Weg ein, der zunächst nach NO in den Südteil der Bucht und dann nach NNE zum Hafen führt. Das betonnte Zufahrtsfahrwasser ist 2,1 sm lang; gemeldet sind 8,9 m, gebaggert wird nicht regelmäßig. Ein Leitfeuer (41°18,8'N, 19°28,0'E, Dir.Iso.W.R.G 2s, 7 m) zeigt Weiß zwischen 016°30' und 017°30', Grün zwischen 015° und 016°30', Rot zwischen 017°30' und 019°; dazu gehört eine Radarbake mit der Kennung D. Etwa 2 sm SSO des Kaps liegen an der Westseite des Fahrwassers mehrere Wracks, bezeichnet mit einer Leuchttonne. Zu Minen, Sperrgebieten und Seezeichen siehe 4.3.
 
 ### Hafen

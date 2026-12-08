@@ -1,0 +1,19 @@
+id: img-08-02-shengjin-hafenplan
+section_id: sec-02-03-shengjin
+file: img-08-02-shengjin-hafenplan.png
+caption: Shëngjin, Hafen und Molen (Ortsskizze, Stand 2026, nicht zur Navigation)
+alt: Ortsskizze von Shëngjin mit dem kleinen Hafen zwischen Süd- und Ostmole an der Drin-Bucht und zwei
+  Leuchtfeuern
+status: approved
+ai_generated: false
+source: chat
+places:
+- pl-shengjin
+original_file: img-08-02-shengjin-hafenplan.png
+original_sha256: 281b2870b736900346c19dab6582a5a90a45d32e601f54cb5ab67d19546308a4
+run: run-001
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil
+  neu gezeichnet
+width_px: 1784
+height_px: 1438
+width_pct: 100

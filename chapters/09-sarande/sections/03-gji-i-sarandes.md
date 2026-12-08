@@ -37,6 +37,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Der Gji i Sarandës (39°51'N, 20°00'E), eine kleine Bucht, öffnet sich zwischen Kep i Dentë, 5,2 sm NNE von Kep i Shkallës, und Kep i Ferrucit, 2 sm NNW. In der Buchtmitte ankert man auf 24 bis 31 m, Schlick und Sand, guter Haltegrund. Auf einem Hügel an der Ostseite der Bucht steht ein auffälliges Fort. Der Hafen ist gegen südliche Winde offen.
 
+![](bild:img-08-09-sarande-hafenplan)
+
 Das Feuerverzeichnis von November 2025 führt keinen eigenen Eintrag für den Hafen Sarandë. Unter Kep i Qefalit steht ein Feuer „SE. side“ (39°50,7'N, 20°01,3'E) Fl(4)W 12s, 37 m, 6 sm, auf einem runden Metallgerüst, das nach seiner Lage an der Südostseite der Bucht steht.
 
 ### Hafen

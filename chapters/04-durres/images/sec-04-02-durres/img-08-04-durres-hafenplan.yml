@@ -1,0 +1,21 @@
+id: img-08-04-durres-hafenplan
+section_id: sec-04-02-durres
+file: img-08-04-durres-hafenplan.png
+caption: Durrës, Kep i Durrësit und Handelshafen (Ortsskizze, Stand 2026, nicht zur Navigation)
+alt: Ortsskizze von Durrës mit Kep i Durrësit, dem Handelshafen zwischen Südmole und Ostwellenbrecher
+  und den Molenfeuern Fl R 5s und Fl G 5s
+status: approved
+ai_generated: false
+source: chat
+places:
+- pl-durres
+- pl-kep-i-durresit
+- pl-gji-i-durresit
+original_file: img-08-04-durres-hafenplan.png
+original_sha256: 6feef5e528670b83f0f42aff729b55d3f856d598c4c018ef250b25fefef53fbd
+run: run-001
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil
+  neu gezeichnet; Kennungen der Molenfeuer nach NGA Pub. 113 (2025)
+width_px: 1784
+height_px: 1537
+width_pct: 100

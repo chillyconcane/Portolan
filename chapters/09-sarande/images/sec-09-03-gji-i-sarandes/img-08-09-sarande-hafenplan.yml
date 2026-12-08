@@ -1,0 +1,20 @@
+id: img-08-09-sarande-hafenplan
+section_id: sec-09-03-gji-i-sarandes
+file: img-08-09-sarande-hafenplan.png
+caption: Sarandë und Gji i Sarandës (Ortsskizze, Stand 2026, nicht zur Navigation)
+alt: Ortsskizze der Bucht von Sarandë mit der Stadt und dem Fährhafen am Nordende und dem Feuer an der
+  Südostseite
+status: approved
+ai_generated: false
+source: chat
+places:
+- pl-sarande
+- pl-gji-i-sarandes
+original_file: img-08-09-sarande-hafenplan.png
+original_sha256: 9bb9133d64bf7578b72e08e06c3c0fea372d5f5a4a9ba736a463fb0c26dc483f
+run: run-001
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil
+  neu gezeichnet; Kennung des Feuers nach NGA Pub. 113 (2025)
+width_px: 1784
+height_px: 1543
+width_pct: 100
