@@ -243,6 +243,20 @@ references:
       - 6
   note: 'Gespeicherter Kartenausschnitt vom 06.12.2026, Zuordnung geprüft 07.12.2026.
     Berechneter Übersichtspunkt, keine Einfahrt. Lizenz: https://www.openstreetmap.org/copyright'
+- id: src-osm-openseamap-positionen-2026-12-08
+  type: dataset
+  title: 'OpenStreetMap/OpenSeaMap: Hafenfeuer, Seezeichen, Marinas, Buchten und Kaps Golf von Triest bis Medulin (Daten unter ODbL 1.0)'
+  author:
+  - literal: © OpenStreetMap-Mitwirkende
+  URL: https://map.openseamap.org/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Overpass-Abfrage (OSM-Stand 08.12.2026 15:27 UTC), Nominatim-Suche und Kartenablesung auf map.openseamap.org.
+    Geschätzte Punkte vor Hafeneinfahrten und Objektpunkte für 47 Orte; Einzelnachweise in research/positionen-einfahrt-2026-12-08/zuordnungen.yml.
+    Lizenz: https://www.openstreetmap.org/copyright'
 - id: src-marina21-nautica-direct-2026
   title: Marina Nautica Novigrad – Marina 21
   URL: https://marina21.com/en/marina-nautica-novigrad/
