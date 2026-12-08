@@ -1,0 +1,103 @@
+bericht: editorial/initialisierung-apulien-2026-12-08.md
+befunde:
+- id: b-001
+  abschnitt: book
+  art: fakt
+  schweregrad: wesentlich
+  befund: Sportboothäfen, Liegeplätze, Versorgung und Arbeitskanäle (Leuca, Tricase, Castro, Otranto, San Cataldo, Brindisi,
+    Villanova, Monopoli, Polignano, Mola di Bari, Bari, Santo Spirito, Giovinazzo, Molfetta, Bisceglie, Trani, Barletta, Manfredonia,
+    Mattinata) nur als Lücke im Lesetext; Betreiberangaben fehlen. Zweitquellen je Abschnitt (amtlich, ergänzend) noch nicht
+    durchgegangen.
+  richtung: 'Nachlauf mit Browser: Betreiberseiten und Capitanerie (Gallipoli, Otranto, Brindisi, Monopoli, Bari, Molfetta,
+    Barletta, Manfredonia); guardiacostiera.gov.it aus der Cloud gesperrt.'
+  status: offen
+- id: b-002
+  abschnitt: sec-03-03-porto-di-brindisi
+  art: fakt
+  schweregrad: wesentlich
+  befund: Regeln für Sportboote im Marinehafen Brindisi (Ordinanze der Capitaneria), Arbeitskanal des Hafenamts (früher UKW
+    12 tagsüber und 16, in Pub. 131 2025 nicht mehr) und Einklarieren an der Schengen-Außengrenze (Fähren nach Griechenland
+    und Albanien) nicht belegt.
+  richtung: 'Nachlauf: Capitaneria di porto Brindisi, Autorità di Sistema Portuale (adspmam.it); EU-Grundlagen np-20261207-eu-grundlagen.'
+  status: offen
+- id: b-003
+  abschnitt: sec-05-04-verkehrsregeln-stand-2011
+  art: fakt
+  schweregrad: mittel
+  befund: 'Bari VTS: früher UKW 14 und 16 im Text, Pub. 131 (2025) nennt nur Kanal 16 für die Meldungen; Arbeitskanal und
+    Grenzen des VTS-Gebiets nicht im Wortlaut der Verordnung geprüft.'
+  richtung: 'Nachlauf: Ordinanza der Capitaneria di porto Bari zum VTS.'
+  status: offen
+- id: b-004
+  abschnitt: sec-02-02-porto-di-otranto
+  art: fakt
+  schweregrad: mittel
+  befund: Arbeitskanal des Hafenamts Otranto (früher UKW 11 oder 16, Stand 2011) in Pub. 131 (2025) nicht mehr genannt; gestrichen.
+  richtung: 'Nachlauf: Ufficio circondariale marittimo Otranto.'
+  status: offen
+- id: b-005
+  abschnitt: sec-02-03-baia-di-alimini-bis-punta-san-cataldo
+  art: fakt
+  schweregrad: mittel
+  befund: Schießgebiet dicht nördlich der Punta San Cataldo di Lecce bis 5 sm vor der Küste steht in Pub. 131 (2025) nicht
+    mehr; im Lesetext gestrichen.
+  richtung: Seekarte und aktuelle Avvisi ai naviganti prüfen; bei Bestätigung wieder aufnehmen.
+  status: offen
+- id: b-006
+  abschnitt: sec-04-02-monopoli
+  art: fakt
+  schweregrad: mittel
+  befund: Mittelpunkt des Anker- und Fischereiverbotsgebiets (2 sm Radius) laut Pub. 131 (2025) 40°55,2'N, 18°19,7'E, rund
+    47 sm östlich von Monopoli; vermutlich Druckfehler. Im Lesetext als ungeklärt ausgewiesen.
+  richtung: An der Seekarte (IIM) oder der Ordinanza Monopoli prüfen und Lesetext berichtigen.
+  status: offen
+- id: b-007
+  abschnitt: sec-03-02-capo-cavallo
+  art: fakt
+  schweregrad: gering
+  befund: Pub. 113 Nr. 10812 'Cape Cavallo' (40°39,7'N, 18°02,3'E, Q.(3)W. 10s, 5 m) als Ansteuerungstonne der Secche di Capo
+    Cavallo zugeordnet (Kennung einer Ost-Kardinaltonne, Lage rund 2 sm NNE des Kaps).
+  richtung: An der Seekarte bestätigen.
+  status: offen
+- id: b-008
+  abschnitt: book
+  art: fakt
+  schweregrad: mittel
+  befund: 'Meeresschutzgebiete und Naturparks an der Küste nicht belegt: Area Marina Protetta Torre Guaceto (bei der Sperrzone
+    vor Brindisi, 3.1), Küste Otranto–Leuca, Gargano (7.4). Der frühere Satz, die Gargano-Küste in mindestens 1 sm Abstand
+    zu runden, verwies auf den Quellband und ist gestrichen.'
+  richtung: 'Nachlauf: Ministero dell''Ambiente (mase.gov.it, aus der Cloud gesperrt), Betreiber der Schutzgebiete.'
+  status: offen
+- id: b-009
+  abschnitt: sec-06-02-molfetta
+  art: fakt
+  schweregrad: gering
+  befund: Suche nach Sprengkörpern in den Hafenbecken nur mit Stand 2010 belegt; aktueller Stand offen.
+  richtung: 'Nachlauf: Capitaneria di porto Molfetta.'
+  status: offen
+- id: b-010
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: 'Auf den zugeordneten Quellseiten liegen 57 Bildobjekte; Abgleich mit der Bildqueue (Issue 265) und byte-gleiche
+    Sicherung stehen aus. Aus PR 561 offen: 2 Skizzen, 1 Foto; noch kein Bild im Band.'
+  richtung: Bildthread; Liste im Projektordner bandauszuege/apulien/bilder.yml.
+  status: offen
+- id: b-011
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: 11 Orte ohne Position im Ortsregister (Leuca, Porto Miggiano, Santa Cesarea Terme, Porto Badisco, Capo Gallo, Villanova,
+    Torre Canne, Giovinazzo, Ofanto, Zapponeta, Mattinata); Pub. 131 nennt für sie keine Koordinaten.
+  richtung: Korrekturlauf mit Seekarte oder OSM; confirmed setzt Peter.
+  status: offen
+- id: b-012
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: Das Quellenverzeichnis enthält 33 Quellen aus dem früheren Quellband, darunter Quellen ohne Bezug zu Apulien (Venedig,
+    Taranto, Navtex) und die überholten Ausgaben Pub. 131 und Pub. 113 von 2011; im Manuskript verwendet sind nach der Initialisierung
+    nur Pub. 131 (2025) und Pub. 113 (2025).
+  richtung: Quellenverzeichnis bereinigen, sobald der Nachlauf die amtlichen Zweitquellen ergänzt hat; nicht verwendete Einträge
+    entfernen.
+  status: offen

@@ -17,7 +17,7 @@ Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
 
 ## Kurzbeschreibung
 
-Molfetta, Trani, Barletta, Margherita di Savoia.
+Hafen Barletta: Landmarken und Feuer, Tiefen, Ankerplätze und Gefahren vor der Einfahrt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,16 +27,32 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachrecherche 08.12.2026:** Warnhinweise aus Pub. 131 (2025), 17.17, S. 433 ergänzt; sie standen bisher irrtümlich bei Trani (6.4). Bericht: `research/nachrecherche-adria-west-2026-12-08.md` (#1256).
 
+**Initialisierung 08.12.2026:** Abschnitt nach Themen am Ort gegliedert und neu gefasst. Nach Pub. 131 (2025) 17.17, S. 432–433 ergänzt: Kais 8 bis 8,5 m, Lotsenpflicht ab 500 BRZ, Ankergebiete A und B für die Handelsschifffahrt; Abwasserleitung berichtigt (sie beginnt 1,5 sm W des Hafens an der Küste). Feuer nach Pub. 113 (Nov. 2025) Nr. 10984 (Molo di Tramontana, L.Fl.(2)W. 12s, Feuerhöhe 36 m, 17 sm), 10988 (Fl.G. 4s, 12 m, 8 sm), 10996 (Diga di Levante, Fl.R. 4s, 12 m, 8 sm). QUELLE-PRÜFEN-Vermerk, Marker und Abschnittsquellenliste entfernt; Liegeplätze als Befund (Nachlauf). Keine Freigabe.
+
 ## Manuskript
 
-Der kleine Hafen Barletta (41°19'N, 16°17'E), 6,5 sm WNW von Trani, wird von zwei Wellenbrechern gebildet und gilt als der sicherste dieses Küstenabschnitts. [@src-nga-pub131-2025, Abschn. 17.17, S. 432–433; @src-nga-pub131-2025, Abschn. 17.16, S. 432]
+### Porto di Barletta
 
-- **Landmarken:** bei schlechter Sicht zuerst die gerade, weiße Straße nach Andria; ein Friedhof 1 sm westlich; der weißliche Campanile im Osten der Stadt, eine große Bastionsburg, eine große Kirchenkuppel und 44 m hohe Silos. Die Häuser sind nicht weiß getüncht. Leuchtfeuer auf einem 29 m hohen achteckigen Turm am Westwellenbrecher.
-- **Ankern:** westlich (Schlick und Sand, guter Haltegrund) oder östlich (Felsflecken) des Hafens; gut liegt man etwa 1 sm NW des Westwellenbrechers auf 8 m.
-- **Vorsicht:** Bis 1,5 sm nördlich der Einfahrt sind Ankern, Anhalten und Fischen verboten; eine Abwasserleitung führt bis 1,5 sm nach NNO. Gefährliche Wracks liegen etwa 2,2 sm N der Einfahrt und 4,2 sm ONO auf 20 m. Ein Seekabel quert die Einfahrt zwischen den Wellenbrechern. Die Seekarten können hier erheblich von Tiefen und Küstenverlauf abweichen. [@src-nga-pub131-2025, Abschn. 17.17, S. 433]
+Der kleine Hafen Barletta (41°19'N, 16°17'E), 6,5 sm WNW von Trani, wird von zwei Wellenbrechern gebildet. Er ist gegen schwere See geschützt und gilt als der sicherste Hafen dieses Küstenabschnitts.
 
-[QUELLE PRÜFEN: Marinas und Liegeplätze in Molfetta, Trani und Barletta] [@src-nga-pub131-2025, Abschn. 17.15, S. 431–432]
+#### Landmarken und Feuer
 
-### Quellen
+Bei schlechter Sicht sieht man zuerst die gerade, weiße Straße, die vom Hafen nach Süden ins 5,5 sm entfernte Andria führt. 1 sm westlich der Stadt liegt an der Küste ein auffälliger Friedhof. In der Stadt fallen der weißliche Campanile einer Kirche im Ostteil auf, östlich davon eine große Bastionsburg, 0,5 sm WSW des Campanile die große Kuppel einer Kirche und östlich der Burg mehrere Schornsteine. Am Hafen stehen 44 m hohe Silos. Anders als in den Nachbarorten sind die Häuser nicht weiß getüncht.
 
-- NGA, Pub. 131 (2011), 17.13 bis 17.17.
+Das Leuchtfeuer steht auf einem 29 m hohen achteckigen Turm an einem inneren Sporn des Westwellenbrechers (Molo di Tramontana). Es zeigt L Fl(2) W 12s, Feuerhöhe 36 m, Tragweite 17 sm. Die Molenköpfe zeigen Fl G 4s und Fl R 4s (Diga di Levante), Feuerhöhe jeweils 12 m, Tragweite 8 sm (alle Stand 2025).
+
+#### Tiefen und Regeln
+
+An den Kais innen an den Wellenbrechern sind 8 bis 8,5 m Wasser. Für Fahrzeuge über 500 BRZ besteht Lotsenpflicht. Das Hafenamt hört UKW-Kanal 16.
+
+#### Ankern
+
+Ankern kann man westlich oder östlich des Hafens. Westlich hält Schlick und Sand gut, östlich liegen Felsflecken. Ein guter Platz ist etwa 1 sm NW des Westwellenbrechers auf 8 m. Nordöstlich von Barletta liegen zwei Ankergebiete mit je 1 sm Radius für die Handelsschifffahrt.
+
+#### Gefahren
+
+Bis 1,5 sm nördlich der Einfahrt sind Ankern, Anhalten und Fischen verboten. Von einem Punkt der Küste 1,5 sm westlich des Hafens führt eine Abwasserleitung bis 1,5 sm nach NNE. Gefährliche Wracks liegen etwa 2,2 sm nördlich der Einfahrt und 4,2 sm ENE des Hafens auf 20 m. Zwischen den Wellenbrechern quert ein Stromkabel die Einfahrt.
+
+Tiefen und Küstenverlauf können hier erheblich von der Seekarte abweichen. Felsen und Untiefen sind möglicherweise nicht oder ungenau eingetragen.
+
+Für Liegeplätze von Yachten und die Versorgung liegen für diesen Stand keine belegten Angaben vor.

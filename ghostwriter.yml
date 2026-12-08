@@ -68,6 +68,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-santa-maria-di-leuca-und-castro
     title: Santa Maria di Leuca und Castro
@@ -143,7 +148,7 @@ structure:
       title: Wind und Strom
       path: chapters/05-bari/sections/03-wind-und-strom.md
     - id: sec-05-04-verkehrsregeln-stand-2011
-      title: Verkehrsregeln (Stand 2011)
+      title: Verkehrsregeln
       path: chapters/05-bari/sections/04-verkehrsregeln-stand-2011.md
     - id: sec-05-05-ankern-und-gefahren
       title: Ankern und Gefahren

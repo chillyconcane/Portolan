@@ -2,11 +2,11 @@
 id: sec-07-04-manfredonia-bis-testa-del-gargano
 number: '7.4'
 title: Manfredonia bis Testa del Gargano
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 7.4 Manfredonia bis Testa del Gargano
@@ -17,7 +17,7 @@ Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
 
 ## Kurzbeschreibung
 
-Golfo di Manfredonia, Hafen Manfredonia, Punta Grugno.
+Steilküste des Gargano von Manfredonia über Mattinata und Torre Proposti bis zur Testa del Gargano.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,17 +25,26 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 17.21, S. 434–436. Zahlen, Wind- und Funkangaben: 5 von 5 in der Quelle bestätigt. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
+**Initialisierung 08.12.2026:** Abschnitt nach Orten gegliedert und neu gefasst. Feuer nach Pub. 113 (Nov. 2025) Nr. 11032 (Mattinata, Punta Agnuli, F.G., 8 m, 3 sm) und 11036 (Torre Proposti, Fl.W. 5s, Feuerhöhe 62 m, 15 sm, Bauwerk 21,9 m). Belege: Pub. 131 (2025) 17.21, S. 434 (Punta Grugno, Mattinata mit Punta Agnuli, Torre Proposti 22 m mit Hotelanlage, Küste bis Testa del Gargano, Türme nördlich davon). Der Satz „in mindestens 1 sm Abstand runden (siehe 1.5 und 4.1)“ verwies auf den Quellband und steht so nicht in der Ausgabe 2025; gestrichen. QUELLE-PRÜFEN-Vermerk, Marker und Abschnittsquellenliste entfernt; Liegeplätze und Schutzgebiet als Befund (Nachlauf). Keine Freigabe.
+
 ## Manuskript
 
-- **Punta Grugno** (41°42'N, 16°04'E), 7,5 sm NO von Manfredonia, fällt steil ab. 1 sm NNE liegt Mattinata mit einem kleinen Fischer- und Sportboothafen. [@src-nga-pub131-2025, Abschn. 17.21, S. 434–436]
-- **Torre Proposti** (41°47'N, 16°12'E), ein weißes Gebäude mit gedrungenem Eckturm auf massivem rötlichem Sockel, steht 7,8 sm NO von Punta Grugno auf einem steilen Vorgebirge und trägt ein Leuchtfeuer.
-- Zwischen Torre Proposti und der Testa del Gargano, 2,5 sm nördlich, ist die Küste von vielen Buchten mit Unterwasserfelsen und dicht vorgelagerten Inselchen zerschnitten.
-- **Testa del Gargano** (41°50'N, 16°12'E), das Nordostende des Golfs, ist steil, felsig und von Felsen gesäumt, mit Resten eines alten Turms.
+### Punta Grugno
 
-Die Küste des Gargano ist in mindestens 1 sm Abstand zu runden (siehe 1.5 und 4.1).
+Punta Grugno (41°42'N, 16°04'E), 7,5 sm NE von Manfredonia, fällt steil zum Meer ab.
 
-[QUELLE PRÜFEN: Marina und Liegeplätze in Manfredonia und Mattinata, Meeresschutzgebiet und Grotten an der Gargano-Küste]
+### Mattinata
 
-### Quellen
+1 sm NNE der Punta Grugno liegt vor der Küste der kleine Fischer- und Sportboothafen Mattinata. Dicht nordöstlich des Hafens stehen auf der Punta Agnuli ein stillgelegter Leuchtturm und ein einzelnes Gebäude; dort zeigt ein Feuer F G, Feuerhöhe 8 m, Tragweite 3 sm (Stand 2025).
 
-- NGA, Pub. 131 (2011), 17.18 bis 17.22 und 18.1.
+Für Liegeplätze und Versorgung in Mattinata liegen für diesen Stand keine belegten Angaben vor.
+
+### Torre Proposti
+
+Torre Proposti (41°47'N, 16°12'E), 7,8 sm NE der Punta Grugno, steht auf einem steilen Vorgebirge: ein weißes Gebäude mit gedrungenem Eckturm auf massivem rötlichem Sockel, 22 m hoch. Das Feuer auf dem Turm zeigt Fl W 5s, Feuerhöhe 62 m, Tragweite 15 sm (Stand 2025). Etwa 3 sm SW des Turms soll eine auffällige Hotelanlage stehen.
+
+Zwischen Torre Proposti und der Testa del Gargano, 2,5 sm nördlich, ist die Küste von vielen kleinen Buchten mit Unterwasserfelsen und dicht vorgelagerten Inselchen zerschnitten.
+
+### Testa del Gargano
+
+Die Testa del Gargano (41°50'N, 16°12'E) bildet das Nordostende des Golfs. Sie ist steil und felsig, von einigen Felsen gesäumt und trägt die Reste eines alten Turms. Nördlich davon stehen mehrere auffällige Türme an einer von Felsen gesäumten Küste.

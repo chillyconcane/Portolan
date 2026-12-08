@@ -1,0 +1,617 @@
+date: '2026-12-08'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer desselben Abschnitts.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 45
+  uebereinstimmend: 5
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 2
+  anderes_feuer: 2
+  nur_name: 36
+befunde:
+- id: fa-01
+  ort: CROTONE / Porto Vecchio, 38 meters from breakwater, head
+  nr: '10604'
+  abschnitt: sec-05-05-ankern-und-gefahren
+  liste:
+    kennung: Fl.(2)G. 5s
+    position: 39°04,6′N 17°08,2′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-02
+  ort: CROTONE / Foraneo, mole, head
+  nr: '10620'
+  abschnitt: sec-05-05-ankern-und-gefahren
+  liste:
+    kennung: Fl.R. 5s
+    position: 39°05,8′N 17°07,6′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 26, 750 m; Liste: Feuerhöhe 11 m, Bauwerk 7.0 m'
+- id: fa-03
+  ort: Capo Santa Maria di Leuca
+  nr: '10780'
+  abschnitt: sec-01-02-capo-santa-maria-di-leuca
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 39°47,7′N 18°22,1′E
+    feuerhoehe_m: 102
+    bauwerkshoehe_m: 48.5
+    tragweite_sm: 24
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-04
+  ort: Capo Santa Maria di Leuca
+  nr: '10780'
+  abschnitt: sec-01-03-kueste-bis-castro
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 39°47,7′N 18°22,1′E
+    feuerhoehe_m: 102
+    bauwerkshoehe_m: 48.5
+    tragweite_sm: 24
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-05
+  ort: Tricase, outer mole, head
+  nr: '10784'
+  abschnitt: sec-01-03-kueste-bis-castro
+  liste:
+    kennung: Iso.G. 2s
+    position: 39°55,9′N 18°23,8′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 99 m; Liste: Feuerhöhe 10 m, Bauwerk 6.1 m'
+- id: fa-06
+  ort: Castro, outer mole, head
+  nr: '10786'
+  abschnitt: sec-01-03-kueste-bis-castro
+  liste:
+    kennung: Fl.R. 3s
+    position: 40°00,0′N 18°25,7′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 99 m; Liste: Feuerhöhe 6 m, Bauwerk ? m'
+- id: fa-07
+  ort: Capo d'Otranto
+  nr: '10788'
+  abschnitt: sec-01-03-kueste-bis-castro
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°06,4′N 18°31,2′E
+    feuerhoehe_m: 60
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 18
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-08
+  ort: Capo d'Otranto
+  nr: '10788'
+  abschnitt: sec-02-01-capo-d-otranto
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°06,4′N 18°31,2′E
+    feuerhoehe_m: 60
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 18
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-09
+  ort: Capo d'Otranto
+  nr: '10788'
+  abschnitt: sec-02-02-porto-di-otranto
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°06,4′N 18°31,2′E
+    feuerhoehe_m: 60
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 18
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-10
+  ort: Capo d'Otranto
+  nr: '10788'
+  abschnitt: sec-02-03-baia-di-alimini-bis-punta-san-cataldo
+  liste:
+    kennung: Fl.W. 5s
+    position: 40°06,4′N 18°31,2′E
+    feuerhoehe_m: 60
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 18
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-11
+  ort: Otranto, Punta Craul, N. of port
+  nr: '10792'
+  abschnitt: sec-01-03-kueste-bis-castro
+  liste:
+    kennung: Fl.(3)W.R. 10s
+    position: 40°09,2′N 18°29,6′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-12
+  ort: Otranto, Punta Craul, N. of port
+  nr: '10792'
+  abschnitt: sec-02-01-capo-d-otranto
+  liste:
+    kennung: Fl.(3)W.R. 10s
+    position: 40°09,2′N 18°29,6′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-13
+  ort: Otranto, Punta Craul, N. of port
+  nr: '10792'
+  abschnitt: sec-02-02-porto-di-otranto
+  liste:
+    kennung: Fl.(3)W.R. 10s
+    position: 40°09,2′N 18°29,6′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: null
+  text_kennung:
+  - Fl(3) WR 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 12, 9,4 m; Liste: Feuerhöhe 12 m, Bauwerk 9.1 m'
+- id: fa-14
+  ort: Otranto, Punta Craul, N. of port
+  nr: '10792'
+  abschnitt: sec-02-03-baia-di-alimini-bis-punta-san-cataldo
+  liste:
+    kennung: Fl.(3)W.R. 10s
+    position: 40°09,2′N 18°29,6′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 9.1
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-15
+  ort: GALLIPOLI / Punta San Nicola, mole, head
+  nr: '10796'
+  abschnitt: sec-02-02-porto-di-otranto
+  liste:
+    kennung: Fl.R. 3s
+    position: 40°08,9′N 18°29,7′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 8
+  text_kennung:
+  - Fl R 3s
+  - Fl(3) WR 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 12, 260, 5,8 m; Liste: Feuerhöhe 11 m, Bauwerk 6.1 m'
+- id: fa-16
+  ort: Torre Sant' Andrea
+  nr: '10800'
+  abschnitt: sec-02-03-baia-di-alimini-bis-punta-san-cataldo
+  liste:
+    kennung: Fl.(2)W.R. 7s
+    position: 40°15,3′N 18°26,7′E
+    feuerhoehe_m: 24
+    bauwerkshoehe_m: 15.8
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-17
+  ort: Punta San Cataldo di Lecce
+  nr: '10808'
+  abschnitt: sec-02-03-baia-di-alimini-bis-punta-san-cataldo
+  liste:
+    kennung: L.Fl.W. 5s
+    position: 40°23,4′N 18°18,5′E
+    feuerhoehe_m: 25
+    bauwerkshoehe_m: 23.5
+    tragweite_sm: 16
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-18
+  ort: Punta San Cataldo di Lecce
+  nr: '10808'
+  abschnitt: sec-03-01-kueste-vor-brindisi
+  liste:
+    kennung: L.Fl.W. 5s
+    position: 40°23,4′N 18°18,5′E
+    feuerhoehe_m: 25
+    bauwerkshoehe_m: 23.5
+    tragweite_sm: 16
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-19
+  ort: Punta San Cataldo di Lecce
+  nr: '10808'
+  abschnitt: sec-05-02-ansteuerung
+  liste:
+    kennung: L.Fl.W. 5s
+    position: 40°23,4′N 18°18,5′E
+    feuerhoehe_m: 25
+    bauwerkshoehe_m: 23.5
+    tragweite_sm: 16
+  text_kennung:
+  - Fl G 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 11, 12, 62 m; Liste: Feuerhöhe 25 m, Bauwerk 23.5 m'
+- id: fa-20
+  ort: BRINDISI / Cape Cavallo
+  nr: '10812'
+  abschnitt: sec-03-02-capo-cavallo
+  liste:
+    kennung: Q.(3)W. 10s
+    position: 40°39,7′N 18°02,3′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 9,8 m; Liste: Feuerhöhe 5 m, Bauwerk ? m'
+- id: fa-21
+  ort: BRINDISI / Brindisi-Casale AVIATION LIGHT
+  nr: '10822'
+  abschnitt: sec-03-01-kueste-vor-brindisi
+  liste:
+    kennung: Al.Fl.W.G. 17s
+    position: 40°39,1′N 17°56,6′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-22
+  ort: BRINDISI / Brindisi-Casale AVIATION LIGHT
+  nr: '10822'
+  abschnitt: sec-03-02-capo-cavallo
+  liste:
+    kennung: Al.Fl.W.G. 17s
+    position: 40°39,1′N 17°56,6′E
+    feuerhoehe_m: 18
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-23
+  ort: Torre Canne
+  nr: '10856'
+  abschnitt: sec-04-01-torre-canne-und-villanova
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 40°50,4′N 17°28,2′E
+    feuerhoehe_m: 35
+    bauwerkshoehe_m: 31.7
+    tragweite_sm: 16
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-24
+  ort: Monopoli, Molo Margherita, head
+  nr: '10868'
+  abschnitt: sec-04-01-torre-canne-und-villanova
+  liste:
+    kennung: Fl.R. 3s
+    position: 40°57,4′N 17°18,4′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: 14.9
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-25
+  ort: Monopoli, Molo Margherita, head
+  nr: '10868'
+  abschnitt: sec-04-02-monopoli
+  liste:
+    kennung: Fl.R. 3s
+    position: 40°57,4′N 17°18,4′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: 14.9
+    tragweite_sm: 8
+  text_kennung:
+  - Fl R 3s
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 13, 15 m; Liste: Feuerhöhe 15 m, Bauwerk 14.9 m'
+- id: fa-26
+  ort: Monopoli, Molo Margherita, head
+  nr: '10868'
+  abschnitt: sec-04-03-polignano-a-mare
+  liste:
+    kennung: Fl.R. 3s
+    position: 40°57,4′N 17°18,4′E
+    feuerhoehe_m: 15
+    bauwerkshoehe_m: 14.9
+    tragweite_sm: 8
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-27
+  ort: BRINDISI / Punta San Cataldo
+  nr: '10892'
+  abschnitt: sec-05-02-ansteuerung
+  liste:
+    kennung: Fl.(3)W. 20s
+    position: 41°08,3′N 16°50,7′E
+    feuerhoehe_m: 66
+    bauwerkshoehe_m: 61.9
+    tragweite_sm: 24
+  text_kennung:
+  - Fl G 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 11, 12, 62 m; Liste: Feuerhöhe 66 m, Bauwerk 61.9 m'
+- id: fa-28
+  ort: BRINDISI / Nuovo Molo Foraneo, 5th arm, head
+  nr: '10896'
+  abschnitt: sec-05-05-ankern-und-gefahren
+  liste:
+    kennung: Fl.R. 3s
+    position: 41°08,8′N 16°50,9′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 26, 750 m; Liste: Feuerhöhe 12 m, Bauwerk 6.1 m'
+- id: fa-29
+  ort: BRINDISI / Nuovo Molo Foraneo, 3rd arm, head
+  nr: '10900'
+  abschnitt: sec-05-05-ankern-und-gefahren
+  liste:
+    kennung: Fl.R. 5s
+    position: 41°08,6′N 16°51,3′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 26, 750 m; Liste: Feuerhöhe 5 m, Bauwerk 4.0 m'
+- id: fa-30
+  ort: BRINDISI / Molo San Cataldo, head
+  nr: '10908'
+  abschnitt: sec-05-02-ansteuerung
+  liste:
+    kennung: Fl.G. 3s
+    position: 41°08,2′N 16°50,9′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 7
+  text_kennung:
+  - Fl G 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 12, 62 m; Liste: Feuerhöhe 11 m, Bauwerk 7.9 m'
+- id: fa-31
+  ort: BRINDISI / Vecchio Molo Foraneo, head
+  nr: '10920'
+  abschnitt: sec-05-01-ueberblick
+  liste:
+    kennung: 2 F.R. (vert.)
+    position: 41°08,2′N 16°51,7′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-32
+  ort: BRINDISI / Vecchio Molo Foraneo, head
+  nr: '10920'
+  abschnitt: sec-05-05-ankern-und-gefahren
+  liste:
+    kennung: 2 F.R. (vert.)
+    position: 41°08,2′N 16°51,7′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 26, 750 m; Liste: Feuerhöhe 11 m, Bauwerk 4.0 m'
+- id: fa-33
+  ort: Santo Spirito, entrance, N. side
+  nr: '10936'
+  abschnitt: sec-06-01-santo-spirito-und-giovinazzo
+  liste:
+    kennung: 2 F.G. (vert.)
+    position: 41°10,0′N 16°45,1′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-34
+  ort: Giovinazzo, W. breakwater
+  nr: '10944'
+  abschnitt: sec-06-01-santo-spirito-und-giovinazzo
+  liste:
+    kennung: F.G.
+    position: 41°11,4′N 16°40,4′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-35
+  ort: Giovinazzo, W. breakwater
+  nr: '10944'
+  abschnitt: sec-06-02-molfetta
+  liste:
+    kennung: F.G.
+    position: 41°11,4′N 16°40,4′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-36
+  ort: Molfetta
+  nr: '10952'
+  abschnitt: sec-06-02-molfetta
+  liste:
+    kennung: Iso.W. 6s
+    position: 41°12,5′N 16°35,6′E
+    feuerhoehe_m: 22
+    bauwerkshoehe_m: 18.6
+    tragweite_sm: 16
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-37
+  ort: Molfetta
+  nr: '10952'
+  abschnitt: sec-06-03-bisceglie
+  liste:
+    kennung: Iso.W. 6s
+    position: 41°12,5′N 16°35,6′E
+    feuerhoehe_m: 22
+    bauwerkshoehe_m: 18.6
+    tragweite_sm: 16
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-38
+  ort: BRINDISI / Molo Foraneo, head
+  nr: '10956'
+  abschnitt: sec-05-05-ankern-und-gefahren
+  liste:
+    kennung: Fl.R. 5s
+    position: 41°12,7′N 16°35,5′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 10.4
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 26, 750 m; Liste: Feuerhöhe 12 m, Bauwerk 10.4 m'
+- id: fa-39
+  ort: Bisceglie, W. mole, head
+  nr: '10968'
+  abschnitt: sec-06-03-bisceglie
+  liste:
+    kennung: Fl.R. 3s
+    position: 41°14,7′N 16°30,4′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 8
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-40
+  ort: Margherita de Savoia, outer mole, head
+  nr: '11000'
+  abschnitt: sec-07-02-margherita-di-savoia-bis-zapponeta
+  liste:
+    kennung: Fl.R. 5s
+    position: 41°23,4′N 16°08,2′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-41
+  ort: Manfredonia
+  nr: '11012'
+  abschnitt: sec-07-01-golfo-di-manfredonia
+  liste:
+    kennung: Fl.W. 5s
+    position: 41°37,7′N 15°55,4′E
+    feuerhoehe_m: 20
+    bauwerkshoehe_m: 18.3
+    tragweite_sm: 23
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-42
+  ort: Manfredonia
+  nr: '11012'
+  abschnitt: sec-07-03-manfredonia
+  liste:
+    kennung: Fl.W. 5s
+    position: 41°37,7′N 15°55,4′E
+    feuerhoehe_m: 20
+    bauwerkshoehe_m: 18.3
+    tragweite_sm: 23
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-43
+  ort: Manfredonia
+  nr: '11012'
+  abschnitt: sec-07-04-manfredonia-bis-testa-del-gargano
+  liste:
+    kennung: Fl.W. 5s
+    position: 41°37,7′N 15°55,4′E
+    feuerhoehe_m: 20
+    bauwerkshoehe_m: 18.3
+    tragweite_sm: 23
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-44
+  ort: Mattinata, on Punta Agnuli
+  nr: '11032'
+  abschnitt: sec-07-04-manfredonia-bis-testa-del-gargano
+  liste:
+    kennung: F.G.
+    position: 41°42,6′N 16°04,8′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 5.8
+    tragweite_sm: 3
+  text_kennung:
+  - F G
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 8 m; Liste: Feuerhöhe 8 m, Bauwerk 5.8 m'
+- id: fa-45
+  ort: Torre Proposti
+  nr: '11036'
+  abschnitt: sec-07-04-manfredonia-bis-testa-del-gargano
+  liste:
+    kennung: Fl.W. 5s
+    position: 41°46,9′N 16°11,5′E
+    feuerhoehe_m: 62
+    bauwerkshoehe_m: 21.9
+    tragweite_sm: 15
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 22 m; Liste: Feuerhöhe 62 m, Bauwerk 21.9 m'

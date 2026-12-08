@@ -12,10 +12,10 @@ Die Küste zwischen Brindisi und Bari beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Torre Canne und Villanova | `approved` |
+| 4.1 | Torre Canne und Villanova | `revision` |
 | 4.2 | Monopoli | `revision` |
-| 4.3 | Polignano a Mare | `approved` |
-| 4.4 | Mola di Bari | `approved` |
+| 4.3 | Polignano a Mare | `revision` |
+| 4.4 | Mola di Bari | `revision` |
 
 ## Kapitelstatus
 

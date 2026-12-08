@@ -12,9 +12,9 @@ Otranto und die Straße von Otranto beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Capo d'Otranto | `approved` |
-| 2.2 | Porto di Otranto | `approved` |
-| 2.3 | Baia di Alimini bis Punta San Cataldo | `approved` |
+| 2.1 | Capo d'Otranto | `revision` |
+| 2.2 | Porto di Otranto | `revision` |
+| 2.3 | Baia di Alimini bis Punta San Cataldo | `revision` |
 
 ## Kapitelstatus
 

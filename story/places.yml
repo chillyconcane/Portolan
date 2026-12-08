@@ -1,5 +1,3 @@
-# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen;
-# Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm). Keine Positionen für Inseln, Kanäle, Buchten und Regionen.
 places:
 - id: pl-capo-santa-maria-di-leuca
   name: Capo Santa Maria di Leuca
@@ -31,13 +29,20 @@ places:
   kind: Bucht
   sections:
   - sec-02-03-baia-di-alimini-bis-punta-san-cataldo
+  position:
+    lat: 40.2
+    lon: 18.46667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 17.5, S. 421, PDF-S. 426: 40°12''N., 18°28''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-punta-san-cataldo
-  name: Punta San Cataldo
+  name: Punta San Cataldo di Lecce
   kind: Kap
   sections:
   - sec-02-03-baia-di-alimini-bis-punta-san-cataldo
   - sec-03-01-kueste-vor-brindisi
-  - sec-05-02-ansteuerung
   position:
     lat: 40.38333
     lon: 18.3
@@ -162,6 +167,14 @@ places:
   kind: Golf
   sections:
   - sec-07-01-golfo-di-manfredonia
+  position:
+    lat: 41.5
+    lon: 16.16667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 17.18, S. 433, PDF-S. 438: 41°30''N., 16°10''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-margherita-di-savoia
   name: Margherita di Savoia
   kind: Ort
@@ -211,3 +224,192 @@ places:
     accuracy_unit: sm
     source: text
     note: 'NGA Pub. 131 (19. Aufl. 2025) Abschn. 17.21, S. 434, PDF-S. 439: 41°50''N, 16°12''E; Quellenabgleich 05.12.2026'
+- id: pl-leuca
+  name: Leuca
+  kind: Ort
+  sections:
+  - sec-01-02-capo-santa-maria-di-leuca
+- id: pl-porto-di-tricase
+  name: Porto di Tricase
+  kind: Hafen
+  sections:
+  - sec-01-03-kueste-bis-castro
+  position:
+    lat: 39.93333
+    lon: 18.4
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 17.2, S. 420, PDF-S. 425: 39°56''N., 18°24''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
+- id: pl-porto-miggiano
+  name: Porto Miggiano
+  kind: Hafen
+  sections:
+  - sec-01-03-kueste-bis-castro
+- id: pl-santa-cesarea-terme
+  name: Santa Cesarea Terme
+  kind: Ort
+  sections:
+  - sec-01-03-kueste-bis-castro
+- id: pl-porto-badisco
+  name: Porto Badisco
+  kind: Bucht
+  sections:
+  - sec-01-03-kueste-bis-castro
+- id: pl-capo-d-otranto
+  name: Capo d'Otranto
+  kind: Kap
+  sections:
+  - sec-02-01-capo-d-otranto
+  position:
+    lat: 40.1
+    lon: 18.51667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 17.3, S. 420, PDF-S. 425: 40°06''N., 18°31''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
+- id: pl-porto-di-otranto
+  name: Porto di Otranto
+  kind: Hafen
+  sections:
+  - sec-02-02-porto-di-otranto
+  position:
+    lat: 40.15
+    lon: 18.5
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 17.4, S. 420, PDF-S. 425: 40°09''N., 18°30''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
+- id: pl-torre-sant-andrea
+  name: Torre Sant'Andrea
+  kind: Turm
+  sections:
+  - sec-02-03-baia-di-alimini-bis-punta-san-cataldo
+  position:
+    lat: 40.25
+    lon: 18.45
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 17.5, S. 421, PDF-S. 426: 40°15''N., 18°27''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
+- id: pl-capo-cavallo
+  name: Capo Cavallo
+  kind: Kap
+  sections:
+  - sec-03-02-capo-cavallo
+  position:
+    lat: 40.63333
+    lon: 18.01667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 17.7, S. 422, PDF-S. 427: 40°38''N., 18°01''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
+- id: pl-porto-di-brindisi
+  name: Porto di Brindisi
+  kind: Hafen
+  sections:
+  - sec-03-03-porto-di-brindisi
+  position:
+    lat: 40.65
+    lon: 17.98333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 17.8, S. 422, PDF-S. 427: 40°39''N., 17°59''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
+- id: pl-capo-gallo
+  name: Capo Gallo
+  kind: Kap
+  sections:
+  - sec-03-03-porto-di-brindisi
+- id: pl-villanova
+  name: Villanova
+  kind: Ort
+  sections:
+  - sec-04-01-torre-canne-und-villanova
+- id: pl-torre-canne
+  name: Torre Canne
+  kind: Turm
+  sections:
+  - sec-04-01-torre-canne-und-villanova
+- id: pl-monopoli
+  name: Monopoli
+  kind: Hafen
+  sections:
+  - sec-04-02-monopoli
+  position:
+    lat: 40.95
+    lon: 17.3
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 17.9, S. 426, PDF-S. 431: 40°57''N., 17°18''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
+- id: pl-porto-di-bari
+  name: Porto di Bari
+  kind: Hafen
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-ansteuerung
+  - sec-05-03-wind-und-strom
+  - sec-05-04-verkehrsregeln-stand-2011
+  - sec-05-05-ankern-und-gefahren
+  position:
+    lat: 41.13333
+    lon: 16.86667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 17.12, S. 427, PDF-S. 432: 41°08''N., 16°52''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
+- id: pl-giovinazzo
+  name: Giovinazzo
+  kind: Ort
+  sections:
+  - sec-06-01-santo-spirito-und-giovinazzo
+- id: pl-porto-di-barletta
+  name: Porto di Barletta
+  kind: Hafen
+  sections:
+  - sec-06-05-barletta
+  position:
+    lat: 41.31667
+    lon: 16.28333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 17.17, S. 432, PDF-S. 437: 41°19''N., 16°17''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
+- id: pl-ofanto
+  name: Ofanto
+  kind: Fluss
+  sections:
+  - sec-07-01-golfo-di-manfredonia
+- id: pl-zapponeta
+  name: Zapponeta
+  kind: Ort
+  sections:
+  - sec-07-02-margherita-di-savoia-bis-zapponeta
+- id: pl-manfredonia
+  name: Manfredonia
+  kind: Hafen
+  sections:
+  - sec-07-03-manfredonia
+  position:
+    lat: 41.61667
+    lon: 15.91667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 17.20, S. 433, PDF-S. 438: 41°37''N., 15°55''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
+- id: pl-mattinata
+  name: Mattinata
+  kind: Hafen
+  sections:
+  - sec-07-04-manfredonia-bis-testa-del-gargano

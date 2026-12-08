@@ -2,11 +2,11 @@
 id: sec-04-04-mola-di-bari
 number: '4.4'
 title: Mola di Bari
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 4.4 Mola di Bari
@@ -17,7 +17,7 @@ Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
 
 ## Kurzbeschreibung
 
-Torre Specchiolla, Monopoli, Polignano, Mola di Bari.
+Hafen Mola di Bari mit Ankerplatz und Fischzucht, Küste bis Bari.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,14 +27,18 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachrecherche 08.12.2026:** UKW 16, Fahrzeuge bis 50 m und 3,5 m Tiefgang in Pub. 131 (2025), 17.11, S. 426 bestätigt. Bericht: `research/nachrecherche-adria-west-2026-12-08.md` (#1256).
 
+**Initialisierung 08.12.2026:** Abschnitt neu gefasst. Feuer nach Pub. 113 (Nov. 2025) Nr. 10876 (Wellenbrecher, Fl.G. 3s, 14 m, 7 sm), 10880 (Ostmole, Fl.R. 3s, 14 m, 8 sm; in der Liste unter BRINDISI geführt), 10884 und 10886 (Cala Portecchia, F.R. und F.G., 8 m, 7 sm). Belege: Pub. 131 (2025) 17.11, S. 426–427 (Hafen, Landmarken, 50 m und 3,5 m, UKW 16, Ankerplatz, Fischzucht); 17.10, S. 426 (Küste bis Bari, Motel). Der Auszug ordnete 17.11 dem Abschnitt 5.1 zu. QUELLE-PRÜFEN-Vermerk, Marker und Abschnittsquellenliste entfernt. Keine Freigabe.
+
 ## Manuskript
 
-Der kleine Hafen Mola di Bari (41°03'N, 17°06'E), 11 sm OSO von Bari, ist durch Molen geschützt und für kleine Fahrzeuge bis 50 m Länge und 3,5 m Tiefgang zugänglich. Landmarken von O nach W: ein Fabrikschornstein am Strand, drei Glockentürme und die Kuppel der Kathedrale. Bei gutem Wetter ankert man etwa 1 sm vor dem Hafen auf 10 m, fester Schlick. 1,3 sm östlich liegt eine mit Tonnen bezeichnete Fischzucht; innerhalb von 0,3 sm sind Ankern, Fischen und Anhalten verboten. Der Hafen hört nach der Vorlage UKW-Kanal 16 ab (Stand 2011).
+### Mola di Bari
 
-Zwischen Mola di Bari und Bari, 11 sm WNW, stehen viele Türme und Häuser an der Küste; ein siebenstöckiges Motel 3 sm WNW von Mola ist sehr auffällig.
+Der kleine Hafen Mola di Bari (41°03'N, 17°06'E) liegt 11 sm ESE von Bari und ist durch Molen geschützt. Er ist für kleine Fahrzeuge bis 50 m Länge und 3,5 m Tiefgang zugänglich und hört UKW-Kanal 16.
 
-[QUELLE PRÜFEN: Marinas und Liegeplätze in Monopoli, Polignano und Mola di Bari] [@src-nga-pub131-2025, Abschn. 17.10, S. 426]
+Von Ost nach West fallen ein Fabrikschornstein am Strand, drei Glockentürme und die Kuppel der Kathedrale auf. Der Kopf des Wellenbrechers zeigt Fl G 3s, Feuerhöhe 14 m, Tragweite 7 sm, der Kopf der Ostmole Fl R 3s, Feuerhöhe 14 m, Tragweite 8 sm (Stand 2025). Dicht westlich liegt der kleine Hafen Cala Portecchia; seine Molenköpfe zeigen F R und F G, Feuerhöhe 8 m (Stand 2025).
 
-### Quellen
+Bei gutem Wetter ankert man etwa 1 sm vor dem Hafen auf 10 m über festem Schlick. 1,3 sm östlich von Mola liegt eine Fischzucht, mit befeuerten und unbefeuerten Tonnen bezeichnet; im Umkreis von 0,3 sm sind Ankern, Fischen und Anhalten verboten.
 
-- NGA, Pub. 131 (2011), 17.9 bis 17.11.
+Für Liegeplätze von Yachten und die Versorgung liegen für diesen Stand keine belegten Angaben vor.
+
+Zwischen Mola di Bari und Bari, 11 sm WNW, stehen viele Türme und Häuser an der Küste. Ein einzeln stehendes siebenstöckiges Motel 3 sm WNW von Mola ist sehr auffällig.
