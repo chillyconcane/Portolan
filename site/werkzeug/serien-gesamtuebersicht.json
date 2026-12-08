@@ -47,7 +47,7 @@
       "id": "ser-revier-lykien-und-zypern",
       "titel": "Lykien und Zypern",
       "gesamt": 1371,
-      "baende": [1370]
+      "baende": [1370, 1613, 1614, 1615, 1616, 1617]
     },
     {
       "id": "ser-revier-marokko-und-algerien",
@@ -113,7 +113,7 @@
       "id": "ser-revier-tuerkische-aegaeis",
       "titel": "Türkische Ägäis",
       "gesamt": 1538,
-      "baende": [1536]
+      "baende": [1536, 1618, 1619, 1620, 1621, 1622, 1623]
     },
     {
       "id": "ser-revier-aegypten-und-levante",
