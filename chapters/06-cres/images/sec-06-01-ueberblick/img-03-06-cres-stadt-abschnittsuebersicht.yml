@@ -3,14 +3,14 @@ section_id: sec-06-01-ueberblick
 file: img-03-06-cres-stadt-abschnittsuebersicht.png
 caption: 'Abschnittsübersicht Cres: Stadt Cres bis Zeča (Stand 2026, nicht zur Navigation)'
 alt: 'Abschnittsübersicht Cres: Stadt Cres bis Zeča mit Küste, Leuchtfeuern und den wichtigsten Orten des Abschnitts'
-status: draft
-ai_generated: true
+status: approved
+ai_generated: false
 source: chat
 original_file: originals/img-03-06-cres-stadt-abschnittsuebersicht.png
-original_sha256: 47939388c1653b3fd103bd5dc7d2052e400e50c0b2926172c35d88b1364bdf65
-run: run-002
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1855
-height_px: 3000
+original_sha256: a5eebc5d8d4e93f6f3c1513de5592de89e12e35a519cab7bb7ea1a2eb23efa38
+run: run-003
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil neu gezeichnet
+width_px: 1786
+height_px: 2938
 width_pct: 100
 position: top-center

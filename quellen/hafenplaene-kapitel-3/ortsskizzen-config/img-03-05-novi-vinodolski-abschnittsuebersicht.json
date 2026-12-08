@@ -1,0 +1,27 @@
+{
+ "nosearch": true,
+ "move": {
+  "Novi Vinodolski": [
+   43.8,
+   -20.7
+  ],
+  "Rt Šilo": [
+   -1.7,
+   6.5
+  ],
+  "Zaliv Soline": [
+   1.6,
+   5.8
+  ],
+  "Sveti Marko": [
+   3.0,
+   0.0
+  ]
+ },
+ "main": [
+  "Novi Vinodolski"
+ ],
+ "anchor": {
+  "Novi Vinodolski": "end"
+ }
+}

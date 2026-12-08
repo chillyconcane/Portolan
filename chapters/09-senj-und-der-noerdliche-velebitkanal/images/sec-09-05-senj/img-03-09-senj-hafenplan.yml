@@ -4,13 +4,13 @@ file: img-03-09-senj-hafenplan.png
 caption: Senj, Hafen (Hafenplan, Stand 2026, nicht zur Navigation)
 alt: Hafenplan Senj, Hafen mit Küstenlinie, Molen, Wellenbrechern, Marina und Leuchtfeuern
   mit Kennung
-status: draft
-ai_generated: true
+status: approved
+ai_generated: false
 source: chat
 original_file: img-03-09-senj-hafenplan.png
-original_sha256: 46435a53c2c88fc902c6a396fb040675e630009bef202ddd10276137a23d9cf5
+original_sha256: 3d576ad00a8b2b7e5bffecfac61daf4014742ccffe49d37a3ec946699d424086
 run: run-001
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1860
-height_px: 2108
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil neu gezeichnet
+width_px: 1786
+height_px: 2074
 width_pct: 100

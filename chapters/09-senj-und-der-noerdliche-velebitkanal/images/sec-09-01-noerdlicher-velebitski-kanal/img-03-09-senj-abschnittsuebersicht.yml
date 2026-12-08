@@ -3,14 +3,14 @@ section_id: sec-09-01-noerdlicher-velebitski-kanal
 file: img-03-09-senj-abschnittsuebersicht.png
 caption: Abschnittsübersicht Senj bis Jablanac (Stand 2026, nicht zur Navigation)
 alt: Abschnittsübersicht Senj bis Jablanac mit Küste, Leuchtfeuern und den wichtigsten Orten des Abschnitts
-status: draft
-ai_generated: true
+status: approved
+ai_generated: false
 source: chat
 original_file: originals/img-03-09-senj-abschnittsuebersicht.png
-original_sha256: 186d57a9d0807a8e7d6c1185cf5f12f7d80d4c7343d1ef8874e711ebdba2cf7f
-run: run-002
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1495
-height_px: 3000
+original_sha256: bddf8aabfb040bfb6498ce91aaf7efdfae29dee72e81d0a2bbfbe92df5c9d0d7
+run: run-003
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil neu gezeichnet
+width_px: 1786
+height_px: 3633
 width_pct: 100
 position: top-center

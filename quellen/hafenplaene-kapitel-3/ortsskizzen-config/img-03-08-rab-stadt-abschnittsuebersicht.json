@@ -1,0 +1,24 @@
+{
+ "nosearch": true,
+ "move": {
+  "Rab": [
+   8.0,
+   -2.1
+  ],
+  "Rt Kalifront": [
+   3.0,
+   0.0
+  ],
+  "Dolin": [
+   -30.4,
+   6.4
+  ],
+  "Supetarska draga": [
+   -63.1,
+   2.4
+  ]
+ },
+ "anchor": {
+  "Dolin": "end"
+ }
+}

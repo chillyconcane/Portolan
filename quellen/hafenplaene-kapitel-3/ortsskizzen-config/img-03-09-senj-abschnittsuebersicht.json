@@ -1,0 +1,21 @@
+{
+ "nosearch": true,
+ "move": {
+  "Senj": [
+   1.9,
+   -3.2
+  ],
+  "Prvić": [
+   2.2,
+   0.0
+  ],
+  "Sveti Grgur": [
+   1.5,
+   -2.6
+  ]
+ },
+ "scale_move": [
+  255,
+  22
+ ]
+}

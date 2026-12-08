@@ -1,0 +1,36 @@
+{
+ "nosearch": true,
+ "move": {
+  "Marina": [
+   6.4,
+   6.4
+  ],
+  "Drehbrücke Privlaka": [
+   0.0,
+   14.2
+  ],
+  "Rt Poljana": [
+   2.2,
+   0.0
+  ],
+  "Luka Čikat": [
+   1.1,
+   -1.9
+  ],
+  "F R 5 m": [
+   -12.7,
+   17.8
+  ],
+  "Fl R 9 m": [
+   0.0,
+   5.2
+  ],
+  "Luka Mali Lošinj": [
+   34.3,
+   104.7
+  ]
+ },
+ "anchor": {
+  "F R 5 m": "end"
+ }
+}

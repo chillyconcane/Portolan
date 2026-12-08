@@ -5,13 +5,13 @@ caption: 'Abschnittsübersicht Ostküste Istriens: Raški zaljev bis Rabac (Stan
   nicht zur Navigation)'
 alt: 'Abschnittsübersicht Ostküste Istriens: Raški zaljev bis Rabac mit Küste, Leuchtfeuern
   und den wichtigsten Orten des Abschnitts'
-status: draft
-ai_generated: true
+status: approved
+ai_generated: false
 source: chat
 original_file: img-03-01-rabac-abschnittsuebersicht.png
-original_sha256: 6aad8435986779586571cbe843053cb03bdf959fb9d12fc737ae1ee883fea62e
-run: run-002
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1860
-height_px: 2188
+original_sha256: 70286874ca508171cdddb7bc1bb5ba132951f7eddae2530315dc2dd7f3f6d235
+run: run-001
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil neu gezeichnet
+width_px: 1786
+height_px: 2151
 width_pct: 100

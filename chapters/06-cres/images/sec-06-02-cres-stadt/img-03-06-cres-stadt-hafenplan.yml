@@ -4,13 +4,13 @@ file: img-03-06-cres-stadt-hafenplan.png
 caption: Cres, Stadthafen und Marina (Hafenplan, Stand 2026, nicht zur Navigation)
 alt: Hafenplan Cres, Stadthafen und Marina mit Küstenlinie, Molen, Wellenbrechern,
   Marina und Leuchtfeuern mit Kennung
-status: draft
-ai_generated: true
+status: approved
+ai_generated: false
 source: chat
 original_file: img-03-06-cres-stadt-hafenplan.png
-original_sha256: b1eb24686757d26757a2e92efcdd505db3967ff9849beec117f6aa44b5d21c84
+original_sha256: 50bbbf2db53621c2756d04bf311135c27918aae6dc7b32d5063f51df3b33cd12
 run: run-001
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1860
-height_px: 1807
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil neu gezeichnet
+width_px: 1786
+height_px: 1785
 width_pct: 100

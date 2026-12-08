@@ -5,13 +5,13 @@ caption: Abschnittsübersicht Vinodolski kanal und Novi Vinodolski (Stand 2026, 
   zur Navigation)
 alt: Abschnittsübersicht Vinodolski kanal und Novi Vinodolski mit Küste, Leuchtfeuern
   und den wichtigsten Orten des Abschnitts
-status: draft
-ai_generated: true
+status: approved
+ai_generated: false
 source: chat
 original_file: img-03-05-novi-vinodolski-abschnittsuebersicht.png
-original_sha256: d060c143f7b88e8e2460ed86b7e6cd11b1c127e178a0ff35c34d892685497c2c
+original_sha256: 7ecddaf3e876c99ffa8fd7201ed9a368c0ebf8ece723dfcd442f29a9871f1016
 run: run-001
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1860
-height_px: 1767
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil neu gezeichnet
+width_px: 1786
+height_px: 1746
 width_pct: 100

@@ -1,0 +1,20 @@
+{
+ "nosearch": true,
+ "move": {
+  "Mali Lošinj": [
+   12.6,
+   26.7
+  ],
+  "Unije": [
+   -1.9,
+   -1.1
+  ],
+  "Susak": [
+   -6.5,
+   3.7
+  ]
+ },
+ "anchor": {
+  "Mali Lošinj": "start"
+ }
+}

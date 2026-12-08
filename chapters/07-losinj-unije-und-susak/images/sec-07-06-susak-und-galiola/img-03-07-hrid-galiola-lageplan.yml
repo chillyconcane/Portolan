@@ -3,14 +3,13 @@ section_id: sec-07-06-susak-und-galiola
 file: img-03-07-hrid-galiola-lageplan.png
 caption: Hrid Galiola und Unije (Lageplan, Stand 2026, nicht zur Navigation)
 alt: Lageplan mit Hrid Galiola, Unije, Rt Lokunji und Rt Vnetak
-status: draft
-ai_generated: true
+status: approved
+ai_generated: false
 source: chat
 original_file: img-03-07-hrid-galiola-lageplan.png
-original_sha256: e84c7c6aac5aae6d48211f4a6b6ca78d5548227864899f54a61a6e6020dbb73c
-run: run-002
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap;
-  nach NGA Pub. 131/132 (2011) neu gezeichnet
-width_px: 1860
-height_px: 2490
+original_sha256: 0b7f36f6a23eb378fb887e7050057dc1ca1c1ca7a782de200f725268e19f90a8
+run: run-001
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; nach NGA Pub. 131/132 (2011) neu gezeichnet; im Portolan-Ortsskizzen-Stil neu gezeichnet
+width_px: 1786
+height_px: 2440
 width_pct: 100
