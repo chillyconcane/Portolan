@@ -22,7 +22,7 @@ Diaporos und die nördlichen Buchten nach der Originalquelle und den genannten E
 
 NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.17.3–17.4,17.7–17.14; gedruckte S.257–261, PDF-S.244–248.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Zitat Abschn. 17.11, S. 260 (PDF-S. 247) stimmt; 7–16 m bestätigt. Namensformen NGA: Nisis Dhiaporos, Ormos Mesopanayia, Ormos Dhimitri. Eingepflegt aus NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024): Kap Arkouda 180 m. Zweitquellen: amtlich und ergänzend offen. Abschnitt nicht vollständig geprüft. Feuerliste nur in der Ausgabe 2011 (Pub. 113) vorhanden; aktuelle Kennungen offen. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Zitat Abschn. 17.11, S. 260 (PDF-S. 247) stimmt; 7–16 m bestätigt. Namensformen NGA: Nisis Dhiaporos, Ormos Mesopanayia, Ormos Dhimitri. Eingepflegt aus NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024): Kap Arkouda 180 m. Zweitquellen: amtlich und ergänzend offen. Abschnitt nicht vollständig geprüft. Feuer am 08.12.2026 gegen List of Lights Pub. 113, Ausgabe November 2025 (Stand 15.11.2025) geprüft: Der Abschnitt nennt keine Feuer aus der Feuerliste. Keine Freigabe.
 
 ## Manuskript
 

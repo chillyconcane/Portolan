@@ -22,7 +22,7 @@ Sykia und Adolo nach der Originalquelle und den genannten Ergänzungsquellen.
 
 NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.17.3–17.4,17.7–17.14; gedruckte S.257–261, PDF-S.244–248.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Zitat Abschn. 17.10, S. 260 (PDF-S. 247) stimmt; 1,5 sm, 0,6 sm, 30 m, 9–18 m bestätigt. Eingepflegt aus NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024): Kap Psevdokavos mit unreinem Grund (Warnhinweis bisher nicht im Band), Abstand Adolo–Sykia, weißes Haus. Zweitquellen: amtlich und ergänzend offen. Abschnitt nicht vollständig geprüft. Feuerliste nur in der Ausgabe 2011 (Pub. 113) vorhanden; aktuelle Kennungen offen. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Handprüfung, Entwurf):** Zitat Abschn. 17.10, S. 260 (PDF-S. 247) stimmt; 1,5 sm, 0,6 sm, 30 m, 9–18 m bestätigt. Eingepflegt aus NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024): Kap Psevdokavos mit unreinem Grund (Warnhinweis bisher nicht im Band), Abstand Adolo–Sykia, weißes Haus. Zweitquellen: amtlich und ergänzend offen. Abschnitt nicht vollständig geprüft. Feuer am 08.12.2026 gegen List of Lights Pub. 113, Ausgabe November 2025 (Stand 15.11.2025) geprüft: Nr. 16668 (Akra Dhrepanon, Psevdhokavos) und 16672 (Akra Adholo), S. 259, weiter geführt; im Text ohne Kennung genannt. Keine Freigabe.
 
 ## Manuskript
 
