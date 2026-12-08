@@ -465,3 +465,19 @@ references:
       - 12
       - 4
   note: Undatierte amtliche Internetseite; Abrufstand 04.12.2026.
+- id: src-portcros-reglementation-marine-2026
+  type: pamphlet
+  title: 'Port-Cros : réglementation marine (avec ZMEL)'
+  author:
+  - literal: Parc national de Port-Cros
+  issued:
+    date-parts:
+    - - 2026
+  publisher: Parc national de Port-Cros
+  URL: https://portcros-parcnational.fr/sites/port_cros/files/2026-05/2026_FR_PORTCROS_REGLEMENTATION%20MARINE%20-%20avec%20ZMEL_KM_web.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Amtliches Merkblatt 2026 (PDF erstellt 28.04.2026), französische und englische Fassung gelesen am 08.12.2026; verlinkt auf der Seite src-portcros-navigation-west. Grundlage sind die Präfekturverordnungen 2023-117 (Port-Cros) und 2023-116 (Porquerolles). Anlass der Prüfung war ein Hinweis aus der Forenqueue #1083 (Segeln-Forum, Thread 98270, Beitrag vom 16.07.2026); der Forenbeitrag ist nicht Beleg.
