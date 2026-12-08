@@ -4294,7 +4294,7 @@
       "chapters_total": 7,
       "chapters_approved": 0,
       "sections_total": 27,
-      "sections_approved": 23,
+      "sections_approved": 0,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -4304,15 +4304,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-08T18:12:24Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.8.14 (1ed4ab0)",
+      "updated_at": "2026-12-08T22:18:22Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
