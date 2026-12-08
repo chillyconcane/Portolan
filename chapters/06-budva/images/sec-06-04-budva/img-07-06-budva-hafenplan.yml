@@ -1,15 +1,16 @@
 id: img-07-06-budva-hafenplan
 section_id: sec-06-04-budva
 file: img-07-06-budva-hafenplan.png
-caption: Budva, Marina Budva (Hafenplan, Stand 2026, nicht zur Navigation)
+caption: Budva, Marina Budva (Ortsskizze, Stand 2026, nicht zur Navigation)
 alt: Hafenplan Budva mit Altstadt, Marina Budva, Hafenfeuer und Budvanski zaliv
-status: draft
-ai_generated: true
+status: approved
+ai_generated: false
 source: chat
 original_file: img-07-06-budva-hafenplan.png
-original_sha256: 34395f1f82079cae8ddb26449a23146146dca3e800cbdae21d15c28a2205930b
-run: run-001
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1860
-height_px: 1840
+original_sha256: c94f9ce123b87291689f81bccb146483665338869bf5da788220801b08b860c6
+run: run-002
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil
+  neu gezeichnet
+width_px: 1786
+height_px: 1817
 width_pct: 100

@@ -33,6 +33,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Die Zufahrt nach Gruž und in die Rijeka dubrovačka führt durch die Velika vrata westlich von Hridi Grebeni; danach kann Daksa auf beiden Seiten passiert werden. Starke Winde aus NW und S treiben schweren Seegang in die Velika vrata, meist nur für kurze Zeit.
 
+![](bild:img-07-01-zufahrt-dubrovnik-lageplan)
+
 ### Mala vrata
 
 Die Mala vrata ist die südliche Durchfahrt zwischen Daksa und der Nordwestseite von Lapad. Eine Bank säumt das Festlandufer; deshalb die Nordwestseite der Durchfahrt halten.

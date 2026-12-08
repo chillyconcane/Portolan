@@ -33,6 +33,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Rt Oštro (42°24'N, 18°32'E), das Westkap der Einfahrt, ist 62 m hoch und steil. Es bildet das Südostende einer schmalen, felsigen Halbinsel, die 1,5 sm nach SO vorspringt. Auf dem Kap stehen eine auffällige Festung und eine Signalstation. Das Leuchtfeuer zeigt sich von einem roten Turm auf einem Haus und sendet auch eine AIS-Kennung.
 
+![](bild:img-07-03-boka-einfahrt-lageplan)
+
 ### Rt Mirište und Mamula
 
 Rt Mirište, das Ostkap, liegt 1,5 sm östlich von Rt Oštro und trägt den Turm eines alten Forts. Das kleine Inselchen Mamula (42°23,8'N, 18°33,5'E) liegt in der Einfahrt. Es trägt eine Festung und auf einem weißen Rundturm ein weißes Feuer.

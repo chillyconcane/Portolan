@@ -31,6 +31,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Der Tivatski zaliv (42°26'N, 18°40'E) ist das mittlere Becken der Boka Kotorska. Seine Südseite ist steil und felsig. Die Nordost- und Nordwestufer vor den Bergen sind flach und bebaut. Am Nordwestufer liegen mehrere kleine Orte, einige mit Stegen für Küstenschiffe.
 
+![](bild:img-07-04-tivatski-zaliv-lageplan)
+
 ### Stradioti, Otok und Plićina Ježičac
 
 Im Südosten liegen die Uvala Kukuljina und die Uvala Krtole vor der Niederung des Župa-Tals. Eine Inselgruppe und ein Riff trennen die beiden Buchten.
