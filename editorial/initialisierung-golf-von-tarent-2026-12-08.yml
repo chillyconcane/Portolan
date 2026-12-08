@@ -1,0 +1,57 @@
+datum: '2026-12-08'
+ausgangscommit: c56741d
+bericht: editorial/initialisierung-golf-von-tarent-2026-12-08.md
+befunde:
+- id: t-001
+  abschnitt: sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
+  art: fakt
+  schweregrad: wesentlich
+  befund: Saisonales Halte- und Ankerverbot im Seebezirk Tarent (1.5.–1.10.) nur nach Pub. 131; Verordnung der Capitaneria di
+    porto Taranto nicht eingesehen (Seiten aus der Arbeitsumgebung gesperrt, Websuche ohne Treffer).
+  richtung: Ordinanza der Capitaneria Taranto über den Browser auf Peters Gerät abrufen; Reichweite klären.
+  status: offen
+- id: t-002
+  abschnitt: sec-01-07-porto-cesareo-und-gallipoli
+  art: fakt
+  schweregrad: wesentlich
+  befund: Zonen und Regeln des Meeresschutzgebiets Porto Cesareo (DM 09.12.2009 und spätere Änderungen) nicht im Wortlaut
+    eingesehen; mase.gov.it gesperrt.
+  richtung: Regolamento und aktuelle Zoneneinteilung abrufen; Befahren, Ankern, Bojenfelder je Zone in 1.7 ergänzen.
+  status: offen
+- id: t-003
+  abschnitt: book
+  art: fakt
+  schweregrad: wesentlich
+  befund: Yachthäfen und Liegeplätze (Sibari, Tarent, Gallipoli, Leuca) nur nach dem Seehandbuch; Betreiberangaben (Plätze,
+    Tiefen, Funk, Versorgung) fehlen. Zweitquellen je Abschnitt (amtlich, ergänzend) noch nicht durchgegangen.
+  richtung: Thread „Amtliche Zweitquellen“ für den Band; Betreiberseiten und Hafenämter.
+  status: offen
+- id: t-004
+  abschnitt: book
+  art: bild
+  schweregrad: hinweis
+  befund: Auf den zugeordneten Quellseiten liegen 19 Bildobjekte (14 Skizzen, 5 Fotos, Typ geschätzt); Abgleich mit Queue #265
+    und byte-gleiche Sicherung stehen aus.
+  richtung: Bildthread; Liste im Projektordner bandauszuege/golf-von-tarent/bilder.yml.
+  status: offen
+- id: t-005
+  abschnitt: book
+  art: position
+  schweregrad: hinweis
+  befund: 22 von 39 Orten ohne Position (u. a. Tarent, Mare Grande, Gallipoli, Leuca). OSM-Abgleich erst im Korrekturlauf.
+  richtung: Korrekturlauf mit OSM.
+  status: offen
+- id: t-006
+  abschnitt: sec-01-03-sibari-trebisacce-und-der-nordwestbogen
+  art: fakt
+  schweregrad: hinweis
+  befund: List of Lights Nr. 10636 (Q G, gleiche Position wie der Hafen Sibari) steht unter der Gruppe CROTONE; Zuordnung zur
+    Nordmole Sibari unsicher, daher nicht im Text.
+  richtung: Am Original der Liste prüfen.
+  status: offen
+- id: t-007
+  abschnitt: book
+  art: fakt
+  schweregrad: hinweis
+  befund: EU-Zoll- und Schengen-Grundlagen (np-20261207-eu-grundlagen) weiter offen, siehe banduebergreifende-nachpruefungen.yml.
+  status: offen

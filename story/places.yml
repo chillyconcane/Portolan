@@ -139,6 +139,14 @@ places:
   short: Mündung an der nördlichen Küste des Golfs von Tarent
   sections:
   - sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+  position:
+    lat: 40.15
+    lon: 16.68333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 16.10, S. 408, PDF-S. 414: 40°09''N., 16°41''E. Punktzweck: Übersichtspunkt (Mündung);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-fiume-agri
   name: Agri
   kind: Flussmündung
@@ -301,6 +309,14 @@ places:
   sections:
   - sec-01-08-ugento-und-leuca
   - sec-01-01-ueberblick
+  position:
+    lat: 39.8
+    lon: 18.36667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 17.2, S. 420, PDF-S. 425: 39°48''N., 18°22''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-banco-la-scala
   name: Banco la Scala
   kind: Bank
@@ -319,3 +335,26 @@ places:
   short: Südlicher Rand des von der Gemeinde beschriebenen Meeresschutzgebiets Porto Cesareo
   sections:
   - sec-01-07-porto-cesareo-und-gallipoli
+- id: pl-ginosa
+  name: Ginosa
+  kind: Küstenort
+  sections:
+  - sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+- id: pl-punta-rondinella
+  name: Punta Rondinella
+  kind: Kap
+  sections:
+  - sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+  position:
+    lat: 40.48333
+    lon: 17.18333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 16.10, S. 408, PDF-S. 414: 40°29''N., 17°11''E. Punktzweck: Übersichtspunkt (Kap);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-08.'
+- id: pl-passagio-piccolo
+  name: Passagio Piccolo
+  kind: Kanal
+  sections:
+  - sec-01-05-tarent-mar-grande-und-mar-piccolo

@@ -1,0 +1,144 @@
+datum: '2026-12-08'
+quellcommit: c56741d510853ec0c20369b7480c9560b3e401ad
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-punta-alice
+  abschnitt: sec-01-02-punta-alice-und-die-westliche-golfkueste
+  pfad: chapters/01-der-golf-von-tarent-im-ueberblick/sections/02-punta-alice-und-die-westliche-golfkueste.md
+  ueberschrift: Punta Alice
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-trionto
+  abschnitt: sec-01-02-punta-alice-und-die-westliche-golfkueste
+  pfad: chapters/01-der-golf-von-tarent-im-ueberblick/sections/02-punta-alice-und-die-westliche-golfkueste.md
+  ueberschrift: Capo Trionto
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-san-angelo-di-rossano
+  abschnitt: sec-01-02-punta-alice-und-die-westliche-golfkueste
+  pfad: chapters/01-der-golf-von-tarent-im-ueberblick/sections/02-punta-alice-und-die-westliche-golfkueste.md
+  ueberschrift: San Angelo di Rossano
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-schiavonea
+  abschnitt: sec-01-02-punta-alice-und-die-westliche-golfkueste
+  pfad: chapters/01-der-golf-von-tarent-im-ueberblick/sections/02-punta-alice-und-die-westliche-golfkueste.md
+  ueberschrift: Schiavonea
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-fiume-crati
+  abschnitt: sec-01-03-sibari-trebisacce-und-der-nordwestbogen
+  pfad: chapters/01-der-golf-von-tarent-im-ueberblick/sections/03-sibari-trebisacce-und-der-nordwestbogen.md
+  ueberschrift: Crati-Mündung
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sibari
+  abschnitt: sec-01-03-sibari-trebisacce-und-der-nordwestbogen
+  pfad: chapters/01-der-golf-von-tarent-im-ueberblick/sections/03-sibari-trebisacce-und-der-nordwestbogen.md
+  ueberschrift: Sibari
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-trebisacce
+  abschnitt: sec-01-03-sibari-trebisacce-und-der-nordwestbogen
+  pfad: chapters/01-der-golf-von-tarent-im-ueberblick/sections/03-sibari-trebisacce-und-der-nordwestbogen.md
+  ueberschrift: Trebisacce
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-spulico
+  abschnitt: sec-01-03-sibari-trebisacce-und-der-nordwestbogen
+  pfad: chapters/01-der-golf-von-tarent-im-ueberblick/sections/03-sibari-trebisacce-und-der-nordwestbogen.md
+  ueberschrift: Capo Spulico
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rocca-imperiale
+  abschnitt: sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+  pfad: chapters/01-der-golf-von-tarent-im-ueberblick/sections/04-die-flussmuendungen-und-die-noerdliche-kueste.md
+  ueberschrift: Rocca Imperiale
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-fiume-sinni
+  abschnitt: sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+  pfad: chapters/01-der-golf-von-tarent-im-ueberblick/sections/04-die-flussmuendungen-und-die-noerdliche-kueste.md
+  ueberschrift: Sinni und Agri
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-torre-scanzano
+  abschnitt: sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+  pfad: chapters/01-der-golf-von-tarent-im-ueberblick/sections/04-die-flussmuendungen-und-die-noerdliche-kueste.md
+  ueberschrift: Torre Scanzano
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ginosa
+  abschnitt: sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+  pfad: chapters/01-der-golf-von-tarent-im-ueberblick/sections/04-die-flussmuendungen-und-die-noerdliche-kueste.md
+  ueberschrift: Ginosa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-torre-lato
+  abschnitt: sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+  pfad: chapters/01-der-golf-von-tarent-im-ueberblick/sections/04-die-flussmuendungen-und-die-noerdliche-kueste.md
+  ueberschrift: Torre Lato
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-rondinella
+  abschnitt: sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+  pfad: chapters/01-der-golf-von-tarent-im-ueberblick/sections/04-die-flussmuendungen-und-die-noerdliche-kueste.md
+  ueberschrift: Punta Rondinella
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mar-grande
+  abschnitt: sec-01-05-tarent-mar-grande-und-mar-piccolo
+  pfad: chapters/01-der-golf-von-tarent-im-ueberblick/sections/05-tarent-mar-grande-und-mar-piccolo.md
+  ueberschrift: Mare Grande
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-passagio-piccolo
+  abschnitt: sec-01-05-tarent-mar-grande-und-mar-piccolo
+  pfad: chapters/01-der-golf-von-tarent-im-ueberblick/sections/05-tarent-mar-grande-und-mar-piccolo.md
+  ueberschrift: Passagio Piccolo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mar-piccolo
+  abschnitt: sec-01-05-tarent-mar-grande-und-mar-piccolo
+  pfad: chapters/01-der-golf-von-tarent-im-ueberblick/sections/05-tarent-mar-grande-und-mar-piccolo.md
+  ueberschrift: Mare Piccolo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-cesareo
+  abschnitt: sec-01-07-porto-cesareo-und-gallipoli
+  pfad: chapters/01-der-golf-von-tarent-im-ueberblick/sections/07-porto-cesareo-und-gallipoli.md
+  ueberschrift: Porto Cesareo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-gallipoli
+  abschnitt: sec-01-07-porto-cesareo-und-gallipoli
+  pfad: chapters/01-der-golf-von-tarent-im-ueberblick/sections/07-porto-cesareo-und-gallipoli.md
+  ueberschrift: Gallipoli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sena-del-canneto
+  abschnitt: sec-01-07-porto-cesareo-und-gallipoli
+  pfad: chapters/01-der-golf-von-tarent-im-ueberblick/sections/07-porto-cesareo-und-gallipoli.md
+  ueberschrift: Canneto-Hafen
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-torre-san-giovanni
+  abschnitt: sec-01-08-ugento-und-leuca
+  pfad: chapters/01-der-golf-von-tarent-im-ueberblick/sections/08-ugento-und-leuca.md
+  ueberschrift: Torre San Giovanni
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-secche-d-ugento
+  abschnitt: sec-01-08-ugento-und-leuca
+  pfad: chapters/01-der-golf-von-tarent-im-ueberblick/sections/08-ugento-und-leuca.md
+  ueberschrift: Secche d’Ugento
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-leuca
+  abschnitt: sec-01-08-ugento-und-leuca
+  pfad: chapters/01-der-golf-von-tarent-im-ueberblick/sections/08-ugento-und-leuca.md
+  ueberschrift: Leuca
+  ebene: 3
+  bezug: ausgearbeitet
