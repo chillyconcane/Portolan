@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Kleine Häfen und Ankerbuchten, Olipski kanal, Bojenfelder, Versorgung.
+Kvarnerićka vrata, Häfen und Bojenfelder auf Silba, Olib, Premuda, Ist und Molat; Kanäle und Durchfahrten.
 
 ## Ziel des Kapitels
 
@@ -12,8 +12,8 @@ Die nördlichen Außeninseln Zadars beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `approved` |
-| 3.2 | Kvarnerićka vrata | `approved` |
+| 3.1 | Überblick | `revision` |
+| 3.2 | Kvarnerićka vrata | `revision` |
 | 3.3 | Silba und Olib | `revision` |
 | 3.4 | Premuda und Škarda | `revision` |
 | 3.5 | Ist | `revision` |
@@ -25,4 +25,4 @@ Die nördlichen Außeninseln Zadars beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem Regelwerk für regionale Revierbände überarbeitet und nach Orten gegliedert. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

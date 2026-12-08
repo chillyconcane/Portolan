@@ -1,0 +1,57 @@
+# Norddalmatien – Initialisierung: Überarbeitung und Prüfung
+
+8. Dezember 2026. Ausgangscommit `ba4ef5c360c045a4aa38dd1ef9d624b1dd224375` (enthält den Kartenabgleich aus PR #1250). Auftrag von Peter: Band 4 der Serie Adria nach den Regeln des Initialisierungs-PR ortsweise gliedern, überarbeiten und publikationsreif machen, wie Golf von Triest und Mitteldalmatien.
+
+Ergebnisstufe: **Entwurf zur Durchsicht.** Alle 40 Abschnitte stehen auf `revision`, Schreibfreigabe erteilt, kein Abschnitt abgeschlossen. Abschließen erst nach Peters Bestätigung je Abschnitt.
+
+## Ablauf
+
+1. **Sichtung:** Buchprofil, Abschnitte, Ortsregister, Quellenabgleichsberichte, Kartenabgleich (PR #1250), Nachfolgen zu #556, Bericht Adria Ost Süd.
+2. **Ortsgliederung:** Orte als `###`, Themen am Ort als `####`. 80 Orts- und 29 Themenüberschriften. Stabile Orts-IDs; Zuordnung Überschrift → Ort in `research/ortsunterabschnitte.yml`, Abschnittslisten in `story/places.yml`.
+3. **Fachabgleich und Ausarbeitung:** jeder Abschnitt neu in eigener Sprache geschrieben, gegen Pub. 132 (Berichtigungsstand April 2024), List of Lights (November 2025), die kroatische Verordnung über die Sicherheit der Seeschifffahrt (NN 52/2025) und Websites der Betreiber und Parks.
+4. **Konsistenz:** Verweise, Ortsregister, Belegzuordnung, ein Quellenverzeichnis, KI-Muster und Sprachprüfung.
+
+## Wesentliche Änderungen
+
+- **Gliederung:** 1.5 heißt „Westküste: Šimuni und Novalja“, 5.3 „Biograd und Tkon“, 8.3 „Murter und Vodice“. Velebitski kanal und Bora jetzt in 1.1; Häfen von Silba und Olib als eigene Themen; Božava, Brbinj/Lučina und Marina Veli Rat in 6.1; Iž in 6.2. Kornaten gegliedert nach Prolaz Proversa, Sperrbereich, Nationalpark (Gebühren 2026), ACI Piškera und ACI Žut.
+- **Fahrregeln aus der Verordnung 2025 (#556):** Mala Proversa (5 kn u. a.), Pašmanski tjesnac (Fahrstreifen ab 15 m, 8 kn, Ankerverbot), Ždrelac (8 kn bestätigt, Vorrang, Schallsignal), Zrmanja (8 kn, kein Ankern oder Anhalten, keine Nachtfahrt), Sperrbereich Kornaten/Murtersko more (Schiffe ab 500 BRZ, Yachten ab 1.000 BRZ). BRZ beim ersten Vorkommen ausgeschrieben.
+- **Verkehrsdienst:** VTS Zadar (UKW 12/60) und Zadar Traffic (UKW 9); VTS Šibenik (UKW 14/60) und Šibenik Traffic (UKW 9). Die Angabe „Hafenbehörde UKW 9“ in 9.3 war falsch und ist berichtigt.
+- **Feuer:** 58 Kennungen mit „Stand 2025“ aus der List of Lights; Höhen geprüft (`research/feuerabgleich-2026-12-08.yml`). Rt Deda auf die Feuerposition der Liste gesetzt.
+- **Šibenski kanal:** Im Ausgangstext falsch abgegrenzt; jetzt als Zufahrt von SO zwischen Zlarin und Festland.
+- **Quellen:** Sichtbare Marker `[@…]` (43), Prüfmarker (7) und neun Abschnittsquellenlisten entfernt; Zuordnung in `research/beleguebertragung-2026-12-08.yml`. Ein Quellenverzeichnis am Buchende aus `sources/sources.yml` (31 Einträge, `scope: all`). Pub. 131 (westliches Mittelmeer) als sachfremd entfernt.
+- **Vorwort:** „Gebrauch und Redaktionsstand“ (Dezember 2026, Quellenstände) und der bestätigte Positionshinweis.
+- **Freigaben:** Die zehn zuvor abgeschlossenen Abschnitte sind in `approvals.yml` wieder geöffnet, Schreibfreigabe erneuert.
+
+## Prüfungen
+
+| Prüfung | Ergebnis |
+|---|---|
+| Projektstruktur (`validate_project.py`) | bestanden |
+| KI-typische Muster (`templates/qa/ki-muster.yml`) | 0 Treffer in 40 Abschnitten und Vorwort |
+| Sprachprüfung ohne KI | fünf überlange Sätze und eine gleiche Satzfolge behoben; Wortwiederholungen bei Fachwörtern (kanal, Bucht, Feuer) belassen |
+| Querverweise (x.y) | 20 Verweise, alle Ziele vorhanden und inhaltlich passend |
+| Reste von `[@` oder `QUELLE PRÜFEN` im Manuskript | keine |
+| Manuskript zusammensetzen | gelingt, rund 9.800 Wörter |
+| Druck- und Satzkontrolle | nicht durchgeführt |
+
+## Offen – braucht Peter oder weitere Quellen
+
+Einzeln in `editorial/initialisierung-norddalmatien-2026-12-08.yml`.
+
+- **Grenzübergänge** Sali, Božava, Primošten: im Text als unbestätigt gekennzeichnet; amtliche Liste nicht abrufbar.
+- **Verordnung 2025, Änderungen 2026** (NN 40/26, 53/26, 75/26) und die Artikel zu Ljubačka vrata, Novsko ždrilo, Kanal Sveti Ante und Krka-Mündung (Art. 50a): narodne-novine.nn.hr und zakon.hr waren aus der Arbeitsumgebung gesperrt.
+- **Rt Podvara:** 500-BRZ-Sperre nach Pub. 132 in der Verordnung 2025 nicht wiedergefunden.
+- **Brückenhöhen:** Ždrelac 16,5 m (Revierquellen) gegen 18 m (Pub. 132); Maslenica 54/77 m (Pub. 132) gegen 55/65 m; ob die Warnung von 1994 aufgehoben ist.
+- **Tisno:** Öffnungszeiten außerhalb der Saison nur nach älteren Angaben.
+- **Marinadaten:** Šimuni (191–240 Plätze), Jezera (20–24 m), Skradin-Tiefen; Positionsabweichungen Šimuni und Maslinjak zwischen Betreiber und Feuerliste.
+- **Kornaten:** Ankerbereiche nach Parkkarte; Preise 2027.
+- **Krka:** Höchstgeschwindigkeit 5 kn nur nach Revierquellen.
+- **Primošten:** Nutzung des Fährkais.
+- **Positionen:** 81 Pflichtlücken aus PR #1250.
+- **Formel „für diesen Band nicht belegt“:** steht in neun Abschnitten. Entscheidung: im Lesetext lassen (ehrlicher Hinweis) oder vor der Veröffentlichung kürzen.
+- **Bilder:** Ortsskizzen für die Bildwarteschlange #265; Rechte und Originalprüfung der 15 vorhandenen Bildmetadaten.
+- **EU-Grundlagen** (np-20261207-eu-grundlagen) bleiben bandübergreifend offen.
+
+## Fortschreibung des Berichts vom 7. Dezember
+
+`editorial/initialisierung-2026-12-07.yml`: b-004, b-005, b-006, b-009, b-013 und b-017 erledigt; die übrigen offenen Befunde sind in den neuen Bericht übernommen und dort verwiesen.

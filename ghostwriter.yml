@@ -4,14 +4,18 @@ project:
   title_short: Norddalmatien
   working_title: Norddalmatien
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 4 des Quellbands buch/adria.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: 'Revierband der Serie Adria: Norddalmatien.'
+  description: Küste und Inseln von Pag und dem südlichen Velebitski kanal über Novigradsko more,
+    die Außeninseln nördlich von Zadar, Zadar, Ugljan und Pašman, Dugi otok und die Kornaten bis Murter,
+    Šibenik mit der Krka und Primošten bis Rt Movar. Eigenständige Revierbeschreibung mit Ortsgliederung,
+    Skizzen und interner Belegführung; aktuelle örtliche Verfahren und variable Angaben mit ausgewiesenen
+    Prüfgrenzen.
   target_audience: 'Skipper, die einen Törn an der Ostküste der Adria selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
-  status: concept
+  status: draft
   current_edition: 0
 ai_settings:
   hallucination_policy: strict
@@ -101,7 +105,7 @@ structure:
       title: Rt Lun und Paški kanal
       path: chapters/01-pag/sections/04-rt-lun-und-paski-kanal.md
     - id: sec-01-05-ostseite-und-bora
-      title: Ostseite und Bora
+      title: 'Westküste: Šimuni und Novalja'
       path: chapters/01-pag/sections/05-ostseite-und-bora.md
   - id: ch-02-suedlicher-velebitkanal-und-novigradsko-more
     title: Südlicher Velebitkanal und Novigradsko more
@@ -172,7 +176,7 @@ structure:
       title: Pašmanski kanal
       path: chapters/05-ugljan-und-pasman/sections/02-pasmanski-kanal.md
     - id: sec-05-03-biograd
-      title: Biograd
+      title: Biograd und Tkon
       path: chapters/05-ugljan-und-pasman/sections/03-biograd.md
     - id: sec-05-04-prolaz-zdrelac
       title: Prolaz Ždrelac
@@ -217,7 +221,7 @@ structure:
       title: Vrgadski kanal
       path: chapters/08-murter-und-vodice/sections/02-vrgadski-kanal.md
     - id: sec-08-03-pirovacki-zaljev
-      title: Pirovački zaljev
+      title: Murter und Vodice
       path: chapters/08-murter-und-vodice/sections/03-pirovacki-zaljev.md
   - id: ch-09-sibenik-und-krka
     title: Šibenik und Krka
@@ -264,9 +268,10 @@ style:
   features:
   - Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten
   - Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend
-  - Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen
   - Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben
   - keine touristischen Werbeformeln, keine Anekdoten
+  - Eigenständige Herausgebersprache; genau ein Quellenverzeichnis am Buchende, interne Belegführung in research/.
+  - 'Gemeinsame Regeln: site/PORTOLAN-REDAKTIONSREGELN.md. Redaktionsstand nur im belegten fachlichen Umfang ausweisen.'
   source: festgelegt im Einstiegsdialog am 26.11.2026
 ai_disclosure:
   mode: functions
@@ -274,7 +279,10 @@ ai_disclosure:
 public:
   show: true
 sources:
+  enabled: true
   bibliography:
+    enabled: true
+    scope: all
     title: Für die Recherche verwendete Quellen
 cover:
   image: cover/front.png

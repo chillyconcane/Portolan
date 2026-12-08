@@ -1,0 +1,2431 @@
+date: '2026-12-08'
+zweck: Abgleich der Leuchtfeuer im Band Norddalmatien mit der List of Lights (NGA Pub. 113, Ausgabe November 2025), Feuer
+  Nr. 12600 bis 13340.
+quelle: src-nga-pub113-2025-11
+methode:
+- Bereitgestellte PDF-Fassung elektronisch in Text umgewandelt; Einträge 12600 bis 13340 zerlegt (219 Einträge).
+- Feuerhöhe in Metern aus der Liste; Bauwerkshöhe aus der Fußangabe in Fuß umgerechnet und auf ganze Meter gerundet.
+- Kennungen und Höhen im Buchtext nur dort ergänzt oder berichtigt, wo der Abschnitt das Feuer ohnehin nennt; Zusatz „(Stand
+  2025)“.
+- Positionen der Liste sind auf 0,1 Bogenminute gerundet; die Längen liegen im Mittel rund 0,3 Minuten westlich anderer Angaben
+  (Bezugssystem). Deshalb ersetzen sie bestätigte Betreiberpositionen nicht.
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Die Spalte erwaehnt_in ist ein automatischer, unscharfer Namenstreffer und keine geprüfte Zuordnung.
+befunde:
+- id: fa-01
+  ort: Veli Rat (Dugi otok)
+  nr: '12864'
+  abschnitt: sec-06-01-dugi-otok
+  befund: Feuerhöhe 41 m, Bauwerk rund 36 m; Kennung LFl(2)W 20s.
+  umsetzung: Feuerhöhe und Kennung mit Stand 2025 im Text; Bauwerkshöhe nur hier vermerkt.
+- id: fa-02
+  ort: Hrbošnjak
+  abschnitt: sec-08-01-zirjanski-kanal
+  befund: Bauwerk laut Liste 16 Fuß, also rund 5 m; im Ausgangstext 6 m hoher Turm. Feuerhöhe 25 m.
+  umsetzung: Turmhöhe aus dem Text genommen, Kennung Fl R 5s mit Stand 2025 ergänzt; kleiner roter Turm beschrieben.
+  nr: '13300'
+- id: fa-03
+  ort: Vodice
+  abschnitt: sec-08-03-pirovacki-zaljev
+  befund: Feuer Südmolenkopf Vodice (Fl R 5s) laut Liste nur 096° bis 033° sichtbar; der im Text beschriebene Dunkelsektor
+    über der Untiefe ist damit gestützt.
+  umsetzung: Unverändert belassen, Kennung mit Stand 2025 ergänzt.
+  nr: '13168'
+- id: fa-04
+  ort: Rt Deda (Pag)
+  nr: '12640'
+  abschnitt: sec-01-03-stara-novalja
+  befund: Liste 44°36,3′N 14°52,3′E; Seehandbuch gerundet 44°37′N 14°52′E.
+  umsetzung: Feuerposition der Liste im Text und im Ortsregister (pl-rt-deda) übernommen.
+- id: fa-05
+  ort: Šimuni und Maslinjak (Jezera)
+  abschnitt:
+  - sec-01-05-ostseite-und-bora
+  - sec-08-03-pirovacki-zaljev
+  befund: Feuerpositionen der Liste weichen von den bestätigten Betreiberpositionen ab.
+  umsetzung: Beide Angaben stehen im Text, die Abweichung ist als offen gekennzeichnet.
+- id: fa-06
+  ort: Bauwerkshöhen
+  befund: 'Bestätigt: Hrid Mulo 18 m, Blitvenica 21 m, Prišnjak 15 m, Grujica 15 m, Kremik 8 m, Vir 21 m, Sestrice 26 m, Ražanac
+    6 m, Jadrija rund 12 m.'
+  umsetzung: Werte unverändert; Kennungen mit Stand 2025 ergänzt.
+- id: fa-07
+  ort: Premuda und Škarda
+  befund: Das Seehandbuch nennt für Premuda dieselbe Position wie für Škarda (44°17′N 14°43′E), offensichtlich ein Übertragungsfehler.
+  umsetzung: Text nennt für Premuda 44°20′N 14°37′E; die Seehandbuchangabe für Premuda nicht übernommen.
+  abschnitt: sec-03-04-premuda-und-skarda
+feuer:
+- nr: '12600'
+  name: Uvala Kristofor, entrance, W. side
+  position: 44° 45.5' N 14° 41.7' E
+  kennung: Fl.W. period 5s
+  feuerhoehe_m: 10
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-01-02-paski-zaljev-und-pag-stadt
+  - sec-01-03-stara-novalja
+- nr: '12604'
+  name: Otok Dolin, on Donji Rt
+  position: 44° 44.6' N 14° 46.2' E
+  kennung: Fl.(3)W. period 10s
+  feuerhoehe_m: 9
+  bauwerkshoehe_m: 6
+- nr: '12608'
+  name: Luka Rab, Plicina Frkanj
+  position: 44° 44.9' N 14° 45.5' E
+  kennung: Fl.G. period 2s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 4
+- nr: '12612'
+  name: Rt Frkanj
+  position: 44° 45.1' N 14° 45.3' E
+  kennung: Fl.R. period 2s
+  feuerhoehe_m: 5
+  bauwerkshoehe_m: 4
+- nr: '12616'
+  name: Otocic Tunera, N. extremity
+  position: 44° 45.1' N 14° 46.0' E
+  kennung: Fl.G. period 2s
+  feuerhoehe_m: 14
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '12620'
+  name: Luka Rab, on Rt Sveti Ante, extremity of shoal
+  position: 44° 45.2' N 14° 45.7' E
+  kennung: Fl.R. period 1.5s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-01-01-ueberblick
+  - sec-02-05-novigradsko-more-und-karinsko-more
+  - sec-03-03-silba-und-olib
+  - sec-05-04-prolaz-zdrelac
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-09-02-kanal-sveti-ante
+  - sec-09-04-krka
+- nr: '12624'
+  name: Mole, head
+  position: 44° 45.2' N 14° 45.8' E
+  kennung: Fl.G. period 2s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 6
+- nr: '12632'
+  name: Otocic Dolfin
+  position: 44° 41.5' N 14° 41.2' E
+  kennung: Fl.(2)W.R. period 10s
+  feuerhoehe_m: 30
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '12636'
+  name: Uvala Tovarnele, on S. point
+  position: 44° 41.4' N 14° 44.4' E
+  kennung: Fl.W.R. period 6s
+  feuerhoehe_m: 9
+  bauwerkshoehe_m: 7
+  erwaehnt_in:
+  - sec-01-05-ostseite-und-bora
+- nr: '12640'
+  name: Uvala Stara Novallja, Rt Deda
+  position: 44° 36.3' N 14° 52.3' E
+  kennung: Fl.W. period 5s
+  feuerhoehe_m: 9
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-01-01-ueberblick
+  - sec-01-03-stara-novalja
+- nr: '12644'
+  name: Luka Novalja, pier, S. head
+  position: 44° 33.3' N 14° 53.0' E
+  kennung: Fl.W. period 3s
+  feuerhoehe_m: 7
+  erwaehnt_in:
+  - sec-01-01-ueberblick
+  - sec-01-03-stara-novalja
+  - sec-01-05-ostseite-und-bora
+- nr: '12646'
+  name: Zigljen
+  position: 44° 34.9' N 14° 57.1' E
+  kennung: Fl.G. period 2s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+- nr: '12646.5'
+  name: NW. point
+  position: 44° 34.9' N 14° 57.1' E
+  kennung: Fl.R. period 2s
+  feuerhoehe_m: 12
+  bauwerkshoehe_m: 7
+- nr: '12647'
+  name: Rt Zali
+  position: 44° 36.7' N 14° 54.6' E
+  kennung: Fl.W. period 3s
+  feuerhoehe_m: 9
+  bauwerkshoehe_m: 8
+  erwaehnt_in:
+  - sec-03-03-silba-und-olib
+  - sec-06-01-dugi-otok
+- nr: '12648'
+  name: Uvala Mandre
+  position: 44° 29.0' N 14° 54.4' E
+  kennung: Fl.W. period 3s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-01-05-ostseite-und-bora
+- nr: '12652'
+  name: Luka Simuni
+  position: 44° 27.9' N 14° 57.1' E
+  kennung: Fl.G. period 3s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-01-01-ueberblick
+  - sec-01-05-ostseite-und-bora
+- nr: '12656'
+  name: Rt Zaglav
+  position: 44° 23.6' N 15° 02.3' E
+  kennung: Fl.(3)W. period 10s
+  feuerhoehe_m: 9
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-06-04-telascica
+- nr: '12660'
+  name: Luka Kosljun, mole, root
+  position: 44° 23.9' N 15° 04.6' E
+  kennung: Fl.R.G. period 5s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-01-05-ostseite-und-bora
+- nr: '12664'
+  name: Luka Nova Povljana
+  position: 44° 21.0' N 15° 05.8' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 9
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-01-01-ueberblick
+  - sec-01-03-stara-novalja
+  - sec-01-05-ostseite-und-bora
+  - sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal
+  - sec-02-03-kanal-nove-povljane
+- nr: '12668'
+  name: Bitve
+  position: 44° 19.0' N 15° 06.7' E
+  kennung: Fl.(2)R. period 5s
+  feuerhoehe_m: 7
+- nr: '12672'
+  name: Rt Prutna
+  position: 44° 17.5' N 15° 10.8' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 8
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal
+- nr: '12676'
+  name: Plicina Prutna, shoal, SW. edge
+  position: 44° 17.6' N 15° 09.1' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 7
+  erwaehnt_in:
+  - sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal
+- nr: '12680'
+  name: Otocic Sikavic Mali, on SE. point
+  position: 44° 17.7' N 15° 14.3' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-03-01-ueberblick
+  - sec-03-02-kvarnericka-vrata
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-04-prolaz-zdrelac
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '12684'
+  name: Otocic Misjak, on NW. point
+  position: 44° 18.2' N 15° 11.1' E
+  kennung: Fl.G. period 3s
+  feuerhoehe_m: 8
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '12688'
+  name: Pag Luka, near Rt Golija
+  position: 44° 26.8' N 15° 03.1' E
+  kennung: Fl.(2)R. period 5s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-01-02-paski-zaljev-und-pag-stadt
+- nr: '12692'
+  name: S. mole
+  position: 44° 26.6' N 15° 03.4' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+- nr: '12696'
+  name: Rt Zaglav
+  position: 44° 30.0' N 15° 00.4' E
+  kennung: Fl.G. period 5s
+  feuerhoehe_m: 9
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-06-04-telascica
+- nr: '12700'
+  name: Rt Sveti Nikola
+  position: 44° 28.8' N 15° 02.6' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 10
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-01-01-ueberblick
+  - sec-02-05-novigradsko-more-und-karinsko-more
+  - sec-05-04-prolaz-zdrelac
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-09-02-kanal-sveti-ante
+  - sec-09-04-krka
+- nr: '12704'
+  name: Rt Kristofor
+  position: 44° 28.6' N 15° 04.8' E
+  kennung: Fl.W. period 5s
+  feuerhoehe_m: 62
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-01-02-paski-zaljev-und-pag-stadt
+  - sec-01-03-stara-novalja
+- nr: '12708'
+  name: Hrid Konj
+  position: 44° 25.3' N 15° 12.8' E
+  kennung: Fl.(3)W. period 12s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-10-01-rt-movar-und-hrid-mulo
+  - sec-10-02-luka-rogoznica
+- nr: '12712'
+  name: Kruscica Dukoba, on Rt Duga
+  position: 44° 21.0' N 15° 18.5' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 5
+- nr: '12716'
+  name: Ljubacka Vrata, on Rt Ostrljak, entrance, E
+  position: 44° 19.4' N 15° 15.5' E
+  kennung: Fl.G. period 3s
+  feuerhoehe_m: 9
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-01-01-ueberblick
+  - sec-01-02-paski-zaljev-und-pag-stadt
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal
+- nr: '12720'
+  name: Rt Fortica, entrance, W. side
+  position: 44° 19.3' N 15° 15.4' E
+  kennung: Fl.R. period 2s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 4
+  erwaehnt_in:
+  - sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal
+- nr: '12724'
+  name: Rt Debela Nozica
+  position: 44° 19.9' N 15° 16.0' E
+  kennung: Fl.W. period 3s
+  feuerhoehe_m: 8
+  bauwerkshoehe_m: 6
+- nr: '12728'
+  name: Otocic Razanac Veli
+  position: 44° 19.0' N 15° 21.3' E
+  kennung: Fl.W. period 5s
+  feuerhoehe_m: 16
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-03-02-kvarnericka-vrata
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-01-dugi-otok
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-01-rt-movar-und-hrid-mulo
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '12732'
+  name: Razanac, breakwater, head
+  position: 44° 17.1' N 15° 20.9' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-02-01-suedlicher-velebitski-kanal
+- nr: '12736'
+  name: Starigrad, breakwater, head
+  position: 44° 17.7' N 15° 26.2' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+- nr: '12740'
+  name: Vinjerac, mole, head
+  position: 44° 15.5' N 15° 27.8' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 7
+- nr: '12744'
+  name: Rt Pisak
+  position: 44° 16.1' N 15° 28.7' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+- nr: '12748'
+  name: Rt Baljenica
+  position: 44° 14.8' N 15° 31.4' E
+  kennung: Fl.(2)R. period 5s
+  feuerhoehe_m: 10
+  bauwerkshoehe_m: 4
+  erwaehnt_in:
+  - sec-02-04-novsko-zdrilo
+- nr: '12749'
+  name: Rovanjska
+  position: 44° 15.0' N 15° 32.2' E
+  kennung: Fl.R. period 2s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 6
+- nr: '12752'
+  name: Rt Korotanja
+  position: 44° 14.6' N 15° 31.3' E
+  kennung: Fl.G. period 2s
+  feuerhoehe_m: 9
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-02-04-novsko-zdrilo
+  - sec-06-04-telascica
+- nr: '12756'
+  name: Rt Vranine, W. shore
+  position: 44° 14.3' N 15° 31.2' E
+  kennung: Fl.G. period 2s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+- nr: '12760'
+  name: Rt Brzac, E. shore
+  position: 44° 14.0' N 15° 31.0' E
+  kennung: Fl.R. period 2s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 5
+- nr: '12764'
+  name: Rt Zdrijac, W. shore
+  position: 44° 13.2' N 15° 32.5' E
+  kennung: Fl.G. period 2s
+  feuerhoehe_m: 8
+  bauwerkshoehe_m: 5
+- nr: '12767'
+  name: Posedarje
+  position: 44° 12.4' N 15° 28.5' E
+  kennung: Fl.G. period 3s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 6
+- nr: '12768'
+  name: Luka Novigrad, on Rt Sveti Nikola
+  position: 44° 11.3' N 15° 33.2' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 10
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-01-01-ueberblick
+  - sec-02-05-novigradsko-more-und-karinsko-more
+  - sec-04-02-zadar
+  - sec-05-04-prolaz-zdrelac
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-09-02-kanal-sveti-ante
+  - sec-09-04-krka
+- nr: '12772'
+  name: Otocic Grujica
+  position: 44° 24.6' N 14° 34.1' E
+  kennung: Fl.(3)W. period 15s
+  feuerhoehe_m: 17
+  bauwerkshoehe_m: 15
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-03-02-kvarnericka-vrata
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '12776'
+  name: Veli Brak, Kvarneric Vrata, shoal
+  position: 44° 27.0' N 14° 38.0' E
+  kennung: Fl.(2)W. period 10s
+  feuerhoehe_m: 12
+  erwaehnt_in:
+  - sec-01-01-ueberblick
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-03-01-ueberblick
+  - sec-03-02-kvarnericka-vrata
+  - sec-04-02-zadar
+  - sec-06-01-dugi-otok
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-08-02-vrgadski-kanal
+  - sec-10-01-rt-movar-und-hrid-mulo
+- nr: '12780'
+  name: Otocic Kamenjak, N. head
+  position: 44° 21.4' N 14° 34.8' E
+  kennung: Fl.W. period 5s
+  feuerhoehe_m: 12
+  bauwerkshoehe_m: 8
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '12784'
+  name: Luka Krijal, N. mole, head
+  position: 44° 20.2' N 14° 35.6' E
+  kennung: Fl.W. period 3s
+  feuerhoehe_m: 5
+  bauwerkshoehe_m: 4
+  erwaehnt_in:
+  - sec-03-04-premuda-und-skarda
+- nr: '12788'
+  name: Uvala Loza
+  position: 44° 20.8' N 14° 36.1' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+- nr: '12792'
+  name: Zalic, mole, head
+  position: 44° 22.4' N 14° 41.5' E
+  kennung: Fl.W. period 3s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-03-03-silba-und-olib
+- nr: '12796'
+  name: Rt Arat
+  position: 44° 20.8' N 14° 43.2' E
+  kennung: Q.(6)+L.Fl.W. period 15s
+  feuerhoehe_m: 9
+- nr: '12800'
+  name: Otocic Grebeni
+  position: 44° 19.9' N 14° 41.5' E
+  kennung: Fl.R. period 5s
+  feuerhoehe_m: 21
+  bauwerkshoehe_m: 4
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-03-06-molat
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '12804'
+  name: Silbinski Kanal, breakwater, head
+  position: 44° 22.5' N 14° 42.1' E
+  kennung: Fl.R. period 2s
+  feuerhoehe_m: 8
+  bauwerkshoehe_m: 7
+- nr: '12808'
+  name: Otocic Morovnik
+  position: 44° 25.9' N 14° 43.9' E
+  kennung: Fl.G. period 5s
+  feuerhoehe_m: 8
+  bauwerkshoehe_m: 8
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-03-03-silba-und-olib
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '12812'
+  name: Luka Olib, breakwater, head
+  position: 44° 22.8' N 14° 46.5' E
+  kennung: Fl.W.R. period 3s
+  feuerhoehe_m: 7
+  erwaehnt_in:
+  - sec-03-01-ueberblick
+  - sec-03-03-silba-und-olib
+- nr: '12816'
+  name: Ostrov Skrda, NW. point
+  position: 44° 28.8' N 14° 50.9' E
+  kennung: Fl.(3)W. period 15s
+  feuerhoehe_m: 15
+  bauwerkshoehe_m: 12
+- nr: '12820'
+  name: Otocic Pohlib
+  position: 44° 23.7' N 14° 53.6' E
+  kennung: Fl.W. period 5s
+  feuerhoehe_m: 16
+  bauwerkshoehe_m: 8
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-03-03-silba-und-olib
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '12824'
+  name: Otok Vir, on W. side
+  position: 44° 18.2' N 15° 01.6' E
+  kennung: Fl.W. period 10s
+  feuerhoehe_m: 21
+  bauwerkshoehe_m: 21
+- nr: '12825'
+  name: Plic Krizica
+  position: 44° 17.6' N 14° 43.8' E
+  kennung: Fl.(2+1)R. period 6s
+  feuerhoehe_m: 6
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-03-03-silba-und-olib
+  - sec-05-05-rivanjski-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-08-01-zirjanski-kanal
+  - sec-10-01-rt-movar-und-hrid-mulo
+  - sec-10-03-primosten
+- nr: '12826'
+  name: Uvala Kosiraca, head
+  position: 44° 16.8' N 14° 45.4' E
+  kennung: Fl.(2)W. period 5s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 6
+- nr: '12828'
+  name: Uvala Siroka, mole, head
+  position: 44° 16.2' N 14° 46.0' E
+  kennung: Fl.G. period 3s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-03-05-ist
+- nr: '12832'
+  name: Rt Vranac
+  position: 44° 16.0' N 14° 48.2' E
+  kennung: Fl.W. period 2s
+  feuerhoehe_m: 13
+  bauwerkshoehe_m: 8
+- nr: '12835'
+  name: Rt Tureta
+  position: 44° 15.8' N 14° 47.3' E
+  kennung: Fl.(2)W.R. period 4s
+  feuerhoehe_m: 8
+  bauwerkshoehe_m: 5
+- nr: '12836'
+  name: Rt Bonaster, Otok Molat, SW. point
+  position: 44° 12.0' N 14° 50.3' E
+  kennung: Fl.(4)W. period 15s
+  feuerhoehe_m: 12
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-03-01-ueberblick
+  - sec-03-05-ist
+  - sec-03-06-molat
+  - sec-06-03-prolaz-maknare
+  - sec-07-01-ueberblick
+- nr: '12844'
+  name: Otocic Golac, on N. shore
+  position: 44° 11.3' N 14° 50.7' E
+  kennung: Fl.W. period 3s
+  feuerhoehe_m: 12
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '12848'
+  name: Otocic Trata
+  position: 44° 12.7' N 14° 55.2' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 10
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '12852'
+  name: Otocic Vrtlac
+  position: 44° 12.1' N 14° 55.5' E
+  kennung: Fl.W. period 3s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '12856'
+  name: Otocic Tun Mali
+  position: 44° 11.5' N 14° 53.9' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 8
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-03-01-ueberblick
+  - sec-03-02-kvarnericka-vrata
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-04-prolaz-zdrelac
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '12860'
+  name: Otok Tun Veli
+  position: 44° 11.3' N 14° 54.2' E
+  kennung: Fl.W.G. period 5s
+  feuerhoehe_m: 27
+  erwaehnt_in:
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-03-02-kvarnericka-vrata
+  - sec-06-01-dugi-otok
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-10-01-rt-movar-und-hrid-mulo
+- nr: '12864'
+  name: Rt Veli Rat
+  position: 44° 09.1' N 14° 49.1' E
+  kennung: L.Fl.(2)W. period 20s
+  feuerhoehe_m: 41
+  bauwerkshoehe_m: 36
+  erwaehnt_in:
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-03-02-kvarnericka-vrata
+  - sec-06-01-dugi-otok
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-10-01-rt-movar-und-hrid-mulo
+- nr: '12868'
+  name: Zaliv Pantera, Rt Tanki
+  position: 44° 09.1' N 14° 50.7' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 7
+  erwaehnt_in:
+  - sec-06-01-dugi-otok
+- nr: '12870'
+  name: Zverinacki Kanal
+  position: 44° 10.3' N 14° 52.5' E
+  kennung: Fl.(2)W. period 6s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 36
+- nr: '12872'
+  name: Otocic Sestrice
+  position: 43° 51.2' N 15° 12.3' E
+  kennung: Fl.W. period 8s
+  feuerhoehe_m: 47
+  bauwerkshoehe_m: 26
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '12874'
+  name: Rt Vidilica
+  position: 43° 52.0' N 15° 12.0' E
+  kennung: Fl.R. period 5s
+  feuerhoehe_m: 10
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-06-04-telascica
+- nr: '12874.5'
+  name: Hrid Skoljic
+  position: 43° 53.0' N 15° 12.5' E
+  kennung: Fl.G. period 3s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-07-01-ueberblick
+  - sec-08-03-pirovacki-zaljev
+- nr: '12875'
+  name: Rt Proversa
+  position: 43° 53.3' N 15° 12.6' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 9
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-07-01-ueberblick
+- nr: '12875.5'
+  name: Rt Cuska
+  position: 43° 53.8' N 15° 13.5' E
+  kennung: Fl.R. period 5s
+  feuerhoehe_m: 9
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-07-01-ueberblick
+- nr: '12876'
+  name: Bozava, on Rt Sv. Nedjela
+  position: 44° 08.5' N 14° 54.7' E
+  kennung: Fl.G. period 3s
+  feuerhoehe_m: 8
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-06-01-dugi-otok
+- nr: '12877'
+  name: Otocic Utra
+  position: 44° 05.4' N 14° 59.4' E
+  kennung: Fl.(2)G. period 5s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '12878'
+  name: Rt Kamik
+  position: 44° 05.3' N 14° 59.6' E
+  kennung: Fl.R. period 5s
+  feuerhoehe_m: 8
+  bauwerkshoehe_m: 5
+- nr: '12879'
+  name: Lucina
+  position: 44° 05.0' N 14° 59.9' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-03-06-molat
+  - sec-06-01-dugi-otok
+- nr: '12880'
+  name: Brbinj, on Rt Koromasnjak
+  position: 44° 04.4' N 15° 00.5' E
+  kennung: Fl.W. period 3s
+  feuerhoehe_m: 8
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-06-01-dugi-otok
+- nr: '12884'
+  name: Otok Rava, on Rt Garmina
+  position: 44° 01.4' N 15° 03.2' E
+  kennung: Fl.G. period 3s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 5
+- nr: '12888'
+  name: Otocic Maslinovac
+  position: 44° 00.1' N 15° 05.4' E
+  kennung: Fl.W. period 3s
+  feuerhoehe_m: 29
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '12892'
+  name: Uvala Zmanscica
+  position: 43° 58.3' N 15° 07.0' E
+  kennung: Fl.G. period 3s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 5
+- nr: '12897'
+  name: Harbor, E. head
+  position: 43° 56.2' N 15° 10.2' E
+  kennung: Fl.G. period 3s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+- nr: '12898'
+  name: N. side of reef
+  position: 43° 57.0' N 15° 08.7' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 10
+  bauwerkshoehe_m: 5
+- nr: '12902'
+  name: S. breakwater, head
+  position: 43° 56.1' N 15° 10.0' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 2
+- nr: '12904'
+  name: Otok Lavdara
+  position: 43° 56.7' N 15° 11.6' E
+  kennung: Fl.W. period 3s
+  feuerhoehe_m: 8
+- nr: '12906'
+  name: Otocic Lavdara
+  position: 43° 54.9' N 15° 13.8' E
+  kennung: Fl.W. period 5s
+  feuerhoehe_m: 10
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '12908'
+  name: Otocic Tri Sestrice, on SE. islet
+  position: 44° 10.3' N 15° 00.6' E
+  kennung: Fl.(2)W.R. period 5s
+  feuerhoehe_m: 16
+  bauwerkshoehe_m: 16
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '12912'
+  name: Otok Rivanj, on Rt Zanavin
+  position: 44° 10.0' N 15° 01.2' E
+  kennung: Fl.G. period 3s
+  feuerhoehe_m: 8
+  erwaehnt_in:
+  - sec-05-05-rivanjski-kanal
+- nr: '12916'
+  name: Harbor, mole, head
+  position: 44° 09.1' N 15° 01.8' E
+  kennung: Fl.(2)R. period 4s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+- nr: '12918'
+  name: Rt Rivanjski
+  position: 44° 08.5' N 15° 03.3' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 8
+  erwaehnt_in:
+  - sec-05-05-rivanjski-kanal
+- nr: '12920'
+  name: Otok Sestrunj, on Rt Trska
+  position: 44° 08.8' N 15° 01.5' E
+  kennung: Fl.(4)W. period 15s
+  feuerhoehe_m: 10
+  bauwerkshoehe_m: 8
+  erwaehnt_in:
+  - sec-05-05-rivanjski-kanal
+  - sec-06-03-prolaz-maknare
+- nr: '12922'
+  name: Plicina Beli
+  position: 44° 05.3' N 15° 02.5' E
+  kennung: Fl.(2)W. period 8s
+  feuerhoehe_m: 7
+- nr: '12924'
+  name: Iz Veli
+  position: 44° 03.1' N 15° 06.7' E
+  kennung: Fl.R. period 2s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-03-02-kvarnericka-vrata
+  - sec-06-01-dugi-otok
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-10-01-rt-movar-und-hrid-mulo
+- nr: '12928'
+  name: Uvala Komaseva, mole, head
+  position: 44° 01.7' N 15° 08.4' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 5
+- nr: '12932'
+  name: Otocic Mrtovnjak
+  position: 44° 00.6' N 15° 10.5' E
+  kennung: Fl.(2)R. period 10s
+  feuerhoehe_m: 27
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '12936'
+  name: Otocic Karantunic
+  position: 44° 00.5' N 15° 14.3' E
+  kennung: Fl.(3)W. period 10s
+  feuerhoehe_m: 30
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '12938'
+  name: Shoal beacon
+  position: 43° 56.7' N 15° 15.2' E
+  kennung: Fl.(2)W. period 10s
+  feuerhoehe_m: 6
+- nr: '12940'
+  name: Otocic Balabra Vela
+  position: 43° 56.8' N 15° 16.7' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 10
+  bauwerkshoehe_m: 4
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-01-dugi-otok
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-07-01-ueberblick
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-01-rt-movar-und-hrid-mulo
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '12944'
+  name: Hrid Galigolica
+  position: 43° 52.6' N 15° 22.2' E
+  kennung: Fl.(2)R. period 10s
+  feuerhoehe_m: 11
+  bauwerkshoehe_m: 8
+- nr: '12948'
+  name: Otocic Kosara, W. head
+  position: 43° 53.0' N 15° 24.3' E
+  kennung: Fl.W. period 5s
+  feuerhoehe_m: 11
+  bauwerkshoehe_m: 7
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '12950'
+  name: Otocic Zizanj
+  position: 43° 52.8' N 15° 26.3' E
+  kennung: Q.(3)W. period 10s
+  feuerhoehe_m: 6
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '12952'
+  name: Plicina Sajda
+  position: 44° 11.2' N 15° 02.0' E
+  kennung: Fl.(2)W. period 10s
+  feuerhoehe_m: 6
+  erwaehnt_in:
+  - sec-05-05-rivanjski-kanal
+- nr: '12954'
+  name: Rt Sveti Petar
+  position: 44° 09.5' N 15° 03.8' E
+  kennung: Fl.(2)G. period 5s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-01-01-ueberblick
+  - sec-02-05-novigradsko-more-und-karinsko-more
+  - sec-05-04-prolaz-zdrelac
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-09-02-kanal-sveti-ante
+  - sec-09-04-krka
+- nr: '12954.5'
+  name: Rt Sveti Petar, SW
+  position: 44° 09.2' N 15° 03.5' E
+  kennung: Fl.G. period 3s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-01-01-ueberblick
+  - sec-02-05-novigradsko-more-und-karinsko-more
+  - sec-05-04-prolaz-zdrelac
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-09-02-kanal-sveti-ante
+  - sec-09-04-krka
+- nr: '12956'
+  name: Ugljan
+  position: 44° 07.8' N 15° 06.4' E
+  kennung: Fl.(2)R. period 5s
+  feuerhoehe_m: 6
+  erwaehnt_in:
+  - sec-05-01-ueberblick
+  - sec-05-04-prolaz-zdrelac
+  - sec-06-02-srednji-kanal
+  - sec-07-01-ueberblick
+- nr: '12960'
+  name: Lukoran, quay, N. head
+  position: 44° 06.3' N 15° 09.1' E
+  kennung: Fl.R. period 2s
+  feuerhoehe_m: 6
+- nr: '12964'
+  name: Sutomiscica, on Rt Sveti Grgur
+  position: 44° 06.0' N 15° 10.2' E
+  kennung: Fl.(2)R. period 5s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-01-01-ueberblick
+  - sec-02-05-novigradsko-more-und-karinsko-more
+  - sec-05-01-ueberblick
+  - sec-05-04-prolaz-zdrelac
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-09-02-kanal-sveti-ante
+  - sec-09-04-krka
+- nr: '12968'
+  name: Poljana, on the shoal
+  position: 44° 05.5' N 15° 11.3' E
+  kennung: Fl.G. period 2s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+- nr: '12972'
+  name: Preko, breakwater, head
+  position: 44° 04.9' N 15° 11.3' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 7
+  erwaehnt_in:
+  - sec-05-01-ueberblick
+- nr: '12976'
+  name: Otocic Osljak, NE. point
+  position: 44° 04.7' N 15° 12.6' E
+  kennung: Fl.(4)W. period 15s
+  feuerhoehe_m: 11
+  bauwerkshoehe_m: 9
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '12980'
+  name: Kali, E. mole, head
+  position: 44° 04.0' N 15° 12.2' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+- nr: '12984'
+  name: Gazemica
+  position: 44° 05.2' N 15° 15.8' E
+  kennung: Fl.G. period 3s
+  feuerhoehe_m: 7
+- nr: '12985'
+  name: Kukljica
+  position: 44° 02.1' N 15° 15.1' E
+  kennung: Fl.G. period 3s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-05-01-ueberblick
+- nr: '12986'
+  name: Mole, head
+  position: 44° 02.0' N 15° 15.0' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 7
+- nr: '12988'
+  name: Luka Petrcane, on Rt Radman
+  position: 44° 10.8' N 15° 09.3' E
+  kennung: Fl.W.R. period 3s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+- nr: '12992'
+  name: Ostri Rat
+  position: 44° 07.8' N 15° 12.3' E
+  kennung: Fl.(3)W. period 10s
+  feuerhoehe_m: 14
+  bauwerkshoehe_m: 14
+  erwaehnt_in:
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+- nr: '12996'
+  name: Zadar, breakwater, head
+  position: 44° 07.1' N 15° 13.5' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal
+  - sec-02-04-novsko-zdrilo
+  - sec-03-01-ueberblick
+  - sec-03-03-silba-und-olib
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-04-02-zadar
+  - sec-04-03-kueste-noerdlich-von-zadar
+  - sec-05-01-ueberblick
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-01-dugi-otok
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-07-01-ueberblick
+  - sec-08-02-vrgadski-kanal
+  - sec-10-03-primosten
+- nr: '13000'
+  name: Istarske Obala, NW. side
+  position: 44° 07.1' N 15° 13.3' E
+  kennung: Fl.G. period 2s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 5
+- nr: '13003'
+  name: Otocic Misnjak
+  position: 44° 01.6' N 15° 15.8' E
+  kennung: Fl.(2)W. period 5s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '13004'
+  name: Sukosan, on Rt Podvara
+  position: 44° 02.6' N 15° 17.8' E
+  kennung: Fl.W.R. period 5s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-04-02-zadar
+  - sec-05-02-pasmanski-kanal
+- nr: '13010'
+  name: Nevidane
+  position: 43° 58.9' N 15° 20.6' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+- nr: '13016'
+  name: Otocic Galesnjak, shoal on S. side
+  position: 43° 58.5' N 15° 23.0' E
+  kennung: Fl.G. period 3s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '13032'
+  name: Otocic Babac, W. point
+  position: 43° 57.4' N 15° 23.6' E
+  kennung: Fl.(2)W. period 5s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '13044'
+  name: Otocic Planac, N. point
+  position: 43° 56.4' N 15° 25.7' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 6
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '13048'
+  name: Otocic Cavatul, off NE. extremity
+  position: 43° 56.3' N 15° 24.8' E
+  kennung: Fl.G. period 3s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '13052'
+  name: Biograd, NW. mole, head
+  position: 43° 56.2' N 15° 26.3' E
+  kennung: Fl.(2)G. period 4s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-05-01-ueberblick
+  - sec-05-02-pasmanski-kanal
+  - sec-05-03-biograd
+- nr: '13056'
+  name: Otocic Sv. Katarina, SW. point
+  position: 43° 55.9' N 15° 25.7' E
+  kennung: Fl.(2)W. period 8s
+  feuerhoehe_m: 9
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '13058'
+  name: Tkon
+  position: 43° 55.4' N 15° 25.1' E
+  kennung: Fl.(2)R. period 5s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-05-01-ueberblick
+  - sec-05-03-biograd
+- nr: '13060'
+  name: Otocic Ostarije, island, S. side
+  position: 43° 54.7' N 15° 28.0' E
+  kennung: Fl.W. period 3s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-01-ueberblick
+  - sec-05-02-pasmanski-kanal
+  - sec-05-03-biograd
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '13062'
+  name: Pakostane
+  position: 43° 54.3' N 15° 30.5' E
+  kennung: Fl.G. period 5s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+- nr: '13063'
+  name: Vrgada
+  position: 43° 51.5' N 15° 30.2' E
+  kennung: Fl.(2)R. period 5s
+  feuerhoehe_m: 7
+  erwaehnt_in:
+  - sec-08-02-vrgadski-kanal
+- nr: '13064'
+  name: Otocici Artice
+  position: 43° 51.9' N 15° 31.5' E
+  kennung: Fl.W. period 5s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-04-03-kueste-noerdlich-von-zadar
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '13068'
+  name: Plicina Kusija
+  position: 43° 51.6' N 15° 33.3' E
+  kennung: Q.(6)+L.Fl.W. period 15s
+  feuerhoehe_m: 6
+- nr: '13072'
+  name: Pirovac, quay, S. head
+  position: 43° 48.9' N 15° 40.0' E
+  kennung: Fl.(2)G. period 5s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-08-03-pirovacki-zaljev
+- nr: '13076'
+  name: Otocic Prisnjak, near W. extremity
+  position: 43° 49.5' N 15° 33.5' E
+  kennung: Fl.(3)W. period 10s
+  feuerhoehe_m: 19
+  bauwerkshoehe_m: 15
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '13080'
+  name: Hrid Misine (Kamicac)
+  position: 43° 48.7' N 15° 33.8' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 9
+  bauwerkshoehe_m: 5
+- nr: '13084'
+  name: Hramina, head of mole, N. side of Otok Murter
+  position: 43° 49.4' N 15° 35.4' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-07-01-ueberblick
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+- nr: '13088'
+  name: Otocic Tegina, NE. point
+  position: 43° 50.2' N 15° 35.4' E
+  kennung: Fl.W. period 2s
+  feuerhoehe_m: 7
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '13092'
+  name: Betina, landing mole, head
+  position: 43° 49.3' N 15° 36.3' E
+  kennung: Fl.G. period 5s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-08-03-pirovacki-zaljev
+- nr: '13096'
+  name: Rt Rat
+  position: 43° 49.4' N 15° 36.9' E
+  kennung: Fl.W. period 5s
+  feuerhoehe_m: 10
+  bauwerkshoehe_m: 9
+- nr: '13104'
+  name: Mole, head
+  position: 43° 47.8' N 15° 38.7' E
+  kennung: Fl.R. period 5s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+- nr: '13112'
+  name: Greben Bacvica
+  position: 43° 44.9' N 15° 42.1' E
+  kennung: Fl.(2)W. period 10s
+  feuerhoehe_m: 8
+  erwaehnt_in:
+  - sec-03-06-molat
+- nr: '13116'
+  name: Plicina Mijoka Buoy
+  position: '43° 45.3'' N '
+  kennung: Fl.(2)W.
+  feuerhoehe_m: null
+- nr: '13120'
+  name: Otocic Maslinjak
+  position: 43° 46.1' N 15° 40.7' E
+  kennung: Fl.G. period 3s
+  feuerhoehe_m: 17
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-07-01-ueberblick
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '13124'
+  name: Rt Murteric, SW. side of Otok Murter
+  position: 43° 46.5' N 15° 37.2' E
+  kennung: Fl.G. period 3s
+  feuerhoehe_m: 19
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-07-01-ueberblick
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+- nr: '13128'
+  name: Otocic Kukuljari, E. islet
+  position: 43° 45.6' N 15° 38.0' E
+  kennung: Fl.W. period 5s
+  feuerhoehe_m: 11
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '13132'
+  name: Sv. Nikola, head of mole (Otok Murter)
+  position: 43° 46.6' N 15° 37.8' E
+  kennung: Fl.G. period 5s
+  feuerhoehe_m: 5
+  bauwerkshoehe_m: 4
+  erwaehnt_in:
+  - sec-02-05-novigradsko-more-und-karinsko-more
+  - sec-07-01-ueberblick
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-09-02-kanal-sveti-ante
+- nr: '13136'
+  name: Otok Smokvica Vela, island, N. point
+  position: 43° 44.0' N 15° 28.3' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 13
+  bauwerkshoehe_m: 8
+  erwaehnt_in:
+  - sec-05-01-ueberblick
+  - sec-06-01-dugi-otok
+  - sec-06-04-telascica
+  - sec-07-01-ueberblick
+  - sec-10-01-rt-movar-und-hrid-mulo
+- nr: '13138'
+  name: Otocic Babina Guzica
+  position: 43° 42.6' N 15° 29.3' E
+  kennung: Fl.(2)G. period 5s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 6
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '13140'
+  name: Otocic Mrtovnjak
+  position: 43° 42.5' N 15° 32.1' E
+  kennung: Fl.(2)W. period 10s
+  feuerhoehe_m: 12
+  bauwerkshoehe_m: 8
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '13142'
+  name: Cavlin Shoal
+  position: 43° 44.5' N 15° 33.4' E
+  kennung: Fl.(2)W. period 5s
+  feuerhoehe_m: 7
+  erwaehnt_in:
+  - sec-08-01-zirjanski-kanal
+- nr: '13143'
+  name: Hrid Mala Mare
+  position: 43° 42.8' N 15° 38.0' E
+  kennung: Fl.(2)W. period 8s
+  feuerhoehe_m: 8
+  erwaehnt_in:
+  - sec-07-01-ueberblick
+- nr: '13144'
+  name: Otok Tijat, on Rt Tijascica
+  position: 43° 42.4' N 15° 46.4' E
+  kennung: Fl.(3)W. period 10s
+  feuerhoehe_m: 13
+  bauwerkshoehe_m: 8
+- nr: '13148'
+  name: Obonjon
+  position: 43° 40.8' N 15° 47.3' E
+  kennung: Fl.(3)R. period 7s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 5
+- nr: '13152'
+  name: Plicina Sestre, in Zlarinski Kanal
+  position: 43° 41.1' N 15° 48.7' E
+  kennung: Fl.(2)W. period 10s
+  feuerhoehe_m: 8
+  erwaehnt_in:
+  - sec-05-05-rivanjski-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-09-01-zufahrten-nach-sibenik
+- nr: '13156'
+  name: Otok Prvic, Uvala Prvicluka, mole, head
+  position: 43° 43.4' N 15° 47.2' E
+  kennung: Fl.G. period 3s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+- nr: '13160'
+  name: Prvic Sepuriue, mole, head
+  position: 43° 43.9' N 15° 47.2' E
+  kennung: Fl.G. period 3s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 5
+- nr: '13164'
+  name: Tribunj
+  position: 43° 45.2' N 15° 44.6' E
+  kennung: Fl.G. period 5s
+  feuerhoehe_m: 5
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-08-03-pirovacki-zaljev
+- nr: '13164.4'
+  name: Breakwater, head
+  position: 43° 45.0' N 15° 44.9' E
+  kennung: Fl.(2)G. period 5s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 5
+- nr: '13168'
+  name: Vodice, S. mole, head
+  position: 43° 45.3' N 15° 46.6' E
+  kennung: Fl.R. period 5s
+  feuerhoehe_m: 7
+  erwaehnt_in:
+  - sec-08-03-pirovacki-zaljev
+- nr: '13172'
+  name: Luka Zlarin, mole, head
+  position: 43° 42.0' N 15° 50.0' E
+  kennung: Fl.W. period 3s
+  feuerhoehe_m: 8
+  bauwerkshoehe_m: 7
+  erwaehnt_in:
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-09-03-sibenik
+- nr: '13176'
+  name: Rt Konj, Otok Lupac, SE. point
+  position: 43° 42.9' N 15° 48.9' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 8
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-10-01-rt-movar-und-hrid-mulo
+  - sec-10-02-luka-rogoznica
+- nr: '13180'
+  name: Plicina Rozenik
+  position: 43° 42.8' N 15° 49.6' E
+  kennung: Fl.G. period 5s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+- nr: '13184'
+  name: Rt Jadrija, entrance, N. side
+  position: 43° 43.3' N 15° 51.0' E
+  kennung: Fl.(2)R. period 6s
+  feuerhoehe_m: 11
+  bauwerkshoehe_m: 12
+  erwaehnt_in:
+  - sec-09-02-kanal-sveti-ante
+- nr: '13188'
+  name: Hrid Rocni, entrance, S. side
+  position: 43° 43.2' N 15° 51.1' E
+  kennung: Fl.G. period 3s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-09-02-kanal-sveti-ante
+- nr: '13192'
+  name: Fort Sv. Nikola, NW. side
+  position: 43° 43.3' N 15° 51.3' E
+  kennung: Fl.G. period 2s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal
+  - sec-02-05-novigradsko-more-und-karinsko-more
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-05-rivanjski-kanal
+  - sec-09-02-kanal-sveti-ante
+- nr: '13196'
+  name: Rt Debeli, N. side
+  position: 43° 43.5' N 15° 51.3' E
+  kennung: Fl.R. period 2s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 5
+- nr: '13200'
+  name: Rt Senisna, S. shore
+  position: 43° 43.5' N 15° 51.5' E
+  kennung: Fl.G. period 2s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 7
+- nr: '13204'
+  name: Rt Svet Ante, S. shore
+  position: 43° 43.6' N 15° 52.3' E
+  kennung: Fl.G. period 2s
+  feuerhoehe_m: 9
+  bauwerkshoehe_m: 7
+  erwaehnt_in:
+  - sec-01-01-ueberblick
+  - sec-02-05-novigradsko-more-und-karinsko-more
+  - sec-03-03-silba-und-olib
+  - sec-05-04-prolaz-zdrelac
+  - sec-06-01-dugi-otok
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-09-02-kanal-sveti-ante
+  - sec-09-04-krka
+- nr: '13208'
+  name: Rt Svet Kriz, N. shore
+  position: 43° 43.7' N 15° 52.6' E
+  kennung: Fl.R. period 2s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-01-01-ueberblick
+  - sec-02-05-novigradsko-more-und-karinsko-more
+  - sec-05-04-prolaz-zdrelac
+  - sec-06-01-dugi-otok
+  - sec-06-03-prolaz-maknare
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-09-02-kanal-sveti-ante
+  - sec-09-04-krka
+- nr: '13212'
+  name: Rt Baba, N. shore
+  position: 43° 43.7' N 15° 52.1' E
+  kennung: Fl.R. period 2s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-05-02-pasmanski-kanal
+- nr: '13216'
+  name: Rt Juzni Turan, S. shore
+  position: 43° 43.7' N 15° 53.1' E
+  kennung: Fl.(2)G. period 5s
+  feuerhoehe_m: 8
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-09-02-kanal-sveti-ante
+- nr: '13220'
+  name: Plicini Paklena
+  position: 43° 43.7' N 15° 53.2' E
+  kennung: Fl.G. period 2s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-05-05-rivanjski-kanal
+  - sec-08-01-zirjanski-kanal
+  - sec-10-03-primosten
+- nr: '13224'
+  name: Sibenik, on Gata Krk
+  position: 43° 45.0' N 15° 53.5' E
+  kennung: Fl.W. period 3s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-06-02-srednji-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-09-02-kanal-sveti-ante
+  - sec-09-03-sibenik
+  - sec-09-04-krka
+  - sec-10-04-blitvenica
+- nr: '13231'
+  name: Gat Vrulje
+  position: 43° 43.7' N 15° 53.7' E
+  kennung: Fl.(3)W. period 9s
+  feuerhoehe_m: 9
+  erwaehnt_in:
+  - sec-03-06-molat
+- nr: '13232'
+  name: Gata Martinska, S. corner
+  position: 43° 44.3' N 15° 52.6' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 6
+- nr: '13234'
+  name: Rt. Vela Kapela
+  position: 43° 45.7' N 15° 51.0' E
+  kennung: Fl.G. period 2s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 3
+  erwaehnt_in:
+  - sec-01-01-ueberblick
+  - sec-01-03-stara-novalja
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-03-03-silba-und-olib
+  - sec-06-01-dugi-otok
+  - sec-06-04-telascica
+  - sec-07-01-ueberblick
+  - sec-10-01-rt-movar-und-hrid-mulo
+- nr: '13236'
+  name: Plicina Krapanj
+  position: 43° 41.2' N 15° 54.0' E
+  kennung: Fl.R. period 2s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5
+- nr: '13240'
+  name: Otok Kraprnj, mole, head
+  position: 43° 40.4' N 15° 55.1' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 6
+- nr: '13248'
+  name: Otok Krbela Vela, SE. point
+  position: 43° 39.3' N 15° 54.8' E
+  kennung: Fl.R. period 2s
+  feuerhoehe_m: 7
+  erwaehnt_in:
+  - sec-06-01-dugi-otok
+  - sec-06-04-telascica
+  - sec-07-01-ueberblick
+  - sec-10-01-rt-movar-und-hrid-mulo
+- nr: '13252'
+  name: Rt Ostrica Vela
+  position: 43° 38.9' N 15° 54.1' E
+  kennung: Fl.G. period 2s
+  feuerhoehe_m: 9
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-06-01-dugi-otok
+  - sec-06-04-telascica
+  - sec-07-01-ueberblick
+  - sec-10-01-rt-movar-und-hrid-mulo
+- nr: '13256'
+  name: Otocic Dvainka, NW. point
+  position: 43° 39.3' N 15° 52.7' E
+  kennung: Fl.W. period 5s
+  feuerhoehe_m: 8
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '13258'
+  name: Zablace, breakwater, head
+  position: 43° 42.3' N 15° 52.0' E
+  kennung: Fl.G. period 3s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-09-03-sibenik
+- nr: '13259'
+  name: Solaris Marina
+  position: 43° 41.9' N 15° 52.6' E
+  kennung: Fl.(2)G. period 5s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-09-03-sibenik
+- nr: '13260'
+  name: Rt Rat, Otok Zlarin, SE. extremity
+  position: 43° 39.7' N 15° 52.2' E
+  kennung: Fl.(2)W. period 5s
+  feuerhoehe_m: 12
+  bauwerkshoehe_m: 8
+  erwaehnt_in:
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-09-03-sibenik
+- nr: '13264'
+  name: Otocic Drvenik
+  position: 43° 40.1' N 15° 52.9' E
+  kennung: Fl.G. period 3s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-01-rt-movar-und-hrid-mulo
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '13268'
+  name: Otocic Komorica, S. entrance to Zlarinski
+  position: 43° 39.0' N 15° 50.4' E
+  kennung: Fl.(2)R. period 8s
+  feuerhoehe_m: 11
+  bauwerkshoehe_m: 7
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '13272'
+  name: Otok Zmajan, on Rt Sir
+  position: 43° 40.8' N 15° 46.4' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 10
+  bauwerkshoehe_m: 5
+- nr: '13276'
+  name: Otok Kaprije, on Rt Lemes
+  position: 43° 40.2' N 15° 43.3' E
+  kennung: Fl.G. period 3s
+  feuerhoehe_m: 8
+  bauwerkshoehe_m: 4
+- nr: '13280'
+  name: Luka Kaprije, quay, head
+  position: 43° 41.3' N 15° 42.5' E
+  kennung: Fl.W. period 3s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 6
+- nr: '13284'
+  name: Otok Kakan, SE. extremity
+  position: 43° 40.7' N 15° 41.5' E
+  kennung: Fl.(2)R. period 5s
+  feuerhoehe_m: 8
+  bauwerkshoehe_m: 4
+  erwaehnt_in:
+  - sec-08-01-zirjanski-kanal
+- nr: '13286'
+  name: Otocic Raparasnjak
+  position: 43° 40.9' N 15° 35.2' E
+  kennung: Fl.W. period 4s
+  feuerhoehe_m: 21
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '13288'
+  name: Brak Prascica
+  position: 43° 40.5' N 15° 38.6' E
+  kennung: Fl.(2)W. period 10s
+  feuerhoehe_m: 6
+  erwaehnt_in:
+  - sec-03-02-kvarnericka-vrata
+  - sec-10-01-rt-movar-und-hrid-mulo
+- nr: '13292'
+  name: Otok Zirje, on Rt Muna
+  position: 43° 39.9' N 15° 39.4' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 9
+  erwaehnt_in:
+  - sec-07-01-ueberblick
+  - sec-08-01-zirjanski-kanal
+- nr: '13296'
+  name: Otocic Ravan
+  position: 43° 39.6' N 15° 44.2' E
+  kennung: Fl.W. period 5s
+  feuerhoehe_m: 12
+  bauwerkshoehe_m: 8
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '13298'
+  name: Rasohe
+  position: 43° 37.6' N 15° 43.8' E
+  kennung: Fl.(2)R. period 5s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 6
+- nr: '13300'
+  name: Otocic Hrbosnjak
+  position: 43° 38.8' N 15° 44.3' E
+  kennung: Fl.R. period 5s
+  feuerhoehe_m: 25
+  bauwerkshoehe_m: 5
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '13304'
+  name: Otocic Blitvenica
+  position: 43° 37.5' N 15° 34.5' E
+  kennung: Fl.(2)W. period 30s
+  feuerhoehe_m: 38
+  bauwerkshoehe_m: 21
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '13308'
+  name: Primosten, mole, head
+  position: 43° 35.1' N 15° 55.4' E
+  kennung: Fl.R. period 5s
+  feuerhoehe_m: 8
+  bauwerkshoehe_m: 7
+  erwaehnt_in:
+  - sec-07-01-ueberblick
+  - sec-10-03-primosten
+- nr: '13312'
+  name: Vojske, on W. mole, head
+  position: 43° 35.1' N 15° 55.7' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 7
+- nr: '13316'
+  name: Rt Kremik
+  position: 43° 34.5' N 15° 55.0' E
+  kennung: Fl.W. period 3s
+  feuerhoehe_m: 10
+  bauwerkshoehe_m: 8
+  erwaehnt_in:
+  - sec-10-03-primosten
+- nr: '13318'
+  name: SE. point
+  position: 43° 33.9' N 15° 56.0' E
+  kennung: Fl.(2)R. period 5s
+  feuerhoehe_m: 12
+  bauwerkshoehe_m: 5
+- nr: '13319'
+  name: Rt Zecevo
+  position: 43° 33.5' N 15° 55.5' E
+  kennung: Fl.(2)G. period 5s
+  feuerhoehe_m: 6
+  bauwerkshoehe_m: 5
+- nr: '13320'
+  name: Plicina Peles, on reef
+  position: 43° 33.9' N 15° 54.6' E
+  kennung: Fl.R. period 2s
+  feuerhoehe_m: 8
+  bauwerkshoehe_m: 7
+  erwaehnt_in:
+  - sec-10-03-primosten
+- nr: '13322'
+  name: Greban Grbavac
+  position: 43° 33.6' N 15° 53.0' E
+  kennung: Fl.(2)W. period 5s
+  feuerhoehe_m: 7
+  erwaehnt_in:
+  - sec-09-01-zufahrten-nach-sibenik
+- nr: '13324'
+  name: Hrid Mulo
+  position: 43° 30.9' N 15° 55.1' E
+  kennung: Fl.W. period 5s
+  feuerhoehe_m: 23
+  bauwerkshoehe_m: 18
+  erwaehnt_in:
+  - sec-10-01-rt-movar-und-hrid-mulo
+- nr: '13328'
+  name: Rt Gradina
+  position: 43° 31.3' N 15° 57.7' E
+  kennung: Fl.R. period 5s
+  feuerhoehe_m: 15
+  bauwerkshoehe_m: 4
+  erwaehnt_in:
+  - sec-10-02-luka-rogoznica
+- nr: '13332'
+  name: Uvala Razanj, entrance, E. side
+  position: 43° 30.7' N 15° 58.5' E
+  kennung: Fl.R. period 3s
+  feuerhoehe_m: 7
+  erwaehnt_in:
+  - sec-02-01-suedlicher-velebitski-kanal
+- nr: '13333'
+  name: Hrid Razanjski Skoljic, N. of Razanj
+  position: 43° 30.9' N 15° 58.3' E
+  kennung: Q.(9)W. period 15s
+  feuerhoehe_m: 7
+  erwaehnt_in:
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-07-01-ueberblick
+  - sec-08-03-pirovacki-zaljev
+- nr: '13334'
+  name: Cape Kopara
+  position: 43° 31.2' N 15° 58.3' E
+  kennung: Fl.(2)R. period 5s
+  feuerhoehe_m: 9
+- nr: '13336'
+  name: Hrid Kalebinjak, E. of Otocic Smokvica
+  position: 43° 30.8' N 15° 56.8' E
+  kennung: Fl.(2)W. period 10s
+  feuerhoehe_m: 7
+  erwaehnt_in:
+  - sec-01-04-rt-lun-und-paski-kanal
+  - sec-02-01-suedlicher-velebitski-kanal
+  - sec-04-01-zadarski-kanal-und-ansteuerung
+  - sec-05-02-pasmanski-kanal
+  - sec-05-05-rivanjski-kanal
+  - sec-06-02-srednji-kanal
+  - sec-06-03-prolaz-maknare
+  - sec-06-04-telascica
+  - sec-08-01-zirjanski-kanal
+  - sec-08-02-vrgadski-kanal
+  - sec-08-03-pirovacki-zaljev
+  - sec-09-01-zufahrten-nach-sibenik
+  - sec-10-01-rt-movar-und-hrid-mulo
+  - sec-10-03-primosten
+  - sec-10-04-blitvenica
+- nr: '13340'
+  name: Pier, outer head
+  position: 43° 31.6' N 15° 58.1' E
+  kennung: Fl.G. period 3s
+  feuerhoehe_m: 7
+  bauwerkshoehe_m: 5

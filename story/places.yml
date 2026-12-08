@@ -48,7 +48,6 @@ places:
   name: Novigradsko more
   kind: Ort
   sections:
-  - sec-02-04-novsko-zdrilo
   - sec-02-05-novigradsko-more-und-karinsko-more
   position:
     lat: 44.2
@@ -215,7 +214,6 @@ places:
   kind: Kanal
   sections:
   - sec-09-01-zufahrten-nach-sibenik
-  - sec-09-03-sibenik
   position:
     lat: 43.66667
     lon: 15.86667
@@ -357,14 +355,13 @@ places:
   sections:
   - sec-01-03-stara-novalja
   position:
-    lat: 44.61667
-    lon: 14.86667
-    accuracy: 1
+    lat: 44.605
+    lon: 14.87167
+    accuracy: 0.1
     accuracy_unit: sm
     source: text
-    note: 'Übernommen aus chapters/01-pag/sections/03-stara-novalja.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
-      Rt Deda (44°37''N, 14°52''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
-      in diesem Lauf nicht neu bestätigt.'
+    note: Feuerposition Rt Deda nach NGA Pub. 113, November 2025, Nr. 12640 (44°36,3'N, 14°52,3'E). Bezugspunkt
+      ist das Feuer, kein Einfahrts- oder Ankerwegpunkt. Ersetzt die gerundete Seehandbuchangabe 44°37'N, 14°52'E.
 - id: pl-stara-novalja
   name: Stara Novalja
   kind: Ort
@@ -402,8 +399,8 @@ places:
   name: Velebitski kanal
   kind: Kanal
   sections:
-  - sec-01-05-ostseite-und-bora
   - sec-02-01-suedlicher-velebitski-kanal
+  - sec-01-01-ueberblick
 - id: pl-aci-marina-simuni
   name: ACI Marina Šimuni
   kind: Marina
@@ -909,22 +906,22 @@ places:
   name: Božava
   kind: Ort
   sections:
-  - sec-06-04-telascica
+  - sec-06-01-dugi-otok
 - id: pl-brbinj
   name: Brbinj
   kind: Ort
   sections:
-  - sec-06-04-telascica
+  - sec-06-01-dugi-otok
 - id: pl-uvala-lucina-bei-brbinj
   name: Uvala Lučina bei Brbinj
   kind: Bucht
   sections:
-  - sec-06-04-telascica
+  - sec-06-01-dugi-otok
 - id: pl-marina-veli-rat
   name: Marina Veli Rat
   kind: Marina
   sections:
-  - sec-06-04-telascica
+  - sec-06-01-dugi-otok
   position:
     lat: 44.14338889
     lon: 14.84808333
@@ -1108,7 +1105,7 @@ places:
   name: Rt Podvara
   kind: Kap
   sections:
-  - sec-05-03-biograd
+  - sec-05-02-pasmanski-kanal
   position:
     lat: 44.05
     lon: 15.3

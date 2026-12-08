@@ -53,8 +53,8 @@ zuordnungen:
   ebene: 3
   bezug: ausgearbeitet
 - orts_id: pl-velebitski-kanal
-  abschnitt: sec-01-05-ostseite-und-bora
-  pfad: chapters/01-pag/sections/05-ostseite-und-bora.md
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-pag/sections/01-ueberblick.md
   ueberschrift: Velebitski kanal und Bora
   ebene: 3
   bezug: ausgearbeitet
@@ -193,26 +193,26 @@ zuordnungen:
 - orts_id: pl-silba-osthafen
   abschnitt: sec-03-03-silba-und-olib
   pfad: chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md
-  ueberschrift: Silba – Osthafen, Žalić und Sv. Ante
-  ebene: 3
+  ueberschrift: Osthafen, Žalić und Sv. Ante
+  ebene: 4
   bezug: ausgearbeitet
 - orts_id: pl-zalic
   abschnitt: sec-03-03-silba-und-olib
   pfad: chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md
-  ueberschrift: Silba – Osthafen, Žalić und Sv. Ante
-  ebene: 3
+  ueberschrift: Osthafen, Žalić und Sv. Ante
+  ebene: 4
   bezug: ausgearbeitet
 - orts_id: pl-uvala-sv-ante-auf-silba
   abschnitt: sec-03-03-silba-und-olib
   pfad: chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md
-  ueberschrift: Silba – Osthafen, Žalić und Sv. Ante
-  ebene: 3
+  ueberschrift: Osthafen, Žalić und Sv. Ante
+  ebene: 4
   bezug: ausgearbeitet
 - orts_id: pl-olib-hafen
   abschnitt: sec-03-03-silba-und-olib
   pfad: chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md
-  ueberschrift: Olib – Hafen
-  ebene: 3
+  ueberschrift: Hafen
+  ebene: 4
   bezug: ausgearbeitet
 - orts_id: pl-premuda
   abschnitt: sec-03-04-premuda-und-skarda
@@ -545,39 +545,27 @@ zuordnungen:
   ebene: 3
   bezug: ausgearbeitet
 - orts_id: pl-bozava
-  abschnitt: sec-06-04-telascica
-  pfad: chapters/06-dugi-otok-und-telascica/sections/04-telascica.md
+  abschnitt: sec-06-01-dugi-otok
+  pfad: chapters/06-dugi-otok-und-telascica/sections/01-dugi-otok.md
   ueberschrift: Božava
   ebene: 3
   bezug: ausgearbeitet
 - orts_id: pl-brbinj
-  abschnitt: sec-06-04-telascica
-  pfad: chapters/06-dugi-otok-und-telascica/sections/04-telascica.md
+  abschnitt: sec-06-01-dugi-otok
+  pfad: chapters/06-dugi-otok-und-telascica/sections/01-dugi-otok.md
   ueberschrift: Brbinj und Uvala Lučina
   ebene: 3
   bezug: ausgearbeitet
 - orts_id: pl-uvala-lucina-bei-brbinj
-  abschnitt: sec-06-04-telascica
-  pfad: chapters/06-dugi-otok-und-telascica/sections/04-telascica.md
+  abschnitt: sec-06-01-dugi-otok
+  pfad: chapters/06-dugi-otok-und-telascica/sections/01-dugi-otok.md
   ueberschrift: Brbinj und Uvala Lučina
   ebene: 3
   bezug: ausgearbeitet
 - orts_id: pl-marina-veli-rat
-  abschnitt: sec-06-04-telascica
-  pfad: chapters/06-dugi-otok-und-telascica/sections/04-telascica.md
+  abschnitt: sec-06-01-dugi-otok
+  pfad: chapters/06-dugi-otok-und-telascica/sections/01-dugi-otok.md
   ueberschrift: Marina Veli Rat
-  ebene: 3
-  bezug: ausgearbeitet
-- orts_id: pl-sali
-  abschnitt: sec-06-04-telascica
-  pfad: chapters/06-dugi-otok-und-telascica/sections/04-telascica.md
-  ueberschrift: Sali und Božava – Grenzabfertigung
-  ebene: 3
-  bezug: ausgearbeitet
-- orts_id: pl-bozava
-  abschnitt: sec-06-04-telascica
-  pfad: chapters/06-dugi-otok-und-telascica/sections/04-telascica.md
-  ueberschrift: Sali und Božava – Grenzabfertigung
   ebene: 3
   bezug: ausgearbeitet
 - orts_id: pl-kornat
@@ -595,13 +583,13 @@ zuordnungen:
 - orts_id: pl-nationalpark-kornati
   abschnitt: sec-07-01-ueberblick
   pfad: chapters/07-kornaten/sections/01-ueberblick.md
-  ueberschrift: Nationalpark Kornati und ACI Marina Piškera
+  ueberschrift: Nationalpark Kornati
   ebene: 3
   bezug: ausgearbeitet
 - orts_id: pl-aci-marina-piskera
   abschnitt: sec-07-01-ueberblick
   pfad: chapters/07-kornaten/sections/01-ueberblick.md
-  ueberschrift: Nationalpark Kornati und ACI Marina Piškera
+  ueberschrift: ACI Marina Piškera
   ebene: 3
   bezug: ausgearbeitet
 - orts_id: pl-aci-marina-zut
@@ -643,14 +631,14 @@ zuordnungen:
 - orts_id: pl-pirovacki-zaljev
   abschnitt: sec-08-03-pirovacki-zaljev
   pfad: chapters/08-murter-und-vodice/sections/03-pirovacki-zaljev.md
-  ueberschrift: 8.3 Pirovački zaljev
-  ebene: 1
+  ueberschrift: Pirovački zaljev
+  ebene: 3
   bezug: ausgearbeitet
 - orts_id: pl-pirovac
   abschnitt: sec-08-03-pirovacki-zaljev
   pfad: chapters/08-murter-und-vodice/sections/03-pirovacki-zaljev.md
-  ueberschrift: 8.3 Pirovački zaljev
-  ebene: 1
+  ueberschrift: Pirovački zaljev
+  ebene: 3
   bezug: ausgearbeitet
 - orts_id: pl-tisno
   abschnitt: sec-08-03-pirovacki-zaljev
@@ -763,25 +751,25 @@ zuordnungen:
 - orts_id: pl-plic-veli-brak
   abschnitt: sec-10-01-rt-movar-und-hrid-mulo
   pfad: chapters/10-primosten-und-rogoznica/sections/01-rt-movar-und-hrid-mulo.md
-  ueberschrift: Plić Veli Brak
+  ueberschrift: Untiefen und Inselchen vor Rt Movar
   ebene: 3
   bezug: ausgearbeitet
 - orts_id: pl-svilan
   abschnitt: sec-10-01-rt-movar-und-hrid-mulo
   pfad: chapters/10-primosten-und-rogoznica/sections/01-rt-movar-und-hrid-mulo.md
-  ueberschrift: Svilan
+  ueberschrift: Untiefen und Inselchen vor Rt Movar
   ebene: 3
   bezug: ausgearbeitet
 - orts_id: pl-smokvica-vela
   abschnitt: sec-10-01-rt-movar-und-hrid-mulo
   pfad: chapters/10-primosten-und-rogoznica/sections/01-rt-movar-und-hrid-mulo.md
-  ueberschrift: Smokvica Vela
+  ueberschrift: Untiefen und Inselchen vor Rt Movar
   ebene: 3
   bezug: ausgearbeitet
 - orts_id: pl-rt-konj
   abschnitt: sec-10-01-rt-movar-und-hrid-mulo
   pfad: chapters/10-primosten-und-rogoznica/sections/01-rt-movar-und-hrid-mulo.md
-  ueberschrift: Rt Konj
+  ueberschrift: Untiefen und Inselchen vor Rt Movar
   ebene: 3
   bezug: ausgearbeitet
 - orts_id: pl-luka-rogoznica
@@ -826,12 +814,6 @@ zuordnungen:
   ueberschrift: Marina Kremik
   ebene: 3
   bezug: ausgearbeitet
-- orts_id: pl-luka-primosten
-  abschnitt: sec-10-03-primosten
-  pfad: chapters/10-primosten-und-rogoznica/sections/03-primosten.md
-  ueberschrift: Primošten – Yachtverkehr
-  ebene: 3
-  bezug: ausgearbeitet
 - orts_id: pl-otocic-blitvenica
   abschnitt: sec-10-04-blitvenica
   pfad: chapters/10-primosten-und-rogoznica/sections/04-blitvenica.md
@@ -848,12 +830,6 @@ zuordnungen:
   abschnitt: sec-02-01-suedlicher-velebitski-kanal
   pfad: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/01-suedlicher-velebitski-kanal.md
   ueberschrift: Otočići Ražanci
-  ebene: 3
-  bezug: bestehender Abschnittsbezug; teilweise beiläufige Erwähnung
-- orts_id: pl-novigradsko-more
-  abschnitt: sec-02-04-novsko-zdrilo
-  pfad: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/04-novsko-zdrilo.md
-  ueberschrift: Maslenica und Brücken
   ebene: 3
   bezug: bestehender Abschnittsbezug; teilweise beiläufige Erwähnung
 - orts_id: pl-prolaz-maknare
@@ -886,12 +862,6 @@ zuordnungen:
   ueberschrift: 8.2 Vrgadski kanal
   ebene: 1
   bezug: bestehender Abschnittsbezug; teilweise beiläufige Erwähnung
-- orts_id: pl-sibenski-kanal
-  abschnitt: sec-09-03-sibenik
-  pfad: chapters/09-sibenik-und-krka/sections/03-sibenik.md
-  ueberschrift: 9.3 Šibenik
-  ebene: 1
-  bezug: bestehender Abschnittsbezug; teilweise beiläufige Erwähnung
 - orts_id: pl-rt-movar
   abschnitt: sec-10-03-primosten
   pfad: chapters/10-primosten-und-rogoznica/sections/03-primosten.md
@@ -899,11 +869,23 @@ zuordnungen:
   ebene: 1
   bezug: bestehender Abschnittsbezug; teilweise beiläufige Erwähnung
 - orts_id: pl-rt-podvara
+  abschnitt: sec-05-02-pasmanski-kanal
+  pfad: chapters/05-ugljan-und-pasman/sections/02-pasmanski-kanal.md
+  ueberschrift: Sperrbereich südlich Rt Podvara
+  ebene: 4
+  bezug: Objekt mit übernommener Textposition
+- orts_id: pl-prolaz-proversa
+  abschnitt: sec-07-01-ueberblick
+  pfad: chapters/07-kornaten/sections/01-ueberblick.md
+  ueberschrift: Mala Proversa
+  ebene: 4
+  bezug: ausgearbeitet
+- orts_id: pl-tkon
   abschnitt: sec-05-03-biograd
   pfad: chapters/05-ugljan-und-pasman/sections/03-biograd.md
-  ueberschrift: Biograd
-  ebene: 3
-  bezug: Objekt mit übernommener Textposition
+  ueberschrift: 5.3 Biograd und Tkon
+  ebene: 1
+  bezug: Abschnittstitel
 verschiebungen:
 - aus: sec-03-06-molat
   nach: sec-03-03-silba-und-olib
@@ -2437,3 +2419,18 @@ kartenabgleich:
   neue_fachlich_erledigte_luecken: 0
   offene_notwendige_positionszuordnungen: 81
   borik_vorfeldpunkt: aus Kartenansicht abgeleiteter Kandidat; nautische Prüfung offen
+fortschreibung_2026_12_08_initialisierung:
+  datum: '2026-12-08'
+  grundlage: Initialisierungs-Überarbeitung Norddalmatien (Thread „Band Norddalmatien veröffentlichungsfertig machen“)
+  aenderungen:
+  - 'Velebitski kanal und Bora von 1.5 nach 1.1 verschoben; 1.5 heißt „Westküste: Šimuni und Novalja“.'
+  - 'Silba und Olib: Hafenüberschriften als Themen (####) unter dem jeweiligen Ort zusammengeführt.'
+  - Božava, Brbinj/Lučina und Marina Veli Rat von 6.4 nach 6.1 verschoben; Sammelüberschrift Grenzabfertigung aufgelöst.
+  - 'Kornaten: Nationalpark und ACI Marina Piškera getrennt; Mala Proversa als Thema ergänzt.'
+  - 8.3 heißt „Murter und Vodice“; Pirovački zaljev als eigener Ort (###).
+  - '10.1: Einzelüberschriften für Plić Veli Brak, Svilan, Smokvica Vela und Rt Konj zu „Untiefen und Inselchen
+    vor Rt Movar“ zusammengefasst.'
+  - Rt Podvara von 5.3 nach 5.2 (Sperrbereich) verschoben.
+  - Beiläufige Erwähnungen ohne Fundstelle im neuen Text entfernt (Šibenski kanal in 9.3, Novigradsko more in 2.4,
+    Yachtverkehr Primošten als Dublette).
+  hinweis: Reine Neuzuordnung; keine neue Positionsbestätigung.

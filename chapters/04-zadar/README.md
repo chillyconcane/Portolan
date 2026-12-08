@@ -22,4 +22,4 @@ Zadar als Hafen und Ausgangspunkt beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem Regelwerk für regionale Revierbände überarbeitet und nach Orten gegliedert. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

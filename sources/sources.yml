@@ -1,21 +1,4 @@
 references:
-- id: src-nga-pub131-2025
-  type: book
-  title: Sailing Directions (Enroute) Western Mediterranean, Pub. 131
-  author:
-  - literal: National Geospatial-Intelligence Agency
-  edition: '19'
-  issued:
-    date-parts:
-    - - 2025
-  publisher: National Geospatial-Intelligence Agency
-  publisher-place: Springfield, Virginia
-  URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Bereitgestellte Abgleichsfassung, keine
-    pauschale Neubestätigung vorhandener Angaben.
-  gw:
-    kind: book
-    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
 - id: src-nga-pub132-2020-stand2024
   type: book
   title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
@@ -203,3 +186,229 @@ references:
       - 8
   note: Sechs sichtbare Marina-Ortseinträge und ein eigener Borik-Vorfeldpunkt als Kartenkandidaten dokumentiert;
     genaue Links und Prüfgrenzen in research/kartenabgleich-2026-12-08.yml. Keine nautische Bestätigung.
+- id: src-nga-pub113-2025-11
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean
+    Sea, Black Sea and Azovskoye More'
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+      - 11
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/Publications/NGALOL
+  note: Ausgabe November 2025; Feuer Nr. 12600 bis 13340 am 8. Dezember 2026 elektronisch abgeglichen (research/feuerabgleich-2026-12-08.yml).
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-hr-pravilnik-nn52-2025
+  type: legislation
+  title: Pravilnik o sigurnosti pomorske plovidbe u unutarnjim morskim vodama i teritorijalnom moru Republike Hrvatske
+    te načinu i uvjetima obavljanja nadzora i upravljanja pomorskim prometom
+  author:
+  - literal: Ministarstvo mora, prometa i infrastrukture
+  issued:
+    date-parts:
+    - - 2025
+      - 3
+      - 21
+  container-title: Narodne novine 52/2025
+  URL: https://narodne-novine.nn.hr/clanci/sluzbeni/full/2025_03_52_685.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: In Kraft seit 29.03.2025. Art. 50, 53, 57, 61–65 und 70 am 08.12.2026 im Browser gelesen (Bericht nachrecherche-adria-ost-nord).
+    Änderungen NN 40/2026, 53/2026 und 75/2026 nicht ausgewertet.
+  gw:
+    kind: norm
+    version_date: '2025-03-29'
+    license: Amtliches Werk; Gesetze und Verordnungen sind nach kroatischem Urheberrecht nicht geschützt
+    attribution: Narodne novine 52/2025, Pravilnik o sigurnosti pomorske plovidbe u unutarnjim morskim vodama i teritorijalnom moru Republike Hrvatske
+- id: src-web-cruiserswiki
+  type: webpage
+  title: CruisersWiki
+  author:
+  - literal: CruisersWiki
+  URL: https://www.cruiserswiki.org
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: Revierwiki; Seiten zu Pag, Šimuni, Premuda, Ist, Molat, Zadar, Marina Kornati, Ugljan, Pašman, Dugi otok,
+    Marina Jezera, Krka, Skradin, Kremik, Primošten und Frapa. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
+  gw:
+    kind: web
+- id: src-web-noonsite
+  type: webpage
+  title: noonsite
+  author:
+  - literal: noonsite
+  URL: https://www.noonsite.com
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: Seglerportal; Zadar, Dugi otok, Marinas. Ergänzende, nicht amtliche Quelle.
+  gw:
+    kind: web
+- id: src-web-adac-skipper
+  type: webpage
+  title: ADAC Skipper-Portal
+  author:
+  - literal: ADAC
+  URL: https://skipper.adac.de
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Marinaangaben Zadar, Šimuni, Jezera und Žut; Websuche 08.12.2026. Ergänzende, nicht amtliche Quelle.
+  gw:
+    kind: web
+- id: src-web-predictwind
+  type: webpage
+  title: PredictWind Marinas
+  author:
+  - literal: PredictWind
+  URL: https://www.predictwind.com/marinas/croatia
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Marinaangaben Zadar, Šimuni, Jezera und Skradin. Ergänzende, nicht amtliche Quelle.
+  gw:
+    kind: web
+- id: src-web-total-croatia-sailing
+  type: webpage
+  title: Total Croatia Sailing
+  author:
+  - literal: Total Croatia Sailing
+  URL: https://total-croatia-sailing.com
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: Marinaangaben Molat, Krka/Skradin und Rogoznica. Ergänzende, nicht amtliche Quelle.
+  gw:
+    kind: web
+- id: src-web-seahelp
+  type: webpage
+  title: SeaHelp – Öffnungszeiten Brücke Tisno
+  author:
+  - literal: SeaHelp
+  URL: https://www.sea-help.eu/news-allgemein/oeffnungszeiten-bruecke-tisno-2022/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Meldung zu den Öffnungszeiten der Brücke Tisno ab Juni 2022 nach Tourismusverband Tisno; Revierhinweise
+    Dugi otok und Murter (Recherche 27.11.2026).
+  gw:
+    kind: web
+- id: src-web-enavtika
+  type: webpage
+  title: eNavtika – Tisno
+  author:
+  - literal: eNavtika
+  URL: https://enavtika.si/en/zanimivost-tisno-sibenik
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Undatierte Angaben zu Brückenöffnung außerhalb der Saison und Tiefe unter der Brücke Tisno.
+  gw:
+    kind: web
+- id: src-web-my-sea
+  type: webpage
+  title: my-sea
+  author:
+  - literal: my-sea
+  URL: https://www.my-sea.com
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: Revierportal; Dugi otok, Murter, Krka. Ergänzende, nicht amtliche Quelle.
+  gw:
+    kind: web
+- id: src-web-yacht-zdrelac
+  type: webpage
+  title: 'Kroatien: Der Mastkiller'
+  author:
+  - literal: Yacht
+  URL: https://www.yacht.de/en/distress-at-sea/croatia-the-mast-killer/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Bericht zur Brücke Ždrelac (16,5 m) und Strom bis 4 kn. Fachpresse, nicht amtlich.
+  gw:
+    kind: web
+- id: src-web-wikipedia-bruecken
+  type: webpage
+  title: 'Wikipedia: Maslenica Bridge (A1), Maslenica Bridge (D8), Ždrelac Bridge'
+  author:
+  - literal: Wikipedia
+  URL: https://en.wikipedia.org/wiki/Maslenica_Bridge_(D8)
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Brückendaten (lichte Höhen 55 m, 65 m, 16 m) zum Abgleich mit dem Seehandbuch; nicht amtlich.
+  gw:
+    kind: web
+- id: src-web-telascica
+  type: webpage
+  title: Park prirode Telašćica
+  author:
+  - literal: Javna ustanova Park prirode Telašćica
+  URL: https://www.telascica.hr
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: Tageskarten, Bojen und Geschwindigkeitslinie; Preisstand 2026 (Recherche 27.11.2026, Lauf run-003).
+  gw:
+    kind: web
+- id: src-web-np-krka
+  type: webpage
+  title: Nacionalni park Krka – Preisliste
+  author:
+  - literal: Javna ustanova Nacionalni park Krka
+  URL: https://www.npkrka.hr
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: Eintrittspreise je Person 2027 und Bootsverbindung Skradin–Skradinski buk (Recherche 27.11.2026, Lauf run-003);
+    nicht erneut abgerufen.
+  gw:
+    kind: web
+- id: src-web-htz-nautik
+  type: webpage
+  title: Kroatische Zentrale für Tourismus – Nautik
+  author:
+  - literal: Hrvatska turistička zajednica
+  URL: https://croatia.hr
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: Marinaübersicht (Stand 2023) für Biograd und Murter. Ergänzende Quelle.
+  gw:
+    kind: web

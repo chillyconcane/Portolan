@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Regeln und Gebühren des Nationalparks, Ankerbuchten, Konobas mit Bojen, Untiefen.
+Prolaz Proversa, Sperrbereich für große Schiffe, Nationalpark mit Karten und Gebühren, ACI Marina Piškera und Žut.
 
 ## Ziel des Kapitels
 
@@ -20,4 +20,4 @@ Den Nationalpark Kornaten beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem Regelwerk für regionale Revierbände überarbeitet und nach Orten gegliedert. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.
