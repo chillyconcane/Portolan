@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Feuerabgleich 08.12.2026:** Hafenfeuer Nr. 14310, 14312 und 14316 gegen Pub. 113, November 2025; Richtung der Zufahrt nach dem Leitfeuer 2025 berichtigt.
 
+**Nachrecherche 08.12.2026 (wesentliche Befunde):** Hafentarif 2021 der Hafenbehörde (Anweisung Nr. 4/2021) und Seite der Projektgesellschaft Durrës Yachts & Marina gelesen; Lotsenpflicht nach Anordnung Nr. 82/2024 (b-002, b-005).
+
 ## Manuskript
 
 ### Ansteuerung
@@ -39,11 +41,11 @@ Die Durrës-Bank und die Talbot-Untiefe mit weniger als 4 m reichen bis etwa 2 s
 
 ### Hafen
 
-Der Handelshafen hat zehn Liegeplätze mit 7 bis 8,8 m, Anlagen für Stückgut, Schüttgut und Fähren sowie einen Dalbenliegeplatz für Tanker. Am Kopf der Südmole steht ein Feuer Fl.R 5s, 8 m, 6 sm, am Kopf des Ostwellenbrechers Fl.G 5s, 8 m, 6 sm. Der Hafenkapitän hört UKW-Kanal 15 und 16; Lotsen sind über Kanal 11, 13 oder 17 erreichbar und steigen bei 41°22,6'N, 19°23,4'E über. Die Lotsenpflicht gilt ab 500 BRZ.
+Der Handelshafen hat zehn Liegeplätze mit 7 bis 8,8 m, Anlagen für Stückgut, Schüttgut und Fähren sowie einen Dalbenliegeplatz für Tanker. Am Kopf der Südmole steht ein Feuer Fl.R 5s, 8 m, 6 sm, am Kopf des Ostwellenbrechers Fl.G 5s, 8 m, 6 sm. Der Hafenkapitän hört UKW-Kanal 15 und 16; Lotsen sind über Kanal 11, 13 oder 17 erreichbar und steigen bei 41°22,6'N, 19°23,4'E über. Lotsenpflichtig sind Schiffe unter fremder Flagge über 500 BRZ und kleinere beim ersten Anlaufen des Lotsengebiets; Vergnügungsfahrzeuge bis 30 m sind befreit, melden ihre Bewegungen aber der Seeverkehrsüberwachung (siehe 1.1).
 
 ### Yachten
 
-Der Stadthafen soll nach den Plänen der Hafenbehörde zur Marina „Durrës Yachts & Marina“ umgebaut werden; der Güterumschlag soll nach Porto Romano wandern (Absichtserklärung vom 10.08.2022). Wann dort Liegeplätze für Gastyachten zur Verfügung stehen, ist nicht belegt. Einklariert wird mit Agent; Seglerberichte beschreiben das als unkompliziert. Einen Liegeplatz über den Agenten anfragen. Zuständig ist das Hafenkapitanat Durrës (kapiteneria.durres@dpdetare.gov.al).
+Der Stadthafen soll nach den Plänen der Hafenbehörde zur Marina „Durrës Yachts & Marina“ umgebaut werden; der Güterumschlag soll nach Porto Romano wandern (Absichtserklärung vom 10.08.2022). Die Projektgesellschaft stellt Marina und Yachtclub im Dezember 2026 weiter als geplant dar, ohne Termin. Der Hafentarif von 2021 kennt keine eigene Liegeplatzklasse für Yachten; Yachten und Segelfahrzeuge sind von der Hafen- und Kanalgebühr befreit. Einklariert wird mit Agent; Seglerberichte beschreiben das als unkompliziert. Einen Liegeplatz über den Agenten anfragen. Zuständig ist das Hafenkapitanat Durrës (kapiteneria.durres@dpdetare.gov.al).
 
 ### Reede
 

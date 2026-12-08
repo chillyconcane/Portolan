@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Feuerabgleich 08.12.2026:** Hafenfeuer Nr. 14280, 14284 und 14288 gegen Pub. 113, November 2025.
 
+**Nachrecherche 08.12.2026 (wesentliche Befunde):** Hafentarif 2022 der Hafengesellschaft (englische und albanische Fassung) gelesen; Lotsenpflicht nach Anordnung Nr. 82/2024 (b-003, b-005).
+
 ## Manuskript
 
 ### Ansteuerung und Fahrwasser
@@ -39,11 +41,11 @@ Etwa 0,8 sm westlich der Hafeneinfahrt soll ein gefährliches Wrack liegen. Am H
 
 ### Hafen
 
-Der kleine Hafen hat bis 6,5 m Tiefe und wird von Küstenschiffen genutzt; ein 60 m langer Anleger hat 1,8 bis 5,5 m. Betreiber ist die Hafengesellschaft Porti Detar Shëngjin (Büro montags bis freitags 8 bis 16 Uhr, info@portidetarshengjin.al); sie veröffentlicht ihre Hafentarife. Ob und wo Gastyachten festmachen können, ist nicht belegt; einen Liegeplatz über den Agenten anfragen.
+Der kleine Hafen hat bis 6,5 m Tiefe und wird von Küstenschiffen genutzt; ein 60 m langer Anleger hat 1,8 bis 5,5 m. Betreiber ist die Hafengesellschaft Porti Detar Shëngjin (Büro montags bis freitags 8 bis 16 Uhr, info@portidetarshengjin.al); ihr Tarif von 2022 berechnet Yachten wie Ro-Ro- und Passagierschiffe nach der Bruttoraumzahl. Eigene Liegeplätze für Gastyachten nennt sie nicht; einen Platz über den Agenten anfragen.
 
 ### Einklarieren und Lotsen
 
-Shëngjin ist Einklarierungshafen (siehe 1.1). Zuständig ist das Hafenkapitanat Shëngjin (kapiteneria.shengjin@dpdetare.gov.al). Für den Hafen besteht Lotsenpflicht ohne genannte Größengrenze; Lotsen gibt es nur bei Tag, erreichbar über UKW-Kanal 16 oder 71; der Lotse steigt bei 41°48'N, 19°35'E über. Ob die Pflicht für Sportboote gilt, ist nicht belegt; beim Agenten oder Hafenkapitanat klären.
+Shëngjin ist Einklarierungshafen (siehe 1.1). Zuständig ist das Hafenkapitanat Shëngjin (kapiteneria.shengjin@dpdetare.gov.al). Für den Hafen besteht Lotsenpflicht; Lotsen gibt es nur bei Tag, erreichbar über UKW-Kanal 16 oder 71; der Lotse steigt bei 41°48'N, 19°35'E über. Vergnügungsfahrzeuge bis 30 m sind befreit, melden ihre Bewegungen aber der Seeverkehrsüberwachung (siehe 1.1).
 
 ### Ankerplatz
 

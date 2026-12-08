@@ -117,7 +117,9 @@ references:
     - - 2026
       - 12
       - 8
-  note: Hafengesellschaft; Kontakt und Bürozeiten gelesen, Tarif-PDF 2022 nicht ausgewertet.
+  note: 'Hafengesellschaft; Kontakt und Bürozeiten gelesen. Tarife: Seite /sherbime/tarifat mit „Fees Port 2022“
+    (englisch) und „Tarifat Portuale“ (albanisch), am 08.12.2026 im Browser gelesen; Yachten mit Ro-Ro- und Passagierschiffen
+    in einer Kategorie der Liegegebühr nach BRZ, keine eigenen Yachtliegeplätze.'
   gw:
     kind: web
 - id: src-web-durresport
@@ -222,5 +224,131 @@ references:
       - 8
   note: Regionales Reiseportal; Lage des Hafens am Nordende des Strands von Spile, Zollstelle, sommerliche Fähre
     nach Korfu. Nicht amtlich.
+  gw:
+    kind: web
+- id: src-law-al-43-2020
+  type: legislation
+  title: Ligj Nr. 43/2020 „Për aktivitetet e turizmit detar“
+  authority: Kuvendi i Republikës së Shqipërisë
+  issued:
+    date-parts:
+    - - 2020
+      - 4
+      - 23
+  URL: https://qbz.gov.al/eli/ligj/2020/04/23/43
+  note: Fletorja Zyrtare Nr. 118/2020, akt https://qbz.gov.al/akt/62725; konsolidierte Fassung mit den Änderungen
+    durch Ligj 99/2024 und 105/2024. Art. 2 (Geltungsbereich), Art. 13 (Einfahrt, Antrag vor Ankunft über das Hafenkapitanat,
+    höchstens 18 Monate) und Art. 15 (freie Bewegung, Ausreise) am 08.12.2026 im Browser gelesen; Prüfsumme gegen die
+    Angabe auf qbz.gov.al abgeglichen.
+  gw:
+    kind: norm
+    eli: https://qbz.gov.al/eli/ligj/2020/04/23/43
+    license: Amtliches Werk der Republik Albanien
+    attribution: 'Quelle: Qendra e Botimeve Zyrtare (QBZ)'
+    show_url: true
+    snapshot: sha256:9c4f16388c5f20c4976b1d6778ac49a24f996523f3e5aa585f70948a51202bbe
+    version_date: '2024-09-19'
+- id: src-reg-al-pilotim-2024
+  type: legislation
+  title: Urdhër Nr. 82/2024 „Për miratimin e rregullores ‚Për shërbimin e pilotimit në det‘“
+  authority: Ministria e Infrastrukturës dhe Energjisë
+  issued:
+    date-parts:
+    - - 2024
+      - 4
+      - 22
+  URL: https://qbz.gov.al/eli/urdher/2024/04/22/82
+  note: Fletorja Zyrtare Nr. 75/2024; gelesen in der Fassung der Fletorja Zyrtare auf dpdetare.gov.al (Rubrik Vendime
+    të KM dhe Rregulloret) am 08.12.2026. Art. 3 (Häfen und Lotsengebiete), Art. 4 (lotsenpflichtige Schiffe), Art.
+    5 Abs. 2 Buchst. d (Vergnügungsfahrzeuge bis 30 m befreit) und Abs. 2.1 (Meldung an die Seeverkehrsüberwachung).
+  gw:
+    kind: norm
+    eli: https://qbz.gov.al/eli/urdher/2024/04/22/82
+    license: Amtliches Werk der Republik Albanien
+    attribution: 'Quelle: Qendra e Botimeve Zyrtare (QBZ)'
+    show_url: true
+    snapshot: sha256:b9a98655a5ea6b6e88ea63f00118f4222d18f511eb8562401a6914943d038106
+    version_date: '2024-04-22'
+- id: src-vkm-al-59-2022
+  type: legislation
+  title: Vendim i Këshillit të Ministrave Nr. 59/2022 „Për miratimin e ndryshimit të statusit dhe të sipërfaqes së
+    ekosistemeve natyrore park kombëtar (kategoria II) të zonave të mbrojtura mjedisore“
+  authority: Këshilli i Ministrave
+  issued:
+    date-parts:
+    - - 2022
+      - 1
+      - 26
+  URL: https://qbz.gov.al/eli/vendim/2022/01/26/59
+  note: Fletorja Zyrtare Nr. 16/2022. Pkt. 9 (Fläche des Meeresnationalparks Karaburun-Sazan 12.437,7 ha, Karte und
+    Koordinaten im Anhang 9) am 08.12.2026 im Browser gelesen; der Beschluss enthält keine Zonenregeln.
+  gw:
+    kind: norm
+    eli: https://qbz.gov.al/eli/vendim/2022/01/26/59
+    license: Amtliches Werk der Republik Albanien
+    attribution: 'Quelle: Qendra e Botimeve Zyrtare (QBZ)'
+    show_url: true
+    snapshot: sha256:055fdf3e09e50136086ca9444b10f38c705e7792698c0eb03bd591e7d70d3834
+    version_date: '2022-01-26'
+- id: src-doc-konsultim-371-karaburun
+  type: webpage
+  title: 'PVKM për miratimin e ndryshimit në sipërfaqe të ekosistemit ujor/detar „Karaburun – Sazan“ shpallur „park
+    kombëtar detar“'
+  author:
+  - literal: Ministria e Mjedisit
+  URL: https://www.konsultimipublik.gov.al/Konsultime/Detaje/371
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Entwurf eines Ministerratsbeschlusses in der öffentlichen Konsultation (veröffentlicht 16.07.2021, geschlossen
+    10.08.2021). Pkt. 3 mit drei Zonen und den dort erlaubten und verbotenen Tätigkeiten. Entwurf, nicht die verabschiedete
+    Fassung.
+  gw:
+    kind: web
+- id: src-web-akzm-gov-karaburun
+  type: webpage
+  title: 'Agjencia Kombëtare e Zonave të Mbrojtura: Parku Kombëtar Karaburun-Sazan'
+  author:
+  - literal: Agjencia Kombëtare e Zonave të Mbrojtura
+  URL: https://akzm.gov.al/parku-kombetar-karaburun-sazan/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Lage und Ausdehnung (Streifen von 1 sm entlang Karaburun von Kepi i Shën Vasilit bis Faqja e Langadhës
+    und um Sazan), Beschluss Nr. 59/2022. Keine Regeln für Sportboote.
+  gw:
+    kind: web
+- id: src-web-apd-tarifat-2021
+  type: webpage
+  title: 'Autoriteti Portual Durrës: Libri i Tarifave APD (Udhëzim i përbashkët Nr. 4, datë 11.6.2021)'
+  author:
+  - literal: Autoriteti Portual Durrës
+  URL: https://durresport.al/libri-tarifave-apd/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Tarife 2021, Fletorja Zyrtare Nr. 135/2021. Yachten und Segelfahrzeuge von der Hafen- und Kanalgebühr
+    befreit; Liegegebühr ohne eigene Yachtklasse.
+  gw:
+    kind: web
+- id: src-web-durresyachtsmarina
+  type: webpage
+  title: Durrës Yachts & Marina
+  author:
+  - literal: Durrës Yachts & Marina
+  URL: https://www.durresyachtsmarina.com/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Seite der Projektgesellschaft, von der Hafenbehörde verlinkt. Marina und Yachtclub als geplant beschrieben,
+    ohne Termin oder Platzzahl. Nicht amtlich.
   gw:
     kind: web

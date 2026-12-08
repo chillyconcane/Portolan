@@ -110,3 +110,71 @@ abrufe:
   ergebnis: '404'
   inhalt: Geratene URL ohne Inhalt; richtige Seite über Websuche ermittelt.
   abschnitte: —
+# Nachrecherche wesentliche Befunde (08.12.2026, zweiter Durchgang, Claude in Chrome)
+- url: https://portishengjin.al/sherbime/tarifat
+  quelle: src-web-portishengjin
+  ergebnis: gelesen
+  inhalt: 'Tarif-PDFs „Fees Port 2022“ und „Tarifat Portuale“ (gehostet unter portidetarshengjin.duckdns.org/uploads/)
+    im Browser ausgewertet: Kategorie „RO/RO passenger ships, sports, yachts etc.“ in der Liegegebühr nach GT; keine
+    eigenen Yachtliegeplätze; keine Lotsentarife.'
+  abschnitte: '2.3'
+- url: https://qbz.gov.al/eli/ligj/2020/04/23/43
+  quelle: src-law-al-43-2020
+  ergebnis: gelesen
+  inhalt: Gesetz 43/2020, konsolidierte Fassung; Art. 2, 13, 15. SHA-256 der PDF gegen die Angabe auf qbz.gov.al
+    geprüft (gleich). Inhaltsgleich mit der konsolidierten Fassung auf dpdetare.gov.al (Legjislacion Kombetar).
+  abschnitte: '1.1'
+- url: https://dpdetare.gov.al/vendime-te-km-dhe-udhezimet-urdherat/
+  quelle: src-reg-al-pilotim-2024
+  ergebnis: gelesen
+  inhalt: 'Lotsenverordnung (Anordnung Nr. 82/2024, Fassung Fletorja Zyrtare 75/2024) Art. 3–5: Vergnügungsfahrzeuge
+    bis 30 m befreit, Meldung an die Seeverkehrsüberwachung. Außerdem gelesen: Anordnung Nr. 320/2024 (Nationales Single
+    Window; Yachten von einzelnen Meldepflichten ausgenommen, nicht in den Text übernommen). Suchfunktion der Seite
+    lieferte eine Sicherheitsfehlerseite; nicht umgangen.'
+  abschnitte: 1.1, 2.3, 4.2, 6.2, 9.3
+- url: https://qbz.gov.al/eli/urdher/2024/04/22/82
+  quelle: src-reg-al-pilotim-2024
+  ergebnis: gelesen
+  inhalt: Metadaten und SHA-256 der amtlichen Fassung.
+  abschnitte: 1.1
+- url: https://durresport.al/libri-tarifave-apd/
+  quelle: src-web-apd-tarifat-2021
+  ergebnis: gelesen
+  inhalt: 'Tarif 2021 (Udhëzim 4/2021): Yachten und Segelfahrzeuge von der Hafen- und Kanalgebühr befreit; Liegegebühr
+    ohne Yachtklasse. Startseite verlinkt „Durrës Yachts & Marina“.'
+  abschnitte: '4.2'
+- url: https://www.durresyachtsmarina.com/
+  quelle: src-web-durresyachtsmarina
+  ergebnis: gelesen
+  inhalt: Marina und Yachtclub als geplant beschrieben, ohne Termin. Cookie-Hinweis nicht bestätigt.
+  abschnitte: '4.2'
+- url: https://sarandaport.al/sherbimet-portuale/sherbime-portuale/
+  quelle: src-web-sarandaport
+  ergebnis: leer
+  inhalt: Seiten „Shërbime portuale“ und „Projekte“ ohne Inhalt; keine Angaben zu Yachtliegeplätzen.
+  abschnitte: '9.3'
+- url: https://marinaorikum.com
+  quelle: src-web-marinaorikum
+  ergebnis: gelesen
+  inhalt: Erneut geprüft, weiter keine Angaben zu UKW, Tiefen und Plätzen.
+  abschnitte: '6.3'
+- url: https://akzm.gov.al/parku-kombetar-karaburun-sazan/
+  quelle: src-web-akzm-gov-karaburun
+  ergebnis: gelesen
+  inhalt: Lage und Ausdehnung des Meeresnationalparks, Beschluss 59/2022; keine Regeln für Sportboote.
+  abschnitte: '7.1'
+- url: https://www.konsultimipublik.gov.al/Konsultime/Detaje/371
+  quelle: src-doc-konsultim-371-karaburun
+  ergebnis: gelesen
+  inhalt: Entwurf 2021 mit drei Zonen und Tätigkeitsregeln (Kernzone 2.229,59 ha mit Verbot von Befahren und Ankern).
+  abschnitte: '7.1'
+- url: https://qbz.gov.al/eli/vendim/2022/01/26/59
+  quelle: src-vkm-al-59-2022
+  ergebnis: gelesen
+  inhalt: Beschluss 59/2022, Pkt. 9 (Fläche Karaburun-Sazan); keine Zonenregeln.
+  abschnitte: '7.1'
+- url: https://files.acquia.undp.org/public/migration/al/Plani-menaxhimit-shqip-anglisht.pdf
+  quelle: —
+  ergebnis: nicht ausgewertet
+  inhalt: Verwaltungsplan Karaburun-Sazan (2015, 12 MB); Textebene im Browser nicht auslesbar. Befund b-008.
+  abschnitte: '7.1'

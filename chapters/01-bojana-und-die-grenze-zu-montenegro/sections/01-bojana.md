@@ -17,7 +17,7 @@ Gebrauch und Redaktionsstand des Bands, Einreise nach Albanien, Seekarten und Ka
 
 ## Kurzbeschreibung
 
-Hinweise zum Gebrauch, Einklarierungshäfen und Hafenkapitanate, Meldung nach Gesetz 127/2020, Seekarten und Kampfmittel, Bojana-Mündung.
+Hinweise zum Gebrauch, Einklarierungshäfen und Hafenkapitanate, Einreiseantrag und Meldung nach den Gesetzen 43/2020 und 127/2020, Lotsenpflicht, Seekarten und Kampfmittel, Bojana-Mündung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,6 +26,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 9.12, S. 151–152. Zahlen, Wind- und Funkangaben: 4 von 4 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 8.27–8.32 und 9.1–9.13, PDF-S. 143–152, elektronisch gelesen) und mit NGA Pub. 113, Ausgabe November 2025, Nr. 14272–14374. Behörden- und Betreiberseiten am 08.12.2026 im Browser gelesen (research/abrufe-2026-12-08.yml). Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-albanien-2026-12-08.yml. Keine Freigabe.
+
+**Nachrecherche 08.12.2026 (wesentliche Befunde):** Gesetz Nr. 43/2020 (qbz.gov.al, konsolidierte Fassung, Art. 13–15) und Lotsenverordnung, Anordnung Nr. 82/2024 (Art. 3–5), im Browser gelesen; Einreise und Lotsenpflicht nachgeführt (b-005, b-006).
 
 ## Manuskript
 
@@ -41,9 +43,9 @@ Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstando
 
 Einklarierungshäfen für Yachten sind Shëngjin, Durrës, Vlorë, Sarandë und, nur im Sommer, Himarë. Diese Liste stammt aus Hafenhandbüchern und Seglerberichten; eine amtliche Liste lag nicht vor. Die Formalitäten bei Hafenpolizei und Hafenkapitanat erledigt in der Praxis ein Hafenagent, beim Einlaufen wie beim Auslaufen. Beim Einlaufen die Flagge Q und die Gastlandflagge setzen. Verlangt werden Pässe, Registrierung und Versicherungsnachweis der Yacht, ein Funkzeugnis und eine Crewliste mit Name, Staatsangehörigkeit, Passnummer und Funktion an Bord. Je nach Hafen fallen eine Navigationsgebühr nach Tonnage und eine Leuchtfeuerabgabe an. Ein Seglerbericht von 2019 nennt für das Einklarieren über einen Agenten in Sarandë etwa 50 €; ein heutiger Betrag ist nicht belegt.
 
-Ausländische Fahrzeuge brauchen vor der Einfahrt in albanische Hoheitsgewässer eine Genehmigung der zuständigen Behörden. Wie diese Regel heute auf Sportboote angewandt wird, ist nicht amtlich belegt; den Agenten deshalb schon vor dem Einlaufen beauftragen.
+Die Einreise ausländischer Freizeitfahrzeuge regelt das Gesetz über den Meerestourismus (Gesetz Nr. 43/2020, Art. 13 und 15). Die Einfahrt folgt den Grenz-, Hafen- und Zollverfahren. Antrag und Unterlagen gehen vor der Ankunft elektronisch an das Hafenkapitanat; der Antrag nennt das voraussichtliche Einreisedatum und die geplante Aufenthaltsdauer. Nach der Mitteilung des Kapitanats darf sich das Fahrzeug bis zu 18 Monate frei in albanischen Gewässern bewegen; beim Verlassen sind die Ausreiseverfahren zu durchlaufen. Die Einzelheiten soll ein Beschluss des Ministerrats regeln, der nicht vorlag. Den Agenten deshalb schon vor der Ankunft beauftragen.
 
-Fahrzeuge, die unter das albanische Gesetz über touristische und Freizeitfahrzeuge fallen und nicht in Albanien registriert sind, melden bei der Ankunft im Hafen in einem elektronischen System unter anderem die geplante Aufenthaltsdauer in albanischen Gewässern. Wer länger als 18 Monate bleibt, muss das Fahrzeug in Albanien registrieren (Gesetz Nr. 127/2020, Art. 11). Das Gesetz gilt für Fahrzeuge, die eine Klassifikationsgesellschaft als touristisch oder Freizeitfahrzeug einstuft, mit höchstens 12 Passagieren ohne Besatzung, mehr als 30 kW Motorleistung und unter 500 BRZ (Bruttoraumzahl). Wie das Meldesystem praktisch genutzt wird, ist nicht geklärt.
+Fahrzeuge, die unter das albanische Gesetz über touristische und Freizeitfahrzeuge fallen und nicht in Albanien registriert sind, melden bei der Ankunft im Hafen in einem elektronischen System unter anderem die geplante Aufenthaltsdauer in albanischen Gewässern. Wer länger als 18 Monate bleibt, muss das Fahrzeug in Albanien registrieren (Gesetz Nr. 127/2020, Art. 11). Das Gesetz gilt für Fahrzeuge, die eine Klassifikationsgesellschaft als touristisch oder Freizeitfahrzeug einstuft, mit höchstens 12 Passagieren ohne Besatzung, mehr als 30 kW Motorleistung und unter 500 BRZ (Bruttoraumzahl). Eine Anleitung zu diesem Meldesystem für ausländische Yachten veröffentlicht die Seeverwaltung nicht; den Agenten danach fragen.
 
 Albanien gehört weder zur Europäischen Union noch zum Schengen-Raum. Wer aus Griechenland, Italien oder Kroatien kommt oder dorthin weiterfährt, überquert eine Schengen-Außengrenze und die Zollgrenze der EU und klariert auf beiden Seiten aus und ein (siehe Grundlagenband, Kapitel 8). Alle Angaben zu Formalitäten ohne Gewähr; maßgeblich ist die Auskunft der zuständigen Stellen.
 
@@ -53,6 +55,8 @@ Zuständig sind vier Hafenkapitanate der albanischen Seeverwaltung (Drejtoria e 
 - **Durrës:** von Kep i Rodonit bis zur Semanmündung, mit Porto Romano.
 - **Vlorë:** von der Semanmündung bis zum Feuer von Porto Palermo, mit Himarë.
 - **Sarandë:** vom Feuer von Porto Palermo bis Kep i Stilo, mit dem Kanal zum Butrint-See.
+
+Lotsenpflicht besteht in allen für den Verkehr geöffneten Häfen innerhalb der festgelegten Lotsengebiete. Vergnügungsfahrzeuge bis 30 m Länge sind davon befreit; ihre Bewegungen sind aber der Seeverkehrsüberwachung zu melden (Lotsenverordnung, Anordnung Nr. 82 vom 22.04.2024, Art. 3 bis 5).
 
 Nach Seglerberichten gibt es an der Küste keine Tankstellen für Yachten; Diesel kommt per Tankwagen und ist vorzubestellen. Die Marina Orikum nennt Unterstützung beim Tanken (siehe 6.3).
 

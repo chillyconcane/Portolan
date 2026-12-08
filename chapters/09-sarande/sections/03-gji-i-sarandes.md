@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Feuerabgleich 08.12.2026:** Feuer Nr. 14374 („SE. side“) gegen Pub. 113, November 2025; kein eigener Eintrag für den Hafen Sarandë.
 
+**Nachrecherche 08.12.2026 (wesentliche Befunde):** Lotsenpflicht nach Anordnung Nr. 82/2024 nachgeführt; Seiten der Hafenverwaltung ohne Angaben zu Yachtliegeplätzen (b-002, b-005).
+
 ## Manuskript
 
 ### Gji i Sarandës
@@ -45,4 +47,4 @@ Die Hafenverwaltung (Porti Detar Sarandë, Tel. +355 69 207 3215, portidetarsara
 
 ### Einklarieren, Agenten und Lotsen
 
-Sarandë ist Einklarierungshafen (siehe 1.1); zuständig ist das Hafenkapitanat Sarandë. Die Hafenverwaltung veröffentlicht eine Liste der im Hafen zugelassenen Hafenagenturen. Für den Hafen besteht Lotsenpflicht, Lotsen gibt es nur bei Tag; der Hafen hört UKW-Kanal 11 und 16. Ob die Lotsenpflicht für Sportboote gilt, ist nicht belegt; beim Agenten klären.
+Sarandë ist Einklarierungshafen (siehe 1.1); zuständig ist das Hafenkapitanat Sarandë. Die Hafenverwaltung veröffentlicht eine Liste der im Hafen zugelassenen Hafenagenturen. Für den Hafen besteht Lotsenpflicht, Lotsen gibt es nur bei Tag; der Hafen hört UKW-Kanal 11 und 16. Vergnügungsfahrzeuge bis 30 m sind befreit, melden ihre Bewegungen aber der Seeverkehrsüberwachung (siehe 1.1).

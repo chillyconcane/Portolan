@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Feuerabgleich 08.12.2026:** Feuer Nr. 14348, 14350 und 14351 gegen Pub. 113, November 2025.
 
+**Nachrecherche 08.12.2026 (wesentliche Befunde):** Lotsenpflicht nach Anordnung Nr. 82/2024 nachgeführt (b-005).
+
 ## Manuskript
 
 ### Hafen
@@ -39,7 +41,7 @@ Auffällig sind die Burgruine auf einem 379 m hohen Gipfel 1,8 sm OSO des Hafens
 
 ### Behörden, Lotsen und Einklarieren
 
-Der Hafenkapitän hört UKW-Kanal 12 und 16. Lotsenpflicht besteht für die Tankerladestelle; sonst darf die Bucht nach Anmeldung bei der Hafenkontrolle ohne Lotse befahren werden. Lotsen sind über Kanal 10 erreichbar und steigen nahe der Reede 0,7 sm SW des Hafens über. Vlorë ist Einklarierungshafen (siehe 1.1); zuständig ist das Hafenkapitanat Vlorë (kapiteneria.vlore@dpdetare.gov.al).
+Der Hafenkapitän hört UKW-Kanal 12 und 16. Lotsenpflicht besteht für die Tankerladestelle; sonst darf die Bucht nach Anmeldung bei der Hafenkontrolle ohne Lotse befahren werden. Vergnügungsfahrzeuge bis 30 m sind von der Lotsenpflicht befreit (siehe 1.1). Lotsen sind über Kanal 10 erreichbar und steigen nahe der Reede 0,7 sm SW des Hafens über. Vlorë ist Einklarierungshafen (siehe 1.1); zuständig ist das Hafenkapitanat Vlorë (kapiteneria.vlore@dpdetare.gov.al).
 
 ### Marina Vlorë
 

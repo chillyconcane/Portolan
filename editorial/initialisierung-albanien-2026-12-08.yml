@@ -4,77 +4,83 @@ befunde:
   abschnitt: sec-06-03-warnungen-der-vorlage
   art: fakt
   schweregrad: wesentlich
-  befund: 'Marina Orikum: UKW-Kanal, Tiefen in Einfahrt und Becken, Platzgrößen und Position beim Betreiber nicht
-    veröffentlicht; Text verweist auf Nachfrage vor dem Anlaufen.'
-  richtung: Betreiber schriftlich anfragen oder aktuelle Hafenhandbuch-/Kartenangabe lesen; Position im Korrekturlauf
-    (OSM) belegen.
+  befund: 'Marina Orikum: UKW-Kanal, Tiefen in Einfahrt und Becken, Platzgrößen und Position beim Betreiber nicht veröffentlicht;
+    Text verweist auf Nachfrage vor dem Anlaufen. Nachrecherche 08.12.2026: Betreiberseite erneut gelesen, weiter keine Angaben;
+    Web-Verzeichnisse widersprechen sich (UKW 13 oder 15, 70 bis 600 Plätze) und wurden nicht übernommen.'
+  richtung: Nur durch Anfrage beim Betreiber oder Ortsbesuch lösbar; Position im Korrekturlauf (OSM) belegen.
   status: offen
 - id: b-002
   abschnitt: sec-04-02-durres
   art: fakt
   schweregrad: wesentlich
-  befund: 'Liegeplätze für Gastyachten in den Einklarierungshäfen Durrës, Vlorë und Sarandë nicht belegt (Durrës:
-    Marinaprojekt seit 2022 ohne Termin; Vlorë: D-Marin-Marina erst 2028; Sarandë: nur Tarife). Betrifft 4.2, 6.2,
-    9.3.'
-  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  befund: 'Liegeplätze für Gastyachten in den Einklarierungshäfen Shëngjin, Durrës, Vlorë und Sarandë nicht belegt. Nachrecherche
+    08.12.2026: Tarif Shëngjin 2022 und Tarif Durrës 2021 gelesen: keine eigenen Yachtliegeplätze, Yachten nur als Tarifkategorie
+    bzw. von der Hafen- und Kanalgebühr befreit; Durrës Yachts & Marina laut Projektgesellschaft weiter geplant, ohne Termin;
+    Seiten der Hafenverwaltung Sarandë ohne Angaben zu Yachten; Vlorë: D-Marin erst 2028. Der Lesetext nennt die Lücke und
+    verweist auf den Agenten. Betrifft 2.3, 4.2, 6.2, 9.3.'
+  richtung: Durch veröffentlichte Quellen nicht weiter lösbar; Agenten oder Hafenkapitanate befragen (Ortsbefragung).
   status: offen
 - id: b-003
   abschnitt: sec-02-03-shengjin
   art: fakt
   schweregrad: wesentlich
-  befund: 'Shëngjin: Liegeplätze für Yachten und Tarife offen; Tarif-PDF 2022 der Hafengesellschaft nicht ausgewertet.
-    Richtfeuerlinie: Pub. 113 (2025) führt nur noch das Oberfeuer (Nr. 14288); das frühere Unterfeuer Nr. 14284
-    ist jetzt das Feuer am Ostwellenbrecher. Text verweist auf die aktuelle Seekarte.'
+  befund: 'Shëngjin: Tarif-PDF 2022 der Hafengesellschaft ausgewertet (Yachten mit Ro-Ro- und Passagierschiffen in einer Kategorie
+    der Liegegebühr nach BRZ); Richtfeuerlinie nach Pub. 113 (2025) mit Verweis auf die Seekarte. Offene Yachtliegeplätze
+    in b-002 zusammengeführt.'
   richtung: Tarif-PDF auf portishengjin.al lesen und Yachtplätze beim Hafen oder Agenten erfragen.
-  status: offen
+  status: erledigt
 - id: b-004
   abschnitt: sec-08-03-gryk-e-spiles
   art: fakt
   schweregrad: wesentlich
-  befund: 'Himarë: Hafendaten (Tiefen, Liegeplätze, Seezeichen) fehlen; Lage, Zollstelle und Fähre nur aus Reiseportal.
-    Gleichsetzung Gryk e Spiles mit der Bucht von Spile/Himarë nach Name und Lage. Weitere Riviera-Buchten (u. a.
-    Dhërmi) nicht beschrieben (Auswahlband).'
-  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  befund: 'Himarë: Hafendaten (Tiefen, Liegeplätze, Seezeichen) fehlen; Lage, Zollstelle und Fähre nur aus Reiseportal. Gleichsetzung
+    Gryk e Spiles mit der Bucht von Spile/Himarë nach Name und Lage. Weitere Riviera-Buchten (u. a. Dhërmi) nicht beschrieben
+    (Auswahlband). Nachrecherche 08.12.2026: Keine amtliche oder Betreiberquelle zu Hafendaten Himarë gefunden.'
+  richtung: Hafenkapitanat Vlorë oder Agenten befragen; aktuelle Seekarte für Tiefen.
   status: offen
 - id: b-005
   abschnitt: sec-01-01-bojana
   art: fakt
   schweregrad: wesentlich
-  befund: 'Lotsenpflicht: Anwendung auf Sportboote offen, insbesondere Shëngjin (ohne Größengrenze) und Sarandë;
-    Durrës ab 500 BRZ, Vlorë nur Tankerladestelle. Betrifft 2.3, 4.2, 6.2, 9.3.'
+  befund: 'Lotsenpflicht für Sportboote: nach der Lotsenverordnung (Anordnung Nr. 82 vom 22.04.2024, Art. 5 Abs. 2 Buchst.
+    d) sind Vergnügungsfahrzeuge bis 30 m befreit, Bewegungen aber der Seeverkehrsüberwachung zu melden. In 1.1, 2.3, 4.2,
+    6.2, 9.3 nachgeführt; Durrës „ab 500 BRZ“ auf die Verordnung umgestellt.'
   richtung: Kapitanate oder Agenten befragen; DPD-Vorschriften zur Lotsenpflicht lesen.
-  status: offen
+  status: erledigt
 - id: b-006
   abschnitt: sec-01-01-bojana
   art: fakt
   schweregrad: wesentlich
-  befund: 'Einreise: amtliche Liste der Einklarierungshäfen für Yachten fehlt (Liste aus Hafenhandbüchern/Seglerberichten);
-    praktische Nutzung des Meldesystems nach Gesetz 127/2020 offen; Anwendung der Genehmigungspflicht für die Einfahrt
-    in Hoheitsgewässer auf Sportboote offen.'
+  befund: 'Einreise: Gesetz Nr. 43/2020 Art. 13 und 15 gelesen (Einfahrt nach Grenz-, Hafen- und Zollverfahren; Antrag vor
+    Ankunft elektronisch über das Hafenkapitanat; höchstens 18 Monate nach Mitteilung des Kapitanats). Ersetzt die unbelegte
+    „Genehmigungspflicht für die Einfahrt in Hoheitsgewässer“. In 1.1 nachgeführt. Restpunkte (amtliche Liste der Einklarierungshäfen,
+    Durchführungsbeschluss) als b-023 geführt.'
   richtung: Grenzpolizei, DPD und Zoll (amtliche Seiten) lesen; Nachlese im Grundlagenband abgleichen.
-  status: offen
+  status: erledigt
 - id: b-007
   abschnitt: sec-01-01-bojana
   art: fakt
   schweregrad: mittel
-  befund: 'Kosten: Agentenkosten nur als Seglerbericht 2019 (etwa 50 € Sarandë); Höhe von Navigationsgebühr und
-    Leuchtfeuerabgabe nicht belegt.'
+  befund: 'Kosten: Agentenkosten nur als Seglerbericht 2019 (etwa 50 € Sarandë); Höhe von Navigationsgebühr und Leuchtfeuerabgabe
+    nicht belegt.'
   richtung: Aktuelle Tarife der Kapitanate oder Agenturen lesen.
   status: offen
 - id: b-008
   abschnitt: sec-07-01-karaburun
   art: fakt
   schweregrad: wesentlich
-  befund: 'Meeresnationalpark Karaburun-Sazan: Regeln für Sportboote (Befahren, Ankern, Festmachen) offen; Einfahrverbot
-    nach Pub. 132 steht neben Festmachebojen für Yachten nach undatierten Ministeriumsmeldungen. Betrifft 7.1, 7.2.'
-  richtung: Verwaltungsplan bzw. Parkregeln der AKZM oder Regionalverwaltung Vlorë lesen.
+  befund: 'Meeresnationalpark Karaburun-Sazan: Nachrecherche 08.12.2026: Zonenregeln aus dem Regierungsentwurf zur Neufassung
+    des Parks (Konsultation 2021) übernommen und als Entwurf gekennzeichnet (Kernzone rund 2.230 ha mit Befahr- und Ankerverbot;
+    übrige Zonen Befahren und Ankern ohne Genehmigung). Beschluss Nr. 59/2022 regelt nur Fläche und Grenzen. Offen: Lage der
+    Kernzone und Geltung der Zonenregeln; Verwaltungsplan 2015 (UNDP) im Browser nicht auswertbar. Betrifft 7.1, 7.2.'
+  richtung: Schutzgebietsverwaltung Vlorë oder AKZM nach Zonenkarte fragen; Verwaltungsplan auswerten.
   status: offen
 - id: b-009
   abschnitt: sec-05-04-seman-und-shkumbin
   art: fakt
   schweregrad: mittel
-  befund: Schutzgebietsregeln für die Seeseite von Divjakë-Karavasta (AKZM-Seite ohne Text), Vjosë-Nartë und Butrint
-    (Ankern bei den Inseln von Ksamil) nicht belegt. Betrifft 5.2, 5.4, 9.4.
+  befund: Schutzgebietsregeln für die Seeseite von Divjakë-Karavasta (AKZM-Seite ohne Text), Vjosë-Nartë und Butrint (Ankern
+    bei den Inseln von Ksamil) nicht belegt. Betrifft 5.2, 5.4, 9.4.
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
 - id: b-010
@@ -90,40 +96,40 @@ befunde:
   abschnitt: sec-05-04-seman-und-shkumbin
   art: fakt
   schweregrad: mittel
-  befund: 'Seman- und Shkumbinmündung: Abstände 9 sm N bzw. 13,5 sm NNE von Kep i Semanit (Pub. 132) geographisch
-    zweifelhaft; im Text als Angabe des Seehandbuchs mit Verweis auf die Seekarte geführt.'
+  befund: 'Seman- und Shkumbinmündung: Abstände 9 sm N bzw. 13,5 sm NNE von Kep i Semanit (Pub. 132) geographisch zweifelhaft;
+    im Text als Angabe des Seehandbuchs mit Verweis auf die Seekarte geführt.'
   richtung: Aktuelle Seekarte oder OSM abgleichen.
   status: offen
 - id: b-012
   abschnitt: sec-03-01-kep-i-rodonit
   art: fakt
   schweregrad: gering
-  befund: 'Kep i Rodonit: Höhenangabe des Rückens (Pub. 132) und Feuerhöhe 44 m (Pub. 113, 2025; 2011: 40 m) passen
-    nicht zusammen.'
+  befund: 'Kep i Rodonit: Höhenangabe des Rückens (Pub. 132) und Feuerhöhe 44 m (Pub. 113, 2025; 2011: 40 m) passen nicht
+    zusammen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
 - id: b-013
   abschnitt: sec-05-05-kep-i-lagit
   art: fakt
   schweregrad: mittel
-  befund: 'Kep i Lagit: Pub. 132 nennt einen 8-m-Turm, Pub. 113 2025 eine Feuerhöhe von 233 ft (71 m), 2011 43 ft;
-    Text folgt 2025.'
+  befund: 'Kep i Lagit: Pub. 132 nennt einen 8-m-Turm, Pub. 113 2025 eine Feuerhöhe von 233 ft (71 m), 2011 43 ft; Text folgt
+    2025.'
   richtung: Optisch am Original und an aktueller Seekarte prüfen.
   status: offen
 - id: b-014
   abschnitt: sec-07-02-sazan
   art: fakt
   schweregrad: gering
-  befund: 'Sazan: Gipfelhöhe 331 m (Pub. 132) gegen 345 m (AKZM); Feuer Nordspitze 2025 auf Metallmast statt Turm
-    (Text folgt 2025).'
+  befund: 'Sazan: Gipfelhöhe 331 m (Pub. 132) gegen 345 m (AKZM); Feuer Nordspitze 2025 auf Metallmast statt Turm (Text folgt
+    2025).'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
 - id: b-015
   abschnitt: sec-06-01-gjiri-i-vlores
   art: fakt
   schweregrad: gering
-  befund: 'Nr. 14346/14347: Wellenbrecherfeuer an der Ostseite der Bucht ohne Hafennamen im Feuerverzeichnis; im
-    Text ohne Zuordnung beschrieben.'
+  befund: 'Nr. 14346/14347: Wellenbrecherfeuer an der Ostseite der Bucht ohne Hafennamen im Feuerverzeichnis; im Text ohne
+    Zuordnung beschrieben.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
 - id: b-016
@@ -137,24 +143,23 @@ befunde:
   abschnitt: sec-09-03-gji-i-sarandes
   art: fakt
   schweregrad: mittel
-  befund: 'Sarandë: kein eigener Hafeneintrag im Feuerverzeichnis 2025; Nr. 14374 („SE. side“, Fl(4)W 12s) nur nach
-    Lage der Bucht zugeordnet; das Feuer war 2011 Fl.W 9s.'
+  befund: 'Sarandë: kein eigener Hafeneintrag im Feuerverzeichnis 2025; Nr. 14374 („SE. side“, Fl(4)W 12s) nur nach Lage der
+    Bucht zugeordnet; das Feuer war 2011 Fl.W 9s.'
   richtung: Aktuelle Seekarte/Hafenplan prüfen.
   status: offen
 - id: b-018
   abschnitt: sec-09-04-ksamil-und-butrint
   art: fakt
   schweregrad: gering
-  befund: 'Inseln von Ksamil: Inselgruppe der Bucht 2 sm NO von Kep i Shkallës nur nach Lage den Inseln von Ksamil
-    zugeordnet.'
+  befund: 'Inseln von Ksamil: Inselgruppe der Bucht 2 sm NO von Kep i Shkallës nur nach Lage den Inseln von Ksamil zugeordnet.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
 - id: b-019
   abschnitt: book
   art: buchweit
   schweregrad: mittel
-  befund: 'Positionslücken: 20 von 46 Orten ohne Position (research/ortsverknuepfungen-2026-12-08.yml); OSM-Abgleich
-    nach Regelwerk erst im Korrekturlauf.'
+  befund: 'Positionslücken: 20 von 46 Orten ohne Position (research/ortsverknuepfungen-2026-12-08.yml); OSM-Abgleich nach
+    Regelwerk erst im Korrekturlauf.'
   richtung: Korrekturlauf mit OSM/Overpass.
   status: offen
 - id: b-020
@@ -162,8 +167,8 @@ befunde:
   art: buchweit
   schweregrad: mittel
   befund: 'Bilder: Skizzen Nisis Peristerai (Pub. 132, PDF-S. 145) und Kerkira VTS (PDF-S. 143) neu gesichert, Durrës-Skizze
-    vorhanden; Kartenübersicht Sektor 9 (PDF-S. 146) nicht übernommen. Keine Skizze im Lesetext eingebunden; Ortsskizzen
-    über Queue #265, keine Bildfreigabe.'
+    vorhanden; Kartenübersicht Sektor 9 (PDF-S. 146) nicht übernommen. Keine Skizze im Lesetext eingebunden; Ortsskizzen über
+    Queue #265, keine Bildfreigabe.'
   richtung: 'Queue #265 abarbeiten.'
   status: offen
 - id: b-021
@@ -178,10 +183,21 @@ befunde:
   art: buchweit
   schweregrad: gering
   befund: 'Bandübergreifend: EU-Grundlagen (banduebergreifende-nachpruefungen.yml, b-001) betroffen über die Schengen-/EU-Außengrenze;
-    in 1.1 Verweis auf den Grundlagenband, Fachstatus unverändert offen. Bojana-Positionsfehler kann Band 7 betreffen;
-    zentrale Vormerkung in research/nachpruefungen.yml auf main noch nicht angelegt. Der Grundlagenband Adria Ost
-    (buch/test-adria-ost-reviergrundlagen, 8.4) nennt das Gesetz 127/2020 und die Kapitanatsgrenzen noch nicht und
-    führt die Genehmigungspflicht als Angabe von 2011; Abgleich dort vorschlagen. Der Verweis in 7.2 auf Munitionsreste
-    um Sazan stützt sich auf Grundlagenband 8.5 (Reporter.al, Mai 2026).'
+    in 1.1 Verweis auf den Grundlagenband, Fachstatus unverändert offen. Bojana-Positionsfehler kann Band 7 betreffen; zentrale
+    Vormerkung in research/nachpruefungen.yml auf main noch nicht angelegt. Der Grundlagenband Adria Ost (buch/test-adria-ost-reviergrundlagen,
+    8.4) nennt das Gesetz 127/2020 und die Kapitanatsgrenzen noch nicht und führt die Genehmigungspflicht als Angabe von 2011;
+    Abgleich dort vorschlagen. Der Verweis in 7.2 auf Munitionsreste um Sazan stützt sich auf Grundlagenband 8.5 (Reporter.al,
+    Mai 2026).'
   richtung: Zentrale Vormerkung über einen gesonderten Auftrag auf main anlegen.
+  status: offen
+- id: b-023
+  abschnitt: sec-01-01-bojana
+  art: fakt
+  schweregrad: mittel
+  befund: 'Einreise: Eine amtliche Liste der Einklarierungshäfen bzw. Grenzübergangsstellen für Yachten und der in Gesetz
+    Nr. 43/2020 Art. 13 Abs. 4 vorgesehene Ministerratsbeschluss zum Verfahren wurden nicht gefunden; Liste im Text weiter
+    nach Hafenhandbüchern und Seglerberichten gekennzeichnet. Keine Anleitung der Seeverwaltung zum Meldesystem für ausländische
+    Yachten.'
+  richtung: Grenz- und Migrationspolizei sowie Seeverwaltung (Hafenkapitanat) befragen; Fletorja Zyrtare nach dem Durchführungsbeschluss
+    durchsuchen.
   status: offen
