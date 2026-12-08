@@ -51,6 +51,6 @@ Ergebnisstufen: **bestätigt** (Befund aus #556 trifft zu), **widerlegt** (Befun
 
 ## Zusammenfassung
 
-- Bestätigt: 17 (davon I-8 mit Stand 08.12.2026 und E-2 mit amtlicher Abweichung).
+- Bestätigt: 16 (I-1 bis I-3, I-5 bis I-9, B-1, B-2, B-4, B-5, E-1 bis E-4); I-8 mit Stand 08.12.2026, E-2 mit amtlicher Abweichung.
 - Widerlegt: 3 (I-4 „nur Webquelle“, I-10 Sekania, I-11 Marathonisi).
-- Offen: 7 (I-5 Ausdehnung, I-12, I-13, B-3, B-6, E-5; dazu Pub. 131 (2025) selbst nicht direkt gelesen).
+- Offen: 5 (I-12, I-13, B-3, B-6, E-5), dazu die Ausdehnung des Flughafen-Gebiets in I-5. Pub. 131 (2025) wurde nicht direkt gelesen, sondern über den gespeicherten Abgleich vom 05.12.2026.
