@@ -13,12 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Die Durchfahrt Novsko ždrilo mit Einfahrt, Tiefen, Brücken und offenen Verkehrsfragen beschreiben.
 
 ## Kurzbeschreibung
 
-
-Ortsgliederung: Novsko ždrilo; Maslenica und Brücken.
+Einfahrtskaps mit Feuern, Mindesttiefe 7,9 m; zwei Brücken am Südende mit widersprüchlich angegebenen Durchfahrtshöhen; Lotsenpflicht; Altmeldungen von 1994/1995 und Hafen Maslenica.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,18 +25,20 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.18, S. 183–184. Zahlen, Wind- und Funkangaben: 6 von 10 in der Quelle bestätigt; nicht gefunden: 500 BRZ, 65 m, 55 m, 55 m. Keine Freigabe.
 
+**Überarbeitung 08.12.2026 (Initialisierung, Entwurf):** Text eigenständig neu gefasst und nach Orten (###) und Themen (####) gegliedert. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Sektor 11, PDF-S. 174–182) und NGA Pub. 113, November 2025 (Feuer Nr. 12600–13340, PDF-Textebene). Verkehrsregeln nach dem Bericht nachrecherche-adria-ost-nord vom 08.12.2026 (Pravilnik NN 52/2025, im Browser gelesen); Änderungen NN 40/2026, 53/2026 und 75/2026 nicht ausgewertet. Marinadaten aus Revierportalen (Recherche 27.11.2026) und Websuche vom 08.12.2026, nicht beim Betreiber bestätigt. Belegzuordnung in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-norddalmatien-2026-12-08.yml. Keine Freigabe.
+
 ## Manuskript
 
 ### Novsko ždrilo
 
-Das Novsko ždrilo (Maslenički kanal, 44°15'N, 15°31'E) öffnet sich im Norden zwischen dem auffälligen braungelben Rt Baljenica und Rt Korotanja, 0,2 sm SW; beide sind von Untiefen mit Tonnen gesäumt. Die Einfahrt hat mindestens 7,9 m, der Kanal ist 2 sm lang, mindestens 200 m breit und 18 bis 33 m tief. Am Südende überspannt ihn eine neue Brücke mit 77 m lichter Höhe. [@src-nga-pub132-2020-stand2024, Abschn. 11.18, S. 183–184]
+Das Novsko ždrilo (Maslenički kanal, 44°15'N, 15°31'E) öffnet sich im Norden zwischen dem auffälligen braungelben Rt Baljenica und Rt Korotanja, 0,2 sm SW. Beide Kaps sind von Untiefen gesäumt, die betonnt sind, und tragen Feuer: Rt Baljenica Fl(2)R 5s, Rt Korotanja Fl G 2s (Stand 2025). Die Einfahrt hat mindestens 7,9 m. Der Kanal ist 2 sm lang, mindestens 200 m breit und 18 bis 33 m tief; Schiffe bis 140 m Länge und 7,9 m Tiefgang können ihn befahren.
+
+Ausländische Fahrzeuge über 500 BRZ brauchen einen Lotsen aus Zadar. Er kommt nach Voranmeldung nur bei Tag und vor der Einfahrt an Bord.
+
+Im Kanal gelten nach dem kroatischen Seefahrtslexikon höchstens 8 kn. Nach Revierquellen ist Begegnen und Überholen in der Durchfahrt verboten.
 
 ### Maslenica und Brücken
 
-Die Vorlage meldet für 1994 ein Durchfahrtsverbot für alle Fahrzeuge und für 1995 die Zerstörung der alten Brücke am Südende; der kleine Bauxithafen Maslenica am Nordostufer der Südausfahrt sei deshalb geschlossen. Vor der Durchfahrt sollen die Behörden in Zadar befragt werden.
+Am Südende überspannen zwei Brücken den Kanal: die Straßenbrücke der D8 und die Autobahnbrücke der A1. Ihre Durchfahrtshöhen sind widersprüchlich angegeben. Das Seehandbuch nennt 54 m und 77 m (Stand 2024), Brückenverzeichnisse nennen 55 m für die 2005 neu gebaute Straßenbrücke und 65 m für die Autobahnbrücke. Maßgeblich ist die niedrigere Brücke mit etwa 54 bis 55 m; für Segelyachten üblicher Größe ist das keine Grenze.
 
-**Für Yachten:** Hinweise auf ein heute geltendes Durchfahrtsverbot fanden sich nicht. Fremde Schiffe über 500 BRZ brauchen einen Lotsen aus Zadar, der nach Voranmeldung nur bei Tag an Bord kommt.
-
-Über das Südende führen heute zwei Brücken: die Autobahnbrücke der A1 mit 65 m und die 2005 neu gebaute Straßenbrücke mit 55 m Durchfahrtshöhe. Ins Novigradsko more kommen also nur Yachten mit weniger als 55 m Masthöhe.
-
-[QUELLE PRÜFEN: ob die Warnung von 1994 förmlich aufgehoben ist]
+Das Seehandbuch führt weiterhin zwei ältere Meldungen: 1994 war die Durchfahrt für alle Fahrzeuge gesperrt, 1995 wurde die alte Brücke am Südende zerstört und der kleine Bauxithafen Maslenica am Nordostufer der Südausfahrt deshalb geschlossen. Nach einer Bekanntmachung des Kroatischen Hydrographischen Instituts von 2015 liegen unter der südlichen Brücke Reste der alten Brücke unter Wasser; deshalb in der Kanalmitte bleiben. Heutige Revierführer behandeln den Kanal als befahrbar. Vor der Durchfahrt den aktuellen Stand bei der Hafenbehörde Zadar erfragen.

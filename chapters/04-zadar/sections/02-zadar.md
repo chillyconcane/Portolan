@@ -13,12 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Hafen Zadar mit Ansteuerung, Verkehrsdienst, Ankergebieten und Verboten sowie die Marinas in und südlich der Stadt beschreiben.
 
 ## Kurzbeschreibung
 
-
-Ortsgliederung: Zadar – Stadthafen; Marina Zadar; Marina Vitrenjak; Marina Borik; Marina Dalmacija; Zadar – Gaženica und Personenverkehr.
+Alter Hafen und Tiefwasserhafen Gaženica; Verkehrsdienst, Lotsen und Hafenbehörde; Ankern und Ankerverbote; Marina Zadar, Vitrenjak, Borik und Dalmacija in Sukošan.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,37 +25,51 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.10, S. 180–181. Zahlen, Wind- und Funkangaben: 2 von 14 in der Quelle bestätigt; nicht gefunden: 100 m, 40 m; nur in anderem Quellabschnitt: 6 sm; 9 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
 
+**Überarbeitung 08.12.2026 (Initialisierung, Entwurf):** Text eigenständig neu gefasst und nach Orten (###) und Themen (####) gegliedert. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Sektor 11, PDF-S. 174–182) und NGA Pub. 113, November 2025 (Feuer Nr. 12600–13340, PDF-Textebene). Verkehrsregeln nach dem Bericht nachrecherche-adria-ost-nord vom 08.12.2026 (Pravilnik NN 52/2025, im Browser gelesen); Änderungen NN 40/2026, 53/2026 und 75/2026 nicht ausgewertet. Marinadaten aus Revierportalen (Recherche 27.11.2026) und Websuche vom 08.12.2026, nicht beim Betreiber bestätigt. Belegzuordnung in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-norddalmatien-2026-12-08.yml. Keine Freigabe.
+
 ## Manuskript
 
 ### Zadar – Stadthafen
 
-Zadar (44°07'N, 15°13'E) liegt auf einer vorgelagerten Halbinsel. Der alte Hafen liegt in einer Bucht zwischen Halbinsel und Festland und ist durch einen Wellenbrecher geschützt; die Einfahrt ist 70 m breit und 7 m tief. Er wird vor allem von Passagierschiffen und Küstenschiffen genutzt. Der neue Tiefwasserhafen liegt in der Luka Gaženica, 2,5 sm SO der Stadt. [@src-nga-pub132-2020-stand2024, Abschn. 11.10, S. 180–181]
+Zadar (44°07'N, 15°13'E) liegt auf einer vorgelagerten Halbinsel. Der alte Hafen in der Bucht zwischen Halbinsel und Festland ist durch einen Wellenbrecher geschützt; dessen Kopf trägt ein rotes Feuer (Fl R 3s, Stand 2025). Die Einfahrt ist 70 m breit und 7 m tief, an den Kais stehen 5 bis 7 m. Der Hafen nimmt Fahrzeuge bis etwa 97 m Länge und 6,4 m Tiefgang auf und dient vor allem Fahrgastschiffen und Küstenschiffen. Der Tidenhub ist gering; das mittlere Springhochwasser liegt 0,4 m über Kartennull.
 
 ![](bild:img-04-04-zadar-hafenplan)
 
-- **Ankern:** etwa 0,5 sm westlich der Einfahrt in die Bucht auf 36 m, Schlick; größere Schiffe auch südlich des Tiefwasserhafens auf 15 bis 22 m, Schlick.
-- **Ankerverbot** in der Einfahrt zur Luka Zadar und bei den Seekabeln und Leitungen in den Zufahrten.
-- **Lotsen** nach der Vorlage über UKW-Kanal 12 (Stand 2011).
+#### Verkehrsdienst, Lotsen und Hafenbehörde
 
-**Für Yachten:** Zadar ist Einklarierungshafen.
+Der kroatische Verkehrsdienst teilt das Gebiet um Zadar in zwei Sektoren (Stand 2024):
+
+- **VTS Zadar**, Leitsektor, UKW-Kanal 12 und 60: südlicher Velebitski kanal, Novigradsko und Karinsko more, Virsko more, Kvarnerićka vrata und die Gewässer um Dugi otok und Kornat bis zur Küste.
+- **Zadar Traffic**, Manövriersektor, UKW-Kanal 9: Teile des Zadarski kanal, die Ankergebiete von Zadar und Diklo und die Luka Gaženica.
+
+Für die Berufsschifffahrt ist die Teilnahme Pflicht. Die Hafenbehörde hört UKW-Kanal 9, 10 und 16 ab. Für Fahrzeuge über 500 BRZ besteht Lotsenpflicht rund um die Uhr; die Lotsen sind über UKW-Kanal 12 erreichbar und steigen etwa 1 sm westlich oder 2 sm SO der Hafeneinfahrt über.
+
+#### Ankern und Verbote
+
+- Auf Lotsen oder Liegeplatz Wartende ankern etwa 0,5 sm westlich der Einfahrt in die Bucht auf 36 m, Schlick; große Schiffe auch südlich des Tiefwasserhafens auf 15 bis 22 m, Schlick.
+- Fahrzeuge mit gefährlicher Ladung ankern nur im dafür ausgewiesenen Gebiet; es ist in der Seekarte eingetragen.
+- In der Einfahrt zur Luka Zadar und bei den Seekabeln und Rohrleitungen in den Zufahrten ist Ankern verboten.
+
+#### Einklarieren
+
+Zadar ist ganzjährig Einklarierungshafen. Zuständige Stellen und Ablauf beschreibt der Grundlagenband „Adria Ost – Das Revier im Überblick“; der heutige Abfertigungsort für Yachten ist vor dem Anlaufen zu klären.
 
 ### Marina Zadar
 
-Marina Zadar an der Ostseite des Stadthafens: 300 Plätze, UKW 17 oder 16. Die Einfahrt liegt 100 m hinter dem Wellenbrecher an Backbord. Innen liegt man sehr gut; an den Plätzen am Wellenbrecher steht Schwell vom Schiffsverkehr. Yachten ab 15 m machen am Wellenbrecher an Bojen fest.
-- NW der Hafeneinfahrt ziehen sich Untiefen entlang der Küste, bezeichnet mit einer roten Tonne.
+Die Marina Zadar an der Ostseite des Stadthafens hat rund 300 Plätze und hört UKW-Kanal 17 oder 16 ab. Ihre Einfahrt liegt 100 m hinter dem Wellenbrecher an Backbord. Innen liegt man sehr gut; an den Plätzen am Wellenbrecher steht Schwell vom Schiffsverkehr. Yachten ab 15 m machen am Wellenbrecher an Bojen fest. Nordwestlich der Hafeneinfahrt ziehen sich Untiefen an der Küste entlang, bezeichnet mit einer roten Tonne.
 
 ### Marina Vitrenjak
 
-**Marina Vitrenjak**, 0,5 sm nördlich, mit rund 500 Plätzen meist für kleinere Boote.
+Die Marina Vitrenjak, 0,5 sm nördlich, hat rund 500 Plätze, überwiegend für kleinere Boote.
 
 ### Marina Borik
 
-Marina Borik, 1 sm NW: 185 Plätze bis 40 m, UKW 17, Tel. +385 23 333 036.
+Die Marina Borik, 1 sm NW, hat 185 Plätze für Yachten bis 40 m, UKW-Kanal 17, Tel. +385 23 333 036.
 
 ### Marina Dalmacija
 
-**Marina Dalmacija** in Sukošan, etwa 6 sm südlich, ist mit rund 1.200 Plätzen eine der größten der Adria: bis 7 m, UKW 17, Tel. +385 23 200 300, Tankstelle an der Einfahrt.
+Die Marina Dalmacija in Sukošan, etwa 6 sm SO der Stadt, ist mit rund 1.200 Plätzen eine der größten Marinas der Adria. Tiefen bis 7 m, UKW-Kanal 17, Tel. +385 23 200 300; an der Einfahrt liegt eine Tankstelle. Rt Podvara bei Sukošan trägt ein Feuer mit Rotsektor (Fl WR 5s, rot 207° bis 318°, Stand 2025).
 
 ### Zadar – Gaženica und Personenverkehr
 
-**Für Yachten:** Seit 2015 legen alle Autofähren im neuen Hafen Gaženica ab, 3 bis 4 km südöstlich der Altstadt. Im alten Stadthafen verkehren noch Katamarane und Passagierschiffe. Dort gibt es einige ausgewiesene Plätze für Yachten; wer sie nutzen will, fragt vorher bei der Hafenbehörde.
+Der Tiefwasserhafen liegt in der Luka Gaženica, 2,5 sm SO der Stadt; in seiner Zufahrt stehen 15 bis 30 m. Seit 2015 legen alle Autofähren dort ab. Im alten Stadthafen verkehren noch Katamarane und Fahrgastschiffe. Dort gibt es einige ausgewiesene Plätze für Yachten; wer sie nutzen will, fragt vorher bei der Hafenbehörde.

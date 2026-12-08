@@ -12,10 +12,10 @@ Den Übergang nach Mitteldalmatien beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 10.1 | Rt Movar und Hrid Mulo | `revision` |
+| 10.1 | Rt Movar und Hrid Mulo | `approved` |
 | 10.2 | Luka Rogoznica | `revision` |
-| 10.3 | Primošten | `revision` |
-| 10.4 | Blitvenica | `revision` |
+| 10.3 | Primošten | `approved` |
+| 10.4 | Blitvenica | `approved` |
 
 ## Kapitelstatus
 
@@ -23,4 +23,4 @@ Den Übergang nach Mitteldalmatien beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem Regelwerk für regionale Revierbände überarbeitet und nach Orten gegliedert. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

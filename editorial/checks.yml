@@ -155,3 +155,107 @@ checks:
   report: editorial/positionsrecherche-2026-12-08.md
   note: Gezielter Betreiberpositionsabgleich:4direkte Zuordnungen,4Ansteuerungsabdeckungen;81weitere Lücken und3Bezugswidersprüche offen.
   notes: 3
+- id: pr-004
+  kind: analysis:fact_check
+  scope:
+  - book
+  date: '2026-12-08'
+  result: incomplete
+  commit: 154f843893c28b4ef777188f23ccc959dbc0680c
+  digests:
+    sec-01-01-ueberblick: sha256:6e73d7061109a8d1
+    sec-01-02-paski-zaljev-und-pag-stadt: sha256:e9f6894f02b315d0
+    sec-01-03-stara-novalja: sha256:8db9f8ea1a812ade
+    sec-01-04-rt-lun-und-paski-kanal: sha256:2c50893541691945
+    sec-01-05-ostseite-und-bora: sha256:8ede470dd94aeef9
+    sec-02-01-suedlicher-velebitski-kanal: sha256:be4c6a2ee47757a6
+    sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal: sha256:36eb8c3716d32be9
+    sec-02-03-kanal-nove-povljane: sha256:f63fa78f2f85bc50
+    sec-02-04-novsko-zdrilo: sha256:d0293db318840d9d
+    sec-02-05-novigradsko-more-und-karinsko-more: sha256:a868c6c3451ef07f
+    sec-03-01-ueberblick: sha256:09d7396f14e952a7
+    sec-03-02-kvarnericka-vrata: sha256:3bbbfa250e04c4f4
+    sec-03-03-silba-und-olib: sha256:ab7e9ce526910d0d
+    sec-03-04-premuda-und-skarda: sha256:69b6e98a8382c5e8
+    sec-03-05-ist: sha256:907fc92ac7dad462
+    sec-03-06-molat: sha256:ce284253f353a93e
+    sec-04-01-zadarski-kanal-und-ansteuerung: sha256:04a03c1a102b2c8b
+    sec-04-02-zadar: sha256:dab814d29cf09943
+    sec-04-03-kueste-noerdlich-von-zadar: sha256:eff7d076826ee63c
+    sec-05-01-ueberblick: sha256:87f4a91d971e9c15
+    sec-05-02-pasmanski-kanal: sha256:ed57a949254f827c
+    sec-05-03-biograd: sha256:dbf3002cfe47476b
+    sec-05-04-prolaz-zdrelac: sha256:2efec5fd5636051f
+    sec-05-05-rivanjski-kanal: sha256:5af64b4e85337d55
+    sec-06-01-dugi-otok: sha256:a6cb0548d090ea77
+    sec-06-02-srednji-kanal: sha256:37aa5169c926f64d
+    sec-06-03-prolaz-maknare: sha256:ea10706065ea74fd
+    sec-06-04-telascica: sha256:9dc26c57b623c065
+    sec-07-01-ueberblick: sha256:235b73c5ac9acf56
+    sec-08-01-zirjanski-kanal: sha256:18362dfa5e3c3724
+    sec-08-02-vrgadski-kanal: sha256:d99323c2fa5bf969
+    sec-08-03-pirovacki-zaljev: sha256:7c6b7b5db3d3b466
+    sec-09-01-zufahrten-nach-sibenik: sha256:20da82144f311be2
+    sec-09-02-kanal-sveti-ante: sha256:65c4749f532081bb
+    sec-09-03-sibenik: sha256:e4660db1077ca501
+    sec-09-04-krka: sha256:3188d35b7814ccce
+    sec-10-01-rt-movar-und-hrid-mulo: sha256:3c0bc992dc5ba45e
+    sec-10-02-luka-rogoznica: sha256:dad08742eb39c63d
+    sec-10-03-primosten: sha256:257d95e5da333ade
+    sec-10-04-blitvenica: sha256:0431cf4f5c26f7a0
+    mat-vorwort: sha256:d15ce39dc6731273
+  report: editorial/kartenabgleich-2026-12-08.md
+  note: Sechs Kartenidentitäten und eigener Borik-Vorfeldpunkt als Kandidaten; keine nautische Freigabe,81Fachzuordnungen offen.
+- id: pr-005
+  kind: quality_correction
+  scope:
+  - book
+  date: '2026-12-08'
+  result: passed_with_notes
+  time: 09:19
+  commit: ef6a9e00e85467040d66ead498b7a4134fb19bf2
+  digests:
+    sec-01-01-ueberblick: sha256:1b528884c3495b9b
+    sec-01-02-paski-zaljev-und-pag-stadt: sha256:63970d3a4576a54c
+    sec-01-03-stara-novalja: sha256:22cd340ad76c48be
+    sec-01-04-rt-lun-und-paski-kanal: sha256:e9cc26a1ebed1554
+    sec-01-05-ostseite-und-bora: sha256:71c1223bc7d93a1c
+    sec-02-01-suedlicher-velebitski-kanal: sha256:b2f962e4bcf08b75
+    sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal: sha256:56a1342737724410
+    sec-02-03-kanal-nove-povljane: sha256:1c98ad1f6986cc5a
+    sec-02-04-novsko-zdrilo: sha256:c09e25607139fe3e
+    sec-02-05-novigradsko-more-und-karinsko-more: sha256:c46524f785523a77
+    sec-03-01-ueberblick: sha256:2b5458ad97297f67
+    sec-03-02-kvarnericka-vrata: sha256:fd784504faf347a6
+    sec-03-03-silba-und-olib: sha256:b7896b718c3c2a81
+    sec-03-04-premuda-und-skarda: sha256:d37c91032b7eef0d
+    sec-03-05-ist: sha256:121d8d14458373b1
+    sec-03-06-molat: sha256:8c1ab4774326011a
+    sec-04-01-zadarski-kanal-und-ansteuerung: sha256:2f3d54ba7947429e
+    sec-04-02-zadar: sha256:cc979c9a7f0d17f0
+    sec-04-03-kueste-noerdlich-von-zadar: sha256:a0ecb68bfdc7c3d6
+    sec-05-01-ueberblick: sha256:b604b15a36d7ac27
+    sec-05-02-pasmanski-kanal: sha256:cc2c669dfe7d520c
+    sec-05-03-biograd: sha256:60ee4d3ef7080e6a
+    sec-05-04-prolaz-zdrelac: sha256:3f61b8fb71a8f587
+    sec-05-05-rivanjski-kanal: sha256:5a4b2586db1b232d
+    sec-06-01-dugi-otok: sha256:bf085ea3274896d1
+    sec-06-02-srednji-kanal: sha256:50a1d2fcc4702f58
+    sec-06-03-prolaz-maknare: sha256:89b9a125bfb744e1
+    sec-06-04-telascica: sha256:f99d2c62205468fa
+    sec-07-01-ueberblick: sha256:1326b3857db79c46
+    sec-08-01-zirjanski-kanal: sha256:3cbbabef4f9298e2
+    sec-08-02-vrgadski-kanal: sha256:4f8ac711ee4b05db
+    sec-08-03-pirovacki-zaljev: sha256:fadb7c8ae6e78f2c
+    sec-09-01-zufahrten-nach-sibenik: sha256:f92144cdab8f7893
+    sec-09-02-kanal-sveti-ante: sha256:ed9430bb95b45381
+    sec-09-03-sibenik: sha256:09d26ebd1a26037e
+    sec-09-04-krka: sha256:cad7d0afc554ab7c
+    sec-10-01-rt-movar-und-hrid-mulo: sha256:9d3d3165dacd77e3
+    sec-10-02-luka-rogoznica: sha256:c068777d91d9d75d
+    sec-10-03-primosten: sha256:671cd9519e96cec2
+    sec-10-04-blitvenica: sha256:abd899e9df65f333
+    mat-vorwort: sha256:e0414c4c6fb51e00
+  report: editorial/initialisierung-norddalmatien-2026-12-08.md
+  note: 'Initialisierung: Struktur, KI-Muster (0), Sprachprüfung, Querverweise und Belegübertragung geprüft; 17 Befunde offen; DOCX-Probedruck mit einem Endverzeichnis; keine Satzkontrolle.'
+  notes: 17
