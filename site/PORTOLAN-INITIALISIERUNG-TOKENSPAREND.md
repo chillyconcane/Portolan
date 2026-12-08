@@ -1,6 +1,6 @@
 # Portolan – Bände token-sparend initialisieren
 
-Stand: 8. Dezember 2026. Werkzeuge umgesetzt, noch nicht an einer vollständigen Initialisierung erprobt. Ändert keine der geltenden Regeln in [Initialisierungs-PR](PORTOLAN-INITIALISIERUNGS-PR-REVIERINHALTE.md), [Redaktionsregeln](PORTOLAN-REDAKTIONSREGELN.md) und [Rechercheanweisung](RECHERCHEANWEISUNG.md); er verteilt nur die Arbeit anders auf Skript, Sonnet und Opus.
+Stand: 8. Dezember 2026. Werkzeuge umgesetzt und an Band 9 Golf von Tarent erprobt (PR #1612). Ändert keine der geltenden Regeln in [Initialisierungs-PR](PORTOLAN-INITIALISIERUNGS-PR-REVIERINHALTE.md), [Redaktionsregeln](PORTOLAN-REDAKTIONSREGELN.md) und [Rechercheanweisung](RECHERCHEANWEISUNG.md); er verteilt nur die Arbeit anders auf Skript, Sonnet und Opus.
 
 Grundlage: Band 4 Norddalmatien (PRs #1248, #1272, #1287, #1289, #1291, INITIAL-Issue #1307) und die Quellenabgleichs-Werkzeuge in den Projektdateien (`quellenabgleich-test/werkzeuge/`, `quellenabgleich-adria/`).
 
@@ -27,6 +27,15 @@ Faustregel 1 Token ≈ 4 Byte deutscher Text; Werte gerundet.
 
 Die größten Hebel sind also: Berichte und Strukturdateien nicht mehr vollständig lesen, YAML nicht mehr vom Modell schreiben lassen und den Anleitungsblock nicht in jedem langen Thread mitzuschleppen.
 
+## Zwei Läufe: 1. Lauf und Nachlauf
+
+Die Initialisierung ist in zwei Läufe gegliedert.
+
+- **1. Lauf (Cloud):** Schritte 0–6, 8 und 9 der Tabelle unten. Skripte erzeugen Auszüge und Strukturdaten, Opus schreibt den Buchtext, das Prüfskript liefert den Bericht, am Ende steht der Initialisierungs-PR gegen den Buchbranch. Gesperrte Seiten werden nicht erneut versucht, sondern als Befund und Nachlauf-Punkt vermerkt.
+- **Nachlauf (Browser auf Peters Gerät):** Schritte 7 und 10 sowie alles, was im 1. Lauf offen blieb: gesperrte amtliche Quellen und Hinweisquellen, Positionsprüfung, Bildabgleich, Lesen von Bildscans ohne Textebene. Ergebnisse gehen als kleiner Nachtrag in den Initialisierungs-PR oder, wenn dieser schon gemergt ist, in einen eigenen PR.
+
+Der INITIAL-Issue führt die Nachlauf-Punkte als eigene Aufgabengruppe `### Nachlauf` (Abschnitt, Befundnummer, was fehlt). Erfahrung Golf von Tarent: Der Nachlauf klärte das Meeresschutzgebiet Porto Cesareo; die Verordnungen des Hafenamts Tarent liegen nur als Bildscan vor und brauchen das Gerät mit sichtbarem Fenster.
+
 ## Ablauf je Band
 
 | Nr. | Schritt | Wer | Liest | Ergebnis |
@@ -38,10 +47,10 @@ Die größten Hebel sind also: Berichte und Strukturdateien nicht mehr vollstän
 | 4 | Freigaben öffnen | Skript bzw. vorhandener Freigabe-Workflow (`approval.yml`), mit Peters Freigabe | Abschnittsliste | Schreibfreigaben erneuert |
 | 5 | Feuer, Positionen, Quellenverzeichnis | Skripte `feuerabgleich.py`, `quellen_eintrag.py` | `feuer.yml`, `positionen.yml` | `research/feuerabgleich-*.yml`, `sources/sources.yml`; nur `feuer-pruefliste.md` für das Modell |
 | 6 | Buchtext je Kapitel | **Opus**, ein Thread je 1–2 Kapitel | Kurzregel, Stimme, Abschnittstext, Auszug dieses Abschnitts, Abweichungsliste | Überarbeitete Abschnitte und kurze Entscheidungsliste (Beleg-IDs je Aussage) |
-| 7 | Amtliche Zweitquellen | Sonnet, ein Thread je Land/Thema für alle Bände | Liste gesperrter Hosts, Themenliste | Ein gemeinsamer Belegsatz (z. B. Verordnung NN 52/2025), den alle Kapitel-Threads nur verlinken |
+| 7 | Amtliche Zweitquellen (Nachlauf) | Sonnet mit Browser auf Peters Gerät, ein Thread je Land/Thema für alle Bände | Liste gesperrter Hosts, Themenliste | Ein gemeinsamer Belegsatz (z. B. Verordnung NN 52/2025), den alle Kapitel-Threads nur verlinken |
 | 8 | Mechanische Prüfungen | Skript `initialisierung_pruefen.py` | Branch | Ein Prüfbericht, den der Schluss-Thread nur liest |
 | 9 | Schlussprüfung | Sonnet; Opus nur für beanstandete Abschnitte | Prüfbericht, Diff, INITIAL-Issue | Ein Initialisierungs-PR, INITIAL-Issue nachgezogen |
-| 10 | Bilder | eigener Thread je Revier (wie bisher in `grafikauftraege/`) | `bilder.yml`, Queue #265 | Skizzen nach Stilvorlage |
+| 10 | Bilder (Nachlauf) | eigener Thread je Revier (wie bisher in `grafikauftraege/`) | `bilder.yml`, Queue #265 | Skizzen nach Stilvorlage |
 
 OSM-Positionsabgleich bleibt nach den geltenden Regeln im Korrekturlauf; er ist ein reiner Skriptlauf mit Sonnet-Kontrolle der Treffer.
 
@@ -51,7 +60,7 @@ OSM-Positionsabgleich bleibt nach den geltenden Regeln im Korrekturlauf; er ist 
 - **Lesen nur nach Bedarf:** einzelne Abschnitte und Auszüge; Strukturdateien nur über Skriptausgaben (z. B. „Orte ohne Position in Kapitel 6“).
 - **Schreiben:** Das Modell schreibt Manuskripttext und kurze Entscheidungslisten. YAML, Freigaben, Quellenverzeichnis und Zählungen erzeugt das Skript.
 - **Ein Thread, ein Schritt:** nach Abschluss Stand in den INITIAL-Issue, dann neuer Thread. Lange Threads vermeiden, weil jede Runde den gesamten Verlauf erneut verarbeitet.
-- **Gesperrte Hosts:** vor dem Abruf `notizen/gesperrte-hosts.md` im Projektordner ansehen; gesperrte Seiten nicht erneut abrufen, sondern die Lücke direkt als offen vermerken oder über das Gerät des Benutzers abrufen lassen.
+- **Gesperrte Hosts:** vor dem Abruf `notizen/gesperrte-hosts.md` im Projektordner ansehen; gesperrte Seiten nicht erneut abrufen, sondern die Lücke als Befund und unter `### Nachlauf` im INITIAL-Issue vermerken.
 - **Keine doppelten Prüfungen:** Was `validate` auf GitHub prüft, nicht zusätzlich lokal wiederholen; was ein Skript prüft, nicht noch einmal vom Modell lesen lassen.
 - **Modell:** Opus für Buchtext und für Abwägungen bei widersprüchlichen Quellen; Sonnet für alles andere.
 
