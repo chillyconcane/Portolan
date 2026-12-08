@@ -15,7 +15,7 @@ Kanal Sv. Ante, Stadt Šibenik, Skradin, Nationalpark Krka, Sibenski kanal.
 | 9.1 | Zufahrten nach Šibenik | `approved` |
 | 9.2 | Kanal Sveti Ante | `revision` |
 | 9.3 | Šibenik | `approved` |
-| 9.4 | Krka | `revision` |
+| 9.4 | Krka | `approved` |
 
 ## Kapitelstatus
 
