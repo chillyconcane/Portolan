@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Recherche ACI Marina Umag 05.12.2026 (Entwurf, Abschnitt dafür wieder geöffnet):** Anlass war die Frage nach einer ACI Marina in Novigrad; die nächstgelegene ACI-Marina ist Umag. ACI-Seite der Marina (aci-marinas.com/marina/aci-umag/, abgerufen 05.12.2026 über den Suchindex, aus dieser Umgebung nicht direkt erreichbar): Nordteil des Stadthafens, 515 Liegeplätze und 40 Landplätze, Wassertiefe im bezeichneten Fahrwasser 4 m, UKW 17, außerdem 10 und 16. Größte Bootslänge auf derselben Seite widersprüchlich (119 m bzw. 60 m für Tagesgäste, 40 m für Jahresliegeplätze). ACI-Liegeplatzbedingungen: Ankunft spätestens 30 Minuten vor dem Einlaufen auf Kanal 17 oder telefonisch anmelden. Hafenführer (CruisersWiki, noonsite) nennen 460 bis 494 Plätze und ganzjährigen Betrieb, Zoll und Hafenamt nahe der Marina. Seit dem Schengen-Beitritt Kroatiens (2023) entfällt die Grenzkontrolle von Slowenien her; Einklarierungsangaben älterer Führer daher nicht übernommen. NGA Pub. 131 (2025), Abschn. 20.17, S. 472 erwähnt keine Marina.
 
+**Nachrecherche 05.12.2026 (ACI):** Die Seite der ACI Marina Umag wurde direkt im Browser gelesen: 515 Wasser- und 40 Landplätze, Höchstlänge 119 m Tagesplatz und 40 m Jahresplatz, im Begleittext „up to 60 m“; 4 m im bezeichneten Fahrwasser; Ansteuerung: Paklena-Untiefe eine halbe Meile NO der Einfahrt mit Feuer Fl(2)WR 8 s 10 m 8/6 sm, Einfahrt zwischen roter befeuerter (Fl.R 3 s) und grüner unbefeuerter Tonne, Kurs etwa 060°, Wellenbrecherfeuer Fl(3)R 3 s. Der Widerspruch bei der Höchstlänge steht so im Text.
+
 ## Manuskript
 
 ### Luka Umag
@@ -42,4 +44,4 @@ Die Luka Umag (45°26'N, 13°31'E) ist eine kleine Bucht. Die Stadt Umag, ein Ba
 
 - ACI Marina Umag im Nordteil des Stadthafens: 515 Liegeplätze und 40 Landplätze, im bezeichneten Fahrwasser 4 m. UKW 17; wer kommt, meldet sich spätestens eine halbe Stunde vor dem Einlaufen auf Kanal 17 oder telefonisch und wartet auf die Zuweisung.
 
-Die Betreiberangabe von 515 Wasser- und 40 Landplätzen sowie die Ankunftsbedingungen stammen aus einer früheren Recherche; sie konnten aktuell nicht erneut abgerufen werden. Größte Bootslänge und verfügbare Tiefe vor der Buchung bestätigen lassen.
+Die Betreiberseite nennt 515 Wasser- und 40 Landplätze, 4 m im bezeichneten Fahrwasser und als größte Bootslänge 119 m für Tagesgäste und 40 m für Jahresplätze; im Begleittext derselben Seite stehen dagegen 60 m (abgerufen 5. Dezember 2026). Wer mit einer großen Yacht kommt, lässt sich Länge und Tiefe des Platzes vor dem Einlaufen bestätigen. In der Ansteuerung nennt die Marina die Paklena-Untiefe, eine halbe Meile NO der Hafeneinfahrt, mit Leuchtfeuer Fl(2)WR 8 s, und die Einfahrt zwischen einer roten befeuerten und einer grünen unbefeuerten Tonne auf etwa 060°.

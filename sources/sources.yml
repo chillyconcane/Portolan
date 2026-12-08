@@ -27,7 +27,7 @@ references:
     - - 2026
       - 12
       - 5
-  note: Offizielle Betreiberseite; am Abrufdatum nur über den Suchindex gelesen.
+  note: 'Offizielle Betreiberseite, am 5. Dezember 2026 im Browser direkt gelesen: 515 Wasser- und 40 Landplätze, größte Bootslänge 119 m (Tagesplatz) bzw. 40 m (Jahresplatz), im Begleittext 60 m; 4 m im bezeichneten Fahrwasser; Ansteuerung Paklena.'
   gw:
     kind: web
 - id: src-web-aci-bedingungen
@@ -172,7 +172,12 @@ references:
     - - 2026
       - 12
       - 5
-  note: Erscheinungsjahr über den Suchindex nicht erkennbar.
+  issued:
+    date-parts:
+    - - 2016
+      - 1
+      - 9
+  note: Erschienen am 9. Januar 2016 (Seitenangabe, im Browser gelesen am 5. Dezember 2026); keine neuere Meldung über Baggerarbeiten im Mandracchio gefunden.
   gw:
     kind: web
 - id: src-nga-pub113-2025
@@ -275,5 +280,61 @@ references:
     - - 2026
       - 12
       - 7
+  gw:
+    kind: web
+- id: src-web-lni-grado-transiti
+  type: webpage
+  title: Transiti
+  author:
+  - literal: Lega Navale Italiana, Sezione di Grado
+  URL: https://www.lnigrado.it/it/transiti
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Betreiberseite; Gastplätze an der Riva Camperio an Bojen mit Grundgeschirr, Wasser und Strom, drei Tage frei für Mitglieder.
+  gw:
+    kind: web
+- id: src-web-lni-grado-basi
+  type: webpage
+  title: Basi nautiche
+  author:
+  - literal: Lega Navale Italiana, Sezione di Grado
+  URL: https://www.lnigrado.it/it/basi_nautiche
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Betreiberseite; Ansteuerung etwa 030°, 2,5 bis 3 m am ersten Dalben, Küstenstrom 0,5 bis 1 kn nach W, Versandung der Ostseite.
+  gw:
+    kind: web
+- id: src-web-grado-lni-gemeinde
+  type: webpage
+  title: Italian Naval League of Grado
+  author:
+  - literal: Consorzio Grado Turismo
+  URL: https://grado.it/en/discover-grado/nautical-services-and-marinas/marinas/italian-naval-league-of-grado
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Gastplätze nicht reservierbar, Zuweisung durch den Bootsmann; Festmachen an freien rot-weißen Bojen ausdrücklich erlaubt.
+  gw:
+    kind: web
+- id: src-web-marina21-polesana-2026
+  type: webpage
+  title: Marina Polesana Pula – Marina 21
+  author:
+  - literal: Marina 21
+  URL: https://marina21.com/en/marina-polesana-pula/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Betreiberseite; 400 Wasser- und 40 bzw. 42 Landplätze (zwei Angaben auf derselben Seite), UKW 17, Lage Vallelunga, Nordseite der Luka Pula; keine Angabe zu Tiefe und Höchstlänge.
   gw:
     kind: web
