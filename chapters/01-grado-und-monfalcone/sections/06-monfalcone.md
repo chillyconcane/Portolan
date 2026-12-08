@@ -2,11 +2,11 @@
 id: sec-01-06-monfalcone
 number: '1.6'
 title: Monfalcone
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.6 Monfalcone

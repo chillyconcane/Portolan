@@ -2,11 +2,11 @@
 id: sec-01-02-porto-buso
 number: '1.2'
 title: Porto Buso
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.2 Porto Buso

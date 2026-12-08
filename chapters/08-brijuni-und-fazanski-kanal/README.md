@@ -12,9 +12,9 @@ Brijuni, Hauptinseln, Nationalparkzugang und Anlegestellen Veli Brijun und Sv. N
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 8.1 | Brijuni | `revision` |
+| 8.1 | Brijuni | `approved` |
 | 8.2 | Fažanski kanal | `revision` |
-| 8.3 | Fažana und Küste bis Rt Barbariga | `revision` |
+| 8.3 | Fažana und Küste bis Rt Barbariga | `approved` |
 
 ## Kapitelstatus
 

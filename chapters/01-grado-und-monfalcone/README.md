@@ -12,12 +12,12 @@ Reviergrenzen, Gebrauch des Bands, Positions- und Tiefenbezüge sowie Umfang und
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
-| 1.2 | Porto Buso | `revision` |
+| 1.1 | Überblick | `approved` |
+| 1.2 | Porto Buso | `approved` |
 | 1.3 | Grado | `revision` |
-| 1.4 | Küste von Grado bis Punta Sdobba | `revision` |
-| 1.5 | Punta Sdobba und Golfo di Panzano | `revision` |
-| 1.6 | Monfalcone | `revision` |
+| 1.4 | Küste von Grado bis Punta Sdobba | `approved` |
+| 1.5 | Punta Sdobba und Golfo di Panzano | `approved` |
+| 1.6 | Monfalcone | `approved` |
 
 ## Kapitelstatus
 
