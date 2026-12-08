@@ -530,3 +530,41 @@ references:
   note: Ergänzend, nur Hinweis; im Text nicht zitiert.
   gw:
     kind: web
+- id: src-web-eu-grenzuebergangsstellen-2025
+  type: legislation
+  title: Update of the list of border crossing points referred to in Article 2(8) of Regulation (EU) 2016/399 (Schengen Borders Code), C/2025/2756
+  author:
+  - literal: Europäische Kommission
+  issued:
+    date-parts:
+    - - 2025
+      - 5
+      - 14
+  URL: https://eur-lex.europa.eu/eli/C/2025/2756/oj/eng
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 5
+  note: Amtsblatt der EU. Volltext am 08.12.2026 im Browser gelesen (griechische Seegrenzübergänge vollständig).
+  gw:
+    kind: web
+- id: src-web-lim-ierissou-athos-2019
+  type: webpage
+  title: 'Δελτίο Τύπου Λιμεναρχείου Ιερισσού (12.6.2019): Ειδικός Κανονισμός Λιμένα Αγίου Όρους αριθ. 01 (ΥΑ 2133.2/40999/2019, ΦΕΚ Β΄ 2131/06.06.2019)'
+  author:
+  - literal: Λιμεναρχείο Ιερισσού
+  issued:
+    date-parts:
+    - - 2019
+      - 6
+      - 12
+  URL: https://dimosvolvis.gr/%CE%B4%CE%B5%CE%BB%CF%84%CE%B9%CE%BF-%CF%84%CF%85%CF%80%CE%BF%CF%85-%CF%84%CE%BF%CF%85-%CE%BB%CE%B9%CE%BC%CE%B5%CE%BD%CE%B1%CF%81%CF%87%CE%B5%CE%B9%CE%BFy-%CE%B9%CE%B5%CF%81%CE%B9%CF%83%CF%83%CE%BF/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Amtliche Mitteilung der Hafenbehörde Ierissos, veröffentlicht auf der Seite der Gemeinde Volvi; am 08.12.2026 im Browser gelesen. Der Volltext des ΦΕΚ (e-nomothesia.gr) war nicht abrufbar.
+  gw:
+    kind: web
