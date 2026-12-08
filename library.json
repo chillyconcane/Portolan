@@ -4064,6 +4064,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-07T23:22:36+01:00",
       "last_commit": "GhostWriter: Nachprüfaufträge übernommen",
       "editions": [],
