@@ -4364,15 +4364,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-08T18:12:45Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.8.14 (1ed4ab0)",
+      "updated_at": "2026-12-08T20:55:29Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
