@@ -4,13 +4,13 @@ file: img-03-07-mali-losinj-abschnittsuebersicht.png
 caption: Abschnittsübersicht Lošinj, Unije und Susak (Stand 2026, nicht zur Navigation)
 alt: Abschnittsübersicht Lošinj, Unije und Susak mit Küste, Leuchtfeuern und den wichtigsten Orten des Abschnitts
 status: draft
-ai_generated: true
+ai_generated: false
 source: chat
 original_file: img-03-07-mali-losinj-abschnittsuebersicht.png
-original_sha256: 7a7d37d649529b53fe6b48ac90627651ca2fde2a447ea02b0ed90de379ff4435
-run: run-003
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1860
-height_px: 1906
+original_sha256: 267306fabd5fbdfbbb77c7b2e35373e0322018f1a99bdcba442ee97ff2e35944
+run: run-004
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil neu gezeichnet
+width_px: 1786
+height_px: 1880
 width_pct: 100
 position: top-center

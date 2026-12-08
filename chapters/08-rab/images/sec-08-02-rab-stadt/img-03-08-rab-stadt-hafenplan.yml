@@ -5,12 +5,12 @@ caption: Rab, Stadthafen und Marina (Hafenplan, Stand 2026, nicht zur Navigation
 alt: Hafenplan Rab, Stadthafen und Marina mit Küstenlinie, Molen, Wellenbrechern,
   Marina und Leuchtfeuern mit Kennung
 status: draft
-ai_generated: true
+ai_generated: false
 source: chat
 original_file: img-03-08-rab-stadt-hafenplan.png
-original_sha256: 6700e2e1a0a6b6f6fb9a10b8cda2432c3937dd8f58a7b84f616b2b4f10d171de
+original_sha256: a446d534a8637945e410bd18a25e67ac20c0fbec777ae2c5ccef9a4a7f661d7a
 run: run-001
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1860
-height_px: 1649
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil neu gezeichnet
+width_px: 1786
+height_px: 1633
 width_pct: 100

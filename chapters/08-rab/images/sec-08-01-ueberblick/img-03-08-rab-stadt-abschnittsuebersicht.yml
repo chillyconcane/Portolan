@@ -4,13 +4,13 @@ file: img-03-08-rab-stadt-abschnittsuebersicht.png
 caption: 'Abschnittsübersicht Rab: Stadt Rab, Lopar und Kalifront (Stand 2026, nicht zur Navigation)'
 alt: 'Abschnittsübersicht Rab: Stadt Rab, Lopar und Kalifront mit Küste, Leuchtfeuern und den wichtigsten Orten des Abschnitts'
 status: draft
-ai_generated: true
+ai_generated: false
 source: chat
 original_file: img-03-08-rab-stadt-abschnittsuebersicht.png
-original_sha256: 8a4eba9126fbf0b327137526dd9ed16c42502274550756d2d080b28a30d14c39
-run: run-002
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1860
-height_px: 1946
+original_sha256: d679bf5d38c02f945341fa69d2875d9cd88135b3f37cc385c4a9e902951e45fa
+run: run-003
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil neu gezeichnet
+width_px: 1786
+height_px: 1918
 width_pct: 100
 position: top-center

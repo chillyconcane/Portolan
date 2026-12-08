@@ -4,13 +4,13 @@ file: img-03-02-rijeka-abschnittsuebersicht.png
 caption: Abschnittsübersicht Rijeka und Bakar (Stand 2026, nicht zur Navigation)
 alt: Abschnittsübersicht Rijeka und Bakar mit Küste, Leuchtfeuern und den wichtigsten Orten des Abschnitts
 status: draft
-ai_generated: true
+ai_generated: false
 source: chat
 original_file: img-03-02-rijeka-abschnittsuebersicht.png
-original_sha256: 55b30d2fa124e76f3bd6bda11c455ef96cd131b0146b6fdffcc00bd85011451a
-run: run-002
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1860
-height_px: 1487
+original_sha256: dc3fc312892a2f328f79014b2315a923e575e47afe903217fff04afc7afa02c1
+run: run-003
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil neu gezeichnet
+width_px: 1786
+height_px: 1477
 width_pct: 100
 position: top-center

@@ -4,13 +4,13 @@ file: img-03-01-kvarner-uebersicht.png
 caption: Kvarner (Übersicht, Stand 2026, nicht zur Navigation)
 alt: Übersichtskarte des Kvarner mit Cres, Krk, Lošinj, Rab, den Kanälen und wichtigen Leuchtfeuern
 status: draft
-ai_generated: true
+ai_generated: false
 source: chat
 original_file: img-03-01-kvarner-uebersicht.png
-original_sha256: 4b1fc4dea7857717dec23c5fc611dc7d34d9093c6d5ea8c87a7d0b92457752c4
-run: run-001
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; nach NGA Pub. 131/132 (2011) neu gezeichnet
-width_px: 1860
-height_px: 2353
+original_sha256: d8c517659555f2b1445c7b6b54cc2d9b5c201d7fb5d33168bd4b058bedad44e7
+run: run-003
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; nach NGA Pub. 131/132 (2011) neu gezeichnet; im Portolan-Ortsskizzen-Stil neu gezeichnet
+width_px: 1786
+height_px: 2309
 width_pct: 100
 position: top-center

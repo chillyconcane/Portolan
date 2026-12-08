@@ -5,12 +5,12 @@ caption: Rijeka, Haupthafen und Sušačka Luka (Hafenplan, Stand 2026, nicht zur
 alt: Hafenplan Rijeka, Haupthafen und Sušačka Luka mit Küstenlinie, Molen, Wellenbrechern,
   Marina und Leuchtfeuern mit Kennung
 status: draft
-ai_generated: true
+ai_generated: false
 source: chat
 original_file: img-03-02-rijeka-hafenplan.png
-original_sha256: be876ad730c2f4ac44a2dc8644981a50eaa18391964f7fe7ca8bbc372f979f01
+original_sha256: 47ee7c12b8e746f2e173f31e1c8185e7de5edd5876fc503050764227c06b771b
 run: run-001
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1860
-height_px: 1278
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil neu gezeichnet
+width_px: 1786
+height_px: 1277
 width_pct: 100

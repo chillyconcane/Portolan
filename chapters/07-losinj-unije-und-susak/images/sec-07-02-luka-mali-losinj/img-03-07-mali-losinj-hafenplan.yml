@@ -5,12 +5,12 @@ caption: Mali Lošinj, Luka Mali Lošinj (Hafenplan, Stand 2026, nicht zur Navig
 alt: Hafenplan Mali Lošinj, Luka Mali Lošinj mit Küstenlinie, Molen, Wellenbrechern,
   Marina und Leuchtfeuern mit Kennung
 status: draft
-ai_generated: true
+ai_generated: false
 source: chat
 original_file: img-03-07-mali-losinj-hafenplan.png
-original_sha256: 8c8a928fd61778e8fc736c2e5d31d14adb194d941052e85a245cfef780e17a95
+original_sha256: 4291dcdef4572ccae6fd283a9e0ccbeb497a52a1c06858ab5d225490fbcc2cb9
 run: run-001
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1860
-height_px: 2774
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil neu gezeichnet
+width_px: 1786
+height_px: 2713
 width_pct: 100

@@ -1,0 +1,8 @@
+{
+ "nosearch": true,
+ "move": {},
+ "north_move": [
+  -30,
+  0
+ ]
+}
