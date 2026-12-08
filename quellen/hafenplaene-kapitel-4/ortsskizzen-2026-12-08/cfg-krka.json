@@ -1,0 +1,70 @@
+{
+ "view": [
+  15.833,
+  43.727,
+  15.955,
+  43.825
+ ],
+ "title": "Krka bis Skradin",
+ "line2": "Von Šibenik flussaufwärts durch das Prokljansko jezero bis Skradin, mit Brücken · Skizze, Norden oben, nicht zur Navigation",
+ "no_buoys": true,
+ "simplify": 0.3,
+ "labels": [
+  [
+   "Šibenik",
+   15.895,
+   43.736,
+   "start",
+   "main"
+  ],
+  [
+   "Skradin",
+   15.923,
+   43.82,
+   "start",
+   "name"
+  ],
+  [
+   "ACI Marina Skradin",
+   15.917,
+   43.8135,
+   "end",
+   "small"
+  ],
+  [
+   "Prokljansko jezero",
+   15.8721,
+   43.7967,
+   "middle",
+   "sea"
+  ],
+  [
+   "Šibenski most",
+   15.853,
+   43.764,
+   "start",
+   "small"
+  ],
+  [
+   "Krka",
+   15.9022,
+   43.8036,
+   "middle",
+   "sea"
+  ],
+  [
+   "Rt Martinska",
+   15.8774,
+   43.7395,
+   "start",
+   "small"
+  ],
+  [
+   "A1-Brücke",
+   15.9172,
+   43.806,
+   "start",
+   "small"
+  ]
+ ]
+}

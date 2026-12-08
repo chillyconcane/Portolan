@@ -1,15 +1,15 @@
 id: img-04-04-zadar-hafenplan
 section_id: sec-04-02-zadar
 file: img-04-04-zadar-hafenplan.png
-caption: Zadar, Stadthafen und Marinas (Hafenplan, Stand 2026, nicht zur Navigation)
-alt: Hafenplan Zadar mit Stadthafen, Marina Zadar, Marina Vitrenjak, Marina Borik und Leuchtfeuern mit Kennung
-status: draft
-ai_generated: true
+caption: 'Zadar: Stadthafen und Marinas (Skizze, Norden oben, nicht zur Navigation)'
+alt: Skizze von Zadar mit Altstadt-Halbinsel, Stadthafen, Marina Zadar, Marina Vitrenjak, Marina Borik und Fährhafen Gaženica
+status: approved
+ai_generated: false
 source: chat
 original_file: img-04-04-zadar-hafenplan.png
-original_sha256: b3dbac42d78d0c75c7515a7b568dcd5c66b3e8edaab219a967520bc0fb57dd9b
-run: run-001
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1860
-height_px: 2122
+original_sha256: 720e9126c59b3e23cdfc88c7d3a5df2492e0a9121c2b30e4053cb75642085e57
+run: run-002
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap, abgerufen 08.12.2026; Ortsskizze im Portolan-Stil
+width_px: 1784
+height_px: 2004
 width_pct: 100

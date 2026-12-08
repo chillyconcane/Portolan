@@ -1,15 +1,15 @@
 id: img-04-08-murter-abschnittsuebersicht
 section_id: sec-08-02-vrgadski-kanal
 file: img-04-08-murter-abschnittsuebersicht.png
-caption: Abschnittsübersicht Murter und Vodice (Stand 2026, nicht zur Navigation)
-alt: Abschnittsübersicht Murter und Vodice mit Küste, Leuchtfeuern, den Hauptorten und allen weiteren Orten des Abschnitts
-status: draft
-ai_generated: true
+caption: Vrgadski kanal (Skizze, Norden oben, nicht zur Navigation)
+alt: Skizze des Vrgadski kanal zwischen Murter und Vrgada mit Otočić Prišnjak, Otočići Artice, Pakoštane und Betina
+status: approved
+ai_generated: false
 source: chat
 original_file: img-04-08-murter-abschnittsuebersicht.png
-original_sha256: 7d4d42a0b3735cdd4c82ebac7e53e271142706f6ec93b948961f138cc4b40641
-run: run-001
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1860
-height_px: 2520
+original_sha256: 8cc5626c4b09b0398d8b524f1dabac0722357c17db4afe1d4d24ab0e1f0727aa
+run: run-002
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap, abgerufen 08.12.2026; Ortsskizze im Portolan-Stil
+width_px: 1784
+height_px: 1734
 width_pct: 100

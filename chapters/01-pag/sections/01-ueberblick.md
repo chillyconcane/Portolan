@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
+![](bild:img-04-01-norddalmatien-uebersicht)
+
 Pag (44°25'N, 15°04'E) ist lang, schmal und stark zerrissen. Die Insel liegt nordwestlich und westlich der Festlandsküste und begrenzt den südlichen Velebitski kanal, auch Planinski kanal genannt, auf seiner Südwestseite. Mehrere tief einschneidende Buchten bieten guten Schutz. Höchster Punkt ist der Sveti Vid mit 349 m nahe der Inselmitte; er steigt steil an, trägt eine auffällige Kapelle und ist auch vor den höheren Bergen des Festlands gut auszumachen.
 
 Die Häfen der Insel sind nach Lage geordnet: Paški zaljev und Pag-Stadt an der Ostseite (1.2), Stara Novalja am Nordostufer (1.3), Rt Lun und der Paški kanal im Nordwesten (1.4), Šimuni und Novalja an der Westküste (1.5). Die Südspitze mit den Ljubačka vrata und dem Ninsko-Ljubački kanal steht in 2.2.

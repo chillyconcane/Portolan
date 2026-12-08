@@ -37,6 +37,8 @@ Das Wasser der Krka fließt im Nordostteil in das Becken von Šibenik und erzeug
 
 Die Krka ist bis Skradin befahrbar, im Fahrwasser rund 7 m tief.
 
+![](bild:img-04-09-krka-skradin-skizze)
+
 #### Verkehrsregeln
 
 Von der Linie Feuer Rt Martinska–Uvala Crnica bis zum Hafen Skradin gilt nach der kroatischen Verordnung über die Sicherheit der Seeschifffahrt (2025, geändert 2026):

@@ -1,0 +1,83 @@
+{
+ "view": [
+  15.583,
+  43.776,
+  15.662,
+  43.832
+ ],
+ "title": "Tisno, Jezera und Betina",
+ "line2": "Klappbrücke Tisno, ACI Marina Jezera, Marinas Betina und Hramina an der Nordküste von Murter · Skizze, Norden oben, nicht zur Navigation",
+ "no_buoys": true,
+ "labels": [
+  [
+   "Murter",
+   15.605,
+   43.808,
+   "middle",
+   "main"
+  ],
+  [
+   "Tisno",
+   15.646,
+   43.802,
+   "start",
+   "name"
+  ],
+  [
+   "Klappbrücke",
+   15.64056797449296,
+   43.800000000000004,
+   "end",
+   "small"
+  ],
+  [
+   "Jezera",
+   15.639,
+   43.787,
+   "end",
+   "name"
+  ],
+  [
+   "ACI Marina Jezera",
+   15.641896466212028,
+   43.78176,
+   "end",
+   "small"
+  ],
+  [
+   "Betina",
+   15.602484545213002,
+   43.82032,
+   "end",
+   "name"
+  ],
+  [
+   "Marina Betina",
+   15.603,
+   43.8295,
+   "middle",
+   "small"
+  ],
+  [
+   "Hramina",
+   15.588,
+   43.82,
+   "middle",
+   "name"
+  ],
+  [
+   "Pirovački zaljev",
+   15.635,
+   43.82,
+   "middle",
+   "sea"
+  ],
+  [
+   "Murtersko more",
+   15.6,
+   43.785,
+   "middle",
+   "sea"
+  ]
+ ]
+}

@@ -1,15 +1,15 @@
 id: img-04-06-telascica-hafenplan
 section_id: sec-06-04-telascica
 file: img-04-06-telascica-hafenplan.png
-caption: Telašćica (Hafenplan, Stand 2026, nicht zur Navigation)
-alt: Plan der Bucht Telašćica am Südende von Dugi otok mit Inselchen, Prolaz Proversa und Leuchtfeuern
-status: draft
-ai_generated: true
+caption: Telašćica, Sali und Zaglav (Skizze, Norden oben, nicht zur Navigation)
+alt: Skizze der Bucht Telašćica im Naturpark mit Einfahrt bei Rt Vidilica und den Häfen Sali und Zaglav
+status: approved
+ai_generated: false
 source: chat
 original_file: img-04-06-telascica-hafenplan.png
-original_sha256: 38e32ad31ed85683b8023d3058bc0148aa2687ba28f8a1b33a72c684f2e4de36
-run: run-001
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1860
-height_px: 1572
+original_sha256: 6e35203cc9c9761fe28bad89ab6ec962be93662b3152dd9688f8432211901b1e
+run: run-002
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap, abgerufen 08.12.2026; Ortsskizze im Portolan-Stil
+width_px: 1784
+height_px: 2377
 width_pct: 100

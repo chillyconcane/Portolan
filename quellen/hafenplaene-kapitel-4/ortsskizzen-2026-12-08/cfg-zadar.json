@@ -1,0 +1,83 @@
+{
+ "view": [
+  15.196,
+  44.082,
+  15.272,
+  44.137
+ ],
+ "title": "Zadar: Stadthafen und Marinas",
+ "line2": "Stadthafen mit Marina Zadar, Marinas Vitrenjak und Borik, Fährhafen Gaženica · Skizze, Norden oben, nicht zur Navigation",
+ "no_buoys": true,
+ "labels": [
+  [
+   "Zadar",
+   15.242,
+   44.119,
+   "start",
+   "main"
+  ],
+  [
+   "Zadarski kanal",
+   15.215,
+   44.104,
+   "middle",
+   "sea"
+  ],
+  [
+   "Marina Borik",
+   15.204,
+   44.1285,
+   "end",
+   "small"
+  ],
+  [
+   "Marina Vitrenjak",
+   15.212,
+   44.1235,
+   "end",
+   "small"
+  ],
+  [
+   "Stadthafen",
+   15.2199,
+   44.1205,
+   "end",
+   "small"
+  ],
+  [
+   "Fl R 3s",
+   15.2205,
+   44.1182,
+   "end",
+   "light"
+  ],
+  [
+   "Marina Zadar",
+   15.2335,
+   44.115,
+   "start",
+   "small"
+  ],
+  [
+   "Altstadt",
+   15.227,
+   44.1125,
+   "middle",
+   "small"
+  ],
+  [
+   "Luka Gaženica",
+   15.26,
+   44.088,
+   "end",
+   "small"
+  ],
+  [
+   "Fährhafen",
+   15.26,
+   44.0855,
+   "end",
+   "small"
+  ]
+ ]
+}

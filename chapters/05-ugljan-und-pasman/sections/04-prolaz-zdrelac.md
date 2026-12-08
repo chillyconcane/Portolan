@@ -33,6 +33,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Ugljan und Pašman bilden auf ganzer Länge eine Barriere an der Nordostseite des Srednji kanal. Einzige Lücke ist der Prolaz Ždrelac (Mali Ždrelac), eine enge Durchfahrt mit 4 m Tiefe. Das Kastell Sveti Mihovil mit Signalstation am Südhang von Ugljan ist von den meisten Teilen des Srednji kanal aus zu sehen.
 
+![](bild:img-04-05-prolaz-zdrelac-skizze)
+
 #### Brücke
 
 Eine Straßenbrücke überspannt die Durchfahrt. Ihre lichte Höhe wird unterschiedlich angegeben: Revierquellen nennen nach dem Umbau von 2009 übereinstimmend 16,5 m, das Seehandbuch 18 m (Stand 2024). Mit 16,5 m planen, die aktuelle Seekarte prüfen und eine Reserve für den Wasserstand lassen. An der Brücke sind schon häufig Masten hängen geblieben.

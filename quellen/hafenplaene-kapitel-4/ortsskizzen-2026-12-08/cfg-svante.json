@@ -1,0 +1,75 @@
+{
+ "view": [
+  15.838,
+  43.711,
+  15.895,
+  43.746
+ ],
+ "title": "Kanal Sveti Ante",
+ "line2": "Zufahrt nach Šibenik zwischen Rt Jadrija und dem Becken von Šibenik mit Festung Sveti Nikola · Skizze, Norden oben, nicht zur Navigation",
+ "labels": [
+  [
+   "Kanal Sveti Ante",
+   15.874743561888938,
+   43.72769082460643,
+   "middle",
+   "sea"
+  ],
+  [
+   "Festung Sv. Nikola",
+   15.859726627899546,
+   43.7214490602677,
+   "start",
+   "small"
+  ],
+  [
+   "Rt Jadrija",
+   15.848543804715955,
+   43.72068617795964,
+   "end",
+   "small"
+  ],
+  [
+   "Fl(2)R 6s",
+   15.848543804715955,
+   43.72006200152577,
+   "end",
+   "light"
+  ],
+  [
+   "Hrid Ročni",
+   15.851419387820307,
+   43.71876741336663,
+   "end",
+   "small"
+  ],
+  [
+   "Fl G 3s",
+   15.851419387820307,
+   43.71816635457845,
+   "end",
+   "light"
+  ],
+  [
+   "Jadrija",
+   15.84391092082561,
+   43.73028000092471,
+   "middle",
+   "name"
+  ],
+  [
+   "Šibenik",
+   15.89071902357978,
+   43.738371176919344,
+   "middle",
+   "main"
+  ],
+  [
+   "Becken von Šibenik",
+   15.882411783500542,
+   43.73555082414407,
+   "middle",
+   "sea"
+  ]
+ ]
+}

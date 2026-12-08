@@ -1,0 +1,83 @@
+{
+ "view": [
+  15.022,
+  44.426,
+  15.092,
+  44.482
+ ],
+ "title": "Pag-Stadt und Paški zaljev",
+ "line2": "Südteil der Bucht mit Einfahrt bei Rt Krištofor, Stadthafen, Rinne und Brücke · Skizze, Norden oben, nicht zur Navigation",
+ "labels": [
+  [
+   "Pag",
+   15.06,
+   44.444,
+   "start",
+   "main"
+  ],
+  [
+   "Paški zaljev",
+   15.083,
+   44.459,
+   "middle",
+   "sea"
+  ],
+  [
+   "Rt Krištofor",
+   15.069,
+   44.479,
+   "end",
+   "small"
+  ],
+  [
+   "Fl 5s",
+   15.08,
+   44.4752,
+   "start",
+   "light"
+  ],
+  [
+   "Rt Sv. Nikola",
+   15.045,
+   44.481,
+   "start",
+   "small"
+  ],
+  [
+   "Rt Golija",
+   15.0505,
+   44.4478,
+   "end",
+   "small"
+  ],
+  [
+   "Fl(2)R 5s",
+   15.0505,
+   44.4495,
+   "end",
+   "light"
+  ],
+  [
+   "Stadthafen",
+   15.049,
+   44.4428,
+   "end",
+   "small"
+  ],
+  [
+   "Rinne",
+   15.048,
+   44.4462,
+   "end",
+   "small"
+  ],
+  [
+   "Saline",
+   15.07,
+   44.432,
+   "middle",
+   "small"
+  ]
+ ],
+ "bridge_min": 0.5
+}

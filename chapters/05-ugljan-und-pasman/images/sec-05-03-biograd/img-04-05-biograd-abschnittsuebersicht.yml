@@ -1,15 +1,15 @@
 id: img-04-05-biograd-abschnittsuebersicht
 section_id: sec-05-03-biograd
 file: img-04-05-biograd-abschnittsuebersicht.png
-caption: Abschnittsübersicht Ugljan und Pašman (Stand 2026, nicht zur Navigation)
-alt: Abschnittsübersicht Ugljan und Pašman mit Küste, Leuchtfeuern, den Hauptorten und allen weiteren Orten des Abschnitts
-status: draft
-ai_generated: true
+caption: Biograd und Tkon (Skizze, Norden oben, nicht zur Navigation)
+alt: Skizze von Biograd und Tkon mit Marina Kornati, Marina Šangulin, Planac, Sveta Katarina und der Fährverbindung nach Tkon
+status: approved
+ai_generated: false
 source: chat
 original_file: img-04-05-biograd-abschnittsuebersicht.png
-original_sha256: e43fb1f2e7cb34f2a930ad93550463be0ece9376d2353acc3f035a04c7c29618
-run: run-001
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1860
-height_px: 1636
+original_sha256: 88f67edf8e16f3656bf52afe65e728c68b5e11c7e89db851659e8f14433c3fe0
+run: run-002
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap, abgerufen 08.12.2026; Ortsskizze im Portolan-Stil
+width_px: 1784
+height_px: 1918
 width_pct: 100

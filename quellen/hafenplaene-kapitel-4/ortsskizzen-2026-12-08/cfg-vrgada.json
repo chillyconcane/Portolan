@@ -1,0 +1,84 @@
+{
+ "view": [
+  15.455,
+  43.8,
+  15.625,
+  43.905
+ ],
+ "title": "Vrgadski kanal",
+ "line2": "Durchfahrt zwischen Murter und Vrgada mit Otočić Prišnjak an der Südeinfahrt · Skizze, Norden oben, nicht zur Navigation",
+ "no_buoys": true,
+ "simplify": 0.2,
+ "labels": [
+  [
+   "Murter",
+   15.595,
+   43.813,
+   "middle",
+   "main"
+  ],
+  [
+   "Vrgada",
+   15.501,
+   43.85,
+   "middle",
+   "name"
+  ],
+  [
+   "Vrgadski kanal",
+   15.533,
+   43.843,
+   "middle",
+   "sea"
+  ],
+  [
+   "Prišnjak",
+   15.556,
+   43.8215,
+   "end",
+   "small"
+  ],
+  [
+   "Fl(3) 10s",
+   15.556,
+   43.8195,
+   "end",
+   "light"
+  ],
+  [
+   "Artica",
+   15.53,
+   43.87,
+   "start",
+   "small"
+  ],
+  [
+   "Pakoštane",
+   15.525,
+   43.899,
+   "start",
+   "name"
+  ],
+  [
+   "Pašmanski kanal",
+   15.487,
+   43.884,
+   "middle",
+   "sea"
+  ],
+  [
+   "Betina",
+   15.603,
+   43.8197,
+   "end",
+   "small"
+  ],
+  [
+   "Obun",
+   15.46,
+   43.846,
+   "start",
+   "small"
+  ]
+ ]
+}

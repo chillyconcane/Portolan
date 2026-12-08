@@ -1,0 +1,87 @@
+{
+ "view": [
+  15.15,
+  43.715,
+  15.47,
+  43.925
+ ],
+ "title": "Kornaten",
+ "line2": "Prolaz Proversa, Kornat, Žut und Piškera mit den ACI-Marinas · Sperrbereich laut Seekarte nicht eingezeichnet · Skizze, Norden oben, nicht zur Navigation",
+ "no_buoys": true,
+ "simplify": 0.35,
+ "star": 3.0,
+ "pier_w": 0.6,
+ "coast_w": 1.1,
+ "labels": [
+  [
+   "Dugi otok",
+   15.176905829596413,
+   43.90686293561342,
+   "middle",
+   "main"
+  ],
+  [
+   "Prolaz Proversa",
+   15.229820627802692,
+   43.89390788962301,
+   "start",
+   "small"
+  ],
+  [
+   "Žut",
+   15.311434977578475,
+   43.85763376084985,
+   "middle",
+   "name"
+  ],
+  [
+   "ACI Marina Žut",
+   15.29170403587444,
+   43.892612385023966,
+   "start",
+   "small"
+  ],
+  [
+   "Kornat",
+   15.315,
+   43.815,
+   "middle",
+   "main"
+  ],
+  [
+   "Piškera",
+   15.329372197309418,
+   43.76953944811504,
+   "middle",
+   "name"
+  ],
+  [
+   "ACI Marina Piškera",
+   15.329372197309418,
+   43.75205013602798,
+   "end",
+   "small"
+  ],
+  [
+   "Nationalpark Kornati",
+   15.275560538116592,
+   43.737151833139,
+   "middle",
+   "sea"
+  ],
+  [
+   "Pašman",
+   15.4,
+   43.915,
+   "middle",
+   "name"
+  ],
+  [
+   "Murtersko more",
+   15.44,
+   43.8,
+   "middle",
+   "sea"
+  ]
+ ]
+}

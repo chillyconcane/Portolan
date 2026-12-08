@@ -41,6 +41,8 @@ Lotsen aus Šibenik stehen auch für Murter, Tisno und Vodice zur Verfügung.
 
 ### Tisno – Brücke und Liegeplätze
 
+![](bild:img-04-08-tisno-jezera-skizze)
+
 Die Klappbrücke von Tisno verbindet Murter mit dem Festland und den Pirovački zaljev mit dem Murtersko more. In der Saison öffnet sie täglich um 9 und um 18 Uhr für je etwa 20 Minuten; außerhalb der Saison nach älteren Angaben nur montags und freitags um 9 Uhr. Unter der Brücke ist es 2,4 m tief. Die Zeiten gelten seit 2022 und wurden 2024 noch so angegeben; sie ändern sich gelegentlich, deshalb vor der Durchfahrt beim Tourismusverband oder der Hafenbehörde erfragen.
 
 Am Steg SO der Brücke liegt man an Muringen auf 0,5 bis 3 m.
