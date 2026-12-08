@@ -1,0 +1,136 @@
+belege:
+- id: bel-0001
+  src: src-book-pub131-2011
+  claim: Ausgangsfassung des Abschnitts (Testlauf), früher als Quellenliste im Manuskript; Text 2026-12-08 gegen die Ausgabe 2025 neu gefasst
+  locator: Abschn. 19.1–19.6
+  certainty: likely
+  sections:
+  - sec-01-04-po-di-levante-bis-brenta
+- id: bel-0002
+  src: src-book-pub131-2011
+  claim: Ausgangsfassung des Abschnitts (Testlauf), früher als Quellenliste im Manuskript; Text 2026-12-08 gegen die Ausgabe 2025 neu gefasst
+  locator: Abschn. 19.7–19.8
+  certainty: likely
+  sections:
+  - sec-02-02-zufahrten-zur-lagune
+- id: bel-0003
+  src: src-book-pub131-2011
+  claim: Ausgangsfassung des Abschnitts (Testlauf), früher als Quellenliste im Manuskript; Text 2026-12-08 gegen die Ausgabe 2025 neu gefasst
+  locator: Abschn. 19.10
+  certainty: likely
+  sections:
+  - sec-03-03-ankern
+- id: bel-0004
+  src: src-book-pub131-2011
+  claim: Ausgangsfassung des Abschnitts (Testlauf), früher als Quellenliste im Manuskript; Text 2026-12-08 gegen die Ausgabe 2025 neu gefasst
+  locator: Abschn. 19.7, 19.9
+  certainty: likely
+  sections:
+  - sec-04-03-fahren-in-der-lagune
+- id: bel-0005
+  src: src-book-pub131-2011
+  claim: Ausgangsfassung des Abschnitts (Testlauf), früher als Quellenliste im Manuskript; Text 2026-12-08 gegen die Ausgabe 2025 neu gefasst
+  locator: Abschn. 19.11–19.14, 20.2
+  certainty: likely
+  sections:
+  - sec-05-05-lignano
+- id: bel-0006
+  src: src-nga-pub131-2025
+  claim: 'Porto di Volano: Lage und Kennzeichen der Mündung'
+  locator: Abschn. 19.2, S. 453
+  certainty: confirmed
+  sections:
+  - sec-01-01-porto-di-volano
+- id: bel-0007
+  src: src-nga-pub131-2025
+  claim: 'Sacca und Rada di Goro: Küstenbeschreibung, Ansteuerung, Gefahren und Ankerplätze, UKW 16'
+  locator: Abschn. 19.3, S. 453
+  certainty: confirmed
+  sections:
+  - sec-01-02-sacca-di-goro
+- id: bel-0008
+  src: src-nga-pub131-2025
+  claim: 'Po-Delta: Mindestabstand 5 sm und 29 m, Ausdehnung; Punta della Maestra'
+  locator: Abschn. 19.2, 19.4, S. 453
+  certainty: confirmed
+  sections:
+  - sec-01-03-das-delta
+- id: bel-0009
+  src: src-nga-pub131-2025
+  claim: 'Po di Levante bis Brenta: Küstenbeschreibung, Ansteuerung, Gefahren und Ankerplätze, UKW 14, LNG-Terminal'
+  locator: Abschn. 19.5–19.6, S. 454
+  certainty: confirmed
+  sections:
+  - sec-01-04-po-di-levante-bis-brenta
+- id: bel-0010
+  src: src-gc-chioggia-ord-44-2024
+  claim: 'LNG-Terminal: Position, Meidegebiet 1,5 sm, Erlaubnis ab 200 BRZ, Sicherheitszone 2.000 m, Lichter'
+  locator: Art. 1–3
+  certainty: confirmed
+  sections:
+  - sec-01-04-po-di-levante-bis-brenta
+- id: bel-0011
+  src: src-nga-pub131-2025
+  claim: 'Porto di Chioggia: Küstenbeschreibung, Ansteuerung, Gefahren und Ankerplätze, Wind, Wasserstand, Strom, Lotsen, UKW'
+  locator: Abschn. 19.8, S. 455–456
+  certainty: confirmed
+  sections:
+  - sec-02-01-porto-di-chioggia
+- id: bel-0012
+  src: src-nga-pub131-2025
+  claim: 'Zufahrten zur Lagune: Verkehrstrennungsgebiet, Sperr- und Verbotsgebiete'
+  locator: Abschn. 19.7, S. 454–455
+  certainty: confirmed
+  sections:
+  - sec-02-02-zufahrten-zur-lagune
+  - sec-04-01-laguna-veneta
+- id: bel-0013
+  src: src-nga-pub131-2025
+  claim: 'Porto di Lido: Küstenbeschreibung, Ansteuerung, Gefahren und Ankerplätze, Strom, Regeln, UKW, Kanäle, Ankergebiete'
+  locator: Abschn. 19.10, S. 457–462
+  certainty: confirmed
+  sections:
+  - sec-03-01-porto-di-lido
+  - sec-03-02-kanaele-zur-stadt
+  - sec-03-03-ankern
+  - sec-04-03-fahren-in-der-lagune
+- id: bel-0014
+  src: src-nga-pub131-2025
+  claim: 'Porto di Malamocco: Fahrwasser, Küstenbeschreibung, Ansteuerung, Gefahren und Ankerplätze, Strom, Regeln, UKW'
+  locator: Abschn. 19.9, S. 456–457
+  certainty: confirmed
+  sections:
+  - sec-04-02-porto-di-malamocco
+  - sec-04-03-fahren-in-der-lagune
+- id: bel-0015
+  src: src-nga-pub131-2025
+  claim: 'Piave Vecchia bis Baseleghe: Küstenbeschreibung, Ansteuerung, Gefahren und Ankerplätze'
+  locator: Abschn. 19.11–19.12, S. 463
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-piave-vecchia-und-cortellazzo
+  - sec-05-03-caorle
+  - sec-05-04-falconera-und-baseleghe
+- id: bel-0016
+  src: src-nga-pub131-2025
+  claim: 'Punta del Tagliamento und Porto Lignano: Küstenbeschreibung, Ansteuerung, Gefahren und Ankerplätze'
+  locator: Abschn. 20.2, S. 465
+  certainty: confirmed
+  sections:
+  - sec-05-05-lignano
+- id: bel-0017
+  src: src-nga-pub113-2025-11
+  claim: Feuerkennungen, Feuerhöhen und Tragweiten mit Stand 2025
+  locator: Nr. 11436–11588, Abgleich research/feuerabgleich-2026-12-08.yml
+  certainty: confirmed
+  sections:
+  - sec-01-03-das-delta
+  - sec-01-04-po-di-levante-bis-brenta
+  - sec-02-01-porto-di-chioggia
+  - sec-02-02-zufahrten-zur-lagune
+  - sec-03-01-porto-di-lido
+  - sec-04-02-porto-di-malamocco
+  - sec-05-02-piave-vecchia-und-cortellazzo
+  - sec-05-03-caorle
+  - sec-05-05-lignano
