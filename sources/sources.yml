@@ -26,6 +26,21 @@ references:
   gw:
     kind: book
     license: gemeinfrei (17 U.S.C. § 105)
+- id: src-nga-pub113-2025
+  type: book
+  title: List of Lights, Radio Aids and Fog Signals, Pub. 113 (Ausgabe November 2025)
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+      - 11
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Bethesda, MD
+  note: Informationsstand 15.11.2025; Abgleich 08.12.2026
+  gw:
+    kind: book
+    license: gemeinfrei (17 U.S.C. § 105)
 - id: src-web-aade-etepai
   type: webpage
   title: 'eTEPAI: Fee for Leisure Ships'
