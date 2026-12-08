@@ -207,3 +207,34 @@ references:
     im Browser gelesen.'
   gw:
     kind: web
+- id: src-web-mysea-dukley
+  type: webpage
+  title: Dukley Marina Budva (mySea)
+  author:
+  - literal: mySea
+  URL: https://my-sea.com/de/poi/montenegro/budva-gemeinde/budva/dukley-marina-budva/bea3e407-717d-4c36-ac91-9407f7273b12
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Hafenverzeichnis: rund 300 Plätze bis 70 m, etwa 50 Gastplätze, Tiefe 2–4 m, Einreisehafen, Tankstelle, Telefon.
+    Am 08.12.2026 im Browser gelesen. Verzeichnisangabe, keine Betreiber- oder amtliche Quelle; nicht zur Navigation.'
+  gw:
+    kind: web
+- id: src-web-mysea-marina-bar
+  type: webpage
+  title: AD Marina Bar (mySea)
+  author:
+  - literal: mySea
+  URL: https://my-sea.com/de/poi/montenegro/bar-gemeinde/bar/ad-marina-bar/3e7200fa-9a53-4102-90fb-826a05e51a21
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Hafenverzeichnis: etwa 900 Wasser- und 300 Landplätze, bis 40 m, Tiefe 2–6 m, Muring und längsseits, Einreisehafen,
+    Tankstelle, Telefon. Am 08.12.2026 im Browser gelesen. Verzeichnisangabe, keine Betreiber- oder amtliche Quelle; nicht
+    zur Navigation.'
+  gw:
+    kind: web
