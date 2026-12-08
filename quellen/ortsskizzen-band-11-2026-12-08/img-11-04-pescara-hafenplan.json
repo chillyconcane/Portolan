@@ -1,0 +1,59 @@
+{
+ "bbox": [
+  14.21644,
+  42.46179,
+  14.23864,
+  42.47491
+ ],
+ "title": "Pescara",
+ "line2": "Mündung des Pescara mit Nordmole, Wellenbrecher und Marina di Pescara · Skizze, Norden oben, nicht zur Navigation",
+ "line3": "Kartendaten © OpenStreetMap-Mitwirkende (ODbL), abgerufen 08.12.2026",
+ "scale_sm": 0.25,
+ "labels": [
+  [
+   "Pescara",
+   14.221135,
+   42.463144,
+   "middle",
+   "main"
+  ],
+  [
+   "Fiume Pescara",
+   14.222857,
+   42.465504,
+   "middle",
+   "small"
+  ],
+  [
+   "Marina di Pescara",
+   14.229893,
+   42.463322,
+   "middle",
+   "name"
+  ],
+  [
+   "Nordmole",
+   14.227242,
+   42.47141,
+   "end",
+   "small"
+  ],
+  [
+   "Wellenbrecher",
+   14.231978,
+   42.474033,
+   "middle",
+   "small"
+  ],
+  [
+   "Adria",
+   14.237897,
+   42.46835,
+   "middle",
+   "water"
+  ]
+ ],
+ "water_files": [
+  "osm-pescara-wasser-relation-13095454.json"
+ ]
+}

@@ -31,6 +31,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
+![](bild:img-11-02-isole-tremiti-lageplan)
+
 Die Isole Tremiti (42°07'N, 15°30'E) sind eine Gruppe aus vier Inseln: San Domino, San Nicola, Caprara und Il Cretaccio. Alle sind im Vergleich zum Festland niedrig. Die Inseln liegen im Meeresschutzgebiet Isole Tremiti, das zum Nationalpark Gargano gehört.
 
 ### San Domino

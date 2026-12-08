@@ -1,0 +1,67 @@
+{
+ "bbox": [
+  12.56,
+  44.06897,
+  12.5887,
+  44.08394
+ ],
+ "title": "Rimini",
+ "line2": "Porto canale mit Ost- und Westmole, Marina di Rimini und Hauptfeuer · Skizze, Norden oben, nicht zur Navigation",
+ "line3": "Kartendaten © OpenStreetMap-Mitwirkende (ODbL) · Seezeichen nach OpenSeaMap, Kennungen nach Pub. 113 (2025), abgerufen 08.12.2026",
+ "scale_sm": 0.25,
+ "labels": [
+  [
+   "Rimini",
+   12.579731,
+   44.071293,
+   "middle",
+   "main"
+  ],
+  [
+   "Porto canale",
+   12.572341,
+   44.071138,
+   "end",
+   "small"
+  ],
+  [
+   "Marina di Rimini",
+   12.568036,
+   44.075318,
+   "middle",
+   "name"
+  ],
+  [
+   "Fl(2) Y 6s",
+   12.577076,
+   44.082078,
+   "start",
+   "light"
+  ],
+  [
+   "Fl G 3s",
+   12.573919,
+   44.079395,
+   "end",
+   "light"
+  ],
+  [
+   "Fl(3) W 12s",
+   12.574422,
+   44.073925,
+   "start",
+   "light"
+  ],
+  [
+   "Adria",
+   12.583677,
+   44.079292,
+   "middle",
+   "water"
+  ]
+ ],
+ "water_ways": [
+  "113883622",
+  "27471794"
+ ]
+}

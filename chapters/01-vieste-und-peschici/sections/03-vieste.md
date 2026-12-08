@@ -31,6 +31,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
+![](bild:img-11-01-vieste-hafenplan)
+
 ### Isola Sant'Eufemia
 
 Die Isola Sant'Eufemia (41°53'N, 16°11'E) liegt dicht ONO von Punta Santa Croce in der Zufahrt nach Vieste. Auf ihr steht das Feuer Vieste auf einem 27 m hohen, auffälligen Bauwerk: Fl.(3)W 15s, 40 m, 25 sm, sichtbar von 124° bis 348°. Über die Durchfahrt zwischen Insel und Kap führt eine Freileitung mit etwa 20 m lichter Höhe. **Fahrzeuge mit mehr als 18 m Masthöhe dürfen diese Durchfahrt nicht benutzen.**

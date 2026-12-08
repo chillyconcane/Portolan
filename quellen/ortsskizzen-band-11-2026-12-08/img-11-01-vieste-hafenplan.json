@@ -1,0 +1,56 @@
+{
+ "bbox": [
+  16.158,
+  41.877,
+  16.193,
+  41.898
+ ],
+ "title": "Vieste",
+ "line2": "Hafen und Marina di Vieste mit Isola Sant'Eufemia · Skizze, Norden oben, nicht zur Navigation",
+ "line3": "Kartendaten © OpenStreetMap-Mitwirkende (ODbL) · Seezeichen nach OpenSeaMap, Kennungen nach Pub. 113 (2025), abgerufen 08.12.2026",
+ "scale_sm": 0.25,
+ "labels": [
+  [
+   "Vieste",
+   16.175684,
+   41.880297,
+   "middle",
+   "main"
+  ],
+  [
+   "Isola Sant'Eufemia",
+   16.184664,
+   41.886765,
+   "middle",
+   "small"
+  ],
+  [
+   "Fl(3) W 15s",
+   16.185269,
+   41.889923,
+   "start",
+   "light"
+  ],
+  [
+   "Marina di Vieste",
+   16.175179,
+   41.883832,
+   "middle",
+   "name"
+  ],
+  [
+   "F R",
+   16.177601,
+   41.887216,
+   "start",
+   "light"
+  ],
+  [
+   "Adria",
+   16.191323,
+   41.8812,
+   "middle",
+   "water"
+  ]
+ ]
+}

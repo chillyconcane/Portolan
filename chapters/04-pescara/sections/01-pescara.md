@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
+![](bild:img-11-04-pescara-hafenplan)
+
 ### Flusshafen Pescara
 
 Der kleine Hafen Pescara (42°28'N, 14°13'E) liegt an der Mündung des Pescara (Aterno), 10,5 sm NW von Ortona, zwischen zwei Molen beiderseits der Flussmündung. Die Ufer dicht innerhalb der Molen sind mit Kais befestigt, insgesamt 300 m mit 5,2 m Tiefe; Fahrzeuge bis 100 m Länge und 5 m Tiefgang sind eingelaufen. Über den letzten Abschnitt des Flusses führt eine Fußgänger- und Radbrücke mit 14,5 m lichter Höhe.

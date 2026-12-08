@@ -1,0 +1,112 @@
+{
+ "bbox": [
+  12.262,
+  44.48268,
+  12.318,
+  44.506
+ ],
+ "title": "Porto Corsini und Marina di Ravenna",
+ "line2": "Einfahrt mit Außenwellenbrechern, Canale Candiano und Marinara · Skizze, Norden oben, nicht zur Navigation",
+ "line3": "Kartendaten © OpenStreetMap-Mitwirkende (ODbL) · Seezeichen nach OpenSeaMap, Kennungen nach Pub. 113 (2025), abgerufen 08.12.2026",
+ "scale_sm": 0.25,
+ "labels": [
+  [
+   "Porto Corsini",
+   12.275812,
+   44.496584,
+   "middle",
+   "main"
+  ],
+  [
+   "Marina di Ravenna",
+   12.280332,
+   44.485196,
+   "middle",
+   "main"
+  ],
+  [
+   "Canale Candiano",
+   12.277318,
+   44.491473,
+   "middle",
+   "small"
+  ],
+  [
+   "Marinara",
+   12.292636,
+   44.490218,
+   "start",
+   "name"
+  ],
+  [
+   "Fl W 5s",
+   12.283596,
+   44.490576,
+   "end",
+   "light"
+  ],
+  [
+   "Fl(2) G 6s",
+   12.312726,
+   44.498468,
+   "end",
+   "light"
+  ],
+  [
+   "Fl(2) R 6s",
+   12.312726,
+   44.492191,
+   "end",
+   "light"
+  ],
+  [
+   "Adria",
+   12.303435,
+   44.501516,
+   "middle",
+   "water"
+  ]
+ ],
+ "water_ways": [
+  "150096397",
+  "511352346",
+  "511443655",
+  "912713537",
+  "150694020",
+  "511349768",
+  "511352063",
+  "511440112",
+  "511485564",
+  "511562387",
+  "511565223",
+  "903805444",
+  "912713536",
+  "511345968",
+  "511348387",
+  "511349769",
+  "511354074",
+  "512666083",
+  "511345672",
+  "511345673",
+  "511347220",
+  "511347291",
+  "511348653",
+  "511469935",
+  "512248963",
+  "513658528",
+  "513719020",
+  "28368863",
+  "511347226",
+  "511348654",
+  "511469936",
+  "513658531",
+  "512390382"
+ ],
+ "extra_piers": [
+  "578780723"
+ ],
+ "scale_xy": [
+  300,
+  240
+ ]
+}

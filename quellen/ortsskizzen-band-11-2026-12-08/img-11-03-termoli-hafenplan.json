@@ -1,0 +1,56 @@
+{
+ "bbox": [
+  14.98397,
+  41.995,
+  15.01267,
+  42.011
+ ],
+ "title": "Termoli",
+ "line2": "Altstadthalbinsel mit Feuer, Hafen und Nordmole · Skizze, Norden oben, nicht zur Navigation",
+ "line3": "Kartendaten © OpenStreetMap-Mitwirkende (ODbL) · Seezeichen nach OpenSeaMap, Kennungen nach Pub. 113 (2025), abgerufen 08.12.2026",
+ "scale_sm": 0.25,
+ "labels": [
+  [
+   "Termoli",
+   14.991143,
+   42.001322,
+   "middle",
+   "main"
+  ],
+  [
+   "Altstadt",
+   14.997533,
+   42.004801,
+   "middle",
+   "small"
+  ],
+  [
+   "Fl(2) W 10s",
+   14.996166,
+   42.006593,
+   "end",
+   "light"
+  ],
+  [
+   "Fl G 3s",
+   15.009798,
+   42.001789,
+   "start",
+   "light"
+  ],
+  [
+   "Hafen",
+   15.004327,
+   42.004191,
+   "middle",
+   "water"
+  ],
+  [
+   "Adria",
+   15.004596,
+   42.008995,
+   "middle",
+   "water"
+  ]
+ ]
+}

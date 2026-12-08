@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
+![](bild:img-11-06-ancona-hafenplan)
+
 ### Hafen und Landmarken
 
 Ancona (43°37'N, 13°30'E) ist ein wichtiger Marine-, Handels-, Industrie-, Fischerei- und Fährhafen, ausgebaggert, von Wellenbrechern geschützt, mit vielen Kais und einer Werft im Nordteil. Das Promontorio di Ancona (43°38'N, 13°31'E), 4 sm NW des Nordeinfahrtskaps von Porto Nuovo, springt nach Norden vor.
