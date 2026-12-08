@@ -28,10 +28,9 @@ befunde:
 - id: b-004
   abschnitt: sec-02-03-kastelanski-zaljev
   art: fakt
-  schweregrad: wesentlich
-  befund: 'Kaštela: Bezeichnung der Untiefe Galija widersprüchlich (gelbe Leuchttonne nach Portalen, Fl.R.G
-    auf Hridi Galija nach Feuerverzeichnis 2011 und November 2025); im Text auf die aktuelle Seekarte
-    verwiesen.'
+  schweregrad: gering
+  befund: 'Kaštela: Galija nach Feuerverzeichnis 2025 und OpenSeaMap mit Leuchtfeuer auf Turm bezeichnet;
+    gelbe Tonne liegt etwa 0,5 sm östlich. Lage und Art der Tonne gegen amtliche Seekarte bestätigen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
 - id: b-005

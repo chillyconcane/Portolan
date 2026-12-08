@@ -27,7 +27,9 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Text nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst, Ortsgliederung beibehalten. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 10.1 und 10.12–10.34, PDF-S. 161–175, elektronisch gelesen). Feuer nur gegen Pub. 113, Ausgabe 2011, verglichen; die Ausgabe November 2025 war aus der Arbeitsumgebung nicht lesbar. Angaben zu Marinas, Kanälen, Telefonnummern und Preisen aus der Recherche vom 27.11.2026 (Revierportale) übernommen, nicht beim Betreiber bestätigt; Betreiber- und Behördenseiten waren aus der Arbeitsumgebung nicht abrufbar. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-mitteldalmatien-2026-12-08.yml. Keine Freigabe.
 
-**Feuerabgleich 08.12.2026:** Hridi Galija nach NGA Pub. 113, November 2025, Nr. 13448: Fl.R.G., 3 s.
+**Feuerabgleich 08.12.2026:** Hridi Galija nach NGA Pub. 113, November 2025, Nr. 13448: Fl.R.G., 3 s, 8 m, 4/3 sm, runder gemauerter Turm, G 061°–103°.
+
+**Kartenabgleich 08.12.2026:** OpenSeaMap (map.openseamap.org, im Browser gesichtet): an Hridi Galija nur das Leuchtfeuer mit Sektorkreis; die gelbe Tonne liegt etwa 0,5 sm östlich in Richtung Lora/Nordhafen. Die Portalangabe „gelbe Leuchttonne an Galija“ ist damit vermutlich eine Verwechslung. Abstand Marina–Galija aus der Kartendarstellung geschätzt. Objektdaten der Tonne nicht abrufbar.
 
 ## Manuskript
 
@@ -35,4 +37,4 @@ Der Westteil des Kaštelanski zaljev ist am Nordufer dicht besiedelt; vor mehrer
 
 ### Marina Kaštela (Kaštel Gomilica)
 
-Die Marina Kaštela in Kaštel Gomilica hat 420 Plätze bis 25 m Länge, Wassertiefe bis 8 m, UKW-Kanal 17, Tel. +385 21 204 010. In der Ansteuerung liegt die Untiefe Galija; sie bleibt an Steuerbord. Über ihre Bezeichnung weichen die Angaben ab (gelbe Leuchttonne nach Revierportalen, Feuer Fl.R.G auf Hridi Galija nach dem Feuerverzeichnis von November 2025); maßgeblich ist die aktuelle Seekarte.
+Die Marina Kaštela in Kaštel Gomilica hat 420 Plätze bis 25 m Länge, Wassertiefe bis 8 m, UKW-Kanal 17, Tel. +385 21 204 010. In der Ansteuerung liegen etwa 1,1 sm SO der Marina die Felsen Hridi Galija; sie bleiben an Steuerbord. Sie tragen ein Leuchtfeuer Fl.R.G. 3 s auf einem runden gemauerten Turm (43°31,9'N, 16°25,1'E), grüner Sektor 061° bis 103°, sonst rot. Revierportale nennen dort eine gelbe Leuchttonne; die freie Seekarte zeigt an den Felsen nur den Turm und eine gelbe Tonne etwa 0,5 sm weiter östlich vor dem Nordhafen von Split.
