@@ -18,6 +18,10 @@ Die Initialisierung eines Bandes läuft in zwei Durchgängen.
 
 Der INITIAL-Issue führt die Punkte des Nachlaufs als eigene Aufgabengruppe `### Nachlauf`, je Punkt mit Abschnitt und Befundnummer. Ein Abschnitt kann in der Regel erst nach dem Nachlauf abschlussfertig werden.
 
+## Danach: Nacharbeit
+
+Nach der Initialisierung folgt je Band die Nacharbeit, dann erst die Veröffentlichung. Die Lektorate (Struktur, Sprache, Schlusskorrektur) gehören nicht in den INITIAL-Issue, sondern in den Issue „NACHARBEIT Band N – Name“: je Abschnitt drei Checkboxen „bestanden“. Jedes Lektorat ist ein gezielter Prüfauftrag in einem eigenen Thread nach `docs/LEKTORAT.md`, Reihenfolge Struktur, Sprache, Schlusskorrektur, frühestens wenn der Abschnitt im INITIAL-Issue erledigt ist. `validate` und LanguageTool ersetzen kein Lektorat.
+
 ## Buchtext
 
 - Das Revier direkt beschreiben. Keine Quellenreferate („laut Handbuch“, „die Vorlage beschreibt“). Eigene Formulierung, kein übernommener Wortlaut.
