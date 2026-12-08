@@ -1,0 +1,138 @@
+{
+"bbox": [
+16.425,
+43.4968,
+16.4665,
+43.5095
+],
+"title": "Split, Stadthafen, ACI Marina und Zenta",
+"line2": "Ostmole mit Einfahrt in die Gradska luka, Marina Zenta 1 sm östlich · Skizze, Norden oben, nicht zur Navigation",
+"line3": "Kartendaten © OpenStreetMap-Mitwirkende (ODbL) · Seezeichen nach OpenSeaMap, abgerufen 08.12.2026",
+"scale_sm": 0.25,
+"scale_xy": [
+20,
+181
+],
+"labels": [
+[
+"Split",
+300,
+40,
+"middle",
+"main",
+"px"
+],
+[
+"Marjan",
+22,
+55,
+"start",
+"name",
+"px"
+],
+[
+"Gradska luka",
+100,
+62,
+"middle",
+"water",
+"px"
+],
+[
+"ACI Marina Split",
+42,
+146,
+"middle",
+"name",
+"px"
+],
+[
+"Ostmole",
+150,
+146,
+"middle",
+"name",
+"px"
+],
+[
+"Einfahrt",
+101,
+113,
+"middle",
+"small",
+"px"
+],
+[
+"Fl R 6s",
+85,
+98,
+"start",
+"light",
+"px"
+],
+[
+"Fl R 2s",
+57,
+80,
+"end",
+"light",
+"px"
+],
+[
+"LFl G 6s",
+117,
+133,
+"end",
+"light",
+"px"
+],
+[
+"Fl W 3s",
+139,
+47,
+"end",
+"light",
+"px"
+],
+[
+"Fl(3) W 8s",
+140,
+76,
+"end",
+"light",
+"px"
+],
+[
+"Fl(2) W 20s",
+192,
+121,
+"end",
+"light",
+"px"
+],
+[
+"Marina Zenta",
+372,
+170,
+"middle",
+"name",
+"px"
+],
+[
+"Fl W 3s",
+348,
+163,
+"end",
+"light",
+"px"
+],
+[
+"Brački kanal",
+262,
+170,
+"middle",
+"water",
+"px"
+]
+]
+}

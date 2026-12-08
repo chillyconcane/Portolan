@@ -1,15 +1,16 @@
 id: img-05-08-komiza-hafenplan
 section_id: sec-08-02-komiza
 file: img-05-08-komiza-hafenplan.png
-caption: Komiža (Hafenplan, Stand 2026, nicht zur Navigation)
-alt: Hafenplan Komiža mit Wellenbrecher, Leuchtfeuer und Zaliv Komiža
-status: draft
-ai_generated: true
+caption: Komiža mit Wellenbrecher (Ortsskizze, Stand 2026, nicht zur Navigation)
+alt: Ortsskizze Komiža mit Wellenbrecher, Leuchtfeuer und Zaliv Komiža
+status: approved
+ai_generated: false
 source: chat
 original_file: img-05-08-komiza-hafenplan.png
-original_sha256: 2bcdfd0b3c4c58edc4bcf709f3fa54fc0eb8d06d9d40935ef7d0771bd9a2ba6f
-run: run-001
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1860
-height_px: 1861
+original_sha256: 801e5d24aadfb723fc22cb2f0eca539095e21bcb608cc10da6f8a3ebf92de5c1
+run: run-002
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil
+  neu gezeichnet
+width_px: 1784
+height_px: 1709
 width_pct: 100

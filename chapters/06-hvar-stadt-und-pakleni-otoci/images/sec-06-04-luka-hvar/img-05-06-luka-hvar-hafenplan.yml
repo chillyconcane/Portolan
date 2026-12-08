@@ -1,15 +1,17 @@
 id: img-05-06-luka-hvar-hafenplan
 section_id: sec-06-04-luka-hvar
 file: img-05-06-luka-hvar-hafenplan.png
-caption: Luka Hvar (Hafenplan, Stand 2026, nicht zur Navigation)
-alt: Hafenplan der Luka Hvar mit dem Inselchen Galešnik und dem Pakleni kanal
-status: draft
-ai_generated: true
+caption: Luka Hvar mit Galešnik (Ortsskizze, Stand 2026, nicht zur Navigation)
+alt: Ortsskizze Luka Hvar mit Mandrač, dem Inselchen Galešnik, der Einfahrt aus dem Pakleni kanal und
+  Leuchtfeuern mit Kennung
+status: approved
+ai_generated: false
 source: chat
 original_file: img-05-06-luka-hvar-hafenplan.png
-original_sha256: 040f238e614a57381f84639f53059cb1bcb97711457e44c98c331f1d8a5372aa
-run: run-001
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1860
-height_px: 1865
+original_sha256: aa79c2c2bb7e88711cb16f582602eb8fb06c7591ec4fed99c915a4222c49d4a5
+run: run-002
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil
+  neu gezeichnet
+width_px: 1784
+height_px: 2254
 width_pct: 100

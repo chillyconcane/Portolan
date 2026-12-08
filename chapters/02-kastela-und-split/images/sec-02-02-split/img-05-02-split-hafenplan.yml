@@ -1,15 +1,17 @@
 id: img-05-02-split-hafenplan
 section_id: sec-02-02-split
 file: img-05-02-split-hafenplan.png
-caption: Split, Stadthafen und ACI Marina (Hafenplan, Stand 2026, nicht zur Navigation)
-alt: Hafenplan Split mit Stadthafen, ACI Marina Split und Leuchtfeuern mit Kennung
-status: draft
-ai_generated: true
+caption: Split, Stadthafen, ACI Marina und Marina Zenta (Ortsskizze, Stand 2026, nicht zur Navigation)
+alt: Ortsskizze Split mit Gradska luka, Ostmole, Einfahrt, ACI Marina Split, Marina Zenta und Leuchtfeuern
+  mit Kennung
+status: approved
+ai_generated: false
 source: chat
 original_file: img-05-02-split-hafenplan.png
-original_sha256: 4448ce2c07e541c010489c991777526abc8dbfb883d5283cce224156c1e9e314
-run: run-001
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1860
-height_px: 1410
+original_sha256: cfa8b66f09e4b1c2219e53bc63b7bb2786dcdb4e3d7b22e309c6fe1c817291fa
+run: run-002
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil
+  neu gezeichnet
+width_px: 1784
+height_px: 960
 width_pct: 100
