@@ -1,0 +1,120 @@
+bericht: editorial/initialisierung-sueddalmatien-2026-12-08.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-04-korcula-stadt-und-lumbarda
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Marinas und Liegeplätze: Platzzahl, Bootslänge, Tiefe, UKW-Kanal und Leistungen von Marina Lumbarda,
+    „Marina Korkyra“ Vela Luka (Existenz/Betreiber unklar), Orebić, Lovište, Trpanj, Bojenfeldern auf Lastovo (Skrivena
+    Luka, Pasadur, Zaklopatica), Mljet (Polače, Sobra, Okuklje) und Šipan beim Betreiber bestätigen; ACI-Tiefe Korčula
+    2–7 m nur Portal. Betroffen auch 1.2, 2.1, 2.2, 5.2, 6.2, 7.3, 7.4.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Fahrverbote nur nach Pub. 132 (2024) bzw. Pub. 131 (2025): 500 m Rt Ražnjić (1.1), 300 m Lastovo-Südwestküste
+    (5.2), 500 m Rt Gruj (6.1), 300 m Palagruža (5.5). In NN 52/2025 und NN 40/2026 keine Sonderregel gefunden (Nachrecherche
+    #556). Lučka kapetanija Dubrovnik oder HHI-Peljar/Oglas za pomorce. Bandübergreifend wie Mitteldalmatien b-011.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-003
+  abschnitt: sec-04-03-stonski-kanal-und-ston
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Brücke über das Fahrwasser Broce–Ston (42°49,5''N, 17°42,5''E): Durchfahrtshöhe im Seehandbuch unbekannt;
+    Seekarte/Hafenbehörde.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-004
+  abschnitt: sec-07-04-sipan
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Freileitung Jakljan–Šipan 46 m über „Uvala Luka“: prüfen, ob die Einfahrt von Šipanska Luka betroffen
+    ist; Feuer Pub. 113 Nr. 14020 „Luka, mole, head“ der Šipanska Luka zuordnen.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-005
+  abschnitt: sec-04-02-neum
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Neum (Bosnien-Herzegowina): Formalitäten beim Anlaufen mit einer Yacht aus Kroatien (Schengen-Außengrenze,
+    Durchfahrt Korridor); Verweis auf Grundlagenband 8.2 prüfen.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-006
+  abschnitt: sec-03-03-neretva
+  art: fakt
+  schweregrad: gering
+  befund: 'Neretva: Meldung von Sportbooten bei der Hafenbehörde Ploče/Ploče Traffic nur nach Portalen; amtliche
+    Regel für Sportboote im Manövriersektor.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-007
+  abschnitt: sec-06-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Nationalpark Mljet: Fahr- und Ankerregeln (nur Pomena und Polače, Seen und Kanal Soline gesperrt) und
+    Preisliste 2026 für Boote am Original np-mljet.hr lesen; aus der Cloud nicht erreichbar, Browser nicht verfügbar.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-008
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Naturpark Lastovsko otočje: Eintritt, Liegegebühren 2026; laut Suchauszug später um Sušac mit 500-m-Meeresstreifen
+    erweitert – Gesetz (zakon.hr) lesen und ggf. in 5.5 nachtragen.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-009
+  abschnitt: sec-07-02-kolocep-und-kolocepska-vrata
+  art: aufbau
+  schweregrad: gering
+  befund: Liegeplätze auf Koločep und Ankerbucht Saplunara (Mljet) nicht beschrieben; bei Bedarf ergänzen.
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-010
+  abschnitt: sec-05-03-gefahren-um-lastovo
+  art: fakt
+  schweregrad: gering
+  befund: 'Glavat: Bauwerkshöhe widersprüchlich (Pub. 132: 5 m; Pub. 113, 2025: 62 ft); im Text keine Höhe.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-011
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 46 Positionslücken (research/ortsverknuepfungen-2026-12-08.yml) im OSM-Korrekturlauf abgleichen.
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-012
+  abschnitt: sec-01-04-korcula-stadt-und-lumbarda
+  art: buchweit
+  schweregrad: wesentlich
+  befund: 'Drei Hafenpläne (Korčula, Luka Velji Lago, Polače) und Übersicht im alten Kartenstil; Neuzeichnung als
+    Ortsskizzen über Queue #265. Dubrovnik-Foto (research/graphics/sueddalmatien) gehört zu Band 7.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-013
+  abschnitt: sec-01-01-ueberblick
+  art: buchweit
+  schweregrad: wesentlich
+  befund: Satz und Drucklayout nicht geprüft.
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-014
+  abschnitt: sec-01-04-korcula-stadt-und-lumbarda
+  art: fakt
+  schweregrad: wesentlich
+  befund: Einklarierungshäfen Korčula (ganzjährig) und Ploče nach amtlicher Liste (MMPI) bestätigen.
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen
+- id: b-015
+  abschnitt: sec-01-04-korcula-stadt-und-lumbarda
+  art: buchweit
+  schweregrad: gering
+  befund: scripts/sections.py slug_of() ersetzt nur ä/ö/ü/ß; diakritische Zeichen wie č fallen weg (sec-01-04-kor-ula-…).
+    Issue im Hauptrepo ploeffler/GhostWriter anlegen (aus dieser Sitzung nicht möglich).
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  status: offen

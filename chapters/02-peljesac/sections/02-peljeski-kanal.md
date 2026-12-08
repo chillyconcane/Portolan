@@ -1,23 +1,23 @@
 ---
 id: sec-02-02-peljeski-kanal
 number: '2.2'
-title: Pelješki kanal
-status: approved
+title: Pelješki kanal und Orebić
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
-# 2.2 Pelješki kanal
+# 2.2 Pelješki kanal und Orebić
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Pelješki kanal mit Wind, Strom, Osteinfahrt und Verkehrsregeln; Orebić.
 
 ## Kurzbeschreibung
 
-Pelješki kanal mit Strömung, Orebić, Trpanj, Pelješac-Brücke.
+Wind und Strom, Otočići Sestrice, Höchstgeschwindigkeit und Verbote, Ankern; Hafen Orebić.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,15 +25,32 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.11, S. 165–166; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.10, S. 165. Zahlen, Wind- und Funkangaben: 8 von 9 in der Quelle bestätigt; nicht gefunden: 500 BRZ. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
+**Überarbeitung 08.12.2026 (Entwurf):** Ortsgliederung und eigenständige Neufassung nach dem Regelwerk für regionale Revierbände. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 9.31 und 10.1–10.20, PDF-S. 155–168, elektronisch gelesen), Palagruža mit NGA Pub. 131, 19. Aufl. 2025, Abschn. 18.3; Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11052 und 13704–14036 (elektronisch). Betreiberdaten ACI Korčula und Slano nach der Nachrecherche vom 08.12.2026 (aci-marinas.com, #556); übrige Marina-, Park- und Gebührenangaben aus der Recherche vom 27.11.2026 (Revierportale), nicht beim Betreiber bestätigt. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-sueddalmatien-2026-12-08.yml. Keine Freigabe.
+
 ## Manuskript
 
-Der Pelješki kanal (42°58'N, 17°10'E) zwischen Korčula und dem Westende von Pelješac ist an der engsten Stelle gut 0,5 sm breit und auf dem Weg der Großschifffahrt 18 bis 55 m tief. [@src-nga-pub132-2020-stand2024, Abschn. 10.10, S. 165]
+### Pelješki kanal
 
-- **Wind:** Die Bora weht stark und erzeugt im Ostteil heftige Böen; der Scirocco weht frisch und baut meist schwere, kurze See auf.
-- **Strom:** Bei Flaute und leichtem Wind ist der Strom meist Gezeitenstrom mit 0,5 bis 1,5 kn; bei lang anhaltendem Wind kann er 3 kn erreichen.
-- **Osteinfahrt:** Eine Gruppe von Inselchen versperrt sie teilweise. Die Otočići Sestrice, zwei kleine Inselchen 2,7 sm NNE von Rt Ražnjić, bilden die nordöstliche, äußere Gefahr; auf dem größeren nordwestlichen steht ein Leuchtfeuer auf einem auffälligen 12 m hohen Turm. Große Schiffe fahren östlich und nördlich um die Sestrice; nur ortskundige kleine Fahrzeuge nehmen den Weg durch die Inselchen im S und W. [@src-nga-pub132-2020-stand2024, Abschn. 10.11, S. 165–166]
-- **Geschwindigkeit:** Wegen der vielen kleinen Fahrzeuge gilt im größten Teil des Kanals eine Höchstgeschwindigkeit von 12 kn.
-- **Ankern:** Große Schiffe ankern unter dem Nordufer auf 18 bis 36 m, Kies und Muscheln; kleine Fahrzeuge in den Buchten am Südufer.
-- **Verbote:** Für Fahrzeuge über 500 BRZ, mit gefährlichen Stoffen und nicht gasfreie Fahrzeuge ist die Durchfahrt verboten (Stand 2011). Mehrere Seekabel und Leitungen liegen im Kanal.
+Der Pelješki kanal (42°58'N, 17°10'E) trennt Korčula vom Westende der Halbinsel Pelješac. An der engsten Stelle ist er gut 0,5 sm breit; auf dem Weg der Großschifffahrt hat er 18 bis 55 m Wassertiefe.
 
-![](bild:img-06-02-korcula-hafenplan)
+#### Wind und Strom
+
+Die Bora weht im Kanal stark und erzeugt im Ostteil heftige Böen. Der Scirocco weht frisch und baut meist eine schwere, kurze See auf. Bei Flaute und leichtem Wind läuft im Kanal überwiegend Gezeitenstrom von 0,5 bis 1,5 kn; nach lang anhaltendem Wind kann der Strom 3 kn erreichen.
+
+#### Osteinfahrt und Otočići Sestrice
+
+Eine Gruppe von Inselchen versperrt die Osteinfahrt teilweise. Die Otočići Sestrice, zwei kleine Inselchen 2,7 sm NNE von Rt Ražnjić, bilden die nordöstliche, äußere Gefahr; auf dem größeren, nordwestlichen steht ein Leuchtfeuer auf einem auffälligen, etwa 13 m hohen Turm. Große Schiffe laufen östlich und nördlich um die Sestrice. Den Weg durch die Inselchen im Süden und Westen nehmen nur kleine Fahrzeuge mit Ortskenntnis.
+
+#### Verkehrsregeln
+
+- Wegen der vielen kleinen Fahrzeuge gilt im größten Teil des Kanals eine Höchstgeschwindigkeit von 12 kn.
+- Fahrzeugen über 500 BRT (Bruttoregistertonnen), Fahrzeugen mit gefährlichen Stoffen und nicht als gasfrei bescheinigten Fahrzeugen ist die Durchfahrt verboten. Ausnahmsweise dürfen solche Fahrzeuge unter 5.000 BRT vom 1. Oktober bis 31. März mit Lotse durchfahren; der Lotse kommt etwa 0,5 sm SW von Rt Sveti Liberan oder dicht NO der Sestrice an Bord (Seehandbuch, Berichtigungsstand 2024).
+- Für die Berufsschifffahrt gehört der Kanal zum Routing-Sektor des Verkehrsdienstes VTS Ploče.
+
+#### Ankern und Leitungen
+
+Große Schiffe ankern unter dem Nordufer auf 18 bis 36 m, Kies und Muscheln; kleine Fahrzeuge in den Buchten am Südufer. Mehrere Seekabel und Rohrleitungen liegen bei den Inseln und in den Kanälen; sie sind in der Seekarte eingetragen.
+
+### Orebić
+
+Orebić liegt am Nordufer gegenüber der Stadt Korčula; der Molenkopf trägt ein grünes Feuer. Der Hafen wird als Marina betrieben; Revierportale nennen 240 Plätze, davon 30 für Gäste. Die Fähren legen am Steg an der Nordseite der Einfahrt an.

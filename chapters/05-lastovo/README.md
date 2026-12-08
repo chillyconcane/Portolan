@@ -2,21 +2,21 @@
 
 ## Kurzbeschreibung
 
-Ubli, Lastovo, Skrivena Luka, Naturpark, Glavat, Sušac.
+Lastovo mit Naturpark, Häfen und Ankerbuchten, äußeren Gefahren und Lastovski kanal; Sušac und Palagruža.
 
 ## Ziel des Kapitels
 
-Die Insel Lastovo und ihren Naturpark beschreiben.
+Lastovo und die Außeninseln Sušac und Palagruža beschreiben.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Überblick | `approved` |
-| 5.2 | Skrivena Luka und Velji Lago | `approved` |
-| 5.3 | Gefahren um Lastovo | `approved` |
-| 5.4 | Lastovski kanal | `approved` |
-| 5.5 | Sušac und Palagruža | `approved` |
+| 5.1 | Überblick | `revision` |
+| 5.2 | Skrivena Luka, Velji Lago und Zaklopatica | `revision` |
+| 5.3 | Gefahren um Lastovo | `revision` |
+| 5.4 | Lastovski kanal | `revision` |
+| 5.5 | Sušac und Palagruža | `revision` |
 
 ## Kapitelstatus
 
@@ -24,4 +24,4 @@ Die Insel Lastovo und ihren Naturpark beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach Orten gegliedert und nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

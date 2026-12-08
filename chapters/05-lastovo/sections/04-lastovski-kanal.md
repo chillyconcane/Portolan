@@ -2,22 +2,22 @@
 id: sec-05-04-lastovski-kanal
 number: '5.4'
 title: Lastovski kanal
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.4 Lastovski kanal
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Lastovski kanal zwischen Lastovo und Korčula.
 
 ## Kurzbeschreibung
 
-Ubli, Lastovo, Skrivena Luka, Naturpark, Glavat, Sušac.
+Fahrwasser, Strom und Bora im Lastovski kanal.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,6 +25,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.9, S. 165. Zahlen, Wind- und Funkangaben: 1 von 1 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
 
+**Überarbeitung 08.12.2026 (Entwurf):** Ortsgliederung und eigenständige Neufassung nach dem Regelwerk für regionale Revierbände. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 9.31 und 10.1–10.20, PDF-S. 155–168, elektronisch gelesen), Palagruža mit NGA Pub. 131, 19. Aufl. 2025, Abschn. 18.3; Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11052 und 13704–14036 (elektronisch). Betreiberdaten ACI Korčula und Slano nach der Nachrecherche vom 08.12.2026 (aci-marinas.com, #556); übrige Marina-, Park- und Gebührenangaben aus der Recherche vom 27.11.2026 (Revierportale), nicht beim Betreiber bestätigt. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-sueddalmatien-2026-12-08.yml. Keine Freigabe.
+
 ## Manuskript
 
-Der Lastovski kanal (42°50'N, 16°51'E) zwischen Lastovo und Korčula ist frei, breit und tief und setzt den Mljetski kanal nach Westen fort. Gewöhnlich setzt ein Strom nach Westen, der bei Ostwind an der Westeinfahrt Wirbel bildet. Im Winter weht die Bora hier heftig; Segelboote und schwach motorisierte Fahrzeuge suchen nach der Vorlage beim ersten Anzeichen Schutz. [@src-nga-pub132-2020-stand2024, Abschn. 10.9, S. 165]
+Der Lastovski kanal (42°50'N, 16°51'E) zwischen Lastovo und Korčula ist breit, tief und frei von Gefahren; nach Osten setzt er sich im Mljetski kanal fort. Meist setzt ein Strom nach Westen, der bei Ostwind an der Westeinfahrt Wirbel bildet. Im Winter weht die Bora im Kanal heftig. Segelboote und schwach motorisierte Fahrzeuge suchen beim ersten Anzeichen Schutz.

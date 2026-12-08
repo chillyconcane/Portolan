@@ -1,20 +1,4 @@
 references:
-- id: src-nga-pub131-2025
-  type: book
-  title: Sailing Directions (Enroute) Western Mediterranean, Pub. 131
-  author:
-  - literal: National Geospatial-Intelligence Agency
-  edition: '19'
-  issued:
-    date-parts:
-    - - 2025
-  publisher: National Geospatial-Intelligence Agency
-  publisher-place: Springfield, Virginia
-  URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
-  gw:
-    kind: book
-    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
 - id: src-nga-pub132-2020-stand2024
   type: book
   title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
@@ -27,7 +11,312 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  note: 16. Auflage 2020; PDF laut Titelseite berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024.
+    Abschn. 9.31 und 10.1–10.20 (PDF-S. 155–168) am 8. Dezember 2026 elektronisch gelesen.
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub131-2025
+  type: book
+  title: Sailing Directions (Enroute) Western Mediterranean, Pub. 131
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '19'
+  issued:
+    date-parts:
+    - - 2025
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications/SDEnroute
+  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Abschn. 18.3 (Palagruža) am 8. Dezember
+    2026 elektronisch gelesen.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub113-2025-11
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean
+    Sea, Black Sea and Azovskoye More'
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+      - 11
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/Publications/NGALOL
+  note: Ausgabe November 2025; Feuer Nr. 11052 und 13704 bis 14036 am 8. Dezember 2026 elektronisch abgeglichen.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-aci-marinas
+  type: webpage
+  title: ACI – Adriatic Croatia International Club, Marinas
+  author:
+  - literal: ACI d.d.
+  URL: https://www.aci-marinas.com
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Betreiberseiten ACI Marina Korčula und ACI Marina Veljko Barbieri Slano: Plätze, Bootslängen, UKW-Kanal,
+    Telefon, Öffnungszeit.'
+  gw:
+    kind: web
+- id: src-web-np-mljet
+  type: webpage
+  title: Nacionalni park Mljet
+  author:
+  - literal: Javna ustanova Nacionalni park Mljet
+  URL: https://np-mljet.hr
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: Regeln für Boote im Nationalpark und Preisliste 2026; am 08.12.2026 nur über einen Suchauszug der Preisliste
+    für Boote 2026 geprüft.
+  gw:
+    kind: web
+- id: src-web-pp-lastovo
+  type: webpage
+  title: Park prirode Lastovsko otočje
+  author:
+  - literal: Javna ustanova Park prirode Lastovsko otočje
+  URL: https://pp-lastovo.hr
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: Naturpark, Eintritt und Liegeplätze; Beträge des laufenden Jahres nicht bestätigt.
+  gw:
+    kind: web
+- id: src-web-wikipedia-peljesac-bridge
+  type: webpage
+  title: Pelješac Bridge
+  author:
+  - literal: Wikipedia
+  URL: https://en.wikipedia.org/wiki/Pelje%C5%A1ac_Bridge
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Eröffnung 26.07.2022, Länge und Durchfahrtshöhe; über einen Suchauszug am 08.12.2026 geprüft. Ergänzende,
+    nicht amtliche Quelle; nicht zur Navigation.
+  gw:
+    kind: web
+- id: src-web-cruiserswiki
+  type: webpage
+  title: CruisersWiki
+  author:
+  - literal: CruisersWiki
+  URL: https://www.cruiserswiki.org
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: Revierwiki; Seiten zu Korčula, Marina Korčula, Marina Lumbarda, Orebić, Trpanj, Ploče, Lastovo, Mljet, Polače,
+    Sobra und Šipan. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
+  gw:
+    kind: web
+- id: src-web-noonsite
+  type: webpage
+  title: noonsite
+  author:
+  - literal: noonsite
+  URL: https://www.noonsite.com
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: Revier- und Einklarierungsportal; Korčula, Neum (Bosnien). Ergänzende, nicht amtliche Quelle; nicht zur
+    Navigation.
+  gw:
+    kind: web
+- id: src-web-predictwind
+  type: webpage
+  title: PredictWind
+  author:
+  - literal: PredictWind
+  URL: https://www.predictwind.com
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: Wetter- und Revierportal; Korčula, Ploče. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
+  gw:
+    kind: web
+- id: src-web-total-croatia-sailing
+  type: webpage
+  title: Total Croatia Sailing
+  author:
+  - literal: Total Croatia Sailing
+  URL: https://www.total-croatia-sailing.com
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: Revierportal; Korčula, Mljet. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
+  gw:
+    kind: web
+- id: src-web-total-croatia-news
+  type: webpage
+  title: Total Croatia News
+  author:
+  - literal: Total Croatia News
+  URL: https://www.total-croatia-news.com
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: Nachrichtenportal; Pelješac. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
+  gw:
+    kind: web
+- id: src-web-enavtika
+  type: webpage
+  title: eNavtika
+  author:
+  - literal: eNavtika
+  URL: https://www.enavtika.si
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: Nautikportal; Pelješac, Neum, Lastovo. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
+  gw:
+    kind: web
+- id: src-web-wikivoyage
+  type: webpage
+  title: Wikivoyage
+  author:
+  - literal: Wikivoyage
+  URL: https://de.wikivoyage.org
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: Reiseführer-Wiki; Pelješac, Neum, Ston. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
+  gw:
+    kind: web
+- id: src-web-croatia-yachting-charter
+  type: webpage
+  title: Croatia Yachting Charter
+  author:
+  - literal: Croatia Yachting
+  URL: https://www.croatia-yachting-charter.com
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: Charter- und Revierportal; Orebić, Lovište, Trpanj. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
+  gw:
+    kind: web
+- id: src-web-my-sea
+  type: webpage
+  title: my-sea
+  author:
+  - literal: my-sea
+  URL: https://www.my-sea.com
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: Revierportal; Ploče und Neretva. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
+  gw:
+    kind: web
+- id: src-web-yachtscroatia
+  type: webpage
+  title: Yachts Croatia
+  author:
+  - literal: Yachts Croatia
+  URL: https://www.yachtscroatia.com
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: Revierportal; Lastovo, Šipan, Lopud. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
+  gw:
+    kind: web
+- id: src-web-navily
+  type: webpage
+  title: Navily
+  author:
+  - literal: Navily
+  URL: https://www.navily.com
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: Hafen- und Ankerplatzportal; Lastovo. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
+  gw:
+    kind: web
+- id: src-web-secret-adriatic
+  type: webpage
+  title: Secret Adriatic
+  author:
+  - literal: Secret Adriatic
+  URL: https://www.secret-adriatic.com
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: Revierportal; Mljet. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
+  gw:
+    kind: web
+- id: src-web-seahelp
+  type: webpage
+  title: SeaHelp
+  author:
+  - literal: SeaHelp
+  URL: https://www.sea-help.eu
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: Pannendienst und Revierhinweise; Elaphiten. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
+  gw:
+    kind: web
+- id: src-web-adac-skipper
+  type: webpage
+  title: ADAC Skipper-Portal
+  author:
+  - literal: ADAC
+  URL: https://skipper.adac.de
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: Hafen- und Revierportal; Elaphiten und Slano. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
+  gw:
+    kind: web
+- id: src-web-justdubrovnik
+  type: webpage
+  title: Just Dubrovnik
+  author:
+  - literal: Just Dubrovnik
+  URL: https://www.justdubrovnik.com
+  accessed:
+    date-parts:
+    - - 2026
+      - 11
+      - 27
+  note: Regionalportal; Elaphiten und Slano. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
+  gw:
+    kind: web

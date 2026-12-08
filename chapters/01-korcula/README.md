@@ -2,19 +2,20 @@
 
 ## Kurzbeschreibung
 
-Korčula-Stadt, Vela Luka, Lumbarda, Korčulanski kanal.
+Korčula mit Vela Luka, Korčulanski kanal, Korčula-Stadt und Lumbarda; vorne Gebrauch und Redaktionsstand.
 
 ## Ziel des Kapitels
 
-Die Insel Korčula beschreiben.
+Die Insel Korčula mit ihren Kaps, Ankerbuchten, Häfen und Marinas beschreiben.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `approved` |
-| 1.2 | Vela Luka | `approved` |
-| 1.3 | Korčulanski kanal | `approved` |
+| 1.1 | Überblick | `revision` |
+| 1.2 | Vela Luka | `revision` |
+| 1.3 | Korčulanski kanal | `revision` |
+| 1.4 | Korčula-Stadt und Lumbarda | `writing` |
 
 ## Kapitelstatus
 
@@ -22,4 +23,4 @@ Die Insel Korčula beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach Orten gegliedert und nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

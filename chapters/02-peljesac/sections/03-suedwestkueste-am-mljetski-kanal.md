@@ -2,22 +2,22 @@
 id: sec-02-03-suedwestkueste-am-mljetski-kanal
 number: '2.3'
 title: Südwestküste am Mljetski kanal
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 2.3 Südwestküste am Mljetski kanal
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Südwestküste von Pelješac am Mljetski kanal.
 
 ## Kurzbeschreibung
 
-Pelješki kanal mit Strömung, Orebić, Trpanj, Pelješac-Brücke.
+Otočić Lirica; Zaton Žuljana und Luka Trstenik.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,24 +25,18 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.6, S. 164–165; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.19, S. 168–169. Zahlen, Wind- und Funkangaben: 6 von 9 in der Quelle bestätigt; nicht gefunden: 2.404 m, 26. Juli; nur in anderem Quellabschnitt: 4 m. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
+**Überarbeitung 08.12.2026 (Entwurf):** Ortsgliederung und eigenständige Neufassung nach dem Regelwerk für regionale Revierbände. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 9.31 und 10.1–10.20, PDF-S. 155–168, elektronisch gelesen), Palagruža mit NGA Pub. 131, 19. Aufl. 2025, Abschn. 18.3; Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11052 und 13704–14036 (elektronisch). Betreiberdaten ACI Korčula und Slano nach der Nachrecherche vom 08.12.2026 (aci-marinas.com, #556); übrige Marina-, Park- und Gebührenangaben aus der Recherche vom 27.11.2026 (Revierportale), nicht beim Betreiber bestätigt. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-sueddalmatien-2026-12-08.yml. Keine Freigabe.
+
 ## Manuskript
 
-Das Nordostufer des Mljetski kanal, die Südwestküste von Pelješac, ist hoch, weißlich und mit verstreutem Buschwerk, unmittelbar von Bergen überragt.
+Das Nordostufer des Mljetski kanal, die Südwestküste von Pelješac, ist hoch und weißlich, mit verstreutem Buschwerk, und wird unmittelbar von Bergen überragt. Eine Rohrleitung quert das Westende des Mljetski kanal, mehrere Seekabel verbinden die Inseln mit dem Festland; Leitungen und Kabel sind in der Seekarte eingetragen.
 
-- **Otočić Lirica** (42°53'N, 17°26'E), 27 m hoch, liegt dicht vor Rt Prezdra, dem Nordwesteinfahrtskap des Mljetski kanal, und trägt an der Westspitze ein Leuchtfeuer auf einem auffälligen 14 m hohen Turm.
-- **Zaton Žuljana**, eine Bucht nördlich von Lirica hinter Rt Prezdra, endet in zwei kleinen Buchten für kleine Fahrzeuge. [@src-nga-pub132-2020-stand2024, Abschn. 10.6, S. 164–165]
-- **Luka Trstenik**, eine kleine Bucht an der Nordwestseite des Buchtendes, hat einen kleinen Kai hinter einem kurzen Wellenbrecher. Nur bei gutem Wetter ankert man in der Einfahrt SO des Wellenbrechers auf 29 m, Schlick.
+### Otočić Lirica
 
-Eine Leitung quert das Westende des Mljetski kanal.
+Otočić Lirica (42°53'N, 17°26'E), 27 m hoch, liegt dicht vor Rt Prezdra, dem nordwestlichen Einfahrtskap des Mljetski kanal. An seiner Westspitze steht ein Leuchtfeuer auf einem auffälligen 14 m hohen Turm.
 
-**Für Yachten:**
+### Zaton Žuljana und Luka Trstenik
 
-- Seit dem 26. Juli 2022 verbindet die **Pelješac-Brücke** das Festland bei Komarna mit Brijesta auf Pelješac (siehe 6.4): 2.404 m lang, 55 m Durchfahrtshöhe. [@src-nga-pub132-2020-stand2024, Abschn. 10.19, S. 168–169]
-- **Orebić** gegenüber Korčula hat einen als Marina betriebenen Hafen mit 240 Plätzen, davon 30 für Gäste; die Fähren legen am Steg an der Nordseite der Einfahrt an.
-- **Lovište** an der Nordwestspitze hat eine kleine Marina mit 20 Plätzen bis 20 m.
-- **Trpanj** an der Nordküste ist Fährhafen nach Ploče; Wasser und Strom für Yachten gibt es nicht, die Tankstelle ist zu flach. Etwa 0,5 sm WNW der Einfahrt liegt eine Untiefe unter 4 m.
+Der Zaton Žuljana öffnet sich nördlich von Lirica innerhalb von Rt Prezdra und endet in zwei kleinen Buchten, die kleine Fahrzeuge nutzen; an der Mole von Žuljana steht ein grünes Feuer.
 
-### Für die Recherche verwendete Quellen
-
-- NGA, Pub. 132 (2011), 10.4, 10.6, 10.10 und 10.11.
-- Recherche 27.11.2026 (Lauf run-001): Wikivoyage, eNavtika, Total Croatia News, CruisersWiki (Orebić, Trpanj), croatia-yachting-charter.
+Die kleine Luka Trstenik liegt an der Nordwestseite des Buchtendes. Hinter einem kurzen Wellenbrecher mit rotem Feuer liegt ein kleiner Kai. Nur bei gutem Wetter in der Einfahrt SO des Wellenbrechers auf 29 m, Schlick, ankern.

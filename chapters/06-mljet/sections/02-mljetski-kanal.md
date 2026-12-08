@@ -1,23 +1,23 @@
 ---
 id: sec-06-02-mljetski-kanal
 number: '6.2'
-title: Mljetski kanal
-status: approved
+title: Mljetski kanal und Häfen der Nordküste
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
-# 6.2 Mljetski kanal
+# 6.2 Mljetski kanal und Häfen der Nordküste
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Mljetski kanal und die Häfen an der Nordküste von Mljet.
 
 ## Kurzbeschreibung
 
-Polače, Pomena, Okuklje, Saplunara, Mljetski kanal, Nationalpark-Regeln.
+Mljetski kanal; Polače, Sobra und Okuklje.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,19 +25,24 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.5, S. 164; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.19, S. 168–169; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.6, S. 164–165. Zahlen, Wind- und Funkangaben: 1 von 2 in der Quelle bestätigt; nicht gefunden: 4 bis 5 m. Keine Freigabe.
 
+**Überarbeitung 08.12.2026 (Entwurf):** Ortsgliederung und eigenständige Neufassung nach dem Regelwerk für regionale Revierbände. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 9.31 und 10.1–10.20, PDF-S. 155–168, elektronisch gelesen), Palagruža mit NGA Pub. 131, 19. Aufl. 2025, Abschn. 18.3; Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11052 und 13704–14036 (elektronisch). Betreiberdaten ACI Korčula und Slano nach der Nachrecherche vom 08.12.2026 (aci-marinas.com, #556); übrige Marina-, Park- und Gebührenangaben aus der Recherche vom 27.11.2026 (Revierportale), nicht beim Betreiber bestätigt. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-sueddalmatien-2026-12-08.yml. Keine Freigabe.
+
 ## Manuskript
 
-Der Mljetski kanal (42°47'N, 17°35'E) zwischen Mljet und Pelješac ist frei von Gefahren und leicht zugänglich. Sein Nordostufer an Pelješac ist hoch und weißlich (siehe 6.2). An seinem Westende quert eine Leitung, und mehrere Seekabel verbinden die Inseln mit dem Festland. [@src-nga-pub132-2020-stand2024, Abschn. 10.5, S. 164; @src-nga-pub132-2020-stand2024, Abschn. 10.6, S. 164–165]
+### Mljetski kanal
 
-**Für Yachten:** Im Nationalpark im Westen von Mljet dürfen Boote nur in Pomena und Polače fahren und ankern; die Seen Malo und Veliko jezero und der Kanal Soline sind gesperrt. Ankern und Festmachen kosten nach der Preisliste des Parks, die es auch im Webshop gibt. [@src-nga-pub132-2020-stand2024, Abschn. 10.19, S. 168–169]
+Der Mljetski kanal (42°47'N, 17°35'E) zwischen Mljet und Pelješac ist frei von Gefahren und leicht zugänglich. Sein Nordostufer an Pelješac ist hoch und weißlich (siehe 2.3). An seinem Westende quert eine Rohrleitung, und mehrere Seekabel verbinden die Inseln mit dem Festland; Leitung und Kabel sind in der Seekarte eingetragen.
 
-- **Polače**: breite, gut geschützte Bucht mit Kai und Bojen der Restaurants.
-- **Sobra**: Fährhafen mit Tankstelle, Muringe der Restaurants auf 4 bis 5 m.
-- **Okuklje**: bei allen Winden geschützt, viele Plätze vor den Restaurants.
+### Polače
 
-[QUELLE PRÜFEN: Saplunara; ob das 500-m-Fahrverbot vor Rt Gruj noch gilt]
+Polače im Nationalpark ist eine breite, gut geschützte Bucht mit einem Kai und Bojen der Restaurants. Ein Leuchtfeuer steht auf Hrid Kula in der Bucht.
 
-### Für die Recherche verwendete Quellen
+![](bild:img-06-06-polace-hafenplan)
 
-- NGA, Pub. 132 (2011), 10.5 und 10.6.
-- Recherche 27.11.2026 (Lauf run-001): total-croatia-sailing, NP Mljet (Preisliste 2026), CruisersWiki (Mljet, Polače, Sobra), secret-adriatic.
+### Sobra
+
+Sobra ist der Fährhafen der Insel und hat eine Tankstelle. Die Restaurants bieten Muringe auf 4 bis 5 m Wassertiefe. Rt Pusti an der Einfahrt trägt ein Leuchtfeuer, der Kopf des Fähranlegers ein rotes Feuer.
+
+### Okuklje
+
+Die Bucht Okuklje schützt bei allen Winden; vor den Restaurants liegen viele Plätze. Rt Stoba an der Einfahrt trägt ein Leuchtfeuer.

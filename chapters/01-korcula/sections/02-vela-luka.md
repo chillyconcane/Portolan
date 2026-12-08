@@ -2,22 +2,22 @@
 id: sec-01-02-vela-luka
 number: '1.2'
 title: Vela Luka
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 1.2 Vela Luka
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Zaliv Vela Luka als Ankerbucht und der Hafen Vela Luka.
 
 ## Kurzbeschreibung
 
-Korčula-Stadt, Vela Luka, Lumbarda, Korčulanski kanal.
+Ankerplätze im Zaliv Vela Luka; Stadt und Hafen Vela Luka.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,9 +25,14 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.10, S. 165. Zahlen, Wind- und Funkangaben: 5 von 5 in der Quelle bestätigt. Keine Freigabe.
 
+**Überarbeitung 08.12.2026 (Entwurf):** Ortsgliederung und eigenständige Neufassung nach dem Regelwerk für regionale Revierbände. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 9.31 und 10.1–10.20, PDF-S. 155–168, elektronisch gelesen), Palagruža mit NGA Pub. 131, 19. Aufl. 2025, Abschn. 18.3; Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11052 und 13704–14036 (elektronisch). Betreiberdaten ACI Korčula und Slano nach der Nachrecherche vom 08.12.2026 (aci-marinas.com, #556); übrige Marina-, Park- und Gebührenangaben aus der Recherche vom 27.11.2026 (Revierportale), nicht beim Betreiber bestätigt. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-sueddalmatien-2026-12-08.yml. Keine Freigabe.
+
 ## Manuskript
 
-Der große Zaliv Vela Luka öffnet sich zwischen Rt Vela Luka und Proizd und bietet großen Schiffen guten Ankergrund. Die Ufer sind stark gegliedert und von vielen Inselchen gesäumt. Am Ende liegt die kleine Stadt Vela Luka mit einem kleinen Hafen von 2 bis 4,8 m Tiefe für kleine Fahrzeuge und Fähren. [@src-nga-pub132-2020-stand2024, Abschn. 10.10, S. 165]
+### Zaliv Vela Luka
 
-- Ortskundige Küstenschiffe ankern vor der Stadt auf 11 bis 22 m.
-- Große Schiffe ankern etwa 0,3 sm ONO der Ostspitze von Otočić Ošjak an der Südseite der Bucht, 2,7 sm NO von Rt Velo Dance, auf 38 bis 47 m, Sand.
+Der große Zaliv Vela Luka öffnet sich an der Westseite von Korčula zwischen Rt Vela Luka und Otočić Proizd. Seine Ufer sind stark gegliedert und von vielen Inselchen gesäumt. Großen Schiffen bietet die Bucht guten Ankergrund: etwa 0,3 sm ONO der Ostspitze von Otočić Ošjak an der Südseite der Bucht, 2,7 sm NO von Rt Velo Dance, auf 38 bis 47 m, Sand. Ortskundige Küstenschiffe ankern vor der Stadt auf 11 bis 22 m.
+
+### Vela Luka
+
+Die kleine Stadt Vela Luka liegt am Ende der Bucht. Ihr kleiner Hafen hat 2 bis 4,8 m Wassertiefe und dient kleinen Fahrzeugen und Fähren; am Westkopf der Pier steht ein grünes Feuer. Revierportale nennen für Yachten eine Marina Korkyra mit UKW-Kanal 17; Betreiber, Platzzahl und Leistungen sind nicht bestätigt.

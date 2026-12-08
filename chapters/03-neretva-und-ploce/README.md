@@ -2,19 +2,19 @@
 
 ## Kurzbeschreibung
 
-Neretvanski kanal, Ploče (Kardeljevo) als Handelshafen, Neretva-Delta.
+Neretvanski kanal, Hafen Ploče, Neretvamündung bis Metković.
 
 ## Ziel des Kapitels
 
-Die Neretva-Mündung und den Hafen Ploče beschreiben.
+Neretvanski kanal, Hafen Ploče und die Neretvamündung beschreiben.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Neretvanski kanal | `approved` |
-| 3.2 | Ploče | `approved` |
-| 3.3 | Neretva | `approved` |
+| 3.1 | Neretvanski kanal | `revision` |
+| 3.2 | Ploče | `revision` |
+| 3.3 | Neretva | `revision` |
 
 ## Kapitelstatus
 
@@ -22,4 +22,4 @@ Die Neretva-Mündung und den Hafen Ploče beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach Orten gegliedert und nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.
