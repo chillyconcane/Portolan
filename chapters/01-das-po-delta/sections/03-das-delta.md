@@ -25,6 +25,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 19.4, S. 453–454. Zahlen, Wind- und Funkangaben: 5 von 8 in der Quelle bestätigt; nicht gefunden: 29 m, 15 sm; 1 ohne klaren Ortsbezug. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
+**Nachrecherche 08.12.2026:** „29 m“ und „15 sm“ stehen in Pub. 131 (2025), Abschn. 19.2, S. 453 (das Skript suchte nur in 19.4); bestätigt. Feuer Punta della Maestra nach Pub. 113 (Nov. 2025), Nr. 11436: Fl.(3)W. 20s, 47 m, 25 sm. Bericht: `research/nachrecherche-adria-west-2026-12-08.md` (#1256).
+
 ## Manuskript
 
 Der Po (44°55'N, 12°25'E) mündet durch ein weites Delta mit acht Hauptarmen und zahlreichen Mündungen in die nordwestliche Adria. Weil alles Land dazwischen flach und sumpfig ist, lässt sich kaum ein Teil des Deltas sicher erkennen.

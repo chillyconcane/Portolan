@@ -495,3 +495,22 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-gc-chioggia-ord-44-2024
+  type: document
+  title: 'Ordinanza n. 44/2024: Regolamento di sicurezza e di polizia marittima del Terminale marino Adriatic LNG – Revisione'
+  author:
+  - literal: Capitaneria di porto di Chioggia
+  issued:
+    date-parts:
+    - - 2024
+      - 7
+      - 9
+  URL: https://www.guardiacostiera.gov.it/portale/documents/128191/1659151/ORD+44-2024+in+data+09-07-2024+-Regolamento+di+sicurezza+e+di+polizia+marittima+del+Terminale+marino+Adriatic+LNG-+Revisione+-+pdf.pdf/637c1275-03e5-4bb9-dddf-c01e5db1bd20
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Art. 1 bis 3 im Browser gelesen am 08.12.2026.'
+  gw:
+    kind: web

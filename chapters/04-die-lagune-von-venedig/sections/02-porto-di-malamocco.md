@@ -25,6 +25,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 19.9, S. 456–457. Zahlen, Wind- und Funkangaben: 15 von 19 in der Quelle bestätigt; nicht gefunden: 250 m; 3 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
+**Nachrecherche 08.12.2026:** Der 250-m-Kreis um die ozeanographische Tonne 45°20,0'N, 12°31,0'E ist in Pub. 131 (2025) nicht belegt; 19.7, S. 455 nennt nur eine befeuerte ozeanographische Plattform 10 sm NE der Einfahrt Chioggia mit Anker- und Fischereiverbot in ihrer Nähe, ohne Position. Offen; vor Übernahme gegen Seekarte oder Ordinanz der Capitaneria di porto Venezia prüfen. Bestätigt (19.9, S. 457): 6 kn im Canale Litoraneo, Lotsenpflicht, Vorrang für ein- und auslaufende Schiffe innerhalb 2 sm. Bericht: `research/nachrecherche-adria-west-2026-12-08.md` (#1256).
+
 ## Manuskript
 
 Der Porto di Malamocco (45°20'N, 12°19'E), 6,3 sm nördlich der Einfahrt von Chioggia, ist einer der wichtigsten Lagunenhäfen und die südliche der beiden Haupteinfahrten nach Venedig. Der Canale San Leonardo, auf 14 m gebaggert, führt 3 sm nach WNW zum Ölterminal San Leonardo und dann nach Norden in den Canale Litoraneo, auf 12 m gebaggert, nach Porto Marghera.
