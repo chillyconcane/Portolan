@@ -1,0 +1,240 @@
+datum: '2026-12-08'
+quellcommit: 9f916ebb408ec142d211aa7f998ad8a6d668e62f
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-capo-santa-maria-di-leuca
+  abschnitt: sec-01-02-capo-santa-maria-di-leuca
+  pfad: chapters/01-santa-maria-di-leuca-und-castro/sections/02-capo-santa-maria-di-leuca.md
+  ueberschrift: Capo Santa Maria di Leuca
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-leuca
+  abschnitt: sec-01-02-capo-santa-maria-di-leuca
+  pfad: chapters/01-santa-maria-di-leuca-und-castro/sections/02-capo-santa-maria-di-leuca.md
+  ueberschrift: Leuca
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-di-tricase
+  abschnitt: sec-01-03-kueste-bis-castro
+  pfad: chapters/01-santa-maria-di-leuca-und-castro/sections/03-kueste-bis-castro.md
+  ueberschrift: Porto di Tricase
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-di-castro
+  abschnitt: sec-01-03-kueste-bis-castro
+  pfad: chapters/01-santa-maria-di-leuca-und-castro/sections/03-kueste-bis-castro.md
+  ueberschrift: Porto di Castro
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-miggiano
+  abschnitt: sec-01-03-kueste-bis-castro
+  pfad: chapters/01-santa-maria-di-leuca-und-castro/sections/03-kueste-bis-castro.md
+  ueberschrift: Porto Miggiano
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-santa-cesarea-terme
+  abschnitt: sec-01-03-kueste-bis-castro
+  pfad: chapters/01-santa-maria-di-leuca-und-castro/sections/03-kueste-bis-castro.md
+  ueberschrift: Santa Cesarea Terme
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-badisco
+  abschnitt: sec-01-03-kueste-bis-castro
+  pfad: chapters/01-santa-maria-di-leuca-und-castro/sections/03-kueste-bis-castro.md
+  ueberschrift: Porto Badisco
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-d-otranto
+  abschnitt: sec-02-01-capo-d-otranto
+  pfad: chapters/02-otranto/sections/01-capo-d-otranto.md
+  ueberschrift: Capo d'Otranto
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-di-otranto
+  abschnitt: sec-02-02-porto-di-otranto
+  pfad: chapters/02-otranto/sections/02-porto-di-otranto.md
+  ueberschrift: Porto di Otranto
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-baia-di-alimini
+  abschnitt: sec-02-03-baia-di-alimini-bis-punta-san-cataldo
+  pfad: chapters/02-otranto/sections/03-baia-di-alimini-bis-punta-san-cataldo.md
+  ueberschrift: Baia di Alimini
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-torre-sant-andrea
+  abschnitt: sec-02-03-baia-di-alimini-bis-punta-san-cataldo
+  pfad: chapters/02-otranto/sections/03-baia-di-alimini-bis-punta-san-cataldo.md
+  ueberschrift: Torre Sant'Andrea
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-san-cataldo
+  abschnitt: sec-02-03-baia-di-alimini-bis-punta-san-cataldo
+  pfad: chapters/02-otranto/sections/03-baia-di-alimini-bis-punta-san-cataldo.md
+  ueberschrift: Punta San Cataldo di Lecce
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-torre-specchiolla
+  abschnitt: sec-03-01-kueste-vor-brindisi
+  pfad: chapters/03-brindisi/sections/01-kueste-vor-brindisi.md
+  ueberschrift: Torre Specchiolla
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-cavallo
+  abschnitt: sec-03-02-capo-cavallo
+  pfad: chapters/03-brindisi/sections/02-capo-cavallo.md
+  ueberschrift: Capo Cavallo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-di-brindisi
+  abschnitt: sec-03-03-porto-di-brindisi
+  pfad: chapters/03-brindisi/sections/03-porto-di-brindisi.md
+  ueberschrift: Porto di Brindisi
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-gallo
+  abschnitt: sec-03-03-porto-di-brindisi
+  pfad: chapters/03-brindisi/sections/03-porto-di-brindisi.md
+  ueberschrift: Capo Gallo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-villanova
+  abschnitt: sec-04-01-torre-canne-und-villanova
+  pfad: chapters/04-monopoli-und-polignano-a-mare/sections/01-torre-canne-und-villanova.md
+  ueberschrift: Villanova
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-torre-canne
+  abschnitt: sec-04-01-torre-canne-und-villanova
+  pfad: chapters/04-monopoli-und-polignano-a-mare/sections/01-torre-canne-und-villanova.md
+  ueberschrift: Torre Canne
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-monopoli
+  abschnitt: sec-04-02-monopoli
+  pfad: chapters/04-monopoli-und-polignano-a-mare/sections/02-monopoli.md
+  ueberschrift: Monopoli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-polignano-a-mare
+  abschnitt: sec-04-03-polignano-a-mare
+  pfad: chapters/04-monopoli-und-polignano-a-mare/sections/03-polignano-a-mare.md
+  ueberschrift: Polignano a Mare
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mola-di-bari
+  abschnitt: sec-04-04-mola-di-bari
+  pfad: chapters/04-monopoli-und-polignano-a-mare/sections/04-mola-di-bari.md
+  ueberschrift: Mola di Bari
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-di-bari
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-bari/sections/01-ueberblick.md
+  ueberschrift: Porto di Bari
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-santo-spirito
+  abschnitt: sec-06-01-santo-spirito-und-giovinazzo
+  pfad: chapters/06-molfetta-trani-und-barletta/sections/01-santo-spirito-und-giovinazzo.md
+  ueberschrift: Santo Spirito
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-giovinazzo
+  abschnitt: sec-06-01-santo-spirito-und-giovinazzo
+  pfad: chapters/06-molfetta-trani-und-barletta/sections/01-santo-spirito-und-giovinazzo.md
+  ueberschrift: Giovinazzo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-molfetta
+  abschnitt: sec-06-02-molfetta
+  pfad: chapters/06-molfetta-trani-und-barletta/sections/02-molfetta.md
+  ueberschrift: Molfetta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-torre-calderino
+  abschnitt: sec-06-03-bisceglie
+  pfad: chapters/06-molfetta-trani-und-barletta/sections/03-bisceglie.md
+  ueberschrift: Torre Calderino
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bisceglie
+  abschnitt: sec-06-03-bisceglie
+  pfad: chapters/06-molfetta-trani-und-barletta/sections/03-bisceglie.md
+  ueberschrift: Bisceglie
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-di-trani
+  abschnitt: sec-06-04-trani
+  pfad: chapters/06-molfetta-trani-und-barletta/sections/04-trani.md
+  ueberschrift: Porto di Trani
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-castel-del-monte
+  abschnitt: sec-06-04-trani
+  pfad: chapters/06-molfetta-trani-und-barletta/sections/04-trani.md
+  ueberschrift: Castel del Monte
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-di-barletta
+  abschnitt: sec-06-05-barletta
+  pfad: chapters/06-molfetta-trani-und-barletta/sections/05-barletta.md
+  ueberschrift: Porto di Barletta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-golfo-di-manfredonia
+  abschnitt: sec-07-01-golfo-di-manfredonia
+  pfad: chapters/07-manfredonia/sections/01-golfo-di-manfredonia.md
+  ueberschrift: Golfo di Manfredonia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-ofanto
+  abschnitt: sec-07-01-golfo-di-manfredonia
+  pfad: chapters/07-manfredonia/sections/01-golfo-di-manfredonia.md
+  ueberschrift: Ofanto
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-margherita-di-savoia
+  abschnitt: sec-07-02-margherita-di-savoia-bis-zapponeta
+  pfad: chapters/07-manfredonia/sections/02-margherita-di-savoia-bis-zapponeta.md
+  ueberschrift: Margherita di Savoia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-zapponeta
+  abschnitt: sec-07-02-margherita-di-savoia-bis-zapponeta
+  pfad: chapters/07-manfredonia/sections/02-margherita-di-savoia-bis-zapponeta.md
+  ueberschrift: Zapponeta
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-manfredonia
+  abschnitt: sec-07-03-manfredonia
+  pfad: chapters/07-manfredonia/sections/03-manfredonia.md
+  ueberschrift: Manfredonia
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-grugno
+  abschnitt: sec-07-04-manfredonia-bis-testa-del-gargano
+  pfad: chapters/07-manfredonia/sections/04-manfredonia-bis-testa-del-gargano.md
+  ueberschrift: Punta Grugno
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-mattinata
+  abschnitt: sec-07-04-manfredonia-bis-testa-del-gargano
+  pfad: chapters/07-manfredonia/sections/04-manfredonia-bis-testa-del-gargano.md
+  ueberschrift: Mattinata
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-torre-proposti
+  abschnitt: sec-07-04-manfredonia-bis-testa-del-gargano
+  pfad: chapters/07-manfredonia/sections/04-manfredonia-bis-testa-del-gargano.md
+  ueberschrift: Torre Proposti
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-testa-del-gargano
+  abschnitt: sec-07-04-manfredonia-bis-testa-del-gargano
+  pfad: chapters/07-manfredonia/sections/04-manfredonia-bis-testa-del-gargano.md
+  ueberschrift: Testa del Gargano
+  ebene: 3
+  bezug: ausgearbeitet

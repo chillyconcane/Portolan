@@ -1,0 +1,350 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Überblick: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text 2026-12-08 gegen die Ausgabe
+    2025 neu gefasst'
+  locator: Abschn. 17.1, 17.2
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub131-2025
+  claim: 'Capo Santa Maria di Leuca: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text 2026-12-08 gegen
+    die Ausgabe 2025 neu gefasst'
+  locator: Abschn. 16.14, S. 417, 17.2, S. 420
+  certainty: likely
+  sections:
+  - sec-01-02-capo-santa-maria-di-leuca
+- id: bel-0003
+  src: src-nga-pub113-2025-11
+  claim: 'Capo Santa Maria di Leuca: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10780
+  certainty: confirmed
+  sections:
+  - sec-01-02-capo-santa-maria-di-leuca
+- id: bel-0004
+  src: src-nga-pub131-2025
+  claim: 'Küste bis Castro: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text 2026-12-08 gegen die
+    Ausgabe 2025 neu gefasst'
+  locator: Abschn. 17.2, S. 420, 17.3, S. 420
+  certainty: likely
+  sections:
+  - sec-01-03-kueste-bis-castro
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Küste bis Castro: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10784, 10786
+  certainty: confirmed
+  sections:
+  - sec-01-03-kueste-bis-castro
+- id: bel-0006
+  src: src-nga-pub131-2025
+  claim: 'Capo d''Otranto: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text 2026-12-08 gegen die Ausgabe
+    2025 neu gefasst'
+  locator: Abschn. 17.2, S. 420, 17.3, S. 420, 17.4, S. 421
+  certainty: likely
+  sections:
+  - sec-02-01-capo-d-otranto
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Capo d''Otranto: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10788
+  certainty: confirmed
+  sections:
+  - sec-02-01-capo-d-otranto
+- id: bel-0008
+  src: src-nga-pub131-2025
+  claim: 'Porto di Otranto: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text 2026-12-08 gegen die
+    Ausgabe 2025 neu gefasst'
+  locator: Abschn. 17.4, S. 420–421
+  certainty: likely
+  sections:
+  - sec-02-02-porto-di-otranto
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Porto di Otranto: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10792, 10796
+  certainty: confirmed
+  sections:
+  - sec-02-02-porto-di-otranto
+- id: bel-0010
+  src: src-nga-pub131-2025
+  claim: 'Baia di Alimini bis Punta San Cataldo: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text
+    2026-12-08 gegen die Ausgabe 2025 neu gefasst'
+  locator: Abschn. 17.5, S. 421
+  certainty: likely
+  sections:
+  - sec-02-03-baia-di-alimini-bis-punta-san-cataldo
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Baia di Alimini bis Punta San Cataldo: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10800, 10808
+  certainty: confirmed
+  sections:
+  - sec-02-03-baia-di-alimini-bis-punta-san-cataldo
+- id: bel-0012
+  src: src-nga-pub131-2025
+  claim: 'Küste vor Brindisi: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text 2026-12-08 gegen die
+    Ausgabe 2025 neu gefasst'
+  locator: Abschn. 17.6, S. 421, 17.7, S. 421–422
+  certainty: likely
+  sections:
+  - sec-03-01-kueste-vor-brindisi
+- id: bel-0013
+  src: src-nga-pub131-2025
+  claim: 'Capo Cavallo: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text 2026-12-08 gegen die Ausgabe
+    2025 neu gefasst'
+  locator: Abschn. 17.7, S. 422
+  certainty: likely
+  sections:
+  - sec-03-02-capo-cavallo
+- id: bel-0014
+  src: src-nga-pub113-2025-11
+  claim: 'Capo Cavallo: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10812
+  certainty: confirmed
+  sections:
+  - sec-03-02-capo-cavallo
+- id: bel-0015
+  src: src-nga-pub131-2025
+  claim: 'Porto di Brindisi: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text 2026-12-08 gegen die
+    Ausgabe 2025 neu gefasst'
+  locator: Abschn. 17.8, S. 422–426
+  certainty: likely
+  sections:
+  - sec-03-03-porto-di-brindisi
+- id: bel-0016
+  src: src-nga-pub113-2025-11
+  claim: 'Porto di Brindisi: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10816, 10822, 10822.5, 10824, 10828, 10832
+  certainty: confirmed
+  sections:
+  - sec-03-03-porto-di-brindisi
+- id: bel-0017
+  src: src-nga-pub131-2025
+  claim: 'Torre Canne und Villanova: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text 2026-12-08 gegen
+    die Ausgabe 2025 neu gefasst'
+  locator: Abschn. 17.9, S. 426, 17.8, S. 422
+  certainty: likely
+  sections:
+  - sec-04-01-torre-canne-und-villanova
+- id: bel-0018
+  src: src-nga-pub113-2025-11
+  claim: 'Torre Canne und Villanova: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10856
+  certainty: confirmed
+  sections:
+  - sec-04-01-torre-canne-und-villanova
+- id: bel-0019
+  src: src-nga-pub131-2025
+  claim: 'Monopoli: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text 2026-12-08 gegen die Ausgabe
+    2025 neu gefasst'
+  locator: Abschn. 17.9, S. 426
+  certainty: likely
+  sections:
+  - sec-04-02-monopoli
+- id: bel-0020
+  src: src-nga-pub113-2025-11
+  claim: 'Monopoli: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10868, 10872
+  certainty: confirmed
+  sections:
+  - sec-04-02-monopoli
+- id: bel-0021
+  src: src-nga-pub131-2025
+  claim: 'Polignano a Mare: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text 2026-12-08 gegen die
+    Ausgabe 2025 neu gefasst'
+  locator: Abschn. 17.10, S. 426
+  certainty: likely
+  sections:
+  - sec-04-03-polignano-a-mare
+- id: bel-0022
+  src: src-nga-pub131-2025
+  claim: 'Mola di Bari: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text 2026-12-08 gegen die Ausgabe
+    2025 neu gefasst'
+  locator: Abschn. 17.11, S. 426–427, 17.10, S. 426
+  certainty: likely
+  sections:
+  - sec-04-04-mola-di-bari
+- id: bel-0023
+  src: src-nga-pub113-2025-11
+  claim: 'Mola di Bari: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10876, 10880, 10884, 10886
+  certainty: confirmed
+  sections:
+  - sec-04-04-mola-di-bari
+- id: bel-0024
+  src: src-nga-pub131-2025
+  claim: 'Überblick: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text 2026-12-08 gegen die Ausgabe
+    2025 neu gefasst'
+  locator: Abschn. 17.12, S. 427, 17.11
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0025
+  src: src-nga-pub131-2025
+  claim: 'Ansteuerung: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text 2026-12-08 gegen die Ausgabe
+    2025 neu gefasst'
+  locator: Abschn. 17.12, S. 427–429
+  certainty: likely
+  sections:
+  - sec-05-02-ansteuerung
+- id: bel-0026
+  src: src-nga-pub113-2025-11
+  claim: 'Ansteuerung: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10892, 10896, 10908, 10932, 10808
+  certainty: confirmed
+  sections:
+  - sec-05-02-ansteuerung
+- id: bel-0027
+  src: src-nga-pub131-2025
+  claim: 'Wind und Strom: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text 2026-12-08 gegen die Ausgabe
+    2025 neu gefasst'
+  locator: Abschn. 17.12, S. 427
+  certainty: likely
+  sections:
+  - sec-05-03-wind-und-strom
+- id: bel-0028
+  src: src-nga-pub131-2025
+  claim: 'Verkehrsregeln: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text 2026-12-08 gegen die Ausgabe
+    2025 neu gefasst'
+  locator: Abschn. 17.12, S. 429–430
+  certainty: likely
+  sections:
+  - sec-05-04-verkehrsregeln-stand-2011
+- id: bel-0029
+  src: src-nga-pub131-2025
+  claim: 'Ankern und Gefahren: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text 2026-12-08 gegen die
+    Ausgabe 2025 neu gefasst'
+  locator: Abschn. 17.12, S. 430–431
+  certainty: likely
+  sections:
+  - sec-05-05-ankern-und-gefahren
+- id: bel-0030
+  src: src-nga-pub131-2025
+  claim: 'Santo Spirito und Giovinazzo: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text 2026-12-08
+    gegen die Ausgabe 2025 neu gefasst'
+  locator: Abschn. 17.13, S. 431, 17.14, S. 431
+  certainty: likely
+  sections:
+  - sec-06-01-santo-spirito-und-giovinazzo
+- id: bel-0031
+  src: src-nga-pub113-2025-11
+  claim: 'Santo Spirito und Giovinazzo: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10936, 10940, 10944
+  certainty: confirmed
+  sections:
+  - sec-06-01-santo-spirito-und-giovinazzo
+- id: bel-0032
+  src: src-nga-pub131-2025
+  claim: 'Molfetta: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text 2026-12-08 gegen die Ausgabe
+    2025 neu gefasst'
+  locator: Abschn. 17.14, S. 431
+  certainty: likely
+  sections:
+  - sec-06-02-molfetta
+- id: bel-0033
+  src: src-nga-pub113-2025-11
+  claim: 'Molfetta: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10952, 10956, 10960, 10964
+  certainty: confirmed
+  sections:
+  - sec-06-02-molfetta
+- id: bel-0034
+  src: src-nga-pub131-2025
+  claim: 'Bisceglie: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text 2026-12-08 gegen die Ausgabe
+    2025 neu gefasst'
+  locator: Abschn. 17.15, S. 431–432
+  certainty: likely
+  sections:
+  - sec-06-03-bisceglie
+- id: bel-0035
+  src: src-nga-pub113-2025-11
+  claim: 'Bisceglie: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10968
+  certainty: confirmed
+  sections:
+  - sec-06-03-bisceglie
+- id: bel-0036
+  src: src-nga-pub131-2025
+  claim: 'Trani: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text 2026-12-08 gegen die Ausgabe 2025
+    neu gefasst'
+  locator: Abschn. 17.15, 17.16, S. 432
+  certainty: likely
+  sections:
+  - sec-06-04-trani
+- id: bel-0037
+  src: src-nga-pub113-2025-11
+  claim: 'Trani: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10972, 10976, 10980
+  certainty: confirmed
+  sections:
+  - sec-06-04-trani
+- id: bel-0038
+  src: src-nga-pub131-2025
+  claim: 'Barletta: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text 2026-12-08 gegen die Ausgabe
+    2025 neu gefasst'
+  locator: Abschn. 17.17, S. 432–433
+  certainty: likely
+  sections:
+  - sec-06-05-barletta
+- id: bel-0039
+  src: src-nga-pub113-2025-11
+  claim: 'Barletta: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 10984, 10988, 10996
+  certainty: confirmed
+  sections:
+  - sec-06-05-barletta
+- id: bel-0040
+  src: src-nga-pub131-2025
+  claim: 'Golfo di Manfredonia: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text 2026-12-08 gegen
+    die Ausgabe 2025 neu gefasst'
+  locator: Abschn. 17.18, S. 433, 17.21
+  certainty: likely
+  sections:
+  - sec-07-01-golfo-di-manfredonia
+- id: bel-0041
+  src: src-nga-pub131-2025
+  claim: 'Margherita di Savoia bis Zapponeta: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text 2026-12-08
+    gegen die Ausgabe 2025 neu gefasst'
+  locator: Abschn. 17.19, S. 433, 17.20, S. 434
+  certainty: likely
+  sections:
+  - sec-07-02-margherita-di-savoia-bis-zapponeta
+- id: bel-0042
+  src: src-nga-pub113-2025-11
+  claim: 'Margherita di Savoia bis Zapponeta: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 11000, 11004
+  certainty: confirmed
+  sections:
+  - sec-07-02-margherita-di-savoia-bis-zapponeta
+- id: bel-0043
+  src: src-nga-pub131-2025
+  claim: 'Manfredonia: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text 2026-12-08 gegen die Ausgabe
+    2025 neu gefasst'
+  locator: Abschn. 17.20, S. 433–434
+  certainty: likely
+  sections:
+  - sec-07-03-manfredonia
+- id: bel-0044
+  src: src-nga-pub113-2025-11
+  claim: 'Manfredonia: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 11012, 11016, 11020, 11024, 11028
+  certainty: confirmed
+  sections:
+  - sec-07-03-manfredonia
+- id: bel-0045
+  src: src-nga-pub131-2025
+  claim: 'Manfredonia bis Testa del Gargano: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts, Text 2026-12-08
+    gegen die Ausgabe 2025 neu gefasst'
+  locator: Abschn. 17.21, S. 434
+  certainty: likely
+  sections:
+  - sec-07-04-manfredonia-bis-testa-del-gargano
+- id: bel-0046
+  src: src-nga-pub113-2025-11
+  claim: 'Manfredonia bis Testa del Gargano: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 11032, 11036
+  certainty: confirmed
+  sections:
+  - sec-07-04-manfredonia-bis-testa-del-gargano

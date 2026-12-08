@@ -2,11 +2,11 @@
 id: sec-06-02-molfetta
 number: '6.2'
 title: Molfetta
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 6.2 Molfetta
@@ -17,7 +17,7 @@ Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
 
 ## Kurzbeschreibung
 
-Molfetta, Trani, Barletta, Margherita di Savoia.
+Hafen Molfetta: Landmarken und Feuer, Tiefen, Regeln, Ankerplätze und Gefahren.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,10 +25,28 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 17.14, S. 431. Zahlen, Wind- und Funkangaben: 7 von 11 in der Quelle bestätigt; 4 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
+**Initialisierung 08.12.2026:** Abschnitt nach Themen am Ort gegliedert und neu gefasst. Nach Pub. 131 (2025) 17.14, S. 431 ergänzt: Kais 475 m mit 3,4 bis 7 m, Lotsenpflicht ab 500 BRZ, zehn Ankerplätze F1 bis F10, geringere Tiefen als in der Karte (2020). Die Suche nach Sprengkörpern in den Hafenbecken steht im Seehandbuch mit Stand 2010; im Lesetext mit diesem Stand belassen. Feuer nach Pub. 113 (Nov. 2025) Nr. 10952 (Molfetta, Iso.W. 6s, Feuerhöhe 22 m, 16 sm), 10956 (Molo Foraneo, Fl.R. 5s, 12 m, 7 sm), 10960 (abgesetzter Wellenbrecher, Fl.G. 5s, 13 m, 7 sm), 10964 (Molo Pennello, F.G., 5 m, 4 sm); in der Liste teils unter BRINDISI geführt. Quellenmarker entfernt. Keine Freigabe.
+
 ## Manuskript
 
-Der kleine Hafen Molfetta (41°12'N, 16°36'E), 4 sm WNW von Giovinazzo, wird von zwei Molen und einem abgesetzten Wellenbrecher gebildet, der ihn gegen N- und NW-Wind schützt. Von weitem wirkt die Stadt eindrucksvoll; 0,6 sm westlich steht einzeln eine auffällige Kirche mit Glockenturm am Ufer, nahe der Wurzel der Ostmole die Doppeltürme des Priesterseminars und ein Leuchtfeuer auf einem weißen achteckigen, 18 m hohen Turm. [@src-nga-pub131-2025, Abschn. 17.14, S. 431]
+### Molfetta
 
-- In der Hafeneinfahrt gilt nach der Vorlage eine Höchstgeschwindigkeit von 3 kn; zum Ankern ist eine Erlaubnis über UKW-Kanal 16 nötig, der Hafen hört UKW-Kanal 14 und 16 (Stand 2011).
-- Sicherer Ankergrund 1,5 sm NW des Wellenbrechers; Molenköpfe frei halten.
-- 7,1 sm NO von Molfetta liegt nicht explodierte Munition am Grund; 2010 wurde in den Hafenbecken nach Sprengkörpern gesucht. 3,5 sm NO der Einfahrt liegt ein Fischereiverbotsgebiet, 4,3 sm N ein historisches Wrack mit Sperrkreis.
+Der kleine Hafen Molfetta (41°12'N, 16°36'E), 4 sm WNW von Giovinazzo, wird von zwei Molen und einem abgesetzten Wellenbrecher nordwestlich der Einfahrt gebildet, der gegen Wind aus N und NW schützt. Er dient vor allem Massengutschiffen.
+
+#### Landmarken und Feuer
+
+Von weitem wirkt die Stadt stattlich. 0,6 sm westlich steht einzeln eine auffällige Kirche mit Glockenturm am Ufer; nahe der Wurzel der Ostmole fallen die Doppeltürme des Priesterseminars auf. Dort steht auch das Leuchtfeuer auf einem weißen, achteckigen, 18 m hohen Turm mit Iso W 6s, Feuerhöhe 22 m, Tragweite 16 sm. Der Kopf des Molo Foraneo zeigt Fl R 5s, der Kopf des abgesetzten Wellenbrechers Fl G 5s, Tragweite jeweils 7 sm, der Molo Pennello F G (alle Stand 2025).
+
+#### Tiefen und Regeln
+
+Die Handelskais sind zusammen 475 m lang und haben 3,4 bis 7 m Wassertiefe. 2020 wurden geringere Tiefen als in der Karte gemeldet; aktuelle Angaben gibt das Hafenamt. Für Fahrzeuge ab 500 BRZ (Bruttoraumzahl) besteht Lotsenpflicht. In der Einfahrt und im Hafen sind höchstens 3 kn erlaubt. Das Hafenamt hört UKW-Kanal 14 und 16; eine Ankererlaubnis holt man über Kanal 16 ein.
+
+#### Ankern
+
+Sicher ankert man 1,5 sm NW des Wellenbrechers; dort sind zehn Ankerplätze F1 bis F10 ausgewiesen. Die Köpfe der Molen und des Wellenbrechers frei halten.
+
+#### Gefahren
+
+7,1 sm NE von Molfetta liegt nicht explodierte Munition am Grund. Mit Stand 2010 wurde in den inneren und äußeren Hafenbecken nach Sprengkörpern gesucht. Etwa 3,5 sm NE der Einfahrt liegt ein Fischereiverbotsgebiet, 4,3 sm nördlich ein historisches Wrack mit kreisförmigem Sperrgebiet; beide zeigt die Seekarte.
+
+Für Liegeplätze von Yachten und die Versorgung liegen für diesen Stand keine belegten Angaben vor.

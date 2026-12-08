@@ -727,3 +727,164 @@ entries:
   by: chat
   commit: 284072facac7d8405d43dfeca0a7f485255af415
   note: 'Für die ausdrücklich beauftragte Einarbeitung der Nachrecherche vom 08.12.2026 wieder geöffnet (Peter, Projekt-Thread 08.12.2026: „Einarbeiten“); keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-01-01-ueberblick
+  at: '2026-12-08T21:58:13.847989+00:00'
+  by: chat
+  commit: 9f916ebb408ec142d211aa7f998ad8a6d668e62f
+  note: 'Für die Initialisierung (INITIAL-Issue #1313, Auftrag Peter im Projekt-Thread 08.12.2026: „Apulien bitte“) wieder geöffnet; keine fachliche Prüfung beim Abschluss im Testlauf 04.12.2026, daher nicht gültig. Keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-01-02-capo-santa-maria-di-leuca
+  at: '2026-12-08T21:58:13.847989+00:00'
+  by: chat
+  commit: 9f916ebb408ec142d211aa7f998ad8a6d668e62f
+  note: 'Für die Initialisierung (INITIAL-Issue #1313, Auftrag Peter im Projekt-Thread 08.12.2026: „Apulien bitte“) wieder geöffnet; keine fachliche Prüfung beim Abschluss im Testlauf 04.12.2026, daher nicht gültig. Keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-02-01-capo-d-otranto
+  at: '2026-12-08T21:58:13.847989+00:00'
+  by: chat
+  commit: 9f916ebb408ec142d211aa7f998ad8a6d668e62f
+  note: 'Für die Initialisierung (INITIAL-Issue #1313, Auftrag Peter im Projekt-Thread 08.12.2026: „Apulien bitte“) wieder geöffnet; keine fachliche Prüfung beim Abschluss im Testlauf 04.12.2026, daher nicht gültig. Keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-02-02-porto-di-otranto
+  at: '2026-12-08T21:58:13.847989+00:00'
+  by: chat
+  commit: 9f916ebb408ec142d211aa7f998ad8a6d668e62f
+  note: 'Für die Initialisierung (INITIAL-Issue #1313, Auftrag Peter im Projekt-Thread 08.12.2026: „Apulien bitte“) wieder geöffnet; keine fachliche Prüfung beim Abschluss im Testlauf 04.12.2026, daher nicht gültig. Keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-02-03-baia-di-alimini-bis-punta-san-cataldo
+  at: '2026-12-08T21:58:13.847989+00:00'
+  by: chat
+  commit: 9f916ebb408ec142d211aa7f998ad8a6d668e62f
+  note: 'Für die Initialisierung (INITIAL-Issue #1313, Auftrag Peter im Projekt-Thread 08.12.2026: „Apulien bitte“) wieder geöffnet; keine fachliche Prüfung beim Abschluss im Testlauf 04.12.2026, daher nicht gültig. Keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-03-01-kueste-vor-brindisi
+  at: '2026-12-08T21:58:13.847989+00:00'
+  by: chat
+  commit: 9f916ebb408ec142d211aa7f998ad8a6d668e62f
+  note: 'Für die Initialisierung (INITIAL-Issue #1313, Auftrag Peter im Projekt-Thread 08.12.2026: „Apulien bitte“) wieder geöffnet; keine fachliche Prüfung beim Abschluss im Testlauf 04.12.2026, daher nicht gültig. Keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-03-02-capo-cavallo
+  at: '2026-12-08T21:58:13.847989+00:00'
+  by: chat
+  commit: 9f916ebb408ec142d211aa7f998ad8a6d668e62f
+  note: 'Für die Initialisierung (INITIAL-Issue #1313, Auftrag Peter im Projekt-Thread 08.12.2026: „Apulien bitte“) wieder geöffnet; keine fachliche Prüfung beim Abschluss im Testlauf 04.12.2026, daher nicht gültig. Keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-03-03-porto-di-brindisi
+  at: '2026-12-08T21:58:13.847989+00:00'
+  by: chat
+  commit: 9f916ebb408ec142d211aa7f998ad8a6d668e62f
+  note: 'Für die Initialisierung (INITIAL-Issue #1313, Auftrag Peter im Projekt-Thread 08.12.2026: „Apulien bitte“) wieder geöffnet; keine fachliche Prüfung beim Abschluss im Testlauf 04.12.2026, daher nicht gültig. Keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-04-01-torre-canne-und-villanova
+  at: '2026-12-08T21:58:13.847989+00:00'
+  by: chat
+  commit: 9f916ebb408ec142d211aa7f998ad8a6d668e62f
+  note: 'Für die Initialisierung (INITIAL-Issue #1313, Auftrag Peter im Projekt-Thread 08.12.2026: „Apulien bitte“) wieder geöffnet; keine fachliche Prüfung beim Abschluss im Testlauf 04.12.2026, daher nicht gültig. Keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-04-03-polignano-a-mare
+  at: '2026-12-08T21:58:13.847989+00:00'
+  by: chat
+  commit: 9f916ebb408ec142d211aa7f998ad8a6d668e62f
+  note: 'Für die Initialisierung (INITIAL-Issue #1313, Auftrag Peter im Projekt-Thread 08.12.2026: „Apulien bitte“) wieder geöffnet; keine fachliche Prüfung beim Abschluss im Testlauf 04.12.2026, daher nicht gültig. Keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-04-04-mola-di-bari
+  at: '2026-12-08T21:58:13.847989+00:00'
+  by: chat
+  commit: 9f916ebb408ec142d211aa7f998ad8a6d668e62f
+  note: 'Für die Initialisierung (INITIAL-Issue #1313, Auftrag Peter im Projekt-Thread 08.12.2026: „Apulien bitte“) wieder geöffnet; keine fachliche Prüfung beim Abschluss im Testlauf 04.12.2026, daher nicht gültig. Keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-05-01-ueberblick
+  at: '2026-12-08T21:58:13.847989+00:00'
+  by: chat
+  commit: 9f916ebb408ec142d211aa7f998ad8a6d668e62f
+  note: 'Für die Initialisierung (INITIAL-Issue #1313, Auftrag Peter im Projekt-Thread 08.12.2026: „Apulien bitte“) wieder geöffnet; keine fachliche Prüfung beim Abschluss im Testlauf 04.12.2026, daher nicht gültig. Keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-05-02-ansteuerung
+  at: '2026-12-08T21:58:13.847989+00:00'
+  by: chat
+  commit: 9f916ebb408ec142d211aa7f998ad8a6d668e62f
+  note: 'Für die Initialisierung (INITIAL-Issue #1313, Auftrag Peter im Projekt-Thread 08.12.2026: „Apulien bitte“) wieder geöffnet; keine fachliche Prüfung beim Abschluss im Testlauf 04.12.2026, daher nicht gültig. Keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-05-03-wind-und-strom
+  at: '2026-12-08T21:58:13.847989+00:00'
+  by: chat
+  commit: 9f916ebb408ec142d211aa7f998ad8a6d668e62f
+  note: 'Für die Initialisierung (INITIAL-Issue #1313, Auftrag Peter im Projekt-Thread 08.12.2026: „Apulien bitte“) wieder geöffnet; keine fachliche Prüfung beim Abschluss im Testlauf 04.12.2026, daher nicht gültig. Keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-05-04-verkehrsregeln-stand-2011
+  at: '2026-12-08T21:58:13.847989+00:00'
+  by: chat
+  commit: 9f916ebb408ec142d211aa7f998ad8a6d668e62f
+  note: 'Für die Initialisierung (INITIAL-Issue #1313, Auftrag Peter im Projekt-Thread 08.12.2026: „Apulien bitte“) wieder geöffnet; keine fachliche Prüfung beim Abschluss im Testlauf 04.12.2026, daher nicht gültig. Keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-05-05-ankern-und-gefahren
+  at: '2026-12-08T21:58:13.847989+00:00'
+  by: chat
+  commit: 9f916ebb408ec142d211aa7f998ad8a6d668e62f
+  note: 'Für die Initialisierung (INITIAL-Issue #1313, Auftrag Peter im Projekt-Thread 08.12.2026: „Apulien bitte“) wieder geöffnet; keine fachliche Prüfung beim Abschluss im Testlauf 04.12.2026, daher nicht gültig. Keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-06-01-santo-spirito-und-giovinazzo
+  at: '2026-12-08T21:58:13.847989+00:00'
+  by: chat
+  commit: 9f916ebb408ec142d211aa7f998ad8a6d668e62f
+  note: 'Für die Initialisierung (INITIAL-Issue #1313, Auftrag Peter im Projekt-Thread 08.12.2026: „Apulien bitte“) wieder geöffnet; keine fachliche Prüfung beim Abschluss im Testlauf 04.12.2026, daher nicht gültig. Keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-06-02-molfetta
+  at: '2026-12-08T21:58:13.847989+00:00'
+  by: chat
+  commit: 9f916ebb408ec142d211aa7f998ad8a6d668e62f
+  note: 'Für die Initialisierung (INITIAL-Issue #1313, Auftrag Peter im Projekt-Thread 08.12.2026: „Apulien bitte“) wieder geöffnet; keine fachliche Prüfung beim Abschluss im Testlauf 04.12.2026, daher nicht gültig. Keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-06-03-bisceglie
+  at: '2026-12-08T21:58:13.847989+00:00'
+  by: chat
+  commit: 9f916ebb408ec142d211aa7f998ad8a6d668e62f
+  note: 'Für die Initialisierung (INITIAL-Issue #1313, Auftrag Peter im Projekt-Thread 08.12.2026: „Apulien bitte“) wieder geöffnet; keine fachliche Prüfung beim Abschluss im Testlauf 04.12.2026, daher nicht gültig. Keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-07-01-golfo-di-manfredonia
+  at: '2026-12-08T21:58:13.847989+00:00'
+  by: chat
+  commit: 9f916ebb408ec142d211aa7f998ad8a6d668e62f
+  note: 'Für die Initialisierung (INITIAL-Issue #1313, Auftrag Peter im Projekt-Thread 08.12.2026: „Apulien bitte“) wieder geöffnet; keine fachliche Prüfung beim Abschluss im Testlauf 04.12.2026, daher nicht gültig. Keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-07-02-margherita-di-savoia-bis-zapponeta
+  at: '2026-12-08T21:58:13.847989+00:00'
+  by: chat
+  commit: 9f916ebb408ec142d211aa7f998ad8a6d668e62f
+  note: 'Für die Initialisierung (INITIAL-Issue #1313, Auftrag Peter im Projekt-Thread 08.12.2026: „Apulien bitte“) wieder geöffnet; keine fachliche Prüfung beim Abschluss im Testlauf 04.12.2026, daher nicht gültig. Keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-07-03-manfredonia
+  at: '2026-12-08T21:58:13.847989+00:00'
+  by: chat
+  commit: 9f916ebb408ec142d211aa7f998ad8a6d668e62f
+  note: 'Für die Initialisierung (INITIAL-Issue #1313, Auftrag Peter im Projekt-Thread 08.12.2026: „Apulien bitte“) wieder geöffnet; keine fachliche Prüfung beim Abschluss im Testlauf 04.12.2026, daher nicht gültig. Keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-07-04-manfredonia-bis-testa-del-gargano
+  at: '2026-12-08T21:58:13.847989+00:00'
+  by: chat
+  commit: 9f916ebb408ec142d211aa7f998ad8a6d668e62f
+  note: 'Für die Initialisierung (INITIAL-Issue #1313, Auftrag Peter im Projekt-Thread 08.12.2026: „Apulien bitte“) wieder geöffnet; keine fachliche Prüfung beim Abschluss im Testlauf 04.12.2026, daher nicht gültig. Keine neue Abschlussfreigabe.'

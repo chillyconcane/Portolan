@@ -17,7 +17,7 @@ Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
 
 ## Kurzbeschreibung
 
-Molfetta, Trani, Barletta, Margherita di Savoia.
+Hafen Trani: Lage, Zugang, Feuer, Reede und Castel del Monte als Landmarke.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,11 +27,22 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachrecherche 08.12.2026:** Das Anker-, Halte- und Fischereiverbot bis 1,5 sm N der Einfahrt, die Wracks 2,2 sm N und 4,2 sm ONO (20 m) und das Seekabel in der Einfahrt gehören nach Pub. 131 (2025), 17.17, S. 433 zu Barletta; dorthin verschoben. Für Trani nennt 17.16, S. 432 das Wrack 41°17,9'N, 16°29,9'E mit 0,5-sm-Sperrgebiet und UKW 14 oder 16. Bericht: `research/nachrecherche-adria-west-2026-12-08.md` (#1256).
 
+**Initialisierung 08.12.2026:** Abschnitt neu gefasst. Das Wrack 41°17,9'N, 16°29,9'E steht in Pub. 131 (2025) unter 17.15 (Küste Bisceglie–Trani) und ist jetzt dort (6.3) beschrieben; es liegt rund 3,5 sm östlich von Trani. Feuer nach Pub. 113 (Nov. 2025) Nr. 10972 (Molo Sant'Antonio, F.R., 8 m, 3 sm), 10976 (Molo Sant'Antonio, Kopf, Fl.W. 5s, 9 m, 12 sm), 10980 (Braccio di San Nicola, L.Fl.G. 5s, 11 m, 8 sm). Belege: Pub. 131 (2025) 17.16, S. 432. Quellenmarker entfernt. Keine Freigabe.
+
 ## Manuskript
 
-Der Porto di Trani (41°17'N, 16°25'E) ist eine natürliche Bucht von etwa 300 m Durchmesser, durch drei Wellenbrecher geschützt, vor allem für Küstenschiffe, Yachten und Fischer, bis 60 m Länge und 4,3 m Tiefgang. Der Hafen versandet. Die Stadt umgibt ihn mit niedrigen, hellen, eng gedrängten Häusern, einer auffälligen Kathedrale mit spitzem Campanile und einer Burg. [@src-nga-pub131-2025, Abschn. 17.16, S. 432]
+### Porto di Trani
 
-- Vor dem Hafen guter Ankergrund, bei Wind und See aus NO nicht zu empfehlen.
-- Um ein Wrack in 41°17,9'N, 16°29,9'E ist ein Gebiet von 0,5 sm gesperrt.
-- Der Hafen hört UKW-Kanal 14 oder 16 ab. [@src-nga-pub131-2025, Abschn. 17.16, S. 432]
-- Castel del Monte (41°05'N, 16°16'E), 540 m, 13,5 sm SSW, ist von See aus sehr auffällig.
+Der Hafen von Trani (41°17'N, 16°25'E) ist eine natürliche Bucht von etwa 300 m Durchmesser, die drei Wellenbrecher schützen. Ihn nutzen vor allem Küstenschiffe, Yachten und Fischer. Einlaufen können Fahrzeuge bis 60 m Länge und 4,3 m Tiefgang. Der Hafen versandet. Er ist über UKW-Kanal 14 oder 16 zu erreichen.
+
+Die Stadt umgibt den Hafen mit niedrigen, hellen, eng stehenden Häusern. Auffällig sind die Kathedrale mit spitzem Campanile und eine Burg mit Türmen und Bögen. Der Kopf des Molo Sant'Antonio zeigt Fl W 5s, Feuerhöhe 9 m, Tragweite 12 sm, der Braccio di San Nicola L Fl G 5s, Feuerhöhe 11 m, Tragweite 8 sm (Stand 2025).
+
+Vor dem Hafen hält der Anker gut. Bei Wind und Seegang aus dem Nordostquadranten ist die Reede nicht zu empfehlen.
+
+Für Liegeplätze von Yachten und die Versorgung liegen für diesen Stand keine belegten Angaben vor.
+
+### Castel del Monte
+
+Castel del Monte (41°05'N, 16°16'E) auf einer 540 m hohen Kuppe, 13,5 sm SSW von Trani, ist der höchste Punkt der Umgebung und von See aus sehr auffällig.
+
+Von Trani bis Barletta ist die Küste niedrig und sandig.
