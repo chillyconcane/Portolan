@@ -4,7 +4,7 @@ Datum: 08.12.2026. Ausgangscommit: 4d5123c7 (`buch/test-albanien`). Umfang: alle
 
 ## Gesamtstand
 
-Ortsbezogen gegliedert, eigenständig neu gefasst und fachlich gegen Seehandbuch, Feuerverzeichnis 2025 sowie Behörden- und Betreiberseiten abgeglichen. **Nicht veröffentlichungsfertig:** nach der Nachrecherche (zweiter Durchgang, unten) bleiben drei wesentliche und weitere mittlere und geringe Befundgruppen offen (Liste unten, maschinenlesbar in `initialisierung-albanien-2026-12-08.yml`). Alle Abschnitte stehen auf `revision`, der neue Abschnitt 9.4 auf `writing`; keine neue Abschnitts-, Kapitel- oder Bildfreigabe.
+Ortsbezogen gegliedert, eigenständig neu gefasst und fachlich gegen Seehandbuch, Feuerverzeichnis 2025 sowie Behörden- und Betreiberseiten abgeglichen. **Nicht veröffentlichungsfertig:** nach der Nachrecherche (zweiter und dritter Durchgang, unten) bleiben zwei wesentliche und weitere mittlere und geringe Befundgruppen offen (Liste unten, maschinenlesbar in `initialisierung-albanien-2026-12-08.yml`). Alle Abschnitte stehen auf `revision`, der neue Abschnitt 9.4 auf `writing`; keine neue Abschnitts-, Kapitel- oder Bildfreigabe.
 
 ## Arbeitsfolge
 
@@ -49,10 +49,10 @@ Bildobjekte der Pub. 132, PDF-S. 143–153, mit PyMuPDF geprüft: vier Bildobjek
 
 Abschnittszahl und Befundgruppen getrennt; gemeinsame Hinweise einmal gezählt.
 
-1. **Wesentlich, offen (3):** Yachtliegeplätze Shëngjin, Durrës, Vlorë, Sarandë (b-002); Himarë Hafendaten und Riviera-Buchten (b-004); Lage der Kernzone und Geltung der Zonenregeln im Meeresnationalpark Karaburun-Sazan (b-008). Alle drei sind mit veröffentlichten Quellen nicht weiter lösbar und brauchen eine Anfrage bei Agent, Hafenkapitanat oder Schutzgebietsverwaltung.
+1. **Wesentlich, offen (2):** Himarë Hafendaten und Riviera-Buchten (b-004); Lage der Kernzone und Geltung der Zonenregeln im Meeresnationalpark Karaburun-Sazan (b-008). Beide sind mit veröffentlichten Quellen nicht weiter lösbar und brauchen eine Anfrage bei Agent, Hafenkapitanat oder Schutzgebietsverwaltung.
 2. **Wesentlich, erledigt (3):** Shëngjin Tarif und Richtfeuerlinie (b-003), Lotsenpflicht für Sportboote (b-005), Einreiseverfahren (b-006).
-3. **Mittel (11):** Marina Orikum, Tiefen in Einfahrt und Becken (b-001, nach Hinweis von Peter aus Hafenverzeichnissen ergänzt und herabgestuft); Einklarierungshäfen und Durchführungsbeschluss (b-023), Kosten (b-007), Schutzgebietsregeln Karavasta, Vjosë-Nartë, Butrint (b-009), Bojana (b-010), Seman (b-011), Kep i Lagit (b-013), Feuer Sarandë (b-017), 20 Positionslücken (b-019), Bilder (b-020), Satz und Drucklayout (b-021).
-4. **Gering (6):** Rodonit-Höhe (b-012), Sazan (b-014), Wellenbrecherfeuer Vlorë (b-015), Nr. 14370 (b-016), Inseln von Ksamil (b-018), bandübergreifende Hinweise (b-022).
+3. **Mittel (13):** Yachtliegeplätze, nach Seglerberichten gefüllt, amtlich offen (b-002, herabgestuft); militärische Sperrgebiete nach Blauwasser an Ankerplätzen Porto Palermo und Kep i Palit (b-024); Marina Orikum, Tiefen in Einfahrt und Becken (b-001, nach Hinweis von Peter aus Hafenverzeichnissen ergänzt und herabgestuft); Einklarierungshäfen und Durchführungsbeschluss (b-023), Kosten (b-007), Schutzgebietsregeln Karavasta, Vjosë-Nartë, Butrint (b-009), Bojana (b-010), Seman (b-011), Kep i Lagit (b-013), Feuer Sarandë (b-017), 20 Positionslücken (b-019), Bilder (b-020), Satz und Drucklayout (b-021).
+4. **Gering (7):** UKW-Kanal 12 Shëngjin und Vlorë nur nach Seglerberichten (b-025); Rodonit-Höhe (b-012), Sazan (b-014), Wellenbrecherfeuer Vlorë (b-015), Nr. 14370 (b-016), Inseln von Ksamil (b-018), bandübergreifende Hinweise (b-022).
 5. **Bandübergreifend:** EU-Grundlagen (`banduebergreifende-nachpruefungen.yml`, b-001) betroffen, Fachstatus offen. Bojana-Position kann Band 7 betreffen; Grundlagenband Adria Ost 8.4 ohne Gesetz 127/2020. Zentrale Vormerkung in `research/nachpruefungen.yml` auf `main` noch anzulegen.
 
 ## Nachrecherche der wesentlichen Befunde (zweiter Durchgang)
@@ -67,6 +67,22 @@ Auf Peters Entscheidung vom 08.12.2026 die sieben wesentlichen Befunde mit amtli
 - **Marina Orikum (b-001):** auf Peters Hinweis UKW 15, Größengrenzen und Lage aus ADAC Skipper und Navily ergänzt; nur Tiefen offen, auf mittel herabgestuft.
 - **Himarë (b-004), offen:** keine neue amtliche oder Betreiberangabe.
 - Neue Quellen: `src-law-al-43-2020`, `src-reg-al-pilotim-2024`, `src-vkm-al-59-2022`, `src-doc-konsultim-371-karaburun`, `src-web-akzm-gov-karaburun`, `src-web-apd-tarifat-2021`, `src-web-durresyachtsmarina`.
+
+## Revierquellen nach Peters Hinweis (dritter Durchgang)
+
+Peter hat am 08.12.2026 eine Zusammenstellung mit Revierquellen geschickt. Im Browser gelesen und als Verzeichnis- oder Berichtsangaben gekennzeichnet eingearbeitet; Quelle jeweils mit übergeordneter Ebene (Herausgeber, Website) in `sources/sources.yml`:
+
+- **Verwaltungsplan Sazan** (Pere Tomàs-Vives für das Conservatoire du littoral, Januar 2015; veröffentlicht von der Nationalen Küstenagentur, bregdeti.gov.al): Militärgebiet, Zugang nur mit Genehmigung von Verteidigungsministerium und Grenzpolizei, Munition in Stollen. Keine Seeregeln, b-008 bleibt offen. → 7.2
+- **Revierinfo Albanien** (Deutscher Segler-Verband, Abteilung Fahrten- und Freizeitsegeln, Stand März 2026): vier Einreisehäfen ohne Himarë, Agent 50–100 €, Sazan teilweise gesperrt. → 1.1, 7.2
+- **Segelrevier Albanien** (ADAC Skipper, Revierseiten): vier Einreisehäfen, Unterlagen. → 1.1
+- **Segeln in Albanien – Revierinformation** (Wolfgang Siebenhandl, Blauwasser.de, 10.10.2025): Cristian Marina Durrës, vier militärische Sperrgebiete, Fischfarmen, Kanal Butrint, Tagesbesuch Sazan. → 1.1, 3.3, 4.2, 6.3, 7.2, 8.2, 9.4; neuer Befund b-024
+- **Albania cruising guide** (noforeignland, Nutzerbewertungen, 06.06.2026): Agent nötig, Orikum ohne eigene Abfertigung, Nordküste, Vlorë, Sarandë, Porto Palermo, Butrint. → 1.1, 4.2, 6.2, 6.3, 8.2, 9.3, 9.4
+- **Marinas in Albania** (The Vanabond Tales, Reiseblog, 2023, aktualisiert 18.11.2024): UKW-Kanäle, Durrës, Vlorë, Sarandë. → 2.3, 6.2, 9.3; b-025
+- **Albania, Country specific advice** (Royal Yachting Association, Boating abroad): bestätigt die bisherige Fassung von 1.1.
+- **Presse und Verbände zu Sazan und Vjosë-Nartë:** Euronews (Simon Ormiston, 08.06.2026), AFP über The Times of Israel (03.06.2026), EuroNatur (Pressemitteilung 11.05.2026). → 5.2, 7.2
+- **Forum albanien.ch, Thread „Sperrgebiete in Albanien“** (Beobachtung): Marineanlage Porto Palermo 2022. → 8.2
+- Nicht gelesen: yachting-pages, emysmarine, sailscanner.ai, albania-destination.com (Zusammenstellung ohne Zusatznutzen gegenüber den gelesenen Quellen); tagesschau.de nur in Peters Zusammenstellung, Fakten aus Euronews und AFP belegt.
+- Abweichungen in Peters Zusammenstellung: Durrës UKW 16/17 entspricht dem Buch (Hafen 15/16, Lotsen 11/13/17 nach Pub. 132); „Ankern nördlich von Vlorë weitgehend eingeschränkt“ nur als Seglerbericht übernommen; Kernzonen-Sperrung für Höhlen und Angelverbot im ganzen Park nur aus Wikipedia, nicht übernommen.
 
 ## Ausgeführte Prüfungen
 

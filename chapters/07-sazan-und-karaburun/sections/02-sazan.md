@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Feuerabgleich 08.12.2026:** Feuer Nr. 14328, 14332, 14336 und 14337 gegen Pub. 113, November 2025; Bauwerk des Nordfeuers berichtigt.
 
+**Nachrecherche 08.12.2026:** Revierquellen nach Hinweis von Peter (08.12.2026) im Browser gelesen: DSV-Revierinfo (März 2026), Blauwasser (Oktober 2025), noforeignland (Juni 2026), Seglerbericht Vanabond Tales (2024), Sazan-Verwaltungsplan der Küstenagentur (2015), Euronews, AFP, EuroNatur; als Verzeichnis- oder Berichtsangaben eingearbeitet.
+
 ## Manuskript
 
 ### Die Insel
@@ -44,3 +46,9 @@ Porto San Nicolo (Shën Nikollë, auch Sazan Port) ist ein kleiner, verfallener 
 ### Sperrgebiet
 
 Ein Sperrgebiet umgibt Sazan; seine Grenzen zeigt die Seekarte. Die Gewässer gehören zum Meeresnationalpark Karaburun-Sazan (siehe 7.1). Vor dem Befahren und vor dem Anlaufen von Porto San Nicolo die Erlaubnis der örtlichen Behörden einholen. Um Sazan liegen Munitionsreste, die nicht vollständig geräumt sind (siehe Grundlagenband, Kapitel 8); hier keinesfalls ankern.
+
+Nach dem Verwaltungsplan für die Insel, den die Nationale Küstenagentur veröffentlicht (Januar 2015), ist Sazan Militärgebiet des Verteidigungsministeriums. Betreten darf man die Insel nur mit Genehmigung des Ministeriums und der Grenzpolizei; in Stollen liegt nicht explodierte Munition. Die Angaben der Segler weichen voneinander ab. Die Revierinformation des Segler-Verbands (März 2026) nennt die Insel teilweise militärisches Sperrgebiet, in dem Ankern und Landgang verboten sind und die Durchfahrt eingeschränkt sein kann. Das Yachtportal Blauwasser (Oktober 2025) nennt nur den Westteil des Hafens als Sperrgebiet und berichtet, dass man seit einigen Jahren bei Tag anlegen und an Land gehen darf. Bis eine Behörde das bestätigt, gilt die Erlaubnispflicht.
+
+### Hotelprojekt
+
+Auf Sazan ist ein Luxusresort mit Hotels, Villen, Wohnungen und einer Marina geplant; hinter dem Projekt steht die Investmentgesellschaft Affinity Partners von Jared Kushner (Euronews, 08.06.2026). Gegen das Projekt gab es im Juni 2026 Proteste, und die Sonderstaatsanwaltschaft gegen Korruption ermittelt zum Erwerb der Grundstücke (Agence France-Presse, 03.06.2026). Ob und wann sich Sperrgebiet und Zugang dadurch ändern, ist nicht bekannt.

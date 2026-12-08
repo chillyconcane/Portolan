@@ -29,8 +29,10 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Feuerabgleich 08.12.2026:** Feuer Kep i Palit (14300) gegen Pub. 113, November 2025.
 
+**Nachrecherche 08.12.2026:** Revierquellen nach Hinweis von Peter (08.12.2026) im Browser gelesen: DSV-Revierinfo (März 2026), Blauwasser (Oktober 2025), noforeignland (Juni 2026), Seglerbericht Vanabond Tales (2024), Sazan-Verwaltungsplan der Küstenagentur (2015), Euronews, AFP, EuroNatur; als Verzeichnis- oder Berichtsangaben eingearbeitet.
+
 ## Manuskript
 
 Kep i Palit (41°25'N, 19°23'E), 73 m hoch, ist das Nordwestende eines hügeligen, bewaldeten Vorsprungs, der 2 sm vor die Küste ragt. Das Feuer auf einem viereckigen Turm zeigt Fl.W 10s in 34 m Höhe, 10 sm Tragweite. Eine felsige Bank reicht etwa 0,5 sm nach NW; mindestens 1,5 sm Abstand halten.
 
-Ortskundige kleine Fahrzeuge ankern etwa 1 sm ONO des Kaps auf 7 m, Schlick; der Platz ist nur gegen Südwestwind geschützt.
+Ortskundige kleine Fahrzeuge ankern etwa 1 sm ONO des Kaps auf 7 m, Schlick; der Platz ist nur gegen Südwestwind geschützt. Das Yachtportal Blauwasser (Oktober 2025) nennt die Nordseite des Kaps als militärisches Sperrgebiet; die Grenzen sind nicht beschrieben. Vor dem Ankern beim Agenten oder beim Hafenkapitanat Durrës nachfragen.

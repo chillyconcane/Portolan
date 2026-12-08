@@ -382,3 +382,216 @@ references:
     3,5 m, Länge 30 m; Bewertung mit der Reservierungsempfehlung undatiert gelesen. Nicht amtlich.
   gw:
     kind: web
+- id: src-doc-sazan-managementplan-2015
+  type: report
+  title: Management plan for Sazani island, Albania
+  author:
+  - family: Tomàs-Vives
+    given: Pere
+  publisher: Conservatoire du littoral; veröffentlicht von der Agjencia Kombëtare e Bregdetit (Nationale Küstenagentur Albaniens)
+  container-title: Website der Agjencia Kombëtare e Bregdetit (bregdeti.gov.al)
+  issued:
+    date-parts:
+    - - 2015
+      - 1
+  URL: https://bregdeti.gov.al/wp-content/uploads/2023/07/Sazani-island-management-plan-130115.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Verwaltungsplan (100 S.), im Browser gelesen. Sazan Militärgebiet des Verteidigungsministeriums; Zugang nur mit Genehmigung
+    von Ministerium und Grenzpolizei (S. 37, 43); nicht explodierte Munition in Stollen (S. 38). Keine Regeln für Ankern oder Befahren
+    der Gewässer. Planungsdokument, kein Rechtsakt.
+  gw:
+    kind: file
+- id: src-web-dsv-revierinfo-albanien
+  type: report
+  title: Revierinfo Albanien
+  author:
+  - literal: Deutscher Segler-Verband, Abteilung Fahrten- und Freizeitsegeln
+  publisher: Deutscher Segler-Verband (DSV)
+  container-title: DSV-Downloads, Revierinformationen
+  issued:
+    date-parts:
+    - - 2026
+      - 3
+  URL: https://www.dsv.org/downloads/revierinformation-albanien/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'PDF, 10 S., Stand März 2026, „Angaben ohne Gewähr“. Einreisehäfen Sarandë, Vlorë, Durrës, Shëngjin; Agent 50–100 €; Hafenmeister
+    über Kanal 12 oder 16; Sazan teilweise Sperrgebiet (kein Ankern, kein Landgang, Durchfahrt teils eingeschränkt). Verbandsinformation,
+    nicht amtlich.'
+  gw:
+    kind: web
+- id: src-web-adac-skipper-revier-albanien
+  type: webpage
+  title: Segelrevier Albanien – Revierinfos & Marinas
+  author:
+  - literal: ADAC Skipper
+  publisher: ADAC
+  container-title: ADAC Skipper, Reviere
+  URL: https://skipper.adac.de/revier/revier-albanien
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Revierseite mit Regeln und Bestimmungen; Einklarierungshäfen „unter anderem“ Durrës, Vlorë, Sarandë, Shëngjin; Unterlagen; Abstände
+    zu Badezonen. Stand nicht genannt, nicht amtlich.
+  gw:
+    kind: web
+- id: src-web-blauwasser-albanien
+  type: webpage
+  title: Segeln in Albanien – Revierinformation
+  author:
+  - family: Siebenhandl
+    given: Wolfgang
+  publisher: BLAUWASSER.DE
+  container-title: Blauwasser.de, Reviere, Mittelmeer
+  issued:
+    date-parts:
+    - - 2025
+      - 10
+      - 10
+  URL: https://www.blauwasser.de/reviere/segeln-albanien-revierinformation
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Erfahrungsbericht eines Skippers, Seite geändert 19.10.2026. Cristian Marine Durrës; vier militärische Sperrgebiete (Nordende
+    Porto Palermo, Südwesten Bucht von Vlorë, Nordseite Kep i Palit, Westteil Hafen Sazan); Tagesbesuch Sazan; schlecht beleuchtete Fischfarmen;
+    Kanal zum Butrint-See etwa 2 m, Stromleitung. Nicht amtlich.
+  gw:
+    kind: web
+- id: src-web-noforeignland-albania
+  type: webpage
+  title: Albania cruising guide
+  author:
+  - literal: noforeignland
+  publisher: noforeignland
+  container-title: noforeignland, Guides, Countries
+  issued:
+    date-parts:
+    - - 2026
+      - 6
+      - 6
+  URL: https://www.noforeignland.com/guides/countries/al
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Seglerführer aus Nutzerbewertungen, zuletzt aktualisiert 06.06.2026. Einreise nur mit Agent, Orikum ohne eigene Abfertigung, Ankerverbote
+    an der Nordküste, Hafen Vlorë, Bojen Sarandë fehlen (April 2026), Kai Porto Palermo, Butrint. Bewertungsdaten, nicht amtlich.
+  gw:
+    kind: web
+- id: src-web-vanabondtales-albania
+  type: webpage
+  title: 'Marinas in Albania: A Complete Guide to Albania''s Harbours and Anchorages'
+  author:
+  - literal: The Vanabond Tales
+  publisher: The Vanabond Tales (Reiseblog)
+  container-title: thevanabondtales.com
+  issued:
+    date-parts:
+    - - 2023
+      - 8
+      - 2
+  URL: https://thevanabondtales.com/harbors-anchorages-marinas-in-albania/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Seglerbericht, aktualisiert 18.11.2024. UKW-Kanäle der Häfen (Shëngjin 12, Durrës 16, Vlorë 12, Orikum 15, Sarandë 11); Cristian
+    Marina Durrës; Kai Vlorë nur zum Klarieren; Heckplätze am Fährkai Sarandë; Nordküste. Nicht amtlich.
+  gw:
+    kind: web
+- id: src-news-euronews-sazan-2026
+  type: article-newspaper
+  title: What is 'Kushner Island' and why are Albanians protesting about it?
+  author:
+  - family: Ormiston
+    given: Simon
+  publisher: Euronews
+  container-title: Euronews, Europe News
+  issued:
+    date-parts:
+    - - 2026
+      - 6
+      - 8
+  URL: https://www.euronews.com/2026/06/08/what-is-kushner-island-and-why-are-albanians-protesting-about-it
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Geplantes Resort auf Sazan mit Hotels, Villen, Wohnungen und Marina; Affinity Partners; Proteste Juni 2026.
+  gw:
+    kind: article
+- id: src-news-afp-zvernec-2026
+  type: article-newspaper
+  title: Thousands protest in Albania against Jared Kushner-linked resort project
+  author:
+  - literal: Agence France-Presse
+  publisher: The Times of Israel (Agenturmeldung AFP)
+  container-title: The Times of Israel
+  issued:
+    date-parts:
+    - - 2026
+      - 6
+      - 3
+  URL: https://www.timesofisrael.com/thousands-protest-in-albania-against-jared-kushner-linked-resort-project/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Stacheldraht sperrt Zugang zum Strand von Zvërnec (Kundgebung am Samstag vor dem 03.06.2026); Ermittlung der Sonderstaatsanwaltschaft
+    SPAK zum Grunderwerb; Hotelkomplexe auf Sazan und in Vjosë-Nartë geplant.
+  gw:
+    kind: article
+- id: src-web-euronatur-vjosa-narta-2026
+  type: webpage
+  title: Illegale Bauarbeiten bedrohen Schutzgebiet Vjosa-Narta
+  author:
+  - literal: EuroNatur
+  publisher: EuroNatur Stiftung
+  container-title: EuroNatur, Unsere Themen, Aktuell
+  issued:
+    date-parts:
+    - - 2026
+      - 5
+      - 11
+  URL: https://www.euronatur.org/unsere-themen/aktuell/illegale-bauarbeiten-bedrohen-schutzgebiet-vjosa-narta
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Pressemitteilung einer Naturschutzorganisation (Partei). Bauarbeiten im Kernbereich seit Ende April 2026; Vereinbarung EU–Albanien
+    vom September 2025, Änderung des Schutzgebietsgesetzes bis Ende 2027 zurückzunehmen.
+  gw:
+    kind: web
+- id: src-web-albanien-ch-forum-sperrgebiete
+  type: post
+  title: Sperrgebiete in Albanien
+  author:
+  - literal: Forum albanien.ch (mehrere Beiträge)
+  publisher: albanien.ch
+  container-title: Forum albanien.ch
+  URL: https://albanien.ch/forum/p3/viewtopic.php?t=16878
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Forumsthread (141 Beiträge). 2014 laut Marine keine Minenfelder, nur örtliche Munitionsreste; 2022 Marineanlage Porto Palermo mit
+    Tor und Wache. Beobachtung, nicht amtlich.
+  gw:
+    kind: web

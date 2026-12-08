@@ -29,7 +29,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Feuerabgleich 08.12.2026:** Hafenfeuer Nr. 14280, 14284 und 14288 gegen Pub. 113, November 2025.
 
-**Nachrecherche 08.12.2026 (wesentliche Befunde):** Hafentarif 2022 der Hafengesellschaft (englische und albanische Fassung) gelesen; Lotsenpflicht nach Anordnung Nr. 82/2024 (b-003, b-005).
+**Nachrecherche 08.12.2026:** Hafentarif 2022 der Hafengesellschaft (englische und albanische Fassung) gelesen; Lotsenpflicht nach Anordnung Nr. 82/2024 (b-003, b-005). Revierquellen nach Hinweis von Peter (08.12.2026) im Browser gelesen: DSV-Revierinfo (März 2026), Blauwasser (Oktober 2025), noforeignland (Juni 2026), Seglerbericht Vanabond Tales (2024), Sazan-Verwaltungsplan der Küstenagentur (2015), Euronews, AFP, EuroNatur; als Verzeichnis- oder Berichtsangaben eingearbeitet.
 
 ## Manuskript
 
@@ -45,7 +45,7 @@ Der kleine Hafen hat bis 6,5 m Tiefe und wird von Küstenschiffen genutzt; ein 6
 
 ### Einklarieren und Lotsen
 
-Shëngjin ist Einklarierungshafen (siehe 1.1). Zuständig ist das Hafenkapitanat Shëngjin (kapiteneria.shengjin@dpdetare.gov.al). Für den Hafen besteht Lotsenpflicht; Lotsen gibt es nur bei Tag, erreichbar über UKW-Kanal 16 oder 71; der Lotse steigt bei 41°48'N, 19°35'E über. Vergnügungsfahrzeuge bis 30 m sind befreit, melden ihre Bewegungen aber der Seeverkehrsüberwachung (siehe 1.1).
+Shëngjin ist Einklarierungshafen (siehe 1.1). Zuständig ist das Hafenkapitanat Shëngjin (kapiteneria.shengjin@dpdetare.gov.al). Für den Hafen besteht Lotsenpflicht; Lotsen gibt es nur bei Tag, erreichbar über UKW-Kanal 16 oder 71; der Lotse steigt bei 41°48'N, 19°35'E über. Vergnügungsfahrzeuge bis 30 m sind befreit, melden ihre Bewegungen aber der Seeverkehrsüberwachung (siehe 1.1). Den Hafenkapitän ruft man nach Seglerberichten auf UKW-Kanal 12.
 
 ### Ankerplatz
 

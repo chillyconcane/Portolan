@@ -29,7 +29,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Feuerabgleich 08.12.2026:** Hafenfeuer Nr. 14310, 14312 und 14316 gegen Pub. 113, November 2025; Richtung der Zufahrt nach dem Leitfeuer 2025 berichtigt.
 
-**Nachrecherche 08.12.2026 (wesentliche Befunde):** Hafentarif 2021 der Hafenbehörde (Anweisung Nr. 4/2021) und Seite der Projektgesellschaft Durrës Yachts & Marina gelesen; Lotsenpflicht nach Anordnung Nr. 82/2024 (b-002, b-005).
+**Nachrecherche 08.12.2026:** Hafentarif 2021 der Hafenbehörde (Anweisung Nr. 4/2021) und Seite der Projektgesellschaft Durrës Yachts & Marina gelesen; Lotsenpflicht nach Anordnung Nr. 82/2024 (b-002, b-005). Revierquellen nach Hinweis von Peter (08.12.2026) im Browser gelesen: DSV-Revierinfo (März 2026), Blauwasser (Oktober 2025), noforeignland (Juni 2026), Seglerbericht Vanabond Tales (2024), Sazan-Verwaltungsplan der Küstenagentur (2015), Euronews, AFP, EuroNatur; als Verzeichnis- oder Berichtsangaben eingearbeitet.
 
 ## Manuskript
 
@@ -45,7 +45,7 @@ Der Handelshafen hat zehn Liegeplätze mit 7 bis 8,8 m, Anlagen für Stückgut, 
 
 ### Yachten
 
-Der Stadthafen soll nach den Plänen der Hafenbehörde zur Marina „Durrës Yachts & Marina“ umgebaut werden; der Güterumschlag soll nach Porto Romano wandern (Absichtserklärung vom 10.08.2022). Die Projektgesellschaft stellt Marina und Yachtclub im Dezember 2026 weiter als geplant dar, ohne Termin. Der Hafentarif von 2021 kennt keine eigene Liegeplatzklasse für Yachten; Yachten und Segelfahrzeuge sind von der Hafen- und Kanalgebühr befreit. Einklariert wird mit Agent; Seglerberichte beschreiben das als unkompliziert. Einen Liegeplatz über den Agenten anfragen. Zuständig ist das Hafenkapitanat Durrës (kapiteneria.durres@dpdetare.gov.al).
+Der Stadthafen soll nach den Plänen der Hafenbehörde zur Marina „Durrës Yachts & Marina“ umgebaut werden; der Güterumschlag soll nach Porto Romano wandern (Absichtserklärung vom 10.08.2022). Die Projektgesellschaft stellt Marina und Yachtclub im Dezember 2026 weiter als geplant dar, ohne Termin. Der Hafentarif von 2021 kennt keine eigene Liegeplatzklasse für Yachten; Yachten und Segelfahrzeuge sind von der Hafen- und Kanalgebühr befreit. Einklariert wird mit Agent; Seglerberichte beschreiben das als unkompliziert. Für Yachten gibt es nach Seglerberichten bisher nur die „Cristian Marina“, einen Abschnitt des Fährhafens im Ostteil, an dem man mit Leinen festmacht; Strom, Wasser, Toiletten und Duschen sind einfach, das Wasser nicht als Trinkwasser ausgewiesen (Blauwasser, Oktober 2025; Seglerführer noforeignland, Juni 2026). Einen Platz über den Agenten anfragen. Zuständig ist das Hafenkapitanat Durrës (kapiteneria.durres@dpdetare.gov.al).
 
 ### Reede
 

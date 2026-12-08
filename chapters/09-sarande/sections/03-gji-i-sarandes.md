@@ -29,7 +29,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Feuerabgleich 08.12.2026:** Feuer Nr. 14374 („SE. side“) gegen Pub. 113, November 2025; kein eigener Eintrag für den Hafen Sarandë.
 
-**Nachrecherche 08.12.2026 (wesentliche Befunde):** Lotsenpflicht nach Anordnung Nr. 82/2024 nachgeführt; Seiten der Hafenverwaltung ohne Angaben zu Yachtliegeplätzen (b-002, b-005).
+**Nachrecherche 08.12.2026:** Lotsenpflicht nach Anordnung Nr. 82/2024 nachgeführt; Seiten der Hafenverwaltung ohne Angaben zu Yachtliegeplätzen (b-002, b-005). Revierquellen nach Hinweis von Peter (08.12.2026) im Browser gelesen: DSV-Revierinfo (März 2026), Blauwasser (Oktober 2025), noforeignland (Juni 2026), Seglerbericht Vanabond Tales (2024), Sazan-Verwaltungsplan der Küstenagentur (2015), Euronews, AFP, EuroNatur; als Verzeichnis- oder Berichtsangaben eingearbeitet.
 
 ## Manuskript
 
@@ -41,7 +41,7 @@ Das Feuerverzeichnis von November 2025 führt keinen eigenen Eintrag für den Ha
 
 ### Hafen
 
-Die Stadt Sarandë liegt am Nordende der Bucht. Der Hafen dient Fähren und Ausflugsschiffen. Nach Seglerberichten den Hafen meiden, solange ein Kreuzfahrtschiff dort liegt. Diesel wird per Tankwagen geliefert; nach einem Bericht von 2019 in der Nachbarbucht beim Fischereihafen.
+Die Stadt Sarandë liegt am Nordende der Bucht. Der Hafen dient Fähren und Ausflugsschiffen. Nach Seglerberichten den Hafen meiden, solange ein Kreuzfahrtschiff dort liegt. Eine Marina gibt es nicht; am Fährkai sind einige Plätze für Yachten mit dem Heck zum Kai frei gehalten, dort stehen Schwell und Lärm (Seglerbericht, aktualisiert November 2024). Die Festmachebojen im Hafen fehlten nach Bewertungen im April 2026 (noforeignland). Diesel wird per Tankwagen geliefert; nach einem Bericht von 2019 in der Nachbarbucht beim Fischereihafen.
 
 Die Hafenverwaltung (Porti Detar Sarandë, Tel. +355 69 207 3215, portidetarsarande@gmail.com) berechnet ausländischen Fahrzeugen unter 100 BRZ, auch Yachten und Segelbooten, 10 € je Tag Liegegebühr, über 100 BRZ 0,07 € je BRZ. Für den Aufenthalt nach Ende einer gewerblichen Tätigkeit gelten 3 € je Meter Länge über alles und Tag. Strom kostet 0,15 € je kWh, Wasser 1,50 € je m³ (Tarife nach Beschluss Nr. 12 vom 06.09.2023 und Anordnung Nr. 142 vom 29.12.2023).
 

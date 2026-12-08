@@ -25,6 +25,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 8.27–8.32 und 9.1–9.13, PDF-S. 143–152, elektronisch gelesen) und mit NGA Pub. 113, Ausgabe November 2025, Nr. 14272–14374. Behörden- und Betreiberseiten am 08.12.2026 im Browser gelesen (research/abrufe-2026-12-08.yml). Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-albanien-2026-12-08.yml. Keine Freigabe.
 
+**Nachrecherche 08.12.2026:** Revierquellen nach Hinweis von Peter (08.12.2026) im Browser gelesen: DSV-Revierinfo (März 2026), Blauwasser (Oktober 2025), noforeignland (Juni 2026), Seglerbericht Vanabond Tales (2024), Sazan-Verwaltungsplan der Küstenagentur (2015), Euronews, AFP, EuroNatur; als Verzeichnis- oder Berichtsangaben eingearbeitet.
+
 ## Manuskript
 
 ### Kep i Shkallës und die Inseln von Ksamil
@@ -35,7 +37,7 @@ Kep i Shkallës (Kep i Skales) liegt 4 sm NNW von Kep i Stilo; hier ist die Stra
 
 ### Gji i Butrintit
 
-Der Gji i Butrintit (39°44'N, 19°59'E), eine offene Bucht dicht südlich der Mündung des Lum i Butrintit, gilt als bester Ankerplatz an der Ostseite der Straße von Korfu. Man ankert etwa 0,3 sm vor dem Ufer im Südteil der Bucht auf 31 m, Schlick. Der Kanal zum Butrint-See gehört zum Bereich des Hafenkapitanats Sarandë; ob er für Yachten befahrbar ist, ist nicht belegt.
+Der Gji i Butrintit (39°44'N, 19°59'E), eine offene Bucht dicht südlich der Mündung des Lum i Butrintit, gilt als bester Ankerplatz an der Ostseite der Straße von Korfu. Man ankert etwa 0,3 sm vor dem Ufer im Südteil der Bucht auf 31 m, Schlick. Der Kanal zum Butrint-See gehört zum Bereich des Hafenkapitanats Sarandë. Nach dem Yachtportal Blauwasser (Oktober 2025) ist er schlecht bezeichnet und etwa 2 m tief; die letzten 200 m zur antiken Stadt sperrt eine tief hängende Stromleitung, dort geht es nur mit dem Beiboot weiter. Vor der Mündung ankert man nach Seglerberichten auf etwa 5 m, Schlick; bei auslaufendem Strom des Flusses setzt kräftiger Strom (noforeignland, Juni 2026). Die Tiefen nicht ohne aktuelle Lotung übernehmen. An der Grenze zu Griechenland liegen Fischfarmen (siehe 1.1).
 
 ### Kep i Stilo und die Grenze
 

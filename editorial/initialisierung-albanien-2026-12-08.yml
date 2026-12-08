@@ -14,13 +14,18 @@ befunde:
 - id: b-002
   abschnitt: sec-04-02-durres
   art: fakt
-  schweregrad: wesentlich
+  schweregrad: mittel
   befund: 'Liegeplätze für Gastyachten in den Einklarierungshäfen Shëngjin, Durrës, Vlorë und Sarandë nicht belegt. Nachrecherche
     08.12.2026: Tarif Shëngjin 2022 und Tarif Durrës 2021 gelesen: keine eigenen Yachtliegeplätze, Yachten nur als Tarifkategorie
     bzw. von der Hafen- und Kanalgebühr befreit; Durrës Yachts & Marina laut Projektgesellschaft weiter geplant, ohne Termin;
     Seiten der Hafenverwaltung Sarandë ohne Angaben zu Yachten; Vlorë: D-Marin erst 2028. Der Lesetext nennt die Lücke und
-    verweist auf den Agenten. Betrifft 2.3, 4.2, 6.2, 9.3.'
-  richtung: Durch veröffentlichte Quellen nicht weiter lösbar; Agenten oder Hafenkapitanate befragen (Ortsbefragung).
+    verweist auf den Agenten. Betrifft 2.3, 4.2, 6.2, 9.3. Revierquellen 08.12.2026 (Hinweis von Peter): Seglerberichte belegen
+    die Praxis übereinstimmend: Durrës „Cristian Marina“ als Abschnitt des Fährhafens mit einfacher Versorgung (Blauwasser
+    2025, Vanabond Tales 2024, noforeignland 2026); Vlorë nur hoher Kai zum Klarieren, Yachten ankern vor dem Hafen (Vanabond
+    Tales, noforeignland); Sarandë einige Heckplätze am Fährkai, Bojen im April 2026 fehlend. In 4.2, 6.2 und 9.3 als Seglerberichte
+    eingearbeitet. Shëngjin weiter ohne Angabe; amtliche Bestätigung fehlt. Herabgestuft auf mittel, weil die Lücke jetzt
+    durch mehrere unabhängige Berichte gefüllt und im Text als solche gekennzeichnet ist.'
+  richtung: Liegeplätze Shëngjin und aktuelle Lage in Durrës, Vlorë, Sarandë beim Agenten oder Hafenkapitanat bestätigen lassen.
   status: offen
 - id: b-003
   abschnitt: sec-02-03-shengjin
@@ -37,7 +42,9 @@ befunde:
   schweregrad: wesentlich
   befund: 'Himarë: Hafendaten (Tiefen, Liegeplätze, Seezeichen) fehlen; Lage, Zollstelle und Fähre nur aus Reiseportal. Gleichsetzung
     Gryk e Spiles mit der Bucht von Spile/Himarë nach Name und Lage. Weitere Riviera-Buchten (u. a. Dhërmi) nicht beschrieben
-    (Auswahlband). Nachrecherche 08.12.2026: Keine amtliche oder Betreiberquelle zu Hafendaten Himarë gefunden.'
+    (Auswahlband). Nachrecherche 08.12.2026: Keine amtliche oder Betreiberquelle zu Hafendaten Himarë gefunden. Revierquellen
+    08.12.2026 (Hinweis von Peter): Revierinformation DSV (März 2026) und ADAC Skipper nennen Himarë nicht als Einklarierungshafen;
+    im Text in 1.1 vermerkt. Hafendaten weiter offen.'
   richtung: Hafenkapitanat Vlorë oder Agenten befragen; aktuelle Seekarte für Tiefen.
   status: offen
 - id: b-005
@@ -64,7 +71,8 @@ befunde:
   art: fakt
   schweregrad: mittel
   befund: 'Kosten: Agentenkosten nur als Seglerbericht 2019 (etwa 50 € Sarandë); Höhe von Navigationsgebühr und Leuchtfeuerabgabe
-    nicht belegt.'
+    nicht belegt. Revierquellen 08.12.2026 (Hinweis von Peter): DSV (März 2026) nennt 50–100 € für den Agenten; in 1.1 ergänzt.
+    Amtliche Gebühren weiter nicht belegt.'
   richtung: Aktuelle Tarife der Kapitanate oder Agenturen lesen.
   status: offen
 - id: b-008
@@ -74,15 +82,23 @@ befunde:
   befund: 'Meeresnationalpark Karaburun-Sazan: Nachrecherche 08.12.2026: Zonenregeln aus dem Regierungsentwurf zur Neufassung
     des Parks (Konsultation 2021) übernommen und als Entwurf gekennzeichnet (Kernzone rund 2.230 ha mit Befahr- und Ankerverbot;
     übrige Zonen Befahren und Ankern ohne Genehmigung). Beschluss Nr. 59/2022 regelt nur Fläche und Grenzen. Offen: Lage der
-    Kernzone und Geltung der Zonenregeln; Verwaltungsplan 2015 (UNDP) im Browser nicht auswertbar. Betrifft 7.1, 7.2.'
+    Kernzone und Geltung der Zonenregeln; Verwaltungsplan 2015 (UNDP) im Browser nicht auswertbar. Betrifft 7.1, 7.2. Revierquellen
+    08.12.2026 (Hinweis von Peter): Verwaltungsplan Sazan (Conservatoire du littoral, Januar 2015, veröffentlicht von der
+    Nationalen Küstenagentur) gelesen: nur Landteil, Zugang mit Genehmigung von Verteidigungsministerium und Grenzpolizei,
+    Munition in Stollen; keine Regeln für Befahren oder Ankern. Widerspruch zu Sazan: DSV (März 2026) kein Ankern und kein
+    Landgang, Blauwasser (2025) Tagesbesuch erlaubt, nur Westteil des Hafens gesperrt; in 7.2 beide genannt, Erlaubnispflicht
+    bleibt. Lage der Kernzone weiter offen.'
   richtung: Schutzgebietsverwaltung Vlorë oder AKZM nach Zonenkarte fragen; Verwaltungsplan auswerten.
   status: offen
 - id: b-009
   abschnitt: sec-05-04-seman-und-shkumbin
   art: fakt
   schweregrad: mittel
-  befund: Schutzgebietsregeln für die Seeseite von Divjakë-Karavasta (AKZM-Seite ohne Text), Vjosë-Nartë und Butrint (Ankern
-    bei den Inseln von Ksamil) nicht belegt. Betrifft 5.2, 5.4, 9.4.
+  befund: 'Schutzgebietsregeln für die Seeseite von Divjakë-Karavasta (AKZM-Seite ohne Text), Vjosë-Nartë und Butrint (Ankern
+    bei den Inseln von Ksamil) nicht belegt. Betrifft 5.2, 5.4, 9.4. Revierquellen 08.12.2026 (Hinweis von Peter): Vjosë-Nartë:
+    Bauarbeiten seit April 2026 (EuroNatur), Stacheldraht am Strand von Zvërnec (AFP, 03.06.2026) in 5.2 ergänzt; Butrint:
+    Kanal etwa 2 m, Stromleitung (Blauwasser 2025), Ankern vor der Mündung etwa 5 m (noforeignland) in 9.4 ergänzt. Fahrzeugregeln
+    der Schutzgebiete weiter offen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
 - id: b-010
@@ -202,4 +218,25 @@ befunde:
     Yachten.'
   richtung: Grenz- und Migrationspolizei sowie Seeverwaltung (Hafenkapitanat) befragen; Fletorja Zyrtare nach dem Durchführungsbeschluss
     durchsuchen.
+  status: offen
+- id: b-024
+  abschnitt: sec-08-02-porto-palermo
+  art: fakt
+  schweregrad: mittel
+  befund: 'Militärische Sperrgebiete nach Blauwasser (Oktober 2025): Nordende Porto Palermo, Nordseite Kep i Palit, Südwesten
+    der Bucht von Vlorë, Westteil des Hafens Sazan. Die ersten beiden fehlen in Pub. 132; die Ankerplätze Armarida-Bucht (8.2)
+    und ONO Kep i Palit (3.3) liegen dort. Porto Palermo: Forumsbericht 2022 Tor und Wache, noforeignland 2026 Stollen mit
+    Beiboot erreichbar. Im Text als Bericht gekennzeichnet mit Rat, vor dem Ankern nachzufragen. Fischfarmen (Blauwasser)
+    in 1.1, 6.3, 9.4 vermerkt. Betrifft 1.1, 3.3, 6.3, 7.2, 8.2.'
+  richtung: Grenzen der Sperrgebiete aus aktueller Seekarte oder Nachrichten für Seefahrer belegen; Hafenkapitanate Durrës
+    und Sarandë fragen.
+  status: offen
+- id: b-025
+  abschnitt: sec-02-03-shengjin
+  art: fakt
+  schweregrad: gering
+  befund: 'UKW-Kanal 12 für den Hafenkapitän Shëngjin und Vlorë nur nach Seglerberichten (Vanabond Tales 2024, DSV 2026);
+    Pub. 132 nennt für Shëngjin nur Lotsen auf 16/71. Nordküste: Halte außerhalb Shëngjin und Durrës kaum geduldet (noforeignland,
+    Vanabond Tales), in 1.1 als Bericht eingearbeitet.'
+  richtung: Kanäle mit aktueller Funkliste (ALRS bzw. Grundlagenband) abgleichen.
   status: offen

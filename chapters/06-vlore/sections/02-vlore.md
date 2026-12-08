@@ -29,7 +29,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Feuerabgleich 08.12.2026:** Feuer Nr. 14348, 14350 und 14351 gegen Pub. 113, November 2025.
 
-**Nachrecherche 08.12.2026 (wesentliche Befunde):** Lotsenpflicht nach Anordnung Nr. 82/2024 nachgeführt (b-005).
+**Nachrecherche 08.12.2026:** Lotsenpflicht nach Anordnung Nr. 82/2024 nachgeführt (b-005). Revierquellen nach Hinweis von Peter (08.12.2026) im Browser gelesen: DSV-Revierinfo (März 2026), Blauwasser (Oktober 2025), noforeignland (Juni 2026), Seglerbericht Vanabond Tales (2024), Sazan-Verwaltungsplan der Küstenagentur (2015), Euronews, AFP, EuroNatur; als Verzeichnis- oder Berichtsangaben eingearbeitet.
 
 ## Manuskript
 
@@ -46,6 +46,10 @@ Der Hafenkapitän hört UKW-Kanal 12 und 16. Lotsenpflicht besteht für die Tank
 ### Marina Vlorë
 
 Am Hafen von Vlorë baut D-Marin die Marina Vlorë mit 438 Liegeplätzen für Yachten bis 50 m und einer Tankstelle. Der Betreiber nennt sie Anfang Dezember 2026 noch „coming soon“, mit Eröffnung im Sommer 2028; ein UKW-Kanal ist noch nicht festgelegt. Bis zur Eröffnung keine Liegeplätze dort einplanen.
+
+### Yachten
+
+Nach Seglerberichten hat der Hafen nur einen hohen Betonkai, an dem Yachten zum Ein- und Ausklarieren kurz festmachen, nach Absprache mit dem Agenten; zum Bleiben eignet er sich nicht. Yachten ankern vor dem Hafen und der Strandpromenade auf 4 bis 8 m (Seglerführer noforeignland, Juni 2026). Den Hafenkapitän ruft man auch vom Ankerplatz aus auf Kanal 12.
 
 ### Reede
 

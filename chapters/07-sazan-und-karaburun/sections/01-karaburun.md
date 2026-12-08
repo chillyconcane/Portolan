@@ -29,7 +29,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Feuerabgleich 08.12.2026:** Feuer Nr. 14338, 14340, 14352 und 14364 gegen Pub. 113, November 2025.
 
-**Nachrecherche 08.12.2026 (wesentliche Befunde):** Seite der Nationalen Agentur für Schutzgebiete (akzm.gov.al), Beschluss Nr. 59/2022 (qbz.gov.al) und Entwurf zur Neufassung des Parks (konsultimipublik.gov.al, Konsultation 371, 2021) gelesen; Zonenregeln ergänzt (b-008).
+**Nachrecherche 08.12.2026:** Seite der Nationalen Agentur für Schutzgebiete (akzm.gov.al), Beschluss Nr. 59/2022 (qbz.gov.al) und Entwurf zur Neufassung des Parks (konsultimipublik.gov.al, Konsultation 371, 2021) gelesen; Zonenregeln ergänzt (b-008).
 
 ## Manuskript
 
