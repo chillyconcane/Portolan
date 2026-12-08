@@ -53,6 +53,8 @@ Nur die zur aktuellen Aufgabe passende Datei laden.
 - [Rückgabe vom Gegenlesen einchecken (#573)](ruckgabe-vom-gegenlesen-einchecken.md)
 - [Material einbringen (#574)](material-einbringen.md)
 - [Anekdoten (#643)](anekdoten.md)
+- [Hinweisliste je Abschnitt (verbindlich, #1031)](hinweisliste-je-abschnitt.md)
+- [Erinnerungs-Queue (verbindlich, #1032)](erinnerungs-queue.md)
 - [Freigaben (verbindlich)](freigaben.md)
 - [1. Start und GitHub-Onboarding (verbindlich)](1-start-und-github-onboarding.md)
 - [2. Ziel und Arbeitsweise](2-ziel-und-arbeitsweise.md)
