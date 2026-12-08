@@ -181,3 +181,29 @@ references:
     Ergänzende, nicht amtliche Quellen; nicht zur Navigation.
   gw:
     kind: web
+- id: src-web-marina-frapa
+  type: webpage
+  title: Marina Frapa Dubrovnik
+  author:
+  - literal: Marina Frapa
+  URL: https://www.marinafrapa.hr/en/dubrovnik/about-us
+  accessed: &id001
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Betreiberseite: Eröffnung 2019, Plätze, Bootslängen, Anschrift, Telefon. Am 08.12.2026 im Browser gelesen; kein UKW-Kanal
+    genannt.'
+  gw:
+    kind: web
+- id: src-web-lazure-marina
+  type: webpage
+  title: 'Lazure Hotel & Marina: Marina'
+  author:
+  - literal: Lazure Hotel & Marina
+  URL: https://www.lazure.me/marina
+  accessed: *id001
+  note: 'Betreiberseite: Position, Plätze, Bootslängen, UKW 87, Telefon, Entfernung zum Einreisehafen Zelenika. Am 08.12.2026
+    im Browser gelesen.'
+  gw:
+    kind: web

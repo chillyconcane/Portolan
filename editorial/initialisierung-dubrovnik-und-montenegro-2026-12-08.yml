@@ -5,9 +5,10 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: 'Marina Frapa Dubrovnik (Lapad-Seite in Gruž): Existenz, Betreiber, rund 220 Plätze und 10–50 m nur aus Revierportalen
-    vom 27.11.2026; Betreiberseite nicht gelesen.'
+    vom 27.11.2026; Betreiberseite nicht gelesen. Nachrecherche 08.12.2026: Betreiberseite marinafrapa.hr gelesen (Eröffnung
+    2019, 220 Plätze 10–50 m, ein Platz bis 100 m, Tel. +385 20 422 266); 1.3 nachgeführt.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-  status: offen
+  status: erledigt
 - id: b-002
   abschnitt: sec-01-03-luka-gruz-und-rijeka-dubrovacka
   art: fakt
@@ -78,7 +79,12 @@ befunde:
   schweregrad: wesentlich
   befund: 'Marina-Betriebsdaten nur aus Revierportalen: Lazure Marina (Meljine), Marina Bar (rund 600 Plätze, steuerfreier
     Diesel), Marina Budva/Dukley (Betreiberseite dukleymarina.com leitet auf eine fremde Seite um; Betreiber unklar), Liegeplätze
-    in Kotor. Porto Montenegro: UKW-Kanal nicht gefunden. Betroffen auch 3.1, 4.3, 5.4, 6.4, 7.2.'
+    in Kotor. Porto Montenegro: UKW-Kanal nicht gefunden. Betroffen auch 3.1, 4.3, 5.4, 6.4, 7.2. Nachrecherche 08.12.2026:
+    Lazure Marina nach Betreiberseite lazure.me erledigt (156 Plätze bis 24 m, Transit längsseits bis 35 m, UKW 87; 3.3 nachgeführt).
+    Marina Bar: die in Verzeichnissen genannte Seite marina-bar.me ist eine geparkte Domain; Verzeichnisse nennen UKW 9 und
+    420 bis 900 Plätze, nicht übernommen. Marina Budva: Betreiber laut Branchenmeldungen D-Marin (Dogus); Platzzahlen in Verzeichnissen
+    300 bis 560, nicht übernommen. boatzip.com führt für Montenegro nur Lazure (mit abweichenden Kontaktdaten) und für Dubrovnik
+    nur ACI; harbourmaps.com nur mit Benutzerkonto, nicht genutzt.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
 - id: b-010

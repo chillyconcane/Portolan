@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Ortsgliederung und eigenständige Neufassung nach dem Regelwerk für regionale Revierbände. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 9.1, 9.12–9.31 und 10.2, PDF-S. 146–161, elektronisch gelesen); Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 14032–14276 (elektronisch). Kroatische Vorschriften und Berichtigungen nach HHI, Peljar za male brodove, II. dio, Pregled ispravaka bis OZP 3/2026 (am 08.12.2026 von hhi.hr geladen und gelesen). ACI Marina Dubrovnik (aci-marinas.com), Porto Montenegro, Portonovi und luckekapetanije.me am 08.12.2026 im Browser gelesen; Yachtgesetz Montenegro nach PR #1257; Einreisehäfen nach noonsite (28.03.2025, Nachrecherche #556). Übrige Marina-, Gebühren- und Verfahrensangaben aus der Recherche vom 27.11.2026 (Revierportale), nicht beim Betreiber bestätigt. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-dubrovnik-und-montenegro-2026-12-08.yml. Keine Freigabe.
 
+**Nachrecherche 08.12.2026:** Marina Frapa Dubrovnik auf der Betreiberseite (marinafrapa.hr) im Browser gelesen. Keine Freigabe.
+
 ## Manuskript
 
 ### Luka Gruž
@@ -45,7 +47,7 @@ Gruž ist Grenzübergang für die Einreise über See. Zum Einklarieren machen Ya
 
 #### Marina in Gruž
 
-An der Lapad-Seite gegenüber dem Fährhafen liegt die Marina Frapa Dubrovnik mit rund 220 Plätzen für Yachten von 10 bis 50 m. Der Bootsverkehr im Hafen erzeugt an allen Plätzen Schwell.
+An der Lapad-Seite gegenüber dem Fährhafen liegt die 2019 eröffnete Marina Frapa Dubrovnik. Sie hat 220 Plätze für Yachten von 10 bis 50 m und einen Platz für eine Yacht bis 100 m; erreichbar ist sie unter +385 20 422 266 (Betreiberangabe, Stand Dezember 2026). Nach Erfahrungsberichten erzeugt der Bootsverkehr im Hafen an allen Plätzen Schwell.
 
 ### Rijeka dubrovačka
 
