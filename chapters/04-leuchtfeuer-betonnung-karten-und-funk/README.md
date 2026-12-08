@@ -17,7 +17,7 @@ Zeigen, wie die italienische Küste bei Nacht zu erkennen ist, welches Betonnung
 | 4.3 | Racons und Plattformen | `approved` |
 | 4.4 | Seekarten | `approved` |
 | 4.5 | Funk | `approved` |
-| 4.6 | Wetterberichte | `approved` |
+| 4.6 | Wetterberichte | `revision` |
 
 ## Kapitelstatus
 

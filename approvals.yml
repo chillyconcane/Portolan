@@ -475,3 +475,17 @@ entries:
   by: ploeffler
   commit: 6a2afde04d22575c06c832961e9d8112ab0e100e
   note: content_sha256=24ee48c4cf7526df9ec1a4453b1fdadc5da0ac363dabfcf1a55fbe8e06806906
+- kind: section
+  action: revoked
+  id: sec-05-05-steinschlag-am-gargano-und-an-den-tremiti
+  at: '2026-12-08T10:24:15.255731+00:00'
+  by: chat
+  commit: 19102e7831a754873116a071a8db6b90a78423f4
+  note: 'Für die ausdrücklich beauftragte Einarbeitung der Nachrecherche vom 08.12.2026 wieder geöffnet (Peter, Projekt-Thread 08.12.2026: „Einarbeiten“); keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-04-06-wetterberichte
+  at: '2026-12-08T10:24:15.258298+00:00'
+  by: chat
+  commit: 19102e7831a754873116a071a8db6b90a78423f4
+  note: 'Für die ausdrücklich beauftragte Einarbeitung der Nachrecherche vom 08.12.2026 wieder geöffnet (Peter, Projekt-Thread 08.12.2026: „Einarbeiten“); keine neue Abschlussfreigabe.'
