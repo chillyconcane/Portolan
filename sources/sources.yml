@@ -293,6 +293,36 @@ references:
     version_date: '2019-02-20'
     license: Amtliches Werk; Gesetze und Verordnungen sind nach kroatischem Urheberrecht nicht geschützt
     attribution: Narodne novine 17/2019, Zakon o izmjenama i dopunama Pomorskog zakonika
+- id: src-web-google-maps-20261208
+  type: webpage
+  title: Google Maps, Ortseinträge zu Marinas und Buchten in Norddalmatien
+  author:
+  - literal: Google
+  URL: https://www.google.com/maps
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Ortseinträge Marina Kornati, Marina Šangulin, Marina Kremik, ACI Marina Skradin, Marina Zadar, Marina Vitrenjak, Uvala Lučina,
+    Luka Jazi und Strand Vrulje (Molat). Nur Koordinaten übernommen, im Ortsregister als geschätzt gekennzeichnet; nicht zur Navigation.
+  gw:
+    kind: web
+- id: src-wikidata-orte-20261208
+  type: dataset
+  title: Wikidata, Koordinaten zu Orten und Buchten in Norddalmatien
+  author:
+  - literal: Wikidata
+  URL: https://www.wikidata.org
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Q988388 Obrovac, Q930516 Tisno, Q25300523 Brguljski Zaliv, Q25287128 Luka Zapuntel, Q25295251 Luka Jazi, Q64148011 Marina
+    Zadar, Q3505138 Planik. Daten unter CC0.
+  gw:
+    kind: web
 - id: src-web-cruiserswiki
   type: webpage
   title: CruisersWiki

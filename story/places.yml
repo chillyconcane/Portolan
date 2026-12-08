@@ -522,6 +522,13 @@ places:
   kind: Ort
   sections:
   - sec-02-05-novigradsko-more-und-karinsko-more
+  position:
+    lat: 44.19917
+    lon: 15.68167
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Wikidata Q988388 („Obrovac“), abgerufen 08.12.2026; Übersichtspunkt, nicht amtlich. Ortsmitte, kein Liegeplatz.
 - id: pl-kvarnericka-vrata
   name: Kvarnerićka vrata
   kind: Durchfahrt
@@ -740,26 +747,64 @@ places:
   kind: Bucht
   sections:
   - sec-03-06-molat
+  position:
+    lat: 44.21167
+    lon: 14.84444
+    accuracy: 0.5
+    accuracy_unit: sm
+    source: estimate
+    note: Wikidata Q25300523 („Brguljski Zaliv“), abgerufen 08.12.2026; Übersichtspunkt, nicht amtlich. Buchtmitte.
 - id: pl-uvala-lucina-auf-molat
   name: Uvala Lucina auf Molat
   kind: Bucht
   sections:
   - sec-03-06-molat
+  position:
+    lat: 44.21155
+    lon: 14.87061
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: 'Google Maps (Ortseintrag „Uvala Lučina“), abgerufen 08.12.2026 auf Peters Hinweis; Verzeichnisangabe, nicht amtlich. '
 - id: pl-uvala-vrulje-auf-molat
   name: Uvala Vrulje auf Molat
   kind: Bucht
   sections:
   - sec-03-06-molat
+  position:
+    lat: 44.22964
+    lon: 14.83269
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Google Maps (Ortseintrag „Beach Vrulje“), abgerufen 08.12.2026 auf Peters Hinweis; Verzeichnisangabe, nicht amtlich.
+      Strand in der Bucht; Buchtname bei Google nicht eigens geführt.
 - id: pl-luka-jazi
   name: Luka Jazi
   kind: Hafen
   sections:
   - sec-03-06-molat
+  position:
+    lat: 44.21897
+    lon: 14.88006
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Google Maps (Ortseintrag „Luka Jazi“), abgerufen 08.12.2026 auf Peters Hinweis; Verzeichnisangabe, nicht amtlich.
+      Wikidata Q25295251 nennt gerundet 44°14′N, 14°53′E, rund 0,9 sm nordöstlich.
 - id: pl-uvala-zapuntel
   name: Uvala Zapuntel
   kind: Bucht
   sections:
   - sec-03-06-molat
+  position:
+    lat: 44.26667
+    lon: 14.8
+    accuracy: 0.5
+    accuracy_unit: sm
+    source: estimate
+    note: Wikidata Q25287128 („Luka Zapuntel“), abgerufen 08.12.2026; Übersichtspunkt, nicht amtlich. Angabe auf eine Bogenminute
+      gerundet.
 - id: pl-zadarski-kanal
   name: Zadarski kanal
   kind: Kanal
@@ -856,11 +901,27 @@ places:
   kind: Marina
   sections:
   - sec-04-02-zadar
+  position:
+    lat: 44.119
+    lon: 15.22787
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: Google Maps (Ortseintrag „Marina Zadar“), abgerufen 08.12.2026 auf Peters Hinweis; Verzeichnisangabe, nicht amtlich.
+      Übereinstimmend mit Wikidata Q64148011 (44,1192 N, 15,22792 E).
 - id: pl-marina-vitrenjak
   name: Marina Vitrenjak
   kind: Marina
   sections:
   - sec-04-02-zadar
+  position:
+    lat: 44.12703
+    lon: 15.21622
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Google Maps (Ortseintrag „Marina Vitrenjak“), abgerufen 08.12.2026 auf Peters Hinweis; Verzeichnisangabe, nicht
+      amtlich. Passt zur Textangabe 0,5 sm nördlich der Marina Zadar.
 - id: pl-marina-borik
   name: Marina Borik
   kind: Marina
@@ -984,11 +1045,27 @@ places:
   kind: Marina
   sections:
   - sec-05-03-biograd
+  position:
+    lat: 43.94258
+    lon: 15.44562
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Google Maps (Ortseintrag „Marina Kornati – Ilirija d.d.“), abgerufen 08.12.2026 auf Peters Hinweis; Verzeichnisangabe,
+      nicht amtlich. Hauptteil der Marina; ein Südteil liegt nahe der Marina Šangulin.
 - id: pl-marina-sangulin
   name: Marina Šangulin
   kind: Marina
   sections:
   - sec-05-03-biograd
+  position:
+    lat: 43.93971
+    lon: 15.4419
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: 'Google Maps (Ortseintrag „Marina Šangulin“), abgerufen 08.12.2026 auf Peters Hinweis; Verzeichnisangabe, nicht
+      amtlich. '
 - id: pl-tkon
   name: Tkon
   kind: Ort
@@ -1313,6 +1390,13 @@ places:
   kind: Ort
   sections:
   - sec-08-03-pirovacki-zaljev
+  position:
+    lat: 43.8042
+    lon: 15.6433
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Wikidata Q930516 („Tisno“), abgerufen 08.12.2026; Übersichtspunkt, nicht amtlich. Ortsmitte bei der Klappbrücke.
 - id: pl-aci-marina-jezera
   name: ACI Marina Jezera
   kind: Marina
@@ -1448,6 +1532,14 @@ places:
   kind: Marina
   sections:
   - sec-09-04-krka
+  position:
+    lat: 43.8191
+    lon: 15.919
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: 'Google Maps (Ortseintrag „ACI Marina Skradin“), abgerufen 08.12.2026 auf Peters Hinweis; Verzeichnisangabe, nicht
+      amtlich. '
 - id: pl-plic-veli-brak
   name: Plić Veli Brak
   kind: Untiefe
@@ -1538,6 +1630,14 @@ places:
   kind: Marina
   sections:
   - sec-10-03-primosten
+  position:
+    lat: 43.57189
+    lon: 15.94074
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Google Maps (Ortseintrag „Marina Kremik d.o.o.“), abgerufen 08.12.2026 auf Peters Hinweis; Verzeichnisangabe, nicht
+      amtlich. Passt zur Textangabe nördlicher Arm der Luka Peleš.
 - id: pl-rt-podvara
   name: Rt Podvara
   kind: Kap
