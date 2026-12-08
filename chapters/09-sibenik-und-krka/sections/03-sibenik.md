@@ -2,11 +2,11 @@
 id: sec-09-03-sibenik
 number: '9.3'
 title: Šibenik
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 9.3 Šibenik

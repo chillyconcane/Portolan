@@ -2,11 +2,11 @@
 id: sec-05-05-rivanjski-kanal
 number: '5.5'
 title: Rivanjski kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.5 Rivanjski kanal

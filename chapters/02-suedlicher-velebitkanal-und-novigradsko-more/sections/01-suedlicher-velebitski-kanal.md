@@ -2,11 +2,11 @@
 id: sec-02-01-suedlicher-velebitski-kanal
 number: '2.1'
 title: Südlicher Velebitski kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.1 Südlicher Velebitski kanal

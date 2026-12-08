@@ -2,11 +2,11 @@
 id: sec-01-05-ostseite-und-bora
 number: '1.5'
 title: 'Westküste: Šimuni und Novalja'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.5 Westküste: Šimuni und Novalja

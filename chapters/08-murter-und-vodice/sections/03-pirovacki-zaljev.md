@@ -2,11 +2,11 @@
 id: sec-08-03-pirovacki-zaljev
 number: '8.3'
 title: Murter und Vodice
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 8.3 Murter und Vodice
