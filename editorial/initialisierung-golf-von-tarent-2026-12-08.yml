@@ -30,7 +30,7 @@ befunde:
   abschnitt: book
   art: bild
   schweregrad: hinweis
-  befund: Auf den zugeordneten Quellseiten liegen 19 Bildobjekte (14 Skizzen, 5 Fotos, Typ geschätzt); Abgleich mit Queue #265
+  befund: Auf den zugeordneten Quellseiten liegen 19 Bildobjekte (14 Skizzen, 5 Fotos, Typ geschätzt); Abgleich mit Bildqueue (Issue 265)
     und byte-gleiche Sicherung stehen aus.
   richtung: Bildthread; Liste im Projektordner bandauszuege/golf-von-tarent/bilder.yml.
   status: offen
