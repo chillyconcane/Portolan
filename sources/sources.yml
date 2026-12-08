@@ -11,7 +11,9 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners
+    14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung,
+    keine pauschale Neubestätigung vorhandener Angaben.
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
@@ -104,7 +106,8 @@ references:
     - - 2026
       - 11
       - 27
-  note: Wetter- und Revierportal; Trogir, Brač, Hvar. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
+  note: 'Wetter- und Revierportal; Trogir, Brač, Hvar. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
+    Trogir: Brücke 2,80 m.'
   gw:
     kind: web
 - id: src-web-total-croatia-sailing
@@ -177,5 +180,92 @@ references:
       - 11
       - 27
   note: Nautikportal; Vis. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
+  gw:
+    kind: web
+- id: src-web-croatia-yachting-charter-trogir
+  type: webpage
+  title: Marina Trogir ACI
+  author:
+  - literal: Croatia Yachting Charter
+  URL: https://www.croatia-yachting-charter.com/de/destinationen/split-umgebung/trogir/marina-trogir-aci
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Charterportal; Brücke 2,80 m, Tiefe 4,5 m; nennt noch das Feuer Rt Čubrijan, teilweise veraltet.
+    Nur über den Suchindex gelesen. Nicht zur Navigation.
+  gw:
+    kind: web
+- id: src-web-wikipedia-ciovo
+  type: webpage
+  title: Čiovo
+  author:
+  - literal: Wikipedia
+  URL: https://de.wikipedia.org/wiki/%C4%8Ciovo
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Am 8. Dezember 2026 direkt gelesen: beide Brücken als Klappbrücken, neue Brücke eröffnet 17.
+    Juli 2018. Nicht zur Navigation.'
+  gw:
+    kind: web
+- id: src-web-hrvatske-ceste-ciovo
+  type: webpage
+  title: Information on the passage of vessels through the Čiovo Bridge Area
+  author:
+  - literal: Hrvatske ceste
+  URL: https://hrvatske-ceste.hr/en/pages/useful-information/documents/68-information-on-the-passage-of-vessels-through-the-ciovo-bridge-area
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Amtliche Seite der kroatischen Straßenverwaltung; am Abrufdatum nur über den Suchindex gelesen.
+  gw:
+    kind: web
+- id: src-web-croatiaweek-ciovo-bridge
+  type: webpage
+  title: New Bridge Connecting Čiovo Island with the Mainland Opens
+  author:
+  - literal: Croatia Week
+  URL: https://www.croatiaweek.com/?p=64860
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Pressemeldung zur Eröffnung 2018; nur über den Suchindex gelesen. Nicht zur Navigation.
+  gw:
+    kind: web
+- id: src-web-sea-seek-trogir
+  type: webpage
+  title: ACI Marina Trogir Kastelanski Z
+  author:
+  - literal: sea-seek
+  URL: https://www.sea-seek.com/en/ACI-Marina-Trogir-Kastelanski-Z
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Revierportal mit Nutzerbeiträgen (Forenquelle), ältere Angaben; nur über den Suchindex gelesen.
+    Nicht zur Navigation.
+  gw:
+    kind: web
+- id: src-web-marinatips-trogir
+  type: webpage
+  title: ACI Marina Trogir
+  author:
+  - literal: marinatips
+  URL: https://www.marinatips.com/catalog/aci-marina-trogir-trogir-opcina-trogir-ciovo-croatia
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Revierportal mit Nutzerbeiträgen (Forenquelle); nur über den Suchindex gelesen. Nicht zur Navigation.
   gw:
     kind: web
