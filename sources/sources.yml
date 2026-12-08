@@ -26,6 +26,21 @@ references:
   gw:
     kind: book
     license: gemeinfrei (17 U.S.C. § 105)
+- id: src-nga-pub113-2025
+  type: book
+  title: List of Lights, Radio Aids and Fog Signals, Pub. 113 (Ausgabe November 2025)
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+      - 11
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Bethesda, MD
+  note: Informationsstand 15.11.2025; Abgleich 08.12.2026
+  gw:
+    kind: book
+    license: gemeinfrei (17 U.S.C. § 105)
 - id: src-web-aade-etepai
   type: webpage
   title: 'eTEPAI: Fee for Leisure Ships'
@@ -457,6 +472,58 @@ references:
     - - 2026
       - 12
       - 5
-  note: Amtsblatt der EU. Nur über Suchauszug gelesen; die Liste der griechischen Seehäfen war darin nicht vollständig.
+  note: Amtsblatt der EU. Volltext am 08.12.2026 im Browser gelesen (griechische Seegrenzübergänge vollständig).
+  gw:
+    kind: web
+- id: src-web-lim-ierissou-athos-2019
+  type: webpage
+  title: 'Δελτίο Τύπου Λιμεναρχείου Ιερισσού (12.6.2019): Ειδικός Κανονισμός Λιμένα Αγίου Όρους αριθ. 01 (ΥΑ 2133.2/40999/2019, ΦΕΚ Β΄ 2131/06.06.2019)'
+  author:
+  - literal: Λιμεναρχείο Ιερισσού
+  issued:
+    date-parts:
+    - - 2019
+      - 6
+      - 12
+  URL: https://dimosvolvis.gr/%CE%B4%CE%B5%CE%BB%CF%84%CE%B9%CE%BF-%CF%84%CF%85%CF%80%CE%BF%CF%85-%CF%84%CE%BF%CF%85-%CE%BB%CE%B9%CE%BC%CE%B5%CE%BD%CE%B1%CF%81%CF%87%CE%B5%CE%B9%CE%BFy-%CE%B9%CE%B5%CF%81%CE%B9%CF%83%CF%83%CE%BF/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Amtliche Mitteilung der Hafenbehörde Ierissos, veröffentlicht auf der Seite der Gemeinde Volvi; am 08.12.2026 im Browser gelesen. Der Volltext des ΦΕΚ (e-nomothesia.gr) war nicht abrufbar.
+  gw:
+    kind: web
+- id: src-web-necca-alonissos-tickets
+  type: webpage
+  title: Tickets for National Marine Park of Alonissos
+  author:
+  - literal: NECCA
+  URL: https://alonissos-tickets.necca.gov.gr/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Amtliches Ticketportal der Schutzgebietsverwaltung; Preis für die Kategorie „Visitor“ ohne Ermäßigung am 08.12.2026 im Browser gelesen.
+  gw:
+    kind: web
+- id: src-web-energean-fy2025
+  type: webpage
+  title: 'Energean plc: 2025 Full Year Results (19.3.2026)'
+  author:
+  - literal: Energean plc
+  issued:
+    date-parts:
+    - - 2026
+      - 3
+      - 19
+  URL: https://www.lse.co.uk/rns/ENOG/2025-full-year-results-ykpingpxims1wx7.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Börsenmitteilung des Betreibers. Nur über Suchauszug gelesen; die Seite war im Browser hinter einer Bot-Prüfung.
   gw:
     kind: web
