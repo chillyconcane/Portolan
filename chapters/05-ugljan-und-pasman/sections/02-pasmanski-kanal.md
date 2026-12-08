@@ -2,11 +2,11 @@
 id: sec-05-02-pasmanski-kanal
 number: '5.2'
 title: Pašmanski kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.2 Pašmanski kanal
