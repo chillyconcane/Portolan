@@ -2,11 +2,11 @@
 id: sec-04-06-wetterberichte
 number: '4.6'
 title: Wetterberichte
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 4.6 Wetterberichte
@@ -25,11 +25,13 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellenzitate im Manuskript vorhanden; gegen die zitierten Abschnitte geprüft. Zahlen, Wind- und Funkangaben: 1 von 1 in der Quelle bestätigt. Keine Freigabe.
 
+**Nachrecherche 08.12.2026:** Amtlicher Nebenbeleg für UKW 68 als Wetterkanal: Ord. 25/2020 des Ufficio circondariale marittimo Sant'Antioco. Sendezeiten weiter nur aus nichtamtlicher Quelle. Meteomar-Seite erreichbar (geprüft 08.12.2026). Bericht: `research/nachrecherche-adria-west-2026-12-08.md` (#1256).
+
 ## Manuskript
 
 Das amerikanische Handbuch enthält keine Wetterdienste; es verweist auf eigene Funkverzeichnisse. Für Italien sind die Seewetterberichte des militärischen Wetterdienstes (Aeronautica Militare, Dienst Meteomar) die amtliche Grundlage, mit Vorhersagen und Sturmwarnungen für die Seegebiete der südlichen, mittleren und nördlichen Adria sowie des Ionischen Meeres.
 
-Im Internet stehen der Seewetterbericht unter meteoam.it/it/meteomar und die Sturmwarnungen (*avviso di burrasca*) unter meteoam.it/it/avviso-burrasca [@src-web-meteoam-meteomar]. Über UKW läuft Meteomar als ständig wiederholte Bandansage auf Kanal 68; er wird zu den Hauptterminen 00, 06, 12 und 18 UTC erneuert [@src-web-iz0kba-vhf-2026]. Diese Angaben stammen aus einer Funkamateur-Seite, nicht von amtlicher Seite; Kanäle und Sendezeiten im amtlichen Verzeichnis „Radioservizi per la navigazione“ gehen vor.
+Im Internet stehen der Seewetterbericht unter meteoam.it/it/meteomar und die Sturmwarnungen (*avviso di burrasca*) unter meteoam.it/it/avviso-burrasca [@src-web-meteoam-meteomar]. Über UKW läuft Meteomar als ständig wiederholte Bandansage auf Kanal 68; er wird zu den Hauptterminen 00, 06, 12 und 18 UTC erneuert [@src-web-iz0kba-vhf-2026]. Den Kanal 68 nennt auch eine Ordinanz der Küstenwache als Weg zum Wetterbericht [@src-gc-santantioco-ord-25-2020]; die Sendezeiten stammen nur aus einer Funkamateur-Seite. Kanäle und Sendezeiten im amtlichen Verzeichnis „Radioservizi per la navigazione“ gehen vor.
 
 Über Navtex deckt die Station Mondolfo bei Fano die Adria ab, mit Kennung U auf 518 kHz in Englisch und Kennung E auf 490 kHz in Italienisch. Im Golf von Tarent und am Absatz des Stiefels kommt die griechische Station Kerkyra (Korfu) dazu, Kennung K auf 518 kHz. Die Sendezeiten weichen in den Quellen voneinander ab und sind vor der Reise zu prüfen [@src-web-mailasail-navtex-2022; @src-web-wikipedia-navtex].
 

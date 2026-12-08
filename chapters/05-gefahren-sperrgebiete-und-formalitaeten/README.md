@@ -16,7 +16,7 @@ Die Gefahren und Vorschriften zusammenfassen, die an der ganzen italienischen K√
 | 5.2 | Thunfischnetze | `approved` |
 | 5.3 | Plattformen, Leitungen und Fischzuchten | `approved` |
 | 5.4 | Munition am Meeresgrund | `approved` |
-| 5.5 | Steinschlag am Gargano und an den Tremiti | `approved` |
+| 5.5 | Steinschlag am Gargano und an den Tremiti | `revision` |
 | 5.6 | Milit√§r | `approved` |
 | 5.7 | Verkehrstrennungsgebiete | `approved` |
 | 5.8 | Einreise und Papiere | `approved` |

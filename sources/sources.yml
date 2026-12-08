@@ -495,3 +495,58 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-gc-manfredonia-ord-12-2014
+  type: document
+  title: 'Ordinanza n. 12/2014: Interdizione specchio acqueo antistante le falesie a rischio frana nel Comune di Monte Sant''Angelo'
+  author:
+  - literal: Capitaneria di porto di Manfredonia
+  issued:
+    date-parts:
+    - - 2014
+      - 5
+      - 29
+  URL: https://www.guardiacostiera.gov.it/portale/documents/314642/1264295/12_2014+-+FALESIE+Monte+S.Angelo+MEZZA+BUONA.pdf/f97aa4b5-57d1-9737-8fc3-44026b5c5898
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Vollständig gelesen am 08.12.2026; geändert durch Ord. 15/2014 vom 11.07.2014.'
+  gw:
+    kind: web
+- id: src-gc-manfredonia-ord-11-2014
+  type: document
+  title: 'Ordinanza n. 11/2014: Interdizione specchio acqueo antistante le falesie a rischio frana nel Comune di Mattinata'
+  author:
+  - literal: Capitaneria di porto di Manfredonia
+  issued:
+    date-parts:
+    - - 2014
+      - 5
+      - 28
+  URL: https://www.guardiacostiera.gov.it/portale/documents/314642/1264295/11_2014+-++FALESIE+Mattinata+MEZZA+BUONA.pdf/7c6276cd-67c9-ac1c-cf6a-e3579a2354a5
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Nur Titel und Fundstelle geprüft am 08.12.2026.'
+  gw:
+    kind: web
+- id: src-gc-santantioco-ord-25-2020
+  type: document
+  title: 'Ordinanza n. 25/2020: Discipline ludico-diportistiche'
+  author:
+  - literal: Ufficio circondariale marittimo di Sant’Antioco
+  issued:
+    date-parts:
+    - - 2020
+  URL: https://www.guardiacostiera.gov.it/portale/documents/123833/1056028/Ordinanza+n.+25-2020+Discipline+Ludico+Diportistiche+-+pdf.pdf/7989c72c-39e3-3b8e-bf7f-d3e96144cdcb
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Nennt UKW-Kanal 68 für Wetterinformationen; Datum der Ordinanz nur als Jahr gesichert. Gelesen über den Suchindex am 08.12.2026.'
+  gw:
+    kind: web
