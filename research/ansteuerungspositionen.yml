@@ -136,7 +136,8 @@ widersprueche:
   angaben:
   - 44°7′47″ N, 15°12′36″ E
   - 44°07′54″ N, 15°12′36″ E
-  status: offen
+  status: erledigt
+  entscheidung: 'Peter 08.12.2026: gerundeter Wert (Mittel auf 0,1 Minute), Genauigkeit 0,2 sm, in story/places.yml'
   grund: Unterschiedliche Positionen desselben Marina-Auftritts; Bezug nicht hinreichend erklärt. Keine Auswahl
     oder Mittelung.
 - orts_id: pl-marina-dalmacija
@@ -144,7 +145,8 @@ widersprueche:
   angaben:
   - 44°3′14″ N, 15°18′1″ E
   - 44°3′10″ N, 15°18′4″ E
-  status: offen
+  status: erledigt
+  entscheidung: 'Peter 08.12.2026: gerundeter Wert (Mittel auf 0,1 Minute), Genauigkeit 0,2 sm, in story/places.yml'
   grund: Unterschiedliche Positionen desselben Marina-Auftritts; Bezug nicht hinreichend erklärt. Keine Auswahl
     oder Mittelung.
 - orts_id: pl-d-marin-mandalina
@@ -152,7 +154,8 @@ widersprueche:
   angaben:
   - 43°43′8″ N, 15°53′59″ E
   - 43°43′0″ N, 15°54′3″ E
-  status: offen
+  status: erledigt
+  entscheidung: 'Peter 08.12.2026: gerundeter Wert (Mittel auf 0,1 Minute), Genauigkeit 0,2 sm, in story/places.yml'
   grund: Unterschiedliche Positionen desselben Marina-Auftritts; Bezug nicht hinreichend erklärt. Keine Auswahl
     oder Mittelung.
 belegindex:

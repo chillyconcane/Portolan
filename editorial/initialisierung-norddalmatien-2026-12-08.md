@@ -78,3 +78,21 @@ Auftrag Peter: „band 4 (norddalmatien) vervollständigen“; Abschnitte nur ab
 **Geprüft:** `validate_project.py` grün; KI-Muster ohne Treffer; DOCX-Probedruck mit einem Endverzeichnis, ohne Marker und ohne Belegformeln. PDF-Satz hier nicht möglich (kein LaTeX in der Arbeitsumgebung).
 
 **Weiter offen:** b-003 (Verordnung: Ljubačka vrata, Novsko ždrilo, Krka-Mündung, Änderungen 2026; betrifft 2.2, 2.4, 2.5, 5.2, 5.4, 6.3, 7.1, 9.2, 9.4), b-010 (Krka 5 kn, Šibenski most), b-012 (50 Positionslücken, drei Betreiberwidersprüche), b-014 (Bilder, betrifft 1.2, 2.5, 3.3, 4.2, 5.3, 6.4, 7.1, 8.2, 9.2, 10.2), b-016 (PDF-Satz).
+
+## Verordnung 2026 und Positionen (8. Dezember 2026, Abend)
+
+Auftrag Peter: restliche Abschnitte weiterführen; Bilder warten auf Ortsskizzen; D-Marin-Positionen gerundet übernehmen; fehlende Positionen möglichst mit Google Maps prüfen.
+
+**Zugang:** Narodne novine war erreichbar. Gelesen wurden der amtliche Text der Verordnung NN 52/2025 und ihre einzige Änderung NN 40/2026 (in Kraft seit 25.04.2026) sowie die Begriffsbestimmungen des Seegesetzes in der Fassung NN 17/2019. Google Maps, OpenStreetMap, hhi.hr und die Kartendienste blieben gesperrt.
+
+**Eingearbeitet:**
+
+- Pašmanski tjesnac (5.2): Fahrstreifen jetzt für Schiffe und Yachten über 50 BRZ, 8 kn für alle Fahrzeuge in den bezeichneten Streifenteilen, Ankern und Liegenbleiben verboten, Lotsenpflicht ab 500 BRZ (Schiffe) und 1.000 BRZ (Yachten).
+- Kanal Sveti Ante (9.2): vollständige Regel nach Art. 66, darunter das neue Segelverbot, freie Durchfahrt unter 20 m auf der rechten Seite, Anmeldung bei Jadrija Station auf Kanal 9 und Ankerverbotsgebiet.
+- Krka (9.4): eigener Teil „Verkehrsregeln“ nach dem neuen Art. 66a; 8 kn statt 5 kn, Ausweichpflicht für Boote bis 15 m, Überholen nur an Backbord, Ankerverbot im Kanal Sveti Josip und im Skradinski kanal.
+- Ljubačka vrata (2.2) und Novsko ždrilo (2.4): kein eigener Artikel; allgemeine 8-kn-Regel für enge Kanäle.
+- Sperrbereich (7.1, 8.2): Vrgadski kanal und Pašmanski tjesnac ergänzt.
+- Verweise auf die Verordnung in 2.5, 5.4, 6.3, 7.1 und im Vorwort auf den Stand 2026 gebracht.
+- Ortsregister: drei D-Marin-Positionen gerundet, 14 weitere aus Feuerverzeichnis und Buchtext; 18 Gebiete ohne Punktposition.
+
+**Weiter offen:** b-001 (Abschließen), b-010 (lichte Höhe der Šibenski most), b-012 (15 Orte ohne Kartenabgleich), b-014 (Bilder; betrifft 1.2, 2.5, 3.3, 4.2, 5.3, 6.4, 7.1, 8.2, 9.2, 10.2), b-016 (PDF-Satz).

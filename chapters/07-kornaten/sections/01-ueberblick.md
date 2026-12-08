@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Initialisierung, Entwurf):** Text eigenständig neu gefasst und nach Orten (###) und Themen (####) gegliedert. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Sektor 11, PDF-S. 174–182) und NGA Pub. 113, November 2025 (Feuer Nr. 12600–13340, PDF-Textebene). Verkehrsregeln nach dem Bericht nachrecherche-adria-ost-nord vom 08.12.2026 (Pravilnik NN 52/2025, im Browser gelesen); Änderungen NN 40/2026, 53/2026 und 75/2026 nicht ausgewertet. Marinadaten aus Revierportalen (Recherche 27.11.2026) und Websuche vom 08.12.2026, nicht beim Betreiber bestätigt. Belegzuordnung in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-norddalmatien-2026-12-08.yml. Keine Freigabe.
 
+**Fortschreibung 08.12.2026 (Verordnung Stand 2026):** Verkehrsregeln mit dem amtlichen Text der Verordnung NN 52/2025 und ihrer einzigen Änderung NN 40/2026 (in Kraft seit 25.04.2026, beide aus den Narodne novine gelesen) abgeglichen; NN 53/2026 und 75/2026 ändern sie nach der Fundstellenliste des Ministeriums nicht. Art. 65 (Mala Proversa) unverändert; Sperrbereich nach Art. 63 (Grenzen unverändert, seit 2026 mit dem Vrgadski kanal im Namen) und Art. 64 (Pašmanski tjesnac, Lotsenpflicht neu) ergänzt. Keine Freigabe.
+
 ## Manuskript
 
 ### Kornat und Prolaz Proversa
@@ -39,7 +41,7 @@ Der Prolaz Proversa trennt Dugi otok und Kornat. Inselchen und Untiefen versperr
 
 #### Mala Proversa
 
-Für die Durchfahrt Mala Proversa gilt nach der kroatischen Verordnung über die Sicherheit der Seeschifffahrt (2025):
+Für die Durchfahrt Mala Proversa gilt nach der kroatischen Verordnung über die Sicherheit der Seeschifffahrt (2025, geändert 2026):
 
 - Gesperrt für Schiffe ab 500 BRZ.
 - Fahrzeuge, die von NO kommen, haben Vorrang. Fahrzeuge bis 15 m behindern größere nicht.
@@ -48,7 +50,7 @@ Für die Durchfahrt Mala Proversa gilt nach der kroatischen Verordnung über die
 
 ### Sperrbereich für große Schiffe
 
-In den Kanälen zwischen Kornat und Dugi otok im Westen und Pašman und Ugljan im Osten besteht ein Sperrbereich, der von Žirje im Süden bis Molat im Norden reicht und in der Seekarte eingetragen ist. Nach der kroatischen Verordnung (2025) dürfen das Gebiet Sedmovraće, der Srednji kanal und das Murtersko more mit dem Žirjanski kanal von Schiffen ab 500 BRZ und von Yachten ab 1.000 BRZ nur mit Küstenlotsen oder im Linienverkehr befahren werden. Das Seehandbuch schließt zusätzlich Fahrzeuge mit gefährlichen Stoffen und nicht gasfreie Fahrzeuge aus; ölbeladene Schiffe dürfen den Bereich danach ausnahmsweise mit Lotsen vom 1. Oktober bis 31. März befahren (Stand 2024).
+In den Kanälen zwischen Kornat und Dugi otok im Westen und Pašman und Ugljan im Osten besteht ein Sperrbereich, der von Žirje im Süden bis Molat im Norden reicht und in der Seekarte eingetragen ist. Die kroatische Verordnung (2025, geändert 2026) regelt darin das Gebiet Sedmovraće, den Srednji kanal, das Murtersko more mit dem Žirjanski und dem Vrgadski kanal sowie den Pašmanski tjesnac. Schiffe ab 500 BRZ und Yachten ab 1.000 BRZ fahren dort nur mit Küstenlotsen oder im Linienverkehr. Das Seehandbuch schließt zusätzlich Fahrzeuge mit gefährlichen Stoffen und nicht gasfreie Fahrzeuge aus; ölbeladene Schiffe dürfen den Bereich danach ausnahmsweise mit Lotsen vom 1. Oktober bis 31. März befahren (Stand 2024).
 
 ### Nationalpark Kornati
 

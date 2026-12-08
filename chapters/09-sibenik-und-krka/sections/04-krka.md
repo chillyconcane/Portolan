@@ -17,7 +17,7 @@ Die Krka von Šibenik bis Skradin mit Fahrregeln, Brücken, Nationalpark und ACI
 
 ## Kurzbeschreibung
 
-Ständiger auslaufender Strom; Rechtsfahrgebot und 5 kn; Brücken und Fahrtende hinter Skradin; Untiefen im Prokljansko jezero; Nationalparkeintritt; ACI Marina Skradin.
+Ständiger auslaufender Strom; Fahrregeln und 8 kn; Brücken und Fahrtende hinter Skradin; Untiefen im Prokljansko jezero; Nationalparkeintritt; ACI Marina Skradin.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,11 +27,24 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Initialisierung, Entwurf):** Text eigenständig neu gefasst und nach Orten (###) und Themen (####) gegliedert. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Sektor 11, PDF-S. 174–182) und NGA Pub. 113, November 2025 (Feuer Nr. 12600–13340, PDF-Textebene). Verkehrsregeln nach dem Bericht nachrecherche-adria-ost-nord vom 08.12.2026 (Pravilnik NN 52/2025, im Browser gelesen); Änderungen NN 40/2026, 53/2026 und 75/2026 nicht ausgewertet. Marinadaten aus Revierportalen (Recherche 27.11.2026) und Websuche vom 08.12.2026, nicht beim Betreiber bestätigt. Belegzuordnung in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-norddalmatien-2026-12-08.yml. Keine Freigabe.
 
+**Fortschreibung 08.12.2026 (Verordnung Stand 2026):** Verkehrsregeln mit dem amtlichen Text der Verordnung NN 52/2025 und ihrer einzigen Änderung NN 40/2026 (in Kraft seit 25.04.2026, beide aus den Narodne novine gelesen) abgeglichen; NN 53/2026 und 75/2026 ändern sie nach der Fundstellenliste des Ministeriums nicht. Fahrregeln nach dem 2026 eingefügten Art. 66a: 8 kn statt der 5 kn aus Revierquellen; Ausweichpflicht der brodice (bis 15 m Rumpflänge nach Art. 5 Pomorski zakonik in der Fassung NN 17/2019), Überholen, Ankerverbot, Lotsenpflicht. Brückenhöhe der Šibenski most weiterhin nicht amtlich bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 Das Wasser der Krka fließt im Nordostteil in das Becken von Šibenik und erzeugt den ständigen Strom zum Kanal Sveti Ante (9.2).
 
-Die Krka ist bis Skradin befahrbar, im Fahrwasser rund 7 m tief. Auf dem Fluss gilt Rechtsfahrgebot; Revierquellen nennen höchstens 5 kn. Für die Krka-Mündung gelten eigene Bestimmungen der kroatischen Verordnung (9.2).
+Die Krka ist bis Skradin befahrbar, im Fahrwasser rund 7 m tief.
+
+#### Verkehrsregeln
+
+Von der Linie Feuer Rt Martinska–Uvala Crnica bis zum Hafen Skradin gilt nach der kroatischen Verordnung über die Sicherheit der Seeschifffahrt (2025, geändert 2026):
+
+- Höchstgeschwindigkeit 8 kn; bei starkem auslaufendem Strom nur so schnell, wie es zum sicheren Steuern nötig ist.
+- Boote bis 15 m Rumpflänge, nach kroatischem Seerecht brodice und damit auch die meisten Charteryachten, halten sich an das rechte Ufer und machen größeren Yachten und Schiffen Platz.
+- Überholt wird nur an der Backbordseite des Vorausfahrenden und ohne schädlichen Schwell; wer überholt wird, weicht nach Steuerbord aus.
+- Im Kanal Sveti Josip und im Skradinski kanal von Rt Oštrica am Prokljansko jezero bis Skradin ist Ankern verboten. Boote bis 15 m dürfen nur in den Buchten ankern; dort ist auch Baden erlaubt.
+- Wer manövrierunfähig wird, ankert dort, wo er den Verkehr nicht behindert.
+- Schiffe ab 500 BRZ und Yachten ab 1.000 BRZ fahren nur mit Küstenlotsen.
 
 #### Brücken
 

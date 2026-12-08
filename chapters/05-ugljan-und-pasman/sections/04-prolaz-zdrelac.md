@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Initialisierung, Entwurf):** Text eigenständig neu gefasst und nach Orten (###) und Themen (####) gegliedert. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Sektor 11, PDF-S. 174–182) und NGA Pub. 113, November 2025 (Feuer Nr. 12600–13340, PDF-Textebene). Verkehrsregeln nach dem Bericht nachrecherche-adria-ost-nord vom 08.12.2026 (Pravilnik NN 52/2025, im Browser gelesen); Änderungen NN 40/2026, 53/2026 und 75/2026 nicht ausgewertet. Marinadaten aus Revierportalen (Recherche 27.11.2026) und Websuche vom 08.12.2026, nicht beim Betreiber bestätigt. Belegzuordnung in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-norddalmatien-2026-12-08.yml. Keine Freigabe.
 
+**Fortschreibung 08.12.2026 (Verordnung Stand 2026):** Verkehrsregeln mit dem amtlichen Text der Verordnung NN 52/2025 und ihrer einzigen Änderung NN 40/2026 (in Kraft seit 25.04.2026, beide aus den Narodne novine gelesen) abgeglichen; NN 53/2026 und 75/2026 ändern sie nach der Fundstellenliste des Ministeriums nicht. Art. 57 (Ždrelac) durch die Änderung 2026 nicht berührt; Verweis auf die geltende Fassung angepasst. Keine Freigabe.
+
 ## Manuskript
 
 Ugljan und Pašman bilden auf ganzer Länge eine Barriere an der Nordostseite des Srednji kanal. Einzige Lücke ist der Prolaz Ždrelac (Mali Ždrelac), eine enge Durchfahrt mit 4 m Tiefe. Das Kastell Sveti Mihovil mit Signalstation am Südhang von Ugljan ist von den meisten Teilen des Srednji kanal aus zu sehen.
@@ -41,7 +43,7 @@ In der Durchfahrt läuft starker Strom; Revierberichte nennen bis 4 kn bei Gezei
 
 #### Fahrregeln
 
-Nach der kroatischen Verordnung über die Sicherheit der Seeschifffahrt (2025) gilt:
+Nach der kroatischen Verordnung über die Sicherheit der Seeschifffahrt (2025, geändert 2026) gilt:
 
 - Höchstgeschwindigkeit 8 kn.
 - Vorrang hat, wer von NO kommt; Linienschiffe haben Vorrang vor allen anderen.

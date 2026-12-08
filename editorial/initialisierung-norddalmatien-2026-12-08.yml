@@ -30,8 +30,12 @@ befunde:
   richtung: 'Konsolidierte Fassung lesen und die betroffenen Abschnitte 2.2, 2.4, 9.2 und 9.4 abgleichen. Stand 08.12.2026
     (Vervollständigung): Teilweise: Kanal Sveti Ante (Genehmigung Jadrija ab 20 m, Fischereiverbot) ergänzt; Novsko ždrilo
     8 kn nach Pomorski leksikon. Offen bleiben der Wortlaut für Ljubačka vrata, Novsko ždrilo und Krka-Mündung sowie die Änderungen
-    2026; narodne-novine.nn.hr, zakon.hr und hhi.hr sind aus der Arbeitsumgebung gesperrt.'
-  status: offen
+    2026; narodne-novine.nn.hr, zakon.hr und hhi.hr sind aus der Arbeitsumgebung gesperrt. Stand 08.12.2026 (Verordnung 2026):
+    Amtlicher Text NN 52/2025 und NN 40/2026 aus den Narodne novine gelesen; NN 53/2026 und 75/2026 ändern die Verordnung
+    nicht. Ljubačka vrata und Novsko ždrilo haben keine eigenen Artikel (allgemeine 8-kn-Regel nach Art. 50 Abs. 1); Kanal
+    Sveti Ante nach Art. 66 mit Segelverbot 2026, Krka-Mündung nach Art. 66a, Pašmanski tjesnac nach Art. 64 (Fassung 2026)
+    eingearbeitet; Abschnitte 2.2, 2.4, 2.5, 5.2, 5.4, 6.3, 7.1, 8.2, 9.2, 9.4 und Vorwort angepasst.'
+  status: erledigt
   quelle: editorial/initialisierung-norddalmatien-2026-12-08.md
 - id: b-004
   abschnitt: sec-05-02-pasmanski-kanal
@@ -98,9 +102,11 @@ befunde:
   abschnitt: sec-09-04-krka
   art: fakt
   schweregrad: mittel
-  befund: 'Krka: 5 kn und Brückenhöhen (27 m, 56 m) nur nach Revierquellen.'
+  befund: 'Krka: lichte Höhe der Šibenski most (27 m) nur nach Revierquellen.'
   richtung: 'Amtliche Fahrwasserregel und Brückendaten beschaffen. Stand 08.12.2026 (Vervollständigung): A1-Krka-Brücke auf
-    65 m berichtigt. Offen: 5 kn nur nach Revierquellen, lichte Höhe der Šibenski most (27 m) unbestätigt.'
+    65 m berichtigt. Offen: 5 kn nur nach Revierquellen, lichte Höhe der Šibenski most (27 m) unbestätigt. Stand 08.12.2026
+    (Verordnung 2026): 5 kn durch 8 kn nach Art. 66a ersetzt. Offen bleibt nur die lichte Höhe der Šibenski most (27 m nach
+    Revierquellen; Wikipedia nennt 30,8 m Bauhöhe ohne Bezug); hhi.hr und Kartendienste sind aus der Arbeitsumgebung gesperrt.'
   status: offen
   quelle: editorial/initialisierung-norddalmatien-2026-12-08.md
 - id: b-011
@@ -115,11 +121,14 @@ befunde:
 - id: b-012
   abschnitt: book
   art: fakt
-  schweregrad: mittel
+  schweregrad: gering
   befund: '81 Pflichtlücken bei Positionen aus dem Kartenabgleich (PR #1250). Bezug initialisierung-2026-12-07.yml#b-015.'
   richtung: 'Gezielt je Ort ergänzen; nur bestätigte Werte übernehmen. Stand 08.12.2026 (Vervollständigung): 31 von 81 Lücken
     aus Feuerliste und Seehandbuch geschlossen; 50 offen, dazu drei Betreiberwidersprüche (D-Marin Borik, Dalmacija, Mandalina).
-    Betrifft das Ortsregister, nicht den Lesetext.'
+    Betrifft das Ortsregister, nicht den Lesetext. Stand 08.12.2026 (Positionen nach Peters Entscheidung): drei D-Marin-Positionen
+    gerundet, 14 weitere aus Feuerverzeichnis und Buchtext eingetragen, 18 Gebiete ohne Punktposition; 15 Orte (Obrovac, Planik,
+    Buchten von Silba und Molat, Marinas Zadar, Vitrenjak, Kornati, Šangulin, Kremik, ACI Skradin, Tisno) brauchen einen Kartenabgleich,
+    Google Maps ist von hier gesperrt.'
   status: offen
   quelle: editorial/initialisierung-norddalmatien-2026-12-08.md
 - id: b-013

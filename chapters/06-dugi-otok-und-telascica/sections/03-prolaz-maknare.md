@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Initialisierung, Entwurf):** Text eigenständig neu gefasst und nach Orten (###) und Themen (####) gegliedert. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Sektor 11, PDF-S. 174–182) und NGA Pub. 113, November 2025 (Feuer Nr. 12600–13340, PDF-Textebene). Verkehrsregeln nach dem Bericht nachrecherche-adria-ost-nord vom 08.12.2026 (Pravilnik NN 52/2025, im Browser gelesen); Änderungen NN 40/2026, 53/2026 und 75/2026 nicht ausgewertet. Marinadaten aus Revierportalen (Recherche 27.11.2026) und Websuche vom 08.12.2026, nicht beim Betreiber bestätigt. Belegzuordnung in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-norddalmatien-2026-12-08.yml. Keine Freigabe.
 
+**Fortschreibung 08.12.2026 (Verordnung Stand 2026):** Verkehrsregeln mit dem amtlichen Text der Verordnung NN 52/2025 und ihrer einzigen Änderung NN 40/2026 (in Kraft seit 25.04.2026, beide aus den Narodne novine gelesen) abgeglichen; NN 53/2026 und 75/2026 ändern sie nach der Fundstellenliste des Ministeriums nicht. Art. 61 (Sedmovraće) durch die Änderung 2026 nicht berührt; Verweis auf die geltende Fassung angepasst. Keine Freigabe.
+
 ## Manuskript
 
 Der Prolaz Maknare (44°12'N, 14°56'E) führt nach Osten durch die Inselchen vor dem Nordende von Dugi otok in das Virsko more am Nordende des Zadarski kanal; das Seehandbuch nennt es Visko More. Die Durchfahrt ist bei Tag und Nacht befahrbar. Die übliche Mindesttiefe im Fahrwasser ist 10 m; wer den Felsgrund mit 11 m 0,3 sm SSW von Rt Bonaster meidet, hat mindestens 15 m. Plić Bonaster mit 6,5 m liegt etwa 0,3 sm östlich von Rt Bonaster.
@@ -43,4 +45,4 @@ Der Flutstrom setzt in der Enge mit 2,5 kn nach Osten und trifft auf den nach No
 
 #### Seekabel und Regeln
 
-Im Prolaz Maknare liegen Seekabel. Nach der kroatischen Verordnung von 2025 ist das Gebiet Sedmovraće um die Durchfahrt für Schiffe ab 500 BRZ und Yachten ab 1.000 BRZ gesperrt, außer mit Küstenlotsen oder im Linienverkehr. Tiefgehenden Schiffen empfiehlt das Seehandbuch die Durchfahrt nur bei Tag.
+Im Prolaz Maknare liegen Seekabel. Nach der kroatischen Verordnung (2025, geändert 2026) ist das Gebiet Sedmovraće um die Durchfahrt für Schiffe ab 500 BRZ und Yachten ab 1.000 BRZ gesperrt, außer mit Küstenlotsen oder im Linienverkehr. Tiefgehenden Schiffen empfiehlt das Seehandbuch die Durchfahrt nur bei Tag.

@@ -2584,3 +2584,66 @@ fortschreibung_2026_12_08_vervollstaendigung:
   - pl-rt-konj
   - pl-luka-peles
   - pl-marina-kremik
+fortschreibung_2026_12_08_positionen_peter:
+  datum: '2026-12-08'
+  entscheidung: 'Peter 08.12.2026: D-Marin-Positionen gerundet übernehmen; für Kanäle, Durchfahrten, Inseln, die Krka und den
+    Nationalpark keine Punktposition; fehlende Positionen möglichst mit Google Maps prüfen.'
+  verfahren: Google Maps, OpenStreetMap und Nominatim sind aus der Arbeitsumgebung gesperrt (HTTP 403 am Proxy), Wikidata nur
+    mit Ratenbegrenzung. Positionen deshalb aus NGA Pub. 113 (November 2025) bei eindeutigem Namens- oder Kennungsbezug und
+    aus Richtungs- und Entfernungsangaben des Buchtexts (source derived); keine Ersatzposition aus Nachbarorten.
+  eingetragen: 17
+  ohne_punktposition: 18
+  weiter_offen: 15
+  eingetragene_orte:
+  - pl-silba-osthafen
+  - pl-ist-hafen
+  - pl-bokanjac
+  - pl-marina-borik
+  - pl-marina-dalmacija
+  - pl-luka-gazenica
+  - pl-sidriste-zaton
+  - pl-privlacki-zaton
+  - pl-hrid-galijolica
+  - pl-sali
+  - pl-zaglav
+  - pl-uvala-triluke
+  - pl-sveti-nikola
+  - pl-d-marin-mandalina
+  - pl-plic-veli-brak
+  - pl-rt-konj
+  - pl-luka-peles
+  gebiete_ohne_punktposition:
+  - pl-velebitski-kanal
+  - pl-karinsko-zdrilo
+  - pl-karinsko-more
+  - pl-zrmanja
+  - pl-premudska-vrata
+  - pl-prolaz-zapuntel
+  - pl-zadarski-kanal
+  - pl-privlacki-gaz
+  - pl-ugljan
+  - pl-pasman
+  - pl-prolaz-zdrelac
+  - pl-velo-zaplo
+  - pl-nationalpark-kornati
+  - pl-sibenska-vrata
+  - pl-krka
+  - pl-prokljansko-jezero
+  - pl-svilan
+  - pl-smokvica-vela
+  offen_kartenabgleich:
+  - pl-obrovac
+  - pl-planik
+  - pl-uvala-sv-ante-auf-silba
+  - pl-brguljski-zaljev
+  - pl-uvala-lucina-auf-molat
+  - pl-uvala-vrulje-auf-molat
+  - pl-luka-jazi
+  - pl-uvala-zapuntel
+  - pl-marina-zadar
+  - pl-marina-vitrenjak
+  - pl-marina-kornati
+  - pl-marina-sangulin
+  - pl-tisno
+  - pl-aci-marina-skradin
+  - pl-marina-kremik
