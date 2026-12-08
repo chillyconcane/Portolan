@@ -4,14 +4,17 @@ project:
   title_short: Mitteldalmatien
   working_title: Mitteldalmatien
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 5 des Quellbands buch/adria.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: 'Revierband der Serie Adria: Mitteldalmatien.'
+  description: Küste und Inseln von Rt Ploča über Trogir, Split, Šolta, Brač, die Makarska-Riviera,
+    Hvar und Vis bis zu den Außeninseln Biševo, Sveti Andrija, Brusnik und Jabuka. Eigenständige
+    Revierbeschreibung mit Ortsgliederung, Skizzen und interner Belegführung; aktuelle örtliche
+    Verfahren und variable Angaben mit ausgewiesenen Prüfgrenzen.
   target_audience: 'Skipper, die einen Törn an der Ostküste der Adria selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
-  status: concept
+  status: draft
   current_edition: 0
 ai_settings:
   hallucination_policy: strict
@@ -242,9 +245,10 @@ style:
   features:
   - Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten
   - Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend
-  - Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen
   - Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben
   - keine touristischen Werbeformeln, keine Anekdoten
+  - Eigenständige Herausgebersprache; genau ein Quellenverzeichnis am Buchende, interne Belegführung in research/.
+  - 'Gemeinsame Regeln: site/PORTOLAN-REDAKTIONSREGELN.md. Redaktionsstand nur im belegten fachlichen Umfang ausweisen.'
   source: festgelegt im Einstiegsdialog am 26.11.2026
 ai_disclosure:
   mode: functions
@@ -252,7 +256,10 @@ ai_disclosure:
 public:
   show: true
 sources:
+  enabled: true
   bibliography:
+    enabled: true
+    scope: all
     title: Für die Recherche verwendete Quellen
 cover:
   image: cover/front.png

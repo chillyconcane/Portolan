@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Kaštelanski zaliv, Hafen Split mit Fähr- und Berufsverkehr, Marinas, Einklarieren.
+Kaštelanski zaljev, Hafen Split mit Fähr- und Berufsverkehr, Marinas, Einklarieren.
 
 ## Ziel des Kapitels
 
@@ -22,4 +22,4 @@ Split als Drehscheibe des Reviers beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

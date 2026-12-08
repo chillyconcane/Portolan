@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Brücken und Fahrwasser, Marinas, Trogirski zaliv, Drvenicki kanal.
+Gebrauch und Redaktionsstand des Bands. Brücken und Fahrwasser, Marinas, Trogirski zaljev, Drvenički kanal.
 
 ## Ziel des Kapitels
 
@@ -24,4 +24,4 @@ Trogir und den Trogirski kanal beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

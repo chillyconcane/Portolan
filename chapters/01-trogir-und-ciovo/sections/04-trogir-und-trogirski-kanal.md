@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Trogirski kanal mit seinen Brücken, Stadthafen und Marinas von Trogir sowie das Sperrgebiet bei Divulje.
 
 ## Kurzbeschreibung
 
-Brücken und Fahrwasser, Marinas, Trogirski zaliv, Drvenicki kanal.
+Trogirski kanal und Brücken, Zufahrt von Westen, Stadthafen Trogir, ACI und SCT Marina Trogir, Marina Baotić in Seget Donji, Divulje.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,30 +25,30 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.32, S. 173–174; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.31, S. 172–173; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.30, S. 171–172. Zahlen, Wind- und Funkangaben: 8 von 8 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
 
+**Überarbeitung 08.12.2026 (Entwurf):** Text nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst, Ortsgliederung beibehalten. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 10.1 und 10.12–10.34, PDF-S. 161–175, elektronisch gelesen). Feuer nur gegen Pub. 113, Ausgabe 2011, verglichen; die Ausgabe November 2025 war aus der Arbeitsumgebung nicht lesbar. Angaben zu Marinas, Kanälen, Telefonnummern und Preisen aus der Recherche vom 27.11.2026 (Revierportale) übernommen, nicht beim Betreiber bestätigt; Betreiber- und Behördenseiten waren aus der Arbeitsumgebung nicht abrufbar. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-mitteldalmatien-2026-12-08.yml. Keine Freigabe.
+
 ## Manuskript
 
 ### Trogirski kanal und Brücken
 
-Der Trogirski kanal (43°31'N, 16°15'E) am Westende des Kaštelanski zaljev trennt das Festland von Čiovo. Er ist eng, mit Tonnen bezeichnet und führt durch Schlickflächen mit mindestens 4,1 m. Zwischen Trogir und Čiovo überspannt ihn eine Brücke, die früher als Drehbrücke öffnete; heute öffnet sie nicht mehr (siehe „Für Yachten“). Der Strom setzt meist nach Westen, zeitweise mit bis zu 3 kn. Bei der Drehbrücke sind Ankern und Anhalten verboten. [@src-nga-pub132-2020-stand2024, Abschn. 10.32, S. 173–174; @src-nga-pub132-2020-stand2024, Abschn. 10.31, S. 172–173; @src-nga-pub132-2020-stand2024, Abschn. 10.30, S. 171–172]
+Der Trogirski kanal (43°31'N, 16°15'E) am Westende des Kaštelanski zaljev trennt das Festland von Čiovo und führt in den Trogirski zaljev. Er ist eng, mit Tonnen bezeichnet und führt durch Schlickflächen mit mindestens 4,1 m. Der Strom setzt meist nach Westen; zeitweise wurden 3 kn gemeldet.
 
-**Für Yachten:**
+Zwischen der Altstadt von Trogir und Čiovo überspannt eine Brücke den Kanal. Sie war als Drehbrücke gebaut, öffnet heute aber nicht mehr. Für die Durchfahrt darunter werden 2,4 m bis 2,8 m Höhe angegeben; die Angaben weichen voneinander ab und sind nicht amtlich bestätigt. Im Bereich der Brücke sind Ankern und Anhalten verboten. Seit 2018 verbindet eine zweite Brücke etwa 0,6 sm östlich Čiovo direkt mit dem Festland; ihre Durchfahrtshöhe ist hier nicht belegt.
 
-- Die alte Brücke zwischen der Altstadt und Čiovo öffnet nicht mehr; darunter kommen nur Boote mit 2,4 bis 2,8 m Höhe durch, die Quellen weichen ab. Yachten laufen Trogir deshalb von Westen an, zwischen Čiovo und dem Felsen Čelice, geführt vom grünen Feuer auf Rt Čubrijan. Seit 2018 verbindet eine neue Brücke etwa 0,6 sm östlich Čiovo direkt mit dem Festland.
-
-[QUELLE PRÜFEN: Durchfahrtshöhe der neuen Čiovo-Brücke]
+Höhere Yachten laufen Trogir deshalb von Westen an: durch den Trogirski zaljev zwischen Čiovo und dem Felsen Čelice hindurch, geführt vom grünen Feuer auf Rt Čubrijan an der Südseite der Kanaleinfahrt.
 
 ### Trogir
 
-Trogir liegt auf einem Inselchen an der engsten Stelle des Kanals, durch eine Brücke mit dem Festland verbunden. Der kleine Hafen mit 335 m Liegeplätzen wird von kleinen Fahrzeugen und Küstenschiffen genutzt und hört nach der Vorlage UKW-Kanal 10 und 16 ab (Stand 2011).
+Die Altstadt von Trogir liegt auf einem Inselchen an der engsten Stelle des Kanals und ist durch eine Brücke mit dem Festland verbunden. Der kleine Stadthafen hat 335 m Liegeplätze und wird von Kleinfahrzeugen und Küstenschiffen genutzt. Die Hafenbehörde hört UKW-Kanal 10 und 16 (Stand 2024).
 
 ### ACI Marina Trogir und SCT Marina
 
-- Die **ACI Marina Trogir** liegt an der Nordseite von Čiovo gegenüber der Altstadt: rund 170 Plätze bis 25 m, bis 6 m, Muringe, UKW 17, Tel. +385 21 881 544. Westlich daneben liegt die SCT Marina Trogir. Die Hafenbehörde Trogir hört UKW 10 und 16.
+Die ACI Marina Trogir liegt an der Nordseite von Čiovo gegenüber der Altstadt: rund 170 Plätze bis 25 m Länge, Wassertiefe bis 6 m, Muringe, UKW-Kanal 17, Tel. +385 21 881 544. Die Revierportale nennen abweichende Platzzahlen und Tiefgänge; vor dem Einlaufen über UKW anmelden. Unter der Brücke setzt meist ein Strom nach Westen. Westlich daneben liegt die SCT Marina Trogir.
 
 ### Marina Baotić (Seget Donji)
 
-- Die **Marina Baotić** in Seget Donji, 1 sm westlich von Trogir, hat 100 Plätze bis 45 m, bis 8 m, UKW 17 und eine Tankstelle.
+Die Marina Baotić in Seget Donji, 1 sm westlich von Trogir, hat 100 Plätze bis 45 m Länge, Wassertiefe bis 8 m, UKW-Kanal 17 und eine Tankstelle.
 
 ### Divulje
 
-Bei Divulje, 2 sm ONO von Trogir an der Nordosteinfahrt, liegt ein früherer Wasserflugplatz mit auffälligen Hallen und einem kleinen Hafen. In einem Gebiet 600 m O und W und 250 m S der Mole von Divulje sind Fahren, Anhalten und Fischen für alle Fahrzeuge außer militärischen verboten.
+Bei Divulje, 2 sm ONO von Trogir an der Nordosteinfahrt des Kanals, liegt ein früherer Wasserflugplatz mit auffälligen Hallen und einem kleinen, durch eine Mole geschützten Hafen. In einem Gebiet, das von der Mole 600 m nach O und W und 250 m nach S reicht, sind Fahren, Anhalten und Fischen für alle Fahrzeuge außer militärischen verboten; dort liegen mehrere Festmachetonnen.

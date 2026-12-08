@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Hafen Split mit Ansteuerung, Ankerplätzen, Verboten und Verkehrsregelung; Marinas und Vereinshäfen für Yachten.
 
 ## Kurzbeschreibung
 
-Kaštelanski zaliv, Hafen Split mit Fähr- und Berufsverkehr, Marinas, Einklarieren.
+Gradska luka, Luka Lora und Sjeverna luka; Landmarken, Ankern, Hindernisse, Verkehrsdienst, Einklarieren; ACI Marina Split, Stadtkai, Marina Zenta, Spinut und Poljud.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,14 +25,16 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.31, S. 172–173; NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 10.30, S. 171–172. Zahlen, Wind- und Funkangaben: 6 von 9 in der Quelle bestätigt; nicht gefunden: 1.700 m, 3 bis 9 m; 1 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
+**Überarbeitung 08.12.2026 (Entwurf):** Text nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst, Ortsgliederung beibehalten. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 10.1 und 10.12–10.34, PDF-S. 161–175, elektronisch gelesen). Feuer nur gegen Pub. 113, Ausgabe 2011, verglichen; die Ausgabe November 2025 war aus der Arbeitsumgebung nicht lesbar. Angaben zu Marinas, Kanälen, Telefonnummern und Preisen aus der Recherche vom 27.11.2026 (Revierportale) übernommen, nicht beim Betreiber bestätigt; Betreiber- und Behördenseiten waren aus der Arbeitsumgebung nicht abrufbar. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-mitteldalmatien-2026-12-08.yml. Keine Freigabe.
+
 ## Manuskript
 
 ### Hafen Split
 
-Der große Hafen von Split (43°30'N, 16°26'E) liegt am Westende des Brački kanal und hat drei Teile:
+Der große Hafen von Split (43°30'N, 16°26'E) liegt am Westende des Brački kanal und besteht aus drei Teilen:
 
-- **Gradska luka**, der Südhafen an der Südseite der Stadt, vom Brački kanal aus erreichbar und durch Wellenbrecher geschützt, mit 1.700 m Kais und 3 bis 9 m Tiefe; vor allem für Passagierschiffe und Fähren.
-- **Luka Lora**, der Marinehafen, und **Sjeverna luka**, der nördliche Handelshafen, im Ostteil des Kaštelanski zaljev an der Nordseite der Stadt. [@src-nga-pub132-2020-stand2024, Abschn. 10.31, S. 172–173; @src-nga-pub132-2020-stand2024, Abschn. 10.30, S. 171–172]
+- **Gradska luka**, der Südhafen an der Südseite der Stadt, ist vom Brački kanal aus zu erreichen und durch Wellenbrecher geschützt. Er dient vor allem Fahrgastschiffen und Fähren; an der Außenseite der Ostmole liegen zwei Kais mit 9,5 bis 11 m.
+- **Luka Lora**, der Marinehafen, und **Sjeverna luka**, der nördliche Handelshafen, liegen im Ostteil des Kaštelanski zaljev an der Nordseite der Stadt.
 
 #### Landmarken
 
@@ -40,29 +42,25 @@ Kirchtürme, Glockentürme und hohe Gebäude der Stadt sind von See aus gut zu e
 
 #### Ankern
 
-Bei gutem Wetter ankern kleine Fahrzeuge ohne Gefahrgut etwa 0,5 sm SSO der Einfahrt in den Südhafen auf 40 bis 45 m, Schlick. Bei Bora oder starkem Südwind ist der Platz ungeeignet; dann in den Kaštelanski zaljev verlegen. Große Schiffe ankern dort SO von Kaštel Kambelovac auf 12 bis 20 m, guter Haltegrund.
+Bei gutem Wetter ankern kleinere Fahrzeuge ohne Gefahrgut etwa 0,5 sm SSO der Einfahrt in den Südhafen auf 40 bis 45 m, Schlick. Bei Bora oder starkem Südwind ist der Platz ungeeignet; dann in den Kaštelanski zaljev verlegen. Große Schiffe ankern dort SO von Kaštel Kambelovac auf 12 bis 20 m, guter Haltegrund. Für Schiffe mit gefährlicher Ladung sind östlich der Stadt eigene Ankergebiete ausgewiesen; sie sind in der Seekarte eingetragen.
 
 #### Hindernisse und Verbote
 
 - In den östlichen Zufahrten reichen Untiefen vom Ufer nach Süden.
-- Eine Leitung führt 1 sm nach SSO vom Ostteil des Südhafens; ihr Ende bezeichnet eine befeuerte Tonne.
+- Eine Rohrleitung führt vom Ostteil des Südhafens 1 sm nach SSO; ihr Ende bezeichnet eine Leuchttonne. Eine zweite, ebenfalls mit einer Leuchttonne bezeichnete Leitung liegt etwa 1,4 sm östlich von Zenta.
 - An der Südseite der Einfahrt in den Nordhafen, vor Marineanlagen und Werft, sind Anhalten, Ankern und Fischen verboten. Beim Passieren der Werft die Fahrt verringern.
-- Wracks liegen in 43°30,5'N, 16°27,5'E und 43°30,5'N, 16°27,4'E.
+- Wracks liegen in 43°30,5'N, 16°27,5'E und 43°30,5'N, 16°27,4'E. Mehrere Seekabel liegen in den Häfen und ihren Zufahrten.
 
-#### Lotsen und Einklarieren
+#### Verkehrsdienst, Lotsen und Einklarieren
 
-Die Lotsen sind nach der Vorlage über UKW-Kanal 12 erreichbar (Stand 2011).
-
-**Für Yachten:** Split ist Einklarierungshafen.
-
-[QUELLE PRÜFEN: Regeln für Sportboote im Hafengebiet von Split]
+Split ist Einklarierungshafen. Für Schiffe über 500 BRT (Bruttoregistertonnen) und für Schiffe mit gefährlicher Ladung besteht Lotsenpflicht; die Lotsen sind über UKW-Kanal 12 erreichbar. Der kroatische Verkehrsdienst (VTS) ist für die Berufsschifffahrt verbindlich: VTS Split auf UKW-Kanal 12 für das Gebiet der Zufahrten, Split Traffic auf Kanal 9 und 62 im Kaštelanski zaljev und vor dem Südhafen; die Hafenaufsicht (Port Control) arbeitet auf Kanal 9 (Stand 2024). Welche Meldungen für Sportboote gelten, ist hier nicht belegt.
 
 ![](bild:img-05-02-split-hafenplan)
 
 ### ACI Marina Split
 
-- Die **ACI Marina Split** liegt im Südwestteil des Stadthafens: rund 320 bis 355 Plätze, UKW 17, Tel. +385 21 398 599, Tankstelle 100 m nördlich. Die Fähren laufen schnell ein und aus.
+Die ACI Marina Split liegt im Südwestteil des Stadthafens: rund 320 bis 355 Plätze, UKW-Kanal 17, Tel. +385 21 398 599; eine Tankstelle liegt 100 m nördlich. Die Fähren laufen schnell ein und aus.
 
 ### Stadtkai, Marina Zenta, Spinut und Poljud
 
-- Daneben gibt es den lauten Stadtkai im Haupthafen, die Marina Zenta 1 sm östlich und die Vereinshäfen Spinut und Poljud an der Nordseite der Halbinsel, die Gäste nehmen, wenn Platz ist.
+Am Stadtkai im Haupthafen ist es laut. Die Marina Zenta liegt 1 sm östlich; die Vereinshäfen Spinut und Poljud an der Nordseite der Halbinsel nehmen Gäste, wenn Platz ist.
