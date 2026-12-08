@@ -119,8 +119,9 @@ befunde:
   befund: 'Quellbilder: Pub. 131 (2025), Sektor 18 (PDF-S. 440–456), elektronisch auf Bildobjekte geprüft. Einziges Bildobjekt
     ist die Sektorübersicht (PDF-S. 440, gedruckt 435), kein Ortsbild; nicht übernommen. Die übrigen Bildobjekte ab PDF-S.
     457 gehören zu Sektor 19 (Golf von Venedig). Für diesen Band gibt es keine Skizzen aus dem Seehandbuch.'
-  richtung: 'Eigene Fotos oder Skizzen über #265 vormerken.'
-  status: offen
+  richtung: 'Erledigt 08.12.2026: acht eigene Skizzen (Bandübersicht, Vieste, Tremiti, Termoli, Pescara, Ancona, Rimini, Porto
+    Corsini) aus OSM gezeichnet und eingebunden (#265). Fotos nicht angelegt.'
+  status: erledigt
 - id: b-013
   abschnitt: book
   art: buchweit

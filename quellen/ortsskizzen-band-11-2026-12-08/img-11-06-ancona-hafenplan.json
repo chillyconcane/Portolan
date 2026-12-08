@@ -1,0 +1,67 @@
+{
+ "bbox": [
+  13.465,
+  43.6044,
+  13.53,
+  43.635
+ ],
+ "title": "Ancona",
+ "line2": "Porto di Ancona mit abgesetztem Wellenbrecher, Marina Dorica und Hauptfeuer · Skizze, Norden oben, nicht zur Navigation",
+ "line3": "Kartendaten © OpenStreetMap-Mitwirkende (ODbL) · Seezeichen nach OpenSeaMap, Kennungen nach Pub. 113 (2025), abgerufen 08.12.2026",
+ "scale_sm": 0.25,
+ "labels": [
+  [
+   "Ancona",
+   13.508722,
+   43.613874,
+   "middle",
+   "main"
+  ],
+  [
+   "Hafen",
+   13.490067,
+   43.619156,
+   "middle",
+   "water"
+  ],
+  [
+   "Wellenbrecher",
+   13.486861,
+   43.624226,
+   "end",
+   "small"
+  ],
+  [
+   "Marina Dorica",
+   13.484675,
+   43.606269,
+   "middle",
+   "name"
+  ],
+  [
+   "Colle dei Cappuccini",
+   13.516009,
+   43.621057,
+   "middle",
+   "small"
+  ],
+  [
+   "Fl(4) W 30s",
+   13.514843,
+   43.625494,
+   "middle",
+   "light"
+  ],
+  [
+   "Adria",
+   13.473744,
+   43.628662,
+   "middle",
+   "water"
+  ]
+ ],
+ "scale_xy": [
+  160,
+  30
+ ]
+}

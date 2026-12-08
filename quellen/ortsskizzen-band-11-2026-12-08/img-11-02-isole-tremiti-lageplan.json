@@ -1,0 +1,81 @@
+{
+ "bbox": [
+  15.465,
+  42.1,
+  15.53,
+  42.145
+ ],
+ "title": "Isole Tremiti",
+ "line2": "San Domino, San Nicola, Il Cretaccio und Caprara · Skizze, Norden oben, nicht zur Navigation",
+ "line3": "Kartendaten © OpenStreetMap-Mitwirkende (ODbL) · Seezeichen nach OpenSeaMap, Kennungen nach Pub. 113 (2025), abgerufen 08.12.2026",
+ "scale_sm": 0.25,
+ "labels": [
+  [
+   "San Domino",
+   15.485404,
+   42.113617,
+   "middle",
+   "main"
+  ],
+  [
+   "Il Cretaccio",
+   15.499395,
+   42.124655,
+   "middle",
+   "small"
+  ],
+  [
+   "San Nicola",
+   15.51528,
+   42.119893,
+   "start",
+   "name"
+  ],
+  [
+   "Caprara",
+   15.506682,
+   42.133096,
+   "end",
+   "name"
+  ],
+  [
+   "Punta del Diavolo",
+   15.479574,
+   42.103011,
+   "start",
+   "small"
+  ],
+  [
+   "Fl(3) W 10s",
+   15.475493,
+   42.104743,
+   "end",
+   "light"
+  ],
+  [
+   "Fl(4) W 15s",
+   15.519215,
+   42.123356,
+   "start",
+   "light"
+  ],
+  [
+   "Fl G 3s",
+   15.500561,
+   42.117296,
+   "end",
+   "light"
+  ],
+  [
+   "Fl W 5s",
+   15.519215,
+   42.136775,
+   "middle",
+   "light"
+  ]
+ ],
+ "scale_xy": [
+  300,
+  400
+ ]
+}

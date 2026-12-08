@@ -31,6 +31,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
+![](bild:img-11-08-rimini-hafenplan)
+
 ### Porto di Rimini
 
 Der kleine Porto di Rimini (44°04'N, 12°35'E) besteht aus den befestigten Ufern der Marecchia zwischen zwei Molen. Er ist 2,9 bis 3,7 m tief, versandet und wird vor allem von kleinen Fahrzeugen, Sportbooten, kleinen Fähren und Yachten genutzt; höchstens 3,2 m Tiefgang. Der Hafen hört UKW-Kanal 11 und 16.

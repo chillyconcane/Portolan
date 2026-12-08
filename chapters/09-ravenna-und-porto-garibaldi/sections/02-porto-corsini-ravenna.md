@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
+![](bild:img-11-09-porto-corsini-hafenplan)
+
 ### Einfahrt und Kanal
 
 Porto Corsini (44°30'N, 12°17'E) ist durch den Canale di Ravenna mit der Stadt Ravenna verbunden. Die Außeneinfahrt liegt zwischen zwei Wellenbrechern, die bis 1,5 sm nach Osten reichen. Ein ausgebaggertes, etwa 100 m breites Fahrwasser, 2021 mit 10,1 m gemeldet, führt nach WSW zwischen zwei Innenmolen; der Canale Baiona setzt es kurz nach Westen fort, der Canale di Ravenna führt 3 sm nach SW zum Handelshafen Largo San Vitale und weiter zur Darsena di Ravenna. Eine Windkraftanlage steht 0,9 sm von der Wurzel des südlichen Außenwellenbrechers entfernt.

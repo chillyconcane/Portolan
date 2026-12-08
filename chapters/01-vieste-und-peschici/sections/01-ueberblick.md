@@ -31,6 +31,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
+![](bild:img-11-01-gargano-po-delta-uebersicht)
+
 ### Gebrauch und Redaktionsstand
 
 Redaktionsstand: Dezember 2026. Abweichende Prüfstände einzelner Revierangaben sind gesondert ausgewiesen.

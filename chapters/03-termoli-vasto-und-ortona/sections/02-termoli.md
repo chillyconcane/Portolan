@@ -31,6 +31,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
+![](bild:img-11-03-termoli-hafenplan)
+
 ### Halbinsel und Feuer
 
 Termoli (42°00'N, 15°00'E) liegt auf einer flachen, felsigen, 21 m hohen Halbinsel. Die Altstadt auf der Spitze ist von einer auffälligen Mauer umgeben, die Neustadt liegt südlich auf einem flachen Hügel. Auf der Festung am Nordende steht das Feuer Termoli auf einem weißen Gitterturm von 19 m: Fl.(2)W 10s, 41 m, 15 sm.
