@@ -14,7 +14,8 @@ Aufruf (im Checkout von Portolan, Buchbranch vorher holen):
   python3 site/werkzeug/nacharbeit_issue.py --branch buch/<slug> --band 3 --name Kvarner \
       --serie Adria --initial 1306 [--anlegen]
 Ohne --anlegen wird nur der Text ausgegeben. Mit --anlegen legt `gh api` den Issue
-„NACHARBEIT Band <N> – <Name>“ an und gibt Nummer und Link aus.
+„NACHARBEIT Band <N> – <Name>“ an (mit --serie-im-titel „NACHARBEIT <Serie> Band <N> – <Name>“,
+passend zu den INITIAL-Issues der übrigen Serien) und gibt Nummer und Link aus.
 """
 import argparse
 import datetime as dt
@@ -126,6 +127,8 @@ def main():
     ap.add_argument('--name', required=True)
     ap.add_argument('--serie', required=True)
     ap.add_argument('--initial', required=True, type=int, help='Nummer des INITIAL-Issues')
+    ap.add_argument('--serie-im-titel', action='store_true',
+                    help='Titel „NACHARBEIT <Serie> Band N – Name“ wie die INITIAL-Issues der übrigen Serien')
     ap.add_argument('--anlegen', action='store_true', help='Issue anlegen statt nur ausgeben')
     args = ap.parse_args()
 
@@ -133,7 +136,8 @@ def main():
     if not chapters:
         sys.exit('Keine Abschnitte im Buchbranch gefunden.')
     text = body(args.branch, args.band, args.name, args.serie, args.initial, chapters, dt.date.today())
-    title = f'NACHARBEIT Band {args.band} – {args.name}'
+    serie = f'{args.serie} ' if args.serie_im_titel else ''
+    title = f'NACHARBEIT {serie}Band {args.band} – {args.name}'
     if not args.anlegen:
         print(f'# {title}\n\n{text}')
         return
