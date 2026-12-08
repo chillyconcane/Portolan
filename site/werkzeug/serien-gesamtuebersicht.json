@@ -1,5 +1,5 @@
 {
-  "_hinweis": "Gesamt-Issues je Serie (site/werkzeug/serien_gesamtuebersicht.py). Neue Serie: Eintrag mit Serien-ID, Gesamt-Issue und den Band-Issues in Bandfolge ergänzen, optional „nacharbeit“ mit den NACHARBEIT-Issues in derselben Folge. Die Serie Archiv bekommt keinen.",
+  "_hinweis": "Gesamt-Issues je Serie (site/werkzeug/serien_gesamtuebersicht.py). Neue Serie: Eintrag mit Serien-ID, Gesamt-Issue und den Band-Issues in Bandfolge ergänzen, optional „nacharbeit“ mit den NACHARBEIT-Issues in derselben Folge (0 = Band noch ohne Abschnitte, kein NACHARBEIT-Issue). Die Serie Archiv bekommt keinen.",
   "serien": [
     {
       "id": "ser-revier-adria",
@@ -12,115 +12,134 @@
       "id": "ser-revier-balearen",
       "titel": "Balearen",
       "gesamt": 1325,
-      "baende": [1318, 1319, 1320, 1321, 1322, 1323, 1324]
+      "baende": [1318, 1319, 1320, 1321, 1322, 1323, 1324],
+      "nacharbeit": [1641, 1642, 1643, 1644, 1645, 1646, 1647]
     },
     {
       "id": "ser-revier-costa-del-sol",
       "titel": "Costa del Sol",
       "gesamt": 1331,
-      "baende": [1326, 1327, 1328, 1329, 1330]
+      "baende": [1326, 1327, 1328, 1329, 1330],
+      "nacharbeit": [1648, 1649, 1650, 1651, 1652]
     },
     {
       "id": "ser-revier-cote-d-azur",
       "titel": "Côte d'Azur",
       "gesamt": 1337,
-      "baende": [1332, 1333, 1334, 1335, 1336]
+      "baende": [1332, 1333, 1334, 1335, 1336],
+      "nacharbeit": [1653, 1654, 1655, 1656, 1657]
     },
     {
       "id": "ser-revier-ionisches-meer",
       "titel": "Ionisches Meer",
       "gesamt": 1347,
-      "baende": [1338, 1339, 1340, 1341, 1342, 1343, 1344, 1345, 1346]
+      "baende": [1338, 1339, 1340, 1341, 1342, 1343, 1344, 1345, 1346],
+      "nacharbeit": [1658, 1659, 1660, 1661, 1662, 1663, 1664, 1665, 1666]
     },
     {
       "id": "ser-revier-korsika",
       "titel": "Korsika",
       "gesamt": 1354,
-      "baende": [1348, 1349, 1350, 1351, 1352, 1353]
+      "baende": [1348, 1349, 1350, 1351, 1352, 1353],
+      "nacharbeit": [1667, 1668, 1669, 1670, 1671, 1672]
     },
     {
       "id": "ser-revier-ligurien-und-toskana",
       "titel": "Ligurien und Toskana",
       "gesamt": 1368,
-      "baende": [1355, 1356, 1357, 1359, 1360, 1362, 1364, 1366]
+      "baende": [1355, 1356, 1357, 1359, 1360, 1362, 1364, 1366],
+      "nacharbeit": [1673, 1674, 1675, 1676, 1677, 1678, 1679, 1680]
     },
     {
       "id": "ser-revier-lykien-und-zypern",
       "titel": "Lykien und Zypern",
       "gesamt": 1371,
-      "baende": [1370, 1613, 1614, 1615, 1616, 1617]
+      "baende": [1370, 1613, 1614, 1615, 1616, 1617],
+      "nacharbeit": [1681, 0, 0, 0, 0, 0]
     },
     {
       "id": "ser-revier-marokko-und-algerien",
       "titel": "Marokko und Algerien",
       "gesamt": 1384,
-      "baende": [1373, 1375, 1377, 1379, 1381, 1382]
+      "baende": [1373, 1375, 1377, 1379, 1381, 1382],
+      "nacharbeit": [1682, 1683, 1684, 1685, 1686, 1687]
     },
     {
       "id": "ser-revier-nordaegaeis",
       "titel": "Nordägäis",
       "gesamt": 1406,
-      "baende": [1386, 1388, 1390, 1392, 1393, 1395, 1397, 1399, 1401, 1402, 1404]
+      "baende": [1386, 1388, 1390, 1392, 1393, 1395, 1397, 1399, 1401, 1402, 1404],
+      "nacharbeit": [1688, 1689, 1690, 1691, 1692, 1693, 1694, 1695, 1696, 1697, 1698]
     },
     {
       "id": "ser-revier-provence-und-golfe-du-lion",
       "titel": "Provence und Golfe du Lion",
       "gesamt": 1419,
-      "baende": [1408, 1410, 1412, 1414, 1415, 1417]
+      "baende": [1408, 1410, 1412, 1414, 1415, 1417],
+      "nacharbeit": [1699, 1700, 1701, 1702, 1703, 1704]
     },
     {
       "id": "ser-revier-rund-um-athen",
       "titel": "Rund um Athen",
       "gesamt": 1434,
-      "baende": [1421, 1423, 1425, 1426, 1428, 1430, 1432]
+      "baende": [1421, 1423, 1425, 1426, 1428, 1430, 1432],
+      "nacharbeit": [1705, 1706, 1707, 1708, 1709, 1710, 1711]
     },
     {
       "id": "ser-revier-sardinien",
       "titel": "Sardinien",
       "gesamt": 1450,
-      "baende": [1435, 1437, 1439, 1441, 1443, 1445, 1447, 1448]
+      "baende": [1435, 1437, 1439, 1441, 1443, 1445, 1447, 1448],
+      "nacharbeit": [1712, 1713, 1714, 1715, 1716, 1717, 1718, 1719]
     },
     {
       "id": "ser-revier-sizilien-und-malta",
       "titel": "Sizilien und Malta",
       "gesamt": 1468,
-      "baende": [1452, 1454, 1456, 1457, 1459, 1461, 1463, 1465, 1467]
+      "baende": [1452, 1454, 1456, 1457, 1459, 1461, 1463, 1465, 1467],
+      "nacharbeit": [1720, 1721, 1722, 1723, 1724, 1725, 1726, 1727, 1728]
     },
     {
       "id": "ser-revier-spaniens-ostkueste",
       "titel": "Spaniens Ostküste",
       "gesamt": 1483,
-      "baende": [1470, 1472, 1474, 1476, 1478, 1479, 1481]
+      "baende": [1470, 1472, 1474, 1476, 1478, 1479, 1481],
+      "nacharbeit": [1729, 1730, 1731, 1732, 1733, 1734, 1735]
     },
     {
       "id": "ser-revier-suedaegaeis",
       "titel": "Südägäis",
       "gesamt": 1505,
-      "baende": [1485, 1487, 1488, 1490, 1492, 1494, 1496, 1498, 1500, 1501, 1503]
+      "baende": [1485, 1487, 1488, 1490, 1492, 1494, 1496, 1498, 1500, 1501, 1503],
+      "nacharbeit": [1736, 1737, 1738, 1739, 1740, 1741, 1742, 1743, 1744, 1745, 1746]
     },
     {
       "id": "ser-revier-tunesien-und-libyen",
       "titel": "Tunesien und Libyen",
       "gesamt": 1520,
-      "baende": [1507, 1509, 1510, 1512, 1514, 1516, 1518]
+      "baende": [1507, 1509, 1510, 1512, 1514, 1516, 1518],
+      "nacharbeit": [1747, 1748, 1749, 1750, 1751, 1752, 1753]
     },
     {
       "id": "ser-revier-tyrrhenisches-meer",
       "titel": "Tyrrhenisches Meer",
       "gesamt": 1534,
-      "baende": [1521, 1523, 1525, 1527, 1529, 1531, 1532]
+      "baende": [1521, 1523, 1525, 1527, 1529, 1531, 1532],
+      "nacharbeit": [1754, 1755, 1756, 1757, 1758, 1759, 1760]
     },
     {
       "id": "ser-revier-tuerkische-aegaeis",
       "titel": "Türkische Ägäis",
       "gesamt": 1538,
-      "baende": [1536, 1618, 1619, 1620, 1621, 1622, 1623]
+      "baende": [1536, 1618, 1619, 1620, 1621, 1622, 1623],
+      "nacharbeit": [1761, 0, 0, 0, 0, 0, 0]
     },
     {
       "id": "ser-revier-aegypten-und-levante",
       "titel": "Ägypten und Levante",
       "gesamt": 1551,
-      "baende": [1540, 1541, 1543, 1545, 1547, 1549]
+      "baende": [1540, 1541, 1543, 1545, 1547, 1549],
+      "nacharbeit": [1762, 1763, 1764, 1765, 1766, 1767]
     }
   ]
 }
