@@ -68,6 +68,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-das-po-delta
     title: Das Po-Delta

@@ -12,9 +12,9 @@ Fahren in der Lagune erklären.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Laguna Veneta | `approved` |
-| 4.2 | Porto di Malamocco | `approved` |
-| 4.3 | Fahren in der Lagune | `approved` |
+| 4.1 | Laguna Veneta | `revision` |
+| 4.2 | Porto di Malamocco | `revision` |
+| 4.3 | Fahren in der Lagune | `revision` |
 
 ## Kapitelstatus
 

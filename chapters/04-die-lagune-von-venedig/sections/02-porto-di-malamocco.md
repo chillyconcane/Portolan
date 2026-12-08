@@ -2,11 +2,11 @@
 id: sec-04-02-porto-di-malamocco
 number: '4.2'
 title: Porto di Malamocco
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 4.2 Porto di Malamocco
@@ -27,12 +27,37 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachrecherche 08.12.2026:** Der 250-m-Kreis um die ozeanographische Tonne 45°20,0'N, 12°31,0'E ist in Pub. 131 (2025) nicht belegt; 19.7, S. 455 nennt nur eine befeuerte ozeanographische Plattform 10 sm NE der Einfahrt Chioggia mit Anker- und Fischereiverbot in ihrer Nähe, ohne Position. Offen; vor Übernahme gegen Seekarte oder Ordinanz der Capitaneria di porto Venezia prüfen. Bestätigt (19.9, S. 457): 6 kn im Canale Litoraneo, Lotsenpflicht, Vorrang für ein- und auslaufende Schiffe innerhalb 2 sm. Bericht: `research/nachrecherche-adria-west-2026-12-08.md` (#1256).
 
+**Initialisierung 08.12.2026:** Abschnitt nach Themen am Ort gegliedert und neu gefasst. Belege: Pub. 131 (2025) Abschn. 19.9, S. 456–457, und 19.10, S. 461 (Nachtbeschränkung); Feuer Pub. 113 (Nov. 2025) Nr. 11484, 11488 (Fl.(3)W. 12s, 25 m, 16 sm), 11490, 11496, 11500. Die Molenkopffeuer stehen in der Liste unter der Gruppe CHIOGGIA, ihre Positionen (45°20'N) liegen aber an der Einfahrt Malamocco. Der 250-m-Kreis um die ozeanographische Tonne (nicht belegt, siehe Nachrecherche) und der Satz zu den Bauarbeiten 2008 sind gestrichen; Befund. Marker entfernt. Keine Freigabe.
+
 ## Manuskript
 
-Der Porto di Malamocco (45°20'N, 12°19'E), 6,3 sm nördlich der Einfahrt von Chioggia, ist einer der wichtigsten Lagunenhäfen und die südliche der beiden Haupteinfahrten nach Venedig. Der Canale San Leonardo, auf 14 m gebaggert, führt 3 sm nach WNW zum Ölterminal San Leonardo und dann nach Norden in den Canale Litoraneo, auf 12 m gebaggert, nach Porto Marghera.
+Porto di Malamocco (45°20'N, 12°19'E) liegt 6,3 sm nördlich der Einfahrt von Chioggia und ist die südliche der beiden Haupteinfahrten nach Venedig, ein Nebenhafen Venedigs. Durch ihn läuft vor allem der Verkehr zum Industriehafen Porto Marghera.
 
-- **Strom:** Zwischen den Wellenbrechern übersteigt der Strom zeitweise 5 kn. Bei Forte San Pietro sind die Gezeitenströme sehr stark, mit starken Wirbeln und oft starkem Versatz zur Nordseite des Fahrwassers. Bei starkem NO-Wind und sehr starkem Gezeitenstrom ist das Einlaufen sehr gefährlich.
-- **Landmarken:** der schlanke, spitze Campanile von Sant'Antonio, 3,4 sm SSW der Einfahrt, eine Kirche in Volta, 1,2 sm SSW, und der Campanile von Malamocco, 2,4 sm NNE; dazu der Glockenturm von San Marco über allen anderen der Lagune, die Abfackelflamme der Raffinerie Marghera 9 sm NW und aus der Nähe der Glockenturm auf der Isola Poveglia. Das Leuchtfeuer Forte Rocchetta steht auf einem 23 m hohen Turm an der Nordseite der Einfahrt, daneben ein pilzförmiger Lotsenturm. Am Kopf des Nordwellenbrechers steht ein Racon; befeuerte Gelenkbaken bezeichnen das Fahrwasser. [@src-nga-pub131-2025, Abschn. 19.9, S. 456–457]
-- **Regeln (Stand 2011):** Innerhalb von 2 sm vor der Einfahrt weichen alle anderen Fahrzeuge den ein- und auslaufenden aus. Im Fahrwasser darf nicht überholt werden, Auslaufende haben Vorrang. Im Canale Litoraneo gilt höchstens 6 kn. Vor dem Ankern ist die Lotsenstation zu rufen (UKW-Kanal 12 oder 13).
-- **Ankern:** fünf Ankergebiete NO der Einfahrt auf 10 bis 18 m.
-- **Gefahren:** Etwa 4,5 sm ONO der Einfahrt liegt ein gefährliches Wrack. An der Nordseite des Fahrwassers und quer über die Kanäle liegen Seekabel; dort Ankerverbot. Von einem Punkt 2 sm NNE der Einfahrt führt eine Leitung 2 sm nach OSO. Untiefen und unreiner Grund säumen das versandende Fahrwasser. 2008 liefen auch hier Arbeiten zur Regelung des Gezeitenstroms; das Fahrwasser konnte verlegt werden. Um die ozeanographische Tonne bei 45°20,0'N, 12°31,0'E sind Fahren, Anhalten und Fischen im Umkreis von 250 m verboten.
+#### Fahrwasser
+
+Der Canale San Leonardo ist auf 14 m gebaggert und führt von der Einfahrt 3 sm nach Westnordwest zum Ölterminal San Leonardo. Von dort geht der Canale Litoraneo, auf 12 m gebaggert, nach Norden bis Porto Marghera. Für die Kanäle zwischen Malamocco und Marghera gelten besondere Vorschriften; nachts bestehen dort Einschränkungen für tiefgehende Schiffe und Schiffe mit gefährlicher Ladung. Kleinere Fahrzeuge können Marghera auch über den Lido erreichen, dieser Kanal ist auf 9,1 m gebaggert. Untiefen und unreiner Grund säumen das Fahrwasser, das versandet.
+
+#### Ansteuerung
+
+Landmarken sind der schlanke, spitze Campanile von Sant'Antonio 3,4 sm südsüdwestlich der Einfahrt, eine Kirche in Volta 1,2 sm südsüdwestlich und der Campanile von Malamocco 2,4 sm nordnordöstlich. Über allen Türmen der Lagune steht der Glockenturm von San Marco. Die Abfackelflamme der Raffinerie Marghera, 9 sm nordwestlich, ist von See sichtbar; näher heran erkennt man den Glockenturm auf der Isola Poveglia, 0,6 sm nordwestlich von Malamocco.
+
+An der Nordseite der Einfahrt, 1,4 sm westnordwestlich des Nordmolenkopfs, steht das Feuer Forte Rocchetta auf einem 23 m hohen Bauwerk: Fl(3) W 12s, Feuerhöhe 25 m, Tragweite 16 sm (Stand 2025). Dicht nördlich davon steht ein pilzförmiger Lotsenturm mit Leitfeuer. Ein Turm 0,7 sm westnordwestlich bildet mit dem Feuer eine Richtlinie für den Einfahrtskanal. Die Molenköpfe zeigen Fl G 5s (Nord) und Fl R 3s (Süd), befeuerte Gelenkbaken bezeichnen das Fahrwasser (Stand 2025). Vor der Einfahrt steht eine Ansteuerungsbake mit Fl W 10s.
+
+#### Strom
+
+Zwischen den Wellenbrechern läuft der Strom zeitweise mit mehr als 5 kn. Bei Forte San Pietro sind die Gezeitenströme sehr stark, mit kräftigen Wirbeln und häufig starkem Versatz zur Nordseite des Fahrwassers. Bei starkem Nordost und sehr starkem Strom ist das Einlaufen sehr gefährlich.
+
+#### Regeln und Funk
+
+- Innerhalb von 2 sm vor der Einfahrt weichen alle anderen Fahrzeuge den ein- und auslaufenden Schiffen aus.
+- Im Einfahrtskanal wird nicht überholt; auslaufende Schiffe haben Vorrang.
+- Im Canale Litoraneo gilt höchstens 6 kn.
+- Lotsenpflicht; die Lotsen sind über UKW-Kanal 12 oder 13 erreichbar und steigen etwa 2 sm ostsüdöstlich des Nordmolenkopfs über. Vor dem Ankern ist die Lotsenstation zu rufen (Stand 2025).
+
+#### Ankern und Gefahren
+
+Nordöstlich der Einfahrt liegen fünf Ankergebiete für die Berufsschifffahrt auf 10 bis 18 m, deren Grenzen die Seekarte zeigt. Am Südwestrand des Gebiets MSC, 1 sm nordöstlich des Nordmolenkopfs, liegt ein Wrack mit 10,3 m Wassertiefe.
+
+- Etwa 4,5 sm ostnordöstlich der Einfahrt liegt ein gefährliches Wrack.
+- Dicht an der Nordseite des Einfahrtskanals und quer über die Kanäle im Hafen liegen Seekabel, im Hafen an Land mit Tafeln bezeichnet; dort ist Ankern verboten.
+- Von einem Punkt etwa 2 sm nordnordöstlich der Einfahrt führen zwei betonnte Unterwasserleitungen 2 sm nach Ostsüdost.

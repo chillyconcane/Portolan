@@ -2,11 +2,11 @@
 id: sec-05-05-lignano
 number: '5.5'
 title: Lignano
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.5 Lignano
@@ -25,23 +25,31 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.2, S. 465; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 19.12, S. 463–465. Zahlen, Wind- und Funkangaben: 15 von 15 in der Quelle bestätigt. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
+**Initialisierung 08.12.2026:** Abschnitt nach Orten gegliedert und neu gefasst. Belege: Pub. 131 (2025) Abschn. 19.12, S. 463, und 20.2, S. 465; Feuer Pub. 113 (Nov. 2025) Nr. 11572 (Fl.(3)W. 10s, 22 m, 15 sm, Bauwerk 21 m), 11574, 11576, 11584, 11588. Das Anker- und Fischereiverbotsgebiet 11,5 sm südlich steht nicht mehr in der Ausgabe 2025 und ist gestrichen; neu das Hindernisgebiet 5 sm ESE. Kontinuitätsvermerk aufgelöst (Golf von Triest ohne Bandnummer). QUELLE-PRÜFEN-Vermerk, Marker und Quellenliste entfernt; Marinas als Befund (Nachlauf). Keine Freigabe.
+
 ## Manuskript
 
-Die Punta del Tagliamento (45°38'N, 13°06'E), 5 sm östlich von Baseleghe, ist eine flache Landspitze an der Südseite der durch Untiefen versperrten Tagliamento-Mündung. Ein Leuchtfeuer steht auf einem auffälligen weißen runden Turm auf einem zweistöckigen Wohnhaus, 21 m hoch. 2 sm nördlich sind ein großer Tank und mehrere Gebäude von See aus auffällig; 2 sm NNE liegt ein kleiner Steg mit 2,5 m am Kopf vor einem Badeort. [@src-nga-pub131-2025, Abschn. 19.12, S. 463–465]
+### Punta del Tagliamento
+
+Punta del Tagliamento (45°38'N, 13°06'E) liegt 5 sm östlich von Baseleghe. Die flache Landspitze bildet die Südseite der Mündung des Tagliamento, die Untiefen versperren. Auf der Spitze steht ein weißer runder Turm auf einem zweistöckigen Wohnhaus, 21 m hoch. Das Feuer zeigt Fl(3) W 10s, Feuerhöhe 22 m, Tragweite 15 sm (Stand 2025).
 
 ![Leuchtfeuer Punta del Tagliamento, schematische Zeichnung](images/sec-05-05-lignano/zeichnung-punta-del-tagliamento-light.png)
 
-*Abb. 5.5: Leuchtfeuer Punta del Tagliamento (21 m), schematische Zeichnung nach der Beschreibung der NGA Pub. 131, nicht maßstäblich.*
+*Abb. 5.5: Leuchtfeuer Punta del Tagliamento, Turmhöhe 21 m, schematische Zeichnung, nicht maßstäblich.*
 
-Porto Lignano (45°42'N, 13°09'E), ein kleiner Hafen, besteht aus einem 1 sm langen Kanal nach Norden in die Laguna di Marano. Vor ihm liegt eine Sandbarre; er wird vor allem von Fahrzeugen mit wenig Tiefgang, kleinen Fahrzeugen und Yachten genutzt. Ein Hindernisfeuer bezeichnet ein 60 m hohes Gebäude 1,5 sm SW. Ankern etwa 2 sm SO der Einfahrt auf 10 m, Schlick. [@src-nga-pub131-2025, Abschn. 20.2, S. 465]
+2 sm nördlich des Feuers fallen von See ein großer Tank und mehrere Gebäude auf. 2 sm nordnordöstlich liegt vor einem Badeort ein kleiner Steg mit 2,5 m Wassertiefe am Kopf.
 
-- Von einem Punkt 1,8 sm SW der Einfahrt führt eine Abwasserleitung 4 sm nach SO, von der Südküste der Isola di Sant'Andrea eine weitere 3,6 sm nach SSO mit befeuerter Tonne am Ende; in ihrer Nähe sind Ankern und Fischen verboten.
-- 11,5 sm südlich von Punta del Tagliamento liegt ein Anker- und Fischereiverbotsgebiet, bei 45°33,2'N, 13°11,1'E ein Sperrkreis von 0,2 sm.
+Etwa 5 sm ostsüdöstlich von Punta del Tagliamento liegt ein weites Gebiet mit Unterwasserhindernissen. Um 45°33,2'N, 13°11,1'E sind in einem Kreis von 0,2 sm Ankern, Anhalten, Fischen und jede Tätigkeit unter Wasser verboten.
 
-Hier schließt der Golf von Triest an (Kapitel 2). [KONTINUITÄT PRÜFEN: Der Golf von Triest steht in Kapitel 2 von Band 1 „Ostadria“]
+### Porto Lignano
 
-[QUELLE PRÜFEN: Marinas in Lignano Sabbiadoro, Aprilia Marittima und in der Laguna di Marano, heutige Tiefe über der Barre]
+Porto Lignano (45°42'N, 13°09'E) ist ein kleiner Hafen: ein 1 sm langer Kanal, der nach Norden in die Laguna di Marano führt. Vor ihm liegt eine Sandbarre. Er dient vor allem Fahrzeugen mit wenig Tiefgang, kleinen Booten und Yachten.
 
-### Quellen
+In der Ansteuerung steht ein Feuer Fl W 2s, am Molenkopf Fl R 2s; an der Hafeneinfahrt von Lignano Sabbiadoro zeigen die Seiten Fl(2) R 8s und Fl(2) G 8s (Stand 2025). Ein Hindernisfeuer kennzeichnet ein 60 m hohes Gebäude 1,5 sm südwestlich des Hafens. Etwa 2 sm südöstlich der Einfahrt ankert man auf 10 m, Schlick.
 
-- NGA, Pub. 131 (2011), 19.11 bis 19.14 und 20.2.
+- Von einem Punkt 1,8 sm südwestlich der Einfahrt führt eine Abwasserleitung 4 sm nach Südost; in ihrer Nähe sind Ankern und Fischen verboten.
+- Von der Südküste der Isola di Sant'Andrea führt eine weitere Leitung 3,6 sm nach Südsüdost. Ihr Ende bezeichnet eine Leuchttonne; auch hier sind Ankern und Fischen verboten.
+
+Für die heutige Tiefe über der Barre und für die Marinas in Lignano Sabbiadoro, Aprilia Marittima und der Laguna di Marano liegen für diesen Stand keine belegten Angaben vor.
+
+Östlich schließt der Golf von Triest an, den ein anderer Band der Serie beschreibt.

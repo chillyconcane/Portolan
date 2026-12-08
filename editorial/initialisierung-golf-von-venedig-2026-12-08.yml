@@ -1,0 +1,71 @@
+bericht: editorial/initialisierung-golf-von-venedig-2026-12-08.md
+befunde:
+- id: b-001
+  abschnitt: book
+  art: fakt
+  schweregrad: wesentlich
+  befund: Sportboothäfen, Liegeplätze und Versorgung (Goro, Porto Levante, Albarella, Chioggia, Sottomarina, Venedig mit Sant'Elena, Lido und Certosa, Caorle, Falconera, Baseleghe, Lignano, Aprilia Marittima, Laguna di Marano) nur als Lücke im Lesetext; Betreiberangaben fehlen. Zweitquellen je Abschnitt (amtlich, ergänzend) noch nicht durchgegangen.
+  richtung: Nachlauf mit Browser, Betreiberseiten und Hafenämter (Capitanerie Chioggia, Venezia).
+  status: offen
+- id: b-002
+  abschnitt: sec-04-03-fahren-in-der-lagune
+  art: fakt
+  schweregrad: wesentlich
+  befund: Regeln für Sportboote in der Lagune von Venedig (Geschwindigkeit, Tiefgang, Briccole, Sperrzonen) und in den Kanälen der Stadt nicht belegt; Abschnitt 4.3 und 3.2 nennen nur die Lücke.
+  richtung: Nachlauf, Verordnungen der Capitaneria di porto Venezia und der Città metropolitana di Venezia (guardiacostiera.gov.it aus der Cloud gesperrt).
+  status: offen
+- id: b-003
+  abschnitt: sec-03-01-porto-di-lido
+  art: fakt
+  schweregrad: wesentlich
+  befund: Betrieb der Sperrwerke MOSE an den Einfahrten Lido, Malamocco und Chioggia und Durchfahrtsregeln für Sportboote bei geschlossenen Toren nicht belegt.
+  richtung: Nachlauf, Angaben des Provveditorato und der Capitaneria Venezia.
+  status: offen
+- id: b-004
+  abschnitt: sec-04-02-porto-di-malamocco
+  art: fakt
+  schweregrad: gering
+  befund: Sperrkreis 250 m um eine ozeanographische Tonne bei 45°20,0'N, 12°31,0'E aus dem früheren Text gestrichen, weil in Pub. 131 (2025) nicht belegt.
+  richtung: Gegen Seekarte oder Ordinanz der Capitaneria Venezia prüfen; bei Bestätigung in 2.2 oder 4.2 wieder aufnehmen.
+  status: offen
+- id: b-005
+  abschnitt: sec-01-04-po-di-levante-bis-brenta
+  art: fakt
+  schweregrad: gering
+  befund: Porto Caleri steht in Pub. 131 bei 45°12'N, 12°20'E; die Lagebeschreibung (1,5 sm NW von Porto Levante, 4,2 sm südlich der Etschmündung) deutet auf rund 45°06'N. Position im Ortsregister unverändert, im Lesetext weggelassen.
+  richtung: Korrekturlauf mit Seekarte oder OSM; Position in story/places.yml berichtigen.
+  status: offen
+- id: b-006
+  abschnitt: sec-01-01-porto-di-volano
+  art: fakt
+  schweregrad: gering
+  befund: Feuer bei Volano und Goro nicht sicher zuzuordnen (Pub. 113 Nr. 11420 und 11424 unter der Gruppe PORTO GARIBALDI); Feuer am Po di Goro (Bauwerk 24 m) in der Liste nicht gefunden.
+  richtung: Am Original der Liste prüfen.
+  status: offen
+- id: b-007
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: Auf den zugeordneten Quellseiten liegen 46 Bildobjekte; Abgleich mit der Bildqueue (Issue 265) und byte-gleiche Sicherung stehen aus. Freigegebene Küstenansicht Caorle jetzt in 5.3 eingebunden.
+  richtung: Bildthread; Liste im Projektordner bandauszuege/golf-von-venedig/bilder.yml.
+  status: offen
+- id: b-008
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: 8 von 18 Orten ohne Position (Adige und Brenta, vier Kanäle in Venedig, Cortellazzo, Falconera, Baseleghe); die Position von Porto Caleri ist fraglich (b-005). OSM-Abgleich erst im Korrekturlauf.
+  richtung: Korrekturlauf mit OSM.
+  status: offen
+- id: b-009
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: EU-Zoll- und Schengen-Grundlagen (np-20261207-eu-grundlagen) weiter offen, siehe banduebergreifende-nachpruefungen.yml.
+  status: offen
+- id: b-010
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: sources/sources.yml enthält Einträge aus der Testserie, die dieser Band nicht verwendet (u. a. Tremiti, Tarent, Leuca, Molfetta, Mattanza, Pub. 113 in der Ausgabe 2011; Pub. 131 von 2011 bleibt als Ausgangsfassung, siehe sources/belege.yml). Das Quellenverzeichnis soll nur tatsächlich verwendete Quellen nennen.
+  richtung: Bereinigung in eigenem kleinem PR nach Abgleich, welche Einträge der Buchbau ausgibt.
+  status: offen

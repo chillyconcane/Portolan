@@ -2,11 +2,11 @@
 id: sec-01-03-das-delta
 number: '1.3'
 title: Das Delta
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 1.3 Das Delta
@@ -27,16 +27,20 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachrecherche 08.12.2026:** „29 m“ und „15 sm“ stehen in Pub. 131 (2025), Abschn. 19.2, S. 453 (das Skript suchte nur in 19.4); bestätigt. Feuer Punta della Maestra nach Pub. 113 (Nov. 2025), Nr. 11436: Fl.(3)W. 20s, 47 m, 25 sm. Bericht: `research/nachrecherche-adria-west-2026-12-08.md` (#1256).
 
+**Initialisierung 08.12.2026:** Abschnitt neu gefasst, Ort Punta della Maestra als Unterabschnitt. Belege: Pub. 131 (2025) Abschn. 19.2 und 19.4, S. 453; Feuer Pub. 113 (Nov. 2025) Nr. 11436 (Fl.(3)W. 20s, 47 m, 25 sm, Bauwerk 45 m) und Nr. 11438 (Q.(3)W. 10s). Sichtbarer Quellenmarker entfernt. Keine Freigabe.
+
 ## Manuskript
 
-Der Po (44°55'N, 12°25'E) mündet durch ein weites Delta mit acht Hauptarmen und zahlreichen Mündungen in die nordwestliche Adria. Weil alles Land dazwischen flach und sumpfig ist, lässt sich kaum ein Teil des Deltas sicher erkennen.
+Der Po (44°55'N, 12°25'E) erreicht die nordwestliche Adria über ein weites Delta mit acht Hauptarmen und vielen Mündungen. Das Land dazwischen ist durchweg niedrig, flach und sumpfig; einzelne Punkte des Deltas lassen sich deshalb kaum sicher erkennen.
 
-- Das Delta nicht näher als 5 sm und nicht in Tiefen unter 29 m anlaufen, weil sich die Tiefen unberechenbar ändern.
-- Die Ablagerungen des Flusses haben das Delta 15 sm über die natürliche Küstenlinie hinaus nach Osten vorgeschoben, und es wächst weiter.
-- Das gelbe Flusswasser färbt das Meer weithin; bei klarem Wetter zeigt das die Nähe des Deltas an. Einen großen Teil des Jahres liegt aber Dunst über dem Delta.
+Die Flussablagerungen haben das Delta rund 15 sm über die ursprüngliche Küstenlinie nach Osten vorgeschoben, und es wächst weiter. Die Tiefen davor ändern sich ohne Vorwarnung. Man bleibt mindestens 5 sm vom Delta ab und geht nicht auf weniger als 29 m Wassertiefe. Das gelbe Flusswasser verfärbt das Meer weit hinaus und zeigt bei klarer Sicht die Nähe des Deltas an. Über weite Teile des Jahres liegt jedoch Dunst über dem Delta, der das Annähern zusätzlich erschwert.
 
-**Punta della Maestra** (44°58'N, 12°32'E), der Ostteil des Deltas, ist eine undeutliche, flache, sumpfige Spitze aus vielen Inselchen; Bäume dort sind aus etwa 5 sm zu sehen. Auf ihrer Nordseite mündet der Po della Pila. Ein Leuchtfeuer auf einem auffälligen weißen runden, 45 m hohen Turm mit Racon steht am Nordufer der mittleren Mündung; 2 sm WSW ein auffälliger, 250 m hoher Schornstein. Eine befeuerte Bake etwa 2,5 sm östlich bezeichnet die Küstenbank. [@src-nga-pub131-2025, Abschn. 19.4, S. 453–454]
+### Punta della Maestra
+
+Punta della Maestra (44°58'N, 12°32'E) ist der östlichste Teil des Deltas: eine flache, unscharf begrenzte Sumpfspitze aus vielen kleinen Inseln. Bäume nahe der Spitze sind aus etwa 5 sm zu sehen. Auf der Nordseite mündet der Po della Pila, der östliche Arm des Po Grande. Rund 2 sm westsüdwestlich steht neben einem weißen Gebäude ein 250 m hoher Schornstein, der weithin auffällt.
+
+Am Nordufer der mittleren Mündung steht ein weißer runder Turm von 45 m mit Racon. Das Feuer zeigt Fl(3) W 20s, Feuerhöhe 47 m, Tragweite 25 sm (Stand 2025). Rund 2,5 sm östlich bezeichnet eine befeuerte Bake die Küstenbank, Q(3) W 10s (Stand 2025).
 
 ![Leuchtfeuer Punta della Maestra, schematische Zeichnung](images/sec-01-03-das-delta/zeichnung-punta-della-maestra-light.png)
 
-*Abb. 1.3: Leuchtfeuer Punta della Maestra (45 m), schematische Zeichnung nach der Beschreibung der NGA Pub. 131, nicht maßstäblich.*
+*Abb. 1.3: Leuchtfeuer Punta della Maestra, Turmhöhe 45 m, schematische Zeichnung, nicht maßstäblich.*
