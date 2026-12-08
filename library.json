@@ -4276,10 +4276,10 @@
       "auto_merge": false,
       "pending": 1,
       "open_pulls": {
-        "total": 1,
+        "total": 2,
         "changes": 1,
         "chat": 0,
-        "claude": 0,
+        "claude": 1,
         "other": 0
       },
       "updated_at": "2026-12-08T09:16:35Z",
