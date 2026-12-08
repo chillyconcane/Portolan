@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-San Domino, San Nicola, Meeresschutzgebiet, Isola Pianosa.
+Isole Tremiti mit Zonen und Bojenfeldern des Schutzgebiets, Pianosa mit Sperrzone, Palagruža.
 
 ## Ziel des Kapitels
 
@@ -12,9 +12,9 @@ Die Tremiti und Pianosa beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Isole Tremiti | `approved` |
-| 2.2 | Pianosa | `approved` |
-| 2.3 | Palagruža | `approved` |
+| 2.1 | Isole Tremiti | `revision` |
+| 2.2 | Pianosa | `revision` |
+| 2.3 | Palagruža | `revision` |
 
 ## Kapitelstatus
 
@@ -22,4 +22,4 @@ Die Tremiti und Pianosa beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

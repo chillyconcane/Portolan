@@ -1,0 +1,176 @@
+bericht: editorial/initialisierung-vom-gargano-bis-zum-po-delta-2026-12-08.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-02-termoli
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Liegeplatzangaben, die nur aus Suchergebnissen von Hafenverzeichnissen stammen (Verzeichnisseiten nicht einzeln
+    gelesen): Rodi Garganico (rund 300 Plätze, bis 45 m, UKW 9), Termoli Marina di San Pietro (250–300 Plätze, UKW 13 oder
+    16, widersprüchlich), Ortona (rund 150 Plätze, 2,2 m), Porto San Giorgio (rund 800 Plätze, UKW 14), Numana (Einlaufen
+    von der Südmole, UKW 16, 1,8 m am Circolo Nautico), Cesenatico Onda Marina (UKW 11), Porto Garibaldi (180–300 Plätze,
+    wechselnde Kanäle), Rimini (UKW 69). Im Lesetext jeweils als Angabe aus Hafenverzeichnissen gekennzeichnet; kein Eintrag
+    im Quellenverzeichnis. Betrifft 1.4, 3.2, 3.4, 5.3, 6.1, 8.4, 8.5, 9.3.'
+  richtung: Verzeichnisseiten (z. B. ADAC Skipper, Navily, my-sea als Verzeichnisangabe) einzeln lesen und als Quelle aufnehmen,
+    Betreiber oder Hafenamt anfragen, oder die Angaben streichen und nur die Lücke nennen.
+  status: offen
+- id: b-002
+  abschnitt: sec-05-02-san-benedetto-del-tronto
+  art: fakt
+  schweregrad: mittel
+  befund: 'Keine Liegeplatzangaben für Gastyachten belegt: Peschici, Porto di Vasto, Giulianova, San Benedetto del Tronto,
+    Civitanova, Senigallia, Pesaro, Cattolica, Porto Verde, Riccione, Cervia. Der Lesetext nennt die Lücke. Betreiberseiten
+    ohne technische Daten: Marina di Pescara (keine Tiefe), Marina dei Cesari Fano (keine Tiefe, Platzzahl, UKW), Marina di
+    Rimini (kein UKW).'
+  richtung: Betreiberseiten der Yachthäfen suchen und lesen; sonst Hafenamt anfragen.
+  status: offen
+- id: b-003
+  abschnitt: sec-01-04-peschici-und-rodi-garganico
+  art: fakt
+  schweregrad: mittel
+  befund: Pub. 131 (2025) gibt für Rodi Garganico dieselbe Position wie für Peschici (41°56'N, 15°53'E); Quellfehler, nicht
+    übernommen. Rodi als Positionslücke geführt; der alte Prüfmarker zur Rodi-Position ist damit nur teilweise erledigt.
+  richtung: Position aus aktueller Seekarte oder OSM im Korrekturlauf belegen.
+  status: offen
+- id: b-004
+  abschnitt: sec-02-03-palagruza
+  art: fakt
+  schweregrad: mittel
+  befund: Fahrverbot 300 m um Palagruža steht in Pub. 131 (2025), 18.3, wurde in der kroatischen Schutzgebietsregelung (Pravilnik)
+    aber nicht gefunden; dort nur eine Fischereiregel. Der Lesetext nennt die Regel ausdrücklich als Angabe des Seehandbuchs.
+  richtung: Kroatische Regelung des Schutzgebiets Palagruža und Galijula und kroatische Hafenamtsvorschrift (Lučka kapetanija
+    Split) prüfen; Einreiseformalitäten mit Band 14 bzw. den kroatischen Bänden abstimmen.
+  status: offen
+- id: b-005
+  abschnitt: sec-02-01-isole-tremiti
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Widerspruch: Pub. 131 (2025), 18.3, nennt die Durchfahrt zwischen San Domino, San Nicola und Caprara verboten;
+    das Disciplinare 2026 des Parks sieht 26 Bojen im Kanal San Nicola–Cretaccio (Zone C) vor. Der Lesetext nennt beides und
+    verweist an das Hafenamt. Zonenkarte (Allegato 1 des Disciplinare) nicht ausgewertet, daher Lage der Zonen A, B, C nicht
+    im Text; Zuordnung Pianosa zu Zone A nur nach Angaben des Parks aus der Websuche. Fährhafen und Anlegestellen San Domino/San
+    Nicola offen (alter Prüfmarker).'
+  richtung: Ordinanza der Capitaneria di porto Manfredonia zu den Tremiti suchen und lesen; Zonenkarte des Disciplinare auswerten;
+    Anlegestellen und Fährverkehr belegen.
+  status: offen
+- id: b-006
+  abschnitt: sec-04-02-silvi-und-torre-di-cerrano
+  art: fakt
+  schweregrad: mittel
+  befund: 'Cerrano: Zonen und Regeln nach D.M. 218/2009 (Art. 4 und 5) eingearbeitet. Die Ausführungsregelung D.M. 11/2017
+    ist nicht gelesen; eine Websuche nannte ein Ankerverbot in Zone B und ein Bojenfeld etwa 850 m vor der Küste, was dem
+    D.M. 218/2009 (Ankern in Zone B außerhalb empfindlicher Bereiche erlaubt) widerspricht. Nicht übernommen.'
+  richtung: D.M. 11/2017 lesen (torredelcerrano.it) und Anker- und Bojenregeln nachführen; zuständiges Hafenamt benennen.
+  status: offen
+- id: b-007
+  abschnitt: sec-06-01-monte-conero-und-numana
+  art: fakt
+  schweregrad: mittel
+  befund: Regeln im Parco del Conero (Ankern vor der Steilküste, Portonovo, Due Sorelle) und Ankerbuchten unter dem Monte
+    Conero nicht belegt (alter Prüfmarker). Numana nur nach Hafenverzeichnissen (b-001).
+  richtung: Ordinanzen der Capitaneria di porto Ancona und Regeln des Parco del Conero lesen.
+  status: offen
+- id: b-008
+  abschnitt: sec-04-01-pescara
+  art: fakt
+  schweregrad: gering
+  befund: 'Hauptfeuer Pescara (Nr. 11146): Pub. 131 (2025) nennt einen 30 m hohen Silo als Träger, Pub. 113 (November 2025)
+    ein weißes zweistöckiges Gebäude mit 12 m Feuerhöhe. Der Lesetext nennt beide Angaben.'
+  richtung: Mit aktuellem Foto oder Avvisi ai naviganti klären.
+  status: offen
+- id: b-009
+  abschnitt: sec-03-04-ortona
+  art: fakt
+  schweregrad: mittel
+  befund: Ortona Ord. 62/2024 (Sperrung vor Küstenabschnitten mit Rutschgefahr) nur als Fundstelle belegt, Inhalt nicht gelesen.
+    Für die Steilküsten dieses Bands (Vieste, Peschici, Tremiti) keine eigene Ordinanz der Capitaneria Manfredonia identifiziert;
+    der Lesetext nennt Ord. 12/2014 (Südostküste des Gargano, Band Apulien) als Beispiel und die 1-sm-Regel als Faustregel.
+  richtung: Ordinanzen-Portal der Guardia Costiera für Ortona und Manfredonia (Vieste, Peschici, Tremiti) lesen.
+  status: offen
+- id: b-010
+  abschnitt: sec-02-02-pianosa
+  art: fakt
+  schweregrad: gering
+  befund: 'Bauwerk Feuer Pianosa: alter Text „weißer runder Turm“, Pub. 113 (2025) „white latticed tower“, 17 m. Lesetext
+    folgt Pub. 113.'
+  richtung: Bei Bildkontrolle bestätigen.
+  status: erledigt
+- id: b-011
+  abschnitt: sec-08-05-bellaria-und-cesenatico
+  art: fakt
+  schweregrad: gering
+  befund: Feuer Bellaria nach Pub. 131 (2025), 18.26 (17 m, 0,2 sm SW des Molenkopfs), steht weder in Pub. 113 (2025) noch
+    in der Ausgabe 2011. Lesetext nennt die Lücke.
+  richtung: Avvisi ai naviganti bzw. Elenco fari prüfen.
+  status: offen
+- id: b-012
+  abschnitt: sec-01-01-ueberblick
+  art: buchweit
+  schweregrad: gering
+  befund: 'Quellbilder: Pub. 131 (2025), Sektor 18 (PDF-S. 440–456), elektronisch auf Bildobjekte geprüft. Einziges Bildobjekt
+    ist die Sektorübersicht (PDF-S. 440, gedruckt 435), kein Ortsbild; nicht übernommen. Die übrigen Bildobjekte ab PDF-S.
+    457 gehören zu Sektor 19 (Golf von Venedig). Für diesen Band gibt es keine Skizzen aus dem Seehandbuch.'
+  richtung: 'Eigene Fotos oder Skizzen über #265 vormerken.'
+  status: offen
+- id: b-013
+  abschnitt: book
+  art: buchweit
+  schweregrad: mittel
+  befund: Export, Satz und Drucklayout nicht geprüft.
+  richtung: Probedruck erzeugen und prüfen.
+  status: offen
+- id: b-014
+  abschnitt: book
+  art: fakt
+  schweregrad: mittel
+  befund: 27 von 68 Orten ohne Position (Gründe in research/ortsverknuepfungen-2026-12-08.yml), u. a. Rodi Garganico, Porto
+    di Vasto, Torre di Cerrano, Pedaso, Porto San Giorgio, Numana, Marina dei Cesari, Marinara.
+  richtung: OSM-Abgleich im Korrekturlauf.
+  status: offen
+- id: b-015
+  abschnitt: sec-05-03-tesino-bis-porto-san-giorgio
+  art: fakt
+  schweregrad: gering
+  befund: 'Feuer mit vorübergehendem Ausfall nach Pub. 113 (2025): Pescara Wellenbrecher West (2018), Giulianova Sporn (2021),
+    Porto San Giorgio Außenmole (2020), Ravenna Ansteuerungsbake (2024). Aktueller Stand offen.'
+  richtung: Avvisi ai naviganti des Istituto Idrografico prüfen.
+  status: offen
+- id: b-016
+  abschnitt: sec-01-05-monte-d-elio-und-lago-di-lesina
+  art: fakt
+  schweregrad: gering
+  befund: Monte d’Elio, Torre Mileto und die Fortore-Mündung nur relativ beschrieben; keine Positionen.
+  richtung: Im Korrekturlauf mit Seekarte oder OSM belegen.
+  status: offen
+- id: b-017
+  abschnitt: book
+  art: kontinuitaet
+  schweregrad: gering
+  befund: 'Bandgrenzen und Verweise: Golf von Manfredonia im Band Apulien, Po-Delta im Band Golf von Venedig, allgemeine Themen
+    in Band 14 (Adria West – Reviergrundlagen). Alte Querverweise „siehe 3.7“ (1.2) und „siehe 1.3“ (6.3) entfernt bzw. auf
+    Band 14 umgestellt. Bandtitel und -nummern vor der Veröffentlichung gegen die Serienübersicht prüfen.'
+  richtung: Serienübersicht abgleichen.
+  status: offen
+- id: b-018
+  abschnitt: sec-09-02-porto-corsini-ravenna
+  art: fakt
+  schweregrad: gering
+  befund: Fahrwassertiefe Porto Corsini 10,1 m nach Pub. 131 (2025) mit Stand 2021; die Meldung größerer Änderungen von 2008
+    aus der alten Fassung ist entfallen. Weitere Yachthäfen in Marina di Ravenna nicht beschrieben.
+  richtung: Hafenbehörde Ravenna (AdSP) und Avvisi prüfen.
+  status: offen
+- id: b-019
+  abschnitt: sec-01-03-vieste
+  art: ton
+  schweregrad: gering
+  befund: Telefonnummern der Marinabetreiber im Lesetext (Vieste, Pescara, Ancona, Fano, Rimini, Ravenna, Schutzgebiet Cerrano).
+    Änderungsanfällig.
+  richtung: 'Entscheidung Peter: im Lesetext belassen oder in einen Anhang verschieben.'
+  status: offen
+- id: b-020
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: 1.1 übernimmt die Regel für das Meeresschutzgebiet Gargano (über 500 BRZ innerhalb 2 sm verboten) nur aus Pub. 131
+    (2025), 18.1; die zugrunde liegende Verordnung ist nicht gelesen.
+  richtung: Rechtsgrundlage (Decreto, Ordinanza) suchen.
+  status: offen

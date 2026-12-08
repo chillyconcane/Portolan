@@ -1,0 +1,217 @@
+datum: '2026-12-08'
+ausgangscommit: e30109d
+note: Quellenmarker, Prüfmarker und Abschnitts-Quellenlisten, die bis zur Überarbeitung im Lesetext standen (Quellenabgleich
+  05.12.2026, Nachrecherche 08.12.2026). Interner Übertragungsnachweis; die Zuordnung ist ein Vorschlag über gemeinsame Ortsnamen.
+  Die Überarbeitung 08.12.2026 hat die Aussagen an NGA Pub. 131 (19. Aufl. 2025, berichtigt 05.07.2025), Abschn. 18.1–18.29,
+  und an Pub. 113 (November 2025) gelesen; Behörden- und Betreiberbelege in research/abrufe-2026-12-08.yml. Abschnitts-Quellenlisten
+  nannten Pub. 131 (2011); diese Ausgabe ist nicht mehr Grundlage des Lesetexts.
+abschnitte:
+- section_id: sec-01-01-ueberblick
+  alter_titel: Überblick
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.1, S. 436; @src-nga-pub131-2025, Abschn. 17.21, S. 434–436]'
+- section_id: sec-01-02-testa-del-gargano-bis-vieste
+  alter_titel: Testa del Gargano bis Vieste
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.2, S. 436; @src-nga-pub131-2025, Abschn. 54.13, S. -2–2; @src-nga-pub131-2025, Abschn.
+    17.21, S. 434–436]'
+- section_id: sec-01-03-vieste
+  alter_titel: Vieste
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.2, S. 436]'
+- section_id: sec-01-04-peschici-und-rodi-garganico
+  alter_titel: Peschici und Rodi Garganico
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.4, S. 437]'
+- section_id: sec-01-05-monte-d-elio-und-lago-di-lesina
+  alter_titel: Monte d'Elio und Lago di Lesina
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.5, S. 437]'
+  - '[QUELLE PRÜFEN: Marinas in Vieste, Peschici und Rodi Garganico; Position von Rodi Garganico und Monte d''Elio (die Vorlage
+    nennt für Rodi dieselbe Position wie für Peschici)]'
+  - '[@src-nga-pub131-2025, Abschn. 18.4, S. 437]'
+  - NGA, Pub. 131 (2011), 18.1, 18.2, 18.4 und 18.5.
+  pruefmarker_status: teilweise
+  pruefmarker_verbleib: Marina di Vieste nach Betreiber (1.3); Peschici und Rodi ohne Betreiberangabe, Rodi nach Hafenverzeichnissen
+    gekennzeichnet (1.4). Doppelte Position nicht übernommen; Rodi und Monte d’Elio als Positionslücke (b-003, b-016).
+- section_id: sec-02-01-isole-tremiti
+  alter_titel: Isole Tremiti
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.3, S. 436–437]'
+  - '[QUELLE PRÜFEN: Regeln, Zonen und Bojenfelder des Meeresschutzgebiets Isole Tremiti, Anlegestellen und Fährhafen]'
+  pruefmarker_status: teilweise
+  pruefmarker_verbleib: Zonen, Fahr-, Anker- und Bojenregeln nach dem Disciplinare 2026 in 2.1; Fährhafen und Anlegestellen
+    offen (b-005).
+- section_id: sec-02-02-pianosa
+  alter_titel: Pianosa
+  markers: []
+- section_id: sec-02-03-palagruza
+  alter_titel: Palagruža
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.3, S. 436–437]'
+  - '[@src-nga-pub131-2025, Abschn. 17.21, S. 434–436]'
+  - NGA, Pub. 131 (2011), 18.3.
+- section_id: sec-03-01-fortore-bis-termoli
+  alter_titel: Fortore bis Termoli
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.5, S. 437]'
+- section_id: sec-03-02-termoli
+  alter_titel: Termoli
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.6, S. 437–438]'
+- section_id: sec-03-03-vasto-und-punta-della-penna
+  alter_titel: Vasto und Punta della Penna
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.7, S. 438]'
+  - '[@src-nga-pub131-2025, Abschn. 18.8, S. 438–439]'
+  - '[@src-nga-pub131-2025, Abschn. 18.9, S. 439]'
+- section_id: sec-03-04-ortona
+  alter_titel: Ortona
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.9, S. 439]'
+  - '[@src-nga-pub131-2025, Abschn. 18.10, S. 439–440]'
+  - '[QUELLE PRÜFEN: Liegeplätze und Marinas in Termoli, Vasto und Ortona]'
+  - NGA, Pub. 131 (2011), 18.5 bis 18.10.
+  pruefmarker_status: teilweise
+  pruefmarker_verbleib: Liegeplätze Termoli, Vasto und Ortona nur nach Hafenverzeichnissen oder als Lücke gekennzeichnet (b-001).
+- section_id: sec-04-01-pescara
+  alter_titel: Pescara
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.11, S. 440–441]'
+- section_id: sec-04-02-silvi-und-torre-di-cerrano
+  alter_titel: Silvi und Torre di Cerrano
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.12, S. 441]'
+- section_id: sec-04-03-giulianova
+  alter_titel: Giulianova
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.13, S. 441; @src-nga-pub131-2025, Abschn. 18.12, S. 441]'
+- section_id: sec-04-04-tronto
+  alter_titel: Tronto
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.14, S. 441]'
+  - '[QUELLE PRÜFEN: Marina Pescara und Liegeplätze im Fluss, Marina Giulianova, Regeln des Meeresschutzgebiets Torre del
+    Cerrano]'
+  - '[@src-nga-pub131-2025, Abschn. 18.12, S. 441]'
+  - NGA, Pub. 131 (2011), 18.11 bis 18.14.
+  pruefmarker_status: teilweise
+  pruefmarker_verbleib: Marina di Pescara nach Betreiber (4.1); Giulianova als Lücke (b-001); Cerrano-Regeln nach D.M. 218/2009
+    in 4.2, Ausführungsregelung 2017 offen (b-006).
+- section_id: sec-05-01-ueberblick
+  alter_titel: Überblick
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.16, S. 441–442; @src-nga-pub131-2025, Abschn. 18.15, S. 441]'
+- section_id: sec-05-02-san-benedetto-del-tronto
+  alter_titel: San Benedetto del Tronto
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.15, S. 441; @src-nga-pub131-2025, Abschn. 18.16, S. 441–442]'
+- section_id: sec-05-03-tesino-bis-porto-san-giorgio
+  alter_titel: Tesino bis Porto San Giorgio
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.16, S. 441–442]'
+- section_id: sec-05-04-civitanova-marche
+  alter_titel: Civitanova Marche
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.17, S. 442]'
+- section_id: sec-05-05-porto-recanati
+  alter_titel: Porto Recanati
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.17, S. 442]'
+  - '[QUELLE PRÜFEN: Marinas in San Benedetto, Porto San Giorgio und Civitanova Marche]'
+  - NGA, Pub. 131 (2011), 18.15 bis 18.17.
+  pruefmarker_status: teilweise
+  pruefmarker_verbleib: San Benedetto und Civitanova als Lücke, Porto San Giorgio nach Hafenverzeichnissen gekennzeichnet
+    (b-001).
+- section_id: sec-06-01-monte-conero-und-numana
+  alter_titel: Monte Conero und Numana
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.18, S. 442]'
+  - '[QUELLE PRÜFEN: Regeln im Naturpark Conero, Ankerbuchten unter dem Monte Conero, Marina Numana]'
+  pruefmarker_status: teilweise
+  pruefmarker_verbleib: Numana nach Hafenverzeichnissen gekennzeichnet; Regeln des Parco del Conero und Ankerbuchten offen
+    (b-007).
+- section_id: sec-06-02-porto-nuovo
+  alter_titel: Porto Nuovo
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.18, S. 442]'
+- section_id: sec-06-03-porto-di-ancona
+  alter_titel: Porto di Ancona
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.19, S. 442–445]'
+- section_id: sec-06-04-falconara-marittima
+  alter_titel: Falconara Marittima
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.20, S. 445; @src-nga-pub131-2025, Abschn. 18.19, S. 442–445]'
+  - '[QUELLE PRÜFEN: Marina Dorica und weitere Liegeplätze für Yachten in Ancona, heutige Regeln im Verkehrstrennungsgebiet]'
+  - NGA, Pub. 131 (2011), 18.17 bis 18.20.
+  pruefmarker_status: erledigt
+  pruefmarker_verbleib: Marina Dorica nach Betreiber und Verkehrsregeln nach Pub. 131 (2025) in 6.3.
+- section_id: sec-07-01-ueberblick
+  alter_titel: Überblick
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.22, S. 446]'
+- section_id: sec-07-02-esino-bis-senigallia
+  alter_titel: Esino bis Senigallia
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.21, S. 446]'
+- section_id: sec-07-03-fano
+  alter_titel: Fano
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.22, S. 446]'
+- section_id: sec-07-04-pesaro
+  alter_titel: Pesaro
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.23, S. 446–447]'
+  - '[QUELLE PRÜFEN: Marinas und Liegeplätze in Senigallia, Fano und Pesaro]'
+  - NGA, Pub. 131 (2011), 18.21 bis 18.23.
+  pruefmarker_status: teilweise
+  pruefmarker_verbleib: Marina dei Cesari Fano nach Betreiber ohne technische Daten; Senigallia und Pesaro als Lücke (b-001).
+- section_id: sec-08-01-ueberblick
+  alter_titel: Überblick
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.25, S. 447]'
+- section_id: sec-08-02-cattolica
+  alter_titel: Cattolica
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.24, S. 447]'
+- section_id: sec-08-03-riccione
+  alter_titel: Riccione
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.25, S. 447]'
+- section_id: sec-08-04-rimini
+  alter_titel: Rimini
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.25, S. 447]'
+- section_id: sec-08-05-bellaria-und-cesenatico
+  alter_titel: Bellaria und Cesenatico
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.26, S. 447]'
+- section_id: sec-08-06-cervia
+  alter_titel: Cervia
+  markers:
+  - '[QUELLE PRÜFEN: Marinas in Cattolica, Riccione, Rimini, Cesenatico und Cervia; Betrieb des Sperrwerks Cesenatico]'
+  - '[@src-nga-pub131-2025, Abschn. 18.25, S. 447]'
+  - NGA, Pub. 131 (2011), 18.24 bis 18.27.
+  pruefmarker_status: teilweise
+  pruefmarker_verbleib: Marina di Rimini nach Betreiber; Sperrwerk Cesenatico nach Pub. 113 und Pub. 131; Cattolica, Riccione,
+    Cesenatico, Cervia als Lücke oder Verzeichnisangabe (b-001).
+- section_id: sec-09-01-cervia-bis-porto-corsini
+  alter_titel: Cervia bis Porto Corsini
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.27, S. 447–449]'
+- section_id: sec-09-02-porto-corsini-ravenna
+  alter_titel: Porto Corsini (Ravenna)
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.28, S. 449–451]'
+  - '[QUELLE PRÜFEN: Marinas in Marina di Ravenna und Porto Corsini, heutige Fahrwasser]'
+  pruefmarker_status: teilweise
+  pruefmarker_verbleib: Marinara nach Betreiber; Fahrwassertiefe nach Pub. 131 (2025, Stand 2021); weitere Yachthäfen in Marina
+    di Ravenna offen (b-001).
+- section_id: sec-09-03-porto-garibaldi
+  alter_titel: Porto Garibaldi
+  markers:
+  - '[@src-nga-pub131-2025, Abschn. 18.29, S. 451–453]'
+  - '[QUELLE PRÜFEN: Marina und Liegeplätze in Porto Garibaldi, heutige Tiefe der Einfahrt]'
+  - NGA, Pub. 131 (2011), 18.27 bis 18.29.
+  pruefmarker_status: teilweise
+  pruefmarker_verbleib: Liegeplätze nur nach Hafenverzeichnissen gekennzeichnet; Einfahrtstiefe nach Pub. 131 (2025) (b-001).

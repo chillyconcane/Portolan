@@ -1063,3 +1063,787 @@ entries:
   by: chat
   commit: 03d35ab0cb373e1f3af34a98f54b2896334c1fe9
   note: 'Für die ausdrücklich beauftragte Einarbeitung der Nachrecherche vom 08.12.2026 wieder geöffnet (Peter, Projekt-Thread 08.12.2026: „Einarbeiten“); keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-01-01-ueberblick
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-01-01-ueberblick
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-01-01-ueberblick
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-01-02-testa-del-gargano-bis-vieste
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-01-02-testa-del-gargano-bis-vieste
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-01-02-testa-del-gargano-bis-vieste
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: writing
+  action: revoked
+  id: sec-01-03-vieste
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-01-03-vieste
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-01-04-peschici-und-rodi-garganico
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-01-04-peschici-und-rodi-garganico
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-01-04-peschici-und-rodi-garganico
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-01-05-monte-d-elio-und-lago-di-lesina
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-01-05-monte-d-elio-und-lago-di-lesina
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-01-05-monte-d-elio-und-lago-di-lesina
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-02-01-isole-tremiti
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-02-01-isole-tremiti
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-02-01-isole-tremiti
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-02-02-pianosa
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-02-02-pianosa
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-02-02-pianosa
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-02-03-palagruza
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-02-03-palagruza
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-02-03-palagruza
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-03-01-fortore-bis-termoli
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-03-01-fortore-bis-termoli
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-03-01-fortore-bis-termoli
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-03-02-termoli
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-03-02-termoli
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-03-02-termoli
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-03-03-vasto-und-punta-della-penna
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-03-03-vasto-und-punta-della-penna
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-03-03-vasto-und-punta-della-penna
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: writing
+  action: revoked
+  id: sec-03-04-ortona
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-03-04-ortona
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-04-01-pescara
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-04-01-pescara
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-04-01-pescara
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-04-02-silvi-und-torre-di-cerrano
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-04-02-silvi-und-torre-di-cerrano
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-04-02-silvi-und-torre-di-cerrano
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-04-03-giulianova
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-04-03-giulianova
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-04-03-giulianova
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-04-04-tronto
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-04-04-tronto
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-04-04-tronto
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-05-01-ueberblick
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-05-01-ueberblick
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-05-01-ueberblick
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-05-02-san-benedetto-del-tronto
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-05-02-san-benedetto-del-tronto
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-05-02-san-benedetto-del-tronto
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-05-03-tesino-bis-porto-san-giorgio
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-05-03-tesino-bis-porto-san-giorgio
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-05-03-tesino-bis-porto-san-giorgio
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-05-04-civitanova-marche
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-05-04-civitanova-marche
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-05-04-civitanova-marche
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-05-05-porto-recanati
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-05-05-porto-recanati
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-05-05-porto-recanati
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-06-01-monte-conero-und-numana
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-06-01-monte-conero-und-numana
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-06-01-monte-conero-und-numana
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-06-02-porto-nuovo
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-06-02-porto-nuovo
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-06-02-porto-nuovo
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-06-03-porto-di-ancona
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-06-03-porto-di-ancona
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-06-03-porto-di-ancona
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-06-04-falconara-marittima
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-06-04-falconara-marittima
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-06-04-falconara-marittima
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-07-01-ueberblick
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-07-01-ueberblick
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-07-01-ueberblick
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-07-02-esino-bis-senigallia
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-07-02-esino-bis-senigallia
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-07-02-esino-bis-senigallia
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-07-03-fano
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-07-03-fano
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-07-03-fano
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-07-04-pesaro
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-07-04-pesaro
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-07-04-pesaro
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-08-01-ueberblick
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-08-01-ueberblick
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-08-01-ueberblick
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-08-02-cattolica
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-08-02-cattolica
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-08-02-cattolica
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-08-03-riccione
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-08-03-riccione
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-08-03-riccione
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-08-04-rimini
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-08-04-rimini
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-08-04-rimini
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-08-05-bellaria-und-cesenatico
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-08-05-bellaria-und-cesenatico
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-08-05-bellaria-und-cesenatico
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-08-06-cervia
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-08-06-cervia
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-08-06-cervia
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-09-01-cervia-bis-porto-corsini
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-09-01-cervia-bis-porto-corsini
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-09-01-cervia-bis-porto-corsini
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-09-02-porto-corsini-ravenna
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-09-02-porto-corsini-ravenna
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-09-02-porto-corsini-ravenna
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-09-03-porto-garibaldi
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-09-03-porto-garibaldi
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-09-03-porto-garibaldi
+  at: '2026-12-08T14:32:46.112043+00:00'
+  by: chat
+  commit: e30109df38343bb2335dbc6c6c15435518e3da46
+  note: 'Auftrag (Peter, 08.12.2026): Band Vom Gargano bis zum Po-Delta initialisieren und veröffentlichungsfertig machen.'

@@ -2,22 +2,22 @@
 id: sec-08-05-bellaria-und-cesenatico
 number: '8.5'
 title: Bellaria und Cesenatico
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 8.5 Bellaria und Cesenatico
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Die Häfen Bellaria und Cesenatico mit Feuern und Sperrwerk.
 
 ## Kurzbeschreibung
 
-Cattolica, Riccione, Rimini, Bellaria, Cesenatico, Cervia.
+Bellaria mit kleinem Hafen; Cesenatico mit Hafen, Feuern, Sperrwerk und Ankerplatz.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,7 +25,22 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 18.26, S. 447. Zahlen, Wind- und Funkangaben: 6 von 6 in der Quelle bestätigt. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
+**Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 131, 19. Aufl. 2025, berichtigt bis 05.07.2025 (PDF-Textebene, Abschn. 18.1–18.29, PDF-S. 441–456, elektronisch gelesen). Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11340, 11344, 11348. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-vom-gargano-bis-zum-po-delta-2026-12-08.yml. Keine Freigabe.
+
 ## Manuskript
 
-- **Bellaria** (44°09'N, 12°28'E), ein großer Badeort an der Mündung des Uso (des Rubikon), hat einen kleinen, flachen Hafen zwischen zwei kurzen Molen für kleine Fahrzeuge und Yachten. Auffällig sind ein großer zylindrischer Tank von 47 m in der Ortsmitte und ein weißes Hochhaus von 124 m 0,5 sm südlich der Einfahrt. Das Leuchtfeuer soll von Gebäuden verdeckt sein.
-- **Cesenatico** (44°12'N, 12°24'E), 4 sm NW von Bellaria, hat einen kleinen Hafen zwischen zwei Molen mit 3 bis 4,5 m, vor allem für ortskundige Fischer; höchstens 3,4 m Tiefgang. Kleine Fahrzeuge ankern vor dem Hafen, Schlick und Sand, guter Haltegrund. In der Einfahrt steht ein Hochwassersperrwerk; die Durchfahrt regeln Lichtsignale, Auskunft gibt die Hafenbehörde. [@src-nga-pub131-2025, Abschn. 18.26, S. 447]
+### Bellaria
+
+Bellaria (44°09'N, 12°28'E), ein großer Badeort an der Mündung des Uso, hat einen kleinen, flachen Hafen zwischen zwei kurzen Molen für kleine Fahrzeuge und Yachten. Auffällig sind ein großer zylindrischer Tank von 47 m in der Ortsmitte und ein weißes Hochhaus von 124 m 0,5 sm südlich der Einfahrt. Ein Feuer steht nach dem Seehandbuch auf einem 17 m hohen Bauwerk 0,2 sm SW des Molenkopfs; im Leuchtfeuerverzeichnis 2025 ist es nicht aufgeführt.
+
+### Cesenatico
+
+Cesenatico (44°12'N, 12°24'E), 4 sm NW von Bellaria, hat einen kleinen Hafen zwischen zwei Molen mit 3 bis 4,5 m, vor allem für ortskundige Fischer; höchstens 3,4 m Tiefgang. Das Feuer Cesenatico steht auf einem weißen runden Turm: Fl.(2)W 6s, 18 m, 15 sm, mit AIS. An den Molenköpfen stehen Fl.R 5s, 8 m, 8 sm und Fl.G 5s, 8 m, 8 sm.
+
+### Sperrwerk Cesenatico
+
+In der Einfahrt steht ein Hochwassersperrwerk, die Porte Vinciane. Die Durchfahrt regeln Lichtsignale; ein gelbes Blitzfeuer Fl.Y, 5 m, 4 sm, an beiden Molenköpfen zeigt an, dass die Tore öffnen oder schließen. Auskunft gibt das Hafenamt.
+
+### Liegeplätze und Ankern
+
+Hafenverzeichnisse nennen für die Onda Marina UKW-Kanal 11; eine Betreiberangabe war im Dezember 2026 nicht belegt. Kleine Fahrzeuge ankern vor dem Hafen, Schlick und Sand, guter Haltegrund.

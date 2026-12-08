@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Hafen und Marina Pescara, Silvi, Giulianova, Fiume Tronto.
+Pescara mit Marina, Schutzgebiet Torre del Cerrano, Giulianova, Tronto.
 
 ## Ziel des Kapitels
 
@@ -12,10 +12,10 @@ Pescara und die nördlichen Abruzzen beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Pescara | `approved` |
-| 4.2 | Silvi und Torre di Cerrano | `approved` |
-| 4.3 | Giulianova | `approved` |
-| 4.4 | Tronto | `approved` |
+| 4.1 | Pescara | `revision` |
+| 4.2 | Silvi und Torre di Cerrano | `revision` |
+| 4.3 | Giulianova | `revision` |
+| 4.4 | Tronto | `revision` |
 
 ## Kapitelstatus
 
@@ -23,4 +23,4 @@ Pescara und die nördlichen Abruzzen beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

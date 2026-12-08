@@ -1,0 +1,267 @@
+datum: '2026-12-08'
+quelle: NGA Pub. 113, List of Lights, November 2025 (bereitgestellte PDF, SHA-256 beginnt mit 90816c796bb5), Nr. 11036–11408,
+  PDF-S. 200–207 (gedruckt 172–179)
+vergleich: NGA Pub. 113, Ausgabe 2011 (list_of_lights.pdf, SHA-256 beginnt mit bc271ea1b007), elektronisch aus der Textebene
+  gelesen
+note: 'Elektronischer Textabgleich; Höhen im Verzeichnis in Fuß, im Lesetext in Metern umgerechnet. Im Lesetext stehen ausschließlich
+  Kennungen, Höhen und Tragweiten nach der Ausgabe November 2025. Vorübergehend gelöschte, außer Betrieb gemeldete oder fehlende
+  Feuer (11143 seit 2018, 11168 seit 2021, 11190 seit 2020, 11380 seit 2024) sind im Lesetext als solche genannt. Bellaria
+  (Pub. 131, 18.26) steht in keiner der beiden Ausgaben. Pescara 11146: Bauwerk nach Pub. 113 ein weißes zweistöckiges Gebäude,
+  nach Pub. 131 ein Silo; Widerspruch als Befund geführt. Die maschinelle Zerlegung der Ausgabe 2011 ist bei Feuern ohne Periode
+  unvollständig; Einträge mit Ziffern statt Kennung nicht ausgewertet.'
+im_lesetext:
+- '11040'
+- '11044'
+- '11052'
+- '11056'
+- '11060'
+- '11064'
+- '11068'
+- '11072'
+- '11076'
+- '11080'
+- '11084'
+- '11092'
+- '11100'
+- '11104'
+- '11112'
+- '11128'
+- '11140'
+- '11143'
+- '11143.5'
+- '11145'
+- '11146'
+- '11151'
+- '11152'
+- '11156'
+- '11164'
+- '11168'
+- '11172'
+- '11176'
+- '11180'
+- '11184'
+- '11188'
+- '11190'
+- '11192'
+- '11196'
+- '11200'
+- '11208'
+- '11214'
+- '11216'
+- '11220'
+- '11224'
+- '11225'
+- '11226'
+- '11260'
+- '11264'
+- '11268'
+- '11276'
+- '11280'
+- '11284'
+- '11288'
+- '11296'
+- '11300'
+- '11304'
+- '11308'
+- '11312'
+- '11316'
+- '11317'
+- '11318'
+- '11320'
+- '11324'
+- '11328'
+- '11332'
+- '11340'
+- '11344'
+- '11348'
+- '11352'
+- '11356'
+- '11360'
+- '11376'
+- '11380'
+- '11384'
+- '11388'
+- '11392'
+- '11396'
+- '11400'
+- '11404'
+- '11408'
+kennung_geaendert:
+- nr: '11092'
+  name: -Molo Sud, head.
+  kennung_2011: Fl.R. period 3s
+  kennung_2025: Fl.(2)Y. period 6s
+- nr: '11132'
+  name: --Near head.
+  kennung_2011: Fl.G. period 3s
+  kennung_2025: F.G.
+- nr: '11143'
+  name: -Detached breakwater, W.
+  kennung_2011: Fl.(2)R. period 10s
+  kennung_2025: Fl.R. period 6s
+- nr: '11204'
+  name: --On spur, extending W.
+  kennung_2011: F.R.
+  kennung_2025: Fl.R. period 3s
+- nr: '11208'
+  name: -Chiesa di Cristo Re.
+  kennung_2011: Mo.(C)W. period 20s
+  kennung_2025: Fl.(4)W. period 20s
+- nr: '11225'
+  name: -Detached Breakwater, S.
+  kennung_2011: Fl.R. period 3s
+  kennung_2025: Fl.(2)R. period 6s
+- nr: '11248'
+  name: -Naval shipyard
+  kennung_2011: Q.R.
+  kennung_2025: Q.R. period 1s
+- nr: '11268'
+  name: -E. mole, head.
+  kennung_2011: Fl.R. period 3s
+  kennung_2025: Fl.Y. period 3s
+- nr: '11328'
+  name: -E. mole, head.
+  kennung_2011: Fl.R. period 3s
+  kennung_2025: Fl.(2)Y. period 6s
+- nr: '11380'
+  name: -Approach beacon.
+  kennung_2011: Fl.W. period 10s
+  kennung_2025: L.Fl.W. period 10s
+hoehe_geaendert:
+- nr: '11072'
+  name: -Isola San Nicola.
+  hoehe_2011_ft: 279
+  hoehe_2025_ft: 285
+  hoehe_2025_m: 87
+- nr: '11084'
+  name: -Molo Nord, outer head.
+  hoehe_2011_ft: 36
+  hoehe_2025_ft: 30
+  hoehe_2025_m: 9
+- nr: '11088'
+  name: --Inner head.
+  hoehe_2011_ft: 26
+  hoehe_2025_ft: 30
+  hoehe_2025_m: 9
+- nr: '11104'
+  name: -Porto Vasto, Molo di
+  hoehe_2011_ft: 29
+  hoehe_2025_ft: 33
+  hoehe_2025_m: 10
+- nr: '11112'
+  name: --Molo di Ponente, head.
+  hoehe_2011_ft: 29
+  hoehe_2025_ft: 33
+  hoehe_2025_m: 10
+- nr: '11151'
+  name: -Molo di Scirocco.
+  hoehe_2011_ft: 43
+  hoehe_2025_ft: 36
+  hoehe_2025_m: 11
+- nr: '11152'
+  name: -Molo di Maestro.
+  hoehe_2011_ft: 43
+  hoehe_2025_ft: 36
+  hoehe_2025_m: 11
+- nr: '11214'
+  name: -Scogliera I Travi.
+  hoehe_2011_ft: 2
+  hoehe_2025_ft: 10
+  hoehe_2025_m: 3
+- nr: '11225'
+  name: -Detached Breakwater, S.
+  hoehe_2011_ft: 5
+  hoehe_2025_ft: 33
+  hoehe_2025_m: 10
+- nr: '11226'
+  name: --N. head.
+  hoehe_2011_ft: 4
+  hoehe_2025_ft: 33
+  hoehe_2025_m: 10
+- nr: '11268'
+  name: -E. mole, head.
+  hoehe_2011_ft: 26
+  hoehe_2025_ft: 30
+  hoehe_2025_m: 9
+- nr: '11300'
+  name: -45 meters from E. mole,
+  hoehe_2011_ft: 26
+  hoehe_2025_ft: 33
+  hoehe_2025_m: 10
+- nr: '11304'
+  name: -20 meters from W. mole,
+  hoehe_2011_ft: 26
+  hoehe_2025_ft: 33
+  hoehe_2025_m: 10
+- nr: '11312'
+  name: -E. mole, head.
+  hoehe_2011_ft: 23
+  hoehe_2025_ft: 33
+  hoehe_2025_m: 10
+- nr: '11316'
+  name: -W. mole, head.
+  hoehe_2011_ft: 23
+  hoehe_2025_ft: 33
+  hoehe_2025_m: 10
+- nr: '11374'
+  name: -AGIP 4.
+  hoehe_2011_ft: 6
+  hoehe_2025_ft: 12
+  hoehe_2025_m: 4
+position_geaendert:
+- nr: '11056'
+  name: -Near main light (Cr.).
+  position_2011: 42° 23.0´ N 16° 15.0´ E
+  position_2025: 42° 23.5´ N 16° 15.3´ E
+- nr: '11064'
+  name: -Isola Caprara.
+  position_2011: 42° 08.0´ N 15° 31.0´ E
+  position_2025: 42° 08.3´ N 15° 31.2´ E
+- nr: '11080'
+  name: -Termoli.
+  position_2011: 42° 00.1´ N 14° 59.8´ E
+  position_2025: 42° 00.4´ N 14° 59.9´ E
+- nr: '11084'
+  name: -Molo Nord, outer head.
+  position_2011: 42° 00.1´ N 15° 00.3´ E
+  position_2025: 42° 00.4´ N 15° 00.7´ E
+- nr: '11145'
+  name: -Marina, breakwater, head.
+  position_2011: 42° 27.9´ N 14° 14.2´ E
+  position_2025: 42° 28.2´ N 14° 13.9´ E
+- nr: '11320'
+  name: Riccione, E. mole, head.
+  position_2011: 44° 00.0´ N 12° 39.0´ E
+  position_2025: 44° 00.5´ N 12° 39.5´ E
+- nr: '11324'
+  name: Rimini.
+  position_2011: 44° 04.0´ N 12° 35.0´ E
+  position_2025: 44° 04.5´ N 12° 34.5´ E
+- nr: '11336'
+  name: -AVIATION LIGHT.
+  position_2011: 44° 01.0´ N 12° 37.0´ E
+  position_2025: 44° 01.5´ N 12° 37.1´ E
+- nr: '11360'
+  name: -S. mole, head.
+  position_2011: 44° 16.1´ N 12° 21.2´ E
+  position_2025: 44° 16.2´ N 12° 21.8´ E
+entfernt_gemeldet:
+- nr: '11143'
+  hinweis: Temporarily extinguished (2018)
+- nr: '11168'
+  hinweis: Temporarily missing (2021)
+- nr: '11190'
+  hinweis: Temporarily inactive (2020)
+- nr: '11368'
+  hinweis: Temporarily extinguished; replaced by special buoy (2023)
+- nr: '11380'
+  hinweis: Missing 2024
+nur_2011:
+- '11160'
+- '11252'
+- '11272'
+- '11292'
+neu_2025:
+- '11146'
+- '11375'
+im_lesetext_nicht_gefunden: []
