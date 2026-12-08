@@ -1,12 +1,12 @@
 # Prüfbericht Initialisierung: Golf von Tarent
 
-Buchbranch `buch/test-golf-von-tarent` · Commit `7755011` · 8 Abschnitte, rund 3.139 Wörter. Erzeugt mit initialisierung_pruefen.py (ohne KI).
+Buchbranch `buch/test-golf-von-tarent` · Commit `4044d9e` · 8 Abschnitte, rund 3.139 Wörter. Erzeugt mit initialisierung_pruefen.py (ohne KI).
 
-**Ergebnis:** 1 Fehler, 0 Hinweise. Ein grüner Lauf bestätigt keine fachliche Richtigkeit.
+**Ergebnis:** 0 Fehler, 0 Hinweise. Ein grüner Lauf bestätigt keine fachliche Richtigkeit.
 
 | Prüfung | Ergebnis | Einzelheiten |
 |---|---|---|
-| Projektstruktur | FEHLER |   - editorial/initialisierung-golf-von-tarent-2026-12-08.yml: befunde/6/schweregrad: 'hinweis' is not one of ['gering', 'mittel', 'wesentlic |
+| Projektstruktur | bestanden | ✓ . (Strukturprüfung; Freigabeperson nicht geprüft) |
 | Quellen | bestanden | ✓ 36 Quellen, 0 Belege, keine Auffälligkeiten |
 | Positionen | bestanden | ✓ 17 von 39 Orten mit Position, keine Auffälligkeiten |
 | Ortsverweise | bestanden | ✓ Ortsverweise in Ordnung |
@@ -18,10 +18,6 @@ Buchbranch `buch/test-golf-von-tarent` · Commit `7755011` · 8 Abschnitte, rund
 | Positionshinweis im Vorwort | vorhanden | |
 | Redaktionsstand | Dezember 2026 | |
 | Abschnittsstatus | 8 Abschnitte | revision 8 |
-
-## Fehler
-
-- Projektstruktur:   - editorial/initialisierung-golf-von-tarent-2026-12-08.yml: befunde/4/art: 'position' is not one of ['rechtschreibung', 'zeichensetzung', 'grammatik', 'wiederholung', 'satzbau', 'sprache', 'fakt', 'kontinuitaet', 'ton', 'aufbau', 'buchweit'];   - editorial/initialisierung-golf-von-tarent-2026-12-08.yml: befunde/5/id: 't-006' does not match '^b-[0-9]{3,}$';   - editorial/initialisierung-golf-von-tarent-2026-12-08.yml: befunde/5/schweregrad: 'hinweis' is not one of ['gering', 'mittel', 'wesentlich', 'blockierend'];   - editorial/initialisierung-golf-von-tarent-2026-12-08.yml: befunde/6/id: 't-
 
 ## Orte ohne Position
 
