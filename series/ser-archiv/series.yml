@@ -1,0 +1,7 @@
+id: ser-archiv
+title: Archiv
+kind: standalone
+description: Ablage für ausgelagerte Bände, die nicht mehr zu einer laufenden Revierserie gehören, aber erhalten bleiben.
+volumes:
+- buch/test-adria-ost-reviergrundlagen
+- buch/test-adria-west-reviergrundlagen

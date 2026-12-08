@@ -3888,8 +3888,8 @@
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
-      "series": "ser-revier-adria",
-      "volume": 13
+      "series": "ser-archiv",
+      "volume": 1
     },
     {
       "branch": "buch/test-adria-west-reviergrundlagen",
@@ -3918,8 +3918,8 @@
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
-      "series": "ser-revier-adria",
-      "volume": 14
+      "series": "ser-archiv",
+      "volume": 2
     },
     {
       "branch": "buch/test-albanien",
@@ -4273,7 +4273,7 @@
       "title": "Adria",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für die Adria in vierzehn Revierbänden, von den Reviergrundlagen Ost und West bis Albanien und zum Golf von Venedig. Löst die frühere Serie XX-Adria ab; die Originalbände sind unter den Tags archiv/adria und archiv/italiens-ostkueste gesichert.",
+      "description": "Revierführer für die Adria in zwölf Revierbänden, vom Revierüberblick bis Albanien und zum Golf von Venedig. Löst die frühere Serie XX-Adria ab; die Originalbände sind unter den Tags archiv/adria und archiv/italiens-ostkueste gesichert.",
       "volumes": [
         "buch/das-revier-im-ueberblick",
         "buch/test-golf-von-triest-slowenien-und-westistrien",
@@ -4286,9 +4286,7 @@
         "buch/test-golf-von-tarent",
         "buch/test-apulien",
         "buch/test-vom-gargano-bis-zum-po-delta",
-        "buch/test-golf-von-venedig",
-        "buch/test-adria-ost-reviergrundlagen",
-        "buch/test-adria-west-reviergrundlagen"
+        "buch/test-golf-von-venedig"
       ]
     },
     {
@@ -4587,6 +4585,17 @@
         "buch/revier-tyrrhenisches-meer-amalfikueste-und-cilento",
         "buch/revier-tyrrhenisches-meer-golf-von-policastro-und-kalabrien",
         "buch/revier-tyrrhenisches-meer-kalabrische-seite-der-strasse-von-messina"
+      ]
+    },
+    {
+      "id": "ser-archiv",
+      "title": "Archiv",
+      "subtitle": "",
+      "kind": "standalone",
+      "description": "Ablage für ausgelagerte Bände, die nicht mehr zu einer laufenden Revierserie gehören, aber erhalten bleiben.",
+      "volumes": [
+        "buch/test-adria-ost-reviergrundlagen",
+        "buch/test-adria-west-reviergrundlagen"
       ]
     }
   ],
