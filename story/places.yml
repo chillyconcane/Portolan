@@ -201,12 +201,26 @@ places:
   sections:
   - sec-01-02-porto-buso
   short: Im Band als Hafen im Abschnitt 1.2 behandelt.
+  position:
+    lat: 45.81329
+    lon: 13.22294
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Flusshafen: Punkt im Fiume Corno vor dem Hafenbecken (keine Seeeinfahrt; Zufahrt über Porto Buso und Laguna di Marano). Herleitung: OSM-Ort node/1019720282, Lage am Kartenbild abgelesen. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-porto-san-vito
   name: Porto San Vito
   kind: Liegeplatzanlage
   sections:
   - sec-01-03-grado
   short: Im Band als Liegeplatzanlage im Abschnitt 1.3 behandelt.
+  position:
+    lat: 45.6832
+    lon: 13.3757
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt des Beckens Porto San Vito (Grado), am Zufahrtskanal. Herleitung: OSM-Marina way/296076906; Einfahrt am Kartenbild mit Molen und Feuern abgelesen. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-lega-navale-italiana-grado
   name: Lega Navale Italiana (Grado)
   kind: Liegeplatzanlage
@@ -215,6 +229,13 @@ places:
   aliases:
   - Lega Navale Italiana
   short: Im Band als Liegeplatzanlage im Abschnitt 1.3 behandelt.
+  position:
+    lat: 45.68353
+    lon: 13.38337
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt des Porto Mandracchio (Gastplätze der LNI an der Riva Camperio im Mandracchio). Herleitung: OSM node/10060920088 (Lega Navale Italiana) und Marina way/296076904; Einfahrtsfeuer F.R am Kartenbild. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-darsena-san-marco
   name: Darsena San Marco
   kind: Marina
@@ -222,6 +243,13 @@ places:
   - sec-01-03-grado
   - sec-01-06-monfalcone
   short: Im Band als Marina im Abschnitt 1.3 behandelt.
+  position:
+    lat: 45.6844
+    lon: 13.38499
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt der Darsena San Marco am Kanal nördlich der Altstadt. Herleitung: OSM node/5691650880 (Darsena San Marco – Marina e Cantiere Nautico); Einfahrt aus dem Kartenbild geschätzt. Sicherheit: niedrig. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-porto-mandracchio
   name: Porto Mandracchio
   kind: Hafen
@@ -231,12 +259,26 @@ places:
   aliases:
   - Porto Vecchio di Grado
   short: Im Band als Hafen im Abschnitt 1.3 behandelt.
+  position:
+    lat: 45.68353
+    lon: 13.38337
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt des Porto Mandracchio (Feuer F.R an der Einfahrt). Herleitung: OSM-Marina way/296076904; Einfahrtsfeuer am Kartenbild. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-marina-di-aquileia
   name: Marina di Aquileia
   kind: Marina
   sections:
   - sec-01-03-grado
   short: Im Band als Marina im Abschnitt 1.3 behandelt.
+  position:
+    lat: 45.75749
+    lon: 13.3558
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: in der Natissa vor der Einfahrt des Marinabeckens (Zufahrt über die Lagune von Grado). Herleitung: OSM-Marina node/930502737; Beckenöffnung am Kartenbild. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-golfo-di-panzano
   name: Golfo di Panzano
   kind: Bucht
@@ -252,6 +294,13 @@ places:
   - sec-01-06-monfalcone
   - sec-02-02-porto-di-trieste
   short: Im Band als Ort und Hafen im Abschnitt 1.5 behandelt.
+  position:
+    lat: 45.77332
+    lon: 13.59769
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt des Porticciolo di Duino, westlich des Molenkopffeuers (grün). Herleitung: OSM-Hafen Porticciolo di Duino, Feuer „Duino“ 45.7732 N 13.5981 E. Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-monfalcone
   name: Monfalcone
   kind: Ort und Hafen
@@ -275,36 +324,78 @@ places:
   aliases:
   - Marina Monfalcone
   short: Im Band als Marina im Abschnitt 1.6 behandelt.
+  position:
+    lat: 45.78519
+    lon: 13.53952
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt der Marina Monfalcone (im Buch Marina Hannibal). Herleitung: OSM-Marina way/1295716259 „Marina Monfalcone“; Zuordnung über Alias im Buch; Einfahrt aus dem Kartenbild geschätzt. Sicherheit: niedrig. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-marina-lepanto
   name: Marina Lepanto
   kind: Marina
   sections:
   - sec-01-06-monfalcone
   short: Im Band als Marina im Abschnitt 1.6 behandelt.
+  position:
+    lat: 45.79436
+    lon: 13.57582
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt der Darsena am Canale Valentinis (Monfalcone). Herleitung: OSM way/708822084 und way/36697546 „Marina Lepanto“; Einfahrt des Beckens aus dem Kartenbild geschätzt. Sicherheit: niedrig. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-darsena-nautec
   name: Darsena Nautec
   kind: Marina
   sections:
   - sec-01-06-monfalcone
   short: Im Band als Marina im Abschnitt 1.6 behandelt.
+  position:
+    lat: 45.79436
+    lon: 13.57582
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt derselben Darsena wie Marina Lepanto. Herleitung: Nautec Mare liegt laut Google Maps an der Via Consiglio d’Europa 36, derselben Straße wie Marina Lepanto in OSM; Punkt aus OSM übernommen, Google nur zur Zuordnung. Sicherheit: niedrig. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-miramare
   name: Miramare
   kind: Küstenpunkt
   sections:
   - sec-02-01-sistiana-bis-barcola
   short: Im Band als Küstenpunkt im Abschnitt 2.1 behandelt.
+  position:
+    lat: 45.70253
+    lon: 13.71245
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Küstenpunkt Castello di Miramare (Mitte des Objekts). Herleitung: OSM way/361092895 Castello di Miramare. Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-valle-grignano
   name: Valle Grignano
   kind: Hafen
   sections:
   - sec-02-01-sistiana-bis-barcola
   short: Im Band als Hafen im Abschnitt 2.1 behandelt.
+  position:
+    lat: 45.70759
+    lon: 13.71216
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt des Porticciolo di Grignano, nördlich des Molenkopffeuers „Valle Grignano“. Herleitung: OSM-Feuer Valle Grignano 45.7072 N 13.7119 E. Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-barcola
   name: Barcola
   kind: Hafen
   sections:
   - sec-02-01-sistiana-bis-barcola
   short: Im Band als Hafen im Abschnitt 2.1 behandelt.
+  position:
+    lat: 45.68265
+    lon: 13.74986
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt des Porticciolo di Barcola, nordwestlich des Molenkopffeuers. Herleitung: OSM-Feuer Barcola 45.6824 N 13.7498 E. Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-triest
   name: Triest
   kind: Ort und Hafen
@@ -361,24 +452,52 @@ places:
   - sec-02-02-porto-di-trieste
   - sec-02-03-baia-di-muggia
   short: Im Band als Ort und Hafen im Abschnitt 1.4 behandelt.
+  position:
+    lat: 45.60752
+    lon: 13.76668
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt des Porticciolo di Muggia, zwischen und nördlich der Einfahrtsfeuer. Herleitung: OSM-Feuer Muggia (rot) 45.6072 N 13.7662 E und grün 45.6067 N 13.7666 E. Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-marina-san-giusto
   name: Marina San Giusto
   kind: Marina
   sections:
   - sec-02-03-baia-di-muggia
   short: Im Band als Marina im Abschnitt 2.3 behandelt.
+  position:
+    lat: 45.64949
+    lon: 13.75798
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor den Stegen der Marina San Giusto in der Sacchetta, hinter der Einfahrt der Sacchetta. Herleitung: OSM-Hafen Marina San Giusto 45.6485 N 13.7602 E; Feuer 45.6498 N 13.7594 E. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-bacino-sacchetta
   name: Bacino Sacchetta
   kind: Hafenbecken
   sections:
   - sec-02-03-baia-di-muggia
   short: Im Band als Hafenbecken im Abschnitt 2.3 behandelt.
+  position:
+    lat: 45.65007
+    lon: 13.75574
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt der Sacchetta zwischen den Molen. Herleitung: OSM-Marina way/65667281 Bacino Sacchetta; Molenfeuer am Kartenbild. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-porto-san-rocco
   name: Porto San Rocco
   kind: Marina
   sections:
   - sec-02-03-baia-di-muggia
   short: Im Band als Marina im Abschnitt 2.3 behandelt.
+  position:
+    lat: 45.61083
+    lon: 13.75228
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt von Porto San Rocco, nördlich der Einfahrtsfeuer. Herleitung: OSM-Marina way/42327231; Feuer rot 45.6101 N 13.7519 E, grün 45.6105 N 13.7525 E. Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-koperski-zaliv
   name: Koperski zaliv
   kind: Bucht
@@ -422,12 +541,26 @@ places:
   sections:
   - sec-03-04-anlaufen-sloweniens
   short: Im Band als Marina im Abschnitt 3.4 behandelt.
+  position:
+    lat: 45.55111
+    lon: 13.72589
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt der Marina Koper, nördlich der Einfahrtsfeuer. Herleitung: OSM-Marina way/205988640; Feuer rot 45.5505 N 13.7257 E, grün 45.5505 N 13.7264 E. Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-marina-izola
   name: Marina Izola
   kind: Marina
   sections:
   - sec-03-04-anlaufen-sloweniens
   short: Im Band als Marina im Abschnitt 3.4 behandelt.
+  position:
+    lat: 45.53683
+    lon: 13.65213
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt der Marina Izola im betonnten Zufahrtsweg. Herleitung: OSM-Marina way/536531514; Feuer und Tonnen am Kartenbild. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-piranski-zaliv
   name: Piranski zaliv
   kind: Bucht
@@ -472,6 +605,13 @@ places:
   sections:
   - sec-04-03-portoroz
   short: Im Band als Hafen im Abschnitt 4.3 behandelt.
+  position:
+    lat: 45.52582
+    lon: 13.56649
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt des Stadthafens Piran, südwestlich der Einfahrtsfeuer. Herleitung: OSM-Hafen Pristanišče Piran; Feuer rot 45.5262 N 13.5663 E, grün 45.5261 N 13.5668 E. Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-portoroz
   name: Portorož
   kind: Ort und Hafen
@@ -480,12 +620,26 @@ places:
   aliases:
   - Portorose
   short: Im Band als Ort und Hafen im Abschnitt 4.3 behandelt.
+  position:
+    lat: 45.51202
+    lon: 13.58968
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor dem Kopf des Anlegers Portorož (Feuer grün). Herleitung: OSM-Hafen Pristanišče Portorož; Feuer 45.5125 N 13.5898 E. Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-marina-portoroz
   name: Marina Portorož
   kind: Marina
   sections:
   - sec-04-03-portoroz
   short: Im Band als Marina im Abschnitt 4.3 behandelt.
+  position:
+    lat: 45.50545
+    lon: 13.59319
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt der Marina Portorož, zwischen Einfahrtsfeuern und äußeren Tonnen. Herleitung: OSM-Marina way/149474482; Feuer grün 45.5053 N 13.5945 E, rot 45.5055 N 13.5946 E. Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-rt-gornja-savudrija
   name: Rt Gornja Savudrija
   kind: Kap
@@ -513,12 +667,26 @@ places:
   - sec-05-02-umag
   - sec-05-05-luka-mirna
   short: Im Band als Marina im Abschnitt 5.2 behandelt.
+  position:
+    lat: 45.43597
+    lon: 13.51048
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Hafeneinfahrt Luka Umag (die ACI Marina liegt innen). Herleitung: OSM-Marina way/619785648; Hafeneinfahrt mit Bake und Feuer am Kartenbild. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-luka-dajla
   name: Luka Dajla
   kind: Bucht und Ankerplatz
   sections:
   - sec-05-03-luka-dajla
   short: Im Band als Bucht und Ankerplatz im Abschnitt 5.3 behandelt.
+  position:
+    lat: 45.35807
+    lon: 13.55155
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Buchtpunkt Uvala Dajla (Ankerlage nicht gesondert bestimmt). Herleitung: OSM natural=bay node/2102026314 Uvala Dajla. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-luka-novigrad
   name: Luka Novigrad
   kind: Hafen
@@ -549,14 +717,12 @@ places:
   - Marina Nautica (Novigrad)
   short: Im Band als Marina im Abschnitt 5.4 behandelt.
   position:
-    lat: 45.3204155
-    lon: 13.562522
+    lat: 45.3189
+    lon: 13.56003
+    accuracy: 0.05
+    accuracy_unit: sm
     source: estimate
-    note: 'Marina-Übersichtspunkt aus der Ausdehnung des eindeutig zugeordneten OSM-Ways
-      733182286 (leisure=marina, name=Marina Nautica, Novigrad). Mittelpunkt des Begrenzungsrechtecks,
-      keine Einfahrt oder Navigationsposition; Genauigkeit unbekannt. Gespeicherter
-      OSM-Abruf 06.12.2026, Zuordnung 07.12.2026. © OpenStreetMap-Mitwirkende, ODbL
-      1.0; https://www.openstreetmap.org/way/733182286 ; Lizenz: https://www.openstreetmap.org/copyright'
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt der Marina Nautica am Südende des Wellenbrechers. Herleitung: OSM-Marina way/733182286; Wellenbrecher und Feuer am Kartenbild (ersetzt den Übersichtspunkt vom 07.12.2026). Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-rt-zub
   name: Rt Zub
   kind: Kap
@@ -581,6 +747,13 @@ places:
   sections:
   - sec-06-03-kueste-von-porec-bis-zum-limski-kanal
   short: Im Band als Marina im Abschnitt 6.3 behandelt.
+  position:
+    lat: 45.2286
+    lon: 13.58659
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Hafeneinfahrt Poreč zwischen Otok Sv. Nikola und Altstadtspitze (Marina liegt innen). Herleitung: OSM-Marina way/620061295; Feuer Otočić Sv. Nikola n1377048471 45.22803 N 13.58461 E. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-marina-cervar-porat
   name: Marina Červar-Porat
   kind: Marina
@@ -589,36 +762,78 @@ places:
   aliases:
   - Červar Porat
   short: Im Band als Marina im Abschnitt 6.3 behandelt.
+  position:
+    lat: 45.27721
+    lon: 13.59726
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt der Marina Červar-Porat, östlich des Molenkopffeuers. Herleitung: OSM-Hafen Marina Červar Porat; Feuer grün 45.2770 N 13.5966 E. Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-marina-parentium
   name: Marina Parentium
   kind: Marina
   sections:
   - sec-06-03-kueste-von-porec-bis-zum-limski-kanal
   short: Im Band als Marina im Abschnitt 6.3 behandelt.
+  position:
+    lat: 45.20593
+    lon: 13.589
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: nordöstlich des Wellenbrecherkopfs der Marina Parentium (Zelena laguna). Herleitung: OSM-Marina way/985144286; Wellenbrecher am Kartenbild, keine Einfahrtsfeuer in OSM. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-zelena-laguna
   name: Zelena laguna
   kind: Bucht
   sections:
   - sec-06-03-kueste-von-porec-bis-zum-limski-kanal
   short: Im Band als Bucht im Abschnitt 6.3 behandelt.
+  position:
+    lat: 45.20095
+    lon: 13.58645
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Buchtpunkt Zelena laguna. Herleitung: OSM natural=bay node/2102210814 Zelena Laguna. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-marina-funtana
   name: Marina Funtana
   kind: Marina
   sections:
   - sec-06-03-kueste-von-porec-bis-zum-limski-kanal
   short: Im Band als Marina im Abschnitt 6.3 behandelt.
+  position:
+    lat: 45.17856
+    lon: 13.59792
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt der Marina Funtana zwischen Molenkopffeuer und Feuer Crlenazemja. Herleitung: OSM-Marina node/10280266203; Feuer Funtana Marina 45.1785 N 13.5971 E, Crlenazemja (rot) 45.1775 N 13.5982 E. Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-marina-vrsar
   name: Marina Vrsar
   kind: Marina
   sections:
   - sec-06-03-kueste-von-porec-bis-zum-limski-kanal
   short: Im Band als Marina im Abschnitt 6.3 behandelt.
+  position:
+    lat: 45.1498
+    lon: 13.5974
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt der Marina Vrsar, südlich des Molenkopffeuers (rot). Herleitung: OSM-Marina way/169121888; Feuer rot 45.1502 N 13.5970 E. Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-vrsar
   name: Vrsar
   kind: Ort und Hafen
   sections:
   - sec-06-03-kueste-von-porec-bis-zum-limski-kanal
   short: Im Band als Ort und Hafen im Abschnitt 6.3 behandelt.
+  position:
+    lat: 45.14943
+    lon: 13.59845
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Hafen Vrsar: vor dem Stadthafen nördlich des Feuers Vrsar. Herleitung: OSM-Feuer Vrsar 45.1488 N 13.5996 E. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-uvala-busoja
   name: Uvala Busoja
   kind: Bucht
@@ -650,12 +865,26 @@ places:
   sections:
   - sec-07-03-rt-korente-bis-rt-barbariga
   short: Im Band als Marina im Abschnitt 7.3 behandelt.
+  position:
+    lat: 45.07715
+    lon: 13.63316
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt der ACI Marina Rovinj, nordwestlich der Einfahrtsbaken. Herleitung: OSM-Marina way/619829525; Baken grün 45.0764 N 13.6335 E, rot 45.0765 N 13.6343 E. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-stadthafen-rovinj
   name: Stadthafen Rovinj
   kind: Hafen
   sections:
   - sec-07-03-rt-korente-bis-rt-barbariga
   short: Im Band als Hafen im Abschnitt 7.3 behandelt.
+  position:
+    lat: 45.07894
+    lon: 13.63289
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor dem Südhafen (Južna luka), zwischen Otok Sv. Katarina und Feuer Južna luka. Herleitung: OSM-Hafen Rovinj – Južna luka way/437157887; Feuer Južna luka 45.0799 N 13.6336 E. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-sveta-katarina
   name: Sveta Katarina
   kind: Insel
@@ -693,6 +922,13 @@ places:
   - sec-08-02-fazanski-kanal
   - sec-08-03-fazana-und-kueste-bis-rt-barbariga
   short: Im Band als Kap im Abschnitt 7.3 behandelt.
+  position:
+    lat: 44.98582
+    lon: 13.73537
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Kap Rt Barbariga bei Peroj (südlich Rt Korente, passend zu Abschnitt 7.3 und 8.3). Herleitung: OSM natural=cape node/2166764042; zweites gleichnamiges Kap 45.09989 N 13.62269 E nördlich Rovinj verworfen. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-brijuni
   name: Brijuni
   kind: Inselgruppe
@@ -731,6 +967,13 @@ places:
   sections:
   - sec-08-01-brijuni
   short: Im Band als Hafen im Abschnitt 8.1 behandelt.
+  position:
+    lat: 44.919
+    lon: 13.77083
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt des Hafens Veli Brijun, nahe Feuer Brioni. Herleitung: OSM-Feuer Brioni (Brijuni) n1377048340 44.91852 N 13.77026 E. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-uvala-sv-nikola
   name: Uvala Sv. Nikola
   kind: Bucht und Anlegestelle
@@ -757,6 +1000,13 @@ places:
   aliases:
   - Fažana
   short: Im Band als Hafen im Abschnitt 8.3 behandelt.
+  position:
+    lat: 44.92711
+    lon: 13.80121
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt des Hafens Fažana, südlich des Molenkopffeuers (rot). Herleitung: OSM-Feuer Fažana 44.9275 N 13.8010 E. Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-luka-pula
   name: Luka Pula
   kind: Hafen
@@ -783,42 +1033,91 @@ places:
   sections:
   - sec-09-04-ankern-und-sperrgebiete
   short: Im Band als Marina im Abschnitt 9.4 behandelt.
+  position:
+    lat: 44.87375
+    lon: 13.84462
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der ACI Marina im inneren Hafen Pula (Zufahrt durch den äußeren Hafen). Herleitung: OSM-Marina way/619774576; Feuer Gat Rijeka 44.8749 N 13.8463 E. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-marina-polesana
   name: Marina Polesana
   kind: Marina
   sections:
   - sec-09-04-ankern-und-sperrgebiete
   short: Im Band als Marina im Abschnitt 9.4 behandelt.
+  position:
+    lat: 44.87697
+    lon: 13.82321
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor den Stegen der Marina Polesana in der Bucht Valelunga. Herleitung: OSM-Marina node/12409171546; Tonne am Kartenbild. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-marina-veruda
   name: Marina Veruda
   kind: Marina
   sections:
   - sec-09-04-ankern-und-sperrgebiete
   short: Im Band als Marina im Abschnitt 9.4 behandelt.
+  position:
+    lat: 44.83905
+    lon: 13.84121
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: im Kanal Veruda vor der Marina Veruda. Herleitung: OSM-Hafen Marina Veruda – Pula n431088510 44.8400 N 13.8417 E. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-bucht-veruda
   name: Bucht Veruda
   kind: Bucht
   sections:
   - sec-09-04-ankern-und-sperrgebiete
   short: Im Band als Bucht im Abschnitt 9.4 behandelt.
+  position:
+    lat: 44.83841
+    lon: 13.83915
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Buchtpunkt Luka Veruda. Herleitung: OSM natural=bay node/1614365479 Luka Veruda. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-uvala-kanalic
   name: Uvala Kanalić
   kind: Bucht und Ankerplatz
   sections:
   - sec-09-04-ankern-und-sperrgebiete
   short: Im Band als Bucht und Ankerplatz im Abschnitt 9.4 behandelt.
+  position:
+    lat: 44.82953
+    lon: 13.86052
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Buchtpunkt Uvala Kanalić (Ankerlage nicht gesondert bestimmt). Herleitung: OSM natural=bay node/6899746030 Uvala Kanalić. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-hrid-porer
   name: Hrid Porer
   kind: Felsen und Leuchtfeuer
   sections:
   - sec-10-02-rt-kamenjak
   short: Im Band als Felsen und Leuchtfeuer im Abschnitt 10.2 behandelt.
+  position:
+    lat: 44.75797
+    lon: 13.89079
+    accuracy: 0.02
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Felsen mit Leuchtturm Porer. Herleitung: OSM node/573352154 Porer. Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-plicina-albanez
   name: Plićina Albanež
   kind: Untiefe
   sections:
   - sec-10-02-rt-kamenjak
   short: Im Band als Untiefe im Abschnitt 10.2 behandelt.
+  position:
+    lat: 44.73482
+    lon: 13.90265
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Feuer auf der Untiefe Plićina Albanež. Herleitung: OSM seamark light_minor node/1377048259 „Plicina Albanez“; Google Maps zeigt 44.73333 N 13.90000 E (gerundet, ca. 270 m Abweichung). Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-medulinski-zaljev
   name: Medulinski zaljev
   kind: Bucht
@@ -863,15 +1162,36 @@ places:
   sections:
   - sec-10-04-rt-marlera
   short: Im Band als Marina im Abschnitt 10.4 behandelt.
+  position:
+    lat: 44.82179
+    lon: 13.90464
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der offenen Ostseite der ACI Marina Pomer. Herleitung: OSM-Marina way/619831605; keine Einfahrtsfeuer in OSM. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-marina-porto-volme
   name: Marina Porto Volme
   kind: Marina
   sections:
   - sec-10-04-rt-marlera
   short: Im Band als Marina im Abschnitt 10.4 behandelt.
+  position:
+    lat: 44.8198
+    lon: 13.87041
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor den Stegen der Marina in der Uvala Volme. Herleitung: OSM-Hafen Volme 44.8191 N 13.8711 E; Zuordnung Porto Volme = Hafen Volme. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-medulin
   name: Medulin
   kind: Ort
   sections:
   - sec-10-04-rt-marlera
   short: Im Band als Ort im Abschnitt 10.4 behandelt.
+  position:
+    lat: 44.82179
+    lon: 13.93671
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Ortspunkt Medulin. Herleitung: OSM place=village node/274887648 Medulin. Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
