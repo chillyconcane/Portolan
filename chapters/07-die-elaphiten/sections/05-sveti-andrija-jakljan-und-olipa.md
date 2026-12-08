@@ -2,11 +2,11 @@
 id: sec-07-05-sveti-andrija-jakljan-und-olipa
 number: '7.5'
 title: Sveti Andrija, Jakljan und Olipa
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.5 Sveti Andrija, Jakljan und Olipa

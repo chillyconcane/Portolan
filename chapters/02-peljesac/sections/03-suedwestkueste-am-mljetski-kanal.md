@@ -2,11 +2,11 @@
 id: sec-02-03-suedwestkueste-am-mljetski-kanal
 number: '2.3'
 title: Südwestküste am Mljetski kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.3 Südwestküste am Mljetski kanal

@@ -2,11 +2,11 @@
 id: sec-01-03-korculanski-kanal
 number: '1.3'
 title: Korčulanski kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.3 Korčulanski kanal

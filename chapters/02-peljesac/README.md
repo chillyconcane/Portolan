@@ -14,7 +14,7 @@ Die Halbinsel Pelješac und den Pelješki kanal mit Verkehrsregeln und Häfen be
 |---|---|---|
 | 2.1 | Überblick, Lovište und Trpanj | `revision` |
 | 2.2 | Pelješki kanal und Orebić | `revision` |
-| 2.3 | Südwestküste am Mljetski kanal | `revision` |
+| 2.3 | Südwestküste am Mljetski kanal | `approved` |
 
 ## Kapitelstatus
 

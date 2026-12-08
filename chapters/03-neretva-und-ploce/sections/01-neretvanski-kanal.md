@@ -2,11 +2,11 @@
 id: sec-03-01-neretvanski-kanal
 number: '3.1'
 title: Neretvanski kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.1 Neretvanski kanal

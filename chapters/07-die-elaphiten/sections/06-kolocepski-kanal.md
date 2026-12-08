@@ -2,11 +2,11 @@
 id: sec-07-06-kolocepski-kanal
 number: '7.6'
 title: Koločepski kanal und Slano
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.6 Koločepski kanal und Slano
