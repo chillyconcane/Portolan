@@ -4,17 +4,23 @@ befunde:
   abschnitt: sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
   art: fakt
   schweregrad: wesentlich
-  befund: Saisonales Halte- und Ankerverbot im Seebezirk Tarent (1.5.–1.10.) nur nach Pub. 131; Verordnung der Capitaneria di
-    porto Taranto nicht eingesehen (Seiten aus der Arbeitsumgebung gesperrt, Websuche ohne Treffer).
-  richtung: Ordinanza der Capitaneria Taranto über den Browser auf Peters Gerät abrufen; Reichweite klären.
+  befund: 'Saisonales Halte- und Ankerverbot im Seebezirk Tarent (1.5.–1.10.) nur nach Pub. 131. Nachrecherche 08.12.2026 über
+    den Browser: Ord. 28/2026 (Hafensicherheit) und Ord. 140/2026 (Baden) der Capitaneria Taranto gefunden; beide nur als
+    Bildscan ohne Textebene, Wortlaut nicht gelesen. Die von Ord. 140/2026 genannten Verordnungen zum Diporto nautico und
+    zur Navigation in Küstennähe nicht gefunden.'
+  richtung: Die beiden Scans am Gerät lesen oder mit Texterkennung auswerten; Diporto-Verordnung über die Ordinanze-Liste
+    der Guardia Costiera (Ufficio Taranto) suchen; danach Reichweite des Saisonverbots in 1.6 festlegen.
   status: offen
 - id: b-002
   abschnitt: sec-01-07-porto-cesareo-und-gallipoli
   art: fakt
-  schweregrad: wesentlich
-  befund: Zonen und Regeln des Meeresschutzgebiets Porto Cesareo (DM 09.12.2009 und spätere Änderungen) nicht im Wortlaut
-    eingesehen; mase.gov.it gesperrt.
-  richtung: Regolamento und aktuelle Zoneneinteilung abrufen; Befahren, Ankern, Bojenfelder je Zone in 1.7 ergänzen.
+  schweregrad: gering
+  befund: 'Nachrecherche 08.12.2026: Regolamento DM 09.12.2009 seit Consiglio di Stato 2291/2017 aufgehoben; geltendes Disciplinare
+    provvisorio (Ord. 68/2017 Capitaneria Gallipoli) gelesen und Navigation und Festmachen in 1.7 eingearbeitet. Offen: geltende
+    Ankerregel (im lesbaren Text des Disciplinare keine eigene Regel, DM 12.12.1997 nicht eingesehen) und Zonengrenzen im
+    Wortlaut.'
+  richtung: DM 12.12.1997 (Gazzetta Ufficiale n. 45 vom 24.02.1998) und Zonenkarte der Schutzgebietsverwaltung einsehen;
+    Ankerregel in 1.7 festlegen.
   status: offen
 - id: b-003
   abschnitt: book
