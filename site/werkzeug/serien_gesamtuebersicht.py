@@ -14,8 +14,12 @@ Gezählt wird aus den Checkboxen, nicht aus der Zeile „Zusammenfassung“ der 
 - Initialisiert: offene Zeile „Initialisierungs-PR … anlegen“ unter „### Initialisierung“ → nein,
   abgehakte → ja; fehlt sie, entscheidet „nicht initialisiert“ in der Zusammenfassung.
   Pausiert: offene Zeile „Pause aufheben“; fehlt sie, „pausiert“ in der Zusammenfassung.
+- Nacharbeit (Lektorate, „NACHARBEIT Band N – Name“, Liste „nacharbeit“ in der Konfiguration, in
+  Bandfolge wie „baende“): unter „### Abschnitte“ je Abschnitt eine Zeile „- 1.1 Titel“ mit drei
+  Checkboxen (Strukturlektorat, Sprachlektorat, Schlusskorrektur bestanden). Ein Abschnitt zählt als
+  nachgearbeitet, wenn alle drei abgehakt sind.
 - Ein Band ist im Gesamt-Issue abgehakt, wenn sein Issue geschlossen ist oder keine offene
-  Checkbox mehr hat.
+  Checkbox mehr hat, und, falls er einen NACHARBEIT-Issue hat, dieser ebenso.
 Weicht die Zusammenfassung eines Band-Issues von der Zählung ab, nennt der Gesamt-Issue das.
 
 Der erzeugte Teil steht zwischen <!-- auto:start --> und <!-- auto:end -->; Text außerhalb
@@ -40,6 +44,8 @@ OBSOLETE = 'Die Zahlen müssen bei jeder Änderung eines Band-Issues hier nachge
 
 BOX = re.compile(r'^- \[([ xX])\] (.*)$')
 SUM = re.compile(r'(\d+) von (\d+) Abschnitten abgeschlossen')
+NA_SECTION = re.compile(r'^- (\d+\.\d+)\b')
+NA_BOX = re.compile(r'^\s+- \[([ xX])\] ')
 MANY = re.compile(r'^(\d+) Abschnitte? abgeschlossen')
 SECTION_NO = re.compile(r'\b\d+\.\d+\b')
 
@@ -80,6 +86,22 @@ def count_sections(text):
         else:
             open_ += n
     return done, open_
+
+
+def nacharbeit_info(issue):
+    """Abschnitte mit allen Lektoraten bestanden, Abschnitte gesamt, Issue-Nummer."""
+    body = (issue.get('body') or '').replace('\r\n', '\n')
+    boxes = {}
+    current = None
+    for line in sections(body).get('Abschnitte', '').splitlines():
+        if (m := NA_SECTION.match(line)):
+            current = m.group(1)
+            boxes[current] = []
+        elif current and (m := NA_BOX.match(line)):
+            boxes[current].append(m.group(1) != ' ')
+    done = sum(1 for b in boxes.values() if b and all(b))
+    complete = issue.get('state') == 'closed' or '- [ ]' not in body
+    return {'issue': issue['number'], 'done': done, 'total': len(boxes), 'complete': complete}
 
 
 def summary_line(body):
@@ -123,7 +145,13 @@ def init_text(b):
     return ('ja' if b['init'] else 'nein') + (', pausiert' if b['paused'] else '')
 
 
+def nacharbeit_text(b):
+    na = b.get('nacharbeit')
+    return f"{na['done']} von {na['total']} · #{na['issue']}" if na else '–'
+
+
 def render(title, bands, now):
+    with_na = any(b.get('nacharbeit') for b in bands)
     done = sum(b['done'] for b in bands)
     total = sum(b['total'] for b in bands)
     inits = sum(1 for b in bands if b['init'])
@@ -136,22 +164,37 @@ def render(title, bands, now):
         f'Band-Issues {refs} gezählt.',
         '',
         f'**Gesamt: {done} von {total} Abschnitten abgeschlossen ({total - done} offen) · '
-        f'{inits} von {len(bands)} Bänden initialisiert.**',
+        f'{inits} von {len(bands)} Bänden initialisiert'
+        + (f" · {sum(b['nacharbeit']['done'] for b in bands if b.get('nacharbeit'))} von "
+           f"{sum(b['nacharbeit']['total'] for b in bands if b.get('nacharbeit'))} Abschnitten "
+           'nachgearbeitet (alle drei Lektorate bestanden)' if with_na else '') + '.**',
         '',
+        'Ablauf je Band: INITIAL (1. Lauf und Nachlauf) → NACHARBEIT (Lektorate je Abschnitt) → '
+        'Veröffentlichung. Ein Band wird hier erst abgehakt, wenn sein Band-Issue und sein '
+        'NACHARBEIT-Issue komplett erledigt sind. Abschließen und Freigaben nur durch Peter.'
+        if with_na else
         'Ein Band wird hier erst abgehakt, wenn sein Band-Issue komplett erledigt ist. '
         'Abschließen und Freigaben nur durch Peter.',
         '',
-        '| Band | Name | Abschnitte abgeschlossen | Initialisiert | Band-Issue |',
-        '|---|---|---|---|---|',
     ]
+    if with_na:
+        lines += ['| Band | Name | Abschnitte abgeschlossen | Initialisiert | Band-Issue | Nacharbeit (Lektorate) |',
+                  '|---|---|---|---|---|---|']
+    else:
+        lines += ['| Band | Name | Abschnitte abgeschlossen | Initialisiert | Band-Issue |',
+                  '|---|---|---|---|---|']
     for b in bands:
-        lines.append(f"| {b['no']} | {b['name']} | {b['done']} von {b['total']} | {init_text(b)} | #{b['issue']} |")
+        row = f"| {b['no']} | {b['name']} | {b['done']} von {b['total']} | {init_text(b)} | #{b['issue']} |"
+        lines.append(row + (f" {nacharbeit_text(b)} |" if with_na else ''))
     lines += ['', '### Bände']
     for b in bands:
         extra = '' if b['init'] else ', nicht initialisiert'
         extra += ', pausiert' if b['paused'] else ''
-        box = 'x' if b['complete'] else ' '
-        lines.append(f"- [{box}] Band {b['no']} – {b['name']} ({b['done']} von {b['total']}{extra}) #{b['issue']}")
+        na = b.get('nacharbeit')
+        box = 'x' if b['complete'] and (not na or na['complete']) else ' '
+        na_ref = f", Nacharbeit {na['done']} von {na['total']} #{na['issue']}" if na else ''
+        lines.append(f"- [{box}] Band {b['no']} – {b['name']} ({b['done']} von {b['total']}{extra}) "
+                     f"#{b['issue']}{na_ref}")
     off = [b for b in bands if b['mismatch']]
     if off:
         lines += ['', 'Zusammenfassung im Band-Issue weicht von den Checkboxen ab (gezählt wird nach Checkboxen):']
@@ -180,6 +223,9 @@ def strip_stand(text):
 def update(repo, serie, now, dry_run):
     total_no = serie['gesamt']
     bands = [band_info(gh(f'repos/{repo}/issues/{n}')) for n in serie['baende']]
+    for b, na in zip(bands, serie.get('nacharbeit', [])):
+        if na:
+            b['nacharbeit'] = nacharbeit_info(gh(f'repos/{repo}/issues/{na}'))
     bands.sort(key=lambda b: (b['no'] is None, b['no'] or 0))
     old = (gh(f'repos/{repo}/issues/{total_no}').get('body') or '').replace('\r\n', '\n')
     new = merge(old, render(serie['titel'], bands, now))
@@ -199,7 +245,7 @@ def main():
     ap.add_argument('--repo', default=REPO)
     ap.add_argument('--config', default=str(CONFIG))
     ap.add_argument('--serie', help='nur diese Serie (ID oder Titel)')
-    ap.add_argument('--issue', type=int, help='nur die Serie, zu der dieses Band-Issue gehört')
+    ap.add_argument('--issue', type=int, help='nur die Serie, zu der dieses Band- oder NACHARBEIT-Issue gehört')
     ap.add_argument('--dry-run', action='store_true', help='nur ausgeben, nicht schreiben')
     args = ap.parse_args()
 
@@ -207,7 +253,7 @@ def main():
     if args.serie:
         series = [s for s in series if args.serie in (s['id'], s['titel'])]
     if args.issue:
-        series = [s for s in series if args.issue in s['baende']]
+        series = [s for s in series if args.issue in s['baende'] + s.get('nacharbeit', [])]
     if not series:
         print('Keine passende Serie, nichts zu tun.')
         return

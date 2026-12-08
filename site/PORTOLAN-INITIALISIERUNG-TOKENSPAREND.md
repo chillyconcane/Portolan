@@ -36,6 +36,15 @@ Die Initialisierung ist in zwei Läufe gegliedert.
 
 Der INITIAL-Issue führt die Nachlauf-Punkte als eigene Aufgabengruppe `### Nachlauf` (Abschnitt, Befundnummer, was fehlt). Erfahrung Golf von Tarent: Der Nachlauf klärte das Meeresschutzgebiet Porto Cesareo; die Verordnungen des Hafenamts Tarent liegen nur als Bildscan vor und brauchen das Gerät mit sichtbarem Fenster.
 
+## Danach: Nacharbeit mit Lektoraten
+
+Auf die Initialisierung folgt je Band die **Nacharbeit**, erst danach die Veröffentlichung: INITIAL (1. Lauf und Nachlauf) → NACHARBEIT → Veröffentlichung. Lektorate und ihr Bestehen stehen nicht im INITIAL-Issue, sondern in einem eigenen Issue „NACHARBEIT Band N – Name“ (Adria: #1628 bis #1639). Er führt je Abschnitt, der im Buchbranch vorhanden ist, drei Checkboxen: Strukturlektorat, Sprachlektorat und Schlusskorrektur bestanden. Erzeugt wird er mit `site/werkzeug/nacharbeit_issue.py`; die Gesamtübersicht der Serie zählt ihn mit (Spalte „Nacharbeit“).
+
+- Angestoßen wird jedes Lektorat als gezielter Prüfauftrag in einem eigenen Thread nach `docs/LEKTORAT.md`, je Prüfart und Kapitel oder Abschnitt, in der Reihenfolge Struktur, Sprache, Schlusskorrektur. Eine Rundumprüfung bündelt die drei.
+- Ein Abschnitt kommt in die Nacharbeit, wenn sein Punkt im INITIAL-Issue erledigt ist. Faktenabgleich und technische Prüfung bleiben dort ([Revierregeln, Abschnitt 8](PORTOLAN-REVIERUEBERSICHTEN.md#8-prüfung-und-abschluss)).
+- `validate` und der LanguageTool-Lauf („Analyse im Hintergrund“, `language`) sind kein Lektorat; der LanguageTool-Lauf dient nur als Vorlauf zur Schlusskorrektur.
+- Befunde behebt ein eigener Schreibauftrag am Abschnitt; danach dieselbe Prüfart wiederholen. Ändert sich ein Text inhaltlich, die betroffenen Haken wieder entfernen.
+
 ## Ablauf je Band
 
 | Nr. | Schritt | Wer | Liest | Ergebnis |

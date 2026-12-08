@@ -3,10 +3,12 @@ name: Serien-Gesamtübersichten nachziehen
 # Eigener Workflow der Bibliothek Portolan (own-*.yml bleibt beim GhostWriter-Update erhalten).
 # Schreibt die Gesamt-Issues der Serien („INITIAL <Serie> – Gesamtübersicht“, z. B. #1316 Adria)
 # aus ihren Band-Issues neu (site/werkzeug/serien_gesamtuebersicht.py): Abschnitte je Band aus den
-# Checkboxen, initialisiert ja/nein, Checkbox je Band, Gesamtsumme. Welche Issues zu welcher
+# Checkboxen, initialisiert ja/nein, Nacharbeit (Lektorate je Abschnitt aus den NACHARBEIT-Issues),
+# Checkbox je Band, Gesamtsumme. Welche Issues zu welcher
 # Serie gehören, steht in site/werkzeug/serien-gesamtuebersicht.json (Archiv bekommt keinen).
-# Auslöser: Änderung, Schließen oder Wiederöffnen eines Issues mit „INITIAL“ im Titel (das Skript
-# nimmt nur die Serie, zu der es als Band gehört), täglich einmal alle Serien, von Hand.
+# Auslöser: Änderung, Schließen oder Wiederöffnen eines Issues, dessen Titel mit „INITIAL“ oder
+# „NACHARBEIT“ beginnt (das Skript nimmt nur die Serie, zu der es gehört), täglich einmal alle
+# Serien, von Hand.
 # Änderungen mit GITHUB_TOKEN lösen keine weiteren Läufe aus.
 
 on:
@@ -31,7 +33,10 @@ permissions:
 
 jobs:
   nachziehen:
-    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'INITIAL')
+    if: >-
+      github.event_name != 'issues' ||
+      startsWith(github.event.issue.title, 'INITIAL') ||
+      startsWith(github.event.issue.title, 'NACHARBEIT')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
