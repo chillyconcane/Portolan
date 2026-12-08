@@ -1994,3 +1994,115 @@ entries:
   by: chillyconcane
   commit: ecf573add15733d532f65e4f3774bca890222d8f
   note: content_sha256=a3a8993ef6b5d98309bc9efa42817fd018131b0111497c2e498afc9632386c68
+- kind: image
+  id: img-11-01-gargano-po-delta-uebersicht
+  action: granted
+  at: '2026-12-08T19:39:43+00:00'
+  by: chillyconcane
+  commit: 831a755dca2ed92535ea2fd01d570e69d3b9e063
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, Entscheidungskarte „Acht Skizzen anlegen“, Regel alle Bilder freigeben, Merge bei grünem validate) für die neu gezeichnete Fassung im Portolan-Stil; png_sha256=1b8cf85e3c52a234f2f4dd0d9f8e30508fb2106b94f47173867e4df2699b8000
+- kind: image
+  id: img-11-01-vieste-hafenplan
+  action: granted
+  at: '2026-12-08T19:39:43+00:00'
+  by: chillyconcane
+  commit: 831a755dca2ed92535ea2fd01d570e69d3b9e063
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, Entscheidungskarte „Acht Skizzen anlegen“, Regel alle Bilder freigeben, Merge bei grünem validate) für die neu gezeichnete Fassung im Portolan-Stil; png_sha256=4044e590ff747da810a8afa812d7366ffde5572d63610efaba03cd0208c21083
+- kind: image
+  id: img-11-02-isole-tremiti-lageplan
+  action: granted
+  at: '2026-12-08T19:39:43+00:00'
+  by: chillyconcane
+  commit: 831a755dca2ed92535ea2fd01d570e69d3b9e063
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, Entscheidungskarte „Acht Skizzen anlegen“, Regel alle Bilder freigeben, Merge bei grünem validate) für die neu gezeichnete Fassung im Portolan-Stil; png_sha256=dc84961f7b3e3f5ee03551906ee3ba847a5f3e2c03b94863cff1a8171d81068f
+- kind: image
+  id: img-11-03-termoli-hafenplan
+  action: granted
+  at: '2026-12-08T19:39:43+00:00'
+  by: chillyconcane
+  commit: 831a755dca2ed92535ea2fd01d570e69d3b9e063
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, Entscheidungskarte „Acht Skizzen anlegen“, Regel alle Bilder freigeben, Merge bei grünem validate) für die neu gezeichnete Fassung im Portolan-Stil; png_sha256=6f10ed097afeccbae8b4754b25503ea17ffdf6239d2b9079bb78478d2e099178
+- kind: image
+  id: img-11-04-pescara-hafenplan
+  action: granted
+  at: '2026-12-08T19:39:43+00:00'
+  by: chillyconcane
+  commit: 831a755dca2ed92535ea2fd01d570e69d3b9e063
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, Entscheidungskarte „Acht Skizzen anlegen“, Regel alle Bilder freigeben, Merge bei grünem validate) für die neu gezeichnete Fassung im Portolan-Stil; png_sha256=018113d9f4f73f7e1635c3ab2ca0a94cd79cb7a02e167142199483451272b0c0
+- kind: image
+  id: img-11-06-ancona-hafenplan
+  action: granted
+  at: '2026-12-08T19:39:43+00:00'
+  by: chillyconcane
+  commit: 831a755dca2ed92535ea2fd01d570e69d3b9e063
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, Entscheidungskarte „Acht Skizzen anlegen“, Regel alle Bilder freigeben, Merge bei grünem validate) für die neu gezeichnete Fassung im Portolan-Stil; png_sha256=c4bb33f8dceed3cfb625a35f0d5d1a94633afe08aaa45f3e7647871e43202738
+- kind: image
+  id: img-11-08-rimini-hafenplan
+  action: granted
+  at: '2026-12-08T19:39:43+00:00'
+  by: chillyconcane
+  commit: 831a755dca2ed92535ea2fd01d570e69d3b9e063
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, Entscheidungskarte „Acht Skizzen anlegen“, Regel alle Bilder freigeben, Merge bei grünem validate) für die neu gezeichnete Fassung im Portolan-Stil; png_sha256=a494e5d76fca4a7fdb66ec6d1f022e7b1aca74f2f7b0fbf11eae2c7662ee7709
+- kind: image
+  id: img-11-09-porto-corsini-hafenplan
+  action: granted
+  at: '2026-12-08T19:39:43+00:00'
+  by: chillyconcane
+  commit: 831a755dca2ed92535ea2fd01d570e69d3b9e063
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, Entscheidungskarte „Acht Skizzen anlegen“, Regel alle Bilder freigeben, Merge bei grünem validate) für die neu gezeichnete Fassung im Portolan-Stil; png_sha256=294e1317b89afafcee8489e8e0c89f0fff7a1737354c910e263ecce690702545
+- kind: section
+  id: sec-02-01-isole-tremiti
+  action: revoked
+  at: '2026-12-08T19:39:43+00:00'
+  by: chillyconcane
+  commit: 831a755dca2ed92535ea2fd01d570e69d3b9e063
+  note: Bildverweis img-11-02-isole-tremiti-lageplan am Anfang des Manuskripts eingefügt; sonst kein Textwechsel.
+- kind: section
+  id: sec-02-01-isole-tremiti
+  action: granted
+  at: '2026-12-08T19:39:43+00:00'
+  by: chillyconcane
+  commit: 831a755dca2ed92535ea2fd01d570e69d3b9e063
+  note: content_sha256=a4ad674792d80a3e2f2b6953dcefe3d46b948b07133cba77b534e4ca90ad16f9
+- kind: section
+  id: sec-03-02-termoli
+  action: revoked
+  at: '2026-12-08T19:39:43+00:00'
+  by: chillyconcane
+  commit: 831a755dca2ed92535ea2fd01d570e69d3b9e063
+  note: Bildverweis img-11-03-termoli-hafenplan am Anfang des Manuskripts eingefügt; sonst kein Textwechsel.
+- kind: section
+  id: sec-03-02-termoli
+  action: granted
+  at: '2026-12-08T19:39:43+00:00'
+  by: chillyconcane
+  commit: 831a755dca2ed92535ea2fd01d570e69d3b9e063
+  note: content_sha256=2fd22db6e254adce6bde2cefa0aabfe843f42904e6d0be0a8b00fd0fe3357ed7
+- kind: section
+  id: sec-06-03-porto-di-ancona
+  action: revoked
+  at: '2026-12-08T19:39:43+00:00'
+  by: chillyconcane
+  commit: 831a755dca2ed92535ea2fd01d570e69d3b9e063
+  note: Bildverweis img-11-06-ancona-hafenplan am Anfang des Manuskripts eingefügt; sonst kein Textwechsel.
+- kind: section
+  id: sec-06-03-porto-di-ancona
+  action: granted
+  at: '2026-12-08T19:39:43+00:00'
+  by: chillyconcane
+  commit: 831a755dca2ed92535ea2fd01d570e69d3b9e063
+  note: content_sha256=b9078ac47c1c8bb2462866bfcd1bd84f6c3e239fc63eae123ff87b7718a9bbd2
+- kind: section
+  id: sec-08-04-rimini
+  action: revoked
+  at: '2026-12-08T19:39:43+00:00'
+  by: chillyconcane
+  commit: 831a755dca2ed92535ea2fd01d570e69d3b9e063
+  note: Bildverweis img-11-08-rimini-hafenplan am Anfang des Manuskripts eingefügt; sonst kein Textwechsel.
+- kind: section
+  id: sec-08-04-rimini
+  action: granted
+  at: '2026-12-08T19:39:43+00:00'
+  by: chillyconcane
+  commit: 831a755dca2ed92535ea2fd01d570e69d3b9e063
+  note: content_sha256=67e1cde16d7423d95d0372d4668f5ea550b19f33922ddf07e01459e17bfdb373
