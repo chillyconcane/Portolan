@@ -27,6 +27,18 @@ references:
   publisher: National Geospatial-Intelligence Agency
   URL: https://msi.nga.mil/Publications/SDEnroute
   note: Nutzer-Originalfassung, Erstellung April 2024; Berichtigungsstand laut Vorwort 6. April 2024. Nicht als heutiger Navigationsstand ausgeben.
+- id: src-cn-portocolom-2026
+  type: webpage
+  title: CN Porto Colom – Reserva amarres / boyas
+  author:
+  - literal: Club Nàutic Portocolom
+  URL: https://www.cnportocolom.com/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Betreiberseite, undatiert; am 08.12.2026 im Browser gelesen. Buchung über https://amarres-cnportocolom.sailti.com/es/default/mooring (nicht geöffnet). Gegenprüfung zum Forenhinweis fq-003 (Segeln-Forum, Thread 98612, Beitrag 2919197, TomFrd, 29.08.2026).
 - id: src-caib-cabrera-west
   type: webpage
   title: Parque Nacional Marítimo-terrestre del Archipiélago de Cabrera
