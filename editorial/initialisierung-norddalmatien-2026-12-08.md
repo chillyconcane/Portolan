@@ -2,7 +2,7 @@
 
 8. Dezember 2026. Ausgangscommit `ba4ef5c360c045a4aa38dd1ef9d624b1dd224375` (enthält den Kartenabgleich aus PR #1250). Auftrag von Peter: Band 4 der Serie Adria nach den Regeln des Initialisierungs-PR ortsweise gliedern, überarbeiten und publikationsreif machen, wie Golf von Triest und Mitteldalmatien.
 
-Ergebnisstufe: **Entwurf zur Durchsicht.** Alle 40 Abschnitte stehen auf `revision`, Schreibfreigabe erteilt, kein Abschnitt abgeschlossen. Abschließen erst nach Peters Bestätigung je Abschnitt.
+Ergebnisstufe: **Entwurf zur Durchsicht.** Peters Regel: nur veröffentlichungsfertige Abschnitte abschließen. Abgeschlossen am 8. Dezember 2026 nach Peters Bestätigung (Auswahl im Projekt-Thread): 1.4, 2.3, 3.1, 3.2, 8.1 und 10.4; sie haben keinen offenen Befund, keine Positionslücke, kein offenes Bild und keinen Hinweis auf fehlende Belege. Die übrigen 34 Abschnitte bleiben auf `revision`.
 
 ## Ablauf
 

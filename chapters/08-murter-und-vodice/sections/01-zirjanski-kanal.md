@@ -2,11 +2,11 @@
 id: sec-08-01-zirjanski-kanal
 number: '8.1'
 title: Žirjanski kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 8.1 Žirjanski kanal

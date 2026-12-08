@@ -2,11 +2,11 @@
 id: sec-01-04-rt-lun-und-paski-kanal
 number: '1.4'
 title: Rt Lun und Paški kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.4 Rt Lun und Paški kanal

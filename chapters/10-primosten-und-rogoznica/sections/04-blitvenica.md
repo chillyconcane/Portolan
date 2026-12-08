@@ -2,11 +2,11 @@
 id: sec-10-04-blitvenica
 number: '10.4'
 title: Blitvenica
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 10.4 Blitvenica

@@ -12,8 +12,8 @@ Die nördlichen Außeninseln Zadars beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
-| 3.2 | Kvarnerićka vrata | `revision` |
+| 3.1 | Überblick | `approved` |
+| 3.2 | Kvarnerićka vrata | `approved` |
 | 3.3 | Silba und Olib | `revision` |
 | 3.4 | Premuda und Škarda | `revision` |
 | 3.5 | Ist | `revision` |

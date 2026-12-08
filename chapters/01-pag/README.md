@@ -15,7 +15,7 @@ Die Insel Pag beschreiben.
 | 1.1 | Überblick | `revision` |
 | 1.2 | Paški zaljev und Pag-Stadt | `revision` |
 | 1.3 | Stara Novalja | `revision` |
-| 1.4 | Rt Lun und Paški kanal | `revision` |
+| 1.4 | Rt Lun und Paški kanal | `approved` |
 | 1.5 | Westküste: Šimuni und Novalja | `revision` |
 
 ## Kapitelstatus

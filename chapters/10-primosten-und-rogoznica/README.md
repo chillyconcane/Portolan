@@ -15,7 +15,7 @@ Den Übergang nach Mitteldalmatien beschreiben.
 | 10.1 | Rt Movar und Hrid Mulo | `revision` |
 | 10.2 | Luka Rogoznica | `revision` |
 | 10.3 | Primošten | `revision` |
-| 10.4 | Blitvenica | `revision` |
+| 10.4 | Blitvenica | `approved` |
 
 ## Kapitelstatus
 

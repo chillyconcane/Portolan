@@ -1836,210 +1836,252 @@ entries:
 - kind: section
   action: revoked
   id: sec-01-01-ueberblick
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Für die ausdrücklich beauftragte Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026: „Band Norddalmatien … veröffentlichungsfertig machen“); keine neue Abschlussfreigabe.'
 - kind: writing
   action: revoked
   id: sec-01-01-ueberblick
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Für die ausdrücklich beauftragte Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.'
 - kind: writing
   action: granted
   id: sec-01-01-ueberblick
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
 - kind: section
   action: revoked
   id: sec-02-03-kanal-nove-povljane
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Für die ausdrücklich beauftragte Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026: „Band Norddalmatien … veröffentlichungsfertig machen“); keine neue Abschlussfreigabe.'
 - kind: writing
   action: revoked
   id: sec-02-03-kanal-nove-povljane
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Für die ausdrücklich beauftragte Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.'
 - kind: writing
   action: granted
   id: sec-02-03-kanal-nove-povljane
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
 - kind: section
   action: revoked
   id: sec-03-01-ueberblick
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Für die ausdrücklich beauftragte Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026: „Band Norddalmatien … veröffentlichungsfertig machen“); keine neue Abschlussfreigabe.'
 - kind: writing
   action: revoked
   id: sec-03-01-ueberblick
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Für die ausdrücklich beauftragte Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.'
 - kind: writing
   action: granted
   id: sec-03-01-ueberblick
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
 - kind: section
   action: revoked
   id: sec-03-02-kvarnericka-vrata
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Für die ausdrücklich beauftragte Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026: „Band Norddalmatien … veröffentlichungsfertig machen“); keine neue Abschlussfreigabe.'
 - kind: writing
   action: revoked
   id: sec-03-02-kvarnericka-vrata
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Für die ausdrücklich beauftragte Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.'
 - kind: writing
   action: granted
   id: sec-03-02-kvarnericka-vrata
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
 - kind: section
   action: revoked
   id: sec-05-01-ueberblick
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Für die ausdrücklich beauftragte Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026: „Band Norddalmatien … veröffentlichungsfertig machen“); keine neue Abschlussfreigabe.'
 - kind: writing
   action: revoked
   id: sec-05-01-ueberblick
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Für die ausdrücklich beauftragte Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.'
 - kind: writing
   action: granted
   id: sec-05-01-ueberblick
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
 - kind: section
   action: revoked
   id: sec-05-04-prolaz-zdrelac
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Für die ausdrücklich beauftragte Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026: „Band Norddalmatien … veröffentlichungsfertig machen“); keine neue Abschlussfreigabe.'
 - kind: writing
   action: revoked
   id: sec-05-04-prolaz-zdrelac
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Für die ausdrücklich beauftragte Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.'
 - kind: writing
   action: granted
   id: sec-05-04-prolaz-zdrelac
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
 - kind: section
   action: revoked
   id: sec-05-05-rivanjski-kanal
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Für die ausdrücklich beauftragte Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026: „Band Norddalmatien … veröffentlichungsfertig machen“); keine neue Abschlussfreigabe.'
 - kind: writing
   action: revoked
   id: sec-05-05-rivanjski-kanal
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Für die ausdrücklich beauftragte Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.'
 - kind: writing
   action: granted
   id: sec-05-05-rivanjski-kanal
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
 - kind: section
   action: revoked
   id: sec-06-02-srednji-kanal
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Für die ausdrücklich beauftragte Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026: „Band Norddalmatien … veröffentlichungsfertig machen“); keine neue Abschlussfreigabe.'
 - kind: writing
   action: revoked
   id: sec-06-02-srednji-kanal
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Für die ausdrücklich beauftragte Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.'
 - kind: writing
   action: granted
   id: sec-06-02-srednji-kanal
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
 - kind: section
   action: revoked
   id: sec-06-03-prolaz-maknare
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Für die ausdrücklich beauftragte Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026: „Band Norddalmatien … veröffentlichungsfertig machen“); keine neue Abschlussfreigabe.'
 - kind: writing
   action: revoked
   id: sec-06-03-prolaz-maknare
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Für die ausdrücklich beauftragte Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.'
 - kind: writing
   action: granted
   id: sec-06-03-prolaz-maknare
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
 - kind: section
   action: revoked
   id: sec-09-02-kanal-sveti-ante
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Für die ausdrücklich beauftragte Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026: „Band Norddalmatien … veröffentlichungsfertig machen“); keine neue Abschlussfreigabe.'
 - kind: writing
   action: revoked
   id: sec-09-02-kanal-sveti-ante
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Für die ausdrücklich beauftragte Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.'
 - kind: writing
   action: granted
   id: sec-09-02-kanal-sveti-ante
-  at: '2026-12-08T10:15:00+00:00'
+  at: '2026-12-08T09:18:59+00:00'
   by: chat
   commit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
   note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte gliedern, überarbeiten und veröffentlichungsfertig machen.'
+- kind: section
+  id: sec-01-04-rt-lun-und-paski-kanal
+  action: granted
+  at: '2026-12-08T09:45:21+00:00'
+  by: chillyconcane
+  commit: 389399b7c1e9e9704a806f8d264b83d06f10d28c
+  note: content_sha256=e9cc26a1ebed15541c5d09c6835c978f8025df8e706c7eae230b0fa94b68515e
+- kind: section
+  id: sec-02-03-kanal-nove-povljane
+  action: granted
+  at: '2026-12-08T09:45:21+00:00'
+  by: chillyconcane
+  commit: 389399b7c1e9e9704a806f8d264b83d06f10d28c
+  note: content_sha256=1c98ad1f6986cc5a4f231f977741819615424bfc4c6b1280a151abb67ad4068d
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-08T09:45:21+00:00'
+  by: chillyconcane
+  commit: 389399b7c1e9e9704a806f8d264b83d06f10d28c
+  note: content_sha256=2b5458ad97297f67162b13ae8eb6f4c8e4b35c911f7a2e1586661a232c88aaf0
+- kind: section
+  id: sec-03-02-kvarnericka-vrata
+  action: granted
+  at: '2026-12-08T09:45:21+00:00'
+  by: chillyconcane
+  commit: 389399b7c1e9e9704a806f8d264b83d06f10d28c
+  note: content_sha256=fd784504faf347a6a41954e4f742dd6391258837c4f11f7b616db2da438adeb3
+- kind: section
+  id: sec-08-01-zirjanski-kanal
+  action: granted
+  at: '2026-12-08T09:45:21+00:00'
+  by: chillyconcane
+  commit: 389399b7c1e9e9704a806f8d264b83d06f10d28c
+  note: content_sha256=3cbbabef4f9298e25965564a3c3598cbac8e734c223480a871bd69915116e9ae
+- kind: section
+  id: sec-10-04-blitvenica
+  action: granted
+  at: '2026-12-08T09:45:21+00:00'
+  by: chillyconcane
+  commit: 389399b7c1e9e9704a806f8d264b83d06f10d28c
+  note: content_sha256=abd899e9df65f33347f979e52d44648088ecdc60346e7a904e91ab4ef19496f0
