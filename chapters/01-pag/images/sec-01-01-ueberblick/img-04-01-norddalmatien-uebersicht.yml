@@ -1,16 +1,16 @@
 id: img-04-01-norddalmatien-uebersicht
 section_id: sec-01-01-ueberblick
 file: img-04-01-norddalmatien-uebersicht.png
-caption: Norddalmatien (Übersicht, Stand 2026, nicht zur Navigation)
-alt: Übersichtskarte Norddalmatiens mit Pag, Zadar, den Außeninseln, Dugi otok, den Kornaten, Šibenik und wichtigen Leuchtfeuern
-status: draft
-ai_generated: true
+caption: Norddalmatien von Pag bis Rogoznica (schematische Gebietsskizze, Norden oben, nicht zur Navigation)
+alt: Schematische Gebietsskizze Norddalmatiens mit Pag, Velebit, Dugi otok, Ugljan, Pašman, Kornaten und Žirje sowie den Orten Pag, Zadar, Biograd, Šibenik und Rogoznica
+status: approved
+ai_generated: false
 source: chat
 original_file: img-04-01-norddalmatien-uebersicht.png
-original_sha256: 87bff55e75179aed9674773c60002f310f906bd635adb2f049afd3ff1ead94e5
-run: run-001
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1860
-height_px: 2409
+original_sha256: 4623e964a7549b1f14c27dc13061026b83056e6adcb305c01cb30f5222064f35
+run: run-003
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL 1.0), vereinfachte OSM-Landflächen; Gebietsskizze im Portolan-Stil
+width_px: 1786
+height_px: 2627
 width_pct: 100
 position: top-center
