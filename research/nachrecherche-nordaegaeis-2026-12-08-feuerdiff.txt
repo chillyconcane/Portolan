@@ -1,0 +1,138 @@
+# Pub. 113: Vergleich Ausgabe 2011 (pub113.json) mit Ausgabe Nov. 2025, Nr. 16400–16900 und 19700–20070 (enthält auch türkische Feuer, Kennung "(T.)"). ÄND = Kennung oder Feuerhöhe (ft) geändert, NEU = nur 2025, WEG = nur 2011. Erzeugt 08.12.2026.
+373 Einträge 2025 im Bereich
+ÄND 16406 Agronivest Quay, SE. head.: 2011 3 F.G. 26ft -> 2025 3F.G. 36ft
+ÄND 16407 --NW. head.: 2011 3 F.R. 26ft -> 2025 3F.R. 36ft
+ÄND 16408 -Akra Vasilinas, channel, S.: 2011 Oc.W.G. 30ft -> 2025 Oc.W.G. period 5s 36ft
+ÄND 16444 -Akra Lithari.: 2011 Fl.(3)W. 315ft -> 2025 Fl.(3)W. period 30s 312ft
+ÄND 16446 -Sarakino Island.: 2011 Fl.W. 203ft -> 2025 Fl.W. period 4s 207ft
+ÄND 16447 -Marmara Point.: 2011 Fl.(2)W. 26ft -> 2025 Fl.(2)W. period 10s 30ft
+ÄND 16464 -Nisis Psathoua.: 2011 Fl.W. 131ft -> 2025 Fl.W. period 10s 135ft
+ÄND 16470 -Ormos Patitiri, breakwater,: 2011 Fl.G. 26ft -> 2025 Fl.G. period 1.5s 23ft
+ÄND 16471 --Bay, W. side.: 2011 Fl.R. 33ft -> 2025 Fl.R. period 1.5s 36ft
+ÄND 16480 --Akra Gourouni.: 2011 Fl.(3)W. 229ft -> 2025 Fl.(3)W. period 30s 226ft
+NEU 16528.1 -Kottai, fishing harbor, pier, 39° 06.8´ N 23° 05.9´ E Fl.G. period 3s 23ft
+ÄND 16552 --Tsimenta, pier, head.: 2011 Fl.(2)W. 59ft -> 2025 Fl.(2)W. period 10s 62ft
+ÄND 16554 -Anavros River.: 2011 Fl.Y. 23ft -> 2025 Fl.Y. period 2s 13ft
+ÄND 16556 --Limin Volou, breakwater,: 2011 Fl.G. 27ft -> 2025 Fl.G. period 3s 26ft
+ÄND 16565 --S. mole, head.: 2011 Fl.G. 23ft -> 2025 Fl.G. period 2s 30ft
+ÄND 16580.5 ---Ichthyoskala, N. mole,: 2011 Fl.R. 30ft -> 2025 Fl.R. period 3s 26ft
+ÄND 16580.6 ----S. mole, head.: 2011 Fl.G. 26ft -> 2025 Fl.G. period 3s 23ft
+ÄND 16604 --E. breakwater, head.: 2011 Fl.R. 29ft -> 2025 Fl.R. period 2s 30ft
+ÄND 16620 --Breakwater, SE. head.: 2011 Fl.R. 39ft -> 2025 Fl.R. period 4s 43ft
+ÄND 16628 --Pier I, harbor office: 2011 Fl.G. 62ft -> 2025 Fl.G. period 4s 56ft
+ÄND 16636 --Oil terminal, pier, head.: 2011 Fl.(3)W. 33ft -> 2025 Fl.(3)W. period 12s 30ft
+ÄND 16646 -Pallini.: 2011 F.R. 20ft -> 2025 F.R. 23ft
+ÄND 16660 -Akra Papadhia.: 2011 Fl.W.R. 29ft -> 2025 Fl.W.R. period 3s 23ft
+NEU 16666 -Nikiti, inner mole, head. 40° 13.1´ N 23° 39.7´ E Fl.R. period 3s 23ft
+NEU 16667 --Outer mole, head. 40° 13.1´ N 23° 39.7´ E Fl.G. period 3s 23ft
+ÄND 16676 -Ormos Dhimitri.: 2011 Fl.G. 34ft -> 2025 Fl.G. period 1.5s 33ft
+ÄND 16682 -Ammoyliani, mole, head.: 2011 Fl.R. 23ft -> 2025 Fl.R. period 3s 26ft
+ÄND 16708 Ormos Stratoni, E. mole.: 2011 F.R. 76ft -> 2025 F.R. 75ft
+NEU 16716.1 Ormos Stomion. 40° 46.7´ N 23° 51.4´ E Fl.G. period 2s 16ft
+ÄND 16749 Ormos Perigiali, S. mole,: 2011 Fl.R. 26ft -> 2025 Fl.R. period 3s 23ft
+ÄND 16752 Nea Karvali, breakwater.: 2011 Fl.G. 43ft -> 2025 Fl.G. period 4s 33ft
+ÄND 16786 -Kallirachi, S. mole, head.: 2011 Fl.G. 26ft -> 2025 Fl.G. period 3s 23ft
+ÄND 16792 -Akra Stavros Babouras.: 2011 Fl.W. 112ft -> 2025 Fl.W. period 3s 115ft
+ÄND 16793 Akra Baloustra, fishing: 2011 Fl.G. 20ft -> 2025 Fl.G. period 3s 23ft
+ÄND 16794 -W. breakwater, head.: 2011 Fl.R. 20ft -> 2025 Fl.R. period 3s 23ft
+ÄND 16808 -Lagos Entrance Range,: 2011 F.Y. 16ft -> 2025 F.Or. 16ft
+ÄND 16812 --Rear, 180 meters 023°30': 2011 F.Y. 23ft -> 2025 F.Or. 23ft
+ÄND 16840 -N. breakwater, head.: 2011 Fl.G. 30ft -> 2025 Fl.G. period 3s 26ft
+ÄND 16852 -Ormos Kamariotissa,: 2011 Fl.R. 16ft -> 2025 Fl.R. period 3s 23ft
+ÄND 16868 -Bozcaada, breakwater,: 2011 Fl.R. 39ft -> 2025 Fl.R. period 3s 26ft
+ÄND 16878 Besige Limani (T.), cement: 2011 F.R. 23ft -> 2025 Fl.R. period 3s 26ft
+ÄND 16878.3 --Number 2 jetty, head.: 2011 Fl.Y. 20ft -> 2025 Fl.G. period 3s 26ft
+ÄND 16884 Tavsan Adasi (T.).: 2011 Fl.W.R. 148ft -> 2025 Fl.W. period 5s 148ft
+ÄND 19700 Sivrice Burnu (T.).: 2011 Fl.(2)W. 52ft -> 2025 Fl.(2)W. period 10s 59ft
+ÄND 19702 Kucukkuyu, W. breakwater.: 2011 F.R. 43ft -> 2025 Fl.R. period 4s 30ft
+ÄND 19720 -Nisos Garbia, N. end of: 2011 Fl.W. 76ft -> 2025 Fl.W. period 3s 75ft
+ÄND 19744 -Mithimna Molivos, bay,: 2011 F.R. 39ft -> 2025 Fl.R. period 3s 23ft
+ÄND 19754 -Nisis Panagia.: 2011 Fl.W. 75ft -> 2025 Fl.W. period 10s 72ft
+ÄND 19760 --Breakwater, head.: 2011 Fl.G. 49ft -> 2025 Fl.G. period 3s 46ft
+ÄND 19764 --N. side entrance to S.: 2011 Fl.G. 29ft -> 2025 Fl.G. period 1.5s 30ft
+ÄND 19768 --Notio Limin, side: 2011 Fl.R. 29ft -> 2025 Fl.G. period 1.5s 30ft
+ÄND 19772 -Akra Malea (Aghrilios).: 2011 Fl.(2)W. 170ft -> 2025 Fl.(2)W. period 12s 171ft
+ÄND 19780 -Gunes Adasi, N. end of: 2011 Fl.W. 216ft -> 2025 Fl.W. period 3s 217ft
+ÄND 19784 -Yumurta Adasi.: 2011 Iso.R. 62ft -> 2025 Fl.(2)W. period 10s 62ft
+ÄND 19788 -Ciplakada. Fener Burna.: 2011 Fl.R. 59ft -> 2025 Fl.W. period 3s 59ft
+ÄND 19799.6 -Kurbaga Burnu,: 2011 Fl.W. 26ft -> 2025 Fl.W. period 5s 10ft
+ÄND 19800 -Madra Cayi.: 2011 Fl.(4)W. 36ft -> 2025 Fl.(4)W. period 15s 39ft
+ÄND 19804 Dikili, breakwater, SW arm.: 2011 F.R. 30ft -> 2025 F.R. 16ft
+ÄND 19808 Adatepe Burnu.: 2011 Fl.W.R. 59ft -> 2025 Q.(9)W.R. period 15s 102ft
+NEU 19822.01 -Aegean Gas Pier, SW 38° 49.4´ N 26° 54.9´ E Fl.(3)Y. period 8s 36ft
+NEU 19822.02 --NE. head. 38° 49.2´ N 26° 54.8´ E Fl.(3)Y. period 8s 36ft
+ÄND 19822.1 --E. jetty, head.: 2011 Fl.Y. 3ft -> 2025 Fl.Y. period 4s 39ft
+NEU 19823 --Fuel jetty, NE. end. 38° 49.6´ N 26° 56.9´ E Fl.(3)Y. period 6s 43ft
+NEU 19823.1 ---SW. end. 38° 49.3´ N 26° 56.8´ E Fl.(4)Y. period 10s 43ft
+ÄND 19824.1 --E. entrance point, Tuzla: 2011 Q.R. 26ft -> 2025 Q.W. 26ft
+ÄND 19825 -Nemrut Bay, Habas, jetty,: 2011 Fl.R. Noneft -> 2025 Fl.(2+1)R. period 12s 33ft
+NEU 19825.1 --Aegean Steel, jetty, head. 38° 45.9´ N 26° 55.2´ E Fl.(3)Y. period 10s 62ft
+ÄND 19826 --Wharf, head.: 2011 Fl.(4)Y. 30ft -> 2025 Fl.(2+1)G. period 12s 33ft
+ÄND 19827 --Industrial pier, head.: 2011 F.R. 26ft -> 2025 Iso.Y. period 4s 30ft
+NEU 19828.1 --Cakmakli. 38° 45.4´ N 26° 55.7´ E F.R. 98ft
+NEU 19829 --Nemport Terminal. 38° 46.1´ N 26° 55.8´ E Mo.(U)Y. period 15s 26ft
+ÄND 19830 -Breakwater, W. head.: 2011 F.R. 2ft -> 2025 F.R. 23ft
+ÄND 19832 -Petkim Refinery,: 2011 Fl.R. 23ft -> 2025 F.R. 23ft
+ÄND 19856 -Azaplar Kayalari.: 2011 Fl.R. 33ft -> 2025 Fl.(2)W. period 10s 33ft
+ÄND 19870 -Urla.: 2011 F.G. 23ft -> 2025 Fl.G. period 3s 26ft
+NEU 19870.1 -Waterside Fisherman's 38° 22.7´ N 26° 52.6´ E Fl.(2)R. period 6s 33ft
+NEU 19870.2 --Secondary mole. 38° 22.7´ N 26° 52.7´ E Fl.(2)G. period 6s 30ft
+NEU 19871.1 --Sehitlik Isk. 38° 22.8´ N 26° 53.6´ E Fl.(3)G. period 6s 23ft
+ÄND 19876 -Izmir, breakwater, N. head.: 2011 Fl.G. 23ft -> 2025 Fl.G. period 3s 26ft
+ÄND 19880 ---S. head.: 2011 Fl.(2)R. 23ft -> 2025 Fl.(2)R. period 6s 26ft
+ÄND 19884 --Pier, head.: 2011 Fl.R. 23ft -> 2025 Fl.R. period 3s 26ft
+ÄND 19900 -Akra Ayios Yeoryiou.: 2011 Fl.W. 255ft -> 2025 Fl.W. period 10s 256ft
+ÄND 19904 -Ormar Psaron, E. mole,: 2011 Fl.R. 23ft -> 2025 Fl.R. period 1.5s 26ft
+ÄND 19905 -Limena Psaron, inner: 2011 F.R. 16ft -> 2025 Fl.R. period 3s 23ft
+ÄND 19911.5 --Inner mole, head.: 2011 Fl.R. 26ft -> 2025 Fl.R. period 1.5s 23ft
+ÄND 19912 --E. mole, head.: 2011 Fl.G. 26ft -> 2025 Fl.G. period 3s 23ft
+ÄND 19916 -Mesta, on Akra Oura.: 2011 Fl.W. 43ft -> 2025 Fl.W. period 3s 39ft
+ÄND 19928 -Vokarias. S. mole, head.: 2011 Fl.G. 26ft -> 2025 Fl.G. period 3s 30ft
+ÄND 19930 -Kataraktis. S. mole, head.: 2011 Fl.R. 26ft -> 2025 Fl.R. period 3s 36ft
+ÄND 19946 -Vrakhonisis Strovilo.: 2011 Fl.W. 239ft -> 2025 Fl.W. period 5s 240ft
+ÄND 19950 --Kardamyla, pier, head.: 2011 Fl.G. 16ft -> 2025 Fl.G. period 2s 23ft
+ÄND 19952 --Prasso, summit.: 2011 Fl.(2)W.R. 55ft -> 2025 Fl.(2)W.R. period 10s 56ft
+ÄND 19958 --Breakwater, head.: 2011 Q.G. 30ft -> 2025 Q.G. 23ft
+ÄND 19970 -Ufak Island (T.), N. point.: 2011 Fl.(2)W. 33ft -> 2025 Fl.(2)W. period 10s 46ft
+ÄND 19972 -Altin Yunus, yacht harbor,: 2011 F.G. 13ft -> 2025 Fl.R. period 3s 20ft
+ÄND 19972.1 --Breakwater, head.: 2011 F.R. 13ft -> 2025 Fl.G. period 3s 20ft
+ÄND 19974 -Alev Ada (T.), summit: 2011 Fl.W. 79ft -> 2025 Q.(9)W. period 15s 79ft
+ÄND 19977 --Ferry Terminal, jetty,: 2011 Fl.(2)Y. 5ft -> 2025 Fl.(2)Y. period 4s 26ft
+NEU 19978 --Jetty, head. 38° 19.4´ N 26° 17.9´ E Iso.Y. period 3s 26ft
+ÄND 19980 -Kaloyeri (T.), on reef.: 2011 Fl.W. 30ft -> 2025 Fl.W. period 5s 33ft
+ÄND 19984 Fener Adasi (T.), summit.: 2011 Fl.W.R. 141ft -> 2025 Fl.W.R. period 5s 138ft
+ÄND 19998.5 -Sigacik Limani, N.: 2011 Fl.R. 13ft -> 2025 Fl.G. period 4s 30ft
+ÄND 20004 Kusadasi (T.), Guvercin: 2011 Fl.(2)W. 65ft -> 2025 Fl.(2)W. period 10s 66ft
+ÄND 20019 -Limin Karlovasi, N.: 2011 Fl.G. 33ft -> 2025 Fl.G. period 4s 30ft
+NEU 20021 --E. breakwater, head. 37° 47.8´ N 26° 41.2´ E Fl.R. period 3s 23ft
+NEU 20021.1 --W. breakwater, head. 37° 47.8´ N 26° 41.0´ E Fl.R. period 3s 23ft
+ÄND 20030 -Akra Kokkari.: 2011 Fl.G. 23ft -> 2025 Fl.G. period 3s 20ft
+NEU 20032.1 -Akra Kotzikas. 37° 47.0´ N 26° 56.9´ E Fl.R. period 3s 46ft
+NEU 20037 -Pythagoreio Marina, N. 37° 41.5´ N 26° 57.5´ E Fl.G. period 3s 26ft
+NEU 20038 --S. mole, head. 37° 41.4´ N 26° 57.5´ E Fl.R. period 3s 20ft
+ÄND 20050 -Limnonaki Bay.: 2011 Fl.G. 26ft -> 2025 Fl.G. period 2s 30ft
+ÄND 20051 -Kolpos Marathokambou,: 2011 Fl.R. 26ft -> 2025 Fl.R. period 3s 23ft
+NEU 20051.2 --S. mole, head. 37° 42.5´ N 26° 42.2´ E Fl.R. period 5s 3ft
+ÄND 20064 -Akra Trakhilas.: 2011 Fl.(2)W. 151ft -> 2025 Fl.(2)W. period 15s 121ft
+ÄND 20070 -Limin Kirikou, mole, head.: 2011 Fl.R. 29ft -> 2025 Fl.R. period 3s 30ft
+WEG 16435 Platana, breakwater, head Fl.Y.
+WEG 16443 Akhili Marina, N. mole, head Fl.G.
+WEG 16536 Iraklis Volou, W. of pier, head 2 F.R. (vert.)
+WEG 16540 E. of pier, head 2 F.R. (vert.)
+WEG 16558 Ioannis, E. mole, head Fl.G.
+WEG 16559.2 N. mole, head Fl.G.
+WEG 16597 Akra Mikro Lighted Buoy Q.G.
+WEG 16598 Outer pier, head F.W.
+WEG 16616 Root of pipeline 2 F.Y. (vert.)
+WEG 16740 S. breakwater, head Fl.G.
+WEG 16750 Akra Spathi Fl.R.
+WEG 16790 Limenaria, mole, head Fl.G.
+WEG 16816 Outer, E. side Fl.G.
+WEG 16820 W. side Fl.R.
+WEG 16828 Inner W. side Fl.R.
+WEG 19702.5 E. breakwater F.G.
+WEG 19706 Burhaniye Oren, W. breakwater, head Fl.G.
+WEG 19728 Saltworks landing, Kallonis pier, head 2 F.R. (vert.)
+WEG 19892 Turan, pier, head F.R.
+WEG 19939 Limin Khiou, N. breakwater, spur 2 F.Y. (vert.)
+WEG 20020 S. breakwater, head Fl.R.
