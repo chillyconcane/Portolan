@@ -9,6 +9,15 @@ Stand: 8. Dezember 2026. Arbeitsfassung für einzelne Threads einer Band-Initial
 3. Fachlich prüfen und ausarbeiten, an den nun festen Orten.
 4. Zusammenhängend prüfen: Abschnitt, Kapitel, Buch.
 
+## Zwei Läufe
+
+Die Initialisierung eines Bandes läuft in zwei Durchgängen.
+
+1. **1. Lauf (Cloud):** Bandauszug, Ortsgliederung, Feuerabgleich und Quellenverzeichnis mit Skripten, Buchtext mit Opus, Prüfung, Initialisierungs-PR gegen den Buchbranch. Was aus der Cloud nicht erreichbar ist, wird nicht wiederholt abgerufen, sondern als Befund und als Punkt des Nachlaufs vermerkt.
+2. **Nachlauf (Browser auf Peters Gerät):** gesperrte amtliche Quellen und Hinweisquellen abrufen, Positionen prüfen, Quellbilder abgleichen, Ergebnisse in den Text einarbeiten und Befunde nachführen. Bildscans ohne Textebene am Gerät lesen.
+
+Der INITIAL-Issue führt die Punkte des Nachlaufs als eigene Aufgabengruppe `### Nachlauf`, je Punkt mit Abschnitt und Befundnummer. Ein Abschnitt kann in der Regel erst nach dem Nachlauf abschlussfertig werden.
+
 ## Buchtext
 
 - Das Revier direkt beschreiben. Keine Quellenreferate („laut Handbuch“, „die Vorlage beschreibt“). Eigene Formulierung, kein übernommener Wortlaut.
@@ -37,7 +46,7 @@ Identität und Lage · Ansteuerung · Tiefen und Höhen (Kartentiefe, Wasserstan
 - Nur tatsächlich verwendete Quellen aufnehmen, mit Ausgabe und Abrufdatum.
 - Foren nur über Queue #1083 vormerken; Übernahme ins Buch ist ein eigener Freigabeschritt.
 - Quellbilder: byte-gleich sichern, mit Seite und SHA-256; Auftrag in Queue #265, keine Dubletten. Fund ist keine Bildfreigabe.
-- Offene redaktionelle Befunde in #556. Gesperrte Seiten: `notizen/gesperrte-hosts.md` im Projektordner.
+- Offene redaktionelle Befunde in #556. Gesperrte Seiten: `notizen/gesperrte-hosts.md` im Projektordner; sie gehören in den Nachlauf.
 
 ## Redaktionsstand und Ergebnis
 
@@ -50,4 +59,4 @@ Identität und Lage · Ansteuerung · Tiefen und Höhen (Kartentiefe, Wasserstan
 - Abschnitts-, Bild- und Auflagenfreigaben gibt nur Peter. Geschlossene Abschnitte dürfen für die Initialisierung geöffnet werden.
 - Berichte unter `editorial/`, Fundstellen unter `research/`, Quellen in `sources/sources.yml`, im selben Commit wie die Textänderung.
 - Quellauszüge und Extrakte bleiben im Projektordner, nicht im öffentlichen Repository.
-- Stand und offene Punkte in den INITIAL-Issue des Bandes.
+- Stand und offene Punkte in den INITIAL-Issue des Bandes, Punkte für den Browser unter `### Nachlauf`.
