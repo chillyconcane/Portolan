@@ -4054,7 +4054,7 @@
       "chapters_total": 10,
       "chapters_approved": 0,
       "sections_total": 38,
-      "sections_approved": 0,
+      "sections_approved": 34,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -4064,15 +4064,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-08T05:10:20+01:00",
-      "last_commit": "Merge pull request #1251 from chillyconcane/claude/project-thread-4ydex4",
+      "updated_at": "2026-12-08T09:13:56+01:00",
+      "last_commit": "Merge pull request #1255 from chillyconcane/claude/project-thread-4ydex4",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
