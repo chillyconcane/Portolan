@@ -33,6 +33,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Kep i Shkallës (Kep i Skales) liegt 4 sm NNW von Kep i Stilo; hier ist die Straße von Korfu am engsten. Die Küste zwischen dem Kap und einer Landspitze 1,1 sm NNE ist auffällig und steigt steil auf 144 m an. Ein Kloster auf einem Hügel 3,7 sm NNE des Kaps ist eine gute Landmarke.
 
+![](bild:img-08-09-ksamil-butrint-uebersicht)
+
 2 sm NO von Kep i Shkallës liegt eine Bucht, deren Südteil eine kleine Inselgruppe sperrt; nach Lage sind es die Inseln von Ksamil. Ortskundige Fahrzeuge ankern gelegentlich vor der Südseite der Inseln auf 16 bis 18 m, Sand. Die Schutzgebietsbehörde führt die Inseln von Ksamil in ihrer Beschreibung des Nationalparks Butrint auf.
 
 ### Gji i Butrintit

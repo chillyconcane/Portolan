@@ -37,6 +37,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Kep i Gjuhëzës (40°25'N, 19°18'E), eine vergleichsweise kleine, niedrige Landspitze, ist das Nordwestende der gebirgigen Halbinsel Karaburun, die die Westseite des Gjiri i Vlorës bildet. Ihr Gipfel, 831 m, liegt 4 sm SO des Kaps. Auf dem Kap steht ein blauer Metallmast mit einem Feuer Fl.W 6s, 44 m, 11 sm.
 
+![](bild:img-08-07-karaburun-sazan-uebersicht)
+
 Kep i Karlovecit (40°26'N, 19°20'E), 1,8 sm NO, ist die Nordspitze der Halbinsel und Südeinfahrtskap der Bucht von Vlorë. Das Feuer an der Südseite der Einfahrt zeigt Fl.G 3s, 14 m, 4 sm (siehe 6.1).
 
 An der Westküste der Halbinsel zeigt Grames (40°13,0'N, 19°28,5'E) ein Feuer Fl.W 6s, 51 m, 8 sm, an der Ostseite Kepi i Shën Vasilit (40°22,6'N, 19°24,3'E) Fl(3)W 8s, 55 m, 8 sm.

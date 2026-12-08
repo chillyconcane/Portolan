@@ -37,8 +37,12 @@ Sarandë liegt schon am Ionischen Meer, an der Nordostseite der Straße von Korf
 
 Nisis Peristerai (39°48'N, 19°58'E), eine kleine weißliche Insel an der Westseite der Straße, 2,4 sm NNW von Kep i Shkallës, trägt ein Feuer auf einem 10 m hohen Bauwerk. Etwa 0,5 sm östlich davon liegt auf einer Bank der fast überspülte Felsen Barketa.
 
+![](bild:img-08-09-nisis-peristerai-foto)
+
 Südlich der Grenze erstreckt sich entlang der griechischen Küste zwischen Nisis Prasoudhi und Ormos Ftelias ein Sperrgebiet; Befahren nur mit vorheriger Erlaubnis der griechischen Marine. Historische Wracks in griechischen Gewässern sind im Umkreis von 300 m geschützt.
 
 ### Kerkira VTS
 
 Für Korfu besteht ein Verkehrsdienst (Rufname Kerkira Traffic, UKW-Kanal 13). Teilnahmepflichtig sind unter anderem Berufsfahrzeuge über 300 BRZ, Fahrzeuge über 40 m Länge und Fahrzeuge mit mehr als 50 Fahrgästen.
+
+![](bild:img-08-09-kerkira-vts-karte)

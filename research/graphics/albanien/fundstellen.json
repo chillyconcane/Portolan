@@ -31,7 +31,8 @@
     "check": "byte-gleich mit dem Bildobjekt der PDF (xref 594, mit PyMuPDF extrahiert)",
     "zuordnung": "Beschriftung nennt Nisis Peristerai Light; griechische Insel an der Westseite der Straße von Korfu, im Band in 9.1 beschrieben (Quellenabgleich 05.12. schlug 9.2 vor).",
     "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
-    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen",
+    "verwendung": "Ersetzt durch freies Foto img-08-09-nisis-peristerai-foto (Wikimedia Commons, Piotrus, CC BY-SA 3.0) in sec-09-01-ueberblick, 08.12.2026; die NGA-Zeichnung bleibt als Beleg."
   },
   {
     "file": null,
@@ -63,6 +64,7 @@
     "check": "byte-gleich mit dem Bildobjekt der PDF (xref 586, mit PyMuPDF extrahiert)",
     "zuordnung": "VTS-Grenzen Kerkira/Igoumenitsa mit Sarandë und Staatsgrenze; im Quellenabgleich 05.12. nicht erfasst (Seite außerhalb der damals zugeordneten Abschnitte). Auch für einen Griechenland-Band verwendbar.",
     "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
-    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen"
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen",
+    "verwendung": "Unverändert als img-08-09-kerkira-vts-karte (NGA, gemeinfrei) in sec-09-01-ueberblick übernommen, 08.12.2026."
   }
 ]

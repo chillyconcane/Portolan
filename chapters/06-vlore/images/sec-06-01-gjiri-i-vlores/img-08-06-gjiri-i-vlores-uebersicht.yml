@@ -1,0 +1,24 @@
+id: img-08-06-gjiri-i-vlores-uebersicht
+section_id: sec-06-01-gjiri-i-vlores
+file: img-08-06-gjiri-i-vlores-uebersicht.png
+caption: Gjiri i Vlorës mit Vlorë, Orikum und Gjiri i Dukatit (Ortsskizze, Stand 2026, nicht zur Navigation)
+alt: Übersichtsskizze der Bucht von Vlorë zwischen Sazan, Kep i Karlovecit und Kep i Treporteve mit Vlorë,
+  Orikum, Kep i Pasha Liman und Gjiri i Dukatit
+status: draft
+ai_generated: false
+source: chat
+places:
+- pl-gjiri-i-vlores
+- pl-vlore
+- pl-orikum
+- pl-gjiri-i-dukatit
+- pl-kep-i-pasha-liman
+- pl-kep-i-treporteve
+original_file: img-08-06-gjiri-i-vlores-uebersicht.png
+original_sha256: f1ec10ee71b5badef7ec78b694d35c0e8f94283b35805648ddfa1e3db8441027
+run: run-001
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil
+  neu gezeichnet
+width_px: 1784
+height_px: 2172
+width_pct: 100

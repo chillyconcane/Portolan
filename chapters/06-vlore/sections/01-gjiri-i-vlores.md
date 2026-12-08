@@ -35,6 +35,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Der Gjiri i Vlorës (Bucht von Valona, 40°24'N, 19°26'E) öffnet sich zwischen Kep i Karlovecit und Kep i Treporteve, 5,2 sm NO. Die große Bucht reicht bis 9 sm nach SO und ist etwa 5 sm breit. Die Westseite bildet die hohe, fast senkrecht abfallende Halbinsel Karaburun, die von Kep i Gjuhëzës nach SO zieht. Die Ostseite besteht überwiegend aus weißen Sandstränden mit Dünen dahinter. Im Südosten liegen Hügel; das Buchtende ist flach, bewaldet und stellenweise sumpfig.
 
+![](bild:img-08-06-gjiri-i-vlores-uebersicht)
+
 ### Kep i Treporteve
 
 Kep i Treporteve (Kep i Trelimes, 40°30'N, 19°25'E), das Nordosteinfahrtskap, ist das Südende einer niedrigen Hügelkette, die dicht landeinwärts 60 m erreicht. 1 sm NNW des Kaps steht ein grauer achteckiger Turm; das Feuer (40°30,7'N, 19°23,8'E) zeigt Fl(2)W 8s in 70 m Höhe, 9 sm Tragweite. Von hier bis Kep i Rodonit zieht die Küste 66 sm nach Norden, flach und im Gegensatz zum Bergland um Vlorë.

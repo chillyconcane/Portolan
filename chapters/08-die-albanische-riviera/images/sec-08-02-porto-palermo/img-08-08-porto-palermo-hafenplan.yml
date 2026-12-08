@@ -1,0 +1,19 @@
+id: img-08-08-porto-palermo-hafenplan
+section_id: sec-08-02-porto-palermo
+file: img-08-08-porto-palermo-hafenplan.png
+caption: Porto Palermo mit Fort und Armarida-Bucht (Ortsskizze, Stand 2026, nicht zur Navigation)
+alt: Ortsskizze der Bucht Porto Palermo zwischen Kep i Kavadonit und Kep i Palermos mit dem Fort auf dem
+  Vorsprung, der Armarida-Bucht im Norden und dem Feuer Fl W 8s
+status: draft
+ai_generated: false
+source: chat
+places:
+- pl-porte-e-palermos
+original_file: img-08-08-porto-palermo-hafenplan.png
+original_sha256: 6aade3f4a2fe47a2290655f9364cdf855f5b8c1f249e92a6c61a0995b3e09cf4
+run: run-001
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil
+  neu gezeichnet
+width_px: 1784
+height_px: 1652
+width_pct: 100
