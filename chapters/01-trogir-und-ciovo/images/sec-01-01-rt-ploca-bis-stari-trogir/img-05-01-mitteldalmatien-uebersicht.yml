@@ -2,15 +2,16 @@ id: img-05-01-mitteldalmatien-uebersicht
 section_id: sec-01-01-rt-ploca-bis-stari-trogir
 file: img-05-01-mitteldalmatien-uebersicht.png
 caption: Mitteldalmatien (Übersicht, Stand 2026, nicht zur Navigation)
-alt: Übersichtskarte Mitteldalmatiens mit Split, Brač, Šolta, Hvar, Vis, den Kanälen und wichtigen Leuchtfeuern
-status: draft
-ai_generated: true
+alt: Übersichtsskizze Mitteldalmatiens mit Split, Brač, Šolta, Hvar, Vis, den Kanälen und wichtigen Leuchtfeuern
+status: approved
+ai_generated: false
 source: chat
 original_file: img-05-01-mitteldalmatien-uebersicht.png
-original_sha256: 16db59ed6f7d1425b20f49352dc499a88cf7800fcc652f9cf1651a5747296696
-run: run-001
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1860
-height_px: 1062
+original_sha256: 7f9b9136a3612e604c70dc433fbaad78e3a01471bde5cb8abada758147be7e02
+run: run-002
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil
+  neu gezeichnet
+width_px: 1786
+height_px: 1069
 width_pct: 100
 position: top-center
