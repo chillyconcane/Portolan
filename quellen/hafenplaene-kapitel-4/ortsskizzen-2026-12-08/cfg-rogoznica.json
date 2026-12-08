@@ -1,0 +1,55 @@
+{
+ "view": [
+  15.944,
+  43.511,
+  15.986,
+  43.541
+ ],
+ "title": "Luka Rogoznica und Marina Frapa",
+ "line2": "Einfahrt zwischen Rt Konj und Rt Gradina, Ort Rogoznica und Marina Frapa in der Uvala Soline · Skizze, Norden oben, nicht zur Navigation",
+ "no_buoys": true,
+ "labels": [
+  [
+   "Rogoznica",
+   15.973545964125561,
+   43.52707623050245,
+   "middle",
+   "main"
+  ],
+  [
+   "Marina Frapa",
+   15.965188340807176,
+   43.53536215468197,
+   "middle",
+   "name"
+  ],
+  [
+   "Luka Rogoznica",
+   15.965188340807176,
+   43.52075500999436,
+   "middle",
+   "sea"
+  ],
+  [
+   "Rt Gradina",
+   15.960244394618835,
+   43.52203633847573,
+   "end",
+   "small"
+  ],
+  [
+   "Fl R 5s",
+   15.960244394618835,
+   43.52152380708318,
+   "end",
+   "light"
+  ],
+  [
+   "Rt Konj",
+   15.95082735426009,
+   43.518277774930375,
+   "end",
+   "small"
+  ]
+ ]
+}

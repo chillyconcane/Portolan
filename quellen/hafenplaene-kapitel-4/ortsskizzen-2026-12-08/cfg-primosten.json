@@ -1,0 +1,76 @@
+{
+ "view": [
+  15.898,
+  43.553,
+  15.952,
+  43.596
+ ],
+ "title": "Primošten, Luka Peleš und Marina Kremik",
+ "line2": "Luka Primošten zwischen Rt Kremik und Rt Sela, Luka Peleš mit Marina Kremik · Skizze, Norden oben, nicht zur Navigation",
+ "no_buoys": true,
+ "labels": [
+  [
+   "Primošten",
+   15.925,
+   43.588,
+   "start",
+   "main"
+  ],
+  [
+   "Fl R 5s",
+   15.924001150225504,
+   43.585442029939856,
+   "start",
+   "light"
+  ],
+  [
+   "Luka Primošten",
+   15.924152495686654,
+   43.581293472057595,
+   "middle",
+   "sea"
+  ],
+  [
+   "Rt Kremik",
+   15.9155,
+   43.5745,
+   "end",
+   "small"
+  ],
+  [
+   "Fl 3s",
+   15.9155,
+   43.573,
+   "end",
+   "light"
+  ],
+  [
+   "Luka Peleš",
+   15.934928292520507,
+   43.562328636024404,
+   "middle",
+   "sea"
+  ],
+  [
+   "Marina Kremik",
+   15.944,
+   43.571,
+   "start",
+   "small"
+  ],
+  [
+   "Plićina Peleš",
+   15.910107636891968,
+   43.56542359190482,
+   "end",
+   "small"
+  ],
+  [
+   "Fl R",
+   15.910107636891968,
+   43.564765090653665,
+   "end",
+   "light"
+  ]
+ ]
+}

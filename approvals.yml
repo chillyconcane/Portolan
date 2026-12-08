@@ -2253,3 +2253,215 @@ entries:
   by: chillyconcane
   commit: 42b0eb2611eb2703e11537b7e3ad913c2dbf1f9e
   note: content_sha256=ca5ce2e31e6056069e7b1ba69f52d52d9ee60c088f527df26ca506cb6e96b953
+- kind: image
+  id: img-04-01-pag-stadt-abschnittsuebersicht
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: chillyconcane
+  commit: a81e0bee02028813bc7ef31ea08ef311e4ed1d79
+  note: Bildfreigabe durch Peter im Projekt-Chat (08.12.2026, „bilder alle freigeben“)
+    für die neu gezeichnete Ortsskizze; png_sha256=ec1b8c14dd637305eeacde9244eb4bb13de6c27a99cf05f1ce17cd0505973fc3
+- kind: image
+  id: img-04-04-zadar-hafenplan
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: chillyconcane
+  commit: a81e0bee02028813bc7ef31ea08ef311e4ed1d79
+  note: Bildfreigabe durch Peter im Projekt-Chat (08.12.2026, „bilder alle freigeben“)
+    für die neu gezeichnete Ortsskizze; png_sha256=720e9126c59b3e23cdfc88c7d3a5df2492e0a9121c2b30e4053cb75642085e57
+- kind: image
+  id: img-04-05-biograd-abschnittsuebersicht
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: chillyconcane
+  commit: a81e0bee02028813bc7ef31ea08ef311e4ed1d79
+  note: Bildfreigabe durch Peter im Projekt-Chat (08.12.2026, „bilder alle freigeben“)
+    für die neu gezeichnete Ortsskizze; png_sha256=88f67edf8e16f3656bf52afe65e728c68b5e11c7e89db851659e8f14433c3fe0
+- kind: image
+  id: img-04-05-prolaz-zdrelac-skizze
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: chillyconcane
+  commit: a81e0bee02028813bc7ef31ea08ef311e4ed1d79
+  note: Bildfreigabe durch Peter im Projekt-Chat (08.12.2026, „bilder alle freigeben“)
+    für die neu gezeichnete Ortsskizze; png_sha256=de97901f82fd7cea9181887ae0e58dfb29f0e3c742f1f65542411fbc4f96e8e8
+- kind: image
+  id: img-04-06-telascica-hafenplan
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: chillyconcane
+  commit: a81e0bee02028813bc7ef31ea08ef311e4ed1d79
+  note: Bildfreigabe durch Peter im Projekt-Chat (08.12.2026, „bilder alle freigeben“)
+    für die neu gezeichnete Ortsskizze; png_sha256=6e35203cc9c9761fe28bad89ab6ec962be93662b3152dd9688f8432211901b1e
+- kind: image
+  id: img-04-07-kornat-abschnittsuebersicht
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: chillyconcane
+  commit: a81e0bee02028813bc7ef31ea08ef311e4ed1d79
+  note: Bildfreigabe durch Peter im Projekt-Chat (08.12.2026, „bilder alle freigeben“)
+    für die neu gezeichnete Ortsskizze; png_sha256=fc0d794aa48e1125bca65e5cb8e53fca4268d6cf20d6434b83c318412812aff8
+- kind: image
+  id: img-04-08-tisno-jezera-skizze
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: chillyconcane
+  commit: a81e0bee02028813bc7ef31ea08ef311e4ed1d79
+  note: Bildfreigabe durch Peter im Projekt-Chat (08.12.2026, „bilder alle freigeben“)
+    für die neu gezeichnete Ortsskizze; png_sha256=8a36dcab3133f0ac5a95e5930a4f473e2488324edfed9661b7e1f2348d03f6ba
+- kind: image
+  id: img-04-09-kanal-sveti-ante-hafenplan
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: chillyconcane
+  commit: a81e0bee02028813bc7ef31ea08ef311e4ed1d79
+  note: Bildfreigabe durch Peter im Projekt-Chat (08.12.2026, „bilder alle freigeben“)
+    für die neu gezeichnete Ortsskizze; png_sha256=2de69e74e0ab233532e8c8c04c6656cbccd16dc867ed8bcbdd2c4972091c73ba
+- kind: image
+  id: img-04-09-krka-skradin-skizze
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: chillyconcane
+  commit: a81e0bee02028813bc7ef31ea08ef311e4ed1d79
+  note: Bildfreigabe durch Peter im Projekt-Chat (08.12.2026, „bilder alle freigeben“)
+    für die neu gezeichnete Ortsskizze; png_sha256=485744bd6ee0c78553cf3bea14ff4fb101a896c151d66f7c76ce204e1c64cbd0
+- kind: image
+  id: img-04-10-luka-rogoznica-hafenplan
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: chillyconcane
+  commit: a81e0bee02028813bc7ef31ea08ef311e4ed1d79
+  note: Bildfreigabe durch Peter im Projekt-Chat (08.12.2026, „bilder alle freigeben“)
+    für die neu gezeichnete Ortsskizze; png_sha256=60d9b31bb6db5293516aad2bb4866f388c349ef9184a003ebbec0800660fb9a3
+- kind: image
+  id: img-04-10-primosten-skizze
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: chillyconcane
+  commit: a81e0bee02028813bc7ef31ea08ef311e4ed1d79
+  note: Bildfreigabe durch Peter im Projekt-Chat (08.12.2026, „bilder alle freigeben“)
+    für die neu gezeichnete Ortsskizze; png_sha256=08d9cd7ffe0c2a9d51adfcf42d39884450520ee015647ed0f7d46a1414edf9e7
+- kind: writing
+  id: sec-05-04-prolaz-zdrelac
+  action: revoked
+  at: '2026-12-08T19:09:54+00:00'
+  by: chillyconcane
+  commit: c412dea95e8da46f034264fed51ec795d41ace3d
+  note: 'Peter, Entscheidungskarte 08.12.2026: „Öffnen, Verweis setzen, abschließen“
+    (nur Bildverweis der neuen Ortsskizze, Queue #265).'
+- kind: section
+  id: sec-05-04-prolaz-zdrelac
+  action: revoked
+  at: '2026-12-08T19:09:54+00:00'
+  by: chillyconcane
+  commit: c412dea95e8da46f034264fed51ec795d41ace3d
+  note: 'Peter, Entscheidungskarte 08.12.2026: „Öffnen, Verweis setzen, abschließen“
+    (nur Bildverweis der neuen Ortsskizze, Queue #265).'
+- kind: writing
+  id: sec-05-04-prolaz-zdrelac
+  action: granted
+  at: '2026-12-08T19:09:55+00:00'
+  by: chillyconcane
+  commit: c412dea95e8da46f034264fed51ec795d41ace3d
+  note: 'Peter, Entscheidungskarte 08.12.2026: „Öffnen, Verweis setzen, abschließen“
+    (nur Bildverweis der neuen Ortsskizze, Queue #265).'
+- kind: section
+  id: sec-05-04-prolaz-zdrelac
+  action: granted
+  at: '2026-12-08T19:09:55+00:00'
+  by: chillyconcane
+  commit: c412dea95e8da46f034264fed51ec795d41ace3d
+  note: content_sha256=49639d027baf50d1a0f38b33341750a092536a04a21d79f88d4e42e706faf49b
+- kind: writing
+  id: sec-08-03-pirovacki-zaljev
+  action: revoked
+  at: '2026-12-08T19:09:54+00:00'
+  by: chillyconcane
+  commit: c412dea95e8da46f034264fed51ec795d41ace3d
+  note: 'Peter, Entscheidungskarte 08.12.2026: „Öffnen, Verweis setzen, abschließen“
+    (nur Bildverweis der neuen Ortsskizze, Queue #265).'
+- kind: section
+  id: sec-08-03-pirovacki-zaljev
+  action: revoked
+  at: '2026-12-08T19:09:54+00:00'
+  by: chillyconcane
+  commit: c412dea95e8da46f034264fed51ec795d41ace3d
+  note: 'Peter, Entscheidungskarte 08.12.2026: „Öffnen, Verweis setzen, abschließen“
+    (nur Bildverweis der neuen Ortsskizze, Queue #265).'
+- kind: writing
+  id: sec-08-03-pirovacki-zaljev
+  action: granted
+  at: '2026-12-08T19:09:55+00:00'
+  by: chillyconcane
+  commit: c412dea95e8da46f034264fed51ec795d41ace3d
+  note: 'Peter, Entscheidungskarte 08.12.2026: „Öffnen, Verweis setzen, abschließen“
+    (nur Bildverweis der neuen Ortsskizze, Queue #265).'
+- kind: section
+  id: sec-08-03-pirovacki-zaljev
+  action: granted
+  at: '2026-12-08T19:09:55+00:00'
+  by: chillyconcane
+  commit: c412dea95e8da46f034264fed51ec795d41ace3d
+  note: content_sha256=863ca67504120662c5aaf30d9c675d86e51a20beffcd2ba3cb52b9e2345a2fd5
+- kind: writing
+  id: sec-09-04-krka
+  action: revoked
+  at: '2026-12-08T19:09:54+00:00'
+  by: chillyconcane
+  commit: c412dea95e8da46f034264fed51ec795d41ace3d
+  note: 'Peter, Entscheidungskarte 08.12.2026: „Öffnen, Verweis setzen, abschließen“
+    (nur Bildverweis der neuen Ortsskizze, Queue #265).'
+- kind: section
+  id: sec-09-04-krka
+  action: revoked
+  at: '2026-12-08T19:09:54+00:00'
+  by: chillyconcane
+  commit: c412dea95e8da46f034264fed51ec795d41ace3d
+  note: 'Peter, Entscheidungskarte 08.12.2026: „Öffnen, Verweis setzen, abschließen“
+    (nur Bildverweis der neuen Ortsskizze, Queue #265).'
+- kind: writing
+  id: sec-09-04-krka
+  action: granted
+  at: '2026-12-08T19:09:55+00:00'
+  by: chillyconcane
+  commit: c412dea95e8da46f034264fed51ec795d41ace3d
+  note: 'Peter, Entscheidungskarte 08.12.2026: „Öffnen, Verweis setzen, abschließen“
+    (nur Bildverweis der neuen Ortsskizze, Queue #265).'
+- kind: section
+  id: sec-09-04-krka
+  action: granted
+  at: '2026-12-08T19:09:55+00:00'
+  by: chillyconcane
+  commit: c412dea95e8da46f034264fed51ec795d41ace3d
+  note: content_sha256=35f865590ca3c13af52d6a64871ea59a6f816d404558de1ca4e657d4cb30bdd4
+- kind: writing
+  id: sec-10-03-primosten
+  action: revoked
+  at: '2026-12-08T19:09:54+00:00'
+  by: chillyconcane
+  commit: c412dea95e8da46f034264fed51ec795d41ace3d
+  note: 'Peter, Entscheidungskarte 08.12.2026: „Öffnen, Verweis setzen, abschließen“
+    (nur Bildverweis der neuen Ortsskizze, Queue #265).'
+- kind: section
+  id: sec-10-03-primosten
+  action: revoked
+  at: '2026-12-08T19:09:54+00:00'
+  by: chillyconcane
+  commit: c412dea95e8da46f034264fed51ec795d41ace3d
+  note: 'Peter, Entscheidungskarte 08.12.2026: „Öffnen, Verweis setzen, abschließen“
+    (nur Bildverweis der neuen Ortsskizze, Queue #265).'
+- kind: writing
+  id: sec-10-03-primosten
+  action: granted
+  at: '2026-12-08T19:09:55+00:00'
+  by: chillyconcane
+  commit: c412dea95e8da46f034264fed51ec795d41ace3d
+  note: 'Peter, Entscheidungskarte 08.12.2026: „Öffnen, Verweis setzen, abschließen“
+    (nur Bildverweis der neuen Ortsskizze, Queue #265).'
+- kind: section
+  id: sec-10-03-primosten
+  action: granted
+  at: '2026-12-08T19:09:55+00:00'
+  by: chillyconcane
+  commit: c412dea95e8da46f034264fed51ec795d41ace3d
+  note: content_sha256=5833a045b8e51a1af01e9dd0455c67cd4caf34986693133bf5f783f8187d1a5e
