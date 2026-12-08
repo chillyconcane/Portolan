@@ -2,11 +2,11 @@
 id: sec-03-03-soltanski-kanal
 number: '3.3'
 title: Šoltanski kanal
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 3.3 Šoltanski kanal

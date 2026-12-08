@@ -2,11 +2,11 @@
 id: sec-06-04-luka-hvar
 number: '6.4'
 title: Luka Hvar
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 6.4 Luka Hvar
@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
+### Ansteuerung und Hafen
+
 Die Luka Hvar (43°10'N, 16°27'E), der einzige nennenswerte Hafen der Südküste, liegt an der Nordostseite des Pakleni kanal und ist durch mehrere Inselchen geschützt.
 
 - **Landmarken:** die Kirche Sveti Marko mit hohem, auffälligem Glockenturm an der Westseite der Stadt; die niedrige Kirche Svijećnice auf einem Hügel 1,2 sm nördlich davon; die mächtige Ruine der Festung Španjol am Hang dicht nördlich der Stadt, weit von See aus zu sehen. [@src-nga-pub132-2020-stand2024, Abschn. 10.21, S. 169]
@@ -36,9 +38,9 @@ Die Luka Hvar (43°10'N, 16°27'E), der einzige nennenswerte Hafen der Südküst
 
 ![](bild:img-05-06-luka-hvar-hafenplan)
 
-**Für Yachten:** Vor dem Kai an der Westseite der Bucht von Hvar liegen etwa 20 Bojen auf über 3 m; man nimmt eine Boje und gibt eine Leine an Land. Der Stadtkai ist sehr gefragt und nach Süd und Südwest offen. Frei ankern kann man vor den Inselchen Borovac. Die **ACI Marina Palmižana** auf Sveti Klement, etwa 2,4 sm entfernt, hat rund 180 bis 210 Plätze bis 30 m auf 3 bis 10 m; Wasser gibt es nur begrenzt, und sie ist nur in der Saison offen. Ein Wassertaxi fährt nach Hvar.
+### Liegen in Hvar
 
-[QUELLE PRÜFEN: Bojenfelder in den Pakleni otoci und ihre Gebühren]
+**Für Yachten:** Vor dem Kai an der Westseite der Bucht von Hvar liegen etwa 20 Bojen auf über 3 m; man nimmt eine Boje und gibt eine Leine an Land. Der Stadtkai ist sehr gefragt und nach Süd und Südwest offen. Frei ankern kann man vor den Inselchen Borovac.
 
 ### Für die Recherche verwendete Quellen
 

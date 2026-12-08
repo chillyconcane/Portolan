@@ -2,11 +2,11 @@
 id: sec-05-02-uvala-vrulja
 number: '5.2'
 title: Uvala Vrulja
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.2 Uvala Vrulja

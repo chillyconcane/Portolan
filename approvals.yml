@@ -965,3 +965,745 @@ entries:
   by: ploeffler
   commit: fd55b5c3175350f57a57a64b424712a0fd1570a1
   note: content_sha256=999c133f7c7c2b1b62bce0e4a9846a266ba9322f74384d1a3f27816adb3800e5
+- kind: section
+  action: revoked
+  id: sec-01-01-rt-ploca-bis-stari-trogir
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-01-01-rt-ploca-bis-stari-trogir
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-01-01-rt-ploca-bis-stari-trogir
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-01-02-drvenik-und-drvenicki-kanal
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-01-02-drvenik-und-drvenicki-kanal
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-01-02-drvenik-und-drvenicki-kanal
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-01-03-trogirski-zaljev
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-01-03-trogirski-zaljev
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-01-03-trogirski-zaljev
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-01-04-trogir-und-trogirski-kanal
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-01-04-trogir-und-trogirski-kanal
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-01-04-trogir-und-trogirski-kanal
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-01-05-ciovo
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-01-05-ciovo
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-01-05-ciovo
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-02-01-splitski-kanal-und-plic-macina
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-02-01-splitski-kanal-und-plic-macina
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-02-01-splitski-kanal-und-plic-macina
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-02-02-split
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-02-02-split
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-02-02-split
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-02-03-kastelanski-zaljev
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-02-03-kastelanski-zaljev
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-02-03-kastelanski-zaljev
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-03-01-ueberblick
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-03-01-ueberblick
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-03-01-ueberblick
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-03-02-splitska-vrata
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-03-02-splitska-vrata
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-03-02-splitska-vrata
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-03-03-soltanski-kanal
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-03-03-soltanski-kanal
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-03-03-soltanski-kanal
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-04-01-ueberblick
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-04-01-ueberblick
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-04-01-ueberblick
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-04-02-suedkueste-bol
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-04-02-suedkueste-bol
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-04-02-suedkueste-bol
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-04-03-ostende-sumartin-und-povlja
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-04-03-ostende-sumartin-und-povlja
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-04-03-ostende-sumartin-und-povlja
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-04-04-nordkueste-pucisca-supetar-sutivan
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-04-04-nordkueste-pucisca-supetar-sutivan
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-04-04-nordkueste-pucisca-supetar-sutivan
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-04-05-westende-milna
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-04-05-westende-milna
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-04-05-westende-milna
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-04-06-bracki-kanal
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-04-06-bracki-kanal
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-04-06-bracki-kanal
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-05-01-dugi-rat-und-omis
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-05-01-dugi-rat-und-omis
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-05-01-dugi-rat-und-omis
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-05-02-uvala-vrulja
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-05-02-uvala-vrulja
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-05-02-uvala-vrulja
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-05-03-makarska
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-05-03-makarska
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-05-03-makarska
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-05-04-makarska-riviera-bis-gradac
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-05-04-makarska-riviera-bis-gradac
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-05-04-makarska-riviera-bis-gradac
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-06-01-hvar
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-06-01-hvar
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-06-01-hvar
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-06-02-pakleni-otoci
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-06-02-pakleni-otoci
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-06-02-pakleni-otoci
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-06-03-pakleni-kanal
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-06-03-pakleni-kanal
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-06-03-pakleni-kanal
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-06-04-luka-hvar
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-06-04-luka-hvar
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-06-04-luka-hvar
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-07-01-starigradski-zaljev
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-07-01-starigradski-zaljev
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-07-01-starigradski-zaljev
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-07-02-hvarski-kanal
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-07-02-hvarski-kanal
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-07-02-hvarski-kanal
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: writing
+  action: granted
+  id: sec-07-03-vrboska-und-jelsa
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-07-03-sucuraj
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-07-03-sucuraj
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-07-03-sucuraj
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-08-01-ueberblick
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-08-01-ueberblick
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-08-01-ueberblick
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-08-02-komiza
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-08-02-komiza
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-08-02-komiza
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-08-03-viska-luka
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-08-03-viska-luka
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-08-03-viska-luka
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-08-04-verbote
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-08-04-verbote
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-08-04-verbote
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-09-01-bisevo
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-09-01-bisevo
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-09-01-bisevo
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-09-02-sveti-andrija-und-brusnik
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-09-02-sveti-andrija-und-brusnik
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-09-02-sveti-andrija-und-brusnik
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'
+- kind: section
+  action: revoked
+  id: sec-09-03-jabuka
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: revoked
+  id: sec-09-03-jabuka
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: Für die ausdrücklich beauftragte ortsbezogene Untergliederung und Überarbeitung zur Veröffentlichung wieder geöffnet (Peter, Projekt-Thread 08.12.2026); keine neue Abschlussfreigabe.
+- kind: writing
+  action: granted
+  id: sec-09-03-jabuka
+  at: '2026-12-08T06:50:03.950853+00:00'
+  by: chat
+  commit: fb90acac9772f388534e40b3adb6645779c92995
+  note: 'Auftrag (Peter, 08.12.2026): Band in Unterabschnitte aufteilen und veröffentlichungsfertig machen.'

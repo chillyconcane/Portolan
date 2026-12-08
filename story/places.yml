@@ -1,5 +1,5 @@
-# Ortsregister (#124). Entwurf aus dem Quellenabgleich 05.12.2026: nur Orte, die im Manuskript stehen;
-# Positionen nur aus dem Quelltext (source: text, Minutenangaben ±1 sm). Keine Positionen für Inseln, Kanäle, Buchten und Regionen.
+# Ortsregister (#124). Neu aufgebaut bei der ortsbezogenen Untergliederung am 08.12.2026 (vorher 15 Orte aus dem Quellenabgleich 05.12.2026).
+# Positionen nur aus Quell- oder Manuskripttext (source: text, Minutenangaben ±1 sm) bzw. ausdrücklich hergeleitet; Lücken in research/ortsverknuepfungen-2026-12-08.yml.
 places:
 - id: pl-rt-ploca
   name: Rt Ploča
@@ -12,7 +12,8 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.34, S. 174, PDF-S. 172: 43°30''N, 15°58''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.34, S. 174, PDF-S. 172: 43°30''N, 15°58''E;
+      Quellenabgleich 05.12.2026'
 - id: pl-rt-movar
   name: Rt Movar
   kind: Kap
@@ -24,7 +25,74 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.34, S. 174, PDF-S. 172: 43°30''N, 15°57''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.34, S. 174, PDF-S. 172: 43°30''N, 15°57''E;
+      Quellenabgleich 05.12.2026'
+- id: pl-otocic-arkandel
+  name: Otočić Arkanđel
+  kind: Inselchen
+  aliases:
+  - Arkanđel
+  sections:
+  - sec-01-01-rt-ploca-bis-stari-trogir
+  position:
+    lat: 43.46667
+    lon: 16.03333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 43°28'N, 16°02'E (Minutenangabe aus der NGA-Vorlage, Übersichtspunkt, kein Navigationswegpunkt);
+      übernommen bei der Untergliederung 08.12.2026, nicht neu geprüft.
+- id: pl-otocic-muljica
+  name: Otočić Muljica
+  kind: Inselchen
+  aliases:
+  - Muljica
+  sections:
+  - sec-01-01-rt-ploca-bis-stari-trogir
+- id: pl-uvala-stari-trogir
+  name: Uvala Stari Trogir
+  kind: Ankerplatz
+  sections:
+  - sec-01-01-rt-ploca-bis-stari-trogir
+- id: pl-veli-drvenik
+  name: Veli Drvenik
+  kind: Insel
+  sections:
+  - sec-01-02-drvenik-und-drvenicki-kanal
+  - sec-03-03-soltanski-kanal
+  position:
+    lat: 43.45
+    lon: 16.16667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 43°27'N, 16°10'E (Minutenangabe aus der NGA-Vorlage, Übersichtspunkt, kein Navigationswegpunkt);
+      übernommen bei der Untergliederung 08.12.2026, nicht neu geprüft.
+- id: pl-luka-drvenik
+  name: Luka Drvenik
+  kind: Hafen
+  aliases:
+  - Drvenik (Veli Drvenik)
+  sections:
+  - sec-01-02-drvenik-und-drvenicki-kanal
+- id: pl-mali-drvenik
+  name: Mali Drvenik
+  kind: Insel
+  sections:
+  - sec-01-02-drvenik-und-drvenicki-kanal
+  position:
+    lat: 43.45
+    lon: 16.08333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 43°27'N, 16°05'E (Minutenangabe aus der NGA-Vorlage, Übersichtspunkt, kein Navigationswegpunkt);
+      übernommen bei der Untergliederung 08.12.2026, nicht neu geprüft.
+- id: pl-uvala-vela-rina
+  name: Uvala Vela Rina
+  kind: Ankerplatz
+  sections:
+  - sec-01-02-drvenik-und-drvenicki-kanal
 - id: pl-otocic-murvica
   name: Otočić Murvica
   kind: Inselchen
@@ -36,10 +104,115 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.28, S. 171, PDF-S. 169: 43°28''N, 16°04''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.28, S. 171, PDF-S. 169: 43°28''N, 16°04''E;
+      Quellenabgleich 05.12.2026'
+- id: pl-drvenicka-vrata
+  name: Drvenička vrata
+  kind: Durchfahrt
+  sections:
+  - sec-01-02-drvenik-und-drvenicki-kanal
+- id: pl-drvenicki-kanal
+  name: Drvenički kanal
+  kind: Kanal
+  sections:
+  - sec-01-02-drvenik-und-drvenicki-kanal
+  position:
+    lat: 43.46667
+    lon: 16.08333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 43°28'N, 16°05'E (Minutenangabe aus der NGA-Vorlage, Übersichtspunkt, kein Navigationswegpunkt);
+      übernommen bei der Untergliederung 08.12.2026, nicht neu geprüft.
+- id: pl-trogirski-zaljev
+  name: Trogirski zaljev
+  kind: Bucht
+  aliases:
+  - Trogirski zaliv
+  sections:
+  - sec-01-03-trogirski-zaljev
+  position:
+    lat: 43.5
+    lon: 16.2
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 43°30'N, 16°12'E (Minutenangabe aus der NGA-Vorlage, Übersichtspunkt, kein Navigationswegpunkt);
+      übernommen bei der Untergliederung 08.12.2026, nicht neu geprüft.
+- id: pl-zaliv-marina
+  name: Zaliv Marina
+  kind: Bucht
+  aliases:
+  - Marina (Dorf)
+  sections:
+  - sec-01-03-trogirski-zaljev
+- id: pl-zaliv-saldun
+  name: Zaliv Saldun
+  kind: Bucht
+  sections:
+  - sec-01-03-trogirski-zaljev
+- id: pl-trogirski-kanal
+  name: Trogirski kanal
+  kind: Kanal
+  sections:
+  - sec-01-04-trogir-und-trogirski-kanal
+  position:
+    lat: 43.51667
+    lon: 16.25
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 43°31'N, 16°15'E (Minutenangabe aus der NGA-Vorlage, Übersichtspunkt, kein Navigationswegpunkt);
+      übernommen bei der Untergliederung 08.12.2026, nicht neu geprüft.
+- id: pl-trogir
+  name: Trogir
+  kind: Stadt und Hafen
+  sections:
+  - sec-01-04-trogir-und-trogirski-kanal
+- id: pl-aci-marina-trogir
+  name: ACI Marina Trogir
+  kind: Marina
+  sections:
+  - sec-01-04-trogir-und-trogirski-kanal
+- id: pl-sct-marina-trogir
+  name: SCT Marina Trogir
+  kind: Marina
+  sections:
+  - sec-01-04-trogir-und-trogirski-kanal
+- id: pl-marina-baotic
+  name: Marina Baotić
+  kind: Marina
+  aliases:
+  - Seget Donji
+  sections:
+  - sec-01-04-trogir-und-trogirski-kanal
+- id: pl-divulje
+  name: Divulje
+  kind: Hafen und Sperrgebiet
+  sections:
+  - sec-01-04-trogir-und-trogirski-kanal
+- id: pl-ciovo
+  name: Čiovo
+  kind: Insel
+  sections:
+  - sec-01-05-ciovo
+  - sec-01-04-trogir-und-trogirski-kanal
+  position:
+    lat: 43.5
+    lon: 16.3
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 43°30'N, 16°18'E (Minutenangabe aus der NGA-Vorlage, Übersichtspunkt, kein Navigationswegpunkt);
+      übernommen bei der Untergliederung 08.12.2026, nicht neu geprüft.
+- id: pl-splitski-kanal
+  name: Splitski kanal
+  kind: Kanal
+  sections:
+  - sec-02-01-splitski-kanal-und-plic-macina
 - id: pl-plic-macina
   name: Plić Mačina
-  kind: Ort
+  kind: Untiefe
   sections:
   - sec-02-01-splitski-kanal-und-plic-macina
   position:
@@ -48,58 +221,271 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.30, S. 171, PDF-S. 169: 43°27''N, 16°14''E; Quellenabgleich 05.12.2026'
-- id: pl-otocic-stipanska
-  name: Otočić Stipanska
-  kind: Inselchen
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.30, S. 171, PDF-S. 169: 43°27''N, 16°14''E;
+      Quellenabgleich 05.12.2026'
+- id: pl-split
+  name: Split
+  kind: Hafen
+  aliases:
+  - Gradska luka
+  - Luka Split
   sections:
-  - sec-03-01-ueberblick
+  - sec-02-02-split
   position:
-    lat: 43.31667
-    lon: 16.4
+    lat: 43.5
+    lon: 16.43333
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.27, S. 171, PDF-S. 169: 43°19''N, 16°24''E; Quellenabgleich 05.12.2026'
+    note: Manuskripttext 43°30'N, 16°26'E (Minutenangabe aus der NGA-Vorlage, Übersichtspunkt, kein Navigationswegpunkt);
+      übernommen bei der Untergliederung 08.12.2026, nicht neu geprüft.
+- id: pl-aci-marina-split
+  name: ACI Marina Split
+  kind: Marina
+  sections:
+  - sec-02-02-split
+- id: pl-marina-zenta
+  name: Marina Zenta
+  kind: Marina
+  sections:
+  - sec-02-02-split
+- id: pl-luka-spinut
+  name: Spinut
+  kind: Vereinshafen
+  sections:
+  - sec-02-02-split
+- id: pl-luka-poljud
+  name: Poljud
+  kind: Vereinshafen
+  sections:
+  - sec-02-02-split
+- id: pl-kastelanski-zaljev
+  name: Kaštelanski zaljev
+  kind: Bucht
+  aliases:
+  - Kaštelanski zaliv
+  sections:
+  - sec-02-03-kastelanski-zaljev
+- id: pl-marina-kastela
+  name: Marina Kaštela
+  kind: Marina
+  aliases:
+  - Kaštel Gomilica
+  sections:
+  - sec-02-03-kastelanski-zaljev
+- id: pl-solta
+  name: Šolta
+  kind: Insel
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.36667
+    lon: 16.33333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 43°22'N, 16°20'E (Minutenangabe aus der NGA-Vorlage, Übersichtspunkt, kein Navigationswegpunkt);
+      übernommen bei der Untergliederung 08.12.2026, nicht neu geprüft.
+- id: pl-otocic-stipanska
+  name: Otočić Stipanska
+  kind: Inselchen
+  aliases:
+  - Stipanska
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-03-soltanski-kanal
+- id: pl-maslinica
+  name: Maslinica
+  kind: Hafen
+  aliases:
+  - Marina Martinis Marchi
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-rogac
+  name: Rogač
+  kind: Hafen
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-necujam
+  name: Nečujam
+  kind: Ankerbucht
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-stomorska
+  name: Stomorska
+  kind: Hafen
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-splitska-vrata
+  name: Splitska vrata
+  kind: Durchfahrt
+  sections:
+  - sec-03-02-splitska-vrata
+  position:
+    lat: 43.33333
+    lon: 16.41667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 43°20'N, 16°25'E (Minutenangabe aus der NGA-Vorlage, Übersichtspunkt, kein Navigationswegpunkt);
+      übernommen bei der Untergliederung 08.12.2026, nicht neu geprüft.
+- id: pl-soltanski-kanal
+  name: Šoltanski kanal
+  kind: Kanal
+  sections:
+  - sec-03-03-soltanski-kanal
+  position:
+    lat: 43.41667
+    lon: 16.16667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 43°25'N, 16°10'E (Minutenangabe aus der NGA-Vorlage, Übersichtspunkt, kein Navigationswegpunkt);
+      übernommen bei der Untergliederung 08.12.2026, nicht neu geprüft.
+- id: pl-brac
+  name: Brač
+  kind: Insel
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.33333
+    lon: 16.66667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 43°20'N, 16°40'E (Minutenangabe aus der NGA-Vorlage, Übersichtspunkt, kein Navigationswegpunkt);
+      übernommen bei der Untergliederung 08.12.2026, nicht neu geprüft.
+- id: pl-rt-lascatna
+  name: Rt Lašćatna
+  kind: Kap
+  aliases:
+  - Raščatna
+  sections:
+  - sec-04-01-ueberblick
 - id: pl-rt-razanj
   name: Rt Ražanj
   kind: Kap
   sections:
-  - sec-03-01-ueberblick
   - sec-04-01-ueberblick
-  - sec-04-04-nordkueste-pucisca-supetar-sutivan
-  - sec-04-05-westende-milna
+  - sec-03-01-ueberblick
   position:
     lat: 43.31667
     lon: 16.4
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.26, S. 170, PDF-S. 168: 43°19''N, 16°24''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.26, S. 170, PDF-S. 168: 43°19''N, 16°24''E;
+      Quellenabgleich 05.12.2026'
+- id: pl-bol
+  name: Bol
+  kind: Hafen
+  sections:
+  - sec-04-02-suedkueste-bol
+- id: pl-sumartin
+  name: Sumartin
+  kind: Hafen
+  aliases:
+  - Luka Sumartin
+  sections:
+  - sec-04-03-ostende-sumartin-und-povlja
+- id: pl-povlja
+  name: Povlja
+  kind: Bucht und Ort
+  aliases:
+  - Luka Povlja
+  sections:
+  - sec-04-03-ostende-sumartin-und-povlja
+- id: pl-pucisca
+  name: Pučišća
+  kind: Hafen
+  aliases:
+  - Luka Pučišća
+  sections:
+  - sec-04-04-nordkueste-pucisca-supetar-sutivan
+- id: pl-supetar
+  name: Supetar
+  kind: Hafen
+  aliases:
+  - Luka Supetar
+  sections:
+  - sec-04-04-nordkueste-pucisca-supetar-sutivan
+- id: pl-sutivan
+  name: Sutivan
+  kind: Hafen
+  sections:
+  - sec-04-04-nordkueste-pucisca-supetar-sutivan
+- id: pl-luka-milna
+  name: Luka Milna
+  kind: Bucht und Hafen
+  aliases:
+  - Milna
+  sections:
+  - sec-04-05-westende-milna
+- id: pl-aci-marina-milna
+  name: ACI Marina Milna
+  kind: Marina
+  sections:
+  - sec-04-05-westende-milna
+- id: pl-marina-vlaska
+  name: Marina Vlaška
+  kind: Marina
+  aliases:
+  - Uvala Vlaška
+  sections:
+  - sec-04-05-westende-milna
 - id: pl-bracki-kanal
   name: Brački kanal
   kind: Kanal
   sections:
-  - sec-02-01-splitski-kanal-und-plic-macina
-  - sec-02-02-split
   - sec-04-06-bracki-kanal
-  - sec-05-03-makarska
-- id: pl-rt-podkapec
-  name: Rt Podkapec
-  kind: Kap
+- id: pl-dugi-rat
+  name: Dugi Rat
+  kind: Ort und Hafen
   sections:
-  - sec-05-03-makarska
-  - sec-05-04-makarska-riviera-bis-gradac
+  - sec-05-01-dugi-rat-und-omis
   position:
-    lat: 43.13333
-    lon: 17.28333
+    lat: 43.45
+    lon: 16.65
+    accuracy: 1
+    accuracy_unit: sm
+    source: derived
+    derived:
+      from: pl-omis
+      bearing: 270
+      distance: 2.3
+    note: Im Manuskript 43°27'N, 16°39'E, aus „2,3 sm W von Omiš“ berechnet (Prüfmarker in 5.1); keine
+      Quellposition. Übernommen bei der Untergliederung 08.12.2026.
+- id: pl-omis
+  name: Omiš
+  kind: Stadt und Reede
+  aliases:
+  - Sidrište Omiš
+  sections:
+  - sec-05-01-dugi-rat-und-omis
+  position:
+    lat: 43.45
+    lon: 16.7
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.23, S. 170, PDF-S. 168: 43°08''N, 17°17''E; Quellenabgleich 05.12.2026'
+    note: Manuskripttext 43°27'N, 16°42'E (Minutenangabe aus der NGA-Vorlage, Übersichtspunkt, kein Navigationswegpunkt);
+      übernommen bei der Untergliederung 08.12.2026, nicht neu geprüft.
+- id: pl-ravnice
+  name: Ravnice
+  kind: Kai
+  sections:
+  - sec-05-01-dugi-rat-und-omis
+- id: pl-uvala-vrulja
+  name: Uvala Vrulja
+  kind: Bucht
+  sections:
+  - sec-05-02-uvala-vrulja
+  - sec-04-06-bracki-kanal
 - id: pl-luka-makarska
   name: Luka Makarska
   kind: Hafen
+  aliases:
+  - Makarska
   sections:
   - sec-05-03-makarska
   position:
@@ -108,27 +494,104 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.23, S. 170, PDF-S. 168: 43°18''N, 17°01''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.23, S. 170, PDF-S. 168: 43°18''N, 17°01''E;
+      Quellenabgleich 05.12.2026'
+- id: pl-baska-voda
+  name: Baška Voda
+  kind: Hafen
+  aliases:
+  - Marina Baška Voda
+  sections:
+  - sec-05-04-makarska-riviera-bis-gradac
+- id: pl-marina-ramova
+  name: Marina Ramova
+  kind: Marina
+  aliases:
+  - Krvavica
+  sections:
+  - sec-05-04-makarska-riviera-bis-gradac
+- id: pl-rt-podkapec
+  name: Rt Podkapec
+  kind: Kap
+  sections:
+  - sec-05-04-makarska-riviera-bis-gradac
+  position:
+    lat: 43.13333
+    lon: 17.28333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.23, S. 170, PDF-S. 168: 43°08''N, 17°17''E;
+      Quellenabgleich 05.12.2026'
+- id: pl-gradac
+  name: Gradac
+  kind: Hafen
+  sections:
+  - sec-05-04-makarska-riviera-bis-gradac
+  position:
+    lat: 43.1
+    lon: 17.35
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 43°06'N, 17°21'E (Minutenangabe aus der NGA-Vorlage, Übersichtspunkt, kein Navigationswegpunkt);
+      übernommen bei der Untergliederung 08.12.2026, nicht neu geprüft.
+- id: pl-hvar-insel
+  name: Hvar (Insel)
+  kind: Insel
+  sections:
+  - sec-06-01-hvar
+  position:
+    lat: 43.13333
+    lon: 17.0
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 43°08'N, 17°00'E (Minutenangabe aus der NGA-Vorlage, Übersichtspunkt, kein Navigationswegpunkt);
+      übernommen bei der Untergliederung 08.12.2026, nicht neu geprüft.
 - id: pl-rt-pelegrin
   name: Rt Pelegrin
   kind: Kap
   sections:
   - sec-06-01-hvar
-  - sec-06-02-pakleni-otoci
-  - sec-07-01-starigradski-zaljev
   position:
     lat: 43.2
     lon: 16.36667
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.21, S. 169, PDF-S. 167: 43°12''N, 16°22''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.21, S. 169, PDF-S. 167: 43°12''N, 16°22''E;
+      Quellenabgleich 05.12.2026'
+- id: pl-pakleni-otoci
+  name: Pakleni otoci
+  kind: Inselgruppe
+  sections:
+  - sec-06-02-pakleni-otoci
+  position:
+    lat: 43.16667
+    lon: 16.33333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 43°10'N, 16°20'E (Minutenangabe aus der NGA-Vorlage, Übersichtspunkt, kein Navigationswegpunkt);
+      übernommen bei der Untergliederung 08.12.2026, nicht neu geprüft.
+- id: pl-sveti-klement
+  name: Sveti Klement
+  kind: Insel
+  sections:
+  - sec-06-02-pakleni-otoci
+- id: pl-aci-marina-palmizana
+  name: ACI Marina Palmižana
+  kind: Marina
+  aliases:
+  - Palmižana
+  sections:
+  - sec-06-02-pakleni-otoci
 - id: pl-pakleni-kanal
   name: Pakleni kanal
   kind: Kanal
   sections:
   - sec-06-03-pakleni-kanal
-  - sec-06-04-luka-hvar
 - id: pl-otocic-pokonji-dol
   name: Otočić Pokonji Dol
   kind: Inselchen
@@ -140,13 +603,63 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.21, S. 169, PDF-S. 167: 43°09''N, 16°27''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.21, S. 169, PDF-S. 167: 43°09''N, 16°27''E;
+      Quellenabgleich 05.12.2026'
+- id: pl-luka-hvar
+  name: Luka Hvar
+  kind: Hafen
+  aliases:
+  - Hvar (Stadt)
+  sections:
+  - sec-06-04-luka-hvar
+  position:
+    lat: 43.16667
+    lon: 16.45
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 43°10'N, 16°27'E (Minutenangabe aus der NGA-Vorlage, Übersichtspunkt, kein Navigationswegpunkt);
+      übernommen bei der Untergliederung 08.12.2026, nicht neu geprüft.
+- id: pl-borovac
+  name: Borovac
+  kind: Ankerplatz
+  sections:
+  - sec-06-04-luka-hvar
+- id: pl-starigradski-zaljev
+  name: Starigradski zaljev
+  kind: Bucht
+  sections:
+  - sec-07-01-starigradski-zaljev
+  position:
+    lat: 43.2
+    lon: 16.55
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 43°12'N, 16°33'E (Minutenangabe aus der NGA-Vorlage, Übersichtspunkt, kein Navigationswegpunkt);
+      übernommen bei der Untergliederung 08.12.2026, nicht neu geprüft.
+- id: pl-stari-grad
+  name: Stari Grad
+  kind: Hafen
+  sections:
+  - sec-07-01-starigradski-zaljev
 - id: pl-hvarski-kanal
   name: Hvarski kanal
   kind: Kanal
   sections:
-  - sec-05-03-makarska
   - sec-07-02-hvarski-kanal
+- id: pl-vrboska
+  name: Vrboska
+  kind: Hafen
+  aliases:
+  - ACI Marina Vrboska
+  sections:
+  - sec-07-03-vrboska-und-jelsa
+- id: pl-jelsa
+  name: Jelsa
+  kind: Hafen
+  sections:
+  - sec-07-03-vrboska-und-jelsa
 - id: pl-rt-sucuraj
   name: Rt Sućuraj
   kind: Kap
@@ -158,9 +671,117 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.21, S. 169, PDF-S. 167: 43°08''N, 17°12''E; Quellenabgleich 05.12.2026'
+    note: 'NGA Pub. 132 (16. Aufl. 2020, Stand 2024) Abschn. 10.21, S. 169, PDF-S. 167: 43°08''N, 17°12''E;
+      Quellenabgleich 05.12.2026'
+- id: pl-vis-insel
+  name: Vis (Insel)
+  kind: Insel
+  sections:
+  - sec-08-01-ueberblick
+  - sec-08-04-verbote
+  position:
+    lat: 43.05
+    lon: 16.16667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 43°03'N, 16°10'E (Minutenangabe aus der NGA-Vorlage, Übersichtspunkt, kein Navigationswegpunkt);
+      übernommen bei der Untergliederung 08.12.2026, nicht neu geprüft.
+- id: pl-rt-stoncica
+  name: Rt Stončica
+  kind: Kap
+  sections:
+  - sec-08-01-ueberblick
+- id: pl-rt-stupisce
+  name: Rt Stupišće
+  kind: Kap
+  sections:
+  - sec-08-01-ueberblick
+- id: pl-komiza
+  name: Komiža
+  kind: Hafen
+  aliases:
+  - Zaliv Komiža
+  sections:
+  - sec-08-02-komiza
+- id: pl-viska-luka
+  name: Viška luka
+  kind: Bucht
+  sections:
+  - sec-08-03-viska-luka
+- id: pl-vis-stadt
+  name: Vis (Stadt)
+  kind: Hafen
+  aliases:
+  - Vis-Stadt
+  - Kut
+  sections:
+  - sec-08-03-viska-luka
+- id: pl-bisevo
+  name: Biševo
+  kind: Insel
+  sections:
+  - sec-09-01-bisevo
+  position:
+    lat: 42.96667
+    lon: 16.01667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 42°58'N, 16°01'E (Minutenangabe aus der NGA-Vorlage, Übersichtspunkt, kein Navigationswegpunkt);
+      übernommen bei der Untergliederung 08.12.2026, nicht neu geprüft.
 - id: pl-bisevski-kanal
   name: Biševski kanal
   kind: Kanal
   sections:
   - sec-09-01-bisevo
+- id: pl-modra-spilja
+  name: Modra špilja
+  kind: Grotte
+  aliases:
+  - Blaue Grotte
+  - Balun
+  sections:
+  - sec-09-01-bisevo
+- id: pl-mezuporat
+  name: Mezuporat
+  kind: Bucht und Anleger
+  sections:
+  - sec-09-01-bisevo
+- id: pl-sveti-andrija
+  name: Sveti Andrija
+  kind: Insel
+  aliases:
+  - Svetac
+  sections:
+  - sec-09-02-sveti-andrija-und-brusnik
+  position:
+    lat: 43.03333
+    lon: 15.75
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 43°02'N, 15°45'E (Minutenangabe aus der NGA-Vorlage, Übersichtspunkt, kein Navigationswegpunkt);
+      übernommen bei der Untergliederung 08.12.2026, nicht neu geprüft.
+- id: pl-otocic-brusnik
+  name: Otočić Brusnik
+  kind: Inselchen
+  aliases:
+  - Brusnik
+  sections:
+  - sec-09-02-sveti-andrija-und-brusnik
+- id: pl-otocic-jabuka
+  name: Otočić Jabuka
+  kind: Inselchen
+  aliases:
+  - Jabuka
+  sections:
+  - sec-09-03-jabuka
+  position:
+    lat: 43.1
+    lon: 15.46667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: Manuskripttext 43°06'N, 15°28'E (Minutenangabe aus der NGA-Vorlage, Übersichtspunkt, kein Navigationswegpunkt);
+      übernommen bei der Untergliederung 08.12.2026, nicht neu geprüft.

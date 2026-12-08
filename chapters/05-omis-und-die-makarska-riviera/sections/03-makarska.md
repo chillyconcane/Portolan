@@ -2,11 +2,11 @@
 id: sec-05-03-makarska
 number: '5.3'
 title: Makarska
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.3 Makarska
@@ -27,10 +27,14 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
+### Luka Makarska
+
 Die kleine Bucht Luka Makarska (43°18'N, 17°01'E) liegt am Nordostende des Hvarski kanal, 15,2 sm NW von Rt Podkapec. Rt Sveti Petar, die Westspitze der Halbinsel an ihrer Nordwestseite, trägt ein Leuchtfeuer auf einem 14 m hohen Turm; auf dem Gipfel der Halbinsel steht eine auffällige Kapelle, ihre Seiten bilden auffällige steile, rote Klippen. Der Badeort Makarska liegt an der Nordostseite der Bucht am Fuß der Berge, mit einem kleinen Hafen. Ankern vor der Hafeneinfahrt auf 40 m, Sand. Der Hafen hört nach der Vorlage UKW-Kanal 10 und 16 ab (Stand 2011). [@src-nga-pub132-2020-stand2024, Abschn. 10.23, S. 170; @src-nga-pub132-2020-stand2024, Abschn. 10.1, S. 163]
 
-Das Nordufer des Brački kanal ist kahl und öde, mit Bergen dicht hinter der Küste. Der Sveti Jure (in der Vorlage Sveti Fure), 1.762 m, 3,5 sm NNE von Makarska, ist der höchste Gipfel der Umgebung und an seinem kahlen, weißlichen Gipfel zu erkennen.
-
 **Für Yachten:** In Makarska sind die Kais mehrere hundert Meter lang, tief genug für Yachten ist aber nur der Ostteil. Man liegt längsseits oder mit dem Heck am eigenen Anker; geankert wird in der SO-Ecke auf 5 bis 8 m.
+
+### Biokovo und Bora
+
+Das Nordufer des Brački kanal ist kahl und öde, mit Bergen dicht hinter der Küste. Der Sveti Jure (in der Vorlage Sveti Fure), 1.762 m, 3,5 sm NNE von Makarska, ist der höchste Gipfel der Umgebung und an seinem kahlen, weißlichen Gipfel zu erkennen.
 
 Unter dem Biokovo fällt die Bora in schweren Böen ein. Amtliche Warnungen nennen dort Böen bis 90 kn, und in Makarska wurde am 26. Januar 1996 eine Böe von 250 km/h gemessen.

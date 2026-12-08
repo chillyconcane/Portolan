@@ -12,11 +12,11 @@ Trogir und den Trogirski kanal beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Rt Ploča bis Stari Trogir | `approved` |
-| 1.2 | Drvenik und Drvenički kanal | `approved` |
-| 1.3 | Trogirski zaljev | `approved` |
-| 1.4 | Trogir und Trogirski kanal | `approved` |
-| 1.5 | Čiovo | `approved` |
+| 1.1 | Rt Ploča bis Stari Trogir | `revision` |
+| 1.2 | Drvenik und Drvenički kanal | `revision` |
+| 1.3 | Trogirski zaljev | `revision` |
+| 1.4 | Trogir und Trogirski kanal | `revision` |
+| 1.5 | Čiovo | `revision` |
 
 ## Kapitelstatus
 

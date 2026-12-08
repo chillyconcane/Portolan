@@ -2,11 +2,11 @@
 id: sec-08-04-verbote
 number: '8.4'
 title: Verbote
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 8.4 Verbote
@@ -30,9 +30,6 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 Nach der Vorlage ist die Fahrt innerhalb von 300 m vor den offenen Küstenstrecken von Vis verboten, an denen keine Inselchen oder Anlagen liegen (Stand 2011). Mehrere Seekabel verbinden Vis mit den Nachbarinseln.
 
 **Für Yachten:** Vis war bis 1989 militärisches Sperrgebiet für Ausländer; ein heute geltendes Fahrverbot fand sich in aktuellen Quellen nicht. Vis-Stadt ist im Sommer Einklarierungshafen.
-
-- **Vis-Stadt:** Am Stadtkai am Südende der Bucht liegen auf 3 bis 4 m Muringe für 30 bis 40 Yachten mit Wasser und Strom; ruhiger ist der Kai von Kut. Östlich des Hafens liegen Bojen. Der Kai ist früh voll.
-- **Komiža:** In der Saison gibt es Plätze am Kai und Bojen in der Bucht, ohne Reservierung. Im Hafen sind es 3 bis 8 m, am Wellenbrecher 2 bis 5 m. Bei West und Südwest wird es sehr unruhig, bei starkem Wind aus diesen Richtungen ist der Hafen nicht zu halten. Vor dem Wellenbrecher liegen 25 Bojen; zwischen Ufer und Bojenfeld ist Ankern verboten.
 
 [QUELLE PRÜFEN: ob ein Fahrverbot vor den Küsten von Vis noch gilt; Ankerbuchten der Südküste]
 

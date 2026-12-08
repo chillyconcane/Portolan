@@ -2,11 +2,11 @@
 id: sec-05-04-makarska-riviera-bis-gradac
 number: '5.4'
 title: Makarska-Riviera bis Gradac
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.4 Makarska-Riviera bis Gradac
@@ -27,15 +27,25 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Von Gradac zieht die Küste nach NW, hinter ihr gebirgiges, auffälliges Gelände. Rt Podkapec (43°08'N, 17°17'E) liegt 3 sm NW von Gradac. Das Brdo Šušvid, 1.155 m, steht 1,4 sm landeinwärts 5,5 sm NW dieses Kaps; sein kegelförmiger Gipfel ist der höchste und auffälligste dieses Küstenabschnitts. [@src-nga-pub132-2020-stand2024, Abschn. 10.23, S. 170]
+### Baška Voda
 
-Der Badeort Gradac (43°06'N, 17°21'E) liegt 5 sm NW von Rt Višnjica, dem Nordeinfahrtskap der Bucht von Ploče, mit einem kleinen, von einem Wellenbrecher geschützten Hafen. Ankern dicht südlich des Orts auf 25 bis 30 m.
+**Für Yachten:** Der kleine Hafen von **Baška Voda** nimmt höchstens etwa 30 Yachten auf, meist Einheimische; die Marina Baška Voda hat rund 130 Plätze bis 24 m, UKW 17.
 
-Zwischen Rt Rat und Rt Podkapec setzt der Küstenstrom mit 0,5 kn nach NW (siehe 1.4).
+### Marina Ramova (Krvavica)
 
-**Für Yachten:** Der kleine Hafen von **Baška Voda** nimmt höchstens etwa 30 Yachten auf, meist Einheimische; die Marina Baška Voda hat rund 130 Plätze bis 24 m, UKW 17. Die **Marina Ramova** in Krvavica, 2,5 sm von Baška Voda, hat 195 Plätze. Weitere Häfen sind Tučepi, Podgora und Drvenik.
+Die **Marina Ramova** in Krvavica, 2,5 sm von Baška Voda, hat 195 Plätze. Weitere Häfen sind Tučepi, Podgora und Drvenik.
 
 [QUELLE PRÜFEN: Häfen Tučepi, Podgora, Igrane und Drvenik im Einzelnen]
+
+### Rt Podkapec
+
+Von Gradac zieht die Küste nach NW, hinter ihr gebirgiges, auffälliges Gelände. Rt Podkapec (43°08'N, 17°17'E) liegt 3 sm NW von Gradac. Das Brdo Šušvid, 1.155 m, steht 1,4 sm landeinwärts 5,5 sm NW dieses Kaps; sein kegelförmiger Gipfel ist der höchste und auffälligste dieses Küstenabschnitts. [@src-nga-pub132-2020-stand2024, Abschn. 10.23, S. 170]
+
+Zwischen Rt Rat und Rt Podkapec setzt der Küstenstrom mit 0,5 kn nach NW (siehe Grundlagenband, Strömung).
+
+### Gradac
+
+Der Badeort Gradac (43°06'N, 17°21'E) liegt 5 sm NW von Rt Višnjica, dem Nordeinfahrtskap der Bucht von Ploče, mit einem kleinen, von einem Wellenbrecher geschützten Hafen. Ankern dicht südlich des Orts auf 25 bis 30 m.
 
 ### Für die Recherche verwendete Quellen
 

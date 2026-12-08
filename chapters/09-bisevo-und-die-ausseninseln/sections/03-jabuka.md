@@ -2,11 +2,11 @@
 id: sec-09-03-jabuka
 number: '9.3'
 title: Jabuka
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 9.3 Jabuka

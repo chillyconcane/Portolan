@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Überblick
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 3.1 Überblick
@@ -31,11 +31,20 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Otočić Stipanska, 67 m hoch und mit dichtem dunkelgrünem Buschwerk bedeckt, liegt 1,4 sm westlich des Westendes von Šolta und ist die äußerste Insel einer Gruppe vor der Westseite. Bei Tag hebt sie sich durch ihren Bewuchs von den übrigen Inselchen ab.
 
-**Für Yachten:**
+[QUELLE PRÜFEN: Lage von Otočić Stipanska nach heutiger Karte; die Vorlage nennt dieselbe Koordinate wie für Rt Ražanj]
+
+### Maslinica
 
 - **Maslinica** im Westen liegt in einer V-förmigen Bucht hinter einem langen Wellenbrecher; Gäste machen am Südkai an Muringen fest. Die Marina Martinis Marchi am Hotel hat 50 Plätze bis etwa 35 m, größere Yachten liegen außen am Wellenbrecher, UKW 17, Tel. +385 21 659 093. Mit größerem Tiefgang den Platz vorher klären.
-- **Rogač** ist der Fährhafen mit Wasser an Nord- und Südkai.
-- **Nečujam** ist die größte und meistbesuchte Ankerbucht mit fünf Armen; größere Yachten ankern in der Mitte.
-- **Stomorska**, knapp 3 sm SO von Rogač, ist eine nach Norden offene Bucht mit rund 15 Plätzen und kaum Schutz bei Bora und Levante.
 
-[QUELLE PRÜFEN: Lage von Otočić Stipanska nach heutiger Karte; die Vorlage nennt dieselbe Koordinate wie für Rt Ražanj]
+### Rogač
+
+- **Rogač** ist der Fährhafen mit Wasser an Nord- und Südkai.
+
+### Nečujam
+
+- **Nečujam** ist die größte und meistbesuchte Ankerbucht mit fünf Armen; größere Yachten ankern in der Mitte.
+
+### Stomorska
+
+- **Stomorska**, knapp 3 sm SO von Rogač, ist eine nach Norden offene Bucht mit rund 15 Plätzen und kaum Schutz bei Bora und Levante.

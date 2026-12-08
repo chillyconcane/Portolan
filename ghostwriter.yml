@@ -194,6 +194,9 @@ structure:
     - id: sec-07-02-hvarski-kanal
       title: Hvarski kanal
       path: chapters/07-stari-grad-und-jelsa/sections/02-hvarski-kanal.md
+    - id: sec-07-03-vrboska-und-jelsa
+      title: Vrboska und Jelsa
+      path: chapters/07-stari-grad-und-jelsa/sections/03-vrboska-und-jelsa.md
     - id: sec-07-03-sucuraj
       title: Sućuraj
       path: chapters/07-stari-grad-und-jelsa/sections/03-sucuraj.md

@@ -2,11 +2,11 @@
 id: sec-06-01-hvar
 number: '6.1'
 title: Hvar
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 6.1 Hvar
