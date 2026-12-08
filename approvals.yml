@@ -2465,3 +2465,47 @@ entries:
   by: chillyconcane
   commit: c412dea95e8da46f034264fed51ec795d41ace3d
   note: content_sha256=5833a045b8e51a1af01e9dd0455c67cd4caf34986693133bf5f783f8187d1a5e
+- kind: image
+  id: img-04-08-murter-abschnittsuebersicht
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: chillyconcane
+  commit: 0ede758cbd25e85d90424b3a342240956f370b5e
+  note: Bildfreigabe durch Peter im Projekt-Chat (08.12.2026, „bilder alle freigeben“)
+    für die neu gezeichnete Ortsskizze; png_sha256=8cc5626c4b09b0398d8b524f1dabac0722357c17db4afe1d4d24ab0e1f0727aa
+- kind: image
+  id: img-04-01-norddalmatien-uebersicht
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: chillyconcane
+  commit: 0ede758cbd25e85d90424b3a342240956f370b5e
+  note: Bildfreigabe durch Peter im Projekt-Chat (08.12.2026, „bilder alle freigeben“)
+    für die neu gezeichnete Gebietsskizze; png_sha256=4623e964a7549b1f14c27dc13061026b83056e6adcb305c01cb30f5222064f35
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: revoked
+  at: '2026-12-08T19:20:00+00:00'
+  by: chillyconcane
+  commit: f77dd5a5e3482b780ee85c641fa9d7e97c22781a
+  note: 'Peter, Projekt-Chat 08.12.2026: Abschnitte für Bildverweise ohne Rückfrage öffnen, ergänzen und abschließen („für alle anderen, die da kommen auch“); nur Bildverweis der neuen Bandübersicht, Queue #265.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: revoked
+  at: '2026-12-08T19:20:00+00:00'
+  by: chillyconcane
+  commit: f77dd5a5e3482b780ee85c641fa9d7e97c22781a
+  note: 'Peter, Projekt-Chat 08.12.2026: Abschnitte für Bildverweise ohne Rückfrage öffnen, ergänzen und abschließen („für alle anderen, die da kommen auch“); nur Bildverweis der neuen Bandübersicht, Queue #265.'
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-08T19:20:01+00:00'
+  by: chillyconcane
+  commit: f77dd5a5e3482b780ee85c641fa9d7e97c22781a
+  note: 'Peter, Projekt-Chat 08.12.2026: Abschnitte für Bildverweise ohne Rückfrage öffnen, ergänzen und abschließen („für alle anderen, die da kommen auch“); nur Bildverweis der neuen Bandübersicht, Queue #265.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-08T19:20:01+00:00'
+  by: chillyconcane
+  commit: f77dd5a5e3482b780ee85c641fa9d7e97c22781a
+  note: content_sha256=8391fb2ff1c028baf73e5e790657c27c5cb0b1113a74d66f22d7234140e8150e
