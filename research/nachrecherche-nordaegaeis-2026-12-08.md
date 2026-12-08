@@ -34,7 +34,7 @@ Statusbegriffe: **bestätigt** (amtlich oder Erstquelle belegt), **widerlegt** (
 
 | Punkt | Status | Ergebnis |
 |---|---|---|
-| 5.1 / Grundlagen 7.3: Athos 500 m | **bestätigt, Aussage ändern** | Rechtsgrundlage ist der Ειδικός Κανονισμός Λιμένα Αγίου Όρους, Ministerialbeschluss 2133.2/40999/2019, ΦΕΚ 2131/Β/06.06.2019 (SA): Annäherung jedes Schiffs näher als 500 m an die Küste verboten, „aus jedem Grund“. Das Verbot hängt **nicht** an Frauen an Bord und gilt für Yachten. Zuständig ist das Λιμεναρχείο Αγίου Όρους in Dafni (im Behördenverzeichnis geführt). Zusätzlich Γενικός Κανονισμός Λιμένα Αγίου Όρους, ΦΕΚ 523/Β/2020 (gelesen): 5 kn im Umkreis 1 sm um den Hafen, Ankern nicht näher als 500 m an Seekabeln. Mögliche Änderung 2133.2/4866/2023 (ΦΕΚ 469/Β/2023) ungeprüft. Dafni und Ivira sind EU-Seegrenzübergänge. |
+| 5.1 / Grundlagen 7.3: Athos 500 m | **bestätigt, Aussage ändern** | Rechtsgrundlage ist der Ειδικός Κανονισμός Λιμένα Αγίου Όρους, Ministerialbeschluss 2133.2/40999/2019, ΦΕΚ 2131/Β/06.06.2019 (Pressemitteilung der Hafenbehörde Ierissos vom 12.06.2019 im Browser gelesen; Art. 2 Abs. 2, Ausnahmen Art. 2 Abs. 3, Mindestbußgeld 200 € nach Art. 7): Annäherung jedes Schiffs näher als 500 m an die Küste verboten, „aus jedem Grund“. Das Verbot hängt **nicht** an Frauen an Bord und gilt für Yachten. Zuständig ist das Λιμεναρχείο Αγίου Όρους in Dafni (im Behördenverzeichnis geführt). Zusätzlich Γενικός Κανονισμός Λιμένα Αγίου Όρους, ΦΕΚ 523/Β/2020 (gelesen): 5 kn im Umkreis 1 sm um den Hafen, Ankern nicht näher als 500 m an Seekabeln. Mögliche Änderung 2133.2/4866/2023 (ΦΕΚ 469/Β/2023) ungeprüft. Dafni und Ivira sind EU-Seegrenzübergänge. |
 | 1.1 Potidea-Kanal | **offen** | Keine amtliche Angabe zu Brückenhöhe, Tiefe, Breite; Tourismusseiten nennen 40 m Breite. |
 | 1.1 UKW Nea Moudania 12/19 | **offen** | Nicht belegt. Nea Moudania ist EU-Seegrenzübergang; Hafenbehörde „Λιμενικό Τμήμα Νέων Μουδανιών“. |
 | 2.1 Porto Carras UKW | **teilweise** | Kanal 9 in allen Hinweisquellen; Betreiberseite nicht lesbar. |
@@ -174,3 +174,13 @@ Statusbegriffe: **bestätigt** (amtlich oder Erstquelle belegt), **widerlegt** (
 2. Grundlagen 6.7 und die Einreisehinweise in Thrakien, Lesbos, Chios, Samos, Limnos und Chalkidiki an die EU-Liste 2025 angleichen.
 3. Athos-Abschnitte (Chalkidiki 5.1, Grundlagen 7.3) auf die allgemeine 500-m-Regel umstellen.
 4. Für UKW-Kanäle, Hafenordnung Thessaloniki und Gesetzestexte (e-nomothesia.gr, aade.gr) ist ein Abruf nötig, der weder aus der Cloud noch im Browser gelang; ggf. bei der Küstenwache bzw. per Download durch Peter.
+
+## Nachtrag 08.12.2026: in die Bände eingearbeitet
+
+Auf Peters Wahl hin in die offenen Pakete #1260–#1270 übernommen (nichts gemergt, nichts freigegeben):
+
+- Einreisehäfen nach EU-Liste C/2025/2756: Grundlagen 6.6/6.7 (#1260), Chalkidiki (#1267), Thrakien (#1265), Lesbos (#1268), Samos (#1270), Limnos (#1266), Pagasitikos (#1264), Thermaikos (#1261), Chios (#1269).
+- Athos 500 m für alle Fahrzeuge: Grundlagen 7.3, Chalkidiki 5.1.
+- Alonissos-Ticket seit 10/2021, 5,50 € je Person und Tag (NECCA-Portal im Browser gelesen): Grundlagen 7.2, Sporaden 4.2 (#1263).
+- Prinos wieder in Förderung: Grundlagen 7.4, Thrakien 4.2.
+- **Nicht übernommen:** Lotsenpflicht Chios. Die 150-BRZ-Grenze stammt nur aus einem Suchauszug ohne auffindbare Seite; eine amtliche Fundstelle zu Gesetz 3142/1955 wurde auch am 08.12.2026 nicht gefunden. Der Text in Chios 1.1 lässt die Frage weiter offen.
