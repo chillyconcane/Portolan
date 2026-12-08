@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Flussmündungen von Shkumbin, Seman und Vjosa, Lagune von Karavasta, Untiefen.
+Flachküste von Durrës bis zur Vjosa: Kep i Lagit, Shkumbin, Seman, Kep i Semanit, Karavasta und Vjosa.
 
 ## Ziel des Kapitels
 
@@ -12,11 +12,11 @@ Die flache Mittelküste beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Überblick | `approved` |
-| 5.2 | Vjosa | `approved` |
-| 5.3 | Kep i Semanit | `approved` |
-| 5.4 | Seman und Shkumbin | `approved` |
-| 5.5 | Kep i Lagit | `approved` |
+| 5.1 | Überblick | `revision` |
+| 5.2 | Vjosa | `revision` |
+| 5.3 | Kep i Semanit | `revision` |
+| 5.4 | Seman und Shkumbin | `revision` |
+| 5.5 | Kep i Lagit | `revision` |
 
 ## Kapitelstatus
 
@@ -24,4 +24,4 @@ Die flache Mittelküste beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

@@ -1,0 +1,270 @@
+datum: '2026-12-08'
+weg: Claude in Chrome auf Peters Gerät (Browser 1); Seiten als Text gelesen. WebFetch aus der Cloud-Umgebung nicht
+  erlaubt (Domainsperre), Websuche nur als Ergänzung zum Auffinden.
+hinweis: Erreichbarkeit und Abruf belegen keinen fachlichen Gültigkeitsstand; undatierte Seiten sind als solche
+  gekennzeichnet.
+abrufe:
+- url: https://www.rya.org.uk/boating-abroad/country-specific-advice/albania/
+  quelle: src-web-rya-albania
+  ergebnis: gelesen
+  inhalt: 'Einklarierungshäfen nach Hafenhandbüchern (Shëngjin, Durrës, Vlorë, Sarandë, Himarë nur Sommer); Agent;
+    Unterlagen und Crewliste; Q-Flagge; Navigationsgebühr und Leuchtfeuerabgabe; keine Tankstellen, Treibstoff per
+    Tankwagen; Sarandë: südliche Winde, Kreuzfahrtschiffe, 2019 etwa 50 €; Durrës: Einklarieren mit Agent unkompliziert.'
+  abschnitte: 1.1, 2.3, 4.2, 6.2, 8.3, 9.3
+- url: https://dpdetare.gov.al/kapitenerite-e-porteve-dhe-kontrolli-shteteror-portual/
+  quelle: src-web-dpdetare-kapitenerite
+  ergebnis: gelesen
+  inhalt: Zuständigkeitsgrenzen der Hafenkapitanate; Unterseiten /kapiteneria-e-portit-shengjin/, /-durres/, /-vlore/,
+    /-sarande/ mit Funktionsadressen. Für Sarandë nur eine persönliche Adresse genannt, nicht übernommen.
+  abschnitte: 1.1, 2.3, 4.2, 5.4, 6.2, 8.2, 8.3, 9.3, 9.4
+- url: https://sarandaport.al/sherbimet-portuale/tarifat-portuale/
+  quelle: src-web-sarandaport
+  ergebnis: gelesen
+  inhalt: Liegegebühren ausländischer Fahrzeuge (<100 BRZ 10 €/Tag, >100 BRZ 0,07 €/BRZ), Liegen nach gewerblicher
+    Tätigkeit 3 €/m/Tag, Strom 0,15 €/kWh, Wasser 1,5 €/m³; Rechtsgrundlagen 2023.
+  abschnitte: '9.3'
+- url: https://sarandaport.al/sherbimet-portuale/operatoret-portuale/
+  quelle: src-web-sarandaport
+  ergebnis: gelesen
+  inhalt: Liste zugelassener Hafenagenturen; keine Namen ins Buch übernommen.
+  abschnitte: '9.3'
+- url: https://sarandaport.al/kontakt/
+  quelle: src-web-sarandaport
+  ergebnis: gelesen
+  inhalt: Telefon und Funktionsadresse der Hafenverwaltung.
+  abschnitte: '9.3'
+- url: https://sarandaport.al/
+  quelle: src-web-sarandaport
+  ergebnis: leer
+  inhalt: Startseite lieferte im Browser keinen auswertbaren Text; Unterseiten verwendet.
+  abschnitte: —
+- url: https://portishengjin.al
+  quelle: src-web-portishengjin
+  ergebnis: gelesen
+  inhalt: Kontakt und Bürozeiten; Tarif-PDF 2022 nicht ausgewertet.
+  abschnitte: '2.3'
+- url: https://www.durresport.al
+  quelle: src-web-durresport
+  ergebnis: gelesen
+  inhalt: Memorandum vom 10.08.2022 zu „Durres Yachts and Marina“ (Eagle Hills); Güterumschlag nach Porto Romano;
+    Umbau des Stadthafens zur Marina. Genaue Unterseiten-URL nicht protokolliert; Nachabruf am 08.12.2026 lieferte
+    keinen Seiteninhalt.
+  abschnitte: 3.4, 4.2
+- url: https://marinaorikum.com
+  quelle: src-web-marinaorikum
+  ergebnis: gelesen
+  inhalt: Mehr als 600 Liegeplätze, Wachdienst, Liegeplatzpakete, Hilfe an der Tankstelle, offizieller Einreisehafen
+    mit Unterstützung bei Zoll und Einreise, Ausrüster und örtliche Werkstatt, Zolllager; Telefon und E-Mail. Keine
+    Tiefen, kein UKW-Kanal, keine Position.
+  abschnitte: '6.3'
+- url: https://www.d-marin.com/en/marinas/vlora
+  quelle: src-web-dmarin-vlora
+  ergebnis: gelesen
+  inhalt: Marina Vlorë im Bau, „coming soon SUMMER 2028“, 438 Liegeplätze bis 50 m, Tankstelle, UKW noch nicht festgelegt.
+  abschnitte: '6.2'
+- url: https://akzm.net/parku-kombetar-detar-karaburun-sazan/
+  quelle: src-web-akzm
+  ergebnis: gelesen
+  inhalt: Meeresnationalpark Kat. II, Ministerratsbeschluss Nr. 59 vom 26.01.2022, 12.437,7 ha, Streifen von 1 sm
+    von Kepi i Shën Vasilit bis Faqja e Langadhës und um Sazan; Gipfelhöhe Sazan 345 m (Seehandbuch 331 m).
+  abschnitte: 7.1, 7.2
+- url: https://akzm.net/parku-kombetar-butrint/
+  quelle: src-web-akzm
+  ergebnis: gelesen
+  inhalt: Nationalpark Butrint, Beschluss Nr. 59/2022, 8.622,2 ha; Butrint- und Rrëza-See als besonders geschütztes
+    Gebiet nach dem Barcelona-Übereinkommen; UNESCO seit 1999; Inseln von Ksamil und Inselchen bei Kep i Stilo genannt.
+  abschnitte: '9.4'
+- url: https://akzm.net/parku-kombetar-divjake-karavasta/
+  quelle: src-web-akzm
+  ergebnis: leer
+  inhalt: Seite ohne auswertbaren Text; Schutzgebietsregeln Divjakë-Karavasta offen.
+  abschnitte: '5.4'
+- url: https://akzm.net/peisazh-natyror-i-menaxhuar-vjose-narte/
+  quelle: src-web-akzm
+  ergebnis: gelesen
+  inhalt: Schutzlandschaft Vjosë-Nartë, 194,12 km².
+  abschnitte: '5.2'
+- url: https://mjedisi.gov.al/newsroom/instalohen-5-bova-ankoruese-ne-parkun-detar-karaburun-sazan/
+  quelle: src-web-mjedisi-bova
+  ergebnis: gelesen
+  inhalt: Fünf Festmachebojen als Versuch im Meeresnationalpark für Ausflugsboote und private Yachten; undatiert.
+  abschnitte: '7.1'
+- url: https://mjedisi.gov.al/newsroom/klosi-50-bova-per-ankorimin-e-mjeteve-lundruese-ne-rivieren-shqiptare/
+  quelle: src-web-mjedisi-bova
+  ergebnis: gelesen
+  inhalt: Beginn des Auslegens von 50 Bojen vom Nationalpark Sazan-Karaburun entlang der Riviera bis Sarandë; undatiert.
+  abschnitte: '7.1'
+- url: https://www.visitsaranda.net/business/port-of-himara/
+  quelle: src-web-visitsaranda-himara
+  ergebnis: gelesen
+  inhalt: Hafen Himarë am Nordende des Strands von Spile, Zollstelle, Fähre nach Korfu Juni bis September. Reiseportal,
+    nicht amtlich.
+  abschnitte: '8.3'
+- url: https://www.cruiserswiki.org
+  quelle: —
+  ergebnis: gesperrt
+  inhalt: Bot-Sicherheitsprüfung; nicht umgangen, keine Inhalte verwendet.
+  abschnitte: 6.3, 8.3
+- url: https://www.rya.org.uk/knowledge/cruising/destinations/albania
+  quelle: —
+  ergebnis: '404'
+  inhalt: Geratene URL ohne Inhalt; richtige Seite über Websuche ermittelt.
+  abschnitte: —
+# Nachrecherche wesentliche Befunde (08.12.2026, zweiter Durchgang, Claude in Chrome)
+- url: https://portishengjin.al/sherbime/tarifat
+  quelle: src-web-portishengjin
+  ergebnis: gelesen
+  inhalt: 'Tarif-PDFs „Fees Port 2022“ und „Tarifat Portuale“ (gehostet unter portidetarshengjin.duckdns.org/uploads/)
+    im Browser ausgewertet: Kategorie „RO/RO passenger ships, sports, yachts etc.“ in der Liegegebühr nach GT; keine
+    eigenen Yachtliegeplätze; keine Lotsentarife.'
+  abschnitte: '2.3'
+- url: https://qbz.gov.al/eli/ligj/2020/04/23/43
+  quelle: src-law-al-43-2020
+  ergebnis: gelesen
+  inhalt: Gesetz 43/2020, konsolidierte Fassung; Art. 2, 13, 15. SHA-256 der PDF gegen die Angabe auf qbz.gov.al
+    geprüft (gleich). Inhaltsgleich mit der konsolidierten Fassung auf dpdetare.gov.al (Legjislacion Kombetar).
+  abschnitte: '1.1'
+- url: https://dpdetare.gov.al/vendime-te-km-dhe-udhezimet-urdherat/
+  quelle: src-reg-al-pilotim-2024
+  ergebnis: gelesen
+  inhalt: 'Lotsenverordnung (Anordnung Nr. 82/2024, Fassung Fletorja Zyrtare 75/2024) Art. 3–5: Vergnügungsfahrzeuge
+    bis 30 m befreit, Meldung an die Seeverkehrsüberwachung. Außerdem gelesen: Anordnung Nr. 320/2024 (Nationales Single
+    Window; Yachten von einzelnen Meldepflichten ausgenommen, nicht in den Text übernommen). Suchfunktion der Seite
+    lieferte eine Sicherheitsfehlerseite; nicht umgangen.'
+  abschnitte: 1.1, 2.3, 4.2, 6.2, 9.3
+- url: https://qbz.gov.al/eli/urdher/2024/04/22/82
+  quelle: src-reg-al-pilotim-2024
+  ergebnis: gelesen
+  inhalt: Metadaten und SHA-256 der amtlichen Fassung.
+  abschnitte: 1.1
+- url: https://durresport.al/libri-tarifave-apd/
+  quelle: src-web-apd-tarifat-2021
+  ergebnis: gelesen
+  inhalt: 'Tarif 2021 (Udhëzim 4/2021): Yachten und Segelfahrzeuge von der Hafen- und Kanalgebühr befreit; Liegegebühr
+    ohne Yachtklasse. Startseite verlinkt „Durrës Yachts & Marina“.'
+  abschnitte: '4.2'
+- url: https://www.durresyachtsmarina.com/
+  quelle: src-web-durresyachtsmarina
+  ergebnis: gelesen
+  inhalt: Marina und Yachtclub als geplant beschrieben, ohne Termin. Cookie-Hinweis nicht bestätigt.
+  abschnitte: '4.2'
+- url: https://sarandaport.al/sherbimet-portuale/sherbime-portuale/
+  quelle: src-web-sarandaport
+  ergebnis: leer
+  inhalt: Seiten „Shërbime portuale“ und „Projekte“ ohne Inhalt; keine Angaben zu Yachtliegeplätzen.
+  abschnitte: '9.3'
+- url: https://marinaorikum.com
+  quelle: src-web-marinaorikum
+  ergebnis: gelesen
+  inhalt: Erneut geprüft, weiter keine Angaben zu UKW, Tiefen und Plätzen.
+  abschnitte: '6.3'
+- url: https://akzm.gov.al/parku-kombetar-karaburun-sazan/
+  quelle: src-web-akzm-gov-karaburun
+  ergebnis: gelesen
+  inhalt: Lage und Ausdehnung des Meeresnationalparks, Beschluss 59/2022; keine Regeln für Sportboote.
+  abschnitte: '7.1'
+- url: https://www.konsultimipublik.gov.al/Konsultime/Detaje/371
+  quelle: src-doc-konsultim-371-karaburun
+  ergebnis: gelesen
+  inhalt: Entwurf 2021 mit drei Zonen und Tätigkeitsregeln (Kernzone 2.229,59 ha mit Verbot von Befahren und Ankern).
+  abschnitte: '7.1'
+- url: https://qbz.gov.al/eli/vendim/2022/01/26/59
+  quelle: src-vkm-al-59-2022
+  ergebnis: gelesen
+  inhalt: Beschluss 59/2022, Pkt. 9 (Fläche Karaburun-Sazan); keine Zonenregeln.
+  abschnitte: '7.1'
+- url: https://files.acquia.undp.org/public/migration/al/Plani-menaxhimit-shqip-anglisht.pdf
+  quelle: —
+  ergebnis: nicht ausgewertet
+  inhalt: Verwaltungsplan Karaburun-Sazan (2015, 12 MB); Textebene im Browser nicht auslesbar. Befund b-008.
+  abschnitte: '7.1'
+- url: https://skipper.adac.de/marina/orikum-marina-orikum
+  quelle: src-web-adac-skipper-orikum
+  ergebnis: gelesen
+  inhalt: Auf Hinweis von Peter. Max. 30 m, Tiefgang 3,5 m, Funkkanal 15.
+  abschnitte: '6.3'
+- url: https://www.navily.com/de/port/marina-orikum/1247
+  quelle: src-web-navily-orikum
+  ergebnis: gelesen
+  inhalt: Auf Hinweis von Peter. Position, UKW 15, 600 Plätze, 3,5 m, 30 m; Reservierungsempfehlung aus einer Bewertung.
+  abschnitte: '6.3'
+- url: https://www.harbourmaps.com/
+  quelle: —
+  ergebnis: Anmeldung erforderlich
+  inhalt: Auf Hinweis von Peter. Karten nur nach Anmeldung; nicht angemeldet, keine Inhalte gelesen.
+  abschnitte: —
+- url: https://boatzip.com/
+  quelle: —
+  ergebnis: nicht einschlägig
+  inhalt: Auf Hinweis von Peter. Bootsmarktplatz mit Verkaufsanzeigen und Branchennachrichten; keine Hafen- oder Liegeplatzangaben
+    zu Albanien gefunden.
+  abschnitte: —
+- url: https://boatzip.com/worldwide-ports.php?country=2
+  quelle: —
+  ergebnis: gelesen
+  inhalt: 'Auf Hinweis von Peter (Einzelseite Himarë, id=53). Hafenverzeichnis mit allgemeinem Beschreibungstext, Telefon,
+    UKW-Kanal und Koordinaten je Hafen, ohne Tiefen, Liegeplatzzahlen oder Stand. Himarë: nur allgemeine Beschreibung,
+    UKW 16, Ortskoordinate. Marina Orikum: UKW 15 und 40.34031, 19.47255, passend zu Navily. Offensichtliche Fehler
+    im Verzeichnis (u. a. „Marina di Bajram Curri“ im Binnenland), daher nichts in den Lesetext übernommen; nur als
+    Bestätigung der Orikum-Position im Ortsregister vermerkt.'
+  abschnitte: 6.3, 8.3
+- url: https://bregdeti.gov.al/wp-content/uploads/2023/07/Sazani-island-management-plan-130115.pdf
+  quelle: src-doc-sazan-managementplan-2015
+  ergebnis: gelesen
+  inhalt: Auf Hinweis von Peter. PDF (100 S.) im Browser entpackt und durchsucht; Zugangsregeln und Munition (S. 37, 38, 43); keine Seeregeln.
+  abschnitte: '7.2'
+- url: https://skipper.adac.de/revier/revier-albanien
+  quelle: src-web-adac-skipper-revier-albanien
+  ergebnis: gelesen
+  inhalt: Auf Hinweis von Peter. Einklarierungshäfen, Unterlagen, Abstände zu Badezonen.
+  abschnitte: '1.1'
+- url: https://www.noforeignland.com/guides/countries/al
+  quelle: src-web-noforeignland-albania
+  ergebnis: gelesen
+  inhalt: Auf Hinweis von Peter. Länderführer Stand 06.06.2026 mit Bewertungszusammenfassungen.
+  abschnitte: 1.1, 4.2, 6.2, 6.3, 8.2, 9.3, 9.4
+- url: https://www.rya.org.uk/boating-abroad/country-specific-advice/albania/
+  quelle: src-web-rya-albania
+  ergebnis: gelesen
+  inhalt: Erneut gelesen; deckt sich mit 1.1 (fünf Einreisehäfen nach Hafenhandbüchern, Agent, Unterlagen, Treibstoff).
+  abschnitte: '1.1'
+- url: https://www.dsv.org/downloads/revierinformation-albanien/
+  quelle: src-web-dsv-revierinfo-albanien
+  ergebnis: gelesen
+  inhalt: Auf Hinweis von Peter. PDF (10 S., Stand März 2026) im Browser entpackt.
+  abschnitte: 1.1, 7.2
+- url: https://www.blauwasser.de/reviere/segeln-albanien-revierinformation
+  quelle: src-web-blauwasser-albanien
+  ergebnis: gelesen
+  inhalt: Auf Hinweis von Peter. Bericht 10.10.2025, geändert 19.10.2026.
+  abschnitte: 1.1, 3.3, 4.2, 6.3, 7.2, 8.2, 9.4
+- url: https://thevanabondtales.com/harbors-anchorages-marinas-in-albania/
+  quelle: src-web-vanabondtales-albania
+  ergebnis: gelesen
+  inhalt: Auf Hinweis von Peter. Seglerbericht 2023, aktualisiert 18.11.2024.
+  abschnitte: 1.1, 2.3, 6.2, 9.3
+- url: https://www.euronews.com/2026/06/08/what-is-kushner-island-and-why-are-albanians-protesting-about-it
+  quelle: src-news-euronews-sazan-2026
+  ergebnis: gelesen
+  inhalt: Auf Hinweis von Peter (Thema Sazan). Projektinhalt mit Marina.
+  abschnitte: '7.2'
+- url: https://www.timesofisrael.com/thousands-protest-in-albania-against-jared-kushner-linked-resort-project/
+  quelle: src-news-afp-zvernec-2026
+  ergebnis: gelesen
+  inhalt: Auf Hinweis von Peter (Thema Zvërnec). AFP-Meldung vom 03.06.2026.
+  abschnitte: 5.2, 7.2
+- url: https://www.euronatur.org/unsere-themen/aktuell/illegale-bauarbeiten-bedrohen-schutzgebiet-vjosa-narta
+  quelle: src-web-euronatur-vjosa-narta-2026
+  ergebnis: gelesen
+  inhalt: Auf Hinweis von Peter. Pressemitteilung 11.05.2026.
+  abschnitte: '5.2'
+- url: https://www.tagesschau.de/ausland/europa/proteste-albanien-luxusresort-100.html
+  quelle: —
+  ergebnis: gelesen
+  inhalt: Auf Hinweis von Peter. Deckt sich mit Euronews und AFP; im Text nicht eigens zitiert.
+  abschnitte: —
+- url: https://albanien.ch/forum/p3/viewtopic.php?t=16878
+  quelle: src-web-albanien-ch-forum-sperrgebiete
+  ergebnis: gelesen
+  inhalt: Auf Hinweis von Peter. Forumsthread, überwiegend Landgebiete; Munitionsreste 2014, Porto Palermo 2022.
+  abschnitte: '8.2'

@@ -4,14 +4,17 @@ project:
   title_short: Albanien
   working_title: Albanien
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 8 des Quellbands buch/adria.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: 'Revierband der Serie Adria: Albanien.'
+  description: Die albanische Küste von der Bojana an der Grenze zu Montenegro über Shëngjin,
+    Durrës, Vlorë, Sazan und Karaburun und die Riviera bis Sarandë, Ksamil und Butrint an der
+    Grenze zu Griechenland. Eigenständige Revierbeschreibung mit Ortsgliederung, Einreise und
+    Zuständigkeiten, Skizzen und interner Belegführung; variable Angaben mit ausgewiesenen Prüfgrenzen.
   target_audience: 'Skipper, die einen Törn an der Ostküste der Adria selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
-  status: concept
+  status: draft
   current_edition: 0
 ai_settings:
   hallucination_policy: strict
@@ -84,10 +87,10 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-bojana
-      title: Bojana
+      title: Gebrauch, Einreise und Bojana
       path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
     - id: sec-01-02-hrid-deran-und-die-kueste-bis-ulcinj
-      title: Hrid Deran und die Küste bis Ulcinj
+      title: Hrid Deran und die Ansteuerung von Norden
       path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/02-hrid-deran-und-die-kueste-bis-ulcinj.md
     - id: sec-01-03-kuestenstrom
       title: Küstenstrom
@@ -121,7 +124,7 @@ structure:
       title: Kep i Palit
       path: chapters/03-kap-rodon-und-die-bucht-von-lalzi/sections/03-kep-i-palit.md
     - id: sec-03-04-kueste-bis-durres
-      title: Küste bis Durrës
+      title: Kep i Palit bis Durrës
       path: chapters/03-kap-rodon-und-die-bucht-von-lalzi/sections/04-kueste-bis-durres.md
   - id: ch-04-durres
     title: Durrës
@@ -135,7 +138,7 @@ structure:
       title: Durrës
       path: chapters/04-durres/sections/02-durres.md
     - id: sec-04-03-warnungen-der-vorlage
-      title: Warnungen der Vorlage
+      title: Gefahren in der Zufahrt nach Durrës
       path: chapters/04-durres/sections/03-warnungen-der-vorlage.md
   - id: ch-05-von-durres-bis-zur-vjosa
     title: Von Durrës bis zur Vjosa
@@ -169,7 +172,7 @@ structure:
       title: Vlorë
       path: chapters/06-vlore/sections/02-vlore.md
     - id: sec-06-03-warnungen-der-vorlage
-      title: Warnungen der Vorlage
+      title: Orikum, Pasha Liman und Gjiri i Dukatit
       path: chapters/06-vlore/sections/03-warnungen-der-vorlage.md
   - id: ch-07-sazan-und-karaburun
     title: Sazan und Karaburun
@@ -194,7 +197,7 @@ structure:
       title: Porto Palermo
       path: chapters/08-die-albanische-riviera/sections/02-porto-palermo.md
     - id: sec-08-03-gryk-e-spiles
-      title: Gryk e Spiles
+      title: Himarë und Gryk e Spiles
       path: chapters/08-die-albanische-riviera/sections/03-gryk-e-spiles.md
     - id: sec-08-04-rruge-e-bardhe
       title: Rrugë e Bardhë
@@ -208,14 +211,17 @@ structure:
     status: in_progress
     sections:
     - id: sec-09-01-ueberblick
-      title: Überblick
+      title: Straße von Korfu und Ansteuerung
       path: chapters/09-sarande/sections/01-ueberblick.md
     - id: sec-09-02-kep-i-kefali
       title: Kep i Kefali
       path: chapters/09-sarande/sections/02-kep-i-kefali.md
     - id: sec-09-03-gji-i-sarandes
-      title: Gji i Sarandës
+      title: Sarandë und Gji i Sarandës
       path: chapters/09-sarande/sections/03-gji-i-sarandes.md
+    - id: sec-09-04-ksamil-und-butrint
+      title: Ksamil und Butrint
+      path: chapters/09-sarande/sections/04-ksamil-und-butrint.md
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
@@ -227,9 +233,10 @@ style:
   features:
   - Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten
   - Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend
-  - Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen
   - Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben
   - keine touristischen Werbeformeln, keine Anekdoten
+  - Eigenständige Herausgebersprache; genau ein Quellenverzeichnis am Buchende, interne Belegführung in research/.
+  - 'Gemeinsame Regeln: site/PORTOLAN-REDAKTIONSREGELN.md. Redaktionsstand nur im belegten fachlichen Umfang ausweisen.'
   source: festgelegt im Einstiegsdialog am 26.11.2026
 ai_disclosure:
   mode: functions
@@ -237,7 +244,10 @@ ai_disclosure:
 public:
   show: true
 sources:
+  enabled: true
   bibliography:
+    enabled: true
+    scope: all
     title: Für die Recherche verwendete Quellen
 cover:
   image: cover/front.png

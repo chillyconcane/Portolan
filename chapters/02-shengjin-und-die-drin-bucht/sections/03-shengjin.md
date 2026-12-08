@@ -2,22 +2,22 @@
 id: sec-02-03-shengjin
 number: '2.3'
 title: Shëngjin
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 2.3 Shëngjin
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Shëngjin als nördlichster Einklarierungshafen: Fahrwasser, Hafen, Behörden und Ankerplatz.
 
 ## Kurzbeschreibung
 
-Shëngjin als Einklarierungshafen, Drin-Bucht, Lezhë.
+Betonntes Fahrwasser mit Richtfeuer, Hafen und Molen, Lotsenpflicht, Hafenkapitanat, Ankerplatz, Wrack vor der Einfahrt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,18 +25,28 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Keine eindeutige Quellzuordnung in Pub. 131/132 gefunden; Abschnitt ist allgemein oder stützt sich auf andere Quellen. Zahlen, Wind- und Funkangaben: 9 von 9 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
 
+**Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 8.27–8.32 und 9.1–9.13, PDF-S. 143–152, elektronisch gelesen) und mit NGA Pub. 113, Ausgabe November 2025, Nr. 14272–14374. Behörden- und Betreiberseiten am 08.12.2026 im Browser gelesen (research/abrufe-2026-12-08.yml). Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-albanien-2026-12-08.yml. Keine Freigabe.
+
+**Feuerabgleich 08.12.2026:** Hafenfeuer Nr. 14280, 14284 und 14288 gegen Pub. 113, November 2025.
+
+**Nachrecherche 08.12.2026:** Hafentarif 2022 der Hafengesellschaft (englische und albanische Fassung) gelesen; Lotsenpflicht nach Anordnung Nr. 82/2024 (b-003, b-005). Revierquellen nach Hinweis von Peter (08.12.2026) im Browser gelesen: DSV-Revierinfo (März 2026), Blauwasser (Oktober 2025), noforeignland (Juni 2026), Seglerbericht Vanabond Tales (2024), Sazan-Verwaltungsplan der Küstenagentur (2015), Euronews, AFP, EuroNatur; als Verzeichnis- oder Berichtsangaben eingearbeitet.
+
 ## Manuskript
 
-Die kleine Stadt Shëngjin (41°49'N, 19°36'E) liegt an der Westseite einer kleinen Bucht östlich des Kaps. Der kleine Hafen hat bis 6,5 m Tiefe und wird von Küstenschiffen genutzt; ein 60 m langer Steg hat 1,8 bis 5,5 m.
+### Ansteuerung und Fahrwasser
 
-- Flache Bänke von beiden Seiten der Bucht versperren die Einfahrt; ein enges, betonntes Fahrwasser mit befeuerten Richtbaken führt hinein.
-- Am Hafenende, 0,7 sm NO des Kaps, steht ein auffälliges weißes Kreuz auf einer Steinpyramide.
-- Ankern etwa 1,3 sm SSW von Kep i Shëngjinit auf 20 bis 22 m, Sand und Schlick.
-- 0,8 sm westlich der Hafeneinfahrt soll ein gefährliches Wrack liegen.
-- Lotsenpflicht, Lotse nur bei Tag, nach der Vorlage über UKW-Kanal 16 oder 71 (Stand 2011).
+Die kleine Stadt Shëngjin (41°49'N, 19°36'E) liegt an der Westseite einer kleinen Bucht östlich von Kep i Shëngjinit. Flache Bänke von beiden Seiten der Bucht versperren die Einfahrt; ein enges, betonntes Fahrwasser führt hinein. Von der Richtfeuerlinie ist nur noch das Oberfeuer verzeichnet (Fl.R 5s, 15 m, 5 sm), 75 m in 002° hinter dem früheren Unterfeuer; die Linie nur mit aktueller Seekarte benutzen. Am Kopf der Südmole steht ein Feuer Fl.R 5s, 11 m, 4 sm, am Kopf der Ostmole Fl.G 5s, 6 m, 4 sm.
 
-[QUELLE PRÜFEN: Shëngjin als Einklarierungshafen für Yachten, Liegeplätze, Lezhë]
+Etwa 0,8 sm westlich der Hafeneinfahrt soll ein gefährliches Wrack liegen. Am Hafenende, 0,7 sm NO des Kaps, steht ein auffälliges weißes Kreuz auf einer Steinpyramide.
 
-### Für die Recherche verwendete Quellen
+### Hafen
 
-- NGA, Pub. 132 (2011), 9.1, 9.10 und 9.11.
+Der kleine Hafen hat bis 6,5 m Tiefe und wird von Küstenschiffen genutzt; ein 60 m langer Anleger hat 1,8 bis 5,5 m. Betreiber ist die Hafengesellschaft Porti Detar Shëngjin (Büro montags bis freitags 8 bis 16 Uhr, info@portidetarshengjin.al); ihr Tarif von 2022 berechnet Yachten wie Ro-Ro- und Passagierschiffe nach der Bruttoraumzahl. Eigene Liegeplätze für Gastyachten nennt sie nicht; einen Platz über den Agenten anfragen.
+
+### Einklarieren und Lotsen
+
+Shëngjin ist Einklarierungshafen (siehe 1.1). Zuständig ist das Hafenkapitanat Shëngjin (kapiteneria.shengjin@dpdetare.gov.al). Für den Hafen besteht Lotsenpflicht; Lotsen gibt es nur bei Tag, erreichbar über UKW-Kanal 16 oder 71; der Lotse steigt bei 41°48'N, 19°35'E über. Vergnügungsfahrzeuge bis 30 m sind befreit, melden ihre Bewegungen aber der Seeverkehrsüberwachung (siehe 1.1). Den Hafenkapitän ruft man nach Seglerberichten auf UKW-Kanal 12.
+
+### Ankerplatz
+
+Etwa 1,3 sm SSW von Kep i Shëngjinit ankert man auf 20 bis 22 m, Sand und Schlick.

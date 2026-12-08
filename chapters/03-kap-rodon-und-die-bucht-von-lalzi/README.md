@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Kep i Rodonit, Gji i Lalzit, Ankerplätze, Kep i Palit.
+Kep i Rodonit, Gji i Lalzit, Kep i Palit und die Küste bis Durrës.
 
 ## Ziel des Kapitels
 
@@ -12,10 +12,10 @@ Die Küste zwischen Shëngjin und Durrës beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Kep i Rodonit | `approved` |
-| 3.2 | Gji i Lalzit | `approved` |
-| 3.3 | Kep i Palit | `approved` |
-| 3.4 | Küste bis Durrës | `approved` |
+| 3.1 | Kep i Rodonit | `revision` |
+| 3.2 | Gji i Lalzit | `revision` |
+| 3.3 | Kep i Palit | `revision` |
+| 3.4 | Kep i Palit bis Durrës | `revision` |
 
 ## Kapitelstatus
 
@@ -23,4 +23,4 @@ Die Küste zwischen Shëngjin und Durrës beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

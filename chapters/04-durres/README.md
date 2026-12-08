@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Ansteuerung, Handelshafen, Liegeplätze für Yachten, Gji i Durrësit.
+Bucht von Durrës, Hafen Durrës mit Lotsen, Funk und Einklarieren, Gefahren in der Zufahrt.
 
 ## Ziel des Kapitels
 
@@ -12,9 +12,9 @@ Den größten Hafen Albaniens beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Gji i Durrësit | `approved` |
-| 4.2 | Durrës | `approved` |
-| 4.3 | Warnungen der Vorlage | `approved` |
+| 4.1 | Gji i Durrësit | `revision` |
+| 4.2 | Durrës | `revision` |
+| 4.3 | Gefahren in der Zufahrt nach Durrës | `revision` |
 
 ## Kapitelstatus
 
@@ -22,4 +22,4 @@ Den größten Hafen Albaniens beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

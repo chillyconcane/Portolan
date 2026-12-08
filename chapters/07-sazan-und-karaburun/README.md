@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Ishulli i Sazanit, Kep i Gjuhëzës, Meeresschutzgebiet, Ankerbuchten.
+Halbinsel Karaburun und Insel Sazan mit dem Meeresnationalpark Karaburun-Sazan.
 
 ## Ziel des Kapitels
 
@@ -12,8 +12,8 @@ Die Insel Sazan und die Halbinsel Karaburun beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 7.1 | Karaburun | `approved` |
-| 7.2 | Sazan | `approved` |
+| 7.1 | Karaburun | `revision` |
+| 7.2 | Sazan | `revision` |
 
 ## Kapitelstatus
 
@@ -21,4 +21,4 @@ Die Insel Sazan und die Halbinsel Karaburun beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

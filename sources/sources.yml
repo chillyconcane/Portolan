@@ -1,20 +1,5 @@
+# Quellenverzeichnis des Bands (CSL-YAML). Überarbeitet 08.12.2026: Pub. 131 entfernt (deckt das Revier nicht ab), Feuerverzeichnis, Gesetz und Behörden-/Betreiberseiten ergänzt.
 references:
-- id: src-nga-pub131-2025
-  type: book
-  title: Sailing Directions (Enroute) Western Mediterranean, Pub. 131
-  author:
-  - literal: National Geospatial-Intelligence Agency
-  edition: '19'
-  issued:
-    date-parts:
-    - - 2025
-  publisher: National Geospatial-Intelligence Agency
-  publisher-place: Springfield, Virginia
-  URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
-  gw:
-    kind: book
-    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
 - id: src-nga-pub132-2020-stand2024
   type: book
   title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132
@@ -27,7 +12,586 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024. Dateiname enthält 2020; tatsächlicher Berichtigungsstand ist 2024. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  note: 16. Auflage 2020; PDF laut Preface berichtigt bis 6. April 2024 einschließlich Notice to Mariners 14/2024.
+    Für diesen Band Abschn. 8.27–8.32 und 9.1–9.13 (PDF-S. 143–152) am 8. Dezember 2026 elektronisch gelesen (Textebene,
+    SHA-256 beginnt mit aac71644e35d).
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub113-2025-11
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean
+    Sea, Black Sea and Azovskoye More'
+  author: &id001
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+      - 11
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/Publications/NGALOL
+  note: Ausgabe November 2025; Feuer Nr. 14272 bis 14374 am 8. Dezember 2026 elektronisch abgeglichen (SHA-256 beginnt
+    mit 90816c796bb5).
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub113-2011
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean
+    Sea, Black Sea and Azovskoye More'
+  author: *id001
+  issued:
+    date-parts:
+    - - 2011
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Bethesda, Maryland
+  URL: https://msi.nga.mil/Publications/NGALOL
+  note: Ausgabe 2011; nur als Vergleichsstand zur Ausgabe November 2025 (Feuer Nr. 14272 bis 14374), keine Angabe
+    im Lesetext.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-law-al-127-2020
+  type: legislation
+  title: Ligj Nr. 127/2020 „Për regjistrimin, mënyrën e përdorimit dhe kontrollin e mjeteve lundruese turistike
+    dhe të argëtimit“
+  authority: Kuvendi i Republikës së Shqipërisë
+  issued:
+    date-parts:
+    - - 2020
+      - 10
+      - 15
+  URL: https://qbz.gov.al/eli/ligj/2020/10/15/127
+  note: Fletorja Zyrtare Nr. 197/2020, akt https://qbz.gov.al/akt/60253. Art. 1–2 (Geltungsbereich) und Art. 11
+    (Meldung bei Ankunft, Registrierung nach 18 Monaten) aus der Nachlese amtlicher Quellen vom 08.12.2026 im Grundlagenband
+    übernommen (Volltext dort gelesen); in diesem Band nicht erneut gelesen.
+  gw:
+    kind: norm
+    eli: https://qbz.gov.al/eli/ligj/2020/10/15/127
+    license: Amtliches Werk der Republik Albanien
+    attribution: 'Quelle: Qendra e Botimeve Zyrtare (QBZ)'
+    show_url: true
+    snapshot: sha256:3cd6cd9de219026a9d5356c217b7f876cbdd17891961aecd8d7bd2b25702b37b
+    origin:
+      book: buch/das-revier-im-ueberblick
+      ref: research/browser-nachlese-amtliche-quellen-2026-12-08.md
+    version_date: '2020-10-15'
+- id: src-web-dpdetare-kapitenerite
+  type: webpage
+  title: Kapiteneritë e Porteve dhe Kontrolli Shtetëror Portual
+  author:
+  - literal: Drejtoria e Përgjithshme Detare
+  URL: https://dpdetare.gov.al/kapitenerite-e-porteve-dhe-kontrolli-shteteror-portual/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Albanische Seeverwaltung; Zuständigkeitsbereiche der Hafenkapitanate Shëngjin, Durrës, Vlorë und Sarandë
+    mit Unterseiten je Kapitanat.
+  gw:
+    kind: web
+- id: src-web-sarandaport
+  type: webpage
+  title: 'Porti Detar Sarandë: Tarifat portuale, Operatorët portualë, Kontakt'
+  author:
+  - literal: Porti Detar Sarandë
+  URL: https://sarandaport.al/sherbimet-portuale/tarifat-portuale/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Hafentarife nach Beschluss Nr. 12 vom 06.09.2023 und Anordnung Nr. 142 vom 29.12.2023; Liste der zugelassenen
+    Hafenagenturen (https://sarandaport.al/sherbimet-portuale/operatoret-portuale/).
+  gw:
+    kind: web
+- id: src-web-portishengjin
+  type: webpage
+  title: Porti Detar Shëngjin
+  author:
+  - literal: Porti Detar Shëngjin
+  URL: https://portishengjin.al
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Hafengesellschaft; Kontakt und Bürozeiten gelesen. Tarife: Seite /sherbime/tarifat mit „Fees Port 2022“
+    (englisch) und „Tarifat Portuale“ (albanisch), am 08.12.2026 im Browser gelesen; Yachten mit Ro-Ro- und Passagierschiffen
+    in einer Kategorie der Liegegebühr nach BRZ, keine eigenen Yachtliegeplätze.'
+  gw:
+    kind: web
+- id: src-web-durresport
+  type: webpage
+  title: Autoriteti Portual Durrës
+  author:
+  - literal: Autoriteti Portual Durrës
+  URL: https://www.durresport.al
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Hafenbehörde Durrës; Meldung zum Memorandum vom 10.08.2022 über „Durres Yachts and Marina“ und die Verlagerung
+    des Güterumschlags nach Porto Romano.
+  gw:
+    kind: web
+- id: src-web-marinaorikum
+  type: webpage
+  title: Marina Orikum
+  author:
+  - literal: Marina Orikum
+  URL: https://marinaorikum.com
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Betreiberseite; Platzzahl, Leistungen und Kontakt. Keine Tiefen, kein UKW-Kanal und keine Position veröffentlicht.
+  gw:
+    kind: web
+- id: src-web-dmarin-vlora
+  type: webpage
+  title: D-Marin Vlora
+  author:
+  - literal: D-Marin
+  URL: https://www.d-marin.com/en/marinas/vlora
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Betreiberseite der im Bau befindlichen Marina Vlorë („coming soon“, Sommer 2028).
+  gw:
+    kind: web
+- id: src-web-akzm
+  type: webpage
+  title: 'Agjencia Kombëtare e Zonave të Mbrojtura: Parku Kombëtar Detar Karaburun-Sazan, Parku Kombëtar Butrint,
+    Parku Kombëtar Divjakë-Karavasta, Peizazhi i Mbrojtur Vjosë-Nartë'
+  author:
+  - literal: Agjencia Kombëtare e Zonave të Mbrojtura
+  URL: https://akzm.net/parku-kombetar-detar-karaburun-sazan/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Nationale Agentur für Schutzgebiete; Schutzstatus, Fläche, Ministerratsbeschluss Nr. 59 vom 26.01.2022.
+    Weitere Seiten: /parku-kombetar-butrint/, /parku-kombetar-divjake-karavasta/ (ohne Text), /peisazh-natyror-i-menaxhuar-vjose-narte/.'
+  gw:
+    kind: web
+- id: src-web-mjedisi-bova
+  type: webpage
+  title: 'Instalohen 5 bova ankoruese në parkun detar Karaburun-Sazan; Klosi: 50 bova për ankorimin e mjeteve lundruese
+    në Rivierën Shqiptare'
+  author:
+  - literal: Ministria e Mjedisit
+  URL: https://mjedisi.gov.al/newsroom/instalohen-5-bova-ankoruese-ne-parkun-detar-karaburun-sazan/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Undatierte Ministeriumsmeldungen zu Festmachebojen; zweite Meldung: https://mjedisi.gov.al/newsroom/klosi-50-bova-per-ankorimin-e-mjeteve-lundruese-ne-rivieren-shqiptare/.'
+  gw:
+    kind: web
+- id: src-web-rya-albania
+  type: webpage
+  title: Albania | Country specific advice
+  author:
+  - literal: Royal Yachting Association
+  URL: https://www.rya.org.uk/boating-abroad/country-specific-advice/albania/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Ergänzende, nicht amtliche Länderinformation mit Mitgliederberichten, Seite laut Grundlagenband aktualisiert
+    am 23.10.2025 (Einklarierungshäfen nach Hafenhandbüchern, Agent, Unterlagen, Treibstoff, Sarandë 2019).
+  gw:
+    kind: web
+- id: src-web-visitsaranda-himara
+  type: webpage
+  title: Port of Himara
+  author:
+  - literal: Visit Saranda
+  URL: https://www.visitsaranda.net/business/port-of-himara/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Regionales Reiseportal; Lage des Hafens am Nordende des Strands von Spile, Zollstelle, sommerliche Fähre
+    nach Korfu. Nicht amtlich.
+  gw:
+    kind: web
+- id: src-law-al-43-2020
+  type: legislation
+  title: Ligj Nr. 43/2020 „Për aktivitetet e turizmit detar“
+  authority: Kuvendi i Republikës së Shqipërisë
+  issued:
+    date-parts:
+    - - 2020
+      - 4
+      - 23
+  URL: https://qbz.gov.al/eli/ligj/2020/04/23/43
+  note: Fletorja Zyrtare Nr. 118/2020, akt https://qbz.gov.al/akt/62725; konsolidierte Fassung mit den Änderungen
+    durch Ligj 99/2024 und 105/2024. Art. 2 (Geltungsbereich), Art. 13 (Einfahrt, Antrag vor Ankunft über das Hafenkapitanat,
+    höchstens 18 Monate) und Art. 15 (freie Bewegung, Ausreise) am 08.12.2026 im Browser gelesen; Prüfsumme gegen die
+    Angabe auf qbz.gov.al abgeglichen.
+  gw:
+    kind: norm
+    eli: https://qbz.gov.al/eli/ligj/2020/04/23/43
+    license: Amtliches Werk der Republik Albanien
+    attribution: 'Quelle: Qendra e Botimeve Zyrtare (QBZ)'
+    show_url: true
+    snapshot: sha256:9c4f16388c5f20c4976b1d6778ac49a24f996523f3e5aa585f70948a51202bbe
+    version_date: '2024-09-19'
+- id: src-reg-al-pilotim-2024
+  type: legislation
+  title: Urdhër Nr. 82/2024 „Për miratimin e rregullores ‚Për shërbimin e pilotimit në det‘“
+  authority: Ministria e Infrastrukturës dhe Energjisë
+  issued:
+    date-parts:
+    - - 2024
+      - 4
+      - 22
+  URL: https://qbz.gov.al/eli/urdher/2024/04/22/82
+  note: Fletorja Zyrtare Nr. 75/2024; gelesen in der Fassung der Fletorja Zyrtare auf dpdetare.gov.al (Rubrik Vendime
+    të KM dhe Rregulloret) am 08.12.2026. Art. 3 (Häfen und Lotsengebiete), Art. 4 (lotsenpflichtige Schiffe), Art.
+    5 Abs. 2 Buchst. d (Vergnügungsfahrzeuge bis 30 m befreit) und Abs. 2.1 (Meldung an die Seeverkehrsüberwachung).
+  gw:
+    kind: norm
+    eli: https://qbz.gov.al/eli/urdher/2024/04/22/82
+    license: Amtliches Werk der Republik Albanien
+    attribution: 'Quelle: Qendra e Botimeve Zyrtare (QBZ)'
+    show_url: true
+    snapshot: sha256:b9a98655a5ea6b6e88ea63f00118f4222d18f511eb8562401a6914943d038106
+    version_date: '2024-04-22'
+- id: src-vkm-al-59-2022
+  type: legislation
+  title: Vendim i Këshillit të Ministrave Nr. 59/2022 „Për miratimin e ndryshimit të statusit dhe të sipërfaqes së
+    ekosistemeve natyrore park kombëtar (kategoria II) të zonave të mbrojtura mjedisore“
+  authority: Këshilli i Ministrave
+  issued:
+    date-parts:
+    - - 2022
+      - 1
+      - 26
+  URL: https://qbz.gov.al/eli/vendim/2022/01/26/59
+  note: Fletorja Zyrtare Nr. 16/2022. Pkt. 9 (Fläche des Meeresnationalparks Karaburun-Sazan 12.437,7 ha, Karte und
+    Koordinaten im Anhang 9) am 08.12.2026 im Browser gelesen; der Beschluss enthält keine Zonenregeln.
+  gw:
+    kind: norm
+    eli: https://qbz.gov.al/eli/vendim/2022/01/26/59
+    license: Amtliches Werk der Republik Albanien
+    attribution: 'Quelle: Qendra e Botimeve Zyrtare (QBZ)'
+    show_url: true
+    snapshot: sha256:055fdf3e09e50136086ca9444b10f38c705e7792698c0eb03bd591e7d70d3834
+    version_date: '2022-01-26'
+- id: src-doc-konsultim-371-karaburun
+  type: webpage
+  title: 'PVKM për miratimin e ndryshimit në sipërfaqe të ekosistemit ujor/detar „Karaburun – Sazan“ shpallur „park
+    kombëtar detar“'
+  author:
+  - literal: Ministria e Mjedisit
+  URL: https://www.konsultimipublik.gov.al/Konsultime/Detaje/371
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Entwurf eines Ministerratsbeschlusses in der öffentlichen Konsultation (veröffentlicht 16.07.2021, geschlossen
+    10.08.2021). Pkt. 3 mit drei Zonen und den dort erlaubten und verbotenen Tätigkeiten. Entwurf, nicht die verabschiedete
+    Fassung.
+  gw:
+    kind: web
+- id: src-web-akzm-gov-karaburun
+  type: webpage
+  title: 'Agjencia Kombëtare e Zonave të Mbrojtura: Parku Kombëtar Karaburun-Sazan'
+  author:
+  - literal: Agjencia Kombëtare e Zonave të Mbrojtura
+  URL: https://akzm.gov.al/parku-kombetar-karaburun-sazan/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Lage und Ausdehnung (Streifen von 1 sm entlang Karaburun von Kepi i Shën Vasilit bis Faqja e Langadhës
+    und um Sazan), Beschluss Nr. 59/2022. Keine Regeln für Sportboote.
+  gw:
+    kind: web
+- id: src-web-apd-tarifat-2021
+  type: webpage
+  title: 'Autoriteti Portual Durrës: Libri i Tarifave APD (Udhëzim i përbashkët Nr. 4, datë 11.6.2021)'
+  author:
+  - literal: Autoriteti Portual Durrës
+  URL: https://durresport.al/libri-tarifave-apd/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Tarife 2021, Fletorja Zyrtare Nr. 135/2021. Yachten und Segelfahrzeuge von der Hafen- und Kanalgebühr
+    befreit; Liegegebühr ohne eigene Yachtklasse.
+  gw:
+    kind: web
+- id: src-web-durresyachtsmarina
+  type: webpage
+  title: Durrës Yachts & Marina
+  author:
+  - literal: Durrës Yachts & Marina
+  URL: https://www.durresyachtsmarina.com/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Seite der Projektgesellschaft, von der Hafenbehörde verlinkt. Marina und Yachtclub als geplant beschrieben,
+    ohne Termin oder Platzzahl. Nicht amtlich.
+  gw:
+    kind: web
+- id: src-web-adac-skipper-orikum
+  type: webpage
+  title: 'Orikum Marina – Liegeplätze & Hafeninfos'
+  author:
+  - literal: ADAC Skipper
+  URL: https://skipper.adac.de/marina/orikum-marina-orikum
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Hafenverzeichnis; Schiffslänge max. 30 m, Tiefgang max. 3,5 m, Funkkanal 15, Betonnung und Befeuerung.
+    Nicht amtlich, Stand der Angaben nicht genannt.
+  gw:
+    kind: web
+- id: src-web-navily-orikum
+  type: webpage
+  title: Marina Orikum
+  author:
+  - literal: Navily
+  URL: https://www.navily.com/de/port/marina-orikum/1247
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Hafenverzeichnis mit Seglerbewertungen; Position 40°20'23"N, 19°28'24"E, UKW 15, 600 Plätze, Tiefgang
+    3,5 m, Länge 30 m; Bewertung mit der Reservierungsempfehlung undatiert gelesen. Nicht amtlich.
+  gw:
+    kind: web
+- id: src-doc-sazan-managementplan-2015
+  type: report
+  title: Management plan for Sazani island, Albania
+  author:
+  - family: Tomàs-Vives
+    given: Pere
+  publisher: Conservatoire du littoral; veröffentlicht von der Agjencia Kombëtare e Bregdetit (Nationale Küstenagentur Albaniens)
+  container-title: Website der Agjencia Kombëtare e Bregdetit (bregdeti.gov.al)
+  issued:
+    date-parts:
+    - - 2015
+      - 1
+  URL: https://bregdeti.gov.al/wp-content/uploads/2023/07/Sazani-island-management-plan-130115.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Verwaltungsplan (100 S.), im Browser gelesen. Sazan Militärgebiet des Verteidigungsministeriums; Zugang nur mit Genehmigung
+    von Ministerium und Grenzpolizei (S. 37, 43); nicht explodierte Munition in Stollen (S. 38). Keine Regeln für Ankern oder Befahren
+    der Gewässer. Planungsdokument, kein Rechtsakt.
+  gw:
+    kind: file
+- id: src-web-dsv-revierinfo-albanien
+  type: report
+  title: Revierinfo Albanien
+  author:
+  - literal: Deutscher Segler-Verband, Abteilung Fahrten- und Freizeitsegeln
+  publisher: Deutscher Segler-Verband (DSV)
+  container-title: DSV-Downloads, Revierinformationen
+  issued:
+    date-parts:
+    - - 2026
+      - 3
+  URL: https://www.dsv.org/downloads/revierinformation-albanien/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'PDF, 10 S., Stand März 2026, „Angaben ohne Gewähr“. Einreisehäfen Sarandë, Vlorë, Durrës, Shëngjin; Agent 50–100 €; Hafenmeister
+    über Kanal 12 oder 16; Sazan teilweise Sperrgebiet (kein Ankern, kein Landgang, Durchfahrt teils eingeschränkt). Verbandsinformation,
+    nicht amtlich.'
+  gw:
+    kind: web
+- id: src-web-adac-skipper-revier-albanien
+  type: webpage
+  title: Segelrevier Albanien – Revierinfos & Marinas
+  author:
+  - literal: ADAC Skipper
+  publisher: ADAC
+  container-title: ADAC Skipper, Reviere
+  URL: https://skipper.adac.de/revier/revier-albanien
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Revierseite mit Regeln und Bestimmungen; Einklarierungshäfen „unter anderem“ Durrës, Vlorë, Sarandë, Shëngjin; Unterlagen; Abstände
+    zu Badezonen. Stand nicht genannt, nicht amtlich.
+  gw:
+    kind: web
+- id: src-web-blauwasser-albanien
+  type: webpage
+  title: Segeln in Albanien – Revierinformation
+  author:
+  - family: Siebenhandl
+    given: Wolfgang
+  publisher: BLAUWASSER.DE
+  container-title: Blauwasser.de, Reviere, Mittelmeer
+  issued:
+    date-parts:
+    - - 2025
+      - 10
+      - 10
+  URL: https://www.blauwasser.de/reviere/segeln-albanien-revierinformation
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Erfahrungsbericht eines Skippers, Seite geändert 19.10.2026. Cristian Marine Durrës; vier militärische Sperrgebiete (Nordende
+    Porto Palermo, Südwesten Bucht von Vlorë, Nordseite Kep i Palit, Westteil Hafen Sazan); Tagesbesuch Sazan; schlecht beleuchtete Fischfarmen;
+    Kanal zum Butrint-See etwa 2 m, Stromleitung. Nicht amtlich.
+  gw:
+    kind: web
+- id: src-web-noforeignland-albania
+  type: webpage
+  title: Albania cruising guide
+  author:
+  - literal: noforeignland
+  publisher: noforeignland
+  container-title: noforeignland, Guides, Countries
+  issued:
+    date-parts:
+    - - 2026
+      - 6
+      - 6
+  URL: https://www.noforeignland.com/guides/countries/al
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Seglerführer aus Nutzerbewertungen, zuletzt aktualisiert 06.06.2026. Einreise nur mit Agent, Orikum ohne eigene Abfertigung, Ankerverbote
+    an der Nordküste, Hafen Vlorë, Bojen Sarandë fehlen (April 2026), Kai Porto Palermo, Butrint. Bewertungsdaten, nicht amtlich.
+  gw:
+    kind: web
+- id: src-web-vanabondtales-albania
+  type: webpage
+  title: 'Marinas in Albania: A Complete Guide to Albania''s Harbours and Anchorages'
+  author:
+  - literal: The Vanabond Tales
+  publisher: The Vanabond Tales (Reiseblog)
+  container-title: thevanabondtales.com
+  issued:
+    date-parts:
+    - - 2023
+      - 8
+      - 2
+  URL: https://thevanabondtales.com/harbors-anchorages-marinas-in-albania/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Seglerbericht, aktualisiert 18.11.2024. UKW-Kanäle der Häfen (Shëngjin 12, Durrës 16, Vlorë 12, Orikum 15, Sarandë 11); Cristian
+    Marina Durrës; Kai Vlorë nur zum Klarieren; Heckplätze am Fährkai Sarandë; Nordküste. Nicht amtlich.
+  gw:
+    kind: web
+- id: src-news-euronews-sazan-2026
+  type: article-newspaper
+  title: What is 'Kushner Island' and why are Albanians protesting about it?
+  author:
+  - family: Ormiston
+    given: Simon
+  publisher: Euronews
+  container-title: Euronews, Europe News
+  issued:
+    date-parts:
+    - - 2026
+      - 6
+      - 8
+  URL: https://www.euronews.com/2026/06/08/what-is-kushner-island-and-why-are-albanians-protesting-about-it
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Geplantes Resort auf Sazan mit Hotels, Villen, Wohnungen und Marina; Affinity Partners; Proteste Juni 2026.
+  gw:
+    kind: article
+- id: src-news-afp-zvernec-2026
+  type: article-newspaper
+  title: Thousands protest in Albania against Jared Kushner-linked resort project
+  author:
+  - literal: Agence France-Presse
+  publisher: The Times of Israel (Agenturmeldung AFP)
+  container-title: The Times of Israel
+  issued:
+    date-parts:
+    - - 2026
+      - 6
+      - 3
+  URL: https://www.timesofisrael.com/thousands-protest-in-albania-against-jared-kushner-linked-resort-project/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Stacheldraht sperrt Zugang zum Strand von Zvërnec (Kundgebung am Samstag vor dem 03.06.2026); Ermittlung der Sonderstaatsanwaltschaft
+    SPAK zum Grunderwerb; Hotelkomplexe auf Sazan und in Vjosë-Nartë geplant.
+  gw:
+    kind: article
+- id: src-web-euronatur-vjosa-narta-2026
+  type: webpage
+  title: Illegale Bauarbeiten bedrohen Schutzgebiet Vjosa-Narta
+  author:
+  - literal: EuroNatur
+  publisher: EuroNatur Stiftung
+  container-title: EuroNatur, Unsere Themen, Aktuell
+  issued:
+    date-parts:
+    - - 2026
+      - 5
+      - 11
+  URL: https://www.euronatur.org/unsere-themen/aktuell/illegale-bauarbeiten-bedrohen-schutzgebiet-vjosa-narta
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Pressemitteilung einer Naturschutzorganisation (Partei). Bauarbeiten im Kernbereich seit Ende April 2026; Vereinbarung EU–Albanien
+    vom September 2025, Änderung des Schutzgebietsgesetzes bis Ende 2027 zurückzunehmen.
+  gw:
+    kind: web
+- id: src-web-albanien-ch-forum-sperrgebiete
+  type: post
+  title: Sperrgebiete in Albanien
+  author:
+  - literal: Forum albanien.ch (mehrere Beiträge)
+  publisher: albanien.ch
+  container-title: Forum albanien.ch
+  URL: https://albanien.ch/forum/p3/viewtopic.php?t=16878
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Forumsthread (141 Beiträge). 2014 laut Marine keine Minenfelder, nur örtliche Munitionsreste; 2022 Marineanlage Porto Palermo mit
+    Tor und Wache. Beobachtung, nicht amtlich.
+  gw:
+    kind: web
