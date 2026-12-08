@@ -6,6 +6,120 @@
       "titel": "Adria",
       "gesamt": 1316,
       "baende": [1304, 1305, 1306, 1307, 1308, 1309, 1310, 1311, 1312, 1313, 1314, 1315]
+    },
+    {
+      "id": "ser-revier-balearen",
+      "titel": "Balearen",
+      "gesamt": 1325,
+      "baende": [1318, 1319, 1320, 1321, 1322, 1323, 1324]
+    },
+    {
+      "id": "ser-revier-costa-del-sol",
+      "titel": "Costa del Sol",
+      "gesamt": 1331,
+      "baende": [1326, 1327, 1328, 1329, 1330]
+    },
+    {
+      "id": "ser-revier-cote-d-azur",
+      "titel": "Côte d'Azur",
+      "gesamt": 1337,
+      "baende": [1332, 1333, 1334, 1335, 1336]
+    },
+    {
+      "id": "ser-revier-ionisches-meer",
+      "titel": "Ionisches Meer",
+      "gesamt": 1347,
+      "baende": [1338, 1339, 1340, 1341, 1342, 1343, 1344, 1345, 1346]
+    },
+    {
+      "id": "ser-revier-korsika",
+      "titel": "Korsika",
+      "gesamt": 1354,
+      "baende": [1348, 1349, 1350, 1351, 1352, 1353]
+    },
+    {
+      "id": "ser-revier-ligurien-und-toskana",
+      "titel": "Ligurien und Toskana",
+      "gesamt": 1368,
+      "baende": [1355, 1356, 1357, 1359, 1360, 1362, 1364, 1366]
+    },
+    {
+      "id": "ser-revier-lykien-und-zypern",
+      "titel": "Lykien und Zypern",
+      "gesamt": 1371,
+      "baende": [1370]
+    },
+    {
+      "id": "ser-revier-marokko-und-algerien",
+      "titel": "Marokko und Algerien",
+      "gesamt": 1384,
+      "baende": [1373, 1375, 1377, 1379, 1381, 1382]
+    },
+    {
+      "id": "ser-revier-nordaegaeis",
+      "titel": "Nordägäis",
+      "gesamt": 1406,
+      "baende": [1386, 1388, 1390, 1392, 1393, 1395, 1397, 1399, 1401, 1402, 1404]
+    },
+    {
+      "id": "ser-revier-provence-und-golfe-du-lion",
+      "titel": "Provence und Golfe du Lion",
+      "gesamt": 1419,
+      "baende": [1408, 1410, 1412, 1414, 1415, 1417]
+    },
+    {
+      "id": "ser-revier-rund-um-athen",
+      "titel": "Rund um Athen",
+      "gesamt": 1434,
+      "baende": [1421, 1423, 1425, 1426, 1428, 1430, 1432]
+    },
+    {
+      "id": "ser-revier-sardinien",
+      "titel": "Sardinien",
+      "gesamt": 1450,
+      "baende": [1435, 1437, 1439, 1441, 1443, 1445, 1447, 1448]
+    },
+    {
+      "id": "ser-revier-sizilien-und-malta",
+      "titel": "Sizilien und Malta",
+      "gesamt": 1468,
+      "baende": [1452, 1454, 1456, 1457, 1459, 1461, 1463, 1465, 1467]
+    },
+    {
+      "id": "ser-revier-spaniens-ostkueste",
+      "titel": "Spaniens Ostküste",
+      "gesamt": 1483,
+      "baende": [1470, 1472, 1474, 1476, 1478, 1479, 1481]
+    },
+    {
+      "id": "ser-revier-suedaegaeis",
+      "titel": "Südägäis",
+      "gesamt": 1505,
+      "baende": [1485, 1487, 1488, 1490, 1492, 1494, 1496, 1498, 1500, 1501, 1503]
+    },
+    {
+      "id": "ser-revier-tunesien-und-libyen",
+      "titel": "Tunesien und Libyen",
+      "gesamt": 1520,
+      "baende": [1507, 1509, 1510, 1512, 1514, 1516, 1518]
+    },
+    {
+      "id": "ser-revier-tyrrhenisches-meer",
+      "titel": "Tyrrhenisches Meer",
+      "gesamt": 1534,
+      "baende": [1521, 1523, 1525, 1527, 1529, 1531, 1532]
+    },
+    {
+      "id": "ser-revier-tuerkische-aegaeis",
+      "titel": "Türkische Ägäis",
+      "gesamt": 1538,
+      "baende": [1536]
+    },
+    {
+      "id": "ser-revier-aegypten-und-levante",
+      "titel": "Ägypten und Levante",
+      "gesamt": 1551,
+      "baende": [1540, 1541, 1543, 1545, 1547, 1549]
     }
   ]
 }
