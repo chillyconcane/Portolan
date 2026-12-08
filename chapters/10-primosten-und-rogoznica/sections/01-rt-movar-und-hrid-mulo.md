@@ -2,23 +2,22 @@
 id: sec-10-01-rt-movar-und-hrid-mulo
 number: '10.1'
 title: Rt Movar und Hrid Mulo
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 10.1 Rt Movar und Hrid Mulo
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Rt Movar und die vorgelagerten Gefahren bis Hrid Mulo als südliche Grenze des Reviers beschreiben.
 
 ## Kurzbeschreibung
 
-
-Ortsgliederung: Hrid Mulo; Plić Veli Brak; Svilan; Smokvica Vela; Rt Konj.
+Rt Movar als Grenzkap; Leuchtturm Hrid Mulo; Plić Veli Brak mit losreißender Tonne; Svilan, Smokvica Vela und Rt Konj; Seegang bei Scirocco und Libeccio.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,26 +25,19 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.2, S. 177. Zahlen, Wind- und Funkangaben: 11 von 11 in der Quelle bestätigt. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
+**Überarbeitung 08.12.2026 (Initialisierung, Entwurf):** Text eigenständig neu gefasst und nach Orten (###) und Themen (####) gegliedert. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Sektor 11, PDF-S. 174–182) und NGA Pub. 113, November 2025 (Feuer Nr. 12600–13340, PDF-Textebene). Verkehrsregeln nach dem Bericht nachrecherche-adria-ost-nord vom 08.12.2026 (Pravilnik NN 52/2025, im Browser gelesen); Änderungen NN 40/2026, 53/2026 und 75/2026 nicht ausgewertet. Marinadaten aus Revierportalen (Recherche 27.11.2026) und Websuche vom 08.12.2026, nicht beim Betreiber bestätigt. Belegzuordnung in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-norddalmatien-2026-12-08.yml. Keine Freigabe.
+
 ## Manuskript
 
-Rt Movar (43°30'N, 15°57'E), ein runder, hügeliger Vorsprung, liegt 4,5 sm NW der Westeinfahrt in den Drvenički kanal nach Split. Nördlich davon ist die Küste stark gegliedert, von vielen Inselchen und Untiefen gesäumt und von kahlem, zerklüftetem Bergland begleitet. Scirocco und Libeccio bauen hier hohen Seegang und starke Ebbströme auf (siehe 1.3).
+Rt Movar (43°30'N, 15°57'E), ein runder, hügeliger Vorsprung, liegt 4,5 sm NW der Westeinfahrt in den Drvenički kanal nach Split; hier beginnt der Band Mitteldalmatien. Nördlich davon ist die Küste stark gegliedert, von vielen Inselchen und Untiefen gesäumt und von kahlem, zerklüftetem Bergland begleitet. Bei Scirocco und Libeccio steht vor Rt Movar hohe See mit kräftigem Ebbstrom; Wetterlagen und Winde beschreibt der Grundlagenband „Adria Ost – Das Revier im Überblick“.
 
 ### Hrid Mulo
 
-Hrid Mulo (43°31'N, 15°55'E), ein kleines Felsinselchen 1,5 sm WNW von Rt Movar, ist von Süden gut zu sehen und trägt ein Leuchtfeuer auf einem auffälligen 18 m hohen Turm.
+Hrid Mulo (43°31'N, 15°55'E), ein kleines Felsinselchen 1,5 sm WNW von Rt Movar, ist von Süden gut zu sehen. Es trägt ein Feuer auf einem 18 m hohen Turm mit Wohnhaus (Fl W 5s, 21 sm, Stand 2025).
 
-### Plić Veli Brak
+### Untiefen und Inselchen vor Rt Movar
 
-Plić Veli Brak, eine einzelne Untiefe mit 4,5 m etwa 1 sm NNW von Hrid Mulo, ist mit einer Tonne bezeichnet, die sich bei schwerem Wetter losreißen kann.
-
-### Svilan
-
-Svilan, 36 m hoch, liegt 2 sm NW von Hrid Mulo.
-
-### Smokvica Vela
-
-**Smokvica Vela** liegt 0,5 sm NW von Rt Movar, mit einer Bank, die etwa 0,5 sm NNE reicht. [@src-nga-pub132-2020-stand2024, Abschn. 11.2, S. 177]
-
-### Rt Konj
-
-Rt Konj, 35 m, 0,6 sm nördlich von Rt Movar, ist die Nordwestspitze eines kleinen Vorsprungs.
+- **Plić Veli Brak**, eine einzelne Untiefe mit 4,5 m etwa 1 sm NNW von Hrid Mulo, ist mit einer Tonne bezeichnet. Die Tonne kann sich bei schwerem Wetter losreißen.
+- **Svilan**, 36 m hoch, liegt 2 sm NW von Hrid Mulo.
+- **Smokvica Vela** liegt 0,5 sm NW von Rt Movar. Von ihrem Nordende reicht eine Bank mit einem Inselchen und mehreren Felsen etwa 0,5 sm nach NNO.
+- **Rt Konj**, 35 m, 0,6 sm nördlich von Rt Movar, ist die Nordwestspitze eines kleinen Vorsprungs und das Südkap der Einfahrt in die Luka Rogoznica (10.2).

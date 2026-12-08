@@ -1,0 +1,357 @@
+date: '2026-12-08'
+ausgangscommit: ba4ef5c360c045a4aa38dd1ef9d624b1dd224375
+zweck: Sichtbare Quellenmarker, Prüfmarker und abschnittsweise Quellenlisten wurden bei der Initialisierung aus dem Manuskript
+  genommen. Diese Datei hält fest, welche Aussage auf welchem Beleg beruhte, damit die Zuordnung ohne sichtbare Marker erhalten
+  bleibt.
+regel: 'Im Buch steht genau ein Quellenverzeichnis am Ende, erzeugt aus sources/sources.yml (bibliography.scope: all). Abschnittsweise
+  Listen und Marker im Fließtext entfallen.'
+zuordnung_listen_zu_quellen:
+  NGA, Pub. 132 (2011): src-nga-pub132-2020-stand2024 (Berichtigungsstand April 2024; der Altstand 2011 ist nicht mehr Grundlage)
+  CruisersWiki: src-web-cruiserswiki
+  noonsite: src-web-noonsite
+  ADAC Skipper-Portal: src-web-adac-skipper
+  PredictWind: src-web-predictwind
+  total-croatia-sailing: src-web-total-croatia-sailing
+  SeaHelp: src-web-seahelp
+  my-sea: src-web-my-sea
+  Naturpark Telašćica: src-web-telascica
+  Nationalpark Krka: src-web-np-krka
+  HTZ: src-web-htz-nautik
+  nicht übernommen: 'sea-seek, everand, onboardonline, sailingeurope, cyr.com.hr, noforeignland, internationalparks.org und
+    Charterportale: Sekundär- oder Werbequellen ohne eigene Aussage, die im überarbeiteten Text noch trägt.'
+marker:
+- abschnitt: sec-01-01-ueberblick
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.16, S. 183
+  satz: Der Sveti Vid, 349 m, ist der höchste Punkt und trägt eine auffällige Kapelle; er steigt nahe der Inselmitte steil
+    an und ist auch vor den höheren Bergen des Festlands gut zu erkennen.
+  absatzanfang: Pag (44°25'N, 15°04'E) ist eine lange, schmale, zerrissene Insel. Sie liegt nord…
+- abschnitt: sec-01-02-paski-zaljev-und-pag-stadt
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.20, S. 184
+  satz: Im Fahrwasser der Einfahrt ist es 20 bis 57 m tief, an seiner Ostseite westlich von Rt Kristofor liegt eine Untiefe
+    mit 10,4 m.
+  absatzanfang: Der Paški zaljev (44°28'N, 15°01'E) an der Ostseite der Insel ist eine große Buc…
+- abschnitt: sec-01-03-stara-novalja
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.20, S. 184
+  satz: Größere Schiffe ankern dicht westlich des Hafens auf 27 bis 38 m, Sand und Schlick, guter Haltegrund.
+  absatzanfang: Der kleine Ort Stara Novalja liegt an der Nordostseite mit einem kleinen Hafen v…
+- abschnitt: sec-01-04-rt-lun-und-paski-kanal
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.25, S. 185
+  satz: Das Inselchen Dolfin (44°41'N, 14°41'E), teils mit Gras bewachsen, liegt 2 sm WSW von Rt Lun, trägt ein Leuchtfeuer
+    und ist das südlichste und größte einer Kette von Inselchen und Felsen, die bis etwa…
+  absatzanfang: Das Inselchen Dolfin (44°41'N, 14°41'E), teils mit Gras bewachsen, liegt 2 sm WS…
+- abschnitt: sec-02-01-suedlicher-velebitski-kanal
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.18, S. 183–184
+  satz: 5 sm SO der Ražanci verengt sich der Kanal, und Küstenbänke und Riffe säumen das Fahrwasser.
+  absatzanfang: Die Otočići Ražanci, drei kleine, flache Inselchen auf einer Bank mitten im Kana…
+- abschnitt: sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.17, S. 183
+  satz: Meist setzt hier ein Strom von 1 kn nach Süden, zeitweise wurden 3 kn gemessen.
+  absatzanfang: Die Ljubačka vrata (44°19'N, 15°16'E) sind eine enge, tiefe Durchfahrt zwischen …
+- abschnitt: sec-02-03-kanal-nove-povljane
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.16, S. 183
+  - src-nga-pub132-2020-stand2024, Abschn. 11.17, S. 183
+  satz: Untiefen am inneren Ende engen das Fahrwasser auf etwa 250 m mit 8 m Tiefe ein.
+  absatzanfang: Der Kanal Nove Povljane (44°19'N, 15°05'E) zwischen Vir und dem Südostende von P…
+- abschnitt: sec-02-04-novsko-zdrilo
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.18, S. 183–184
+  satz: Am Südende überspannt ihn eine neue Brücke mit 77 m lichter Höhe.
+  absatzanfang: Das Novsko ždrilo (Maslenički kanal, 44°15'N, 15°31'E) öffnet sich im Norden zwi…
+- abschnitt: sec-02-05-novigradsko-more-und-karinsko-more
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.19, S. 184
+  satz: Am Südende liegt die schmale Luka Novigrad mit dem kleinen Ort Novigrad an den Hängen der Ostseite und einem kleinen
+    Hafen.
+  absatzanfang: Am Südende liegt die schmale Luka Novigrad mit dem kleinen Ort Novigrad an den H…
+- abschnitt: sec-03-01-ueberblick
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.22, S. 184
+  - src-nga-pub132-2020-stand2024, Abschn. 11.23, S. 184–185
+  satz: Die Kvarnerićka vrata führen zwischen ihnen in den Kvarnerić.
+  absatzanfang: Nördlich von Zadar liegen die Außeninseln Molat, Ist, Škarda, Premuda, Silba und…
+- abschnitt: sec-03-02-kvarnericka-vrata
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.23, S. 184–185
+  - src-nga-pub132-2020-stand2024, Abschn. 11.22, S. 184
+  satz: Mitten darin liegt Hrid Grujica (44°25'N, 14°34'E) mit Leuchtfeuer auf einem 15 m hohen Turm.
+  absatzanfang: Die Kvarnerićka vrata (44°26'N, 14°34'E), 5 sm breit, sind der wichtigste Zugang…
+- abschnitt: sec-03-03-silba-und-olib
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.23, S. 184–185
+  satz: Vom Nordende reicht eine Bank mit Inselchen und Felsen nach NW; die äußere Gefahr, Plić Morovnik mit 4,6 m, liegt
+    etwa 3 sm NW.
+  absatzanfang: Olib (44°23'N, 14°47'E) ist ähnlich gebaut, höchster Punkt 74 m im Süden, die Hä…
+- abschnitt: sec-03-03-silba-und-olib
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.22, S. 184
+  satz: Die Autofähre fährt von Zadar-Gaženica über Ist, Olib, Silba und Premuda nach Mali Lošinj.
+  absatzanfang: '**Olib:** Der Hafen liegt an der Westküste. Am langen Fähranleger liegen Muringe…'
+- abschnitt: sec-03-04-premuda-und-skarda
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.22, S. 184
+  satz: Nur bei Tag und mit Ortskenntnis.
+  absatzanfang: 'Premudska vrata zwischen Škarda und Premuda: Eine Schwelle mit 10,4 bis 14 m rei…'
+- abschnitt: sec-03-05-ist
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.22, S. 184
+  satz: Bis 1 sm vor der Westseite liegen kleine Inselchen, und eine Kette schmaler Inselchen und Untiefen reicht bis 4,4
+    sm NW der Nordspitze.
+  absatzanfang: Ist (44°16'N, 14°45'E) ist mit Buschwerk bedeckt und stark gegliedert; Buchten i…
+- abschnitt: sec-03-06-molat
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.14, S. 182
+  - src-nga-pub132-2020-stand2024, Abschn. 11.20, S. 184
+  satz: Vor der Ostküste liegt etwa 1 sm vor dem Ufer eine Reihe von Inselchen und Untiefen.
+  absatzanfang: Molat (44°14'N, 14°51'E) bildet mit seinem Südende die Nordseite des Prolaz Makn…
+- abschnitt: sec-04-01-zadarski-kanal-und-ansteuerung
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.10, S. 180–181
+  - src-nga-pub132-2020-stand2024, Abschn. 11.15, S. 183
+  satz: Rt Skala (44°12'N, 15°09'E), flach und felsig, ist sein Nordosteinfahrtskap, 6 sm NW von Zadar; Rt Radman, 1 sm SO,
+    ist auffällig, bewaldet und trägt ein Leuchtfeuer.
+  absatzanfang: Der Zadarski kanal setzt den Pašmanski kanal nach Norden fort und bildet die Zuf…
+- abschnitt: sec-04-02-zadar
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.10, S. 180–181
+  satz: Der neue Tiefwasserhafen liegt in der Luka Gaženica, 2,5 sm SO der Stadt.
+  absatzanfang: Zadar (44°07'N, 15°13'E) liegt auf einer vorgelagerten Halbinsel. Der alte Hafen…
+- abschnitt: sec-04-03-kueste-noerdlich-von-zadar
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.16, S. 183
+  satz: Eine befeuerte Tonne dicht westlich von Rt Artić bezeichnet die flache Küstenbank.
+  absatzanfang: 'Sidrište Zaton: kleine Bucht zwischen Rt Skala und Rt Artić, 4,5 sm NNW, mit gut…'
+- abschnitt: sec-05-01-ueberblick
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.11, S. 181–182
+  - src-nga-pub132-2020-stand2024, Abschn. 11.9, S. 180
+  - src-nga-pub132-2020-stand2024, Abschn. 11.8, S. 180
+  satz: Sie trennen den Zadarski und Pašmanski kanal im Osten vom Srednji kanal im Westen.
+  absatzanfang: Ugljan und Pašman sind zwei lange, schmale Inseln vor Zadar. Sie trennen den Zad…
+- abschnitt: sec-05-02-pasmanski-kanal
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.9, S. 180
+  - src-nga-pub132-2020-stand2024, Abschn. 11.8, S. 180
+  satz: 'Die größte, Babac, teilt ihn in zwei Durchfahrten:'
+  absatzanfang: Der Pašmanski kanal (43°56'N, 15°25'E) ist der übliche Weg mittelgroßer Schiffe …
+- abschnitt: sec-05-03-biograd
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.9, S. 180
+  satz: Der Hafen hört nach der Vorlage UKW-Kanal 9, 10 und 16 ab (Stand 2011).
+  absatzanfang: Biograd liegt an der Nordostseite des Kanals, 2 sm NW von Ostarije. Ein auffälli…
+- abschnitt: sec-05-03-biograd
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.11, S. 181–182
+  satz: '- Pašman ist mit Ugljan durch die Brücke am Ždrelac verbunden und mit Biograd durch eine Fähre ab Tkon.'
+  absatzanfang: '- Auf Ugljan liegen die Marinas Preko und Olive Island (Sutomišćica), auf Iž die…'
+- abschnitt: sec-05-04-prolaz-zdrelac
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.11, S. 181–182
+  satz: Das Kastell Sveti Mihovil mit Signalstation am Südhang von Ugljan ist von den meisten Teilen des Srednji kanal aus
+    zu sehen.
+  absatzanfang: Ugljan und Pašman bilden auf ganzer Länge eine Barriere an der Nordostseite des …
+- abschnitt: sec-05-05-rivanjski-kanal
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.11, S. 181–182
+  satz: Der Gezeitenstrom im Rivanjski kanal kann zur Springzeit 4 kn erreichen.
+  absatzanfang: Der Rivanjski kanal (44°10'N, 15°00'E) setzt den Srednji kanal nach NW fort und …
+- abschnitt: sec-06-01-dugi-otok
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.11, S. 181–182
+  - src-nga-pub132-2020-stand2024, Abschn. 10.27, S. 171
+  - src-nga-pub132-2020-stand2024, Abschn. 11.14, S. 182
+  satz: Das Nordwestende ist flach und weißlich.
+  absatzanfang: Dugi otok (43°59'N, 15°04'E) besteht aus einer Kette aschgrauer, felsiger Hügel.…
+- abschnitt: sec-06-02-srednji-kanal
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.10, S. 180–181
+  - src-nga-pub132-2020-stand2024, Abschn. 11.8, S. 180
+  - src-nga-pub132-2020-stand2024, Abschn. 11.14, S. 182
+  satz: Zwischen ihr und der Ostküste von Dugi otok führen mehrere enge Durchfahrten, die gelegentlich Küstenschiffe nutzen;
+    nur mit Ortskenntnis und bei Tag.
+  absatzanfang: Der Srednji kanal (44°00'N, 15°13'E) ist tief genug für große Schiffe, wird aber…
+- abschnitt: sec-06-03-prolaz-maknare
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.14, S. 182
+  satz: Plić Bonaster mit 6,5 m liegt etwa 0,3 sm östlich von Rt Bonaster.
+  absatzanfang: Der Prolaz Maknare (44°12'N, 14°56'E) führt nach Osten durch die Inselchen vor d…
+- abschnitt: sec-06-04-telascica
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.12, S. 182
+  - src-nga-pub132-2020-stand2024, Abschn. 11.11, S. 181–182
+  satz: Die Otočići Sestrice, zwei kleine Inselchen 0,8 sm SO von Rt Vidilica, tragen auf dem nordwestlichen ein Leuchtfeuer
+    an einem 26 m hohen Turm mit Wohnhaus.
+  absatzanfang: Die Luka Telašćica (43°53'N, 15°10'E) am Südende von Dugi otok reicht 4 sm nach …
+- abschnitt: sec-06-04-telascica
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.13, S. 182
+  satz: '- Telašćica ist seit 1988 ein eigener Naturpark und gehört nicht zum Nationalpark Kornati.'
+  absatzanfang: '- Große Schiffe ankern bei Otočić Korotan, 1,2 sm in der Bucht, auf 20 bis 60 m,…'
+- abschnitt: sec-08-01-zirjanski-kanal
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.7, S. 179
+  satz: Plićina Čavlin (43°44'N, 15°33'E) mit 1,8 m liegt im Nordwestende des Kanals, 4 sm NW der Nordwestspitze von Kakan,
+    am Ende einer Gruppe von Gefahren.
+  absatzanfang: Plićina Čavlin (43°44'N, 15°33'E) mit 1,8 m liegt im Nordwestende des Kanals, 4 …
+- abschnitt: sec-08-02-vrgadski-kanal
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.8, S. 180
+  satz: Durch den Pašmanski kanal kommen Schiffe bis 6,4 m Tiefgang; tiefere nehmen den Srednji kanal oder fahren außen um
+    Dugi otok herum.
+  absatzanfang: Der Vrgadski kanal (43°50'N, 15°33'E), 7 sm lang, führt zwischen Murter und Vrga…
+- abschnitt: sec-08-03-pirovacki-zaljev
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.8, S. 180
+  satz: Otočić Artica mit Leuchtfeuer liegt an der Westseite des Zufahrtswegs, 2,8 sm NW von Prišnjak.
+  absatzanfang: Der Pirovački zaljev (43°50'N, 15°37'E) ist eine fast geschlossene Bucht zwische…
+- abschnitt: sec-08-03-pirovacki-zaljev
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.6, S. 178–179
+  satz: Am Steg SO der Brücke liegt man an Muringen auf 0,5 bis 3 m.
+  absatzanfang: Die Klappbrücke von **Tisno** verbindet Murter mit dem Festland. Sie öffnet zwei…
+- abschnitt: sec-09-01-zufahrten-nach-sibenik
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.5, S. 178
+  - src-nga-pub132-2020-stand2024, Abschn. 11.6, S. 178–179
+  satz: Die Einfahrt erkennt man an der Lücke zwischen dem größeren Zlarin und den kleineren Inselchen östlich davon.
+  absatzanfang: Šibenski kanal (43°40'N, 15°52'E) zwischen Rt Rat, der Südostspitze von Zlarin, …
+- abschnitt: sec-09-02-kanal-sveti-ante
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.6, S. 178–179
+  satz: Hrid Ročni mit Leuchtfeuer, 0,2 sm SO von Rt Jadrija, ist der nördlichste Überwasserfelsen einer Gruppe auf einer
+    Bank vor dem Festland.
+  absatzanfang: Der Kanal Sveti Ante führt zwischen Felswänden in das Becken von Šibenik. Er ist…
+- abschnitt: sec-09-03-sibenik
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.6, S. 178–179
+  - src-nga-pub132-2020-stand2024, Abschn. 11.5, S. 178
+  satz: Ein Ankergebiet der Berufsschifffahrt liegt im Südteil des Šibenski kanal, 3 sm SSO der Einfahrt in den Kanal Sveti
+    Ante.
+  absatzanfang: Die Luka Šibenik ist ein langes, schmales Becken zwischen hohem Land, im Inneren…
+- abschnitt: sec-09-04-krka
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.6, S. 178–179
+  - src-nga-pub132-2020-stand2024, Abschn. 11.5, S. 178
+  satz: Das Wasser der Krka fließt im Nordostteil in das Becken und erzeugt den ständigen Strom zum Kanal Sveti Ante (siehe
+    1.4).
+  absatzanfang: Das Wasser der Krka fließt im Nordostteil in das Becken und erzeugt den ständige…
+- abschnitt: sec-10-01-rt-movar-und-hrid-mulo
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.2, S. 177
+  satz: '**Smokvica Vela** liegt 0,5 sm NW von Rt Movar, mit einer Bank, die etwa 0,5 sm NNE reicht.'
+  absatzanfang: '**Smokvica Vela** liegt 0,5 sm NW von Rt Movar, mit einer Bank, die etwa 0,5 sm …'
+- abschnitt: sec-10-02-luka-rogoznica
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.3, S. 177–178
+  satz: Der kleine Ort Rogoznica liegt an der Nordwestseite der Insel mit einem Kai für kleine Fahrzeuge von 2 bis 3,4 m Tiefe.
+  absatzanfang: Die Luka Rogoznica (43°31'N, 15°58'E) ist eine von Land umschlossene Bucht zwisc…
+- abschnitt: sec-10-03-primosten
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.4, S. 178
+  satz: Der Hafen hört nach der Vorlage UKW-Kanal 10 und 16 ab (Stand 2011).
+  absatzanfang: Luka Primošten öffnet sich zwischen Rt Kremik und Rt Sela, 0,5 sm NNE. Der Badeo…
+- abschnitt: sec-10-03-primosten
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.4, S. 178
+  satz: +385 22 570 068, mit Tankstelle.
+  absatzanfang: 'Die große Marina in der Luka Peleš ist die **Marina Kremik**: 393 Plätze bis 25 …'
+- abschnitt: sec-10-04-blitvenica
+  belege:
+  - src-nga-pub132-2020-stand2024, Abschn. 11.6, S. 178–179
+  - src-nga-pub132-2020-stand2024, Abschn. 11.7, S. 179
+  satz: Otočić Blitvenica (43°37'N, 15°35'E) ist das südwestliche, äußerste Glied der Inseln, Felsen und Riffe vor dem Festland
+    in der Zufahrt nach Šibenik und trägt ein Leuchtfeuer auf einem auffälligen 21 m…
+  absatzanfang: Otočić Blitvenica (43°37'N, 15°35'E) ist das südwestliche, äußerste Glied der In…
+pruefmarker:
+- abschnitt: sec-01-05-ostseite-und-bora
+  hinweis: Hafen Mandre im Einzelnen
+  verbleib: Als offener Befund in editorial/initialisierung-norddalmatien-2026-12-08.yml geführt; im Text als offene Frage
+    formuliert, wo sie für den Leser wichtig ist.
+- abschnitt: sec-02-04-novsko-zdrilo
+  hinweis: ob die Warnung von 1994 förmlich aufgehoben ist
+  verbleib: Als offener Befund in editorial/initialisierung-norddalmatien-2026-12-08.yml geführt; im Text als offene Frage
+    formuliert, wo sie für den Leser wichtig ist.
+- abschnitt: sec-02-05-novigradsko-more-und-karinsko-more
+  hinweis: Liegeplätze in Novigrad und am Karinsko more
+  verbleib: Als offener Befund in editorial/initialisierung-norddalmatien-2026-12-08.yml geführt; im Text als offene Frage
+    formuliert, wo sie für den Leser wichtig ist.
+- abschnitt: sec-05-03-biograd
+  hinweis: Häfen Preko und Kukljica im Einzelnen
+  verbleib: Als offener Befund in editorial/initialisierung-norddalmatien-2026-12-08.yml geführt; im Text als offene Frage
+    formuliert, wo sie für den Leser wichtig ist.
+- abschnitt: sec-06-04-telascica
+  hinweis: Preisliste 2027 des Naturparks nach Veröffentlichung
+  verbleib: Als offener Befund in editorial/initialisierung-norddalmatien-2026-12-08.yml geführt; im Text als offene Frage
+    formuliert, wo sie für den Leser wichtig ist.
+- abschnitt: sec-07-01-ueberblick
+  hinweis: Parkgrenzen und Ankerverbotszonen nach der Parkkarte; Preisliste 2027 nach Veröffentlichung
+  verbleib: Als offener Befund in editorial/initialisierung-norddalmatien-2026-12-08.yml geführt; im Text als offene Frage
+    formuliert, wo sie für den Leser wichtig ist.
+- abschnitt: sec-08-03-pirovacki-zaljev
+  hinweis: Öffnungszeiten der Brücke Tisno im laufenden Jahr
+  verbleib: Als offener Befund in editorial/initialisierung-norddalmatien-2026-12-08.yml geführt; im Text als offene Frage
+    formuliert, wo sie für den Leser wichtig ist.
+abschnittslisten:
+- abschnitt: sec-01-05-ostseite-und-bora
+  ueberschrift: Für die Recherche verwendete Quellen
+  eintraege:
+  - NGA, Pub. 132 (2011), 11.16, 11.20, 11.21 und 11.25.
+  - 'Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Pag, Šimuni), onboardonline, sailingeurope.'
+  - Recherche 27.11.2026 (Lauf run-002)
+- abschnitt: sec-02-05-novigradsko-more-und-karinsko-more
+  ueberschrift: Für die Recherche verwendete Quellen
+  eintraege:
+  - NGA, Pub. 132 (2011), 11.17 bis 11.19.
+  - 'Recherche 27.11.2026 (Lauf run-001): sea-seek (nach NGA Pub. 132), everand (Reisebericht).'
+  - Recherche 27.11.2026 (Lauf run-002)
+- abschnitt: sec-03-06-molat
+  ueberschrift: Quellen
+  eintraege:
+  - NGA, Pub. 132 (2011), 11.14, 11.22 bis 11.24.
+  - 'Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Premuda, Ist, Molat), total-croatia-sailing, cyr.com.hr, noforeignland.'
+  - Recherche 27.11.2026 (Lauf run-002)
+- abschnitt: sec-04-03-kueste-noerdlich-von-zadar
+  ueberschrift: Für die Recherche verwendete Quellen
+  eintraege:
+  - NGA, Pub. 132 (2011), 11.9, 11.10 und 11.16.
+  - 'Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Zadar, Marinas), noonsite, ADAC Skipper-Portal, PredictWind.'
+  - Recherche 27.11.2026 (Lauf run-002)
+- abschnitt: sec-05-05-rivanjski-kanal
+  ueberschrift: Für die Recherche verwendete Quellen
+  eintraege:
+  - NGA, Pub. 132 (2011), 11.8, 11.9 und 11.11.
+  - 'Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Marina Kornati), Ilirija, HTZ (2023), Tourismusverband Region Zadar.'
+  - Recherche 27.11.2026 (Lauf run-002)
+- abschnitt: sec-06-04-telascica
+  ueberschrift: Quellen
+  eintraege:
+  - NGA, Pub. 132 (2011), 11.11 bis 11.14.
+  - 'Recherche 27.11.2026 (Lauf run-001): Naturpark Telašćica, my-sea, SeaHelp, CruisersWiki (Dugi Otok), noonsite, internationalparks.org.'
+  - Recherche 27.11.2026 (Lauf run-002)
+  - Recherche 27.11.2026 (Lauf run-003, Preislisten)
+- abschnitt: sec-08-03-pirovacki-zaljev
+  ueberschrift: Für die Recherche verwendete Quellen
+  eintraege:
+  - NGA, Pub. 132 (2011), 11.7 und 11.8.
+  - 'Recherche 27.11.2026 (Lauf run-001): SeaHelp, HTZ (2023), CruisersWiki (Marina Jezera), my-sea, PredictWind, Yachtrevue
+    (2025).'
+  - Recherche 27.11.2026 (Lauf run-002)
+- abschnitt: sec-09-04-krka
+  ueberschrift: Für die Recherche verwendete Quellen
+  eintraege:
+  - NGA, Pub. 132 (2011), 11.1, 11.5 und 11.6.
+  - 'Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Krka, Marina Skradin), total-croatia-sailing, SeaHelp, my-sea.'
+  - Recherche 27.11.2026 (Lauf run-002)
+  - Recherche 27.11.2026 (Lauf run-003, Preislisten)
+- abschnitt: sec-10-04-blitvenica
+  ueberschrift: Quellen
+  eintraege:
+  - NGA, Pub. 132 (2011), 11.2 bis 11.4 und 11.7.
+  - 'Recherche 27.11.2026 (Lauf run-001): CruisersWiki (Marina Kremik, Primošten, Marina Frapa), Marina Frapa, total-croatia-sailing.'
+  - Recherche 27.11.2026 (Lauf run-002)

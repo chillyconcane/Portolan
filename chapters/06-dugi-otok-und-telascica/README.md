@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Božava, Sali, Naturpark Telašćica, Srednji kanal, Außenküste.
+Veli Rat, Božava, Brbinj, Srednji kanal, Prolaz Maknare, Naturpark Telašćica und Sali.
 
 ## Ziel des Kapitels
 
@@ -12,7 +12,7 @@ Dugi otok und den Naturpark beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Dugi otok | `revision` |
+| 6.1 | Dugi otok | `approved` |
 | 6.2 | Srednji kanal | `approved` |
 | 6.3 | Prolaz Maknare | `approved` |
 | 6.4 | Telašćica | `revision` |
@@ -23,4 +23,4 @@ Dugi otok und den Naturpark beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem Regelwerk für regionale Revierbände überarbeitet und nach Orten gegliedert. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

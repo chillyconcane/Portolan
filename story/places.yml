@@ -1,5 +1,3 @@
-# Ortsregister: vorhandene IDs und Positionen erhalten. Fortschreibung 8. Dezember 2026.
-# Ansteuerungslandmarken stehen getrennt in research/ansteuerungspositionen.yml.
 places:
 - id: pl-paski-kanal
   name: Paški kanal
@@ -27,8 +25,8 @@ places:
     accuracy_unit: sm
     source: text
     note: 'Übernommen aus chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/02-ljubacka-vrata-und-ninsko-ljubacki-kanal.md,
-      Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c: Ninsko-Ljubački kanal (44°18''N, 15°15''E). Übersichtspunkt
-      des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
+      Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c: Ninsko-Ljubački kanal (44°18''N, 15°15''E). Übersichtspunkt des benannten
+      Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
 - id: pl-ljubacka-vrata
   name: Ljubačka vrata
   kind: Ort
@@ -48,7 +46,6 @@ places:
   name: Novigradsko more
   kind: Ort
   sections:
-  - sec-02-04-novsko-zdrilo
   - sec-02-05-novigradsko-more-und-karinsko-more
   position:
     lat: 44.2
@@ -83,8 +80,8 @@ places:
     accuracy_unit: sm
     source: text
     note: 'Übernommen aus chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
-      Silbanski kanal (44°22''N, 14°38''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt;
-      Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
+      Silbanski kanal (44°22''N, 14°38''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
 - id: pl-prolaz-maknare
   name: Prolaz Maknare
   kind: Durchfahrt
@@ -98,8 +95,8 @@ places:
     accuracy_unit: sm
     source: text
     note: 'Übernommen aus chapters/06-dugi-otok-und-telascica/sections/03-prolaz-maknare.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
-      Prolaz Maknare (44°12''N, 14°56''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt;
-      Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
+      Prolaz Maknare (44°12''N, 14°56''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
 - id: pl-pasmanski-kanal
   name: Pašmanski kanal
   kind: Kanal
@@ -116,8 +113,8 @@ places:
     accuracy_unit: sm
     source: text
     note: 'Übernommen aus chapters/05-ugljan-und-pasman/sections/02-pasmanski-kanal.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
-      Pašmanski kanal (43°56''N, 15°25''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt;
-      Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
+      Pašmanski kanal (43°56''N, 15°25''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
 - id: pl-otocic-ostarije
   name: Otočić Ostarije
   kind: Inselchen
@@ -141,8 +138,8 @@ places:
     lon: 15
     source: text
     note: '44°10''N, 15°00''E; Übersichtspunkt des Kanals. Quelle: Buchtext am Ausgangscommit 5a2e8de5b9b5933765a21cbb1e99d84f6aebfe33,
-      abgerufen/gelesen 8. Dezember 2026. Übertragene Textangabe, keine Autorbestätigung. Betreibertexte nennen
-      kein geodätisches Datum; Darstellung als geografische Dezimalgrad, nicht als vermessene Position bestätigt.'
+      abgerufen/gelesen 8. Dezember 2026. Übertragene Textangabe, keine Autorbestätigung. Betreibertexte nennen kein geodätisches
+      Datum; Darstellung als geografische Dezimalgrad, nicht als vermessene Position bestätigt.'
 - id: pl-zirjanski-kanal
   name: Žirjanski kanal
   kind: Kanal
@@ -155,8 +152,8 @@ places:
     accuracy_unit: sm
     source: text
     note: 'Übernommen aus chapters/08-murter-und-vodice/sections/01-zirjanski-kanal.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
-      Žirjanski kanal (43°40''N, 15°41''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt;
-      Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
+      Žirjanski kanal (43°40''N, 15°41''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
 - id: pl-otocic-hrbosnjak
   name: Otočić Hrbošnjak
   kind: Inselchen
@@ -195,8 +192,8 @@ places:
     accuracy_unit: sm
     source: text
     note: 'Übernommen aus chapters/08-murter-und-vodice/sections/02-vrgadski-kanal.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
-      Vrgadski kanal (43°50''N, 15°33''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt;
-      Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
+      Vrgadski kanal (43°50''N, 15°33''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
 - id: pl-otocic-prisnjak
   name: Otočić Prišnjak
   kind: Inselchen
@@ -215,7 +212,6 @@ places:
   kind: Kanal
   sections:
   - sec-09-01-zufahrten-nach-sibenik
-  - sec-09-03-sibenik
   position:
     lat: 43.66667
     lon: 15.86667
@@ -223,8 +219,8 @@ places:
     accuracy_unit: sm
     source: text
     note: 'Übernommen aus chapters/09-sibenik-und-krka/sections/01-zufahrten-nach-sibenik.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
-      Šibenski kanal (43°40''N, 15°52''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt;
-      Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
+      Šibenski kanal (43°40''N, 15°52''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
 - id: pl-zlarinski-kanal
   name: Zlarinski kanal
   kind: Kanal
@@ -237,8 +233,8 @@ places:
     accuracy_unit: sm
     source: text
     note: 'Übernommen aus chapters/09-sibenik-und-krka/sections/01-zufahrten-nach-sibenik.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
-      Zlarinski kanal (43°41''N, 15°49''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt;
-      Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
+      Zlarinski kanal (43°41''N, 15°49''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
 - id: pl-rt-movar
   name: Rt Movar
   kind: Kap
@@ -329,9 +325,9 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'Übernommen aus chapters/01-pag/sections/01-ueberblick.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
-      Pag (44°25''N, 15°04''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
-      in diesem Lauf nicht neu bestätigt.'
+    note: 'Übernommen aus chapters/01-pag/sections/01-ueberblick.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c: Pag (44°25''N,
+      15°04''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle in diesem Lauf nicht
+      neu bestätigt.'
 - id: pl-paski-zaljev
   name: Paški zaljev
   kind: Bucht
@@ -351,25 +347,42 @@ places:
   kind: Ort
   sections:
   - sec-01-02-paski-zaljev-und-pag-stadt
+  position:
+    lat: 44.44667
+    lon: 15.05167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 12688: Hafenfeuer Pag bei Rt Golija (44° 26.8'' N, 15° 03.1'' E). Ansteuerungsangabe,
+      Bezugspunkt ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen etwa 0,3'' westlich anderer Angaben;
+      maßgeblich ist die Seekarte.'
 - id: pl-rt-deda
   name: Rt Deda
   kind: Kap
   sections:
   - sec-01-03-stara-novalja
   position:
-    lat: 44.61667
-    lon: 14.86667
-    accuracy: 1
+    lat: 44.605
+    lon: 14.87167
+    accuracy: 0.1
     accuracy_unit: sm
     source: text
-    note: 'Übernommen aus chapters/01-pag/sections/03-stara-novalja.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
-      Rt Deda (44°37''N, 14°52''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
-      in diesem Lauf nicht neu bestätigt.'
+    note: Feuerposition Rt Deda nach NGA Pub. 113, November 2025, Nr. 12640 (44°36,3'N, 14°52,3'E). Bezugspunkt ist das Feuer,
+      kein Einfahrts- oder Ankerwegpunkt. Ersetzt die gerundete Seehandbuchangabe 44°37'N, 14°52'E.
 - id: pl-stara-novalja
   name: Stara Novalja
   kind: Ort
   sections:
   - sec-01-03-stara-novalja
+  position:
+    lat: 44.605
+    lon: 14.87167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 12640: Feuer Rt Deda an der Einfahrt der Uvala Stara Novalja (44° 36.3'' N, 14°
+      52.3'' E). Ansteuerungsangabe, Bezugspunkt ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen etwa
+      0,3'' westlich anderer Angaben; maßgeblich ist die Seekarte.'
 - id: pl-rt-lun
   name: Rt Lun
   kind: Kap
@@ -382,8 +395,8 @@ places:
     accuracy_unit: sm
     source: text
     note: 'Übernommen aus chapters/01-pag/sections/04-rt-lun-und-paski-kanal.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
-      Rt Lun (44°42''N, 14°44''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
-      in diesem Lauf nicht neu bestätigt.'
+      Rt Lun (44°42''N, 14°44''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle in
+      diesem Lauf nicht neu bestätigt.'
 - id: pl-dolfin
   name: Dolfin
   kind: Insel
@@ -396,14 +409,14 @@ places:
     accuracy_unit: sm
     source: text
     note: 'Übernommen aus chapters/01-pag/sections/04-rt-lun-und-paski-kanal.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
-      Dolfin (44°41''N, 14°41''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
-      in diesem Lauf nicht neu bestätigt.'
+      Dolfin (44°41''N, 14°41''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle in
+      diesem Lauf nicht neu bestätigt.'
 - id: pl-velebitski-kanal
   name: Velebitski kanal
   kind: Kanal
   sections:
-  - sec-01-05-ostseite-und-bora
   - sec-02-01-suedlicher-velebitski-kanal
+  - sec-01-01-ueberblick
 - id: pl-aci-marina-simuni
   name: ACI Marina Šimuni
   kind: Marina
@@ -414,11 +427,29 @@ places:
   kind: Ort
   sections:
   - sec-01-05-ostseite-und-bora
+  position:
+    lat: 44.555
+    lon: 14.88333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 12644: Feuer am Südkopf des Hafenpiers Novalja (44° 33.3'' N, 14° 53.0'' E). Ansteuerungsangabe,
+      Bezugspunkt ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen etwa 0,3'' westlich anderer Angaben;
+      maßgeblich ist die Seekarte.'
 - id: pl-otocici-razanci
   name: Otočići Ražanci
   kind: Inselchen
   sections:
   - sec-02-01-suedlicher-velebitski-kanal
+  position:
+    lat: 44.31667
+    lon: 15.355
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 12728: Feuer auf Otočić Ražanac Veli (44° 19.0'' N, 15° 21.3'' E). Ansteuerungsangabe,
+      Bezugspunkt ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen etwa 0,3'' westlich anderer Angaben;
+      maßgeblich ist die Seekarte.'
 - id: pl-kanal-nove-povljane
   name: Kanal Nove Povljane
   kind: Ort
@@ -430,9 +461,9 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'Übernommen aus chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/03-kanal-nove-povljane.md,
-      Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c: Kanal Nove Povljane (44°19''N, 15°05''E). Übersichtspunkt
-      des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
+    note: 'Übernommen aus chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/03-kanal-nove-povljane.md, Stand
+      2d30e04ac9a950edccbe0cdd0708a31081eeb45c: Kanal Nove Povljane (44°19''N, 15°05''E). Übersichtspunkt des benannten Objekts,
+      kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
 - id: pl-novsko-zdrilo
   name: Novsko ždrilo
   kind: Durchfahrt
@@ -443,18 +474,34 @@ places:
     lon: 15.51666667
     source: text
     note: '44°15''N, 15°31''E; Übersichtspunkt der Durchfahrt. Quelle: Buchtext am Ausgangscommit 5a2e8de5b9b5933765a21cbb1e99d84f6aebfe33,
-      abgerufen/gelesen 8. Dezember 2026. Übertragene Textangabe, keine Autorbestätigung. Betreibertexte nennen
-      kein geodätisches Datum; Darstellung als geografische Dezimalgrad, nicht als vermessene Position bestätigt.'
+      abgerufen/gelesen 8. Dezember 2026. Übertragene Textangabe, keine Autorbestätigung. Betreibertexte nennen kein geodätisches
+      Datum; Darstellung als geografische Dezimalgrad, nicht als vermessene Position bestätigt.'
 - id: pl-maslenica
   name: Maslenica
   kind: Ort
   sections:
   - sec-02-04-novsko-zdrilo
+  position:
+    lat: 44.21667
+    lon: 15.55
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (Stand 2024), Abschn. 11.19: Maslenica (44°13''N, 15°33''E). Übersichtspunkt des Objekts, kein Wegpunkt.'
 - id: pl-luka-novigrad
   name: Luka Novigrad
   kind: Hafen
   sections:
   - sec-02-05-novigradsko-more-und-karinsko-more
+  position:
+    lat: 44.18833
+    lon: 15.55333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 12768: Feuer auf Rt Sveti Nikola an der Einfahrt der Luka Novigrad (44° 11.3''
+      N, 15° 33.2'' E). Ansteuerungsangabe, Bezugspunkt ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen
+      etwa 0,3'' westlich anderer Angaben; maßgeblich ist die Seekarte.'
 - id: pl-karinsko-zdrilo
   name: Karinsko ždrilo
   kind: Durchfahrt
@@ -475,6 +522,13 @@ places:
   kind: Ort
   sections:
   - sec-02-05-novigradsko-more-und-karinsko-more
+  position:
+    lat: 44.19917
+    lon: 15.68167
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Wikidata Q988388 („Obrovac“), abgerufen 08.12.2026; Übersichtspunkt, nicht amtlich. Ortsmitte, kein Liegeplatz.
 - id: pl-kvarnericka-vrata
   name: Kvarnerićka vrata
   kind: Durchfahrt
@@ -487,8 +541,8 @@ places:
     accuracy_unit: sm
     source: text
     note: 'Übernommen aus chapters/03-olib-silba-premuda-und-molat/sections/02-kvarnericka-vrata.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
-      Kvarnerićka vrata (44°26''N, 14°34''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt;
-      Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
+      Kvarnerićka vrata (44°26''N, 14°34''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
 - id: pl-silba
   name: Silba
   kind: Insel
@@ -501,8 +555,8 @@ places:
     accuracy_unit: sm
     source: text
     note: 'Übernommen aus chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
-      Silba (44°23''N, 14°42''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
-      in diesem Lauf nicht neu bestätigt.'
+      Silba (44°23''N, 14°42''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle in
+      diesem Lauf nicht neu bestätigt.'
 - id: pl-olib
   name: Olib
   kind: Insel
@@ -515,8 +569,8 @@ places:
     accuracy_unit: sm
     source: text
     note: 'Übernommen aus chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
-      Olib (44°23''N, 14°47''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
-      in diesem Lauf nicht neu bestätigt.'
+      Olib (44°23''N, 14°47''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle in
+      diesem Lauf nicht neu bestätigt.'
 - id: pl-planik
   name: Planik
   kind: Insel
@@ -534,18 +588,35 @@ places:
     accuracy_unit: sm
     source: text
     note: 'Übernommen aus chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
-      Olipski kanal (44°22''N, 14°44''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt;
-      Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
+      Olipski kanal (44°22''N, 14°44''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
 - id: pl-silba-osthafen
   name: Silba – Osthafen
   kind: Ort
   sections:
   - sec-03-03-silba-und-olib
+  position:
+    lat: 44.375
+    lon: 14.70167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: Lage des Feuers nach NGA Pub. 113, November 2025, Nr. 12804 (Silbinski Kanal, breakwater, head, Fl R 2s); Namens-
+      und Kennungsbezug zum Buchtext eindeutig. Wellenbrecherkopf, kein Liegeplatz.
 - id: pl-zalic
   name: Žalić
   kind: Ort
   sections:
   - sec-03-03-silba-und-olib
+  position:
+    lat: 44.37333
+    lon: 14.69167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 12792: Feuer am Molenkopf Žalić (44° 22.4'' N, 14° 41.5'' E). Ansteuerungsangabe,
+      Bezugspunkt ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen etwa 0,3'' westlich anderer Angaben;
+      maßgeblich ist die Seekarte.'
 - id: pl-uvala-sv-ante-auf-silba
   name: Uvala Sv. Ante auf Silba
   kind: Bucht
@@ -556,6 +627,15 @@ places:
   kind: Hafen
   sections:
   - sec-03-03-silba-und-olib
+  position:
+    lat: 44.38
+    lon: 14.775
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 12812: Feuer am Wellenbrecherkopf Luka Olib (44° 22.8'' N, 14° 46.5'' E). Ansteuerungsangabe,
+      Bezugspunkt ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen etwa 0,3'' westlich anderer Angaben;
+      maßgeblich ist die Seekarte.'
 - id: pl-premuda
   name: Premuda
   kind: Insel
@@ -575,6 +655,14 @@ places:
   kind: Insel
   sections:
   - sec-03-04-premuda-und-skarda
+  position:
+    lat: 44.28333
+    lon: 14.71667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (Stand 2024), Abschn. 11.22: Škarda (44°17''N, 14°43''E); dieselbe Angabe steht dort irrtümlich auch
+      für Premuda. Übersichtspunkt des Objekts, kein Wegpunkt.'
 - id: pl-premudska-vrata
   name: Premudska vrata
   kind: Durchfahrt
@@ -585,6 +673,15 @@ places:
   kind: Hafen
   sections:
   - sec-03-04-premuda-und-skarda
+  position:
+    lat: 44.33667
+    lon: 14.59333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 12784: Feuer am Nordmolenkopf Luka Krijal (44° 20.2'' N, 14° 35.6'' E). Ansteuerungsangabe,
+      Bezugspunkt ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen etwa 0,3'' westlich anderer Angaben;
+      maßgeblich ist die Seekarte.'
 - id: pl-ist
   name: Ist
   kind: Insel
@@ -597,13 +694,21 @@ places:
     accuracy_unit: sm
     source: text
     note: 'Übernommen aus chapters/03-olib-silba-premuda-und-molat/sections/05-ist.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
-      Ist (44°16''N, 14°45''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
-      in diesem Lauf nicht neu bestätigt.'
+      Ist (44°16''N, 14°45''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle in diesem
+      Lauf nicht neu bestätigt.'
 - id: pl-ist-hafen
   name: Ist – Hafen
   kind: Hafen
   sections:
   - sec-03-05-ist
+  position:
+    lat: 44.27
+    lon: 14.76667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: Lage des Feuers nach NGA Pub. 113, November 2025, Nr. 12828 (Uvala Siroka, mole, head, Fl G 3s, unter Otok Ist);
+      Namens- und Kennungsbezug zum Buchtext eindeutig. Molenkopf.
 - id: pl-prolaz-zapuntel
   name: Prolaz Zapuntel
   kind: Durchfahrt
@@ -621,38 +726,85 @@ places:
     accuracy_unit: sm
     source: text
     note: 'Übernommen aus chapters/03-olib-silba-premuda-und-molat/sections/06-molat.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
-      Molat (44°14''N, 14°51''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
-      in diesem Lauf nicht neu bestätigt.'
+      Molat (44°14''N, 14°51''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle in
+      diesem Lauf nicht neu bestätigt.'
 - id: pl-rt-bonaster
   name: Rt Bonaster
   kind: Kap
   sections:
   - sec-03-06-molat
+  position:
+    lat: 44.2
+    lon: 14.83833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 12836: Feuer auf Rt Bonaster (44° 12.0'' N, 14° 50.3'' E). Ansteuerungsangabe,
+      Bezugspunkt ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen etwa 0,3'' westlich anderer Angaben;
+      maßgeblich ist die Seekarte.'
 - id: pl-brguljski-zaljev
   name: Brguljski zaljev
   kind: Bucht
   sections:
   - sec-03-06-molat
+  position:
+    lat: 44.21167
+    lon: 14.84444
+    accuracy: 0.5
+    accuracy_unit: sm
+    source: estimate
+    note: Wikidata Q25300523 („Brguljski Zaliv“), abgerufen 08.12.2026; Übersichtspunkt, nicht amtlich. Buchtmitte.
 - id: pl-uvala-lucina-auf-molat
   name: Uvala Lucina auf Molat
   kind: Bucht
   sections:
   - sec-03-06-molat
+  position:
+    lat: 44.21155
+    lon: 14.87061
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: 'Google Maps (Ortseintrag „Uvala Lučina“), abgerufen 08.12.2026 auf Peters Hinweis; Verzeichnisangabe, nicht amtlich. '
 - id: pl-uvala-vrulje-auf-molat
   name: Uvala Vrulje auf Molat
   kind: Bucht
   sections:
   - sec-03-06-molat
+  position:
+    lat: 44.22964
+    lon: 14.83269
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: estimate
+    note: Google Maps (Ortseintrag „Beach Vrulje“), abgerufen 08.12.2026 auf Peters Hinweis; Verzeichnisangabe, nicht amtlich.
+      Strand in der Bucht; Buchtname bei Google nicht eigens geführt.
 - id: pl-luka-jazi
   name: Luka Jazi
   kind: Hafen
   sections:
   - sec-03-06-molat
+  position:
+    lat: 44.21897
+    lon: 14.88006
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Google Maps (Ortseintrag „Luka Jazi“), abgerufen 08.12.2026 auf Peters Hinweis; Verzeichnisangabe, nicht amtlich.
+      Wikidata Q25295251 nennt gerundet 44°14′N, 14°53′E, rund 0,9 sm nordöstlich.
 - id: pl-uvala-zapuntel
   name: Uvala Zapuntel
   kind: Bucht
   sections:
   - sec-03-06-molat
+  position:
+    lat: 44.26667
+    lon: 14.8
+    accuracy: 0.5
+    accuracy_unit: sm
+    source: estimate
+    note: Wikidata Q25287128 („Luka Zapuntel“), abgerufen 08.12.2026; Übersichtspunkt, nicht amtlich. Angabe auf eine Bogenminute
+      gerundet.
 - id: pl-zadarski-kanal
   name: Zadarski kanal
   kind: Kanal
@@ -677,16 +829,45 @@ places:
   kind: Kap
   sections:
   - sec-04-01-zadarski-kanal-und-ansteuerung
+  position:
+    lat: 44.18
+    lon: 15.155
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 12988: Feuer auf Rt Radman (Luka Petrčane) (44° 10.8'' N, 15° 09.3'' E). Ansteuerungsangabe,
+      Bezugspunkt ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen etwa 0,3'' westlich anderer Angaben;
+      maßgeblich ist die Seekarte.'
 - id: pl-otocic-osljak
   name: Otočić Ošljak
   kind: Inselchen
   sections:
   - sec-04-01-zadarski-kanal-und-ansteuerung
+  position:
+    lat: 44.07833
+    lon: 15.21
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 12976: Feuer an der Nordostspitze von Otočić Ošljak (44° 04.7'' N, 15° 12.6''
+      E). Ansteuerungsangabe, Bezugspunkt ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen etwa 0,3''
+      westlich anderer Angaben; maßgeblich ist die Seekarte.'
 - id: pl-bokanjac
   name: Bokanjac
   kind: Ort
   sections:
   - sec-04-01-zadarski-kanal-und-ansteuerung
+  position:
+    lat: 44.13435
+    lon: 15.24129
+    accuracy: 0.5
+    accuracy_unit: sm
+    source: derived
+    note: 'Aus dem Buchtext hergeleitet: „1,5 sm NO von Zadar“ (4.1). Hügel, kein Seezeichen.'
+    derived:
+      from: pl-zadar
+      bearing: 45
+      distance: 1.5
 - id: pl-zadar
   name: Zadar
   kind: Ort
@@ -698,44 +879,107 @@ places:
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'Übernommen aus chapters/04-zadar/sections/02-zadar.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
-      Zadar (44°07''N, 15°13''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
-      in diesem Lauf nicht neu bestätigt.'
+    note: 'Übernommen aus chapters/04-zadar/sections/02-zadar.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c: Zadar (44°07''N,
+      15°13''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle in diesem Lauf nicht
+      neu bestätigt.'
 - id: pl-luka-zadar
   name: Luka Zadar
   kind: Hafen
   sections:
   - sec-04-02-zadar
+  position:
+    lat: 44.11833
+    lon: 15.225
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 12996: Feuer am Wellenbrecherkopf Zadar (44° 07.1'' N, 15° 13.5'' E). Ansteuerungsangabe,
+      Bezugspunkt ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen etwa 0,3'' westlich anderer Angaben;
+      maßgeblich ist die Seekarte.'
 - id: pl-marina-zadar
   name: Marina Zadar
   kind: Marina
   sections:
   - sec-04-02-zadar
+  position:
+    lat: 44.119
+    lon: 15.22787
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: Google Maps (Ortseintrag „Marina Zadar“), abgerufen 08.12.2026 auf Peters Hinweis; Verzeichnisangabe, nicht amtlich.
+      Übereinstimmend mit Wikidata Q64148011 (44,1192 N, 15,22792 E).
 - id: pl-marina-vitrenjak
   name: Marina Vitrenjak
   kind: Marina
   sections:
   - sec-04-02-zadar
+  position:
+    lat: 44.12703
+    lon: 15.21622
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Google Maps (Ortseintrag „Marina Vitrenjak“), abgerufen 08.12.2026 auf Peters Hinweis; Verzeichnisangabe, nicht
+      amtlich. Passt zur Textangabe 0,5 sm nördlich der Marina Zadar.
 - id: pl-marina-borik
   name: Marina Borik
   kind: Marina
   sections:
   - sec-04-02-zadar
+  position:
+    lat: 44.13
+    lon: 15.21
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: 'Entscheidung Peter 08.12.2026: gerundete Betreiberposition übernehmen. Betreiberauftritt D-Marin nennt 44°7′47″N
+      und 44°07′54″N bei 15°12′36″E; gerundet auf 44°07,8''N, 15°12,6''E. Marinastandort, kein Ansteuerungspunkt.'
 - id: pl-marina-dalmacija
   name: Marina Dalmacija
   kind: Marina
   sections:
   - sec-04-02-zadar
+  position:
+    lat: 44.05333
+    lon: 15.3
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: 'Entscheidung Peter 08.12.2026: gerundete Betreiberposition übernehmen. Betreiberauftritt D-Marin nennt 44°3′14″N,
+      15°18′1″E und 44°3′10″N, 15°18′4″E; gerundet auf 44°03,2''N, 15°18,0''E. Marinastandort, kein Ansteuerungspunkt.'
 - id: pl-luka-gazenica
   name: Luka Gaženica
   kind: Hafen
   sections:
   - sec-04-02-zadar
+  position:
+    lat: 44.08721
+    lon: 15.25771
+    accuracy: 0.5
+    accuracy_unit: sm
+    source: derived
+    note: 'Aus dem Buchtext hergeleitet: „2,5 sm SO der Stadt“ (4.2).'
+    derived:
+      from: pl-zadar
+      bearing: 135
+      distance: 2.5
 - id: pl-sidriste-zaton
   name: Sidrište Zaton
   kind: Bucht
   sections:
   - sec-04-03-kueste-noerdlich-von-zadar
+  position:
+    lat: 44.23465
+    lon: 15.12998
+    accuracy: 1
+    accuracy_unit: sm
+    source: derived
+    note: 'Aus dem Buchtext hergeleitet: Bucht „zwischen Rt Skala und Rt Artić, 4,5 sm NNW“ (4.3); Mitte der Strecke.'
+    derived:
+      from: pl-rt-skala
+      bearing: 337.5
+      distance: 2.25
 - id: pl-vir
   name: Vir
   kind: Insel
@@ -748,13 +992,25 @@ places:
     accuracy_unit: sm
     source: text
     note: 'Übernommen aus chapters/04-zadar/sections/03-kueste-noerdlich-von-zadar.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
-      Vir (44°18''N, 15°04''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
-      in diesem Lauf nicht neu bestätigt.'
+      Vir (44°18''N, 15°04''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle in diesem
+      Lauf nicht neu bestätigt.'
 - id: pl-privlacki-zaton
   name: Privlački zaton
   kind: Bucht
   sections:
   - sec-04-03-kueste-noerdlich-von-zadar
+  position:
+    lat: 44.28114
+    lon: 15.09357
+    accuracy: 1
+    accuracy_unit: sm
+    source: derived
+    note: 'Aus dem Buchtext hergeleitet: „zwischen Rt Artić und Rt Kozjak, 2 sm NW“ (4.3), Rt Artić „4,5 sm NNW“ von Rt Skala;
+      Mitte der Strecke Artić–Kozjak.'
+    derived:
+      from: pl-rt-skala
+      bearing: 333.5
+      distance: 5.44
 - id: pl-privlacki-gaz
   name: Privlački gaz
   kind: Durchfahrt
@@ -775,21 +1031,55 @@ places:
   kind: Ort
   sections:
   - sec-05-03-biograd
+  position:
+    lat: 43.93667
+    lon: 15.43833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 13052: Feuer am Nordwestmolenkopf Biograd (43° 56.2'' N, 15° 26.3'' E). Ansteuerungsangabe,
+      Bezugspunkt ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen etwa 0,3'' westlich anderer Angaben;
+      maßgeblich ist die Seekarte.'
 - id: pl-marina-kornati
   name: Marina Kornati
   kind: Marina
   sections:
   - sec-05-03-biograd
+  position:
+    lat: 43.94258
+    lon: 15.44562
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Google Maps (Ortseintrag „Marina Kornati – Ilirija d.d.“), abgerufen 08.12.2026 auf Peters Hinweis; Verzeichnisangabe,
+      nicht amtlich. Hauptteil der Marina; ein Südteil liegt nahe der Marina Šangulin.
 - id: pl-marina-sangulin
   name: Marina Šangulin
   kind: Marina
   sections:
   - sec-05-03-biograd
+  position:
+    lat: 43.93971
+    lon: 15.4419
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: 'Google Maps (Ortseintrag „Marina Šangulin“), abgerufen 08.12.2026 auf Peters Hinweis; Verzeichnisangabe, nicht
+      amtlich. '
 - id: pl-tkon
   name: Tkon
   kind: Ort
   sections:
   - sec-05-03-biograd
+  position:
+    lat: 43.92333
+    lon: 15.41833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 13058: Hafenfeuer Tkon (43° 55.4'' N, 15° 25.1'' E). Ansteuerungsangabe, Bezugspunkt
+      ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen etwa 0,3'' westlich anderer Angaben; maßgeblich
+      ist die Seekarte.'
 - id: pl-prolaz-zdrelac
   name: Prolaz Ždrelac
   kind: Durchfahrt
@@ -800,11 +1090,29 @@ places:
   kind: Inselchen
   sections:
   - sec-05-05-rivanjski-kanal
+  position:
+    lat: 44.17167
+    lon: 15.01
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 12908: Feuer auf dem südöstlichen Inselchen der Tri Sestrice (44° 10.3'' N, 15°
+      00.6'' E). Ansteuerungsangabe, Bezugspunkt ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen etwa
+      0,3'' westlich anderer Angaben; maßgeblich ist die Seekarte.'
 - id: pl-plicina-sajda
   name: Plićina Sajda
   kind: Untiefe
   sections:
   - sec-05-05-rivanjski-kanal
+  position:
+    lat: 44.18667
+    lon: 15.03333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 12952: Feuer auf Plićina Sajda (44° 11.2'' N, 15° 02.0'' E). Ansteuerungsangabe,
+      Bezugspunkt ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen etwa 0,3'' westlich anderer Angaben;
+      maßgeblich ist die Seekarte.'
 - id: pl-dugi-otok
   name: Dugi otok
   kind: Insel
@@ -845,8 +1153,8 @@ places:
     accuracy_unit: sm
     source: text
     note: 'Übernommen aus chapters/06-dugi-otok-und-telascica/sections/02-srednji-kanal.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
-      Srednji kanal (44°00''N, 15°13''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt;
-      Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
+      Srednji kanal (44°00''N, 15°13''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
 - id: pl-otocic-kosara
   name: Otočić Košara
   kind: Inselchen
@@ -859,18 +1167,35 @@ places:
     accuracy_unit: sm
     source: text
     note: 'Übernommen aus chapters/06-dugi-otok-und-telascica/sections/02-srednji-kanal.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
-      Otočić Košara (43°53''N, 15°24''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt;
-      Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
+      Otočić Košara (43°53''N, 15°24''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
 - id: pl-hrid-galijolica
   name: Hrid Galijolica
   kind: Felsen
   sections:
   - sec-06-02-srednji-kanal
+  position:
+    lat: 43.87667
+    lon: 15.37
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: Lage des Feuers nach NGA Pub. 113, November 2025, Nr. 12944 (Hrid Galigolica, Fl(2)R 10s); Kennung wie im Buchtext.
+      Der Text nennt 1,5 sm SW von Otočić Košara; die Feuerposition liegt rund 0,7 sm davon entfernt.
 - id: pl-otocic-golac
   name: Otočić Golac
   kind: Inselchen
   sections:
   - sec-06-03-prolaz-maknare
+  position:
+    lat: 44.18833
+    lon: 14.845
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 12844: Feuer am Nordufer von Otočić Golac (44° 11.3'' N, 14° 50.7'' E). Ansteuerungsangabe,
+      Bezugspunkt ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen etwa 0,3'' westlich anderer Angaben;
+      maßgeblich ist die Seekarte.'
 - id: pl-velo-zaplo
   name: Velo Zaplo
   kind: Durchfahrt
@@ -888,61 +1213,135 @@ places:
     accuracy_unit: sm
     source: text
     note: 'Übernommen aus chapters/06-dugi-otok-und-telascica/sections/04-telascica.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
-      Luka Telašćica (43°53''N, 15°10''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt;
-      Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
+      Luka Telašćica (43°53''N, 15°10''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
 - id: pl-sali
   name: Sali
   kind: Ort
   sections:
   - sec-06-04-telascica
+  position:
+    lat: 43.93583
+    lon: 15.16833
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Lage des Feuers nach NGA Pub. 113, November 2025, Nr. 12897 (Harbor, E. head, Fl G 3s) und 12902 (S. breakwater,
+      head, Fl R 3s), gemittelt. Die Namenszeile des Hafens fehlt in der Textebene; Zuordnung über die im Buch genannten Kennungen
+      Fl G 3s und Fl R 3s und die Lage am Südostende von Dugi otok.
 - id: pl-zaglav
   name: Zaglav
   kind: Ort
   sections:
   - sec-06-04-telascica
+  position:
+    lat: 43.94762
+    lon: 15.15196
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: derived
+    note: 'Aus dem Buchtext hergeleitet: „1 sm NW von Sali“ (6.4); Bezugspunkt Sali nach dem Feuerverzeichnis.'
+    derived:
+      from: pl-sali
+      bearing: 315
+      distance: 1
 - id: pl-uvala-triluke
   name: Uvala Triluke
   kind: Bucht
   sections:
   - sec-06-04-telascica
+  position:
+    lat: 43.94762
+    lon: 15.15196
+    accuracy: 0.5
+    accuracy_unit: sm
+    source: derived
+    note: 'Aus dem Buchtext hergeleitet: Zaglav liegt in der Uvala Triluke, „1 sm NW von Sali“ (6.4).'
+    derived:
+      from: pl-sali
+      bearing: 315
+      distance: 1
 - id: pl-bozava
   name: Božava
   kind: Ort
   sections:
-  - sec-06-04-telascica
+  - sec-06-01-dugi-otok
+  position:
+    lat: 44.14167
+    lon: 14.91167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 12876: Feuer auf Rt Sv. Nedjelja an der Einfahrt von Božava (44° 08.5'' N, 14°
+      54.7'' E). Ansteuerungsangabe, Bezugspunkt ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen etwa
+      0,3'' westlich anderer Angaben; maßgeblich ist die Seekarte.'
 - id: pl-brbinj
   name: Brbinj
   kind: Ort
   sections:
-  - sec-06-04-telascica
+  - sec-06-01-dugi-otok
+  position:
+    lat: 44.07333
+    lon: 15.00833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 12880: Feuer auf Rt Koromašnjak an der Einfahrt von Brbinj (44° 04.4'' N, 15°
+      00.5'' E). Ansteuerungsangabe, Bezugspunkt ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen etwa
+      0,3'' westlich anderer Angaben; maßgeblich ist die Seekarte.'
 - id: pl-uvala-lucina-bei-brbinj
   name: Uvala Lučina bei Brbinj
   kind: Bucht
   sections:
-  - sec-06-04-telascica
+  - sec-06-01-dugi-otok
+  position:
+    lat: 44.08333
+    lon: 14.99833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 12879: Feuer Lučina (44° 05.0'' N, 14° 59.9'' E). Ansteuerungsangabe, Bezugspunkt
+      ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen etwa 0,3'' westlich anderer Angaben; maßgeblich
+      ist die Seekarte.'
 - id: pl-marina-veli-rat
   name: Marina Veli Rat
   kind: Marina
   sections:
-  - sec-06-04-telascica
+  - sec-06-01-dugi-otok
   position:
     lat: 44.14338889
     lon: 14.84808333
     source: text
     note: 'N44°08′36.2″ / E14°50′53.1″; Detaillierter Standort-/Kontaktpunkt im Abschnitt Location; kein Einfahrtswaypoint.
-      Quelle: https://www.baotic-yachting.com/en/marinas/marina-veli-rat-dugi-otok, abgerufen/gelesen 8. Dezember
-      2026. Übertragene Textangabe, keine Autorbestätigung. Betreibertexte nennen kein geodätisches Datum; Darstellung
-      als geografische Dezimalgrad, nicht als vermessene Position bestätigt.'
+      Quelle: https://www.baotic-yachting.com/en/marinas/marina-veli-rat-dugi-otok, abgerufen/gelesen 8. Dezember 2026. Übertragene
+      Textangabe, keine Autorbestätigung. Betreibertexte nennen kein geodätisches Datum; Darstellung als geografische Dezimalgrad,
+      nicht als vermessene Position bestätigt.'
 - id: pl-kornat
   name: Kornat
   kind: Insel
   sections:
   - sec-07-01-ueberblick
+  position:
+    lat: 43.83333
+    lon: 15.28333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 132 (Stand 2024), Sektor 11: Kornat (43°50''N, 15°17''E). Übersichtspunkt des Objekts, kein Wegpunkt.'
 - id: pl-prolaz-proversa
   name: Prolaz Proversa
   kind: Durchfahrt
   sections:
   - sec-07-01-ueberblick
+  position:
+    lat: 43.88833
+    lon: 15.21
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 12875: Feuer auf Rt Proversa (43° 53.3'' N, 15° 12.6'' E). Ansteuerungsangabe,
+      Bezugspunkt ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen etwa 0,3'' westlich anderer Angaben;
+      maßgeblich ist die Seekarte.'
 - id: pl-nationalpark-kornati
   name: Nationalpark Kornati
   kind: Ort
@@ -970,18 +1369,34 @@ places:
     accuracy_unit: sm
     source: text
     note: 'Übernommen aus chapters/08-murter-und-vodice/sections/03-pirovacki-zaljev.md, Stand 2d30e04ac9a950edccbe0cdd0708a31081eeb45c:
-      Pirovački zaljev (43°50''N, 15°37''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt;
-      Ursprungsquelle in diesem Lauf nicht neu bestätigt.'
+      Pirovački zaljev (43°50''N, 15°37''E). Übersichtspunkt des benannten Objekts, kein Einfahrts-/Ankerwegpunkt; Ursprungsquelle
+      in diesem Lauf nicht neu bestätigt.'
 - id: pl-pirovac
   name: Pirovac
   kind: Ort
   sections:
   - sec-08-03-pirovacki-zaljev
+  position:
+    lat: 43.815
+    lon: 15.66667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 13072: Feuer am Südkopf des Kais Pirovac (43° 48.9'' N, 15° 40.0'' E). Ansteuerungsangabe,
+      Bezugspunkt ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen etwa 0,3'' westlich anderer Angaben;
+      maßgeblich ist die Seekarte.'
 - id: pl-tisno
   name: Tisno
   kind: Ort
   sections:
   - sec-08-03-pirovacki-zaljev
+  position:
+    lat: 43.8042
+    lon: 15.6433
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Wikidata Q930516 („Tisno“), abgerufen 08.12.2026; Übersichtspunkt, nicht amtlich. Ortsmitte bei der Klappbrücke.
 - id: pl-aci-marina-jezera
   name: ACI Marina Jezera
   kind: Marina
@@ -992,6 +1407,15 @@ places:
   kind: Ort
   sections:
   - sec-08-03-pirovacki-zaljev
+  position:
+    lat: 43.755
+    lon: 15.77667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 13168: Feuer am Südmolenkopf Vodice (43° 45.3'' N, 15° 46.6'' E). Ansteuerungsangabe,
+      Bezugspunkt ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen etwa 0,3'' westlich anderer Angaben;
+      maßgeblich ist die Seekarte.'
 - id: pl-sibenska-vrata
   name: Šibenska vrata
   kind: Durchfahrt
@@ -1002,21 +1426,56 @@ places:
   kind: Ort
   sections:
   - sec-09-02-kanal-sveti-ante
+  position:
+    lat: 43.72167
+    lon: 15.85
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 13184: Feuer auf Rt Jadrija an der Nordseite der Kanaleinfahrt (43° 43.3'' N,
+      15° 51.0'' E). Ansteuerungsangabe, Bezugspunkt ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen
+      etwa 0,3'' westlich anderer Angaben; maßgeblich ist die Seekarte.'
 - id: pl-rt-jadrija
   name: Rt Jadrija
   kind: Kap
   sections:
   - sec-09-02-kanal-sveti-ante
+  position:
+    lat: 43.72167
+    lon: 15.85
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 13184: Feuer auf Rt Jadrija (43° 43.3'' N, 15° 51.0'' E). Ansteuerungsangabe,
+      Bezugspunkt ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen etwa 0,3'' westlich anderer Angaben;
+      maßgeblich ist die Seekarte.'
 - id: pl-sveti-nikola
   name: Sveti Nikola
   kind: Ort
   sections:
   - sec-09-02-kanal-sveti-ante
+  position:
+    lat: 43.72167
+    lon: 15.855
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: Lage des Feuers nach NGA Pub. 113, November 2025, Nr. 13192 (Fort Sv. Nikola, NW. side, Fl G); Feuer an der Festung,
+      nicht deren Mitte.
 - id: pl-hrid-rocni
   name: Hrid Ročni
   kind: Felsen
   sections:
   - sec-09-02-kanal-sveti-ante
+  position:
+    lat: 43.72
+    lon: 15.85167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 13188: Feuer auf Hrid Ročni (43° 43.2'' N, 15° 51.1'' E). Ansteuerungsangabe,
+      Bezugspunkt ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen etwa 0,3'' westlich anderer Angaben;
+      maßgeblich ist die Seekarte.'
 - id: pl-sibenik
   name: Šibenik
   kind: Ort
@@ -1036,11 +1495,28 @@ places:
   kind: Hafen
   sections:
   - sec-09-03-sibenik
+  position:
+    lat: 43.75
+    lon: 15.89167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 13224: Feuer auf Gata Krk, Šibenik (43° 45.0'' N, 15° 53.5'' E). Ansteuerungsangabe,
+      Bezugspunkt ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen etwa 0,3'' westlich anderer Angaben;
+      maßgeblich ist die Seekarte.'
 - id: pl-d-marin-mandalina
   name: D-Marin Mandalina
   kind: Marina
   sections:
   - sec-09-03-sibenik
+  position:
+    lat: 43.71833
+    lon: 15.9
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: 'Entscheidung Peter 08.12.2026: gerundete Betreiberposition übernehmen. Betreiberauftritt D-Marin nennt 43°43′8″N,
+      15°53′59″E und 43°43′0″N, 15°54′3″E; gerundet auf 43°43,1''N, 15°54,0''E. Marinastandort, kein Ansteuerungspunkt.'
 - id: pl-krka
   name: Krka
   kind: Fluss
@@ -1056,11 +1532,30 @@ places:
   kind: Marina
   sections:
   - sec-09-04-krka
+  position:
+    lat: 43.8191
+    lon: 15.919
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: 'Google Maps (Ortseintrag „ACI Marina Skradin“), abgerufen 08.12.2026 auf Peters Hinweis; Verzeichnisangabe, nicht
+      amtlich. '
 - id: pl-plic-veli-brak
   name: Plić Veli Brak
   kind: Untiefe
   sections:
   - sec-10-01-rt-movar-und-hrid-mulo
+  position:
+    lat: 43.53207
+    lon: 15.90787
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: derived
+    note: 'Aus dem Buchtext hergeleitet: „etwa 1 sm NNW von Hrid Mulo“ (10.1). Lage der Tonne nach Seekarte prüfen.'
+    derived:
+      from: pl-hrid-mulo
+      bearing: 337.5
+      distance: 1
 - id: pl-svilan
   name: Svilan
   kind: Insel
@@ -1076,6 +1571,17 @@ places:
   kind: Kap
   sections:
   - sec-10-01-rt-movar-und-hrid-mulo
+  position:
+    lat: 43.51
+    lon: 15.95
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: derived
+    note: 'Aus dem Buchtext hergeleitet: „0,6 sm nördlich von Rt Movar“ (10.1).'
+    derived:
+      from: pl-rt-movar
+      bearing: 0
+      distance: 0.6
 - id: pl-marina-frapa
   name: Marina Frapa
   kind: Marina
@@ -1086,29 +1592,57 @@ places:
     lon: 15.96333333
     source: text
     note: 'N43° 31.8′ E15° 57.8′; Vom Betreiber veröffentlichter Marina-Standort; kein gesondert ausgewiesener Einfahrtswaypoint.
-      Quelle: https://www.marinafrapa.hr/en/rogoznica/how-to-reach-us, abgerufen/gelesen 8. Dezember 2026. Übertragene
-      Textangabe, keine Autorbestätigung. Betreibertexte nennen kein geodätisches Datum; Darstellung als geografische
-      Dezimalgrad, nicht als vermessene Position bestätigt.'
+      Quelle: https://www.marinafrapa.hr/en/rogoznica/how-to-reach-us, abgerufen/gelesen 8. Dezember 2026. Übertragene Textangabe,
+      keine Autorbestätigung. Betreibertexte nennen kein geodätisches Datum; Darstellung als geografische Dezimalgrad, nicht
+      als vermessene Position bestätigt.'
 - id: pl-luka-peles
   name: Luka Peleš
   kind: Hafen
   sections:
   - sec-10-03-primosten
+  position:
+    lat: 43.56666
+    lon: 15.93333
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: derived
+    note: 'Aus dem Buchtext hergeleitet: „öffnet sich 1 sm südlich von Rt Kremik“ (10.3). Buchteinfahrt.'
+    derived:
+      from: pl-rt-kremik
+      bearing: 180
+      distance: 1
 - id: pl-luka-primosten
   name: Luka Primošten
   kind: Hafen
   sections:
   - sec-10-03-primosten
+  position:
+    lat: 43.585
+    lon: 15.92333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'NGA Pub. 113, November 2025, Nr. 13308: Feuer am Molenkopf Primošten (43° 35.1'' N, 15° 55.4'' E). Ansteuerungsangabe,
+      Bezugspunkt ist das Feuer, kein frei passierbarer Wegpunkt. Längen der Liste liegen etwa 0,3'' westlich anderer Angaben;
+      maßgeblich ist die Seekarte.'
 - id: pl-marina-kremik
   name: Marina Kremik
   kind: Marina
   sections:
   - sec-10-03-primosten
+  position:
+    lat: 43.57189
+    lon: 15.94074
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: Google Maps (Ortseintrag „Marina Kremik d.o.o.“), abgerufen 08.12.2026 auf Peters Hinweis; Verzeichnisangabe, nicht
+      amtlich. Passt zur Textangabe nördlicher Arm der Luka Peleš.
 - id: pl-rt-podvara
   name: Rt Podvara
   kind: Kap
   sections:
-  - sec-05-03-biograd
+  - sec-05-02-pasmanski-kanal
   position:
     lat: 44.05
     lon: 15.3

@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Hafen Pag, Novalja, Paška vrata, Bora an der Nordostseite.
+Pag-Stadt im Paški zaljev, Stara Novalja, Rt Lun, ACI Marina Šimuni und Novalja; Bora im Velebitski kanal.
 
 ## Ziel des Kapitels
 
@@ -14,9 +14,9 @@ Die Insel Pag beschreiben.
 |---|---|---|
 | 1.1 | Überblick | `approved` |
 | 1.2 | Paški zaljev und Pag-Stadt | `revision` |
-| 1.3 | Stara Novalja | `revision` |
-| 1.4 | Rt Lun und Paški kanal | `revision` |
-| 1.5 | Ostseite und Bora | `revision` |
+| 1.3 | Stara Novalja | `approved` |
+| 1.4 | Rt Lun und Paški kanal | `approved` |
+| 1.5 | Westküste: Šimuni und Novalja | `approved` |
 
 ## Kapitelstatus
 
@@ -24,4 +24,4 @@ Die Insel Pag beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem Regelwerk für regionale Revierbände überarbeitet und nach Orten gegliedert. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

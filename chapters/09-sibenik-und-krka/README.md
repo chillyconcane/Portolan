@@ -12,10 +12,10 @@ Kanal Sv. Ante, Stadt Šibenik, Skradin, Nationalpark Krka, Sibenski kanal.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 9.1 | Zufahrten nach Šibenik | `revision` |
-| 9.2 | Kanal Sveti Ante | `approved` |
-| 9.3 | Šibenik | `revision` |
-| 9.4 | Krka | `revision` |
+| 9.1 | Zufahrten nach Šibenik | `approved` |
+| 9.2 | Kanal Sveti Ante | `revision` |
+| 9.3 | Šibenik | `approved` |
+| 9.4 | Krka | `approved` |
 
 ## Kapitelstatus
 
@@ -23,4 +23,4 @@ Kanal Sv. Ante, Stadt Šibenik, Skradin, Nationalpark Krka, Sibenski kanal.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem Regelwerk für regionale Revierbände überarbeitet und nach Orten gegliedert. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

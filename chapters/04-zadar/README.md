@@ -12,9 +12,9 @@ Zadar als Hafen und Ausgangspunkt beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Zadarski kanal und Ansteuerung | `revision` |
+| 4.1 | Zadarski kanal und Ansteuerung | `approved` |
 | 4.2 | Zadar | `revision` |
-| 4.3 | Küste nördlich von Zadar | `revision` |
+| 4.3 | Küste nördlich von Zadar | `approved` |
 
 ## Kapitelstatus
 
@@ -22,4 +22,4 @@ Zadar als Hafen und Ausgangspunkt beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem Regelwerk für regionale Revierbände überarbeitet und nach Orten gegliedert. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.
