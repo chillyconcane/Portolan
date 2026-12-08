@@ -320,3 +320,91 @@ references:
   note: Regionalportal; Elaphiten und Slano. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
   gw:
     kind: web
+- id: src-ba-border-law-2025
+  type: webpage
+  title: Zakon o graničnoj kontroli, Službeni glasnik BiH 7/2025
+  author:
+  - literal: Bosna i Hercegovina, Granična policija
+  URL: https://www.granpol.gov.ba/data/akt/oglasi/pdf/Zakon%20o%20granicnoj%20kontroli%20BHS.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: 14.02.2025; Art. 23–24, bosnische Fassung gedruckte S. 5 / PDF-S. 5; kroatische Fassung
+    gedruckte S. 20–21. Über Web-Lesewerkzeug, lokaler TLS-Abruf gescheitert. Keine konkrete
+    heutige Seegrenzstelle daraus abgeleitet.
+  gw:
+    kind: web
+- id: src-ba-transport-2024-neum
+  type: report
+  title: Saobraćaj2024 / Transport2024 – Tabelle26, Grenzpersonenverkehr2023
+  author:
+  - literal: Agencija za statistiku Bosne i Hercegovine
+  URL: https://bhas.gov.ba/data/Publikacije/Bilteni/2025/TRA_00_2024_TB_1_BS.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 7
+  note: 'Tabelle26, gedruckte S.49 / PDF-S.50: Pgp Neum za pomorski promet, Berichtsjahr2023. Belegt damalige
+    Personenbewegungen, nicht heutige Yachtabfertigung. Datenstand nicht mit Publikationsjahr verwechseln.'
+  issued:
+    date-parts:
+    - - 2025
+- id: src-ba-granpol-karta-2026
+  type: webpage
+  title: Karta graničnih prijelaza
+  author:
+  - literal: Bosna i Hercegovina, Granična policija
+  URL: https://www.granpol.gov.ba/bs/portal/objava/karta-granicnih-prijelaza-1770643723155
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Veröffentlicht 09.02.2026, Kartenstand „Ažurirano: MAJ 2023“. In Neum nur Straßenübergänge Neum I – Klek und Neum II – Zaton Doli, kein Seegrenzübergang. Im Browser gelesen für den Grundlagenband (Nachlese 08.12.2026).'
+  gw:
+    kind: web
+- id: src-ba-granpol-neum-akvatorij
+  type: webpage
+  title: 'Granična policija BiH: Informacije u svezi uplovljavanja stranih brodova u Neumski akvatorij'
+  author:
+  - literal: Pogled.ba
+  URL: http://www.pogled.ba/clanak/granicna-policija-bih-informacije-u-svezi-uplovljavanja-stranih-brodova-u-neumski-akvatorij/63108
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Wiedergabe einer Mitteilung der Grenzpolizei BiH; Odluka o određivanju graničnih prijelaza (Službeni glasnik BiH 39/12) bestimmt in Neum keinen Grenzübergang für den Seeverkehr. Nur über Suchindex gelesen, Datum offen; Host aus der Arbeitsumgebung gesperrt.
+  gw:
+    kind: web
+- id: src-web-wikipedia-neum
+  type: webpage
+  title: Neum
+  author:
+  - literal: Wikipedia
+  URL: https://en.wikipedia.org/wiki/Neum
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Von Peter Löffler als Beleg für Neum als Einreisehafen genannt (auch Artikel „Hafen Neum“); ergänzende, nicht amtliche Quelle.
+  gw:
+    kind: web
+- id: src-web-boatview-neum
+  type: webpage
+  title: Neum Port of Entry
+  author:
+  - literal: boatview.io
+  URL: https://boatview.io
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Von Peter Löffler genannt; aus der Arbeitsumgebung nicht abrufbar, Inhalt nicht selbst gelesen. Nicht amtlich.
+  gw:
+    kind: web

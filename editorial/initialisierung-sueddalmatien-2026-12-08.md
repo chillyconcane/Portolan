@@ -61,3 +61,14 @@ Siehe `initialisierung-sueddalmatien-2026-12-08.yml`. Wesentlich: b-001 Marina-B
 Alle 26 Abschnitte vollständig gelesen und neu gefasst. `scripts/validate_project.py` bestanden. KI-Muster-Liste (`templates/qa/ki-muster.yml` über `analyze.check_ai_patterns`) ohne Treffer. Querverweise geprüft (2.1, 1.3, 2.3, 5.2, 5.3, 6.2, 7.4, 7.6, Grundlagenband). Bildverweise und Bildordner auf die verwendenden Abschnitte berichtigt: Korčula-Hafenplan zu 1.4, Velji-Lago-Hafenplan zu 5.2, Polače-Hafenplan zu 6.2 (Bildbytes unverändert); Übersichtskarte bleibt in 1.1.
 
 Alle 25 abgeschlossenen Abschnitte für den Auftrag wieder geöffnet und Schreiben erlaubt (`approvals.yml`, `by: chat`); keine neue Abschlussfreigabe. Satz und Drucklayout nicht geprüft. Technischer Erfolg ist keine Autorenfreigabe oder Veröffentlichung. Keine Codeänderungen.
+
+## Nachtrag 08.12.2026: Neum (b-005)
+
+Peter hat Revierkenntnis zu Neum geliefert: einziger Seehafen und Einreisehafen von Bosnien-Herzegowina, Abfertigung am Stadtkai nahe UniCredit Bank und Hotel Sunce, kaum Gästeliegeplätze, Teile der Bucht um 20 m tief. Er nannte als Belege Wikipedia und boatview.io, keine Behördenquelle. Abschnitt 4.2 nennt diese Angaben jetzt als Revierkenntnis und stellt sie getrennt neben die Behördenlage:
+
+- Karte der Grenzübergänge der Grenzpolizei BiH (veröffentlicht 09.02.2026, Kartenstand Mai 2023): in Neum nur die Straßenübergänge, kein Seegrenzübergang.
+- Ältere Mitteilung der Grenzpolizei (nur über Suchindex gelesen, Datum offen): Der Ministerratsbeschluss über die Grenzübergänge (Službeni glasnik BiH 39/12) hat in Neum keinen Grenzübergang für den Seeverkehr bestimmt; Grenzkontrollen über Antrag auf einen vorübergehenden Grenzübergang.
+- Statistikamt BiH, Transport 2024, Tabelle 26: Personenbewegungen 2023 über „Pgp Neum za pomorski promet“.
+- Grenzkontrollgesetz 2025 (Službeni glasnik BiH 7/2025), Art. 23–24: Genehmigung der Hafenbehörde für ausländische Sportboote; Grenzkontrolle in einem Hafen mit See- oder Flussgrenzübergang.
+
+Bewertung: Ein ständiger Seegrenzübergang ist nicht belegt, ein zeitweiser Übergang für 2023 statistisch schon. Der heutige Abfertigungsweg für Yachten bleibt offen; b-005 bleibt offen, Abschnitt 4.2 bleibt auf Überarbeitung. Nicht abrufbar aus der Arbeitsumgebung: pogled.ba, podaci.net, boatview.io; der Browser auf Peters Gerät war in diesem Lauf nicht verfügbar.
