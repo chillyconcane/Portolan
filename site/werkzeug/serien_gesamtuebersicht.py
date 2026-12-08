@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Gesamt-Issue „INITIAL Adria – Gesamtübersicht“ aus den zwölf Band-Issues nachziehen.
+"""Gesamt-Issues der Serien („INITIAL <Serie> – Gesamtübersicht“) aus ihren Band-Issues nachziehen.
 
 Eigenes Werkzeug der Bibliothek Portolan (kein GhostWriter-Programm): liegt unter site/, damit
-ein Update es nie überschreibt; gestartet von .github/workflows/own-adria-gesamtuebersicht.yml.
+ein Update es nie überschreibt; gestartet von .github/workflows/own-serien-gesamtuebersicht.yml.
+Welche Serie welchen Gesamt-Issue und welche Band-Issues hat, steht in
+site/werkzeug/serien-gesamtuebersicht.json (Adria zuerst; Archiv bekommt keinen).
 
 Gezählt wird aus den Checkboxen, nicht aus der Zeile „Zusammenfassung“ der Band-Issues:
 - Abschnitt „### Abschnitte“, Zeilen der obersten Ebene:
@@ -19,7 +21,8 @@ Weicht die Zusammenfassung eines Band-Issues von der Zählung ab, nennt der Gesa
 Der erzeugte Teil steht zwischen <!-- auto:start --> und <!-- auto:end -->; Text außerhalb
 bleibt erhalten. Geschrieben wird nur, wenn sich mehr als die Zeile „Stand“ ändert.
 
-Aufruf: python site/werkzeug/adria_gesamtuebersicht.py [--repo owner/name] [--dry-run]
+Aufruf: python site/werkzeug/serien_gesamtuebersicht.py [--repo owner/name] [--serie ID] [--issue N] [--dry-run]
+  ohne --serie/--issue alle Serien; --issue N nur die Serie, zu der Issue N als Band gehört.
 Braucht die GitHub-CLI `gh` mit Token (in Actions: GH_TOKEN=${{ github.token }}).
 """
 import argparse
@@ -28,10 +31,10 @@ import json
 import re
 import subprocess
 import sys
+from pathlib import Path
 
 REPO = 'chillyconcane/Portolan'
-BANDS = list(range(1304, 1316))   # Band 1 bis 12
-TOTAL = 1316
+CONFIG = Path(__file__).with_name('serien-gesamtuebersicht.json')
 START, END = '<!-- auto:start -->', '<!-- auto:end -->'
 OBSOLETE = 'Die Zahlen müssen bei jeder Änderung eines Band-Issues hier nachgezogen werden.'
 
@@ -120,15 +123,17 @@ def init_text(b):
     return ('ja' if b['init'] else 'nein') + (', pausiert' if b['paused'] else '')
 
 
-def render(bands, now):
+def render(title, bands, now):
     done = sum(b['done'] for b in bands)
     total = sum(b['total'] for b in bands)
     inits = sum(1 for b in bands if b['init'])
-    first, last = bands[0]['issue'], bands[-1]['issue']
+    nos = sorted(b['issue'] for b in bands)
+    refs = (f'#{nos[0]} bis #{nos[-1]}' if nos == list(range(nos[0], nos[-1] + 1))
+            else ', '.join(f'#{n}' for n in nos))
     lines = [
         START,
-        f'**Stand:** {now:%d.%m.%Y, %H:%M} Uhr · Serie Adria · automatisch aus den Checkboxen der '
-        f'Band-Issues #{first} bis #{last} gezählt.',
+        f'**Stand:** {now:%d.%m.%Y, %H:%M} Uhr · Serie {title} · automatisch aus den Checkboxen der '
+        f'Band-Issues {refs} gezählt.',
         '',
         f'**Gesamt: {done} von {total} Abschnitten abgeschlossen ({total - done} offen) · '
         f'{inits} von {len(bands)} Bänden initialisiert.**',
@@ -164,7 +169,7 @@ def merge(old, auto):
         return head + auto + tail
     # Erster Lauf: von Hand geschriebene Hinweise übernehmen, alles andere ersetzt der Automat.
     notes = [line.replace(OBSOLETE, '').rstrip() for line in old.splitlines() if line.startswith('Hinweis:')]
-    footer = '\n\n---\n_Automatisch aktualisiert von `.github/workflows/own-adria-gesamtuebersicht.yml`._\n'
+    footer = '\n\n---\n_Automatisch aktualisiert von `.github/workflows/own-serien-gesamtuebersicht.yml`._\n'
     return auto + ('\n\n' + '\n'.join(notes) if notes else '') + footer
 
 
@@ -172,30 +177,47 @@ def strip_stand(text):
     return re.sub(r'^\*\*Stand:\*\*.*$', '', text, flags=re.M)
 
 
+def update(repo, serie, now, dry_run):
+    total_no = serie['gesamt']
+    bands = [band_info(gh(f'repos/{repo}/issues/{n}')) for n in serie['baende']]
+    bands.sort(key=lambda b: (b['no'] is None, b['no'] or 0))
+    old = (gh(f'repos/{repo}/issues/{total_no}').get('body') or '').replace('\r\n', '\n')
+    new = merge(old, render(serie['titel'], bands, now))
+    if dry_run:
+        print(f'===== {serie["titel"]} → #{total_no}\n{new}')
+        return
+    if strip_stand(new) == strip_stand(old):
+        print(f'{serie["titel"]}: #{total_no} ist aktuell, nichts zu tun.')
+        return
+    gh('-X', 'PATCH', f'repos/{repo}/issues/{total_no}', '--input', '-', data=json.dumps({'body': new}))
+    print(f'{serie["titel"]}: #{total_no} aktualisiert, {sum(b["done"] for b in bands)} von '
+          f'{sum(b["total"] for b in bands)} Abschnitten.')
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument('--repo', default=REPO)
+    ap.add_argument('--config', default=str(CONFIG))
+    ap.add_argument('--serie', help='nur diese Serie (ID oder Titel)')
+    ap.add_argument('--issue', type=int, help='nur die Serie, zu der dieses Band-Issue gehört')
     ap.add_argument('--dry-run', action='store_true', help='nur ausgeben, nicht schreiben')
     args = ap.parse_args()
 
-    bands = [band_info(gh(f'repos/{args.repo}/issues/{n}')) for n in BANDS]
-    bands.sort(key=lambda b: (b['no'] is None, b['no'] or 0))
+    series = json.loads(Path(args.config).read_text(encoding='utf-8'))['serien']
+    if args.serie:
+        series = [s for s in series if args.serie in (s['id'], s['titel'])]
+    if args.issue:
+        series = [s for s in series if args.issue in s['baende']]
+    if not series:
+        print('Keine passende Serie, nichts zu tun.')
+        return
     try:
         from zoneinfo import ZoneInfo
         now = dt.datetime.now(ZoneInfo('Europe/Vienna'))
     except Exception:
         now = dt.datetime.now()
-    total_issue = gh(f'repos/{args.repo}/issues/{TOTAL}')
-    old = (total_issue.get('body') or '').replace('\r\n', '\n')
-    new = merge(old, render(bands, now))
-    if args.dry_run:
-        print(new)
-        return
-    if strip_stand(new) == strip_stand(old):
-        print(f'#{TOTAL} ist aktuell, nichts zu tun.')
-        return
-    gh('-X', 'PATCH', f'repos/{args.repo}/issues/{TOTAL}', '--input', '-', data=json.dumps({'body': new}))
-    print(f'#{TOTAL} aktualisiert: {sum(b["done"] for b in bands)} von {sum(b["total"] for b in bands)} Abschnitten.')
+    for serie in series:
+        update(args.repo, serie, now, args.dry_run)
 
 
 if __name__ == '__main__':

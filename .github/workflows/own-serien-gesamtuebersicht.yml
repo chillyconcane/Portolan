@@ -1,0 +1,51 @@
+name: Serien-Gesamtübersichten nachziehen
+
+# Eigener Workflow der Bibliothek Portolan (own-*.yml bleibt beim GhostWriter-Update erhalten).
+# Schreibt die Gesamt-Issues der Serien („INITIAL <Serie> – Gesamtübersicht“, z. B. #1316 Adria)
+# aus ihren Band-Issues neu (site/werkzeug/serien_gesamtuebersicht.py): Abschnitte je Band aus den
+# Checkboxen, initialisiert ja/nein, Checkbox je Band, Gesamtsumme. Welche Issues zu welcher
+# Serie gehören, steht in site/werkzeug/serien-gesamtuebersicht.json (Archiv bekommt keinen).
+# Auslöser: Änderung, Schließen oder Wiederöffnen eines Issues mit „INITIAL“ im Titel (das Skript
+# nimmt nur die Serie, zu der es als Band gehört), täglich einmal alle Serien, von Hand.
+# Änderungen mit GITHUB_TOKEN lösen keine weiteren Läufe aus.
+
+on:
+  issues:
+    types: [edited, closed, reopened]
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+    inputs:
+      serie:
+        description: 'Nur diese Serie (ID oder Titel, leer = alle)'
+        required: false
+        default: ''
+
+concurrency:
+  group: own-serien-gesamtuebersicht
+  cancel-in-progress: false
+
+permissions:
+  issues: write
+  contents: read
+
+jobs:
+  nachziehen:
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'INITIAL')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: site/werkzeug
+      - name: Gesamt-Issues schreiben
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number }}
+          SERIE: ${{ inputs.serie }}
+        run: |
+          set -eo pipefail
+          args=(--repo "$GITHUB_REPOSITORY")
+          if [ -n "$ISSUE" ]; then args+=(--issue "$ISSUE"); fi
+          if [ -n "$SERIE" ]; then args+=(--serie "$SERIE"); fi
+          python3 site/werkzeug/serien_gesamtuebersicht.py "${args[@]}"

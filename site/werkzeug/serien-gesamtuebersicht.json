@@ -1,0 +1,11 @@
+{
+  "_hinweis": "Gesamt-Issues je Serie (site/werkzeug/serien_gesamtuebersicht.py). Neue Serie: Eintrag mit Serien-ID, Gesamt-Issue und den Band-Issues in Bandfolge ergänzen. Die Serie Archiv bekommt keinen.",
+  "serien": [
+    {
+      "id": "ser-revier-adria",
+      "titel": "Adria",
+      "gesamt": 1316,
+      "baende": [1304, 1305, 1306, 1307, 1308, 1309, 1310, 1311, 1312, 1313, 1314, 1315]
+    }
+  ]
+}
