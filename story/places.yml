@@ -186,14 +186,14 @@ places:
 - id: pl-taranto
   name: Tarent
   kind: Hafenstadt
-  short: Hafenstadt am Mar Grande und Mar Piccolo
+  short: Hafenstadt am Mare Grande und Mar Piccolo
   sections:
   - sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
   - sec-01-05-tarent-mar-grande-und-mar-piccolo
   - sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
   - sec-01-07-porto-cesareo-und-gallipoli
 - id: pl-mar-grande
-  name: Mar Grande
+  name: Mare Grande
   kind: Hafenbecken
   short: Äußere Wasserfläche des Hafens von Taranto
   sections:
@@ -208,7 +208,7 @@ places:
 - id: pl-secca-della-sirena
   name: Secca della Sirena
   kind: Untiefe
-  short: Untiefe im Mar Grande
+  short: Untiefe im Mare Grande
   sections:
   - sec-01-05-tarent-mar-grande-und-mar-piccolo
   position:
@@ -221,7 +221,7 @@ places:
 - id: pl-secca-della-tarantola
   name: Secca della Tarantola
   kind: Untiefe
-  short: Untiefe im Mar Grande
+  short: Untiefe im Mare Grande
   sections:
   - sec-01-05-tarent-mar-grande-und-mar-piccolo
 - id: pl-porto-cesareo
