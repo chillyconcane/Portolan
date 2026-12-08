@@ -4161,6 +4161,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-08T11:16:51+01:00",
       "last_commit": "Merge pull request #1274 from chillyconcane/claude/project-thread-gziggo",
       "editions": [],
@@ -4181,7 +4188,7 @@
       "chapters_total": 10,
       "chapters_approved": 0,
       "sections_total": 40,
-      "sections_approved": 24,
+      "sections_approved": 29,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -4198,7 +4205,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-08T14:27:44Z",
+      "updated_at": "2026-12-08T14:46:56Z",
       "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
