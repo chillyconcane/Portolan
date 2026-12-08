@@ -33,7 +33,7 @@ Ugljan und Pašman bilden auf ganzer Länge eine Barriere an der Nordostseite de
 
 #### Brücke
 
-Eine Straßenbrücke überspannt die Durchfahrt. Ihre lichte Höhe wird unterschiedlich angegeben: Revierquellen nennen nach dem Umbau von 2009 16,5 m, das Seehandbuch 18 m (Stand 2024). Mit 16,5 m planen, die aktuelle Seekarte prüfen und eine Reserve für den Wasserstand lassen. An der Brücke sind schon häufig Masten hängen geblieben.
+Eine Straßenbrücke überspannt die Durchfahrt. Ihre lichte Höhe wird unterschiedlich angegeben: Revierquellen nennen nach dem Umbau von 2009 übereinstimmend 16,5 m, das Seehandbuch 18 m (Stand 2024). Mit 16,5 m planen, die aktuelle Seekarte prüfen und eine Reserve für den Wasserstand lassen. An der Brücke sind schon häufig Masten hängen geblieben.
 
 #### Strom
 

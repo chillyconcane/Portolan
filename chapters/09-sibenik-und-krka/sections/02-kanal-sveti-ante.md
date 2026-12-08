@@ -41,7 +41,9 @@ Das Wasser der Krka erzeugt einen ständigen auslaufenden Strom von 0,5 bis 1,5 
 
 Nach dem Seehandbuch (Stand 2024) regelt die Hafenbehörde den Verkehr von Fahrzeugen über 50 BRZ und von Schleppverbänden im Kanal. Die Reihenfolge richtet sich meist nach der Anmeldung; Kriegsschiffe und Linienschiffe haben Vorrang. Höchstgeschwindigkeit 6 kn; auf Rt Burnji Turan steht eine Signalstation. Der Kanal gehört zum Manövriersektor Šibenik Traffic (UKW-Kanal 9).
 
+- Nach der kroatischen Verordnung (2025) dürfen Fahrzeuge ab 20 m Länge und Schiffe mit Schleppverband den Kanal nur befahren, wenn die Signalstation Jadrija es auf Anfrage erlaubt.
+- Fischen ist im Kanal verboten.
 - Bis 1,5 sm westlich der seeseitigen Einfahrt ist Ankern verboten.
 - Große Schiffe, die einen Schlepper brauchen, melden das frühzeitig an.
 
-Eine Ergänzung der kroatischen Verordnung über die Sicherheit der Seeschifffahrt enthält eigene Bestimmungen für die Krka-Mündung, deren Grenze durch den Kanal Sveti Ante verläuft. Ihr Wortlaut war für diesen Band nicht auswertbar; vor der Durchfahrt die geltende Fassung prüfen.
+Eine Ergänzung der kroatischen Verordnung über die Sicherheit der Seeschifffahrt enthält eigene Bestimmungen für die Krka-Mündung, deren Grenze durch den Kanal Sveti Ante verläuft. Ihren Inhalt vor der Durchfahrt bei der Hafenbehörde Šibenik erfragen.

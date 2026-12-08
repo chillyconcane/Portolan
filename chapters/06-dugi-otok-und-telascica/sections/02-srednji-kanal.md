@@ -37,4 +37,4 @@ Der Srednji kanal gehört zum Sperrbereich für große Schiffe zwischen Kornat u
 
 ### Iž
 
-Auf Iž liegt die Marina Veli Iž; das Hafenfeuer zeigt Fl R 2s (Stand 2025). Liegeplätze und Leistungen sind für diesen Band nicht belegt.
+Auf Iž liegt die Marina Veli Iž; das Hafenfeuer zeigt Fl R 2s (Stand 2025). Verzeichnisse nennen etwa 50 Plätze für Yachten bis 20 m, 2 bis 4 m Wassertiefe und UKW-Kanal 17 (Stand 2026).

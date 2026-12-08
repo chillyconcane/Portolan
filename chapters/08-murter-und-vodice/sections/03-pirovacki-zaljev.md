@@ -41,19 +41,19 @@ Lotsen aus Šibenik stehen auch für Murter, Tisno und Vodice zur Verfügung.
 
 ### Tisno – Brücke und Liegeplätze
 
-Die Klappbrücke von Tisno verbindet Murter mit dem Festland und den Pirovački zaljev mit dem Murtersko more. In der Saison öffnet sie täglich um 9 und um 18 Uhr für je etwa 20 Minuten; außerhalb der Saison nach älteren Angaben nur montags und freitags um 9 Uhr. Unter der Brücke ist es 2,4 m tief. Die Zeiten haben sich in den letzten Jahren mehrmals geändert, zuletzt belegt ist der Stand 2022; vor der Durchfahrt beim Tourismusverband oder der Hafenbehörde erfragen.
+Die Klappbrücke von Tisno verbindet Murter mit dem Festland und den Pirovački zaljev mit dem Murtersko more. In der Saison öffnet sie täglich um 9 und um 18 Uhr für je etwa 20 Minuten; außerhalb der Saison nach älteren Angaben nur montags und freitags um 9 Uhr. Unter der Brücke ist es 2,4 m tief. Die Zeiten gelten seit 2022 und wurden 2024 noch so angegeben; sie ändern sich gelegentlich, deshalb vor der Durchfahrt beim Tourismusverband oder der Hafenbehörde erfragen.
 
 Am Steg SO der Brücke liegt man an Muringen auf 0,5 bis 3 m.
 
 ### ACI Marina Jezera
 
-Die ACI Marina Jezera an der Südostküste von Murter, gut 1 sm südlich der Brücke, hat rund 225 Plätze, UKW-Kanal 17, Tel. +385 22 439 295. Die größte Bootslänge wird mit 20 bis 24 m angegeben; vor dem Anlaufen beim Betreiber erfragen. Das Inselchen Školjić hält den Ostwind ab.
+Die ACI Marina Jezera an der Südostküste von Murter, gut 1 sm südlich der Brücke, hat rund 225 Plätze, UKW-Kanal 17, Tel. +385 22 439 295. Die größte Bootslänge wird mit 20 bis 25 m angegeben; vor dem Anlaufen beim Betreiber erfragen. Das Inselchen Školjić hält den Ostwind ab.
 
-Ansteuerungsbezug: Das Orientierungsfeuer auf Otočić Maslinjak (Fl G 3s) liegt nach Betreiberangabe auf 43°46,1'N, 15°41,0'E, nach dem Feuerverzeichnis auf 43°46,1'N, 15°40,7'E (Stand 2025). Es ist vom Feuer am Wellenbrecher der Marina zu unterscheiden.
+Ansteuerungsbezug: Das Orientierungsfeuer auf Otočić Maslinjak (Fl G 3s) liegt nach Betreiberangabe auf 43°46,1'N, 15°41,0'E, nach dem Feuerverzeichnis auf 43°46,1'N, 15°40,7'E (Stand 2025); maßgeblich ist die Seekarte. Es ist vom Feuer am Wellenbrecher der Marina zu unterscheiden.
 
 ### Weitere Marinas auf Murter und am Festland
 
-Auf Murter liegen außerdem die Marinas Hramina und Betina an der Nordküste; ihre Molenköpfe tragen Feuer (Hramina Fl R 3s, Betina Fl G 5s, Stand 2025). Am Festland liegen Marinas in Pirovac, Tribunj und Vodice (ACI). Einzelheiten zu Plätzen und Leistungen sind für diesen Band nicht belegt.
+Auf Murter liegen außerdem die Marinas Hramina und Betina an der Nordküste; ihre Molenköpfe tragen Feuer (Hramina Fl R 3s, Betina Fl G 5s, Stand 2025). Am Festland liegen Marinas in Pirovac, Tribunj und Vodice (ACI). Für die Marina Betina nennen Verzeichnisse rund 190 Plätze, für die ACI Marina Vodice 398 bis 415 Plätze und Yachten bis 25 m (Stand 2026).
 
 ### Vodice – Einfahrt
 

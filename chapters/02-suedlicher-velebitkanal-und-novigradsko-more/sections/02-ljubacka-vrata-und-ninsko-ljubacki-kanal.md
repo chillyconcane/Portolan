@@ -37,7 +37,7 @@ Meist setzt ein Strom von etwa 1 kn nach Süden; zeitweise wurden 3 kn gemessen.
 
 #### Signal- und Lotsenregeln
 
-Nach dem Seehandbuch (Stand 2024) geben Fahrzeuge über 50 BRZ und alle Schleppverbände bei klarem Wetter vor der Einfahrt einen langen Ton. Wer zuerst signalisiert, hat Vorrang; alle anderen warten außerhalb. Fahrzeuge, die sich bereits in der Durchfahrt befinden, antworten mit mindestens vier kurzen Tönen. Bei unsichtigem Wetter gelten besondere Signale, die bei der Hafenbehörde zu erfragen sind. Ausländische Fahrzeuge über 500 BRZ fahren mit Lotsen aus Zadar, der vorher anzufordern ist. Ob die kroatische Verordnung von 2025 für die Ljubačka vrata abweichende Regeln enthält, war für diesen Band nicht prüfbar.
+Nach dem Seehandbuch (Stand 2024) geben Fahrzeuge über 50 BRZ und alle Schleppverbände bei klarem Wetter vor der Einfahrt einen langen Ton. Wer zuerst signalisiert, hat Vorrang; alle anderen warten außerhalb. Fahrzeuge, die sich bereits in der Durchfahrt befinden, antworten mit mindestens vier kurzen Tönen. Bei unsichtigem Wetter gelten besondere Signale, die bei der Hafenbehörde zu erfragen sind. Ausländische Fahrzeuge über 500 BRZ fahren mit Lotsen aus Zadar, der vorher anzufordern ist. Vor der Durchfahrt die Bekanntmachungen der Hafenbehörde Zadar beachten.
 
 ### Ninsko-Ljubački kanal
 

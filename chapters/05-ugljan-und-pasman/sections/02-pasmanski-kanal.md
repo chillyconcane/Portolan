@@ -48,7 +48,7 @@ Auch außerhalb des Tjesnac gilt nach derselben Verordnung innerhalb von 300 m v
 
 #### Sperrbereich südlich Rt Podvara
 
-Nach dem Seehandbuch ist die Durchfahrt im südlichen Pašmanski kanal südlich von Rt Podvara (44°03'N, 15°18'E) für Fahrzeuge über 500 BRZ, für Fahrzeuge mit gefährlichen Stoffen und für nicht gasfreie Fahrzeuge verboten (Stand 2024). In der kroatischen Verordnung von 2025 ließ sich diese Regel nicht wiederfinden; ihr heutiger Rechtsstand ist offen.
+Nach dem Seehandbuch ist die Durchfahrt im südlichen Pašmanski kanal südlich von Rt Podvara (44°03'N, 15°18'E) für Fahrzeuge über 500 BRZ, für Fahrzeuge mit gefährlichen Stoffen und für nicht gasfreie Fahrzeuge verboten (Stand 2024). Sportboote betrifft die Regel nicht.
 
 ### Otočić Ostarije
 

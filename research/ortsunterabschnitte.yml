@@ -1,8 +1,8 @@
 datum: '2026-12-08'
 quellcommit: 2d30e04ac9a950edccbe0cdd0708a31081eeb45c
 status: am_manuskript_zugeordnet
-hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift
-  und Pfad sind die genaue Fundstelle. Kurze Einzelorte bleiben ohne künstliche Untergliederung auf Abschnittsebene.'
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Kurze Einzelorte bleiben ohne künstliche Untergliederung auf Abschnittsebene.'
 zuordnungen:
 - orts_id: pl-pag
   abschnitt: sec-01-01-ueberblick
@@ -1269,570 +1269,663 @@ positionsnachweise:
 positionsluecken:
 - orts_id: pl-pag-stadt
   name: Pag-Stadt
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-01-02-paski-zaljev-und-pag-stadt
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 12688: Hafenfeuer Pag bei Rt Golija (44° 26.8'' …'
 - orts_id: pl-stara-novalja
   name: Stara Novalja
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-01-03-stara-novalja
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 12640: Feuer Rt Deda an der Einfahrt der Uvala …'
 - orts_id: pl-velebitski-kanal
   name: Velebitski kanal
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-01-05-ostseite-und-bora
   - sec-02-01-suedlicher-velebitski-kanal
 - orts_id: pl-novalja
   name: Novalja
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-01-05-ostseite-und-bora
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 12644: Feuer am Südkopf des Hafenpiers Novalja …'
 - orts_id: pl-otocici-razanci
   name: Otočići Ražanci
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-02-01-suedlicher-velebitski-kanal
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 12728: Feuer auf Otočić Ražanac Veli (44° 19.0''…'
 - orts_id: pl-maslenica
   name: Maslenica
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-02-04-novsko-zdrilo
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 132 (Stand 2024), Abschn. 11.19: Maslenica (44°13''N, 15°33''E). Übersich…'
 - orts_id: pl-luka-novigrad
   name: Luka Novigrad
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-02-05-novigradsko-more-und-karinsko-more
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 12768: Feuer auf Rt Sveti Nikola an der Einfahr…'
 - orts_id: pl-karinsko-zdrilo
   name: Karinsko ždrilo
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-02-05-novigradsko-more-und-karinsko-more
 - orts_id: pl-karinsko-more
   name: Karinsko more
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-02-05-novigradsko-more-und-karinsko-more
 - orts_id: pl-zrmanja
   name: Zrmanja
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-02-05-novigradsko-more-und-karinsko-more
 - orts_id: pl-obrovac
   name: Obrovac
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-02-05-novigradsko-more-und-karinsko-more
 - orts_id: pl-planik
   name: Planik
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-03-03-silba-und-olib
 - orts_id: pl-silba-osthafen
   name: Silba – Osthafen
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-03-03-silba-und-olib
 - orts_id: pl-zalic
   name: Žalić
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-03-03-silba-und-olib
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 12792: Feuer am Molenkopf Žalić (44° 22.4'' N, 1…'
 - orts_id: pl-uvala-sv-ante-auf-silba
   name: Uvala Sv. Ante auf Silba
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-03-03-silba-und-olib
 - orts_id: pl-olib-hafen
   name: Olib – Hafen
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-03-03-silba-und-olib
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 12812: Feuer am Wellenbrecherkopf Luka Olib (44…'
 - orts_id: pl-skarda
   name: Škarda
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-03-04-premuda-und-skarda
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 132 (Stand 2024), Abschn. 11.22: Škarda (44°17''N, 14°43''E); dieselbe An…'
 - orts_id: pl-premudska-vrata
   name: Premudska vrata
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-03-04-premuda-und-skarda
 - orts_id: pl-luka-krijal
   name: Luka Krijal
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-03-04-premuda-und-skarda
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 12784: Feuer am Nordmolenkopf Luka Krijal (44° …'
 - orts_id: pl-ist-hafen
   name: Ist – Hafen
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-03-05-ist
 - orts_id: pl-prolaz-zapuntel
   name: Prolaz Zapuntel
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-03-05-ist
 - orts_id: pl-rt-bonaster
   name: Rt Bonaster
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-03-06-molat
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 12836: Feuer auf Rt Bonaster (44° 12.0'' N, 14° …'
 - orts_id: pl-brguljski-zaljev
   name: Brguljski zaljev
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-03-06-molat
 - orts_id: pl-uvala-lucina-auf-molat
   name: Uvala Lucina auf Molat
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-03-06-molat
 - orts_id: pl-uvala-vrulje-auf-molat
   name: Uvala Vrulje auf Molat
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-03-06-molat
 - orts_id: pl-luka-jazi
   name: Luka Jazi
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-03-06-molat
 - orts_id: pl-uvala-zapuntel
   name: Uvala Zapuntel
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-03-06-molat
 - orts_id: pl-zadarski-kanal
   name: Zadarski kanal
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-04-01-zadarski-kanal-und-ansteuerung
 - orts_id: pl-rt-radman
   name: Rt Radman
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-04-01-zadarski-kanal-und-ansteuerung
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 12988: Feuer auf Rt Radman (Luka Petrčane) (44°…'
 - orts_id: pl-otocic-osljak
   name: Otočić Ošljak
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-04-01-zadarski-kanal-und-ansteuerung
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 12976: Feuer an der Nordostspitze von Otočić Oš…'
 - orts_id: pl-bokanjac
   name: Bokanjac
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-04-01-zadarski-kanal-und-ansteuerung
 - orts_id: pl-luka-zadar
   name: Luka Zadar
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-04-02-zadar
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 12996: Feuer am Wellenbrecherkopf Zadar (44° 07…'
 - orts_id: pl-marina-zadar
   name: Marina Zadar
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-04-02-zadar
 - orts_id: pl-marina-vitrenjak
   name: Marina Vitrenjak
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-04-02-zadar
 - orts_id: pl-marina-borik
   name: Marina Borik
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-04-02-zadar
 - orts_id: pl-marina-dalmacija
   name: Marina Dalmacija
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-04-02-zadar
 - orts_id: pl-luka-gazenica
   name: Luka Gaženica
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-04-02-zadar
 - orts_id: pl-sidriste-zaton
   name: Sidrište Zaton
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-04-03-kueste-noerdlich-von-zadar
 - orts_id: pl-privlacki-zaton
   name: Privlački zaton
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-04-03-kueste-noerdlich-von-zadar
 - orts_id: pl-privlacki-gaz
   name: Privlački gaz
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-04-03-kueste-noerdlich-von-zadar
 - orts_id: pl-ugljan
   name: Ugljan
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-05-01-ueberblick
 - orts_id: pl-pasman
   name: Pašman
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-05-01-ueberblick
 - orts_id: pl-biograd
   name: Biograd
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-05-03-biograd
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 13052: Feuer am Nordwestmolenkopf Biograd (43° …'
 - orts_id: pl-marina-kornati
   name: Marina Kornati
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-05-03-biograd
 - orts_id: pl-marina-sangulin
   name: Marina Šangulin
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-05-03-biograd
 - orts_id: pl-tkon
   name: Tkon
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-05-03-biograd
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 13058: Hafenfeuer Tkon (43° 55.4'' N, 15° 25.1'' …'
 - orts_id: pl-prolaz-zdrelac
   name: Prolaz Ždrelac
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-05-04-prolaz-zdrelac
 - orts_id: pl-otocici-tri-sestrice
   name: Otočići Tri Sestrice
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-05-05-rivanjski-kanal
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 12908: Feuer auf dem südöstlichen Inselchen der…'
 - orts_id: pl-plicina-sajda
   name: Plićina Sajda
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-05-05-rivanjski-kanal
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 12952: Feuer auf Plićina Sajda (44° 11.2'' N, 15…'
 - orts_id: pl-hrid-galijolica
   name: Hrid Galijolica
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-06-02-srednji-kanal
 - orts_id: pl-otocic-golac
   name: Otočić Golac
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-06-03-prolaz-maknare
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 12844: Feuer am Nordufer von Otočić Golac (44° …'
 - orts_id: pl-velo-zaplo
   name: Velo Zaplo
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-06-03-prolaz-maknare
 - orts_id: pl-sali
   name: Sali
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-06-04-telascica
 - orts_id: pl-zaglav
   name: Zaglav
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-06-04-telascica
 - orts_id: pl-uvala-triluke
   name: Uvala Triluke
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-06-04-telascica
 - orts_id: pl-bozava
   name: Božava
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-06-04-telascica
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 12876: Feuer auf Rt Sv. Nedjelja an der Einfahr…'
 - orts_id: pl-brbinj
   name: Brbinj
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-06-04-telascica
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 12880: Feuer auf Rt Koromašnjak an der Einfahrt…'
 - orts_id: pl-uvala-lucina-bei-brbinj
   name: Uvala Lučina bei Brbinj
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-06-04-telascica
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 12879: Feuer Lučina (44° 05.0'' N, 14° 59.9'' E).…'
 - orts_id: pl-kornat
   name: Kornat
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-07-01-ueberblick
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 132 (Stand 2024), Sektor 11: Kornat (43°50''N, 15°17''E). Übersichtspunkt…'
 - orts_id: pl-prolaz-proversa
   name: Prolaz Proversa
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-07-01-ueberblick
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 12875: Feuer auf Rt Proversa (43° 53.3'' N, 15° …'
 - orts_id: pl-nationalpark-kornati
   name: Nationalpark Kornati
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-07-01-ueberblick
 - orts_id: pl-pirovac
   name: Pirovac
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-08-03-pirovacki-zaljev
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 13072: Feuer am Südkopf des Kais Pirovac (43° 4…'
 - orts_id: pl-tisno
   name: Tisno
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-08-03-pirovacki-zaljev
 - orts_id: pl-vodice
   name: Vodice
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-08-03-pirovacki-zaljev
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 13168: Feuer am Südmolenkopf Vodice (43° 45.3'' …'
 - orts_id: pl-sibenska-vrata
   name: Šibenska vrata
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-09-01-zufahrten-nach-sibenik
 - orts_id: pl-kanal-sveti-ante
   name: Kanal Sveti Ante
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-09-02-kanal-sveti-ante
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 13184: Feuer auf Rt Jadrija an der Nordseite de…'
 - orts_id: pl-rt-jadrija
   name: Rt Jadrija
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-09-02-kanal-sveti-ante
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 13184: Feuer auf Rt Jadrija (43° 43.3'' N, 15° 5…'
 - orts_id: pl-sveti-nikola
   name: Sveti Nikola
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-09-02-kanal-sveti-ante
 - orts_id: pl-hrid-rocni
   name: Hrid Ročni
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-09-02-kanal-sveti-ante
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 13188: Feuer auf Hrid Ročni (43° 43.2'' N, 15° 5…'
 - orts_id: pl-luka-sibenik
   name: Luka Šibenik
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-09-03-sibenik
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 13224: Feuer auf Gata Krk, Šibenik (43° 45.0'' N…'
 - orts_id: pl-d-marin-mandalina
   name: D-Marin Mandalina
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-09-03-sibenik
 - orts_id: pl-krka
   name: Krka
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-09-04-krka
 - orts_id: pl-prokljansko-jezero
   name: Prokljansko jezero
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-09-04-krka
 - orts_id: pl-aci-marina-skradin
   name: ACI Marina Skradin
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-09-04-krka
 - orts_id: pl-plic-veli-brak
   name: Plić Veli Brak
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-10-01-rt-movar-und-hrid-mulo
 - orts_id: pl-svilan
   name: Svilan
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-10-01-rt-movar-und-hrid-mulo
 - orts_id: pl-smokvica-vela
   name: Smokvica Vela
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-10-01-rt-movar-und-hrid-mulo
 - orts_id: pl-rt-konj
   name: Rt Konj
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-10-01-rt-movar-und-hrid-mulo
 - orts_id: pl-luka-peles
   name: Luka Peleš
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-10-03-primosten
 - orts_id: pl-luka-primosten
   name: Luka Primošten
-  status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  status: erledigt
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-10-03-primosten
+  erledigt:
+    datum: '2026-12-08'
+    herkunft: 'NGA Pub. 113, November 2025, Nr. 13308: Feuer am Molenkopf Primošten (43° 35.1'' …'
 - orts_id: pl-marina-kremik
   name: Marina Kremik
   status: offen
-  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition
-    aus Stadt, Insel, Nachbarhafen oder Zufahrt.
+  begruendung: Keine eigene eindeutige Positionsangabe für dieses Objekt im ausgewerteten Buchtext. Keine Ersatzposition aus
+    Stadt, Insel, Nachbarhafen oder Zufahrt.
   abschnitte:
   - sec-10-03-primosten
 kandidatenpruefung:
@@ -1872,44 +1965,44 @@ kandidatenpruefung:
   urspruenglicher_abschnitt: sec-01-05-ostseite-und-bora
   status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
   zuordnungen: []
-  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
-    bleiben gesonderte Facharbeit.
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung bleiben
+    gesonderte Facharbeit.
 - name: Caska
   urspruenglicher_abschnitt: sec-01-05-ostseite-und-bora
   status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
   zuordnungen: []
-  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
-    bleiben gesonderte Facharbeit.
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung bleiben
+    gesonderte Facharbeit.
 - name: Povljana
   urspruenglicher_abschnitt: sec-01-05-ostseite-und-bora
   status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
   zuordnungen: []
-  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
-    bleiben gesonderte Facharbeit.
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung bleiben
+    gesonderte Facharbeit.
 - name: Košljun
   urspruenglicher_abschnitt: sec-01-05-ostseite-und-bora
   status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
   zuordnungen: []
-  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
-    bleiben gesonderte Facharbeit.
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung bleiben
+    gesonderte Facharbeit.
 - name: Jakišnica
   urspruenglicher_abschnitt: sec-01-05-ostseite-und-bora
   status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
   zuordnungen: []
-  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
-    bleiben gesonderte Facharbeit.
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung bleiben
+    gesonderte Facharbeit.
 - name: Tovarnele
   urspruenglicher_abschnitt: sec-01-05-ostseite-und-bora
   status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
   zuordnungen: []
-  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
-    bleiben gesonderte Facharbeit.
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung bleiben
+    gesonderte Facharbeit.
 - name: Mandre
   urspruenglicher_abschnitt: sec-01-05-ostseite-und-bora
   status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
   zuordnungen: []
-  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
-    bleiben gesonderte Facharbeit.
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung bleiben
+    gesonderte Facharbeit.
 - name: Maslenica
   urspruenglicher_abschnitt: sec-02-04-novsko-zdrilo
   status: zugeordnet
@@ -1922,8 +2015,8 @@ kandidatenpruefung:
   urspruenglicher_abschnitt: sec-02-05-novigradsko-more-und-karinsko-more
   status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
   zuordnungen: []
-  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
-    bleiben gesonderte Facharbeit.
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung bleiben
+    gesonderte Facharbeit.
 - name: Obrovac
   urspruenglicher_abschnitt: sec-02-05-novigradsko-more-und-karinsko-more
   status: zugeordnet
@@ -2120,20 +2213,20 @@ kandidatenpruefung:
   urspruenglicher_abschnitt: sec-05-03-biograd
   status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
   zuordnungen: []
-  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
-    bleiben gesonderte Facharbeit.
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung bleiben
+    gesonderte Facharbeit.
 - name: Olive Island Marina
   urspruenglicher_abschnitt: sec-05-03-biograd
   status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
   zuordnungen: []
-  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
-    bleiben gesonderte Facharbeit.
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung bleiben
+    gesonderte Facharbeit.
 - name: Marina Veli Iž
   urspruenglicher_abschnitt: sec-05-03-biograd
   status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
   zuordnungen: []
-  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
-    bleiben gesonderte Facharbeit.
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung bleiben
+    gesonderte Facharbeit.
 - name: Tkon
   urspruenglicher_abschnitt: sec-05-03-biograd
   status: zugeordnet
@@ -2146,8 +2239,8 @@ kandidatenpruefung:
   urspruenglicher_abschnitt: sec-05-03-biograd
   status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
   zuordnungen: []
-  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
-    bleiben gesonderte Facharbeit.
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung bleiben
+    gesonderte Facharbeit.
 - name: Prolaz Ždrelac
   urspruenglicher_abschnitt: sec-05-04-prolaz-zdrelac
   status: zugeordnet
@@ -2262,32 +2355,32 @@ kandidatenpruefung:
   urspruenglicher_abschnitt: sec-08-03-pirovacki-zaljev
   status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
   zuordnungen: []
-  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
-    bleiben gesonderte Facharbeit.
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung bleiben
+    gesonderte Facharbeit.
 - name: Marina Betina
   urspruenglicher_abschnitt: sec-08-03-pirovacki-zaljev
   status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
   zuordnungen: []
-  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
-    bleiben gesonderte Facharbeit.
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung bleiben
+    gesonderte Facharbeit.
 - name: Marina Pirovac
   urspruenglicher_abschnitt: sec-08-03-pirovacki-zaljev
   status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
   zuordnungen: []
-  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
-    bleiben gesonderte Facharbeit.
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung bleiben
+    gesonderte Facharbeit.
 - name: Tribunj
   urspruenglicher_abschnitt: sec-08-03-pirovacki-zaljev
   status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
   zuordnungen: []
-  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
-    bleiben gesonderte Facharbeit.
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung bleiben
+    gesonderte Facharbeit.
 - name: ACI Marina Vodice
   urspruenglicher_abschnitt: sec-08-03-pirovacki-zaljev
   status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
   zuordnungen: []
-  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
-    bleiben gesonderte Facharbeit.
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung bleiben
+    gesonderte Facharbeit.
 - name: Kanal Sveti Ante
   urspruenglicher_abschnitt: sec-09-02-kanal-sveti-ante
   status: zugeordnet
@@ -2324,20 +2417,20 @@ kandidatenpruefung:
   urspruenglicher_abschnitt: sec-09-04-krka
   status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
   zuordnungen: []
-  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
-    bleiben gesonderte Facharbeit.
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung bleiben
+    gesonderte Facharbeit.
 - name: Marina Zaton
   urspruenglicher_abschnitt: sec-09-04-krka
   status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
   zuordnungen: []
-  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
-    bleiben gesonderte Facharbeit.
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung bleiben
+    gesonderte Facharbeit.
 - name: Skradin
   urspruenglicher_abschnitt: sec-09-04-krka
   status: nur_erwaehnt_oder_pruefplatzhalter_keine_eigene_ausarbeitung
   zuordnungen: []
-  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung
-    bleiben gesonderte Facharbeit.
+  hinweis: Kein eigener Unterabschnitt ohne eigenständigen Inhalt. Neue Detailausarbeitung und Positionsbeschaffung bleiben
+    gesonderte Facharbeit.
 - name: Luka Rogoznica
   urspruenglicher_abschnitt: sec-10-02-luka-rogoznica
   status: zugeordnet
@@ -2409,8 +2502,8 @@ positionsfortschreibung:
     marina_mittelpunkt: optional, weiterhin nicht angegeben
   offene_pflichtluecken: 81
   native_orte_ohne_eigene_position: 85
-  massstab: 'Ausdrückliche Nutzervorgabe: Bei fehlender Marina-Koordinate reicht eine geeignete eindeutig zugeordnete
-    Ansteuerungsangabe meist aus. Punktzweck bleibt getrennt; keine automatische Bestätigung.'
+  massstab: 'Ausdrückliche Nutzervorgabe: Bei fehlender Marina-Koordinate reicht eine geeignete eindeutig zugeordnete Ansteuerungsangabe
+    meist aus. Punktzweck bleibt getrennt; keine automatische Bestätigung.'
 kartenabgleich:
   datum: '2026-12-08'
   bericht: editorial/kartenabgleich-2026-12-08.md
@@ -2428,9 +2521,66 @@ fortschreibung_2026_12_08_initialisierung:
   - Božava, Brbinj/Lučina und Marina Veli Rat von 6.4 nach 6.1 verschoben; Sammelüberschrift Grenzabfertigung aufgelöst.
   - 'Kornaten: Nationalpark und ACI Marina Piškera getrennt; Mala Proversa als Thema ergänzt.'
   - 8.3 heißt „Murter und Vodice“; Pirovački zaljev als eigener Ort (###).
-  - '10.1: Einzelüberschriften für Plić Veli Brak, Svilan, Smokvica Vela und Rt Konj zu „Untiefen und Inselchen
-    vor Rt Movar“ zusammengefasst.'
+  - '10.1: Einzelüberschriften für Plić Veli Brak, Svilan, Smokvica Vela und Rt Konj zu „Untiefen und Inselchen vor Rt Movar“
+    zusammengefasst.'
   - Rt Podvara von 5.3 nach 5.2 (Sperrbereich) verschoben.
-  - Beiläufige Erwähnungen ohne Fundstelle im neuen Text entfernt (Šibenski kanal in 9.3, Novigradsko more in 2.4,
-    Yachtverkehr Primošten als Dublette).
+  - Beiläufige Erwähnungen ohne Fundstelle im neuen Text entfernt (Šibenski kanal in 9.3, Novigradsko more in 2.4, Yachtverkehr
+    Primošten als Dublette).
   hinweis: Reine Neuzuordnung; keine neue Positionsbestätigung.
+fortschreibung_2026_12_08_vervollstaendigung:
+  datum: '2026-12-08'
+  geschlossene_luecken: 31
+  offene_luecken: 50
+  verfahren: Feuer der List of Lights (Nov. 2025) als Ansteuerungsangabe nur bei eindeutigem Namensbezug; Übersichtspunkte
+    aus Pub. 132 und aus dem Manuskript. Keine Ersatzposition aus Nachbarorten.
+  offen:
+  - pl-velebitski-kanal
+  - pl-karinsko-zdrilo
+  - pl-karinsko-more
+  - pl-zrmanja
+  - pl-obrovac
+  - pl-planik
+  - pl-silba-osthafen
+  - pl-uvala-sv-ante-auf-silba
+  - pl-premudska-vrata
+  - pl-ist-hafen
+  - pl-prolaz-zapuntel
+  - pl-brguljski-zaljev
+  - pl-uvala-lucina-auf-molat
+  - pl-uvala-vrulje-auf-molat
+  - pl-luka-jazi
+  - pl-uvala-zapuntel
+  - pl-zadarski-kanal
+  - pl-bokanjac
+  - pl-marina-zadar
+  - pl-marina-vitrenjak
+  - pl-marina-borik
+  - pl-marina-dalmacija
+  - pl-luka-gazenica
+  - pl-sidriste-zaton
+  - pl-privlacki-zaton
+  - pl-privlacki-gaz
+  - pl-ugljan
+  - pl-pasman
+  - pl-marina-kornati
+  - pl-marina-sangulin
+  - pl-prolaz-zdrelac
+  - pl-hrid-galijolica
+  - pl-velo-zaplo
+  - pl-sali
+  - pl-zaglav
+  - pl-uvala-triluke
+  - pl-nationalpark-kornati
+  - pl-tisno
+  - pl-sibenska-vrata
+  - pl-sveti-nikola
+  - pl-d-marin-mandalina
+  - pl-krka
+  - pl-prokljansko-jezero
+  - pl-aci-marina-skradin
+  - pl-plic-veli-brak
+  - pl-svilan
+  - pl-smokvica-vela
+  - pl-rt-konj
+  - pl-luka-peles
+  - pl-marina-kremik

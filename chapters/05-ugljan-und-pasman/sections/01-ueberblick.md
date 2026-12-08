@@ -31,4 +31,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Ugljan und Pašman sind zwei lange, schmale Inseln vor Zadar. Auf ganzer Länge trennen sie den Zadarski und den Pašmanski kanal im Osten vom Srednji kanal im Westen. Die einzige Lücke ist der Prolaz Ždrelac zwischen beiden Inseln (5.4); eine Brücke verbindet sie dort.
 
-Auf der Ostseite von Ugljan, dem Zadarski kanal zugewandt, liegen die Häfen und Marinas Preko, Olive Island bei Sutomišćica und Kukljica; ihre Feuer stehen im Feuerverzeichnis (Stand 2025). Einzelheiten zu Liegeplätzen, Tiefen und Leistungen in diesen Häfen sind für diesen Band nicht belegt. Pašman ist mit Biograd durch eine Fähre ab Tkon verbunden (5.3).
+Auf der Ostseite von Ugljan, dem Zadarski kanal zugewandt, liegen die Häfen und Marinas Preko, Olive Island bei Sutomišćica und Kukljica; ihre Feuer stehen im Feuerverzeichnis (Stand 2025). Für die Olive Island Marina nennen Verzeichnisse 200 bis 250 Plätze und 2 bis 7 m Wassertiefe, am Wellenbrecher auch Plätze für Yachten über 50 m (Stand 2026). Pašman ist mit Biograd durch eine Fähre ab Tkon verbunden (5.3).

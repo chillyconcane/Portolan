@@ -35,7 +35,7 @@ Die Krka ist bis Skradin befahrbar, im Fahrwasser rund 7 m tief. Auf dem Fluss g
 
 #### Brücken
 
-Die Šibenski most (D8) hat nach Revierquellen 27 m lichte Höhe, die Autobahnbrücke der A1 vor Skradin 56 m. Kurz hinter Skradin beendet eine Straßenbrücke mit weniger als 10 m die Fahrt. Die Höhen sind nicht amtlich bestätigt; vor der Fahrt die Seekarte prüfen.
+Die Šibenski most (D8) hat nach Revierquellen 27 m lichte Höhe, die Autobahnbrücke der A1 vor Skradin nach Brückenverzeichnissen 65 m. Kurz hinter Skradin beendet eine Straßenbrücke mit weniger als 10 m die Fahrt. Die Höhen sind nicht amtlich bestätigt; vor der Fahrt die Seekarte prüfen.
 
 #### Nationalpark
 

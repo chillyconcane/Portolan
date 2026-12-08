@@ -33,13 +33,13 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 An der Westküste von Pag laufen die meisten Yachten die ACI Marina Šimuni an. Ankerbuchten liegen von Süd nach Nord vor Povljana, Košljun, Novalja, Jakišnica und Tovarnele; an der Südspitze der Uvala Tovarnele steht ein Feuer (Fl WR, Stand 2025).
 
-Zwischen Šimuni und Novalja liegt der kleine Hafen Mandre, an seiner Einfahrt ein Feuer (Fl W 3s, Stand 2025). Liegeplätze und Tiefen in Mandre sind für diesen Band nicht belegt.
+Zwischen Šimuni und Novalja liegt der kleine Hafen Mandre, an seiner Einfahrt ein Feuer (Fl W 3s, Stand 2025). Nach Verzeichnisangaben ist die innere Bucht weitgehend mit Booten der Einheimischen belegt; an einem kleinen Steg an der Ostseite stehen etwa 3 m Wasser, ein freier Platz ist selten (Stand 2026).
 
 ### ACI Marina Šimuni
 
-Die ACI Marina Šimuni liegt im Nordarm einer schmalen Bucht am Kanal Maun. Sie hat rund 200 Liegeplätze mit Muringen und hört UKW-Kanal 17 ab, Tel. +385 23 697 457. Die Angaben zu Platzzahl, größter Bootslänge und Tiefgang weichen in Revierportalen voneinander ab (191 bis 240 Plätze); vor dem Anlaufen beim Betreiber erfragen. Man liegt gut geschützt; nur starker Südwest schickt etwas Schwell herein. Getankt wird in Novalja, etwa 7 sm entfernt.
+Die ACI Marina Šimuni liegt im Nordarm einer schmalen Bucht am Kanal Maun. Sie hat rund 200 Liegeplätze mit Muringen und hört UKW-Kanal 17 ab, Tel. +385 23 697 457. Verzeichnisse nennen 191 bis 240 Plätze, eine größte Bootslänge von 18 bis 25 m und 2 bis 5 m Wassertiefe (Stand 2026); wer an diese Grenzen kommt, fragt vorher beim Betreiber nach. Man liegt gut geschützt; nur starker Südwest schickt etwas Schwell herein. Getankt wird in Novalja, etwa 7 sm entfernt.
 
-Im Zugang liegt am Westufer eine Untiefe; deshalb in der Buchtmitte bleiben. Das Feuer an der Südseite der Einfahrt zeigt Fl G 3s. Nach Betreiberangabe steht es auf 44°27,8'N, 14°57,5'E, nach dem Feuerverzeichnis auf 44°27,9'N, 14°57,1'E (Stand 2025); die Abweichung ist ungeklärt. Die Position bezeichnet das Feuer, keinen frei passierbaren Wegpunkt.
+Im Zugang liegt am Westufer eine Untiefe; deshalb in der Buchtmitte bleiben. Das Feuer an der Südseite der Einfahrt zeigt Fl G 3s. Nach Betreiberangabe steht es auf 44°27,8'N, 14°57,5'E, nach dem Feuerverzeichnis auf 44°27,9'N, 14°57,1'E (Stand 2025). Die Längen des Feuerverzeichnisses liegen in diesem Revier allgemein etwa 0,3 Minuten westlich anderer Angaben; maßgeblich ist die Seekarte. Die Position bezeichnet das Feuer, keinen frei passierbaren Wegpunkt.
 
 ### Novalja
 

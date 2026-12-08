@@ -37,13 +37,13 @@ An den Ufern des Novigradsko more und des Karinsko more liegen Muschel- und Aust
 
 ### Luka Novigrad
 
-Am Südende des Beckens liegt die schmale Luka Novigrad. Der kleine Ort Novigrad zieht sich an den Hängen der Ostseite hinauf und hat einen kleinen Hafen. Die Einfahrt bezeichnet ein Feuer auf Rt Sveti Nikola (Fl R 3s, Stand 2025). Liegeplätze und Tiefen im Hafen sind für diesen Band nicht belegt.
+Am Südende des Beckens liegt die schmale Luka Novigrad. Der kleine Ort Novigrad zieht sich an den Hängen der Ostseite hinauf und hat einen kleinen Hafen. Die Einfahrt bezeichnet ein Feuer auf Rt Sveti Nikola (Fl R 3s, Stand 2025).
 
 ![](bild:img-04-02-novigrad-dalmatien-abschnittsuebersicht)
 
 ### Karinsko ždrilo und Karinsko more
 
-Das schmale, gewundene Karinsko ždrilo führt vom Südostende des Novigradsko more in das geschlossene Karinsko more. Im Fahrwasser stehen 11 bis 20 m, doch eine scharfe Biegung im Süden mit nur 90 m Breite beschränkt die Durchfahrt auf kleine Fahrzeuge. Ankerplätze und Liegemöglichkeiten im Karinsko more sind für diesen Band nicht belegt.
+Das schmale, gewundene Karinsko ždrilo führt vom Südostende des Novigradsko more in das geschlossene Karinsko more. Im Fahrwasser stehen 11 bis 20 m, doch eine scharfe Biegung im Süden mit nur 90 m Breite beschränkt die Durchfahrt auf kleine Fahrzeuge.
 
 ### Zrmanja und Obrovac
 

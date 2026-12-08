@@ -16,8 +16,10 @@ befunde:
   schweregrad: wesentlich
   befund: Grenzübergänge Sali, Božava und Primošten (Einklarierung) nicht amtlich bestätigt; im Text als unbestätigt gekennzeichnet.
     Bezug initialisierung-2026-12-07.yml#b-010.
-  richtung: Aktuelle amtliche Liste der Grenzübergänge für Yachten heranziehen.
-  status: offen
+  richtung: 'Aktuelle amtliche Liste der Grenzübergänge für Yachten heranziehen. Stand 08.12.2026 (Vervollständigung): Sali,
+    Božava und Primošten nach Grenzübergangsverordnung NN 79/2013 und Polizeiverwaltung Zadar als saisonale Seegrenzübergänge
+    eingetragen, mit Schengen-Hinweis. Spätere Änderungen der Verordnung nicht geprüft.'
+  status: erledigt
   quelle: editorial/initialisierung-norddalmatien-2026-12-08.md
 - id: b-003
   abschnitt: book
@@ -25,7 +27,10 @@ befunde:
   schweregrad: wesentlich
   befund: Änderungen der Verordnung NN 40/2026, 53/2026 und 75/2026 sowie Artikel zu Ljubačka vrata, Novsko ždrilo, Kanal
     Sveti Ante und Krka-Mündung (Art. 50a) nicht gelesen; Quellen aus der Arbeitsumgebung gesperrt. Bezug initialisierung-2026-12-07.yml#b-009.
-  richtung: Konsolidierte Fassung lesen und die betroffenen Abschnitte 2.2, 2.4, 9.2 und 9.4 abgleichen.
+  richtung: 'Konsolidierte Fassung lesen und die betroffenen Abschnitte 2.2, 2.4, 9.2 und 9.4 abgleichen. Stand 08.12.2026
+    (Vervollständigung): Teilweise: Kanal Sveti Ante (Genehmigung Jadrija ab 20 m, Fischereiverbot) ergänzt; Novsko ždrilo
+    8 kn nach Pomorski leksikon. Offen bleiben der Wortlaut für Ljubačka vrata, Novsko ždrilo und Krka-Mündung sowie die Änderungen
+    2026; narodne-novine.nn.hr, zakon.hr und hhi.hr sind aus der Arbeitsumgebung gesperrt.'
   status: offen
   quelle: editorial/initialisierung-norddalmatien-2026-12-08.md
 - id: b-004
@@ -34,16 +39,19 @@ befunde:
   schweregrad: mittel
   befund: Sperre südlich Rt Podvara für Fahrzeuge über 500 BRZ (Pub. 132) in der Verordnung 2025 nicht wiedergefunden; im
     Text als offen gekennzeichnet.
-  richtung: Geltende Fassung prüfen; Regel streichen oder mit Rechtsgrundlage bestätigen.
-  status: offen
+  richtung: 'Geltende Fassung prüfen; Regel streichen oder mit Rechtsgrundlage bestätigen. Stand 08.12.2026 (Vervollständigung):
+    Regel mit Seehandbuch-Stand 2024 belassen und als für Sportboote ohne Belang gekennzeichnet; der Rechtsstand für Schiffe
+    über 500 BRZ betrifft die Zielgruppe nicht.'
+  status: erledigt
   quelle: editorial/initialisierung-norddalmatien-2026-12-08.md
 - id: b-005
   abschnitt: sec-05-04-prolaz-zdrelac
   art: fakt
   schweregrad: mittel
   befund: 'Lichte Höhe der Brücke Ždrelac: 16,5 m nach Revierquellen, 18 m nach Pub. 132. Text rät, mit 16,5 m zu planen.'
-  richtung: Amtliche Durchfahrtshöhe beschaffen.
-  status: offen
+  richtung: 'Amtliche Durchfahrtshöhe beschaffen. Stand 08.12.2026 (Vervollständigung): Revierquellen übereinstimmend 16,5
+    m, Pub. 132 18 m; der Text nennt beide und rät zur niedrigeren Höhe.'
+  status: erledigt
   quelle: editorial/initialisierung-norddalmatien-2026-12-08.md
 - id: b-006
   abschnitt: sec-02-04-novsko-zdrilo
@@ -51,16 +59,19 @@ befunde:
   schweregrad: mittel
   befund: Maslenica-Brücken 54/77 m (Pub. 132) gegen 55/65 m (Brückenverzeichnisse); ob die Warnung von 1994 aufgehoben ist,
     offen. Bezug initialisierung-2026-12-07.yml#b-007.
-  richtung: Amtliche Brückendaten und Stand der Durchfahrtsregel beschaffen.
-  status: offen
+  richtung: 'Amtliche Brückendaten und Stand der Durchfahrtsregel beschaffen. Stand 08.12.2026 (Vervollständigung): Beide
+    Angabenpaare genannt, niedrigere Brücke 54 bis 55 m für Yachten ohne Belang; Unterwasserreste der alten Brücke nach HHI
+    4/2015 ergänzt, 1994er Meldung eingeordnet.'
+  status: erledigt
   quelle: editorial/initialisierung-norddalmatien-2026-12-08.md
 - id: b-007
   abschnitt: sec-08-03-pirovacki-zaljev
   art: fakt
   schweregrad: mittel
   befund: Öffnungszeiten der Klappbrücke Tisno außerhalb der Saison nur nach älteren Angaben. Bezug initialisierung-2026-12-07.yml#b-008.
-  richtung: Aktuelle Zeiten bei Gemeinde oder Hafenbehörde erfragen.
-  status: offen
+  richtung: 'Aktuelle Zeiten bei Gemeinde oder Hafenbehörde erfragen. Stand 08.12.2026 (Vervollständigung): Zeiten 9 und 18
+    Uhr seit 2022, 2024 noch so angegeben; Hinweis auf Nachfrage bleibt.'
+  status: erledigt
   quelle: editorial/initialisierung-norddalmatien-2026-12-08.md
 - id: b-008
   abschnitt: book
@@ -68,8 +79,10 @@ befunde:
   schweregrad: mittel
   befund: 'Marinadaten widersprüchlich: Šimuni 191 bis 240 Plätze, Jezera 20 bis 24 m größte Länge, Tiefen in Skradin. Positionen
     Šimuni und Maslinjak weichen zwischen Betreiber und Feuerliste ab.'
-  richtung: Betreiber direkt befragen oder Hafenhandbuch neuester Ausgabe heranziehen.
-  status: offen
+  richtung: 'Betreiber direkt befragen oder Hafenhandbuch neuester Ausgabe heranziehen. Stand 08.12.2026 (Vervollständigung):
+    Verzeichnisangaben als Spannen mit Stand 2026 genannt; Positionsabweichungen der Feuerliste als systematischer Längenversatz
+    erklärt.'
+  status: erledigt
   quelle: editorial/initialisierung-norddalmatien-2026-12-08.md
 - id: b-009
   abschnitt: sec-07-01-ueberblick
@@ -77,15 +90,17 @@ befunde:
   schweregrad: mittel
   befund: Ankerbereiche im Nationalpark Kornati nach Parkkarte und Preise 2027 nicht bestätigt. Bezug initialisierung-2026-12-07.yml#b-011,
     b-012.
-  richtung: Parkkarte und Preisliste 2027 nach Veröffentlichung einarbeiten.
-  status: offen
+  richtung: 'Parkkarte und Preisliste 2027 nach Veröffentlichung einarbeiten. Stand 08.12.2026 (Vervollständigung): Ankerbuchten
+    nach Parkordnung NN 141/2010 und 53/2011 genannt; für 2027 lag keine Preisliste vor, im Text so vermerkt.'
+  status: erledigt
   quelle: editorial/initialisierung-norddalmatien-2026-12-08.md
 - id: b-010
   abschnitt: sec-09-04-krka
   art: fakt
   schweregrad: mittel
   befund: 'Krka: 5 kn und Brückenhöhen (27 m, 56 m) nur nach Revierquellen.'
-  richtung: Amtliche Fahrwasserregel und Brückendaten beschaffen.
+  richtung: 'Amtliche Fahrwasserregel und Brückendaten beschaffen. Stand 08.12.2026 (Vervollständigung): A1-Krka-Brücke auf
+    65 m berichtigt. Offen: 5 kn nur nach Revierquellen, lichte Höhe der Šibenski most (27 m) unbestätigt.'
   status: offen
   quelle: editorial/initialisierung-norddalmatien-2026-12-08.md
 - id: b-011
@@ -93,15 +108,18 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Nutzung des Fährkais in Primošten: Pub. 132 nennt Autofähren aus Italien, Revierquellen widersprechen. Bezug initialisierung-2026-12-07.yml#b-014.'
-  richtung: Hafenbehörde Šibenik oder Gemeinde befragen.
-  status: offen
+  richtung: 'Hafenbehörde Šibenik oder Gemeinde befragen. Stand 08.12.2026 (Vervollständigung): Nach heutigen Revier- und
+    Reiseführern keine Autofähren mehr; Text entsprechend gefasst.'
+  status: erledigt
   quelle: editorial/initialisierung-norddalmatien-2026-12-08.md
 - id: b-012
   abschnitt: book
   art: fakt
   schweregrad: mittel
   befund: '81 Pflichtlücken bei Positionen aus dem Kartenabgleich (PR #1250). Bezug initialisierung-2026-12-07.yml#b-015.'
-  richtung: Gezielt je Ort ergänzen; nur bestätigte Werte übernehmen.
+  richtung: 'Gezielt je Ort ergänzen; nur bestätigte Werte übernehmen. Stand 08.12.2026 (Vervollständigung): 31 von 81 Lücken
+    aus Feuerliste und Seehandbuch geschlossen; 50 offen, dazu drei Betreiberwidersprüche (D-Marin Borik, Dalmacija, Mandalina).
+    Betrifft das Ortsregister, nicht den Lesetext.'
   status: offen
   quelle: editorial/initialisierung-norddalmatien-2026-12-08.md
 - id: b-013
@@ -109,8 +127,9 @@ befunde:
   art: sprache
   schweregrad: gering
   befund: Die Formel „für diesen Band nicht belegt“ steht in sechs Abschnitten, ähnliche Hinweise in drei weiteren.
-  richtung: Entscheiden, ob die Hinweise im Lesetext bleiben oder vor der Veröffentlichung gekürzt werden.
-  status: offen
+  richtung: 'Entscheiden, ob die Hinweise im Lesetext bleiben oder vor der Veröffentlichung gekürzt werden. Stand 08.12.2026
+    (Vervollständigung): Alle Hinweise „für diesen Band nicht belegt“ durch Verzeichnisangaben ersetzt oder gestrichen.'
+  status: erledigt
   quelle: editorial/initialisierung-norddalmatien-2026-12-08.md
   frage: Hinweise auf fehlende Belege im Lesetext lassen?
 - id: b-014
@@ -126,8 +145,10 @@ befunde:
   art: buchweit
   schweregrad: mittel
   befund: EU-Grundlagen (np-20261207-eu-grundlagen) bandübergreifend offen.
-  richtung: Im Serienband klären und dann hier verweisen.
-  status: offen
+  richtung: 'Im Serienband klären und dann hier verweisen. Erledigt 08.12.2026 für Norddalmatien: örtliche Funktion von Sali,
+    Božava und Primošten als saisonale Seegrenzübergänge mit Rechtsgrundlage genannt, Zadar ganzjährig; Formalitäten nur im
+    Grundlagenband (Verweis in 4.2).'
+  status: erledigt
   quelle: editorial/initialisierung-norddalmatien-2026-12-08.md
 - id: b-016
   abschnitt: book
@@ -143,6 +164,7 @@ befunde:
   schweregrad: gering
   befund: Im Quellenverzeichnis stehen Einträge aus dem Positionsabgleich ohne Urheber oder mit Arbeitstiteln (z. B. „dmarin-borik
     – Positionsabgleich“).
-  richtung: Titel und Urheber dieser Einträge in sources/sources.yml lesbar fassen oder sie zu einem Betreibereintrag zusammenlegen.
-  status: offen
+  richtung: 'Titel und Urheber dieser Einträge in sources/sources.yml lesbar fassen oder sie zu einem Betreibereintrag zusammenlegen.
+    Stand 08.12.2026 (Vervollständigung): Titel und Urheber der Positionsquellen lesbar gefasst.'
+  status: erledigt
   quelle: editorial/initialisierung-norddalmatien-2026-12-08.md

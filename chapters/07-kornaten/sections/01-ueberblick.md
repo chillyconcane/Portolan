@@ -54,11 +54,11 @@ In den Kanälen zwischen Kornat und Dugi otok im Westen und Pašman und Ugljan i
 
 Der Nationalpark umfasst 89 Inseln, Inselchen und Riffe. Wer innerhalb der Parkgrenze fährt, braucht eine Karte. Ihr Preis richtet sich nach Bootslänge und Saison; im Park selbst kostet sie etwa doppelt so viel wie im Voraus. Zu kaufen ist sie online, beim Parkbüro in Murter, in Marinas, bei Charterfirmen und Agenturen zwischen Zadar und Primošten. Die Karte gilt für die Bojen in den ausgewiesenen Buchten. Die Nutzung von Restaurantbojen und ihre Kosten sind gesondert mit dem Betreiber zu klären. Für Telašćica (6.4) gilt eine eigene Karte oder eine für beide Parks gültige Kombikarte.
 
-Die örtlichen Anker- und Festmachbeschränkungen gelten unabhängig vom Kartenkauf. Welche Bereiche zum Ankern zugelassen sind, ist für diesen Band nicht anhand der aktuellen amtlichen Parkunterlagen bestätigt; maßgeblich sind die Parkkarte und die Regeln der Parkverwaltung.
+Die örtlichen Anker- und Festmachbeschränkungen gelten unabhängig vom Kartenkauf. Nach der Parkordnung (2010, geändert 2011) darf man nur in ausgewiesenen Buchten festmachen und ankern, für jede ist die Zahl der Plätze festgelegt. Dazu gehören auf Kornat unter anderem Stiniva, Statival, Lupeška, Tomasovac, Šipnate, Lučica, Vrulje und Opat, außerdem Buchten auf Smokvica, Ravni Žakan, Lavsa, Piškera (Vela Panitula) und Levrnaka (Anica und Lojena). Die genaue Liste und die Lage der Bojen zeigt die Parkkarte.
 
 #### Gebühren
 
-Die amtliche Preisliste für 2026 nennt für ein Boot von 7,00 bis 10,99 m im Voraus 30 € in der Nebensaison und 65 € von Juni bis September, im Park 65 bzw. 130 €; für 11,00 bis 17,99 m 50 bzw. 95 €, im Park 95 bzw. 190 €. Karten gibt es für einen, drei und fünf Tage; eine gemeinsame Dreitageskarte gilt für Kornati und Telašćica. Preise für 2027 sind damit nicht bestätigt.
+Die amtliche Preisliste für 2026 nennt für ein Boot von 7,00 bis 10,99 m im Voraus 30 € in der Nebensaison und 65 € von Juni bis September, im Park 65 bzw. 130 €; für 11,00 bis 17,99 m 50 bzw. 95 €, im Park 95 bzw. 190 €. Karten gibt es für einen, drei und fünf Tage; eine gemeinsame Dreitageskarte gilt für Kornati und Telašćica. Eine Preisliste für 2027 lag bei Redaktionsschluss noch nicht vor.
 
 ### ACI Marina Piškera
 
@@ -66,6 +66,6 @@ Die ACI Marina Piškera liegt innerhalb des Nationalparks. Ansteuerungsbezüge s
 
 ### ACI Marina Žut
 
-Die ACI Marina Žut liegt im Kornatenarchipel außerhalb des Nationalparks. Am 7. Dezember 2026 meldete der Betreiber Stege und Restaurant bis auf Weiteres als vorübergehend geschlossen; das Ankerfeld und andere Einrichtungen seien weiter in Betrieb. Ein freier Liegeplatz ist damit nicht bestätigt.
+Die ACI Marina Žut liegt im Kornatenarchipel außerhalb des Nationalparks. Am 7. Dezember 2026 meldete der Betreiber Stege und Restaurant bis auf Weiteres als vorübergehend geschlossen; das Ankerfeld und andere Einrichtungen seien weiter in Betrieb. Vor dem Anlaufen beim Betreiber nach dem aktuellen Stand fragen.
 
 Ansteuerungsbezug: Das Nordkap von Maslinjak vor der Žut-Bucht liegt auf 43°53,2'N, 15°18,8'E. Die Position bezeichnet das Kap, nicht den Mittelpunkt der Marina.

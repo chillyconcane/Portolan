@@ -56,3 +56,25 @@ Einzeln in `editorial/initialisierung-norddalmatien-2026-12-08.yml`.
 ## Fortschreibung des Berichts vom 7. Dezember
 
 `editorial/initialisierung-2026-12-07.yml`: b-004, b-005, b-006, b-009, b-013 und b-017 erledigt; die übrigen offenen Befunde sind in den neuen Bericht übernommen und dort verwiesen.
+
+## Vervollständigung (8. Dezember 2026, Nachmittag)
+
+Auftrag Peter: „band 4 (norddalmatien) vervollständigen“; Abschnitte nur abschließen, wenn veröffentlichungsfertig.
+
+**Zugang:** Aus der Arbeitsumgebung war nur die Websuche erreichbar. Narodne novine, zakon.hr, hhi.hr, aci-marinas.com, np-kornati.hr, harbourmaps und OpenStreetMap waren gesperrt; Angaben daraus stammen aus Suchergebnissen und sind in `sources/sources.yml` so vermerkt.
+
+**Nachgezogen:**
+
+- Grenzübergänge Sali, Božava, Primošten nach Grenzübergangsverordnung NN 79/2013 und Polizeiverwaltung Zadar, mit Schengen-Hinweis.
+- Kanal Sveti Ante: Genehmigung der Signalstation Jadrija ab 20 m und für Schleppverbände, Fischereiverbot (Verordnung 2025).
+- Novsko ždrilo: 8 kn (Pomorski leksikon), Begegnungs- und Überholverbot (Revierquellen), Reste der alten Brücke unter der südlichen Brücke (HHI 4/2015).
+- Kornati: Ankerbuchten nach Parkordnung NN 141/2010 und 53/2011; für 2027 noch keine Preisliste.
+- Marinas: Verzeichnisangaben als Spannen mit Stand 2026 (Mandre, Šimuni, Olive Island, Veli Iž, Jezera, Betina, ACI Vodice, Mandalina, Solaris, Zaton).
+- Tisno-Zeiten (seit 2022, 2024 bestätigt); Ždrelac 16,5 m übereinstimmend; Krka-Brücke der A1 65 m; Primošten ohne Autofähren.
+- Alle Hinweise „für diesen Band nicht belegt“ ersetzt oder gestrichen.
+- Ortsregister: 31 von 81 Positionslücken aus Feuerliste (Ansteuerungsangabe, Bezugspunkt Feuer) und Seehandbuch geschlossen.
+- Quellenverzeichnis: Titel und Urheber der Positionsquellen lesbar; acht neue Quellen.
+
+**Geprüft:** `validate_project.py` grün; KI-Muster ohne Treffer; DOCX-Probedruck mit einem Endverzeichnis, ohne Marker und ohne Belegformeln. PDF-Satz hier nicht möglich (kein LaTeX in der Arbeitsumgebung).
+
+**Weiter offen:** b-003 (Verordnung: Ljubačka vrata, Novsko ždrilo, Krka-Mündung, Änderungen 2026; betrifft 2.2, 2.4, 2.5, 5.2, 5.4, 6.3, 7.1, 9.2, 9.4), b-010 (Krka 5 kn, Šibenski most), b-012 (50 Positionslücken, drei Betreiberwidersprüche), b-014 (Bilder, betrifft 1.2, 2.5, 3.3, 4.2, 5.3, 6.4, 7.1, 8.2, 9.2, 10.2), b-016 (PDF-Satz).

@@ -35,8 +35,10 @@ Das Novsko ždrilo (Maslenički kanal, 44°15'N, 15°31'E) öffnet sich im Norde
 
 Ausländische Fahrzeuge über 500 BRZ brauchen einen Lotsen aus Zadar. Er kommt nach Voranmeldung nur bei Tag und vor der Einfahrt an Bord.
 
+Im Kanal gelten nach dem kroatischen Seefahrtslexikon höchstens 8 kn. Nach Revierquellen ist Begegnen und Überholen in der Durchfahrt verboten.
+
 ### Maslenica und Brücken
 
 Am Südende überspannen zwei Brücken den Kanal: die Straßenbrücke der D8 und die Autobahnbrücke der A1. Ihre Durchfahrtshöhen sind widersprüchlich angegeben. Das Seehandbuch nennt 54 m und 77 m (Stand 2024), Brückenverzeichnisse nennen 55 m für die 2005 neu gebaute Straßenbrücke und 65 m für die Autobahnbrücke. Maßgeblich ist die niedrigere Brücke mit etwa 54 bis 55 m; für Segelyachten üblicher Größe ist das keine Grenze.
 
-Das Seehandbuch führt weiterhin zwei ältere Meldungen: 1994 war die Durchfahrt für alle Fahrzeuge gesperrt, 1995 wurde die alte Brücke am Südende zerstört und der kleine Bauxithafen Maslenica am Nordostufer der Südausfahrt deshalb geschlossen. Ein heute geltendes Durchfahrtsverbot ließ sich nicht nachweisen; dass die Meldung förmlich aufgehoben ist, aber ebenso wenig. Vor der Durchfahrt den aktuellen Stand bei der Hafenbehörde Zadar erfragen.
+Das Seehandbuch führt weiterhin zwei ältere Meldungen: 1994 war die Durchfahrt für alle Fahrzeuge gesperrt, 1995 wurde die alte Brücke am Südende zerstört und der kleine Bauxithafen Maslenica am Nordostufer der Südausfahrt deshalb geschlossen. Nach einer Bekanntmachung des Kroatischen Hydrographischen Instituts von 2015 liegen unter der südlichen Brücke Reste der alten Brücke unter Wasser; deshalb in der Kanalmitte bleiben. Heutige Revierführer behandeln den Kanal als befahrbar. Vor der Durchfahrt den aktuellen Stand bei der Hafenbehörde Zadar erfragen.
