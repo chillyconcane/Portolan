@@ -1,4 +1,18 @@
 references:
+- id: src-osm-openseamap-positionen-kvarner-2026-12-08
+  type: dataset
+  title: 'OpenStreetMap/OpenSeaMap: Hafenfeuer, Seezeichen, Marinas, Buchten, Kaps und Brücken im Kvarner (Daten unter ODbL 1.0)'
+  author:
+  - literal: © OpenStreetMap-Mitwirkende
+  URL: https://map.openseamap.org/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Overpass-Abfrage (OSM-Stand 08.12.2026 17:58 UTC) und Kartenablesung OSM/OpenSeaMap.
+    Geschätzte Punkte vor Hafeneinfahrten und Objektpunkte für 36 Orte; Einzelnachweise in research/positionen-einfahrt-kvarner-2026-12-08/zuordnungen.yml.
+    Lizenz: https://www.openstreetmap.org/copyright'
 - id: src-nga-pub132-2020-stand2024
   type: book
   title: Sailing Directions (Enroute) Eastern Mediterranean, Pub. 132

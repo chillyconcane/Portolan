@@ -260,6 +260,13 @@ places:
   sections:
   - sec-01-02-rt-marlera-bis-luka-krnica
   short: Im Revierband als Bucht behandelt.
+  position:
+    lat: 44.91961
+    lon: 14.02731
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Buchtpunkt Luka Vinjole (Ankerlage nicht gesondert bestimmt). Herleitung: OSM natural=bay relation/10441080 Luka Vinjole (Mittelpunkt); Lage 1,3 sm NNE von Rt Seka passt zum Buch. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-luka-krnica
   name: Luka Krnica
   kind: Bucht
@@ -301,12 +308,26 @@ places:
   - sec-01-03-raski-zaljev
   - sec-01-04-rt-crna-punta-bis-rabac
   short: Im Revierband als Hafen behandelt.
+  position:
+    lat: 45.02018
+    lon: 14.05531
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor den Stegen des Hafens Trget, südlich der Anlegestellen. Herleitung: OSM-Marina node/482841052; Feuer Trget (grün) node/1377048140 45.0226 N 14.0530 E an Rt Trget; Stege am Kartenbild. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-brsica
   name: Bršica
   kind: Hafen
   sections:
   - sec-01-03-raski-zaljev
   short: Im Revierband als Hafen behandelt.
+  position:
+    lat: 45.0266
+    lon: 14.0525
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Buchtende der Uvala Bršica vor dem Kai der Verladestelle (Terminal Bršica). Herleitung: OSM natural=bay node/1549105556 Uvala Bršica und place node/13960467484 Bršic; Kailage aus dem Kartenbild geschätzt. Sicherheit: niedrig. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-rt-crna-punta
   name: Rt Crna Punta
   kind: Kap
@@ -329,12 +350,26 @@ places:
   sections:
   - sec-01-04-rt-crna-punta-bis-rabac
   short: Im Revierband als Bucht behandelt.
+  position:
+    lat: 44.96492
+    lon: 14.13582
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Buchtpunkt Uvala Vošćice. Herleitung: OSM natural=bay node/2623873152 Uvala Vošćice. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-uvala-koromacno
   name: Uvala Koromačno
   kind: Bucht
   sections:
   - sec-01-04-rt-crna-punta-bis-rabac
   short: Im Revierband als Bucht behandelt.
+  position:
+    lat: 44.96744
+    lon: 14.11867
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Buchtpunkt Uvala Koromačno. Herleitung: OSM natural=bay node/2623873149; Feuer Koromacno node/1377048131 45 m östlich. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-luka-rabac
   name: Luka Rabac
   kind: Hafen
@@ -343,30 +378,65 @@ places:
   short: Im Revierband als Hafen behandelt.
   aliases:
   - Rabac
+  position:
+    lat: 45.07687
+    lon: 14.15865
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Hafeneinfahrt Rabac, südlich des Molenkopffeuers (grün). Herleitung: OSM natural=bay relation/10254385 Luka Rabac; Feuer (grün) node/1377048104 45.0777 N 14.1592 E. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-plomin-luka
   name: Plomin Luka
   kind: Hafen
   sections:
   - sec-01-04-rt-crna-punta-bis-rabac
   short: Im Revierband als Hafen behandelt.
+  position:
+    lat: 45.13371
+    lon: 14.1763
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: in der Uvala Plomin vor dem Kai an der Nordseite (Punkt in der Bucht, nicht an der Buchtmündung). Herleitung: OSM natural=bay relation/10155851 Uvala Plomin, place node/1560201027 Plomin Luka; Feuer node/9602931800 45.1340 N 14.1763 E. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-uvala-tunarica
   name: Uvala Tunarica
   kind: Bucht
   sections:
   - sec-01-04-rt-crna-punta-bis-rabac
   short: Im Revierband als Bucht behandelt.
+  position:
+    lat: 44.97054
+    lon: 14.09719
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Buchtpunkt Uvala Tunarica. Herleitung: OSM natural=bay node/6899840908; Feuer Uvala Tunarica node/1377048158. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-sebesnica
   name: Sebešnica
   kind: Bucht
   sections:
   - sec-01-04-rt-crna-punta-bis-rabac
   short: Im Revierband als Bucht behandelt.
+  position:
+    lat: 44.98315
+    lon: 14.08582
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Buchtpunkt Uvala Šebešnica. Herleitung: OSM natural=bay node/1549105622 Uvala Šebešnica. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-teplica
   name: Teplica
   kind: Bucht
   sections:
   - sec-01-04-rt-crna-punta-bis-rabac
   short: Im Revierband als Bucht behandelt.
+  position:
+    lat: 45.00139
+    lon: 14.06111
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Buchtpunkt Uvala Teplica. Herleitung: OSM natural=bay node/1549105603; Feuer Uvala Teplica node/1377048144. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-rijecki-zaljev
   name: Riječki zaljev
   kind: Seegebiet
@@ -412,6 +482,13 @@ places:
   sections:
   - sec-02-02-vela-vrata
   short: Im Revierband als Kap behandelt.
+  position:
+    lat: 45.13829
+    lon: 14.22458
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Kap Rt Brestova (OSM-Objektpunkt). Herleitung: OSM natural=cape node/1733823177; Feuer „C. Brestova“ node/1377047997 liegt 0,2 sm N (45.1415 N 14.2249 E). Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-rijeka
   name: Rijeka
   kind: Hafenstadt
@@ -468,30 +545,65 @@ places:
   sections:
   - sec-02-04-martinscica-bis-bakar
   short: Im Revierband als Terminal behandelt.
+  position:
+    lat: 45.28469
+    lon: 14.52461
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Bucht Luka Urinj am Ölterminal (Objektpunkt, Anleger nicht gesondert bestimmt). Herleitung: OSM natural=bay node/7316768411 Luka Urinj; Feuer Podurinj node/1377047953; Rt Škrkovac in OSM nicht gefunden. Sicherheit: niedrig. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-aci-marina-opatija
   name: ACI Marina Opatija
   kind: Marina
   sections:
   - sec-02-05-riviera-von-opatija
   short: Im Revierband als Marina behandelt.
+  position:
+    lat: 45.31667
+    lon: 14.29211
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt der ACI Marina Opatija im Nordosten, nordöstlich des Wellenbrecherkopfs (Einfahrt von NO laut Buch). Herleitung: OSM-Marina way/109853684; Wellenbrecher am Kartenbild, keine Einfahrtsfeuer in OSM. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-icici
   name: Ičići
   kind: Hafenort
   sections:
   - sec-02-05-riviera-von-opatija
   short: Im Revierband als Hafenort behandelt.
+  position:
+    lat: 45.31138
+    lon: 14.28724
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt der Lučica Ičići, nordöstlich des Beckens. Herleitung: OSM-Hafen way/302775664 Lučica Ičići; Einfahrt am Kartenbild, keine Einfahrtsfeuer in OSM. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-marina-admiral
   name: Marina Admiral
   kind: Marina
   sections:
   - sec-02-05-riviera-von-opatija
   short: Im Revierband als Marina behandelt.
+  position:
+    lat: 45.32842
+    lon: 14.30247
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt der Marina Admiral, nordöstlich des Molenkopffeuers (Einfahrt von NO laut Buch). Herleitung: OSM-Marina way/109869262 Admiral; Feuer Fl(2)R node/1377047988 45.3280 N 14.3020 E. Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-opatija
   name: Opatija
   kind: Hafenort
   sections:
   - sec-02-05-riviera-von-opatija
   short: Im Revierband als Hafenort behandelt.
+  position:
+    lat: 45.33758
+    lon: 14.31175
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor dem alten Hafen Opatija, nordöstlich des Molenkopffeuers (rot). Herleitung: OSM natural=bay node/6873451234 Luka Opatija; Feuer Opatija node/1377047989 45.3370 N 14.3112 E. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-krk-insel
   name: Krk (Insel)
   kind: Insel
@@ -537,6 +649,13 @@ places:
   sections:
   - sec-03-03-rt-zaglav-und-uvala-sapan
   short: Im Revierband als Kap behandelt.
+  position:
+    lat: 45.20277
+    lon: 14.53729
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Kap Rt Zaglav (Krk), südliches Einfahrtskap der Uvala Sapan. Herleitung: OSM natural=cape node/1085294877; Feuer Sapan node/1377047891 160 m östlich; weitere Kaps dieses Namens auf Cres verworfen. Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-uvala-sapan
   name: Uvala Sapan
   kind: Bucht
@@ -545,12 +664,26 @@ places:
   short: Im Revierband als Bucht behandelt.
   aliases:
   - Uvala Sepen
+  position:
+    lat: 45.20294
+    lon: 14.54323
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Buchtpunkt Uvala Sapan (in OSM „Uvala Sepen“, Alias im Buch). Herleitung: OSM natural=bay node/2211345829 Uvala Sepen. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-malinska
   name: Malinska
   kind: Hafen
   sections:
   - sec-03-05-malinska-njivice-und-omisalj
   short: Im Revierband als Hafen behandelt.
+  position:
+    lat: 45.12529
+    lon: 14.52564
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Hafeneinfahrt Malinska, westlich des Molenkopffeuers (rot). Herleitung: OSM-Hafen node/702191952 Malinska; Feuer Malinska node/1377047893 45.1254 N 14.5265 E. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-njivice
   name: Njivice
   kind: Hafen
@@ -614,6 +747,13 @@ places:
   sections:
   - sec-04-03-baska
   short: Im Revierband als Hafenort behandelt.
+  position:
+    lat: 44.96848
+    lon: 14.75807
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor dem Hafen Baška, südwestlich des Molenkopffeuers (rot), zwischen Mole und Wellenbrecherkopf. Herleitung: OSM-Feuer Baška node/1377047903 44.9693 N 14.7590 E; Mole way/554572030; Wellenbrecher am Kartenbild. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-plavnik
   name: Plavnik
   kind: Insel
@@ -675,24 +815,52 @@ places:
   sections:
   - sec-05-03-tihi-kanal
   short: Im Revierband als Hafenort behandelt.
+  position:
+    lat: 45.27416
+    lon: 14.56503
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor den Stadtkais in der Luka Kraljevica (Hafen liegt in der Bucht, keine eigene Einfahrt). Herleitung: OSM-Marina way/435002638 Luka Kraljevica; Punkt 100 m südlich in der Bucht. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-crikvenica
   name: Crikvenica
   kind: Hafen
   sections:
   - sec-05-03-tihi-kanal
   short: Im Revierband als Hafen behandelt.
+  position:
+    lat: 45.17129
+    lon: 14.68696
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt des Haupthafens, südwestlich des grünen Feuers am Wellenbrecherende. Herleitung: OSM-Hafen relation/7573832 Luka Crikvenica; Feuer (grün) node/6655870831 45.1717 N 14.6877 E. Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-selce
   name: Selce
   kind: Hafen
   sections:
   - sec-05-03-tihi-kanal
   short: Im Revierband als Hafen behandelt.
+  position:
+    lat: 45.15721
+    lon: 14.71717
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Lücke im westlichen Wellenbrecher des Hafens Selce. Herleitung: OSM-Hafen way/1192020878 Luka Selce; Feuer Selce node/1377047920 45.1574 N 14.7185 E; Einfahrt aus dem Kartenbild geschätzt. Sicherheit: niedrig. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-marina-novi-vinodolski
   name: Marina Novi Vinodolski
   kind: Marina
   sections:
   - sec-05-03-tihi-kanal
   short: Im Revierband als Marina behandelt.
+  position:
+    lat: 45.12566
+    lon: 14.78544
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt zwischen Nordwest-Wellenbrecher und Südmole (Feuer grün am Südmolenkopf). Herleitung: OSM-Marina way/1353408401 „Marina Novi“; Feuer grün node/1377047918, rot node/1377047917. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-cres-insel
   name: Cres (Insel)
   kind: Insel
@@ -731,12 +899,26 @@ places:
   sections:
   - sec-06-02-cres-stadt
   short: Im Revierband als Marina behandelt.
+  position:
+    lat: 44.94893
+    lon: 14.41164
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt der ACI Marina Cres, südwestlich der beiden Einfahrtsfeuer. Herleitung: OSM-Marina way/60501090; Feuer Fl(2)G node/1390489425 44.9492 N 14.4118 E, Fl(2)R node/1390489427 44.9496 N 14.4127 E. Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-hrid-zaglav
   name: Hrid Zaglav
   kind: Felsen
   sections:
   - sec-06-03-westkueste-im-kvarner
   short: Im Revierband als Felsen behandelt.
+  position:
+    lat: 44.92121
+    lon: 14.28847
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Felsen mit Leuchtfeuer Hrid Zaglav. Herleitung: OSM seamark light_minor node/928383803 „Hrid Zaglav“; Felsen way/8838324. Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-otocic-zeca
   name: Otočić Zeča
   kind: Insel
@@ -772,12 +954,26 @@ places:
   sections:
   - sec-06-04-ostkueste-im-kvarneric
   short: Im Revierband als Felsen behandelt.
+  position:
+    lat: 44.54122
+    lon: 14.61889
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Felsen mit Leuchtfeuer Hrid Bik. Herleitung: OSM seamark light_minor node/1377047957 „Hrid Bik“; Felsen way/8838146. Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-valun
   name: Valun
   kind: Hafenort
   sections:
   - sec-06-03-westkueste-im-kvarner
   short: Im Revierband als Hafenort behandelt.
+  position:
+    lat: 44.9049
+    lon: 14.36262
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor dem Kai von Valun südlich des kurzen Wellenbrechers. Herleitung: OSM-Hafen node/521365002 Valun. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-martinscica-cres
   name: Martinšćica (Cres)
   kind: Bucht und Hafen
@@ -786,6 +982,13 @@ places:
   short: Im Revierband als Bucht und Hafen behandelt.
   aliases:
   - Martinšćica
+  position:
+    lat: 44.81818
+    lon: 14.3493
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Buchtpunkt Luka Martinšćica (Yachten ankern in der Bucht). Herleitung: OSM natural=bay node/6932405367 Luka Martinšćica; gleichnamige Bucht bei Rijeka und Uvala Martinšćica auf Lošinj verworfen. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-losinj
   name: Lošinj
   kind: Insel
@@ -836,6 +1039,13 @@ places:
   sections:
   - sec-07-02-luka-mali-losinj
   short: Im Revierband als Brückendurchfahrt behandelt.
+  position:
+    lat: 44.54506
+    lon: 14.46008
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Drehbrücke Privlaka (Mitte des Brückenobjekts). Herleitung: OSM bridge=movable way/26813532 Most Privlaka. Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-losinjski-kanal
   name: Lošinjski kanal
   kind: Kanal
@@ -863,6 +1073,13 @@ places:
   sections:
   - sec-07-03-losinjski-kanal-und-osor
   short: Im Revierband als Hafen und Brückendurchfahrt behandelt.
+  position:
+    lat: 44.69291
+    lon: 14.39208
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: im Kanal an der Drehbrücke Osor (Osorski tjesnac). Herleitung: OSM natural=strait way/329947404 Osorski tjesnac; Feuer Osor node/1377048033 44.6938 N 14.3913 E; Wasserlage am Kartenbild. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-unije
   name: Unije
   kind: Insel und Hafenort
@@ -945,6 +1162,13 @@ places:
   sections:
   - sec-08-02-rab-stadt
   short: Im Revierband als Marina behandelt.
+  position:
+    lat: 44.75288
+    lon: 14.76401
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt der Luka Rab, südöstlich des Feuers Luka Rab (die ACI Marina liegt innen). Herleitung: OSM-Marina way/293103061; Feuer Luka Rab (rot) node/1377047807 44.7533 N 14.7633 E. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-dolin
   name: Dolin
   kind: Insel
@@ -964,6 +1188,13 @@ places:
   sections:
   - sec-08-04-westspitze-und-supetarska-draga
   short: Im Revierband als Kap behandelt.
+  position:
+    lat: 44.78981
+    lon: 14.65518
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Westspitze Rt Kalifront mit Leuchtfeuer. Herleitung: OSM seamark light_minor node/1377047814 „Rt Kalifront“; OSM natural=cape node/6820911458 liegt 0,45 sm NNE; Feuerposition gewählt, weil das Buch die Westspitze mit Feuer beschreibt. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-supetarska-draga
   name: Supetarska draga
   kind: Bucht
@@ -977,18 +1208,39 @@ places:
   sections:
   - sec-08-04-westspitze-und-supetarska-draga
   short: Im Revierband als Marina behandelt.
+  position:
+    lat: 44.80316
+    lon: 14.72243
+    accuracy: 0.2
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt der ACI Marina, westlich der Lücke südlich des Wellenbrecherkopffeuers. Herleitung: OSM-Marina way/292552504; Feuer Supetarska (rot) node/1377047826 44.8035 N 14.7232 E; Einfahrt aus dem Kartenbild geschätzt. Sicherheit: niedrig. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-lopar
   name: Lopar
   kind: Hafenort
   sections:
   - sec-08-05-lopar-und-suedostspitze
   short: Im Revierband als Hafenort behandelt.
+  position:
+    lat: 44.83501
+    lon: 14.7241
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor dem kleinen Hafen Lopar, westlich der Molen. Herleitung: OSM-Hafen node/3618305310; Feuer Lopar node/1377047836 liegt 0,2 sm NW (Fähranleger). Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-rt-glavina
   name: Rt Glavina
   kind: Kap
   sections:
   - sec-08-05-lopar-und-suedostspitze
   short: Im Revierband als Kap behandelt.
+  position:
+    lat: 44.70404
+    lon: 14.86824
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: estimate
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: Kap Rt Glavina, Südostspitze von Rab. Herleitung: OSM natural=cape node/2189630002; Feuer Rt Glavina node/1377047881 40 m westlich; sechs weitere Kaps dieses Namens im Revier verworfen. Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-jablanac
   name: Jablanac
   kind: Hafen
