@@ -2481,3 +2481,31 @@ entries:
   commit: 0ede758cbd25e85d90424b3a342240956f370b5e
   note: Bildfreigabe durch Peter im Projekt-Chat (08.12.2026, „bilder alle freigeben“)
     für die neu gezeichnete Gebietsskizze; png_sha256=4623e964a7549b1f14c27dc13061026b83056e6adcb305c01cb30f5222064f35
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: revoked
+  at: '2026-12-08T19:20:00+00:00'
+  by: chillyconcane
+  commit: f77dd5a5e3482b780ee85c641fa9d7e97c22781a
+  note: 'Peter, Projekt-Chat 08.12.2026: Abschnitte für Bildverweise ohne Rückfrage öffnen, ergänzen und abschließen („für alle anderen, die da kommen auch“); nur Bildverweis der neuen Bandübersicht, Queue #265.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: revoked
+  at: '2026-12-08T19:20:00+00:00'
+  by: chillyconcane
+  commit: f77dd5a5e3482b780ee85c641fa9d7e97c22781a
+  note: 'Peter, Projekt-Chat 08.12.2026: Abschnitte für Bildverweise ohne Rückfrage öffnen, ergänzen und abschließen („für alle anderen, die da kommen auch“); nur Bildverweis der neuen Bandübersicht, Queue #265.'
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-08T19:20:01+00:00'
+  by: chillyconcane
+  commit: f77dd5a5e3482b780ee85c641fa9d7e97c22781a
+  note: 'Peter, Projekt-Chat 08.12.2026: Abschnitte für Bildverweise ohne Rückfrage öffnen, ergänzen und abschließen („für alle anderen, die da kommen auch“); nur Bildverweis der neuen Bandübersicht, Queue #265.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-08T19:20:01+00:00'
+  by: chillyconcane
+  commit: f77dd5a5e3482b780ee85c641fa9d7e97c22781a
+  note: content_sha256=8391fb2ff1c028baf73e5e790657c27c5cb0b1113a74d66f22d7234140e8150e
