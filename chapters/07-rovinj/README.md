@@ -13,8 +13,8 @@ Limski kanal, Exposition, Zufahrtsgefahren und klärungsbedürftige Schutzgebiet
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 7.1 | Limski kanal | `revision` |
-| 7.2 | Luka Rovinj | `revision` |
-| 7.3 | Rt Korente bis Rt Barbariga | `revision` |
+| 7.2 | Luka Rovinj | `approved` |
+| 7.3 | Rt Korente bis Rt Barbariga | `approved` |
 
 ## Kapitelstatus
 

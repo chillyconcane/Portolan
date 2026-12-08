@@ -2,11 +2,11 @@
 id: sec-08-03-fazana-und-kueste-bis-rt-barbariga
 number: '8.3'
 title: Fažana und Küste bis Rt Barbariga
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 8.3 Fažana und Küste bis Rt Barbariga

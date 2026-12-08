@@ -12,9 +12,9 @@ Rt Zub und die vorgelagerten Riffe zwischen dem Kap und Poreč. Luka Poreč, Sve
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Küste von Rt Zub bis Poreč | `revision` |
-| 6.2 | Luka Poreč | `revision` |
-| 6.3 | Küste von Poreč bis zum Limski kanal | `revision` |
+| 6.1 | Küste von Rt Zub bis Poreč | `approved` |
+| 6.2 | Luka Poreč | `approved` |
+| 6.3 | Küste von Poreč bis zum Limski kanal | `approved` |
 
 ## Kapitelstatus
 

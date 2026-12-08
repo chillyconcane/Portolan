@@ -12,9 +12,9 @@ Sistiana, Miramare, Grignano und Barcola; Küstenmerkmale, Wrack und Wasserungsg
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Sistiana bis Barcola | `revision` |
-| 2.2 | Porto di Trieste | `revision` |
-| 2.3 | Baia di Muggia | `revision` |
+| 2.1 | Sistiana bis Barcola | `approved` |
+| 2.2 | Porto di Trieste | `approved` |
+| 2.3 | Baia di Muggia | `approved` |
 
 ## Kapitelstatus
 
