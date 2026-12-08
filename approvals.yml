@@ -699,3 +699,31 @@ entries:
   by: ploeffler
   commit: 1ea8ff24bec2af08255d9eab68fb36df886fc868
   note: content_sha256=ba99dae3ac7dc1b0dd284ad7f1025bbfe5704b94503fa01af63cea6091de074c
+- kind: section
+  action: revoked
+  id: sec-01-03-kueste-bis-castro
+  at: '2026-12-08T10:22:39.091658+00:00'
+  by: chat
+  commit: 284072facac7d8405d43dfeca0a7f485255af415
+  note: 'Für die ausdrücklich beauftragte Einarbeitung der Nachrecherche vom 08.12.2026 wieder geöffnet (Peter, Projekt-Thread 08.12.2026: „Einarbeiten“); keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-04-02-monopoli
+  at: '2026-12-08T10:22:39.095962+00:00'
+  by: chat
+  commit: 284072facac7d8405d43dfeca0a7f485255af415
+  note: 'Für die ausdrücklich beauftragte Einarbeitung der Nachrecherche vom 08.12.2026 wieder geöffnet (Peter, Projekt-Thread 08.12.2026: „Einarbeiten“); keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-06-04-trani
+  at: '2026-12-08T10:22:39.099340+00:00'
+  by: chat
+  commit: 284072facac7d8405d43dfeca0a7f485255af415
+  note: 'Für die ausdrücklich beauftragte Einarbeitung der Nachrecherche vom 08.12.2026 wieder geöffnet (Peter, Projekt-Thread 08.12.2026: „Einarbeiten“); keine neue Abschlussfreigabe.'
+- kind: section
+  action: revoked
+  id: sec-06-05-barletta
+  at: '2026-12-08T10:22:39.102580+00:00'
+  by: chat
+  commit: 284072facac7d8405d43dfeca0a7f485255af415
+  note: 'Für die ausdrücklich beauftragte Einarbeitung der Nachrecherche vom 08.12.2026 wieder geöffnet (Peter, Projekt-Thread 08.12.2026: „Einarbeiten“); keine neue Abschlussfreigabe.'

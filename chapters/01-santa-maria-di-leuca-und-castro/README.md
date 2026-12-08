@@ -14,7 +14,7 @@ Die Südspitze Apuliens beschreiben.
 |---|---|---|
 | 1.1 | Überblick | `approved` |
 | 1.2 | Capo Santa Maria di Leuca | `approved` |
-| 1.3 | Küste bis Castro | `approved` |
+| 1.3 | Küste bis Castro | `revision` |
 
 ## Kapitelstatus
 
