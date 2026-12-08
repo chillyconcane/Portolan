@@ -1,4 +1,4 @@
-source_commit: 3a12a34646899ecce909fa403a40028e3d95331d
+source_commit: 186c0017ed2154aa012e962bffb154e7648d029d
 note: Ergänzende maschinenlesbare Zuordnung von Buch-Orten zu Unterabschnitten (### im Manuskript; heading null = Text vor
   der ersten Unterüberschrift); native Buch-Orte verweisen weiterhin auf Abschnitts-IDs. Keine Änderung der Programmschemata.
   OSM-Abgleich der Lücken erst im Korrekturlauf.
@@ -278,6 +278,12 @@ links:
   section_path: chapters/01-vieste-und-peschici/sections/01-ueberblick.md
   heading: Gebrauch und Redaktionsstand
   heading_ordinal: 1
+  match: text
+- place_id: pl-pianosa
+  section_id: sec-02-01-isole-tremiti
+  section_path: chapters/02-die-tremiti-inseln/sections/01-isole-tremiti.md
+  heading: Durchfahrten und Meeresschutzgebiet
+  heading_ordinal: 5
   match: text
 - place_id: pl-pianosa
   section_id: sec-02-02-pianosa

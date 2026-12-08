@@ -27,11 +27,13 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 131, 19. Aufl. 2025, berichtigt bis 05.07.2025 (PDF-Textebene, Abschn. 18.1–18.29, PDF-S. 441–456, elektronisch gelesen). Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11196, 11200, 11208. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-vom-gargano-bis-zum-po-delta-2026-12-08.yml. Keine Freigabe.
 
+**Nachrecherche 08.12.2026 (dritter Durchgang):** Liegeplatzangaben bei ADAC Skipper im Browser gelesen und als Verzeichnisangabe eingetragen (b-002).
+
 ## Manuskript
 
 ### Hafen
 
-Der kleine Hafen Porto Civitanova (43°19'N, 13°44'E), 8,3 sm NNW von Porto San Giorgio, wird von zwei Molen gebildet, 3 bis 5 m tief, mit umfangreichen Anlagen für Fischer und Yachten; empfohlen ist höchstens 3 m Tiefgang. An den Molenköpfen stehen Fl.G 5s, 9 m, 8 sm und Fl.R 5s, 10 m, 8 sm. Liegeplätze und Funk für Gastyachten sind nicht belegt.
+Der kleine Hafen Porto Civitanova (43°19'N, 13°44'E), 8,3 sm NNW von Porto San Giorgio, wird von zwei Molen gebildet, 3 bis 5 m tief, mit umfangreichen Anlagen für Fischer und Yachten; empfohlen ist höchstens 3 m Tiefgang. An den Molenköpfen stehen Fl.G 5s, 9 m, 8 sm und Fl.R 5s, 10 m, 8 sm. ADAC Skipper nennt für den Porto Turistico 600 Liegeplätze, aber weder Tiefgang noch UKW-Kanal (Verzeichnisangabe, gelesen am 08.12.2026). Man läuft von N in das befeuerte Hafenbecken zu den westlichen Stegen; der Hafen kann versanden. Ein UKW-Kanal für Gastyachten ist nicht belegt.
 
 ### Landmarken
 

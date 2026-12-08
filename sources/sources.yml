@@ -368,3 +368,93 @@ references:
     4 m, Position 44°40''16"N, 12°14''03"E; kein UKW-Kanal.'
   gw:
     kind: web
+- id: src-web-adac-giulianova
+  type: webpage
+  title: Circolo Nautico „V. Migliori“ (Giulianova)
+  author:
+  - literal: ADAC Skipper
+  URL: https://skipper.adac.de/marina/circolo-nautico-v-migliori
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 90 Plätze, bis 19 m,
+    2,5 m, UKW 9, Ansteuerung, GPS 42.75537, 13.97857.'
+  gw:
+    kind: web
+- id: src-web-adac-san-benedetto
+  type: webpage
+  title: Circolo Nautico Sambenedettese Base Nautica (San Benedetto del Tronto)
+  author:
+  - literal: ADAC Skipper
+  URL: https://skipper.adac.de/marina/circolo-nautico-sambenedettese-base-nautica
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 500 Plätze, 4,5 m, Wasserstandswechsel
+    0,6 m, Ansteuerung, GPS 42.95682, 13.89108; kein UKW-Kanal.'
+  gw:
+    kind: web
+- id: src-web-adac-civitanova
+  type: webpage
+  title: Porto Turistico (Civitanova Marche)
+  author:
+  - literal: ADAC Skipper
+  URL: https://skipper.adac.de/marina/porto-turistico
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 600 Plätze, Ansteuerung,
+    GPS 43.31595, 13.73502; kein Tiefgang, kein UKW-Kanal.'
+  gw:
+    kind: web
+- id: src-web-adac-cattolica
+  type: webpage
+  title: Marina di Cattolica
+  author:
+  - literal: ADAC Skipper
+  URL: https://skipper.adac.de/marina/marina-di-cattolica
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 140 Plätze, bis 40 m,
+    4 m, UKW 12, GPS 43.97003, 12.75047.'
+  gw:
+    kind: web
+- id: src-web-adac-portoverde
+  type: webpage
+  title: Portoverde (Misano Adriatico)
+  author:
+  - literal: ADAC Skipper
+  URL: https://skipper.adac.de/marina/portoverde
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 350 Plätze, bis 20 m,
+    3,5 m, Wasserstandswechsel 0,6 m, Ansteuerung, GPS 43.97337, 12.71937.'
+  gw:
+    kind: web
+- id: src-web-adac-cervia
+  type: webpage
+  title: Marina di Cervia
+  author:
+  - literal: ADAC Skipper
+  URL: https://skipper.adac.de/marina/marina-di-cervia
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 260 Plätze, 3,5 m, UKW
+    10, Wasserstandswechsel 0,6 m, Ansteuerung, GPS 44.26905, 12.35982.'
+  gw:
+    kind: web

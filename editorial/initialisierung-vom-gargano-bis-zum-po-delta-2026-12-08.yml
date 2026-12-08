@@ -21,11 +21,13 @@ befunde:
   abschnitt: sec-05-02-san-benedetto-del-tronto
   art: fakt
   schweregrad: mittel
-  befund: 'Keine Liegeplatzangaben für Gastyachten belegt: Peschici, Porto di Vasto, Giulianova, San Benedetto del Tronto,
-    Civitanova, Senigallia, Pesaro, Cattolica, Porto Verde, Riccione, Cervia. Der Lesetext nennt die Lücke. Betreiberseiten
-    ohne technische Daten: Marina di Pescara (keine Tiefe), Marina dei Cesari Fano (keine Tiefe, Platzzahl, UKW), Marina di
-    Rimini (kein UKW).'
-  richtung: Betreiberseiten der Yachthäfen suchen und lesen; sonst Hafenamt anfragen.
+  befund: 'Liegeplatzangaben für Gastyachten: Nach der Nachrecherche bei ADAC Skipper (08.12.2026, Verzeichnisangabe) jetzt
+    belegt für Giulianova, San Benedetto del Tronto, Civitanova (nur Platzzahl), Cattolica, Portoverde und Cervia. ADAC Skipper
+    führt keinen Eintrag für Vasto, Senigallia, Pesaro und Riccione; dort und für Peschici bleibt die Lücke, der Lesetext
+    nennt sie. Cattolica: ADAC nennt 4 m, Pub. 131 einen flachen Hafen; im Text beide genannt. Betreiberseiten ohne technische
+    Daten: Marina di Pescara (keine Tiefe), Marina dei Cesari Fano und Marina di Rimini (Daten jetzt aus ADAC Skipper ergänzt).'
+  richtung: Für Vasto, Senigallia, Pesaro, Riccione und Peschici Navily oder Betreiber und Hafenamt fragen, oder die Lücke
+    stehen lassen.
   status: offen
 - id: b-003
   abschnitt: sec-01-04-peschici-und-rodi-garganico

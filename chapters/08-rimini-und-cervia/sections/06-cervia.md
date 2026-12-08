@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 131, 19. Aufl. 2025, berichtigt bis 05.07.2025 (PDF-Textebene, Abschn. 18.1–18.29, PDF-S. 441–456, elektronisch gelesen). Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11352, 11356, 11360. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-vom-gargano-bis-zum-po-delta-2026-12-08.yml. Keine Freigabe.
 
+**Nachrecherche 08.12.2026 (dritter Durchgang):** Liegeplatzangaben bei ADAC Skipper im Browser gelesen und als Verzeichnisangabe eingetragen (b-002).
+
 ## Manuskript
 
 ### Cervia
@@ -37,7 +39,7 @@ Cervia (44°16'N, 12°21'E), ein bekannter Badeort am Südende eines großen Pin
 
 ### Hafen und Feuer
 
-Dicht NO der Stadt liegt ein kleiner, flacher Hafen zwischen zwei Molen. Das Feuer Cervia steht auf einem 16 m hohen vieleckigen Turm an der Südseite des Hafens: Iso.W 2s, 16 m, 11 sm; außerhalb des Fahrwassers verdecken es hohe Gebäude. An den Molenköpfen stehen Fl.G 3s, 8 m, 4 sm (Nord) und Fl.R 3s, 8 m, 4 sm (Süd). Der Hafen hört UKW-Kanal 14 und 16. Liegeplätze für Gastyachten sind nicht belegt.
+Dicht NO der Stadt liegt ein kleiner, flacher Hafen zwischen zwei Molen. Das Feuer Cervia steht auf einem 16 m hohen vieleckigen Turm an der Südseite des Hafens: Iso.W 2s, 16 m, 11 sm; außerhalb des Fahrwassers verdecken es hohe Gebäude. An den Molenköpfen stehen Fl.G 3s, 8 m, 4 sm (Nord) und Fl.R 3s, 8 m, 4 sm (Süd). Der Hafen hört UKW-Kanal 14 und 16. ADAC Skipper nennt für die Marina di Cervia 260 Liegeplätze, höchstens 3,5 m Tiefgang, UKW-Kanal 10 und einen Wasserstandswechsel bis 0,6 m (Verzeichnisangabe, gelesen am 08.12.2026). Man läuft aus nördlicher Richtung in die befeuerte Flussmündung ein und biegt nach 300 m nach Backbord in den Hafen; die Zufahrt kann versanden.
 
 ### Ankern und Gefahren
 

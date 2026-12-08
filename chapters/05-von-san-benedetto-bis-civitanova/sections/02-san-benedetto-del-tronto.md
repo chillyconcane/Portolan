@@ -29,11 +29,13 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 131, 19. Aufl. 2025, berichtigt bis 05.07.2025 (PDF-Textebene, Abschn. 18.1–18.29, PDF-S. 441–456, elektronisch gelesen). Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11176, 11180, 11184. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-vom-gargano-bis-zum-po-delta-2026-12-08.yml. Keine Freigabe.
 
+**Nachrecherche 08.12.2026 (dritter Durchgang):** Liegeplatzangaben bei ADAC Skipper im Browser gelesen und als Verzeichnisangabe eingetragen (b-002).
+
 ## Manuskript
 
 ### Hafen
 
-Der kleine Hafen San Benedetto del Tronto (42°57'N, 13°53'E), 3,7 sm NNW der Tronto-Mündung, wird von zwei Molen gebildet und vor allem von Fischern und Yachten genutzt. In der Einfahrt sind 4,6 m, im Nordteil 3 bis 5,5 m; der Südteil ist flach. Fahrzeuge bis 80 m Länge und 4,5 m Tiefgang können einlaufen; ein Lotse ist nicht Pflicht. Der Hafen hört UKW-Kanal 11 und 16. Liegeplätze für Gastyachten sind nicht belegt.
+Der kleine Hafen San Benedetto del Tronto (42°57'N, 13°53'E), 3,7 sm NNW der Tronto-Mündung, wird von zwei Molen gebildet und vor allem von Fischern und Yachten genutzt. In der Einfahrt sind 4,6 m, im Nordteil 3 bis 5,5 m; der Südteil ist flach. Fahrzeuge bis 80 m Länge und 4,5 m Tiefgang können einlaufen; ein Lotse ist nicht Pflicht. Der Hafen hört UKW-Kanal 11 und 16. ADAC Skipper nennt für die Base Nautica des Circolo Nautico Sambenedettese 500 Liegeplätze, höchstens 4,5 m Tiefgang und einen Wasserstandswechsel bis 0,6 m (Verzeichnisangabe, gelesen am 08.12.2026). Man läuft von N in das befeuerte Hafenbecken ein; Öl- und Gasplattformen, Muschelzuchten und Felsen beachten.
 
 ### Landmarken und Feuer
 

@@ -135,3 +135,45 @@ abrufe:
   inhalt: 'Verzeichnisangabe, Nachrecherche zweiter Durchgang: 300 Plätze, bis 20 m, 4 m, Position 44°40''16"N, 12°14''03"E;
     kein UKW-Kanal.'
   abschnitte: '9.3'
+- url: https://skipper.adac.de/marina/circolo-nautico-v-migliori
+  quelle: src-web-adac-giulianova
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche dritter Durchgang: 90 Plätze, bis 19 m, 2,5 m, UKW 9, Ansteuerung, GPS 42.75537,
+    13.97857.'
+  abschnitte: '4.3'
+- url: https://skipper.adac.de/marina/circolo-nautico-sambenedettese-base-nautica
+  quelle: src-web-adac-san-benedetto
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche dritter Durchgang: 500 Plätze, 4,5 m, Wasserstandswechsel 0,6 m, Ansteuerung,
+    GPS 42.95682, 13.89108; kein UKW-Kanal.'
+  abschnitte: '5.2'
+- url: https://skipper.adac.de/marina/porto-turistico
+  quelle: src-web-adac-civitanova
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche dritter Durchgang: 600 Plätze, Ansteuerung, GPS 43.31595, 13.73502; kein Tiefgang,
+    kein UKW-Kanal.'
+  abschnitte: '5.4'
+- url: https://skipper.adac.de/marina/marina-di-cattolica
+  quelle: src-web-adac-cattolica
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche dritter Durchgang: 140 Plätze, bis 40 m, 4 m, UKW 12, GPS 43.97003, 12.75047.'
+  abschnitte: '8.2'
+- url: https://skipper.adac.de/marina/portoverde
+  quelle: src-web-adac-portoverde
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche dritter Durchgang: 350 Plätze, bis 20 m, 3,5 m, Wasserstandswechsel 0,6 m, Ansteuerung,
+    GPS 43.97337, 12.71937.'
+  abschnitte: '8.2'
+- url: https://skipper.adac.de/marina/marina-di-cervia
+  quelle: src-web-adac-cervia
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche dritter Durchgang: 260 Plätze, 3,5 m, UKW 10, Wasserstandswechsel 0,6 m, Ansteuerung,
+    GPS 44.26905, 12.35982.'
+  abschnitte: '8.6'
+- url: https://skipper.adac.de/sitemap-marina.xml
+  quelle: —
+  ergebnis: nicht_gefunden
+  inhalt: 'Kein ADAC-Skipper-Eintrag für Vasto, Senigallia, Pesaro und Riccione: weder im Marina-Verzeichnis (Stand 05.09.2025)
+    noch unter naheliegenden Adressen noch in den Umgebungslisten der Nachbarhäfen (Fano, Rimini, Termoli, Ortona, Civitanova,
+    Portoverde).'
+  abschnitte: 3.3, 7.2, 7.4, 8.3
