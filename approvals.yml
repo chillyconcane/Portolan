@@ -2451,3 +2451,18 @@ entries:
   commit: 5adf63af021b11799c8a729fc81c5c206641b4a9
   note: Bildfreigabe durch Peter im Thread (08.12.2026, Entscheidungskarte „NGA-Foto
     freigeben“) für das NGA-Foto Pub. 131 (2025) S. 471; jpeg_sha256=4115f1ff29e1a9a2067250311ce9b9818944a88f52b9888fe606c1bca6fcff16
+- kind: section
+  id: sec-06-01-kueste-von-rt-zub-bis-porec
+  action: revoked
+  at: '2026-12-08T19:00:21+00:00'
+  by: chillyconcane
+  commit: 57d061d536f34b5893c08a3859d0d13189fcb764
+  note: Unterabschnitt „Leuchtfeuer Rt Zub“ mit Bildverweis img-02-06-rt-zub-leuchtfeuer-foto
+    eingefügt; sonst kein Textwechsel.
+- kind: section
+  id: sec-06-01-kueste-von-rt-zub-bis-porec
+  action: granted
+  at: '2026-12-08T19:00:21+00:00'
+  by: chillyconcane
+  commit: 57d061d536f34b5893c08a3859d0d13189fcb764
+  note: content_sha256=ccad448672e995223e5fe8b08b9e9608fa11531a801aef8bc58c7bd1bcd3acaa
