@@ -2443,3 +2443,11 @@ entries:
   by: chillyconcane
   commit: 998db5759a92dc527c41887feea52d1d9274e4e0
   note: content_sha256=ef607be13a6a832a861325969245159985bb93e0707bfe0a1fbbd6d754734b5f
+- kind: image
+  id: img-02-06-rt-zub-leuchtfeuer-foto
+  action: granted
+  at: '2026-12-08T18:57:45+00:00'
+  by: chillyconcane
+  commit: 5adf63af021b11799c8a729fc81c5c206641b4a9
+  note: Bildfreigabe durch Peter im Thread (08.12.2026, Entscheidungskarte „NGA-Foto
+    freigeben“) für das NGA-Foto Pub. 131 (2025) S. 471; jpeg_sha256=4115f1ff29e1a9a2067250311ce9b9818944a88f52b9888fe606c1bca6fcff16
