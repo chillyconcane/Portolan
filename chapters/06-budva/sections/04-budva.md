@@ -40,6 +40,8 @@ Die Luka Budva (42°17'N, 18°50'E) ist ein kleiner Hafen in einer Bucht zwische
 - **Ankern:** östlich des Hafens auf 7 bis 8 m, Schlick und Seegras.
 - **Leitung:** Von dicht SW des Hafens führt eine Rohrleitung zum Nordwestteil der Uvala Jaz.
 
+![](bild:img-07-06-budva-ansicht)
+
 ### Marina Budva
 
 Fast den ganzen Hafen nimmt die Marina Budva (Dukley Marina) ein. Sie hat rund 300 Plätze für Yachten bis 70 m und eine Tankstelle. Der Innenhafen gehört großen Motoryachten; für Gäste gibt es etwa 50 Plätze an einem Steg und zwei Pontons am Nordende. Die Wassertiefe geben die Verzeichnisse unterschiedlich an, zwischen 2 und 5 m. Die Marina hört UKW 8 und ist unter +382 33 453 276 erreichbar (Verzeichnisangaben, Stand Dezember 2026, beim Betreiber nicht bestätigt). Geschützt ist man außer bei starkem Ostwind. Von Mai bis Oktober ist in Budva eine Grenzstelle von 8 bis 22 Uhr besetzt (Stand November 2026); amtlich ist das hier nicht bestätigt.

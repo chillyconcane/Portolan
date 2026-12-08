@@ -30,3 +30,5 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 ## Manuskript
 
 Sveti Đorđe und Gospa od Škrpjela, zwei kleine Inselchen dicht beieinander, liegen 0,5 sm nördlich des Nordausgangs der Verige. Jedes trägt eine Kapelle. Man kann die Inseln auf beiden Seiten passieren; der südliche Weg ist vorzuziehen. Zwischen den beiden Inselchen nicht hindurchfahren.
+
+![](bild:img-07-05-innere-boka-lageplan)

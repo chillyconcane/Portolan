@@ -33,6 +33,10 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Die ummauerte Altstadt von Dubrovnik liegt am Festland nördlich von Lokrum. Ihr alter Hafen, die Stara luka, liegt an der Südostseite der Mauern. Er ist durch Wellenbrecher geschützt und dient kleinen Fahrzeugen. Der Molenkopf (42°38,4'N, 18°06,8'E) trägt ein rotes Feuer. Yachten dürfen nicht in die Stara luka einlaufen (Stand November 2026).
 
+![](bild:img-07-01-dubrovnik-altstadt-foto)
+
 ### Ankern vor der Altstadt
 
 Vor der Altstadt kann geankert werden. Die Hafenbehörde erhebt dafür eine Gebühr von 4 € je Meter Bootslänge (Stand November 2026, bei der Hafenbehörde zu bestätigen). Der Ankerplatz liegt im Manövriersektor von Dubrovnik Traffic, UKW 9.
+
+![](bild:img-07-01-brdo-srd-foto)
