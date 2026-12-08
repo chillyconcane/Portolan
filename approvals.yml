@@ -2162,3 +2162,131 @@ entries:
   commit: c6dd0284414819eeed0f72e2491b2f894b1ea7b3
   note: 'Nutzerauftrag: nächster Band, gleiches Ziel; Überarbeitung nach den Regeln
     regionaler Revierbände.'
+- kind: image
+  id: img-03-01-kvarner-uebersicht
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: ploeffler
+  commit: 154d46f34d6c6a150d1a1cf2fe4690e21d2527fa
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, „bilder alle freigeben“) für die
+    neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=d8c517659555f2b1445c7b6b54cc2d9b5c201d7fb5d33168bd4b058bedad44e7
+- kind: image
+  id: img-03-01-rabac-abschnittsuebersicht
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: ploeffler
+  commit: 154d46f34d6c6a150d1a1cf2fe4690e21d2527fa
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, „bilder alle freigeben“) für die
+    neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=70286874ca508171cdddb7bc1bb5ba132951f7eddae2530315dc2dd7f3f6d235
+- kind: image
+  id: img-03-02-rijeka-abschnittsuebersicht
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: ploeffler
+  commit: 154d46f34d6c6a150d1a1cf2fe4690e21d2527fa
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, „bilder alle freigeben“) für die
+    neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=dc3fc312892a2f328f79014b2315a923e575e47afe903217fff04afc7afa02c1
+- kind: image
+  id: img-03-02-rijeka-hafenplan
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: ploeffler
+  commit: 154d46f34d6c6a150d1a1cf2fe4690e21d2527fa
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, „bilder alle freigeben“) für die
+    neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=47ee7c12b8e746f2e173f31e1c8185e7de5edd5876fc503050764227c06b771b
+- kind: image
+  id: img-03-03-omisalj-abschnittsuebersicht
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: ploeffler
+  commit: 154d46f34d6c6a150d1a1cf2fe4690e21d2527fa
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, „bilder alle freigeben“) für die
+    neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=2e169837d490a8b46322fe799de1f779c16e69582e9299587c24ffb30158ffa4
+- kind: image
+  id: img-03-04-krk-stadt-abschnittsuebersicht
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: ploeffler
+  commit: 154d46f34d6c6a150d1a1cf2fe4690e21d2527fa
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, „bilder alle freigeben“) für die
+    neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=515184cc42d7f3802587581d481fbdd666b1f9295bce0627e344b764830ffab8
+- kind: image
+  id: img-03-05-novi-vinodolski-abschnittsuebersicht
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: ploeffler
+  commit: 154d46f34d6c6a150d1a1cf2fe4690e21d2527fa
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, „bilder alle freigeben“) für die
+    neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=7ecddaf3e876c99ffa8fd7201ed9a368c0ebf8ece723dfcd442f29a9871f1016
+- kind: image
+  id: img-03-06-cres-stadt-abschnittsuebersicht
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: ploeffler
+  commit: 154d46f34d6c6a150d1a1cf2fe4690e21d2527fa
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, „bilder alle freigeben“) für die
+    neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=a5eebc5d8d4e93f6f3c1513de5592de89e12e35a519cab7bb7ea1a2eb23efa38
+- kind: image
+  id: img-03-06-cres-stadt-hafenplan
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: ploeffler
+  commit: 154d46f34d6c6a150d1a1cf2fe4690e21d2527fa
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, „bilder alle freigeben“) für die
+    neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=50bbbf2db53621c2756d04bf311135c27918aae6dc7b32d5063f51df3b33cd12
+- kind: image
+  id: img-03-07-hrid-galiola-lageplan
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: ploeffler
+  commit: 154d46f34d6c6a150d1a1cf2fe4690e21d2527fa
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, „bilder alle freigeben“) für die
+    neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=0b7f36f6a23eb378fb887e7050057dc1ca1c1ca7a782de200f725268e19f90a8
+- kind: image
+  id: img-03-07-mali-losinj-abschnittsuebersicht
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: ploeffler
+  commit: 154d46f34d6c6a150d1a1cf2fe4690e21d2527fa
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, „bilder alle freigeben“) für die
+    neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=267306fabd5fbdfbbb77c7b2e35373e0322018f1a99bdcba442ee97ff2e35944
+- kind: image
+  id: img-03-07-mali-losinj-hafenplan
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: ploeffler
+  commit: 154d46f34d6c6a150d1a1cf2fe4690e21d2527fa
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, „bilder alle freigeben“) für die
+    neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=4291dcdef4572ccae6fd283a9e0ccbeb497a52a1c06858ab5d225490fbcc2cb9
+- kind: image
+  id: img-03-08-rab-stadt-abschnittsuebersicht
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: ploeffler
+  commit: 154d46f34d6c6a150d1a1cf2fe4690e21d2527fa
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, „bilder alle freigeben“) für die
+    neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=d679bf5d38c02f945341fa69d2875d9cd88135b3f37cc385c4a9e902951e45fa
+- kind: image
+  id: img-03-08-rab-stadt-hafenplan
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: ploeffler
+  commit: 154d46f34d6c6a150d1a1cf2fe4690e21d2527fa
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, „bilder alle freigeben“) für die
+    neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=a446d534a8637945e410bd18a25e67ac20c0fbec777ae2c5ccef9a4a7f661d7a
+- kind: image
+  id: img-03-09-senj-abschnittsuebersicht
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: ploeffler
+  commit: 154d46f34d6c6a150d1a1cf2fe4690e21d2527fa
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, „bilder alle freigeben“) für die
+    neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=bddf8aabfb040bfb6498ce91aaf7efdfae29dee72e81d0a2bbfbe92df5c9d0d7
+- kind: image
+  id: img-03-09-senj-hafenplan
+  action: granted
+  at: '2026-12-08T19:04:25+00:00'
+  by: ploeffler
+  commit: 154d46f34d6c6a150d1a1cf2fe4690e21d2527fa
+  note: Bildfreigabe durch Peter im Projekt (08.12.2026, „bilder alle freigeben“) für die
+    neu gezeichnete Fassung im Ortsskizzen-Stil; png_sha256=3d576ad00a8b2b7e5bffecfac61daf4014742ccffe49d37a3ec946699d424086
