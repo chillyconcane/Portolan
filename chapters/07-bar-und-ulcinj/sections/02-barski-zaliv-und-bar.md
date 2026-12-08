@@ -27,8 +27,6 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Ortsgliederung und eigenständige Neufassung nach dem Regelwerk für regionale Revierbände. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 9.1, 9.12–9.31 und 10.2, PDF-S. 146–161, elektronisch gelesen); Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 14032–14276 (elektronisch). Kroatische Vorschriften und Berichtigungen nach HHI, Peljar za male brodove, II. dio, Pregled ispravaka bis OZP 3/2026 (am 08.12.2026 von hhi.hr geladen und gelesen). ACI Marina Dubrovnik (aci-marinas.com), Porto Montenegro, Portonovi und luckekapetanije.me am 08.12.2026 im Browser gelesen; Yachtgesetz Montenegro nach PR #1257; Einreisehäfen nach noonsite (28.03.2025, Nachrecherche #556). Übrige Marina-, Gebühren- und Verfahrensangaben aus der Recherche vom 27.11.2026 (Revierportale), nicht beim Betreiber bestätigt. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-dubrovnik-und-montenegro-2026-12-08.yml. Keine Freigabe.
 
-**Nachrecherche 08.12.2026:** Marina Bar nach dem Hafenverzeichnis mySea (my-sea.com) im Browser gelesen; die Domain marina-bar.me ist geparkt. Keine Freigabe.
-
 ## Manuskript
 
 ### Barski zaliv
@@ -47,6 +45,6 @@ Der Hafen von Bar (42°05'N, 19°05'E) liegt dicht NO von Rt Volujica in der Sü
 
 ### Einklarieren und Marina Bar
 
-Bar ist Einreisehafen. Wer von Süden kommt, klariert meist hier ein. Vor dem Zollkai ruft man die Hafenkontrolle auf UKW 16 und geht erst nach dem Einklarieren in die Marina. Im Handelshafen gibt es außer am Zollkai keine Gastplätze. Die Marina Bar liegt 300 m östlich der Haupteinfahrt. Man läuft von ONO zwischen zwei Wellenbrechern ein; die Tankstelle liegt an der Nordseite der Einfahrt. Die Marina hat etwa 900 Wasser- und 300 Landplätze für Yachten bis 40 m bei 2 bis 6 m Wassertiefe; man liegt an Muringleinen oder längsseits. Die Rezeption ist unter +382 30 317 786 erreichbar (Verzeichnisangaben, Stand Dezember 2026, beim Betreiber nicht bestätigt; die frühere Betreiberseite ist nicht mehr in Betrieb).
+Bar ist Einreisehafen. Wer von Süden kommt, klariert meist hier ein. Vor dem Zollkai ruft man die Hafenkontrolle auf UKW 16 und geht erst nach dem Einklarieren in die Marina. Im Handelshafen gibt es außer am Zollkai keine Gastplätze. Die Marina Bar mit rund 600 Plätzen liegt 300 m östlich der Haupteinfahrt. Man läuft von ONO zwischen zwei Wellenbrechern ein; die Tankstelle liegt an der Nordseite der Einfahrt.
 
 ![](bild:img-07-07-bar-hafenplan)
