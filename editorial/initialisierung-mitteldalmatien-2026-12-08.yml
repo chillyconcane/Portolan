@@ -11,9 +11,9 @@ befunde:
 - id: b-002
   abschnitt: sec-02-02-split
   art: fakt
-  schweregrad: wesentlich
-  befund: 'Split: Regeln und Meldewege für Sportboote im Hafengebiet und im VTS-Bereich; für Berufsschifffahrt
-    nach Pub. 132 (Stand 2024) belegt, für Yachten nicht.'
+  schweregrad: gering
+  befund: 'Split: Kanäle und Hafendaten nach portsplit.hr bestätigt; Lotsenkanal 8 statt 12 im Seehandbuch.
+    Örtliche Hafenordnung (Geschwindigkeit, Liegeverbote für Sportboote) nicht gefunden.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
 - id: b-003
