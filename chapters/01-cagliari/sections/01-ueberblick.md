@@ -12,18 +12,70 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Den Golf von Cagliari zwischen Capo Carbonara und Capo di Pula beschreiben: Landmarken, Wind und See, die Ansteuerung von Cagliari mit Verkehrstrennung und Meldepunkten, die Reeden und die Trennung von Handels-, Industrie- und Yachtbereichen.
 
 ## Kurzbeschreibung
 
-Cagliari: Golf, Stadthafen und Industrieanlagen nach der Originalquelle und den genannten Ergänzungsquellen.
+Golf von Cagliari mit Golfo di Carbonara, Capo Sant’Elia und Marina Piccola, dem Hafen von Cagliari mit Porto Canale sowie den Reeden und Sperrflächen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 278–283; PDF-Seiten 285–290. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe. Quellenabgleich 05.12.2026: Die Eingangspunkte heißen in NGA Pub. 131, Abschn. 12.27, S. 278/PDF-S. 285, Capo Carbonara und Capo di Pula. Dort werden West- und Ostnordostwind als vorherrschend beschrieben; die ältere Bezeichnung „Nordwestwind“ wurde entsprechend präzisiert.
 
+**Initialisierung 08.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 12.27, S. 278 (Golf, Wind, Golfo di Carbonara, Capo Sant’Elia); Pub. 131 (2025) Abschn. 12.28, S. 278 (Cagliari: Wind, Wasserstand, Molen, Tiefen); Pub. 131 (2025) Abschn. 12.28, S. 279 (Landmarken, Racon, Lotsen, Verkehrstrennung); Pub. 131 (2025) Abschn. 12.28, S. 280 (VTS-Meldepunkte, Reeden); Pub. 131 (2025) Abschn. 12.28, S. 281 (Reeden, Vorsicht, Schutzgebiet, Tiefenänderung 2012). Feuer Pub. 113 (Nov. 2025) Nr. 8548, 8544, 8532, 8536, 8540, 8500, 8502, 8503, 8503.2, 8503.25, 8516, 8524. Funktionale Hafenbereiche: `src-adsp-sardegna-piani-2026`. Sichtbare Quellenmarker entfernt; die Belege stehen hier. Meeresschutzgebiet Capo Carbonara: Bestehen und Zonenaufbau (DM 07.02.2012, Verwaltung Gemeinde Villasimius) nur über Websuche festgestellt, Regeln nicht im Wortlaut gelesen (mase.gov.it und ampcapocarbonara.it aus der Cloud gesperrt). Betreiberangaben der Yachthäfen (Marina Piccola, Su Siccu, Sant’Elmo) aus der Cloud nicht erreichbar. Beides im Nachlauf des INITIAL-Issues. Keine Freigabe.
+
 ## Manuskript
 
-Der Golfo di Cagliari liegt zwischen Capo Carbonara und Capo di Pula. Hohe seitliche Küsten und ein langer sandiger Scheitel mit Lagunen begrenzen ihn; Capo Sant’Elia unterbricht die niedrige Küstenlinie. Cagliari liegt am inneren Golfende. Die NGA nennt West- und Ostnordostwind als vorherrschend und warnt vor rascher Sturmzunahme; Südostwind trägt See auf die Reede und Schwell in Teile des Hafens. Die NGA beschreibt mehrere zugewiesene äußere Reedegebiete, getrennte Hafenbereiche und Verkehrstrennung. Die Tiefwasser-, Industrie- und Fähranlagen sind von Yachtliegeplätzen zu unterscheiden. Die Tide ist klein, kräftiger Wind verändert die Verhältnisse deutlicher. Quellenstand Juli 2025. [@src-nga-pub131-2025, Abschn. 12.27–12.28, S. 278–280]
+Der Golfo di Cagliari öffnet sich zwischen Capo Carbonara im Osten und Capo di Pula, 25 sm westsüdwestlich. Beide Seiten sind gebirgig, der Scheitel dagegen ist ein langer Sandstrand, hinter dem ausgedehnte Salzlagunen und Sümpfe liegen. Einzige Unterbrechung des Strandes ist Capo Sant’Elia. Wer nachts ansteuert, sieht die Lichter der Stadt bei klarer Sicht auf bis zu 20 sm, lange bevor die Feuer der Molen auszumachen sind.
 
-Der amtliche strategische Hafenplan 2026 trennt den historischen Hafen, Porto Canale, ehemalige Enichem-Anlagen und Sarroch ausdrücklich in funktionale Bereiche. Diese Unterteilung hilft, gleichnamige Reede- und Liegeplatzangaben der nautischen Vorlage nicht zu vermischen. [@src-adsp-sardegna-piani-2026]
+Im Golf herrschen West- und Ostnordostwind vor. Beide können rasch bis Sturmstärke zunehmen und dann bis zu drei Tage durchstehen. Westwind legt bei fallendem Barometer zu, Ostnordost bei steigendem; das Barometer warnt also in beide Richtungen, nur eben mit umgekehrtem Vorzeichen.
+
+### Capo Carbonara und Golfo di Carbonara
+
+Capo Carbonara bildet die Ostgrenze des Golfs und des Bandes; die Küste nördlich davon behandelt der Band zur Ostküste. Das Feuer auf dem Kap zeigt Fl W 7,5s, Feuerhöhe 120 m, Tragweite 23 sm (Stand 2025).
+
+Westlich des Kaps liegt der Golfo di Carbonara zwischen Capo Carbonara und Capo Boi, 4,2 sm westnordwestlich. Am Kopf der Bucht, 1,5 sm nordnordwestlich des Kaps, steht ein Feuer (Fl W 5s, Feuerhöhe 14 m, Tragweite 6 sm, Stand 2025). Die Ruinen der Fortezza Vecchia auf einer vorspringenden Spitze 1,5 sm nordwestlich des Kaps sind gut auszumachen; 0,2 sm südwestlich davon liegt der 18 m hohe Scoglio Santo Stefano mit Felsen ringsum. Capo Boi ist das Ende eines 119 m hohen Felsrückens mit der Torre di Capo Boi auf dem Gipfel. Etwa 1 sm östlich von Capo Boi und 0,5 sm vor der Küste liegt die Secca de Piscadeddus mit 3,7 m geringster Tiefe. Monte Maria, 587 m hoch und 3 sm nordöstlich von Capo Boi, ist an seinem gleichmäßig ansteigenden Mittelgipfel leicht zu erkennen.
+
+Rund 0,7 sm westnordwestlich der Fortezza Vecchia findet sich Ankergrund auf 20 m Sand, kleinere Fahrzeuge liegen weiter innen auf etwa 15 m. Die Gewässer um Capo Carbonara gehören zum Meeresschutzgebiet Capo Carbonara mit abgestuften Zonen, das die Gemeinde Villasimius verwaltet. Welche Zone der Ankerplatz berührt und was dort für Ankern, Fahren und Festmachen gilt, ist für diesen Stand nicht am Wortlaut der Schutzgebietsregeln geprüft. Vor dem Ankern die Zonenkarte und die geltende Regelung der Schutzgebietsverwaltung einsehen.
+
+### Capo Sant’Elia und Poetto
+
+Capo Sant’Elia liegt am Kopf des Golfs und wirkt von Osten gesehen wie eine Insel. Kennzeichen sind die weißlichen Kalkstreifen am Hang. Das Feuer steht auf einem Turm mit Wohnhaus an der Südwestseite des Kaps: Fl(2) W 10s, Feuerhöhe 70 m, Tragweite 21 sm (Stand 2025). Auf dem Gipfel steht die Torre Sant’Elia, an der Ostseite die halb verfallene Torre del Poetto. Gut 0,2 sm westlich des Feuers endet eine Untiefenzunge mit dem Scoglio Sant’Elia, einem auffälligen Felsen über Wasser.
+
+Wegen Steinschlaggefahr ist es verboten, sich der Küste am Kap dicht zu nähern.
+
+Nordöstlich des Kaps, am Beginn des langen Poetto-Strandes, liegt der kleine Hafen Marina Piccola. Die Molenköpfe zeigen Fl R 5s und Fl G 5s, je 6 m hoch mit 1 sm Tragweite (Stand 2025). Liegeplätze, Tiefen und Gastbetrieb sind für diesen Stand nicht durch Betreiberangaben belegt.
+
+### Cagliari
+
+Cagliari, Hauptstadt Sardiniens und größter Handelshafen der Insel, liegt am inneren Ende des Golfs, 3 sm nordwestlich von Capo Sant’Elia. Die Stadt steigt amphitheaterförmig an der Südflanke eines Hügels an. Aus Südosten verdeckt Capo Sant’Elia sie zunächst. Auffällig sind die Torre San Pancrazio im höchsten Teil der Stadt, die rötliche Torre dell’Elefante, die Kathedrale mit Kuppel und turmartigem Glockenturm und, 1,5 sm nordnordwestlich der Torre San Pancrazio, das Castello San Michele mit vier Türmen und Funkantennen. Am Hafen fallen ein Silo und mehrere Containerbrücken auf.
+
+#### Wind, Wasserstand und Seegang
+
+Im Hafen selbst weht der Wind überwiegend und oft lange aus Nordwest; ablandige Winde sind häufig und können heftig sein. Südost ist selten, baut aber auf der Reede eine See auf, die als Schwell in Teile des Hafens läuft. Eine Wolkenkappe auf den Bergen kündigt Wind aus dem südöstlichen Quadranten an, verstreute Haufenwolken eher Nordwest. Der Tidenhub ist kaum messbar; auflandiger Wind hebt den Wasserstand um bis zu 0,3 m. Der schwache Strom folgt dem Wind und setzt bei Nordwest spürbar nach Osten. Nach Starkregen treibt er Seegras in den Hafen.
+
+#### Hafenanlage und Tiefen
+
+Den Hafen schützen der Nuovo Molo di Levante gegen Süd und der rund 1 sm lange Nuovo Molo di Ponente gegen Südwest. Der Hafen hat Container-, Ro-Ro- und Massengutanlagen; für kleine Fahrzeuge und Fähren stehen zusammen 817 m Kai mit 2,1 bis 8,8 m Wassertiefe zur Verfügung. Die Einfahrt zum Porto Commerciale hat rund 12 m. Im Hafen und entlang der Ufer wurden 2012 bis zu 1 m geringere Tiefen gemeldet als in der Karte; aktuelle Werte bei der Hafenbehörde erfragen.
+
+Die Feuer an der Einfahrt (Stand 2025): Kopf des westlichen Wellenbrechers Fl R 3s, Kopf des östlichen Wellenbrechers Fl G 3s, beide Feuerhöhe 13 m und Tragweite 9 sm. Am Feuer auf dem Kopf des Nuovo Molo di Levante steht eine Radarbake (Racon). Vor der Einfahrt bezeichnet ein Feuer mit Fl(2+1) G 5s die Ansteuerung. Die Hafenfeuer sind vor den hellen Neonlichtern der Stadt schwer zu unterscheiden.
+
+Im östlichen Hafenteil tragen die Mole Su Siccu (Fl G 3s) und der Pontile Sant’Elmo (Fl Y 5s) eigene Feuer (Stand 2025). Betreiber, Gastplätze, Tiefen, Funkkanäle und Versorgung der Yachtliegeplätze in Cagliari sind für diesen Stand nicht aus Betreiber- oder Behördenquellen belegt und deshalb hier nicht angegeben.
+
+#### Porto Canale und funktionale Hafenbereiche
+
+Westlich des alten Hafens liegt mit eigenem Zufahrtskanal der Porto Canale, der neue Industrie- und Containerhafen; seine Molenköpfe zeigen Fl(2) G 6s und Fl(2) R 6s (Stand 2025). Die Hafenbehörde unterscheidet den historischen Hafen, den Porto Canale, die früheren Enichem-Anlagen und Sarroch als getrennte Bereiche. Diese Trennung hilft, Reede- und Liegeplatzangaben nicht zu verwechseln: Tiefwasser-, Industrie- und Fährkais sind keine Yachtliegeplätze.
+
+#### Verkehrstrennung, Meldepunkte und Lotsen
+
+In der Ansteuerung liegen zwei Verkehrstrennungsgebiete. Das nördliche besteht aus zwei Fahrwasserpaaren mit breiter Trennzone dazwischen, deren Nordende eine Leuchttonne bezeichnet. Das östliche Paar führt zum alten Hafen, das westliche zum Porto Canale; nördlich davon liegt zwischen beiden Einfahrten ein gemeinsames Vorsichtsgebiet mit mindestens 11,3 m Wassertiefe. Das südliche Verkehrstrennungsgebiet dient der Zufahrt zum Enichem-Pier.
+
+Die Reede wird von einem Verkehrsdienst (Cagliari VTS) überwacht. Fahrzeuge zum Handelshafen melden sich am Punkt P (39°10,0′N 9°07,5′E), Fahrzeuge zum Industriehafen am Punkt Y (39°09,5′N 9°06,0′E), jeweils auf UKW-Kanal 14 oder 16. Ob und wie diese Meldepflicht für Sportboote gilt, ist für diesen Stand nicht geprüft; wer die Verkehrstrennung quert, hört Kanal 14 sinnvollerweise mit. Lotsenpflicht besteht ab 500 BRZ (Bruttoraumzahl); die Lotsen sind über UKW 9 oder 16 erreichbar und steigen etwa 1 sm vor der Einfahrt über.
+
+#### Reeden und Sperrflächen
+
+Für die Berufsschifffahrt sind mehrere Reedegebiete ausgewiesen. Bravo, rund 1,7 sm südsüdwestlich des Feuers am Nuovo Molo di Levante, ist in die Wartegebiete B1 und B2 geteilt und für Schiffe zum Industrie- und Handelshafen bestimmt. Delta, 1,5 sm südwestlich desselben Feuers, dient Schiffen zum Enichem-Pier. Foxtrot, 1 sm vom Feuer östlich des Fahrwassers zum alten Hafen, ist Schutz- und Warteplatz für Schiffe nach Cagliari. Hotel, 4,5 sm südsüdöstlich, ist vorrangig für Schiffe gedacht, die nicht Cagliari anlaufen. Mike liegt 1,25 sm östlich des Enichem-Piers. Für Yachten sind diese Reeden keine Ankerplätze im üblichen Sinn.
+
+In der Ansteuerung liegen mehrere Seekabel; ihre Lage zeigt die Seekarte. Der Fährverkehr im Hafen ist dicht.
+
+Auf der Westseite des Golfs, zwischen Punta Zavorra und Capo Sant’Elia, verzeichnet das Seehandbuch ein Naturschutzgebiet mit eingeschränkter Fischerei, dessen Grenzen in der Seekarte stehen. Art, Zuständigkeit und geltende Regeln dieses Gebiets sind für diesen Stand nicht amtlich bestätigt.

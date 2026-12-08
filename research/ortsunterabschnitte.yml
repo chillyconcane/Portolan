@@ -1,0 +1,84 @@
+datum: '2026-12-08'
+quellcommit: 3f104020e22d726fd0697ac1725497379b4eeef1
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-capo-carbonara
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-cagliari/sections/01-ueberblick.md
+  ueberschrift: Capo Carbonara und Golfo di Carbonara
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-santelia
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-cagliari/sections/01-ueberblick.md
+  ueberschrift: Capo Sant’Elia und Poetto
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cagliari
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-cagliari/sections/01-ueberblick.md
+  ueberschrift: Cagliari
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-sarroch-oil-terminal-porto-foxi
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-von-sarroch-bis-capo-spartivento/sections/01-ueberblick.md
+  ueberschrift: Sarroch und das Ölterminal
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-zavorra
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-von-sarroch-bis-capo-spartivento/sections/01-ueberblick.md
+  ueberschrift: Punta Zavorra
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-di-pula
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-von-sarroch-bis-capo-spartivento/sections/01-ueberblick.md
+  ueberschrift: Capo di Pula
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kueste-capo-di-pula-bis-capo-spartivento
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-von-sarroch-bis-capo-spartivento/sections/01-ueberblick.md
+  ueberschrift: Von Capo di Pula bis Capo Spartivento
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-spartivento
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-von-sarroch-bis-capo-spartivento/sections/01-ueberblick.md
+  ueberschrift: Capo Spartivento
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-di-malfatano
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-von-sarroch-bis-capo-spartivento/sections/01-ueberblick.md
+  ueberschrift: Porto di Malfatano
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-porto-di-teulada
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-golf-von-teulada/sections/01-ueberblick.md
+  ueberschrift: Porto di Teulada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-isola-rossa
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-golf-von-teulada/sections/01-ueberblick.md
+  ueberschrift: Isola Rossa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-capo-teulada
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-golf-von-teulada/sections/01-ueberblick.md
+  ueberschrift: Capo Teulada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cala-brigantina
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-golf-von-teulada/sections/01-ueberblick.md
+  ueberschrift: Cala Brigantina und Porto Scudo
+  ebene: 3
+  bezug: ausgearbeitet

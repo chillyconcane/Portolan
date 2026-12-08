@@ -6,6 +6,14 @@ places:
   short: Golf zwischen Capo Carbonara und Capo di Pula.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 39.16667
+    lon: 9.11667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.27, S. 278, PDF-S. 285: 39°10''N., 9°07''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-capo-carbonara
   name: Capo Carbonara
   aliases: []
@@ -21,6 +29,14 @@ places:
   sections:
   - sec-01-01-ueberblick
   - sec-02-01-ueberblick
+  position:
+    lat: 38.98333
+    lon: 9.01667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.31, S. 282, PDF-S. 289: 38°59''N., 9°01''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-capo-santelia
   name: Capo Sant’Elia
   aliases: []
@@ -28,6 +44,14 @@ places:
   short: Kap an der Küste vor Cagliari.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 39.18333
+    lon: 9.16667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.27, S. 278, PDF-S. 285: 39°11''N., 9°10''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-cagliari
   name: Cagliari
   aliases: []
@@ -35,6 +59,14 @@ places:
   short: Stadt und Hafen am inneren Ende des Golfo di Cagliari.
   sections:
   - sec-01-01-ueberblick
+  position:
+    lat: 39.21667
+    lon: 9.11667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.28, S. 278, PDF-S. 285: 39°13''N., 9°07''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-porto-canale
   name: Porto Canale
   aliases: []
@@ -57,6 +89,14 @@ places:
   short: Industrieanlage mit Piers und zugewiesenen Reeden.
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 39.08333
+    lon: 9.03333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.30, S. 281, PDF-S. 288: 39°05''N., 9°02''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-punta-zavorra
   name: Punta Zavorra
   aliases: []
@@ -64,6 +104,14 @@ places:
   short: Küstenpunkt südlich des Ölterminals.
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 39.06667
+    lon: 9.05
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.31, S. 282, PDF-S. 289: 39°04''N., 9°03''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-capo-spartivento
   name: Capo Spartivento
   aliases: []
@@ -71,6 +119,14 @@ places:
   short: Steiles felsiges Kap südwestlich von Capo di Pula.
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 38.88333
+    lon: 8.85
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.32, S. 282, PDF-S. 289: 38°53''N., 8°51''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-porto-di-malfatano
   name: Porto di Malfatano
   aliases: []
@@ -85,6 +141,14 @@ places:
   short: Golf zwischen Capo Malfatano und Capo Teulada.
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 38.88333
+    lon: 8.71667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.32, S. 283, PDF-S. 290: 38°53''N., 8°43''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-capo-malfatano
   name: Capo Malfatano
   aliases: []
@@ -99,6 +163,14 @@ places:
   short: Westlicher Eingangspunkt des Golfo di Teulada.
   sections:
   - sec-03-01-ueberblick
+  position:
+    lat: 38.86667
+    lon: 8.65
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 12.32, S. 283, PDF-S. 290: 38°52''N., 8°39''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-08.'
 - id: pl-porto-di-teulada
   name: Porto di Teulada
   aliases: []
@@ -125,5 +197,15 @@ places:
   aliases: []
   kind: Bucht
   short: Nach Südost offene Bucht neben Cala Brigantina.
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-kueste-capo-di-pula-bis-capo-spartivento
+  name: Küste von Capo di Pula bis Capo Spartivento
+  kind: Küstenabschnitt
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-isola-rossa
+  name: Isola Rossa
+  kind: Insel
   sections:
   - sec-03-01-ueberblick

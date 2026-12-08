@@ -1,0 +1,224 @@
+date: '2026-12-08'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 15
+  uebereinstimmend: 3
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 10
+  anderes_feuer: 1
+  nur_name: 1
+befunde:
+- id: fa-01
+  ort: Capo Spartivento
+  nr: '8448'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 38°52,6′N 8°50,7′E
+    feuerhoehe_m: 81
+    bauwerkshoehe_m: 18.9
+    tragweite_sm: 18
+  text_kennung:
+  - Fl(3) W 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 19, 31, 67, 81 m; Liste: Feuerhöhe 81 m, Bauwerk 18.9 m'
+- id: fa-02
+  ort: Capo Spartivento / Left mole, head
+  nr: '8449.1'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 5s
+    position: 38°58,7′N 8°59,9′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung:
+  - Fl(3) W 15s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 19, 31, 67, 81 m; Liste: Feuerhöhe 8 m, Bauwerk 4.9 m'
+- id: fa-03
+  ort: Sarroch / Oil Terminal Platform
+  nr: '8456'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.W. 3s
+    position: 39°05,2′N 9°03,1′E
+    feuerhoehe_m: 27
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-04
+  ort: Cagliari / W. breakwater, head
+  nr: '8500'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 39°12,1′N 9°06,6′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 9
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-05
+  ort: Cagliari / Elbow
+  nr: '8501'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: F.R.
+    position: 39°12,2′N 9°06,6′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-06
+  ort: Cagliari / E. breakwater, head
+  nr: '8502'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 39°11,7′N 9°06,5′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 9
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-07
+  ort: Cagliari / Approach
+  nr: '8503'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2+1)G. 5s
+    position: 39°11,0′N 9°06,6′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-08
+  ort: Cagliari / Dock approach, NE. side
+  nr: '8503.6'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)G. 6s
+    position: 39°12,2′N 9°05,2′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-09
+  ort: Cagliari / SW. side
+  nr: '8503.65'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(2)R. 6s
+    position: 39°12,1′N 9°05,1′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: null
+    tragweite_sm: 4
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-10
+  ort: Cagliari / Dock entrance, SE. side
+  nr: '8503.8'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: 2 F.G. (vert.)
+    position: 39°12,5′N 9°04,8′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-11
+  ort: Cagliari / NW. side
+  nr: '8503.85'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: 2 F.R. (vert.)
+    position: 39°12,5′N 9°04,7′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-12
+  ort: Cagliari / Basin
+  nr: '8503.9'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 3s
+    position: 39°13,3′N 9°03,6′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-13
+  ort: Cagliari / SE. arm
+  nr: '8520'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: F.R.
+    position: 39°12,2′N 9°07,4′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: null
+- id: fa-14
+  ort: Baia dei Carbonara
+  nr: '8544'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 39°07,9′N 9°29,9′E
+    feuerhoehe_m: 14
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 6
+  text_kennung:
+  - Fl W 7,5s
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 119, 120, 14, 18 m; Liste: Feuerhöhe 14 m, Bauwerk 4.0 m'
+- id: fa-15
+  ort: Capo Carbonara
+  nr: '8548'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 7.5s
+    position: 39°06,2′N 9°30,8′E
+    feuerhoehe_m: 120
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 23
+  text_kennung:
+  - Fl W 7,5s
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 119, 120, 14, 18 m; Liste: Feuerhöhe 120 m, Bauwerk 4.9 m'
