@@ -20,8 +20,16 @@ Port-Cros und Bagaud nach der Originalquelle und den genannten Ergänzungsquelle
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.36–9.45, gedruckte S. 180–185, PDF-S. 189–194. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.36–9.45, gedruckte S. 180–185, PDF-S. 189–194. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+
+**Forenrecherche 08.12.2026 (Queue #1083, fq-003, init, Modus easy):** Ein Beitrag im Segeln-Forum (Thread 98270, Nutzer haagdyas90, 16.07.2026, https://www.segeln-forum.de/thread/98270/) nannte ein Ankerverbot vor Port-Cros und ein Bojenfeld mit Online-Reservierung. Gegengeprüft mit dem amtlichen Merkblatt 2026 des Parks (französisch und englisch, gelesen 08.12.2026); Ankerregeln, Bojenfeld, Geschwindigkeiten und Hafenzugang danach ergänzt. Der Forenbeitrag ist Hinweis, nicht Beleg. Präfekturverordnung 2023-117 selbst nicht ausgewertet. Keine Freigabe.
 
 ## Manuskript
 
-Bagaud ist felsig und bewaldet, Port-Cros höher und überwiegend bewaldet. Ein Gebäude mit zwei weißen Kuppeln hebt sich auf dem Gipfel Port-Cros’ ab. Die NGA bezeichnet beide Inseln als Nationalpark und schreibt pauschal ein Verbot von Navigation, Ankern und Fischerei innerhalb von 600 m. Diese Verallgemeinerung ist gegenüber den differenzierten amtlichen Betonnungs- und Zonenplänen zu prüfen; der Park veröffentlicht ausdrücklich eigene Verkehrs- und Liegeplatzregeln. [@src-portcros-navigation-west] [@src-nga-pub131-2025, Abschn. 9.41, S. 184]
+Bagaud ist felsig und bewaldet, Port-Cros höher und überwiegend bewaldet. Ein Gebäude mit zwei weißen Kuppeln hebt sich auf dem Gipfel Port-Cros’ ab. Die NGA bezeichnet beide Inseln als Nationalpark und nennt pauschal ein Verbot von Navigation, Ankern und Fischerei innerhalb von 600 m. Maßgeblich sind die genaueren Regeln, die der Park nach den Verordnungen des Seepräfekten mit eigenen Betonnungs- und Zonenplänen veröffentlicht. [@src-portcros-navigation-west] [@src-nga-pub131-2025, Abschn. 9.41, S. 184]
+
+Nach dem Merkblatt des Parks für 2026 dürfen in den Gewässern von Port-Cros nur Fahrzeuge mit Schwarzwassertank ankern, Fahrzeuge über 24 m überhaupt nicht. Innerhalb von 300 m vor der Küste und in der Liegezone (ZMEL) gelten höchstens 5 kn, zwischen 300 und 600 m 12 kn, im Hafen 3 kn. [@src-portcros-reglementation-marine-2026]
+
+In der Liegezone bei Bagaud ist Ankern ganzjährig verboten. Vom 15. April bis 15. Oktober liegen dort 68 Bojen aus, an jeder ein Boot. Von 8 bis 18 Uhr sind sie frei und kostenlos, von 18 bis 8 Uhr gebührenpflichtig und nur mit Reservierung. An der Boje muss immer eine Person an Bord bleiben. [@src-portcros-reglementation-marine-2026]
+
+Im Hafen von Port-Cros ist das Festmachen von 9 bis 18 Uhr frei, für die Nacht zahlt man beim Hafenbüro. Fahrzeuge über 15 m dürfen nur an den Steinkai; er nimmt Fahrzeuge von 15 bis 30 m nach Reservierung auf. [@src-portcros-reglementation-marine-2026]
