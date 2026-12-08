@@ -1,0 +1,61 @@
+bericht: editorial/initialisierung-golf-von-tarent-2026-12-08.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Saisonales Halte- und Ankerverbot im Seebezirk Tarent (1.5.–1.10.) nur nach Pub. 131. Nachrecherche 08.12.2026 über
+    den Browser: Ord. 28/2026 (Hafensicherheit) und Ord. 140/2026 (Baden) der Capitaneria Taranto gefunden; beide nur als
+    Bildscan ohne Textebene, Wortlaut nicht gelesen. Die von Ord. 140/2026 genannten Verordnungen zum Diporto nautico und
+    zur Navigation in Küstennähe nicht gefunden.'
+  richtung: Die beiden Scans am Gerät lesen oder mit Texterkennung auswerten; Diporto-Verordnung über die Ordinanze-Liste
+    der Guardia Costiera (Ufficio Taranto) suchen; danach Reichweite des Saisonverbots in 1.6 festlegen.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-07-porto-cesareo-und-gallipoli
+  art: fakt
+  schweregrad: gering
+  befund: 'Nachrecherche 08.12.2026: Regolamento DM 09.12.2009 seit Consiglio di Stato 2291/2017 aufgehoben; geltendes Disciplinare
+    provvisorio (Ord. 68/2017 Capitaneria Gallipoli) gelesen und Navigation und Festmachen in 1.7 eingearbeitet. Offen: geltende
+    Ankerregel (im lesbaren Text des Disciplinare keine eigene Regel, DM 12.12.1997 nicht eingesehen) und Zonengrenzen im
+    Wortlaut.'
+  richtung: DM 12.12.1997 (Gazzetta Ufficiale n. 45 vom 24.02.1998) und Zonenkarte der Schutzgebietsverwaltung einsehen;
+    Ankerregel in 1.7 festlegen.
+  status: offen
+- id: b-003
+  abschnitt: book
+  art: fakt
+  schweregrad: wesentlich
+  befund: Yachthäfen und Liegeplätze (Sibari, Tarent, Gallipoli, Leuca) nur nach dem Seehandbuch; Betreiberangaben (Plätze,
+    Tiefen, Funk, Versorgung) fehlen. Zweitquellen je Abschnitt (amtlich, ergänzend) noch nicht durchgegangen.
+  richtung: Thread „Amtliche Zweitquellen“ für den Band; Betreiberseiten und Hafenämter.
+  status: offen
+- id: b-004
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: Auf den zugeordneten Quellseiten liegen 19 Bildobjekte (14 Skizzen, 5 Fotos, Typ geschätzt); Abgleich mit Bildqueue (Issue 265)
+    und byte-gleiche Sicherung stehen aus.
+  richtung: Bildthread; Liste im Projektordner bandauszuege/golf-von-tarent/bilder.yml.
+  status: offen
+- id: b-005
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: 22 von 39 Orten ohne Position (u. a. Tarent, Mare Grande, Gallipoli, Leuca). OSM-Abgleich erst im Korrekturlauf.
+  richtung: Korrekturlauf mit OSM.
+  status: offen
+- id: b-006
+  abschnitt: sec-01-03-sibari-trebisacce-und-der-nordwestbogen
+  art: fakt
+  schweregrad: gering
+  befund: List of Lights Nr. 10636 (Q G, gleiche Position wie der Hafen Sibari) steht unter der Gruppe CROTONE; Zuordnung zur
+    Nordmole Sibari unsicher, daher nicht im Text.
+  richtung: Am Original der Liste prüfen.
+  status: offen
+- id: b-007
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: EU-Zoll- und Schengen-Grundlagen (np-20261207-eu-grundlagen) weiter offen, siehe banduebergreifende-nachpruefungen.yml.
+  status: offen

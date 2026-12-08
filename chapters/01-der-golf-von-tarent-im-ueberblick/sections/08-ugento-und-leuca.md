@@ -25,6 +25,24 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellenzitate im Manuskript vorhanden; gegen die zitierten Abschnitte geprüft. Zahlen, Wind- und Funkangaben: 6 von 6 in der Quelle bestätigt. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
+**Initialisierung 08.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 16.14, S. 417 (PDF 423); 17.2, S. 420 (Capo Santa Maria di Leuca); Feuer Pub. 113 (Nov. 2025) Nr. 10776, 10778, 10780. Sichtbare Quellenmarker entfernt; die Belege stehen hier. Feuerkennungen mit „Stand 2025“ aus der List of Lights. Keine Freigabe.
+
 ## Manuskript
 
-Zwischen Torre San Giovanni und Torre I Pali reichen die Secche d’Ugento mit weniger als 5,5 m örtlich 2 sm seewärts. Küstenparallele Felsrücken und Fischernetze bilden weitere Hindernisse. Vor Leuca liegt Banco la Scala mit 11–18 m. Die NGA nennt vor dem Ort einen Reedeplatz auf 12 m mit Nordostschutz, aber Gefahr bei Südwind. Bei schlechter Sicht empfiehlt sie vor Ugento und Banco la Scala Abstand in mehr als 30 m Wassertiefe. Das hohe Feuer von Santa Maria di Leuca markiert den östlichen Golfabschluss. [@src-nga-pub131-2025, Abschn. 16.14, S. 417]
+Punta del Pizzo, 3 sm südlich von Gallipoli, schließt eine Sandbucht nach Süden ab und trägt ein kleines Türmchen mit Fenstern. Torre Suda, 3,5 sm südöstlich, ist ein runder Turm mit rechteckigem Aufbau; dicht südlich liegt ein Becken für kleine Boote. Bis Torre San Giovanni, 9,5 sm südöstlich von Punta del Pizzo, ist die Küste niedrig und felsig. Etwa in der Mitte dieser Strecke liegt ein kreisförmiges Sperrgebiet, und 1,5 sm nördlich seines Nordrands ein gefährliches Wrack mit 8 m Wassertiefe.
+
+### Torre San Giovanni
+
+Torre San Giovanni steht zwischen Fischerhütten auf einer felsigen Spitze. Das Feuer auf einem schwarz-weiß karierten Turm von 23 m zeigt Iso WR 4s, Feuerhöhe 24 m (Stand 2025). Rund 250 m südöstlich verläuft parallel zur Küste und etwa 0,1 sm vor ihr ein 0,7 sm langer Felsrücken, der von See aus wie sieben einzelne Felsen aussieht; der größte, Scoglio Tondo, ist oben gerundet.
+
+Im Umkreis von 3,2 sm um Torre San Giovanni stehen von Februar bis November Thunfischnetze. Das Gebiet ist nicht gesperrt, die Netze stehen auf Gefahr ihrer Eigner, was der Yacht im Ernstfall wenig hilft. Weitere Netze liegen 10 sm südöstlich und reichen bis etwa 1 sm vom Ufer nach Südwest.
+
+### Secche d’Ugento
+
+Zwischen Torre San Giovanni und Torre I Pali, 5 sm südöstlich, liegen die Secche d’Ugento, ein Riff mit weniger als 5,5 m, das stellenweise 2 sm weit hinausreicht. Eine Leuchttonne bezeichnet es (Q(9) W 15s, Stand 2025). Torre I Pali steht fast ganz verfallen am Südostende einer niedrigen Landzunge; Torre Vado, 3,2 sm östlich, ist rund und gut erhalten. Bei verminderter Sicht hält man sich hier und vor Leuca in Wassertiefen über 30 m.
+
+### Leuca
+
+Punta Ristola ist der westliche Einfahrtspunkt einer kleinen Bucht, die 1 sm ostnordöstlich bis Punta Meliso reicht. Vor der Bucht liegt Banco la Scala mit 11 bis 18 m, das bis 1,7 sm südsüdöstlich von Punta Ristola reicht. Am Kopf der Bucht liegt der Badeort Leuca. Vor dem Ort kann auf 12 m geankert werden; die Reede schützt vor Nordost, wird bei Südwind aber gefährlich.
+
+Capo Santa Maria di Leuca, 140 m hoch, ist die Ferse des italienischen Stiefels und der östliche Abschluss des Golfs. Das Feuer steht auf einem weißen Turm auf einem Gebäude, 48 m hoch, 0,2 sm nordnordöstlich von Punta Meliso: Fl(3) W 15s, Feuerhöhe 102 m, Tragweite 24 sm (Stand 2025).

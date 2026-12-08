@@ -533,3 +533,99 @@ references:
       - 5
   gw:
     kind: web
+- id: src-nga-pub113-2025-11
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea,
+    Black Sea and Azovskoye More'
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+      - 11
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/Publications/NGALOL
+  note: Ausgabe November 2025; elektronisch ausgewertet, Abgleich je Band in research/feuerabgleich-<datum>.yml.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-cp-taranto-ord-28-2026-hafensicherheit
+  type: document
+  title: Ordinanza n. 28/2026 – Maritime security, confini di sicurezza del porto di Taranto
+  author:
+  - literal: Capitaneria di porto di Taranto
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://www.guardiacostiera.gov.it/portale/documents/314289/1420384/Ord.+28.2026+maritime+security+-+confini+sicurezza+porto+di+taranto+-+pdf/96b2c875-4ea8-bfa1-56d0-42e4a2f0b2d4
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  gw:
+    kind: decree
+    license: amtliches Werk (Art. 5 L. 633/1941)
+    attribution: Capitaneria di porto di Taranto
+    version_date: '2026-12-08'
+- id: src-cp-taranto-ord-140-2026-balneare
+  type: document
+  title: Ordinanza di sicurezza balneare n. 140 del 20.05.2026
+  author:
+  - literal: Capitaneria di porto di Taranto
+  issued:
+    date-parts:
+    - - 2026
+      - 5
+      - 20
+  URL: https://www.guardiacostiera.gov.it/portale/documents/314289/0/Ordinanza+di+Sicurezza+balneare+n.140+del+20.05.2026.pdf/5d02ad83-4dd1-3793-76fd-e7ed0b0e6486
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  gw:
+    kind: decree
+    license: amtliches Werk (Art. 5 L. 633/1941)
+    attribution: Capitaneria di porto di Taranto
+    version_date: '2026-05-20'
+- id: src-cp-gallipoli-ord-68-2017-amp-porto-cesareo
+  type: document
+  title: Ordinanza n. 68/2017 – Disciplinare provvisorio delle attività consentite nell'Area Marina Protetta «Porto Cesareo»
+  author:
+  - literal: Capitaneria di porto di Gallipoli
+  issued:
+    date-parts:
+    - - 2017
+  URL: https://www.guardiacostiera.gov.it/portale/documents/314876/1717491/Disciplinare+provvisorio+attività+consentite+nell'AMP+Porto+Cesareo.pdf/674e6f15-9f15-0aed-c273-78e287a8e2af
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  gw:
+    kind: decree
+    license: amtliches Werk (Art. 5 L. 633/1941)
+    attribution: Capitaneria di porto di Gallipoli
+    version_date: '2026-12-08'
+- id: src-gu-dm-2009-12-09-amp-porto-cesareo
+  type: document
+  title: Decreto 9 dicembre 2009 – Approvazione del regolamento di esecuzione e di organizzazione dell'area marina protetta «Porto Cesareo» (GU n. 1 del 02.01.2010; 2017 aufgehoben)
+  author:
+  - literal: Ministero dell'Ambiente e della Tutela del Territorio e del Mare
+  issued:
+    date-parts:
+    - - 2009
+      - 12
+      - 9
+  URL: https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.dataPubblicazioneGazzetta=2010-01-02&atto.codiceRedazionale=09A15581&tipoSerie=serie_generale&tipoVigenza=originario
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  gw:
+    kind: decree
+    license: amtliches Werk (Art. 5 L. 633/1941)
+    attribution: Gazzetta Ufficiale della Repubblica Italiana
+    version_date: '2010-01-02'

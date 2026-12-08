@@ -25,6 +25,26 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellenzitate im Manuskript vorhanden; gegen die zitierten Abschnitte geprüft. Zahlen, Wind- und Funkangaben: 4 von 4 in der Quelle bestätigt. Keine Freigabe.
 
+**Initialisierung 08.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 16.8–16.9, S. 407 (PDF 413); Feuer Pub. 113 (Nov. 2025) Nr. 10630, 10631, 10632. Nr. 10636 (Q G, gleiche Position wie Sibari) steht in der Liste unter der Gruppe CROTONE; Zuordnung zur Nordmole Sibari unsicher, daher nicht im Text. Sichtbare Quellenmarker entfernt; die Belege stehen hier. Feuerkennungen mit „Stand 2025“ aus der List of Lights. Keine Freigabe.
+
 ## Manuskript
 
-Die große Yachtanlage Sibari liegt unmittelbar nördlich der Crati-Mündung und wird durch einen Kanal mit zwei Außenmolen erreicht. Die NGA nennt 4 m im Kanal; wegen der alluvialen Küste ist das keine fortdauernde Tiefengarantie. Vor Trebisacce besteht gut haltender Sandgrund; für größere Fahrzeuge werden 20 m rund 1 sm vor dem Ufer genannt. Unter Land nimmt die Tiefe rasch ab. Nahe Capo Spulico finden kleine ortskundige Fahrzeuge südlich des Kaps Schutz von West bis Nordnordost. Die vorgelagerte Amendolara-Bank besitzt mindestens 26 m. [@src-nga-pub131-2025, Abschn. 16.8–16.9, S. 407]
+Zwischen Capo Trionto und der Mündung des Fiume Saraceno ist der Strand wellig und aus dem Geröll zahlreicher Sturzbäche aufgebaut. Nordöstlich des Saraceno rücken die Hügel näher an den Strand. Das trockene Flussbett des Saraceno ist von See aus weit zu sehen.
+
+### Crati-Mündung
+
+Punta Coscio ist eine flache, dicht bewaldete Spitze, durch die der Fiume Crati mit zwei Armen mündet. Nach starkem Regen ist das Wasser bis etwa 1 sm vor der Küste verfärbt. Das Feuer Punta Coscio zeigt Fl(4) W 20s, Feuerhöhe 23 m, Tragweite 12 sm (Stand 2025).
+
+### Sibari
+
+Die ausgedehnte Yachtanlage von Sibari liegt dicht nördlich der Crati-Mündung, 5 sm nordnordwestlich von Schiavonea. Man erreicht sie durch einen Kanal mit 4 m Wassertiefe, den zwei Molen schützen. Ein Richtfeuer bezeichnet die Zufahrt; das Unterfeuer zeigt Iso W 2s, der Kopf der Südmole Q R (Stand 2025). An dieser Schwemmlandküste versanden Kanäle leicht, deshalb ist die angegebene Tiefe vor dem Einlaufen beim Betreiber zu erfragen.
+
+### Trebisacce
+
+Trebisacce steht 1 sm nordöstlich der Saraceno-Mündung auf einem 73 m hohen Sporn, der steil zur See abfällt. Dicht südöstlich liegt am Strand Trebisacce Marina mit einem kurzen Anleger; ein hoher Schornstein, eine lange Mauer mit Bögen und eine Stahlbrücke sind gute Marken. Vor Trebisacce Marina hält der Anker in Sand gut. Größere Fahrzeuge ankern auf 20 m etwa 1 sm vor dem Ufer; zum Strand hin nimmt die Tiefe rasch ab.
+
+### Capo Spulico
+
+Capo Spulico ist sehr niedrig und teilweise mit Buschwerk bedeckt; der Fiume Ferro mündet durch das Kap, und eine stählerne Eisenbahnbrücke 0,2 sm vor der Mündung fällt auf. Dicht südlich des Kaps finden kleine Fahrzeuge auf Sandgrund Schutz vor Winden zwischen West und Nordnordost; ohne Ortskenntnis ist der Platz nicht zu empfehlen. Die vorgelagerte Amendolara-Bank 7 sm südöstlich hat mindestens 26 m und ist für Yachten kein Hindernis.
+
+Montegiordano Marina, 4,7 sm nordnordwestlich des Kaps, ist an zwei Paaren niedriger Schornsteine und einem Schuppen bei einer Seilbahn zu erkennen.

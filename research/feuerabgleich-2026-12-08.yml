@@ -1,0 +1,440 @@
+date: '2026-12-08'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 32
+  uebereinstimmend: 3
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 5
+  nur_name: 24
+befunde:
+- id: fa-01
+  ort: Punta Alice
+  nr: '10624'
+  abschnitt: sec-01-02-punta-alice-und-die-westliche-golfkueste
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 39°24,0′N 17°09,5′E
+    feuerhoehe_m: 31
+    bauwerkshoehe_m: 26.8
+    tragweite_sm: 16
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-02
+  ort: Capo Trionto
+  nr: '10628'
+  abschnitt: sec-01-02-punta-alice-und-die-westliche-golfkueste
+  liste:
+    kennung: Fl.W. 5s
+    position: 39°37,0′N 16°46,0′E
+    feuerhoehe_m: 21
+    bauwerkshoehe_m: 18.0
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-03
+  ort: Capo Trionto
+  nr: '10628'
+  abschnitt: sec-01-03-sibari-trebisacce-und-der-nordwestbogen
+  liste:
+    kennung: Fl.W. 5s
+    position: 39°37,0′N 16°46,0′E
+    feuerhoehe_m: 21
+    bauwerkshoehe_m: 18.0
+    tragweite_sm: 12
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-04
+  ort: Punta Coscio
+  nr: '10630'
+  abschnitt: sec-01-03-sibari-trebisacce-und-der-nordwestbogen
+  liste:
+    kennung: Fl.(4)W. 20s
+    position: 39°43,9′N 16°30,4′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: null
+    tragweite_sm: 12
+  text_kennung:
+  - Fl(4) W 20s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 23 m; Liste: Feuerhöhe 23 m, Bauwerk ? m'
+- id: fa-05
+  ort: Laghi di Sibari Range, front
+  nr: '10631'
+  abschnitt: sec-01-03-sibari-trebisacce-und-der-nordwestbogen
+  liste:
+    kennung: Iso.W. 2s
+    position: 39°44,0′N 16°30,6′E
+    feuerhoehe_m: 5
+    bauwerkshoehe_m: 4.6
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-06
+  ort: Laghi di Sibari, marina, head of S. mole
+  nr: '10632'
+  abschnitt: sec-01-03-sibari-trebisacce-und-der-nordwestbogen
+  liste:
+    kennung: Q.R.
+    position: 39°44,0′N 16°31,0′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-07
+  ort: TARANTO / Mar Grande
+  nr: '10642'
+  abschnitt: sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+  liste:
+    kennung: Q.(9)W. 15s
+    position: 40°25,3′N 17°10,6′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-08
+  ort: TARANTO / Mar Grande
+  nr: '10642'
+  abschnitt: sec-01-05-tarent-mar-grande-und-mar-piccolo
+  liste:
+    kennung: Q.(9)W. 15s
+    position: 40°25,3′N 17°10,6′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 12, 375, 73 m; Liste: Feuerhöhe 8 m, Bauwerk ? m'
+- id: fa-09
+  ort: TARANTO / Mar Grande
+  nr: '10642'
+  abschnitt: sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
+  liste:
+    kennung: Q.(9)W. 15s
+    position: 40°25,3′N 17°10,6′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 90 m; Liste: Feuerhöhe 8 m, Bauwerk ? m'
+- id: fa-10
+  ort: TARANTO / Isola San Pietro, jetty, head
+  nr: '10646'
+  abschnitt: sec-01-05-tarent-mar-grande-und-mar-piccolo
+  liste:
+    kennung: Fl.Y. 4s
+    position: 40°27,3′N 17°09,7′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-11
+  ort: TARANTO / Isola San Pietro, jetty, head
+  nr: '10646'
+  abschnitt: sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
+  liste:
+    kennung: Fl.Y. 4s
+    position: 40°27,3′N 17°09,7′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 90 m; Liste: Feuerhöhe 8 m, Bauwerk 7.0 m'
+- id: fa-12
+  ort: TARANTO / Isolotto San Paolo, breakwater, head
+  nr: '10648'
+  abschnitt: sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
+  liste:
+    kennung: Fl.(2)R. 7s
+    position: 40°26,1′N 17°10,9′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 90 m; Liste: Feuerhöhe 12 m, Bauwerk 11.0 m'
+- id: fa-13
+  ort: TARANTO / Secca della Sirena, S
+  nr: '10650'
+  abschnitt: sec-01-05-tarent-mar-grande-und-mar-piccolo
+  liste:
+    kennung: Q.(6)+L.Fl.W. 15s
+    position: 40°22,6′N 17°12,7′E
+    feuerhoehe_m: null
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 7,2 m; Liste: Feuerhöhe None m, Bauwerk ? m'
+- id: fa-14
+  ort: TARANTO / Secca della Sirena, W
+  nr: '10656'
+  abschnitt: sec-01-05-tarent-mar-grande-und-mar-piccolo
+  liste:
+    kennung: Q.R.
+    position: 40°27,7′N 17°12,8′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 6
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 7,2 m; Liste: Feuerhöhe 6 m, Bauwerk ? m'
+- id: fa-15
+  ort: TARANTO / Mar Grande, close SW. Secca della Sirena
+  nr: '10660'
+  abschnitt: sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+  liste:
+    kennung: Q.G.
+    position: 40°27,7′N 17°13,0′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-16
+  ort: TARANTO / Mar Grande, close SW. Secca della Sirena
+  nr: '10660'
+  abschnitt: sec-01-05-tarent-mar-grande-und-mar-piccolo
+  liste:
+    kennung: Q.G.
+    position: 40°27,7′N 17°13,0′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 7
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 12, 375, 7,2, 73 m; Liste: Feuerhöhe 6 m, Bauwerk ? m'
+- id: fa-17
+  ort: TARANTO / Mar Grande, close SW. Secca della Sirena
+  nr: '10660'
+  abschnitt: sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
+  liste:
+    kennung: Q.G.
+    position: 40°27,7′N 17°13,0′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 90 m; Liste: Feuerhöhe 6 m, Bauwerk ? m'
+- id: fa-18
+  ort: Passagio Piccolo / Mar Grande Range, Secca della Tarantola, front
+  nr: '10680'
+  abschnitt: sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+  liste:
+    kennung: Fl.W.G. 3s
+    position: 40°26,8′N 17°13,8′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-19
+  ort: Passagio Piccolo / Mar Grande Range, Secca della Tarantola, front
+  nr: '10680'
+  abschnitt: sec-01-05-tarent-mar-grande-und-mar-piccolo
+  liste:
+    kennung: Fl.W.G. 3s
+    position: 40°26,8′N 17°13,8′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 12, 2,9, 375, 73 m; Liste: Feuerhöhe 12 m, Bauwerk 11.0 m'
+- id: fa-20
+  ort: Passagio Piccolo / Mar Grande Range, Secca della Tarantola, front
+  nr: '10680'
+  abschnitt: sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
+  liste:
+    kennung: Fl.W.G. 3s
+    position: 40°26,8′N 17°13,8′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 11.0
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 90 m; Liste: Feuerhöhe 12 m, Bauwerk 11.0 m'
+- id: fa-21
+  ort: Passagio Piccolo / Rear, near Casa Gigante, about 3 km. 193° from
+  nr: '10684'
+  abschnitt: sec-01-05-tarent-mar-grande-und-mar-piccolo
+  liste:
+    kennung: Iso.W. 3s
+    position: 40°25,4′N 17°13,2′E
+    feuerhoehe_m: 21
+    bauwerkshoehe_m: 19.8
+    tragweite_sm: 14
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 20 m; Liste: Feuerhöhe 21 m, Bauwerk 19.8 m'
+- id: fa-22
+  ort: Passagio Piccolo / Mar Piccolo, N. Range, front
+  nr: '10688'
+  abschnitt: sec-01-05-tarent-mar-grande-und-mar-piccolo
+  liste:
+    kennung: Q.R.
+    position: 40°29,2′N 17°14,5′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 12, 375, 73 m; Liste: Feuerhöhe 12 m, Bauwerk 10.1 m'
+- id: fa-23
+  ort: Passagio Piccolo / Mar Piccolo, N. Range, front
+  nr: '10688'
+  abschnitt: sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
+  liste:
+    kennung: Q.R.
+    position: 40°29,2′N 17°14,5′E
+    feuerhoehe_m: 12
+    bauwerkshoehe_m: 10.1
+    tragweite_sm: 6
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-24
+  ort: TARANTO / Passaggi scogliera Punta Rondinella, N. side
+  nr: '10740'
+  abschnitt: sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+  liste:
+    kennung: F.G.
+    position: 40°29,7′N 17°09,3′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 5.8
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-25
+  ort: TARANTO / Passaggi scogliera Punta Rondinella, N. side
+  nr: '10740'
+  abschnitt: sec-01-05-tarent-mar-grande-und-mar-piccolo
+  liste:
+    kennung: F.G.
+    position: 40°29,7′N 17°09,3′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 5.8
+    tragweite_sm: 3
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 7,2 m; Liste: Feuerhöhe 10 m, Bauwerk 5.8 m'
+- id: fa-26
+  ort: Porto Cesareo, entrance Range, front
+  nr: '10752'
+  abschnitt: sec-01-07-porto-cesareo-und-gallipoli
+  liste:
+    kennung: Iso.W. 2s
+    position: 40°15,5′N 17°54,2′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-27
+  ort: GALLIPOLI / Isola Sant' Andrea
+  nr: '10760'
+  abschnitt: sec-01-07-porto-cesareo-und-gallipoli
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 40°02,8′N 17°56,7′E
+    feuerhoehe_m: 45
+    bauwerkshoehe_m: 43.0
+    tragweite_sm: 19
+  text_kennung:
+  - Fl(2) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 43, 45 m; Liste: Feuerhöhe 45 m, Bauwerk 43.0 m'
+- id: fa-28
+  ort: GALLIPOLI / Seno del Canneto, breakwater, head
+  nr: '10772'
+  abschnitt: sec-01-07-porto-cesareo-und-gallipoli
+  liste:
+    kennung: F.R.
+    position: 40°03,1′N 17°58,8′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 6
+  text_kennung:
+  - F R
+  status: uebereinstimmend
+  hinweis: null
+- id: fa-29
+  ort: Torre San Giovanni
+  nr: '10776'
+  abschnitt: sec-01-08-ugento-und-leuca
+  liste:
+    kennung: Iso.W.R. 4s
+    position: 39°53,2′N 18°06,8′E
+    feuerhoehe_m: 24
+    bauwerkshoehe_m: 21.9
+    tragweite_sm: null
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 5,5 m; Liste: Feuerhöhe 24 m, Bauwerk 21.9 m'
+- id: fa-30
+  ort: GALLIPOLI / Secche di Ugento
+  nr: '10778'
+  abschnitt: sec-01-08-ugento-und-leuca
+  liste:
+    kennung: Q.(9)W. 15s
+    position: 39°49,8′N 18°07,7′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: null
+    tragweite_sm: 5
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 5,5 m; Liste: Feuerhöhe 6 m, Bauwerk ? m'
+- id: fa-31
+  ort: Capo Santa Maria di Leuca
+  nr: '10780'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 39°47,7′N 18°22,1′E
+    feuerhoehe_m: 102
+    bauwerkshoehe_m: 48.5
+    tragweite_sm: 24
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-32
+  ort: Capo Santa Maria di Leuca
+  nr: '10780'
+  abschnitt: sec-01-08-ugento-und-leuca
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 39°47,7′N 18°22,1′E
+    feuerhoehe_m: 102
+    bauwerkshoehe_m: 48.5
+    tragweite_sm: 24
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 140, 30 m; Liste: Feuerhöhe 102 m, Bauwerk 48.5 m'
