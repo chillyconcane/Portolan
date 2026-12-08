@@ -12,9 +12,9 @@ Den Übergang zum Po-Delta beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 9.1 | Cervia bis Porto Corsini | `revision` |
+| 9.1 | Cervia bis Porto Corsini | `approved` |
 | 9.2 | Porto Corsini und Ravenna | `revision` |
-| 9.3 | Porto Garibaldi | `revision` |
+| 9.3 | Porto Garibaldi | `approved` |
 
 ## Kapitelstatus
 

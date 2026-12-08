@@ -2,11 +2,11 @@
 id: sec-05-04-civitanova-marche
 number: '5.4'
 title: Civitanova Marche
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.4 Civitanova Marche

@@ -2,11 +2,11 @@
 id: sec-06-02-porto-nuovo
 number: '6.2'
 title: Porto Nuovo
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.2 Porto Nuovo

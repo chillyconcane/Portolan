@@ -12,8 +12,8 @@ Die Küste von Molise und Süd-Abruzzen beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Fortore bis Termoli | `revision` |
-| 3.2 | Termoli | `revision` |
+| 3.1 | Fortore bis Termoli | `approved` |
+| 3.2 | Termoli | `approved` |
 | 3.3 | Vasto und Punta della Penna | `revision` |
 | 3.4 | Ortona | `revision` |
 

@@ -2,11 +2,11 @@
 id: sec-06-03-porto-di-ancona
 number: '6.3'
 title: Porto di Ancona
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.3 Porto di Ancona

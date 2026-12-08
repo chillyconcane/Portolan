@@ -12,12 +12,12 @@ Die Küste der Romagna beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 8.1 | Plattformen und Sperrgebiete bis Porto Corsini | `revision` |
-| 8.2 | Cattolica | `revision` |
+| 8.1 | Plattformen und Sperrgebiete bis Porto Corsini | `approved` |
+| 8.2 | Cattolica | `approved` |
 | 8.3 | Riccione | `revision` |
-| 8.4 | Rimini | `revision` |
+| 8.4 | Rimini | `approved` |
 | 8.5 | Bellaria und Cesenatico | `revision` |
-| 8.6 | Cervia | `revision` |
+| 8.6 | Cervia | `approved` |
 
 ## Kapitelstatus
 

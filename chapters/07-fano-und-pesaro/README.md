@@ -12,9 +12,9 @@ Die nördlichen Marken beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 7.1 | Plattformen zwischen Ancona und Pesaro | `revision` |
+| 7.1 | Plattformen zwischen Ancona und Pesaro | `approved` |
 | 7.2 | Esino bis Senigallia | `revision` |
-| 7.3 | Fano | `revision` |
+| 7.3 | Fano | `approved` |
 | 7.4 | Pesaro | `revision` |
 
 ## Kapitelstatus

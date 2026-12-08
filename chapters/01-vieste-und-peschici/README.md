@@ -13,7 +13,7 @@ Die Nordküste des Gargano beschreiben.
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 1.1 | Gebrauch, Gargano und Küstensperren | `revision` |
-| 1.2 | Testa del Gargano bis Vieste | `revision` |
+| 1.2 | Testa del Gargano bis Vieste | `approved` |
 | 1.3 | Vieste | `revision` |
 | 1.4 | Peschici und Rodi Garganico | `revision` |
 | 1.5 | Monte d'Elio und Lago di Lesina | `revision` |

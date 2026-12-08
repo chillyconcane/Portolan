@@ -2,11 +2,11 @@
 id: sec-07-03-fano
 number: '7.3'
 title: Fano
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.3 Fano

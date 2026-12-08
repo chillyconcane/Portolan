@@ -2,11 +2,11 @@
 id: sec-05-02-san-benedetto-del-tronto
 number: '5.2'
 title: San Benedetto del Tronto
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.2 San Benedetto del Tronto

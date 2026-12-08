@@ -13,9 +13,9 @@ Ancona und den Monte Conero beschreiben.
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 6.1 | Monte Conero und Numana | `revision` |
-| 6.2 | Porto Nuovo | `revision` |
-| 6.3 | Porto di Ancona | `revision` |
-| 6.4 | Falconara Marittima | `revision` |
+| 6.2 | Porto Nuovo | `approved` |
+| 6.3 | Porto di Ancona | `approved` |
+| 6.4 | Falconara Marittima | `approved` |
 
 ## Kapitelstatus
 

@@ -15,7 +15,7 @@ Pescara und die nördlichen Abruzzen beschreiben.
 | 4.1 | Pescara | `revision` |
 | 4.2 | Silvi und Torre di Cerrano | `revision` |
 | 4.3 | Giulianova | `revision` |
-| 4.4 | Tronto | `revision` |
+| 4.4 | Tronto | `approved` |
 
 ## Kapitelstatus
 
