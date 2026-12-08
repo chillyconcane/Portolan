@@ -4071,6 +4071,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-08T18:13:00Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
