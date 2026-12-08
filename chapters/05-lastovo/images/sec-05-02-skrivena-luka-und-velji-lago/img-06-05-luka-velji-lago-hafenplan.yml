@@ -1,15 +1,17 @@
 id: img-06-05-luka-velji-lago-hafenplan
 section_id: sec-05-02-skrivena-luka-und-velji-lago
 file: img-06-05-luka-velji-lago-hafenplan.png
-caption: Luka Velji Lago und Ubli (Hafenplan, Stand 2026, nicht zur Navigation)
-alt: Hafenplan der Luka Velji Lago mit Ubli auf Lastovo und Leuchtfeuern
-status: draft
-ai_generated: true
+caption: Luka Velji Lago, Ubli und Zaklopatica (Ortsskizze, Stand 2026, nicht zur Navigation)
+alt: Ortsskizze der Westseite von Lastovo mit Luka Velji Lago, Prežba, Pasadur, Ubli, dem Sektorenfeuer
+  an Prežba und der Bucht Zaklopatica an der Nordküste
+status: approved
+ai_generated: false
 source: chat
 original_file: img-06-05-luka-velji-lago-hafenplan.png
-original_sha256: c5bf9049bbdc7c87c3af5a1e2f5491bb65cd9c17fc31d60262da3b6cfbcc7d25
-run: run-001
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1860
-height_px: 1748
+original_sha256: db90afdde78b993361b27d54a09c5bd5c451cb2cc99a5d8d14f056b50f83aaa0
+run: run-002
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil
+  neu gezeichnet
+width_px: 1784
+height_px: 1255
 width_pct: 100

@@ -1,0 +1,70 @@
+{
+ "bbox": [
+  16.785,
+  42.738,
+  16.887,
+  42.782
+ ],
+ "title": "Luka Velji Lago, Ubli und Zaklopatica",
+ "line2": "Haupthafen von Lastovo an der Westseite, Zaklopatica an der Nordküste · Skizze, Norden oben, nicht zur Navigation",
+ "line3": "Kartendaten © OpenStreetMap-Mitwirkende (ODbL) · Seezeichen nach OpenSeaMap, abgerufen 08.12.2026",
+ "scale_sm": 0.5,
+ "labels": [
+  [
+   "Lastovo",
+   16.85,
+   42.757,
+   "middle",
+   "main"
+  ],
+  [
+   "Luka Velji Lago",
+   16.8079,
+   42.7498,
+   "middle",
+   "water"
+  ],
+  [
+   "Ubli",
+   16.8257,
+   42.7428,
+   "start",
+   "name"
+  ],
+  [
+   "Fl R 2s",
+   16.8237,
+   42.7474,
+   "end",
+   "light"
+  ],
+  [
+   "Pasadur",
+   16.8245,
+   42.7654,
+   "start",
+   "name"
+  ],
+  [
+   "Prežba",
+   16.8079,
+   42.7694,
+   "middle",
+   "name"
+  ],
+  [
+   "Zaklopatica",
+   16.8759,
+   42.7694,
+   "middle",
+   "name"
+  ],
+  [
+   "Sektorenfeuer",
+   16.8133,
+   42.7525,
+   "middle",
+   "light"
+  ]
+ ]
+}

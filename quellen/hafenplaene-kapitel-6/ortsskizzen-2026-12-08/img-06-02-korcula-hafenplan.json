@@ -1,0 +1,133 @@
+{
+ "bbox": [
+  17.12,
+  42.914,
+  17.21,
+  42.968
+ ],
+ "title": "Korčula-Stadt und Lumbarda",
+ "line2": "Altstadthalbinsel mit Stadthafen West und Ost, ACI Marina, Lumbarda und Rt Ražnjić · Skizze, Norden oben, nicht zur Navigation",
+ "line3": "Kartendaten © OpenStreetMap-Mitwirkende (ODbL) · Seezeichen nach OpenSeaMap, abgerufen 08.12.2026",
+ "scale_sm": 0.5,
+ "labels": [
+  [
+   "Korčula",
+   17.128,
+   42.955,
+   "middle",
+   "main"
+  ],
+  [
+   "Altstadt",
+   17.133,
+   42.9655,
+   "middle",
+   "small"
+  ],
+  [
+   "Westhafen",
+   17.127,
+   42.9645,
+   "middle",
+   "water"
+  ],
+  [
+   "Osthafen",
+   17.1425,
+   42.9622,
+   "start",
+   "water"
+  ],
+  [
+   "ACI Marina",
+   17.1335,
+   42.9575,
+   "end",
+   "name"
+  ],
+  [
+   "Uvala Luka",
+   17.137,
+   42.9505,
+   "end",
+   "name"
+  ],
+  [
+   "Badija",
+   17.1604,
+   42.9543,
+   "middle",
+   "name"
+  ],
+  [
+   "Pelješki kanal",
+   17.16,
+   42.9655,
+   "middle",
+   "water"
+  ],
+  [
+   "Lumbarda",
+   17.168,
+   42.9205,
+   "middle",
+   "main"
+  ],
+  [
+   "Uvala Prvi Žal",
+   17.17221,
+   42.92695,
+   "middle",
+   "small"
+  ],
+  [
+   "Rt Ražnjić",
+   17.20233,
+   42.91844,
+   "start",
+   "small"
+  ],
+  [
+   "Fl R 2s",
+   17.1366,
+   42.9636,
+   "start",
+   "light"
+  ],
+  [
+   "Fl G 3s",
+   17.1378,
+   42.9604,
+   "start",
+   "light"
+  ],
+  [
+   "Fl G 4,5s",
+   17.1387,
+   42.9576,
+   "start",
+   "light"
+  ],
+  [
+   "Fl G 5s",
+   17.15017,
+   42.95631,
+   "end",
+   "light"
+  ],
+  [
+   "Fl R 5s",
+   17.1515,
+   42.9524,
+   "start",
+   "light"
+  ],
+  [
+   "Fl W 6s",
+   17.20253,
+   42.91648,
+   "start",
+   "light"
+  ]
+ ]
+}

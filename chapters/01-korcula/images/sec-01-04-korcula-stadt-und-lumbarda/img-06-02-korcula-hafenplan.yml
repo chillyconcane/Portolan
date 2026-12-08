@@ -1,15 +1,17 @@
 id: img-06-02-korcula-hafenplan
 section_id: sec-01-04-korcula-stadt-und-lumbarda
 file: img-06-02-korcula-hafenplan.png
-caption: Korčula, Altstadt und ACI Marina (Hafenplan, Stand 2026, nicht zur Navigation)
-alt: Hafenplan Korčula mit Altstadthalbinsel, ACI Marina, Uvala Luka und Leuchtfeuern am Pelješki kanal
-status: draft
-ai_generated: true
+caption: Korčula-Stadt und Lumbarda (Ortsskizze, Stand 2026, nicht zur Navigation)
+alt: Ortsskizze von Korčula-Stadt mit Altstadthalbinsel, West- und Osthafen, ACI Marina, Uvala Luka, Badija,
+  Lumbarda mit Uvala Prvi Žal und Rt Ražnjić
+status: approved
+ai_generated: false
 source: chat
 original_file: img-06-02-korcula-hafenplan.png
-original_sha256: 0eb4bf1bd4e9ac0bd9a8456a294784b11f5e96cb0c56d2d2fc194ad8c4d645dd
-run: run-001
-credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap
-width_px: 1860
-height_px: 1689
+original_sha256: a4e0d536f42a905417905410ff92305c7980b8c374c30b5b96aa4521f9a89efe
+run: run-002
+credit: Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Seezeichen nach OpenSeaMap; im Portolan-Ortsskizzen-Stil
+  neu gezeichnet
+width_px: 1784
+height_px: 1669
 width_pct: 100
