@@ -199,3 +199,12 @@ abrufe:
   inhalt: Auf Hinweis von Peter. Bootsmarktplatz mit Verkaufsanzeigen und Branchennachrichten; keine Hafen- oder Liegeplatzangaben
     zu Albanien gefunden.
   abschnitte: —
+- url: https://boatzip.com/worldwide-ports.php?country=2
+  quelle: —
+  ergebnis: gelesen
+  inhalt: 'Auf Hinweis von Peter (Einzelseite Himarë, id=53). Hafenverzeichnis mit allgemeinem Beschreibungstext, Telefon,
+    UKW-Kanal und Koordinaten je Hafen, ohne Tiefen, Liegeplatzzahlen oder Stand. Himarë: nur allgemeine Beschreibung,
+    UKW 16, Ortskoordinate. Marina Orikum: UKW 15 und 40.34031, 19.47255, passend zu Navily. Offensichtliche Fehler
+    im Verzeichnis (u. a. „Marina di Bajram Curri“ im Binnenland), daher nichts in den Lesetext übernommen; nur als
+    Bestätigung der Orikum-Position im Ortsregister vermerkt.'
+  abschnitte: 6.3, 8.3

@@ -1,4 +1,4 @@
-source_commit: 2ce42faca240e49c7a330a7e16e8027a732ab1b5
+source_commit: 7a66f0a4b4b38f1ddd811097f008527e5bffefb4
 note: Ergänzende maschinenlesbare Zuordnung von Buch-Orten zu Unterabschnitten (### im Manuskript); native Buch-Orte
   verweisen weiterhin auf Abschnitts-IDs. Keine Änderung der Programmschemata. OSM-Abgleich der Lücken erst im Korrekturlauf.
 links:

@@ -326,7 +326,7 @@ places:
     accuracy_unit: sm
     source: text
     note: 'Hafenverzeichnis Navily (Abruf 08.12.2026): 40°20''23"N, 19°28''24"E; Punkt: Marina; Betreiber veröffentlicht
-      keine Position'
+      keine Position; Verzeichnis boatzip.com nennt 40.34031, 19.47255 (passt)'
 - id: pl-kep-i-pasha-liman
   name: Kep i Pasha Liman
   kind: Kap
