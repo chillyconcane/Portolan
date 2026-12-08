@@ -9,10 +9,14 @@ befunde:
     16, widersprüchlich), Ortona (rund 150 Plätze, 2,2 m), Porto San Giorgio (rund 800 Plätze, UKW 14), Numana (Einlaufen
     von der Südmole, UKW 16, 1,8 m am Circolo Nautico), Cesenatico Onda Marina (UKW 11), Porto Garibaldi (180–300 Plätze,
     wechselnde Kanäle), Rimini (UKW 69). Im Lesetext jeweils als Angabe aus Hafenverzeichnissen gekennzeichnet; kein Eintrag
-    im Quellenverzeichnis. Betrifft 1.4, 3.2, 3.4, 5.3, 6.1, 8.4, 8.5, 9.3.'
-  richtung: Verzeichnisseiten (z. B. ADAC Skipper, Navily, my-sea als Verzeichnisangabe) einzeln lesen und als Quelle aufnehmen,
-    Betreiber oder Hafenamt anfragen, oder die Angaben streichen und nur die Lücke nennen.
-  status: offen
+    im Quellenverzeichnis. Betrifft 1.4, 3.2, 3.4, 5.3, 6.1, 8.4, 8.5, 9.3. Stand nach Nachrecherche: Nachrecherche 08.12.2026:
+    Verzeichnisseiten einzeln im Browser gelesen und als Quelle aufgenommen. ADAC Skipper: Termoli Marina di San Pietro, Ortona,
+    Porto San Giorgio, Fano Marina dei Cesari, Rimini, Cesenatico; Navily: Rodi Garganico, Numana, Porto Garibaldi Marina
+    degli Estensi. Im Lesetext als Verzeichnisangabe mit Quelle und Abrufdatum gekennzeichnet. Widersprüche offen benannt:
+    Rimini 640 Plätze/4,5 m (ADAC) gegen 622 Plätze/4 m (Betreiber), Termoli Kanal 16 (ADAC) gegen 13 (andere Verzeichnisse).
+    Betreiberangaben fehlen weiter (siehe b-002).'
+  richtung: Erledigt; Betreiberangaben im Korrekturlauf nachtragen, wo verfügbar (b-002).
+  status: erledigt
 - id: b-002
   abschnitt: sec-05-02-san-benedetto-del-tronto
   art: fakt
@@ -27,9 +31,10 @@ befunde:
   abschnitt: sec-01-04-peschici-und-rodi-garganico
   art: fakt
   schweregrad: mittel
-  befund: Pub. 131 (2025) gibt für Rodi Garganico dieselbe Position wie für Peschici (41°56'N, 15°53'E); Quellfehler, nicht
-    übernommen. Rodi als Positionslücke geführt; der alte Prüfmarker zur Rodi-Position ist damit nur teilweise erledigt.
-  richtung: Position aus aktueller Seekarte oder OSM im Korrekturlauf belegen.
+  befund: Pub. 131 (2025), 18.4, gibt für Peschici und Rodi Garganico dieselbe Position (41°56'N, 15°53'E). Navily setzt den
+    Porto turistico Rodi auf 41°55'56"N, 15°53'18"E (gelesen 08.12.2026); die Position gehört also zu Rodi, die Angabe bei
+    Peschici ist der Quellfehler. Rodi mit Position übernommen, Peschici als Positionslücke geführt (rund 6 sm E von Rodi).
+  richtung: Position Peschici aus aktueller Seekarte oder OSM im Korrekturlauf belegen.
   status: offen
 - id: b-004
   abschnitt: sec-02-03-palagruza
@@ -48,10 +53,13 @@ befunde:
     das Disciplinare 2026 des Parks sieht 26 Bojen im Kanal San Nicola–Cretaccio (Zone C) vor. Der Lesetext nennt beides und
     verweist an das Hafenamt. Zonenkarte (Allegato 1 des Disciplinare) nicht ausgewertet, daher Lage der Zonen A, B, C nicht
     im Text; Zuordnung Pianosa zu Zone A nur nach Angaben des Parks aus der Websuche. Fährhafen und Anlegestellen San Domino/San
-    Nicola offen (alter Prüfmarker).'
-  richtung: Ordinanza der Capitaneria di porto Manfredonia zu den Tremiti suchen und lesen; Zonenkarte des Disciplinare auswerten;
-    Anlegestellen und Fährverkehr belegen.
-  status: offen
+    Nicola offen (alter Prüfmarker). Stand nach Nachrecherche: Entscheidung Peter 08.12.2026: beide Versionen nennen. Der
+    Text nennt das Durchfahrtsverbot nach Pub. 131 und die Bojen im Kanal San Nicola–Cretaccio nach dem Disciplinare 2026,
+    jeweils mit Quelle, und benennt den Widerspruch offen, ohne ihn aufzulösen; Verweis an das Hafenamt Manfredonia bleibt.
+    Zonenkarte (Allegato 1) ausgewertet, Lage der Zone B eingetragen. Ordinanza Manfredonia zu den Tremiti nicht auffindbar.
+    Anlegestellen und Fährverkehr bleiben offen.'
+  richtung: 'Entschieden: beide Quellen nennen, Widerspruch offen lassen. Anlegestellen und Fährverkehr im Korrekturlauf belegen.'
+  status: entschieden
 - id: b-006
   abschnitt: sec-04-02-silvi-und-torre-di-cerrano
   art: fakt

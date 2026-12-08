@@ -63,18 +63,19 @@ places:
   kind: Ort
   sections:
   - sec-01-04-peschici-und-rodi-garganico
+- id: pl-rodi-garganico
+  name: Rodi Garganico
+  kind: Ort
+  sections:
+  - sec-01-04-peschici-und-rodi-garganico
   position:
     lat: 41.93333
     lon: 15.88333
     accuracy: 1
     accuracy_unit: sm
     source: text
-    note: 'NGA Pub. 131 (19. Aufl. 2025, berichtigt 05.07.2025) Abschn. 18.4, S. 437, PDF-S. 442: 41°56''N, 15°53''E'
-- id: pl-rodi-garganico
-  name: Rodi Garganico
-  kind: Ort
-  sections:
-  - sec-01-04-peschici-und-rodi-garganico
+    note: 'NGA Pub. 131 (19. Aufl. 2025, berichtigt 05.07.2025) Abschn. 18.4, PDF-S. 442; bestätigt durch Navily, Porto turistico
+      41°55''56"N, 15°53''18"E (Verzeichnisangabe, 08.12.2026): 41°56''N, 15°53''E'
 - id: pl-monte-d-elio
   name: Promontorio di Monte d'Elio
   kind: Kap

@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 131, 19. Aufl. 2025, berichtigt bis 05.07.2025 (PDF-Textebene, Abschn. 18.1–18.29, PDF-S. 441–456, elektronisch gelesen). Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11128, 11140. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-vom-gargano-bis-zum-po-delta-2026-12-08.yml. Keine Freigabe.
 
+**Nachrecherche 08.12.2026 (zweiter Durchgang):** Liegeplatzangaben aus Hafenverzeichnissen (ADAC Skipper bzw. Navily, im Browser gelesen am 08.12.2026) als Verzeichnisangabe mit Quelle eingetragen; siehe research/abrufe-2026-12-08.yml und Befund b-001.
+
 ## Manuskript
 
 ### Punta di Acquabella
@@ -43,7 +45,7 @@ Der kleine Hafen Ortona (42°21'N, 14°25'E) wird von zwei Molen gebildet. Den N
 
 ### Liegeplätze für Yachten
 
-Im Hafen gibt es Liegeplätze für Yachten und Fischer. Hafenverzeichnisse nennen rund 150 Plätze und 2,2 m Tiefe; eine Betreiberangabe war im Dezember 2026 nicht belegt.
+Im Hafen gibt es Liegeplätze für Yachten und Fischer. Man läuft von E zwischen den befeuerten Molenköpfen in den Handelshafen ein und hält dann nach SW zum Porto Turistico; die gebaggerte Fahrrinne ist betonnt. ADAC Skipper nennt 150 Liegeplätze für Yachten bis 20 m, höchstens 2,2 m Tiefgang und UKW-Kanal 9 (Verzeichnisangabe, gelesen am 08.12.2026). Eine Betreiberangabe war im Dezember 2026 nicht belegt.
 
 ### Gefahren
 

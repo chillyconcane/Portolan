@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 131, 19. Aufl. 2025, berichtigt bis 05.07.2025 (PDF-Textebene, Abschn. 18.1–18.29, PDF-S. 441–456, elektronisch gelesen). Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11340, 11344, 11348. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-vom-gargano-bis-zum-po-delta-2026-12-08.yml. Keine Freigabe.
 
+**Nachrecherche 08.12.2026 (zweiter Durchgang):** Liegeplatzangaben aus Hafenverzeichnissen (ADAC Skipper bzw. Navily, im Browser gelesen am 08.12.2026) als Verzeichnisangabe mit Quelle eingetragen; siehe research/abrufe-2026-12-08.yml und Befund b-001.
+
 ## Manuskript
 
 ### Bellaria
@@ -43,4 +45,4 @@ In der Einfahrt steht ein Hochwassersperrwerk, die Porte Vinciane. Die Durchfahr
 
 ### Liegeplätze und Ankern
 
-Hafenverzeichnisse nennen für die Onda Marina UKW-Kanal 11; eine Betreiberangabe war im Dezember 2026 nicht belegt. Kleine Fahrzeuge ankern vor dem Hafen, Schlick und Sand, guter Haltegrund.
+ADAC Skipper nennt für den Porto Turistico Cesenatico 280 Liegeplätze für Yachten bis 22 m und höchstens 2 m Tiefgang (Verzeichnisangabe, gelesen am 08.12.2026). Andere Hafenverzeichnisse nennen für die Onda Marina UKW-Kanal 11; eine Betreiberangabe war im Dezember 2026 nicht belegt. Kleine Fahrzeuge ankern vor dem Hafen, Schlick und Sand, guter Haltegrund.

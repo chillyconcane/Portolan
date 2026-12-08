@@ -233,3 +233,138 @@ references:
   note: Betreiberseite, undatiert; Platzzahl, Tiefe, Festmachhilfe, UKW, Kontakt.
   gw:
     kind: web
+- id: src-web-adac-san-pietro
+  type: webpage
+  title: Marina di San Pietro (Termoli)
+  author:
+  - literal: ADAC Skipper
+  URL: https://skipper.adac.de/marina/marina-di-san-pietro
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 388 Plätze, bis 30 m,
+    3,5 m, UKW 16, Wasserstandswechsel, Ansteuerung.'
+  gw:
+    kind: web
+- id: src-web-adac-ortona
+  type: webpage
+  title: Porto di Ortona
+  author:
+  - literal: ADAC Skipper
+  URL: https://skipper.adac.de/marina/porto-di-ortona
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 150 Plätze, bis 20 m,
+    2,2 m, UKW 9, Ansteuerung.'
+  gw:
+    kind: web
+- id: src-web-adac-porto-san-giorgio
+  type: webpage
+  title: Marina di Porto San Giorgio
+  author:
+  - literal: ADAC Skipper
+  URL: https://skipper.adac.de/marina/marina-di-porto-san-giorgio
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 824 Plätze, bis 50 m,
+    3 m, UKW 14, Ansteuerung.'
+  gw:
+    kind: web
+- id: src-web-adac-marina-dei-cesari
+  type: webpage
+  title: Marina dei Cesari (Fano)
+  author:
+  - literal: ADAC Skipper
+  URL: https://skipper.adac.de/marina/marina-dei-cesari
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 440 Plätze, 3,5 m, UKW
+    8, Ansteuerung.'
+  gw:
+    kind: web
+- id: src-web-adac-rimini
+  type: webpage
+  title: Marina di Rimini
+  author:
+  - literal: ADAC Skipper
+  URL: https://skipper.adac.de/marina/marina-di-rimini
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 640 Plätze, bis 43 m,
+    4,5 m, UKW 69, Ansteuerung; weicht von der Betreiberangabe ab (622 Plätze, 4 m).'
+  gw:
+    kind: web
+- id: src-web-adac-cesenatico
+  type: webpage
+  title: Porto Turistico di Cesenatico
+  author:
+  - literal: ADAC Skipper
+  URL: https://skipper.adac.de/marina/porto-turistico-di-cesenatico
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 280 Plätze, bis 22 m,
+    2 m; kein UKW-Kanal.'
+  gw:
+    kind: web
+- id: src-web-navily-rodi
+  type: webpage
+  title: Porto Turistico Rodi Garganico
+  author:
+  - literal: Navily
+  URL: https://www.navily.com/port/porto-turistico-di-rodi-garganico/899
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 310 Plätze, bis 45 m,
+    4 m, UKW 9, Position 41°55''56"N, 15°53''18"E.'
+  gw:
+    kind: web
+- id: src-web-navily-numana
+  type: webpage
+  title: Società Cooperativa Numanese (Numana)
+  author:
+  - literal: Navily
+  URL: https://www.navily.com/port/porto-di-numana/910
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 780 Plätze, bis 24 m,
+    1,6 m, Position 43°30''36"N, 13°37''30"E; kein UKW-Kanal.'
+  gw:
+    kind: web
+- id: src-web-navily-marina-degli-estensi
+  type: webpage
+  title: Marina degli Estensi (Porto Garibaldi)
+  author:
+  - literal: Navily
+  URL: https://www.navily.com/port/marina-degli-estensi/922
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 300 Plätze, bis 20 m,
+    4 m, Position 44°40''16"N, 12°14''03"E; kein UKW-Kanal.'
+  gw:
+    kind: web

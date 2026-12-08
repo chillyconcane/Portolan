@@ -1,4 +1,4 @@
-source_commit: e30109df38343bb2335dbc6c6c15435518e3da46
+source_commit: 3a12a34646899ecce909fa403a40028e3d95331d
 note: Ergänzende maschinenlesbare Zuordnung von Buch-Orten zu Unterabschnitten (### im Manuskript; heading null = Text vor
   der ersten Unterüberschrift); native Buch-Orte verweisen weiterhin auf Abschnitts-IDs. Keine Änderung der Programmschemata.
   OSM-Abgleich der Lücken erst im Korrekturlauf.
@@ -981,6 +981,12 @@ links:
   heading: Sperrwerk Cesenatico
   heading_ordinal: 3
   match: heading
+- place_id: pl-cesenatico
+  section_id: sec-08-05-bellaria-und-cesenatico
+  section_path: chapters/08-rimini-und-cervia/sections/05-bellaria-und-cesenatico.md
+  heading: Liegeplätze und Ankern
+  heading_ordinal: 4
+  match: text
 - place_id: pl-cervia
   section_id: sec-08-06-cervia
   section_path: chapters/08-rimini-und-cervia/sections/06-cervia.md
@@ -1080,9 +1086,9 @@ links:
 position_gaps:
 - place_id: pl-scoglio-di-porto-nuovo
   reason: Nur relative Lage im Text (1 sm NNW der Testa del Gargano).
-- place_id: pl-rodi-garganico
-  reason: Pub. 131 nennt dieselbe Position wie für Peschici (Quellfehler); nicht übernommen, Lage nur relativ (6 sm W von
-    Peschici).
+- place_id: pl-peschici
+  reason: Pub. 131 nennt für Peschici dieselbe Position wie für Rodi Garganico (41°56'N, 15°53'E); sie gehört nach Navily
+    (Verzeichnisangabe, 08.12.2026) zu Rodi. Quellfehler, nicht übernommen; Lage nur relativ (6 sm E von Rodi Garganico).
 - place_id: pl-monte-d-elio
   reason: Keine Position in Quelle oder Manuskript; Torre Mileto nur als Landmarke.
 - place_id: pl-lago-di-varano

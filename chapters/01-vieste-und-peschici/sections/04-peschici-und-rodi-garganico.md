@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 131, 19. Aufl. 2025, berichtigt bis 05.07.2025 (PDF-Textebene, Abschn. 18.1–18.29, PDF-S. 441–456, elektronisch gelesen). Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-vom-gargano-bis-zum-po-delta-2026-12-08.yml. Keine Freigabe.
 
+**Nachrecherche 08.12.2026 (zweiter Durchgang):** Liegeplatzangaben aus Hafenverzeichnissen (ADAC Skipper bzw. Navily, im Browser gelesen am 08.12.2026) als Verzeichnisangabe mit Quelle eingetragen; siehe research/abrufe-2026-12-08.yml und Befund b-001.
+
 ## Manuskript
 
 ### Peschici
@@ -35,6 +37,6 @@ Peschici, 8,5 sm WSW von Vieste, steht auf einem kahlen Vorgebirge, das wie eine
 
 ### Rodi Garganico
 
-Rodi Garganico liegt an einem Hang zwischen Zitrus- und Olivenhainen, mit einer auffälligen gelben Kirchenkuppel ganz im Westen. Eine 230 m lange Mole führt vom Ostteil der Stadt nach NE und schützt kleine Fahrzeuge. Etwa 0,5 sm nördlich des Molenkopfs ankert man auf 6 m; Ortskenntnis ist nötig.
+Rodi Garganico (41°56'N, 15°53'E) liegt an einem Hang zwischen Zitrus- und Olivenhainen, mit einer auffälligen gelben Kirchenkuppel ganz im Westen. Eine 230 m lange Mole führt vom Ostteil der Stadt nach NE und schützt kleine Fahrzeuge. Etwa 0,5 sm nördlich des Molenkopfs ankert man auf 6 m; Ortskenntnis ist nötig.
 
-Westlich davon liegt ein Porto turistico. Hafenverzeichnisse nennen rund 300 Liegeplätze für Yachten bis 45 m und UKW-Kanal 9; eine Betreiberseite mit aktuellen Daten war im Dezember 2026 nicht auffindbar. Vor dem Anlaufen telefonisch oder über das Hafenamt bestätigen lassen.
+Westlich davon liegt ein Porto turistico. Navily nennt 310 Liegeplätze für Yachten bis 45 m, höchstens 4 m Tiefgang und UKW-Kanal 9 (Verzeichnisangabe, gelesen am 08.12.2026); eine Betreiberseite mit aktuellen Daten war im Dezember 2026 nicht auffindbar. Vor dem Anlaufen telefonisch oder über das Hafenamt bestätigen lassen.

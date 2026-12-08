@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 131, 19. Aufl. 2025, berichtigt bis 05.07.2025 (PDF-Textebene, Abschn. 18.1–18.29, PDF-S. 441–456, elektronisch gelesen). Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11324, 11328, 11332. Marina di Rimini nach der Betreiberseite, am 08.12.2026 gelesen. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-vom-gargano-bis-zum-po-delta-2026-12-08.yml. Keine Freigabe.
 
+**Nachrecherche 08.12.2026 (zweiter Durchgang):** Liegeplatzangaben aus Hafenverzeichnissen (ADAC Skipper bzw. Navily, im Browser gelesen am 08.12.2026) als Verzeichnisangabe mit Quelle eingetragen; siehe research/abrufe-2026-12-08.yml und Befund b-001.
+
 ## Manuskript
 
 ### Porto di Rimini
@@ -39,7 +41,7 @@ Das Feuer Rimini steht auf einem 25 m hohen weißen Turm an der Ostseite: Fl.(3)
 
 ### Marina di Rimini
 
-Die Marina di Rimini (44°04,64'N, 12°34,40'E) erreicht man durch den alten Kanalhafen. Nach Betreiberangaben hat sie 622 Liegeplätze für Yachten bis 45 m Länge und 9 m Breite und 4 m Wassertiefe bei mittlerem Wasserstand; der mittlere Tidenhub beträgt etwa 63 cm. Tel. +39 0541 29488. Einen UKW-Kanal nennt der Betreiber nicht; Hafenverzeichnisse geben Kanal 69 an.
+Die Marina di Rimini (44°04,64'N, 12°34,40'E) erreicht man durch den alten Kanalhafen. Nach Betreiberangaben hat sie 622 Liegeplätze für Yachten bis 45 m Länge und 9 m Breite und 4 m Wassertiefe bei mittlerem Wasserstand; der mittlere Tidenhub beträgt etwa 63 cm. Tel. +39 0541 29488. Einen UKW-Kanal nennt der Betreiber nicht. ADAC Skipper gibt UKW-Kanal 69, 640 Liegeplätze und höchstens 4,5 m Tiefgang an (Verzeichnisangabe, gelesen am 08.12.2026); bei Abweichungen gilt die Betreiberangabe. Man läuft von N in die Mündung des Marecchia ein, passiert die Fähranleger und findet die Marina an Steuerbord. Die Zufahrt kann versanden; nördlich des Hafens liegt eine Untiefe.
 
 ### Ankern
 

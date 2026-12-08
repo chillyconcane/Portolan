@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 131, 19. Aufl. 2025, berichtigt bis 05.07.2025 (PDF-Textebene, Abschn. 18.1–18.29, PDF-S. 441–456, elektronisch gelesen). Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11400, 11404, 11408. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-vom-gargano-bis-zum-po-delta-2026-12-08.yml. Keine Freigabe.
 
+**Nachrecherche 08.12.2026 (zweiter Durchgang):** Liegeplatzangaben aus Hafenverzeichnissen (ADAC Skipper bzw. Navily, im Browser gelesen am 08.12.2026) als Verzeichnisangabe mit Quelle eingetragen; siehe research/abrufe-2026-12-08.yml und Befund b-001.
+
 ## Manuskript
 
 ### Hafen und Zufahrt
@@ -39,7 +41,7 @@ Das Feuer Porto Garibaldi steht auf einem weißen runden Turm auf einem zweistö
 
 ### Liegeplätze
 
-Hafenverzeichnisse nennen 180 bis 300 Plätze und wechselnde UKW-Kanäle; eine Betreiberangabe war im Dezember 2026 nicht belegt.
+Am Südufer des Kanals liegt die Marina degli Estensi. Navily nennt 300 Liegeplätze für Yachten bis 20 m und höchstens 4 m Tiefgang (Verzeichnisangabe, gelesen am 08.12.2026); nach Erfahrungsberichten wird die äußere Einfahrt bei Niedrigwasser sehr flach. Einen UKW-Kanal nennen die Verzeichnisse nicht einheitlich; eine Betreiberangabe war im Dezember 2026 nicht belegt.
 
 ### Ankern und Sperrgebiet
 

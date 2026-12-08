@@ -6,7 +6,7 @@ hinweis: Erreichbarkeit und Abruf belegen keinen fachlichen Gültigkeitsstand; u
   Telefonnummern stehen im Lesetext nur als Funktionsnummern der Betreiber.
 websuche_nur_hinweis: Angaben, die nur aus Suchergebnissen von Hafenverzeichnissen stammen (Rodi Garganico, Termoli, Ortona,
   Porto San Giorgio, Numana, Cesenatico, Porto Garibaldi, UKW Rimini), sind im Lesetext als Angaben aus Hafenverzeichnissen
-  gekennzeichnet; die Verzeichnisseiten wurden nicht einzeln gelesen (Befund b-001).
+  gekennzeichnet. Im zweiten Durchgang (08.12.2026) die Verzeichnisseiten bei ADAC Skipper und Navily einzeln gelesen und als Verzeichnisangabe mit Quelle eingetragen (Befund b-001 erledigt).
 abrufe:
 - url: https://marinedi.com/marina-di-vieste/
   quelle: src-web-marinedi-vieste
@@ -87,3 +87,51 @@ abrufe:
     Seiten 3–6 als Bild gelesen: Art. 4 (Zonen B, C, D mit Eckpunkten WGS 84), Art. 5 (zulässige Tätigkeiten, Geschwindigkeiten
     5/10 kn, Umweltanforderungen an Boote). D.M. 11/2017 nicht gelesen.'
   abschnitte: '4.2'
+- url: https://skipper.adac.de/marina/marina-di-san-pietro
+  quelle: src-web-adac-san-pietro
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche zweiter Durchgang: 388 Plätze, bis 30 m, 3,5 m, UKW 16, Wasserstandswechsel, Ansteuerung.'
+  abschnitte: '3.2'
+- url: https://skipper.adac.de/marina/porto-di-ortona
+  quelle: src-web-adac-ortona
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche zweiter Durchgang: 150 Plätze, bis 20 m, 2,2 m, UKW 9, Ansteuerung.'
+  abschnitte: '3.4'
+- url: https://skipper.adac.de/marina/marina-di-porto-san-giorgio
+  quelle: src-web-adac-porto-san-giorgio
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche zweiter Durchgang: 824 Plätze, bis 50 m, 3 m, UKW 14, Ansteuerung.'
+  abschnitte: '5.3'
+- url: https://skipper.adac.de/marina/marina-dei-cesari
+  quelle: src-web-adac-marina-dei-cesari
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche zweiter Durchgang: 440 Plätze, 3,5 m, UKW 8, Ansteuerung.'
+  abschnitte: '7.3'
+- url: https://skipper.adac.de/marina/marina-di-rimini
+  quelle: src-web-adac-rimini
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche zweiter Durchgang: 640 Plätze, bis 43 m, 4,5 m, UKW 69, Ansteuerung; weicht von
+    der Betreiberangabe ab (622 Plätze, 4 m).'
+  abschnitte: '8.4'
+- url: https://skipper.adac.de/marina/porto-turistico-di-cesenatico
+  quelle: src-web-adac-cesenatico
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche zweiter Durchgang: 280 Plätze, bis 22 m, 2 m; kein UKW-Kanal.'
+  abschnitte: '8.5'
+- url: https://www.navily.com/port/porto-turistico-di-rodi-garganico/899
+  quelle: src-web-navily-rodi
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche zweiter Durchgang: 310 Plätze, bis 45 m, 4 m, UKW 9, Position 41°55''56"N, 15°53''18"E.'
+  abschnitte: '1.4'
+- url: https://www.navily.com/port/porto-di-numana/910
+  quelle: src-web-navily-numana
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche zweiter Durchgang: 780 Plätze, bis 24 m, 1,6 m, Position 43°30''36"N, 13°37''30"E;
+    kein UKW-Kanal.'
+  abschnitte: '6.1'
+- url: https://www.navily.com/port/marina-degli-estensi/922
+  quelle: src-web-navily-marina-degli-estensi
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche zweiter Durchgang: 300 Plätze, bis 20 m, 4 m, Position 44°40''16"N, 12°14''03"E;
+    kein UKW-Kanal.'
+  abschnitte: '9.3'

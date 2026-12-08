@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 131, 19. Aufl. 2025, berichtigt bis 05.07.2025 (PDF-Textebene, Abschn. 18.1–18.29, PDF-S. 441–456, elektronisch gelesen). Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11080, 11084, 11092. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-vom-gargano-bis-zum-po-delta-2026-12-08.yml. Keine Freigabe.
 
+**Nachrecherche 08.12.2026 (zweiter Durchgang):** Liegeplatzangaben aus Hafenverzeichnissen (ADAC Skipper bzw. Navily, im Browser gelesen am 08.12.2026) als Verzeichnisangabe mit Quelle eingetragen; siehe research/abrufe-2026-12-08.yml und Befund b-001.
+
 ## Manuskript
 
 ### Halbinsel und Feuer
@@ -39,7 +41,7 @@ Der kleine Hafen östlich der Halbinsel wird von zwei Molen gebildet, in der Ein
 
 ### Liegeplätze für Yachten
 
-Im Hafen liegt die Marina di San Pietro. Hafenverzeichnisse nennen 250 bis 300 Plätze und UKW-Kanal 13 oder 16; eine Betreiberseite mit aktuellen Daten war im Dezember 2026 nicht belegt. Platz und Kanal vor dem Anlaufen bestätigen lassen.
+Im Hafen liegt die Marina di San Pietro, im Becken südwestlich von Fähr- und Industriehafen; man läuft von SE ein. ADAC Skipper nennt 388 Liegeplätze für Yachten bis 30 m, höchstens 3,5 m Tiefgang, UKW-Kanal 16 und einen Wasserstandswechsel bis 1 m (Verzeichnisangabe, gelesen am 08.12.2026). Andere Hafenverzeichnisse geben weniger Plätze und Kanal 13 an; eine Betreiberseite mit aktuellen Daten war im Dezember 2026 nicht belegt. Platz und Kanal vor dem Anlaufen bestätigen lassen.
 
 ### Gefahren
 

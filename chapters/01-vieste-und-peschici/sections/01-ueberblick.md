@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 131, 19. Aufl. 2025, berichtigt bis 05.07.2025 (PDF-Textebene, Abschn. 18.1–18.29, PDF-S. 441–456, elektronisch gelesen). Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-vom-gargano-bis-zum-po-delta-2026-12-08.yml. Keine Freigabe.
 
+**Nachrecherche 08.12.2026 (zweiter Durchgang):** Liegeplatzangaben aus Hafenverzeichnissen (ADAC Skipper bzw. Navily, im Browser gelesen am 08.12.2026) als Verzeichnisangabe mit Quelle eingetragen; siehe research/abrufe-2026-12-08.yml und Befund b-001.
+
 ## Manuskript
 
 ### Gebrauch und Redaktionsstand
@@ -37,7 +39,7 @@ Der Band beschreibt die italienische Adriaküste von der Testa del Gargano nach 
 
 Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
 
-Feuer sind nach dem Leuchtfeuerverzeichnis der NGA (Pub. 113, Ausgabe November 2025) angegeben, mit Kennung, Feuerhöhe und Tragweite. Liegeplatzzahlen, Tiefen und UKW-Kanäle der Marinas stammen, wo nicht anders vermerkt, von den Betreiberseiten mit Stand Dezember 2026. Angaben, die nur in Hafenverzeichnissen oder älteren Handbüchern stehen, sind als solche gekennzeichnet; sie vor dem Anlaufen beim Betreiber oder beim Hafenamt (Ufficio Circondariale Marittimo) bestätigen lassen.
+Feuer sind nach dem Leuchtfeuerverzeichnis der NGA (Pub. 113, Ausgabe November 2025) angegeben, mit Kennung, Feuerhöhe und Tragweite. Liegeplatzzahlen, Tiefen und UKW-Kanäle der Marinas stammen, wo nicht anders vermerkt, von den Betreiberseiten mit Stand Dezember 2026. Angaben aus Hafenverzeichnissen (ADAC Skipper, Navily) sind als Verzeichnisangabe mit Abrufdatum gekennzeichnet, Angaben aus älteren Handbüchern ebenfalls; sie vor dem Anlaufen beim Betreiber oder beim Hafenamt (Ufficio Circondariale Marittimo) bestätigen lassen.
 
 ### Steilküste des Gargano
 

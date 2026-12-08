@@ -27,11 +27,13 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 131, 19. Aufl. 2025, berichtigt bis 05.07.2025 (PDF-Textebene, Abschn. 18.1–18.29, PDF-S. 441–456, elektronisch gelesen). Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-vom-gargano-bis-zum-po-delta-2026-12-08.yml. Keine Freigabe.
 
+**Nachrecherche 08.12.2026 (zweiter Durchgang):** Liegeplatzangaben aus Hafenverzeichnissen (ADAC Skipper bzw. Navily, im Browser gelesen am 08.12.2026) als Verzeichnisangabe mit Quelle eingetragen; siehe research/abrufe-2026-12-08.yml und Befund b-001.
+
 ## Manuskript
 
 ### Numana
 
-Zwischen Porto Recanati und Numana fällt das breite Tal des Musone zum Meer ab. Das Dorf Numana, 2,1 sm südlich von Punta Mezzaluna, wird von einer Landspitze mit einem Turm wie ein einzelner Bogen geteilt. Hier liegt ein kleiner Hafen für Sportboote. Nach Hafenverzeichnissen läuft man von der Südmole her ein, der Hafen hört UKW-Kanal 16, und am Steg des Circolo Nautico sind für Gäste etwa 1,8 m Tiefgang möglich. Eine Betreiberangabe war im Dezember 2026 nicht belegt.
+Zwischen Porto Recanati und Numana fällt das breite Tal des Musone zum Meer ab. Das Dorf Numana, 2,1 sm südlich von Punta Mezzaluna, wird von einer Landspitze mit einem Turm wie ein einzelner Bogen geteilt. Hier liegt ein kleiner Hafen für Sportboote. Nach Hafenverzeichnissen läuft man von der Südmole her ein, und der Hafen hört UKW-Kanal 16. Navily nennt für die Marina der Società Cooperativa Numanese 780 Liegeplätze für Yachten bis 24 m und höchstens 1,6 m Tiefgang (Verzeichnisangabe, gelesen am 08.12.2026); Gastplätze sind nach Erfahrungsberichten knapp. Eine Betreiberangabe war im Dezember 2026 nicht belegt.
 
 ### Punta Mezzaluna und Monte Conero
 
