@@ -1,484 +1,4 @@
 references:
-- id: src-book-pub131-2011
-  type: book
-  title: Sailing Directions (Enroute) Western Mediterranean, Pub. 131, 15. Auflage
-  author:
-  - literal: National Geospatial-Intelligence Agency
-  issued:
-    date-parts:
-    - - 2011
-  publisher: National Geospatial-Intelligence Agency
-  publisher-place: Springfield, VA
-  gw:
-    kind: book
-    version_date: '2011-06-04'
-    license: gemeinfrei (US-Regierungswerk, 17 U.S.C. § 105)
-- id: src-book-pub113-2011
-  type: book
-  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea, Black Sea and Azovskoye More'
-  author:
-  - literal: National Geospatial-Intelligence Agency
-  issued:
-    date-parts:
-    - - 2011
-  publisher: National Geospatial-Intelligence Agency
-  publisher-place: Springfield, VA
-  gw:
-    kind: book
-    license: gemeinfrei (US-Regierungswerk, 17 U.S.C. § 105)
-- id: src-article-davenia-servizio-fari-2023
-  type: article
-  title: 'Sicurezza della navigazione: il servizio fari nazionale'
-  author:
-  - literal: Antonello D'Avenia
-  issued:
-    date-parts:
-    - - 2023
-  URL: https://www.difesa.it/assets/allegati/48167/05_sicurezza_della_navigazione_il_servizio_fari_nazionale__antonello_d_avenia.pdf
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: article
-- id: src-article-ursella-gacic-2001
-  type: article-journal
-  title: Use of the Acoustic Doppler Current Profiler (ADCP) in the study of the circulation of the Adriatic Sea
-  author:
-  - literal: L. Ursella; M. Gačić
-  issued:
-    date-parts:
-    - - 2001
-  URL: https://angeo.copernicus.org/articles/19/1183/2001/angeo-19-1183-2001.pdf
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: article
-- id: src-article-ursella-poulain-signell-2007
-  type: article-journal
-  title: 'Surface drifter derived circulation in the northern and middle Adriatic Sea: Response to wind regime and season'
-  author:
-  - literal: L. Ursella; P.-M. Poulain; R. P. Signell
-  issued:
-    date-parts:
-    - - 2007
-  URL: https://www.usgs.gov/publications/surface-drifter-derived-circulation-northern-and-middle-adriatic-sea-response-wind
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: article
-- id: src-doc-capitaneria-molfetta-2024
-  type: document
-  title: 'Ordinanza: Brillamento di ordigni bellici al largo di Molfetta'
-  author:
-  - literal: Capitaneria di porto Molfetta
-  issued:
-    date-parts:
-    - - 2024
-  URL: https://ilfattodimolfetta.it/wp-content/uploads/capitaneriadiporto070524.pdf
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: decree
-    license: amtliches Werk (Art. 5 L. 633/1941)
-    attribution: Capitaneria di porto Molfetta
-    version_date: '2024-05-02'
-- id: src-doc-iim-premessa-2024
-  type: document
-  title: Avvisi ai naviganti, Premessa, Fascicolo 1/2024
-  author:
-  - family: Marina Militare
-    given: Istituto Idrografico
-  issued:
-    date-parts:
-    - - 2024
-  URL: https://www.marina.difesa.it/noi-siamo-la-marina/pilastro-logistico/scientifici/idrografico/Documents/idrografico/2024/Premessa%202024_01.pdf
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
-- id: src-doc-imo-msc78-routeing
-  type: document
-  title: 'MSC 78/26/Add.2, Annex 21: New and amended traffic separation schemes'
-  author:
-  - literal: International Maritime Organization
-  issued:
-    date-parts:
-    - - 2004
-  URL: https://www.navcen.uscg.gov/sites/default/files/pdf/marcomms/imo/msc_resolutions/MSC160(78).pdf
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: norm
-    license: amtliches Dokument der IMO, zitiert
-    attribution: International Maritime Organization
-    version_date: '2004-05-20'
-- id: src-web-arpae-piattaforme-2023
-  type: webpage
-  title: Piattaforme attive, agg. 2023
-  author:
-  - literal: ARPAE Emilia-Romagna
-  issued:
-    date-parts:
-    - - 2025
-  URL: https://dati.arpae.it/dataset/arpa_mare_infrastrutture_piattaforme_attive_e23
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
-- id: src-web-fattoquotidiano-mose-2020
-  type: webpage
-  title: Il dilemma di Venezia, quando il Mose è attivo il commercio navale resta bloccato per ore
-  author:
-  - literal: Il Fatto Quotidiano
-  issued:
-    date-parts:
-    - - 2020
-  URL: https://www.ilfattoquotidiano.it/2020/10/28/il-dilemma-di-venezia-quando-il-mose-e-attivo-il-commercio-navale-resta-bloccato-per-ore-la-soluzione-ce-gia-ma-e-ferma-da-errori-e-ritardi/5980183/
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 1
-  gw:
-    kind: web
-- id: src-web-ibiblio-lighthouses-puglia-2024
-  type: webpage
-  title: 'Lighthouses of Italy: Southern Puglia (Apulia)'
-  author:
-  - family: Russ Rowlett
-    given: The Lighthouse Directory
-  issued:
-    date-parts:
-    - - 2024
-  URL: https://www.ibiblio.org/lighthouse/itase2.htm
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
-- id: src-web-iim-avvisi-2026
-  type: webpage
-  title: Avvisi ai naviganti 2026, Fascicolo 15
-  author:
-  - family: Marina Militare
-    given: Istituto Idrografico
-  issued:
-    date-parts:
-    - - 2026
-  URL: https://www.marina.difesa.it/noi-siamo-la-marina/pilastro-logistico/scientifici/idrografico/Documents/idrografico/2026/fascicolo/15_26.pdf
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 1
-  gw:
-    kind: web
-- id: src-web-iz0kba-vhf-2026
-  type: webpage
-  title: Frequenze nautiche VHF
-  author:
-  - literal: iz0kba
-  issued:
-    date-parts:
-    - - 2026
-  URL: https://www.iz0kba.it/frequenze-nautiche-vhf/
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
-- id: src-web-mailasail-navtex-2022
-  type: webpage
-  title: European and Mediterranean Navtex Schedules
-  author:
-  - literal: mailasail
-  issued:
-    date-parts:
-    - - 2022
-  URL: https://weather.mailasail.com/Franks-Weather/European-And-Mediterranean-Navtex-Schedules
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 1
-  gw:
-    kind: web
-- id: src-web-mareonline-tassa-2012
-  type: webpage
-  title: Tassa sulle barche, si cambia
-  author:
-  - literal: MareOnLine
-  issued:
-    date-parts:
-    - - 2012
-  URL: https://www.mareonline.it/tassa-sulle-barche-si-cambia-obiettivo-evitare-la-fuga-dai-porti-italiani/
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
-- id: src-web-meteogiornale-settembre-2026
-  type: webpage
-  title: 'Mare bollente a settembre: temporali e grandine più violenti'
-  author:
-  - literal: Piero Luciani (MeteoGiornale)
-  issued:
-    date-parts:
-    - - 2026
-  URL: https://www.meteogiornale.it/2026/08/wiki-meteo/mare-bollente-a-settembre-temporali-e-grandine-piu-violenti/
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
-- id: src-web-meteoweb-adriatico-2025
-  type: webpage
-  title: 'Meteo, focus sull''Adriatico: grandine, downburst e trombe marine'
-  author:
-  - literal: Angelo Ruggieri (MeteoWeb)
-  issued:
-    date-parts:
-    - - 2025
-  URL: https://www.meteoweb.eu/2025/08/meteo-focus-adriatico-grandine-downburst-romagna-abruzzo/1001823965/
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
-- id: src-web-mit-1530
-  type: webpage
-  title: 1530 – Emergenza in mare
-  author:
-  - literal: Ministero delle Infrastrutture e dei Trasporti
-  issued:
-    date-parts:
-    - - 2016
-  URL: https://www.mit.gov.it/index.php/come-fare-per/sicurezza/sicurezza-mare/1530-emergenza-mare
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
-- id: src-web-noonsite-italy-clearance-2025
-  type: webpage
-  title: 'Italy: Clearance'
-  author:
-  - literal: noonsite
-  issued:
-    date-parts:
-    - - 2025
-  URL: https://v2.noonsite.com/place/italy/view/clearance
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
-- id: src-web-noonsite-italy-restrictions-2024
-  type: webpage
-  title: 'Italy: Restrictions'
-  author:
-  - literal: noonsite
-  issued:
-    date-parts:
-    - - 2024
-  URL: https://v2.noonsite.com/place/italy/view/restrictions
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
-- id: src-web-parcogargano-tremiti-2026
-  type: webpage
-  title: Disciplinare Area Marina Protetta Isole Tremiti 2026
-  author:
-  - literal: Ente Parco Nazionale del Gargano
-  issued:
-    date-parts:
-    - - 2026
-  URL: https://www.parcogargano.it/wp-content/uploads/2026/04/DISCIPLINARE-TREMITI-2026_def.pdf
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 1
-  gw:
-    kind: web
-- id: src-web-rya-italy-2025
-  type: webpage
-  title: 'Italy: country specific advice'
-  author:
-  - literal: Royal Yachting Association
-  issued:
-    date-parts:
-    - - 2025
-  URL: https://www.rya.org.uk/boating-abroad/country-specific-advice/italy/
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
-- id: src-web-venezia-centro-maree-2026
-  type: webpage
-  title: Centro Previsioni e Segnalazioni Maree
-  author:
-  - literal: Comune di Venezia
-  issued:
-    date-parts:
-    - - 2026
-  URL: https://www.comune.venezia.it/it/content/centro-previsioni-e-segnalazioni-maree
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
-- id: src-web-venezia-tavolo-tecnico-2024
-  type: webpage
-  title: 'Centro Previsioni e Segnalazioni Maree: Tavolo tecnico 3.10.2024'
-  author:
-  - literal: Comune di Venezia
-  issued:
-    date-parts:
-    - - 2024
-  URL: https://comune.venezia.it/sites/comune.venezia.it/files/documenti/Centro_Maree/Tavolo_tecnico_20241003.pdf
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 1
-  gw:
-    kind: web
-- id: src-web-wikipedia-mattanza
-  type: webpage
-  title: Mattanza
-  author:
-  - literal: Wikipedia
-  URL: https://en.wikipedia.org/wiki/Mattanza
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
-- id: src-web-iim-carte-nautiche
-  type: webpage
-  title: Nautical Charts; Electronic Navigational Charts
-  author:
-  - family: Marina Militare
-    given: Istituto Idrografico
-  URL: https://www.marina.difesa.it/noi-siamo-la-marina/pilastro-logistico/scientifici/idrografico/Pagine/NauticalCharts.aspx
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
-- id: src-web-meteoam-meteomar
-  type: webpage
-  title: Meteomar; Avviso di burrasca
-  author:
-  - literal: Aeronautica Militare
-  URL: https://www.meteoam.it/it/meteomar
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
-- id: src-web-predictwind-taranto
-  type: webpage
-  title: Porto di Taranto
-  author:
-  - literal: PredictWind
-  URL: https://www.predictwind.com/marinas/italy/apulia/porto-di-taranto
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
-- id: src-web-wikipedia-leuca-lighthouse
-  type: webpage
-  title: Capo Santa Maria di Leuca Lighthouse
-  author:
-  - literal: Wikipedia
-  URL: https://en.wikipedia.org/wiki/Capo_Santa_Maria_di_Leuca_Lighthouse
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
-- id: src-web-wikipedia-mpa-italy
-  type: webpage
-  title: List of Marine Protected Areas of Italy
-  author:
-  - literal: Wikipedia
-  URL: https://en.wikipedia.org/wiki/List_of_Marine_Protected_Areas_of_Italy
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 3
-  gw:
-    kind: web
-- id: src-web-wikipedia-navtex
-  type: webpage
-  title: List of Navtex stations
-  author:
-  - literal: Wikipedia
-  URL: https://en.wikipedia.org/wiki/List_of_Navtex_stations
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 1
-  gw:
-    kind: web
 - id: src-nga-pub131-2025
   type: book
   title: Sailing Directions (Enroute) Western Mediterranean, Pub. 131
@@ -491,7 +11,450 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Sektor 18 (Abschn. 18.1–18.29, S. 436–451, PDF-S.
+    441–456) am 8. Dezember 2026 elektronisch gelesen (SHA-256 beginnt mit ab23256a8149).
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub113-2025-11
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea,
+    Black Sea and Azovskoye More'
+  author: &id001
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+      - 11
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/Publications/NGALOL
+  note: Ausgabe November 2025; Feuer Nr. 11036 bis 11408 am 8. Dezember 2026 elektronisch abgeglichen (SHA-256 beginnt mit
+    90816c796bb5).
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub113-2011
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea,
+    Black Sea and Azovskoye More'
+  author: *id001
+  issued:
+    date-parts:
+    - - 2011
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Bethesda, Maryland
+  URL: https://msi.nga.mil/Publications/NGALOL
+  note: Ausgabe 2011; nur als Vergleichsstand zur Ausgabe November 2025 (Feuer Nr. 11036 bis 11408), keine Angabe im Lesetext.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-parcogargano-tremiti-2026
+  type: legislation
+  title: Disciplinare provvisorio delle attività consentite nell’Area Marina Protetta „Isole Tremiti“, annualità 2026
+  authority: Ente Parco Nazionale del Gargano
+  issued:
+    date-parts:
+    - - 2026
+      - 4
+  URL: https://www.parcogargano.it/wp-content/uploads/2026/04/DISCIPLINARE-TREMITI-2026_def.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Genehmigt mit Deliberazione Commissariale Nr. 4 vom 31.03.2026, ergänzt durch Nr. 5 vom 20.04.2026. Art. 11–13 am
+    8. Dezember 2026 gelesen (SHA-256 beginnt mit c0189c0b98f0); Zonenkarte nicht ausgewertet.
+  gw:
+    kind: norm
+    license: Amtliches Werk
+    show_url: true
+    attribution: 'Quelle: Ente Parco Nazionale del Gargano'
+    version_date: '2026-04-20'
+- id: src-doc-dm218-2009-cerrano
+  type: legislation
+  title: 'Decreto ministeriale 28 luglio 2009, n. 218: Regolamento recante la disciplina delle attività consentite nelle diverse
+    zone dell’area marina protetta „Torre del Cerrano“'
+  authority: Ministero dell’Ambiente e della Tutela del Territorio e del Mare
+  issued:
+    date-parts:
+    - - 2009
+      - 7
+      - 28
+  URL: https://www.torredelcerrano.it/docs/dm_28_07_2009_torre_cerrano.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Gazzetta Ufficiale, Serie generale Nr. 80 vom 07.04.2010. Art. 4 und 5 am 8. Dezember 2026 gelesen (Bild-PDF, SHA-256
+    beginnt mit 3c954ea74b6a).
+  gw:
+    kind: norm
+    license: Amtliches Werk der Italienischen Republik
+    show_url: true
+    attribution: 'Quelle: Gazzetta Ufficiale della Repubblica Italiana'
+    version_date: '2010-04-07'
+- id: src-web-torredelcerrano-zonazione
+  type: webpage
+  title: Delimitazione e Zonazione AMP
+  author:
+  - literal: Consorzio di Gestione Area Marina Protetta Torre del Cerrano
+  URL: https://www.torredelcerrano.it/delimitazione-e-zonazione-amp
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Undatierte Seite; Rechtsgrundlagen, Ord. 2/2013 der Capitaneria di Porto zum angrenzenden Gebiet, Kontakt.
+  gw:
+    kind: web
+- id: src-doc-capitaneria-manfredonia-2014
+  type: legislation
+  title: 'Ordinanze n. 12/2014 und n. 15/2014: Costoni a picco sul mare con pericolo di frana (Monte Sant’Angelo)'
+  authority: Capitaneria di porto di Manfredonia
+  issued:
+    date-parts:
+    - - 2014
+      - 5
+      - 29
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Ord. 12/2014 vom 29.05.2014, geändert durch Ord. 15/2014 vom 11.07.2014; Art. 1 am 8. Dezember 2026 in der Nachrecherche
+    gelesen (Ordinanzen-Portal der Guardia Costiera).
+  gw:
+    kind: norm
+    license: Amtliches Werk der Italienischen Republik
+    attribution: 'Quelle: Capitaneria di porto di Manfredonia (Guardia Costiera)'
+    version_date: '2014-07-11'
+- id: src-doc-capitaneria-ortona-2024
+  type: legislation
+  title: 'Ordinanza n. 62/2024: Interdizione di specchi acquei antistanti tratti di costa a rischio frana'
+  authority: Capitaneria di porto di Ortona
+  issued:
+    date-parts:
+    - - 2024
+      - 5
+      - 28
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Nur als Fundstelle im Ordinanzen-Portal der Guardia Costiera belegt; Inhalt nicht im Einzelnen gelesen.
+  gw:
+    kind: norm
+    license: Amtliches Werk der Italienischen Republik
+    attribution: 'Quelle: Capitaneria di porto di Ortona (Guardia Costiera)'
+    version_date: '2024-05-28'
+- id: src-web-marinedi-vieste
+  type: webpage
+  title: Marina di Vieste
+  author:
+  - literal: Marinedi
+  URL: https://marinedi.com/marina-di-vieste/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Betreiberseite, undatiert; Position, Platzzahl, Tiefe, UKW, Kontakt.
+  gw:
+    kind: web
+- id: src-web-marinape
+  type: webpage
+  title: Marina di Pescara – Il porto
+  author:
+  - literal: Marina di Pescara
+  URL: https://www.marinape.com/il-porto/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Betreiberseite, undatiert; Platzzahl, UKW, Position, Kontakt. Keine Tiefen.
+  gw:
+    kind: web
+- id: src-web-marinadorica
+  type: webpage
+  title: Marina Dorica – Characteristics
+  author:
+  - literal: Marina Dorica
+  URL: https://www.marinadorica.it/en/characteristics/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Betreiberseite, undatiert; Position, Tiefen, Ansteuerung, UKW, Platzzahl, Kontakt.
+  gw:
+    kind: web
+- id: src-web-marinadeicesari
+  type: webpage
+  title: Marina dei Cesari
+  author:
+  - literal: Marina dei Cesari
+  URL: https://marinadeicesari.it/il-marina/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Betreiberseite, undatiert; Leistungen und Kontakt. Keine technischen Daten.
+  gw:
+    kind: web
+- id: src-web-marinadirimini
+  type: webpage
+  title: Marina di Rimini
+  author:
+  - literal: Marina di Rimini
+  URL: https://www.marinadirimini.com/marina-di-rimini/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Betreiberseite, undatiert; Platzzahl, Größen, Tiefe, Tidenhub, Position, Kontakt. Kein UKW-Kanal.
+  gw:
+    kind: web
+- id: src-web-marinara
+  type: webpage
+  title: Marinara – Marina di Ravenna
+  author:
+  - literal: Marinara
+  URL: https://www.marinara.it/it/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Betreiberseite, undatiert; Platzzahl, Tiefe, Festmachhilfe, UKW, Kontakt.
+  gw:
+    kind: web
+- id: src-web-adac-san-pietro
+  type: webpage
+  title: Marina di San Pietro (Termoli)
+  author:
+  - literal: ADAC Skipper
+  URL: https://skipper.adac.de/marina/marina-di-san-pietro
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 388 Plätze, bis 30 m,
+    3,5 m, UKW 16, Wasserstandswechsel, Ansteuerung.'
+  gw:
+    kind: web
+- id: src-web-adac-ortona
+  type: webpage
+  title: Porto di Ortona
+  author:
+  - literal: ADAC Skipper
+  URL: https://skipper.adac.de/marina/porto-di-ortona
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 150 Plätze, bis 20 m,
+    2,2 m, UKW 9, Ansteuerung.'
+  gw:
+    kind: web
+- id: src-web-adac-porto-san-giorgio
+  type: webpage
+  title: Marina di Porto San Giorgio
+  author:
+  - literal: ADAC Skipper
+  URL: https://skipper.adac.de/marina/marina-di-porto-san-giorgio
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 824 Plätze, bis 50 m,
+    3 m, UKW 14, Ansteuerung.'
+  gw:
+    kind: web
+- id: src-web-adac-marina-dei-cesari
+  type: webpage
+  title: Marina dei Cesari (Fano)
+  author:
+  - literal: ADAC Skipper
+  URL: https://skipper.adac.de/marina/marina-dei-cesari
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 440 Plätze, 3,5 m, UKW
+    8, Ansteuerung.'
+  gw:
+    kind: web
+- id: src-web-adac-rimini
+  type: webpage
+  title: Marina di Rimini
+  author:
+  - literal: ADAC Skipper
+  URL: https://skipper.adac.de/marina/marina-di-rimini
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 640 Plätze, bis 43 m,
+    4,5 m, UKW 69, Ansteuerung; weicht von der Betreiberangabe ab (622 Plätze, 4 m).'
+  gw:
+    kind: web
+- id: src-web-adac-cesenatico
+  type: webpage
+  title: Porto Turistico di Cesenatico
+  author:
+  - literal: ADAC Skipper
+  URL: https://skipper.adac.de/marina/porto-turistico-di-cesenatico
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 280 Plätze, bis 22 m,
+    2 m; kein UKW-Kanal.'
+  gw:
+    kind: web
+- id: src-web-navily-rodi
+  type: webpage
+  title: Porto Turistico Rodi Garganico
+  author:
+  - literal: Navily
+  URL: https://www.navily.com/port/porto-turistico-di-rodi-garganico/899
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 310 Plätze, bis 45 m,
+    4 m, UKW 9, Position 41°55''56"N, 15°53''18"E.'
+  gw:
+    kind: web
+- id: src-web-navily-numana
+  type: webpage
+  title: Società Cooperativa Numanese (Numana)
+  author:
+  - literal: Navily
+  URL: https://www.navily.com/port/porto-di-numana/910
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 780 Plätze, bis 24 m,
+    1,6 m, Position 43°30''36"N, 13°37''30"E; kein UKW-Kanal.'
+  gw:
+    kind: web
+- id: src-web-navily-marina-degli-estensi
+  type: webpage
+  title: Marina degli Estensi (Porto Garibaldi)
+  author:
+  - literal: Navily
+  URL: https://www.navily.com/port/marina-degli-estensi/922
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 300 Plätze, bis 20 m,
+    4 m, Position 44°40''16"N, 12°14''03"E; kein UKW-Kanal.'
+  gw:
+    kind: web
+- id: src-web-adac-giulianova
+  type: webpage
+  title: Circolo Nautico „V. Migliori“ (Giulianova)
+  author:
+  - literal: ADAC Skipper
+  URL: https://skipper.adac.de/marina/circolo-nautico-v-migliori
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 90 Plätze, bis 19 m,
+    2,5 m, UKW 9, Ansteuerung, GPS 42.75537, 13.97857.'
+  gw:
+    kind: web
+- id: src-web-adac-san-benedetto
+  type: webpage
+  title: Circolo Nautico Sambenedettese Base Nautica (San Benedetto del Tronto)
+  author:
+  - literal: ADAC Skipper
+  URL: https://skipper.adac.de/marina/circolo-nautico-sambenedettese-base-nautica
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 500 Plätze, 4,5 m, Wasserstandswechsel
+    0,6 m, Ansteuerung, GPS 42.95682, 13.89108; kein UKW-Kanal.'
+  gw:
+    kind: web
+- id: src-web-adac-civitanova
+  type: webpage
+  title: Porto Turistico (Civitanova Marche)
+  author:
+  - literal: ADAC Skipper
+  URL: https://skipper.adac.de/marina/porto-turistico
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 600 Plätze, Ansteuerung,
+    GPS 43.31595, 13.73502; kein Tiefgang, kein UKW-Kanal.'
+  gw:
+    kind: web
+- id: src-web-adac-cattolica
+  type: webpage
+  title: Marina di Cattolica
+  author:
+  - literal: ADAC Skipper
+  URL: https://skipper.adac.de/marina/marina-di-cattolica
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 140 Plätze, bis 40 m,
+    4 m, UKW 12, GPS 43.97003, 12.75047.'
+  gw:
+    kind: web
+- id: src-web-adac-portoverde
+  type: webpage
+  title: Portoverde (Misano Adriatico)
+  author:
+  - literal: ADAC Skipper
+  URL: https://skipper.adac.de/marina/portoverde
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 350 Plätze, bis 20 m,
+    3,5 m, Wasserstandswechsel 0,6 m, Ansteuerung, GPS 43.97337, 12.71937.'
+  gw:
+    kind: web
+- id: src-web-adac-cervia
+  type: webpage
+  title: Marina di Cervia
+  author:
+  - literal: ADAC Skipper
+  URL: https://skipper.adac.de/marina/marina-di-cervia
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Verzeichnisangabe (Hafenverzeichnis, keine Betreiberangabe), undatiert; im Browser gelesen: 260 Plätze, 3,5 m, UKW
+    10, Wasserstandswechsel 0,6 m, Ansteuerung, GPS 44.26905, 12.35982.'
+  gw:
+    kind: web

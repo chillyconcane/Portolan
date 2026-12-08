@@ -1,0 +1,1147 @@
+source_commit: 186c0017ed2154aa012e962bffb154e7648d029d
+note: Ergänzende maschinenlesbare Zuordnung von Buch-Orten zu Unterabschnitten (### im Manuskript; heading null = Text vor
+  der ersten Unterüberschrift); native Buch-Orte verweisen weiterhin auf Abschnitts-IDs. Keine Änderung der Programmschemata.
+  OSM-Abgleich der Lücken erst im Korrekturlauf.
+links:
+- place_id: pl-testa-del-gargano
+  section_id: sec-01-01-ueberblick
+  section_path: chapters/01-vieste-und-peschici/sections/01-ueberblick.md
+  heading: Gebrauch und Redaktionsstand
+  heading_ordinal: 1
+  match: text
+- place_id: pl-testa-del-gargano
+  section_id: sec-01-02-testa-del-gargano-bis-vieste
+  section_path: chapters/01-vieste-und-peschici/sections/02-testa-del-gargano-bis-vieste.md
+  heading: Testa del Gargano
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-testa-del-gargano
+  section_id: sec-01-02-testa-del-gargano-bis-vieste
+  section_path: chapters/01-vieste-und-peschici/sections/02-testa-del-gargano-bis-vieste.md
+  heading: Scoglio di Porto Nuovo
+  heading_ordinal: 2
+  match: text
+- place_id: pl-scoglio-di-porto-nuovo
+  section_id: sec-01-02-testa-del-gargano-bis-vieste
+  section_path: chapters/01-vieste-und-peschici/sections/02-testa-del-gargano-bis-vieste.md
+  heading: Scoglio di Porto Nuovo
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-isola-sant-eufemia
+  section_id: sec-01-03-vieste
+  section_path: chapters/01-vieste-und-peschici/sections/03-vieste.md
+  heading: Isola Sant'Eufemia
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-isola-sant-eufemia
+  section_id: sec-01-03-vieste
+  section_path: chapters/01-vieste-und-peschici/sections/03-vieste.md
+  heading: Ankern
+  heading_ordinal: 4
+  match: text
+- place_id: pl-vieste
+  section_id: sec-01-03-vieste
+  section_path: chapters/01-vieste-und-peschici/sections/03-vieste.md
+  heading: Isola Sant'Eufemia
+  heading_ordinal: 1
+  match: text
+- place_id: pl-vieste
+  section_id: sec-01-03-vieste
+  section_path: chapters/01-vieste-und-peschici/sections/03-vieste.md
+  heading: Vieste
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-vieste
+  section_id: sec-01-03-vieste
+  section_path: chapters/01-vieste-und-peschici/sections/03-vieste.md
+  heading: Marina di Vieste
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-vieste
+  section_id: sec-01-04-peschici-und-rodi-garganico
+  section_path: chapters/01-vieste-und-peschici/sections/04-peschici-und-rodi-garganico.md
+  heading: Peschici
+  heading_ordinal: 1
+  match: text
+- place_id: pl-marina-di-vieste
+  section_id: sec-01-03-vieste
+  section_path: chapters/01-vieste-und-peschici/sections/03-vieste.md
+  heading: Marina di Vieste
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-peschici
+  section_id: sec-01-04-peschici-und-rodi-garganico
+  section_path: chapters/01-vieste-und-peschici/sections/04-peschici-und-rodi-garganico.md
+  heading: Peschici
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-rodi-garganico
+  section_id: sec-01-04-peschici-und-rodi-garganico
+  section_path: chapters/01-vieste-und-peschici/sections/04-peschici-und-rodi-garganico.md
+  heading: Peschici
+  heading_ordinal: 1
+  match: text
+- place_id: pl-rodi-garganico
+  section_id: sec-01-04-peschici-und-rodi-garganico
+  section_path: chapters/01-vieste-und-peschici/sections/04-peschici-und-rodi-garganico.md
+  heading: Rodi Garganico
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-monte-d-elio
+  section_id: sec-01-05-monte-d-elio-und-lago-di-lesina
+  section_path: chapters/01-vieste-und-peschici/sections/05-monte-d-elio-und-lago-di-lesina.md
+  heading: Promontorio di Monte d'Elio
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-monte-d-elio
+  section_id: sec-03-01-fortore-bis-termoli
+  section_path: chapters/03-termoli-vasto-und-ortona/sections/01-fortore-bis-termoli.md
+  heading: Fortore-Mündung
+  heading_ordinal: 1
+  match: text
+- place_id: pl-lago-di-varano
+  section_id: sec-01-05-monte-d-elio-und-lago-di-lesina
+  section_path: chapters/01-vieste-und-peschici/sections/05-monte-d-elio-und-lago-di-lesina.md
+  heading: Lago di Varano und Lago di Lesina
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-lago-di-lesina
+  section_id: sec-01-05-monte-d-elio-und-lago-di-lesina
+  section_path: chapters/01-vieste-und-peschici/sections/05-monte-d-elio-und-lago-di-lesina.md
+  heading: Lago di Varano und Lago di Lesina
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-fortore
+  section_id: sec-03-01-fortore-bis-termoli
+  section_path: chapters/03-termoli-vasto-und-ortona/sections/01-fortore-bis-termoli.md
+  heading: Fortore-Mündung
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-fortore
+  section_id: sec-03-01-fortore-bis-termoli
+  section_path: chapters/03-termoli-vasto-und-ortona/sections/01-fortore-bis-termoli.md
+  heading: Ankern
+  heading_ordinal: 2
+  match: text
+- place_id: pl-isole-tremiti
+  section_id: sec-01-01-ueberblick
+  section_path: chapters/01-vieste-und-peschici/sections/01-ueberblick.md
+  heading: Gebrauch und Redaktionsstand
+  heading_ordinal: 1
+  match: text
+- place_id: pl-isole-tremiti
+  section_id: sec-01-01-ueberblick
+  section_path: chapters/01-vieste-und-peschici/sections/01-ueberblick.md
+  heading: Steilküste des Gargano
+  heading_ordinal: 2
+  match: text
+- place_id: pl-isole-tremiti
+  section_id: sec-02-01-isole-tremiti
+  section_path: chapters/02-die-tremiti-inseln/sections/01-isole-tremiti.md
+  heading: null
+  heading_ordinal: 0
+  match: text
+- place_id: pl-isole-tremiti
+  section_id: sec-02-01-isole-tremiti
+  section_path: chapters/02-die-tremiti-inseln/sections/01-isole-tremiti.md
+  heading: San Nicola
+  heading_ordinal: 2
+  match: text
+- place_id: pl-isole-tremiti
+  section_id: sec-02-01-isole-tremiti
+  section_path: chapters/02-die-tremiti-inseln/sections/01-isole-tremiti.md
+  heading: Durchfahrten und Meeresschutzgebiet
+  heading_ordinal: 5
+  match: text
+- place_id: pl-isole-tremiti
+  section_id: sec-02-02-pianosa
+  section_path: chapters/02-die-tremiti-inseln/sections/02-pianosa.md
+  heading: Isola Pianosa
+  heading_ordinal: 1
+  match: text
+- place_id: pl-isole-tremiti
+  section_id: sec-02-02-pianosa
+  section_path: chapters/02-die-tremiti-inseln/sections/02-pianosa.md
+  heading: Sperrzone
+  heading_ordinal: 2
+  match: text
+- place_id: pl-isole-tremiti
+  section_id: sec-03-02-termoli
+  section_path: chapters/03-termoli-vasto-und-ortona/sections/02-termoli.md
+  heading: Hafen
+  heading_ordinal: 2
+  match: text
+- place_id: pl-san-domino
+  section_id: sec-02-01-isole-tremiti
+  section_path: chapters/02-die-tremiti-inseln/sections/01-isole-tremiti.md
+  heading: null
+  heading_ordinal: 0
+  match: text
+- place_id: pl-san-domino
+  section_id: sec-02-01-isole-tremiti
+  section_path: chapters/02-die-tremiti-inseln/sections/01-isole-tremiti.md
+  heading: San Domino
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-san-domino
+  section_id: sec-02-01-isole-tremiti
+  section_path: chapters/02-die-tremiti-inseln/sections/01-isole-tremiti.md
+  heading: San Nicola
+  heading_ordinal: 2
+  match: text
+- place_id: pl-san-domino
+  section_id: sec-02-01-isole-tremiti
+  section_path: chapters/02-die-tremiti-inseln/sections/01-isole-tremiti.md
+  heading: Il Cretaccio
+  heading_ordinal: 3
+  match: text
+- place_id: pl-san-domino
+  section_id: sec-02-01-isole-tremiti
+  section_path: chapters/02-die-tremiti-inseln/sections/01-isole-tremiti.md
+  heading: Durchfahrten und Meeresschutzgebiet
+  heading_ordinal: 5
+  match: text
+- place_id: pl-san-domino
+  section_id: sec-02-01-isole-tremiti
+  section_path: chapters/02-die-tremiti-inseln/sections/01-isole-tremiti.md
+  heading: Ankern
+  heading_ordinal: 6
+  match: text
+- place_id: pl-san-nicola
+  section_id: sec-02-01-isole-tremiti
+  section_path: chapters/02-die-tremiti-inseln/sections/01-isole-tremiti.md
+  heading: null
+  heading_ordinal: 0
+  match: text
+- place_id: pl-san-nicola
+  section_id: sec-02-01-isole-tremiti
+  section_path: chapters/02-die-tremiti-inseln/sections/01-isole-tremiti.md
+  heading: San Nicola
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-san-nicola
+  section_id: sec-02-01-isole-tremiti
+  section_path: chapters/02-die-tremiti-inseln/sections/01-isole-tremiti.md
+  heading: Caprara
+  heading_ordinal: 4
+  match: text
+- place_id: pl-san-nicola
+  section_id: sec-02-01-isole-tremiti
+  section_path: chapters/02-die-tremiti-inseln/sections/01-isole-tremiti.md
+  heading: Durchfahrten und Meeresschutzgebiet
+  heading_ordinal: 5
+  match: text
+- place_id: pl-il-cretaccio
+  section_id: sec-02-01-isole-tremiti
+  section_path: chapters/02-die-tremiti-inseln/sections/01-isole-tremiti.md
+  heading: null
+  heading_ordinal: 0
+  match: text
+- place_id: pl-il-cretaccio
+  section_id: sec-02-01-isole-tremiti
+  section_path: chapters/02-die-tremiti-inseln/sections/01-isole-tremiti.md
+  heading: Il Cretaccio
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-il-cretaccio
+  section_id: sec-02-01-isole-tremiti
+  section_path: chapters/02-die-tremiti-inseln/sections/01-isole-tremiti.md
+  heading: Durchfahrten und Meeresschutzgebiet
+  heading_ordinal: 5
+  match: text
+- place_id: pl-caprara
+  section_id: sec-02-01-isole-tremiti
+  section_path: chapters/02-die-tremiti-inseln/sections/01-isole-tremiti.md
+  heading: null
+  heading_ordinal: 0
+  match: text
+- place_id: pl-caprara
+  section_id: sec-02-01-isole-tremiti
+  section_path: chapters/02-die-tremiti-inseln/sections/01-isole-tremiti.md
+  heading: Caprara
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-caprara
+  section_id: sec-02-01-isole-tremiti
+  section_path: chapters/02-die-tremiti-inseln/sections/01-isole-tremiti.md
+  heading: Durchfahrten und Meeresschutzgebiet
+  heading_ordinal: 5
+  match: text
+- place_id: pl-caprara
+  section_id: sec-02-01-isole-tremiti
+  section_path: chapters/02-die-tremiti-inseln/sections/01-isole-tremiti.md
+  heading: Ankern
+  heading_ordinal: 6
+  match: text
+- place_id: pl-pianosa
+  section_id: sec-01-01-ueberblick
+  section_path: chapters/01-vieste-und-peschici/sections/01-ueberblick.md
+  heading: Gebrauch und Redaktionsstand
+  heading_ordinal: 1
+  match: text
+- place_id: pl-pianosa
+  section_id: sec-02-01-isole-tremiti
+  section_path: chapters/02-die-tremiti-inseln/sections/01-isole-tremiti.md
+  heading: Durchfahrten und Meeresschutzgebiet
+  heading_ordinal: 5
+  match: text
+- place_id: pl-pianosa
+  section_id: sec-02-02-pianosa
+  section_path: chapters/02-die-tremiti-inseln/sections/02-pianosa.md
+  heading: Isola Pianosa
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-pianosa
+  section_id: sec-02-02-pianosa
+  section_path: chapters/02-die-tremiti-inseln/sections/02-pianosa.md
+  heading: Sperrzone
+  heading_ordinal: 2
+  match: text
+- place_id: pl-pianosa
+  section_id: sec-02-03-palagruza
+  section_path: chapters/02-die-tremiti-inseln/sections/03-palagruza.md
+  heading: Verkehrstrennungsgebiet
+  heading_ordinal: 4
+  match: text
+- place_id: pl-palagruza
+  section_id: sec-01-01-ueberblick
+  section_path: chapters/01-vieste-und-peschici/sections/01-ueberblick.md
+  heading: Gebrauch und Redaktionsstand
+  heading_ordinal: 1
+  match: text
+- place_id: pl-palagruza
+  section_id: sec-02-03-palagruza
+  section_path: chapters/02-die-tremiti-inseln/sections/03-palagruza.md
+  heading: Palagruža
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-palagruza
+  section_id: sec-02-03-palagruza
+  section_path: chapters/02-die-tremiti-inseln/sections/03-palagruza.md
+  heading: Galijula
+  heading_ordinal: 2
+  match: text
+- place_id: pl-palagruza
+  section_id: sec-02-03-palagruza
+  section_path: chapters/02-die-tremiti-inseln/sections/03-palagruza.md
+  heading: Schutzgebiet und Fahrverbot
+  heading_ordinal: 3
+  match: text
+- place_id: pl-palagruza
+  section_id: sec-02-03-palagruza
+  section_path: chapters/02-die-tremiti-inseln/sections/03-palagruza.md
+  heading: Verkehrstrennungsgebiet
+  heading_ordinal: 4
+  match: text
+- place_id: pl-galijula
+  section_id: sec-02-03-palagruza
+  section_path: chapters/02-die-tremiti-inseln/sections/03-palagruza.md
+  heading: Galijula
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-galijula
+  section_id: sec-02-03-palagruza
+  section_path: chapters/02-die-tremiti-inseln/sections/03-palagruza.md
+  heading: Schutzgebiet und Fahrverbot
+  heading_ordinal: 3
+  match: text
+- place_id: pl-termoli
+  section_id: sec-03-01-fortore-bis-termoli
+  section_path: chapters/03-termoli-vasto-und-ortona/sections/01-fortore-bis-termoli.md
+  heading: Fortore-Mündung
+  heading_ordinal: 1
+  match: text
+- place_id: pl-termoli
+  section_id: sec-03-02-termoli
+  section_path: chapters/03-termoli-vasto-und-ortona/sections/02-termoli.md
+  heading: Halbinsel und Feuer
+  heading_ordinal: 1
+  match: text
+- place_id: pl-termoli
+  section_id: sec-03-02-termoli
+  section_path: chapters/03-termoli-vasto-und-ortona/sections/02-termoli.md
+  heading: Hafen
+  heading_ordinal: 2
+  match: text
+- place_id: pl-termoli
+  section_id: sec-03-03-vasto-und-punta-della-penna
+  section_path: chapters/03-termoli-vasto-und-ortona/sections/03-vasto-und-punta-della-penna.md
+  heading: Torre Petacciato
+  heading_ordinal: 1
+  match: text
+- place_id: pl-torre-petacciato
+  section_id: sec-03-03-vasto-und-punta-della-penna
+  section_path: chapters/03-termoli-vasto-und-ortona/sections/03-vasto-und-punta-della-penna.md
+  heading: Torre Petacciato
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-vasto
+  section_id: sec-03-03-vasto-und-punta-della-penna
+  section_path: chapters/03-termoli-vasto-und-ortona/sections/03-vasto-und-punta-della-penna.md
+  heading: Torre Petacciato
+  heading_ordinal: 1
+  match: text
+- place_id: pl-vasto
+  section_id: sec-03-03-vasto-und-punta-della-penna
+  section_path: chapters/03-termoli-vasto-und-ortona/sections/03-vasto-und-punta-della-penna.md
+  heading: Vasto
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-vasto
+  section_id: sec-03-03-vasto-und-punta-della-penna
+  section_path: chapters/03-termoli-vasto-und-ortona/sections/03-vasto-und-punta-della-penna.md
+  heading: Porto di Vasto
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-punta-della-penna
+  section_id: sec-03-03-vasto-und-punta-della-penna
+  section_path: chapters/03-termoli-vasto-und-ortona/sections/03-vasto-und-punta-della-penna.md
+  heading: Punta della Penna
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-punta-della-penna
+  section_id: sec-03-03-vasto-und-punta-della-penna
+  section_path: chapters/03-termoli-vasto-und-ortona/sections/03-vasto-und-punta-della-penna.md
+  heading: Porto di Vasto
+  heading_ordinal: 4
+  match: text
+- place_id: pl-punta-della-penna
+  section_id: sec-03-03-vasto-und-punta-della-penna
+  section_path: chapters/03-termoli-vasto-und-ortona/sections/03-vasto-und-punta-della-penna.md
+  heading: Plattformen bis Punta di Cavalluccio
+  heading_ordinal: 5
+  match: text
+- place_id: pl-porto-di-vasto
+  section_id: sec-03-03-vasto-und-punta-della-penna
+  section_path: chapters/03-termoli-vasto-und-ortona/sections/03-vasto-und-punta-della-penna.md
+  heading: Porto di Vasto
+  heading_ordinal: 4
+  match: heading
+- place_id: pl-punta-di-cavalluccio
+  section_id: sec-03-03-vasto-und-punta-della-penna
+  section_path: chapters/03-termoli-vasto-und-ortona/sections/03-vasto-und-punta-della-penna.md
+  heading: Plattformen bis Punta di Cavalluccio
+  heading_ordinal: 5
+  match: heading
+- place_id: pl-punta-di-cavalluccio
+  section_id: sec-03-03-vasto-und-punta-della-penna
+  section_path: chapters/03-termoli-vasto-und-ortona/sections/03-vasto-und-punta-della-penna.md
+  heading: Punta Lotta
+  heading_ordinal: 6
+  match: text
+- place_id: pl-punta-di-acquabella
+  section_id: sec-03-04-ortona
+  section_path: chapters/03-termoli-vasto-und-ortona/sections/04-ortona.md
+  heading: Punta di Acquabella
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-ortona
+  section_id: sec-03-04-ortona
+  section_path: chapters/03-termoli-vasto-und-ortona/sections/04-ortona.md
+  heading: Punta di Acquabella
+  heading_ordinal: 1
+  match: text
+- place_id: pl-ortona
+  section_id: sec-03-04-ortona
+  section_path: chapters/03-termoli-vasto-und-ortona/sections/04-ortona.md
+  heading: Hafen Ortona
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-ortona
+  section_id: sec-03-04-ortona
+  section_path: chapters/03-termoli-vasto-und-ortona/sections/04-ortona.md
+  heading: Gefahren
+  heading_ordinal: 4
+  match: text
+- place_id: pl-ortona
+  section_id: sec-04-01-pescara
+  section_path: chapters/04-pescara/sections/01-pescara.md
+  heading: Flusshafen Pescara
+  heading_ordinal: 1
+  match: text
+- place_id: pl-pescara
+  section_id: sec-04-01-pescara
+  section_path: chapters/04-pescara/sections/01-pescara.md
+  heading: Flusshafen Pescara
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-pescara
+  section_id: sec-04-01-pescara
+  section_path: chapters/04-pescara/sections/01-pescara.md
+  heading: Feuer
+  heading_ordinal: 2
+  match: text
+- place_id: pl-pescara
+  section_id: sec-04-01-pescara
+  section_path: chapters/04-pescara/sections/01-pescara.md
+  heading: Marina di Pescara
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-pescara
+  section_id: sec-04-01-pescara
+  section_path: chapters/04-pescara/sections/01-pescara.md
+  heading: Plattformen bis Giulianova
+  heading_ordinal: 6
+  match: text
+- place_id: pl-pescara
+  section_id: sec-04-02-silvi-und-torre-di-cerrano
+  section_path: chapters/04-pescara/sections/02-silvi-und-torre-di-cerrano.md
+  heading: Vomano-Mündung
+  heading_ordinal: 3
+  match: text
+- place_id: pl-marina-di-pescara
+  section_id: sec-04-01-pescara
+  section_path: chapters/04-pescara/sections/01-pescara.md
+  heading: Marina di Pescara
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-silvi
+  section_id: sec-04-02-silvi-und-torre-di-cerrano
+  section_path: chapters/04-pescara/sections/02-silvi-und-torre-di-cerrano.md
+  heading: Silvi
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-silvi
+  section_id: sec-04-02-silvi-und-torre-di-cerrano
+  section_path: chapters/04-pescara/sections/02-silvi-und-torre-di-cerrano.md
+  heading: Torre di Cerrano und Meeresschutzgebiet
+  heading_ordinal: 2
+  match: text
+- place_id: pl-torre-di-cerrano
+  section_id: sec-04-02-silvi-und-torre-di-cerrano
+  section_path: chapters/04-pescara/sections/02-silvi-und-torre-di-cerrano.md
+  heading: Torre di Cerrano und Meeresschutzgebiet
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-vomano
+  section_id: sec-04-02-silvi-und-torre-di-cerrano
+  section_path: chapters/04-pescara/sections/02-silvi-und-torre-di-cerrano.md
+  heading: Vomano-Mündung
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-vomano
+  section_id: sec-04-03-giulianova
+  section_path: chapters/04-pescara/sections/03-giulianova.md
+  heading: Hafen Giulianova
+  heading_ordinal: 1
+  match: text
+- place_id: pl-giulianova
+  section_id: sec-04-01-pescara
+  section_path: chapters/04-pescara/sections/01-pescara.md
+  heading: Plattformen bis Giulianova
+  heading_ordinal: 6
+  match: heading
+- place_id: pl-giulianova
+  section_id: sec-04-03-giulianova
+  section_path: chapters/04-pescara/sections/03-giulianova.md
+  heading: Hafen Giulianova
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-giulianova
+  section_id: sec-04-04-tronto
+  section_path: chapters/04-pescara/sections/04-tronto.md
+  heading: Tronto-Mündung
+  heading_ordinal: 1
+  match: text
+- place_id: pl-tronto
+  section_id: sec-04-04-tronto
+  section_path: chapters/04-pescara/sections/04-tronto.md
+  heading: Tronto-Mündung
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-tronto
+  section_id: sec-05-01-ueberblick
+  section_path: chapters/05-von-san-benedetto-bis-civitanova/sections/01-ueberblick.md
+  heading: Plattformen und Leitungen
+  heading_ordinal: 1
+  match: text
+- place_id: pl-tronto
+  section_id: sec-05-02-san-benedetto-del-tronto
+  section_path: chapters/05-von-san-benedetto-bis-civitanova/sections/02-san-benedetto-del-tronto.md
+  heading: Hafen
+  heading_ordinal: 1
+  match: text
+- place_id: pl-san-benedetto-del-tronto
+  section_id: sec-05-01-ueberblick
+  section_path: chapters/05-von-san-benedetto-bis-civitanova/sections/01-ueberblick.md
+  heading: Plattformen und Leitungen
+  heading_ordinal: 1
+  match: text
+- place_id: pl-san-benedetto-del-tronto
+  section_id: sec-05-02-san-benedetto-del-tronto
+  section_path: chapters/05-von-san-benedetto-bis-civitanova/sections/02-san-benedetto-del-tronto.md
+  heading: Hafen
+  heading_ordinal: 1
+  match: text
+- place_id: pl-san-benedetto-del-tronto
+  section_id: sec-05-02-san-benedetto-del-tronto
+  section_path: chapters/05-von-san-benedetto-bis-civitanova/sections/02-san-benedetto-del-tronto.md
+  heading: Landmarken und Feuer
+  heading_ordinal: 2
+  match: text
+- place_id: pl-san-benedetto-del-tronto
+  section_id: sec-05-03-tesino-bis-porto-san-giorgio
+  section_path: chapters/05-von-san-benedetto-bis-civitanova/sections/03-tesino-bis-porto-san-giorgio.md
+  heading: Tesino
+  heading_ordinal: 1
+  match: text
+- place_id: pl-tesino
+  section_id: sec-05-03-tesino-bis-porto-san-giorgio
+  section_path: chapters/05-von-san-benedetto-bis-civitanova/sections/03-tesino-bis-porto-san-giorgio.md
+  heading: Tesino
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-tesino
+  section_id: sec-05-03-tesino-bis-porto-san-giorgio
+  section_path: chapters/05-von-san-benedetto-bis-civitanova/sections/03-tesino-bis-porto-san-giorgio.md
+  heading: Pedaso
+  heading_ordinal: 2
+  match: text
+- place_id: pl-pedaso
+  section_id: sec-05-03-tesino-bis-porto-san-giorgio
+  section_path: chapters/05-von-san-benedetto-bis-civitanova/sections/03-tesino-bis-porto-san-giorgio.md
+  heading: Pedaso
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-pedaso
+  section_id: sec-05-03-tesino-bis-porto-san-giorgio
+  section_path: chapters/05-von-san-benedetto-bis-civitanova/sections/03-tesino-bis-porto-san-giorgio.md
+  heading: Porto San Giorgio
+  heading_ordinal: 3
+  match: text
+- place_id: pl-porto-san-giorgio
+  section_id: sec-05-03-tesino-bis-porto-san-giorgio
+  section_path: chapters/05-von-san-benedetto-bis-civitanova/sections/03-tesino-bis-porto-san-giorgio.md
+  heading: Porto San Giorgio
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-porto-san-giorgio
+  section_id: sec-05-04-civitanova-marche
+  section_path: chapters/05-von-san-benedetto-bis-civitanova/sections/04-civitanova-marche.md
+  heading: Hafen
+  heading_ordinal: 1
+  match: text
+- place_id: pl-porto-civitanova
+  section_id: sec-05-04-civitanova-marche
+  section_path: chapters/05-von-san-benedetto-bis-civitanova/sections/04-civitanova-marche.md
+  heading: Hafen
+  heading_ordinal: 1
+  match: text
+- place_id: pl-porto-civitanova
+  section_id: sec-05-04-civitanova-marche
+  section_path: chapters/05-von-san-benedetto-bis-civitanova/sections/04-civitanova-marche.md
+  heading: Landmarken
+  heading_ordinal: 2
+  match: text
+- place_id: pl-porto-recanati
+  section_id: sec-05-05-porto-recanati
+  section_path: chapters/05-von-san-benedetto-bis-civitanova/sections/05-porto-recanati.md
+  heading: Porto Recanati
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-porto-recanati
+  section_id: sec-05-05-porto-recanati
+  section_path: chapters/05-von-san-benedetto-bis-civitanova/sections/05-porto-recanati.md
+  heading: Kabelsperrgebiet
+  heading_ordinal: 2
+  match: text
+- place_id: pl-porto-recanati
+  section_id: sec-06-01-monte-conero-und-numana
+  section_path: chapters/06-ancona/sections/01-monte-conero-und-numana.md
+  heading: Numana
+  heading_ordinal: 1
+  match: text
+- place_id: pl-numana
+  section_id: sec-06-01-monte-conero-und-numana
+  section_path: chapters/06-ancona/sections/01-monte-conero-und-numana.md
+  heading: Numana
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-numana
+  section_id: sec-06-01-monte-conero-und-numana
+  section_path: chapters/06-ancona/sections/01-monte-conero-und-numana.md
+  heading: Erdrutsche
+  heading_ordinal: 3
+  match: text
+- place_id: pl-punta-mezzaluna
+  section_id: sec-06-01-monte-conero-und-numana
+  section_path: chapters/06-ancona/sections/01-monte-conero-und-numana.md
+  heading: Numana
+  heading_ordinal: 1
+  match: text
+- place_id: pl-punta-mezzaluna
+  section_id: sec-06-01-monte-conero-und-numana
+  section_path: chapters/06-ancona/sections/01-monte-conero-und-numana.md
+  heading: Punta Mezzaluna und Monte Conero
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-porto-nuovo
+  section_id: sec-01-02-testa-del-gargano-bis-vieste
+  section_path: chapters/01-vieste-und-peschici/sections/02-testa-del-gargano-bis-vieste.md
+  heading: Scoglio di Porto Nuovo
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-porto-nuovo
+  section_id: sec-06-02-porto-nuovo
+  section_path: chapters/06-ancona/sections/02-porto-nuovo.md
+  heading: Bucht Porto Nuovo
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-porto-nuovo
+  section_id: sec-06-03-porto-di-ancona
+  section_path: chapters/06-ancona/sections/03-porto-di-ancona.md
+  heading: Hafen und Landmarken
+  heading_ordinal: 1
+  match: text
+- place_id: pl-scogliera-i-travi
+  section_id: sec-06-02-porto-nuovo
+  section_path: chapters/06-ancona/sections/02-porto-nuovo.md
+  heading: Scogliera I Travi
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-ancona
+  section_id: sec-05-01-ueberblick
+  section_path: chapters/05-von-san-benedetto-bis-civitanova/sections/01-ueberblick.md
+  heading: Plattformen und Leitungen
+  heading_ordinal: 1
+  match: text
+- place_id: pl-ancona
+  section_id: sec-06-01-monte-conero-und-numana
+  section_path: chapters/06-ancona/sections/01-monte-conero-und-numana.md
+  heading: Erdrutsche
+  heading_ordinal: 3
+  match: text
+- place_id: pl-ancona
+  section_id: sec-06-02-porto-nuovo
+  section_path: chapters/06-ancona/sections/02-porto-nuovo.md
+  heading: Bucht Porto Nuovo
+  heading_ordinal: 1
+  match: text
+- place_id: pl-ancona
+  section_id: sec-06-03-porto-di-ancona
+  section_path: chapters/06-ancona/sections/03-porto-di-ancona.md
+  heading: Hafen und Landmarken
+  heading_ordinal: 1
+  match: text
+- place_id: pl-ancona
+  section_id: sec-06-03-porto-di-ancona
+  section_path: chapters/06-ancona/sections/03-porto-di-ancona.md
+  heading: Feuer
+  heading_ordinal: 2
+  match: text
+- place_id: pl-ancona
+  section_id: sec-06-03-porto-di-ancona
+  section_path: chapters/06-ancona/sections/03-porto-di-ancona.md
+  heading: Verkehrstrennung und Verkehrsdienst
+  heading_ordinal: 4
+  match: text
+- place_id: pl-ancona
+  section_id: sec-06-03-porto-di-ancona
+  section_path: chapters/06-ancona/sections/03-porto-di-ancona.md
+  heading: Sperrgebiete und Wracks
+  heading_ordinal: 5
+  match: text
+- place_id: pl-ancona
+  section_id: sec-06-04-falconara-marittima
+  section_path: chapters/06-ancona/sections/04-falconara-marittima.md
+  heading: Falconara Marittima
+  heading_ordinal: 1
+  match: text
+- place_id: pl-ancona
+  section_id: sec-07-01-ueberblick
+  section_path: chapters/07-fano-und-pesaro/sections/01-ueberblick.md
+  heading: Plattformen und Leitungen
+  heading_ordinal: 1
+  match: text
+- place_id: pl-promontorio-di-ancona
+  section_id: sec-06-02-porto-nuovo
+  section_path: chapters/06-ancona/sections/02-porto-nuovo.md
+  heading: Bucht Porto Nuovo
+  heading_ordinal: 1
+  match: text
+- place_id: pl-promontorio-di-ancona
+  section_id: sec-06-03-porto-di-ancona
+  section_path: chapters/06-ancona/sections/03-porto-di-ancona.md
+  heading: Hafen und Landmarken
+  heading_ordinal: 1
+  match: text
+- place_id: pl-marina-dorica
+  section_id: sec-06-03-porto-di-ancona
+  section_path: chapters/06-ancona/sections/03-porto-di-ancona.md
+  heading: Marina Dorica
+  heading_ordinal: 6
+  match: heading
+- place_id: pl-falconara-marittima
+  section_id: sec-06-03-porto-di-ancona
+  section_path: chapters/06-ancona/sections/03-porto-di-ancona.md
+  heading: Hafen und Landmarken
+  heading_ordinal: 1
+  match: text
+- place_id: pl-falconara-marittima
+  section_id: sec-06-03-porto-di-ancona
+  section_path: chapters/06-ancona/sections/03-porto-di-ancona.md
+  heading: Verkehrstrennung und Verkehrsdienst
+  heading_ordinal: 4
+  match: text
+- place_id: pl-falconara-marittima
+  section_id: sec-06-04-falconara-marittima
+  section_path: chapters/06-ancona/sections/04-falconara-marittima.md
+  heading: Falconara Marittima
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-esino
+  section_id: sec-07-02-esino-bis-senigallia
+  section_path: chapters/07-fano-und-pesaro/sections/02-esino-bis-senigallia.md
+  heading: Esino-Mündung
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-senigallia
+  section_id: sec-07-02-esino-bis-senigallia
+  section_path: chapters/07-fano-und-pesaro/sections/02-esino-bis-senigallia.md
+  heading: Senigallia
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-senigallia
+  section_id: sec-07-02-esino-bis-senigallia
+  section_path: chapters/07-fano-und-pesaro/sections/02-esino-bis-senigallia.md
+  heading: Küste bis zum Metauro
+  heading_ordinal: 3
+  match: text
+- place_id: pl-metauro
+  section_id: sec-07-02-esino-bis-senigallia
+  section_path: chapters/07-fano-und-pesaro/sections/02-esino-bis-senigallia.md
+  heading: Küste bis zum Metauro
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-metauro
+  section_id: sec-07-03-fano
+  section_path: chapters/07-fano-und-pesaro/sections/03-fano.md
+  heading: Stadt und Landmarken
+  heading_ordinal: 1
+  match: text
+- place_id: pl-fano
+  section_id: sec-07-02-esino-bis-senigallia
+  section_path: chapters/07-fano-und-pesaro/sections/02-esino-bis-senigallia.md
+  heading: Küste bis zum Metauro
+  heading_ordinal: 3
+  match: text
+- place_id: pl-fano
+  section_id: sec-07-03-fano
+  section_path: chapters/07-fano-und-pesaro/sections/03-fano.md
+  heading: Stadt und Landmarken
+  heading_ordinal: 1
+  match: text
+- place_id: pl-fano
+  section_id: sec-07-03-fano
+  section_path: chapters/07-fano-und-pesaro/sections/03-fano.md
+  heading: Hafen
+  heading_ordinal: 2
+  match: text
+- place_id: pl-fano
+  section_id: sec-07-03-fano
+  section_path: chapters/07-fano-und-pesaro/sections/03-fano.md
+  heading: Küste bis Pesaro
+  heading_ordinal: 5
+  match: text
+- place_id: pl-marina-dei-cesari
+  section_id: sec-07-03-fano
+  section_path: chapters/07-fano-und-pesaro/sections/03-fano.md
+  heading: Marina dei Cesari
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-pesaro
+  section_id: sec-07-01-ueberblick
+  section_path: chapters/07-fano-und-pesaro/sections/01-ueberblick.md
+  heading: Plattformen und Leitungen
+  heading_ordinal: 1
+  match: text
+- place_id: pl-pesaro
+  section_id: sec-07-03-fano
+  section_path: chapters/07-fano-und-pesaro/sections/03-fano.md
+  heading: Küste bis Pesaro
+  heading_ordinal: 5
+  match: heading
+- place_id: pl-pesaro
+  section_id: sec-07-04-pesaro
+  section_path: chapters/07-fano-und-pesaro/sections/04-pesaro.md
+  heading: Hafen
+  heading_ordinal: 1
+  match: text
+- place_id: pl-pesaro
+  section_id: sec-07-04-pesaro
+  section_path: chapters/07-fano-und-pesaro/sections/04-pesaro.md
+  heading: Feuer und Landmarken
+  heading_ordinal: 3
+  match: text
+- place_id: pl-pesaro
+  section_id: sec-07-04-pesaro
+  section_path: chapters/07-fano-und-pesaro/sections/04-pesaro.md
+  heading: Ankern
+  heading_ordinal: 4
+  match: text
+- place_id: pl-pesaro
+  section_id: sec-08-01-ueberblick
+  section_path: chapters/08-rimini-und-cervia/sections/01-ueberblick.md
+  heading: Plattformen und Leitungen
+  heading_ordinal: 1
+  match: text
+- place_id: pl-pesaro
+  section_id: sec-08-01-ueberblick
+  section_path: chapters/08-rimini-und-cervia/sections/01-ueberblick.md
+  heading: Betonnte Sperrgebiete
+  heading_ordinal: 2
+  match: text
+- place_id: pl-cattolica
+  section_id: sec-08-01-ueberblick
+  section_path: chapters/08-rimini-und-cervia/sections/01-ueberblick.md
+  heading: Betonnte Sperrgebiete
+  heading_ordinal: 2
+  match: text
+- place_id: pl-cattolica
+  section_id: sec-08-02-cattolica
+  section_path: chapters/08-rimini-und-cervia/sections/02-cattolica.md
+  heading: Hafen
+  heading_ordinal: 1
+  match: text
+- place_id: pl-cattolica
+  section_id: sec-08-02-cattolica
+  section_path: chapters/08-rimini-und-cervia/sections/02-cattolica.md
+  heading: Feuer
+  heading_ordinal: 2
+  match: text
+- place_id: pl-cattolica
+  section_id: sec-08-03-riccione
+  section_path: chapters/08-rimini-und-cervia/sections/03-riccione.md
+  heading: Riccione
+  heading_ordinal: 1
+  match: text
+- place_id: pl-porto-verde
+  section_id: sec-08-02-cattolica
+  section_path: chapters/08-rimini-und-cervia/sections/02-cattolica.md
+  heading: Porto Verde
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-riccione
+  section_id: sec-08-03-riccione
+  section_path: chapters/08-rimini-und-cervia/sections/03-riccione.md
+  heading: Riccione
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-porto-di-rimini
+  section_id: sec-08-01-ueberblick
+  section_path: chapters/08-rimini-und-cervia/sections/01-ueberblick.md
+  heading: Betonnte Sperrgebiete
+  heading_ordinal: 2
+  match: text
+- place_id: pl-porto-di-rimini
+  section_id: sec-08-04-rimini
+  section_path: chapters/08-rimini-und-cervia/sections/04-rimini.md
+  heading: Porto di Rimini
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-porto-di-rimini
+  section_id: sec-08-04-rimini
+  section_path: chapters/08-rimini-und-cervia/sections/04-rimini.md
+  heading: Feuer und Landmarken
+  heading_ordinal: 2
+  match: text
+- place_id: pl-porto-di-rimini
+  section_id: sec-08-04-rimini
+  section_path: chapters/08-rimini-und-cervia/sections/04-rimini.md
+  heading: Marina di Rimini
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-marina-di-rimini
+  section_id: sec-08-04-rimini
+  section_path: chapters/08-rimini-und-cervia/sections/04-rimini.md
+  heading: Marina di Rimini
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-viserba
+  section_id: sec-08-04-rimini
+  section_path: chapters/08-rimini-und-cervia/sections/04-rimini.md
+  heading: Viserba
+  heading_ordinal: 5
+  match: heading
+- place_id: pl-bellaria
+  section_id: sec-08-05-bellaria-und-cesenatico
+  section_path: chapters/08-rimini-und-cervia/sections/05-bellaria-und-cesenatico.md
+  heading: Bellaria
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-bellaria
+  section_id: sec-08-05-bellaria-und-cesenatico
+  section_path: chapters/08-rimini-und-cervia/sections/05-bellaria-und-cesenatico.md
+  heading: Cesenatico
+  heading_ordinal: 2
+  match: text
+- place_id: pl-cesenatico
+  section_id: sec-08-05-bellaria-und-cesenatico
+  section_path: chapters/08-rimini-und-cervia/sections/05-bellaria-und-cesenatico.md
+  heading: Cesenatico
+  heading_ordinal: 2
+  match: heading
+- place_id: pl-cesenatico
+  section_id: sec-08-05-bellaria-und-cesenatico
+  section_path: chapters/08-rimini-und-cervia/sections/05-bellaria-und-cesenatico.md
+  heading: Sperrwerk Cesenatico
+  heading_ordinal: 3
+  match: heading
+- place_id: pl-cesenatico
+  section_id: sec-08-05-bellaria-und-cesenatico
+  section_path: chapters/08-rimini-und-cervia/sections/05-bellaria-und-cesenatico.md
+  heading: Liegeplätze und Ankern
+  heading_ordinal: 4
+  match: text
+- place_id: pl-cervia
+  section_id: sec-08-06-cervia
+  section_path: chapters/08-rimini-und-cervia/sections/06-cervia.md
+  heading: Cervia
+  heading_ordinal: 1
+  match: heading
+- place_id: pl-cervia
+  section_id: sec-08-06-cervia
+  section_path: chapters/08-rimini-und-cervia/sections/06-cervia.md
+  heading: Hafen und Feuer
+  heading_ordinal: 2
+  match: text
+- place_id: pl-cervia
+  section_id: sec-09-01-cervia-bis-porto-corsini
+  section_path: chapters/09-ravenna-und-porto-garibaldi/sections/01-cervia-bis-porto-corsini.md
+  heading: Flachküste
+  heading_ordinal: 1
+  match: text
+- place_id: pl-porto-corsini
+  section_id: sec-08-01-ueberblick
+  section_path: chapters/08-rimini-und-cervia/sections/01-ueberblick.md
+  heading: Plattformen und Leitungen
+  heading_ordinal: 1
+  match: text
+- place_id: pl-porto-corsini
+  section_id: sec-09-01-cervia-bis-porto-corsini
+  section_path: chapters/09-ravenna-und-porto-garibaldi/sections/01-cervia-bis-porto-corsini.md
+  heading: Flachküste
+  heading_ordinal: 1
+  match: text
+- place_id: pl-porto-corsini
+  section_id: sec-09-02-porto-corsini-ravenna
+  section_path: chapters/09-ravenna-und-porto-garibaldi/sections/02-porto-corsini-ravenna.md
+  heading: Einfahrt und Kanal
+  heading_ordinal: 1
+  match: text
+- place_id: pl-porto-corsini
+  section_id: sec-09-02-porto-corsini-ravenna
+  section_path: chapters/09-ravenna-und-porto-garibaldi/sections/02-porto-corsini-ravenna.md
+  heading: Feuer und Landmarken
+  heading_ordinal: 3
+  match: text
+- place_id: pl-porto-corsini
+  section_id: sec-09-02-porto-corsini-ravenna
+  section_path: chapters/09-ravenna-und-porto-garibaldi/sections/02-porto-corsini-ravenna.md
+  heading: Funk und Drehbrücke
+  heading_ordinal: 5
+  match: text
+- place_id: pl-porto-corsini
+  section_id: sec-09-03-porto-garibaldi
+  section_path: chapters/09-ravenna-und-porto-garibaldi/sections/03-porto-garibaldi.md
+  heading: Hafen und Zufahrt
+  heading_ordinal: 1
+  match: text
+- place_id: pl-ravenna
+  section_id: sec-09-02-porto-corsini-ravenna
+  section_path: chapters/09-ravenna-und-porto-garibaldi/sections/02-porto-corsini-ravenna.md
+  heading: Einfahrt und Kanal
+  heading_ordinal: 1
+  match: text
+- place_id: pl-ravenna
+  section_id: sec-09-02-porto-corsini-ravenna
+  section_path: chapters/09-ravenna-und-porto-garibaldi/sections/02-porto-corsini-ravenna.md
+  heading: Marinara
+  heading_ordinal: 6
+  match: text
+- place_id: pl-marinara
+  section_id: sec-09-02-porto-corsini-ravenna
+  section_path: chapters/09-ravenna-und-porto-garibaldi/sections/02-porto-corsini-ravenna.md
+  heading: Marinara
+  heading_ordinal: 6
+  match: heading
+- place_id: pl-porto-garibaldi
+  section_id: sec-01-01-ueberblick
+  section_path: chapters/01-vieste-und-peschici/sections/01-ueberblick.md
+  heading: Gebrauch und Redaktionsstand
+  heading_ordinal: 1
+  match: text
+- place_id: pl-porto-garibaldi
+  section_id: sec-09-03-porto-garibaldi
+  section_path: chapters/09-ravenna-und-porto-garibaldi/sections/03-porto-garibaldi.md
+  heading: Hafen und Zufahrt
+  heading_ordinal: 1
+  match: text
+- place_id: pl-porto-garibaldi
+  section_id: sec-09-03-porto-garibaldi
+  section_path: chapters/09-ravenna-und-porto-garibaldi/sections/03-porto-garibaldi.md
+  heading: Feuer und Landmarken
+  heading_ordinal: 2
+  match: text
+- place_id: pl-comacchio
+  section_id: sec-09-03-porto-garibaldi
+  section_path: chapters/09-ravenna-und-porto-garibaldi/sections/03-porto-garibaldi.md
+  heading: Feuer und Landmarken
+  heading_ordinal: 2
+  match: text
+position_gaps:
+- place_id: pl-scoglio-di-porto-nuovo
+  reason: Nur relative Lage im Text (1 sm NNW der Testa del Gargano).
+- place_id: pl-peschici
+  reason: Pub. 131 nennt für Peschici dieselbe Position wie für Rodi Garganico (41°56'N, 15°53'E); sie gehört nach Navily
+    (Verzeichnisangabe, 08.12.2026) zu Rodi. Quellfehler, nicht übernommen; Lage nur relativ (6 sm E von Rodi Garganico).
+- place_id: pl-monte-d-elio
+  reason: Keine Position in Quelle oder Manuskript; Torre Mileto nur als Landmarke.
+- place_id: pl-lago-di-varano
+  reason: Lagune; kein einzelner Bezugspunkt.
+- place_id: pl-lago-di-lesina
+  reason: Lagune; kein einzelner Bezugspunkt.
+- place_id: pl-fortore
+  reason: Mündung nur relativ (15 sm W von Torre Mileto).
+- place_id: pl-san-domino
+  reason: Keine Position; Feuer Punta del Diavolo nicht als Inselpunkt verwendet.
+- place_id: pl-san-nicola
+  reason: Keine Position in Quelle oder Manuskript.
+- place_id: pl-il-cretaccio
+  reason: Nur relative Lage (0,7 sm NO des Ostendes von San Domino).
+- place_id: pl-caprara
+  reason: Keine Position in Quelle oder Manuskript.
+- place_id: pl-galijula
+  reason: Nur relative Lage (3 sm OSO von Palagruža).
+- place_id: pl-porto-di-vasto
+  reason: Nur relative Lage (dicht W von Punta della Penna); Ankerkreis ist kein Hafenpunkt.
+- place_id: pl-punta-di-cavalluccio
+  reason: Nur relative Lage (10 sm NW von Punta Lotta).
+- place_id: pl-torre-di-cerrano
+  reason: Nur relative Lage (1,2 sm N von Silvi); Zonengrenzen des Schutzgebiets im Text.
+- place_id: pl-vomano
+  reason: Mündung nur relativ (14 sm NNW von Pescara).
+- place_id: pl-pedaso
+  reason: Nur relative Lage (7,2 sm NNW des Tesino); Feuerposition nicht als Ortspunkt verwendet.
+- place_id: pl-porto-san-giorgio
+  reason: Nur relative Lage (6 sm NNW von Pedaso).
+- place_id: pl-numana
+  reason: Nur relative Lage (2,1 sm S von Punta Mezzaluna).
+- place_id: pl-porto-nuovo
+  reason: Bucht; kein einzelner Bezugspunkt.
+- place_id: pl-scogliera-i-travi
+  reason: Feuerposition aus Pub. 113 nicht als Ortspunkt verwendet; Felsband.
+- place_id: pl-metauro
+  reason: Mündung nur relativ (9,8 sm NW von Senigallia).
+- place_id: pl-marina-dei-cesari
+  reason: Betreiber nennt keine Position.
+- place_id: pl-porto-verde
+  reason: Nur Feuerpositionen aus Pub. 113; nicht als Hafenpunkt verwendet.
+- place_id: pl-viserba
+  reason: Nur relative Lage (dicht NW von Rimini).
+- place_id: pl-ravenna
+  reason: Stadt am Ende des Kanals; im Text nur über Porto Corsini verortet.
+- place_id: pl-marinara
+  reason: Betreiber nennt keine Position.
+- place_id: pl-comacchio
+  reason: Nur relative Lage (3 sm WNW von Porto Garibaldi).

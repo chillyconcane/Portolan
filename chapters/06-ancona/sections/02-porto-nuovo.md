@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Die Bucht Porto Nuovo zwischen Conero und Promontorio di Ancona.
 
 ## Kurzbeschreibung
 
-Monte Conero, Numana, Hafen Ancona, Falconara.
+Bucht, Fischzucht, Scogliera I Travi mit Tagzeichen, Ankern.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,6 +25,18 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 18.18, S. 442. Zahlen, Wind- und Funkangaben: 3 von 3 in der Quelle bestätigt. Keine Freigabe.
 
+**Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 131, 19. Aufl. 2025, berichtigt bis 05.07.2025 (PDF-Textebene, Abschn. 18.1–18.29, PDF-S. 441–456, elektronisch gelesen). Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11214. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-vom-gargano-bis-zum-po-delta-2026-12-08.yml. Keine Freigabe.
+
 ## Manuskript
 
-Porto Nuovo ist eine leicht eingebuchtete, sandige Bucht zwischen dem Conero-Vorgebirge und dem Promontorio di Ancona. Auf dem Südosteinfahrtskap steht ein viereckiger Turm, davor zwei Felsgruppen. Befeuerte Tonnen bis 0,5 sm NO des Turms bezeichnen eine Fischzucht. Das Felsband Scogliera I Trave bildet das Nordwesteinfahrtskap und reicht etwa 0,6 sm nach OSO wie ein natürlicher Wellenbrecher. Im Südostteil der Bucht ankert man gut, geschützt gegen Südwind; Ortskenntnis ratsam. [@src-nga-pub131-2025, Abschn. 18.18, S. 442]
+### Bucht Porto Nuovo
+
+Porto Nuovo ist eine leicht eingebuchtete, sandige Bucht zwischen dem Conero-Vorgebirge und dem Promontorio di Ancona. Auf dem Südosteinfahrtskap steht ein viereckiger Turm, davor liegen zwei Felsgruppen. Befeuerte Tonnen bis 0,5 sm NO des Turms bezeichnen eine Fischzucht.
+
+### Scogliera I Travi
+
+Das Felsband Scogliera I Travi bildet das Nordwesteinfahrtskap und reicht etwa 0,6 sm nach OSO wie ein natürlicher Wellenbrecher. Ein gelbes Sonderzeichen mit Kreuz-Toppzeichen trägt das Feuer Fl.Y 5s, 3 m, 2 sm.
+
+### Ankern
+
+Im Südostteil der Bucht ankert man gut, geschützt gegen Südwind; Ortskenntnis ist ratsam.

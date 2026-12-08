@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Senigallia, Fano, Pesaro.
+Plattformen, Senigallia, Fano mit Marina dei Cesari, Pesaro.
 
 ## Ziel des Kapitels
 
@@ -12,10 +12,10 @@ Die nördlichen Marken beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 7.1 | Überblick | `approved` |
-| 7.2 | Esino bis Senigallia | `approved` |
+| 7.1 | Plattformen zwischen Ancona und Pesaro | `approved` |
+| 7.2 | Esino bis Senigallia | `revision` |
 | 7.3 | Fano | `approved` |
-| 7.4 | Pesaro | `approved` |
+| 7.4 | Pesaro | `revision` |
 
 ## Kapitelstatus
 
@@ -23,4 +23,4 @@ Die nördlichen Marken beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

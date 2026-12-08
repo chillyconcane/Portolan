@@ -2,22 +2,22 @@
 id: sec-08-03-riccione
 number: '8.3'
 title: Riccione
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 8.3 Riccione
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der kleine Hafen Riccione.
 
 ## Kurzbeschreibung
 
-Cattolica, Riccione, Rimini, Bellaria, Cesenatico, Cervia.
+Ort, Hafen, Landmarken und Feuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,6 +25,12 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 18.25, S. 447. Zahlen, Wind- und Funkangaben: 2 von 2 in der Quelle bestätigt. Keine Freigabe.
 
+**Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 131, 19. Aufl. 2025, berichtigt bis 05.07.2025 (PDF-Textebene, Abschn. 18.1–18.29, PDF-S. 441–456, elektronisch gelesen). Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11320. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-vom-gargano-bis-zum-po-delta-2026-12-08.yml. Keine Freigabe.
+
+**Nachrecherche 08.12.2026 (dritter Durchgang):** ADAC Skipper geprüft (Verzeichnisseite und Umgebungsliste der Nachbarhäfen): kein Eintrag für diesen Hafen. Liegeplätze für Gastyachten bleiben offen (b-002).
+
 ## Manuskript
 
-Riccione (44°00'N, 12°40'E), 5 sm NW von Cattolica, hat einen kleinen Hafen zwischen zwei Molen. Ein großes Hotel 0,5 sm SO der Einfahrt und ein einzeln stehender hoher Schornstein nahe der Einfahrt sind auffällig. [@src-nga-pub131-2025, Abschn. 18.25, S. 447]
+### Riccione
+
+Riccione (44°00'N, 12°40'E), 5 sm NW von Cattolica, ist ein weitläufiger Ort mit einem Teil zwischen Bäumen und einem Teil mit Strandvillen. Vor ihm liegt ein kleiner Hafen für kleine Fahrzeuge zwischen zwei Molen. Ein großes Hotel 0,5 sm SO der Einfahrt und ein einzeln stehender hoher Schornstein nahe der Einfahrt sind auffällig. Am Kopf der Ostmole steht ein Feuer Fl.R 3s, 10 m, 5 sm. Tiefen und Liegeplätze für Gastyachten sind nicht belegt.

@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Termoli, Porto di Vasto (Punta Penna), Ortona.
+Fortore-Mündung, Termoli, Vasto und Punta della Penna, Plattformsperrgebiet, Ortona.
 
 ## Ziel des Kapitels
 
@@ -14,7 +14,7 @@ Die Küste von Molise und Süd-Abruzzen beschreiben.
 |---|---|---|
 | 3.1 | Fortore bis Termoli | `approved` |
 | 3.2 | Termoli | `approved` |
-| 3.3 | Vasto und Punta della Penna | `approved` |
+| 3.3 | Vasto und Punta della Penna | `revision` |
 | 3.4 | Ortona | `revision` |
 
 ## Kapitelstatus
@@ -23,4 +23,4 @@ Die Küste von Molise und Süd-Abruzzen beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

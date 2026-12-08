@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Cattolica, Riccione, Rimini, Bellaria, Cesenatico, Cervia.
+Sperrgebiete, Cattolica, Riccione, Rimini mit Marina, Bellaria, Cesenatico mit Sperrwerk, Cervia.
 
 ## Ziel des Kapitels
 
@@ -12,11 +12,11 @@ Die Küste der Romagna beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 8.1 | Überblick | `approved` |
+| 8.1 | Plattformen und Sperrgebiete bis Porto Corsini | `approved` |
 | 8.2 | Cattolica | `approved` |
-| 8.3 | Riccione | `approved` |
+| 8.3 | Riccione | `revision` |
 | 8.4 | Rimini | `approved` |
-| 8.5 | Bellaria und Cesenatico | `approved` |
+| 8.5 | Bellaria und Cesenatico | `revision` |
 | 8.6 | Cervia | `approved` |
 
 ## Kapitelstatus
@@ -25,4 +25,4 @@ Die Küste der Romagna beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

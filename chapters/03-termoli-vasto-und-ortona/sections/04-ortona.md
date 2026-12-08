@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Hafen und Reede von Ortona mit Zufahrt, Gefahren, Regeln und Liegeplätzen.
 
 ## Kurzbeschreibung
 
-Termoli, Porto di Vasto (Punta Penna), Ortona.
+Punta di Acquabella, Hafen Ortona, Abstandsregel, Gefahren, Felssturzsperren, Ankern.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,19 +27,30 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachrecherche 08.12.2026:** Pub. 131 (2025), 18.10, S. 439–440: Rinne für höchstens 6,8 m Tiefgang (statt „7,5 m tief“, berichtigt); Kirche 0,5 sm S der Kathedrale, Feuer auf 24 m hohem Turm, Ankerkreis 0,7 sm und UKW 12/16 bestätigt. Die Fischzucht 4,5 sm NO steht dort nicht; offen. Neu: Capitaneria di porto Ortona, Ord. 62/2024 vom 28.05.2024, sperrt Seeflächen vor Küstenabschnitten mit Rutschgefahr (Inhalt noch nicht gelesen). Feuer nach Pub. 113 (Nov. 2025), Nr. 11128: Fl.(2)W. 6s, 23 m, 15 sm. Bericht: `research/nachrecherche-adria-west-2026-12-08.md` (#1256).
 
+**Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 131, 19. Aufl. 2025, berichtigt bis 05.07.2025 (PDF-Textebene, Abschn. 18.1–18.29, PDF-S. 441–456, elektronisch gelesen). Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11128, 11140. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-vom-gargano-bis-zum-po-delta-2026-12-08.yml. Keine Freigabe.
+
+**Nachrecherche 08.12.2026 (zweiter Durchgang):** Liegeplatzangaben aus Hafenverzeichnissen (ADAC Skipper bzw. Navily, im Browser gelesen am 08.12.2026) als Verzeichnisangabe mit Quelle eingetragen; siehe research/abrufe-2026-12-08.yml und Befund b-001.
+
 ## Manuskript
 
-Punta di Acquabella (Punta del Moro, 42°20'N, 14°26'E), 1,5 sm OSO von Ortona, ist eine felsige Spitze mit Eisenbahntunnel; darüber San Vito Chietino mit auffälliger Kirche. [@src-nga-pub131-2025, Abschn. 18.9, S. 439]
+### Punta di Acquabella
 
-Der kleine Hafen Ortona (42°21'N, 14°25'E) wird von zwei Molen gebildet. Den Nordwestteil erreicht man durch ein betonntes Fahrwasser für höchstens 6,8 m Tiefgang, das ständig versandet. [@src-nga-pub131-2025, Abschn. 18.10, S. 439–440] Nach der Vorlage gibt es umfangreiche Anlagen für Yachten und Fischer (Stand 2011).
+Punta di Acquabella (Punta del Moro, 42°20'N, 14°26'E), 1,5 sm OSO von Ortona, ist eine felsige Spitze mit Eisenbahntunnel; darüber San Vito Chietino mit auffälliger Kirche.
 
-- **Landmarken:** eine Bogenstützmauer im Süden der Stadt, die Kathedrale mit Kuppel im Norden, eine Kirche mit Glockenturm 0,5 sm südlich davon, ein Schornstein in einem kleinen Tal dicht SO, Leuchtfeuer auf einem 24 m hohen Turm an der Wurzel der Nordmole, eine rötliche Brücke mit fünf Bögen über die Mündung des Arielli 3 sm NW.
-- **Vorsicht:** Molenköpfe weiträumig umfahren, dort ist es flacher. Einfahrt und Zufahrt versanden wegen einer Sandbarre. 4,5 sm NO liegt eine Fischzucht; um 42°19,3'N, 14°32,1'E ein Bohrkopf mit 1 sm Sperrkreis.
-- **Ankern:** im Radius von 0,7 sm um 42°22,5'N, 14°26,5'E, guter Haltegrund, bei Westwind gefährlich.
-- **Funk:** UKW-Kanal 12 oder 16. [@src-nga-pub131-2025, Abschn. 18.10, S. 439–440]
+### Hafen Ortona
 
-[QUELLE PRÜFEN: Liegeplätze und Marinas in Termoli, Vasto und Ortona]
+Der kleine Hafen Ortona (42°21'N, 14°25'E) wird von zwei Molen gebildet. Den Nordwestteil erreicht man durch ein betonntes Fahrwasser für höchstens 6,8 m Tiefgang, das ständig versandet. Landmarken sind eine Bogenstützmauer im Süden der Stadt, die Kathedrale mit Kuppel im Norden, eine Kirche mit Glockenturm 0,5 sm südlich davon und eine rötliche Brücke mit fünf Bögen über die Mündung des Arielli 3 sm NW. Das Feuer Ortona steht auf einem 24 m hohen Turm an der Wurzel der Nordmole: Fl.(2)W 6s, 23 m, 15 sm, mit AIS; am Kopf der Südmole Fl.R 3s, 9 m, 5 sm. Port Control hört UKW-Kanal 12 und 16.
 
-### Quellen
+**Sportboote halten 0,3 sm Abstand von Schiffen, die manövrieren oder vor Anker liegen.** Im Ankergebiet sind Fischen und andere Tätigkeiten verboten.
 
-- NGA, Pub. 131 (2011), 18.5 bis 18.10.
+### Liegeplätze für Yachten
+
+Im Hafen gibt es Liegeplätze für Yachten und Fischer. Man läuft von E zwischen den befeuerten Molenköpfen in den Handelshafen ein und hält dann nach SW zum Porto Turistico; die gebaggerte Fahrrinne ist betonnt. ADAC Skipper nennt 150 Liegeplätze für Yachten bis 20 m, höchstens 2,2 m Tiefgang und UKW-Kanal 9 (Verzeichnisangabe, gelesen am 08.12.2026). Eine Betreiberangabe war im Dezember 2026 nicht belegt.
+
+### Gefahren
+
+Die Molenköpfe weiträumig umfahren, dort ist es flacher. Einfahrt und Zufahrt versanden wegen einer Sandbarre. Um 42°19,3'N, 14°32,1'E steht ein Bohrkopf mit 1 sm Sperrkreis. Östlich des Hafens liegt ein Übungsgebiet für Löschflugzeuge; von Flugzeugen beim Wasserschöpfen 1 sm Abstand halten. Wegen Erdrutschen an der Steilküste kann die Capitaneria di porto Ortona Küstenabschnitte sperren (Ord. 62/2024); die geltende Fassung beim Hafenamt erfragen.
+
+### Ankern
+
+Ankern im Radius von 0,7 sm um 42°22,5'N, 14°26,5'E, guter Haltegrund, bei Westwind gefährlich.

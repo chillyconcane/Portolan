@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Ravenna mit Marina di Ravenna, Porto Corsini, Porto Garibaldi.
+Flachküste bis Porto Corsini, Ravenna mit Marinara, Porto Garibaldi.
 
 ## Ziel des Kapitels
 
@@ -13,7 +13,7 @@ Den Übergang zum Po-Delta beschreiben.
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 9.1 | Cervia bis Porto Corsini | `approved` |
-| 9.2 | Porto Corsini (Ravenna) | `approved` |
+| 9.2 | Porto Corsini und Ravenna | `revision` |
 | 9.3 | Porto Garibaldi | `approved` |
 
 ## Kapitelstatus
@@ -22,4 +22,4 @@ Den Übergang zum Po-Delta beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.

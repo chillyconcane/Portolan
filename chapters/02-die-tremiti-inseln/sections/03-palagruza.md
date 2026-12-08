@@ -2,22 +2,22 @@
 id: sec-02-03-palagruza
 number: '2.3'
 title: Palagruža
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 2.3 Palagruža
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Die kroatische Insel Palagruža mit Galijula, Feuern, Schutzgebiet und Verkehrstrennungsgebiet.
 
 ## Kurzbeschreibung
 
-San Domino, San Nicola, Meeresschutzgebiet, Isola Pianosa.
+Palagruža und Mala Palagruža, Galijula, Feuer, Fahrverbotszone, Verkehrstrennungsgebiet zwischen Pianosa und Palagruža.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,12 +27,22 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachrecherche 08.12.2026:** Riffe um Galijula bis etwa 0,5 sm und Fahrverbot 300 m um Palagruža in Pub. 131 (2025), 18.3, S. 437 bestätigt. Feuer Palagruža nach Pub. 113 (Nov. 2025), Nr. 11052: Fl.W. 17,5s, 110 m, 26 sm. Bericht: `research/nachrecherche-adria-west-2026-12-08.md` (#1256).
 
+**Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 131, 19. Aufl. 2025, berichtigt bis 05.07.2025 (PDF-Textebene, Abschn. 18.1–18.29, PDF-S. 441–456, elektronisch gelesen). Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11052, 11056. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-vom-gargano-bis-zum-po-delta-2026-12-08.yml. Keine Freigabe.
+
 ## Manuskript
 
-Palagruža (42°24'N, 16°16'E), eine kroatische Insel, ist hoch und felsig und steigt nahe dem Westende auf 103 m. Bis 0,2 sm westlich liegen teils spitze Überwasserfelsen. An der Südwestküste steht ein Leuchtfeuer auf einem 22 m hohen Turm. Mala Palagruža, 51 m hoch, ist mit dem Südostende durch flachen Grund verbunden; Galijula, 8 m hoch, liegt 3 sm OSO, von Riffen bis etwa 0,5 sm umgeben. Innerhalb von 300 m vor Palagruža ist die Fahrt verboten (Stand 2011). [@src-nga-pub131-2025, Abschn. 18.3, S. 436–437]
+### Palagruža
 
-Etwa auf halbem Weg zwischen Pianosa und Palagruža liegt ein Verkehrstrennungsgebiet, das für Kriegsschiffe, Tanker und Schiffe mit gefährlichen Stoffen Pflicht ist. [@src-nga-pub131-2025, Abschn. 17.21, S. 434–436]
+Palagruža (42°24'N, 16°16'E), eine kroatische Insel, ist hoch und felsig und steigt nahe dem Westende auf 103 m. Bis 0,2 sm westlich liegen teils spitze Überwasserfelsen. Das Hauptfeuer steht auf einem 22 m hohen Turm: Fl.W 17,5s, 110 m, 26 sm. Ein weiteres Feuer, Iso.R 2s, 96 m, 5 sm, ist von 264° bis 304° sichtbar. Mala Palagruža, 51 m hoch, ist mit dem Südostende durch flachen Grund verbunden.
 
-### Quellen
+### Galijula
 
-- NGA, Pub. 131 (2011), 18.3.
+Galijula, 8 m hoch, liegt 3 sm OSO von Palagruža und ist von Riffen bis etwa 0,5 sm umgeben.
+
+### Schutzgebiet und Fahrverbot
+
+Palagruža und Galijula sind ein kroatisches Meeresschutzgebiet. Nach dem Seehandbuch ist die Fahrt innerhalb von 300 m vor Palagruža verboten.
+
+### Verkehrstrennungsgebiet
+
+Etwa auf halbem Weg zwischen Pianosa und Palagruža liegt ein Verkehrstrennungsgebiet, das für Kriegsschiffe, Tanker und Schiffe mit gefährlichen Stoffen Pflicht ist. Sportboote queren es nach den Kollisionsverhütungsregeln möglichst rechtwinklig.

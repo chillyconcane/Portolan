@@ -1,0 +1,179 @@
+datum: '2026-12-08'
+weg: Claude in Chrome auf Peters Gerät (Browser 1); Seiten als Text gelesen. WebFetch aus der Cloud-Umgebung nicht erlaubt
+  (Domainsperre), Websuche nur zum Auffinden. Zwei amtliche PDFs mit Peters Zustimmung (08.12.2026) in seinen Download-Ordner
+  geladen und von dort übernommen.
+hinweis: Erreichbarkeit und Abruf belegen keinen fachlichen Gültigkeitsstand; undatierte Betreiberseiten sind als solche gekennzeichnet.
+  Telefonnummern stehen im Lesetext nur als Funktionsnummern der Betreiber.
+websuche_nur_hinweis: Angaben, die nur aus Suchergebnissen von Hafenverzeichnissen stammen (Rodi Garganico, Termoli, Ortona,
+  Porto San Giorgio, Numana, Cesenatico, Porto Garibaldi, UKW Rimini), sind im Lesetext als Angaben aus Hafenverzeichnissen
+  gekennzeichnet. Im zweiten Durchgang (08.12.2026) die Verzeichnisseiten bei ADAC Skipper und Navily einzeln gelesen und als Verzeichnisangabe mit Quelle eingetragen (Befund b-001 erledigt).
+abrufe:
+- url: https://marinedi.com/marina-di-vieste/
+  quelle: src-web-marinedi-vieste
+  ergebnis: gelesen
+  inhalt: Weiterleitung von marinadivieste.it. Position 41°53'26"N, 16°10'50"E; 200 Plätze, bis 30 m, Tiefe höchstens 3,8
+    m; Wellenbrecher 940 m, Gegenmole 300 m; vier feste Stege; offen für Tramontana und Grecale; UKW 06 rund um die Uhr; Büro
+    8–20 Uhr; Tel. Im Fließtext abweichend „bis 60 m“; übernommen sind die Werte der Datentabelle.
+  abschnitte: '1.3'
+- url: https://my-sea.com/de/poi/italy/apulia/vieste/marina-di-vieste/
+  quelle: —
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe: 200 Plätze mit Muringleinen. Nur Abgleich, nicht im Lesetext verwendet.'
+  abschnitte: —
+- url: https://www.marinape.com/ und https://www.marinape.com/il-porto/
+  quelle: src-web-marinape
+  ergebnis: gelesen
+  inhalt: 1000 Plätze mit Muringleinen an festen und schwimmenden Stegen; UKW 06 (Arbeitskanal) und 16; 42°27,7'N, 14°14,3'E;
+    Einfahrt nach SO; Tel.; Gastplätze per Formular. Keine Tiefenangabe.
+  abschnitte: '4.1'
+- url: https://www.marinadorica.it/en/characteristics/ und /en/discover-the-marina/
+  quelle: src-web-marinadorica
+  ergebnis: gelesen
+  inhalt: 43°36,65'N, 13°28,91'E; 2,5–3,2 m Hauptbecken, über 5 m Ostbecken, Sand; Einfahrt bei Niedrigwasser unter 3 m; ab
+    2,2 m Tiefgang Wasserstand prüfen; unter 3 kn; Einfahrt nach WNW, UKW 8; von NO vertauschte Leitfeuer; Festmachhilfe 7–21
+    Uhr Sommer, 8–20 Uhr Winter; Tankstelle ganzjährig; 1320 Plätze; Tel.
+  abschnitte: '6.3'
+- url: https://marinadeicesari.it/ (/il-marina/, /highlights/)
+  quelle: src-web-marinadeicesari
+  ergebnis: gelesen
+  inhalt: Schutz durch Außenschüttung und Lage der Einfahrt; Festmachhilfe an Land und mit Schlauchboot; Tankstelle; Tel.
+    Keine Tiefen, Platzzahl oder UKW.
+  abschnitte: '7.3'
+- url: https://www.marinadirimini.com/marina-di-rimini/ und /en/
+  quelle: src-web-marinadirimini
+  ergebnis: gelesen
+  inhalt: 622 Plätze bis 45 × 9 m; 4 m bei mittlerem Wasserstand, mittlerer Tidenhub etwa 63 cm; Zufahrt durch den alten Kanalhafen;
+    44°04,64'N, 12°34,40'E; Tel. Kein UKW-Kanal.
+  abschnitte: '8.4'
+- url: https://www.marinara.it/it/
+  quelle: src-web-marinara
+  ergebnis: gelesen
+  inhalt: 1074 Plätze an Schwimmstegen zwischen zwei Dämmen; gleichbleibend 5 m; Festmachhilfe ganzjährig rund um die Uhr;
+    UKW 10; Tel.
+  abschnitte: '9.2'
+- url: https://www.marinaportosangiorgio.it/
+  quelle: —
+  ergebnis: nicht_gelesen
+  inhalt: Zertifikatsfehler im Browser; nicht geöffnet.
+  abschnitte: '5.3'
+- url: https://marinedi.com/marina-di-porto-san-giorgio/
+  quelle: —
+  ergebnis: nicht_gefunden
+  inhalt: Seite nicht vorhanden (404).
+  abschnitte: '5.3'
+- url: https://www.parcogargano.it/approvato-il-disciplinare-provvisorio-delle-attivita-consentite-nellarea-marina-protetta-isole-tremiti-annualita-2026/
+  quelle: src-web-parcogargano-tremiti-2026
+  ergebnis: gelesen
+  inhalt: Bekanntmachung mit Links auf Disciplinare 2026 und Del. Com. 4/2026 und 5/2026.
+  abschnitte: '2.1'
+- url: https://www.parcogargano.it/wp-content/uploads/2026/04/DISCIPLINARE-TREMITI-2026_def.pdf
+  quelle: src-web-parcogargano-tremiti-2026
+  ergebnis: heruntergeladen
+  inhalt: 'Mit Zustimmung von Peter in seinen Download-Ordner geladen (SHA-256 beginnt mit c0189c0b98f0), Textebene gelesen:
+    Art. 11 (Fahrt: Zone A verboten, Zone B Motor nur mit Genehmigung, 5 kn; Zone C frei, 5 kn bis 300 m, 10 kn bis 600 m;
+    keine Grotten mit Motor; keine Wassermotorräder), Art. 12 (160 Bojen 01.05.–30.09.2026, Lagen und Größen, bis 16 kn Wind,
+    3 kn Annäherung), Art. 13 (Ankern nur Zone C auf Sand oder Kies). Zonenkarte (Allegato 1) nicht ausgewertet.'
+  abschnitte: 2.1, 2.2
+- url: https://www.torredelcerrano.it/delimitazione-e-zonazione-amp
+  quelle: src-web-torredelcerrano-zonazione
+  ergebnis: gelesen
+  inhalt: 'Grundlagen: D.M. 21.10.2009 (Einrichtung), D.M. 218/2009 (Regelung), D.M. 11/2017 (Ausführungsregelung), Ord. 2/2013
+    der Capitaneria (Verbot für Handelsschiffe über 500 BRZ im angrenzenden Gebiet); Tel. des Konsortiums.'
+  abschnitte: '4.2'
+- url: https://www.torredelcerrano.it/docs/dm_28_07_2009_torre_cerrano.pdf
+  quelle: src-doc-dm218-2009-cerrano
+  ergebnis: heruntergeladen
+  inhalt: 'Mit Zustimmung von Peter in seinen Download-Ordner geladen (SHA-256 beginnt mit 3c954ea74b6a); Bild-PDF ohne Textebene,
+    Seiten 3–6 als Bild gelesen: Art. 4 (Zonen B, C, D mit Eckpunkten WGS 84), Art. 5 (zulässige Tätigkeiten, Geschwindigkeiten
+    5/10 kn, Umweltanforderungen an Boote). D.M. 11/2017 nicht gelesen.'
+  abschnitte: '4.2'
+- url: https://skipper.adac.de/marina/marina-di-san-pietro
+  quelle: src-web-adac-san-pietro
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche zweiter Durchgang: 388 Plätze, bis 30 m, 3,5 m, UKW 16, Wasserstandswechsel, Ansteuerung.'
+  abschnitte: '3.2'
+- url: https://skipper.adac.de/marina/porto-di-ortona
+  quelle: src-web-adac-ortona
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche zweiter Durchgang: 150 Plätze, bis 20 m, 2,2 m, UKW 9, Ansteuerung.'
+  abschnitte: '3.4'
+- url: https://skipper.adac.de/marina/marina-di-porto-san-giorgio
+  quelle: src-web-adac-porto-san-giorgio
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche zweiter Durchgang: 824 Plätze, bis 50 m, 3 m, UKW 14, Ansteuerung.'
+  abschnitte: '5.3'
+- url: https://skipper.adac.de/marina/marina-dei-cesari
+  quelle: src-web-adac-marina-dei-cesari
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche zweiter Durchgang: 440 Plätze, 3,5 m, UKW 8, Ansteuerung.'
+  abschnitte: '7.3'
+- url: https://skipper.adac.de/marina/marina-di-rimini
+  quelle: src-web-adac-rimini
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche zweiter Durchgang: 640 Plätze, bis 43 m, 4,5 m, UKW 69, Ansteuerung; weicht von
+    der Betreiberangabe ab (622 Plätze, 4 m).'
+  abschnitte: '8.4'
+- url: https://skipper.adac.de/marina/porto-turistico-di-cesenatico
+  quelle: src-web-adac-cesenatico
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche zweiter Durchgang: 280 Plätze, bis 22 m, 2 m; kein UKW-Kanal.'
+  abschnitte: '8.5'
+- url: https://www.navily.com/port/porto-turistico-di-rodi-garganico/899
+  quelle: src-web-navily-rodi
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche zweiter Durchgang: 310 Plätze, bis 45 m, 4 m, UKW 9, Position 41°55''56"N, 15°53''18"E.'
+  abschnitte: '1.4'
+- url: https://www.navily.com/port/porto-di-numana/910
+  quelle: src-web-navily-numana
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche zweiter Durchgang: 780 Plätze, bis 24 m, 1,6 m, Position 43°30''36"N, 13°37''30"E;
+    kein UKW-Kanal.'
+  abschnitte: '6.1'
+- url: https://www.navily.com/port/marina-degli-estensi/922
+  quelle: src-web-navily-marina-degli-estensi
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche zweiter Durchgang: 300 Plätze, bis 20 m, 4 m, Position 44°40''16"N, 12°14''03"E;
+    kein UKW-Kanal.'
+  abschnitte: '9.3'
+- url: https://skipper.adac.de/marina/circolo-nautico-v-migliori
+  quelle: src-web-adac-giulianova
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche dritter Durchgang: 90 Plätze, bis 19 m, 2,5 m, UKW 9, Ansteuerung, GPS 42.75537,
+    13.97857.'
+  abschnitte: '4.3'
+- url: https://skipper.adac.de/marina/circolo-nautico-sambenedettese-base-nautica
+  quelle: src-web-adac-san-benedetto
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche dritter Durchgang: 500 Plätze, 4,5 m, Wasserstandswechsel 0,6 m, Ansteuerung,
+    GPS 42.95682, 13.89108; kein UKW-Kanal.'
+  abschnitte: '5.2'
+- url: https://skipper.adac.de/marina/porto-turistico
+  quelle: src-web-adac-civitanova
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche dritter Durchgang: 600 Plätze, Ansteuerung, GPS 43.31595, 13.73502; kein Tiefgang,
+    kein UKW-Kanal.'
+  abschnitte: '5.4'
+- url: https://skipper.adac.de/marina/marina-di-cattolica
+  quelle: src-web-adac-cattolica
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche dritter Durchgang: 140 Plätze, bis 40 m, 4 m, UKW 12, GPS 43.97003, 12.75047.'
+  abschnitte: '8.2'
+- url: https://skipper.adac.de/marina/portoverde
+  quelle: src-web-adac-portoverde
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche dritter Durchgang: 350 Plätze, bis 20 m, 3,5 m, Wasserstandswechsel 0,6 m, Ansteuerung,
+    GPS 43.97337, 12.71937.'
+  abschnitte: '8.2'
+- url: https://skipper.adac.de/marina/marina-di-cervia
+  quelle: src-web-adac-cervia
+  ergebnis: gelesen
+  inhalt: 'Verzeichnisangabe, Nachrecherche dritter Durchgang: 260 Plätze, 3,5 m, UKW 10, Wasserstandswechsel 0,6 m, Ansteuerung,
+    GPS 44.26905, 12.35982.'
+  abschnitte: '8.6'
+- url: https://skipper.adac.de/sitemap-marina.xml
+  quelle: —
+  ergebnis: nicht_gefunden
+  inhalt: 'Kein ADAC-Skipper-Eintrag für Vasto, Senigallia, Pesaro und Riccione: weder im Marina-Verzeichnis (Stand 05.09.2025)
+    noch unter naheliegenden Adressen noch in den Umgebungslisten der Nachbarhäfen (Fano, Rimini, Termoli, Ortona, Civitanova,
+    Portoverde).'
+  abschnitte: 3.3, 7.2, 7.4, 8.3

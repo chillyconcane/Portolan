@@ -4,14 +4,17 @@ project:
   title_short: Vom Gargano bis zum Po-Delta
   working_title: Vom Gargano bis zum Po-Delta
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 4 des Quellbands buch/italiens-ostkueste.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
-  target_audience: 'Skipper, die einen Törn an der italienischen Adriaküste und im Golf von Tarent selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
+  description_short: 'Revierband der Serie Adria: Vom Gargano bis zum Po-Delta.'
+  description: Die italienische Adriaküste von der Testa del Gargano über Vieste, die Tremiti, Termoli,
+    Pescara, Ancona, Rimini und Ravenna bis Porto Garibaldi am Südrand des Po-Deltas, mit Pianosa und Palagruža.
+    Eigenständige Revierbeschreibung mit Ortsgliederung, Schutzgebietsregeln, Feuern nach dem Leuchtfeuerverzeichnis
+    2025 und interner Belegführung; variable Angaben mit ausgewiesenen Prüfgrenzen.
+  target_audience: 'Skipper, die einen Törn an der italienischen Adriaküste selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
-  status: concept
+  status: draft
   current_edition: 0
 ai_settings:
   hallucination_policy: strict
@@ -75,7 +78,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
-      title: Überblick
+      title: Gebrauch, Gargano und Küstensperren
       path: chapters/01-vieste-und-peschici/sections/01-ueberblick.md
     - id: sec-01-02-testa-del-gargano-bis-vieste
       title: Testa del Gargano bis Vieste
@@ -143,7 +146,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
-      title: Überblick
+      title: Plattformen und Wracks bis Ancona
       path: chapters/05-von-san-benedetto-bis-civitanova/sections/01-ueberblick.md
     - id: sec-05-02-san-benedetto-del-tronto
       title: San Benedetto del Tronto
@@ -180,7 +183,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-07-01-ueberblick
-      title: Überblick
+      title: Plattformen zwischen Ancona und Pesaro
       path: chapters/07-fano-und-pesaro/sections/01-ueberblick.md
     - id: sec-07-02-esino-bis-senigallia
       title: Esino bis Senigallia
@@ -197,7 +200,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-08-01-ueberblick
-      title: Überblick
+      title: Plattformen und Sperrgebiete bis Porto Corsini
       path: chapters/08-rimini-und-cervia/sections/01-ueberblick.md
     - id: sec-08-02-cattolica
       title: Cattolica
@@ -223,7 +226,7 @@ structure:
       title: Cervia bis Porto Corsini
       path: chapters/09-ravenna-und-porto-garibaldi/sections/01-cervia-bis-porto-corsini.md
     - id: sec-09-02-porto-corsini-ravenna
-      title: Porto Corsini (Ravenna)
+      title: Porto Corsini und Ravenna
       path: chapters/09-ravenna-und-porto-garibaldi/sections/02-porto-corsini-ravenna.md
     - id: sec-09-03-porto-garibaldi
       title: Porto Garibaldi
@@ -239,14 +242,18 @@ style:
   features:
   - Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten
   - Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend
-  - Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen
   - Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben
   - keine touristischen Werbeformeln, keine Anekdoten
+  - Eigenständige Herausgebersprache; genau ein Quellenverzeichnis am Buchende, interne Belegführung in research/.
+  - 'Gemeinsame Regeln: site/PORTOLAN-REDAKTIONSREGELN.md. Redaktionsstand nur im belegten fachlichen Umfang ausweisen.'
   source: übernommen aus Band 1 „Ostadria“ am 3.12.2026
 public:
   show: true
 sources:
+  enabled: true
   bibliography:
+    enabled: true
+    scope: all
     title: Für die Recherche verwendete Quellen
 cover:
   image: cover/front.png

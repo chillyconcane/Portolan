@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Testa del Gargano, Vieste, Peschici, Rodi Garganico.
+Gebrauch und Redaktionsstand, Steilküste und Sperren am Gargano, Vieste mit Marina, Peschici, Rodi Garganico, Lagunen.
 
 ## Ziel des Kapitels
 
@@ -12,11 +12,11 @@ Die Nordküste des Gargano beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `approved` |
+| 1.1 | Gebrauch, Gargano und Küstensperren | `revision` |
 | 1.2 | Testa del Gargano bis Vieste | `approved` |
 | 1.3 | Vieste | `revision` |
-| 1.4 | Peschici und Rodi Garganico | `approved` |
-| 1.5 | Monte d'Elio und Lago di Lesina | `approved` |
+| 1.4 | Peschici und Rodi Garganico | `revision` |
+| 1.5 | Monte d'Elio und Lago di Lesina | `revision` |
 
 ## Kapitelstatus
 
@@ -24,4 +24,4 @@ Die Nordküste des Gargano beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.
