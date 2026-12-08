@@ -178,3 +178,13 @@ abrufe:
   ergebnis: nicht ausgewertet
   inhalt: Verwaltungsplan Karaburun-Sazan (2015, 12 MB); Textebene im Browser nicht auslesbar. Befund b-008.
   abschnitte: '7.1'
+- url: https://skipper.adac.de/marina/orikum-marina-orikum
+  quelle: src-web-adac-skipper-orikum
+  ergebnis: gelesen
+  inhalt: Auf Hinweis von Peter. Max. 30 m, Tiefgang 3,5 m, Funkkanal 15.
+  abschnitte: '6.3'
+- url: https://www.navily.com/de/port/marina-orikum/1247
+  quelle: src-web-navily-orikum
+  ergebnis: gelesen
+  inhalt: Auf Hinweis von Peter. Position, UKW 15, 600 Plätze, 3,5 m, 30 m; Reservierungsempfehlung aus einer Bewertung.
+  abschnitte: '6.3'

@@ -3,11 +3,13 @@ befunde:
 - id: b-001
   abschnitt: sec-06-03-warnungen-der-vorlage
   art: fakt
-  schweregrad: wesentlich
-  befund: 'Marina Orikum: UKW-Kanal, Tiefen in Einfahrt und Becken, Platzgrößen und Position beim Betreiber nicht veröffentlicht;
-    Text verweist auf Nachfrage vor dem Anlaufen. Nachrecherche 08.12.2026: Betreiberseite erneut gelesen, weiter keine Angaben;
-    Web-Verzeichnisse widersprechen sich (UKW 13 oder 15, 70 bis 600 Plätze) und wurden nicht übernommen.'
-  richtung: Nur durch Anfrage beim Betreiber oder Ortsbesuch lösbar; Position im Korrekturlauf (OSM) belegen.
+  schweregrad: mittel
+  befund: 'Marina Orikum: Betreiber veröffentlicht weder UKW-Kanal noch Tiefen, Größengrenzen oder Position. Auf Hinweis von
+    Peter (08.12.2026) Hafenverzeichnisse ADAC Skipper und Navily gelesen: übereinstimmend UKW 15, bis 30 m Länge und 3,5
+    m Tiefgang, 600 Plätze; Navily-Position 40°20''23"N, 19°28''24"E übernommen (Genauigkeit 0,3 sm). Text kennzeichnet die
+    Verzeichnisse als Quelle und verweist für Platz und Tiefe auf den Betreiber. Offen: Tiefen in Einfahrt und Becken; keine
+    Quelle nennt sie.'
+  richtung: Tiefen beim Betreiber erfragen oder aus aktueller Seekarte belegen; Position im Korrekturlauf mit OSM abgleichen.
   status: offen
 - id: b-002
   abschnitt: sec-04-02-durres

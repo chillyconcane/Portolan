@@ -4,7 +4,7 @@ Datum: 08.12.2026. Ausgangscommit: 4d5123c7 (`buch/test-albanien`). Umfang: alle
 
 ## Gesamtstand
 
-Ortsbezogen gegliedert, eigenständig neu gefasst und fachlich gegen Seehandbuch, Feuerverzeichnis 2025 sowie Behörden- und Betreiberseiten abgeglichen. **Nicht veröffentlichungsfertig:** nach der Nachrecherche (zweiter Durchgang, unten) bleiben vier wesentliche und weitere mittlere und geringe Befundgruppen offen (Liste unten, maschinenlesbar in `initialisierung-albanien-2026-12-08.yml`). Alle Abschnitte stehen auf `revision`, der neue Abschnitt 9.4 auf `writing`; keine neue Abschnitts-, Kapitel- oder Bildfreigabe.
+Ortsbezogen gegliedert, eigenständig neu gefasst und fachlich gegen Seehandbuch, Feuerverzeichnis 2025 sowie Behörden- und Betreiberseiten abgeglichen. **Nicht veröffentlichungsfertig:** nach der Nachrecherche (zweiter Durchgang, unten) bleiben drei wesentliche und weitere mittlere und geringe Befundgruppen offen (Liste unten, maschinenlesbar in `initialisierung-albanien-2026-12-08.yml`). Alle Abschnitte stehen auf `revision`, der neue Abschnitt 9.4 auf `writing`; keine neue Abschnitts-, Kapitel- oder Bildfreigabe.
 
 ## Arbeitsfolge
 
@@ -49,9 +49,9 @@ Bildobjekte der Pub. 132, PDF-S. 143–153, mit PyMuPDF geprüft: vier Bildobjek
 
 Abschnittszahl und Befundgruppen getrennt; gemeinsame Hinweise einmal gezählt.
 
-1. **Wesentlich, offen (4):** Marina Orikum Betriebsdaten (b-001); Yachtliegeplätze Shëngjin, Durrës, Vlorë, Sarandë (b-002); Himarë Hafendaten und Riviera-Buchten (b-004); Lage der Kernzone und Geltung der Zonenregeln im Meeresnationalpark Karaburun-Sazan (b-008). Alle vier sind mit veröffentlichten Quellen nicht weiter lösbar und brauchen eine Anfrage bei Betreiber, Agent, Hafenkapitanat oder Schutzgebietsverwaltung.
+1. **Wesentlich, offen (3):** Yachtliegeplätze Shëngjin, Durrës, Vlorë, Sarandë (b-002); Himarë Hafendaten und Riviera-Buchten (b-004); Lage der Kernzone und Geltung der Zonenregeln im Meeresnationalpark Karaburun-Sazan (b-008). Alle drei sind mit veröffentlichten Quellen nicht weiter lösbar und brauchen eine Anfrage bei Agent, Hafenkapitanat oder Schutzgebietsverwaltung.
 2. **Wesentlich, erledigt (3):** Shëngjin Tarif und Richtfeuerlinie (b-003), Lotsenpflicht für Sportboote (b-005), Einreiseverfahren (b-006).
-3. **Mittel (10):** Einklarierungshäfen und Durchführungsbeschluss (b-023), Kosten (b-007), Schutzgebietsregeln Karavasta, Vjosë-Nartë, Butrint (b-009), Bojana (b-010), Seman (b-011), Kep i Lagit (b-013), Feuer Sarandë (b-017), 20 Positionslücken (b-019), Bilder (b-020), Satz und Drucklayout (b-021).
+3. **Mittel (11):** Marina Orikum, Tiefen in Einfahrt und Becken (b-001, nach Hinweis von Peter aus Hafenverzeichnissen ergänzt und herabgestuft); Einklarierungshäfen und Durchführungsbeschluss (b-023), Kosten (b-007), Schutzgebietsregeln Karavasta, Vjosë-Nartë, Butrint (b-009), Bojana (b-010), Seman (b-011), Kep i Lagit (b-013), Feuer Sarandë (b-017), 20 Positionslücken (b-019), Bilder (b-020), Satz und Drucklayout (b-021).
 4. **Gering (6):** Rodonit-Höhe (b-012), Sazan (b-014), Wellenbrecherfeuer Vlorë (b-015), Nr. 14370 (b-016), Inseln von Ksamil (b-018), bandübergreifende Hinweise (b-022).
 5. **Bandübergreifend:** EU-Grundlagen (`banduebergreifende-nachpruefungen.yml`, b-001) betroffen, Fachstatus offen. Bojana-Position kann Band 7 betreffen; Grundlagenband Adria Ost 8.4 ohne Gesetz 127/2020. Zentrale Vormerkung in `research/nachpruefungen.yml` auf `main` noch anzulegen.
 
@@ -64,7 +64,8 @@ Auf Peters Entscheidung vom 08.12.2026 die sieben wesentlichen Befunde mit amtli
 - **Shëngjin (b-003, erledigt):** Tarif 2022 in beiden Sprachfassungen ausgewertet; keine eigenen Yachtliegeplätze (in b-002 zusammengeführt).
 - **Yachtliegeplätze (b-002, offen):** Tarif Durrës 2021 gelesen (Yachten von der Hafen- und Kanalgebühr befreit, keine Yachtklasse bei der Liegegebühr); Durrës Yachts & Marina weiter geplant; Hafenverwaltung Sarandë ohne Angaben.
 - **Karaburun-Sazan (b-008, offen):** Zonenregeln aus dem Regierungsentwurf 2021 (Konsultation 371) als Entwurf übernommen; Beschluss Nr. 59/2022 enthält keine Zonenregeln. Lage der Kernzone offen.
-- **Marina Orikum (b-001) und Himarë (b-004), offen:** keine neue amtliche oder Betreiberangabe.
+- **Marina Orikum (b-001):** auf Peters Hinweis UKW 15, Größengrenzen und Lage aus ADAC Skipper und Navily ergänzt; nur Tiefen offen, auf mittel herabgestuft.
+- **Himarë (b-004), offen:** keine neue amtliche oder Betreiberangabe.
 - Neue Quellen: `src-law-al-43-2020`, `src-reg-al-pilotim-2024`, `src-vkm-al-59-2022`, `src-doc-konsultim-371-karaburun`, `src-web-akzm-gov-karaburun`, `src-web-apd-tarifat-2021`, `src-web-durresyachtsmarina`.
 
 ## Ausgeführte Prüfungen

@@ -1,4 +1,4 @@
-source_commit: 4d5123c7435b2edf4cb82c5fb239e0637be9a3de
+source_commit: 2ce42faca240e49c7a330a7e16e8027a732ab1b5
 note: Ergänzende maschinenlesbare Zuordnung von Buch-Orten zu Unterabschnitten (### im Manuskript); native Buch-Orte
   verweisen weiterhin auf Abschnitts-IDs. Keine Änderung der Programmschemata. OSM-Abgleich der Lücken erst im Korrekturlauf.
 links:
@@ -501,6 +501,12 @@ links:
   section_path: chapters/07-sazan-und-karaburun/sections/01-karaburun.md
   heading: Kep i Gjuhëzës und Kep i Karlovecit
   heading_ordinal: 1
+  match: heading
+- place_id: pl-vlore
+  section_id: sec-07-01-karaburun
+  section_path: chapters/07-sazan-und-karaburun/sections/01-karaburun.md
+  heading: Meeresnationalpark Karaburun-Sazan
+  heading_ordinal: 2
   match: heading
 - place_id: pl-vlore
   section_id: sec-08-01-ueberblick
@@ -1032,8 +1038,6 @@ position_gaps:
   reason: Im Text nur die Position des Feuers Karavasta zwischen den Mündungen; keine Position der Lagune.
 - place_id: pl-marina-vlore
   reason: Im Bau (Eröffnung laut Betreiber Sommer 2028); keine Position veröffentlicht.
-- place_id: pl-orikum
-  reason: Betreiber veröffentlicht keine Position; Stadtposition nicht als Marinaposition verwenden.
 - place_id: pl-gjiri-i-dukatit
   reason: Keine Position der Bucht; nur Feuer Kep i Pasha Liman.
 - place_id: pl-karaburun

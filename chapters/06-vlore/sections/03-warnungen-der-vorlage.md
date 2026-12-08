@@ -29,11 +29,13 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Feuerabgleich 08.12.2026:** Feuer Gji Dukatit/Kep i Pasha Liman (14360) gegen Pub. 113, November 2025.
 
+**Nachrecherche 08.12.2026 (wesentliche Befunde):** Hafenverzeichnisse ADAC Skipper und Navily im Browser gelesen (Hinweis von Peter, 08.12.2026); UKW-Kanal, Größengrenzen und Lage ergänzt (b-001).
+
 ## Manuskript
 
 ### Marina Orikum
 
-Die Marina Orikum liegt im Südosten der Bucht von Vlorë bei der Stadt Orikum. Der Betreiber nennt mehr als 600 Liegeplätze, Hilfe an der Tankstelle, Unterstützung bei Zoll und Einreise als offizieller Einreisehafen, einen Ausrüster mit örtlicher Werkstatt und Wachdienst rund um die Uhr. Er vermietet Liegeplätze für die Saison, über den Winter und langfristig; Kontakt +355 68 6039 888, info@marinaorikum.com. Platzgrößen, Tiefen in Einfahrt und Becken und ein UKW-Kanal sind beim Betreiber nicht veröffentlicht; vor dem Anlaufen erfragen. Eine Position der Marina liegt nicht vor.
+Die Marina Orikum liegt im Südosten der Bucht von Vlorë bei der Stadt Orikum. Der Betreiber nennt mehr als 600 Liegeplätze, Hilfe an der Tankstelle, Unterstützung bei Zoll und Einreise als offizieller Einreisehafen, einen Ausrüster mit örtlicher Werkstatt und Wachdienst rund um die Uhr. Er vermietet Liegeplätze für die Saison, über den Winter und langfristig; Kontakt +355 68 6039 888, info@marinaorikum.com. Die Hafenverzeichnisse ADAC Skipper und Navily nennen UKW-Kanal 15 und Plätze für Yachten bis 30 m Länge und 3,5 m Tiefgang; Navily gibt die Lage mit 40°20,4'N, 19°28,4'E an. Der Betreiber selbst veröffentlicht diese Angaben nicht, Tiefen in Einfahrt und Becken nennt keine der Quellen. Platz und Tiefe vor dem Anlaufen beim Betreiber erfragen; Nach einem Seglerbericht auf Navily empfiehlt die Marina, zwei bis drei Tage im Voraus zu reservieren.
 
 ### Sperrgebiet und Ankerverbot
 

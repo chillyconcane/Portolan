@@ -319,6 +319,14 @@ places:
   sections:
   - sec-01-01-bojana
   - sec-06-03-warnungen-der-vorlage
+  position:
+    lat: 40.34
+    lon: 19.47333
+    accuracy: 0.3
+    accuracy_unit: sm
+    source: text
+    note: 'Hafenverzeichnis Navily (Abruf 08.12.2026): 40°20''23"N, 19°28''24"E; Punkt: Marina; Betreiber veröffentlicht
+      keine Position'
 - id: pl-kep-i-pasha-liman
   name: Kep i Pasha Liman
   kind: Kap

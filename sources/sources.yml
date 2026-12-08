@@ -352,3 +352,33 @@ references:
     ohne Termin oder Platzzahl. Nicht amtlich.
   gw:
     kind: web
+- id: src-web-adac-skipper-orikum
+  type: webpage
+  title: 'Orikum Marina – Liegeplätze & Hafeninfos'
+  author:
+  - literal: ADAC Skipper
+  URL: https://skipper.adac.de/marina/orikum-marina-orikum
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Hafenverzeichnis; Schiffslänge max. 30 m, Tiefgang max. 3,5 m, Funkkanal 15, Betonnung und Befeuerung.
+    Nicht amtlich, Stand der Angaben nicht genannt.
+  gw:
+    kind: web
+- id: src-web-navily-orikum
+  type: webpage
+  title: Marina Orikum
+  author:
+  - literal: Navily
+  URL: https://www.navily.com/de/port/marina-orikum/1247
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Hafenverzeichnis mit Seglerbewertungen; Position 40°20'23"N, 19°28'24"E, UKW 15, 600 Plätze, Tiefgang
+    3,5 m, Länge 30 m; Bewertung mit der Reservierungsempfehlung undatiert gelesen. Nicht amtlich.
+  gw:
+    kind: web
