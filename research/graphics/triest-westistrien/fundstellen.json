@@ -10,7 +10,7 @@
     "section_id": "sec-07-03-rt-korente-bis-rt-barbariga",
     "sha256": "79cd89571d73ef549c4013987271c8c7c8b37cd71ea5b826ff41e335235c7d7d",
     "check": "byte-gleich mit dem Bildobjekt der PDF (xref 3625)",
-    "status": "Originalausschnitt, nicht überarbeitet, nicht freigegeben",
+    "status": "Originalausschnitt unverändert; Umzeichnung img-02-07-rovinj-ansicht im Portolan-Stil übernommen (PR #563, Bildfreigabe Peter 05.12.2026)",
     "rights": "US-Regierungswerk (NGA), gemeinfrei; Herkunft beim Bild nennen",
     "chapter_id": "ch-07-rovinj",
     "subsection": "Rovinj – Ansicht",
@@ -30,7 +30,8 @@
     "subsection": null,
     "sha256": "4115f1ff29e1a9a2067250311ce9b9818944a88f52b9888fe606c1bca6fcff16",
     "check": "byte-gleich mit dem Bildobjekt der PDF (xref 3659)",
-    "status": "Original extrahiert, Bearbeitung und Bildfreigabe offen",
-    "rights": "Rechte vor Verwendung prüfen; Quellenangabe allein ist keine Bildfreigabe"
+    "status": "NGA-Foto als Buchbild img-02-06-rt-zub-leuchtfeuer-foto übernommen, Bildfreigabe Peter 08.12.2026",
+    "rights": "US-Regierungswerk (NGA), gemeinfrei; kein fremder Bildnachweis auf PDF-S. 476 (geprüft 08.12.2026)",
+    "derived_image_id": "img-02-06-rt-zub-leuchtfeuer-foto"
   }
 ]
