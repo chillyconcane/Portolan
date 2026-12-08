@@ -31,6 +31,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Rt Kremik (43°35'N, 15°56'E), 4,3 sm NNW von Rt Movar, steigt steil aus dem Meer und ist leicht zu erkennen. Er trägt ein Feuer auf einem auffälligen 8 m hohen Turm (Fl W 3s, sichtbar 339° bis 205°, Stand 2025).
 
+![](bild:img-04-10-primosten-skizze)
+
 ### Luka Peleš
 
 Die Luka Peleš öffnet sich 1 sm südlich von Rt Kremik und hat zwei Arme; im nördlichen liegt die Marina Kremik. Vor der Bucht ist Ankern verboten; das Verbotsgebiet ist in der Seekarte eingetragen. Auf dem Riff vor der Bucht steht ein Feuer (Plićina Peleš, Fl R, Stand 2025).
