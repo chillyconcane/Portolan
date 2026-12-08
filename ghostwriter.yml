@@ -1,16 +1,16 @@
 data_version: 1   # Datenstruktur-Version des Buchs (scripts/migrate_project.py), nicht von Hand ändern
 project:
-  title: ""
+  title: "Bozburun-Halbinsel und Datça"
   title_short: "Bozburun-Halbinsel und Datça"          # Kurztitel für Badge, Listen und Auflagen-Namen
   working_title: "Bozburun-Halbinsel und Datça"
   subtitle: ""
   author: "Peter Löffler"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: ""   # ein Satz
-  description: ""          # ausführliche Beschreibung
-  target_audience: ""
-  book_type: ""
+  description_short: "Revierband der Serie Türkische Ägäis: Westseite der Bozburun-Halbinsel, Golf von Hisarönü (Golf von Symi) und die Datça-Halbinsel bis Knidos."   # ein Satz
+  description: "Westseite der Bozburun-Halbinsel, Golf von Hisarönü (Golf von Symi) und die Datça-Halbinsel bis Knidos. Ost: Alobi Burnu (Anschluss Lykien und Zypern). Nord: Knidos und die Nordküste der Datça-Halbinsel im Band Golf von Gökova. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Noch nicht initialisiert: Gerüst mit Ortsplanung, Inhalte folgen im Initialisierungs-PR."          # ausführliche Beschreibung
+  target_audience: "Skipper, die einen Törn an der türkischen Ägäisküste zwischen Bodrum und den Dardanellen selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
+  book_type: "Fachbuch"
   status: "concept"
   current_edition: 0       # letzte erschienene Auflage, 0 = noch keine
 
@@ -89,6 +89,7 @@ typesetting:
 #         title: "Zielsetzung"
 #         path: chapters/01-einleitung/sections/01-zielsetzung.md
 structure:
+  subsections: true
   chapters: []
 
 public:
@@ -96,3 +97,19 @@ public:
   search: true
   feedback: "off"
   theme: revier
+
+style:
+  perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
+  tense: Präsens
+  address: keine direkte Leseransprache als Grundform; Handlungsempfehlungen knapp im Imperativ oder unpersönlich
+  register: neutrales Standarddeutsch für Leser in Deutschland, Österreich und der Schweiz; seemännische Fachsprache auf dem Niveau eines Segelscheins
+  tone:
+  - sachlich
+  - knapp und nüchtern, wie ein Hafenhandbuch
+  features:
+  - Ortsnamen in der Landesschreibweise mit diakritischen Zeichen; deutsche Exonyme in Klammern beim ersten Auftreten
+  - Positionen als Breite und Länge in Grad und Minuten, Entfernungen in Seemeilen, Tiefen und Höhen in Metern, Peilungen rechtweisend
+  - Jede änderungsanfällige Angabe (Liegeplätze, Gebühren, Funkkanäle, Vorschriften, Seezeichen) mit Quelle und Stand belegen; Angaben aus der Vorlage von 2011 ohne neuere Bestätigung als solche kennzeichnen
+  - Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben
+  - keine touristischen Werbeformeln, keine Anekdoten
+  source: übernommen aus Band 1 (Revier Adria) am 29.11.2026, über Rund um Athen am 2.12.2026
