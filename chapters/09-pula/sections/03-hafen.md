@@ -31,6 +31,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 09.12.2026 nach Sprachlektorat** (Bericht `editorial/kapitel-09-sprachlektorat-2026-12-09.md`): Marina im inneren Hafen benannt (ACI Marina Pula, b-007), Hafenbehörde als Leseraussage, Grenzabfertigung als Handlungshinweis (b-009, b-010), Marina-Angaben als Sätze mit Stand statt Bearbeitungsvermerk (b-011, b-012).
 
+**Nachlauf 09.12.2026:** Meldung bei Pula Traffic, Lotsenpflicht ab 500 BRZ (Yachten ab 1000 BRZ), Geschwindigkeitsgrenzen und Schlepper nach Pravilnik o redu u luci Pula (März 2018, Art. 16, 17, 21 bis 23), Datei von lup.hr, gelesen von einem Scan; neuere Fassung nicht gesucht.
+
 ## Manuskript
 
 Hinter der Einfahrt (9.2) teilen die Inselchen Sveta Katarina und Sveti Andrija sowie die flache Landzunge Sveti Petar mit einem Zementwerk den Hafen in einen äußeren und einen inneren Teil. Die Insel Uljanik teilt den inneren Hafen noch einmal; dort liegen ACI Marina Pula, der Marinestützpunkt und mehrere Umschlaganlagen.
@@ -52,6 +54,8 @@ Kennungen nach Stand November 2025.
 ### Luka Pula – Hafenbehörde
 
 Die Hafenbehörde Pula hört UKW-Kanal 9 ab, die Lotsenstation Kanal 8 (Stand 2025). Yachten, die von außerhalb des Schengen-Raums kommen, klären vor dem Anlaufen mit der Hafenbehörde, ob und wo in Pula die Grenzabfertigung möglich ist.
+
+Nach der Hafenordnung der Hafenverwaltung Pula (Pravilnik o redu u luci Pula, Stand März 2018) meldet sich, wer in den Hafen einläuft, 15 Minuten vor der Ankunft bei „Pula Traffic“ auf UKW 9 (Art. 16, 17). Hafenlotsen sind für Schiffe ab 500 BRZ und für Yachten ab 1000 BRZ Pflicht; die Lotsen steigen bei 44°52,3'N, 13°46,9'E über (Art. 21). Im Hafengebiet sind Schlepper und Schlepperassistenz nicht gesichert (Art. 22). Bis zur Insel Sveti Andrija gilt höchstens 8 kn, im inneren Hafen höchstens 5 kn (Art. 23).
 
 ### ACI Marina Pula
 
