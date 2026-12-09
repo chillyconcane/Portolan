@@ -86,27 +86,33 @@ structure:
     path: matter/vorwort.md
   chapters:
   - id: ch-01-die-strasse-von-sizilien
+    public: true
     title: Die Straße von Sizilien
     path: chapters/01-die-strasse-von-sizilien
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Bänke in der Straße von Sizilien
       path: chapters/01-die-strasse-von-sizilien/sections/01-ueberblick.md
   - id: ch-02-pantelleria
+    public: true
     title: Pantelleria
     path: chapters/02-pantelleria
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Pantelleria
       path: chapters/02-pantelleria/sections/01-ueberblick.md
   - id: ch-03-lampedusa-und-linosa
+    public: true
     title: Lampedusa und Linosa
     path: chapters/03-lampedusa-und-linosa
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Lampedusa, Linosa und Lampione
       path: chapters/03-lampedusa-und-linosa/sections/01-ueberblick.md
 public:
