@@ -81,132 +81,171 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-zum-gebrauch-des-buchs
+    public: true
     title: Zum Gebrauch des Buchs
     path: chapters/01-zum-gebrauch-des-buchs
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md
     - id: sec-01-02-vorlagen-und-ihr-alter
+      public: false
       title: Vorlagen und ihr Alter
       path: chapters/01-zum-gebrauch-des-buchs/sections/02-vorlagen-und-ihr-alter.md
     - id: sec-01-03-schreibweisen
+      public: false
       title: Schreibweisen
       path: chapters/01-zum-gebrauch-des-buchs/sections/03-schreibweisen.md
     - id: sec-01-04-masse-und-richtungen
+      public: false
       title: Maße und Richtungen
       path: chapters/01-zum-gebrauch-des-buchs/sections/04-masse-und-richtungen.md
     - id: sec-01-05-grenzen-des-buchs
+      public: false
       title: Grenzen des Buchs
       path: chapters/01-zum-gebrauch-des-buchs/sections/05-grenzen-des-buchs.md
   - id: ch-02-wind-um-korsika-mistral-libeccio-und-tramontane
+    public: true
     title: 'Wind um Korsika: Mistral, Libeccio und Tramontane'
     path: chapters/02-wind-um-korsika-mistral-libeccio-und-tramontane
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/02-wind-um-korsika-mistral-libeccio-und-tramontane/sections/01-ueberblick.md
     - id: sec-02-02-libeccio
+      public: false
       title: Libeccio
       path: chapters/02-wind-um-korsika-mistral-libeccio-und-tramontane/sections/02-libeccio.md
     - id: sec-02-03-mistral-und-tramontane
+      public: false
       title: Mistral und Tramontane
       path: chapters/02-wind-um-korsika-mistral-libeccio-und-tramontane/sections/03-mistral-und-tramontane.md
     - id: sec-02-04-wind-bei-ajaccio
+      public: false
       title: Wind bei Ajaccio
       path: chapters/02-wind-um-korsika-mistral-libeccio-und-tramontane/sections/04-wind-bei-ajaccio.md
     - id: sec-02-05-wind-in-der-strasse-von-bonifacio
+      public: false
       title: Wind in der Straße von Bonifacio
       path: chapters/02-wind-um-korsika-mistral-libeccio-und-tramontane/sections/05-wind-in-der-strasse-von-bonifacio.md
     - id: sec-02-06-nebel-als-vorbote
+      public: false
       title: Nebel als Vorbote
       path: chapters/02-wind-um-korsika-mistral-libeccio-und-tramontane/sections/06-nebel-als-vorbote.md
   - id: ch-03-stroemung-und-seegang
+    public: true
     title: Strömung und Seegang
     path: chapters/03-stroemung-und-seegang
     status: in_progress
     sections:
     - id: sec-03-01-gezeiten-und-wasserstand
+      public: false
       title: Gezeiten und Wasserstand
       path: chapters/03-stroemung-und-seegang/sections/01-gezeiten-und-wasserstand.md
     - id: sec-03-02-strom-an-den-kuesten
+      public: false
       title: Strom an den Küsten
       path: chapters/03-stroemung-und-seegang/sections/02-strom-an-den-kuesten.md
     - id: sec-03-03-strom-in-der-strasse-von-bonifacio
+      public: false
       title: Strom in der Straße von Bonifacio
       path: chapters/03-stroemung-und-seegang/sections/03-strom-in-der-strasse-von-bonifacio.md
     - id: sec-03-04-seegang
+      public: false
       title: Seegang
       path: chapters/03-stroemung-und-seegang/sections/04-seegang.md
   - id: ch-04-betonnung-karten-wetterberichte-und-funk
+    public: true
     title: Betonnung, Karten, Wetterberichte und Funk
     path: chapters/04-betonnung-karten-wetterberichte-und-funk
     status: in_progress
     sections:
     - id: sec-04-01-betonnung
+      public: false
       title: Betonnung
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md
     - id: sec-04-02-grosse-leuchtfeuer
+      public: false
       title: Große Leuchtfeuer
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-grosse-leuchtfeuer.md
     - id: sec-04-03-missweisung-und-magnetische-stoerungen
+      public: false
       title: Missweisung und magnetische Störungen
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/03-missweisung-und-magnetische-stoerungen.md
     - id: sec-04-04-seekarten
+      public: false
       title: Seekarten
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-seekarten.md
     - id: sec-04-05-funk
+      public: false
       title: Funk
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/05-funk.md
     - id: sec-04-06-wetterberichte
+      public: false
       title: Wetterberichte
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/06-wetterberichte.md
   - id: ch-05-formalitaeten-in-frankreich
+    public: true
     title: Formalitäten in Frankreich
     path: chapters/05-formalitaeten-in-frankreich
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/05-formalitaeten-in-frankreich/sections/01-ueberblick.md
     - id: sec-05-02-was-die-vorlage-regelt
+      public: false
       title: Was die Vorlage regelt
       path: chapters/05-formalitaeten-in-frankreich/sections/02-was-die-vorlage-regelt.md
     - id: sec-05-03-einreise-und-papiere
+      public: false
       title: Einreise und Papiere
       path: chapters/05-formalitaeten-in-frankreich/sections/03-einreise-und-papiere.md
   - id: ch-06-sperr-und-schutzgebiete
+    public: true
     title: Sperr- und Schutzgebiete
     path: chapters/06-sperr-und-schutzgebiete
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/06-sperr-und-schutzgebiete/sections/01-ueberblick.md
     - id: sec-06-02-naturreservate
+      public: false
       title: Naturreservate
       path: chapters/06-sperr-und-schutzgebiete/sections/02-naturreservate.md
     - id: sec-06-03-strasse-von-bonifacio-und-lavezzi
+      public: false
       title: Straße von Bonifacio und Lavezzi
       path: chapters/06-sperr-und-schutzgebiete/sections/03-strasse-von-bonifacio-und-lavezzi.md
     - id: sec-06-04-nationalpark-la-maddalena
+      public: false
       title: Nationalpark La Maddalena
       path: chapters/06-sperr-und-schutzgebiete/sections/04-nationalpark-la-maddalena.md
     - id: sec-06-05-scandola-und-girolata
+      public: false
       title: Scandola und Girolata
       path: chapters/06-sperr-und-schutzgebiete/sections/05-scandola-und-girolata.md
     - id: sec-06-06-ankern-ueber-seegraswiesen
+      public: false
       title: Ankern über Seegraswiesen
       path: chapters/06-sperr-und-schutzgebiete/sections/06-ankern-ueber-seegraswiesen.md
     - id: sec-06-07-militaerische-gebiete
+      public: false
       title: Militärische Gebiete
       path: chapters/06-sperr-und-schutzgebiete/sections/07-militaerische-gebiete.md
     - id: sec-06-08-kabel-leitungen-und-wracks
+      public: false
       title: Kabel, Leitungen und Wracks
       path: chapters/06-sperr-und-schutzgebiete/sections/08-kabel-leitungen-und-wracks.md
     - id: sec-06-09-loeschflugzeuge
+      public: false
       title: Löschflugzeuge
       path: chapters/06-sperr-und-schutzgebiete/sections/09-loeschflugzeuge.md
 public:
