@@ -81,47 +81,59 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-cerbere-und-banyuls-sur-mer
+    public: true
     title: Cerbère und Banyuls-sur-Mer
     path: chapters/01-cerbere-und-banyuls-sur-mer
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Cerbère und die Felsküste
       path: chapters/01-cerbere-und-banyuls-sur-mer/sections/01-ueberblick.md
     - id: sec-01-02-banyuls-und-das-meeresschutzgebiet
+      public: false
       title: Banyuls und das Meeresschutzgebiet
       path: chapters/01-cerbere-und-banyuls-sur-mer/sections/02-banyuls-und-das-meeresschutzgebiet.md
   - id: ch-02-port-vendres-und-collioure
+    public: true
     title: Port-Vendres und Collioure
     path: chapters/02-port-vendres-und-collioure
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Béar und Port-Vendres
       path: chapters/02-port-vendres-und-collioure/sections/01-ueberblick.md
     - id: sec-02-02-collioure-und-paulilles
+      public: false
       title: Collioure und Paulilles
       path: chapters/02-port-vendres-und-collioure/sections/02-collioure-und-paulilles.md
   - id: ch-03-argeles-saint-cyprien-und-canet-en-roussillon
+    public: true
     title: Argelès, Saint-Cyprien und Canet-en-Roussillon
     path: chapters/03-argeles-saint-cyprien-und-canet-en-roussillon
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Übergang zur niedrigen Sandküste
       path: chapters/03-argeles-saint-cyprien-und-canet-en-roussillon/sections/01-ueberblick.md
     - id: sec-03-02-canet-hindernis-und-wrackflaechen
+      public: false
       title: 'Canet: Hindernis- und Wrackflächen'
       path: chapters/03-argeles-saint-cyprien-und-canet-en-roussillon/sections/02-canet-hindernis-und-wrackflaechen.md
   - id: ch-04-port-barcares-und-port-leucate
+    public: true
     title: Port-Barcarès und Port Leucate
     path: chapters/04-port-barcares-und-port-leucate
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Barcarès und Leucate
       path: chapters/04-port-barcares-und-port-leucate/sections/01-ueberblick.md
     - id: sec-04-02-wetter-und-quellenumfang
+      public: false
       title: Wetter und Quellenumfang
       path: chapters/04-port-barcares-und-port-leucate/sections/02-wetter-und-quellenumfang.md
 public:
