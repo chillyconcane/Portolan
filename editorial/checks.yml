@@ -508,6 +508,21 @@ checks:
 - id: pr-021
   kind: structure
   scope:
+  - ch-02-triest
+  date: '2026-12-09'
+  result: failed
+  time: '10:38'
+  commit: 6c846cf1810c72549e8147aab7d695fd309b5c89
+  digests:
+    sec-02-01-sistiana-bis-barcola: sha256:4d69157c5d5cbb90
+    sec-02-02-porto-di-trieste: sha256:d93574bee267e92d
+    sec-02-03-baia-di-muggia: sha256:d3cea3d3b6c329bb
+  report: editorial/kapitel-02-strukturlektorat-2026-12-09.md
+  note: Strukturlektorat Kapitel 2, nur Diagnose; 4 wesentliche Aufbaubefunde.
+  notes: 10
+- id: pr-022
+  kind: structure
+  scope:
   - sec-05-01-rt-savudrija
   - sec-05-03-luka-dajla
   date: '2026-12-09'
@@ -520,7 +535,7 @@ checks:
   report: editorial/strukturlektorat-kapitel-05-2026-12-09.md
   note: Strukturlektorat Kapitel 5; nur geringe Hinweise
   notes: 13
-- id: pr-022
+- id: pr-023
   kind: structure
   scope:
   - sec-05-02-umag
