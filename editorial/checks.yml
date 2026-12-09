@@ -1123,6 +1123,21 @@ checks:
 - id: pr-128
   kind: proofreading
   scope:
+  - sec-08-01-brijuni
+  - sec-08-03-fazana-und-kueste-bis-rt-barbariga
+  date: '2026-12-09'
+  result: passed_with_notes
+  time: '11:49'
+  commit: b3b105ba096b1a363d8ad32598466bbc4f923e3f
+  digests:
+    sec-08-01-brijuni: sha256:2fa31f211f312b97
+    sec-08-03-fazana-und-kueste-bis-rt-barbariga: sha256:62eeae3236f0179c
+  report: editorial/kapitel-08-schlusskorrektur-2026-12-09.md
+  note: 'Schlusskorrektur Kapitel 8 (8.1, 8.3); b-001 umgesetzt, offen Faktenpunkte #1305; 8.2 ausgenommen'
+  notes: 3
+- id: pr-129
+  kind: proofreading
+  scope:
   - sec-09-01-ueberblick
   - sec-09-02-ansteuerung
   - sec-09-03-hafen
