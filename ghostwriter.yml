@@ -81,46 +81,57 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-marina-di-pisa
+    public: true
     title: Marina di Pisa
     path: chapters/01-marina-di-pisa
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Marina di Pisa und Arnomündung
       path: chapters/01-marina-di-pisa/sections/01-ueberblick.md
   - id: ch-02-livorno-und-die-secche-della-meloria
+    public: true
     title: Livorno und die Secche della Meloria
     path: chapters/02-livorno-und-die-secche-della-meloria
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Meloria und Livornos Zufahrten
       path: chapters/02-livorno-und-die-secche-della-meloria/sections/01-ueberblick.md
     - id: sec-02-02-reede-und-verkehrskontrolle
+      public: false
       title: Reede und Verkehrskontrolle
       path: chapters/02-livorno-und-die-secche-della-meloria/sections/02-reede-und-verkehrskontrolle.md
   - id: ch-03-von-castiglioncello-bis-cecina
+    public: true
     title: Von Castiglioncello bis Cecina
     path: chapters/03-von-castiglioncello-bis-cecina
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Castiglioncello, Vada und Cecina
       path: chapters/03-von-castiglioncello-bis-cecina/sections/01-ueberblick.md
   - id: ch-04-san-vincenzo-und-baratti
+    public: true
     title: San Vincenzo und Baratti
     path: chapters/04-san-vincenzo-und-baratti
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: San Vincenzo und Baratti
       path: chapters/04-san-vincenzo-und-baratti/sections/01-ueberblick.md
   - id: ch-05-piombino-und-der-kanal-von-piombino
+    public: true
     title: Piombino und der Kanal von Piombino
     path: chapters/05-piombino-und-der-kanal-von-piombino
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Piombino und der Kanal nach Elba
       path: chapters/05-piombino-und-der-kanal-von-piombino/sections/01-ueberblick.md
 public:
