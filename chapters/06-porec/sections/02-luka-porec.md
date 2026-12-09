@@ -31,19 +31,18 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Luka Poreč
 
-Die Luka Poreč (45°14'N, 13°35'E) liegt zwischen der kleinen Halbinsel mit der Stadt Poreč und einem Riff, auf dem die Insel Sveti Nikola liegt. Von See aus fallen die Burg auf Sveti Nikola sowie Kirchturm und Kathedrale der Stadt auf. Poreč ist ein bedeutender Touristenort. In der Mitte des Hafens ist es 5 bis 8 m tief, an Kai und Steg vor der Stadt 2 bis 5,2 m.
+Die Luka Poreč (45°14'N, 13°35'E) liegt zwischen der kleinen Halbinsel mit der Stadt Poreč und der auf einem Riff gelegenen Insel Sveti Nikola. Von See aus fallen die Burg auf Sveti Nikola sowie Kirchturm und Kathedrale der Stadt auf. Poreč ist ein bedeutender Touristenort. In der Mitte des Hafens ist es 5 bis 8 m tief, an Kai und Steg vor der Stadt 2 bis 5,2 m.
 
-- Funk: Der Hafen hört UKW-Kanal 10 und 16 ab (2025).
-- Lotsen kommen mit 24 Stunden Voranmeldung aus Pula.
+- Funk: Der Hafen hört die UKW-Kanäle 10 und 16 ab (Stand 2025).
+- Lotsen kommen nach Anmeldung 24 Stunden im Voraus aus Pula.
 
 ### Luka Poreč – Ansteuerung
 
-- Direkt nördlich der Einfahrt liegt der flache Fels Hrid Barbaran auf einem Riff. Er trägt ein Feuer mit roten und weißen Sektoren; den Molenkopf an der Nordspitze von Sveti Nikola bezeichnet ein grünes Feuer.
-- Etwa 4 sm WSW von Poreč liegt ein gefährliches Wrack.
+Direkt nördlich der Einfahrt liegt der flache Fels Hrid Barbaran auf einem Riff. Er trägt ein Feuer mit roten und weißen Sektoren; den Molenkopf an der Nordspitze von Sveti Nikola bezeichnet ein grünes Feuer. Etwa 4 sm WSW von Poreč liegt ein gefährliches Wrack.
 
 ### Luka Poreč – Reede
 
-- Größere Schiffe ankern WNW von Hrid Barbaran auf 22 m, guter Haltegrund.
+Größere Schiffe ankern WNW von Hrid Barbaran in 22 m Tiefe auf gutem Haltegrund.
 
 ### Marina Poreč
 
@@ -51,7 +50,7 @@ Die Marina Poreč liegt wenige Gehminuten von der Altstadt und hat rund 130 Plä
 
 ### Poreč – Hafenbehörde
 
-Die Hafenbehörde Poreč ist für die Häfen Poreč, Vrsar, Funtana und Červar-Porat zuständig, außerdem für den Ankerplatz der Kreuzfahrtschiffe und die Uvala Busoja. Ankerverbote und freie Ankerflächen erfragt man vor dem Ankern dort.
+Die Hafenbehörde Poreč ist für die Häfen Poreč, Vrsar, Funtana und Červar-Porat zuständig, außerdem für den Ankerplatz der Kreuzfahrtschiffe und die Uvala Busoja. Ankerverbote und freie Ankerflächen vor dem Ankern dort erfragen.
 
 ### Luka Poreč – Feuer
 
