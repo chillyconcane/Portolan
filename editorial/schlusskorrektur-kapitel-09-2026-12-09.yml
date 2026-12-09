@@ -1,0 +1,5 @@
+bericht: editorial/schlusskorrektur-kapitel-09-2026-12-09.md
+befunde:
+- {id: b-001, abschnitt: sec-09-01-ueberblick, art: satzbau, schweregrad: gering, befund: 'Bezug der Entfernung 0,9 sm unklar (Einfahrt oder Rt Kristo)', alt: 'zwischen Rt Kumpar und Rt Kristo, 0,9 sm N von Rt Kumpar.', neu: 'zwischen Rt Kumpar und Rt Kristo, das 0,9 sm N von Rt Kumpar liegt.', status: erledigt}
+- {id: b-002, abschnitt: sec-09-03-hafen, art: rechtschreibung, schweregrad: gering, befund: 'englische Himmelsrichtung ENE, im Buch sonst deutsch', alt: 'etwa 80 m ENE', neu: 'etwa 80 m ONO', status: erledigt}
+- {id: b-003, abschnitt: sec-09-03-hafen, art: fakt, schweregrad: gering, befund: 'Richtung der Tiefenabnahme im inneren Hafen fehlt, Pub. 131 20.10 nennt sie nicht', frage: 'Richtung aus der Seekarte klären oder Satz belassen (Faktenpunkt #1305)', status: offen}

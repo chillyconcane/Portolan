@@ -1135,3 +1135,20 @@ checks:
   report: editorial/kapitel-08-schlusskorrektur-2026-12-09.md
   note: 'Schlusskorrektur Kapitel 8 (8.1, 8.3); b-001 umgesetzt, offen Faktenpunkte #1305; 8.2 ausgenommen'
   notes: 3
+- id: pr-129
+  kind: proofreading
+  scope:
+  - sec-09-01-ueberblick
+  - sec-09-02-ansteuerung
+  - sec-09-03-hafen
+  date: '2026-12-09'
+  result: passed_with_notes
+  time: '11:50'
+  commit: 1f829b1da13d0eb058dd3a3ad58d5c6987ee9750
+  digests:
+    sec-09-01-ueberblick: sha256:05ada83cd4e072d2
+    sec-09-02-ansteuerung: sha256:4c1dc2b054c4775d
+    sec-09-03-hafen: sha256:90106962cc2b6fc6
+  report: editorial/schlusskorrektur-kapitel-09-2026-12-09.md
+  note: 'Schlusskorrektur Kapitel 9 (9.1 bis 9.3); b-001 und b-002 umgesetzt, b-003 offen (Fakt #1305)'
+  notes: 1
