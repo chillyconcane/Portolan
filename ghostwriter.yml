@@ -81,44 +81,55 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-folegandros-und-sikinos
+    public: true
     title: Folegandros und Sikinos
     path: chapters/01-folegandros-und-sikinos
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Folegandros und seine Inselpassagen
       path: chapters/01-folegandros-und-sikinos/sections/01-ueberblick.md
     - id: sec-01-02-sikinos-und-zwischeninseln
+      public: false
       title: Sikinos und Zwischeninseln
       path: chapters/01-folegandros-und-sikinos/sections/02-sikinos-und-zwischeninseln.md
   - id: ch-02-ios
+    public: true
     title: Ios
     path: chapters/02-ios
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: 'Ios: Hafenbucht und Süden'
       path: chapters/02-ios/sections/01-ueberblick.md
     - id: sec-02-02-oestliche-buchten
+      public: false
       title: Östliche Buchten
       path: chapters/02-ios/sections/02-oestliche-buchten.md
   - id: ch-03-santorini
+    public: true
     title: Santorini
     path: chapters/03-santorini
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: 'Santorini: Kaldera und Zugänge'
       path: chapters/03-santorini/sections/01-ueberblick.md
     - id: sec-03-02-haefen-und-aeussere-ankerstellen
+      public: false
       title: Häfen und äußere Ankerstellen
       path: chapters/03-santorini/sections/02-haefen-und-aeussere-ankerstellen.md
   - id: ch-04-anafi
+    public: true
     title: Anafi
     path: chapters/04-anafi
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Anafi und die südlichen Außengefahren
       path: chapters/04-anafi/sections/01-ueberblick.md
 style:
