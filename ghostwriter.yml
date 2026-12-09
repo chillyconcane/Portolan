@@ -75,119 +75,153 @@ structure:
     path: matter/vorwort.md
   chapters:
   - id: ch-01-santa-maria-di-leuca-und-castro
+    public: true
     title: Santa Maria di Leuca und Castro
     path: chapters/01-santa-maria-di-leuca-und-castro
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/01-santa-maria-di-leuca-und-castro/sections/01-ueberblick.md
     - id: sec-01-02-capo-santa-maria-di-leuca
+      public: false
       title: Capo Santa Maria di Leuca
       path: chapters/01-santa-maria-di-leuca-und-castro/sections/02-capo-santa-maria-di-leuca.md
     - id: sec-01-03-kueste-bis-castro
+      public: false
       title: Küste bis Castro
       path: chapters/01-santa-maria-di-leuca-und-castro/sections/03-kueste-bis-castro.md
   - id: ch-02-otranto
+    public: true
     title: Otranto
     path: chapters/02-otranto
     status: in_progress
     sections:
     - id: sec-02-01-capo-d-otranto
+      public: false
       title: Capo d'Otranto
       path: chapters/02-otranto/sections/01-capo-d-otranto.md
     - id: sec-02-02-porto-di-otranto
+      public: false
       title: Porto di Otranto
       path: chapters/02-otranto/sections/02-porto-di-otranto.md
     - id: sec-02-03-baia-di-alimini-bis-punta-san-cataldo
+      public: false
       title: Baia di Alimini bis Punta San Cataldo
       path: chapters/02-otranto/sections/03-baia-di-alimini-bis-punta-san-cataldo.md
   - id: ch-03-brindisi
+    public: true
     title: Brindisi
     path: chapters/03-brindisi
     status: in_progress
     sections:
     - id: sec-03-01-kueste-vor-brindisi
+      public: false
       title: Küste vor Brindisi
       path: chapters/03-brindisi/sections/01-kueste-vor-brindisi.md
     - id: sec-03-02-capo-cavallo
+      public: false
       title: Capo Cavallo
       path: chapters/03-brindisi/sections/02-capo-cavallo.md
     - id: sec-03-03-porto-di-brindisi
+      public: false
       title: Porto di Brindisi
       path: chapters/03-brindisi/sections/03-porto-di-brindisi.md
   - id: ch-04-monopoli-und-polignano-a-mare
+    public: true
     title: Monopoli und Polignano a Mare
     path: chapters/04-monopoli-und-polignano-a-mare
     status: in_progress
     sections:
     - id: sec-04-01-torre-canne-und-villanova
+      public: false
       title: Torre Canne und Villanova
       path: chapters/04-monopoli-und-polignano-a-mare/sections/01-torre-canne-und-villanova.md
     - id: sec-04-02-monopoli
+      public: false
       title: Monopoli
       path: chapters/04-monopoli-und-polignano-a-mare/sections/02-monopoli.md
     - id: sec-04-03-polignano-a-mare
+      public: false
       title: Polignano a Mare
       path: chapters/04-monopoli-und-polignano-a-mare/sections/03-polignano-a-mare.md
     - id: sec-04-04-mola-di-bari
+      public: false
       title: Mola di Bari
       path: chapters/04-monopoli-und-polignano-a-mare/sections/04-mola-di-bari.md
   - id: ch-05-bari
+    public: true
     title: Bari
     path: chapters/05-bari
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/05-bari/sections/01-ueberblick.md
     - id: sec-05-02-ansteuerung
+      public: false
       title: Ansteuerung
       path: chapters/05-bari/sections/02-ansteuerung.md
     - id: sec-05-03-wind-und-strom
+      public: false
       title: Wind und Strom
       path: chapters/05-bari/sections/03-wind-und-strom.md
     - id: sec-05-04-verkehrsregeln-stand-2011
+      public: false
       title: Verkehrsregeln
       path: chapters/05-bari/sections/04-verkehrsregeln-stand-2011.md
     - id: sec-05-05-ankern-und-gefahren
+      public: false
       title: Ankern und Gefahren
       path: chapters/05-bari/sections/05-ankern-und-gefahren.md
   - id: ch-06-molfetta-trani-und-barletta
+    public: true
     title: Molfetta, Trani und Barletta
     path: chapters/06-molfetta-trani-und-barletta
     status: in_progress
     sections:
     - id: sec-06-01-santo-spirito-und-giovinazzo
+      public: false
       title: Santo Spirito und Giovinazzo
       path: chapters/06-molfetta-trani-und-barletta/sections/01-santo-spirito-und-giovinazzo.md
     - id: sec-06-02-molfetta
+      public: false
       title: Molfetta
       path: chapters/06-molfetta-trani-und-barletta/sections/02-molfetta.md
     - id: sec-06-03-bisceglie
+      public: false
       title: Bisceglie
       path: chapters/06-molfetta-trani-und-barletta/sections/03-bisceglie.md
     - id: sec-06-04-trani
+      public: false
       title: Trani
       path: chapters/06-molfetta-trani-und-barletta/sections/04-trani.md
     - id: sec-06-05-barletta
+      public: false
       title: Barletta
       path: chapters/06-molfetta-trani-und-barletta/sections/05-barletta.md
   - id: ch-07-manfredonia
+    public: true
     title: Manfredonia
     path: chapters/07-manfredonia
     status: in_progress
     sections:
     - id: sec-07-01-golfo-di-manfredonia
+      public: false
       title: Golfo di Manfredonia
       path: chapters/07-manfredonia/sections/01-golfo-di-manfredonia.md
     - id: sec-07-02-margherita-di-savoia-bis-zapponeta
+      public: false
       title: Margherita di Savoia bis Zapponeta
       path: chapters/07-manfredonia/sections/02-margherita-di-savoia-bis-zapponeta.md
     - id: sec-07-03-manfredonia
+      public: false
       title: Manfredonia
       path: chapters/07-manfredonia/sections/03-manfredonia.md
     - id: sec-07-04-manfredonia-bis-testa-del-gargano
+      public: false
       title: Manfredonia bis Testa del Gargano
       path: chapters/07-manfredonia/sections/04-manfredonia-bis-testa-del-gargano.md
 style:
