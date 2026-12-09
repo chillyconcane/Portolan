@@ -505,3 +505,18 @@ checks:
     sec-04-03-portoroz: sha256:7458ffdeb074b4dc
   report: editorial/restpunkte-umgebung-2026-12-07.md
   note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.
+- id: pr-021
+  kind: structure
+  scope:
+  - ch-03-koper-und-izola
+  date: '2026-12-09'
+  result: failed
+  time: '10:38'
+  commit: 6c846cf1810c72549e8147aab7d695fd309b5c89
+  digests:
+    sec-03-01-koperski-zaliv: sha256:7366a9695bcb7d9b
+    sec-03-02-koper: sha256:2f2a6ae5601ebdf9
+    sec-03-03-izola: sha256:601765bb8f7440f6
+    sec-03-04-anlaufen-sloweniens: sha256:e883a1b6b714ae39
+  report: editorial/kapitel-03-strukturlektorat-2026-12-09.md
+  notes: 13
