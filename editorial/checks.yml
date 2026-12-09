@@ -727,3 +727,24 @@ checks:
   report: editorial/sprachlektorat-kapitel-1-2026-12-09.md
   note: Wiederholung nach Umsetzung, Kapitel 1 ohne 1.3
   notes: 2
+- id: pr-112
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-porto-buso
+  - sec-01-04-kueste-von-grado-bis-punta-sdobba
+  - sec-01-05-punta-sdobba-und-golfo-di-panzano
+  - sec-01-06-monfalcone
+  date: '2026-12-09'
+  result: passed_with_notes
+  time: '11:22'
+  commit: de505b99206e943528789189fe4ec843324700c5
+  digests:
+    sec-01-01-ueberblick: sha256:ada036262f0f5a8a
+    sec-01-02-porto-buso: sha256:6ffcdfad9af05c1e
+    sec-01-04-kueste-von-grado-bis-punta-sdobba: sha256:6b4a948553804004
+    sec-01-05-punta-sdobba-und-golfo-di-panzano: sha256:d523669ac2487164
+    sec-01-06-monfalcone: sha256:49015415bdeea735
+  report: editorial/schlusskorrektur-kapitel-1-2026-12-09.md
+  note: Schlusskorrektur Kapitel 1 ohne 1.3
+  notes: 0

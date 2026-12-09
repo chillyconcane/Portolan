@@ -1,0 +1,4 @@
+bericht: editorial/schlusskorrektur-kapitel-1-2026-12-09.md
+befunde:
+- {id: b-001, abschnitt: book, schweregrad: wesentlich, art: kontinuitaet, befund: "Kapitel-README zeigt 1.1, 1.2, 1.4 bis 1.6 als approved, die Abschnitte stehen auf revision.", richtung: "Tabelle auf revision setzen.", status: erledigt}
+- {id: b-002, abschnitt: book, schweregrad: gering, art: satzbau, befund: "„im Nordwesten des Golfs von Porto Buso bis Duino“ liest sich als Golf von Porto Buso.", richtung: "Kommas setzen: des Golfs, von Porto Buso bis Duino.", status: erledigt}
