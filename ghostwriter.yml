@@ -81,50 +81,63 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-gythio-und-der-lakonische-golf
+    public: true
     title: Gythio und der Lakonische Golf
     path: chapters/01-gythio-und-der-lakonische-golf
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Gythio und der Lakonische Golf
       path: chapters/01-gythio-und-der-lakonische-golf/sections/01-ueberblick.md
     - id: sec-01-02-reede-fallboeen-und-schwemmland
+      public: false
       title: Reede, Fallböen und Schwemmland
       path: chapters/01-gythio-und-der-lakonische-golf/sections/02-reede-fallboeen-und-schwemmland.md
   - id: ch-02-elafonisos-und-kap-maleas
+    public: true
     title: Elafonisos und Kap Maleas
     path: chapters/02-elafonisos-und-kap-maleas
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Elafonisos und Neapoli
       path: chapters/02-elafonisos-und-kap-maleas/sections/01-ueberblick.md
     - id: sec-02-02-maleas-wind-und-strom
+      public: false
       title: 'Maleas: Wind und Strom'
       path: chapters/02-elafonisos-und-kap-maleas/sections/02-maleas-wind-und-strom.md
   - id: ch-03-kythira-und-antikythira
+    public: true
     title: Kythira und Antikythira
     path: chapters/03-kythira-und-antikythira
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: 'Kythira: westliche und südliche Buchten'
       path: chapters/03-kythira-und-antikythira/sections/01-ueberblick.md
     - id: sec-03-02-ostkueste-diakofti-und-agia-pelagia
+      public: false
       title: Ostküste, Diakofti und Agia Pelagia
       path: chapters/03-kythira-und-antikythira/sections/02-ostkueste-diakofti-und-agia-pelagia.md
     - id: sec-03-03-antikythira-und-die-aeusseren-passagen
+      public: false
       title: Antikythira und die äußeren Passagen
       path: chapters/03-kythira-und-antikythira/sections/03-antikythira-und-die-aeusseren-passagen.md
   - id: ch-04-monemvasia
+    public: true
     title: Monemvasia
     path: chapters/04-monemvasia
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: 'Monemvasia: Felsinsel und Hafenräume'
       path: chapters/04-monemvasia/sections/01-ueberblick.md
     - id: sec-04-02-noerdliche-reeden-und-versunkene-sperre
+      public: false
       title: Nördliche Reeden und versunkene Sperre
       path: chapters/04-monemvasia/sections/02-noerdliche-reeden-und-versunkene-sperre.md
 public:
