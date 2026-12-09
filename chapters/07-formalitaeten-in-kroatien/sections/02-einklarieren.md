@@ -2,11 +2,11 @@
 id: sec-07-02-einklarieren
 number: '7.2'
 title: Einklarieren
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 7.2 Einklarieren
