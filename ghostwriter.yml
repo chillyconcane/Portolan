@@ -81,33 +81,41 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-gorgona-und-capraia
+    public: true
     title: Gorgona und Capraia
     path: chapters/01-gorgona-und-capraia
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Gorgona und Capraia
       path: chapters/01-gorgona-und-capraia/sections/01-ueberblick.md
   - id: ch-02-pianosa-und-montecristo
+    public: true
     title: Pianosa und Montecristo
     path: chapters/02-pianosa-und-montecristo
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: 'Pianosa: flache Insel und strenger Schutz'
       path: chapters/02-pianosa-und-montecristo/sections/01-ueberblick.md
     - id: sec-02-02-montecristo-und-scoglio-daffrica
+      public: false
       title: Montecristo und Scoglio d’Affrica
       path: chapters/02-pianosa-und-montecristo/sections/02-montecristo-und-scoglio-daffrica.md
   - id: ch-03-giglio-und-giannutri
+    public: true
     title: Giglio und Giannutri
     path: chapters/03-giglio-und-giannutri
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Giglio und sein Osthafen
       path: chapters/03-giglio-und-giannutri/sections/01-ueberblick.md
     - id: sec-03-02-giannutri-tiefe-buchten-und-zugangskorridore
+      public: false
       title: 'Giannutri: tiefe Buchten und Zugangskorridore'
       path: chapters/03-giglio-und-giannutri/sections/02-giannutri-tiefe-buchten-und-zugangskorridore.md
 public:
