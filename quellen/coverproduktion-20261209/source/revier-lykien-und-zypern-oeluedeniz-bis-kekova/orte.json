@@ -1,0 +1,83 @@
+{
+  "license": "ODbL-1.0",
+  "places": [
+    {
+      "label": "Ölüdeniz",
+      "osm": {
+        "type": "node",
+        "id": 8385862949,
+        "lat": 36.5708861,
+        "lon": 29.1402546,
+        "tags": {
+          "name": "Ölüdeniz",
+          "name:de": "Ölüdeniz",
+          "name:en": "Oludeniz",
+          "place": "village",
+          "wikidata": "Q1344290"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Kalkan",
+      "osm": {
+        "type": "node",
+        "id": 258563760,
+        "lat": 36.2652721,
+        "lon": 29.4152567,
+        "tags": {
+          "name": "Kalkan",
+          "place": "village",
+          "wikidata": "Q1722363"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Kaş",
+      "osm": {
+        "type": "node",
+        "id": 3279111811,
+        "lat": 36.1993752,
+        "lon": 29.6413365,
+        "tags": {
+          "name": "Kaş",
+          "name:en": "Kaş",
+          "place": "town",
+          "wikidata": "Q1004438"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Üçağız",
+      "osm": {
+        "type": "node",
+        "id": 8931242169,
+        "lat": 36.1980681,
+        "lon": 29.8480036,
+        "tags": {
+          "name": "Üçağız",
+          "place": "neighbourhood"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Demre",
+      "osm": {
+        "type": "node",
+        "id": 51995506,
+        "lat": 36.244569,
+        "lon": 29.9876151,
+        "tags": {
+          "name": "Demre",
+          "name:de": "Demre",
+          "place": "town",
+          "wikidata": "Q188950"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    }
+  ]
+}
