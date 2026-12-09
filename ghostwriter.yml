@@ -81,40 +81,51 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-al-buwairat-und-sirte
+    public: true
     title: Al-Buwairat und Sirte
     path: chapters/01-al-buwairat-und-sirte
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Großer Golf und Witterung
       path: chapters/01-al-buwairat-und-sirte/sections/01-ueberblick.md
     - id: sec-01-02-al-buwairat-und-sirte
+      public: false
       title: Al-Buwairat und Sirte
       path: chapters/01-al-buwairat-und-sirte/sections/02-al-buwairat-und-sirte.md
     - id: sec-01-03-ras-as-sultan-und-die-westlichen-oelanlagen
+      public: false
       title: Ras as Sultan und die westlichen Ölanlagen
       path: chapters/01-al-buwairat-und-sirte/sections/03-ras-as-sultan-und-die-westlichen-oelanlagen.md
     - id: sec-01-04-laenderhinweis-vom-04-12-2026
+      public: false
       title: Länderhinweis vom 04.12.2026
       path: chapters/01-al-buwairat-und-sirte/sections/04-laenderhinweis-vom-04-12-2026.md
   - id: ch-02-die-oelhaefen-der-syrte
+    public: true
     title: Die Ölhäfen der Syrte
     path: chapters/02-die-oelhaefen-der-syrte
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: 'Es Sider: offene Ladereede'
       path: chapters/02-die-oelhaefen-der-syrte/sections/01-ueberblick.md
     - id: sec-02-02-ras-lanuf-hafen-und-aussenliegeplaetze
+      public: false
       title: 'Ras Lanuf: Hafen und Außenliegeplätze'
       path: chapters/02-die-oelhaefen-der-syrte/sections/02-ras-lanuf-hafen-und-aussenliegeplaetze.md
     - id: sec-02-03-betreiberbeschreibung-ras-lanuf
+      public: false
       title: Betreiberbeschreibung Ras Lanuf
       path: chapters/02-die-oelhaefen-der-syrte/sections/03-betreiberbeschreibung-ras-lanuf.md
     - id: sec-02-04-brega-und-die-flache-innere-golfkueste
+      public: false
       title: Brega und die flache innere Golfküste
       path: chapters/02-die-oelhaefen-der-syrte/sections/04-brega-und-die-flache-innere-golfkueste.md
     - id: sec-02-05-zueitina-und-die-ostseite
+      public: false
       title: Zueitina und die Ostseite
       path: chapters/02-die-oelhaefen-der-syrte/sections/05-zueitina-und-die-ostseite.md
 public:
