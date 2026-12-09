@@ -81,58 +81,73 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-sotogrande-und-estepona
+    public: true
     title: Sotogrande und Estepona
     path: chapters/01-sotogrande-und-estepona
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Sotogrande und die Küste nach Estepona
       path: chapters/01-sotogrande-und-estepona/sections/01-ueberblick.md
     - id: sec-01-02-estepona
+      public: false
       title: Estepona
       path: chapters/01-sotogrande-und-estepona/sections/02-estepona.md
   - id: ch-02-puerto-banus-und-marbella
+    public: true
     title: Puerto Banús und Marbella
     path: chapters/02-puerto-banus-und-marbella
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Puerto Banús
       path: chapters/02-puerto-banus-und-marbella/sections/01-ueberblick.md
     - id: sec-02-02-marbella-und-cabopino
+      public: false
       title: Marbella und Cabopino
       path: chapters/02-puerto-banus-und-marbella/sections/02-marbella-und-cabopino.md
   - id: ch-03-fuengirola-und-benalmadena
+    public: true
     title: Fuengirola und Benalmádena
     path: chapters/03-fuengirola-und-benalmadena
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Fuengirola
       path: chapters/03-fuengirola-und-benalmadena/sections/01-ueberblick.md
     - id: sec-03-02-benalmadena
+      public: false
       title: Benalmádena
       path: chapters/03-fuengirola-und-benalmadena/sections/02-benalmadena.md
   - id: ch-04-malaga
+    public: true
     title: Málaga
     path: chapters/04-malaga
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Bucht und Hafenbild
       path: chapters/04-malaga/sections/01-ueberblick.md
     - id: sec-04-02-zufahrten-und-reeden
+      public: false
       title: Zufahrten und Reeden
       path: chapters/04-malaga/sections/02-zufahrten-und-reeden.md
   - id: ch-05-caleta-de-velez-und-nerja
+    public: true
     title: Caleta de Vélez und Nerja
     path: chapters/05-caleta-de-velez-und-nerja
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Caleta de Vélez und Torre del Mar
       path: chapters/05-caleta-de-velez-und-nerja/sections/01-ueberblick.md
     - id: sec-05-02-torrox-und-nerja
+      public: false
       title: Torrox und Nerja
       path: chapters/05-caleta-de-velez-und-nerja/sections/02-torrox-und-nerja.md
 public:
