@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Die revierbezogenen Zusammenhänge eigenständig und mit intern nachvollziehbaren Belegen erklären.
+Den sommerlichen Maestral und seine örtliche thermische Überlagerung erklären und seine Bedeutung für Route, Tagesetappe und Seegang zeigen.
 
 ## Kurzbeschreibung
 
@@ -32,12 +32,10 @@ Für die Recherche verwendete Quellen:
 
 ### Wetterlage und örtliche Einflüsse
 
-Der Maestral ist eine für den Sommer typische nordwestliche Strömung über der Adria. Er tritt besonders bei sommerlichem Schönwetter auf. Wie beständig und wie kräftig der Wind tatsächlich weht, hängt von der jeweiligen Wetterlage und dem Seegebiet ab.
+Der Maestral ist eine für den Sommer typische nordwestliche Strömung über der Adria. Er tritt besonders bei sommerlichem Schönwetter auf. Wie beständig und wie kräftig der Wind tatsächlich weht, hängt von der jeweiligen Wetterlage und dem Seegebiet ab. Die großräumige Strömung kann auch nachts bestehen bleiben.
 
-Örtlich wird auch eine Seebrise aus Nordwest als Maestral bezeichnet. Sie entsteht durch die Erwärmung des Landes und kann die großräumige Strömung verstärken oder überlagern.
-
-An der Küste und zwischen den Inseln wird der örtliche Wind durch den Küstenverlauf, das Gelände und die Kanäle beeinflusst. Dazu kommen die üblichen thermischen Winde, die je nach Tages- und Jahreszeit sowie dem Temperaturunterschied zwischen Land und Meer die Richtung und Stärke des herrschenden Windes verändern können. Die großräumige Strömung kann dabei auch nachts bestehen bleiben.
+Örtlich wird auch eine Seebrise aus Nordwest als Maestral bezeichnet. Sie entsteht durch die Erwärmung des Landes und kann die großräumige Strömung verstärken oder überlagern. Wie stark die Seebrise Richtung und Stärke der großräumigen Strömung verändert, hängt von Tages- und Jahreszeit und vom Temperaturunterschied zwischen Land und Meer ab. An der Küste und zwischen den Inseln wirken zusätzlich Küstenverlauf, Gelände und Kanäle auf den örtlichen Wind.
 
 ### Bedeutung für den Törn
 
-Der Maestral beeinflusst die Wahl von Route und Tagesetappe. Weht er über längere Zeit über die freie Adria, kann der Wind auf einem langen Anlaufweg, dem Fetch, Seegang aufbauen. Windstärke und Seegang unterscheiden sich je nach Seegebiet und Wetterlage; Inseln und Küstenverlauf beeinflussen den örtlichen Anlaufweg. Auch bei sommerlichem Wetter lohnt sich daher ein Blick auf die Vorhersage – besonders, wenn der Rückweg gegen Wind und Welle führt.
+Der Maestral beeinflusst die Wahl von Route und Tagesetappe. Weht er längere Zeit über die freie Adria, kann der Wind auf einem langen Anlaufweg Seegang aufbauen. Windstärke und Seegang unterscheiden sich je nach Seegebiet und Wetterlage; Inseln und Küstenverlauf beeinflussen den örtlichen Anlaufweg. Führt der Rückweg gegen Wind und Welle, gehört die Vorhersage für Windstärke und Seegang auch bei sommerlichem Wetter zur Etappenplanung.

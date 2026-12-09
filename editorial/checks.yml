@@ -2547,3 +2547,80 @@ checks:
     sec-06-01-laenderbezogener-abgleich: sha256:4253ceb076179ce0
   report: editorial/adria-nationaler-nachabgleich-2026-12-07.md
   note: Erneuter gezielter nationaler Abgleich; Abschnitt vollständig manuell gelesen und angrenzenden VTS-Text abgeglichen. Sechs Gruppen weiter teilweise offen.
+- id: pr-178
+  kind: structure
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-09'
+  result: failed
+  time: '11:40'
+  commit: 3a2fcff960f483f99a9a666d679ef869ba039411
+  digests:
+    sec-02-01-bora: sha256:4b2a88daa1de04e6
+    sec-02-02-weitere-winde-und-gewitter: sha256:79c9dd074094f2f1
+    sec-02-03-maestral: sha256:aa2e9a437e525303
+    sec-02-04-gewitter: sha256:b79efd13e10f937f
+  report: editorial/strukturlektorat-kapitel-1-2026-12-09.md
+  notes: 14
+- id: pr-179
+  kind: structure
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-09'
+  result: passed_with_notes
+  time: '11:43'
+  commit: 1ff011d15578f49552a68dee826e767c18ea80fa
+  digests:
+    sec-02-01-bora: sha256:57bf87bc23455052
+    sec-02-02-weitere-winde-und-gewitter: sha256:aeeec19fbd0fc85d
+    sec-02-03-maestral: sha256:0f9b388255a36355
+    sec-02-04-gewitter: sha256:27426b0abcd59af1
+  report: editorial/strukturlektorat-kapitel-1-2026-12-09.md
+  note: Wiederholung nach Korrekturschleife; offen nur b-017 (Kapitel 3)
+  notes: 1
+- id: pr-180
+  kind: language
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-09'
+  result: passed_with_notes
+  time: '11:47'
+  commit: 71288da279d5fac21b905f4aef74a4e83d924677
+  digests:
+    sec-02-01-bora: sha256:57bf87bc23455052
+    sec-02-02-weitere-winde-und-gewitter: sha256:aeeec19fbd0fc85d
+    sec-02-03-maestral: sha256:0f9b388255a36355
+    sec-02-04-gewitter: sha256:27426b0abcd59af1
+  report: editorial/sprachlektorat-kapitel-1-2026-12-09.md
+  notes: 29
+- id: pr-181
+  kind: language
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-09'
+  result: passed
+  time: '11:49'
+  commit: 61d44ed3b79d158ad2defd4864086b86ff8caa02
+  digests:
+    sec-02-01-bora: sha256:efca9a6b8f5128c7
+    sec-02-02-weitere-winde-und-gewitter: sha256:0f98bfb556a48706
+    sec-02-03-maestral: sha256:eacb77f3b711d1bd
+    sec-02-04-gewitter: sha256:91d19476b0eb94d3
+  report: editorial/sprachlektorat-kapitel-1-2026-12-09.md
+  note: Wiederholung nach Korrekturschleife
+  notes: 0
+- id: pr-182
+  kind: proofreading
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-09'
+  result: passed
+  time: '11:50'
+  commit: 3f2ba575517cebab10acd5ae4f5ac1a7e9da565c
+  digests:
+    sec-02-01-bora: sha256:efca9a6b8f5128c7
+    sec-02-02-weitere-winde-und-gewitter: sha256:0f98bfb556a48706
+    sec-02-03-maestral: sha256:eacb77f3b711d1bd
+    sec-02-04-gewitter: sha256:91d19476b0eb94d3
+  report: editorial/schlusskorrektur-kapitel-1-2026-12-09.md
+  notes: 0
