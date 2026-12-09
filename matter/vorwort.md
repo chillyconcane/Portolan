@@ -20,7 +20,7 @@ Umfang des Bandes, Redaktionsstand sowie Bedeutung und Grenzen der Positionsanga
 
 Dieser Band beschreibt die Inseln und Bänke im Süden und Südwesten Siziliens: die Untiefen der Straße von Sizilien, Pantelleria und die Pelagischen Inseln Linosa, Lampione und Lampedusa. Er nennt Landmarken, Feuer, ausgewählte Ankerplätze, Gefahren sowie Sperr- und Schutzgebiete; ein vollständiges Hafen- oder Liegeplatzverzeichnis ist er nicht. Wetter, Funk, Seekarten und Einreise behandelt der Grundlagenband der Serie.
 
-Redaktionsstand: Dezember 2026. Die Küstenbeschreibungen sind mit einem Seehandbuch abgeglichen, das bis Juli 2025 berichtigt ist, die genannten Feuer mit dem Feuerverzeichnis von November 2025. Die Regeln des Meeresschutzgebiets Isole Pelagie folgen dem Regolamento von 2008; Zonengrenzen, Ankerflächen und Gebühren der Schutzgebietsverwaltung, die Verordnungen der Hafenämter Pantelleria und Lampedusa sowie Betreiberangaben der Häfen waren für diesen Stand nicht einzusehen. Wo das eine Angabe betrifft, steht es beim jeweiligen Ort.
+Redaktionsstand: Dezember 2026. Die Küstenbeschreibungen sind mit einem Seehandbuch abgeglichen, das bis Juli 2025 berichtigt ist, die genannten Feuer mit dem Feuerverzeichnis von November 2025. Die Regeln des Meeresschutzgebiets Isole Pelagie folgen dem Regolamento von 2008 und dem Disciplinare der Verwaltung für 2026, die Sperrflächen und Meldepflichten den Verordnungen der Hafenämter Pantelleria und Lampedusa, soweit sie lesbar vorlagen. Die genauen Zonengrenzen, einzelne nur als Bildscan veröffentlichte Verordnungen und Betreiberangaben der Häfen waren für diesen Stand nicht einzusehen. Wo das eine Angabe betrifft, steht es beim jeweiligen Ort.
 
 ### Positionsangaben
 

@@ -46,3 +46,39 @@ belege:
   certainty: likely
   sections:
   - sec-03-01-ueberblick
+- id: bel-0008
+  src: src-decree-ucm-pantelleria-ord-32-2
+  claim: 'Pantelleria: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0009
+  src: src-decree-ucm-pantelleria-ord-26-2
+  claim: 'Pantelleria: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0010
+  src: src-decree-ucm-pantelleria-ord-16-2
+  claim: 'Pantelleria: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0011
+  src: src-decree-amp-pelagie-disciplinare
+  claim: 'Lampedusa, Linosa und Lampione: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0012
+  src: src-decree-ucm-lampedusa-ord-35-202
+  claim: 'Lampedusa, Linosa und Lampione: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0013
+  src: src-decree-ucm-lampedusa-ord-16-202
+  claim: 'Lampedusa, Linosa und Lampione: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick

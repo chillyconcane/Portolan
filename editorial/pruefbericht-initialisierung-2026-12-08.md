@@ -1,13 +1,13 @@
 # Prüfbericht Initialisierung: Pantelleria und die Pelagischen Inseln
 
-Band-Checkout `/tmp/wt/pantelleria` · Commit `873b7658` · 3 Abschnitte, rund 2.201 Wörter. Erzeugt mit initialisierung_pruefen.py (ohne KI).
+Band-Checkout `/tmp/wt/pantelleria` · Commit `509f8a32` · 3 Abschnitte, rund 2.707 Wörter. Erzeugt mit initialisierung_pruefen.py (ohne KI).
 
 **Ergebnis:** 0 Fehler, 0 Hinweise. Ein grüner Lauf bestätigt keine fachliche Richtigkeit.
 
 | Prüfung | Ergebnis | Einzelheiten |
 |---|---|---|
 | Projektstruktur | bestanden | ✓ . (Strukturprüfung; Freigabeperson nicht geprüft) |
-| Quellen | bestanden | ✓ 5 Quellen, 7 Belege, keine Auffälligkeiten |
+| Quellen | bestanden | ✓ 11 Quellen, 13 Belege, keine Auffälligkeiten |
 | Positionen | bestanden | ✓ 12 von 24 Orten mit Position, keine Auffälligkeiten |
 | Ortsverweise | bestanden | ✓ Ortsverweise in Ordnung |
 | KI-typische Muster | 0 Treffer | – |

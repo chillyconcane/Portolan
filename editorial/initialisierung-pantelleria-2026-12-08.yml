@@ -4,19 +4,19 @@ befunde:
   abschnitt: sec-03-01-ueberblick
   art: fakt
   schweregrad: wesentlich
-  befund: 'Meeresschutzgebiet Isole Pelagie: Regeln nach Regolamento DM 04.02.2008 eingearbeitet; Zonengrenzen (DM 21.10.2002,
-    Art. 2 und 4), ausgewiesene Ankerflächen, Bojenfelder, Gebühren, Antragsverfahren und spätere Änderungen nicht gelesen
-    (ampisolepelagie.it aus der Cloud gesperrt).'
-  richtung: 'Nachlauf im Browser: Zonenkarte und Verfügungen der Verwaltung (Gemeinde Lampedusa e Linosa) lesen, Zone der
-    Ankerplätze vor dem Hafen Lampedusa und an Linosa bestimmen, in 3.1 einarbeiten.'
+  befund: 'Meeresschutzgebiet Isole Pelagie: Regolamento 2008 und Disciplinare 2026 eingearbeitet (Ankerflächen, Gebühren,
+    100-m-Abstand, Schildkrötenschutz). Offen: Zonengrenzen A–C (Zonenkarte nur als Bild, DM 21.10.2002 nicht gelesen), Eckpunkte
+    Cala Pulcino im Disciplinare offenbar fehlerhaft.'
+  richtung: 'Nachlauf mit sichtbarem Browserfenster: Zonenkarte ansehen, Zonen in 3.1 beschreiben; Cala Pulcino bei der Verwaltung
+    klären.'
   status: offen
 - id: b-002
   abschnitt: sec-03-01-ueberblick
   art: fakt
   schweregrad: wesentlich
-  befund: 'Hafen Lampedusa und Linosa: Yachtliegeplätze, Betreiber, Tiefen und Versorgung nicht belegt; Meldepflicht des Ufficio
-    Circondariale Marittimo Lampedusa (UKW 16) für ausländische Sportboote ungeklärt; Anlegestellen Pozzolana, Mannarazza
-    und Cala Creta nur aus dem Regolamento bekannt.'
+  befund: 'Lampedusa und Linosa: Sperrflächen Albero Sole (35/2024), Cala Croce (16/2026) eingearbeitet. Offen: Yachtliegeplätze,
+    Betreiber, Versorgung; Meldepflicht für ausländische Sportboote; Verordnungen 15/2009 und 19/2014 (Bildscans) und Hafenordnung
+    10/2007 (zip) nicht gelesen.'
   richtung: 'Nachlauf: Hafenordnung des Ufficio Circondariale Marittimo Lampedusa (guardiacostiera.gov.it) und Betreiberangaben;
     in 3.1 einarbeiten.'
   status: offen
@@ -24,20 +24,18 @@ befunde:
   abschnitt: sec-02-01-ueberblick
   art: fakt
   schweregrad: wesentlich
-  befund: 'Pantelleria: Secca di Campobello. Region Sizilien, Dekret Nr. 384 vom 22.10.2025, bittet das Ufficio Circondariale
-    Marittimo Pantelleria um Verordnung mit Fischerei-, Anker- und Liegeverbot (Projekt Panther); nur per Websuche festgestellt.
-    Erlass, Fläche und Bezug zum Ancoraggio di Campobello offen.'
+  befund: 'Secca di Campobello: Verordnung 32/2025 des UCM Pantelleria gelesen (Sperrfläche bis 15.06.2034, Eckpunkte) und
+    in 2.1 eingearbeitet (Nachlauf 09.12.2026).'
   richtung: 'Nachlauf: Dekret (regione.sicilia.it) und Verordnung des Hafenamts Pantelleria lesen; Ankerplatz Campobello anpassen.'
-  status: offen
+  status: erledigt
 - id: b-004
   abschnitt: sec-02-01-ueberblick
   art: fakt
   schweregrad: wesentlich
-  befund: 'Pantelleria: sechs ausgewiesene Ankergebiete mit Erlaubnis des Hafenamts (Pub. 131) ohne Lage und ohne Klärung
-    für Sportboote; Liegeplätze und Versorgung in Porto di Pantelleria und Scauri nicht belegt; Verbotsgebiete Punta Bue Marino
-    (6 sm) und Gadir nur nach Seekarte.'
-  richtung: 'Nachlauf: Verordnungen des Ufficio Circondariale Marittimo Pantelleria (Hafenordnung, Ankergebiete), Betreiberangaben;
-    Meeresgebiet des Parco Nazionale bzw. geplantes Schutzgebiet Pantelleria prüfen.'
+  befund: 'Pantelleria: Meldepflicht 26/2017 und Anlegestellen 16/2023 eingearbeitet. Offen: Lage der sechs Ankergebiete und
+    Hafenordnung (Verordnung 06/2021) sowie Regeln für Sportboote (08/2021), beide Bildscans; Liegeplätze und Versorgung Porto
+    di Pantelleria und Scauri.'
+  richtung: Nachlauf mit sichtbarem Browserfenster (Bildscans lesen) und Betreiberangaben.
   status: offen
 - id: b-005
   abschnitt: sec-02-01-ueberblick
