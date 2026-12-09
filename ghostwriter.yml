@@ -81,33 +81,41 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-eretria-und-oropos
+    public: true
     title: Eretria und Oropos
     path: chapters/01-eretria-und-oropos
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Oropos und Eretria
       path: chapters/01-eretria-und-oropos/sections/01-ueberblick.md
   - id: ch-02-aliveri-und-karavos
+    public: true
     title: Aliveri und Karavos
     path: chapters/02-aliveri-und-karavos
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Aliveri und Karavos
       path: chapters/02-aliveri-und-karavos/sections/01-ueberblick.md
   - id: ch-03-der-euripos-und-chalkis
+    public: true
     title: Der Euripos und Chalkis
     path: chapters/03-der-euripos-und-chalkis
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Südliche Euripos-Zugänge
       path: chapters/03-der-euripos-und-chalkis/sections/01-ueberblick.md
     - id: sec-03-02-chalkis-stromsystem-und-engste-stelle
+      public: false
       title: 'Chalkis: Stromsystem und engste Stelle'
       path: chapters/03-der-euripos-und-chalkis/sections/02-chalkis-stromsystem-und-engste-stelle.md
     - id: sec-03-03-bruecke-wartebecken-und-quellenstand
+      public: false
       title: Brücke, Wartebecken und Quellenstand
       path: chapters/03-der-euripos-und-chalkis/sections/03-bruecke-wartebecken-und-quellenstand.md
 public:
