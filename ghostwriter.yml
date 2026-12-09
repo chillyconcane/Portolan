@@ -81,41 +81,51 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-samothraki
+    public: true
     title: Samothraki
     path: chapters/01-samothraki
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Samothraki und Kamariotissa
       path: chapters/01-samothraki/sections/01-ueberblick.md
     - id: sec-01-02-zourafa-und-entfernungstaeuschung
+      public: false
       title: Zourafa und Entfernungstäuschung
       path: chapters/01-samothraki/sections/02-zourafa-und-entfernungstaeuschung.md
   - id: ch-02-limnos-myrina
+    public: true
     title: 'Limnos: Myrina'
     path: chapters/02-limnos-myrina
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Myrina und die Westküste
       path: chapters/02-limnos-myrina/sections/01-ueberblick.md
   - id: ch-03-limnos-moudros
+    public: true
     title: 'Limnos: Moudros'
     path: chapters/03-limnos-moudros
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: 'Moudros: großer innerer Ankerraum'
       path: chapters/03-limnos-moudros/sections/01-ueberblick.md
     - id: sec-03-02-ankergrund-sperrraum-und-ostgefahren
+      public: false
       title: Ankergrund, Sperrraum und Ostgefahren
       path: chapters/03-limnos-moudros/sections/02-ankergrund-sperrraum-und-ostgefahren.md
   - id: ch-04-agios-efstratios
+    public: true
     title: Agios Efstratios
     path: chapters/04-agios-efstratios
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Agios Efstratios und sein Vorfeld
       path: chapters/04-agios-efstratios/sections/01-ueberblick.md
 sources:
