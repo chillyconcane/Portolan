@@ -1,0 +1,71 @@
+bericht: editorial/initialisierung-golf-von-cagliari-2026-12-08.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Meeresschutzgebiet Capo Carbonara (DM 07.02.2012, Regolamento DM 11.06.2015, Verwaltung Gemeinde Villasimius):
+    Zonen und Regeln für Ankern, Fahren und Festmachen nicht im Wortlaut gelesen; mase.gov.it und ampcapocarbonara.it aus
+    der Cloud gesperrt. Ankerplatz Golfo di Carbonara steht deshalb nur mit Vorbehalt im Text.'
+  richtung: 'Nachlauf im Browser: Dekret und Zonenkarte lesen, Zone des Ankerplatzes vor der Fortezza Vecchia bestimmen, Regeln
+    in 1.1 einarbeiten.'
+  status: offen
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Yachtliegeplätze Cagliari (Su Siccu, Sant''Elmo, Marina Piccola): Betreiber, Gastplätze, Tiefen, Funk und Versorgung
+    nicht belegt; Betreiberseiten aus der Cloud gesperrt. Meldepflicht an VTS-Punkten P und Y für Sportboote ungeklärt.'
+  richtung: 'Nachlauf: Betreiberseiten und Hafenordnung der Capitaneria Cagliari; Ergebnis in 1.1 einarbeiten.'
+  status: offen
+- id: b-003
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Naturschutzgebiet zwischen Punta Zavorra und Capo Sant'Elia nur nach Pub. 131 (eingeschränkte Fischerei); Art und
+    Zuständigkeit amtlich nicht bestätigt.
+  richtung: 'Nachlauf: Regione Sardegna oder Capitaneria Cagliari.'
+  status: offen
+- id: b-004
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Militärisches Übungsgebiet Capo Teulada: zeitweise Seesperrungen per Verordnung (Websuche: Verordnung der Capitaneria
+    Sant''Antioco 2025, Zone Charlie 311); Gebiete, Zeiten und aktueller Stand nicht gelesen. Anker- und Fischereiverbotsgebiet
+    am Kap nur nach Seekarte/Pub. 131.'
+  richtung: 'Nachlauf: Verordnungen der Capitanerie Cagliari und Sant''Antioco und Navigationswarnungen; Sperrgebiet und Ankerfähigkeit
+    von Porto di Teulada, Cala Brigantina und Porto Scudo festlegen.'
+  status: offen
+- id: b-005
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: 'Feuerzuordnung: Pub. 113 Nr. 8449/8449.1 (''Cala Verde'', 38°59''N 9°00''E, unter Capo Spartivento) und Nr. 8445/8446
+    (38°55,6''N 8°43,3''E, unter GOLFO DI PALMAS) gehören nach Lage zu Kleinhäfen bei Capo di Pula bzw. am Kopf des Golfo
+    di Teulada; Hafennamen offen, daher nicht im Text.'
+  richtung: Am Original der Liste und der Seekarte prüfen; Häfen ggf. als eigene Orte aufnehmen.
+  status: offen
+- id: b-006
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: 'Positionen: 9 von 20 Orten mit Übersichtspunkt aus Pub. 131, Rest ohne Position (u. a. Porto di Teulada, Porto
+    di Malfatano, Isola Rossa, Capo Carbonara). OSM-Abgleich erst im Korrekturlauf.'
+  richtung: Korrekturlauf mit OSM.
+  status: offen
+- id: b-007
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: 'Quellbilder: der Bandauszug fand auf den Quellseiten (Pub. 131 S. 278-283) keine Bildobjekte; optische Prüfung
+    der Seiten nicht durchgeführt. Neue Ortsskizzen (Cagliari, Golfo di Teulada) noch nicht in Queue 265 vorgemerkt.'
+  richtung: Bildthread.
+  status: offen
+- id: b-008
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: Zweitquellen je Abschnitt (amtlich und ergänzend) und Forenbereiche (Queue 1083) noch nicht durchgegangen; EU-Zoll-
+    und Schengen-Grundlagen (np-20261207-eu-grundlagen) weiter offen.
+  richtung: Nachlauf C/E.
+  status: offen

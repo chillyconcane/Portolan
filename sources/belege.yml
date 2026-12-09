@@ -1,0 +1,42 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Cagliari: Golf, Stadthafen und Industrieanlagen: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 12.27, S. 278
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Cagliari: Golf, Stadthafen und Industrieanlagen: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8548, 8544, 8532, 8536, 8540, 8500, 8502, 8503, 8503.2, 8503.2, 8516, 8524
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-adsp-sardegna-piani-2026
+  claim: 'Cagliari: Golf, Stadthafen und Industrieanlagen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub131-2025
+  claim: 'Sarroch, Pula und Spartivento: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 12.30, S. 281
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Sarroch, Pula und Spartivento: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8456, 8464, 8468, 8452, 8448
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub131-2025
+  claim: 'Golf von Teulada: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 12.32, S. 283
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick

@@ -12,16 +12,40 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Quellenbasierte Revierbeschreibung.
+Den Golfo di Teulada zwischen Capo Malfatano und Capo Teulada beschreiben: Landmarken, Porto di Teulada mit Ankerplatz, die nach Südost offenen Buchten unter Capo Teulada sowie Sperr- und Gefahrengebiete.
 
 ## Kurzbeschreibung
 
-Golf von Teulada nach der Originalquelle und den genannten Ergänzungsquellen.
+Golfo di Teulada mit Porto di Teulada und Torre Budello, Isola Rossa, Capo Teulada, Cala Brigantina und Porto Scudo.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 278–283; PDF-Seiten 285–290. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe. Quellenabgleich 05.12.2026: Die Quelle bezeichnet den Golf als Golfo di Teulada und seine östliche Grenze als Capo Malfatano (NGA Pub. 131, Abschn. 12.32, S. 283/PDF-S. 290).
 
+**Initialisierung 08.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 12.32, S. 283 (Golf, Porto di Teulada, Torre Budello, Ankerplatz, Isola Rossa, Capo Teulada, Cala Brigantina, Porto Scudo, Vorsicht). Die Feuer Nr. 8445 und 8446 (Pub. 113, Nov. 2025; Molenköpfe Fl R 4s und Fl G 4s bei 38°55,6′N 8°43,3′E) stehen in der Liste unter GOLFO DI PALMAS, liegen aber am Kopf des Golfo di Teulada; Hafenname und Zuordnung offen, daher nicht im Text. Militärisches Übungsgebiet Capo Teulada: Sperrungen nach Verordnungen der Hafenämter, nur über Websuche (Presse, Verordnung der Capitaneria Sant’Antioco 2025) festgestellt, Wortlaut und aktueller Stand nicht gelesen (guardiacostiera.gov.it aus der Cloud gesperrt), siehe Nachlauf. Sichtbare Quellenmarker entfernt. Keine Freigabe.
+
 ## Manuskript
 
-Der Golfo di Teulada öffnet sich zwischen Capo Malfatano und dem hohen Capo Teulada. Die Ostseite ist hügelig und kahl. Der innere Porto di Teulada schützt bei Nordost- und Nordwestwind; vor seiner westlichen Seite liegt eine 7,5-m-Felsstelle. Südöstlich Torre Budello nennt die NGA 16 m über Sand und Seegras mit Schutz gegen Nordost- und Südwestwind. Cala Brigantina und Porto Scudo bleiben dagegen nach Südost offen. Anker- und Fischereiverbote, Wracks, überspülte Felsen und Kampfmittelbereiche sind ausdrücklich verzeichnet. Die hydrographischen Plätze sind daher nur zusammen mit den aktuellen militärischen Nutzungs- und Sperrgebietsbekanntmachungen zu beurteilen. Stand Juli 2025. [@src-nga-pub131-2025, Abschn. 12.32, S. 283]
+Der Golfo di Teulada öffnet sich zwischen Capo Malfatano und dem 7,5 sm westlich gelegenen Capo Teulada. An seinem Kopf liegt Porto di Teulada. Die Ostseite des Golfs ist hügelig und kahl und sollte nicht dicht angelaufen werden. Die Torre di Piscinni, 12 m hoch und oben abgeschnitten, steht 1,5 sm nordwestlich von Capo Malfatano auf einer kleinen felsigen Spitze. Rund 1,5 sm westnordwestlich von Capo Malfatano liegt ein Gebiet mit nicht explodierter Munition; dort weder ankern noch fischen.
+
+Die Halbinsel von Capo Teulada ist militärisches Übungsgebiet. Für Schießübungen werden Seegebiete vor der Küste zeitweise gesperrt; die Sperrungen geben die Hafenämter durch Verordnungen und Navigationswarnungen bekannt. Gebiete, Zeiten und der aktuelle Stand sind für diesen Band nicht amtlich geprüft. Vor jedem Besuch des Golfs die gültigen Bekanntmachungen einholen; die Ankerangaben unten gelten nur, wenn keine Sperrung besteht.
+
+### Porto di Teulada
+
+Porto di Teulada ist eine Bucht am Kopf des Golfs und bietet Schutz bei Nordost- und Nordwestwind. Ihre Ostseite fällt ziemlich steil ab. Westliche Eingangsspitze ist Punta Niedda; etwa 0,3 sm ostnordöstlich davon liegt eine Felsstelle mit 7,5 m Wassertiefe. Die Torre Budello, 23 m hoch, steht auf einer Spitze an der Westseite der Bucht nahe ihrem Kopf. Punta Planedda, 350 m hoch und 1,5 sm östlich des Turms, trägt ein auffälliges weißes Gebäude.
+
+Etwa 0,2 sm südöstlich der Torre Budello findet sich Ankergrund auf 16 m über Sand und Seegras, geschützt gegen Nordost- und Südwestwind. Ob dort örtliche Ankerbeschränkungen gelten und welche Liegemöglichkeiten der Hafen am Kopf des Golfs bietet, ist für diesen Stand nicht aus Behörden- oder Betreiberquellen belegt.
+
+### Isola Rossa
+
+Die Isola Rossa (im Seehandbuch auch Isolotta Rossa), 54 m hoch und rötlich, liegt 0,5 sm südlich von Punta Niedda und hebt sich deutlich von der Küste ab. Aus Südosten wirkt sie sattelförmig, aus Südwesten ist nur eine Kuppe zu sehen.
+
+### Capo Teulada
+
+Capo Teulada, 223 m hoch, steigt am äußeren Ende einer hügeligen Halbinsel steil aus dem Meer. Die Halbinsel wird zum Festland hin niedriger und hängt über einen flachen, sandigen Isthmus mit ihm zusammen. Um das Kap liegt ein Gebiet mit Anker- und Fischereiverbot, dessen Grenzen in der Seekarte stehen. In 38°53,3′N 8°39,7′E liegt ein Wrack mit 13,5 m Wassertiefe darüber. Östlich von Punta Tonnara liegen zwei Felsen in Höhe des Wasserspiegels, in 38°52′58″N 8°39′38″E und 38°52′58″N 8°39′36″E.
+
+Westlich des Kaps beginnt der Golfo di Palmas; ihn behandelt der Band zu Sant’Antioco und San Pietro.
+
+### Cala Brigantina und Porto Scudo
+
+Cala Brigantina liegt 1,5 sm nordöstlich von Capo Teulada und ist nach Südost offen. Ein steiles, 165 m hohes Vorgebirge trennt sie von Porto Scudo, das ebenfalls nach Südost offen ist. An der Südostflanke des Vorgebirges steht die Torre di Porto Scudo. Beide Buchten liegen am Rand des Sperrgebiets um das Kap und im militärischen Übungsgebiet; als Ankerplätze kommen sie für diesen Stand nicht in Betracht, solange Grenzen und Sperrzeiten nicht amtlich geklärt sind.
