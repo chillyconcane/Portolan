@@ -81,52 +81,65 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-cala-rajada-und-cap-de-capdepera
+    public: true
     title: Cala Rajada und Cap de Capdepera
     path: chapters/01-cala-rajada-und-cap-de-capdepera
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Cap de Capdepera und die nordöstliche Küste
       path: chapters/01-cala-rajada-und-cap-de-capdepera/sections/01-ueberblick.md
     - id: sec-01-02-suedlich-bis-porto-cristo
+      public: false
       title: Südlich bis Porto Cristo
       path: chapters/01-cala-rajada-und-cap-de-capdepera/sections/02-suedlich-bis-porto-cristo.md
   - id: ch-02-portocolom
+    public: true
     title: Portocolom
     path: chapters/02-portocolom
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Einfahrt und Landmarken
       path: chapters/02-portocolom/sections/01-ueberblick.md
   - id: ch-03-portopetro-und-cala-d-or
+    public: true
     title: Portopetro und Cala d'Or
     path: chapters/03-portopetro-und-cala-d-or
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Cala Llonga und Cala d’Or
       path: chapters/03-portopetro-und-cala-d-or/sections/01-ueberblick.md
     - id: sec-03-02-portopetro
+      public: false
       title: Portopetro
       path: chapters/03-portopetro-und-cala-d-or/sections/02-portopetro.md
   - id: ch-04-die-suedkueste-bis-cap-de-ses-salines
+    public: true
     title: Die Südküste bis Cap de ses Salines
     path: chapters/04-die-suedkueste-bis-cap-de-ses-salines
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Cala Figuera und Cap de ses Salines
       path: chapters/04-die-suedkueste-bis-cap-de-ses-salines/sections/01-ueberblick.md
   - id: ch-05-cabrera
+    public: true
     title: Cabrera
     path: chapters/05-cabrera
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Inselgruppe und äußerer Wasserraum
       path: chapters/05-cabrera/sections/01-ueberblick.md
     - id: sec-05-02-es-port-und-genehmigungen
+      public: false
       title: Es Port und Genehmigungen
       path: chapters/05-cabrera/sections/02-es-port-und-genehmigungen.md
 public:
