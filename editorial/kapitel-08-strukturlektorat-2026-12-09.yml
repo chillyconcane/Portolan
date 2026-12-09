@@ -1,0 +1,96 @@
+bericht: editorial/kapitel-08-strukturlektorat-2026-12-09.md
+themen:
+- id: nationalpark
+  titel: Zugang, Regeln und Ansteuerung Brijuni
+  befunde: [b-001, b-002, b-003, b-004]
+- id: orte
+  titel: Ortsgliederung, Feuer und Richtung
+  befunde: [b-005, b-006, b-007, b-008, b-009]
+befunde:
+- id: b-001
+  abschnitt: sec-08-01-brijuni
+  schweregrad: wesentlich
+  art: aufbau
+  thema: nationalpark
+  befund: Die Regeln des Nationalparks stehen an drei Stellen (Sperrgebiet und Ankern, Hafenabsatz, offene Prüfpunkte).
+  richtung: Ein Teil Nationalpark und Sperrgebiet vor dem Hafen mit allen Zugangsregeln und Stand.
+  status: offen
+- id: b-002
+  abschnitt: sec-08-01-brijuni
+  schweregrad: wesentlich
+  art: aufbau
+  thema: nationalpark
+  befund: Redaktionsvermerke im Lesetext (Überschrift offene Prüfpunkte, aktuell gelesene Zugangsregel, wird hier nicht empfohlen, überliefert).
+  richtung: Recherchebezug streichen und positiv sagen, was gilt; Belegstatus in den Recherche-Block.
+  status: offen
+- id: b-003
+  abschnitt: sec-08-01-brijuni
+  schweregrad: wesentlich
+  art: aufbau
+  thema: nationalpark
+  befund: Verneinender Schluss zur Gebühr, Datum ohne Jahr und Abrufvermerk im Hafenabsatz.
+  richtung: Getrennte Entgelte positiv mit Stand nennen; Abrufvermerk als Stand.
+  status: offen
+- id: b-004
+  abschnitt: sec-08-01-brijuni
+  schweregrad: wesentlich
+  art: aufbau
+  thema: nationalpark
+  befund: Ansteuerung des Hafens Veli Brijun fehlt (Saluga, Molenkopffeuer, Lage zum Kanal).
+  richtung: Kurzer Teil Ansteuerung unter dem Hafen; für den Kanal auf 8.2 verweisen.
+  status: offen
+- id: b-005
+  abschnitt: sec-08-01-brijuni
+  schweregrad: mittel
+  art: aufbau
+  thema: orte
+  befund: Kein Ort hat Feuer mit Stand, obwohl Pub. 113 (Nov. 2025) Kennungen für Rt Peneda, Kabula, Saluga, Brijuni-Mole und Fažana-Mole hat.
+  richtung: Je Ort ein Teil Feuer mit Stand November 2025.
+  frage: Ist die befeuerte Bake NW von Mali Brijun die Nordkardinalbake Kabula (Pub. 113 Nr. 11972)?
+  status: offen
+- id: b-006
+  abschnitt: sec-08-03-fazana-und-kueste-bis-rt-barbariga
+  schweregrad: mittel
+  art: aufbau
+  thema: orte
+  befund: 8.3 läuft von Süd nach Nord gegen die Bandrichtung; Fažana und Küste ohne Ortsgliederung.
+  richtung: Von Rt Barbariga nach Süden ordnen, Küste und Luka Fažana als eigene Orte mit Feuer.
+  status: offen
+- id: b-007
+  abschnitt: sec-08-03-fazana-und-kueste-bis-rt-barbariga
+  schweregrad: mittel
+  art: aufbau
+  thema: orte
+  befund: Luka Fažana ohne Liegen und Tiefen; offen, ob eine Yacht einlaufen kann.
+  richtung: Faktenpunkt für INITIAL #1305; bis dahin nicht als Anlaufziel darstellen, Lücke im Lesetext benennen.
+  status: offen
+- id: b-008
+  abschnitt: sec-08-01-brijuni
+  schweregrad: mittel
+  art: aufbau
+  thema: orte
+  befund: Die kapitelweite Lageskizze steht mitten in 8.1 unter eigener Überschrift.
+  richtung: An den Anfang von 8.1 ohne eigene Überschrift.
+  status: offen
+- id: b-009
+  abschnitt: sec-08-01-brijuni
+  schweregrad: gering
+  art: aufbau
+  thema: orte
+  befund: Einzelne Aufzählungspunkte unter Veli Brijun und Mali Brijun.
+  richtung: Als Absatz führen.
+  status: offen
+- id: b-010
+  abschnitt: ch-08-brijuni-und-fazanski-kanal
+  schweregrad: gering
+  art: aufbau
+  befund: Ziel und Kurzbeschreibung wortgleich; Recherche-Block 8.1 nennt Stand 2011 und offene Kennungen.
+  richtung: Ziel als Funktion für den Leser; Recherche-Block auf den Stand bringen.
+  status: offen
+- id: b-011
+  abschnitt: sec-08-01-brijuni
+  schweregrad: gering
+  art: bild
+  befund: Skizze ohne Feuer an Rt Peneda; Beschriftung Kozada an einem Kreuz im Wasser statt an der Insel.
+  richtung: Als Bildauftrag vormerken.
+  status: offen
