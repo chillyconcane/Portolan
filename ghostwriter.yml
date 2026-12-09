@@ -8,7 +8,7 @@ project:
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
   description_short: "Revierband der Serie Marmarameer: Östliches Marmarameer von Pendik und Tuzla über den Golf von İzmit nach Yalova, die Armutlu-Halbinsel, den Golf von Gemlik und Mudanya."   # ein Satz
-  description: "Östliches Marmarameer von Pendik und Tuzla über den Golf von İzmit nach Yalova, die Armutlu-Halbinsel, den Golf von Gemlik und Mudanya. West: Pendik (Band 4) und Mudanya. Der Golf von İzmit ist ganz enthalten. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Noch nicht initialisiert: Gerüst mit Planung, Inhalte folgen im Initialisierungs-PR."          # ausführliche Beschreibung
+  description: "Östliches Marmarameer von Pendik und Tuzla über den Golf von İzmit nach Yalova, die Armutlu-Halbinsel, den Golf von Gemlik und Mudanya. West: Pendik, das ganz zu diesem Band gehört (Band 4 endet davor), und Mudanya; die Küste zwischen Bandırma und Mudanya steht im Band 2. Der Golf von İzmit ist ganz enthalten. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Noch nicht initialisiert: Gerüst mit Planung, Inhalte folgen im Initialisierungs-PR."          # ausführliche Beschreibung
   target_audience: "Skipper, die einen Törn im Marmarameer zwischen den Dardanellen und dem Bosporus selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
