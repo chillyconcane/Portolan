@@ -2,11 +2,11 @@
 id: sec-01-06-monfalcone
 number: '1.6'
 title: Monfalcone und Duino
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 1.6 Monfalcone und Duino
@@ -29,7 +29,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Monfalcone
 
-Der Hafen von Monfalcone (45°47'N, 13°33'E) liegt in der Nordwestecke des Golfo di Panzano und ist vor allem Umschlagplatz für Massengut mit großer Werft. Die Stadt liegt 1,5 sm landeinwärts und ist von See aus hinter Werft und Hafenanlagen kaum zu sehen. Das 4,5 km lange und 170 m breite Fahrwasser ist mit befeuerten Tonnen und Baken bezeichnet; eine befeuerte Ansteuerungsbake liegt etwa 1,5 sm SSW der Burg Duino. Im Fahrwasser und im Hafen ist eine Höchstgeschwindigkeit von 5 kn verzeichnet (2025); örtliche Anweisungen können weitere Beschränkungen enthalten. Vom Golfo di Panzano führt eine Leitung nach SSO.
+Der Hafen von Monfalcone (45°47'N, 13°33'E) liegt in der Nordwestecke des Golfo di Panzano und ist vor allem Umschlagplatz für Massengut und Standort einer großen Werft. Die Stadt liegt 1,5 sm landeinwärts und ist von See aus hinter Werft und Hafenanlagen kaum zu sehen. Das rund 2,4 sm (4,5 km) lange und 170 m breite Fahrwasser ist mit befeuerten Tonnen und Baken bezeichnet; eine befeuerte Ansteuerungsbake liegt etwa 1,5 sm SSW der Burg Duino. Im Fahrwasser und im Hafen ist eine Höchstgeschwindigkeit von 5 kn verzeichnet (Stand 2025); örtliche Anweisungen können weitere Beschränkungen enthalten. Vom Golfo di Panzano führt eine Leitung nach SSO.
 
 #### Hafenbehörde
 
@@ -37,18 +37,18 @@ Zuständig ist die Capitaneria di porto Monfalcone, Tel. +39 0481 496611.
 
 ### Marina Hannibal (Marina Monfalcone)
 
-Die Marina liegt in der Südwestecke des Bacino di Panzano und hat rund 300 Plätze bis 40 m, UKW 09. Ansteuerung von der Fahrwassertonne etwa 1 sm SSO der Hafeneinfahrt (45°46,1'N, 13°34,0'E) auf 315° durch das gebaggerte Fahrwasser.
+Die Marina liegt in der Südwestecke des Bacino di Panzano und hat rund 300 Plätze bis 40 m, UKW 09. Ansteuerung von der Fahrwassertonne (45°46,1'N, 13°34,0'E) etwa 1 sm SSO der Hafeneinfahrt auf 315° durch das gebaggerte Fahrwasser.
 
 ### Marina Lepanto und Darsena Nautec
 
-Beide liegen am Kanal des Timavo am Südostrand der Stadt; Marina Lepanto hat rund 250, Darsena Nautec rund 200 Plätze, Darsena Nautec UKW 08. Zufahrt über die Timavo-Mündung vor Duino (45°46,4'N, 13°35,6'E), im Kanal etwa 3 m, bei Niedrigwasser weniger; westlich der Einfahrt Untiefen.
+Beide liegen am Kanal des Timavo am Südostrand der Stadt; Marina Lepanto hat rund 250 Plätze, Darsena Nautec rund 200 Plätze und UKW 08. Die Zufahrt führt über die Timavo-Mündung vor Duino (45°46,4'N, 13°35,6'E); die Wassertiefe im Kanal beträgt etwa 3 m, bei Niedrigwasser weniger. Westlich der Einfahrt liegen Untiefen.
 
-Für Marina Hannibal, Marina Lepanto und Darsena Nautec gilt: Die Angaben zu Kapazitäten, Funkkanälen, Zufahrtskursen und Kanaltiefen sind nicht aktuell beim Betreiber bestätigt. Die genannten Zufahrtspositionen sind keine freigegebenen Wegpunkte. Eine Liegeplatzzusage und die für die konkrete Ankunft nötige Abfertigung sind getrennt zu klären.
+Kapazitäten, Funkkanäle, Zufahrtskurse und Kanaltiefen von Marina Hannibal, Marina Lepanto und Darsena Nautec sind nicht aktuell beim Betreiber bestätigt; die Zufahrtspositionen sind keine Wegpunkte. Liegeplatz und Abfertigung vor der Ankunft gesondert klären.
 
 ### Duino
 
-Duino ist an seinen gelblichen Häusern und der sehr auffälligen Burg zu erkennen. Vor dem Ort liegt ein kleiner, von zwei Molen geschützter Hafen für Fischer und Sportboote. Angaben zu Tiefen und Gastliegeplätzen liegen nicht vor.
+Duino ist an seinen gelblichen Häusern und der auffälligen Burg zu erkennen. Vor dem Ort liegt ein kleiner, von zwei Molen geschützter Hafen für Fischer und Sportboote. Belegte Angaben zu Tiefen und Gastliegeplätzen fehlen.
 
 #### Leitung zwischen Duino und Triest
 
-Zwischen Duino und Triest verläuft eine Wasserleitung am Grund, die 2 m über den Meeresboden aufragt und ein dauerhaftes Hindernis bildet; in ihrer Nähe sind Ankern und Fischen verboten, westlich davon liegt ein Fischereiverbotsgebiet.
+Zwischen Duino und Triest verläuft am Meeresgrund eine Wasserleitung, die 2 m aufragt und ein dauerhaftes Hindernis bildet; in ihrer Nähe sind Ankern und Fischen verboten, westlich davon liegt ein Fischereiverbotsgebiet.
