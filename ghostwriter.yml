@@ -82,144 +82,185 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-bojana-und-die-grenze-zu-montenegro
+    public: true
     title: Bojana und die Grenze zu Montenegro
     path: chapters/01-bojana-und-die-grenze-zu-montenegro
     status: in_progress
     sections:
     - id: sec-01-01-bojana
+      public: false
       title: Gebrauch, Einreise und Bojana
       path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/01-bojana.md
     - id: sec-01-02-hrid-deran-und-die-kueste-bis-ulcinj
+      public: false
       title: Hrid Deran und die Ansteuerung von Norden
       path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/02-hrid-deran-und-die-kueste-bis-ulcinj.md
     - id: sec-01-03-kuestenstrom
+      public: false
       title: Küstenstrom
       path: chapters/01-bojana-und-die-grenze-zu-montenegro/sections/03-kuestenstrom.md
   - id: ch-02-shengjin-und-die-drin-bucht
+    public: true
     title: Shëngjin und die Drin-Bucht
     path: chapters/02-shengjin-und-die-drin-bucht
     status: in_progress
     sections:
     - id: sec-02-01-drin-bucht
+      public: false
       title: Drin-Bucht
       path: chapters/02-shengjin-und-die-drin-bucht/sections/01-drin-bucht.md
     - id: sec-02-02-kep-i-shengjinit
+      public: false
       title: Kep i Shëngjinit
       path: chapters/02-shengjin-und-die-drin-bucht/sections/02-kep-i-shengjinit.md
     - id: sec-02-03-shengjin
+      public: false
       title: Shëngjin
       path: chapters/02-shengjin-und-die-drin-bucht/sections/03-shengjin.md
   - id: ch-03-kap-rodon-und-die-bucht-von-lalzi
+    public: true
     title: Kap Rodon und die Bucht von Lalzi
     path: chapters/03-kap-rodon-und-die-bucht-von-lalzi
     status: in_progress
     sections:
     - id: sec-03-01-kep-i-rodonit
+      public: false
       title: Kep i Rodonit
       path: chapters/03-kap-rodon-und-die-bucht-von-lalzi/sections/01-kep-i-rodonit.md
     - id: sec-03-02-gji-i-lalzit
+      public: false
       title: Gji i Lalzit
       path: chapters/03-kap-rodon-und-die-bucht-von-lalzi/sections/02-gji-i-lalzit.md
     - id: sec-03-03-kep-i-palit
+      public: false
       title: Kep i Palit
       path: chapters/03-kap-rodon-und-die-bucht-von-lalzi/sections/03-kep-i-palit.md
     - id: sec-03-04-kueste-bis-durres
+      public: false
       title: Kep i Palit bis Durrës
       path: chapters/03-kap-rodon-und-die-bucht-von-lalzi/sections/04-kueste-bis-durres.md
   - id: ch-04-durres
+    public: true
     title: Durrës
     path: chapters/04-durres
     status: in_progress
     sections:
     - id: sec-04-01-gji-i-durresit
+      public: false
       title: Gji i Durrësit
       path: chapters/04-durres/sections/01-gji-i-durresit.md
     - id: sec-04-02-durres
+      public: false
       title: Durrës
       path: chapters/04-durres/sections/02-durres.md
     - id: sec-04-03-warnungen-der-vorlage
+      public: false
       title: Gefahren in der Zufahrt nach Durrës
       path: chapters/04-durres/sections/03-warnungen-der-vorlage.md
   - id: ch-05-von-durres-bis-zur-vjosa
+    public: true
     title: Von Durrës bis zur Vjosa
     path: chapters/05-von-durres-bis-zur-vjosa
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/05-von-durres-bis-zur-vjosa/sections/01-ueberblick.md
     - id: sec-05-02-vjosa
+      public: false
       title: Vjosa
       path: chapters/05-von-durres-bis-zur-vjosa/sections/02-vjosa.md
     - id: sec-05-03-kep-i-semanit
+      public: false
       title: Kep i Semanit
       path: chapters/05-von-durres-bis-zur-vjosa/sections/03-kep-i-semanit.md
     - id: sec-05-04-seman-und-shkumbin
+      public: false
       title: Seman und Shkumbin
       path: chapters/05-von-durres-bis-zur-vjosa/sections/04-seman-und-shkumbin.md
     - id: sec-05-05-kep-i-lagit
+      public: false
       title: Kep i Lagit
       path: chapters/05-von-durres-bis-zur-vjosa/sections/05-kep-i-lagit.md
   - id: ch-06-vlore
+    public: true
     title: Vlorë
     path: chapters/06-vlore
     status: in_progress
     sections:
     - id: sec-06-01-gjiri-i-vlores
+      public: false
       title: Gjiri i Vlorës
       path: chapters/06-vlore/sections/01-gjiri-i-vlores.md
     - id: sec-06-02-vlore
+      public: false
       title: Vlorë
       path: chapters/06-vlore/sections/02-vlore.md
     - id: sec-06-03-warnungen-der-vorlage
+      public: false
       title: Orikum, Pasha Liman und Gjiri i Dukatit
       path: chapters/06-vlore/sections/03-warnungen-der-vorlage.md
   - id: ch-07-sazan-und-karaburun
+    public: true
     title: Sazan und Karaburun
     path: chapters/07-sazan-und-karaburun
     status: in_progress
     sections:
     - id: sec-07-01-karaburun
+      public: false
       title: Karaburun
       path: chapters/07-sazan-und-karaburun/sections/01-karaburun.md
     - id: sec-07-02-sazan
+      public: false
       title: Sazan
       path: chapters/07-sazan-und-karaburun/sections/02-sazan.md
   - id: ch-08-die-albanische-riviera
+    public: true
     title: Die albanische Riviera
     path: chapters/08-die-albanische-riviera
     status: in_progress
     sections:
     - id: sec-08-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/08-die-albanische-riviera/sections/01-ueberblick.md
     - id: sec-08-02-porto-palermo
+      public: false
       title: Porto Palermo
       path: chapters/08-die-albanische-riviera/sections/02-porto-palermo.md
     - id: sec-08-03-gryk-e-spiles
+      public: false
       title: Himarë und Gryk e Spiles
       path: chapters/08-die-albanische-riviera/sections/03-gryk-e-spiles.md
     - id: sec-08-04-rruge-e-bardhe
+      public: false
       title: Rrugë e Bardhë
       path: chapters/08-die-albanische-riviera/sections/04-rruge-e-bardhe.md
     - id: sec-08-05-strom
+      public: false
       title: Strom
       path: chapters/08-die-albanische-riviera/sections/05-strom.md
   - id: ch-09-sarande
+    public: true
     title: Sarandë
     path: chapters/09-sarande
     status: in_progress
     sections:
     - id: sec-09-01-ueberblick
+      public: false
       title: Straße von Korfu und Ansteuerung
       path: chapters/09-sarande/sections/01-ueberblick.md
     - id: sec-09-02-kep-i-kefali
+      public: false
       title: Kep i Kefali
       path: chapters/09-sarande/sections/02-kep-i-kefali.md
     - id: sec-09-03-gji-i-sarandes
+      public: false
       title: Sarandë und Gji i Sarandës
       path: chapters/09-sarande/sections/03-gji-i-sarandes.md
     - id: sec-09-04-ksamil-und-butrint
+      public: false
       title: Ksamil und Butrint
       path: chapters/09-sarande/sections/04-ksamil-und-butrint.md
 style:
