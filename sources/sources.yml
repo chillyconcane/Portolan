@@ -27,6 +27,40 @@ references:
   publisher: National Geospatial-Intelligence Agency
   URL: https://msi.nga.mil/Publications/SDEnroute
   note: Nutzer-Originalfassung, Erstellung April 2024; Berichtigungsstand laut Vorwort 6. April 2024. Nicht als heutiger Navigationsstand ausgeben.
+- id: src-cp-lamaddalena-ord-33-2026
+  type: legislation
+  title: Ordinanza n. 33/2026 – Disciplina della navigazione, degli ormeggi e delle attività marittime nell’Arcipelago di La Maddalena
+  author:
+  - literal: Capitaneria di porto di La Maddalena
+  issued:
+    date-parts:
+    - - 2026
+      - 4
+      - 2
+  URL: https://lamaddalenapark.iswebcloud.it/output_allegato.php?id=1438058
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  gw:
+    kind: norm
+    version_date: '2026-04-02'
+    license: Amtliches Werk (Art. 5 L. 633/1941), nur zitiert
+    attribution: Capitaneria di porto di La Maddalena, Ordinanza n. 33/2026
+  note: Versuchsweise für die Sommer 2026 und 2027, jeweils 1. Juni bis 30. September. Volltext-PDF am 08.12.2026 nicht gelesen (Download über die Parkseite); Inhalt nach der amtlichen Zusammenfassung des Parks.
+- id: src-parco-maddalena-ord-33-2026
+  type: webpage
+  title: Disciplina navigazione, ormeggio, ancoraggio e attività marittime
+  author:
+  - literal: Parco Nazionale dell’Arcipelago di La Maddalena
+  URL: https://www.lamaddalenapark.it/area_letturaNotizia/633940/pagsistema.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: Amtliche Zusammenfassung der Verordnung 33/2026 der Capitaneria; am 08.12.2026 im Browser gelesen. Forenhinweis fq-003 (Segeln-Forum, Thread 99123, Beitrag 2940668, Abyss, 10.11.2026) damit gegengeprüft.
 - id: src-parco-maddalena-permessi
   type: webpage
   title: Autorizzazioni per la navigazione
