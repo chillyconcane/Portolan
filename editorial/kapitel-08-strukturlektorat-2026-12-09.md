@@ -51,3 +51,27 @@ Beauftragte Korrekturen: Peter hat Umsetzung, Öffnen der Abschnitte und Wiederh
 | **Kapitel 8** | **nicht vollständig prüfbar**, 11 offene Hinweise |
 
 Das Ergebnis gilt nur für das Strukturlektorat dieser Fassung. Es ist keine Freigabe und ändert keinen Status.
+
+## 6. Umsetzung und Wiederholung (09.12.2026)
+
+Auftrag: Peter hat Umsetzen der Hinweise, Öffnen der Abschnitte und Wiederholung freigegeben; Abschnitte schließt nur Peter. 8.1 und 8.3 sind dafür geöffnet und bleiben offen.
+
+- b-001, b-002: Nationalparkregeln in einem Teil „Brijuni – Nationalpark und Sperrgebiet“ vor dem Hafen; Teile „Uvala Sv. Nikola“ und „offene Prüfpunkte“ aufgelöst, Sv. Nikola als Satz unter Mali Brijun; Recherchebezug in den Recherche-Block.
+- b-003: Hafenentgelt und Eintritt positiv als getrennte Posten; Abrufvermerk als Stand. Das Jahr zum „1. Mai“ nennt die Quelle nicht; die Angabe steht unter dem Stand Dezember 2026.
+- b-004: Teil „Hafen von Veli Brijun – Ansteuerung“ mit Saluga und Nordmole; für den Kanal Verweis auf 8.2 ohne Anleitung.
+- b-005: Feuerteile „Brijuni – Feuer“ und „Luka Fažana – Feuer“ nach Pub. 113 (Nov. 2025). Kabula steht mit seiner Lage NW von Mali Brijun; die Gleichsetzung mit der Bake aus Pub. 131 bleibt als Faktenpunkt offen (INITIAL #1305).
+- b-006: 8.3 von Rt Barbariga nach Süden, Orte „Küste von Rt Barbariga bis Fažana“ und „Luka Fažana“.
+- b-007: Lücke im Lesetext offen benannt; Liegen und Tiefen Fažana als Faktenpunkt in INITIAL #1305.
+- b-008, b-009: Skizze an den Anfang von 8.1 ohne eigene Überschrift; Inselteile als Absatz.
+- b-010: Ziel und Kurzbeschreibung von README, 8.1 und 8.3 neu; Recherche-Block 8.1 auf Stand.
+- b-011: an die Bildarbeit (Feuer Rt Peneda, Beschriftung Kozada), kein Strukturhindernis.
+
+**Zweite Prüfung:** 8.1, 8.3 und README neu vollständig gelesen, 8.2 zum Anschluss. Jeder Ort steht einmal mit Identität, Gefahren bzw. Ansteuerung, Liegen soweit bekannt und Feuer mit Stand; die Regeln des Nationalparks stehen an einer Stelle vor dem Hafen; die Küste folgt der Bandrichtung von Rt Barbariga (Ende 7.3) nach Süden; keine Recherche- oder Redaktionsvermerke, keine verneinenden Schlüsse im Lesetext. Der Hinweis auf ungeklärte Kanalregeln ist eine offene Sachlage, kein Strukturmangel.
+
+| Abschnitt | Ergebnis |
+|---|---|
+| 8.1 Brijuni | **bestanden** |
+| 8.2 Fažanski kanal | nicht geprüft (INITIAL #1305, b-007) |
+| 8.3 Fažana und Küste bis Rt Barbariga | **bestanden** |
+
+Offen, kein Strukturbefund: b-011 (Bildarbeit); Faktenpunkte Kabula und Luka Fažana im INITIAL-Issue. Das Ergebnis gilt nur für das Strukturlektorat; Sprachlektorat und Schlusskorrektur stehen aus. Keine Freigabe, kein Statuswechsel.

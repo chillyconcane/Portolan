@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Brijuni, Hauptinseln, Nationalparkzugang und Anlegestellen Veli Brijun und Sv. Nikola. Fažanski kanal, Sveti Jerolim und Kozada; Fahrwasser, Leitungen und ungeklärte Durchfahrtsregeln. Fažana und die flache Küste bis Rt Barbariga mit vorgelagerten Riffen.
+Brijuni mit Nationalparkregeln, Hafen Veli Brijun und Feuern. Fažanski kanal mit Sveti Jerolim und Kozada. Küste von Rt Barbariga bis Fažana mit vorgelagerten Riffen.
 
 ## Ziel des Kapitels
 
-Brijuni, Hauptinseln, Nationalparkzugang und Anlegestellen Veli Brijun und Sv. Nikola. Fažanski kanal, Sveti Jerolim und Kozada; Fahrwasser, Leitungen und ungeklärte Durchfahrtsregeln. Fažana und die flache Küste bis Rt Barbariga mit vorgelagerten Riffen.
+Führt von Rt Barbariga zu den Brijuni und nach Fažana: was der Nationalpark einer Yacht erlaubt, wie der Hafen von Veli Brijun angelaufen wird, welche Gefahren und Feuer Kanal und Festlandsküste kennzeichnen.
 
 ## Abschnitte
 
