@@ -81,46 +81,57 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-genua
+    public: true
     title: Genua
     path: chapters/01-genua
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Genua und die großen Hafenbereiche
       path: chapters/01-genua/sections/01-ueberblick.md
   - id: ch-02-camogli-und-portofino
+    public: true
     title: Camogli und Portofino
     path: chapters/02-camogli-und-portofino
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Camogli und der Portofino-Vorsprung
       path: chapters/02-camogli-und-portofino/sections/01-ueberblick.md
     - id: sec-02-02-schutzgebiet-und-festmachefelder
+      public: false
       title: Schutzgebiet und Festmachefelder
       path: chapters/02-camogli-und-portofino/sections/02-schutzgebiet-und-festmachefelder.md
   - id: ch-03-santa-margherita-ligure-und-rapallo
+    public: true
     title: Santa Margherita Ligure und Rapallo
     path: chapters/03-santa-margherita-ligure-und-rapallo
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Santa Margherita und Rapallo
       path: chapters/03-santa-margherita-ligure-und-rapallo/sections/01-ueberblick.md
   - id: ch-04-chiavari-lavagna-und-sestri-levante
+    public: true
     title: Chiavari, Lavagna und Sestri Levante
     path: chapters/04-chiavari-lavagna-und-sestri-levante
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Entella-Mündung und Sestri Levante
       path: chapters/04-chiavari-lavagna-und-sestri-levante/sections/01-ueberblick.md
   - id: ch-05-cinque-terre-und-levanto
+    public: true
     title: Cinque Terre und Levanto
     path: chapters/05-cinque-terre-und-levanto
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Levanto und die Cinque Terre
       path: chapters/05-cinque-terre-und-levanto/sections/01-ueberblick.md
 public:
