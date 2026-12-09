@@ -81,129 +81,167 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-zum-gebrauch-des-buchs
+    public: true
     title: Zum Gebrauch des Buchs
     path: chapters/01-zum-gebrauch-des-buchs
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md
     - id: sec-01-02-grundlage-und-stand
+      public: false
       title: Grundlage und Stand
       path: chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md
     - id: sec-01-03-einheiten-und-schreibweisen
+      public: false
       title: Einheiten und Schreibweisen
       path: chapters/01-zum-gebrauch-des-buchs/sections/03-einheiten-und-schreibweisen.md
     - id: sec-01-04-was-das-buch-nicht-leistet
+      public: false
       title: Was das Buch nicht leistet
       path: chapters/01-zum-gebrauch-des-buchs/sections/04-was-das-buch-nicht-leistet.md
   - id: ch-02-wind-und-wetter-um-sizilien-und-malta
+    public: true
     title: Wind und Wetter um Sizilien und Malta
     path: chapters/02-wind-und-wetter-um-sizilien-und-malta
     status: in_progress
     sections:
     - id: sec-02-01-jahreszeiten-an-der-nordkueste
+      public: false
       title: Jahreszeiten an der Nordküste
       path: chapters/02-wind-und-wetter-um-sizilien-und-malta/sections/01-jahreszeiten-an-der-nordkueste.md
     - id: sec-02-02-land-und-seewind
+      public: false
       title: Land- und Seewind
       path: chapters/02-wind-und-wetter-um-sizilien-und-malta/sections/02-land-und-seewind.md
     - id: sec-02-03-strasse-von-messina
+      public: false
       title: Straße von Messina
       path: chapters/02-wind-und-wetter-um-sizilien-und-malta/sections/03-strasse-von-messina.md
     - id: sec-02-04-ostkueste-und-aetna
+      public: false
       title: Ostküste und Ätna
       path: chapters/02-wind-und-wetter-um-sizilien-und-malta/sections/04-ostkueste-und-aetna.md
     - id: sec-02-05-strasse-von-sizilien-und-malta
+      public: false
       title: Straße von Sizilien und Malta
       path: chapters/02-wind-und-wetter-um-sizilien-und-malta/sections/05-strasse-von-sizilien-und-malta.md
     - id: sec-02-06-nebel-und-sicht
+      public: false
       title: Nebel und Sicht
       path: chapters/02-wind-und-wetter-um-sizilien-und-malta/sections/06-nebel-und-sicht.md
   - id: ch-03-stroemung-und-seegang
+    public: true
     title: Strömung und Seegang
     path: chapters/03-stroemung-und-seegang
     status: in_progress
     sections:
     - id: sec-03-01-gezeiten
+      public: false
       title: Gezeiten
       path: chapters/03-stroemung-und-seegang/sections/01-gezeiten.md
     - id: sec-03-02-marrobbio
+      public: false
       title: Marrobbio
       path: chapters/03-stroemung-und-seegang/sections/02-marrobbio.md
     - id: sec-03-03-strom-an-den-kuesten
+      public: false
       title: Strom an den Küsten
       path: chapters/03-stroemung-und-seegang/sections/03-strom-an-den-kuesten.md
     - id: sec-03-04-strasse-von-messina
+      public: false
       title: Straße von Messina
       path: chapters/03-stroemung-und-seegang/sections/04-strasse-von-messina.md
     - id: sec-03-05-untiefen-in-der-strasse-von-sizilien
+      public: false
       title: Untiefen in der Straße von Sizilien
       path: chapters/03-stroemung-und-seegang/sections/05-untiefen-in-der-strasse-von-sizilien.md
     - id: sec-03-06-seegang
+      public: false
       title: Seegang
       path: chapters/03-stroemung-und-seegang/sections/06-seegang.md
   - id: ch-04-betonnung-karten-wetterberichte-und-funk
+    public: true
     title: Betonnung, Karten, Wetterberichte und Funk
     path: chapters/04-betonnung-karten-wetterberichte-und-funk
     status: in_progress
     sections:
     - id: sec-04-01-betonnung
+      public: false
       title: Betonnung
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md
     - id: sec-04-02-leuchtfeuer
+      public: false
       title: Leuchtfeuer
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-leuchtfeuer.md
     - id: sec-04-03-seekarten
+      public: false
       title: Seekarten
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/03-seekarten.md
     - id: sec-04-04-wetterberichte
+      public: false
       title: Wetterberichte
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-wetterberichte.md
     - id: sec-04-05-funk
+      public: false
       title: Funk
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/05-funk.md
   - id: ch-05-formalitaeten-in-italien-und-malta
+    public: true
     title: Formalitäten in Italien und Malta
     path: chapters/05-formalitaeten-in-italien-und-malta
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/05-formalitaeten-in-italien-und-malta/sections/01-ueberblick.md
     - id: sec-05-02-zustaendige-stellen
+      public: false
       title: Zuständige Stellen
       path: chapters/05-formalitaeten-in-italien-und-malta/sections/02-zustaendige-stellen.md
     - id: sec-05-03-papiere-an-bord
+      public: false
       title: Papiere an Bord
       path: chapters/05-formalitaeten-in-italien-und-malta/sections/03-papiere-an-bord.md
     - id: sec-05-04-einreise-nach-italien
+      public: false
       title: Einreise nach Italien
       path: chapters/05-formalitaeten-in-italien-und-malta/sections/04-einreise-nach-italien.md
     - id: sec-05-05-gebuehren-und-steuern
+      public: false
       title: Gebühren und Steuern
       path: chapters/05-formalitaeten-in-italien-und-malta/sections/05-gebuehren-und-steuern.md
     - id: sec-05-06-zwischen-italien-und-malta
+      public: false
       title: Zwischen Italien und Malta
       path: chapters/05-formalitaeten-in-italien-und-malta/sections/06-zwischen-italien-und-malta.md
     - id: sec-05-07-anlaufen-von-haefen
+      public: false
       title: Anlaufen von Häfen
       path: chapters/05-formalitaeten-in-italien-und-malta/sections/07-anlaufen-von-haefen.md
   - id: ch-06-sperr-und-schutzgebiete
+    public: true
     title: Sperr- und Schutzgebiete
     path: chapters/06-sperr-und-schutzgebiete
     status: in_progress
     sections:
     - id: sec-06-01-meeresschutzgebiete
+      public: false
       title: Meeresschutzgebiete
       path: chapters/06-sperr-und-schutzgebiete/sections/01-meeresschutzgebiete.md
     - id: sec-06-02-malta
+      public: false
       title: Malta
       path: chapters/06-sperr-und-schutzgebiete/sections/02-malta.md
     - id: sec-06-03-militaerische-und-sonstige-sperrgebiete
+      public: false
       title: Militärische und sonstige Sperrgebiete
       path: chapters/06-sperr-und-schutzgebiete/sections/03-militaerische-und-sonstige-sperrgebiete.md
     - id: sec-06-04-fischerei
+      public: false
       title: Fischerei
       path: chapters/06-sperr-und-schutzgebiete/sections/04-fischerei.md
 public:
