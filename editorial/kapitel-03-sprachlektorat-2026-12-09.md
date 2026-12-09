@@ -71,3 +71,5 @@ Alle Befunde b-001 bis b-014 sind in diesem Lauf umgesetzt (Auftrag: Hinweise um
 | **Kapitel 3** | **bestanden mit Hinweisen**, 2 offene bandweite Hinweise |
 
 Das Ergebnis gilt nur für das Sprachlektorat dieser Fassung. Schlusskorrektur folgt getrennt.
+
+Die Abschnitte 3.1 bis 3.4 sind für diesen Lauf geöffnet und bleiben offen, bis Peter sie wieder schließt (`freigabe.py <band> schliessen 3.1 3.2 3.3 3.4`).

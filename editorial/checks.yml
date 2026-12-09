@@ -614,3 +614,18 @@ checks:
     sec-03-04-anlaufen-sloweniens: sha256:1b20e9fdd0117d68
   report: editorial/kapitel-03-strukturlektorat-2026-12-09-nachpruefung.md
   notes: 0
+- id: pr-028
+  kind: language
+  scope:
+  - ch-03-koper-und-izola
+  date: '2026-12-09'
+  result: passed_with_notes
+  time: '10:53'
+  commit: 679a01fc6c4b04f784aa9000e62683fa0d7e4a7d
+  digests:
+    sec-03-01-koperski-zaliv: sha256:ba80703a59bf9325
+    sec-03-02-koper: sha256:dceda3bc0a03728f
+    sec-03-03-izola: sha256:f04dacec21f2b3c0
+    sec-03-04-anlaufen-sloweniens: sha256:43f0fced5f6ffd45
+  report: editorial/kapitel-03-sprachlektorat-2026-12-09.md
+  notes: 2
