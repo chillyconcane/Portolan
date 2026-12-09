@@ -31,27 +31,27 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Medulinski zaljev
 
-Der Medulinski zaljev öffnet sich zwischen Rt Marlera und Rt Kamenjak. Rt Kašteja, das Ende einer flachen Halbinsel, die von der Nordostseite nach Süden vorspringt, teilt ihn in eine innere und eine äußere Bucht. In der äußeren Bucht liegen mehrere Inselchen und Felsen; das äußerste, Fenera (auch Finera), trägt eine Bake. Zum Archipel von Medulin gehören elf unbewohnte Inseln und Inselchen.
+Der Medulinski zaljev öffnet sich zwischen Rt Marlera und Rt Kamenjak. Rt Kašteja teilt ihn in eine innere und eine äußere Bucht; das Kap ist das Ende einer flachen Halbinsel, die von der Nordostseite nach Süden vorspringt. In der äußeren Bucht liegen mehrere Inselchen und Felsen; das äußerste, Fenera (auch Finera), trägt eine Bake. Zum Archipel von Medulin gehören elf unbewohnte Inseln und Inselchen.
 
 ### Ankerplatz bei Fenera
 
-Ortskundige kleine Fahrzeuge ankern etwa 0,2 sm NNW von Fenera auf 16 m, Schlick.
+Kleine Fahrzeuge mit Ortskenntnis ankern etwa 0,2 sm NNW von Fenera auf 16 m, Schlick.
 
-Die Beschreibung der Ankerlage belegt weder eine heutige Erlaubnis noch freie Schwojfläche. Schutzgebiets- und Konzessionsgrenzen sowie Unterwasserhindernisse sind vor dem Ankern anhand aktueller örtlicher Angaben zu klären.
+Schutzgebiets- und Konzessionsgrenzen sowie Hindernisse am Grund können das Ankern dort einschränken; vor dem Ankern aktuelle örtliche Angaben einholen.
 
 ### Medulinski zaljev – Zufahrt
 
-Die überlieferte Zufahrt zur Marina Pomer führt östlich von Fenera und zwischen den Inselchen Ceja und Bodulaš hindurch. Feuer stehen auf Rt Munat am Westufer der Bucht und auf der Südwestseite von Bodulaš. Die Regel, sich dabei näher an Ceja zu halten oder nachts nur einem Feuer zu folgen, reicht ohne aktuelle Karte und gesicherte Tiefen nicht als Ansteuerungsanleitung aus.
+Die Zufahrt zur Marina Pomer führt östlich an Fenera vorbei und zwischen den Inselchen Ceja und Bodulaš hindurch. Feuer stehen auf Rt Munat am Westufer der Bucht und auf der Südwestseite von Bodulaš. Ältere Revierangaben raten, sich näher an Ceja zu halten und nachts nur einem Feuer zu folgen. Gesicherte Tiefen für diesen Weg fehlen; nur nach aktueller Seekarte ansteuern.
 
 ### ACI Marina Pomer
 
-- ACI Marina Pomer im innersten Nordwestteil der Bucht, etwa 10 km von Pula: rund 290 Plätze, Tiefgang bis 3,5 m, UKW 17. Hinter dem Wellenbrecher liegt man gut, an den Plätzen am Wellenbrecher wird es bei starkem Nordwind unruhig.
+- ACI Marina Pomer im innersten Nordwestteil der Bucht, etwa 10 km von Pula: rund 290 Plätze, Tiefgang bis 3,5 m, UKW 17. Hinter dem Wellenbrecher liegt man ruhig; die Plätze direkt am Wellenbrecher werden bei starkem Nordwind unruhig.
 
-Kapazität und verfügbare Tiefe der Marina sind vor der Fahrt zu bestätigen.
+Freie Plätze und Tiefe vor dem Anlaufen bei der Marina erfragen.
 
 ### Marina Porto Volme
 
-Marina Porto Volme liegt im Gebiet Banjole/Volme an der Bucht Soline und ist vom inneren Medulinski zaljev beziehungsweise der Marina Pomer zu unterscheiden. Die genaue Zufahrt und Betriebsdaten sind nicht aktuell bestätigt.
+Die Marina Porto Volme liegt im Gebiet Banjole/Volme an der Bucht Soline, nicht im inneren Medulinski zaljev; sie ist nicht mit der Marina Pomer zu verwechseln. Zufahrt und Betriebsdaten sind ungeklärt; vor dem Anlaufen beim Betreiber erfragen.
 
 ### Medulinski zaljev – Hafenbehörde
 

@@ -31,17 +31,17 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Rt Kamenjak
 
-Rt Kamenjak (44°46'N, 13°55'E) ist die Südspitze Istriens, eine schmale, hügelige, 46 m hohe Landzunge. Sie ist nur bei sehr klarem Wetter auszumachen. Wer von Osten kommt, sieht zuerst die Glockentürme mehrerer Hügeldörfer und den Leuchtturm auf Hrid Porer. Das Dorf Premantura liegt auffällig 2,5 sm nördlich der Spitze. Eine Signalstation und ein Funkfeuer sind für das Kap noch verzeichnet (2025); daraus folgt keine aktuelle Betriebsbestätigung.
+Rt Kamenjak (44°46'N, 13°55'E) ist die Südspitze Istriens: eine schmale Landzunge mit Hügeln bis 46 m. Sie ist nur bei sehr klarem Wetter auszumachen. Wer von Osten kommt, sieht zuerst die Glockentürme mehrerer Hügeldörfer und den Leuchtturm auf Hrid Porer. Gut sichtbar liegt 2,5 sm nördlich der Spitze das Dorf Premantura. Am Kap sind eine Signalstation und ein Funkfeuer verzeichnet (Stand 2025).
 
-Kap Kamenjak ist geschützte Landschaft. Die Schutzbezeichnung allein beschreibt keine räumlich vollständige Ankerregel; Anker- und Bojenregelungen im Gebiet Kamenjak sind vor der Fahrt zu bestätigen.
+Das Gebiet um Rt Kamenjak steht als Landschaft unter Schutz. Wo dort geankert werden darf und welche Bojen gelten, vor der Fahrt aktuell erfragen.
 
 ### Hrid Porer
 
-Hrid Porer ist ein 7 m hoher Felsen nahe dem Ende eines Riffs, das bis 1,3 sm nach SW von der Westseite von Rt Kamenjak reicht. Auf dem Felsen steht ein Leuchtfeuer auf einem 31 m hohen Turm, mit Racon.
+Hrid Porer ist ein 7 m hoher Felsen nahe dem Ende eines Riffs, das an der Westseite von Rt Kamenjak ansetzt und 1,3 sm nach SW reicht. Auf dem Felsen steht ein 31 m hoher Leuchtturm mit Racon.
 
 ### Plićina Albanež
 
-Plićina Albanež ist eine Felsuntiefe mit 2,7 m Tiefe, 1,5 sm SSO von Hrid Porer, von Gefahren umgeben, mit Leuchtfeuer auf einem 15 m hohen Turm.
+Plićina Albanež, eine Felsuntiefe mit 2,7 m Wassertiefe, liegt 1,5 sm SSO von Hrid Porer und ist von weiteren Gefahren umgeben. Auf ihr steht ein Leuchtfeuer auf einem 15 m hohen Turm.
 
 ### Rt Kamenjak – Feuer
 
