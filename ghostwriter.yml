@@ -81,58 +81,73 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-toulon-und-saint-mandrier
+    public: true
     title: Toulon und Saint-Mandrier
     path: chapters/01-toulon-und-saint-mandrier
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Große und kleine Reede
       path: chapters/01-toulon-und-saint-mandrier/sections/01-ueberblick.md
     - id: sec-01-02-wind-untiefen-und-hafenbetrieb
+      public: false
       title: Wind, Untiefen und Hafenbetrieb
       path: chapters/01-toulon-und-saint-mandrier/sections/02-wind-untiefen-und-hafenbetrieb.md
   - id: ch-02-die-halbinsel-giens-und-hyeres
+    public: true
     title: Die Halbinsel Giens und Hyères
     path: chapters/02-die-halbinsel-giens-und-hyeres
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Golfe de Giens und die Halbinsel
       path: chapters/02-die-halbinsel-giens-und-hyeres/sections/01-ueberblick.md
     - id: sec-02-02-hyeres-und-die-noerdlichen-haefen
+      public: false
       title: Hyères und die nördlichen Häfen
       path: chapters/02-die-halbinsel-giens-und-hyeres/sections/02-hyeres-und-die-noerdlichen-haefen.md
   - id: ch-03-porquerolles
+    public: true
     title: Porquerolles
     path: chapters/03-porquerolles
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Inselgestalt und nördliche Zufahrten
       path: chapters/03-porquerolles/sections/01-ueberblick.md
     - id: sec-03-02-zonierung-der-meeresnutzung
+      public: false
       title: Zonierung der Meeresnutzung
       path: chapters/03-porquerolles/sections/02-zonierung-der-meeresnutzung.md
   - id: ch-04-port-cros-und-die-ile-du-levant
+    public: true
     title: Port-Cros und die Île du Levant
     path: chapters/04-port-cros-und-die-ile-du-levant
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Port-Cros und Bagaud
       path: chapters/04-port-cros-und-die-ile-du-levant/sections/01-ueberblick.md
     - id: sec-04-02-ile-du-levant-und-militaerische-nutzung
+      public: false
       title: Île du Levant und militärische Nutzung
       path: chapters/04-port-cros-und-die-ile-du-levant/sections/02-ile-du-levant-und-militaerische-nutzung.md
   - id: ch-05-bormes-les-mimosas-und-le-lavandou
+    public: true
     title: Bormes-les-Mimosas und Le Lavandou
     path: chapters/05-bormes-les-mimosas-und-le-lavandou
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Brégançon und Cap Bénat
       path: chapters/05-bormes-les-mimosas-und-le-lavandou/sections/01-ueberblick.md
     - id: sec-05-02-le-lavandou
+      public: false
       title: Le Lavandou
       path: chapters/05-bormes-les-mimosas-und-le-lavandou/sections/02-le-lavandou.md
 public:
