@@ -17,7 +17,7 @@ Portorož als Ort und Marina: Lage, Molenfeuer, Kai und Steg, Marina Portorož m
 
 ## Kurzbeschreibung
 
-Portorož an der Nordostseite des Piranski zaliv: Kai und Steg, Feuer an Rt Sveti Bernard und am Molenkopf, Marina Portorož.
+Portorož an der Nordostseite des Piranski zaliv: Kai und Steg, Feuer an Rt Bernardin und am Molenkopf, Marina Portorož.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -31,7 +31,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Portorož
 
-Portorož (italienisch Portorose) liegt an der Nordostseite des Piranski zaliv (4.1), südöstlich von Piran. Vor dem Ort gibt es einen Kai und einen Steg mit 4,9 m Wassertiefe. Den Molenkopf an Rt Sveti Bernard im Westen der Uvala Portorož bezeichnet Fl R 5s, 9 m, 3 sm, den Molenkopf vor dem Ort Fl G 2s, 6 m, 6 sm (Stand November 2025). Für den inneren Teil der Bucht gilt das Ankerverbot (4.1).
+Portorož (italienisch Portorose, 45°31'N, 13°35'E) liegt an der Nordostseite des Piranski zaliv (4.1), südöstlich von Piran. Vor dem Ort gibt es einen Kai und einen Steg mit 4,9 m Wassertiefe. Den Molenkopf an Rt Bernardin im Westen des Portoroški zaliv bezeichnet Fl R 5s, 9 m, 3 sm, den Molenkopf vor dem Ort Fl G 2s, 6 m, 6 sm (Stand November 2025). Für den inneren Teil der Bucht gilt das Ankerverbot (4.1).
 
 ### Marina Portorož
 

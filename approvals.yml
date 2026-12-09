@@ -2676,3 +2676,24 @@ entries:
   by: chat
   commit: 1b3c37f578627f498cd22ea82a024ac705d5b6dc
   note: content_sha256=f3690d75df9a9c2f14473320e210c328c6e175ba4ea5a649b7b9346fa64766f5
+- kind: section
+  action: revoked
+  id: sec-04-01-piranski-zaliv
+  at: '2026-12-09T10:58:51+00:00'
+  by: chat
+  commit: 2d048d7d5236c036a6a8b9d4cf96cc3529f5a803
+  note: 'Schlusskorrektur Kapitel 4 (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
+- kind: section
+  action: revoked
+  id: sec-04-02-piran
+  at: '2026-12-09T10:58:51+00:00'
+  by: chat
+  commit: 2d048d7d5236c036a6a8b9d4cf96cc3529f5a803
+  note: 'Schlusskorrektur Kapitel 4 (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
+- kind: section
+  action: revoked
+  id: sec-04-03-portoroz
+  at: '2026-12-09T10:58:51+00:00'
+  by: chat
+  commit: 2d048d7d5236c036a6a8b9d4cf96cc3529f5a803
+  note: 'Schlusskorrektur Kapitel 4 (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
