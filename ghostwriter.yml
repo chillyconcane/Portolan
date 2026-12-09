@@ -81,47 +81,59 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-die-kueste-vor-gaza-und-aschkelon
+    public: true
     title: Die Küste vor Gaza und Aschkelon
     path: chapters/01-die-kueste-vor-gaza-und-aschkelon
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: 'Gaza: Küstenform und Zugangslage'
       path: chapters/01-die-kueste-vor-gaza-und-aschkelon/sections/01-ueberblick.md
     - id: sec-01-02-aschkelon-und-die-terminalgewaesser
+      public: false
       title: Aschkelon und die Terminalgewässer
       path: chapters/01-die-kueste-vor-gaza-und-aschkelon/sections/02-aschkelon-und-die-terminalgewaesser.md
   - id: ch-02-aschdod
+    public: true
     title: Aschdod
     path: chapters/02-aschdod
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Handelshafen und separate Kleinfahrzeuganlage
       path: chapters/02-aschdod/sections/01-ueberblick.md
     - id: sec-02-02-wind-und-veraenderliche-anlagen
+      public: false
       title: Wind und veränderliche Anlagen
       path: chapters/02-aschdod/sections/02-wind-und-veraenderliche-anlagen.md
   - id: ch-03-tel-aviv-jaffa-und-herzlia
+    public: true
     title: Tel Aviv, Jaffa und Herzlia
     path: chapters/03-tel-aviv-jaffa-und-herzlia
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Tel Aviv und Jaffa
       path: chapters/03-tel-aviv-jaffa-und-herzlia/sections/01-ueberblick.md
     - id: sec-03-02-herzlia-und-die-grenzen-der-quellenabdeckung
+      public: false
       title: Herzlia und die Grenzen der Quellenabdeckung
       path: chapters/03-tel-aviv-jaffa-und-herzlia/sections/02-herzlia-und-die-grenzen-der-quellenabdeckung.md
   - id: ch-04-haifa-akko-und-die-kueste-bis-rosch-hanikra
+    public: true
     title: Haifa, Akko und die Küste bis Rosch haNikra
     path: chapters/04-haifa-akko-und-die-kueste-bis-rosch-hanikra
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Haifa und Kap Karmel
       path: chapters/04-haifa-akko-und-die-kueste-bis-rosch-hanikra/sections/01-ueberblick.md
     - id: sec-04-02-akko-und-rosch-hanikra
+      public: false
       title: Akko und Rosch haNikra
       path: chapters/04-haifa-akko-und-die-kueste-bis-rosch-hanikra/sections/02-akko-und-rosch-hanikra.md
 public:
