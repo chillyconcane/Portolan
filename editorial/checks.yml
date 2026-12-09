@@ -505,3 +505,17 @@ checks:
     sec-04-03-portoroz: sha256:7458ffdeb074b4dc
   report: editorial/restpunkte-umgebung-2026-12-07.md
   note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.
+- id: pr-021
+  kind: structure
+  scope:
+  - ch-04-piran-und-portoroz
+  date: '2026-12-09'
+  result: passed
+  time: '10:47'
+  commit: 6c846cf1810c72549e8147aab7d695fd309b5c89
+  digests:
+    sec-04-01-piranski-zaliv: sha256:06d2db7e89a6c12c
+    sec-04-02-piran: sha256:9f23d1729675edc9
+    sec-04-03-portoroz: sha256:c9a75891518e1761
+  report: editorial/strukturlektorat-kapitel-4-2026-12-09.md
+  notes: 0
