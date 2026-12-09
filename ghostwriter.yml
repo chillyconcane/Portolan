@@ -181,3 +181,7 @@ style:
   - Zeitstände und Unsicherheiten kenntlich machen; Crew-Einreise, Schiffsstatus und
     Zoll getrennt behandeln.
   - 'Gemeinsames Regelwerk: research/portolan-revieruebersichten-regeln.md.'
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished
