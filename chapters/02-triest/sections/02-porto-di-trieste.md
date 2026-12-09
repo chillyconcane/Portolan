@@ -49,7 +49,7 @@ Die Bora weht vor allem im Spätherbst und Winter; im Golf von Triest ist sie in
 
 #### Hindernisse
 
-Aus Richtung Duino führt eine Wasserleitung am Grund nach Triest (siehe 2.1 und 1.6). Eine Abwasserleitung führt 2,5 sm nach WNW aus dem Hafen; in ihrer Nähe sind Ankern und Fischen verboten. 1,2 sm SW des Faro della Vittoria liegt ein ehemaliges Versenkungsgebiet für Munition, 0,5 sm NW des nördlichen Wellenbrechers ein Wrack auf 19,5 m (Stand 2025).
+Aus Richtung Duino führt eine Wasserleitung am Grund nach Triest (siehe 2.1 und 1.6). Eine Abwasserleitung führt 2,5 sm nach WNW aus dem Hafen; in ihrer Nähe sind Ankern und Fischen verboten. 1,2 sm SW des Faro della Vittoria liegt ein ehemaliges Versenkungsgebiet für Munition, 0,5 sm NW des nördlichen Wellenbrechers ein Wrack auf 19,5 m Tiefe (Stand 2025).
 
 ### Marina San Giusto
 

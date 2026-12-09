@@ -791,3 +791,20 @@ checks:
   report: editorial/sprachlektorat-kapitel-02-2026-12-09.md
   note: Sprachlektorat Kapitel 2; b-001 bis b-019 umgesetzt, Nachprüfung nicht unabhängig
   notes: 0
+- id: pr-040
+  kind: proofreading
+  scope:
+  - sec-02-01-sistiana-bis-barcola
+  - sec-02-02-porto-di-trieste
+  - sec-02-03-baia-di-muggia
+  date: '2026-12-09'
+  result: passed
+  time: '11:05'
+  commit: 8ff51559f8d20d206945802191fedb35f5bbc5c0
+  digests:
+    sec-02-01-sistiana-bis-barcola: sha256:cfc73be9abb92f20
+    sec-02-02-porto-di-trieste: sha256:13c35e4dc2441fce
+    sec-02-03-baia-di-muggia: sha256:db36846c2281b8f4
+  report: editorial/schlusskorrektur-kapitel-02-2026-12-09.md
+  note: Schlusskorrektur Kapitel 2; b-001 bis b-003 umgesetzt, unabhängige Prüfung
+  notes: 0
