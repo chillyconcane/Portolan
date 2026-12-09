@@ -82,116 +82,149 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-korcula
+    public: true
     title: Korčula
     path: chapters/01-korcula
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/01-korcula/sections/01-ueberblick.md
     - id: sec-01-02-vela-luka
+      public: false
       title: Vela Luka
       path: chapters/01-korcula/sections/02-vela-luka.md
     - id: sec-01-03-korculanski-kanal
+      public: false
       title: Korčulanski kanal
       path: chapters/01-korcula/sections/03-korculanski-kanal.md
     - id: sec-01-04-korcula-stadt-und-lumbarda
+      public: false
       title: Korčula-Stadt und Lumbarda
       path: chapters/01-korcula/sections/04-korcula-stadt-und-lumbarda.md
   - id: ch-02-peljesac
+    public: true
     title: Pelješac
     path: chapters/02-peljesac
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Überblick, Lovište und Trpanj
       path: chapters/02-peljesac/sections/01-ueberblick.md
     - id: sec-02-02-peljeski-kanal
+      public: false
       title: Pelješki kanal und Orebić
       path: chapters/02-peljesac/sections/02-peljeski-kanal.md
     - id: sec-02-03-suedwestkueste-am-mljetski-kanal
+      public: false
       title: Südwestküste am Mljetski kanal
       path: chapters/02-peljesac/sections/03-suedwestkueste-am-mljetski-kanal.md
   - id: ch-03-neretva-und-ploce
+    public: true
     title: Neretva und Ploče
     path: chapters/03-neretva-und-ploce
     status: in_progress
     sections:
     - id: sec-03-01-neretvanski-kanal
+      public: false
       title: Neretvanski kanal
       path: chapters/03-neretva-und-ploce/sections/01-neretvanski-kanal.md
     - id: sec-03-02-ploce
+      public: false
       title: Ploče
       path: chapters/03-neretva-und-ploce/sections/02-ploce.md
     - id: sec-03-03-neretva
+      public: false
       title: Neretva
       path: chapters/03-neretva-und-ploce/sections/03-neretva.md
   - id: ch-04-neum-malo-more-und-ston
+    public: true
     title: Neum, Malo more und Ston
     path: chapters/04-neum-malo-more-und-ston
     status: in_progress
     sections:
     - id: sec-04-01-malo-more-und-kanal-malog-stona
+      public: false
       title: Malo more und Kanal Malog Stona
       path: chapters/04-neum-malo-more-und-ston/sections/01-malo-more-und-kanal-malog-stona.md
     - id: sec-04-02-neum
+      public: false
       title: Neum
       path: chapters/04-neum-malo-more-und-ston/sections/02-neum.md
     - id: sec-04-03-stonski-kanal-und-ston
+      public: false
       title: Stonski kanal und Ston
       path: chapters/04-neum-malo-more-und-ston/sections/03-stonski-kanal-und-ston.md
   - id: ch-05-lastovo
+    public: true
     title: Lastovo
     path: chapters/05-lastovo
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/05-lastovo/sections/01-ueberblick.md
     - id: sec-05-02-skrivena-luka-und-velji-lago
+      public: false
       title: Skrivena Luka, Velji Lago und Zaklopatica
       path: chapters/05-lastovo/sections/02-skrivena-luka-und-velji-lago.md
     - id: sec-05-03-gefahren-um-lastovo
+      public: false
       title: Gefahren um Lastovo
       path: chapters/05-lastovo/sections/03-gefahren-um-lastovo.md
     - id: sec-05-04-lastovski-kanal
+      public: false
       title: Lastovski kanal
       path: chapters/05-lastovo/sections/04-lastovski-kanal.md
     - id: sec-05-05-susac-und-palagruza
+      public: false
       title: Sušac und Palagruža
       path: chapters/05-lastovo/sections/05-susac-und-palagruza.md
   - id: ch-06-mljet
+    public: true
     title: Mljet
     path: chapters/06-mljet
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/06-mljet/sections/01-ueberblick.md
     - id: sec-06-02-mljetski-kanal
+      public: false
       title: Mljetski kanal und Häfen der Nordküste
       path: chapters/06-mljet/sections/02-mljetski-kanal.md
   - id: ch-07-die-elaphiten
+    public: true
     title: Die Elaphiten
     path: chapters/07-die-elaphiten
     status: in_progress
     sections:
     - id: sec-07-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/07-die-elaphiten/sections/01-ueberblick.md
     - id: sec-07-02-kolocep-und-kolocepska-vrata
+      public: false
       title: Koločep und Koločepska vrata
       path: chapters/07-die-elaphiten/sections/02-kolocep-und-kolocepska-vrata.md
     - id: sec-07-03-lopud
+      public: false
       title: Lopud
       path: chapters/07-die-elaphiten/sections/03-lopud.md
     - id: sec-07-04-sipan
+      public: false
       title: Šipan
       path: chapters/07-die-elaphiten/sections/04-sipan.md
     - id: sec-07-05-sveti-andrija-jakljan-und-olipa
+      public: false
       title: Sveti Andrija, Jakljan und Olipa
       path: chapters/07-die-elaphiten/sections/05-sveti-andrija-jakljan-und-olipa.md
     - id: sec-07-06-kolocepski-kanal
+      public: false
       title: Koločepski kanal und Slano
       path: chapters/07-die-elaphiten/sections/06-kolocepski-kanal.md
 style:
