@@ -1,0 +1,216 @@
+name: "Initialisierung: mechanische Schritte (ohne KI)"
+
+# Eigener Workflow der Bibliothek Portolan (own-*.yml bleibt beim GhostWriter-Update erhalten).
+# Führt die Schritte einer Band-Initialisierung aus, die weder KI noch Quellauszüge brauchen, für einen
+# Band oder eine Liste. Kein API-Schlüssel, keine Tokenkosten; je Band rund eine Minute.
+# Werkzeuge: site/werkzeug/initialisierung/ (Kopien der Skripte aus dem Projektordner, ohne die
+# Auszugs- und Feuerskripte, weil die Quellextrakte nicht ins öffentliche Repo gehören).
+#
+# Stufen:
+#   bericht      nur lesen: Freigabestand und Prüfbericht je Band (Zusammenfassung und Artefakt).
+#   vorbereiten  vor dem Buchtext: alle abgeschlossenen Abschnitte öffnen (approvals.yml, Abschnittskopf,
+#                Grund „Initialisierung, INITIAL-Issue #N“), Prüfbericht, Entwurfs-PR gegen den Buchbranch.
+#   abschluss    nach dem Buchtext: Belege aus den Recherche-Notizen (sources/belege.yml), Liste der
+#                Quellen ohne Bezug (nur Vorschlag, nichts gelöscht), Prüfbericht; Commit auf den
+#                Arbeitsbranch (Eingabe, sonst ghostwriter/init-<slug>) und Entwurfs-PR, falls keiner offen ist.
+# Nie: Abschnitte schließen, Buchtext ändern, mergen. Bleibt beim Thread: Bandauszug, Feuerabgleich,
+# Standardquellen nach Auszug, Ortsgliederung (Vorschlag prüfen und anwenden), Buchtext, Befunde, Nachlauf.
+# Hinweis: Ein Pull Request, den dieser Workflow anlegt, startet validate nicht von selbst (GitHub
+# startet mit GITHUB_TOKEN keine Folgeläufe); der Prüfbericht enthält die Projektprüfung schon.
+
+on:
+  workflow_dispatch:
+    inputs:
+      baende:
+        description: 'Bände: Buchbranch oder Slug (buch/test-apulien), INITIAL-Nummer (1313) oder Serie (Adria); mehrere mit Komma'
+        required: true
+      stufe:
+        description: 'bericht = nur lesen; vorbereiten = Abschnitte öffnen + PR; abschluss = Belege, Quellenliste, Bericht + PR'
+        type: choice
+        options: [bericht, vorbereiten, abschluss]
+        default: bericht
+      arbeitsbranch:
+        description: 'Nur bei einem Band und Stufe abschluss: Arbeitsbranch des Text-Threads (leer = ghostwriter/init-<slug>)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: read
+
+jobs:
+  auswahl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      baende: ${{ steps.liste.outputs.baende }}
+      anzahl: ${{ steps.liste.outputs.anzahl }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: site/werkzeug
+      - id: liste
+        name: Bände bestimmen
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AUSWAHL: ${{ inputs.baende }}
+          STUFE: ${{ inputs.stufe }}
+        run: |
+          set -eo pipefail
+          echo "### Bände (Stufe $STUFE)" >> "$GITHUB_STEP_SUMMARY"
+          json=$(python3 site/werkzeug/initialisierung_baende.py --repo "$GITHUB_REPOSITORY" \
+                 --liste "$GITHUB_STEP_SUMMARY" "$AUSWAHL")
+          echo "baende=$json" >> "$GITHUB_OUTPUT"
+          echo "anzahl=$(echo "$json" | jq length)" >> "$GITHUB_OUTPUT"
+
+  band:
+    needs: auswahl
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        band: ${{ fromJSON(needs.auswahl.outputs.baende) }}
+    name: ${{ matrix.band.slug }}
+    env:
+      BOOK: ${{ matrix.band.branch }}
+      SLUG: ${{ matrix.band.slug }}
+      INITIAL: ${{ matrix.band.initial }}
+      STUFE: ${{ inputs.stufe }}
+      W: ${{ github.workspace }}/prog/site/werkzeug/initialisierung
+      B: ${{ github.workspace }}/band
+    steps:
+      - name: Werkzeuge holen
+        uses: actions/checkout@v4
+        with:
+          path: prog
+          sparse-checkout: site/werkzeug
+
+      - name: Arbeitsbranch bestimmen
+        id: work
+        env:
+          EINGABE: ${{ inputs.arbeitsbranch }}
+          GH_TOKEN: ${{ github.token }}
+          ANZAHL: ${{ needs.auswahl.outputs.anzahl }}
+        run: |
+          set -eo pipefail
+          work="ghostwriter/init-$SLUG"
+          if [ -n "$EINGABE" ]; then
+            if [ "$ANZAHL" = "1" ]; then work="$EINGABE"
+            else echo "::warning::Arbeitsbranch gilt nur bei einem Band; hier $ANZAHL Bände, also $work"; fi
+          fi
+          if gh api "repos/$GITHUB_REPOSITORY/branches/$work" --silent 2>/dev/null; then von="$work"; else von="$BOOK"; fi
+          if [ "$STUFE" = "bericht" ]; then von="$BOOK"; fi
+          echo "branch=$work" >> "$GITHUB_OUTPUT"
+          echo "von=$von" >> "$GITHUB_OUTPUT"
+
+      - name: Band holen
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.work.outputs.von }}
+          path: band
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q pyyaml jsonschema requests pillow
+
+      - name: Stufe ausführen
+        id: lauf
+        run: |
+          set -o pipefail
+          cd "$B"
+          git config user.name GhostWriter
+          git config user.email ghostwriter@users.noreply.github.com
+          grund="Initialisierung"; [ "$INITIAL" != "0" ] && grund="Initialisierung, INITIAL-Issue #$INITIAL"
+          log="$RUNNER_TEMP/protokoll.txt"; : > "$log"
+          schritt() { echo "- **$1:** $(python3 "${@:2}" 2>&1 | tail -1)" | tee -a "$log"; }
+          schritt "Freigaben vorher" "$W/freigabe.py" "$B" status
+          case "$STUFE" in
+            vorbereiten)
+              schritt "Abschnitte öffnen" "$W/freigabe.py" "$B" oeffnen alle --grund "$grund (Workflow ohne KI)" --von "workflow initialisierung"
+              ;;
+            abschluss)
+              schritt "Belege" "$W/belege.py" "$B"
+              schritt "Quellen ohne Bezug (nur Vorschlag)" "$W/quellen_eintrag.py" "$B" --aufraeumen
+              ;;
+          esac
+          python3 "$W/initialisierung_pruefen.py" "$B" --out "$RUNNER_TEMP/pruefbericht.md" >/dev/null 2>&1 || true
+          sed -i "s#\`$B\`#\`$BOOK\`#" "$RUNNER_TEMP/pruefbericht.md"
+          echo "- **Prüfbericht:** $(grep -m1 '^\*\*Ergebnis' "$RUNNER_TEMP/pruefbericht.md" | sed 's/\*\*Ergebnis:\*\* //')" | tee -a "$log"
+          {
+            echo "### ${{ matrix.band.titel }} · \`$BOOK\` · $STUFE"
+            cat "$log"; echo
+            echo "<details><summary>Prüfbericht</summary>"; echo
+            sed 's/^# /#### /' "$RUNNER_TEMP/pruefbericht.md"
+            echo "</details>"
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$STUFE" != "bericht" ]; then
+            git add -A approvals.yml chapters sources
+            if git diff --cached --quiet; then
+              echo "geaendert=nein" >> "$GITHUB_OUTPUT"
+            else
+              git commit -q -m "$SLUG: Initialisierung, Stufe $STUFE (Workflow ohne KI)" \
+                -m "$(cat "$log")" -m "Keine Codeänderungen. $grund."
+              echo "geaendert=ja" >> "$GITHUB_OUTPUT"
+            fi
+          fi
+
+      - name: Prüfbericht als Artefakt
+        uses: actions/upload-artifact@v4
+        with:
+          name: pruefbericht-${{ matrix.band.slug }}
+          path: ${{ runner.temp }}/pruefbericht.md
+          retention-days: 14
+
+      - name: Speichern und Entwurfs-PR
+        if: inputs.stufe != 'bericht'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WORK: ${{ steps.work.outputs.branch }}
+          GEAENDERT: ${{ steps.lauf.outputs.geaendert }}
+          TITEL: ${{ matrix.band.titel }}
+        run: |
+          set -eo pipefail
+          cd "$B"
+          if [ "$GEAENDERT" = "ja" ]; then
+            for i in 1 2 3; do
+              git push -q origin "HEAD:refs/heads/$WORK" && break
+              git fetch -q origin "$WORK"; git rebase -q "origin/$WORK" || { git rebase --abort; exit 1; }
+            done
+          fi
+          if ! git ls-remote --exit-code --heads origin "$WORK" >/dev/null; then
+            echo "Nichts zu speichern: keine Änderung am Band." | tee -a "$GITHUB_STEP_SUMMARY"; exit 0
+          fi
+          owner=${GITHUB_REPOSITORY%%/*}
+          offen=$(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&head=$owner:$WORK" --jq '.[0].html_url // empty')
+          if [ -n "$offen" ]; then
+            echo "Offener PR: $offen" | tee -a "$GITHUB_STEP_SUMMARY"; exit 0
+          fi
+          ahead=$(gh api "repos/$GITHUB_REPOSITORY/compare/$BOOK...$WORK" --jq '.ahead_by')
+          if [ "$ahead" = "0" ]; then echo "Arbeitsbranch $WORK ohne neue Commits." | tee -a "$GITHUB_STEP_SUMMARY"; exit 0; fi
+          band=$(python3 -c 'import yaml;print((yaml.safe_load(open("ghostwriter.yml"))["project"] or {}).get("title",""))' || echo "$SLUG")
+          issue=""; [ "$INITIAL" != "0" ] && issue="INITIAL-Issue #$INITIAL. "
+          {
+            echo "**Keine Codeänderungen.** Mechanische Schritte der Initialisierung, Stufe \`$STUFE\`, aus dem Workflow"
+            echo "„Initialisierung: mechanische Schritte (ohne KI)“ (\`.github/workflows/own-initialisierung-mechanisch.yml\`). ${issue}Buchbranch \`$BOOK\`."
+            echo
+            cat "$RUNNER_TEMP/protokoll.txt"
+            echo
+            echo "Nicht enthalten (bleibt beim Thread): Bandauszug, Feuerabgleich, Ortsgliederung, Buchtext, Befunde, Nachlauf."
+            echo "Kein Abschnitt wurde geschlossen; Abschließen und Merge nur durch Peter."
+            echo "validate läuft für diesen PR erst nach dem nächsten Push eines Threads; die Projektprüfung steckt im Prüfbericht."
+            echo
+            echo "<details><summary>Prüfbericht</summary>"; echo
+            sed 's/^# /### /' "$RUNNER_TEMP/pruefbericht.md" | head -c 50000
+            echo "</details>"
+          } > "$RUNNER_TEMP/pr.md"
+          if url=$(gh api "repos/$GITHUB_REPOSITORY/pulls" -f base="$BOOK" -f head="$WORK" -F draft=true \
+              -f title="$band: Initialisierung, $STUFE (ohne KI)" -F body=@"$RUNNER_TEMP/pr.md" --jq '.html_url' 2>"$RUNNER_TEMP/pr.err"); then
+            echo "Entwurfs-PR: $url" | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            echo "::warning::PR nicht angelegt ($(head -c 200 "$RUNNER_TEMP/pr.err")). Änderungen liegen auf $WORK."
+            echo "PR fehlt, Änderungen liegen auf \`$WORK\`." >> "$GITHUB_STEP_SUMMARY"
+          fi
