@@ -2676,3 +2676,17 @@ entries:
   by: chat
   commit: 9af6eae6ee909e5033c2b54c6376de1ac68c6f7f
   note: content_sha256=4fd2dd403ca38d39efd82aa32ff55e02cae9a053a11ed306f26f1e6aae930977
+- kind: section
+  action: revoked
+  id: sec-07-02-luka-rovinj
+  at: '2026-12-09T11:16:00+00:00'
+  by: chat
+  commit: 166cb6c0455f5b5a62a9e06cd566c151b8ea07be
+  note: 'Strukturlektorat Kapitel 7: Hinweise umsetzen (Peter, 09.12.2026)'
+- kind: section
+  action: revoked
+  id: sec-07-03-rt-korente-bis-rt-barbariga
+  at: '2026-12-09T11:16:00+00:00'
+  by: chat
+  commit: 166cb6c0455f5b5a62a9e06cd566c151b8ea07be
+  note: 'Strukturlektorat Kapitel 7: Hinweise umsetzen (Peter, 09.12.2026)'

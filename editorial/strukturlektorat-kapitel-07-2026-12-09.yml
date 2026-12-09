@@ -7,21 +7,21 @@ befunde:
   befund: Rovinj-Angaben (Ansicht, ACI Marina, Stadthafen mit Behörde, Funk, Lotse, Ankerverbot) stehen in 7.3; Funk in 7.2
     und 7.3 verschieden.
   richtung: Alle Rovinj-Angaben in 7.2 zusammenführen, Funk einmal, Küstenansicht zu 7.2, Ortsregister nachziehen.
-  status: offen
+  status: erledigt
 - id: b-002
   abschnitt: sec-07-02-luka-rovinj
   art: aufbau
   schweregrad: wesentlich
   befund: Ansteuerung und Feuer von Rovinj fehlen.
   richtung: Teile Rovinj – Ansteuerung und Rovinj – Feuer (Kennungen mit Stand) ergänzen.
-  status: offen
+  status: erledigt
 - id: b-003
   abschnitt: sec-07-03-rt-korente-bis-rt-barbariga
   art: aufbau
   schweregrad: wesentlich
   befund: Teil Limski kanal gehört zu 7.1, wiederholt dessen Vorbehalt und spricht über Belege.
   richtung: Streichen; 7.1 trägt das Thema.
-  status: offen
+  status: erledigt
 - id: b-004
   abschnitt: sec-07-02-luka-rovinj
   art: aufbau
@@ -29,35 +29,35 @@ befunde:
   befund: Recherche- und Vorbehaltssätze im Lesetext von 7.2 und 7.3 (historisch beschriebene Ankerlagen, nicht bestätigte
     Platzzahl, ungeklärter Geltungsbereich, fehlende amtliche Bestätigung).
   richtung: Als Leseraussagen fassen; Belegstand in den Recherche-Block.
-  status: offen
+  status: erledigt
 - id: b-005
   abschnitt: sec-07-02-luka-rovinj
   art: aufbau
   schweregrad: gering
   befund: 'Ort ohne eigene Überschrift, Themen als bloße ### ohne Ort, fehlende Leerzeilen.'
   richtung: '### Rovinj und Bandform ### Rovinj – Thema.'
-  status: offen
+  status: erledigt
 - id: b-006
   abschnitt: sec-07-02-luka-rovinj
   art: aufbau
   schweregrad: gering
   befund: Lagesatz mit hängendem Abstand und verdrehter Richtung; Rt Montauro über das erst in 7.3 eingeführte Rt Korente.
   richtung: Bucht zwischen Rt Montauro und Rt Mučja 0,8 sm N; Rt Korente in 7.3 an Rt Montauro anschließen.
-  status: offen
+  status: erledigt
 - id: b-007
   abschnitt: sec-07-03-rt-korente-bis-rt-barbariga
   art: aufbau
   schweregrad: gering
   befund: Feuer Hrid Sveti Ivan na Pučini ohne Kennung.
   richtung: Teil Feuer mit Kennung nach Stand.
-  status: offen
+  status: erledigt
 - id: b-008
   abschnitt: sec-07-03-rt-korente-bis-rt-barbariga
   art: aufbau
   schweregrad: gering
   befund: Abgrenzung Plićina Porer und Hrid Porer steht am Ende nach einem fremden Teil.
   richtung: An die erste Nennung von Plićina Porer stellen.
-  status: offen
+  status: erledigt
 - id: b-009
   abschnitt: sec-07-03-rt-korente-bis-rt-barbariga
   art: aufbau
@@ -65,11 +65,11 @@ befunde:
   befund: Ziel und Kurzbeschreibung in 7.2, 7.3 und README wortgleich, mit Arbeitsstand und falscher Zuordnung (Rovinj-Marina
     in 7.3).
   richtung: Nach dem Umbau neu fassen.
-  status: offen
+  status: erledigt
 - id: b-010
   abschnitt: sec-07-03-rt-korente-bis-rt-barbariga
   art: aufbau
   schweregrad: gering
   befund: Recherche-Block nennt nur Pub. 113 von 2011; Ausgabe Nov. 2025 liegt vor.
   richtung: Beim Ergänzen der Feuer nachziehen.
-  status: offen
+  status: erledigt

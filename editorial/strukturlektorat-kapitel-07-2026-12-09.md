@@ -73,3 +73,35 @@ Keine in diesem Schritt. Beheben ist ein eigener Schreibauftrag.
 ## Ergebnis
 
 **Nicht bestanden** für 7.2 und 7.3 wegen der wesentlichen Befunde b-001 bis b-004. 7.1 ist nicht geprüft. Das Ergebnis gilt nur für das Strukturlektorat dieser Fassung und ist keine Freigabe.
+
+## Wiederholung nach der Korrektur (9. Dezember 2026)
+
+Auftrag: Peter hat das Umsetzen der Hinweise, das Öffnen der Abschnitte und die Wiederholung freigegeben; schließen darf nur Peter. 7.2 und 7.3 sind mit `freigabe.py` geöffnet und bleiben offen. Geprüft von demselben Assistenten, der die Überarbeitung geschrieben hat.
+
+**Umgesetzt:**
+
+- b-001: Stadthafen, ACI Marina, Ankerverbot und Küstenansicht stehen in 7.2; Funk einmal (Kanal 10 und 16 bei der Hafenbehörde, 17 bei der Marina). Bild `img-02-07-rovinj-ansicht` byte-gleich in den Bildordner von 7.2 verschoben, `section_id` angepasst; Ortsregister (`pl-aci-marina-rovinj`, `pl-stadthafen-rovinj`) auf 7.2.
+- b-002: `### Rovinj – Ansteuerung` (Banjole, Sveta Katarina, Tiefen, Lotsenübernahme; ohne Leitlinie, deshalb keine ausführbare Einfahrtsanleitung) und `### Rovinj – Feuer` nach Pub. 113 (Nov. 2025).
+- b-003: Teil zum Limski kanal in 7.3 gestrichen.
+- b-004: Vorbehalte als Leseraussagen (Ankerverbot außer im Notfall; Reeden für größere Schiffe; Geltungsbereich und Yachtplätze bei der Hafenbehörde erfragen; Gastplätze bei der Marina erfragen). Belegstand im Recherche-Block.
+- b-005: `### Rovinj` und Themen in der Bandform `### Rovinj – <Thema>`.
+- b-006: Lagesatz berichtigt (Rt Mučja 0,8 sm nördlich von Rt Montauro); Rt Korente in 7.3 an Rt Montauro angeschlossen.
+- b-007: `### Rt Korente bis Rt Barbariga – Feuer` mit Hrid Sveti Ivan na Pučini.
+- b-008: Porer-Abgrenzung an der ersten Nennung von Plićina Porer.
+- b-009: Ziel und Kurzbeschreibung in 7.2, 7.3 und README neu gefasst.
+- b-010: Recherche-Block von 7.3 auf Pub. 113 (Nov. 2025) nachgezogen.
+
+**Zweite Prüfung:** 7.2, 7.3 und README neu gelesen, Anschluss an 7.1, 6.3, 8.3 und 10.2 geprüft. Das Kapitel geht von Nord nach Süd: Limski kanal, Rovinj als einziger Hafen, Küste bis zum Fažanski kanal. 7.2 folgt dem Ablauf der Kapitel 3 bis 5: Ort und Lage, Inseln und Landmarken, Ansteuerung, Hafen, Marina, Ankern, Feuer. 7.3 beschreibt nur noch die Küste mit ihren Gefahren und ihrem Feuer und verweist am Ende auf 8.3. Keine Doppelungen, keine fremden Orte als eigene Teile, keine Recherche- oder Redaktionsvermerke im Lesetext; die Skizzen stehen bei dem Text, den sie zeigen. Querverweise (7.2 → 7.3, 7.3 → 7.2, 8.3, 10.2) stimmen. Keine neuen Strukturbefunde.
+
+**An den Faktenabgleich (INITIAL #1305), kein Strukturbefund:** Geltungsbereich des Ankerverbots gegenüber den Reeden (b-006 im INITIAL-Issue), Platzzahl und Lage der ACI Marina, Lotsenkanal 12, nutzbare Buchten zwischen Rt Korente und Rt Barbariga.
+
+**Nicht umgesetzt:** `sources/belege.yml` nicht nachgezogen, weil `belege.py` dabei auch Einträge anderer Kapitel neu schreibt und parallel an diesen Kapiteln gearbeitet wird; die Belege stehen im Recherche-Block. 7.1 nicht berührt.
+
+| Abschnitt | Ergebnis |
+|---|---|
+| 7.1 Limski kanal | nicht geprüft (blockiert im INITIAL-Issue) |
+| 7.2 Luka Rovinj | bestanden |
+| 7.3 Rt Korente bis Rt Barbariga | bestanden |
+| **Kapitel 7 (7.2, 7.3)** | **bestanden**, 0 offene Strukturhinweise |
+
+Das Ergebnis gilt nur für das Strukturlektorat dieser Fassung. Sprachlektorat und Schlusskorrektur folgen getrennt; die Abschnitte bleiben geöffnet, bis Peter sie schließt.
