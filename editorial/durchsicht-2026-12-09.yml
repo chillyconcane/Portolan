@@ -16,6 +16,11 @@ quelle:
 - editorial/schlusskorrektur-kapitel-06-2026-12-09.yml
 - editorial/schlusskorrektur-kapitel-07-2026-12-09.yml
 - editorial/schlusskorrektur-kapitel-09-2026-12-09.yml
+- editorial/kapitel-02-kapitellektorat-2026-12-09.yml
+- editorial/kapitel-03-kapitellektorat-2026-12-09.yml
+- editorial/kapitel-04-kapitellektorat-2026-12-09.yml
+- editorial/buchgedaechtnis-band-2-2026-12-09.yml
+- editorial/osm-positionsabgleich-band-2-2026-12-09.md
 anleitung: 'Je Eintrag entscheiden: ja = übernehmen, nein = nicht ändern, geändert = mit eigener Fassung
   in `neu`. Jede Antwort wird sofort als kleiner Nachtrag gespeichert (docs/SPEICHERN.md). Umgesetzt wird
   erst am Ende eines Kapitels oder auf Auftrag; Wiederöffnen abgeschlossener Kapitel braucht eine eigene
@@ -134,6 +139,8 @@ autorenentscheidung:
   schweregrad: gering
   entscheidung: geändert
   frage: Welche Leitung, gilt ein Ankerverbot?
+  umgesetzt: true
+  notiz: 'Umgesetzt in PR #1844 (Ankerverbot an der Leitung, 1.6); gilt nach dessen Merge.'
 - id: e-024
   befund: editorial/sprachlektorat-kapitel-1-2026-12-09.yml#b-016
   abschnitt: '1.6'
@@ -150,6 +157,86 @@ autorenentscheidung:
   schweregrad: gering
   entscheidung: offen
   frage: Was bezeichnet Bacino di Panzano hier?
+- id: e-065
+  befund: editorial/buchgedaechtnis-band-2-2026-12-09.yml#b-001
+  abschnitt: '1.3'
+  section_id: sec-01-03-grado
+  chapter_id: ch-01-grado-und-monfalcone
+  chapter_status: in_progress
+  datei: chapters/01-grado-und-monfalcone/sections/03-grado.md
+  art: kontinuitaet
+  grund: 'Ansteuerung Grado: „Ansteuerungstonne etwa 2 sm SW der Stadt“ gegen „Ansteuerungsbake knapp
+    2 sm vor der Küste“ und Feuerliste „Ansteuerungsbake“'
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: wesentlich
+  entscheidung: offen
+  frage: Tonne oder Bake? Art nach Pub. 113 (Nr. 11608 ff.) festlegen und einheitlich benennen (#1305)
+- id: e-066
+  befund: editorial/buchgedaechtnis-band-2-2026-12-09.yml#b-002
+  abschnitt: '1.3'
+  section_id: sec-01-03-grado
+  chapter_id: ch-01-grado-und-monfalcone
+  chapter_status: in_progress
+  datei: chapters/01-grado-und-monfalcone/sections/03-grado.md
+  art: kontinuitaet
+  grund: Fahrwasser „etwa auf 040°“ (Für Yachten) gegen „Kurs etwa 030°“ am ersten Dalben (Porto Mandracchio)
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: Sind es zwei Strecken? Im Text unterscheiden (#1305)
+- id: e-074
+  befund: editorial/osm-positionsabgleich-band-2-2026-12-09.md#hinweis-2
+  abschnitt: '1.3'
+  section_id: sec-01-03-grado
+  chapter_id: ch-01-grado-und-monfalcone
+  chapter_status: in_progress
+  datei: chapters/01-grado-und-monfalcone/sections/03-grado.md
+  art: fakt
+  grund: Porto Mandracchio und Lega Navale Italiana teilen einen Punkt am Zufahrtsweg, 0,6 km nördlich
+    des OSM-Beckens Porto Mandracchio.
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: Lage der Einfahrt am Kartenbild bestätigen.
+- id: e-067
+  befund: editorial/buchgedaechtnis-band-2-2026-12-09.yml#b-003
+  abschnitt: '1.6'
+  section_id: sec-01-06-monfalcone
+  chapter_id: ch-01-grado-und-monfalcone
+  chapter_status: in_progress
+  datei: chapters/01-grado-und-monfalcone/sections/06-monfalcone.md
+  art: fakt
+  grund: 'Marina Hannibal: Fahrwassertonne „1 sm SSO der Hafeneinfahrt“, Ansteuerung „auf 315°“; 315°
+    führt nach NW, nicht NNW'
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: Lage (SO) oder Kurs (etwa 340°) prüfen (#1305)
+- id: e-073
+  befund: editorial/osm-positionsabgleich-band-2-2026-12-09.md#hinweis-1
+  abschnitt: '1.6'
+  section_id: sec-01-06-monfalcone
+  chapter_id: ch-01-grado-und-monfalcone
+  chapter_status: in_progress
+  datei: chapters/01-grado-und-monfalcone/sections/06-monfalcone.md
+  art: fakt
+  grund: 'Marina Lepanto und Darsena Nautec: Buchpunkt liegt 1,1 km östlich der OSM-Objekte; für Darsena
+    Nautec gibt es kein OSM-Objekt, der Punkt ist von Lepanto übernommen.'
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: Einfahrt der Darsena am Canale Valentinis am Kartenbild bestätigen; beide Orte trennen oder gemeinsam
+    belegen?
 - id: e-010
   befund: editorial/initialisierung-istrien-2026-12-07.yml#b-003
   abschnitt: '2.2'
@@ -169,6 +256,120 @@ autorenentscheidung:
   frage: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   weitere_befunde:
   - editorial/restpunkte-umgebung-2026-12-07.yml#b-003
+- id: e-043
+  befund: editorial/kapitel-02-kapitellektorat-2026-12-09.yml#b-005
+  abschnitt: '2.1'
+  section_id: sec-02-01-sistiana-bis-barcola
+  chapter_id: ch-02-triest
+  chapter_status: in_progress
+  datei: chapters/02-triest/sections/01-sistiana-bis-barcola.md
+  art: ton
+  grund: Leitung Duino–Triest als „Unterwasserleitung“ (README, Ziel/Kurzbeschreibung 2.1, context), „Wasserleitung
+    am Grund“ (Lesetext) und „Leitung“ (1.6).
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: README, Ziel und Kurzbeschreibung 2.1 und context/ch-02-triest.md auf „Wasserleitung Duino–Triest“
+    angleichen; Lesetext und 1.6 bleiben.
+- id: e-039
+  befund: editorial/kapitel-02-kapitellektorat-2026-12-09.yml#b-001
+  abschnitt: '2.2'
+  section_id: sec-02-02-porto-di-trieste
+  chapter_id: ch-02-triest
+  chapter_status: in_progress
+  datei: chapters/02-triest/sections/02-porto-di-trieste.md
+  art: kontinuitaet
+  grund: Kapitel 2 nennt als einziges Kapitel des Bands keine Feuerkennung (Faro della Vittoria, Einfahrten
+    Triest, Muggia, Porto San Rocco); Recherche-Vermerk 2.2 „nur Ausgabe 2011“ überholt, Kapitel 3 nutzt
+    Pub. 113 (November 2025).
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: mittel
+  entscheidung: offen
+  frage: Kennungen nach Pub. 113 (2025) als Faktenpunkt in
+- id: e-045
+  befund: editorial/kapitel-02-kapitellektorat-2026-12-09.yml#b-009
+  abschnitt: '2.2'
+  section_id: sec-02-02-porto-di-trieste
+  chapter_id: ch-02-triest
+  chapter_status: in_progress
+  datei: chapters/02-triest/sections/02-porto-di-trieste.md
+  art: buchweit
+  grund: Funkkanäle bandweit in zwei Formen („UKW-Kanal 14“/„Kanal 16“ in 2.2 und 1.3, „UKW 17“ in Datenzeilen
+    und in 1.6, 3.2, 3.3); in Kapitel 2 nach Textsorte getrennt.
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: Bandweit eine Form festlegen (Vorschlag „UKW 14“) und bei einer bandweiten Schlusskorrektur angleichen.
+- id: e-040
+  befund: editorial/kapitel-02-kapitellektorat-2026-12-09.yml#b-002
+  abschnitt: '2.3'
+  section_id: sec-02-03-baia-di-muggia
+  chapter_id: ch-02-triest
+  chapter_status: in_progress
+  datei: chapters/02-triest/sections/03-baia-di-muggia.md
+  art: aufbau
+  grund: Kapitelgrenze Punta Sottile im Lesetext nur als Bezugspunkt, ohne Lage und ohne Ortsregister-Eintrag;
+    Küste Punta Sottile bis Rt Debeli mit der Grenze Italien–Slowenien beschreibt kein Abschnitt; Kapitel
+    endet ohne Übergang zu 3.1.
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: mittel
+  entscheidung: offen
+  frage: Soll 2.3 mit einem kurzen Schlussort Punta Sottile enden, oder genügt der Lageplan in 3.1?
+- id: e-041
+  befund: editorial/kapitel-02-kapitellektorat-2026-12-09.yml#b-003
+  abschnitt: '2.3'
+  section_id: sec-02-03-baia-di-muggia
+  chapter_id: ch-02-triest
+  chapter_status: in_progress
+  datei: chapters/02-triest/sections/03-baia-di-muggia.md
+  art: kontinuitaet
+  grund: „Diga Luigi Rizzo“ in 2.3 nicht eingeführt; 2.2 nennt nur „vorgelagerte Wellenbrecher“ und den
+    „nördlichen Wellenbrecher“.
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: Wellenbrecher in 2.2 benennen oder Lage in 2.3 angeben; Lage nach Pub. 131 prüfen.
+- id: e-042
+  befund: editorial/kapitel-02-kapitellektorat-2026-12-09.yml#b-004
+  abschnitt: '2.3'
+  section_id: sec-02-03-baia-di-muggia
+  chapter_id: ch-02-triest
+  chapter_status: in_progress
+  datei: chapters/02-triest/sections/03-baia-di-muggia.md
+  art: kontinuitaet
+  grund: Wasserungsgebiet bei Punta Sottile ohne „(Stand 2025)“, die beiden in 2.1 mit.
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: Klären und Lesetext nachführen.
+- id: e-044
+  befund: editorial/kapitel-02-kapitellektorat-2026-12-09.yml#b-008
+  abschnitt: '2.3'
+  section_id: sec-02-03-baia-di-muggia
+  chapter_id: ch-02-triest
+  chapter_status: in_progress
+  datei: chapters/02-triest/sections/03-baia-di-muggia.md
+  art: kontinuitaet
+  grund: Quellenabgleich-Vermerke vom 05.12.2026 in 2.1 bis 2.3 überholt („Stand 2011 der Vorlage“, in
+    2.3 Zahlen der nach 2.2 verschobenen Marinas).
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: Vermerke beim nächsten Öffnen mit Datumssatz nachziehen.
 - id: e-011
   befund: editorial/initialisierung-istrien-2026-12-07.yml#b-004
   abschnitt: '3.4'
@@ -208,6 +409,135 @@ autorenentscheidung:
   schweregrad: gering
   entscheidung: offen
   frage: Zeigt die Südmole von Izola wirklich Fl(2)R 10s, oder ist es Fl G mit anderer Kennung?
+- id: e-050
+  befund: editorial/kapitel-03-kapitellektorat-2026-12-09.yml#b-006
+  abschnitt: '3.1'
+  section_id: sec-03-01-koperski-zaliv
+  chapter_id: ch-03-koper-und-izola
+  chapter_status: in_progress
+  datei: chapters/03-koper-und-izola/sections/01-koperski-zaliv.md
+  art: fakt
+  grund: „Rt Ronco“ (Mischform, slowenisch vermutlich Rt Ronek), „Rt Debeli“ (slowenisch Debeli rtič);
+    Kaps ohne italienischen Namen beim ersten Auftreten.
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: Welche Namensformen nennt die amtliche slowenische Karte 01?
+- id: e-077
+  befund: editorial/kapitel-03-kapitellektorat-2026-12-09.yml#b-001
+  abschnitt: '3.1'
+  section_id: sec-03-01-koperski-zaliv
+  chapter_id: ch-03-koper-und-izola
+  chapter_status: in_progress
+  datei: chapters/03-koper-und-izola/sections/01-koperski-zaliv.md
+  art: aufbau
+  grund: Kein Weg von 3.1 bis 3.3 zu den Landesregeln in 3.4; Kapitel 4 verweist ebenfalls nicht auf 3.4.
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: mittel
+  entscheidung: ja
+  frage: ''
+  umgesetzt: true
+  notiz: 'Vom Assistenten umgesetzt, nicht von Peter entschieden: Satz zu den Landesregeln in 3.4 ergänzt
+    (PR #1843)'
+- id: e-046
+  befund: editorial/kapitel-03-kapitellektorat-2026-12-09.yml#b-002
+  abschnitt: '3.2'
+  section_id: sec-03-02-koper
+  chapter_id: ch-03-koper-und-izola
+  chapter_status: in_progress
+  datei: chapters/03-koper-und-izola/sections/02-koper.md
+  art: aufbau
+  grund: Keine Ankermöglichkeit oder Ankerregel für Yachten im Koprski zaliv; Strunjan fehlt in Kapitel
+    3 und 4.
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: mittel
+  entscheidung: offen
+  frage: Gibt es Ankerverbote oder Ankerlagen für Yachten im Koprski zaliv, und soll Strunjan in den Band?
+- id: e-048
+  befund: editorial/kapitel-03-kapitellektorat-2026-12-09.yml#b-004
+  abschnitt: '3.2'
+  section_id: sec-03-02-koper
+  chapter_id: ch-03-koper-und-izola
+  chapter_status: in_progress
+  datei: chapters/03-koper-und-izola/sections/02-koper.md
+  art: ton
+  grund: „Stand vor 2026“ an Marina Koper und Marina Izola sagt dem Leser nichts über das Alter der Angaben.
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: mittel
+  entscheidung: offen
+  frage: Betreiberangaben im Nachlauf lesen (#1076) oder eine verständliche, bandweit gleiche Form wählen.
+- id: e-049
+  befund: editorial/kapitel-03-kapitellektorat-2026-12-09.yml#b-005
+  abschnitt: '3.2'
+  section_id: sec-03-02-koper
+  chapter_id: ch-03-koper-und-izola
+  chapter_status: in_progress
+  datei: chapters/03-koper-und-izola/sections/02-koper.md
+  art: ton
+  grund: Bild img-02-03-koper-marina sagt „Stadthafen“, „Wellenbrecher“, „Molenkopf“; der Text „alter
+    Hafen“, „Nordmole“, „Südmole“.
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: Bildunterschrift und Alternativtext mit
+- id: e-047
+  befund: editorial/kapitel-03-kapitellektorat-2026-12-09.yml#b-003
+  abschnitt: '3.3'
+  section_id: sec-03-03-izola
+  chapter_id: ch-03-koper-und-izola
+  chapter_status: in_progress
+  datei: chapters/03-koper-und-izola/sections/03-izola.md
+  art: aufbau
+  grund: Zufahrt zur Marina Izola fehlt; places.yml nennt einen betonnten Zufahrtsweg.
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: mittel
+  entscheidung: offen
+  frage: Ist die Zufahrt zur Marina Izola betonnt, und mit welchen Zeichen?
+- id: e-051
+  befund: editorial/kapitel-03-kapitellektorat-2026-12-09.yml#b-007
+  abschnitt: '3.3'
+  section_id: sec-03-03-izola
+  chapter_id: ch-03-koper-und-izola
+  chapter_status: in_progress
+  datei: chapters/03-koper-und-izola/sections/03-izola.md
+  art: ton
+  grund: „starkem Nordost“ und „starkem Nordwind“ in 3.3, im Band sonst Bora, Jugo, Maestral.
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: Ist an beiden Stellen die Bora gemeint?
+- id: e-078
+  befund: editorial/kapitel-03-kapitellektorat-2026-12-09.yml#b-008
+  abschnitt: '3.4'
+  section_id: sec-03-04-anlaufen-sloweniens
+  chapter_id: ch-03-koper-und-izola
+  chapter_status: in_progress
+  datei: chapters/03-koper-und-izola/sections/04-anlaufen-sloweniens.md
+  art: aufbau
+  grund: „Hörwache auf UKW 69“ und im nächsten Satz „Arbeitskanal 69“.
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: ja
+  frage: ''
+  umgesetzt: true
+  notiz: 'Vom Assistenten umgesetzt, nicht von Peter entschieden: „Hörwache“ und „Arbeitskanal“ 69 zusammengezogen
+    (PR #1843)'
 - id: e-012
   befund: editorial/initialisierung-istrien-2026-12-07.yml#b-005
   abschnitt: '4.1'
@@ -231,6 +561,132 @@ autorenentscheidung:
     in 4.1 bis 4.3 einarbeiten.'
   weitere_befunde:
   - editorial/restpunkte-umgebung-2026-12-07.yml#b-005
+- id: e-054
+  befund: editorial/kapitel-04-kapitellektorat-2026-12-09.yml#b-001
+  abschnitt: '4.1'
+  section_id: sec-04-01-piranski-zaliv
+  chapter_id: ch-04-piran-und-portoroz
+  chapter_status: in_progress
+  datei: chapters/04-piran-und-portoroz/sections/01-piranski-zaliv.md
+  art: kontinuitaet
+  grund: Kap heißt in 1.1 und 5.1 Rt Gornja Savudrija; „Rt Savudrija“ ist dort der Name des Feuers auf
+    Rt Far. (K-01)
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: mittel
+  entscheidung: offen
+  frage: Im ersten Satz den Kapnamen angleichen, Feuername im Absatz Ansteuerung belassen.
+- id: e-059
+  befund: editorial/kapitel-04-kapitellektorat-2026-12-09.yml#b-006
+  abschnitt: '4.1'
+  section_id: sec-04-01-piranski-zaliv
+  chapter_id: ch-04-piran-und-portoroz
+  chapter_status: in_progress
+  datei: chapters/04-piran-und-portoroz/sections/01-piranski-zaliv.md
+  art: aufbau
+  grund: Aussagen zum Ankern auf „Wind und Seegang“ und „Ankern, Sperr- und Schutzgebiete“ verteilt; der
+    Windsatz setzt einen Ankerplatz voraus, den der Ankerteil erst danach ausschließt. (K-06)
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: mittel
+  entscheidung: offen
+  frage: Satz „Einen bei allen Windrichtungen geschützten Ankerplatz …“ in den Ankerteil nach „Ein ausgewiesener
+    Ankerplatz für Sportboote ist nicht bekannt.“ verschieben.
+- id: e-061
+  befund: editorial/kapitel-04-kapitellektorat-2026-12-09.yml#b-008
+  abschnitt: '4.1'
+  section_id: sec-04-01-piranski-zaliv
+  chapter_id: ch-04-piran-und-portoroz
+  chapter_status: in_progress
+  datei: chapters/04-piran-und-portoroz/sections/01-piranski-zaliv.md
+  art: kontinuitaet
+  grund: „Überblicksband der Serie“ in 4.1, „Überblicksband der Serie Adria“ in 3.4. (K-08)
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: Angleichen.
+- id: e-056
+  befund: editorial/kapitel-04-kapitellektorat-2026-12-09.yml#b-003
+  abschnitt: '4.2'
+  section_id: sec-04-02-piran
+  chapter_id: ch-04-piran-und-portoroz
+  chapter_status: in_progress
+  datei: chapters/04-piran-und-portoroz/sections/02-piran.md
+  art: fakt
+  grund: Molenfeuer Piran ohne Höhe und Tragweite, alle anderen Feuer im Kapitel und in 3.3 mit. (K-03)
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: mittel
+  entscheidung: offen
+  frage: Aus Pub. 113 Nr. 11852 und 11856 ergänzen; Faktenpunkt
+- id: e-057
+  befund: editorial/kapitel-04-kapitellektorat-2026-12-09.yml#b-004
+  abschnitt: '4.2'
+  section_id: sec-04-02-piran
+  chapter_id: ch-04-piran-und-portoroz
+  chapter_status: in_progress
+  datei: chapters/04-piran-und-portoroz/sections/02-piran.md
+  art: fakt
+  grund: „Nordspitze der Halbinsel“ für Rt Madona; nach Karte West- bzw. Nordwestspitze. Zusammen mit
+    F-2 kein stimmiges Lagebild. (K-04)
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: mittel
+  entscheidung: offen
+  frage: Ist Rt Madona die Nord- oder die Westspitze der Halbinsel?
+- id: e-062
+  befund: editorial/kapitel-04-kapitellektorat-2026-12-09.yml#b-009
+  abschnitt: '4.2'
+  section_id: sec-04-02-piran
+  chapter_id: ch-04-piran-und-portoroz
+  chapter_status: in_progress
+  datei: chapters/04-piran-und-portoroz/sections/02-piran.md
+  art: aufbau
+  grund: Küste zwischen Izola und Rt Madona (Strunjan, Landschaftspark Strunjan, Fiesa) fehlt im Band;
+    Ansteuerung Piran nur von Norden oder Westen. (K-09)
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: mittel
+  entscheidung: offen
+  frage: Gelten zwischen Izola und Piran Fahr- oder Ankerbeschränkungen (Landschaftspark Strunjan), die
+    ins Buch gehören?
+- id: e-058
+  befund: editorial/kapitel-04-kapitellektorat-2026-12-09.yml#b-005
+  abschnitt: '4.3'
+  section_id: sec-04-03-portoroz
+  chapter_id: ch-04-piran-und-portoroz
+  chapter_status: in_progress
+  datei: chapters/04-piran-und-portoroz/sections/03-portoroz.md
+  art: aufbau
+  grund: Portoroški zaliv erscheint ohne Bezug zum Piranski zaliv. (K-05)
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: mittel
+  entscheidung: offen
+  frage: Beim ersten Vorkommen als Teilbucht einordnen.
+- id: e-060
+  befund: editorial/kapitel-04-kapitellektorat-2026-12-09.yml#b-007
+  abschnitt: '4.3'
+  section_id: sec-04-03-portoroz
+  chapter_id: ch-04-piran-und-portoroz
+  chapter_status: in_progress
+  datei: chapters/04-piran-und-portoroz/sections/03-portoroz.md
+  art: kontinuitaet
+  grund: Grenzabfertigungshinweis in 4.2 mit, in 4.3 ohne zuständige Stelle. (K-07)
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: In 4.3 wie in 4.2 die slowenische Polizei nennen; inhaltlich hängt der Satz an b-005 in
 - id: e-032
   befund: editorial/schlusskorrektur-kapitel-05-2026-12-09.yml#b-003
   abschnitt: '5.1'
@@ -291,6 +747,21 @@ autorenentscheidung:
   schweregrad: gering
   entscheidung: offen
   frage: 'Quelle (Pub. 131) prüfen (Faktenpunkt #1305)'
+- id: e-068
+  befund: editorial/buchgedaechtnis-band-2-2026-12-09.yml#b-005
+  abschnitt: '6.3'
+  section_id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  chapter_id: ch-06-porec
+  chapter_status: in_progress
+  datei: chapters/06-porec/sections/03-kueste-von-porec-bis-zum-limski-kanal.md
+  art: kontinuitaet
+  grund: Feuer „Crlenazemja, Molenkopf“ ohne Ortsbezug im Lesetext; nach Ortsregister bei der Marina Funtana
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: Im Absatz Funtana einordnen (#1305)
 - id: e-035
   befund: editorial/schlusskorrektur-kapitel-07-2026-12-09.yml#b-002
   abschnitt: '7.2'
@@ -321,6 +792,8 @@ autorenentscheidung:
   schweregrad: gering
   entscheidung: offen
   frage: 'Abschn. 20.14 gegen 20.15 abgleichen (Faktenpunkt #1305)'
+  weitere_befunde:
+  - editorial/buchgedaechtnis-band-2-2026-12-09.yml#b-004
 - id: e-037
   befund: editorial/schlusskorrektur-kapitel-07-2026-12-09.yml#b-004
   abschnitt: '7.2'
@@ -351,6 +824,21 @@ autorenentscheidung:
   schweregrad: gering
   entscheidung: offen
   frage: 'in #1305 (b-006) geführt'
+- id: e-069
+  befund: editorial/buchgedaechtnis-band-2-2026-12-09.yml#b-006
+  abschnitt: '7.1'
+  section_id: sec-07-01-limski-kanal
+  chapter_id: ch-07-rovinj
+  chapter_status: in_progress
+  datei: chapters/07-rovinj/sections/01-limski-kanal.md
+  art: kontinuitaet
+  grund: '„Rt Sjole, 1 sm NNW“: Bezugspunkt (Rt Križ oder Rovinj) offen'
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: Bezugspunkt nennen (#1305)
 - id: e-027
   befund: editorial/kapitel-08-strukturlektorat-2026-12-09.yml#b-011
   abschnitt: '8.1'
@@ -366,6 +854,38 @@ autorenentscheidung:
   schweregrad: gering
   entscheidung: offen
   frage: Als Bildauftrag vormerken.
+- id: e-070
+  befund: editorial/buchgedaechtnis-band-2-2026-12-09.yml#b-007
+  abschnitt: '8.2'
+  section_id: sec-08-02-fazanski-kanal
+  chapter_id: ch-08-brijuni-und-fazanski-kanal
+  chapter_status: in_progress
+  datei: chapters/08-brijuni-und-fazanski-kanal/sections/02-fazanski-kanal.md
+  art: kontinuitaet
+  grund: Fažanski kanal „von Rt Kristo bis Rt Barbariga, 6,4 sm NO“; nach 7.3, 8.3 und Ortsregister liegt
+    Rt Barbariga etwa NNW von Rt Kristo
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: wesentlich
+  entscheidung: offen
+  frage: Richtung gegen Pub. 131 prüfen (#1305)
+- id: e-071
+  befund: editorial/buchgedaechtnis-band-2-2026-12-09.yml#b-008
+  abschnitt: '8.2'
+  section_id: sec-08-02-fazanski-kanal
+  chapter_id: ch-08-brijuni-und-fazanski-kanal
+  chapter_status: in_progress
+  datei: chapters/08-brijuni-und-fazanski-kanal/sections/02-fazanski-kanal.md
+  art: kontinuitaet
+  grund: Übersichtsposition Fažanski kanal 44°53'N, 13°48'E gleich Luka Pula (9.1), obwohl der Kanal rund
+    6 sm nach Norden reicht
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: Kanalmitte als Übersichtspunkt? Betrifft auch sec-09-01-ueberblick und pl-fazanski-kanal (#1305)
 - id: e-028
   befund: editorial/kapitel-09-sprachlektorat-2026-12-09.yml#b-013
   abschnitt: '9.3'
@@ -383,6 +903,23 @@ autorenentscheidung:
   frage: 'Richtung aus der Seekarte klären oder Satz belassen (Faktenpunkt #1305)'
   weitere_befunde:
   - editorial/schlusskorrektur-kapitel-09-2026-12-09.yml#b-003
+- id: e-072
+  befund: editorial/buchgedaechtnis-band-2-2026-12-09.yml#b-009
+  abschnitt: '9.4'
+  section_id: sec-09-04-ankern-und-sperrgebiete
+  chapter_id: ch-09-pula
+  chapter_status: in_progress
+  datei: chapters/09-pula/sections/04-ankern-und-sperrgebiete.md
+  art: kontinuitaet
+  grund: Ankerplätze und Festmachertonnen „im äußeren und inneren Hafen“ gegen „Im äußeren Teil der Luka
+    Pula ist Ankern verboten“
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: wesentlich
+  entscheidung: offen
+  frage: Gehören die Ankerplätze im äußeren Hafen nur der Berufsschifffahrt oder entfallen sie? Zur Initialisierungsgruppe
+    b-008 Pula (#1305)
 - id: e-013
   befund: editorial/initialisierung-istrien-2026-12-07.yml#b-009
   abschnitt: '10.4'
@@ -417,6 +954,8 @@ autorenentscheidung:
   schweregrad: gering
   entscheidung: offen
   frage: 'Turmhöhe gegen Feuerhöhe prüfen (Pub. 113 Nr. 12040; Faktenpunkt #1305)'
+  weitere_befunde:
+  - editorial/buchgedaechtnis-band-2-2026-12-09.yml#b-010
 - id: e-031
   befund: editorial/kapitel-10-schlusskorrektur-2026-12-09.yml#b-002
   abschnitt: '10.4'
@@ -432,6 +971,40 @@ autorenentscheidung:
   schweregrad: gering
   entscheidung: offen
   frage: 'Bedeutung der 21 m gegen Pub. 113 Nr. 12060 prüfen (Faktenpunkt #1305)'
+  weitere_befunde:
+  - editorial/buchgedaechtnis-band-2-2026-12-09.yml#b-011
+- id: e-076
+  befund: editorial/osm-positionsabgleich-band-2-2026-12-09.md#hinweis-4
+  abschnitt: '10.2'
+  section_id: sec-10-02-rt-kamenjak
+  chapter_id: ch-10-medulin-und-kap-kamenjak
+  chapter_status: in_progress
+  datei: chapters/10-medulin-und-kap-kamenjak/sections/02-rt-kamenjak.md
+  art: fakt
+  grund: 'Plićina Albanež: Namenssuche ohne Treffer, kein Abgleich mit dem OSM-Feuer (Overpass aus der
+    Cloud nicht erreichbar).'
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: Im Nachlauf (Browser) gegen OpenSeaMap abgleichen.
+- id: e-075
+  befund: editorial/osm-positionsabgleich-band-2-2026-12-09.md#hinweis-3
+  abschnitt: '10.3'
+  section_id: sec-10-03-medulinski-zaljev
+  chapter_id: ch-10-medulin-und-kap-kamenjak
+  chapter_status: in_progress
+  datei: chapters/10-medulin-und-kap-kamenjak/sections/03-medulinski-zaljev.md
+  art: fakt
+  grund: 'Marina Porto Volme: kein OSM-Objekt dieses Namens; nächste Treffer Uvala Paltana (199 m) und
+    der Weiler Volme (476 m). Zuordnung nicht bestätigt.'
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: Zuordnung Porto Volme = Hafen Volme bestätigen.
 - id: e-014
   befund: editorial/initialisierung-istrien-2026-12-07.yml#b-010
   abschnitt: Buch
@@ -504,6 +1077,85 @@ autorenentscheidung:
   schweregrad: gering
   entscheidung: offen
   frage: Nicht im Kapitel lösen; neue Überschriften im Stil von 9.4.
+- id: e-052
+  befund: editorial/kapitel-03-kapitellektorat-2026-12-09.yml#b-009
+  abschnitt: Buch
+  section_id: book
+  chapter_id: ''
+  chapter_status: ''
+  datei: ''
+  art: buchweit
+  grund: Richtungen nach Entfernungen mal abgekürzt (0,3 sm W, 0,2 sm NO), mal ausgeschrieben (5 sm nordöstlich),
+    auch bandweit.
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: Bandweite Regel festlegen und in einem Durchgang angleichen.
+- id: e-053
+  befund: editorial/kapitel-03-kapitellektorat-2026-12-09.yml#b-010
+  abschnitt: Buch
+  section_id: book
+  chapter_id: ''
+  chapter_status: ''
+  datei: ''
+  art: aufbau
+  grund: README-Kurzbeschreibung unvollständig für 3.4; Absatz „Kapitelzusammenführung“ veraltet.
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: Kurzbeschreibung ergänzen, Absatz auf den Stand nach den Lektoraten bringen.
+- id: e-055
+  befund: editorial/kapitel-04-kapitellektorat-2026-12-09.yml#b-002
+  abschnitt: Buch
+  section_id: book
+  chapter_id: ''
+  chapter_status: ''
+  datei: ''
+  art: buchweit
+  grund: Kennungen mit und ohne Leerzeichen vor „s“; dasselbe Feuer Rt Savudrija in 4.1 „Fl(3)W 15s“,
+    in 5.1 „Fl(3)W 15 s“. Kapitel 3, 4, 9 ohne, übrige überwiegend mit Leerzeichen. (K-02)
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: Bandweit eine Schreibweise festlegen und in einem Durchgang angleichen; Vorschlag mit Leerzeichen.
+- id: e-063
+  befund: editorial/kapitel-04-kapitellektorat-2026-12-09.yml#b-010
+  abschnitt: Buch
+  section_id: book
+  chapter_id: ''
+  chapter_status: ''
+  datei: ''
+  art: aufbau
+  grund: Kapitel-README Kapitel 4, Ziel und Kurzbeschreibung wortgleich; Kapitel 3 und 5 nennen ein Leserziel.
+    (K-10)
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: Ziel als Leserziel fassen; ohne Öffnen der Abschnitte.
+- id: e-064
+  befund: editorial/kapitel-04-kapitellektorat-2026-12-09.yml#b-011
+  abschnitt: Buch
+  section_id: book
+  chapter_id: ''
+  chapter_status: ''
+  datei: ''
+  art: kontinuitaet
+  grund: story/places.yml nach Umgliederung veraltet (Stadthafen Piran auf 4.3, short-Texte 3.4/4.1/4.3);
+    Rt Madona, Rt Bernardin, Portoroški zaliv, Sečovlje ohne Eintrag. (K-11)
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: Einträge nachziehen, neue Positionen nur aus Quelle.
 themen:
 - id: rueckfragen
   titel: Offene Rückfragen in 1.6
