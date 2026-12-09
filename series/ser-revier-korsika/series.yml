@@ -1,7 +1,7 @@
 id: ser-revier-korsika
 title: Korsika
 kind: standalone
-description: Zusätzliche Revierbände aus den Kapiteln von Korsika.
+description: Revierführer für Korsika in sechs Revierbänden, rund um die Insel vom Cap Corse über Bonifacio bis zur Balagne.
 volumes:
 - buch/revier-korsika-grundlagen
 - buch/revier-korsika-cap-corse-und-bastia

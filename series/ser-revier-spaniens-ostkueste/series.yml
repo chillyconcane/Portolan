@@ -1,7 +1,7 @@
 id: ser-revier-spaniens-ostkueste
 title: Spaniens Ostküste
 kind: standalone
-description: Zusätzliche Revierbände aus den Kapiteln von Spaniens Ostküste.
+description: Revierführer für Spaniens Ostküste in sieben Revierbänden, von Cabo de Palos über Costa Blanca, Valencia und Barcelona bis zur Costa Brava.
 volumes:
 - buch/revier-spaniens-ostkueste-grundlagen
 - buch/revier-spaniens-ostkueste-cabo-de-palos-bis-alicante

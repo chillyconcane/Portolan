@@ -1,7 +1,7 @@
 id: ser-revier-costa-del-sol
 title: Costa del Sol
 kind: standalone
-description: Zusätzliche Revierbände aus den Kapiteln von Costa del Sol.
+description: Revierführer für Spaniens Südküste in fünf Revierbänden, von der Nordseite der Straße von Gibraltar über Costa del Sol und Almería bis Cabo de Palos.
 volumes:
 - buch/revier-costa-del-sol-grundlagen
 - buch/revier-costa-del-sol-strasse-von-gibraltar-nordseite

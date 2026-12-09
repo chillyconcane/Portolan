@@ -1,7 +1,7 @@
 id: ser-revier-cote-d-azur
 title: Côte d'Azur
 kind: standalone
-description: Zusätzliche Revierbände aus den Kapiteln von Côte d'Azur.
+description: Revierführer für die Côte d'Azur in fünf Revierbänden, von Toulon und den Îles d’Hyères über Saint-Tropez und Cannes bis Monaco und Menton.
 volumes:
 - buch/revier-cote-d-azur-grundlagen
 - buch/revier-cote-d-azur-toulon-und-die-iles-dhyeres
