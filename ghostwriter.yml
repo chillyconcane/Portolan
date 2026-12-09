@@ -81,43 +81,53 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-golf-von-oristano
+    public: true
     title: Golf von Oristano
     path: chapters/01-golf-von-oristano
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Oristano und der Handelshafen
       path: chapters/01-golf-von-oristano/sections/01-ueberblick.md
   - id: ch-02-von-capo-mannu-bis-bosa
+    public: true
     title: Von Capo Mannu bis Bosa
     path: chapters/02-von-capo-mannu-bis-bosa
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: San Marco, Mannu und die offene Küste
       path: chapters/02-von-capo-mannu-bis-bosa/sections/01-ueberblick.md
   - id: ch-03-bosa
+    public: true
     title: Bosa
     path: chapters/03-bosa
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Bosa und die Temo-Mündung
       path: chapters/03-bosa/sections/01-ueberblick.md
   - id: ch-04-alghero
+    public: true
     title: Alghero
     path: chapters/04-alghero
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Alghero und seine westoffene Reede
       path: chapters/04-alghero/sections/01-ueberblick.md
   - id: ch-05-capo-caccia-und-porto-conte
+    public: true
     title: Capo Caccia und Porto Conte
     path: chapters/05-capo-caccia-und-porto-conte
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Porto Conte und Capo Caccia
       path: chapters/05-capo-caccia-und-porto-conte/sections/01-ueberblick.md
 public:
