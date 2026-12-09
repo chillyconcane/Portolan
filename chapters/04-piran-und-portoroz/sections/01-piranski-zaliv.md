@@ -2,11 +2,11 @@
 id: sec-04-01-piranski-zaliv
 number: '4.1'
 title: Piranski zaliv
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 4.1 Piranski zaliv

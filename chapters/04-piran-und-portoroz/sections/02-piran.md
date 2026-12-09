@@ -2,11 +2,11 @@
 id: sec-04-02-piran
 number: '4.2'
 title: Piran
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 4.2 Piran

@@ -2,11 +2,11 @@
 id: sec-04-03-portoroz
 number: '4.3'
 title: Portorož
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 4.3 Portorož
