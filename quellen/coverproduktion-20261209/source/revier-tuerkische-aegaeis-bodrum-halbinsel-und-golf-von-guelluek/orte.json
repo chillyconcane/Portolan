@@ -1,0 +1,81 @@
+{
+  "license": "ODbL-1.0",
+  "places": [
+    {
+      "label": "Bodrum",
+      "osm": {
+        "type": "node",
+        "id": 32998731,
+        "lat": 37.0343987,
+        "lon": 27.430651,
+        "tags": {
+          "name": "Bodrum",
+          "name:de": "Bodrum",
+          "place": "town",
+          "wikidata": "Q172267"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Turgutreis",
+      "osm": {
+        "type": "node",
+        "id": 8388836472,
+        "lat": 37.0057722,
+        "lon": 27.2578341,
+        "tags": {
+          "name": "Turgutreis",
+          "place": "village",
+          "wikidata": "Q1767162"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Yalıkavak",
+      "osm": {
+        "type": "node",
+        "id": 8388836478,
+        "lat": 37.1056168,
+        "lon": 27.293058,
+        "tags": {
+          "name": "Yalıkavak",
+          "place": "suburb",
+          "wikidata": "Q178447"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Güllük",
+      "osm": {
+        "type": "node",
+        "id": 282955658,
+        "lat": 37.2373105,
+        "lon": 27.598621,
+        "tags": {
+          "name": "Güllük",
+          "place": "village",
+          "wikidata": "Q1004900"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Didim",
+      "osm": {
+        "type": "node",
+        "id": 259053207,
+        "lat": 37.3696865,
+        "lon": 27.2684841,
+        "tags": {
+          "name": "Didim",
+          "place": "town",
+          "wikidata": "Q958144"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    }
+  ]
+}

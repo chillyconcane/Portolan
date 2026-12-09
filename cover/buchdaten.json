@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-tuerkische-aegaeis-bodrum-halbinsel-und-golf-von-guelluek",
+  "source_commit": "7d7501bd3d32a17767450534675f49db04fc1312",
+  "title": "Bodrum-Halbinsel und Golf von Güllük",
+  "title_short": "Bodrum-Halbinsel und Golf von Güllük",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
