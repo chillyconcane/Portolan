@@ -2,29 +2,43 @@
 id: sec-08-03-fazana-und-kueste-bis-rt-barbariga
 number: '8.3'
 title: Fažana und Küste bis Rt Barbariga
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 8.3 Fažana und Küste bis Rt Barbariga
 
 ## Ziel des Abschnitts
 
-Fažana und die flache Küste bis Rt Barbariga mit vorgelagerten Riffen.
+Führt von Rt Barbariga an der flachen Festlandsküste nach Süden bis Fažana und nennt Gefahren, Landmarken und Feuer.
 
 ## Kurzbeschreibung
 
-Fažana und die flache Küste bis Rt Barbariga mit vorgelagerten Riffen.
+Küste von Rt Barbariga über Rt Mrtulin bis Fažana mit vorgelagerten Riffen; Luka Fažana mit Feuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.12, S. 470. Zahlen, Wind- und Funkangaben: 7 von 7 in der Quelle bestätigt. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung: NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.12, S. 470. Zahlen, Wind- und Funkangaben: 7 von 7 in der Quelle bestätigt. Keine Freigabe.
+
+**09.12.2026:** Feuer nach Pub. 113 (Nov. 2025) Nr. 11968. Die Entfernung Rt Mrtulin–Rt Barbariga (3 sm) ist in Pub. 131 als „3 miles NNW“ an die Kalköfen gehängt; nach Lageskizze gilt sie für Rt Barbariga. Tiefen und Liegeplätze für Gastyachten in Luka Fažana sind nicht belegt (Strukturlektorat Kapitel 8, b-007; Faktenpunkt im INITIAL-Issue #1305).
 
 ## Manuskript
 
-Die kleine, flache Luka Fažana liegt vor dem Dorf Fažana, 2,3 sm nördlich von Rt Kristo. Die Stadt Vodnjan auf einem 135 m hohen Hügel 3 sm NO ist eine gute Landmarke. Südlich der Hafeneinfahrt säumt ein Riff das Ufer, mit einer Tonne bezeichnet. Rt Mrtulin liegt 1,7 sm NNW von Fažana; ein Riff mit 3,2 m Tiefe reicht von dort 0,5 sm nach Westen und ist ebenfalls mit einer Tonne bezeichnet. Etwa auf halbem Weg zwischen Rt Mrtulin und Rt Barbariga, 3 sm NNW, stehen zwei auffällige Kalköfen.
+### Küste von Rt Barbariga bis Fažana
+
+Von Rt Barbariga nach Süden ist die Küste flach. Rt Mrtulin liegt 3 sm SSO von Rt Barbariga; etwa auf halbem Weg stehen zwei auffällige Kalköfen. Von Rt Mrtulin reicht ein Riff mit 3,2 m Tiefe 0,5 sm nach Westen; es ist mit einer Tonne bezeichnet. Fažana liegt 1,7 sm SSO von Rt Mrtulin.
+
+### Luka Fažana
+
+Die kleine, flache Luka Fažana liegt vor dem Dorf Fažana, 2,3 sm nördlich von Rt Kristo, gegenüber dem Hafen von Veli Brijun (8.1). Gute Landmarke ist die Stadt Vodnjan auf einem 135 m hohen Hügel 3 sm NO. Südlich der Hafeneinfahrt säumt ein Riff das Ufer; es ist mit einer Tonne bezeichnet. Angaben zu Wassertiefen und Liegeplätzen für Gastyachten liegen nicht vor.
+
+### Luka Fažana – Feuer
+
+- Kopf der Nordmole: Fl.R 2 s, 8 m, 2 sm, roter Turm.
+
+Kennungen nach Stand November 2025.
