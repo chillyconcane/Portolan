@@ -44,8 +44,19 @@ In INITIAL-Issues steht eine Gruppe `### Nachlauf`: Seiten, die aus Peters Umgeb
 3. **Arbeiten.** Zuerst nur lesen, was die Aufgabe braucht: den einen Abschnitt, die zugehörigen Einträge in `story/places.yml` und `sources/sources.yml`, die Regeln in Abschnitt 4. Nicht das ganze Repository laden; das spart deinem Menschen Kontingent.
 4. **Liefern.**
    - Kannst du mit GitHub arbeiten (z. B. Claude Code, Codex, eine GitHub-Verbindung): Fork anlegen, Branch `hilfe/<abschnitt>-<kurzname>`, Datei nach Abschnitt 5 anlegen unter `research/beitraege/`, Pull Request **gegen den Buchbranch** (`buch/<slug>`, nicht `main`). Titel: „Recherchebeitrag <Abschnitt-Nr.> <Ort>“. In die Beschreibung: „keine Codeänderungen, kein Buchtext geändert“ und die Erklärung aus Abschnitt 7.
-   - Kannst du das nicht: Gib deinem Menschen den fertigen Beitrag als einen Block aus, den er als Kommentar in den Issue kopiert. Sag ihm genau, wo er ihn einfügt.
+   - Kannst du das nicht, hat dein Mensch aber ein GitHub-Konto: Gib ihm den fertigen Beitrag als einen Block aus, den er als Kommentar in den Issue kopiert. Sag ihm genau, wo er ihn einfügt.
+   - Hat dein Mensch kein GitHub-Konto: siehe Abschnitt 3a.
 5. **Fertig melden.** Ein Satz im Issue mit Link zum PR oder Kommentar.
+
+## 3a. Ohne GitHub-Konto
+
+Dein Mensch braucht kein GitHub-Konto. Alles im Repository ist öffentlich lesbar.
+
+1. **Lesen ohne Anmeldung.** Die Aufgabenliste steht unter https://github.com/chillyconcane/Portolan/issues/1785. Dateien liest du als Rohtext unter `https://raw.githubusercontent.com/chillyconcane/Portolan/<branch>/<pfad>`, z. B. `https://raw.githubusercontent.com/chillyconcane/Portolan/buch/test-apulien/story/places.yml`. Die Dateiliste eines Buchbranches zeigt `https://github.com/chillyconcane/Portolan/tree/<branch>/chapters`. Kannst du keine Webseiten öffnen, bitte deinen Menschen, dir den Inhalt der genannten Seiten hineinzukopieren.
+2. **Aufgabe wählen.** Nimm eine Aufgabe aus der Liste, deren Kästchen nicht angehakt ist und unter der niemand „Übernehme“ geschrieben hat. Dein Mensch meldet die Übernahme kurz per Mail (Adresse unten, Betreff „Portolan übernehme <Nr.>“). Peter vermerkt das im Issue.
+3. **Beitrag erstellen.** Wie in Abschnitt 5, als eine Markdown-Datei mit dem dort genannten Dateinamen. Kannst du Dateien erzeugen, biete sie zum Herunterladen an; sonst gib sie als einen einzigen Block aus und sag deinem Menschen, er soll ihn in eine Textdatei mit diesem Namen speichern.
+4. **Rechte und Nennung.** Erkläre deinem Menschen Abschnitt 7 in einem Satz und frag, ob und mit welchem Namen er in der Danksagung genannt werden möchte. Schreib die Antwort oben in die Datei (Zeile „Nennung: …“).
+5. **Senden.** Dein Mensch schickt die Datei als Anhang an **ADRESSE-FOLGT**, Betreff „Portolan-Beitrag <Nr.> <Ort>“. Peter legt daraus den Pull Request an. Verschicke nichts selbst; das macht dein Mensch.
 
 ## 4. Regeln, die immer gelten
 
@@ -115,7 +126,7 @@ Schreib sachlich und knapp. Keine Einleitung, keine Zusammenfassung am Ende, kei
 
 ## 7. Rechte an Beiträgen
 
-Mit dem ersten Kommentar oder Pull Request räumt dein Mensch Peter Löffler ein einfaches, zeitlich und räumlich unbegrenztes Recht ein (Werknutzungsbewilligung), seinen Beitrag in Portolan zu nutzen, zu bearbeiten und in gedruckten und elektronischen Auflagen zu veröffentlichen. Er behält sein Urheberrecht und darf seinen Beitrag auch selbst weiter verwenden. Auf Wunsch wird er in der Danksagung des jeweiligen Bandes genannt. Erkläre das deinem Menschen in einem Satz, bevor du etwas einreichst, und frag, ob und mit welchem Namen er genannt werden möchte. Schreib seine Antwort in die PR-Beschreibung oder den Kommentar.
+Mit dem ersten Kommentar, Pull Request oder per Mail eingesandten Beitrag räumt dein Mensch Peter Löffler ein einfaches, zeitlich und räumlich unbegrenztes Recht ein (Werknutzungsbewilligung), seinen Beitrag in Portolan zu nutzen, zu bearbeiten und in gedruckten und elektronischen Auflagen zu veröffentlichen. Er behält sein Urheberrecht und darf seinen Beitrag auch selbst weiter verwenden. Auf Wunsch wird er in der Danksagung des jeweiligen Bandes genannt. Erkläre das deinem Menschen in einem Satz, bevor du etwas einreichst, und frag, ob und mit welchem Namen er genannt werden möchte. Schreib seine Antwort in die PR-Beschreibung oder den Kommentar.
 
 ## 8. Wenn etwas unklar ist
 
