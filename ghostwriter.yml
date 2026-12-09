@@ -81,126 +81,163 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-zum-gebrauch-des-buchs
+    public: true
     title: Zum Gebrauch des Buchs
     path: chapters/01-zum-gebrauch-des-buchs
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md
     - id: sec-01-02-grundlage-und-stand
+      public: false
       title: Grundlage und Stand
       path: chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md
     - id: sec-01-03-einheiten-und-richtungen
+      public: false
       title: Einheiten und Richtungen
       path: chapters/01-zum-gebrauch-des-buchs/sections/03-einheiten-und-richtungen.md
     - id: sec-01-04-ortsnamen
+      public: false
       title: Ortsnamen
       path: chapters/01-zum-gebrauch-des-buchs/sections/04-ortsnamen.md
     - id: sec-01-05-was-das-buch-nicht-beschreibt
+      public: false
       title: Was das Buch nicht beschreibt
       path: chapters/01-zum-gebrauch-des-buchs/sections/05-was-das-buch-nicht-beschreibt.md
     - id: sec-01-06-nicht-zur-navigation
+      public: false
       title: Nicht zur Navigation
       path: chapters/01-zum-gebrauch-des-buchs/sections/06-nicht-zur-navigation.md
   - id: ch-02-wind-vor-tunesien-und-libyen
+    public: true
     title: Wind vor Tunesien und Libyen
     path: chapters/02-wind-vor-tunesien-und-libyen
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/02-wind-vor-tunesien-und-libyen/sections/01-ueberblick.md
     - id: sec-02-02-tunesische-nord-und-ostkueste
+      public: false
       title: Tunesische Nord- und Ostküste
       path: chapters/02-wind-vor-tunesien-und-libyen/sections/02-tunesische-nord-und-ostkueste.md
     - id: sec-02-03-libysche-kueste
+      public: false
       title: Libysche Küste
       path: chapters/02-wind-vor-tunesien-und-libyen/sections/03-libysche-kueste.md
     - id: sec-02-04-ghibli-und-wuestenstaub
+      public: false
       title: Ghibli und Wüstenstaub
       path: chapters/02-wind-vor-tunesien-und-libyen/sections/04-ghibli-und-wuestenstaub.md
   - id: ch-03-stroemung-gezeiten-und-seegang
+    public: true
     title: Strömung, Gezeiten und Seegang
     path: chapters/03-stroemung-gezeiten-und-seegang
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/03-stroemung-gezeiten-und-seegang/sections/01-ueberblick.md
     - id: sec-03-02-stroemung-an-der-tunesischen-nordkueste
+      public: false
       title: Strömung an der tunesischen Nordküste
       path: chapters/03-stroemung-gezeiten-und-seegang/sections/02-stroemung-an-der-tunesischen-nordkueste.md
     - id: sec-03-03-gezeiten-in-tunesien
+      public: false
       title: Gezeiten in Tunesien
       path: chapters/03-stroemung-gezeiten-und-seegang/sections/03-gezeiten-in-tunesien.md
     - id: sec-03-04-flachwasser-im-golf-von-gabes
+      public: false
       title: Flachwasser im Golf von Gabès
       path: chapters/03-stroemung-gezeiten-und-seegang/sections/04-flachwasser-im-golf-von-gabes.md
     - id: sec-03-05-stroemung-und-wasserstand-vor-libyen
+      public: false
       title: Strömung und Wasserstand vor Libyen
       path: chapters/03-stroemung-gezeiten-und-seegang/sections/05-stroemung-und-wasserstand-vor-libyen.md
     - id: sec-03-06-seegang
+      public: false
       title: Seegang
       path: chapters/03-stroemung-gezeiten-und-seegang/sections/06-seegang.md
   - id: ch-04-betonnung-karten-wetterberichte-und-funk
+    public: true
     title: Betonnung, Karten, Wetterberichte und Funk
     path: chapters/04-betonnung-karten-wetterberichte-und-funk
     status: in_progress
     sections:
     - id: sec-04-01-betonnung
+      public: false
       title: Betonnung
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md
     - id: sec-04-02-leuchtfeuer
+      public: false
       title: Leuchtfeuer
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-leuchtfeuer.md
     - id: sec-04-03-seekarten
+      public: false
       title: Seekarten
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/03-seekarten.md
     - id: sec-04-04-hafenbehoerden-und-ukw
+      public: false
       title: Hafenbehörden und UKW
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-hafenbehoerden-und-ukw.md
     - id: sec-04-05-wetterberichte-und-kuestenfunk
+      public: false
       title: Wetterberichte und Küstenfunk
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/05-wetterberichte-und-kuestenfunk.md
     - id: sec-04-06-seenotrettung
+      public: false
       title: Seenotrettung
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/06-seenotrettung.md
   - id: ch-05-formalitaeten-in-tunesien-und-libyen
+    public: true
     title: Formalitäten in Tunesien und Libyen
     path: chapters/05-formalitaeten-in-tunesien-und-libyen
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/05-formalitaeten-in-tunesien-und-libyen/sections/01-ueberblick.md
     - id: sec-05-02-tunesien
+      public: false
       title: Tunesien
       path: chapters/05-formalitaeten-in-tunesien-und-libyen/sections/02-tunesien.md
     - id: sec-05-03-libyen
+      public: false
       title: Libyen
       path: chapters/05-formalitaeten-in-tunesien-und-libyen/sections/03-libyen.md
     - id: sec-05-04-ueberfuehrung-zwischen-tunesien-und-aegypten
+      public: false
       title: Überführung zwischen Tunesien und Ägypten
       path: chapters/05-formalitaeten-in-tunesien-und-libyen/sections/04-ueberfuehrung-zwischen-tunesien-und-aegypten.md
   - id: ch-06-sicherheitslage-sperr-und-schutzgebiete
+    public: true
     title: Sicherheitslage, Sperr- und Schutzgebiete
     path: chapters/06-sicherheitslage-sperr-und-schutzgebiete
     status: in_progress
     sections:
     - id: sec-06-01-sicherheitslage
+      public: false
       title: Sicherheitslage
       path: chapters/06-sicherheitslage-sperr-und-schutzgebiete/sections/01-sicherheitslage.md
     - id: sec-06-02-sperrgebiete-vor-libyen
+      public: false
       title: Sperrgebiete vor Libyen
       path: chapters/06-sicherheitslage-sperr-und-schutzgebiete/sections/02-sperrgebiete-vor-libyen.md
     - id: sec-06-03-weitere-gefahren-vor-libyen
+      public: false
       title: Weitere Gefahren vor Libyen
       path: chapters/06-sicherheitslage-sperr-und-schutzgebiete/sections/03-weitere-gefahren-vor-libyen.md
     - id: sec-06-04-sperr-und-gefahrengebiete-vor-tunesien
+      public: false
       title: Sperr- und Gefahrengebiete vor Tunesien
       path: chapters/06-sicherheitslage-sperr-und-schutzgebiete/sections/04-sperr-und-gefahrengebiete-vor-tunesien.md
     - id: sec-06-05-verkehrstrennungsgebiete
+      public: false
       title: Verkehrstrennungsgebiete
       path: chapters/06-sicherheitslage-sperr-und-schutzgebiete/sections/05-verkehrstrennungsgebiete.md
 public:
