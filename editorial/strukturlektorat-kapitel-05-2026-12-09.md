@@ -77,3 +77,23 @@ Keine. Abschnitte sind geschlossen und wurden nicht geändert; Beheben ist ein e
 ## Ergebnis
 
 **Nicht bestanden** für Kapitel 5 als Ganzes. 5.1 und 5.3 sind strukturell **bestanden mit Hinweisen** (nur geringe Anregungen bzw. Faktenfragen). 5.2, 5.4 und 5.5 sind **nicht bestanden** wegen der wesentlichen Befunde b-001 bis b-004. Das Ergebnis gilt nur für das Strukturlektorat dieser Fassung und ist keine Freigabe.
+
+## Wiederholung nach der Korrektur (9. Dezember 2026)
+
+Auftrag: Peter hat Umsetzen und Öffnen der Abschnitte freigegeben, Schließen nach bestandener Prüfung. Entscheidungen zu b-009 und b-012 hat der Koordinator getroffen: das Küstenstück Umag bis Rt Dajla kurz beschreiben; Themen am Ort bandweit einheitlich, `####` nur wo nötig. Der Band nutzt durchgehend `### <Ort> – <Thema>` (etwa „Grado – Feuer“); Kapitel 5 folgt dieser Form, kein bandweiter Umbau.
+
+**Umgesetzt:**
+
+- b-001: Verweisblöcke in 5.5 gestrichen, ein Satz zu Novigrad (5.4) unter Luka Mirna.
+- b-002, b-003: Marina Nautica (5.4) als ein Absatz ohne Quellenreferat; Tiefe eingeführt und als zu erfragen gekennzeichnet; Belegstand im Recherche-Block.
+- b-004, b-005: 5.2 neu gegliedert: Luka Umag (mit Funk und Lotsen), Ansteuerung, Ankern, ACI Marina Umag, Feuer. Marina-Angaben einmal.
+- b-006: Ankerteil in 5.5 entdoppelt, Meta-Satz ersetzt.
+- b-007: Einfahrt Novigrad ohne Leitlinie als offene Voraussetzung im Text.
+- b-008: Feuerteile in 5.1, 5.2, 5.3 nach Pub. 113 (Nov. 2025) ergänzt; in 5.4 Wellenbrecherfeuer als L.Fl.WRG mit Sektoren berichtigt.
+- b-009: Übergang Umag bis Rt Dajla (5 sm SSO) am Anfang von 5.3.
+- b-010: Lageplan an den Anfang von 5.1.
+- b-013: Kurzbeschreibung und Ziel der Kapitel-README neu gefasst.
+
+**Offen, kein Strukturbefund (Faktenpunkte für INITIAL #1305):** Offenheit der Luka Dajla (b-011); Gefahren auf der Strecke Umag bis Rt Dajla; Lage der Paklena (Marina: NO der Einfahrt, Feuerpositionen: NW des Molenkopfs); Wellenbrecherfeuer Umag (Marina Fl(3)R 3 s, Pub. 113 Molenkopf Fl.G 5 s); etwa 4 m bei Marina Nautica nur aus Hafenführern.
+
+**Zweite Prüfung:** Kapitel 5 neu vollständig gelesen (5.1 bis 5.5, README). Nord-Süd-Folge geschlossen, jeder Ort mit Identität, Ansteuerung bzw. Gefahren, Liegen und Feuer in gleicher Reihenfolge; keine Doppelungen, keine Quellenreferate im Lesetext, keine fremden Orte als eigene Teile. Ergebnis: **bestanden** für 5.1 bis 5.5 (Strukturlektorat). Gilt nur für diese Prüfart; Sprachlektorat und Schlusskorrektur stehen aus.

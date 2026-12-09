@@ -29,19 +29,24 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Recherche Marina 05.12.2026 (Entwurf, Abschnitt dafür wieder geöffnet):** Auftrag war, die ACI Marina Novigrad einzupflegen. Eine ACI-Marina gibt es in Novigrad nicht. ACI führt in Istrien Umag, Rovinj, Pula und Pomer; die nächste ist ACI Umag, rund 7 sm nördlich (siehe 5.2). Die Marina in Novigrad ist die Marina Nautica, betrieben von der Nautica-Hotelgruppe. Liegeplätze nach dem Tourismusverband Istrien und der Betreiberseite: 365 im Wasser, 50 an Land (abgerufen 05.12.2026, Seiten nur über den Suchindex gelesen, aus dieser Umgebung nicht direkt erreichbar). Ältere Hafenführer nennen 225 Plätze, der Unterschied ist nicht geklärt. UKW 17 und rund 4 m Wassertiefe nennen nur noonsite und CruisersWiki (Hinweisquellen, amtlich nicht gegengeprüft). NGA Pub. 132 deckt Istrien nicht ab, ihr „Novigrad“ (Abschn. 11.19) ist der Ort am Novigradsko More in Norddalmatien. NGA Pub. 131 (2025), Abschn. 20.16, S. 472 (PDF-S. 477) erwähnt keine Marina. Feuer nach List of Lights Pub. 113 (2011), Sect. 9, S. 206 (PDF-S. 238), Nr. 11892–11900; aktuelle Kennungen offen.
 
+**Strukturlektorat umgesetzt 09.12.2026** (Bericht `editorial/strukturlektorat-kapitel-05-2026-12-09.md`): Recherche-Sprache aus dem Lesetext genommen und Marina-Angaben entdoppelt (b-002, b-003); Belegstand: 365/50 Plätze und UKW 17 beim Betreiber Marina 21 bestätigt (abgerufen 07.12.2026), die etwa 4 m nur aus Hafenführern. Einfahrt ohne Leitlinie als offene Voraussetzung (b-007). Wellenbrecherfeuer nach Pub. 113 (Nov. 2025) Nr. 11892 als L.Fl (lang), bisher Fl; dazu Nr. 11896, 11900.
+
 ## Manuskript
 
 ### Luka Novigrad
 
-Novigrad (italienisch Cittanova, 45°19'N, 13°34'E) liegt auf der Halbinsel, die Rt Lameja bildet, an der Nordseite der Mündungsbucht der Mirna. Die teilweise ummauerte Stadt mit auffälligem Kirchturm ist vor dem dunklen Mirnatal sehr gut zu sehen. Ein kleiner Hafen mit Wellenbrecher vor der Stadt ist für kleine Fahrzeuge bis 3 m Tiefgang zugänglich. Die kleine Bucht nördlich davon ist voller Untiefen, ebenso die Zufahrt zum Hafen. Bis 8 sm westlich von Novigrad liegen mehrere Wracks.
+Novigrad (italienisch Cittanova, 45°19'N, 13°34'E) liegt auf der Halbinsel, die Rt Lameja bildet, an der Nordseite der Mündungsbucht der Mirna. Die teilweise ummauerte Stadt mit auffälligem Kirchturm ist vor dem dunklen Mirnatal sehr gut zu sehen. Ein kleiner Hafen mit Wellenbrecher vor der Stadt ist für kleine Fahrzeuge bis 3 m Tiefgang zugänglich. Die kleine Bucht nördlich davon ist voller Untiefen, ebenso die Zufahrt zum Hafen. Eine bezeichnete Leitlinie durch diese Untiefen gibt es nicht; ohne Ortskenntnis läuft man bei Tag und nach aktueller Seekarte ein. Bis 8 sm westlich von Novigrad liegen mehrere Wracks.
 
 ![](bild:img-02-05-novigrad-hafenplan)
 
 ### Marina Nautica
 
-- Marina Nautica vor der Altstadt, keine ACI-Marina: 365 Liegeplätze im Wasser und 50 an Land, Strom und Wasser an allen Plätzen. Die nächste ACI-Marina liegt rund 7 sm nördlich in Umag (5.2).
-- Der Betreiber Marina 21 nennt 365 Wasser- und 50 Landplätze sowie UKW-Kanal 17 (abgerufen 7. Dezember 2026). Der Kanal ist damit unmittelbar beim Betreiber bestätigt. Die etwa 4 m Tiefe bleiben dagegen eine sekundär überlieferte Orientierung; die für das eigene Boot verfügbare Zufahrts- und Liegeplatztiefe ist gesondert zu bestätigen.
+Die Marina Nautica vor der Altstadt ist keine ACI-Marina; die nächste ACI-Marina liegt rund 7 sm nördlich in Umag (5.2). Sie hat 365 Liegeplätze im Wasser und 50 an Land, Strom und Wasser an allen Plätzen und arbeitet auf UKW-Kanal 17 (Stand Dezember 2026). Für Zufahrt und Liegeplätze werden etwa 4 m Tiefe angegeben; die Tiefe für das eigene Boot vorher bei der Marina erfragen.
 
 ### Luka Novigrad – Feuer
 
-- Wellenbrecherkopf Luka Novigrad: Fl.WRG 5 s, 7 m, Tragweite W 8 sm, R 5 sm, G 6 sm, weißer achteckiger Turm. Molenkopf: Fl.W 3 s, 7 m, 3 sm. Mole des Bootshafens: F.G, 5 m, 3 sm (November 2025).
+- Wellenbrecherkopf Luka Novigrad: L.Fl.WRG 5 s, 7 m, W 8 sm, R 5 sm, G 6 sm, weißer achteckiger Turm; grün 117° bis 003°, weiß 003° bis 025°, rot 025° bis 058°, weiß 058° bis 117°.
+- Molenkopf: Fl.W 3 s, 7 m, 3 sm, weißer Eisenturm.
+- Mole des Bootshafens: F.G, 5 m, 3 sm, schwarzer Laternenpfahl.
+
+Kennungen nach Stand November 2025.

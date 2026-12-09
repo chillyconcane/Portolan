@@ -25,22 +25,16 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.16, S. 472; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.17, S. 472; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.10, S. 469–470. Zahlen, Wind- und Funkangaben: 4 von 8 in der Quelle bestätigt; nicht gefunden: 40 m, 5 m, 40 m; nur in anderem Quellabschnitt: 0,6 sm. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
+**Strukturlektorat umgesetzt 09.12.2026** (Bericht `editorial/strukturlektorat-kapitel-05-2026-12-09.md`): Verweisblöcke zu ACI Marina Umag und Marina Nautica gestrichen, ein Satz zu Novigrad (b-001); Ankerteil entdoppelt, Meta-Satz ersetzt (b-006).
+
 ## Manuskript
 
 ### Luka Mirna
 
-Die Luka Mirna (italienisch Porto Quieto, 45°18'N, 13°34'E) öffnet sich zwischen Rt Zub und Rt Lameja, 1,2 sm NNW. In ihren Nordostteil mündet die Mirna durch ein deutliches Tal. Das Südufer besteht aus Hügeln und Klippen; das Nordufer fällt sanft ab, an seinem Ostende mit steilen rötlichen Klippen. Am Nordufer steht der auffällige Schornstein einer Ziegelei. Die Tiefe nimmt von 20 m in der Einfahrt zum Buchtende gleichmäßig ab. Die Untiefe Plićina Val, 0,5 sm WSW von Rt Lameja, ist die äußere Gefahr an der Nordseite der Einfahrt und mit einer Tonne bezeichnet.
+Die Luka Mirna (italienisch Porto Quieto, 45°18'N, 13°34'E) öffnet sich zwischen Rt Zub (6.1) und Rt Lameja, 1,2 sm NNW. In ihren Nordostteil mündet die Mirna durch ein deutliches Tal. Das Südufer besteht aus Hügeln und Klippen; das Nordufer fällt sanft ab, an seinem Ostende mit steilen rötlichen Klippen. Am Nordufer steht der auffällige Schornstein einer Ziegelei. Die Tiefe nimmt von 20 m in der Einfahrt zum Buchtende gleichmäßig ab. Die Untiefe Plićina Val, 0,5 sm WSW von Rt Lameja, ist die äußere Gefahr an der Nordseite der Einfahrt und mit einer Tonne bezeichnet.
 
-Die Bucht bietet guten Ankergrund, geschützt bei allen Winden außer aus W und SW.
+Die Bucht bietet guten Ankergrund, geschützt bei allen Winden außer aus W und SW. Liegeplätze in einer Marina gibt es in Novigrad (5.4) an der Nordseite der Einfahrt.
 
-### ACI Marina Umag
+### Luka Mirna – Ankern
 
-Die ACI Marina Umag liegt nördlich dieser Bucht; Ankunft und Liegeplätze stehen in Abschnitt 5.2.
-
-### Marina Nautica (Novigrad)
-
-Marina Nautica liegt bei Novigrad; ihre Angaben stehen in Abschnitt 5.4.
-
-### Luka Mirna – Ankerregeln
-
-- Die Bucht ist gegen W und SW offen. Örtliche Ankerverbote, Konzessionsflächen, Leitungen und Abstandsvorgaben sind vor dem Ankern gesondert zu klären. Die vorhandene Beschreibung des Haltegrunds belegt keine heutige Ankererlaubnis.
+- Örtliche Ankerverbote, Konzessionsflächen, Leitungen und Abstandsvorgaben vor dem Ankern vor Ort erfragen. Guter Haltegrund heißt nicht, dass Ankern erlaubt ist.

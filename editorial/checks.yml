@@ -614,3 +614,24 @@ checks:
     sec-03-04-anlaufen-sloweniens: sha256:1b20e9fdd0117d68
   report: editorial/kapitel-03-strukturlektorat-2026-12-09-nachpruefung.md
   notes: 0
+- id: pr-028
+  kind: structure
+  scope:
+  - sec-05-01-rt-savudrija
+  - sec-05-02-umag
+  - sec-05-03-luka-dajla
+  - sec-05-04-novigrad
+  - sec-05-05-luka-mirna
+  date: '2026-12-09'
+  result: passed
+  time: '10:48'
+  commit: fe7a1b80d44dc67a36dda56fa705c127bd75d47f
+  digests:
+    sec-05-01-rt-savudrija: sha256:d704484f269920fb
+    sec-05-02-umag: sha256:69716078e1e198ef
+    sec-05-03-luka-dajla: sha256:265b9946946eb5ee
+    sec-05-04-novigrad: sha256:37c8a1e45c952396
+    sec-05-05-luka-mirna: sha256:0569a939f9dee09a
+  report: editorial/strukturlektorat-kapitel-05-2026-12-09.md
+  note: Strukturlektorat Kapitel 5, Wiederholung nach Korrektur; offen nur Faktenpunkt b-011
+  notes: 1
