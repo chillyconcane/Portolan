@@ -1,0 +1,15 @@
+bericht: editorial/kapitel-09-sprachlektorat-2026-12-09.md
+befunde:
+- {id: b-001, abschnitt: sec-09-02-ansteuerung, art: satzbau, schweregrad: wesentlich, befund: 'unklar, wovon 8 sm NW', alt: 'bis Rt Kumpar, 8 sm NW, ist', neu: 'bis zum 8 sm NW davon gelegenen Rt Kumpar ist', status: erledigt}
+- {id: b-002, abschnitt: sec-09-02-ansteuerung, art: sprache, schweregrad: gering, befund: '"heran" ohne Ziel', alt: 'dem Festland heran', neu: 'dem Festland auf Pula zu', status: erledigt}
+- {id: b-003, abschnitt: sec-09-02-ansteuerung, art: sprache, schweregrad: gering, befund: '"nicht hoch", "Bei der Einfahrt", "Vorsprung"', richtung: '"niedrig", "Vor der Einfahrt", "Landspitze"', status: erledigt}
+- {id: b-004, abschnitt: sec-09-02-ansteuerung, art: satzbau, schweregrad: gering, befund: 'Ellipse', alt: 'auffällige Forts, 0,7 sm SSO von Rt Kumpar eine Signalstation auf einem Fort.', neu: 'auffällige Forts; auf einem Fort 0,7 sm SSO von Rt Kumpar steht eine Signalstation.', status: erledigt}
+- {id: b-005, abschnitt: sec-09-02-ansteuerung, art: satzbau, schweregrad: wesentlich, befund: 'Doppelpunkt stellt falsche Begründung her', alt: 'beschädigt: Die Einfahrt führt um das Feuer am Kopf, die Lücken sind keine Passage.', neu: 'beschädigt. Die Lücken sind keine Passage; die Einfahrt führt um den befeuerten Kopf.', status: erledigt}
+- {id: b-006, abschnitt: sec-09-03-hafen, art: satzbau, schweregrad: gering, befund: '"und ... und"', alt: 'Sveti Andrija und die flache Landzunge', neu: 'Sveti Andrija sowie die flache Landzunge', status: erledigt}
+- {id: b-007, abschnitt: sec-09-03-hafen, art: sprache, schweregrad: wesentlich, befund: '"eine Marina" ohne Namen', alt: 'dort liegen eine Marina,', neu: 'dort liegen ACI Marina Pula,', status: erledigt}
+- {id: b-008, abschnitt: sec-09-03-hafen, art: sprache, schweregrad: gering, befund: '"Tiefe" an Kais', alt: '3 bis 6,1 m Tiefe', neu: '3 bis 6,1 m Wassertiefe', status: erledigt}
+- {id: b-009, abschnitt: sec-09-03-hafen, art: sprache, schweregrad: wesentlich, befund: 'Quellenreferat, Hafenmeisterei gegen Hafenbehörde, Stand ohne "Stand"', richtung: 'Leseraussage mit Stand 2025', status: erledigt}
+- {id: b-010, abschnitt: sec-09-03-hafen, art: sprache, schweregrad: wesentlich, befund: 'Arbeitsstand zur Grenzabfertigung', richtung: 'Handlungshinweis wie in 4.2', status: erledigt}
+- {id: b-011, abschnitt: sec-09-03-hafen, art: sprache, schweregrad: wesentlich, befund: 'Einzelpunkt-Liste, Bearbeitungsvermerk', richtung: 'Satz mit Lage und Stand wie 3.3', status: erledigt}
+- {id: b-012, abschnitt: sec-09-03-hafen, art: sprache, schweregrad: gering, befund: 'Einzelpunkt-Liste, Vallelunga, Quellenreferat', richtung: 'Satz, Valelunga, Stand und Handlungshinweis', status: erledigt}
+- {id: b-013, abschnitt: sec-09-03-hafen, art: sprache, schweregrad: gering, befund: 'Richtung der Tiefenabnahme fehlt', richtung: 'aus Pub. 131 ergänzen (Faktenabgleich #1305)', status: offen}
