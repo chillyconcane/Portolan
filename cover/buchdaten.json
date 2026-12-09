@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-tuerkische-aegaeis-kusadasi-bis-cesme",
+  "source_commit": "c968e35bd107be3b154c9abfb68133a16831b831",
+  "title": "Kuşadası bis Çeşme",
+  "title_short": "Kuşadası bis Çeşme",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

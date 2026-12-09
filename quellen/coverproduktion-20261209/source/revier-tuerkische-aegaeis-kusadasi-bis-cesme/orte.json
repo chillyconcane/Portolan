@@ -1,0 +1,82 @@
+{
+  "license": "ODbL-1.0",
+  "places": [
+    {
+      "label": "Kuşadası",
+      "osm": {
+        "type": "node",
+        "id": 28903589,
+        "lat": 37.8632398,
+        "lon": 27.266873,
+        "tags": {
+          "name": "Kuşadası",
+          "place": "town",
+          "wikidata": "Q211952"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Özdere",
+      "osm": {
+        "type": "node",
+        "id": 8385662405,
+        "lat": 38.0153071,
+        "lon": 27.1274611,
+        "tags": {
+          "name": "Özdere",
+          "place": "quarter",
+          "wikidata": "Q307775"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Sığacık",
+      "osm": {
+        "type": "node",
+        "id": 8373589555,
+        "lat": 38.1931856,
+        "lon": 26.786015,
+        "tags": {
+          "name": "Sığacık",
+          "place": "suburb",
+          "wikidata": "Q31189722"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Alaçatı",
+      "osm": {
+        "type": "node",
+        "id": 8376672511,
+        "lat": 38.2847573,
+        "lon": 26.3745176,
+        "tags": {
+          "name": "Alaçatı",
+          "place": "suburb",
+          "wikidata": "Q941328"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Çeşme",
+      "osm": {
+        "type": "node",
+        "id": 260633618,
+        "lat": 38.3244044,
+        "lon": 26.3029604,
+        "tags": {
+          "name": "Çeşme",
+          "name:de": "Çeşme",
+          "name:en": "Çeşme",
+          "place": "town",
+          "wikidata": "Q217720"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    }
+  ]
+}
