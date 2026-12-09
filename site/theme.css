@@ -141,7 +141,7 @@ header.hero{background:
 /* Autor nicht anzeigen (Kacheln, aufgeklappte Reihe, Buchseite). */
 .series-tile .label .muted,.series-card>h3+p.muted,.book>h1+p.muted{display:none}
 /* Reihenname steht schon auf der Kachel, im Akkordeon nicht noch einmal. */
-.series-card>h3{display:none}
+.series-card>h3,.series-card>p:has(>a.start){display:none}
 .series-card>p:first-of-type{margin-top:0}
 .series-tile .strip{gap:.45rem;padding:1rem .8rem}.strip .vol{flex:0 0 3.9rem;width:3.9rem;max-width:3.9rem}
 .shelf-series>li:has(details[open]){grid-column:1/-1}
