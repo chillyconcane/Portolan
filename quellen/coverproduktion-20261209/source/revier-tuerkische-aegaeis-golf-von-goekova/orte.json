@@ -1,0 +1,65 @@
+{
+  "license": "ODbL-1.0",
+  "places": [
+    {
+      "label": "Akyaka",
+      "osm": {
+        "type": "node",
+        "id": 8399373700,
+        "lat": 37.0580313,
+        "lon": 28.3271055,
+        "tags": {
+          "name": "Akyaka",
+          "place": "village",
+          "wikidata": "Q424411"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Sedir Adası",
+      "osm": {
+        "type": "way",
+        "id": 4515668,
+        "lat": 36.9933237,
+        "lon": 28.2021898,
+        "tags": {
+          "name": "Sedir Adası",
+          "category": "place",
+          "type": "islet"
+        }
+      },
+      "source": "Nominatim (OSM-Objekt, Mittelpunkt), Abruf 2026-12-09"
+    },
+    {
+      "label": "Ören",
+      "osm": {
+        "type": "node",
+        "id": 6388871076,
+        "lat": 37.0410502,
+        "lon": 27.9574938,
+        "tags": {
+          "name": "Ören",
+          "place": "village",
+          "wikidata": "Q297808"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Çökertme",
+      "osm": {
+        "type": "node",
+        "id": 1520010143,
+        "lat": 37.019317,
+        "lon": 27.8147144,
+        "tags": {
+          "name": "Çökertme",
+          "place": "village",
+          "wikidata": "Q6467718"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    }
+  ]
+}
