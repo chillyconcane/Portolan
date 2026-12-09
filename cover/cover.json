@@ -1,0 +1,16 @@
+{
+  "book_branch": "buch/revier-lykien-und-zypern-finike-bis-antalya",
+  "source_commit": "2e4317ba68b24163cdca1a21cd6edc5565d5d467",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "map": "cover/gebietsskizze.svg",
+  "status": "image_approved",
+  "image_approved": true,
+  "print_ready": false,
+  "spine_width": "illustrative_only",
+  "approval_by": "chillyconcane",
+  "approval_basis": "Projektregel: Cover-Bilder gelten als freigegeben (Peter, 09.12.2026). Keine Abschnitts- oder Druckfreigabe.",
+  "coordinate_source": "OSM-Ortsobjekte (Overpass/Nominatim, 09.12.2026); Küste aus OSM simplified land polygons. Ortsliste der Bandplanung ungeprüft, Marker nur zur Orientierung."
+}

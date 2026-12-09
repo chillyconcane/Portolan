@@ -1,0 +1,82 @@
+{
+  "license": "ODbL-1.0",
+  "places": [
+    {
+      "label": "Finike",
+      "osm": {
+        "type": "node",
+        "id": 197286978,
+        "lat": 36.3046148,
+        "lon": 30.1445334,
+        "tags": {
+          "name": "Finike",
+          "place": "town",
+          "wikidata": "Q1012894"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Adrasan",
+      "osm": {
+        "type": "node",
+        "id": 252151726,
+        "lat": 36.33033,
+        "lon": 30.4325082,
+        "tags": {
+          "name": "Adrasan",
+          "place": "village",
+          "wikidata": "Q4684704"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Çıralı",
+      "osm": {
+        "type": "node",
+        "id": 27168489,
+        "lat": 36.4055904,
+        "lon": 30.4761733,
+        "tags": {
+          "name": "Çıralı",
+          "place": "neighbourhood",
+          "wikidata": "Q272995"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Kemer",
+      "osm": {
+        "type": "node",
+        "id": 27168490,
+        "lat": 36.6013823,
+        "lon": 30.5638561,
+        "tags": {
+          "name": "Kemer",
+          "place": "town",
+          "wikidata": "Q217047"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Antalya",
+      "osm": {
+        "type": "node",
+        "id": 428039517,
+        "lat": 36.8865728,
+        "lon": 30.7030242,
+        "tags": {
+          "name": "Antalya",
+          "name:de": "Antalya",
+          "name:en": "Antalya",
+          "place": "city",
+          "wikidata": "Q6487"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    }
+  ]
+}
