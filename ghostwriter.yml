@@ -81,58 +81,73 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-port-la-nouvelle-und-gruissan
+    public: true
     title: Port-La-Nouvelle und Gruissan
     path: chapters/01-port-la-nouvelle-und-gruissan
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: 'Port-la-Nouvelle: Kanal und Wetter'
       path: chapters/01-port-la-nouvelle-und-gruissan/sections/01-ueberblick.md
     - id: sec-01-02-gruissan-und-die-zwischenkueste
+      public: false
       title: Gruissan und die Zwischenküste
       path: chapters/01-port-la-nouvelle-und-gruissan/sections/02-gruissan-und-die-zwischenkueste.md
   - id: ch-02-von-narbonne-plage-bis-cap-dagde
+    public: true
     title: Von Narbonne-Plage bis Cap d’Agde
     path: chapters/02-von-narbonne-plage-bis-cap-dagde
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Narbonne-Plage bis zur Orb-Mündung
       path: chapters/02-von-narbonne-plage-bis-cap-dagde/sections/01-ueberblick.md
     - id: sec-02-02-cap-dagde-und-brescou
+      public: false
       title: Cap d’Agde und Brescou
       path: chapters/02-von-narbonne-plage-bis-cap-dagde/sections/02-cap-dagde-und-brescou.md
   - id: ch-03-sete-und-der-etang-de-thau
+    public: true
     title: Sète und der Étang de Thau
     path: chapters/03-sete-und-der-etang-de-thau
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: 'Sète: Strömung und Einfahrten'
       path: chapters/03-sete-und-der-etang-de-thau/sections/01-ueberblick.md
     - id: sec-03-02-etang-de-thau-und-hafennutzung
+      public: false
       title: Étang de Thau und Hafennutzung
       path: chapters/03-sete-und-der-etang-de-thau/sections/02-etang-de-thau-und-hafennutzung.md
   - id: ch-04-von-frontignan-bis-la-grande-motte
+    public: true
     title: Von Frontignan bis La Grande-Motte
     path: chapters/04-von-frontignan-bis-la-grande-motte
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Frontignan und Palavas
       path: chapters/04-von-frontignan-bis-la-grande-motte/sections/01-ueberblick.md
     - id: sec-04-02-la-grande-motte
+      public: false
       title: La Grande-Motte
       path: chapters/04-von-frontignan-bis-la-grande-motte/sections/02-la-grande-motte.md
   - id: ch-05-port-camargue-und-le-grau-du-roi
+    public: true
     title: Port-Camargue und Le Grau-du-Roi
     path: chapters/05-port-camargue-und-le-grau-du-roi
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Le Grau-du-Roi und Port-Camargue
       path: chapters/05-port-camargue-und-le-grau-du-roi/sections/01-ueberblick.md
     - id: sec-05-02-espiguette-und-die-wandernde-flachkueste
+      public: false
       title: Espiguette und die wandernde Flachküste
       path: chapters/05-port-camargue-und-le-grau-du-roi/sections/02-espiguette-und-die-wandernde-flachkueste.md
 public:
