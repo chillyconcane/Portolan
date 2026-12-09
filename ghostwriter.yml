@@ -84,167 +84,215 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-grado-und-monfalcone
+    public: true
     title: Grado und Monfalcone
     path: chapters/01-grado-und-monfalcone
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/01-grado-und-monfalcone/sections/01-ueberblick.md
     - id: sec-01-02-porto-buso
+      public: false
       title: Porto Buso
       path: chapters/01-grado-und-monfalcone/sections/02-porto-buso.md
     - id: sec-01-03-grado
+      public: false
       title: Grado
       path: chapters/01-grado-und-monfalcone/sections/03-grado.md
     - id: sec-01-04-kueste-von-grado-bis-punta-sdobba
+      public: false
       title: Küste von Grado bis Punta Sdobba
       path: chapters/01-grado-und-monfalcone/sections/04-kueste-von-grado-bis-punta-sdobba.md
     - id: sec-01-05-punta-sdobba-und-golfo-di-panzano
+      public: false
       title: Punta Sdobba und Golfo di Panzano
       path: chapters/01-grado-und-monfalcone/sections/05-punta-sdobba-und-golfo-di-panzano.md
     - id: sec-01-06-monfalcone
+      public: false
       title: Monfalcone und Duino
       path: chapters/01-grado-und-monfalcone/sections/06-monfalcone.md
   - id: ch-02-triest
+    public: true
     title: Triest
     path: chapters/02-triest
     status: approved
     sections:
     - id: sec-02-01-sistiana-bis-barcola
+      public: false
       title: Sistiana bis Barcola
       path: chapters/02-triest/sections/01-sistiana-bis-barcola.md
     - id: sec-02-02-porto-di-trieste
+      public: false
       title: Porto di Trieste
       path: chapters/02-triest/sections/02-porto-di-trieste.md
     - id: sec-02-03-baia-di-muggia
+      public: false
       title: Baia di Muggia
       path: chapters/02-triest/sections/03-baia-di-muggia.md
   - id: ch-03-koper-und-izola
+    public: true
     title: Koper und Izola
     path: chapters/03-koper-und-izola
     status: approved
     sections:
     - id: sec-03-01-koperski-zaliv
+      public: false
       title: Koprski zaliv
       path: chapters/03-koper-und-izola/sections/01-koperski-zaliv.md
     - id: sec-03-02-koper
+      public: false
       title: Koper
       path: chapters/03-koper-und-izola/sections/02-koper.md
     - id: sec-03-03-izola
+      public: false
       title: Izola
       path: chapters/03-koper-und-izola/sections/03-izola.md
     - id: sec-03-04-anlaufen-sloweniens
+      public: false
       title: Anlaufen Sloweniens
       path: chapters/03-koper-und-izola/sections/04-anlaufen-sloweniens.md
   - id: ch-04-piran-und-portoroz
+    public: true
     title: Piran und Portorož
     path: chapters/04-piran-und-portoroz
     status: approved
     sections:
     - id: sec-04-01-piranski-zaliv
+      public: false
       title: Piranski zaliv
       path: chapters/04-piran-und-portoroz/sections/01-piranski-zaliv.md
     - id: sec-04-02-piran
+      public: false
       title: Piran
       path: chapters/04-piran-und-portoroz/sections/02-piran.md
     - id: sec-04-03-portoroz
+      public: false
       title: Portorož
       path: chapters/04-piran-und-portoroz/sections/03-portoroz.md
   - id: ch-05-umag-und-novigrad
+    public: true
     title: Umag und Novigrad
     path: chapters/05-umag-und-novigrad
     status: approved
     sections:
     - id: sec-05-01-rt-savudrija
+      public: false
       title: Rt Savudrija
       path: chapters/05-umag-und-novigrad/sections/01-rt-savudrija.md
     - id: sec-05-02-umag
+      public: false
       title: Umag
       path: chapters/05-umag-und-novigrad/sections/02-umag.md
     - id: sec-05-03-luka-dajla
+      public: false
       title: Luka Dajla
       path: chapters/05-umag-und-novigrad/sections/03-luka-dajla.md
     - id: sec-05-04-novigrad
+      public: false
       title: Novigrad
       path: chapters/05-umag-und-novigrad/sections/04-novigrad.md
     - id: sec-05-05-luka-mirna
+      public: false
       title: Luka Mirna
       path: chapters/05-umag-und-novigrad/sections/05-luka-mirna.md
   - id: ch-06-porec
+    public: true
     title: Poreč
     path: chapters/06-porec
     status: approved
     sections:
     - id: sec-06-01-kueste-von-rt-zub-bis-porec
+      public: false
       title: Küste von Rt Zub bis Poreč
       path: chapters/06-porec/sections/01-kueste-von-rt-zub-bis-porec.md
     - id: sec-06-02-luka-porec
+      public: false
       title: Luka Poreč
       path: chapters/06-porec/sections/02-luka-porec.md
     - id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+      public: false
       title: Küste von Poreč bis zum Limski kanal
       path: chapters/06-porec/sections/03-kueste-von-porec-bis-zum-limski-kanal.md
   - id: ch-07-rovinj
+    public: true
     title: Rovinj
     path: chapters/07-rovinj
     status: in_progress
     sections:
     - id: sec-07-01-limski-kanal
+      public: false
       title: Limski kanal
       path: chapters/07-rovinj/sections/01-limski-kanal.md
     - id: sec-07-02-luka-rovinj
+      public: false
       title: Luka Rovinj
       path: chapters/07-rovinj/sections/02-luka-rovinj.md
     - id: sec-07-03-rt-korente-bis-rt-barbariga
+      public: false
       title: Rt Korente bis Rt Barbariga
       path: chapters/07-rovinj/sections/03-rt-korente-bis-rt-barbariga.md
   - id: ch-08-brijuni-und-fazanski-kanal
+    public: true
     title: Brijuni und Fažanski kanal
     path: chapters/08-brijuni-und-fazanski-kanal
     status: in_progress
     sections:
     - id: sec-08-01-brijuni
+      public: false
       title: Brijuni
       path: chapters/08-brijuni-und-fazanski-kanal/sections/01-brijuni.md
     - id: sec-08-02-fazanski-kanal
+      public: false
       title: Fažanski kanal
       path: chapters/08-brijuni-und-fazanski-kanal/sections/02-fazanski-kanal.md
     - id: sec-08-03-fazana-und-kueste-bis-rt-barbariga
+      public: false
       title: Fažana und Küste bis Rt Barbariga
       path: chapters/08-brijuni-und-fazanski-kanal/sections/03-fazana-und-kueste-bis-rt-barbariga.md
   - id: ch-09-pula
+    public: true
     title: Pula
     path: chapters/09-pula
     status: in_progress
     sections:
     - id: sec-09-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/09-pula/sections/01-ueberblick.md
     - id: sec-09-02-ansteuerung
+      public: false
       title: Ansteuerung
       path: chapters/09-pula/sections/02-ansteuerung.md
     - id: sec-09-03-hafen
+      public: false
       title: Hafen
       path: chapters/09-pula/sections/03-hafen.md
     - id: sec-09-04-ankern-und-sperrgebiete
+      public: false
       title: Ankern und Sperrgebiete
       path: chapters/09-pula/sections/04-ankern-und-sperrgebiete.md
   - id: ch-10-medulin-und-kap-kamenjak
+    public: true
     title: Medulin und Kap Kamenjak
     path: chapters/10-medulin-und-kap-kamenjak
     status: approved
     sections:
     - id: sec-10-01-westkueste-istriens-im-ueberblick
+      public: false
       title: Südspitze Istriens im Überblick
       path: chapters/10-medulin-und-kap-kamenjak/sections/01-westkueste-istriens-im-ueberblick.md
     - id: sec-10-02-rt-kamenjak
+      public: false
       title: Rt Kamenjak
       path: chapters/10-medulin-und-kap-kamenjak/sections/02-rt-kamenjak.md
     - id: sec-10-03-medulinski-zaljev
+      public: false
       title: Medulinski zaljev
       path: chapters/10-medulin-und-kap-kamenjak/sections/03-medulinski-zaljev.md
     - id: sec-10-04-rt-marlera
+      public: false
       title: Rt Marlera
       path: chapters/10-medulin-und-kap-kamenjak/sections/04-rt-marlera.md
 style:
