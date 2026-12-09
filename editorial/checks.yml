@@ -602,11 +602,26 @@ checks:
 - id: pr-027
   kind: structure
   scope:
-  - ch-04-piran-und-portoroz
+  - ch-03-koper-und-izola
   date: '2026-12-09'
   result: passed
   time: '10:48'
-  commit: 21725928d1420cbb4dca4eda42d8546f07e1f262
+  commit: 9d2a3e31e3ff29f31c36d1727c2ca817918f49e2
+  digests:
+    sec-03-01-koperski-zaliv: sha256:74e2718e56b83777
+    sec-03-02-koper: sha256:a4d9438e7c30beeb
+    sec-03-03-izola: sha256:77ecc8d63ab29c72
+    sec-03-04-anlaufen-sloweniens: sha256:1b20e9fdd0117d68
+  report: editorial/kapitel-03-strukturlektorat-2026-12-09-nachpruefung.md
+  notes: 0
+- id: pr-028
+  kind: structure
+  scope:
+  - ch-04-piran-und-portoroz
+  date: '2026-12-09'
+  result: passed
+  time: '10:50'
+  commit: '2172592'
   digests:
     sec-04-01-piranski-zaliv: sha256:06d2db7e89a6c12c
     sec-04-02-piran: sha256:9f23d1729675edc9

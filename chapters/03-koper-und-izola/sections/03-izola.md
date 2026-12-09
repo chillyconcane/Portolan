@@ -13,18 +13,28 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Lage und Nutzung des kleinen Hafens von Izola.
+Der Leser findet den Hafen von Izola, erkennt seine Einfahrt an den Feuern und weiß, dass dort die Marina Izola liegt.
 
 ## Kurzbeschreibung
 
-Lage und Nutzung des kleinen Hafens von Izola.
+Izola: Lage, Hafen an der Westseite, Feuer, Marina Izola.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Belege: Pub. 131 (2025) Abschn. 20.18, S. 473 (Lage, Hafen an der Westseite mit zwei Molen, Nutzung); Pub. 113 (Nov. 2025) Nr. 11836, 11840, 11844 (Rt Petelin, Nord- und Südmole). Lage der Marina Izola: OpenStreetMap way/536531514 (story/places.yml, pl-marina-izola), Punkt vor der Einfahrt bei den Molenfeuern der Pub. 113.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Keine eindeutige Quellzuordnung in Pub. 131/132 gefunden; Abschnitt ist allgemein oder stützt sich auf andere Quellen. Keine Freigabe.
+Marina Izola: Kapazität, Grenzmaße, Kanal und Schwellhinweis aus der Erstrecherche (Stand vor 2026); Betreiberseite marinaizola.com aus der Cloud gesperrt (Nachlauf, #1076). Ob neben der Marina weitere öffentliche Plätze im Hafen bestehen, ist offen.
+
+Überarbeitung 09.12.2026 nach Strukturlektorat (editorial/kapitel-03-strukturlektorat-2026-12-09.md): Verhältnis Hafen und Marina geklärt, Feuer ergänzt, Marina Izola aus 3.4 hierher (b-001, b-002).
 
 ## Manuskript
 
-Izola (italienisch Isola, 45°32'N, 13°39'E) liegt im Südwestteil der Bucht und füllt eine kleine Halbinsel ganz aus. An ihrer Westseite liegt ein kleiner, von zwei Molen geschützter Hafen, der Yachten, Fischern und Passagierschiffen vorbehalten ist.
+Izola (italienisch Isola, 45°32'N, 13°39'E) liegt im Südwestteil der Bucht und füllt eine kleine Halbinsel ganz aus. An ihrer Westseite liegt ein von zwei Molen geschützter Hafen, der Yachten, Fischern und Passagierschiffen vorbehalten ist. In diesem Hafen liegt die Marina Izola; ob es daneben öffentliche Plätze für Gäste gibt, ist nicht aktuell bestätigt.
+
+### Izola – Feuer
+
+Rt Petelin trägt Fl 5s, 7 m, 6 sm. An der Einfahrt zeigt die Nordmole Fl R 3s, 6 m, 3 sm, die Südmole Fl(2)R 10s, 6 m, 3 sm. Das Feuer der Nordmole ist bei starkem Nordost unzuverlässig (Stand November 2025).
+
+### Marina Izola
+
+- Marina Izola, die größte Marina Sloweniens: rund 700 Plätze bis 30 m, Tiefgang bis 4,5 m, UKW 17; bei starkem Nordwind Schwell an den äußeren Plätzen (Angaben aus früherer Recherche, nicht aktuell beim Betreiber bestätigt).
