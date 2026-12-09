@@ -90,67 +90,85 @@ structure:
     path: matter/vorwort.md
   chapters:
   - id: ch-02-wind-und-wetter
+    public: true
     title: Wind und Wetter
     path: chapters/02-wind-und-wetter
     status: ready_for_approval
     sections:
     - id: sec-02-01-bora
+      public: false
       title: Bora an beiden Küsten
       path: chapters/02-wind-und-wetter/sections/01-bora.md
     - id: sec-02-02-weitere-winde-und-gewitter
+      public: false
       title: Scirocco (Jugo)
       path: chapters/02-wind-und-wetter/sections/02-weitere-winde-und-gewitter.md
     - id: sec-02-03-maestral
+      public: false
       title: Maestral
       path: chapters/02-wind-und-wetter/sections/03-maestral.md
     - id: sec-02-04-gewitter
+      public: false
       title: Gewitter
       path: chapters/02-wind-und-wetter/sections/04-gewitter.md
   - id: ch-03-stroemung-und-wasserstand
+    public: true
     title: Strömung und Wasserstand
     path: chapters/03-stroemung-und-wasserstand
     status: ready_for_approval
     sections:
     - id: sec-03-01-kuestenstroeme
+      public: false
       title: Küstenströme und regionale Unterschiede
       path: chapters/03-stroemung-und-wasserstand/sections/01-kuestenstroeme.md
     - id: sec-03-02-gezeiten-wind-und-einfahrten
+      public: false
       title: Gezeiten, Windstau und Einfahrten
       path: chapters/03-stroemung-und-wasserstand/sections/02-gezeiten-wind-und-einfahrten.md
   - id: ch-04-navigation-und-information
+    public: true
     title: Navigation und Information
     path: chapters/04-navigation-und-information
     status: ready_for_approval
     sections:
     - id: sec-04-01-seekarten-und-seefahrtsnachrichten
+      public: false
       title: Seekarten und Nachrichten für Seefahrer
       path: chapters/04-navigation-und-information/sections/01-seekarten-und-seefahrtsnachrichten.md
     - id: sec-04-02-wetterdienste-und-vts
+      public: false
       title: Wetterdienste und Verkehrsdienste
       path: chapters/04-navigation-und-information/sections/02-wetterdienste-und-vts.md
     - id: sec-04-03-offline-und-online
+      public: false
       title: Offline und Online
       path: chapters/04-navigation-und-information/sections/03-offline-und-online.md
   - id: ch-05-gefahren-und-schutzgebiete
+    public: true
     title: Gefahren und Schutzgebiete
     path: chapters/05-gefahren-und-schutzgebiete
     status: ready_for_approval
     sections:
     - id: sec-05-01-gefahren-und-aktuelle-warnungen
+      public: false
       title: Gefahren und aktuelle Warnungen
       path: chapters/05-gefahren-und-schutzgebiete/sections/01-gefahren-und-aktuelle-warnungen.md
     - id: sec-05-02-schutzgebiete-verkehrstrennungsgebiete
+      public: false
       title: Schutzgebiete/Verkehrstrennungsgebiete
       path: chapters/05-gefahren-und-schutzgebiete/sections/02-schutzgebiete-verkehrstrennungsgebiete.md
   - id: ch-06-laender-und-formalitaeten
+    public: true
     title: Länder und Formalitäten
     path: chapters/06-laender-und-formalitaeten
     status: in_progress
     sections:
     - id: sec-06-01-laenderbezogener-abgleich
+      public: false
       title: Einreise, Dokumente und örtliche Regeln
       path: chapters/06-laender-und-formalitaeten/sections/01-laenderbezogener-abgleich.md
 public:
+  show: true
   site: true
   search: true
   feedback: 'off'
