@@ -1183,7 +1183,7 @@ checks:
   report: editorial/kapitel-10-schlusskorrektur-2026-12-09.md
   note: Schlusskorrektur Kapitel 10 (10.1 bis 10.4), unabhängiger Durchgang; keine Textänderung, b-001 und b-002 an den Faktenabgleich
   notes: 2
-- id: pr-131
+- id: pr-132
   kind: proofreading
   scope:
   - sec-07-02-luka-rovinj
