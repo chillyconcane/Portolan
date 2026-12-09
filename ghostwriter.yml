@@ -81,46 +81,57 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-ventimiglia-und-bordighera
+    public: true
     title: Ventimiglia und Bordighera
     path: chapters/01-ventimiglia-und-bordighera
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Ventimiglia, Mortola und Bordighera
       path: chapters/01-ventimiglia-und-bordighera/sections/01-ueberblick.md
   - id: ch-02-sanremo
+    public: true
     title: Sanremo
     path: chapters/02-sanremo
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Sanremo und die Reeden
       path: chapters/02-sanremo/sections/01-ueberblick.md
   - id: ch-03-imperia
+    public: true
     title: Imperia
     path: chapters/03-imperia
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Porto Maurizio und Oneglia
       path: chapters/03-imperia/sections/01-ueberblick.md
   - id: ch-04-alassio-loano-und-finale-ligure
+    public: true
     title: Alassio, Loano und Finale Ligure
     path: chapters/04-alassio-loano-und-finale-ligure
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Alassio, Loano und Finale Ligure
       path: chapters/04-alassio-loano-und-finale-ligure/sections/01-ueberblick.md
   - id: ch-05-savona-und-varazze
+    public: true
     title: Savona und Varazze
     path: chapters/05-savona-und-varazze
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Savona, Vado und Varazze
       path: chapters/05-savona-und-varazze/sections/01-ueberblick.md
     - id: sec-05-02-ergaenzende-amtliche-einordnung
+      public: false
       title: Ergänzende amtliche Einordnung
       path: chapters/05-savona-und-varazze/sections/02-ergaenzende-amtliche-einordnung.md
 public:
