@@ -20,14 +20,14 @@ Der INITIAL-Issue führt die Punkte des Nachlaufs als eigene Aufgabengruppe `###
 
 ## Danach: Nacharbeit
 
-Nach der Initialisierung folgt je Band die Nacharbeit, dann erst die Veröffentlichung. Die Lektorate (Struktur, Sprache, Schlusskorrektur) gehören nicht in den INITIAL-Issue, sondern in den Issue „NACHARBEIT Band N – Name“: je Abschnitt drei Checkboxen „bestanden“. Jedes Lektorat ist ein gezielter Prüfauftrag in einem eigenen Thread nach `docs/LEKTORAT.md`, Reihenfolge Struktur, Sprache, Schlusskorrektur, frühestens wenn der Abschnitt im INITIAL-Issue erledigt ist. `validate` und LanguageTool ersetzen kein Lektorat.
+Nach der Initialisierung folgt je Band die Nacharbeit, dann erst die Veröffentlichung. Die Lektorate (Struktur, Sprache, Schlusskorrektur) gehören nicht in den INITIAL-Issue, sondern in den Issue „NACHARBEIT Band N – Name“: je Abschnitt drei Checkboxen „bestanden“. Jedes Lektorat ist ein gezielter Prüfauftrag in einem eigenen Thread nach `docs/LEKTORAT.md`, Reihenfolge Struktur, Sprache, Schlusskorrektur, frühestens wenn der Abschnitt im INITIAL-Issue erledigt ist. `validate` und LanguageTool ersetzen kein Lektorat. Das Strukturlektorat prüft je Abschnitt auch die Ausführlichkeit (Revierübersichten, Abschnitt 8, „Ausführlichkeit je Abschnitt“); die Zeile „Ausführlichkeit (Vorprüfung)“ im Prüfbericht gibt die Hinweise dazu.
 
 ## Buchtext
 
 - Das Revier direkt beschreiben. Keine Quellenreferate („laut Handbuch“, „die Vorlage beschreibt“). Eigene Formulierung, kein übernommener Wortlaut.
 - Sachliches Präsens, korrekte nautische Fachsprache. Keine Werbung, Anekdoten, Dramatisierung, belehrenden Schlussabsätze. KI-typische Muster meiden (`templates/qa/ki-muster.yml`).
 - BRZ beim ersten Auftreten als „BRZ (Bruttoraumzahl)“.
-- Nichts erfinden, kein Schema mit Fülltext füllen. Unsicherheiten bleiben im Lesetext; „Angaben ohne Gewähr“ schließt keine Lücke.
+- Den Abschnitt so weit ausarbeiten, wie die Quellen tragen; eine Zeile mit Platzzahl und Tiefe ist keine Ortsbeschreibung, wenn der Auszug mehr hergibt. Nichts erfinden, kein Schema mit Fülltext füllen. Unsicherheiten bleiben im Lesetext; „Angaben ohne Gewähr“ schließt keine Lücke.
 - Wiederholungen mit dem Überblicksband durch Verweis begrenzen; örtliche Warnungen bleiben am Ort.
 - Keine Bearbeitungsgeschichte, keine Assistentenkommentare im Manuskript.
 

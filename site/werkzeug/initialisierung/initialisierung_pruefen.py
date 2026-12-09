@@ -13,14 +13,17 @@ Geprüft:
   - Abschnittsstatus und Schreibfreigaben (approvals.yml)
   - Band- und Serienbeschreibung (beschreibung.py): Platzhalter, interne Begriffe, Mindestlänge; Hinweis,
     mit --pflicht-beschreibung (Stufe abschluss, initialisierter Band) Fehler
+  - Ausführlichkeit je Abschnitt (ausfuehrlichkeit.py): auffällig knappe Abschnitte und Orte, Aufzählungen,
+    mit --auszug Vergleich mit den Quellstellen des Bandauszugs; immer nur Hinweis
 Aufruf: python3 initialisierung_pruefen.py <band-checkout> [--out bericht.md] [--json]
-        [--branch buch/…] [--serien <ordner series>] [--pflicht-beschreibung]
+        [--branch buch/…] [--serien <ordner series>] [--pflicht-beschreibung] [--auszug <bandauszug>]
 Exit 0 = keine Fehler (Hinweise möglich), 1 = Fehler.
 """
 import argparse, collections, glob, json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gemeinsam as G
 import beschreibung as BE
+import ausfuehrlichkeit as AU
 import yaml
 
 POS_SATZ = "Positionsangaben dienen der räumlichen Zuordnung"
@@ -43,6 +46,7 @@ def main():
     ap.add_argument("--serien", help="Ordner series/ des Standard-Branchs (Serienbeschreibung)")
     ap.add_argument("--pflicht-beschreibung", action="store_true",
                     help="Befunde der Beschreibungen als Fehler statt Hinweis (nach der Initialisierung)")
+    ap.add_argument("--auszug", help="Bandauszug (Ordner mit abschnitte/*.md) für die Ausführlichkeit")
     a = ap.parse_args()
     b = os.path.abspath(a.band)
     fehler, hinweise, zeilen = [], [], []
@@ -138,6 +142,14 @@ def main():
         (fehler if a.pflicht_beschreibung else hinweise).extend(f"Beschreibung {x}" for x in bes)
     if a.serien and not BE.serie_zu_branch(a.serien, a.branch)[0]:
         hinweise.append("Beschreibung: Serie zum Band nicht gefunden, Serienbeschreibung nicht geprüft")
+
+    # 8. Ausführlichkeit je Abschnitt (nur Hinweis, Entscheidung im Strukturlektorat)
+    au_secs = AU.lade_band(b)
+    au = AU.pruefe(au_secs, auszug=AU.auszug_woerter(a.auszug) if a.auszug else None)
+    zeilen.append(f"| Ausführlichkeit (Vorprüfung) | {len(au)} von {len(au_secs)} Abschnitten | "
+                  f"Bandmedian {round(AU.median(x['woerter'] for x in au_secs))} Wörter"
+                  f"{'' if a.auszug else ', ohne Auszugsvergleich'}; {', '.join(x['nummer'] for x, _ in au[:12]) or '–'} |")
+    hinweise += [f"Ausführlichkeit {z}" for z in AU.zeilen(au)]
 
     words = sum(len(s["body"].split()) for s in band)
     kopf = [f"# Prüfbericht Initialisierung: {G.band_name(b)}", "",

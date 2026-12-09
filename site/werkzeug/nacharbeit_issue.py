@@ -14,7 +14,9 @@ Aufruf (im Checkout von Portolan, Buchbranch vorher holen):
   python3 site/werkzeug/nacharbeit_issue.py --branch buch/<slug> --band 3 --name Kvarner \
       --serie Adria --initial 1306 [--anlegen]
 Am Ende steht der Teil „Buch (Schlusslektorat)“ mit Prüfpunkten für das ganze Buch (Bandbeschreibung).
-Vorhandene Issues bekommen ihn mit:
+Das Strukturlektorat je Abschnitt schließt den Prüfpunkt „Ausführlichkeit“ ein (Checkbox
+„Strukturlektorat bestanden (mit Ausführlichkeit)“, Erklärung unter „So wird ein Lektorat angestoßen“).
+Vorhandene Issues bekommen beides (offene Checkboxen werden umbenannt, abgehakte bleiben) mit:
   python3 site/werkzeug/nacharbeit_issue.py --nachtragen 1628 1629 … [--dry-run]
 Ohne --anlegen wird nur der Text ausgegeben. Mit --anlegen legt `gh api` den Issue
 „NACHARBEIT Band <N> – <Name>“ an (mit --serie-im-titel „NACHARBEIT <Serie> Band <N> – <Name>“,
@@ -32,7 +34,24 @@ LEKTORAT = 'https://github.com/ploeffler/GhostWriter/blob/main/docs/LEKTORAT.md'
 # Zeile 100 der Revierregeln: Lektorate, Faktenabgleich und technische Prüfung getrennt halten.
 REGEL = ('https://github.com/chillyconcane/Portolan/blob/5369851b7bffd03f11e6f76d1a5163b64d3be685/'
          'site/PORTOLAN-REVIERUEBERSICHTEN.md?plain=1#L100')
-PRUEFARTEN = ('Strukturlektorat bestanden', 'Sprachlektorat bestanden', 'Schlusskorrektur bestanden')
+# Strukturlektorat mit Prüfpunkt Ausführlichkeit (Festlegung Peter 09.12.2026).
+STRUKTUR_ALT = 'Strukturlektorat bestanden'
+PRUEFARTEN = ('Strukturlektorat bestanden (mit Ausführlichkeit)', 'Sprachlektorat bestanden',
+              'Schlusskorrektur bestanden')
+AUSF_MARKE = 'Ausführlichkeit gehört zum Strukturlektorat'
+AUSF_PUNKT = (
+    f'- {AUSF_MARKE} (Revierübersichten, Abschnitt 8, „Ausführlichkeit je Abschnitt“, '
+    '`site/PORTOLAN-REVIERUEBERSICHTEN.md`): Ist der Abschnitt im Verhältnis zu seinem Gegenstand und zu den '
+    'verfügbaren Quellen (Pub. 131/132, List of Lights, OSM, amtliche Quellen, Bandauszug) ausreichend '
+    'ausgearbeitet, sind die für den Typ üblichen Inhalte da (Ansteuerung, Liegeplätze, Wetterschutz, '
+    'Versorgung, Gefahren, Formalitäten), oder ist er nur eine Aufzählung? Ergebnis je Abschnitt: '
+    '„ausreichend“, „strecken“ (Befund, Ergänzen ist ein eigener Schreibauftrag mit Recherche) oder „knapp, '
+    'Quellen ausgeschöpft“ (hindert das Bestehen nicht). Hinweise liefert die Zeile „Ausführlichkeit '
+    '(Vorprüfung)“ im Prüfbericht (`ausfuehrlichkeit.py`). Strecken heißt belegbare Angaben ergänzen, nie '
+    'Fülltext. Vor dem 09.12.2026 abgehakte Strukturlektorate tragen die alte Bezeichnung und enthalten '
+    'diese Prüfung noch nicht.'
+)
+AUSF_VOR = '- Vorhandene Automatik ist kein Lektorat:'
 # Schlusslektorat für das ganze Buch (Festlegung Peter 09.12.2026): Bandbeschreibung, nicht je Abschnitt.
 BUCH_KOPF = '### Buch (Schlusslektorat)'
 BUCH_PUNKTE = (
@@ -48,14 +67,30 @@ def buch_teil():
 
 
 def nachtragen(text):
-    """Buch-Teil in einen vorhandenen NACHARBEIT-Text einsetzen (vor der Fußzeile); None, wenn schon da."""
-    if BUCH_KOPF in text:
-        return None
-    teil = '\n'.join(buch_teil())
-    fuss = text.rfind('\n---\n')
-    if fuss == -1:
-        return text.rstrip('\n') + '\n\n' + teil + '\n'
-    return text[:fuss].rstrip('\n') + '\n\n' + teil + '\n' + text[fuss:]
+    """Vorhandenen NACHARBEIT-Text auf den Stand des Skripts bringen; None, wenn nichts fehlt.
+
+    - Teil „Buch (Schlusslektorat)“ vor der Fußzeile einsetzen
+    - Punkt „Ausführlichkeit“ unter „So wird ein Lektorat angestoßen“ einsetzen
+    - offene Checkboxen „Strukturlektorat bestanden“ in „… (mit Ausführlichkeit)“ umbenennen; abgehakte
+      bleiben unverändert (sie wurden ohne diesen Prüfpunkt bestanden)
+    """
+    alt = text
+    if BUCH_KOPF not in text:
+        teil = '\n'.join(buch_teil())
+        fuss = text.rfind('\n---\n')
+        if fuss == -1:
+            text = text.rstrip('\n') + '\n\n' + teil + '\n'
+        else:
+            text = text[:fuss].rstrip('\n') + '\n\n' + teil + '\n' + text[fuss:]
+    if AUSF_MARKE not in text:
+        i = text.find(AUSF_VOR)
+        if i == -1:
+            i = text.find('### Abschnitte')
+            text = text[:i] + AUSF_PUNKT + '\n\n' + text[i:] if i != -1 else text
+        else:
+            text = text[:i] + AUSF_PUNKT + '\n' + text[i:]
+    text = re.sub(rf'^(\s*- \[ \] ){re.escape(STRUKTUR_ALT)}[ \t]*$', rf'\g<1>{PRUEFARTEN[0]}', text, flags=re.M)
+    return None if text == alt else text
 
 
 def git(*args):
@@ -122,6 +157,7 @@ def body(branch, band, name, serie, initial, chapters, today):
         f'[Revierübersichten, Abschnitt 8]({REGEL}): Strukturlektorat, Sprachlektorat, Schlusskorrektur, '
         'Faktenabgleich und technische Prüfung getrennt halten; ein technischer Erfolg bestätigt keine '
         'fachliche Richtigkeit. Der Faktenabgleich gehört in den INITIAL-Issue, nicht hierher.',
+        AUSF_PUNKT,
         '- Vorhandene Automatik ist kein Lektorat: `validate` prüft nur Technik. Als Vorlauf zur '
         'Schlusskorrektur kann „Analyse im Hintergrund“ mit `language` (LanguageTool, kostenlos) für das '
         'Kapitel laufen; das Ergebnis ersetzt die Schlusskorrektur nicht.',
@@ -149,7 +185,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument('--repo', default=REPO)
     ap.add_argument('--nachtragen', nargs='+', type=int, metavar='ISSUE',
-                    help='Teil „Buch (Schlusslektorat)“ in vorhandene NACHARBEIT-Issues einsetzen')
+                    help='vorhandene NACHARBEIT-Issues nachziehen (Buch-Teil, Ausführlichkeit)')
     ap.add_argument('--dry-run', action='store_true', help='mit --nachtragen: nur anzeigen')
     ap.add_argument('--branch', help='Buchbranch, z. B. buch/test-kvarner')
     ap.add_argument('--ref', help='Git-Ref zum Lesen (Vorgabe origin/<branch>)')
