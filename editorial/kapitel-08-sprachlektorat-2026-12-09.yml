@@ -18,14 +18,14 @@ befunde:
 - id: b-002
   abschnitt: sec-08-01-brijuni
   schweregrad: gering
-  art: struktur
+  art: aufbau
   befund: Inseln Süd vor Nord, gegen die Bandrichtung.
   richtung: Mali Brijun vor Veli Brijun.
   status: erledigt
 - id: b-003
   abschnitt: sec-08-01-brijuni
   schweregrad: mittel
-  art: struktur
+  art: aufbau
   thema: nationalpark
   befund: Regel Uvala Sv. Nikola unter „Mali Brijun“ statt bei den Nationalparkregeln; Objekt vorangestellt.
   alt: Die Anlegestelle in der Uvala Sv. Nikola dürfen Yachten nach den Regeln des Nationalparks nicht anlaufen.
@@ -34,7 +34,7 @@ befunde:
 - id: b-004
   abschnitt: sec-08-01-brijuni
   schweregrad: gering
-  art: bezug
+  art: satzbau
   thema: nationalpark
   befund: Leistungen des Eintritts genannt, bevor der Eintritt eingeführt ist.
   richtung: Satz in den Hafenteil.
