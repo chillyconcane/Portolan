@@ -81,38 +81,47 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-portovenere-und-palmaria
+    public: true
     title: Portovenere und Palmaria
     path: chapters/01-portovenere-und-palmaria
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Portovenere und die Inselpassagen
       path: chapters/01-portovenere-und-palmaria/sections/01-ueberblick.md
   - id: ch-02-la-spezia-und-lerici
+    public: true
     title: La Spezia und Lerici
     path: chapters/02-la-spezia-und-lerici
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: La Spezia, Lerici und die innere Reede
       path: chapters/02-la-spezia-und-lerici/sections/01-ueberblick.md
   - id: ch-03-marina-di-carrara
+    public: true
     title: Marina di Carrara
     path: chapters/03-marina-di-carrara
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Marina di Carrara
       path: chapters/03-marina-di-carrara/sections/01-ueberblick.md
     - id: sec-03-02-ergaenzende-amtliche-einordnung
+      public: false
       title: Ergänzende amtliche Einordnung
       path: chapters/03-marina-di-carrara/sections/02-ergaenzende-amtliche-einordnung.md
   - id: ch-04-viareggio
+    public: true
     title: Viareggio
     path: chapters/04-viareggio
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Viareggio und die Sandküste
       path: chapters/04-viareggio/sections/01-ueberblick.md
 public:
