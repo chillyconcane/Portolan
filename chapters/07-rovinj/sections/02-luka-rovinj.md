@@ -25,6 +25,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.14, S. 471. Zahlen, Wind- und Funkangaben: 19 von 20 in der Quelle bestätigt; nur in anderem Quellabschnitt: 34 m. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
 
+**Nachlauf 09.12.2026 (Lotsenfrist, 500 BRZ):** Pravilnik o pomorskom peljarenju, NN 52/2025 (Art. 2, 4, 6, 7), im Browser auf narodne-novine.nn.hr direkt gelesen: Schiff = über 500 BRZ, Yacht über 1000 BRZ; Hafenlotsung spätestens 2 Stunden vorher anfordern, bei Hafen außerhalb des Sitzes der Lotsengesellschaft 24 Stunden; Küstenlotsung 24 Stunden vor Einfahrt ins Lotsgebiet; Pula als Lotsgebiet umfasst das Gebiet der Hafenkapitanerie Pula. Die 72 Stunden in Pub. 131 (2025) sind dort nicht belegt. Nicht gelesen: ob Rovinj Sitz einer Lotsengesellschaft ist. 5.2 und 6.2 (24 Stunden) stimmen mit der Verordnung überein und blieben unverändert.
+
 **Umbau nach dem Strukturlektorat (09.12.2026):** Stadthafen, ACI Marina, Lotse, Ankerverbot und Küstenansicht aus 7.3 übernommen; Funk an einer Stelle; Ansteuerung und Feuer ergänzt. Belege: Pub. 131 (2025) Abschn. 20.14, S. 471 (Bucht, Inseln, Landmarken, Tiefen, Lotsen mit 72 Stunden Voranmeldung, Übernahme dicht W von Sveta Katarina, Kanäle 10 und 16, Reeden); Pub. 113 (Nov. 2025) Nr. 11944, 11948, 11952, 11956 (Feuer). Offen für den Faktenabgleich (INITIAL #1305, b-006): räumlicher Geltungsbereich des Ankerverbots gegenüber den Reeden, aktuelle Platzzahl und Lage der ACI Marina, Lotsenkanal 12 (nur aus der früheren Fassung von 7.3).
 
 ## Manuskript
@@ -45,7 +47,7 @@ Der Turnina Vrh (107 m) mit Ruinen erhebt sich 2 sm ONO der Stadt, der Sveti Mar
 
 Von See sind Banjole und Sveta Katarina die Marken für die Ansteuerung der Bucht; das Hauptfeuer vor Rovinj steht 1,5 sm SSW von Rt Korente auf Hrid Sveti Ivan na Pučini (7.3). Im äußeren Teil der Bucht südlich von Sveta Katarina ist es 11 bis 26 m tief. Die Einfahrt in die beiden Häfen nach aktueller Seekarte und den Hafenfeuern planen.
 
-Lotsenpflichtig sind Schiffe über 500 BRZ. Die Lotsen kommen nach Anforderung 72 Stunden im Voraus aus Pula und steigen dicht westlich von Sveta Katarina über (45°05,0'N, 13°37,5'E).
+Lotsenpflichtig sind Schiffe über 500 BRZ und Yachten über 1000 BRZ (Verordnung über die Seelotsung, NN 52/2025, Art. 2). Die Lotsen kommen aus Pula und steigen dicht westlich von Sveta Katarina über (45°05,0'N, 13°37,5'E). Die Verordnung verlangt die Anforderung der Hafenlotsung spätestens 24 Stunden vorher, wenn der Hafen nicht am Sitz der Lotsengesellschaft liegt (Art. 4); Pub. 131 (2025) nennt für Rovinj 72 Stunden. Die beiden Angaben stimmen nicht überein; für die Planung ist die längere Frist die sichere, und die Lotsenstation bestätigt die Frist.
 
 ![](bild:img-02-07-rovinj-ansicht)
 
