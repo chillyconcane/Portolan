@@ -81,49 +81,61 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-kos
+    public: true
     title: Kos
     path: chapters/01-kos
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Kos-Stadt und die nördlichen Flachgründe
       path: chapters/01-kos/sections/01-ueberblick.md
     - id: sec-01-02-reeden-kefalos-und-kardamena
+      public: false
       title: Reeden, Kefalos und Kardamena
       path: chapters/01-kos/sections/02-reeden-kefalos-und-kardamena.md
   - id: ch-02-nisyros
+    public: true
     title: Nisyros
     path: chapters/02-nisyros
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Nisyros und Giali
       path: chapters/02-nisyros/sections/01-ueberblick.md
   - id: ch-03-tilos
+    public: true
     title: Tilos
     path: chapters/03-tilos
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: 'Tilos: Livadia und Agios Antonios'
       path: chapters/03-tilos/sections/01-ueberblick.md
   - id: ch-04-symi
+    public: true
     title: Symi
     path: chapters/04-symi
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: 'Symi: Hafen und Pedi'
       path: chapters/04-symi/sections/01-ueberblick.md
     - id: sec-04-02-panormitis-und-nimos
+      public: false
       title: Panormitis und Nimos
       path: chapters/04-symi/sections/02-panormitis-und-nimos.md
   - id: ch-05-chalki
+    public: true
     title: Chalki
     path: chapters/05-chalki
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Chalki und Alimia
       path: chapters/05-chalki/sections/01-ueberblick.md
 style:
