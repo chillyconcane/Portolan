@@ -66,7 +66,7 @@ befunde:
   thema: metadaten
   befund: Abschnittstabelle im Kapitel-README zeigt 2.1 bis 2.3 als revision, die Abschnitte sind seit Commit a26765e abgeschlossen (approved); vermutlich auch Kapitel 4, 5, 6 und 10.
   richtung: Tabelle auf approved setzen, ohne Öffnen der Abschnitte; bandweit beim nächsten Abschluss mitprüfen.
-  status: offen
+  status: erledigt
 - id: b-007
   abschnitt: sec-02-03-baia-di-muggia
   schweregrad: gering
@@ -74,7 +74,7 @@ befunde:
   thema: metadaten
   befund: story/places.yml – Kurztext von pl-porto-san-rocco und pl-baia-di-muggia nennt Abschnitt 2.2, behandelt sind beide in 2.3.
   richtung: Kurztexte auf 2.3 ändern, ohne Öffnen der Abschnitte.
-  status: offen
+  status: erledigt
 - id: b-008
   abschnitt: sec-02-03-baia-di-muggia
   schweregrad: gering

@@ -84,3 +84,15 @@ Ausgeführte Korrekturen: keine.
 **Bestanden mit Hinweisen** für Kapitel 2 als Einheit (Lektorat auf Kapitelebene, eingetragen als Strukturprüfung). Kein blockierender und kein wesentlicher Befund; drei mittlere (b-001, b-002, b-006) und sechs geringe. Offene Hinweise: 9.
 
 Das Ergebnis gilt nur für diese Fassung und diese Prüfart. Es ersetzt keinen Faktenabgleich: die Feuerkennungen (b-001) und die Küste an der Punta Sottile (b-002) sind gegen die Quellen zu prüfen, bevor etwas im Text steht.
+
+## 6. Umsetzung ohne Öffnen der Abschnitte (09.12.2026)
+
+Entscheidung im Projekt: jetzt nur Metadaten beheben, ohne Buchtext und ohne Öffnen der Abschnitte; alles, was den Lesetext betrifft, gebündelt nach dem Faktennachlauf.
+
+| Befund | Umsetzung |
+|---|---|
+| b-006 | Abschnittstabelle in `chapters/02-triest/README.md`: 2.1 bis 2.3 auf `approved` |
+| b-007 | `story/places.yml`: Kurztexte von pl-baia-di-muggia und pl-porto-san-rocco auf Abschnitt 2.3 |
+| b-005 (Teil) | README-Kurzbeschreibung: „Unterwasserleitung“ → „Wasserleitung Duino–Triest“. Ziel und Kurzbeschreibung von 2.1 (im abgeschlossenen Abschnitt) und `context/ch-02-triest.md` (abgeleitete Datei) bleiben bis zum Schreibauftrag. |
+
+Weiter offen: b-001 bis b-005 (Rest), b-008 (nach dem Faktennachlauf, mit Öffnen von 2.1 bis 2.3) und b-009 (bandweit). Offene Hinweise danach: 7.
