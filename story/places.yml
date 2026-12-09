@@ -539,8 +539,8 @@ places:
   name: Marina Koper
   kind: Marina
   sections:
-  - sec-03-04-anlaufen-sloweniens
-  short: Im Band als Marina im Abschnitt 3.4 behandelt.
+  - sec-03-02-koper
+  short: Im Band als Marina im Abschnitt 3.2 behandelt.
   position:
     lat: 45.55111
     lon: 13.72589
@@ -552,8 +552,8 @@ places:
   name: Marina Izola
   kind: Marina
   sections:
-  - sec-03-04-anlaufen-sloweniens
-  short: Im Band als Marina im Abschnitt 3.4 behandelt.
+  - sec-03-03-izola
+  short: Im Band als Marina im Abschnitt 3.3 behandelt.
   position:
     lat: 45.53683
     lon: 13.65213

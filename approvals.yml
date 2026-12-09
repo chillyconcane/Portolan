@@ -2468,6 +2468,62 @@ entries:
   note: content_sha256=ccad448672e995223e5fe8b08b9e9608fa11531a801aef8bc58c7bd1bcd3acaa
 - kind: section
   action: revoked
+  id: sec-03-01-koperski-zaliv
+  at: '2026-12-09T10:45:08+00:00'
+  by: ploeffler
+  commit: 5b639380009a3e5709ca629c12faaefab4a824f7
+  note: 'Strukturlektorat Kapitel 3 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-03-02-koper
+  at: '2026-12-09T10:45:08+00:00'
+  by: ploeffler
+  commit: 5b639380009a3e5709ca629c12faaefab4a824f7
+  note: 'Strukturlektorat Kapitel 3 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-03-03-izola
+  at: '2026-12-09T10:45:08+00:00'
+  by: ploeffler
+  commit: 5b639380009a3e5709ca629c12faaefab4a824f7
+  note: 'Strukturlektorat Kapitel 3 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-03-04-anlaufen-sloweniens
+  at: '2026-12-09T10:45:08+00:00'
+  by: ploeffler
+  commit: 5b639380009a3e5709ca629c12faaefab4a824f7
+  note: 'Strukturlektorat Kapitel 3 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: granted
+  id: sec-03-01-koperski-zaliv
+  at: '2026-12-09T10:47:57+00:00'
+  by: ploeffler
+  commit: 9d2a3e31e3ff29f31c36d1727c2ca817918f49e2
+  note: content_sha256=74e2718e56b83777c269558106f17c7b7c55d01b25d18c120ce25d3f2c1012d7
+- kind: section
+  action: granted
+  id: sec-03-02-koper
+  at: '2026-12-09T10:47:57+00:00'
+  by: ploeffler
+  commit: 9d2a3e31e3ff29f31c36d1727c2ca817918f49e2
+  note: content_sha256=a4d9438e7c30beeb5a97ed2e619418393bc165bd847433a6b2a0ec968a234a00
+- kind: section
+  action: granted
+  id: sec-03-03-izola
+  at: '2026-12-09T10:47:57+00:00'
+  by: ploeffler
+  commit: 9d2a3e31e3ff29f31c36d1727c2ca817918f49e2
+  note: content_sha256=77ecc8d63ab29c7211ef2bbfc41ec8980ae6e2ff9a904d869b2085909226ee34
+- kind: section
+  action: granted
+  id: sec-03-04-anlaufen-sloweniens
+  at: '2026-12-09T10:47:57+00:00'
+  by: ploeffler
+  commit: 9d2a3e31e3ff29f31c36d1727c2ca817918f49e2
+  note: content_sha256=1b20e9fdd0117d68e59e5afdc2493894adb1ed14b87fa753b50553c390c8b460
+- kind: section
+  action: revoked
   id: sec-02-01-sistiana-bis-barcola
   at: '2026-12-09T10:41:44+00:00'
   by: chat

@@ -13,44 +13,40 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Ankunft in Slowenien, Trennung von Personen- und Schiffsformalitäten, VTS, Marinas und amtliche Karten.
+Der Leser weiß, was beim Anlaufen Sloweniens über die allgemeinen Regeln des Überblicksbands hinaus gilt: Personen und Schiff, Registrierung, Koper VTS, Verfahren der Berufsschifffahrt und amtliche Seekarten.
 
 ## Kurzbeschreibung
 
-Ankunft in Slowenien, Trennung von Personen- und Schiffsformalitäten, VTS, Marinas und amtliche Karten.
+Slowenische Besonderheiten beim Anlaufen: Personen und Schiff, Registrierung, Koper VTS, Verfahren der Berufsschifffahrt, amtliche Seekarten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Belege: Pub. 131 (2025) Abschn. 20.18, S. 473 (Voranmeldung, Gefahrgut, Lotsenpflicht über 500 BRZ); Koper VTS, gov.si, abgerufen Dezember 2026 (src-web-koper-vts-2026: Teilnahme ab 300 BRZ und Sportboote ab 45 m, Meldung eine Stunde vorher, Kanäle 69, 72, 07); Slovenian Maritime Administration (src-web-govsi-maritime-2026); Seekarten und Obvestila za pomorščake nach Erstrecherche.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.18, S. 472–473. Zahlen, Wind- und Funkangaben: 1 von 6 in der Quelle bestätigt; nicht gefunden: 18 m, 30 m, 4,5 m, 3 m; 1 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+Offen (INITIAL #1305, b-004): zugelassene Grenzübergänge für Yachten und aktuelle Registrierungsregeln amtlich bestätigen.
+
+Überarbeitung 09.12.2026 nach Strukturlektorat (editorial/kapitel-03-strukturlektorat-2026-12-09.md): Variante a zu b-005 (auf slowenische Besonderheiten gekürzt, Allgemeines im Überblicksband); Marinas nach 3.2 und 3.3 (b-001); Reihenfolge für Yachten (b-004); verneinende Schlüsse, Recherchebezug und Schlussabsatz entfernt (b-007, b-008); Zwischenüberschriften gekürzt (b-011).
 
 ## Manuskript
 
-### Anlaufen Sloweniens
+Die allgemeinen Regeln zu Einreise, Zoll und Bootsdokumenten stehen im Überblicksband der Serie Adria. Dieser Abschnitt nennt, was beim Anlaufen Sloweniens dazukommt. Angaben ohne Gewähr.
 
-Für den Schiffsverkehr sind Voranmeldungen von Ankunftszeit und Tiefgang 24 Stunden vorher, bei Gefahrgut 48 Stunden vorher, und eine Lotsenpflicht über 500 BRZ (Bruttoraumzahl) beschrieben (2025). Der Geltungsbereich für die konkrete Sportyacht ist damit nicht geklärt; diese Handelsschiffsverfahren dürfen nicht pauschal auf jede Yacht übertragen werden.
+### Personen und Schiff
 
-Italien, Slowenien und Kroatien gehören zum Schengen-Raum. Bei Ankunft von außerhalb dieses Raums sind die Personenkontrolle und der zulässige Grenzübertritt gesondert zu klären. Staatsangehörigkeit und Aufenthaltsrecht gelten für jedes Crewmitglied; Flagge, Registrierung, Nutzung und Zollstatus des Schiffs sind davon getrennt zu prüfen. Ein marinafähiges Boot oder ein freier Liegeplatz belegt weder erledigte Grenzabfertigung noch einen zulässigen Zollstatus. Angaben ohne Gewähr.
+Italien, Slowenien und Kroatien gehören zum Schengen-Raum. Wer von außerhalb dieses Raums ankommt, erledigt die Personenkontrolle an einem zugelassenen Grenzübergang; welche slowenischen Häfen das derzeit für Yachten sind, ist vor der Ankunft bei der Polizei zu erfragen. Für die Einreise zählen Staatsangehörigkeit und Aufenthaltsrecht jedes Crewmitglieds. Flagge, Registrierung, Nutzung und Zollstatus des Schiffs sind eine eigene Frage. Ein freier Liegeplatz in einer Marina ersetzt weder Grenzkontrolle noch Zollklärung.
 
-### Marina Koper
+### Registrierung
 
-- Marina Koper am Rand der Altstadt: rund 75 Plätze bis 18 m, UKW 17. Die Plätze im alten Hafen südwestlich davon sind meist von Einheimischen belegt.
+- Für ausländische Sportboote ohne Registrierung ist vor der Reise zu klären, welche Eigentums-, Registrierungs- und Befähigungsnachweise Slowenien anerkennt.
 
-### Marina Izola
+### Koper VTS
 
-- Marina Izola, die größte Marina Sloweniens: rund 700 Plätze bis 30 m, Tiefgang bis 4,5 m, UKW 17; bei starkem Nordwind Schwell an den äußeren Plätzen.
+- Koper VTS überwacht die slowenischen inneren Gewässer und das Küstenmeer. Teilnahmepflichtig sind Schiffe ab 300 BRZ (Bruttoraumzahl) und Sportboote ab 45 m Länge; für kleinere Yachten ist die Teilnahme nicht vorgeschrieben. Teilnehmende Fahrzeuge nehmen eine Stunde vor Einfahrt Kontakt auf und halten während der Fahrt und vor Anker Hörwache auf UKW 69. Rufname „Koper VTS“, Arbeitskanal 69, Ausweichkanal 72, Sicherheitsinformationen auf Kanal 07; Kommunikation auf Englisch oder Slowenisch (amtliche Angaben, abgerufen Dezember 2026).
 
-### Slowenien – Funk und Verkehr
+### Verfahren der Berufsschifffahrt
 
-- Koper VTS überwacht die slowenischen inneren Gewässer und das Küstenmeer. Teilnahme ist für Schiffe ab 300 BRZ vorgeschrieben; für Sportboote nennt die amtliche Darstellung eine Länge ab 45 m. Teilnehmende Fahrzeuge nehmen eine Stunde vor Einfahrt Kontakt auf und halten während der Fahrt und vor Anker Hörwache auf UKW 69. Rufname „Koper VTS“, Arbeitskanal 69, Ausweichkanal 72, Sicherheitsinformationen auf Kanal 07; Kommunikation auf Englisch oder Slowenisch (amtliche Angaben, abgerufen Dezember 2026). Daraus folgt keine pauschale VTS-Teilnahmepflicht jeder kleinen Yacht.
+- Für Handelsschiffe sind Voranmeldungen von Ankunftszeit und Tiefgang 24 Stunden vorher, bei Gefahrgut 48 Stunden vorher, und eine Lotsenpflicht über 500 BRZ beschrieben (2025). Ob eine bestimmte Yacht darunter fällt, beantwortet die Hafenbehörde (3.2).
 
-### Slowenien – Registrierung
-
-- Für nicht registrierte ausländische Sportboote ist vor der Reise zu klären, welche Eigentums-, Registrierungs- und Befähigungsnachweise anerkannt werden. Eine pauschale Pflicht zur slowenischen Registrierung aller ausländischen Boote über 3 m ist nicht belegt; aus einer einzelnen Zurückweisung lässt sich keine allgemeine Transitregel ableiten.
-
-### Slowenien – Seekarten und Berichtigungen
+### Seekarten und Berichtigungen
 
 - Amtliche slowenische Seekarten: Koprski zaliv 01 (INT 3469), Piranski zaliv 02, Tržaški zaliv 03 und Pristanišče Koper 04; Berichtigungen erscheinen monatlich in den Obvestila za pomorščake der Seefahrtsbehörde.
-
-Die Kapazitäten und Grenzmaße der Marinas Koper und Izola sind Orientierungsangaben aus früheren Recherchen, keine aktuelle Zusage. Auch ein genannter Marina-Funkkanal ersetzt keine bestätigte Ankunftsanweisung.

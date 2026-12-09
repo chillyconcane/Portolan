@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Form und Landmarken des Koperski zaliv, Mündung der Rižana und Untiefe vor Rt Debeli. Koper, Stadt- und Handelshafen, Ankerreeden der Berufsschifffahrt und Fischereihindernisse. Lage und Nutzung des kleinen Hafens von Izola. Ankunft in Slowenien, Trennung von Personen- und Schiffsformalitäten, VTS, Marinas und amtliche Karten.
+Bucht von Koper mit Landmarken und Untiefe vor Rt Debeli; Koper und Izola mit Ansteuerung, Feuern und Marinas; slowenische Besonderheiten beim Anlaufen: Personen und Schiff, Koper VTS, amtliche Seekarten.
 
 ## Ziel des Kapitels
 
-Form und Landmarken des Koperski zaliv, Mündung der Rižana und Untiefe vor Rt Debeli. Koper, Stadt- und Handelshafen, Ankerreeden der Berufsschifffahrt und Fischereihindernisse. Lage und Nutzung des kleinen Hafens von Izola. Ankunft in Slowenien, Trennung von Personen- und Schiffsformalitäten, VTS, Marinas und amtliche Karten.
+Der Leser läuft die beiden slowenischen Häfen der Bucht von Koper mit einer Yacht an: Er erkennt Bucht und Einfahrten, weiß, wo er liegen kann, und kennt die slowenischen Regeln, die dabei über den Überblicksband hinaus gelten.
 
 ## Abschnitte
 
