@@ -46,7 +46,7 @@ Capo Sant’Elia liegt am Kopf des Golfs und wirkt von Osten gesehen wie eine In
 
 Wegen Steinschlaggefahr ist es verboten, sich der Küste am Kap dicht zu nähern.
 
-Nordöstlich des Kaps, am Beginn des langen Poetto-Strandes, liegt der kleine Hafen Marina Piccola. Die Molenköpfe zeigen Fl R 5s und Fl G 5s, je 6 m hoch mit 1 sm Tragweite (Stand 2025). Liegeplätze, Tiefen und Gastbetrieb sind für diesen Stand nicht durch Betreiberangaben belegt.
+Nordöstlich des Kaps, am Beginn des langen Poetto-Strandes, liegt der kleine Hafen Marina Piccola. Die Molenköpfe zeigen Fl R 5s und Fl G 5s, je 6 m hoch mit 1 sm Tragweite (Stand 2025). Die Stadt Cagliari nennt rund 350 Liegeplätze, auch für Fischerboote; Betreiber ist Motomar Sarda (Tel. +39 070 605 1940). Tiefen und Gastbetrieb sind für diesen Stand nicht belegt, vorher beim Betreiber nachfragen.
 
 ### Cagliari
 
@@ -62,7 +62,7 @@ Den Hafen schützen der Nuovo Molo di Levante gegen Süd und der rund 1 sm lange
 
 Die Feuer an der Einfahrt (Stand 2025): Kopf des westlichen Wellenbrechers Fl R 3s, Kopf des östlichen Wellenbrechers Fl G 3s, beide Feuerhöhe 13 m und Tragweite 9 sm. Am Feuer auf dem Kopf des Nuovo Molo di Levante steht eine Radarbake (Racon). Vor der Einfahrt bezeichnet ein Feuer mit Fl(2+1) G 5s die Ansteuerung. Die Hafenfeuer sind vor den hellen Neonlichtern der Stadt schwer zu unterscheiden.
 
-Im östlichen Hafenteil tragen die Mole Su Siccu (Fl G 3s) und der Pontile Sant’Elmo (Fl Y 5s) eigene Feuer (Stand 2025). Betreiber, Gastplätze, Tiefen, Funkkanäle und Versorgung der Yachtliegeplätze in Cagliari sind für diesen Stand nicht aus Betreiber- oder Behördenquellen belegt und deshalb hier nicht angegeben.
+Im östlichen Hafenteil tragen die Mole Su Siccu (Fl G 3s) und der Pontile Sant’Elmo (Fl Y 5s) eigene Feuer (Stand 2025). Zwei Yachthäfen liegen im östlichen Hafenteil. Die Marina di Bonaria in der Darsena Su Siccu, gegenüber dem Santuario di Bonaria zwischen Nuovo Bacino di Levante und Darsena del Sale, hat 302 Liegeplätze mit Wasser und Strom, Slip, festem Kran bis 2,5 t und Werkstätten (Tel. +39 070 370 380). Im Hafenbereich sind Ankern und Fischen verboten, die Höchstgeschwindigkeit beträgt 3 kn, zwischen großen Handelsschiffen ist mit Verkehr zu rechnen. Treibstoff gibt es nur innerhalb des Hafens von Cagliari. Die Marina di Sant'Elmo liegt an der Calata dei Mercedari zwischen Darsena del Sale und Nuovo Molo di Levante, mit vier schwimmenden Stegen und einer Kaimauer, etwa 300 Plätzen, umzäunt und videoüberwacht; Club House mit Duschen und Waschmaschine, Werftgelände für Boote bis 30 t (Tel. +39 070 344 169). Angaben der Stadt Cagliari (Stand der Seiten 2026). Gastplätze, Tiefen und Funkkanäle sind nicht belegt; beide Betreiber vor der Ansteuerung anrufen.
 
 #### Porto Canale und funktionale Hafenbereiche
 

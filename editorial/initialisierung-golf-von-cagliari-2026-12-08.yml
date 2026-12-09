@@ -18,7 +18,10 @@ befunde:
   schweregrad: wesentlich
   befund: 'Yachtliegeplätze Cagliari (Su Siccu, Sant''Elmo, Marina Piccola): Betreiber, Gastplätze, Tiefen, Funk und Versorgung
     nicht belegt; Betreiberseiten aus der Cloud gesperrt. Meldepflicht an VTS-Punkten P und Y für Sportboote ungeklärt.'
-  richtung: 'Nachlauf: Betreiberseiten und Hafenordnung der Capitaneria Cagliari; Ergebnis in 1.1 einarbeiten.'
+  richtung: 'Nachlauf: Betreiberseiten und Hafenordnung der Capitaneria Cagliari; Ergebnis in 1.1 einarbeiten. Nachlauf 09.12.2026: Seiten
+    der Stadt Cagliari (cagliariturismo.comune.cagliari.it) zu Su Siccu, Sant''Elmo und Marina Piccola gelesen und in 1.1 eingearbeitet
+    (Plätze, Ausstattung, Telefon, 3 kn und Ankerverbot im Hafen). Offen: Gastplätze, Tiefen, Funk, VTS-Meldepflicht Sportboote (Ordinanze
+    Capitaneria Cagliari, Datenbank aus der Cloud gesperrt).'
   status: offen
 - id: b-003
   abschnitt: sec-01-01-ueberblick
