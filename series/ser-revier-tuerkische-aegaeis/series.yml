@@ -1,7 +1,7 @@
 id: ser-revier-tuerkische-aegaeis
 title: Türkische Ägäis
 kind: standalone
-description: Revierführer für die türkische Ägäisküste in sieben Revierbänden, von Datça und Bodrum über Kuşadası und İzmir bis zu den Dardanellen.
+description: Revierführer für die türkische Ägäisküste in sieben Revierbänden, von Datça und Bodrum über Kuşadası und İzmir bis zu den Dardanellen. Der letzte Band enthält die Dardanellen mit Çanakkale, Lapseki und Gelibolu; das Marmarameer ist eine eigene Serie. Die Ostseite der Bozburun-Halbinsel mit Marmaris steht in der Serie Lykien und Zypern.
 volumes:
 - buch/revier-tuerkische-aegaeis-grundlagen
 - buch/revier-tuerkische-aegaeis-bozburun-halbinsel-und-datca
