@@ -10,6 +10,8 @@ name: "Initialisierung: mechanische Schritte (ohne KI)"
 #   bericht      nur lesen: Freigabestand und Prüfbericht je Band (Zusammenfassung und Artefakt).
 #   vorbereiten  vor dem Buchtext: alle abgeschlossenen Abschnitte öffnen (approvals.yml, Abschnittskopf,
 #                Grund „Initialisierung, INITIAL-Issue #N“), Prüfbericht, Entwurfs-PR gegen den Buchbranch.
+#   (alle Stufen: der Prüfbericht prüft auch Band- und Serienbeschreibung, beschreibung.py; Befunde sind
+#    Hinweise, in Stufe abschluss und bei initialisiertem Band Fehler)
 #   abschluss    nach dem Buchtext: Belege aus den Recherche-Notizen (sources/belege.yml), Liste der
 #                Quellen ohne Bezug (nur Vorschlag, nichts gelöscht), Prüfbericht; Commit auf den
 #                Arbeitsbranch (Eingabe, sonst ghostwriter/init-<slug>) und Entwurfs-PR, falls keiner offen ist.
@@ -78,6 +80,7 @@ jobs:
       BOOK: ${{ matrix.band.branch }}
       SLUG: ${{ matrix.band.slug }}
       INITIAL: ${{ matrix.band.initial }}
+      INIT: ${{ matrix.band.init }}
       STUFE: ${{ inputs.stufe }}
       W: ${{ github.workspace }}/prog/site/werkzeug/initialisierung
       B: ${{ github.workspace }}/band
@@ -86,7 +89,9 @@ jobs:
         uses: actions/checkout@v4
         with:
           path: prog
-          sparse-checkout: site/werkzeug
+          sparse-checkout: |
+            site/werkzeug
+            series
 
       - name: Arbeitsbranch bestimmen
         id: work
@@ -137,7 +142,10 @@ jobs:
               schritt "Quellen ohne Bezug (nur Vorschlag)" "$W/quellen_eintrag.py" "$B" --aufraeumen
               ;;
           esac
-          python3 "$W/initialisierung_pruefen.py" "$B" --out "$RUNNER_TEMP/pruefbericht.md" >/dev/null 2>&1 || true
+          # Beschreibung: vor der Initialisierung Hinweis, in Stufe abschluss oder bei initialisiertem Band Pflicht
+          pflicht=(); if [ "$STUFE" = "abschluss" ] || [ "$INIT" = "true" ]; then pflicht=(--pflicht-beschreibung); fi
+          python3 "$W/initialisierung_pruefen.py" "$B" --out "$RUNNER_TEMP/pruefbericht.md" \
+            --branch "$BOOK" --serien "${{ github.workspace }}/prog/series" "${pflicht[@]}" >/dev/null 2>&1 || true
           sed -i "s#\`$B\`#\`$BOOK\`#" "$RUNNER_TEMP/pruefbericht.md"
           echo "- **Prüfbericht:** $(grep -m1 '^\*\*Ergebnis' "$RUNNER_TEMP/pruefbericht.md" | sed 's/\*\*Ergebnis:\*\* //')" | tee -a "$log"
           {

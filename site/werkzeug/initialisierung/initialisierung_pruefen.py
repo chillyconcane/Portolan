@@ -11,12 +11,16 @@ Geprüft:
   - Ortsregister: Orte ohne Position, ohne Abschnitt, Abschnitte ohne Ort; ###-Überschriften ohne Ortszuordnung
   - Pflichtsatz zu Positionsangaben im Vorwort, Vermerk „Redaktionsstand“
   - Abschnittsstatus und Schreibfreigaben (approvals.yml)
+  - Band- und Serienbeschreibung (beschreibung.py): Platzhalter, interne Begriffe, Mindestlänge; Hinweis,
+    mit --pflicht-beschreibung (Stufe abschluss, initialisierter Band) Fehler
 Aufruf: python3 initialisierung_pruefen.py <band-checkout> [--out bericht.md] [--json]
+        [--branch buch/…] [--serien <ordner series>] [--pflicht-beschreibung]
 Exit 0 = keine Fehler (Hinweise möglich), 1 = Fehler.
 """
 import argparse, collections, glob, json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gemeinsam as G
+import beschreibung as BE
 import yaml
 
 POS_SATZ = "Positionsangaben dienen der räumlichen Zuordnung"
@@ -35,6 +39,10 @@ def run(cmd, cwd):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("band"); ap.add_argument("--out"); ap.add_argument("--json", action="store_true")
+    ap.add_argument("--branch", help="Buchbranch, um die Serie in --serien zu finden")
+    ap.add_argument("--serien", help="Ordner series/ des Standard-Branchs (Serienbeschreibung)")
+    ap.add_argument("--pflicht-beschreibung", action="store_true",
+                    help="Befunde der Beschreibungen als Fehler statt Hinweis (nach der Initialisierung)")
     a = ap.parse_args()
     b = os.path.abspath(a.band)
     fehler, hinweise, zeilen = [], [], []
@@ -121,6 +129,15 @@ def main():
     # 6. Status und Freigaben
     st = collections.Counter(str(s["status"]) for s in band)
     zeilen.append(f"| Abschnittsstatus | {len(band)} Abschnitte | {', '.join(f'{k} {v}' for k, v in st.items())} |")
+
+    # 7. Band- und Serienbeschreibung
+    bes = BE.zeilen(BE.pruefe_band(b, a.branch, a.serien))
+    zeilen.append(f"| Beschreibung ({'Pflicht' if a.pflicht_beschreibung else 'vor Initialisierung'}) | "
+                  f"{len(bes)} Befunde | {'; '.join(bes)[:300] or '–'} |")
+    if bes:
+        (fehler if a.pflicht_beschreibung else hinweise).extend(f"Beschreibung {x}" for x in bes)
+    if a.serien and not BE.serie_zu_branch(a.serien, a.branch)[0]:
+        hinweise.append("Beschreibung: Serie zum Band nicht gefunden, Serienbeschreibung nicht geprüft")
 
     words = sum(len(s["body"].split()) for s in band)
     kopf = [f"# Prüfbericht Initialisierung: {G.band_name(b)}", "",

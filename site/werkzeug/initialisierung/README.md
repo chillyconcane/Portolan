@@ -10,7 +10,8 @@ auf GitHub ausführen kann. Ändert sich ein Skript im Projektordner, die Kopie 
 | `freigabe.py` | Abschnitte öffnen (`oeffnen alle --grund …`), Stand (`status`); Schließen nur mit Peters Freigabe |
 | `belege.py` | Belege aus den Recherche-Notizen nach `sources/belege.yml` |
 | `quellen_eintrag.py` | hier nur `--aufraeumen`: Quellen ohne Bezug auflisten (die Standardquellen-Funktion braucht den Projektordner) |
-| `initialisierung_pruefen.py` | Prüfbericht (Projektprüfung, Quellen, Positionen, Ortsverweise, KI-Muster, Reste, Ortsregister, Status) |
+| `initialisierung_pruefen.py` | Prüfbericht (Projektprüfung, Quellen, Positionen, Ortsverweise, KI-Muster, Reste, Ortsregister, Status, Beschreibung; `--pflicht-beschreibung` in Stufe abschluss und bei initialisiertem Band) |
+| `beschreibung.py` | Band- und Serienbeschreibung prüfen (Platzhalter, interne Begriffe, Mindestlänge 300/500); vom Prüfbericht benutzt, allein mit `--git <checkout>` Übersicht über alle Buchbranches |
 | `befund.py` | Befundliste `editorial/<name>.yml` (vom Workflow nicht benutzt, für Threads) |
 | `gemeinsam.py` | gemeinsame Hilfen; die Funktionen für Quellextrakte werden hier nicht aufgerufen |
 
