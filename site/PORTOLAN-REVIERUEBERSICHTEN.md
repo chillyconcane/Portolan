@@ -104,6 +104,21 @@ Die Einreiseübersicht beantwortet für jede direkte Fahrt vom Abfahrtsland ins 
 - Schreibgenehmigung, positives Prüfergebnis, Abschnitts- und Kapitelfreigabe, Übernahme und Veröffentlichung sind getrennte Schritte. Keinen davon aus einem anderen ableiten.
 - Änderungspakete zur erstmaligen Ausarbeitung dieser Überblicksbände als „Initialisierungs-PR“ kennzeichnen. Titel und Beschreibung nennen den tatsächlichen Stand und verbleibende Hindernisse.
 
+### Ausführlichkeit je Abschnitt (Teil des Strukturlektorats)
+
+Festlegung Peter 09.12.2026: Das Strukturlektorat prüft je Abschnitt auch, ob der Text ausführlich genug ist. Viele Abschnitte sind knapp, weil die erste Quelle wenig hergab. Das gilt für alle Bände der Bibliothek, Überblicks- wie Küstenbände.
+
+- **Frage:** Ist der Abschnitt im Verhältnis zu seinem Gegenstand (Hafen, Marina, Ankerplatz, Küstenstrecke, Revierteil, Sachthema) und zum verfügbaren Quellenmaterial ausreichend ausgearbeitet? Maßstab sind die Quellen, nicht eine Wortzahl: NGA Pub. 131 und 132, List of Lights, OSM, amtliche Quellen (Hafenbehörden, Hydrographie, Betreiber), dazu der Bandauszug des Abschnitts.
+- **Übliche Inhalte je Typ**, soweit zutreffend und belegbar (Einzelheiten: Kurzregel, „Fakten je Ort“):
+  - Hafen und Marina: Lage, Ansteuerung mit Seezeichen und Gefahren, Liegeplätze mit Tiefen, Wetterschutz (welche Winde, Schwell), Versorgung, Zuständigkeit und Formalitäten (Hafenbehörde, Port of Entry), Funk und Kontakte mit Stand.
+  - Ankerplatz und Bucht: Lage, Ansteuerung und Gefahren, Tiefe und Grund, Schutz nach Windrichtung, Einschränkungen (Schutzgebiet, Ankerverbot, Gebühren), Landgang nur wenn belegt.
+  - Küstenstrecke und Revierteil: Küstenverlauf, Landmarken und Feuer, Gefahren und Abstände, örtlicher Wind und Strom, Ausweich- und Schutzhäfen.
+  - Sachthema im Überblicksband: das Grundgerüst aus Abschnitt 2, mit der praktischen Bedeutung für die Törnplanung.
+- **Keine bloße Aufzählung:** Ein Ort, der nur aus einer Zeile mit Platzzahl und Tiefe besteht, ist nicht ausgearbeitet, wenn die Quellen mehr hergeben. Listen bleiben richtig für Feuer, Kennungen, Funk und Kontakte.
+- **Strecken heißt belegbare Angaben ergänzen.** Nichts erfinden, kein Schema mit Fülltext füllen, keine allgemeinen Revierweisheiten am Ort wiederholen. Gibt keine verfügbare Quelle mehr her, bleibt der Abschnitt knapp.
+- **Ergebnis je Abschnitt** im Lektoratsbericht: „ausreichend“, „strecken“ (mit den Inhalten, die fehlen, und den Quellen, die sie vermutlich belegen) oder „knapp, Quellen ausgeschöpft“ (mit den geprüften Quellen). „Strecken“ ist ein Befund; das Ergänzen ist ein eigener Schreibauftrag mit Recherche. „Knapp, Quellen ausgeschöpft“ hindert das Bestehen nicht.
+- **Vorprüfung ohne KI:** Der Prüfbericht der Initialisierung hat die Zeile „Ausführlichkeit (Vorprüfung)“ (`site/werkzeug/initialisierung/ausfuehrlichkeit.py`). Sie meldet Abschnitte unter 50 % des Bandmedians, Orte (`###`) unter 25 Wörtern, Orte und Abschnitte, die zu mehr als 70 % aus Aufzählung bestehen, und mit Bandauszug Abschnitte, deren Quellstellen mindestens dreimal so lang sind wie der Text. Mit `--git` vergleicht sie zusätzlich mit dem Median der Serie. Die Meldungen sind Hinweise, keine Fehler; das Strukturlektorat beginnt mit ihnen, entscheidet aber selbst.
+
 ## 9. Anwendung
 
 - Diese gemeinsamen Regeln werden durch revierbezogene Buchprofile ergänzt. Abweichungen und zusätzliche Anforderungen ausdrücklich festhalten.
