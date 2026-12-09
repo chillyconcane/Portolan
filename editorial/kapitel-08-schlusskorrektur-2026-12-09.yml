@@ -1,0 +1,11 @@
+bericht: editorial/kapitel-08-schlusskorrektur-2026-12-09.md
+befunde:
+- id: b-001
+  abschnitt: sec-08-01-brijuni
+  absatz: 4
+  schweregrad: gering
+  art: satzbau
+  befund: „erfragt man“ im Nationalparkteil; Handlungshinweise stehen sonst im Infinitiv.
+  alt: Die Lage der Ankerzone erfragt man vor der Anreise beim Nationalpark oder über UKW-Kanal 9.
+  neu: Die Lage der Ankerzone vor der Anreise beim Nationalpark oder über UKW-Kanal 9 erfragen.
+  status: erledigt
