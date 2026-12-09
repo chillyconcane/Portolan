@@ -81,149 +81,193 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-zum-gebrauch-des-buchs
+    public: true
     title: Zum Gebrauch des Buchs
     path: chapters/01-zum-gebrauch-des-buchs
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md
     - id: sec-01-02-grundlage-und-stand
+      public: false
       title: Grundlage und Stand
       path: chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md
     - id: sec-01-03-namen-masse-und-richtungen
+      public: false
       title: Namen, Maße und Richtungen
       path: chapters/01-zum-gebrauch-des-buchs/sections/03-namen-masse-und-richtungen.md
   - id: ch-02-meltemi
+    public: true
     title: Meltemi
     path: chapters/02-meltemi
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/02-meltemi/sections/01-ueberblick.md
     - id: sec-02-02-zeit-und-richtung
+      public: false
       title: Zeit und Richtung
       path: chapters/02-meltemi/sections/02-zeit-und-richtung.md
     - id: sec-02-03-duesen-zwischen-den-inseln
+      public: false
       title: Düsen zwischen den Inseln
       path: chapters/02-meltemi/sections/03-duesen-zwischen-den-inseln.md
     - id: sec-02-04-fallboeen-unter-hohen-inseln
+      public: false
       title: Fallböen unter hohen Inseln
       path: chapters/02-meltemi/sections/04-fallboeen-unter-hohen-inseln.md
     - id: sec-02-05-planung-mit-dem-meltemi
+      public: false
       title: Planung mit dem Meltemi
       path: chapters/02-meltemi/sections/05-planung-mit-dem-meltemi.md
   - id: ch-03-weitere-winde-gewitter-und-winterstuerme
+    public: true
     title: Weitere Winde, Gewitter und Winterstürme
     path: chapters/03-weitere-winde-gewitter-und-winterstuerme
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/03-weitere-winde-gewitter-und-winterstuerme/sections/01-ueberblick.md
     - id: sec-03-02-suedwind-und-scirocco
+      public: false
       title: Südwind und Scirocco
       path: chapters/03-weitere-winde-gewitter-und-winterstuerme/sections/02-suedwind-und-scirocco.md
     - id: sec-03-03-winterstuerme
+      public: false
       title: Winterstürme
       path: chapters/03-weitere-winde-gewitter-und-winterstuerme/sections/03-winterstuerme.md
     - id: sec-03-04-gewitter
+      public: false
       title: Gewitter
       path: chapters/03-weitere-winde-gewitter-und-winterstuerme/sections/04-gewitter.md
     - id: sec-03-05-fallboeen-an-hohen-inseln
+      public: false
       title: Fallböen an hohen Inseln
       path: chapters/03-weitere-winde-gewitter-und-winterstuerme/sections/05-fallboeen-an-hohen-inseln.md
   - id: ch-04-stroemung-und-seegang
+    public: true
     title: Strömung und Seegang
     path: chapters/04-stroemung-und-seegang
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/04-stroemung-und-seegang/sections/01-ueberblick.md
     - id: sec-04-02-stroemung-zwischen-den-inseln
+      public: false
       title: Strömung zwischen den Inseln
       path: chapters/04-stroemung-und-seegang/sections/02-stroemung-zwischen-den-inseln.md
     - id: sec-04-03-kasos-und-karpathos-strasse-rhodos-gavdos
+      public: false
       title: Kasos- und Karpathos-Straße, Rhodos, Gavdos
       path: chapters/04-stroemung-und-seegang/sections/03-kasos-und-karpathos-strasse-rhodos-gavdos.md
     - id: sec-04-04-wasserstand
+      public: false
       title: Wasserstand
       path: chapters/04-stroemung-und-seegang/sections/04-wasserstand.md
     - id: sec-04-05-seegang
+      public: false
       title: Seegang
       path: chapters/04-stroemung-und-seegang/sections/05-seegang.md
   - id: ch-05-betonnung-karten-wetterberichte-und-funk
+    public: true
     title: Betonnung, Karten, Wetterberichte und Funk
     path: chapters/05-betonnung-karten-wetterberichte-und-funk
     status: in_progress
     sections:
     - id: sec-05-01-betonnung
+      public: false
       title: Betonnung
       path: chapters/05-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md
     - id: sec-05-02-leuchtfeuer
+      public: false
       title: Leuchtfeuer
       path: chapters/05-betonnung-karten-wetterberichte-und-funk/sections/02-leuchtfeuer.md
     - id: sec-05-03-seekarten
+      public: false
       title: Seekarten
       path: chapters/05-betonnung-karten-wetterberichte-und-funk/sections/03-seekarten.md
     - id: sec-05-04-wetterberichte
+      public: false
       title: Wetterberichte
       path: chapters/05-betonnung-karten-wetterberichte-und-funk/sections/04-wetterberichte.md
     - id: sec-05-05-funk
+      public: false
       title: Funk
       path: chapters/05-betonnung-karten-wetterberichte-und-funk/sections/05-funk.md
   - id: ch-06-formalitaeten-in-griechenland-und-naehe-zur-tuerkei
+    public: true
     title: Formalitäten in Griechenland und Nähe zur Türkei
     path: chapters/06-formalitaeten-in-griechenland-und-naehe-zur-tuerkei
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/06-formalitaeten-in-griechenland-und-naehe-zur-tuerkei/sections/01-ueberblick.md
     - id: sec-06-02-hafenbehoerden
+      public: false
       title: Hafenbehörden
       path: chapters/06-formalitaeten-in-griechenland-und-naehe-zur-tuerkei/sections/02-hafenbehoerden.md
     - id: sec-06-03-kreuzfahrtsteuer-tepai
+      public: false
       title: Kreuzfahrtsteuer (TEPAI)
       path: chapters/06-formalitaeten-in-griechenland-und-naehe-zur-tuerkei/sections/03-kreuzfahrtsteuer-tepai.md
     - id: sec-06-04-bootsdokumente-dekpa-und-transit-log
+      public: false
       title: 'Bootsdokumente: DEKPA und Transit Log'
       path: chapters/06-formalitaeten-in-griechenland-und-naehe-zur-tuerkei/sections/04-bootsdokumente-dekpa-und-transit-log.md
     - id: sec-06-05-versicherung-und-papiere-an-bord
+      public: false
       title: Versicherung und Papiere an Bord
       path: chapters/06-formalitaeten-in-griechenland-und-naehe-zur-tuerkei/sections/05-versicherung-und-papiere-an-bord.md
     - id: sec-06-06-einreise-der-besatzung
+      public: false
       title: Einreise der Besatzung
       path: chapters/06-formalitaeten-in-griechenland-und-naehe-zur-tuerkei/sections/06-einreise-der-besatzung.md
     - id: sec-06-07-wechsel-zwischen-griechenland-und-der-tuerkei
+      public: false
       title: Wechsel zwischen Griechenland und der Türkei
       path: chapters/06-formalitaeten-in-griechenland-und-naehe-zur-tuerkei/sections/07-wechsel-zwischen-griechenland-und-der-tuerkei.md
     - id: sec-06-08-gebuehren
+      public: false
       title: Gebühren
       path: chapters/06-formalitaeten-in-griechenland-und-naehe-zur-tuerkei/sections/08-gebuehren.md
   - id: ch-07-sperr-und-schutzgebiete
+    public: true
     title: Sperr- und Schutzgebiete
     path: chapters/07-sperr-und-schutzgebiete
     status: in_progress
     sections:
     - id: sec-07-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/07-sperr-und-schutzgebiete/sections/01-ueberblick.md
     - id: sec-07-02-militaerische-sperr-und-uebungsgebiete
+      public: false
       title: Militärische Sperr- und Übungsgebiete
       path: chapters/07-sperr-und-schutzgebiete/sections/02-militaerische-sperr-und-uebungsgebiete.md
     - id: sec-07-03-archaeologische-schutzzone-delos
+      public: false
       title: Archäologische Schutzzone Delos
       path: chapters/07-sperr-und-schutzgebiete/sections/03-archaeologische-schutzzone-delos.md
     - id: sec-07-04-grenzgewaesser-zur-tuerkei
+      public: false
       title: Grenzgewässer zur Türkei
       path: chapters/07-sperr-und-schutzgebiete/sections/04-grenzgewaesser-zur-tuerkei.md
     - id: sec-07-05-kabel-leitungen-und-ankerverbote
+      public: false
       title: Kabel, Leitungen und Ankerverbote
       path: chapters/07-sperr-und-schutzgebiete/sections/05-kabel-leitungen-und-ankerverbote.md
     - id: sec-07-06-meeresschutzgebiete
+      public: false
       title: Meeresschutzgebiete
       path: chapters/07-sperr-und-schutzgebiete/sections/06-meeresschutzgebiete.md
 style:
