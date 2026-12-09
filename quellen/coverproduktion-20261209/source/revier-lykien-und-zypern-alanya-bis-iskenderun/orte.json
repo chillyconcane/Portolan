@@ -1,0 +1,83 @@
+{
+  "license": "ODbL-1.0",
+  "places": [
+    {
+      "label": "Alanya",
+      "osm": {
+        "type": "node",
+        "id": 60075195,
+        "lat": 36.543668,
+        "lon": 32.0019387,
+        "tags": {
+          "name": "Alanya",
+          "place": "town",
+          "wikidata": "Q171810"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Anamur",
+      "osm": {
+        "type": "node",
+        "id": 8626802602,
+        "lat": 36.080323,
+        "lon": 32.8312106,
+        "tags": {
+          "name": "Anamur",
+          "place": "town",
+          "wikidata": "Q485575"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Mersin",
+      "osm": {
+        "type": "node",
+        "id": 26481523,
+        "lat": 36.7978381,
+        "lon": 34.6298391,
+        "tags": {
+          "name": "Mersin",
+          "name:en": "Mersin",
+          "place": "city",
+          "wikidata": "Q134291"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Karataş",
+      "osm": {
+        "type": "node",
+        "id": 259060254,
+        "lat": 36.5646007,
+        "lon": 35.3841416,
+        "tags": {
+          "name": "Karataş",
+          "place": "town",
+          "wikidata": "Q376854"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "İskenderun",
+      "osm": {
+        "type": "node",
+        "id": 14644309,
+        "lat": 36.5902266,
+        "lon": 36.1710354,
+        "tags": {
+          "name": "İskenderun",
+          "name:de": "İskenderun",
+          "name:en": "İskenderun",
+          "place": "town",
+          "wikidata": "Q174341"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    }
+  ]
+}
