@@ -17,7 +17,7 @@ Der Text ist sauber: keine Tippfehler, keine doppelten oder fehlenden Wörter, Z
 
 | ID | Abschnitt | Schweregrad | Art | Befund | Umsetzung |
 |---|---|---|---|---|---|
-| b-001 | 7.3 | gering | schreibung | Feuerliste: „Reservefeuer 12 sm“ und „Nebelsignal Sirene“; im Band heißt es sonst „Ersatzfeuer“ (3 Stellen) und „Nebelsirene“ (2 Stellen) | „Ersatzfeuer 12 sm; Nebelsirene, ein Ton alle 30 s“ (umgesetzt) |
+| b-001 | 7.3 | gering | sprache | Feuerliste: „Reservefeuer 12 sm“ und „Nebelsignal Sirene“; im Band heißt es sonst „Ersatzfeuer“ (3 Stellen) und „Nebelsirene“ (2 Stellen) | „Ersatzfeuer 12 sm; Nebelsirene, ein Ton alle 30 s“ (umgesetzt) |
 | b-002 | 7.2 | gering | fakt | „Lotsenpflichtig sind Schiffe über 500 BRZ“ gegenüber „ab 500 BRZ“ im Strukturbericht (Pub. 131 Abschn. 20.14); Kapitel 3 schreibt ebenfalls „über 500 BRZ“ | offen: gegen Pub. 131 prüfen (Faktenpunkt #1305), nicht geändert |
 | b-003 | 7.2 | gering | fakt | Lotsen „72 Stunden im Voraus“; 5.2 und 6.2 nennen 24 Stunden aus Pula (Abschn. 20.15) | offen: Abschn. 20.14 gegen 20.15 abgleichen (Faktenpunkt #1305), nicht geändert |
 | b-004 | 7.2 | gering | fakt | „Rovinj ist Einklarierungshafen“; nach der Nachprüfung vom 09.12.2026 (NN 1/2023) ist der Übergang gestrichen | offen: im INITIAL-Issue #1305 als Punkt geführt, Text nicht geändert |
