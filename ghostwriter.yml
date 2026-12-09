@@ -81,66 +81,83 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-strymonischer-golf
+    public: true
     title: Strymonischer Golf
     path: chapters/01-strymonischer-golf
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Strymonischer Golf
       path: chapters/01-strymonischer-golf/sections/01-ueberblick.md
     - id: sec-01-02-kavanas-stavros-und-strymon
+      public: false
       title: Kavanas, Stavros und Strymon
       path: chapters/01-strymonischer-golf/sections/02-kavanas-stavros-und-strymon.md
   - id: ch-02-kavala
+    public: true
     title: Kavala
     path: chapters/02-kavala
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: 'Kavala: Hafen und Landmarken'
       path: chapters/02-kavala/sections/01-ueberblick.md
     - id: sec-02-02-wetter-und-vorgelagerte-anlagen
+      public: false
       title: Wetter und vorgelagerte Anlagen
       path: chapters/02-kavala/sections/02-wetter-und-vorgelagerte-anlagen.md
   - id: ch-03-keramoti
+    public: true
     title: Keramoti
     path: chapters/03-keramoti
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Keramoti und Thasos-Straße
       path: chapters/03-keramoti/sections/01-ueberblick.md
     - id: sec-03-02-nestos-und-kuestenbaenke
+      public: false
       title: Nestos und Küstenbänke
       path: chapters/03-keramoti/sections/02-nestos-und-kuestenbaenke.md
   - id: ch-04-thasos
+    public: true
     title: Thasos
     path: chapters/04-thasos
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Thasos-Stadt und Nordküste
       path: chapters/04-thasos/sections/01-ueberblick.md
     - id: sec-04-02-limenaria-und-prinos
+      public: false
       title: Limenaria und Prinos
       path: chapters/04-thasos/sections/02-limenaria-und-prinos.md
   - id: ch-05-porto-lagos-und-fanari
+    public: true
     title: Porto Lagos und Fanari
     path: chapters/05-porto-lagos-und-fanari
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Porto Lagos und Fanari
       path: chapters/05-porto-lagos-und-fanari/sections/01-ueberblick.md
   - id: ch-06-alexandroupolis
+    public: true
     title: Alexandroupolis
     path: chapters/06-alexandroupolis
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
+      public: false
       title: 'Alexandroupolis: Hafen vor flacher Küste'
       path: chapters/06-alexandroupolis/sections/01-ueberblick.md
     - id: sec-06-02-reede-und-unsichere-wetterlagen
+      public: false
       title: Reede und unsichere Wetterlagen
       path: chapters/06-alexandroupolis/sections/02-reede-und-unsichere-wetterlagen.md
 sources:
