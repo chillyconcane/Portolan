@@ -35,7 +35,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Luka Novigrad
 
-Novigrad (italienisch Cittanova, 45°19'N, 13°34'E) liegt an der Nordseite der Mündungsbucht der Mirna auf der Halbinsel, die in Rt Lameja ausläuft. Die teilweise ummauerte Stadt mit auffälligem Kirchturm hebt sich von See aus deutlich vor dem dunklen Mirnatal ab. Ein kleiner Hafen mit Wellenbrecher vor der Stadt ist für kleine Fahrzeuge bis 3 m Tiefgang zugänglich. Die kleine Bucht nördlich davon ist voller Untiefen, ebenso die Zufahrt zum Hafen. Eine bezeichnete Leitlinie durch diese Untiefen gibt es nicht; ohne Ortskenntnis läuft man bei Tag und nach aktueller Seekarte ein. Bis 8 sm westlich von Novigrad liegen mehrere Wracks.
+Novigrad (italienisch Cittanova, 45°19'N, 13°34'E) liegt an der Nordseite der Mündungsbucht der Mirna auf der Halbinsel, die in Rt Lameja ausläuft. Die teilweise ummauerte Stadt mit auffälligem Kirchturm hebt sich von See aus deutlich vor dem dunklen Mirnatal ab. Ein kleiner Hafen mit Wellenbrecher vor der Stadt ist für kleine Fahrzeuge bis 3 m Tiefgang zugänglich. Die kleine Bucht nördlich davon ist voller Untiefen, ebenso die Zufahrt zum Hafen. Eine bezeichnete Leitlinie durch diese Untiefen gibt es nicht; ohne Ortskenntnis nur bei Tag und nach aktueller Seekarte einlaufen. Bis 8 sm westlich von Novigrad liegen mehrere Wracks.
 
 ![](bild:img-02-05-novigrad-hafenplan)
 
