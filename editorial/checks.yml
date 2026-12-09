@@ -1120,3 +1120,20 @@ checks:
     sec-06-03-kueste-von-porec-bis-zum-limski-kanal: sha256:6bb4c52ef57d1d87
   report: editorial/sprachlektorat-kapitel-06-2026-12-09.md
   note: Sprachlektorat Kapitel 6 (6.1 bis 6.3); b-001 bis b-010 umgesetzt, Struktur unabhängig nachgeprüft, zweite Prüfung nicht unabhängig
+- id: pr-128
+  kind: proofreading
+  scope:
+  - sec-09-01-ueberblick
+  - sec-09-02-ansteuerung
+  - sec-09-03-hafen
+  date: '2026-12-09'
+  result: passed_with_notes
+  time: '11:50'
+  commit: 1f829b1da13d0eb058dd3a3ad58d5c6987ee9750
+  digests:
+    sec-09-01-ueberblick: sha256:05ada83cd4e072d2
+    sec-09-02-ansteuerung: sha256:4c1dc2b054c4775d
+    sec-09-03-hafen: sha256:90106962cc2b6fc6
+  report: editorial/schlusskorrektur-kapitel-09-2026-12-09.md
+  note: 'Schlusskorrektur Kapitel 9 (9.1 bis 9.3); b-001 und b-002 umgesetzt, b-003 offen (Fakt #1305)'
+  notes: 1

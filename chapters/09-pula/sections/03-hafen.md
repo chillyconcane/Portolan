@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 09.12.2026 nach Strukturlektorat** (Bericht `editorial/kapitel-09-strukturlektorat-2026-12-09.md`): Hafenbehörde, ACI Marina Pula und Marina Polesana aus 9.4 hierher, Stand an die Angaben (b-002, b-007); Wellenbrechersatz nach 9.2 (b-004); Feuer im Hafen ergänzt (b-003). Belege: Pub. 131 (2025) Abschn. 20.10, S. 469–470. Pub. 113 (Nov. 2025) Nr. 12008, 12012, 12016, 12020, 12024, 12032. Marina Polesana: Betreiberseite Marina 21, direkt gelesen 05.12.2026 (siehe Nachrecherche in 9.4).
 
+**Schlusskorrektur 09.12.2026** (Bericht `editorial/schlusskorrektur-kapitel-09-2026-12-09.md`): Himmelsrichtung „ENE“ auf die deutsche Schreibweise „ONO“ gesetzt (b-002).
+
 **Überarbeitung 09.12.2026 nach Sprachlektorat** (Bericht `editorial/kapitel-09-sprachlektorat-2026-12-09.md`): Marina im inneren Hafen benannt (ACI Marina Pula, b-007), Hafenbehörde als Leseraussage, Grenzabfertigung als Handlungshinweis (b-009, b-010), Marina-Angaben als Sätze mit Stand statt Bearbeitungsvermerk (b-011, b-012).
 
 ## Manuskript
@@ -40,7 +42,7 @@ Hinter der Einfahrt (9.2) teilen die Inselchen Sveta Katarina und Sveti Andrija 
 
 ### Luka Pula – Feuer im Hafen
 
-- Sveta Katarina, Südseite: Fl R 2s, 6 m, 1 sm; etwa 80 m ENE ein zweites Feuer Fl R 2s, 6 m, 1 sm.
+- Sveta Katarina, Südseite: Fl R 2s, 6 m, 1 sm; etwa 80 m ONO ein zweites Feuer Fl R 2s, 6 m, 1 sm.
 - Sveti Andrija, Nordseite: Fl G 2s, 7 m, 1 sm; Südseite: Fl R 5s, 5 m, 4 sm.
 - Uljanik: Fl G 2s, 7 m, 3 sm.
 - Handelshafen, Gat Rijeka: Fl W 5s, 7 m, 3 sm.
