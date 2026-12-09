@@ -844,6 +844,21 @@ checks:
   report: editorial/kapitel-08-strukturlektorat-2026-12-09.md
   note: 'Strukturlektorat Kapitel 8 (8.1, 8.3); 8.2 ausgenommen (INITIAL #1305 b-007)'
   notes: 11
+- id: pr-060
+  kind: structure
+  scope:
+  - ch-06-porec
+  date: '2026-12-09'
+  result: failed
+  time: '11:15'
+  commit: e02a24be4d31117caf96dcf119c8b8e9e134df44
+  digests:
+    sec-06-01-kueste-von-rt-zub-bis-porec: sha256:ccad448672e99522
+    sec-06-02-luka-porec: sha256:5b9f00d50d94a04f
+    sec-06-03-kueste-von-porec-bis-zum-limski-kanal: sha256:2f4466bab2c011d7
+  report: editorial/strukturlektorat-kapitel-06-2026-12-09.md
+  note: Strukturlektorat Kapitel 6, Erstprüfung
+  notes: 10
 - id: pr-071
   kind: structure
   scope:
