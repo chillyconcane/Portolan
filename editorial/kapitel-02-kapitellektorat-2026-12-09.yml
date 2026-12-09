@@ -1,0 +1,92 @@
+bericht: editorial/kapitel-02-kapitellektorat-2026-12-09.md
+themen:
+- id: feuer
+  titel: Feuer und Seezeichen
+  befunde: [b-001]
+- id: kapitelgrenze
+  titel: Kapitelgrenze und Übergang zu Kapitel 3
+  befunde: [b-002]
+- id: bezuege-begriffe
+  titel: Bezüge und Begriffe
+  befunde: [b-003, b-004, b-005]
+- id: metadaten
+  titel: Metadaten des Kapitels
+  befunde: [b-006, b-007, b-008]
+befunde:
+- id: b-001
+  abschnitt: sec-02-02-porto-di-trieste
+  schweregrad: mittel
+  art: kontinuitaet
+  thema: feuer
+  befund: Kapitel 2 nennt als einziges Kapitel des Bands keine Feuerkennung (Faro della Vittoria, Einfahrten Triest, Muggia, Porto San Rocco); Recherche-Vermerk 2.2 „nur Ausgabe 2011“ überholt, Kapitel 3 nutzt Pub. 113 (November 2025).
+  richtung: Kennungen nach Pub. 113 (2025) als Faktenpunkt in #1305 klären, dann in 2.2 und 2.3 in der Bandform „… (Stand November 2025)“ ergänzen.
+  status: offen
+- id: b-002
+  abschnitt: sec-02-03-baia-di-muggia
+  schweregrad: mittel
+  art: aufbau
+  thema: kapitelgrenze
+  befund: Kapitelgrenze Punta Sottile im Lesetext nur als Bezugspunkt, ohne Lage und ohne Ortsregister-Eintrag; Küste Punta Sottile bis Rt Debeli mit der Grenze Italien–Slowenien beschreibt kein Abschnitt; Kapitel endet ohne Übergang zu 3.1.
+  richtung: Kurzen Schlussort „Punta Sottile“ in 2.3 nach Pub. 131 (Lage, Grenze, Verweis auf 3.1 und 3.4) und Eintrag pl-punta-sottile; Faktenpunkt in #1305.
+  frage: Soll 2.3 mit einem kurzen Schlussort Punta Sottile enden, oder genügt der Lageplan in 3.1?
+  varianten:
+  - Schlussort Punta Sottile in 2.3 mit Grenze und Verweis auf 3.1/3.4.
+  - Nur ein Verweissatz am Ende von 2.3 auf 3.1.
+  - Unverändert lassen; der Lageplan 3.1 zeigt die Punta Sottile.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-03-baia-di-muggia
+  schweregrad: gering
+  art: kontinuitaet
+  thema: bezuege-begriffe
+  befund: „Diga Luigi Rizzo“ in 2.3 nicht eingeführt; 2.2 nennt nur „vorgelagerte Wellenbrecher“ und den „nördlichen Wellenbrecher“.
+  richtung: Wellenbrecher in 2.2 benennen oder Lage in 2.3 angeben; Lage nach Pub. 131 prüfen.
+  status: offen
+- id: b-004
+  abschnitt: sec-02-03-baia-di-muggia
+  schweregrad: gering
+  art: kontinuitaet
+  thema: bezuege-begriffe
+  befund: Wasserungsgebiet bei Punta Sottile ohne „(Stand 2025)“, die beiden in 2.1 mit.
+  alt: Ein Wasserungsgebiet für Löschflugzeuge liegt 1 sm westlich der Punta Sottile.
+  neu: Ein Wasserungsgebiet für Löschflugzeuge liegt 1 sm westlich der Punta Sottile (Stand 2025).
+  status: offen
+- id: b-005
+  abschnitt: sec-02-01-sistiana-bis-barcola
+  schweregrad: gering
+  art: sprache
+  thema: bezuege-begriffe
+  befund: Leitung Duino–Triest als „Unterwasserleitung“ (README, Ziel/Kurzbeschreibung 2.1, context), „Wasserleitung am Grund“ (Lesetext) und „Leitung“ (1.6).
+  richtung: README, Ziel und Kurzbeschreibung 2.1 und context/ch-02-triest.md auf „Wasserleitung Duino–Triest“ angleichen; Lesetext und 1.6 bleiben.
+  status: offen
+- id: b-006
+  abschnitt: sec-02-01-sistiana-bis-barcola
+  schweregrad: mittel
+  art: kontinuitaet
+  thema: metadaten
+  befund: Abschnittstabelle im Kapitel-README zeigt 2.1 bis 2.3 als revision, die Abschnitte sind seit Commit a26765e abgeschlossen (approved); vermutlich auch Kapitel 4, 5, 6 und 10.
+  richtung: Tabelle auf approved setzen, ohne Öffnen der Abschnitte; bandweit beim nächsten Abschluss mitprüfen.
+  status: erledigt
+- id: b-007
+  abschnitt: sec-02-03-baia-di-muggia
+  schweregrad: gering
+  art: kontinuitaet
+  thema: metadaten
+  befund: story/places.yml – Kurztext von pl-porto-san-rocco und pl-baia-di-muggia nennt Abschnitt 2.2, behandelt sind beide in 2.3.
+  richtung: Kurztexte auf 2.3 ändern, ohne Öffnen der Abschnitte.
+  status: erledigt
+- id: b-008
+  abschnitt: sec-02-03-baia-di-muggia
+  schweregrad: gering
+  art: kontinuitaet
+  thema: metadaten
+  befund: Quellenabgleich-Vermerke vom 05.12.2026 in 2.1 bis 2.3 überholt („Stand 2011 der Vorlage“, in 2.3 Zahlen der nach 2.2 verschobenen Marinas).
+  richtung: Vermerke beim nächsten Öffnen mit Datumssatz nachziehen.
+  status: offen
+- id: b-009
+  abschnitt: sec-02-02-porto-di-trieste
+  schweregrad: gering
+  art: buchweit
+  befund: Funkkanäle bandweit in zwei Formen („UKW-Kanal 14“/„Kanal 16“ in 2.2 und 1.3, „UKW 17“ in Datenzeilen und in 1.6, 3.2, 3.3); in Kapitel 2 nach Textsorte getrennt.
+  richtung: Bandweit eine Form festlegen (Vorschlag „UKW 14“) und bei einer bandweiten Schlusskorrektur angleichen.
+  status: offen
