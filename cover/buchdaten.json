@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-tuerkische-aegaeis-golf-von-goekova",
+  "source_commit": "cbb80938074970cd93731773916afd74baa08a57",
+  "title": "Golf von Gökova",
+  "title_short": "Golf von Gökova",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
