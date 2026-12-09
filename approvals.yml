@@ -2466,3 +2466,38 @@ entries:
   by: chillyconcane
   commit: 57d061d536f34b5893c08a3859d0d13189fcb764
   note: content_sha256=ccad448672e995223e5fe8b08b9e9608fa11531a801aef8bc58c7bd1bcd3acaa
+- kind: section
+  action: revoked
+  id: sec-05-01-rt-savudrija
+  at: '2026-12-09T10:47:01+00:00'
+  by: chat
+  commit: 4b0cedeafd1d8d84b3e046d6a6cc4168057abffe
+  note: 'Strukturlektorat Kapitel 5 umsetzen (Peter, 09.12.2026), NACHARBEIT #1629'
+- kind: section
+  action: revoked
+  id: sec-05-02-umag
+  at: '2026-12-09T10:47:01+00:00'
+  by: chat
+  commit: 4b0cedeafd1d8d84b3e046d6a6cc4168057abffe
+  note: 'Strukturlektorat Kapitel 5 umsetzen (Peter, 09.12.2026), NACHARBEIT #1629'
+- kind: section
+  action: revoked
+  id: sec-05-03-luka-dajla
+  at: '2026-12-09T10:47:01+00:00'
+  by: chat
+  commit: 4b0cedeafd1d8d84b3e046d6a6cc4168057abffe
+  note: 'Strukturlektorat Kapitel 5 umsetzen (Peter, 09.12.2026), NACHARBEIT #1629'
+- kind: section
+  action: revoked
+  id: sec-05-04-novigrad
+  at: '2026-12-09T10:47:01+00:00'
+  by: chat
+  commit: 4b0cedeafd1d8d84b3e046d6a6cc4168057abffe
+  note: 'Strukturlektorat Kapitel 5 umsetzen (Peter, 09.12.2026), NACHARBEIT #1629'
+- kind: section
+  action: revoked
+  id: sec-05-05-luka-mirna
+  at: '2026-12-09T10:47:01+00:00'
+  by: chat
+  commit: 4b0cedeafd1d8d84b3e046d6a6cc4168057abffe
+  note: 'Strukturlektorat Kapitel 5 umsetzen (Peter, 09.12.2026), NACHARBEIT #1629'

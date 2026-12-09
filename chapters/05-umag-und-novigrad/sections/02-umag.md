@@ -2,11 +2,11 @@
 id: sec-05-02-umag
 number: '5.2'
 title: Umag
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.2 Umag
@@ -29,19 +29,35 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachrecherche 05.12.2026 (ACI):** Die Seite der ACI Marina Umag wurde direkt im Browser gelesen: 515 Wasser- und 40 Landplätze, Höchstlänge 119 m Tagesplatz und 40 m Jahresplatz, im Begleittext „up to 60 m“; 4 m im bezeichneten Fahrwasser; Ansteuerung: Paklena-Untiefe eine halbe Meile NO der Einfahrt mit Feuer Fl(2)WR 8 s 10 m 8/6 sm, Einfahrt zwischen roter befeuerter (Fl.R 3 s) und grüner unbefeuerter Tonne, Kurs etwa 060°, Wellenbrecherfeuer Fl(3)R 3 s. Der Widerspruch bei der Höchstlänge steht so im Text.
 
+**Strukturlektorat umgesetzt 09.12.2026** (Bericht `editorial/strukturlektorat-kapitel-05-2026-12-09.md`): Ansteuerung unter Luka Umag zusammengeführt, Marina-Angaben entdoppelt, Kanäle an einer Stelle (b-004, b-005); Feuerteil (b-008) nach Pub. 113 (Nov. 2025) Nr. 11872, 11876, 11880; Lotsen nach Pub. 131 (2025) Abschn. 20.17, S. 472. Lage der Paklena: Die Marina-Seite nennt „eine halbe Meile NO der Einfahrt“, nach den Feuerpositionen (11872 zu 11876) liegt das Feuer aber rund 0,5 sm NW des Molenkopfs; im Lesetext nur die Richtung aus den Feuerpositionen. Die Marina nennt für den Wellenbrecher Fl(3)R 3 s, Pub. 113 für den Molenkopf Fl.G 5 s; nicht in den Lesetext übernommen, Faktenpunkt für den INITIAL-Issue #1305. Feuer Nr. 11884 (Molenkopf 45°25,4'N) keinem Ort sicher zuzuordnen, nicht aufgenommen.
+
 ## Manuskript
 
 ### Luka Umag
 
-Die Luka Umag (45°26'N, 13°31'E) ist eine kleine Bucht. Die Stadt Umag, ein Badeort, liegt auf dem südlichen Einfahrtskap. Ein gebogener Wellenbrecher führt von der Stadt nach NW und bildet einen kleinen Hafen mit 4 m Tiefe. Die Bucht eignet sich für kleine Fahrzeuge mit wenig Tiefgang.
+Die Luka Umag (45°26'N, 13°31'E) ist eine kleine Bucht 5 sm NNW der Luka Dajla. Die Stadt Umag, ein Badeort, liegt auf dem südlichen Einfahrtskap. Ein gebogener Wellenbrecher führt von der Stadt nach NW und bildet einen kleinen Hafen mit 4 m Tiefe. Die Bucht eignet sich für kleine Fahrzeuge mit wenig Tiefgang.
+
+- Funk: Der Hafen hört UKW-Kanal 10 und 16 ab (2025), die ACI Marina arbeitet auf Kanal 17.
+- Lotsen kommen mit 24 Stunden Voranmeldung aus Pula und steigen etwa 1 sm SW des Wellenbrechers über.
+
+### Luka Umag – Ansteuerung
+
+- Wer von Norden kommt, muss die Untiefe Plićina Paklena nördlich der Hafeneinfahrt meiden. Das Feuer an ihrem Westrand steht rund 0,5 sm NW des Molenkopfs.
+- Zur Marina führt ein bezeichnetes Fahrwasser mit 4 m Tiefe zwischen einer roten befeuerten und einer grünen unbefeuerten Tonne, Kurs etwa 060°.
+
+### Luka Umag – Ankern
 
 - Ankern westlich des Kirchturms der Stadt auf 18 m, Schlick; kleine Fahrzeuge ankern in der Mitte des Hafens.
-- Wer von Norden kommt, muss die Paklena-Untiefe meiden.
 - 0,4 sm südlich des Wellenbrechers geht ein Seekabel an Land.
-- Der Hafen ist auf UKW-Kanal 10 und 16 verzeichnet (2025); den Marina-Arbeitskanal davon unterscheiden.
 
 ### ACI Marina Umag
 
-- ACI Marina Umag im Nordteil des Stadthafens: 515 Liegeplätze und 40 Landplätze, im bezeichneten Fahrwasser 4 m. UKW 17; wer kommt, meldet sich spätestens eine halbe Stunde vor dem Einlaufen auf Kanal 17 oder telefonisch und wartet auf die Zuweisung.
+Die ACI Marina Umag liegt im Nordteil des Stadthafens und hat 515 Liegeplätze im Wasser und 40 an Land (Stand Dezember 2026). Wer kommt, meldet sich spätestens eine halbe Stunde vor dem Einlaufen auf Kanal 17 oder telefonisch und wartet auf die Zuweisung. Für die größte Bootslänge nennt die Marina 119 m für Tagesgäste und 40 m für Jahresplätze, an anderer Stelle aber 60 m. Wer mit einer großen Yacht kommt, lässt sich Länge und Tiefe des Platzes vor dem Einlaufen bestätigen.
 
-Die Betreiberseite nennt 515 Wasser- und 40 Landplätze, 4 m im bezeichneten Fahrwasser und als größte Bootslänge 119 m für Tagesgäste und 40 m für Jahresplätze; im Begleittext derselben Seite stehen dagegen 60 m (abgerufen 5. Dezember 2026). Wer mit einer großen Yacht kommt, lässt sich Länge und Tiefe des Platzes vor dem Einlaufen bestätigen. In der Ansteuerung nennt die Marina die Paklena-Untiefe, eine halbe Meile NO der Hafeneinfahrt, mit Leuchtfeuer Fl(2)WR 8 s, und die Einfahrt zwischen einer roten befeuerten und einer grünen unbefeuerten Tonne auf etwa 060°.
+### Luka Umag – Feuer
+
+- Plićina Paklena, Westrand: Fl(2)WR 8 s, 10 m, W 8 sm, R 6 sm, roter runder Metallturm auf Steinsockel; weiß 347° bis 165°, rot 165° bis 347°.
+- Molenkopf: Fl.G 5 s, 9 m, 4 sm, grüner runder Eisenturm; sichtbar 000° bis 315°.
+- Kopf der Innenmole: Fl.W 3 s, 8 m, 4 sm, weißer viereckiger Eisenturm; sichtbar 136° bis 006°.
+
+Kennungen nach Stand November 2025.
