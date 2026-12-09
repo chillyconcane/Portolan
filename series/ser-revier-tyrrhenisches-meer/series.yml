@@ -1,7 +1,7 @@
 id: ser-revier-tyrrhenisches-meer
 title: Tyrrhenisches Meer
 kind: standalone
-description: Zusätzliche Revierbände aus den Kapiteln von Tyrrhenisches Meer.
+description: Revierführer für das Tyrrhenische Meer in sieben Revierbänden, von Civitavecchia über den Golf von Neapel und die Amalfiküste bis zur kalabrischen Seite der Straße von Messina.
 volumes:
 - buch/revier-tyrrhenisches-meer-grundlagen
 - buch/revier-tyrrhenisches-meer-latium-civitavecchia-bis-anzio

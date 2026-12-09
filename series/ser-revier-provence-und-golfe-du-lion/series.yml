@@ -1,7 +1,7 @@
 id: ser-revier-provence-und-golfe-du-lion
 title: Provence und Golfe du Lion
 kind: standalone
-description: Zusätzliche Revierbände aus den Kapiteln von Provence und Golfe du Lion.
+description: Revierführer für die französische Mittelmeerküste westlich von Toulon in sechs Revierbänden, von der Côte Vermeille über Languedoc und Camargue bis Marseille und Cap Sicié.
 volumes:
 - buch/revier-provence-und-golfe-du-lion-grundlagen
 - buch/revier-provence-und-golfe-du-lion-cote-vermeille-und-roussillon

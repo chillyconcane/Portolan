@@ -1,7 +1,7 @@
 id: ser-revier-nordaegaeis
 title: Nordägäis
 kind: standalone
-description: Zusätzliche Revierbände aus den Kapiteln von Nordägäis.
+description: Revierführer für die Nordägäis in elf Revierbänden, von Euböa und den Nördlichen Sporaden über Thessaloniki und Chalkidiki bis Lesbos, Chios und Samos.
 volumes:
 - buch/revier-nordaegaeis-grundlagen
 - buch/revier-nordaegaeis-ostkueste-euboeas-und-skyros

@@ -1,7 +1,7 @@
 id: ser-revier-suedaegaeis
 title: Südägäis
 kind: standalone
-description: Zusätzliche Revierbände aus den Kapiteln von Südägäis.
+description: Revierführer für die Südägäis in elf Revierbänden, mit den Kykladen, dem Dodekanes samt Rhodos, Karpathos und Kastellorizo sowie Kreta.
 volumes:
 - buch/revier-suedaegaeis-grundlagen
 - buch/revier-suedaegaeis-westkykladen

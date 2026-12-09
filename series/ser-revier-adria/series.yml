@@ -1,7 +1,7 @@
 id: ser-revier-adria
 title: Adria
 kind: standalone
-description: Revierführer für die Adria in zwölf Revierbänden, vom Revierüberblick bis Albanien und zum Golf von Venedig. Löst die frühere Serie XX-Adria ab; die Originalbände sind unter den Tags archiv/adria und archiv/italiens-ostkueste gesichert.
+description: Revierführer für die Adria in zwölf Revierbänden, vom Revierüberblick bis Albanien und zum Golf von Venedig.
 volumes:
 - buch/das-revier-im-ueberblick
 - buch/test-golf-von-triest-slowenien-und-westistrien

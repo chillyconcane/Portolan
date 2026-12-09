@@ -1,7 +1,7 @@
 id: ser-revier-balearen
 title: Balearen
 kind: standalone
-description: Zusätzliche Revierbände aus den Kapiteln von Balearen.
+description: Revierführer für die Balearen in sieben Revierbänden, mit Formentera, Ibiza, Mallorca samt Cabrera und Menorca.
 volumes:
 - buch/revier-balearen-grundlagen
 - buch/revier-balearen-formentera

@@ -4746,7 +4746,7 @@
       "title": "Archiv",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Ablage für ausgelagerte Bände, die nicht mehr zu einer laufenden Revierserie gehören, aber erhalten bleiben.",
+      "description": "Frühere Ausgaben der Revierübersichten für die östliche und die westliche Adria.",
       "volumes": [
         "buch/test-adria-ost-reviergrundlagen",
         "buch/test-adria-west-reviergrundlagen"
@@ -4757,7 +4757,7 @@
       "title": "Adria",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierführer für die Adria in zwölf Revierbänden, vom Revierüberblick bis Albanien und zum Golf von Venedig. Löst die frühere Serie XX-Adria ab; die Originalbände sind unter den Tags archiv/adria und archiv/italiens-ostkueste gesichert.",
+      "description": "Revierführer für die Adria in zwölf Revierbänden, vom Revierüberblick bis Albanien und zum Golf von Venedig.",
       "volumes": [
         "buch/das-revier-im-ueberblick",
         "buch/test-golf-von-triest-slowenien-und-westistrien",
@@ -4778,7 +4778,7 @@
       "title": "Ägypten und Levante – Revierbände",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Ägypten und Levante.",
+      "description": "Revierführer für die Küsten Ägyptens und der Levante in sechs Revierbänden, von Ägyptens Nordküste und dem Nildelta bis Israel, Libanon und Syrien.",
       "volumes": [
         "buch/revier-aegypten-und-levante-grundlagen",
         "buch/revier-aegypten-und-levante-aegyptens-nordkueste-sollum-bis-alexandria",
@@ -4793,7 +4793,7 @@
       "title": "Balearen",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Balearen.",
+      "description": "Revierführer für die Balearen in sieben Revierbänden, mit Formentera, Ibiza, Mallorca samt Cabrera und Menorca.",
       "volumes": [
         "buch/revier-balearen-grundlagen",
         "buch/revier-balearen-formentera",
@@ -4809,7 +4809,7 @@
       "title": "Costa del Sol",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Costa del Sol.",
+      "description": "Revierführer für Spaniens Südküste in fünf Revierbänden, von der Nordseite der Straße von Gibraltar über Costa del Sol und Almería bis Cabo de Palos.",
       "volumes": [
         "buch/revier-costa-del-sol-grundlagen",
         "buch/revier-costa-del-sol-strasse-von-gibraltar-nordseite",
@@ -4823,7 +4823,7 @@
       "title": "Côte d'Azur",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Côte d'Azur.",
+      "description": "Revierführer für die Côte d'Azur in fünf Revierbänden, von Toulon und den Îles d’Hyères über Saint-Tropez und Cannes bis Monaco und Menton.",
       "volumes": [
         "buch/revier-cote-d-azur-grundlagen",
         "buch/revier-cote-d-azur-toulon-und-die-iles-dhyeres",
@@ -4837,7 +4837,7 @@
       "title": "Ionisches Meer",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Ionisches Meer.",
+      "description": "Revierführer für das Ionische Meer in neun Revierbänden, von Korfu und Epirus über Lefkas, Kefalonia und Zakynthos bis zur Mani und zum Golf von Korinth.",
       "volumes": [
         "buch/revier-ionisches-meer-grundlagen",
         "buch/revier-ionisches-meer-korfu-und-die-kueste-von-epirus",
@@ -4855,7 +4855,7 @@
       "title": "Korsika",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Korsika.",
+      "description": "Revierführer für Korsika in sechs Revierbänden, rund um die Insel vom Cap Corse über Bonifacio bis zur Balagne.",
       "volumes": [
         "buch/revier-korsika-grundlagen",
         "buch/revier-korsika-cap-corse-und-bastia",
@@ -4870,7 +4870,7 @@
       "title": "Ligurien und Toskana",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Ligurien und Toskana.",
+      "description": "Revierführer für Ligurien und die Toskana in acht Revierbänden, von Ventimiglia über Genua und La Spezia bis Elba, Monte Argentario und zum Toskanischen Archipel.",
       "volumes": [
         "buch/revier-ligurien-und-toskana-grundlagen",
         "buch/revier-ligurien-und-toskana-riviera-di-ponente-ventimiglia-bis-savona",
@@ -4887,7 +4887,7 @@
       "title": "Lykien und Zypern",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Lykien und Zypern.",
+      "description": "Revierführer für die türkische Südküste und Zypern in sechs Revierbänden, von Marmaris über Kekova und Antalya bis İskenderun und Zypern.",
       "volumes": [
         "buch/revier-lykien-und-zypern-grundlagen",
         "buch/revier-lykien-und-zypern-marmaris-bis-fethiye",
@@ -4902,7 +4902,7 @@
       "title": "Marmarameer",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Revierbände für das Marmarameer zwischen Dardanellen und Bosporus.",
+      "description": "Revierführer für das Marmarameer zwischen Dardanellen und Bosporus in fünf Revierbänden, mit Südküste und Marmara-Inseln, thrakischer Küste, Istanbul und dem östlichen Marmarameer.",
       "volumes": [
         "buch/revier-marmarameer-grundlagen",
         "buch/revier-marmarameer-suedkueste-und-marmara-inseln",
@@ -4916,7 +4916,7 @@
       "title": "Marokko und Algerien",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Marokko und Algerien.",
+      "description": "Revierführer für die Mittelmeerküste Marokkos und Algeriens in sechs Revierbänden, von der Südseite der Straße von Gibraltar bis Ostalgerien.",
       "volumes": [
         "buch/revier-marokko-und-algerien-grundlagen",
         "buch/revier-marokko-und-algerien-strasse-von-gibraltar-suedseite",
@@ -4931,7 +4931,7 @@
       "title": "Nordägäis",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Nordägäis.",
+      "description": "Revierführer für die Nordägäis in elf Revierbänden, von Euböa und den Nördlichen Sporaden über Thessaloniki und Chalkidiki bis Lesbos, Chios und Samos.",
       "volumes": [
         "buch/revier-nordaegaeis-grundlagen",
         "buch/revier-nordaegaeis-ostkueste-euboeas-und-skyros",
@@ -4951,7 +4951,7 @@
       "title": "Provence und Golfe du Lion",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Provence und Golfe du Lion.",
+      "description": "Revierführer für die französische Mittelmeerküste westlich von Toulon in sechs Revierbänden, von der Côte Vermeille über Languedoc und Camargue bis Marseille und Cap Sicié.",
       "volumes": [
         "buch/revier-provence-und-golfe-du-lion-grundlagen",
         "buch/revier-provence-und-golfe-du-lion-cote-vermeille-und-roussillon",
@@ -4966,7 +4966,7 @@
       "title": "Rund um Athen",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Rund um Athen.",
+      "description": "Revierführer für die Gewässer rund um Athen in sieben Revierbänden, von Lakonien und Kythira über den Argolischen und den Saronischen Golf bis zu den Euböischen Golfen.",
       "volumes": [
         "buch/revier-rund-um-athen-grundlagen",
         "buch/revier-rund-um-athen-lakonien-kythira-und-monemvasia",
@@ -4982,7 +4982,7 @@
       "title": "Sardinien",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Sardinien.",
+      "description": "Revierführer für Sardinien in acht Revierbänden, rund um die Insel von La Maddalena und der Costa Smeralda über Cagliari bis zur West- und Nordküste.",
       "volumes": [
         "buch/revier-sardinien-grundlagen",
         "buch/revier-sardinien-strasse-von-bonifacio-und-la-maddalena",
@@ -4999,7 +4999,7 @@
       "title": "Sizilien und Malta",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Sizilien und Malta.",
+      "description": "Revierführer für Sizilien und Malta in neun Revierbänden, von der Straße von Messina und den Liparischen Inseln rund um Sizilien bis Pantelleria, zu den Pelagischen Inseln und nach Malta.",
       "volumes": [
         "buch/revier-sizilien-und-malta-grundlagen",
         "buch/revier-sizilien-und-malta-strasse-von-messina-und-nordostkueste",
@@ -5017,7 +5017,7 @@
       "title": "Spaniens Ostküste",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Spaniens Ostküste.",
+      "description": "Revierführer für Spaniens Ostküste in sieben Revierbänden, von Cabo de Palos über Costa Blanca, Valencia und Barcelona bis zur Costa Brava.",
       "volumes": [
         "buch/revier-spaniens-ostkueste-grundlagen",
         "buch/revier-spaniens-ostkueste-cabo-de-palos-bis-alicante",
@@ -5033,7 +5033,7 @@
       "title": "Südägäis",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Südägäis.",
+      "description": "Revierführer für die Südägäis in elf Revierbänden, mit den Kykladen, dem Dodekanes samt Rhodos, Karpathos und Kastellorizo sowie Kreta.",
       "volumes": [
         "buch/revier-suedaegaeis-grundlagen",
         "buch/revier-suedaegaeis-westkykladen",
@@ -5053,7 +5053,7 @@
       "title": "Türkische Ägäis",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Türkische Ägäis.",
+      "description": "Revierführer für die türkische Ägäisküste in sieben Revierbänden, von Datça und Bodrum über Kuşadası und İzmir bis zu den Dardanellen.",
       "volumes": [
         "buch/revier-tuerkische-aegaeis-grundlagen",
         "buch/revier-tuerkische-aegaeis-bozburun-halbinsel-und-datca",
@@ -5069,7 +5069,7 @@
       "title": "Tunesien und Libyen",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Tunesien und Libyen.",
+      "description": "Revierführer für die Küsten Tunesiens und Libyens in sieben Revierbänden, von der tunesischen Nordküste über Cap Bon und den Golf von Gabès bis zur Kyrenaika.",
       "volumes": [
         "buch/revier-tunesien-und-libyen-grundlagen",
         "buch/revier-tunesien-und-libyen-tunesische-nordkueste",
@@ -5085,7 +5085,7 @@
       "title": "Tyrrhenisches Meer",
       "subtitle": "",
       "kind": "standalone",
-      "description": "Zusätzliche Revierbände aus den Kapiteln von Tyrrhenisches Meer.",
+      "description": "Revierführer für das Tyrrhenische Meer in sieben Revierbänden, von Civitavecchia über den Golf von Neapel und die Amalfiküste bis zur kalabrischen Seite der Straße von Messina.",
       "volumes": [
         "buch/revier-tyrrhenisches-meer-grundlagen",
         "buch/revier-tyrrhenisches-meer-latium-civitavecchia-bis-anzio",

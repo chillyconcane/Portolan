@@ -1,7 +1,7 @@
 id: ser-archiv
 title: Archiv
 kind: standalone
-description: Ablage für ausgelagerte Bände, die nicht mehr zu einer laufenden Revierserie gehören, aber erhalten bleiben.
+description: Frühere Ausgaben der Revierübersichten für die östliche und die westliche Adria.
 volumes:
 - buch/test-adria-ost-reviergrundlagen
 - buch/test-adria-west-reviergrundlagen
