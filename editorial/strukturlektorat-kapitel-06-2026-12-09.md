@@ -67,3 +67,24 @@ Keine. Die Abschnitte sind geschlossen und wurden nicht geändert; Beheben ist e
 ## Ergebnis
 
 **Nicht bestanden** für Kapitel 6 und alle drei Abschnitte wegen der wesentlichen Befunde b-001 bis b-005. Das Ergebnis gilt nur für das Strukturlektorat dieser Fassung und ist keine Freigabe.
+
+## Wiederholung nach der Korrektur (9. Dezember 2026)
+
+Auftrag: Peter hat Umsetzen und Öffnen der Abschnitte freigegeben; die Abschnitte bleiben offen, schließen nur Peter.
+
+**Umgesetzt:**
+
+- b-001: Marina Červar-Porat nach 6.1, Marina Poreč und Hafenbehörde nach 6.2; `story/places.yml` nachgezogen.
+- b-002: Funkteil und Schlussabsatz in 6.3 entfallen; je Marina eine Leseraussage („Platz, Tiefe und Arbeitskanal vor Ankunft bei der Marina erfragen“), Belegstand im Recherche-Block.
+- b-003: `### Vrsar` als Ort mit Einfahrtsfeuer, Stadthafen und Marina; Überschrift „Ankerregeln“ entfallen, die Hafenbehörde in 6.2 verweist für Ankerverbote auf sich.
+- b-004: 6.2 gegliedert in Luka Poreč (Lage, Tiefen, Funk, Lotsen), Ansteuerung, Reede, Marina Poreč, Hafenbehörde, Feuer.
+- b-005: 6.1 mit Rt Zub, Riffgürtel und Plićina Civran, Marina Červar-Porat und Feuerteil mit Stand.
+- b-006: Rt Zub liegt 4,3 sm nördlich von Poreč; Abweichung der Quelle im Recherche-Block.
+- b-007: Entfernungen in Seemeilen ab Poreč; Funtana 3 sm nach Feuerposition.
+- b-008: Marinas als Fließtext.
+- b-009: Lageplan belassen.
+- b-010: README und Abschnittsköpfe neu gefasst.
+
+**Offen, kein Strukturbefund (Faktenpunkte für INITIAL #1305):** Richtungsangabe „NNE“ zu Rt Zub in Pub. 131; Entfernung Funtana (früher 4 sm); Bezugspunkt der Westkardinalbake 45°11,4'N, 13°34,4'E; Lage der Uvala Busoja; Tiefe „bis 12 m“ in der Marina Vrsar; Kapazitäten und Kanäle der Marinas ohne aktuelle Betreiberbestätigung.
+
+**Zweite Prüfung:** Kapitel 6 neu vollständig gelesen (6.1 bis 6.3, README). Nord-Süd-Folge von Rt Zub bis vor den Limski kanal geschlossen, Anschluss an 5.5 und 7.1 mit Verweis; jeder Ort steht in seinem Abschnitt, mit Lage, Ansteuerung bzw. Gefahren, Liegen und Feuer; keine Doppelungen, keine Beleg- oder Redaktionsvermerke im Lesetext; Themen am Ort in der Bandform `### <Ort> – <Thema>`. Ergebnis: **bestanden** für 6.1 bis 6.3 (Strukturlektorat). Gilt nur für diese Prüfart; Sprachlektorat und Schlusskorrektur stehen aus. Die Abschnitte bleiben geöffnet (Status `revision`), bis Peter sie schließt.

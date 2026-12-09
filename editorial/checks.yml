@@ -859,3 +859,18 @@ checks:
   report: editorial/strukturlektorat-kapitel-06-2026-12-09.md
   note: Strukturlektorat Kapitel 6, Erstprüfung
   notes: 10
+- id: pr-061
+  kind: structure
+  scope:
+  - ch-06-porec
+  date: '2026-12-09'
+  result: passed
+  time: '11:18'
+  commit: 54660482c3fc9a1d55f20a84a21e817b533d640e
+  digests:
+    sec-06-01-kueste-von-rt-zub-bis-porec: sha256:da2f423da864be69
+    sec-06-02-luka-porec: sha256:6cd13783c53997ea
+    sec-06-03-kueste-von-porec-bis-zum-limski-kanal: sha256:b8507d0170e95cc3
+  report: editorial/strukturlektorat-kapitel-06-2026-12-09.md
+  note: Strukturlektorat Kapitel 6, Wiederholung nach Korrektur; Abschnitte bleiben offen
+  notes: 0
