@@ -29,7 +29,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Monfalcone
 
-Der Hafen von Monfalcone (45°47'N, 13°33'E) liegt in der Nordwestecke des Golfo di Panzano und ist vor allem Umschlagplatz für Massengut und Standort einer großen Werft. Die Stadt liegt 1,5 sm landeinwärts und ist von See aus hinter Werft und Hafenanlagen kaum zu sehen. Das rund 2,4 sm (4,5 km) lange und 170 m breite Fahrwasser ist mit befeuerten Tonnen und Baken bezeichnet; eine befeuerte Ansteuerungsbake liegt etwa 1,5 sm SSW der Burg Duino. Im Fahrwasser und im Hafen ist eine Höchstgeschwindigkeit von 5 kn verzeichnet (Stand 2025); örtliche Anweisungen können weitere Beschränkungen enthalten. Vom Golfo di Panzano führt eine Leitung nach SSO.
+Der Hafen von Monfalcone (45°47'N, 13°33'E) liegt in der Nordwestecke des Golfo di Panzano und ist vor allem Umschlagplatz für Massengut und Standort einer großen Werft. Die Stadt liegt 1,5 sm landeinwärts und ist von See aus hinter Werft und Hafenanlagen kaum zu sehen. Das rund 2,4 sm (4,5 km) lange und 170 m breite Fahrwasser ist mit befeuerten Tonnen und Baken bezeichnet; eine befeuerte Ansteuerungsbake liegt etwa 1,5 sm SSW der Burg Duino. Im Fahrwasser und im Hafen ist eine Höchstgeschwindigkeit von 5 kn verzeichnet (Stand 2025); örtliche Anweisungen können weitere Beschränkungen enthalten. Vom Golfo di Panzano führt eine Leitung nach SSO. In der Nähe der Leitung ist Ankern immer verboten.
 
 #### Hafenbehörde
 

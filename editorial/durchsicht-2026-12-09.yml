@@ -134,6 +134,7 @@ autorenentscheidung:
   schweregrad: gering
   entscheidung: geändert
   frage: Welche Leitung, gilt ein Ankerverbot?
+  umgesetzt: true
 - id: e-024
   befund: editorial/sprachlektorat-kapitel-1-2026-12-09.yml#b-016
   abschnitt: '1.6'
