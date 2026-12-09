@@ -81,51 +81,63 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-die-strasse-von-bonifacio
+    public: true
     title: Die Straße von Bonifacio
     path: chapters/01-die-strasse-von-bonifacio
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Wind und Passage
       path: chapters/01-die-strasse-von-bonifacio/sections/01-ueberblick.md
   - id: ch-02-santa-teresa-gallura-und-capo-testa
+    public: true
     title: Santa Teresa Gallura und Capo Testa
     path: chapters/02-santa-teresa-gallura-und-capo-testa
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Capo Testa und Santa Teresa
       path: chapters/02-santa-teresa-gallura-und-capo-testa/sections/01-ueberblick.md
   - id: ch-03-palau-porto-pozzo-und-porto-liscia
+    public: true
     title: Palau, Porto Pozzo und Porto Liscia
     path: chapters/03-palau-porto-pozzo-und-porto-liscia
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Porto Pozzo, Porto Liscia und Palau
       path: chapters/03-palau-porto-pozzo-und-porto-liscia/sections/01-ueberblick.md
   - id: ch-04-la-maddalena
+    public: true
     title: La Maddalena
     path: chapters/04-la-maddalena
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: La Maddalena und die Reede
       path: chapters/04-la-maddalena/sections/01-ueberblick.md
   - id: ch-05-caprera-spargi-und-budelli
+    public: true
     title: Caprera, Spargi und Budelli
     path: chapters/05-caprera-spargi-und-budelli
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Caprera, Spargi und Budelli
       path: chapters/05-caprera-spargi-und-budelli/sections/01-ueberblick.md
   - id: ch-06-golf-von-arzachena
+    public: true
     title: Golf von Arzachena
     path: chapters/06-golf-von-arzachena
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
+      public: false
       title: Arzachena und Tre Monti
       path: chapters/06-golf-von-arzachena/sections/01-ueberblick.md
 public:
