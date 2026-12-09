@@ -2956,3 +2956,24 @@ entries:
   by: chat
   commit: e02a24be4d31117caf96dcf119c8b8e9e134df44
   note: Umsetzung Strukturlektorat Kapitel 10 (Peter, 09.12.2026)
+- kind: section
+  action: revoked
+  id: sec-09-01-ueberblick
+  at: '2026-12-09T11:16:33+00:00'
+  by: chat
+  commit: 25d07b3a31951bde7d6d8596e6c0289ec8ca5435
+  note: 'Überarbeitung nach Strukturlektorat Kapitel 9 (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
+- kind: section
+  action: revoked
+  id: sec-09-02-ansteuerung
+  at: '2026-12-09T11:16:33+00:00'
+  by: chat
+  commit: 25d07b3a31951bde7d6d8596e6c0289ec8ca5435
+  note: 'Überarbeitung nach Strukturlektorat Kapitel 9 (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
+- kind: section
+  action: revoked
+  id: sec-09-03-hafen
+  at: '2026-12-09T11:16:33+00:00'
+  by: chat
+  commit: 25d07b3a31951bde7d6d8596e6c0289ec8ca5435
+  note: 'Überarbeitung nach Strukturlektorat Kapitel 9 (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
