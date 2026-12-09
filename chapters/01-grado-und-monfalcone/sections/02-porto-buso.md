@@ -2,11 +2,11 @@
 id: sec-01-02-porto-buso
 number: '1.2'
 title: Porto Buso
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 1.2 Porto Buso
@@ -27,4 +27,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Porto Buso (45°43'N, 13°15'E) liegt am Zusammenfluss zweier Flüsse, die als Binnenwasserstraßen in die Lagune führen. Die Einfahrt ist mit befeuerten und unbefeuerten Baken bezeichnet; das enge Fahrwasser führt zwischen flachen Untiefen hindurch. Ortskundige Küstenschiffe laufen hier ein und fahren 4 sm landeinwärts nach Porto Nogaro. Ein örtlicher Lotse ist über UKW-Kanal 12 erreichbar (Stand 2025). Ohne Ortskenntnis und gesicherte Tiefeninformation sind Porto Buso und der schmale Lagunenkanal für Yachten weder Anlaufziel noch Ausweichroute; Liegeplätze für Sportboote sind nicht belegt.
+Porto Buso (45°43'N, 13°15'E) liegt am Zusammenfluss zweier Flüsse, die als Binnenwasserstraßen in die Lagune führen. Die Einfahrt ist mit befeuerten und unbefeuerten Baken bezeichnet; das enge Fahrwasser führt zwischen Untiefen hindurch. Küstenschiffe mit Ortskenntnis laufen hier ein und fahren 4 sm landeinwärts nach Porto Nogaro. Ein örtlicher Lotse ist über UKW-Kanal 12 erreichbar (Stand 2025). Ohne Ortskenntnis und gesicherte Tiefeninformation sind Porto Buso und der schmale Lagunenkanal für Yachten weder Anlaufziel noch Ausweichroute; Liegeplätze für Sportboote sind nicht belegt.
