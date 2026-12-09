@@ -12,6 +12,13 @@ Frag deinen Menschen gleich zu Beginn, bevor du etwas liest oder suchst, welcher
 
 Weißt du nicht, ob du mit GitHub arbeiten kannst, nimm Weg 2 oder 3. Merke dir die Wahl und halte dich für die ganze Aufgabe daran.
 
+**Prüfe außerdem ehrlich, ob du ins Internet kannst** (Websuche und Seiten öffnen). Das entscheidet, welche Aufgaben du übernehmen darfst:
+
+- **Mit Internetzugang:** alle Aufgaben. Für die Revierrecherche (A) ist er Pflicht.
+- **Ohne Internetzugang:** nur die Lektoratsdiagnose (B). Bitte deinen Menschen, dir den Abschnitt als Text hineinzukopieren. Übernimm keine Recherche und gib nie Wissen aus deinem Training als aktuelle Recherche aus.
+
+Jede KI darf helfen (Claude, ChatGPT, Gemini, Copilot, Le Chat, Perplexity und andere). Für die Revierrecherche braucht es Websuche und gute Kenntnis der Landessprache. Kleine oder lokal laufende Modelle eignen sich eher für die Lektoratsdiagnose.
+
 ## 1. Worum es geht
 
 Portolan ist eine Reihe von Revierführern für Segler im ganzen Mittelmeer, auf Deutsch, herausgegeben von der Portolan-Redaktion. Grundlage sind die amtlichen, gemeinfreien Seehandbücher der US-Behörde NGA (Sailing Directions Pub. 131 und Pub. 132, List of Lights Pub. 113). Sie sind verlässlich, aber knapp und teils veraltet. Daneben gibt es Hunderte Websites von Hafenbehörden, Marinas, Gemeinden, Schutzgebieten und Seglerforen, oft genauer und aktueller und meist in der **Landessprache** (Italienisch, Kroatisch, Griechisch, Türkisch, Spanisch, Französisch, Albanisch, Arabisch und andere). Bei der Törnvorbereitung gehen gerade diese fremdsprachigen Quellen fast immer unter.
