@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Überblick
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 1.1 Überblick
@@ -27,18 +27,18 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Golf von Triest (slowenisch und kroatisch Tržaški zaliv) öffnet sich zwischen Grado und Rt Gornja Savudrija, 11,5 sm SSO. Seine Nordseite ist flach und von Lagunen gesäumt, die Nordostseite hoch und steil, die Südostseite stark gegliedert und von mäßig hohen Hügeln begleitet.
+Der Golf von Triest (slowenisch Tržaški zaliv) öffnet sich zwischen Grado und Rt Gornja Savudrija, 11,5 sm SSO. Seine Nordseite ist flach und von Lagunen gesäumt, die Nordostseite hoch und steil, die Südostseite stark gegliedert und von mäßig hohen Hügeln begleitet.
 
-Kapitel 1 folgt der flachen, von Lagunen gesäumten Nordwestküste des Golfs von Porto Buso über Grado zur Isonzo-Mündung bei Punta Sdobba und in den Golfo di Panzano mit Monfalcone und Duino.
+Kapitel 1 folgt der flachen Lagunenküste von Porto Buso über Grado bis zur Isonzo-Mündung bei Punta Sdobba und endet im Golfo di Panzano mit Monfalcone und Duino.
 
 ![](bild:img-02-01-golf-von-triest-uebersicht)
 
 ### Gebrauch und Redaktionsstand
 
-Dieser Band behandelt die Küste von Grado über Triest und Slowenien bis Rt Marlera. Er beschreibt ausgewählte Häfen, Marinas, Buchten und Küstengefahren; er ist kein vollständiges Liegeplatzverzeichnis. Die allgemeinen Grundlagen zu Wetter, Wasserstand, Funk und Einreise stehen in Band 1 der Serie Adria, „Das Revier im Überblick“.
+Dieser Band behandelt die Küste von Porto Buso und Grado über Triest, Slowenien und die Westküste Istriens bis Rt Marlera. Er beschreibt ausgewählte Häfen, Marinas, Buchten und Küstengefahren; er ist kein vollständiges Liegeplatzverzeichnis. Die allgemeinen Grundlagen zu Wetter, Wasserstand, Funk und Einreise stehen in Band 1 der Serie Adria, „Das Revier im Überblick“.
 
-Redaktionsstand: Dezember 2026. Die Küstenbeschreibungen wurden mit einer Ausgabe von 2025 abgeglichen, die bis zum 5. Juli 2025 berichtigt ist; die hier aufgeführten Feuer mit dem Verzeichnis vom November 2025. Ein durchgehend bis Dezember 2026 berichtigter nautischer Datenstand ist nicht nachgewiesen. Abweichende ältere oder ungeklärte Angaben sind beim jeweiligen Inhalt gekennzeichnet.
+Redaktionsstand: Dezember 2026. Die Küstenbeschreibungen sind mit einem Segelhandbuch in der Ausgabe 2025 abgeglichen, die bis zum 5. Juli 2025 berichtigt ist, die aufgeführten Feuer mit dem Leuchtfeuerverzeichnis vom November 2025. Dass die nautischen Angaben durchgehend bis Dezember 2026 berichtigt sind, ist nicht nachgewiesen. Abweichende ältere oder ungeklärte Angaben sind beim jeweiligen Inhalt gekennzeichnet.
 
 Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort. Die Positionen beziehen sich auf WGS84.
 
-Tiefen sind übernommene Karten- oder Beschreibungswerte und keine Zusicherung der heute verfügbaren Wassertiefe. Soweit bei einer Einzelangabe kein belastbarer Höhen- oder Tiefenbezug vorliegt, ist sie nicht für eine abschließende Tiefgangs- oder Durchfahrtentscheidung geeignet. Aktuelle amtliche Karten, Berichtigungen, Navigationswarnungen und örtliche Anweisungen bleiben für die Fahrt erforderlich. Skizzen dienen der Orientierung und sind nicht zur Navigation bestimmt.
+Tiefen sind übernommene Karten- oder Beschreibungswerte und keine Zusicherung der heute verfügbaren Wassertiefe. Soweit bei einer Einzelangabe kein belastbarer Höhen- oder Tiefenbezug vorliegt, ist sie nicht für eine abschließende Tiefgangs- oder Durchfahrtentscheidung geeignet. Für die Fahrt sind neben aktuellen Karten und Berichtigungen auch Navigationswarnungen und örtliche Anweisungen zu beachten. Skizzen dienen der Orientierung und sind nicht zur Navigation bestimmt.

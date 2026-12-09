@@ -1,0 +1,28 @@
+bericht: editorial/sprachlektorat-kapitel-1-2026-12-09.md
+themen:
+- id: bezug-und-umfang
+  titel: Bandumfang, Namen und Redaktionsstand in 1.1
+  befunde: [b-001, b-002, b-003, b-004, b-005]
+- id: klarheit
+  titel: Bezüge und Satzbau in 1.2 bis 1.6
+  befunde: [b-006, b-007, b-008, b-009, b-010, b-011, b-012, b-013, b-014]
+- id: rueckfragen
+  titel: Offene Rückfragen in 1.6
+  befunde: [b-015, b-016]
+befunde:
+- {id: b-001, abschnitt: sec-01-01-ueberblick, schweregrad: wesentlich, art: sprache, thema: bezug-und-umfang, befund: "„slowenisch und kroatisch Tržaški zaliv“: kroatische Form lautet anders.", richtung: "Nur die slowenische Form nennen.", alt: "slowenisch und kroatisch Tržaški zaliv", neu: "slowenisch Tržaški zaliv", status: erledigt}
+- {id: b-002, abschnitt: sec-01-01-ueberblick, schweregrad: wesentlich, art: sprache, thema: bezug-und-umfang, befund: "Bandumfang beginnt laut Text bei Grado, der Band beginnt mit Porto Buso.", richtung: "Porto Buso nennen, Bandtitel folgen.", status: erledigt}
+- {id: b-003, abschnitt: sec-01-01-ueberblick, schweregrad: gering, art: sprache, thema: bezug-und-umfang, befund: "Wiederholung „von Lagunen gesäumt“, Nordseite gegen Nordwestküste.", richtung: "Flache Lagunenküste.", status: erledigt}
+- {id: b-004, abschnitt: sec-01-01-ueberblick, schweregrad: gering, art: sprache, thema: bezug-und-umfang, befund: "Redaktionsstand: Ausgabe und Verzeichnis ohne Bezug, Nominalstil.", richtung: "Segelhandbuch, Leuchtfeuerverzeichnis, Verbalstil.", status: erledigt}
+- {id: b-005, abschnitt: sec-01-01-ueberblick, schweregrad: gering, art: sprache, thema: bezug-und-umfang, befund: "Tiefenabsatz wiederholt den Positionshinweis.", richtung: "Auf Navigationswarnungen und örtliche Anweisungen kürzen.", status: erledigt}
+- {id: b-006, abschnitt: sec-01-02-porto-buso, schweregrad: gering, art: sprache, thema: klarheit, befund: "„flachen Untiefen“, „Ortskundige Küstenschiffe“.", richtung: "Pleonasmus streichen, Ortskenntnis umformulieren.", status: erledigt}
+- {id: b-007, abschnitt: sec-01-04-kueste-von-grado-bis-punta-sdobba, schweregrad: gering, art: sprache, thema: klarheit, befund: "„ausdehnen soll“ mehrdeutig; liegt … liegen.", richtung: "Berichten zufolge; vermutet werden.", status: erledigt}
+- {id: b-008, abschnitt: sec-01-05-punta-sdobba-und-golfo-di-panzano, schweregrad: gering, art: sprache, thema: klarheit, befund: "Klammer „(Isonzo)“, Bezug „ihrer … sie“, „als in der Karte“.", richtung: "Bezüge ausschreiben.", status: erledigt}
+- {id: b-009, abschnitt: sec-01-05-punta-sdobba-und-golfo-di-panzano, schweregrad: gering, art: sprache, thema: klarheit, befund: "Nachgestelltes Attribut „mit flachen Ufern“.", richtung: "Eigener Satzteil.", status: erledigt}
+- {id: b-010, abschnitt: sec-01-06-monfalcone, schweregrad: gering, art: sprache, thema: klarheit, befund: "Werft hängt am Massengut; km statt sm; „(2025)“.", richtung: "Standort einer Werft; 2,4 sm (4,5 km); Stand 2025.", status: erledigt}
+- {id: b-011, abschnitt: sec-01-06-monfalcone, schweregrad: gering, art: sprache, thema: klarheit, befund: "Position der Fahrwassertonne liest sich als Position der Hafeneinfahrt.", richtung: "Position hinter Fahrwassertonne.", status: erledigt}
+- {id: b-012, abschnitt: sec-01-06-monfalcone, schweregrad: gering, art: sprache, thema: klarheit, befund: "Telegrammstil bei Lepanto/Nautec, Name doppelt.", richtung: "Ganze Sätze.", status: erledigt}
+- {id: b-013, abschnitt: sec-01-06-monfalcone, schweregrad: gering, art: sprache, thema: klarheit, befund: "Vorbehaltsabsatz im Amtsstil.", richtung: "Zwei Sätze, Handlungsempfehlung.", status: erledigt}
+- {id: b-014, abschnitt: sec-01-06-monfalcone, schweregrad: gering, art: sprache, thema: klarheit, befund: "„sehr auffälligen“, liegt … liegen, Grund/Meeresboden doppelt.", richtung: "Straffen.", status: erledigt}
+- {id: b-015, abschnitt: sec-01-06-monfalcone, schweregrad: gering, art: sprache, thema: rueckfragen, befund: "„Vom Golfo di Panzano führt eine Leitung nach SSO.“ Art und Folge (Ankerverbot?) unklar.", richtung: "Nach Faktenabgleich als Warnung ausformulieren.", frage: "Welche Leitung, gilt ein Ankerverbot?", status: offen}
+- {id: b-016, abschnitt: sec-01-06-monfalcone, schweregrad: gering, art: sprache, thema: rueckfragen, befund: "„Bacino di Panzano“ nicht eingeführt.", richtung: "Begriff erklären oder ersetzen.", frage: "Was bezeichnet Bacino di Panzano hier?", status: offen}
