@@ -1466,3 +1466,18 @@ checks:
   report: editorial/schlusskorrektur-abschnitt-03-01-2026-12-09.md
   note: Schlusskorrektur-Nachprüfung 3.1 nach Umbenennung in Koprski zaliv (b-015); unabhängiger Durchgang, keine Befunde
   notes: 0
+- id: pr-147
+  kind: structure
+  scope:
+  - ch-02-triest
+  date: '2026-12-09'
+  result: passed_with_notes
+  time: '13:06'
+  commit: ea3d004ee0324e512821ec2dbf03135b44647b58
+  digests:
+    sec-02-01-sistiana-bis-barcola: sha256:cfc73be9abb92f20
+    sec-02-02-porto-di-trieste: sha256:13c35e4dc2441fce
+    sec-02-03-baia-di-muggia: sha256:db36846c2281b8f4
+  report: editorial/kapitel-02-kapitellektorat-2026-12-09.md
+  note: 'Lektorat auf Kapitelebene (Kapitel als Einheit: Reihenfolge, Doppelungen, Widersprüche, Querverweise, Übergänge, Terminologie, Vollständigkeit); keine Textänderung; 3 mittlere, 6 geringe Hinweise.'
+  notes: 9

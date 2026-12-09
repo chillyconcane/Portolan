@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Lageplan Sistiana bis Punta Sottile. Nordostküste mit Sistiana, Miramare, Valle Grignano und Barcola, Unterwasserleitung, Wasserungs- und Schutzgebiete. Hafen Triest mit Landmarken, Canale Nord und Canale Sud, Funk und VTS, Bora, Wasserstand und Hindernissen, dazu Marina San Giusto, Bacino Sacchetta und Hafenbehörde. Baia di Muggia mit Tankerverkehr, Ortshafen Muggia und Porto San Rocco.
+Lageplan Sistiana bis Punta Sottile. Nordostküste mit Sistiana, Miramare, Valle Grignano und Barcola, Wasserleitung Duino–Triest, Wasserungs- und Schutzgebiete. Hafen Triest mit Landmarken, Canale Nord und Canale Sud, Funk und VTS, Bora, Wasserstand und Hindernissen, dazu Marina San Giusto, Bacino Sacchetta und Hafenbehörde. Baia di Muggia mit Tankerverkehr, Ortshafen Muggia und Porto San Rocco.
 
 ## Ziel des Kapitels
 
@@ -12,9 +12,9 @@ Eine Yacht von der Nordostküste des Golfs nach Triest und in die Baia di Muggia
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Sistiana bis Barcola | `revision` |
-| 2.2 | Porto di Trieste | `revision` |
-| 2.3 | Baia di Muggia | `revision` |
+| 2.1 | Sistiana bis Barcola | `approved` |
+| 2.2 | Porto di Trieste | `approved` |
+| 2.3 | Baia di Muggia | `approved` |
 
 ## Kapitelstatus
 
