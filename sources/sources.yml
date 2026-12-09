@@ -1,4 +1,26 @@
 references:
+- id: src-adm-circolare-11-2026
+  type: legislation
+  title: Circolare 11/2026 – Modalità di applicazione del regime di ammissione temporanea, imbarcazioni impiegate per uso privato e commerciale
+  author:
+  - literal: Agenzia delle Dogane e dei Monopoli, Direzione Dogane
+  issued:
+    date-parts:
+    - - 2026
+      - 5
+      - 15
+  URL: https://www.adm.gov.it/portale/documents/20182/240887468/279668-15052026++Circolare+11-26++dogane.pdf/d2baa5fd-4450-8a98-00bc-86ccf27f54a7?t=1778853866069
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 9
+  gw:
+    kind: norm
+    version_date: '2026-05-15'
+    license: Amtliches Werk (Art. 5 L. 633/1941), nur zitiert
+    attribution: Agenzia delle Dogane e dei Monopoli, Circolare 11/2026 (Prot. 279668)
+  note: Volltext am 09.12.2026 gelesen. Abschn. 1 mit Fußnote 2 (Frist beginnt nach Ausreise und Wiedereinreise neu), Abschn. 2 und 3 (Nutzer, gewerbliche Yachten). Gegenprüfung zum Forenhinweis fq-001 (Cruisers Forum, Beitrag 4091896, 16.08.2026).
 - id: src-nga-pub131-2025
   type: book
   title: Sailing Directions (Enroute) Western Mediterranean, Pub. 131
