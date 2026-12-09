@@ -236,7 +236,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-10-01-westkueste-istriens-im-ueberblick
-      title: Westküste Istriens im Überblick
+      title: Südspitze Istriens im Überblick
       path: chapters/10-medulin-und-kap-kamenjak/sections/01-westkueste-istriens-im-ueberblick.md
     - id: sec-10-02-rt-kamenjak
       title: Rt Kamenjak

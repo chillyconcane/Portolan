@@ -2,20 +2,20 @@
 
 ## Kurzbeschreibung
 
-Küstenform, Landschaft und vorgelagerte Gefahren Westistriens. Rt Kamenjak, Hrid Porer und Plićina Albanež als Landmarken und Gefahrenstellen. Medulinski zaljev, vorgelagerte Inseln und die überlieferte Ankerlage bei Fenera. Rt Marlera, Übergang zum Kvarner, Marina Pomer, Porto Volme und Schutzlandschaft Kamenjak.
+Südspitze Istriens zwischen Rt Kamenjak und Rt Marlera: Überblick mit Lageplan, Rt Kamenjak mit Hrid Porer und Plićina Albanež, Medulinski zaljev mit Ankerlage bei Fenera, Zufahrt, ACI Marina Pomer, Porto Volme und Hafenbehörde, Rt Marlera als Grenze zum Kvarner; Feuer je Ort mit Stand November 2025.
 
 ## Ziel des Kapitels
 
-Küstenform, Landschaft und vorgelagerte Gefahren Westistriens. Rt Kamenjak, Hrid Porer und Plićina Albanež als Landmarken und Gefahrenstellen. Medulinski zaljev, vorgelagerte Inseln und die überlieferte Ankerlage bei Fenera. Rt Marlera, Übergang zum Kvarner, Marina Pomer, Porto Volme und Schutzlandschaft Kamenjak.
+Die Südspitze Istriens sicher runden, im Medulinski zaljev einen Liege- oder Ankerplatz finden und den Übergang zum Kvarner einordnen.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 10.1 | Westküste Istriens im Überblick | `approved` |
-| 10.2 | Rt Kamenjak | `approved` |
-| 10.3 | Medulinski zaljev | `approved` |
-| 10.4 | Rt Marlera | `approved` |
+| 10.1 | Südspitze Istriens im Überblick | `revision` |
+| 10.2 | Rt Kamenjak | `revision` |
+| 10.3 | Medulinski zaljev | `revision` |
+| 10.4 | Rt Marlera | `revision` |
 
 ## Kapitelstatus
 

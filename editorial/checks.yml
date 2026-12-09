@@ -901,3 +901,35 @@ checks:
   report: editorial/strukturlektorat-kapitel-06-2026-12-09.md
   note: Strukturlektorat Kapitel 6, Erstprüfung
   notes: 10
+- id: pr-121
+  kind: structure
+  scope:
+  - ch-10-medulin-und-kap-kamenjak
+  date: '2026-12-09'
+  result: failed
+  time: '11:16'
+  commit: e02a24be4d31117caf96dcf119c8b8e9e134df44
+  digests:
+    sec-10-01-westkueste-istriens-im-ueberblick: sha256:2eb55f5e58c8004e
+    sec-10-02-rt-kamenjak: sha256:0ba3b4c1401bd395
+    sec-10-03-medulinski-zaljev: sha256:a0402eae60214245
+    sec-10-04-rt-marlera: sha256:ef607be13a6a832a
+  report: editorial/kapitel-10-strukturlektorat-2026-12-09.md
+  note: Diagnose; 2 wesentliche Aufbaubefunde (b-001, b-004)
+  notes: 10
+- id: pr-122
+  kind: structure
+  scope:
+  - ch-10-medulin-und-kap-kamenjak
+  date: '2026-12-09'
+  result: passed
+  time: '11:20'
+  commit: 43651156dea2318dcb8a1848330e3be00a7c6de8
+  digests:
+    sec-10-01-westkueste-istriens-im-ueberblick: sha256:eb0aa45068aaa2b9
+    sec-10-02-rt-kamenjak: sha256:8c0234c69ddccf3b
+    sec-10-03-medulinski-zaljev: sha256:1b44f0d14a29350f
+    sec-10-04-rt-marlera: sha256:1b300df8d99ffeb4
+  report: editorial/kapitel-10-strukturlektorat-2026-12-09.md
+  note: Wiederholung nach Umsetzung; kein neuer Strukturbefund.
+  notes: 0
