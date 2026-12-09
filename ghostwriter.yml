@@ -81,47 +81,59 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-palma
+    public: true
     title: Palma
     path: chapters/01-palma
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Hafen und Erkennung
       path: chapters/01-palma/sections/01-ueberblick.md
     - id: sec-01-02-wind-wasserstand-und-ansteuerung
+      public: false
       title: Wind, Wasserstand und Ansteuerung
       path: chapters/01-palma/sections/02-wind-wasserstand-und-ansteuerung.md
   - id: ch-02-die-bucht-von-palma
+    public: true
     title: Die Bucht von Palma
     path: chapters/02-die-bucht-von-palma
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Offene Bucht zwischen den Kaps
       path: chapters/02-die-bucht-von-palma/sections/01-ueberblick.md
     - id: sec-02-02-cala-figuera-toro-und-santa-ponca
+      public: false
       title: Cala Figuera, Toro und Santa Ponça
       path: chapters/02-die-bucht-von-palma/sections/02-cala-figuera-toro-und-santa-ponca.md
   - id: ch-03-andratx-und-dragonera
+    public: true
     title: Andratx und Dragonera
     path: chapters/03-andratx-und-dragonera
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Port d’Andratx
       path: chapters/03-andratx-und-dragonera/sections/01-ueberblick.md
     - id: sec-03-02-sa-dragonera-und-der-freu
+      public: false
       title: Sa Dragonera und der Freu
       path: chapters/03-andratx-und-dragonera/sections/02-sa-dragonera-und-der-freu.md
   - id: ch-04-soller-und-die-nordwestkueste
+    public: true
     title: Sóller und die Nordwestküste
     path: chapters/04-soller-und-die-nordwestkueste
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Die klippige Nordwestküste
       path: chapters/04-soller-und-die-nordwestkueste/sections/01-ueberblick.md
     - id: sec-04-02-port-de-soller
+      public: false
       title: Port de Sóller
       path: chapters/04-soller-und-die-nordwestkueste/sections/02-port-de-soller.md
 public:
