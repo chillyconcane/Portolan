@@ -2,11 +2,11 @@
 id: sec-05-03-luka-dajla
 number: '5.3'
 title: Luka Dajla
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.3 Luka Dajla

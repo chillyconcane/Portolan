@@ -2,11 +2,11 @@
 id: sec-05-01-rt-savudrija
 number: '5.1'
 title: Rt Savudrija
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.1 Rt Savudrija

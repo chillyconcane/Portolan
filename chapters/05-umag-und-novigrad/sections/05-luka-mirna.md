@@ -2,11 +2,11 @@
 id: sec-05-05-luka-mirna
 number: '5.5'
 title: Luka Mirna
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.5 Luka Mirna
