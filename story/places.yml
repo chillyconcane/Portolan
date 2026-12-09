@@ -451,7 +451,7 @@ places:
   - sec-01-04-kueste-von-grado-bis-punta-sdobba
   - sec-02-02-porto-di-trieste
   - sec-02-03-baia-di-muggia
-  short: Im Band als Ort und Hafen im Abschnitt 1.4 behandelt.
+  short: Ortshafen am Südufer der Baia di Muggia, im Band in Abschnitt 2.3 behandelt.
   position:
     lat: 45.60752
     lon: 13.76668
@@ -463,8 +463,8 @@ places:
   name: Marina San Giusto
   kind: Marina
   sections:
-  - sec-02-03-baia-di-muggia
-  short: Im Band als Marina im Abschnitt 2.3 behandelt.
+  - sec-02-02-porto-di-trieste
+  short: Im Band als Marina im Abschnitt 2.2 behandelt.
   position:
     lat: 45.64949
     lon: 13.75798
@@ -476,8 +476,8 @@ places:
   name: Bacino Sacchetta
   kind: Hafenbecken
   sections:
-  - sec-02-03-baia-di-muggia
-  short: Im Band als Hafenbecken im Abschnitt 2.3 behandelt.
+  - sec-02-02-porto-di-trieste
+  short: Im Band als Hafenbecken im Abschnitt 2.2 behandelt.
   position:
     lat: 45.65007
     lon: 13.75574
@@ -490,7 +490,7 @@ places:
   kind: Marina
   sections:
   - sec-02-03-baia-di-muggia
-  short: Im Band als Marina im Abschnitt 2.3 behandelt.
+  short: Im Band als Marina im Abschnitt 2.2 behandelt.
   position:
     lat: 45.61083
     lon: 13.75228

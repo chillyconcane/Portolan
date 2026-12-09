@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Sistiana, Miramare, Grignano und Barcola; Küstenmerkmale, Wrack und Wasserungsgebiete. Triester Hafenteile, Verkehrswege, Landmarken, Bora, Wasserstandsänderungen und Hindernisse. Baia di Muggia, Tankerverkehr und die Liegeplatzanlagen San Giusto, Sacchetta und Porto San Rocco.
+Lageplan Sistiana bis Punta Sottile. Nordostküste mit Sistiana, Miramare, Valle Grignano und Barcola, Unterwasserleitung, Wasserungs- und Schutzgebiete. Hafen Triest mit Landmarken, Canale Nord und Canale Sud, Funk und VTS, Bora, Wasserstand und Hindernissen, dazu Marina San Giusto, Bacino Sacchetta und Hafenbehörde. Baia di Muggia mit Tankerverkehr, Ortshafen Muggia und Porto San Rocco.
 
 ## Ziel des Kapitels
 
-Sistiana, Miramare, Grignano und Barcola; Küstenmerkmale, Wrack und Wasserungsgebiete. Triester Hafenteile, Verkehrswege, Landmarken, Bora, Wasserstandsänderungen und Hindernisse. Baia di Muggia, Tankerverkehr und die Liegeplatzanlagen San Giusto, Sacchetta und Porto San Rocco.
+Eine Yacht von der Nordostküste des Golfs nach Triest und in die Baia di Muggia führen: Gefahren und Schutzgebiete der Steilküste kennen, den Verkehr der Großschifffahrt und seine Funkregelung einschätzen und die Liegemöglichkeiten im Stadtzentrum und bei Muggia finden.
 
 ## Abschnitte
 
