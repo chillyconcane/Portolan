@@ -82,156 +82,201 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-trogir-und-ciovo
+    public: true
     title: Trogir und Čiovo
     path: chapters/01-trogir-und-ciovo
     status: in_progress
     sections:
     - id: sec-01-01-rt-ploca-bis-stari-trogir
+      public: false
       title: Rt Ploča bis Stari Trogir
       path: chapters/01-trogir-und-ciovo/sections/01-rt-ploca-bis-stari-trogir.md
     - id: sec-01-02-drvenik-und-drvenicki-kanal
+      public: false
       title: Drvenik und Drvenički kanal
       path: chapters/01-trogir-und-ciovo/sections/02-drvenik-und-drvenicki-kanal.md
     - id: sec-01-03-trogirski-zaljev
+      public: false
       title: Trogirski zaljev
       path: chapters/01-trogir-und-ciovo/sections/03-trogirski-zaljev.md
     - id: sec-01-04-trogir-und-trogirski-kanal
+      public: false
       title: Trogir und Trogirski kanal
       path: chapters/01-trogir-und-ciovo/sections/04-trogir-und-trogirski-kanal.md
     - id: sec-01-05-ciovo
+      public: false
       title: Čiovo
       path: chapters/01-trogir-und-ciovo/sections/05-ciovo.md
   - id: ch-02-kastela-und-split
+    public: true
     title: Kaštela und Split
     path: chapters/02-kastela-und-split
     status: in_progress
     sections:
     - id: sec-02-01-splitski-kanal-und-plic-macina
+      public: false
       title: Splitski kanal und Plić Mačina
       path: chapters/02-kastela-und-split/sections/01-splitski-kanal-und-plic-macina.md
     - id: sec-02-02-split
+      public: false
       title: Split
       path: chapters/02-kastela-und-split/sections/02-split.md
     - id: sec-02-03-kastelanski-zaljev
+      public: false
       title: Kaštelanski zaljev
       path: chapters/02-kastela-und-split/sections/03-kastelanski-zaljev.md
   - id: ch-03-solta
+    public: true
     title: Šolta
     path: chapters/03-solta
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/03-solta/sections/01-ueberblick.md
     - id: sec-03-02-splitska-vrata
+      public: false
       title: Splitska vrata
       path: chapters/03-solta/sections/02-splitska-vrata.md
     - id: sec-03-03-soltanski-kanal
+      public: false
       title: Šoltanski kanal
       path: chapters/03-solta/sections/03-soltanski-kanal.md
   - id: ch-04-brac
+    public: true
     title: Brač
     path: chapters/04-brac
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/04-brac/sections/01-ueberblick.md
     - id: sec-04-02-suedkueste-bol
+      public: false
       title: 'Südküste: Bol'
       path: chapters/04-brac/sections/02-suedkueste-bol.md
     - id: sec-04-03-ostende-sumartin-und-povlja
+      public: false
       title: 'Ostende: Sumartin und Povlja'
       path: chapters/04-brac/sections/03-ostende-sumartin-und-povlja.md
     - id: sec-04-04-nordkueste-pucisca-supetar-sutivan
+      public: false
       title: 'Nordküste: Pučišća, Supetar, Sutivan'
       path: chapters/04-brac/sections/04-nordkueste-pucisca-supetar-sutivan.md
     - id: sec-04-05-westende-milna
+      public: false
       title: 'Westende: Milna'
       path: chapters/04-brac/sections/05-westende-milna.md
     - id: sec-04-06-bracki-kanal
+      public: false
       title: Brački kanal
       path: chapters/04-brac/sections/06-bracki-kanal.md
   - id: ch-05-omis-und-die-makarska-riviera
+    public: true
     title: Omiš und die Makarska-Riviera
     path: chapters/05-omis-und-die-makarska-riviera
     status: in_progress
     sections:
     - id: sec-05-01-dugi-rat-und-omis
+      public: false
       title: Dugi Rat und Omiš
       path: chapters/05-omis-und-die-makarska-riviera/sections/01-dugi-rat-und-omis.md
     - id: sec-05-02-uvala-vrulja
+      public: false
       title: Uvala Vrulja
       path: chapters/05-omis-und-die-makarska-riviera/sections/02-uvala-vrulja.md
     - id: sec-05-03-makarska
+      public: false
       title: Makarska
       path: chapters/05-omis-und-die-makarska-riviera/sections/03-makarska.md
     - id: sec-05-04-makarska-riviera-bis-gradac
+      public: false
       title: Makarska-Riviera bis Gradac
       path: chapters/05-omis-und-die-makarska-riviera/sections/04-makarska-riviera-bis-gradac.md
   - id: ch-06-hvar-stadt-und-pakleni-otoci
+    public: true
     title: Hvar-Stadt und Pakleni otoci
     path: chapters/06-hvar-stadt-und-pakleni-otoci
     status: in_progress
     sections:
     - id: sec-06-01-hvar
+      public: false
       title: Hvar
       path: chapters/06-hvar-stadt-und-pakleni-otoci/sections/01-hvar.md
     - id: sec-06-02-pakleni-otoci
+      public: false
       title: Pakleni otoci
       path: chapters/06-hvar-stadt-und-pakleni-otoci/sections/02-pakleni-otoci.md
     - id: sec-06-03-pakleni-kanal
+      public: false
       title: Pakleni kanal
       path: chapters/06-hvar-stadt-und-pakleni-otoci/sections/03-pakleni-kanal.md
     - id: sec-06-04-luka-hvar
+      public: false
       title: Luka Hvar
       path: chapters/06-hvar-stadt-und-pakleni-otoci/sections/04-luka-hvar.md
   - id: ch-07-stari-grad-und-jelsa
+    public: true
     title: Stari Grad und Jelsa
     path: chapters/07-stari-grad-und-jelsa
     status: in_progress
     sections:
     - id: sec-07-01-starigradski-zaljev
+      public: false
       title: Starigradski zaljev
       path: chapters/07-stari-grad-und-jelsa/sections/01-starigradski-zaljev.md
     - id: sec-07-02-hvarski-kanal
+      public: false
       title: Hvarski kanal
       path: chapters/07-stari-grad-und-jelsa/sections/02-hvarski-kanal.md
     - id: sec-07-03-vrboska-und-jelsa
+      public: false
       title: Vrboska und Jelsa
       path: chapters/07-stari-grad-und-jelsa/sections/03-vrboska-und-jelsa.md
     - id: sec-07-03-sucuraj
+      public: false
       title: Sućuraj
       path: chapters/07-stari-grad-und-jelsa/sections/03-sucuraj.md
   - id: ch-08-vis-und-komiza
+    public: true
     title: Vis und Komiža
     path: chapters/08-vis-und-komiza
     status: in_progress
     sections:
     - id: sec-08-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/08-vis-und-komiza/sections/01-ueberblick.md
     - id: sec-08-02-komiza
+      public: false
       title: Komiža
       path: chapters/08-vis-und-komiza/sections/02-komiza.md
     - id: sec-08-03-viska-luka
+      public: false
       title: Viška luka
       path: chapters/08-vis-und-komiza/sections/03-viska-luka.md
     - id: sec-08-04-verbote
+      public: false
       title: Verbote
       path: chapters/08-vis-und-komiza/sections/04-verbote.md
   - id: ch-09-bisevo-und-die-ausseninseln
+    public: true
     title: Biševo und die Außeninseln
     path: chapters/09-bisevo-und-die-ausseninseln
     status: in_progress
     sections:
     - id: sec-09-01-bisevo
+      public: false
       title: Biševo
       path: chapters/09-bisevo-und-die-ausseninseln/sections/01-bisevo.md
     - id: sec-09-02-sveti-andrija-und-brusnik
+      public: false
       title: Sveti Andrija und Brusnik
       path: chapters/09-bisevo-und-die-ausseninseln/sections/02-sveti-andrija-und-brusnik.md
     - id: sec-09-03-jabuka
+      public: false
       title: Jabuka
       path: chapters/09-bisevo-und-die-ausseninseln/sections/03-jabuka.md
 style:
