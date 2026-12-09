@@ -23,6 +23,8 @@ Amtliche Seewetterangebote, Warnungen, nIS und fahrzeugabhängige Teilnahme an K
 
 Vollständiger Aussagenabgleich und Korrekturschleife am 07.12.2026: research/kapitel-3-aussagenabgleich-2026-12-07.md. Redaktioneller Abschlussbericht: editorial/kapitel-3-veroeffentlichungspruefung-2026-12-07.md.
 
+Küstenfunkstellen, Sendeplan (Stand 06.12.2026), Kanalhinweis und NAVTEX am 09.12.2026 aus Abschnitt 1.1 hierher verschoben (Strukturlektorat Kapitel 1, editorial/strukturlektorat-kapitel-1-2026-12-09.yml, b-001). Belege: src-plovput-msi, src-plovput-coast-radio.
+
 ## Manuskript
 
 Stand der nachfolgend beschriebenen Angebote und Verfahren: 7. Dezember 2026.
@@ -32,6 +34,16 @@ Stand der nachfolgend beschriebenen Angebote und Verfahren: 7. Dezember 2026.
 Vor dem Auslaufen sind der Bericht für das vorgesehene Seegebiet und die zugehörigen Warnungen zu lesen. Ausgabezeit, Vorhersagezeitraum und Gebietsgrenzen sind zu prüfen; bei Warnungen ist zusätzlich zu beachten, ob ein Endzeitpunkt genannt wird oder sie bis zur Aufhebung gelten. Ein Bericht für die gesamte Adria beschreibt nicht die Verhältnisse jeder einzelnen Einfahrt. Während des Törns muss die Besatzung neuere Berichte aufnehmen und Änderungen mit der Route und den Ausweichmöglichkeiten abgleichen.
 
 Der kroatische Wetterdienst DHMZ veröffentlicht einen Seewetterbericht für Kleinfahrzeuge mit Warnungen, Wetterlage und Vorhersage. Plovput verbreitet über die Küstenfunkstellen Wetterberichte einschließlich Sturmwarnungen auf Kroatisch und Englisch. Die erreichbaren Sender und Kanäle sind schon vor dem Auslaufen anhand des vorgesehenen Seegebiets zu bestimmen.
+
+Die kroatischen Küstenfunkstellen sind **Rijeka Radio, Split Radio und Dubrovnik Radio**. Sie senden auf UKW Seewetterberichte mit Sturmwarnungen und Vorhersagen sowie nautische Warnnachrichten; Split Radio verbreitet Sicherheitsmeldungen auch über NAVTEX. Die Kanäle unterscheiden sich je nach Küstenfunkstelle und Senderstandort, der Empfang hängt von Standort und Funkbedingungen ab.
+
+Sendezeiten der Wetterberichte, Stand 6. Dezember 2026, alle Zeiten **UTC**. Sendezeiten und Kanäle können sich ändern und sind vor dem Törn in der aktuellen Veröffentlichung von Plovput zu prüfen.
+
+| Küstenfunkstelle | Sendezeiten UTC |
+| --- | --- |
+| Rijeka Radio | 00:30, 05:30, 12:30, 19:30 |
+| Split Radio | 00:45, 05:45, 12:45, 19:45 |
+| Dubrovnik Radio | 01:20, 06:20, 13:20, 20:20 |
 
 ### Weitere amtliche Angebote
 

@@ -8,9 +8,7 @@ befunde:
     und enthält einen metatextuellen Einschub. Inhaltlich richtig; optionale Straffung,
     kein Sachfehler und kein wesentlicher Veröffentlichungsblocker allein aus dieser
     Formulierung.
-  richtung: Nach Neubewertung im Gespräch nur Straffungsvorschlag. Unfallbericht und
-    persönliche Einordnung können bleiben. Keine Änderung des abgeschlossenen Abschnitts
-    1.1 im Auftrag zu Kapitel 3–5.
+  richtung: 'Nach Neubewertung im Gespräch nur Straffungsvorschlag. Unfallbericht und persönliche Einordnung können bleiben. Keine Änderung des abgeschlossenen Abschnitts 1.1 im Auftrag zu Kapitel 3–5. Nachtrag 09.12.2026: Mit der Überarbeitung nach dem Regelwerk vom 07.12.2026 (Commit 0dc9e2b) erledigt: Unfallbericht und Schlussabsatz entfallen; im Strukturlektorat Kapitel 1 vom 09.12.2026 nachgeprüft.'
   alt: 'Dieser Vorfall liegt zwar Jahre zurück, zeigt aber, wie groß der Druck eines
     festen Rückgabetermins werden kann. Der Druck, einen Übergabetermin einzuhalten,
     ist kein besonderes Problem bei Bora: Er kann bei jeder gefährlichen Wetterlage
@@ -23,7 +21,6 @@ befunde:
     werden. Lässt das Wetter eine sichere Querung nicht zu, muss auch die Übergabe
     verschoben werden können.
   status: erledigt
-  notiz: 'Mit der Überarbeitung nach dem Regelwerk vom 07.12.2026 (Commit 0dc9e2b) erledigt: Unfallbericht und Schlussabsatz entfallen; im Strukturlektorat Kapitel 1 vom 09.12.2026 nachgeprüft.'
 - id: b-002
   abschnitt: sec-02-02-weitere-winde-und-gewitter
   art: aufbau
@@ -32,12 +29,8 @@ befunde:
     und Seiche ausführlich erklärt; 2.2 wiederholt diese Grundlagen nahezu vollständig.
     Der eigene Springtidenabsatz in 1.2 wiederholt außerdem unmittelbar die zuvor
     beschriebene Überlagerung mit hohem astronomischem Wasserstand.
-  richtung: In 1.2 die Wirkung des Jugo und die Folge für den Törn erhalten; Definitionen
-    von Springtide/Seiche sowie das allgemeine Zusammenwirken ausführlich in 2.2 bündeln.
-    Bereits vorhandenen Verweis 2.2 nutzen. Abschnitt 1.2 ist abgeschlossen, deshalb
-    keine Änderung ohne Wiederöffnen.
+  richtung: 'In 1.2 die Wirkung des Jugo und die Folge für den Törn erhalten; Definitionen von Springtide/Seiche sowie das allgemeine Zusammenwirken ausführlich in 2.2 bündeln. Bereits vorhandenen Verweis 2.2 nutzen. Abschnitt 1.2 ist abgeschlossen, deshalb keine Änderung ohne Wiederöffnen. Nachtrag 09.12.2026: Mit der Überarbeitung nach dem Regelwerk vom 07.12.2026 (Commit 0dc9e2b) erledigt: Erklärung auf einen Absatz mit Verweis auf 2.2 gekürzt; im Strukturlektorat Kapitel 1 vom 09.12.2026 nachgeprüft.'
   status: erledigt
-  notiz: 'Mit der Überarbeitung nach dem Regelwerk vom 07.12.2026 (Commit 0dc9e2b) erledigt: Erklärung auf einen Absatz mit Verweis auf 2.2 gekürzt; im Strukturlektorat Kapitel 1 vom 09.12.2026 nachgeprüft.'
 - id: b-003
   abschnitt: sec-04-02-wetterdienste-und-vts
   art: sprache
