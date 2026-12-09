@@ -759,3 +759,18 @@ checks:
   report: editorial/sprachlektorat-kapitel-4-2026-12-09.md
   note: Sprachlektorat Kapitel 4, Hinweise L-01 bis L-12 umgesetzt; offen b-013, b-014
   notes: 2
+- id: pr-031
+  kind: proofreading
+  scope:
+  - ch-04-piran-und-portoroz
+  date: '2026-12-09'
+  result: passed_with_notes
+  time: '10:59'
+  commit: 8bcca53e0c5da5ef7c26ab342bb15f9ba48e6c40
+  digests:
+    sec-04-01-piranski-zaliv: sha256:5ea85f31eb807bdd
+    sec-04-02-piran: sha256:d1bb210f55102d70
+    sec-04-03-portoroz: sha256:a5be3b67fb670a24
+  report: editorial/schlusskorrektur-kapitel-4-2026-12-09.md
+  note: 'Schlusskorrektur Kapitel 4, b-013 bis b-015 umgesetzt; offen F-1, F-2 (Fakten, #1305)'
+  notes: 2

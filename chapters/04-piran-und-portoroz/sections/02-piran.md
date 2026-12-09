@@ -17,7 +17,7 @@ Piran als Ort und Hafen: Landmarken, Ansteuerung um Rt Madona, Gefahren und Natu
 
 ## Kurzbeschreibung
 
-Piran auf Rt Madona: Hafeneinfahrt und Feuer, Abwasserleitung, Wrack, Naturschutzgebiet, Stadthafen und Grenzformalitäten.
+Piran auf der Halbinsel von Rt Madona: Hafeneinfahrt und Feuer, Abwasserleitung, Wrack, Naturschutzgebiet, Stadthafen und Grenzformalitäten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
