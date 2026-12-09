@@ -95,3 +95,53 @@ main>header.hero+section>h2{display:none}
 .top:has(+main>header.hero){position:relative;z-index:1;top:1.2rem;height:0;padding:0 3rem}
 @media(max-width:700px){.top:has(+main>header.hero){padding:0 2.4rem}header.hero{padding-top:4.5rem}}
 @media(max-width:480px){header.hero::after{top:auto;bottom:1.6rem;width:4rem}header.hero h1{padding-right:0}header.hero .lead{padding-right:3rem}}
+
+/* Neues Aussehen „Klar und modern“ mit Kompasslinien im Kopf (Peter, 09.12.2026): wird nach dem Marineatelier geladen und übersteuert es. */
+:root{--bg:#ffffff;--soft:#f4f5f7;--card:#ffffff;--fg:#0e1726;--muted:#5b6473;--line:#e3e6eb;--accent:#0d2c54;--contrast:#c8102e;--on-accent:#fff;--stripbg:#f4f5f7;--volborder:1px solid #dfe3e8;
+ --font-head:"Inter","Helvetica Neue",Arial,system-ui,sans-serif;--font-ui:"Inter","Helvetica Neue",Arial,system-ui,sans-serif;--font-body:"Charter","Iowan Old Style",Georgia,serif;--radius:12px}
+@media(prefers-color-scheme:dark){:root{--bg:#fff;--soft:#f4f5f7;--fg:#0e1726;--muted:#5b6473;--line:#e3e6eb;--accent:#0d2c54}}
+.top:has(+main>header.hero) nav a{color:#fff}
+header.hero{border:0;border-radius:20px;background:#0d2c54 linear-gradient(120deg,#0d2c54 0,#14417a 100%);padding:5rem 40% 4.5rem 3.5rem;min-height:22rem}
+header.hero::before{content:'Revierführer für das Mittelmeer';text-transform:none;font:500 1rem/1.5 var(--font-ui);letter-spacing:0;color:#9fb6d8}
+header.hero::after{mix-blend-mode:normal;background-color:#fff;background-size:88%;box-shadow:0 0 0 10px rgba(255,255,255,.08),0 0 0 22px rgba(255,255,255,.05)}
+header.hero h1{font:700 clamp(3.2rem,7vw,6rem)/1 var(--font-head);font-style:normal;letter-spacing:-.045em;color:#fff}
+.shelf-series{grid-template-columns:repeat(auto-fill,minmax(min(100%,21rem),1fr));gap:1.2rem;align-items:start}
+.series-tile details{border-radius:16px;background:var(--card);border:1px solid var(--line);transition:box-shadow .2s}
+.series-tile details:hover{box-shadow:0 10px 30px rgba(13,44,84,.10)}
+.series-tile details[open]{grid-column:1/-1}
+.series-tile details::before{display:none}
+.series-tile summary{grid-template-columns:minmax(0,1fr) 2.2rem;grid-template-rows:auto auto;min-height:0;padding:1.2rem 1.3rem 1.4rem;gap:1rem}
+.series-tile summary:hover{background:transparent}
+.series-tile .strip{grid-column:1/-1;grid-row:1;min-height:9rem;border-radius:10px;background:var(--stripbg)}
+.series-tile .strip::before{display:none}
+.series-tile .label{grid-column:1;grid-row:2;gap:.35rem}
+.series-tile .label strong{font:650 1.45rem/1.15 var(--font-head);letter-spacing:-.02em;color:var(--fg)}
+.series-tile .badge{background:transparent;padding:0;color:var(--muted);font:500 .85rem var(--font-ui)}
+.series-tile summary::after{grid-column:2;grid-row:2;align-self:end;width:2.2rem;height:2.2rem;font-size:1.5rem;background:var(--soft);color:var(--accent)}
+.series-tile details[open] summary::after{background:var(--accent);color:#fff}
+.strip .vol{flex-basis:4.6rem;max-width:4.6rem;transform:none;margin-left:.5rem;border-radius:3px;box-shadow:0 4px 12px rgba(13,44,84,.12)}
+.strip .vol:nth-child(even){transform:none}.strip .vol:first-child{margin-left:0}
+.strip .more{background:#fff;border-radius:99px;padding:.2rem .55rem;color:var(--accent);font-size:.8rem}
+.volumes li{border-radius:10px;background:var(--soft)}
+.series-card h3{color:var(--fg);font-weight:650}
+section>h2{font:700 1.6rem var(--font-head);letter-spacing:-.02em;color:var(--fg)}
+.plain li{padding:.45rem 0;border-bottom:1px solid var(--line)}
+.foot{color:var(--muted)}
+.book h1{font:700 clamp(2.4rem,5vw,4rem)/1.05 var(--font-head);letter-spacing:-.04em}.book .cover{border-radius:6px;box-shadow:0 10px 30px rgba(13,44,84,.15)}
+@media(max-width:700px){header.hero{padding:4.5rem 38% 3rem 1.6rem;border-radius:14px}}
+.series-tile .strip{width:100%;justify-self:stretch;gap:.6rem;padding:1rem}
+.strip .vol{flex:0 0 4.4rem;width:4.4rem;margin-left:0}
+.series-tile .strip{max-width:none}
+/* Kompasslinien wie auf Portolankarten im Kopfblock. */
+header.hero{background:
+  repeating-conic-gradient(from 0deg at 79% 50%,rgba(255,255,255,.13) 0 .25deg,transparent .25deg 11.25deg),
+  repeating-conic-gradient(from 5.6deg at 8% 120%,rgba(159,182,216,.12) 0 .2deg,transparent .2deg 11.25deg),
+  radial-gradient(circle at 79% 50%,rgba(255,255,255,.08) 0 9rem,transparent 9.05rem 11rem,rgba(255,255,255,.06) 11.05rem 11.2rem,transparent 11.25rem),
+  linear-gradient(120deg,#0d2c54 0,#14417a 100%)}
+/* Autor nicht anzeigen (Kacheln, aufgeklappte Reihe, Buchseite). */
+.series-tile .label .muted,.series-card>h3+p.muted,.book>h1+p.muted{display:none}
+/* Reihenname steht schon auf der Kachel, im Akkordeon nicht noch einmal. */
+.series-card>h3,.series-card>p:has(>a.start){display:none}
+.series-card>p:first-of-type{margin-top:0}
+.series-tile .strip{gap:.45rem;padding:1rem .8rem}.strip .vol{flex:0 0 3.9rem;width:3.9rem;max-width:3.9rem}
+.shelf-series>li:has(details[open]){grid-column:1/-1}
