@@ -1,0 +1,82 @@
+{
+  "license": "ODbL-1.0",
+  "places": [
+    {
+      "label": "Karaburun",
+      "osm": {
+        "type": "node",
+        "id": 260633616,
+        "lat": 38.6354423,
+        "lon": 26.5098027,
+        "tags": {
+          "name": "Karaburun",
+          "place": "town",
+          "wikidata": "Q743314"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "İzmir",
+      "osm": {
+        "type": "node",
+        "id": 428039507,
+        "lat": 38.4192537,
+        "lon": 27.128469,
+        "tags": {
+          "name": "İzmir",
+          "name:de": "Izmir",
+          "name:en": "İzmir",
+          "place": "city",
+          "wikidata": "Q35997"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Foça",
+      "osm": {
+        "type": "node",
+        "id": 260633640,
+        "lat": 38.668916,
+        "lon": 26.7547749,
+        "tags": {
+          "name": "Foça",
+          "place": "town",
+          "wikidata": "Q1921294"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Dikili",
+      "osm": {
+        "type": "node",
+        "id": 251540499,
+        "lat": 39.0749706,
+        "lon": 26.8892495,
+        "tags": {
+          "name": "Dikili",
+          "place": "town",
+          "wikidata": "Q992364"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Ayvalık",
+      "osm": {
+        "type": "node",
+        "id": 411669667,
+        "lat": 39.3180962,
+        "lon": 26.6916708,
+        "tags": {
+          "name": "Ayvalık",
+          "place": "town",
+          "wikidata": "Q793383"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    }
+  ]
+}
