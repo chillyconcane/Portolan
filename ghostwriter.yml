@@ -81,36 +81,45 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-westkueste-von-platamonas-bis-zum-axios
+    public: true
     title: Westküste von Platamonas bis zum Axios
     path: chapters/01-westkueste-von-platamonas-bis-zum-axios
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: 'Platamonas bis Axios: flache Küstensäume'
       path: chapters/01-westkueste-von-platamonas-bis-zum-axios/sections/01-ueberblick.md
     - id: sec-01-02-flussmuendungen-und-ankerangaben
+      public: false
       title: Flussmündungen und Ankerangaben
       path: chapters/01-westkueste-von-platamonas-bis-zum-axios/sections/02-flussmuendungen-und-ankerangaben.md
   - id: ch-02-thessaloniki
+    public: true
     title: Thessaloniki
     path: chapters/02-thessaloniki
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: 'Thessaloniki: Zufahrt und Stadtbild'
       path: chapters/02-thessaloniki/sections/01-ueberblick.md
     - id: sec-02-02-vardaris-wasserstand-und-reede
+      public: false
       title: Vardaris, Wasserstand und Reede
       path: chapters/02-thessaloniki/sections/02-vardaris-wasserstand-und-reede.md
   - id: ch-03-epanomi-bis-nea-moudania
+    public: true
     title: Epanomi bis Nea Moudania
     path: chapters/03-epanomi-bis-nea-moudania
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Epanomi und Emvolo
       path: chapters/03-epanomi-bis-nea-moudania/sections/01-ueberblick.md
     - id: sec-03-02-nea-moudania-und-potidea
+      public: false
       title: Nea Moudania und Potidea
       path: chapters/03-epanomi-bis-nea-moudania/sections/02-nea-moudania-und-potidea.md
 sources:
