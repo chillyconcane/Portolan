@@ -1,5 +1,5 @@
 buch: Golf von Triest, Slowenien und Westistrien
-fassung: b0f9b457636a821137da4d8ce7927db416291633
+fassung: a3255ab4585a327dc98d7b64f470899c31fd3c9d
 erstellt: '2026-12-09'
 quelle:
 - editorial/initialisierung-istrien-2026-12-07.yml
@@ -7,6 +7,15 @@ quelle:
 - editorial/restpunkte-umgebung-2026-12-07.yml
 - editorial/sprachlektorat-kapitel-1-2026-12-09.yml
 - editorial/strukturlektorat-kapitel-05-2026-12-09.yml
+- editorial/kapitel-03-schlusskorrektur-2026-12-09.yml
+- editorial/kapitel-08-strukturlektorat-2026-12-09.yml
+- editorial/kapitel-09-sprachlektorat-2026-12-09.yml
+- editorial/kapitel-09-strukturlektorat-2026-12-09.yml
+- editorial/kapitel-10-schlusskorrektur-2026-12-09.yml
+- editorial/schlusskorrektur-kapitel-05-2026-12-09.yml
+- editorial/schlusskorrektur-kapitel-06-2026-12-09.yml
+- editorial/schlusskorrektur-kapitel-07-2026-12-09.yml
+- editorial/schlusskorrektur-kapitel-09-2026-12-09.yml
 anleitung: 'Je Eintrag entscheiden: ja = übernehmen, nein = nicht ändern, geändert = mit eigener Fassung
   in `neu`. Jede Antwort wird sofort als kleiner Nachtrag gespeichert (docs/SPEICHERN.md). Umgesetzt wird
   erst am Ende eines Kapitels oder auf Auftrag; Wiederöffnen abgeschlossener Kapitel braucht eine eigene
@@ -29,6 +38,8 @@ autorenentscheidung:
   schweregrad: blockierend
   entscheidung: offen
   frage: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  weitere_befunde:
+  - editorial/restpunkte-umgebung-2026-12-07.yml#b-001
 - id: e-002
   befund: editorial/initialisierung-istrien-2026-12-07.yml#b-006
   abschnitt: '7.1'
@@ -47,6 +58,8 @@ autorenentscheidung:
   schweregrad: blockierend
   entscheidung: offen
   frage: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  weitere_befunde:
+  - editorial/restpunkte-umgebung-2026-12-07.yml#b-006
 - id: e-003
   befund: editorial/initialisierung-istrien-2026-12-07.yml#b-007
   abschnitt: '8.2'
@@ -65,6 +78,8 @@ autorenentscheidung:
   schweregrad: blockierend
   entscheidung: offen
   frage: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  weitere_befunde:
+  - editorial/restpunkte-umgebung-2026-12-07.yml#b-007
 - id: e-004
   befund: editorial/initialisierung-istrien-2026-12-07.yml#b-008
   abschnitt: '9.4'
@@ -82,196 +97,10 @@ autorenentscheidung:
   schweregrad: blockierend
   entscheidung: offen
   frage: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-- id: e-005
-  befund: editorial/restpunkte-umgebung-2026-12-07.yml#b-001
-  abschnitt: '1.3'
-  section_id: sec-01-03-grado
-  chapter_id: ch-01-grado-und-monfalcone
-  chapter_status: in_progress
-  datei: chapters/01-grado-und-monfalcone/sections/03-grado.md
-  art: fakt
-  grund: 'Grado: aktuelle Zufahrtstiefe und Platzvergabe: Aktuelle Mindesttiefe nach Versandung und Baggerarbeiten
-    sowie zulässige Platzvergabe im Porto Mandracchio amtlich beziehungsweise beim Betreiber bestätigen.'
-  kontext: ''
-  alt: ''
-  neu: ''
-  schweregrad: blockierend
-  entscheidung: offen
-  frage: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-- id: e-006
-  befund: editorial/restpunkte-umgebung-2026-12-07.yml#b-006
-  abschnitt: '7.1'
-  section_id: sec-07-01-limski-kanal
-  chapter_id: ch-07-rovinj
-  chapter_status: in_progress
-  datei: chapters/07-rovinj/sections/01-limski-kanal.md
-  art: fakt
-  grund: 'Kroatische Anker- und Schutzregeln bis Rovinj/Limski kanal: Aktuelle örtliche Anker-/Bojenregeln
-    für Luka Mirna, Poreč–Vrsar und Rovinj sowie Genehmigungspflichten im Limski kanal bestätigen. Widerspruch
-    zwischen überlieferter Befahrungserlaubnis und Beschränkung ist im Text sicher eingegrenzt, nicht
-    amtlich aufgelöst.'
-  kontext: ''
-  alt: ''
-  neu: ''
-  schweregrad: blockierend
-  entscheidung: offen
-  frage: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-- id: e-007
-  befund: editorial/restpunkte-umgebung-2026-12-07.yml#b-007
-  abschnitt: '8.2'
-  section_id: sec-08-02-fazanski-kanal
-  chapter_id: ch-08-brijuni-und-fazanski-kanal
-  chapter_status: in_progress
-  datei: chapters/08-brijuni-und-fazanski-kanal/sections/02-fazanski-kanal.md
-  art: fakt
-  grund: 'Brijuni und Fažanski kanal: Durchfahrt und genaue Nutzungsgrenzen: Zulässige Passage im Fažanski
-    kanal und Verhältnis zu Schutz-/Sperrgebieten, Konzessionen und Landgängen verbindlich klären. Zugang
-    Veli Brijun, Hafenverwaltung Pula und Funk 9 direkt bestätigt; daraus keine allgemeine Kanal- oder
-    Mali-Brijun-Erlaubnis ableiten.'
-  kontext: ''
-  alt: ''
-  neu: ''
-  schweregrad: blockierend
-  entscheidung: offen
-  frage: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-- id: e-008
-  befund: editorial/restpunkte-umgebung-2026-12-07.yml#b-008
-  abschnitt: '9.4'
-  section_id: sec-09-04-ankern-und-sperrgebiete
-  chapter_id: ch-09-pula
-  chapter_status: in_progress
-  datei: chapters/09-pula/sections/04-ankern-und-sperrgebiete.md
-  art: fakt
-  grund: 'Pula: örtliche Ankerzuständigkeit und Hafennutzung: Räumliche heutige Ankerverbote, erforderliche
-    Erlaubnis/Zuständigkeit sowie Einordnung der Ankerlagen in Veruda/Kanalić aktuell bestätigen. Widersprüchliche
-    pauschale Gebühren-/Ankererlaubnis entfernt.'
-  kontext: ''
-  alt: ''
-  neu: ''
-  schweregrad: blockierend
-  entscheidung: offen
-  frage: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  weitere_befunde:
+  - editorial/restpunkte-umgebung-2026-12-07.yml#b-008
 - id: e-009
   befund: editorial/initialisierung-istrien-2026-12-07.yml#b-002
-  abschnitt: '1.6'
-  section_id: sec-01-06-monfalcone
-  chapter_id: ch-01-grado-und-monfalcone
-  chapter_status: in_progress
-  datei: chapters/01-grado-und-monfalcone/sections/06-monfalcone.md
-  art: fakt
-  grund: 'Marinas: variable Betriebsdaten: Kapazitäten, Maximallängen, verfügbare Tiefen und Arbeitskanäle
-    der behandelten italienischen, slowenischen und kroatischen Anlagen aktuell bestätigen; betrifft 1.3/1.6,
-    2.3, 3.4, 4.3, 5.2/5.4, 6.3, 7.3, 9.4 und 10.4. Ältere Angaben sind im Text begrenzt, aber keine aktuelle
-    Zusage.'
-  kontext: ''
-  alt: ''
-  neu: ''
-  schweregrad: wesentlich
-  entscheidung: offen
-  frage: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-- id: e-010
-  befund: editorial/initialisierung-istrien-2026-12-07.yml#b-003
-  abschnitt: '2.2'
-  section_id: sec-02-02-porto-di-trieste
-  chapter_id: ch-02-triest
-  chapter_status: in_progress
-  datei: chapters/02-triest/sections/02-porto-di-trieste.md
-  art: fakt
-  grund: 'Triest und Nordküste: örtliche Verkehrs- und Schutzregeln: Heutige Yacht-Handhabung der Kanalquerung
-    und aktuelle räumliche Schutzgebietsregeln zwischen Sistiana, Miramare und Triest anhand zuständiger
-    Anordnungen bestätigen.'
-  kontext: ''
-  alt: ''
-  neu: ''
-  schweregrad: wesentlich
-  entscheidung: offen
-  frage: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-- id: e-011
-  befund: editorial/initialisierung-istrien-2026-12-07.yml#b-004
-  abschnitt: '3.4'
-  section_id: sec-03-04-anlaufen-sloweniens
-  chapter_id: ch-03-koper-und-izola
-  chapter_status: in_progress
-  datei: chapters/03-koper-und-izola/sections/04-anlaufen-sloweniens.md
-  art: fakt
-  grund: 'Yachtformalitäten und Registrierung: Sportbootbezogene Voranmeldung und Anerkennung ausländischer
-    Registrierungs-/Eigentumsnachweise sowie zulässige Grenzabfertigungsstellen im Revier aktuell bestätigen.
-    Schengen und Schiffszollstatus im Text getrennt, Koper-VTS-Regeln dagegen erledigt.'
-  kontext: ''
-  alt: ''
-  neu: ''
-  schweregrad: wesentlich
-  entscheidung: offen
-  frage: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-- id: e-012
-  befund: editorial/initialisierung-istrien-2026-12-07.yml#b-005
-  abschnitt: '4.1'
-  section_id: sec-04-01-piranski-zaliv
-  chapter_id: ch-04-piran-und-portoroz
-  chapter_status: in_progress
-  datei: chapters/04-piran-und-portoroz/sections/01-piranski-zaliv.md
-  art: fakt
-  grund: Siehe editorial/restpunkte-umgebung-2026-12-07.yml, b-005 (Stand 09.12.2026).
-  kontext: ''
-  alt: ''
-  neu: ''
-  schweregrad: wesentlich
-  entscheidung: offen
-  frage: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-- id: e-013
-  befund: editorial/initialisierung-istrien-2026-12-07.yml#b-009
-  abschnitt: '10.4'
-  section_id: sec-10-04-rt-marlera
-  chapter_id: ch-10-medulin-und-kap-kamenjak
-  chapter_status: in_progress
-  datei: chapters/10-medulin-und-kap-kamenjak/sections/04-rt-marlera.md
-  art: fakt
-  grund: 'Kamenjak und Medulin: Ankern, Zufahrten und Schutzlandschaft: Aktuelle räumliche Anker-/Bojen-
-    und Schutzregeln sowie belastbare Zufahrts- und Tiefenangaben im inneren Medulinski zaljev bestätigen;
-    Porto Volme nicht mit Pomer verwechseln.'
-  kontext: ''
-  alt: ''
-  neu: ''
-  schweregrad: wesentlich
-  entscheidung: offen
-  frage: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-- id: e-014
-  befund: editorial/initialisierung-istrien-2026-12-07.yml#b-010
-  abschnitt: Buch
-  section_id: book
-  chapter_id: ''
-  chapter_status: ''
-  datei: ''
-  art: buchweit
-  grund: 'Endgültige PDF-Satz-/Druckprüfung ausstehend: regulärer PDF-Export scheitert an fehlenden TeX-Gyre-Schriften.
-    DOCX erfolgreich; daraus PDF-Lesefassung mit ausdrücklich abweichender DejaVu-Schrift erzeugt.'
-  kontext: ''
-  alt: ''
-  neu: ''
-  schweregrad: wesentlich
-  entscheidung: offen
-  frage: Vorgesehene Satzschriften bereitstellen und regulären PDF-Export mit vollständiger Layoutkontrolle
-    ausführen.
-- id: e-015
-  befund: editorial/kapitel-03-strukturlektorat-2026-12-09.yml#b-009
-  abschnitt: Buch
-  section_id: book
-  chapter_id: ''
-  chapter_status: ''
-  datei: ''
-  art: buchweit
-  grund: Verneinende Schlüsse und nachgestellte Vorbehaltsabsätze auch außerhalb von Kapitel 3, z. B.
-    am Ende von 2.3 und 4.3.
-  kontext: ''
-  alt: ''
-  neu: ''
-  thema: vorbehalte
-  schweregrad: mittel
-  entscheidung: offen
-  frage: Beim Sprachlektorat der übrigen Kapitel gezielt prüfen; einheitliche Form für Stand und Vorbehalt
-    festlegen.
-- id: e-016
-  befund: editorial/restpunkte-umgebung-2026-12-07.yml#b-002
   abschnitt: '1.6'
   section_id: sec-01-06-monfalcone
   chapter_id: ch-01-grado-und-monfalcone
@@ -287,114 +116,8 @@ autorenentscheidung:
   schweregrad: wesentlich
   entscheidung: offen
   frage: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-- id: e-017
-  befund: editorial/restpunkte-umgebung-2026-12-07.yml#b-003
-  abschnitt: '2.2'
-  section_id: sec-02-02-porto-di-trieste
-  chapter_id: ch-02-triest
-  chapter_status: in_progress
-  datei: chapters/02-triest/sections/02-porto-di-trieste.md
-  art: fakt
-  grund: 'Triest und Nordküste: örtliche Verkehrs- und Schutzregeln: Heutige Yacht-Handhabung der Kanalquerung
-    und aktuelle räumliche Schutzgebietsregeln zwischen Sistiana, Miramare und Triest anhand zuständiger
-    Anordnungen bestätigen.'
-  kontext: ''
-  alt: ''
-  neu: ''
-  schweregrad: wesentlich
-  entscheidung: offen
-  frage: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-- id: e-018
-  befund: editorial/restpunkte-umgebung-2026-12-07.yml#b-004
-  abschnitt: '3.4'
-  section_id: sec-03-04-anlaufen-sloweniens
-  chapter_id: ch-03-koper-und-izola
-  chapter_status: in_progress
-  datei: chapters/03-koper-und-izola/sections/04-anlaufen-sloweniens.md
-  art: fakt
-  grund: 'Yachtformalitäten und Registrierung: Sportbootbezogene Voranmeldung und Anerkennung ausländischer
-    Registrierungs-/Eigentumsnachweise sowie zulässige Grenzabfertigungsstellen im Revier aktuell bestätigen.
-    Schengen und Schiffszollstatus im Text getrennt, Koper-VTS-Regeln dagegen erledigt.'
-  kontext: ''
-  alt: ''
-  neu: ''
-  schweregrad: wesentlich
-  entscheidung: offen
-  frage: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-- id: e-019
-  befund: editorial/restpunkte-umgebung-2026-12-07.yml#b-005
-  abschnitt: '4.1'
-  section_id: sec-04-01-piranski-zaliv
-  chapter_id: ch-04-piran-und-portoroz
-  chapter_status: in_progress
-  datei: chapters/04-piran-und-portoroz/sections/01-piranski-zaliv.md
-  art: fakt
-  grund: 'Piranski zaliv: Grenzlage, Schiedsspruch, Schengen-Folgen, Seekarte und Muschelzucht Sečovlje
-    am 09.12.2026 belegt und eingearbeitet. Offen: genaue Ankerverbots- und Schutzgebietsgrenzen (inneres
-    Buchtgebiet, Fischereischutzgebiet Portorož, Leitungen Piran–Bernardin, 300-m-Zone Rt Madona–Hafen
-    Piran), Fahr- und Ankerregeln vor dem Landschaftspark Sečoveljske soline, Grenzabfertigung in Piran
-    und Portorož, heutige Handhabung der strittigen Zone für Sportboote, örtlicher Windschutz.'
-  kontext: ''
-  alt: ''
-  neu: ''
-  schweregrad: wesentlich
-  entscheidung: offen
-  frage: 'Nachlauf im Browser: hidrografija.si (Pristanišča in sidrišča, Območje Piranskega zaliva), uradni-list.si
-    (Verordnung über Grenzübergänge), portoroz.si/kpss.si, slowenische Karte 02 bzw. ENC SI5PI002; Ergebnisse
-    in 4.1 bis 4.3 einarbeiten.'
-- id: e-020
-  befund: editorial/restpunkte-umgebung-2026-12-07.yml#b-009
-  abschnitt: '10.4'
-  section_id: sec-10-04-rt-marlera
-  chapter_id: ch-10-medulin-und-kap-kamenjak
-  chapter_status: in_progress
-  datei: chapters/10-medulin-und-kap-kamenjak/sections/04-rt-marlera.md
-  art: fakt
-  grund: 'Kamenjak und Medulin: Ankern, Zufahrten und Schutzlandschaft: Aktuelle räumliche Anker-/Bojen-
-    und Schutzregeln sowie belastbare Zufahrts- und Tiefenangaben im inneren Medulinski zaljev bestätigen;
-    Porto Volme nicht mit Pomer verwechseln.'
-  kontext: ''
-  alt: ''
-  neu: ''
-  schweregrad: wesentlich
-  entscheidung: offen
-  frage: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-- id: e-021
-  befund: editorial/restpunkte-umgebung-2026-12-07.yml#b-010
-  abschnitt: Buch
-  section_id: book
-  chapter_id: ''
-  chapter_status: ''
-  datei: ''
-  art: buchweit
-  grund: TeX-Gyre-Pagella hier vorhanden; regulärer PDF-Probedruck scheitert jetzt an fehlendem XeLaTeX.
-    Export und endgültige Drucklayoutprüfung bleiben offen.
-  kontext: ''
-  alt: ''
-  neu: ''
-  schweregrad: wesentlich
-  entscheidung: offen
-  frage: Vorgesehene Satzschriften bereitstellen und regulären PDF-Export mit vollständiger Layoutkontrolle
-    ausführen.
-- id: e-022
-  befund: editorial/restpunkte-umgebung-2026-12-07.yml#b-011
-  abschnitt: Buch
-  section_id: book
-  chapter_id: ''
-  chapter_status: ''
-  datei: ''
-  art: fakt
-  grund: '[np-20261207-eu-grundlagen] Gemeinsame EU-Zoll- und Schengen-Grundlagen: Betroffenheit und vorhandene
-    Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen; nur bei tatsächlichem EU-Bezug fachlich
-    abgleichen. Eine Serienzuordnung allein beweist keine Lücke. Prüfkandidat; Betroffenheit und Änderungsbedarf
-    sind noch nicht am Buchtext festgestellt.'
-  kontext: ''
-  alt: ''
-  neu: ''
-  schweregrad: wesentlich
-  entscheidung: offen
-  frage: Zentralen Auftrag np-20261207-eu-grundlagen laden; Ergebnis je Band mit geprüftem Commit, Datum
-    und Belegen fortschreiben. Keine automatische Textänderung oder Übernahme.
+  weitere_befunde:
+  - editorial/restpunkte-umgebung-2026-12-07.yml#b-002
 - id: e-023
   befund: editorial/sprachlektorat-kapitel-1-2026-12-09.yml#b-015
   abschnitt: '1.6'
@@ -427,6 +150,102 @@ autorenentscheidung:
   schweregrad: gering
   entscheidung: offen
   frage: Was bezeichnet Bacino di Panzano hier?
+- id: e-010
+  befund: editorial/initialisierung-istrien-2026-12-07.yml#b-003
+  abschnitt: '2.2'
+  section_id: sec-02-02-porto-di-trieste
+  chapter_id: ch-02-triest
+  chapter_status: in_progress
+  datei: chapters/02-triest/sections/02-porto-di-trieste.md
+  art: fakt
+  grund: 'Triest und Nordküste: örtliche Verkehrs- und Schutzregeln: Heutige Yacht-Handhabung der Kanalquerung
+    und aktuelle räumliche Schutzgebietsregeln zwischen Sistiana, Miramare und Triest anhand zuständiger
+    Anordnungen bestätigen.'
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: wesentlich
+  entscheidung: offen
+  frage: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  weitere_befunde:
+  - editorial/restpunkte-umgebung-2026-12-07.yml#b-003
+- id: e-011
+  befund: editorial/initialisierung-istrien-2026-12-07.yml#b-004
+  abschnitt: '3.4'
+  section_id: sec-03-04-anlaufen-sloweniens
+  chapter_id: ch-03-koper-und-izola
+  chapter_status: in_progress
+  datei: chapters/03-koper-und-izola/sections/04-anlaufen-sloweniens.md
+  art: fakt
+  grund: 'Yachtformalitäten und Registrierung: Sportbootbezogene Voranmeldung und Anerkennung ausländischer
+    Registrierungs-/Eigentumsnachweise sowie zulässige Grenzabfertigungsstellen im Revier aktuell bestätigen.
+    Schengen und Schiffszollstatus im Text getrennt, Koper-VTS-Regeln dagegen erledigt.'
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: wesentlich
+  entscheidung: offen
+  frage: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  weitere_befunde:
+  - editorial/restpunkte-umgebung-2026-12-07.yml#b-004
+- id: e-026
+  befund: editorial/kapitel-03-schlusskorrektur-2026-12-09.yml#b-003
+  abschnitt: '3.3'
+  section_id: sec-03-03-izola
+  chapter_id: ch-03-koper-und-izola
+  chapter_status: in_progress
+  datei: chapters/03-koper-und-izola/sections/03-izola.md
+  absatz: 3
+  art: fakt
+  grund: Beide Molenfeuer von Izola sind rot (Nordmole Fl R 3s, Südmole Fl(2)R 10s). Ein Molenpaar zeigt
+    sonst rot und grün; zudem entspricht Fl(2)R 10s der Kennung der Nordmole in Koper (3.2). Verdacht
+    auf Übertragungsfehler, Schlusskorrektur kann das ohne Quelle nicht entscheiden.
+  kontext: Rt Petelin trägt Fl 5s, 7 m, 6 sm. An der Einfahrt zeigt die Nordmole Fl R 3s, 6 m, 3 sm, die
+    Südmole Fl(2)R 10s, 6 m, 3 sm. Das Feuer der Nordmole ist bei starkem Nordost unzuverlässig (Stand
+    November 2025).
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: Zeigt die Südmole von Izola wirklich Fl(2)R 10s, oder ist es Fl G mit anderer Kennung?
+- id: e-012
+  befund: editorial/initialisierung-istrien-2026-12-07.yml#b-005
+  abschnitt: '4.1'
+  section_id: sec-04-01-piranski-zaliv
+  chapter_id: ch-04-piran-und-portoroz
+  chapter_status: in_progress
+  datei: chapters/04-piran-und-portoroz/sections/01-piranski-zaliv.md
+  art: fakt
+  grund: 'Piranski zaliv: Grenzlage, Schiedsspruch, Schengen-Folgen, Seekarte und Muschelzucht Sečovlje
+    am 09.12.2026 belegt und eingearbeitet. Offen: genaue Ankerverbots- und Schutzgebietsgrenzen (inneres
+    Buchtgebiet, Fischereischutzgebiet Portorož, Leitungen Piran–Bernardin, 300-m-Zone Rt Madona–Hafen
+    Piran), Fahr- und Ankerregeln vor dem Landschaftspark Sečoveljske soline, Grenzabfertigung in Piran
+    und Portorož, heutige Handhabung der strittigen Zone für Sportboote, örtlicher Windschutz.'
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: wesentlich
+  entscheidung: offen
+  frage: 'Nachlauf im Browser: hidrografija.si (Pristanišča in sidrišča, Območje Piranskega zaliva), uradni-list.si
+    (Verordnung über Grenzübergänge), portoroz.si/kpss.si, slowenische Karte 02 bzw. ENC SI5PI002; Ergebnisse
+    in 4.1 bis 4.3 einarbeiten.'
+  weitere_befunde:
+  - editorial/restpunkte-umgebung-2026-12-07.yml#b-005
+- id: e-032
+  befund: editorial/schlusskorrektur-kapitel-05-2026-12-09.yml#b-003
+  abschnitt: '5.1'
+  section_id: sec-05-01-rt-savudrija
+  chapter_id: ch-05-umag-und-novigrad
+  chapter_status: in_progress
+  datei: chapters/05-umag-und-novigrad/sections/01-rt-savudrija.md
+  art: fakt
+  grund: Schreibung "Plič Zanestra" gegenüber "Plićina" in 5.2 und 5.5, nur in 5.1 belegt
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: 'Schreibweise gegen Karte oder Pub. 113 prüfen (Faktenpunkt #1305)'
 - id: e-025
   befund: editorial/strukturlektorat-kapitel-05-2026-12-09.yml#b-011
   abschnitt: '5.3'
@@ -442,6 +261,249 @@ autorenentscheidung:
   schweregrad: gering
   entscheidung: offen
   frage: Gibt es eine belegte Angabe zur Offenheit der Luka Dajla?
+- id: e-033
+  befund: editorial/schlusskorrektur-kapitel-05-2026-12-09.yml#b-004
+  abschnitt: '5.4'
+  section_id: sec-05-04-novigrad
+  chapter_id: ch-05-umag-und-novigrad
+  chapter_status: in_progress
+  datei: chapters/05-umag-und-novigrad/sections/04-novigrad.md
+  art: fakt
+  grund: '"Strom und Wasser an allen Plätzen" in den Recherchenotizen nicht belegt'
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: 'Betreiberseite prüfen oder Angabe streichen (Faktenpunkt #1305)'
+- id: e-034
+  befund: editorial/schlusskorrektur-kapitel-06-2026-12-09.yml#b-002
+  abschnitt: '6.2'
+  section_id: sec-06-02-luka-porec
+  chapter_id: ch-06-porec
+  chapter_status: in_progress
+  datei: chapters/06-porec/sections/02-luka-porec.md
+  art: fakt
+  grund: '"Kirchturm und Kathedrale" gegenüber Euphrasius-Basilika'
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: 'Quelle (Pub. 131) prüfen (Faktenpunkt #1305)'
+- id: e-035
+  befund: editorial/schlusskorrektur-kapitel-07-2026-12-09.yml#b-002
+  abschnitt: '7.2'
+  section_id: sec-07-02-luka-rovinj
+  chapter_id: ch-07-rovinj
+  chapter_status: in_progress
+  datei: chapters/07-rovinj/sections/02-luka-rovinj.md
+  art: fakt
+  grund: '"über 500 BRZ" gegenüber "ab 500 BRZ" (Pub. 131 Abschn. 20.14)'
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: 'gegen Pub. 131 prüfen (Faktenpunkt #1305)'
+- id: e-036
+  befund: editorial/schlusskorrektur-kapitel-07-2026-12-09.yml#b-003
+  abschnitt: '7.2'
+  section_id: sec-07-02-luka-rovinj
+  chapter_id: ch-07-rovinj
+  chapter_status: in_progress
+  datei: chapters/07-rovinj/sections/02-luka-rovinj.md
+  art: fakt
+  grund: Lotsenfrist 72 Stunden (7.2) gegenüber 24 Stunden (5.2, 6.2)
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: 'Abschn. 20.14 gegen 20.15 abgleichen (Faktenpunkt #1305)'
+- id: e-037
+  befund: editorial/schlusskorrektur-kapitel-07-2026-12-09.yml#b-004
+  abschnitt: '7.2'
+  section_id: sec-07-02-luka-rovinj
+  chapter_id: ch-07-rovinj
+  chapter_status: in_progress
+  datei: chapters/07-rovinj/sections/02-luka-rovinj.md
+  art: fakt
+  grund: '"Rovinj ist Einklarierungshafen", 2023 gestrichen'
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: 'in #1305 geführt, Text nicht geändert'
+- id: e-038
+  befund: editorial/schlusskorrektur-kapitel-07-2026-12-09.yml#b-005
+  abschnitt: '7.2'
+  section_id: sec-07-02-luka-rovinj
+  chapter_id: ch-07-rovinj
+  chapter_status: in_progress
+  datei: chapters/07-rovinj/sections/02-luka-rovinj.md
+  art: fakt
+  grund: Platzzahl und Lage der ACI Marina, Geltungsbereich des Ankerverbots
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: 'in #1305 (b-006) geführt'
+- id: e-027
+  befund: editorial/kapitel-08-strukturlektorat-2026-12-09.yml#b-011
+  abschnitt: '8.1'
+  section_id: sec-08-01-brijuni
+  chapter_id: ch-08-brijuni-und-fazanski-kanal
+  chapter_status: in_progress
+  datei: chapters/08-brijuni-und-fazanski-kanal/sections/01-brijuni.md
+  art: aufbau
+  grund: Skizze ohne Feuer an Rt Peneda; Beschriftung Kozada an einem Kreuz im Wasser statt an der Insel.
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: Als Bildauftrag vormerken.
+- id: e-028
+  befund: editorial/kapitel-09-sprachlektorat-2026-12-09.yml#b-013
+  abschnitt: '9.3'
+  section_id: sec-09-03-hafen
+  chapter_id: ch-09-pula
+  chapter_status: in_progress
+  datei: chapters/09-pula/sections/03-hafen.md
+  art: aufbau
+  grund: Richtung der Tiefenabnahme im inneren Hafen fehlt, Pub. 131 20.10 nennt sie nicht
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: 'Richtung aus der Seekarte klären oder Satz belassen (Faktenpunkt #1305)'
+  weitere_befunde:
+  - editorial/schlusskorrektur-kapitel-09-2026-12-09.yml#b-003
+- id: e-013
+  befund: editorial/initialisierung-istrien-2026-12-07.yml#b-009
+  abschnitt: '10.4'
+  section_id: sec-10-04-rt-marlera
+  chapter_id: ch-10-medulin-und-kap-kamenjak
+  chapter_status: in_progress
+  datei: chapters/10-medulin-und-kap-kamenjak/sections/04-rt-marlera.md
+  art: fakt
+  grund: 'Kamenjak und Medulin: Ankern, Zufahrten und Schutzlandschaft: Aktuelle räumliche Anker-/Bojen-
+    und Schutzregeln sowie belastbare Zufahrts- und Tiefenangaben im inneren Medulinski zaljev bestätigen;
+    Porto Volme nicht mit Pomer verwechseln.'
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: wesentlich
+  entscheidung: offen
+  frage: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  weitere_befunde:
+  - editorial/restpunkte-umgebung-2026-12-07.yml#b-009
+- id: e-030
+  befund: editorial/kapitel-10-schlusskorrektur-2026-12-09.yml#b-001
+  abschnitt: '10.2'
+  section_id: sec-10-02-rt-kamenjak
+  chapter_id: ch-10-medulin-und-kap-kamenjak
+  chapter_status: in_progress
+  datei: chapters/10-medulin-und-kap-kamenjak/sections/02-rt-kamenjak.md
+  art: fakt
+  grund: 'Hrid Porer: Felsen 7 m plus Leuchtturm 31 m ergibt 38 m, Feuerhöhe 35 m'
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: 'Turmhöhe gegen Feuerhöhe prüfen (Pub. 113 Nr. 12040; Faktenpunkt #1305)'
+- id: e-031
+  befund: editorial/kapitel-10-schlusskorrektur-2026-12-09.yml#b-002
+  abschnitt: '10.4'
+  section_id: sec-10-04-rt-marlera
+  chapter_id: ch-10-medulin-und-kap-kamenjak
+  chapter_status: in_progress
+  datei: chapters/10-medulin-und-kap-kamenjak/sections/04-rt-marlera.md
+  art: fakt
+  grund: 'Rt Marlera: Kap 21 m hoch, Turm 9 m, Feuerhöhe 21 m'
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: gering
+  entscheidung: offen
+  frage: 'Bedeutung der 21 m gegen Pub. 113 Nr. 12060 prüfen (Faktenpunkt #1305)'
+- id: e-014
+  befund: editorial/initialisierung-istrien-2026-12-07.yml#b-010
+  abschnitt: Buch
+  section_id: book
+  chapter_id: ''
+  chapter_status: ''
+  datei: ''
+  art: buchweit
+  grund: TeX-Gyre-Pagella hier vorhanden; regulärer PDF-Probedruck scheitert jetzt an fehlendem XeLaTeX.
+    Export und endgültige Drucklayoutprüfung bleiben offen.
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: wesentlich
+  entscheidung: offen
+  frage: Vorgesehene Satzschriften bereitstellen und regulären PDF-Export mit vollständiger Layoutkontrolle
+    ausführen.
+  weitere_befunde:
+  - editorial/restpunkte-umgebung-2026-12-07.yml#b-010
+- id: e-022
+  befund: editorial/restpunkte-umgebung-2026-12-07.yml#b-011
+  abschnitt: Buch
+  section_id: book
+  chapter_id: ''
+  chapter_status: ''
+  datei: ''
+  art: fakt
+  grund: '[np-20261207-eu-grundlagen] Gemeinsame EU-Zoll- und Schengen-Grundlagen: Betroffenheit und vorhandene
+    Formalitäten-/Quellen-/Verweisangaben am Buchstand prüfen; nur bei tatsächlichem EU-Bezug fachlich
+    abgleichen. Eine Serienzuordnung allein beweist keine Lücke. Prüfkandidat; Betroffenheit und Änderungsbedarf
+    sind noch nicht am Buchtext festgestellt.'
+  kontext: ''
+  alt: ''
+  neu: ''
+  schweregrad: wesentlich
+  entscheidung: offen
+  frage: Zentralen Auftrag np-20261207-eu-grundlagen laden; Ergebnis je Band mit geprüftem Commit, Datum
+    und Belegen fortschreiben. Keine automatische Textänderung oder Übernahme.
+- id: e-015
+  befund: editorial/kapitel-03-strukturlektorat-2026-12-09.yml#b-009
+  abschnitt: Buch
+  section_id: book
+  chapter_id: ''
+  chapter_status: ''
+  datei: ''
+  art: buchweit
+  grund: Verneinende Schlüsse und nachgestellte Vorbehaltsabsätze auch außerhalb von Kapitel 3, z. B.
+    am Ende von 2.3 und 4.3.
+  kontext: ''
+  alt: ''
+  neu: ''
+  thema: vorbehalte
+  schweregrad: mittel
+  entscheidung: offen
+  frage: Beim Sprachlektorat der übrigen Kapitel gezielt prüfen; einheitliche Form für Stand und Vorbehalt
+    festlegen.
+- id: e-029
+  befund: editorial/kapitel-09-strukturlektorat-2026-12-09.yml#b-010
+  abschnitt: Buch
+  section_id: book
+  chapter_id: ''
+  chapter_status: ''
+  datei: ''
+  art: buchweit
+  grund: Ortsüberschriften uneinheitlich (9.1 bis 9.3 ohne, 9.4 mit „Luka Pula – …“); Frage
+  kontext: ''
+  alt: ''
+  neu: ''
+  thema: rahmen
+  schweregrad: gering
+  entscheidung: offen
+  frage: Nicht im Kapitel lösen; neue Überschriften im Stil von 9.4.
 themen:
 - id: rueckfragen
   titel: Offene Rückfragen in 1.6
