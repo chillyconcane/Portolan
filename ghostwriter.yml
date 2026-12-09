@@ -81,52 +81,65 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-larymna
+    public: true
     title: Larymna
     path: chapters/01-larymna
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Larymna und die südwestlichen Buchten
       path: chapters/01-larymna/sections/01-ueberblick.md
   - id: ch-02-limni
+    public: true
     title: Limni
     path: chapters/02-limni
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Limni und die Ostküste des Golfs
       path: chapters/02-limni/sections/01-ueberblick.md
   - id: ch-03-loutra-edipsou
+    public: true
     title: Loutra Edipsou
     path: chapters/03-loutra-edipsou
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Loutra Edipsou und Atalanti
       path: chapters/03-loutra-edipsou/sections/01-ueberblick.md
   - id: ch-04-stylida-und-der-malische-golf
+    public: true
     title: Stylida und der Malische Golf
     path: chapters/04-stylida-und-der-malische-golf
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Malischer Golf und Lichaden
       path: chapters/04-stylida-und-der-malische-golf/sections/01-ueberblick.md
     - id: sec-04-02-stylida-altes-fahrwasser-und-quelle
+      public: false
       title: 'Stylida: altes Fahrwasser und Quelle'
       path: chapters/04-stylida-und-der-malische-golf/sections/02-stylida-altes-fahrwasser-und-quelle.md
     - id: sec-04-03-amtliche-baumeldung-von-2026
+      public: false
       title: Amtliche Baumeldung von 2026
       path: chapters/04-stylida-und-der-malische-golf/sections/03-amtliche-baumeldung-von-2026.md
   - id: ch-05-oreoi-kanal-und-oreoi
+    public: true
     title: Oreoi-Kanal und Oreoi
     path: chapters/05-oreoi-kanal-und-oreoi
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Oreoi-Kanal
       path: chapters/05-oreoi-kanal-und-oreoi/sections/01-ueberblick.md
     - id: sec-05-02-oreoi-glyfa-und-gardiki
+      public: false
       title: Oreoi, Glyfa und Gardiki
       path: chapters/05-oreoi-kanal-und-oreoi/sections/02-oreoi-glyfa-und-gardiki.md
 public:
