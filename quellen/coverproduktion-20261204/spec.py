@@ -1,1 +1,1 @@
-SPECS={'test-vom-gargano-bis-zum-po-delta': ((11.9, 41.5, 16.4, 44.95), [('Vieste', 41.88, 16.17), ('Termoli', 42.0, 15.0), ('Pescara', 42.46, 14.21), ('Ancona', 43.62, 13.52), ('Ravenna', 44.42, 12.2)])}
+SPECS={'test-vom-gargano-bis-zum-po-delta': ((11.95, 41.0, 16.5, 44.95), [('Vieste', 41.88, 16.17), ('Termoli', 42.0, 15.0), ('Pescara', 42.46, 14.21), ('Ancona', 43.62, 13.52), ('Ravenna', 44.42, 12.2)])}

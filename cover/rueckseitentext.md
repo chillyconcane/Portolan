@@ -1,7 +1,7 @@
-Vieste und Peschici eröffnen den Band am Gargano. Die Tremiti-Inseln erweitern den Blick auf das vorgelagerte Revier.
+Der Band beginnt an der Steilküste des Gargano mit Vieste, Peschici und Rodi Garganico. Vorgelagert liegen die Isole Tremiti, Pianosa mit seiner Sperrzone und die kroatische Insel Palagruža.
 
-Termoli, Vasto, Ortona und Pescara führen entlang der italienischen Adriaküste. Über San Benedetto und Civitanova reicht die Gliederung bis Ancona.
+Nach Norden folgen Termoli, Vasto und Ortona, Pescara und Giulianova, dann San Benedetto del Tronto, Porto San Giorgio und Civitanova Marche. Vor der Küste stehen zahlreiche Öl- und Gasplattformen mit Sperrgebieten.
 
-Fano, Pesaro, Rimini und Cervia setzen die Küstenstrecke fort. Ravenna und Porto Garibaldi bilden den nördlichen Abschluss der behandelten Hafenräume.
+Ancona am Monte Conero, Senigallia, Fano und Pesaro leiten zur Romagna über: Cattolica, Riccione, Rimini, Cesenatico und Cervia. Ravenna und Porto Garibaldi bilden den Übergang zum Po-Delta.
 
 Die Informationen werden aus nautischen Publikationen, amtlichen Angaben und ergänzenden Recherchen zusammengestellt. Quellen und ihr Stand werden dokumentiert; offene Fragen bleiben kenntlich.
