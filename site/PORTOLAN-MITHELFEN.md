@@ -39,7 +39,7 @@ In INITIAL-Issues steht eine Gruppe `### Nachlauf`: Seiten, die aus Peters Umgeb
 
 ## 3. Ablauf
 
-1. **Aufgabe wählen.** Freie Aufgaben tragen das Label `hilfe-willkommen`, gesammelt im angehefteten Issue „Mithelfen bei Portolan“. Fehlt beides, nimm einen INITIAL- oder NACHARBEIT-Issue eines Bandes, das schon initialisiert ist (siehe Gesamtübersichten), und wähle einen Abschnitt, den dort noch niemand übernommen hat.
+1. **Aufgabe wählen.** Freie Aufgaben tragen das Label `hilfe-willkommen`, gesammelt im Issue „Mithelfen bei Portolan“ (#1785, https://github.com/chillyconcane/Portolan/issues/1785). Fehlt beides, nimm einen INITIAL- oder NACHARBEIT-Issue eines Bandes, das schon initialisiert ist (siehe Gesamtübersichten), und wähle einen Abschnitt, den dort noch niemand übernommen hat.
 2. **Übernehmen.** Kommentar im Issue: „Übernehme: <Aufgabenart> <Abschnitt-Nr.> <Titel>, KI: <Modell>“. Ohne Lebenszeichen nach 7 Tagen ist die Aufgabe wieder frei. Was jemand anderes übernommen hat, lässt du liegen.
 3. **Arbeiten.** Zuerst nur lesen, was die Aufgabe braucht: den einen Abschnitt, die zugehörigen Einträge in `story/places.yml` und `sources/sources.yml`, die Regeln in Abschnitt 4. Nicht das ganze Repository laden; das spart deinem Menschen Kontingent.
 4. **Liefern.**
