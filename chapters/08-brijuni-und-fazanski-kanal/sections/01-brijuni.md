@@ -45,7 +45,7 @@ Veli Brijun, die südliche Insel, ist 58 m hoch und trägt auf dem Gipfel ein au
 
 ### Brijuni – Nationalpark und Sperrgebiet
 
-Die Inselgruppe und ihre Gewässer bilden den Nationalpark Brijuni. Boote dürfen dort nur fahren, um den Hafen von Veli Brijun anzulaufen oder in der zugelassenen Ankerzone vor dem Hafen zu ankern; Fahren, Ankern und Festmachen an anderen Stellen sind verboten (Stand Dezember 2026). Auch die Anlegestelle in der Uvala Sv. Nikola auf Mali Brijun ist für Yachten nicht zugelassen. Ein Sperrgebiet reicht bis 1,6 sm seewärts der Westseite der Inselgruppe; es ist in der Seekarte eingetragen. Zwischen Veli Brijun und dem Festland ist Ankern verboten (Stand 2025). Die Lage der Ankerzone erfragt man vor der Anreise beim Nationalpark oder über UKW-Kanal 9.
+Die Inselgruppe und ihre Gewässer bilden den Nationalpark Brijuni. Boote dürfen dort nur fahren, um den Hafen von Veli Brijun anzulaufen oder in der zugelassenen Ankerzone vor dem Hafen zu ankern; Fahren, Ankern und Festmachen an anderen Stellen sind verboten (Stand Dezember 2026). Auch die Anlegestelle in der Uvala Sv. Nikola auf Mali Brijun ist für Yachten nicht zugelassen. Ein Sperrgebiet reicht bis 1,6 sm seewärts der Westseite der Inselgruppe; es ist in der Seekarte eingetragen. Zwischen Veli Brijun und dem Festland ist Ankern verboten (Stand 2025). Die Lage der Ankerzone vor der Anreise beim Nationalpark oder über UKW-Kanal 9 erfragen.
 
 ### Hafen von Veli Brijun
 
