@@ -302,9 +302,9 @@ autorenentscheidung:
   grund: '"über 500 BRZ" gegenüber "ab 500 BRZ" (Pub. 131 Abschn. 20.14)'
   kontext: ''
   alt: ''
-  neu: ''
+  neu: Ab bedeutet "von dieser Zahl aufwärts" was das selbe ist wie über. Kein Konflikt.
   schweregrad: gering
-  entscheidung: offen
+  entscheidung: geändert
   frage: 'gegen Pub. 131 prüfen (Faktenpunkt #1305)'
 - id: e-036
   befund: editorial/schlusskorrektur-kapitel-07-2026-12-09.yml#b-003
