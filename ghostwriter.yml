@@ -81,114 +81,147 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-zum-gebrauch-des-buchs
+    public: true
     title: Zum Gebrauch des Buchs
     path: chapters/01-zum-gebrauch-des-buchs
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md
     - id: sec-01-02-grundlage-und-stand
+      public: false
       title: Grundlage und Stand
       path: chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md
     - id: sec-01-03-einheiten-und-richtungen
+      public: false
       title: Einheiten und Richtungen
       path: chapters/01-zum-gebrauch-des-buchs/sections/03-einheiten-und-richtungen.md
     - id: sec-01-04-ortsnamen
+      public: false
       title: Ortsnamen
       path: chapters/01-zum-gebrauch-des-buchs/sections/04-ortsnamen.md
     - id: sec-01-05-was-das-buch-weglaesst
+      public: false
       title: Was das Buch weglässt
       path: chapters/01-zum-gebrauch-des-buchs/sections/05-was-das-buch-weglaesst.md
     - id: sec-01-06-nicht-zur-navigation
+      public: false
       title: Nicht zur Navigation
       path: chapters/01-zum-gebrauch-des-buchs/sections/06-nicht-zur-navigation.md
   - id: ch-02-meltem-und-andere-winde
+    public: true
     title: Meltem und andere Winde
     path: chapters/02-meltem-und-andere-winde
     status: in_progress
     sections:
     - id: sec-02-01-der-sommerwind-aus-norden
+      public: false
       title: Der Sommerwind aus Norden
       path: chapters/02-meltem-und-andere-winde/sections/01-der-sommerwind-aus-norden.md
     - id: sec-02-02-land-und-seewind
+      public: false
       title: Land- und Seewind
       path: chapters/02-meltem-und-andere-winde/sections/02-land-und-seewind.md
     - id: sec-02-03-der-norden-vor-den-dardanellen
+      public: false
       title: Der Norden vor den Dardanellen
       path: chapters/02-meltem-und-andere-winde/sections/03-der-norden-vor-den-dardanellen.md
     - id: sec-02-04-winter
+      public: false
       title: Winter
       path: chapters/02-meltem-und-andere-winde/sections/04-winter.md
   - id: ch-03-stroemung-und-seegang
+    public: true
     title: Strömung und Seegang
     path: chapters/03-stroemung-und-seegang
     status: in_progress
     sections:
     - id: sec-03-01-der-ausstrom-der-dardanellen
+      public: false
       title: Der Ausstrom der Dardanellen
       path: chapters/03-stroemung-und-seegang/sections/01-der-ausstrom-der-dardanellen.md
     - id: sec-03-02-engen-weiter-suedlich
+      public: false
       title: Engen weiter südlich
       path: chapters/03-stroemung-und-seegang/sections/02-engen-weiter-suedlich.md
     - id: sec-03-03-gezeiten-und-wasserstand
+      public: false
       title: Gezeiten und Wasserstand
       path: chapters/03-stroemung-und-seegang/sections/03-gezeiten-und-wasserstand.md
     - id: sec-03-04-seegang
+      public: false
       title: Seegang
       path: chapters/03-stroemung-und-seegang/sections/04-seegang.md
   - id: ch-04-betonnung-karten-wetterberichte-und-funk
+    public: true
     title: Betonnung, Karten, Wetterberichte und Funk
     path: chapters/04-betonnung-karten-wetterberichte-und-funk
     status: in_progress
     sections:
     - id: sec-04-01-betonnung
+      public: false
       title: Betonnung
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md
     - id: sec-04-02-verkehrstrennung-vor-den-dardanellen
+      public: false
       title: Verkehrstrennung vor den Dardanellen
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-verkehrstrennung-vor-den-dardanellen.md
     - id: sec-04-03-seekarten
+      public: false
       title: Seekarten
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/03-seekarten.md
     - id: sec-04-04-wetterberichte-und-funk
+      public: false
       title: Wetterberichte und Funk
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-wetterberichte-und-funk.md
   - id: ch-05-formalitaeten-in-der-tuerkei-und-grenze-zu-griechenland
+    public: true
     title: Formalitäten in der Türkei und Grenze zu Griechenland
     path: chapters/05-formalitaeten-in-der-tuerkei-und-grenze-zu-griechenland
     status: in_progress
     sections:
     - id: sec-05-01-einreise-in-die-tuerkei
+      public: false
       title: Einreise in die Türkei
       path: chapters/05-formalitaeten-in-der-tuerkei-und-grenze-zu-griechenland/sections/01-einreise-in-die-tuerkei.md
     - id: sec-05-02-abwasser
+      public: false
       title: Abwasser
       path: chapters/05-formalitaeten-in-der-tuerkei-und-grenze-zu-griechenland/sections/02-abwasser.md
     - id: sec-05-03-visum
+      public: false
       title: Visum
       path: chapters/05-formalitaeten-in-der-tuerkei-und-grenze-zu-griechenland/sections/03-visum.md
     - id: sec-05-04-grenze-zu-griechenland
+      public: false
       title: Grenze zu Griechenland
       path: chapters/05-formalitaeten-in-der-tuerkei-und-grenze-zu-griechenland/sections/04-grenze-zu-griechenland.md
     - id: sec-05-05-anlanden-auf-inseln
+      public: false
       title: Anlanden auf Inseln
       path: chapters/05-formalitaeten-in-der-tuerkei-und-grenze-zu-griechenland/sections/05-anlanden-auf-inseln.md
   - id: ch-06-sperr-und-schutzgebiete
+    public: true
     title: Sperr- und Schutzgebiete
     path: chapters/06-sperr-und-schutzgebiete
     status: in_progress
     sections:
     - id: sec-06-01-militaerische-sperr-und-warngebiete
+      public: false
       title: Militärische Sperr- und Warngebiete
       path: chapters/06-sperr-und-schutzgebiete/sections/01-militaerische-sperr-und-warngebiete.md
     - id: sec-06-02-verkehrstrennung-und-grossschifffahrt
+      public: false
       title: Verkehrstrennung und Großschifffahrt
       path: chapters/06-sperr-und-schutzgebiete/sections/02-verkehrstrennung-und-grossschifffahrt.md
     - id: sec-06-03-weitere-hinweise-der-vorlage
+      public: false
       title: Weitere Hinweise der Vorlage
       path: chapters/06-sperr-und-schutzgebiete/sections/03-weitere-hinweise-der-vorlage.md
     - id: sec-06-04-schutzgebiete
+      public: false
       title: Schutzgebiete
       path: chapters/06-sperr-und-schutzgebiete/sections/04-schutzgebiete.md
 public:
