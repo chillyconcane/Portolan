@@ -81,66 +81,83 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-kanal-von-potidea-und-kap-paliouri
+    public: true
     title: Kanal von Potidea und Kap Paliouri
     path: chapters/01-kanal-von-potidea-und-kap-paliouri
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Potidea-Kanal und Kassandra
       path: chapters/01-kanal-von-potidea-und-kap-paliouri/sections/01-ueberblick.md
     - id: sec-01-02-aeusserer-golf-und-kaps
+      public: false
       title: Äußerer Golf und Kaps
       path: chapters/01-kanal-von-potidea-und-kap-paliouri/sections/02-aeusserer-golf-und-kaps.md
   - id: ch-02-neos-marmaras-und-toroni
+    public: true
     title: Neos Marmaras und Toroni
     path: chapters/02-neos-marmaras-und-toroni
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Neos Marmaras und Porto Carras
       path: chapters/02-neos-marmaras-und-toroni/sections/01-ueberblick.md
     - id: sec-02-02-toroni-und-die-westlichen-aussengefahren
+      public: false
       title: Toroni und die westlichen Außengefahren
       path: chapters/02-neos-marmaras-und-toroni/sections/02-toroni-und-die-westlichen-aussengefahren.md
   - id: ch-03-porto-koufo
+    public: true
     title: Porto Koufo
     path: chapters/03-porto-koufo
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Porto Koufo als Naturhafen
       path: chapters/03-porto-koufo/sections/01-ueberblick.md
   - id: ch-04-diaporos-und-die-ostkueste-sithonias
+    public: true
     title: Diaporos und die Ostküste Sithonias
     path: chapters/04-diaporos-und-die-ostkueste-sithonias
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Diaporos und die nördlichen Buchten
       path: chapters/04-diaporos-und-die-ostkueste-sithonias/sections/01-ueberblick.md
     - id: sec-04-02-sykia-und-adolo
+      public: false
       title: Sykia und Adolo
       path: chapters/04-diaporos-und-die-ostkueste-sithonias/sections/02-sykia-und-adolo.md
   - id: ch-05-athos-dafni-und-ammouliani
+    public: true
     title: 'Athos: Dafni und Ammouliani'
     path: chapters/05-athos-dafni-und-ammouliani
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Athos und Dafni
       path: chapters/05-athos-dafni-und-ammouliani/sections/01-ueberblick.md
     - id: sec-05-02-ammouliani-und-provlakas
+      public: false
       title: Ammouliani und Provlakas
       path: chapters/05-athos-dafni-und-ammouliani/sections/02-ammouliani-und-provlakas.md
   - id: ch-06-ierissos-und-stratoni
+    public: true
     title: Ierissos und Stratoni
     path: chapters/06-ierissos-und-stratoni
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
+      public: false
       title: Ierissos und Plati
       path: chapters/06-ierissos-und-stratoni/sections/01-ueberblick.md
     - id: sec-06-02-stratoni-und-erzverladung
+      public: false
       title: Stratoni und Erzverladung
       path: chapters/06-ierissos-und-stratoni/sections/02-stratoni-und-erzverladung.md
 sources:
