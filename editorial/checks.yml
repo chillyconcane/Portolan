@@ -1060,7 +1060,7 @@ checks:
   report: editorial/kapitel-08-sprachlektorat-2026-12-09.md
   note: '8.2 ausgenommen (INITIAL #1305)'
   notes: 0
-- id: pr-123
+- id: pr-124
   kind: language
   scope:
   - sec-07-02-luka-rovinj
@@ -1075,7 +1075,7 @@ checks:
   report: editorial/sprachlektorat-kapitel-07-2026-12-09.md
   note: Sprachlektorat Kapitel 7 (7.2, 7.3); b-001 bis b-012 umgesetzt, Nachprüfung nicht unabhängig
   notes: 0
-- id: pr-123
+- id: pr-125
   kind: language
   scope:
   - sec-09-01-ueberblick
