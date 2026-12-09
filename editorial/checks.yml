@@ -656,3 +656,19 @@ checks:
   report: editorial/sprachlektorat-kapitel-05-2026-12-09.md
   note: Sprachlektorat Kapitel 5; b-001 bis b-015 umgesetzt, Nachprüfung nicht unabhängig
   notes: 0
+- id: pr-030
+  kind: proofreading
+  scope:
+  - ch-05-umag-und-novigrad
+  date: '2026-12-09'
+  result: passed_with_notes
+  time: '10:57'
+  commit: aa8fa0ed5fbdbc3ac5ca17ae64e5f991eb3b8d1b
+  digests:
+    sec-05-01-rt-savudrija: sha256:3cc1375e281472bd
+    sec-05-02-umag: sha256:24430b3f9551919e
+    sec-05-03-luka-dajla: sha256:c148275ce8716066
+    sec-05-04-novigrad: sha256:4b8cb58983769330
+    sec-05-05-luka-mirna: sha256:0ca8217ba607f06f
+  report: editorial/schlusskorrektur-kapitel-05-2026-12-09.md
+  notes: 2

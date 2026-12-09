@@ -42,7 +42,7 @@ Die Luka Umag (45°26'N, 13°31'E) ist eine kleine Bucht 5 sm NNW der Luka Dajla
 
 ### Luka Umag – Ansteuerung
 
-- Wer von Norden kommt, muss die Untiefe Plićina Paklena nördlich der Hafeneinfahrt meiden. Das Feuer an ihrem Westrand steht rund 0,5 sm NW des Molenkopfs.
+- Von Norden kommend ist die Untiefe Plićina Paklena nördlich der Hafeneinfahrt zu meiden. Das Feuer an ihrem Westrand steht rund 0,5 sm NW des Molenkopfs.
 - Zur Marina führt ein bezeichnetes Fahrwasser mit 4 m Tiefe zwischen einer roten befeuerten und einer grünen unbefeuerten Tonne, Kurs etwa 060°.
 
 ### Luka Umag – Ankern
