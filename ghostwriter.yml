@@ -81,43 +81,53 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-portoferraio
+    public: true
     title: Portoferraio
     path: chapters/01-portoferraio
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: 'Portoferraio: Hafen und weite Bucht'
       path: chapters/01-portoferraio/sections/01-ueberblick.md
   - id: ch-02-ostkueste-cavo-und-rio-marina
+    public: true
     title: 'Ostküste: Cavo und Rio Marina'
     path: chapters/02-ostkueste-cavo-und-rio-marina
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Cavo und Rio Marina
       path: chapters/02-ostkueste-cavo-und-rio-marina/sections/01-ueberblick.md
   - id: ch-03-porto-azzurro
+    public: true
     title: Porto Azzurro
     path: chapters/03-porto-azzurro
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Porto Azzurro und sein Golf
       path: chapters/03-porto-azzurro/sections/01-ueberblick.md
   - id: ch-04-suedkueste-und-marina-di-campo
+    public: true
     title: Südküste und Marina di Campo
     path: chapters/04-suedkueste-und-marina-di-campo
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Südküste, Lacona und Campo
       path: chapters/04-suedkueste-und-marina-di-campo/sections/01-ueberblick.md
   - id: ch-05-westkueste-und-marciana-marina
+    public: true
     title: Westküste und Marciana Marina
     path: chapters/05-westkueste-und-marciana-marina
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Marciana Marina, Procchio und Enfola
       path: chapters/05-westkueste-und-marciana-marina/sections/01-ueberblick.md
 public:
