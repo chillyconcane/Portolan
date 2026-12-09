@@ -81,58 +81,73 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-patmos
+    public: true
     title: Patmos
     path: chapters/01-patmos
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Patmos und Skala
       path: chapters/01-patmos/sections/01-ueberblick.md
     - id: sec-01-02-aussengefahren-und-quellenfehler
+      public: false
       title: Außengefahren und Quellenfehler
       path: chapters/01-patmos/sections/02-aussengefahren-und-quellenfehler.md
   - id: ch-02-lipsi-arki-und-agathonisi
+    public: true
     title: Lipsi, Arki und Agathonisi
     path: chapters/02-lipsi-arki-und-agathonisi
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Lipsi und Arki
       path: chapters/02-lipsi-arki-und-agathonisi/sections/01-ueberblick.md
     - id: sec-02-02-agathonisi
+      public: false
       title: Agathonisi
       path: chapters/02-lipsi-arki-und-agathonisi/sections/02-agathonisi.md
   - id: ch-03-leros
+    public: true
     title: Leros
     path: chapters/03-leros
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: 'Leros: Lakki'
       path: chapters/03-leros/sections/01-ueberblick.md
     - id: sec-03-02-partheni-und-alinda
+      public: false
       title: Partheni und Alinda
       path: chapters/03-leros/sections/02-partheni-und-alinda.md
   - id: ch-04-kalymnos-und-pserimos
+    public: true
     title: Kalymnos und Pserimos
     path: chapters/04-kalymnos-und-pserimos
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: 'Kalymnos: Haupthafen und Außenbucht'
       path: chapters/04-kalymnos-und-pserimos/sections/01-ueberblick.md
     - id: sec-04-02-westkueste-und-pserimos
+      public: false
       title: Westküste und Pserimos
       path: chapters/04-kalymnos-und-pserimos/sections/02-westkueste-und-pserimos.md
   - id: ch-05-astypalea
+    public: true
     title: Astypalea
     path: chapters/05-astypalea
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: 'Astypalea: Skala und Livadi'
       path: chapters/05-astypalea/sections/01-ueberblick.md
     - id: sec-05-02-maltezana-und-aeussere-inseln
+      public: false
       title: Maltezana und äußere Inseln
       path: chapters/05-astypalea/sections/02-maltezana-und-aeussere-inseln.md
 style:
