@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-lykien-und-zypern-zypern",
+  "source_commit": "151937551acf56f717ca6acf6a8bdfdc363ed086",
+  "title": "Zypern",
+  "title_short": "Zypern",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

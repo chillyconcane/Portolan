@@ -1,0 +1,80 @@
+{
+  "license": "ODbL-1.0",
+  "places": [
+    {
+      "label": "Paphos",
+      "osm": {
+        "type": "relation",
+        "id": 533386,
+        "lat": 34.7743988,
+        "lon": 32.4231586,
+        "tags": {
+          "name": "Paphos",
+          "category": "boundary",
+          "type": "administrative"
+        }
+      },
+      "source": "Nominatim (OSM-Objekt, Mittelpunkt), Abruf 2026-12-09"
+    },
+    {
+      "label": "Limassol",
+      "osm": {
+        "type": "node",
+        "id": 9331795,
+        "lat": 34.6852901,
+        "lon": 33.0332657,
+        "tags": {
+          "name": "Limassol",
+          "category": "place",
+          "type": "city"
+        }
+      },
+      "source": "Nominatim (OSM-Objekt, Mittelpunkt), Abruf 2026-12-09"
+    },
+    {
+      "label": "Larnaca",
+      "osm": {
+        "type": "relation",
+        "id": 533154,
+        "lat": 34.9236095,
+        "lon": 33.6236184,
+        "tags": {
+          "name": "Larnaca",
+          "category": "boundary",
+          "type": "administrative"
+        }
+      },
+      "source": "Nominatim (OSM-Objekt, Mittelpunkt), Abruf 2026-12-09"
+    },
+    {
+      "label": "Famagusta",
+      "osm": {
+        "type": "node",
+        "id": 306213529,
+        "lat": 35.1205261,
+        "lon": 33.9387919,
+        "tags": {
+          "name": "Famagusta",
+          "category": "place",
+          "type": "city"
+        }
+      },
+      "source": "Nominatim (OSM-Objekt, Mittelpunkt), Abruf 2026-12-09"
+    },
+    {
+      "label": "Kyrenia",
+      "osm": {
+        "type": "relation",
+        "id": 16272388,
+        "lat": 35.3396291,
+        "lon": 33.3205287,
+        "tags": {
+          "name": "Kyrenia",
+          "category": "boundary",
+          "type": "administrative"
+        }
+      },
+      "source": "Nominatim (OSM-Objekt, Mittelpunkt), Abruf 2026-12-09"
+    }
+  ]
+}
