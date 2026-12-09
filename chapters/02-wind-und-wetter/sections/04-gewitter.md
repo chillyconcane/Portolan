@@ -27,7 +27,7 @@ Siehe research/zusammenfuehrung.md sowie research/sec-02-04-gewitter/run-001.md 
 
 ### Nevera und Neverin
 
-Gewitter können in der Adria rasch aufziehen und die Bedingungen innerhalb kurzer Zeit grundlegend verändern. Für plötzlich einsetzende Unwetter wird an der Küste auch die Bezeichnung **Nevera/Neverin** verwendet. Starke, wechselnde Böen, Blitzschlag, Starkregen und Hagel können die Besatzung gleichzeitig fordern; der Regen kann die Sicht stark einschränken. Auch Wasserhosen sind möglich.
+Gewitter können in der Adria rasch aufziehen und die Bedingungen grundlegend verändern. Für plötzlich einsetzende Unwetter wird an der Küste auch die Bezeichnung **Nevera/Neverin** verwendet. Starke, wechselnde Böen, Blitzschlag, Starkregen und Hagel können die Besatzung gleichzeitig fordern; der Regen kann die Sicht stark einschränken. Auch Wasserhosen sind möglich.
 
 In der Nordadria sind Gewitter besonders im Sommer häufig; in der südlichen Adria ist der Herbst eine wichtige Gewitterzeit. Unwetter sind damit nicht auf den Hochsommer beschränkt.
 
@@ -43,13 +43,13 @@ In einer Gewitterzelle steigt warme, feuchte Luft auf. Gleichzeitig kann durch N
 
 Auf dem Wasser kann die herannahende Böe als walzenartig wirkender Bereich aus aufgewühltem Wasser und Gischt sichtbar werden.
 
-Der Wind vor dem Gewitter zeigt deshalb nicht zuverlässig, aus welcher Richtung die stärkste Böe kommen wird. Auch die Zugrichtung der Zelle und die Ausbreitung der Böenfront sind nicht dasselbe. Mehrere Zellen können sich verbinden oder neu entstehen; eine vermeintlich freie Seite kann sich verändern.
+Wegen der seitlichen Ausbreitung der Böenfront zeigt der Wind vor dem Gewitter nicht zuverlässig, aus welcher Richtung die stärkste Böe kommen wird. Auch die Zugrichtung der Zelle und die Ausbreitung der Böenfront sind nicht dasselbe. Mehrere Zellen können sich verbinden oder neu entstehen; die Lage auf einer vermeintlich freien Seite kann sich ändern.
 
 ### Schutzplatz oder Seeraum
 
 Ein rechtzeitig erreichbarer Hafen oder ein geeigneter Schutzplatz ist das erste Ziel. Dabei darf der Weg dorthin nicht durch die heranziehende Gewitterzelle oder an eine gefährliche Leeküste führen.
 
-Eine schnell ziehende Gewitterzelle ist mit einer Segelyacht kaum oder gar nicht abzuhängen. Ob seitliches Ausweichen aus ihrer Zugbahn noch möglich ist, hängt von Entfernung, Geschwindigkeit, Entwicklung und verfügbarem Seeraum ab. Bilden sich weitere Zellen oder läuft die Böenfront voraus, kann sich die Lage rasch ändern.
+Einer schnell ziehenden Gewitterzelle ist mit einer Segelyacht kaum zu entkommen. Ob seitliches Ausweichen aus ihrer Zugbahn noch möglich ist, hängt von Entfernung, Geschwindigkeit, Entwicklung und verfügbarem Seeraum ab. Bilden sich weitere Zellen oder läuft die Böenfront voraus, kann sich die Lage rasch ändern.
 
 Ist ein Schutzplatz nicht mehr rechtzeitig erreichbar, braucht das Schiff ausreichend Seeraum und Abstand zu einer möglichen Leeküste.
 
@@ -59,6 +59,6 @@ Auch eine vertraute Ankerbucht ist nur dann ein geeigneter Schutz, wenn sie bei 
 
 ### Schiff und Besatzung vorbereiten
 
-Segler müssen die Segelfläche rechtzeitig verkleinern oder die Segel vollständig bergen – bevor die Böen eintreffen. Die Besatzung legt Rettungswesten an und sichert die Ausrüstung. An Deck bleiben nur die Personen, die dort für die sichere Führung und notwendigen Manöver gebraucht werden. Sie tragen einen Sicherheitsgurt mit Lifeline und haken sich an einem geeigneten festen Punkt ein. Länge der Lifeline und Anschlagpunkt müssen so gewählt sein, dass ein Sturz über Bord möglichst verhindert wird.
+Die Segelfläche ist rechtzeitig zu verkleinern oder die Segel sind vollständig zu bergen, bevor die Böen eintreffen. Die Besatzung legt Rettungswesten an und sichert die Ausrüstung. An Deck bleiben nur die Personen, die dort für die sichere Führung und notwendigen Manöver gebraucht werden. Sie tragen einen Sicherheitsgurt mit Lifeline und haken sich an einem geeigneten festen Punkt ein. Länge der Lifeline und Anschlagpunkt sind so zu wählen, dass ein Sturz über Bord möglichst verhindert wird.
 
-Bei Blitzgefahr Metallteile und elektrische Geräte möglichst nicht berühren – auch nicht unter Deck. Besonders Abstand zu Mast, Wanten und deren Befestigungen halten. Wer nicht an Deck gebraucht wird, bleibt nach Möglichkeit unter Deck.
+Bei Blitzgefahr sind Metallteile und elektrische Geräte möglichst nicht zu berühren, auch nicht unter Deck. Zu Mast, Wanten und deren Befestigungen ist besonders Abstand zu halten. Wer nicht an Deck gebraucht wird, bleibt nach Möglichkeit unter Deck.

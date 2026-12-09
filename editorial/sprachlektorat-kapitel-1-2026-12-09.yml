@@ -7,7 +7,7 @@ befunde:
   befund: '[Vorzeichen und Törnplanung] Uneinheitliche Anweisungsform: Infinitiv neben „sind … anzupassen“.'
   alt: Deshalb Prognosen regelmäßig aktualisieren und die Wetterentwicklung beobachten.
   neu: Deshalb sind Prognosen regelmäßig zu aktualisieren und die Wetterentwicklung ist zu beobachten.
-  status: offen
+  status: erledigt
 - id: b-002
   abschnitt: sec-02-01-bora
   art: sprache
@@ -17,7 +17,7 @@ befunde:
     oder einen geeigneten Ausweichhafen anzulaufen.
   neu: Bei starken Böen oder ungünstigen Bedingungen ist gegebenenfalls der Törn zu ändern, abzukürzen
     oder ein geeigneter Ausweichhafen anzulaufen.
-  status: offen
+  status: erledigt
 - id: b-003
   abschnitt: sec-02-01-bora
   art: sprache
@@ -25,7 +25,7 @@ befunde:
   befund: '[Vorzeichen und Törnplanung, letzter Absatz] „sie“ mehrdeutig, Satzbau unklar.'
   alt: nennen auch Böen; zur Vorbereitung gehören sie für die gesamte vorgesehene Route.
   neu: nennen auch Böen; sie sind für die gesamte vorgesehene Route in die Vorbereitung einzubeziehen.
-  status: offen
+  status: erledigt
 - id: b-004
   abschnitt: sec-02-01-bora
   art: wiederholung
@@ -34,7 +34,7 @@ befunde:
   alt: In ihrem Einflussbereich können besonders heftige Böen auftreten; ihre Wirkung ist bei der Routenplanung
     zu berücksichtigen.
   neu: In ihrem Einflussbereich ist mit starken Böen zu rechnen; ihre Wirkung gehört in die Routenplanung.
-  status: offen
+  status: erledigt
 - id: b-005
   abschnitt: sec-02-01-bora
   art: wiederholung
@@ -42,7 +42,7 @@ befunde:
   befund: '[Der Wind und seine Wirkung, Absatz 3] „Böenspitze“ dreifach.'
   alt: 'Eine noch höhere gemessene Böenspitze stammt von der Maslenica-Brücke: Dort'
   neu: 'Noch höher lag eine Messung an der Maslenica-Brücke: Dort'
-  status: offen
+  status: erledigt
 - id: b-006
   abschnitt: sec-02-01-bora
   art: grammatik
@@ -50,7 +50,7 @@ befunde:
   befund: '[Der Wind und seine Wirkung] Schwacher Bezug von „er“.'
   alt: Direkt unter Land bleibt er kurz;
   neu: Direkt unter Land bleibt der Anlaufweg kurz;
-  status: offen
+  status: erledigt
 - id: b-007
   abschnitt: sec-02-01-bora
   art: ton
@@ -59,7 +59,7 @@ befunde:
   alt: Ein Wetterwechsel hat eine meteorologische Vorgeschichte. Wetterlage, Vorhersage und Warnungen
     können frühzeitig auf die Entwicklung hinweisen;
   neu: Wetterlage, Vorhersage und Warnungen können frühzeitig auf einen Wetterwechsel hinweisen;
-  status: offen
+  status: erledigt
 - id: b-008
   abschnitt: sec-02-01-bora
   art: wiederholung
@@ -67,7 +67,7 @@ befunde:
   befund: '[Vom Jugo zur Bora] „Während … während“.'
   alt: Während ein Tief weiterzieht, kann
   neu: Zieht ein Tief weiter, kann
-  status: offen
+  status: erledigt
 - id: b-009
   abschnitt: sec-02-01-bora
   art: wiederholung
@@ -75,7 +75,7 @@ befunde:
   befund: '[Vom Jugo zur Bora, Absatz 2] Wiederholt „keine feste Abfolge“.'
   alt: weder die Flaute noch diese Abfolge treten jedoch bei jeder Wetterlage gleich auf.
   neu: die Flaute tritt jedoch nicht bei jeder Wetterlage auf.
-  status: offen
+  status: erledigt
 - id: b-010
   abschnitt: sec-02-01-bora
   art: sprache
@@ -83,7 +83,7 @@ befunde:
   befund: '[Vom Jugo zur Bora, Absatz 2] Unscharfer Bezug „Für die Besatzung“.'
   alt: 'Für die Besatzung kann der Übergang rasch erfolgen:'
   neu: 'Der Übergang kann rasch erfolgen:'
-  status: offen
+  status: erledigt
 - id: b-011
   abschnitt: sec-02-01-bora
   art: sprache
@@ -91,7 +91,7 @@ befunde:
   befund: '[Weiße und schwarze Bora] Gehäufte Adjektivpaare.'
   alt: trotz sonnigen, klaren Wetters heftige, böige Bora wehen
   neu: trotz klaren Wetters heftige Bora wehen
-  status: offen
+  status: erledigt
 - id: b-012
   abschnitt: sec-02-01-bora
   art: satzbau
@@ -101,7 +101,7 @@ befunde:
     die Fallströmung begünstigen.
   neu: 'Die Bora kann nachts zunehmen: Die Abkühlung über Land verändert die Schichtung der Luft und begünstigt
     mitunter die Fallströmung.'
-  status: offen
+  status: erledigt
 - id: b-013
   abschnitt: sec-02-02-weitere-winde-und-gewitter
   art: sprache
@@ -109,7 +109,7 @@ befunde:
   befund: '[Anlaufweg und Seegang] Scirocco und Jugo wechseln ohne Regel.'
   alt: Läuft der vom Jugo aufgebaute Seegang
   neu: Läuft der vom Scirocco aufgebaute Seegang
-  status: offen
+  status: erledigt
 - id: b-014
   abschnitt: sec-02-02-weitere-winde-und-gewitter
   art: sprache
@@ -117,7 +117,7 @@ befunde:
   befund: '[Entstehung und Wetterlage] Jugo statt Scirocco.'
   alt: Jugo kann dadurch feuchte
   neu: Der Scirocco kann dadurch feuchte
-  status: offen
+  status: erledigt
 - id: b-015
   abschnitt: sec-02-02-weitere-winde-und-gewitter
   art: grammatik
@@ -125,7 +125,7 @@ befunde:
   befund: '[Entstehung und Wetterlage] „Das“ ohne klaren Bezug.'
   alt: Das ist bei der Ansteuerung von Küsten und Häfen zu berücksichtigen.
   neu: Trübe Witterung und eingeschränkte Sicht sind bei der Ansteuerung von Küsten und Häfen zu berücksichtigen.
-  status: offen
+  status: erledigt
 - id: b-016
   abschnitt: sec-02-02-weitere-winde-und-gewitter
   art: sprache
@@ -133,7 +133,7 @@ befunde:
   befund: '[Entstehung und Wetterlage] „in Richtung der länglichen Adria“ unscharf.'
   alt: die Küstengebirge lenken den Wind in Richtung der länglichen Adria.
   neu: die Küstengebirge lenken den Wind entlang der Adria.
-  status: offen
+  status: erledigt
 - id: b-017
   abschnitt: sec-02-02-weitere-winde-und-gewitter
   art: wiederholung
@@ -143,7 +143,7 @@ befunde:
     aufbauen. Der Anlaufweg reicht bei einer entsprechenden Windlage weit entlang des Beckens.
   neu: Weht der Scirocco längere Zeit entlang der Adria, reicht der Anlaufweg weit, und der Wind kann
     Wellen aufbauen.
-  status: offen
+  status: erledigt
 - id: b-018
   abschnitt: sec-02-02-weitere-winde-und-gewitter
   art: satzbau
@@ -155,7 +155,7 @@ befunde:
   neu: In Mitteldalmatien weht der Scirocco mitunter kräftig durch die Kanäle zwischen den Inseln; Nebel
     kann die Sicht verschlechtern. Die Bedingungen auf der offenen See, in den Kanälen und vor einer Hafeneinfahrt
     können sich deutlich unterscheiden.
-  status: offen
+  status: erledigt
 - id: b-019
   abschnitt: sec-02-02-weitere-winde-und-gewitter
   art: sprache
@@ -163,7 +163,7 @@ befunde:
   befund: '[Entstehung und Wetterlage] Querverweis fett, andere nicht.'
   alt: beschreibt **Abschnitt 1.1**.
   neu: beschreibt Abschnitt 1.1.
-  status: offen
+  status: erledigt
 - id: b-020
   abschnitt: sec-02-03-maestral
   art: grammatik
@@ -172,7 +172,7 @@ befunde:
   alt: Wie stark diese thermischen Winde die Richtung und Stärke des herrschenden Windes verändern, hängt
     von
   neu: Wie stark die Seebrise Richtung und Stärke der großräumigen Strömung verändert, hängt von
-  status: offen
+  status: erledigt
 - id: b-021
   abschnitt: sec-02-03-maestral
   art: wiederholung
@@ -180,7 +180,7 @@ befunde:
   befund: '[Bedeutung für den Törn] Doppeltes „über“.'
   alt: Weht er über längere Zeit über die freie Adria,
   neu: Weht er längere Zeit über die freie Adria,
-  status: offen
+  status: erledigt
 - id: b-022
   abschnitt: sec-02-04-gewitter
   art: wiederholung
@@ -188,7 +188,7 @@ befunde:
   befund: '[Nevera und Neverin] „rasch … innerhalb kurzer Zeit … plötzlich“.'
   alt: rasch aufziehen und die Bedingungen innerhalb kurzer Zeit grundlegend verändern.
   neu: rasch aufziehen und die Bedingungen grundlegend verändern.
-  status: offen
+  status: erledigt
 - id: b-023
   abschnitt: sec-02-04-gewitter
   art: grammatik
@@ -196,7 +196,7 @@ befunde:
   befund: '[Die Winde um die Gewitterzelle] „deshalb“ ohne nahen Grund.'
   alt: Der Wind vor dem Gewitter zeigt deshalb nicht zuverlässig,
   neu: Wegen der seitlichen Ausbreitung der Böenfront zeigt der Wind vor dem Gewitter nicht zuverlässig,
-  status: offen
+  status: erledigt
 - id: b-024
   abschnitt: sec-02-04-gewitter
   art: sprache
@@ -204,7 +204,7 @@ befunde:
   befund: '[Die Winde um die Gewitterzelle] „freie Seite kann sich verändern“ unklar.'
   alt: eine vermeintlich freie Seite kann sich verändern.
   neu: die Lage auf einer vermeintlich freien Seite kann sich ändern.
-  status: offen
+  status: erledigt
 - id: b-025
   abschnitt: sec-02-04-gewitter
   art: ton
@@ -212,7 +212,7 @@ befunde:
   befund: '[Schutzplatz oder Seeraum] „abhängen“ umgangssprachlich, doppelt abgesichert.'
   alt: Eine schnell ziehende Gewitterzelle ist mit einer Segelyacht kaum oder gar nicht abzuhängen.
   neu: Einer schnell ziehenden Gewitterzelle ist mit einer Segelyacht kaum zu entkommen.
-  status: offen
+  status: erledigt
 - id: b-026
   abschnitt: sec-02-04-gewitter
   art: satzbau
@@ -222,7 +222,7 @@ befunde:
     die Böen eintreffen.
   neu: Die Segelfläche ist rechtzeitig zu verkleinern oder die Segel sind vollständig zu bergen, bevor
     die Böen eintreffen.
-  status: offen
+  status: erledigt
 - id: b-027
   abschnitt: sec-02-04-gewitter
   art: satzbau
@@ -230,7 +230,7 @@ befunde:
   befund: '[Schiff und Besatzung vorbereiten] Anweisungsform Lifeline.'
   alt: Länge der Lifeline und Anschlagpunkt müssen so gewählt sein,
   neu: Länge der Lifeline und Anschlagpunkt sind so zu wählen,
-  status: offen
+  status: erledigt
 - id: b-028
   abschnitt: sec-02-04-gewitter
   art: satzbau
@@ -240,7 +240,7 @@ befunde:
     Deck. Besonders Abstand zu Mast, Wanten und deren Befestigungen halten.
   neu: Bei Blitzgefahr sind Metallteile und elektrische Geräte möglichst nicht zu berühren, auch nicht
     unter Deck. Zu Mast, Wanten und deren Befestigungen ist besonders Abstand zu halten.
-  status: offen
+  status: erledigt
 - id: b-029
   abschnitt: sec-02-04-gewitter
   art: satzbau
@@ -248,4 +248,4 @@ befunde:
   befund: '[Ankerplatz und Liegeplatz] Formsprung „müssen … standhalten“.'
   alt: Anker, Kette, Leinen und gegebenenfalls die Boje müssen den zu erwartenden Belastungen standhalten.
   neu: Anker, Kette, Leinen und gegebenenfalls die Boje sind auf die zu erwartenden Belastungen auszulegen.
-  status: offen
+  status: entschieden

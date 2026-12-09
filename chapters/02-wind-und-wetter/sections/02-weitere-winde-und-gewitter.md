@@ -27,19 +27,19 @@ Siehe research/zusammenfuehrung.md und research/scirocco-quellenabgleich-2026-12
 
 ### Entstehung und Wetterlage
 
-Der Scirocco, an der kroatischen Küste Jugo genannt, weht in der Adria vorwiegend aus Südost. Seine Richtung gab ihm den kroatischen Namen: *jug* bedeutet Süden. Er gehört zu einer südlichen Luftströmung; die Küstengebirge lenken den Wind in Richtung der länglichen Adria. An der mittleren und südlichen Adria tritt er häufiger und stärker auf als im Norden.
+Der Scirocco, an der kroatischen Küste Jugo genannt, weht in der Adria vorwiegend aus Südost. Seine Richtung gab ihm den kroatischen Namen: *jug* bedeutet Süden. Er gehört zu einer südlichen Luftströmung; die Küstengebirge lenken den Wind entlang der Adria. An der mittleren und südlichen Adria tritt er häufiger und stärker auf als im Norden.
 
-Eine mögliche Entstehungslage ist ein Tiefdruckgebiet im Mittelmeerraum: Vor dessen Kaltfront strömt warme Luft aus südlichen Richtungen zur Adria. Auf ihrem Weg über das Mittelmeer nimmt sie Feuchtigkeit auf. Jugo kann dadurch feuchte, trübe Witterung, Regen und eingeschränkte Sicht mit sich bringen. Das ist bei der Ansteuerung von Küsten und Häfen zu berücksichtigen.
+Eine mögliche Entstehungslage ist ein Tiefdruckgebiet im Mittelmeerraum: Vor dessen Kaltfront strömt warme Luft aus südlichen Richtungen zur Adria. Auf ihrem Weg über das Mittelmeer nimmt sie Feuchtigkeit auf. Der Scirocco kann dadurch feuchte, trübe Witterung, Regen und eingeschränkte Sicht mit sich bringen. Trübe Witterung und eingeschränkte Sicht sind bei der Ansteuerung von Küsten und Häfen zu berücksichtigen.
 
-Nach dem Durchzug der Kaltfront kann auf Jugo rasch Bora folgen, wenn auch nicht bei jeder Wetterlage. Den Wechsel, seine Vorzeichen und die Vorbereitung darauf beschreibt **Abschnitt 1.1**.
+Nach dem Durchzug der Kaltfront kann auf Jugo rasch Bora folgen, wenn auch nicht bei jeder Wetterlage. Den Wechsel, seine Vorzeichen und die Vorbereitung darauf beschreibt Abschnitt 1.1.
 
 ### Anlaufweg und Seegang
 
-Weht der Scirocco längere Zeit entlang der Adria, kann der Wind auf einer großen Wasserfläche Wellen aufbauen. Der Anlaufweg reicht bei einer entsprechenden Windlage weit entlang des Beckens. Wie hoch die Wellen werden, hängt neben dem Anlaufweg unter anderem von Windstärke und Dauer ab; die örtliche Küstenform und bereits vorhandener Seegang beeinflussen die Bedingungen zusätzlich.
+Weht der Scirocco längere Zeit entlang der Adria, reicht der Anlaufweg weit, und der Wind kann Wellen aufbauen. Wie hoch die Wellen werden, hängt neben dem Anlaufweg unter anderem von Windstärke und Dauer ab; die örtliche Küstenform und bereits vorhandener Seegang beeinflussen die Bedingungen zusätzlich.
 
-Läuft der vom Jugo aufgebaute Seegang in flacheres Wasser, verändert sich die Welle: Sie wird langsamer und kürzer, kann dabei höher und steiler werden und schließlich brechen. Besonders vor Untiefen und Hafeneinfahrten kann sich die See dadurch deutlich verschärfen – nicht nur in der flachen Nordadria.
+Läuft der vom Scirocco aufgebaute Seegang in flacheres Wasser, verändert sich die Welle: Sie wird langsamer und kürzer, kann dabei höher und steiler werden und schließlich brechen. Besonders vor Untiefen und Hafeneinfahrten kann sich die See dadurch deutlich verschärfen – nicht nur in der flachen Nordadria.
 
-In Teilen der Ostadria können starke Winde aus südlichen Richtungen und raue See auftreten. In Mitteldalmatien kann der Scirocco kräftig durch die Kanäle zwischen den Inseln wehen und Nebel die Sicht verschlechtern. Die Bedingungen auf der offenen See, in den Kanälen und vor einer Hafeneinfahrt können sich daher deutlich unterscheiden.
+In Teilen der Ostadria können starke Winde aus südlichen Richtungen und raue See auftreten. In Mitteldalmatien weht der Scirocco mitunter kräftig durch die Kanäle zwischen den Inseln; Nebel kann die Sicht verschlechtern. Die Bedingungen auf der offenen See, in den Kanälen und vor einer Hafeneinfahrt können sich deutlich unterscheiden.
 
 ### Windstau und Acqua alta
 
