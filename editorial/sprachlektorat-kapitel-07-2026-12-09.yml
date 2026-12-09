@@ -1,0 +1,105 @@
+bericht: editorial/sprachlektorat-kapitel-07-2026-12-09.md
+befunde:
+- id: b-001
+  abschnitt: sec-07-02-luka-rovinj
+  art: satzbau
+  schweregrad: gering
+  befund: nachgestellter Relativsatz
+  alt: die Južna luka im Süden, die zwei Einbuchtungen hat.
+  neu: die Južna luka mit zwei Einbuchtungen im Süden.
+  status: erledigt
+- id: b-002
+  abschnitt: sec-07-02-luka-rovinj
+  art: sprache
+  schweregrad: gering
+  befund: doppelte Verkleinerung
+  alt: Zwei kleine Inselchen
+  neu: Zwei Inselchen
+  status: erledigt
+- id: b-003
+  abschnitt: sec-07-02-luka-rovinj
+  art: sprache
+  schweregrad: gering
+  befund: ein Berg steht nicht
+  alt: mit Ruinen steht 2 sm ONO
+  neu: mit Ruinen erhebt sich 2 sm ONO
+  status: erledigt
+- id: b-004
+  abschnitt: sec-07-02-luka-rovinj
+  art: sprache
+  schweregrad: gering
+  befund: Inseln führen nicht
+  alt: Von See führen Banjole und Sveta Katarina in die Bucht;
+  neu: Von See sind Banjole und Sveta Katarina die Marken für die Ansteuerung der Bucht;
+  status: erledigt
+- id: b-005
+  abschnitt: sec-07-02-luka-rovinj
+  art: sprache
+  schweregrad: gering
+  befund: Quellenvermerk im Lesetext
+  alt: Eine Leitlinie für die Einfahrt in die beiden Häfen ist nicht angegeben; die Einfahrt nach aktueller Seekarte und den Hafenfeuern planen.
+  neu: Die Einfahrt in die beiden Häfen nach aktueller Seekarte und den Hafenfeuern planen.
+  status: erledigt
+- id: b-006
+  abschnitt: sec-07-02-luka-rovinj
+  art: satzbau
+  schweregrad: gering
+  befund: Passiv mitten in der Reihe
+  alt: Die Lotsen kommen aus Pula, werden 72 Stunden vorher angefordert und steigen
+  neu: Die Lotsen kommen nach Anforderung 72 Stunden im Voraus aus Pula und steigen
+  status: erledigt
+- id: b-007
+  abschnitt: sec-07-02-luka-rovinj
+  art: grammatik
+  schweregrad: gering
+  befund: Singular bei zwei Kanälen, Stand ohne "Stand"
+  alt: hört UKW-Kanal 10 und 16 ab (2025)
+  neu: hört die UKW-Kanäle 10 und 16 ab (Stand 2025)
+  status: erledigt
+- id: b-008
+  abschnitt: sec-07-02-luka-rovinj
+  art: sprache
+  schweregrad: gering
+  befund: offen, welcher Hafen
+  alt: Der von Wellenbrechern geschützte Hafen hat Kais
+  neu: Der Stadthafen ist durch Wellenbrecher geschützt und hat Kais
+  status: erledigt
+- id: b-009
+  abschnitt: sec-07-02-luka-rovinj
+  art: satzbau
+  schweregrad: gering
+  befund: Doppelpunkt statt Satz
+  alt: 'ist ganzjährig geöffnet: UKW 17, Tel. +385 52 813 133. Sie bietet'
+  neu: ist ganzjährig geöffnet. Sie ist über UKW-Kanal 17 und Tel. +385 52 813 133 erreichbar und bietet
+  status: erledigt
+- id: b-010
+  abschnitt: sec-07-02-luka-rovinj
+  art: sprache
+  schweregrad: gering
+  befund: Maß ohne Größe
+  alt: auf 20 bis 24 m und etwa 600 m SW von Banjole auf 31 m.
+  neu: in 20 bis 24 m Tiefe und etwa 600 m SW von Banjole in 31 m Tiefe.
+  status: erledigt
+- id: b-011
+  abschnitt: sec-07-03-rt-korente-bis-rt-barbariga
+  art: wiederholung
+  schweregrad: gering
+  befund: Rt Barbariga zweimal hintereinander
+  alt: Die Küste bis Rt Barbariga ist
+  neu: Die Küste dazwischen ist
+  status: erledigt
+- id: b-012
+  abschnitt: sec-07-03-rt-korente-bis-rt-barbariga
+  art: satzbau
+  schweregrad: gering
+  befund: Apposition und nachgestellte Tiefe
+  alt: Die äußere Gefahr, Plićina Porer, liegt etwa 2 sm vor der Küste und hat 8,1 m Mindesttiefe.
+  neu: Am weitesten seewärts liegt die Untiefe Plićina Porer, etwa 2 sm vor der Küste, mit einer Mindesttiefe von 8,1 m.
+  status: erledigt
+- id: b-013
+  abschnitt: sec-07-02-luka-rovinj
+  art: wiederholung
+  schweregrad: gering
+  befund: '"spitzer Kirchturm nahe Rt Sveta Eufemija" zweimal'
+  richtung: belassen, feste Bezeichnung der Landmarke
+  status: entschieden

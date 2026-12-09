@@ -1015,3 +1015,18 @@ checks:
   report: editorial/strukturlektorat-kapitel-07-2026-12-09.md
   note: Wiederholung nach Umsetzung; kein neuer Strukturbefund.
   notes: 0
+- id: pr-123
+  kind: language
+  scope:
+  - sec-07-02-luka-rovinj
+  - sec-07-03-rt-korente-bis-rt-barbariga
+  date: '2026-12-09'
+  result: passed
+  time: '11:28'
+  commit: 5034f5c21e24547347f2fb4213dc4e1fdb78092f
+  digests:
+    sec-07-02-luka-rovinj: sha256:77ea3e6359f2fc2a
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:352ecae609a32c02
+  report: editorial/sprachlektorat-kapitel-07-2026-12-09.md
+  note: Sprachlektorat Kapitel 7 (7.2, 7.3); b-001 bis b-012 umgesetzt, Nachprüfung nicht unabhängig
+  notes: 0

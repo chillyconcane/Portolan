@@ -31,35 +31,35 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Rovinj
 
-Rovinj (italienisch Rovigno, 45°05'N, 13°38'E) liegt in einer Bucht, die sich zwischen Rt Montauro im Süden und Rt Mučja 0,8 sm nördlich davon öffnet. Rt Montauro ist 34 m hoch und das Nordende eines abgerundeten Vorgebirges. Eine kleine Halbinsel, die nach Westen in Rt Sveta Eufemija ausläuft, teilt die Bucht in zwei Teile: die Sjeverna luka im Norden und die Južna luka im Süden, die zwei Einbuchtungen hat. Die Stadt liegt teils auf der Halbinsel, teils an den Hängen dahinter.
+Rovinj (italienisch Rovigno, 45°05'N, 13°38'E) liegt in einer Bucht, die sich zwischen Rt Montauro im Süden und Rt Mučja 0,8 sm nördlich davon öffnet. Rt Montauro ist 34 m hoch und das Nordende eines abgerundeten Vorgebirges. Eine kleine Halbinsel, die nach Westen in Rt Sveta Eufemija ausläuft, teilt die Bucht in zwei Teile: die Sjeverna luka im Norden und die Južna luka mit zwei Einbuchtungen im Süden. Die Stadt liegt teils auf der Halbinsel, teils an den Hängen dahinter.
 
 ![](bild:img-02-07-rovinj-lageplan)
 
 ### Rovinj – Inseln und Landmarken
 
-Die Insel Sveta Katarina liegt 0,4 sm südlich von Rt Sveta Eufemija und trägt ein auffälliges rotes Gebäude. Zwei kleine Inselchen liegen 0,5 sm westlich von Rt Mučja. Die äußere Insel der Einfahrt, Banjole, liegt 1 sm SW von Rt Sveta Eufemija, ist 15 m hoch und fällt steil ab.
+Die Insel Sveta Katarina liegt 0,4 sm südlich von Rt Sveta Eufemija und trägt ein auffälliges rotes Gebäude. Zwei Inselchen liegen 0,5 sm westlich von Rt Mučja. Die äußere Insel der Einfahrt, Banjole, liegt 1 sm SW von Rt Sveta Eufemija, ist 15 m hoch und fällt steil ab.
 
-Der Turnina Vrh (107 m) mit Ruinen steht 2 sm ONO der Stadt, der Sveti Martin Vrh (230 m) 5 sm NO. Dazu kommen der spitze Kirchturm nahe Rt Sveta Eufemija, die alten Steinbrüche auf Rt Montauro und ein Turm 0,7 sm nördlich von Rt Mučja.
+Der Turnina Vrh (107 m) mit Ruinen erhebt sich 2 sm ONO der Stadt, der Sveti Martin Vrh (230 m) 5 sm NO. Dazu kommen der spitze Kirchturm nahe Rt Sveta Eufemija, die alten Steinbrüche auf Rt Montauro und ein Turm 0,7 sm nördlich von Rt Mučja.
 
 ### Rovinj – Ansteuerung
 
-Von See führen Banjole und Sveta Katarina in die Bucht; das Hauptfeuer vor Rovinj steht 1,5 sm SSW von Rt Korente auf Hrid Sveti Ivan na Pučini (7.3). Im äußeren Teil der Bucht südlich von Sveta Katarina ist es 11 bis 26 m tief. Eine Leitlinie für die Einfahrt in die beiden Häfen ist nicht angegeben; die Einfahrt nach aktueller Seekarte und den Hafenfeuern planen.
+Von See sind Banjole und Sveta Katarina die Marken für die Ansteuerung der Bucht; das Hauptfeuer vor Rovinj steht 1,5 sm SSW von Rt Korente auf Hrid Sveti Ivan na Pučini (7.3). Im äußeren Teil der Bucht südlich von Sveta Katarina ist es 11 bis 26 m tief. Die Einfahrt in die beiden Häfen nach aktueller Seekarte und den Hafenfeuern planen.
 
-Lotsenpflichtig sind Schiffe über 500 BRZ. Die Lotsen kommen aus Pula, werden 72 Stunden vorher angefordert und steigen dicht westlich von Sveta Katarina über (45°05,0'N, 13°37,5'E).
+Lotsenpflichtig sind Schiffe über 500 BRZ. Die Lotsen kommen nach Anforderung 72 Stunden im Voraus aus Pula und steigen dicht westlich von Sveta Katarina über (45°05,0'N, 13°37,5'E).
 
 ![](bild:img-02-07-rovinj-ansicht)
 
 ### Rovinj – Stadthafen
 
-Der von Wellenbrechern geschützte Hafen hat Kais mit 2 bis 7 m Tiefe. Die Hafenbehörde Rovinj hört UKW-Kanal 10 und 16 ab (2025); Rovinj ist Einklarierungshafen.
+Der Stadthafen ist durch Wellenbrecher geschützt und hat Kais mit 2 bis 7 m Tiefe. Die Hafenbehörde Rovinj hört die UKW-Kanäle 10 und 16 ab (Stand 2025); Rovinj ist Einklarierungshafen.
 
 ### ACI Marina Rovinj
 
-Die ACI Marina Rovinj liegt am Südostrand des Stadthafens und ist ganzjährig geöffnet: UKW 17, Tel. +385 52 813 133. Sie bietet guten Schutz außer bei starkem SW-Wind. Freie Gastplätze vor dem Einlaufen bei der Marina erfragen.
+Die ACI Marina Rovinj liegt am Südostrand des Stadthafens und ist ganzjährig geöffnet. Sie ist über UKW-Kanal 17 und Tel. +385 52 813 133 erreichbar und bietet guten Schutz außer bei starkem SW-Wind. Freie Gastplätze vor dem Einlaufen bei der Marina erfragen.
 
 ### Rovinj – Ankern
 
-In der Bucht von Rovinj gilt ein Ankerverbot außer im Notfall. Für größere Schiffe liegen Ankerplätze etwa 300 m NNW des spitzen Kirchturms nahe Rt Sveta Eufemija auf 20 bis 24 m und etwa 600 m SW von Banjole auf 31 m. Ob das Verbot diese Plätze einschließt und wo Yachten ankern oder an Bojen gehen dürfen, bei der Hafenbehörde erfragen.
+In der Bucht von Rovinj gilt ein Ankerverbot außer im Notfall. Für größere Schiffe liegen Ankerplätze etwa 300 m NNW des spitzen Kirchturms nahe Rt Sveta Eufemija in 20 bis 24 m Tiefe und etwa 600 m SW von Banjole in 31 m Tiefe. Ob das Verbot diese Plätze einschließt und wo Yachten ankern oder an Bojen gehen dürfen, bei der Hafenbehörde erfragen.
 
 ### Rovinj – Feuer
 
