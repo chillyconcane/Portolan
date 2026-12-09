@@ -443,7 +443,7 @@ places:
   sections:
   - sec-02-02-porto-di-trieste
   - sec-02-03-baia-di-muggia
-  short: Im Band als Bucht im Abschnitt 2.2 behandelt.
+  short: Im Band als Bucht im Abschnitt 2.3 behandelt.
 - id: pl-muggia
   name: Muggia
   kind: Ort und Hafen
@@ -490,7 +490,7 @@ places:
   kind: Marina
   sections:
   - sec-02-03-baia-di-muggia
-  short: Im Band als Marina im Abschnitt 2.2 behandelt.
+  short: Im Band als Marina im Abschnitt 2.3 behandelt.
   position:
     lat: 45.61083
     lon: 13.75228

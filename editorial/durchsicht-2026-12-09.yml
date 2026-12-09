@@ -140,7 +140,7 @@ autorenentscheidung:
   entscheidung: geändert
   frage: Welche Leitung, gilt ein Ankerverbot?
   umgesetzt: true
-  notiz: 'Umgesetzt in PR #1844 (Ankerverbot an der Leitung, 1.6); gilt nach dessen Merge.'
+  notiz: 'Umgesetzt in PR #1844 (Ankerverbot an der Leitung, 1.6); gemergt.'
 - id: e-024
   befund: editorial/sprachlektorat-kapitel-1-2026-12-09.yml#b-016
   abschnitt: '1.6'
