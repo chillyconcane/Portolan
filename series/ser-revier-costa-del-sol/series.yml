@@ -1,7 +1,7 @@
 id: ser-revier-costa-del-sol
 title: Costa del Sol
 kind: standalone
-description: Revierführer für Spaniens Südküste in fünf Revierbänden, von der Nordseite der Straße von Gibraltar über Costa del Sol und Almería bis Cabo de Palos.
+description: 'Revierführer für Spaniens Südküste in fünf Bänden, von Cabo Trafalgar auf der Nordseite der Straße von Gibraltar über Costa del Sol, Costa Tropical und Almería bis Cabo de Palos. Der Grundlagenband erklärt den Wind in der Straße von Gibraltar und im Alboránmeer, Strömung, Gezeiten und Seegang, das Verkehrstrennungsgebiet, Seezeichen, Karten, Wetterberichte und Funk sowie die getrennten Verfahren für Personen, Schiff und Zoll in Spanien und Gibraltar, dazu Hinweise zu Orcas, Sperr- und Schutzgebieten. Die Revierbände folgen der Küste: Barbate, Tarifa, Algeciras und Gibraltar; Sotogrande, Estepona, Puerto Banús, Marbella, Fuengirola, Benalmádena und Málaga bis Nerja; Marina del Este, Motril, Adra, Almerimar, Almería und die Isla de Alborán; Cabo de Gata mit San José, Garrucha, Águilas, Mazarrón und Cartagena bis Cabo de Palos.'
 volumes:
 - buch/revier-costa-del-sol-grundlagen
 - buch/revier-costa-del-sol-strasse-von-gibraltar-nordseite

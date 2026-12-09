@@ -1,7 +1,7 @@
 id: ser-revier-aegypten-und-levante
 title: Ägypten und Levante – Revierbände
 kind: standalone
-description: Revierführer für die Küsten Ägyptens und der Levante in sechs Revierbänden, von Ägyptens Nordküste und dem Nildelta bis Israel, Libanon und Syrien.
+description: 'Revierführer für die Mittelmeerküsten Ägyptens und der Levante in sechs Bänden, von Sollum über Marsa Matruh, Alexandria, das Nildelta und Port Said bis Israel, Libanon und Syrien. Der Grundlagenband behandelt die jahreszeitlichen Windmuster im Südosten des Mittelmeers, Strömung und Seegang, Seezeichen, Karten, Wetterberichte und Funk sowie getrennt die Einreise der Crew, die Abfertigung des Schiffs und die Sicherheitslage mit Sperr- und Schutzgebieten. Eine Anleitung für die Passage des Suezkanals enthält die Serie nicht. Die Revierbände folgen der Küste: Ägyptens Nordküste mit Marsa Matruh, El Alamein und Alexandria; das Nildelta mit Abu Qir, Rosetta, Damietta und Port Said an der Zufahrt zum Suezkanal; Israel mit der Küste vor Gaza, Aschkelon, Aschdod, Tel Aviv, Jaffa, Herzlia, Haifa und Akko; Libanon mit Tyros, Sidon, Beirut, Jounieh, Byblos und Tripoli; Syrien mit Tartus, Arwad, Baniyas, Latakia und der Küste bis Ras al-Bassit.'
 volumes:
 - buch/revier-aegypten-und-levante-grundlagen
 - buch/revier-aegypten-und-levante-aegyptens-nordkueste-sollum-bis-alexandria

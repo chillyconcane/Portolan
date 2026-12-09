@@ -1,7 +1,7 @@
 id: ser-revier-rund-um-athen
 title: Rund um Athen
 kind: standalone
-description: Revierführer für die Gewässer rund um Athen in sieben Revierbänden, von Lakonien und Kythira über den Argolischen und den Saronischen Golf bis zu den Euböischen Golfen.
+description: Revierführer für die Gewässer rund um Athen in sieben Bänden, von Lakonien, Kythira und Monemvasia über den Argolischen und den Saronischen Golf bis Attika und zu den Golfen zwischen Euböa und dem Festland. Der Grundlagenband behandelt den Wind im Saronischen und Argolischen Golf, Strömung und Seegang, Seezeichen, Karten, Wetterberichte und Funk, die Formalitäten in Griechenland sowie Sperr- und Schutzgebiete. Die Revierbände reichen von Gythio, Elafonisos, Kap Maleas und Kythira über Leonidio, Nafplio, Porto Cheli, Spetses und Ermioni, Hydra, Poros, Ägina und Piräus bis Kap Sounion und Salamis, weiter über Lavrio, Rafina, Karystos und die Petalii-Inseln durch den südlichen Euböischen Golf mit Eretria und dem Euripos bei Chalkis in den nördlichen Golf mit Limni, Loutra Edipsou, dem Malischen Golf und dem Oreoi-Kanal.
 volumes:
 - buch/revier-rund-um-athen-grundlagen
 - buch/revier-rund-um-athen-lakonien-kythira-und-monemvasia

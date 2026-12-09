@@ -1,7 +1,7 @@
 id: ser-revier-adria
 title: Adria
 kind: standalone
-description: Revierführer für die Adria in zwölf Revierbänden, vom Revierüberblick bis Albanien und zum Golf von Venedig.
+description: 'Revierführer für die Adria in zwölf Bänden, an der Ostküste vom Golf von Triest über Slowenien, Istrien, den Kvarner und Dalmatien bis Montenegro und Albanien, an der Westküste vom Golf von Tarent über Apulien und den Gargano bis zum Po-Delta und zur Lagune von Venedig. Band 1 fasst zusammen, was für das ganze Revier gilt: Wind und Wetter, Strömung und Wasserstand, Navigation, Gefahren und Schutzgebiete sowie Einreise der Crew, Schiffsformalitäten und Zoll. Die Bände der Ostküste führen von Grado, Triest, Piran, Poreč, Rovinj und Pula über Rijeka, Krk, Cres, Lošinj und Rab nach Pag, Zadar, Dugi otok, zu den Kornaten und nach Šibenik mit der Krka, weiter über Trogir, Split, Brač, Hvar und Vis nach Korčula, Lastovo, Mljet und zu den Elaphiten, nach Dubrovnik, in die Boka Kotorska und bis Ulcinj. Der Band Albanien reicht von der Bojana über Durrës und Vlorë bis Sarandë und Butrint und behandelt auch Einreise und Zuständigkeiten. An der Westküste folgen Tarent, Gallipoli und Leuca, Otranto, Brindisi, Bari und Manfredonia, dann Vieste, die Tremiti-Inseln, Pescara, Ancona, Rimini und Ravenna und zuletzt Chioggia, Venedig mit der Lagune, Caorle und Lignano.'
 volumes:
 - buch/das-revier-im-ueberblick
 - buch/test-golf-von-triest-slowenien-und-westistrien

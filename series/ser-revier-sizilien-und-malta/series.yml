@@ -1,7 +1,7 @@
 id: ser-revier-sizilien-und-malta
 title: Sizilien und Malta
 kind: standalone
-description: Revierführer für Sizilien und Malta in neun Revierbänden, von der Straße von Messina und den Liparischen Inseln rund um Sizilien bis Pantelleria, zu den Pelagischen Inseln und nach Malta.
+description: 'Revierführer für Sizilien und Malta in neun Bänden, von der Straße von Messina und den Liparischen Inseln einmal rund um Sizilien, dazu Ustica, die Ägadischen Inseln, Pantelleria, Lampedusa und Linosa sowie Malta mit Gozo und Comino. Der Grundlagenband behandelt Wind und Wetter um Sizilien und Malta, Strömung und Seegang, Seezeichen, Karten, Wetterberichte und Funk, die Formalitäten in Italien und Malta sowie Sperr- und Schutzgebiete. Die Revierbände folgen Küste und Inseln: Messina, Milazzo und Capo d''Orlando; Lipari, Vulcano, Salina, Panarea, Stromboli, Filicudi und Alicudi; Cefalù, Termini Imerese, Palermo und Ustica; San Vito lo Capo, Trapani, Favignana, Levanzo, Marettimo und Marsala; die Südküste von Mazara del Vallo über Sciacca und Licata bis Capo Passero; die Ostküste mit Siracusa, Augusta, Catania und Giardini Naxos; die Straße von Sizilien mit Pantelleria und den Pelagischen Inseln; Malta mit Valletta und Grand Harbour, Msida und Marsaxlokk.'
 volumes:
 - buch/revier-sizilien-und-malta-grundlagen
 - buch/revier-sizilien-und-malta-strasse-von-messina-und-nordostkueste

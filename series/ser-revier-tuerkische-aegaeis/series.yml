@@ -1,7 +1,7 @@
 id: ser-revier-tuerkische-aegaeis
 title: Türkische Ägäis
 kind: standalone
-description: Revierführer für die türkische Ägäisküste in sieben Revierbänden, von Datça und Bodrum über Kuşadası und İzmir bis zu den Dardanellen. Der letzte Band enthält die Dardanellen mit Çanakkale, Lapseki und Gelibolu; das Marmarameer ist eine eigene Serie. Die Ostseite der Bozburun-Halbinsel mit Marmaris steht in der Serie Lykien und Zypern.
+description: 'Revierführer für die türkische Ägäisküste in sieben Bänden, von der Westseite der Bozburun-Halbinsel und Datça bis zu den Dardanellen. Der Grundlagenband behandelt den Meltem und andere Winde, Strömung und Seegang, Seezeichen, Karten, Wetterberichte und Funk, die Formalitäten in der Türkei und an der Grenze zu Griechenland sowie Sperr- und Schutzgebiete. Die Revierbände folgen der Küste nach Norden: der Golf von Hisarönü und die Datça-Halbinsel bis Knidos; der Golf von Gökova mit Nord- und Südufer; die Bodrum-Halbinsel und der Golf von Güllük mit Iasos und Didim; die Straße von Samos, Kuşadası, Sığacık und die Çeşme-Halbinsel mit Alaçatı; die Karaburun-Halbinsel, der Golf von İzmir, Foça, Dikili und Ayvalık mit Cunda; zuletzt der Golf von Edremit, Assos und Babakale, die Inseln Bozcaada und Gökçeada, der Golf von Saros und die Dardanellen mit Çanakkale, Lapseki und Gelibolu. Das Marmarameer jenseits der Dardanellen ist eine eigene Serie. Die Ostseite der Bozburun-Halbinsel mit Marmaris gehört zur Serie Lykien und Zypern.'
 volumes:
 - buch/revier-tuerkische-aegaeis-grundlagen
 - buch/revier-tuerkische-aegaeis-bozburun-halbinsel-und-datca

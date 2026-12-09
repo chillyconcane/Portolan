@@ -1,7 +1,7 @@
 id: ser-revier-suedaegaeis
 title: Südägäis
 kind: standalone
-description: Revierführer für die Südägäis in elf Revierbänden, mit den Kykladen, dem Dodekanes samt Rhodos, Karpathos und Kastellorizo sowie Kreta.
+description: 'Revierführer für die Südägäis in elf Bänden: die Kykladen in vier Bänden von Kea bis Anafi, der Dodekanes in zwei Bänden von Patmos bis Chalki, Rhodos, ein Band für Karpathos, Kasos und Kastellorizo sowie zwei Bände für Kreta mit Nordküste und West- und Südküste. Der Grundlagenband widmet dem Meltemi ein eigenes Kapitel und behandelt außerdem weitere Winde, Gewitter und Winterstürme, Strömung und Seegang, Seezeichen, Karten, Wetterberichte und Funk, die Formalitäten in Griechenland und in der Nähe zur Türkei sowie Sperr- und Schutzgebiete. Die Revierbände beschreiben ausgewählte Häfen, Buchten und Ankerplätze, unter anderem auf Kythnos, Sifnos und Milos, Syros, Mykonos und Delos, Paros, Naxos, den Kleinen Kykladen und Amorgos, Ios und Santorini, Leros, Kalymnos und Astypalea, Kos, Nisyros und Symi, in Rhodos-Stadt und Lindos, in Chania, Heraklion und Spinalonga sowie in Paleochora, Ierapetra und auf Gavdos.'
 volumes:
 - buch/revier-suedaegaeis-grundlagen
 - buch/revier-suedaegaeis-westkykladen

@@ -1,7 +1,7 @@
 id: ser-revier-sardinien
 title: Sardinien
 kind: standalone
-description: Revierführer für Sardinien in acht Revierbänden, rund um die Insel von La Maddalena und der Costa Smeralda über Cagliari bis zur West- und Nordküste.
+description: 'Revierführer für Sardinien in acht Bänden, einmal rund um die Insel: von der Straße von Bonifacio und dem La-Maddalena-Archipel über die Costa Smeralda, Olbia und die Ostküste mit dem Golf von Orosei, Villasimius und Cagliari zur Südküste, nach Sant''Antioco und San Pietro, entlang der Westküste über Oristano, Bosa und Alghero bis Capo Caccia und über die Asinara und die Nordküste zurück. Der Grundlagenband behandelt den Wind um Sardinien, Strömung und Seegang, Seezeichen, Karten, Wetterberichte und Funk, die Formalitäten in Italien sowie Sperr- und Schutzgebiete. Die Revierbände beschreiben ausgewählte Häfen, Buchten und Ankerplätze wie Santa Teresa Gallura, Palau, Caprera, Spargi und Budelli, Porto Cervo, Porto Rotondo, Golfo Aranci und Tavolara, Arbatax, den Golf von Teulada, Calasetta und Carloforte, Porto Conte, Stintino, Porto Torres und Castelsardo.'
 volumes:
 - buch/revier-sardinien-grundlagen
 - buch/revier-sardinien-strasse-von-bonifacio-und-la-maddalena

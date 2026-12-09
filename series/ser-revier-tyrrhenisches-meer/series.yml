@@ -1,7 +1,7 @@
 id: ser-revier-tyrrhenisches-meer
 title: Tyrrhenisches Meer
 kind: standalone
-description: Revierführer für das Tyrrhenische Meer in sieben Revierbänden, von Civitavecchia über den Golf von Neapel und die Amalfiküste bis zur kalabrischen Seite der Straße von Messina.
+description: 'Revierführer für das Tyrrhenische Meer in sieben Bänden, von Civitavecchia an der Küste Latiums über die Pontinischen Inseln, Gaeta, den Golf von Neapel, die Amalfiküste und den Cilento bis Kalabrien und zur kalabrischen Seite der Straße von Messina. Der Grundlagenband behandelt den Wind im Tyrrhenischen Meer, Strömung und Seegang, Seezeichen, Karten, Wetterberichte und Funk, die Formalitäten in Italien sowie Sperr- und Schutzgebiete. Die Revierbände folgen der Küste: Riva di Traiano, Santa Marinella, Fiumicino, Ostia, Anzio und Nettuno; San Felice Circeo, Terracina, Ponza, Palmarola, Ventotene, Gaeta und Formia; Ischia, Procida, Pozzuoli, Neapel, Sorrent und Capri; Positano, Amalfi, Salerno, Agropoli, Acciaroli und Palinuro; der Golf von Policastro, Tropea, Capo Vaticano und der Golf von Gioia; Scilla, Reggio Calabria und die Küste bis Capo Spartivento.'
 volumes:
 - buch/revier-tyrrhenisches-meer-grundlagen
 - buch/revier-tyrrhenisches-meer-latium-civitavecchia-bis-anzio

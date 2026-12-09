@@ -1,7 +1,7 @@
 id: ser-revier-marokko-und-algerien
 title: Marokko und Algerien
 kind: standalone
-description: Revierführer für die Mittelmeerküste Marokkos und Algeriens in sechs Revierbänden, von der Südseite der Straße von Gibraltar bis Ostalgerien.
+description: 'Revierführer für die Mittelmeerküste Marokkos und Algeriens in sechs Bänden, von Kap Spartel und Tanger auf der Südseite der Straße von Gibraltar über Ceuta, die marokkanische Mittelmeerküste und Melilla bis El Kala im Osten Algeriens. Der Grundlagenband behandelt den Wind in der Straße von Gibraltar und vor dem Maghreb, Strömung und Seegang, Seezeichen, Karten, Wetterberichte und Funk, die Formalitäten in Marokko, Algerien und den spanischen Exklaven sowie Verkehrstrennung, Sperr- und Schutzgebiete. Die Revierbände folgen der Küste: Tanger, Tanger Med, Ksar es-Seghir und Ceuta; Marina Smir, Kabila, M’diq, Al Hoceïma, Melilla und Nador, die Islas Chafarinas und Saïdia; Ghazaouet mit den Îles Habibas, Beni Saf, Oran, Mers el-Kébir, Arzew und Mostaganem; Ténès, Cherchell, Tipasa, Sidi Fredj und Algier; Dellys, Béjaïa, Jijel, Skikda, Annaba und El Kala.'
 volumes:
 - buch/revier-marokko-und-algerien-grundlagen
 - buch/revier-marokko-und-algerien-strasse-von-gibraltar-suedseite
