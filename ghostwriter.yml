@@ -126,7 +126,7 @@ structure:
     status: in_progress
     sections:
     - id: sec-03-01-koperski-zaliv
-      title: Koperski zaliv
+      title: Koprski zaliv
       path: chapters/03-koper-und-izola/sections/01-koperski-zaliv.md
     - id: sec-03-02-koper
       title: Koper

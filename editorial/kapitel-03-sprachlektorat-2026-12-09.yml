@@ -136,11 +136,11 @@ befunde:
   befund: Die Bucht heißt in 3.1, Titel, Ortsregister und Skizze „Koperski zaliv“, in 3.4 (amtliche Karte) „Koprski zaliv“. Die slowenische Form ist Koprski zaliv. Umbenennen betrifft Titel an drei Stellen, story/places.yml und die freigegebene Skizze img-02-03-koper-lageplan (Beschriftung im Bild).
   richtung: Band auf „Koprski zaliv“ umstellen, alte Form als Alias; Skizze über Queue #265 neu beschriften. Kennung sec-03-01-koperski-zaliv bleibt.
   frage: Bucht im Band „Koprski zaliv“ nennen und die Skizze dafür neu beschriften lassen?
-  status: offen
+  status: entschieden
 - id: b-016
   abschnitt: book
   schweregrad: gering
   art: buchweit
   befund: Themen am Ort stehen als `###` („Koper – Ansteuerung und Feuer“, „Izola – Feuer“); die Kurzregel sieht `####` unter dem Ort vor. Dieselbe bandweite Frage steht schon im Strukturlektorat Kapitel 5 (b-012).
   richtung: einmal für den ganzen Band entscheiden, nicht kapitelweise.
-  status: offen
+  status: entschieden

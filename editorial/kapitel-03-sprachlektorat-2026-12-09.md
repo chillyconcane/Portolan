@@ -46,10 +46,10 @@ Knapper, sachlicher Hafenhandbuch-Ton, sicheres Präsens, keine KI-typischen Mus
 | b-012 | 3.4 | mittel | „(amtliche Angaben, abgerufen Dezember 2026)“ → „(Stand Dezember 2026)“ | umgesetzt |
 | b-013 | 3.4 | mittel | „sind … beschrieben“ → direkte Aussage mit Stand | umgesetzt |
 | b-014 | 3.4 | gering | „darunter fällt“ → „darunterfällt“ | umgesetzt |
-| b-015 | Band | mittel | „Koperski zaliv“ (3.1, Titel, Ortsregister, Skizze) gegen „Koprski zaliv“ (3.4, amtliche Karte); slowenisch ist Koprski zaliv | offen |
-| b-016 | Band | gering | Themen am Ort als `###` statt `####` (wie Kapitel 5, b-012) | offen |
+| b-015 | Band | mittel | „Koperski zaliv“ (3.1, Titel, Ortsregister, Skizze) gegen „Koprski zaliv“ (3.4, amtliche Karte); slowenisch ist Koprski zaliv | entschieden: Koprski zaliv; Text, Titel, Register, Bildunterschrift umgestellt, Skizzen #1801 |
+| b-016 | Band | gering | Themen am Ort als `###` statt `####` (wie Kapitel 5, b-012) | entschieden: Gliederung bleibt bandweit („Ort – Thema“ als `###`) |
 
-**b-015, Frage an Peter:** Bucht im Band „Koprski zaliv“ nennen? Dann Titel an drei Stellen, `story/places.yml` (alte Form als Alias) und die Beschriftung der freigegebenen Skizze `img-02-03-koper-lageplan` (Queue #265) ändern; die Kennung `sec-03-01-koperski-zaliv` bleibt. Bis dahin ist der Text in sich nach Bild und Titel einheitlich, nur die amtliche Kartenbezeichnung in 3.4 weicht ab.
+**Bandentscheidungen (Koordinator, 09.12.2026):** b-015 „Koprski zaliv“ im Text; Titel an drei Stellen, `story/places.yml` (alte Form als Alias), Bildunterschrift und Index umgestellt, Kennung `sec-03-01-koperski-zaliv` bleibt. Die Beschriftung der drei Skizzen (3.1, 3.2, 1.1) folgt über #1801. b-016: Gliederung bleibt bandweit, kein Umbau.
 
 ## 6. Ausgeführte Korrekturen
 
@@ -64,11 +64,11 @@ Alle Befunde b-001 bis b-014 sind in diesem Lauf umgesetzt (Auftrag: Hinweise um
 
 | Abschnitt | Ergebnis |
 |---|---|
-| 3.1 Koperski zaliv | bestanden mit Hinweisen (b-015) |
-| 3.2 Koper | bestanden (b-016 bandweit) |
-| 3.3 Izola | bestanden (b-016 bandweit) |
-| 3.4 Anlaufen Sloweniens | bestanden mit Hinweisen (b-015) |
-| **Kapitel 3** | **bestanden mit Hinweisen**, 2 offene bandweite Hinweise |
+| 3.1 Koprski zaliv | bestanden (Skizzenbeschriftung über #1801) |
+| 3.2 Koper | bestanden |
+| 3.3 Izola | bestanden |
+| 3.4 Anlaufen Sloweniens | bestanden |
+| **Kapitel 3** | **bestanden**, 0 offene Hinweise (Skizzen über #1801) |
 
 Das Ergebnis gilt nur für das Sprachlektorat dieser Fassung. Schlusskorrektur folgt getrennt.
 
