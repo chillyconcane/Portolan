@@ -81,120 +81,155 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-zum-gebrauch-des-buchs
+    public: true
     title: Zum Gebrauch des Buchs
     path: chapters/01-zum-gebrauch-des-buchs
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md
     - id: sec-01-02-vorlagen
+      public: false
       title: Vorlagen
       path: chapters/01-zum-gebrauch-des-buchs/sections/02-vorlagen.md
     - id: sec-01-03-darstellung
+      public: false
       title: Darstellung
       path: chapters/01-zum-gebrauch-des-buchs/sections/03-darstellung.md
     - id: sec-01-04-was-nicht-im-buch-steht
+      public: false
       title: Was nicht im Buch steht
       path: chapters/01-zum-gebrauch-des-buchs/sections/04-was-nicht-im-buch-steht.md
   - id: ch-02-wind-im-ligurischen-meer-und-um-elba
+    public: true
     title: Wind im Ligurischen Meer und um Elba
     path: chapters/02-wind-im-ligurischen-meer-und-um-elba
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/02-wind-im-ligurischen-meer-und-um-elba/sections/01-ueberblick.md
     - id: sec-02-02-riviera-und-genua
+      public: false
       title: Riviera und Genua
       path: chapters/02-wind-im-ligurischen-meer-und-um-elba/sections/02-riviera-und-genua.md
     - id: sec-02-03-golf-von-la-spezia-und-versilia
+      public: false
       title: Golf von La Spezia und Versilia
       path: chapters/02-wind-im-ligurischen-meer-und-um-elba/sections/03-golf-von-la-spezia-und-versilia.md
     - id: sec-02-04-toskanische-kueste-und-elba
+      public: false
       title: Toskanische Küste und Elba
       path: chapters/02-wind-im-ligurischen-meer-und-um-elba/sections/04-toskanische-kueste-und-elba.md
     - id: sec-02-05-genua-tief
+      public: false
       title: Genua-Tief
       path: chapters/02-wind-im-ligurischen-meer-und-um-elba/sections/05-genua-tief.md
     - id: sec-02-06-nebel
+      public: false
       title: Nebel
       path: chapters/02-wind-im-ligurischen-meer-und-um-elba/sections/06-nebel.md
   - id: ch-03-stroemung-und-seegang
+    public: true
     title: Strömung und Seegang
     path: chapters/03-stroemung-und-seegang
     status: in_progress
     sections:
     - id: sec-03-01-wasserstand
+      public: false
       title: Wasserstand
       path: chapters/03-stroemung-und-seegang/sections/01-wasserstand.md
     - id: sec-03-02-strom
+      public: false
       title: Strom
       path: chapters/03-stroemung-und-seegang/sections/02-strom.md
     - id: sec-03-03-secche-della-meloria
+      public: false
       title: Secche della Meloria
       path: chapters/03-stroemung-und-seegang/sections/03-secche-della-meloria.md
     - id: sec-03-04-seegang
+      public: false
       title: Seegang
       path: chapters/03-stroemung-und-seegang/sections/04-seegang.md
   - id: ch-04-betonnung-karten-wetterberichte-und-funk
+    public: true
     title: Betonnung, Karten, Wetterberichte und Funk
     path: chapters/04-betonnung-karten-wetterberichte-und-funk
     status: in_progress
     sections:
     - id: sec-04-01-seezeichen
+      public: false
       title: Seezeichen
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-seezeichen.md
     - id: sec-04-02-leuchtfeuer
+      public: false
       title: Leuchtfeuer
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-leuchtfeuer.md
     - id: sec-04-03-pflichtwege-im-golf-von-la-spezia
+      public: false
       title: Pflichtwege im Golf von La Spezia
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/03-pflichtwege-im-golf-von-la-spezia.md
     - id: sec-04-04-seekarten
+      public: false
       title: Seekarten
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-seekarten.md
     - id: sec-04-05-wetterberichte
+      public: false
       title: Wetterberichte
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/05-wetterberichte.md
     - id: sec-04-06-funk
+      public: false
       title: Funk
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/06-funk.md
   - id: ch-05-formalitaeten-in-italien
+    public: true
     title: Formalitäten in Italien
     path: chapters/05-formalitaeten-in-italien
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/05-formalitaeten-in-italien/sections/01-ueberblick.md
     - id: sec-05-02-behoerden
+      public: false
       title: Behörden
       path: chapters/05-formalitaeten-in-italien/sections/02-behoerden.md
     - id: sec-05-03-papiere
+      public: false
       title: Papiere
       path: chapters/05-formalitaeten-in-italien/sections/03-papiere.md
     - id: sec-05-04-von-frankreich-nach-italien
+      public: false
       title: Von Frankreich nach Italien
       path: chapters/05-formalitaeten-in-italien/sections/04-von-frankreich-nach-italien.md
     - id: sec-05-05-nationalpark-und-inseln
+      public: false
       title: Nationalpark und Inseln
       path: chapters/05-formalitaeten-in-italien/sections/05-nationalpark-und-inseln.md
   - id: ch-06-sperr-und-schutzgebiete
+    public: true
     title: Sperr- und Schutzgebiete
     path: chapters/06-sperr-und-schutzgebiete
     status: in_progress
     sections:
     - id: sec-06-01-toskanischer-archipel
+      public: false
       title: Toskanischer Archipel
       path: chapters/06-sperr-und-schutzgebiete/sections/01-toskanischer-archipel.md
     - id: sec-06-02-schutzgebiete-an-der-kueste
+      public: false
       title: Schutzgebiete an der Küste
       path: chapters/06-sperr-und-schutzgebiete/sections/02-schutzgebiete-an-der-kueste.md
     - id: sec-06-03-militaerische-gebiete
+      public: false
       title: Militärische Gebiete
       path: chapters/06-sperr-und-schutzgebiete/sections/03-militaerische-gebiete.md
     - id: sec-06-04-weitere-hindernisse
+      public: false
       title: Weitere Hindernisse
       path: chapters/06-sperr-und-schutzgebiete/sections/04-weitere-hindernisse.md
 public:
