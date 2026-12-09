@@ -746,8 +746,8 @@ places:
   name: Marina Poreč
   kind: Marina
   sections:
-  - sec-06-03-kueste-von-porec-bis-zum-limski-kanal
-  short: Im Band als Marina im Abschnitt 6.3 behandelt.
+  - sec-06-02-luka-porec
+  short: Im Band als Marina im Abschnitt 6.2 behandelt.
   position:
     lat: 45.2286
     lon: 13.58659
@@ -759,10 +759,10 @@ places:
   name: Marina Červar-Porat
   kind: Marina
   sections:
-  - sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  - sec-06-01-kueste-von-rt-zub-bis-porec
   aliases:
   - Červar Porat
-  short: Im Band als Marina im Abschnitt 6.3 behandelt.
+  short: Im Band als Marina im Abschnitt 6.1 behandelt.
   position:
     lat: 45.27721
     lon: 13.59726
@@ -839,8 +839,8 @@ places:
   name: Uvala Busoja
   kind: Bucht
   sections:
-  - sec-06-03-kueste-von-porec-bis-zum-limski-kanal
-  short: Im Band als Bucht im Abschnitt 6.3 behandelt.
+  - sec-06-02-luka-porec
+  short: Im Band als Bucht im Abschnitt 6.2 genannt.
 - id: pl-rovinj
   name: Rovinj
   kind: Ort und Hafen

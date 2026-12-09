@@ -3005,3 +3005,24 @@ entries:
   by: chat
   commit: f426b991ed77ac555c43480a374de2cef1915886
   note: 'Strukturlektorat Kapitel 8 umsetzen (Peter, 09.12.2026), NACHARBEIT #1629'
+- kind: section
+  action: revoked
+  id: sec-06-01-kueste-von-rt-zub-bis-porec
+  at: '2026-12-09T11:30:00+00:00'
+  by: chat
+  commit: e02a24be4d31117caf96dcf119c8b8e9e134df44
+  note: 'Strukturlektorat Kapitel 6 umsetzen (Peter, 09.12.2026), NACHARBEIT #1629'
+- kind: section
+  action: revoked
+  id: sec-06-02-luka-porec
+  at: '2026-12-09T11:30:00+00:00'
+  by: chat
+  commit: e02a24be4d31117caf96dcf119c8b8e9e134df44
+  note: 'Strukturlektorat Kapitel 6 umsetzen (Peter, 09.12.2026), NACHARBEIT #1629'
+- kind: section
+  action: revoked
+  id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  at: '2026-12-09T11:30:00+00:00'
+  by: chat
+  commit: e02a24be4d31117caf96dcf119c8b8e9e134df44
+  note: 'Strukturlektorat Kapitel 6 umsetzen (Peter, 09.12.2026), NACHARBEIT #1629'
