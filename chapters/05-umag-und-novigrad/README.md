@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Rt Savudrija, Leuchtturm, Wracks und vorgelagerte Gefahren bis Umag. Luka Umag, Paklena-Untiefe und Ankunft in der ACI Marina Umag. Luka Dajla, Riff, kleiner Steg und Ankerlage beim Kloster. Luka Novigrad, Marina Nautica, Zufahrtsuntiefen und Hafenfeuer. Luka Mirna, Ufer, Plićina Val, Windoffenheit und ungeklärte örtliche Ankerregeln.
+Die Küste vom Nordwestkap Istriens bei Rt Savudrija nach Süden über Umag und Luka Dajla bis Novigrad und zur Mirna-Mündung: Kaps und vorgelagerte Gefahren, Ansteuerung, Ankerplätze, die ACI Marina Umag und die Marina Nautica in Novigrad.
 
 ## Ziel des Kapitels
 
-Rt Savudrija, Leuchtturm, Wracks und vorgelagerte Gefahren bis Umag. Luka Umag, Paklena-Untiefe und Ankunft in der ACI Marina Umag. Luka Dajla, Riff, kleiner Steg und Ankerlage beim Kloster. Luka Novigrad, Marina Nautica, Zufahrtsuntiefen und Hafenfeuer. Luka Mirna, Ufer, Plićina Val, Windoffenheit und ungeklärte örtliche Ankerregeln.
+Wer die Westküste Istriens zwischen Rt Savudrija und der Mirna-Mündung ansteuert, soll Gefahren, Feuer, Ansteuerungen und Liegemöglichkeiten von Nord nach Süd in der Reihenfolge finden, in der er sie erreicht.
 
 ## Abschnitte
 

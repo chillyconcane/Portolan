@@ -2524,6 +2524,118 @@ entries:
   note: content_sha256=1b20e9fdd0117d68e59e5afdc2493894adb1ed14b87fa753b50553c390c8b460
 - kind: section
   action: revoked
+  id: sec-05-01-rt-savudrija
+  at: '2026-12-09T10:47:01+00:00'
+  by: chat
+  commit: 4b0cedeafd1d8d84b3e046d6a6cc4168057abffe
+  note: 'Strukturlektorat Kapitel 5 umsetzen (Peter, 09.12.2026), NACHARBEIT #1629'
+- kind: section
+  action: revoked
+  id: sec-05-02-umag
+  at: '2026-12-09T10:47:01+00:00'
+  by: chat
+  commit: 4b0cedeafd1d8d84b3e046d6a6cc4168057abffe
+  note: 'Strukturlektorat Kapitel 5 umsetzen (Peter, 09.12.2026), NACHARBEIT #1629'
+- kind: section
+  action: revoked
+  id: sec-05-03-luka-dajla
+  at: '2026-12-09T10:47:01+00:00'
+  by: chat
+  commit: 4b0cedeafd1d8d84b3e046d6a6cc4168057abffe
+  note: 'Strukturlektorat Kapitel 5 umsetzen (Peter, 09.12.2026), NACHARBEIT #1629'
+- kind: section
+  action: revoked
+  id: sec-05-04-novigrad
+  at: '2026-12-09T10:47:01+00:00'
+  by: chat
+  commit: 4b0cedeafd1d8d84b3e046d6a6cc4168057abffe
+  note: 'Strukturlektorat Kapitel 5 umsetzen (Peter, 09.12.2026), NACHARBEIT #1629'
+- kind: section
+  action: revoked
+  id: sec-05-05-luka-mirna
+  at: '2026-12-09T10:47:01+00:00'
+  by: chat
+  commit: 4b0cedeafd1d8d84b3e046d6a6cc4168057abffe
+  note: 'Strukturlektorat Kapitel 5 umsetzen (Peter, 09.12.2026), NACHARBEIT #1629'
+- kind: section
+  action: granted
+  id: sec-05-01-rt-savudrija
+  at: '2026-12-09T10:48:25+00:00'
+  by: chillyconcane
+  commit: fe7a1b80d44dc67a36dda56fa705c127bd75d47f
+  note: content_sha256=d704484f269920fbe6a0289ddd12964afdd9d25c28998f581d22d486451751f8
+- kind: section
+  action: granted
+  id: sec-05-02-umag
+  at: '2026-12-09T10:48:25+00:00'
+  by: chillyconcane
+  commit: fe7a1b80d44dc67a36dda56fa705c127bd75d47f
+  note: content_sha256=69716078e1e198ef52ab05b3a5208d3dab89dc49517d6fd0ee6bb386f5ee0349
+- kind: section
+  action: granted
+  id: sec-05-03-luka-dajla
+  at: '2026-12-09T10:48:25+00:00'
+  by: chillyconcane
+  commit: fe7a1b80d44dc67a36dda56fa705c127bd75d47f
+  note: content_sha256=265b9946946eb5ee34f95ec9fbac1b58eef2758e599e9bf0d756b9e28f77f3ab
+- kind: section
+  action: granted
+  id: sec-05-04-novigrad
+  at: '2026-12-09T10:48:25+00:00'
+  by: chillyconcane
+  commit: fe7a1b80d44dc67a36dda56fa705c127bd75d47f
+  note: content_sha256=37c8a1e45c952396d2045456a5f249e7a5a99e3ad4bbbb6d1c502f5d5053462d
+- kind: section
+  action: granted
+  id: sec-05-05-luka-mirna
+  at: '2026-12-09T10:48:25+00:00'
+  by: chillyconcane
+  commit: fe7a1b80d44dc67a36dda56fa705c127bd75d47f
+  note: content_sha256=0569a939f9dee09ab40e9e2ed3afe34f81b7d0d18f02dbc9000f4f710881b56b
+- kind: section
+  action: revoked
+  id: sec-04-01-piranski-zaliv
+  at: '2026-12-09T10:43:46+00:00'
+  by: chat
+  commit: 6c846cf1810c72549e8147aab7d695fd309b5c89
+  note: 'Überarbeitung nach Strukturlektorat Kapitel 4 (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
+- kind: section
+  action: revoked
+  id: sec-04-02-piran
+  at: '2026-12-09T10:43:46+00:00'
+  by: chat
+  commit: 6c846cf1810c72549e8147aab7d695fd309b5c89
+  note: 'Überarbeitung nach Strukturlektorat Kapitel 4 (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
+- kind: section
+  action: revoked
+  id: sec-04-03-portoroz
+  at: '2026-12-09T10:43:46+00:00'
+  by: chat
+  commit: 6c846cf1810c72549e8147aab7d695fd309b5c89
+  note: 'Überarbeitung nach Strukturlektorat Kapitel 4 (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
+- kind: section
+  action: granted
+  id: sec-04-01-piranski-zaliv
+  at: '2026-12-09T10:47:30+00:00'
+  by: chat
+  commit: 6c846cf1810c72549e8147aab7d695fd309b5c89
+  note: content_sha256=06d2db7e89a6c12c7cb77343e60a4c4a5afba461bd601925c7cf43e40be5497d
+- kind: section
+  action: granted
+  id: sec-04-02-piran
+  at: '2026-12-09T10:47:30+00:00'
+  by: chat
+  commit: 6c846cf1810c72549e8147aab7d695fd309b5c89
+  note: content_sha256=9f23d1729675edc9158077896604ec38d27ef3b82315942efb1e9fd2bb06e7bb
+- kind: section
+  action: granted
+  id: sec-04-03-portoroz
+  at: '2026-12-09T10:47:30+00:00'
+  by: chat
+  commit: 6c846cf1810c72549e8147aab7d695fd309b5c89
+  note: content_sha256=c9a75891518e1761761a53cd5afdd26dfbc60771835a75134cd67f0cb691934b
+- kind: section
+  action: revoked
   id: sec-02-01-sistiana-bis-barcola
   at: '2026-12-09T10:41:44+00:00'
   by: chat

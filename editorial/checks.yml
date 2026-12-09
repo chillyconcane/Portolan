@@ -617,6 +617,41 @@ checks:
 - id: pr-028
   kind: structure
   scope:
+  - sec-05-01-rt-savudrija
+  - sec-05-02-umag
+  - sec-05-03-luka-dajla
+  - sec-05-04-novigrad
+  - sec-05-05-luka-mirna
+  date: '2026-12-09'
+  result: passed
+  time: '10:48'
+  commit: fe7a1b80d44dc67a36dda56fa705c127bd75d47f
+  digests:
+    sec-05-01-rt-savudrija: sha256:d704484f269920fb
+    sec-05-02-umag: sha256:69716078e1e198ef
+    sec-05-03-luka-dajla: sha256:265b9946946eb5ee
+    sec-05-04-novigrad: sha256:37c8a1e45c952396
+    sec-05-05-luka-mirna: sha256:0569a939f9dee09a
+  report: editorial/strukturlektorat-kapitel-05-2026-12-09.md
+  note: Strukturlektorat Kapitel 5, Wiederholung nach Korrektur; offen nur Faktenpunkt b-011
+  notes: 1
+- id: pr-029
+  kind: structure
+  scope:
+  - ch-04-piran-und-portoroz
+  date: '2026-12-09'
+  result: passed
+  time: '10:51'
+  commit: '2172592'
+  digests:
+    sec-04-01-piranski-zaliv: sha256:06d2db7e89a6c12c
+    sec-04-02-piran: sha256:9f23d1729675edc9
+    sec-04-03-portoroz: sha256:c9a75891518e1761
+  report: editorial/strukturlektorat-kapitel-4-2026-12-09.md
+  notes: 0
+- id: pr-030
+  kind: structure
+  scope:
   - ch-02-triest
   date: '2026-12-09'
   result: passed

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Portorož, Marina und Stadthafen Piran sowie Grenzen der Ankermöglichkeiten.
+Portorož als Ort und Marina: Lage, Molenfeuer, Kai und Steg, Marina Portorož mit Anmeldung und Grenzen der Betreiberangaben.
 
 ## Kurzbeschreibung
 
-Portorož, Marina und Stadthafen Piran sowie Grenzen der Ankermöglichkeiten.
+Portorož an der Nordostseite des Piranski zaliv: Kai und Steg, Feuer an Rt Sveti Bernard und am Molenkopf, Marina Portorož.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,24 +25,14 @@ Nachprüfung 07.12.2026: `research/restpunkte-umgebung-2026-12-07.md`; aktueller
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.18, S. 472–473. Zahlen, Wind- und Funkangaben: 3 von 6 in der Quelle bestätigt; nicht gefunden: 30 m, 3,5 m, 3 m. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+**Überarbeitung 09.12.2026 nach Strukturlektorat (NACHARBEIT #1629, Bericht dort):** Stadthafen Piran nach 4.2, Ankern und Schutzgebiete der Bucht nach 4.1 verschoben; Vorbehalte an die Angaben gezogen, Sammelabsatz am Ende entfernt; Molenfeuer ergänzt. Belege: Pub. 131 (2025) Abschn. 20.18, S. 472. Pub. 113 (Nov. 2025) Nr. 11860, 11864. Marina: `src-portoroz-berths-direct-2026`, `src-portoroz-order-direct-2026` (gelesen 07.12.2026). Einfahrtsfeuer der Marina nach `src-osm-openseamap-positionen-2026-12-08`; Kennungen nicht in Pub. 113. Domainfreigabe für die Marinaseite weiter offen (#1076).
 
 ## Manuskript
 
 ### Portorož
 
-Portorož (italienisch Portorose) liegt an der Nordostseite der Bucht. Vor dem Ort liegen ein Kai und ein Steg mit 4,9 m Tiefe. Größere Schiffe ankern im äußeren Teil der Bucht etwa 1,3 sm SW von Rt Madona auf 14 m, Schlick und Ton. Im inneren Teil der Bucht ist Ankern verboten; das Gebiet ist in der Seekarte eingetragen (Stand 2025).
+Portorož (italienisch Portorose) liegt an der Nordostseite des Piranski zaliv (4.1), südöstlich von Piran. Vor dem Ort liegen ein Kai und ein Steg mit 4,9 m Tiefe. Den Molenkopf an Rt Sveti Bernard im Westen der Uvala Portorož bezeichnet Fl R 5s, 9 m, 3 sm, den Molenkopf vor dem Ort Fl G 2s, 6 m, 6 sm (Stand November 2025). Für den inneren Teil der Bucht gilt das Ankerverbot (4.1).
 
 ### Marina Portorož
 
-- Marina Portorož am Südende des Ortes: Der Betreiber nennt 650 Wasserplätze für Boote von 6 bis 30 m Länge und einen maximalen Tiefgang bis 3,80 m. Die Marinaordnung verlangt vor der Einfahrt Anmeldung beim Personal, telefonisch oder auf UKW-Kanal 17; festgemacht wird nach dessen Anweisung. Diese am 7. Dezember 2026 gelesenen Angaben sind keine individuelle Zusage für Zufahrt oder Liegeplatz. Tel. +386 5 676 1100; die aktuelle Zulässigkeit einer Grenzabfertigung ist gesondert zu klären.
-
-### Stadthafen Piran
-
-- Stadthafen Piran: etwa 30 Plätze, 3 m, ohne Reservierung, UKW 16.
-
-### Piranski zaliv – Ankern
-
-- Es gibt keinen verlässlich bei allen Windrichtungen geschützten Ankerplatz. Eine ruhige Wasserfläche nördlich der Marina begründet keine Ankererlaubnis; das kartierte Ankerverbotsgebiet und die Schutzgebiete bei Sečovlje sind zu beachten.
-
-Die genannten Portorož-Kenndaten sind Betreiberangaben; aktuelle Platzverfügbarkeit und ein zum Boot passender Zufahrtsweg bleiben vor dem Anlaufen zu vereinbaren. Für den Stadthafen Piran sind Kapazität, Tiefe und Platzvergabe weiterhin nicht aktuell bestätigt.
+Die Marina liegt am Südende von Portorož; ihre Einfahrt ist rot und grün befeuert. Der Betreiber nennt 650 Wasserplätze für Boote von 6 bis 30 m Länge und einen Tiefgang bis 3,80 m (abgerufen 7. Dezember 2026); eine zugesicherte Mindesttiefe in der Zufahrt ist das nicht. Vor der Einfahrt meldet man sich beim Marinapersonal, telefonisch unter +386 5 676 1100 oder auf UKW 17, und macht nach dessen Anweisung fest. Liegeplatz und eine zum Boot passende Zufahrt sind vor dem Anlaufen zu vereinbaren. Ob in Portorož eine Grenzabfertigung bei Ankunft von außerhalb des Schengen-Raums möglich ist, ist vor der Ankunft zu klären (3.4).
