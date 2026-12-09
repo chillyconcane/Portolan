@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-marmarameer-suedkueste-und-marmara-inseln",
+  "source_commit": "8744ee3b35d062187bbae3139c6443c0b988d8d9",
+  "title": "Südküste und Marmara-Inseln",
+  "title_short": "Südküste und Marmara-Inseln",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

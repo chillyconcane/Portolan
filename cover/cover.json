@@ -1,0 +1,16 @@
+{
+  "book_branch": "buch/revier-marmarameer-suedkueste-und-marmara-inseln",
+  "source_commit": "8744ee3b35d062187bbae3139c6443c0b988d8d9",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "map": "cover/gebietsskizze.svg",
+  "status": "image_approved",
+  "image_approved": true,
+  "print_ready": false,
+  "spine_width": "illustrative_only",
+  "approval_by": "chillyconcane",
+  "approval_basis": "Projektregel: Cover-Bilder gelten als freigegeben (Peter, 09.12.2026). Keine Abschnitts- oder Druckfreigabe.",
+  "coordinate_source": "OSM-Ortsobjekte (Overpass/Nominatim, 09.12.2026); Küste aus OSM simplified land polygons. Ortsliste der Bandplanung ungeprüft, Marker nur zur Orientierung."
+}

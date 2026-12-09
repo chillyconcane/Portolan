@@ -1,0 +1,81 @@
+{
+  "license": "ODbL-1.0",
+  "places": [
+    {
+      "label": "Lapseki",
+      "osm": {
+        "type": "node",
+        "id": 168501777,
+        "lat": 40.3443674,
+        "lon": 26.6845975,
+        "tags": {
+          "name": "Lapseki",
+          "place": "town",
+          "wikidata": "Q1026657"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Karabiga",
+      "osm": {
+        "type": "node",
+        "id": 565343571,
+        "lat": 40.4023757,
+        "lon": 27.3033573,
+        "tags": {
+          "name": "Karabiga",
+          "place": "village",
+          "wikidata": "Q3555008"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Erdek",
+      "osm": {
+        "type": "node",
+        "id": 290044714,
+        "lat": 40.3974352,
+        "lon": 27.7909871,
+        "tags": {
+          "name": "Erdek",
+          "place": "town",
+          "wikidata": "Q177298"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Bandırma",
+      "osm": {
+        "type": "node",
+        "id": 168425015,
+        "lat": 40.3554705,
+        "lon": 27.9697603,
+        "tags": {
+          "name": "Bandırma",
+          "place": "town",
+          "wikidata": "Q214651"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Marmara",
+      "osm": {
+        "type": "node",
+        "id": 304845159,
+        "lat": 40.5861532,
+        "lon": 27.5567792,
+        "tags": {
+          "name": "Marmara",
+          "name:en": "Marmara",
+          "place": "town",
+          "wikidata": "Q957486"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    }
+  ]
+}
