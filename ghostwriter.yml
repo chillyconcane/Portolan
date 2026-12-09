@@ -81,123 +81,159 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-zum-gebrauch-des-buchs
+    public: true
     title: Zum Gebrauch des Buchs
     path: chapters/01-zum-gebrauch-des-buchs
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md
     - id: sec-01-02-grundlage-und-stand
+      public: false
       title: Grundlage und Stand
       path: chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md
     - id: sec-01-03-angaben-im-text
+      public: false
       title: Angaben im Text
       path: chapters/01-zum-gebrauch-des-buchs/sections/03-angaben-im-text.md
     - id: sec-01-04-grenzen
+      public: false
       title: Grenzen
       path: chapters/01-zum-gebrauch-des-buchs/sections/04-grenzen.md
   - id: ch-02-wind-im-tyrrhenischen-meer
+    public: true
     title: Wind im Tyrrhenischen Meer
     path: chapters/02-wind-im-tyrrhenischen-meer
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/02-wind-im-tyrrhenischen-meer/sections/01-ueberblick.md
     - id: sec-02-02-latium
+      public: false
       title: Latium
       path: chapters/02-wind-im-tyrrhenischen-meer/sections/02-latium.md
     - id: sec-02-03-golf-von-neapel-und-salerno
+      public: false
       title: Golf von Neapel und Salerno
       path: chapters/02-wind-im-tyrrhenischen-meer/sections/03-golf-von-neapel-und-salerno.md
     - id: sec-02-04-kalabrien
+      public: false
       title: Kalabrien
       path: chapters/02-wind-im-tyrrhenischen-meer/sections/04-kalabrien.md
     - id: sec-02-05-wetterzeichen-an-der-meerenge
+      public: false
       title: Wetterzeichen an der Meerenge
       path: chapters/02-wind-im-tyrrhenischen-meer/sections/05-wetterzeichen-an-der-meerenge.md
   - id: ch-03-stroemung-und-seegang
+    public: true
     title: Strömung und Seegang
     path: chapters/03-stroemung-und-seegang
     status: in_progress
     sections:
     - id: sec-03-01-gezeiten-und-wasserstand
+      public: false
       title: Gezeiten und Wasserstand
       path: chapters/03-stroemung-und-seegang/sections/01-gezeiten-und-wasserstand.md
     - id: sec-03-02-carrobio
+      public: false
       title: Carrobio
       path: chapters/03-stroemung-und-seegang/sections/02-carrobio.md
     - id: sec-03-03-kuestenstrom
+      public: false
       title: Küstenstrom
       path: chapters/03-stroemung-und-seegang/sections/03-kuestenstrom.md
     - id: sec-03-04-pontinische-inseln
+      public: false
       title: Pontinische Inseln
       path: chapters/03-stroemung-und-seegang/sections/04-pontinische-inseln.md
     - id: sec-03-05-strasse-von-messina-kalabrische-seite
+      public: false
       title: Straße von Messina, kalabrische Seite
       path: chapters/03-stroemung-und-seegang/sections/05-strasse-von-messina-kalabrische-seite.md
     - id: sec-03-06-seegang
+      public: false
       title: Seegang
       path: chapters/03-stroemung-und-seegang/sections/06-seegang.md
   - id: ch-04-betonnung-karten-wetterberichte-und-funk
+    public: true
     title: Betonnung, Karten, Wetterberichte und Funk
     path: chapters/04-betonnung-karten-wetterberichte-und-funk
     status: in_progress
     sections:
     - id: sec-04-01-seezeichen
+      public: false
       title: Seezeichen
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-seezeichen.md
     - id: sec-04-02-leuchtfeuer
+      public: false
       title: Leuchtfeuer
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-leuchtfeuer.md
     - id: sec-04-03-verkehrstrennungsgebiete
+      public: false
       title: Verkehrstrennungsgebiete
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/03-verkehrstrennungsgebiete.md
     - id: sec-04-04-seekarten
+      public: false
       title: Seekarten
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-seekarten.md
     - id: sec-04-05-wetterberichte
+      public: false
       title: Wetterberichte
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/05-wetterberichte.md
     - id: sec-04-06-funk
+      public: false
       title: Funk
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/06-funk.md
   - id: ch-05-formalitaeten-in-italien
+    public: true
     title: Formalitäten in Italien
     path: chapters/05-formalitaeten-in-italien
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/05-formalitaeten-in-italien/sections/01-ueberblick.md
     - id: sec-05-02-behoerden
+      public: false
       title: Behörden
       path: chapters/05-formalitaeten-in-italien/sections/02-behoerden.md
     - id: sec-05-03-papiere
+      public: false
       title: Papiere
       path: chapters/05-formalitaeten-in-italien/sections/03-papiere.md
     - id: sec-05-04-einreise
+      public: false
       title: Einreise
       path: chapters/05-formalitaeten-in-italien/sections/04-einreise.md
     - id: sec-05-05-gebuehren-und-steuern
+      public: false
       title: Gebühren und Steuern
       path: chapters/05-formalitaeten-in-italien/sections/05-gebuehren-und-steuern.md
   - id: ch-06-sperr-und-schutzgebiete
+    public: true
     title: Sperr- und Schutzgebiete
     path: chapters/06-sperr-und-schutzgebiete
     status: in_progress
     sections:
     - id: sec-06-01-meeresschutzgebiete
+      public: false
       title: Meeresschutzgebiete
       path: chapters/06-sperr-und-schutzgebiete/sections/01-meeresschutzgebiete.md
     - id: sec-06-02-heutige-meeresschutzgebiete
+      public: false
       title: Heutige Meeresschutzgebiete
       path: chapters/06-sperr-und-schutzgebiete/sections/02-heutige-meeresschutzgebiete.md
     - id: sec-06-03-sperrgebiete-und-hindernisse
+      public: false
       title: Sperrgebiete und Hindernisse
       path: chapters/06-sperr-und-schutzgebiete/sections/03-sperrgebiete-und-hindernisse.md
     - id: sec-06-04-fischerei
+      public: false
       title: Fischerei
       path: chapters/06-sperr-und-schutzgebiete/sections/04-fischerei.md
 public:
