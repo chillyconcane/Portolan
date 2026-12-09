@@ -81,25 +81,31 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-cap-de-formentor-und-pollenca
+    public: true
     title: Cap de Formentor und Pollença
     path: chapters/01-cap-de-formentor-und-pollenca
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Formentor als Landmarke
       path: chapters/01-cap-de-formentor-und-pollenca/sections/01-ueberblick.md
     - id: sec-01-02-bucht-von-pollenca-exposition-und-innenbereiche
+      public: false
       title: 'Bucht von Pollença: Exposition und Innenbereiche'
       path: chapters/01-cap-de-formentor-und-pollenca/sections/02-bucht-von-pollenca-exposition-und-innenbereiche.md
   - id: ch-02-alcudia
+    public: true
     title: Alcúdia
     path: chapters/02-alcudia
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Bucht und Küstenmerkmale
       path: chapters/02-alcudia/sections/01-ueberblick.md
     - id: sec-02-02-hafen-und-vorgelagerte-gewaesser
+      public: false
       title: Hafen und vorgelagerte Gewässer
       path: chapters/02-alcudia/sections/02-hafen-und-vorgelagerte-gewaesser.md
 public:
