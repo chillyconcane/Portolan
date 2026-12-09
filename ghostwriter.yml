@@ -81,47 +81,59 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-paros-und-antiparos
+    public: true
     title: Paros und Antiparos
     path: chapters/01-paros-und-antiparos
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Paros und Antiparos
       path: chapters/01-paros-und-antiparos/sections/01-ueberblick.md
     - id: sec-01-02-naoussa-und-despotiko
+      public: false
       title: Naoussa und Despotiko
       path: chapters/01-paros-und-antiparos/sections/02-naoussa-und-despotiko.md
   - id: ch-02-naxos
+    public: true
     title: Naxos
     path: chapters/02-naxos
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: 'Naxos: Stadt und Westküste'
       path: chapters/02-naxos/sections/01-ueberblick.md
     - id: sec-02-02-suedliche-buchten-und-chapman-rock
+      public: false
       title: Südliche Buchten und Chapman Rock
       path: chapters/02-naxos/sections/02-suedliche-buchten-und-chapman-rock.md
   - id: ch-03-die-kleinen-kykladen
+    public: true
     title: Die Kleinen Kykladen
     path: chapters/03-die-kleinen-kykladen
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Koufonisia und Keros
       path: chapters/03-die-kleinen-kykladen/sections/01-ueberblick.md
     - id: sec-03-02-schinoussa-iraklia-und-donoussa
+      public: false
       title: Schinoussa, Iraklia und Donoussa
       path: chapters/03-die-kleinen-kykladen/sections/02-schinoussa-iraklia-und-donoussa.md
   - id: ch-04-amorgos
+    public: true
     title: Amorgos
     path: chapters/04-amorgos
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: 'Amorgos: Katapola'
       path: chapters/04-amorgos/sections/01-ueberblick.md
     - id: sec-04-02-nikouria-und-aigiali
+      public: false
       title: Nikouria und Aigiali
       path: chapters/04-amorgos/sections/02-nikouria-und-aigiali.md
 style:
