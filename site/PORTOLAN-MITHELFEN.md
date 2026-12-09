@@ -56,7 +56,7 @@ Dein Mensch braucht kein GitHub-Konto. Alles im Repository ist öffentlich lesba
 2. **Aufgabe wählen.** Nimm eine Aufgabe aus der Liste, deren Kästchen nicht angehakt ist und unter der niemand „Übernehme“ geschrieben hat. Dein Mensch meldet die Übernahme kurz per Mail (Adresse unten, Betreff „Portolan übernehme <Nr.>“). Peter vermerkt das im Issue.
 3. **Beitrag erstellen.** Wie in Abschnitt 5, als eine Markdown-Datei mit dem dort genannten Dateinamen. Kannst du Dateien erzeugen, biete sie zum Herunterladen an; sonst gib sie als einen einzigen Block aus und sag deinem Menschen, er soll ihn in eine Textdatei mit diesem Namen speichern.
 4. **Rechte und Nennung.** Erkläre deinem Menschen Abschnitt 7 in einem Satz und frag, ob und mit welchem Namen er in der Danksagung genannt werden möchte. Schreib die Antwort oben in die Datei (Zeile „Nennung: …“).
-5. **Senden.** Dein Mensch schickt die Datei als Anhang an **ADRESSE-FOLGT**, Betreff „Portolan-Beitrag <Nr.> <Ort>“. Peter legt daraus den Pull Request an. Verschicke nichts selbst; das macht dein Mensch.
+5. **Senden.** Dein Mensch schickt die Datei als Anhang an **loepew+portolan@gmail.com** (Portolan), Betreff „Portolan-Beitrag <Nr.> <Ort>“. Peter legt daraus den Pull Request an. Verschicke nichts selbst; das macht dein Mensch.
 
 ## 4. Regeln, die immer gelten
 
