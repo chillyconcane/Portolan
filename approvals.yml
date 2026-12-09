@@ -2466,3 +2466,31 @@ entries:
   by: chillyconcane
   commit: 57d061d536f34b5893c08a3859d0d13189fcb764
   note: content_sha256=ccad448672e995223e5fe8b08b9e9608fa11531a801aef8bc58c7bd1bcd3acaa
+- kind: section
+  action: revoked
+  id: sec-03-01-koperski-zaliv
+  at: '2026-12-09T10:45:08+00:00'
+  by: ploeffler
+  commit: 5b639380009a3e5709ca629c12faaefab4a824f7
+  note: 'Strukturlektorat Kapitel 3 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-03-02-koper
+  at: '2026-12-09T10:45:08+00:00'
+  by: ploeffler
+  commit: 5b639380009a3e5709ca629c12faaefab4a824f7
+  note: 'Strukturlektorat Kapitel 3 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-03-03-izola
+  at: '2026-12-09T10:45:08+00:00'
+  by: ploeffler
+  commit: 5b639380009a3e5709ca629c12faaefab4a824f7
+  note: 'Strukturlektorat Kapitel 3 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-03-04-anlaufen-sloweniens
+  at: '2026-12-09T10:45:08+00:00'
+  by: ploeffler
+  commit: 5b639380009a3e5709ca629c12faaefab4a824f7
+  note: 'Strukturlektorat Kapitel 3 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
