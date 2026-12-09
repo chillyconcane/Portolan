@@ -82,125 +82,161 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-dubrovnik-und-gruz
+    public: true
     title: Dubrovnik und Gruž
     path: chapters/01-dubrovnik-und-gruz
     status: in_progress
     sections:
     - id: sec-01-01-ansteuerung-von-dubrovnik
+      public: false
       title: Gebrauch und Ansteuerung von Dubrovnik
       path: chapters/01-dubrovnik-und-gruz/sections/01-ansteuerung-von-dubrovnik.md
     - id: sec-01-02-einfahrt
+      public: false
       title: Einfahrt
       path: chapters/01-dubrovnik-und-gruz/sections/02-einfahrt.md
     - id: sec-01-03-luka-gruz-und-rijeka-dubrovacka
+      public: false
       title: Luka Gruž und Rijeka dubrovačka
       path: chapters/01-dubrovnik-und-gruz/sections/03-luka-gruz-und-rijeka-dubrovacka.md
     - id: sec-01-04-stara-luka
+      public: false
       title: Stara luka und Altstadt
       path: chapters/01-dubrovnik-und-gruz/sections/04-stara-luka.md
     - id: sec-01-05-luka-zaton-und-rt-bat
+      public: false
       title: Rt Bat und Luka Zaton
       path: chapters/01-dubrovnik-und-gruz/sections/05-luka-zaton-und-rt-bat.md
   - id: ch-02-cavtat-und-zupski-zaliv
+    public: true
     title: Cavtat und Župski zaliv
     path: chapters/02-cavtat-und-zupski-zaliv
     status: in_progress
     sections:
     - id: sec-02-01-molunat
+      public: false
       title: Molunat
       path: chapters/02-cavtat-und-zupski-zaliv/sections/01-molunat.md
     - id: sec-02-02-cavtat
+      public: false
       title: Cavtat
       path: chapters/02-cavtat-und-zupski-zaliv/sections/02-cavtat.md
     - id: sec-02-03-zupski-zaljev
+      public: false
       title: Župski zaljev
       path: chapters/02-cavtat-und-zupski-zaliv/sections/03-zupski-zaljev.md
   - id: ch-03-herceg-novi
+    public: true
     title: Herceg Novi
     path: chapters/03-herceg-novi
     status: in_progress
     sections:
     - id: sec-03-01-boka-kotorska
+      public: false
       title: Boka Kotorska und Einreise nach Montenegro
       path: chapters/03-herceg-novi/sections/01-boka-kotorska.md
     - id: sec-03-02-einfahrt
+      public: false
       title: Einfahrt in die Boka Kotorska
       path: chapters/03-herceg-novi/sections/02-einfahrt.md
     - id: sec-03-03-topaljski-zaliv
+      public: false
       title: Topaljski zaliv
       path: chapters/03-herceg-novi/sections/03-topaljski-zaliv.md
   - id: ch-04-tivat
+    public: true
     title: Tivat
     path: chapters/04-tivat
     status: in_progress
     sections:
     - id: sec-04-01-kumborski-tjesnac
+      public: false
       title: Kumborski tjesnac
       path: chapters/04-tivat/sections/01-kumborski-tjesnac.md
     - id: sec-04-02-tivatski-zaliv
+      public: false
       title: Tivatski zaliv
       path: chapters/04-tivat/sections/02-tivatski-zaliv.md
     - id: sec-04-03-tivat
+      public: false
       title: Tivat und Porto Montenegro
       path: chapters/04-tivat/sections/03-tivat.md
     - id: sec-04-04-verige
+      public: false
       title: Verige
       path: chapters/04-tivat/sections/04-verige.md
   - id: ch-05-kotor-und-risan
+    public: true
     title: Kotor und Risan
     path: chapters/05-kotor-und-risan
     status: in_progress
     sections:
     - id: sec-05-01-sveti-ore-und-gospa-od-skrpjela
+      public: false
       title: Sveti Đorđe und Gospa od Škrpjela
       path: chapters/05-kotor-und-risan/sections/01-sveti-ore-und-gospa-od-skrpjela.md
     - id: sec-05-02-morinjski-zaliv-und-risan
+      public: false
       title: Morinjski zaliv und Risan
       path: chapters/05-kotor-und-risan/sections/02-morinjski-zaliv-und-risan.md
     - id: sec-05-03-kotorski-zaliv
+      public: false
       title: Kotorski zaliv
       path: chapters/05-kotor-und-risan/sections/03-kotorski-zaliv.md
     - id: sec-05-04-kotor
+      public: false
       title: Kotor
       path: chapters/05-kotor-und-risan/sections/04-kotor.md
   - id: ch-06-budva
+    public: true
     title: Budva
     path: chapters/06-budva
     status: in_progress
     sections:
     - id: sec-06-01-zaliv-traste
+      public: false
       title: Zaliv Trašte
       path: chapters/06-budva/sections/01-zaliv-traste.md
     - id: sec-06-02-rt-platamuni
+      public: false
       title: Rt Platamuni
       path: chapters/06-budva/sections/02-rt-platamuni.md
     - id: sec-06-03-uvala-jaz-und-uvala-trsteno
+      public: false
       title: Uvala Jaz und Uvala Trsteno
       path: chapters/06-budva/sections/03-uvala-jaz-und-uvala-trsteno.md
     - id: sec-06-04-budva
+      public: false
       title: Budva
       path: chapters/06-budva/sections/04-budva.md
     - id: sec-06-05-sveti-nikola-und-sveti-stefan
+      public: false
       title: Sveti Nikola und Sveti Stefan
       path: chapters/06-budva/sections/05-sveti-nikola-und-sveti-stefan.md
     - id: sec-06-06-petrovac
+      public: false
       title: Petrovac und Rt Crvena Stijena
       path: chapters/06-budva/sections/06-petrovac.md
   - id: ch-07-bar-und-ulcinj
+    public: true
     title: Bar und Ulcinj
     path: chapters/07-bar-und-ulcinj
     status: in_progress
     sections:
     - id: sec-07-01-kueste-noerdlich-von-bar
+      public: false
       title: Küste nördlich von Bar
       path: chapters/07-bar-und-ulcinj/sections/01-kueste-noerdlich-von-bar.md
     - id: sec-07-02-barski-zaliv-und-bar
+      public: false
       title: Barski zaliv und Bar
       path: chapters/07-bar-und-ulcinj/sections/02-barski-zaliv-und-bar.md
     - id: sec-07-03-rt-mendre-und-ulcinj
+      public: false
       title: Rt Mendre
       path: chapters/07-bar-und-ulcinj/sections/03-rt-mendre-und-ulcinj.md
     - id: sec-07-04-ulcinj
+      public: false
       title: Ulcinj und die Grenze zu Albanien
       path: chapters/07-bar-und-ulcinj/sections/04-ulcinj.md
 style:
