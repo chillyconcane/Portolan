@@ -81,46 +81,57 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-marzamemi-und-vendicari
+    public: true
     title: Marzamemi und Vendicari
     path: chapters/01-marzamemi-und-vendicari
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Marzamemi und Vendicari
       path: chapters/01-marzamemi-und-vendicari/sections/01-ueberblick.md
   - id: ch-02-siracusa
+    public: true
     title: Siracusa
     path: chapters/02-siracusa
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Siracusa und Ortigia
       path: chapters/02-siracusa/sections/01-ueberblick.md
     - id: sec-02-02-plemmirio
+      public: false
       title: Plemmirio
       path: chapters/02-siracusa/sections/02-plemmirio.md
   - id: ch-03-augusta
+    public: true
     title: Augusta
     path: chapters/03-augusta
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Augusta und die Industriegewässer
       path: chapters/03-augusta/sections/01-ueberblick.md
   - id: ch-04-catania
+    public: true
     title: Catania
     path: chapters/04-catania
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Catania
       path: chapters/04-catania/sections/01-ueberblick.md
   - id: ch-05-riposto-und-giardini-naxos
+    public: true
     title: Riposto und Giardini Naxos
     path: chapters/05-riposto-und-giardini-naxos
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Riposto und Giardini Naxos
       path: chapters/05-riposto-und-giardini-naxos/sections/01-ueberblick.md
 public:
