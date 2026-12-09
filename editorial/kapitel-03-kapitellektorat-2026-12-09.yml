@@ -7,7 +7,7 @@ befunde:
   art: aufbau
   befund: Kein Weg von 3.1 bis 3.3 zu den Landesregeln in 3.4; Kapitel 4 verweist ebenfalls nicht auf 3.4.
   richtung: 'Satz am Ende des ersten Absatzes von 3.1: „Was beim Anlaufen Sloweniens über die allgemeinen Regeln hinaus gilt, steht in 3.4.“ Kapitel 4 im eigenen Lektorat prüfen.'
-  status: offen
+  status: erledigt
 - id: b-002
   abschnitt: sec-03-02-koper
   schweregrad: mittel
@@ -58,7 +58,7 @@ befunde:
   befund: „Hörwache auf UKW 69“ und im nächsten Satz „Arbeitskanal 69“.
   alt: halten während der Fahrt und vor Anker Hörwache auf UKW 69.
   neu: halten während der Fahrt und vor Anker Hörwache auf dem Arbeitskanal.
-  status: offen
+  status: erledigt
 - id: b-009
   abschnitt: book
   schweregrad: gering

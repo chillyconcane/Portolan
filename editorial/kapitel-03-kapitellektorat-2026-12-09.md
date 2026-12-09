@@ -8,7 +8,7 @@
 - **Gelesen:** Kapitel-README, 3.1 bis 3.4 vollständig (Kopf, Ziel, Kurzbeschreibung, Recherche-Block, Manuskript), Bildbeschreibungen `img-02-03-koper-lageplan.yml` und `img-02-03-koper-marina.yml`, Buchprofil `ghostwriter.yml` (`style`), `research/portolan-regionale-revierbaende-regeln.md`, `story/places.yml` (Einträge des Kapitels), die Berichte `kapitel-03-strukturlektorat-2026-12-09(-nachpruefung)`, `kapitel-03-sprachlektorat-2026-12-09`, `kapitel-03-schlusskorrektur-2026-12-09`, zum Abgleich Kapitel 2.3 (Baia di Muggia) und Kapitel 4 (4.1 bis 4.3) sowie die Fundstellen von Stand-Angaben und Richtungsabkürzungen im ganzen Band. INITIAL-Issue #1305 und Skizzen-Issue #1801.
 - **Nicht wiederholt:** Befunde früherer Berichte, die erledigt oder entschieden sind (b-015 Koprski zaliv, b-016 Gliederung `###`). Offene Faktenpunkte aus #1305 (Feuer Koper Skizze gegen Pub. 113, Südmole Izola, b-004 Formalitäten) sind nur verwiesen.
 - **Nicht Gegenstand:** Faktenabgleich gegen Pub. 113 und Pub. 131, Schlusskorrektur, Satz und Drucklayout.
-- **Auftrag:** Nur Diagnose. Abschnitte nicht geöffnet, kein Text geändert.
+- **Auftrag:** Zunächst nur Diagnose. Danach hat Peter das Öffnen für die Korrekturen freigegeben („Geschlossene öffnen und offen lassen“, über den Koordinator); 3.1 und 3.4 sind dafür geöffnet und bleiben offen.
 
 ## 2. Gesamteinschätzung
 
@@ -44,9 +44,14 @@ Schwächen auf Kapitelebene: Der Leser, der in Koper ankommt, findet keinen Weg 
 3. Bilddaten b-005 mit #1801 erledigen.
 4. b-009 bandweit entscheiden (Koordinator), b-010 bei der nächsten Arbeit am README.
 
-Offene Autorentscheidungen: Öffnen von 3.1 und 3.4 für b-001 und b-008; Frage zu Strunjan und zum Kapitelziel (b-002).
+Offene Autorentscheidungen: Frage zu Strunjan und zum Kapitelziel (b-002).
 
-Beauftragte und ausgeführte Korrekturen: keine.
+Beauftragte und ausgeführte Korrekturen (nach Peters Freigabe, 09.12.2026):
+
+- b-001, 3.1: Satz am Ende des ersten Absatzes ergänzt: „Was beim Anlaufen Sloweniens über die allgemeinen Regeln hinaus gilt, steht in 3.4.“
+- b-008, 3.4: „Hörwache auf UKW 69.“ → „Hörwache auf dem Arbeitskanal.“
+
+Nachprüfung: 3.1 und 3.4 danach vollständig neu gelesen (Schlusskorrektur, Anschluss an die Nachbarsätze). Keine neuen Befunde; der Verweis in 3.1 und der Einleitungssatz von 3.4 ergänzen sich, ohne sich zu wiederholen. 3.1 und 3.4 stehen auf `revision` und bleiben offen; schließen kann nur Peter.
 
 ## 5. Ergebnis
 
@@ -57,6 +62,6 @@ Beauftragte und ausgeführte Korrekturen: keine.
 | Querverweise | bestanden mit Hinweisen (b-001) |
 | Terminologie und Schreibweisen | bestanden mit Hinweisen (b-004 bis b-009) |
 | Vollständigkeit gegen das Kapitelziel | bestanden mit Hinweisen (b-002, b-003) |
-| **Kapitel 3** | **bestanden mit Hinweisen**, 10 offene Hinweise, keiner blockierend |
+| **Kapitel 3** | **bestanden mit Hinweisen**, bei der Prüfung 10 Hinweise, davon b-001 und b-008 umgesetzt; 8 offen, keiner blockierend |
 
-Das Ergebnis gilt nur für dieses Lektorat auf Kapitelebene und die genannte Fassung. Es ist kein Faktenabgleich und keine Freigabe; die Abschnitte bleiben abgeschlossen. Schließen und Öffnen entscheidet Peter.
+Das Ergebnis gilt nur für dieses Lektorat auf Kapitelebene und die genannte Fassung. Es ist kein Faktenabgleich und keine Freigabe. 3.1 und 3.4 sind geöffnet, 3.2 und 3.3 abgeschlossen; Schließen entscheidet Peter.
