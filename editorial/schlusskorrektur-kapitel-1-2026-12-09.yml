@@ -1,0 +1,17 @@
+bericht: editorial/schlusskorrektur-kapitel-1-2026-12-09.md
+befunde:
+- id: b-001
+  abschnitt: sec-04-02-wetterdienste-und-vts
+  art: grammatik
+  schweregrad: gering
+  befund: '[Wetterbericht und Warnung] Satz vor der Tabelle ohne Verb.'
+  alt: 'Sendezeiten der Wetterberichte (abweichender Prüfstand: 6. Dezember 2026), alle Zeiten **UTC**.'
+  neu: Für die folgenden Sendezeiten der Wetterberichte gilt ein abweichender Prüfstand vom 6. Dezember 2026; alle Zeiten sind **UTC**.
+  status: erledigt
+- id: b-002
+  abschnitt: sec-02-03-maestral
+  art: sprache
+  schweregrad: gering
+  befund: '[Recherche-Block] Interner Belegschlüssel in Zitierform; kein Lesetext.'
+  richtung: Als interner Beleg belassen.
+  status: entschieden

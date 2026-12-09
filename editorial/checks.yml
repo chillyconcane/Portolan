@@ -2609,3 +2609,18 @@ checks:
   report: editorial/sprachlektorat-kapitel-1-2026-12-09.md
   note: Wiederholung nach Korrekturschleife
   notes: 0
+- id: pr-182
+  kind: proofreading
+  scope:
+  - ch-02-wind-und-wetter
+  date: '2026-12-09'
+  result: passed
+  time: '11:50'
+  commit: 3f2ba575517cebab10acd5ae4f5ac1a7e9da565c
+  digests:
+    sec-02-01-bora: sha256:efca9a6b8f5128c7
+    sec-02-02-weitere-winde-und-gewitter: sha256:0f98bfb556a48706
+    sec-02-03-maestral: sha256:eacb77f3b711d1bd
+    sec-02-04-gewitter: sha256:91d19476b0eb94d3
+  report: editorial/schlusskorrektur-kapitel-1-2026-12-09.md
+  notes: 0

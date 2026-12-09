@@ -35,7 +35,7 @@ Vor dem Auslaufen sind der Bericht für das vorgesehene Seegebiet und die zugeh�
 
 Der kroatische Wetterdienst DHMZ veröffentlicht einen Seewetterbericht für Kleinfahrzeuge mit Warnungen, Wetterlage und Vorhersage. Plovput verbreitet über die Küstenfunkstellen **Rijeka Radio, Split Radio und Dubrovnik Radio** auf UKW Wetterberichte mit Sturmwarnungen und Vorhersagen sowie nautische Warnnachrichten, auf Kroatisch und Englisch; Split Radio sendet Sicherheitsmeldungen auch über NAVTEX. Die Kanäle unterscheiden sich je nach Küstenfunkstelle und Senderstandort, der Empfang hängt von Standort und Funkbedingungen ab. Die erreichbaren Sender und Kanäle sind deshalb schon vor dem Auslaufen anhand des vorgesehenen Seegebiets zu bestimmen.
 
-Sendezeiten der Wetterberichte (abweichender Prüfstand: 6. Dezember 2026), alle Zeiten **UTC**. Sendezeiten und Kanäle können sich ändern und sind vor dem Törn in der aktuellen Veröffentlichung von Plovput zu prüfen.
+Für die folgenden Sendezeiten der Wetterberichte gilt ein abweichender Prüfstand vom 6. Dezember 2026; alle Zeiten sind **UTC**. Sendezeiten und Kanäle können sich ändern und sind vor dem Törn in der aktuellen Veröffentlichung von Plovput zu prüfen.
 
 | Küstenfunkstelle | Sendezeiten UTC |
 | --- | --- |
