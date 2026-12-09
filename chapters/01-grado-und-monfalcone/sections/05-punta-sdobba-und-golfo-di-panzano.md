@@ -2,11 +2,11 @@
 id: sec-01-05-punta-sdobba-und-golfo-di-panzano
 number: '1.5'
 title: Punta Sdobba und Golfo di Panzano
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 1.5 Punta Sdobba und Golfo di Panzano
@@ -29,8 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Punta Sdobba
 
-Punta Sdobba (45°43'N, 13°33'E) ist eine flache, sandige Landspitze an der Mündung mehrerer Flüsse (Isonzo). Trockenfallende Sandbänke reichen bis etwa 0,7 sm nach Osten, eine Küstenbank unter 5 m bis 0,9 sm; eine befeuerte Bake an ihrer Südostseite bezeichnet sie. Hier ist mit weniger Wasser als in der Karte zu rechnen; die Stelle weiträumig umfahren. Ein mit Pfählen bezeichnetes Fahrwasser für kleine Fahrzeuge führt durch die Untiefen zur Flussmündung.
+Punta Sdobba (45°43'N, 13°33'E) ist eine flache, sandige Landspitze an der Mündung mehrerer Flüsse, darunter des Isonzo. Trockenfallende Sandbänke reichen bis etwa 0,7 sm nach Osten, eine Küstenbank unter 5 m bis 0,9 sm; eine befeuerte Bake bezeichnet die Küstenbank an ihrer Südostseite. Hier ist mit weniger Wasser zu rechnen, als die Karte angibt; die Stelle weiträumig umfahren. Ein mit Pfählen bezeichnetes Fahrwasser für kleine Fahrzeuge führt durch die Untiefen zur Flussmündung.
 
 ### Golfo di Panzano
 
-Der Golfo di Panzano mit flachen Ufern reicht von Punta Sdobba bis Duino, 3,4 sm NO. In seiner Nordwestecke liegt der Hafen von Monfalcone, an seinem Nordostende der Hafen von Duino (beide 1.6).
+Der Golfo di Panzano reicht von Punta Sdobba bis Duino, 3,4 sm NO; seine Ufer sind flach. In seiner Nordwestecke liegt der Hafen von Monfalcone, an seinem Nordostende der Hafen von Duino (beide 1.6).
