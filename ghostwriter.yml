@@ -81,35 +81,43 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-cefalu
+    public: true
     title: Cefalù
     path: chapters/01-cefalu
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Cefalù und der östliche Küstenbogen
       path: chapters/01-cefalu/sections/01-ueberblick.md
   - id: ch-02-termini-imerese
+    public: true
     title: Termini Imerese
     path: chapters/02-termini-imerese
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Termini Imerese
       path: chapters/02-termini-imerese/sections/01-ueberblick.md
   - id: ch-03-palermo
+    public: true
     title: Palermo
     path: chapters/03-palermo
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: 'Palermo: Reede, Handelshafen und Industrieanlagen'
       path: chapters/03-palermo/sections/01-ueberblick.md
   - id: ch-04-ustica
+    public: true
     title: Ustica
     path: chapters/04-ustica
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Ustica und das Schutzgebiet
       path: chapters/04-ustica/sections/01-ueberblick.md
 public:
