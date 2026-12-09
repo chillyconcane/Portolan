@@ -81,33 +81,41 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-karpathos
+    public: true
     title: Karpathos
     path: chapters/01-karpathos
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: 'Karpathos: Pigadia und Ostküste'
       path: chapters/01-karpathos/sections/01-ueberblick.md
     - id: sec-01-02-finiki-tristomo-und-saria
+      public: false
       title: Finiki, Tristomo und Saria
       path: chapters/01-karpathos/sections/02-finiki-tristomo-und-saria.md
   - id: ch-02-kasos
+    public: true
     title: Kasos
     path: chapters/02-kasos
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Kasos und die nordwestlichen Inseln
       path: chapters/02-kasos/sections/01-ueberblick.md
   - id: ch-03-kastellorizo
+    public: true
     title: Kastellorizo
     path: chapters/03-kastellorizo
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Kastellorizo und der geschützte Hafen
       path: chapters/03-kastellorizo/sections/01-ueberblick.md
     - id: sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge
+      public: false
       title: Ro, Strongyli und die äußeren Zugänge
       path: chapters/03-kastellorizo/sections/02-ro-strongyli-und-die-aeusseren-zugaenge.md
 style:
