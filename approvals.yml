@@ -2739,3 +2739,45 @@ entries:
   by: ploeffler
   commit: 13f05c75a9827c45bf083f49abc840190c700760
   note: 'Sprachlektorat Kapitel 5 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-04-01-piranski-zaliv
+  at: '2026-12-09T10:56:24+00:00'
+  by: chat
+  commit: b3e9cf47eb80d820736758f87b361fa2821fd87e
+  note: 'Sprachlektorat Kapitel 4 umsetzen (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
+- kind: section
+  action: revoked
+  id: sec-04-02-piran
+  at: '2026-12-09T10:56:24+00:00'
+  by: chat
+  commit: b3e9cf47eb80d820736758f87b361fa2821fd87e
+  note: 'Sprachlektorat Kapitel 4 umsetzen (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
+- kind: section
+  action: revoked
+  id: sec-04-03-portoroz
+  at: '2026-12-09T10:56:24+00:00'
+  by: chat
+  commit: b3e9cf47eb80d820736758f87b361fa2821fd87e
+  note: 'Sprachlektorat Kapitel 4 umsetzen (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
+- kind: section
+  action: granted
+  id: sec-04-01-piranski-zaliv
+  at: '2026-12-09T10:56:25+00:00'
+  by: chat
+  commit: 1b3c37f578627f498cd22ea82a024ac705d5b6dc
+  note: content_sha256=5ea85f31eb807bdd16aeaefe958cb375fc3fb06c30b7c6a80c01eacc6a4230b8
+- kind: section
+  action: granted
+  id: sec-04-02-piran
+  at: '2026-12-09T10:56:25+00:00'
+  by: chat
+  commit: 1b3c37f578627f498cd22ea82a024ac705d5b6dc
+  note: content_sha256=d1bb210f55102d709f5cf00100706d1b6f71d8cde4f3effc84c537990bbfa470
+- kind: section
+  action: granted
+  id: sec-04-03-portoroz
+  at: '2026-12-09T10:56:25+00:00'
+  by: chat
+  commit: 1b3c37f578627f498cd22ea82a024ac705d5b6dc
+  note: content_sha256=f3690d75df9a9c2f14473320e210c328c6e175ba4ea5a649b7b9346fa64766f5
