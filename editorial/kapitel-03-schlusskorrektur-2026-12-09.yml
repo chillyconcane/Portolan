@@ -1,0 +1,29 @@
+bericht: editorial/kapitel-03-schlusskorrektur-2026-12-09.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-02-koper
+  absatz: 3
+  schweregrad: gering
+  art: satzbau
+  befund: „4 sm von einem roten Metallturm“ liest sich wie eine Entfernung; gemeint ist die Bauform des Feuerträgers der Nordmole.
+  alt: zeigt die Nordmole Fl(2)R 10s, 7 m, 4 sm von einem roten Metallturm, die Südmole
+  neu: zeigt die Nordmole auf einem roten Metallturm Fl(2)R 10s, 7 m, 4 sm, die Südmole
+  status: erledigt
+- id: b-002
+  abschnitt: sec-03-04-anlaufen-sloweniens
+  absatz: 4
+  schweregrad: gering
+  art: zeichensetzung
+  befund: Kanalnummer „07“ mit Nullziffer; im Band stehen Kanäle ohne führende Null („Kanal 9“, „UKW 7“ in 3.2).
+  alt: Sicherheitsinformationen auf Kanal 07;
+  neu: Sicherheitsinformationen auf Kanal 7;
+  status: erledigt
+- id: b-003
+  abschnitt: sec-03-03-izola
+  absatz: 3
+  schweregrad: gering
+  art: fakt
+  befund: Beide Molenfeuer von Izola sind rot (Nordmole Fl R 3s, Südmole Fl(2)R 10s). Ein Molenpaar zeigt sonst rot und grün; zudem entspricht Fl(2)R 10s der Kennung der Nordmole in Koper (3.2). Verdacht auf Übertragungsfehler, Schlusskorrektur kann das ohne Quelle nicht entscheiden.
+  richtung: Im Faktenabgleich gegen Pub. 113 (Nov. 2025) Nr. 11840 und 11844 prüfen; Text erst danach ändern.
+  frage: Zeigt die Südmole von Izola wirklich Fl(2)R 10s, oder ist es Fl G mit anderer Kennung?
+  status: offen

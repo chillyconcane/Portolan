@@ -2,11 +2,11 @@
 id: sec-05-04-novigrad
 number: '5.4'
 title: Novigrad
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.4 Novigrad
@@ -35,13 +35,13 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Luka Novigrad
 
-Novigrad (italienisch Cittanova, 45°19'N, 13°34'E) liegt auf der Halbinsel, die Rt Lameja bildet, an der Nordseite der Mündungsbucht der Mirna. Die teilweise ummauerte Stadt mit auffälligem Kirchturm ist vor dem dunklen Mirnatal sehr gut zu sehen. Ein kleiner Hafen mit Wellenbrecher vor der Stadt ist für kleine Fahrzeuge bis 3 m Tiefgang zugänglich. Die kleine Bucht nördlich davon ist voller Untiefen, ebenso die Zufahrt zum Hafen. Eine bezeichnete Leitlinie durch diese Untiefen gibt es nicht; ohne Ortskenntnis läuft man bei Tag und nach aktueller Seekarte ein. Bis 8 sm westlich von Novigrad liegen mehrere Wracks.
+Novigrad (italienisch Cittanova, 45°19'N, 13°34'E) liegt an der Nordseite der Mündungsbucht der Mirna auf der Halbinsel, die in Rt Lameja ausläuft. Die teilweise ummauerte Stadt mit auffälligem Kirchturm hebt sich von See aus deutlich vor dem dunklen Mirnatal ab. Ein kleiner Hafen mit Wellenbrecher vor der Stadt ist für kleine Fahrzeuge bis 3 m Tiefgang zugänglich. Die kleine Bucht nördlich davon ist voller Untiefen, ebenso die Zufahrt zum Hafen. Eine bezeichnete Leitlinie durch diese Untiefen gibt es nicht; ohne Ortskenntnis nur bei Tag und nach aktueller Seekarte einlaufen. Bis 8 sm westlich von Novigrad liegen mehrere Wracks.
 
 ![](bild:img-02-05-novigrad-hafenplan)
 
 ### Marina Nautica
 
-Die Marina Nautica vor der Altstadt ist keine ACI-Marina; die nächste ACI-Marina liegt rund 7 sm nördlich in Umag (5.2). Sie hat 365 Liegeplätze im Wasser und 50 an Land, Strom und Wasser an allen Plätzen und arbeitet auf UKW-Kanal 17 (Stand Dezember 2026). Für Zufahrt und Liegeplätze werden etwa 4 m Tiefe angegeben; die Tiefe für das eigene Boot vorher bei der Marina erfragen.
+Die Marina Nautica vor der Altstadt hat 365 Liegeplätze im Wasser und 50 an Land, Strom und Wasser an allen Plätzen und arbeitet auf UKW-Kanal 17 (Stand Dezember 2026). Zufahrt und Liegeplätze sollen etwa 4 m Tiefe haben; die Tiefe für das eigene Boot vorher bei der Marina erfragen. Die nächste ACI-Marina liegt rund 7 sm nördlich in Umag (5.2).
 
 ### Luka Novigrad – Feuer
 

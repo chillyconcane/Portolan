@@ -2,11 +2,11 @@
 id: sec-05-05-luka-mirna
 number: '5.5'
 title: Luka Mirna
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.5 Luka Mirna
@@ -31,10 +31,10 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Luka Mirna
 
-Die Luka Mirna (italienisch Porto Quieto, 45°18'N, 13°34'E) öffnet sich zwischen Rt Zub (6.1) und Rt Lameja, 1,2 sm NNW. In ihren Nordostteil mündet die Mirna durch ein deutliches Tal. Das Südufer besteht aus Hügeln und Klippen; das Nordufer fällt sanft ab, an seinem Ostende mit steilen rötlichen Klippen. Am Nordufer steht der auffällige Schornstein einer Ziegelei. Die Tiefe nimmt von 20 m in der Einfahrt zum Buchtende gleichmäßig ab. Die Untiefe Plićina Val, 0,5 sm WSW von Rt Lameja, ist die äußere Gefahr an der Nordseite der Einfahrt und mit einer Tonne bezeichnet.
+Die Luka Mirna (italienisch Porto Quieto, 45°18'N, 13°34'E) öffnet sich zwischen Rt Zub (6.1) und dem 1,2 sm NNW davon gelegenen Rt Lameja. In ihren Nordostteil mündet die Mirna; ihr Tal ist von See aus deutlich zu erkennen. Das Südufer besteht aus Hügeln und Klippen; das Nordufer fällt sanft ab, an seinem Ostende mit steilen rötlichen Klippen. Am Nordufer steht der auffällige Schornstein einer Ziegelei. Die Tiefe nimmt von 20 m in der Einfahrt zum Buchtende gleichmäßig ab. Die Untiefe Plićina Val, 0,5 sm WSW von Rt Lameja, ist die äußere Gefahr an der Nordseite der Einfahrt und mit einer Tonne bezeichnet.
 
-Die Bucht bietet guten Ankergrund, geschützt bei allen Winden außer aus W und SW. Liegeplätze in einer Marina gibt es in Novigrad (5.4) an der Nordseite der Einfahrt.
+Die Bucht hat guten Ankergrund und ist bei allen Winden außer aus W und SW geschützt. Liegeplätze in einer Marina gibt es in Novigrad (5.4) an der Nordseite der Einfahrt.
 
 ### Luka Mirna – Ankern
 
-- Örtliche Ankerverbote, Konzessionsflächen, Leitungen und Abstandsvorgaben vor dem Ankern vor Ort erfragen. Guter Haltegrund heißt nicht, dass Ankern erlaubt ist.
+- Örtliche Ankerverbote, Konzessionsflächen, Leitungen und Abstandsvorgaben vor Ort erfragen, bevor der Anker fällt; guter Haltegrund allein ist keine Ankererlaubnis.
