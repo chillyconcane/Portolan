@@ -81,47 +81,59 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-cabo-trafalgar-und-barbate
+    public: true
     title: Cabo Trafalgar und Barbate
     path: chapters/01-cabo-trafalgar-und-barbate
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: 'Trafalgar: Bänke und Küstenbild'
       path: chapters/01-cabo-trafalgar-und-barbate/sections/01-ueberblick.md
     - id: sec-01-02-barbate-und-die-buchten-bis-bolonia
+      public: false
       title: Barbate und die Buchten bis Bolonia
       path: chapters/01-cabo-trafalgar-und-barbate/sections/02-barbate-und-die-buchten-bis-bolonia.md
   - id: ch-02-tarifa
+    public: true
     title: Tarifa
     path: chapters/02-tarifa
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Tarifa und die engste Passage
       path: chapters/02-tarifa/sections/01-ueberblick.md
     - id: sec-02-02-paloma-und-valdevaqueros
+      public: false
       title: Paloma und Valdevaqueros
       path: chapters/02-tarifa/sections/02-paloma-und-valdevaqueros.md
   - id: ch-03-algeciras-und-die-bucht-von-gibraltar
+    public: true
     title: Algeciras und die Bucht von Gibraltar
     path: chapters/03-algeciras-und-die-bucht-von-gibraltar
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Punta Carnero und die offene Bucht
       path: chapters/03-algeciras-und-die-bucht-von-gibraltar/sections/01-ueberblick.md
     - id: sec-03-02-algeciras-und-die-verkehrsflaechen
+      public: false
       title: Algeciras und die Verkehrsflächen
       path: chapters/03-algeciras-und-die-bucht-von-gibraltar/sections/02-algeciras-und-die-verkehrsflaechen.md
   - id: ch-04-gibraltar
+    public: true
     title: Gibraltar
     path: chapters/04-gibraltar
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Felsen und Hafen
       path: chapters/04-gibraltar/sections/01-ueberblick.md
     - id: sec-04-02-stroemung-und-geregelter-zugang
+      public: false
       title: Strömung und geregelter Zugang
       path: chapters/04-gibraltar/sections/02-stroemung-und-geregelter-zugang.md
 public:
