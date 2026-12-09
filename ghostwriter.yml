@@ -81,108 +81,139 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-zum-gebrauch-des-buchs
+    public: true
     title: Zum Gebrauch des Buchs
     path: chapters/01-zum-gebrauch-des-buchs
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md
     - id: sec-01-02-woher-die-angaben-stammen
+      public: false
       title: Woher die Angaben stammen
       path: chapters/01-zum-gebrauch-des-buchs/sections/02-woher-die-angaben-stammen.md
     - id: sec-01-03-masse-und-namen
+      public: false
       title: Maße und Namen
       path: chapters/01-zum-gebrauch-des-buchs/sections/03-masse-und-namen.md
     - id: sec-01-04-wofuer-das-buch-nicht-reicht
+      public: false
       title: Wofür das Buch nicht reicht
       path: chapters/01-zum-gebrauch-des-buchs/sections/04-wofuer-das-buch-nicht-reicht.md
   - id: ch-02-wind-um-sardinien
+    public: true
     title: Wind um Sardinien
     path: chapters/02-wind-um-sardinien
     status: in_progress
     sections:
     - id: sec-02-01-maestrale
+      public: false
       title: Maestrale
       path: chapters/02-wind-um-sardinien/sections/01-maestrale.md
     - id: sec-02-02-strasse-von-bonifacio
+      public: false
       title: Straße von Bonifacio
       path: chapters/02-wind-um-sardinien/sections/02-strasse-von-bonifacio.md
     - id: sec-02-03-sued-und-ostkueste
+      public: false
       title: Süd- und Ostküste
       path: chapters/02-wind-um-sardinien/sections/03-sued-und-ostkueste.md
   - id: ch-03-stroemung-und-seegang
+    public: true
     title: Strömung und Seegang
     path: chapters/03-stroemung-und-seegang
     status: in_progress
     sections:
     - id: sec-03-01-gezeiten
+      public: false
       title: Gezeiten
       path: chapters/03-stroemung-und-seegang/sections/01-gezeiten.md
     - id: sec-03-02-stroemung-in-der-strasse-von-bonifacio
+      public: false
       title: Strömung in der Straße von Bonifacio
       path: chapters/03-stroemung-und-seegang/sections/02-stroemung-in-der-strasse-von-bonifacio.md
     - id: sec-03-03-strom-an-den-uebrigen-kuesten
+      public: false
       title: Strom an den übrigen Küsten
       path: chapters/03-stroemung-und-seegang/sections/03-strom-an-den-uebrigen-kuesten.md
     - id: sec-03-04-seegang
+      public: false
       title: Seegang
       path: chapters/03-stroemung-und-seegang/sections/04-seegang.md
   - id: ch-04-betonnung-karten-wetterberichte-und-funk
+    public: true
     title: Betonnung, Karten, Wetterberichte und Funk
     path: chapters/04-betonnung-karten-wetterberichte-und-funk
     status: in_progress
     sections:
     - id: sec-04-01-betonnung
+      public: false
       title: Betonnung
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md
     - id: sec-04-02-leuchtfeuer
+      public: false
       title: Leuchtfeuer
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-leuchtfeuer.md
     - id: sec-04-03-verkehrsregeln-in-der-strasse-von-bonifacio
+      public: false
       title: Verkehrsregeln in der Straße von Bonifacio
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/03-verkehrsregeln-in-der-strasse-von-bonifacio.md
     - id: sec-04-04-seekarten
+      public: false
       title: Seekarten
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-seekarten.md
     - id: sec-04-05-wetterberichte-und-funk
+      public: false
       title: Wetterberichte und Funk
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/05-wetterberichte-und-funk.md
   - id: ch-05-formalitaeten-in-italien
+    public: true
     title: Formalitäten in Italien
     path: chapters/05-formalitaeten-in-italien
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/05-formalitaeten-in-italien/sections/01-ueberblick.md
     - id: sec-05-02-behoerden-auf-sardinien
+      public: false
       title: Behörden auf Sardinien
       path: chapters/05-formalitaeten-in-italien/sections/02-behoerden-auf-sardinien.md
     - id: sec-05-03-papiere
+      public: false
       title: Papiere
       path: chapters/05-formalitaeten-in-italien/sections/03-papiere.md
     - id: sec-05-04-von-korsika-nach-sardinien
+      public: false
       title: Von Korsika nach Sardinien
       path: chapters/05-formalitaeten-in-italien/sections/04-von-korsika-nach-sardinien.md
     - id: sec-05-05-nationalpark-la-maddalena
+      public: false
       title: Nationalpark La Maddalena
       path: chapters/05-formalitaeten-in-italien/sections/05-nationalpark-la-maddalena.md
   - id: ch-06-sperr-und-schutzgebiete
+    public: true
     title: Sperr- und Schutzgebiete
     path: chapters/06-sperr-und-schutzgebiete
     status: in_progress
     sections:
     - id: sec-06-01-schutzgebiete
+      public: false
       title: Schutzgebiete
       path: chapters/06-sperr-und-schutzgebiete/sections/01-schutzgebiete.md
     - id: sec-06-02-militaerische-uebungsgebiete
+      public: false
       title: Militärische Übungsgebiete
       path: chapters/06-sperr-und-schutzgebiete/sections/02-militaerische-uebungsgebiete.md
     - id: sec-06-03-seekabel-und-rohrleitungen
+      public: false
       title: Seekabel und Rohrleitungen
       path: chapters/06-sperr-und-schutzgebiete/sections/03-seekabel-und-rohrleitungen.md
     - id: sec-06-04-fischerei
+      public: false
       title: Fischerei
       path: chapters/06-sperr-und-schutzgebiete/sections/04-fischerei.md
 public:
