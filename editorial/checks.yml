@@ -680,3 +680,20 @@ checks:
     sec-09-03-hafen: sha256:24ee1454dc74c156
   report: editorial/kapitel-09-strukturlektorat-2026-12-09.md
   notes: 10
+- id: pr-092
+  kind: structure
+  scope:
+  - sec-09-01-ueberblick
+  - sec-09-02-ansteuerung
+  - sec-09-03-hafen
+  date: '2026-12-09'
+  result: passed_with_notes
+  time: '11:18'
+  commit: a67fa9198c2870b089f733e58cf3be08c72c1fe3
+  digests:
+    sec-09-01-ueberblick: sha256:f4fa675c0b5a22e1
+    sec-09-02-ansteuerung: sha256:e130c0c47b64433f
+    sec-09-03-hafen: sha256:5fa450585007d722
+  report: editorial/kapitel-09-strukturlektorat-2026-12-09-nachpruefung.md
+  note: Wiederholung nach Umsetzung; 9.4 nicht geprüft (INITIAL blockiert).
+  notes: 1
