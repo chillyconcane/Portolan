@@ -1,0 +1,95 @@
+bericht: editorial/kapitel-09-strukturlektorat-2026-12-09.md
+themen:
+- id: ortsbezug
+  titel: Marinas, Einfahrt und Feuer an ihre Orte
+  befunde: [b-002, b-004, b-007, b-003, b-006]
+- id: ueberblick
+  titel: Überblick ohne Vermerk und mit Orientierung
+  befunde: [b-001, b-005, b-008]
+- id: rahmen
+  titel: README, Recherche-Blöcke und Gliederung
+  befunde: [b-009, b-010]
+befunde:
+- id: b-001
+  abschnitt: sec-09-01-ueberblick
+  schweregrad: wesentlich
+  art: aufbau
+  thema: ueberblick
+  befund: Redaktionsvermerk über die Vorlage im Lesetext („Die frühere Beschreibung als vorwiegender Marinestützpunkt reicht zur heutigen Nutzungsabgrenzung nicht aus.“).
+  richtung: Satz streichen; die Nutzung steht im Satz davor positiv.
+  alt: Die frühere Beschreibung als vorwiegender Marinestützpunkt reicht zur heutigen Nutzungsabgrenzung nicht aus.
+  status: erledigt
+- id: b-002
+  abschnitt: sec-09-03-hafen
+  schweregrad: wesentlich
+  art: aufbau
+  thema: ortsbezug
+  befund: ACI Marina Pula, Marina Polesana und Hafenbehörde stehen in 9.4 „Ankern und Sperrgebiete“; 9.3 nennt nur „eine Marina“.
+  richtung: Beide Marinas und Hafenbehörde nach 9.3, Stand an die Angaben; Marina Veruda und Uvala Kanalić bleiben in 9.4.
+  status: erledigt
+- id: b-003
+  abschnitt: sec-09-02-ansteuerung
+  schweregrad: wesentlich
+  art: aufbau
+  thema: ortsbezug
+  befund: Kein Feuer mit Kennung und Stand in 9.2 und 9.3; Wellenbrecherfeuer erst in 9.4 und ohne Einführung.
+  richtung: Einfahrtsfeuer und Rt Verudica in 9.2, Inselfeuer im Hafen in 9.3, Stand Pub. 113 (Nov. 2025).
+  status: erledigt
+- id: b-004
+  abschnitt: sec-09-02-ansteuerung
+  schweregrad: wesentlich
+  art: aufbau
+  thema: ortsbezug
+  befund: Warnung zum beschädigten Wellenbrecher steht zweimal in 9.4 statt bei der Einfahrt in 9.2.
+  richtung: Einmal in 9.2 bei der Einfahrt; Dopplung in 9.4 entfernen.
+  status: erledigt
+- id: b-005
+  abschnitt: sec-09-01-ueberblick
+  schweregrad: mittel
+  art: aufbau
+  thema: ueberblick
+  befund: Der Überblick sagt nicht, was das Kapitel enthält (Stadthafen, Marinas, Veruda, Brijuni).
+  richtung: Ein bis zwei Sätze Orientierung mit Verweisen auf 9.3, 9.4 und Kapitel 8.
+  status: erledigt
+- id: b-006
+  abschnitt: sec-09-02-ansteuerung
+  schweregrad: mittel
+  art: aufbau
+  thema: ortsbezug
+  befund: Landmarken der Einfahrt vor der Küste von Süden; Rt Kamenjak gehört zu Kapitel 10; Ziel „bis Rt Verudica“ passt nicht zum Text.
+  richtung: Von außen nach innen ordnen, Verweise auf Kapitel 8 und 10, Ziel anpassen.
+  status: erledigt
+- id: b-007
+  abschnitt: sec-09-04-ankern-und-sperrgebiete
+  schweregrad: mittel
+  art: aufbau
+  thema: ortsbezug
+  befund: Nachgestellter Vorbehaltsabsatz mit verneinenden Schlüssen am Ende von 9.4, sammelt Vorbehalte zu Marinas und Wellenbrecher.
+  richtung: Mit b-002 und b-004 auflösen; Ankerteil bleibt beim INITIAL-Punkt b-008.
+  status: erledigt
+- id: b-008
+  abschnitt: sec-09-01-ueberblick
+  schweregrad: gering
+  art: satzbau
+  thema: ueberblick
+  befund: Bezug der Entfernung „0,9 sm N“ unklar.
+  alt: Rt Kristo, 0,9 sm N.
+  neu: Rt Kristo, 0,9 sm N von Rt Kumpar.
+  richtung: Bezugspunkt nennen.
+  status: erledigt
+- id: b-009
+  abschnitt: sec-09-01-ueberblick
+  schweregrad: gering
+  art: aufbau
+  thema: rahmen
+  befund: Ziel und Kurzbeschreibung wortgleich; README nennt Marinas bei 9.4; Recherche-Blöcke nennen für Feuer nur die Ausgabe 2011.
+  richtung: Ziel als Funktion formulieren, README nachziehen, Recherche-Blöcke auf Stand.
+  status: erledigt
+- id: b-010
+  abschnitt: book
+  schweregrad: gering
+  art: buchweit
+  thema: rahmen
+  befund: Ortsüberschriften uneinheitlich (9.1 bis 9.3 ohne, 9.4 mit „Luka Pula – …“); Frage ### gegen #### ist bandweit offen.
+  richtung: Nicht im Kapitel lösen; neue Überschriften im Stil von 9.4.
+  status: offen

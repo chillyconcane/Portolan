@@ -2,19 +2,19 @@
 
 ## Kurzbeschreibung
 
-Limski kanal, Exposition, Zufahrtsgefahren und klärungsbedürftige Schutzgebietsregeln. Rovinj, vorgelagerte Inseln, Landmarken, Tiefen und historisch beschriebene Ankerlagen. Küste von Rt Korente bis Rt Barbariga, Untiefe Plićina Porer, Rovinj-Marina und örtliche Nutzungsgrenzen.
+Der Limski kanal mit seinen Zufahrtsgefahren und Schutzregeln, Rovinj mit Inseln, Ansteuerung, Stadthafen, Marina, Ankerregeln und Feuern, dann die Küste südlich bis Rt Barbariga mit der Untiefe Plićina Porer.
 
 ## Ziel des Kapitels
 
-Limski kanal, Exposition, Zufahrtsgefahren und klärungsbedürftige Schutzgebietsregeln. Rovinj, vorgelagerte Inseln, Landmarken, Tiefen und historisch beschriebene Ankerlagen. Küste von Rt Korente bis Rt Barbariga, Untiefe Plićina Porer, Rovinj-Marina und örtliche Nutzungsgrenzen.
+Von Norden nach Süden: zuerst der Limski kanal, dann Rovinj als einziger Hafen des Kapitels, zuletzt die gefahrenreiche Küste bis zum Fažanski kanal (Kapitel 8).
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 7.1 | Limski kanal | `revision` |
-| 7.2 | Luka Rovinj | `approved` |
-| 7.3 | Rt Korente bis Rt Barbariga | `approved` |
+| 7.2 | Luka Rovinj | `revision` |
+| 7.3 | Rt Korente bis Rt Barbariga | `revision` |
 
 ## Kapitelstatus
 

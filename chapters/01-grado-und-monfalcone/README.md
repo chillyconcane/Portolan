@@ -6,18 +6,18 @@ Golf von Triest und Kapitelgebiet; Gebrauch des Bands, Redaktionsstand, Hinweis 
 
 ## Ziel des Kapitels
 
-Die flache Lagunenküste im Nordwesten des Golfs von Porto Buso bis Duino so beschreiben, dass Untiefen, Leitungen, Sperrgebiete und die wenigen ausgebaggerten Zufahrten vor der Fahrt erkennbar sind; dazu vorne erklären, wie Positionen, Tiefen und Redaktionsstand des Bands zu lesen sind.
+Die flache Lagunenküste im Nordwesten des Golfs, von Porto Buso bis Duino, so beschreiben, dass Untiefen, Leitungen, Sperrgebiete und die wenigen ausgebaggerten Zufahrten vor der Fahrt erkennbar sind; dazu vorne erklären, wie Positionen, Tiefen und Redaktionsstand des Bands zu lesen sind.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `approved` |
-| 1.2 | Porto Buso | `approved` |
+| 1.1 | Überblick | `revision` |
+| 1.2 | Porto Buso | `revision` |
 | 1.3 | Grado | `revision` |
-| 1.4 | Küste von Grado bis Punta Sdobba | `approved` |
-| 1.5 | Punta Sdobba und Golfo di Panzano | `approved` |
-| 1.6 | Monfalcone und Duino | `approved` |
+| 1.4 | Küste von Grado bis Punta Sdobba | `revision` |
+| 1.5 | Punta Sdobba und Golfo di Panzano | `revision` |
+| 1.6 | Monfalcone und Duino | `revision` |
 
 ## Kapitelstatus
 

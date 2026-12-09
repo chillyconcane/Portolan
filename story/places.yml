@@ -156,9 +156,9 @@ places:
   sections:
   - sec-07-03-rt-korente-bis-rt-barbariga
   - sec-09-02-ansteuerung
+  - sec-10-01-westkueste-istriens-im-ueberblick
   - sec-10-02-rt-kamenjak
   - sec-10-03-medulinski-zaljev
-  - sec-10-04-rt-marlera
   position:
     lat: 44.76667
     lon: 13.91667
@@ -864,8 +864,8 @@ places:
   name: ACI Marina Rovinj
   kind: Marina
   sections:
-  - sec-07-03-rt-korente-bis-rt-barbariga
-  short: Im Band als Marina im Abschnitt 7.3 behandelt.
+  - sec-07-02-luka-rovinj
+  short: Im Band als Marina im Abschnitt 7.2 behandelt.
   position:
     lat: 45.07715
     lon: 13.63316
@@ -877,8 +877,8 @@ places:
   name: Stadthafen Rovinj
   kind: Hafen
   sections:
-  - sec-07-03-rt-korente-bis-rt-barbariga
-  short: Im Band als Hafen im Abschnitt 7.3 behandelt.
+  - sec-07-02-luka-rovinj
+  short: Im Band als Hafen im Abschnitt 7.2 behandelt.
   position:
     lat: 45.07894
     lon: 13.63289
@@ -1014,8 +1014,9 @@ places:
   sections:
   - sec-09-01-ueberblick
   - sec-09-02-ansteuerung
+  - sec-09-03-hafen
   - sec-09-04-ankern-und-sperrgebiete
-  - sec-10-04-rt-marlera
+  - sec-10-03-medulinski-zaljev
   aliases:
   - Pula
   position:
@@ -1032,7 +1033,7 @@ places:
   name: ACI Marina Pula
   kind: Marina
   sections:
-  - sec-09-04-ankern-und-sperrgebiete
+  - sec-09-03-hafen
   short: Im Band als Marina im Abschnitt 9.4 behandelt.
   position:
     lat: 44.87375
@@ -1045,7 +1046,7 @@ places:
   name: Marina Polesana
   kind: Marina
   sections:
-  - sec-09-04-ankern-und-sperrgebiete
+  - sec-09-03-hafen
   short: Im Band als Marina im Abschnitt 9.4 behandelt.
   position:
     lat: 44.87697
@@ -1123,15 +1124,14 @@ places:
   name: Medulinski zaljev
   kind: Bucht
   sections:
+  - sec-10-01-westkueste-istriens-im-ueberblick
   - sec-10-03-medulinski-zaljev
-  - sec-10-04-rt-marlera
   short: Im Band als Bucht im Abschnitt 10.3 behandelt.
 - id: pl-fenera
   name: Fenera
   kind: Insel
   sections:
   - sec-10-03-medulinski-zaljev
-  - sec-10-04-rt-marlera
   aliases:
   - Finera
   short: Im Band als Insel im Abschnitt 10.3 behandelt.
@@ -1145,6 +1145,7 @@ places:
   name: Rt Marlera
   kind: Kap
   sections:
+  - sec-10-01-westkueste-istriens-im-ueberblick
   - sec-10-03-medulinski-zaljev
   - sec-10-04-rt-marlera
   position:
@@ -1161,8 +1162,8 @@ places:
   name: ACI Marina Pomer
   kind: Marina
   sections:
-  - sec-10-04-rt-marlera
-  short: Im Band als Marina im Abschnitt 10.4 behandelt.
+  - sec-10-03-medulinski-zaljev
+  short: Im Band als Marina im Abschnitt 10.3 behandelt.
   position:
     lat: 44.82179
     lon: 13.90464
@@ -1174,8 +1175,8 @@ places:
   name: Marina Porto Volme
   kind: Marina
   sections:
-  - sec-10-04-rt-marlera
-  short: Im Band als Marina im Abschnitt 10.4 behandelt.
+  - sec-10-03-medulinski-zaljev
+  short: Im Band als Marina im Abschnitt 10.3 behandelt.
   position:
     lat: 44.8198
     lon: 13.87041
@@ -1187,8 +1188,8 @@ places:
   name: Medulin
   kind: Ort
   sections:
-  - sec-10-04-rt-marlera
-  short: Im Band als Ort im Abschnitt 10.4 behandelt.
+  - sec-10-03-medulinski-zaljev
+  short: Im Band als Ort im Abschnitt 10.3 behandelt.
   position:
     lat: 44.82179
     lon: 13.93671
