@@ -4544,8 +4544,15 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "updated_at": "2026-12-09T15:02:03+01:00",
-      "last_commit": "Merge pull request #1846 from chillyconcane/claude/project-thread-78w6s4",
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
+      "updated_at": "2026-12-09T14:02:19Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
