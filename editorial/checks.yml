@@ -1045,7 +1045,22 @@ checks:
   report: editorial/kapitel-10-sprachlektorat-2026-12-09.md
   note: Sprachlektorat Kapitel 10; b-001 bis b-014 umgesetzt, Struktur unabhängig geprüft (Recherchevermerke behoben)
   notes: 0
-- id: pr-123
+- id: pr-126
+  kind: language
+  scope:
+  - sec-08-01-brijuni
+  - sec-08-03-fazana-und-kueste-bis-rt-barbariga
+  date: '2026-12-09'
+  result: passed
+  time: '11:31'
+  commit: 84ec46dfaee878849cd9dd29be4b8916107d5a2b
+  digests:
+    sec-08-01-brijuni: sha256:11b3b9fddc10e7d4
+    sec-08-03-fazana-und-kueste-bis-rt-barbariga: sha256:62eeae3236f0179c
+  report: editorial/kapitel-08-sprachlektorat-2026-12-09.md
+  note: '8.2 ausgenommen (INITIAL #1305)'
+  notes: 0
+- id: pr-124
   kind: language
   scope:
   - sec-07-02-luka-rovinj
@@ -1060,7 +1075,7 @@ checks:
   report: editorial/sprachlektorat-kapitel-07-2026-12-09.md
   note: Sprachlektorat Kapitel 7 (7.2, 7.3); b-001 bis b-012 umgesetzt, Nachprüfung nicht unabhängig
   notes: 0
-- id: pr-123
+- id: pr-125
   kind: language
   scope:
   - sec-09-01-ueberblick
