@@ -81,47 +81,59 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-nafpaktos
+    public: true
     title: Nafpaktos
     path: chapters/01-nafpaktos
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Nafpaktos und die nördliche Küste
       path: chapters/01-nafpaktos/sections/01-ueberblick.md
   - id: ch-02-itea-und-galaxidi
+    public: true
     title: Itea und Galaxidi
     path: chapters/02-itea-und-galaxidi
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: 'Itea: innerer Golf und Hafen'
       path: chapters/02-itea-und-galaxidi/sections/01-ueberblick.md
     - id: sec-02-02-galaxidi-und-seine-vorgelagerten-inseln
+      public: false
       title: Galaxidi und seine vorgelagerten Inseln
       path: chapters/02-itea-und-galaxidi/sections/02-galaxidi-und-seine-vorgelagerten-inseln.md
   - id: ch-03-korinth-und-loutraki
+    public: true
     title: Korinth und Loutraki
     path: chapters/03-korinth-und-loutraki
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Korinth und Loutraki
       path: chapters/03-korinth-und-loutraki/sections/01-ueberblick.md
     - id: sec-03-02-loutraki-und-kabelgebiet
+      public: false
       title: Loutraki und Kabelgebiet
       path: chapters/03-korinth-und-loutraki/sections/02-loutraki-und-kabelgebiet.md
   - id: ch-04-der-kanal-von-korinth
+    public: true
     title: Der Kanal von Korinth
     path: chapters/04-der-kanal-von-korinth
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Kanalgeometrie und Strömung
       path: chapters/04-der-kanal-von-korinth/sections/01-ueberblick.md
     - id: sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln
+      public: false
       title: Enger Einschnitt und ältere Betriebsregeln
       path: chapters/04-der-kanal-von-korinth/sections/02-enger-einschnitt-und-aeltere-betriebsregeln.md
     - id: sec-04-03-betriebsstand-vom-04-12-2026
+      public: false
       title: Betriebsstand vom 04.12.2026
       path: chapters/04-der-kanal-von-korinth/sections/03-betriebsstand-vom-04-12-2026.md
 style:
