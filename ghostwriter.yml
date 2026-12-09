@@ -81,36 +81,45 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-mesolongi
+    public: true
     title: Mesolongi
     path: chapters/01-mesolongi
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Lagune und Zugang von Mesolongi
       path: chapters/01-mesolongi/sections/01-ueberblick.md
     - id: sec-01-02-tourlis-und-aeussere-warteflaechen
+      public: false
       title: Tourlis und äußere Warteflächen
       path: chapters/01-mesolongi/sections/02-tourlis-und-aeussere-warteflaechen.md
   - id: ch-02-patras
+    public: true
     title: Patras
     path: chapters/02-patras
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: 'Patras: Hafenräume'
       path: chapters/02-patras/sections/01-ueberblick.md
     - id: sec-02-02-wetter-strom-und-reede
+      public: false
       title: Wetter, Strom und Reede
       path: chapters/02-patras/sections/02-wetter-strom-und-reede.md
   - id: ch-03-die-meerenge-von-rio-antirrio
+    public: true
     title: Die Meerenge von Rio-Antirrio
     path: chapters/03-die-meerenge-von-rio-antirrio
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: 'Rio–Antirrio: Strom und Brücke'
       path: chapters/03-die-meerenge-von-rio-antirrio/sections/01-ueberblick.md
     - id: sec-03-02-verkehrsregelung-und-faehren
+      public: false
       title: Verkehrsregelung und Fähren
       path: chapters/03-die-meerenge-von-rio-antirrio/sections/02-verkehrsregelung-und-faehren.md
 style:
