@@ -871,6 +871,26 @@ checks:
   report: editorial/sprachlektorat-kapitel-1-2026-12-09.md
   note: Wiederholung nach Umsetzung, Kapitel 1 ohne 1.3
   notes: 2
+- id: pr-112
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-porto-buso
+  - sec-01-04-kueste-von-grado-bis-punta-sdobba
+  - sec-01-05-punta-sdobba-und-golfo-di-panzano
+  - sec-01-06-monfalcone
+  date: '2026-12-09'
+  result: passed_with_notes
+  time: '11:22'
+  commit: de505b99206e943528789189fe4ec843324700c5
+  digests:
+    sec-01-01-ueberblick: sha256:ada036262f0f5a8a
+    sec-01-02-porto-buso: sha256:6ffcdfad9af05c1e
+    sec-01-04-kueste-von-grado-bis-punta-sdobba: sha256:6b4a948553804004
+    sec-01-05-punta-sdobba-und-golfo-di-panzano: sha256:d523669ac2487164
+    sec-01-06-monfalcone: sha256:49015415bdeea735
+  report: editorial/schlusskorrektur-kapitel-1-2026-12-09.md
+  note: Schlusskorrektur Kapitel 1 ohne 1.3
 - id: pr-081
   kind: structure
   scope:
@@ -916,3 +936,97 @@ checks:
   report: editorial/strukturlektorat-kapitel-06-2026-12-09.md
   note: Strukturlektorat Kapitel 6, Erstprüfung
   notes: 10
+- id: pr-121
+  kind: structure
+  scope:
+  - ch-10-medulin-und-kap-kamenjak
+  date: '2026-12-09'
+  result: failed
+  time: '11:16'
+  commit: e02a24be4d31117caf96dcf119c8b8e9e134df44
+  digests:
+    sec-10-01-westkueste-istriens-im-ueberblick: sha256:2eb55f5e58c8004e
+    sec-10-02-rt-kamenjak: sha256:0ba3b4c1401bd395
+    sec-10-03-medulinski-zaljev: sha256:a0402eae60214245
+    sec-10-04-rt-marlera: sha256:ef607be13a6a832a
+  report: editorial/kapitel-10-strukturlektorat-2026-12-09.md
+  note: Diagnose; 2 wesentliche Aufbaubefunde (b-001, b-004)
+  notes: 10
+- id: pr-122
+  kind: structure
+  scope:
+  - ch-10-medulin-und-kap-kamenjak
+  date: '2026-12-09'
+  result: passed
+  time: '11:20'
+  commit: 43651156dea2318dcb8a1848330e3be00a7c6de8
+  digests:
+    sec-10-01-westkueste-istriens-im-ueberblick: sha256:eb0aa45068aaa2b9
+    sec-10-02-rt-kamenjak: sha256:8c0234c69ddccf3b
+    sec-10-03-medulinski-zaljev: sha256:1b44f0d14a29350f
+    sec-10-04-rt-marlera: sha256:1b300df8d99ffeb4
+  report: editorial/kapitel-10-strukturlektorat-2026-12-09.md
+  note: Wiederholung nach Umsetzung; kein neuer Strukturbefund.
+  notes: 0
+- id: pr-091
+  kind: structure
+  scope:
+  - sec-09-01-ueberblick
+  - sec-09-02-ansteuerung
+  - sec-09-03-hafen
+  date: '2026-12-09'
+  result: failed
+  time: '11:16'
+  commit: e02a24be4d31117caf96dcf119c8b8e9e134df44
+  digests:
+    sec-09-01-ueberblick: sha256:8c6332a2d1492e4d
+    sec-09-02-ansteuerung: sha256:7721747545bba53c
+    sec-09-03-hafen: sha256:24ee1454dc74c156
+  report: editorial/kapitel-09-strukturlektorat-2026-12-09.md
+  notes: 10
+- id: pr-092
+  kind: structure
+  scope:
+  - sec-09-01-ueberblick
+  - sec-09-02-ansteuerung
+  - sec-09-03-hafen
+  date: '2026-12-09'
+  result: passed_with_notes
+  time: '11:18'
+  commit: a67fa9198c2870b089f733e58cf3be08c72c1fe3
+  digests:
+    sec-09-01-ueberblick: sha256:f4fa675c0b5a22e1
+    sec-09-02-ansteuerung: sha256:e130c0c47b64433f
+    sec-09-03-hafen: sha256:5fa450585007d722
+  report: editorial/kapitel-09-strukturlektorat-2026-12-09-nachpruefung.md
+  note: Wiederholung nach Umsetzung; 9.4 nicht geprüft (INITIAL blockiert).
+  notes: 1
+- id: pr-071
+  kind: structure
+  scope:
+  - sec-07-02-luka-rovinj
+  - sec-07-03-rt-korente-bis-rt-barbariga
+  date: '2026-12-09'
+  result: failed
+  time: '11:15'
+  commit: e02a24be4d31117caf96dcf119c8b8e9e134df44
+  digests:
+    sec-07-02-luka-rovinj: sha256:4f98048f97b1dc98
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:5635a66c91ed68d9
+  report: editorial/strukturlektorat-kapitel-07-2026-12-09.md
+  notes: 10
+- id: pr-072
+  kind: structure
+  scope:
+  - sec-07-02-luka-rovinj
+  - sec-07-03-rt-korente-bis-rt-barbariga
+  date: '2026-12-09'
+  result: passed
+  time: '11:19'
+  commit: b1541e66243c1787423cb9e93c87450b8eb6faab
+  digests:
+    sec-07-02-luka-rovinj: sha256:2523cba092372f68
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:2840577b55ac473f
+  report: editorial/strukturlektorat-kapitel-07-2026-12-09.md
+  note: Wiederholung nach Umsetzung; kein neuer Strukturbefund.
+  notes: 0
