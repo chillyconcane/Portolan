@@ -81,58 +81,73 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-blanes-und-tossa-de-mar
+    public: true
     title: Blanes und Tossa de Mar
     path: chapters/01-blanes-und-tossa-de-mar
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Blanes und Tordera
       path: chapters/01-blanes-und-tossa-de-mar/sections/01-ueberblick.md
     - id: sec-01-02-lloret-und-tossa
+      public: false
       title: Lloret und Tossa
       path: chapters/01-blanes-und-tossa-de-mar/sections/02-lloret-und-tossa.md
   - id: ch-02-sant-feliu-de-guixols-und-palamos
+    public: true
     title: Sant Feliu de Guíxols und Palamós
     path: chapters/02-sant-feliu-de-guixols-und-palamos
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Sant Feliu de Guíxols und Sant Pol
       path: chapters/02-sant-feliu-de-guixols-und-palamos/sections/01-ueberblick.md
     - id: sec-02-02-palamos
+      public: false
       title: Palamós
       path: chapters/02-sant-feliu-de-guixols-und-palamos/sections/02-palamos.md
   - id: ch-03-cap-de-begur-und-l-estartit
+    public: true
     title: Cap de Begur und L'Estartit
     path: chapters/03-cap-de-begur-und-l-estartit
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Begur und die felsige Außenküste
       path: chapters/03-cap-de-begur-und-l-estartit/sections/01-ueberblick.md
     - id: sec-03-02-lestartit-und-die-medes
+      public: false
       title: L’Estartit und die Medes
       path: chapters/03-cap-de-begur-und-l-estartit/sections/02-lestartit-und-die-medes.md
   - id: ch-04-der-golf-von-roses
+    public: true
     title: Der Golf von Roses
     path: chapters/04-der-golf-von-roses
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Golf von Roses und Montgrí-Küste
       path: chapters/04-der-golf-von-roses/sections/01-ueberblick.md
     - id: sec-04-02-roses-hafen-und-reede
+      public: false
       title: 'Roses: Hafen und Reede'
       path: chapters/04-der-golf-von-roses/sections/02-roses-hafen-und-reede.md
   - id: ch-05-cadaques-cap-de-creus-und-portbou
+    public: true
     title: Cadaqués, Cap de Creus und Portbou
     path: chapters/05-cadaques-cap-de-creus-und-portbou
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Cadaqués und Cap de Creus
       path: chapters/05-cadaques-cap-de-creus-und-portbou/sections/01-ueberblick.md
     - id: sec-05-02-selva-llanca-colera-und-portbou
+      public: false
       title: Selva, Llançà, Colera und Portbou
       path: chapters/05-cadaques-cap-de-creus-und-portbou/sections/02-selva-llanca-colera-und-portbou.md
 public:
