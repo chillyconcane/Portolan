@@ -2,11 +2,11 @@
 id: sec-03-04-anlaufen-sloweniens
 number: '3.4'
 title: Anlaufen Sloweniens
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 3.4 Anlaufen Sloweniens
@@ -31,6 +31,8 @@ Offen (INITIAL #1305, b-004): zugelassene Grenzübergänge für Yachten und aktu
 
 Überarbeitung 09.12.2026 nach Schlusskorrektur (editorial/kapitel-03-schlusskorrektur-2026-12-09.md): Kanalschreibweise „Kanal 07“ zu „Kanal 7“ (b-002).
 
+Überarbeitung 09.12.2026 nach Kapitellektorat (editorial/kapitel-03-kapitellektorat-2026-12-09.md): doppelte Nennung von Kanal 69 gestrichen (b-008).
+
 ## Manuskript
 
 Die allgemeinen Regeln zu Einreise, Zoll und Bootsdokumenten stehen im Überblicksband der Serie Adria. Hier steht, was beim Anlaufen Sloweniens dazukommt.
@@ -45,7 +47,7 @@ Welche Eigentums-, Registrierungs- und Befähigungsnachweise Slowenien für ausl
 
 ### Koper VTS
 
-Koper VTS überwacht die slowenischen inneren Gewässer und das Küstenmeer. Teilnahmepflichtig sind Schiffe ab 300 BRZ (Bruttoraumzahl) und Sportboote ab 45 m Länge; kleinere Yachten müssen nicht teilnehmen. Teilnehmende Fahrzeuge melden sich eine Stunde vor der Einfahrt und halten während der Fahrt und vor Anker Hörwache auf UKW 69. Rufname „Koper VTS“, Arbeitskanal 69, Ausweichkanal 72, Sicherheitsinformationen auf Kanal 7; Sprache Englisch oder Slowenisch (Stand Dezember 2026).
+Koper VTS überwacht die slowenischen inneren Gewässer und das Küstenmeer. Teilnahmepflichtig sind Schiffe ab 300 BRZ (Bruttoraumzahl) und Sportboote ab 45 m Länge; kleinere Yachten müssen nicht teilnehmen. Teilnehmende Fahrzeuge melden sich eine Stunde vor der Einfahrt und halten während der Fahrt und vor Anker Hörwache auf dem Arbeitskanal. Rufname „Koper VTS“, Arbeitskanal 69, Ausweichkanal 72, Sicherheitsinformationen auf Kanal 7; Sprache Englisch oder Slowenisch (Stand Dezember 2026).
 
 ### Verfahren der Berufsschifffahrt
 
