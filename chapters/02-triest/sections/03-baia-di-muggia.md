@@ -33,7 +33,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Baia di Muggia
 
-Die Baia di Muggia schließt südlich an den Hafen an. Sie ist von bebauten Hügeln umgeben; am Südufer liegt das Städtchen Muggia mit seiner Burg. Im Inneren hat der Ölterminal SIOT der Transalpinen Ölleitung zwei Anleger; im Canale Sud darf jeweils nur ein Schiff fahren, auslaufende Schiffe haben Vorrang (Stand 2025). Westlich der Diga Luigi Rizzo liegt ein Ankergebiet für Tanker; für Yachten ist es nicht ausgewiesen. Ein Wasserungsgebiet für Löschflugzeuge liegt 1 sm westlich der Punta Sottile.
+Die Baia di Muggia schließt südlich an den Hafen an. Sie ist von bebauten Hügeln umgeben; am Südufer liegt das Städtchen Muggia mit seiner Burg. Im Inneren hat das Ölterminal SIOT der Transalpinen Ölleitung zwei Anleger; im Canale Sud darf jeweils nur ein Schiff fahren, auslaufende Schiffe haben Vorrang (Stand 2025). Westlich der Diga Luigi Rizzo liegt ein Ankergebiet für Tanker; für Yachten ist es nicht ausgewiesen. Ein Wasserungsgebiet für Löschflugzeuge liegt 1 sm westlich der Punta Sottile.
 
 ### Muggia
 

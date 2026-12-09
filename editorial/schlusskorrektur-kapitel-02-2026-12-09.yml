@@ -1,0 +1,25 @@
+bericht: editorial/schlusskorrektur-kapitel-02-2026-12-09.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-02-porto-di-trieste
+  art: sprache
+  schweregrad: gering
+  befund: „ein Wrack auf 19,5 m“ ohne Angabe, dass die Tiefe gemeint ist; 2.1 schreibt „auf 9 m Tiefe“
+  alt: ein Wrack auf 19,5 m (Stand 2025)
+  neu: ein Wrack auf 19,5 m Tiefe (Stand 2025)
+  status: erledigt
+- id: b-002
+  abschnitt: sec-02-03-baia-di-muggia
+  art: grammatik
+  schweregrad: gering
+  befund: „der Ölterminal“ – Terminal ist im Deutschen überwiegend sächlich
+  alt: hat der Ölterminal SIOT
+  neu: hat das Ölterminal SIOT
+  status: erledigt
+- id: b-003
+  abschnitt: sec-02-01-sistiana-bis-barcola
+  art: kontinuitaet
+  schweregrad: wesentlich
+  befund: Kapitel-README (Tabelle für 2.1 bis 2.3) zeigt 2.1 bis 2.3 als approved, die Abschnitte stehen auf revision (approvals.section false)
+  richtung: Tabelle in chapters/02-triest/README.md auf revision gesetzt
+  status: erledigt
