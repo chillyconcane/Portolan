@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-lykien-und-zypern-marmaris-bis-fethiye",
+  "source_commit": "f8a8ce4f1cdfcb82007b3d9714036049b8c56a3c",
+  "title": "Marmaris bis Fethiye",
+  "title_short": "Marmaris bis Fethiye",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

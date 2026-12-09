@@ -1,0 +1,80 @@
+{
+  "license": "ODbL-1.0",
+  "places": [
+    {
+      "label": "Marmaris",
+      "osm": {
+        "type": "relation",
+        "id": 1827293,
+        "lat": 36.8522547,
+        "lon": 28.2742661,
+        "tags": {
+          "name": "Marmaris",
+          "category": "boundary",
+          "type": "administrative"
+        }
+      },
+      "source": "Nominatim (OSM-Objekt, Mittelpunkt), Abruf 2026-12-09"
+    },
+    {
+      "label": "Ekincik",
+      "osm": {
+        "type": "node",
+        "id": 416866461,
+        "lat": 36.8326114,
+        "lon": 28.5505948,
+        "tags": {
+          "name": "Ekincik",
+          "category": "place",
+          "type": "village"
+        }
+      },
+      "source": "Nominatim (OSM-Objekt, Mittelpunkt), Abruf 2026-12-09"
+    },
+    {
+      "label": "Dalyan",
+      "osm": {
+        "type": "node",
+        "id": 1678075439,
+        "lat": 36.8350176,
+        "lon": 28.6423915,
+        "tags": {
+          "name": "Dalyan",
+          "category": "place",
+          "type": "village"
+        }
+      },
+      "source": "Nominatim (OSM-Objekt, Mittelpunkt), Abruf 2026-12-09"
+    },
+    {
+      "label": "Göcek",
+      "osm": {
+        "type": "node",
+        "id": 8385862957,
+        "lat": 36.7537141,
+        "lon": 28.9422879,
+        "tags": {
+          "name": "Göcek",
+          "category": "place",
+          "type": "village"
+        }
+      },
+      "source": "Nominatim (OSM-Objekt, Mittelpunkt), Abruf 2026-12-09"
+    },
+    {
+      "label": "Fethiye",
+      "osm": {
+        "type": "relation",
+        "id": 1827656,
+        "lat": 36.6221154,
+        "lon": 29.1153384,
+        "tags": {
+          "name": "Fethiye",
+          "category": "boundary",
+          "type": "administrative"
+        }
+      },
+      "source": "Nominatim (OSM-Objekt, Mittelpunkt), Abruf 2026-12-09"
+    }
+  ]
+}
