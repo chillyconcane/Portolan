@@ -81,36 +81,45 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-tartus-und-arwad
+    public: true
     title: Tartus und Arwad
     path: chapters/01-tartus-und-arwad
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Tartus und Arwad
       path: chapters/01-tartus-und-arwad/sections/01-ueberblick.md
     - id: sec-01-02-betreiberwechsel-und-heutige-nutzbarkeit
+      public: false
       title: Betreiberwechsel und heutige Nutzbarkeit
       path: chapters/01-tartus-und-arwad/sections/02-betreiberwechsel-und-heutige-nutzbarkeit.md
   - id: ch-02-baniyas-und-jableh
+    public: true
     title: Baniyas und Jableh
     path: chapters/02-baniyas-und-jableh
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: 'Baniyas: Industrie- und Terminalküste'
       path: chapters/02-baniyas-und-jableh/sections/01-ueberblick.md
     - id: sec-02-02-jableh-und-ras-ziyarah
+      public: false
       title: Jableh und Ras Ziyarah
       path: chapters/02-baniyas-und-jableh/sections/02-jableh-und-ras-ziyarah.md
   - id: ch-03-latakia-und-die-kueste-bis-ras-al-bassit
+    public: true
     title: Latakia und die Küste bis Ras al-Bassit
     path: chapters/03-latakia-und-die-kueste-bis-ras-al-bassit
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Latakia und die Hafenansteuerung
       path: chapters/03-latakia-und-die-kueste-bis-ras-al-bassit/sections/01-ueberblick.md
     - id: sec-03-02-ras-ibn-hani-bis-ras-al-bassit
+      public: false
       title: Ras Ibn Hani bis Ras al Bassit
       path: chapters/03-latakia-und-die-kueste-bis-ras-al-bassit/sections/02-ras-ibn-hani-bis-ras-al-bassit.md
 public:
