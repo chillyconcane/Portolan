@@ -81,55 +81,69 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-kissamos-und-gramvousa
+    public: true
     title: Kissamos und Gramvousa
     path: chapters/01-kissamos-und-gramvousa
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Kissamos und Gramvousa
       path: chapters/01-kissamos-und-gramvousa/sections/01-ueberblick.md
     - id: sec-01-02-offene-westkueste
+      public: false
       title: Offene Westküste
       path: chapters/01-kissamos-und-gramvousa/sections/02-offene-westkueste.md
   - id: ch-02-paleochora-und-sfakia
+    public: true
     title: Paleochora und Sfakia
     path: chapters/02-paleochora-und-sfakia
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Paleochora
       path: chapters/02-paleochora-und-sfakia/sections/01-ueberblick.md
     - id: sec-02-02-loutro-und-sfakia
+      public: false
       title: Loutro und Sfakia
       path: chapters/02-paleochora-und-sfakia/sections/02-loutro-und-sfakia.md
   - id: ch-03-agia-galini-und-kaloi-limenes
+    public: true
     title: Agia Galini und Kaloi Limenes
     path: chapters/03-agia-galini-und-kaloi-limenes
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Agia Galini und Messara
       path: chapters/03-agia-galini-und-kaloi-limenes/sections/01-ueberblick.md
     - id: sec-03-02-kaloi-limenes-und-die-bunkerstation
+      public: false
       title: Kaloi Limenes und die Bunkerstation
       path: chapters/03-agia-galini-und-kaloi-limenes/sections/02-kaloi-limenes-und-die-bunkerstation.md
   - id: ch-04-ierapetra
+    public: true
     title: Ierapetra
     path: chapters/04-ierapetra
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Ierapetra und die südöstliche Küste
       path: chapters/04-ierapetra/sections/01-ueberblick.md
     - id: sec-04-02-chrissi-und-koufonisi
+      public: false
       title: Chrissi und Koufonisi
       path: chapters/04-ierapetra/sections/02-chrissi-und-koufonisi.md
   - id: ch-05-gavdos
+    public: true
     title: Gavdos
     path: chapters/05-gavdos
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Gavdos und Gavdopoula
       path: chapters/05-gavdos/sections/01-ueberblick.md
 style:
