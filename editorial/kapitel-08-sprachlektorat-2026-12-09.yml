@@ -1,0 +1,84 @@
+bericht: editorial/kapitel-08-sprachlektorat-2026-12-09.md
+themen:
+- id: recherchereste
+  titel: Recherche- und Quellenvermerke im Lesetext
+  befunde: [b-007, b-008, b-009]
+- id: nationalpark
+  titel: Nationalparkregeln an einer Stelle
+  befunde: [b-003, b-004]
+befunde:
+- id: b-001
+  abschnitt: sec-08-01-brijuni
+  schweregrad: gering
+  art: satzbau
+  befund: Präposition schief („reichen … nach W und NW der“).
+  alt: Zahlreiche Inselchen, Felsen und Riffe reichen bis 1,5 sm nach W und NW der beiden Hauptinseln.
+  neu: Zahlreiche Inselchen, Felsen und Riffe liegen bis 1,5 sm W und NW der beiden Hauptinseln.
+  status: erledigt
+- id: b-002
+  abschnitt: sec-08-01-brijuni
+  schweregrad: gering
+  art: struktur
+  befund: Inseln Süd vor Nord, gegen die Bandrichtung.
+  richtung: Mali Brijun vor Veli Brijun.
+  status: erledigt
+- id: b-003
+  abschnitt: sec-08-01-brijuni
+  schweregrad: mittel
+  art: struktur
+  thema: nationalpark
+  befund: Regel Uvala Sv. Nikola unter „Mali Brijun“ statt bei den Nationalparkregeln; Objekt vorangestellt.
+  alt: Die Anlegestelle in der Uvala Sv. Nikola dürfen Yachten nach den Regeln des Nationalparks nicht anlaufen.
+  neu: Auch die Anlegestelle in der Uvala Sv. Nikola auf Mali Brijun ist für Yachten nicht zugelassen.
+  status: erledigt
+- id: b-004
+  abschnitt: sec-08-01-brijuni
+  schweregrad: gering
+  art: bezug
+  thema: nationalpark
+  befund: Leistungen des Eintritts genannt, bevor der Eintritt eingeführt ist.
+  richtung: Satz in den Hafenteil.
+  status: erledigt
+- id: b-005
+  abschnitt: sec-08-01-brijuni
+  schweregrad: mittel
+  art: wiederholung
+  befund: „Hafenbehörde“ dreimal in zwei Sätzen.
+  alt: 'Hafenentgelt und Eintritt in den Nationalpark sind getrennte Posten: Das Entgelt richtet sich nach dem Tarif der Hafenbehörde, den Eintritt erhebt die Hafenbehörde ab dem 1. Mai im Auftrag des Nationalparks nach dessen Preisliste.'
+  neu: 'Hafenentgelt und Eintritt in den Nationalpark sind getrennte Posten, die beide die Hafenbehörde erhebt: das Entgelt nach ihrem eigenen Tarif, den Eintritt ab dem 1. Mai im Auftrag des Nationalparks nach dessen Preisliste.'
+  status: erledigt
+- id: b-006
+  abschnitt: sec-08-01-brijuni
+  schweregrad: gering
+  art: satzbau
+  befund: doppeltes „auf“.
+  alt: steht das Hauptfeuer der Inselgruppe auf einem 15 m hohen Turm mit Wohnhaus.
+  neu: 'steht das Hauptfeuer der Inselgruppe: ein 15 m hoher Turm mit Wohnhaus.'
+  status: erledigt
+- id: b-007
+  abschnitt: sec-08-01-brijuni
+  schweregrad: mittel
+  art: ton
+  thema: recherchereste
+  befund: Recherchestimme im Lesetext.
+  alt: Ob und unter welchen Bedingungen der Kanal heute durchfahren werden darf, ist nicht abschließend geklärt (8.2).
+  neu: Ob und unter welchen Bedingungen der Kanal durchfahren werden darf, ist offen; vor der Anfahrt klären (8.2).
+  status: erledigt
+- id: b-008
+  abschnitt: sec-08-01-brijuni
+  schweregrad: mittel
+  art: ton
+  thema: recherchereste
+  befund: Quellenkürzel im Lesetext.
+  alt: '(Pub. 113: Rt Pinida)'
+  neu: (in der Leuchtfeuerliste Rt Pinida)
+  status: erledigt
+- id: b-009
+  abschnitt: sec-08-03-fazana-und-kueste-bis-rt-barbariga
+  schweregrad: mittel
+  art: ton
+  thema: recherchereste
+  befund: Recherchestand statt Lücke mit Handlungshinweis.
+  alt: Angaben zu Wassertiefen und Liegeplätzen für Gastyachten liegen nicht vor.
+  neu: Wassertiefen und Liegeplätze für Gastyachten sind nicht bekannt; vor dem Anlaufen erfragen.
+  status: erledigt
