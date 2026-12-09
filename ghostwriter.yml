@@ -81,44 +81,55 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-oropesa-und-benicassim
+    public: true
     title: Oropesa und Benicàssim
     path: chapters/01-oropesa-und-benicassim
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Benicàssim und Orpesa
       path: chapters/01-oropesa-und-benicassim/sections/01-ueberblick.md
   - id: ch-02-peniscola-und-vinaros
+    public: true
     title: Peníscola und Vinaròs
     path: chapters/02-peniscola-und-vinaros
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Peníscola und Benicarló
       path: chapters/02-peniscola-und-vinaros/sections/01-ueberblick.md
     - id: sec-02-02-vinaros
+      public: false
       title: Vinaròs
       path: chapters/02-peniscola-und-vinaros/sections/02-vinaros.md
   - id: ch-03-ebrodelta-und-sant-carles-de-la-rapita
+    public: true
     title: Ebrodelta und Sant Carles de la Ràpita
     path: chapters/03-ebrodelta-und-sant-carles-de-la-rapita
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Delta und Els Alfacs
       path: chapters/03-ebrodelta-und-sant-carles-de-la-rapita/sections/01-ueberblick.md
     - id: sec-03-02-la-rapita-und-die-aeussere-deltakueste
+      public: false
       title: La Ràpita und die äußere Deltaküste
       path: chapters/03-ebrodelta-und-sant-carles-de-la-rapita/sections/02-la-rapita-und-die-aeussere-deltakueste.md
   - id: ch-04-von-l-ampolla-bis-cap-de-salou
+    public: true
     title: Von L'Ampolla bis Cap de Salou
     path: chapters/04-von-l-ampolla-bis-cap-de-salou
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: L’Ampolla und der nördliche Deltaraum
       path: chapters/04-von-l-ampolla-bis-cap-de-salou/sections/01-ueberblick.md
     - id: sec-04-02-sant-jordi-bis-salou
+      public: false
       title: Sant Jordi bis Salou
       path: chapters/04-von-l-ampolla-bis-cap-de-salou/sections/02-sant-jordi-bis-salou.md
 public:
