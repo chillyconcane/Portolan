@@ -664,3 +664,17 @@ checks:
   report: editorial/kapitel-02-strukturlektorat-2026-12-09.md
   note: Wiederholung nach Umsetzung; kein neuer Strukturbefund.
   notes: 0
+- id: pr-071
+  kind: structure
+  scope:
+  - sec-07-02-luka-rovinj
+  - sec-07-03-rt-korente-bis-rt-barbariga
+  date: '2026-12-09'
+  result: failed
+  time: '11:15'
+  commit: e02a24be4d31117caf96dcf119c8b8e9e134df44
+  digests:
+    sec-07-02-luka-rovinj: sha256:4f98048f97b1dc98
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:5635a66c91ed68d9
+  report: editorial/strukturlektorat-kapitel-07-2026-12-09.md
+  notes: 10
