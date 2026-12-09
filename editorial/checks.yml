@@ -1198,3 +1198,16 @@ checks:
   report: editorial/schlusskorrektur-kapitel-07-2026-12-09.md
   note: 'Schlusskorrektur Kapitel 7 (7.2, 7.3); b-001 umgesetzt, offen b-002 bis b-005 (Fakten, #1305); zweite Prüfung nicht unabhängig'
   notes: 4
+- id: pr-133
+  kind: proofreading
+  scope:
+  - sec-03-01-koperski-zaliv
+  date: '2026-12-09'
+  result: passed
+  time: '12:46'
+  commit: c36f2d5fa603623dc457408682a3b0ccd586e85d
+  digests:
+    sec-03-01-koperski-zaliv: sha256:1504fc920ca22655
+  report: editorial/schlusskorrektur-abschnitt-03-01-2026-12-09.md
+  note: Schlusskorrektur-Nachprüfung 3.1 nach Umbenennung in Koprski zaliv (b-015); unabhängiger Durchgang, keine Befunde
+  notes: 0
