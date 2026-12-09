@@ -12,9 +12,9 @@ Eine Yacht von der Nordostküste des Golfs nach Triest und in die Baia di Muggia
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Sistiana bis Barcola | `approved` |
-| 2.2 | Porto di Trieste | `approved` |
-| 2.3 | Baia di Muggia | `approved` |
+| 2.1 | Sistiana bis Barcola | `revision` |
+| 2.2 | Porto di Trieste | `revision` |
+| 2.3 | Baia di Muggia | `revision` |
 
 ## Kapitelstatus
 

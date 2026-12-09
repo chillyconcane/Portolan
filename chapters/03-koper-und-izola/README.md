@@ -12,7 +12,7 @@ Der Leser läuft die beiden slowenischen Häfen der Bucht von Koper mit einer Ya
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Koperski zaliv | `approved` |
+| 3.1 | Koprski zaliv | `approved` |
 | 3.2 | Koper | `approved` |
 | 3.3 | Izola | `approved` |
 | 3.4 | Anlaufen Sloweniens | `approved` |

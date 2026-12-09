@@ -2678,6 +2678,153 @@ entries:
   note: content_sha256=4fd2dd403ca38d39efd82aa32ff55e02cae9a053a11ed306f26f1e6aae930977
 - kind: section
   action: revoked
+  id: sec-03-01-koperski-zaliv
+  at: '2026-12-09T10:51:25+00:00'
+  by: ploeffler
+  commit: ef5efd6cfbda3b86a49938746bff3aa547abdb14
+  note: 'Sprachlektorat Kapitel 3 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-03-02-koper
+  at: '2026-12-09T10:51:25+00:00'
+  by: ploeffler
+  commit: ef5efd6cfbda3b86a49938746bff3aa547abdb14
+  note: 'Sprachlektorat Kapitel 3 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-03-03-izola
+  at: '2026-12-09T10:51:25+00:00'
+  by: ploeffler
+  commit: ef5efd6cfbda3b86a49938746bff3aa547abdb14
+  note: 'Sprachlektorat Kapitel 3 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-03-04-anlaufen-sloweniens
+  at: '2026-12-09T10:51:25+00:00'
+  by: ploeffler
+  commit: ef5efd6cfbda3b86a49938746bff3aa547abdb14
+  note: 'Sprachlektorat Kapitel 3 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-05-01-rt-savudrija
+  at: '2026-12-09T10:53:58+00:00'
+  by: ploeffler
+  commit: 13f05c75a9827c45bf083f49abc840190c700760
+  note: 'Sprachlektorat Kapitel 5 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-05-02-umag
+  at: '2026-12-09T10:53:58+00:00'
+  by: ploeffler
+  commit: 13f05c75a9827c45bf083f49abc840190c700760
+  note: 'Sprachlektorat Kapitel 5 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-05-03-luka-dajla
+  at: '2026-12-09T10:53:58+00:00'
+  by: ploeffler
+  commit: 13f05c75a9827c45bf083f49abc840190c700760
+  note: 'Sprachlektorat Kapitel 5 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-05-04-novigrad
+  at: '2026-12-09T10:53:58+00:00'
+  by: ploeffler
+  commit: 13f05c75a9827c45bf083f49abc840190c700760
+  note: 'Sprachlektorat Kapitel 5 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-05-05-luka-mirna
+  at: '2026-12-09T10:53:58+00:00'
+  by: ploeffler
+  commit: 13f05c75a9827c45bf083f49abc840190c700760
+  note: 'Sprachlektorat Kapitel 5 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-04-01-piranski-zaliv
+  at: '2026-12-09T10:56:24+00:00'
+  by: chat
+  commit: b3e9cf47eb80d820736758f87b361fa2821fd87e
+  note: 'Sprachlektorat Kapitel 4 umsetzen (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
+- kind: section
+  action: revoked
+  id: sec-04-02-piran
+  at: '2026-12-09T10:56:24+00:00'
+  by: chat
+  commit: b3e9cf47eb80d820736758f87b361fa2821fd87e
+  note: 'Sprachlektorat Kapitel 4 umsetzen (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
+- kind: section
+  action: revoked
+  id: sec-04-03-portoroz
+  at: '2026-12-09T10:56:24+00:00'
+  by: chat
+  commit: b3e9cf47eb80d820736758f87b361fa2821fd87e
+  note: 'Sprachlektorat Kapitel 4 umsetzen (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
+- kind: section
+  action: granted
+  id: sec-04-01-piranski-zaliv
+  at: '2026-12-09T10:56:25+00:00'
+  by: chat
+  commit: 1b3c37f578627f498cd22ea82a024ac705d5b6dc
+  note: content_sha256=5ea85f31eb807bdd16aeaefe958cb375fc3fb06c30b7c6a80c01eacc6a4230b8
+- kind: section
+  action: granted
+  id: sec-04-02-piran
+  at: '2026-12-09T10:56:25+00:00'
+  by: chat
+  commit: 1b3c37f578627f498cd22ea82a024ac705d5b6dc
+  note: content_sha256=d1bb210f55102d709f5cf00100706d1b6f71d8cde4f3effc84c537990bbfa470
+- kind: section
+  action: granted
+  id: sec-04-03-portoroz
+  at: '2026-12-09T10:56:25+00:00'
+  by: chat
+  commit: 1b3c37f578627f498cd22ea82a024ac705d5b6dc
+  note: content_sha256=f3690d75df9a9c2f14473320e210c328c6e175ba4ea5a649b7b9346fa64766f5
+- kind: section
+  action: revoked
+  id: sec-04-01-piranski-zaliv
+  at: '2026-12-09T10:58:51+00:00'
+  by: chat
+  commit: 2d048d7d5236c036a6a8b9d4cf96cc3529f5a803
+  note: 'Schlusskorrektur Kapitel 4 (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
+- kind: section
+  action: revoked
+  id: sec-04-02-piran
+  at: '2026-12-09T10:58:51+00:00'
+  by: chat
+  commit: 2d048d7d5236c036a6a8b9d4cf96cc3529f5a803
+  note: 'Schlusskorrektur Kapitel 4 (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
+- kind: section
+  action: revoked
+  id: sec-04-03-portoroz
+  at: '2026-12-09T10:58:51+00:00'
+  by: chat
+  commit: 2d048d7d5236c036a6a8b9d4cf96cc3529f5a803
+  note: 'Schlusskorrektur Kapitel 4 (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
+- kind: section
+  action: revoked
+  id: sec-02-01-sistiana-bis-barcola
+  at: '2026-12-09T10:59:00+00:00'
+  by: ploeffler
+  commit: e02a24be4d31117caf96dcf119c8b8e9e134df44
+  note: 'Sprachlektorat Kapitel 2 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-02-02-porto-di-trieste
+  at: '2026-12-09T10:59:00+00:00'
+  by: ploeffler
+  commit: e02a24be4d31117caf96dcf119c8b8e9e134df44
+  note: 'Sprachlektorat Kapitel 2 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-02-03-baia-di-muggia
+  at: '2026-12-09T10:59:00+00:00'
+  by: ploeffler
+  commit: e02a24be4d31117caf96dcf119c8b8e9e134df44
+  note: 'Sprachlektorat Kapitel 2 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
   id: sec-01-01-ueberblick
   at: '2026-12-09T11:13:51+00:00'
   by: chat
@@ -2781,3 +2928,31 @@ entries:
   by: chat
   commit: b0f9b457636a821137da4d8ce7927db416291633
   note: 'Sprachlektorat Kapitel 1: Hinweise umsetzen (Freigabe Peter 09.12.2026, #1629)'
+- kind: section
+  action: revoked
+  id: sec-10-01-westkueste-istriens-im-ueberblick
+  at: '2026-12-09T11:17:20+00:00'
+  by: chat
+  commit: e02a24be4d31117caf96dcf119c8b8e9e134df44
+  note: Umsetzung Strukturlektorat Kapitel 10 (Peter, 09.12.2026)
+- kind: section
+  action: revoked
+  id: sec-10-02-rt-kamenjak
+  at: '2026-12-09T11:17:20+00:00'
+  by: chat
+  commit: e02a24be4d31117caf96dcf119c8b8e9e134df44
+  note: Umsetzung Strukturlektorat Kapitel 10 (Peter, 09.12.2026)
+- kind: section
+  action: revoked
+  id: sec-10-03-medulinski-zaljev
+  at: '2026-12-09T11:17:20+00:00'
+  by: chat
+  commit: e02a24be4d31117caf96dcf119c8b8e9e134df44
+  note: Umsetzung Strukturlektorat Kapitel 10 (Peter, 09.12.2026)
+- kind: section
+  action: revoked
+  id: sec-10-04-rt-marlera
+  at: '2026-12-09T11:17:20+00:00'
+  by: chat
+  commit: e02a24be4d31117caf96dcf119c8b8e9e134df44
+  note: Umsetzung Strukturlektorat Kapitel 10 (Peter, 09.12.2026)
