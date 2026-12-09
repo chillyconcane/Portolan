@@ -1,0 +1,75 @@
+bericht: editorial/kapitel-03-kapitellektorat-2026-12-09.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-01-koperski-zaliv
+  absatz: 1
+  schweregrad: mittel
+  art: aufbau
+  befund: Kein Weg von 3.1 bis 3.3 zu den Landesregeln in 3.4; Kapitel 4 verweist ebenfalls nicht auf 3.4.
+  richtung: 'Satz am Ende des ersten Absatzes von 3.1: „Was beim Anlaufen Sloweniens über die allgemeinen Regeln hinaus gilt, steht in 3.4.“ Kapitel 4 im eigenen Lektorat prüfen.'
+  status: erledigt
+- id: b-002
+  abschnitt: sec-03-02-koper
+  schweregrad: mittel
+  art: aufbau
+  befund: Keine Ankermöglichkeit oder Ankerregel für Yachten im Koprski zaliv; Strunjan fehlt in Kapitel 3 und 4.
+  frage: Gibt es Ankerverbote oder Ankerlagen für Yachten im Koprski zaliv, und soll Strunjan in den Band?
+  status: offen
+- id: b-003
+  abschnitt: sec-03-03-izola
+  schweregrad: mittel
+  art: aufbau
+  befund: Zufahrt zur Marina Izola fehlt; places.yml nennt einen betonnten Zufahrtsweg.
+  frage: Ist die Zufahrt zur Marina Izola betonnt, und mit welchen Zeichen?
+  status: offen
+- id: b-004
+  abschnitt: sec-03-02-koper
+  schweregrad: mittel
+  art: sprache
+  befund: „Stand vor 2026“ an Marina Koper und Marina Izola sagt dem Leser nichts über das Alter der Angaben.
+  richtung: Betreiberangaben im Nachlauf lesen (#1076) oder eine verständliche, bandweit gleiche Form wählen.
+  status: offen
+- id: b-005
+  abschnitt: sec-03-02-koper
+  schweregrad: gering
+  art: sprache
+  befund: Bild img-02-03-koper-marina sagt „Stadthafen“, „Wellenbrecher“, „Molenkopf“; der Text „alter Hafen“, „Nordmole“, „Südmole“.
+  richtung: Bildunterschrift und Alternativtext mit #1801 angleichen; Kennungen nach dem Faktenpunkt Feuer Koper.
+  status: offen
+- id: b-006
+  abschnitt: sec-03-01-koperski-zaliv
+  schweregrad: gering
+  art: fakt
+  befund: „Rt Ronco“ (Mischform, slowenisch vermutlich Rt Ronek), „Rt Debeli“ (slowenisch Debeli rtič); Kaps ohne italienischen Namen beim ersten Auftreten.
+  frage: Welche Namensformen nennt die amtliche slowenische Karte 01?
+  status: offen
+- id: b-007
+  abschnitt: sec-03-03-izola
+  schweregrad: gering
+  art: sprache
+  befund: „starkem Nordost“ und „starkem Nordwind“ in 3.3, im Band sonst Bora, Jugo, Maestral.
+  frage: Ist an beiden Stellen die Bora gemeint?
+  status: offen
+- id: b-008
+  abschnitt: sec-03-04-anlaufen-sloweniens
+  absatz: 4
+  schweregrad: gering
+  art: wiederholung
+  befund: „Hörwache auf UKW 69“ und im nächsten Satz „Arbeitskanal 69“.
+  alt: halten während der Fahrt und vor Anker Hörwache auf UKW 69.
+  neu: halten während der Fahrt und vor Anker Hörwache auf dem Arbeitskanal.
+  status: erledigt
+- id: b-009
+  abschnitt: book
+  schweregrad: gering
+  art: buchweit
+  befund: Richtungen nach Entfernungen mal abgekürzt (0,3 sm W, 0,2 sm NO), mal ausgeschrieben (5 sm nordöstlich), auch bandweit.
+  richtung: Bandweite Regel festlegen und in einem Durchgang angleichen.
+  status: offen
+- id: b-010
+  abschnitt: book
+  schweregrad: gering
+  art: aufbau
+  befund: README-Kurzbeschreibung unvollständig für 3.4; Absatz „Kapitelzusammenführung“ veraltet.
+  richtung: Kurzbeschreibung ergänzen, Absatz auf den Stand nach den Lektoraten bringen.
+  status: offen
