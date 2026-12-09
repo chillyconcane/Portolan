@@ -81,58 +81,73 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-pylos-und-die-bucht-von-navarino
+    public: true
     title: Pylos und die Bucht von Navarino
     path: chapters/01-pylos-und-die-bucht-von-navarino
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: 'Navarino: Zugang und Orientierung'
       path: chapters/01-pylos-und-die-bucht-von-navarino/sections/01-ueberblick.md
     - id: sec-01-02-hafen-und-ankerraum
+      public: false
       title: Hafen und Ankerraum
       path: chapters/01-pylos-und-die-bucht-von-navarino/sections/02-hafen-und-ankerraum.md
   - id: ch-02-methoni-und-sapientza
+    public: true
     title: Methoni und Sapientza
     path: chapters/02-methoni-und-sapientza
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Methoni und der Inselkanal
       path: chapters/02-methoni-und-sapientza/sections/01-ueberblick.md
     - id: sec-02-02-sapientza-und-schiza
+      public: false
       title: Sapientza und Schiza
       path: chapters/02-methoni-und-sapientza/sections/02-sapientza-und-schiza.md
   - id: ch-03-koroni
+    public: true
     title: Koroni
     path: chapters/03-koroni
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Koroni und Kap Livadies
       path: chapters/03-koroni/sections/01-ueberblick.md
     - id: sec-03-02-nemi-und-suedliches-vorfeld
+      public: false
       title: Nemi und südliches Vorfeld
       path: chapters/03-koroni/sections/02-nemi-und-suedliches-vorfeld.md
   - id: ch-04-kalamata
+    public: true
     title: Kalamata
     path: chapters/04-kalamata
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: 'Kalamata: Hafen und Vorfeld'
       path: chapters/04-kalamata/sections/01-ueberblick.md
     - id: sec-04-02-ankern-und-versandung
+      public: false
       title: Ankern und Versandung
       path: chapters/04-kalamata/sections/02-ankern-und-versandung.md
   - id: ch-05-die-mani-bis-kap-tenaro
+    public: true
     title: Die Mani bis Kap Tenaro
     path: chapters/05-die-mani-bis-kap-tenaro
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Limeni, Kardamyli und Kitries
       path: chapters/05-die-mani-bis-kap-tenaro/sections/01-ueberblick.md
     - id: sec-05-02-suedliche-mani-bis-tenaro
+      public: false
       title: Südliche Mani bis Tenaro
       path: chapters/05-die-mani-bis-kap-tenaro/sections/02-suedliche-mani-bis-tenaro.md
 style:
