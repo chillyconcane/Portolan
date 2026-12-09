@@ -4594,10 +4594,10 @@
       "auto_merge": false,
       "pending": 0,
       "open_pulls": {
-        "total": 4,
+        "total": 6,
         "changes": 0,
         "chat": 0,
-        "claude": 4,
+        "claude": 6,
         "other": 0
       },
       "updated_at": "2026-12-09T11:56:50+01:00",
