@@ -81,47 +81,59 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-marina-del-este-und-motril
+    public: true
     title: Marina del Este und Motril
     path: chapters/01-marina-del-este-und-motril
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: La Herradura und Marina del Este
       path: chapters/01-marina-del-este-und-motril/sections/01-ueberblick.md
     - id: sec-01-02-motril-und-sacratif
+      public: false
       title: Motril und Sacratif
       path: chapters/01-marina-del-este-und-motril/sections/02-motril-und-sacratif.md
   - id: ch-02-adra-und-almerimar
+    public: true
     title: Adra und Almerimar
     path: chapters/02-adra-und-almerimar
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Adra
       path: chapters/02-adra-und-almerimar/sections/01-ueberblick.md
     - id: sec-02-02-almerimar-und-die-flache-kueste
+      public: false
       title: Almerimar und die flache Küste
       path: chapters/02-adra-und-almerimar/sections/02-almerimar-und-die-flache-kueste.md
   - id: ch-03-almeria
+    public: true
     title: Almería
     path: chapters/03-almeria
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Golf und Ansteuerungsbild
       path: chapters/03-almeria/sections/01-ueberblick.md
     - id: sec-03-02-almeria-hafen-und-quellenfehler
+      public: false
       title: 'Almería: Hafen und Quellenfehler'
       path: chapters/03-almeria/sections/02-almeria-hafen-und-quellenfehler.md
   - id: ch-04-isla-de-alboran
+    public: true
     title: Isla de Alborán
     path: chapters/04-isla-de-alboran
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Insel, Felsgürtel und Reede
       path: chapters/04-isla-de-alboran/sections/01-ueberblick.md
     - id: sec-04-02-meeresschutz-und-fischereigebiet
+      public: false
       title: Meeresschutz und Fischereigebiet
       path: chapters/04-isla-de-alboran/sections/02-meeresschutz-und-fischereigebiet.md
 public:
