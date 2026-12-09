@@ -1453,6 +1453,19 @@ checks:
   report: editorial/kapitel-03-kapitellektorat-2026-12-09.md
   note: Nachprüfung nach Umsetzung b-001 (3.1) und b-008 (3.4) aus dem Kapitellektorat; keine neuen Befunde
   notes: 8
+- id: pr-153
+  kind: proofreading
+  scope:
+  - sec-03-01-koperski-zaliv
+  date: '2026-12-09'
+  result: passed
+  time: '13:10'
+  commit: 0903403dce9d61fb30fb52dc391905b1e07d033c
+  digests:
+    sec-03-01-koperski-zaliv: sha256:1172ad1f5d70ebd4
+  report: editorial/schlusskorrektur-abschnitt-03-01-2026-12-09.md
+  note: Schlusskorrektur-Nachprüfung 3.1 nach Umbenennung in Koprski zaliv (b-015); unabhängiger Durchgang, keine Befunde
+  notes: 0
 - id: pr-147
   kind: structure
   scope:
