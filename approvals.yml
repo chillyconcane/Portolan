@@ -3236,3 +3236,24 @@ entries:
   by: ploeffler
   commit: ea3d004ee0324e512821ec2dbf03135b44647b58
   note: 'Kapitellektorat Kapitel 3 umsetzen (b-001, b-008), Freigabe Peter 09.12.2026 „Geschlossene öffnen und offen lassen“ (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-04-01-piranski-zaliv
+  at: '2026-12-09T14:10:00+00:00'
+  by: chillyconcane
+  commit: 47d0d04e45d3fb6546298d279baea15b288d1a95
+  note: 'Nachlauf Band 2 (INITIAL #1305): Betreiberseiten kpss.si und marina21.com gelesen, Freigabe Peter 09.12.2026 „Geschlossene öffnen und offen lassen“'
+- kind: section
+  action: revoked
+  id: sec-05-04-novigrad
+  at: '2026-12-09T14:10:00+00:00'
+  by: chillyconcane
+  commit: 47d0d04e45d3fb6546298d279baea15b288d1a95
+  note: 'Nachlauf Band 2 (INITIAL #1305): Betreiberseiten kpss.si und marina21.com gelesen, Freigabe Peter 09.12.2026 „Geschlossene öffnen und offen lassen“'
+- kind: section
+  action: revoked
+  id: sec-04-02-piran
+  at: '2026-12-09T14:30:00+00:00'
+  by: chillyconcane
+  commit: 944a9d6cbd0dc3a54ae04c8cb11462bccdb537e2
+  note: 'Nachlauf Band 2 (INITIAL #1305): Seegrenzübergänge nach PISRS, Freigabe Peter 09.12.2026 „Geschlossene öffnen und offen lassen“'

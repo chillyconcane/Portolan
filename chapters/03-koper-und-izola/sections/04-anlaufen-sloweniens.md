@@ -39,7 +39,7 @@ Die allgemeinen Regeln zu Einreise, Zoll und Bootsdokumenten stehen im Überblic
 
 ### Personen und Schiff
 
-Slowenien gehört wie Italien und Kroatien zum Schengen-Raum. Wer von außerhalb dieses Raums ankommt, erledigt die Personenkontrolle an einem zugelassenen Grenzübergang; welche slowenischen Häfen das derzeit für Yachten sind, ist vor der Ankunft bei der Polizei zu erfragen. Einreise der Crew und Zollstatus des Schiffs werden getrennt geklärt, und ein Platz in einer Marina ersetzt keines von beiden.
+Slowenien gehört wie Italien und Kroatien zum Schengen-Raum. Wer von außerhalb dieses Raums ankommt, erledigt die Personenkontrolle an einem zugelassenen Grenzübergang; Nach der slowenischen Verordnung über die Grenzübergänge (Uradni list RS 18/15, zuletzt geändert 50/23, nach dem Register PISRS Dezember 2026) sind Koper und Piran die Seegrenzübergänge für den internationalen Seeverkehr, beide ständig in Betrieb; Izola und Portorož (dort nur der Flughafen) sind nicht aufgeführt. Ob eine Yacht dort tatsächlich abgefertigt wird, ist vor der Ankunft bei der Polizei zu erfragen. Einreise der Crew und Zollstatus des Schiffs werden getrennt geklärt, und ein Platz in einer Marina ersetzt keines von beiden.
 
 ### Registrierung
 

@@ -2,11 +2,11 @@
 id: sec-05-04-novigrad
 number: '5.4'
 title: Novigrad
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.4 Novigrad
@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Recherche Marina 05.12.2026 (Entwurf, Abschnitt dafür wieder geöffnet):** Auftrag war, die ACI Marina Novigrad einzupflegen. Eine ACI-Marina gibt es in Novigrad nicht. ACI führt in Istrien Umag, Rovinj, Pula und Pomer; die nächste ist ACI Umag, rund 7 sm nördlich (siehe 5.2). Die Marina in Novigrad ist die Marina Nautica, betrieben von der Nautica-Hotelgruppe. Liegeplätze nach dem Tourismusverband Istrien und der Betreiberseite: 365 im Wasser, 50 an Land (abgerufen 05.12.2026, Seiten nur über den Suchindex gelesen, aus dieser Umgebung nicht direkt erreichbar). Ältere Hafenführer nennen 225 Plätze, der Unterschied ist nicht geklärt. UKW 17 und rund 4 m Wassertiefe nennen nur noonsite und CruisersWiki (Hinweisquellen, amtlich nicht gegengeprüft). NGA Pub. 132 deckt Istrien nicht ab, ihr „Novigrad“ (Abschn. 11.19) ist der Ort am Novigradsko More in Norddalmatien. NGA Pub. 131 (2025), Abschn. 20.16, S. 472 (PDF-S. 477) erwähnt keine Marina. Feuer nach List of Lights Pub. 113 (2011), Sect. 9, S. 206 (PDF-S. 238), Nr. 11892–11900; aktuelle Kennungen offen.
 
+**Nachlauf 09.12.2026:** Betreiberseite marina21.com (Startseite und Unterseite Marina Nautica) direkt gelesen: 365/50 Plätze und UKW 17 bestätigt, Preisstufen bis 24,99 m, keine Angabe zu Wassertiefe, Tiefgang oder Zollhafen; die etwa 4 m bleiben Hinweisquellen.
+
 **Strukturlektorat umgesetzt 09.12.2026** (Bericht `editorial/strukturlektorat-kapitel-05-2026-12-09.md`): Recherche-Sprache aus dem Lesetext genommen und Marina-Angaben entdoppelt (b-002, b-003); Belegstand: 365/50 Plätze und UKW 17 beim Betreiber Marina 21 bestätigt (abgerufen 07.12.2026), die etwa 4 m nur aus Hafenführern. Einfahrt ohne Leitlinie als offene Voraussetzung (b-007). Wellenbrecherfeuer nach Pub. 113 (Nov. 2025) Nr. 11892 als L.Fl (lang), bisher Fl; dazu Nr. 11896, 11900.
 
 ## Manuskript
@@ -41,7 +43,7 @@ Novigrad (italienisch Cittanova, 45°19'N, 13°34'E) liegt an der Nordseite der 
 
 ### Marina Nautica
 
-Die Marina Nautica vor der Altstadt hat 365 Liegeplätze im Wasser und 50 an Land, Strom und Wasser an allen Plätzen und arbeitet auf UKW-Kanal 17 (Stand Dezember 2026). Zufahrt und Liegeplätze sollen etwa 4 m Tiefe haben; die Tiefe für das eigene Boot vorher bei der Marina erfragen. Die nächste ACI-Marina liegt rund 7 sm nördlich in Umag (5.2).
+Die Marina Nautica vor der Altstadt hat 365 Liegeplätze im Wasser und 50 an Land, Strom und Wasser an allen Plätzen und arbeitet auf UKW-Kanal 17 (Stand Dezember 2026). Zufahrt und Liegeplätze sollen etwa 4 m Tiefe haben (so nur Hafenführer; die Betreiberseite nennt weder Wassertiefe noch Tiefgangsgrenze); die Tiefe für das eigene Boot vorher bei der Marina erfragen. Die nächste ACI-Marina liegt rund 7 sm nördlich in Umag (5.2).
 
 ### Luka Novigrad – Feuer
 

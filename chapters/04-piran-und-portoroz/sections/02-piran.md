@@ -2,11 +2,11 @@
 id: sec-04-02-piran
 number: '4.2'
 title: Piran
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 4.2 Piran
@@ -23,7 +23,7 @@ Piran auf der Halbinsel von Rt Madona: Hafeneinfahrt und Feuer, Abwasserleitung,
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Überarbeitung 09.12.2026 nach Strukturlektorat (NACHARBEIT #1629, Bericht dort):** Stadthafen Piran aus 4.3 hierher verschoben, Ansteuerung und Hafenfeuer ergänzt, Ortsgliederung mit `####`. Belege: Pub. 131 (2025) Abschn. 20.18, S. 472. Pub. 113 (Nov. 2025) Nr. 11848, 11852, 11856. Gastplätze, Tiefe 3 m und UKW 16 nur Stand 2011 der Vorlage, aktuell nicht bestätigt. Laut Suchindex nennt eine Verordnung im Uradni list Koper und Piran als ständig geöffnete Seegrenzübergänge, Izola saisonal, Portorož nur als Flughafen; Seite aus der Cloud nicht erreichbar, deshalb nicht in den Lesetext übernommen (Nachlauf b-005).
+**Überarbeitung 09.12.2026 nach Strukturlektorat (NACHARBEIT #1629, Bericht dort):** Stadthafen Piran aus 4.3 hierher verschoben, Ansteuerung und Hafenfeuer ergänzt, Ortsgliederung mit `####`. Belege: Pub. 131 (2025) Abschn. 20.18, S. 472. Pub. 113 (Nov. 2025) Nr. 11848, 11852, 11856. Gastplätze, Tiefe 3 m und UKW 16 nur Stand 2011 der Vorlage, aktuell nicht bestätigt. Grenzübergänge: Uredba o določitvi mejnih prehodov v Republiki Sloveniji (Uradni list RS 18/15, 50/23), unamtlich konsolidierte Fassung im Register PISRS (ID URED6875) im Browser direkt gelesen 09.12.2026: Koper und Piran als Seegrenzübergänge ständig in Betrieb, Izola nicht mehr aufgeführt (frühere Verordnung 1999/2008 nach PISRS außer Kraft), Portorož nur als Flughafen. Nachlauf b-005 dazu erledigt.
 
 ## Manuskript
 
@@ -43,4 +43,4 @@ Das Feuer auf Rt Madona steht an der Nordspitze der Halbinsel (4.1). Die Hafenei
 
 #### Stadthafen
 
-Der Hafen vor der Stadt wird von zwei Molen eingefasst und hat 1,5 bis 5,5 m Tiefe. Angaben mit Stand 2011 nennen etwa 30 Gastplätze mit rund 3 m Wassertiefe, vergeben ohne Reservierung, Funk auf UKW 16; aktuelle Angaben zu Kapazität, Tiefe an den Gastplätzen und Platzvergabe fehlen. Wer von außerhalb des Schengen-Raums kommt, klärt vor dem Anlaufen mit der slowenischen Polizei, ob in Piran eine Grenzabfertigung möglich ist (3.4).
+Der Hafen vor der Stadt wird von zwei Molen eingefasst und hat 1,5 bis 5,5 m Tiefe. Angaben mit Stand 2011 nennen etwa 30 Gastplätze mit rund 3 m Wassertiefe, vergeben ohne Reservierung, Funk auf UKW 16; aktuelle Angaben zu Kapazität, Tiefe an den Gastplätzen und Platzvergabe fehlen. Wer von außerhalb des Schengen-Raums kommt, findet in Piran einen der beiden slowenischen Seegrenzübergänge, ständig in Betrieb (3.4); die Abfertigung einer Yacht vorher mit der Polizei abstimmen.

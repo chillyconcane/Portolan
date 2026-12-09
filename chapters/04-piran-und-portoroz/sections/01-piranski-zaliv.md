@@ -2,11 +2,11 @@
 id: sec-04-01-piranski-zaliv
 number: '4.1'
 title: Piranski zaliv
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 4.1 Piranski zaliv
@@ -23,7 +23,7 @@ Piranski zaliv zwischen Rt Savudrija und Rt Madona: Einfahrtsfeuer, Seekarte, of
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Überarbeitung 09.12.2026 nach Strukturlektorat (NACHARBEIT #1629, Bericht dort):** Ankern, Sperr- und Schutzgebiete der Bucht aus 4.3 hierher verschoben; Ansteuerung, Seezeichen und Wind ergänzt; Grenzabsatz auf Leseraussagen umgestellt. Belege: Pub. 131 (2025) Abschn. 20.18, S. 472. Pub. 113 (Nov. 2025) Nr. 11848, 11868. Schiedsspruch 29.06.2017, inneres Gewässer, Verbindungsgebiet mit freiem Verkehr, kroatische Ablehnung, slowenische Klage nach Art. 259 AEUV vom 13.07.2018 (`src-web-govsi-arbitraza-2026`, direkt gelesen, Seite zuletzt geändert 08.08.2024). Anteil „rund 80 %“ und Umsetzung am 30.12.2017 nach STA (`src-web-sta-arbitraza-2017`, nur über den Suchindex gelesen; Wikipedia nennt den 29.12.). Bußgelder Kroatiens gegen slowenische Fischer (`src-web-sta-ribici-kazni`, Suchindex). Schengen-Beitritt Kroatiens, Wegfall der Kontrollen an Land- und Seebinnengrenzen (`src-web-govsi-schengen-2023`, direkt gelesen). Seekarte Piranski zaliv 02 (3. Ausg. 2018), ENC SI5PI002 (2. Ausg. 2025) und Muschelzucht Sečovlje, Mitteilung 5-05(T)/2026 (`src-web-ozp-2026-05`, PDF direkt gelesen). Lage der Salinen an der Dragonjamündung (`src-web-wikipedia-secovlje`). Nicht erreichbar aus der Cloud: hidrografija.si (Pristanišča in sidrišča, Območje Piranskega zaliva; dort laut Suchindex weitere Ankerverbotszonen: Fischereischutzgebiet Portorož, Leitungen Piran–Bernardin, 300 m vor der Küste zwischen Rt Madona und Hafen Piran), portoroz.si, uradni-list.si. Offen im Nachlauf (b-005): genaue Ankerverbots- und Schutzgebietsgrenzen, Fahr- und Ankerregeln vor dem Landschaftspark Sečoveljske soline, Windschutz in der Bucht.
+**Überarbeitung 09.12.2026 nach Strukturlektorat (NACHARBEIT #1629, Bericht dort):** Ankern, Sperr- und Schutzgebiete der Bucht aus 4.3 hierher verschoben; Ansteuerung, Seezeichen und Wind ergänzt; Grenzabsatz auf Leseraussagen umgestellt. Belege: Pub. 131 (2025) Abschn. 20.18, S. 472. Pub. 113 (Nov. 2025) Nr. 11848, 11868. Schiedsspruch 29.06.2017, inneres Gewässer, Verbindungsgebiet mit freiem Verkehr, kroatische Ablehnung, slowenische Klage nach Art. 259 AEUV vom 13.07.2018 (`src-web-govsi-arbitraza-2026`, direkt gelesen, Seite zuletzt geändert 08.08.2024). Anteil „rund 80 %“ und Umsetzung am 30.12.2017 nach STA (`src-web-sta-arbitraza-2017`, nur über den Suchindex gelesen; Wikipedia nennt den 29.12.). Bußgelder Kroatiens gegen slowenische Fischer (`src-web-sta-ribici-kazni`, Suchindex). Schengen-Beitritt Kroatiens, Wegfall der Kontrollen an Land- und Seebinnengrenzen (`src-web-govsi-schengen-2023`, direkt gelesen). Seekarte Piranski zaliv 02 (3. Ausg. 2018), ENC SI5PI002 (2. Ausg. 2025) und Muschelzucht Sečovlje, Mitteilung 5-05(T)/2026 (`src-web-ozp-2026-05`, PDF direkt gelesen). Lage der Salinen an der Dragonjamündung (`src-web-wikipedia-secovlje`). Nicht erreichbar aus der Cloud: hidrografija.si (Pristanišča in sidrišča, Območje Piranskega zaliva; dort laut Suchindex weitere Ankerverbotszonen: Fischereischutzgebiet Portorož, Leitungen Piran–Bernardin, 300 m vor der Küste zwischen Rt Madona und Hafen Piran), portoroz.si, uradni-list.si. Nachlauf 09.12.2026: Zugang zum Landschaftspark vom Meer nach kpss.si, „Kaj moram vedeti“ (direkt gelesen). Offen im Nachlauf (b-005): genaue Ankerverbots- und Schutzgebietsgrenzen, Fahr- und Ankerregeln vor dem Landschaftspark Sečoveljske soline, Windschutz in der Bucht.
 
 ## Manuskript
 
@@ -51,4 +51,4 @@ Beide Staaten beanspruchen damit in einem Teil der Bucht die Hoheit, auch für P
 
 Große Schiffe ankern im äußeren Teil der Bucht etwa 1,3 sm südwestlich von Rt Madona auf 14 m Wassertiefe über Schlick und Ton. Im inneren Teil der Bucht ist Ankern verboten; die Grenzen des Verbotsgebiets sind in der Seekarte eingetragen. Ein ausgewiesener Ankerplatz für Sportboote ist nicht bekannt. Eine ruhige Wasserfläche, etwa nördlich der Marina Portorož, ist keine Ankererlaubnis.
 
-Vor den Salinen liegt die Muschelzucht Sečovlje; ihre Grenze bezeichnen gelbe Tonnen mit Fl Y 4s. Im Mai 2026 war eine davon (45°29,6'N, 13°35,2'E) vorübergehend entfernt. Ob vor dem Landschaftspark weitere Fahr- oder Ankerverbote gelten, ist nicht geklärt; die Seekarte mit ihren Berichtigungen geht vor.
+Vor den Salinen liegt die Muschelzucht Sečovlje; ihre Grenze bezeichnen gelbe Tonnen mit Fl Y 4s. Im Mai 2026 war eine davon (45°29,6'N, 13°35,2'E) vorübergehend entfernt. Der Landschaftspark Sečoveljske soline ist nur über seine Rezeptionen Lera und Fontanigge zugänglich; vom Meer aus geht das nur organisiert am Anlegesteg Lera und am Steg Fontanigge, und ein Aufenthalt im Park ist nachts nicht erlaubt (Betreiberseite, Dezember 2026). Fahr- oder Ankerverbote vor dem Park nennt die Betreiberseite nicht; ob die Seekarte welche verzeichnet, ist nicht geklärt; die Seekarte mit ihren Berichtigungen geht vor.
