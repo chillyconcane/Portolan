@@ -685,7 +685,7 @@ checks:
   report: editorial/sprachlektorat-kapitel-05-2026-12-09.md
   note: Sprachlektorat Kapitel 5; b-001 bis b-015 umgesetzt, Nachprüfung nicht unabhängig
   notes: 0
-- id: pr-030
+- id: pr-032
   kind: proofreading
   scope:
   - ch-05-umag-und-novigrad
