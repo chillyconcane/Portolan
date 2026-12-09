@@ -1356,3 +1356,53 @@ checks:
   report: editorial/buchgedaechtnis-band-2-2026-12-09.md
   note: 'Buchgedächtnis-Abgleich Band 2: b-010, b-011 Hinweise (bekannt aus Schlusskorrektur Kapitel 10, #1305)'
   notes: 2
+- id: pr-144
+  kind: analysis:places
+  scope:
+  - book
+  date: '2026-12-09'
+  result: passed_with_notes
+  time: '12:53'
+  commit: 3fd9e8aa4d45b393746f1be05daa97405c605d5a
+  digests:
+    sec-01-01-ueberblick: sha256:ada036262f0f5a8a
+    sec-01-02-porto-buso: sha256:6ffcdfad9af05c1e
+    sec-01-03-grado: sha256:ccb710dc7708f411
+    sec-01-04-kueste-von-grado-bis-punta-sdobba: sha256:6b4a948553804004
+    sec-01-05-punta-sdobba-und-golfo-di-panzano: sha256:d523669ac2487164
+    sec-01-06-monfalcone: sha256:49015415bdeea735
+    sec-02-01-sistiana-bis-barcola: sha256:cfc73be9abb92f20
+    sec-02-02-porto-di-trieste: sha256:13c35e4dc2441fce
+    sec-02-03-baia-di-muggia: sha256:db36846c2281b8f4
+    sec-03-01-koperski-zaliv: sha256:1504fc920ca22655
+    sec-03-02-koper: sha256:07e3c1a71672b865
+    sec-03-03-izola: sha256:f04dacec21f2b3c0
+    sec-03-04-anlaufen-sloweniens: sha256:5ad06fc3a19208f5
+    sec-04-01-piranski-zaliv: sha256:5ea85f31eb807bdd
+    sec-04-02-piran: sha256:d1bb210f55102d70
+    sec-04-03-portoroz: sha256:a5be3b67fb670a24
+    sec-05-01-rt-savudrija: sha256:3cc1375e281472bd
+    sec-05-02-umag: sha256:24430b3f9551919e
+    sec-05-03-luka-dajla: sha256:c148275ce8716066
+    sec-05-04-novigrad: sha256:4b8cb58983769330
+    sec-05-05-luka-mirna: sha256:0ca8217ba607f06f
+    sec-06-01-kueste-von-rt-zub-bis-porec: sha256:8815c600bb753bac
+    sec-06-02-luka-porec: sha256:6adff9fddae32285
+    sec-06-03-kueste-von-porec-bis-zum-limski-kanal: sha256:6bb4c52ef57d1d87
+    sec-07-01-limski-kanal: sha256:4137a9a6b2d3b24b
+    sec-07-02-luka-rovinj: sha256:77ea3e6359f2fc2a
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:62b7871e5bc1c908
+    sec-08-01-brijuni: sha256:2fa31f211f312b97
+    sec-08-02-fazanski-kanal: sha256:a31e26cf16b8d9aa
+    sec-08-03-fazana-und-kueste-bis-rt-barbariga: sha256:62eeae3236f0179c
+    sec-09-01-ueberblick: sha256:05ada83cd4e072d2
+    sec-09-02-ansteuerung: sha256:4c1dc2b054c4775d
+    sec-09-03-hafen: sha256:90106962cc2b6fc6
+    sec-09-04-ankern-und-sperrgebiete: sha256:dab7f4a50579e328
+    sec-10-01-westkueste-istriens-im-ueberblick: sha256:66da20451266fa8d
+    sec-10-02-rt-kamenjak: sha256:dcdf5081d354c0a2
+    sec-10-03-medulinski-zaljev: sha256:d99e3fe5a1390d2e
+    sec-10-04-rt-marlera: sha256:1b300df8d99ffeb4
+  report: editorial/osm-positionsabgleich-band-2-2026-12-09.md
+  note: 'OSM-Positionsabgleich mit aktuellem Text: 73 Orte per Nominatim verglichen, 66 passen (35 nur Fläche/Ortsknoten), 3 Hinweise (Lepanto/Nautec, Mandracchio/Lega Navale, Porto Volme), Plićina Albanež ohne Treffer. Overpass aus der Cloud nicht erreichbar: Seezeichen, Feuer und Untiefen nicht neu abgefragt (Stand 08.12.). Keine Position geändert.'
+  notes: 6

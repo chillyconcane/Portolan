@@ -1,0 +1,822 @@
+date: '2026-12-09'
+scope: 73 Orte mit Position aus story/places.yml; 17 Orte ohne Punktposition nicht abgeglichen
+method:
+- Nominatim-Namenssuche (OSM) im Gebiet 44.7–45.9 N, 13.0–14.1 E, höchstens eine Abfrage je 1,3 s, Kennung Portolan-Hafenhandbuch
+- Entfernung Buchposition zum nächsten gleichnamigen OSM-Objekt (Haversine)
+- Geometrie ausgewählter Objekte per Nominatim-Lookup
+- Overpass (overpass-api.de, overpass.private.coffee, kumi, osm.ch, nchc, fr) aus der Cloud nicht erreichbar bzw. Laufzeitfehler; Seezeichen,
+  Feuer und Untiefen deshalb nicht neu abgefragt, gespeicherte Daten vom 08.12. bleiben Grundlage
+license: © OpenStreetMap-Mitwirkende, ODbL 1.0; https://www.openstreetmap.org/copyright
+results:
+- place_id: pl-grado
+  name: Grado
+  buch:
+    lat: 45.66667
+    lon: 13.38333
+    source: text
+  osm: relation/179148
+  osm_klasse: boundary=administrative
+  abstand_m: 1703
+  status: flaeche
+  bemerkung: Fläche oder Ortsknoten; Buchposition NGA, auf volle Minuten gerundet
+- place_id: pl-porto-buso
+  name: Porto Buso
+  buch:
+    lat: 45.71667
+    lon: 13.25
+    source: text
+  osm: node/564715118
+  osm_klasse: place=locality
+  abstand_m: 185
+  status: flaeche
+  bemerkung: Fläche oder Ortsknoten; Buchposition NGA, auf volle Minuten gerundet
+- place_id: pl-punta-sdobba
+  name: Punta Sdobba
+  buch:
+    lat: 45.71667
+    lon: 13.55
+    source: text
+  osm: way/1041228928
+  osm_klasse: place=square
+  abstand_m: 1378
+  status: flaeche
+  bemerkung: Fläche oder Ortsknoten; Buchposition NGA, auf volle Minuten gerundet
+- place_id: pl-sistiana
+  name: Sistiana
+  buch:
+    lat: 45.76667
+    lon: 13.63333
+    source: text
+  osm: node/297661360
+  osm_klasse: place=town
+  abstand_m: 628
+  status: flaeche
+  bemerkung: Fläche oder Ortsknoten; Buchposition NGA, auf volle Minuten gerundet
+- place_id: pl-izola
+  name: Izola
+  buch:
+    lat: 45.53333
+    lon: 13.65
+    source: text
+  osm: node/29098904
+  osm_klasse: place=town
+  abstand_m: 1033
+  status: flaeche
+  bemerkung: Fläche oder Ortsknoten; Buchposition NGA, auf volle Minuten gerundet
+- place_id: pl-luka-umag
+  name: Luka Umag
+  buch:
+    lat: 45.43333
+    lon: 13.51667
+    source: text
+  osm: relation/16084976
+  osm_klasse: boundary=administrative
+  abstand_m: 461
+  status: flaeche
+  bemerkung: Fläche oder Ortsknoten; Buchposition NGA, auf volle Minuten gerundet
+- place_id: pl-rt-dajla
+  name: Rt Dajla
+  buch:
+    lat: 45.35
+    lon: 13.53333
+    source: text
+  osm: node/50838364
+  osm_klasse: natural=cape
+  abstand_m: 480
+  status: passt
+  bemerkung: Buchposition NGA gerundet
+- place_id: pl-luka-mirna
+  name: Luka Mirna
+  buch:
+    lat: 45.3
+    lon: 13.56667
+    source: text
+  osm: relation/10407788
+  osm_klasse: natural=bay
+  abstand_m: 1480
+  status: flaeche
+  bemerkung: Fläche oder Ortsknoten; Buchposition NGA, auf volle Minuten gerundet
+- place_id: pl-luka-porec
+  name: Luka Poreč
+  buch:
+    lat: 45.23333
+    lon: 13.58333
+    source: text
+  osm: relation/6466255
+  osm_klasse: boundary=administrative
+  abstand_m: 1187
+  status: flaeche
+  bemerkung: Fläche oder Ortsknoten; Buchposition NGA, auf volle Minuten gerundet
+- place_id: pl-limski-kanal
+  name: Limski kanal
+  buch:
+    lat: 45.11667
+    lon: 13.6
+    source: text
+  osm: relation/9438641
+  osm_klasse: natural=bay
+  abstand_m: 4573
+  status: flaeche
+  bemerkung: Fläche oder Ortsknoten; Buchposition NGA, auf volle Minuten gerundet
+- place_id: pl-rt-kamenjak
+  name: Rt Kamenjak
+  buch:
+    lat: 44.76667
+    lon: 13.91667
+    source: text
+  osm: node/5082551322
+  osm_klasse: tourism=attraction
+  abstand_m: 572
+  status: passt
+  bemerkung: Buchposition NGA gerundet
+- place_id: pl-fazanski-kanal
+  name: Fažanski kanal
+  buch:
+    lat: 44.88333
+    lon: 13.8
+    source: text
+  osm: relation/11147335
+  osm_klasse: natural=strait
+  abstand_m: 6496
+  status: flaeche
+  bemerkung: Fläche oder Ortsknoten; Buchposition NGA, auf volle Minuten gerundet
+- place_id: pl-porto-nogaro
+  name: Porto Nogaro
+  buch:
+    lat: 45.81329
+    lon: 13.22294
+    source: estimate
+  osm: node/1019720282
+  osm_klasse: place=village
+  abstand_m: 446
+  status: flaeche
+  bemerkung: Ortsknoten oder Fläche; Punkt vor der Einfahrt oder Küstenpunkt
+- place_id: pl-porto-san-vito
+  name: Porto San Vito
+  buch:
+    lat: 45.6832
+    lon: 13.3757
+    source: estimate
+  osm: way/296076906
+  osm_klasse: leisure=marina
+  abstand_m: 119
+  status: passt
+  bemerkung: OSM-Objekt gleichen Namens; Punkt vor der Einfahrt
+- place_id: pl-lega-navale-italiana-grado
+  name: Lega Navale Italiana (Grado)
+  buch:
+    lat: 45.68353
+    lon: 13.38337
+    source: estimate
+  osm: node/10060920088
+  osm_klasse: office=association
+  abstand_m: 564
+  status: hinweis
+  bemerkung: Gleicher Punkt wie Porto Mandracchio (siehe dort); OSM-Büroknoten liegt 0,6 km südlich im Becken.
+- place_id: pl-darsena-san-marco
+  name: Darsena San Marco
+  buch:
+    lat: 45.6844
+    lon: 13.38499
+    source: estimate
+  osm: node/5691650880
+  osm_klasse: waterway=boatyard
+  abstand_m: 66
+  status: passt
+  bemerkung: OSM-Objekt gleichen Namens; Punkt vor der Einfahrt
+- place_id: pl-porto-mandracchio
+  name: Porto Mandracchio
+  buch:
+    lat: 45.68353
+    lon: 13.38337
+    source: estimate
+  osm: way/296076904
+  osm_klasse: leisure=marina
+  abstand_m: 597
+  status: hinweis
+  bemerkung: Abstand 0,6 km zum OSM-Becken Porto Mandracchio (45.6783 N 13.3850 E); der Buchpunkt liegt am Zufahrtsweg im Norden und ist derselbe
+    wie bei Lega Navale Italiana. Lage der Einfahrt am Kartenbild bestätigen.
+- place_id: pl-marina-di-aquileia
+  name: Marina di Aquileia
+  buch:
+    lat: 45.75749
+    lon: 13.3558
+    source: estimate
+  osm: node/930502737
+  osm_klasse: leisure=marina
+  abstand_m: 167
+  status: passt
+  bemerkung: OSM-Objekt gleichen Namens; Punkt vor der Einfahrt
+- place_id: pl-duino
+  name: Duino
+  buch:
+    lat: 45.77332
+    lon: 13.59769
+    source: estimate
+  osm: node/276436980
+  osm_klasse: place=village
+  abstand_m: 527
+  status: flaeche
+  bemerkung: Ortsknoten oder Fläche; Punkt vor der Einfahrt oder Küstenpunkt
+- place_id: pl-monfalcone
+  name: Monfalcone
+  buch:
+    lat: 45.78333
+    lon: 13.55
+    source: text
+  osm: relation/179271
+  osm_klasse: boundary=administrative
+  abstand_m: 2739
+  status: flaeche
+  bemerkung: Fläche oder Ortsknoten; Buchposition NGA, auf volle Minuten gerundet
+- place_id: pl-marina-hannibal
+  name: Marina Hannibal
+  buch:
+    lat: 45.78519
+    lon: 13.53952
+    source: estimate
+  osm: way/1295716259
+  osm_klasse: leisure=marina
+  abstand_m: 370
+  status: passt
+  bemerkung: OSM-Objekt gleichen Namens; Punkt vor der Einfahrt
+- place_id: pl-marina-lepanto
+  name: Marina Lepanto
+  buch:
+    lat: 45.79436
+    lon: 13.57582
+    source: estimate
+  osm: way/708822084
+  osm_klasse: amenity=parking
+  abstand_m: 1096
+  status: hinweis
+  bemerkung: Abstand 1,1 km zum OSM-Objekt (Parkplatz und Gebäude Marina Lepanto, Via Consiglio d’Europa); der Buchpunkt liegt laut OSM auf einem
+    Pier derselben Straße. Einfahrt der Darsena am Canale Valentinis am Kartenbild bestätigen.
+- place_id: pl-darsena-nautec
+  name: Darsena Nautec
+  buch:
+    lat: 45.79436
+    lon: 13.57582
+    source: estimate
+  osm: null
+  osm_klasse: null
+  abstand_m: null
+  status: kein_treffer
+  bemerkung: Kein OSM-Objekt „Nautec“; Punkt von Marina Lepanto übernommen (gleiche Straße laut 08.12.). Nicht unabhängig bestätigt.
+- place_id: pl-miramare
+  name: Miramare
+  buch:
+    lat: 45.70253
+    lon: 13.71245
+    source: estimate
+  osm: node/574445012
+  osm_klasse: place=village
+  abstand_m: 650
+  status: flaeche
+  bemerkung: Ortsknoten oder Fläche; Punkt vor der Einfahrt oder Küstenpunkt
+- place_id: pl-valle-grignano
+  name: Valle Grignano
+  buch:
+    lat: 45.70759
+    lon: 13.71216
+    source: estimate
+  osm: way/91432538
+  osm_klasse: leisure=marina
+  abstand_m: 152
+  status: passt
+  bemerkung: Porticciolo di Grignano; Punkt vor der Einfahrt
+- place_id: pl-barcola
+  name: Barcola
+  buch:
+    lat: 45.68265
+    lon: 13.74986
+    source: estimate
+  osm: node/302950266
+  osm_klasse: place=suburb
+  abstand_m: 415
+  status: flaeche
+  bemerkung: Ortsknoten oder Fläche; Punkt vor der Einfahrt oder Küstenpunkt
+- place_id: pl-triest
+  name: Triest
+  buch:
+    lat: 45.65
+    lon: 13.76667
+    source: text
+  osm: relation/179180
+  osm_klasse: boundary=administrative
+  abstand_m: 825
+  status: flaeche
+  bemerkung: Gemeindemittelpunkt; Buchposition NGA Pub. 131 gerundet
+- place_id: pl-muggia
+  name: Muggia
+  buch:
+    lat: 45.60752
+    lon: 13.76668
+    source: estimate
+  osm: relation/179258
+  osm_klasse: boundary=administrative
+  abstand_m: 1047
+  status: flaeche
+  bemerkung: Ortsknoten oder Fläche; Punkt vor der Einfahrt oder Küstenpunkt
+- place_id: pl-marina-san-giusto
+  name: Marina San Giusto
+  buch:
+    lat: 45.64949
+    lon: 13.75798
+    source: estimate
+  osm: node/11295771458
+  osm_klasse: leisure=marina
+  abstand_m: 201
+  status: passt
+  bemerkung: OSM-Objekt gleichen Namens; Punkt vor der Einfahrt
+- place_id: pl-bacino-sacchetta
+  name: Bacino Sacchetta
+  buch:
+    lat: 45.65007
+    lon: 13.75574
+    source: estimate
+  osm: way/65667281
+  osm_klasse: leisure=marina
+  abstand_m: 337
+  status: passt
+  bemerkung: OSM-Objekt gleichen Namens; Punkt vor der Einfahrt
+- place_id: pl-porto-san-rocco
+  name: Porto San Rocco
+  buch:
+    lat: 45.61083
+    lon: 13.75228
+    source: estimate
+  osm: way/42327231
+  osm_klasse: leisure=marina
+  abstand_m: 325
+  status: passt
+  bemerkung: OSM-Objekt gleichen Namens; Punkt vor der Einfahrt
+- place_id: pl-koperski-zaliv
+  name: Koprski zaliv
+  buch:
+    lat: 45.55
+    lon: 13.66667
+    source: text
+  osm: node/1640456909
+  osm_klasse: place=town
+  abstand_m: 4974
+  status: flaeche
+  bemerkung: Fläche oder Ortsknoten; Buchposition NGA, auf volle Minuten gerundet
+- place_id: pl-koper
+  name: Koper
+  buch:
+    lat: 45.55
+    lon: 13.73333
+    source: text
+  osm: node/1640456909
+  osm_klasse: place=town
+  abstand_m: 315
+  status: flaeche
+  bemerkung: Fläche oder Ortsknoten; Buchposition NGA, auf volle Minuten gerundet
+- place_id: pl-marina-koper
+  name: Marina Koper
+  buch:
+    lat: 45.55111
+    lon: 13.72589
+    source: estimate
+  osm: node/1448779232
+  osm_klasse: leisure=slipway
+  abstand_m: 149
+  status: passt
+  bemerkung: Treffer ist die Slipanlage der Marina; Marinapolygon way/205988640 (Abfrage 08.12.)
+- place_id: pl-marina-izola
+  name: Marina Izola
+  buch:
+    lat: 45.53683
+    lon: 13.65213
+    source: estimate
+  osm: way/536531514
+  osm_klasse: leisure=marina
+  abstand_m: 204
+  status: passt
+  bemerkung: OSM-Objekt gleichen Namens; Punkt vor der Einfahrt
+- place_id: pl-piranski-zaliv
+  name: Piranski zaliv
+  buch:
+    lat: 45.5
+    lon: 13.56667
+    source: text
+  osm: relation/9975185
+  osm_klasse: natural=bay
+  abstand_m: 898
+  status: flaeche
+  bemerkung: Fläche oder Ortsknoten; Buchposition NGA, auf volle Minuten gerundet
+- place_id: pl-piran
+  name: Piran
+  buch:
+    lat: 45.53333
+    lon: 13.56667
+    source: text
+  osm: node/29098903
+  osm_klasse: place=town
+  abstand_m: 556
+  status: flaeche
+  bemerkung: Fläche oder Ortsknoten; Buchposition NGA, auf volle Minuten gerundet
+- place_id: pl-stadthafen-piran
+  name: Stadthafen Piran
+  buch:
+    lat: 45.52582
+    lon: 13.56649
+    source: estimate
+  osm: node/29098903
+  osm_klasse: place=town
+  abstand_m: 334
+  status: flaeche
+  bemerkung: Ortsknoten Piran; Punkt vor der Hafeneinfahrt
+- place_id: pl-portoroz
+  name: Portorož
+  buch:
+    lat: 45.51202
+    lon: 13.58968
+    source: estimate
+  osm: relation/16522087
+  osm_klasse: boundary=administrative
+  abstand_m: 310
+  status: flaeche
+  bemerkung: Ortsknoten oder Fläche; Punkt vor der Einfahrt oder Küstenpunkt
+- place_id: pl-marina-portoroz
+  name: Marina Portorož
+  buch:
+    lat: 45.50545
+    lon: 13.59319
+    source: estimate
+  osm: node/3708669091
+  osm_klasse: leisure=slipway
+  abstand_m: 289
+  status: passt
+  bemerkung: Treffer ist die Slipanlage; Marinapolygon way/149474482 (Abfrage 08.12.)
+- place_id: pl-rt-gornja-savudrija
+  name: Rt Gornja Savudrija
+  buch:
+    lat: 45.5
+    lon: 13.5
+    source: text
+  osm: node/50849672
+  osm_klasse: natural=cape
+  abstand_m: 401
+  status: passt
+  bemerkung: OSM führt das Kap als Rt Savudrija; Buchposition NGA gerundet
+- place_id: pl-aci-marina-umag
+  name: ACI Marina Umag
+  buch:
+    lat: 45.43597
+    lon: 13.51048
+    source: estimate
+  osm: way/619785648
+  osm_klasse: leisure=marina
+  abstand_m: 535
+  status: passt
+  bemerkung: OSM-Objekt gleichen Namens; Punkt vor der Einfahrt
+- place_id: pl-luka-dajla
+  name: Luka Dajla
+  buch:
+    lat: 45.35807
+    lon: 13.55155
+    source: estimate
+  osm: node/2102026314
+  osm_klasse: natural=bay
+  abstand_m: 0
+  status: passt
+  bemerkung: Uvala Dajla; Buchtpunkt (Ankerlage nicht gesondert bestimmt)
+- place_id: pl-luka-novigrad
+  name: Luka Novigrad
+  buch:
+    lat: 45.31667
+    lon: 13.56667
+    source: text
+  osm: relation/6466286
+  osm_klasse: boundary=administrative
+  abstand_m: 297
+  status: flaeche
+  bemerkung: Fläche oder Ortsknoten; Buchposition NGA, auf volle Minuten gerundet
+- place_id: pl-marina-nautica
+  name: Marina Nautica
+  buch:
+    lat: 45.3189
+    lon: 13.56003
+    source: estimate
+  osm: way/733182286
+  osm_klasse: leisure=marina
+  abstand_m: 227
+  status: passt
+  bemerkung: OSM-Objekt gleichen Namens; Punkt vor der Einfahrt
+- place_id: pl-rt-zub
+  name: Rt Zub
+  buch:
+    lat: 45.3
+    lon: 13.56667
+    source: text
+  osm: node/50839451
+  osm_klasse: natural=cape
+  abstand_m: 238
+  status: passt
+  bemerkung: Buchposition NGA gerundet
+- place_id: pl-marina-porec
+  name: Marina Poreč
+  buch:
+    lat: 45.2286
+    lon: 13.58659
+    source: estimate
+  osm: way/620061295
+  osm_klasse: leisure=marina
+  abstand_m: 808
+  status: erklaert
+  bemerkung: 'Buchpunkt liegt bewusst vor der Hafeneinfahrt zwischen Otok Sv. Nikola und Altstadtspitze; die Marina im Becken liegt 0,8 km östlich
+    (OSM: Pier Obala Matka Laginje am Buchpunkt)'
+- place_id: pl-marina-cervar-porat
+  name: Marina Červar-Porat
+  buch:
+    lat: 45.27721
+    lon: 13.59726
+    source: estimate
+  osm: way/620005679
+  osm_klasse: leisure=marina
+  abstand_m: 173
+  status: passt
+  bemerkung: Marina Červar; Punkt vor der Einfahrt
+- place_id: pl-marina-parentium
+  name: Marina Parentium
+  buch:
+    lat: 45.20593
+    lon: 13.589
+    source: estimate
+  osm: way/985144286
+  osm_klasse: leisure=marina
+  abstand_m: 159
+  status: passt
+  bemerkung: OSM-Objekt gleichen Namens; Punkt vor der Einfahrt
+- place_id: pl-zelena-laguna
+  name: Zelena laguna
+  buch:
+    lat: 45.20095
+    lon: 13.58645
+    source: estimate
+  osm: node/2102210814
+  osm_klasse: natural=bay
+  abstand_m: 1
+  status: flaeche
+  bemerkung: Ortsknoten oder Fläche; Punkt vor der Einfahrt oder Küstenpunkt
+- place_id: pl-marina-funtana
+  name: Marina Funtana
+  buch:
+    lat: 45.17856
+    lon: 13.59792
+    source: estimate
+  osm: node/10280266203
+  osm_klasse: leisure=marina
+  abstand_m: 90
+  status: passt
+  bemerkung: OSM-Objekt gleichen Namens; Punkt vor der Einfahrt
+- place_id: pl-marina-vrsar
+  name: Marina Vrsar
+  buch:
+    lat: 45.1498
+    lon: 13.5974
+    source: estimate
+  osm: way/169121888
+  osm_klasse: leisure=marina
+  abstand_m: 196
+  status: passt
+  bemerkung: OSM-Objekt gleichen Namens; Punkt vor der Einfahrt
+- place_id: pl-vrsar
+  name: Vrsar
+  buch:
+    lat: 45.14943
+    lon: 13.59845
+    source: estimate
+  osm: relation/6449310
+  osm_klasse: boundary=administrative
+  abstand_m: 621
+  status: flaeche
+  bemerkung: Ortsknoten oder Fläche; Punkt vor der Einfahrt oder Küstenpunkt
+- place_id: pl-rovinj
+  name: Rovinj
+  buch:
+    lat: 45.08333
+    lon: 13.63333
+    source: text
+  osm: relation/15977741
+  osm_klasse: boundary=administrative
+  abstand_m: 115
+  status: flaeche
+  bemerkung: Fläche oder Ortsknoten; Buchposition NGA, auf volle Minuten gerundet
+- place_id: pl-aci-marina-rovinj
+  name: ACI Marina Rovinj
+  buch:
+    lat: 45.07715
+    lon: 13.63316
+    source: estimate
+  osm: way/619829525
+  osm_klasse: leisure=marina
+  abstand_m: 190
+  status: passt
+  bemerkung: OSM-Objekt gleichen Namens; Punkt vor der Einfahrt
+- place_id: pl-stadthafen-rovinj
+  name: Stadthafen Rovinj
+  buch:
+    lat: 45.07894
+    lon: 13.63289
+    source: estimate
+  osm: relation/15977741
+  osm_klasse: boundary=administrative
+  abstand_m: 421
+  status: flaeche
+  bemerkung: Gemeindemittelpunkt; Punkt vor der Hafeneinfahrt
+- place_id: pl-rt-korente
+  name: Rt Korente
+  buch:
+    lat: 45.06667
+    lon: 13.63333
+    source: text
+  osm: node/1159873342
+  osm_klasse: natural=cape
+  abstand_m: 512
+  status: passt
+  bemerkung: OSM führt das Kap als Rt Kurent; Buchposition NGA gerundet
+- place_id: pl-rt-barbariga
+  name: Rt Barbariga
+  buch:
+    lat: 44.98582
+    lon: 13.73537
+    source: estimate
+  osm: node/2166764042
+  osm_klasse: natural=cape
+  abstand_m: 0
+  status: passt
+  bemerkung: OSM-Objekt gleichen Namens; Punkt vor der Einfahrt
+- place_id: pl-brijuni
+  name: Brijuni
+  buch:
+    lat: 44.91667
+    lon: 13.75
+    source: text
+  osm: way/436146145
+  osm_klasse: boundary=national_park
+  abstand_m: 393
+  status: flaeche
+  bemerkung: Fläche oder Ortsknoten; Buchposition NGA, auf volle Minuten gerundet
+- place_id: pl-hafen-von-veli-brijun
+  name: Hafen von Veli Brijun
+  buch:
+    lat: 44.919
+    lon: 13.77083
+    source: estimate
+  osm: relation/11147334
+  osm_klasse: place=island
+  abstand_m: 1280
+  status: flaeche
+  bemerkung: Insel Veliki Brijun als Fläche; Hafen nicht als eigenes Objekt gefunden
+- place_id: pl-luka-fazana
+  name: Luka Fažana
+  buch:
+    lat: 44.92711
+    lon: 13.80121
+    source: estimate
+  osm: relation/2277600
+  osm_klasse: boundary=administrative
+  abstand_m: 305
+  status: flaeche
+  bemerkung: Ortsknoten oder Fläche; Punkt vor der Einfahrt oder Küstenpunkt
+- place_id: pl-luka-pula
+  name: Luka Pula
+  buch:
+    lat: 44.88333
+    lon: 13.8
+    source: text
+  osm: relation/2259875
+  osm_klasse: boundary=administrative
+  abstand_m: 3872
+  status: flaeche
+  bemerkung: Fläche oder Ortsknoten; Buchposition NGA, auf volle Minuten gerundet
+- place_id: pl-aci-marina-pula
+  name: ACI Marina Pula
+  buch:
+    lat: 44.87375
+    lon: 13.84462
+    source: estimate
+  osm: way/619774576
+  osm_klasse: leisure=marina
+  abstand_m: 83
+  status: passt
+  bemerkung: OSM-Objekt gleichen Namens; Punkt vor der Einfahrt
+- place_id: pl-marina-polesana
+  name: Marina Polesana
+  buch:
+    lat: 44.87697
+    lon: 13.82321
+    source: estimate
+  osm: node/12409171546
+  osm_klasse: leisure=marina
+  abstand_m: 136
+  status: passt
+  bemerkung: OSM-Objekt gleichen Namens; Punkt vor der Einfahrt
+- place_id: pl-marina-veruda
+  name: Marina Veruda
+  buch:
+    lat: 44.83905
+    lon: 13.84121
+    source: estimate
+  osm: node/431088510
+  osm_klasse: leisure=marina
+  abstand_m: 112
+  status: passt
+  bemerkung: OSM-Objekt gleichen Namens; Punkt vor der Einfahrt
+- place_id: pl-bucht-veruda
+  name: Bucht Veruda
+  buch:
+    lat: 44.83841
+    lon: 13.83915
+    source: estimate
+  osm: node/6899755300
+  osm_klasse: natural=bay
+  abstand_m: 656
+  status: flaeche
+  bemerkung: Treffer Uvala Sveti Ivan (Veruda); Buchgebiet
+- place_id: pl-uvala-kanalic
+  name: Uvala Kanalić
+  buch:
+    lat: 44.82953
+    lon: 13.86052
+    source: estimate
+  osm: node/6899746030
+  osm_klasse: natural=bay
+  abstand_m: 1
+  status: flaeche
+  bemerkung: Ortsknoten oder Fläche; Punkt vor der Einfahrt oder Küstenpunkt
+- place_id: pl-hrid-porer
+  name: Hrid Porer
+  buch:
+    lat: 44.75797
+    lon: 13.89079
+    source: estimate
+  osm: way/308316569
+  osm_klasse: man_made=lighthouse
+  abstand_m: 1
+  status: passt
+  bemerkung: OSM-Objekt gleichen Namens; Punkt vor der Einfahrt
+- place_id: pl-plicina-albanez
+  name: Plićina Albanež
+  buch:
+    lat: 44.73482
+    lon: 13.90265
+    source: estimate
+  osm: null
+  osm_klasse: null
+  abstand_m: null
+  status: kein_treffer
+  bemerkung: Namenssuche ohne Treffer; Seezeichendaten (Overpass) aus der Cloud nicht erreichbar, daher kein Abgleich mit dem OSM-Feuer. Offen.
+- place_id: pl-rt-marlera
+  name: Rt Marlera
+  buch:
+    lat: 44.8
+    lon: 14.0
+    source: text
+  osm: node/2606608246
+  osm_klasse: natural=cape
+  abstand_m: 648
+  status: passt
+  bemerkung: Buchposition NGA gerundet
+- place_id: pl-aci-marina-pomer
+  name: ACI Marina Pomer
+  buch:
+    lat: 44.82179
+    lon: 13.90464
+    source: estimate
+  osm: way/619831605
+  osm_klasse: leisure=marina
+  abstand_m: 177
+  status: passt
+  bemerkung: OSM-Objekt gleichen Namens; Punkt vor der Einfahrt
+- place_id: pl-marina-porto-volme
+  name: Marina Porto Volme
+  buch:
+    lat: 44.8198
+    lon: 13.87041
+    source: estimate
+  osm: null
+  osm_klasse: null
+  abstand_m: null
+  status: kein_treffer
+  bemerkung: Kein OSM-Objekt mit diesem Namen gefunden; nächste Namen Uvala Paltana (199 m) und Weiler Volme (476 m). Zuordnung nicht bestätigt.
+- place_id: pl-medulin
+  name: Medulin
+  buch:
+    lat: 44.82179
+    lon: 13.93671
+    source: estimate
+  osm: relation/2277603
+  osm_klasse: boundary=administrative
+  abstand_m: 1
+  status: flaeche
+  bemerkung: Ortsknoten oder Fläche; Punkt vor der Einfahrt oder Küstenpunkt
+zusammenfassung:
+  flaeche: 35
+  passt: 31
+  hinweis: 3
+  kein_treffer: 3
+  erklaert: 1
