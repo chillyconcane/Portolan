@@ -73,7 +73,7 @@ befunde:
   frage: Lageplan belassen?
   status: offen
 - id: b-010
-  abschnitt: ch-06-porec
+  abschnitt: book
   art: aufbau
   schweregrad: gering
   befund: 'README und Abschnittsköpfe: Ziel und Kurzbeschreibung wortgleich; README nennt alte Verteilung.'
