@@ -89,117 +89,151 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-zum-gebrauch-des-buchs
+    public: true
     title: Zum Gebrauch des Buchs
     path: chapters/01-zum-gebrauch-des-buchs
     status: ready_for_approval
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md
     - id: sec-01-02-grundlage-und-stand
+      public: false
       title: Grundlage und Stand
       path: chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md
     - id: sec-01-03-einheiten-und-richtungen
+      public: false
       title: Einheiten und Richtungen
       path: chapters/01-zum-gebrauch-des-buchs/sections/03-einheiten-und-richtungen.md
     - id: sec-01-04-ortsnamen
+      public: false
       title: Ortsnamen
       path: chapters/01-zum-gebrauch-des-buchs/sections/04-ortsnamen.md
     - id: sec-01-05-was-das-buch-nicht-beschreibt
+      public: false
       title: Was das Buch nicht beschreibt
       path: chapters/01-zum-gebrauch-des-buchs/sections/05-was-das-buch-nicht-beschreibt.md
     - id: sec-01-06-nicht-zur-navigation
+      public: false
       title: Nicht zur Navigation
       path: chapters/01-zum-gebrauch-des-buchs/sections/06-nicht-zur-navigation.md
   - id: ch-02-wind-und-wetter-auf-den-balearen
+    public: true
     title: Wind und Wetter auf den Balearen
     path: chapters/02-wind-und-wetter-auf-den-balearen
     status: ready_for_approval
     sections:
     - id: sec-02-01-sommer
+      public: false
       title: Sommer
       path: chapters/02-wind-und-wetter-auf-den-balearen/sections/01-sommer.md
     - id: sec-02-02-winter
+      public: false
       title: Winter
       path: chapters/02-wind-und-wetter-auf-den-balearen/sections/02-winter.md
     - id: sec-02-03-oertliche-besonderheiten
+      public: false
       title: Örtliche Besonderheiten
       path: chapters/02-wind-und-wetter-auf-den-balearen/sections/03-oertliche-besonderheiten.md
     - id: sec-02-04-gewitter-und-herbst
+      public: false
       title: Gewitter und Herbst
       path: chapters/02-wind-und-wetter-auf-den-balearen/sections/04-gewitter-und-herbst.md
   - id: ch-03-stroemung-und-seegang
+    public: true
     title: Strömung und Seegang
     path: chapters/03-stroemung-und-seegang
     status: ready_for_approval
     sections:
     - id: sec-03-01-stroemung
+      public: false
       title: Strömung
       path: chapters/03-stroemung-und-seegang/sections/01-stroemung.md
     - id: sec-03-02-gezeiten-und-wasserstand
+      public: false
       title: Gezeiten und Wasserstand
       path: chapters/03-stroemung-und-seegang/sections/02-gezeiten-und-wasserstand.md
     - id: sec-03-03-seegang
+      public: false
       title: Seegang
       path: chapters/03-stroemung-und-seegang/sections/03-seegang.md
   - id: ch-04-betonnung-karten-wetterberichte-und-funk
+    public: true
     title: Betonnung, Karten, Wetterberichte und Funk
     path: chapters/04-betonnung-karten-wetterberichte-und-funk
     status: review
     sections:
     - id: sec-04-01-betonnung
+      public: false
       title: Betonnung
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md
     - id: sec-04-02-wichtige-leuchtfeuer
+      public: false
       title: Wichtige Leuchtfeuer
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-wichtige-leuchtfeuer.md
     - id: sec-04-03-seekarten-und-bekanntmachungen
+      public: false
       title: Seekarten und Bekanntmachungen
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/03-seekarten-und-bekanntmachungen.md
     - id: sec-04-04-wetterberichte
+      public: false
       title: Wetterberichte
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-wetterberichte.md
     - id: sec-04-05-funk-und-seenotrettung
+      public: false
       title: Funk und Seenotrettung
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/05-funk-und-seenotrettung.md
   - id: ch-05-formalitaeten-in-spanien
+    public: true
     title: Formalitäten in Spanien
     path: chapters/05-formalitaeten-in-spanien
     status: review
     sections:
     - id: sec-05-01-einreise-und-papiere
+      public: false
       title: Einreise und Papiere
       path: chapters/05-formalitaeten-in-spanien/sections/01-einreise-und-papiere.md
     - id: sec-05-02-versicherung
+      public: false
       title: Versicherung
       path: chapters/05-formalitaeten-in-spanien/sections/02-versicherung.md
     - id: sec-05-03-steuern-und-abgaben
+      public: false
       title: Steuern und Abgaben
       path: chapters/05-formalitaeten-in-spanien/sections/03-steuern-und-abgaben.md
     - id: sec-05-04-ankern-und-bojenfelder
+      public: false
       title: Ankern und Bojenfelder
       path: chapters/05-formalitaeten-in-spanien/sections/04-ankern-und-bojenfelder.md
     - id: sec-05-05-charter
+      public: false
       title: Charter
       path: chapters/05-formalitaeten-in-spanien/sections/05-charter.md
   - id: ch-06-sperr-und-schutzgebiete
+    public: true
     title: Sperr- und Schutzgebiete
     path: chapters/06-sperr-und-schutzgebiete
     status: ready_for_approval
     sections:
     - id: sec-06-01-seegraswiesen
+      public: false
       title: Seegraswiesen
       path: chapters/06-sperr-und-schutzgebiete/sections/01-seegraswiesen.md
     - id: sec-06-02-bojenfelder
+      public: false
       title: Bojenfelder
       path: chapters/06-sperr-und-schutzgebiete/sections/02-bojenfelder.md
     - id: sec-06-03-nationalpark-cabrera
+      public: false
       title: Nationalpark Cabrera
       path: chapters/06-sperr-und-schutzgebiete/sections/03-nationalpark-cabrera.md
     - id: sec-06-04-meeresschutzgebiete
+      public: false
       title: Meeresschutzgebiete
       path: chapters/06-sperr-und-schutzgebiete/sections/04-meeresschutzgebiete.md
     - id: sec-06-05-militaerische-uebungsgebiete-und-kabel
+      public: false
       title: Militärische Übungsgebiete und Kabel
       path: chapters/06-sperr-und-schutzgebiete/sections/05-militaerische-uebungsgebiete-und-kabel.md
 public:
