@@ -92,3 +92,37 @@ Kapitel 1 insgesamt: **nicht bestanden**, solange S-01 bis S-04 offen sind; 1.3 
 ## Korrekturen
 
 Keine beauftragt, keine ausgeführt. Dieser Bericht ändert keinen Text, keinen Status und keine Freigabe.
+
+## Korrekturschleife und Wiederholung (09.12.2026)
+
+**Auftrag:** Peter hat am 09.12.2026 das Umsetzen der Befunde, das Öffnen der betroffenen Abschnitte und das Schließen nach bestandener Prüfung freigegeben.
+**Bearbeitete Fassung:** Commit `eee02fff62aecb3d0de7c27257a2c094ca85a2ae` (1.1, 1.2, 1.4, 1.5, 1.6, Kapitel-README, `ghostwriter.yml`, `story/places.yml`, `research/ortsverknuepfungen-2026-12-07.yml`). 1.3 unverändert.
+
+| Befund | Umsetzung |
+|---|---|
+| S-01 | Bestätigter Ausgangstext „Positionsangaben dienen der räumlichen Zuordnung …“ wörtlich in 1.1; der eigene Absatz auf WGS84-Bezug, Tiefen und Skizzen gekürzt. |
+| S-02 | Duino ans Ende von 1.6 verschoben; 1.6 heißt jetzt „Monfalcone und Duino“ (Kopf, `ghostwriter.yml`, Kapitel-README; Kennung und Dateiname unverändert). Ortsregister und Unterabschnittszuordnung für `pl-duino` nachgezogen. |
+| S-03 | Leitung Duino–Triest als `#### Leitung zwischen Duino und Triest` unter Duino; unter Monfalcone nur noch die Leitung aus dem Golfo di Panzano. Verweis in 2.2 („(1.6)“) bleibt richtig, 2.2 unverändert. |
+| S-04 | `#### Hafenbehörde` unter Monfalcone, als Satz statt Liste; Eintrag in der Unterabschnittszuordnung entfernt. |
+| S-05 | Marinas als Fließtext; Vorbehalt direkt nach den Marinas und ausdrücklich auf alle drei bezogen. |
+| S-06 | „Golfo di Panzano“ grenzt das Fahrtgebiet ab und nennt seine Häfen mit Verweis auf 1.6; Überschrift bleibt, weil das Ortsregister darauf verweist. |
+| S-07 | In 1.4 beginnt der Abschnitt jetzt mit der Untiefenwarnung; die Landmarken stehen danach zur Orientierung. Verschieben nach 1.3 unterbleibt, solange 1.3 blockiert ist. |
+| S-08 | Ein Satz zur Rolle für Yachten (ohne Ortskenntnis weder Anlaufziel noch Ausweichroute, Liegeplätze nicht belegt), ersetzt den bisherigen Schlusssatz; Kurzbeschreibung angepasst. |
+| S-09 | Duino nennt offen, dass Angaben zu Tiefen und Gastliegeplätzen nicht vorliegen. |
+| S-10 | Band 1 „Das Revier im Überblick“ beim Titel genannt; „Redaktionsstand: Dezember 2026“ nach Muster; ein Satz zum Kapitelgebiet. Der Kvarner-Band hat dieselbe Abweichung beim Vermerk (nicht Teil dieses Auftrags). |
+| S-11 | Eigene Funktionsziele für 1.1, 1.2, 1.4, 1.5, 1.6 und das Kapitel; Kurzbeschreibungen an den Inhalt angepasst. |
+
+Keine neuen Sachangaben: Alle Zahlen, Positionen und Regeln stammen aus der bisherigen Fassung; neu sind nur Einordnungen und offen benannte Lücken.
+
+**Wiederholung des Strukturlektorats** an der bearbeiteten Fassung, vollständig für 1.1, 1.2, 1.4, 1.5, 1.6 und das Kapitel-README. Das Kapitel folgt jetzt durchgehend der Küste von West nach Ost (Porto Buso, Grado, Küste bis Punta Sdobba, Punta Sdobba, Golfo di Panzano, Monfalcone, Duino) und schließt bei Duino an Sistiana in 2.1 an. Orte stehen als `###`, Themen am Ort als `####`. Leitungs- und Ankerverbote stehen am jeweiligen Ort. Kein offener Befund.
+
+Grenze: Die Wiederholung hat derselbe Bearbeiter gemacht, der die Befunde behoben hat; ein unabhängiger Blick bleibt beim Sprachlektorat möglich.
+
+| Abschnitt | Ergebnis |
+|---|---|
+| 1.1 Überblick | **bestanden** |
+| 1.2 Porto Buso | **bestanden** |
+| 1.3 Grado | nicht geprüft (INITIAL blockiert) |
+| 1.4 Küste von Grado bis Punta Sdobba | **bestanden** |
+| 1.5 Punta Sdobba und Golfo di Panzano | **bestanden** |
+| 1.6 Monfalcone und Duino | **bestanden** |

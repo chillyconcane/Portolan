@@ -1,0 +1,6 @@
+bericht: editorial/schlusskorrektur-kapitel-05-2026-12-09.md
+befunde:
+- {id: b-001, abschnitt: sec-05-02-umag, art: sprache, schweregrad: gering, befund: 'einzige "Wer"-Anrede im Kapitel', alt: 'Wer von Norden kommt, muss die Untiefe Plićina Paklena nördlich der Hafeneinfahrt meiden.', neu: 'Von Norden kommend ist die Untiefe Plićina Paklena nördlich der Hafeneinfahrt zu meiden.', status: erledigt}
+- {id: b-002, abschnitt: sec-05-04-novigrad, art: satzbau, schweregrad: gering, befund: 'einziges "man", Warnung wirkt wie Beschreibung', alt: 'ohne Ortskenntnis läuft man bei Tag und nach aktueller Seekarte ein.', neu: 'ohne Ortskenntnis nur bei Tag und nach aktueller Seekarte einlaufen.', status: erledigt}
+- {id: b-003, abschnitt: sec-05-01-rt-savudrija, art: fakt, schweregrad: gering, befund: 'Schreibung "Plič Zanestra" gegenüber "Plićina" in 5.2 und 5.5, nur in 5.1 belegt', frage: 'Schreibweise gegen Karte oder Pub. 113 prüfen (Faktenpunkt #1305)', status: offen}
+- {id: b-004, abschnitt: sec-05-04-novigrad, art: fakt, schweregrad: gering, befund: '"Strom und Wasser an allen Plätzen" in den Recherchenotizen nicht belegt', frage: 'Betreiberseite prüfen oder Angabe streichen (Faktenpunkt #1305)', status: offen}
