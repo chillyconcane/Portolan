@@ -2634,3 +2634,24 @@ entries:
   by: chat
   commit: 6c846cf1810c72549e8147aab7d695fd309b5c89
   note: content_sha256=c9a75891518e1761761a53cd5afdd26dfbc60771835a75134cd67f0cb691934b
+- kind: section
+  action: revoked
+  id: sec-04-01-piranski-zaliv
+  at: '2026-12-09T10:56:24+00:00'
+  by: chat
+  commit: b3e9cf47eb80d820736758f87b361fa2821fd87e
+  note: 'Sprachlektorat Kapitel 4 umsetzen (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
+- kind: section
+  action: revoked
+  id: sec-04-02-piran
+  at: '2026-12-09T10:56:24+00:00'
+  by: chat
+  commit: b3e9cf47eb80d820736758f87b361fa2821fd87e
+  note: 'Sprachlektorat Kapitel 4 umsetzen (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
+- kind: section
+  action: revoked
+  id: sec-04-03-portoroz
+  at: '2026-12-09T10:56:24+00:00'
+  by: chat
+  commit: b3e9cf47eb80d820736758f87b361fa2821fd87e
+  note: 'Sprachlektorat Kapitel 4 umsetzen (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
