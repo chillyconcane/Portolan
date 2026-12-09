@@ -4731,15 +4731,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-08T20:43:15+01:00",
-      "last_commit": "Merge pull request #1303 from chillyconcane/claude/project-thread-nq1pnd",
+      "updated_at": "2026-12-09T17:54:24+01:00",
+      "last_commit": "Merge pull request #1851 from chillyconcane/claude/project-thread-ui9cj9",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
