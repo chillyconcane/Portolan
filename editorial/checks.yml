@@ -871,6 +871,26 @@ checks:
   report: editorial/sprachlektorat-kapitel-1-2026-12-09.md
   note: Wiederholung nach Umsetzung, Kapitel 1 ohne 1.3
   notes: 2
+- id: pr-112
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-porto-buso
+  - sec-01-04-kueste-von-grado-bis-punta-sdobba
+  - sec-01-05-punta-sdobba-und-golfo-di-panzano
+  - sec-01-06-monfalcone
+  date: '2026-12-09'
+  result: passed_with_notes
+  time: '11:22'
+  commit: de505b99206e943528789189fe4ec843324700c5
+  digests:
+    sec-01-01-ueberblick: sha256:ada036262f0f5a8a
+    sec-01-02-porto-buso: sha256:6ffcdfad9af05c1e
+    sec-01-04-kueste-von-grado-bis-punta-sdobba: sha256:6b4a948553804004
+    sec-01-05-punta-sdobba-und-golfo-di-panzano: sha256:d523669ac2487164
+    sec-01-06-monfalcone: sha256:49015415bdeea735
+  report: editorial/schlusskorrektur-kapitel-1-2026-12-09.md
+  note: Schlusskorrektur Kapitel 1 ohne 1.3
 - id: pr-081
   kind: structure
   scope:
@@ -886,6 +906,21 @@ checks:
   report: editorial/kapitel-08-strukturlektorat-2026-12-09.md
   note: 'Strukturlektorat Kapitel 8 (8.1, 8.3); 8.2 ausgenommen (INITIAL #1305 b-007)'
   notes: 11
+- id: pr-082
+  kind: structure
+  scope:
+  - sec-08-01-brijuni
+  - sec-08-03-fazana-und-kueste-bis-rt-barbariga
+  date: '2026-12-09'
+  result: passed
+  time: '11:19'
+  commit: 5cbce527c27d9b7b2503d7968704b0de00199564
+  digests:
+    sec-08-01-brijuni: sha256:a6afb43c902242b4
+    sec-08-03-fazana-und-kueste-bis-rt-barbariga: sha256:54d1709546e6a169
+  report: editorial/kapitel-08-strukturlektorat-2026-12-09.md
+  note: Strukturlektorat Kapitel 8, Wiederholung nach Umsetzung; offen nur Bildhinweis b-011; 8.2 ausgenommen
+  notes: 1
 - id: pr-060
   kind: structure
   scope:
@@ -966,6 +1001,35 @@ checks:
   report: editorial/kapitel-09-strukturlektorat-2026-12-09-nachpruefung.md
   note: Wiederholung nach Umsetzung; 9.4 nicht geprüft (INITIAL blockiert).
   notes: 1
+- id: pr-071
+  kind: structure
+  scope:
+  - sec-07-02-luka-rovinj
+  - sec-07-03-rt-korente-bis-rt-barbariga
+  date: '2026-12-09'
+  result: failed
+  time: '11:15'
+  commit: e02a24be4d31117caf96dcf119c8b8e9e134df44
+  digests:
+    sec-07-02-luka-rovinj: sha256:4f98048f97b1dc98
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:5635a66c91ed68d9
+  report: editorial/strukturlektorat-kapitel-07-2026-12-09.md
+  notes: 10
+- id: pr-072
+  kind: structure
+  scope:
+  - sec-07-02-luka-rovinj
+  - sec-07-03-rt-korente-bis-rt-barbariga
+  date: '2026-12-09'
+  result: passed
+  time: '11:19'
+  commit: b1541e66243c1787423cb9e93c87450b8eb6faab
+  digests:
+    sec-07-02-luka-rovinj: sha256:2523cba092372f68
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:2840577b55ac473f
+  report: editorial/strukturlektorat-kapitel-07-2026-12-09.md
+  note: Wiederholung nach Umsetzung; kein neuer Strukturbefund.
+  notes: 0
 - id: pr-123
   kind: language
   scope:
