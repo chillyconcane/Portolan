@@ -81,80 +81,101 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-hydra
+    public: true
     title: Hydra
     path: chapters/01-hydra
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: 'Hydra: enger Hafen und tiefe Außenbucht'
       path: chapters/01-hydra/sections/01-ueberblick.md
     - id: sec-01-02-dokos-und-die-suedwestlichen-passagen
+      public: false
       title: Dokos und die südwestlichen Passagen
       path: chapters/01-hydra/sections/02-dokos-und-die-suedwestlichen-passagen.md
   - id: ch-02-poros
+    public: true
     title: Poros
     path: chapters/02-poros
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: 'Poros: zwei verschiedene Zugänge'
       path: chapters/02-poros/sections/01-ueberblick.md
     - id: sec-02-02-liegeraeume-und-beschraenkungen
+      public: false
       title: Liegeräume und Beschränkungen
       path: chapters/02-poros/sections/02-liegeraeume-und-beschraenkungen.md
   - id: ch-03-methana-und-epidavros
+    public: true
     title: Methana und Epidavros
     path: chapters/03-methana-und-epidavros
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Methana
       path: chapters/03-methana-und-epidavros/sections/01-ueberblick.md
     - id: sec-03-02-epidavros-und-die-gebirgige-westkueste
+      public: false
       title: Epidavros und die gebirgige Westküste
       path: chapters/03-methana-und-epidavros/sections/02-epidavros-und-die-gebirgige-westkueste.md
   - id: ch-04-aegina-und-angistri
+    public: true
     title: Ägina und Angistri
     path: chapters/04-aegina-und-angistri
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: 'Ägina: Stadt, Marathonas und Agia Marina'
       path: chapters/04-aegina-und-angistri/sections/01-ueberblick.md
     - id: sec-04-02-angistri-moni-und-die-engen
+      public: false
       title: Angistri, Moni und die Engen
       path: chapters/04-aegina-und-angistri/sections/02-angistri-moni-und-die-engen.md
   - id: ch-05-piraeus
+    public: true
     title: Piräus
     path: chapters/05-piraeus
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: 'Piräus: Handels- und Fährhafen'
       path: chapters/05-piraeus/sections/01-ueberblick.md
     - id: sec-05-02-psittalia-und-verkehrsdichte
+      public: false
       title: Psittalia und Verkehrsdichte
       path: chapters/05-piraeus/sections/02-psittalia-und-verkehrsdichte.md
   - id: ch-06-die-kueste-von-athen-bis-kap-sounion
+    public: true
     title: Die Küste von Athen bis Kap Sounion
     path: chapters/06-die-kueste-von-athen-bis-kap-sounion
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
+      public: false
       title: Sounion und Legrena
       path: chapters/06-die-kueste-von-athen-bis-kap-sounion/sections/01-ueberblick.md
     - id: sec-06-02-anavyssos-bis-faliro
+      public: false
       title: Anavyssos bis Faliro
       path: chapters/06-die-kueste-von-athen-bis-kap-sounion/sections/02-anavyssos-bis-faliro.md
   - id: ch-07-salamis-und-der-golf-von-elefsina
+    public: true
     title: Salamis und der Golf von Elefsina
     path: chapters/07-salamis-und-der-golf-von-elefsina
     status: in_progress
     sections:
     - id: sec-07-01-ueberblick
+      public: false
       title: Salamis und der östliche Zugang nach Elefsina
       path: chapters/07-salamis-und-der-golf-von-elefsina/sections/01-ueberblick.md
     - id: sec-07-02-westlicher-zugang-und-innerer-golf
+      public: false
       title: Westlicher Zugang und innerer Golf
       path: chapters/07-salamis-und-der-golf-von-elefsina/sections/02-westlicher-zugang-und-innerer-golf.md
 public:
