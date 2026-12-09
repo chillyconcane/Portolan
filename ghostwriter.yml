@@ -81,69 +81,87 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-dellys-und-azeffoun
+    public: true
     title: Dellys und Azeffoun
     path: chapters/01-dellys-und-azeffoun
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Dellys und der geregelte Küstenzugang
       path: chapters/01-dellys-und-azeffoun/sections/01-ueberblick.md
     - id: sec-01-02-azeffoun-und-die-felsige-kueste
+      public: false
       title: Azeffoun und die felsige Küste
       path: chapters/01-dellys-und-azeffoun/sections/02-azeffoun-und-die-felsige-kueste.md
   - id: ch-02-bejaia
+    public: true
     title: Béjaïa
     path: chapters/02-bejaia
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Cap Carbon und der Golf
       path: chapters/02-bejaia/sections/01-ueberblick.md
     - id: sec-02-02-bejaia-reede-hafen-und-schwell
+      public: false
       title: 'Béjaïa: Reede, Hafen und Schwell'
       path: chapters/02-bejaia/sections/02-bejaia-reede-hafen-und-schwell.md
   - id: ch-03-jijel-und-djen-djen
+    public: true
     title: Jijel und Djen Djen
     path: chapters/03-jijel-und-djen-djen
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Jijel
       path: chapters/03-jijel-und-djen-djen/sections/01-ueberblick.md
     - id: sec-03-02-djen-djen
+      public: false
       title: Djen Djen
       path: chapters/03-jijel-und-djen-djen/sections/02-djen-djen.md
   - id: ch-04-collo-und-skikda
+    public: true
     title: Collo und Skikda
     path: chapters/04-collo-und-skikda
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Bougaroun und Collo
       path: chapters/04-collo-und-skikda/sections/01-ueberblick.md
     - id: sec-04-02-skikda-und-port-methanier
+      public: false
       title: Skikda und Port Méthanier
       path: chapters/04-collo-und-skikda/sections/02-skikda-und-port-methanier.md
   - id: ch-05-annaba
+    public: true
     title: Annaba
     path: chapters/05-annaba
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Golf von Annaba
       path: chapters/05-annaba/sections/01-ueberblick.md
     - id: sec-05-02-hafen-und-datierte-tiefen
+      public: false
       title: Hafen und datierte Tiefen
       path: chapters/05-annaba/sections/02-hafen-und-datierte-tiefen.md
   - id: ch-06-el-kala
+    public: true
     title: El Kala
     path: chapters/06-el-kala
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
+      public: false
       title: El Kala und die westliche Reede
       path: chapters/06-el-kala/sections/01-ueberblick.md
     - id: sec-06-02-bis-zur-grenze
+      public: false
       title: Bis zur Grenze
       path: chapters/06-el-kala/sections/02-bis-zur-grenze.md
 public:
