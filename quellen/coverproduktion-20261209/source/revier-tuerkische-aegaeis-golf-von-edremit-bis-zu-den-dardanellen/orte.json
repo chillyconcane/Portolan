@@ -1,0 +1,81 @@
+{
+  "license": "ODbL-1.0",
+  "places": [
+    {
+      "label": "Altınoluk",
+      "osm": {
+        "type": "node",
+        "id": 1483521177,
+        "lat": 39.5795149,
+        "lon": 26.7377619,
+        "tags": {
+          "name": "Altınoluk",
+          "place": "village",
+          "wikidata": "Q3233272"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Assos",
+      "osm": {
+        "type": "way",
+        "id": 249314418,
+        "lat": 39.4889415,
+        "lon": 26.3361336,
+        "tags": {
+          "name": "Assos",
+          "category": "tourism",
+          "type": "attraction"
+        }
+      },
+      "source": "Nominatim (OSM-Objekt, Mittelpunkt), Abruf 2026-12-09"
+    },
+    {
+      "label": "Bozcaada",
+      "osm": {
+        "type": "node",
+        "id": 7446867755,
+        "lat": 39.8347344,
+        "lon": 26.0701917,
+        "tags": {
+          "name": "Bozcaada",
+          "place": "town",
+          "wikidata": "Q10259759"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Gökçeada",
+      "osm": {
+        "type": "node",
+        "id": 1256499266,
+        "lat": 40.2003874,
+        "lon": 25.9084625,
+        "tags": {
+          "name": "Gökçeada",
+          "name:en": "Gökçeada",
+          "place": "town",
+          "wikidata": "Q658437"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Enez",
+      "osm": {
+        "type": "node",
+        "id": 304241920,
+        "lat": 40.725028,
+        "lon": 26.0845671,
+        "tags": {
+          "name": "Enez",
+          "place": "town",
+          "wikidata": "Q610751"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    }
+  ]
+}
