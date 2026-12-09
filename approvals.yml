@@ -2676,3 +2676,73 @@ entries:
   by: chat
   commit: 9af6eae6ee909e5033c2b54c6376de1ac68c6f7f
   note: content_sha256=4fd2dd403ca38d39efd82aa32ff55e02cae9a053a11ed306f26f1e6aae930977
+- kind: section
+  action: revoked
+  id: sec-01-01-ueberblick
+  at: '2026-12-09T11:13:51+00:00'
+  by: chat
+  commit: 70d2d295cf45996f1c4716ae8951f90339c4dbf6
+  note: 'Strukturlektorat Kapitel 1: Befunde beheben (Peter, 09.12.2026)'
+- kind: section
+  action: revoked
+  id: sec-01-02-porto-buso
+  at: '2026-12-09T11:13:51+00:00'
+  by: chat
+  commit: 70d2d295cf45996f1c4716ae8951f90339c4dbf6
+  note: 'Strukturlektorat Kapitel 1: Befunde beheben (Peter, 09.12.2026)'
+- kind: section
+  action: revoked
+  id: sec-01-04-kueste-von-grado-bis-punta-sdobba
+  at: '2026-12-09T11:13:51+00:00'
+  by: chat
+  commit: 70d2d295cf45996f1c4716ae8951f90339c4dbf6
+  note: 'Strukturlektorat Kapitel 1: Befunde beheben (Peter, 09.12.2026)'
+- kind: section
+  action: revoked
+  id: sec-01-05-punta-sdobba-und-golfo-di-panzano
+  at: '2026-12-09T11:13:51+00:00'
+  by: chat
+  commit: 70d2d295cf45996f1c4716ae8951f90339c4dbf6
+  note: 'Strukturlektorat Kapitel 1: Befunde beheben (Peter, 09.12.2026)'
+- kind: section
+  action: revoked
+  id: sec-01-06-monfalcone
+  at: '2026-12-09T11:13:51+00:00'
+  by: chat
+  commit: 70d2d295cf45996f1c4716ae8951f90339c4dbf6
+  note: 'Strukturlektorat Kapitel 1: Befunde beheben (Peter, 09.12.2026)'
+- kind: section
+  action: granted
+  id: sec-01-01-ueberblick
+  at: '2026-12-09T11:13:51+00:00'
+  by: chat
+  commit: 70d2d295cf45996f1c4716ae8951f90339c4dbf6
+  note: content_sha256=61878f8bc4bac80f62f1b883e52064495fc347f4f8e6b83362e75909f217bb2e
+- kind: section
+  action: granted
+  id: sec-01-02-porto-buso
+  at: '2026-12-09T11:13:51+00:00'
+  by: chat
+  commit: 70d2d295cf45996f1c4716ae8951f90339c4dbf6
+  note: content_sha256=5d25f545f060bb588b5ed03029c06dde100597d9393d67af28376fa7ed80eb56
+- kind: section
+  action: granted
+  id: sec-01-04-kueste-von-grado-bis-punta-sdobba
+  at: '2026-12-09T11:13:51+00:00'
+  by: chat
+  commit: 70d2d295cf45996f1c4716ae8951f90339c4dbf6
+  note: content_sha256=d51a7a8f00fb1436d806bde45bfaf5c899e15f0add055eb5e1bf79ecb8e555b8
+- kind: section
+  action: granted
+  id: sec-01-05-punta-sdobba-und-golfo-di-panzano
+  at: '2026-12-09T11:13:51+00:00'
+  by: chat
+  commit: 70d2d295cf45996f1c4716ae8951f90339c4dbf6
+  note: content_sha256=e59e12b13a40ed1a07063f61ea81f430095220cad33f1a13f2f489c3c69f1193
+- kind: section
+  action: granted
+  id: sec-01-06-monfalcone
+  at: '2026-12-09T11:13:51+00:00'
+  by: chat
+  commit: 70d2d295cf45996f1c4716ae8951f90339c4dbf6
+  note: content_sha256=aaf5e06133e12c766b44ae6f4525f529e773162746a606e47cf1339749a5082e
