@@ -81,47 +81,59 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-andros
+    public: true
     title: Andros
     path: chapters/01-andros
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: 'Andros: Ostbuchten'
       path: chapters/01-andros/sections/01-ueberblick.md
     - id: sec-01-02-gavrio-und-batsi
+      public: false
       title: Gavrio und Batsi
       path: chapters/01-andros/sections/02-gavrio-und-batsi.md
   - id: ch-02-tinos
+    public: true
     title: Tinos
     path: chapters/02-tinos
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Tinos und südliche Reeden
       path: chapters/02-tinos/sections/01-ueberblick.md
     - id: sec-02-02-panormos-und-disvato
+      public: false
       title: Panormos und Disvato
       path: chapters/02-tinos/sections/02-panormos-und-disvato.md
   - id: ch-03-syros
+    public: true
     title: Syros
     path: chapters/03-syros
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Syros und Ermoupolis
       path: chapters/03-syros/sections/01-ueberblick.md
     - id: sec-03-02-reeden-und-finikas
+      public: false
       title: Reeden und Finikas
       path: chapters/03-syros/sections/02-reeden-und-finikas.md
   - id: ch-04-mykonos-und-delos
+    public: true
     title: Mykonos und Delos
     path: chapters/04-mykonos-und-delos
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: 'Mykonos: westliche Hafenräume'
       path: chapters/04-mykonos-und-delos/sections/01-ueberblick.md
     - id: sec-04-02-ornos-suedkueste-und-delos
+      public: false
       title: Ornos, Südküste und Delos
       path: chapters/04-mykonos-und-delos/sections/02-ornos-suedkueste-und-delos.md
 style:
