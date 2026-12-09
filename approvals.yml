@@ -573,3 +573,17 @@ entries:
   by: ploeffler
   commit: f8621c1dc7f4ec7bfa8e783d489c086a7fae6005
   note: content_sha256=431121dda0eca564c3582e796e1c9358aca157dfc7b480a96ab56c5040278b76
+- kind: section
+  action: revoked
+  id: sec-07-02-einklarieren
+  at: '2026-12-09T11:53:05+00:00'
+  by: chat
+  commit: a2188ba6d235275b4e0f051cac08372657461a60
+  note: 'Einklarieren: Nachprüfung Seegrenzübergänge 09.12.2026 (Band-Issue bzw. #556), auf Anweisung Peter geöffnet, bleibt offen'
+- kind: section
+  action: revoked
+  id: sec-08-04-albanien
+  at: '2026-12-09T11:53:05+00:00'
+  by: chat
+  commit: a2188ba6d235275b4e0f051cac08372657461a60
+  note: 'Einklarieren: Nachprüfung Seegrenzübergänge 09.12.2026 (Band-Issue bzw. #556), auf Anweisung Peter geöffnet, bleibt offen'
