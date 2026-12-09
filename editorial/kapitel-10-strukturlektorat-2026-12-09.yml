@@ -1,0 +1,97 @@
+bericht: editorial/kapitel-10-strukturlektorat-2026-12-09.md
+themen:
+- id: einstieg-lageplan
+  titel: Kapiteleinstieg und Lageplan
+  befunde: [b-001, b-002, b-003]
+- id: orte-der-bucht
+  titel: Orte der Bucht in die Bucht
+  befunde: [b-004, b-005, b-006, b-007]
+- id: feuer-ziele-grenze
+  titel: Feuer, Ziele, Bandgrenze
+  befunde: [b-008, b-009, b-010]
+befunde:
+- id: b-001
+  abschnitt: sec-10-01-westkueste-istriens-im-ueberblick
+  schweregrad: wesentlich
+  art: aufbau
+  thema: einstieg-lageplan
+  befund: 10.1 beschreibt die ganze Westküste Istriens bis Triest; im Band (Nord nach Süd) steht diese Übersicht am Ende in einem Kapitel über Medulin ohne Funktion; eine Einleitung zur Südspitze fehlt.
+  richtung: 10.1 als Einleitung zur Südspitze umbauen oder Westküsten-Absatz verschieben; Titel anpassen, Kennung bleibt.
+  frage: Wohin gehört die Westküsten-Übersicht?
+  varianten:
+  - 10.1 als Einleitung zur Südspitze umbauen; Westküstenbeschreibung bleibt als knapper Rahmen; Titel anpassen.
+  - Westküsten-Absatz nach 1.1 oder 5.1 verschieben, 10.1 neu als Kapiteleinleitung schreiben.
+  - 10.1 belassen, nur den Titel ändern.
+  status: erledigt
+- id: b-002
+  abschnitt: sec-10-02-rt-kamenjak
+  schweregrad: mittel
+  art: aufbau
+  thema: einstieg-lageplan
+  befund: Der Lageplan deckt das ganze Kapitel ab (Kamenjak und Medulinski zaljev), steht aber am Ende von 10.2 nach der Gefahrenliste.
+  richtung: Lageplan in die Kapiteleinleitung, sonst in 10.2 nach den ersten Absatz.
+  status: erledigt
+- id: b-003
+  abschnitt: sec-10-02-rt-kamenjak
+  schweregrad: mittel
+  art: aufbau
+  thema: einstieg-lageplan
+  befund: 10.2 hat keine Ortsüberschrift; Hrid Porer und Plićina Albanež stehen als Listenpunkte ohne Ort.
+  richtung: "### Rt Kamenjak, danach Hrid Porer und Plićina Albanež als eigene kurze Orte mit Feuern."
+  status: erledigt
+- id: b-004
+  abschnitt: sec-10-04-rt-marlera
+  schweregrad: wesentlich
+  art: aufbau
+  thema: orte-der-bucht
+  befund: Marina Pomer, Zufahrt, Porto Volme, Archipel und Hafenbehörde (Bucht, 10.3) sowie die Schutzlandschaft Kamenjak (10.2) stehen unter Rt Marlera; die Küstenfolge West nach Ost bricht, 10.3 nennt keinen Liegeplatz.
+  richtung: Bucht-Orte nach 10.3, Schutzlandschaft nach 10.2, 10.4 auf Rt Marlera und den Übergang zum Kvarner beschränken; Ziele, Kurzbeschreibungen und story/places.yml nachziehen.
+  status: erledigt
+- id: b-005
+  abschnitt: sec-10-04-rt-marlera
+  schweregrad: mittel
+  art: aufbau
+  thema: orte-der-bucht
+  befund: Die Zufahrt zur Marina Pomer steht im Marina-Datenpunkt und verweist auf eine nicht wiedergegebene Anweisung; Ceja und Bodulaš sind nicht eingeführt.
+  richtung: Eigener Teil Zufahrt in 10.3 mit Weg, Inseln und Feuern; Einschränkung direkt formulieren, keine ausführbare Anleitung ohne geklärte Tiefen.
+  status: erledigt
+- id: b-006
+  abschnitt: sec-10-04-rt-marlera
+  schweregrad: gering
+  art: aufbau
+  thema: orte-der-bucht
+  befund: Einpunkt-Listen ohne Datenzeilen-Charakter (Porto Volme, Archipel, Hafenbehörde), Redaktionswort „Prüfpunkte“ in der Überschrift, Prüfhinweise im Schlussabsatz getrennt von ihren Orten.
+  richtung: Datenzeile nur für Pomer, sonst Fließtext; Prüfhinweise an ihre Orte; Überschrift ohne „Prüfpunkte“.
+  status: erledigt
+- id: b-007
+  abschnitt: sec-10-03-medulinski-zaljev
+  schweregrad: gering
+  art: aufbau
+  thema: orte-der-bucht
+  befund: Medulin erscheint nur in der Überschrift zur Hafenbehörde; Ort und Hafen sind nicht beschrieben.
+  richtung: Behörde als Thema der Bucht führen oder Medulin mit belegten Angaben als eigenen Ort aufnehmen.
+  status: erledigt
+- id: b-008
+  abschnitt: sec-10-02-rt-kamenjak
+  schweregrad: mittel
+  art: aufbau
+  thema: feuer-ziele-grenze
+  befund: Kein Feuer des Kapitels steht mit Kennung und Stand (Hrid Porer, Plićina Albanež, Rt Marlera; Feuer an der Zufahrt fehlen); Recherche-Blöcke nennen noch nur die Ausgabe 2011.
+  richtung: Je Ort Feuer nach Pub. 113 (Nov. 2025) mit Stand; Recherche-Blöcke nachführen.
+  status: erledigt
+- id: b-009
+  abschnitt: sec-10-01-westkueste-istriens-im-ueberblick
+  schweregrad: mittel
+  art: aufbau
+  thema: feuer-ziele-grenze
+  befund: Ziel und Kurzbeschreibung sind im README und in allen Abschnitten wortgleich; das Kapitelziel nennt Westistrien statt der Funktion des Kapitels.
+  richtung: Ziele als Funktion, Kurzbeschreibungen nach dem Umbau an den Inhalt anpassen.
+  status: erledigt
+- id: b-010
+  abschnitt: sec-10-04-rt-marlera
+  schweregrad: gering
+  art: aufbau
+  thema: feuer-ziele-grenze
+  befund: „im entsprechenden Nachbarband der Serie Adria“ nennt den Band nicht.
+  richtung: „im Band Kvarner der Serie Adria“.
+  status: erledigt
