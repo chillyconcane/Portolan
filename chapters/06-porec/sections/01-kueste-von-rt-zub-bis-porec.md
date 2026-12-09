@@ -2,22 +2,22 @@
 id: sec-06-01-kueste-von-rt-zub-bis-porec
 number: '6.1'
 title: Küste von Rt Zub bis Poreč
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 6.1 Küste von Rt Zub bis Poreč
 
 ## Ziel des Abschnitts
 
-Rt Zub und die vorgelagerten Riffe zwischen dem Kap und Poreč.
+Rt Zub mit Feuer, der Riffgürtel bis Poreč mit Plićina Civran und die Marina Červar-Porat.
 
 ## Kurzbeschreibung
 
-Rt Zub und die vorgelagerten Riffe zwischen dem Kap und Poreč.
+Vom Südkap der Mirna-Einfahrt die Küste entlang nach Süden bis vor Poreč.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,12 +25,26 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.15, S. 471. Zahlen, Wind- und Funkangaben: 2 von 2 in der Quelle bestätigt. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
+**Strukturlektorat umgesetzt 09.12.2026** (Bericht `editorial/strukturlektorat-kapitel-06-2026-12-09.md`): Rt Zub und Küste gegliedert, Plićina Civran ergänzt (b-005), Marina Červar-Porat aus 6.3 hierher (b-001), Feuerteil nach Pub. 113 (Nov. 2025) Nr. 11904, 11905, 11906 (b-005). Richtung Rt Zub – Poreč (b-006): Pub. 131 (2025) Abschn. 20.15, S. 471 nennt „4.3 miles NNE of Luka Porec“; nach den Positionen beider Orte (Rt Zub 45°17,9'N, 13°34,2'E nach Pub. 113; Poreč 45°14'N, 13°35'E) liegt Rt Zub 4,3 sm rechtweisend etwa 350° von Poreč, also nördlich. Im Text „nördlich“; Abweichung der Quelle als Faktenpunkt für #1305. Nr. 11906 steht in Pub. 113 als Unterpunkt „SW. side“ direkt nach Plicina Civran; die Zuordnung zu Civran ist daraus abgeleitet. Lage der Marina Červar-Porat (rund 3 sm N von Poreč) nach `story/places.yml` (OSM-Schätzung 08.12.2026).
+
 ## Manuskript
 
-Rt Zub (italienisch Dente, 45°18'N, 13°34'E) trägt ein Leuchtfeuer und liegt 4,3 sm NNO von Poreč. Die Küste dazwischen ist unregelmäßig und von Riffen gesäumt, die stellenweise 1,7 sm weit hinausreichen.
+### Rt Zub
+
+Rt Zub (italienisch Dente, 45°18'N, 13°34'E) bildet die Südseite der Einfahrt zur Luka Mirna (5.5) und trägt ein Leuchtfeuer. Poreč liegt 4,3 sm südlich. Die Küste dazwischen ist unregelmäßig und von Riffen gesäumt, die stellenweise 1,7 sm weit hinausreichen. Etwa 1 sm südlich von Rt Zub liegt die Untiefe Plićina Civran; eine Nordkardinalbake an ihrer Nordwestseite und eine Westkardinalbake an ihrer Südwestseite bezeichnen sie.
 
 ![](bild:img-02-06-rt-zub-lageplan)
 
-### Leuchtfeuer Rt Zub
+### Marina Červar-Porat
+
+Die Marina Červar-Porat liegt rund 3 sm nördlich von Poreč und hat rund 260 Plätze für Boote bis 25 m. Sie liegt an der riffgesäumten Küste; ohne Ortskenntnis läuft man bei Tag und nach aktueller Seekarte ein. Platz, Tiefe und Arbeitskanal vor Ankunft bei der Marina erfragen.
+
+### Rt Zub – Feuer
 
 ![](bild:img-02-06-rt-zub-leuchtfeuer-foto)
+
+- Rt Zub: Fl(3)WR 10 s, 11 m, W 9 sm, R 6 sm, Fenster des Wärterhauses; rot 325° bis 018°, weiß 018° bis 325°.
+- Plićina Civran, Nordwestseite: Q.W, 7 m, 5 sm, Nordkardinalbake mit Toppzeichen.
+- Plićina Civran, Südwestseite: Q(9)W 15 s, 7 m, 5 sm, Westkardinalbake mit Toppzeichen.
+
+Kennungen nach Stand November 2025.

@@ -2,22 +2,22 @@
 id: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
 number: '6.3'
 title: Küste von Poreč bis zum Limski kanal
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 6.3 Küste von Poreč bis zum Limski kanal
 
 ## Ziel des Abschnitts
 
-Küstengefahren und Marinas von Červar-Porat bis Vrsar; örtliche Zuständigkeit und Ankerplätze.
+Die Küste südlich von Poreč mit Zelena laguna, Funtana und Vrsar bis vor den Limski kanal.
 
 ## Kurzbeschreibung
 
-Küstengefahren und Marinas von Červar-Porat bis Vrsar; örtliche Zuständigkeit und Ankerplätze.
+Küstengefahren, Häfen und Marinas zwischen Poreč und dem Limski kanal.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -25,38 +25,33 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.15, S. 471. Zahlen, Wind- und Funkangaben: 3 von 11 in der Quelle bestätigt; nicht gefunden: 25 m, 20 m, 20 m, 1,5 bis 4,5 m, N (Windrichtung), 50 m; nur in anderem Quellabschnitt: 0,5 sm, 12 m. Keine Freigabe.
 
+**Strukturlektorat umgesetzt 09.12.2026** (Bericht `editorial/strukturlektorat-kapitel-06-2026-12-09.md`): Marina Poreč, Marina Červar-Porat und Hafenbehörde nach 6.2 bzw. 6.1 verschoben (b-001); Funk- und Schlussvermerk durch Leseraussagen je Ort ersetzt (b-002); Vrsar als Ort angelegt, Überschrift „Ankerregeln“ entfallen (b-003); Entfernungen in Seemeilen ab Poreč (b-007), Fließtext statt Einzelpunkten (b-008). Feuer nach Pub. 113 (Nov. 2025) Nr. 11924, 11925, 11926, 11928, 11936, 11940. Funtana: früher „4 sm südlich“; nach Pub. 113 Nr. 11925 (Funtana Marina 45°10,7'N) rund 3 sm südlich des Molenkopfs Poreč (45°13,6'N), im Text 3 sm, Faktenpunkt für #1305. Nr. 11926 steht in Pub. 113 als Unterpunkt „NW.“ unter Poreč ohne genannten Bezugspunkt; im Text nur mit Position. Vrsar 4,7 sm südlich nach Nr. 11940. Lage Zelena laguna und Parentium nach `story/places.yml` (OSM-Schätzung 08.12.2026). Kapazitäten, Längen und Tiefen der Marinas sind ältere Orientierungsangaben; „bis 12 m“ in Vrsar nur in anderem Quellabschnitt, Faktenpunkt für #1305.
+
 ## Manuskript
 
 ### Küste zwischen Poreč und Limski kanal
 
-Der Limski kanal liegt 6 sm südlich von Poreč. Die Küste dazwischen ist niedriger als weiter südlich und von Inselchen, Felsen und Untiefen gesäumt, die bis 1,5 sm hinausreichen. Wer keine Ortskenntnis hat und nicht einen der kleinen Häfen dieser Küste anläuft, hält hier gut Abstand.
+Der Limski kanal (7.1) liegt 6 sm südlich von Poreč. Die Küste dazwischen ist niedriger als weiter südlich und von Inselchen, Felsen und Untiefen gesäumt, die bis 1,5 sm hinausreichen. Wer keine Ortskenntnis hat und nicht einen der kleinen Häfen dieser Küste anläuft, hält hier gut Abstand. Rund 2 sm SSW von Poreč trägt das Inselchen Otočić Visoki (Altijez) ein Feuer.
 
-### Marinas – Funk
+### Zelena laguna
 
-UKW-Kanal 17 ist für mehrere Anlagen überliefert. Eine für sämtliche Marinas geltende, aktuelle Arbeitskanalzuweisung ist damit nicht belegt; den Ankunftskanal beim jeweiligen Betreiber bestätigen.
+In der Zelena laguna, rund 1,5 sm südlich von Poreč, liegt die Marina Parentium mit rund 180 Plätzen für Boote bis 20 m. Platz, Tiefe und Arbeitskanal vor Ankunft bei der Marina erfragen.
 
-### Marina Poreč
+### Funtana
 
-- Marina Poreč, wenige Gehminuten von der Altstadt: rund 130 Plätze, in der Saison oft voll; bei starkem Nordwind Schwell.
+Die Marina Funtana liegt rund 3 sm südlich von Poreč und hat rund 180 bis 200 Plätze für Boote bis 20 m bei 1,5 bis 4,5 m Tiefe. In den Zufahrten von N und S liegen bis 0,5 sm vor der Küste viele Felsinselchen und Untiefen. Platz und Arbeitskanal vor Ankunft bei der Marina erfragen.
 
-### Marina Červar-Porat
+### Vrsar
 
-- Marina Červar-Porat, etwa 6 km nördlich von Poreč: rund 260 Plätze bis 25 m.
+Vrsar liegt knapp 5 sm südlich von Poreč. Vor der Einfahrt trägt das Inselchen Otočić Galiner ein Feuer, ein zweites steht auf dem Molenkopf des Stadthafens. Die Marina Vrsar im Hafen hat rund 220 Plätze für Boote bis 50 m; angegeben werden bis 12 m Tiefe. Platz, Tiefe und Arbeitskanal vor Ankunft bei der Marina erfragen.
 
-### Marina Parentium
+### Küste bis Vrsar – Feuer
 
-- Marina Parentium in der Zelena laguna, etwa 5 km südlich: rund 180 Plätze bis 20 m.
+- Otočić Visoki (Altijez), Gipfel: Fl(3)W 10 s, 9 m, 8 sm, weißes Eisengerüst mit roten Bändern.
+- Westkardinalbake 45°11,4'N, 13°34,4'E: Q(9)W 15 s, 7 m, 5 sm, mit Toppzeichen.
+- Marina Funtana: Fl(2)G 5 s, 6 m, 4 sm, grüner Turm auf Plattform; sichtbar 100° bis 122° und 147° bis 068°.
+- Crlenazemja, Molenkopf: F.R, 5 m, 3 sm, roter Pfeiler.
+- Otočić Galiner, Einfahrt Vrsar: Fl.W 2 s, 20 m, 5 sm, rotes Eisengerüst; sichtbar 185° bis 025°, 049° bis 064° und 099° bis 116°.
+- Vrsar, Molenkopf: Fl(2)W 5 s, 6 m, 4 sm, weißer runder Turm mit Säule und Galerie; sichtbar 072° bis 000°.
 
-### Marina Funtana
-
-- Marina Funtana, 4 sm südlich von Poreč: rund 180 bis 200 Plätze bis 20 m, 1,5 bis 4,5 m. In den Zufahrten von N und S liegen bis 0,5 sm vor der Küste viele Felsinselchen und Untiefen.
-
-### Marina Vrsar
-
-- Marina Vrsar im Hafen von Vrsar: rund 220 Plätze bis 50 m, bis 12 m tief.
-
-### Poreč – Hafenbehörde und Ankerregeln
-
-Die Hafenbehörde Poreč verwaltet die Häfen Poreč, Vrsar, Funtana und Červar Porat sowie den Ankerplatz für Kreuzfahrtschiffe und die Uvala Busoja.
-
-Die Kapazitäten, Bootslängen und Tiefen der genannten Marinas sind ältere Orientierungsangaben. Verfügbare Tiefe, Platzvergabe, Ankerplätze und Bojenfelder konnten nicht bei allen zuständigen Betreibern beziehungsweise Hafenbehörden aktuell bestätigt werden.
+Kennungen nach Stand November 2025.

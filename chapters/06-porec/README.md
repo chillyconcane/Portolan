@@ -2,19 +2,19 @@
 
 ## Kurzbeschreibung
 
-Rt Zub und die vorgelagerten Riffe zwischen dem Kap und Poreč. Luka Poreč, Sveti Nikola und Hrid Barbaran; Tiefen, Reede und Funk. Küstengefahren und Marinas von Červar-Porat bis Vrsar; örtliche Zuständigkeit und Ankerplätze.
+Die Westküste Istriens von Rt Zub über Poreč bis vor den Limski kanal: Riffgürtel, Häfen und Marinas.
 
 ## Ziel des Kapitels
 
-Rt Zub und die vorgelagerten Riffe zwischen dem Kap und Poreč. Luka Poreč, Sveti Nikola und Hrid Barbaran; Tiefen, Reede und Funk. Küstengefahren und Marinas von Červar-Porat bis Vrsar; örtliche Zuständigkeit und Ankerplätze.
+Rt Zub mit dem Riffgürtel und der Marina Červar-Porat; Poreč mit Ansteuerung, Reede, Marina und Hafenbehörde; südlich davon Zelena laguna, Funtana und Vrsar. Feuer je Ort mit Stand.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Küste von Rt Zub bis Poreč | `approved` |
-| 6.2 | Luka Poreč | `approved` |
-| 6.3 | Küste von Poreč bis zum Limski kanal | `approved` |
+| 6.1 | Küste von Rt Zub bis Poreč | `revision` |
+| 6.2 | Luka Poreč | `revision` |
+| 6.3 | Küste von Poreč bis zum Limski kanal | `revision` |
 
 ## Kapitelstatus
 
