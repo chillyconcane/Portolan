@@ -1029,6 +1029,21 @@ checks:
     sec-07-03-rt-korente-bis-rt-barbariga: sha256:2840577b55ac473f
   report: editorial/strukturlektorat-kapitel-07-2026-12-09.md
   note: Wiederholung nach Umsetzung; kein neuer Strukturbefund.
+- id: pr-123
+  kind: language
+  scope:
+  - ch-10-medulin-und-kap-kamenjak
+  date: '2026-12-09'
+  result: passed
+  time: '11:27'
+  commit: 768b41652eadeb8201225480494c82343cb59b2d
+  digests:
+    sec-10-01-westkueste-istriens-im-ueberblick: sha256:66da20451266fa8d
+    sec-10-02-rt-kamenjak: sha256:dcdf5081d354c0a2
+    sec-10-03-medulinski-zaljev: sha256:d99e3fe5a1390d2e
+    sec-10-04-rt-marlera: sha256:1b300df8d99ffeb4
+  report: editorial/kapitel-10-sprachlektorat-2026-12-09.md
+  note: Sprachlektorat Kapitel 10; b-001 bis b-014 umgesetzt, Struktur unabhängig geprüft (Recherchevermerke behoben)
   notes: 0
 - id: pr-126
   kind: language
