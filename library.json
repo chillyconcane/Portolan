@@ -4545,10 +4545,10 @@
       "auto_merge": false,
       "pending": 1,
       "open_pulls": {
-        "total": 2,
+        "total": 3,
         "changes": 1,
         "chat": 0,
-        "claude": 1,
+        "claude": 2,
         "other": 0
       },
       "updated_at": "2026-12-09T12:42:34Z",
