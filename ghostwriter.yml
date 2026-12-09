@@ -81,158 +81,205 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-zum-gebrauch-des-buchs
+    public: true
     title: Zum Gebrauch des Buchs
     path: chapters/01-zum-gebrauch-des-buchs
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md
     - id: sec-01-02-grundlage-und-stand
+      public: false
       title: Grundlage und Stand
       path: chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md
     - id: sec-01-03-grenzen-des-buchs
+      public: false
       title: Grenzen des Buchs
       path: chapters/01-zum-gebrauch-des-buchs/sections/03-grenzen-des-buchs.md
     - id: sec-01-04-namen-masse-und-richtungen
+      public: false
       title: Namen, Maße und Richtungen
       path: chapters/01-zum-gebrauch-des-buchs/sections/04-namen-masse-und-richtungen.md
   - id: ch-02-meltemi
+    public: true
     title: Meltemi
     path: chapters/02-meltemi
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/02-meltemi/sections/01-ueberblick.md
     - id: sec-02-02-zeit-richtung-und-staerke
+      public: false
       title: Zeit, Richtung und Stärke
       path: chapters/02-meltemi/sections/02-zeit-richtung-und-staerke.md
     - id: sec-02-03-wo-der-meltemi-voll-trifft
+      public: false
       title: Wo der Meltemi voll trifft
       path: chapters/02-meltemi/sections/03-wo-der-meltemi-voll-trifft.md
     - id: sec-02-04-fallboeen-an-hohen-inseln-und-halbinseln
+      public: false
       title: Fallböen an hohen Inseln und Halbinseln
       path: chapters/02-meltemi/sections/04-fallboeen-an-hohen-inseln-und-halbinseln.md
   - id: ch-03-weitere-winde-gewitter-und-winterstuerme
+    public: true
     title: Weitere Winde, Gewitter und Winterstürme
     path: chapters/03-weitere-winde-gewitter-und-winterstuerme
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/03-weitere-winde-gewitter-und-winterstuerme/sections/01-ueberblick.md
     - id: sec-03-02-vardaris-im-thermaischen-golf
+      public: false
       title: Vardaris im Thermaischen Golf
       path: chapters/03-weitere-winde-gewitter-und-winterstuerme/sections/02-vardaris-im-thermaischen-golf.md
     - id: sec-03-03-fallboeen-von-euboea-und-den-bergen
+      public: false
       title: Fallböen von Euböa und den Bergen
       path: chapters/03-weitere-winde-gewitter-und-winterstuerme/sections/03-fallboeen-von-euboea-und-den-bergen.md
     - id: sec-03-04-suedwind-und-winterlagen
+      public: false
       title: Südwind und Winterlagen
       path: chapters/03-weitere-winde-gewitter-und-winterstuerme/sections/04-suedwind-und-winterlagen.md
     - id: sec-03-05-gewitter
+      public: false
       title: Gewitter
       path: chapters/03-weitere-winde-gewitter-und-winterstuerme/sections/05-gewitter.md
     - id: sec-03-06-saison
+      public: false
       title: Saison
       path: chapters/03-weitere-winde-gewitter-und-winterstuerme/sections/06-saison.md
   - id: ch-04-stroemung-gezeiten-und-seegang
+    public: true
     title: Strömung, Gezeiten und Seegang
     path: chapters/04-stroemung-gezeiten-und-seegang
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/04-stroemung-gezeiten-und-seegang/sections/01-ueberblick.md
     - id: sec-04-02-ostkueste-euboeas-und-sporaden
+      public: false
       title: Ostküste Euböas und Sporaden
       path: chapters/04-stroemung-gezeiten-und-seegang/sections/02-ostkueste-euboeas-und-sporaden.md
     - id: sec-04-03-thermaischer-golf-chalkidiki-und-thasos
+      public: false
       title: Thermaischer Golf, Chalkidiki und Thasos
       path: chapters/04-stroemung-gezeiten-und-seegang/sections/03-thermaischer-golf-chalkidiki-und-thasos.md
     - id: sec-04-04-dardanellen-samothraki-und-limnos
+      public: false
       title: Dardanellen, Samothraki und Limnos
       path: chapters/04-stroemung-gezeiten-und-seegang/sections/04-dardanellen-samothraki-und-limnos.md
     - id: sec-04-05-lesbos-chios-und-samos
+      public: false
       title: Lesbos, Chios und Samos
       path: chapters/04-stroemung-gezeiten-und-seegang/sections/05-lesbos-chios-und-samos.md
     - id: sec-04-06-wasserstand-und-seegang
+      public: false
       title: Wasserstand und Seegang
       path: chapters/04-stroemung-gezeiten-und-seegang/sections/06-wasserstand-und-seegang.md
   - id: ch-05-betonnung-karten-wetterberichte-und-funk
+    public: true
     title: Betonnung, Karten, Wetterberichte und Funk
     path: chapters/05-betonnung-karten-wetterberichte-und-funk
     status: in_progress
     sections:
     - id: sec-05-01-betonnung
+      public: false
       title: Betonnung
       path: chapters/05-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md
     - id: sec-05-02-leuchtfeuer
+      public: false
       title: Leuchtfeuer
       path: chapters/05-betonnung-karten-wetterberichte-und-funk/sections/02-leuchtfeuer.md
     - id: sec-05-03-seekarten
+      public: false
       title: Seekarten
       path: chapters/05-betonnung-karten-wetterberichte-und-funk/sections/03-seekarten.md
     - id: sec-05-04-wetterberichte
+      public: false
       title: Wetterberichte
       path: chapters/05-betonnung-karten-wetterberichte-und-funk/sections/04-wetterberichte.md
     - id: sec-05-05-funk-und-verkehrsdienste
+      public: false
       title: Funk und Verkehrsdienste
       path: chapters/05-betonnung-karten-wetterberichte-und-funk/sections/05-funk-und-verkehrsdienste.md
   - id: ch-06-formalitaeten-in-griechenland-und-naehe-zur-tuerkei
+    public: true
     title: Formalitäten in Griechenland und Nähe zur Türkei
     path: chapters/06-formalitaeten-in-griechenland-und-naehe-zur-tuerkei
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/06-formalitaeten-in-griechenland-und-naehe-zur-tuerkei/sections/01-ueberblick.md
     - id: sec-06-02-hafenbehoerden
+      public: false
       title: Hafenbehörden
       path: chapters/06-formalitaeten-in-griechenland-und-naehe-zur-tuerkei/sections/02-hafenbehoerden.md
     - id: sec-06-03-kreuzfahrtsteuer-tepai
+      public: false
       title: Kreuzfahrtsteuer (TEPAI)
       path: chapters/06-formalitaeten-in-griechenland-und-naehe-zur-tuerkei/sections/03-kreuzfahrtsteuer-tepai.md
     - id: sec-06-04-bootsdokumente-dekpa-und-transit-log
+      public: false
       title: 'Bootsdokumente: DEKPA und Transit Log'
       path: chapters/06-formalitaeten-in-griechenland-und-naehe-zur-tuerkei/sections/04-bootsdokumente-dekpa-und-transit-log.md
     - id: sec-06-05-versicherung-und-papiere-an-bord
+      public: false
       title: Versicherung und Papiere an Bord
       path: chapters/06-formalitaeten-in-griechenland-und-naehe-zur-tuerkei/sections/05-versicherung-und-papiere-an-bord.md
     - id: sec-06-06-einreise-der-besatzung
+      public: false
       title: Einreise der Besatzung
       path: chapters/06-formalitaeten-in-griechenland-und-naehe-zur-tuerkei/sections/06-einreise-der-besatzung.md
     - id: sec-06-07-seegrenze-zur-tuerkei-bei-lesbos-chios-und-samos
+      public: false
       title: Seegrenze zur Türkei bei Lesbos, Chios und Samos
       path: chapters/06-formalitaeten-in-griechenland-und-naehe-zur-tuerkei/sections/07-seegrenze-zur-tuerkei-bei-lesbos-chios-und-samos.md
     - id: sec-06-08-gebuehren
+      public: false
       title: Gebühren
       path: chapters/06-formalitaeten-in-griechenland-und-naehe-zur-tuerkei/sections/08-gebuehren.md
   - id: ch-07-sperr-und-schutzgebiete
+    public: true
     title: Sperr- und Schutzgebiete
     path: chapters/07-sperr-und-schutzgebiete
     status: in_progress
     sections:
     - id: sec-07-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/07-sperr-und-schutzgebiete/sections/01-ueberblick.md
     - id: sec-07-02-meeresnationalpark-alonissos-und-noerdliche-sporaden
+      public: false
       title: Meeresnationalpark Alonissos und Nördliche Sporaden
       path: chapters/07-sperr-und-schutzgebiete/sections/02-meeresnationalpark-alonissos-und-noerdliche-sporaden.md
     - id: sec-07-03-athos
+      public: false
       title: Athos
       path: chapters/07-sperr-und-schutzgebiete/sections/03-athos.md
     - id: sec-07-04-militaerische-sperrgebiete
+      public: false
       title: Militärische Sperrgebiete
       path: chapters/07-sperr-und-schutzgebiete/sections/04-militaerische-sperrgebiete.md
     - id: sec-07-05-grenzgewaesser-zur-tuerkei
+      public: false
       title: Grenzgewässer zur Türkei
       path: chapters/07-sperr-und-schutzgebiete/sections/05-grenzgewaesser-zur-tuerkei.md
     - id: sec-07-06-kabel-leitungen-und-ankerverbote
+      public: false
       title: Kabel, Leitungen und Ankerverbote
       path: chapters/07-sperr-und-schutzgebiete/sections/06-kabel-leitungen-und-ankerverbote.md
     - id: sec-07-07-weitere-schutzgebiete
+      public: false
       title: Weitere Schutzgebiete
       path: chapters/07-sperr-und-schutzgebiete/sections/07-weitere-schutzgebiete.md
 sources:
