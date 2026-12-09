@@ -81,39 +81,49 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-propriano-und-der-golfe-de-valinco
+    public: true
     title: Propriano und der Golfe de Valinco
     path: chapters/01-propriano-und-der-golfe-de-valinco
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Golfe de Valinco und seine Teilbuchten
       path: chapters/01-propriano-und-der-golfe-de-valinco/sections/01-ueberblick.md
     - id: sec-01-02-propriano
+      public: false
       title: Propriano
       path: chapters/01-propriano-und-der-golfe-de-valinco/sections/02-propriano.md
   - id: ch-02-ajaccio-und-sein-golf
+    public: true
     title: Ajaccio und sein Golf
     path: chapters/02-ajaccio-und-sein-golf
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Golfküsten und Hafenräume von Ajaccio
       path: chapters/02-ajaccio-und-sein-golf/sections/01-ueberblick.md
     - id: sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen
+      public: false
       title: Ankern, Schwell und beschränkte Wasserflächen
       path: chapters/02-ajaccio-und-sein-golf/sections/02-ankern-schwell-und-beschraenkte-wasserflaechen.md
     - id: sec-02-03-ergaenzende-amtliche-einordnung
+      public: false
       title: Ergänzende amtliche Einordnung
       path: chapters/02-ajaccio-und-sein-golf/sections/03-ergaenzende-amtliche-einordnung.md
   - id: ch-03-die-iles-sanguinaires-und-der-golfe-de-sagone
+    public: true
     title: Die Îles Sanguinaires und der Golfe de Sagone
     path: chapters/03-die-iles-sanguinaires-und-der-golfe-de-sagone
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Sanguinaires und La Parata
       path: chapters/03-die-iles-sanguinaires-und-der-golfe-de-sagone/sections/01-ueberblick.md
     - id: sec-03-02-lava-und-sagone
+      public: false
       title: Lava und Sagone
       path: chapters/03-die-iles-sanguinaires-und-der-golfe-de-sagone/sections/02-lava-und-sagone.md
 public:
