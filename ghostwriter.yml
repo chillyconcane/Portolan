@@ -81,47 +81,59 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-von-bastia-bis-campoloro
+    public: true
     title: Von Bastia bis Campoloro
     path: chapters/01-von-bastia-bis-campoloro
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Lagunen, offene Küste und Campoloro
       path: chapters/01-von-bastia-bis-campoloro/sections/01-ueberblick.md
     - id: sec-01-02-terminal-und-kabelbereiche
+      public: false
       title: Terminal- und Kabelbereiche
       path: chapters/01-von-bastia-bis-campoloro/sections/02-terminal-und-kabelbereiche.md
   - id: ch-02-solenzara
+    public: true
     title: Solenzara
     path: chapters/02-solenzara
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Solenzara und die Buchten nach Süden
       path: chapters/02-solenzara/sections/01-ueberblick.md
     - id: sec-02-02-pinarellu-und-san-ciprianu
+      public: false
       title: Pinarellu und San Ciprianu
       path: chapters/02-solenzara/sections/02-pinarellu-und-san-ciprianu.md
   - id: ch-03-porto-vecchio-und-sein-golf
+    public: true
     title: Porto-Vecchio und sein Golf
     path: chapters/03-porto-vecchio-und-sein-golf
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Golfzufahrt und äußere Reede
       path: chapters/03-porto-vecchio-und-sein-golf/sections/01-ueberblick.md
     - id: sec-03-02-innerer-hafen-und-liegeplatzunterschiede
+      public: false
       title: Innerer Hafen und Liegeplatzunterschiede
       path: chapters/03-porto-vecchio-und-sein-golf/sections/02-innerer-hafen-und-liegeplatzunterschiede.md
   - id: ch-04-die-cerbicale-inseln-rondinara-und-santa-manza
+    public: true
     title: Die Cerbicale-Inseln, Rondinara und Santa Manza
     path: chapters/04-die-cerbicale-inseln-rondinara-und-santa-manza
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Cerbicale und Toro
       path: chapters/04-die-cerbicale-inseln-rondinara-und-santa-manza/sections/01-ueberblick.md
     - id: sec-04-02-rondinara-und-santa-manza
+      public: false
       title: Rondinara und Santa Manza
       path: chapters/04-die-cerbicale-inseln-rondinara-und-santa-manza/sections/02-rondinara-und-santa-manza.md
 public:
