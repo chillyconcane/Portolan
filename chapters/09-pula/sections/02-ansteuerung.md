@@ -27,17 +27,19 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 09.12.2026 nach Strukturlektorat** (Bericht `editorial/kapitel-09-strukturlektorat-2026-12-09.md`): von außen nach innen geordnet, Verweise auf Kapitel 8 und 10 (b-006); Einfahrt mit Wellenbrecher aus 9.3 und die Warnung zum beschädigten Wellenbrecher aus 9.4 hierher (b-004); Feuer der Ansteuerung ergänzt (b-003). Belege: Pub. 131 (2025) Abschn. 20.9, S. 469; 20.10, S. 469–470. Pub. 113 (Nov. 2025) Nr. 12000, 12004, 12036. Dass Rt Verudica die Nordseite der Einfahrt nach Veruda bildet, folgt aus Pub. 113 Nr. 12036.
 
+**Überarbeitung 09.12.2026 nach Sprachlektorat** (Bericht `editorial/kapitel-09-sprachlektorat-2026-12-09.md`): Bezug der Entfernung zu Rt Kumpar, Landmarken und Wellenbrecherwarnung sprachlich geglättet (b-001 bis b-005).
+
 ## Manuskript
 
-Die Küste von Rt Kamenjak bis Rt Kumpar, 8 sm NW, ist hügelig und von vielen kleinen Buchten eingeschnitten; zu Rt Kamenjak und Medulin siehe Kapitel 10. Auf Rt Verudica, 5,5 sm NW von Rt Kamenjak, stehen ein Hotel und ein verfallenes Kloster. Das Kap bildet die Nordseite der Einfahrt in die Bucht Veruda (9.4) und trägt ein Feuer. Von Norden führt der Fažanski kanal zwischen den Brijuni und dem Festland heran (Kapitel 8).
+Die Küste von Rt Kamenjak bis zum 8 sm NW davon gelegenen Rt Kumpar ist hügelig und von vielen kleinen Buchten eingeschnitten; zu Rt Kamenjak und Medulin siehe Kapitel 10. Auf Rt Verudica, 5,5 sm NW von Rt Kamenjak, stehen ein Hotel und ein verfallenes Kloster. Das Kap bildet die Nordseite der Einfahrt in die Bucht Veruda (9.4) und trägt ein Feuer. Von Norden führt der Fažanski kanal zwischen den Brijuni und dem Festland auf Pula zu (Kapitel 8).
 
 ### Luka Pula – Landmarken
 
-Das Land um Pula ist nicht hoch. Bei der Einfahrt fallen nur Rt Kumpar und ein steiler, 81 m hoher Vorsprung 1 sm SSO davon auf. Auf den Hügeln um den Hafen stehen auffällige Forts, 0,7 sm SSO von Rt Kumpar eine Signalstation auf einem Fort. Beim Näherkommen ist das römische Amphitheater mit seinen hohen, gut erhaltenen Mauern deutlich zu sehen.
+Das Land um Pula ist niedrig. Vor der Einfahrt fallen nur Rt Kumpar und eine steile, 81 m hohe Landspitze 1 sm SSO davon auf. Auf den Hügeln um den Hafen stehen auffällige Forts; auf einem Fort 0,7 sm SSO von Rt Kumpar steht eine Signalstation. Beim Näherkommen ist das römische Amphitheater mit seinen hohen, gut erhaltenen Mauern deutlich zu sehen.
 
 ### Luka Pula – Einfahrt
 
-Die Einfahrt liegt zwischen Rt Kumpar und Rt Kristo. Ein Wellenbrecher von Rt Kumpar nach NNW verengt sie auf etwa 450 m. Teile des Wellenbrechers sind beschädigt: Die Einfahrt führt um das Feuer am Kopf, die Lücken sind keine Passage.
+Die Einfahrt liegt zwischen Rt Kumpar und Rt Kristo. Ein Wellenbrecher von Rt Kumpar nach NNW verengt sie auf etwa 450 m. Teile des Wellenbrechers sind beschädigt. Die Lücken sind keine Passage; die Einfahrt führt um den befeuerten Kopf.
 
 ### Luka Pula – Feuer der Ansteuerung
 
