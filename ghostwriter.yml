@@ -81,47 +81,59 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-tarragona
+    public: true
     title: Tarragona
     path: chapters/01-tarragona
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: 'Tarragona: Hafen und Witterung'
       path: chapters/01-tarragona/sections/01-ueberblick.md
     - id: sec-01-02-molen-wirbel-und-reedezuweisung
+      public: false
       title: Molen, Wirbel und Reedezuweisung
       path: chapters/01-tarragona/sections/02-molen-wirbel-und-reedezuweisung.md
   - id: ch-02-vilanova-i-la-geltru-und-sitges
+    public: true
     title: Vilanova i la Geltrú und Sitges
     path: chapters/02-vilanova-i-la-geltru-und-sitges
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Vilanova i la Geltrú
       path: chapters/02-vilanova-i-la-geltru-und-sitges/sections/01-ueberblick.md
     - id: sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
+      public: false
       title: Sitges, Garraf und die Küste zum Llobregat
       path: chapters/02-vilanova-i-la-geltru-und-sitges/sections/02-sitges-garraf-und-die-kueste-zum-llobregat.md
   - id: ch-03-barcelona
+    public: true
     title: Barcelona
     path: chapters/03-barcelona
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: 'Barcelona: Hafen und Großlandmarken'
       path: chapters/03-barcelona/sections/01-ueberblick.md
     - id: sec-03-02-wind-wasserstand-und-ansteuerungsverkehr
+      public: false
       title: Wind, Wasserstand und Ansteuerungsverkehr
       path: chapters/03-barcelona/sections/02-wind-wasserstand-und-ansteuerungsverkehr.md
   - id: ch-04-der-maresme-von-el-masnou-bis-arenys-de-mar
+    public: true
     title: Der Maresme von El Masnou bis Arenys de Mar
     path: chapters/04-der-maresme-von-el-masnou-bis-arenys-de-mar
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: El Masnou bis Mataró
       path: chapters/04-der-maresme-von-el-masnou-bis-arenys-de-mar/sections/01-ueberblick.md
     - id: sec-04-02-el-balis-caldetes-und-arenys
+      public: false
       title: El Balís, Caldetes und Arenys
       path: chapters/04-der-maresme-von-el-masnou-bis-arenys-de-mar/sections/02-el-balis-caldetes-und-arenys.md
 public:
