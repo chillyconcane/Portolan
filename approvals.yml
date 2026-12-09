@@ -2501,3 +2501,38 @@ entries:
   by: chat
   commit: 4b0cedeafd1d8d84b3e046d6a6cc4168057abffe
   note: 'Strukturlektorat Kapitel 5 umsetzen (Peter, 09.12.2026), NACHARBEIT #1629'
+- kind: section
+  action: granted
+  id: sec-05-01-rt-savudrija
+  at: '2026-12-09T10:48:25+00:00'
+  by: chillyconcane
+  commit: fe7a1b80d44dc67a36dda56fa705c127bd75d47f
+  note: content_sha256=d704484f269920fbe6a0289ddd12964afdd9d25c28998f581d22d486451751f8
+- kind: section
+  action: granted
+  id: sec-05-02-umag
+  at: '2026-12-09T10:48:25+00:00'
+  by: chillyconcane
+  commit: fe7a1b80d44dc67a36dda56fa705c127bd75d47f
+  note: content_sha256=69716078e1e198ef52ab05b3a5208d3dab89dc49517d6fd0ee6bb386f5ee0349
+- kind: section
+  action: granted
+  id: sec-05-03-luka-dajla
+  at: '2026-12-09T10:48:25+00:00'
+  by: chillyconcane
+  commit: fe7a1b80d44dc67a36dda56fa705c127bd75d47f
+  note: content_sha256=265b9946946eb5ee34f95ec9fbac1b58eef2758e599e9bf0d756b9e28f77f3ab
+- kind: section
+  action: granted
+  id: sec-05-04-novigrad
+  at: '2026-12-09T10:48:25+00:00'
+  by: chillyconcane
+  commit: fe7a1b80d44dc67a36dda56fa705c127bd75d47f
+  note: content_sha256=37c8a1e45c952396d2045456a5f249e7a5a99e3ad4bbbb6d1c502f5d5053462d
+- kind: section
+  action: granted
+  id: sec-05-05-luka-mirna
+  at: '2026-12-09T10:48:25+00:00'
+  by: chillyconcane
+  commit: fe7a1b80d44dc67a36dda56fa705c127bd75d47f
+  note: content_sha256=0569a939f9dee09ab40e9e2ed3afe34f81b7d0d18f02dbc9000f4f710881b56b
