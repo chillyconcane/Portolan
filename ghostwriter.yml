@@ -81,47 +81,59 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-trikeri-kanal-und-trikeri-halbinsel
+    public: true
     title: Trikeri-Kanal und Trikeri-Halbinsel
     path: chapters/01-trikeri-kanal-und-trikeri-halbinsel
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Trikeri-Kanal und Einfahrt in den Golf
       path: chapters/01-trikeri-kanal-und-trikeri-halbinsel/sections/01-ueberblick.md
     - id: sec-01-02-platanias-chondri-ammos-und-pteleos
+      public: false
       title: Platanias, Chondri Ammos und Pteleos
       path: chapters/01-trikeri-kanal-und-trikeri-halbinsel/sections/02-platanias-chondri-ammos-und-pteleos.md
   - id: ch-02-amaliapoli-und-die-westseite
+    public: true
     title: Amaliapoli und die Westseite
     path: chapters/02-amaliapoli-und-die-westseite
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Amaliapoli und Nies
       path: chapters/02-amaliapoli-und-die-westseite/sections/01-ueberblick.md
     - id: sec-02-02-sourpi-und-das-niedrige-westufer
+      public: false
       title: Sourpi und das niedrige Westufer
       path: chapters/02-amaliapoli-und-die-westseite/sections/02-sourpi-und-das-niedrige-westufer.md
   - id: ch-03-milina-und-die-ostseite
+    public: true
     title: Milina und die Ostseite
     path: chapters/03-milina-und-die-ostseite
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Milina, Alatas und Vathoudi
       path: chapters/03-milina-und-die-ostseite/sections/01-ueberblick.md
   - id: ch-04-volos-und-agria
+    public: true
     title: Volos und Agria
     path: chapters/04-volos-und-agria
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: 'Volos und Agria: Hafenlandschaft'
       path: chapters/04-volos-und-agria/sections/01-ueberblick.md
     - id: sec-04-02-einfahrt-wetter-und-aeussere-reede
+      public: false
       title: Einfahrt, Wetter und äußere Reede
       path: chapters/04-volos-und-agria/sections/02-einfahrt-wetter-und-aeussere-reede.md
     - id: sec-04-03-veraenderte-tiefen-nach-den-unwettern
+      public: false
       title: Veränderte Tiefen nach den Unwettern
       path: chapters/04-volos-und-agria/sections/03-veraenderte-tiefen-nach-den-unwettern.md
 sources:
