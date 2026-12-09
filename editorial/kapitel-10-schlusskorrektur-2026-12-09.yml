@@ -1,0 +1,4 @@
+bericht: editorial/kapitel-10-schlusskorrektur-2026-12-09.md
+befunde:
+- {id: b-001, abschnitt: sec-10-02-rt-kamenjak, art: fakt, schweregrad: gering, befund: 'Hrid Porer: Felsen 7 m plus Leuchtturm 31 m ergibt 38 m, Feuerhöhe 35 m', frage: 'Turmhöhe gegen Feuerhöhe prüfen (Pub. 113 Nr. 12040; Faktenpunkt #1305)', status: offen}
+- {id: b-002, abschnitt: sec-10-04-rt-marlera, art: fakt, schweregrad: gering, befund: 'Rt Marlera: Kap 21 m hoch, Turm 9 m, Feuerhöhe 21 m', frage: 'Bedeutung der 21 m gegen Pub. 113 Nr. 12060 prüfen (Faktenpunkt #1305)', status: offen}
