@@ -1,0 +1,76 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Piranski zaliv: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 20.18, S. 472
+  certainty: likely
+  sections:
+  - sec-04-01-piranski-zaliv
+- id: bel-0002
+  src: src-web-govsi-arbitraza-2026
+  claim: 'Piranski zaliv: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-piranski-zaliv
+- id: bel-0003
+  src: src-web-sta-arbitraza-2017
+  claim: 'Piranski zaliv: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-piranski-zaliv
+- id: bel-0004
+  src: src-web-sta-ribici-kazni
+  claim: 'Piranski zaliv: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-piranski-zaliv
+- id: bel-0005
+  src: src-web-govsi-schengen-2023
+  claim: 'Piranski zaliv: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-piranski-zaliv
+- id: bel-0006
+  src: src-web-ozp-2026-05
+  claim: 'Piranski zaliv: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-piranski-zaliv
+- id: bel-0007
+  src: src-web-wikipedia-secovlje
+  claim: 'Piranski zaliv: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-01-piranski-zaliv
+- id: bel-0008
+  src: src-nga-pub131-2025
+  claim: 'Piran: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 20.18, S. 472
+  certainty: likely
+  sections:
+  - sec-04-02-piran
+- id: bel-0009
+  src: src-nga-pub131-2025
+  claim: 'Portorož: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 20.18, S. 472
+  certainty: likely
+  sections:
+  - sec-04-03-portoroz
+- id: bel-0010
+  src: src-portoroz-berths-direct-2026
+  claim: 'Portorož: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-03-portoroz
+- id: bel-0011
+  src: src-portoroz-order-direct-2026
+  claim: 'Portorož: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-03-portoroz
+- id: bel-0012
+  src: src-osm-openseamap-positionen-2026-12-08
+  claim: 'Portorož: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-04-03-portoroz

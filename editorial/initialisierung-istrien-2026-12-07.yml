@@ -4,104 +4,83 @@ befunde:
   abschnitt: sec-01-03-grado
   art: fakt
   schweregrad: blockierend
-  befund: 'Grado: aktuelle Zufahrtstiefe und Platzvergabe: Aktuelle Mindesttiefe nach
-    Versandung und Baggerarbeiten sowie zulässige Platzvergabe im Porto Mandracchio
-    amtlich beziehungsweise beim Betreiber bestätigen.'
-  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie
-    Prüfbericht nachführen.
+  befund: 'Grado: aktuelle Zufahrtstiefe und Platzvergabe: Aktuelle Mindesttiefe nach Versandung und Baggerarbeiten sowie
+    zulässige Platzvergabe im Porto Mandracchio amtlich beziehungsweise beim Betreiber bestätigen.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
 - id: b-002
   abschnitt: sec-01-06-monfalcone
   art: fakt
   schweregrad: wesentlich
-  befund: 'Marinas: variable Betriebsdaten: Kapazitäten, Maximallängen, verfügbare
-    Tiefen und Arbeitskanäle der behandelten italienischen, slowenischen und kroatischen
-    Anlagen aktuell bestätigen; betrifft 1.3/1.6, 2.3, 3.4, 4.3, 5.2/5.4, 6.3, 7.3,
-    9.4 und 10.4. Ältere Angaben sind im Text begrenzt, aber keine aktuelle Zusage.'
-  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie
-    Prüfbericht nachführen.
+  befund: 'Marinas: variable Betriebsdaten: Kapazitäten, Maximallängen, verfügbare Tiefen und Arbeitskanäle der behandelten
+    italienischen, slowenischen und kroatischen Anlagen aktuell bestätigen; betrifft 1.3/1.6, 2.3, 3.4, 4.3, 5.2/5.4, 6.3,
+    7.3, 9.4 und 10.4. Ältere Angaben sind im Text begrenzt, aber keine aktuelle Zusage.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
 - id: b-003
   abschnitt: sec-02-02-porto-di-trieste
   art: fakt
   schweregrad: wesentlich
-  befund: 'Triest und Nordküste: örtliche Verkehrs- und Schutzregeln: Heutige Yacht-Handhabung
-    der Kanalquerung und aktuelle räumliche Schutzgebietsregeln zwischen Sistiana,
-    Miramare und Triest anhand zuständiger Anordnungen bestätigen.'
-  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie
-    Prüfbericht nachführen.
+  befund: 'Triest und Nordküste: örtliche Verkehrs- und Schutzregeln: Heutige Yacht-Handhabung der Kanalquerung und aktuelle
+    räumliche Schutzgebietsregeln zwischen Sistiana, Miramare und Triest anhand zuständiger Anordnungen bestätigen.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
 - id: b-004
   abschnitt: sec-03-04-anlaufen-sloweniens
   art: fakt
   schweregrad: wesentlich
-  befund: 'Yachtformalitäten und Registrierung: Sportbootbezogene Voranmeldung und
-    Anerkennung ausländischer Registrierungs-/Eigentumsnachweise sowie zulässige Grenzabfertigungsstellen
-    im Revier aktuell bestätigen. Schengen und Schiffszollstatus im Text getrennt,
+  befund: 'Yachtformalitäten und Registrierung: Sportbootbezogene Voranmeldung und Anerkennung ausländischer Registrierungs-/Eigentumsnachweise
+    sowie zulässige Grenzabfertigungsstellen im Revier aktuell bestätigen. Schengen und Schiffszollstatus im Text getrennt,
     Koper-VTS-Regeln dagegen erledigt.'
-  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie
-    Prüfbericht nachführen.
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
 - id: b-005
   abschnitt: sec-04-01-piranski-zaliv
   art: fakt
   schweregrad: wesentlich
-  befund: 'Piranski zaliv: Grenze, Ankern und Schutzgebiete: Aktuelle praktische Handhabung
-    des umstrittenen Grenzverlaufs sowie Ankerverbots- und Schutzgebietsgrenzen für
-    Piranski zaliv, Rt Madona und Sečovlje bestätigen.'
-  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie
-    Prüfbericht nachführen.
+  befund: Siehe editorial/restpunkte-umgebung-2026-12-07.yml, b-005 (Stand 09.12.2026).
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
 - id: b-006
   abschnitt: sec-07-01-limski-kanal
   art: fakt
   schweregrad: blockierend
-  befund: 'Kroatische Anker- und Schutzregeln bis Rovinj/Limski kanal: Aktuelle örtliche
-    Anker-/Bojenregeln für Luka Mirna, Poreč–Vrsar und Rovinj sowie Genehmigungspflichten
-    im Limski kanal bestätigen. Widerspruch zwischen überlieferter Befahrungserlaubnis
+  befund: 'Kroatische Anker- und Schutzregeln bis Rovinj/Limski kanal: Aktuelle örtliche Anker-/Bojenregeln für Luka Mirna,
+    Poreč–Vrsar und Rovinj sowie Genehmigungspflichten im Limski kanal bestätigen. Widerspruch zwischen überlieferter Befahrungserlaubnis
     und Beschränkung ist im Text sicher eingegrenzt, nicht amtlich aufgelöst.'
-  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie
-    Prüfbericht nachführen.
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
 - id: b-007
   abschnitt: sec-08-02-fazanski-kanal
   art: fakt
   schweregrad: blockierend
-  befund: 'Brijuni und Fažanski kanal: Durchfahrt und genaue Nutzungsgrenzen: Zulässige
-    Passage im Fažanski kanal und Verhältnis zu Schutz-/Sperrgebieten, Konzessionen
-    und Landgängen verbindlich klären. Zugang Veli Brijun, Hafenverwaltung Pula und
-    Funk 9 direkt bestätigt; daraus keine allgemeine Kanal- oder Mali-Brijun-Erlaubnis
-    ableiten.'
-  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie
-    Prüfbericht nachführen.
+  befund: 'Brijuni und Fažanski kanal: Durchfahrt und genaue Nutzungsgrenzen: Zulässige Passage im Fažanski kanal und Verhältnis
+    zu Schutz-/Sperrgebieten, Konzessionen und Landgängen verbindlich klären. Zugang Veli Brijun, Hafenverwaltung Pula und
+    Funk 9 direkt bestätigt; daraus keine allgemeine Kanal- oder Mali-Brijun-Erlaubnis ableiten.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
 - id: b-008
   abschnitt: sec-09-04-ankern-und-sperrgebiete
   art: fakt
   schweregrad: blockierend
-  befund: 'Pula: örtliche Ankerzuständigkeit und Hafennutzung: Räumliche heutige Ankerverbote,
-    erforderliche Erlaubnis/Zuständigkeit sowie Einordnung der Ankerlagen in Veruda/Kanalić
-    aktuell bestätigen. Widersprüchliche pauschale Gebühren-/Ankererlaubnis entfernt.'
-  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie
-    Prüfbericht nachführen.
+  befund: 'Pula: örtliche Ankerzuständigkeit und Hafennutzung: Räumliche heutige Ankerverbote, erforderliche Erlaubnis/Zuständigkeit
+    sowie Einordnung der Ankerlagen in Veruda/Kanalić aktuell bestätigen. Widersprüchliche pauschale Gebühren-/Ankererlaubnis
+    entfernt.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
 - id: b-009
   abschnitt: sec-10-04-rt-marlera
   art: fakt
   schweregrad: wesentlich
-  befund: 'Kamenjak und Medulin: Ankern, Zufahrten und Schutzlandschaft: Aktuelle
-    räumliche Anker-/Bojen- und Schutzregeln sowie belastbare Zufahrts- und Tiefenangaben
-    im inneren Medulinski zaljev bestätigen; Porto Volme nicht mit Pomer verwechseln.'
-  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie
-    Prüfbericht nachführen.
+  befund: 'Kamenjak und Medulin: Ankern, Zufahrten und Schutzlandschaft: Aktuelle räumliche Anker-/Bojen- und Schutzregeln
+    sowie belastbare Zufahrts- und Tiefenangaben im inneren Medulinski zaljev bestätigen; Porto Volme nicht mit Pomer verwechseln.'
+  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
 - id: b-010
   abschnitt: book
   art: buchweit
   schweregrad: wesentlich
-  befund: 'Endgültige PDF-Satz-/Druckprüfung ausstehend: regulärer PDF-Export scheitert
-    an fehlenden TeX-Gyre-Schriften. DOCX erfolgreich; daraus PDF-Lesefassung mit
-    ausdrücklich abweichender DejaVu-Schrift erzeugt.'
-  richtung: Vorgesehene Satzschriften bereitstellen und regulären PDF-Export mit vollständiger
-    Layoutkontrolle ausführen.
+  befund: 'Endgültige PDF-Satz-/Druckprüfung ausstehend: regulärer PDF-Export scheitert an fehlenden TeX-Gyre-Schriften. DOCX
+    erfolgreich; daraus PDF-Lesefassung mit ausdrücklich abweichender DejaVu-Schrift erzeugt.'
+  richtung: Vorgesehene Satzschriften bereitstellen und regulären PDF-Export mit vollständiger Layoutkontrolle ausführen.
   status: offen

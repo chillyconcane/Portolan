@@ -70,3 +70,35 @@ Das Ergebnis gilt nur für das Strukturlektorat dieser Fassung. Es ist keine Spr
 
 - 2.3 Schlussabsatz: „nicht in diesem Lauf beim Betreiber bestätigt“ ist Bearbeitungsgeschichte im Lesetext (Kurzregel „Buchtext“). Für das Sprachlektorat.
 - 2.2 Fahrwasser: „ist eine vorherige Abstimmung mit der Lotsenstation beschrieben“ referiert eine Quelle statt direkt zu formulieren. Für das Sprachlektorat.
+
+## 6. Umsetzung und Wiederholung (09.12.2026)
+
+Auftrag Peter vom 09.12.2026: Hinweise umsetzen, Abschnitte 2.1 bis 2.3 dafür öffnen, nach bestandener Wiederholung wieder schließen.
+
+### Umgesetzt
+
+| Befund | Umsetzung |
+|---|---|
+| b-001 | Marina San Giusto und Bacino Sacchetta von 2.3 nach 2.2; `story/places.yml` (Abschnittsbezug, Kurztext) nachgezogen |
+| b-002 | „Triest – Hafenbehörde“ von 2.3 nach 2.2 |
+| b-003 | Variante 1: Lageplan nach einem Einleitungssatz an den Anfang von 2.1; Schutzgebietsabsatz unter das Thema „Leitungen, Wasserungs- und Schutzgebiete“ am Ende von 2.1 |
+| b-004 | Warnsatz zur Wasserleitung Duino–Triest in 2.1 mit „(siehe 1.6)“; in 2.2 auf einen Verweissatz gekürzt |
+| b-005 | 2.2 mit `### Triest`, Themen als `####`, Liegeplätze und Behörde als eigene Orte |
+| b-006 | „Fahrwasser“ und „Triest VTS“ zu „Fahrwasser, Funk und Verkehrsregelung“ gebündelt, Kanäle einmal genannt; BRZ beim ersten Auftreten aufgelöst |
+| b-009 | Ortshafen Muggia als eigener Ort in 2.3 (Lage und Einfahrtsfeuer nach OpenSeaMap/OSM, Eintrag pl-muggia; Beleg im Recherche-Block) |
+| b-010 | Ziele als Funktion formuliert, Kurzbeschreibungen in Kapitel-README, 2.1 bis 2.3 und `context/ch-02-triest.md` an den Inhalt angepasst |
+
+### Entschieden (nach Portolan-Regeln, ohne Textänderung)
+
+- b-007: Marina-Datenzeile bleibt, bandweit einheitlich wie in 1.6.
+- b-008: Die Nordküste bleibt Küstenbeschreibung (Band beschreibt „ausgewählte Häfen“, 1.1). Liegemöglichkeiten der Nordküste als Rechercheauftrag in INITIAL #1305 vermerkt.
+
+Inhalt und Fakten blieben erhalten; neu ist nur der Ort Muggia mit belegter Lage und Befeuerung. Nebenbei entfiel „in diesem Lauf“ (Bearbeitungsgeschichte) im Betreiberhinweis.
+
+### Wiederholung Strukturlektorat
+
+Kapitel 2 nach der Umsetzung vollständig neu gelesen (Ziele, Kurzbeschreibungen, Manuskript 2.1 bis 2.3, Nachbarbezüge 1.6 und 3.1). Die Küstenfolge läuft jetzt Nordostküste → Hafen Triest mit Liegeplätzen und Behörde → Baia di Muggia mit Muggia und Porto San Rocco; Lageplan am Kapitelanfang; Warnungen am Ort; Überschriftenebenen nach der Kurzregel. Kein neuer Strukturbefund.
+
+**Ergebnis der Wiederholung: bestanden** für Kapitel 2 und die Abschnitte 2.1, 2.2, 2.3. Offene Hinweise: 0.
+
+Für das Sprachlektorat bleibt vorgemerkt: 2.2 „ist eine vorherige Abstimmung mit der Lotsenstation beschrieben“ (Quellenreferat). Für den Faktenabgleich (INITIAL #1305, b-003): Lage von Marina San Giusto zur Sacchetta (Text „direkt westlich davon“, Ortsregister „in der Sacchetta“).
