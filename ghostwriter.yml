@@ -8,7 +8,7 @@ project:
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
   description_short: "Revierband der Serie Türkische Ägäis: Westseite der Bozburun-Halbinsel, Golf von Hisarönü (Golf von Symi) und die Datça-Halbinsel bis Knidos."   # ein Satz
-  description: "Westseite der Bozburun-Halbinsel, Golf von Hisarönü (Golf von Symi) und die Datça-Halbinsel bis Knidos. Ost: Alobi Burnu (Anschluss Lykien und Zypern). Nord: Knidos und die Nordküste der Datça-Halbinsel im Band Golf von Gökova. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Noch nicht initialisiert: Gerüst mit Ortsplanung, Inhalte folgen im Initialisierungs-PR."          # ausführliche Beschreibung
+  description: "Westseite der Bozburun-Halbinsel, Golf von Hisarönü (Golf von Symi) und die Datça-Halbinsel bis Knidos. Ost: Alobi Burnu; die Ostseite der Bozburun-Halbinsel mit der Bucht von Marmaris steht im Band „Marmaris bis Fethiye“ der Serie Lykien und Zypern. Nord: Knidos und die Nordküste der Datça-Halbinsel im Band Golf von Gökova. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Noch nicht initialisiert: Gerüst mit Ortsplanung, Inhalte folgen im Initialisierungs-PR."          # ausführliche Beschreibung
   target_audience: "Skipper, die einen Törn an der türkischen Ägäisküste zwischen Bodrum und den Dardanellen selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
