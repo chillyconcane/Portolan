@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-tuerkische-aegaeis-bozburun-halbinsel-und-datca",
+  "source_commit": "bd08ff85b6a7eb652e446dd2afa918fc4c73edcd",
+  "title": "Bozburun-Halbinsel und Datça",
+  "title_short": "Bozburun-Halbinsel und Datça",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

@@ -1,0 +1,80 @@
+{
+  "license": "ODbL-1.0",
+  "places": [
+    {
+      "label": "Knidos",
+      "osm": {
+        "type": "way",
+        "id": 183321146,
+        "lat": 36.6871911,
+        "lon": 27.3732959,
+        "tags": {
+          "name": "Knidos",
+          "category": "place",
+          "type": "locality"
+        }
+      },
+      "source": "Nominatim (OSM-Objekt, Mittelpunkt), Abruf 2026-12-09"
+    },
+    {
+      "label": "Datça",
+      "osm": {
+        "type": "node",
+        "id": 507687414,
+        "lat": 36.7263403,
+        "lon": 27.6873855,
+        "tags": {
+          "name": "Datça",
+          "place": "town",
+          "wikidata": "Q947051"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Hisarönü",
+      "osm": {
+        "type": "node",
+        "id": 270976663,
+        "lat": 36.8000873,
+        "lon": 28.1452284,
+        "tags": {
+          "name": "Hisarönü",
+          "place": "village",
+          "wikidata": "Q4819832"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Selimiye",
+      "osm": {
+        "type": "node",
+        "id": 270976664,
+        "lat": 36.7059311,
+        "lon": 28.0939883,
+        "tags": {
+          "name": "Selimiye",
+          "place": "village",
+          "wikidata": "Q178292"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Bozburun",
+      "osm": {
+        "type": "node",
+        "id": 270976665,
+        "lat": 36.6927783,
+        "lon": 28.0442768,
+        "tags": {
+          "name": "Bozburun",
+          "place": "village",
+          "wikidata": "Q896119"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    }
+  ]
+}
