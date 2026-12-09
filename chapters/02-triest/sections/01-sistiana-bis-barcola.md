@@ -2,11 +2,11 @@
 id: sec-02-01-sistiana-bis-barcola
 number: '2.1'
 title: Sistiana bis Barcola
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 2.1 Sistiana bis Barcola
@@ -33,11 +33,11 @@ An der Nordostküste des Golfs zwischen Sistiana und Barcola liegen nur kleine H
 
 ### Sistiana
 
-Sistiana (45°46'N, 13°38'E) liegt am Ende einer Bucht zwischen grün bewachsenen Hügeln und ist an den offenen Kalksteinbrüchen der Umgebung leicht zu erkennen. Vor dem Ort liegt ein kleiner, von zwei Wellenbrechern geschützter Hafen mit 200 m Liegeplätzen und 4 bis 4,9 m Tiefe; er wird von kleinen Fahrzeugen, Sportbooten und Fähren genutzt. Vor dem Hafen liegt ein Wrack auf 9 m Tiefe in 45°46,0'N, 13°37,7'E.
+Sistiana (45°46'N, 13°38'E) liegt am Ende einer Bucht zwischen grün bewachsenen Hügeln und ist an den offenen Kalksteinbrüchen der Umgebung leicht zu erkennen. Der Ort hat einen kleinen, von zwei Wellenbrechern geschützten Hafen mit Liegeplätzen auf 200 m Länge und 4 bis 4,9 m Tiefe; er wird von kleinen Fahrzeugen, Sportbooten und Fähren genutzt. Vor dem Hafen liegt ein Wrack auf 9 m Tiefe in 45°46,0'N, 13°37,7'E.
 
 ### Küste bis Miramare
 
-Zwischen Sistiana und Miramare, 5,5 sm SO, ist die Küste hoch und steil. Auffällig sind ein Wasserturm mit zugemauerten fensterartigen Öffnungen an der Kliffkante 1 sm SO von Sistiana und 1 sm weiter das Aquädukt von Aurisina. Südöstlich davon liegt ein kleiner Bootshafen, darüber der Ort Santa Croce di Trieste. Auf Miramare steht das auffällige Schloss.
+Zwischen Sistiana und Miramare, 5,5 sm SO, ist die Küste hoch und steil. Auffällig sind ein Wasserturm mit zugemauerten fensterartigen Öffnungen an der Kliffkante 1 sm SO von Sistiana und 1 sm weiter das Aquädukt von Aurisina. Südöstlich davon liegt ein kleiner Bootshafen, darüber der Ort Santa Croce di Trieste. Auf der Landspitze Miramare steht das weithin sichtbare Schloss.
 
 ### Valle Grignano
 
@@ -47,10 +47,10 @@ Valle Grignano ist ein kleiner Hafen in einer Bucht an der Nordwestseite von Mir
 
 Barcola ist ein kleiner Hafen 2,2 sm SO von Miramare in der nordwestlichen Zufahrt nach Triest, mit Winkelwellenbrecher und Mole, zwei Becken mit 2,5 bis 3,5 m Tiefe, vor allem für Sportboote.
 
-### Leitungen, Wasserungs- und Schutzgebiete
+### Wasserleitung, Wasserungs- und Schutzgebiete
 
 Vor dieser Küste verläuft zwischen Duino und Triest eine Wasserleitung am Grund, die ein dauerhaftes Hindernis bildet; in ihrer Nähe sind Ankern und Fischen verboten (siehe 1.6).
 
 Bei 45°44,8'N, 13°37,6'E und 45°42,5'N, 13°40,9'E liegen Wasserungsgebiete für Löschflugzeuge (Stand 2025).
 
-Zwischen Sistiana und Barcola bestehen Meeresschutzgebiete. Die Küstenbeschreibung und der Lageplan geben keine Freigabe zur Einfahrt oder zum Ankern in diesen Bereichen; die örtlichen Schutzgebietsgrenzen und Nutzungsregeln sind vor der Fahrt gesondert zu prüfen.
+Zwischen Sistiana und Barcola bestehen Meeresschutzgebiete. Ihre Grenzen und die örtlichen Regeln für Einfahren und Ankern sind vor der Fahrt gesondert zu prüfen; Küstenbeschreibung und Lageplan ersetzen das nicht.

@@ -1,0 +1,18 @@
+bericht: editorial/sprachlektorat-kapitel-4-2026-12-09.md
+befunde:
+- id: b-013
+  abschnitt: sec-04-03-portoroz
+  art: sprache
+  schweregrad: gering
+  befund: "„Rt Sveti Bernard“ und „Uvala Portorož“ sind kroatische Namensformen an slowenischer Küste (slowenisch Bernardin, Portoroški zaliv)."
+  richtung: Landesschreibweise prüfen und angleichen, andere Form ggf. in Klammern.
+  frage: Slowenische Namensformen (Bernardin, Portoroški zaliv) verwenden?
+  status: erledigt
+- id: b-014
+  abschnitt: sec-04-03-portoroz
+  art: sprache
+  schweregrad: gering
+  befund: 4.3 nennt im ersten Satz keine Position, anders als 4.1 und 4.2.
+  richtung: Position aus story/places.yml nach Prüfung in Grad und Minuten ergänzen.
+  frage: Position von Portorož im ersten Satz ergänzen?
+  status: erledigt
