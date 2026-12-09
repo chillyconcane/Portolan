@@ -81,58 +81,73 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-cabo-de-palos-und-islas-hormigas
+    public: true
     title: Cabo de Palos und Islas Hormigas
     path: chapters/01-cabo-de-palos-und-islas-hormigas
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Cap de Palos und die vorgelagerten Hormigas
       path: chapters/01-cabo-de-palos-und-islas-hormigas/sections/01-ueberblick.md
     - id: sec-01-02-getrennte-schutzgebietsregelungen
+      public: false
       title: Getrennte Schutzgebietsregelungen
       path: chapters/01-cabo-de-palos-und-islas-hormigas/sections/02-getrennte-schutzgebietsregelungen.md
   - id: ch-02-mar-menor-und-san-pedro-del-pinatar
+    public: true
     title: Mar Menor und San Pedro del Pinatar
     path: chapters/02-mar-menor-und-san-pedro-del-pinatar
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: La Manga, Estacio und Mar Menor
       path: chapters/02-mar-menor-und-san-pedro-del-pinatar/sections/01-ueberblick.md
     - id: sec-02-02-san-pedro-del-pinatar
+      public: false
       title: San Pedro del Pinatar
       path: chapters/02-mar-menor-und-san-pedro-del-pinatar/sections/02-san-pedro-del-pinatar.md
   - id: ch-03-torrevieja
+    public: true
     title: Torrevieja
     path: chapters/03-torrevieja
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Torrevieja und die Hafenfunktionen
       path: chapters/03-torrevieja/sections/01-ueberblick.md
     - id: sec-03-02-cervera-und-guardamar
+      public: false
       title: Cervera und Guardamar
       path: chapters/03-torrevieja/sections/02-cervera-und-guardamar.md
   - id: ch-04-santa-pola-und-tabarca
+    public: true
     title: Santa Pola und Tabarca
     path: chapters/04-santa-pola-und-tabarca
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Santa Pola
       path: chapters/04-santa-pola-und-tabarca/sections/01-ueberblick.md
     - id: sec-04-02-tabarca-und-der-freu
+      public: false
       title: Tabarca und der Freu
       path: chapters/04-santa-pola-und-tabarca/sections/02-tabarca-und-der-freu.md
   - id: ch-05-alicante
+    public: true
     title: Alicante
     path: chapters/05-alicante
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: 'Alicante: Bucht und Landmarken'
       path: chapters/05-alicante/sections/01-ueberblick.md
     - id: sec-05-02-reede-und-winterlicher-wind
+      public: false
       title: Reede und winterlicher Wind
       path: chapters/05-alicante/sections/02-reede-und-winterlicher-wind.md
 public:
