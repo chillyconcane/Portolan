@@ -2,11 +2,11 @@
 id: sec-03-02-koper
 number: '3.2'
 title: Koper
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 3.2 Koper
@@ -29,13 +29,15 @@ Offener Faktenpunkt: Die Skizze img-02-03-koper-marina (OpenSeaMap 05.12.2026) z
 
 Überarbeitung 09.12.2026 nach Strukturlektorat (editorial/kapitel-03-strukturlektorat-2026-12-09.md): Ansteuerung und Feuer ergänzt (b-003), Marina Koper aus 3.4 hierher (b-001), Fischnetzwarnung nach 3.1 (b-010), verneinende Schlussfolgerung zur Lotsenpflicht ersetzt (b-006).
 
+Überarbeitung 09.12.2026 nach Sprachlektorat (editorial/kapitel-03-sprachlektorat-2026-12-09.md): Wiederholung „Westseite der Stadt“ (b-005), Bearbeitungsvermerk an der Marina durch Stand und Handlungshinweis ersetzt, Einzelpunkt als Satz (b-006, b-007), Stand einheitlich „Stand 2025“ (b-008).
+
 ## Manuskript
 
 Koper (italienisch Capodistria, 45°33'N, 13°44'E) liegt im Nordostteil der Bucht auf leicht ansteigendem Felsgelände, das von See aus wie eine Insel wirkt. An der Westseite der Stadt liegt ein kleiner, von zwei Molen gebildeter alter Hafen für Fischer und kleine Fahrzeuge, wenig nordöstlich davon die Marina Koper. Nördlich der Stadt erstreckt sich entlang des Ostufers der große Handelshafen mit Liegeplätzen für Massengut, Container, Ro-Ro und Tanker.
 
 ### Koper – Ansteuerung und Feuer
 
-Die Berufsschifffahrt läuft über eine in der Seekarte eingetragene Baggerrinne mit 15 m Solltiefe zum Becken 1; die Lotsen steigen westlich der befeuerten Ansteuerungstonne auf 45°33,8'N, 13°41,6'E über (2025). Marina und alter Hafen liegen an der Westseite der Stadt, abseits der Becken des Handelshafens.
+Die Berufsschifffahrt läuft über eine in der Seekarte eingetragene Baggerrinne mit 15 m Solltiefe zum Becken 1; die Lotsen steigen westlich der befeuerten Ansteuerungstonne auf 45°33,8'N, 13°41,6'E über (Stand 2025). Alter Hafen und Marina liegen abseits der Becken des Handelshafens.
 
 Am alten Hafen zeigt die Nordmole Fl(2)R 10s, 7 m, 4 sm von einem roten Metallturm, die Südmole Fl G 5s, 7 m, 4 sm. Die Marina-Einfahrt 0,2 sm NO davon ist mit Fl R 5s und Fl(2)G 5s befeuert, beide 7 m, 3 sm (Stand November 2025).
 
@@ -43,14 +45,14 @@ Am alten Hafen zeigt die Nordmole Fl(2)R 10s, 7 m, 4 sm von einem roten Metalltu
 
 ### Marina Koper
 
-- Marina Koper am Rand der Altstadt: rund 75 Plätze bis 18 m, UKW 17 (Angaben aus früherer Recherche, nicht aktuell beim Betreiber bestätigt). Die Plätze im alten Hafen südwestlich davon sind meist von Einheimischen belegt.
+Die Marina Koper am Rand der Altstadt hat rund 75 Plätze für Boote bis 18 m und ist auf UKW 17 erreichbar (Stand vor 2026; vor dem Anlaufen beim Betreiber erfragen). Die Plätze im alten Hafen südwestlich davon sind meist von Einheimischen belegt.
 
 ### Koper – Hafenbehörde und Lotsen
 
-- Hafenbehörde (Uprava za pomorstvo, Hafenkapitän Koper): UKW 7, 8, 12 und 16, Tel. +386 5 663 2106 (2025).
-- Lotsenstation: UKW 8 und 16 (2025). Zur Lotsenpflicht der Berufsschifffahrt siehe 3.4.
+- Hafenbehörde (Uprava za pomorstvo, Hafenkapitän Koper): UKW 7, 8, 12 und 16, Tel. +386 5 663 2106 (Stand 2025).
+- Lotsenstation: UKW 8 und 16 (Stand 2025). Zur Lotsenpflicht der Berufsschifffahrt siehe 3.4.
 
 ### Koper – Ankergebiete und Verkehr
 
-- Die Ankergebiete der Berufsschifffahrt liegen in 18 bis 24 m Tiefe auf Schlick südwestlich und nordwestlich von Rt Debeli (2025). Es sind keine ausgewiesenen Yachtankerplätze.
+- Die Ankergebiete der Berufsschifffahrt liegen in 18 bis 24 m Tiefe auf Schlick südwestlich und nordwestlich von Rt Debeli (Stand 2025). Für Yachten sind sie nicht ausgewiesen.
 - In den Zufahrten sind viele Fischerboote unterwegs.

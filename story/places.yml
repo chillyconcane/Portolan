@@ -499,12 +499,13 @@ places:
     source: estimate
     note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt von Porto San Rocco, nördlich der Einfahrtsfeuer. Herleitung: OSM-Marina way/42327231; Feuer rot 45.6101 N 13.7519 E, grün 45.6105 N 13.7525 E. Sicherheit: hoch. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-koperski-zaliv
-  name: Koperski zaliv
+  name: Koprski zaliv
   kind: Bucht
   sections:
   - sec-03-01-koperski-zaliv
   aliases:
   - Baia di Capodistria
+  - Koperski zaliv
   position:
     lat: 45.55
     lon: 13.66667

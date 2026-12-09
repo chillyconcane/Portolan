@@ -2,11 +2,11 @@
 id: sec-03-04-anlaufen-sloweniens
 number: '3.4'
 title: Anlaufen Sloweniens
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 3.4 Anlaufen Sloweniens
@@ -27,26 +27,28 @@ Offen (INITIAL #1305, b-004): zugelassene Grenzübergänge für Yachten und aktu
 
 Überarbeitung 09.12.2026 nach Strukturlektorat (editorial/kapitel-03-strukturlektorat-2026-12-09.md): Variante a zu b-005 (auf slowenische Besonderheiten gekürzt, Allgemeines im Überblicksband); Marinas nach 3.2 und 3.3 (b-001); Reihenfolge für Yachten (b-004); verneinende Schlüsse, Recherchebezug und Schlussabsatz entfernt (b-007, b-008); Zwischenüberschriften gekürzt (b-011).
 
+Überarbeitung 09.12.2026 nach Sprachlektorat (editorial/kapitel-03-sprachlektorat-2026-12-09.md): Floskel „Angaben ohne Gewähr“ gestrichen (b-010), allgemeine Einreisesätze auf einen Satz verdichtet (b-011), Recherchevermerk „amtliche Angaben, abgerufen“ und Quellreferat „sind beschrieben“ ersetzt (b-012, b-013), Einzelpunkte als Sätze (b-007), „darunterfällt“ (b-014).
+
 ## Manuskript
 
-Die allgemeinen Regeln zu Einreise, Zoll und Bootsdokumenten stehen im Überblicksband der Serie Adria. Dieser Abschnitt nennt, was beim Anlaufen Sloweniens dazukommt. Angaben ohne Gewähr.
+Die allgemeinen Regeln zu Einreise, Zoll und Bootsdokumenten stehen im Überblicksband der Serie Adria. Hier steht, was beim Anlaufen Sloweniens dazukommt.
 
 ### Personen und Schiff
 
-Italien, Slowenien und Kroatien gehören zum Schengen-Raum. Wer von außerhalb dieses Raums ankommt, erledigt die Personenkontrolle an einem zugelassenen Grenzübergang; welche slowenischen Häfen das derzeit für Yachten sind, ist vor der Ankunft bei der Polizei zu erfragen. Für die Einreise zählen Staatsangehörigkeit und Aufenthaltsrecht jedes Crewmitglieds. Flagge, Registrierung, Nutzung und Zollstatus des Schiffs sind eine eigene Frage. Ein freier Liegeplatz in einer Marina ersetzt weder Grenzkontrolle noch Zollklärung.
+Slowenien gehört wie Italien und Kroatien zum Schengen-Raum. Wer von außerhalb dieses Raums ankommt, erledigt die Personenkontrolle an einem zugelassenen Grenzübergang; welche slowenischen Häfen das derzeit für Yachten sind, ist vor der Ankunft bei der Polizei zu erfragen. Einreise der Crew und Zollstatus des Schiffs werden getrennt geklärt, und ein Platz in einer Marina ersetzt keines von beiden.
 
 ### Registrierung
 
-- Für ausländische Sportboote ohne Registrierung ist vor der Reise zu klären, welche Eigentums-, Registrierungs- und Befähigungsnachweise Slowenien anerkennt.
+Welche Eigentums-, Registrierungs- und Befähigungsnachweise Slowenien für ausländische Sportboote ohne Registrierung anerkennt, ist vor der Reise zu klären.
 
 ### Koper VTS
 
-- Koper VTS überwacht die slowenischen inneren Gewässer und das Küstenmeer. Teilnahmepflichtig sind Schiffe ab 300 BRZ (Bruttoraumzahl) und Sportboote ab 45 m Länge; für kleinere Yachten ist die Teilnahme nicht vorgeschrieben. Teilnehmende Fahrzeuge nehmen eine Stunde vor Einfahrt Kontakt auf und halten während der Fahrt und vor Anker Hörwache auf UKW 69. Rufname „Koper VTS“, Arbeitskanal 69, Ausweichkanal 72, Sicherheitsinformationen auf Kanal 07; Kommunikation auf Englisch oder Slowenisch (amtliche Angaben, abgerufen Dezember 2026).
+Koper VTS überwacht die slowenischen inneren Gewässer und das Küstenmeer. Teilnahmepflichtig sind Schiffe ab 300 BRZ (Bruttoraumzahl) und Sportboote ab 45 m Länge; kleinere Yachten müssen nicht teilnehmen. Teilnehmende Fahrzeuge melden sich eine Stunde vor der Einfahrt und halten während der Fahrt und vor Anker Hörwache auf UKW 69. Rufname „Koper VTS“, Arbeitskanal 69, Ausweichkanal 72, Sicherheitsinformationen auf Kanal 07; Sprache Englisch oder Slowenisch (Stand Dezember 2026).
 
 ### Verfahren der Berufsschifffahrt
 
-- Für Handelsschiffe sind Voranmeldungen von Ankunftszeit und Tiefgang 24 Stunden vorher, bei Gefahrgut 48 Stunden vorher, und eine Lotsenpflicht über 500 BRZ beschrieben (2025). Ob eine bestimmte Yacht darunter fällt, beantwortet die Hafenbehörde (3.2).
+Handelsschiffe melden Ankunftszeit und Tiefgang 24 Stunden vorher an, bei Gefahrgut 48 Stunden vorher; über 500 BRZ gilt Lotsenpflicht (Stand 2025). Ob eine bestimmte Yacht darunterfällt, beantwortet die Hafenbehörde (3.2).
 
 ### Seekarten und Berichtigungen
 
-- Amtliche slowenische Seekarten: Koprski zaliv 01 (INT 3469), Piranski zaliv 02, Tržaški zaliv 03 und Pristanišče Koper 04; Berichtigungen erscheinen monatlich in den Obvestila za pomorščake der Seefahrtsbehörde.
+Amtliche slowenische Seekarten sind Koprski zaliv 01 (INT 3469), Piranski zaliv 02, Tržaški zaliv 03 und Pristanišče Koper 04. Berichtigungen erscheinen monatlich in den Obvestila za pomorščake der Seefahrtsbehörde.
