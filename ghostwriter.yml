@@ -89,117 +89,151 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-zum-gebrauch-des-buchs
+    public: true
     title: Zum Gebrauch des Buchs
     path: chapters/01-zum-gebrauch-des-buchs
     status: ready_for_approval
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md
     - id: sec-01-02-grundlage-und-stand
+      public: false
       title: Grundlage und Stand
       path: chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md
     - id: sec-01-03-einheiten-und-richtungen
+      public: false
       title: Einheiten und Richtungen
       path: chapters/01-zum-gebrauch-des-buchs/sections/03-einheiten-und-richtungen.md
     - id: sec-01-04-ortsnamen
+      public: false
       title: Ortsnamen
       path: chapters/01-zum-gebrauch-des-buchs/sections/04-ortsnamen.md
     - id: sec-01-05-was-das-buch-nicht-beschreibt
+      public: false
       title: Was das Buch nicht beschreibt
       path: chapters/01-zum-gebrauch-des-buchs/sections/05-was-das-buch-nicht-beschreibt.md
     - id: sec-01-06-nicht-zur-navigation
+      public: false
       title: Nicht zur Navigation
       path: chapters/01-zum-gebrauch-des-buchs/sections/06-nicht-zur-navigation.md
   - id: ch-02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer
+    public: true
     title: Wind in der Straße von Gibraltar und im Alboránmeer
     path: chapters/02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer
     status: ready_for_approval
     sections:
     - id: sec-02-01-levante-und-poniente
+      public: false
       title: Levante und Poniente
       path: chapters/02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer/sections/01-levante-und-poniente.md
     - id: sec-02-02-gibraltar
+      public: false
       title: Gibraltar
       path: chapters/02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer/sections/02-gibraltar.md
     - id: sec-02-03-costa-del-sol-und-alboranmeer
+      public: false
       title: Costa del Sol und Alboránmeer
       path: chapters/02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer/sections/03-costa-del-sol-und-alboranmeer.md
     - id: sec-02-04-sicht
+      public: false
       title: Sicht
       path: chapters/02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer/sections/04-sicht.md
   - id: ch-03-stroemung-gezeiten-und-seegang
+    public: true
     title: Strömung, Gezeiten und Seegang
     path: chapters/03-stroemung-gezeiten-und-seegang
     status: ready_for_approval
     sections:
     - id: sec-03-01-stroemung-in-der-meerenge
+      public: false
       title: Strömung in der Meerenge
       path: chapters/03-stroemung-gezeiten-und-seegang/sections/01-stroemung-in-der-meerenge.md
     - id: sec-03-02-stromkabbelungen
+      public: false
       title: Stromkabbelungen
       path: chapters/03-stroemung-gezeiten-und-seegang/sections/02-stromkabbelungen.md
     - id: sec-03-03-gezeiten
+      public: false
       title: Gezeiten
       path: chapters/03-stroemung-gezeiten-und-seegang/sections/03-gezeiten.md
     - id: sec-03-04-stroeme-vor-gibraltar
+      public: false
       title: Ströme vor Gibraltar
       path: chapters/03-stroemung-gezeiten-und-seegang/sections/04-stroeme-vor-gibraltar.md
     - id: sec-03-05-seegang
+      public: false
       title: Seegang
       path: chapters/03-stroemung-gezeiten-und-seegang/sections/05-seegang.md
   - id: ch-04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk
+    public: true
     title: Verkehrstrennungsgebiet, Betonnung, Karten, Wetterberichte und Funk
     path: chapters/04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk
     status: review
     sections:
     - id: sec-04-01-verkehrstrennungsgebiet-und-meldesystem
+      public: false
       title: Verkehrstrennungsgebiet und Meldesystem
       path: chapters/04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk/sections/01-verkehrstrennungsgebiet-und-meldesystem.md
     - id: sec-04-02-gibraltar-vts
+      public: false
       title: Gibraltar VTS
       path: chapters/04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk/sections/02-gibraltar-vts.md
     - id: sec-04-03-betonnung-und-thunfischnetze
+      public: false
       title: Betonnung und Thunfischnetze
       path: chapters/04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk/sections/03-betonnung-und-thunfischnetze.md
     - id: sec-04-04-wichtige-leuchtfeuer
+      public: false
       title: Wichtige Leuchtfeuer
       path: chapters/04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk/sections/04-wichtige-leuchtfeuer.md
     - id: sec-04-05-seekarten-wetterberichte-und-seenotrettung
+      public: false
       title: Seekarten, Wetterberichte und Seenotrettung
       path: chapters/04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk/sections/05-seekarten-wetterberichte-und-seenotrettung.md
   - id: ch-05-formalitaeten-in-spanien-und-gibraltar
+    public: true
     title: Formalitäten in Spanien und Gibraltar
     path: chapters/05-formalitaeten-in-spanien-und-gibraltar
     status: review
     sections:
     - id: sec-05-01-spanien
+      public: false
       title: Spanien
       path: chapters/05-formalitaeten-in-spanien-und-gibraltar/sections/01-spanien.md
     - id: sec-05-02-gibraltar
+      public: false
       title: Gibraltar
       path: chapters/05-formalitaeten-in-spanien-und-gibraltar/sections/02-gibraltar.md
     - id: sec-05-03-meldepflicht-der-berufsschifffahrt
+      public: false
       title: Meldepflicht der Berufsschifffahrt
       path: chapters/05-formalitaeten-in-spanien-und-gibraltar/sections/03-meldepflicht-der-berufsschifffahrt.md
   - id: ch-06-sperr-und-schutzgebiete
+    public: true
     title: Sperr- und Schutzgebiete
     path: chapters/06-sperr-und-schutzgebiete
     status: review
     sections:
     - id: sec-06-01-orcas-in-der-meerenge
+      public: false
       title: Orcas in der Meerenge
       path: chapters/06-sperr-und-schutzgebiete/sections/01-orcas-in-der-meerenge.md
     - id: sec-06-02-wale
+      public: false
       title: Wale
       path: chapters/06-sperr-und-schutzgebiete/sections/02-wale.md
     - id: sec-06-03-meeresschutzgebiete
+      public: false
       title: Meeresschutzgebiete
       path: chapters/06-sperr-und-schutzgebiete/sections/03-meeresschutzgebiete.md
     - id: sec-06-04-militaerische-gebiete-und-sperrgebiete
+      public: false
       title: Militärische Gebiete und Sperrgebiete
       path: chapters/06-sperr-und-schutzgebiete/sections/04-militaerische-gebiete-und-sperrgebiete.md
     - id: sec-06-05-wracks-leitungen-und-kabel
+      public: false
       title: Wracks, Leitungen und Kabel
       path: chapters/06-sperr-und-schutzgebiete/sections/05-wracks-leitungen-und-kabel.md
 public:
