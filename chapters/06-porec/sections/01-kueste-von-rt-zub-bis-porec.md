@@ -31,13 +31,13 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Rt Zub
 
-Rt Zub (italienisch Dente, 45°18'N, 13°34'E) bildet die Südseite der Einfahrt zur Luka Mirna (5.5) und trägt ein Leuchtfeuer. Poreč liegt 4,3 sm südlich. Die Küste dazwischen ist unregelmäßig und von Riffen gesäumt, die stellenweise 1,7 sm weit hinausreichen. Etwa 1 sm südlich von Rt Zub liegt die Untiefe Plićina Civran; eine Nordkardinalbake an ihrer Nordwestseite und eine Westkardinalbake an ihrer Südwestseite bezeichnen sie.
+Rt Zub (italienisch Dente, 45°18'N, 13°34'E) bildet die Südseite der Einfahrt zur Luka Mirna (5.5) und trägt ein Leuchtfeuer. Poreč liegt 4,3 sm südlich. Die Küste dazwischen ist unregelmäßig und von Riffen gesäumt, die stellenweise 1,7 sm weit hinausreichen. Etwa 1 sm südlich von Rt Zub liegt die Untiefe Plićina Civran. Sie ist mit einer Nordkardinalbake an der Nordwestseite und einer Westkardinalbake an der Südwestseite bezeichnet.
 
 ![](bild:img-02-06-rt-zub-lageplan)
 
 ### Marina Červar-Porat
 
-Die Marina Červar-Porat liegt rund 3 sm nördlich von Poreč und hat rund 260 Plätze für Boote bis 25 m. Sie liegt an der riffgesäumten Küste; ohne Ortskenntnis läuft man bei Tag und nach aktueller Seekarte ein. Platz, Tiefe und Arbeitskanal vor Ankunft bei der Marina erfragen.
+Die Marina Červar-Porat liegt rund 3 sm nördlich von Poreč und hat rund 260 Plätze für Boote bis 25 m. Die Zufahrt führt durch den Riffgürtel; ohne Ortskenntnis bei Tag und nach aktueller Seekarte einlaufen. Platz, Tiefe und Arbeitskanal vor Ankunft bei der Marina erfragen.
 
 ### Rt Zub – Feuer
 

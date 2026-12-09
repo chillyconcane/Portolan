@@ -31,7 +31,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Küste zwischen Poreč und Limski kanal
 
-Der Limski kanal (7.1) liegt 6 sm südlich von Poreč. Die Küste dazwischen ist niedriger als weiter südlich und von Inselchen, Felsen und Untiefen gesäumt, die bis 1,5 sm hinausreichen. Wer keine Ortskenntnis hat und nicht einen der kleinen Häfen dieser Küste anläuft, hält hier gut Abstand. Rund 2 sm SSW von Poreč trägt das Inselchen Otočić Visoki (Altijez) ein Feuer.
+Der Limski kanal (7.1) liegt 6 sm südlich von Poreč. Die Küste dazwischen ist niedriger als weiter südlich und von Inselchen, Felsen und Untiefen gesäumt, die bis 1,5 sm hinausreichen. Ohne Ortskenntnis hier gut Abstand halten, sofern kein Hafen dieser Küste das Ziel ist. Rund 2 sm SSW von Poreč trägt das Inselchen Otočić Visoki (Altijez) ein Feuer.
 
 ### Zelena laguna
 
@@ -39,11 +39,11 @@ In der Zelena laguna, rund 1,5 sm südlich von Poreč, liegt die Marina Parentiu
 
 ### Funtana
 
-Die Marina Funtana liegt rund 3 sm südlich von Poreč und hat rund 180 bis 200 Plätze für Boote bis 20 m bei 1,5 bis 4,5 m Tiefe. In den Zufahrten von N und S liegen bis 0,5 sm vor der Küste viele Felsinselchen und Untiefen. Platz und Arbeitskanal vor Ankunft bei der Marina erfragen.
+Die Marina Funtana liegt rund 3 sm südlich von Poreč und hat 180 bis 200 Plätze für Boote bis 20 m bei 1,5 bis 4,5 m Tiefe. In den Zufahrten von N und S liegen bis 0,5 sm vor der Küste viele Felsinselchen und Untiefen. Platz und Arbeitskanal vor Ankunft bei der Marina erfragen.
 
 ### Vrsar
 
-Vrsar liegt knapp 5 sm südlich von Poreč. Vor der Einfahrt trägt das Inselchen Otočić Galiner ein Feuer, ein zweites steht auf dem Molenkopf des Stadthafens. Die Marina Vrsar im Hafen hat rund 220 Plätze für Boote bis 50 m; angegeben werden bis 12 m Tiefe. Platz, Tiefe und Arbeitskanal vor Ankunft bei der Marina erfragen.
+Vrsar liegt knapp 5 sm südlich von Poreč. Vor der Einfahrt trägt das Inselchen Otočić Galiner ein Feuer, ein zweites steht auf dem Molenkopf des Stadthafens. Die Marina Vrsar im Hafen hat rund 220 Plätze für Boote bis 50 m; die Tiefe soll bis 12 m betragen. Platz, Tiefe und Arbeitskanal vor Ankunft bei der Marina erfragen.
 
 ### Küste bis Vrsar – Feuer
 
