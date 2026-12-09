@@ -81,50 +81,63 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-ithaka
+    public: true
     title: Ithaka
     path: chapters/01-ithaka
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Ithaka und der Golf von Molos
       path: chapters/01-ithaka/sections/01-ueberblick.md
     - id: sec-01-02-vathi-und-frikes
+      public: false
       title: Vathi und Frikes
       path: chapters/01-ithaka/sections/02-vathi-und-frikes.md
   - id: ch-02-fiskardo-und-nordkefalonia
+    public: true
     title: Fiskardo und Nordkefalonia
     path: chapters/02-fiskardo-und-nordkefalonia
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Fiskardo und die nördlichen Kaps
       path: chapters/02-fiskardo-und-nordkefalonia/sections/01-ueberblick.md
     - id: sec-02-02-assos-und-die-offene-westseite
+      public: false
       title: Assos und die offene Westseite
       path: chapters/02-fiskardo-und-nordkefalonia/sections/02-assos-und-die-offene-westseite.md
   - id: ch-03-sami-und-poros
+    public: true
     title: Sami und Poros
     path: chapters/03-sami-und-poros
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Sami und Agia Efimia
       path: chapters/03-sami-und-poros/sections/01-ueberblick.md
     - id: sec-03-02-poros-und-die-suedostkueste
+      public: false
       title: Poros und die Südostküste
       path: chapters/03-sami-und-poros/sections/02-poros-und-die-suedostkueste.md
   - id: ch-04-argostoli-und-lixouri
+    public: true
     title: Argostoli und Lixouri
     path: chapters/04-argostoli-und-lixouri
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Golf von Argostoli und Lixouri
       path: chapters/04-argostoli-und-lixouri/sections/01-ueberblick.md
     - id: sec-04-02-argostoli-innere-bucht-und-hindernisse
+      public: false
       title: 'Argostoli: innere Bucht und Hindernisse'
       path: chapters/04-argostoli-und-lixouri/sections/02-argostoli-innere-bucht-und-hindernisse.md
     - id: sec-04-03-vardiani-und-suedliche-anfahrt
+      public: false
       title: Vardiani und südliche Anfahrt
       path: chapters/04-argostoli-und-lixouri/sections/03-vardiani-und-suedliche-anfahrt.md
 style:
