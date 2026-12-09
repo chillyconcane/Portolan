@@ -3222,3 +3222,17 @@ entries:
   by: chillyconcane
   commit: 04bcc02b5377dae2a25a9208a90e55b2d2a3b638
   note: 'Kapitelfreigabe Peter 09.12.2026 (Entscheidungskarte im Projekt-Thread), NACHARBEIT #1629'
+- kind: section
+  action: revoked
+  id: sec-03-01-koperski-zaliv
+  at: '2026-12-09T13:15:00+00:00'
+  by: ploeffler
+  commit: ea3d004ee0324e512821ec2dbf03135b44647b58
+  note: 'Kapitellektorat Kapitel 3 umsetzen (b-001, b-008), Freigabe Peter 09.12.2026 „Geschlossene öffnen und offen lassen“ (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-03-04-anlaufen-sloweniens
+  at: '2026-12-09T13:15:00+00:00'
+  by: ploeffler
+  commit: ea3d004ee0324e512821ec2dbf03135b44647b58
+  note: 'Kapitellektorat Kapitel 3 umsetzen (b-001, b-008), Freigabe Peter 09.12.2026 „Geschlossene öffnen und offen lassen“ (NACHARBEIT #1629)'
