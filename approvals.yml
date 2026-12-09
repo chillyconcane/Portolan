@@ -2487,3 +2487,24 @@ entries:
   by: chat
   commit: b1f2d3a5bcb6f781d0a8402b8e544bf24a2b859f
   note: 'Strukturlektorat Kapitel 2 umsetzen, Freigabe Peter 09.12.2026, NACHARBEIT #1629'
+- kind: section
+  action: granted
+  id: sec-02-01-sistiana-bis-barcola
+  at: '2026-12-09T10:44:19+00:00'
+  by: chat
+  commit: 9af6eae6ee909e5033c2b54c6376de1ac68c6f7f
+  note: content_sha256=4023cd4bc095d96e7d47bb56436db2cd77516718f3c95de54d44e08bd9d77679
+- kind: section
+  action: granted
+  id: sec-02-02-porto-di-trieste
+  at: '2026-12-09T10:44:19+00:00'
+  by: chat
+  commit: 9af6eae6ee909e5033c2b54c6376de1ac68c6f7f
+  note: content_sha256=1c15cc10894158375835a84d5373c5976298fe22ee82eb8a10aedc3aa50a8191
+- kind: section
+  action: granted
+  id: sec-02-03-baia-di-muggia
+  at: '2026-12-09T10:44:19+00:00'
+  by: chat
+  commit: 9af6eae6ee909e5033c2b54c6376de1ac68c6f7f
+  note: content_sha256=4fd2dd403ca38d39efd82aa32ff55e02cae9a053a11ed306f26f1e6aae930977

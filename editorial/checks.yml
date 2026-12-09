@@ -520,3 +520,18 @@ checks:
   report: editorial/kapitel-02-strukturlektorat-2026-12-09.md
   note: Strukturlektorat Kapitel 2, nur Diagnose; 4 wesentliche Aufbaubefunde.
   notes: 10
+- id: pr-022
+  kind: structure
+  scope:
+  - ch-02-triest
+  date: '2026-12-09'
+  result: passed
+  time: '10:44'
+  commit: 9af6eae6ee909e5033c2b54c6376de1ac68c6f7f
+  digests:
+    sec-02-01-sistiana-bis-barcola: sha256:4023cd4bc095d96e
+    sec-02-02-porto-di-trieste: sha256:1c15cc1089415837
+    sec-02-03-baia-di-muggia: sha256:4fd2dd403ca38d39
+  report: editorial/kapitel-02-strukturlektorat-2026-12-09.md
+  note: Wiederholung nach Umsetzung; kein neuer Strukturbefund.
+  notes: 0
