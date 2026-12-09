@@ -28,12 +28,12 @@ def mapdraw(fig,rect,b,markers=True):
  geo=json.loads((R/'source'/key/'kuestenlinien.geojson').read_text())
  # Union the tiled land polygons in a local mask: tile edges must not become fictional coasts.
  from PIL import ImageDraw
- mw,mh=1300,1000;mask=Image.new('L',(mw,mh),0);draw=ImageDraw.Draw(mask)
- def px(ring):return [((x-west)/dx*(mw-1),(y-south)/dy*(mh-1)) for x,y in ring]
+ W0=west-dx*.035;E0=east+dx*.035;S0=south-dy*.04;N0=north+dy*.04;mw,mh=1400,1100;mask=Image.new('L',(mw,mh),0);draw=ImageDraw.Draw(mask)
+ def px(ring):return [((x-W0)/(E0-W0)*(mw-1),(y-S0)/(N0-S0)*(mh-1)) for x,y in ring]
  for feat in geo['features']:
   rings=feat['geometry']['coordinates'];draw.polygon(px(rings[0]),fill=1)
   for ring in rings[1:]:draw.polygon(px(ring),fill=0)
- z=np.array(mask);xx=np.linspace(west,east,mw);yy=np.linspace(south,north,mh)
+ z=np.array(mask);xx=np.linspace(W0,E0,mw);yy=np.linspace(S0,N0,mh)
  fill=ax.contourf(xx,yy,z,levels=[.5,1.5],colors=['#e9e4d1'],hatches=['/'],zorder=2)
  fill.set_edgecolor('#bdb89f');fill.set_linewidth(0)
  coast=ax.contour(xx,yy,z,levels=[.5],colors=['#645f48'],linewidths=.85,zorder=3)
@@ -101,8 +101,8 @@ for bi,b in enumerate(BOOKS):
   while art.get_window_extent(fig.canvas.get_renderer()).x1>fig.bbox.width*.92:
    fs-=1;art.set_fontsize(fs);fig.canvas.draw()
  if subtitle:fig.text(.085,.67-(len(lines)-1)*.062,'\n'.join(wrap(subtitle,42)),fontsize=11,color=INK,va='top',linespacing=1.5)
- fig.add_artist(Rectangle((.07,.11),.86,.365,transform=fig.transFigure,facecolor=PAPER,edgecolor='none',zorder=0))
- mapdraw(fig,[.085,.12,.83,.345],b,markers=True)
+ fig.add_artist(Rectangle((.07,.11),.86,.465,transform=fig.transFigure,facecolor=PAPER,edgecolor='none',zorder=0))
+ mapdraw(fig,[.085,.12,.83,.44],b,markers=True)
  fig.text(.085,.073,'© OpenStreetMap-Mitwirkende · ODbL 1.0',fontsize=6.5,color='#62665d');save(fig,folder,'front')
  # Back: no seal or watermark; four book-specific paragraphs, quiet footer.
  paras=DATA[key][1].split('|')+[METHOD];assert len(paras)==4
@@ -116,7 +116,7 @@ for bi,b in enumerate(BOOKS):
    if not fits and line:ls.append(line);line=word
    else:line=test
   if line:ls.append(line)
-  for line in ls:fig.text(.09,y,line,fontsize=size,color=INK,va='top');y-=lineheight
+  for line in ls:fig.text(.09,y-lineheight*.78,line,fontsize=size,color=INK,va='baseline');y-=lineheight
   y-=.016
  assert y>.105,(key,y)
  for yy in [.089,.079]:

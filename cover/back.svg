@@ -6,11 +6,11 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-04T21:34:32.905843</dc:date>
+    <dc:date>2026-12-09T16:51:51.467489</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.10.7+dfsg1, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -205,45 +205,51 @@ L 393.12 607.176
 " style="fill: none; stroke: #b22e62; stroke-linecap: square"/>
   </g>
   <g id="text_1">
-   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="338.382375" transform="rotate(-0 38.88 338.382375)">Vieste und Peschici eröffnen den Band am Gargano. Die</text>
+   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="341.4" transform="rotate(-0 38.88 341.4)">Der Band beginnt an der Steilküste des Gargano mit Vieste,</text>
   </g>
   <g id="text_2">
-   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="352.382375" transform="rotate(-0 38.88 352.382375)">Tremiti-Inseln erweitern den Blick auf das vorgelagerte Revier.</text>
+   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="355.4" transform="rotate(-0 38.88 355.4)">Peschici und Rodi Garganico. Vorgelagert liegen die Isole Tremiti,</text>
   </g>
   <g id="text_3">
-   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="376.750375" transform="rotate(-0 38.88 376.750375)">Termoli, Vasto, Ortona und Pescara führen entlang der italienischen</text>
+   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="369.4" transform="rotate(-0 38.88 369.4)">Pianosa mit seiner Sperrzone und die kroatische Insel Palagruža.</text>
   </g>
   <g id="text_4">
-   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="390.750375" transform="rotate(-0 38.88 390.750375)">Adriaküste. Über San Benedetto und Civitanova reicht die</text>
+   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="393.768" transform="rotate(-0 38.88 393.768)">Nach Norden folgen Termoli, Vasto und Ortona, Pescara und</text>
   </g>
   <g id="text_5">
-   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="404.750375" transform="rotate(-0 38.88 404.750375)">Gliederung bis Ancona.</text>
+   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="407.768" transform="rotate(-0 38.88 407.768)">Giulianova, dann San Benedetto del Tronto, Porto San Giorgio und</text>
   </g>
   <g id="text_6">
-   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="429.118375" transform="rotate(-0 38.88 429.118375)">Fano, Pesaro, Rimini und Cervia setzen die Küstenstrecke fort.</text>
+   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="421.768" transform="rotate(-0 38.88 421.768)">Civitanova Marche. Vor der Küste stehen zahlreiche Öl- und</text>
   </g>
   <g id="text_7">
-   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="443.118375" transform="rotate(-0 38.88 443.118375)">Ravenna und Porto Garibaldi bilden den nördlichen Abschluss der</text>
+   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="435.768" transform="rotate(-0 38.88 435.768)">Gasplattformen mit Sperrgebieten.</text>
   </g>
   <g id="text_8">
-   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="457.118375" transform="rotate(-0 38.88 457.118375)">behandelten Hafenräume.</text>
+   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="460.136" transform="rotate(-0 38.88 460.136)">Ancona am Monte Conero, Senigallia, Fano und Pesaro leiten zur</text>
   </g>
   <g id="text_9">
-   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="481.486375" transform="rotate(-0 38.88 481.486375)">Die Informationen werden aus nautischen Publikationen, amtlichen</text>
+   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="474.136" transform="rotate(-0 38.88 474.136)">Romagna über: Cattolica, Riccione, Rimini, Cesenatico und Cervia.</text>
   </g>
   <g id="text_10">
-   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="495.486375" transform="rotate(-0 38.88 495.486375)">Angaben und ergänzenden Recherchen zusammengestellt. Quellen</text>
+   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="488.136" transform="rotate(-0 38.88 488.136)">Ravenna und Porto Garibaldi bilden den Übergang zum Po-Delta.</text>
   </g>
   <g id="text_11">
-   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="509.486375" transform="rotate(-0 38.88 509.486375)">und ihr Stand werden dokumentiert; offene Fragen bleiben</text>
+   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="512.504" transform="rotate(-0 38.88 512.504)">Die Informationen werden aus nautischen Publikationen, amtlichen</text>
   </g>
   <g id="text_12">
-   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="523.486375" transform="rotate(-0 38.88 523.486375)">kenntlich.</text>
+   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="526.504" transform="rotate(-0 38.88 526.504)">Angaben und ergänzenden Recherchen zusammengestellt. Quellen</text>
   </g>
   <g id="text_13">
-   <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2449b5" x="38.88" y="620.136" transform="rotate(-0 38.88 620.136)">REVIERFÜHRER MITTELMEER</text>
+   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="540.504" transform="rotate(-0 38.88 540.504)">und ihr Stand werden dokumentiert; offene Fragen bleiben</text>
   </g>
   <g id="text_14">
+   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #20283b" x="38.88" y="554.504" transform="rotate(-0 38.88 554.504)">kenntlich.</text>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2449b5" x="38.88" y="620.136" transform="rotate(-0 38.88 620.136)">REVIERFÜHRER MITTELMEER</text>
+  </g>
+  <g id="text_16">
    <text style="font-size: 12px; font-family: 'DejaVu Serif'; text-anchor: end; fill: #2449b5" x="393.12" y="620.136" transform="rotate(-0 393.12 620.136)">Portolan</text>
   </g>
  </g>
