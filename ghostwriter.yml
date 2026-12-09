@@ -81,58 +81,73 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-ciutadella
+    public: true
     title: Ciutadella
     path: chapters/01-ciutadella
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Naturhafen und Witterung
       path: chapters/01-ciutadella/sections/01-ueberblick.md
     - id: sec-01-02-westseite-und-cap-dartrutx
+      public: false
       title: Westseite und Cap d’Artrutx
       path: chapters/01-ciutadella/sections/02-westseite-und-cap-dartrutx.md
   - id: ch-02-die-nordkueste-und-fornells
+    public: true
     title: Die Nordküste und Fornells
     path: chapters/02-die-nordkueste-und-fornells
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Cavalleria und die Nordküste
       path: chapters/02-die-nordkueste-und-fornells/sections/01-ueberblick.md
     - id: sec-02-02-fornells
+      public: false
       title: Fornells
       path: chapters/02-die-nordkueste-und-fornells/sections/02-fornells.md
   - id: ch-03-addaia-und-cap-de-favaritx
+    public: true
     title: Addaia und Cap de Favàritx
     path: chapters/03-addaia-und-cap-de-favaritx
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Addaia
       path: chapters/03-addaia-und-cap-de-favaritx/sections/01-ueberblick.md
     - id: sec-03-02-favaritx-und-die-ostkueste
+      public: false
       title: Favàritx und die Ostküste
       path: chapters/03-addaia-und-cap-de-favaritx/sections/02-favaritx-und-die-ostkueste.md
   - id: ch-04-mao-mahon
+    public: true
     title: Maó (Mahón)
     path: chapters/04-mao-mahon
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Hafeneinschnitt und Verwechslungsgefahr
       path: chapters/04-mao-mahon/sections/01-ueberblick.md
     - id: sec-04-02-wind-strom-und-tiefenmeldungen
+      public: false
       title: Wind, Strom und Tiefenmeldungen
       path: chapters/04-mao-mahon/sections/02-wind-strom-und-tiefenmeldungen.md
   - id: ch-05-die-suedkueste
+    public: true
     title: Die Südküste
     path: chapters/05-die-suedkueste
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Illa de l’Aire und die Südküste
       path: chapters/05-die-suedkueste/sections/01-ueberblick.md
     - id: sec-05-02-freu-de-menorca
+      public: false
       title: Freu de Menorca
       path: chapters/05-die-suedkueste/sections/02-freu-de-menorca.md
 public:
