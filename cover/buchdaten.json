@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-marmarameer-thrakische-kueste",
+  "source_commit": "feb68c155408bdafad16170ee59b619800fa64fb",
+  "title": "Thrakische Küste",
+  "title_short": "Thrakische Küste",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

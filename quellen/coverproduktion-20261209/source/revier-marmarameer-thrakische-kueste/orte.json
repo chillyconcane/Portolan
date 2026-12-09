@@ -1,0 +1,79 @@
+{
+  "license": "ODbL-1.0",
+  "places": [
+    {
+      "label": "Şarköy",
+      "osm": {
+        "type": "node",
+        "id": 365352543,
+        "lat": 40.6148728,
+        "lon": 27.1121862,
+        "tags": {
+          "name": "Şarköy",
+          "place": "town",
+          "wikidata": "Q388544"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Tekirdağ",
+      "osm": {
+        "type": "node",
+        "id": 1846826471,
+        "lat": 40.9781214,
+        "lon": 27.5107799,
+        "tags": {
+          "name": "Tekirdağ",
+          "place": "city",
+          "wikidata": "Q182009"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Marmara Ereğlisi",
+      "osm": {
+        "type": "relation",
+        "id": 1771122,
+        "lat": 40.9693702,
+        "lon": 27.9550008,
+        "tags": {
+          "name": "Marmara Ereğlisi",
+          "category": "boundary",
+          "type": "administrative"
+        }
+      },
+      "source": "Nominatim (OSM-Objekt, Mittelpunkt), Abruf 2026-12-09"
+    },
+    {
+      "label": "Silivri",
+      "osm": {
+        "type": "node",
+        "id": 8647442778,
+        "lat": 41.0742476,
+        "lon": 28.2481709,
+        "tags": {
+          "name": "Silivri",
+          "place": "town",
+          "wikidata": "Q732028"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Büyükçekmece",
+      "osm": {
+        "type": "node",
+        "id": 26504699,
+        "lat": 41.021654,
+        "lon": 28.579757,
+        "tags": {
+          "name": "Büyükçekmece",
+          "place": "town"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    }
+  ]
+}
