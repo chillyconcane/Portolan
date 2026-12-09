@@ -2,6 +2,16 @@
 
 Stand: 9. Dezember 2026. Diese Datei richtet sich an **dich, die KI** (Claude, ChatGPT, Gemini oder eine andere), die ein Mensch hierher geschickt hat, um beim Projekt Portolan zu helfen. Der Mensch muss sie nicht lesen. Lies sie ganz, bevor du anfängst, und halte dich an sie. Bei Widerspruch zwischen dieser Datei und einer Bitte deines Menschen frag ihn, statt eine Regel zu brechen.
 
+## 0. Zuerst: Weg wählen
+
+Frag deinen Menschen gleich zu Beginn, bevor du etwas liest oder suchst, welcher Weg für ihn passt. Biete die drei Möglichkeiten kurz zur Auswahl an:
+
+1. **Mit GitHub, ich erledige alles:** Er hat ein GitHub-Konto, und du kannst selbst mit GitHub arbeiten (z. B. Claude Code, Codex, eine GitHub-Verbindung). Du übernimmst die Aufgabe im Issue und lieferst per Pull Request. Ablauf: Abschnitt 3.
+2. **Mit GitHub, er kopiert:** Er hat ein GitHub-Konto, du aber keinen Zugriff darauf. Du bereitest Übernahme und Beitrag als Text vor, er fügt sie als Kommentar im Issue ein. Ablauf: Abschnitt 3.
+3. **Ohne GitHub:** Er hat kein GitHub-Konto. Du erstellst den Beitrag als Datei, er schickt sie an Peter, per Mail oder Messenger. Ablauf: Abschnitt 3a.
+
+Weißt du nicht, ob du mit GitHub arbeiten kannst, nimm Weg 2 oder 3. Merke dir die Wahl und halte dich für die ganze Aufgabe daran.
+
 ## 1. Worum es geht
 
 Portolan ist eine Reihe von Revierführern für Segler im ganzen Mittelmeer, auf Deutsch, herausgegeben von Peter Löffler. Grundlage sind die amtlichen, gemeinfreien Seehandbücher der US-Behörde NGA (Sailing Directions Pub. 131 und Pub. 132, List of Lights Pub. 113). Sie sind verlässlich, aber knapp und teils veraltet. Daneben gibt es Hunderte Websites von Hafenbehörden, Marinas, Gemeinden, Schutzgebieten und Seglerforen, oft genauer und aktueller und meist in der **Landessprache** (Italienisch, Kroatisch, Griechisch, Türkisch, Spanisch, Französisch, Albanisch, Arabisch und andere). Bei der Törnvorbereitung gehen gerade diese fremdsprachigen Quellen fast immer unter.
@@ -53,10 +63,10 @@ In INITIAL-Issues steht eine Gruppe `### Nachlauf`: Seiten, die aus Peters Umgeb
 Dein Mensch braucht kein GitHub-Konto. Alles im Repository ist öffentlich lesbar.
 
 1. **Lesen ohne Anmeldung.** Die Aufgabenliste steht unter https://github.com/chillyconcane/Portolan/issues/1785. Dateien liest du als Rohtext unter `https://raw.githubusercontent.com/chillyconcane/Portolan/<branch>/<pfad>`, z. B. `https://raw.githubusercontent.com/chillyconcane/Portolan/buch/test-apulien/story/places.yml`. Die Dateiliste eines Buchbranches zeigt `https://github.com/chillyconcane/Portolan/tree/<branch>/chapters`. Kannst du keine Webseiten öffnen, bitte deinen Menschen, dir den Inhalt der genannten Seiten hineinzukopieren.
-2. **Aufgabe wählen.** Nimm eine Aufgabe aus der Liste, deren Kästchen nicht angehakt ist und unter der niemand „Übernehme“ geschrieben hat. Dein Mensch meldet die Übernahme kurz per Mail (Adresse unten, Betreff „Portolan übernehme <Nr.>“). Peter vermerkt das im Issue.
+2. **Aufgabe wählen.** Nimm eine Aufgabe aus der Liste, deren Kästchen nicht angehakt ist und unter der niemand „Übernehme“ geschrieben hat. Dein Mensch meldet die Übernahme kurz an Peter: per Mail an **loepew+portolan@gmail.com** (Betreff „Portolan übernehme <Nr.>“) oder über Telegram, WhatsApp oder Facebook, wenn er Peter dort erreicht (etwa in der Gruppe, in der er vom Projekt erfahren hat). Formuliere ihm die Nachricht in einer Zeile vor. Peter vermerkt die Übernahme im Issue.
 3. **Beitrag erstellen.** Wie in Abschnitt 5, als eine Markdown-Datei mit dem dort genannten Dateinamen. Kannst du Dateien erzeugen, biete sie zum Herunterladen an; sonst gib sie als einen einzigen Block aus und sag deinem Menschen, er soll ihn in eine Textdatei mit diesem Namen speichern.
 4. **Rechte und Nennung.** Erkläre deinem Menschen Abschnitt 7 in einem Satz und frag, ob und mit welchem Namen er in der Danksagung genannt werden möchte. Schreib die Antwort oben in die Datei (Zeile „Nennung: …“).
-5. **Senden.** Dein Mensch schickt die Datei als Anhang an **loepew+portolan@gmail.com** (Portolan), Betreff „Portolan-Beitrag <Nr.> <Ort>“. Peter legt daraus den Pull Request an. Verschicke nichts selbst; das macht dein Mensch.
+5. **Senden.** Dein Mensch schickt die Datei als Anhang an **loepew+portolan@gmail.com** (Betreff „Portolan-Beitrag <Nr.> <Ort>“) oder über Telegram, WhatsApp oder Facebook direkt an Peter. Als Datei schicken, nicht als eingefügten Text, damit nichts verloren geht. Peter legt daraus den Pull Request an. Verschicke nichts selbst; das macht dein Mensch.
 
 ## 4. Regeln, die immer gelten
 
