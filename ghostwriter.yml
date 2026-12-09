@@ -81,69 +81,87 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-golfe-juan-und-cap-dantibes
+    public: true
     title: Golfe-Juan und Cap d’Antibes
     path: chapters/01-golfe-juan-und-cap-dantibes
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: 'Golfe-Juan: Bänke und Zufahrten'
       path: chapters/01-golfe-juan-und-cap-dantibes/sections/01-ueberblick.md
     - id: sec-01-02-ankern-und-cap-dantibes
+      public: false
       title: Ankern und Cap d’Antibes
       path: chapters/01-golfe-juan-und-cap-dantibes/sections/02-ankern-und-cap-dantibes.md
   - id: ch-02-antibes-und-die-baie-des-anges
+    public: true
     title: Antibes und die Baie des Anges
     path: chapters/02-antibes-und-die-baie-des-anges
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Port Vauban
       path: chapters/02-antibes-und-die-baie-des-anges/sections/01-ueberblick.md
     - id: sec-02-02-baie-des-anges-und-var-muendung
+      public: false
       title: Baie des Anges und Var-Mündung
       path: chapters/02-antibes-und-die-baie-des-anges/sections/02-baie-des-anges-und-var-muendung.md
   - id: ch-03-nizza
+    public: true
     title: Nizza
     path: chapters/03-nizza
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: 'Nizza: Hafen und Witterung'
       path: chapters/03-nizza/sections/01-ueberblick.md
     - id: sec-03-02-becken-und-geregelte-einfahrt
+      public: false
       title: Becken und geregelte Einfahrt
       path: chapters/03-nizza/sections/02-becken-und-geregelte-einfahrt.md
   - id: ch-04-villefranche-und-saint-jean-cap-ferrat
+    public: true
     title: Villefranche und Saint-Jean-Cap-Ferrat
     path: chapters/04-villefranche-und-saint-jean-cap-ferrat
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Rade de Villefranche
       path: chapters/04-villefranche-und-saint-jean-cap-ferrat/sections/01-ueberblick.md
     - id: sec-04-02-saint-jean-cap-ferrat-und-beaulieu
+      public: false
       title: Saint-Jean-Cap-Ferrat und Beaulieu
       path: chapters/04-villefranche-und-saint-jean-cap-ferrat/sections/02-saint-jean-cap-ferrat-und-beaulieu.md
   - id: ch-05-monaco
+    public: true
     title: Monaco
     path: chapters/05-monaco
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Monaco und seine Hafenräume
       path: chapters/05-monaco/sections/01-ueberblick.md
     - id: sec-05-02-aussenliegen-und-beschraenkungen
+      public: false
       title: Außenliegen und Beschränkungen
       path: chapters/05-monaco/sections/02-aussenliegen-und-beschraenkungen.md
   - id: ch-06-menton
+    public: true
     title: Menton
     path: chapters/06-menton
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
+      public: false
       title: Cap Martin und Menton
       path: chapters/06-menton/sections/01-ueberblick.md
     - id: sec-06-02-haefen-und-wetterabhaengige-reede
+      public: false
       title: Häfen und wetterabhängige Reede
       path: chapters/06-menton/sections/02-haefen-und-wetterabhaengige-reede.md
 public:
