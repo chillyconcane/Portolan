@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-tuerkische-aegaeis-golf-von-edremit-bis-zu-den-dardanellen",
+  "source_commit": "350494d777ec258955185797ea01ed0fb3500d6a",
+  "title": "Golf von Edremit bis zu den Dardanellen",
+  "title_short": "Golf von Edremit bis zu den Dardanellen",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
