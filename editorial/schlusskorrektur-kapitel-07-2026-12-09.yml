@@ -1,0 +1,38 @@
+bericht: editorial/schlusskorrektur-kapitel-07-2026-12-09.md
+befunde:
+- id: b-001
+  abschnitt: sec-07-03-rt-korente-bis-rt-barbariga
+  art: sprache
+  schweregrad: gering
+  befund: '"Reservefeuer" und "Nebelsignal Sirene" weichen vom Band ab ("Ersatzfeuer", "Nebelsirene")'
+  alt: 'Reservefeuer 12 sm; Nebelsignal Sirene, ein Ton alle 30 s.'
+  neu: 'Ersatzfeuer 12 sm; Nebelsirene, ein Ton alle 30 s.'
+  status: erledigt
+- id: b-002
+  abschnitt: sec-07-02-luka-rovinj
+  art: fakt
+  schweregrad: gering
+  befund: '"über 500 BRZ" gegenüber "ab 500 BRZ" (Pub. 131 Abschn. 20.14)'
+  frage: 'gegen Pub. 131 prüfen (Faktenpunkt #1305)'
+  status: offen
+- id: b-003
+  abschnitt: sec-07-02-luka-rovinj
+  art: fakt
+  schweregrad: gering
+  befund: 'Lotsenfrist 72 Stunden (7.2) gegenüber 24 Stunden (5.2, 6.2)'
+  frage: 'Abschn. 20.14 gegen 20.15 abgleichen (Faktenpunkt #1305)'
+  status: offen
+- id: b-004
+  abschnitt: sec-07-02-luka-rovinj
+  art: fakt
+  schweregrad: gering
+  befund: '"Rovinj ist Einklarierungshafen", 2023 gestrichen'
+  frage: 'in #1305 geführt, Text nicht geändert'
+  status: offen
+- id: b-005
+  abschnitt: sec-07-02-luka-rovinj
+  art: fakt
+  schweregrad: gering
+  befund: 'Platzzahl und Lage der ACI Marina, Geltungsbereich des Ankerverbots'
+  frage: 'in #1305 (b-006) geführt'
+  status: offen

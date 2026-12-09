@@ -39,6 +39,6 @@ Südlich von Rt Barbariga beginnt der Fažanski kanal; die Küste bis Fažana be
 
 ### Rt Korente bis Rt Barbariga – Feuer
 
-- Hrid Sveti Ivan na Pučini: Fl(2)W 10 s, 23 m, 24 sm, Steinturm mit Wohnhaus; Reservefeuer 12 sm; Nebelsignal Sirene, ein Ton alle 30 s.
+- Hrid Sveti Ivan na Pučini: Fl(2)W 10 s, 23 m, 24 sm, Steinturm mit Wohnhaus; Ersatzfeuer 12 sm; Nebelsirene, ein Ton alle 30 s.
 
 Kennungen nach Stand November 2025.
