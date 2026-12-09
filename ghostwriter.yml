@@ -93,6 +93,7 @@ structure:
   chapters: []
 
 public:
+  show: true
   site: true
   search: true
   feedback: "off"
