@@ -2930,6 +2930,34 @@ entries:
   note: 'Sprachlektorat Kapitel 1: Hinweise umsetzen (Freigabe Peter 09.12.2026, #1629)'
 - kind: section
   action: revoked
+  id: sec-10-01-westkueste-istriens-im-ueberblick
+  at: '2026-12-09T11:17:20+00:00'
+  by: chat
+  commit: e02a24be4d31117caf96dcf119c8b8e9e134df44
+  note: Umsetzung Strukturlektorat Kapitel 10 (Peter, 09.12.2026)
+- kind: section
+  action: revoked
+  id: sec-10-02-rt-kamenjak
+  at: '2026-12-09T11:17:20+00:00'
+  by: chat
+  commit: e02a24be4d31117caf96dcf119c8b8e9e134df44
+  note: Umsetzung Strukturlektorat Kapitel 10 (Peter, 09.12.2026)
+- kind: section
+  action: revoked
+  id: sec-10-03-medulinski-zaljev
+  at: '2026-12-09T11:17:20+00:00'
+  by: chat
+  commit: e02a24be4d31117caf96dcf119c8b8e9e134df44
+  note: Umsetzung Strukturlektorat Kapitel 10 (Peter, 09.12.2026)
+- kind: section
+  action: revoked
+  id: sec-10-04-rt-marlera
+  at: '2026-12-09T11:17:20+00:00'
+  by: chat
+  commit: e02a24be4d31117caf96dcf119c8b8e9e134df44
+  note: Umsetzung Strukturlektorat Kapitel 10 (Peter, 09.12.2026)
+- kind: section
+  action: revoked
   id: sec-09-01-ueberblick
   at: '2026-12-09T11:16:33+00:00'
   by: chat
