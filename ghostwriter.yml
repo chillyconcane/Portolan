@@ -81,43 +81,53 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-golf-von-castellammare-und-san-vito-lo-capo
+    public: true
     title: Golf von Castellammare und San Vito lo Capo
     path: chapters/01-golf-von-castellammare-und-san-vito-lo-capo
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Castellammare und San Vito
       path: chapters/01-golf-von-castellammare-und-san-vito-lo-capo/sections/01-ueberblick.md
   - id: ch-02-trapani
+    public: true
     title: Trapani
     path: chapters/02-trapani
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Trapani
       path: chapters/02-trapani/sections/01-ueberblick.md
   - id: ch-03-favignana-und-levanzo
+    public: true
     title: Favignana und Levanzo
     path: chapters/03-favignana-und-levanzo
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Favignana und Levanzo
       path: chapters/03-favignana-und-levanzo/sections/01-ueberblick.md
   - id: ch-04-marettimo
+    public: true
     title: Marettimo
     path: chapters/04-marettimo
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Marettimo
       path: chapters/04-marettimo/sections/01-ueberblick.md
   - id: ch-05-marsala
+    public: true
     title: Marsala
     path: chapters/05-marsala
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Marsala und die Salinenküste
       path: chapters/05-marsala/sections/01-ueberblick.md
 public:
