@@ -2895,6 +2895,7 @@ entries:
   note: content_sha256=aaf5e06133e12c766b44ae6f4525f529e773162746a606e47cf1339749a5082e
 - kind: section
   action: revoked
+<<<<<<< HEAD
   id: sec-07-02-luka-rovinj
   at: '2026-12-09T11:16:00+00:00'
   by: chat
@@ -2907,3 +2908,38 @@ entries:
   by: chat
   commit: 166cb6c0455f5b5a62a9e06cd566c151b8ea07be
   note: 'Strukturlektorat Kapitel 7: Hinweise umsetzen (Peter, 09.12.2026)'
+=======
+  id: sec-01-01-ueberblick
+  at: '2026-12-09T11:17:28+00:00'
+  by: chat
+  commit: b0f9b457636a821137da4d8ce7927db416291633
+  note: 'Sprachlektorat Kapitel 1: Hinweise umsetzen (Freigabe Peter 09.12.2026, #1629)'
+- kind: section
+  action: revoked
+  id: sec-01-02-porto-buso
+  at: '2026-12-09T11:17:28+00:00'
+  by: chat
+  commit: b0f9b457636a821137da4d8ce7927db416291633
+  note: 'Sprachlektorat Kapitel 1: Hinweise umsetzen (Freigabe Peter 09.12.2026, #1629)'
+- kind: section
+  action: revoked
+  id: sec-01-04-kueste-von-grado-bis-punta-sdobba
+  at: '2026-12-09T11:17:28+00:00'
+  by: chat
+  commit: b0f9b457636a821137da4d8ce7927db416291633
+  note: 'Sprachlektorat Kapitel 1: Hinweise umsetzen (Freigabe Peter 09.12.2026, #1629)'
+- kind: section
+  action: revoked
+  id: sec-01-05-punta-sdobba-und-golfo-di-panzano
+  at: '2026-12-09T11:17:28+00:00'
+  by: chat
+  commit: b0f9b457636a821137da4d8ce7927db416291633
+  note: 'Sprachlektorat Kapitel 1: Hinweise umsetzen (Freigabe Peter 09.12.2026, #1629)'
+- kind: section
+  action: revoked
+  id: sec-01-06-monfalcone
+  at: '2026-12-09T11:17:28+00:00'
+  by: chat
+  commit: b0f9b457636a821137da4d8ce7927db416291633
+  note: 'Sprachlektorat Kapitel 1: Hinweise umsetzen (Freigabe Peter 09.12.2026, #1629)'
+>>>>>>> 60b952b454d65bf25ee33f5ace9f2392ae7a6cf7
