@@ -2802,3 +2802,24 @@ entries:
   by: chat
   commit: 2d048d7d5236c036a6a8b9d4cf96cc3529f5a803
   note: 'Schlusskorrektur Kapitel 4 (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
+- kind: section
+  action: revoked
+  id: sec-02-01-sistiana-bis-barcola
+  at: '2026-12-09T10:59:00+00:00'
+  by: ploeffler
+  commit: e02a24be4d31117caf96dcf119c8b8e9e134df44
+  note: 'Sprachlektorat Kapitel 2 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-02-02-porto-di-trieste
+  at: '2026-12-09T10:59:00+00:00'
+  by: ploeffler
+  commit: e02a24be4d31117caf96dcf119c8b8e9e134df44
+  note: 'Sprachlektorat Kapitel 2 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-02-03-baia-di-muggia
+  at: '2026-12-09T10:59:00+00:00'
+  by: ploeffler
+  commit: e02a24be4d31117caf96dcf119c8b8e9e134df44
+  note: 'Sprachlektorat Kapitel 2 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'

@@ -759,7 +759,7 @@ checks:
   report: editorial/sprachlektorat-kapitel-4-2026-12-09.md
   note: Sprachlektorat Kapitel 4, Hinweise L-01 bis L-12 umgesetzt; offen b-013, b-014
   notes: 2
-- id: pr-031
+- id: pr-037
   kind: proofreading
   scope:
   - ch-04-piran-und-portoroz
@@ -774,3 +774,20 @@ checks:
   report: editorial/schlusskorrektur-kapitel-4-2026-12-09.md
   note: 'Schlusskorrektur Kapitel 4, b-013 bis b-015 umgesetzt; offen F-1, F-2 (Fakten, #1305)'
   notes: 2
+- id: pr-038
+  kind: language
+  scope:
+  - sec-02-01-sistiana-bis-barcola
+  - sec-02-02-porto-di-trieste
+  - sec-02-03-baia-di-muggia
+  date: '2026-12-09'
+  result: passed
+  time: '11:01'
+  commit: 38fa758631cfb76382538532da9eed62d3e76f33
+  digests:
+    sec-02-01-sistiana-bis-barcola: sha256:cfc73be9abb92f20
+    sec-02-02-porto-di-trieste: sha256:a9fc4e8221d0d746
+    sec-02-03-baia-di-muggia: sha256:757ef508687f35ab
+  report: editorial/sprachlektorat-kapitel-02-2026-12-09.md
+  note: Sprachlektorat Kapitel 2; b-001 bis b-019 umgesetzt, Nachprüfung nicht unabhängig
+  notes: 0

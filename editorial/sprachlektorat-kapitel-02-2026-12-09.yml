@@ -1,0 +1,165 @@
+bericht: editorial/sprachlektorat-kapitel-02-2026-12-09.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-01-sistiana-bis-barcola
+  art: sprache
+  schweregrad: gering
+  befund: „Vor dem Ort … Vor dem Hafen“ und „200 m Liegeplätzen“ (Länge statt Zahl, holprig)
+  alt: Vor dem Ort liegt ein kleiner, von zwei Wellenbrechern geschützter Hafen mit 200 m Liegeplätzen und 4 bis 4,9 m Tiefe;
+  neu: Der Ort hat einen kleinen, von zwei Wellenbrechern geschützten Hafen mit Liegeplätzen auf 200 m Länge und 4 bis 4,9 m Tiefe;
+  status: erledigt
+- id: b-002
+  abschnitt: sec-02-01-sistiana-bis-barcola
+  art: wiederholung
+  schweregrad: gering
+  befund: „auffällig“ zweimal im Absatz (dazu „Auffälligstes Zeichen“ in 2.2); Miramare ist die Landspitze
+  alt: Auf Miramare steht das auffällige Schloss.
+  neu: Auf der Landspitze Miramare steht das weithin sichtbare Schloss.
+  status: erledigt
+- id: b-003
+  abschnitt: sec-02-01-sistiana-bis-barcola
+  art: sprache
+  schweregrad: gering
+  befund: Überschrift „Leitungen“ im Plural, beschrieben ist eine Leitung
+  alt: '### Leitungen, Wasserungs- und Schutzgebiete'
+  neu: '### Wasserleitung, Wasserungs- und Schutzgebiete'
+  status: erledigt
+- id: b-004
+  abschnitt: sec-02-01-sistiana-bis-barcola
+  art: sprache
+  schweregrad: wesentlich
+  befund: Selbstbezug „Die Küstenbeschreibung und der Lageplan geben keine Freigabe …“ (Belehrung über das Buch statt Aussage über das Revier)
+  alt: Die Küstenbeschreibung und der Lageplan geben keine Freigabe zur Einfahrt oder zum Ankern in diesen Bereichen; die örtlichen Schutzgebietsgrenzen und Nutzungsregeln sind vor der Fahrt gesondert zu
+    prüfen.
+  neu: Ihre Grenzen und die örtlichen Regeln für Einfahren und Ankern sind vor der Fahrt gesondert zu prüfen; Küstenbeschreibung und Lageplan ersetzen das nicht.
+  status: erledigt
+- id: b-005
+  abschnitt: sec-02-02-porto-di-trieste
+  art: satzbau
+  schweregrad: wesentlich
+  befund: Aufzählung der drei Hafenteile durch eingeschobenen Relativsatz schwer lesbar; „abgesetzte Wellenbrecher“ übersetzt
+  alt: Der Hafen gliedert sich von Nord nach Süd in Porto Franco Vecchio, den alten Stadthafen Porto Doganale zwischen Molo IV und Molo Fratelli Bandiera, der von Passagierschiffen, Fischern und Sportbooten
+    genutzt wird, und Porto Franco Nuovo mit den großen Umschlaganlagen bis zur Baia di Muggia. Abgesetzte Wellenbrecher schützen die Hafenteile.
+  neu: Der Hafen gliedert sich von Nord nach Süd in Porto Franco Vecchio, den alten Stadthafen Porto Doganale zwischen Molo IV und Molo Fratelli Bandiera und Porto Franco Nuovo mit den großen Umschlaganlagen
+    bis zur Baia di Muggia. Den Porto Doganale nutzen Passagierschiffe, Fischer und Sportboote. Vorgelagerte Wellenbrecher schützen die Hafenteile.
+  status: erledigt
+- id: b-006
+  abschnitt: sec-02-02-porto-di-trieste
+  art: sprache
+  schweregrad: gering
+  befund: '„bis man nahe heran ist“: Leseransprache über „man“, umgangssprachlich'
+  alt: Dunst verdeckt die Landmarken oft, bis man nahe heran ist;
+  neu: Dunst verdeckt die Landmarken oft bis auf kurze Entfernung;
+  status: erledigt
+- id: b-007
+  abschnitt: sec-02-02-porto-di-trieste
+  art: sprache
+  schweregrad: wesentlich
+  befund: Quellenreferat „ist eine vorherige Abstimmung … beschrieben“ (im Strukturbericht vorgemerkt); Stand als bloße Klammer „(2025)“
+  alt: Für das Queren des Canale Nord ist eine vorherige Abstimmung mit der Lotsenstation beschrieben; alternativ muss ein Lotse an Bord sein (2025).
+  neu: Das Queren des Canale Nord ist vorher mit der Lotsenstation abzustimmen; andernfalls muss ein Lotse an Bord sein (Stand 2025).
+  status: erledigt
+- id: b-008
+  abschnitt: sec-02-02-porto-di-trieste
+  art: wiederholung
+  schweregrad: gering
+  befund: „Die aktuelle örtliche Anweisung … bleibt gesondert zu klären“ wiederholt den Satz zur Freigabe vor Ort und den Schlussabsatz; Recherche-Ton; „Beschreibungsstand“ nur in diesem Kapitel
+  alt: Für Triest VTS ist die Teilnahme ab 300 BRZ (Bruttoraumzahl) oder 45 m Schiffslänge vorgeschrieben (Beschreibungsstand 2025); Meldungen laufen auf UKW-Kanal 11. Lotsenstation, Operations Center und
+    VTS erfüllen verschiedene Aufgaben; die Kanäle sind nicht austauschbar. Die aktuelle örtliche Anweisung für die konkrete Yacht bleibt gesondert zu klären.
+  neu: Für Triest VTS ist die Teilnahme ab 300 BRZ (Bruttoraumzahl) oder 45 m Schiffslänge vorgeschrieben (Stand 2025); Meldungen laufen auf UKW-Kanal 11. Lotsenstation, Operations Center und VTS erfüllen
+    verschiedene Aufgaben; die Kanäle sind nicht austauschbar.
+  status: erledigt
+- id: b-009
+  abschnitt: sec-02-02-porto-di-trieste
+  art: satzbau
+  schweregrad: wesentlich
+  befund: 'Bora-Satz: Reihenfolge „Winter und Spätherbst“, „am stärksten in der Nähe des Hafens“ als Nachtrag schwer zu beziehen'
+  alt: Im Winter und Spätherbst weht die Bora im Golf von Triest am stärksten in der Nähe des Hafens.
+  neu: Die Bora weht vor allem im Spätherbst und Winter; im Golf von Triest ist sie in Hafennähe am stärksten.
+  status: erledigt
+- id: b-010
+  abschnitt: sec-02-02-porto-di-trieste
+  art: sprache
+  schweregrad: wesentlich
+  befund: „sind … angegeben“ referiert eine Quelle; „dürfen … nicht verwendet werden“ belehrend
+  alt: Für Hochwasser sind etwa 0,6 m bei Springzeit und 0,5 m bei Nippzeit angegeben; diese Werte dürfen ohne gesicherten Bezugsstand nicht als Tidenhub oder verfügbare Wassertiefe verwendet werden.
+  neu: Die Hochwasserhöhe liegt bei Springzeit um 0,6 m, bei Nippzeit um 0,5 m. Ohne gesicherten Bezugsstand sind diese Werte weder Tidenhub noch verfügbare Wassertiefe.
+  status: erledigt
+- id: b-011
+  abschnitt: sec-02-02-porto-di-trieste
+  art: sprache
+  schweregrad: gering
+  befund: „Beschreibungsstand“ nur in diesem Kapitel, sonst „Stand“
+  alt: ein Wrack auf 19,5 m (Beschreibungsstand 2025).
+  neu: ein Wrack auf 19,5 m (Stand 2025).
+  status: erledigt
+- id: b-012
+  abschnitt: sec-02-02-porto-di-trieste
+  art: aufbau
+  schweregrad: wesentlich
+  befund: Schlussabsatz zu Kapazitäten und Marina-Funkkanälen hängt unter „Triest – Hafenbehörde“ statt bei den Liegeplätzen (Struktur-Nachprüfung); „Maximallängen“
+  richtung: Hinweis zu Platzzahlen, Längen, Tiefen und Funkkanälen ans Ende der Liegeplätze (nach Bacino Sacchetta), vor die Hafenbehörde
+  status: erledigt
+- id: b-013
+  abschnitt: sec-02-03-baia-di-muggia
+  art: sprache
+  schweregrad: gering
+  befund: „Ankergebiet“ und „Tankerankerplatz“ für dasselbe; Abgrenzung als Merksatz am Absatzende
+  alt: Westlich der Diga Luigi Rizzo liegt ein Ankergebiet für Tanker, 1 sm westlich der Punta Sottile ein Wasserungsgebiet für Löschflugzeuge. Der Tankerankerplatz ist kein ausgewiesener Yachtankerplatz.
+  neu: Westlich der Diga Luigi Rizzo liegt ein Ankergebiet für Tanker; für Yachten ist es nicht ausgewiesen. 1 sm westlich der Punta Sottile liegt ein Wasserungsgebiet für Löschflugzeuge.
+  status: erledigt
+- id: b-014
+  abschnitt: sec-02-03-baia-di-muggia
+  art: satzbau
+  schweregrad: wesentlich
+  befund: Position als angehängte Satzergänzung „…, vor der Einfahrt etwa …“; „nicht belegt“ ist Recherchesprache und doppeldeutig (belegt = besetzt)
+  alt: seine Einfahrt ist mit einem roten und einem grünen Feuer bezeichnet, vor der Einfahrt etwa 45°36,5'N, 13°46,0'E. Liegeplätze für Gastyachten sind hier nicht belegt.
+  neu: seine Einfahrt ist mit einem roten und einem grünen Feuer bezeichnet. Ein Punkt vor der Einfahrt liegt etwa auf 45°36,5'N, 13°46,0'E. Ob der Hafen Liegeplätze für Gastyachten hat, ist nicht bekannt.
+  status: erledigt
+- id: b-015
+  abschnitt: sec-02-03-baia-di-muggia
+  art: sprache
+  schweregrad: wesentlich
+  befund: '„Die aktuelle Betreiberzuordnung ist nicht unabhängig bestätigt“: Recherchevermerk ohne Bezug im Lesetext (kein Betreiber genannt); Vermerk in den Recherche-Block'
+  alt: Die aktuelle Betreiberzuordnung ist nicht unabhängig bestätigt.
+  richtung: Satz streichen, Vermerk im Recherche-Block von 2.3
+  status: erledigt
+- id: b-016
+  abschnitt: sec-02-03-baia-di-muggia
+  art: sprache
+  schweregrad: gering
+  befund: „Maximallänge“ statt „größte Länge“
+  alt: Kapazität, Maximallänge, Tiefen und Funkkanal sind nicht beim Betreiber bestätigt.
+  neu: Platzzahl, größte Länge, Tiefen und Funkkanal sind nicht beim Betreiber bestätigt.
+  status: erledigt
+- id: b-017
+  abschnitt: sec-02-02-porto-di-trieste
+  art: satzbau
+  schweregrad: gering
+  befund: Relativsatz „der ein Leuchtfeuer trägt“ bezieht sich grammatisch auf den Hafen
+  alt: Auffälligstes Zeichen ist der Faro della Vittoria, ein 68 m hoher Steinturm mit Bronzestatue 0,5 sm nördlich des Hafens, der ein Leuchtfeuer trägt.
+  neu: Auffälligstes Zeichen ist der Faro della Vittoria 0,5 sm nördlich des Hafens, ein 68 m hoher Steinturm mit Bronzestatue, der ein Leuchtfeuer trägt.
+  status: erledigt
+- id: b-018
+  abschnitt: sec-02-03-baia-di-muggia
+  art: wiederholung
+  schweregrad: gering
+  befund: viermal „liegt“ im Absatz; nach b-013 Satzanfang mit Ziffer
+  alt: Im Inneren liegt der Ölterminal SIOT der Transalpinen Ölleitung mit zwei Anlegern;
+  neu: Im Inneren hat der Ölterminal SIOT der Transalpinen Ölleitung zwei Anleger;
+  status: erledigt
+- id: b-019
+  abschnitt: sec-02-03-baia-di-muggia
+  art: satzbau
+  schweregrad: gering
+  befund: Satzanfang mit Ziffer (Folge von b-013)
+  alt: 1 sm westlich der Punta Sottile liegt ein Wasserungsgebiet für Löschflugzeuge.
+  neu: Ein Wasserungsgebiet für Löschflugzeuge liegt 1 sm westlich der Punta Sottile.
+  status: erledigt
+- id: b-020
+  abschnitt: sec-02-01-sistiana-bis-barcola
+  art: wiederholung
+  schweregrad: gering
+  befund: „kleiner Hafen … vor allem für Sportboote“ in Einleitung, Valle Grignano und Barcola
+  richtung: 'belassen: gleichförmige Datenzeile je Ort, übliche Hafenhandbuch-Form'
+  status: entschieden
