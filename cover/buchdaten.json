@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-marmarameer-grundlagen",
+  "source_commit": "7c3d25d806c689e22b89f20c8d11540064f277c7",
+  "title": "Marmarameer – Reviergrundlagen",
+  "title_short": "Marmarameer",
+  "subtitle": "Reviergrundlagen",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}

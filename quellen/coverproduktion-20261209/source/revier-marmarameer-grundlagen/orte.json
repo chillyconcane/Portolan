@@ -1,0 +1,80 @@
+{
+  "license": "ODbL-1.0",
+  "places": [
+    {
+      "label": "Çanakkale",
+      "osm": {
+        "type": "relation",
+        "id": 223471,
+        "lat": 40.146271,
+        "lon": 26.4028892,
+        "tags": {
+          "name": "Çanakkale",
+          "category": "boundary",
+          "type": "administrative"
+        }
+      },
+      "source": "Nominatim (OSM-Objekt, Mittelpunkt), Abruf 2026-12-09"
+    },
+    {
+      "label": "Gelibolu",
+      "osm": {
+        "type": "relation",
+        "id": 1815220,
+        "lat": 40.4054063,
+        "lon": 26.6722539,
+        "tags": {
+          "name": "Gelibolu",
+          "category": "boundary",
+          "type": "administrative"
+        }
+      },
+      "source": "Nominatim (OSM-Objekt, Mittelpunkt), Abruf 2026-12-09"
+    },
+    {
+      "label": "Tekirdağ",
+      "osm": {
+        "type": "relation",
+        "id": 223470,
+        "lat": 40.9781214,
+        "lon": 27.5107799,
+        "tags": {
+          "name": "Tekirdağ",
+          "category": "boundary",
+          "type": "administrative"
+        }
+      },
+      "source": "Nominatim (OSM-Objekt, Mittelpunkt), Abruf 2026-12-09"
+    },
+    {
+      "label": "Bandırma",
+      "osm": {
+        "type": "relation",
+        "id": 1820912,
+        "lat": 40.3554705,
+        "lon": 27.9697603,
+        "tags": {
+          "name": "Bandırma",
+          "category": "boundary",
+          "type": "administrative"
+        }
+      },
+      "source": "Nominatim (OSM-Objekt, Mittelpunkt), Abruf 2026-12-09"
+    },
+    {
+      "label": "İstanbul",
+      "osm": {
+        "type": "node",
+        "id": 1882099475,
+        "lat": 41.006381,
+        "lon": 28.9758715,
+        "tags": {
+          "name": "İstanbul",
+          "category": "place",
+          "type": "city"
+        }
+      },
+      "source": "Nominatim (OSM-Objekt, Mittelpunkt), Abruf 2026-12-09"
+    }
+  ]
+}
