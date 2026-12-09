@@ -30,7 +30,7 @@ befunde:
   schweregrad: gering
   befund: Naturschutzgebiet zwischen Punta Zavorra und Capo Sant'Elia nur nach Pub. 131 (eingeschränkte Fischerei); Art und
     Zuständigkeit amtlich nicht bestätigt.
-  richtung: 'Nachlauf: Regione Sardegna oder Capitaneria Cagliari.'
+  richtung: 'Nachlauf 09.12.2026: Websuche ohne Beleg für ein Schutzgebiet zwischen Punta Zavorra und Capo Sant''Elia. Bleibt offen: Regione Sardegna oder Capitaneria Cagliari fragen.'
   status: offen
 - id: b-004
   abschnitt: sec-03-01-ueberblick
@@ -42,18 +42,18 @@ befunde:
   richtung: 'Nachlauf: Verordnungen der Capitanerie Cagliari und Sant''Antioco und Navigationswarnungen; Sperrgebiet und Ankerfähigkeit
     von Porto di Teulada, Cala Brigantina und Porto Scudo festlegen. Nachlauf 09.12.2026: Ordinanze Capitaneria Cagliari 132/2021
     (dauerhaft), 28/2026 (Zone Charlie 311) und 222/2026 (Bonifica Delta) gelesen und in 3.1 eingearbeitet. Ord. 15/2026 (Zone Echo 311) und
-    Sant''Antioco 42/2021 und 53/2026 ebenfalls eingearbeitet. Offen: Ord. 214/2026 (Scan), 19/2026 und 54/2026 (Porto turistico Teulada),
-    Ord. 50/2026 und 25/2020 Sant''Antioco (Freizeitboote), Ankerfähigkeit der Buchten.'
+    Sant''Antioco 42/2021 und 53/2026 ebenfalls eingearbeitet. Ord. 214/2026 (Nachtsperre), 19/2026 und 54/2026 (Porto di Teulada) sowie
+    Sant''Antioco 25/2020 (Regeln für Freizeitboote westlich des Kaps) in 3.1 eingearbeitet. Offen: Sant''Antioco 50/2026 nicht vorhanden,
+    Ankerfähigkeit von Cala Brigantina, Porto Scudo und Porto di Teulada nicht belegt. Die Ordinanza Canale Porto Pino vom 21.04.2026
+    (Kanal bei Sant''Anna Arresi gesperrt, Ende offen) gehört in den Band Sant''Antioco.'
   status: offen
 - id: b-005
   abschnitt: book
   art: fakt
   schweregrad: gering
-  befund: 'Feuerzuordnung: Pub. 113 Nr. 8449/8449.1 (''Cala Verde'', 38°59''N 9°00''E, unter Capo Spartivento) und Nr. 8445/8446
-    (38°55,6''N 8°43,3''E, unter GOLFO DI PALMAS) gehören nach Lage zu Kleinhäfen bei Capo di Pula bzw. am Kopf des Golfo
-    di Teulada; Hafennamen offen, daher nicht im Text.'
-  richtung: Am Original der Liste und der Seekarte prüfen; Häfen ggf. als eigene Orte aufnehmen.
-  status: offen
+  befund: 'Feuerzuordnung: Pub. 113 Nr. 8445/8446 sind die Molenfeuer von Porto di Teulada, Nr. 8449/8449.1 die Molenfeuer von Cala Verde (Touristenhafen, rund 1 sm westlich von Capo di Pula).'
+  richtung: 'Nachlauf 09.12.2026: In der Liste nachgelesen und in 3.1 bzw. Kapitel 2 eingearbeitet.'
+  status: erledigt
 - id: b-006
   abschnitt: book
   art: buchweit

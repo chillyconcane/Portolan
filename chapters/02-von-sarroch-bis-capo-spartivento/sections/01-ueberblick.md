@@ -44,6 +44,8 @@ Punta Zavorra liegt 1,8 sm südlich des Terminals und wird von mehreren bewachse
 
 Capo di Pula ist die westliche Eingangsspitze des Golfs von Cagliari: das felsige, dunkle Ende einer niedrigen, sandigen Halbinsel, 35 m hoch. Das Feuer auf dem Kap zeigt Fl(4) W 15s, Feuerhöhe 48 m, Tragweite 11 sm (Stand 2025). Ein niedriger Isthmus mit der Kirche Sant’Efisio verbindet die Halbinsel mit dem Festland. Dicht östlich des Kaps liegt das dunkle Isolotto Coltellazzo. Etwa 0,4 sm vor der Küste und 1,2 sm nordnordöstlich des Kaps liegt das Isolotto San Macario mit einem auffälligen Turm im Norden; an seiner Ostseite fällt es steil ab.
 
+Knapp 1 sm westlich des Kaps liegt Cala Verde mit einem Hafen für Touristen. Die Molenköpfe tragen Feuer: rechte Mole Fl G 5s bei 38°59,1′ N 009°00,2′ E, linke Mole Fl R 5s bei 38°58,7′ N 008°59,9′ E, jeweils 8 m über dem Wasser, 3 sm Tragweite, beide privat (Pub. 113, Nr. 8449 und 8449.1).
+
 Als Landmarke dient Punta Sa Cresia, 864 m hoch und 6 sm nordwestlich des Kaps, mit gleichmäßig abfallenden Flanken.
 
 ### Von Capo di Pula bis Capo Spartivento
