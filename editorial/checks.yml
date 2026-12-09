@@ -717,7 +717,7 @@ checks:
   date: '2026-12-09'
   result: passed_with_notes
   time: '11:19'
-  commit: bd71547f02b5ae62a847e7a8ce9c1925b2414267
+  commit: 7a4b7b66a49c60ea7200351c13e0613efae17b46
   digests:
     sec-01-01-ueberblick: sha256:ada036262f0f5a8a
     sec-01-02-porto-buso: sha256:6ffcdfad9af05c1e
