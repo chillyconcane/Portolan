@@ -2466,3 +2466,24 @@ entries:
   by: chillyconcane
   commit: 57d061d536f34b5893c08a3859d0d13189fcb764
   note: content_sha256=ccad448672e995223e5fe8b08b9e9608fa11531a801aef8bc58c7bd1bcd3acaa
+- kind: section
+  action: revoked
+  id: sec-02-01-sistiana-bis-barcola
+  at: '2026-12-09T10:41:44+00:00'
+  by: chat
+  commit: b1f2d3a5bcb6f781d0a8402b8e544bf24a2b859f
+  note: 'Strukturlektorat Kapitel 2 umsetzen, Freigabe Peter 09.12.2026, NACHARBEIT #1629'
+- kind: section
+  action: revoked
+  id: sec-02-02-porto-di-trieste
+  at: '2026-12-09T10:41:44+00:00'
+  by: chat
+  commit: b1f2d3a5bcb6f781d0a8402b8e544bf24a2b859f
+  note: 'Strukturlektorat Kapitel 2 umsetzen, Freigabe Peter 09.12.2026, NACHARBEIT #1629'
+- kind: section
+  action: revoked
+  id: sec-02-03-baia-di-muggia
+  at: '2026-12-09T10:41:44+00:00'
+  by: chat
+  commit: b1f2d3a5bcb6f781d0a8402b8e544bf24a2b859f
+  note: 'Strukturlektorat Kapitel 2 umsetzen, Freigabe Peter 09.12.2026, NACHARBEIT #1629'
