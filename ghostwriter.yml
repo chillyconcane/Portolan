@@ -81,42 +81,53 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-paxos-und-antipaxos
+    public: true
     title: Paxos und Antipaxos
     path: chapters/01-paxos-und-antipaxos
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: 'Paxos: Küstenbild und Gefahren'
       path: chapters/01-paxos-und-antipaxos/sections/01-ueberblick.md
     - id: sec-01-02-mongonisi-longos-und-antipaxos
+      public: false
       title: Mongonisi, Longos und Antipaxos
       path: chapters/01-paxos-und-antipaxos/sections/02-mongonisi-longos-und-antipaxos.md
   - id: ch-02-preveza
+    public: true
     title: Preveza
     path: chapters/02-preveza
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Die Barre vor Preveza
       path: chapters/02-preveza/sections/01-ueberblick.md
     - id: sec-02-02-strom-und-hafen
+      public: false
       title: Strom und Hafen
       path: chapters/02-preveza/sections/02-strom-und-hafen.md
   - id: ch-03-der-amvrakische-golf
+    public: true
     title: Der Amvrakische Golf
     path: chapters/03-der-amvrakische-golf
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Küsten und innere Aufteilung
       path: chapters/03-der-amvrakische-golf/sections/01-ueberblick.md
     - id: sec-03-02-salaora-und-die-nordseite
+      public: false
       title: Salaora und die Nordseite
       path: chapters/03-der-amvrakische-golf/sections/02-salaora-und-die-nordseite.md
     - id: sec-03-03-vonitsa-loutraki-und-amfilochia
+      public: false
       title: Vonitsa, Loutraki und Amfilochia
       path: chapters/03-der-amvrakische-golf/sections/03-vonitsa-loutraki-und-amfilochia.md
     - id: sec-03-04-nationalpark-und-nutzung
+      public: false
       title: Nationalpark und Nutzung
       path: chapters/03-der-amvrakische-golf/sections/04-nationalpark-und-nutzung.md
 style:
