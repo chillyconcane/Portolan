@@ -81,33 +81,41 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-scilla
+    public: true
     title: Scilla
     path: chapters/01-scilla
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Scilla und die Reeden am Nordeingang
       path: chapters/01-scilla/sections/01-ueberblick.md
   - id: ch-02-villa-san-giovanni-und-reggio-calabria
+    public: true
     title: Villa San Giovanni und Reggio Calabria
     path: chapters/02-villa-san-giovanni-und-reggio-calabria
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Villa San Giovanni
       path: chapters/02-villa-san-giovanni-und-reggio-calabria/sections/01-ueberblick.md
     - id: sec-02-02-reggio-calabria-und-pentimele
+      public: false
       title: Reggio Calabria und Pentimele
       path: chapters/02-villa-san-giovanni-und-reggio-calabria/sections/02-reggio-calabria-und-pentimele.md
   - id: ch-03-von-capo-dell-armi-bis-capo-spartivento
+    public: true
     title: Von Capo dell'Armi bis Capo Spartivento
     path: chapters/03-von-capo-dell-armi-bis-capo-spartivento
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Capo dell’Armi, Bova und Spartivento
       path: chapters/03-von-capo-dell-armi-bis-capo-spartivento/sections/01-ueberblick.md
     - id: sec-03-02-spartivento-und-die-suedliche-kuestenreede
+      public: false
       title: Spartivento und die südliche Küstenreede
       path: chapters/03-von-capo-dell-armi-bis-capo-spartivento/sections/02-spartivento-und-die-suedliche-kuestenreede.md
 public:
