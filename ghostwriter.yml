@@ -84,174 +84,225 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-ostkueste-istriens-rabac-und-plomin
+    public: true
     title: 'Ostküste Istriens: Rabac und Plomin'
     path: chapters/01-ostkueste-istriens-rabac-und-plomin
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/01-ostkueste-istriens-rabac-und-plomin/sections/01-ueberblick.md
     - id: sec-01-02-rt-marlera-bis-luka-krnica
+      public: false
       title: Rt Marlera bis Luka Krnica
       path: chapters/01-ostkueste-istriens-rabac-und-plomin/sections/02-rt-marlera-bis-luka-krnica.md
     - id: sec-01-03-raski-zaljev
+      public: false
       title: Raški zaljev
       path: chapters/01-ostkueste-istriens-rabac-und-plomin/sections/03-raski-zaljev.md
     - id: sec-01-04-rt-crna-punta-bis-rabac
+      public: false
       title: Rt Crna Punta bis Rabac
       path: chapters/01-ostkueste-istriens-rabac-und-plomin/sections/04-rt-crna-punta-bis-rabac.md
   - id: ch-02-opatija-und-rijeka
+    public: true
     title: Opatija und Rijeka
     path: chapters/02-opatija-und-rijeka
     status: in_progress
     sections:
     - id: sec-02-01-rijecki-zaljev-und-seine-zufahrten
+      public: false
       title: Riječki zaljev und seine Zufahrten
       path: chapters/02-opatija-und-rijeka/sections/01-rijecki-zaljev-und-seine-zufahrten.md
     - id: sec-02-02-vela-vrata
+      public: false
       title: Vela Vrata
       path: chapters/02-opatija-und-rijeka/sections/02-vela-vrata.md
     - id: sec-02-03-rijeka
+      public: false
       title: Rijeka
       path: chapters/02-opatija-und-rijeka/sections/03-rijeka.md
     - id: sec-02-04-martinscica-bis-bakar
+      public: false
       title: Martinšćica bis Bakar
       path: chapters/02-opatija-und-rijeka/sections/04-martinscica-bis-bakar.md
     - id: sec-02-05-riviera-von-opatija
+      public: false
       title: Riviera von Opatija
       path: chapters/02-opatija-und-rijeka/sections/05-riviera-von-opatija.md
   - id: ch-03-krk-der-norden
+    public: true
     title: 'Krk: der Norden'
     path: chapters/03-krk-der-norden
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/03-krk-der-norden/sections/01-ueberblick.md
     - id: sec-03-02-omisaljski-zaljev
+      public: false
       title: Omišaljski zaljev
       path: chapters/03-krk-der-norden/sections/02-omisaljski-zaljev.md
     - id: sec-03-03-rt-zaglav-und-uvala-sapan
+      public: false
       title: Rt Zaglav und Uvala Sapan
       path: chapters/03-krk-der-norden/sections/03-rt-zaglav-und-uvala-sapan.md
     - id: sec-03-04-tihi-kanal
+      public: false
       title: Tihi kanal
       path: chapters/03-krk-der-norden/sections/04-tihi-kanal.md
     - id: sec-03-05-malinska-njivice-und-omisalj
+      public: false
       title: Malinska, Njivice und Omišalj
       path: chapters/03-krk-der-norden/sections/05-malinska-njivice-und-omisalj.md
   - id: ch-04-krk-der-sueden
+    public: true
     title: 'Krk: der Süden'
     path: chapters/04-krk-der-sueden
     status: in_progress
     sections:
     - id: sec-04-01-krk-stadt-und-krcki-zaljev
+      public: false
       title: Krk-Stadt und Krčki zaljev
       path: chapters/04-krk-der-sueden/sections/01-krk-stadt-und-krcki-zaljev.md
     - id: sec-04-02-puntarska-draga
+      public: false
       title: Puntarska draga
       path: chapters/04-krk-der-sueden/sections/02-puntarska-draga.md
     - id: sec-04-03-baska
+      public: false
       title: Baška
       path: chapters/04-krk-der-sueden/sections/03-baska.md
     - id: sec-04-04-srednja-vrata-und-plavnik
+      public: false
       title: Srednja vrata und Plavnik
       path: chapters/04-krk-der-sueden/sections/04-srednja-vrata-und-plavnik.md
     - id: sec-04-05-senjska-vrata
+      public: false
       title: Senjska vrata
       path: chapters/04-krk-der-sueden/sections/05-senjska-vrata.md
   - id: ch-05-vinodolski-kanal
+    public: true
     title: Vinodolski kanal
     path: chapters/05-vinodolski-kanal
     status: in_progress
     sections:
     - id: sec-05-01-vinodolski-kanal
+      public: false
       title: Vinodolski kanal
       path: chapters/05-vinodolski-kanal/sections/01-vinodolski-kanal.md
     - id: sec-05-02-novi-vinodolski
+      public: false
       title: Novi Vinodolski
       path: chapters/05-vinodolski-kanal/sections/02-novi-vinodolski.md
     - id: sec-05-03-tihi-kanal
+      public: false
       title: Tihi kanal
       path: chapters/05-vinodolski-kanal/sections/03-tihi-kanal.md
   - id: ch-06-cres
+    public: true
     title: Cres
     path: chapters/06-cres
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/06-cres/sections/01-ueberblick.md
     - id: sec-06-02-cres-stadt
+      public: false
       title: Cres-Stadt
       path: chapters/06-cres/sections/02-cres-stadt.md
     - id: sec-06-03-westkueste-im-kvarner
+      public: false
       title: Westküste im Kvarner
       path: chapters/06-cres/sections/03-westkueste-im-kvarner.md
     - id: sec-06-04-ostkueste-im-kvarneric
+      public: false
       title: Ostküste im Kvarnerić
       path: chapters/06-cres/sections/04-ostkueste-im-kvarneric.md
   - id: ch-07-losinj-unije-und-susak
+    public: true
     title: Lošinj, Unije und Susak
     path: chapters/07-losinj-unije-und-susak
     status: in_progress
     sections:
     - id: sec-07-01-losinj
+      public: false
       title: Lošinj
       path: chapters/07-losinj-unije-und-susak/sections/01-losinj.md
     - id: sec-07-02-luka-mali-losinj
+      public: false
       title: Luka Mali Lošinj
       path: chapters/07-losinj-unije-und-susak/sections/02-luka-mali-losinj.md
     - id: sec-07-03-losinjski-kanal-und-osor
+      public: false
       title: Lošinjski kanal und Osor
       path: chapters/07-losinj-unije-und-susak/sections/03-losinjski-kanal-und-osor.md
     - id: sec-07-04-unije-und-srakane
+      public: false
       title: Unije und Srakane
       path: chapters/07-losinj-unije-und-susak/sections/04-unije-und-srakane.md
     - id: sec-07-05-unijski-kanal
+      public: false
       title: Unijski kanal
       path: chapters/07-losinj-unije-und-susak/sections/05-unijski-kanal.md
     - id: sec-07-06-susak-und-galiola
+      public: false
       title: Susak und Galiola
       path: chapters/07-losinj-unije-und-susak/sections/06-susak-und-galiola.md
   - id: ch-08-rab
+    public: true
     title: Rab
     path: chapters/08-rab
     status: in_progress
     sections:
     - id: sec-08-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/08-rab/sections/01-ueberblick.md
     - id: sec-08-02-rab-stadt
+      public: false
       title: Rab-Stadt
       path: chapters/08-rab/sections/02-rab-stadt.md
     - id: sec-08-03-dolin-und-barbatski-kanal
+      public: false
       title: Dolin und Barbatski kanal
       path: chapters/08-rab/sections/03-dolin-und-barbatski-kanal.md
     - id: sec-08-04-westspitze-und-supetarska-draga
+      public: false
       title: Westspitze und Supetarska draga
       path: chapters/08-rab/sections/04-westspitze-und-supetarska-draga.md
     - id: sec-08-05-lopar-und-suedostspitze
+      public: false
       title: Lopar und Südostspitze
       path: chapters/08-rab/sections/05-lopar-und-suedostspitze.md
   - id: ch-09-senj-und-der-noerdliche-velebitkanal
+    public: true
     title: Senj und der nördliche Velebitkanal
     path: chapters/09-senj-und-der-noerdliche-velebitkanal
     status: in_progress
     sections:
     - id: sec-09-01-noerdlicher-velebitski-kanal
+      public: false
       title: Nördlicher Velebitski kanal
       path: chapters/09-senj-und-der-noerdliche-velebitkanal/sections/01-noerdlicher-velebitski-kanal.md
     - id: sec-09-02-jablanac
+      public: false
       title: Jablanac
       path: chapters/09-senj-und-der-noerdliche-velebitkanal/sections/02-jablanac.md
     - id: sec-09-03-goli-sveti-grgur-und-rapski-kanal
+      public: false
       title: Goli, Sveti Grgur und Rapski kanal
       path: chapters/09-senj-und-der-noerdliche-velebitkanal/sections/03-goli-sveti-grgur-und-rapski-kanal.md
     - id: sec-09-04-prvic-und-senjska-vrata
+      public: false
       title: Prvić und Senjska vrata
       path: chapters/09-senj-und-der-noerdliche-velebitkanal/sections/04-prvic-und-senjska-vrata.md
     - id: sec-09-05-senj
+      public: false
       title: Senj
       path: chapters/09-senj-und-der-noerdliche-velebitkanal/sections/05-senj.md
 style:
