@@ -1,0 +1,128 @@
+bericht: editorial/kapitel-03-strukturlektorat-2026-12-09.md
+themen:
+- id: rolle-3-4
+  titel: Rolle des Abschnitts 3.4 im Band
+  befunde: [b-005, b-004, b-011]
+- id: ortsbezug
+  titel: Marinas und Ansteuerung an ihre Orte
+  befunde: [b-001, b-002, b-003, b-010, b-012]
+- id: vorbehalte
+  titel: Verneinende Schlüsse und Vorbehaltsabsätze
+  befunde: [b-006, b-007, b-008, b-009]
+befunde:
+- id: b-001
+  abschnitt: sec-03-04-anlaufen-sloweniens
+  schweregrad: wesentlich
+  art: aufbau
+  thema: ortsbezug
+  befund: Marina Koper und Marina Izola stehen im Formalitätenabschnitt statt an ihren Orten; die Skizze der Marina Koper steht in 3.2, ihr Text in 3.4. Kapitel 2 und 4 halten die Marinas am Ort.
+  richtung: Marina Koper nach 3.2, Marina Izola nach 3.3 verschieben; Vorbehalt als Stand an die Angabe hängen.
+  status: offen
+- id: b-002
+  abschnitt: sec-03-03-izola
+  schweregrad: wesentlich
+  art: aufbau
+  thema: ortsbezug
+  befund: 3.3 beschreibt nur einen kleinen Hafen an der Westseite; die Marina Izola mit rund 700 Plätzen erscheint erst in 3.4. Ob Stadthafen und Marina dieselbe Anlage sind, bleibt offen.
+  richtung: Stadthafen und Marina in 3.3 getrennt mit ihrer Lage zueinander führen.
+  frage: Wo liegt die Marina Izola im Verhältnis zum Hafen an der Westseite der Halbinsel?
+  status: offen
+- id: b-003
+  abschnitt: sec-03-02-koper
+  schweregrad: wesentlich
+  art: aufbau
+  thema: ortsbezug
+  befund: Koper ohne Ansteuerung und Seezeichen für Yachten; die Skizze zeigt Einfahrtsfeuer, der Text nennt keines. Der Abschnitt beantwortet nicht, wie eine Yacht Koper anläuft und wo sie liegt.
+  richtung: Ansteuerung, Einfahrten und Feuer ergänzen (Feuerabgleich des Bandes); Recherche- und Schreibauftrag.
+  status: offen
+- id: b-004
+  abschnitt: sec-03-04-anlaufen-sloweniens
+  schweregrad: wesentlich
+  art: aufbau
+  thema: rolle-3-4
+  befund: Der Abschnitt beginnt mit Verfahren der Handelsschifffahrt; das für Yachten Wesentliche steht dazwischen, ein Einklarierungshafen fehlt (vgl. restpunkte-umgebung-2026-12-07.yml#b-004).
+  richtung: 'Für Yachten ordnen: Personen, Schiff (Zoll, Registrierung, Einklarierungshafen), Funk und VTS, Karten; Handelsschiffsverfahren knapp ans Ende.'
+  status: offen
+- id: b-005
+  abschnitt: book
+  schweregrad: mittel
+  art: buchweit
+  thema: rolle-3-4
+  befund: 3.4 ist der einzige Länderabschnitt zu Formalitäten im Band; für Italien und Kroatien gibt es keinen, 1.1 verweist Einreise an den Überblicksband.
+  richtung: Rolle von 3.4 festlegen.
+  frage: Wie soll der Band Landesformalitäten behandeln?
+  varianten:
+  - 3.4 auf slowenische Besonderheiten (VTS, Karten, Einklarierungshafen) kürzen, Allgemeines im Überblicksband (empfohlen)
+  - Gleichartige Abschnitte für Italien und Kroatien anlegen
+  - So lassen
+  status: offen
+- id: b-006
+  abschnitt: sec-03-02-koper
+  schweregrad: wesentlich
+  art: ton
+  thema: vorbehalte
+  muster: negativaussage
+  befund: Verneinende Schlussfolgerung im Lesetext widerlegt einen Schluss, den der Leser nicht gezogen hat.
+  alt: daraus folgt keine allgemeine Lotsenpflicht für Sportboote
+  richtung: Sagen, was gilt, oder offen benennen, was nicht geklärt ist.
+  status: offen
+- id: b-007
+  abschnitt: sec-03-04-anlaufen-sloweniens
+  schweregrad: wesentlich
+  art: ton
+  thema: vorbehalte
+  muster: negativaussage
+  befund: Bezug auf einen Recherchefall, der im Buch nicht vorkommt; dazu weitere verneinende Schlüsse im Abschnitt (Registrierungspflicht, VTS-Teilnahmepflicht).
+  alt: aus einer einzelnen Zurückweisung lässt sich keine allgemeine Transitregel ableiten
+  richtung: Recherchebezug streichen; positiv formulieren, was vor der Reise zu klären ist.
+  status: offen
+- id: b-008
+  abschnitt: sec-03-04-anlaufen-sloweniens
+  schweregrad: wesentlich
+  art: aufbau
+  thema: vorbehalte
+  muster: vorbehaltsabsatz
+  befund: Belehrender Schlussabsatz mit Bearbeitungsgeschichte, weit weg von den Angaben, die er einschränkt.
+  alt: Die Kapazitäten und Grenzmaße der Marinas Koper und Izola sind Orientierungsangaben aus früheren Recherchen, keine aktuelle Zusage.
+  richtung: Auflösen; Stand und Vorbehalt direkt an die Marina-Angaben (b-001).
+  status: offen
+- id: b-009
+  abschnitt: book
+  schweregrad: mittel
+  art: buchweit
+  thema: vorbehalte
+  befund: Verneinende Schlüsse und nachgestellte Vorbehaltsabsätze auch außerhalb von Kapitel 3, z. B. am Ende von 2.3 und 4.3.
+  richtung: Beim Sprachlektorat der übrigen Kapitel gezielt prüfen; einheitliche Form für Stand und Vorbehalt festlegen.
+  status: offen
+- id: b-010
+  abschnitt: sec-03-02-koper
+  schweregrad: mittel
+  art: aufbau
+  thema: ortsbezug
+  befund: Die Fischnetzwarnung gilt für den ganzen Golf von Triest, steht aber nur bei Koper.
+  alt: Im Golf von Triest stehen Fischnetze bis zu 3 sm vor der Küste.
+  richtung: In 1.1 oder 3.1 verschieben, bei Koper höchstens verweisen.
+  status: offen
+- id: b-011
+  abschnitt: sec-03-04-anlaufen-sloweniens
+  schweregrad: gering
+  art: aufbau
+  thema: rolle-3-4
+  befund: Die erste Zwischenüberschrift wiederholt den Abschnittstitel; die Vorsilbe „Slowenien –“ in den übrigen ist überflüssig.
+  richtung: Erste Zwischenüberschrift weglassen, Vorsilben kürzen.
+  status: offen
+- id: b-012
+  abschnitt: sec-03-01-koperski-zaliv
+  schweregrad: gering
+  art: aufbau
+  thema: ortsbezug
+  befund: Bucht ohne Tiefen und Ansteuerung; die befeuerte Bake vor Rt Debeli ohne Kennung.
+  richtung: Nach b-003 prüfen, ob 3.1 einen Satz zur Ansteuerung braucht.
+  status: offen
+- id: b-013
+  abschnitt: sec-03-01-koperski-zaliv
+  schweregrad: gering
+  art: aufbau
+  befund: In allen vier Abschnitten und im Kapitel-README sind Ziel und Kurzbeschreibung wortgleich; die Recherche-Blöcke nennen noch „Stand 2011 der Vorlage“, der Lesetext 2025. Kein Lesetext.
+  richtung: Ziel als Funktion für den Leser formulieren; Recherche-Vermerke auf den Stand bringen.
+  status: offen
