@@ -4544,15 +4544,8 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-09T13:06:15+01:00",
-      "last_commit": "Merge pull request #1834 from chillyconcane/claude/project-thread-ie893h-pruefids",
+      "updated_at": "2026-12-09T13:33:37+01:00",
+      "last_commit": "Merge pull request #1835 from chillyconcane/claude/project-thread-fwzlvx",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
