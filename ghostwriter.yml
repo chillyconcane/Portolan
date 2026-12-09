@@ -81,64 +81,81 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-sfax
+    public: true
     title: Sfax
     path: chapters/01-sfax
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: 'Sfax: schmaler Zugang zwischen Flachgründen'
       path: chapters/01-sfax/sections/01-ueberblick.md
     - id: sec-01-02-reede-wracks-und-kabel
+      public: false
       title: Reede, Wracks und Kabel
       path: chapters/01-sfax/sections/02-reede-wracks-und-kabel.md
     - id: sec-01-03-abweichender-ommp-abrufstand
+      public: false
       title: Abweichender OMMP-Abrufstand
       path: chapters/01-sfax/sections/03-abweichender-ommp-abrufstand.md
   - id: ch-02-kerkennah-inseln
+    public: true
     title: Kerkennah-Inseln
     path: chapters/02-kerkennah-inseln
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Kerkennah-Bänke und Inseln
       path: chapters/02-kerkennah-inseln/sections/01-ueberblick.md
     - id: sec-02-02-kleine-haefen-und-offshore-anlagen
+      public: false
       title: Kleine Häfen und Offshore-Anlagen
       path: chapters/02-kerkennah-inseln/sections/02-kleine-haefen-und-offshore-anlagen.md
   - id: ch-03-gabes-und-la-skhira
+    public: true
     title: Gabès und La Skhira
     path: chapters/03-gabes-und-la-skhira
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Nordwestlicher Golf und La Skhira
       path: chapters/03-gabes-und-la-skhira/sections/01-ueberblick.md
     - id: sec-03-02-gabes-und-ghannouche
+      public: false
       title: Gabès und Ghannouche
       path: chapters/03-gabes-und-la-skhira/sections/02-gabes-und-ghannouche.md
     - id: sec-03-03-heutiger-quellenvergleich-ohne-tiefengarantie
+      public: false
       title: Heutiger Quellenvergleich ohne Tiefengarantie
       path: chapters/03-gabes-und-la-skhira/sections/03-heutiger-quellenvergleich-ohne-tiefengarantie.md
   - id: ch-04-djerba
+    public: true
     title: Djerba
     path: chapters/04-djerba
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Djerba und die nördliche Bank
       path: chapters/04-djerba/sections/01-ueberblick.md
     - id: sec-04-02-adjim-und-bahiret-el-bou-grara
+      public: false
       title: Adjim und Bahiret el Bou Grara
       path: chapters/04-djerba/sections/02-adjim-und-bahiret-el-bou-grara.md
   - id: ch-05-zarzis-und-ras-ajdir
+    public: true
     title: Zarzis und Ras Ajdir
     path: chapters/05-zarzis-und-ras-ajdir
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: 'Zarzis: Handelszugang und Becken'
       path: chapters/05-zarzis-und-ras-ajdir/sections/01-ueberblick.md
     - id: sec-05-02-bis-ras-ajdir
+      public: false
       title: Bis Ras Ajdir
       path: chapters/05-zarzis-und-ras-ajdir/sections/02-bis-ras-ajdir.md
 public:
