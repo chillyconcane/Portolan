@@ -81,35 +81,43 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-die-strasse-von-messina
+    public: true
     title: Die Straße von Messina
     path: chapters/01-die-strasse-von-messina
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Meerenge, Strom und Verkehrswege
       path: chapters/01-die-strasse-von-messina/sections/01-ueberblick.md
   - id: ch-02-messina
+    public: true
     title: Messina
     path: chapters/02-messina
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Messina und die nördlichen Reeden
       path: chapters/02-messina/sections/01-ueberblick.md
   - id: ch-03-milazzo
+    public: true
     title: Milazzo
     path: chapters/03-milazzo
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: 'Milazzo: Fähr- und Industriehafen'
       path: chapters/03-milazzo/sections/01-ueberblick.md
   - id: ch-04-golf-von-patti-und-capo-d-orlando
+    public: true
     title: Golf von Patti und Capo d'Orlando
     path: chapters/04-golf-von-patti-und-capo-d-orlando
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Patti und Capo d’Orlando
       path: chapters/04-golf-von-patti-und-capo-d-orlando/sections/01-ueberblick.md
 public:
