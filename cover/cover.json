@@ -1,0 +1,16 @@
+{
+  "book_branch": "buch/das-revier-im-ueberblick",
+  "status": "image_approved",
+  "image_approved": true,
+  "print_ready": false,
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "spine_width": "illustrative_only",
+  "approval": {
+    "by": "chillyconcane",
+    "basis": "verified_repository_owner",
+    "source": "Ausdrückliche Freigabe im Projekt-Thread am 09.12.2026 („1823 auch“), PR #1823; keine Druckfreigabe"
+  }
+}

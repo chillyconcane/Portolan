@@ -22,6 +22,8 @@ Im Mittelpunkt stehen Grundlagen, die für die Planung einer Fahrt auf beiden Se
 
 Die nautischen Grundlagen beruhen auf Veröffentlichungen unterschiedlicher Ausgabestände. Der Planungsstand dieses Bands ist der 7. Dezember 2026; historische Grundlagen sind keine laufende Bestätigung heutiger Bedingungen. Verwendete Ausgaben und Berichtigungsstände stehen im gemeinsamen Quellenverzeichnis am Buchende.
 
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+
 Für die Planung und Durchführung einer Fahrt sind aktuelle amtliche Seekarten und Leuchtfeuerverzeichnisse ebenso heranzuziehen wie die geltenden Nachrichten für Seefahrer, Wetterwarnungen und örtliche Bestimmungen. Dieses Buch kann sie nicht ersetzen.
 
 Angaben und örtliche Regeln sind vor ihrer Verwendung mit den zuständigen Stellen abzugleichen.
