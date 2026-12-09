@@ -29,13 +29,17 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Umstellung 09.12.2026 nach Strukturlektorat Kapitel 9** (Bericht `editorial/kapitel-09-strukturlektorat-2026-12-09.md`, 9.4 selbst nicht lektoriert): Hafenbehörde, ACI Marina Pula und Marina Polesana nach 9.3, Wellenbrecherwarnung nach 9.2; Schlussabsatz aufgelöst, Stand an die Marina-Angaben (b-002, b-004, b-007). Inhalt zum Ankern unverändert; offen bleibt INITIAL #1305, b-008.
 
+**Nachlauf 09.12.2026 (b-008):** Pravilnik o redu u luci i uvjetima korištenja luke Pula na lučkom području Lučke uprave Pula (März 2018, 24 Seiten, gescannt; Datei von lup.hr, Art. 9, 10, 16, 17, 24, 33 gelesen). Eine neuere Fassung wurde nicht gesucht. Die Zuständigkeit für Ankern außerhalb des Hafens (Lučka kapitanija, Vinkuranska vala) bleibt offen; „Pravilnik o redu na sidrištu Vinkuranska vala“ liegt bei lup.hr, nicht gelesen.
+
 ## Manuskript
 
 ### Luka Pula – Ankern
 
 Im Hafen gibt es mehrere Ankerplätze auf 11 bis 35 m, Schlick, und mehrere Festmachertonnen im äußeren und inneren Hafen. Für das Ankern ist eine behördliche Genehmigungspflicht beschrieben (2025). Welche Stelle heute für die konkrete Position zuständig ist, ist vor Ort zu klären.
 
-- Im äußeren Teil der Luka Pula ist Ankern verboten; zu den Brijuni siehe Kapitel 8.
+Die Hafenordnung der Hafenverwaltung Pula (Pravilnik o redu u luci Pula, Stand März 2018) lässt Festmachen und Ankern im Hafen Pula nur mit deren Genehmigung zu (Art. 24). Sie nennt zwei Ankerplätze: Vela draga, dort gegen Gebühr „ohne Verwendung von Ankervorrichtungen“, und einen Platz außerhalb des Wellenbrechers, dort gegen Gebühr nur für Schiffe, die Passagiere oder Ladung umschlagen. Schiffe ohne solchen Umschlag ankern nach besonderer Absprache mit der Hafenkontrollstelle der Verwaltung auf einem der beiden Plätze (Art. 9 und 10). Lage und Grenzen beider Plätze nennt die Ordnung im Text nicht. Wer in den Hafen oder dessen Manövrierbereich einläuft, meldet sich 15 Minuten vor der Ankunft bei „Pula Traffic“ auf UKW 9 (Art. 16 und 17) und meldet die Ankunft unverzüglich bei der Hafenkapitanerie (Art. 33).
+
+- Im äußeren Teil der Luka Pula ist Ankern verboten (Pub. 131, 2025); zu den Brijuni siehe Kapitel 8. Die Hafenordnung von 2018 nennt dagegen einen Ankerplatz außerhalb des Wellenbrechers; beide Angaben sind nicht abgeglichen, und die Genehmigung der Hafenverwaltung gilt in jedem Fall.
 - Mehrere Seekabel liegen im Hafenbereich.
 - 3 sm SW von Rt Kumpar liegt ein Sperrgebiet, in dem wegen verstreuter Sprengkörper am Grund Ankern und Fischen verboten sind.
 - Eine Gebühr allein begründet keine Ankererlaubnis. Die Hafenbehörde (9.3) muss Position und Zulässigkeit bestätigen; der Grund ist stellenweise unrein.
