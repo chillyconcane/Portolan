@@ -81,132 +81,171 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-zum-gebrauch-des-buchs
+    public: true
     title: Zum Gebrauch des Buchs
     path: chapters/01-zum-gebrauch-des-buchs
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md
     - id: sec-01-02-grundlage-und-stand
+      public: false
       title: Grundlage und Stand
       path: chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage-und-stand.md
     - id: sec-01-03-namen-masse-und-richtungen
+      public: false
       title: Namen, Maße und Richtungen
       path: chapters/01-zum-gebrauch-des-buchs/sections/03-namen-masse-und-richtungen.md
   - id: ch-02-wind-im-ionischen-meer
+    public: true
     title: Wind im Ionischen Meer
     path: chapters/02-wind-im-ionischen-meer
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/02-wind-im-ionischen-meer/sections/01-ueberblick.md
     - id: sec-02-02-sommer-nordwest-und-tagesgang
+      public: false
       title: 'Sommer: Nordwest und Tagesgang'
       path: chapters/02-wind-im-ionischen-meer/sections/02-sommer-nordwest-und-tagesgang.md
     - id: sec-02-03-golf-von-patras-und-golf-von-korinth
+      public: false
       title: Golf von Patras und Golf von Korinth
       path: chapters/02-wind-im-ionischen-meer/sections/03-golf-von-patras-und-golf-von-korinth.md
     - id: sec-02-04-winterhalbjahr-sued-nordost-und-scirocco
+      public: false
       title: 'Winterhalbjahr: Süd, Nordost und Scirocco'
       path: chapters/02-wind-im-ionischen-meer/sections/04-winterhalbjahr-sued-nordost-und-scirocco.md
     - id: sec-02-05-fallboeen-an-inseln-und-kaps
+      public: false
       title: Fallböen an Inseln und Kaps
       path: chapters/02-wind-im-ionischen-meer/sections/05-fallboeen-an-inseln-und-kaps.md
   - id: ch-03-stroemung-gezeiten-und-seegang
+    public: true
     title: Strömung, Gezeiten und Seegang
     path: chapters/03-stroemung-gezeiten-und-seegang
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/03-stroemung-gezeiten-und-seegang/sections/01-ueberblick.md
     - id: sec-03-02-allgemeine-stroemung
+      public: false
       title: Allgemeine Strömung
       path: chapters/03-stroemung-gezeiten-und-seegang/sections/02-allgemeine-stroemung.md
     - id: sec-03-03-golf-von-patras-und-die-meerenge-von-rio
+      public: false
       title: Golf von Patras und die Meerenge von Rio
       path: chapters/03-stroemung-gezeiten-und-seegang/sections/03-golf-von-patras-und-die-meerenge-von-rio.md
     - id: sec-03-04-kanal-von-korinth
+      public: false
       title: Kanal von Korinth
       path: chapters/03-stroemung-gezeiten-und-seegang/sections/04-kanal-von-korinth.md
     - id: sec-03-05-preveza-und-der-lefkas-kanal
+      public: false
       title: Preveza und der Lefkas-Kanal
       path: chapters/03-stroemung-gezeiten-und-seegang/sections/05-preveza-und-der-lefkas-kanal.md
     - id: sec-03-06-seegang
+      public: false
       title: Seegang
       path: chapters/03-stroemung-gezeiten-und-seegang/sections/06-seegang.md
   - id: ch-04-betonnung-karten-wetterberichte-und-funk
+    public: true
     title: Betonnung, Karten, Wetterberichte und Funk
     path: chapters/04-betonnung-karten-wetterberichte-und-funk
     status: in_progress
     sections:
     - id: sec-04-01-betonnung
+      public: false
       title: Betonnung
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md
     - id: sec-04-02-leuchtfeuer
+      public: false
       title: Leuchtfeuer
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-leuchtfeuer.md
     - id: sec-04-03-seekarten
+      public: false
       title: Seekarten
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/03-seekarten.md
     - id: sec-04-04-wetterberichte
+      public: false
       title: Wetterberichte
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-wetterberichte.md
     - id: sec-04-05-funk-und-verkehrsdienste
+      public: false
       title: Funk und Verkehrsdienste
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/05-funk-und-verkehrsdienste.md
   - id: ch-05-formalitaeten-in-griechenland
+    public: true
     title: Formalitäten in Griechenland
     path: chapters/05-formalitaeten-in-griechenland
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/05-formalitaeten-in-griechenland/sections/01-ueberblick.md
     - id: sec-05-02-ankunft-aus-albanien-oder-italien
+      public: false
       title: Ankunft aus Albanien oder Italien
       path: chapters/05-formalitaeten-in-griechenland/sections/02-ankunft-aus-albanien-oder-italien.md
     - id: sec-05-03-hafenbehoerden
+      public: false
       title: Hafenbehörden
       path: chapters/05-formalitaeten-in-griechenland/sections/03-hafenbehoerden.md
     - id: sec-05-04-kreuzfahrtsteuer-tepai
+      public: false
       title: Kreuzfahrtsteuer (TEPAI)
       path: chapters/05-formalitaeten-in-griechenland/sections/04-kreuzfahrtsteuer-tepai.md
     - id: sec-05-05-bootsdokumente-dekpa-und-transit-log
+      public: false
       title: 'Bootsdokumente: DEKPA und Transit Log'
       path: chapters/05-formalitaeten-in-griechenland/sections/05-bootsdokumente-dekpa-und-transit-log.md
     - id: sec-05-06-versicherung-und-papiere-an-bord
+      public: false
       title: Versicherung und Papiere an Bord
       path: chapters/05-formalitaeten-in-griechenland/sections/06-versicherung-und-papiere-an-bord.md
     - id: sec-05-07-einreise-der-besatzung
+      public: false
       title: Einreise der Besatzung
       path: chapters/05-formalitaeten-in-griechenland/sections/07-einreise-der-besatzung.md
     - id: sec-05-08-gebuehren-in-diesem-revier
+      public: false
       title: Gebühren in diesem Revier
       path: chapters/05-formalitaeten-in-griechenland/sections/08-gebuehren-in-diesem-revier.md
   - id: ch-06-sperr-und-schutzgebiete
+    public: true
     title: Sperr- und Schutzgebiete
     path: chapters/06-sperr-und-schutzgebiete
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/06-sperr-und-schutzgebiete/sections/01-ueberblick.md
     - id: sec-06-02-militaerische-sperr-und-uebungsgebiete
+      public: false
       title: Militärische Sperr- und Übungsgebiete
       path: chapters/06-sperr-und-schutzgebiete/sections/02-militaerische-sperr-und-uebungsgebiete.md
     - id: sec-06-03-wasserflugzeuge
+      public: false
       title: Wasserflugzeuge
       path: chapters/06-sperr-und-schutzgebiete/sections/03-wasserflugzeuge.md
     - id: sec-06-04-kabel-leitungen-und-ankerverbote
+      public: false
       title: Kabel, Leitungen und Ankerverbote
       path: chapters/06-sperr-und-schutzgebiete/sections/04-kabel-leitungen-und-ankerverbote.md
     - id: sec-06-05-meeresnationalpark-zakynthos
+      public: false
       title: Meeresnationalpark Zakynthos
       path: chapters/06-sperr-und-schutzgebiete/sections/05-meeresnationalpark-zakynthos.md
     - id: sec-06-06-weitere-schutzgebiete
+      public: false
       title: Weitere Schutzgebiete
       path: chapters/06-sperr-und-schutzgebiete/sections/06-weitere-schutzgebiete.md
 style:
