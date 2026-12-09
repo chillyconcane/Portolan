@@ -906,6 +906,21 @@ checks:
   report: editorial/kapitel-08-strukturlektorat-2026-12-09.md
   note: 'Strukturlektorat Kapitel 8 (8.1, 8.3); 8.2 ausgenommen (INITIAL #1305 b-007)'
   notes: 11
+- id: pr-082
+  kind: structure
+  scope:
+  - sec-08-01-brijuni
+  - sec-08-03-fazana-und-kueste-bis-rt-barbariga
+  date: '2026-12-09'
+  result: passed
+  time: '11:19'
+  commit: 5cbce527c27d9b7b2503d7968704b0de00199564
+  digests:
+    sec-08-01-brijuni: sha256:a6afb43c902242b4
+    sec-08-03-fazana-und-kueste-bis-rt-barbariga: sha256:54d1709546e6a169
+  report: editorial/kapitel-08-strukturlektorat-2026-12-09.md
+  note: Strukturlektorat Kapitel 8, Wiederholung nach Umsetzung; offen nur Bildhinweis b-011; 8.2 ausgenommen
+  notes: 1
 - id: pr-060
   kind: structure
   scope:
