@@ -7,8 +7,8 @@ project:
   author: "Peter Löffler"
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
-  description_short: "Revierband der Serie Marmarameer: Istanbul vom Küçükçekmece-See über die Altstadt und den Bosporus bis Tarabya und Beykoz, die asiatische Seite bis Pendik und die Prinzeninseln."   # ein Satz
-  description: "Istanbul vom Küçükçekmece-See über die Altstadt und den Bosporus bis Tarabya und Beykoz, die asiatische Seite bis Pendik und die Prinzeninseln. West: Küçükçekmece. Ost: Pendik und Tuzla in Band 5. Nord: Bosporus bis zur Schwarzmeermündung; das Schwarze Meer gehört nicht zum Revier. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Noch nicht initialisiert: Gerüst mit Planung, Inhalte folgen im Initialisierungs-PR."          # ausführliche Beschreibung
+  description_short: "Revierband der Serie Marmarameer: Istanbul vom Küçükçekmece-See über die Altstadt und den Bosporus bis Tarabya und Beykoz, die asiatische Seite bis Kartal und die Prinzeninseln."   # ein Satz
+  description: "Istanbul vom Küçükçekmece-See über die Altstadt und den Bosporus bis Tarabya und Beykoz, die asiatische Seite bis Kartal und die Prinzeninseln. West: Küçükçekmece. Ost: ab Pendik (Pendik selbst und Tuzla in Band 5). Nord: Bosporus bis zur Schwarzmeermündung; das Schwarze Meer gehört nicht zum Revier. Wind, Wetter, Strom, Funk und Formalitäten stehen im Band Reviergrundlagen der Serie. Noch nicht initialisiert: Gerüst mit Planung, Inhalte folgen im Initialisierungs-PR."          # ausführliche Beschreibung
   target_audience: "Skipper, die einen Törn im Marmarameer zwischen den Dardanellen und dem Bosporus selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt."
   book_type: "Fachbuch"
   status: "concept"
