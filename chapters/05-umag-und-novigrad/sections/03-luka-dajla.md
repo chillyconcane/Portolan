@@ -25,6 +25,12 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.17, S. 472. Zahlen, Wind- und Funkangaben: 4 von 4 in der Quelle bestätigt. Keine Freigabe.
 
+**Strukturlektorat umgesetzt 09.12.2026** (Bericht `editorial/strukturlektorat-kapitel-05-2026-12-09.md`): Übergang von Umag ergänzt (b-009; nur Entfernung nach Pub. 131 (2025) Abschn. 20.17, S. 472, „Luka Umag … 5 miles NNW of Luka Dajla“; für Gefahren auf dieser Strecke keine Angabe in Pub. 131, Faktenpunkt für #1305); Feuer nach Pub. 113 (Nov. 2025) Nr. 11888. Offenheit der Ankerlage (b-011) bleibt Faktenpunkt für #1305.
+
 ## Manuskript
 
-Rt Dajla (45°21'N, 13°32'E) liegt 2 sm NNW von Novigrad; die Küste dazwischen ist flach und frei von Gefahren. Die kleine Luka Dajla zwischen Rt Dajla und Rt Komun eignet sich für kleine Fahrzeuge. Nahe dem südlichen Einfahrtskap steht ein auffälliges Kloster. Ein Riff reicht etwa 0,3 sm nach NW von Rt Dajla; eine Tonne bezeichnet sein Ende. Am Nordostufer liegt ein kleiner Steg mit 3,9 m Tiefe am Kopf. Ortskundige kleine Fahrzeuge ankern dicht nördlich des Klosters auf 6 bis 8 m.
+Von Umag läuft die Küste rund 5 sm nach SSO bis Rt Dajla (45°21'N, 13°32'E), 2 sm NNW von Novigrad; die Küste zwischen Rt Dajla und Novigrad ist flach und frei von Gefahren. Die kleine Luka Dajla zwischen Rt Dajla und Rt Komun eignet sich für kleine Fahrzeuge. Nahe dem südlichen Einfahrtskap steht ein auffälliges Kloster. Ein Riff reicht etwa 0,3 sm nach NW von Rt Dajla; eine Tonne bezeichnet sein Ende. Am Nordostufer liegt ein kleiner Steg mit 3,9 m Tiefe am Kopf. Ortskundige kleine Fahrzeuge ankern dicht nördlich des Klosters auf 6 bis 8 m.
+
+### Luka Dajla – Feuer
+
+- Molenkopf Dajla: F.R, 7 m, 1 sm, rote Säule (Stand November 2025).

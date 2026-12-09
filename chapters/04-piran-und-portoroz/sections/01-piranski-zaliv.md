@@ -13,20 +13,42 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Piranski zaliv und der zwischen Slowenien und Kroatien umstrittene Grenzverlauf.
+Die Bucht als Ganzes: Lage, Ansteuerung, Wind, umstrittene Grenze und was sie für Yachten bedeutet, Ankerverbot sowie Sperr- und Schutzgebiete.
 
 ## Kurzbeschreibung
 
-Piranski zaliv und der zwischen Slowenien und Kroatien umstrittene Grenzverlauf.
+Piranski zaliv zwischen Rt Savudrija und Rt Madona: Einfahrtsfeuer, Seekarte, offene Seite, Grenzlage nach dem Schiedsspruch von 2017, Ankern und Muschelzucht Sečovlje.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.18, S. 472–473. Zahlen, Wind- und Funkangaben: 1 von 3 in der Quelle bestätigt; nicht gefunden: 29. Juni, 30. Dezember. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
+**Überarbeitung 09.12.2026 nach Strukturlektorat (NACHARBEIT #1629, Bericht dort):** Ankern, Sperr- und Schutzgebiete der Bucht aus 4.3 hierher verschoben; Ansteuerung, Seezeichen und Wind ergänzt; Grenzabsatz auf Leseraussagen umgestellt. Belege: Pub. 131 (2025) Abschn. 20.18, S. 472. Pub. 113 (Nov. 2025) Nr. 11848, 11868. Schiedsspruch 29.06.2017, inneres Gewässer, Verbindungsgebiet mit freiem Verkehr, kroatische Ablehnung, slowenische Klage nach Art. 259 AEUV vom 13.07.2018 (`src-web-govsi-arbitraza-2026`, direkt gelesen, Seite zuletzt geändert 08.08.2024). Anteil „rund 80 %“ und Umsetzung am 30.12.2017 nach STA (`src-web-sta-arbitraza-2017`, nur über den Suchindex gelesen; Wikipedia nennt den 29.12.). Bußgelder Kroatiens gegen slowenische Fischer (`src-web-sta-ribici-kazni`, Suchindex). Schengen-Beitritt Kroatiens, Wegfall der Kontrollen an Land- und Seebinnengrenzen (`src-web-govsi-schengen-2023`, direkt gelesen). Seekarte Piranski zaliv 02 (3. Ausg. 2018), ENC SI5PI002 (2. Ausg. 2025) und Muschelzucht Sečovlje, Mitteilung 5-05(T)/2026 (`src-web-ozp-2026-05`, PDF direkt gelesen). Lage der Salinen an der Dragonjamündung (`src-web-wikipedia-secovlje`). Nicht erreichbar aus der Cloud: hidrografija.si (Pristanišča in sidrišča, Območje Piranskega zaliva; dort laut Suchindex weitere Ankerverbotszonen: Fischereischutzgebiet Portorož, Leitungen Piran–Bernardin, 300 m vor der Küste zwischen Rt Madona und Hafen Piran), portoroz.si, uradni-list.si. Offen im Nachlauf (b-005): genaue Ankerverbots- und Schutzgebietsgrenzen, Fahr- und Ankerregeln vor dem Landschaftspark Sečoveljske soline, Windschutz in der Bucht.
 
 ## Manuskript
 
-Der Piranski zaliv (italienisch Baia di Pirano, 45°30'N, 13°34'E) öffnet sich zwischen Rt Savudrija und Rt Madona, 3 sm NO. Beide Kaps tragen ein Leuchtfeuer und einen Turm. Das Nordostufer ist von Hügeln mit Oliven und Zypressen gesäumt, das Südwestufer flach und spärlich bewachsen. Durch die Bucht verläuft die Seegrenze zwischen Slowenien und Kroatien.
+### Piranski zaliv
 
-Nach dem Schiedsspruch des Ständigen Schiedshofs vom 29. Juni 2017 gehören etwa vier Fünftel der Bucht zu Slowenien; der zugesprochene Bereich gilt nach dem Spruch als slowenisches inneres Gewässer, und ein Verbindungsgebiet sichert den Zugang zur Hohen See mit freier Durchfahrt für alle Schiffe. Slowenien setzt den Spruch seit dem 30. Dezember 2017 um, Kroatien erkennt ihn nicht an. Die unterschiedlichen Rechtspositionen dürfen nicht als einvernehmlich anerkannte Grenze dargestellt werden. Eine aus dem Schiedsspruch abgeleitete Passage ist keine Zusicherung der heutigen behördlichen Handhabung für Sportboote; aktuelle amtliche Anweisungen beider Staaten sind zu beachten.
+Der Piranski zaliv (italienisch Baia di Pirano, 45°30'N, 13°34'E) öffnet sich zwischen Rt Savudrija im Südwesten und Rt Madona, 3 sm nordöstlich davon, nach Nordwesten zum Golf von Triest. Das Nordostufer mit Piran (4.2) und Portorož (4.3) ist hügelig und mit Oliven und Zypressen bestanden, das Südwestufer flach und spärlich bewachsen. Im Südosten mündet die Dragonja; an ihrer Mündung liegen die Salinen von Sečovlje, ein Landschaftspark. Die Südseite der Bucht mit Rt Savudrija gehört zu Kapitel 5.
+
+#### Ansteuerung und Seezeichen
+
+Beide Einfahrtskaps sind befeuert. Rt Savudrija zeigt von einem weißen runden Steinturm Fl(3)W 15s, 36 m, 30 sm; Rt Madona von einem grauen achteckigen Turm Iso W 4s, 10 m, 15 sm, sichtbar von 351° bis 253° (Stand November 2025). Die Gefahren vor Rt Madona, eine Abwasserleitung, ein Wrack und ein Naturschutzgebiet, stehen bei Piran (4.2).
+
+Maßgeblich ist die slowenische Seekarte Piranski zaliv 02 (3. Ausgabe 2018) mit den monatlichen Berichtigungen der slowenischen Seefahrtsbehörde; elektronisch deckt die ENC SI5PI002 (2. Ausgabe 2025) die Bucht ab.
+
+#### Wind und Seegang
+
+Die Bucht ist nach Nordwesten offen. Wie Bora, Jugo und Maestral in der Bucht stehen, ist nicht örtlich belegt; die allgemeinen Windverhältnisse beschreibt der Überblicksband der Serie. Einen bei allen Windrichtungen geschützten Ankerplatz gibt es in der Bucht nicht.
+
+#### Grenze
+
+Durch die Bucht verläuft die Seegrenze zwischen Slowenien und Kroatien, und ihr Verlauf ist strittig. Der Ständige Schiedshof in Den Haag sprach Slowenien am 29. Juni 2017 rund vier Fünftel der Bucht als inneres Gewässer zu und legte ein Verbindungsgebiet zur Hohen See fest, in dem Schiffe aller Flaggen frei verkehren. Slowenien wendet den Spruch seit Ende Dezember 2017 an. Kroatien erkennt ihn nicht an und vertritt eine Grenze in der Buchtmitte; Slowenien hat deshalb 2018 vor dem Gerichtshof der Europäischen Union geklagt.
+
+Beide Staaten beanspruchen damit in einem Teil der Bucht die Hoheit, auch für Polizei und Fischereiaufsicht. Kroatische Behörden haben slowenische Fischer dort wiederholt mit Bußgeldern belegt. Für Angeln vom Boot ist in diesem Teil der Bucht deshalb nicht eindeutig, wessen Erlaubnis gilt. Seit Kroatien am 1. Januar 2023 dem Schengen-Raum beigetreten ist, gibt es zwischen beiden Ländern auch auf See keine regelmäßige Grenzkontrolle; vorübergehende Kontrollen an den Binnengrenzen sind möglich. Wie die Behörden beider Staaten heute mit Sportbooten in der strittigen Zone umgehen, ist nicht bestätigt. Formalitäten beim Anlaufen Sloweniens stehen in 3.4.
+
+#### Ankern, Sperr- und Schutzgebiete
+
+Große Schiffe ankern im äußeren Teil der Bucht etwa 1,3 sm südwestlich von Rt Madona auf 14 m, Schlick und Ton. Im inneren Teil der Bucht ist Ankern verboten; die Grenzen des Verbotsgebiets stehen in der Seekarte. Ein ausgewiesener Ankerplatz für Sportboote ist nicht bekannt. Eine ruhige Wasserfläche, etwa nördlich der Marina Portorož, ist keine Ankererlaubnis.
+
+Vor den Salinen liegt die Muschelzucht Sečovlje; ihre Grenze bezeichnen gelbe Tonnen mit Fl Y 4s. Im Mai 2026 war eine davon, in 45°29,6'N, 13°35,2'E, vorübergehend entfernt. Ob vor dem Landschaftspark weitere Fahr- oder Ankerverbote gelten, ist nicht bestätigt; die Seekarte mit ihren Berichtigungen geht vor.

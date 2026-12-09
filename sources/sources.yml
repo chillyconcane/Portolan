@@ -11,8 +11,7 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Bereitgestellte
-    Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
+  note: 19. Auflage 2025; PDF laut Preface berichtigt bis 5. Juli 2025. Bereitgestellte Abgleichsfassung, keine pauschale Neubestätigung vorhandener Angaben.
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
@@ -55,8 +54,7 @@ references:
     - - 2026
       - 12
       - 5
-  note: Offizielles Tourismusportal der Gespanschaft Istrien; am Abrufdatum nur über
-    den Suchindex gelesen.
+  note: Offizielles Tourismusportal der Gespanschaft Istrien; am Abrufdatum nur über den Suchindex gelesen.
   gw:
     kind: web
 - id: src-web-nautica-karriere
@@ -70,8 +68,7 @@ references:
     - - 2026
       - 12
       - 5
-  note: Betreiberseite mit Kenndaten der Marina; am Abrufdatum nur über den Suchindex
-    gelesen.
+  note: Betreiberseite mit Kenndaten der Marina; am Abrufdatum nur über den Suchindex gelesen.
   gw:
     kind: web
 - id: src-web-noonsite-marina-nautica
@@ -99,8 +96,7 @@ references:
     - - 2026
       - 12
       - 5
-  note: Form des umgekehrten Y, Bau unter österreichischer Verwaltung Anfang des 20.
-    Jahrhunderts; am Abrufdatum nur über den Suchindex gelesen.
+  note: Form des umgekehrten Y, Bau unter österreichischer Verwaltung Anfang des 20. Jahrhunderts; am Abrufdatum nur über den Suchindex gelesen.
   gw:
     kind: web
 - id: src-web-grado-wassersport
@@ -114,8 +110,7 @@ references:
     - - 2026
       - 12
       - 5
-  note: Gastplätze im Mandracchio über die Lega Navale, nicht reservierbar, rot-weiße
-    Bojen; am Abrufdatum nur über den Suchindex gelesen.
+  note: Gastplätze im Mandracchio über die Lega Navale, nicht reservierbar, rot-weiße Bojen; am Abrufdatum nur über den Suchindex gelesen.
   gw:
     kind: web
 - id: src-web-turismofvg-lni-grado
@@ -129,8 +124,7 @@ references:
     - - 2026
       - 12
       - 5
-  note: Zufahrt, 2,5 bis 3 m am ersten Pfahl; am Abrufdatum nur über den Suchindex
-    gelesen.
+  note: Zufahrt, 2,5 bis 3 m am ersten Pfahl; am Abrufdatum nur über den Suchindex gelesen.
   gw:
     kind: web
 - id: src-web-predictwind-lni-grado
@@ -189,8 +183,7 @@ references:
     date-parts:
     - - 2025
       - 11
-  note: November 2025; Grado Nr. 11608–11628 und Novigrad Nr. 11892–11900 gezielt
-    abgeglichen. Kein Berichtigungsnachweis bis Dezember 2026.
+  note: November 2025; Grado Nr. 11608–11628 und Novigrad Nr. 11892–11900 gezielt abgeglichen. Kein Berichtigungsnachweis bis Dezember 2026.
 - id: src-web-brijuni-nautics-2026
   type: webpage
   title: Nautical tourism in Brijuni National Park
@@ -202,8 +195,7 @@ references:
     - - 2026
       - 12
       - 7
-  note: Zugangsregel, Zuständigkeit Hafenbehörde Pula, UKW 9, Gebührenabgrenzung und
-    Bootslänge bis 55 m gelesen; Preisliste selbst noch nicht vollständig geprüft.
+  note: Zugangsregel, Zuständigkeit Hafenbehörde Pula, UKW 9, Gebührenabgrenzung und Bootslänge bis 55 m gelesen; Preisliste selbst noch nicht vollständig geprüft.
 - id: src-web-govsi-maritime-2026
   type: webpage
   title: Slovenian Maritime Administration
@@ -215,8 +207,7 @@ references:
     - - 2026
       - 12
       - 7
-  note: Zuständigkeit und Hinweis auf Koper VTS/Maritime National Single Window; bestätigt
-    keine pauschalen Yacht-Voranmeldefristen oder Registrierungsregeln.
+  note: Zuständigkeit und Hinweis auf Koper VTS/Maritime National Single Window; bestätigt keine pauschalen Yacht-Voranmeldefristen oder Registrierungsregeln.
 - id: src-web-koper-vts-2026
   type: webpage
   title: Vessel Traffic Service – Koper VTS
@@ -228,8 +219,7 @@ references:
     - - 2026
       - 12
       - 7
-  note: Geltungsbereich, Teilnahmeschwellen, Meldung eine Stunde vorher, Hörwache
-    und Funkkanäle direkt gelesen.
+  note: Geltungsbereich, Teilnahmeschwellen, Meldung eine Stunde vorher, Hörwache und Funkkanäle direkt gelesen.
 - id: src-osm-marina-nautica-2026
   type: dataset
   title: 'OpenStreetMap: Marina Nautica, Novigrad (Daten unter ODbL 1.0)'
@@ -241,8 +231,7 @@ references:
     - - 2026
       - 12
       - 6
-  note: 'Gespeicherter Kartenausschnitt vom 06.12.2026, Zuordnung geprüft 07.12.2026.
-    Berechneter Übersichtspunkt, keine Einfahrt. Lizenz: https://www.openstreetmap.org/copyright'
+  note: 'Gespeicherter Kartenausschnitt vom 06.12.2026, Zuordnung geprüft 07.12.2026. Berechneter Übersichtspunkt, keine Einfahrt. Lizenz: https://www.openstreetmap.org/copyright'
 - id: src-osm-openseamap-positionen-2026-12-08
   type: dataset
   title: 'OpenStreetMap/OpenSeaMap: Hafenfeuer, Seezeichen, Marinas, Buchten und Kaps Golf von Triest bis Medulin (Daten unter ODbL 1.0)'
@@ -254,14 +243,11 @@ references:
     - - 2026
       - 12
       - 8
-  note: 'Overpass-Abfrage (OSM-Stand 08.12.2026 15:27 UTC), Nominatim-Suche und Kartenablesung auf map.openseamap.org.
-    Geschätzte Punkte vor Hafeneinfahrten und Objektpunkte für 47 Orte; Einzelnachweise in research/positionen-einfahrt-2026-12-08/zuordnungen.yml.
-    Lizenz: https://www.openstreetmap.org/copyright'
+  note: 'Overpass-Abfrage (OSM-Stand 08.12.2026 15:27 UTC), Nominatim-Suche und Kartenablesung auf map.openseamap.org. Geschätzte Punkte vor Hafeneinfahrten und Objektpunkte für 47 Orte; Einzelnachweise in research/positionen-einfahrt-2026-12-08/zuordnungen.yml. Lizenz: https://www.openstreetmap.org/copyright'
 - id: src-marina21-nautica-direct-2026
   title: Marina Nautica Novigrad – Marina 21
   URL: https://marina21.com/en/marina-nautica-novigrad/
-  note: 'Direkter Volltext: Überblick365 Wasser/50 Land, Funk17. Dynamische Null-Zähler nicht als Kapazität
-    verwendet; keine Tiefenzusage.'
+  note: 'Direkter Volltext: Überblick365 Wasser/50 Land, Funk17. Dynamische Null-Zähler nicht als Kapazität verwendet; keine Tiefenzusage.'
   type: webpage
   accessed:
     date-parts:
@@ -273,8 +259,7 @@ references:
 - id: src-portoroz-berths-direct-2026
   title: Marina Portorož – Berths
   URL: https://www.marinap.si/en/berths/
-  note: Sea berths:650 Plätze,6–30m, maximaler Tiefgang3,80m. Kein Mindestwasserstand mit Bezugsniveau
-    oder individueller Liegeplatznachweis.
+  note: Sea berths:650 Plätze,6–30m, maximaler Tiefgang3,80m. Kein Mindestwasserstand mit Bezugsniveau oder individueller Liegeplatznachweis.
   type: webpage
   accessed:
     date-parts:
@@ -286,8 +271,7 @@ references:
 - id: src-portoroz-order-direct-2026
   title: Marina Portorož – Terms of Service / Pravilnik o redu
   URL: https://www.marinap.si/en/terms-of-service/
-  note: Marinaordnung3.1 und4.1 Anmeldung/Anweisung. Unklare Einheit2NM in3.2 nicht als sichere Geschwindigkeitsangabe
-    übertragen.
+  note: Marinaordnung3.1 und4.1 Anmeldung/Anweisung. Unklare Einheit2NM in3.2 nicht als sichere Geschwindigkeitsangabe übertragen.
   type: webpage
   accessed:
     date-parts:
@@ -350,5 +334,83 @@ references:
       - 12
       - 5
   note: Betreiberseite; 400 Wasser- und 40 bzw. 42 Landplätze (zwei Angaben auf derselben Seite), UKW 17, Lage Vallelunga, Nordseite der Luka Pula; keine Angabe zu Tiefe und Höchstlänge.
+  gw:
+    kind: web
+- id: src-web-govsi-arbitraza-2026
+  type: webpage
+  title: Arbitration (Arbitraža) – Final Award of the Arbitral Tribunal, Slovenia and Croatia
+  author:
+  - literal: Government of the Republic of Slovenia
+  URL: https://www.gov.si/en/registries/projects/arbitraza/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 9
+  gw:
+    kind: web
+- id: src-web-sta-arbitraza-2017
+  type: article-newspaper
+  title: 'Arbitration: Slovenia-Croatia border finally set'
+  author:
+  - literal: Slovenian Press Agency (STA)
+  URL: https://english.sta.si/2457542/arbitration-slovenia-croatia-border-finally-set
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 9
+  gw:
+    kind: web
+- id: src-web-sta-ribici-kazni
+  type: article-newspaper
+  title: Hrvaška s skoraj pol milijona evrov kazni slovenskim ribičem
+  author:
+  - literal: Slovenska tiskovna agencija (STA)
+  URL: https://www.tax-fin-lex.si/Home/Novica/15136
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 9
+  gw:
+    kind: web
+- id: src-web-govsi-schengen-2023
+  type: webpage
+  title: Changes to border crossing between Slovenia and Croatia after 1 January 2023
+  author:
+  - literal: Government of the Republic of Slovenia
+  URL: https://www.gov.si/en/news/2022-12-31-changes-to-border-crossing-between-slovenia-and-croatia-after-1-january-2023/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 9
+  gw:
+    kind: web
+- id: src-web-ozp-2026-05
+  type: report
+  title: Obvestilo za pomorščake / Notice to Mariners, maj 2026
+  author:
+  - literal: Uprava Republike Slovenije za pomorstvo
+  URL: https://www.gov.si/assets/ministrstva/MzIE/Dokumenti/sektor-za-pomorstvo/Obvestila-za-pomorscake_maj_2026.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 9
+  gw:
+    kind: web
+- id: src-web-wikipedia-secovlje
+  type: webpage
+  title: Sečovlje Salina Nature Park
+  author:
+  - literal: Wikipedia
+  URL: https://en.wikipedia.org/wiki/Se%C4%8Dovlje_Salina_Nature_Park
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 9
   gw:
     kind: web

@@ -2468,71 +2468,281 @@ entries:
   note: content_sha256=ccad448672e995223e5fe8b08b9e9608fa11531a801aef8bc58c7bd1bcd3acaa
 - kind: section
   action: revoked
-  id: sec-01-01-ueberblick
-  at: '2026-12-09T10:43:12+00:00'
+  id: sec-03-01-koperski-zaliv
+  at: '2026-12-09T10:45:08+00:00'
+  by: ploeffler
+  commit: 5b639380009a3e5709ca629c12faaefab4a824f7
+  note: 'Strukturlektorat Kapitel 3 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-03-02-koper
+  at: '2026-12-09T10:45:08+00:00'
+  by: ploeffler
+  commit: 5b639380009a3e5709ca629c12faaefab4a824f7
+  note: 'Strukturlektorat Kapitel 3 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-03-03-izola
+  at: '2026-12-09T10:45:08+00:00'
+  by: ploeffler
+  commit: 5b639380009a3e5709ca629c12faaefab4a824f7
+  note: 'Strukturlektorat Kapitel 3 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-03-04-anlaufen-sloweniens
+  at: '2026-12-09T10:45:08+00:00'
+  by: ploeffler
+  commit: 5b639380009a3e5709ca629c12faaefab4a824f7
+  note: 'Strukturlektorat Kapitel 3 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: granted
+  id: sec-03-01-koperski-zaliv
+  at: '2026-12-09T10:47:57+00:00'
+  by: ploeffler
+  commit: 9d2a3e31e3ff29f31c36d1727c2ca817918f49e2
+  note: content_sha256=74e2718e56b83777c269558106f17c7b7c55d01b25d18c120ce25d3f2c1012d7
+- kind: section
+  action: granted
+  id: sec-03-02-koper
+  at: '2026-12-09T10:47:57+00:00'
+  by: ploeffler
+  commit: 9d2a3e31e3ff29f31c36d1727c2ca817918f49e2
+  note: content_sha256=a4d9438e7c30beeb5a97ed2e619418393bc165bd847433a6b2a0ec968a234a00
+- kind: section
+  action: granted
+  id: sec-03-03-izola
+  at: '2026-12-09T10:47:57+00:00'
+  by: ploeffler
+  commit: 9d2a3e31e3ff29f31c36d1727c2ca817918f49e2
+  note: content_sha256=77ecc8d63ab29c7211ef2bbfc41ec8980ae6e2ff9a904d869b2085909226ee34
+- kind: section
+  action: granted
+  id: sec-03-04-anlaufen-sloweniens
+  at: '2026-12-09T10:47:57+00:00'
+  by: ploeffler
+  commit: 9d2a3e31e3ff29f31c36d1727c2ca817918f49e2
+  note: content_sha256=1b20e9fdd0117d68e59e5afdc2493894adb1ed14b87fa753b50553c390c8b460
+- kind: section
+  action: revoked
+  id: sec-05-01-rt-savudrija
+  at: '2026-12-09T10:47:01+00:00'
   by: chat
-  commit: 89ab066aa83bdc58667ac02ebbdfd8c4711d345f
+  commit: 4b0cedeafd1d8d84b3e046d6a6cc4168057abffe
+  note: 'Strukturlektorat Kapitel 5 umsetzen (Peter, 09.12.2026), NACHARBEIT #1629'
+- kind: section
+  action: revoked
+  id: sec-05-02-umag
+  at: '2026-12-09T10:47:01+00:00'
+  by: chat
+  commit: 4b0cedeafd1d8d84b3e046d6a6cc4168057abffe
+  note: 'Strukturlektorat Kapitel 5 umsetzen (Peter, 09.12.2026), NACHARBEIT #1629'
+- kind: section
+  action: revoked
+  id: sec-05-03-luka-dajla
+  at: '2026-12-09T10:47:01+00:00'
+  by: chat
+  commit: 4b0cedeafd1d8d84b3e046d6a6cc4168057abffe
+  note: 'Strukturlektorat Kapitel 5 umsetzen (Peter, 09.12.2026), NACHARBEIT #1629'
+- kind: section
+  action: revoked
+  id: sec-05-04-novigrad
+  at: '2026-12-09T10:47:01+00:00'
+  by: chat
+  commit: 4b0cedeafd1d8d84b3e046d6a6cc4168057abffe
+  note: 'Strukturlektorat Kapitel 5 umsetzen (Peter, 09.12.2026), NACHARBEIT #1629'
+- kind: section
+  action: revoked
+  id: sec-05-05-luka-mirna
+  at: '2026-12-09T10:47:01+00:00'
+  by: chat
+  commit: 4b0cedeafd1d8d84b3e046d6a6cc4168057abffe
+  note: 'Strukturlektorat Kapitel 5 umsetzen (Peter, 09.12.2026), NACHARBEIT #1629'
+- kind: section
+  action: granted
+  id: sec-05-01-rt-savudrija
+  at: '2026-12-09T10:48:25+00:00'
+  by: chillyconcane
+  commit: fe7a1b80d44dc67a36dda56fa705c127bd75d47f
+  note: content_sha256=d704484f269920fbe6a0289ddd12964afdd9d25c28998f581d22d486451751f8
+- kind: section
+  action: granted
+  id: sec-05-02-umag
+  at: '2026-12-09T10:48:25+00:00'
+  by: chillyconcane
+  commit: fe7a1b80d44dc67a36dda56fa705c127bd75d47f
+  note: content_sha256=69716078e1e198ef52ab05b3a5208d3dab89dc49517d6fd0ee6bb386f5ee0349
+- kind: section
+  action: granted
+  id: sec-05-03-luka-dajla
+  at: '2026-12-09T10:48:25+00:00'
+  by: chillyconcane
+  commit: fe7a1b80d44dc67a36dda56fa705c127bd75d47f
+  note: content_sha256=265b9946946eb5ee34f95ec9fbac1b58eef2758e599e9bf0d756b9e28f77f3ab
+- kind: section
+  action: granted
+  id: sec-05-04-novigrad
+  at: '2026-12-09T10:48:25+00:00'
+  by: chillyconcane
+  commit: fe7a1b80d44dc67a36dda56fa705c127bd75d47f
+  note: content_sha256=37c8a1e45c952396d2045456a5f249e7a5a99e3ad4bbbb6d1c502f5d5053462d
+- kind: section
+  action: granted
+  id: sec-05-05-luka-mirna
+  at: '2026-12-09T10:48:25+00:00'
+  by: chillyconcane
+  commit: fe7a1b80d44dc67a36dda56fa705c127bd75d47f
+  note: content_sha256=0569a939f9dee09ab40e9e2ed3afe34f81b7d0d18f02dbc9000f4f710881b56b
+- kind: section
+  action: revoked
+  id: sec-04-01-piranski-zaliv
+  at: '2026-12-09T10:43:46+00:00'
+  by: chat
+  commit: 6c846cf1810c72549e8147aab7d695fd309b5c89
+  note: 'Überarbeitung nach Strukturlektorat Kapitel 4 (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
+- kind: section
+  action: revoked
+  id: sec-04-02-piran
+  at: '2026-12-09T10:43:46+00:00'
+  by: chat
+  commit: 6c846cf1810c72549e8147aab7d695fd309b5c89
+  note: 'Überarbeitung nach Strukturlektorat Kapitel 4 (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
+- kind: section
+  action: revoked
+  id: sec-04-03-portoroz
+  at: '2026-12-09T10:43:46+00:00'
+  by: chat
+  commit: 6c846cf1810c72549e8147aab7d695fd309b5c89
+  note: 'Überarbeitung nach Strukturlektorat Kapitel 4 (NACHARBEIT #1629), Öffnen von Peter freigegeben 09.12.2026'
+- kind: section
+  action: granted
+  id: sec-04-01-piranski-zaliv
+  at: '2026-12-09T10:47:30+00:00'
+  by: chat
+  commit: 6c846cf1810c72549e8147aab7d695fd309b5c89
+  note: content_sha256=06d2db7e89a6c12c7cb77343e60a4c4a5afba461bd601925c7cf43e40be5497d
+- kind: section
+  action: granted
+  id: sec-04-02-piran
+  at: '2026-12-09T10:47:30+00:00'
+  by: chat
+  commit: 6c846cf1810c72549e8147aab7d695fd309b5c89
+  note: content_sha256=9f23d1729675edc9158077896604ec38d27ef3b82315942efb1e9fd2bb06e7bb
+- kind: section
+  action: granted
+  id: sec-04-03-portoroz
+  at: '2026-12-09T10:47:30+00:00'
+  by: chat
+  commit: 6c846cf1810c72549e8147aab7d695fd309b5c89
+  note: content_sha256=c9a75891518e1761761a53cd5afdd26dfbc60771835a75134cd67f0cb691934b
+- kind: section
+  action: revoked
+  id: sec-02-01-sistiana-bis-barcola
+  at: '2026-12-09T10:41:44+00:00'
+  by: chat
+  commit: b1f2d3a5bcb6f781d0a8402b8e544bf24a2b859f
+  note: 'Strukturlektorat Kapitel 2 umsetzen, Freigabe Peter 09.12.2026, NACHARBEIT #1629'
+- kind: section
+  action: revoked
+  id: sec-02-02-porto-di-trieste
+  at: '2026-12-09T10:41:44+00:00'
+  by: chat
+  commit: b1f2d3a5bcb6f781d0a8402b8e544bf24a2b859f
+  note: 'Strukturlektorat Kapitel 2 umsetzen, Freigabe Peter 09.12.2026, NACHARBEIT #1629'
+- kind: section
+  action: revoked
+  id: sec-02-03-baia-di-muggia
+  at: '2026-12-09T10:41:44+00:00'
+  by: chat
+  commit: b1f2d3a5bcb6f781d0a8402b8e544bf24a2b859f
+  note: 'Strukturlektorat Kapitel 2 umsetzen, Freigabe Peter 09.12.2026, NACHARBEIT #1629'
+- kind: section
+  action: granted
+  id: sec-02-01-sistiana-bis-barcola
+  at: '2026-12-09T10:44:19+00:00'
+  by: chat
+  commit: 9af6eae6ee909e5033c2b54c6376de1ac68c6f7f
+  note: content_sha256=4023cd4bc095d96e7d47bb56436db2cd77516718f3c95de54d44e08bd9d77679
+- kind: section
+  action: granted
+  id: sec-02-02-porto-di-trieste
+  at: '2026-12-09T10:44:19+00:00'
+  by: chat
+  commit: 9af6eae6ee909e5033c2b54c6376de1ac68c6f7f
+  note: content_sha256=1c15cc10894158375835a84d5373c5976298fe22ee82eb8a10aedc3aa50a8191
+- kind: section
+  action: granted
+  id: sec-02-03-baia-di-muggia
+  at: '2026-12-09T10:44:19+00:00'
+  by: chat
+  commit: 9af6eae6ee909e5033c2b54c6376de1ac68c6f7f
+  note: content_sha256=4fd2dd403ca38d39efd82aa32ff55e02cae9a053a11ed306f26f1e6aae930977
+- kind: section
+  action: revoked
+  id: sec-01-01-ueberblick
+  at: '2026-12-09T11:13:51+00:00'
+  by: chat
+  commit: 70d2d295cf45996f1c4716ae8951f90339c4dbf6
   note: 'Strukturlektorat Kapitel 1: Befunde beheben (Peter, 09.12.2026)'
 - kind: section
   action: revoked
   id: sec-01-02-porto-buso
-  at: '2026-12-09T10:43:12+00:00'
+  at: '2026-12-09T11:13:51+00:00'
   by: chat
-  commit: 89ab066aa83bdc58667ac02ebbdfd8c4711d345f
+  commit: 70d2d295cf45996f1c4716ae8951f90339c4dbf6
   note: 'Strukturlektorat Kapitel 1: Befunde beheben (Peter, 09.12.2026)'
 - kind: section
   action: revoked
   id: sec-01-04-kueste-von-grado-bis-punta-sdobba
-  at: '2026-12-09T10:43:12+00:00'
+  at: '2026-12-09T11:13:51+00:00'
   by: chat
-  commit: 89ab066aa83bdc58667ac02ebbdfd8c4711d345f
+  commit: 70d2d295cf45996f1c4716ae8951f90339c4dbf6
   note: 'Strukturlektorat Kapitel 1: Befunde beheben (Peter, 09.12.2026)'
 - kind: section
   action: revoked
   id: sec-01-05-punta-sdobba-und-golfo-di-panzano
-  at: '2026-12-09T10:43:12+00:00'
+  at: '2026-12-09T11:13:51+00:00'
   by: chat
-  commit: 89ab066aa83bdc58667ac02ebbdfd8c4711d345f
+  commit: 70d2d295cf45996f1c4716ae8951f90339c4dbf6
   note: 'Strukturlektorat Kapitel 1: Befunde beheben (Peter, 09.12.2026)'
 - kind: section
   action: revoked
   id: sec-01-06-monfalcone
-  at: '2026-12-09T10:43:12+00:00'
+  at: '2026-12-09T11:13:51+00:00'
   by: chat
-  commit: 89ab066aa83bdc58667ac02ebbdfd8c4711d345f
+  commit: 70d2d295cf45996f1c4716ae8951f90339c4dbf6
   note: 'Strukturlektorat Kapitel 1: Befunde beheben (Peter, 09.12.2026)'
 - kind: section
   action: granted
   id: sec-01-01-ueberblick
-  at: '2026-12-09T10:45:46+00:00'
+  at: '2026-12-09T11:13:51+00:00'
   by: chat
-  commit: eee02fff62aecb3d0de7c27257a2c094ca85a2ae
+  commit: 70d2d295cf45996f1c4716ae8951f90339c4dbf6
   note: content_sha256=61878f8bc4bac80f62f1b883e52064495fc347f4f8e6b83362e75909f217bb2e
 - kind: section
   action: granted
   id: sec-01-02-porto-buso
-  at: '2026-12-09T10:45:46+00:00'
+  at: '2026-12-09T11:13:51+00:00'
   by: chat
-  commit: eee02fff62aecb3d0de7c27257a2c094ca85a2ae
+  commit: 70d2d295cf45996f1c4716ae8951f90339c4dbf6
   note: content_sha256=5d25f545f060bb588b5ed03029c06dde100597d9393d67af28376fa7ed80eb56
 - kind: section
   action: granted
   id: sec-01-04-kueste-von-grado-bis-punta-sdobba
-  at: '2026-12-09T10:45:46+00:00'
+  at: '2026-12-09T11:13:51+00:00'
   by: chat
-  commit: eee02fff62aecb3d0de7c27257a2c094ca85a2ae
+  commit: 70d2d295cf45996f1c4716ae8951f90339c4dbf6
   note: content_sha256=d51a7a8f00fb1436d806bde45bfaf5c899e15f0add055eb5e1bf79ecb8e555b8
 - kind: section
   action: granted
   id: sec-01-05-punta-sdobba-und-golfo-di-panzano
-  at: '2026-12-09T10:45:46+00:00'
+  at: '2026-12-09T11:13:51+00:00'
   by: chat
-  commit: eee02fff62aecb3d0de7c27257a2c094ca85a2ae
+  commit: 70d2d295cf45996f1c4716ae8951f90339c4dbf6
   note: content_sha256=e59e12b13a40ed1a07063f61ea81f430095220cad33f1a13f2f489c3c69f1193
 - kind: section
   action: granted
   id: sec-01-06-monfalcone
-  at: '2026-12-09T10:45:46+00:00'
+  at: '2026-12-09T11:13:51+00:00'
   by: chat
-  commit: eee02fff62aecb3d0de7c27257a2c094ca85a2ae
+  commit: 70d2d295cf45996f1c4716ae8951f90339c4dbf6
   note: content_sha256=aaf5e06133e12c766b44ae6f4525f529e773162746a606e47cf1339749a5082e
