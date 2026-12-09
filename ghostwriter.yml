@@ -73,162 +73,209 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-vieste-und-peschici
+    public: true
     title: Vieste und Peschici
     path: chapters/01-vieste-und-peschici
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Gebrauch, Gargano und Küstensperren
       path: chapters/01-vieste-und-peschici/sections/01-ueberblick.md
     - id: sec-01-02-testa-del-gargano-bis-vieste
+      public: false
       title: Testa del Gargano bis Vieste
       path: chapters/01-vieste-und-peschici/sections/02-testa-del-gargano-bis-vieste.md
     - id: sec-01-03-vieste
+      public: false
       title: Vieste
       path: chapters/01-vieste-und-peschici/sections/03-vieste.md
     - id: sec-01-04-peschici-und-rodi-garganico
+      public: false
       title: Peschici und Rodi Garganico
       path: chapters/01-vieste-und-peschici/sections/04-peschici-und-rodi-garganico.md
     - id: sec-01-05-monte-d-elio-und-lago-di-lesina
+      public: false
       title: Monte d'Elio und Lago di Lesina
       path: chapters/01-vieste-und-peschici/sections/05-monte-d-elio-und-lago-di-lesina.md
   - id: ch-02-die-tremiti-inseln
+    public: true
     title: Die Tremiti-Inseln
     path: chapters/02-die-tremiti-inseln
     status: in_progress
     sections:
     - id: sec-02-01-isole-tremiti
+      public: false
       title: Isole Tremiti
       path: chapters/02-die-tremiti-inseln/sections/01-isole-tremiti.md
     - id: sec-02-02-pianosa
+      public: false
       title: Pianosa
       path: chapters/02-die-tremiti-inseln/sections/02-pianosa.md
     - id: sec-02-03-palagruza
+      public: false
       title: Palagruža
       path: chapters/02-die-tremiti-inseln/sections/03-palagruza.md
   - id: ch-03-termoli-vasto-und-ortona
+    public: true
     title: Termoli, Vasto und Ortona
     path: chapters/03-termoli-vasto-und-ortona
     status: in_progress
     sections:
     - id: sec-03-01-fortore-bis-termoli
+      public: false
       title: Fortore bis Termoli
       path: chapters/03-termoli-vasto-und-ortona/sections/01-fortore-bis-termoli.md
     - id: sec-03-02-termoli
+      public: false
       title: Termoli
       path: chapters/03-termoli-vasto-und-ortona/sections/02-termoli.md
     - id: sec-03-03-vasto-und-punta-della-penna
+      public: false
       title: Vasto und Punta della Penna
       path: chapters/03-termoli-vasto-und-ortona/sections/03-vasto-und-punta-della-penna.md
     - id: sec-03-04-ortona
+      public: false
       title: Ortona
       path: chapters/03-termoli-vasto-und-ortona/sections/04-ortona.md
   - id: ch-04-pescara
+    public: true
     title: Pescara
     path: chapters/04-pescara
     status: in_progress
     sections:
     - id: sec-04-01-pescara
+      public: false
       title: Pescara
       path: chapters/04-pescara/sections/01-pescara.md
     - id: sec-04-02-silvi-und-torre-di-cerrano
+      public: false
       title: Silvi und Torre di Cerrano
       path: chapters/04-pescara/sections/02-silvi-und-torre-di-cerrano.md
     - id: sec-04-03-giulianova
+      public: false
       title: Giulianova
       path: chapters/04-pescara/sections/03-giulianova.md
     - id: sec-04-04-tronto
+      public: false
       title: Tronto
       path: chapters/04-pescara/sections/04-tronto.md
   - id: ch-05-von-san-benedetto-bis-civitanova
+    public: true
     title: Von San Benedetto bis Civitanova
     path: chapters/05-von-san-benedetto-bis-civitanova
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Plattformen und Wracks bis Ancona
       path: chapters/05-von-san-benedetto-bis-civitanova/sections/01-ueberblick.md
     - id: sec-05-02-san-benedetto-del-tronto
+      public: false
       title: San Benedetto del Tronto
       path: chapters/05-von-san-benedetto-bis-civitanova/sections/02-san-benedetto-del-tronto.md
     - id: sec-05-03-tesino-bis-porto-san-giorgio
+      public: false
       title: Tesino bis Porto San Giorgio
       path: chapters/05-von-san-benedetto-bis-civitanova/sections/03-tesino-bis-porto-san-giorgio.md
     - id: sec-05-04-civitanova-marche
+      public: false
       title: Civitanova Marche
       path: chapters/05-von-san-benedetto-bis-civitanova/sections/04-civitanova-marche.md
     - id: sec-05-05-porto-recanati
+      public: false
       title: Porto Recanati
       path: chapters/05-von-san-benedetto-bis-civitanova/sections/05-porto-recanati.md
   - id: ch-06-ancona
+    public: true
     title: Ancona
     path: chapters/06-ancona
     status: in_progress
     sections:
     - id: sec-06-01-monte-conero-und-numana
+      public: false
       title: Monte Conero und Numana
       path: chapters/06-ancona/sections/01-monte-conero-und-numana.md
     - id: sec-06-02-porto-nuovo
+      public: false
       title: Porto Nuovo
       path: chapters/06-ancona/sections/02-porto-nuovo.md
     - id: sec-06-03-porto-di-ancona
+      public: false
       title: Porto di Ancona
       path: chapters/06-ancona/sections/03-porto-di-ancona.md
     - id: sec-06-04-falconara-marittima
+      public: false
       title: Falconara Marittima
       path: chapters/06-ancona/sections/04-falconara-marittima.md
   - id: ch-07-fano-und-pesaro
+    public: true
     title: Fano und Pesaro
     path: chapters/07-fano-und-pesaro
     status: in_progress
     sections:
     - id: sec-07-01-ueberblick
+      public: false
       title: Plattformen zwischen Ancona und Pesaro
       path: chapters/07-fano-und-pesaro/sections/01-ueberblick.md
     - id: sec-07-02-esino-bis-senigallia
+      public: false
       title: Esino bis Senigallia
       path: chapters/07-fano-und-pesaro/sections/02-esino-bis-senigallia.md
     - id: sec-07-03-fano
+      public: false
       title: Fano
       path: chapters/07-fano-und-pesaro/sections/03-fano.md
     - id: sec-07-04-pesaro
+      public: false
       title: Pesaro
       path: chapters/07-fano-und-pesaro/sections/04-pesaro.md
   - id: ch-08-rimini-und-cervia
+    public: true
     title: Rimini und Cervia
     path: chapters/08-rimini-und-cervia
     status: in_progress
     sections:
     - id: sec-08-01-ueberblick
+      public: false
       title: Plattformen und Sperrgebiete bis Porto Corsini
       path: chapters/08-rimini-und-cervia/sections/01-ueberblick.md
     - id: sec-08-02-cattolica
+      public: false
       title: Cattolica
       path: chapters/08-rimini-und-cervia/sections/02-cattolica.md
     - id: sec-08-03-riccione
+      public: false
       title: Riccione
       path: chapters/08-rimini-und-cervia/sections/03-riccione.md
     - id: sec-08-04-rimini
+      public: false
       title: Rimini
       path: chapters/08-rimini-und-cervia/sections/04-rimini.md
     - id: sec-08-05-bellaria-und-cesenatico
+      public: false
       title: Bellaria und Cesenatico
       path: chapters/08-rimini-und-cervia/sections/05-bellaria-und-cesenatico.md
     - id: sec-08-06-cervia
+      public: false
       title: Cervia
       path: chapters/08-rimini-und-cervia/sections/06-cervia.md
   - id: ch-09-ravenna-und-porto-garibaldi
+    public: true
     title: Ravenna und Porto Garibaldi
     path: chapters/09-ravenna-und-porto-garibaldi
     status: in_progress
     sections:
     - id: sec-09-01-cervia-bis-porto-corsini
+      public: false
       title: Cervia bis Porto Corsini
       path: chapters/09-ravenna-und-porto-garibaldi/sections/01-cervia-bis-porto-corsini.md
     - id: sec-09-02-porto-corsini-ravenna
+      public: false
       title: Porto Corsini und Ravenna
       path: chapters/09-ravenna-und-porto-garibaldi/sections/02-porto-corsini-ravenna.md
     - id: sec-09-03-porto-garibaldi
+      public: false
       title: Porto Garibaldi
       path: chapters/09-ravenna-und-porto-garibaldi/sections/03-porto-garibaldi.md
 style:
