@@ -114,3 +114,7 @@ style:
   - Warnungen zu Untiefen, Wind und Sperrgebieten klar hervorheben
   - keine touristischen Werbeformeln, keine Anekdoten
   source: übernommen aus Band 1 (Revier Adria) am 29.11.2026, über Rund um Athen am 2.12.2026
+cover:
+  image: cover/front.png
+  front: cover/front.png
+  image_mode: finished

@@ -1,0 +1,80 @@
+{
+  "license": "ODbL-1.0",
+  "places": [
+    {
+      "label": "Yenikapı",
+      "osm": {
+        "type": "node",
+        "id": 7863036212,
+        "lat": 41.0043229,
+        "lon": 28.9502321,
+        "tags": {
+          "name": "Yenikapı",
+          "place": "quarter",
+          "wikidata": "Q4824801"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Beykoz",
+      "osm": {
+        "type": "node",
+        "id": 251303423,
+        "lat": 41.1343001,
+        "lon": 29.0920378,
+        "tags": {
+          "name": "Beykoz",
+          "place": "town",
+          "wikidata": "Q794351"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Tarabya",
+      "osm": {
+        "type": "node",
+        "id": 251359884,
+        "lat": 41.1385739,
+        "lon": 29.0530421,
+        "tags": {
+          "name": "Tarabya",
+          "place": "suburb",
+          "wikidata": "Q2143550"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Kalamış",
+      "osm": {
+        "type": "node",
+        "id": 251355454,
+        "lat": 40.9786935,
+        "lon": 29.0401739,
+        "tags": {
+          "name": "Kalamış",
+          "place": "quarter",
+          "wikidata": "Q31187689"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Büyükada",
+      "osm": {
+        "type": "relation",
+        "id": 7590784,
+        "lat": 40.8563545,
+        "lon": 29.1190366,
+        "tags": {
+          "name": "Büyükada",
+          "category": "place",
+          "type": "island"
+        }
+      },
+      "source": "Nominatim (OSM-Objekt, Mittelpunkt), Abruf 2026-12-09"
+    }
+  ]
+}
