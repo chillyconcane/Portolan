@@ -1,0 +1,16 @@
+{
+  "book_branch": "buch/revier-lykien-und-zypern-alanya-bis-iskenderun",
+  "source_commit": "21cfcbc759bd30db57c82bee36b0b1cf0728c70f",
+  "front": "cover/front.png",
+  "back": "cover/back.svg",
+  "spine": "cover/spine.svg",
+  "preview": "cover/umschlag-vorschau.png",
+  "map": "cover/gebietsskizze.svg",
+  "status": "image_approved",
+  "image_approved": true,
+  "print_ready": false,
+  "spine_width": "illustrative_only",
+  "approval_by": "chillyconcane",
+  "approval_basis": "Projektregel: Cover-Bilder gelten als freigegeben (Peter, 09.12.2026). Keine Abschnitts- oder Druckfreigabe.",
+  "coordinate_source": "OSM-Ortsobjekte (Overpass/Nominatim, 09.12.2026); Küste aus OSM simplified land polygons. Ortsliste der Bandplanung ungeprüft, Marker nur zur Orientierung."
+}

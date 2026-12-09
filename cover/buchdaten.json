@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-lykien-und-zypern-alanya-bis-iskenderun",
+  "source_commit": "21cfcbc759bd30db57c82bee36b0b1cf0728c70f",
+  "title": "Alanya bis İskenderun",
+  "title_short": "Alanya bis İskenderun",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
