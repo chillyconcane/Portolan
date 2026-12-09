@@ -81,117 +81,151 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-zum-gebrauch-des-buchs
+    public: true
     title: Zum Gebrauch des Buchs
     path: chapters/01-zum-gebrauch-des-buchs
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/01-zum-gebrauch-des-buchs/sections/01-ueberblick.md
     - id: sec-01-02-grundlage
+      public: false
       title: Grundlage
       path: chapters/01-zum-gebrauch-des-buchs/sections/02-grundlage.md
     - id: sec-01-03-wie-aktuell-die-angaben-sind
+      public: false
       title: Wie aktuell die Angaben sind
       path: chapters/01-zum-gebrauch-des-buchs/sections/03-wie-aktuell-die-angaben-sind.md
     - id: sec-01-04-namen
+      public: false
       title: Namen
       path: chapters/01-zum-gebrauch-des-buchs/sections/04-namen.md
     - id: sec-01-05-angaben-und-abkuerzungen
+      public: false
       title: Angaben und Abkürzungen
       path: chapters/01-zum-gebrauch-des-buchs/sections/05-angaben-und-abkuerzungen.md
     - id: sec-01-06-was-dieses-buch-nicht-ersetzt
+      public: false
       title: Was dieses Buch nicht ersetzt
       path: chapters/01-zum-gebrauch-des-buchs/sections/06-was-dieses-buch-nicht-ersetzt.md
   - id: ch-02-wind-an-der-cote-dazur-mistral-ostwind-und-gewitter
+    public: true
     title: 'Wind an der Côte d’Azur: Mistral, Ostwind und Gewitter'
     path: chapters/02-wind-an-der-cote-dazur-mistral-ostwind-und-gewitter
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/02-wind-an-der-cote-dazur-mistral-ostwind-und-gewitter/sections/01-ueberblick.md
     - id: sec-02-02-mistral
+      public: false
       title: Mistral
       path: chapters/02-wind-an-der-cote-dazur-mistral-ostwind-und-gewitter/sections/02-mistral.md
     - id: sec-02-03-ost-und-suedostwind
+      public: false
       title: Ost- und Südostwind
       path: chapters/02-wind-an-der-cote-dazur-mistral-ostwind-und-gewitter/sections/03-ost-und-suedostwind.md
     - id: sec-02-04-sommerwind-an-der-riviera
+      public: false
       title: Sommerwind an der Riviera
       path: chapters/02-wind-an-der-cote-dazur-mistral-ostwind-und-gewitter/sections/04-sommerwind-an-der-riviera.md
     - id: sec-02-05-wind-und-haefen
+      public: false
       title: Wind und Häfen
       path: chapters/02-wind-an-der-cote-dazur-mistral-ostwind-und-gewitter/sections/05-wind-und-haefen.md
   - id: ch-03-stroemung-und-seegang
+    public: true
     title: Strömung und Seegang
     path: chapters/03-stroemung-und-seegang
     status: in_progress
     sections:
     - id: sec-03-01-gezeiten-und-wasserstand
+      public: false
       title: Gezeiten und Wasserstand
       path: chapters/03-stroemung-und-seegang/sections/01-gezeiten-und-wasserstand.md
     - id: sec-03-02-strom
+      public: false
       title: Strom
       path: chapters/03-stroemung-und-seegang/sections/02-strom.md
     - id: sec-03-03-seegang-und-schwell
+      public: false
       title: Seegang und Schwell
       path: chapters/03-stroemung-und-seegang/sections/03-seegang-und-schwell.md
   - id: ch-04-betonnung-karten-wetterberichte-und-funk
+    public: true
     title: Betonnung, Karten, Wetterberichte und Funk
     path: chapters/04-betonnung-karten-wetterberichte-und-funk
     status: in_progress
     sections:
     - id: sec-04-01-betonnung
+      public: false
       title: Betonnung
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/01-betonnung.md
     - id: sec-04-02-grosse-leuchtfeuer
+      public: false
       title: Große Leuchtfeuer
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/02-grosse-leuchtfeuer.md
     - id: sec-04-03-seekarten
+      public: false
       title: Seekarten
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/03-seekarten.md
     - id: sec-04-04-funk-und-verkehrsregeln
+      public: false
       title: Funk und Verkehrsregeln
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/04-funk-und-verkehrsregeln.md
     - id: sec-04-05-wetterberichte
+      public: false
       title: Wetterberichte
       path: chapters/04-betonnung-karten-wetterberichte-und-funk/sections/05-wetterberichte.md
   - id: ch-05-formalitaeten-in-frankreich-und-monaco
+    public: true
     title: Formalitäten in Frankreich und Monaco
     path: chapters/05-formalitaeten-in-frankreich-und-monaco
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/05-formalitaeten-in-frankreich-und-monaco/sections/01-ueberblick.md
     - id: sec-05-02-frankreich
+      public: false
       title: Frankreich
       path: chapters/05-formalitaeten-in-frankreich-und-monaco/sections/02-frankreich.md
     - id: sec-05-03-monaco
+      public: false
       title: Monaco
       path: chapters/05-formalitaeten-in-frankreich-und-monaco/sections/03-monaco.md
   - id: ch-06-sperr-und-schutzgebiete
+    public: true
     title: Sperr- und Schutzgebiete
     path: chapters/06-sperr-und-schutzgebiete
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/06-sperr-und-schutzgebiete/sections/01-ueberblick.md
     - id: sec-06-02-nationalpark-port-cros
+      public: false
       title: Nationalpark Port-Cros
       path: chapters/06-sperr-und-schutzgebiete/sections/02-nationalpark-port-cros.md
     - id: sec-06-03-ile-du-levant-und-die-reede-von-toulon
+      public: false
       title: Île du Levant und die Reede von Toulon
       path: chapters/06-sperr-und-schutzgebiete/sections/03-ile-du-levant-und-die-reede-von-toulon.md
     - id: sec-06-04-weitere-gebiete
+      public: false
       title: Weitere Gebiete
       path: chapters/06-sperr-und-schutzgebiete/sections/04-weitere-gebiete.md
     - id: sec-06-05-ankern-ueber-seegraswiesen
+      public: false
       title: Ankern über Seegraswiesen
       path: chapters/06-sperr-und-schutzgebiete/sections/05-ankern-ueber-seegraswiesen.md
     - id: sec-06-06-loeschflugzeuge
+      public: false
       title: Löschflugzeuge
       path: chapters/06-sperr-und-schutzgebiete/sections/06-loeschflugzeuge.md
 public:
