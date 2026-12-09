@@ -81,59 +81,73 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-mazara-del-vallo
+    public: true
     title: Mazara del Vallo
     path: chapters/01-mazara-del-vallo
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Mazara del Vallo
       path: chapters/01-mazara-del-vallo/sections/01-ueberblick.md
   - id: ch-02-sciacca
+    public: true
     title: Sciacca
     path: chapters/02-sciacca
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Sciacca und Capo San Marco
       path: chapters/02-sciacca/sections/01-ueberblick.md
   - id: ch-03-porto-empedocle
+    public: true
     title: Porto Empedocle
     path: chapters/03-porto-empedocle
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Porto Empedocle
       path: chapters/03-porto-empedocle/sections/01-ueberblick.md
   - id: ch-04-licata
+    public: true
     title: Licata
     path: chapters/04-licata
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Licata
       path: chapters/04-licata/sections/01-ueberblick.md
   - id: ch-05-gela-und-scoglitti
+    public: true
     title: Gela und Scoglitti
     path: chapters/05-gela-und-scoglitti
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Gela und Scoglitti
       path: chapters/05-gela-und-scoglitti/sections/01-ueberblick.md
   - id: ch-06-marina-di-ragusa-und-pozzallo
+    public: true
     title: Marina di Ragusa und Pozzallo
     path: chapters/06-marina-di-ragusa-und-pozzallo
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
+      public: false
       title: Ragusa und Pozzallo
       path: chapters/06-marina-di-ragusa-und-pozzallo/sections/01-ueberblick.md
   - id: ch-07-capo-passero-und-portopalo
+    public: true
     title: Capo Passero und Portopalo
     path: chapters/07-capo-passero-und-portopalo
     status: in_progress
     sections:
     - id: sec-07-01-ueberblick
+      public: false
       title: Capo Passero und Portopalo
       path: chapters/07-capo-passero-und-portopalo/sections/01-ueberblick.md
 public:
