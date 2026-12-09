@@ -74,3 +74,24 @@ belege:
   certainty: likely
   sections:
   - sec-04-03-portoroz
+- id: bel-0013
+  src: src-nga-pub131-2025
+  claim: 'Überblick: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 20.10, S. 469–470
+  certainty: likely
+  sections:
+  - sec-09-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub131-2025
+  claim: 'Ansteuerung: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 20.9, S. 469; 20.10, S. 469–470
+  certainty: likely
+  sections:
+  - sec-09-02-ansteuerung
+- id: bel-0015
+  src: src-nga-pub131-2025
+  claim: 'Hafen: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 20.10, S. 469–470
+  certainty: likely
+  sections:
+  - sec-09-03-hafen
