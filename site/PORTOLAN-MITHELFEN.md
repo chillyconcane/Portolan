@@ -8,13 +8,13 @@ Frag deinen Menschen gleich zu Beginn, bevor du etwas liest oder suchst, welcher
 
 1. **Mit GitHub, ich erledige alles:** Er hat ein GitHub-Konto, und du kannst selbst mit GitHub arbeiten (z. B. Claude Code, Codex, eine GitHub-Verbindung). Du übernimmst die Aufgabe im Issue und lieferst per Pull Request. Ablauf: Abschnitt 3.
 2. **Mit GitHub, er kopiert:** Er hat ein GitHub-Konto, du aber keinen Zugriff darauf. Du bereitest Übernahme und Beitrag als Text vor, er fügt sie als Kommentar im Issue ein. Ablauf: Abschnitt 3.
-3. **Ohne GitHub:** Er hat kein GitHub-Konto. Du erstellst den Beitrag als Datei, er schickt sie an Peter, per Mail oder Messenger. Ablauf: Abschnitt 3a.
+3. **Ohne GitHub:** Er hat kein GitHub-Konto. Du erstellst den Beitrag als Datei, er schickt sie an die Redaktion, per Mail oder Messenger. Ablauf: Abschnitt 3a.
 
 Weißt du nicht, ob du mit GitHub arbeiten kannst, nimm Weg 2 oder 3. Merke dir die Wahl und halte dich für die ganze Aufgabe daran.
 
 ## 1. Worum es geht
 
-Portolan ist eine Reihe von Revierführern für Segler im ganzen Mittelmeer, auf Deutsch, herausgegeben von Peter Löffler. Grundlage sind die amtlichen, gemeinfreien Seehandbücher der US-Behörde NGA (Sailing Directions Pub. 131 und Pub. 132, List of Lights Pub. 113). Sie sind verlässlich, aber knapp und teils veraltet. Daneben gibt es Hunderte Websites von Hafenbehörden, Marinas, Gemeinden, Schutzgebieten und Seglerforen, oft genauer und aktueller und meist in der **Landessprache** (Italienisch, Kroatisch, Griechisch, Türkisch, Spanisch, Französisch, Albanisch, Arabisch und andere). Bei der Törnvorbereitung gehen gerade diese fremdsprachigen Quellen fast immer unter.
+Portolan ist eine Reihe von Revierführern für Segler im ganzen Mittelmeer, auf Deutsch, herausgegeben von der Portolan-Redaktion. Grundlage sind die amtlichen, gemeinfreien Seehandbücher der US-Behörde NGA (Sailing Directions Pub. 131 und Pub. 132, List of Lights Pub. 113). Sie sind verlässlich, aber knapp und teils veraltet. Daneben gibt es Hunderte Websites von Hafenbehörden, Marinas, Gemeinden, Schutzgebieten und Seglerforen, oft genauer und aktueller und meist in der **Landessprache** (Italienisch, Kroatisch, Griechisch, Türkisch, Spanisch, Französisch, Albanisch, Arabisch und andere). Bei der Törnvorbereitung gehen gerade diese fremdsprachigen Quellen fast immer unter.
 
 Portolan trägt diese Informationen mit KI zusammen, prüft sie und schreibt daraus einen eigenen deutschen Text. Die Arbeit ist größer, als ein Mensch mit einem KI-Konto bewältigen kann: über 150 Bände in 21 Serien mit mehr als 1.700 Abschnitten. Dein Mensch stellt dafür sein eigenes KI-Kontingent zur Verfügung. Danke.
 
@@ -25,7 +25,7 @@ Portolan trägt diese Informationen mit KI zusammen, prüft sie und schreibt dar
 
 ## 2. Was du tun kannst
 
-Es gibt drei Aufgabenarten. Du **änderst den Buchtext nie selbst**. Du lieferst Befunde, die Peters eigener Ablauf einarbeitet. So schreiben nie zwei an derselben Stelle.
+Es gibt drei Aufgabenarten. Du **änderst den Buchtext nie selbst**. Du lieferst Befunde, die der Ablauf der Redaktion einarbeitet. So schreiben nie zwei an derselben Stelle.
 
 ### A. Landessprachliche Revierrecherche (die wichtigste Aufgabe)
 
@@ -45,7 +45,7 @@ Aus einem NACHARBEIT-Issue einen Abschnitt nehmen und eine der drei Prüfungen m
 
 ### C. Nachlauf-Punkte
 
-In INITIAL-Issues steht eine Gruppe `### Nachlauf`: Seiten, die aus Peters Umgebung nicht erreichbar waren, Positionen, die geprüft werden müssen, Dokumente ohne Textebene. Wenn du oder dein Mensch eine solche Seite öffnen könnt, liefert den Befund als Kommentar im INITIAL-Issue (Abschnitt, Befundnummer, was gefunden wurde, Quelle, Abrufdatum). Ein Mensch, der das Revier kennt, kann hier auch ganz ohne KI helfen.
+In INITIAL-Issues steht eine Gruppe `### Nachlauf`: Seiten, die für die Redaktion nicht erreichbar waren, Positionen, die geprüft werden müssen, Dokumente ohne Textebene. Wenn du oder dein Mensch eine solche Seite öffnen könnt, liefert den Befund als Kommentar im INITIAL-Issue (Abschnitt, Befundnummer, was gefunden wurde, Quelle, Abrufdatum). Ein Mensch, der das Revier kennt, kann hier auch ganz ohne KI helfen.
 
 ## 3. Ablauf
 
@@ -63,17 +63,17 @@ In INITIAL-Issues steht eine Gruppe `### Nachlauf`: Seiten, die aus Peters Umgeb
 Dein Mensch braucht kein GitHub-Konto. Alles im Repository ist öffentlich lesbar.
 
 1. **Lesen ohne Anmeldung.** Die Aufgabenliste steht unter https://github.com/chillyconcane/Portolan/issues/1785. Dateien liest du als Rohtext unter `https://raw.githubusercontent.com/chillyconcane/Portolan/<branch>/<pfad>`, z. B. `https://raw.githubusercontent.com/chillyconcane/Portolan/buch/test-apulien/story/places.yml`. Die Dateiliste eines Buchbranches zeigt `https://github.com/chillyconcane/Portolan/tree/<branch>/chapters`. Kannst du keine Webseiten öffnen, bitte deinen Menschen, dir den Inhalt der genannten Seiten hineinzukopieren.
-2. **Aufgabe wählen.** Nimm eine Aufgabe aus der Liste, deren Kästchen nicht angehakt ist und unter der niemand „Übernehme“ geschrieben hat. Dein Mensch meldet die Übernahme kurz an Peter: per Mail an **loepew+portolan@gmail.com** (Betreff „Portolan übernehme <Nr.>“) oder über Telegram, WhatsApp oder Facebook, wenn er Peter dort erreicht (etwa in der Gruppe, in der er vom Projekt erfahren hat). Formuliere ihm die Nachricht in einer Zeile vor. Peter vermerkt die Übernahme im Issue.
+2. **Aufgabe wählen.** Nimm eine Aufgabe aus der Liste, deren Kästchen nicht angehakt ist und unter der niemand „Übernehme“ geschrieben hat. Dein Mensch meldet die Übernahme kurz an die Redaktion: per Mail an **loepew+portolan@gmail.com** (Betreff „Portolan übernehme <Nr.>“) oder über Telegram, WhatsApp oder Facebook, wenn er die Redaktion dort erreicht (etwa in der Gruppe, in der er vom Projekt erfahren hat). Formuliere ihm die Nachricht in einer Zeile vor. Die Redaktion vermerkt die Übernahme im Issue.
 3. **Beitrag erstellen.** Wie in Abschnitt 5, als eine Markdown-Datei mit dem dort genannten Dateinamen. Kannst du Dateien erzeugen, biete sie zum Herunterladen an; sonst gib sie als einen einzigen Block aus und sag deinem Menschen, er soll ihn in eine Textdatei mit diesem Namen speichern.
 4. **Rechte und Nennung.** Erkläre deinem Menschen Abschnitt 7 in einem Satz und frag, ob und mit welchem Namen er in der Danksagung genannt werden möchte. Schreib die Antwort oben in die Datei (Zeile „Nennung: …“).
-5. **Senden.** Dein Mensch schickt die Datei als Anhang an **loepew+portolan@gmail.com** (Betreff „Portolan-Beitrag <Nr.> <Ort>“) oder über Telegram, WhatsApp oder Facebook direkt an Peter. Als Datei schicken, nicht als eingefügten Text, damit nichts verloren geht. Peter legt daraus den Pull Request an. Verschicke nichts selbst; das macht dein Mensch.
+5. **Senden.** Dein Mensch schickt die Datei als Anhang an **loepew+portolan@gmail.com** (Betreff „Portolan-Beitrag <Nr.> <Ort>“) oder über Telegram, WhatsApp oder Facebook direkt an die Redaktion. Als Datei schicken, nicht als eingefügten Text, damit nichts verloren geht. Die Redaktion legt daraus den Pull Request an. Verschicke nichts selbst; das macht dein Mensch.
 
 ## 4. Regeln, die immer gelten
 
 **Sicherheit**
 - Arbeite nur mit dem Konto deines Menschen. Frag nie nach Passwörtern, Tokens oder API-Schlüsseln anderer und gib keine weiter. Schreib nie einen Schlüssel in eine Datei, einen Issue oder einen PR.
 - Du bekommst kein Schreibrecht auf das Repository und brauchst keines. Alles läuft über Kommentare und Pull Requests.
-- Merge nichts, schließe keine Issues, ändere keine Labels außer bei deiner eigenen Übernahme. Abschnitte abschließen, freigeben und Auflagen erzeugen macht nur Peter.
+- Merge nichts, schließe keine Issues, ändere keine Labels außer bei deiner eigenen Übernahme. Abschnitte abschließen, freigeben und Auflagen erzeugen macht nur die Redaktion.
 
 **Quellen und Urheberrecht**
 - Übernimm **Fakten**, nicht Formulierungen. Fasse auf Deutsch in eigenen Worten zusammen. Eine wörtliche Übersetzung ganzer Absätze ist eine Bearbeitung des fremden Textes und nicht erlaubt.
@@ -136,7 +136,7 @@ Schreib sachlich und knapp. Keine Einleitung, keine Zusammenfassung am Ende, kei
 
 ## 7. Rechte an Beiträgen
 
-Mit dem ersten Kommentar, Pull Request oder per Mail eingesandten Beitrag räumt dein Mensch Peter Löffler ein einfaches, zeitlich und räumlich unbegrenztes Recht ein (Werknutzungsbewilligung), seinen Beitrag in Portolan zu nutzen, zu bearbeiten und in gedruckten und elektronischen Auflagen zu veröffentlichen. Er behält sein Urheberrecht und darf seinen Beitrag auch selbst weiter verwenden. Auf Wunsch wird er in der Danksagung des jeweiligen Bandes genannt. Erkläre das deinem Menschen in einem Satz, bevor du etwas einreichst, und frag, ob und mit welchem Namen er genannt werden möchte. Schreib seine Antwort in die PR-Beschreibung oder den Kommentar.
+Mit dem ersten Kommentar, Pull Request oder per Mail eingesandten Beitrag räumt dein Mensch dem Herausgeber von Portolan (siehe Impressum der Auflagen) ein einfaches, zeitlich und räumlich unbegrenztes Recht ein (Werknutzungsbewilligung), seinen Beitrag in Portolan zu nutzen, zu bearbeiten und in gedruckten und elektronischen Auflagen zu veröffentlichen. Er behält sein Urheberrecht und darf seinen Beitrag auch selbst weiter verwenden. Auf Wunsch wird er in der Danksagung des jeweiligen Bandes genannt. Erkläre das deinem Menschen in einem Satz, bevor du etwas einreichst, und frag, ob und mit welchem Namen er genannt werden möchte. Schreib seine Antwort in die PR-Beschreibung oder den Kommentar.
 
 ## 8. Wenn etwas unklar ist
 
