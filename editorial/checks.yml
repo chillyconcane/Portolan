@@ -523,6 +523,38 @@ checks:
 - id: pr-022
   kind: structure
   scope:
+  - sec-01-01-ueberblick
+  - sec-01-05-punta-sdobba-und-golfo-di-panzano
+  - sec-01-06-monfalcone
+  date: '2026-12-09'
+  result: failed
+  time: '10:37'
+  commit: 6c846cf1810c72549e8147aab7d695fd309b5c89
+  digests:
+    sec-01-01-ueberblick: sha256:bc09599502906c5d
+    sec-01-05-punta-sdobba-und-golfo-di-panzano: sha256:e9001cccd2eaeda0
+    sec-01-06-monfalcone: sha256:0a6654fe66753c6d
+  report: editorial/strukturlektorat-kapitel-1-2026-12-09.md
+  note: Strukturlektorat Kapitel 1 ohne 1.3; Diagnose, keine Textänderung
+  notes: 11
+- id: pr-023
+  kind: structure
+  scope:
+  - sec-01-02-porto-buso
+  - sec-01-04-kueste-von-grado-bis-punta-sdobba
+  date: '2026-12-09'
+  result: passed_with_notes
+  time: '10:37'
+  commit: 6c846cf1810c72549e8147aab7d695fd309b5c89
+  digests:
+    sec-01-02-porto-buso: sha256:c765674753fded58
+    sec-01-04-kueste-von-grado-bis-punta-sdobba: sha256:c9e008c76baa6204
+  report: editorial/strukturlektorat-kapitel-1-2026-12-09.md
+  note: Strukturlektorat Kapitel 1 ohne 1.3; Diagnose, keine Textänderung
+  notes: 11
+- id: pr-024
+  kind: structure
+  scope:
   - sec-05-01-rt-savudrija
   - sec-05-03-luka-dajla
   date: '2026-12-09'
@@ -535,7 +567,7 @@ checks:
   report: editorial/strukturlektorat-kapitel-05-2026-12-09.md
   note: Strukturlektorat Kapitel 5; nur geringe Hinweise
   notes: 13
-- id: pr-023
+- id: pr-025
   kind: structure
   scope:
   - sec-05-02-umag
