@@ -81,52 +81,65 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-vathy
+    public: true
     title: Vathy
     path: chapters/01-vathy
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: 'Vathy: tiefer Einschnitt an der Nordküste'
       path: chapters/01-vathy/sections/01-ueberblick.md
   - id: ch-02-pythagorio
+    public: true
     title: Pythagorio
     path: chapters/02-pythagorio
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Pythagorio und die südöstliche Anfahrt
       path: chapters/02-pythagorio/sections/01-ueberblick.md
   - id: ch-03-karlovasi-und-marathokampos
+    public: true
     title: Karlovasi und Marathokampos
     path: chapters/03-karlovasi-und-marathokampos
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Karlovasi
       path: chapters/03-karlovasi-und-marathokampos/sections/01-ueberblick.md
     - id: sec-03-02-marathokampos-und-fallboeen
+      public: false
       title: Marathokampos und Fallböen
       path: chapters/03-karlovasi-und-marathokampos/sections/02-marathokampos-und-fallboeen.md
   - id: ch-04-ikaria
+    public: true
     title: Ikaria
     path: chapters/04-ikaria
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: 'Ikaria: Gebirgsküste und Evdilos'
       path: chapters/04-ikaria/sections/01-ueberblick.md
     - id: sec-04-02-agios-kirykos
+      public: false
       title: Agios Kirykos
       path: chapters/04-ikaria/sections/02-agios-kirykos.md
   - id: ch-05-fourni
+    public: true
     title: Fourni
     path: chapters/05-fourni
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: 'Fourni: Inseln und Strom'
       path: chapters/05-fourni/sections/01-ueberblick.md
     - id: sec-05-02-korseon-und-enger-innerer-weg
+      public: false
       title: Korseon und enger innerer Weg
       path: chapters/05-fourni/sections/02-korseon-und-enger-innerer-weg.md
 sources:
