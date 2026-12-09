@@ -4545,14 +4545,14 @@
       "auto_merge": false,
       "pending": 0,
       "open_pulls": {
-        "total": 4,
+        "total": 2,
         "changes": 0,
         "chat": 0,
-        "claude": 4,
+        "claude": 2,
         "other": 0
       },
-      "updated_at": "2026-12-09T13:09:37Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-09T14:13:04+01:00",
+      "last_commit": "Lektorat Band 2: PR #1842 übernehmen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
