@@ -864,8 +864,8 @@ places:
   name: ACI Marina Rovinj
   kind: Marina
   sections:
-  - sec-07-03-rt-korente-bis-rt-barbariga
-  short: Im Band als Marina im Abschnitt 7.3 behandelt.
+  - sec-07-02-luka-rovinj
+  short: Im Band als Marina im Abschnitt 7.2 behandelt.
   position:
     lat: 45.07715
     lon: 13.63316
@@ -877,8 +877,8 @@ places:
   name: Stadthafen Rovinj
   kind: Hafen
   sections:
-  - sec-07-03-rt-korente-bis-rt-barbariga
-  short: Im Band als Hafen im Abschnitt 7.3 behandelt.
+  - sec-07-02-luka-rovinj
+  short: Im Band als Hafen im Abschnitt 7.2 behandelt.
   position:
     lat: 45.07894
     lon: 13.63289
@@ -1014,6 +1014,7 @@ places:
   sections:
   - sec-09-01-ueberblick
   - sec-09-02-ansteuerung
+  - sec-09-03-hafen
   - sec-09-04-ankern-und-sperrgebiete
   - sec-10-03-medulinski-zaljev
   aliases:
@@ -1032,7 +1033,7 @@ places:
   name: ACI Marina Pula
   kind: Marina
   sections:
-  - sec-09-04-ankern-und-sperrgebiete
+  - sec-09-03-hafen
   short: Im Band als Marina im Abschnitt 9.4 behandelt.
   position:
     lat: 44.87375
@@ -1045,7 +1046,7 @@ places:
   name: Marina Polesana
   kind: Marina
   sections:
-  - sec-09-04-ankern-und-sperrgebiete
+  - sec-09-03-hafen
   short: Im Band als Marina im Abschnitt 9.4 behandelt.
   position:
     lat: 44.87697
