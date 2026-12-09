@@ -2,11 +2,11 @@
 
 ## Kurzbeschreibung
 
-Piranski zaliv und der zwischen Slowenien und Kroatien umstrittene Grenzverlauf. Piran, Hafeneinfassung, Landmarken, Abwasserleitung, Wrack und Schutzgebiet am Rt Madona. Portorož, Marina und Stadthafen Piran sowie Grenzen der Ankermöglichkeiten.
+Piranski zaliv mit Ansteuerung, offener Seite, umstrittener Grenze zwischen Slowenien und Kroatien, Ankerverbot und Schutzgebieten. Piran mit Hafeneinfahrt, Gefahren vor Rt Madona und Stadthafen. Portorož mit Kai, Steg und Marina.
 
 ## Ziel des Kapitels
 
-Piranski zaliv und der zwischen Slowenien und Kroatien umstrittene Grenzverlauf. Piran, Hafeneinfassung, Landmarken, Abwasserleitung, Wrack und Schutzgebiet am Rt Madona. Portorož, Marina und Stadthafen Piran sowie Grenzen der Ankermöglichkeiten.
+Piranski zaliv mit Ansteuerung, offener Seite, umstrittener Grenze zwischen Slowenien und Kroatien, Ankerverbot und Schutzgebieten. Piran mit Hafeneinfahrt, Gefahren vor Rt Madona und Stadthafen. Portorož mit Kai, Steg und Marina.
 
 ## Abschnitte
 
@@ -22,4 +22,4 @@ Piranski zaliv und der zwischen Slowenien und Kroatien umstrittene Grenzverlauf.
 
 ## Kapitelzusammenführung
 
-Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.
+Nach dem regionalen Revierregelwerk überarbeitet, am 09.12.2026 nach dem Strukturlektorat neu gegliedert (Bucht, Piran, Portorož). Fachliche Restpunkte zu Grenze, Ankerverbot und Schutzgebieten (b-005) bleiben im INITIAL-Issue offen.
