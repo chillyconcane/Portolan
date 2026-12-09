@@ -2509,3 +2509,17 @@ entries:
   by: chillyconcane
   commit: f77dd5a5e3482b780ee85c641fa9d7e97c22781a
   note: content_sha256=8391fb2ff1c028baf73e5e790657c27c5cb0b1113a74d66f22d7234140e8150e
+- kind: section
+  action: revoked
+  id: sec-06-01-dugi-otok
+  at: '2026-12-09T11:52:59+00:00'
+  by: chat
+  commit: 184e5f0356b24d00df54a801eacb08d113277c0f
+  note: 'Einklarieren: Nachprüfung Seegrenzübergänge 09.12.2026 (Band-Issue bzw. #556), auf Anweisung Peter geöffnet, bleibt offen'
+- kind: section
+  action: revoked
+  id: sec-10-03-primosten
+  at: '2026-12-09T11:52:59+00:00'
+  by: chat
+  commit: 184e5f0356b24d00df54a801eacb08d113277c0f
+  note: 'Einklarieren: Nachprüfung Seegrenzübergänge 09.12.2026 (Band-Issue bzw. #556), auf Anweisung Peter geöffnet, bleibt offen'
