@@ -2522,3 +2522,31 @@ entries:
   by: ploeffler
   commit: 9d2a3e31e3ff29f31c36d1727c2ca817918f49e2
   note: content_sha256=1b20e9fdd0117d68e59e5afdc2493894adb1ed14b87fa753b50553c390c8b460
+- kind: section
+  action: revoked
+  id: sec-03-01-koperski-zaliv
+  at: '2026-12-09T10:51:25+00:00'
+  by: ploeffler
+  commit: ef5efd6cfbda3b86a49938746bff3aa547abdb14
+  note: 'Sprachlektorat Kapitel 3 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-03-02-koper
+  at: '2026-12-09T10:51:25+00:00'
+  by: ploeffler
+  commit: ef5efd6cfbda3b86a49938746bff3aa547abdb14
+  note: 'Sprachlektorat Kapitel 3 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-03-03-izola
+  at: '2026-12-09T10:51:25+00:00'
+  by: ploeffler
+  commit: ef5efd6cfbda3b86a49938746bff3aa547abdb14
+  note: 'Sprachlektorat Kapitel 3 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-03-04-anlaufen-sloweniens
+  at: '2026-12-09T10:51:25+00:00'
+  by: ploeffler
+  commit: ef5efd6cfbda3b86a49938746bff3aa547abdb14
+  note: 'Sprachlektorat Kapitel 3 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'

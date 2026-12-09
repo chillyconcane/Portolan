@@ -1,0 +1,146 @@
+bericht: editorial/kapitel-03-sprachlektorat-2026-12-09.md
+themen:
+- id: recherchereste
+  titel: Recherche- und Bearbeitungsvermerke im Lesetext
+  befunde: [b-006, b-009, b-010, b-012, b-013]
+- id: namen
+  titel: Ortsnamen in Landesschreibweise
+  befunde: [b-004, b-015]
+befunde:
+- id: b-001
+  abschnitt: sec-03-01-koperski-zaliv
+  absatz: 1
+  schweregrad: mittel
+  art: satzbau
+  befund: Bezug unklar; „5 sm NO“ lässt offen, wovon und was nordöstlich liegt.
+  alt: öffnet sich zwischen Rt Ronco und Rt Debeli, 5 sm NO.
+  neu: öffnet sich zwischen Rt Ronco und dem 5 sm nordöstlich davon gelegenen Rt Debeli.
+  status: erledigt
+- id: b-002
+  abschnitt: sec-03-01-koperski-zaliv
+  absatz: 2
+  schweregrad: gering
+  art: satzbau
+  befund: Objekt vor Subjekt („Sie bezeichnet ein … Westkardinalzeichen“); beim ersten Lesen wirkt die Untiefe als Handelnde.
+  alt: Sie bezeichnet ein befeuertes Westkardinalzeichen etwa 0,5 km W des Kaps,
+  neu: 'Ein befeuertes Westkardinalzeichen etwa 0,3 sm W des Kaps bezeichnet sie:'
+  status: erledigt
+- id: b-003
+  abschnitt: sec-03-01-koperski-zaliv
+  absatz: 2
+  schweregrad: gering
+  art: sprache
+  befund: Entfernung in Kilometern; das Buchprofil verlangt Seemeilen (0,5 km ≈ 0,27 sm).
+  alt: 0,5 km
+  neu: 0,3 sm
+  status: erledigt
+- id: b-004
+  abschnitt: sec-03-01-koperski-zaliv
+  absatz: 1
+  schweregrad: gering
+  art: sprache
+  thema: namen
+  befund: Italienischer Name zuerst; nach Buchprofil Landesschreibweise mit Exonym in Klammern. Die Skizze beschriftet „Monte Sermino“, daher bleibt der Name in Klammern.
+  alt: der Monte Sermino
+  neu: der Srmin (Monte Sermino)
+  status: erledigt
+- id: b-005
+  abschnitt: sec-03-02-koper
+  absatz: 2
+  schweregrad: gering
+  art: wiederholung
+  befund: „an der Westseite der Stadt“ steht in der Einleitung und unter Ansteuerung erneut (Hinweis der Strukturnachprüfung).
+  alt: Marina und alter Hafen liegen an der Westseite der Stadt, abseits der Becken des Handelshafens.
+  neu: Alter Hafen und Marina liegen abseits der Becken des Handelshafens.
+  status: erledigt
+- id: b-006
+  abschnitt: sec-03-02-koper
+  schweregrad: mittel
+  art: ton
+  thema: recherchereste
+  befund: Bearbeitungsgeschichte im Lesetext („Angaben aus früherer Recherche, nicht aktuell beim Betreiber bestätigt“); Kurzregel „keine Bearbeitungsgeschichte“. Der Vorbehalt bleibt als Stand mit Handlungshinweis.
+  alt: (Angaben aus früherer Recherche, nicht aktuell beim Betreiber bestätigt)
+  neu: (Stand vor 2026; vor dem Anlaufen beim Betreiber erfragen)
+  status: erledigt
+- id: b-007
+  abschnitt: sec-03-04-anlaufen-sloweniens
+  schweregrad: gering
+  art: satzbau
+  befund: Listen mit nur einem Punkt (3.2 Marina Koper, 3.3 Marina Izola, 3.4 Registrierung, Koper VTS, Berufsschifffahrt, Seekarten); als Fließtext lesbarer, wie in 3.1.
+  richtung: Einzelpunkte als Absatz schreiben; Listen mit mehreren Punkten in 3.2 bleiben.
+  status: erledigt
+- id: b-008
+  abschnitt: sec-03-02-koper
+  schweregrad: gering
+  art: kontinuitaet
+  befund: Stand teils „(2025)“, teils „(Stand November 2025)“.
+  richtung: einheitlich „(Stand 2025)“ bzw. „(Stand November 2025)“.
+  status: erledigt
+- id: b-009
+  abschnitt: sec-03-03-izola
+  schweregrad: mittel
+  art: ton
+  thema: recherchereste
+  befund: „ist nicht aktuell bestätigt“ und „Angaben aus früherer Recherche“ beschreiben den Bearbeitungsstand statt der Lage für den Leser.
+  richtung: offene Frage als ungeklärt mit Handlungshinweis, Marina-Angaben mit Stand.
+  status: erledigt
+- id: b-010
+  abschnitt: sec-03-04-anlaufen-sloweniens
+  absatz: 1
+  schweregrad: mittel
+  art: ton
+  thema: recherchereste
+  befund: „Angaben ohne Gewähr.“ als Floskel; nach Kurzregel schließt sie keine Lücke, die Vorbehalte stehen an den einzelnen Angaben.
+  alt: Angaben ohne Gewähr.
+  neu: ''
+  status: erledigt
+- id: b-011
+  abschnitt: sec-03-04-anlaufen-sloweniens
+  absatz: 2
+  schweregrad: mittel
+  art: aufbau
+  befund: Nach Variante a (b-005 Strukturlektorat) nur Slowenisches; drei allgemeine Sätze zu Staatsangehörigkeit, Flagge/Zollstatus und Marinaplatz standen noch da (von der Strukturnachprüfung nicht erkannt).
+  richtung: auf einen Satz verdichtet, Inhalt erhalten.
+  status: erledigt
+- id: b-012
+  abschnitt: sec-03-04-anlaufen-sloweniens
+  schweregrad: mittel
+  art: ton
+  thema: recherchereste
+  befund: Recherchevermerk im Lesetext (von der Strukturnachprüfung nicht erkannt).
+  alt: (amtliche Angaben, abgerufen Dezember 2026)
+  neu: (Stand Dezember 2026)
+  status: erledigt
+- id: b-013
+  abschnitt: sec-03-04-anlaufen-sloweniens
+  schweregrad: mittel
+  art: ton
+  thema: recherchereste
+  befund: Quellreferat „sind … beschrieben“ statt direkter Aussage.
+  alt: Für Handelsschiffe sind Voranmeldungen … und eine Lotsenpflicht über 500 BRZ beschrieben (2025).
+  neu: Handelsschiffe melden Ankunftszeit und Tiefgang 24 Stunden vorher an, bei Gefahrgut 48 Stunden vorher; über 500 BRZ gilt Lotsenpflicht (Stand 2025).
+  status: erledigt
+- id: b-014
+  abschnitt: sec-03-04-anlaufen-sloweniens
+  schweregrad: gering
+  art: rechtschreibung
+  befund: „darunter fällt“ wird zusammengeschrieben.
+  alt: darunter fällt
+  neu: darunterfällt
+  status: erledigt
+- id: b-015
+  abschnitt: book
+  schweregrad: mittel
+  art: buchweit
+  thema: namen
+  befund: Die Bucht heißt in 3.1, Titel, Ortsregister und Skizze „Koperski zaliv“, in 3.4 (amtliche Karte) „Koprski zaliv“. Die slowenische Form ist Koprski zaliv. Umbenennen betrifft Titel an drei Stellen, story/places.yml und die freigegebene Skizze img-02-03-koper-lageplan (Beschriftung im Bild).
+  richtung: Band auf „Koprski zaliv“ umstellen, alte Form als Alias; Skizze über Queue #265 neu beschriften. Kennung sec-03-01-koperski-zaliv bleibt.
+  frage: Bucht im Band „Koprski zaliv“ nennen und die Skizze dafür neu beschriften lassen?
+  status: offen
+- id: b-016
+  abschnitt: book
+  schweregrad: gering
+  art: buchweit
+  befund: Themen am Ort stehen als `###` („Koper – Ansteuerung und Feuer“, „Izola – Feuer“); die Kurzregel sieht `####` unter dem Ort vor. Dieselbe bandweite Frage steht schon im Strukturlektorat Kapitel 5 (b-012).
+  richtung: einmal für den ganzen Band entscheiden, nicht kapitelweise.
+  status: offen
