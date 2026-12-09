@@ -11,7 +11,9 @@ Eingabe: eine Liste, getrennt durch Komma, Semikolon oder Zeilenumbruch. Jeder E
 Die Bände einer Serie und ihre INITIAL-Issues stehen in site/werkzeug/serien-gesamtuebersicht.json;
 den Buchbranch liest das Skript aus der Zeile „Buchbranch `buch/…`“ des INITIAL-Issues.
 
-Ausgabe (stdout): JSON-Liste [{slug, branch, initial, titel, serie}] für die Matrix des Workflows.
+Ausgabe (stdout): JSON-Liste [{slug, branch, initial, titel, serie, init}] für die Matrix des Workflows;
+`init` (true/false) liest das Skript aus dem INITIAL-Issue wie die Serien-Gesamtübersicht (Prüfung der
+Bandbeschreibung ist danach Pflicht).
 Unbekannte Einträge und Branches, die es nicht gibt, stehen als Warnung auf stderr; Exit 1 nur ohne
 brauchbaren Band.
 
@@ -25,6 +27,8 @@ import subprocess
 import sys
 
 HIER = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HIER)
+from serien_gesamtuebersicht import band_info  # noqa: E402
 BRANCH = re.compile(r"Buchbranch\s+`(buch/[^`]+)`")
 
 
@@ -40,14 +44,14 @@ def norm(s):
 
 
 def initial_issues(repo, nummern):
-    """{nummer: (titel, buchbranch)} für die INITIAL-Issues aus der Serienliste."""
+    """{nummer: (titel, buchbranch, initialisiert)} für die INITIAL-Issues aus der Serienliste."""
     out, unten, seite = {}, min(nummern), 1
     while True:
         batch = gh(f"repos/{repo}/issues?state=all&sort=created&direction=desc&per_page=100&page={seite}")
         for i in batch:
             if i["number"] in nummern:
                 m = BRANCH.search(i.get("body") or "")
-                out[i["number"]] = (i["title"], m[1] if m else "")
+                out[i["number"]] = (i["title"], m[1] if m else "", bool(band_info(i)["init"]))
         if not batch or batch[-1]["number"] <= unten or len(out) == len(nummern):
             return out
         seite += 1
@@ -70,14 +74,14 @@ def main():
     serien = json.load(open(os.path.join(HIER, "serien-gesamtuebersicht.json"), encoding="utf-8"))["serien"]
     zu_serie = {nr: s["titel"] for s in serien for nr in s["baende"]}
     issues = initial_issues(a.repo, set(zu_serie))
-    nach_branch = {b: nr for nr, (_, b) in issues.items() if b}
+    nach_branch = {b: nr for nr, (_, b, _) in issues.items() if b}
     vorhanden = branches(a.repo)
 
     def band(branch, nr=None):
         nr = nr or nach_branch.get(branch)
-        titel = issues.get(nr, ("", ""))[0] if nr else ""
+        titel, _, init = issues.get(nr, ("", "", False)) if nr else ("", "", False)
         return dict(slug=branch.split("/", 1)[1], branch=branch, initial=nr or 0,
-                    titel=titel or branch, serie=zu_serie.get(nr, ""))
+                    titel=titel or branch, serie=zu_serie.get(nr, ""), init=init)
 
     ergebnis, fehler = [], []
     for roh in re.split(r"[,;\n]+", a.auswahl):
@@ -95,7 +99,7 @@ def main():
         serie = [s for s in serien if norm(e) in (norm(s["titel"]), norm(s["id"]))]
         if serie:
             for nr in serie[0]["baende"]:
-                if issues.get(nr, ("", ""))[1]:
+                if issues.get(nr, ("", "", False))[1]:
                     ergebnis.append(band(issues[nr][1], nr))
                 else:
                     fehler.append(f"{serie[0]['titel']}: INITIAL-Issue #{nr} ohne Buchbranch")
