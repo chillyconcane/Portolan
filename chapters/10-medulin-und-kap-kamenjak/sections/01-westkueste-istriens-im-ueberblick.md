@@ -37,4 +37,4 @@ Istrien ist eine gebirgige Halbinsel zwischen dem Golf von Venedig und dem Kvarn
 
 ### Westküste Istriens
 
-Die Westküste Istriens reicht von der Südspitze nach N und NO bis Triest. Sie ist unregelmäßig und überwiegend kahl, mit vereinzelten niedrigen, grünen Büschen. Dahinter steigt das Land in sanften Hügeln mit Dörfern, Weingärten, Oliven- und Zedernhainen an, die in einem beherrschenden Gebirgskamm enden. Vor der Westküste liegen zahlreiche Inseln; Felsen und Untiefen reichen stellenweise bis 2 sm hinaus.
+Die Westküste Istriens reicht von der Südspitze nach N und NO bis Triest. Sie ist unregelmäßig und überwiegend kahl, mit vereinzelten niedrigen grünen Büschen. Dahinter steigt das Land in sanften Hügeln mit Dörfern, Weingärten, Oliven- und Zedernhainen bis zu einem beherrschenden Gebirgskamm an. Vor der Westküste liegen zahlreiche Inseln; Felsen und Untiefen reichen stellenweise bis 2 sm hinaus.

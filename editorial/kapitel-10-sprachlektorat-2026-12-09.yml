@@ -1,0 +1,129 @@
+bericht: editorial/kapitel-10-sprachlektorat-2026-12-09.md
+themen:
+- id: recherchereste
+  titel: Recherche- und Bearbeitungsvermerke im Lesetext
+  befunde:
+  - b-005
+  - b-006
+  - b-011
+  - b-012
+  - b-014
+befunde:
+- id: b-001
+  abschnitt: sec-10-01-westkueste-istriens-im-ueberblick
+  schweregrad: gering
+  art: zeichensetzung
+  befund: Komma zwischen nicht gleichrangigen Adjektiven.
+  alt: niedrigen, grünen Büschen
+  neu: niedrigen grünen Büschen
+  status: erledigt
+- id: b-002
+  abschnitt: sec-10-01-westkueste-istriens-im-ueberblick
+  schweregrad: gering
+  art: satzbau
+  befund: Relativsatz nach der Satzklammer; Bezug (Haine oder Hügel) unklar.
+  alt: Oliven- und Zedernhainen an, die in einem beherrschenden Gebirgskamm enden.
+  neu: Oliven- und Zedernhainen bis zu einem beherrschenden Gebirgskamm an.
+  status: erledigt
+- id: b-003
+  abschnitt: sec-10-02-rt-kamenjak
+  schweregrad: gering
+  art: sprache
+  befund: Adjektivreihe.
+  alt: eine schmale, hügelige, 46 m hohe Landzunge.
+  neu: eine schmale Landzunge mit Hügeln bis 46 m.
+  status: erledigt
+- id: b-004
+  abschnitt: sec-10-02-rt-kamenjak
+  schweregrad: gering
+  art: satzbau
+  befund: Adverb an falscher Stelle.
+  alt: Das Dorf Premantura liegt auffällig 2,5 sm nördlich der Spitze.
+  neu: Gut sichtbar liegt 2,5 sm nördlich der Spitze das Dorf Premantura.
+  status: erledigt
+- id: b-005
+  abschnitt: sec-10-02-rt-kamenjak
+  schweregrad: mittel
+  art: ton
+  thema: recherchereste
+  befund: Recherchevermerk im Lesetext.
+  alt: Eine Signalstation und ein Funkfeuer sind für das Kap noch verzeichnet (2025); daraus folgt keine aktuelle Betriebsbestätigung.
+  neu: Am Kap sind eine Signalstation und ein Funkfeuer verzeichnet (Stand 2025).
+  status: erledigt
+- id: b-006
+  abschnitt: sec-10-02-rt-kamenjak
+  schweregrad: mittel
+  art: ton
+  thema: recherchereste
+  befund: Namensform „Kap Kamenjak“ neben „Rt Kamenjak“; Vermerksatz statt Handlungshinweis.
+  alt: Kap Kamenjak ist geschützte Landschaft. Die Schutzbezeichnung allein beschreibt keine räumlich vollständige Ankerregel; Anker- und Bojenregelungen im Gebiet Kamenjak sind vor der Fahrt zu bestätigen.
+  neu: Das Gebiet um Rt Kamenjak steht als Landschaft unter Schutz. Wo dort geankert werden darf und welche Bojen gelten, vor der Fahrt aktuell erfragen.
+  status: erledigt
+- id: b-007
+  abschnitt: sec-10-02-rt-kamenjak
+  schweregrad: gering
+  art: satzbau
+  befund: Doppeltes „von“; nachgestelltes „mit Racon“.
+  alt: das bis 1,3 sm nach SW von der Westseite von Rt Kamenjak reicht. Auf dem Felsen steht ein Leuchtfeuer auf einem 31 m hohen Turm, mit Racon.
+  neu: das an der Westseite von Rt Kamenjak ansetzt und 1,3 sm nach SW reicht. Auf dem Felsen steht ein 31 m hoher Leuchtturm mit Racon.
+  status: erledigt
+- id: b-008
+  abschnitt: sec-10-02-rt-kamenjak
+  schweregrad: gering
+  art: satzbau
+  befund: Appositionskette in einem Satz.
+  alt: Plićina Albanež ist eine Felsuntiefe mit 2,7 m Tiefe, 1,5 sm SSO von Hrid Porer, von Gefahren umgeben, mit Leuchtfeuer auf einem 15 m hohen Turm.
+  neu: Plićina Albanež, eine Felsuntiefe mit 2,7 m Wassertiefe, liegt 1,5 sm SSO von Hrid Porer und ist von weiteren Gefahren umgeben. Auf ihr steht ein Leuchtfeuer auf einem 15 m hohen Turm.
+  status: erledigt
+- id: b-009
+  abschnitt: sec-10-03-medulinski-zaljev
+  schweregrad: gering
+  art: satzbau
+  befund: Schachtelsatz.
+  alt: Rt Kašteja, das Ende einer flachen Halbinsel, die von der Nordostseite nach Süden vorspringt, teilt ihn in eine innere und eine äußere Bucht.
+  neu: Rt Kašteja teilt ihn in eine innere und eine äußere Bucht; das Kap ist das Ende einer flachen Halbinsel, die von der Nordostseite nach Süden vorspringt.
+  status: erledigt
+- id: b-010
+  abschnitt: sec-10-03-medulinski-zaljev
+  schweregrad: gering
+  art: sprache
+  befund: Ortskenntnis hat die Besatzung, nicht das Fahrzeug.
+  alt: Ortskundige kleine Fahrzeuge ankern
+  neu: Kleine Fahrzeuge mit Ortskenntnis ankern
+  status: erledigt
+- id: b-011
+  abschnitt: sec-10-03-medulinski-zaljev
+  schweregrad: mittel
+  art: ton
+  thema: recherchereste
+  befund: Vermerksatz statt Warnung.
+  alt: Die Beschreibung der Ankerlage belegt weder eine heutige Erlaubnis noch freie Schwojfläche. Schutzgebiets- und Konzessionsgrenzen sowie Unterwasserhindernisse sind vor dem Ankern anhand aktueller
+    örtlicher Angaben zu klären.
+  neu: Schutzgebiets- und Konzessionsgrenzen sowie Hindernisse am Grund können das Ankern dort einschränken; vor dem Ankern aktuelle örtliche Angaben einholen.
+  status: erledigt
+- id: b-012
+  abschnitt: sec-10-03-medulinski-zaljev
+  schweregrad: mittel
+  art: ton
+  thema: recherchereste
+  befund: „überlieferte“ und Vermerksatz zur Ansteuerungsanleitung.
+  alt: Die überlieferte Zufahrt … Die Regel, sich dabei näher an Ceja zu halten oder nachts nur einem Feuer zu folgen, reicht ohne aktuelle Karte und gesicherte Tiefen nicht als Ansteuerungsanleitung aus.
+  neu: Die Zufahrt … Ältere Revierangaben raten, sich näher an Ceja zu halten und nachts nur einem Feuer zu folgen. Gesicherte Tiefen für diesen Weg fehlen; nur nach aktueller Seekarte ansteuern.
+  status: erledigt
+- id: b-013
+  abschnitt: sec-10-03-medulinski-zaljev
+  schweregrad: gering
+  art: wiederholung
+  befund: „Wellenbrecher“ doppelt, „liegt man gut“; Vermerk statt Handlungshinweis.
+  alt: Hinter dem Wellenbrecher liegt man gut, an den Plätzen am Wellenbrecher wird es bei starkem Nordwind unruhig. … Kapazität und verfügbare Tiefe der Marina sind vor der Fahrt zu bestätigen.
+  neu: Hinter dem Wellenbrecher liegt man ruhig; die Plätze direkt am Wellenbrecher werden bei starkem Nordwind unruhig. … Freie Plätze und Tiefe vor dem Anlaufen bei der Marina erfragen.
+  status: erledigt
+- id: b-014
+  abschnitt: sec-10-03-medulinski-zaljev
+  schweregrad: mittel
+  art: ton
+  thema: recherchereste
+  befund: „beziehungsweise“; Recherchevermerk „nicht aktuell bestätigt“.
+  alt: und ist vom inneren Medulinski zaljev beziehungsweise der Marina Pomer zu unterscheiden. Die genaue Zufahrt und Betriebsdaten sind nicht aktuell bestätigt.
+  neu: nicht im inneren Medulinski zaljev; sie ist nicht mit der Marina Pomer zu verwechseln. Zufahrt und Betriebsdaten sind ungeklärt; vor dem Anlaufen beim Betreiber erfragen.
+  status: erledigt
