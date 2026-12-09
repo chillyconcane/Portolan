@@ -2,7 +2,7 @@
 
 Gestaltung nach `site/COVERREGELWERK.md` (main). `front`, `back`, `spine` jeweils `.svg` (editierbarer Text, Vektorküsten) und `.png`; `umschlag-vorschau.png` zeigt Rückseite – Rücken – Vorderseite; `rueckseitentext.md` enthält drei Revierabsätze und einen Methodenabsatz.
 
-**Gestaltungsentwurf, nicht druckfertig, nicht freigegeben.** Format, Papier, Seitenzahl und Beschnitt fehlen; die Rückenbreite (40 pt) ist nur illustrativ. Keine ISBN, Auflage oder Verlagsangabe erfunden. Eine Bildfreigabe liegt nicht vor und muss durch Peter erfolgen.
+**Gestaltungsentwurf, nicht druckfertig; Bildfreigabe durch Peter am 09.12.2026 (siehe `cover.json`), keine Druckfreigabe.** Format, Papier, Seitenzahl und Beschnitt fehlen; die Rückenbreite (40 pt) ist nur illustrativ. Keine ISBN, Auflage oder Verlagsangabe erfunden.
 
 ## Herkunft und Grenzen
 
