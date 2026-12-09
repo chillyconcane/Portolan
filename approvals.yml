@@ -2704,3 +2704,38 @@ entries:
   by: ploeffler
   commit: ef5efd6cfbda3b86a49938746bff3aa547abdb14
   note: 'Sprachlektorat Kapitel 3 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-05-01-rt-savudrija
+  at: '2026-12-09T10:53:58+00:00'
+  by: ploeffler
+  commit: 13f05c75a9827c45bf083f49abc840190c700760
+  note: 'Sprachlektorat Kapitel 5 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-05-02-umag
+  at: '2026-12-09T10:53:58+00:00'
+  by: ploeffler
+  commit: 13f05c75a9827c45bf083f49abc840190c700760
+  note: 'Sprachlektorat Kapitel 5 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-05-03-luka-dajla
+  at: '2026-12-09T10:53:58+00:00'
+  by: ploeffler
+  commit: 13f05c75a9827c45bf083f49abc840190c700760
+  note: 'Sprachlektorat Kapitel 5 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-05-04-novigrad
+  at: '2026-12-09T10:53:58+00:00'
+  by: ploeffler
+  commit: 13f05c75a9827c45bf083f49abc840190c700760
+  note: 'Sprachlektorat Kapitel 5 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
+- kind: section
+  action: revoked
+  id: sec-05-05-luka-mirna
+  at: '2026-12-09T10:53:58+00:00'
+  by: ploeffler
+  commit: 13f05c75a9827c45bf083f49abc840190c700760
+  note: 'Sprachlektorat Kapitel 5 umsetzen, Freigabe Peter 09.12.2026 (NACHARBEIT #1629)'
