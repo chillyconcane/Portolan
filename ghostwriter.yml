@@ -81,47 +81,59 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-tyros-und-sidon
+    public: true
     title: Tyros und Sidon
     path: chapters/01-tyros-und-sidon
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Tyros und die südliche Küste
       path: chapters/01-tyros-und-sidon/sections/01-ueberblick.md
     - id: sec-01-02-sidon-und-zahrani
+      public: false
       title: Sidon und Zahrani
       path: chapters/01-tyros-und-sidon/sections/02-sidon-und-zahrani.md
   - id: ch-02-beirut
+    public: true
     title: Beirut
     path: chapters/02-beirut
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Ras Bayrut und Hafenbecken
       path: chapters/02-beirut/sections/01-ueberblick.md
     - id: sec-02-02-grenzen-aelterer-hafenangaben
+      public: false
       title: Grenzen älterer Hafenangaben
       path: chapters/02-beirut/sections/02-grenzen-aelterer-hafenangaben.md
   - id: ch-03-jounieh-und-byblos
+    public: true
     title: Jounieh und Byblos
     path: chapters/03-jounieh-und-byblos
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Bucht von Jounieh
       path: chapters/03-jounieh-und-byblos/sections/01-ueberblick.md
     - id: sec-03-02-byblos-amchit-und-die-kueste-nach-norden
+      public: false
       title: Byblos, Amchit und die Küste nach Norden
       path: chapters/03-jounieh-und-byblos/sections/02-byblos-amchit-und-die-kueste-nach-norden.md
   - id: ch-04-tripoli
+    public: true
     title: Tripoli
     path: chapters/04-tripoli
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Al Mina und die vorgelagerten Inseln
       path: chapters/04-tripoli/sections/01-ueberblick.md
     - id: sec-04-02-hafen-und-aeussere-reede
+      public: false
       title: Hafen und äußere Reede
       path: chapters/04-tripoli/sections/02-hafen-und-aeussere-reede.md
 public:
