@@ -23,7 +23,7 @@ Der Hafen von Poreč zwischen Altstadt und Sveti Nikola.
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
-**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.15, S. 471. Zahlen, Wind- und Funkangaben: 6 von 6 in der Quelle bestätigt. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
+**Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.15, S. 471. Zahlen, Wind- und Funkangaben: 6 von 6 in der Quelle bestätigt. Der Text nannte den Stand 2011 der Vorlage (überholt: Funk und Feuer jetzt mit Stand 2025 bzw. November 2025); Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
 
 **Strukturlektorat umgesetzt 09.12.2026** (Bericht `editorial/strukturlektorat-kapitel-06-2026-12-09.md`): Abschnitt nach Ort und Themen gegliedert (b-004); Lotsen nach Pub. 131 (2025) Abschn. 20.15, S. 471 („Pilots are provided from Pula and must be requested 24 hours in advance“); Marina Poreč und Hafenbehörde aus 6.3 hierher (b-001); Feuer nach Pub. 113 (Nov. 2025) Nr. 11908, 11912, 11914, 11920. Die Formulierung zu Marina-Kanal und Platztiefe ersetzt den früheren Belegvermerk in 6.3 (b-002): Kanal 17 ist für mehrere Marinas der Küste überliefert, eine aktuelle Bestätigung je Betreiber fehlt. Kapazität rund 130 Plätze ist eine ältere Orientierungsangabe.
 

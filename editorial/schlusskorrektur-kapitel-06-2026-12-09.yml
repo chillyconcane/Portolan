@@ -1,0 +1,7 @@
+bericht: editorial/schlusskorrektur-kapitel-06-2026-12-09.md
+befunde:
+- {id: b-001, abschnitt: sec-06-01-kueste-von-rt-zub-bis-porec, art: wiederholung, schweregrad: gering, befund: 'Textrest: Recherche-Block 6.1 und 6.2 mit überholter Aussage zu Feuern und Stand 2011', status: erledigt}
+- {id: b-002, abschnitt: sec-06-02-luka-porec, art: fakt, schweregrad: gering, befund: '"Kirchturm und Kathedrale" gegenüber Euphrasius-Basilika', frage: 'Quelle (Pub. 131) prüfen (Faktenpunkt #1305)', status: offen}
+- {id: b-003, abschnitt: sec-06-03-kueste-von-porec-bis-zum-limski-kanal, art: sprache, schweregrad: gering, befund: '"Inselchen Otočić" Pleonasmus, Namensform der Quelle', status: entschieden}
+- {id: b-004, abschnitt: sec-06-02-luka-porec, art: aufbau, schweregrad: gering, befund: '"Poreč – Hafenbehörde" neben "Luka Poreč – …", Muster bandweit', status: entschieden}
+- {id: b-005, abschnitt: sec-06-02-luka-porec, art: wiederholung, schweregrad: gering, befund: 'Marina-Satz fünfmal, feste Leseraussage', status: entschieden}
