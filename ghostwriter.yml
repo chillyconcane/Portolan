@@ -81,44 +81,55 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-civitavecchia-und-riva-di-traiano
+    public: true
     title: Civitavecchia und Riva di Traiano
     path: chapters/01-civitavecchia-und-riva-di-traiano
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Handelshafen und neue südliche Zufahrt
       path: chapters/01-civitavecchia-und-riva-di-traiano/sections/01-ueberblick.md
     - id: sec-01-02-riva-di-traiano
+      public: false
       title: Riva di Traiano
       path: chapters/01-civitavecchia-und-riva-di-traiano/sections/02-riva-di-traiano.md
   - id: ch-02-santa-marinella-und-santa-severa
+    public: true
     title: Santa Marinella und Santa Severa
     path: chapters/02-santa-marinella-und-santa-severa
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Santa Marinella und Santa Severa
       path: chapters/02-santa-marinella-und-santa-severa/sections/01-ueberblick.md
   - id: ch-03-fiumicino-und-ostia
+    public: true
     title: Fiumicino und Ostia
     path: chapters/03-fiumicino-und-ostia
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Zwei Mündungen, starke Flussströmung
       path: chapters/03-fiumicino-und-ostia/sections/01-ueberblick.md
     - id: sec-03-02-terminalgewaesser-und-verkehrsbereiche
+      public: false
       title: Terminalgewässer und Verkehrsbereiche
       path: chapters/03-fiumicino-und-ostia/sections/02-terminalgewaesser-und-verkehrsbereiche.md
   - id: ch-04-anzio-und-nettuno
+    public: true
     title: Anzio und Nettuno
     path: chapters/04-anzio-und-nettuno
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: 'Anzio: beschränkte Einfahrt und offene Reede'
       path: chapters/04-anzio-und-nettuno/sections/01-ueberblick.md
     - id: sec-04-02-nettuno-und-vorgelagerte-hindernisse
+      public: false
       title: Nettuno und vorgelagerte Hindernisse
       path: chapters/04-anzio-und-nettuno/sections/02-nettuno-und-vorgelagerte-hindernisse.md
 public:
