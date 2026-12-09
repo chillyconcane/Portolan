@@ -81,36 +81,45 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-rhodos-stadt
+    public: true
     title: Rhodos-Stadt
     path: chapters/01-rhodos-stadt
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: 'Rhodos-Stadt: drei Hafenbecken'
       path: chapters/01-rhodos-stadt/sections/01-ueberblick.md
     - id: sec-01-02-aussenreede-und-nordkap
+      public: false
       title: Außenreede und Nordkap
       path: chapters/01-rhodos-stadt/sections/02-aussenreede-und-nordkap.md
   - id: ch-02-ostkueste-und-lindos
+    public: true
     title: Ostküste und Lindos
     path: chapters/02-ostkueste-und-lindos
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Lindos und seine Riffanfahrt
       path: chapters/02-ostkueste-und-lindos/sections/01-ueberblick.md
     - id: sec-02-02-ostkueste-zwischen-sommerlee-und-wintersee
+      public: false
       title: Ostküste zwischen Sommerlee und Wintersee
       path: chapters/02-ostkueste-und-lindos/sections/02-ostkueste-zwischen-sommerlee-und-wintersee.md
   - id: ch-03-westkueste-und-suedkap
+    public: true
     title: Westküste und Südkap
     path: chapters/03-westkueste-und-suedkap
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Westküste und Langonia
       path: chapters/03-westkueste-und-suedkap/sections/01-ueberblick.md
     - id: sec-03-02-prasonisi-und-die-suedliche-bank
+      public: false
       title: Prasonisi und die südliche Bank
       path: chapters/03-westkueste-und-suedkap/sections/02-prasonisi-und-die-suedliche-bank.md
 style:
