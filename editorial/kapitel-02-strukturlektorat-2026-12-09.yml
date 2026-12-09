@@ -1,0 +1,101 @@
+bericht: editorial/kapitel-02-strukturlektorat-2026-12-09.md
+themen:
+- id: liegeplaetze-triest
+  titel: Liegeplätze und Behörde Triest dem Hafenabschnitt zuordnen
+  befunde: [b-001, b-002, b-005, b-010]
+- id: lageplan-nordkueste
+  titel: Lageplan, Schutz- und Sperrgebiete an der Nordküste
+  befunde: [b-003, b-004]
+- id: funk-verkehr-triest
+  titel: Funk und Verkehr in 2.2
+  befunde: [b-006]
+- id: ortsauswahl
+  titel: Ortsauswahl und Informationsdichte
+  befunde: [b-008, b-009]
+befunde:
+- id: b-001
+  abschnitt: sec-02-03-baia-di-muggia
+  schweregrad: wesentlich
+  art: aufbau
+  thema: liegeplaetze-triest
+  befund: Marina San Giusto und Bacino Sacchetta liegen im Porto Doganale (Stadtzentrum, Gebiet von 2.2), stehen aber in 2.3 und unterbrechen dort die Küstenfolge; 2.2 nennt keinen Liegeplatz.
+  richtung: Beide als eigene Orte nach dem Hafenüberblick in 2.2 führen; Ziel, Kurzbeschreibung und Abschnittsbezüge in story/places.yml (pl-marina-san-giusto, pl-bacino-sacchetta) nachziehen.
+  status: offen
+- id: b-002
+  abschnitt: sec-02-03-baia-di-muggia
+  schweregrad: wesentlich
+  art: aufbau
+  thema: liegeplaetze-triest
+  befund: „Triest – Hafenbehörde“ (Capitaneria di porto Trieste) steht in 2.3; im Band steht die Hafenbehörde sonst am Hafenabschnitt (1.6).
+  richtung: Mit b-001 nach 2.2 verschieben.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-01-sistiana-bis-barcola
+  schweregrad: wesentlich
+  art: aufbau
+  thema: lageplan-nordkueste
+  befund: Der Lageplan deckt Sistiana bis Punta Sottile ab, steht aber am Ende von 2.1 unter der Nicht-Orts-Überschrift „Triest – Lageplan“; der Schutzgebietsabsatz hängt darunter.
+  richtung: Lageplan an den Kapitelanfang, Schutzgebietsabsatz unter eigene Themenüberschrift.
+  frage: Wohin gehören Lageplan und Schutzgebietsabsatz?
+  varianten:
+  - Lageplan an den Anfang von 2.1 nach kurzem Einleitungssatz; Schutzgebietsabsatz mit „Wasserungsgebiete“ zu einem Thema „Schutz- und Sperrgebiete“ am Ende von 2.1 zusammenführen.
+  - Lageplan an den Anfang von 2.2; Schutzgebietsabsatz an den Ort Miramare anbinden.
+  - Lageplan bleibt in 2.1 ohne eigene Überschrift; Schutzgebietsabsatz unter eigene Themenüberschrift.
+  status: offen
+- id: b-004
+  abschnitt: sec-02-01-sistiana-bis-barcola
+  schweregrad: wesentlich
+  art: aufbau
+  thema: lageplan-nordkueste
+  befund: Die Wasserleitung am Grund Duino–Triest liegt vor der Küste von 2.1, die Warnung steht aber nur in 1.6 und 2.2 (örtliche Warnungen gehören an den Ort).
+  richtung: In 2.1 knappen Warnsatz mit Verweis auf 1.6 aufnehmen; in 2.2 auf den Verweis beschränken; Form des Querverweises „(1.6)“ an die Bandkonvention anpassen.
+  status: offen
+- id: b-005
+  abschnitt: sec-02-02-porto-di-trieste
+  schweregrad: mittel
+  art: aufbau
+  thema: liegeplaetze-triest
+  befund: Einleitung ohne Ortsüberschrift; Themen (Ansteuerung, Fahrwasser, Triest VTS, Wind und Wasserstand, Hindernisse) stehen als ### statt als #### unter einem Ort.
+  richtung: „### Triest“ voranstellen, Themen auf #### setzen, danach die Liegeplätze als eigene Orte.
+  status: offen
+- id: b-006
+  abschnitt: sec-02-02-porto-di-trieste
+  schweregrad: mittel
+  art: aufbau
+  thema: funk-verkehr-triest
+  befund: Kanal 14 und 16 stehen in „Fahrwasser“ und erneut in „Triest VTS“; die VTS-Pflicht ab 300 BRZ/45 m betrifft Yachten selten, steht aber gleichrangig vor Wind und Hindernissen.
+  richtung: Fahrwasser, Funk und VTS in einem Thema bündeln, Yachthandeln zuerst, VTS-Pflicht als Abgrenzung; Faktenstand über INITIAL-Befund b-003.
+  status: offen
+- id: b-007
+  abschnitt: sec-02-03-baia-di-muggia
+  schweregrad: gering
+  art: aufbau
+  befund: Jede Marina steht als einzelner Listenpunkt unter eigener Überschrift; gleiches Muster in 1.6, vermutlich bandweit.
+  richtung: Bandweit einheitlich entscheiden, Fließtext oder bewusste Datenzeile.
+  frage: Soll das Marina-Format bandweit als Fließtext oder als Datenzeile stehen?
+  status: offen
+- id: b-008
+  abschnitt: sec-02-01-sistiana-bis-barcola
+  schweregrad: mittel
+  art: aufbau
+  thema: ortsauswahl
+  befund: Nordküste (Sistiana, Valle Grignano, Barcola) ohne Angaben zu Liegemöglichkeiten für Yachten, während 2.3 Marinas mit Daten führt.
+  richtung: Ortsauswahl bewusst festhalten oder Rechercheauftrag im INITIAL-Issue anlegen; keine Fakten aus dem Lektorat ergänzen.
+  frage: Ist die Nordküste bewusst nur als Küstenbeschreibung gedacht, oder sollen Liegemöglichkeiten (etwa in der Bucht von Sistiana) recherchiert werden?
+  status: offen
+- id: b-009
+  abschnitt: sec-02-03-baia-di-muggia
+  schweregrad: gering
+  art: aufbau
+  thema: ortsauswahl
+  befund: Porto San Rocco ist „0,5 sm westlich des Ortshafens“ verortet, der Ortshafen Muggia selbst wird nicht beschrieben (pl-muggia in story/places.yml vorhanden).
+  richtung: Ortshafen kurz als eigenen Ort aufnehmen oder Bezug über einen beschriebenen Punkt herstellen.
+  status: offen
+- id: b-010
+  abschnitt: sec-02-01-sistiana-bis-barcola
+  schweregrad: mittel
+  art: aufbau
+  thema: liegeplaetze-triest
+  befund: Kapitel-README und alle drei Abschnitte - „Ziel“ ist wortgleich mit der Kurzbeschreibung und zählt nur Themen auf; Kurzbeschreibung 2.3 nennt San Giusto/Sacchetta, 2.1 nennt Schutzgebiete und Lageplan nicht.
+  richtung: Ziele als Funktion für die Törnplanung formulieren, Kurzbeschreibungen nach dem Umbau an den Inhalt anpassen.
+  status: offen
