@@ -1406,7 +1406,7 @@ checks:
   report: editorial/osm-positionsabgleich-band-2-2026-12-09.md
   note: 'OSM-Positionsabgleich mit aktuellem Text: 73 Orte per Nominatim verglichen, 66 passen (35 nur Fläche/Ortsknoten), 3 Hinweise (Lepanto/Nautec, Mandracchio/Lega Navale, Porto Volme), Plićina Albanež ohne Treffer. Overpass aus der Cloud nicht erreichbar: Seezeichen, Feuer und Untiefen nicht neu abgefragt (Stand 08.12.). Keine Position geändert.'
   notes: 6
-- id: pr-145
+- id: pr-147
   kind: structure
   scope:
   - ch-02-triest
