@@ -81,46 +81,57 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-positano-und-amalfi
+    public: true
     title: Positano und Amalfi
     path: chapters/01-positano-und-amalfi
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Positano und Amalfi
       path: chapters/01-positano-und-amalfi/sections/01-ueberblick.md
   - id: ch-02-salerno
+    public: true
     title: Salerno
     path: chapters/02-salerno
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Salerno und die nordöstliche Golfecke
       path: chapters/02-salerno/sections/01-ueberblick.md
   - id: ch-03-agropoli
+    public: true
     title: Agropoli
     path: chapters/03-agropoli
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Agropoli und Castellabate
       path: chapters/03-agropoli/sections/01-ueberblick.md
   - id: ch-04-acciaroli-und-casal-velino
+    public: true
     title: Acciaroli und Casal Velino
     path: chapters/04-acciaroli-und-casal-velino
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Acciaroli und Casal Velino
       path: chapters/04-acciaroli-und-casal-velino/sections/01-ueberblick.md
   - id: ch-05-palinuro-und-marina-di-camerota
+    public: true
     title: Palinuro und Marina di Camerota
     path: chapters/05-palinuro-und-marina-di-camerota
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Palinuro und die Südseite des Kaps
       path: chapters/05-palinuro-und-marina-di-camerota/sections/01-ueberblick.md
     - id: sec-05-02-meeresschutzgebiet-infreschi-und-masseta
+      public: false
       title: Meeresschutzgebiet Infreschi und Masseta
       path: chapters/05-palinuro-und-marina-di-camerota/sections/02-meeresschutzgebiet-infreschi-und-masseta.md
 public:
