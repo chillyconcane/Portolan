@@ -1,0 +1,106 @@
+bericht: editorial/strukturlektorat-kapitel-05-2026-12-09.md
+befunde:
+- id: b-001
+  abschnitt: sec-05-05-luka-mirna
+  art: aufbau
+  schweregrad: wesentlich
+  befund: 'Unter Luka Mirna stehen die Teile "ACI Marina Umag" und "Marina Nautica (Novigrad)" als eigene Orte; beide liegen nicht an der Bucht, "nördlich dieser Bucht" täuscht Nähe vor.'
+  richtung: Beide Blöcke streichen; bei Bedarf ein Verweissatz auf 5.4 unter Luka Mirna.
+  frage: Beide Verweisblöcke streichen oder durch einen Satz zu Novigrad (5.4) ersetzen?
+  status: offen
+- id: b-002
+  abschnitt: sec-05-04-novigrad
+  art: aufbau
+  schweregrad: wesentlich
+  befund: Zweiter Punkt unter Marina Nautica referiert Quellenlage und Belegstatus ("Der Kanal ist damit unmittelbar beim Betreiber bestätigt", "sekundär überlieferte Orientierung").
+  richtung: Als direkte Leseraussage fassen (UKW 17, Tiefe mit Stand, Platztiefe vorher erfragen); Belegstatus in den Recherche-Block.
+  frage: Den Punkt als Leseraussage umbauen und den Belegstatus in den Recherche-Block verschieben?
+  status: offen
+- id: b-003
+  abschnitt: sec-05-04-novigrad
+  art: aufbau
+  schweregrad: wesentlich
+  befund: 365/50 Plätze stehen doppelt; "die etwa 4 m Tiefe" bezieht sich auf eine im Lesetext nicht eingeführte Angabe.
+  richtung: Angaben einmal nennen, Tiefe bei der ersten Erwähnung einführen.
+  frage: Marina-Angaben zusammenführen und die Tiefe einführen?
+  status: offen
+- id: b-004
+  abschnitt: sec-05-02-umag
+  art: aufbau
+  schweregrad: wesentlich
+  befund: Marina-Angaben doppelt (Punkt und Absatz); Ansteuerung (Paklena mit Lage und Feuer, Tonnenpaar, Kurs 060°) steht nach Anmeldung und unter der Marina statt unter Luka Umag; Absatz referiert die Betreiberseite.
+  richtung: Unter Luka Umag ein Teil Ansteuerung; unter ACI Marina Umag nur Plätze, Anmeldung und Längenwiderspruch als Leserhinweis.
+  frage: Ansteuerung unter Luka Umag zusammenziehen und den Marina-Teil entdoppeln?
+  status: offen
+- id: b-005
+  abschnitt: sec-05-02-umag
+  art: aufbau
+  schweregrad: gering
+  befund: '"den Marina-Arbeitskanal davon unterscheiden" verweist auf eine erst später folgende Angabe.'
+  richtung: Kanäle von Hafen und Marina an einer Stelle gegenüberstellen.
+  frage: Kanäle an einer Stelle zusammenführen?
+  status: offen
+- id: b-006
+  abschnitt: sec-05-05-luka-mirna
+  art: aufbau
+  schweregrad: gering
+  befund: Offenheit gegen W und SW doppelt; Satz über "die vorhandene Beschreibung des Haltegrunds" spricht über den eigenen Text.
+  richtung: Ankerregeln als Thema unter Luka Mirna ohne Wiederholung, als direkte Leseraussage.
+  frage: Ankerregeln entdoppeln und den Meta-Satz umformulieren?
+  status: offen
+- id: b-007
+  abschnitt: sec-05-04-novigrad
+  art: aufbau
+  schweregrad: gering
+  befund: Zufahrt als "voller Untiefen" beschrieben, aber ohne Einfahrtslinie oder Marke.
+  richtung: Belegte Ansteuerung ergänzen oder als offene Voraussetzung kennzeichnen; Faktenteil in den INITIAL-Issue.
+  frage: Gibt es belegte Angaben zur Einfahrt Novigrad?
+  status: offen
+- id: b-008
+  abschnitt: book
+  art: aufbau
+  schweregrad: gering
+  befund: Nur 5.4 hat einen Feuerteil; Rt Savudrija (5.1) ohne Kennung, Paklena-Feuer (5.2) nur im Marina-Absatz.
+  richtung: Je Ort mit Feuern ein gleich gebauter Feuerteil mit Stand; fehlende Kennungen als Faktenpunkt in den INITIAL-Issue.
+  frage: Feuerteile im Kapitel vereinheitlichen?
+  status: offen
+- id: b-009
+  abschnitt: sec-05-03-luka-dajla
+  art: aufbau
+  schweregrad: gering
+  befund: Küste zwischen Umag und Rt Dajla (rund 5 sm) kommt im Kapitel nicht vor.
+  richtung: Ein Satz zu Küste und Gefahren am Ende von 5.2 oder Anfang von 5.3, oder bewusst weglassen.
+  frage: Küstenstück Umag bis Rt Dajla beschreiben oder bewusst weglassen?
+  status: offen
+- id: b-010
+  abschnitt: sec-05-01-rt-savudrija
+  art: aufbau
+  schweregrad: gering
+  befund: Kapitelübersichtsplan steht am Ende von 5.1 statt davor.
+  richtung: Plan an den Anfang von 5.1 stellen (Anregung).
+  frage: Lageplan an den Anfang von 5.1 stellen?
+  status: offen
+- id: b-011
+  abschnitt: sec-05-03-luka-dajla
+  art: fakt
+  schweregrad: gering
+  befund: Für die Ankerlage beim Kloster fehlt die Offenheit gegen Wind.
+  richtung: Im Faktenabgleich klären; strukturell kein Hindernis.
+  frage: Gibt es eine belegte Angabe zur Offenheit der Luka Dajla?
+  status: offen
+- id: b-012
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: Themen am Ort als ### ("Luka Novigrad – Feuer", "Luka Mirna – Ankerregeln"), ebenso schon in Kapitel 1; Kurzregel sieht #### vor.
+  richtung: Bandweit entscheiden und einheitlich umstellen.
+  frage: Themen am Ort bandweit als #### umstellen?
+  status: offen
+- id: b-013
+  abschnitt: book
+  art: aufbau
+  schweregrad: gering
+  befund: Kapitel-README und alle fünf Abschnitte haben wortgleiche Ziel- und Kurzbeschreibung; README nennt einen Arbeitsstand ("ungeklärte örtliche Ankerregeln").
+  richtung: Kapitelziel als eigene Leitfrage fassen, Arbeitsstand aus der Beschreibung nehmen.
+  frage: Kapitelbeschreibung neu fassen?
+  status: offen

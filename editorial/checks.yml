@@ -505,3 +505,35 @@ checks:
     sec-04-03-portoroz: sha256:7458ffdeb074b4dc
   report: editorial/restpunkte-umgebung-2026-12-07.md
   note: Vollständige manuelle Schlusskorrektur der geänderten Einheit.
+- id: pr-021
+  kind: structure
+  scope:
+  - sec-05-01-rt-savudrija
+  - sec-05-03-luka-dajla
+  date: '2026-12-09'
+  result: passed_with_notes
+  time: '10:37'
+  commit: 6c846cf1810c72549e8147aab7d695fd309b5c89
+  digests:
+    sec-05-01-rt-savudrija: sha256:c986b65514962b49
+    sec-05-03-luka-dajla: sha256:763883f3fbcc4977
+  report: editorial/strukturlektorat-kapitel-05-2026-12-09.md
+  note: Strukturlektorat Kapitel 5; nur geringe Hinweise
+  notes: 13
+- id: pr-022
+  kind: structure
+  scope:
+  - sec-05-02-umag
+  - sec-05-04-novigrad
+  - sec-05-05-luka-mirna
+  date: '2026-12-09'
+  result: failed
+  time: '10:37'
+  commit: 6c846cf1810c72549e8147aab7d695fd309b5c89
+  digests:
+    sec-05-02-umag: sha256:54de21bb744e00ff
+    sec-05-04-novigrad: sha256:a45fdb7e6e91814d
+    sec-05-05-luka-mirna: sha256:6c758b66e82304c9
+  report: editorial/strukturlektorat-kapitel-05-2026-12-09.md
+  note: Strukturlektorat Kapitel 5; wesentliche Befunde b-001 bis b-004
+  notes: 13
