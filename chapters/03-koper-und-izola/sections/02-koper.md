@@ -31,6 +31,8 @@ Offener Faktenpunkt: Die Skizze img-02-03-koper-marina (OpenSeaMap 05.12.2026) z
 
 Überarbeitung 09.12.2026 nach Sprachlektorat (editorial/kapitel-03-sprachlektorat-2026-12-09.md): Wiederholung „Westseite der Stadt“ (b-005), Bearbeitungsvermerk an der Marina durch Stand und Handlungshinweis ersetzt, Einzelpunkt als Satz (b-006, b-007), Stand einheitlich „Stand 2025“ (b-008).
 
+Überarbeitung 09.12.2026 nach Schlusskorrektur (editorial/kapitel-03-schlusskorrektur-2026-12-09.md): Bezug „von einem roten Metallturm“ eindeutig gemacht (b-001).
+
 ## Manuskript
 
 Koper (italienisch Capodistria, 45°33'N, 13°44'E) liegt im Nordostteil der Bucht auf leicht ansteigendem Felsgelände, das von See aus wie eine Insel wirkt. An der Westseite der Stadt liegt ein kleiner, von zwei Molen gebildeter alter Hafen für Fischer und kleine Fahrzeuge, wenig nordöstlich davon die Marina Koper. Nördlich der Stadt erstreckt sich entlang des Ostufers der große Handelshafen mit Liegeplätzen für Massengut, Container, Ro-Ro und Tanker.
@@ -39,7 +41,7 @@ Koper (italienisch Capodistria, 45°33'N, 13°44'E) liegt im Nordostteil der Buc
 
 Die Berufsschifffahrt läuft über eine in der Seekarte eingetragene Baggerrinne mit 15 m Solltiefe zum Becken 1; die Lotsen steigen westlich der befeuerten Ansteuerungstonne auf 45°33,8'N, 13°41,6'E über (Stand 2025). Alter Hafen und Marina liegen abseits der Becken des Handelshafens.
 
-Am alten Hafen zeigt die Nordmole Fl(2)R 10s, 7 m, 4 sm von einem roten Metallturm, die Südmole Fl G 5s, 7 m, 4 sm. Die Marina-Einfahrt 0,2 sm NO davon ist mit Fl R 5s und Fl(2)G 5s befeuert, beide 7 m, 3 sm (Stand November 2025).
+Am alten Hafen zeigt die Nordmole auf einem roten Metallturm Fl(2)R 10s, 7 m, 4 sm, die Südmole Fl G 5s, 7 m, 4 sm. Die Marina-Einfahrt 0,2 sm NO davon ist mit Fl R 5s und Fl(2)G 5s befeuert, beide 7 m, 3 sm (Stand November 2025).
 
 ![](bild:img-02-03-koper-marina)
 
