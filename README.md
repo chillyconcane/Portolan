@@ -2,6 +2,8 @@
 
 <p align="center">Dein Buch. Schritt für Schritt. Mit KI.</p>
 
+<p align="center"><a href="https://buymeacoffee.com/loepewe"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?logo=buymeacoffee&amp;logoColor=black" alt="Buy Me a Coffee"></a><br>Portolan bleibt frei. Wer die Kosten für KI und Recherche mittragen möchte, kann dort einen beliebigen Betrag eingeben.</p>
+
 <table align="center">
   <tr>
     <td align="center"><a href="https://ploeffler.github.io/GhostWriter/"><img src="assets/readme/ghostwriter.svg" alt="GhostWriter – Überblick" width="300" height="300"></a></td>
