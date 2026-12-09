@@ -81,51 +81,63 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-porto-cervo
+    public: true
     title: Porto Cervo
     path: chapters/01-porto-cervo
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Porto Cervo
       path: chapters/01-porto-cervo/sections/01-ueberblick.md
   - id: ch-02-cala-di-volpe-und-porto-rotondo
+    public: true
     title: Cala di Volpe und Porto Rotondo
     path: chapters/02-cala-di-volpe-und-porto-rotondo
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Cala di Volpe und Porto Rotondo
       path: chapters/02-cala-di-volpe-und-porto-rotondo/sections/01-ueberblick.md
   - id: ch-03-golfo-aranci
+    public: true
     title: Golfo Aranci
     path: chapters/03-golfo-aranci
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Golfo Aranci und Capo Figari
       path: chapters/03-golfo-aranci/sections/01-ueberblick.md
   - id: ch-04-olbia
+    public: true
     title: Olbia
     path: chapters/04-olbia
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Olbia und sein langer Innenzugang
       path: chapters/04-olbia/sections/01-ueberblick.md
   - id: ch-05-tavolara-und-capo-coda-cavallo
+    public: true
     title: Tavolara und Capo Coda Cavallo
     path: chapters/05-tavolara-und-capo-coda-cavallo
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Tavolara und Coda Cavallo
       path: chapters/05-tavolara-und-capo-coda-cavallo/sections/01-ueberblick.md
   - id: ch-06-san-teodoro-und-la-caletta
+    public: true
     title: San Teodoro und La Caletta
     path: chapters/06-san-teodoro-und-la-caletta
     status: in_progress
     sections:
     - id: sec-06-01-ueberblick
+      public: false
       title: San Teodoro bis La Caletta
       path: chapters/06-san-teodoro-und-la-caletta/sections/01-ueberblick.md
 public:
