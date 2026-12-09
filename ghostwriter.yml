@@ -88,173 +88,223 @@ structure:
     path: matter/vorwort.md
   chapters:
   - id: ch-01-pag
+    public: true
     title: Pag
     path: chapters/01-pag
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/01-pag/sections/01-ueberblick.md
     - id: sec-01-02-paski-zaljev-und-pag-stadt
+      public: false
       title: Paški zaljev und Pag-Stadt
       path: chapters/01-pag/sections/02-paski-zaljev-und-pag-stadt.md
     - id: sec-01-03-stara-novalja
+      public: false
       title: Stara Novalja
       path: chapters/01-pag/sections/03-stara-novalja.md
     - id: sec-01-04-rt-lun-und-paski-kanal
+      public: false
       title: Rt Lun und Paški kanal
       path: chapters/01-pag/sections/04-rt-lun-und-paski-kanal.md
     - id: sec-01-05-ostseite-und-bora
+      public: false
       title: 'Westküste: Šimuni und Novalja'
       path: chapters/01-pag/sections/05-ostseite-und-bora.md
   - id: ch-02-suedlicher-velebitkanal-und-novigradsko-more
+    public: true
     title: Südlicher Velebitkanal und Novigradsko more
     path: chapters/02-suedlicher-velebitkanal-und-novigradsko-more
     status: in_progress
     sections:
     - id: sec-02-01-suedlicher-velebitski-kanal
+      public: false
       title: Südlicher Velebitski kanal
       path: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/01-suedlicher-velebitski-kanal.md
     - id: sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal
+      public: false
       title: Ljubačka vrata und Ninsko-Ljubački kanal
       path: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/02-ljubacka-vrata-und-ninsko-ljubacki-kanal.md
     - id: sec-02-03-kanal-nove-povljane
+      public: false
       title: Kanal Nove Povljane
       path: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/03-kanal-nove-povljane.md
     - id: sec-02-04-novsko-zdrilo
+      public: false
       title: Novsko ždrilo
       path: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/04-novsko-zdrilo.md
     - id: sec-02-05-novigradsko-more-und-karinsko-more
+      public: false
       title: Novigradsko more und Karinsko more
       path: chapters/02-suedlicher-velebitkanal-und-novigradsko-more/sections/05-novigradsko-more-und-karinsko-more.md
   - id: ch-03-olib-silba-premuda-und-molat
+    public: true
     title: Olib, Silba, Premuda und Molat
     path: chapters/03-olib-silba-premuda-und-molat
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/03-olib-silba-premuda-und-molat/sections/01-ueberblick.md
     - id: sec-03-02-kvarnericka-vrata
+      public: false
       title: Kvarnerićka vrata
       path: chapters/03-olib-silba-premuda-und-molat/sections/02-kvarnericka-vrata.md
     - id: sec-03-03-silba-und-olib
+      public: false
       title: Silba und Olib
       path: chapters/03-olib-silba-premuda-und-molat/sections/03-silba-und-olib.md
     - id: sec-03-04-premuda-und-skarda
+      public: false
       title: Premuda und Škarda
       path: chapters/03-olib-silba-premuda-und-molat/sections/04-premuda-und-skarda.md
     - id: sec-03-05-ist
+      public: false
       title: Ist
       path: chapters/03-olib-silba-premuda-und-molat/sections/05-ist.md
     - id: sec-03-06-molat
+      public: false
       title: Molat
       path: chapters/03-olib-silba-premuda-und-molat/sections/06-molat.md
   - id: ch-04-zadar
+    public: true
     title: Zadar
     path: chapters/04-zadar
     status: in_progress
     sections:
     - id: sec-04-01-zadarski-kanal-und-ansteuerung
+      public: false
       title: Zadarski kanal und Ansteuerung
       path: chapters/04-zadar/sections/01-zadarski-kanal-und-ansteuerung.md
     - id: sec-04-02-zadar
+      public: false
       title: Zadar
       path: chapters/04-zadar/sections/02-zadar.md
     - id: sec-04-03-kueste-noerdlich-von-zadar
+      public: false
       title: Küste nördlich von Zadar
       path: chapters/04-zadar/sections/03-kueste-noerdlich-von-zadar.md
   - id: ch-05-ugljan-und-pasman
+    public: true
     title: Ugljan und Pašman
     path: chapters/05-ugljan-und-pasman
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/05-ugljan-und-pasman/sections/01-ueberblick.md
     - id: sec-05-02-pasmanski-kanal
+      public: false
       title: Pašmanski kanal
       path: chapters/05-ugljan-und-pasman/sections/02-pasmanski-kanal.md
     - id: sec-05-03-biograd
+      public: false
       title: Biograd und Tkon
       path: chapters/05-ugljan-und-pasman/sections/03-biograd.md
     - id: sec-05-04-prolaz-zdrelac
+      public: false
       title: Prolaz Ždrelac
       path: chapters/05-ugljan-und-pasman/sections/04-prolaz-zdrelac.md
     - id: sec-05-05-rivanjski-kanal
+      public: false
       title: Rivanjski kanal
       path: chapters/05-ugljan-und-pasman/sections/05-rivanjski-kanal.md
   - id: ch-06-dugi-otok-und-telascica
+    public: true
     title: Dugi otok und Telašćica
     path: chapters/06-dugi-otok-und-telascica
     status: in_progress
     sections:
     - id: sec-06-01-dugi-otok
+      public: false
       title: Dugi otok
       path: chapters/06-dugi-otok-und-telascica/sections/01-dugi-otok.md
     - id: sec-06-02-srednji-kanal
+      public: false
       title: Srednji kanal
       path: chapters/06-dugi-otok-und-telascica/sections/02-srednji-kanal.md
     - id: sec-06-03-prolaz-maknare
+      public: false
       title: Prolaz Maknare
       path: chapters/06-dugi-otok-und-telascica/sections/03-prolaz-maknare.md
     - id: sec-06-04-telascica
+      public: false
       title: Telašćica
       path: chapters/06-dugi-otok-und-telascica/sections/04-telascica.md
   - id: ch-07-kornaten
+    public: true
     title: Kornaten
     path: chapters/07-kornaten
     status: in_progress
     sections:
     - id: sec-07-01-ueberblick
+      public: false
       title: Überblick
       path: chapters/07-kornaten/sections/01-ueberblick.md
   - id: ch-08-murter-und-vodice
+    public: true
     title: Murter und Vodice
     path: chapters/08-murter-und-vodice
     status: in_progress
     sections:
     - id: sec-08-01-zirjanski-kanal
+      public: false
       title: Žirjanski kanal
       path: chapters/08-murter-und-vodice/sections/01-zirjanski-kanal.md
     - id: sec-08-02-vrgadski-kanal
+      public: false
       title: Vrgadski kanal
       path: chapters/08-murter-und-vodice/sections/02-vrgadski-kanal.md
     - id: sec-08-03-pirovacki-zaljev
+      public: false
       title: Murter und Vodice
       path: chapters/08-murter-und-vodice/sections/03-pirovacki-zaljev.md
   - id: ch-09-sibenik-und-krka
+    public: true
     title: Šibenik und Krka
     path: chapters/09-sibenik-und-krka
     status: in_progress
     sections:
     - id: sec-09-01-zufahrten-nach-sibenik
+      public: false
       title: Zufahrten nach Šibenik
       path: chapters/09-sibenik-und-krka/sections/01-zufahrten-nach-sibenik.md
     - id: sec-09-02-kanal-sveti-ante
+      public: false
       title: Kanal Sveti Ante
       path: chapters/09-sibenik-und-krka/sections/02-kanal-sveti-ante.md
     - id: sec-09-03-sibenik
+      public: false
       title: Šibenik
       path: chapters/09-sibenik-und-krka/sections/03-sibenik.md
     - id: sec-09-04-krka
+      public: false
       title: Krka
       path: chapters/09-sibenik-und-krka/sections/04-krka.md
   - id: ch-10-primosten-und-rogoznica
+    public: true
     title: Primošten und Rogoznica
     path: chapters/10-primosten-und-rogoznica
     status: in_progress
     sections:
     - id: sec-10-01-rt-movar-und-hrid-mulo
+      public: false
       title: Rt Movar und Hrid Mulo
       path: chapters/10-primosten-und-rogoznica/sections/01-rt-movar-und-hrid-mulo.md
     - id: sec-10-02-luka-rogoznica
+      public: false
       title: Luka Rogoznica
       path: chapters/10-primosten-und-rogoznica/sections/02-luka-rogoznica.md
     - id: sec-10-03-primosten
+      public: false
       title: Primošten
       path: chapters/10-primosten-und-rogoznica/sections/03-primosten.md
     - id: sec-10-04-blitvenica
+      public: false
       title: Blitvenica
       path: chapters/10-primosten-und-rogoznica/sections/04-blitvenica.md
 style:
