@@ -25,7 +25,7 @@ Das Kapitel ist dünn und falsch verteilt. Die Abschnittsfolge Rt Zub → Poreč
 
 ### Wesentlich
 
-**b-001 · 6.3 · Orte im falschen Abschnitt.** Unter „Küste von Poreč bis zum Limski kanal“ stehen die Marina Poreč (in der Luka Poreč, Thema von 6.2), die Marina Červar-Porat (rund 2,5 sm nördlich von Poreč, also an der Küste von 6.1) und „Poreč – Hafenbehörde und Ankerregeln“. Wer Poreč anläuft, findet in 6.2 weder Liegeplätze noch Zuständigkeit. *Richtung:* Marina Poreč und Hafenbehörde nach 6.2, Marina Červar-Porat nach 6.1; 6.3 behält die Orte südlich von Poreč in Küstenfolge (Zelena laguna mit Marina Parentium, Funtana, Vrsar).
+**b-001 · 6.3 · Orte im falschen Abschnitt.** Unter „Küste von Poreč bis zum Limski kanal“ stehen die Marina Poreč (in der Luka Poreč, Thema von 6.2), die Marina Červar-Porat (rund 3 sm nördlich von Poreč, also an der Küste von 6.1) und „Poreč – Hafenbehörde und Ankerregeln“. Wer Poreč anläuft, findet in 6.2 weder Liegeplätze noch Zuständigkeit. *Richtung:* Marina Poreč und Hafenbehörde nach 6.2, Marina Červar-Porat nach 6.1; 6.3 behält die Orte südlich von Poreč in Küstenfolge (Zelena laguna mit Marina Parentium, Funtana, Vrsar).
 
 **b-002 · 6.3 · Redaktions- und Belegvermerke im Lesetext.** „Marinas – Funk“ referiert die Beleglage („ist für mehrere Anlagen überliefert“, „ist damit nicht belegt“). Der Schlussabsatz spricht über den Text selbst („ältere Orientierungsangaben“, „konnten nicht bei allen … aktuell bestätigt werden“). *Richtung:* als Leseraussage beim jeweiligen Ort („Kanal und Platztiefe vor Ankunft bei der Marina erfragen“), Belegstand in den Recherche-Block; der eigene Funkteil entfällt.
 
