@@ -4544,6 +4544,13 @@
       "migration_pending": false,
       "auto_merge": false,
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-09T14:15:57+01:00",
       "last_commit": "Merge pull request #1841 from chillyconcane/claude/project-thread-vlak7d",
       "editions": [],
