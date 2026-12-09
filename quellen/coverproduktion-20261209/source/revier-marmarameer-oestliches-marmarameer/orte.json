@@ -1,0 +1,80 @@
+{
+  "license": "ODbL-1.0",
+  "places": [
+    {
+      "label": "Pendik",
+      "osm": {
+        "type": "node",
+        "id": 965808549,
+        "lat": 40.8768715,
+        "lon": 29.2349672,
+        "tags": {
+          "name": "Pendik",
+          "place": "town",
+          "wikidata": "Q857056"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Yalova",
+      "osm": {
+        "type": "node",
+        "id": 25869857,
+        "lat": 40.6582529,
+        "lon": 29.2699916,
+        "tags": {
+          "name": "Yalova",
+          "place": "city",
+          "wikidata": "Q205942"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Armutlu",
+      "osm": {
+        "type": "node",
+        "id": 304257975,
+        "lat": 40.5196199,
+        "lon": 28.8280114,
+        "tags": {
+          "name": "Armutlu",
+          "place": "town",
+          "wikidata": "Q689620"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Gemlik",
+      "osm": {
+        "type": "node",
+        "id": 29523873,
+        "lat": 40.4301652,
+        "lon": 29.1570698,
+        "tags": {
+          "name": "Gemlik",
+          "place": "town",
+          "wikidata": "Q753752"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    },
+    {
+      "label": "Mudanya",
+      "osm": {
+        "type": "node",
+        "id": 248521661,
+        "lat": 40.3752582,
+        "lon": 28.8837929,
+        "tags": {
+          "name": "Mudanya",
+          "place": "town",
+          "wikidata": "Q856171"
+        }
+      },
+      "source": "Overpass (maps.mail.ru-Instanz), Abruf 2026-12-09"
+    }
+  ]
+}

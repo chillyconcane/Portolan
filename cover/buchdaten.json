@@ -1,0 +1,8 @@
+{
+  "book_branch": "buch/revier-marmarameer-oestliches-marmarameer",
+  "source_commit": "43d15443bddec54584b9f71a2a76c60144401f3e",
+  "title": "Östliches Marmarameer",
+  "title_short": "Östliches Marmarameer",
+  "subtitle": "",
+  "source": "library.json and book ghostwriter.yml; project.title is empty in current book config"
+}
