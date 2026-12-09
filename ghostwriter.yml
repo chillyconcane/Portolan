@@ -81,55 +81,69 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-zakynthos-stadt
+    public: true
     title: Zakynthos-Stadt
     path: chapters/01-zakynthos-stadt
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: Hafen von Zakynthos
       path: chapters/01-zakynthos-stadt/sections/01-ueberblick.md
     - id: sec-01-02-aussenreede-und-kabel
+      public: false
       title: Außenreede und Kabel
       path: chapters/01-zakynthos-stadt/sections/02-aussenreede-und-kabel.md
   - id: ch-02-kuesten-von-zakynthos-und-der-meeresnationalpark
+    public: true
     title: Küsten von Zakynthos und der Meeresnationalpark
     path: chapters/02-kuesten-von-zakynthos-und-der-meeresnationalpark
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Küstencharakter und Laganas
       path: chapters/02-kuesten-von-zakynthos-und-der-meeresnationalpark/sections/01-ueberblick.md
     - id: sec-02-02-nationalpark-zustaendige-stelle
+      public: false
       title: 'Nationalpark: zuständige Stelle'
       path: chapters/02-kuesten-von-zakynthos-und-der-meeresnationalpark/sections/02-nationalpark-zustaendige-stelle.md
   - id: ch-03-kyllini
+    public: true
     title: Kyllini
     path: chapters/03-kyllini
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Kyllini und das flache Vorfeld
       path: chapters/03-kyllini/sections/01-ueberblick.md
     - id: sec-03-02-aeussere-gefahren
+      public: false
       title: Äußere Gefahren
       path: chapters/03-kyllini/sections/02-aeussere-gefahren.md
   - id: ch-04-katakolo
+    public: true
     title: Katakolo
     path: chapters/04-katakolo
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Katakolo und seine Reede
       path: chapters/04-katakolo/sections/01-ueberblick.md
   - id: ch-05-kyparissia-und-die-strofaden
+    public: true
     title: Kyparissia und die Strofaden
     path: chapters/05-kyparissia-und-die-strofaden
     status: in_progress
     sections:
     - id: sec-05-01-ueberblick
+      public: false
       title: Strofaden und vorgelagerte Inseln
       path: chapters/05-kyparissia-und-die-strofaden/sections/01-ueberblick.md
     - id: sec-05-02-kyparissia-quellenluecke
+      public: false
       title: 'Kyparissia: Quellenlücke'
       path: chapters/05-kyparissia-und-die-strofaden/sections/02-kyparissia-quellenluecke.md
 style:
