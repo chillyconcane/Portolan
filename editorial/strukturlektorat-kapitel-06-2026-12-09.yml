@@ -1,0 +1,82 @@
+bericht: editorial/strukturlektorat-kapitel-06-2026-12-09.md
+befunde:
+- id: b-001
+  abschnitt: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  art: aufbau
+  schweregrad: wesentlich
+  befund: Marina Poreč, Marina Červar-Porat und Hafenbehörde Poreč stehen in 6.3, gehören aber zu 6.2 bzw. 6.1.
+  richtung: Marina Poreč und Hafenbehörde nach 6.2, Červar-Porat nach 6.1; 6.3 behält Zelena laguna, Funtana, Vrsar.
+  frage: Orte nach Lage auf 6.1 bis 6.3 verteilen?
+  status: offen
+- id: b-002
+  abschnitt: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  art: aufbau
+  schweregrad: wesentlich
+  befund: '''Marinas – Funk'' und der Schlussabsatz referieren die Beleglage statt das Revier.'
+  richtung: Als Leseraussage beim jeweiligen Ort; Belegstand in den Recherche-Block.
+  frage: Vermerke durch Leseraussagen ersetzen?
+  status: offen
+- id: b-003
+  abschnitt: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  art: aufbau
+  schweregrad: wesentlich
+  befund: Vrsar nur als Marina-Zeile; Überschrift 'Ankerregeln' ohne Regel; Uvala Busoja nicht verortet.
+  richtung: Vrsar als Ort mit Einfahrt, Hafen, Marina; Überschrift auf Inhalt beschränken.
+  frage: Vrsar als Ort anlegen und die Überschrift anpassen?
+  status: offen
+- id: b-004
+  abschnitt: sec-06-02-luka-porec
+  art: aufbau
+  schweregrad: wesentlich
+  befund: Ungegliederte Aufzählung; Ansteuerung, Feuer, Lotsen, Liegeteil fehlen.
+  richtung: Luka Poreč (Lage, Ansteuerung, Reede, Funk), Marina Poreč, Feuer mit Stand, Hafenbehörde.
+  frage: 6.2 nach Ort und Themen gliedern?
+  status: offen
+- id: b-005
+  abschnitt: sec-06-01-kueste-von-rt-zub-bis-porec
+  art: aufbau
+  schweregrad: wesentlich
+  befund: Riffe nur ein Satz, Plićina Civran fehlt; Feuerteil ohne Kennung und Stand; Červar-Porat fehlt.
+  richtung: Rt Zub, Küste mit Plićina Civran, Marina Červar-Porat, Feuer mit Stand.
+  frage: 6.1 ausbauen?
+  status: offen
+- id: b-006
+  abschnitt: sec-06-01-kueste-von-rt-zub-bis-porec
+  art: aufbau
+  schweregrad: gering
+  befund: '''4,3 sm NNO von Poreč'' widerspricht den Positionen; Rt Zub liegt nördlich.'
+  richtung: '''4,3 sm nördlich von Poreč'', Abweichung im Recherche-Block.'
+  frage: Richtung berichtigen?
+  status: offen
+- id: b-007
+  abschnitt: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  art: aufbau
+  schweregrad: gering
+  befund: Entfernungen in km und sm gemischt; Funtana nach Feuerposition rund 3 sm statt 4 sm.
+  richtung: 'Seemeilen ab Poreč; Funtana als Faktenpunkt für #1305.'
+  frage: Einheiten vereinheitlichen?
+  status: offen
+- id: b-008
+  abschnitt: sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  art: aufbau
+  schweregrad: gering
+  befund: Je Marina eine Überschrift mit genau einem Aufzählungspunkt.
+  richtung: Fließtext, ein Absatz je Ort.
+  frage: Als Fließtext fassen?
+  status: offen
+- id: b-009
+  abschnitt: sec-06-01-kueste-von-rt-zub-bis-porec
+  art: aufbau
+  schweregrad: gering
+  befund: Lageplan zeigt vor allem Luka Mirna (5.5).
+  richtung: Belassen; Unterschrift nennt Rt Zub.
+  frage: Lageplan belassen?
+  status: offen
+- id: b-010
+  abschnitt: ch-06-porec
+  art: aufbau
+  schweregrad: gering
+  befund: 'README und Abschnittsköpfe: Ziel und Kurzbeschreibung wortgleich; README nennt alte Verteilung.'
+  richtung: Nach der Umgliederung neu fassen.
+  frage: README und Köpfe neu fassen?
+  status: offen
