@@ -29,8 +29,10 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Von Umag läuft die Küste rund 5 sm nach SSO bis Rt Dajla (45°21'N, 13°32'E), 2 sm NNW von Novigrad; die Küste zwischen Rt Dajla und Novigrad ist flach und frei von Gefahren. Die kleine Luka Dajla zwischen Rt Dajla und Rt Komun eignet sich für kleine Fahrzeuge. Nahe dem südlichen Einfahrtskap steht ein auffälliges Kloster. Ein Riff reicht etwa 0,3 sm nach NW von Rt Dajla; eine Tonne bezeichnet sein Ende. Am Nordostufer liegt ein kleiner Steg mit 3,9 m Tiefe am Kopf. Ortskundige kleine Fahrzeuge ankern dicht nördlich des Klosters auf 6 bis 8 m.
+Von Umag läuft die Küste rund 5 sm nach SSO bis Rt Dajla (45°21'N, 13°32'E), 2 sm NNW von Novigrad; von dort bis Novigrad ist sie flach und frei von Gefahren. Die kleine Luka Dajla zwischen Rt Dajla und Rt Komun eignet sich für kleine Fahrzeuge. Nahe dem südlichen Einfahrtskap steht ein auffälliges Kloster. Ein Riff reicht etwa 0,3 sm nach NW von Rt Dajla; eine Tonne bezeichnet sein Ende. Am Nordostufer liegt ein kleiner Steg mit 3,9 m Tiefe am Kopf. Kleine Fahrzeuge ankern mit Ortskenntnis dicht nördlich des Klosters auf 6 bis 8 m.
 
 ### Luka Dajla – Feuer
 
-- Molenkopf Dajla: F.R, 7 m, 1 sm, rote Säule (Stand November 2025).
+- Molenkopf Dajla: F.R, 7 m, 1 sm, rote Säule.
+
+Kennungen nach Stand November 2025.

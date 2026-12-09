@@ -37,8 +37,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Die Luka Umag (45°26'N, 13°31'E) ist eine kleine Bucht 5 sm NNW der Luka Dajla. Die Stadt Umag, ein Badeort, liegt auf dem südlichen Einfahrtskap. Ein gebogener Wellenbrecher führt von der Stadt nach NW und bildet einen kleinen Hafen mit 4 m Tiefe. Die Bucht eignet sich für kleine Fahrzeuge mit wenig Tiefgang.
 
-- Funk: Der Hafen hört UKW-Kanal 10 und 16 ab (2025), die ACI Marina arbeitet auf Kanal 17.
-- Lotsen kommen mit 24 Stunden Voranmeldung aus Pula und steigen etwa 1 sm SW des Wellenbrechers über.
+- Funk: Der Hafen hört die UKW-Kanäle 10 und 16 ab (Stand 2025), die ACI Marina arbeitet auf Kanal 17.
+- Lotsen kommen nach Anmeldung 24 Stunden im Voraus aus Pula; sie steigen etwa 1 sm SW des Wellenbrechers über.
 
 ### Luka Umag – Ansteuerung
 
@@ -52,7 +52,7 @@ Die Luka Umag (45°26'N, 13°31'E) ist eine kleine Bucht 5 sm NNW der Luka Dajla
 
 ### ACI Marina Umag
 
-Die ACI Marina Umag liegt im Nordteil des Stadthafens und hat 515 Liegeplätze im Wasser und 40 an Land (Stand Dezember 2026). Wer kommt, meldet sich spätestens eine halbe Stunde vor dem Einlaufen auf Kanal 17 oder telefonisch und wartet auf die Zuweisung. Für die größte Bootslänge nennt die Marina 119 m für Tagesgäste und 40 m für Jahresplätze, an anderer Stelle aber 60 m. Wer mit einer großen Yacht kommt, lässt sich Länge und Tiefe des Platzes vor dem Einlaufen bestätigen.
+Die ACI Marina Umag liegt im Nordteil des Stadthafens und hat 515 Liegeplätze im Wasser und 40 an Land (Stand Dezember 2026). Ankommende Yachten melden sich spätestens eine halbe Stunde vor dem Einlaufen auf Kanal 17 oder telefonisch an und warten auf die Zuweisung eines Platzes. Die Angaben der Marina zur größten Bootslänge sind uneinheitlich: 119 m für Tagesgäste und 40 m für Jahresplätze, an anderer Stelle 60 m. Mit einer großen Yacht Länge und Tiefe des Platzes vor dem Einlaufen bestätigen lassen.
 
 ### Luka Umag – Feuer
 
