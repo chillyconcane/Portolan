@@ -2928,6 +2928,8 @@ entries:
   by: chat
   commit: b0f9b457636a821137da4d8ce7927db416291633
   note: 'Sprachlektorat Kapitel 1: Hinweise umsetzen (Freigabe Peter 09.12.2026, #1629)'
+- kind: section
+  action: revoked
   id: sec-06-01-kueste-von-rt-zub-bis-porec
   at: '2026-12-09T11:30:00+00:00'
   by: chat
