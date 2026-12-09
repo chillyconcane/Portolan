@@ -1406,16 +1406,63 @@ checks:
   report: editorial/osm-positionsabgleich-band-2-2026-12-09.md
   note: 'OSM-Positionsabgleich mit aktuellem Text: 73 Orte per Nominatim verglichen, 66 passen (35 nur Fläche/Ortsknoten), 3 Hinweise (Lepanto/Nautec, Mandracchio/Lega Navale, Porto Volme), Plićina Albanež ohne Treffer. Overpass aus der Cloud nicht erreichbar: Seezeichen, Feuer und Untiefen nicht neu abgefragt (Stand 08.12.). Keine Position geändert.'
   notes: 6
-- id: pr-145
+- id: pr-150
+  kind: structure
+  scope:
+  - ch-03-koper-und-izola
+  date: '2026-12-09'
+  result: passed_with_notes
+  time: '13:05'
+  commit: ea3d004ee0324e512821ec2dbf03135b44647b58
+  digests:
+    sec-03-01-koperski-zaliv: sha256:1504fc920ca22655
+    sec-03-02-koper: sha256:07e3c1a71672b865
+    sec-03-03-izola: sha256:f04dacec21f2b3c0
+    sec-03-04-anlaufen-sloweniens: sha256:5ad06fc3a19208f5
+  report: editorial/kapitel-03-kapitellektorat-2026-12-09.md
+  note: 'Lektorat auf Kapitelebene (Struktur- und Sprachkriterien über das ganze Kapitel); nur Diagnose, Abschnitte abgeschlossen; Faktenpunkte an #1305'
+  notes: 10
+- id: pr-151
+  kind: language
+  scope:
+  - ch-03-koper-und-izola
+  date: '2026-12-09'
+  result: passed_with_notes
+  time: '13:05'
+  commit: ea3d004ee0324e512821ec2dbf03135b44647b58
+  digests:
+    sec-03-01-koperski-zaliv: sha256:1504fc920ca22655
+    sec-03-02-koper: sha256:07e3c1a71672b865
+    sec-03-03-izola: sha256:f04dacec21f2b3c0
+    sec-03-04-anlaufen-sloweniens: sha256:5ad06fc3a19208f5
+  report: editorial/kapitel-03-kapitellektorat-2026-12-09.md
+  note: Lektorat auf Kapitelebene, Terminologie und Schreibweisen; nur Diagnose
+  notes: 10
+- id: pr-152
+  kind: proofreading
+  scope:
+  - sec-03-01-koperski-zaliv
+  - sec-03-04-anlaufen-sloweniens
+  date: '2026-12-09'
+  result: passed
+  time: '13:07'
+  commit: 920a86cdb0977d2ec35798df95901b2cc4a05485
+  digests:
+    sec-03-01-koperski-zaliv: sha256:1172ad1f5d70ebd4
+    sec-03-04-anlaufen-sloweniens: sha256:98e7ed4443afce57
+  report: editorial/kapitel-03-kapitellektorat-2026-12-09.md
+  note: Nachprüfung nach Umsetzung b-001 (3.1) und b-008 (3.4) aus dem Kapitellektorat; keine neuen Befunde
+  notes: 8
+- id: pr-153
   kind: proofreading
   scope:
   - sec-03-01-koperski-zaliv
   date: '2026-12-09'
   result: passed
-  time: '13:08'
-  commit: b81d2f1787e9f2c3f2cc88e9b017303d5058c45a
+  time: '13:10'
+  commit: 0903403dce9d61fb30fb52dc391905b1e07d033c
   digests:
-    sec-03-01-koperski-zaliv: sha256:1504fc920ca22655
+    sec-03-01-koperski-zaliv: sha256:1172ad1f5d70ebd4
   report: editorial/schlusskorrektur-abschnitt-03-01-2026-12-09.md
   note: Schlusskorrektur-Nachprüfung 3.1 nach Umbenennung in Koprski zaliv (b-015); unabhängiger Durchgang, keine Befunde
   notes: 0
