@@ -81,47 +81,59 @@ structure:
   subsections: true
   chapters:
   - id: ch-01-villajoyosa-und-benidorm
+    public: true
     title: Villajoyosa und Benidorm
     path: chapters/01-villajoyosa-und-benidorm
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
+      public: false
       title: La Vila Joiosa und Benidorm
       path: chapters/01-villajoyosa-und-benidorm/sections/01-ueberblick.md
     - id: sec-01-02-insel-untiefe-und-serra-gelada
+      public: false
       title: Insel, Untiefe und Serra Gelada
       path: chapters/01-villajoyosa-und-benidorm/sections/02-insel-untiefe-und-serra-gelada.md
   - id: ch-02-altea-und-calp
+    public: true
     title: Altea und Calp
     path: chapters/02-altea-und-calp
     status: in_progress
     sections:
     - id: sec-02-01-ueberblick
+      public: false
       title: Altea und das nördliche Ufer
       path: chapters/02-altea-und-calp/sections/01-ueberblick.md
     - id: sec-02-02-calp-und-ifac
+      public: false
       title: Calp und Ifac
       path: chapters/02-altea-und-calp/sections/02-calp-und-ifac.md
   - id: ch-03-cabo-de-la-nao-und-javea
+    public: true
     title: Cabo de la Nao und Jávea
     path: chapters/03-cabo-de-la-nao-und-javea
     status: in_progress
     sections:
     - id: sec-03-01-ueberblick
+      public: false
       title: Moraira und Cap de la Nau
       path: chapters/03-cabo-de-la-nao-und-javea/sections/01-ueberblick.md
     - id: sec-03-02-xabia-und-sant-antoni
+      public: false
       title: Xàbia und Sant Antoni
       path: chapters/03-cabo-de-la-nao-und-javea/sections/02-xabia-und-sant-antoni.md
   - id: ch-04-denia
+    public: true
     title: Dénia
     path: chapters/04-denia
     status: in_progress
     sections:
     - id: sec-04-01-ueberblick
+      public: false
       title: Dénia und die Einfahrt
       path: chapters/04-denia/sections/01-ueberblick.md
     - id: sec-04-02-aeussere-reede-und-algar-de-lalmadrava
+      public: false
       title: Äußere Reede und Algar de l’Almadrava
       path: chapters/04-denia/sections/02-aeussere-reede-und-algar-de-lalmadrava.md
 public:
