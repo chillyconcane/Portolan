@@ -595,3 +595,25 @@ references:
     Tor und Wache. Beobachtung, nicht amtlich.
   gw:
     kind: web
+- id: src-interview-saranda-summer-tours-2026
+  type: personal_communication
+  title: Auskunft zu Liegeplätzen, Gebühren und Einklarieren in Sarandë, Himarë und Porto Palermo (E-Mail)
+  author:
+  - literal: Saranda Summer Tours & Yachting
+  URL: https://www.sarandasummertours.com
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  gw:
+    kind: interview
+  issued:
+    date-parts:
+    - - 2026
+      - 12
+      - 8
+  note: 'Schriftliche Auskunft der Yachtagentur in Sarandë per E-Mail vom 08.12.2026 auf eine Anfrage vom selben Tag: Liegeplätze am
+    Fährkai und eigener Kai für bis zu fünf Einrumpfboote (Anker, Heck zum Kai), Ankern in der Bucht, Abraten von Bojen; 27 € Liegegebühr
+    am Kai, Agenturgebühr nach Bootstyp, Länge und Personen; kein Einklarieren in Himarë; kein Ankern dicht an der U-Boot-Basis Porto
+    Palermo. Betreiberangabe, nicht amtlich.'

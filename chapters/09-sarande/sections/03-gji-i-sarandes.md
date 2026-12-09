@@ -31,6 +31,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachrecherche 08.12.2026:** Lotsenpflicht nach Anordnung Nr. 82/2024 nachgeführt; Seiten der Hafenverwaltung ohne Angaben zu Yachtliegeplätzen (b-002, b-005). Revierquellen nach Hinweis von Peter (08.12.2026) im Browser gelesen: DSV-Revierinfo (März 2026), Blauwasser (Oktober 2025), noforeignland (Juni 2026), Seglerbericht Vanabond Tales (2024), Sazan-Verwaltungsplan der Küstenagentur (2015), Euronews, AFP, EuroNatur; als Verzeichnis- oder Berichtsangaben eingearbeitet.
 
+**Nachtrag 09.12.2026:** Schriftliche Auskunft der Yachtagentur Saranda Summer Tours & Yachting, Sarandë (E-Mail vom 08.12.2026, src-interview-saranda-summer-tours-2026), als Betreiberangabe eingearbeitet (Liegeplätze, Bojen, Gebühren, b-002, b-007). Nicht amtlich; Antwort des Hafenkapitanats Vlorë steht aus.
+
 ## Manuskript
 
 ### Gji i Sarandës
@@ -43,10 +45,10 @@ Das Feuerverzeichnis von November 2025 führt keinen eigenen Eintrag für den Ha
 
 ### Hafen
 
-Die Stadt Sarandë liegt am Nordende der Bucht. Der Hafen dient Fähren und Ausflugsschiffen. Nach Seglerberichten den Hafen meiden, solange ein Kreuzfahrtschiff dort liegt. Eine Marina gibt es nicht; am Fährkai sind einige Plätze für Yachten mit dem Heck zum Kai frei gehalten, dort stehen Schwell und Lärm (Seglerbericht, aktualisiert November 2024). Die Festmachebojen im Hafen fehlten nach Bewertungen im April 2026 (noforeignland). Diesel wird per Tankwagen geliefert; nach einem Bericht von 2019 in der Nachbarbucht beim Fischereihafen.
+Die Stadt Sarandë liegt am Nordende der Bucht. Der Hafen dient Fähren und Ausflugsschiffen. Nach Seglerberichten den Hafen meiden, solange ein Kreuzfahrtschiff dort liegt. Eine Marina gibt es nicht; am Fährkai sind einige Plätze für Yachten mit dem Heck zum Kai frei gehalten, dort stehen Schwell und Lärm (Seglerbericht, aktualisiert November 2024). Die Festmachebojen im Hafen fehlten nach Bewertungen im April 2026 (noforeignland). Nach Auskunft der Yachtagentur Saranda Summer Tours & Yachting (Dezember 2026) machen Yachten am Fährkai fest; für kleinere Fahrzeuge gibt es einen eigenen Kai für bis zu fünf Einrumpfboote, meist mit Buganker und dem Heck zum Kai. Man kann auch in der Bucht ankern. Von den Bojen rät die Agentur ab, sie seien nicht sicher. Diesel wird per Tankwagen geliefert; nach einem Bericht von 2019 in der Nachbarbucht beim Fischereihafen.
 
-Die Hafenverwaltung (Porti Detar Sarandë, Tel. +355 69 207 3215, portidetarsarande@gmail.com) berechnet ausländischen Fahrzeugen unter 100 BRZ, auch Yachten und Segelbooten, 10 € je Tag Liegegebühr, über 100 BRZ 0,07 € je BRZ. Für den Aufenthalt nach Ende einer gewerblichen Tätigkeit gelten 3 € je Meter Länge über alles und Tag. Strom kostet 0,15 € je kWh, Wasser 1,50 € je m³ (Tarife nach Beschluss Nr. 12 vom 06.09.2023 und Anordnung Nr. 142 vom 29.12.2023).
+Die Hafenverwaltung (Porti Detar Sarandë, Tel. +355 69 207 3215, portidetarsarande@gmail.com) berechnet ausländischen Fahrzeugen unter 100 BRZ, auch Yachten und Segelbooten, 10 € je Tag Liegegebühr, über 100 BRZ 0,07 € je BRZ. Für den Aufenthalt nach Ende einer gewerblichen Tätigkeit gelten 3 € je Meter Länge über alles und Tag. Strom kostet 0,15 € je kWh, Wasser 1,50 € je m³ (Tarife nach Beschluss Nr. 12 vom 06.09.2023 und Anordnung Nr. 142 vom 29.12.2023). Die Agentur Saranda Summer Tours & Yachting nennt für den Liegeplatz am Kai 27 €, ohne Zeitraum; wer in der Bucht ankert, zahlt nach ihrer Auskunft nur die Agenturgebühr (Dezember 2026). Wie sich die 27 € zum Tarif verhalten, ist offen.
 
 ### Einklarieren, Agenten und Lotsen
 
-Sarandë ist Einklarierungshafen (siehe 1.1); zuständig ist das Hafenkapitanat Sarandë. Die Hafenverwaltung veröffentlicht eine Liste der im Hafen zugelassenen Hafenagenturen. Für den Hafen besteht Lotsenpflicht, Lotsen gibt es nur bei Tag; der Hafen hört UKW-Kanal 11 und 16. Vergnügungsfahrzeuge bis 30 m sind befreit, melden ihre Bewegungen aber der Seeverkehrsüberwachung (siehe 1.1).
+Sarandë ist Einklarierungshafen (siehe 1.1); zuständig ist das Hafenkapitanat Sarandë. Die Hafenverwaltung veröffentlicht eine Liste der im Hafen zugelassenen Hafenagenturen. Die Gebühr des Agenten richtet sich nach Bootstyp, Länge und Zahl der Personen an Bord und wird auf Anfrage genannt (Auskunft Saranda Summer Tours & Yachting, Dezember 2026). Für den Hafen besteht Lotsenpflicht, Lotsen gibt es nur bei Tag; der Hafen hört UKW-Kanal 11 und 16. Vergnügungsfahrzeuge bis 30 m sind befreit, melden ihre Bewegungen aber der Seeverkehrsüberwachung (siehe 1.1).
