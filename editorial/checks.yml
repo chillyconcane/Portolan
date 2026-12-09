@@ -1406,3 +1406,35 @@ checks:
   report: editorial/osm-positionsabgleich-band-2-2026-12-09.md
   note: 'OSM-Positionsabgleich mit aktuellem Text: 73 Orte per Nominatim verglichen, 66 passen (35 nur Fläche/Ortsknoten), 3 Hinweise (Lepanto/Nautec, Mandracchio/Lega Navale, Porto Volme), Plićina Albanež ohne Treffer. Overpass aus der Cloud nicht erreichbar: Seezeichen, Feuer und Untiefen nicht neu abgefragt (Stand 08.12.). Keine Position geändert.'
   notes: 6
+- id: pr-145
+  kind: structure
+  scope:
+  - ch-03-koper-und-izola
+  date: '2026-12-09'
+  result: passed_with_notes
+  time: '13:05'
+  commit: ea3d004ee0324e512821ec2dbf03135b44647b58
+  digests:
+    sec-03-01-koperski-zaliv: sha256:1504fc920ca22655
+    sec-03-02-koper: sha256:07e3c1a71672b865
+    sec-03-03-izola: sha256:f04dacec21f2b3c0
+    sec-03-04-anlaufen-sloweniens: sha256:5ad06fc3a19208f5
+  report: editorial/kapitel-03-kapitellektorat-2026-12-09.md
+  note: 'Lektorat auf Kapitelebene (Struktur- und Sprachkriterien über das ganze Kapitel); nur Diagnose, Abschnitte abgeschlossen; Faktenpunkte an #1305'
+  notes: 10
+- id: pr-146
+  kind: language
+  scope:
+  - ch-03-koper-und-izola
+  date: '2026-12-09'
+  result: passed_with_notes
+  time: '13:05'
+  commit: ea3d004ee0324e512821ec2dbf03135b44647b58
+  digests:
+    sec-03-01-koperski-zaliv: sha256:1504fc920ca22655
+    sec-03-02-koper: sha256:07e3c1a71672b865
+    sec-03-03-izola: sha256:f04dacec21f2b3c0
+    sec-03-04-anlaufen-sloweniens: sha256:5ad06fc3a19208f5
+  report: editorial/kapitel-03-kapitellektorat-2026-12-09.md
+  note: Lektorat auf Kapitelebene, Terminologie und Schreibweisen; nur Diagnose
+  notes: 10
